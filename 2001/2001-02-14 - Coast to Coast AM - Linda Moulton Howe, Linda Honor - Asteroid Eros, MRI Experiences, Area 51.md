@@ -8,7 +8,7 @@
 Linda Moulton Howe, who has a really interesting report for you on this whole thing that was just done with regard to the asteroid, actually landing, incredibly, not designed to, but landing on an asteroid and living to tell about it. That's what one of our space probes just did. So all of that coming up in a moment. Stay right where you are.
 
 [00:02:49] Art Bell:  
-Good morning. And now Linda Moulton Howe, who began her journey in high strangeness as an environmental reporter, and boy, I'll tell you, the environment is highly strange still, and still reports on it. An investigator of crop circles, animal mutilations, all kinds of high strangeness, and of course an author. A couple of times now, at least if not more, from Philadelphia, Pennsylvania. Linda Moulton Howe. Hi, Linda.
+Good morning. And now Linda Moulton Howe, who began her journey in high strangeness as an environmental reporter, and boy, I'll tell you, the environment is highly strange still, and she still reports on it. An investigator of crop circles, animal mutilations, all kinds of high strangeness, and of course an author. A couple of times now, at least if not more, from Philadelphia, Pennsylvania. Linda Moulton Howe. Hi, Linda.
 
 [00:03:16] Linda Moulton Howe:  
 Hi, Art, and happy Valentine.
@@ -23,10 +23,10 @@ And it's four books now. Hopefully, we'll be talking about the fourth one next m
 Mysterious lights. Four books. Mysterious lights.
 
 [00:03:33] Linda Moulton Howe:  
-Yeah, that, and we'll have a lot to talk about that. I think, but tonight it is this amazing human feat out in our solar system that humans have accomplished, and it in a way it started about five years ago when this was launched, and then on Valentine's Day a year ago, NASA's Near Shoemaker spacecraft went into orbit around this asteroid called 433 Eros. It's a big rock, 21 miles long, and about 196 million miles from Earth, orbiting between Mars and Jupiter. And over the past year, NEAR kept orbiting Eros, taking thousands of photographs, literally. And then two days ago, on February 12th, as an experiment at the very end of this amazing orbit, the mission control gave it a command to slowly head down toward the asteroid at about 3:02 p.m. Eastern Standard Time, descending at four miles an hour, near became the first Earth-made vehicle to land on an asteroid.
+Yeah, that, and we'll have a lot to talk about that. I think, but tonight it is this amazing human feat out in our solar system that humans have accomplished, and it in a way it started about five years ago when this was launched, and then on Valentine's Day a year ago, NASA's NEAR Shoemaker spacecraft went into orbit around this asteroid called 433 Eros. It's a big rock, 21 miles long, and about 196 million miles from Earth, orbiting between Mars and Jupiter. And over the past year, NEAR kept orbiting Eros, taking thousands of photographs, literally. And then two days ago, on February 12th, as an experiment at the very end of this amazing orbit, the mission control gave it a command to slowly head down toward the asteroid at about 3:02 p.m. Eastern Standard Time, descending at four miles an hour, NEAR became the first Earth-made vehicle to land on an asteroid.
 
 [00:04:44] Art Bell:  
-This would be called a " oh, what the hell" maneuver, right?
+This would be called a "oh, what the hell" maneuver, right?
 
 [00:04:46] Linda Moulton Howe:  
 That's right. If it's going to end, let's see what we can do.
@@ -35,16 +35,16 @@ That's right. If it's going to end, let's see what we can do.
 That's right.
 
 [00:04:53] Linda Moulton Howe:  
-Well, it took photographs all the way, and the last one before impact, plus several others, are at my website `www.earthfiles.com` in the science section. You can go to Earth Files now and see those asteroid images, and there is a link to the near site that has dozens more. And not only did the near spacecraft lands, it's still operating, much to the surprise of the engineers and scientists. And today, NASA announced that Near's work on the asteroid will be extended for up to ten more days to gather more science data.
+Well, it took photographs all the way, and the last one before impact, plus several others, are at my website `www.earthfiles.com` in the science section. You can go to Earthfiles now and see those asteroid images, and there is a link to the NEAR site that has dozens more. And not only did the NEAR spacecraft land, it's still operating, much to the surprise of the engineers and scientists. And today, NASA announced that NEAR's work on the asteroid will be extended for up to ten more days to gather more science data.
 
 [00:05:29] Art Bell:  
 Wow.
 
 [00:05:30] Linda Moulton Howe:  
-Yes, it's all an amazing and unpredictable, which is what makes it so wonderful. And one of the project scientists is Lucy McFadden. She's a geologist and professor of astronomy at the University of Maryland. She's been working on Near over this whole period, and I talk with her about this historic Eros landing, in which the orbiter survived and kept sending signal. Here is Dr. McFadden.
+Yes, it's all an amazing and unpredictable, which is what makes it so wonderful. And one of the project scientists is Lucy McFadden. She's a geologist and professor of astronomy at the University of Maryland. She's been working on NEAR over this whole period, and I talk with her about this historic Eros landing, in which the orbiter survived and kept sending signal. Here is Dr. McFadden.
 
 [00:05:59] Lucy McFadden (recording):  
-Excellent. And we weren't expecting that, so it was all very exciting. But then we then the mission director, the person who's in charge of basically driving the spacecraft, he got all excited. He said, " Well, wouldn't it be great if we could, you know, launch again from the asteroid, look back, and take a picture of where we landed?" But his engineers did an assessment from this telemetry packet, which has information about the spacecraft, and they determined that they only have about one kilogram of fuel, which is not enough to do anything. So basically, we're sitting there. But meanwhile, one of the other team leaders, who Jack Tromka, who's in charge of the X-ray gamma ray spectrometer, he and his team said, " Oh no, Wait a minute. Well, we're sitting right here on the surface, and we can detect gamma rays, the natural radiation from the soil surface itself, and maybe we can make some measurements if we integrated for a week, turned our spectrometer, gamma ray spectrometer back on, and integrated for a week, we'd get some improved signal and get a very good measurement for this part of the soil.
+Excellent. And we weren't expecting that, so it was all very exciting. But then we then the mission director, the person who's in charge of basically driving the spacecraft, he got all excited. He said, "Well, wouldn't it be great if we could, you know, launch again from the asteroid, look back, and take a picture of where we landed?" But his engineers did an assessment from this telemetry packet, which has information about the spacecraft, and they determined that they only have about one kilogram of fuel, which is not enough to do anything. So basically, we're sitting there. But meanwhile, one of the other team leaders, who Jack Tromka, who's in charge of the X-ray gamma ray spectrometer, he and his team said, "Oh no, Wait a minute. Well, we're sitting right here on the surface, and we can detect gamma rays, the natural radiation from the soil surface itself, and maybe we can make some measurements if we integrated for a week, turned our spectrometer, gamma ray spectrometer back on, and integrated for a week, we'd get some improved signal and get a very good measurement for this part of the soil."
 
 [00:07:07] Linda Moulton Howe (recording):  
 Now, if you can get the permission for extending communication with the spacecraft on Eros for the gamma ray research, what would gamma ray information tell you? Tell us about it.
@@ -56,16 +56,16 @@ Elemental composition of the soil.
 And from that, what could you learn?
 
 [00:07:26] Lucy McFadden (recording):  
-Well, we're interested in that. I'm particularly interested in that because I've been analyzing reflected sunlight in the near infrared, which gives us signatures of metal, of minerals, which is rock, the minerals in the rock. But if we can get the abundance of the element iron, for example, that will constrain our analysis, saying we have to, we have the iron has to exist in certain state, and we it allows us to determine whether all of the iron is in the crystal structure that I measure in the near infrared spectrum, or whether some of it is in metallic iron, which I don't measure in the mineral and that's a very important piece of information. Whether I can get it, whether it's all in the structures, the mineral structures, or whether it's in some of it's in the metallic state.
+Well, we're interested in that. I'm particularly interested in that because I've been analyzing reflected sunlight in the near infrared, which gives us signatures of metal, of minerals, which is rock, the minerals in the rock. But if we can get the abundance of the element iron, for example, that will constrain our analysis, saying we have to, we have the iron has to exist in certain state, and we it allows us to determine whether all of the iron is in the crystal structure that I measure in the near infrared spectrum, or whether some of it is in metallic iron, which I don't measure in the mineral spectrum. And that's a very important piece of information. Whether I can get it, whether it's all in the structures, the mineral structures, or whether it's in some of it's in the metallic state.
 
 [00:08:27] Linda Moulton Howe (recording):  
 Well, if you can refine what the minerals are on the surface of Eros, what will that tell you about the bigger picture?
 
 [00:08:34] Lucy McFadden (recording):  
-Well, that that helps us. The composition of the minerals there is a reflection of the processing that has gone on the surface. Whether it has whether it's material that condensed at the early form early time of the solar system, or whether it's been partially heated or heated since it formed. So that the knowledge of the minerals and the distribution of metallic iron or iron in other minerals tells us whether Eros is primitive and has been unaltered since it formed at the beginning of the solar system, or whether it may have experienced some subsequent heating in its course during its youth in the solar system. Some of my teammates are starting to model mechanisms which would move some of the dust, fill in the craters. We see a lot of filled-in craters, but there is a question: Are these craters deep craters that are filled in with a lot of stuff, or are they flat craters that aren't very deep that don't have much? But that's one of the questions as we move into the realm of geology, studying a geological out how this material moves around on the surface. How parts of areas are smooth, filled in. We're actually calling them ponds. They seem to be filled in and smooth, but they're still they're rocks. When we get up there, they're rocks all over the place. So it's still rough, and many you know still often rough at the same time as there are places that are smooth.
+Well, that helps us. The composition of the minerals there is a reflection of the processing that has gone on the surface. Whether it has whether it's material that condensed at the early form early time of the solar system, or whether it's been partially heated or heated since it formed. So that the knowledge of the minerals and the distribution of metallic iron or iron in other minerals tells us whether Eros is primitive and has been unaltered since it formed at the beginning of the solar system, or whether it may have experienced some subsequent heating in its course during its youth in the solar system. Some of my teammates are starting to model mechanisms which would move some of the dust, fill in the craters. We see a lot of filled-in craters, but there is a question: Are these craters deep craters that are filled in with a lot of stuff, or are they flat craters that aren't very deep that don't have much? But that's one of the questions as we move into the realm of geology, studying a geological body. We're trying to figure out how this material moves around on the surface. How parts of areas are smooth, filled in. We're actually calling them ponds. They seem to be filled in and smooth, but they're still they're rocks. When we get up there, they're rocks all over the place. So it's still rough, and many you know still often rough at the same time as there are places that are smooth.
 
 [00:10:12] Linda Moulton Howe (recording):  
-And why do you think that there are so many more rocks per square area than they even move?
+And why do you think that there are so many more rocks per square area than, say, on the moon?
 
 [00:10:16] Lucy McFadden (recording):  
 Well, that's another question. We're trying to quantify that. That's our first assumption, or that's our first sense when we look at it. But you know what? We have to actually sit there and count the rocks per square area. Compare it to the rock count on the moon. So, you know, before we spend a lot of time trying to explain the difference, we're still getting our facts.
@@ -74,22 +74,22 @@ Well, that's another question. We're trying to quantify that. That's our first a
 I think the last time we talked, we also had the question about what did this produce the asteroid belt? The first place some people have speculated is that maybe there was some sort of a planetary body there, and that there was some kind of an impact that broke it up.
 
 [00:10:59] Lucy McFadden (recording):  
-No, I think we're pretty comfortable with the model that that there was no that that it's the gravitational force of Jupiter interplaying with the gravitational force of the that prevented the planet from growing in the asteroid belt, so that there was never any big planet-sized object. The asteroids are just failed planets.
+No, I think we're pretty comfortable with the model that there was no, that it's the gravitational force of Jupiter interplaying with the gravitational force of the Sun that prevented the planet from growing in the asteroid belt, so that there was never any big planet-sized object. The asteroids are just failed planets.
 
 [00:11:25] Linda Moulton Howe (recording):  
 But you're still after the mystery about why there are these unusual smooth areas on Eros, right?
 
 [00:11:32] Lucy McFadden (recording):  
-I think our mystery is what's the distribution of the boulders and the distribution of the craters. Are there small craters? Is there an absence of small craters? When we look around now, we've looked all over Eros, and it's pretty. There's a lot of activity. I mean, we've gotten down. We've gotten down so we see things that are inches across, and so it doesn't look smooth anymore. There's all these rocks. There rocks and boulders. It's pretty rough. Places they're relatively smoother, but that's inside one of the larger features. We're debating whether it's a crater or not. We think it's a crater.
+I think our mystery is what's the distribution of the boulders and the distribution of the craters. Are there small craters? Is there an absence of small craters? When we look around now, we've looked all over Eros, and it's pretty. There's a lot of activity. I mean, we've gotten down. We've gotten down so we see things that are inches across, and so it doesn't look smooth anymore. There's all these rocks. There rocks and boulders. It's pretty rough. There's places that are relatively smoother, but that's inside one of the larger features. We're debating whether it's a crater or not. We think it's a crater.
 
 [00:12:13] Linda Moulton Howe (recording):  
-Is that that sort of shadow-shaped place where you landed?
+Is that that sort of saddle-shaped place where you landed?
 
 [00:12:16] Lucy McFadden (recording):  
 That area is now called Himeros,
 
 [00:12:17] Linda Moulton Howe (recording):  
-And that is very unusual to look at in the area photograph.
+And that is very unusual to look at in the aerial photograph.
 
 [00:12:23] Lucy McFadden (recording):  
 Right, and that from a large distance it looks relatively smoother, but when we get down there and we landed in that area, when you get down and look up close, there is still it's very rough. There's a lot of debris spread out all over the asteroid.
@@ -101,7 +101,7 @@ Mission operators say the touchdown speed of less than four miles an hour may ha
 As I said, oh what the hell,
 
 [00:13:29] Linda Moulton Howe:  
-That's right. And well, and one thing that's really interesting is that Near Shoemaker it snapped sixty-nine pictures during the final three miles that it was going down. The highest resolution images that have ever been obtained on an asteroid, and the camera delivered clear pictures from as close as three hundred and ninety-four feet, showing features as small as one centimeter across. That's really tiny, and the images included several things that have really piqued the scientists' curiosity, such as there are boulders that look like they're fractured. There's a football field-sized crater filled with dust that Dr. McFadden was talking about, and a mysterious area where the surface appears to have collapsed in, inward. What is that about? And they have a lot of work to do on the photos and from this gamma ray spectrometer. So, this has really been an exciting use.
+That's right. And well, and one thing that's really interesting is that NEAR Shoemaker it snapped 69 pictures during the final three miles that it was going down. The highest resolution images that have ever been obtained on an asteroid, and the camera delivered clear pictures from as close as 394 feet, showing features as small as one centimeter across. That's really tiny, and the images included several things that have really piqued the scientists' curiosity, such as there are boulders that look like they're fractured. There's a football field-sized crater filled with dust that Dr. McFadden was talking about, and a mysterious area where the surface appears to have collapsed in, inward. What is that about? And they have a lot of work to do on the photos and from this gamma ray spectrometer. So, this has really been an exciting use.
 
 [00:14:26] Art Bell:  
 What a great memorial to Dr. Shoemaker, huh?
@@ -110,16 +110,16 @@ What a great memorial to Dr. Shoemaker, huh?
 Oh, she and I, Dr. McFadden and I, were talking about this. That I had interviewed him when those 21 objects slammed into Jupiter. I was at the Space Telescope Institute, and he was thrilled with being able to explore in the solar system from a geologist's point of view. And she had known Dr. Shoemaker, and she said that what we accomplished in the last five years, culminating this week on Eros,
 
 [00:15:45] Linda Moulton Howe:  
-It would be great if NEAR could get up on little wheels now and roll around, but unfortunately, it is stuck there. There is one interesting thing when you talk about some of these mysterious there's structures. For example, there is two or three photographs. They're also at `earthfiles.com`, in which it looks like squares cut in the asteroid. And she and I talked about it. She said that on our planet there is a square crater, an impact crater from some time in the distant Earth past. And the analysis is that the reason why it's square instead of circular has to do with the crystal structure of hard rock as if it's something that goes into softer sedimentary, it may look like a circle. But if it goes into hard rock, it's going to fracture in these odd square-like ninety-degree patterns. Well, there's several of these square-like depressions on Eros, and they have a lot of close-up photographic analyses that they're going to do because there's so many photographs.
+It would be great if NEAR could get up on little wheels now and roll around, but unfortunately, it is stuck there. There is one interesting thing when you talk about some of these mysterious there's structures. For example, there is two or three photographs. They're also at `earthfiles.com`, in which it looks like squares cut in the asteroid. And she and I talked about it. She said that on our planet there is a square crater, an impact crater from some time in the distant Earth past. And the analysis is that the reason why it's square instead of circular has to do with the crystal structure of hard rock as opposed to soft. If it's something that goes into softer sedimentary, it may look like a circle. But if it goes into hard rock, it's going to fracture in these odd square-like ninety-degree patterns. Well, there's several of these square-like depressions on Eros, and they have a lot of close-up photographic analyses that they're going to do because there's so many photographs.
 
 [00:16:53] Art Bell:  
 Linda, she said affirmatively that it was a failed planet. That asteroids are failed planets. Now,
 
 [00:17:01] Linda Moulton Howe:  
-I think what she meant was in answer to my question, because I had actually asked her in another part of the interview, is it possible that the asteroid belt was a planet or a planetary body that had been hit and been fractured.
+I think what she meant was in answer to my question, because I had actually asked her in another part of the interview, is it possible that the asteroid belt was a planet or a planetary body that had been hit and been fractured?
 
 [00:17:17] Art Bell:  
-She seemed very sure, not
+She seemed very sure not.
 
 [00:17:18] Linda Moulton Howe:  
 That it is not, and most scientists agree with her that all of the rubble between Mars and Jupiter is from either debris or there might have been a gaseous body that would have formed into a planet, but could never have done so because of the gravitational pull of Jupiter.
@@ -128,7 +128,7 @@ That it is not, and most scientists agree with her that all of the rubble betwee
 Well, there is some argument about all of this, though. In other words, what asteroids are? There are some who believe that planets have exploded, that planets have fractured, that they've been hit by big things and become little things. That's not too outrageous to imagine, is it?
 
 [00:17:51] Linda Moulton Howe:  
-No, the idea of something coming through the system and hitting and glancing on things clearly something Well, we're talking about five, six miles across. Slammed into the Yucatan, and that's what wiped out the dinosaurs. But that's still an asteroid-sized thing. The question about what happened between Mars and Jupiter, from a from the scientist's point of view, rests with the gravitational pull of Jupiter. Every scientist I've talked to, it's an interesting and it's a science fiction speculation to think that there was something there that might have gotten.
+No, the idea of something coming through the system and hitting and glancing on things. Clearly something big, well, we're talking about five, six miles across, slammed into the Yucatan, and that's what wiped out the dinosaurs. But that's still an asteroid-sized thing. The question about what happened between Mars and Jupiter, from a from the scientist's point of view, rests with the gravitational pull of Jupiter. Every scientist I've talked to, it's an interesting and it's a science fiction speculation to think that there was something there that might have gotten.
 
 [00:18:32] Art Bell:  
 Yeah, I've got another little science fiction scenario for you while we're talking about asteroids. You know, science fiction movies have always shown wars between aliens and Earth. And I got thinking: Why would any alien need go to war with us if they didn't want Earth here anymore, or even the human race here anymore? How many of these big asteroids would they have to change the orbit of to do us in? You know, game over.
@@ -146,19 +146,19 @@ It wouldn't take many large ones to put it that way.
 Yeah, that's what I thought. I mean, the human race would go with probably one really large one, and everything after that would be tossing the ashes around.
 
 [00:19:28] Linda Moulton Howe:  
-Well, I interviewed one of the scientists impact, and it was surprising to hear that in the computer models, they think that the thing that that hit the Earth was about six miles in diameter, and that it caused literal flame spreading out, causing trees to burn. That there was a huge spread of fire from the impact, let alone all of the debris that went up into the atmosphere, causing what they refer to as a kind of false winter, in which the sun is blocked out for a period of time, killing the plants, which then is what caused the extinction of most of the surface life, including the dinosaurs.
+Well, I interviewed one of the scientists studying the Yucatán impact, and it was surprising to hear that in the computer models, they think that the thing that hit the Earth was about six miles in diameter, and that it caused literal flame spreading out, causing trees to burn. That there was a huge spread of fire from the impact, let alone all of the debris that went up into the atmosphere, causing what they refer to as a kind of false winter, in which the sun is blocked out for a period of time, killing the plants, which then is what caused the extinction of most of the surface life, including the dinosaurs.
 
 [00:20:11] Art Bell:  
-All right, Linda, your information for contact
+All right, Linda, your information for contact?
 
 [00:20:15] Linda Moulton Howe:  
-Dot com and the website is `earthfiles.com`.
+My email, `earthfiles@earthfiles.com`, and the website is `earthfiles.com`.
 
 [00:20:25] Art Bell:  
 And your fax number?
 
 [00:20:28] Linda Moulton Howe:  
-215-491-9842. And this new book, " Mysterious Lights in Crop Circles," the first printing pretty much sold out, and the second printing is to be out in the end of March. And it would be fun to do a long show with you to talk about it.
+215-491-9842. And this new book, "Mysterious Lights in Crop Circles," the first printing pretty much sold out, and the second printing is to be out in the end of March. And it would be fun to do a long show with you to talk about it.
 
 [00:20:47] Art Bell:  
 Linda, you just told me about it, and you're telling me it's already sold out.
@@ -176,22 +176,22 @@ Thank you.
 Take care, Linda. That's Linda Moulton Howe, a reporter on this program and Dreamland for a long, long time. All right. Coming up in a moment, I've got some news for you, and we're going to open the lines. Then in the next half hour, I've got another guest for a short while on the subject of MRI, and then I have no idea what the hell is going to happen. That's about how it's going to go. I'm Art Bell. This is Coast to Coast AM.
 
 [00:27:01] Ross Mitchell:  
-Want to take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card Line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
+Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [00:27:33] Art Bell:  
-All right, everybody. Coming up in just a very few moments, we're going to have some open lines. I've got news for you, actually. And then the bulk of the night tonight is going to be in open lines, and we're going to be looking for those of you out there who have had experience with MRIs, perhaps MRI technicians, because I've been getting, well, I've been getting a lot of email ever since we had a call on the show from an MRI tech. You may recall that call, although it came late in the show, and some of you might have missed it. Who said, " Look, I've been working with MRIs for years now, and I've got to tell you, I've been seeing entities, apparitions, whatever you want to call them, for years now, and I would not dare tell Rose coworkers I have about what I've seen, and so that's for others who have faxed me or emailed me about their experience. Therefore, tonight I'm going to open the lines to any of you who have had experiences with or near an MRI machine or a large electromagnetic field of any kind. It's absolutely a fascinating call, and it makes so much sense. And we'll do something else: strange encounters of the time kind. I think you know what I mean. A close encounters of the fourth kind. That would be abduction, and any dimensional experiences that any of you may have had. So it'll be open for all of that in a bit. Just yet. In a bit, we're going to review the national news, what's going on in the world, very quickly, and a couple of other very important stories I have for you, and then away we go. Well, I heard tonight that California is going is back in the power problem business. They're still in stage three, and they've got to pony up about I don't know half billion dollars or something to keep the lights on. There's power trouble out there, folks. So I'd like to talk to you about the radio you should own. I certainly, actually, I own two or three of them, the Super This is a remarkable radio. Doesn't need any batteries. Don't need no stinking batteries, but it does have them because you can charge these batteries, rechargeable batteries, with oh, turning a crank on the side of the radio, a solar panel that's up on top of it. It draws no power when you use it. It receives, get this, AM, FM, shortwave. It's got a white LED light that is actually is a little place where in the radio it comes out, and you can operate the light on solar power or on a crank or on what's stored in the batteries. I mean, this thing is an amazing radio. It gets ten bands of shortwave. Get light and good light. You get a radio that operates on free energy. Free energy, the sun. You're cranking. I suppose you need a steak every now and then to crank, but I mean otherwise it's free, right? So you've got backup after backup, all in one radio. They're on sale right now. You're saving fifty dollars if you pay attention to this ad. It's $99.95, $99.95, and your radio is off the grid, baby. Call the C. Crane Company in the morning and get one on the way. It just flat makes sense. 1-800-522-8863. That's 1-800-522-8863. Beginning now at six thirty in the morning, Pacific time. They're getting up early.
+All right, everybody. Coming up in just a very few moments, we're going to have some open lines. I've got news for you, actually. And then the bulk of the night tonight is going to be in open lines, and we're going to be looking for those of you out there who have had experience with MRIs, perhaps MRI technicians, because I've been getting, well, I've been getting a lot of email ever since we had a call on the show from an MRI tech. You may recall that call, although it came late in the show, and some of you might have missed it. Who said, "Look, I've been working with MRIs for years now, and I've got to tell you, I've been seeing entities, apparitions, whatever you want to call them, for years now, and I would not dare tell those coworkers I have about what I've seen." And so that's for others who have faxed me or emailed me about their experience. Therefore, tonight I'm going to open the lines to any of you who have had experiences with or near an MRI machine or a large electromagnetic field of any kind. It's absolutely a fascinating call, and it makes so much sense. And we'll do something else: strange encounters of the time kind. I think you know what I mean. A close encounters of the fourth kind. That would be abduction, and any dimensional experiences that any of you may have had. So it'll be open for all of that in a bit. And not just yet. In a bit, we're going to review the national news, what's going on in the world, very quickly, and a couple of other very important stories I have for you, and then away we go. Well, I heard tonight that California is going is back in the power problem business. They're still in stage three, and they've got to pony up about I don't know half billion dollars or something to keep the lights on. There's power trouble out there, folks. So I'd like to talk to you about the radio you should own. I certainly, actually, I own two or three of them, the Super BayGen radio. This is a remarkable radio. It doesn't need any batteries. Don't need no stinking batteries, but it does have them because you can charge these batteries, rechargeable batteries, with oh, turning a crank on the side of the radio, a solar panel that's up on top of it. It draws no power when you use it. It receives, get this, AM, FM, shortwave. It's got a white LED light that is actually is a little place where in the radio it comes out, and you can operate the light on solar power or on a crank or on what's stored in the batteries. I mean, this thing is an amazing radio. It gets ten bands of shortwave. Get light and good light. You get a radio that operates on free energy. Free energy, the sun. You're cranking. I suppose you need a steak every now and then to crank, but I mean otherwise it's free, right? So you've got backup after backup, all in one radio. They're on sale right now. You're saving $50 if you pay attention to this ad. It's $99.95, $99.95, and your radio is off the grid, baby. Call the C. Crane Company in the morning and get one on the way. It just flat makes sense. 1-800-522-8863. That's 1-800-522-8863. Beginning now at 6:30 in the morning, Pacific time. They're getting up early.
 
 [00:32:46] Art Bell:  
-I really like the way that commercial begins. How would you like to look better naked? So how's it been going, huh? I mean, every now and then your friends say, you know, you really look like crap lately, naked. I don't know. Anyway, I guess we all would like to look better. Nationally, a Palestinian driver, who a friend said was upset about all the weeks of Mideast violence, rammed his bus into a packed bus stop Wednesday, killing seven Israeli soldiers and a civilian. Now let's get this straight. He was upset about violence, so to protest, he rammed his bus into Israeli soldiers and civilians. Sure, makes sense. A defense secretary, Rumsfeld, chastised Russia on Wednesday for contributing to the spread of missile technologies to nations hostile United States. That's great. The submarine that hit the Japanese ship, an admiral investigating the U.S. submarine collision with a Japanese fishing boat, is considering a line of inquiry that could lead to criminal charges against the sub's captain or members of the crew. And that's for putting civilians at the helm. And then the nation's top TV executives, responding to a congressional inquiry, which probably scared the hell out of them, into election night mistakes, promise change. The heads of ABC, NBC, CBS, CNN, and Fox News all were there. Promising it'll be a different kind of election day next time. I wonder if they'll overcompensate, and you know we'll get election results like two days later. Well, we're finally ready to call Florida. Speaking of Florida, somebody sent me just one short sentence of a note about the skunky photographs on the website. It just says, " Note a skunky Poland, very obviously a South Florida Chad eater." News on Mir. As you know, they're going to bring Mir down now. I bet been wondering what are the odds, right? I certainly have, and I've got a story here that tells you just what they are. Filed February 15 in the French press. Why we don't get that here? I have no idea. This comes from France. The chance that Russia's decrepit space station Mir could crash to Earth when it is nudged out of orbit is as high as, get this, it's according to a Russian space official, one in thirty-three. As said, Vladimir Solovyov, any technical equipment can fail any time. We put the risk at two to three percent. However, he hastened to add, right now everything is fine on board the station. We have permanent contact with Mir. Russia has accepted offers of NASA and the European Space Agency to compute the decaying orbit of Mir when the time comes to push it down into the atmosphere with mortal rocket blasts from the attached Progress supply ship. Said Mr. Solovyov, the operation taking Mir out of orbit, burning as much as 135 tons of its mass off as it burns back into the atmosphere, tracking it what is said to be its final point of impact in the ocean south of Australia would take two or three days. In other words, they're not going to do it all at once. It's going to kind slip into the atmosphere. They're going to burn as much up before impact. The progress craft is to begin maneuvering Mir into a lower orbit late this month. Then they think the final impact is expected early next month. The reentry phase itself, once it begins, according to Mister Solovyov, said it would take about 15 minutes. Space experts have warned that if anything were to go wrong during the operation, sections that you know some don't burn up properly, that it could might land on land. Several nations, notably Japan, have voiced concern. Now you know they're bringing it down because there've been accidents on Mir, and you know people who have been up on Mir, as its occupants have said. But at times they're in more or less mortal terror over what goes on in Mir. So it'll be interesting to see it come down. There's going to be an aircraft, of course. It's going to fly, and it's been chartered by people who have money to do that kind of thing, and watch Mir come down. So they'll get the best view of it. Hopefully, not too good. Now let's see what else is going on. Mad cow disease. I am starting to get so damn much stuff on mad cow disease. Of course, we have a show from Sandy, Utah, Art, I've been watching the mad cow situation for several years now. People don't realize how serious it really is. When Europeans realized what they had in their hands, they killed their animals, mixed them into animal feed. Brilliant, huh? This feed was sent worldwide. Mad cow disease says Leoni is now everywhere. Chickens and pigs have been eating the feed, as have deer and elk. When they come down in the winter, mad cow disease is caused by a prion or protein which can't be destroyed by normal means. It's true. Actually, I think it's not even if you burn a carcass, you don't destroy a prion. Out of shape thing, protein, whatever it is, it takes I understand about twelve hundred degrees of heat to destroy it. Now think about that. So do you really want to be burning carcasses? No, probably not. And then I got this today. Mad bee disease. That's right, mad bee disease hits French honey harvest. Millions of French honeybees suffering from mad bee disease are becoming so disoriented, they're unable to find their way back to their hives, a dramatic drop in honey production. Honeybees will die within hours. They've got fast little systems, don't they? If they cannot find their way home, only bees collecting nectar from sunflowers appear to be affected thus far. Environmentalists are pointing the finger at a systemic pesticide. Yesterday, the government ordered a two-year extension of a ban on using that pesticide on sunflower seeds to allow more study of its impact on bees. So, we've got some sort of mad bee disease. Now, the following I'm going to read to you, but I certainly don't warrant that it's true. Somebody up in the area is going to have to tell me. I have no idea whether this is true. It sounds written, as though it's true, and that doesn't mean it is. It's entitled " Strange Doings in Tacoma." Art had a bit of intrigue here in Tacoma recently. There was an incident recently in a local bank where a well-dressed middle-aged man walked into the lobby and, while waiting in line for a teller, started to severely hemorrhage. Other customers, even the bank employees, were so scared they moved away from the man. Just watched as he bled out, blood coming from his eyes, nose, mouth, you know, everywhere in huge amounts. What was really strange was that he remained on his feet while he bled out for almost five Finally, collapsing on the floor, where he died in his own blood. Bank security cameras captured the whole thing on tape. Healthcare professionals have absolutely no idea what would cause something like this to happen. Some form, apparently, of hemorrhagic fever was initially suspected, but they don't think that's what it is. Well, if this is a true story, big if, then I don't know what else it would be. Only hemorrhagic fever causes that sort of thing, doesn't it? And then this headline: Dying geese puzzle biologists. Hundreds of Atlantic brant geese began turning up dead Edwin B. Forsythe National Wildlife Refuge last November, and not all died quietly. Some fell from the sky in mid-flight, stricken by a mysterious ailment whose origin continues to stump wildlife biologists and disease experts alike. One motorist reported seeing a bird drop suddenly from above, floundering in its path before crashing into a guardrail. The carcasses of others were found in the sprawling wildlife refuge outside Atlantic City and on the beaches of the neighboring island of Brigantine. The die-off is indeed puzzling. The dead geese appear perfectly healthy otherwise, plenty of body fat, no signs of trauma. Lab examinations show no evidence of West Nile virus, cholera, pesticide poisoning, or any other common killer of waterfowl. And I worry when I read stories like this. I, you know, I think we all ought to worry. We keep hearing about die-offs, about animals that begin to be predators of animals they have never been predators of before. Things are changing out there, folks. Here's another one for you. We might know about this: a bizarre goo that began washing up on Pensacola has scientists with the Florida Department of Environmental Protection looking to their federal counterparts for help. The goo, which is now being reported as far east as Fort Walton Beach and as far west as Alabama, is washing up foamy and slimy, and then drying in the sand as a dark crust. Oh, wonderful! Coming from our sea, scientists with the Florida Department of Environmental Protection have run several tests on the mysterious substance, but still have not the slightest idea what it is. They planned to ask the local federal environmental protection agency lab to help solve the mystery today. Spokesperson said to spread that far makes me think it's a natural occurrence. But he didn't. But it didn't react to any of the tests, so they have no idea what this is. No idea. He doesn't think it's dangerous, but just in case, mind you, he has asked people on the beach to avoid it anyway. Now, what would be your inclination? Would you avoid it? You go to the beach, and there, instead of the wonderfully crystalline crashing waves coming ashore, You find something gooey, foamy, slimy that dries in the sand as a dark crust. Oh well, let's just go surf a little bit, shall we? Hey, maybe I'll include Area 51. Let me include Area 51 in the calls that I'll take tonight. Area 51. Anybody working, past or present, at Area 51 is allowed to call. Listen to this, Dear Art. My wife and I used to drive team in a semi, pulling loads for the Department of Defense and the DOE. We picked up a load for DOE, hauling a ram load, whatever that is, to the Nevada test site. I dropped my wife and two pugs off at a hotel in Vegas, as only one person can go inside the site, and there are no pets allowed. So I exited off US 95, drove five miles to the main gate, greeted by a host of warning signs along the way. Oh yes, they have a lot of warning signs up there, warning of the incarceration, bullets that could enter your body. You know, that's they have a lot of warning signs. Anyway, this guy's going in to Area 51 legally. He says I parked my rig and walked inside to check in with the guards. After I was issued a badge, I was given a map. On it were numbered grids, and most of the roads inside. I then drove the 38 miles to my assigned unloading area 31. And in parentheses, he puts unescorted. Yes, there was an Area 51 grid on the map, and he ends it with kind of a taunting. Saw very interesting things. Oh, I'd like to talk to this man. This is an 18-wheeler, you know, who actually had authorization drive all the way into areas, well, not fifty one, but into that area adjacent to fifty one, thirty eight miles. That's a long ways in. Closest any of us can get, really, we believe, is the mailbox. Not past that, but he got to go thirty eight miles in. What do you think he saw? Now we can only wonder. All right, well I've got kind of a treat coming up for you after we do the news at the top of the hour. Now, before we begin our open line calls, which will encompass much, I've got a very well-credentialed scientist who's going to talk to us a little bit about MRI. And it's kind of interesting because she thinks that seeing entities or apparitions around an MRI machine. Well, let's put it this way: she's not so surprised. Now, she's got a hell of a background, a heavyweight. Degrees from Boston University, UCLA, University of Southern California, has been a member of three Nobel Prize-winning research teams, including the Salk Institute, Tulane University Medical School. That's pretty heavy stuff. And she's not surprised that entities are seen near an MRI. Surprisingly, she has granted us an interview. Linda Honor, Doctor Linda Honor, is going to talk to us here shortly. Right after the news, and then I'm going to read you a couple of faxes that I got from people who also have extensive experience with MRI. It just all hit me. I know about electromagnetic fields and their effect on human beings, or at least I know something about it. And so when I got that original call, it was like a light bulb went on, and I went, " Aha! Gigantic electromagnetic fields, seeing things that may be around us all the time, or you could argue, affecting the human brain causing us to see things one way or the other certainly is as is going to be the next segment. Then open lines, so get ready from the high desert. This is Coast to Coast AM.
+I really like the way that commercial begins. How would you like to look better naked? So how's it been going, huh? I mean, every now and then your friends say, you know, you really look like crap lately, naked. I don't know. Anyway, I guess we all would like to look better. Nationally, a Palestinian driver, who a friend said was upset about all the weeks of Mideast violence, rammed his bus into a packed bus stop Wednesday, killing seven Israeli soldiers and a civilian. Now let's get this straight. He was upset about violence, so to protest, he rammed his bus into Israeli soldiers and civilians. Sure, makes sense. A defense secretary, Rumsfeld, chastised Russia on Wednesday for contributing to the spread of missile technologies to nations hostile to the United States. That's great. The submarine that hit the Japanese ship, an admiral investigating the U.S. submarine collision with a Japanese fishing boat, is considering a line of inquiry that could lead to criminal charges against the sub's captain or members of the crew. And that's for putting civilians at the helm. And then the nation's top TV executives, responding to a congressional inquiry, which probably scared the hell out of them, into election night mistakes, promise change. The heads of ABC, NBC, CBS, CNN, and Fox News all were there. Promising it'll be a different kind of election day next time. I wonder if they'll overcompensate, and you know we'll get election results like two days later. Well, we're finally ready to call Florida. Speaking of Florida, somebody sent me just one short sentence of a note about the skunk ape photographs on the website. It just says, "Note, a skunk ape: very obviously a South Florida Chad eater." News on Mir. As you know, they're going to bring Mir down now. I bet you've been wondering what are the odds, right? I certainly have, and I've got a story here that tells you just what they are. Filed February 15 in the French press. Why we don't get that here? I have no idea. This comes from France. The chance that Russia's decrepit space station Mir could crash to Earth when it is nudged out of orbit is as high as, get this, it's according to a Russian space official, one in thirty-three. As said, Vladimir Solovyov, any technical equipment can fail any time. We put the risk at 2% to 3%. However, he hastened to add, right now everything is fine on board the station. We have permanent contact with Mir. Russia has accepted offers of NASA and the European Space Agency to compute the decaying orbit of Mir when the time comes to push it down into the atmosphere with mortal rocket blasts from the attached Progress supply ship. Said Mr. Solovyov, the operation taking Mir out of orbit, burning as much as 135 tons of its mass off as it burns back into the atmosphere, tracking it what is said to be its final point of impact in the ocean south of Australia would take two or three days. In other words, they're not going to do it all at once. It's going to kind slip into the atmosphere. They're going to burn as much up before impact. The progress craft is to begin maneuvering Mir into a lower orbit late this month. Then they think the final impact is expected early next month. The reentry phase itself, once it begins, according to Mister Solovyov, said it would take about 15 minutes. Space experts have warned that if anything were to go wrong during the operation, sections that you know some don't burn up properly, that it could might land on land. Several nations, notably Japan, have voiced concern. Now you know they're bringing it down because there've been accidents on Mir, and you know people who have been up on Mir, as its occupants have said. But at times they're in more or less mortal terror over what goes on in Mir. So it'll be interesting to see it come down. There's going to be an aircraft, of course. It's going to fly, and it's been chartered by people who have money to do that kind of thing, and watch Mir come down. So they'll get the best view of it. Hopefully, not too good. Now let's see what else is going on. Mad cow disease. I am starting to get so damn much stuff on mad cow disease. Of course, we have a show scheduled. But from Sandy, Utah, Art, I've been watching the mad cow situation for several years now. People don't realize how serious it really is. When Europeans realized what they had in their hands, they killed their animals, mixed them into animal feed. Brilliant, huh? This feed was sent worldwide. Mad cow disease says Leoni is now everywhere. Chickens and pigs have been eating the feed, as have deer and elk. When they come down in the winter, mad cow disease is caused by a prion or protein which can't be destroyed by normal means. It's true. Actually, I think it's not even if you burn a carcass, you don't destroy a prion. Out of shape thing, protein, whatever it is, it takes I understand about 1,200 degrees of heat to destroy it. Now think about that. So do you really want to be burning carcasses? No, probably not. And then I got this today. Mad bee disease. That's right, mad bee disease hits French honey harvest. Millions of French honeybees suffering from mad bee disease are becoming so disoriented, they're unable to find their way back to their hives, a dramatic drop in honey production. Honeybees will die within hours. They've got fast little systems, don't they? If they cannot find their way home, only bees collecting nectar from sunflowers appear to be affected thus far. Environmentalists are pointing the finger at a systemic pesticide. Yesterday, the government ordered a two-year extension of a ban on using that pesticide on sunflower seeds to allow more study of its impact on bees. So, we've got some sort of mad bee disease. Now, the following I'm going to read to you, but I certainly don't warrant that it's true. Somebody up in the area is going to have to tell me. I have no idea whether this is true. It sounds written, as though it's true, and that doesn't mean it is. It's entitled "Strange Doings in Tacoma." Art had a bit of intrigue here in Tacoma recently. There was an incident recently in a local bank where a well-dressed middle-aged man walked into the lobby and, while waiting in line for a teller, started to severely hemorrhage. Other customers, even the bank employees, were so scared they moved away from the man. Just watched as he bled out, blood coming from his eyes, nose, mouth, you know, everywhere in huge amounts. What was really strange was that he remained on his feet while he bled out for almost five minutes, finally collapsing on the floor, where he died in his own blood. Bank security cameras captured the whole thing on tape. Healthcare professionals have absolutely no idea what would cause something like this to happen. Some form, apparently, of hemorrhagic fever was initially suspected, but they don't think that's what it is. Well, if this is a true story, big if, then I don't know what else it would be. Only hemorrhagic fever causes that sort of thing, doesn't it? And then this headline: Dying geese puzzle biologists. Hundreds of Atlantic brant geese began turning up dead in the Edwin B. Forsythe National Wildlife Refuge last November, and not all died quietly. Some fell from the sky in mid-flight, stricken by a mysterious ailment whose origin continues to stump wildlife biologists and disease experts alike. One motorist reported seeing a bird drop suddenly from above, floundering in its path before crashing into a guardrail. The carcasses of others were found in the sprawling wildlife refuge outside Atlantic City and on the beaches of the neighboring island of Brigantine. The die-off is indeed puzzling. The dead geese appear perfectly healthy otherwise, plenty of body fat, no signs of trauma. Lab examinations show no evidence of West Nile virus, cholera, pesticide poisoning, or any other common killer of waterfowl. And I worry when I read stories like this. I, you know, I think we all ought to worry. We keep hearing about die-offs, about animals that begin to be predators of animals they have never been predators of before. Things are changing out there, folks. Here's another one for you. We might know about this: a bizarre goo that began washing up on Pensacola Beach late last week has scientists with the Florida Department of Environmental Protection looking to their federal counterparts for help. The goo, which is now being reported as far east as Fort Walton Beach and as far west as Alabama, is washing up foamy and slimy, and then drying in the sand as a dark crust. Oh, wonderful! Coming from our sea, scientists with the Florida Department of Environmental Protection have run several tests on the mysterious substance, but still have not the slightest idea what it is. They planned to ask the local federal environmental protection agency lab to help solve the mystery today. A DEP spokesperson said to spread that far makes me think it's a natural occurrence. But he didn't. But it didn't react to any of the tests, so they have no idea what this is. No idea. He doesn't think it's dangerous, but just in case, mind you, he has asked people on the beach to avoid it anyway. Now, what would be your inclination? Would you avoid it? You go to the beach, and there, instead of the wonderfully crystalline crashing waves coming ashore, You find something gooey, foamy, slimy that dries in the sand as a dark crust. Oh well, let's just go surf a little bit, shall we? Hey, maybe I'll include Area 51. Let me include Area 51 in the calls that I'll take tonight. Area 51. Anybody working, past or present, at Area 51 is allowed to call. Listen to this, Dear Art. My wife and I used to drive team in a semi, pulling loads for the Department of Defense and the DOE. We picked up a load for DOE, hauling a ram load, whatever that is, to the Nevada test site. I dropped my wife and two pugs off at a hotel in Vegas, as only one person can go inside the site, and there are no pets allowed. So I exited off US 95, drove five miles to the main gate, greeted by a host of warning signs along the way. Oh yes, they have a lot of warning signs up there, warning of the incarceration, bullets that could enter your body. You know, that's they have a lot of warning signs. Anyway, this guy's going in to Area 51 legally. He says I parked my rig and walked inside to check in with the guards. After I was issued a badge, I was given a map. On it were numbered grids, and most of the roads inside. I then drove the 38 miles to my assigned unloading area 31. And in parentheses, he puts unescorted. Yes, there was an Area 51 grid on the map, and he ends it with kind of a taunting. Saw very interesting things. Oh, I'd like to talk to this man. This is an 18-wheeler, you know, who actually had authorization drive all the way into areas, well, not 51, but into that area adjacent to 51, 38 miles. That's a long ways in. Closest any of us can get, really, we believe, is the mailbox. Not past that, but he got to go 38 miles in. What do you think he saw? Now we can only wonder. All right, well I've got kind of a treat coming up for you after we do the news at the top of the hour. Now, before we begin our open line calls, which will encompass much, I've got a very well-credentialed scientist who's going to talk to us a little bit about MRI. And it's kind of interesting because she thinks that seeing entities or apparitions around an MRI machine. Well, let's put it this way: she's not so surprised. Now, she's got a hell of a background, a heavyweight. Degrees from Boston University, UCLA, University of Southern California, has been a member of three Nobel Prize-winning research teams, including the Salk Institute, Tulane University Medical School. That's pretty heavy stuff. And she's not surprised that entities are seen near an MRI. Surprisingly, she has granted us an interview. Linda Honor, Doctor Linda Honor, is going to talk to us here shortly. Right after the news, and then I'm going to read you a couple of faxes that I got from people who also have extensive experience with MRI. It just all hit me. I know about electromagnetic fields and their effect on human beings, or at least I know something about it. And so when I got that original call, it was like a light bulb went on, and I went, "Aha!" Gigantic electromagnetic fields, seeing things that may be around us all the time, or you could argue, affecting the human brain causing us to see things one way or the other certainly is as is going to be the next segment. Then open lines, so get ready from the high desert. This is Coast to Coast AM.
 
 [00:52:07] Clarissa Douglas:  
-From ABC News, I'm Clarissa Douglas. He should have seen the ship. That's the commander of the Navy's Pacific Fleet, quoted in Thursday's Washington Post. The newspaper says Admiral Thomas Fargo told members of the Senate Armed Services Committee he didn't understand how the captain of the USS Greenville did not realize his sub was surfacing directly below a Japanese fishing trawler. Thursday's USA Today reports the sub had strayed two nautical miles outside its prescribed area off Hawaii when it rammed the fishing boat. Federal prosecutors in New York have begun a preliminary investigation into the Marc Rich presidential pardon to try to learn if there was any transfer of money in exchange for the pardon. New York Governor George Pataki talked about the issue at a GOP fundraiser in New York City Wednesday night. There are
+From ABC News, I'm Clarissa Douglas. He should have seen the ship. That's the commander of the Navy's Pacific Fleet, quoted in Thursday's Washington Post. The newspaper says Admiral Thomas Fargo told members of the Senate Armed Services Committee he didn't understand how the captain of the USS Greeneville did not realize his sub was surfacing directly below a Japanese fishing trawler. Thursday's USA Today reports the sub had strayed two nautical miles outside its prescribed area off Hawaii when it rammed the fishing boat. Federal prosecutors in New York have begun a preliminary investigation into the Marc Rich presidential pardon to try to learn if there was any transfer of money in exchange for the pardon. New York Governor George Pataki talked about the issue at a GOP fundraiser in New York City Wednesday night.
 
 [00:52:52] George Pataki:  
-Concerns raised by the pardon, how it was done, and the appropriateness of someone who fled and was a fugitive from justice being pardoned. So I think it's appropriate that the U.S. Attorney is going to conduct an investigation. President
+There are concerns raised by the pardon, how it was done, and the appropriateness of someone who fled and was a fugitive from justice being pardoned. So I think it's appropriate that the U.S. Attorney is going to conduct an investigation.
 
 [00:53:06] Clarissa Douglas:  
-Clinton issued a statement. A former President Clinton issued a statement denying any wrongdoing and promised to cooperate with any appropriate inquiry, as he termed it. TV network executives called on the congressional carpet Wednesday over the mistaken projections on election night, promised to be more careful with the next election. But Associated Press president and CEO Louis Boccardi challenged the House committee.
+President Clinton issued a statement. A former President Clinton issued a statement denying any wrongdoing and promised to cooperate with any appropriate inquiry, as he termed it. TV network executives called on the congressional carpet Wednesday over the mistaken projections on election night, promised to be more careful with the next election. But Associated Press president and CEO Louis Boccardi challenged the House committee.
 
 [00:53:28] Louis Boccardi:  
 We believe that such an official government inquiry into essentially editorial matters, summoning the people who sit here, is inconsistent with the First Amendment values that are fundamental to our society.
@@ -203,22 +203,22 @@ Californians are once again warned about the possibility of rolling blackouts.
 Every knowledgeable and informed participant in California's electricity industry expects the situation to get worse before it gets better.
 
 [00:53:54] Clarissa Douglas:  
-That's Gil Alexander with Southern California Edison. You are listening
+That's Gil Alexander with Southern California Edison. You are listening to ABC News.
 
 [00:55:00] Art Bell:  
-And she was absolutely serious, and she said, " There's no way that I could tell my coworkers what I've been seeing, or that I would tell them what I've been seeing." And that began kind of an odyssey. A light bulb went off for me, and I said, " Oh my God! Of course, the Philadelphia experiments. Remember, large electromagnetic fields, right? Large electromagnetic fields. Remember now, when ghosts are seen, what do the investigators do in with magnetometers to look for electromagnetic anomaly? Right. So the light bulb went off, and I went, " Boy, of course!" And then I began to get some emails from some of you about yeah some of you working near MRI machines. Remarkable emails. I'll read them here in a little while. But basically tonight we're going to have open lines with one short exception coming up. And our when we do get to the open lines part of this show, I'm going to be looking for those of you who have had experience near MRI machines or other large electromagnetic fields, and have seen things, entities. That's what I'm going to be looking for. And also, at the same time, matter of fact, let me add Area 51. We're going to just open it up to everything, including the following. Guess I shouldn't say everything, including the following: strange encounters of the time kind, strange encounters of the fourth kind, or that would be close encounters, abductions, actually, of dimensional experiences, and of anybody with knowledge of Area 51, like the truck driver that I read the email from a little while ago, who drove 38 miles into the area. Should call me right away. But coming up in a moment, a very brave doctor Linda Honor. I'll tell you all about her in a moment because she has a word or two to say to you about MRI.
+And she was absolutely serious, and she said, "There's no way that I could tell my coworkers what I've been seeing, or that I would tell them what I've been seeing." And that began kind of an odyssey. A light bulb went off for me, and I said, "Oh my God! Of course, the Philadelphia experiments." Remember, large electromagnetic fields, right? Large electromagnetic fields. Remember now, when ghosts are seen, what do the investigators do in with magnetometers to look for electromagnetic anomaly? Right. So the light bulb went off, and I went, "Boy, of course!" And then I began to get some emails from some of you about yeah some of you working near MRI machines. Remarkable emails. I'll read them here in a little while. But basically tonight we're going to have open lines with one short exception coming up. And our when we do get to the open lines part of this show, I'm going to be looking for those of you who have had experience near MRI machines or other large electromagnetic fields, and have seen things, entities. That's what I'm going to be looking for. And also, at the same time, matter of fact, let me add Area 51. We're going to just open it up to everything, including the following. Guess I shouldn't say everything, including the following: strange encounters of the time kind, strange encounters of the fourth kind, or that would be close encounters, abductions, actually, of dimensional experiences, and of anybody with knowledge of Area 51, like the truck driver that I read the email from a little while ago, who drove 38 miles into the area. He should call me right away. But coming up in a moment, a very brave doctor Linda Honor. I'll tell you all about her in a moment because she has a word or two to say to you about MRI.
 
 [01:00:04] Art Bell:  
-All right, here we go. This is the fax that I received that began it all. Dear Mr. Bell, I am faxing a copy of my MRI letter of concern, which was published in the professional journal Hospital Practice. This letter provides evidence for a physiological compromise. Physiological-that's physical compromise-on three levels in people who have had exposure to the MRI. This scientifically documented physiological compromise includes molecular binding problems at the level of the receptor, genetic damage which may not become immediately apparent and may remain latent for a generation or more, and cellular proliferation which may result in tumor development. In addition, several years ago, I submitted an additional statement of further concern, which was accepted for publication by Gwen Wyckoff, who was the editor in chief of Perceptions Magazine. However, immediately prior to publication, I decided to withdraw the article because I felt the general public was not ready to hear what I had to say. Wyckoff graciously agreed to my withdrawal request. In that statement, I suggested that because MRI functions by means of magnetic fields, and because we are electromagnetic energy fields, spirits or souls. Not exposure to the artificially induced magnetic fields, which are generated by the MRI, may compromise the integrity of our inherent electromagnetic energy systems. In other words, our souls. I hope this information will be helpful for your scheduled program this evening on MRIs and the perception of ghostly entities. As I explained when I called into your program several years ago, I didn't know that. In response to a question posed by another caller as to whether the MRI had anything in common with the Philadelphia experiment, the MRI and the Philadelphia experiment use similar technologies. As a result, the experiences of MRI technicians to experience transdimensional entities when in close proximity to a functional MRI is not at all surprising. In parentheses, to me, it might be helpful to your show to know that I'm a behavioral neuroscientist, psychologist, am a university professor, medical research scientist, and clinical psychotherapist with degrees from Get this, folks, Boston University, UCLA, and the University of Southern California. I have previously been a member of three Nobel Prize-winning research teams, including the Salk Institute and Tulane University Medical School. Have conducted related research in the laboratories of other renowned scientists such as Dr. Jonas Salk, and I have recently been named as an outstanding scientist of the 20th century in Europe, among other recognitions. I hope this enclosed information may be helpful for your understanding of MRI and may serve as a referential foundation for your program on MRI-related experiences, which is scheduled to air this evening. Now, I would never have expected somebody this credentialed to come forward and talk about anything like this in a million years, and yet here is Dr. Linda Honor. Hi, Doctor.
+All right, here we go. This is the fax that I received that began it all. Dear Mr. Bell, I am faxing a copy of my MRI letter of concern, which was published in the professional journal Hospital Practice. This letter provides evidence for a physiological compromise. Physiological-that's physical compromise-on three levels in people who have had exposure to the MRI. This scientifically documented physiological compromise includes molecular binding problems at the level of the receptor, genetic damage which may not become immediately apparent and may remain latent for a generation or more, and cellular proliferation which may result in tumor development. In addition, several years ago, I submitted an additional statement of further concern, which was accepted for publication by Gwen Wyckoff, who was the editor in chief of Perceptions Magazine. However, immediately prior to publication, I decided to withdraw the article because I felt the general public was not ready to hear what I had to say. Wyckoff graciously agreed to my withdrawal request. In that statement, I suggested that because MRI functions by means of magnetic fields, and because we are electromagnetic energy fields, i.e., our spirits or souls, that exposure to the artificially induced magnetic fields, which are generated by the MRI, may compromise the integrity of our inherent electromagnetic energy systems. In other words, our souls. I hope this information will be helpful for your scheduled program this evening on MRIs and the perception of ghostly entities. As I explained when I called into your program several years ago, I didn't know that. In response to a question posed by another caller as to whether the MRI had anything in common with the Philadelphia experiment, the MRI and the Philadelphia experiment use similar technologies. As a result, the experiences of MRI technicians to experience transdimensional entities when in close proximity to a functional MRI is not at all surprising. In parentheses, to me, it might be helpful to your show to know that I'm a behavioral neuroscientist, psychologist, am a university professor, medical research scientist, and clinical psychotherapist with degrees from Get this, folks, Boston University, UCLA, and the University of Southern California. I have previously been a member of three Nobel Prize-winning research teams, including the Salk Institute and Tulane University Medical School. Have conducted related research in the laboratories of other renowned scientists such as Dr. Jonas Salk, and I have recently been named as an outstanding scientist of the 20th century in Europe, among other recognitions. I hope this enclosed information may be helpful for your understanding of MRI and may serve as a referential foundation for your program on MRI-related experiences, which is scheduled to air this evening. Now, I would never have expected somebody this credentialed to come forward and talk about anything like this in a million years, and yet here is Dr. Linda Honor. Hi, Doctor.
 
 [01:03:40] Linda Honor:  
 Hello, Mr. Bell. So very nice to talk with you this evening.
 
 [01:03:42] Art Bell:  
-Well, I'm surprised to be talking to you, Doctor, and I should tell the audience that when I did call you after I got this, you certainly did not intend to go on the air, and I asked you to, and you paused and said, " Well, I have career considerations, and I bet you do." Yeah. Ah, that-that was a short little laugh. So we're serious, concerned. Doctor, have you heard stories yourself about unusual occurrences near MRI operating machines?
+Well, I'm surprised to be talking to you, Doctor, and I should tell the audience that when I did call you after I got this, you certainly did not intend to go on the air, and I asked you to, and you paused and said, "Well, I have career considerations, and I bet you do." Yeah. Ah, that-that was a short little laugh. So we're serious, concerned. Doctor, have you heard stories yourself about unusual occurrences near MRI operating machines?
 
 [01:04:20] Linda Honor:  
-Yes, I've heard a number of stories, and I think that's one of the reasons why I wrote this letter of concern that was published in Hospital Practice. One of the major concerns that I had initially was simply that people who would have head MRIs, because I'm a brain, I was especially interested in head MRIs. And those folks who had head MRIs would come off the machine talking about how they had a an out of it sensation, and they almost uniformly would describe it as an out of it sensation. They would talk about a dream like state that they felt they were in.
+Yes, I've heard a number of stories, and I think that's one of the reasons why I wrote this letter of concern that was published in Hospital Practice. One of the major concerns that I had initially was simply that people who would have head MRIs, because I'm a brain, I was especially interested in head MRIs. And those folks who had head MRIs would come off the machine talking about how they had a an out of it sensation, and they almost uniformly would describe it as an out of it sensation. They would talk about a dreamlike state that they felt they were in.
 
 [01:04:58] Art Bell:  
 Really?
@@ -227,7 +227,7 @@ Really?
 Yes.
 
 [01:04:59] Art Bell:  
-Do do technicians when they're going to do a brain MRI warn people of that possible side effect? Do they ever say anything about it?
+Do technicians when they're going to do a brain MRI warn people of that possible side effect? Do they ever say anything about it?
 
 [01:05:09] Linda Honor:  
 Not that I know of.
@@ -236,7 +236,7 @@ Not that I know of.
 Well, that's interesting.
 
 [01:05:14] Linda Honor:  
-In counterpoint, matter of fact, to my knowledge, the general medical community seems to feel that the MRI is very safe.
+In counterpoint, as a matter of fact, to my knowledge, the general medical community seems to feel that the MRI is very safe.
 
 [01:05:23] Art Bell:  
 Well, I'm sure, and I want to be careful here. I've also had an MRI myself. No strange experiences during it, and I found out what was wrong with my back. So it has obvious good applications. I'm not ripping MRI apart in any way here.
@@ -251,7 +251,7 @@ We will get into sort of a physiological aspect of it here in a moment, but you 
 Yes.
 
 [01:06:25] Art Bell:  
-And I have, I tell you, I have these messages from people who have seen these entities and strange shapes and all the rest of it. One can imagine one of two possibilities, I suppose, right? That the MRI is inducing hallucinations because we are electromagnetic beings. So that's a lot of electromagnetic energy pouring into our heads. Or one might imagine that it's possible that the MRI machine is actually allowing a little glimpse of what might be around us all the time.
+And I have, I tell you, I have these messages from people who have seen these entities and strange shapes and all the rest of it. One can imagine one of two possibilities, I suppose, right? That the MRI is inducing hallucinations because we are electromagnetic beings. So that's a whole lot of electromagnetic energy pouring into our heads. Or one might imagine that it's possible that the MRI machine is actually allowing a little glimpse of what might be around us all the time.
 
 [01:07:01] Linda Honor:  
 Or a third possibility might be that in fact there might be a dissociation of the electromagnetic energy system of the person who's on the machine.
@@ -260,10 +260,10 @@ Or a third possibility might be that in fact there might be a dissociation of th
 Is that that sounded like the first one? Repeat that, please.
 
 [01:07:18] Linda Honor:  
-Dissociation of the person who is actually being tested on the machine. So it might not be the same thing someone having a, I think you called it a hallucination. I'm not sure that is a magnetic field.
+Dissociation of the person who is actually being tested on the machine. So it might not be the same thing as perhaps someone having a, I think you called it a hallucination. I'm not sure that is a magnetic field.
 
 [01:07:38] Art Bell:  
-Yeah, that that was a word. Visions.
+Yeah, that was a word. Visions.
 
 [01:07:41] Linda Honor:  
 I'm talking about something that might be very real, rather than a hallucination per se. As a psychotherapist, I think of a hallucination as a sensory event that may not be consistent with something of this reality.
@@ -281,7 +281,7 @@ You believe we have souls?
 Well, I think that's consistent with a lot of the religious perspectives and Far Eastern traditions. They call it the etheric in the Far Eastern soul here.
 
 [01:08:14] Art Bell:  
-Yes, we know that we are electromagnetic beings, then would it make sense, or does it make sense to you that our souls are electromagnetic, at least to some degree?
+Yes, since we know that we are electromagnetic beings, then would it make sense, or does it make sense to you that our souls are electromagnetic, at least to some degree?
 
 [01:08:28] Linda Honor:  
 Well, in fact, we can measure them, and that's what electroencephalography is.
@@ -296,7 +296,7 @@ We can measure the electromagnetic energies that are associated with the life fo
 Ah, that's really interesting. When you look at a person's body, is there any area of the body? This is a dumb layman question. Where you measure more electromagnetic radiation than other parts of the body?
 
 [01:08:59] Linda Honor:  
-To the it's consistent all the way around. Although, perhaps in the Far Eastern tradition, they might talk about chakras and that sort of thing. So there might be some extra emanations in those areas.
+To the best of my knowledge, it's consistent all the way around. Although, perhaps in the Far Eastern tradition, they might talk about chakras and that sort of thing. So there might be some extra emanations in those areas.
 
 [01:09:15] Art Bell:  
 Huh. Absolutely fascinating. Has anybody done, to your knowledge, a definitive study of side effects observed with MRI?
@@ -308,7 +308,7 @@ No, not as of this particular juncture in time. And it's my understanding becaus
 Yeah, lots of funding problems. Right. All right. Let me ask you about the physiological effects that you are concerned about. Obviously, without studies, we don't know anything for certain. But what concerns do you have?
 
 [01:09:50] Linda Honor:  
-Well, the concerns that I have actually been tested with rats and mice. And in my letter of concern that appeared in Hospital Practice, I documented. Well, I submitted with my letter of concern over 40 references of scientists who had investigated the effects of electromagnetic energies, induced electromagnetic fields on physiological systems. And the three things that they repeatedly reported were, as you had alluded to earlier in the letter that I had faxed to you, first chemical compromise, that there seems to be a misshaping of the molecules, so that the molecules don't fit appropriately into the receptors. Now, it would seem that because molecules are charged entities, that this these electromagnetic fields are I'm sorry, these magnetic fields would induce a stretching of the molecule, and then those molecules would not necessarily fit into the receptors. But then at the same time, the receptors are also molecules, and in many instances, the molecules may be peptides, which are little proteins, and the receptors are also peptides, which are little proteins, and so these don't seem to mesh anymore. There isn't that lock and key fit, which is very simplistic, but it gives an idea.
+Well, the concerns that I have actually been tested with rats and mice. And in my letter of concern that appeared in Hospital Practice, I documented. Well, I submitted with my letter of concern over 40 references of scientists who had investigated the effects of electromagnetic energies, induced electromagnetic fields on physiological systems. And the three things that they repeatedly reported were, as you had alluded to earlier in the letter that I had faxed to you, first one being chemical compromise, that there seems to be a misshaping of the molecules, so that the molecules don't fit appropriately into the receptors. Now, it would seem that because molecules are charged entities, that this these electromagnetic fields are I'm sorry, these magnetic fields would induce a stretching of the molecule, and then those molecules would not necessarily fit into the receptors. But then at the same time, the receptors are also molecules, and in many instances, the molecules may be peptides, which are little proteins, and the receptors are also peptides, which are little proteins, and so these don't seem to mesh anymore. There isn't that lock and key fit, which is very simplistic, but it gives an idea.
 
 [01:11:25] Art Bell:  
 Mm-hmm. And then you're suggesting that the effects, whatever they might be, might not show up until a generation later.
@@ -320,10 +320,10 @@ Well, especially with the genetic, any genetic compromise that may possibly come
 Can you discuss at all the temporal lobe of the brain and its role in perhaps paranormal and/or religious experiences.
 
 [01:12:49] Linda Honor:  
-Well, I think what I've seen in the literature is some work that's been done in a variety of universities and think tanks, where they're looking at just this type of thing. Saint Lawrence University is perhaps one of them, and it seems as though they are able to induce near death type of experiences or other types of experiences that might be consistent with entities or what have you, whether at Saint Lawrence or elsewhere. And it would seem that perhaps they may have turned on a trigger effect. They may have induced a trigger effect that might spark. Can perceive this sort of thing. Certainly, the temporal lobe is associated with learning function, as well as it's part of the limbic system, and so that's associated with emotion. And so, when we start talking about manipulating that area of the brain, it would be very different, for instance, than the frontal lobe that would be more associated with higher order functioning, cognitive function, that sort of thing.
+Well, I think what I've seen in the literature is some work that's been done in a variety of universities and think tanks, where they're looking at just this type of thing. Saint Lawrence University is perhaps one of them, and it seems as though they are able to induce near death type of experiences or other types of experiences that might be consistent with entities or what have you, whether at Saint Lawrence or elsewhere. And it would seem that perhaps they may have turned on a trigger effect. They may have induced a trigger effect that might spark various mechanisms that can perceive this sort of thing. Certainly, the temporal lobe is associated with learning function, as well as it's part of the limbic system, and so that's associated with emotion. And so, when we start talking about manipulating that area of the brain, it would be very different, for instance, than the frontal lobe that would be more associated with higher order functioning, cognitive function, that sort of thing.
 
 [01:13:57] Art Bell:  
-Okay. Again, looking at least what I think are the two major possibilities: one that there's a physiological effect, and that's all it is, and the other that it's very real that the electromagnetic field is producing. See what may normally be all around us. Do you give equal credibility to both possibilities?
+Okay. Again, looking at least what I think are the two major possibilities: one that there's a physiological effect, and that's all it is, and the other that it's very real that the electromagnetic field is producing the ability to see what may normally be all around us. Do you give equal credibility to both possibilities?
 
 [01:14:29] Linda Honor:  
 I would suppose so. I think that that might be possible. Yeah.
@@ -341,7 +341,7 @@ And that's an important point to end on. Again, I don't want to in any way sugge
 Absolutely and certainly, if there's clear, definitive medical evidence that someone is in need of surgical procedure, then an MRI would very clearly provide the margins and the extent of tumor invasion.
 
 [01:15:30] Art Bell:  
-Yeah, it in other words, sure, it helps the surgeon. It might save your life, or it might even decide that you don't need surgery and keep you off the operating table when you would have gone on otherwise. So MRI is a very, very important thing, but it's also a really, thing-the effects that it causes.
+Yeah, it in other words, sure, it helps the surgeon. It might save your life, or it might even decide that you don't need surgery and keep you off the operating table when you would have gone on otherwise. So MRI is a very, very important thing, but it's also a really, really interesting thing-the effects that it causes.
 
 [01:15:47] Linda Honor:  
 There are risks, and I think that's the big point here. Is that as with any medical procedure, there are risks with MRI. It's not a safe procedure necessarily. It has some, you know, some potential problems that can result-the genetic compromise, the chemical compromise, and then also cellular proliferation.
@@ -362,13 +362,13 @@ My privilege. Thank you so much for inviting me.
 Take care, and good night. All right. Well, she certainly went out on a limb for us, didn't she? Said about as much as she could under the circumstances. I've got a couple of faxes that I want to read from people who work around MRIs and have heard stories, and then we're going to open the phone lines. And who knows what comes this night from the high desert in the dark? This is Coast to Coast AM.
 
 [01:21:53] Ross Mitchell:  
-Eight eight two five five. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Eight eight two five five. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:22:24] Art Bell:  
 Hey, listen to me very carefully. Thursday night on Fox, there's going to be special about whether we really went to the moon or not, whether the whole thing was fake. That's Thursday on Fox. I think it's about nine o'clock at night. I don't know. Check your local TV guide. That's something we might talk about, so you might want to take a look at that special Thursday night, Fox. Did we really go to the moon? All right, coming up in a moment. We're going to open it up, and it's a who knows what's going to happen kind of night. Looking for people with MRI experience, technicians, people who've had them and seen things, people around large electromagnetic fields in general, strange encounters of the time kind, close encounters of the fourth time. Dimensional encounters and Area 51 employees. So we're really throwing it open here for just about anything. We can open the lines, and that's what's coming directly ahead. So stay right where you are.
 
 [01:25:40] Art Bell:  
-Now hear this. Hi Art, I've been a regular listener and a fan for more than ten years. When you mentioned the experience of the CT tech and the entities seen when the magnets are active, it really got my attention. I've worked in the biomedical electronics field for more than twenty years and have heard little snippets of conversations concerning weird events that really frightened X-ray techs in CT and MRI rooms. About a year ago, while working at a large university medical school in the radiology department. A good friend told me he'd blown my mind after work. So we went to a cigar bar, and after about three stiff drinks, he told me the following story. While working for a major CT MRI manufacturer as an equipment trainer in 1995, he was testing a newly installed CT unit when a phantom device used to test penetration of imaging devices vanished from the room. No one else was around the room, so he was really confused by the event. So the next day, he bought a frozen whole chicken. The trick he learned years earlier at supermarket to use as a test object, while tuning the new CT scanner. He was working alone once again, but positioned so that he could watch the CT operate while he aligned and calibrated the scanner. He powered up the scanner and set the power level on low, then mid range, and then finally the highest level. He said, " The test subject, frozen chicken, slowly began to vanish over a five-second period." When he jokingly told some of his colleagues about it, they laughed at him. All except one older radiologist who invited him into his office and asked to hear the entire story. He said the radiologist told him that really shouldn't repeat the story, and that if he continued working in this field, he'd eventually see a lot stranger things than that. In fact, a lot of people transfer to another specialty or department because they are scared of the things they experience when working around high Tesla magnetic fields. I've known this guy for several years, and he's a serious, pragmatic type. And I believe the story to be true. And then, just one more. Let me throw this in. My wife works as an insurance adjuster, and frequently socializes with some of her business contacts. One night a few months back, she was having drinks with a group of people. Among this group was a radiologist who works for one of the largest hospitals here in Hawaii. Usually stoic and serious, this person became uncharacteristically drunk. Then, out of the blue, this person proceeded to tell everyone about the white apparitions that he or she would often see during MRIs and CAT scans. The radiologist spoke as if this were a confession. When asked about it a few days later, it was denied. It should also be noted, by the way, my wife is a huge skeptic, doesn't listen to your show. I asked her tonight, what are the chances of getting in to see an MRI? That's when she told me this story without any prior knowledge of what went on during your show last week. Strange how the caller last week was also from Hawaii. So you see why I'm now in search of any stories about this area or any of the others. So we've got a full open line night ahead of us. Let's see what we find. First time caller line, you're on the air. Good evening.
+Now hear this. Hi Art, I've been a regular listener and a fan for more than ten years. When you mentioned the experience of the CT tech and the entities seen when the magnets are active, it really got my attention. I've worked in the biomedical electronics field for more than twenty years and have heard little snippets of conversations concerning weird events that really frightened X-ray techs in CT and MRI rooms. About a year ago, while working at a large university medical school in the radiology department. A good friend told me he'd blown my mind after work. So we went to a cigar bar, and after about three stiff drinks, he told me the following story. While working for a major CT MRI manufacturer as an equipment trainer in 1995, he was testing a newly installed CT unit when a phantom device used to test penetration of imaging devices vanished from the room. No one else was around the room, so he was really confused by the event. So the next day, he bought a frozen whole chicken. The trick he learned years earlier at supermarket to use as a test object, while tuning the new CT scanner. He was working alone once again, but positioned so that he could watch the CT operate while he aligned and calibrated the scanner. He powered up the scanner and set the power level on low, then mid range, and then finally the highest level. He said, "The test subject, frozen chicken, slowly began to vanish over a five-second period." When he jokingly told some of his colleagues about it, they laughed at him. All except one older radiologist who invited him into his office and asked to hear the entire story. He said the radiologist told him that he really shouldn't repeat the story, and that if he continued working in this field, he'd eventually see a lot stranger things than that. In fact, a lot of people transfer to another specialty or department because they are scared of the things they experience when working around high Tesla magnetic fields. I've known this guy for several years, and he's a serious, pragmatic type. And I believe the story to be true. And then, just one more. Let me throw this in. My wife works as an insurance adjuster, and frequently socializes with some of her business contacts. One night a few months back, she was having drinks with a group of people. Among this group was a radiologist who works for one of the largest hospitals here in Hawaii. Usually stoic and serious, this person became uncharacteristically drunk. Then, out of the blue, this person proceeded to tell everyone about the white apparitions that he or she would often see during MRIs and CAT scans. The radiologist spoke as if this were a confession. When asked about it a few days later, it was denied. It should also be noted, by the way, my wife is a huge skeptic, doesn't listen to your show. I asked her tonight, what are the chances of getting in to see an MRI? That's when she told me this story without any prior knowledge of what went on during your show last week. Strange how the caller last week was also from Hawaii. So you see why I'm now in search of any stories about this area or any of the others. So we've got a full open line night ahead of us. Let's see what we find. First-time caller line, you're on the air. Good evening.
 
 [01:29:44] Caller 1:  
 Good evening, Art. How you doing?
@@ -383,7 +383,7 @@ I'm calling from Burbank, and first of all, real quick, welcome back to the airw
 Oh, well, thank you.
 
 [01:29:52] Caller 1:  
-I'm an RF technician. I've worked in broadcast and in the amateur radio field, And I've therefore been exposed to you know high levels of RF radiation, which is very much electromagnetic.
+I'm an RF technician. I've worked in broadcast and in the amateur radio field, and I've therefore been exposed to you know high levels of RF radiation, which is very much electromagnetic.
 
 [01:30:06] Art Bell:  
 Oh, me too, big time.
@@ -401,13 +401,13 @@ Yes, because it causes heating.
 Right.
 
 [01:30:30] Caller 1:  
-And I just wanted to introduce, not that I'm a skeptic, you know, I very much believe in a lot of stuff out there, but that might be one of the possibilities, you know, people are seeing things because of you know great amounts of pressure
+And I just wanted to introduce, not that I'm a skeptic, you know, I very much believe in a lot of stuff out there, but that might be one of the possibilities, you know, people are seeing things because of you know great amounts of pressure.
 
 [01:30:42] Art Bell:  
-That actually put more crudely, That's what it is. You're being cooked. Yeah, it's just like a microwave oven, and you can look down a piece of. I work with high-powered microwave in the cable industry for a long time, and you can make a mistake and look down a piece of waveguide, which is really dumb, and you can go blind.
+Actually, put more crudely, you're cooked. Really. That's what it is. You're being cooked. Yeah, it's just like a microwave oven, and you can look down a piece of. I work with high-powered microwave in the cable industry for a long time, and you can make a mistake and look down a piece of waveguide, which is really dumb, and you can go blind.
 
 [01:31:06] Caller 1:  
-Oh, and I know people have worked in the military that have dealt with megawatt radar installations. That if they didn't duck every time the beam went by, they would basically die because of you know instant cooking, basically. But yeah, the point I wanted to make was you know it's possible the physiological you know reactions could be because of that.
+Oh, and I know people who have worked in the military that have dealt with megawatt radar installations. That if they didn't duck every time the beam went by, they would basically die because of you know instant cooking, basically. But yeah, the point I wanted to make was you know it's possible the physiological you know reactions could be because of that.
 
 [01:31:25] Art Bell:  
 Well, it's possible, but being an RF guy, think about this: the Philadelphia experiment that ostensibly made a ship disappear. Now, what was involved there? Gigantic Tesla electromagnetic fields and rotating RF fields. So, I don't know. I would say either one are possible.
@@ -473,10 +473,10 @@ It's very eerie. Because he works in a radio studio, from what I what he told me
 Anti gravity using pulse microwave.
 
 [01:33:38] Caller 2 (Hollywood Bob):  
-Yeah, it's the same thing as they're working on anti gravity. What they use is a magnetic field that circles itself and it pulses it, and he actually points this microwave antenna at an object and it will float in the air, and he has it on videotape. That that
+Yeah, it's the same thing as they're working on anti gravity. What they use is a magnetic field that circles itself and it pulses it, and he actually points this microwave antenna at an object and it will float in the air, and he has it on videotape.
 
 [01:33:53] Art Bell:  
-I've got to see.
+That I've got to see.
 
 [01:33:55] Caller 2 (Hollywood Bob):  
 Yeah.
@@ -494,10 +494,10 @@ I may have seen the photographs you're talking about. Yeah. And it appeared to b
 Yeah. Even ice cream melts upside down. Did you see that?
 
 [01:34:22] Art Bell:  
-Ah, ice cream melts. Why wouldn't ice cream melt upside down normally?
+Ah, ice cream melts upside down. Why wouldn't ice cream melt upside down normally?
 
 [01:34:28] Caller 2 (Hollywood Bob):  
-Well, well, the ice cream is melted. Usually drips down when there's gravity. When there isn't any gravity.
+Well, well, the ice cream is melted. Usually drips down when there's gravity. When there isn't any gravity, it's floating.
 
 [01:34:32] Art Bell:  
 Oh, you're saying it drips up?
@@ -563,7 +563,7 @@ Yes, I have multiple sclerosis. I was diagnosed in 1983, and I have had MRIs reg
 Right, and you can't move. They don't let you move.
 
 [01:37:21] Caller 3 (Sparrow):  
-Well, yeah, I stayed there for a little bit, and then my mother had to help me leave the room and leave the hospital. I could feel my body off the table. It was most incredible experience. But since I've had so many, I have also had many, many strange things happening, including seeing an angel. I saw an entire herd of buffalo on a city.
+Well, yeah, I stayed there for a little bit, and then my mother had to help me leave the room and leave the hospital. I could feel my body raising off the table. It was most incredible experience. But since I've had so many, I have also had many, many strange things happening, including seeing an angel. I saw an entire herd of buffalo on a city-
 
 [01:37:53] Art Bell:  
 Wait, wait, before we get to the buffalo, let's stick with the angel for a second. How do you know what you saw was an angel?
@@ -611,7 +611,7 @@ A herd of buffalo.
 You said a herd of buffalo.
 
 [01:39:03] Caller 3 (Sparrow):  
-Illinois, where there have been no free roaming buffalo for a couple hundred years.
+A herd of buffalo on a city street in Illinois, where there have been no free-roaming buffalo for a couple hundred years.
 
 [01:39:10] Art Bell:  
 Now you saw these buffalo.
@@ -629,7 +629,7 @@ After, after, after effect. After effect. I've seen many things. After effects.
 That would get your attention. A whole herd of buffalo down modern street.
 
 [01:39:28] Caller 3 (Sparrow):  
-It was awesome, and I ran screaming to my boss and said, " Gotta come see this." Of course, she couldn't see anything. Wait till you see this herd of buffalo.
+It was awesome, and I ran screaming to my boss and said, "Gotta come see this." Of course, she couldn't see anything. Wait till you see this herd of buffalo.
 
 [01:39:39] Art Bell:  
 What Illinois town was this?
@@ -650,7 +650,7 @@ Yeah, but still, they're not running herds of buffalo. It's not a regular thing.
 No, and they were running and they were headed west. So now what in the world?
 
 [01:40:08] Art Bell:  
-And so you ran and got your friend and said, " Oh my God, check out the herd of buffalo!" And your friend said, " Sparrow."
+And so you ran and got your friend and said, "Oh my God, check out the herd of buffalo!" And your friend said, "Sparrow."
 
 [01:40:14] Caller 3 (Sparrow):  
 He couldn't see it.
@@ -671,13 +671,13 @@ Yeah, maybe so. I maybe so. I don't really know. I do know that after I started 
 In Bloomington, when you saw the buffalo, did you see the Bloomington buildings and the street?
 
 [01:41:06] Caller 3 (Sparrow):  
-I was in a neighborhood. There were houses. Yeah, I could see.
+I was in a neighborhood. There were houses. Yeah, I could see them.
 
 [01:41:09] Art Bell:  
 So you could see the houses, modern houses,
 
 [01:41:11] Caller 3 (Sparrow):  
-But it was like you could see They were brown. They had color, and they were running. I could see muscles and heads popping up and down, and it was very brief, but the time that seemed very real. And I started wondering if I was losing sanity, quite frankly.
+But it was like you could see buffalo. They were brown. They had color, and they were running. I could see muscles and heads popping up and down, and it was very brief, but the time that seemed very real. And I started wondering if I was losing sanity, quite frankly.
 
 [01:41:37] Art Bell:  
 I understand. All right, Sparrow. Listen, I've got to run, but I really, really appreciate your call. Thank you. Thank you. That's a result of eight MRIs. I'm not sure if Bloomington was where the buffalo roamed in the old days. Might have been the really old days, and so it might have been a hallucination, right? Or it could have been. You've got to imagine the possibility that it could have been a bit of a time slip as well. West of the Rockies, You're on the air. Hello.
@@ -722,13 +722,13 @@ You betcha, you betcha.
 Neurotransmitters, which are even you know basically how the neurotransmitters function, how they're placed, and how nerves move through the system. I suggest that this may have some altered consciousness. In addition to that,
 
 [01:44:13] Art Bell:  
-Oh, I agree with you completely. Thank you very much for the call. Oh, absolutely. We're human beings, and the one thing we don't understand-I mean, we've been to and fro, removed and implanted just about every organ in the body. There's just one we don't know much about. That's the one in our brain. We know so very little about our brains, and we only use a very small portion of them. This is coast to coast AM.
+Oh, I agree with you completely. Thank you very much for the call. Oh, absolutely. We're human beings, and the one thing we don't understand-I mean, we've been to and fro, removed and implanted just about every organ in the body. There's just one we don't know much about. That's the one in our brain. We know so very little about our brains, and we only use a very small portion of them. This is Coast to Coast AM.
 
 [01:47:00] Clarissa Douglas:  
-From ABC News, I'm Clarissa Douglas. Reuters reports Japan's foreign minister Yohei Kono and Secretary of State Colin Powell talked by phone today Minister Kono expressing regret that Japan was not told quickly that civilians were at control positions when a U.S. submarine surfaced underneath a Japanese fishing boat. The Coast Guard will change focus to a search and recovery operation off Hawaii, where the USS Greenville rammed into the boat. Nine Japanese are missing and now presumed dead. The Navy, meanwhile, confirms the submarine tour was arranged by retired Admiral Richard Mackey, a former commander of U.S. military forces in the Pacific. The U.S. Attorney for New York has begun a preliminary investigation into the Marc Rich presidential pardon.
+From ABC News, I'm Clarissa Douglas. Reuters reports Japan's foreign minister Yohei Kono and Secretary of State Colin Powell talked by phone today with Minister Kono expressing regret that Japan was not told quickly that civilians were at control positions when a U.S. submarine surfaced underneath a Japanese fishing boat. The Coast Guard will change focus to a search and recovery operation off Hawaii, where the USS Greeneville rammed into the boat. Nine Japanese are missing and now presumed dead. The Navy, meanwhile, confirms the submarine tour was arranged by retired Admiral Richard Macke, a former commander of U.S. military forces in the Pacific. The U.S. Attorney for New York has begun a preliminary investigation into the Marc Rich presidential pardon.
 
 [01:47:50] Tim Scheld:  
-Lawyers in the U.S. Attorney's office here in Manhattan, the same office that won an indictment against Marc Rich, were reportedly incensed at the president's pardon month. U.S. Attorney Mary Jo White now has launched a preliminary investigation into the pardon. The key question being: Was there a transfer of money to buy the Rich pardon?
+Lawyers in the U.S. Attorney's office here in Manhattan, the same office that won an indictment against Marc Rich, were reportedly incensed at the president's pardon issued last month. U.S. Attorney Mary Jo White now has launched a preliminary investigation into the pardon. The key question being: Was there a transfer of money to buy the Rich pardon?
 
 [01:48:11] Clarissa Douglas:  
 ABC's Tim Scheld reporting. Some Republicans think it's time to let the matter drop.
@@ -737,13 +737,13 @@ ABC's Tim Scheld reporting. Some Republicans think it's time to let the matter d
 I do agree with President Bush that we in the Congress and a lot of Americans should move on.
 
 [01:48:21] Clarissa Douglas:  
-Senator John McCain is an Arizona Republican. Consumer Reports is warning parents that internet filtering software isn't always 100 reliable in keeping adult websites from the prying eyes of children. That's the
+Senator John McCain is an Arizona Republican. Consumer Reports is warning parents that internet filtering software isn't always 100% reliable in keeping adult websites from the prying eyes of children.
 
 [01:48:34] Jeffrey Fox:  
-Worst of cyber snoops, which fails about 90 percent, and Net Nanny version four fails about 52 percent of our sites.
+That's the worst of CyberSnoop, which failed to block 90%, and Net Nanny version 4 failed to block 52% of our sites.
 
 [01:48:42] Clarissa Douglas:  
-Senior Editor Jeffrey Fox. President Bush addresses State Department officials and employees this morning. He'll also get a briefing on Mexican affairs before he heads to Mexico Friday for a one-day visit. And police in Manila have brought off an angry crowd outside Philippines Supreme Court today. You're listening to ABC News.
+Senior Editor Jeffrey Fox. President Bush addresses State Department officials and employees this morning. He'll also get a briefing on Mexican affairs before he heads to Mexico Friday for a one-day visit. And police in Manila have fought off an angry crowd outside Philippines Supreme Court today. You're listening to ABC News.
 
 [01:50:00] Art Bell:  
 Remember the alien in the burrito? We kind of laughingly call it. Actually, some of the best alien photographs ever taken were taken by Doctor Reed, who had an encounter in the woods in Washington with this alien creature and the alien craft. Matter of fact, imagine Keith has it up front and center on the website. If not, we certainly will within minutes. It killed his dog, and he killed the alien. He thought, but then you recall the alien resided for a while in the freezer, and then one day noise began to come from the freezer. Well, it's a long story, and we're not going to retell it right now. But we are going to get a quick little tease and update from Doctor Reed right after this.
@@ -806,10 +806,10 @@ I have been threatened, shot, run off the road, chased through malls, beat up, a
 Did I give a tiny little good encapsulated version of your story?
 
 [01:56:04] Jonathan Reed:  
-Yes, I think the encounter now equals about twenty percent of what has now since taken place.
+Yes, I think the encounter now equals about 20% of what has now since taken place.
 
 [01:56:13] Art Bell:  
-In other words, it was as it was, it's only now a small part of the story. Your life has been turned upside down.
+In other words, it was weird and strange as it was, it's only now a small part of the story. Your life has been turned upside down.
 
 [01:56:24] Jonathan Reed:  
 Yes, I feel that I am in definitely harm's way every single moment.
@@ -830,10 +830,10 @@ Okay, I will send you all that information that you asked for, and then we will 
 Yes, indeed,
 
 [01:57:26] Jonathan Reed:  
-We and again, I am. Thank God you're back on the air.
+We will, and again, I am. Thank God you're back on the air.
 
 [01:57:29] Art Bell:  
-All right, Doctor. Thank you very much, Doctor Jonathan Reed. A very, very now famous story of an alien encounter of the fourth kind. Even though it was not strictly an abduction, he got into a fight with an alien. His dog died. It's a long story, but it's an incredible story, and apparently a lot has occurred since. So we'll be in touch with Dr. Reed. I thought you might want to hear that. First time caller line, you're on the air. Good morning.
+All right, Doctor. Thank you very much, Doctor Jonathan Reed. A very, very now famous story of an alien encounter of the fourth kind. Even though it was not strictly an abduction, he got into a fight with an alien. His dog died. It's a long story, but it's an incredible story, and apparently a lot has occurred since. So we'll be in touch with Dr. Reed. I thought you might want to hear that. First-time caller line, you're on the air. Good morning.
 
 [01:57:59] Caller 5:  
 Good morning.
@@ -860,13 +860,13 @@ All right. And what we do is we have machines that create extremely high amounts
 That's a lot of power.
 
 [01:58:27] Caller 5:  
-Yes, like I said, at the ham operator, you can really what that level actually is. Yeah. Okay. And a frequent problem that's been complained of for oh as long as we've ever had these systems has been frequent headaches of being around the area too long. And even so long as if someone works too many hours of like a euphoric delusion and sometimes even really yes and even so far as a almost like a hallucinogenic effect. And the machines regularly cycle on the off hours of production on weekends. And a couple of the security personnel has made statements that they've seen. How should I put it? An apparition.
+Yes, like I said, at the ham operator, you can really grasp what that level actually is. Yeah. Okay. And a frequent problem that's been complained of for oh as long as we've ever had these systems has been frequent headaches of being around the area too long. And even so long as if someone works too many hours of like a euphoric delusion and sometimes even really yes and even so far as a almost like a hallucinogenic effect. And the machines regularly cycle on the off hours of production on weekends. And a couple of the security personnel has made statements that they've seen. How should I put it? An apparition.
 
 [01:59:11] Art Bell:  
-An apparition or a. All right. Let's get this again. Induction melting. Yes, it's basically a describe the process. In other words, you take metal
+An apparition or a. All right. Let's get this again. Induction melting. Yes, it's basically a describe the process.
 
 [01:59:22] Caller 5:  
-And you put it into a would be the similar to a tank coil. Okay, and as it induces a high magnetic field, it accelerates the particles in the metal, causing the friction and thus melting them. And in what reason? We cast metal shapes and bars and different foundry operations.
+In other words, you take metal and you put it into a would be the similar to a tank coil. Okay, and as it induces a high magnetic field, it accelerates the particles in the metal, causing the friction and thus melting them. And in what reason? We cast metal shapes and bars and different foundry operations.
 
 [01:59:46] Art Bell:  
 Gotcha. And it uses how much power again, please?
@@ -881,13 +881,13 @@ Megawatts.
 Oh yes, yes, yes, yes.
 
 [01:59:54] Art Bell:  
-At one hundred and eighty cycles.
+At 180 cycles?
 
 [01:59:56] Caller 5:  
 Yes, that's very low. Yes, this falls into an area of the ELF.
 
 [02:00:01] Art Bell:  
-Oh, it sure does. Two point four megahertz, one hundred and eighty cycles. My God, what kind of radio interference does that create?
+Oh, it sure does. 2.4 megahertz, 180 cycles. My God, what kind of radio interference does that create?
 
 [02:00:09] Caller 5:  
 Significant.
@@ -896,7 +896,7 @@ Significant.
 I would imagine
 
 [02:00:13] Caller 5:  
-Significant. Yes. But that's a lot. More of a blanketing effect, more than an interference. Well, you get to get called an interference, more just a blocking than anything else.
+Significant. Yes. But that's a lot. More of a blanketing effect, more than an interference. Well, I guess you could call it an interference, more just a blocking than anything else.
 
 [02:00:20] Art Bell:  
 So sometimes these things are on at night for some reason.
@@ -947,7 +947,7 @@ And so this is after you've gone home. I assume you're not sleeping on shift, ri
 No, no, no, no, no, no.
 
 [02:02:25] Art Bell:  
-Not sort of leaning up against the inductor and doing.
+Not sort of leaning up against the inductor and doing that.
 
 [02:02:28] Caller 5:  
 No, no, no, no, no. This is when I go home in the morning.
@@ -959,10 +959,10 @@ Yeah, gotcha.
 I do the two-part sleeping thing.
 
 [02:02:35] Art Bell:  
-Do Do you guys and gals, I guess, ever get together and discuss these, you know, these effects that you feel? And do you bring it, by the way, to your boss ever?
+Do you guys and gals, I guess, ever get together and discuss these, you know, these effects that you feel? And do you bring it, by the way, to your boss ever?
 
 [02:02:44] Caller 5:  
-I always talk with my boss, and he says, " Well, it's not out of the concept of reality, as I'm sure it. It could have some effect on your synapses or mental function. His suggestion was just don't stay in it too long. Said that's pretty true. So I was just curious if any of your callers or if any of your guests or anything had heard of anything or any kind of effects of this, and just you're tossing it out there.
+I always talk with my boss, and he says, "Well, it's not out of the concept of reality, because I'm sure it could have some effect on your synapses or mental function." His suggestion was, "Just don't stay in it too long." I said, "Yeah, that's pretty true." So I was just curious if any of your callers or if any of your guests or anything had heard of anything or any kind of effects of this, and just you're tossing it out there.
 
 [02:03:11] Art Bell:  
 Hey, listen, you're talking about exactly what we're discussing tonight. Thank you very much.
@@ -1118,7 +1118,7 @@ It's on my arm.
 And it came immediately after this experience.
 
 [02:08:53] Caller 6 (Ann):  
-Immediately, like the next day. You know, I'm up to take baths tomorrow, and I go, " What is this? Where did this come from?
+Immediately, like the next day. You know, I'm about to take a bath tomorrow, and I go, "What is this? Where did this come from?"
 
 [02:09:01] Art Bell:  
 Any other effects since then that you might ascribe to the bump?
@@ -1139,13 +1139,13 @@ I never know. Yes, indeed.
 But I do enjoy your show, and I just had to tell you about this because I was the ghost.
 
 [02:09:27] Art Bell:  
-I understand
+I understand.
 
 [02:09:27] Caller 6 (Ann):  
-Through time, through the curtains of time.
+They were listening through time, through the curtains of time.
 
 [02:09:29] Art Bell:  
-And you were the
+And you were the one.
 
 [02:09:29] Caller 6 (Ann):  
 I was the ghost.
@@ -1166,7 +1166,13 @@ I'll do that.
 All right, thank you. Thank you. Take care. Just a little bump. Would you go to the doctor? I don't know. That's a pretty strange story. East of the Rockies, you're on the air. Hello.
 
 [02:10:17] Caller 7:  
-Hi, Art. Hello. I'm calling. I'm calling my family that worked down at Groom Lake in their early fifties. Groom Lake, Area 51. Yeah, yes, we're calling down in Area 51 now.
+Hi, Art. Hello. I'm calling. I have an uncle of my family that worked down at Groom Lake in the early '50s.
+
+[02:10:26] Art Bell:  
+Groom Lake, Area 51?
+
+[02:10:27] Caller 7:  
+Yeah, yes, we're calling down in Area 51 now.
 
 [02:10:30] Art Bell:  
 Yes.
@@ -1184,7 +1190,7 @@ Yeah. They would sat inside of a compartment. I'm sure people seen before. You k
 Oh, in order to give a G test, you mean?
 
 [02:10:54] Caller 7:  
-Yeah. Yes. Uh huh. They would black out and all that stuff. He said, " Always blacked out and vomited sometimes." But anyway, he said that during the time when he was working there, that the area star was under quite a bit of construction.
+Yeah. Yes. Uh huh. They would black out and all that stuff. He said, "Always blacked out and vomited sometimes." But anyway, he said that during the time when he was working there, that the area was under quite a bit of construction.
 
 [02:11:11] Art Bell:  
 Listen, I'm going to have to ask you to hold on through the break. Can you do that?
@@ -1196,16 +1202,16 @@ Yeah.
 All right. Hold on. One of those machines where you sit there and you know you go around real fast and your lips begin to get plastered backwards and your eyes and your whole face begins to get pushed back and then you pass out and vomit. Otherwise, you have a great time. This is Coast to Coast AM. Back in a few.
 
 [02:17:10] Ross Mitchell:  
-Nye from west of the Rockies at 1-800-618-8255. East of the Rockies. 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Nye from west of the Rockies at 1-800-618-8255. East of the Rockies. 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:17:43] Art Bell:  
-I'm still thinking about two point four megawatts at one hundred and eighty cycles. You know, you could melt anything in that, including probably souls. We're talking about all manners of entities tonight. MRIs, encounters of the time kind, dimensional encounters, those encounters of the fourth kind, and people who have been around, worked around, Area 51 here in Nevada. Ah, there's something about sax. It kind of strokes my soul, you know. Anyway, that's what we're taking tonight. So if you have a story for us, an interesting story, hop on the lines and let's have at it.
+I'm still thinking about 2.4 megawatts at 180 cycles. You know, you could melt anything in that, including probably souls. We're talking about all manners of entities tonight. MRIs, strange encounters of the time kind, dimensional encounters, those encounters of the fourth kind, and people who have been around, worked around, Area 51 here in Nevada. Ah, there's something about sax. It kind of strokes my soul, you know. Anyway, that's what we're taking tonight. So if you have a story for us, an interesting story, hop on the lines and let's have at it.
 
 [02:20:48] Art Bell:  
 All right, back into the night with all of you, and again we're depending on your calls this night on exactly the kind of thing that we've been talking about all night long. All of these areas, and back now to the Area 51 story. You're back on the air again. Thanks for holding on.
 
 [02:21:07] Caller 7:  
-Yes, well, anyway, getting to about for him. The other time he worked there for 15 years, and he was a centrifuge operator, one of the senior master sergeant Air Force. And he would send me from time pictures and stuff that he had taken, and nothing really out of this world type of thing. The different saucers they craft, they were working on.
+Yes, well, anyway, getting to about for him. The other time he worked there for 15 years, and he was a centrifuge operator, one of the senior master sergeant Air Force. And he would send me from time to time pictures and stuff that he had taken, and nothing really out of this world type of thing. The different saucers they craft, they were working on.
 
 [02:21:33] Art Bell:  
 That's pretty out of this world. He sent you pictures of saucer shaped stuff they were working on at Area 51.
@@ -1217,7 +1223,7 @@ Yeah,
 And what have you done with these pictures?
 
 [02:21:41] Caller 7:  
-I still have them, but they've I've seen them before on television. Basically, what they were was it was a round sausage-shaped cap had United States Air Force wrote on it and had a pilot in the center of it.
+I still have them, but they've I've seen them before on television. Basically, what they were was it was a round saucer-shaped cap had United States Air Force wrote on it and had a pilot in the center of it.
 
 [02:21:56] Art Bell:  
 And well, I haven't seen these on television. Where do you see them on TV?
@@ -1268,7 +1274,7 @@ You dig up those pictures, get some copies made, and get them to me.
 So I'll do exactly that.
 
 [02:23:48] Art Bell:  
-And do it with the story too about how you got them. All right. Okay. All right, thank you. Sometimes you see photographs like that whether you've seen them somewhere or not on TV are extremely important when you have the chain of custody to go with it, Mike. This man's relative really, really sent these from Area 51. That's a really important story. Here's something for your consideration. Hi, Art. With your many emails, you may not get this. I'll surprise Brian. I'm not one for calling into radio shows, so instead, I'm going to write as accurately as possible my account of this chilling tale. My story was told to me by a dear friend about ten years ago. The memory may be a bit fuzzy on the exact details. To this day, it still sends a rush of chills up my spine because it was told third hand and in confidence. I'm protecting the identity of the woman this experience happened to, where she worked, and the identity of my friend. In our community, we have a popular sports bar that has a very nice dining area for great food. Many people go there just around the lunch hour to eat, visit with friends, and watch sporting events. My friend Sharon, not her real name, was an office manager in a clinic. Was told this story by her coworker who came to her completely distraught after hearing it from yet another worker, Evelyn, not her real name, was a sensitive, very shy, religious type person, a kind woman, gentle. She decided one day to take a quick lunch at the sports bar, which was located close to office. They served a wonderful lunch and had a long counter with bar stools, which made it easy to eat and return back to work. On this particular day, Evelyn sat at lunch counter. As she was eating her lunch and sipping on coffee, she struck up a pleasant conversation with who she thought was just a nice gentleman sitting to her right. They exchanged pleasantries and chit chat. As she finished the last sip of coffee, he said something that sent a shock wave through her entire system. He began telling her aspects and personal information about her life that no one knew. He told her exactly where she lived and that he'd been watching her and knew everything about her whole life. Well, she rapidly began to gather her belongings, pay the bill, and split fast as she could. And as she whirled off the bar stool, terrified, she looked into his eyes, and his eyes had disappeared, replacing them empty pools of light. He said, " We're everywhere, and we're not going away. We know about all of you. This was not some enlightened being bringing her love. She described it rather as a menacing force. It's on." Robin. Now that would do you in, wouldn't it? Can you imagine sitting there? Can you imagine sitting there, having somebody tell you about your whole life, and then that they're everywhere, whoever in the hell they are, and then having the eyes disappear, completely disappear, into simple, empty pools of light. What did she encounter? West of the Rockies. You're on the air. Hello.
+And do it with the story too about how you got them. All right. Okay. All right, thank you. Sometimes you see photographs like that whether you've seen them somewhere or not on TV are extremely important when you have the chain of custody to go with it, Mike. This man's relative really, really sent these from Area 51. That's a really important story. Here's something for your consideration. Hi, Art. With your many emails, you may not get this. I'll surprise Brian. I'm not one for calling into radio shows, so instead, I'm going to write as accurately as possible my account of this chilling tale. My story was told to me by a dear friend about ten years ago. The memory may be a bit fuzzy on the exact details. To this day, it still sends a rush of chills up my spine because it was told third hand and in confidence. I'm protecting the identity of the woman this experience happened to, where she worked, and the identity of my friend. In our community, we have a popular sports bar that has a very nice dining area for great food. Many people go there just around the lunch hour to eat, visit with friends, and watch sporting events. My friend Sharon, not her real name, was an office manager in a clinic. Was told this story by her coworker who came to her completely distraught after hearing it from yet another worker, Evelyn, not her real name, was a sensitive, very shy, religious type person, a kind woman, gentle. She decided one day to take a quick lunch at the sports bar, which was located close to office. They served a wonderful lunch and had a long counter with bar stools, which made it easy to eat and return back to work. On this particular day, Evelyn sat at lunch counter. As she was eating her lunch and sipping on coffee, she struck up a pleasant conversation with who she thought was just a nice gentleman sitting to her right. They exchanged pleasantries and chit chat. As she finished the last sip of coffee, he said something that sent a shock wave through her entire system. He began telling her aspects and personal information about her life that no one knew. He told her exactly where she lived and that he'd been watching her and knew everything about her whole life. Well, she rapidly began to gather her belongings, pay the bill, and split fast as she could. And as she whirled off the bar stool, terrified, she looked into his eyes, and his eyes had disappeared, replacing them empty pools of light. He said, "We're everywhere, and we're not going away. We know about all of you. This was not some enlightened being bringing her love. She described it rather as a menacing force. It's on." Robin. Now that would do you in, wouldn't it? Can you imagine sitting there? Can you imagine sitting there, having somebody tell you about your whole life, and then that they're everywhere, whoever in the hell they are, and then having the eyes disappear, completely disappear, into simple, empty pools of light. What did she encounter? West of the Rockies. You're on the air. Hello.
 
 [02:27:30] Caller 8:  
 Hello there. How you doing tonight, Arthur?
@@ -1328,7 +1334,7 @@ Alien burgers, I'm sure, and such.
 So I contacted a physicist at the National Magnetic Laboratory Research Institute, and he and I worked up a plan to make this happen.
 
 [02:28:42] Art Bell:  
-You mean you call this guy and you say, " Look, I'm having this alien theme restaurant, and I need something to levitate, Doctor."
+You mean you call this guy and you say, "Look, I'm having this alien theme restaurant, and I need something to levitate, Doctor."
 
 [02:28:48] Caller 8:  
 Absolutely.
@@ -1382,10 +1388,10 @@ So this was basically a big plug for your ET restaurant.
 Absolutely.
 
 [02:29:57] Art Bell:  
-Right off my phone lines. Burgers. Does that sound good to you? If you saw something on a menu and it was called an alien burger, would you be like likely to order it? Probably not. Along with fries, crispy skin scrapings. First time caller, right? You're on the air. Hello. Hello. Going once, going twice, gone. Wildcard line, you're on the air.
+Right off my phone lines. Alien burgers. Does that sound good to you? If you saw something on a menu and it was called an alien burger, would you be like likely to order it? Probably not. Along with fries, crispy skin scrapings. First time caller, right? You're on the air. Hello. Hello. Going once, going twice, gone. Wildcard line, you're on the air.
 
 [02:30:27] Caller 9 (Matt):  
-Hi. Hi. Hello. I'm named Matt, and I'm calling from Columbia, Missouri.
+Hi. Hi. Hello. My name's Matt, and I'm calling from Columbia, Missouri.
 
 [02:30:33] Art Bell:  
 Okay, Matt.
@@ -1397,7 +1403,7 @@ And I've been listening to your show for well about a month now, and I swear it'
 Oh no, there are many of us.
 
 [02:30:49] Caller 9 (Matt):  
-I'm realizing that, you know. Well, anyway, about the MRI thing, we're, you know, people kind of getting off the subject and everything. I was going to talk about my mother. I'm on a cell phone, so it's kind of hard to, you know, talk back and forth through here. But my mother, when she was having my little brother at Columbia Hospital or one of the Columbia hospitals, I won't say the name or anything. There was a woman beside her that was getting ready to have a baby also. And in the middle of the night, you know, maybe this could have some kind of radiation or something. But my mom also did have like she did die for a few minutes and came back. She saw a tunnel and light and everything. She doesn't like to talk about it that much, but anyway, when she was in the hospital, I had my little brother. She, heard the voice of a little girl, and she didn't think anything of it. You know, she heard it like mommy, and she was like, well, maybe I'm just hearing things, you know? Yeah. So, a little bit, you know, they slept through the night. Her and her roommate. Next day, my mom said something to the woman next to her. She said, " I swore I heard your little girl," which the little girl had come in you know the day before, and talked to her mom, and said, " I could have swore I heard your daughter say, " Mommy," and the woman next to her said, " Yes, I heard that also."
+I'm realizing that, you know. Well, anyway, about the MRI thing, we're, you know, people kind of getting off the subject and everything. I was going to talk about my mother. I'm on a cell phone, so it's kind of hard to, you know, talk back and forth through here. But my mother, when she was having my little brother at Columbia Hospital or one of the Columbia hospitals, I won't say the name or anything. There was a woman beside her that was getting ready to have a baby also. And in the middle of the night, you know, maybe this could have some kind of radiation or something. But my mom also did have like she did die for a few minutes and came back. She saw a tunnel and light and everything. She doesn't like to talk about it that much, but anyway, when she was in the hospital, I had my little brother. She heard the voice of a little girl, and she didn't think anything of it. You know, she heard it like mommy, and she was like, well, maybe I'm just hearing things, you know? Yeah. So, a little bit, you know, they slept through the night. Her and her roommate. Next day, my mom said something to the woman next to her. She said, "I swore I heard your little girl," which the little girl had come in you know the day before, and talked to her mom and stuff. She said, "I could have swore I heard your daughter say, 'Mommy,'" and the woman next to her said, "Yes, I heard that also."
 
 [02:32:20] Art Bell:  
 Oh,
@@ -1424,10 +1430,10 @@ I'm fine. Where are you?
 Tampa, Florida.
 
 [02:34:29] Art Bell:  
-Tampa, home of Super Bowl thirty-five, and you're on a cell phone too, aren't you?
+Tampa, home of Super Bowl XXXV, and you're on a cell phone too, aren't you?
 
 [02:34:33] Caller 10:  
-Oh yes, sir. Actually, I'm at work. I do a lot of highway work out. We're out. Pretty starry night tonight. It's nice and clear. Yes, sir. Listen to your radio. Your fantastic show. I mean, just
+Oh yes, sir. Actually, I'm at work. I do a lot of highway work out. We're out. It's a pretty starry night tonight. It's nice and clear. Yes, sir. Listen to your radio. Your fantastic show. I mean, just
 
 [02:34:48] Art Bell:  
 It's a little different.
@@ -1478,7 +1484,7 @@ Four or five hours.
 Four or five hours.
 
 [02:36:42] Art Bell:  
-And you suddenly wake up from this start crippling fear and things flashing and going on and off all right, and outside the house, and four or five hours are gone, and you wake up.
+And you suddenly wake up from this stark, crippling fear and things flashing and going on and off all right, and outside the house, and four or five hours are gone, and you wake up.
 
 [02:36:51] Caller 10:  
 Yeah.
@@ -1538,7 +1544,7 @@ Didn't want to talk about those things. All right, my friend, I've got to scoot.
 I'm Clarissa Douglas. Former President Clinton has issued another strong denial of wrongdoing in the Marc Rich case. The U.S. Attorney's Office in New York has opened a preliminary criminal investigation into the last-minute pardon granted to Rich, a financier who was about to be indicted on tax fraud charges some 20 years ago when he fled to Switzerland. At issue is whether political contributions by Rich's ex-wife influenced Mr. Clinton's decision. The former president insists they did not. Law professor Benton Becker at the University of Miami advised former President Ford on the Nixon pardon.
 
 [02:42:41] Benton Becker:  
-I think President Clinton ought to take note of President openness and candor and frankness with the Congress and the American people.
+I think President Clinton ought to take note of President Ford's openness and candor and frankness with the Congress and the American people.
 
 [02:42:50] Clarissa Douglas:  
 The Coast Guard is ending the search for nine Japanese missing off Hawaii. The operation will become a recovery effort to search for their bodies. Navy Captain Charles Leiding in Honolulu says a robot submersible will search for the Japanese fishing boat that sank last week.
@@ -1592,7 +1598,7 @@ Yes. And I move them all the time. They're cooled down with liquid nitrogen, or 
 Oh.
 
 [02:52:25] Caller 11 (Tom):  
-And to keep them cool, we also they have internal environmental controls to keep the room cool too. So your big unit. So you know the technical part of it. It weighs sixty thousand pounds, and just to keep it cool, you got to replenish this liquid helium. So for me, there's a technical aspect of using one of using magnetic fields to go against gravity. You know what I'm saying?
+And to keep them cool, we also they have internal environmental controls to keep the room cool too. So your big unit. So you know the technical part of it. It weighs 60,000 pounds, and just to keep it cool, you got to replenish this liquid helium. So for me, there's a technical aspect of using one of using magnetic fields to go against gravity. You know what I'm saying?
 
 [02:52:53] Art Bell:  
 In a you must get to talk to MRI technicians all the time.
@@ -1616,10 +1622,10 @@ Yeah, there's some therapeutic because the positive side of magnet is not harmfu
 Mm-hmm.
 
 [02:54:18] Caller 11 (Tom):  
-It's been known for a long time. It also makes you lose weight because if there's inflammation or water buildup, it will get rid of it. Is the second thing, and the third thing, it brings oxygen, cells, tissue or tenants that normally doesn't get oxygen. Yes. Normalizes the cell.
+It's been known for a long time. It also makes you lose weight because if there's inflammation or water buildup, it will get rid of it. Is the second thing, and the third thing, it brings oxygen, cells, tissue or tenants that normally doesn't get oxygen. Yes. It normalizes the cell.
 
 [02:54:33] Art Bell:  
-Yes, I believe all of that is true. So you can imagine what a size of the one you just described in its sixty thousand pound unit would do. You get these guys talking, and you call me back, all right?
+Yes, I believe all of that is true. So you can imagine what a size of the one you just described in this 60,000-pound unit would do. You get these guys talking, and you call me back, all right?
 
 [02:54:43] Caller 11 (Tom):  
 I'll sure do that.
@@ -1646,7 +1652,7 @@ But I was, yeah, it is. But I was used as a prototype by, voluntarily used as a 
 No, no, I have no idea what you're talking about. You were used as a prototype.
 
 [02:55:20] Caller 12 (Holly):  
-Prototype to become like to stop eating and to go into another dimension. Like to live off of air and don't.
+I was a prototype to become like to stop eating and to go into another dimension. Like to live off of air and don't.
 
 [02:55:29] Art Bell:  
 Hold it, back up! Back up! There was something you were going to tell me that you didn't want to talk about on the air, right?
@@ -1691,7 +1697,7 @@ Have you checked with a physician? I mean, obviously, if you have bloody noses a
 They said it was just this little blood vessel thing, but they didn't really check anything. But I have a lot of different stories that I'll probably call back for.
 
 [02:57:08] Art Bell:  
-All right, Holly. Thank you. She had she was pretty hesitant to talk about that, but when she was first on the line, she said something was put up my nose. Now she finally broke down and told us here, but she obviously didn't want to talk too much about it for whatever reason. She said, " Oh, that's too gross." First time on the line, you're on the air. Good morning. Hello. Hello.
+All right, Holly. Thank you. She had she was pretty hesitant to talk about that, but when she was first on the line, she said something was put up my nose. Now she finally broke down and told us here, but she obviously didn't want to talk too much about it for whatever reason. She said, "Oh, that's too gross." First time on the line, you're on the air. Good morning. Hello. Hello.
 
 [02:57:34] Caller 13:  
 Hello. Good to see you on the air again, Art.
@@ -1709,7 +1715,7 @@ Where are you?
 I am in eastern Utah. Okay, I'm in northern, kind of more in the north.
 
 [02:57:55] Art Bell:  
-But near what?
+But you're near what?
 
 [02:57:58] Caller 13:  
 Well, about, probably about five minutes away from the ranch that NIDS owns. The UFO.
@@ -1736,13 +1742,19 @@ Yeah, yeah. And they were far away. They'd have at least a mile.
 Orange on the outside and blood red on the inside.
 
 [02:59:44] Caller 13:  
-Blood red in the center, diffused. It just kind of got dimmer, and as it did, it got more orange than red.
+Blood red in the center, and it diffused. It just kind of got dimmer, and as it did, it got more orange than red.
 
 [02:59:50] Art Bell:  
 And what were they doing?
 
 [02:59:55] Caller 13:  
-They would dart up, dance around, wiggly lines, kind of stuff they saw at the ranch. Okay. And this, I want to make this brief. There's so many things that happened, but I woke up my brother, and he and I both witnessed what happened next. For about a mile east of my house, it's nothing but Russian olive trees, just a grove. And there's a tree line where the where a hill dips down into a kind of a valley place. And they would they dip down below that tree line and come back up again and do some circles and things, but there was just one in the beginning. But my brother and I both witnessed quite incredible. He was skeptical until he saw this-a very, I don't want to call it dim, but maybe translucent. I'm not sure to describe it. Orange glow just seemed to cover this tree. It didn't really cover the front of it. It was behind it and then above it. The glow, and it was the perfect half circle. I could, I think, through the tree that I could see that it was made a perfect circle, but I couldn't quite tell through the trees. But yes, it just it still kind of grew out from the center, kind of almost big, and then another one of the blood red appeared instantly. Appeared, and in the center of that orange glow, as soon as it appeared, that kind of diffused dim orange glow disappeared, and then that one, the newly appeared red orb, joined the other one, made an arch, and joined the other one. They kind of both danced up around each other.
+They would dart up, dance around, wiggly lines, kind of things.
+
+[03:00:00] Art Bell:  
+That's the kind of stuff they saw at the ranch.
+
+[03:00:04] Caller 13:  
+Okay. And this, I want to make this brief. There's so many things that happened, but I woke up my brother, and he and I both witnessed what happened next. For about a mile east of my house, it's nothing but Russian olive trees, just a grove. And there's a tree line where the where a hill dips down into a kind of a valley place. And they would they dip down below that tree line and come back up again and do some circles and things, but there was just one in the beginning. But my brother and I both witnessed quite incredible. He was skeptical until he saw this-a very, I don't want to call it dim, but maybe translucent. I'm not sure to describe it. Orange glow just seemed to cover this tree. It didn't really cover the front of it. It was behind it and then above it. The glow, and it was the perfect half circle. I could, I think, through the tree that I could see that it was made a perfect circle, but I couldn't quite tell through the trees. But yes, it just it still kind of grew out from the center, kind of almost big, and then another one of the blood-red spheres appeared instantly. Appeared, and in the center of that orange glow, as soon as it appeared, that kind of diffused dim orange glow disappeared, and then that one, the newly appeared red orb, joined the other one, made an arch, and joined the other one. They kind of both danced up around each other.
 
 [03:01:52] Art Bell:  
 You're watching this from inside the house, from
@@ -1814,13 +1826,13 @@ I will do.
 Take care. Don't touch that dial. We'll be right back.
 
 [03:11:49] Ross Mitchell:  
-Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [03:12:23] Art Bell:  
-Well, good morning, everybody. How you doing? We're discussing tonight people who have seen entities, particularly associated with large electromagnetic fields, MRIs and such. Strange encounters of the time kind, slipped time, that sort of thing. Certainly, Close Encounters of the Fourth Kind. We've had several of those already, abductions actually, and then our usual Area 51 calls whenever we have open lines. Anybody who's worked at Area 51, past or present, is welcome to call. So that's what we're doing, and we'll be doing that for the remainder of the show. And you just never, ever know what you're going to run into. Well, I guess I shouldn't ask this question of Californians. Have you ever been in a situation where the power went out and you're in the dark? Maybe a victim of one of the rolling blackouts. Maybe your car broke down in the middle of nowhere, and you needed a little light. You reached for your flashlight, and you weren't sure that it was going to work. Or worse yet, you turned it on, and it didn't work. Well, ever since Bob Crane shipped me the first white LED trek light, I've been in flashlight heaven, and that's where you ought to be too. This flashlight is so different that it doesn't be, it shouldn't be called a flashlight. But we have to, so you understand the function, right? Look, it has an LED array that produces the light. These LEDs will last. They're not even sure how long they'll last. They might last forever, depending. The batteries that power the flashlight will last about fifteen times longer than in any other flashlight on the face of the earth. That's a long time, not twice as long or times as long, but fifteen times as long, and that's conservative. And then most normal flashlights, if you drop them, what happens? Well, what happens is usually you break the bulb, or you break the lens, or you break something internal in the battery, and the flashlight doesn't work anymore, right? That's how it works. Not with the LED flashlight. They are virtually breakproof. Now that that doesn't mean if you run over them with an eighteen wheeler, they won't break. They will. But they're shockproof. They're waterproof. They're guaranteed for life. Now, which flashlight you go and buy at the store that's guaranteed for life and has any of the attributes that I just talked about? Answer, nada. How much are they? $29.95 each. I think that's right. The fax he sent me is squished, but that's kind of what I remember. They might even be less. Doesn't matter. Whatever they are, they're in the twenty buck range, twenty something dollar range, maybe thirty dollar range. Now, if you buy four Trek lights, the CC, the C Crane Company, that CC actually will give you a fifth one free, absolutely free. This is a flashlight you can't go without. You know you need one for your car, you need one for the house, and if you're a woman, you should carry one in your purse. Maybe one at the office, and maybe you've got a friend, a good enough friend to just give one away. Says once people have seen them, they want them. It's not like any other flashlight you've ever seen. Call in the morning, beginning at six thirty. They get up early now, six thirty in the morning. 1-800-522-8863. That's 1-800-522-8863. In modern America, how many things do you buy that are guaranteed for life?
+Well, good morning, everybody. How you doing? We're discussing tonight people who have seen entities, particularly associated with large electromagnetic fields, MRIs and such. Strange encounters of the time kind, slipped time, that sort of thing. Certainly, Close Encounters of the Fourth Kind. We've had several of those already, abductions actually, and then our usual Area 51 calls whenever we have open lines. Anybody who's worked at Area 51, past or present, is welcome to call. So that's what we're doing, and we'll be doing that for the remainder of the show. And you just never, ever know what you're going to run into. Well, I guess I shouldn't ask this question of Californians. Have you ever been in a situation where the power went out and you're in the dark? Maybe a victim of one of the rolling blackouts. Maybe your car broke down in the middle of nowhere, and you needed a little light. You reached for your flashlight, and you weren't sure that it was going to work. Or worse yet, you turned it on, and it didn't work. Well, ever since Bob Crane shipped me the first white LED trek light, I've been in flashlight heaven, and that's where you ought to be too. This flashlight is so different that it doesn't be, it shouldn't be called a flashlight. But we have to, so you understand the function, right? Look, it has an LED array that produces the light. These LEDs will last. They're not even sure how long they'll last. They might last forever, depending. The batteries that power the flashlight will last about fifteen times longer than in any other flashlight on the face of the earth. That's a long time, not twice as long or times as long, but fifteen times as long, and that's conservative. And then most normal flashlights, if you drop them, what happens? Well, what happens is usually you break the bulb, or you break the lens, or you break something internal in the battery, and the flashlight doesn't work anymore, right? That's how it works. Not with the LED flashlight. They are virtually breakproof. Now that doesn't mean if you run over them with an eighteen wheeler, they won't break. They will. But they're shockproof. They're waterproof. They're guaranteed for life. Now, which flashlight you go and buy at the store that's guaranteed for life and has any of the attributes that I just talked about? Answer, nada. How much are they? $29.95 each. I think that's right. The fax he sent me is squished, but that's kind of what I remember. They might even be less. Doesn't matter. Whatever they are, they're in the twenty buck range, twenty something dollar range, maybe thirty dollar range. Now, if you buy four Trek lights, the CC, the C Crane Company, that CC actually will give you a fifth one free, absolutely free. This is a flashlight you can't go without. You know you need one for your car, you need one for the house, and if you're a woman, you should carry one in your purse. Maybe one at the office, and maybe you've got a friend, a good enough friend to just give one away. Says once people have seen them, they want them. It's not like any other flashlight you've ever seen. Call in the morning, beginning at six thirty. They get up early now, 6:30 in the morning. 1-800-522-8863. That's 1-800-522-8863. In modern America, how many things do you buy that are guaranteed for life?
 
 [03:17:48] Art Bell:  
-All right, back into that dark night and the phone lines. Here we go. First time caller line, you're on the air. Cheerio.
+All right, back into that dark night and the phone lines. Here we go. First-time caller line, you're on the air. Cheerio.
 
 [03:17:56] Caller 14:  
 Hi, Art.
@@ -1871,7 +1883,7 @@ Well, I wasn't sleepy. I was just a little groggy. Kind of tanker, I mean.
 Huh.
 
 [03:18:50] Caller 14:  
-Anyway, I come back from Mill. I'm only going towards Indianapolis. I'm calling from Indianapolis. Right. And something caught my eye. The next thing I know, I'm standing or not standing. I'm beside the road at a an off ramp, and I'm sitting back in my sleeper.
+Anyway, I was coming back from Illinois going towards Indianapolis. I'm calling from Indianapolis. Right. And something caught my eye. The next thing I know, I'm standing or not standing. I'm beside the road at an off-ramp, and I'm sitting back in my sleeper.
 
 [03:19:08] Art Bell:  
 Oh! You're breaking up again.
@@ -1922,7 +1934,7 @@ Oh yeah, I can't let you say that word on the air.
 I'm sorry.
 
 [03:20:39] Art Bell:  
-That's one of the few words that George Carlin said definitively. You cannot say on the air. But I understand what it scared out of you, and so does everybody else. I appreciate the call, sir. Thank you. Oh, a tanker truck, yes. That that would be a very serious loss of time. I bet he didn't tell his boss about that one. Wildcard line, you're on the air.
+That's one of the few words that George Carlin said definitively. You cannot say on the air. But I understand what it scared out of you, and so does everybody else. I appreciate the call, sir. Thank you. Oh, a tanker truck, yes. That would be a very serious loss of time. I bet he didn't tell his boss about that one. Wildcard line, you're on the air.
 
 [03:21:04] Caller 15 (Chris):  
 Hi. Hey. Good morning and good night. It's still night here in Honolulu, Hawaii. This is Chris. I'm listening at you from KHVH and close proximity to 19.45 degrees, the planetary hotspot.
@@ -1943,7 +1955,7 @@ Well, well, Art, I was gonna, I tried like heck to call you during your predicti
 Okay, well, you're kind of drifting away from the topic we're on, sir.
 
 [03:22:47] Caller 15 (Chris):  
-Okay, the topic. Yeah, I'm just saying that that based on that, there's we're in a nine planet alignment now, and it's probably going to be this year would be the year that California is going to be shaken up quite a bit. The reason I called though is not about that. Yeah, you're right. We've kind of drifted off, and you mentioned earthquakes and shaking and all that in the volcano. I've been MRI'd ten years ago, and you mentioned having been MRI'd yourself. Yes. Oh, I went into this thing, and it's extremely claustrophobic, as you know.
+Okay, the topic. Yeah, I'm just saying that based on that, there's we're in a nine planet alignment now, and it's probably going to be this year would be the year that California is going to be shaken up quite a bit. The reason I called though is not about that. Yeah, you're right. We've kind of drifted off, and you mentioned earthquakes and shaking and all that in the volcano. I've been MRI'd ten years ago, and you mentioned having been MRI'd yourself. Yes. Oh, I went into this thing, and it's extremely claustrophobic, as you know.
 
 [03:23:19] Art Bell:  
 Oh, it's terrible.
@@ -1970,10 +1982,10 @@ Yeah. Yes.
 But since the MRI scan ten years ago, this has been going on a lot more than just coincidence.
 
 [03:24:29] Art Bell:  
-Well, that's not so unreasonable. I mean, we know that an MRI is an incredible electromagnetic field, and we know that changes in the brain are possible, and we know you have abilities that you don't use and parts of your brain you don't use, so it may have turned something
+Well, that's not so unreasonable. I mean, we know that an MRI is an incredible electromagnetic field, and we know that changes in the brain are possible, and we know you have abilities that you don't use and parts of your brain you don't use, so it may have turned something on.
 
 [03:24:47] Caller 15 (Chris):  
-Anything like that happen to you?
+What about you? Did anything like that happen to you?
 
 [03:24:49] Art Bell:  
 No, my back still hurts though.
@@ -2087,7 +2099,7 @@ A little furry. Yeah.
 Okay.
 
 [03:27:36] Caller 16:  
-Now, it's just okay. I'm going to tell you this. Don't think I'm too strange, your wife is a witch, you probably won't. But if there's something in here with me, and I don't know what it is, I say, what are you?
+Now, it's just okay. I'm going to tell you this. Don't think I'm too strange. But since your wife is a witch, you probably won't. But if there's something in here with me, and I don't know what it is, I say, what are you?
 
 [03:27:54] Art Bell:  
 Yes, you were addressing the furry ball.
@@ -2135,7 +2147,7 @@ Well it was like that. As soon as I moved my fingers to get a to sort of.
 Now you're sure this was not your average dust bunny.
 
 [03:29:11] Caller 16:  
-No no no no no. Happened more than once.
+No no no no no. It happened more than once.
 
 [03:29:14] Art Bell:  
 This was an intelligent bunny.
@@ -2174,7 +2186,7 @@ You love. I just.
 I'm not sure what it is about that sound.
 
 [03:29:49] Art Bell:  
-So so you're one of those people who like when you have some spare time, it's like, hey man, let's get an MRI, you know?
+So you're one of those people who like when you have some spare time, it's like, hey man, let's get an MRI, you know?
 
 [03:29:54] Caller 16:  
 After that drive, after I heard that doctor talk about what it might do to your DNA, all that.
@@ -2192,7 +2204,7 @@ Some of them probably totally unjustified, huh?
 Well.
 
 [03:30:08] Art Bell:  
-You talk the doctor into.
+You talked the doctor into it.
 
 [03:30:09] Caller 16:  
 No, no. Actually, I never. I never admitted it.
@@ -2255,7 +2267,7 @@ Well, I'm saying, why did you turn it off? You know how much I wanted to be in t
 It's over. It's over.
 
 [03:31:23] Caller 16:  
-No, what are you talking about? It's over. I said, the hour is up. No, was just a minute. No, you fell asleep, and I said I did not fall asleep. I did not fall asleep. And they say yes. We tried to talk to you, and you just were absolutely unresponsive, except that.
+No, what are you talking about? It's over. I said, the hour is up. No, it was just a minute. No, you fell asleep, and I said I did not fall asleep. I did not fall asleep. And they say yes. We tried to talk to you, and you just were absolutely unresponsive, except that.
 
 [03:31:43] Art Bell:  
 So in other words, there you were for just a couple of minutes, waiting for the usual warm, loving.
@@ -2270,7 +2282,7 @@ Uh huh. I'm not sure. I really want to know, but
 Whatever it is. No, it feels like it balances something in my brain or something. I'm sorry, but it just feels the sound is what I like. The sound. Okay, I know it's a horrible sound, but I like it.
 
 [03:32:06] Art Bell:  
-Vibration too.
+A certain vibration too.
 
 [03:32:06] Caller 16:  
 It's good. Okay, and you're all closed up in there, so it you know you get all of it.
@@ -2357,7 +2369,7 @@ It is ours.
 We'll just call you his latest flame. Sorry, couldn't resist.
 
 [03:36:59] Clarissa Douglas:  
-From ABC News, I'm Clarissa Douglas. A TV station in Honolulu reports the sixteen civilians aboard the USS Greenville last Friday, when the submarine surfaced under a Japanese fishing boat, were all major donors to a fund to restore the USS Missouri. The Navy confirms the tour was organized by retired Admiral Richard Mackey, a former commander of U.S. Pacific Forces. He was forced into retirement in nineteen ninety after he made an insensitive comment about the rape of an Okinawan girl by American servicemen, the Coast Guard is suspending the search for the nine Japanese missing and presumed dead in the collision.
+From ABC News, I'm Clarissa Douglas. A TV station in Honolulu reports the sixteen civilians aboard the USS Greeneville last Friday, when the submarine surfaced under a Japanese fishing boat, were all major donors to a fund to restore the USS Missouri. The Navy confirms the tour was organized by retired Admiral Richard Macke, a former commander of U.S. Pacific Forces. He was forced into retirement in nineteen ninety after he made an insensitive comment about the rape of an Okinawan girl by American servicemen, the Coast Guard is suspending the search for the nine Japanese missing and presumed dead in the collision.
 
 [03:37:41] Joseph McClelland:  
 This was the most thorough search effort we have ever conducted.
