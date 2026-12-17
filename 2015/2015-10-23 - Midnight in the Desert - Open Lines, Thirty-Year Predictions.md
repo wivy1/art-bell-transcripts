@@ -881,7 +881,7 @@ Actually, it would have been really cool to hear probably a high speed Japanese 
 Actually, this stop is does have a Shinkansen, but I haven't heard one come through. I tried to stand kind of away from one so that you didn't get too much noise.
 
 [00:57:00] Art Bell:  
-Have been cool.
+Would have been cool.
 
 [00:57:01] Caller 9 (Michelle):  
 Well, next time I'll try and get you one.
@@ -1049,7 +1049,7 @@ Oh, John, it's so much better.
 Okay, well, like I started to say, I hope you're wrong about that asteroid hitting Pahrump.
 
 [01:03:52] Art Bell:  
-I, you know, I do too. But I happened to listen in the newscast coming up, and they were talking about this asteroid coming in at like 50,000 miles an hour or something. God.
+I, you know, I do too. But I happened to listen to the newscast coming up, and they were talking about this asteroid coming in at like 50,000 miles an hour or something. God.
 
 [01:04:02] Caller 12 (John):  
 Yeah, I started laughing when I heard that. I said, I know he's going to catch that.
@@ -1288,7 +1288,7 @@ Dark Matter Network News. This is Amy Martin. An Ohio witness has reportedly wat
 Hobby 3D printers may soon be able to print a variety of human organs on demand. Using medical imaging data, the researchers used their new technique called FRESH, or Freeform Reversible Embedding of Suspended Hydrogels, to print simplified proof-of-concept anatomical structures. The structures were made of a variety of biological materials, such as collagen found in tendons and ligaments. Some of the test structures included a human femur, a human coronary artery, a five-day embryonic chick heart, and the external folds of a human brain. Bioprinters, which retail for more than a hundred thousand dollars, require specialized experts to operate and have thus far limited the possibilities for widespread adoption of printing tissues. With this new method, organ replication could possibly be achieved with consumer-level 3D printers that cost less than a thousand dollars. The technique also uses open-source software, which could invite others to hack and even improve these processes. Workers at a New Mexico thrift store were sorting through donations this week when they noticed something quite peculiar. An employee at the Community Health Foundation thrift store in Truth or Consequences found an envelope containing savings bonds worth over two hundred and ninety thousand dollars. A manager called the police and turned the bonds over to an officer who happened to know the elderly man the bonds belonged to. According to the Albuquerque Journal, an advocacy group had recently been appointed the man's guardian, according to police, and placed him in an assisted living center in Truth or Consequences. The group had cleaned out the veteran's apartment and donated many of his possessions to the thrift store, unknowingly lumping in the envelope. This has been Amy Martin for Dark Matter Network News.
 
 [01:17:09] Art Bell:  
-Well, let's pay a little attention to the wormhole. I don't do enough of that, although it's just great things, people miss here. Things I think they really do. Let me start with. Let's see. I have so many messages here. Where is the one I wanted? It was about the. Oh, here it is. Joy W in Santa Cruz says, "Art, don't change it to Dead Air. No, that's lackluster. You have a theme song from Crystal. It fits your show perfectly. I love the name Midnight in the Desert. Please don't change it." Joy, I'm not going to change the name of the show to Dead Air. Besides, affiliates would hate that. Really, they would. We're talking about the Halloween show, Joy. Only one night. Halloween, actually, the night before going into Halloween. Now, Joy, you might send me another, soon as you're allowed, message indicating whether you like the name Dead Air for that show. Just one show, Joy. Just one. And then this resonates with me. Tom in Laurel. Tom said, "Just saw The Martian movie and absolutely loved it. Teary-eyed throughout." I don't know about that. I wasn't teary-eyed. Anyway, he goes on, "And the soundtrack reminded me of your show. They used your bumper music." And which reminded me of a comment made by another host who said they used his bumper music, and I thought, ha, ha, and then I said, and then I answered the phone. Hello there, you're on the air.
+Well, let's pay a little attention to the wormhole. I don't do enough of that, although it's just great things. People mishear things, I think. They really do. Let me start with. Let's see. I have so many messages here. Where is the one I wanted? It was about the. Oh, here it is. Joy W in Santa Cruz says, "Art, don't change it to Dead Air. No, that's lackluster. You have a theme song from Crystal. It fits your show perfectly. I love the name Midnight in the Desert. Please don't change it." Joy, I'm not going to change the name of the show to Dead Air. Besides, affiliates would hate that. Really, they would. We're talking about the Halloween show, Joy. Only one night. Halloween, actually, the night before going into Halloween. Now, Joy, you might send me another, soon as you're allowed, message indicating whether you like the name Dead Air for that show. Just one show, Joy. Just one. And then this resonates with me. Tom in Laurel. Tom said, "Just saw The Martian movie and absolutely loved it. Teary-eyed throughout." I don't know about that. I wasn't teary-eyed. Anyway, he goes on, "And the soundtrack reminded me of your show. They used your bumper music." And which reminded me of a comment made by another host who said they used his bumper music, and I thought, ha, ha, and then I said, and then I answered the phone. Hello there, you're on the air.
 
 [01:19:08] Caller 15 (Tim):  
 Hello, Mister Bell.
@@ -1312,7 +1312,7 @@ And we show them the King James Bible?
 No, no, no! He's standing there holding.
 
 [01:19:31] Art Bell:  
-Oh, holding the King James one. Well, yeah, I mean that would do it. It absolutely would do it. The saucer lands. The little ramp comes down. The guy comes down holding the King James version. Sure, that would do it. All right. How likely do you really think that would be?
+Oh, holding the King James Bible. Well, yeah, I mean that would do it. It absolutely would do it. The saucer lands. The little ramp comes down. The guy comes down holding the King James version. Sure, that would do it. All right. How likely do you really think that would be?
 
 [01:19:48] Caller 15 (Tim):  
 Well, I don't think we're actually ever meeting the aliens myself, but that was just something that popped in my head.
@@ -1351,7 +1351,7 @@ Man, I haven't spoken to you in over twenty years, buddy. Man, this is great.
 Yeah, that's it. Remind me, twenty years, huh?
 
 [01:22:39] Caller 17 (Lino):  
-1995, I think was last time I talked to you.
+1995, I think was the last time I talked to you.
 
 [01:22:41] Art Bell:  
 Okay. Well, welcome to the show.
@@ -1612,7 +1612,7 @@ I really am curious. Isn't this like the second or third name change for the one
 I think it's the second.
 
 [01:32:31] Art Bell:  
-The second, and okay, what's called again?
+The second, and okay, what's it called again?
 
 [01:32:33] Caller 20 (Bernadette):  
 I like- it was Talking Art Bell.
@@ -2556,7 +2556,7 @@ Oh, hello. I'm on your 30 years in the future line, right?
 You're on the 30 years in the future. Yes, you're on the right line. That's for sure. So, what do you think life will be like? Technology will be like whatever you want to name will be like in 30 years.
 
 [02:22:28] Caller 36:  
-Well, I think a lot of it will probably be relevant because I think I kind of believe in this whole global warming or climate change thing. So I think like a lot of the coastal cities will probably be underwater, and a lot of the food will probably not be able to survive. So we're going to have to deal with that. So I think probably technology might be at a standstill. We'll be kind of
+Well, I think a lot of it will probably be irrelevant because I think I kind of believe in this whole global warming or climate change thing. So I think like a lot of the coastal cities will probably be underwater, and a lot of the food will probably not be able to survive. So we're going to have to deal with that. So I think probably technology might be at a standstill. We'll be kind of
 
 [02:22:48] Art Bell:  
 Starved to death.
