@@ -443,7 +443,13 @@ About
 About. Yeah, it's irrelevant. This isn't about me. Then how can you come down and say you know what some how somebody else is if you can't you know stand up on the to the plate yourself?
 
 [00:52:00] Art Bell:  
-Well, all right, I have some comments. That of course is true. My comment about Di is that she had a very tragic life. I mean, here is a woman basically who entered into what was basically an arranged marriage that was loveless. She was hounded by photographers. Yes, she used them as well. She tried good things. She seemed to be a gracious person, and I would not speak ill of her because I don't know anything to say ill of her. So I can't imagine why anybody would spend a lot of time raging against her on the radio. Why? To what end? That's just baloney. First time caller line, you're on the air. Hi. Hi. Where are you?
+Well, all right, I have some comments. That of course is true. My comment about Di is that she had a very tragic life. I mean, here is a woman basically who entered into what was basically an arranged marriage that was loveless. She was hounded by photographers. Yes, she used them as well. She tried good things. She seemed to be a gracious person, and I would not speak ill of her because I don't know anything to say ill of her. So I can't imagine why anybody would spend a lot of time raging against her on the radio. Why? To what end? That's just baloney. First time caller line, you're on the air. Hi.
+
+[00:53:00] Caller 8 (Hank Mann):  
+Hi.
+
+[00:53:01] Art Bell:  
+Where are you?
 
 [00:53:02] Caller 8 (Hank Mann):  
 This is Hank calling from Silverdale, Washington.
