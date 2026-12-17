@@ -752,16 +752,16 @@ Exactly. I mean, we could have taken that. As a matter of fact, early on in one 
 I noticed some of the videos that you sent along have audio with them. So somebody's doing some serious production work over there. That must be you.
 
 [00:58:14] Jose Escamilla:  
-Undoubtably. Yeah, we take time and make sure that people get to see the effect and see you know see what these things really look like, and we give a little bit of a description. And I really thank you for putting those videos up there.
+Undoubtedly. Yeah, we take time and make sure that people get to see the effect and see, you know, see what these things really look like, and we give a little bit of a description. And I really thank you for putting those videos up there.
 
 [00:58:25] Art Bell:  
-Well, we've got a lot of bandwidth, and I think we can probably get serve everybody who comes up. I hope so. Anyway, I'm looking at the still photographs right now. The first four, and they're showing you with a group of people in the upper left-hand corner.
+Well, we've got a lot of bandwidth, and I think we can probably get... serve everybody who comes up. I hope so. Anyway, I'm looking at the still photographs right now, the first four. And they're showing you with a group of people in the upper left-hand corner.
 
 [00:58:44] Jose Escamilla:  
-Okay, that was a shot that was taken by the Learning Channel. It was the Learning Channel did a nine-minute segment on the rods back in 1999, and they were filming a total different segment than what they were doing on us. They were at the Oregon Vortex, and what that is on the upper left-hand corner is some kids that are rolling a ball down this plank because this place is a vortex where it defies gravity, that kind of thing, and they accidentally captured a rod whiz by the camera, and they didn't notice that the editor picked it up when they were editing the segment for that particular show. He says, "Guess what, guys? We got a rod at the Oregon Vortex."
+Okay, that was a shot that was taken by the Learning Channel. It was... the Learning Channel did a nine-minute segment on the rods back in 1999, and they were filming a total different segment than what they were doing on us. They were at the Oregon Vortex, and what that is on the upper left-hand corner is some kids that are rolling a ball down this plank because this place is a vortex where it defies gravity, that kind of thing, and they accidentally captured a rod whiz by the camera, and they didn't notice it. The editor picked it up when they were editing the segment for that particular show. He says, "Guess what, guys? We got a rod at the Oregon Vortex."
 
 [00:59:21] Art Bell:  
-Are you telling me that the single photograph of a rod next to it is that? The Learning Channel got that.
+Are you telling me that the single photograph of a rod next to it is that? The Learning Channel got that?
 
 [00:59:28] Jose Escamilla:  
 Yeah, yeah.
@@ -782,7 +782,7 @@ Total separate, you know, circumstances.
 I'm curious. They must have, you know, they're objective people, Learning Channel people, and they capture this themselves. What did they say when they looked at this? How would you describe this creature?
 
 [00:59:51] Jose Escamilla:  
-I would say that's a soft-bodied creature of some kind that just it has a way of swimming through the air, as you said earlier. You know, it has this undulatory wave action you know with its fin action-it allows it. It's so light bodied that it swims through the air, you know, rather than flying. And they were blown away, man. They-they just said, "Dude."
+I would say that's a soft-bodied creature of some kind that just it has a way of swimming through the air, as you said earlier. You know, it has this undulatory wave action you know with its fin action-it allows it. It's so light bodied that it swims through the air, you know, rather than flying. And they were blown away, man. They... they just said, "Dude."
 
 [01:00:09] Art Bell:  
 I'm sure they were. So you believe it swims through the atmosphere? An interesting term, but that is the way it moves.
