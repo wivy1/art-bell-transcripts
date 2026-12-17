@@ -589,7 +589,7 @@ All right. Well, I'm going to. What I'm going to do is, when we get back, I'll l
 [00:55:03] Art Bell:  
 All right, listen carefully to the numbers. We're about to open the phone lines.
 
-[00:55:08] Ross Mitchell:  
+[00:55:08] Ross Mitchell (recording):  
 From the Kingdom of Nye. You're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255, 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:55:32] Art Bell:  
