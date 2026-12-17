@@ -915,10 +915,10 @@ You know that might be right.
 It does. It has the same identical markings of the '47 Roswell crash that are showing up in England and in all these crop circles that are showing up. It has the same identicals.
 
 [01:35:44] Art Bell:  
-I appreciate the caller. You know, he really might be right about that. I do seem to recall, I do seem to recall the circles, the lot, the circle and the line, and the other circles that he's talking about on some of the Roswell crash debris. That's very interesting.
+I appreciate the call. You know, he really might be right about that. I do seem to recall, I do seem to recall the circles, the lot, the circle and the line, and the other circles that he's talking about on some of the Roswell crash debris. That's very interesting.
 
 [01:36:00] Colm Kelleher:  
-So this must have been in the some of the early crop formations.
+So this must have been in some of the early crop formations?
 
 [01:36:04] Art Bell:  
 Yeah, in the early, that's right. Yeah, that's correct. Yes, he's got a really good point. I'm going to go back and look. East of the Rockies, you're on the air with Colm Kelleher. Hello.
@@ -942,7 +942,7 @@ And I was going to ask Colm if he is aware of this phenomenon, and I also wanted
 All right. Indeed.
 
 [01:36:43] Caller 7 (Brooke):  
-This week magazine covered this in 1993. In Taos, Vermont.
+Newsweek magazine covered this in 1993 in Taos, Vermont.
 
 [01:36:51] Art Bell:  
 Taos, New Mexico.
@@ -969,10 +969,10 @@ Yes,
 And how sonar or radiation affects the animals and their means of thinking and how it disorients them and confuses them.
 
 [01:37:29] Art Bell:  
-And according to the story I have, does the same thing to people. There really is a big story right now that I bet you're aware of, Colm, going on in Germany. Some sort of in Germany's southwest, people it says are being driven to distraction by a mysterious nocturnal buzzing noise. Seriously enough for the local authorities there to decide to investigate the matter scientifically. Many have been complaining of racing pulse, fatigue, along with a sense of excitation, uncontrollable muscle quivering during their resulting insomnia. This is going on all over the southwest of Germany. It did go on in Taos. It's pretty weird. Have you been hearing about it?
+And according to the story I have, it does the same thing to people. There really is a big story right now that I bet you're aware of, Colm, going on in Germany. Some sort of in Germany's southwest, people it says are being driven to distraction by a mysterious nocturnal buzzing noise. Seriously enough for the local authorities there to decide to investigate the matter scientifically. Many have been complaining of racing pulse, fatigue, along with a sense of excitation, uncontrollable muscle quivering during their resulting insomnia. This is going on all over the southwest of Germany. It did go on in Taos. It's pretty weird. Have you been hearing about it?
 
 [01:38:15] Colm Kelleher:  
-I've been hearing the reports from Germany, but we have now we really no background on it at all beyond the news reports. And yeah, we certainly were aware of the Taos hum that went on several years ago, but that has never been resolved either. But it certainly wouldn't surprise me that there's these intense physiological reactions in response to different frequencies of sound.
+I've been hearing the reports from Germany, but we have really no background on it at all beyond the news reports. And yeah, we certainly were aware of the Taos hum that went on several years ago, but that has never been resolved either. But it certainly wouldn't surprise me that there's these intense physiological reactions in response to different frequencies of sound.
 
 [01:38:42] Art Bell:  
 Well,
@@ -1266,7 +1266,7 @@ A that there's a lack of
 Symmetry.
 
 [01:56:40] Caller 12 (Indo):  
-Yeah, that there's a lack of symmetry. I could walk you through it if you're looking at the actual picture that I'm looking at by Steve Alexander. It's on Art's website. Let me see. From it's at `artbell.com/circles5.html`.
+Yeah, that there's a lack of symmetry. I could walk you through it if you're looking at the actual picture that I'm looking at by Steve Alexander. It's on Art's website. Let me see. It's at `artbell.com/circles5.html`.
 
 [01:56:59] Art Bell:  
 Okay, well, I can't put all that in right now, but I'll see if I can get to the. I think at a moment I can get to the big picture of it here. Hold on, just one second.
