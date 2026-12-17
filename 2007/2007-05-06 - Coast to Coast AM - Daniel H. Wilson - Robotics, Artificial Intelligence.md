@@ -9,9 +9,9 @@ From the high desert and the great American Southwest, I bid you all good evenin
 
 Okay, scientists in the U.S. say that initial data from a new way of scanning Mars has now shown up to half of the red planet's surface may contain ice. The new method of scanning for water offers vastly more accurate readings than anything previous. The data could prove vital for the Phoenix Mars mission, which launches this August and which will put a lander on the surface and it will dig for ice. The new data shows wide variation as to how deep below the surface the ice is. The deposits far beyond the ice that is known to exist in the planet's north pole could be so large that were they to melt, they'd literally deluge the planet in water, forming an ocean that would cover the whole planet. That's a lot of water. Big Brother is getting closer every day. In Britain, the British government is taking Big Brother pretty literally by adding lip-reading technology to some of the four million or so surveillance cameras now already in place, in order to identify terrorists and criminals by watching what everybody says, Electronic Design is reporting the Home Office is interested in a project being pursued by a senior lecturer in computer vision at the University of East Anglia, Norwich, England. Computer-based lip-reading technology would help video surveillance systems spot people planning a crime or a terrorist attack by literally watching suspects' lips move for clues. They did that several years ago. Began it actually at a Super Bowl game that I went to. So now it'll move from facial identification to what's the guy saying. Boy, I'll tell you.
 
-Consider someone who has just died of a heart attack. His organs are intact; he hasn't lost blood. All that's happened is his heart has stopped beating. That's actually quite a bit-the definition of clinical death, actually-and his brain has shut down to conserve oxygen. But what actually has happened? Has he really died? As recently as 1993, when Dr. Sherwin Nuland wrote the bestseller *How We Die*, the conventional answer was that his cells had died. The patient couldn't be revived because the tissues of his brain and heart had suffered irreversible damage from lack of oxygen. This process was understood to begin just oh four or five minutes after the heart stops. If the patient doesn't receive cardiopulmonary resuscitation within that time, and if his heart can't be restarted soon thereafter, he's unlikely to recover. The dogma went unquestioned until researchers actually looked at oxygen-starved heart cells under a microscope. What they saw amazed them. According to Dr. Lance Becker, an authority on emergency medicine at the University of Pennsylvania, after about an hour, we couldn't see evidence the cells had yet died. We thought we'd done something wrong. In fact, cells cut off from their blood supply died only hours later. But if the cells are still alive, why can't doctors revive someone who's been dead for an hour? Because once the cells have been without oxygen for more than five minutes, they die. When their oxygen supply is resumed, it was that astounding discovery. Becker says it led him to his post as the director of Penn Center for Resuscitation Science, a newly created research institute operating on one of medicine's newest frontiers, treating the dead. Biologists are still grappling with the implications of this new view of cell death-not passive extinguishment, like a candle flickering out when you cover it with a glass, but rather an active biochemical event triggered by reperfusion, the resumption of oxygen supply. Research takes them deep into the machinery of the cell, to the tiny membrane-enclosed structures known as mitochondria, where a cellular fuel is oxidized to provide energy. Mitochondria control the process known as apoptosis. I guess it is the programmed death of abnormal cells. That is the body's primary defense against cancer. "It looks to us," said Becker, "as if the cellular surveillance mechanism cannot tell the difference between a cancer cell and a cell being reperfused with oxygen. Something throws a switch that makes the cell die. With this realization came another: that standard emergency room procedure has it exactly wrong, backwards. When someone collapses on the street of cardiac arrest, if he's lucky, he'll receive immediate CPR, maintaining circulation till he can be revived in the hospital. But the rest will have gone 10, 15 minutes or more without a heartbeat by the time they reach the emergency department. Then what happens? We give them oxygen, says Becker. We jolt the heart with paddles. We pump in epinephrine to force it to beat, so it's taking up more oxygen. Blood-starved heart muscle suddenly forced and flooded with oxygen-precisely the situation that leads to cell death. Instead, Becker says we should aim to reduce-that's reduce oxygen uptake, slow metabolism, and adjust the blood chemistry for gradual and safe reperfusion. In other words, we're doing it exactly backwards.
+Consider someone who has just died of a heart attack. His organs are intact; he hasn't lost blood. All that's happened is his heart has stopped beating. That's actually quite a bit-the definition of clinical death, actually-and his brain has shut down to conserve oxygen. But what actually has happened? Has he really died? As recently as 1993, when Dr. Sherwin Nuland wrote the bestseller *How We Die*, the conventional answer was that his cells had died. The patient couldn't be revived because the tissues of his brain and heart had suffered irreversible damage from lack of oxygen. This process was understood to begin just oh four or five minutes after the heart stops. If the patient doesn't receive cardiopulmonary resuscitation within that time, and if his heart can't be restarted soon thereafter, he's unlikely to recover. The dogma went unquestioned until researchers actually looked at oxygen-starved heart cells under a microscope. What they saw amazed them. According to Dr. Lance Becker, an authority on emergency medicine at the University of Pennsylvania, after about an hour, we couldn't see evidence the cells had yet died. We thought we'd done something wrong. In fact, cells cut off from their blood supply died only hours later. But if the cells are still alive, why can't doctors revive someone who's been dead for an hour? Because once the cells have been without oxygen for more than five minutes, they die. When their oxygen supply is resumed, it was that astounding discovery. Becker says it led him to his post as the director of Penn Center for Resuscitation Science, a newly created research institute operating on one of medicine's newest frontiers, treating the dead. Biologists are still grappling with the implications of this new view of cell death-not passive extinguishment, like a candle flickering out when you cover it with a glass, but rather an active biochemical event triggered by reperfusion, the resumption of oxygen supply. Research takes them deep into the machinery of the cell, to the tiny membrane-enclosed structures known as mitochondria, where a cellular fuel is oxidized to provide energy. Mitochondria control the process known as apoptosis. I guess it is the programmed death of abnormal cells. That is the body's primary defense against cancer. "It looks to us," said Becker, "as if the cellular surveillance mechanism cannot tell the difference between a cancer cell and a cell being reperfused with oxygen. Something throws a switch that makes the cell die." With this realization came another: that standard emergency room procedure has it exactly wrong, backwards. When someone collapses on the street of cardiac arrest, if he's lucky, he'll receive immediate CPR, maintaining circulation till he can be revived in the hospital. But the rest will have gone 10, 15 minutes or more without a heartbeat by the time they reach the emergency department. Then what happens? We give them oxygen, says Becker. We jolt the heart with paddles. We pump in epinephrine to force it to beat, so it's taking up more oxygen. Blood-starved heart muscle suddenly forced and flooded with oxygen-precisely the situation that leads to cell death. Instead, Becker says we should aim to reduce-that's reduce oxygen uptake, slow metabolism, and adjust the blood chemistry for gradual and safe reperfusion. In other words, we're doing it exactly backwards.
 
-Speaking of hearts, here's a man in Montreal with no heartbeat. Yet he lives. He is a 65-year-old Quebec man who received a new long-term mechanical heart last month, which is being described as well. He's being described as the only living Canadian without a pulse. Dr. Renzo Cecere implanted the HeartMate II mechanical heart into Gérard Langevin in a three-hour operation, November 23rd. Officials at McGill University Health Centre say the device, which is about the size of a flashlight battery, might last up to ten years. Now that's quite a few more years than conventionally you get. What they currently have lasts two or three years. So he has no detectable blood pressure whatsoever, and no heartbeat, and yet he lives. Cost about a hundred grand. They paid for it. Good news for those of us who were, and I certainly was, very dismayed at the cancellation of Dead Like Me. I thought that was great show, the dark comedy about the trials and tribulations of a group of grim reapers. Going to come back to life, at least briefly. Dead Like Me, the popular Showtime TV series starring Mandy Patinkin and Ellen Muth, I interviewed Ellen Muth, is returning as a made-for-DVD movie. MGM told `Moviehole.com` that Stephen Herek, the Mighty Ducks, will direct the new film. No word yet who's going to be starring in the film, but I hope they keep the original cast. Well, all right, there you have it. All the rest of the news. Let's now move to one of the wildcard lines and say good morning. You're on the air.
+Speaking of hearts, here's a man in Montreal with no heartbeat. Yet he lives. He is a 65-year-old Quebec man who received a new long-term mechanical heart last month, which is being described as well. He's being described as the only living Canadian without a pulse. Dr. Renzo Cecere implanted the HeartMate II mechanical heart into Gérard Langevin in a three-hour operation, November 23rd. Officials at McGill University Health Centre say the device, which is about the size of a flashlight battery, might last up to ten years. Now that's quite a few more years than conventionally you get. What they currently have lasts two or three years. So he has no detectable blood pressure whatsoever, and no heartbeat, and yet he lives. Cost about a hundred grand. They paid for it. Good news for those of us who were, and I certainly was, very dismayed at the cancellation of Dead Like Me. I thought that was great show, the dark comedy about the trials and tribulations of a group of grim reapers. Going to come back to life, at least briefly. Dead Like Me, the popular Showtime TV series starring Mandy Patinkin and Ellen Muth, I interviewed Ellen Muth, is returning as a made-for-DVD movie. MGM told `moviehole.com` that Stephen Herek, the Mighty Ducks, will direct the new film. No word yet who's going to be starring in the film, but I hope they keep the original cast. Well, all right, there you have it. All the rest of the news. Let's now move to one of the wildcard lines and say good morning. You're on the air.
 
 [00:14:48] Caller 1:  
 Morning, Art.
@@ -56,13 +56,13 @@ Hey, Robin Falkov's wonderful effort is apparently having tremendous impact. The
 All right, and we're urging them. Excuse me, we're urging them to do what?
 
 [00:17:04] Caller 3 (Stephen):  
-To not pass the Senate bill they're attempting to put through. For the exact number on the bill, I believe it's 1082, but I don't have that paper right in front of me. Against Google-
+To not pass the Senate bill they're attempting to put through. For the exact number on the bill, I believe it's 1082, but I don't have that paper right in front of me. Just Google-
 
 [00:17:15] Art Bell:  
 Excuse me.
 
 [00:17:16] Caller 3 (Stephen):  
-Or Robin Falkov, and you get the exact same thing.
+For Robin Falkov, and you get the exact same thing.
 
 [00:17:18] Art Bell:  
 Exactly. The Senate bill which would do what?
@@ -83,7 +83,7 @@ I have a little Chevy now, which is just like the Geo.
 All right. I still got my Festiva, and we're cruising along here in Mill Valley,
 
 [00:17:39] Art Bell:  
-And I use it 90 percent of the time. It's a wonderful little car. My wife has a driver's permit; she's about to take her test, and we use that car for just about everything. Tomorrow we will use it to go to Las Vegas for another visit, which now will be on a weekly basis until Asia Rayne joins us June first. What a day that's going to be! First-time caller line, you are on the air. Hello,
+And I use it 90% of the time. It's a wonderful little car. My wife has a driver's permit; she's about to take her test, and we use that car for just about everything. Tomorrow we will use it to go to Las Vegas for another visit, which now will be on a weekly basis until Asia Rayne joins us June 1st. What a day that's going to be! First-time caller line, you are on the air. Hello,
 
 [00:18:10] Caller 4:  
 Excuse me. Hello, Art. Good evening. Just calling about the storm in Kansas, the tornado. It was classified as an F5. It was that. Winds of 205 miles an hour.
@@ -583,7 +583,7 @@ So not necessarily.
 Yeah, not necessarily. You know, in the United States, we, you know, we do have a lot of rules in place that you know, and a lot of mechanisms for determining when the rules are broken as well.
 
 [01:05:07] Art Bell:  
-Well, you know, I've had when I do this kind of program in the past, Doctor, we you know, you get a lot of people writing saying it is so immoral. Are sending out machines to do the killing for us, but then of course you get a quick rush of people saying, "What? What are you talking about? Immoral? That's not immoral as compared to sending our young men and women out to do the job and dying in. Well, every day we get the news from Iraq, right?
+Well, you know, I've had when I do this kind of program in the past, Doctor, we you know, you get a lot of people writing saying it is so immoral. Are sending out machines to do the killing for us, but then of course you get a quick rush of people saying, "What? What are you talking about? Immoral? That's not immoral as compared to sending our young men and women out to do the job and dying." And, well, every day we get the news from Iraq, right?
 
 [01:05:36] Daniel H. Wilson:  
 Yeah, that's true, and you know, and so far in Iraq there have been a lot of mobile robots that have saved lives by going out and tagging the improvised explosive devices, right? So instead of having a man walk over and kick a junk pile to see if there's a bomb in there, right? They'll send a robot, and you know, I've actually at conferences met Marines who have used these things, and you know, their intent. Of course, you know they're there to sell the. Particularly, what I'm talking about is the TALON from Foster-Miller. It's a really cruel-looking robot. It's black. It's really scary-looking. But apparently, you know, it does its job, and they get blown up and they get repaired in the field all the time.
@@ -601,7 +601,7 @@ But you know, are you actually afraid that one day in our future, and I don't kn
 You know, no.
 
 [01:07:27] Art Bell:  
-You don't. You don't believe that.
+You don't believe that?
 
 [01:07:28] Daniel H. Wilson:  
 No, I don't. I you know the book is in the humor section, and you know, How to Survive a Robot Uprising. The thing is, I'm not personally afraid that a robot uprising is going to happen, but you know, you never can you can't be too safe, you know. So, all the information that's in the you know it's all real. I mean, I didn't I literally asked people, you know, how can a humanoid robot be this how tall how big could it be? Could it be the size of you know like what you see in Star Wars? And it's really interesting to ask roboticists this kind of questions because they'll come back with real answers. You know, they'll work it out on a napkin if they.
@@ -646,7 +646,7 @@ Well, yeah, we got it out there. The it was you know it was very docile for a mi
 Wow, how long might it be, Doctor, before we actually do have servant level robots?
 
 [01:11:52] Daniel H. Wilson:  
-You know, the question is whether we want them. You know, it doesn't really seem like Americans want it as bad as the Japanese and the Koreans. They. So, if you look at the pace of humanoid robotics research in Japan, they're really focusing on humanoid robots that are going to be servants. They are definitely going to go into your home. They're going to pick up all your tools. They're going to use your broom. They're going to wash your dishes, just a total general purpose servant. And that's a long ways off. It's a really optimistic it's a really optimistic goal to reach.
+You know, the question is whether we want them. You know, it doesn't really seem like Americans want it as bad as the Japanese and the Koreans. They. So, if you look at the pace of humanoid robotics research in Japan, they're really focusing on humanoid robots that are going to be servants. They are definitely going to go into your home. They're going to pick up all your tools. They're going to use your broom. They're going to wash your dishes, just a total general purpose servant. And that's a long ways off. It's a really optimistic goal to reach.
 
 [01:12:26] Art Bell:  
 Why do you think Americans, as opposed to the Japanese, are not as interested?
@@ -789,7 +789,13 @@ The Japanese are coming up with all the cool robots. I mean-
 Well-
 
 [01:23:08] Art Bell:  
-They've got. I've seen them. I've seen them. Yeah, you've seen the most amazing. Yeah, that's it. Yeah, Japanese are doing it, and I just, I do, I really do wonder why. And if you move over to the American side now, why are we so much against the idea of humanoids?
+They've got. I've seen them. I've seen them.
+
+[01:23:11] Daniel H. Wilson:  
+Yeah, you've seen it.
+
+[01:23:12] Art Bell:  
+The most amazing. Yeah, that's it. Yeah, Japanese are doing it, and I just, I do, I really do wonder why. And if you move over to the American side now, why are we so much against the idea of humanoids?
 
 [01:23:29] Daniel H. Wilson:  
 Well, yes, it's because there's no. Basically, it's because there's no bottom line. We're really driven by robotics research. Is driven a lot by healthcare. You know, how are we going to deal with the baby boomer crisis? So that's where I got all my money, for instance, to do my research. It's driven a lot by DARPA, which that does not necessarily, by the way, mean that whatever you create, if you produce it on DARPA money, that it's going to have a gun attached to it. I mean, these are the. This is the agency that funded the development of the internet, you know, and a lot of other really basic fundamental research.
@@ -879,7 +885,7 @@ You know, I wasn't aware of that.
 Yeah, it's a
 
 [01:32:41] Art Bell:  
-Lexus will park itself.
+Lexus will park itself?
 
 [01:32:43] Daniel H. Wilson:  
 It's uncanny, and it also is interesting because it brings up a lot of liability issues, right? I mean, so if your Lexus scrapes against someone's car, whose fault is that? I mean, ideally it's you know, your fault, and I think that's part of the reason why you actually have to have your foot on the brake while the Lexus does its intelligent parking.
@@ -988,7 +994,7 @@ Well, you know, I think that it's all about preparation when it comes to the hyp
 So the house might be connected to the car and the lawnmower and all the rest of it. So there's any number of ways you could die.
 
 [01:42:00] Daniel H. Wilson:  
-That is a really practical. That is a really practical aspect, actually, of having a smart house. Is it can it collects all this information that it can share. I saw a really cool study where there's a mobile robot that's in the house, and the thing is, you know how you do that dance whenever you're at the grocery store and somebody's going down the aisle, you both go left, you both. You don't want to be doing that with your robot all the time in the house. I mean, what would be more annoying than that? So I saw a study where they actually use data from a smart house, from an embedded sensor, to tell a mobile robot when to get out of the way of a person that's walking through. It seems a key thing.
+That is a really practical aspect, actually, of having a smart house. Is it can it collects all this information that it can share. I saw a really cool study where there's a mobile robot that's in the house, and the thing is, you know how you do that dance whenever you're at the grocery store and somebody's going down the aisle, you both go left, you both. You don't want to be doing that with your robot all the time in the house. I mean, what would be more annoying than that? So I saw a study where they actually use data from a smart house, from an embedded sensor, to tell a mobile robot when to get out of the way of a person that's walking through. It seems a key thing.
 
 [01:42:39] Art Bell:  
 They have refrigerators now that tell you when to restock, and I suppose that could be turned against you somehow. Anyway, let's move on. Your latest book is about technology that never was, and there's a lot of that. And the jetpack certainly is one of them. Where in the world are our jetpacks? We were supposed to have them by now, and I thought they were cool then. I think they're cool now. Why don't we have them?
@@ -1081,7 +1087,7 @@ That's right.
 And you know, and I-that's great, man. I can't-I can hardly believe that that's even, you know, something people are really legitimately working on, and it's just wonderful.
 
 [01:50:46] Art Bell:  
-It is. In September, I plan to go up in the zero-G plane when it gets to actually, it's already in Las Vegas, and see what weightlessness really is like.
+It is. In September, I plan to go up in the zero-G plane when it gets to Las Vegas. Actually, it's already in Las Vegas, and see what weightlessness really is like.
 
 [01:50:59] Daniel H. Wilson:  
 You know, they call it the vomit comet, right?
@@ -1126,13 +1132,13 @@ Well, you know, we've got those. They're doing it right now.
 Not commonly, though.
 
 [01:52:37] Daniel H. Wilson:  
-Yeah, that's true. Well, but I think that that's on the short horizon. Seeing special purpose robots that are around the house, you know, and it's kind of I've noticed this thing where you know when I started writing this, I was thinking, you know, I just I was out of a bar conversation. I said, you know, where is my job? Where is all this stuff? You know, I was kind of incensed, and then I started looking and I realized, you know, we got a lot of it. It's just that we immediately take it for granted. As soon as we have some technology, it's just part of the scenery. There's no mystique about it. And it just becomes completely mundane.
+Yeah, that's true. Well, but I think that that's on the short horizon. Seeing special purpose robots that are around the house, you know, and it's kind of I've noticed this thing where you know when I started writing this, I was thinking, you know, I just I was out of a bar conversation. I said, "You know, where is my job? Where is all this stuff?" You know, I was kind of incensed, and then I started looking and I realized, you know, we got a lot of it. It's just that we immediately take it for granted. As soon as we have some technology, it's just part of the scenery. There's no mystique about it. And it just becomes completely mundane.
 
 [01:53:18] Art Bell:  
 Doctor, would it be possible one day to program a machine to love unconditionally, much as we saw in AI?
 
 [01:53:29] Daniel H. Wilson:  
-Well, so yeah, yeah, that's a that's an interesting question, and I think it boils down to the difference in hardware and between human beings and between machines. And so, if you think of love as being some sort of chemical reaction in a human brain, then you know, no. If you want to make that kind of robot, just you know, have a kid. But in terms of having a machine that perfectly mimics the all the physiological symptoms of being in love, right? Yeah, we're all over that. And you know what is amazing? Actually, this is. Sorry, I get excited about robots. We what all the researchers have found is that human beings will just project like crazy onto anything that's even remotely animal-like or life-like. So there's this really great, you know, it's one thing to be waited on hand and foot by a robot. Actually, I don't think that's really that healthy, particularly for someone who's losing their functionality over time. What's really good is to give somebody something to take care of, to give them something that empowers them, so they feel like they're you know useful. And there's a robot called Paro, who looks like a baby harp seal, which is awfully cute. It's a little white thing with big black eyes, and as soon as you see it, I mean, you just you can't help it. You want to pet it. I saw it at a conference, and it was handed around a room. Every roboticist was, I mean, these are people that are familiar with being around robots, but they were pushing each other out of the way just to pet this thing.
+Well, so yeah, yeah, that's an interesting question, and I think it boils down to the difference in hardware and between human beings and between machines. And so, if you think of love as being some sort of chemical reaction in a human brain, then you know, no. If you want to make that kind of robot, just you know, have a kid. But in terms of having a machine that perfectly mimics the all the physiological symptoms of being in love, right? Yeah, we're all over that. And you know what is amazing? Actually, this is. Sorry, I get excited about robots. We what all the researchers have found is that human beings will just project like crazy onto anything that's even remotely animal-like or life-like. So there's this really great, you know, it's one thing to be waited on hand and foot by a robot. Actually, I don't think that's really that healthy, particularly for someone who's losing their functionality over time. What's really good is to give somebody something to take care of, to give them something that empowers them, so they feel like they're you know useful. And there's a robot called Paro, who looks like a baby harp seal, which is awfully cute. It's a little white thing with big black eyes, and as soon as you see it, I mean, you just you can't help it. You want to pet it. I saw it at a conference, and it was handed around a room. Every roboticist was, I mean, these are people that are familiar with being around robots, but they were pushing each other out of the way just to pet this thing.
 
 [01:55:09] Art Bell:  
 Yeah, this is something the Japanese are doing a lot of, right?
@@ -1274,7 +1280,7 @@ Fine.
 Yeah, this is Carl in Missouri. I was wondering, Doctor Wilson is a man of considerable intelligence himself. Are you artificial intelligence or part artificial intelligence, Doctor Wilson?
 
 [02:05:33] Daniel H. Wilson:  
-Not yet. You know, I do. I do misplace my keys a worrying amount of time, and there are there is some research in prosthetics. You know, extra memory for a person. So, for instance, you might have a camera that accompanies you everywhere, and then it remembers where your keys are, and you simply ask it, or it remembers the faces of people you meet. You never. You always remember.
+Not yet. You know, I do misplace my keys a worrying amount of time, and there are there is some research in prosthetics. You know, extra memory for a person. So, for instance, you might have a camera that accompanies you everywhere, and then it remembers where your keys are, and you simply ask it, or it remembers the faces of people you meet. You never. You always remember.
 
 [02:05:59] Caller 12 (Carl):  
 Yeah, it probably build it into a cell phone.
@@ -1382,7 +1388,7 @@ I don't think that takes anything away from your belief in a higher power at all
 I understand that now. Yeah, nor do I. The comment I wanted to make about a propulsion system: if you were to robotics has a problem with movement, you know, climbing stairs and freedom of movement. Has a propulsion system been developed where you use magnets within the robot, and you work on a grid that is you know able to repel the magnet? If you understand what I'm saying, how you can take a magnet, turn it one way, it attracts; the other way, it repels. And you could have a series of magnets within the robot such that it would provide lift and propulsion just by tilting these magnets. And in the floor, the work area of this robot would be-in the space would have a metallic floor, either a subfloor or a metallic tile, and then there would be a grid within there for coordinates. Is that something-that way you could have a very lightweight robot, it could climb stairs because it would never touch them.
 
 [02:15:24] Daniel H. Wilson:  
-And you'd have to structure the environment so that you have metal floors
+And you'd have to structure the environment so that you have metal floors.
 
 [02:15:30] Caller 13 (Harry):  
 That's right, yes.
@@ -1440,7 +1446,7 @@ I think that's a really scary setup, mainly because, well, there's really no roo
 Yes.
 
 [02:19:34] Daniel H. Wilson:  
-The problem is that it would never know when to make exceptions for special circumstances or special things that's never seen before. And that's kind of a key. You know, I you know, I guess that's what if you wanted to avoid any new legislation from you know that kind of thing. Then yes, this would be great. But the fact is, there's a reason we don't have the same laws we had in 1900. You know, that's right. It's because continually new precedents are being set and new situations are arising, especially and maybe ironically because of technology. You know, could you imagine all the new laws that would have to come into effect?
+The problem is that it would never know when to make exceptions for special circumstances or special things that's never seen before. And that's kind of a key. You know, I guess that's what if you wanted to avoid any new legislation from you know that kind of thing. Then yes, this would be great. But the fact is, there's a reason we don't have the same laws we had in 1900. You know, that's right. It's because continually new precedents are being set and new situations are arising, especially and maybe ironically because of technology. You know, could you imagine all the new laws that would have to come into effect?
 
 [02:20:13] Art Bell:  
 Sure. Well, but there's always human appeal. I mean, you could leave the drudgery of everyday lower level sentencing to computers, I suppose, and then you could always have human appeal.
@@ -1521,7 +1527,7 @@ That was probably Dragon Dictate, which I also used and was unable to. I could n
 Yes.
 
 [02:28:00] Daniel H. Wilson:  
-Eventually, it learns how to it learns how to figure out what you're saying. Another interesting thing is people learn how to talk to the machine. Over time, you're I mean, we are all learning all the time. We can't help it. We can't turn it off. It's what makes people great. And so we learn how to game the machine so that it's more likely to recognize what we're saying. And that's another interesting thing that people do.
+Eventually, it learns how to figure out what you're saying. Another interesting thing is people learn how to talk to the machine. Over time, you're I mean, we are all learning all the time. We can't help it. We can't turn it off. It's what makes people great. And so we learn how to game the machine so that it's more likely to recognize what we're saying. And that's another interesting thing that people do.
 
 [02:28:24] Art Bell:  
 Why are our computers not talking back to us very much yet?
@@ -1563,10 +1569,10 @@ That's got a nice symmetry to it. I think you know the way. The thing is that th
 How do you reward or punish a robot?
 
 [02:32:38] Daniel H. Wilson:  
-With a number. Yeah, you tell it that you got a one or you got a negative one, and then it feeds that number into the algorithm, and then it tends to it tries to go for the stuff that's going to get it a high number,
+With a number. Yeah, you tell it that you got a one or you got a negative one, and then it feeds that number into the algorithm, and then it tends to it tries to go for the stuff that's going to get it a high number, which is a big reward.
 
 [02:32:53] Art Bell:  
-Which is a big reward, right? Okay, Bill in Las Vegas, you're on with Dr. Wilson.
+Right. Okay, Bill in Las Vegas, you're on with Dr. Wilson.
 
 [02:32:58] Caller 18 (Bill):  
 Hi, Art and Dr. Daniel Wilson. It's always a pleasure, Art. I have a question, but I'd like to preface it with a little bit of information, and it'll become readily apparent why. First of all, I heard the doctor speaking about a robot that was essentially identical to a human from the waist up, with joint movement and so on. And I only caught about the last hour and a half of your program so far. Then the other issue I wanted to mention was the Isaac Asimov type robot, where you're talking about something that's a humanoid type robot. Well, okay, with those two things mentioned, the question was there was a project, and I believe it started in the '90s. I want to say 1999, and it was supposed to be a 10-year project to synthesize human intellect. And the project was it's kind of hazy because I just I think I read it in Scientific American or someplace, but it was a 10-year project, and five years into it, either DoD took over or just kind of took the whole thing and said we're not giving any more information and we're going to control it. Did the doctor or you have any information about that project and humanoid work?
@@ -1587,7 +1593,7 @@ There you go. All right, you've got, Doctor, you've got two books. All right, Ho
 Yeah, Jetpack just came out a couple weeks ago, so
 
 [02:36:21] Art Bell:  
-Available Amazon and that sort of thing.
+Available Amazon and that sort of thing?
 
 [02:36:24] Daniel H. Wilson:  
 Sure. Yeah.
