@@ -155,7 +155,7 @@ Yeah, how's that?
 Well, I'd like to suck on blood now. No, I'm just kidding. It's it was good. It really, really worked, you know. And I, if I thought I'd get through to email you, I would have emailed you. But you really should get one. They're like a million times better than they used to be. They're half as much money. They're just awesome. And I don't even need one anymore, but I still have it.
 
 [00:30:29] Art Bell:  
-Well, congratulations is all I can say to you. I've heard a lot of things about inversion tables. I've never tried it. You know, you get a table and turn upside down. I've never. That's one thing I've never tried. So it puts a weight totally going the other way. I am my hang gliding accident. Ooh, that was a whopper. That really was a whopper. And the funny part was, you know, it was part of a radio promotion and everything. The instructor told me nothing can go wrong. You know, we're on this hill, and nothing can go wrong. And well, then as I lay there with my arm broken, shattered, and the hang glider on top of my arm, you know, the cross pole on top of my arm, I looked up the instructor who was right there, and I said I thought you said nothing could go wrong. He said, well, right, except nobody could have accounted for this crosswind. You know, he never told me there could be a crosswind and then something could go wrong. He told me that as I lay there with this numb, horrible, broken arm, but I still have this irrepressible urge to fly. First time caller line, you're on the air. Good morning.
+Well, congratulations is all I can say to you. I've heard a lot of things about inversion tables. I've never tried it. You know, you get a table and turn upside down. I've never. That's one thing I've never tried. So it puts a weight totally going the other way. Oh yeah, my hang gliding accident. Ooh, that was a whopper. That really was a whopper. And the funny part was, you know, it was part of a radio promotion and everything. The instructor told me nothing can go wrong. You know, we're on this hill, and nothing can go wrong. And well, then as I lay there with my arm broken, shattered, and the hang glider on top of my arm, you know, the cross pole on top of my arm, I looked up the instructor who was right there, and I said I thought you said nothing could go wrong. He said, well, right, except nobody could have accounted for this crosswind. You know, he never told me there could be a crosswind and then something could go wrong. He told me that as I lay there with this numb, horrible, broken arm, but I still have this irrepressible urge to fly. First time caller line, you're on the air. Good morning.
 
 [00:31:45] Caller 5:  
 Good morning. How are you, Mr. Bell?
@@ -173,7 +173,7 @@ Oh, no kidding! You're actually at the space center.
 I'm at the space center.
 
 [00:31:55] Art Bell:  
-Uh huh. You're there to observe. You go see the launch.
+Uh huh. You're there to observe. You're going to see the launch.
 
 [00:31:59] Caller 5:  
 Yes, sir.
@@ -1442,10 +1442,10 @@ Is it probable that there was, as we understand it, no such thing as time prior 
 I think that nobody knows about that. That is our time.
 
 [02:28:36] Art Bell:  
-In other words, when there were no objects, if there was, when there was
+In other words, when there were no objects, if there was ever such...
 
 [02:28:39] Russell Targ:  
-No space, there was no time.
+When there was no space, there was no time.
 
 [02:28:41] Art Bell:  
 Yeah, exactly. All right. First time caller line. You're on the air with Dr. Russell Targ. Good morning. Hello.
