@@ -1360,7 +1360,7 @@ Well, it has a picture that was taken by an astronomer who was using 35 millimet
 Right.
 
 [01:33:56] Caller 23 (Janice):  
-This was published in Sky & Telescope, June of 1958. The photo was taken in ' 56.
+This was published in Sky & Telescope, June of 1958. The photo was taken in '56.
 
 [01:34:05] Art Bell:  
 Right.

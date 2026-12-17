@@ -211,7 +211,7 @@ Khrushchev kept timing his international promenades, you know, to coincide with 
 I'm old enough to remember Sputnik Day. You know the beep beep beep thing that sent chills up the back of all Americans.
 
 [00:18:38] Richard C. Hoagland:  
-Well, on July twentieth, nineteen sixty five, the spacecraft I'm about to talk about, unmanned Soviet spacecraft Zond 3, and there's a whole rather remarkable discussion about Zond three we could get into if we want to later on in the morning. Was sent to the moon rather suddenly and abruptly by the Soviets. It was not supposed to go anywhere. It in fact was supposed to sit and wait patiently for two years so they could send it to Mars. Suddenly, in July of ' 65, the the Soviets got a bee up their bonnet. You like that?
+Well, on July twentieth, nineteen sixty five, the spacecraft I'm about to talk about, unmanned Soviet spacecraft Zond 3, and there's a whole rather remarkable discussion about Zond three we could get into if we want to later on in the morning. Was sent to the moon rather suddenly and abruptly by the Soviets. It was not supposed to go anywhere. It in fact was supposed to sit and wait patiently for two years so they could send it to Mars. Suddenly, in July of '65, the the Soviets got a bee up their bonnet. You like that?
 
 [00:19:12] Art Bell:  
 I do.
@@ -696,7 +696,7 @@ That's just exactly what we think has happened. All right.
 I mean, it really is true. I remember the moon, the moon, the moon, and then suddenly, it's like the steel door came down.
 
 [01:00:40] Richard C. Hoagland:  
-Yep. Remember, I was science advisor to what some people have termed the most trusted man in America. I was covering the you know Apollo missions with Walter Cronkite when we were going to and from the moon. And if anybody had told me then, in the late ' 60s, that in fact you know we were not being told the whole truth,
+Yep. Remember, I was science advisor to what some people have termed the most trusted man in America. I was covering the you know Apollo missions with Walter Cronkite when we were going to and from the moon. And if anybody had told me then, in the late '60s, that in fact you know we were not being told the whole truth,
 
 [01:01:10] Art Bell:  
 Yes,
@@ -1476,7 +1476,7 @@ By Monday, remember, we're going to drop the second shoe on this. Monday, we're 
 Good. All right. I've got a fax here. I think you ought to hear. Here it is. Hi, Art and Richard. While working in the aerospace industry for a defense contractor, I was told something that was rather hard to believe. In retrospect, this story now rings with a strange sound of truth. I was in hopes that your guest tonight could provide input on the matter. A respected engineer in our work group told us of photographs, pictures that were taken while a U.S. craft orbited the moon. These pictures were carefully screened prior to being released to the public. Via the numbered frames, it was obvious that many of the frames had been withheld from public view, and that was never openly questioned. In recent years, the pictures that were released to the public can be digitally enhanced to reveal structures on the surface of the moon; these structures are clearly not natural formations and resemble a city left in ruins. Now, with powerful computers at the public's fingertips, these pictures have become sensitive information. Needless to say, the pictures that have been released are no longer available to the public. This is supposedly due to a loss of archived films. Now, I find the engineer's story easier to accept, and the story of missing archived films more difficult. Any comments or information from your guest?
 
 [01:51:44] Richard C. Hoagland:  
-Well, basically, this corroborates what we've been saying, but with only one possible exception. We have found no evidence that the data which is out there is somehow suddenly turning up missing. What they're doing is they're trying to censor it by means of price. When we started this investigation and went public in ' 94, you know, you could call up the National Space Science Data Center and, for a few dollars, get any negative that NASA had put out.
+Well, basically, this corroborates what we've been saying, but with only one possible exception. We have found no evidence that the data which is out there is somehow suddenly turning up missing. What they're doing is they're trying to censor it by means of price. When we started this investigation and went public in '94, you know, you could call up the National Space Science Data Center and, for a few dollars, get any negative that NASA had put out.
 
 [01:52:10] Art Bell:  
 Right.
@@ -1548,7 +1548,7 @@ Well, if you think of drilling through a hard substance like an obsidian bead or
 All right, Richard, hold on. One note for everybody tonight on KLAS in Las Vegas: It was announced that 60 Minutes is going to be doing a segment on Area 51. Lesley Stahl coming up this Sunday at seven, and I thought the audience ought to get that. All right, everybody, we're going to break, and then we'll get to the phones. Don't forget the only book signing I'm ever going to do later today in Oregon. Just hours from now, on my way to Portland, zoom zoom up to the Oregon Convention Center. We're going to have a book signing and sort of a meet, I guess. Any of you within range of Portland, see at high noon at the Oregon Convention Center. Hey there, as they say in the car commercials. Here we go again. This hour, I'm going to get the phone lines open, and we will let you ask Richard some questions. Art just talked with WNEP in Scranton, Pennsylvania, which is owned by the New York Times. They refuse to cover the story. They say though the national hookup ABC might carry it. That's from somebody in Scranton, Pennsylvania. There you go, Richard. Interesting.
 
 [01:57:39] Richard C. Hoagland:  
-Interesting. Well, see, it's interesting. If the New York Times is not there. Everybody else is. They'll kind of look because they're the ones that published in ' 60 that if this stuff was was was out there,
+Interesting. Well, see, it's interesting. If the New York Times is not there. Everybody else is. They'll kind of look because they're the ones that published in '60 that if this stuff was was was out there,
 
 [01:57:53] Art Bell:  
 Their own article, yeah,

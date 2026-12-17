@@ -859,7 +859,7 @@ Well, I I came across an unusual straw poll on the presidential president the ca
 Yes. huh.
 
 [01:21:39] Caller 14:  
-In my journal of April of ' 95, would you like to hear what 32 people had to say on a local call-in show that morning.
+In my journal of April of '95, would you like to hear what 32 people had to say on a local call-in show that morning.
 
 [01:21:49] Art Bell:  
 Well, I don't want to know what each and every one of the thirty-two said, but give me an idea.
@@ -1862,7 +1862,7 @@ You don't want to listen to that.
 I got three things. I got three answers. The reason, and also the cause and the effect. The reason you'll find where it says that in the days, in the last days, it'll be like the days of Sodom and Gomorrah. And so you go back to Sodom, Gomorrah, and what do you find? And you find that, to find the cause and the effect.
 
 [02:10:50] Art Bell:  
-Well, that would have been the ' 60s, Leonard. Sex, drug, rock and roll. Now we have AIDS.
+Well, that would have been the '60s, Leonard. Sex, drug, rock and roll. Now we have AIDS.
 
 [02:10:54] Caller 30 (Leonard):  
 Now we've got a letter from the White House telling about the Clinton administration pushing the homosexual agenda.
@@ -2339,7 +2339,7 @@ Well, it's the story of the millennium. How can anyone bypass this?
 Only with intentional thought.
 
 [02:24:55] Caller 35:  
-Well, of course. Well, it's been intentional thought since the early ' 60s, I guess.
+Well, of course. Well, it's been intentional thought since the early '60s, I guess.
 
 [02:25:00] Art Bell:  
 I mean, even I mean, this is a big story. Look, if if you bring NASA people forward who are willing to stand up and tell their story and say that NASA has not been telling the American people the truth, forget about Richard C. Hoagland, forget about the stuff on the moon or the monuments of Mars or any of the rest of it. If NASA people are going to stand up, then the press ought to be there, in my opinion.

@@ -615,7 +615,7 @@ They don't have to be happy about it, but they follow it.
 God bless Steve Forbes. Let's hope he makes it.
 
 [00:43:30] Art Bell:  
-I thank you for the call. Yeah, that's the big news, boy. Steve Forbes is just going nuts, and it's-I guess it's karma for Bob Dole. Poor Bob Dole. George Bush did it to him in ' 92, and now it looks like Forbes is going to do it to him this year. And and while I don't want him as the nominee, I feel sorry for him. Isn't that weird? I mean, I've been, in a way, not not not blasting Dole, but right along, I've been saying that I don't think he's the right man, and I still feel that. I nevertheless feel empathy for him. He has worked so hard. If there was such a thing as ascendancy by by tenure, then then Bob Dole certainly has earned it. Unfortunately, or fortunately, I guess we don't have ascendancy by tenure to the presidency, and we shouldn't have. And but but it still it doesn't stop me from feeling kind of sorry for him. Wildcard line, you're on the air. Good morning.
+I thank you for the call. Yeah, that's the big news, boy. Steve Forbes is just going nuts, and it's-I guess it's karma for Bob Dole. Poor Bob Dole. George Bush did it to him in '92, and now it looks like Forbes is going to do it to him this year. And and while I don't want him as the nominee, I feel sorry for him. Isn't that weird? I mean, I've been, in a way, not not not blasting Dole, but right along, I've been saying that I don't think he's the right man, and I still feel that. I nevertheless feel empathy for him. He has worked so hard. If there was such a thing as ascendancy by by tenure, then then Bob Dole certainly has earned it. Unfortunately, or fortunately, I guess we don't have ascendancy by tenure to the presidency, and we shouldn't have. And but but it still it doesn't stop me from feeling kind of sorry for him. Wildcard line, you're on the air. Good morning.
 
 [00:44:41] Caller 6:  
 Good morning, Art.
@@ -2457,7 +2457,7 @@ Yeah, I studied in Russia two years ago, and I'm looking. I want to go back and 
 Saint Well, I'm told Saint Petersburg, which is where the cruise ship is going, is beautiful-the most beautiful place you can see in Russia. But then, I'm debating whether I should get on a plane and go to Moscow. I kind of want to see Moscow. I know it's dark and sinister and scary, and the mobs there-the Russian mob-and all that. But I want to see it.
 
 [01:58:03] Caller 25 (Matt):  
-It's incredible. I studied in St. Petersburg, and I was there in the middle of winter, so I can't wait to see it in the middle of summer when it's all going to be lit up and it'll be light most of the time instead of dark. That's right. Moscow is just incredible, and I mean, of course, I was there right before October. You know, when you know, I was there in ' 93, January from January to May of ' 93.
+It's incredible. I studied in St. Petersburg, and I was there in the middle of winter, so I can't wait to see it in the middle of summer when it's all going to be lit up and it'll be light most of the time instead of dark. That's right. Moscow is just incredible, and I mean, of course, I was there right before October. You know, when you know, I was there in '93, January from January to May of '93.
 
 [01:58:24] Caller 25 (Matt):  
 Huh. So this was before the coup happened, and so it was a little different. And so Moscow little bit more scary than it was even when I was there.
@@ -2722,7 +2722,7 @@ You're kidding?
 No, no, you don't know, and I was calling you to tell you this because I've heard on your show this Charlie character a couple times.
 
 [02:15:39] Art Bell:  
-You think he's a graduate of the class of ' 70 or something?
+You think he's a graduate of the class of '70 or something?
 
 [02:15:42] Caller 30 (Ernie):  
 Well, I would bet money. He's probably probably taking this class, so and I and I thought of that, you know, and I it was just a few days ago. You might want to call him and get this guy's name or something. But

@@ -714,7 +714,7 @@ Lab reports have come back to someone and exist, I haven't been able to find any
 Well, let me ask this, Linda. I know that in the past you've been involved with foundations that give grants for study in these kinds of areas domestically in this country and look at some some cattle mutilations that sort of thing.
 
 [01:27:39] Linda Moulton Howe:  
-Yeah, about one year in ' 94, John Alchuler and I had a grant.
+Yeah, about one year in '94, John Alchuler and I had a grant.
 
 [01:27:44] Art Bell:  
 Okay, well, so there's no chance that money could be directed toward getting samples sent to a place where we could be damn sure we'd get a good report.
@@ -833,7 +833,7 @@ So Art, I have never heard a better description of both the camouflage of sound 
 No, you know, as I listened, I thought his story was very credible.
 
 [01:40:01] Linda Moulton Howe:  
-Oh yes, and in fact, Art to back this up tonight, I talked with a man who worked for the sheriff's office in that community in the ' 70s. He knows the man. He backed up the whole story. He was out there. He interviewed him. He took photographs of strange. He said very strange tracks imprinted in that swamp. He said that at the time that this man was reporting to the sheriff's office, the fact that not only was this happening out there, but the whole series of animal mutilations, which I'll get to in a minute, but he said people all over that valley were calling the sheriff's office, reporting all kinds of odd lights and odd sounds and encounters, strange things. 
+Oh yes, and in fact, Art to back this up tonight, I talked with a man who worked for the sheriff's office in that community in the '70s. He knows the man. He backed up the whole story. He was out there. He interviewed him. He took photographs of strange. He said very strange tracks imprinted in that swamp. He said that at the time that this man was reporting to the sheriff's office, the fact that not only was this happening out there, but the whole series of animal mutilations, which I'll get to in a minute, but he said people all over that valley were calling the sheriff's office, reporting all kinds of odd lights and odd sounds and encounters, strange things. 
 
 And I think that this man is describing exactly what happened to him, and it underscores that this phenomenon, whether it comes from the future, another dimension, another solar system, in this galaxy or another galaxy beyond, that its way of communicating with itself and the way that translates to us is very different, and that these uses uses of holographic images, almost theatrical images within the Betty Andreasson case. Now Betty Andreasson Luca, that kind of theatrical, metaphorical production was very much a part of that case, also.
 
@@ -847,7 +847,7 @@ After this, because this story has so many parts to it, I thought tonight I woul
 Oh boy!
 
 [01:42:08] Linda Moulton Howe:  
-Now the the man who worked with the sheriff's office told me tonight, and this is a part this man who did not know. He said that he took photographs of deer that were found hanging with excisions of the rectum and genitals, and other parts were found hanging on trees in that area back in ' 77.
+Now the the man who worked with the sheriff's office told me tonight, and this is a part this man who did not know. He said that he took photographs of deer that were found hanging with excisions of the rectum and genitals, and other parts were found hanging on trees in that area back in '77.
 
 [01:42:33] Art Bell:  
 Oh brother!

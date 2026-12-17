@@ -1547,7 +1547,7 @@ Yes, my name's Joaquin. I'm calling from Phoenix.
 Hi.
 
 [01:13:07] Caller 13 (Joaquin):  
-Hi. And I was going to comment that back in ' 87, the Virgin Mary appeared on Bayside, New York, and said that people didn't like repent from what the way we're living. That she called it a ball of fire. This was before Hale-Bopp was discovered. That a ball of fire would hit the earth. I was wondering if you could comment on that.
+Hi. And I was going to comment that back in '87, the Virgin Mary appeared on Bayside, New York, and said that people didn't like repent from what the way we're living. That she called it a ball of fire. This was before Hale-Bopp was discovered. That a ball of fire would hit the earth. I was wondering if you could comment on that.
 
 [01:13:30] Art Bell:  
 Well, I really can't because I have no way of substantiating it. 

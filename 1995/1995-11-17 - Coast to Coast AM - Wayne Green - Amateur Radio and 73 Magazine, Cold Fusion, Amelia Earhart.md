@@ -1008,7 +1008,7 @@ If any, if if you ever want to talk about Amelia Earhart, I know more about that
 Well,
 
 [01:08:59] Wayne Green:  
-And I have written about that in my editorials in ' 73. Is exactly what happened to her and why.
+And I have written about that in my editorials in '73. Is exactly what happened to her and why.
 
 [01:09:07] Art Bell:  
 Well, all right. So tell us what happened to her, if you can do it quickly. I've got a bunch of stuff I want to cover.

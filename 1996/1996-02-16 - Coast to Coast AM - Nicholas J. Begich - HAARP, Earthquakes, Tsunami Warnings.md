@@ -969,7 +969,7 @@ Yeah, I mean it's a most intriguing system because needling, first of all, to pe
 I know I do, and
 
 [02:34:57] Nicholas J. Begich:  
-And at the same time you you don't have the risk of infectious disease transmission. Moreover, needling requires of a high degree of precision. If you're off a few millimeters, you're not going to get any effect at all. Whereas with a electro laser, if you're off with the laser, the magnetic field surrounding the electrode will still pick up and pulse in the energy. But with this precision acupuncture point locating system, basically by measuring skin resistance, you never miss. I mean, it's an incredible technology, and I had it demonstrated in Europe when I was there in November of ' 94, just before we began this project. Profound, profound system.
+And at the same time you you don't have the risk of infectious disease transmission. Moreover, needling requires of a high degree of precision. If you're off a few millimeters, you're not going to get any effect at all. Whereas with a electro laser, if you're off with the laser, the magnetic field surrounding the electrode will still pick up and pulse in the energy. But with this precision acupuncture point locating system, basically by measuring skin resistance, you never miss. I mean, it's an incredible technology, and I had it demonstrated in Europe when I was there in November of '94, just before we began this project. Profound, profound system.
 
 [02:35:39] Art Bell:  
 All right, doctor, let's get back to the phones. They're all ringing. East of the Rockies, you're on the air with Doctor Nick Begich. Hi.

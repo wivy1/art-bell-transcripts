@@ -2707,7 +2707,7 @@ Hi, this is Dave in Honolulu.
 Dave in Honolulu. Okay, Dave, do you have a story for us?
 
 [02:06:11] Caller 70 (Dave):  
-Back in the early ' 60s, from about ' 62 to ' 65, I lived on the island of Guam, where my father was a teacher.
+Back in the early '60s, from about '62 to '65, I lived on the island of Guam, where my father was a teacher.
 
 [02:06:17] Art Bell:  
 Yes.
@@ -2719,7 +2719,7 @@ And during Typhoon Karen, which was November 11, 1962, it broke the wind speed i
 Two? Did you say 252 miles per hour?
 
 [02:06:39] Caller 70 (Dave):  
-Yeah, it broke the wind speed indicator. It's one of the worst typhoons in the history of the planet. We also had one in May of ' 76 called Typhoon Pamela, and I think there was about 241.
+Yeah, it broke the wind speed indicator. It's one of the worst typhoons in the history of the planet. We also had one in May of '76 called Typhoon Pamela, and I think there was about 241.
 
 [02:06:50] Art Bell:  
 Well, people are generally unaware. Typhoons, as a general rule, get to far higher speeds than do hurricanes because they have larger, warmer expanses of ocean to cross.
