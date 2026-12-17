@@ -2790,19 +2790,19 @@ You're calling from London, England.
 Huh. And where? How are you able to hear us in London?
 
 [02:19:28] Caller 28:  
-And one thousand
+And 1000.
 
 [02:19:29] Art Bell:  
-One thousand that would be k-o-m-o in uh oh well that's absolutely amazing
+1000? That would be K-O-M-O in, uh, Seattle. Oh, well, that's absolutely amazing.
 
 [02:19:37] Caller 28:  
-Now he was talking about the virus down in australia
+Now, you were talking about the virus down in Australia?
 
 [02:19:41] Art Bell:  
-Yes sir i was
+Yes, sir, I was.
 
 [02:19:42] Caller 28:  
-We listened to that and uh we had a virus back in 1954 where a french professor in France was experimenting with rabbits, and he put a virus into these rabbits. The farmers from England went over and got some of them, and they spread myxomatosis all over England.
+We listened to that, and, uh, we had a virus back in 1954 where a French professor in France was experimenting with rabbits, and he put a virus into these rabbits. The farmers from England went over and got some of them, and they spread myxomatosis all over England.
 
 [02:20:06] Art Bell:  
 Oh, my gosh!
