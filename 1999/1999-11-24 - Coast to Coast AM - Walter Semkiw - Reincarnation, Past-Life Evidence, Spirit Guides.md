@@ -797,7 +797,7 @@ Well, the answer is, it's the only way to learn. And and if you ask me, what's t
 Crush people.
 
 [01:03:37] Walter Semkiw:  
-And all of a sudden, I realized I like crushing people, and and you know I had this whole image of myself as sensitive, you know, guy who likes philosophy and poetry, and I'm going to be a doctor and all these nice things. Well, all of a sudden, I had to realize there's this like real potentially aggressive streak in me. I mean, I never got into fights.
+And all of a sudden, I realized I like crushing people, and and you know I had this whole image of myself as a sensitive, you know, guy who likes philosophy and poetry, and I'm going to be a doctor and all these nice things. Well, all of a sudden, I had to realize there's this like real potentially aggressive streak in me. I mean, I never got into fights.
 
 [01:04:00] Art Bell:  
 Doctor, we're at the bottom of the hour. Hold on just a moment.
@@ -878,7 +878,7 @@ Are we like marionettes?
 [01:18:28] Walter Semkiw:  
 No, but see the the whole beauty of it is we still have free will, and that's that kind of goes back to what I was saying about the whole point of earth life is it's the proof of the pudding. We have free will to act out, and and by doing so, we really see who we are.
 
-As kind of a simple example, I mean, everybody knows the Ten Commandments, and if everybody followed the Ten Commandments, it would be a pretty nice world. But but many people
+It's kind of a simple example. I mean, everybody knows the Ten Commandments, and if everybody followed the Ten Commandments, it would be a pretty nice world. But but many people
 
 [01:18:55] Art Bell:  
 Don't. I'm laughing because one night I did a survey of my audience. I don't think it's ever been done on radio before, and I asked people to call in and say, "Tell me how many of the Ten Commandments they have broken." And some people went away and reviewed the Ten Commandments, not recalling them all. But the average at the end of the day, and I had a few tens, by the way, but the average was about six at the end of the day.
@@ -1225,7 +1225,7 @@ Hardly. Let's hold this story. We're at the bottom of the hour. This one is for 
 Maybe we sing about these karmic things. notice that? You listen to the words of these songs.
 
 [01:49:41] Art Bell:  
-Isn't that what we're talking about? Karma. My guest is Doctor Walter Semkiw, and he says he doesn't think he knows we reincarnate. He doesn't venture into speculation in areas beyond that. That is to say, the proof he has. I'm Art Bell.
+Isn't that what we're talking about? Karma. My guest is Doctor Walter Semkiw, and he says he doesn't think; he knows we reincarnate. He doesn't venture into speculation in areas beyond that. That is to say, the proof he has. I'm Art Bell.
 
 [01:50:02] Ross Mitchell:  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
@@ -1383,7 +1383,7 @@ We'll ask. We'll ask. He definitely is. I had quite a conversation with him. He'
 Well, I think that's true. You know, I don't have personal experience or evidence, but that makes sense to me, and that's what you know a lot of teachers sort of say.
 
 [02:04:20] Art Bell:  
-Yes. What about what about ghosts? What about spirits? What about people talk with the dead, James Van Praagh, for example, whom I've interviewed any number of times, and others, Danyan Brinkley, who had an NDE to end all NDEs, and he's a good friend of mine. And this sort of thing, where does that fit in, or does it?
+Yes. What about what about ghosts? What about spirits? What about people who talk with the dead? James Van Praagh, for example, whom I've interviewed any number of times, and others, Dannion Brinkley, who had an NDE to end all NDEs, and he's a good friend of mine. And this sort of thing, where does that fit in, or does it?
 
 [02:04:50] Walter Semkiw:  
 Well, I mean that stuff is real, and if you ever doubt that there's life after death, go see James Van Praagh in action. I mean, he's very amazing.
@@ -2006,7 +2006,7 @@ No. And I and I have tried. If you have a way, I can do it. I'm listening.
 [02:41:04] Caller 14:  
 I read all his books, and I'm just kind of curious. There's any way,
 
-[02:41:09] Unknown Speaker 8:  
+[02:41:09] Caller 14:  
 Yeah.
 
 [02:41:10] Art Bell:  
