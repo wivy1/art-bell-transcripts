@@ -1391,10 +1391,10 @@ I would like that. I would like to know that. First time caller line. You're on 
 Hello. Is that me?
 
 [02:17:17] Art Bell:  
-That's you. Good night. Okay.
+That's you. Good morning.
 
 [02:17:19] Caller 17:  
-My issue is, Stan. I'm reading the Jim Marrs book, Alien Agenda, and I would like to know if you feel that Marrs presents the chapter I'm on is on the mind side, the remote viewing, and there a remedy. Marrs presents a remedy, or the remote viewer presents a remedy to the ozone layer to produce so that that molecule can take it up to the ozone and cover it up. Energy to do this, and your critique on the Alien Agenda book.
+Okay, my issue is, Stan. I'm reading the Jim Marrs book, Alien Agenda, and I would like to know if you feel that Marrs presents the chapter I'm on is on the mind side, the remote viewing, and there a remedy. Marrs presents a remedy, or the remote viewer presents a remedy to the ozone layer to produce so that that molecule can take it up to the ozone and cover it up. Energy to do this, and your critique on the Alien Agenda book.
 
 [02:17:57] Art Bell:  
 All right. Did you read Alien Agenda?
