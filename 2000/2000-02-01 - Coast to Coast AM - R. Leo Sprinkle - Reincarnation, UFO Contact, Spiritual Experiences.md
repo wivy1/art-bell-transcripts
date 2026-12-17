@@ -1476,7 +1476,7 @@ Six, six, six, right?
 [02:12:29] Caller 12:  
 Equals six, six, yes, that's right. That's kind of amazing. I don't know.
 
-[02:12:33] Unknown Speaker 8:  
+[02:12:33] Caller 12:  
 I don't know if that means,
 
 [02:12:34] Art Bell:  
