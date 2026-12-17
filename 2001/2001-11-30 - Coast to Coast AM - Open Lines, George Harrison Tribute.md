@@ -138,7 +138,7 @@ Thanks.
 [00:19:21] Art Bell:  
 All right. Yeah, you can hear it in her voice, munching on ribs with Harrison, huh? I'm Art Bell from the High Desert. It goes your way tonight. Open lines Friday night, Saturday morning. Anything you want to talk about's fair game. It is a strange world, isn't it? Full of all kinds of different people who want different things.
 
-[00:20:59] Ross Mitchell:  
+[00:20:59] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:21:50] Art Bell:  
@@ -834,7 +834,7 @@ Yeah, I've seen pictures of it. I guess where they look through the clouds and t
 [01:01:53] Art Bell:  
 Listen, listen, listen. I've got a break coming up, so let me hold you over. All right, stay right there.
 
-[01:02:55] Ross Mitchell:  
+[01:02:55] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:04:12] Art Bell:  
@@ -2001,7 +2001,7 @@ Yeah, I mean sometimes you know we get a little comfy in our idea of what is rea
 [02:05:37] Art Bell:  
 Yeah, I always thought there was something to that. I mean that we were bred to dig gold. The Anunnaki bred us to dig gold. Now, what's the foundation for that? Nothing solid. But consider the human reaction to gold. You know what they call gold fever. It'll happen to you. Try it sometimes. Hold some solid gold in your hand. I don't care whether it's a solid gold coin or it's a solid gold nugget. Hold it in your hand, and a weird feeling will come over you-a little bit of that gold fever. It'll come over you in a wave. Humans have got something about gold.
 
-[02:07:41] Ross Mitchell:  
+[02:07:41] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:08:14] Art Bell:  
