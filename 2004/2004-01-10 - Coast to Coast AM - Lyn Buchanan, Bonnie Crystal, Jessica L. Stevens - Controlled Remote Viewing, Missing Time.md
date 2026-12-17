@@ -38,10 +38,10 @@ And then you got off for a few moments.
 Ramona came in and gave me some lunch. I said, "I'm going to get a bite to eat," and so we signed temporarily. And I said I'd be back in a few minutes, and then I guess the next time I heard you was easily an hour, maybe more than an hour later, suddenly there you were. I had been looking for you. I had been calling you, but suddenly there you were. And so, what happened?
 
 [00:04:41] Bonnie Crystal:  
-Well, it seemed like only a few minutes to me, but it ended up being forty-five minutes or an hour later. And the funny thing is, you can be driving somewhere and not realize that you passed an exit or something like that. But this particular instance, Jessica and I both realized it at the exact same time.
+Well, it seemed like only a few minutes to me, but it ended up being 45 minutes or an hour later. And the funny thing is, you can be driving somewhere and not realize that you passed an exit or something like that. But this particular instance, Jessica and I both realized it at the exact same time.
 
 [00:05:03] Art Bell:  
-You realized that you had lost an hour,
+You realized that you had lost an hour?
 
 [00:05:06] Bonnie Crystal:  
 And somehow we got transported to a place further away than we were actually headed to.
@@ -50,7 +50,7 @@ And somehow we got transported to a place further away than we were actually hea
 How much further?
 
 [00:05:15] Bonnie Crystal:  
-Well, it was at least forty-five miles or fifty miles away.
+Well, it was at least 45 miles or 50 miles away.
 
 [00:05:19] Art Bell:  
 Plus, you passed a place where you normally would have stopped for gas and all the rest of it. I mean, where you actually probably planned to stop for gas, right?
@@ -74,10 +74,10 @@ Yes, and I would have had to make a you know slow down to a stop and make a left
 So in other words, from the moment or a moment or two after I spoke to you on the radio and we signed, in and then just like a minute later, you were how far down the road?
 
 [00:06:37] Bonnie Crystal:  
-Fifty miles down the road.
+50 miles down the road.
 
 [00:06:38] Art Bell:  
-Fifty miles down the road, and I guess you looked at each other and said at the same time, what?
+50 miles down the road, and I guess you looked at each other and said at the same time, what?
 
 [00:06:45] Bonnie Crystal:  
 Well, the first thing we noticed was a landmark on the side, which was a new solar energy plant that they built out in the desert there.
@@ -116,7 +116,7 @@ Hi, Jessica.
 Hi.
 
 [00:07:51] Art Bell:  
-Okay, so you're accounted this experience roughly the same, of course. But you both realized this at the same time.
+Okay, so your account of this experience roughly the same, of course. But you both realized this at the same time.
 
 [00:07:58] Jessica L. Stevens:  
 We realized it when we went by the power plant, and I said to Bonnie, I said, how far up the road is Mojave? And she said, well, it's just up the road a bit. And then we turned up to Kramer Junction, and I said, wait a minute, Kramer Junction is after. Oh my God, what happened to Mojave? And then you came on the air, and I think I told you, Art. Something very strange has just happened.
@@ -137,7 +137,7 @@ No, I'm not. I believe in the physics of the world, and things are supposed to o
 Uh huh. But they do, and they did, and it happened the day before yesterday.
 
 [00:09:07] Jessica L. Stevens:  
-And it shook me up, as you remember when I was talking to you on the radio. It was a definitely earthshaking experience. This dust not supposed to happen.
+And it shook me up, as you remember when I was talking to you on the radio. It was a definitely earthshaking experience. This stuff's not supposed to happen.
 
 [00:09:16] Art Bell:  
 But it does, doesn't it?
@@ -170,7 +170,7 @@ Yeah.
 Because something like weird happened in the middle of the afternoon along a highway because it wasn't even nighttime.
 
 [00:10:17] Bonnie Crystal:  
-Yeah, in broad daylight. To individuals who pride ourselves on being scientists,
+Yeah, in broad daylight. Two individuals who pride ourselves on being scientists.
 
 [00:10:23] Jessica L. Stevens:  
 We're scientists. This stuff doesn't happen to us. We hear about this, but to experience it is spooky, and I'm sure some of your listeners have experienced this also.
@@ -197,7 +197,7 @@ There's more things in heaven and earth, right?
 I guess so. Thanks, and good night. That's Bonnie Crystal, and Jessica and I'll tell you we'll hear from Bonnie again. She's going back down to Peru. She's a caver. On top of doing what she does in Silicon Valley, she's a caver and looks for truly the deepest holes in the world. But there was an experience worth hearing about. Now I had my little part in it, in that I was talking to them and noted the passage of that amount of time, certainly, and called and called them and they weren't there. The question is, where were they, or when were they, or whatever. So maybe some of the rest of you have had some sort of experience with something like this. I don't know, but I thought I would toss it out for what it's worth, and it is certainly worth something. Quickly around the world, British soldiers and Iraqi police clashed Saturday with armed, stone-throwing protesters in southeastern Iraq, killing six people. U.S. officials unfortunately acknowledged that American soldiers mistakenly killed two Iraqi policemen after they failed to properly identify themselves. And in Fallujah, all nine soldiers aboard the helicopter, the medevac helicopter that we now know was shot down, did not fall down. Well, it did, but it was shot down. An American Airlines commuter flight diverted Saturday, another one after a passenger passed a note to the crew demanding to be taken to Australia. The plane landed safely instead at Washington's Dulles Airport. It's cold in the Northeast. While the climate change is real, certainly I'm sure that the people in the Northeast don't want to hear about. You're going to hear about it though. Global warming. It's very cold right now. NASA's Spirit rover has now fully unfolded itself and stretched up to its full four foot eleven inch height. That's a small person, I guess, making it ready to drive off the lander that has delivered it to Mars. And the rover space agency says it might reach the Martian surface as soon as Wednesday morning. Now, we've got to talk about Mars for a second. There's good news, and then I guess maybe some bad news. I don't know. Data acquired on Mars from the Mars Rover Spirit's Mini Thermal Emission Spectrometer shows that light or spectral signatures of an as of yet unidentified material that contains bound water. That's water, folks, in its crystal structure. Minerals such as gypsum and zeolites are possible candidates if water is indeed bound inside crystals underground, well then it once flowed freely on the surface, meaning there's a very large chance there once was, and maybe still is, life on Mars. Now, there's something that I want to say here, which will probably be not good news for Richard C. Hoagland. I've really spent my time on the Enterprise Mission site, and I have looked at all of what I could find of what were considered to be anomalous photographs, and there is one thing of a I don't know a snake maybe. It sort of looks like a snake or an animal like a snake with its mouth open and eyes and stuff, right? But I got to tell you, what I mostly see up there are rocks. Rocks. I could nearly go into my backyard here or very close by and take a photograph out here in the desert and show you of just a similar scene. Now, you know, I don't want to step on any toes here, but I don't see it, baby. I just don't see it. I see weird shaped things, but when you have a field full of or even a horizon full of weird rocks and shapes and things on Mars, you're going to end up with stuff that looks like stuff. I mean, it's really akin, in my opinion, to looking at the clouds and finding your little puppy dog up there. Ooh, look at your puppy dog. You know, it's like that. You can find things in things, and when they're not fully distinct, and when they're only partially distinct, and they are awfully good photographs. But you know, by the time you get down to rocks and stuff like that, you begin to get a little fuzzy. And if you look at those photographs, I guess you can see things in them that you want to see. I mean, the mind does that. Now, I know there will be strong, strong protests from the ever passionate, very passionate, verbose Richard C. Hoagland. But I've looked very carefully, and I'm sorry, I see rocks. Now that doesn't negate the possibility. There's life on Mars, certainly, and now with the discovery of water, it's ever so likely there is or was, probably both. But I don't think we landed in the middle of a machine shop or wreckage of a civilization, which I've seen some evidence of in satellite photographs that look below the immediate topography on the top of Mars. I'm willing to say those are very suspicious, but these new photographs from the rover, wonderful as they are, look like rocks. Now there is some weird stuff there. You know where the rover hit. You know it boom, boom, boom, bounced right. And apparently where it bounced, it exposed soil that was stripped up and folded in a very interesting way, according to Jim Bell, a spokesman. Right. The scientists just can't wait to get there. They want to dig into the area where the rover bounced, they say, quote, "It's bizarre." Steve Squyres said that principal investigator on the NASA team. It's strangely cohesive. It's not like anything I've ever seen before. It's weird stuff. That's a quote. So there's plenty of interesting stuff to explore in this crater on Mars. But once again, being absolutely honest with you and Richard and everybody else concerned, honestly, I've looked and I've looked at the photographs, and yes, you can see shapes. I mean, given millions of rocks, and there are obviously millions of rocks there. Right? There's going to be some weird shaped rocks. Hell, I can go out in my backyard here and go to Death Valley, and you can get a scene just about like that. And you can come up, you go, ooh, look at that! And it's a really oddly shaped rock. And in a photograph, as you look at images and blow them up and do all the rest of that, you begin to get images that the mind will then attach meaning to, because that's what the mind tries to do when it looks at any image. It tries to attach a meaning to it. It's the human thing to do. We have brains, and our brains go to work, and they try and recognize something in the incoherent madness that's out there. That's what minds do. It looks for something it recognizes. And beyond that, I see nothing, nothing but rocks and rocks and rocks. I'm Art Bell, and this is Coast to Coast AM.
 
 [00:21:24] Art Bell:  
-Hey everybody! Remember the phone numbers change on the weekends. You know the week has some phone numbers. We share some with the week, and then we have other ones on the weekend. So listen very carefully
+Hey everybody! Remember the phone numbers change on the weekends. You know the week has some phone numbers. We share some with the week, and then we have other ones on the weekend. So listen very carefully.
 
 [00:21:36] Ross Mitchell:  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
@@ -296,13 +296,13 @@ Well, about 45 minutes later, we put her about the truck stop there at Kramer Ju
 Ah, well, maybe that's where her runaway hour or whatever went.
 
 [00:24:39] Caller 2:  
-Well, the first time it happened to me, that whole area was under construction.
+Well, the first time it happened to me, that whole area was under construction. Well, you know, I got a truck and I came-
 
 [00:24:42] Art Bell:  
-Well, you know, I got a truck and I came- I've got a- you're in a truck right now, I take it, right?
+I've got a- you're in a truck right now, I take it, right?
 
 [00:24:49] Caller 2:  
-Yes.
+Yes, sir.
 
 [00:24:49] Art Bell:  
 Yeah, I've got a friend who's a truck driver, and we were talking with him as well yesterday. And what really scared me was his name is Tim, friend of mine, and he was down in New Mexico at the time, involved in the conversation to some degree. And he said, "Oh yeah, that happens to me sometimes too."
@@ -719,10 +719,10 @@ Ingo Swann, Lyn.
 Yes.
 
 [00:51:55] Art Bell:  
-Ingo Swann. That's what this one is.
+Ingo Swann.
 
 [00:51:57] Lyn Buchanan:  
-The developer of this method.
+Ingo Swann is the developer of this method.
 
 [00:51:58] Art Bell:  
 Exactly. But he had. I'm told that he had enormous psychic ability.
@@ -1136,10 +1136,10 @@ It is. And in fact, there have been times already when we have seen the future a
 Well, beautiful as it may be, it's probably also very troublesome for people like yourself because if you successfully call a problem, and screech from the rooftops about it, and then it doesn't happen because something changed it, then you look like you made a prediction that just didn't happen, and yet your prediction really is what prevented its occurrence.
 
 [01:18:25] Lyn Buchanan:  
-Right, and that has happened many times, and
+Right, and that has happened many times.
 
 [01:18:29] Art Bell:  
-It ruins your record.
+And it ruins your record.
 
 [01:18:31] Lyn Buchanan:  
 Oh, I don't worry about that. I worry about the people who were saved, and you know.
@@ -1172,10 +1172,10 @@ It could be, but then you know, if you're not supposed to do that, why get up in
 Well, I guess every morning you get up, you play chess a little bit with God, huh?
 
 [01:21:00] Lyn Buchanan:  
-That's right. I never thought about it that way.
+That's right.
 
 [01:21:04] Art Bell:  
-So, in other words, as much God-given ability to play chess as we have, we should be able to play.
+I never thought about it that way. So, in other words, as much God-given ability to play chess as we have, we should be able to play.
 
 [01:21:11] Lyn Buchanan:  
 We should.
@@ -1211,7 +1211,7 @@ It's at `secretsofremoteviewing.com`, and that's all one word.
 This is true.
 
 [01:26:04] Art Bell:  
-Now you see yes, but when I asked a lot of remote viewers before about this, they either said, "Well, I don't think so," or "We don't do that," or " we don't talk about that," or one of the above.
+Now you see yes, but when I asked a lot of remote viewers before about this, they either said, "Well, I don't think so," or "We don't do that," or "we don't talk about that," or one of the above.
 
 [01:26:17] Lyn Buchanan:  
 Right, there's a lot of hemming and hawing going on there.
@@ -1367,7 +1367,7 @@ And you're dating his daughter?
 No, I wasn't dating his daughter. I would like
 
 [01:35:06] Art Bell:  
-Had interest in his daughter.
+You had interest in his daughter.
 
 [01:35:08] Lyn Buchanan:  
 I was just trying to impress her, you know, cute little redhead girl.
@@ -1427,7 +1427,7 @@ It is.
 I mean, I know how to do it. I developed the protocols for it.
 
 [01:38:14] Art Bell:  
-Disgustful and irresistible.
+Distasteful and irresistible.
 
 [01:38:18] Lyn Buchanan:  
 No, not irresistible at all. I found out the hard way that what goes around tends to come around, and no, it's not irresistible at all.
@@ -1541,7 +1541,7 @@ So, I mean, the question's there. How could something so momentous be missed?
 I wish I had an answer. I keep kicking myself, you know. Why didn't I sit down and figure something out? I'm not sure that anybody would have done anything about it if I had. But at the same time, I keep kicking myself, thinking, you know, surely I could have gotten this. Surely I could have found something out.
 
 [01:49:35] Art Bell:  
-No, but there is no question, Lyn, that if you had gone ahead and remote viewed that with an eye toward your trip to New York, and then you had written it down, or you know, had witnesses that you said this was in our immediate future, you'd be well, I don't know what you'd be right now. You'd probably be behind with closed doors somewhere in some government building or something. And you probably have been questioned a whole lot. A lot of things would happen to you, I suppose.
+No, but there is no question, Lyn, that if you had gone ahead and remote viewed that with an eye toward your trip to New York, and then you had written it down, or you know, had witnesses that you said this was in our immediate future, you'd be well, I don't know what you'd be right now. You'd probably be behind a closed door somewhere in some government building or something. And you probably have been questioned a whole lot. A lot of things would happen to you, I suppose.
 
 [01:50:11] Lyn Buchanan:  
 However, to be fair about that, there have been other instances where we have been tasked and have come up with information that would show that something was about to happen, and we have turned it in. And as a result of taking action on it, the thing didn't happen. And it gets back to the problem, like you were talking about earlier.
@@ -1604,10 +1604,10 @@ Oh yeah,
 That's some raid. Well, what? How did it come out?
 
 [01:54:04] Lyn Buchanan:  
-I wasn't there at the time, but you know, they quickly called downtown and got the people to vouch for the fact that it had been passed to us and that there was no other way the information had come, and that it was, you know, it was witnessed. And so,
+I wasn't there at the time, but you know, they quickly called downtown and got the people to vouch for the fact that it had been passed to us and that there was no other way the information had come, and that it was, you know, it was witnessed.
 
 [01:54:27] Art Bell:  
-Gee, you would think that the filing of a report of that magnitude alone would reinvigorate the program.
+And so, gee, you would think that the filing of a report of that magnitude alone would reinvigorate the program.
 
 [01:54:36] Lyn Buchanan:  
 Well, there was what was quite often called the I forget how many martini lunches seven martini lunch. That people would see the information we had gotten and found out how we had gotten it. And lunch that day was solid martinis, or solid alcohol of some form.
@@ -1742,7 +1742,7 @@ Miss part of the show? Listen online with Streamlink. Log on to `coasttocoastam.
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:04:48] Art Bell:  
-Those are the relevant phone numbers, and shortly we're going to begin taking calls for Lyn Buchanan. So if you have a question about remote viewing, some of the cool stuff you've heard about tonight, some of this has been actually very new stuff. Then you get on the phone, and I'll connect you with Lyn shortly. Just a little word here. I, you know, I was holding this. I was thinking tomorrow night I'll hit it tomorrow night too. But this is so non-trivial, something they usually don't release on a Saturday. But sure enough, it came out in Nature and hit the news everywhere, CNN, everything else. The headline: climate change extinction, a threat to 25 percent of animals, a quarter of land animals and plants, a quarter, 25 percent could be driven to extinction by another 50 years of global warming, scientists said today. The stark warning follows a major study into the likely effects of greenhouse gas emissions on six biodiversity-rich regions around the world. It found that by 2050, even a medium level of climate change threatened to wipe a million species off the face of the planet. Between 15 and 37 percent of species could eventually become extinct. The research found, averaging out the findings, resulted in the predicted disappearance of a quarter of land animals and plant species. Higher levels of global warming led to a third of species becoming extinct. That's really sobering stuff. That's out in nature today, and it bears directly, I guess, on what we're talking about. So, Lyn Buchanan, we'll be right back. I wonder, Lyn, whether you have looked at this enough to know whether what's happening to Earth right now is some variation of what happened to Mars.
+Those are the relevant phone numbers, and shortly we're going to begin taking calls for Lyn Buchanan. So if you have a question about remote viewing, some of the cool stuff you've heard about tonight, some of this has been actually very new stuff. Then you get on the phone, and I'll connect you with Lyn shortly. Just a little word here. I, you know, I was holding this. I was thinking tomorrow night I'll hit it tomorrow night too. But this is so non-trivial, something they usually don't release on a Saturday. But sure enough, it came out in Nature and hit the news everywhere, CNN, everything else. The headline: climate change extinction, a threat to 25% of animals, a quarter of land animals and plants, a quarter, 25% could be driven to extinction by another 50 years of global warming, scientists said today. The stark warning follows a major study into the likely effects of greenhouse gas emissions on six biodiversity-rich regions around the world. It found that by 2050, even a medium level of climate change threatened to wipe a million species off the face of the planet. Between 15 and 37% of species could eventually become extinct, the research found. Averaging out the findings resulted in the predicted disappearance of a quarter of land animals and plant species. Higher levels of global warming led to a third of species becoming extinct. That's really sobering stuff. That's out in Nature today, and it bears directly, I guess, on what we're talking about. So, Lyn Buchanan, we'll be right back. I wonder, Lyn, whether you have looked at this enough to know whether what's happening to Earth right now is some variation of what happened to Mars.
 
 [02:07:01] Lyn Buchanan:  
 I don't believe it is. I think that was more of a natural thing, but we haven't we really didn't look into causes to find that out.
@@ -2087,7 +2087,7 @@ All right. Well, you know these machines in Las Vegas, over the hill from me, ev
 Yeah.
 
 [02:33:11] Art Bell:  
-And, well, I'm not shallow, Hal, but you know, I, do see the possibilities there, and their financial possibilities, and could it, could a person, boy, they're going to love to hear this downtown.
+And, well, I'm not Shallow Hal, but you know, I do see the possibilities there, and there are financial possibilities, and could it, could a person, boy, they're going to love to hear this downtown.
 
 [02:33:26] Lyn Buchanan:  
 I happened to mention a while ago that I'm not in strong need of money. You know that I'm not depending on my training to get it,
@@ -2270,4 +2270,4 @@ It really was. Oh, you're a great guest. Thank you, Lyn, and good night.
 Good night. Thank you.
 
 [02:43:41] Art Bell:  
-That's it, folks. We are out of time. See you tomorrow night when the saga continues. The saga of all that other stuff in life from the high desert. I'm Art Bell.
+That's it, folks. We are out of time. See you tomorrow night when the saga continues. The saga of all that other stuff in life. From the high desert, I'm Art Bell.
