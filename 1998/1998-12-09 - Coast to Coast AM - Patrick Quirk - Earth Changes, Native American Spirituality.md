@@ -697,7 +697,7 @@ I got a favorite down vest just like that.
 Isn't it? Isn't it great?
 
 [00:58:18] Caller 1 (Waldo):  
-20 years old.
+It's like 20 years old.
 
 [00:58:19] Patrick Quirk:  
 Yeah.
@@ -904,7 +904,7 @@ I am. All right. On the flip side of that, Art, it is really special to hear som
 Thank you.
 
 [01:04:34] Caller 3 (John):  
-Art, have a great holiday season.
+Art, you have a great holiday season.
 
 [01:04:35] Art Bell:  
 Okay, sir. Take care. I'm not sure there really is a distinction between spirituality and religion. I think that people who are religious are spiritual. Some are not. Some are hypocritical. But some who claim to be spiritual are hypocritical as well. So I think it's a great mix. I wouldn't say a Catholic is - because they believe in Catholicism - is not spiritual. Would you, Speaking Wind?
