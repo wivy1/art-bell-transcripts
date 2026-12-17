@@ -1843,10 +1843,10 @@ It was a gentleman speaking about Nostradamus.
 That would be Monday night.
 
 [02:19:34] Caller 39:  
-Okay,
+Okay, sir.
 
 [02:19:37] Art Bell:  
-Sir. Today is Thursday.
+Today is Thursday.
 
 [02:19:39] Caller 39:  
 Very well, very well. Well, sir, he made he had a certain thing to say about a certain economic collapse in 2016, and unfortunately, that is the case. I what people need to pay attention to is the year 2029. It's time is of the essence here. Our 2029 is what to look forward to. Not look forward to in the sense of optimism, or look forward to in the sense of prepare yourself, prepare yourself for what is about to take hold of humanity as a whole.
