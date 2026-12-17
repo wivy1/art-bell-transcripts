@@ -655,7 +655,7 @@ So I began to take driver's lessons. My hand-eye coordination was never the best
 Gotcha.
 
 [00:38:49] Caller 5 (Robert):  
-And I'm beginning to look at look in the New York Times, trying to find another apartment in the city, and you know, move back and figure out how I'm going to get rid of my car. Well, one night, I was again. I was working in New York City at the time. I would drive 35 miles to the bus stop, take the bus in. I would work, and that night I had a date with my girlfriend, who later became my wife. And she did something she never did before. And we, our relationship was four years duration at that point. She stood me up, and I'm waiting in the lobby of her apartment house, very swanky apartment house. And I'm waiting one hour, two hours, three hours. Finally, I get to the point where if I don't leave, I'm going to be stranded because I've got to catch the last bus. So I catch the last bus. I drive home. I get home very late. I go into my room. I can't sleep. Suddenly, there's a knock at the door, and my mother said, "Your father's breathing funny." So I go and I rush in, and there's my father, eyes wide open, not breathing at all. And I try to do CPR, nothing's happening. My father died in my arms. I was 23 years old at the time, and you can imagine how traumatic that was.
+And I'm beginning to look in the New York Times, trying to find another apartment in the city, and you know, move back and figure out how I'm going to get rid of my car. Well, one night, I was again. I was working in New York City at the time. I would drive 35 miles to the bus stop, take the bus in. I would work, and that night I had a date with my girlfriend, who later became my wife. And she did something she never did before. And we, our relationship was four years duration at that point. She stood me up, and I'm waiting in the lobby of her apartment house, very swanky apartment house. And I'm waiting one hour, two hours, three hours. Finally, I get to the point where if I don't leave, I'm going to be stranded because I've got to catch the last bus. So I catch the last bus. I drive home. I get home very late. I go into my room. I can't sleep. Suddenly, there's a knock at the door, and my mother said, "Your father's breathing funny." So I go and I rush in, and there's my father, eyes wide open, not breathing at all. And I try to do CPR, nothing's happening. My father died in my arms. I was 23 years old at the time, and you can imagine how traumatic that was.
 
 [00:39:59] Art Bell:  
 I can, yes.
@@ -682,7 +682,7 @@ Just about out of time.
 Yes. A dollar bill that my father had given me when he was alive for luck to keep in the glove box was gone.
 
 [00:41:59] Art Bell:  
-Care, my friend, and thank you. And have a good life. From the high desert, this is Ghost to Ghost AM.
+Take care, my friend, and thank you. And have a good life. From the high desert, this is Ghost to Ghost AM.
 
 [00:43:02] Ross Mitchell:  
 From west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wild card line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
@@ -1429,7 +1429,7 @@ Yeah, and it was a really interesting story. He said that see that since the bas
 Yeah, boy, here we are again. These suicides. A really disproportionate number of the calls this morning have really involved suicides, and then appearances or continuing appearances. And so there's another one, folks. There obviously is something very very much wrong with committing suicide, with choosing to end your own life. That would seem to earn you a period of time, if not eternity, doing something. You beginning to see a pattern here, not an absolute pattern, but nevertheless a pattern. The relatives, they be, they try to, they either make an appearance or dead bodies washing up on the shore make an appearance, or we get an appearance for one of many reasons. But one thread that seems obvious tonight, I mean absolutely obvious, is those who take their own lives appear to stay exactly where they are, probably doing exactly what they were doing at the time. And I don't know about you, but the prospect of doing that bad, evil thing for eternity, and you know that eternity is a very, very long time indeed, right? It's forever. So, if you if you're listening tonight, then you're hearing that same pattern. And if anything would ever discourage anybody from taking their own life, that certainly would be it. And if you throw in a murder and something really evil in the process, then I think it's more likely than ever to happen. All right. Well, you're listening to Ghost to Ghost AM 2003 from the High Desert in the middle of the night with the wind howling out there. I'm Art Bell.
 
 [01:26:13] Ross Mitchell:  
-From west of the Rockies at 1-800-618-8255, east of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255, east of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:26:47] Art Bell:  
 In other words, people on the other side send messages. Some of them serve time on the other side, and I'm sure many, many other things. Ghost to Ghost continues in a moment. Guess maybe this is worth a thought. For those of you who have faith, then there is certainly no need to hear any stories of this sort. Not really, because you know that when you die, you're with your God, and you have your religion. But then there are some of us, though we believe in God. I do believe in God. I'll speak for myself. I believe in God. But I'm also really a pragmatist. I mean, I'm really a pragmatist, and I'm not positive. I'm not positive about the afterlife. I'm not positive about anything. So short of faith that would bridge that for me, I'm inquiring. I'm going to keep inquiring about what the others, what, whether there really is something on the other side, past our physical lives. It's a really important question. And as you listen to these stories, maybe, just maybe, you'll begin to get the idea that there is, and you're hearing some proof of it. On our first time caller line, you're on the air. Hello.
@@ -2419,7 +2419,7 @@ Yeah. So it was. I heard a ball running down that, and there was a the white bal
 All right, hold it right there. You run to the front door, but the front door won't open. That's good. We'll pick it up right there.
 
 [02:29:54] Ross Mitchell:  
-From west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:30:29] Art Bell:  
 It sure is, and we have a caller hanging, as it were. So let's go right back to him. You're back on the air again, sir.
@@ -2806,7 +2806,7 @@ And do you think you? Do you think you?
 I think I brought that on myself.
 
 [02:46:22] Art Bell:  
-That's what I was going to ask you. You brought it on yourself.
+That's what I was going to ask you. You could have brought it on yourself.
 
 [02:46:25] Caller 28 (Aaron):  
 I did. I think.
@@ -3352,7 +3352,7 @@ Oh, what a story!
 All I could think of.
 
 [03:11:25] Art Bell:  
-All right, listen, honey, I've got to go. What a tale of a story! Thank you.
+All right, listen, honey, I've got to go. What a whale of a story! Thank you.
 
 [03:11:30] Caller 32 (Terry):  
 All right, thanks.
@@ -3361,7 +3361,7 @@ All right, thanks.
 Oh, good night. This is Ghost to Ghost AM.
 
 [03:13:01] Ross Mitchell:  
-Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye,
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye,
 
 [03:13:36] Art Bell:  
 From the high desert town of Pahrump, Nevada. In fact, this is Coast to Coast AM. I'm Art Bell, and we're hour number five right now. On this morning, it's good morning to do five hours, isn't it, Tim? That's very interesting. Fast blast from Tim in Los Angeles, who says, " Art, I'll never, ever, ever listen to Coast Ghost Coast again. Never. I was driving home listening to your show, and I saw a ghost floating. I swerved, nearly hit a cop car. The cop saw what I saw. Asked if I was okay, and told me to go home." You know, Tim. Well, I never said that listening to this program wasn't a conduit for something to happen to you. It didn't come with that guarantee, Tim. In fact, we may be as much of a focus and an open door as any you might create. First time caller line, you're on the air. Hi.
