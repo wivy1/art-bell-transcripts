@@ -25,7 +25,7 @@ China is denying any SARS cover-up whatsoever. They didn't cover anything up. Ch
 Now the war. You know, I still, I'm not really, I'm not really sure why we fought the war. I'm very glad that our troops did impeccable manner that they did, and of course they really did do their job. You got to give it, give them that. They did a hell of a job. But you know, I don't know why we fought the war, and I, I still don't. And look at this today, Washington, May 30th. The United States on Friday announced a major expansion of so far fruitless efforts to find chemical or biological arms in Iraq, forming a team now. Get this: a 1,400 U.S., British, and Australian experts who are going to take up the hunt in Iraq. The Pentagon named Army Major General Keith Dayton to head the new Iraq Survey Group, which is going to go and try to find alleged arms that Washington cited as its main justification for the invasion of Iraq in March that toppled President Saddam Hussein. Or at least his statue there on the horse that toppled. No such weapons have been found, and the move was announced just hours after Lieutenant General James Conway, the top U.S. Marine officer in Iraq, said U.S. intelligence was " quote simply wrong" end quote in leading the military to believe that the invading troops were likely to be attacked with chemical weapons. Holy smokes! I mean, you think about that for a second. For a lieutenant general to say something like that is probably possibly career threatening. I would think, wouldn't you? That was, after all, the U.S. But it's why we fought that war to what protect against possibility that they had, or I guess the assurance that they had weapons of mass destruction; that they probably had the intent to use them against us, and/or give them to terrorists who would use them against us. That's why we said we fought the war. And so, if you're a lieutenant general and you make a statement like this, I don't know, you're probably in trouble. Let's look at it again. No such weapons have been found, and the move was announced just hours after Lieutenant General James Conway, the top U.S. Marine officer in Iraq, said U.S. intelligence was " quote simply wrong" " quote in leading the military to believe that the invading troops were likely to be attacked with chemical weapons." So, I wasn't really sure before the war why we fought the war, and I'm still not sure why we fought the war. It's easier to believe, and I know the whole conspiracy thing about oil, right? We fought it for oil. I did hear we're establishing four permanent military bases in Iraq. That'd be right in the middle of the Middle East influence area, right? So that could not have been our reason, right? Oil. Well, we always deny that. We'd say that's not the reason why we had the war, right? Not oil. It was the information on weapons of mass destruction, right? Now the top military guy in Iraq says, that all the deep thinkers in Intel were wrong. So, I don't know. Anyway, I'm glad. I'm certainly glad we won. All right, open lines are ahead, and that means absolutely anything. And I have no idea what that could be. I'm Art Bell. You'll stay where you are and buckle in, please.
 
 [00:22:36] Ross Mitchell:  
-Radio Networks presents Coast to Coast AM with George Noory, and now filling in for George here's special guest host Art Bell.
+Premiere Radio Networks presents Coast to Coast AM with George Noory, and now filling in for George here's special guest host Art Bell.
 
 [00:22:45] Art Bell:  
 She sings, "Life is a circle." Well, maybe it is. She actually denies it. That's the way I look at. I think life, in fact, everything is a circle, a never-ending circle, an oscillation, pictures and things that go on apparently forever. That's something to contemplate. That's a sort of what we were talking about last night. If you'd like to continue some of that discussion tonight, I would love to. Think of it: an oscillation, a never-ending oscillation that just goes on forever. So our perception here as human beings on Earth is that there is no beginning, there is no end; it just keeps on going. Now, I suppose that it would be fair to suggest that a large percentage of the callers who are going to call the time traveler line are yanking our chains, and they probably are. However, I am so convinced that time travel is real and that time travelers are out there that I do think only you can be the judge, and of course I will sit here and judge as well as we listen about the veracity of the caller. But I'm telling you, they're out there, and if we have to go through nine strange ones to get to one real one, and we really do get to one real one, then it's worth it. And I think I've had in the past some real ones on the line when it comes to time travel. So let's make a first effort and say, on the special time traveler line, you're on the air. Hello there. You're not going to speak, huh?
@@ -544,7 +544,7 @@ I know it. This is brand new information. Just came out.
 I'll say it's holy mackerel! All right, look, we're coming to the top of the hour here, and so I'm going to have to hold it there. Can anybody verify what that man said? Astronaut Ed Mitchell? Did he actually say we were all ordered off the moon by high official? Who could that be, and why would they do it?
 
 [00:43:27] Ross Mitchell:  
-To coast and worldwide on the internet, this is Coast to Coast AM with George Noory, filling in for George. Tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call eight hundred eight two five five zero three three, and west of the Rockies, call eight hundred six one eight eight two five five. International callers may reach Art by calling the AT&T international operator and dialing toll free 800-893-0903. Now for George Noory, special guest host Art Bell.
+From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [00:44:12] Art Bell:  
 Here I am again. All right, now it's open lines. Anything you want to talk about, anything at all, is fair game, with the exception of the time travel line, reserved for those who claim to have traveled in time. And I'm quite serious about that, and I have a low threshold of tolerance for obvious frauds. So if you're going to be fraud, be a good one. That line is area code 775-727-1222. That's 775-727-1222. Is the only purpose for that line, despite what man with a deep voice says, Ross Mitchell. So in a moment, we'll continue with the unknown.
@@ -908,11 +908,8 @@ Yeah, I think what you'd get out of it would be milliwatts because it's being de
 [01:03:03] Art Bell:  
 But the science has got to be pursued. It's got to be pursued, and it never has been. I've got a break here, and I appreciate your call. And you're dead. You're dead right. In some respects, you're dead right. But this has got to be pursued. It's what Nikola Tesla was working on, and it could be some kind of ultimate answer. Should we decide to pursue it? Good morning. I'm Art Bell.
 
-[01:03:44] Unknown Speaker 3:  
-With
-
 [01:05:05] Ross Mitchell:  
-To coast and worldwide on the internet, this is Coast to Coast AM with George Noory, filling in for George. Tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call eight hundred eight two five five zero three three. And west of the Rockies, call eight hundred six one eight eight two five five. International callers may reach Art by calling the AT&T international operator and dialing toll free 800-893-0903. Now for George Noory, special guest host Art Bell.
+From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033. And west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [01:05:49] Art Bell:  
 Isn't it a wonderful world? And it continues to turn and turning on it with you. All of you are the people you're listening to tonight. Something you're going to want to bear very closely in mind as you travel around the spinning world. Anyway, good morning. The time traveler line is area code 775-727-1222, and I'm very serious about that. Only those that have traveled in time. If that's not you, just hang the phone up, and we'll give somebody who actually has traveled in time an opportunity to call. In the meantime, a quick break, and then we're right back.
@@ -1036,7 +1033,7 @@ Pop, pop, light bulbs, that kind of thing.
 [01:10:13] Caller 10 (Kimberly):  
 No, just it's mainly you know I can't wear watches on my wrist. I can wear them around my neck, and they're fine. But I can't wear watches on my wrist. I can't. I can't be near the stereo. Mm-hmm. It makes the radio stations jump. Mm-hmm.
 
-[01:10:25] Unknown Speaker 4:  
+[01:10:25] Unknown Speaker 3:  
 Mm-hmm.
 
 [01:10:26] Art Bell:  
@@ -1232,7 +1229,7 @@ All right, that's all I had to say. I won't monopolize the time.
 All right, thank you very much. Take care. Yes, I generate electricity here, and so I actually went and I checked into it. And believe me, that is the deal. Now, in California, I'm told it's a little different, and in California, they probably have to pay you what you pay them, which seems to me to be fair. Or maybe I've got it all wrong. Maybe, as a supplier of electricity, it's only fair that they don't have to pay. From their point of view, I'm sure they don't have to pay me more than they pay other suppliers of electricity. But perhaps to them that would seem unfair. From my point of view, I ought to be able to sell it at the same rate I buy it for. But I don't know. Just it's one of those things. We really don't have time to take another call. I want to remind you that our time traveler line is open for those of you who have actually traveled in time. The real McCoy at area code 775-727-1222. That's the number 775-727-1222. If you have traveled in time. In the meantime, we'll break here at the top of the hour and come back and continue with all of this. Open lines, otherwise anything want to talk about? Fair game on any other line, just that one single line. Hold it open, folks. For those who have actually traveled the halls of time. And come back.
 
 [01:25:55] Ross Mitchell:  
-Coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222, east of the Rockies call eight hundred eight two five five zero three three, and west of the Rockies call eight hundred six one eight eight two five five. International callers may reach Art by calling the AT&T international operator and dialing toll free 800-893-0903. Now for George Noory, special guest host Art Bell.
+From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [01:26:40] Art Bell:  
 That's such a nice mellow song, isn't it? Good morning, everybody. This is Coast to Coast AM on a Friday night, Saturday morning. Open lines with all of them, with the exception of the time travel line. Time travelers only. Area code 775-727-1222. All other lines are good for whatever it is you'd like to talk about. Sort of a tradition here on Friday nights, Saturday mornings, and we'll get right back to it. Back into the night we go. Good morning. You're on the air, Coast to Coast AM with Art Bell for George Noory, and you're on the Time Traveler line, which means that you must be a time traveler, right?
@@ -1414,7 +1411,7 @@ Found it appropriate though. It fits you.
 [01:37:35] Art Bell:  
 No, it doesn't. You know, I am intrigued, but more repulsed by politics. Ah
 
-[01:37:42] Unknown Speaker 5:  
+[01:37:42] Unknown Speaker 4:  
 Well,
 
 [01:37:43] Caller 17 (Joe):  
@@ -1619,19 +1616,7 @@ Well, actually, you hold on, all right?
 Okay, yes.
 
 [01:45:10] Art Bell:  
-We'll make time for your story. I wonder if that has to do with time travel. Good morning, everybody. I'm Art Bell from the High Desert. This is Coast to Coast AM. Doing
-
-[01:45:22] Unknown Speaker 6:  
-Alright? A little driving on
-
-[01:45:29] Unknown Speaker 7:  
-A
-
-[01:45:44] Unknown Speaker 8:  
-You
-
-[01:45:55] Unknown Speaker 7:  
-Love
+We'll make time for your story. I wonder if that has to do with time travel. Good morning, everybody. I'm Art Bell from the High Desert. This is Coast to Coast AM.
 
 [01:47:13] Ross Mitchell:  
 Premiere Radio Networks presents Coast to Coast AM with George Noory, and now filling in for George here's special guest host Art Bell.
@@ -2024,7 +2009,7 @@ Yeah.
 All right, I think you're dead on, wormwood. Dead on in more ways than one. That which will poison so much of the world. Yeah, that's probably what they're looking for. Well, it's open lines, folks. Anything goes. From the high desert in the middle of the night. I'm Art Bell.
 
 [02:08:45] Ross Mitchell:  
-Coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory, filling in for George. Tonight's special guest host is Art Bell. To talk with Art, call the wildcard line at area code seven five seven two seven twelve ninety five. The first time caller line is area code 775-727-1222. East of the Rockies, call eight hundred eight two five five zero three three. And west of the Rockies, call eight hundred six one eight eight two five five. International callers may reach Art by calling the AT&T international operator and dialing toll free 800-893-0903. Now for George Noory, special guest host Art Bell.
+From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033. And west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [02:09:30] Art Bell:  
 Top of the morning, George is probably enjoying the tender care of a Swedish masseuse's loving hands or something at the moment. I don't know. Taking a couple of deserved days off, that's for sure. Anyway, I hope he's having a great time. He certainly deserves them. This is quite an operation to do on a nightly basis. Anyway, great to be here, and in a moment we'll plunge right back into the night. Stay right there. Back into the night. Hi there, on the time traveler line. You're on the air.
@@ -2254,7 +2239,7 @@ Three weeks later, you find the doctor is now the PhD has committed suicide.
 [02:17:21] Caller 22:  
 Yeah.
 
-[02:17:21] Unknown Speaker 9:  
+[02:17:21] Unknown Speaker 5:  
 Huh.
 
 [02:17:22] Caller 22:  
