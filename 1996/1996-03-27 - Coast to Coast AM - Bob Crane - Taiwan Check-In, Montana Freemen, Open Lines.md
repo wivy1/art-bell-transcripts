@@ -505,7 +505,7 @@ It's Shane in Fort Wayne, Indiana.
 Hello, Shane.
 
 [00:55:19] Caller 3 (Shane):  
-Well, concerning this free men thing, I just happened to be looking through this catalog, yeah, like some classified ads, and there's a little thing. I wondered if the free base or free men might use this to make their money, Vola says the IRS says income taxes are voluntary for U.S. citizens inhabiting the fifty states.
+Well, concerning this Freemen thing, I just happened to be looking through this catalog, yeah, like some classified ads, and there's a little thing. I wondered if the free base or Freemen might use this to make their money, Vola says the IRS says income taxes are voluntary for U.S. citizens inhabiting the 50 states.
 
 [00:55:39] Art Bell:  
 Yeah.
@@ -517,28 +517,28 @@ Now I, of course, being interested by this and thinking they're all crazy lunati
 Yes. Uh huh. And what'd you get?
 
 [00:55:49] Caller 3 (Shane):  
-Well, it tells you that they have to follow some codes and stuff like that, and then it says, you know, for information concerning how to go through all this and how to join something, that will send you everything. Send twelve dollars to this address and
+Well, it tells you that they have to follow some codes and stuff like that, and then it says, you know, for information concerning how to go through all this and how to join something, that will send you everything. Send $12 to this address and stuff.
 
 [00:56:03] Art Bell:  
-Stuff. Twelve dollars? Huh.
+$12? Huh.
 
 [00:56:04] Caller 3 (Shane):  
-Yeah. I thought it pretty amusing. Well, a lot of people
+Yeah. I thought it pretty amusing.
 
 [00:56:09] Art Bell:  
-That have followed that advice are now
+Well, a lot of people that have followed that advice are now-
 
 [00:56:12] Caller 3 (Shane):  
-Out twelve dollars, probably.
+Out $12, probably.
 
 [00:56:14] Art Bell:  
 Well, even more than that, a lot of them are consulting the law libraries within institutions all across the country. Yeah. Yeah.
 
 [00:56:24] Caller 3 (Shane):  
-I don't know. I think they're penal
+I don't know. I think they're-
 
 [00:56:26] Art Bell:  
-Institutions.
+Penal institutions.
 
 [00:56:26] Caller 3 (Shane):  
 Penal, very good ones, very good ones at that. I think they're all, you know, a couple cards short of a deck myself.
@@ -547,72 +547,66 @@ Penal, very good ones, very good ones at that. I think they're all, you know, a 
 Did you hear the guy that was on last hour?
 
 [00:56:36] Caller 3 (Shane):  
-Yes, I did. I don't know. I remember something about a license to operate an automobile, or what is it? You need to be a licensed operator. Well, you
+Yes, I did. I don't know. I remember something about a license to operate an automobile, or what is it? You need to be a licensed operator.
 
 [00:56:47] Art Bell:  
-Know, the whole licensing didn't come out until I pried it out of him. Yeah. He was he was saying, well, they've issued this order saying I can't travel.
+Well, you know, the whole licensing didn't come out until I pried it out of him. Yeah. He was saying, well, they've issued this order saying I can't travel.
 
 [00:56:55] Caller 3 (Shane):  
 I can't. Yeah, I'm not allowed to travel.
 
 [00:56:56] Art Bell:  
-Not allowed to travel. No
+Not allowed to travel.
 
 [00:56:58] Caller 3 (Shane):  
-Reason.
+No reason.
 
 [00:56:58] Art Bell:  
-Yeah, no reason. And until I dug and dug and dug and dug, and then finally we got down to well, something about a driver's license, and then then we started talking about freedom around the world, and he cites China as as freer.
+Yeah, no reason. And until I dug and dug and dug and dug, and then finally we got down to well, something about a driver's license, and then we started talking about freedom around the world, and he cites China as freer.
 
 [00:57:10] Caller 3 (Shane):  
-Yeah,
+Yeah.
 
 [00:57:10] Art Bell:  
 Uh huh.
 
 [00:57:11] Caller 3 (Shane):  
-Sounds like it.
-
-[00:57:12] Art Bell:  
-I
-
-[00:57:12] Caller 3 (Shane):  
-Can't trust anyone that's not gonna, you know, come on and tell me something, but they're not gonna give me the information. You got to pry
+Sounds like it. I can't trust anyone that's not gonna, you know, come on and tell me something, but they're not gonna give me the information. You got to pry it out.
 
 [00:57:17] Art Bell:  
-It out. Man, I'll tell you, that's Looney Tunes, and then we jump from there to martial law and one world order.
+Man, I'll tell you, that's Looney Tunes, and then we jump from there to martial law and one world order.
 
 [00:57:23] Caller 3 (Shane):  
 Yeah.
 
 [00:57:24] Art Bell:  
-You know, you know
+You know-
 
 [00:57:25] Caller 3 (Shane):  
-What I thought though?
+You know what I thought though?
 
 [00:57:26] Art Bell:  
-What? I'm
+What?
 
 [00:57:27] Caller 3 (Shane):  
-Thinking a lot of people that are in the penal codes listening to your show, if they can.
+I'm thinking a lot of people that are in the penal codes listening to your show, if they can.
 
 [00:57:31] Art Bell:  
-Oh, believe me, they do. I get more letters from guys in the joint than you can imagine. Oh
+Oh, believe me, they do. I get more letters from guys in the joint than you can imagine.
 
 [00:57:35] Caller 3 (Shane):  
-God. Well, you know what? They're all going to be, you know, saying, "Hey, I don't have to be in the jail. I, you know, if I allow you to book. Wait a minute
+Oh God. Well, you know what? They're all going to be, you know, saying, "Hey, I don't have to be in the jail. I, you know, if I allow you to book."
 
 [00:57:42] Art Bell:  
-Now. I didn't volunteer.
+"Wait a minute now. I didn't volunteer."
 
 [00:57:46] Caller 3 (Shane):  
-Here! I
+"Guard, come here! I didn't volunteer. I'm a free man."
 
 [00:57:46] Art Bell:  
-Didn't volunteer. I'm a free man. Yeah, all right. Take care, sir. Thank you. Guard, come here! I'm a free man. I didn't volunteer to be here. Let me out. I shouldn't laugh. It's dangerous. 
+Yeah, all right. Take care, sir. Thank you. "Guard, come here! I'm a free man. I didn't volunteer to be here. Let me out." I shouldn't laugh. It's dangerous. 
 
-What's going on in Montana is definitely dangerous, and I'm holding my West of the Rockies line open for Montana. And you know what I want to know? I want to know now. You can't trust the press. I mean, they get it wrong. As far as I know, the free men are not a militia, and they called them a militia again and again and again and again yesterday. So they got that wrong. That really is not a compound. I suppose, in the strictest sense, you could call it that because they're armed to the teeth. But it looks like a farmhouse to me. a farmhouse, but I suppose they could refer to it reasonably as a compound in view of the standoff and the amount of arms and you know the signs out there with a little hangman's noose saying, but you're allowed to do that. I mean that's legal, but a lot of what they're doing obviously, obviously is not. I I don't know that I trust the national press on this. Thank you, I do trust all of you, and I do trust those of you in Montana. And the press was saying that the people of Montana in the area are damn glad to have the FBI around, that the majority of them are not not all of them, but the great majority are comfortable that something is finally going on, and they felt terrorized by these so-called freemen. Now, is that true? Here we have an opportunity to really learn the truth. Would you like to do that? I would. So let's hear from the people of Montana, and and find out if that report was true or false. So if you're in Montana, we're holding our 800 line open only for you at 1-800-618-8255. This always seems to happen to me. One day I will do a show on something, and the next day the whole thing blows up. Well, that once again was the case. So we're about 24 hours ahead of the curve. We'll be right back.
+What's going on in Montana is definitely dangerous, and I'm holding my West of the Rockies line open for Montana. And you know what I want to know? I want to know now. You can't trust the press. I mean, they get it wrong. As far as I know, the Freemen are not a militia, and they called them a militia again and again and again and again yesterday. So they got that wrong. That really is not a compound. I suppose, in the strictest sense, you could call it that because they're armed to the teeth. But it looks like a farmhouse to me. It's a farmhouse, but I suppose they could refer to it reasonably as a compound in view of the standoff and the amount of arms and you know the signs out there with a little hangman's noose saying, but you're allowed to do that. I mean that's legal, but a lot of what they're doing obviously, obviously is not. I don't know that I trust the national press on this. Thank you, I do trust all of you, and I do trust those of you in Montana. And the press was saying that the people of Montana in the area are damn glad to have the FBI around, that the majority of them are not not all of them, but the great majority are comfortable that something is finally going on, and they felt terrorized by these so-called Freemen. Now, is that true? Here we have an opportunity to really learn the truth. Would you like to do that? I would. So let's hear from the people of Montana, and find out if that report was true or false. So if you're in Montana, we're holding our 800 line open only for you at 1-800-618-8255. This always seems to happen to me. One day I will do a show on something, and the next day the whole thing blows up. Well, that once again was the case. So we're about 24 hours ahead of the curve. We'll be right back.
 
 [01:00:24] Art Bell:  
 Back to it, we go, everybody. West of the Rockies, and I believe once again in Montana, you're on the air. Hello.
@@ -651,13 +645,13 @@ Well, Barb, this fellow I had on last hour. I'm sorry, but to me, he sounded com
 I would like to invite him to move to China because if he don't want to play by the rules here in our country, then move to another country. And that's you know if he can't travel, gee, I'll help out with a bus ticket, a plane ticket, whatever. But we need this kind of mentality out of the state.
 
 [01:01:55] Art Bell:  
-Well, I can imagine that the people in this area, from what I've heard, and I'm trying to be objective about this, but from what I've heard, it's almost been like a sort of a reign of terror going on in in this this area.
+Well, I can imagine that the people in this area, from what I've heard, and I'm trying to be objective about this, but from what I've heard, it's almost been like a sort of a reign of terror going on in this area.
 
 [01:02:10] Caller 4 (Barb):  
 And I haven't been you know around the Jordan area much at all, but that's what it sounds like, and and it may not be a compound that these guys have going, but it you know looks can be deceiving. They could have a complete arsenal.
 
 [01:02:25] Art Bell:  
-Well, every report I've heard, Barb says they're very well armed, armed to the teeth, that kind of thing, and I I would believe it.
+Well, every report I've heard, Barb, says they're very well armed, armed to the teeth, that kind of thing, and I would believe it.
 
 [01:02:32] Caller 4 (Barb):  
 Oh, I believe it too, and I saw the primetime thing tonight, and frankly, what I saw the videotape, if it was actual footage, is frightening. It's frightening to think that people with this mentality actually live in this state.
@@ -665,12 +659,14 @@ Oh, I believe it too, and I saw the primetime thing tonight, and frankly, what I
 [01:02:46] Art Bell:  
 All right, thank you very much, Barb. I appreciate it, and there's nothing like getting the truth, and the truth would seem to be, I think, so far demonstrated by the call we had from the man, which I think I had him on for 15 minutes. I would say, wouldn't you? And now Barb, and we will hear from others in Montana. I mean, let the truth be known. If the truth is that these are a bunch of thugs and lawbreakers and people raining terror on a community, then let that be known. If this is not another Waco, then let not the banner of Waco and the Patriot banner be raised in defense of these thugs. That's what I would say. 
 
-And these are open lines. I'm not screening these calls except as to location. So you can sit here and you can make your own judgment. I think it's just damn important that the American people know the truth, not the twisted truth, not not not the the twisted whim of a story that we got about the inability to travel and how China is a free place and all the rest of it. I'm so glad that we got him on the air so that you could hear that. What in the world? What in the world would cause somebody to come to believe that why across the ocean in a place called China they've got freedom, they can do what they want to do over there, they don't need license to travel, they can travel freely. It just simply could not be more untrue. and where people get this this sort of twisted total untruth in their minds, well, it's frightening, actually frightening. As I think, what's going on in Montana is frightening. But the American people really, really do need to know. Don't raise any banners out there until you know what you're raising them for. This is Premier Networks.
+And these are open lines. I'm not screening these calls except as to location. So you can sit here and you can make your own judgment. I think it's just damn important that the American people know the truth, not the twisted truth, not the twisted whim of a story that we got about the inability to travel and how China is a free place and all the rest of it. I'm so glad that we got him on the air so that you could hear that. What in the world? What in the world would cause somebody to come to believe that why across the ocean in a place called China they've got freedom, they can do what they want to do over there, they don't need license to travel, they can travel freely. It just simply could not be more untrue. And where people get this sort of twisted total untruth in their minds, well, it's frightening, actually frightening. As I think, what's going on in Montana is frightening. But the American people really, really do need to know. Don't raise any banners out there until you know what you're raising them for. This is Premier Networks.
 
 [01:05:58] Art Bell:  
-Art, I missed your bulletin board number. Would you please repeat it? Don't have access to the internet yet. Thanks, Gary. Wherever Gary is. Gary, it was not a bulletin board number. This number is for another Vidian demo. If you've already got the Vidian demo program, my friend John across town has got another Vidian demo up, and we haven't been giving those numbers out on the air. It's not going to work unless you've got the Vidian program. But if you do, you'll probably see John sitting there at about this hour in front of his bulletin board. Now the camera is focused on the bulletin board equipment, the whole thing. So you'll get to see the bulletin board. It's kind of neat. 
+"Art, I missed your bulletin board number. Would you please repeat it? Don't have access to the internet yet. Thanks, Gary."
 
-Art, this is a real dangerous mess. I believe the Feds should wait. There are women and at least children, maybe on the news today, out of Billings, already a leader in the Texas militia, said some of them are going to leave immediately for Montana. Damn it, I knew it. To be sure that the feds do not rush the compound to the Freemen, he said they'd better not be another Waco or Ruby Ridge. There's six inches of snow up here now, maybe more in the area. Heavy snow due tonight and tomorrow. Roads may be shut down in parts of Wyoming tomorrow. That will slow them down. See, this is the one thing that I'm trying to prevent right now. And if you're in Texas or you're anywhere else in the country, and you're listening tonight, as a matter of fact, if I if I'd have thought twice about it, I'd have had that conversation with the Free Man recorded and played back. In fact, I'll work on that. Don't pack up and head toward Montana. Don't take up a banner until you understand the banner that you're raising, and until you understand what the Free Men are about. I suggest you sit home and listen, listen, because you'll hear the truth unfold throughout the nighttime here once again. West of the Rockies, you're on the air. Hello.
+Wherever Gary is. Gary, it was not a bulletin board number. This number is for another Vidian demo. If you've already got the Vidian demo program, my friend John across town has got another Vidian demo up, and we haven't been giving those numbers out on the air. It's not going to work unless you've got the Vidian program. But if you do, you'll probably see John sitting there at about this hour in front of his bulletin board. Now the camera is focused on the bulletin board equipment, the whole thing. So you'll get to see the bulletin board. It's kind of neat. 
+
+Art, this is a real dangerous mess. I believe the Feds should wait. There are women and at least two children. Maybe on the news today, out of Billings, already a leader in the Texas militia, said some of them are going to leave immediately for Montana. Damn it, I knew it. To be sure that the feds do not rush the compound of the Freemen. He said there better not be another Waco or Ruby Ridge. There's six inches of snow up here now, maybe more in the area. Heavy snow due tonight and tomorrow. Roads may be shut down in parts of Wyoming tomorrow. That will slow them down. See, this is the one thing that I'm trying to prevent right now. And if you're in Texas or you're anywhere else in the country, and you're listening tonight, as a matter of fact, if I if I'd have thought twice about it, I'd have had that conversation with the Free Man recorded and played back. In fact, I'll work on that. Don't pack up and head toward Montana. Don't take up a banner until you understand the banner that you're raising, and until you understand what the Freemen are about, I suggest you sit home and listen, listen, because you'll hear the truth unfold throughout the nighttime here once again. West of the Rockies, you're on the air. Hello.
 
 [01:08:08] Caller 5 (Tim):  
 Hello. Yeah, this is Tim from Bozeman, Montana.
@@ -685,7 +681,7 @@ Seem to get a lot of calls from Bozeman tonight.
 Yeah, a lot of calls from Bozeman,
 
 [01:08:16] Caller 5 (Tim):  
-But yeah, I'd just like to put in my two cents on on this whole deal,
+But yeah, I'd just like to put in my two cents on this whole deal,
 
 [01:08:20] Art Bell:  
 Please.
@@ -703,16 +699,16 @@ Most Montanans wouldn't want to have anything to do with them. I don't think. I 
 Are you also pleased that the federal authorities are there?
 
 [01:08:36] Caller 5 (Tim):  
-Well, I think they had to. From from what I've heard on the local news coverage, and from what I understand, the local sheriff's department out there had to pretty much beg the feds to come in for talk to them for quite a while to get them to come in. And I guess they were pretty gun shy after Waco and Ruby Ridge
+Well, I think they had to. From what I've heard on the local news coverage, and from what I understand, the local sheriff's department out there had to pretty much beg the feds to come in for talk to them for quite a while to get them to come in. And I guess they were pretty gun shy after Waco and Ruby Ridge and all that.
 
 [01:08:53] Art Bell:  
-And all that. I understand. I understand, but I think it is important that Americans, Texans. I mean, you heard me read this fax before you came on the air. Damn, the last thing we need is a bunch of militias figuring, "Man, this is it. We're going to have to go and be sure that nothing happens to these people." And you get a bunch of gun-toting folks around an area held secure by the FBI and local law enforcement, and there's going to be trouble.
+I understand. I understand, but I think it is important that Americans, Texans. I mean, you heard me read this fax before you came on the air. Damn, the last thing we need is a bunch of militias figuring, "Man, this is it. We're going to have to go and be sure that nothing happens to these people." And you get a bunch of gun-toting folks around an area held secure by the FBI and local law enforcement, and there's going to be trouble.
 
 [01:09:21] Caller 5 (Tim):  
 Oh yeah, that definitely would be trouble. I would encourage them
 
 [01:09:25] Art Bell:  
-Stay home,
+Stay home.
 
 [01:09:25] Caller 5 (Tim):  
 Not to get involved in the thing. I mean, after some of the stuff the FBI is involved in, everybody's watching closely. Yeah,
