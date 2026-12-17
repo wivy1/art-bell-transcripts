@@ -5,31 +5,31 @@
 **Topics:** Dean Kamen’s Invention, Alien in the Freezer  
 
 [00:00:29] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening and/or good morning wherever you may be across this great land of ours. From the Rock, Guam in the West, eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north all the way to the pole, and worldwide, on the internet. This is Coast to Coast AM, and I'm Art Bell. Great to be with you. I have so much to do tonight. I don't know if I can do it all. But first, I know I can welcome a new affiliate. How about KFXI FM, Lawton, Oklahoma, 100,000 watts, 92.1. I imagine from Lawton, Oklahoma, with a hundred thousand watts high up in the air, you truckers out there probably can keep that thing for hundreds of miles. That's KFXI, Lawton, Oklahoma, 92.1, 100,000 watts. Now, I'm not even sure where to begin. I want to thank all of you for the wonderful comments on my Desert of the Sea photograph. It was what I call a one in a million photograph, and it's still up there on the website. It says Art's Desert of the Sea. Take a look at that photograph if you haven't seen it yet. It was kind of a magical photograph, I think. And so, thank you for all the wonderful comments on it. It was really cool. It was really fun to get that that shot. It only took about three rolls of film and different shutter speeds and openings and so forth, but we got it. Now, something occurred during the day today, which was also very magical. I'm very, very, very, very interested in rocketry, amateur rocketry. In fact, I was actually going to buy a rocket. My wife won't let me do this. I was going to buy a rocket, a big one, you know, like about ten feet tall. I really want one badly. In fact, maybe I'll even get one this weekend. You never know. I wanted a rocket about ten feet tall, and I was going to put it right in the middle of my front yard. Now, you got to admit, that sends a message. When you've got a rocket, you know, on a gantry in your front yard, people are going to go, " Hey, guess we better not mess with him, huh?" I just, I've always wanted to put a rocket in my front yard. I've always, I used to make rockets when I was a kid. Blow things up, mostly. I, most of my rockets didn't fly; they blew up. Anyway, there's something really cool going on, and it's an amateur rocket, I don't know, festival, I guess. And they're setting off gazillions of rockets, and it's not far from me. It's a El Dorado Dry Lake Bed near Boulder City, Nevada. So not all that far from me, and it's going on. It went on a little bit today, sort of a pre-show, and then Saturday and Sunday it's going to be going on all day, and Bowman of `AirInternet.com`, who's a friend of mine, as you know, he's Maggie's dad. Actually, went out there and hooked up a microwave link from the Dry Lake Bed to a point where they could reach the internet, and we've got the doggoneest thing going on. We've got streaming video from the Dry Lake Bed near Boulder City, so that Saturday and Sunday, all of you out there can go to my website. You'll see the link. It'll say something like webcast under what's new. It'll say webcast amateur rocket launches, and it's going to be going on all weekend long. A streaming video, and there's a place in there where you can chat and you can watch these rockets being launched. It is absolutely awesome. So during the daylight hours, not now, because obviously you know they're taking video and they're not going to be able to do it at night. So daylight hours, both Saturday and Sunday, you can go to my website, go to What's New, click on Amateur Rocket Launches, and you'll be taken over and you'll have live video on your screen of these rocket launches, the whole affair going on out there. In fact, I'm going out myself late Saturday, and you can watch these rockets go up. It is just too cool. So if you're into rockets too, I know not everybody is. Boy, it is really fun to watch. Absolutely a blast to watch. Again. It's the El Dorado Dry Lakebed near Boulder City, and I'll be going out there personally to observe the goings on. Not till late Saturday, unfortunately, because I have another obligation that precedes that. So there is that. Now, number two, also under what's new on my website tonight. My website, by the way, is `www.artbell.com`. Is Radio and Records seminar photos, and we just got these up before, just before airtime. As usual, poor Keith, he's sitting there going nuts trying to get everything up, and story with what you're about to hear. You'll see a whole lot of photographs of me up on stage. You'll see photographs with myself and Matt Drudge. You'll see photographs. Now here it is, the first photograph that I've got to stop and tell you about. You may recall it was a year and a half ago. Then I went to WABC in New York. Do you all remember that? When I went back to WABC in New York, well, met a whole bunch of people there. In fact, met Curtis there, and of course Phil Boyce, the program director of WABC. And WABC is a very special thing to me because it's, yeah, I grew up with WABC. Anyway, in the WABC studios, Rush Limbaugh has a personal office, personal studio. You know where he does his broadcast when he's in New York. And when I walked into Rush's studio, I went, " Oh my God, that's an alien!" And here was this great, big, wooden, carved alien, a gray alien. And I said, " I've never seen this. What's this doing in Rush's studio? Why would Rush have a big alien, a gray, at that, in his studio?" And we never figured out. And everybody was laughing. I was laughing and laughing and laughing. I said, " No, it can't be, not Rush, but it's true." This alien sat by Rush as he did every broadcast from New York. Anyway, the alien had its-I don't know if you could say hand. It's not human, right? But it's extremity out into the air, and so my wife and I left. I think a five-dollar bill and a cigarette in its little claw. We left when we left. Well, at the Radio and Records seminar, Randy Michaels, who is the CEO of Clear Channel Radio surprised me. You know, he got up and I'll be damned if Rush has not sent me as a present for coming back on the air. This incredible alien, this from his office. Rush sent this to me, and Randy Michaels delivered it to me, and they gave it to me up on stage, and I couldn't believe it. I just couldn't believe it. Here was Rush's alien, which had been sent along with his best wishes. You know, for coming back on the air and everything. Thank you very much, Rush. And it just totally blew me away. And so you'll see me up there on stage commenting on the first series of pictures, and then I was, you know, these things just happen spontaneously and I don't know why I did it, but I ran over and I hugged the alien. We've got that photo, so we've got a combination of pictures that were taken by my company photographer, and also some other photographers. It's kind of a mix. In fact, my wife was photographer. I've got a shot up there of Phil Hendrie and myself. There's a shot of Phil Boyce of the program director of WABC and myself. So, all of those photos are up on the website tonight. I didn't want to do it until I had them all. They're not all properly labeled. We'll probably get to that eventually, but they just went up before airtime. So that's up on the website. Now let me give you another reason to go to the website. The second item is spectacular. Boy, it's getting slow already. Spectacular aircraft photographs. Oh my God! You have never seen anything like what has been sent to us. You've never seen anything like that. There are high resolution photos. One is of a crash of two MiG aircraft. That's just absolutely unbelievable. Unbelievable. Now, another is the Apache helicopter, and you have never seen an Apache do what this Apache is doing. It's right down on the water, and it's an awesome picture. You've just never see anything like it. The first photograph is appears to be. I'm not sure about this one. I think it's the B-1 bomber, and it's going across the water. Oh, I don't know. It's hard to judge. Maybe 25, 30, 50 feet above the water. It's hard to judge, and it's blowing up a cyclone behind it. You've never seen anything like that. That's on the website tonight. Now let me promo what I'm going to be doing at the bottom of the hour. As you know, we're going to after 11 o'clock or in the second hour. I really shouldn't say 11 o'clock because I'm talking to so many time zones. We're going to do what's called the alien and the burrito story. Jonathan, Doctor Jonathan Reed. There are a couple of different kind of UFO stories. The first UFO story that people get and photo that people get are the fuzzy ones, and people don't believe those. You know, if there's any blurriness to a UFO photo, they say, ah, what a fake, right? Of course. And the second type is so the first type is not good enough. Second type is too good. It's when you have a story and photographs that are so good, so clear, so detailed. People don't believe them. So it doesn't matter which kind of photograph you've got, and in this case, we've got a Type II photograph. That's like a Type II civilization, huh? Our Type II photographs with Dr. Reed are of the alien dead. He thought, and they're close-ups of the alien and the obelisk and all the stuff we're going to be talking about tonight. And those photographs, of course, are back up tonight, also under tonight's guest. And we're going to be telling the whole story, and we've got new witnesses and new information for you tonight on the alien in the burrito story or the alien in the freezer story, depending on how you want to look at it, but in this case, the evidence is too good. The pictorial evidence is too good, and so people don't believe it. But that's okay. If you've not heard this story, it's the damnedest thing you've ever heard. If you have heard it before, then you might listen very carefully and see if you detect that Robert Reed's story, Doctor Reed's story, is consistent with the last time he told it. Does that make sense? Then there's one more little thing. After the bottom of the hour here, we're going to break the Ginger's story. We're going to break the IT story. Most of you think out there that Ginger or IT is a little scooter, right? And most of you have seen the photographs of the little scooter, right? Wrong. That's not it. But we have definitive proof, I believe, of what it is. Robert Steensen, that would be Robert Steensen, has called me earlier in the day and said, " Art, I'm an investigative reporter. I worked for Hard Copy. They're not on the air anymore." He said, "But I'd like to break a story on your program. I've got it." And at first I said to him, " Well, look, everybody's got it. I mean, this has been all over the net. Everybody knows what it's a little scooter, right?" No, he said, " Wrong." So we have a picture of it, and I won't go any further than that right now because I don't want some of the evidence yanked before I can get you to see the evidence. I will bring Robert on after the bottom of the hour here, and we'll break the story. We're going to tell you what it is. And you judge for yourself whether you think we've got it. We think we've got it dead on. We've got photographic proof. We've got audio proof that you'll hear. And so I've got a lot on my hands tonight. All of this just coming up, of course, naturally, as usual, just before airtime. So new stuff: the amateur rocket launches webcast all weekend long. There's a lot of people to thank for that. You're exclusively getting it here with a link here on the website. We've got these incredible, incredible aircraft photos, ones that I would wager you've never seen before because I watch the net closely and I've never seen these grace any point on the net until now. Of course, they'll be everywhere now. We've got the radio and record seminar photos, and in some cases, you're going to have to be good and pick out the luminaries yourself because we just we didn't get them with enough time to label everything. But that's up there. So all of that is hanging to be done. It should be quite a night tonight. It'll be interesting to see if I can, if I have enough fingers and hands to really do it all.
+From the high desert and the great American Southwest, I bid you all good evening and/or good morning wherever you may be across this great land of ours. From the Rock, Guam in the West, eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north all the way to the pole, and worldwide, on the internet. This is Coast to Coast AM, and I'm Art Bell. Great to be with you. I have so much to do tonight. I don't know if I can do it all. But first, I know I can welcome a new affiliate. How about KFXI-FM, Lawton, Oklahoma, 100,000 watts, 92.1. I imagine from Lawton, Oklahoma, with 100,000 watts high up in the air, you truckers out there probably can keep that thing for hundreds of miles. That's KFXI, Lawton, Oklahoma, 92.1, 100,000 watts. Now, I'm not even sure where to begin. I want to thank all of you for the wonderful comments on my Desert of the Sea photograph. It was what I call a one-in-a-million photograph, and it's still up there on the website. It says Art's Desert of the Sea. Take a look at that photograph if you haven't seen it yet. It was kind of a magical photograph, I think. And so, thank you for all the wonderful comments on it. It was really cool. It was really fun to get that shot. It only took about three rolls of film and different shutter speeds and openings and so forth, but we got it. Now, something occurred during the day today, which was also very magical. I'm very, very, very, very interested in rocketry, amateur rocketry. In fact, I was actually going to buy a rocket. My wife won't let me do this. I was going to buy a rocket, a big one, you know, like about 10 feet tall. I really want one badly. In fact, maybe I'll even get one this weekend. You never know. I wanted a rocket about 10 feet tall, and I was going to put it right in the middle of my front yard. Now, you got to admit, that sends a message. When you've got a rocket, you know, on a gantry in your front yard, people are going to go, "Hey, guess we better not mess with him, huh?" I just, I've always wanted to put a rocket in my front yard. I've always, I used to make rockets when I was a kid. Blow things up, mostly. I, most of my rockets didn't fly; they blew up. Anyway, there's something really cool going on, and it's an amateur rocket, I don't know, festival, I guess. And they're setting off gazillions of rockets, and it's not far from me. It's El Dorado Dry Lake Bed near Boulder City, Nevada. So not all that far from me, and it's going on. It went on a little bit today, sort of a pre-show, and then Saturday and Sunday it's going to be going on all day, and Paul Bowman of `airinternet.com`, who's a friend of mine, as you know, he's Maggie's dad, actually went out there and hooked up a microwave link from the Dry Lake Bed to a point where they could reach the internet, and we've got the doggoneest thing going on. We've got streaming video from the Dry Lake Bed near Boulder City, so that Saturday and Sunday, all of you out there can go to my website. You'll see the link. It'll say something like webcast under what's new. It'll say webcast amateur rocket launches, and it's going to be going on all weekend long. A streaming video, and there's a place in there where you can chat and you can watch these rockets being launched. It is absolutely awesome. So during the daylight hours, not now, because obviously you know they're taking video and they're not going to be able to do it at night. So daylight hours, both Saturday and Sunday, you can go to my website, go to What's New, click on Amateur Rocket Launches, and you'll be taken over and you'll have live video on your screen of these rocket launches, the whole affair going on out there. In fact, I'm going out myself late Saturday, and you can watch these rockets go up. It is just too cool. So if you're into rockets too, I know not everybody is. Boy, it is really fun to watch. Absolutely a blast to watch. Again. It's the El Dorado Dry Lakebed near Boulder City, and I'll be going out there personally to observe the goings on. Not till late Saturday, unfortunately, because I have another obligation that precedes that. So there is that. Now, number two, also under what's new on my website tonight. My website, by the way, is `www.artbell.com`. Is Radio and Records seminar photos, and we just got these up before, just before airtime. As usual, poor Keith, he's sitting there going nuts trying to get everything up, and there's a story with what you're about to hear. You'll see a whole lot of photographs of me up on stage. You'll see photographs with myself and Matt Drudge. You'll see photographs. Now here it is, the first photograph that I've got to stop and tell you about. You may recall it was a year and a half ago that I went to WABC in New York. Do you all remember that? When I went back to WABC in New York, well, met a whole bunch of people there. In fact, met Curtis there, and of course Phil Boyce, the program director of WABC. And WABC is a very special thing to me because it's, yeah, I grew up with WABC. Anyway, in the WABC studios, Rush Limbaugh has a personal office, personal studio. You know where he does his broadcast when he's in New York. And when I walked into Rush's studio, I went, "Oh my God, that's an alien!" And here was this great, big, wooden, carved alien, a gray alien. And I said, "I've never seen this. What's this doing in Rush's studio? Why would Rush have a big alien, a gray, at that, in his studio?" And we never figured out. And everybody was laughing. I was laughing and laughing and laughing. I said, "No, it can't be, not Rush, but it's true." This alien sat by Rush as he did every broadcast from New York. Anyway, the alien had its-I don't know if you could say hand. It's not human, right? But it's extremity out into the air, and so my wife and I left, I think, a $5 bill and a cigarette in its little claw when we left. Well, at the Radio and Records seminar, Randy Michaels, who is the CEO of Clear Channel Radio surprised me. You know, he got up and I'll be damned if Rush has not sent me as a present for coming back on the air. This incredible alien, this from his office. Rush sent this to me, and Randy Michaels delivered it to me, and they gave it to me up on stage, and I couldn't believe it. I just couldn't believe it. Here was Rush's alien, which had been sent along with his best wishes. You know, for coming back on the air and everything. Thank you very much, Rush. And it just totally blew me away. And so you'll see me up there on stage commenting on the first series of pictures, and then I was, you know, these things just happen spontaneously and I don't know why I did it, but I ran over and I hugged the alien. We've got that photo, so we've got a combination of pictures that were taken by my company photographer, and also some other photographers. It's kind of a mix. In fact, my wife was photographer. I've got a shot up there of Phil Hendrie and myself. There's a shot of Phil Boyce of the program director of WABC and myself. So, all of those photos are up on the website tonight. I didn't want to do it until I had them all. They're not all properly labeled. We'll probably get to that eventually, but they just went up before airtime. So that's up on the website. Now let me give you another reason to go to the website. The second item is spectacular. Boy, it's getting slow already. Spectacular aircraft photographs. Oh my God! You have never seen anything like what has been sent to us. You've never seen anything like that. There are high resolution photos. One is of a crash of two MiG aircraft. That's just absolutely unbelievable. Unbelievable. Now, another is the Apache helicopter, and you have never seen an Apache do what this Apache is doing. It's right down on the water, and it's an awesome picture. You've just never seen anything like it. The first photograph is appears to be. I'm not sure about this one. I think it's the B-1 bomber, and it's going across the water. Oh, I don't know. It's hard to judge. Maybe 25, 30, 50 feet above the water. It's hard to judge, and it's blowing up a cyclone behind it. You've never seen anything like that. That's on the website tonight. Now let me promo what I'm going to be doing at the bottom of the hour. As you know, we're going to after 11 o'clock or in the second hour. I really shouldn't say 11 o'clock because I'm talking to so many time zones. We're going to do what's called the alien and the burrito story. Jonathan, Doctor Jonathan Reed. There are a couple of different kind of UFO stories. The first UFO story that people get and photo that people get are the fuzzy ones, and people don't believe those. You know, if there's any blurriness to a UFO photo, they say, ah, what a fake, right? Of course. And the second type is so the first type is not good enough. Second type is too good. It's when you have a story and photographs that are so good, so clear, so detailed. People don't believe them. So it doesn't matter which kind of photograph you've got, and in this case, we've got a Type II photograph. That's like a Type II civilization, huh? Our Type II photographs with Dr. Reed are of the alien dead. He thought, and they're close-ups of the alien and the obelisk and all the stuff we're going to be talking about tonight. And those photographs, of course, are back up tonight, also under tonight's guest. And we're going to be telling the whole story, and we've got new witnesses and new information for you tonight on the alien in the burrito story or the alien in the freezer story, depending on how you want to look at it, but in this case, the evidence is too good. The pictorial evidence is too good, and so people don't believe it. But that's okay. If you've not heard this story, it's the damnedest thing you've ever heard. If you have heard it before, then you might listen very carefully and see if you detect that Robert Reed's story, Doctor Reed's story, is consistent with the last time he told it. Does that make sense? Then there's one more little thing. After the bottom of the hour here, we're going to break the Ginger's story. We're going to break the IT story. Most of you think out there that Ginger or IT is a little scooter, right? And most of you have seen the photographs of the little scooter, right? Wrong. That's not it. But we have definitive proof, I believe, of what it is. Robert Steensen, that would be Robert Steensen, has called me earlier in the day and said, "Art, I'm an investigative reporter. I worked for Hard Copy. They're not on the air anymore." He said, "But I'd like to break a story on your program. I've got it." And at first I said to him, "Well, look, everybody's got it. I mean, this has been all over the net. Everybody knows what it is. A little scooter, right?" No, he said, "Wrong." So we have a picture of it, and I won't go any further than that right now because I don't want some of the evidence yanked before I can get you to see the evidence. I will bring Robert on after the bottom of the hour here, and we'll break the story. We're going to tell you what it is. And you judge for yourself whether you think we've got it. We think we've got it dead on. We've got photographic proof. We've got audio proof that you'll hear. And so I've got a lot on my hands tonight. All of this just coming up, of course, naturally, as usual, just before airtime. So new stuff: the amateur rocket launches webcast all weekend long. There's a lot of people to thank for that. You're exclusively getting it here with a link here on the website. We've got these incredible, incredible aircraft photos, ones that I would wager you've never seen before because I watch the net closely and I've never seen these grace any point on the net until now. Of course, they'll be everywhere now. We've got the Radio and Records seminar photos, and in some cases, you're going to have to be good and pick out the luminaries yourself because we just we didn't get them with enough time to label everything. But that's up there. So all of that is hanging to be done. It should be quite a night tonight. It'll be interesting to see if I can, if I have enough fingers and hands to really do it all.
 
 [00:17:14] Art Bell:  
-Younger and younger. How would you like to feel younger and younger? Well, sure you would. We all would, because with youth you get all kinds of things. Great looking skin. You're a sexual monster, right? You get you have less wrinkling of the skin. Your immune function is much better when you're younger. You have you can exercise. The performance of your exercise is better when you're younger. You have better vision. God knows, better vision, improved memory, right? Improved cholesterol profile, and on and on and on. Well, HGH, human growth hormone, effectively does that. Gets you younger and younger. There are two types: injectable and ultimate HGH. Ultimate HGH increases your own human growth hormone level in your own body, so it's all your own. That's the way to go, as far as I'm concerned. Want to try it? It's about $33 a month. That compares about a hundred bucks a month for typical similar products. We'll throw in a $20-value book that gives you the science of HGH. That ought to sell. You ought to be enough. Give it a try. 1-800-557-4627 is the number for Great American Products and HGH. That's 1-800-557-4627. All right, you're probably sitting there saying, "What did he say? Did he say he's going to break the story of IT and Ginger?" Yeah, I did, I did. Now whether we have the story or not, I don't know. I'll let you be the judge. It is my opinion we definitely do. And I guess I would have to say some of it has been hidden in plain sight. Sometimes the best place to hide something, maybe not that plain. Anyway, let's look at the world a little bit. Bangladesh gunman frees hostages in Bangladesh. Tribal gunman on Saturday freed three European hostages after a month of captivity in a forest in southeastern Bangladesh, that's good. As you know, rapper Sean "Puffy" Combs acquitted on all Friday. Free man. Wall Street. Oh, bad news again on Wall Street. Bad news again. This was like a week that we lost about 817 points or something on the Dow. Unbelievable. And now, of course, everybody is wondering two things: one, where it's headed at the first of next week, and what the Fed is going to do. Will it be 50 or 75 basis points? I don't know. I'm not so sure it's going to matter. I hope it matters. I hope that the Fed can pull this out, maybe with three quarters of a point or something. We'll see. We'll see. But I'm I kind of have my I kind of have my doubts. Everybody's looking for where the bottom is in the market because, of course, the bottom be a great place to buy. But as my stockbroker says, nobody rings the bell at the bottom, so you just don't know. Watching closely what's going on at a Ford engine casting plant in Brook Park. Legionnaires' disease, folks. Cleveland, my affiliate covering it there, of course. WTAM. But it looks like they've got Legionnaires' disease. One death. All production workers are being told to stay home. Only salaried employees to report. At last, I had word. So there is indeed Legionnaires' disease. Apparently, pretty serious. And then just one little final item: dime-sized dollops of dung rained from the sky over Sevier, S-E-V-I-E-R, County, Utah, this week. Dung from the sky, folks, splattering a home, leaving health officials knee deep in befuddlement over its origin. The mess dropped Monday over a home on the outskirts of Richfield, covering two sides of the house and showering over the backyard and a hot tub, which was covered at the time. Thank God, homeowners were gone at the time. Discovered the whole thing just before about six o'clock. By then, the spots appeared to be at least three hours old. The smears, I suppose. Health officials tested the splotches and look what they found. Let's see, coliform bacteria, including E. coli, verifying the mess was fecal matter from an unknown source. The homeowner was advised to wash the mess away with disinfectant. Similar gooey globs have hit homes in Salt Lake County in the spring of 1999. So now we have poop falling from the sky. You know it's such a good thing that these poor people were not home. Can you imagine being in your backyard, maybe relaxing on a lawn chair with a cool one, and you look up, and here's this dime sized thing, or group of things that appear to be falling your way. Now wait a minute, they're fist sized now. Oh my God, they've hit. They're brown, they're gooey. Could it be? Yes, it is. Where would that come from? They say not aircraft. So how would this stuff fall from the sky?
+Younger and younger. How would you like to feel younger and younger? Well, sure you would. We all would, because with youth you get all kinds of things. Great looking skin. You're a sexual monster, right? You get you have less wrinkling of the skin. Your immune function is much better when you're younger. You have you can exercise. The performance of your exercise is better when you're younger. You have better vision. God knows, better vision, improved memory, right? Improved cholesterol profile, and on and on and on. Well, HGH, human growth hormone, effectively does that. Gets you younger and younger. There are two types: injectable and ultimate HGH. Ultimate HGH increases your own human growth hormone level in your own body, so it's all your own. That's the way to go, as far as I'm concerned. Want to try it? It's about $33 a month. That compares about $100 a month for typical similar products. We'll throw in a $20-value book that gives you the science of HGH. That ought to sell. You ought to be enough. Give it a try. 1-800-557-4627 is the number for Great American Products and HGH. That's 1-800-557-4627. All right, you're probably sitting there saying, "What did he say? Did he say he's going to break the story of IT and Ginger?" Yeah, I did, I did. Now whether we have the story or not, I don't know. I'll let you be the judge. It is my opinion we definitely do. And I guess I would have to say some of it has been hidden in plain sight. Sometimes the best place to hide something, maybe not that plain. Anyway, let's look at the world a little bit. Bangladesh gunmen free hostages in Bangladesh. Tribal gunmen on Saturday freed three European hostages after a month of captivity in a forest in southeastern Bangladesh, that's good. As you know, rapper Sean "Puffy" Combs acquitted on all Friday. Free man. Wall Street. Oh, bad news again on Wall Street. Bad news again. This was like a week that we lost about 817 points or something on the Dow. Unbelievable. And now, of course, everybody is wondering two things: one, where it's headed at the first of next week, and what the Fed is going to do. Will it be 50 or 75 basis points? I don't know. I'm not so sure it's going to matter. I hope it matters. I hope that the Fed can pull this out, maybe with three quarters of a point or something. We'll see. We'll see. But I'm I kind of have my I kind of have my doubts. Everybody's looking for where the bottom is in the market because, of course, the bottom would be a great place to buy. But as my stockbroker says, nobody rings the bell at the bottom, so you just don't know. Watching closely what's going on at a Ford engine casting plant in Brook Park. Legionnaires' disease, folks. Cleveland, my affiliate covering it there, of course. WTAM. But it looks like they've got Legionnaires' disease. One death. All production workers are being told to stay home. Only salaried employees to report. At last, I had word. So there is indeed Legionnaires' disease. Apparently, pretty serious. And then just one little final item: dime-sized dollops of dung rained from the sky over Sevier, S-E-V-I-E-R, County, Utah, this week. Dung from the sky, folks, splattering a home, leaving health officials knee deep in befuddlement over its origin. The mess dropped Monday over a home on the outskirts of Richfield, covering two sides of the house and showering over the backyard and a hot tub, which was covered at the time. Thank God, homeowners were gone at the time. Discovered the whole thing just before about six o'clock. By then, the spots appeared to be at least three hours old. The smears, I suppose. Health officials tested the splotches and look what they found. Let's see, coliform bacteria, including E. coli, verifying the mess was fecal matter from an unknown source. The homeowner was advised to wash the mess away with disinfectant. Similar gooey globs have hit homes in Salt Lake County in the spring of 1999. So now we have poop falling from the sky. You know it's such a good thing that these poor people were not home. Can you imagine being in your backyard, maybe relaxing on a lawn chair with a cool one, and you look up, and here's this dime sized thing, or group of things that appear to be falling your way. Now wait a minute, they're fist-sized now. Oh my God, they've hit. They're brown, they're gooey. Could it be? Yes, it is. Where would that come from? They say not aircraft. So how would this stuff fall from the sky?
 
 [00:28:26] Art Bell:  
-All right, everybody. We're about to break the ginger story.
+All right, everybody. We're about to break the Ginger story.
 
 [00:29:00] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:29:37] Art Bell:  
-Ah, it's going to be a busy night. We're going to begin by breaking the Ginger story. Coming up in just a moment. Can't believe we're doing that here, but we are. So if you're ready, we're almost ready. There is little doubt the weather continues to get worse. The severity and frequency of these superstorms has been a topic on the show many times. Some of the most frightening predictions have been about the impact of global storms, changing the surface of the Earth and directly affecting you. Kevco has assembled the finest survival kit to ensure the safety and security of you and your family. Everything you'd need in an emergency: over a hundred delicious meals, a complete first aid kit, Sunstar's hand crank solar radio, water purification system, emergency blankets, cook and heat stove, and much, much more. In fact, over thirty pounds of supplies tightly sealed in a heavy canvas bag. The price: a great bargain at $269 plus shipping and handling. That's a third of what you'd pay if bought separately. Call 1-800-365-8301. That's 1-800-365-8301. Act now and Kevco gives you an additional Sunstar Solar Crank AM/FM radio for free. So protect you and your loved ones. Call 1-800-365-8301. The website is `mysafetykit.com`. By the way, that really is a good kit. I've got one. I can tell you, it's good. Good deal. With the continued volatility in the stock market, they call this volatility. The stock market, the Dow lost eight hundred and seventeen points for the week. Good lord! A lot of people are losing a lot of money. A lot of money. When you consider each point is about $400 million on the Dow, eight hundred and seventeen points. Do the math. All of that said, the people at Lear Financial have just assembled their new gold diversification guide, which outlines why America's top brokerage houses themselves are buying gold now, what the short-term profit potential might be, what coins could double in value in the next twenty-four months. It really lays it all out for you, and it's not just that. It's also a new audio seminar that describes how to safely double your savings and retirement accounts with gold. And normally for this, Lear would charge nineteen bucks, but if you order it as a result of this ad, it's all free. F-R-E-E, free no strings, what a deal! The seminar, the gold diversification guide, call 1-800-474-4259. Tell them I said, no cost, no obligation. 1-800-474-4259. These are wild financial times. There's no question about that. All right, here we go, ladies and gentlemen. I'd like to introduce you to Robert Steensen. Robert, welcome to the program.
+Ah, it's going to be a busy night. We're going to begin by breaking the Ginger story. Coming up in just a moment. Can't believe we're doing that here, but we are. So if you're ready, we're almost ready. There is little doubt the weather continues to get worse. The severity and frequency of these superstorms has been a topic on the show many times. Some of the most frightening predictions have been about the impact of global storms, changing the surface of the Earth and directly affecting you. Kevco has assembled the finest survival kit to ensure the safety and security of you and your family. Everything you'd need in an emergency: over 100 delicious meals, a complete first aid kit, Sunstar's hand crank solar radio, water purification system, emergency blankets, cook and heat stove, and much, much more. In fact, over 30 pounds of supplies tightly sealed in a heavy canvas bag. The price: a great bargain at $269 plus shipping and handling. That's a third of what you'd pay if bought separately. Call 1-800-365-8301. That's 1-800-365-8301. Act now and Kevco gives you an additional Sunstar Solar Crank AM/FM radio for free. So protect you and your loved ones. Call 1-800-365-8301. The website is `mysafetykit.com`. By the way, that really is a good kit. I've got one. I can tell you, it's good. Good deal. With the continued volatility in the stock market, they call this volatility. The stock market, the Dow lost 817 points for the week. Good lord! A lot of people are losing a lot of money. A lot of money. When you consider each point is about $400 million on the Dow, 817 points. Do the math. All of that said, the people at Lear Financial have just assembled their new gold diversification guide, which outlines why America's top brokerage houses themselves are buying gold now, what the short-term profit potential might be, what coins could double in value in the next 24 months. It really lays it all out for you, and it's not just that. It's also a new audio seminar that describes how to safely double your savings and retirement accounts with gold. And normally for this, Lear would charge $19, but if you order it as a result of this ad, it's all free. F-R-E-E, free no strings, what a deal! The seminar, the gold diversification guide, call 1-800-474-4259. Tell them I said, no cost, no obligation. 1-800-474-4259. These are wild financial times. There's no question about that. All right, here we go, ladies and gentlemen. I'd like to introduce you to Robert Steensen. Robert, welcome to the program.
 
 [00:32:51] Robert Steensen:  
 Hi, Art. How you doing?
 
 [00:32:51] Art Bell:  
-I'm doing fine. Well, this should really be something. Everybody has been going gaga for some time now, over Dean Kamen's invention, a great, tightly held secret. It seems almost as big a secret as the Manhattan Project was. I mean, this thing is incredible, and yet they had seemingly a campaign going. Maybe Dean Kamen didn't. Someone did, putting it or ginger out there, just driving people insane and not telling them what it is. This invention that'll change the world somehow, or they'll build communities around it. Or you know, they've said all kinds of things about this invention, but they haven't said what the invention is. The popular notion on the internet is that this invention is a little scooter, and they've got pictures up all over. But that's not it, is it?
+I'm doing fine. Well, this should really be something. Everybody has been going gaga for some time now, over Dean Kamen's invention, a great, tightly held secret. It seems almost as big a secret as the Manhattan Project was. I mean, this thing is incredible, and yet they had seemingly a campaign going. Maybe Dean Kamen didn't. Someone did, putting IT or Ginger out there, just driving people insane and not telling them what it is. This invention that'll change the world somehow, or they'll build communities around it. Or you know, they've said all kinds of things about this invention, but they haven't said what the invention is. The popular notion on the internet is that this invention is a little scooter, and they've got pictures up all over. But that's not it, is it?
 
 [00:33:47] Robert Steensen:  
-No, well, no, no. I said, so, people. I'm Robert Steensen. I'm private investigator, investigative reporter for television. I've been on for
+No, well, no, no. I said, so, people. I'm Robert Steensen. I'm a private investigator, investigative reporter for television. I've been on for-
 
 [00:33:54] Art Bell:  
-Slow down, slow, slow down. This is too fast. You're an investigative reporter. Your name is Robert Steensen. Steensen. How do say it again?
+Slow down, slow, slow down. This is too fast. You're an investigative reporter. Your name is Robert Steensen. Steensen. How do you say it again?
 
 [00:34:02] Robert Steensen:  
 S-T-E-E-N-S-E-N.
@@ -50,13 +50,13 @@ Yeah, it's kind of semis arranged if you look at it.
 All right, all right. I'll work. Now you've worked for Hard Copy,
 
 [00:34:17] Robert Steensen:  
-Worked for Hard Copy, investigative reporter for the news media, and investigative reporting. I've worked on OJ Simpson.
+Worked for Hard Copy, investigative reporter for the news media, and investigative reporting. I've worked on O.J. Simpson.
 
 [00:34:24] Art Bell:  
-OJ Simpson.
+O.J. Simpson.
 
 [00:34:25] Robert Steensen:  
-OJ Simpson civil trial.
+O.J. Simpson civil trial.
 
 [00:34:26] Art Bell:  
 Who did you do that for?
@@ -68,13 +68,13 @@ I did that for Hard Copy.
 Hard Copy. All right. So you've got a big background in breaking these kinds of stories or working on very high profile stories. How did you get onto the IT story?
 
 [00:34:42] Robert Steensen:  
-Well, basically, I found out that there was going to be a secret convention of engineers, and I'm into technology myself. And I found out there was a rumor that some guy was going to release some interesting technological device. And I found out I reviewed a video, actually, of the convention. I looked, and here he comes out on this device. You want me to describe?
+Well, basically, I found out that there was going to be a secret convention of engineers, and I'm into technology myself. And I found out there was a rumor that some guy was going to release some interesting technological device. And I found out I reviewed a video, actually, of the convention. I looked, and here he comes out on this device. Do you want me to describe what it is?
 
 [00:35:04] Art Bell:  
 Not quite yet, because I'm going to have Keith pull the trigger on this on the website. It's not on the website until I say on the air, Keith, pull the trigger. Don't pull the trigger yet, Keith. Okay.
 
 [00:35:13] Robert Steensen:  
-So without getting into too much detail, basically it shows him with the vehicle, and everybody's all gawking at this. And he describes in detail, which I have a soundbite for you a little bit later of
+So without getting into too much detail, basically it shows him with the vehicle, and everybody's all gawking at this. And he describes in detail, which I have a soundbite for you a little bit later of-
 
 [00:35:25] Art Bell:  
 You mean of Dean Kamen himself?
@@ -134,19 +134,19 @@ Okay, right now, since you can't see what I'm looking at right now, he's coming 
 You're looking at the videotape.
 
 [00:37:45] Robert Steensen:  
-Yeah, I'm be looking at the videotape, and he drives up on this device, and he goes up to the podium, and then he's at the microphone, and then from there you'll hear what he's saying.
+Yeah, I'm going to be looking at the videotape, and he drives up on this device, and he goes up to the podium, and then he's at the microphone, and then from there you'll hear what he's saying.
 
 [00:37:53] Art Bell:  
 All right. Okay,
 
 [00:37:54] Robert Steensen:  
-I'll cue it up.
+I'll cue it up right now.
 
 [00:37:58] Art Bell:  
 Here we go. This will be Dean.
 
 [00:38:01] Dean Kamen (recording):  
-And the user interface was made to be as close to human as possible, which is you know walking as a controlled fall. That's what makes humans so unique. We use the dynamic instability to our advantage so that if I were to fall forward, I could say hello, and if I lean back, I'll back, back up. But this machine is very anthropomorphic in lots of ways, and it gives people the capacity to do things that you take very much for granted.
+And the user interface was made to be as close to human as possible, which is, you know, walking is a controlled fall. That's what makes humans so unique. We use the dynamic instability to our advantage so that if I were to fall forward, I could say hello, and if I lean back, I'll back up. But this machine is very anthropomorphic in lots of ways, and it gives people the capacity to do things that you take very much for granted.
 
 [00:38:34] Art Bell:  
 There you go. All right, that was Dean Kamen's voice describing the device itself.
@@ -182,7 +182,7 @@ I believe it could probably do this.
 Yes, it looks like the way it's arranged, the way Dean Kamen was speaking about how just walking is a controlled fall, and if you look at the design of the chair, it almost looks like it would go up steps.
 
 [00:40:24] Robert Steensen:  
-That is true. The platform from the picture on the website, you notice that his feet are elevated about probably about almost two feet off the ground. Right, he's a total height of maybe about three feet off the ground, next to President Clinton, and is perfectly balanced. And as long as those servos are turning, he's going to stay balanced. I'm sort of wondering what would happen if the batteries died, but it's pretty. I'd like to see that. But anyway, this is a medical device, and he's known. Mr. Dean Kamen is known, and he did receive a 2000 National Medal of Technology Award for inventions for medical technologies for worldwide. And that's what the President Clinton and that caption there underneath the President Clinton. It actually says that he received that National Medal of Technology.
+That is true. The platform from the picture on the website, you notice that his feet are elevated about probably almost two feet off the ground. Right, he's a total height of maybe about three feet off the ground, next to President Clinton, and it's perfectly balanced. And as long as those servos are turning, he's going to stay balanced. I'm sort of wondering what would happen if the batteries died, but it's pretty. I'd like to see that. But anyway, this is a medical device, and he's known. Mr. Dean Kamen is known, and he did receive a 2000 National Medal of Technology Award for inventions for medical technologies for worldwide. And that's what the President Clinton and that caption there underneath the President Clinton. It actually says that he received that National Medal of Technology.
 
 [00:41:08] Art Bell:  
 All right, I'm unable to get in my own website right now for some reason. It's probably getting slam dunked, and we've got about a We've got more bandwidth than anybody should ever have, and it's still getting slammed on right now. So, Robert, do you think that when you roll over the statements that have been made by some CEOs, very important people who have seen it, which is what I presume that we're looking at in this photo, that those statements hold up? That communities, I think it was said, would be built around it. Others have said it'll revolutionize society. Certainly for the handicapped, I guess this would be a complete revolution, wouldn't it?
@@ -203,7 +203,7 @@ Yes, but I mean the power power. In other words, some have said they think it's 
 Right.
 
 [00:42:54] Art Bell:  
-Is is that what you got?
+Is that what you got?
 
 [00:42:56] Robert Steensen:  
 That is, it's possible. That's still actually classified under what he didn't want to get into any of that detail at the convention.
@@ -218,13 +218,13 @@ About the power source, but it's right now it's being tested by the FDA right no
 Now, you're an investigative journalist. How high a percentage of reliability do you personally assign to the fact that we've got it.
 
 [00:43:31] Robert Steensen:  
-I'd say, considering he said that this was ginger, I'd say about ninety nine percent.
+I'd say, considering he said that this was Ginger, I'd say about 99%.
 
 [00:43:37] Art Bell:  
-Ninety nine percent. Yeah. You don't have the power. You said it was. He was kind of mumbled where he said it's ginger.
+99%. Yeah. You don't have the power. You said it was. He was kind of mumbled where he said it's Ginger.
 
 [00:43:43] Robert Steensen:  
-That's right. Yeah. He said this is ginger, and then he called it. Do you want to know the real name?
+That's right. Yeah. He said this is Ginger, and then he called it. Do you want to know the real name?
 
 [00:43:49] Art Bell:  
 Sure.
@@ -236,7 +236,7 @@ Okay. It's called the iBOT Transporter.
 The iBOT Transporter. The iBOT Transporter. Why did you choose Robert? I'm curious why you chose my program to break this to the nation.
 
 [00:44:07] Robert Steensen:  
-Well, it's funny. I tuned in when Richard Hoagland, you know Richard, and he was he said, "Well, I found an interesting patent, and it looks like there's somebody who has a patent on something that defies gravity." I got my curiosity, so I looked into this and used some of my well voodoo that I do look up things, and I tracked this down, and then it just we both ran into each other basically, and you know he wasn't too far off. It is somewhat defying gravity by balancing it.
+Well, it's funny. I tuned in when Richard Hoagland, you know Richard, and he was- he said, "Well, I found an interesting patent, and it looks like there's somebody who has a patent on something that defies gravity." That got my curiosity, so I looked into this and used some of my, well, voodoo, what I do, to look up things, and I tracked this down, and then it just- we both ran into each other basically, and you know he wasn't too far off. It is somewhat defying gravity by balancing it.
 
 [00:44:37] Art Bell:  
 Well, technically, I suppose it's not really. It's sort of defying gravity. It's not really technically defying gravity.
@@ -266,7 +266,7 @@ The speed it is very fast. This thing at running pace.
 Yes.
 
 [00:45:24] Robert Steensen:  
-It could run very. It could move very fast. It could go up a platform, a steep slope platform, and it could stop instantly. And he just moves. He shifts a little forward and wings back and forth. Was balancing and it spins around on a dime. It's perfect.
+It could run very- it could move very fast. It could go up a platform, a steep slope platform, and it could stop instantly. And he just moves. He shifts a little forward and wings back and forth. Was balancing and it spins around on a dime. It's perfect.
 
 [00:45:42] Art Bell:  
 So in other words, it will give somebody who's usually in a wheelchair as much mobility and maybe even more than somebody on their feet.
@@ -302,7 +302,7 @@ That's correct.
 So you know as well as I do that a story like the one we're breaking right now is worth money. It's worth a lot of money. Yeah, you could probably walk into one of Hard Copy's clones, and there's enough of them still on the air, and sell this story. How come you broke it on this program instead of going and getting the money?
 
 [00:47:11] Robert Steensen:  
-To tell you the truth, I really dig your show, Art. It's a lot of fun. I mean, it's fun show. A lot of people like listening to it, and it's just great. And there's so many things I break on your show. I figured it just went together, especially with Hoagland. He was just diehard. He just wanted to know what this was. So I did it for you and Hoagland, basically.
+To tell you the truth, I really dig your show, Art. It's a lot of fun. I mean, it's fun show. A lot of people like listening to it, and it's just great. And there's so many things that break on your show. I figured it just went together, especially with Hoagland. He was just diehard. He just wanted to know what this was. So I did it for you and Hoagland, basically.
 
 [00:47:28] Art Bell:  
 Well, I really appreciate it. You know, even Ed Dames, if you listen to the program, Ed came up with a remote view description that isn't that far off in its own way either. He said it was it moved forward kind of like a slinky was the analogy he used. Might not be exactly that, but that's kind of the flow forward idea still.
@@ -332,13 +332,13 @@ I want you to hear it. I've got it. That's worth many thousands of dollars of Ja
 What now?
 
 [00:49:03] Robert Steensen:  
-I have a tape. Jay Leno on a jet-powered motorcycle going down the street. I'm behind him, and the president's motorcade pulls out and he gets cut off. That's Globe. That's Globe front page right there.
+I have a tape. Jay Leno on a jet-powered motorcycle going down the street. I'm behind him, and the president's motorcade pulls out and he gets cut off. That's Globe front page right there.
 
 [00:49:13] Art Bell:  
 That's Globe front page.
 
 [00:49:14] Robert Steensen:  
-That's Globe front page, and that's the price
+That's Globe front page, and that's the price-
 
 [00:49:18] Art Bell:  
 Of a house probably.
@@ -353,10 +353,10 @@ Yeah, I tell you, actually, what you ought to do is rewind during the break to t
 Okay,
 
 [00:49:36] Art Bell:  
-But still, you're saying that's your money story, or that's
+But still, you're saying that's your money story, or that's-
 
 [00:49:42] Robert Steensen:  
-Yeah. Well, I'm not that greedy of a person. I have other things that that I do. I've had actually the last year I've had was very slow. That's why I love to plug my internet. I mean, one of my emails at least, so I get more. Because basically, I earn my money off private investigative work. Basically.
+Yeah. Well, I'm not that greedy of a person. I have other things that I do. I've had actually the last year I've had was very slow. That's why I love to plug my internet. I mean, one of my emails at least, so I get more. Because basically, I earn my money off private investigative work. Basically.
 
 [00:49:59] Art Bell:  
 So you're a private investigator, a journalist, Hard Copy, or whatever when you can do it.
@@ -410,7 +410,7 @@ Okay.
 So stay right where you are, Robert Steensen. I can't. I'll never. I'll never say it the right way. It's S-T-E-E-N-S-E-N, and we will get his email address up for you after the top of the hour. So we're in the middle of breaking the Ginger story. It's on my website. Links on my website. We'll have the audio one more time if you want to get your recorders ready. This is Coast to Coast AM.
 
 [00:52:57] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wild card line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [00:53:32] Art Bell:  
 Good morning, everybody. For those stations just joining us, I'm going to take a moment out. We do have, as you know, a big show with Dr. Jonathan Reed, Robert Raith, and others, as yet unnamed, coming up. But before we do that, we're going to break the story of IT. We are breaking the story of IT. But I wanted those stations joining us this hour to be able to get it as well. Yeah, Ginger, we've got it, folks, and we'll tell you all about it in a moment. On my website tonight, along with a million other things, finally the Radio and Records seminar photos are there, and I'm not going to go into the long chat about it. You can go up and look at them. The one big story there is when I was up on stage, unbelievably, I was presented by Randy Michaels, CEO of Clear Channel Radio, with a gift from Rush Limbaugh. Rush has given me this gigantic alien. It's being shipped to me by freight now because it's too heavy to go any other way. And they gave it to me up on stage, and so the photographs of all that are there. It was really touching, and I'm looking forward to getting the big alien delivered by a freight truck next week sometime. We have a new set of spectacular, I think not seen before aircraft photos that'll blow your mind up there tonight. In addition, there's a webcast going on, not right now, but during the daylight hours, both Saturday and Sunday. I'm going out there myself to the El Dorado Dry Lake Bed near Boulder City, where they're launching rockets all weekend long, amateur rocket launches all week long, including a level three that should go up way, way up there. And I saw a whole bunch of rockets today. We've got a link, an actual live video link going on during the day, both Saturday and Sunday. So you'll see that up there under what's new webcast amateur rocket launches. I'm going to be out there myself on Saturday at the Dry Lake Bed, watching all of this. But you can watch it on the web. So there's a moving video and audio. That'll be during daylight hours only. Don't click on that now. You'll not go anywhere. Daylight hours. Now, number two, and this is a biggie. We have a man here tonight named Robert. I'm sorry, Robert Steensen. I'm just going to say Stensen. That's the only way I can pronounce it. S-T-E-E-N, S-E-N. He's worked for Hard Copy, and he's a private investigator, and he has it, Ginger. And so I want to briefly recap, if we can, Robert, what IT or Ginger is. We've got your name up on the website, and we've got the link to the website with a picture of Ginger or IT, and quite, quite. There's also Wired magazine story up there. It's pretty close. We've got all of that under your name. So if you go to program and tonight's guest, you'll see Robert Steensen's. Pronounce your own name, Robert.
@@ -428,10 +428,10 @@ All right. Trust me, I had a heart problem when I was a kid. Don't worry. Had th
 Dean Dean. Listen, just before we describe this again, your email address. A lot of people are going to want to talk to you, Robert. Believe me, a lot of people are going to want to talk to you. So what is your email address? How would people in the media get hold of you since you're the guy who broke this?
 
 [00:56:50] Robert Steensen:  
-Well, usually just a simple email is good enough. Just a basic email. I have. I could give.
+Well, usually just a simple email is good enough. Just a basic email. I have- I could give-
 
 [00:56:55] Art Bell:  
-Give your email address.
+Give your email address as well.
 
 [00:56:56] Robert Steensen:  
 Yeah, email address would be Project Rainbow 2000. That's Project Rainbow 2-0-0-0. `projectrainbow2000@yahoo.com`. Rainbow. I don't know how much.
@@ -470,7 +470,7 @@ Well, I'm not really allowed to give out that part.
 Ah,
 
 [00:57:57] Robert Steensen:  
-Because he may do it again. And
+Because he may do it again. And-
 
 [00:57:59] Art Bell:  
 I see.
@@ -500,25 +500,25 @@ No one will see the camera on me. I could stand in front of someone holding a ca
 So you have this videotape, and up on stage comes Dean Kamen, right?
 
 [00:58:27] Robert Steensen:  
-That's correct. He comes in through the doors, basically, on this vehicle on two wheels basically posed and he goes up on stage and he starts describing what it is that people are looking at in his invention and I'll cue up the audio there for my video and let you listen.
+That's correct. He comes in through the doors, basically, on this vehicle on two wheels basically posed and he goes up on stage and he starts describing what it is that people are looking at in his invention and I'll cue up the audio there for my video and let you listen to it.
 
 [00:58:45] Art Bell:  
-Okay, what you're going to hear is the audio of Dean Kamen's voice. This is from the video that that Robert's talking about. Go ahead. This will be Dean Kamen, folks, describing it.
+Okay, what you're going to hear is the audio of Dean Kamen's voice. This is from the video that Robert's talking about. Go ahead. This will be Dean Kamen, folks, describing it.
 
 [00:58:54] Robert Steensen:  
 Okay, here we go.
 
 [00:58:58] Dean Kamen (recording):  
-Interface was made to be as close to human as possible, which is you know walking is a controlled fall. That's what makes humans so unique. We use the dynamic instability to our advantage, so that if I were to fall forward, I could say hello, and if I lean back, I'll back up. But this machine is very anthropomorphic in lots of ways, and it gives people the capacity to do things that you take very much for granted.
+Interface was made to be as close to human as possible, which is, you know, walking is a controlled fall. That's what makes humans so unique. We use the dynamic instability to our advantage, so that if I were to fall forward, I could say hello, and if I lean back, I'll back up. But this machine is very anthropomorphic in lots of ways, and it gives people the capacity to do things that you take very much for granted.
 
 [00:59:30] Art Bell:  
-There you go. All right. Now we also have a photograph of IT or Ginger, and the photograph was located on a web page, hiding in plain sight. It actually was on the web, folks. The photograph shows Dean Kamen sitting on this device, which is, you tell us, Robert, the same device as
+There you go. All right. Now we also have a photograph of IT or Ginger, and the photograph was located on a web page, hiding in plain sight. It actually was on the web, folks. The photograph shows Dean Kamen sitting on this device, which is, you tell us, Robert, the same device as-
 
 [00:59:52] Robert Steensen:  
 It was. What he called Ginger, in his own words, he said, "This is Ginger," and its official name, though, was actually the name just to tease people, Ginger, but its real name is called the iBOT Transporter.
 
 [01:00:01] Art Bell:  
-The iBOT Transporter. Everybody thought it was a silly little scooter that they had a picture of with a girl riding the scooter. Well, it's not a scooter, folks. It's a wheelchair, but it's not a wheelchair really. Describe this wheelchair. We'll call it, after lack of a better name, right now.
+The iBOT Transporter. Everybody thought it was a silly little scooter that they had a picture of with a girl riding the scooter. Well, it's not a scooter, folks. It's a wheelchair, but it's not a wheelchair really. Describe this wheelchair. We'll call it that, for lack of a better name, right now.
 
 [01:00:19] Robert Steensen:  
 Well, this wheelchair is like none other. A typical wheelchair has a very large wheel in the back and two small wheels in the front.
@@ -527,13 +527,13 @@ Well, this wheelchair is like none other. A typical wheelchair has a very large 
 Right.
 
 [01:00:26] Robert Steensen:  
-This here is missing two wheels in the front and missing the two wheels in the back. Besides, the two wheels in the rear are about nine and a half, ten inches in height. And you look at it and you wonder how the heck is this thing balancing? It's actually balancing on two wheels.
+This here is missing two wheels in the front and missing the two wheels in the back. Besides, the two wheels in the rear are about 9.5, 10 inches in height. And you look at it and you wonder how the heck is this thing balancing? It's actually balancing on two wheels.
 
 [01:00:39] Art Bell:  
 On two wheels.
 
 [01:00:40] Robert Steensen:  
-Exactly. And that that is done in the back by a whole bunch of servos and gyroscopes spinning around at high speed.
+Exactly. And that is done in the back by a whole bunch of servos and gyroscopes spinning around at high speed.
 
 [01:00:47] Art Bell:  
 So at high speed, so somehow they keep this machine vertical at all times. And you said on the video he leans forward. Dean Kamen leans forward to shake hands with somebody.
@@ -557,7 +557,7 @@ The power is. I wouldn't say it's hydrogen because that would be extremely dange
 But and this thing may be able to even go up steps.
 
 [01:01:53] Robert Steensen:  
-That's correct. Yes, because you're basically bouncing on these two little wheels that are about nine and a half ten inches in height, and his feet are on a pedestal, basically a foot in the air, so he could fold up that place where he has his feet, and he could essentially the thickness of a human body almost. He could squeeze into an area that that that small.
+That's correct. Yes, because you're basically bouncing on these two little wheels that are about 9.5, 10 inches in height, and his feet are on a pedestal, basically a foot in the air, so he could fold up that place where he has his feet, and he could essentially the thickness of a human body almost. He could squeeze into an area that small.
 
 [01:02:13] Art Bell:  
 So this is going to give people in a wheelchair the mobility of people on two legs. I'd say that's pretty revolutionary. And it's and to repeat what we said last half hour, you said it's fast.
@@ -584,13 +584,13 @@ Yeah. I mean, thinking, hey, I hit it.
 That's right. Yeah, it's it was funny. He probably laughed. Yeah,
 
 [01:03:06] Art Bell:  
-He got very close, didn't he? I'll ask you what I asked you last half hour. On a scale of one hundred percent, how sure are you that you've got it?
+He got very close, didn't he? I'll ask you what I asked you last half hour. On a scale of 100%, how sure are you that you've got it?
 
 [01:03:18] Robert Steensen:  
-Well, considering when he first came in, he said this is Ginger, and I didn't see a dog behind him walking, and I thought it was someone's pet. You know, I said this is Ginger, and he's sitting on this thing, riding it. I would say ninety nine percent.
+Well, considering when he first came in, he said this is Ginger, and I didn't see a dog behind him walking, and I thought it was someone's pet. You know, I said this is Ginger, and he's sitting on this thing, riding it. I would say 99%.
 
 [01:03:30] Art Bell:  
-Ninety nine percent. All right. Then once again, what is depicted in the? I don't know the underground video that you have there that you managed to.
+99%. All right. Then once again, what is depicted in the? I don't know the underground video that you have there that you managed to.
 
 [01:03:41] Robert Steensen:  
 The video. It's just a small little conference hall with about maybe thirty people in it. He comes in and he goes up on a podium, which is elevated, maybe about five feet up a ramp. He travels up a ramp.
@@ -608,7 +608,7 @@ Robert, Robert, how do you get invited to these things?
 I don't.
 
 [01:04:05] Art Bell:  
-You? Oh, I guess you. You're not going to say, are you? Yeah. I mean, somehow or another, you bluster your way. Somehow, huh?
+You? Oh, I guess you. You're not going to say, are you? Yeah. I mean, somehow or another, you bluster your way past somehow, huh?
 
 [01:04:15] Robert Steensen:  
 Yes. If there's a will, there's a way. People wonder how the heck I get in places. Yes, I could get virtually in any situation.
@@ -626,7 +626,7 @@ Yes.
 He goes, "How do you do that?" You know, I really don't know. And he tried. He says, "I'm going to try that." And the Secret Service threw him in a car and locked him at airport operations.
 
 [01:04:39] Art Bell:  
-And somehow you managed to actually speak to the president
+And somehow you managed to actually speak to the president-
 
 [01:04:42] Robert Steensen:  
 Face to face.
@@ -650,7 +650,7 @@ I'm sure you do. Maybe we could do a. Well, actually, we couldn't do a program o
 There's actually TV shows for that. You can see that.
 
 [01:05:43] Art Bell:  
-I know there are, but there aren't radio shows for it. I can't do it. But I sure do appreciate you're breaking the Ginger story here. I mean, that's big time. And I suppose a lot of TV programs will probably come to you now, won't they?
+I know there are, but there aren't radio shows for it. I can't do it. But I sure do appreciate your breaking the Ginger story here. I mean, that's big time. And I suppose a lot of TV programs will probably come to you now, won't they?
 
 [01:05:58] Robert Steensen:  
 They may. Yeah, they may.
@@ -686,7 +686,7 @@ I know what you mean, but Ginger or IT will do it for the night. Thank you.
 Oh, you're welcome.
 
 [01:06:35] Art Bell:  
-Right, take care. So we've got it, folks. Ginger, we've got the photograph of it. You heard Dean Kamen's voice describing the functionality of it, and I suppose if you think about it for a little while, for the handicap, it's going to change the world. It will change the world for the handicap, no question about it. So, photograph on the website, audio you've heard, Robert, you've heard, and again his email, and I'm sure that a lot of people are scrambling right now. Is `projectrainbow2000@yahoo.com`. In a moment, we will proceed with our evening's guest. You know what's coming. Would you like to feel ten years younger in ten weeks? Now there's proof the effects of aging can be slowed down and even reversed with HGH human growth hormone. For some time now, you've heard me talk about the incredible age reversing benefits of HGH. Well, according to thousands of articles, higher HGH levels can help you look and feel younger. That's why I take Ultimate HGH, a natural formula to help boost my body's own production of HGH. If your goal is to help improve energy, stamina, lose unwanted fat, diminish wrinkles, enhance memory, immune function, and vision, then Ultimate HGH is for you too. Why let Mother Nature get the best of you? Call today and order Ultimate HGH. And when you order two bottles of Ultimate HGH, you get the third absolutely free, about $33 a month. Now that's a tremendous savings off the typical $100 a month for comparable products. Plus, with your order, you'll receive a free book on HGH, a $20 value, absolutely free. So, call my good friends at Great American Products and order Ultimate HGH today at 1-800-557-4627. That's 1-800-557-4627. 1-800-557-4627.
+Right, take care. So we've got it, folks. Ginger, we've got the photograph of it. You heard Dean Kamen's voice describing the functionality of it, and I suppose if you think about it for a little while, for the handicapped, it's going to change the world. It will change the world for the handicapped, no question about it. So, photograph on the website, audio you've heard, Robert, you've heard, and again his email, and I'm sure that a lot of people are scrambling right now. Is `projectrainbow2000@yahoo.com`. In a moment, we will proceed with our evening's guest. You know what's coming. Would you like to feel 10 years younger in 10 weeks? Now there's proof the effects of aging can be slowed down and even reversed with HGH human growth hormone. For some time now, you've heard me talk about the incredible age reversing benefits of HGH. Well, according to thousands of articles, higher HGH levels can help you look and feel younger. That's why I take Ultimate HGH, a natural formula to help boost my body's own production of HGH. If your goal is to help improve energy, stamina, lose unwanted fat, diminish wrinkles, enhance memory, immune function, and vision, then Ultimate HGH is for you too. Why let Mother Nature get the best of you? Call today and order Ultimate HGH. And when you order two bottles of Ultimate HGH, you get the third absolutely free, about $33 a month. Now that's a tremendous savings off the typical $100 a month for comparable products. Plus, with your order, you'll receive a free book on HGH, a $20 value, absolutely free. So, call my good friends at Great American Products and order Ultimate HGH today at 1-800-557-4627. That's 1-800-557-4627. 1-800-557-4627.
 
 [01:09:51] Art Bell:  
 All right, ladies and gentlemen, what you've been waiting for now, many, many of you. It's been a long time. During the time I was gone, it was not done, and so we're going to be retreading a story that a lot of you have not heard. We have a gigantic new audience out there who's never heard the alien in the freezer story, or the alien in the burrito story, or people call it a lot of things. This is one of the most hotly debated, controversial alien contact stories the world has ever seen. A lot of people say it's a fake, it's a fraud. A lot of people say it's the most magnificent example of contact that we've ever had, with the clearest, best photographs of an alien that have ever been taken by anybody ever, and that's one of the reasons that a lot of people, I think, don't buy this story. The photographs, the evidence is just too damn good. I've got two people, Dr. Jonathan Reed, who experienced all of this on the line, and Robert Raith, who very early on began to get involved with Dr. Jonathan Reed. And all we're going to have time for, I think, before the bottom of the hour breaks, since this has been such a crazy night, guys, is time to introduce ourselves. Dr. Jonathan Reed, are you there?
@@ -749,10 +749,10 @@ It says that you were there as of 8/21/'96. Does that sound right?
 Yes.
 
 [01:12:39] Art Bell:  
-Okay. In that case, Keith, pull the trigger on and so you've used your you've spelled your name both ways, Doctor.
+Okay. In that case, Keith, pull the trigger on- and so you've used your- you've spelled your name both ways, Doctor?
 
 [01:12:49] Jonathan Reed:  
-Well, I'm saying that people have spelled names in many different ways.
+Well, I'm saying that people have spelled your name- all names in many different ways.
 
 [01:12:53] Art Bell:  
 Uh-huh. All right. So you believe that to be yourself up there?
@@ -791,7 +791,7 @@ Good. How did you become involved with Doctor Jonathan Reed, and why? Very quick
 Well, I received a phone call some time ago, and the individual on the phone sounded very sincere, even though it was an incredible story. So I agreed to meet with this gentleman, who turned out to be Jonathan, at a public place, at a restaurant, and he began to tell me his story. After seeing the evidence and everything else firsthand for myself, I realized this was absolutely true, and being such one of the most remarkably important events in the history of humankind, so I had to be a part of it, no matter what the risk.
 
 [01:14:20] Art Bell:  
-I'm curious. What did he show you? Did he show you the photographs? I mean, the story by itself is one thing, but the photographs, of course, underline and give it give the story credibility. Is that what? When he sat at that restaurant with you, did he show you the photographs?
+I'm curious. What did he show you? Did he show you the photographs? I mean, the story by itself is one thing, but the photographs, of course, underline and give the story credibility. Is that what? When he sat at that restaurant with you, did he show you the photographs?
 
 [01:14:34] Robert Raith:  
 He showed me the photographs. I later saw the videos and some other things we won't go into right now.
@@ -824,13 +824,13 @@ Ultimately, I did, yes, because I'm a person that wants to help out humanity any
 All right, we're at the bottom there. Hold on, I'm Art Bell. This is Coast to Coast AM, and we'll be right back.
 
 [01:20:14] Ross Mitchell:  
-Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, the wildcard line is open at 1-775-727-1295, and to reach out on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, the wildcard line is open at 1-775-727-1295, and to reach out on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:21:21] Art Bell:  
 It sure is. We're breaking the Ginger or IT story this morning, and before any more of you writes to say, well, it was on Barbara Walters or 20/20. Yeah, we know. We told you it was hiding in plain sight. Indeed, they have done features on this before. However, they haven't put together what my guest Robert S-T-E-E-N-S-E-N put together, he got into that private scientific conference in which Dean Kamen came out in it, identified it as Ginger and described its operation. He's got the video. He got in there somehow. I don't know how. When you put that together with what's been made public, what we found on a public website-that is to say, a picture of it with Dean Kamen and the President of the United States-it becomes more than just a little obvious. That's it. So there you are. That's how it all got put together. Whether it's right or not, who knows? I suspect it is right. If it is, you heard it here. If it isn't, you heard it here too. That's the way it goes. In the meantime, we're doing a show. Now we've kind of turned the corner here. Aside from all the stuff on the website tonight, we've got a lot up there with Doctor Jonathan Reed and Robert Raith and others yet to be named. The most incredible, controversial alien contact story the world has ever seen. Absolutely astounding. And there's more of it coming right up. We'll get to the very beginning of it all, the genesis of what happened to Doctor Reed.
 
 [01:24:04] Art Bell:  
-How you doing on the battle of the bulge out there? Well, I am losing some weight. I had a pretty good bulge. You know what it comes from? It comes from sitting doing a five hour radio program every night. That's what it comes from, and just relaxing and not exercising. Do you know when you do a sedentary job like this, why you begin to get a belly? Well, mine's receding. Yours can too. Ultimate Slim is a way to do it. Here is what Ultimate Slim does. It increases your metabolism, gets everything going faster. So obviously you burn your fat away into energy. Because you're just even if you're just sitting there, your metabolism is moving faster. It relieves bloating, so the inches disappear around the waistline. It controls your appetite. It even controls sugar cravings. Can you imagine all that? Oh yes, it's in Ultimate Slim, and it can be yours. It's a really, really good guaranteed deal. Here it is. Order two bottles of Ultimate Slim. The next two bottles are free. They all come together. That means you save half off right away. And then finally, it's guaranteed to work. You get your money back. Call 1-800-557-4627. Comes from Great American Products. It's a Ultimate Slim, and you can get it by calling 1-800. Are you writing this down? 557-4627. All right, back now to my current guests, Doctor Jonathan Reed and Robert Raith, gentlemen. Welcome back.
+How you doing on the battle of the bulge out there? Well, I am losing some weight. I had a pretty good bulge. You know what it comes from? It comes from sitting doing a five-hour radio program every night. That's what it comes from, and just relaxing and not exercising. Do you know when you do a sedentary job like this, why you begin to get a belly? Well, mine's receding. Yours can too. Ultimate Slim is a way to do it. Here is what Ultimate Slim does. It increases your metabolism, gets everything going faster. So obviously you burn your fat away into energy. Because you're just even if you're just sitting there, your metabolism is moving faster. It relieves bloating, so the inches disappear around the waistline. It controls your appetite. It even controls sugar cravings. Can you imagine all that? Oh yes, it's in Ultimate Slim, and it can be yours. It's a really, really good guaranteed deal. Here it is. Order two bottles of Ultimate Slim. The next two bottles are free. They all come together. That means you save half off right away. And then finally, it's guaranteed to work. You get your money back. Call 1-800-557-4627. Comes from Great American Products. It's a Ultimate Slim, and you can get it by calling 1-800. Are you writing this down? 557-4627. All right, back now to my current guests, Doctor Jonathan Reed and Robert Raith, gentlemen. Welcome back.
 
 [01:25:40] Jonathan Reed:  
 Thank you, Art. Thank you, Art.
@@ -851,19 +851,19 @@ Yes.
 What day of the week was it?
 
 [01:26:33] Jonathan Reed:  
-I believe it was a Tuesday. A
+I believe it was a Tuesday.
 
 [01:26:35] Art Bell:  
-Tuesday. All right. So you had. That was four years plus ago. So.
+A Tuesday. All right. So you had- That was four years plus ago. So.
 
 [01:26:38] Jonathan Reed:  
 And a lot has happened since.
 
 [01:26:41] Art Bell:  
-Yeah, it sure has. All right, so you were out on a day hike. You had your golden retriever with you. I love those; are great dogs.
+Yeah, it sure has. All right, so you were out on a day hike. You had your golden retriever with you. I love those. They're great dogs.
 
 [01:26:48] Jonathan Reed:  
-Right. We drove to the mountains, the Cascade Mountains, about sixty miles east of Seattle, about fifteen miles northeast of Snoqualmie Pass, to give you an idea where this is. Pristine mountainous area full of lots of trails and hiking areas and good places for dogs to run. And so I parked my jeep. We got out and we started walking. And this was a, you know, an October day, a little bit overcast when we started, but a beautiful day. We have lots of evergreens and just a pristine area.
+Right. We drove to the mountains, the Cascade Mountains, about 60 miles east of Seattle, about 15 miles northeast of Snoqualmie Pass, to give you an idea where this is. It's a pristine mountainous area full of lots of trails and hiking areas and good places for dogs to run. And so I parked my jeep. We got out and we started walking. And this was a, you know, an October day, a little bit overcast when we started, but a beautiful day. We have lots of evergreens and just a pristine area.
 
 [01:27:27] Art Bell:  
 How high up is it? Do you know?
@@ -887,10 +887,10 @@ I couldn't see her, and she started barking. And again, I wasn't too worried. Yo
 Kind of like a frantic. You can tell when an animal's the whole tone of the bark changes to sort of a flight for life kind of bark, right, and a real yelp, yeah, versus just a bark. I know what you're talking about.
 
 [01:29:19] Jonathan Reed:  
-And so I ran up closer to where she was, and still I couldn't see her. And I thought she might be engaged with a bear or a cat. We have some wild cats in the area. And so I dropped my pack and I grabbed a branch that was laying next to the path, a little bit larger than a baseball bat. And I thought maybe if I could find her, I could fend her off with this or something. And so I proceeded to run up to the edge of this rise and ran over the top of the rise. And as soon as I got over the rise, I saw my dog and
+And so I ran up closer to where she was, and still I couldn't see her. And I thought she might be engaged with a bear or a cat. We have some wild cats in the area. And so I dropped my pack and I grabbed a branch that was laying next to the path, a little bit larger than a baseball bat. And I thought maybe if I could find her, I could fend her off with this or something. And so I proceeded to run up to the edge of this rise and ran over the top of the rise. And as soon as I got over the rise, I saw my dog engaged with this creature.
 
 [01:30:05] Art Bell:  
-When you first saw the creature, doctor, what how did it register in your mind? Because this obviously is an alien being, and how did it register? Did it registers? Oh my God, it's an alien! Or you did you immediately think animal of some kind or what?
+And when you first saw the creature, Doctor, what- how did it register in your mind? Because this obviously is an alien being, and how did it register? Did it register as, "Oh my God, it's an alien"? Or you- did you immediately think animal of some kind or what?
 
 [01:30:21] Jonathan Reed:  
 Well, first of all, prior to this happening, I was not a believer. I was not involved in anything to do with this kind of study. I you know I didn't even like science fiction, to be honest.
@@ -923,10 +923,10 @@ Yep, and the blur of my dog holding what looks like its left arm. But when I too
 I hear you.
 
 [01:31:33] Jonathan Reed:  
-I could I yelled for my dog to let go because I assumed my dog had this thing by the arm and it was childlike in size and I didn't.
+I could- I yelled for my dog to let go because I assumed my dog had this thing by the arm and it was childlike in size, and I didn't know.
 
 [01:31:42] Art Bell:  
-See, oh my God, oh my God, I've got to get my dog off this child.
+So you remember, "Oh my God, oh my God, I've got to get my dog off this child."
 
 [01:31:45] Jonathan Reed:  
 Exactly.
@@ -935,13 +935,13 @@ Exactly.
 Yeah. Okay.
 
 [01:31:47] Jonathan Reed:  
-And the canopy of this area was very dense and dark within the trees where this was happening. So and with the vibration, I could not clearly see what this was. But then all of a sudden, I could see the appendage which I took to be the arm of this thing tearing the head off of my dog, ripping her head right in half, dripping everywhere, and her literally starting to come apart at the seams.
+And the canopy of this area was very dense and dark within the trees where this was happening. So and with the vibration, I could not clearly see what this was. But then all of a sudden, I could see the appendage which I took to be the arm of this thing tearing the head off of my dog, ripping her head right in half, blood dripping everywhere, and her literally starting to come apart at the seams.
 
 [01:32:21] Art Bell:  
 What do you mean come apart at the seams?
 
 [01:32:23] Jonathan Reed:  
-I mean her body being ripped at the jaw, her head torn back from her body, exposing all of her inside, and blood dripping everywhere. I yelled at this thing, and just out of sheer desperation, jumped forward and took this branch and hit it as hard as I could.
+I mean her body being ripped at the jaw, her head torn back from her body, exposing all of her insides, and blood dripping everywhere. I yelled at this thing, and just out of sheer desperation, jumped forward and took this branch and hit it as hard as I could.
 
 [01:32:45] Art Bell:  
 So your brain then did a flip from my God, my dog's attacking a child or a childlike form, to oh my God, whatever this is, it's killing my dog.
@@ -965,7 +965,7 @@ Susie literally started to implode into herself as if a hole opened up beneath h
 God. So yes, I suppose at this point, a you wanted to save your dog or get revenge for your dog's death. It was all happening in once. You know, this is just seconds. So you picked up what?
 
 [01:33:48] Jonathan Reed:  
-Well, I had picked up before going over the rise. This branch, this makeshift bat, and
+Well, I had picked up before going over the rise. This branch, this makeshift bat, and-
 
 [01:33:56] Art Bell:  
 So it's a pretty thick one.
@@ -986,13 +986,13 @@ I assume at this point it began to not vibrate so much.
 Well, it fell back and fell about four feet from where it was standing. I almost missed it.
 
 [01:34:23] Art Bell:  
-You whacked it four feet away.
+So you missed it. You whacked it four feet away.
 
 [01:34:24] Jonathan Reed:  
-Yeah, but I almost missed.
+Yeah, but I almost missed it.
 
 [01:34:26] Art Bell:  
-By this time, your dog is. By this time, your dog is gone.
+By this time, your dog is gone?
 
 [01:34:29] Jonathan Reed:  
 My dog had fell to the ground, like I said, dissolving into what sounds like an unbelievable sight of a hole.
@@ -1016,7 +1016,7 @@ You hit the alien. It fell back four feet. You I guess fractured its skull.
 Yes. As far as I was concerned, I killed it.
 
 [01:35:01] Art Bell:  
-You looked down and
+You looked down and-
 
 [01:35:02] Jonathan Reed:  
 Screamed at the same time that it did.
@@ -1112,7 +1112,7 @@ Yes.
 But this was not; it shouldn't have been happening. There was not enough light in this area to create that because of this deep, heavy canopy, tree canopy, and it didn't make sense. But the sounds seemed to be coming from over there, so I ran over to that area, and that's when I saw the obelisk, this black floating obelisk.
 
 [01:40:22] Art Bell:  
-We've got photographs, very doggone good photographs. I scanned them myself, folks, of the obelisk. I scanned the photographs that they sent, and I scanned a negative they sent as well. The obelisk is, I don't know how you describe this. It's
+We've got photographs, very doggone good photographs. I scanned them myself, folks, of the obelisk. I scanned the photographs that they sent, and I scanned a negative they sent as well. The obelisk is, I don't know how you describe this. It's-
 
 [01:40:38] Jonathan Reed:  
 A black, diamond-shaped, six-sided object.
@@ -1121,7 +1121,7 @@ A black, diamond-shaped, six-sided object.
 Almost diamond-shaped. It's pseudo diamond-shaped.
 
 [01:40:48] Jonathan Reed:  
-Right, kind of a marquise diamond. Right. Laying on its side, it measured about two and a half by three feet tall, about four by four and a half feet wide, and nine nine and a half feet long.
+Right, kind of a marquise diamond. Right. Laying on its side, it measured about two and a half by three feet tall, about four by four and a half feet wide, and 9, 9.5 feet long.
 
 [01:41:00] Art Bell:  
 And it's just hanging there in midair.
@@ -1169,22 +1169,22 @@ I mean, I went down the entire gamut of sickness.
 All right, you two, hold on. We're at the top of the hour. We're going to pause right here. One of the wildest stories ever told, followed by the revelation of what IT or Ginger is. And again, you heard it right here first. You may have seen it elsewhere, but you heard it put together here.
 
 [01:44:56] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. Our wild card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. Our wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:45:32] Art Bell:  
-Well, good morning everybody. We have broken the story of Ginger or IT. It was hiding in plain sight. Yes, we know this device has actually been seen on with Barbara Walters, we think it's on a website which was hiding in plain sight, and we had Robert Steensen on. I was close, who attended a secret scientific conference and videotaped the secret scientific conference with Dean Kamen coming on stage saying, "This is Ginger," he says, and then you heard the audio of Dean Kamen describing it. You put that together with a photograph we've got of it, and Dean Kamen sitting in it, we think, next to the President of the United States. We know you put all that together. What's been hiding in plain sight, and what Robert got for us, and well, you make up your own mind. That's either it or it isn't it, but it's something. You think it's it. Robert says ninety nine percent guarantee. This is it. He's put it together. You judge it for yourself. Either way, you heard it first here. Also, we are in the middle of airing the most controversial alien contact story. Close encounters are definitely of the third kind here, of Doctor Jonathan Reed, and we'll get back to all of that in a moment. If you'll just stay right where you are, that and everything else, supported on the website. If you want to see the alien photographs, you go to the website, you go to program and tonight's guest info, and just scroll down till you see the name Doctor Jonathan Reed, and then the photographs are all laid out there for you to see, including the obelisk which we're very much talking about right now, and then close-ups of the alien itself. It's all up there for you to see, along with so much more. Don't forget rocketry all weekend long during the daylight hours. Join us as we watch amateurs launch rockets from a dry lake bed near Boulder City, Nevada. All of that going on, and so much more on the website. All the R&R pictures up there now. Just before airtime, million reasons to go to `www.artbell.com` and join in on the visual journey as we continue to move through the night. Stay right there.
+Well, good morning everybody. We have broken the story of Ginger or IT. It was hiding in plain sight. Yes, we know this device has actually been seen on with Barbara Walters, we think it's on a website which was hiding in plain sight, and we had Robert Steensen on. I was close, who attended a secret scientific conference and videotaped the secret scientific conference with Dean Kamen coming on stage saying, "This is Ginger," he says, and then you heard the audio of Dean Kamen describing it. You put that together with a photograph we've got of it, and Dean Kamen sitting in it, we think, next to the President of the United States. We know you put all that together. What's been hiding in plain sight, and what Robert got for us, and well, you make up your own mind. That's either it or it isn't it, but it's something. You think it's it. Robert says 99% guarantee. This is it. He's put it together. You judge it for yourself. Either way, you heard it first here. Also, we are in the middle of airing the most controversial alien contact story. Close encounters are definitely of the third kind here, of Doctor Jonathan Reed, and we'll get back to all of that in a moment. If you'll just stay right where you are, that and everything else, supported on the website. If you want to see the alien photographs, you go to the website, you go to program and tonight's guest info, and just scroll down till you see the name Doctor Jonathan Reed, and then the photographs are all laid out there for you to see, including the obelisk which we're very much talking about right now, and then close-ups of the alien itself. It's all up there for you to see, along with so much more. Don't forget rocketry all weekend long during the daylight hours. Join us as we watch amateurs launch rockets from a dry lake bed near Boulder City, Nevada. All of that going on, and so much more on the website. All the R&R pictures up there now. Just before airtime, million reasons to go to `www.artbell.com` and join in on the visual journey as we continue to move through the night. Stay right there.
 
 [01:49:02] Art Bell:  
-Let me give that one more time in case it didn't get out. It's `www.TalkRadio.com`. `TalkRadioRecorder.com`. Actually, `www.TalkRadioRecorder.com`. All right, ladies and gentlemen, back to the story. All right, we have Doctor Reed with us, Doctor Jonathan Reed. We have Robert Raith. There will be others as the program continues. Gentlemen, welcome back. Welcome.
+Let me give that one more time in case it didn't get out. It's `www.talkradio.com`. `talkradiorecorder.com`. Actually, `www.talkradiorecorder.com`. All right, ladies and gentlemen, back to the story. All right, we have Doctor Reed with us, Doctor Jonathan Reed. We have Robert Raith. There will be others as the program continues. Gentlemen, welcome back. Welcome back.
 
 [01:49:35] Jonathan Reed:  
 Thank you.
 
 [01:49:35] Art Bell:  
-All right, Dr. Reed, you're in shock. You go back to your pack to get water. I think that's where.
+All right, Dr. Reed, you're in shock. You go back to your pack to get water. I think that's where you're-
 
 [01:49:40] Jonathan Reed:  
-Get some water, and at the same time, I remembered God. I've got some cameras. I have my cameras with me.
+I've got some water, and at the same time, I remembered, "God, I've got some cameras." I have my cameras with me.
 
 [01:49:46] Art Bell:  
 Mm-hmm.
@@ -1193,7 +1193,7 @@ Mm-hmm.
 And I thought, okay, that's it. I'm taking pictures, if for no other reason to keep my own sanity. You know, so that I didn't know, you know, what was going on at this point. So I literally took out my camera and I took pictures of everything that was at the site. I took pictures of the obelisk. I took pictures of the alien. I took every bit of film I had, which at the time was about three rolls of color film, 35 millimeter film, and I shot a bunch of videotape.
 
 [01:50:21] Art Bell:  
-And it seems like a good place just to stop here very quickly. Somebody in Milwaukee, Wisconsin says, "Look, if these pictures of the objects are of the object, the obelisk, and the alien are real, why did they look computer generated?" It's a fascinating story nonetheless. Well, let me guarantee the audience, I'm the one who scanned those photographs, folks. I had the raw photographs in my hand, not computer generated anything. I'm telling the audience, fake, real, whatever. I'm the guy who scanned them, so they're real photographs. Moreover, they sent me the negative of the photographs. I even scanned the negative, and there's the negative is up there as well. So whatever they are, they're not computer generated. Proceed, doctor.
+And it seems like a good place just to stop here very quickly. Somebody in Milwaukee, Wisconsin says, "Look, if these pictures of the object, the obelisk, and the alien are real, why did they look computer generated?" It's a fascinating story nonetheless. Well, let me guarantee the audience, I'm the one who scanned those photographs, folks. I had the raw photographs in my hand, not computer generated anything. I'm telling the audience, fake, real, whatever. I'm the guy who scanned them, so they're real photographs. Moreover, they sent me the negative of the photographs. I even scanned the negative, and there's- the negative is up there as well. So whatever they are, they're not computer generated. Proceed, doctor.
 
 [01:51:04] Jonathan Reed:  
 And Eastman Kodak and other professionals have verified them as well, Art. But anyway,
@@ -1214,7 +1214,7 @@ Anyway, back at the site, my intention again was to get out of the woods alive. 
 Yes, it does.
 
 [01:51:59] Jonathan Reed:  
-And I didn't know if I could get a hundred yards, let alone an hour and a half, back to where I had parked my jeep.
+And I didn't know if I could get 100 yards, let alone an hour and a half, back to where I had parked my jeep.
 
 [01:52:06] Art Bell:  
 Meanwhile, all this time, the obelisk remains hovering in midair,
@@ -1226,7 +1226,7 @@ Exactly where I found it,
 And the alien remains apparently dead, lying on the ground, bleeding.
 
 [01:52:17] Jonathan Reed:  
-Absolutely. I took another branch what I found over by where the obelisk was, which was seventy five to a hundred feet away from where the alien fell, and literally scraped the ground underneath it to remove a lot of the foliage and the ferns, so that I could see absolutely that there was nothing underneath it. And when I did that, the stick that I was using felt like it was as it would pass underneath this black floating shape. It felt like it was going into molasses. The air felt thick and dense directly underneath it.
+Absolutely. I took another branch what I found over by where the obelisk was, which was 75 to 100 feet away from where the alien fell, and literally scraped the ground underneath it to remove a lot of the foliage and the ferns, so that I could see absolutely that there was nothing underneath it. And when I did that, the stick that I was using felt like it was as it would pass underneath this black floating shape. It felt like it was going into molasses. The air felt thick and dense directly underneath it.
 
 [01:52:56] Art Bell:  
 And what about when you touched this thing? Was it cold?
@@ -1262,7 +1262,7 @@ Yes.
 But going back to the still photographs, because that's what people can see on the website right now. The obelisk. We've got two shots of the obelisk. It's extremely clear. Some people say it's too damn clear, and that's what they, you know, they can't swallow that.
 
 [01:54:20] Robert Raith:  
-Art is the picture of it clear?
+Art, is the picture of it clear?
 
 [01:54:23] Art Bell:  
 Yes, it is.
@@ -1274,10 +1274,10 @@ Well, I guess it can't be real then.
 Yeah, I know. Well, there's two problems with ufology. One is when pictures are too fuzzy, then they're not real. When they're too good, they're not real. So I don't know how you get a real picture of an alien or of. And by the way, the obelisk was not a craft. It wouldn't have been large enough, we think, for this creature to have come in it.
 
 [01:54:49] Jonathan Reed:  
-Right. That that is my perception, and since living with this nightmare for the last four years, I've come to believe that it was much more than a ship or a craft, more like a doorway, a portal.
+Right. That is my perception, and since living with this nightmare for the last four years, I've come to believe that it was much more than a ship or a craft, more like a doorway, a portal.
 
 [01:55:07] Robert Raith:  
-Just believe that it's anchored in two places at one time. It's basic the target spot, which at this point would have been Earth, and wherever the entity was coming from.
+It's believed that it's anchored in two places at one time. It's basic the target spot, which at this point would have been Earth, and wherever the entity was coming from.
 
 [01:55:17] Jonathan Reed:  
 Possibly a biomorphic gate of some type.
@@ -1286,7 +1286,7 @@ Possibly a biomorphic gate of some type.
 All right. All right. So you never saw it go anywhere because you left before it did.
 
 [01:55:26] Jonathan Reed:  
-I could not move it. I tried, and it would not budge. Taking the pictures,
+I could not move it. I tried, and it would not budge. After taking the pictures-
 
 [01:55:32] Art Bell:  
 Maybe that's Dean Kamen's thing.
@@ -1298,10 +1298,10 @@ Maybe. Anyway,
 Anyway, there it is, hovering in midair. You're taking photographs of it.
 
 [01:55:40] Jonathan Reed:  
-I took all the photographs I had of the.
+I took all the photographs I had of the-
 
 [01:55:44] Art Bell:  
-A lot. A lot of people ask, how could you? I mean, you were in bad condition, Doctor. How could you have been in decent enough condition to get such good, well focused, well lighted photographs?
+A lot of people ask, how could you? I mean, you were in bad condition, Doctor. How could you have been in decent enough condition to get such good, well focused, well lighted photographs?
 
 [01:55:56] Jonathan Reed:  
 Well, first of all, the equipment that I had was fairly good. I had a Nikon 35 millimeter camera that automatically sets its own shutter speed to the light condition.
@@ -1328,7 +1328,7 @@ So I'll tell you, it was. There's no way to conceptualize what this was like bec
 Okay, I'll even accept that. I guess you could describe it many ways. Anyway, it was time to get the hell out of there.
 
 [01:57:56] Jonathan Reed:  
-It was time to get out of there. I went, threw my camera back into my pack, realizing that I had very little supplies with me. I had a thermal blanket. I had a knife. I didn't have a shovel. I didn't have a pick. I had some dog food. That's about all I had. And I thought, thermal blanket, maybe I can cover this body up and bring somebody back to help me to deal with what I had done, so I could show someone because it was unbelievable to me, and so I basically thought about hiding this thing. I thought about taking it and covering it up, putting the thermal blanket over it, and maybe putting stones around the edges of the thermal blanket so that animals wouldn't get to the body. Because this area is frequented by lots of animals, and my mind was not being very rational. I wasn't thinking very clearly, so I threw the thermal blanket out and I thought, okay, if I can somehow get this thing into this blanket, maybe I can cover it up. Well, I couldn't find any rocks to do what I had thought about doing because the rocks that I found were buried. I mean, this is a part of the mountain, and there just wasn't anything loose. And like I said, I didn't have a shovel, and I just had a pocket knife. So I thought about rolling this thing up, and then maybe covering it with some branches against the hillside that I was next to. So I basically covered the thing with the thermal blanket, and I didn't want to touch it. Believe me, I did not want to touch it. But I kind of used the thermal blanket in between me and it, and rolled it up into the thermal blanket. And as I did this, I realized that this thing was extremely light. It only weighed about 50 pounds, and that is incredibly light. My dog weighed a hundred pounds.
+It was time to get out of there. I went, threw my camera back into my pack, realizing that I had very little supplies with me. I had a thermal blanket. I had a knife. I didn't have a shovel. I didn't have a pick. I had some dog food. That's about all I had. And I thought, thermal blanket, maybe I can cover this body up and bring somebody back to help me to deal with what I had done, so I could show someone because it was unbelievable to me, and so I basically thought about hiding this thing. I thought about taking it and covering it up, putting the thermal blanket over it, and maybe putting stones around the edges of the thermal blanket so that animals wouldn't get to the body. Because this area is frequented by lots of animals, and my mind was not being very rational. I wasn't thinking very clearly, so I threw the thermal blanket out and I thought, okay, if I can somehow get this thing into this blanket, maybe I can cover it up. Well, I couldn't find any rocks to do what I had thought about doing because the rocks that I found were buried. I mean, this is a part of the mountain, and there just wasn't anything loose. And like I said, I didn't have a shovel, and I just had a pocket knife. So I thought about rolling this thing up, and then maybe covering it with some branches against the hillside that I was next to. So I basically covered the thing with the thermal blanket, and I didn't want to touch it. Believe me, I did not want to touch it. But I kind of used the thermal blanket in between me and it, and rolled it up into the thermal blanket. And as I did this, I realized that this thing was extremely light. It only weighed about 50 pounds, and that is incredibly light. My dog weighed 100 pounds.
 
 [02:00:03] Art Bell:  
 I saw your child.
@@ -1343,7 +1343,7 @@ How far did you have to go to get back to your car?
 Well, I was approx-I had walked to this point approximately between an hour and an hour and a half. So it was the same distance back to my jeep.
 
 [02:01:02] Art Bell:  
-That is still a long way, doctor, to carry fifty pounds with a pack on your back too.
+That is still a long way, doctor, to carry 50 pounds with a pack on your back too.
 
 [02:01:07] Jonathan Reed:  
 Well, not in some circumstances. I mean, I wanted out of there.
@@ -1358,7 +1358,7 @@ Anyway, I looked for a place to put it, and I ended up back where my jeep was. I
 Yeah.
 
 [02:01:29] Jonathan Reed:  
-To the jeep, I walked up to the jeep. I opened the back end and I put this body in the back end of my jeep and closed the door. I was like a walking zombie, and I crawled into the driver's seat and sat there and thought, what is going on? This has got to be an illusion. None of this is real. And I looked over where my dog normally sat, and she wasn't there. And she was always there when I was in this place. And I looked in the rearview mirror and saw this rolled up thermal blanket, and I knew
+To the jeep, I walked up to the jeep. I opened the back end and I put this body in the back end of my jeep and closed the door. I was like a walking zombie, and I crawled into the driver's seat and sat there and thought, what is going on? This has got to be an illusion. None of this is real. And I looked over where my dog normally sat, and she wasn't there. And she was always there when I was in this place. And I looked in the rearview mirror and saw this rolled up thermal blanket, and I knew-
 
 [02:02:14] Art Bell:  
 It was all real.
@@ -1451,7 +1451,7 @@ You flipped out.
 I flipped out and I brought her home. Killed my dog.
 
 [02:05:24] Art Bell:  
-Yeah. I understand all these emotions. So what then? Why you went?
+Yeah. I understand all these emotions. So what then? Why? You went out there?
 
 [02:05:28] Jonathan Reed:  
 So at that point I went back out to the freezer. Yeah. And I walked back out there to the garage and I opened the thermal blanket and it wasn't my dog.
@@ -1466,16 +1466,16 @@ Actually, I didn't.
 You didn't.
 
 [02:05:48] Jonathan Reed:  
-At that point, I opened it up. I brushed it off, and I carried it into the house and put it in my rec room. And I got my video camera out and I videotaped
+At that point, I opened it up. I brushed it off, and I carried it into the house and put it in my rec room. And I got my video camera out and I videotaped-
 
 [02:06:00] Art Bell:  
-Just laying there, blood probably on the.
+Just laying there, blood probably on the-
 
 [02:06:04] Jonathan Reed:  
 And you've seen that videotape.
 
 [02:06:06] Art Bell:  
-I've seen the videotape, but more importantly, I want to talk about the things that we have on the website that everybody can see. There are two really important photographs of the alien. One one actually shows somebody. I guess it's you, Doctor. Is that your hand with the gloves on?
+I've seen the videotape, but more importantly, I want to talk about the things that we have on the website that everybody can see. There are two really important photographs of the alien. One actually shows somebody. I guess it's you, Doctor. Is that your hand with the gloves on?
 
 [02:06:26] Jonathan Reed:  
 Yes, that was taken at a later time.
@@ -1502,13 +1502,13 @@ Well, then finally I got a phone call from my friend.
 All right, but that's a good place to break off. Hold it right there, Doctor. Doctor Jonathan Reed, we're going to try to race through the rest of this story because we got new stuff for you on this story. But it was important that you hear how all this happened. Follow along on the web if you want. We've got detailed, high-resolution photographs up there for you. Some people say they're just too good. I'm Art Bell, and this is Coast to Coast AM.
 
 [02:12:53] Ross Mitchell:  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:13:26] Art Bell:  
 I'm playing this one Kodachrome for Doctor Jonathan Reed because he had film with him, maybe not Kodachrome, but he certainly had something with him, and that's how we've got photographs that you can take a look at on my website right now. As we talk about them, it's all at `www.artbell.com`. And we'll get back to Jonathan Reed and Robert Raith and some surprise guests coming up. Stay right where you are.
 
 [02:14:56] Art Bell:  
-Well, you know, with the way the weather's going right now, with even CNN is talking now and NOAA about a very very very very rough spring. We're going to have violent weather this spring. That's what NOAA says, and I'm sure they're right. And it's going to get increasingly violent. There's going to be power outages. There's going to be all kinds of stuff happening that's not good. You should have a super Baygen Freeplay radio. We don't have many of them left. We're almost out. It's an AM/FM shortwave radio. That's right, AM/FM and shortwave, dramatically improved, very good signal to noise. You'll find it now to be an extremely good radio, big upgrade. It's got a built-in light that recesses into the radio itself. You pull it out, it comes out on about a ten foot cord. It's got a magnetic clip. You can put it on a fridge or you know where you're working on something. An LED light. Now, check this out. This radio has its own power, folks. And you turn the crank on the side for one minute, you get 35 minutes of AM, FM or shortwave and light. Yeah, you heard me right. Crank for one minute, you get 35 minutes of radio and light. It's amazing. It's amazing technology made in South Africa, incidentally. It's also got a solar panel on top that will work if you just put it under a lamp. It's that good. If you put it outside, it'll have enough excess power to run the radio and the lamp and charge the batteries. This has power all over the place. If your power goes out, if you're going to get stuck at a blackout in California somewhere else, this is a radio you want to have. We've got them on sale for $99.95. That price will not hold nor will stock. We're going to be back ordering very soon. If you want one, call the C. Crane Company Saturday morning. Yes, they're open Saturday nine to five Pacific time. That means twelve noon on the East Coast. Call 1-800-522-8863. Remember, I told you they're not going to be around very long. We're almost out. 1-800-522-8863. The Baygen radio, the one you want in any emergency. Once again, now back to Dr. Jonathan Reed and Robert Raith. Robert hasn't said much. We're going to get through the story. Dr. Reed, you said somebody returned a call to you. Finally,
+Well, you know, with the way the weather's going right now, with the way even CNN is talking now and NOAA about a very very very very rough spring. We're going to have violent weather this spring. That's what NOAA says, and I'm sure they're right. And it's going to get increasingly violent. There's going to be power outages. There's going to be all kinds of stuff happening that's not good. You should have a super Baygen Freeplay radio. We don't have many of them left. We're almost out. It's an AM/FM shortwave radio. That's right, AM/FM and shortwave, dramatically improved, very good signal to noise. You'll find it now to be an extremely good radio, big upgrade. It's got a built-in light that recesses into the radio itself. You pull it out, it comes out on about a 10-foot cord. It's got a magnetic clip. You can put it on a fridge or you know where you're working on something. An LED light. Now, check this out. This radio has its own power, folks. And you turn the crank on the side for one minute, you get 35 minutes of AM, FM or shortwave and light. Yeah, you heard me right. Crank for one minute, you get 35 minutes of radio and light. It's amazing. It's amazing technology made in South Africa, incidentally. It's also got a solar panel on top that will work if you just put it under a lamp. It's that good. If you put it outside, it'll have enough excess power to run the radio and the lamp and charge the batteries. This has power all over the place. If your power goes out, if you're going to get stuck at a blackout in California somewhere else, this is a radio you want to have. We've got them on sale for $99.95. That price will not hold nor will stock. We're going to be back ordering very soon. If you want one, call the C. Crane Company Saturday morning. Yes, they're open Saturday 9 to 5 Pacific time. That means 12 noon on the East Coast. Call 1-800-522-8863. Remember, I told you they're not going to be around very long. We're almost out. 1-800-522-8863. The Baygen radio, the one you want in any emergency. Once again, now back to Dr. Jonathan Reed and Robert Raith. Robert hasn't said much. We're going to get through the story. Dr. Reed, you said somebody returned a call to you. Finally,
 
 [02:17:30] Jonathan Reed:  
 Finally, I got a call back from my friend Gary, who said he would come over and you know just come on over. So he came on over.
@@ -1541,10 +1541,10 @@ And finally, I showed him what I had brought home. And I can't tell you on the r
 I imagine not. What did you do? Take it out of the freezer and bring it back into the rec room?
 
 [02:18:33] Jonathan Reed:  
-No, I just took him out to the garage
+No, I just took him out to the garage-
 
 [02:18:35] Art Bell:  
-And opened the freezer. And
+And opened the freezer. And-
 
 [02:18:36] Jonathan Reed:  
 Opened the freezer. And I took it out and laid it on the table and showed him.
@@ -1571,7 +1571,7 @@ Oh yeah. Video, everything. And I showed him the video.
 Okay. Okay. And so he knows what you've got.
 
 [02:19:17] Jonathan Reed:  
-He knows what I've got, and now he thinks we need to get some help about how to deal with this and what to do. And
+He knows what I've got, and now he thinks we need to get some help about how to deal with this and what to do. And-
 
 [02:19:25] Art Bell:  
 Good, good for him.
@@ -1595,7 +1595,7 @@ Actually, no, he called MUFON in Seattle.
 Okay, well MUFON somehow in San Diego I remember got involved in this.
 
 [02:20:10] Jonathan Reed:  
-Yeah, one of the MUFON members in San Diego eventually did some supportive work.
+Yeah, one of the MUFON members in San Diego eventually did some supportive work for him.
 
 [02:20:15] Art Bell:  
 All right, anyway, he called these places.
@@ -1616,7 +1616,7 @@ They were right.
 And so, essentially, I thought about, well, I'm not going to take everything I've got. I'm going to take some of what I've got, and I will take and meet with them. And I did, and they assured me that they would help me in every sense of the way. They were very supportive.
 
 [02:21:22] Art Bell:  
-So you took photographs, I'm sure, and showed them those and what I.
+So you took photographs, I'm sure, and showed them those and whatever?
 
 [02:21:26] Jonathan Reed:  
 I took some of my photographs and I took some of the videotape, and I basically handed it over to them, saying, "Help me," and they assured me they would.
@@ -1649,7 +1649,7 @@ That's right.
 At this point, you still got you've got the alien, you've got the photographs, at least some of them left, and you've got the video.
 
 [02:22:20] Jonathan Reed:  
-Right, and I had one more thing that I haven't mentioned. When I went to roll the alien into the thermal blanket in the woods, I saw something under the brush, about three feet away from where his body lay, and it looked at first like a can of soda pop, like a silvery can through the brush. And as I moved the ferns away, I found out that it was not a can. It was a bent piece, what looked like a bent piece of aluminum or silver-colored metal that had some strange markings on it. It was approximately four inches long, three and a half inches wide, and about three sixteenths inches in thickness. It looked almost like an ornamental jewelry, so I picked it up and put it in with the body, folded it up, and brought it home.
+Right, and I had one more thing that I haven't mentioned. When I went to roll the alien into the thermal blanket in the woods, I saw something under the brush, about three feet away from where his body lay, and it looked at first like a can of soda pop, like a silvery can through the brush. And as I moved the ferns away, I found out that it was not a can. It was a bent piece, what looked like a bent piece of aluminum or silver-colored metal that had some strange markings on it. It was approximately four inches long, three and a half inches wide, and about three sixteenths inches in thickness. It looked almost like an ornamental piece of jewelry, so I picked it up and put it in with the body, folded it up, and brought it home.
 
 [02:23:25] Art Bell:  
 Right, and it has symbols on it, right?
@@ -1682,10 +1682,10 @@ Gotcha, and it may have flown off when you whacked him.
 Either that, or when Susie was in combat.
 
 [02:24:25] Art Bell:  
-Yeah, one of the two. One of the two, sure. All right. I had another photograph. I don't know whether it's up here or not. I don't. Oh yes, here it is. When did you take the photograph of the alien with all of the obvious head trauma. I mean, this alien, its skull is cracked open and red stuff is coming out, blood, I guess. And
+Yeah, one of the two. One of the two, sure. All right. I had another photograph. I don't know whether it's up here or not. I don't. Oh yes, here it is. When did you take the photograph of the alien with all of the obvious head trauma. I mean, this alien, its skull is cracked open and red stuff is coming out, blood, I guess. And-
 
 [02:24:51] Jonathan Reed:  
-That that was taken at home after I had brought it home.
+That was taken at home after I had brought it home.
 
 [02:24:56] Art Bell:  
 Okay, one of the ones you took. We didn't cover that photograph. That's up there, so it's pretty graphic, folks. You can see the blood, you can see the cracked skull, and you can see the stuff coming out, brain material, I presume.
@@ -1703,7 +1703,7 @@ Many things had happened during the first three days. I had talked to people tha
 Yep. So the word was out.
 
 [02:25:53] Jonathan Reed:  
-So people had seen this close associates and friends. But I still wasn't you know publishing this in the newspaper because I was still sick. I mean still violently sick. And about the third day of after this it all happened, I had planned a meeting with a professor, somebody I knew personally from the university, to come over and take a close look at what I had told him about. I had set up a table and some lights in my garage so that he could examine the body. That meeting was canceled abruptly, and I was a little put off by that because obviously I was trying to do everything I could do to get this handled.
+So people had seen this, close associates and friends. But I still wasn't you know publishing this in the newspaper because I was still sick. I mean still violently sick. And about the third day of- after this had all happened, I had planned a meeting with a professor, somebody I knew personally from the university, to come over and take a close look at what I had told him about. I had set up a table and some lights in my garage so that he could examine the body. That meeting was canceled abruptly, and I was a little put off by that because obviously I was trying to do everything I could do to get this handled.
 
 [02:26:44] Art Bell:  
 Right.
@@ -1745,7 +1745,7 @@ I do have that right now.
 Why did you have a tape running?
 
 [02:28:18] Jonathan Reed:  
-Well, first of all, that at that moment I didn't. This was not the time that that I recorded it.
+Well, first of all, that at that moment I didn't. This was not the time that I recorded it.
 
 [02:28:24] Art Bell:  
 I see.
@@ -1787,7 +1787,7 @@ Right, and I had been taking it out, lifting it in and out, examining it in grea
 Yeah, yeah,
 
 [02:29:47] Jonathan Reed:  
-Yeah. With a lot of people photographing it, moving the wound, taking samples of the blood and the tissue, and now it's alive and screaming at me. I was
+Yeah. With a lot of people photographing it, moving the wound, taking samples of the blood and the tissue, and now it's alive and screaming at me. I was-
 
 [02:29:59] Robert Raith:  
 And somehow the cold was conducive to the elements of healing. Somehow that freezing temperature was part of why I healed.
@@ -1820,7 +1820,7 @@ Right, it's all in the book. But yeah, I tried to give it food. I tried to give 
 Did it make sounds short of the scream?
 
 [02:31:16] Jonathan Reed:  
-It made some little squeaky, chirpy sounds occasionally, but basically, it did not make any other vocalization. But it did have a great ability to translate information like a fire hose. I felt like I was being bombarded by information inside my head. I could only spend about ten or fifteen minutes in the presence of this thing without having a massive headache.
+It made some little squeaky, chirpy sounds occasionally, but basically, it did not make any other vocalization. But it did have a great ability to translate information like a fire hose. I felt like I was being bombarded by information inside my head. I could only spend about 10 or 15 minutes in the presence of this thing without having a massive headache.
 
 [02:31:46] Art Bell:  
 And it never objected when you closed the freezer on it.
@@ -1829,7 +1829,7 @@ And it never objected when you closed the freezer on it.
 No, not once.
 
 [02:31:52] Art Bell:  
-What was it? Did it always appear conscious after that point? At any time when you opened the freezer, it
+What was it? Did it always appear conscious after that point? At any time when you opened the freezer, it-
 
 [02:31:57] Jonathan Reed:  
 Seemed to actually start to regain some of its strength, and it became much more animated. In fact, wasn't afraid of me after a while, and I still was always a little bit afraid of it.
@@ -1847,13 +1847,13 @@ That Jonathan would have been able to stop him from not being in the freezer.
 All right.
 
 [02:32:45] Jonathan Reed:  
-When I was in the woods and I saw it throwing my dog back and forth, it was throwing a hundred pound golden retriever six to eight feet from each side of its body, like it weighed a pound.
+When I was in the woods and I saw it throwing my dog back and forth, it was throwing a 100-pound golden retriever six to eight feet from each side of its body, like it weighed a pound.
 
 [02:32:59] Art Bell:  
 So it obviously could have killed you if it had wanted to.
 
 [02:33:02] Jonathan Reed:  
-It could have torn me apart. It was strong like an orangutan, and it moved very sleekly in and out of the freezer, almost like
+It could have torn me apart. It was strong like an orangutan, and it moved very sleekly in and out of the freezer, almost like-
 
 [02:33:14] Art Bell:  
 During those times, did it communicate anything important to you mentally?
@@ -1889,10 +1889,10 @@ That's right. I don't have that. After the ninth day of this ordeal, I, my house
 All right. I'll tell you what. We're here at the top of the hour. We're almost through the story, folks. So we'll wind it up when we get back, and then we'll begin to give you the new stuff. Stay right there. Doctor Jonathan Reed, Robert Raith are here. Others are coming. I'm Art Bell.
 
 [02:36:44] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:37:20] Art Bell:  
-Thought I'd play this in memory of Susie. Anyway, we're going to finish up the story with Doctor Reed here shortly. No, they do not have the alien, and you'll find out why in just a moment. Then we have a couple of independent researchers who have some words to say about all of this. My friends, we're well into the new year, and by now, I'm sure some of you have given up on that most famous resolution of them all-to lose that unwanted fat. You've heard me offer you the challenge of losing ten pounds in one month. Well, you can with Ultimate Slim, a revolutionary diet formula that's having great success for people like you from as far away as Guam to New York City and beyond. Ultimate Slim is the only diet product I recommend because it not only melts fat into energy, but it also does something most formulas just overlook. It helps relieve bloating. You've heard my pearls of wisdom on this topic before. Regardless of how much you starve yourself, if you're bloated, and I know it's frustrating, you'll not lose those excess pounds. This is why Ultimate Slim is unique. It allows you to release the excess water buildup that causes bloating, and simultaneously turns fat into energy, which will trim those inches off your waistline. Ultimate Slim is not a pretender. This is a product that really works. Take it from me. When you order two bottles of Ultimate Slim, you'll get two more bottles absolutely free and incredible fifty percent off, and it's guaranteed to work or your money back. Call now. 1-800-557-4627. That's 1-800-557-4627. Once more, 1-800-557-4627.
+Thought I'd play this in memory of Susie. Anyway, we're going to finish up the story with Doctor Reed here shortly. No, they do not have the alien, and you'll find out why in just a moment. Then we have a couple of independent researchers who have some words to say about all of this. My friends, we're well into the new year, and by now, I'm sure some of you have given up on that most famous resolution of them all-to lose that unwanted fat. You've heard me offer you the challenge of losing ten pounds in one month. Well, you can with Ultimate Slim, a revolutionary diet formula that's having great success for people like you from as far away as Guam to New York City and beyond. Ultimate Slim is the only diet product I recommend because it not only melts fat into energy, but it also does something most formulas just overlook. It helps relieve bloating. You've heard my pearls of wisdom on this topic before. Regardless of how much you starve yourself, if you're bloated, and I know it's frustrating, you'll not lose those excess pounds. This is why Ultimate Slim is unique. It allows you to release the excess water buildup that causes bloating, and simultaneously turns fat into energy, which will trim those inches off your waistline. Ultimate Slim is not a pretender. This is a product that really works. Take it from me. When you order two bottles of Ultimate Slim, you'll get two more bottles absolutely free and incredible 50% off, and it's guaranteed to work or your money back. Call now. 1-800-557-4627. That's 1-800-557-4627. Once more, 1-800-557-4627.
 
 [02:40:15] Art Bell:  
 Once again, Doctor Robert Jonathan Reed, rather, and Robert Raith, gentlemen, you're back on the air, and obviously you don't have the alien now, Doctor. Tell everybody why.
@@ -1904,10 +1904,10 @@ Well, when the ninth day came along, I finally drove back to my house one evenin
 Stay good and close to the phone for me. They'd taken everything out of your house, including apparently the freezer and the alien.
 
 [02:41:09] Jonathan Reed:  
-I walked out to the garage. They had pried the entire door frame, not the door, but the door in the frame, right out of the wall of my garage, and the freezer was gone.
+I walked out to the garage. They had pried the entire door frame, not the door, but the door and the frame, right out of the wall of my garage, and the freezer was gone.
 
 [02:41:22] Art Bell:  
-So your house was when you saw all these vehicles in front of your house, and you saw people carrying stuff out of your house. You just took off. Where
+So your house was when you saw all these vehicles in front of your house, and you saw people carrying stuff out of your house. You just took off. Where?
 
 [02:41:28] Jonathan Reed:  
 I kept going.
@@ -1943,7 +1943,7 @@ A couple months after this all happened, I had called Dolly to go up and pick up
 Right.
 
 [02:42:38] Jonathan Reed:  
-During these nine days, as I acquired different amounts of film and different amounts of evidence, I would send it to different places, knowing that people were watching us, that they were going to our house, that they were following us in vans, and I was afraid of losing everything. And I had stored some of this with her. So I called her one morning and said, "I want to come and pick this up." And she said, "Fine, no problem." I said, "I'll be there in a short time." And when I got to her house, I found her dead on the floor in her kitchen. They said she died of natural causes. The package that she had said was set out was nowhere to be found.
+During these nine days, as I acquired different amounts of film and different amounts of evidence, I would send it to different places, knowing that people were watching us, that they were going through our house, that they were following us in vans, and I was afraid of losing everything. And I had stored some of this with her. So I called her one morning and said, "I want to come and pick this up." And she said, "Fine, no problem." I said, "I'll be there in a short time." And when I got to her house, I found her dead on the floor in her kitchen. They said she died of natural causes. The package that she had said was set out was nowhere to be found.
 
 [02:43:23] Art Bell:  
 Gone, of course. All right, is that the point where you took off and you said, "Obviously my life is also in danger. I'm out of here," or what?
@@ -1964,7 +1964,7 @@ One I assume is Robert Raith.
 Absolutely.
 
 [02:43:49] Art Bell:  
-All right, gentlemen. We have a couple of people we're going to talk to, try to talk to this hour. One of them is named Dan Iaria, and he's in Indiana. And I don't know how much we want to say about. Oh. What's going on there? Did we just lose somebody?
+All right, gentlemen. We have a couple of people we're going to talk to, try to talk to this hour. One of them is named Dan Iaria, and he's in Indiana. And I don't know how much we want to say about this. Uh-oh. What's going on there? Did we just lose somebody?
 
 [02:44:09] Robert Raith:  
 I'm here.
@@ -1991,10 +1991,10 @@ Well, I became involved in this when I was working out at Microsoft in 1998, in 
 Okay.
 
 [02:45:09] Dan Iaria:  
-And so I was nearby the area where this all happened, and that's kind of what piqued my interest. I heard the broad the initial broadcast and listened to the several subsequent broadcasts. And I left Microsoft at the end 1998. Went back to my hometown here in Indiana, and I kind of kept in tune, listening to see what would happen, and hadn't heard anything for quite some time. So I emailed Dr. Reed in June or July of 1999, kind of inquiring as to what had happened since his last Art Bell appearance, because there seemed to be quite a lull, and I hadn't heard of anything happening. I wasn't aware at that time that he had presented in San Diego, and that he had been shot after returning to Canada shortly after that presentation.
+And so I was nearby the area where this all happened, and that's kind of what piqued my interest. I heard the broad- the initial broadcast and listened to the several subsequent broadcasts. And I left Microsoft at the end 1998. Went back to my hometown here in Indiana, and I kind of kept in tune, listening to see what would happen, and hadn't heard anything for quite some time. So I emailed Dr. Reed in June or July of 1999, kind of inquiring as to what had happened since his last Art Bell appearance, because there seemed to be quite a lull, and I hadn't heard of anything happening. I wasn't aware at that time that he had presented in San Diego, and that he had been shot after returning to Canada shortly after that presentation.
 
 [02:45:55] Art Bell:  
-Ah, he was shot. That's true. Right. Hold on, just one second. Let me see if I can get rid of this noise. I'm trying to get things reorganized here. And anyway, proceed. I guess we now now we've. I'll tell you what we're going to do. I've still got you, Robert Raith. I've got you back, I think, don't I?
+Ah, he was shot. That's true. Right. Hold on, just one second. Let me see if I can get rid of this noise. I'm trying to get things reorganized here. And anyway, proceed. I guess we now- we've- I'll tell you what we're going to do. I've still got you, Robert Raith. I've got you back, I think, don't I?
 
 [02:46:16] Robert Raith:  
 Yes, you do.
@@ -2003,7 +2003,7 @@ Yes, you do.
 All right. I'm going to have to try and set up lines again because getting these set up apparently is not as easy as it looks. And since we lost the doctor, we've got an imbalance in lines here. So, what am I going to do? I'm going to let you tell me for a moment who this is, who Dan Iaria is. Tell me what you know about Dan. I'll try and get him back on the line.
 
 [02:46:40] Robert Raith:  
-Well, well, Dan was a person that got very interested in the case. He was somebody that really wasn't heavily involved in the concept of ufology. However, he had a biting interest in the subject itself. When he had heard Jonathan talk about this story on your radio show, he became very intrigued by the possibilities. He wasn't sure whether it was real or not at the time. He later found out that we would be presenting at Laughlin, in Nevada, at the UFO convention in Congress there, and that is where we first met him.
+Well, well, Dan was a person that got very interested in the case. He was somebody that really wasn't heavily involved in the concept of ufology. However, he had an abiding interest in the subject itself. When he had heard Jonathan talk about this story on your radio show, he became very intrigued by the possibilities. He wasn't sure whether it was real or not at the time. He later found out that we would be presenting at Laughlin, in Nevada, at the UFO convention and Congress there, and that is where we first met him.
 
 [02:47:21] Art Bell:  
 Okay, I think that I might have him back. Hold on here. Let's see. I'm going to have to try this one more time. I'm trying to get them both on the line and get it to sound right. So let me try this one more time. Let's see if this works. All right. Let's see if we have Robert there.
@@ -2036,7 +2036,7 @@ So you believe the whole story?
 Well, I, you know, after he showed me the bullet wounds and told me a lot about what was going on, I felt like, you know what this? I really didn't have a clue as to what it would be like to have an encounter like this. This sounds like what really would happen, and my kind of idealistic notions of what should happen weren't probably very realistic at all. So,
 
 [02:48:33] Art Bell:  
-All right. So where do you add credibility to this story? What research did you do that that would tell us that it's a real McCoy?
+All right. So where do you add credibility to this story? What research did you do that would tell us that it's a real McCoy?
 
 [02:48:41] Dan Iaria:  
 Okay. Well, one. I think one of the most critical things that I've been able to do is I did get the negatives authenticated, which you know you had them, you had looked at them, and I believe Kodak had looked at them as well.
@@ -2087,7 +2087,7 @@ Talk about what, Robert?
 About the red eye effect.
 
 [02:50:29] Dan Iaria:  
-Okay. Yeah. One of the other things that we noticed while looking through some of the evidence was that one of the pictures that they have shows Freddie. It's looking kind of straight on at his face, and it produces a very pronounced red eye effect. And that would be, I would presume, and so did Bob Shell and I've talked to others. That would be a difficult thing to have produced if it wasn't a real eye. So that was the you know kind of critical. So, some of the other things that that we noticed, well, Bob Shell mentioned, and I think Whitley Strieber did as well, that when you have a combination of negatives, video, and photographs, it's that's pretty compelling evidence that what you're looking at is a real thing.
+Okay. Yeah. One of the other things that we noticed while looking through some of the evidence was that one of the pictures that they have shows Freddie. It's looking kind of straight on at his face, and it produces a very pronounced red eye effect. And that would be, I would presume, and so did Bob Shell and I've talked to others. That would be a difficult thing to have produced if it wasn't a real eye. So that was the you know kind of critical. So, some of the other things that we noticed, well, Bob Shell mentioned, and I think Whitley Strieber did as well, that when you have a combination of negatives, video, and photographs, it's that's pretty compelling evidence that what you're looking at is a real thing.
 
 [02:51:19] Art Bell:  
 All right, we're just now getting a link up. In the next few minutes, we'll have a link up to `aliendestiny.com`.
@@ -2099,7 +2099,7 @@ Great,
 That's important. So, you did quite a bit of research then.
 
 [02:51:29] Dan Iaria:  
-Yes, and I did quite a bit more than that. I also, it was brought up, I believe, by Peter Davenport at one time, and he had mentioned that red blood cells are enucleated, which means that they don't they do not have DNA typically, or I mean nucleus, right? And what I did was I did some research because I remember back on the December 9th broadcast where Cheryl Chacon was interviewed, that he had mentioned something about that the skin resembled a reptile, and he had also represented that the out of the 46 chromosomes, nine of those were non human and they resembled those of sea tortoise and dolphin. And so what I did was I did some research on sea tortoises, and I found that in fact sea tortoises and all reptiles have nucleated red blood cells, and in fact that's typically what they target when they test the blood of sea tortoises. Is they actually go after the red blood cells, and that's what they extract the DNA from.
+Yes, and I did quite a bit more than that. I also, it was brought up, I believe, by Peter Davenport at one time, and he had mentioned that red blood cells are enucleated, which means that they don't they do not have DNA typically, or I mean nucleus, right? And what I did was I did some research because I remember back on the December 9th broadcast where Harold Chacon was interviewed, that he had mentioned something about that the skin resembled a reptile, and he had also represented that the out of the 46 chromosomes, nine of those were non human and they resembled those of sea tortoise and dolphin. And so what I did was I did some research on sea tortoises, and I found that in fact sea tortoises and all reptiles have nucleated red blood cells, and in fact that's typically what they target when they test the blood of sea tortoises. Is they actually go after the red blood cells, and that's what they extract the DNA from.
 
 [02:52:33] Art Bell:  
 Wow.
@@ -2111,7 +2111,7 @@ So that again, that's up on my website as well. So you can take a look at the an
 All of that, huh?
 
 [02:52:41] Dan Iaria:  
-Yeah, it's up there, and I also, which this is, I think, very important. I had knowledge of Dr. Roger Haggett and Michael Wessels, who are two of the individuals who are on the DNA analysis team. Prior to their deaths, I knew of these individuals. I knew who the people were on the analysis team. I had not met these individuals, but I knew their names. And so I don't. I guess I don't need to say that I was rather disturbed when I learned of their deaths. It was, you know, and I know how upset Jonathan was, and I was, you know, equally upset.
+Yeah, it's up there, and I also, which this is, I think, very important. I had knowledge of Dr. Rodger Haggitt and Michael Wessels, who are two of the individuals who are on the DNA analysis team. Prior to their deaths, I knew of these individuals. I knew who the people were on the analysis team. I had not met these individuals, but I knew their names. And so I don't. I guess I don't need to say that I was rather disturbed when I learned of their deaths. It was, you know, and I know how upset Jonathan was, and I was, you know, equally upset.
 
 [02:53:19] Art Bell:  
 Well, I don't want to upset either one of you, but you heard the noise when Dr. Reed was knocked off the line by whatever, and I cannot reconnect to Dr. Reed. I hope he's all right.
@@ -2129,7 +2129,7 @@ Well, you know, there's a lot of problems. People asked, Art. You know, how coul
 I can tell you both right now that my phones are tapped. I've known for a long time they're tapped. There's no question about the fact that they're tapped. And if they wanted to locate Doctor Reed, I'm afraid they could. We've been on here now for a couple, better than a couple of hours, and I just hope to God he's all right. But his phone is busy, and that was not a usual disconnect sound at all.
 
 [02:54:38] Robert Raith:  
-Well, it's a considerable risk that this gentleman has come forward with this information. A lot of things happen. Again, Dan has talked about Wessels and Haggett. These are two very prominent gentlemen in the field of sciences from the university here in Washington. And they both died within about right around the same day, but within two months of each other. And one was found shot to death in his office. Somebody had entered his office, closed and locked the door, then shot him. And I believe that was Haggett. And the other one was climbing supposedly by himself, an area where he had been before and had to be rescued from. But he had always climbed with somebody else for reasons of safety. They found him dead at the foot of the cliff.
+Well, it's a considerable risk that this gentleman has come forward with this information. A lot of things happen. Again, Dan has talked about Wessels and Haggitt. These are two very prominent gentlemen in the field of sciences from the university here in Washington. And they both died within about right around the same day, but within two months of each other. And one was found shot to death in his office. Somebody had entered his office, closed and locked the door, then shot him. And I believe that was Haggitt. And the other one was climbing supposedly by himself, an area where he had been before and had to be rescued from. But he had always climbed with somebody else for reasons of safety. They found him dead at the foot of the cliff.
 
 [02:55:23] Art Bell:  
 Dan, we don't know too much about you. What is your background?
@@ -2171,25 +2171,25 @@ Yes.
 Oh, that's new.
 
 [02:57:56] Dan Iaria:  
-And the reason I was able to find that was because Jonathan took me up to the encounter site because he thought he could trust me to not disclose the site and he's you know that's exactly what I wanted.
+And the reason I was able to find that was because Jonathan took me up to the encounter site because he thought he could trust me to not disclose the site and he's- you know, that's exactly what I wanted to do.
 
 [02:58:07] Art Bell:  
-Oh, that's also new. So you've been to the site.
+Oh, that's also new. So you've been to the site?
 
 [02:58:09] Dan Iaria:  
-Yes, I've. In fact, I'm probably the only other one other than Robert and Gary who have been to the site. And I went there and I wanted to get a feel for where everything was relative to everything else. And what that allowed me to do is go back to the video and take a look at it and then look for things where now I knew to look for them
+Yes, I've- in fact, I'm probably the only other one other than Robert and Gary who have been to the site. And I went there and I wanted to get a feel for where everything was relative to everything else. And what that allowed me to do is go back to the video and take a look at it and then look for things where now I knew to look for them.
 
 [02:58:29] Art Bell:  
 As a detective would do,
 
 [02:58:30] Dan Iaria:  
-Right, and that's how I was able to find the.
+Right, and that's how I was able to find the situation.
 
 [02:58:32] Art Bell:  
 Well, you certainly are the first person I've ever talked to who's been to the site. I know there have been people up there looking for the site in the Seattle area and haven't found it. But you verify it's the same site that was in the photographs that are on the website.
 
 [02:58:46] Dan Iaria:  
-Yeah, the marker tree that that you see near the obelisk is pretty telling. If you see that, yeah, you have absolutely no doubt of what you're looking at. It's the it is the exact same site. I'm certain of that.
+Yeah, the marker tree that you see near the obelisk is pretty telling. If you see that, yeah, you have absolutely no doubt of what you're looking at. It's the it is the exact same site. I'm certain of that.
 
 [02:58:57] Art Bell:  
 Well, Dan, I really want to thank you for coming on the air tonight. I really do, and I'm sure that by now we've got the link up there, right? And so everybody can go take a look. Thank you, Dan.
@@ -2213,7 +2213,7 @@ You're welcome.
 Good night. That's Dan Iaria, Robert Raith, and Dr. Jonathan Reed. Back in a moment if we can get them back. It's a weird night, but then again, this is a program that deals in high weirdness all the time. I think I'm almost getting used to it. It's called Coast to Coast AM.
 
 [03:04:39] Ross Mitchell:  
-Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach us on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach us on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [03:05:40] Art Bell:  
 It certainly is. Good morning, everybody. We have quite a program going. Doctor Jonathan Reed is back, thank God. Robert Raith is here. Coming up in a moment, another independent investigator, Daniel McEvoy, is going to be here from the state of Delaware. And again, you'll learn more about what somebody else found out about all of this. I'm Art Bell, and the story continues to unwind on Coast to Coast AM. With the continued volatility in our stock market, investors continue to lose a lot of money with unstable positions. That said, the people at Lear Financial have just assembled their new gold diversification guide, which outlines why America's top brokerage houses are now buying gold, what the short-term profit potential is, and which coins could double in value in the next 24 months. It's one of the most comprehensive investment guides currently available, and through my special offer, you can receive it absolutely free. Ask for it by name and say you heard it here on my show. They'll also include their new audio seminar, which describes how to safely double your savings and retirement account returns with gold. Normally, Lear charges $19 for the guide, but my special offer is free. Call now and request your copy of the Gold Diversification Guide from Lear Financial. 1-800-474-4259. Tell 'em Art Bell said there is no charge, no obligation. 1-800-474-4259. Well, there's little doubt CNN, it's all over CNN that the spring is going to be very violent. The thunderstorms, tornadoes have been racing across the south. They're going to move further north. Our weather is deteriorating. There's no question about it. Some of the most frightening predictions have been about the impact of global storms, perhaps changing the surface of the earth, directly affecting you and your family. We have got a survival kit that beats them all. I'm telling you, this is absolutely the finest. Get a piece of paper and a pencil so you can write the number down. Everything that you would need for yourself and your family in an emergency. Over 100 delicious meals. Add water. That's it. Really good meals. A complete first aid kit. Sunstar's hand crank solar radio, a water purification system, emergency blankets, cook and heat stove, and so many items that I just I can't even detail them. I have one of these kits and I'm telling you, it's downtown, folks. It's what you're going to need. If well, if you need it, nothing else will do. How about that? All tightly sealed in a heavy canvas bag to give you an idea how much is actually in there. There's over 30 pounds of supplies. The price? It's a bargain. $269 plus shipping and handling. Now that's actually one third of what you'd pay if you bought each of these items separately. One third. Call 1-800-365-8301. That's 1-800-365-8301. I don't advertise things I don't have, and I have a kit myself, and I'm telling you, it's first class. Act now, and Kevco will give you an additional Sunstar solar crank radio, AM/FM radio, free of charge. So protect yourself, protect your loved ones, be ready. This will do it with one easy buy. Call 1-800-365-8301. Kevco. It might save your life. Back now to my guests, and thank God we have Doctor Reed back, Doctor.
@@ -2321,7 +2321,7 @@ Absolutely not.
 You're not his nephew or relative or anything.
 
 [03:14:48] Daniel McEvoy:  
-No, I never met either of them.
+No, I never met either of them prior to Laughlin.
 
 [03:14:50] Art Bell:  
 Hold on, hold on. We got two people trying to talk at once here.
@@ -2357,7 +2357,7 @@ Yes. In addition, I wanted to talk to a family member, and I felt that that woul
 Sure.
 
 [03:16:56] Daniel McEvoy:  
-And I learned that both of his parents had passed away, and was given access to his closest living relatives and an uncle who live in the Seattle area.
+And I learned that both of his parents had passed away, and was given access to his closest living relatives, an aunt and uncle who live in the Seattle area.
 
 [03:17:05] Art Bell:  
 Oh.
@@ -2414,13 +2414,13 @@ Correct.
 All right, Dan.
 
 [03:19:06] Daniel McEvoy:  
-Yes. On about April 10th, during one of the conversations that I've had with Dr. Reed, I was given a list of four people who were directly involved with the ET tissue analysis. One was, of course, Harold Chacon, who had come on your show and did the preliminary work that Dan Iaria had spoken about. The other one was Jonathan, and the other two were a Dr. Wessels and a Dr. Haggett, both renowned pathologists at the University of Washington. In addition to being given these names, I went out there and interviewed both of these folks in April of last year. Talked about what they were preparing to do, what we were looking to have them test for, giving some kind of time frame to all this. Then, as it had been previously mentioned, on June 28th, Dr. Roger Haggett was murdered in a murder suicide in his office on the campus of the University of Washington.
+Yes. On about April 10th, during one of the conversations that I've had with Dr. Reed, I was given a list of four people who were directly involved with the ET tissue analysis. One was, of course, Harold Chacon, who had come on your show and did the preliminary work that Dan Iaria had spoken about. The other one was Jonathan, and the other two were a Dr. Wessels and a Dr. Haggitt, both renowned pathologists at the University of Washington. In addition to being given these names, I went out there and interviewed both of these folks in April of last year. Talked about what they were preparing to do, what we were looking to have them test for, giving some kind of time frame to all this. Then, as it had been previously mentioned, on June 28th, Dr. Rodger Haggitt was murdered in a murder suicide in his office on the campus of the University of Washington.
 
 [03:20:11] Art Bell:  
 There should be a record of that, of course,
 
 [03:20:13] Daniel McEvoy:  
-And there is. It's in this I've I have many press clippings from the school paper and the local papers on this. It was termed a murder-suicide, a co-worker kind of a dispute that he had with a research assistant. All the all and then the office cleaned out, the computers gone, the reports that were about to be released in September, which was our time frame, gone as well. Then on August 28, two months to the day, the other professor, a Dr. Wessels, was killed in the hiking accident. It reportedly happened in the same mountainous vicinity and area in Washington D.C. where Dr. Reed's encounter had taken place. The thing that concerned me is me a great deal that I had interviewed these people. They were not willing to go on tape, record, and transcript of the interviews. But I can assure you that, and assure everyone else that they were spoken to, and it was an extremely disquieting feeling to get the word that both of them were now passed away.
+And there is. It's in this I've I have many press clippings from the school paper and the local papers on this. It was termed a murder-suicide, a co-worker kind of a dispute that he had with a research assistant. All the all and then the office cleaned out, the computers gone, the reports that were about to be released in September, which was our time frame, gone as well. Then on August 28, two months to the day, the other professor, a Dr. Wessels, was killed in the hiking accident. It reportedly happened in the same mountainous vicinity and area in Washington D.C. where Dr. Reed's encounter had taken place. The thing that concerned me is, it concerned me a great deal that I had interviewed these people. They were not willing to go on tape, record, and transcript of the interviews. But I can assure you that, and assure everyone else that they were spoken to, and it was an extremely disquieting feeling to get the word that both of them were now passed away.
 
 [03:21:27] Art Bell:  
 Yeah, I hope people in the audience can begin to understand why everybody's scared to death of this story and scared to death of public exposure because there have been too many deaths all around it. No question about it.
@@ -2444,10 +2444,10 @@ I've spent about 15 years in ufology. I'm a member of MUFON. I'm associated with
 Okay.
 
 [03:22:28] Daniel McEvoy:  
-I'm qualified in Arctic warfare, jungle warfare, small arms, and small unit tactics. Participated in both real world and training missions and deployments, and that's basically
+I'm qualified in Arctic warfare, jungle warfare, small arms, and small unit tactics. Participated in both real world and training missions and deployments, and that's basically-
 
 [03:22:44] Art Bell:  
-All right. Well, that that answers your ufology background. Answers why you went to Laughlin and how you got entangled in all this in the first place.
+All right. Well, that answers your ufology background. Answers why you went to Laughlin and how you got entangled in all this in the first place.
 
 [03:22:52] Jonathan Reed:  
 He also has witnessed and seen and documented the bullet wound through my shoulder.
@@ -2483,7 +2483,7 @@ We have it.
 You got it.
 
 [03:23:59] Daniel McEvoy:  
-We have absolutely. We have pictures of this device, and the I was able through retired CIA connections and NSA connections to find out exactly what the device was, and to get a fact sheet on this particular device.
+We have absolutely. We have pictures of this device, and the- I was able through retired CIA connections and NSA connections to find out exactly what the device was, and to get a fact sheet on this particular device.
 
 [03:24:16] Art Bell:  
 Are we going to get some information on it?
@@ -2516,13 +2516,13 @@ All right. So you obviously have become friends with Dan Iaria.
 Yes, we've worked closely because of trying to compile a casebook on this. We his responsibility of photographic review of the evidence and some of his expertise as an engineer has come in quite handy in terms of the investigation.
 
 [03:24:56] Art Bell:  
-All right, Dan. Woefully short of time. I'm going to thank you for being here and thank you for bringing all of this. And we'll look for the documents.
+All right, Daniel, we're woefully short of time. I'm going to thank you for being here and thank you for bringing all of this. And we'll look for the documents.
 
 [03:25:03] Daniel McEvoy:  
 Absolutely.
 
 [03:25:04] Art Bell:  
-All right. Take care. Thanks so much. All right. Hopefully we're doing the right thing here. Hold on. Let me, as you can hear, is beginning to sound a little weird. So let me hit hold and go back, and I think that'll clear it up. All right, Robert, are you there?
+All right. Take care. Thanks so much. All right. Hopefully we're doing the right thing here. Hold on. Let me- as you can hear, it's beginning to sound a little weird. So let me hit hold and go back, and I think that'll clear it up. All right, Robert, are you there?
 
 [03:25:17] Robert Raith:  
 I am.
@@ -2540,19 +2540,19 @@ Okay, good. Gentlemen, before this hour is out, I'm saying I want to give you a 
 Well, the video is being shown all over the world. I have traveled to 14 countries and met privately with many, many groups showing this evidence and gaining some kind of support. It is going to be publicly shown starting in the next few months.
 
 [03:25:51] Art Bell:  
-All right. As far as the book is concerned, which is it's called Link: An Extraterrestrial Odyssey. I'm going to make you guys promote here. It's $25. How do people get it if they want to read the whole story with all the details? How do they get the book?
+All right. As far as the book is concerned, which is- it's called Link: An Extraterrestrial Odyssey. I'm going to make you guys promo it here. It's $25. How do people get it if they want to read the whole story with all the details? How do they get the book?
 
 [03:26:06] Jonathan Reed:  
 Well, they can order it by phone at 1-800-905-8367.
 
 [03:26:17] Art Bell:  
-8367\. That's 1-800-905-8367. Is that a twenty four hour number or what?
+8367\. That's 1-800-905-8367. Is that a 24-hour number or what?
 
 [03:26:24] Jonathan Reed:  
 Yes, it is. And there's people there right now.
 
 [03:26:27] Art Bell:  
-There's people there now. 1-800-905-8367. Read about it in detail for 25 bucks, or I presume probably off the website.
+There's people there now. 1-800-905-8367. Read about it in detail for $25, or I presume probably off the website.
 
 [03:26:37] Jonathan Reed:  
 Right.
@@ -2561,7 +2561,7 @@ Right.
 You can also write to the P.O. Box in care of Link at 1600 Seattle, Washington 98116.
 
 [03:26:50] Art Bell:  
-Give that again because people are never ready for it. P.O. Box
+Give that again because people are never ready for it. P.O. Box?
 
 [03:26:53] Jonathan Reed:  
 P.O. Box 16007, Seattle, Washington, 98116.
@@ -2573,4 +2573,4 @@ All right, and one more time around here with the phone number to order the book
 Thank you.
 
 [03:27:15] Art Bell:  
-Stay right there. This is Coast to Coast AM. And there, I think we've got the majority of the story out. We'll try and allow some of you to ask questions, or we'll take questions by computer, one way or the other. We'll devote the final hour to questions. I'm Art Bell, and this is Coast to Coast
+Stay right there. This is Coast to Coast AM. And there, I think we've got the majority of the story out. We'll try and allow some of you to ask questions, or we'll take questions by computer, one way or the other. We'll devote the final hour to questions. I'm Art Bell, and this is Coast to Coast AM.
