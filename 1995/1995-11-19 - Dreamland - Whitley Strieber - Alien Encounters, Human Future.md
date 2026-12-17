@@ -659,10 +659,10 @@ Well, indeed, and I was I was also struck by it. I thought it was very strange t
 Camp David's very secure too.
 
 [01:02:46] Whitley Strieber:  
-Not that secure. Not as secure as I asked about Camp David. I asked about T. Here is another real secure one. Oh, I split its name, split my mind. But T. Here is a another base that's got a lot of a lot of high level security there at it too, but this is the most secure. All
+Not that secure. Not as secure as I asked about Camp David. I asked about T. Here is another real secure one. Oh, I split its name, split my mind. But T. Here is a another base that's got a lot of a lot of high level security there at it too, but this is the most secure.
 
 [01:03:09] Art Bell:  
-Right. Well, we'll leave it there.
+All right. Well, we'll leave it there.
 
 [01:03:10] Whitley Strieber:  
 They wouldn't tell me why.
@@ -976,7 +976,13 @@ What would you say to the average person if if they are on the edge of, or begin
 Neither. I would say, take what you can from it, but be cautious and be wise, because if you embrace this totally, you're making yourself out to be a fool. If you run from it, you're wasting it. So, go for it.
 
 [01:26:45] Art Bell:  
-Take what you can from it. Be careful. Take each wary step, one at exactly. Take it a step at a time. I've got you. All right. East of the Rockies. Not a lot of time. You're on the air with Whitley Strieber. Hello.
+Take what you can from it. Be careful. Take each wary step, one at a time.
+
+[01:26:51] Whitley Strieber:  
+Exactly.
+
+[01:26:51] Art Bell:  
+Take it a step at a time. I've got you. All right. East of the Rockies. Not a lot of time. You're on the air with Whitley Strieber. Hello.
 
 [01:26:58] Caller 7 (Dave):  
 Yeah. This is Dave in Illinois.
@@ -997,10 +1003,10 @@ And in light of the things on Mars and on the Moon, did you see any correlations
 Oh, at the end of Transformation, there's a statement in. I believe Betty Luca had had uttered some words that she heard the visitors saying, and I discovered that these were Gaelic, in the in the old Gaelic Irish language, and they meant, "Children of the northern peoples, you wander in eternal darkness." And this is a very old, ancient language. I mean, it's a, it's, and and many of the words in it are very prototypical of the. You could be talking about language that's that's one of the very oldest of human languages. So yeah, there could be some kind of connection.
 
 [01:28:05] Art Bell:  
-Incredible. Well, Whitley, it sounds like Whitley Strieber is really back in top form, and we're glad to have you back. Well,
+Incredible. Well, Whitley, it sounds like Whitley Strieber is really back in top form, and we're glad to have you back.
 
 [01:28:13] Whitley Strieber:  
-I'm excited to be back because there was a time when I thought I never would again, and I had given up entirely. But the visitors never gave up on me, and that's why I'm back.
+Well, I'm excited to be back because there was a time when I thought I never would again, and I had given up entirely. But the visitors never gave up on me, and that's why I'm back.
 
 [01:28:24] Art Bell:  
 Well, it's great to have you, and I'm honored to have been able to interview you, and it went so well that I would beg that we do it again someday.
