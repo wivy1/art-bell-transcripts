@@ -332,7 +332,7 @@ Good. How's the weather in Manila?
 Well, actually, it's the sun is out and it's a beautiful day. But as I mentioned, we have this monster of a typhoon on the way again.
 
 [00:39:14] Caller 6 (Terry):  
-That's cool. I had an incident back in the ' 80s where I disappeared for like six hours. I don't remember anything that happened, and I woke up.
+That's cool. I had an incident back in the '80s where I disappeared for like six hours. I don't remember anything that happened, and I woke up.
 
 [00:39:21] Art Bell:  
 You just disappeared?

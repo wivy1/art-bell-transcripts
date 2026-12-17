@@ -1289,7 +1289,7 @@ Well, it's not specifically. The name of the book is The Mysterious North Shore,
 Okay.
 
 [01:44:17] Caller 31 (Bill):  
-But anyway, it's not the it's not the only thing. I'm covering all kinds of phenomenon, but this one is so big, and and and the more that we go into it, there's so much information here, and so many sightings up here, and so many reports. And we talked to a deputy sheriff tonight that was willing to go on the record, give his name, as seeing something as big as a jet airliner, you know, right over his head back in the ' 70s, and that changed his life, you know.
+But anyway, it's not the it's not the only thing. I'm covering all kinds of phenomenon, but this one is so big, and and and the more that we go into it, there's so much information here, and so many sightings up here, and so many reports. And we talked to a deputy sheriff tonight that was willing to go on the record, give his name, as seeing something as big as a jet airliner, you know, right over his head back in the '70s, and that changed his life, you know.
 
 [01:44:43] Art Bell:  
 Yeah, it's been pretty. It's been pretty quiet, with the exception of South America, where there's been all kinds of things going on. Your area has been a hotspot for quite a while now. No question about it.
@@ -1912,7 +1912,7 @@ All right, thank you, and take care. See, there's no hanky panky here. When you 
 Hi, Art. Art, I wish you had stayed in the Philippines. I didn't want you to come back till next week. You blew my prediction.
 
 [02:22:56] Art Bell:  
-Oh, I see. You thought I would be. Your prediction would be that I was coming back in ' 07.
+Oh, I see. You thought I would be. Your prediction would be that I was coming back in '07.
 
 [02:23:01] Caller 46 (Mike):  
 Yes, that's exactly right. And I thought about it a long time. But there was

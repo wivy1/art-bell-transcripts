@@ -256,7 +256,7 @@ Especially Thanksgiving. Thanksgiving, I'd say, was the biggest day around here.
 Well, has it occurred to you though that Thanksgiving is also one of the biggest days for flying in the U.S.?
 
 [00:37:03] Caller 6 (Greg):  
-Yeah, it's true. It's true. I think that it was the way to track radiation in the ' 50s, and something went wrong, and they're trying to correct it. I guess I don't know some way to.
+Yeah, it's true. It's true. I think that it was the way to track radiation in the '50s, and something went wrong, and they're trying to correct it. I guess I don't know some way to.
 
 [00:37:16] Art Bell:  
 I don't know either, sir. But there is something to this chemtrail business. I'm not convinced that it's as much as we think it is, and I'm sure that a lot of what we're calling chemtrails are actually simply contrails, the normal contrail that are protracted due to perhaps weather changes that we're undergoing. But there's something; there really is something to chemtrails. On the other hand, I've had guest after guest who has delineated for us what's what. But these chemtrails, at least in part, are comprised of things like aluminum and other things that you just simply would not expect to be in a contrail, not in a million years. First-time caller line, you're on the air. Good morning.
@@ -317,13 +317,13 @@ Oh, hi, Art. So glad to be here.
 Good to have you. I understand you are an expert on climate change, that sort of thing.
 
 [00:43:12] Micheal Sunanda:  
-Mm-hmm. Based on energy, because all the elements, you know, are working, and that's where I started learning that in the early ' 70s with Buckminster Fuller and nature and meditating and learning about the things that I had missed when I was in college and school before, you know, growing up and all.
+Mm-hmm. Based on energy, because all the elements, you know, are working, and that's where I started learning that in the early '70s with Buckminster Fuller and nature and meditating and learning about the things that I had missed when I was in college and school before, you know, growing up and all.
 
 [00:43:31] Art Bell:  
 Mm-hmm. All right, then very directly and specifically, what do you believe is causing our climate here on Earth to heat up so rapidly in the last decade?
 
 [00:43:42] Micheal Sunanda:  
-Well, I really was glad that a Holborn came on because of the well. In the rumor in the ' 90s was called the photon belt, and I didn't really know much about that, so I was just watching. That's what I am as a watcher. I watch the patterns, and the patterns of the heating started going into all the systems, the humans, the war, the storms, the freezing. You know, all these patterns that are droughts, fires, just tremendously in the ' 90s, and I was living in Hawaii, and I was sitting, you know, living on a volcano, so that that was constantly pumping anyway. So the creation, you know, the Earth power of nature is was so obvious there, and then I start hearing that the planets are heating up, the sun is doing these solar flares, coronal mass ejections, and James McCanney really helped me understand the dynamics of that because his so called physics or plasma physics is a little bit more spacious. It's it has more about nature rather than scientific departments that tend to miss ninety percent of what's going on.
+Well, I really was glad that a Holborn came on because of the well. In the rumor in the '90s was called the photon belt, and I didn't really know much about that, so I was just watching. That's what I am as a watcher. I watch the patterns, and the patterns of the heating started going into all the systems, the humans, the war, the storms, the freezing. You know, all these patterns that are droughts, fires, just tremendously in the '90s, and I was living in Hawaii, and I was sitting, you know, living on a volcano, so that that was constantly pumping anyway. So the creation, you know, the Earth power of nature is was so obvious there, and then I start hearing that the planets are heating up, the sun is doing these solar flares, coronal mass ejections, and James McCanney really helped me understand the dynamics of that because his so called physics or plasma physics is a little bit more spacious. It's it has more about nature rather than scientific departments that tend to miss ninety percent of what's going on.
 
 [00:44:57] Art Bell:  
 And well, you mentioned that you listened carefully to Richard C. Hoagland, and he talks about the not just our planet, but all of the planets in our system apparently warming up, and so you obviously agree with that.
@@ -458,7 +458,7 @@ Probably 90%.
 90%.
 
 [00:58:34] Micheal Sunanda:  
-I'm guessing ninety percent of the volcanic surges, heating eruptions, gases venting, spreading of the those fault lines, lava coming out. Can you imagine? Now I was on Kilauea, and we were we're having volcano eruptions. They were steady; they weren't the explosive kind. That how much the sea heats up when lava goes into the sea. Now there's lava is going to the sea. Kilauea right now, it's been going almost steadily since the middle ' 80s, and that's significant. That's the most active volcano in the world, steadily going since the ' 80s.
+I'm guessing ninety percent of the volcanic surges, heating eruptions, gases venting, spreading of the those fault lines, lava coming out. Can you imagine? Now I was on Kilauea, and we were we're having volcano eruptions. They were steady; they weren't the explosive kind. That how much the sea heats up when lava goes into the sea. Now there's lava is going to the sea. Kilauea right now, it's been going almost steadily since the middle '80s, and that's significant. That's the most active volcano in the world, steadily going since the '80s.
 
 [00:59:13] Art Bell:  
 That's almost twenty years. I'll give you this: if what you suggest is occurring, and ninety percent of it is below the surface of the ocean, then this should be able to be measured by satellites. For example, ocean temperatures should indicate this is going on. And on your side of the argument, I've had Stan Deyo on the program a number of times, and he has been saying for some years now that he's seeing measurements, heat measurements in the ocean that are completely anomalous, and he's detailed them that certain spots of the ocean are getting hotter and hotter and hotter. Michael, hold on, we're at the bottom of the hour here, and we'll be right back.
@@ -540,13 +540,13 @@ And then in the sixties he became a peace person. He became he started spilling 
 Okay. Well, you seem to suggest that we're doing more than tracking. That you said we have been controlling. We've actually been controlling the weather now for how long?
 
 [01:13:34] Micheal Sunanda:  
-Influencing the weather back started in the ' 40s that I'm aware of, and I know one of my teachers, Wilhelm Reich, was doing that in the ' 40s, and he started perfecting it in the ' 50s, and they arrested him and killed him.
+Influencing the weather back started in the '40s that I'm aware of, and I know one of my teachers, Wilhelm Reich, was doing that in the '40s, and he started perfecting it in the '50s, and they arrested him and killed him.
 
 [01:13:47] Art Bell:  
 How do you believe we're controlling the weather? In what way?
 
 [01:13:52] Micheal Sunanda:  
-Well, in the ' 40s, there was actually even some rumors of in the ' 30s, but it was very experimental at the time. They would use chemicals in the sky, and there's probably I'm okay. I mean, I'm going to intuit on this. There are guesses that they were could use rockets, and oh, they've been doing this in China. I just got a report from China. They've been shooting off cannons of chemicals into the sky and causing rain in China.
+Well, in the '40s, there was actually even some rumors of in the '30s, but it was very experimental at the time. They would use chemicals in the sky, and there's probably I'm okay. I mean, I'm going to intuit on this. There are guesses that they were could use rockets, and oh, they've been doing this in China. I just got a report from China. They've been shooting off cannons of chemicals into the sky and causing rain in China.
 
 [01:14:21] Art Bell:  
 Well, indeed, the Russians claim they could cause a typhoon. I believe they offered to provide one for Taiwan or somebody or another, and it was not an offer that was taken up. But they claim to have the technology to do it from satellite. Do you believe that?
@@ -1274,7 +1274,7 @@ Art.
 Yes, sir.
 
 [02:31:12] Caller 26:  
-Yeah, I have a chemistry question to ask. Something's bothered me ever since I graduated from high school in ' 63, and it's about you know the first one of the first experiments you do in chemistry is electrolysis of water, right?
+Yeah, I have a chemistry question to ask. Something's bothered me ever since I graduated from high school in '63, and it's about you know the first one of the first experiments you do in chemistry is electrolysis of water, right?
 
 [02:31:29] Art Bell:  
 Right.

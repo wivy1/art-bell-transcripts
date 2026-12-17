@@ -354,7 +354,7 @@ You you consider having a ghost talk to you a good day? Okay.
 Yeah, who doesn't?
 
 [00:52:30] Caller 8 (Tim):  
-Well, I was working down down southern Texas, a little all-night gas station, and a guy pulled up in an old ' 50s style Cadillac.
+Well, I was working down down southern Texas, a little all-night gas station, and a guy pulled up in an old '50s style Cadillac.
 
 [00:52:39] Art Bell:  
 That's a nice car.
@@ -790,7 +790,7 @@ Good, good. A fellow radio person. I never heard your show before, but I'm heari
 Okay.
 
 [01:41:27] Caller 17 (Sean):  
-Back when I was 18 years old, I was friends with a news anchor who who had relocated to Presque Isle, Maine, which is, for those of you don't know, the northern tip of Maine. I was in Boston, Massachusetts, seven hours away. In my infinite knowledge, is my worst day ever. By the way, I I decide I'm going to go up there to visit her. Now she's back in Boston to visit her family for you know her birthday. I decide, you know what, this Sunday I'm going to come up and visit you, Marcia. She's like, all right, sure. So I pack my clothes, I pack some music for the road because I'm going to be driving in the sticks, and there's no radio in the sticks. I forget my clothes. I forget my music. So I start driving. Pass through New Hampshire. Pass through Maine. Get just south of Bangor, and I see a sign for for for food. I haven't eaten yet, so I'm like, all right, sure, go over there. I'm driving an ' 89 Volkswagen Cabriolet, small car, convertible, definitely a girl car, but I was driving. Lovely. I get my food. Let the car rest for a couple minutes. Get back on the road. Now, when you scarf down food, Art, what's the first thing that comes to mind? Get a little gassy. So I got a little gassy on the road, and I felt I'm going 100 miles an hour, and it's a it's a convertible, so no one will smell it. It wasn't gas. In the middle of nowhere,
+Back when I was 18 years old, I was friends with a news anchor who who had relocated to Presque Isle, Maine, which is, for those of you don't know, the northern tip of Maine. I was in Boston, Massachusetts, seven hours away. In my infinite knowledge, is my worst day ever. By the way, I I decide I'm going to go up there to visit her. Now she's back in Boston to visit her family for you know her birthday. I decide, you know what, this Sunday I'm going to come up and visit you, Marcia. She's like, all right, sure. So I pack my clothes, I pack some music for the road because I'm going to be driving in the sticks, and there's no radio in the sticks. I forget my clothes. I forget my music. So I start driving. Pass through New Hampshire. Pass through Maine. Get just south of Bangor, and I see a sign for for for food. I haven't eaten yet, so I'm like, all right, sure, go over there. I'm driving an '89 Volkswagen Cabriolet, small car, convertible, definitely a girl car, but I was driving. Lovely. I get my food. Let the car rest for a couple minutes. Get back on the road. Now, when you scarf down food, Art, what's the first thing that comes to mind? Get a little gassy. So I got a little gassy on the road, and I felt I'm going 100 miles an hour, and it's a it's a convertible, so no one will smell it. It wasn't gas. In the middle of nowhere,
 
 [01:42:57] Art Bell:  
 Oh my god!
