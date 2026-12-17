@@ -1201,10 +1201,10 @@ I taught Catholic school for eighteen years.
 Oh, I'll be darned.
 
 [01:52:39] Sylvia Browne:  
-And I used to do readings for all the nuns and priests, which is a book in itself. But that's another story. But I decided everybody knew that I was, and I to hang that shingle out. I am not ashamed to tell you, took a great deal of courage because you know, there's. I've always said I'm probably the most unlikely person to have the gift because I'm very practical, down to earth. I love my family. I love to cook and sew and do all those things that you know. So I never was airy-fairy. I never wore a pyramid hat and burned sage. Not that I mind that, by the way. But yeah, and I just decided no. That I think that not only do I want to show people that I'm psychic, my biggest message was the spiritual message that comes out in all my books is that you really this is really like you and I have discussed that this really is the trial. This is really the Golgotha, you know, of the world. And once you get through that, your Gethsemane, then you get to go. You graduate and you go to the other side
+And I used to do readings for all the nuns and priests, which is a book in itself. But that's another story. But I decided, everybody knew that I was, and to hang that shingle out, I am not ashamed to tell you, it took a great deal of courage because, you know, there's- I've always said I'm probably the most unlikely person to have the gift because I'm very practical, down to earth. I love my family. I love to cook and sew and do all those things that you know. So I never was airy-fairy. I never wore a pyramid hat and burned sage. Not that I mind that, by the way. But yeah, and I just decided no. That I think that not only do I want to show people that I'm psychic, my biggest message was the spiritual message that comes out in all my books is that you really this is really like you and I have discussed that this really is the trial. This is really the Golgotha, you know, of the world. And once you get through that, your Gethsemane, then you get to go. You graduate and you go to the other side.
 
 [01:53:53] Art Bell:  
-And stay
+And stay.
 
 [01:53:54] Sylvia Browne:  
 And stay.
@@ -1375,7 +1375,7 @@ That's wonderful. So you will continue to appear on television and do specials a
 Yes.
 
 [02:05:39] Art Bell:  
-What do you like doing the most? I mean, you write books. Oh, I haven't even plugged your books. Jeez, let me plug your books. Let's see, you've got all kinds of books. Past Lives, Future Healing. That's-
+What do you like doing the most? I mean, you write books. Oh, I haven't even plugged your books. Jeez, let me just plug your books. Let's see, you've got all kinds of books. Past Lives, Future Healing. That's-
 
 [02:05:51] Sylvia Browne:  
 That's the newest.
@@ -2169,7 +2169,7 @@ All right. This is the last night we're doing backstories, folks.
 Okay, that's no problem. I used to always talk to you about my constant everyday bad luck, and I have a bad luck backstory.
 
 [02:47:07] Art Bell:  
-Oh, bad luck, bad. Well, they're all bad luck.
+Oh, bad luck, bad luck. Well, they're all bad luck.
 
 [02:47:09] Caller 9 (Keith):  
 Yes. When I was 18, I worked at a supermarket, and I had to clean up the tops of the shelves of overstock.
