@@ -1474,7 +1474,7 @@ Hello, Art. Hi. This is Howard. I'm listening to you on KXL 101.1 FM out of Port
 Portland, Oregon. Yeah, what a signal, huh?
 
 [01:39:14] Caller 19 (Howard):  
-Yes. Yeah, I talked to you the other night. I'm still nursing the bite marks I got from Kevin Randall in that conversation. But that's not what I wanted to talk to you about.
+Yes. Yeah, I talked to you the other night. I'm still nursing the bite marks I got from Kevin Randle in that conversation. But that's not what I wanted to talk to you about.
 
 [01:39:25] Art Bell:  
 Wait a minute, Kevin gave you bite marks?
@@ -1708,7 +1708,7 @@ It does. Let's see. Well, let me go through my list real quick. Now, make a comm
 I was going to guess that anyway.
 
 [01:48:34] Caller 21:  
-Right. Me too. That's the reason for some things. Anyway, just for reference, I've had a wide array of experiences, and one of them was that I had a picture painted by emotions, and I know that sounds nuts, but just for those people out there, in case they're wondering, and I'll go through my list real quick here of what I'd like to see. I'd like to see us review the top twenty UFO videos. I'm seeing amazing, just an astounding array of videos now coming in from around the world. It's just unbelievable what I'm seeing, and you know I've met Linda Moulton Howe and Travis and all of them so many years ago. Then let's see. For those of you smoking, I did quit smoking. I think I had an intervention, and right now you don't have a clue. So don't be too heavy on yourselves. You blame yourself, but you really don't know why you do. Think we have to deal with overpopulation very quickly. That's going to have to be something we have to start dealing with right away. And then I want to drop back to NASA. You had Kevin Randall on the other night,
+Right. Me too. That's the reason for some things. Anyway, just for reference, I've had a wide array of experiences, and one of them was that I had a picture painted by emotions, and I know that sounds nuts, but just for those people out there, in case they're wondering, and I'll go through my list real quick here of what I'd like to see. I'd like to see us review the top twenty UFO videos. I'm seeing amazing, just an astounding array of videos now coming in from around the world. It's just unbelievable what I'm seeing, and you know I've met Linda Moulton Howe and Travis and all of them so many years ago. Then let's see. For those of you smoking, I did quit smoking. I think I had an intervention, and right now you don't have a clue. So don't be too heavy on yourselves. You blame yourself, but you really don't know why you do. Think we have to deal with overpopulation very quickly. That's going to have to be something we have to start dealing with right away. And then I want to drop back to NASA. You had Kevin Randle on the other night,
 
 [01:49:40] Art Bell:  
 And
