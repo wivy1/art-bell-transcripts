@@ -65,10 +65,10 @@ Good Lord. All right. Well, that's duly registered. I'm curious. You say that th
 No. They would not allow me on September the 10th. If any of your listeners want to check on this and to document.
 
 [00:25:28] Art Bell:  
-Okay. No, that I understand. Look, I'm sorry, and I don't mean to make light of anything you've said. But on any given day, you know, I do Coast to Coast AM, so I can tell you right now, bud, I get about oh 3,000 emails a day. Now, of those 3,000 emails, at least twenty, thirty, forty of them contain people who are having visions of destruction of this or that, and give various dates and so forth and so on. And so, I mean, you just get a whole lot of this kind of thing. And I can understand they would have ignored it on the tenth.
+Okay. No, that I understand. Look, I'm sorry, and I don't mean to make light of anything you've said. But on any given day, you know, I do Coast to Coast AM, so I can tell you right now, bud, I get about, oh, 3,000 emails a day. Now, of those 3,000 emails, at least 20, 30, 40 of them contain people who are having visions of destruction of this or that, and give various dates and so forth and so on. And so, I mean, you just get a whole lot of this kind of thing. And I can understand they would have ignored it on the tenth.
 
 [00:26:01] Caller 1 (Suleiman):  
-Well,
+Well -
 
 [00:26:02] Art Bell:  
 However, on the eleventh, when you got your call saying they were going to put you on, I want to know why they then did not put you on.
@@ -122,10 +122,10 @@ If there was any truth, did you have a chance to see it yet?
 Ah no, no. It does not air. It does not air live here.
 
 [00:28:02] Caller 2 (Jeff):  
-Well, there was any. Well, whatever truth was in that movie, it would be grounded out by the bad acting.
+Well, if there was any - well, whatever truth was in that movie, it would be grounded out by the bad acting.
 
 [00:28:10] Art Bell:  
-The bad acting. All right. Well, what? So your impression was it was acted poorly.
+The bad acting. All right. Well, what? So your impression was it was acted poorly?
 
 [00:28:15] Caller 2 (Jeff):  
 Yeah.
@@ -224,16 +224,10 @@ Yes. Good evening, Art.
 Good evening.
 
 [00:37:35] Caller 5 (Scott):  
-It's an honor to speak with you, sir. A couple weekends ago, you made a comment in regards to karma, and I just wanted to pass something by you, and I'll take your thoughts off air. Perhaps we're not supposed to learn from, like if you're a smoker, if you don't, you know, quit smoking in one life, you might be a smoker in the next. Perhaps it's just going through the experience that is what we learn from. Perhaps it's not necessary to learn everything. Perhaps it's just the experience itself that's learning. Now I just
-
-[00:38:12] Art Bell:  
-Maybe.
-
-[00:38:12] Caller 5 (Scott):  
-That by you.
+It's an honor to speak with you, sir. A couple weekends ago, you made a comment in regards to karma, and I just wanted to pass something by you, and I'll take your thoughts off air. Perhaps we're not supposed to learn from, like if you're a smoker, if you don't, you know, quit smoking in one life, you might be a smoker in the next. Perhaps it's just going through the experience that is what we learn from. Perhaps it's not necessary to learn everything. Perhaps it's just the experience itself that's learning. Now I just want to put that by you.
 
 [00:38:13] Art Bell:  
-Maybe, but if you don't somehow learn the detriments, let's put it that way, of smoking in this life, and you don't end up dying of some smoking related illness despite what some eager anti smoking physician might write on your death certificate, then how are you going to know it in the next life?
+Maybe, but if you don't somehow learn the detriments, let's put it that way, of smoking in this life, and you don't end up dying of some smoking-related illness despite what some eager anti-smoking physician might write on your death certificate, then how are you going to know it in the next life?
 
 [00:38:36] Caller 5 (Scott):  
 That is true. That is true.
@@ -342,7 +336,7 @@ Correct, and that this, and I have also interviewed more than one military perso
 Oh my God, I do find it a little suspicious that mankind's probably mankind's biggest achievement since we've been walking the Earth was said to have been captured in high resolution photographs, not the fuzzy little pictures we saw of Neil Armstrong stepping off the lander, but indeed by high resolution pictures, which NASA, of course, now says they have lost now. That is a little hard to swallow, Doctor.
 
 [00:57:04] Steven M. Greer:  
-Yes, it is, and I think that even more disturbing. It goes back before the lunar landing. At `DisclosureProject.org`, people can see the testimony and get the testimony from people who saw the high-quality digital lunar orbiter images of artificial structures that were on the moon that were in the terminator, the sort of the area between the light and the dark part of the moon that were filmed while we were mapping the moon a year, you know, a few years before we put the first man there, because obviously, you know, the lunar orbiter was sent up to photograph the surface of the moon prior to putting a man on the moon in the lunar module, which my uncle had worked on, so I think that there too there's an enormous body of photographic evidence and data that has been secreted into a compartmentalized area, and you know contrary to the sort of naivete from the person who wrote the letter that you read at the beginning of this hour, the idea that the government, the general government of the United States, has access to this is a canard. You know, Gordon Cooper himself, and this is another bombshell I want to drop if you care to hear another one, told me personally with my wife standing beside me at a meeting in Washington D.C. a couple years ago before he died, that he had given Secretary of Defense Cohen, who was the Secretary of Defense for Bill Clinton in the last years of his presidency, that he had given him the information about his group filming a landing UFO at the Edwards facility in 1956, I believe it was, and that the data and the specifics of that were conveyed to the Secretary of Defense, who, of course, is head of the Pentagon, et cetera. And when he made inquiries, he basically was told no such footage exists, even though Gordon Cooper, another hero of our country and one of the early astronauts, personally handled that footage and personally had it flown back on a plane to Washington.
+Yes, it is, and I think that even more disturbing. It goes back before the lunar landing. At `disclosureproject.org`, people can see the testimony and get the testimony from people who saw the high-quality digital lunar orbiter images of artificial structures that were on the moon that were in the terminator, the sort of the area between the light and the dark part of the moon that were filmed while we were mapping the moon a year, you know, a few years before we put the first man there, because obviously, you know, the lunar orbiter was sent up to photograph the surface of the moon prior to putting a man on the moon in the lunar module, which my uncle had worked on, so I think that there too there's an enormous body of photographic evidence and data that has been secreted into a compartmentalized area, and you know contrary to the sort of naivete from the person who wrote the letter that you read at the beginning of this hour, the idea that the government, the general government of the United States, has access to this is a canard. You know, Gordon Cooper himself, and this is another bombshell I want to drop if you care to hear another one, told me personally with my wife standing beside me at a meeting in Washington D.C. a couple years ago before he died, that he had given Secretary of Defense Cohen, who was the Secretary of Defense for Bill Clinton in the last years of his presidency, that he had given him the information about his group filming a landing UFO at the Edwards facility in 1956, I believe it was, and that the data and the specifics of that were conveyed to the Secretary of Defense, who, of course, is head of the Pentagon, et cetera. And when he made inquiries, he basically was told no such footage exists, even though Gordon Cooper, another hero of our country and one of the early astronauts, personally handled that footage and personally had it flown back on a plane to Washington.
 
 [00:59:05] Art Bell:  
 My God! All right, and going back to Neil Armstrong, you have one or multiple sources on the statement?
@@ -354,7 +348,7 @@ Yes, I do.
 One or multiple?
 
 [00:59:16] Steven M. Greer:  
-No, no, no. This is a.
+No, no, no. This is a -
 
 [00:59:17] Art Bell:  
 Is it one or multiple? I'm sorry, Doctor. One or multiple?
@@ -441,7 +435,7 @@ Well, certainly that process is going on, you know, in a patient who's dying. I 
 Well, to some degree, but not entirely. And the whole is greater than the sum of the parts. I mean, I remember as a young child witnessing my twin sister drown in the YMCA swimming pool, and she drowned, and so far that she actually lost control of her bowels and was completely pulseless. Was retrieved out of the pool and had CPR performed. Of course, this was terrifying for me because it's my twin sister. And but years later, when she had the courage to tell me, she described exactly the sequence of everything that perhaps she would have had no knowledge of, and that she observed this from being at the top of this indoor pool, and she was in this state of beautiful peace and total calm, but witnessing the whole sequence of how she was retrieved and resuscitated and what have you, and all the details. And I think that while some of the experiences that people have recounted could be attributed to a physiological reaction, some of the detail of the people who have gone so far that they are really out of their bodies and are observing things taking place, and with detail that they would have no way of having heard or known about, I think that betrays it being just purely a physiological effect, and I believe that there is within the physical body. I think there is the sort of spirit body that, and I think many people who have had experiences where they've had flying dreams or lucid dreams at night, where they have seen remote events take place or even things in the future. It's because the nature of the conscious mind within us is not bound by either space or time. And by the way, I'm convinced that any civilization capable of getting here has had to figure this out. Because if you go faster than the speed of light, you have just shifted your entire spacecraft and everyone on it into a form of energy that the mystics used to call the etheric sort of field. And I'm convinced that these beings do travel. Some would say interdimensionally. I think it's a misnomer. I think it's a continuum between the pure and unbounded aspect of consciousness and the forms of sort of someone's called astral or etheric energy and physical energy. And I think it's all wrapped within each other. I think it's a massive quantum hologram. And in that sense, I do think that the old adage that you know I think it's from the Sufi tradition that says that "Thinkest thyself a puny form when within thee the universe is folded." I think literally the entirety of the cosmos is folded within the structure of consciousness of everybody.
 
 [01:34:24] Art Bell:  
-Folded. The recent talk, of course, is about multiple dimensions, and isn't it as easily possible, Doctor, that what we're observing-these craft were observed-so many millions now have observed. In fact, when we open the lines later, it's almost-it's kind of like as a talk show host, you have to say, "Please don't come to us with sightings," because there have been so many millions of them, and everybody will ask, will say, "Okay, well, what did I see?" Well, we don't know what you saw. Just welcome to the club is about all you can say. So, I don't know, Doctor. To hear a physician describe an NDE the way you just did is amazing enough to me. Isn't it possible that these are other dimensions? That in fact they are not traveling all these impossible light years, but they're just simply hopping from one dimension to another. It's got to be thought of as possible.
+Folded. The recent talk, of course, is about multiple dimensions, and isn't it as easily possible, Doctor, that what we're observing - these craft were observed - so many millions now have observed? In fact, when we open the lines later, it's almost - it's kind of like as a talk show host, you have to say, "Please don't come to us with sightings," because there have been so many millions of them, and everybody will ask, will say, "Okay, well, what did I see?" Well, we don't know what you saw. Just welcome to the club is about all you can say. So, I don't know, Doctor. To hear a physician describe an NDE the way you just did is amazing enough to me. Isn't it possible that these are other dimensions? That in fact they are not traveling all these impossible light years, but they're just simply hopping from one dimension to another. It's got to be thought of as possible.
 
 [01:35:21] Steven M. Greer:  
 Well, again, this is exactly what I think happens. I think that any time that you, through your technologies, go through a resonance leap through the speed of light, you have crossed what I call. I go through this in my new book, "Hidden Truth, Forbidden Knowledge." In fact, the core of the book is an exposition of this whole understanding into a field of energy that is beyond the crossing point of light. And when you do that, you're in something. Well, some call it other dimensions. I call it actually it's a continuum because of studies that Dr. Jahn at Princeton and others have done have shown that even the material cosmos, the even material objects, have a conscious or consciousness component to them, and so I think that what we're talking about is a integrative type of technology. And while they are certainly traversing dimensions, they are also extraterrestrial. And so this is, of course, a debate I once had with Jacques Vallée when I was meeting with the Board of Noetic Sciences right here near San Francisco, where I'm calling from tonight. And this discussion came up, and I said, look, it isn't an either or question. Are they extraterrestrial or are they interdimensional? They're both. And in fact, in order to be extraterrestrial and interstellar, your technologies have to enable you to cross these dimensions where you drop out of linear space-time and go through these other fields of energy to bypass the strictures of linear space-time, and I believe that's precisely what we're seeing. Because on the one hand, we have radar tapes of these objects, we have landing traces of four thousand cases of when they're fully materialized. They have been known to bend railroad tracks, so they're very material. We have retrieved bodies and done autopsies on them, and yet at the same time, there's this other aspect of the phenomenon where people have had an interface with their thought, where people have had sightings, as I did as a young man, where you think to it and the thing moves in the direction you ask it to think to. Where you're now getting into the strange, high strangeness that Dr. J. Allen Hynek talked about, where you're dealing with this interface between technology and thought and consciousness, and that's really, I think, the core of the mystery.
@@ -579,7 +573,7 @@ Yeah. Bet I can. Sure.
 Fantastic. Art Bell, Steven Greer. This is Wink calling from Los Angeles. I had been on a CSETI trip with Doctor Greer a year ago in July in Crestone, Colorado. It was amazing. The question I have is, Doctor Greer, you have a lot of. You mentioned in your book and on your website that you still have a lot of footage of more than whatever has been released on the DVD that's already out, and just wondering what's going to happen with that because I know there's so much of it at the same time to be getting bogged down into whatever kind of form that would be, you know, available to view it in. At the same time, better to just get it out and let people see it. I don't know what your thoughts are on that.
 
 [02:02:37] Steven M. Greer:  
-Well, it's just a matter of doing it. You know, I mean, we don't have an office or a staff. Contrary to what people might think, there's no money in doing this. And one of the problems has been we just have not had enough resources to do those things. It's we're completely dependent as a nonprofit on the donations of people, and we do what we can with the limited amounts that we get, but the fact is, we have over 110 hours of digital videotape of various top-secret witnesses, and that's just of the first hundred or so of them. We've videotaped. There's now over 400 additional ones that we haven't had the resources and time and staff to travel to and videotape and edit and get it out there. It's an enormous undertaking to do this, and a lot of people don't realize that when we did the Disclosure Project book and the video you refer to, and created the website `DisclosureProject.org` where people can see the two-hour National Press Club event and other things on there, we really had a very very tiny budget, had no full-time staff, and had just really a group of volunteers to do it. So, you know, basically the rate limiting thing is just the time and staff and resources to get it out there.
+Well, it's just a matter of doing it. You know, I mean, we don't have an office or a staff. Contrary to what people might think, there's no money in doing this. And one of the problems has been we just have not had enough resources to do those things. It's we're completely dependent as a nonprofit on the donations of people, and we do what we can with the limited amounts that we get, but the fact is, we have over 110 hours of digital videotape of various top-secret witnesses, and that's just of the first hundred or so of them. We've videotaped. There's now over 400 additional ones that we haven't had the resources and time and staff to travel to and videotape and edit and get it out there. It's an enormous undertaking to do this, and a lot of people don't realize that when we did the Disclosure Project book and the video you refer to, and created the website `disclosureproject.org` where people can see the two-hour National Press Club event and other things on there, we really had a very, very tiny budget, had no full-time staff, and had just really a group of volunteers to do it. So, you know, basically the rate-limiting thing is just the time and staff and resources to get it out there.
 
 [02:03:53] Art Bell:  
 And of course, you have a book now, "Hidden Truth, Forbidden Knowledge." I take it it's available on Amazon and all the usual.
@@ -630,19 +624,19 @@ I had a chance to speak with Gordon Cooper before he died a few several years ba
 Right.
 
 [02:08:12] Caller 9 (Jerry):  
-The kids came off the flight line, where they had photographed this thing, it was small in nature, had three spokes or gears that came down, no wheels, and they dropped the film off at the base photo lab, and then roared back in. Oh, Cap, you're not going to believe what we just did. We filmed the UFO. It was right on our flight line. Well, there's a protocol, and he got the phone number and called someplace.
+The kids came off the flight line, where they had photographed this thing, it was small in nature, had three spokes or gears that came down, no wheels, and they dropped the film off at the base photo lab, and then roared back in and said, "Oh, Cap, you're not going to believe what we just did. We filmed the UFO. It was right on our flight line." Well, there's a protocol, and he got the phone number and called someplace.
 
 [02:08:39] Steven M. Greer:  
 He called the Pentagon, right?
 
 [02:08:40] Caller 9 (Jerry):  
-Yes, and they gave him instructions: don't develop it. Well, he advised them, and it was in the photo shop, and it was being developed. They ordered him to not print any, to go capture the negatives, put them in a courier pouch, and the guy would show up, somebody would take it from- Well, they shot right over to the photo lab and looked at the negatives.
+Yes, and they gave him instructions: don't develop it. Well, he advised them, and it was in the photo shop, and it was being developed. They ordered him to not print any, to go capture the negatives, put them in a courier pouch, and the guy would show up, somebody would take it from him. Well, they shot right over to the photo lab and looked at the negatives.
 
 [02:09:05] Steven M. Greer:  
 Right, he told me that also. Yes.
 
 [02:09:07] Caller 9 (Jerry):  
-Yes. So I want your listening audience and everybody to know that this was a true thing that he. I think he even may have mentioned it in his book.
+Yes. So I want your listening audience and everybody to know that this was a true thing that he - I think he even may have mentioned it in his book.
 
 [02:09:17] Steven M. Greer:  
 He did, and we also have a very good interview with him where he describes what he saw in the film and how it came about, and the fact that it went into this sort of black hole, and he sent it off back to the Pentagon, and he never was able to find out any information about what happened to it after that.
@@ -669,19 +663,19 @@ Exactly. I was raised in Wapakoneta, Ohio, with Neil Armstrong. Actually, Mr. Gr
 Okay.
 
 [02:11:44] Caller 10 (Brian):  
-Now tell you what-they always left the money for the paper in their mailbox, and never once did I meet Neil Armstrong's parents while delivering my papers during the paper route. All that being said, I just had to call in tonight because you talked about Neil Armstrong so much and about him being tight-lipped, and you know what? I do believe it only because Neil Armstrong's parents, even though they were never seen in church, were always regarded as very religious people.
+Now, I'll tell you what - they always left the money for the paper in their mailbox, and never once did I meet Neil Armstrong's parents while delivering my papers during the paper route. All that being said, I just had to call in tonight because you talked about Neil Armstrong so much and about him being tight-lipped, and you know what? I do believe it only because Neil Armstrong's parents, even though they were never seen in church, were always regarded as very religious people.
 
 [02:12:19] Steven M. Greer:  
 Right.
 
 [02:12:20] Caller 10 (Brian):  
-Neil Armstrong himself, I have gotten to see, because every Fourth of July, during our three block-I mean, we had three blocks of downtown. We had 12,000 people within our city, and 9,000 of those people came to see Neil Armstrong every Fourth of July come down our main street. Every three blocks of our main street, well, along with Johnny Bench,
+Neil Armstrong himself, I have gotten to see, because every Fourth of July, during our three block - I mean, we had three blocks of downtown. We had 12,000 people within our city, and 9,000 of those people came to see Neil Armstrong every Fourth of July come down our main street. Every three blocks of our main street, well, along with Johnny Bench -
 
 [02:12:45] Art Bell:  
 Brian, did you ever hear him say anything about any of this?
 
 [02:12:52] Caller 10 (Brian):  
-No, but what I saw him do a couple times, what 9,000 people in Wapakoneta saw him do a couple times, was make a triangle with his fingers and then raise both hands in the air. And that
+No, but what I saw him do a couple times, what 9,000 people in Wapakoneta saw him do a couple times, was make a triangle with his fingers and then raise both hands in the air. And that -
 
 [02:13:07] Art Bell:  
 Question?
@@ -735,7 +729,7 @@ Well, nothing specific beyond that, except that it's quite clear if you go back 
 Correct.
 
 [02:22:03] Steven M. Greer:  
-Yeah. And I think that it is not just a recent phenomenon. I think we are, however, in a quantum moment, if you can view it that way, where the human race is going to have to go from this normal nation state or tribalistic sort of mindset to a universal mindset, one where there is a realization of what the true nature of conscious life is, and that in fact it is not just a human phenomenon, but that it's a universal phenomenon, and that in fact there is an aspect of human awareness that is a universal consciousness or cosmic awareness. And I think that that realization is the thing that will propel us into understanding who these visitors are, and also how we relate to them, and the kind of approach we need to take when we're wanting to make contact with them. And this is what we're doing in the program that we have at `CSETI.org`, where we train people to become conscious ambassadors to these beings and to go out and do research on this. We're going to be having one of those down in Palm Springs, California, in November. But I think this is important because I think that, as Sheldrake and others have described, there's a sort of morphogenic field phenomenon that happens that in human consciousness when enough people begin to do it, and I think that even our biological condition is affected by what we are doing, thinking, and what we are collectively evolving into as conscious beings. And I think that there is a genetic corollary to that as well. So I think this entire phenomenon is activating and opening an entirely new aspect of the human development and evolution.
+Yeah. And I think that it is not just a recent phenomenon. I think we are, however, in a quantum moment, if you can view it that way, where the human race is going to have to go from this normal nation state or tribalistic sort of mindset to a universal mindset, one where there is a realization of what the true nature of conscious life is, and that in fact it is not just a human phenomenon, but that it's a universal phenomenon, and that in fact there is an aspect of human awareness that is a universal consciousness or cosmic awareness. And I think that that realization is the thing that will propel us into understanding who these visitors are, and also how we relate to them, and the kind of approach we need to take when we're wanting to make contact with them. And this is what we're doing in the program that we have at `cseti.org`, where we train people to become conscious ambassadors to these beings and to go out and do research on this. We're going to be having one of those down in Palm Springs, California, in November. But I think this is important because I think that, as Sheldrake and others have described, there's a sort of morphogenic field phenomenon that happens that in human consciousness when enough people begin to do it, and I think that even our biological condition is affected by what we are doing, thinking, and what we are collectively evolving into as conscious beings. And I think that there is a genetic corollary to that as well. So I think this entire phenomenon is activating and opening an entirely new aspect of the human development and evolution.
 
 [02:23:49] Caller 12 (Robert):  
 Yeah, that's correct. Yeah, when I was in South America, we found the same thing. They're very open down there, and actually, they're actually ahead of where we are.
@@ -768,7 +762,7 @@ CSETI. Right.
 Okay. Go ahead and give out the numbers. A lot of people challenge that way. Do you have it in numbers?
 
 [02:26:49] Steven M. Greer:  
-Not right here with me. I'm afraid I'd have to.
+Not right here with me. I'm afraid I'd have to -
 
 [02:26:51] Art Bell:  
 You don't. Okay.
@@ -777,7 +771,7 @@ You don't. Okay.
 Challenged the other way.
 
 [02:26:53] Art Bell:  
-That's right. That's right. No problem. First time caller line. You're on the air with Dr. Steven Greer.
+That's right. That's right. No problem. First-time caller line. You're on the air with Dr. Steven Greer.
 
 [02:26:59] Caller 14:  
 Hi, Art.
@@ -819,13 +813,13 @@ Hi there. My name is Steven from Edmonton, Canada.
 Hello, yes, sir.
 
 [02:32:05] Caller 16 (Steven):  
-First-time caller, long, long-time listener. I love your show, Art. Oh, unbelievable. Okay, I got a theory, I guess, in my little head. You guys, that ties into a lot of stuff that they're saying. You know about the Mayan calendar, 2012, and the time of enlightenment, as some people say. Could it be possible that at that time, for some reason, this all explodes and everybody knows and that there is life out there and they can't deny it? Nobody can hide it. So the reason why it changed or they stopped at that time is because we have to do a new date, saying from this on, this time on, it's a new millennium, new site, new. We're moving ahead to a new time, as it were.
+First-time caller, long, long-time listener. I love your show, Art. Oh, unbelievable. Okay, I got a theory, I guess, in my little head. You guys, that ties into a lot of stuff that they're saying. You know about the Mayan calendar, 2012, and the time of enlightenment, as some people say. Could it be possible that at that time, for some reason, this all explodes and everybody knows and that there is life out there and they can't deny it? Nobody can hide it. So the reason why it changed or they stopped at that time is because we have to do a new date, saying from this on, this time on, it's a new millennium, new site, new - we're moving ahead to a new time, as it were.
 
 [02:32:57] Steven M. Greer:  
-Well, yeah, I think that we may be in that period and have been for 100 or 150 years, and I explain this in my new book, Hidden Truth, Forbidden Knowledge, and sort of give a blueprint of what the next cycle of around half a million years will look like from the information that we've had given to us. And I think that as I see this, you know, the whole 2012 issue, whether that date in particular, but it comes up a lot, and it comes up in some really strange quarters. For example, if you look at one of our books, we have a document in there that was a wire transcript of the CIA tapping Marilyn Monroe's phones because she was threatening to hold a press conference to disclose what Jack Kennedy had told her, in apparently pillow talk about this issue that what he had seen, and it was signed by James Jesus Angleton III, a big mole hunter and leak stopper in the CIA back in the early '60s. It was signed the day or so before they found Marilyn Monroe dead. And Burl Ives, the very famous actor and singer who had been on our executive committee for my group before his death, told me that Marilyn Monroe had been murdered. They all knew she had been murdered. No one knew why until I got this document from an NSA source, and it is a top secret document. Now, what's interesting about that is that a relative of James Jesus Angleton called me the day after the Disclosure Project's press club event in 2001 and discussed the fact that we were moving the envelope up from their planned announcement in 2012 with the world's religious leaders and NATO leaders in Europe on a disclosure in the year 2012, and that date was given to me, so it's quite interesting. But he said that you know that we had done a very good job, but that we were moving the date up a bit. And I said, well, good. It should have been moved up into the 1950s, but that was another.
+Well, yeah, I think that we may be in that period and have been for 100 or 150 years, and I explain this in my new book, Hidden Truth, Forbidden Knowledge, and sort of give a blueprint of what the next cycle of around half a million years will look like from the information that we've had given to us. And I think that as I see this, you know, the whole 2012 issue, whether that date in particular, but it comes up a lot, and it comes up in some really strange quarters. For example, if you look at one of our books, we have a document in there that was a wire transcript of the CIA tapping Marilyn Monroe's phones because she was threatening to hold a press conference to disclose what Jack Kennedy had told her, in apparently pillow talk about this issue that what he had seen, and it was signed by James Jesus Angleton III, a big mole hunter and leak stopper in the CIA back in the early '60s. It was signed the day or so before they found Marilyn Monroe dead. And Burl Ives, the very famous actor and singer who had been on our executive committee for my group before his death, told me that Marilyn Monroe had been murdered. They all knew she had been murdered. No one knew why until I got this document from an NSA source, and it is a top secret document. Now, what's interesting about that is that a relative of James Jesus Angleton called me the day after the Disclosure Project's press club event in 2001 and discussed the fact that we were moving the envelope up from their planned announcement in 2012 with the world's religious leaders and NATO leaders in Europe on a disclosure in the year 2012, and that date was given to me, so it's quite interesting. But he said that you know that we had done a very good job, but that we were moving the date up a bit. And I said, well, good. It should have been moved up into the 1950s, but that was another reason. I had to agree with that.
 
 [02:34:57] Art Bell:  
-I had to agree. Maybe there is something to it all. All right, east of the Rockies, your turn with Dr. Greer.
+Maybe there is something to it all. All right, east of the Rockies, your turn with Dr. Greer.
 
 [02:35:03] Caller 17:  
 Hi. Hey there.
@@ -834,7 +828,7 @@ Hi. Hey there.
 Hi. Hey there.
 
 [02:35:05] Caller 17:  
-Hey, Art Bell. I like to thank you and Mr. Greer for everything y'all done.
+Hey, Art Bell. I'd like to thank you and Mr. Greer for everything y'all done.
 
 [02:35:09] Art Bell:  
 Yes, sir.
@@ -852,7 +846,7 @@ Well, I didn't know if you was because they helped me and changed my life, and I
 Okay, you have read it, Doctor?
 
 [02:35:43] Steven M. Greer:  
-Yes, I have a copy.
+Yes, I have a copy here.
 
 [02:35:45] Art Bell:  
 Any comments?
