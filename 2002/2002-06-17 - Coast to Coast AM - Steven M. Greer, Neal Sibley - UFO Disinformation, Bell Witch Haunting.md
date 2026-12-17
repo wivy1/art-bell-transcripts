@@ -93,7 +93,7 @@ Well, and I called this back in the early papers I wrote on our website, `disclo
 [00:19:45] Art Bell:  
 Doctor, we're at the bottom of the hour, so hold on. In other words, not the U.S. government as we know it and love it or hate it. Probably more of the latter. I'm Art Bell.
 
-[00:21:28] Ross Mitchell:  
+[00:21:28] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach out on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:22:05] Art Bell:  
@@ -228,8 +228,8 @@ Good night.
 [00:41:51] Art Bell:  
 That would be here or there, right?
 
-[00:43:28] Ross Mitchell:  
-Reach Art Bell in the Kingdom of Nye from west of the Rockies. Dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+[00:43:28] Ross Mitchell (recording):  
+To reach Art Bell in the Kingdom of Nye from west of the Rockies. Dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:44:04] Art Bell:  
 Well, you would think that a guy named Bell would know about the Bell Witch, wouldn't you? But that's one story I actually know very very little about. That's about to change. Trust me, that's about to change. What's coming up is a sharp left turn from where we were, or is it? That could be up for debate, I suppose. Neal Sibley is here, and he knows, believe me, about the Bell Witch, for it haunts him. And we'll get into all of that. It is indeed my birthday, as I mentioned in the first hour. And those who haven't seen it, my birthday present from the wonderful people at Premiere is contained in my hands on my webcam photograph on my website. So you go to my website, `artbell.com`, and then you you click on program and the webcam, and there I will be holding the box in which it came. And actually, when I get off the air this morning, two o'clock Pacific time, I'll appear with my new gift in in full regalia, operating on 3830. But about 2 a.m., if you haven't been up, if you're a night person, you might make it to 75 meters and 3830, and there I will be talking on my birthday gift. All right, stand by because what's coming up is going to be somewhat what's a good word? Chilling, I think, is a pretty good word. Chilling. Well, all right. Neal Sibley is from Tennessee, so you're going to hear a little Southern accent. He's a graduate of the University of Tennessee with a BS and M.S. in agricultural business, he has worked for a Fortune 500 corporation in the sales department for over a decade now. He left a rather secure career to pursue scriptwriting full time. He's written four complete screenplays, several more stories that he's developing, including a romantic comedy which is in the works at the moment. One of his finished screenplays, a dramatic comedy called *Our Family Trouble*, has led Neal to believe that he is under spiritual attack from demonic spirits. The screenplay, which is based on historical events from the early 1800s at the farm of John Bell, no relative as far as I know, where a witch, really a demonic spirit, was said to have kept the bell house in turmoil. Even Andrew Jackson came to investigate during the original haunting and left after his coach wheels stopped mysteriously dead. Many visitors to the house have seen furniture crash about them, heard the witch shriek, sing, and curse. Neal wanted to write a movie script that would convey a biblical theme yet be commercially viable. He says he asked God for such a project and vowed that he would take on the devil himself if he had to. He says he's a. He says as a result of prayer, the story of the Bell Witch haunting was revealed to him under very unusual circumstances. After reviewing the script, a preacher warned warned him that he was on Satan's number one enemy list. A preacher warned him he's on Satan's number one enemy list. Here is Neal Sibley. Neal, welcome to the program.
@@ -560,7 +560,7 @@ Now we're gonna find out later.
 [01:01:45] Art Bell:  
 Hold on, Neal. Hold on. We're at the bottom of the hour. We'll be right back. Neal Sibley is my guest. Subject: the Bell witch.
 
-[01:03:06] Ross Mitchell:  
+[01:03:06] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:03:41] Art Bell:  
@@ -980,7 +980,7 @@ So he could go around the world in a short time and then be back. I mean, this t
 [01:23:07] Art Bell:  
 Hold on, Neal. We'll be right back. What in God's name? Or would that be incorrect? Could do this or would do this. We're talking about the Bell ghost, Bell witch. Actually, maybe ghost. I don't know. I'm Art Bell, and I will be back, probably.
 
-[01:24:48] Ross Mitchell:  
+[01:24:48] Ross Mitchell (recording):  
 Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:25:24] Art Bell:  
@@ -1291,7 +1291,7 @@ Well, I had, shall we say, some disturbing experiences.
 [01:42:25] Art Bell:  
 All right, hold it, hold it, hold it, hold it. Right, disturbing experiences. Yeah, hold it right there. I'm Art Bell from the High Desert. This is Coast.
 
-[01:44:33] Ross Mitchell:  
+[01:44:33] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:45:10] Art Bell:  
@@ -1678,7 +1678,7 @@ The side, like it was fired out of a gun.
 [02:04:17] Art Bell:  
 Hold it right there, Neal. We're about to get Neal's story. Actually, we're already beginning to get it of the Bell Witch from the High Desert. I'm Art Bell.
 
-[02:05:49] Ross Mitchell:  
+[02:05:49] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:06:24] Art Bell:  
@@ -1897,7 +1897,7 @@ Right, right. I I had to just turn it over to the Lord. See, I can't defeat the 
 [02:23:31] Art Bell:  
 All right, all right, hold on, Neal. We got to wrap this up in the next segment. Neal Sibley is my guest from the High Desert. This is Coast to Coast AM, and I'm Art Bell.
 
-[02:25:09] Ross Mitchell:  
+[02:25:09] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903.
 
 [02:25:41] Art Bell:  
