@@ -2341,10 +2341,10 @@ Yes.
 Two movies you might be interested in. I heard that Mel Gibson is making a movie about crop circles.
 
 [02:24:44] Art Bell:  
-Signs. It's called Signs. I've seen the trailer. It's going to be awesome.
+“Signs.” It's called “Signs.” I've seen the trailer. It's going to be awesome.
 
 [02:24:49] Caller 34 (Gary):  
-Looks kind of interesting. And there's a new time machine movie being made.
+Looks kind of interesting. And there's a new “Time Machine” movie being made.
 
 [02:24:52] Art Bell:  
 No.
@@ -2356,7 +2356,7 @@ I don't know if you heard that.
 No.
 
 [02:24:54] Caller 34 (Gary):  
-That you might be interested in that. I don't know when that's coming out.
+I thought you might be interested in that. I don't know when that's coming out.
 
 [02:24:55] Art Bell:  
 What is it?
@@ -2410,10 +2410,10 @@ Yeah. How are you doing? It's Dave. I'm somewhere's in between Terre Haute and I
 Yes, sir.
 
 [02:27:36] Caller 35 (Dave):  
-I just wanted to make actually a comment and a prediction all in the same breath. I guess my prediction is that we're going to see a wide array, like a wide range of different kinds of movies coming out. Nothing of which we've seen, like with the violence and the sex on TV, like stuff like Harry Potter and that movie you just mentioned about Mel Gibson, Contact, all those sorts of better natured type films. So in a sense, I'm talking of more like a Hollywood revolution because I believe that they really think that with the violence and the sex, that there has been some damage done, and I think they really do believe now that they have a part to play in turning that whole thing around.
+I just wanted to make actually a comment and a prediction all in the same breath, I guess. My prediction is that we're going to see a wide array, like a wide range of different kinds of movies coming out. Nothing of which we've seen, like with the violence and the sex on TV, like stuff like Harry Potter and that movie you just mentioned about Mel Gibson, Contact, all those sorts of better natured type films. So in a sense, I'm talking of more like a Hollywood revolution because I believe that they really think that with the violence and the sex, that there has been some damage done, and I think they really do believe now that they have a part to play in turning that whole thing around.
 
 [02:28:29] Art Bell:  
-In other words, you're saying Hollywood has a conscience. I disagree with you. Your prediction certainly could be correct about movies moving more toward G ratings and moving more toward the paranormal. And there is a great new movie coming out. It's called Signs, and it's all about crop circles. And I think it's due for release perhaps in August of 2002. Mel Gibson, of course. And it's about time they did a movie about this. So you could be certainly correct about the genre of movie that we're moving toward. But I would argue with you that Hollywood has not developed some sudden conscience? Not a chance. Hollywood makes you know it's a supplier, right? It supplies what people demand, and that's the biz it's in. If they think that people are demanding this kind of movie, they will make this kind of movie. They will not suddenly begin making this kind of movie because they have some sort of conscience. They don't. Believe me, they don't. They do what you'll go and pay to see, folks, and that's how it works. I'm Art Bell. This is Coast to Coast AM.
+In other words, you're saying Hollywood has a conscience. I disagree with you. Your prediction certainly could be correct about movies moving more toward G ratings and moving more toward the paranormal. And there is a great new movie coming out. It's called “Signs,” and it's all about crop circles. And I think it's due for release perhaps in August of 2002. Mel Gibson, of course. And it's about time they did a movie about this. So you could be certainly correct about the genre of movie that we're moving toward. But I would argue with you that Hollywood has not developed some sudden conscience. Not a chance. Hollywood makes... you know, it's a supplier, right? It supplies what people demand, and that's the biz it's in. If they think that people are demanding this kind of movie, they will make this kind of movie. They will not suddenly begin making this kind of movie because they have some sort of conscience. They don't. Believe me, they don't. They do what you'll go and pay to see, folks, and that's how it works. I'm Art Bell. This is Coast to Coast AM.
 
 [02:31:45] Art Bell:  
 I'm still contorting on Hollywood getting a conscience and removing sex and violence from movies. On their own, that is. Now, of course, if that's what you all want to see, that's exactly what they'll give you. But on their own, wait.
