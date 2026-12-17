@@ -596,7 +596,10 @@ Okay, what I have noticed, Richard, is from a layman's point of view that there 
 It's not accurate, and there are areas where the photographs are being literally
 
 [01:00:47] Art Bell:  
-Cloned. All right, gentlemen, hold on. We're at the bottom of the hour, and we will be right back. Now we're talking about Mars, the Pathfinder mission, or is it missions? I'm Art Bell, and this is CBC, the talk station, AM fifteen hundred KSTP.
+Cloned. All right, gentlemen, hold on. We're at the bottom of the hour, and we will be right back. Now we're talking about Mars, the Pathfinder mission, or is it missions? I'm Art Bell, and this is CBC.
+
+[01:01:01] KSTP Station ID:  
+The talk station, AM 1500 KSTP.
 
 [01:01:28] Ross Mitchell:  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
@@ -818,10 +821,13 @@ Better say it again.
 Zero five, seven seven one, zero eight two zero.
 
 [01:21:51] Art Bell:  
-All right, Richard, I would think at this time those with computers ought to be headed toward my website and then yours, to take a look. And we will be back with all three of these gentlemen as we continue to discuss what's going on on Mars. I'm Art Bell and this is CBC, the talk station, AM fifteen hundred KSTP.
+All right, Richard, I would think at this time those with computers ought to be headed toward my website and then yours, to take a look. And we will be back with all three of these gentlemen as we continue to discuss what's going on on Mars. I'm Art Bell and this is CBC.
+
+[01:22:13] KSTP Station ID:  
+The talk station, AM 1500 KSTP.
 
 [01:22:43] Ross Mitchell:  
-Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [01:23:02] Art Bell:  
 That's who we are, and I've got several guests right now: Richard C. Hoagland, with Marv Czarnik and Ken Johnston, both NASA veterans. Richard C. Hoagland is telling us that present location or near the present location, where Pathfinder is and Rover, there is a city buried beneath that entire area, that floodplain area, and that I believe is what NASA is really investigating. I think that's exactly what he's telling us. If I'm wrong, we'll find out in a moment. All right, I am receiving many, many faxes from the Phoenix area. Richard C. Hoagland suggested there would be an occurrence between the 20th and the 26th that would be connected to Phoenix or have to do with Phoenix. And Richard, all the people want to know exactly what it is you think occurred.
@@ -1349,10 +1355,19 @@ I agree.
 Very much like what you'd have if it came down, smashed into the left side of the left peak, went and smashed into the left side of the right peak, splashed back over and deposited a bunch of debris, and it just kept on going. You had a swirling mass, if you will, in the saddle area there, that just left all that stuff deposited when it finally passed by and plucked the downstream side of the right one.
 
 [02:03:15] Art Bell:  
-All right, gentlemen, that's where we're going to have to hold it for a moment. I've got some investigation to do. So fascinating stuff, and he's absolutely right. If you're able to follow this in the photographs. All right, Ron Nicks, who is a geologist, and Richard C. Hoagland are my guests. We're going to check on Phoenix, and if you're in Phoenix, you better be checking on Phoenix. What's going on? We'll try and give you an update. I'm Art Bell from the High Desert. This is CBC, the talk station, AM fifteen hundred KSTP.
+All right, gentlemen, that's where we're going to have to hold it for a moment. I've got some investigation to do. So fascinating stuff, and he's absolutely right. If you're able to follow this in the photographs. All right, Ron Nicks, who is a geologist, and Richard C. Hoagland are my guests. We're going to check on Phoenix, and if you're in Phoenix, you better be checking on Phoenix. What's going on? We'll try and give you an update. I'm Art Bell from the High Desert. This is CBC.
 
-[02:03:48] Ross Mitchell:  
-Live on AM fifteen hundred KSTP. You can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 1-800-825-5033. If you've never called Art before, you may use the first time caller line at 702-727-1222, and the wild card line is 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+[02:03:44] KSTP Station ID:  
+The talk station, AM 1500 KSTP.
+
+[02:03:48] KSTP Station ID:  
+Live on AM 1500 KSTP.
+
+[02:03:54] Ross Mitchell:  
+You can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 1-800-825-5033. If you've never called Art before, you may use the first time caller line at 702-727-1222, and the wild card line is 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air.
+
+[02:05:04] Ross Mitchell:  
+Call Art Bell toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [02:05:27] Art Bell:  
 That's exactly what it is. Good morning, everybody. Tracking what's going on in Phoenix right now, and before I go to a commercial break, let me make note that I've got a number of reports already. Some suggesting that these are some sort of searchlights or a grand opening of a place called Nightlife at 59th Avenue and Indian School in Phoenix. So we want to be clear. However, once again, here is John, who is my board operator at KFYI in Phoenix. John.
@@ -1928,7 +1943,10 @@ All right, Ron, thank you so much.
 Thank you, I appreciate it.
 
 [02:44:16] Art Bell:  
-Take care. Thanks, Ron. All right. Now, when we come back, Richard is going to take phone calls. If I have to twist his arm off at its juncture point, he will take phone calls. And I think that what we have presented is of significance. And while I didn't think that at the beginning of the program, I do now. By the way, regarding the rover modem, the RF center frequency is 459.7 megahertz. The RF channel bandwidth is 25 kilohertz. It is FM modulation, half duplex simplex handshaking, and that is the information there. Yeah, we'll be right back. The talk station, AM fifteen hundred KSTP.
+Take care. Thanks, Ron. All right. Now, when we come back, Richard is going to take phone calls. If I have to twist his arm off at its juncture point, he will take phone calls. And I think that what we have presented is of significance. And while I didn't think that at the beginning of the program, I do now. By the way, regarding the rover modem, the RF center frequency is 459.7 megahertz. The RF channel bandwidth is 25 kilohertz. It is FM modulation, half duplex simplex handshaking, and that is the information there. Yeah, we'll be right back.
+
+[02:45:04] KSTP Station ID:  
+The talk station, AM 1500 KSTP.
 
 [02:45:18] Ross Mitchell:  
 Call Art Bell, toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
