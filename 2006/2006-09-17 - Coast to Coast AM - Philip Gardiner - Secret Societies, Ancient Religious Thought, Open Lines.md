@@ -82,7 +82,7 @@ You were gonna it felt like was gonna burn it right off.
 That's right.
 
 [00:27:56] Caller 2:  
-You know, so I was taking that into consideration with all that heat, and like I said, with all these dishes going around, and then you got HAARP up there in Alaska with.
+You know, so I was taking that into consideration with all that heat, and like I said, with all these dishes going around, and then you got HAARP up there in Alaska with -
 
 [00:28:06] Art Bell:  
 You know, actually, what you're saying has, I think, some merit to it, and I'm going to give it some thought.
@@ -100,13 +100,13 @@ No, I have one other thing that I wanted to bring up many years ago before I kne
 Yes.
 
 [00:28:35] Caller 2:  
-Well, when I was a kid, we had a friend that owned a large farm with you know wheat fields, and it was like three days of beautiful weather. And he called up my dad, and he said, "You got to come out and see this." He couldn't understand all the all of his wheat was flattening out. So they park we parked someplace on a back road, and my dad went riding with him, and I was sitting on the hood of the car, and I heard this rustling, and I sat up, you know, sitting on the edge of the hood of the car on the fender, and there was this whirlwind was coming up through, and believe it or not, you know, it's got the funnel and the tip is right down to the ground.
+Well, when I was a kid, we had a friend that owned a large farm with you know wheat fields, and it was like three days of beautiful weather. And he called up my dad, and he said, "You got to come out and see this." He couldn't understand all the all of his wheat was flattening out. So they park we parked someplace on a back road, and my dad went riding with him, and I was sitting on the hood of the car, and I heard this rustling, and I sat up, you know, sitting on the edge of the hood of the car on the fender, and there was this whirlwind that was coming up through, and believe it or not, you know how it's got the funnel and the tip is right down to the ground.
 
 [00:29:14] Art Bell:  
 Absolutely.
 
 [00:29:15] Caller 2:  
-A wind funnel, and it came, stopped directly in front of me, and lowered itself very gently. It even-I even caught the outside of the funnel as it caressed my face, and I had to close my eyes because of the chaff all coming up from the wheat. And it settled, and then it raised itself back up, and then went like a pen, going across and then around the corner of a woods. And when they got back, Vince, my dad's friend, goes, "What the hell happened here?" And my dad stepped out there, and he goes, "You got to look at this." He says, "None of the stems are broke. They're all laying down, but none of the stems are broke at the bottom," and they were all just laying right out, perfect circle.
+A wind funnel, and it came, stopped directly in front of me, and lowered itself very gently. It even - I even caught the outside of the funnel as it caressed my face, and I had to close my eyes because of the chaff all coming up from the wheat. And it settled, and then it raised itself back up, and then went like a pen, going across and then around the corner of a woods. And when they got back, Vince, my dad's friend, goes, "What the hell happened here?" And my dad stepped out there, and he goes, "You got to look at this." He says, "None of the stems are broke. They're all laying down, but none of the stems are broke at the bottom," and they were all just laying right out, in a perfect circle.
 
 [00:30:04] Art Bell:  
 That's incredible.
@@ -124,7 +124,7 @@ Hi, Art. This is Bob in Portland, Oregon. How are you?
 I'm fine, Bob.
 
 [00:30:42] Caller 3 (Bob):  
-Good. Thanks for taking my call. Hey, I tried that star and then the pound sign, and then I hit send after I do that star pound sign zero six pound sign, and it says I can't complete the call and dial.
+Good. Thanks for taking my call. Hey, I tried that star and then the pound sign, and then I hit send after I do that `*#06#`, and it says I can't complete the call and dial.
 
 [00:30:57] Art Bell:  
 Now wait a minute here. First of all, you don't. Wait a minute. Let me go to the one that you're talking about. You're talking about the code, right?
@@ -154,7 +154,7 @@ Hello. Thank you for taking my call.
 You're most welcome, sir.
 
 [00:31:50] Caller 4 (Jeff):  
-And this-this is Jeff from St. Louis, Missouri.
+And this - this is Jeff from St. Louis, Missouri.
 
 [00:31:53] Art Bell:  
 Hey, Jeff.
@@ -166,7 +166,7 @@ How's it going tonight?
 We're doing just fine.
 
 [00:31:57] Caller 4 (Jeff):  
-I got some-I got some-an observation about the comments the Pope read that was causing what caused the Muslims rioting and all that stuff.
+I got some - I got some - an observation about the comments the Pope read that was causing what caused the Muslims rioting and all that stuff.
 
 [00:32:08] Art Bell:  
 All right.
@@ -292,7 +292,7 @@ Okay, I've been listening to you for decades and decades. No, no, no. I've been 
 Thinking hard about it. Yes,
 
 [00:39:06] Caller 8:  
-I went back myself in '95 and
+I went back myself in '95 and -
 
 [00:39:09] Art Bell:  
 How did it go?
@@ -307,7 +307,7 @@ How did it go?
 It was not - it was pleasant. See, my wife's Vietnamese, and she been back a couple times previous to that, and I went back and it was pleasant. Everything was different. It was pretty good. You got to do it.
 
 [00:39:33] Art Bell:  
-Okay, I appreciate the call and I will consider it. But I must tell you, you know, the memories and sometimes the nightmares from that war kind of keep me away from making the final decision. From Manila in the Philippines. I'm Art Bell, and this is Coast to Coast AM. It is indeed. Good evening, good morning, good afternoon, wherever you are in the world. The world covered ever so well by this program, Coast to Coast AM. Listen, just before introducing my guest Philip Gardiner, coming up in a moment. I want to remind all of you that I love hearing from you. So if you have an opportunity, by all means, drop me a line. I'm `artbell@aol.com`, or preferably, I think `artbell@mindspring.com`. That's A R T B E L L, all lowercase at `aol.com`, or the big one, `artbell@mindspring.com`. M-I-N-D-S-P-R-I-N-G dot com. In a moment, Philip Gardiner. He's got a master's degree in strategic marketing, and nine diplomas ranging from personal management through holistic medicine and the craft of etymology. Before retiring to dedicate his time to researching and writing, Philip was a marketing director. He was owner of a company in the UK. Part of this role included giving lectures on the art and history of marketing and propaganda to various organizations, including certain government bodies and companies. Philip is the author of Proof: Does God Exist? That's a good one. And The Shining Ones: The World's Most Powerful Secret Society Revealed. He also had a program produced in Scotland called, I believe, Icon. Philip uses history, mythology, symbolism, and his own expertise of propaganda. That's interesting in itself to prove his theories. Coming up in a moment, Philip Gardiner.
+Okay, I appreciate the call and I will consider it. But I must tell you, you know, the memories and sometimes the nightmares from that war kind of keep me away from making the final decision. From Manila in the Philippines. I'm Art Bell, and this is Coast to Coast AM. It is indeed. Good evening, good morning, good afternoon, wherever you are in the world. The world covered ever so well by this program, Coast to Coast AM. Listen, just before introducing my guest Philip Gardiner, coming up in a moment. I want to remind all of you that I love hearing from you. So if you have an opportunity, by all means, drop me a line. I'm `artbell@aol.com`, or preferably, I think `artbell@mindspring.com`. That's A-R-T-B-E-L-L, all lowercase at `aol.com`, or the big one, `artbell@mindspring.com`. M-I-N-D-S-P-R-I-N-G dot com. In a moment, Philip Gardiner. He's got a master's degree in strategic marketing, and nine diplomas ranging from personal management through holistic medicine and the craft of etymology. Before retiring to dedicate his time to researching and writing, Philip was a marketing director. He was owner of a company in the UK. Part of this role included giving lectures on the art and history of marketing and propaganda to various organizations, including certain government bodies and companies. Philip is the author of Proof: Does God Exist? That's a good one. And The Shining Ones: The World's Most Powerful Secret Society Revealed. He also had a program produced in Scotland called, I believe, Icon. Philip uses history, mythology, symbolism, and his own expertise of propaganda - that's interesting in itself - to prove his theories. Coming up in a moment, Philip Gardiner.
 
 [00:41:56] Art Bell:  
 Philip Gardiner, I would like to welcome you, my friend, to the program.
@@ -385,10 +385,10 @@ Well, I'll give you a recent example if you wish for a book that I'm working on 
 Wait a minute, the Holy Vamp?
 
 [00:47:17] Philip Gardiner:  
-Vehm, V E H M.
+Vehm, V-E-H-M.
 
 [00:47:19] Art Bell:  
-V E H M.
+V-E-H-M.
 
 [00:47:21] Philip Gardiner:  
 Vengeance.
@@ -409,7 +409,7 @@ So I contacted a few people that I knew. One of them was in the Golden Dawn in S
 I'm listening. I believe you.
 
 [00:48:27] Philip Gardiner:  
-I've got a tap on the shoulder, Mr. Gardiner. Yeah, yeah. Well, come with us. And they led me to this. Get this. This is not no bullshit. They lead me to this black Mercedes car and drive me out of Berlin to discuss this Holy Vehm, which these two were claiming to be quite helping, help it, and we ended up in this cafe, which looked perfectly ordinary on the outside. But when you got inside, I couldn't believe what I was seeing. There was pictures of Hitler and Himmler and Hess, everybody all over the wall, and a bar at the end with these like blonde-haired, blue-eyed guys. And they did everything according to the research that I'd done on the Vehm. They turned their forks inwards on the table, which was a sign of the Holy Vehm. They did everything.
+I've got a tap on the shoulder. "Mr. Gardiner." "Yeah, yeah." "Well, come with us." And they led me to this. Get this. This is not no bullshit. They lead me to this black Mercedes car and drive me out of Berlin to discuss this Holy Vehm, which these two were claiming to be quite helping, help it, and we ended up in this cafe, which looked perfectly ordinary on the outside. But when you got inside, I couldn't believe what I was seeing. There was pictures of Hitler and Himmler and Hess, everybody all over the wall, and a bar at the end with these like blonde-haired, blue-eyed guys. And they did everything according to the research that I'd done on the Vehm. They turned their forks inwards on the table, which was a sign of the Holy Vehm. They did everything.
 
 [00:49:12] Art Bell:  
 What actually can you describe to me with the Vehm, the Holy Vehm? What are they all about?
@@ -451,7 +451,7 @@ Well, there obviously the Freemasons everybody knows full well exist, but do the
 Were you researching these kind of secret organisations at that time?
 
 [00:53:40] Philip Gardiner:  
-I was researching everything I could get my hands on, from quantum physics to secret societies. And
+I was researching everything I could get my hands on, from quantum physics to secret societies. And -
 
 [00:53:46] Art Bell:  
 All right, so you go to the Knights of the Temple and you're at initiation, and what does that consist of, or can you not?
@@ -475,7 +475,7 @@ Yeah, yeah. It looks very much like a bomb shelter in the back garden.
 Okay.
 
 [00:54:46] Philip Gardiner:  
-And at the far end of this hall, there's a really big sort of velvet curtain with this ugly goat's head sticking out the centre, just dripping. I mean, it was a real goat.
+And at the far end of this hall, there's a really big sort of velvet curtain with this ugly goat's head sticking out of the centre, just dripping. I mean, it was a real goat.
 
 [00:55:01] Art Bell:  
 Okay.
@@ -496,10 +496,10 @@ Okay.
 There you go. But the next, the last thing was to-I was told that the goat's head at the end was called Baphomet, which is the head that the Templars used to worship, and I was told to go and kiss the backside of Baphomet. I had to walk down to the end of the hall and go behind this curtain and kiss the backside of this disgusting-looking goat, which was just disease-ridden.
 
 [00:55:52] Art Bell:  
-I think I would have-you know-I'd have split on the spitting on the cross. Well, I'd have gone on the spitting on the cross part. I don't think I could bring myself to do that.
+I think I would have - you know - I'd have split on the spitting on the cross. Well, I'd have gone on the spitting on the cross part. I don't think I could bring myself to do that.
 
 [00:56:00] Philip Gardiner:  
-Well, you know, you have to battle down the laughs as you're doing it, as well, because it's so humorous to see these rich businessmen doing these ridiculous things. So anyway, I just-I went-I went to the. I'm going through with this because this is-you know-if this is the first bit, what's the rest like? This is going to be real fun. And so I got to the end of the curtain, and you know you're showing allegiance to the grand master by doing this. You're showing deference to the guy, and that you can be disciplined and that you'll follow the rule. Gets behind the curtain, and there is instead of a disgusting goat sticking out this thing, is actually a naked woman.
+Well, you know, you have to battle down the laughs as you're doing it, as well, because it's so humorous to see these rich businessmen doing these ridiculous things. So anyway, I just - I went - I went to the - I thought, I'm going to go through with this because this is - you know - if this is the first bit, what's the rest like? This is going to be real fun. And so I got to the end of the curtain, and you know you're showing allegiance to the grand master by doing this. You're showing deference to the guy, and that you can be disciplined and that you'll follow the rule. Gets behind the curtain, and there is instead of a disgusting goat sticking out of this thing, is actually a naked woman.
 
 [00:56:38] Art Bell:  
 Oh.
@@ -517,22 +517,22 @@ Oh yeah.
 My God! All right, so you kiss this backside of a woman, and then what?
 
 [00:57:00] Philip Gardiner:  
-Well, then it's all-it's all kind of over. You've passed the initiation. You're in, and then you just go along. You know, once every, well, it's thirteen times a year you go along. Everything seems to run around thirteens, so it's thirteen times a year you go along and just meet these guys and go through the next level of teaching. There were three levels, three main levels of teaching that you'd go through. And
+Well, then it's all - it's all kind of over. You've passed the initiation. You're in, and then you just go along. You know, once every, well, it's thirteen times a year you go along. Everything seems to run around thirteens, so it's thirteen times a year you go along and just meet these guys and go through the next level of teaching. There were three levels, three main levels of teaching that you'd go through. And -
 
 [00:57:23] Art Bell:  
 All right, if you could describe those to some degree at least, I really I mean, this is Templar Knights, or is it Knights of the Temple? Is there a difference here, or is it the same group?
 
 [00:57:32] Philip Gardiner:  
-Well, you know, the Templars or the Knights of the Temple-they've had many names over time over the time, and it has it's evolved over time. It's changed slightly, and there is some evidence to suggest that they go back much further than history books tell us. But these were called the Knights of the Temple. How old they were is anybody's guess. No telling. They could have recreated themselves back in the 1920s, for all I could discover. But the next kind of levels are just they're very psychological processes, and you're admitted in so far, but then as they as they're discussing things, you're discussing basically things that Jungian psychologists wouldn't have a problem with. It's just normal stuff. There's no nothing great secret there.
+Well, you know, the Templars or the Knights of the Temple - they've had many names over time over the time, and it has it's evolved over time. It's changed slightly, and there is some evidence to suggest that they go back much further than history books tell us. But these were called the Knights of the Temple. How old they were is anybody's guess. There's no telling. They could have recreated themselves back in the 1920s, for all I could discover. But the next kind of levels are just they're very psychological processes, and you're admitted in so far, but then as they're discussing things, you're discussing basically things that Jungian psychologists wouldn't have a problem with. It's just normal stuff. There's no nothing great secret there.
 
 [00:58:32] Art Bell:  
 Well, that was going to be my question. I mean, after going through all of this, there must have been some really good secret somewhere at some levels of the Knights of the Temple, or why even bother?
 
 [00:58:43] Philip Gardiner:  
-No, well, you know that's the beauty of it. Because once you get in there, what you actually find is that all these symbols and things that they've got all relate back to simple psychology, just in methods of self improvement, etc. And really, it's today it's just boys clubs. They just use it to just get on in business most of the time. You know,
+No, well, you know that's the beauty of it. Because once you get in there, what you actually find is that all these symbols and things that they've got all relate back to simple psychology, just in methods of self improvement, etc. And really, it's today it's just boys' clubs. They just use it to just get on in business most of the time. You know,
 
 [00:59:05] Art Bell:  
-Just boys clubs and just an old boys network for biz.
+Just boys' clubs and just an old boys' network for biz, huh?
 
 [00:59:08] Philip Gardiner:  
 That's right. That's all I found it to be.
@@ -550,13 +550,13 @@ It is. It really is disappointing. There must be something more to it. I mean, w
 Well, on that level, yeah. But you know, some of these guys are multi-millionaires, so yeah, you know, work out for yourself whether it's right that people in there, multi-millionaires, are discussing things with people who then turn out to be politicians later on in life?
 
 [01:00:02] Art Bell:  
-That's a good point, Philip. Hold tight; we're at the bottom of the hour. We'll be right back. Philip Gardiner is my guest. I'm Art Bell. My guest is Philip Gardiner. Secret societies-what we're talking about right now-the Holy Vehm was the first one, and then Knights of the Temple. And Knights of the Temple is, in some way, terribly disappointing. The Vehm, he said, would take people out to the woods, pass judgment, and then execute immediately. That one's very serious. I wouldn't fool with that. Knights of the Temple-that's, I guess, not so serious as people imagine. Or perhaps Philip didn't get to all of it. He said basically it's a bunch of millionaires getting together to, I guess, make more money. So I suppose that has worthy aspects to it, even if you have to kiss the whatever. But we'll be back. Listen, we're going to get things like the Da Vinci Code and whether Jesus and Mary married, and questions like that are coming up. So stay right where you are. Okay, we've got some disagreement here, Philip. Here's a couple of them. Larry in Rapid City says, "Sir, I'm a Knights Templar, and I went on up through the degrees. I'm a Christian; would never bow to the devil or a representative of goat's head or anything. We've been around for a thousand years. We are for our Lord Jesus Christ at all times." And Stephen in Juneau, Alaska says, "Dear Art, please don't let uninformed guests like this start bashing the Freemasons with their ridiculous initiation stories." Well, it wasn't initiation of the Freemasons; it was Knights of the Temple in this case. All right.
+That's a good point, Philip. Hold tight; we're at the bottom of the hour. We'll be right back. Philip Gardiner is my guest. I'm Art Bell. My guest is Philip Gardiner. Secret societies - what we're talking about right now - the Holy Vehm was the first one, and then Knights of the Temple. And Knights of the Temple is, in some way, terribly disappointing. The Vehm, he said, would take people out to the woods, pass judgment, and then execute immediately. That one's very serious. I wouldn't fool with that. Knights of the Temple - that's, I guess, not so serious as people imagine. Or perhaps Philip didn't get to all of it. He said basically it's a bunch of millionaires getting together to, I guess, make more money. So I suppose that has worthy aspects to it, even if you have to kiss the whatever. But we'll be back. Listen, we're going to get things like the Da Vinci Code and whether Jesus and Mary married, and questions like that are coming up. So stay right where you are. Okay, we've got some disagreement here, Philip. Here's a couple of them. Larry in Rapid City says, "Sir, I'm a Knights Templar, and I went on up through the degrees. I'm a Christian; would never bow to the devil or a representative of goat's head or anything. We've been around for a thousand years. We are for our Lord Jesus Christ at all times." And Stephen in Juneau, Alaska says, "Dear Art, please don't let uninformed guests like this start bashing the Freemasons with their ridiculous initiation stories." Well, it wasn't initiation of the Freemasons; it was Knights of the Temple in this case. All right.
 
 [01:01:53] Philip Gardiner:  
 Well, it was that was what they called themselves. Yes.
 
 [01:01:56] Art Bell:  
-Uh huh. So
+Uh huh. So -
 
 [01:01:58] Philip Gardiner:  
 There are many.
@@ -643,7 +643,7 @@ That's right. Yeah.
 The Secret of Solomon's Temple Revealed. Can you reveal some of that here?
 
 [01:13:11] Philip Gardiner:  
-Of course. Well, first of all, Gnosis-the word-it's a Greek word, and it's much deeper than the word knowledge. And you know, most people say, "Oh, it means knowledge," but it actually originally means the direct mystical experience of the divine in the self, and that-that's quite a deep statement for one small word. That's the English language, you see. English language fails miserably sometimes. So, Gnosis actually-is quite a deep thing. And so, the mystical experience in itself-that in itself is a really, really deep thing. But how does that relate to the Temple of Solomon? Well, I've spoken to loads and loads of archaeologists and historians, and the only ones that tell me that Solomon's Temple actually existed are the ones that are aligned to either a Christian or a Jewish base. Most of the independent archaeologists that I've spoken to say, well, you know, Philip, there's just no evidence to say that it was ever there. What was what's there is the Temple of Jerusalem. We have no idea if Solomon's Temple was ever there at that period in time. There's just no evidence for it. And so you have to ask yourself: Well, it's been written about. We have exact dimensions. We have the whole story of Solomon and Sheba, and all the other things that go along with it. What does it really mean? And what it really means is exactly what the Gnostics, the early Gnostics, which came out of this stuff, which were derived from the Essene and various other sects, are talking about. And it's a work on the self. It's a method of balance and an ancient psychology, and it really is very, very deep. And you know, for instance, we've got the Gnostic Gospel, the Gospel of Thomas, where Jesus says to people, "For whoever does not know self does not know anything, but whoever knows self already has acquired knowledge about the depth of the universe," and that's deep. That knowledge of the depth of the universe. So they're talking about something extremely deep, and in the book, I basically go along and say, what they're talking about here is the enlightenment experience, is the experience of the inner self when you can call it altered state of consciousness, you can call it many other things, but it's a mystical experience, and it's an experience of total knowledge and total oneness, and that's what everybody who has this experience relates.
+Of course. Well, first of all, Gnosis - the word - it's a Greek word, and it's much deeper than the word knowledge. And you know, most people say, "Oh, it means knowledge," but it actually originally means the direct mystical experience of the divine in the self, and that - that's quite a deep statement for one small word. That's the English language, you see. English language fails miserably sometimes. So, Gnosis actually - is quite a deep thing. And so, the mystical experience in itself - that in itself is a really, really deep thing. But how does that relate to the Temple of Solomon? Well, I've spoken to loads and loads of archaeologists and historians, and the only ones that tell me that Solomon's Temple actually existed are the ones that are aligned to either a Christian or a Jewish base. Most of the independent archaeologists that I've spoken to say, well, you know, Philip, there's just no evidence to say that it was ever there. What was what's there is the Temple of Jerusalem. We have no idea if Solomon's Temple was ever there at that period in time. There's just no evidence for it. And so you have to ask yourself: Well, it's been written about. We have exact dimensions. We have the whole story of Solomon and Sheba, and all the other things that go along with it. What does it really mean? And what it really means is exactly what the Gnostics, the early Gnostics, which came out of this stuff, which were derived from the Essene and various other sects, are talking about. And it's a work on the self. It's a method of balance and an ancient psychology, and it really is very, very deep. And you know, for instance, we've got the Gnostic Gospel, the Gospel of Thomas, where Jesus says to people, "For whoever does not know self does not know anything, but whoever knows self already has acquired knowledge about the depth of the universe," and that's deep. That knowledge of the depth of the universe. So they're talking about something extremely deep, and in the book, I basically go along and say, what they're talking about here is the enlightenment experience, is the experience of the inner self when you can call it altered state of consciousness, you can call it many other things, but it's a mystical experience, and it's an experience of total knowledge and total oneness, and that's what everybody who has this experience relates to.
 
 [01:15:45] Art Bell:  
 Well, actually, Philip, even I've had it. The problem with that experience, Philip, is that while when you're having it, you really do feel as though you know everything. You feel as though you are at one with the universe. But then, after the experience is over, you cannot. At least I was unable to, and other people I've talked to also were unable to relate in any meaningful way that knowledge beyond saying, "You know what? For a minute there, I knew it all. For a minute there, I was connected to the entire cosmos, and I sort of understood everything." But you can't take it beyond that.
@@ -655,7 +655,7 @@ That's right. That's exactly what I put in the book. That is, I have interviewed
 Well, I'm pretty good with words, so if I actually had conscious memory of the experience, Philip. I would absolutely be able to come up with some words to describe it, other than what I did. And I, you know, when I was out of my body, I once had an out-of-body experience, and during that very brief, or at least it seemed extremely brief, period, because I was scared as hell, and I just popped right back into my body. But during the time that I was out, Philip, I was at one with the universe. I knew it all. I knew the answer to everything. But honestly, Philip, I can't go beyond those words in telling you anything meaningful about that experience, other than that it's disappointing.
 
 [01:17:55] Philip Gardiner:  
-Yeah. Well, you know that's exactly what's been told to me a hundred times. It's exactly the same thing, you know. But these
+Yeah. Well, you know that's exactly what's been told to me a hundred times. It's exactly the same thing, you know. But these -
 
 [01:18:05] Art Bell:  
 Well, then is it? How do we know then, Philip, that it is a real, meaningful experience at all, not just some chemical thing that happened in your brain?
@@ -673,10 +673,10 @@ Yeah, exactly, and that's the beauty of it because now we have a new explanation
 That's right.
 
 [01:19:47] Philip Gardiner:  
-And we can talk more about that later on.
+And we can talk a lot more about that later on.
 
 [01:19:51] Art Bell:  
-Yeah. Okay, Philip, hold tight for a moment. That music means we're about to take a break. This is all very interesting. First time I've ever heard anybody refer to that disconnect with consciousness as quantum entanglement. But one never knows, does one? I'm Art Bell from Manila in the Philippines. This is Coast to Coast AM. Howdy, everybody! No matter where you are, good to have you along for the ride, and this is an unusual one. It's a very different one for me. I'm more locked into the sciences, sort of hard science, than I am this sort of thing. But I've always been fascinated by it. These secret societies, these unusual organizations that are said to be-I've always, frankly, been somewhat in doubt about them. But I guess they exist. If the Vehm exist, and the Knights of the Temple, and the rest of it, I've just never really looked into much of this. In a moment, we're going to look at the Da Vinci Code. I would assume by now most of you have seen that, and I ask whether Jesus and Mary really did marry. With my guest Philip Gardiner, stay right where you are. All right, back now to Philip Gardiner. Philip, Heidi in Daytona Beach, Florida, referring to the Knights of the Temple, says, "Isn't it possible that they staged an artificial front to fool Philip, since they full well knew, you know, what his intent was from the beginning?"
+Yeah. Okay, Philip, hold tight for a moment. That music means we're about to take a break. This is all very interesting. First time I've ever heard anybody refer to that disconnect with consciousness as quantum entanglement. But one never knows, does one? I'm Art Bell from Manila in the Philippines. This is Coast to Coast AM. Howdy, everybody! No matter where you are, good to have you along for the ride, and this is an unusual one. It's a very different one for me. I'm more locked into the sciences, sort of hard science, than I am this sort of thing. But I've always been fascinated by it. These secret societies, these unusual organizations that are said to be - I've always, frankly, been somewhat in doubt about them. But I guess they exist. If the Vehm exist, and the Knights of the Temple, and the rest of it, I've just never really looked into much of this. In a moment, we're going to look at the Da Vinci Code. I would assume by now most of you have seen that, and I ask whether Jesus and Mary really did marry. With my guest Philip Gardiner, stay right where you are. All right, back now to Philip Gardiner. Philip, Heidi in Daytona Beach, Florida, referring to the Knights of the Temple, says, "Isn't it possible that they staged an artificial front to fool Philip, since they full well knew, you know, what his intent was from the beginning?"
 
 [01:21:37] Philip Gardiner:  
 Oh, anything's possible. They have to do it thirteen times a year, though.
@@ -709,7 +709,7 @@ I don't actually see personally much evidence for them being the people that we'
 Oh, really? In literal form like that?
 
 [01:22:46] Philip Gardiner:  
-No, because, like I say, there Jesus is based upon so many ancient myths, including solar deities, that it's difficult for me to actually pin him down as a natural, real person in all of that.
+No, because, like I say, there Jesus is based upon so many ancient myths, including solar deities, that it's difficult for me to actually pin him down as an actual, real person in all of that.
 
 [01:23:04] Art Bell:  
 No kidding. All right. It says it said in your bio the one I read that you're the author of Proof: Does God Exist? Okay, fine. Let's go into that a little bit. It sounds as though you feel as though he may not exist. Is that sort of where your book goes?
@@ -736,7 +736,7 @@ Ah, not the god of any particular religion. All right. Is there any reasoning be
 Well, they kind of reached it because they said, well, there must be something because we've no answer for how it all began, and many of them already had their own perception that there was a kind of universal mind anyway, and so you know the feeling came back from most of them is that the name God needs changing to something else, but they certainly didn't see God as being you know a bearded guy on a cloud,
 
 [01:24:41] Art Bell:  
-Bearded guy on a cloud. Well, maybe not, but they came up with the conclusion that there is a creator. A creator is that the way to put it?
+Bearded guy on a cloud. Well, maybe not, but they came up with the conclusion that there is a creator. A creator - is that the way to put it?
 
 [01:24:51] Philip Gardiner:  
 Well, or an intelligence, yeah. But I mean, you know, some their answer was that something must have created it.
@@ -745,13 +745,13 @@ Well, or an intelligence, yeah. But I mean, you know, some their answer was that
 And what was the compelling evidence that you feel caused them to vote that way?
 
 [01:25:07] Philip Gardiner:  
-I don't know. I think it was probably accumulation. They just didn't see enough evidence to say there wasn't really. You know, their underlying belief systems or whatever it was from their own backgrounds just stated that there must be something that started it, and whether that's because we're a being that has a beginning and an end, and therefore we cannot see something that goes on forever, we cannot perceive that. I don't know, but their perception.
+I don't know. I think it was probably accumulation. They just didn't see enough evidence to say that there wasn't really. You know, their underlying belief systems or whatever it was from their own backgrounds just stated that there must be something that started it, and whether that's because we're a being that has a beginning and an end, and therefore we cannot see something that goes on forever, we cannot perceive that. I don't know, but their perception.
 
 [01:25:34] Art Bell:  
-And then something about the most powerful society revealed the world's most powerful society revealed the Shining Ones. Who are the Shining Ones? Are they real, or do they just a bunch of millionaires helping each other?
+And then something about the most powerful society revealed - The World's Most Powerful Society Revealed, The Shining Ones. Who are the Shining Ones? Are they real, or do they just a bunch of millionaires helping each other?
 
 [01:25:47] Philip Gardiner:  
-Well, the Shining Ones has just been released. Actually, been rewritten by me and Gary. And what we do is we point out this enlightenment experience, basically the shining, which gives us the term, which gave they gave themselves the term the Shining Ones, way back in Mesopotamia. So it's a very very ancient thing, and that concept of the Enlightenment has fed forward in time into the different religions, and has been the progenitor of those religions.
+Well, The Shining Ones has just been released. Actually, been rewritten by me and Gary. And what we do is we point out this enlightenment experience, basically the shining, which gives us the term, which gave they gave themselves the term the Shining Ones, way back in Mesopotamia. So it's a very very ancient thing, and that concept of the Enlightenment has fed forward in time into the different religions, and has been the progenitor of those religions.
 
 [01:26:21] Art Bell:  
 And again, that experience that we talked about a little while ago, yes.
@@ -787,7 +787,7 @@ Apart from everything that I've already said?
 Yes.
 
 [01:27:40] Philip Gardiner:  
-Well, what more do you want to know? I mean, you know, we've discovered that the, in ancient times, there was a serpent cult all over the world. That, to me, is-I think-that's profound because, and I'm not the first to discover it, but I'm the first one to actually come out and say it without any bias. In Victorian times, several historians actually discovered it, but unfortunately, they were their mouths were closed in many different ways, and so the history books that they wrote were very Christianised. So you have to be careful with what they say and believing what they say. So we're not-I'm not the first-and I, you know, got backing from many historians who say, well, yeah, there are everywhere. You go to Crete, you've got the Minoan serpent cult there. You go to Egypt, and you've got this uraeus serpent coming out of the brow, and it's worshipped all over the place, from South America to even Australia. So, the serpent is a really, really important figure in all of this.
+Well, what more do you want to know? I mean, you know, we've discovered that the, in ancient times, there was a serpent cult all over the world. That, to me, is - I think - that's profound because, and I'm not the first to discover it, but I'm the first one to actually come out and say it without any bias. In Victorian times, several historians actually discovered it, but unfortunately, they were their mouths were closed in many different ways, and so the history books that they wrote were very Christianised. So you have to be careful with what they say and believing what they say. So we're not - I'm not the first - and I, you know, got backing from many historians who say, well, yeah, there are everywhere. You go to Crete, you've got the Minoan serpent cult there. You go to Egypt, and you've got this uraeus serpent coming out of the brow, and it's worshipped all over the place, from South America to even Australia. So, the serpent is a really, really important figure in all of this.
 
 [01:28:42] Art Bell:  
 And you believe that the value of serpent venom or serpents in general is very close now to being confirmed by modern science?
@@ -796,25 +796,25 @@ And you believe that the value of serpent venom or serpents in general is very c
 Oh yeah, absolutely. I think it's beyond all doubt that it's been confirmed. There's no doubt about that. That it's been confirmed. It's just what the extent of that is. How you know what? How long will that make you? How much longer will make you live? Well, you know, at the end of the day, boosting your immune system stops you catching things. That's the point. You know, if you catch a disease, chances are you know you'll shorten your life, and so boosting the immune system helps you fight off all the things which deplete the human body. So actually, pinning down well, it will make you live 25 years longer. Is it's impossible, but it's actual fact that it does boost the immune system.
 
 [01:29:33] Art Bell:  
-I guess you've got a DVD and a book, Secrets of the Serpent. So it's not just a book. Insert the Sacred Path, Secrets of the Serpent. Is that correct?
+I guess you've got a DVD and a book, Secrets of the Serpent. So it's not just a book. In Search of the Sacred Past, Secrets of the Serpent. Is that correct?
 
 [01:29:42] Philip Gardiner:  
-Yeah, there's actually for the Gnosis that's just come out. There's a DVD that's come out with that as well, which is just getting rave reviews amazingly from everybody, which is great. And we've got some really big American bands on there, like Marcy Playground as well, playing music on it, which and it's really come together, fantastic. It really has, and Secrets of the Serpent. Just to basically reiterate all of this to people and to say, look, go through all this serpent information all around the world, and what it relates to, and so there's a book and DVD of that as well. Yeah, so
+Yeah, there's actually for the Gnosis that's just come out. There's a DVD that's come out with that as well, which is just getting rave reviews amazingly from everybody, which is great. And we've got some really big American bands on there, like Marcy Playground as well, playing music on it, which and it's really come together, fantastic. It really has, and Secrets of the Serpent. Just to basically reiterate all of this to people and to say, look, go through all this serpent information all around the world, and what it relates to, and so there's a book and DVD of that as well. Yeah, so -
 
 [01:30:18] Art Bell:  
 Okay. Have you yourself, Philip, come to the conclusion that there is no religion, you know, organized religion presently on Earth that is specifically correct? That there probably is a God, as your jury suggested, looking at the evidence, or some sort of overall organization or intelligence behind our being, but no specific religion. Has that come to be your personal belief?
 
 [01:30:48] Philip Gardiner:  
-Do you know? I don't really - belief. Belief is a word that I really am strongly against because it means to believe. So the only thing I really believe in is my wife and my kids. And I have opinions, so that can alter according to evidence, just like you. You know, I'm I go to the scientists and say, "What do you think?" And so my opinion at the moment is I don't think that any of the religions that I know about on this planet are right. No, I don't believe that at all. Or I don't. I'm not of the opinion that any of them are correct at all.
+Do you know what? I don't really - belief. Belief is a word that I really am strongly against because it means to believe. So the only thing I really believe in is my wife and my kids. And I have opinions, so that can alter according to evidence, just like you. You know, I'm I go to the scientists and say, "What do you think?" And so my opinion at the moment is I don't think that any of the religions that I know about on this planet are right. No, I don't believe that at all. Or I don't. I'm not of the opinion that any of them are correct at all.
 
 [01:31:21] Art Bell:  
 No. Okay. So can you say you've gone to scientists? So what scientists have you gone to, and what have they said?
 
 [01:31:31] Philip Gardiner:  
-Well, we went to scientists for the Serpent Grail, here in America. I can't remember the names, and I do apologise. This is very late for me, and I've been travelling twenty-four hours to get to California as well. But I can't remember the names of the people. But it's all in the Serpent Grail. We outline what -
+Well, we went to scientists for the Serpent Grail, here in America. I can't remember the names, and I do apologise. This is very late for me, and I've been travelling 24 hours to get to California as well. But I can't remember the names of the people. But it's all in the Serpent Grail. We outline what the science is.
 
 [01:31:49] Art Bell:  
-All in the book, as it were. Okay, so you've been travelling twenty-four hours. You just landed from Great Britain, or what?
+All in the book, as it were. Okay, so you've been travelling 24 hours. You just landed from Great Britain, or what?
 
 [01:31:55] Philip Gardiner:  
 No, I landed - I landed a day ago, but I really haven't caught up yet. Do you know what I mean? I'm completely jet-lagged. It took twenty-four hours.
@@ -871,7 +871,7 @@ That's great.
 All right. Well, listen, Philip. It has been great having you here. I think that I've got a pretty good idea of what it is that you're talking about now, and I hope you do well with your publications. You've got, let's see, your book, The Serpent Grail, is that the latest?
 
 [01:36:04] Philip Gardiner:  
-No, the latest actually, Gnosis that's come out yesterday.
+No, the latest actually, Gnosis. That's come out yesterday.
 
 [01:36:07] Art Bell:  
 Gnosis, I'm sorry.
@@ -895,16 +895,16 @@ This is from a Gnostic society, and that you know, to basically ask for peer pre
 Sure, go ahead.
 
 [01:36:47] Philip Gardiner:  
-They said, "Gnosis is a refreshing creation of true spiritual teaching, as well as being a damn good read. Gardiner possesses that rare ability to weave history, mythology, and spiritual tradition into writing that is both understandable and enjoyable." And that was exactly what I was trying to do-to make it understandable for ordinary people.
+They said, "Gnosis is a refreshing creation of true spiritual teaching, as well as being a damn good read. Gardiner possesses that rare ability to weave history, mythology, and spiritual tradition into writing that is both understandable and enjoyable." And that was exactly what I was trying to do - to make it understandable for ordinary people.
 
 [01:37:08] Art Bell:  
 Who wrote the review?
 
 [01:37:10] Philip Gardiner:  
-I don't have his name. It just-it's the Gnostics website, `www.gnostics.com`.
+I don't have his name. It just - it's the Gnostics website, `www.gnostics.com`.
 
 [01:37:15] Art Bell:  
-Okay. All right. Well, you've absolutely given me-and I think the audience-something to think about here, particularly with this quantum entanglement. You know, that may be exactly what it is.
+Okay. All right. Well, you've absolutely given me - and I think the audience - something to think about here, particularly with this quantum entanglement. You know, that may be exactly what it is.
 
 [01:37:27] Philip Gardiner:  
 Yeah. It's a fusion, isn't it? You know, that's what we're talking about.
@@ -931,16 +931,16 @@ Probably.
 All right, Philip. Thank you very, very much for being here this night. You have a good night, and we'll get together again someday. How about that?
 
 [01:39:13] Philip Gardiner:  
-That would be marvelous. Thank you very much.
+That would be marvelous, Art. Thank you very much.
 
 [01:39:16] Art Bell:  
 All right. Good night, Philip.
 
 [01:39:17] Philip Gardiner:  
-Bye bye.
+Bye-bye.
 
 [01:39:18] Art Bell:  
-Very best to you as well. All right. We're going to take the time with the balance of the program this night, I think, and go to open lines. How about that, folks? So that means anything you want to talk about at all, anything that pops into your mind that you think the rest of the world-and it literally is the rest of the world-listening would be interested in. We're open for it. Open lines are always fun. I absolutely enjoy them because you never know what you're going to get. From Manila in the Philippines, 7,107 islands strong. I'm Art Bell, and this is Coast to Coast AM. Hey, everybody! It's open lines. Anything goes. Anything you want to talk about is fair game. That's been the basis of this program actually since it really began. We used to do almost all open lines. I don't know how many of you are listeners and can remember that long ago, but it was actually built on open lines, and guests at that time were a rarity. So that's exactly what we're going to do right now. So if you have something that you think the rest of the world-and it virtually is just about that-the rest of the world would be interested in, here we are. All right, open lines it is. Let's rock. Wildcard line. You are on the air. Hello.
+Very best to you as well. All right. We're going to take the time with the balance of the program this night, I think, and go to open lines. How about that, folks? So that means anything you want to talk about at all, anything that pops into your mind that you think the rest of the world - and it literally is the rest of the world - listening would be interested in. We're open for it. Open lines are always fun. I absolutely enjoy them because you never know what you're going to get. From Manila in the Philippines, 7,107 islands strong. I'm Art Bell, and this is Coast to Coast AM. Hey, everybody! It's open lines. Anything goes. Anything you want to talk about is fair game. That's been the basis of this program actually since it really began. We used to do almost all open lines. I don't know how many of you are listeners and can remember that long ago, but it was actually built on open lines, and guests at that time were a rarity. So that's exactly what we're going to do right now. So if you have something that you think the rest of the world - and it virtually is just about that - the rest of the world would be interested in, here we are. All right, open lines it is. Let's rock. Wildcard line. You are on the air. Hello.
 
 [01:40:54] Caller 9 (George):  
 Hi, I'm just George from Fostoria, Ohio.
@@ -988,7 +988,7 @@ Doesn't that make them aliens as opposed to angels?
 Well, they might be aliens, but they tell me they're angels. They say they have wings. They don't use any food, but they use oxygen. And they're from the bottom star in the constellation at the top of the Pleiades. And I did look at the Pleiades constellation, and I pointed to each star, and the one that and they are as tall as a door.
 
 [01:44:16] Art Bell:  
-Okay, let's try this. What questions did you ask that they answered? And
+Okay, let's try this. What questions did you ask that they answered? And -
 
 [01:44:21] Caller 10 (Ronnie):  
 Okay, I asked how large are you, and they said I said are you as tall as a door?
@@ -1024,10 +1024,10 @@ And have they done? Have they really done that?
 Yes, they find things for me. They guide me. If I'm lost, I can't get lost.
 
 [01:46:34] Art Bell:  
-Okay, well you can't beat that. Thank you very very very much for the call, and that does bring up something kind of interesting. What to us would be the difference between an angel and an alien? Not very much, really. If you consider an angel and an alien, both would appear to us as magic or as what's right word, ethereal beings of some sort. And I don't know that as humans, with no frame of reference whatsoever, that we would have the ability to delineate between an angel and an alien. Particularly when they said, in essence, that they were both, right? West of the Rockies, you're on the air. Hello.
+Okay, well you can't beat that. Thank you very, very, very much for the call, and that does bring up something kind of interesting. What to us would be the difference between an angel and an alien? Not very much, really. If you consider an angel and an alien, both would appear to us as magic or as what's right word, ethereal beings of some sort. And I don't know that as humans, with no frame of reference whatsoever, that we would have the ability to delineate between an angel and an alien. Particularly when they said, in essence, that they were both, right? West of the Rockies, you're on the air. Hello.
 
 [01:47:19] Caller 11 (Spencer):  
-How you doing, Art, this evening?
+How are you doing, Art, this evening?
 
 [01:47:21] Art Bell:  
 I'm all right, sir.
@@ -1057,7 +1057,7 @@ What, in the second coming?
 That we will this generation will get to see the second coming? How can you know that? No man is to know, right?
 
 [01:48:55] Caller 11 (Spencer):  
-Number one. Like I said, I had a visitation from the Sacred Heart of Jesus Christ in 1990. I was told that this was the generation that was coming. The Blessed Virgin Mary that has been appearing in Medjugorje, Herzegovina, for the last 25 years, just in the last two and a half months, have given messages to the world saying that her son is about to return, and this is the generation that will see him. And out of 25 years, she's never made that statement before. I am here to tell you and your listeners that the Son of God exists, that God exists, the Sacred Heart of Jesus Christ exists, and the Holy Spirit exists, and what the Son of God told me that he wanted me to tell the world is that he says, "Do not be unprepared when I come," and he is coming soon. And He said that in my Father's house there are many mansions, and I'm going to prepare a place for a prepared people in one of those mansions. And I tell you, Art, the Son of God exists, and he comes this time as the Lion with the authority from the Father to avenge the spilling of his blood. And people should not believe the story that this gentleman was saying. Now I've seen.
+Number one. Like I said, I had a visitation from the Sacred Heart of Jesus Christ in 1990. I was told that this was the generation that was coming. The Blessed Virgin Mary that has been appearing in Medjugorje, Herzegovina, for the last 25 years, just in the last two and a half months, have given messages to the world saying that her son is about to return, and this is the generation that will see him. And out of 25 years, she's never made that statement before. I am here to tell you and your listeners that the Son of God exists, that God exists, the Sacred Heart of Jesus Christ exists, and the Holy Spirit exists, and what the Son of God told me that he wanted me to tell the world is that he says, "Do not be unprepared when I come," and he is coming soon. And He said that in my Father's house there are many mansions, and I'm going to prepare a place for a prepared people in one of those mansions. And I tell you, Art, the Son of God exists, and he comes this time as the Lion with the authority from the Father to avenge the spilling of his blood. And people should not believe the story that this gentleman was saying. Now I've seen people.
 
 [01:50:10] Art Bell:  
 All right, right, Spencer. I'm going to have to hold it there, but I appreciate your call, and I'm kind of with you on a number of counts. Number one, I tend to believe that, and I've done an awful lot of study myself. I tend to believe that Jesus was in fact, a real being, in fact, walked on Earth as described. I do believe that. However, I have some questions about this fiery judgment, and see, how can I put this? I guess I can only use my only my own frame of reference. When we're young, we're kind of stupid. Wisdom comes with age. It really does come with age, and I wonder how a God coming back with that kind of fiery judgment that He talked about could judge an eighteen-year-old, a twenty-year-old, a twenty-five-year-old the same way he could judge a fifty-year-old or a sixty-year-old, somebody who had been around long enough to begin to collect some wisdom and straighten out their life. Many people are not given the opportunity to do that, so there could not be a single frame of reference for a judgment of the kind he talked about. Or maybe there could. I, I'm not that godlike, so I don't really know. Wildcard line, you're on the air. Hello.
@@ -1093,13 +1093,13 @@ Okay, walk-in experience is when you have a very traumatic experience in your li
 Yeah. No, it's interesting. I guess my question about that has always been and is now. Let's say you have a the fortunate people who have had NDEs, as you mentioned. When you have a near death experience, you frequently have a life, a complete life review. And as you point out, people coming out of that are frequently completely different people. They are suddenly looking at their own life. They're suddenly contemplating God and contemplating doing the righteous thing. And here's what I've always wondered about, sir. It's what about all the millions of people who are not given this opportunity for life review and for changing their life for the better? What about all of those people? They're in the majority, right?
 
 [01:53:13] Caller 12:  
-Not particularly. You
+Not particularly. You -
 
 [01:53:16] Art Bell:  
-Yes, they are more more people.
+Yes, they are. More people -
 
 [01:53:18] Caller 12:  
-Life experience. This the experience is totally different. Like you've lived before, okay, and you assume through agreement to change places with someone, and from that experience forward, you realize who you are and who you have been in the past life.
+Life experience. This - the experience is totally different. Like you've lived before, okay, and you assume through agreement to change places with someone, and from that experience forward, you realize who you are and who you have been in the past life.
 
 [01:53:49] Art Bell:  
 Well, you're losing me a little bit now. You said NDE. Now more people than not have not had NDEs.
@@ -1117,7 +1117,7 @@ It's basically it's fulfilling what you were in a past life,
 Reincarnation. Life review?
 
 [01:54:53] Caller 12:  
-Yes, it is, but it's a review of the past life that you lived. You understand?
+Yes, it is, but it's a review of the past life that you lived. Do you understand that?
 
 [01:55:01] Art Bell:  
 Yes, I do. I understand. I understand the concepts of reincarnation.
@@ -1156,7 +1156,7 @@ All right. Was the Big Bang, as science describes it, something that was that ca
 The Big Bang didn't occur as science describes it. What occurred is science has come to a point where they've been.
 
 [01:59:03] Art Bell:  
-But listen to me, Chris. Hold on. During the break, I'm going to bring you back. This is Coast to Coast AM. Fear of the Reaper. Maybe that's it. Randy in Pittsburg, California. Fast blast me the following: "Hey Art, if we were able to remember all of our past lives, that would mean that we'd remember all of our past deaths as well. That alone is a good enough reason for us not to remember every detail. That's what the subconscious is for." Good thinking, Randy. That may be the answer, indeed, to reincarnation and why we don't remember. Back in a moment. All right, this experience that we've been talking about-kundalini, NDE, whether it's an out-of-body experience, whatever it is-this all-knowing, joyous, incredible experience that we can describe pretty much all of us in that way, but then never in any detail to answer questions. Chris, who was my caller, says he can answer questions, and so I popped the big one at him. What about the Big Bang? Was the hand of God involved in the Big Bang, Chris?
+But listen to me, Chris. Hold on. During the break, I'm going to bring you back. This is Coast to Coast AM. Fear of the Reaper. Maybe that's it. Randy in Pittsburg, California. Fast blast me the following: "Hey Art, if we were able to remember all of our past lives, that would mean that we'd remember all of our past deaths as well. That alone is a good enough reason for us not to remember every detail. That's what the subconscious is for." Good thinking, Randy. That may be the answer, indeed, to reincarnation and why we don't remember. Back in a moment. All right, this experience that we've been talking about-kundalini, NDE, whether it's an out-of-body experience, whatever it is - this all-knowing, joyous, incredible experience that we can describe pretty much all of us in that way, but then never in any detail to answer questions. Chris, who was my caller, says he can answer questions, and so I popped the big one at him. What about the Big Bang? Was the hand of God involved in the Big Bang, Chris?
 
 [02:00:25] Caller 13 (Chris):  
 Am I coming through?
@@ -1183,13 +1183,13 @@ The deal is that no, yes, yes. The all that is God did create the universe. It w
 All right. All right. Let's jump over to public safety issues.
 
 [02:02:01] Caller 13 (Chris):  
-Very good. Very good. Okay, with the kundalini, it can be triggered by a lot of different things. Extensive drug use can trigger it. Yoga breathing, yoga posturing can trigger it. Extreme Trauma to the lower part of the body, the tailbone, the lower spine, like a comminuted fracture of the spine, can trigger it. Extreme moments of emotional depression can trigger it. And what will typically happen is, as the energy comes up, it goes right up the spine and it invigorates or infuses specific areas along the spine. You've heard of a chakra.
+Very good. Very good. Okay, with the kundalini, it can be triggered by a lot of different things. Extensive drug use can trigger it. Yoga breathing, yoga posturing can trigger it. Extreme Trauma to the lower part of the body, the tailbone, the lower spine, like a comminuted fracture of the spine, can trigger it. Extreme moments of emotional depression can trigger it. And what will typically happen is, as the energy comes up, it goes right up the spine and it invigorates or infuses specific areas along the spine. You've heard of a chakra?
 
 [02:02:44] Art Bell:  
-Now I certainly have. All right, Chris. You know, but what you're describing there sounds an awful lot like a chemical experience of some sort. In other words, your body
+Now I certainly have. All right, Chris. You know, but what you're describing there sounds an awful lot like a chemical experience of some sort. In other words, your body -
 
 [02:02:53] Caller 13 (Chris):  
-A chemical experience can also trigger it.
+Well, what I'm saying is a chemical experience can also trigger it.
 
 [02:02:57] Art Bell:  
 Yeah, exactly.
@@ -1198,13 +1198,13 @@ Yeah, exactly.
 Okay, there are multiple triggering platforms for the Kundalini. Okay, what you're describing in your out of body experience sensations is the type of activation to awakening that occurs when a person does it on purpose. Okay, and yes, as the energy comes up and it flowers at the top of the seventh chakra, you become at one with everything. You become at one with the All That Is. You become at one with God. If you're a follower of Christianity, you will see Christ, and Christ does exist. If you're a follower of Buddhism, you'll see Buddha or Allah, you'll see Allah. All these religious figures do exist.
 
 [02:03:48] Art Bell:  
-Oh, okay,
+Oh, okay.
 
 [02:03:49] Caller 13 (Chris):  
-They do exist. You will be drawn to them. Okay, so that does happen. It doesn't happen twenty-four-seven. It happens on the initial activation point when the energy reaches the top of your head at the fontanel. Okay, it expands and it feels like there's electricity running through the first dermal layer of your skin. It feels like electric insects that are just swirling around your head. Your body is engulfed in a huge wave of tingles and.
+They do exist. You will be drawn to them. Okay, so that does happen. It doesn't happen twenty-four-seven. It happens on the initial activation point when the energy reaches the top of your head at the fontanel. Okay, it expands and it feels like there's electricity running through the first dermal layer of your skin. It feels like electric insects that are just swirling around your head. Your body is engulfed in a huge wave of tingles and -
 
 [02:04:21] Art Bell:  
-Yeah, that's a yeah perfect description, Chris. That's exactly what I experienced.
+Yeah, that's a - yeah, perfect description, Chris. That's exactly what I experienced.
 
 [02:04:26] Caller 13 (Chris):  
 Well, okay, well, people who have out-of-body experiences are prone to having a kundalini experience if they choose to pursue it. When I teach, you know, I encourage people to have out of body experiences, and there are certain techniques that you can use to get yourself out of body as well. But with the kundalini and public safety issues, if you're doing drugs or if you're experimenting with the kundalini and not knowing what you're doing, you can really really get yourself in a lot of trouble very quickly. It has
@@ -1252,13 +1252,13 @@ You said you were having a lot of trouble. What kind of trouble?
 Just well, just with religion and
 
 [02:10:24] Art Bell:  
-Only with religion. I mean, what made you suddenly go from studying religion and possibly even being part of it to having trouble, there must been something in your life that happened.
+Only with religion. I mean, what made you suddenly go from studying religion and possibly even being part of it to having trouble, there must have been something in your life that happened.
 
 [02:10:34] Caller 14 (Colin):  
 Well, no, at the seminary there was separate things that happened. That with the Catholic Church, when I can tell you that the scandal did not surprise me one bit. And so that
 
 [02:10:45] Art Bell:  
-Okay, yep. All right. I'm going to hold it there. I so something obviously that was disturbing to him that shouldn't have happened in the seminary occurred. Well, something like that. Or as most of you know, I think some time ago I lost my wife. And there's a moment where you're tempted to be angry with God for something like that, but in the end, you it didn't turn out that way for me. I guess it could have, but I didn't get angry at God because I don't know His ways and I don't know what's meant to be and what is not meant to be and what God has done and where God really does have His hand involved and I loosely use the name God. I was just in China where Buddhism and Taoism are the two major religions. It was very interesting. Our guide, the guide who was taking us around Hong Kong, said that during the week he's a Buddhist and during the weekend he's a Taoist. For those of you familiar with the religion, you might get a kick out of that. Let's go the international line and say hello there. You're on the air.
+Okay, yep. All right. I'm going to hold it there. I so something obviously that was disturbing to him that shouldn't have happened in the seminary occurred. Well, something like that. Or as most of you know, I think some time ago I lost my wife. And there's a moment where you're tempted to be angry with God for something like that, but in the end, you it didn't turn out that way for me. I guess it could have, but I didn't get angry at God because I don't know His ways and I don't know what's meant to be and what is not meant to be and what God has done and where God really does have His hand involved and I loosely use the name God. I was just in China where Buddhism and Taoism are the two major religions. It was very interesting. Our guide, the guide who was taking us around Hong Kong, said that during the week he's a Buddhist and during the weekend he's a Taoist. For those of you familiar with the religion, you might get a kick out of that. Let's go to the international line and say hello there. You're on the air.
 
 [02:11:57] Caller 15:  
 Hey, Art. How's it going?
@@ -1267,7 +1267,7 @@ Hey, Art. How's it going?
 Very well, sir. Welcome.
 
 [02:12:00] Caller 15:  
-Very, very good. Now, my experience-I had an experience a couple weeks ago. It wasn't out of body experience, but I don't know how to exactly explain it. Maybe it was a devil or an evil spirit that I saw. But I was sleeping in bed with my girlfriend, and all of a sudden, I had this feeling where I couldn't breathe. And I opened my eyes, and I was being choked. But I felt like I was being choked, and there was a woman in my room, like physically choking me, sitting on my chest, and I couldn't breathe. And I didn't know what to do. And I and this experience, Art, seriously, it's been about a week and a half, almost two weeks now, since the experience, and I can't sleep at night. I don't know what to do.
+Very, very good. Now, my experience - I had an experience a couple weeks ago. It wasn't out of body experience, but I don't know how to exactly explain it. Maybe it was a devil or an evil spirit that I saw. But I was sleeping in bed with my girlfriend, and all of a sudden, I had this feeling where I couldn't breathe. And I opened my eyes, and I was being choked. But I felt like I was being choked, and there was a woman in my room, like physically choking me, sitting on my chest, and I couldn't breathe. And I didn't know what to do. And I and this experience, Art, seriously, it's been about a week and a half, almost two weeks now, since the experience, and I can't sleep at night. I don't know what to do.
 
 [02:12:50] Art Bell:  
 Well, what happened? I mean, obviously, your girlfriend was there while this choking thing was going on. Did she wake up and notice?
@@ -1279,7 +1279,7 @@ I was physically being choked, and I thought it was over for me, Art.
 I understand. I'm asking you whether your girlfriend, sleeping next to you, noticed all this commotion.
 
 [02:13:08] Caller 15:  
-She didn't notice till after. After I thought I was going to die. I thought I was going to die that night, Art. I was feeling so this feeling of panic came over me, and I just kind of let go, and right then, it was gone, and I let out a scream, a yell, and my girlfriend woke up, and she was laying next to me, and she was like, "What's wrong?" Trying to console me at the time, and she turned on the lights, and I had physical like grab marks on my neck. I don't know exactly how they weren't like fingerprints, but they were like I don't know some like marks on my neck. But something was actually choking me, or pressing against my neck hard. And my girlfriend was really freaked out too. She did she didn't know what was going on. She thought I was having a bad dream, but this was no dream, Art.
+She didn't notice till after. After I thought I was going to die. I thought I was going to die that night, Art. I was feeling so - this feeling of panic came over me, and I just kind of let go, and right then, it was gone, and I let out a scream, a yell, and my girlfriend woke up, and she was laying next to me, and she was like, "What's wrong?" Trying to console me at the time, and she turned on the lights, and I had physical like grab marks on my neck. I don't know exactly how - they weren't like fingerprints, but they were like I don't know some like marks on my neck. But something was actually choking me, or pressing against my neck hard. And my girlfriend was really freaked out too. She did she didn't know what was going on. She thought I was having a bad dream, but this was no dream, Art.
 
 [02:14:04] Art Bell:  
 Listen, buddy, I'm with you. Had that happened to me, I would have no idea what to do. What would bother me? I mean, we would all attribute something like that to a bad dream until perhaps we looked in the mirror and saw the choke marks. Then what? Then what do you think? I have no idea. I have no idea at all. But I would share with you the difficulty in sleeping after that. No question about it. East of the Rockies, you're on the air. Hello.
@@ -1306,7 +1306,7 @@ Whatever you imagine is the answer.
 Right.
 
 [02:15:20] Art Bell:  
-Okay. Well, that may be. And thinking back on it, I was so surprised when it happened to me, and I was so shocked, and I was so completely asking a question would have been the furthest thing from my mind. But I was in this place where, gee, as I explained, it's so inadequate. The words are so inadequate. I during that instant, I knew it all. I had access to every bit of information that's available on the face of the earth and even beyond, I just knew it all. I was in this wondrous place, this magical place, this joyous place, and I just don't have words that go beyond that. But I do recall I did not consciously ask a question. In fact, I was so scared-no, that's not the right word-I was so shocked that I just returned to my body right away. There are others who have ventured forth beyond that. Wildcard line. You're on the air.
+Okay. Well, that may be. And thinking back on it, I was so surprised when it happened to me, and I was so shocked, and I was so completely asking a question would have been the furthest thing from my mind. But I was in this place where, gee, as I explained, it's so inadequate. The words are so inadequate. I during that instant, I knew it all. I had access to every bit of information that's available on the face of the earth and even beyond, I just knew it all. I was in this wondrous place, this magical place, this joyous place, and I just don't have words that go beyond that. But I do recall I did not consciously ask a question. In fact, I was so scared - no, that's not the right word - I was so shocked that I just returned to my body right away. There are others who have ventured forth beyond that. Wildcard line. You're on the air.
 
 [02:16:14] Caller 17 (Kenny):  
 Is this me?
@@ -1321,7 +1321,7 @@ Oh, great. How are you doing?
 Just fine.
 
 [02:16:20] Caller 17 (Kenny):  
-Good. You know, your guest was hitting on something that I've dealt with pretty much all my life, and Is that, from my perspective, he was dealing with the fact that we live in a system, and a society, in a world where we're constantly in conflict and aggression. And I've noticed that even on your show, and you mentioned it tonight, and on Mr. Noory's show also, he has mentioned it that we are a warrior species.
+Good. You know, your guest was hitting on something that I've dealt with pretty much all my life, and that is that, from my perspective, he was dealing with the fact that we live in a system, and a society, in a world where we're constantly in conflict and aggression. And I've noticed that even on your show, and you mentioned it tonight, and on Mr. Noory's show also, he has mentioned it that we are a warrior species.
 
 [02:16:59] Art Bell:  
 We absolutely are.
@@ -1375,7 +1375,7 @@ Yes, sir. I, me and my bud, we used to steal our parents' pipes and cigars, and 
 Yeah. Somehow, I see you crawling across the rug as a rug rat with a pipe in your mouth. Now, come on.
 
 [02:22:30] Caller 18 (Michael):  
-Was just hoping you could, you know, just shed some light for everyone. You know what I mean?
+So anyway, sir, I was just hoping you could, you know, just shed some light for everyone. You know what I mean?
 
 [02:22:36] Art Bell:  
 Well, pretty much because it's a nasty, rotten habit, and I have it, and it's real hard to kick, and I'm trying.
@@ -1399,7 +1399,7 @@ You just roll your. So I would recommend checking it out. You know, I mean, it m
 Well, I do have access to Oriental stuff, so we'll see.
 
 [02:23:18] Caller 18 (Michael):  
-Yeah, I mean, you know, just the luck with whatever you do, and I hope you don't, you know, give it another go is what I would recommend.
+Yeah, I mean, you know, just best of luck with whatever you do, and I hope you don't, you know, give it another go is what I would recommend.
 
 [02:23:25] Art Bell:  
 All right, thank you. Well, you have to keep doing it. A lot of people who have successfully quit smoking have had to try several times. As I've mentioned, I've cut down to about a tenth of what I was smoking. The one place that I'm having the most difficulty quitting is right here on the air. I connect smoking bone and the radio bone are absolutely totally connected. I mean, absolutely totally. I'm I've got nicotine gum much as I can scrounge up over here for those times when I'm not on the air. But when I'm on the air, radio and smoking are just I can't tell you how connected they are. Let's go here and say you're on the air, Coast to Coast AM with Art Bell, and you're in Manhattan, I think.
@@ -1417,7 +1417,7 @@ Hi. Hi. Good to talk to you. Your caller who had the experience when he was in b
 The old hag. Yeah.
 
 [02:25:18] Caller 20 (Betty):  
-Yeah, the hag, and it's a very ancient experience, been happening throughout history. And one source I have cites about fifteen percent of the population is affected by it.
+Yeah, the hag, and it's a very ancient experience, been happening throughout history. And one source I have cites about 15% of the population is affected by it.
 
 [02:25:31] Art Bell:  
 Well, I sure as heck wouldn't be sleeping real well after that either.
@@ -1426,7 +1426,7 @@ Well, I sure as heck wouldn't be sleeping real well after that either.
 Okay. Well, if he asks for spiritual protection, he should be okay. And what it is is thought forms, and which is materialized negative energy, and it can happen to people who have dabbled in the occult. So if he's done that or knows someone who practices occult practices,
 
 [02:26:05] Art Bell:  
-I didn't. I didn't have the opportunity to ask him that. But what I'll go ahead and dispense your advice: ask for spiritual help, sir, and have a good night's sleep. First time caller line, you're on the air.
+I didn't. I didn't have the opportunity to ask him that. But what I'll go ahead and dispense your advice: ask for spiritual help, sir, and have a good night's sleep. First-time caller line, you're on the air.
 
 [02:26:16] Caller 21 (Bill):  
 Hey Art.
@@ -1477,7 +1477,7 @@ Hello.
 Hello.
 
 [02:27:32] Caller 22:  
-Well, hi. Good afternoon. How are you?
+Well, hi. Good afternoon, Art. How are you?
 
 [02:27:34] Art Bell:  
 I'm fine. Where are you?
@@ -1492,7 +1492,7 @@ Toronto. Okay.
 Yeah. I rang to let you know that the reasons that people do not know how to make decisions is because of the fact that many times society has to be responsible since they're in charge and they are supposed to be making all the decisions. So these people, they are making the decisions, and these people do not have the opportunity to make the decisions for themselves.
 
 [02:28:05] Art Bell:  
-Give me an example of what. Give me an example of what you're talking about.
+Give me an example of what - give me an example of what you're talking about.
 
 [02:28:09] Caller 22:  
 You go to a simple thing as a dentist office, and you do not have the opportunity to be able to interview the dentist, for instance. And many times you're getting people who are not qualified in dealing with human beings. They know how they're skillful in their art, but not do not know how to treat people. They feel that you must play games with them, and if you do not play games with them and you are straightforward, then you find that a needle is running into your arm in a way in which you know very well that there is a problem. You know what I mean?
@@ -1570,7 +1570,7 @@ Well, he was looking for this perfect world where there was no aggression, no co
 Yes, but what I'm talking about is the spiritual potential that we each have. That's why I wanted to share this experience.
 
 [02:35:05] Art Bell:  
-Yeah, I think we probably do each have the potential to experience it for at least a short time, but not. It's nothing that really lasts. It's an experience. I guess it did change me in ways, but I don't think, for example, it would cause me to abandon capitalism. And there have been people who have done that-people who have abandoned everything. I mean, they had an experience and they just throw everything away, everything concrete and real in their life, and go off and join a something or another. You know, in other words, it changes them to that degree. How about Andy on the first time caller line? Let's try that. Andy, you're on the air.
+Yeah, I think we probably do each have the potential to experience it for at least a short time, but not. It's nothing that really lasts. It's an experience. I guess it did change me in ways, but I don't think, for example, it would cause me to abandon capitalism. And there have been people who have done that-people who have abandoned everything. I mean, they had an experience and they just throw everything away, everything concrete and real in their life, and go off and join a something or another. You know, in other words, it changes them to that degree. How about Andy on the first-time caller line? Let's try that. Andy, you're on the air.
 
 [02:35:51] Caller 25 (Andy):  
 How you doing?
