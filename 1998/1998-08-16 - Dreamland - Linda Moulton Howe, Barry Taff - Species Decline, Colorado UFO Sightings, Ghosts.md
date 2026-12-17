@@ -25,7 +25,7 @@ Okay, confirming, we are indeed on `broadcast.com`. I'm getting calls. Thank you
 [00:03:06] Heather Scott:  
 Other accidents, homicide and suicide. Heather Scott with news on the USA Radio Network.
 
-[00:04:20] Art Bell:  
+[00:04:20] Art Bell (recording):  
 Welcome to Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe, but don't see. This is Dreamland.
 
 [00:04:42] Art Bell:  
