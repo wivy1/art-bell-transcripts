@@ -1445,7 +1445,7 @@ And I was thinking, you think maybe that could be something like maybe since the
 [02:16:18] Art Bell:  
 Yeah, I I understand where you're going, but I think you're you're going around the bend there. It could look, it could be anything. What do I know? All I know is this alien autopsy film. For all the screeching and screaming that I've heard about how silly it is, not there has not been one serious hole shot in the whole thing yet, not one. And I think Bob Shell came on here and added a lot of credibility to it. And the photographs that we're about to publish definitely do. You can talk about mutations and genetic mutation and why that poor being who's really just a human being. You can talk about that all you want, but when you see the next photographs that we're going to publish, the ones with the panels from the boxes designed for six fingers. If you don't sit there and give some serious thought to the possibility that what you're seeing is as real as can be, then you're just simply not an open-minded person at all, or you have another agenda. This clearly, clearly, with the evidence we have so far, is either proof of an alien visit, which is not exactly a minor story, or the most involved, complex, long-term hoax that's ever been pulled off. Period. Either way, I calculate it to be a very large story, and I lean toward authenticity. West of the Rockies,
 
-[02:18:01] Unknown Speaker 5:  
+[02:18:01] Caller 19:  
 All right.
 
 [02:18:02] Art Bell:  
@@ -1607,7 +1607,7 @@ Well, I'm beginning to believe it is, and you know, there's too much, there's to
 [02:27:39] Art Bell:  
 All right, all right, sir. I've got to leave it there. We're at the bottom of the hour. I appreciate your call and. don't necessarily disagree with you. I'm just not sure. We'll be right back.
 
-[02:28:05] Unknown Speaker 6:  
+[02:28:05] Unknown Speaker 5:  
 Memories will last
 
 [02:29:19] Art Bell:  
@@ -1721,7 +1721,7 @@ You know what, sir? I've got a I do have a heart, and I'm subject to seeing, kno
 [02:36:42] Caller 23:  
 Absolutely, it's inevitable, Art, and you know not only are we facing that, but I think that you know we've made lifelong enemies out of the Serbs. Now they have very long memories about that sort of thing.
 
-[02:36:55] Unknown Speaker 7:  
+[02:36:55] Unknown Speaker 6:  
 Yep.
 
 [02:36:56] Caller 23:  
