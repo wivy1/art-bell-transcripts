@@ -1050,7 +1050,7 @@ That's right. It turns out we've spent, I think, twenty million dollars on this 
 They did a whole Nightline show on it, and then I did two or three shows on it, so I'm quite familiar with it. Yes.
 
 [01:15:16] Caller 18:  
-This is from a report in an area called Periscope on America Online, where they discuss how apparently there's two disagreements between the people who issued the report for the CIA, and one of the doctors, I guess, a doctor of parapsychology, actually believes there is some statistical significance to the psychic powers that some of the people in the study possess.
+This is from a report in an area called ParaScope on America Online, where they discuss how apparently there's two disagreements between the people who issued the report for the CIA, and one of the doctors, I guess, a doctor of parapsychology, actually believes there is some statistical significance to the psychic powers that some of the people in the study possess.
 
 [01:15:39] Art Bell:  
 That's correct. Yes.
