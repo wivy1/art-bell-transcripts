@@ -2540,7 +2540,7 @@ We work with volunteers, same people I've worked with for years. I'm kind of aga
 That's right. Lynn in Iowa asks, "Have you ever seen and or photographed any ball lightning?"
 
 [03:34:46] Warren Faidley:  
-No, and you know, I'd love to see ball lightning. I have no doubt that it exists. I've talked to people who had no previous knowledge of ball lightning, and when I told them what I did, they started telling me these stories. And I go, "Hey, you know, you saw ball lightning." I have no doubt it exists. I think it's an interesting phenomenon. I'd love to figure out, you know, how to get a photo of it. But you know, I have seen it. I mean, I haven't seen it, but I've seen things in storms after lightning strikes that I thought was ball lightning, and I certainly would love to see, and I'd love to photograph it.
+No, and you know, I'd love to see ball lightning. I have no doubt that it exists. I've talked to people who had no previous knowledge of ball lightning, and when I told them what I did, they started telling me these stories. And I go, "Hey, you know, you saw ball lightning." I have no doubt it exists. I think it's an interesting phenomenon. I'd love to figure out, you know, how to get a photo of it. But you know, I have seen it. I mean, I haven't seen it, but I've seen things in storms after lightning strikes that I thought was ball lightning, and I certainly would love to see it, and I'd love to photograph it.
 
 [03:35:17] Art Bell:  
 Okay, west of the Rockies, you're on the air. Hi, hi, hello, Wester. Oh, I didn't press the button. Now, now, hi, you're on the air now with Warren. Hi,
