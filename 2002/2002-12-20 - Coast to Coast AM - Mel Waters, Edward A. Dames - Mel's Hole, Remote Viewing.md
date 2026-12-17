@@ -113,10 +113,10 @@ Only you never did get to the bottom.
 No, no, no. That's where. That's when I was at that level. That was my first contact with you. That you know, when I reached that point there, that's when I said, I better reveal what I'm doing to the audience to find out what am I dealing with. You know, and so this whole thing started. Let me tell you about what had occurred. You know, we lowered that bucket of ice. We pulled it up there. We had a bucket of ice up there at the surface. That bucket of ice at the surface had melted completely. We brought up the bucket of ice from a depth of I believe it was a thousand feet. We lowered it down a thousand feet. We brought it up. The ice was unmelted. So we stuck it on the campfire there to, in a metal bucket to see if we could melt it. Well, the thing caught fire as I said.
 
 [00:06:07] Art Bell:  
-The ice caught.
+The ice caught fire.
 
 [00:06:07] Mel Waters:  
-Ice caught fire was burning and it was a kind of a strange fire, but it generated heat. I don't know. I still to this. Well, it might be getting ahead of myself, but it must have been some sort of chemical reaction. Somehow the water was changed.
+The ice caught fire, was burning and it was a kind of a strange fire, but it generated heat. I don't know. I still to this. Well, it might be getting ahead of myself, but it must have been some sort of chemical reaction. Somehow the water was changed.
 
 [00:06:24] Art Bell:  
 Yeah,
@@ -140,7 +140,7 @@ No, no, no. It was just kind of no.
 Well, I mean, he had it in his vehicle. Was it?
 
 [00:07:06] Mel Waters:  
-He just had in the back of his pickup truck.
+He just had it in the back of his pickup truck.
 
 [00:07:07] Art Bell:  
 Trying to tell me it was burning while it was in there?
@@ -155,10 +155,10 @@ Well, so you did that.
 Well, the Basque are kind of crazy people. I don't. Are you in any way familiar with the Basque in general, or specific, or just kind of heard of them?
 
 [00:07:24] Art Bell:  
-Well, no, of course I've heard of them, but I mean, no,
+Well, no, of course I've heard of them, but I mean, no, no.
 
 [00:07:27] Mel Waters:  
-No. They are the Basque are very well known in your state. In fact, the university up there of Nevada at Reno has a huge section on the Basque.
+They are- the Basque are very well known in your state. In fact, the university up there of Nevada at Reno has a huge section on the Basque.
 
 [00:07:36] Art Bell:  
 I bet. Yeah. Well, so he took it home. It's not that weird. I mean, it was burning.
@@ -290,7 +290,7 @@ Yes, that's exactly what he did. You know, he just kind of lowered it down there
 He made no attempts to bring it back up to fix the floor and do it right, huh?
 
 [00:11:58] Mel Waters:  
-No, no, he didn't. He continues to live with it. You know, and basic about I don't know a week, maybe two weeks later, he comes home, and the entire cabin has collapsed.
+No, no, he didn't. He continues to live with it. You know, and basically about I don't know a week, maybe two weeks later, he comes home, and the entire cabin has collapsed.
 
 [00:12:13] Art Bell:  
 What?
@@ -344,19 +344,13 @@ And they were over there, and about a month later he goes back to the cabin to s
 This thing's on its way.
 
 [00:13:36] Mel Waters:  
-It's five feet into the ground, and it is still generating heat
+It's five feet into the ground, and it is still generating heat.
 
 [00:13:41] Art Bell:  
 And still going.
 
 [00:13:42] Mel Waters:  
-And you know, at that point, all the dust had blown away, and you know, you got a few nails around there. And what you have is a rectangular hole, just a little bit bigger than the stove. So can you imagine a you know a rectangular wood stove sinking into the ground, leaving its imprint? And there's a little bit of room around it, but not a lot.
-
-[00:14:03] Art Bell:  
-And
-
-[00:14:04] Mel Waters:  
-He described that the hole that it made was also like really really really really smooth all around it. You think of a hole in dirt,
+And you know, at that point, all the dust had blown away, and you know, you got a few nails around there. And what you have is a rectangular hole, just a little bit bigger than the stove. So can you imagine a you know a rectangular wood stove sinking into the ground, leaving its imprint? And there's a little bit of room around it, but not a lot. And he described that the hole that it made was also like really really really really smooth all around it. You think of a hole in dirt,
 
 [00:14:16] Art Bell:  
 Like it's burning its way through, like it's
@@ -434,13 +428,13 @@ And at that point, I assume that it sunk even deeper than it you know than it wa
 Mel, I wonder if this is the way the holes got made in the first place.
 
 [00:17:32] Mel Waters:  
-I again, I do not know what you know what the mechanism here is
+I again, I do not know what you know what the mechanism here is.
 
 [00:17:38] Art Bell:  
 Because so far, what you've described sounds like it's making a new hole.
 
 [00:17:42] Mel Waters:  
-You know, well, from that standpoint, it sure as heck does. And I mean, you know, obviously this thing is sinking deeper and deeper into the ground, and they are, you know, it's like a total, you know, they're totally baffled at how to get this thing out here. I assume that when they're trying to bring it up there, that they're breaking off pieces of the stove because you know it's made out of cast iron or whatever, and must be busting up there. That the thing is really heavy. Well, eventually, what they do is they drop some chains into the to the ground, and then they pour some water in there, into to the ground.
+You know, well, from that standpoint, it sure as heck does. And I mean, you know, obviously this thing is sinking deeper and deeper into the ground, and they are, you know, it's like a total, you know, they're totally baffled at how to get this thing out here. I assume that when they're trying to bring it up there, that they're breaking off pieces of the stove because you know it's made out of cast iron or whatever, and must be busting up there. That the thing is really heavy. Well, eventually, what they do is they drop some chains into the ground, and then they pour some water in there, into the ground.
 
 [00:18:19] Art Bell:  
 Yeah,
@@ -452,7 +446,7 @@ And I don't know if this is what happened, but this is what I assumed happened. 
 Yeah.
 
 [00:18:40] Mel Waters:  
-Well, eventually they were able to get this thing out of the ground and hoisted up, and they were using more than one crane at this point. Now I don't know a lot about cranes, but usually they could pick up a lot of stuff. They had several cranes working on getting this thing out, so it must have weighed some huge amount. Talking like
+Well, eventually they were able to get this thing out of the ground and hoist it up, and they were using more than one crane at this point. Now I don't know a lot about cranes, but usually they could pick up a lot of stuff. They had several cranes working on getting this thing out, so it must have weighed some huge amount. Talking like
 
 [00:19:00] Art Bell:  
 Ask me what? Well, okay, so the weight alone would have broken it through the floor. The weight certainly
@@ -488,7 +482,13 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. 
 It is, and I've got Mel Waters here. We're getting the continuing saga, or at least closure to this point of the Mel's Hole stories. That's plural. We'll get back to Mel in a moment. Once again, Mel Waters. Mel, Marilyn in Tulsa, Oklahoma, asks, was there any sign of radioactivity? An obvious question.
 
 [00:23:13] Mel Waters:  
-I don't think these guys are capable of doing, you know, determining if that. None of the people have been around the hole in your state, or the hole in Washington, or this other site where the stove had gone into the ground, had experienced any sickness or anything that I guess would, you know, be indicative of. And any, you know, anything that made them like truly sick.
+I don't think these guys are capable of doing, you know, determining if that. None of the people have been around the hole in your state, or the hole in Washington, or this other site where the stove had gone into the ground, had experienced any sickness or anything that I guess would, you know,
+
+[00:23:38] Art Bell:  
+Be indicative of radiation.
+
+[00:23:39] Mel Waters:  
+And any, you know, anything that made them like truly sick.
 
 [00:23:44] Art Bell:  
 Have you been back to our Nevada hole?
@@ -527,16 +527,16 @@ Before the bulldozers come in with the suits and the military uniforms.
 This has been my discussion with the Basque over there. Is that at this point here, it's time to basically come clean on all of this stuff here? Let someone from a university out there. They don't want. I mean, they're just there, you know. I mean, I can't see them profiting by it or anything. It's on public land. I mean, it doesn't belong to them.
 
 [00:25:30] Art Bell:  
-A lot of people, of course, probably haven't heard this whole story.
+A lot of people, of course, probably haven't heard this whole story, and I'll tell you now, Mel. We're going to take this segment and we're going to repeat Mel's Hole Two on Christmas, and so we're going to take the segment we're in right now, play it back then. So Merry Christmas.
 
 [00:25:43] Mel Waters:  
 Oh, I'm going to tell you something, Art, and that is I sure got a lot of heat about the sheep and that.
 
 [00:25:49] Art Bell:  
-Yeah, you want to briefly tell that again very quickly.
+Yeah, you want to briefly tell that again very quickly? Well, it is a central core.
 
 [00:25:52] Mel Waters:  
-Well, it is a central core. This is good, and maybe I can lead into some more of this because there has been some more contact with
+This is good, and maybe I can lead into some more of this because there has been some more contact with
 
 [00:25:59] Art Bell:  
 Good.
@@ -548,7 +548,7 @@ Okay. What we did is some of the Basque were really like crazy, and they one of 
 Yeah.
 
 [00:26:11] Mel Waters:  
-And I said that hey, you don't want to do this, you know, you know, you don't want to send a human being down there. So they decided to lower sheep.
+And I said that hey, you don't want to do this, you know, you don't want to send a human being down there. So they decided to lower sheep.
 
 [00:26:19] Art Bell:  
 Yeah.
@@ -650,7 +650,7 @@ Okay, he wrote a book called Cat's Cradle, and in that book, Cat's Cradle, there
 Is it something biological? I mean, I can't imagine.
 
 [00:31:26] Mel Waters:  
-I don't. I don't know
+I don't. I don't know.
 
 [00:31:27] Art Bell:  
 Because it's hard to imagine what else could continue to proliferate, instead, unless it was some sort of biological agent. I know they have biological agents that clean up oil spills. You know, they created creatures that eat oil.
@@ -689,7 +689,7 @@ So you have no idea who has it now.
 No, no, they took it away, and that was the report that I got, and- excuse me. Anyway, wanted to get back to the actual hole over there in
 
 [00:33:07] Art Bell:  
-Yes
+Yes.
 
 [00:33:07] Mel Waters:  
 In your state and I told you about the helicopters that routinely fly over there and apparently no one has been molested over there that is encamped around the hole. But the Basques that are there have told me that they receive visits from the seal-like creature.
@@ -719,13 +719,7 @@ Mel, do you realize how crazy this sounds?
 I was crazy sounding from the first day.
 
 [00:34:15] Art Bell:  
-Yeah, well, you have a point, Mel. But I mean, the seal or whatever God's name this is
-
-[00:34:21] Mel Waters:  
-Can communicate to them
-
-[00:34:23] Art Bell:  
-Through a boom box
+Yeah, well, you have a point, Mel. But I mean, the seal or whatever in God's name this is can communicate to them through a boom box?
 
 [00:34:24] Mel Waters:  
 Through the radio on the boom box. That is, I don't know how it does it. I have no I don't have any idea of how radio works. Okay. Well, you know, you're the radio guy.
@@ -734,7 +728,7 @@ Through the radio on the boom box. That is, I don't know how it does it. I have 
 It receives radio frequencies. That's right. So the implication would be this creature is capable of radiating some sort of modulated radio frequency, and that's how it would happen.
 
 [00:34:46] Mel Waters:  
-I mean, I mean, I always heard these tales of like people hearing like radio in their tooth filling.
+I mean, I always heard these tales of like people hearing like radio in their tooth filling.
 
 [00:34:53] Art Bell:  
 Oh no, it's true.
@@ -782,10 +776,10 @@ Bloops and bleeps and stuff. That's all there was on a tape. I used to like thos
 Do you have that recording?
 
 [00:35:42] Mel Waters:  
-I don't have it handy, but
+I don't have it handy.
 
 [00:35:45] Art Bell:  
-You have it.
+But you have it.
 
 [00:35:45] Mel Waters:  
 Yeah, but it sounds exactly like that. The bloops and bleeps you get between some of the shortwave radio stations.
@@ -806,7 +800,7 @@ No, no, no, no, it isn't.
 If you take one context as reality, then you can. It seems to me it shouldn't be that hard for you to accept their word on what's happened here, right?
 
 [00:36:33] Mel Waters:  
-And so, in that sense, but I'm also describing this to many many probably millions of people. I assume
+And so, in that sense, but I'm also describing this to many many probably millions of people, I assume.
 
 [00:36:40] Art Bell:  
 Probably yes.
@@ -815,7 +809,7 @@ Probably yes.
 And what I was told is that you know that these creatures inhabit the earth and they inhabit the other spaces, linked and not linked together, and they're communicating through the radio to them is what's occurring, and they do receive visitations from the seal creature from time to time.
 
 [00:37:05] Art Bell:  
-Well, I already like these little guys. If they use radio, they're my.
+Well, I already like these little guys. If they use radio, they're my-
 
 [00:37:08] Mel Waters:  
 Are they your kind of people? There. Gotcha. Okay. Now now the Basques were warned about the ice that we sent down.
@@ -869,7 +863,7 @@ You know, I remember that.
 And I've been told by the Basque that they left that there. That they were Basque in the area of the Washington Hole, and they left that whale bone there, kind of as a marker. That's all I want to say about that. That's what I've been told.
 
 [00:39:40] Art Bell:  
-Do you think that somehow those beneath ground understood something about what we needed, or what they thought we needed.
+Do you think that somehow those beneath ground understood something about what we needed, or what they thought we needed?
 
 [00:39:54] Mel Waters:  
 Well, I'll tell you this much, because there were other things that were said that, and this might explain some things to you. But you know, we talked about the greedy and undisciplined use of the ice, and they said that they these seal creatures they can travel between these worlds, and that there are other people in other worlds that have designs on this world because this world is in pretty good shape. There are some people out there in other worlds that are similar to us, but their world is so horrible.
@@ -931,16 +925,16 @@ Coming up in a moment on a Friday night, Saturday morning. Some call him, many c
 Hey Art, this is your last dance with doom.
 
 [00:48:27] Art Bell:  
-My last dance with doom, and up on my website right now, there is under you know if you go to `ArtBell.com`, don't forget that commemorative CD. Your chance to order it, by the way, folks, is almost gone. At any rate, when you get up there, go to tonight's guest, Major Dames. Actually, programs tonight's guest info, and there will be the name Major Dames. And first item down is Major Doom and Gloom. And when you click on it, there's this really cool cartoon. It says Major Doom and Gloom coming your way, and there's a cute little dog there with a little rocket, and he's holding on to it as a dog would carry a cask to rescue you with a little rocket on the end of it. It's kind of a cute cartoon. Who did that?
+My last dance with doom, and up on my website right now, there is under you know if you go to `artbell.com`, don't forget that commemorative CD. Your chance to order it, by the way, folks, is almost gone. At any rate, when you get up there, go to tonight's guest, Major Dames. Actually, programs tonight's guest info, and there will be the name Major Dames. And first item down is Major Doom and Gloom. And when you click on it, there's this really cool cartoon. It says Major Doom and Gloom coming your way, and there's a cute little dog there with a little rocket, and he's holding on to it as a dog would carry a cask to rescue you with a little rocket on the end of it. It's kind of a cute cartoon. Who did that?
 
 [00:49:17] Edward A. Dames:  
-That was Ben Lazzari. Ben's been an artist for Disney and a number of yeah, excellent artist. He's one of my business partners on the Mindazzle project.
+That was Ben Lizardi. Ben's been an artist for Disney and a number of yeah, excellent artist. He's one of my business partners on the Mindazzle project.
 
 [00:49:28] Art Bell:  
 You could be an action figure in a comic ad.
 
 [00:49:31] Edward A. Dames:  
-Well, I've gone from feature films now with Ben Kingsley and Anne Hathaway and Carrie-Anne Moss, the Suspect Zero, all the way down to comic book characters. So full range of media.
+Well, I've gone from feature films now with Ben Kingsley and Aaron Eckhart and Carrie-Anne Moss, the Suspect Zero, all the way down to comic book characters. So full range of media.
 
 [00:49:43] Art Bell:  
 It's really cool. I mean, that does look like the front of a really cool new comic book. Listen, can I run something by you before we even dive into where we're going? Email I just got, dear Art. Very sad you're leaving Coast to Coast. Also relieved that you will have Major Dames back on the program before the new year. Two questions. One, Major Dames discussed the remote viewing of a killer blight that induced gangrene within the joints of all those who ate it. Gangrene so severe the arms and legs fell off the individuals who ate the crops afflicted with the blight. Now, two weeks after you interviewed the major, I read a Tacoma News Tribune or maybe Seattle Times article, the Associated Press story of a woman scientist who developed bio weapons for Saddam. Among the strains, blight and gangrene were mentioned within the same paragraph. Please ask the major if the gangrene killer blight that was remote viewed is actually a strain developed by our or perhaps Iraq's military.
@@ -1147,10 +1141,10 @@ Middle of the year?
 Yes, Art. Uh huh.
 
 [01:08:57] Art Bell:  
-In fact, that's barely. It's not even really in the middle of the year. That's March. Well,
+In fact, that's barely. It's not even really in the middle of the year. That's March.
 
 [01:09:03] Edward A. Dames:  
-I stopped in March because I want to dig in personally and just dig in. I feel that one thing, just one thing, although we're facing a confluence of events, I was going to call this program "Bell's Hells," for whom the bell tolls.
+Well, I stopped in March because I want to dig in personally and just dig in. I feel that one thing, just one thing, although we're facing a confluence of events, I was going to call this program "Bell's Hells," for whom the bell tolls.
 
 [01:09:19] Art Bell:  
 Yeah,
@@ -1330,7 +1324,13 @@ That's right. We might have something to gain. They might say, "Oh, glad you ask
 How much information do we have on the path to destruction? Unless there's change, I mean, how sure of that part are we?
 
 [01:22:41] Edward A. Dames:  
-I'm not sure about anything anymore. All I know is that I feel the same way Sylvia Browne does. There's a there's so much happening so fast that statement, the end of time, this you know that was that just stopped me in my tracks. Stopped me too. It's allegorically and metaphorically the way I feel.
+I'm not sure about anything anymore. All I know is that I feel the same way Sylvia Browne does. There's a there's so much happening so fast that statement, the end of time, this you know that was that just stopped me in my tracks.
+
+[01:22:56] Art Bell:  
+Stopped me too.
+
+[01:22:57] Edward A. Dames:  
+It's allegorically and metaphorically the way I feel.
 
 [01:23:00] Art Bell:  
 And it's totally, I mean, it's totally out of character for Sylvia. I mean, is it? Oh yeah.
@@ -1342,22 +1342,22 @@ I don't know her that well.
 Totally out of character.
 
 [01:23:09] Edward A. Dames:  
-King show. No, he likes.
+King show. I know he likes her.
 
 [01:23:11] Art Bell:  
-Well, she's liked by millions. Yeah. You know, for the psychic work she does. She sounds like
+Well, she's liked by millions. Yeah. You know, for the psychic work she does.
 
 [01:23:16] Edward A. Dames:  
-Salt of the earth.
+She sounds like salt of the earth.
 
 [01:23:16] Art Bell:  
 But I'll tell you something. She's never come close to saying the kind of thing that she said last night about the end of time. Never.
 
 [01:23:24] Edward A. Dames:  
-And yeah, it really caught me. Really caught me.
+And yeah, it really caught me.
 
 [01:23:27] Art Bell:  
-So, you're saying through Starman, really the same message is there? The exact same message, perhaps in a slightly different form, but pretty damn close, if you ask me.
+Really caught me. So, you're saying through Starman, really the same message is there? The exact same message, perhaps in a slightly different form, but pretty damn close, if you ask me.
 
 [01:23:40] Edward A. Dames:  
 Well, our goal is to recontact that the source behind that, and when we know we've been successful there, but we want it filmed by a very respectable filmmaker, so that the film can be disseminated to people, and everybody will be aware of it. So you don't have to use me or the or someone else as a medium, so that's available to everyone, and then we can assess it corporately.
@@ -1390,10 +1390,10 @@ You know we're essentially it's the 2001 Space Odyssey scenario where the monoli
 So they're technically our creators.
 
 [01:27:16] Edward A. Dames:  
-I think that they are. I actually feel that way. Now that does not that doesn't
+I think that they are. I actually feel that way. Now that does not-
 
 [01:27:22] Art Bell:  
-Negate the concept of a creator.
+That doesn't negate the concept of a creator.
 
 [01:27:25] Edward A. Dames:  
 No, absolutely not, absolutely not. The creator is much further away in eternity. You know, and these are kind of like middlemen, so to speak. Who knows what they are? But I feel that they we have at least remote viewing evidence data to suggest that they are our progenitors and they have been manipulating on Earth, they have in the past, especially in the Rift Valley.
@@ -1444,7 +1444,7 @@ That has enabled us to get behind the curtain and look at the wizard and tap the
 Yeah. So you'll be. In other words, this is the road you're now pursuing. Contact.
 
 [01:32:12] Edward A. Dames:  
-That's almost 80 percent. We. I'm still. I stopped teaching professional courses. I'm only teaching workshops now, once a month, again for the next three months: Portland, Albuquerque, and Seattle.
+That's almost 80%. We. I'm still. I stopped teaching professional courses. I'm only teaching workshops now, once a month, again for the next three months: Portland, Albuquerque, and Seattle.
 
 [01:32:24] Art Bell:  
 Yeah, it's interesting. I got an email from one of your students who said, "Boy, you're hard on your students." He said, "But he said, you know, he deserved it. That you picked up a paper and made a disparaging comment about some of his work." He said, "You're a tough taskmaster," but he had good things to say. You know, he was at one of your
@@ -1540,7 +1540,7 @@ Yeah, the surface of below there that is an action center. It transmits things. 
 This is perhaps totally irrelevant, or maybe it's not irrelevant. But you know, I could swear I've seen rods in peripheral vision. And you know something, I mentioned that because earlier tonight, Ed, before the program, I was standing near the doorway to my room, and I've got a computer immediately to my right, and I noticed the damnedest thing, and that is, when I was looking straight ahead, not trying to see the computer to the side or the monitor, I should say, but looking straight ahead, I began to see the flicker rate of the monitor in my peripheral vision, and I said, Wow, this is really something. And I called Ramona in, and she could see it herself. Not when you look straight at the monitor, it looks ookie, right? But in peripheral vision, I could begin to see the flicker rate, kind of the way you see the flicker rate if it's not set high enough with a video camera. You know, trying to take a picture of a monitor, you'll either see a bar or you'll see the flicker rate or whatever. Huh. But I've never seen it with my own eyes until I caught it with peripheral vision, and it's almost like you can see slightly a higher frequency in your peripheral vision. And I wonder if that is what occasionally lets you think you've seen something going very fast, like a rod.
 
 [01:39:34] Edward A. Dames:  
-Well, the TV it could have been a beat frequency, a reflection of something else in the room that allowed you to do that. I'm not sure. But the rods, birds can see rods. Sometimes you'll take a picture of a. I'm a I'm an avid bird watcher, and sometimes a bird will just look at something in the sky.
+Well, the TV it could have been a beat frequency, a reflection of something else in the room that allowed you to do that. I'm not sure. But the rods, birds can see rods. Sometimes you'll take a picture of a bird. I'm an avid bird watcher, and sometimes a bird will just look at something in the sky.
 
 [01:39:49] Art Bell:  
 Yeah,
@@ -1723,7 +1723,7 @@ I want to know, Ed, if the things that I have investigated all these years and p
 Yes, perhaps even meet our maker. Come with me when I take when we go out there and film. I'll give you a call one day. I'll pick you up. I have somebody pick you up. Come with me. You earned it.
 
 [01:54:31] Art Bell:  
-Maybe, Ed. You never know. The world holds a lot of things ahead. So, so maybe this is a possible answer to all of this. What is under the surface of Mars, and
+Maybe, Ed. You never know. The world holds a lot of things ahead. So, so maybe this is a possible answer to all of this. What is under the surface of Mars, Ed?
 
 [01:54:47] Edward A. Dames:  
 It's a system, a control system. That's all I. That I don't know how else to explain it.
@@ -1744,7 +1744,7 @@ We, my team knows that minimally there's at least one artificial structure there
 It's not.
 
 [01:56:17] Edward A. Dames:  
-It is. It is. Perhaps their progenitors too. So I think the only way. I don't. I don't know if we'll ever figure this out. But let's meet them on their own terms, no expectations, and instead of what see what they can do, let's hear what they have to say. I use that term figuratively and allegorically, perhaps. But let's do it. You're pretty sure. Contact and let's film it.
+It is. It is. Perhaps their progenitors too. So I think the only way. I don't. I don't know if we'll ever figure this out. But let's meet them on their own terms, no expectations, and instead of what- let's see what they can do, let's hear what they have to say. I use that term figuratively and allegorically, perhaps. But let's do it. You're pretty sure. Contact and let's film it.
 
 [01:56:43] Art Bell:  
 You're pretty sure about the clear aspect of the one message that we did get regarding our own future, if nothing changes, or I guess our own future.
@@ -1912,7 +1912,7 @@ Correct.
 Now, when you come out of remote viewing boot camp, what can you do?
 
 [02:02:40] Edward A. Dames:  
-You've got your skills. You have some skills that go above and beyond the kit. You're able to, for instance, you're able to, if your car was broken and you don't know what it is, you're able to discern what's broken on your car, where the where something is broken. You're able to find something in your house that's missing, or but not outside necessarily. If it's a known area, you can find a missing or a lost thing. You're able to discern the nature of events, for instance, at a distance, a coup d'état or something like that. How many people were involved? Those kinds of things. But for the search problem, to find, let's say, the lost statue in line or a missing child, you cannot do that in a workshop.
+You've got your skills. You have some skills that go above and beyond the kit. You're able to, for instance, you're able to, if your car was broken and you don't know what it is, you're able to discern what's broken on your car, where the where something is broken. You're able to find something in your house that's missing, or but not outside necessarily. If it's a known area, you can find a missing or a lost thing. You're able to discern the nature of events, for instance, at a distance, a coup d'état or something like that. How many people were involved? Those kinds of things. But for the search problem, to find, let's say, the Lost Dutchman Mine or a missing child, you cannot do that in a workshop.
 
 [02:03:26] Art Bell:  
 Okay,
@@ -1990,7 +1990,7 @@ Variety of creatures, many of them obviously very different than Earth, but and 
 What do they seem to describe when they go after the largest living thing? What do you get?
 
 [02:11:25] Edward A. Dames:  
-Again, it sketches of you know. I should put some of these sketches on you your website.
+Again, it sketches of you know. I should put some of these sketches on your website.
 
 [02:11:31] Art Bell:  
 Yes,
@@ -1999,10 +1999,10 @@ Yes,
 It sketches a think of a an a spiral, a helix, but a spongy, springy type of a thing. And that's just one creature. That's the largest one. But we found many, many others.
 
 [02:11:49] Art Bell:  
-How interesting, indeed. You know, where there's water, then there's all sorts of things that come with water. And where there's volcanic venting, there's heat, and so there's every reason to believe that Europa has what it takes to produce life. And of course, there's a
+How interesting, indeed. You know, where there's water, then there's all sorts of things that come with water. And where there's volcanic venting, there's heat, and so there's every reason to believe that Europa has what it takes to produce life. And of course,
 
 [02:12:08] Edward A. Dames:  
-Lot of a lot of heat too from induction. Art, if Europa has, let's say, has a core that's anything at all like iron, there's a tremendous magnetic field there because it's next to this big planet, gas giant, and so that generates heat there too.
+There's a lot of heat too from induction, Art. If Europa has, let's say, has a core that's anything at all like iron, there's a tremendous magnetic field there because it's next to this big planet, gas giant, and so that generates heat there too.
 
 [02:12:25] Art Bell:  
 Indeed, so that would say there's probably life there. A wildcard line. You're on the air with Major Ed Dames. Hello.
@@ -2131,7 +2131,7 @@ Here's what I believe: that the more I see, I see a lot, and the more I know, an
 Well, well, it's like, well, anyway, we see a lot of UFOs up here. And about your projection thing, the closest I've came to one was one night a light. It was like the moon pulled up in front of me. It wasn't. It was just a round sphere, and it was like a 200 yards above my head, and it was just a yellow round, like a light. And the only way it could have been put there would have been either it was some kind of a light that it just pulled up above my head, stopped for about 10 seconds, and then shot off. But while it was there, it had to be either projected from above or it was a light. And have you heard of anything like that?
 
 [02:21:25] Edward A. Dames:  
-Of course, of course, of course. For 20 years, we've been chasing things like that. That's why we, you know, and we take things on a case by case basis. We track them back. Many of them lead to Mars. Now, it was one exception, with one exception and a big exception, and that is things of a transcendental nature. It appears that what we call angels, below him, are not connected with this UFO phenomenon directly. They overwatch it, but they're not connected.
+Of course, of course, of course. For 20 years, we've been chasing things like that. That's why we, you know, and we take things on a case by case basis. We track them back. Many of them lead to Mars. Now, it was one exception, with one exception and a big exception, and that is things of a transcendental nature. It appears that what we call angels, Elohim, are not connected with this UFO phenomenon directly. They overwatch it, but they're not connected.
 
 [02:21:57] Art Bell:  
 They are aware of it, then. Yes. And then what we know as angels, Ed, how do you perceive them?
@@ -2176,7 +2176,13 @@ Ah, how sure are you that contact will be good? I mean, is there not the risk of
 No, just a gut feeling. I mean, it could be the devil, could be Satan's forces that were coming. Who knows? But it's just- it's a gut feeling. It's something that. I mean, we're all going to hell anyway. It appears. So what the heck? Six of one, half dozen of the other. No, I don't know. But we'll find out when we get there, won't we?
 
 [02:25:16] Art Bell:  
-What do you mean we are going to hell in a handbasket? Oh, I see, the handbasket.
+What do you mean we are going to hell?
+
+[02:25:20] Edward A. Dames:  
+In a handbasket.
+
+[02:25:23] Art Bell:  
+Oh, I see, the handbasket.
 
 [02:25:25] Edward A. Dames:  
 This system out there could have done. It knows what we're doing right now. It knows about Art Bell, and knows about what we're about to do. It's the one that set up the protocols and pinpointed the spot where we go back to. Already recon there, already had a degree of contact. So it's calling the shots. Let's go see. You know, let's meet them on their own terms. I still say there are progenitors.
@@ -2188,7 +2194,7 @@ Well, I've never been totally comfortable that their terms are necessarily somet
 Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:28:36] Art Bell:  
-It is indeed, Major Dames. Some call him Doc Doom. We'll continue with questions for Major Dames in a moment. If you'll simply keep seated. Once again, Major Dames, I've worried for a very long time, Ed, or been concerned, is better way to put it, that I don't for one second doubt that there are extraterrestrials. Common sense says there are, that we're being watched. Probably common sense too. The Earth is teeming with life. It wouldn't be hard to spot in various ways from great distances, so that we would be watched wouldn't surprise me. But you know, I'm not so sure, Ed, that these are friendly beings. At least from our point of view, and they may well be, but I'm far from convinced of that. And you really aren't going on much more. You said than a gut feeling, right?
+It is indeed, Major Ed Dames. Some call him Doc Doom. We'll continue with questions for Major Ed Dames in a moment, if you'll simply keep seated. Once again, Major Ed Dames, I've worried for a very long time, Ed, or been concerned, is better way to put it, that I don't for one second doubt that there are extraterrestrials. Common sense says there are, that we're being watched. Probably common sense too. The Earth is teeming with life. It wouldn't be hard to spot in various ways from great distances, so that we would be watched wouldn't surprise me. But you know, I'm not so sure, Ed, that these are friendly beings. At least from our point of view, and they may well be, but I'm far from convinced of that. And you really aren't going on much more, you said, than a gut feeling, right?
 
 [02:29:45] Edward A. Dames:  
 Well, I didn't use the word friendly either, Art. That's I didn't say friendly. There, and I didn't say beings either. I said an agency or entities.
@@ -2200,10 +2206,10 @@ Yeah. Okay, but still, we're playing with words here. Whatever. Whatever. Into t
 System.
 
 [02:30:03] Art Bell:  
-Yeah, a control system, and
+Yeah, a control system.
 
 [02:30:04] Edward A. Dames:  
-Possibly our progenitors.
+And possibly our progenitors.
 
 [02:30:06] Art Bell:  
 Yes, yes. All right. Wildcard line, you're on the air with Major Ed Dames. Hello. Hello.
@@ -2299,7 +2305,7 @@ That's right. Our trucking system, trucking, trains, mass transport. She said-
 Do you have any inclination like her that might happen?
 
 [02:34:36] Art Bell:  
-And good question.
+Ed, good question.
 
 [02:34:38] Edward A. Dames:  
 It's an assassination that will also hurt other people. It's an assassination attempt. It looks like it will probably go off, but in so doing, it will take out a lot of other people. We don't know who the target is yet. We're having a hard time discerning.
@@ -2374,7 +2380,13 @@ Hello. Hello.
 Yes, hello. Yes, sir. Go ahead.
 
 [02:37:06] Caller 9:  
-I would like Ed to answer a question you asked early in the evening of when he talked about March 2003. Yes. He thought that would be the end times, and I wanted to know how he arrived at that. And
+I would like Ed to answer a question you asked early in the evening of when he talked about March 2003.
+
+[02:37:15] Art Bell:  
+Yes.
+
+[02:37:16] Caller 9:  
+He thought that would be the end times, and I wanted to know how he arrived at that. And
 
 [02:37:23] Art Bell:  
 Well, you know, he did not exactly say that. He said- oh, I know. What he said was, I believe, that he could not see past an event. Some of it, right?
@@ -2428,7 +2440,7 @@ Three years ago.
 Three years ago. Yeah. Whatever happened with that, man?
 
 [02:39:40] Edward A. Dames:  
-I a couple of things. One, the wreckage is off the coast of Kuria Atoll. It's off the west coast. There's an engine and part of a wing off the coast of Kuria Atoll. I had a sponsor, a major airline company, that sponsored my team. They would pay our way over. The problem was, if we use aircraft, the local aircraft there from Quadil, not from Quad, but from Tarawa, that local aircraft carrier only allows 15 kilograms of weight, and we need all that water alone to get to the site. So it has to be done by sea, and that's a $200,000 operation. And I didn't have the money.
+I a couple of things. One, the wreckage is off the coast of Kuria Atoll. It's off the west coast. There's an engine and part of a wing off the coast of Kuria Atoll. I had a sponsor, a major airline company, that sponsored my team. They would pay our way over. The problem was, if we use aircraft, the local aircraft there from Kwajalein, not from Kwaj, but from Tarawa, that local aircraft carrier only allows 15 kilograms of weight, and we need all that water alone to get to the site. So it has to be done by sea, and that's a $200,000 operation. And I didn't have the money.
 
 [02:40:22] Caller 10 (Clovis):  
 Oh, so you couldn't afford to get the sea operation, huh?
@@ -2452,7 +2464,7 @@ Yeah, well, we can point them right there. I'm saying there's an engine and that
 But basically, you didn't go there, or you didn't do it because financing for that fell through. But you still maintain you know exactly where.
 
 [02:40:54] Edward A. Dames:  
-Absolutely, and yeah, that's where a thousand the engine one of the engines for that Electra for her Electra is right still on the reef to the west side of Kuria Atoll in the country of Kiribati, which is now two more years. The global warming will be completely underwater except for two islands.
+Absolutely, and yeah, that's where a thousand. The engine, one of the engines for that Electra, for her Electra, is right still on the reef to the west side of Kuria Atoll in the country of Kiribati, which is now- two more years of global warming will be completely underwater except for two islands.
 
 [02:41:13] Art Bell:  
 So somebody better get to
@@ -2506,7 +2518,7 @@ Yeah, it's true. In the in this larger picture,
 I'm not denigrating the terrible them.
 
 [02:43:47] Art Bell:  
-No, no, no, of course not. No, of course not. I mean, you're right. A continent dying and that is occurring would be a larger spike in the larger scheme of things. No question about it. East of the Rockies, you're on the air without a lot of time. And Major Dames, hello.
+No, no, no, of course not. No, of course not. I mean, you're right. A continent dying and that is occurring would be a larger spike in the larger scheme of things. No question about it. East of the Rockies, you're on the air without a lot of time. And Major Ed Dames, hello.
 
 [02:44:00] Caller 12 (Brad):  
 Yeah. Good evening, Art. Good evening, Major Dames. All right, I just need to say that I was here with you the last time you were saying goodbye, and once again, the voice in the night will be gone. It's no disrespect intended to any of the people that have taken over for you, but it will not be the same.
