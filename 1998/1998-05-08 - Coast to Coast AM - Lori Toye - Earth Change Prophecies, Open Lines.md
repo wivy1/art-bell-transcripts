@@ -4,7 +4,7 @@
 **Guest:** Lori Toye  
 **Topics:** Earth Change Prophecies, Open Lines  
 
-[00:00:00] Ross Mitchell:  
+[00:00:00] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First time callers may reach Art at area code 702-727-1222, 702-727-1222. Now, here again is Art.
 
 [00:00:38] Art Bell:  
@@ -514,7 +514,7 @@ And we an 800 service for that.
 [00:45:46] Art Bell:  
 All right, I'll tell you what, Lori. Hold that until we get back from the bottom of the hour, and I thank you very much. And I will simply instruct everybody to go and get a pencil and a paper. And we are going to open up the lines for Lori as well when we get back. But right now, go get a pencil and a paper. This is a map. I assure you, you're going to want to see. And when you see it will impress you as it did me, and cause me to follow up and find Lori Toye. I sought her out and got her on the air. So listen and listen carefully. I'm Art Bell, and this is Coast to Coast AM, which one day soon may be out at sea. We'll be right back.
 
-[00:47:02] Ross Mitchell:  
+[00:47:02] Ross Mitchell (recording):  
 If you have a fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499. Limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now, here again is Art.
 
 [00:47:25] Art Bell:  
@@ -760,7 +760,7 @@ It looks that way. I mean, the masters, of course, would always say we are in th
 [01:08:37] Art Bell:  
 All right, Lori, hold on. My guest is Lori Toye, and we're going to bear down heavily on the phones in this next half hour. Lori Toye is a prophet. I'm Art Bell, and this is Coast to Coast AM.
 
-[01:09:44] Ross Mitchell:  
+[01:09:44] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from East of the Rockies, dial 1-800-825-5033. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. 1-800-618-8255. Now again, here's Art Bell.
 
 [01:10:33] Art Bell:  
@@ -1021,8 +1021,8 @@ Absolutely, absolutely, absolutely.
 [01:32:16] Art Bell:  
 All right, then consider it done, and stay right there. Lori Toye is my guest, and she is a prophet. If prophecy disturbs you, then you really should not listen, and it may be better that you not know. If it makes you angry, it may be better that you don't listen. If you think there may be something to it, then I would keep the dial right where you've got it. This, by the way, is Loreena McKennitt, who synchronistically will go on stage 30 minutes after I finish my Dreamland show in Vancouver, British Columbia, a week from this Sunday, pretty synchronistic, huh? We'll be back.
 
-[01:33:44] Ross Mitchell:  
-Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
+[01:33:44] Ross Mitchell (recording):  
+To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [01:34:53] Art Bell:  
 You're listening to Loreena McKennitt. I'm telling you, this woman has infected the music part of my brain.                       Well, all right, Lori. Earlier, somebody sent a nasty fax. What I call a nasty fax, and said you're selling those maps and you're profiting and all the rest of it. And you responded by saying the map is in fact on your website. Where on your website is it, Lori?
@@ -1399,8 +1399,8 @@ No.
 [01:55:29] Art Bell:  
 All right, Lori. Hold on. We'll be right back. This is Coast to Coast AM. Coast may be a little different soon, but anyway, we'll be back.
 
-[01:56:14] Ross Mitchell:  
-This is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
+[01:56:14] Ross Mitchell (recording):  
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [01:57:23] Art Bell:  
 You are listening to prophecy this morning. If prophecy angers you or unduly disturbs you, you're going to want to tune out. This program, from time to time, does deal with prophecy, and I am convinced not by any singular prophet, but rather by an unmistakable, undeniable for anybody who will look, similarity between what the prophets say and what I believe to be coming, that it is so. You may not be so convinced. In fact, you may be angered by it. If so, then you're better off not listening. And in some ways, it won't make any difference anyway.            At last, the truth, the whole truth, and nothing but the truth about UFOs. Available now on a high-powered video documentary titled UFOs: 50 Years of Denial. This prize-winning work untangles the history of government contradictions and denials. You'll hear from Apollo 14 astronaut Ed Mitchell and the Pentagon's foreign technology chief, plus testimony from those who concede they were hired to purposely mislead the public. I think I've met some of those people. UFOs: 50 Years of Denial was declared the best UFO documentary of 1997. Ed Mitchell calls it most compelling. I call that an understatement. It's an absolute must-see, and you can get it for only $19.95 plus $4.95 shipping and handling. Just call Quick Fox Productions at 1-888-434-4UFO. That's toll free 1-888-434-4836. Order your copy of UFOs: Fifty Years of Denial right now. Call 1-888-434-4UFO. Look for them, by the way, on my website under Radio Sponsors. If you're not pleased, you get your money back. But believe me, you're gonna love it. Well, all right. From Bruce, an obvious question. Bruce is in Columbus, Ohio, and he asks Lori, why do you think you were chosen to receive these visions out of millions of people in the world, billions, actually, you?
@@ -1672,7 +1672,7 @@ You too.
 [02:18:55] Art Bell:  
 Good night. All right, we will be back shortly with one more hour of open lines. But there it was, prophecy at its best, in my opinion. That-that is Lori Toye. I'm Art Bell. Stay right where you are. There's more to come. Well, one thing's for sure: the-
 
-[02:20:55] Ross Mitchell:  
+[02:20:55] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from East of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [02:21:39] Art Bell:  
@@ -1966,7 +1966,7 @@ Okay.
 [02:42:17] Art Bell:  
 All right. Thank you very much. Bye bye. You know, we've got to rearrange something. So many people back there. It is the bottom of the hour, so we'll pause. Stations will do what they do.
 
-[02:43:30] Ross Mitchell:  
+[02:43:30] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard Line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [02:44:27] Art Bell:  
