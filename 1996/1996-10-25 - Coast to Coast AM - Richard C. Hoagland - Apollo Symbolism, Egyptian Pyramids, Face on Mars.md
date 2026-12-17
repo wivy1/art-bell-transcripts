@@ -233,7 +233,7 @@ No, the data has moved on. See, everyone in this game-and I went by game-I mean 
 All right.
 
 [00:18:05] Richard C. Hoagland:  
-As new information comes to light, as new documents are are given to us, as new people come on board, and there have been several key step functions when people within the system have come over to our side and start providing us with evidence and documentation. And you know, Ken Johnson is a critical example. If we had not had his untouched database of thousands of photographs,
+As new information comes to light, as new documents are are given to us, as new people come on board, and there have been several key step functions when people within the system have come over to our side and start providing us with evidence and documentation. And you know, Ken Johnston is a critical example. If we had not had his untouched database of thousands of photographs,
 
 [00:18:29] Art Bell:  
 Right,
@@ -1082,40 +1082,31 @@ All right,
 I.E. Atlantis.
 
 [01:19:11] Art Bell:  
-All right, hold it right there, and we'll be right back with more. Absolutely fascinating, and the dots are connecting. Welcome back, and connect some more in a moment. Richard C. Hoagland is my guest. This is CBC. This is
+All right, hold it right there, and we'll be right back with more. Absolutely fascinating, and the dots are connecting. We'll come back and connect some more in a moment. Richard C. Hoagland is my guest. This is CBC.
 
 [01:19:30] Richard C. Hoagland:  
-This is about taking back a process, and I can't very well ask people to put themselves in the line if I'm not willing to. So, if I never get on CNN again, I'm going to be there at the South Gate. Now, three days before, Ken Johnson and I are going to do a very serious laying out of extraordinary evidence with graphs, with charts, with pictures, with memos, with documents, with NASA data, with some of the extraordinary material that Ken Johnson has preserved. As kind of one of the few people of integrity that NASA seemed to have, that when he was told to destroy data, he said, "Wait a minute, why?" And then did the appropriate thing.
+This is about taking back a process, and I can't very well ask people to put themselves in the line if I'm not willing to. So, if I never get on CNN again, I'm going to be there at the South Gate. Now, three days before, Ken Johnston and I are going to do a very serious laying out of extraordinary evidence with graphs, with charts, with pictures, with memos, with documents, with NASA data, with some of the extraordinary material that Ken Johnston has preserved. As kind of one of the few people of integrity that NASA seemed to have, that when he was told to destroy data, he said, "Wait a minute, why?" And then did the appropriate thing.
 
-[01:20:06] Art Bell:  
-If we did
-
-[01:20:07] Richard C. Hoagland:  
-Not have people like Ken Johnson and there are other Ken Johnsons in NASA and formerly with NASA out there tonight, and I am begging you, I'm imploring you, please come forward and provide us with corroborative data. We know that most of NASA was doing the right thing.
+[01:20:06] Richard C. Hoagland:  
+If we did not have people like Ken Johnston and there are other Ken Johnstons in NASA and formerly with NASA out there tonight, and I am begging you, I'm imploring you, please come forward and provide us with corroborative data. We know that most of NASA was doing the right thing.
 
 [01:20:24] Art Bell:  
 May I ask a question, Richard? Even if you don't get somebody at the top, the committee of how many who really know the real story, and even though most of the little people at NASA, I use that advisedly, would not have the whole picture. Indeed, many of them might have a part or a little piece of the picture. Wouldn't that be true?
 
 [01:20:46] Richard C. Hoagland:  
-Absolutely. And this is, I mean, Ken is is is the living example. When we got into this process, remember we only met a year ago, and he stood up for us at the National Press Club at the press conference in March of this year.
+Absolutely. And this is, I mean, Ken is the living example. When we got into this process, remember we only met a year ago, and he stood up for us at the National Press Club at the press conference in March of this year.
 
 [01:20:57] Art Bell:  
-Yes. That's
+Yes.
 
 [01:20:58] Richard C. Hoagland:  
-How rapidly things are moving.
+That's how rapidly things are moving.
 
 [01:20:59] Art Bell:  
 Right.
 
 [01:20:59] Richard C. Hoagland:  
-Has begun remembering things, and he and his brother and his cousin, who's also been involved in in Apollo, have been putting their heads together and comparing notes. And they have they've come up with a lot of other anomalies and things that at the time they just kind of passed over because it was the you know it was a Chinese fire drill. There was mission after mission after mission after mission with no time to pause and think and reflect or do science. Now with the hindsight of 30 years and knowing what is there and seeing this incredible, extraordinary pattern, they're looking back on their experiences and they're comparing notes and they're looking at their you know preserved artifacts and the things they've kept in files and in drawers and in boxes in the basement. And the most extraordinary things are emerging. For instance, we now know from Ken's archive, with absolute certainty, that this plan, this vision, this secret agenda-if I can use that term-began not with Apollo but with Mercury. The
-
-[01:21:57] Art Bell:  
-Mercury
-
-[01:21:58] Richard C. Hoagland:  
-Project.
+He has begun remembering things, and he and his brother and his cousin, who's also been involved in Apollo, have been putting their heads together and comparing notes. And they have they've come up with a lot of other anomalies and things that at the time they just kind of passed over because it was the you know it was a Chinese fire drill. There was mission after mission after mission after mission with no time to pause and think and reflect or do science. Now with the hindsight of 30 years and knowing what is there and seeing this incredible, extraordinary pattern, they're looking back on their experiences and they're comparing notes and they're looking at their you know preserved artifacts and the things they've kept in files and in drawers and in boxes in the basement. And the most extraordinary things are emerging. For instance, we now know from Ken's archive, with absolute certainty, that this plan, this vision, this secret agenda - if I can use that term - began not with Apollo but with Mercury. The Mercury Project.
 
 [01:21:58] Art Bell:  
 Well, I'm sure it would have. Yes, Richard. Again, if you concluded that the time for the Brookings cautions had passed,
