@@ -1354,5 +1354,5 @@ I want to remind everybody if you'd like to come to Hong Kong with us, that trip
 
 If you want a copy of this program, area code 503. Order a copy of this program. Call 1-800-917-4278. Who helps with Dreamland? Good night.
 
-[01:54:05] Art Bell:  
+[01:54:05] Art Bell (recording):  
 This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe, but don't see. Please join us again next week at this time for Dreamland.
