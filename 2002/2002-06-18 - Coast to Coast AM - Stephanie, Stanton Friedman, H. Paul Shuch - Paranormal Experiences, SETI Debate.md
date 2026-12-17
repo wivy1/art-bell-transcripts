@@ -2048,9 +2048,7 @@ Well, it wouldn't be the first time that opportunists have taken advantage of an
 Yeah, I agree. Interesting speculation. I am not with Steve when it comes to the notion that the government's got free energy technology and a whole bunch of other things that they're covering up.
 
 [02:22:09] Art Bell:  
-You don't
-
-Think so?
+You don't think so?
 
 [02:22:10] Stanton Friedman:  
 Well, well,
