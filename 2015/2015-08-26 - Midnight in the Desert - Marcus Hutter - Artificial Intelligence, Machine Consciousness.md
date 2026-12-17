@@ -134,7 +134,7 @@ Yeah, in ten years or so.
 Wow. Now, of course, there is the traditional people who talk about the marriage of artificial intelligence at some level and robotics. The way it's sounding, AI is going to be ready before the robotics are. What do you think?
 
 [00:15:35] Marcus Hutter:  
-Yeah, I think so too. It seems to be very hard to produce very versatile robots with capacity similar to a human, and for many jobs, I mean, you need sort of hands, right? And well, there are robotic hands out there, but then you have the power problem and so on. But I think, in any case, to a large degree, we can separate robotics from AI. I mean, many people confuse it. They ask me, "What do you do?" I say, "I work in AI." Oh, you build robots? No, there's a big difference between the brain and the body.
+Yeah, I think so too. It seems to be very hard to produce very versatile robots with capacity similar to a human, and for many jobs, I mean, you need sort of hands, right? And well, there are robotic hands out there, but then you have the power problem and so on. But I think, in any case, to a large degree, we can separate robotics from AI. I mean, many people confuse it. They ask me, "What do you do?" I say, "I work in AI." "Oh, you build robots?" No, there's a big difference between the brain and the body.
 
 [00:16:10] Art Bell:  
 You bet.
