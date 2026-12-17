@@ -2318,10 +2318,10 @@ Ha ha! I don't know who did this, but pretty cute. One of the scariest ghost pho
 Yes, Art. This is Don in Hillsboro, Oregon.
 
 [02:37:24] Art Bell:  
-Hello, Don. And turn your radio off. Yes, sir.
+Hello, Don. And turn your radio off.
 
 [02:37:27] Caller 17 (Don):  
-There it is. And I was calling. I called you here a while back about the things, the stuff on the windshield of cars that I was going to send in and have tested.
+Yes, sir. There it is. And I was calling. I called you here a while back about the things, the stuff on the windshield of cars that I was going to send in and have tested.
 
 [02:37:36] Art Bell:  
 Yes,
