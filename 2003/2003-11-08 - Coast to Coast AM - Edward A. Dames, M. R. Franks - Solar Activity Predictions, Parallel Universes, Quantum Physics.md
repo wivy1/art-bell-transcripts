@@ -338,7 +338,7 @@ Yes, sir.
 Wow.
 
 [00:45:50] M. R. Franks:  
-And my interest-I suppose I want to start with my interest in a field known as cosmology. That's the study of the universe taken as a whole. That goes back to high school.
+And my interest-I suppose I'm going to start with my interest in a field known as cosmology. That's the study of the universe taken as a whole. That goes back to high school.
 
 [00:46:04] Art Bell:  
 All right, you are a-you're a professor of law, right?
