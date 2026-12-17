@@ -1558,10 +1558,10 @@ Say they cannot rise.
 Because Christ was male.
 
 [01:47:32] Rama P. Coomaraswamy:  
-No, no, I didn't say they couldn't rise to that
+No, no, I didn't say they couldn't rise to that level.
 
 [01:47:35] Art Bell:  
-Level. Okay.
+Okay.
 
 [01:47:36] Rama P. Coomaraswamy:  
 Many times women are much more saintly than men.
