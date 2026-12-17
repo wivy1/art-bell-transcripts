@@ -877,7 +877,7 @@ Right.
 How did you recognize yourself? How did you know it was you?
 
 [00:33:27] Caller 6 (Bob):  
-Good question. I think I've recognized my teeth because I've got these very distinct bicuspid teeth that stick out, and I never had orthodontics, and I guess I I had my permanent teeth by that age.
+Good question. I think I recognized my teeth because I've got these very distinct bicuspid teeth that stick out, and I never had orthodontics, and I guess I I had my permanent teeth by that age.
 
 [00:33:39] Art Bell:  
 A sort a sort of a Bugs Bunnyism.
@@ -919,7 +919,7 @@ Well, I think it was closer to eight or nine.
 Eight, eight or nine, whatever.
 
 [00:34:49] Caller 6 (Bob):  
-And I got it. I wish I could tell you some information. I wish I had given a few hints of like like things that happen in the future that I could tell your audience.
+And I got it. I wish I could tell you some information. I wish I had given me a few hints of like like things that happen in the future that I could tell your audience.
 
 [00:34:59] Art Bell:  
 But most of the questions that you had, I mean, obviously I understand they'd be personal.
@@ -955,7 +955,7 @@ Well, it didn't really dawn on me until this mole sort of started growing on my 
 What an interesting question. I was an annoying little sob. I'd I'd probably recognize myself. So, I guess, but I'm not. Now that I think about it, I'm not really sure. So, but but you obviously did, and what a weird thing it must have been.
 
 [00:36:28] Caller 6 (Bob):  
-I thought I just should share it with you, and maybe you can.
+I thought I just should share it with you, and maybe you can ask.
 
 [00:36:31] Art Bell:  
 And how weird it must be to think that you are going to do it. I mean, this is something that lies in your fairly immediate future.
