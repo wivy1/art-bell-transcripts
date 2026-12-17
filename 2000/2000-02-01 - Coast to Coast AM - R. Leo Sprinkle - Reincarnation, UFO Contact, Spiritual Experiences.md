@@ -1111,7 +1111,7 @@ I ran down to get a portable phone.
 [01:48:59] R. Leo Sprinkle:  
 Oh, I see. I didn't know how much of it was physical and how much it was emotional.
 
-[01:49:03] Unknown Speaker 6:  
+[01:49:03] Caller 5:  
 No,
 
 [01:49:03] Caller 5:  
@@ -1218,7 +1218,7 @@ Yeah, it's getting better. Although years ago, people would say that they were t
 [01:57:14] Art Bell:  
 Feasible,
 
-[01:57:15] Unknown Speaker 7:  
+[01:57:15] Unknown Speaker 6:  
 Huh?
 
 [01:57:16] Art Bell:  
@@ -1323,7 +1323,7 @@ Are you sure of that?
 [02:06:01] Caller 7 (Rob):  
 It was on the news. On it was on KFWB News 98 when they went to the Washington D.C.
 
-[02:06:07] Unknown Speaker 8:  
+[02:06:07] Unknown Speaker 7:  
 Boy,
 
 [02:06:07] Art Bell:  
@@ -1476,7 +1476,7 @@ Six, six, six, right?
 [02:12:29] Caller 12:  
 Equals six, six, yes, that's right. That's kind of amazing. I don't know.
 
-[02:12:33] Unknown Speaker 9:  
+[02:12:33] Unknown Speaker 8:  
 I don't know if that means,
 
 [02:12:34] Art Bell:  
