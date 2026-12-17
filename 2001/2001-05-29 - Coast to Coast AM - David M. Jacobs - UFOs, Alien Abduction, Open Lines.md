@@ -1580,7 +1580,13 @@ But all I could make out were the small, statuesque outlines of these small deer
 I appreciate you bringing it forward. West of the Rockies, you're on the air. Hello.
 
 [02:25:44] Caller 9:  
-Yes, hello. Hello. Yes, hello. I'm here.
+Yes, hello.
+
+[02:25:45] Art Bell:  
+Hello?
+
+[02:25:46] Caller 9:  
+Yes, hello. I'm here.
 
 [02:25:47] Art Bell:  
 Good.
