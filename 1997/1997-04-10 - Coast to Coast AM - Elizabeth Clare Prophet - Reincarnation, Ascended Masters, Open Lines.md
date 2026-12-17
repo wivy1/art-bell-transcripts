@@ -1864,13 +1864,13 @@ Why do you think the locals, just because you lived near there, would think you 
 [02:30:44] Caller 22 (Louise):  
 Because we were from California, also,
 
-[02:30:47] Unknown Speaker 6:  
+[02:30:47] Caller 22 (Louise):  
 And she moved from California.
 
 [02:30:48] Art Bell:  
 Well, there's a lot of people that moved from California out to my state and Montana and Idaho and all kinds of spacier places.
 
-[02:30:57] Unknown Speaker 6:  
+[02:30:57] Caller 22 (Louise):  
 This is what occurred, and we saw the locals bankrupt at least a dozen businesses of people that came and moved from California and set up businesses there who were not associated with her, but the locals got became so paranoid that they felt that anybody from California.
 
 [02:31:17] Art Bell:  
