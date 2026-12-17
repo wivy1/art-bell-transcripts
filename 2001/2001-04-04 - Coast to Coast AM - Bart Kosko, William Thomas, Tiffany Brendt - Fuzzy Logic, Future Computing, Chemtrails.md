@@ -1256,7 +1256,7 @@ That's right.
 The cheapest computer has a backup, and so as you back up, would you like just to back up your last year or two of brain thought?
 
 [01:08:12] Art Bell:  
-I don't know. I probably wouldn't go for the last year or two, but there would be segments. Yes, I pick out segments and I'd say let's have a look at it.
+I don't know. I probably wouldn't go for the last year or two, but there would be segments. Yes, I'd pick out segments, and I'd say, "Let's have a look at it."
 
 [01:08:17] Bart Kosko:  
 Wouldn't it be fun just to relive the best moments and the worst moments of your life and vary that at will?
@@ -1271,7 +1271,7 @@ And relive it, Art, not just like watching on a screen, which is sort of a poor 
 You are there.
 
 [01:08:34] Bart Kosko:  
-You are there. Let me tell you what we're really getting at here. We're trying to exorcise a little demon, a little thing called the homunculus, the little man who sits behind the screen in the brain pulling the levers, just like in the movie, by the way, Men in Black, which parodied that idea very well. And here's the way to think about that. If you eat an apple, I ask you, "Why did you eat that apple?" And you say, "I wanted to." Fine. "Why did you want to?" "Because my will wanted to." Okay. Here's where it gets difficult. Okay. Why did your will want to? There's really no good answer at that point, and this reveals the fiction. There's no little Art sitting inside the brain pulling the levers. It's much more complicated. What there is is something like the United Nations, or something like a whole bunch of warring, competing neural circuits that are fighting for control. For example, if you look at an image, and in the image is an apple. I say, "All right, look at the apple." You can focus your attention somehow that you can't explain on that apple. Now we can explain that now mathematically. We have tools that show how that selective attention works. There's some neurons in the thalamus that seem to line up and create a false sense of searchlight for the illusion. We can replicate those kinds of things.
+You are there. And let me tell you what we're really getting at here. We're trying to exorcise a little demon, a little thing called the homunculus, the little man who sits behind the screen in the brain pulling the levers, just like in the movie, by the way, Men in Black, which parodied that idea very well. And here's the way to think about that. If you eat an apple, I ask you, "Why did you eat that apple?" And you say, "I wanted to." Fine. "Why did you want to?" "Because my will wanted to." Okay, and here's where it gets difficult. Okay, why did your will want to? There's really no good answer at that point, and this reveals the fiction. There's no little Art sitting inside the brain pulling the levers. It's much more complicated. What there is is something like the United Nations, or something like a whole bunch of warring, competing neural circuits that are fighting for control. For example, if you look at an image, and in the image is an apple, I say, "All right, look at the apple." You can focus your attention somehow that you can't explain on that apple. Now we can explain that now mathematically. We have tools that show how that selective attention works. There's some neurons in the thalamus that seem to line up and create a false sense of searchlight for the illusion. We can replicate those kinds of things.
 
 [01:09:39] Art Bell:  
 Oh my.
@@ -1286,7 +1286,7 @@ Yes, please.
 We cannot have it both ways. We cannot enjoy the wonderful advances in science and biology and mathematics, and at the same time keep these old concepts, Art, that came around, so far as we know, before there was civilization. Notions of self and the way we speak and the language; these are going to have to give way to different concepts.
 
 [01:10:01] Art Bell:  
-How do you really know that that will end up being true? How do you really know that if you download bit by bit or collectively, my entire brain that you really have the emotional me, the real me, all of me?
+How do you really know that that will end up being true? How do you really know that if you download, bit by bit or collectively, my entire brain, that you really have the emotional me, the real me, all of me?
 
 [01:10:21] Bart Kosko:  
 Well, again, I can work out the math of why glass breaks when I shatter it, but technically, I have to break the glass each time to test that hypothesis. We don't know until you actually do it, of course. But you can make some very good, reasoned guesses. But I want to stress the neural systems we work with, the fuzzy systems we work with, both obey the wonderful property of universal approximation. They, in theory, could do anything. That's presumably why nature stumbled upon these devices, and is developing ways we're still trying to figure out. We work with the simplest; just four or five neurons can often recognize very complex arrays of patterns. And again, you have over a hundred billion working in your brain that have been tuned for millions of years through your ancestors. So we have a much better sense that with that kind of computational power, the distributed parallel neural power that everybody has in their brain, and not just in the brain, just what you have in your big toe is pretty impressive, and your spine is very impressive, that you're able to approximate a lot of things. By the way, a lot of things that we can't right now imagine. The true capabilities of the human mind, if you look at it mathematically, are beyond comprehension.
@@ -1295,7 +1295,7 @@ Well, again, I can work out the math of why glass breaks when I shatter it, but 
 It brings up another really interesting possibility. If I can be uploaded to a machine or even another human brain, then why would it not be possible to virtually record or upload the experiences of another person? Let's say somebody who does the idiotic, crazy, insane Eco-Challenge. I don't know if you've seen any of that stuff. These people torture themselves to death. And have me experience every minute of that Eco-Challenge.
 
 [01:12:06] Bart Kosko:  
-You're touching on something a lot of us expect that someday we won't live to see it. Unfortunately, those of us in the tank might come out and witness it. But someday this will be a form of entertainment. It's exactly that. But it's more than that.
+You're touching on something a lot of us expect that someday we won't live to see it, unfortunately. Those of us in the tank might come out and witness it. But someday this will be a form of entertainment. It's exactly that. But it's more than that.
 
 [01:12:18] Art Bell:  
 Oh, it's much more than that. It's so much more than that. Why wouldn't? Why shouldn't we be afraid, scared to death of that? Because that kind of available reality. I mean, they talk about reality TV. This would be actually being there, doing it, feeling every cut, every bruise, every bit of pain, every everything that person experienced. That would be so overwhelming and so encompassing that it would be tempting to forego life for one extreme experience after another.
