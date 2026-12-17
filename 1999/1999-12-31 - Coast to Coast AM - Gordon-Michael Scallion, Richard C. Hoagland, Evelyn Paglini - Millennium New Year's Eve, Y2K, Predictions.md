@@ -185,7 +185,7 @@ Observatory. All right, hold it right there, Gordon. As a giant observatory. Now
 Forty,
 
 [00:28:30] Ross Mitchell:  
-I promise you so, take this place, I'll stay, just for me, take a big ride, take a big ride, take a big ride. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at seven five seven two seven twelve twenty two. The wild card line is open at one seven seven five seven two seven twelve ninety five. And to call us on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three.
+I promise you so, take this place, I'll stay, just for me, take a big ride, take a big ride, take a big ride. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at seven five seven two seven twelve twenty two. The wild card line is open at 1-775-727-1295. And to call us on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three.
 
 [00:29:17] Ross Mitchell:  
 This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
@@ -4605,7 +4605,7 @@ Eighty. All the home computers. but otherwise none of that is Y two K related. T
 AM 840 KXNT.
 
 [05:10:30] Ross Mitchell:  
-To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach out at 1-777 three three. For sign callers, may recharge at one seven seven five seven two seven twelve twenty two, or use the wildcard line at one seven seven five seven two seven twelve ninety five. To recharge on the toll free international line, call your AT eight hundred eight nine three zero nine zero three. This is coast to coast AM with Art Bell on the Premier Radio Networks.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach out at 1-777 three three. For sign callers, may recharge at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To recharge on the toll free international line, call your AT eight hundred eight nine three zero nine zero three. This is coast to coast AM with Art Bell on the Premier Radio Networks.
 
 [05:11:25] Art Bell:  
 You know what this is? This song. I've played it for years. I think I've been playing this song now for, I don't know, ten years. It's a very special piece. It's called Little Ballerina Blue. It's by George Fischoff. And a couple of years ago, George Fischoff contacted me, and I was desperate. I had an old tape, you know, and it was from something very scratchy. But I would play it anyway because I love the piano so much. And somehow George Fischoff in New York got hold of me and thanked me for playing the record and said, "I said send me, gotta send me a copy." And so he said, "Well, there aren't any. Well, maybe a couple of forty-five." So he found a new forty-five of it and sent it to me, and I got it and I realized I don't have a record player. I don't have anything that would play a record, a vinyl record. But my network did, so I sent it to my network, and they of course preserved it for me on a better medium. And that's what this is, George Fischoff and Little Ballerina Blue. I'm Art Bell, and it's a new millennium, and it looks like it's going pretty well out there, folks. these years, I like that. All right. Let us now examine some of the somewhat pathetically incorrect predictions made for 1999 in 1998. Number 63, China marches into North Korea. Bonk. Number 64, Denver wins the Super Bowl by three. Now I'm not sure about this one, but as I remember, it was more of a knockout than that. So I'm going to give it a bonk if I'm wrong. Somebody correct me. Number 65, the 49ers by 14. Well, bonk. Number 66. sixty-six, a device to stop interrupting yourself will be devised.
@@ -5336,7 +5336,7 @@ You know that reminds me. We just had a commercial by Larry King, the first one 
 AM 840 KXNT.
 
 [05:58:06] Ross Mitchell:  
-Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at one seven seven five seven two seven twelve twenty two. The wildcard line is open at one seven seven five seven two seven twelve ninety five. to call it on the toll-free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. to call it on the toll-free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [05:58:44] Art Bell:  
 Well, this absolutely marks my longest show. It's going to be an eight-hour show in about twenty-four and a half minutes, and it will be the new year in Samoa, which is the last time zone at the top of this coming hour, and we will have gone all the way around.

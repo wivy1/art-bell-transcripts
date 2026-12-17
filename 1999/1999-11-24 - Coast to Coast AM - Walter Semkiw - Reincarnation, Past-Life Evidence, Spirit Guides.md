@@ -2213,7 +2213,7 @@ What a pretty good idea!
 Yeah, just wondered that, and I thought maybe you'd ask Ed Dames next time you talk to him.
 
 [02:49:01] Art Bell:  
-I will indeed. Thank you. Oh, what a pretty interesting concept that the the inscriptions that we have found in ancient Egypt, and I might add, by the way, elsewhere, are future visions as opposed to ancient civilizations. One has to imagine the possibility, anyway, right? That they are future visions, essentially remote viewed by somebody in the past, Because remote viewing, or its rough equivalent, if not its modern refinement, have always been with human beings in terms of ability. Do the wild thing at seven seven five seven two seven one two nine five.
+I will indeed. Thank you. Oh, what a pretty interesting concept that the the inscriptions that we have found in ancient Egypt, and I might add, by the way, elsewhere, are future visions as opposed to ancient civilizations. One has to imagine the possibility, anyway, right? That they are future visions, essentially remote viewed by somebody in the past, Because remote viewing, or its rough equivalent, if not its modern refinement, have always been with human beings in terms of ability. Do the wild thing at 775-727-1295.
 
 But David, I can't allow you to put your last name on the air.
 

@@ -286,7 +286,7 @@ And when he got into the office, we never heard the topic come from his lips aga
 Yeah, that sit down that I was talking about a little while ago. Hold on, everybody, stay right where you are. We'll take a break here at the top of the hour, and then we'll continue with Dr. Heather Ann Harder, who is a Democrat, running for the presidency. Very, very interesting woman. I've interviewed her before. And those eyes can read license plates and the part in your hair. That's another issue. Privacy. privacy. Also Stephen Bassett, America's only UFO lobbyist. I'm Art Bell, and this is
 
 [00:34:30] Ross Mitchell:  
-Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at one seven seven five seven two seven twelve twenty two, or use the wildcard line at one seven seven five seven two seven twelve ninety five. To reach Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:35:07] Art Bell:  
 Ah, secrets. That's what we're talking about right now. My guest is my guests actually are Stephen Bassett, who is a lobbyist in Washington D.C. lobbyist, but a lobbyist trying to get disclosure with regard to the possibility of extraterrestrial life or whatever is going on out there. And we have with us from New Hampshire a presidential candidate, Dr. Heather Anne Harder, who's been on the program previously. In a moment, we'll get back to both of them, and we'll keep talking about secrets. It is really an honor to have Dr. Heather Anne Harder, who's in New Hampshire, campaigning away, climbing a pretty big mountain, I must say, trying to get some attention and get into the debates and really get into the primaries. But she she is indeed a candidate for the presidency on the Democrat side.
@@ -434,7 +434,7 @@ You take care, and we'll be back with Stephen Bassett and Richard C. Hoagland an
 You're listening to the Twin Cities Talk Station, AM fifteen hundred KSTP. When the wind blows.
 
 [00:53:02] Ross Mitchell:  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, one eight eight hundred eight two five five zero three three. First time callers may reach Art at one seven seven five seven two seven twelve twenty two, and the wild card line is open at one seven seven five seven two seven twelve ninety five. To reach Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, one eight eight hundred eight two five five zero three three. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three.
 
 [00:53:41] Art Bell:  
 When the wind blows, and the wind did blow today here in the desert. Good morning, everybody. I'm Art Bell, and coming up in a moment, we will continue with Stephen Bassett, who is our nation's only ufologist lobbyist. Maybe that sounds better. Ufology lobbyist. in a moment will be joined by the esteemed Richard C. Hoagland, founder of the Enterprise Mission, author of the Monuments of Mars. Oh, we've got some news about that too, and numerous videos addressing a range of space and science-related topics. He of course received the Angstrom Medal for his excellence in science in 1993, and he is beloved. All the halls of NASA, as you well know, and I always add somehow.
@@ -596,7 +596,7 @@ So it arose out of that. Brad Sparks and Todd Zekel, but listening Richard and a
 I agree with you, Peter, completely. Listen, we're at the top of the hour. Everybody, hold on. We'll be right back with more of this. Maybe there's still time to get some of you out there with the right new
 
 [01:12:19] Ross Mitchell:  
-Want to take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at one seven seven five seven two seven twelve twenty two. The wild card line is open at one seven seven five seven two seven twelve ninety five. And to reach Art on the toll free international line, call your AT&T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Want to take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:12:54] Art Bell:  
 That's who we are. Good morning. I have with me a whole array of people. It's Disclosure Two Thousand. Richard C. Hoagland is here. Stephen Bassett is here. Mr. Gersten is here, and we're just going to tell you about all kinds of things. Peter Gersten, as we go throughout the night, we're going to be touching on all kinds of things that relate to disclosure and how we can achieve it. And I've got a pretty encouraging fax here, which I'll read you in a moment.
@@ -800,7 +800,7 @@ You're listening to the Twin Cities Talk Station, AM 1500 KSTP.
 Where will I be without my woman?
 
 [01:30:46] Ross Mitchell:  
-Callers may reach Art Bell in the Kingdom of Nye at one seven seven five seven two seven twelve twenty two. This is Coast to Coast AM with Art Bell.
+Callers may reach Art Bell in the Kingdom of Nye at 1-775-727-1222. This is Coast to Coast AM with Art Bell.
 
 [01:30:55] Art Bell:  
 It is indeed. Good morning, everybody. We are doing what we call Disclosure two thousand, and I've got a really, really good fax here that I think is something I'll pose to the group in a moment. And the group is composed presently of Stephen Bassett, Peter Gersten, and Richard C. Hoagland. I'm Art Bell. In a moment, we'll get back to it. All right, the following question comes for the whole group from Joe in Bel Air, and it is as follows, Dear Art, the questions are easily answered by McCain and the other candidates, except for Gore. The answer to " Are you aware?" is no. This is the candidate speaking. No, but if it's true, when I'm elected, I'll make sure that I find out the truth. Since I'm outside the loop, as you are, I could not now say whether there's any truth to, and you get the idea. The result of this answer would be to defuse the question, gain audience sympathy, and allow it to be buried for the indefinite future. Gore, on the other hand, has a bigger problem since he should be aware of what's going on, since from the presidency, of course, who knows whether the president knows anything? How would he find out if the truth keepers don't want him to? Any comments?
@@ -1029,7 +1029,7 @@ I'll keep you informed about February seventh.
 Please do.
 
 [01:48:50] Ross Mitchell:  
-I want to take a ride, call Art Bell from West of the Rockies at 1-800-618-8255, East of the Rockies 1-800-825-5033. First time callers may reach Art at one seven seven five seven two seven twelve twenty two. The Wild Card line is open at one seven seven five seven two seven twelve ninety five. And to call Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+I want to take a ride, call Art Bell from West of the Rockies at 1-800-618-8255, East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The Wild Card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:49:33] Art Bell:  
 Ah, yes, it is. Well, you know, I think the best idea of the whole night, and I really mean this, is the questions, the injection into the campaign of questions from you out there. You can do it. All of you can do it. When you see a candidate appearing on Larry King or any other show, when you see a candidate in some sort of forum, you know where they answer questions, town hall meetings, that kind of thing. Well, go to my website, download the questions, assert yourself, call in, and remember what I said. By the way, when you get the call screener, be sure to tell them something like you want to ask about campaign finance reform. That'll zip right through. Then when you get on the air, ask them the real question. I mean, Howard sends his army forward with silly things, phone people up with. This is not so silly, and maybe we'll get a few serious responses. So, yes, I think it's a wonderful idea. Download the questions, come up with one of your own, but get it to one of the candidates, one way or the other, and let them know you're serious. We've still got Richard C. Hoagland, who's got a bomb he's going to drop, and Stephen Bassett. We'll have Bassett for just a few more moments, so we'll get to him first, and then Richard's bomb.
@@ -1305,7 +1305,7 @@ All right, hold on, Richard. We'll be right back.
 You're listening to the Twin Cities Talk Station, AM
 
 [02:06:44] Ross Mitchell:  
-Of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at one seven seven five seven two seven twelve twenty-two, or use the wildcard line at one seven seven five seven two seven twelve ninety-five. To reach Art on the toll-free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:07:54] Art Bell:  
 All right, we're going to finish up what Richard is dropping on us about the Polar Lander, the lost Polar Lander, or is it the found Polar Lander? We don't know yet, I guess.
@@ -1620,7 +1620,7 @@ Absolutely.
 All right, good. We'll do it. Richard C. Hoagland is here. He'll spend the last hour on the phones. So if you have a question, here we are. I'm Art Bell. This is Coast to Coast AM.
 
 [02:25:51] Ross Mitchell:  
-Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. First time callers may reach Art at area code seven seven five seven two seven twelve twenty two, or call the Wild Card Line at seven seven five seven two Ninety-five to talk with Art on the toll-free international line. Call your AT&T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell.
+Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card Line at seven seven five seven two Ninety-five to talk with Art on the toll-free international line. Call your AT&T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell.
 
 [02:26:27] Art Bell:  
 That's exactly what it is. Good morning, everybody. Richard C. Hoagland is here, and we're about to go to the phones. First, though, the usual required and energetic commercial messages. See, I knew that we would get this kind of fax just real quickly, Richard. It says, " Dear Art, if there is an alien base on Mars, due to the lack of atmosphere, it would certainly be underground. The Mars Lander signal says it's underground. One plus one equals the lander is underground in their base. Thank you, Lonnie.
@@ -2006,7 +2006,7 @@ You're listening to the Twin Cities Talk Station, AM fifteen hundred KSTP.
 Lots of lovin' for a man.
 
 [02:44:55] Ross Mitchell:  
-Call Art Bell in the at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at one seven seven five seven. Control card line is open at one seven seven five seven two seven twelve ninety five. To reach Art on the toll free international line, call your AT and T zero nine zero three. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at one seven seven five seven. Control card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T zero nine zero three. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:45:26] Art Bell:  
 I'll tell you, I've got a fax here for Richard. I mean, this is right down his alley. He's going to melt when he hears this. So we'll do that in a moment. All right. First of all, I have a Richard C. Hoagland kind of fax. I mean, if there ever was one, this is it. Richard, listen to the following, and then I've got some hard questions for you. Okay? Okay.
