@@ -5,7 +5,7 @@
 **Topics:** Greenhouse Extinctions, Global Warming  
 
 [00:00:01] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be in the world's prolific time zones. Each and every one covered by this program, Coast to Coast AM, the very largest program of its sort in the world. I'm Art Bell. Great to be with you, an honor and a privilege to be escorting you through the weekend. The webcam photograph is a nondescript photograph taken of me about an hour ago or so, and we're on Asia Watch, of course. Asia is due June 1st by C-section, and not that there's any hint of it, so not to worry you unduly, but, you know, should I have to leave the program early, you'll know why. Now, a couple of things I want to cover before I get into the world news-the ever depressing world news. There's been a big controversy about the picture Chad took, Chad's photograph, and I-I looked at that very carefully. It's a-it's unlike most UFO photographs. It's extremely clear, extremely detailed, and you know, I've wondered a lot about it. What could it be? It looked to me, it looked oddly terrestrial in a way, and not enough to be extraterrestrial. Beyond that, I'm not prepared to make any judgments. However, I did get an interesting fast blast just before the program tonight from Stanley in Ivor, Virginia. I guess it is Ivor, Ivor, Virginia. And Stanley says, " Art, I can prove the Chad UFO pictures are fake." Now, I don't know if this proves it or not, but he goes on. Just download the photo, and then, in quotes, open with. That's the option when you right-click, I think. Open with Notepad, and you can clearly see the word Adobe written all, all in the code within all the code. And he gave his phone number, and I called it. I didn't have enough time to try it myself before the program, but I know that we're just packed with computer geniuses out there who will quickly try this and let me know what they find. So, just thought I'd toss that out and see. You know, and the fact that Adobe was involved at some point doesn't necessarily make it fake. However, if the claim is that it was taken with film and then scanned and put directly up, then I guess it would be a problem if true. So, some of you out there, most of you, I would guess, who have computers, give it a shot, see what happens. Now, turning to the never-to-disappoint, depressing news, and it is U.S. deaths. The headline near grim Memorial Day mark. Americans have opened nearly a thousand new graves to bury U.S. troops killed in Iraq since Memorial Day a year ago. The figure is telling and expected to rise in coming months. In the period from Memorial Day 2006 through Saturday, 980 soldiers and marines died in Iraq, compared to 807 deaths the previous year. And with the Baghdad security operation now three and a half months old, even President Bush, of course, is predicting a very difficult summer for U.S. forces. Anybody with brainstorms on this war, don't be afraid to pick up the phone. Iraq's prime minister and two top American officials flew to the blistering western desert Saturday in a rare joint outing to highlight gains there in the fight against insurgents. Hours before the military reported the deaths of eight more U.S. troops, one of those killed a Marine, died in combat in Anbar Province, once the site of some of the fiercest, fiercest fighting, rather, in the country, and where the U.S. ambassador, the American commander in Iraq, and the Iraqi leader traveled on Saturday. For nearly a decade, Dr. Jack Kevorkian waged an incredibly defiant campaign to help other people kill themselves. The retired pathologist left bodies at hospital emergency rooms, motels, videotaped a death that was broadcast on CBS 60 Minutes. His actions prompted battles over assisted suicide in many, many states. Standing in the baking sun outside the U.S. consulate in Monterrey, hundreds of Mexicans wait anxiously for temporary work visas. But even before they were fingerprinted and interviewed for the permit, many had already paid recruiters thousands of dollars in hopes of easing the ways. Applying the U.S. guest worker program is a complex and sometimes criminal network of foreign recruiters, who extort lots of money from poor migrants, then keep them on the job by forcing them into debt and threatening their families back home. Ukraine's feuding president and prime minister agreed early Sunday to hold an early parliamentary election September 30th, thus defusing a months-long political crisis that had been threatening to escalate into violence. We found a decision which is a compromise, according to the president, and he was quoted as saying that by the Interfax news agency after emerging from eight hours of tense talks. Now, now we can say the political crisis in Ukraine is over. Lindsay Lohan arrested, suspicion of driving under the influence Saturday after her convertible struck a curb. And investigators found what they believe is cocaine at the scene. According to police, Lohan, 22, other people were in her 2005 Mercedes SL65 when it crashed on Sunset Boulevard around 5:20 a.m. Sergeant Mike Foxen said it appeared Lohan was speeding. Well, everyone seems to have a suggestion to get two wayward whales lingering in Sacramento River to swim 70 miles back to the Pacific. One person suggesting towing, towing the orcas. That'd be interesting. I've been seeing it on the news all week long, and no matter what they try, the whales don't seem to want to go. Just one more item before the break. Rescuers suspended their search Saturday for a man now presumed to be the sixth person killed by rising waters in central Texas. Forecasters warn the recurring rain could cause more flooding across the plains. Forecasters issued flood warnings. Said the storms have dumped more than Gettys ten inches of rain in some areas. Probably, they say it will continue through at least Sunday. Roadways washed out. Some intersections remaining closed Saturday after two days of rain pounded central Texas. Governor Rick Perry activated the National Guard troops to be deployed in Waco, Austin, and San Antonio for the holiday weekend. Dozens of people were plucked from rising waters on Friday. So trouble in Texas-big trouble. All right. In a moment, we'll look at a couple of other stories. Well, there's climate news. The U.S. has rejected any prospect of a deal on climate change at the G8 summit in Germany next month. This is according to a leaked document. Had to be leaked for us to get it. Despite Tony Blair's declaration on Thursday that Washington would sign up to at least the beginnings of action to cut carbon emissions, a note attached to a draft document circulated by Germany says the U.S. is fundamentally fundamentally opposed to the proposals. Period. The note written in red ink says the deal runs " quote counter" to our overall position and crosses multiple red lines in terms of what we simply cannot agree to. This document called final, but we never agreed to any of the climate language present in the document. We have tried to tread lightly, but there's only so far we can go given our fundamental opposition to the German position. It says the tone is blunt, with whole pages of the draft crossed out, even the mildest statements about confirming previous agreements rejected. The proposals within the sections titled " Fighting Climate Change" and " Carbon Markets" are fundamentally incompatible with the president's approach to climate change. It it doesn't describe the president's approach. This is a very interesting story, and and for those of you who want to know where it comes from, it's `CNN.com`. Reuters. The Southern Ocean around Antarctica is so loaded now with carbon dioxide that it can barely absorb any more. So more of the gas will stay in the atmosphere to warm up the planet. Human activity, the main culprit, said researcher Corinne Le Quéré, Le Quéré, I guess it is, who called the finding very alarming. The phenomenon was not expected to be apparent for decades," she said in a telephone interview from the University of East Anglia in Britain. We thought we'd be able to detect only the second half, detect all of this in the second half of the century, say around 2050 or so," she said. But data from 1981 through 2004 show the sink is already full of carbon dioxide, so I find this really quite alarming. The Southern Ocean is one of the world's biggest reservoirs of carbon, known as a carbon sink. When carbon is in a sink, whether it's in the ocean or a forest, both which can lock up carbon dioxide, it stays out of the atmosphere and does not contribute to global warming. The new research, published in the latest section of the journal Science, indicates the Southern Ocean has been saturated with carbon dioxide since at least the 1980s. This is significant because the Southern Ocean accounts for about 15 percent of the total global carbon sink. Increased winds over the last half century are to blame for the change, she said. These winds blend the carbon dioxide through the Southern Ocean, mixing the naturally occurring carbon that usually stays deep down within with human-caused carbon. And I suppose one would have to be concerned that somehow something would release all of this carbon dioxide all of a sudden, whether it be in an ocean, or locked in ice, or wherever it would be, suddenly adding to the amount of global warming we've already got going on. All right, first hour we promise unscreened open lines, so here they come. Couple of things to remember: one, when I answer the phone, you must immediately, especially with unscreened open lines, because I'm just boom coming right to the line. So when I answer and say you're on the air, you've got to reach over and turn your radio off, boom, just like that. Number two, if at all possible, have something compelling to say for you know the whole audience. It's a big audience out there, so rather than you know keep it at a personal level of some kind, or with some question that might be better answered in email, if you've got something that would interest everybody, then we are interested in you. West of the Rockies, 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers, we love you. Area code eight one eight five zero one four seven two one. Wildcard line folks, area code eight one eight five zero one four one zero nine. And if you're outside the country, no problem. The following portal will get you here. Get hold of your operator, have her call for you. Toll free eight hundred eight nine three zero nine zero three. That's eight hundred eight nine three zero nine zero three. Let us go to the first time caller line and say, " Yo, you're on the air."
+From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be in the world's prolific time zones. Each and every one covered by this program, Coast to Coast AM, the very largest program of its sort in the world. I'm Art Bell. Great to be with you, an honor and a privilege to be escorting you through the weekend. The webcam photograph is a nondescript photograph taken of me about an hour ago or so, and we're on Asia Watch, of course. Asia is due June 1st by C-section, and not that there's any hint of it, so not to worry you unduly, but, you know, should I have to leave the program early, you'll know why. Now, a couple of things I want to cover before I get into the world news-the ever depressing world news. There's been a big controversy about the picture Chad took, Chad's photograph, and I-I looked at that very carefully. It's a-it's unlike most UFO photographs. It's extremely clear, extremely detailed, and you know, I've wondered a lot about it. What could it be? It looked to me, it looked oddly terrestrial in a way, and not enough to be extraterrestrial. Beyond that, I'm not prepared to make any judgments. However, I did get an interesting fast blast just before the program tonight from Stanley in Ivor, Virginia. I guess it is Ivor, Ivor, Virginia. And Stanley says, "Art, I can prove the Chad UFO pictures are fake." Now, I don't know if this proves it or not, but he goes on. Just download the photo, and then, in quotes, open with. That's the option when you right-click, I think. Open with Notepad, and you can clearly see the word Adobe written all, all in the code within all the code. And he gave his phone number, and I called it. I didn't have enough time to try it myself before the program, but I know that we're just packed with computer geniuses out there who will quickly try this and let me know what they find. So, just thought I'd toss that out and see. You know, and the fact that Adobe was involved at some point doesn't necessarily make it fake. However, if the claim is that it was taken with film and then scanned and put directly up, then I guess it would be a problem if true. So, some of you out there, most of you, I would guess, who have computers, give it a shot, see what happens. Now, turning to the never-to-disappoint, depressing news, and it is U.S. deaths. The headline near grim Memorial Day mark. Americans have opened nearly a thousand new graves to bury U.S. troops killed in Iraq since Memorial Day a year ago. The figure is telling and expected to rise in coming months. In the period from Memorial Day 2006 through Saturday, 980 soldiers and marines died in Iraq, compared to 807 deaths the previous year. And with the Baghdad security operation now three and a half months old, even President Bush, of course, is predicting a very difficult summer for U.S. forces. Anybody with brainstorms on this war, don't be afraid to pick up the phone. Iraq's prime minister and two top American officials flew to the blistering western desert Saturday in a rare joint outing to highlight gains there in the fight against insurgents. Hours before the military reported the deaths of eight more U.S. troops, one of those killed a Marine, died in combat in Anbar Province, once the site of some of the fiercest, fiercest fighting, rather, in the country, and where the U.S. ambassador, the American commander in Iraq, and the Iraqi leader traveled on Saturday. For nearly a decade, Dr. Jack Kevorkian waged an incredibly defiant campaign to help other people kill themselves. The retired pathologist left bodies at hospital emergency rooms, motels, videotaped a death that was broadcast on CBS 60 Minutes. His actions prompted battles over assisted suicide in many, many states. Standing in the baking sun outside the U.S. consulate in Monterrey, hundreds of Mexicans wait anxiously for temporary work visas. But even before they were fingerprinted and interviewed for the permit, many had already paid recruiters thousands of dollars in hopes of easing the ways. Applying the U.S. guest worker program is a complex and sometimes criminal network of foreign recruiters, who extort lots of money from poor migrants, then keep them on the job by forcing them into debt and threatening their families back home. Ukraine's feuding president and prime minister agreed early Sunday to hold an early parliamentary election September 30th, thus defusing a months-long political crisis that had been threatening to escalate into violence. We found a decision which is a compromise, according to the president, and he was quoted as saying that by the Interfax news agency after emerging from eight hours of tense talks. Now, now we can say the political crisis in Ukraine is over. Lindsay Lohan arrested, suspicion of driving under the influence Saturday after her convertible struck a curb. And investigators found what they believe is cocaine at the scene. According to police, Lohan, 22, other people were in her 2005 Mercedes SL65 when it crashed on Sunset Boulevard around 5:20 a.m. Sergeant Mike Foxen said it appeared Lohan was speeding. Well, everyone seems to have a suggestion to get two wayward whales lingering in Sacramento River to swim 70 miles back to the Pacific. One person suggesting towing, towing the orcas. That'd be interesting. I've been seeing it on the news all week long, and no matter what they try, the whales don't seem to want to go. Just one more item before the break. Rescuers suspended their search Saturday for a man now presumed to be the sixth person killed by rising waters in central Texas. Forecasters warn the recurring rain could cause more flooding across the plains. Forecasters issued flood warnings. Said the storms have dumped more than Gettys ten inches of rain in some areas. Probably, they say it will continue through at least Sunday. Roadways washed out. Some intersections remaining closed Saturday after two days of rain pounded central Texas. Governor Rick Perry activated the National Guard troops to be deployed in Waco, Austin, and San Antonio for the holiday weekend. Dozens of people were plucked from rising waters on Friday. So trouble in Texas-big trouble. All right. In a moment, we'll look at a couple of other stories. Well, there's climate news. The U.S. has rejected any prospect of a deal on climate change at the G8 summit in Germany next month. This is according to a leaked document. Had to be leaked for us to get it. Despite Tony Blair's declaration on Thursday that Washington would sign up to at least the beginnings of action to cut carbon emissions, a note attached to a draft document circulated by Germany says the U.S. is fundamentally fundamentally opposed to the proposals. Period. The note written in red ink says the deal runs "quote counter" to our overall position and crosses multiple red lines in terms of what we simply cannot agree to. This document called final, but we never agreed to any of the climate language present in the document. We have tried to tread lightly, but there's only so far we can go given our fundamental opposition to the German position. It says the tone is blunt, with whole pages of the draft crossed out, even the mildest statements about confirming previous agreements rejected. The proposals within the sections titled "Fighting Climate Change" and "Carbon Markets" are fundamentally incompatible with the president's approach to climate change. It it doesn't describe the president's approach. This is a very interesting story, and and for those of you who want to know where it comes from, it's `cnn.com`. Reuters. The Southern Ocean around Antarctica is so loaded now with carbon dioxide that it can barely absorb any more. So more of the gas will stay in the atmosphere to warm up the planet. Human activity, the main culprit, said researcher Corinne Le Quéré, Le Quéré, I guess it is, who called the finding very alarming. The phenomenon was not expected to be apparent for decades," she said in a telephone interview from the University of East Anglia in Britain. We thought we'd be able to detect only the second half, detect all of this in the second half of the century, say around 2050 or so," she said. But data from 1981 through 2004 show the sink is already full of carbon dioxide, so I find this really quite alarming. The Southern Ocean is one of the world's biggest reservoirs of carbon, known as a carbon sink. When carbon is in a sink, whether it's in the ocean or a forest, both which can lock up carbon dioxide, it stays out of the atmosphere and does not contribute to global warming. The new research, published in the latest section of the journal Science, indicates the Southern Ocean has been saturated with carbon dioxide since at least the 1980s. This is significant because the Southern Ocean accounts for about 15 percent of the total global carbon sink. Increased winds over the last half century are to blame for the change, she said. These winds blend the carbon dioxide through the Southern Ocean, mixing the naturally occurring carbon that usually stays deep down within with human-caused carbon. And I suppose one would have to be concerned that somehow something would release all of this carbon dioxide all of a sudden, whether it be in an ocean, or locked in ice, or wherever it would be, suddenly adding to the amount of global warming we've already got going on. All right, first hour we promise unscreened open lines, so here they come. Couple of things to remember: one, when I answer the phone, you must immediately, especially with unscreened open lines, because I'm just boom coming right to the line. So when I answer and say you're on the air, you've got to reach over and turn your radio off, boom, just like that. Number two, if at all possible, have something compelling to say for you know the whole audience. It's a big audience out there, so rather than you know keep it at a personal level of some kind, or with some question that might be better answered in email, if you've got something that would interest everybody, then we are interested in you. West of the Rockies, 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers, we love you. Area code 818-501-4721. Wildcard line folks, area code 818-501-4109. And if you're outside the country, no problem. The following portal will get you here. Get hold of your operator, have her call for you. Toll free 800-893-0903. That's 800-893-0903. Let us go to the first time caller line and say, "Yo, you're on the air."
 
 [00:12:59] Caller 1:  
 Ah, hello, Art.
@@ -41,7 +41,7 @@ I see.
 And we don't know what it was.
 
 [00:14:09] Art Bell:  
-Okay, well, I certainly don't either. But I appreciate the report, and I would I would not really attribute any of those characteristics to a meteorite at all. Nor, by the way, and I've said this a million times before. Let me say it again. Inevitably, when something comes crashing to the ground, people say, "Well, it was a meteorite." We don't know that until you find the hot rock, or even one tested that's cold. You don't know that it was a meteorite. There's simply no way to know that. And so I think they people tend to sling that term around too easily when you see something flashing across the sky. I suppose the natural human instinct is to assign a logical conclusion to it, but until you find that rock, well, wild card line. You're on the air. Hello.
+Okay, well, I certainly don't either. But I appreciate the report, and I would not really attribute any of those characteristics to a meteorite at all. Nor, by the way, and I've said this a million times before. Let me say it again. Inevitably, when something comes crashing to the ground, people say, "Well, it was a meteorite." We don't know that until you find the hot rock, or even one tested that's cold. You don't know that it was a meteorite. There's simply no way to know that. And so I think they people tend to sling that term around too easily when you see something flashing across the sky. I suppose the natural human instinct is to assign a logical conclusion to it, but until you find that rock, well, wild card line. You're on the air. Hello.
 
 [00:15:03] Caller 2 (Rick):  
 Hey, Art. How's it going?
@@ -58,11 +58,11 @@ Yes, sir.
 [00:15:12] Caller 2 (Rick):  
 I was listening to your show some weeks ago, but with David Sereda.
 
-[00:15:17] Unknown Speaker 1:  
-Huh.
+[00:15:17] Art Bell:  
+Uh-huh.
 
 [00:15:18] Caller 2 (Rick):  
-And he was mentioning about how our government has UFOs and how they re, reverse engineered some some craft.
+And he was mentioning about how our government has UFOs and how they re, reverse engineered some craft.
 
 [00:15:26] Art Bell:  
 Yes.
@@ -176,13 +176,13 @@ How would I end it?
 That's right.
 
 [00:20:06] Caller 4 (Mike):  
-Well, you you all had a guest on named Lev Navrozov a couple years ago. George was the one who interviewed him.
+Well, you all had a guest on named Lev Navrozov a couple years ago. George was the one who interviewed him.
 
 [00:20:14] Art Bell:  
 Hold that thought, sir. We're we're at a break point here. I'm going to hold you through the break because that's what I really want to hear from anybody who has a good idea how we get out of there with our skins. I'm Art Bell. It is. I am, and it's my pleasure to be here. When I said with our skins intact, I guess I meant our national honor. We we really aren't going to get out of there with our skins intact. In fact, thousands of them have already been taken. So it's I've I've sat and I've thought about this war and thought about it and thought about it. And there's got to be a way to win it and be done, or get out and just conclude it was a bad idea to begin with. I'm not sure. Anyway, we'll get back to our caller in a moment. Just very briefly on the Chad photo, yeah, I I know the fact that appears there doesn't automatically mean that it's fake at all. It's a very very interesting photograph. My only comment on it would be, and it certainly is clear, that it looks more terrestrial than it does extraterrestrial. But you've got to admit, boy, they're good photographs. I guess people have been able to duplicate it. The problem is, we're in the day and age when you can duplicate anything, when there's virtually no way to ensure that a photograph is the real McCoy anymore. I don't care what it is, even photographs of little green guys and little gray guys and all the rest of it and craft. It's I'm afraid we've entered an age where, well, they used to be Polaroids, right? And you could you could almost bank on a Polaroid being real. That day's now gone. All right, let's bring back our first time caller line and say you've had a few minutes to get over. How would you end this? How would you? What kind of exit strategy at this point would you come up with?
 
 [00:22:07] Caller 4 (Mike):  
-Well, Art, that that really leaves one at a loss. And yes, I have had some time to think it over as to whether we could end this gracefully, as you were asking. Yes. I really am at a loss for that. It seems to me that the best the best thing is to contemplate is what is the worst case scenario consequence if and when we do leave, because obviously that region of the world is essential; it supplies a fair enough share of petroleum to the rest of the world. That if it were to fall into disarray, that it would have lasting geopolitical consequences.
+Well, Art, that really leaves one at a loss. And yes, I have had some time to think it over as to whether we could end this gracefully, as you were asking. Yes. I really am at a loss for that. It seems to me that the best thing is to contemplate is what is the worst case scenario consequence if and when we do leave, because obviously that region of the world is essential; it supplies a fair enough share of petroleum to the rest of the world. That if it were to fall into disarray, that it would have lasting geopolitical consequences.
 
 [00:22:44] Art Bell:  
 Okay, well, you and I are on the same page. I, I have no idea at this point how it can be ended, and I think that's why I've said in the past, you know, we're there, right or wrong, and I guess wrong, based on the information that got us there. That was all wrong, but we are there. And about the best argument you can make for continuing in any way at all is that we're probably killing people who, given enough time, would figure out a way to come to the United States and kill as many of us as they could. Wildcard line, you're on the air. Hi.
@@ -199,8 +199,11 @@ Hey, hi. I'm sitting here with my friend Jim at the base of Cathedral Rock on th
 [00:23:33] Art Bell:  
 Ah, fire away.
 
-[00:23:35] Unknown Speaker 2:  
-Is this us? It is.
+[00:23:35] Unknown Speaker 1:  
+Is this us?
+
+[00:23:36] Art Bell:  
+It is.
 
 [00:23:37] Caller 6 (David Sereda):  
 Hey, Art. It's David Sereda.
@@ -209,13 +212,13 @@ Hey, Art. It's David Sereda.
 Hey, David.
 
 [00:23:40] Caller 6 (David Sereda):  
-I was just talking. We were just hiking up Cathedral Rock in the dark, and I heard I heard my name on your show. And last night we came up here and we saw something pretty amazing.
+I was just talking. We were just hiking up Cathedral Rock in the dark, and I heard my name on your show. And last night we came up here and we saw something pretty amazing.
 
 [00:23:51] Art Bell:  
 Like what?
 
 [00:23:52] Caller 6 (David Sereda):  
-It is Venus. Not a single FAA light on it. And I looked at it on the night vision binoculars, well, my friend Jim and my girlfriend were looking at it to the naked eye, and it was truly going faster than Mach four. It started out really slow, and it just started accelerating faster and faster and faster, and disappeared from their sight. And I saw it on the night vision, as faint as the faintest stars you can see on night vision, which means when you look in night vision, you see stars that the human eye can't see even on a clear night. So that's right. It's way out there. This thing was moving so fast, not a single flash, so definitely no FAA lights on it. And you know, and I've seen those pictures you're talking about. I I agree with you on that one.
+It is Venus. Not a single FAA light on it. And I looked at it on the night vision binoculars while my friend Jim and my girlfriend were looking at it to the naked eye, and it was truly going faster than Mach four. It started out really slow, and it just started accelerating faster and faster and faster, and disappeared from their sight. And I saw it on the night vision, as faint as the faintest stars you can see on night vision, which means when you look in night vision, you see stars that the human eye can't see even on a clear night. So that's right. It's way out there. This thing was moving so fast, not a single flash, so definitely no FAA lights on it. And you know, and I've seen those pictures you're talking about. I agree with you on that one.
 
 [00:24:37] Art Bell:  
 You do.
@@ -248,16 +251,16 @@ And still, you live.
 I'm going to tell you something. Most of the ships, the UFOs seen in the United States, are government. Well, we used to send them a lot of ships to take a shoot down and get the technology.
 
 [00:26:45] Art Bell:  
-We.
+We?
 
 [00:26:47] Art Bell:  
-Who who are we? Where are? In other words, you're alien from where?
+Who are we? Where are? In other words, you're alien from where?
 
 [00:26:51] Caller 7:  
-Yeah, but we we don't we don't send them around here anymore.
+Yeah, but we don't we don't send them around here anymore.
 
 [00:26:54] Art Bell:  
-Where Where are you from?
+Where are you from?
 
 [00:26:57] Caller 7:  
 We don't build ships that you can shoot out of the air really easy.
@@ -284,7 +287,7 @@ No alien is doing it.
 Okay. Where are you from? Is a question. Five seconds to answer. Four.
 
 [00:27:22] Caller 7:  
-I I I I can't tell you stuff like that.
+I I can't tell you stuff like that.
 
 [00:27:25] Art Bell:  
 Why not? If you can call up and call radio talk programs, say I'm an alien, then you can surely tell me where you're from.
@@ -296,31 +299,31 @@ Well, yeah, I've talked to the government stuff. Can't, I can't tell you that.
 All right. Let's pass that by. All right. What about the abductions?
 
 [00:27:41] Caller 7:  
-Alien abductions are not done by aliens. It's highly unethical. We we just wouldn't do it.
+Alien abductions are not done by aliens. It's highly unethical. We just wouldn't do it.
 
 [00:27:47] Art Bell:  
 You wouldn't.
 
 [00:27:48] Caller 7:  
-And we wouldn't need to for any reason. The things that they do are entirely human. Like like they they examine people and stuff. We've been here a long long time.
+And we wouldn't need to for any reason. The things that they do are entirely human. Like they examine people and stuff. We've been here a long long time.
 
 [00:28:01] Art Bell:  
 Why would humans, military or otherwise, need to take cows into anything at all? They could get their hands on all the cows they wanted.
 
 [00:28:09] Caller 7:  
-I know we we wouldn't do anything like that. We.
+I know we wouldn't do anything like that. We.
 
 [00:28:12] Art Bell:  
 So in other words, it doesn't make sense to you either.
 
 [00:28:14] Caller 7:  
-Why? So
+Why?
 
 [00:28:16] Art Bell:  
-It doesn't make any sense to you.
+So it doesn't make any sense to you?
 
 [00:28:19] Caller 7:  
-No. Personally, I I I don't know.
+No. Personally, I don't know.
 
 [00:28:23] Art Bell:  
 All right. Let's try another question. Why are you here?
@@ -386,7 +389,7 @@ Oh, hey, hey, this is John in Colorado.
 Yes, John.
 
 [00:32:46] Caller 9 (John):  
-I was wondering if there was anybody out there that could talk about Time Wave Zero. I mean, as you probably know, Terence McKenna took the King Wen arrangement of the 64 hexagrams in the I Ching and grafted on a fractal graph and know, of course, the graph coincides with rise and fall of civilizations here on Earth, and then it takes a nosedive in December 21st, 2012. I know Terence McKenna has passed on, but is there anyone out there that can talk about his work?
+I was wondering if there was anybody out there that could talk about Time Wave Zero. I mean, as you probably know, Terence McKenna took the King Wen arrangement of the 64 hexagrams in the I Ching and graphed it on a fractal graph and, you know, of course, the graph coincides with rise and fall of civilizations here on Earth, and then it takes a nosedive in December 21st, 2012. I know Terence McKenna has passed on, but is there anyone out there that can talk about his work?
 
 [00:33:17] Art Bell:  
 I don't know. It's a good question. Somebody certainly should be carrying on what Terence Terence was such a great man, wasn't he? An amazing, an amazing individual who was just absolutely brilliant. Despite all of the experimentation that he did, he was nothing short of brilliant. What a loss! So somebody out there must be continuing his work. Wildcard line, you're on the air. Hi.
@@ -425,13 +428,13 @@ Hi, I'm the Ghost Brother, and I'm here to cause death and destruction. I'm just
 Yes.
 
 [00:34:30] Caller 11 (Ron):  
-Okay. I have a story to tell you. I saw about a few months ago. There was. I live right on Long Island, right by the beach. And one night, a Friday night, it was a boat came ashore, a big tanker, and there was a lot of action going on by the by the by the beach, trying to get the tanker to go back in. It was stuck on the sand for about like almost two days, I think.
+Okay. I have a story to tell you. I saw about a few months ago. There was. I live right on Long Island, right by the beach. And one night, a Friday night, it was a boat came ashore, a big tanker, and there was a lot of action going on by the beach, trying to get the tanker to go back in. It was stuck on the sand for about like almost two days, I think.
 
 [00:34:52] Art Bell:  
 Right.
 
 [00:34:52] Caller 11 (Ron):  
-In the middle, I was watching the sky, and I saw like a green light suspended. It was didn't look like a star because it was too bright on top of the water. About it looked like maybe it was about a few miles offshore, and I was just staring at it, and suddenly it just dropped and it fell straight down into the water. And it couldn't have been a plane or anything because there was no flashing. It didn't flash or anything. It was just bright green light that was that was suspended in the air and then it just let go and fell straight down. Any idea what that could have been?
+In the middle, I was watching the sky, and I saw like a green light suspended. It was didn't look like a star because it was too bright on top of the water. About it looked like maybe it was about a few miles offshore, and I was just staring at it, and suddenly it just dropped and it fell straight down into the water. And it couldn't have been a plane or anything because there was no flashing. It didn't flash or anything. It was just bright green light that was suspended in the air and then it just let go and fell straight down. Any idea what that could have been?
 
 [00:35:21] Art Bell:  
 No, but I do have a comment on it, and that is that what is it? Two thirds of the of the surface of the Earth, I believe, is covered by ocean, isn't it? About two thirds. So, if an extraterrestrial civilization wanted to monitor us and wanted a base, why not put it underwater? And one, I think, entirely underdone aspect of ufology is the number of sightings that have been made at sea. The number of navy people who have seen things both on sonar and with their own eyes that have descended into the ocean. I mean, it would be an ideal place. You could come and go and virtually have every chance of being undetected, right? West of the Rockies, you're on the air.
@@ -449,13 +452,13 @@ It's supposed to be the new Area 51, and there's a couple local airspaces that a
 That may well be, but an awful lot of people, sir, are saying this or that is the new Area 51. Let me tell you, Area 51 is still there and expanding,
 
 [00:36:46] Caller 12:  
-Right. And so is Michael Army Airfield. In the last three years, the government has poured in over five billion dollars into this this little tiny airfield in the middle of Utah.
+Right. And so is Michael Army Airfield. In the last three years, the government has poured in over $5 billion into this little tiny airfield in the middle of Utah.
 
 [00:36:54] Art Bell:  
 And what do you think they're doing?
 
 [00:36:56] Caller 12:  
-I think what they're talking about that system that can they can launch anywhere in the United anywhere in the world in fifteen minutes. I believe that's what they're developing there, because the airspace associated with that airfield goes from the surface to flight level five eight zero fifty eight thousand feet. Nowhere else in the United States is that is that airspace controlled like that.
+I think what they're talking about that system that can they can launch anywhere in the United anywhere in the world in fifteen minutes. I believe that's what they're developing there, because the airspace associated with that airfield goes from the surface to flight level five eight zero fifty eight thousand feet. Nowhere else in the United States is that airspace controlled like that.
 
 [00:37:18] Art Bell:  
 Wow.
@@ -467,7 +470,7 @@ Yeah.
 All right, you may well be onto something. Have you taken a look at Google Earth lately and looked for photographs of it?
 
 [00:37:27] Caller 12:  
-Yes, I have. You can find it. It's out in the middle of nowhere. It's about four, about 15 miles from the actual base itself. The base is southeast of, no, I'm sorry, southwest of Salt Lake City, and then then there's a single two-lane road that goes out to the airfield, out in the middle of nowhere.
+Yes, I have. You can find it. It's out in the middle of nowhere. It's about four, about 15 miles from the actual base itself. The base is southeast of, no, I'm sorry, southwest of Salt Lake City, and then there's a single two-lane road that goes out to the airfield, out in the middle of nowhere.
 
 [00:37:45] Art Bell:  
 What can you actually see? Can you see landing strips? Can you see hangars? That kind of thing?
@@ -491,7 +494,7 @@ She kept me away.
 Oh no, no, no! Wait, there was a time. We were in the middle of. Oh, that's right. I remember. No, there was a guest on. Yes. And I was aware that you were on the line waiting, and I had an option to either answer the phone or not, J.C., and I chose not to.
 
 [00:38:40] Caller 13 (J.C.):  
-Not to, because I was going to shout down that disgustinger with my truth, and that's beside the point anyway. Because I want to address you about your your fully you've fully ascended into the realm of food pornography, pizza punch pornography, and I told you to happen, people. Oh, that he would be on the forefront of doing this, and you have done it. You have unleashed. How dare you do this to America? Indulging and encouraging the butchery and gluttony among ours.
+Not to, because I was going to shout down that disgustinger with my truth, and that's beside the point anyway. Because I want to address you about your fully you've fully ascended into the realm of food pornography, pizza punch pornography, and I told you this was going to happen, people. Oh, that he would be on the forefront of doing this, and you have done it. You have unleashed. How dare you do this to America? Indulging and encouraging the butchery and gluttony among ours.
 
 [00:39:13] Art Bell:  
 Gluttony, huh?
@@ -530,13 +533,13 @@ Ah, you betcha. Listen, Peter, I know you're going to be talking a lot about CO2
 Yeah, I got some gas on the mind.
 
 [00:41:08] Art Bell:  
-Gas on the mind. I read a story in the first hour that shocked me, and it's from `CNN.com`. I have a feeling it came-I believe it came from England through Reuters. It says the Southern Ocean around Antarctica is so loaded with carbon dioxide, it can barely absorb any more. So more of the gas will stay in the atmosphere to warm up the planet. Now, the scientist who found this says human activity is the main culprit. Corinne Le Quéré, something like that, saying she didn't expect this phenomena to be apparent for decades, but apparently, Antarctica is simply loaded. It's carbon sink, and it's now loaded with CO2 to the point that it can't hold any more. A quote here is: "A possibility that in a warmer world, the Southern Ocean, the strongest ocean sink for CO two, is weakening, and is certainly a cause for concern." Had you read that?
+Gas on the mind. I read a story in the first hour that shocked me, and it's from `cnn.com`. I have a feeling it came-I believe it came from England through Reuters. It says the Southern Ocean around Antarctica is so loaded with carbon dioxide, it can barely absorb any more. So more of the gas will stay in the atmosphere to warm up the planet. Now, the scientist who found this says human activity is the main culprit. Corinne Le Quéré, something like that, saying she didn't expect this phenomena to be apparent for decades, but apparently, Antarctica is simply loaded. It's carbon sink, and it's now loaded with CO2 to the point that it can't hold any more. A quote here is: "A possibility that in a warmer world, the Southern Ocean, the strongest ocean sink for CO2, is weakening, and is certainly a cause for concern." Had you read that?
 
 [00:42:12] Peter Ward:  
-No, but I've been following it from another point of view. The Northern Ocean, as you know, cold water takes more CO two than warm. The Northern Oceans in the Arctic have taken on so much CO two that their acidity has risen to the point that all the small, tiny little mollusks called pteropods, which are the base of the food chain, their shells are being etched off their back. It's so acid that the marine mollusks can't secrete calcium carbonate shells. That's trouble. I hadn't heard about the Southern Ocean, but it's just more food, more more wood on the fire here.
+No, but I've been following it from another point of view. The Northern Ocean, as you know, cold water takes more CO2 than warm. The Northern Oceans in the Arctic have taken on so much CO2 that their acidity has risen to the point that all the small, tiny little mollusks called pteropods, which are the base of the food chain, their shells are being etched off their back. It's so acid that the marine mollusks can't secrete calcium carbonate shells. That's trouble. I hadn't heard about the Southern Ocean, but it's just more food, more more wood on the fire here.
 
 [00:42:48] Art Bell:  
-All right. Well, I'm you know I'm just a layman here, Peter. I really am. And here would be my question: I understand that CO two is trapped in these waters. Is there any anything that could come along and suddenly cause these oceans to release what they have? Cause these carbon sinks to let go, as it were.
+All right. Well, I'm you know I'm just a layman here, Peter. I really am. And here would be my question: I understand that CO2 is trapped in these waters. Is there any anything that could come along and suddenly cause these oceans to release what they have? Cause these carbon sinks to let go, as it were.
 
 [00:43:14] Peter Ward:  
 Yeah, absolutely. And it's funny that in Science Magazine this past week, for the first time ever, investigators looking at the ice core records from Antarctica discovered that three times during the Pleistocene, the ice ages, huge amounts of carbon dioxide came right out of solution as big bubbles, just as you're describing. And this has been theorized for a long time, but here is the first time there's proof that it happened out of an ocean. We know it's happened out of a lake. Art, do you remember that horrible situation in Africa, Lake Nyos, in the eighties?
@@ -572,7 +575,7 @@ All right, just for a moment, let's stick with the dinosaurs. I apparently had t
 Well, that beautiful Sinclair oil sign, all those years as you drive
 
 [00:46:24] Art Bell:  
-Did it to me, I guess. So, if could could you describe, Peter. Essentially, what happened when that when that hit? In other words, here we've got a world. I don't know how the continents were then. I have no way of knowing. But essentially, breathable air. The dinosaurs were breathing air, right? So, breathable air, and these great big monsters, for the most part, suddenly dropped dead. Now, what actually happened in the world to cause that?
+Did it to me, I guess. So, if could you describe, Peter, essentially what happened when that hit? In other words, here we've got a world. I don't know how the continents were then. I have no way of knowing. But essentially, breathable air. The dinosaurs were breathing air, right? So, breathable air, and these great big monsters, for the most part, suddenly dropped dead. Now, what actually happened in the world to cause that?
 
 [00:46:59] Peter Ward:  
 Well, when that asteroid hit, very quickly, the so much material was thrown up into space, and we know where the crater is, of course. It's the Chicxulub crater in the Yucatán Peninsula. So, the crater now is two hundred kilometers across. So, one 120 mile wide crater, and think of the volume of rock that was thrown up into space. Well, not all of it went into orbit. Some came back quickly, and as it comes back, the hot rocks they get hot, heated, and catch fire to things when they hit the ground. So the forest caught on fire. We know that much. Secondly, all the dust obliterates the sun for a while, so we have the sunlight photosynthesis photosynthesis stops, and we have an awful lot of sulfur material because it hit in a sulfur rich sedimentary rock sequence. So you've got sulfuric acid. So the place becomes very acidified. You've got worldwide global forest fires, and you've got a lot of dust falling on everything, and that's that's a nice prescription for species death.
@@ -596,7 +599,7 @@ It would take something about that serious to do what was done, wouldn't it?
 Well, we thought so, Art. And after that was discovered in 1980, we thought all the mass extinctions were caused by these asteroids. And indeed, one by one, we went out. We scientists who are interested in this and extinction after extinction, we couldn't find that evidence, and it was getting very frustrating. And I think the actual cause has been discovered only in the last three or four years. It's by a lot of different people. Well, one in particular, a man named Lee Kump from Penn State, and he has suggested. And I've gone out to many of these sites and found confirming evidence that these mass extinctions are caused by short-term global warming, which creates a series of bacteria in the oceans which produce toxic hydrosulfide gas, hydrogen sulfide. So we've got a case where the world is poisoned by poison gas.
 
 [00:49:22] Art Bell:  
-Yikes. Where are we in that in that scenario right now?
+Yikes. Where are we in that scenario right now?
 
 [00:49:30] Peter Ward:  
 Yeah, that's what spooks me a lot. We're at 380 parts per million carbon dioxide and rising, and we're rising at about two parts per million per year. But that is accelerating. If the geological record tells us, we can measure directly what CO2 levels were in the past. We know that every one of these, what I call greenhouse extinctions, happened when CO2 was at or had risen above 1,000 parts per million, and secondly, they could only take place when all of the ice caps have melted. If we melt our ice caps,
@@ -605,7 +608,7 @@ Yeah, that's what spooks me a lot. We're at 380 parts per million carbon dioxide
 Which we're doing,
 
 [00:50:08] Peter Ward:  
-Which we're doing very quickly, and interestingly, I have one of the great experts on ice caps down in my guest bedroom, Joe Kirschvink from Caltech, the man who discovered Snowball Earth, is here for four days working with me. And I asked him tonight. I said, "Look, I'm going to be on Art Bell tonight. And how long do you think it would take to melt Greenland?" And he said, "A thousand years at the rate we're going." Well, that sounds like a long time, but geologically, it's an instant. So we could start this gas attack mass extinction process in a thousand years or somewhat less. Well, we're starting the process now, but we've got a thousand years to correct it.
+Which we're doing very quickly, and interestingly, I have one of the great experts on ice caps down in my guest bedroom, Joe Kirschvink from Caltech, the man who discovered Snowball Earth, is here for four days working with me. And I asked him tonight. I said, "Look, I'm going to be on Art Bell tonight. And how long do you think it would take to melt Greenland?" And he said, "A thousand years at the rate we're going." Well, that sounds like a long time, but geologically, it's an instant. So we could start this gas attack mass extinction process in 1,000 years or somewhat less. Well, we're starting the process now, but we've got 1,000 years to correct it.
 
 [00:50:47] Art Bell:  
 Assuming that the thousand year figure is correct, what would you do between now and then, or now and the no turning back point, to correct it?
@@ -617,7 +620,7 @@ Well, it's simple fix. Well, I tell my audiences when they ask about this, tongu
 Professor, you know we can't do that.
 
 [00:51:19] Peter Ward:  
-No. So step two is we have to reduce man-made CO two emissions. It's very simple, but it's
+No. So step two is we have to reduce man-made CO2 emissions. It's very simple, but it's
 
 [00:51:27] Art Bell:  
 Oh, it's not simple.
@@ -635,10 +638,10 @@ Right there, we see the crux of the problem. Well, the U.S. too.
 The U.S. has rejected any prospect of a deal on climate change at the G8 summit in Germany next month. That's a leak, but apparently, we've crossed out entire pages and paragraphs and just basically said no.
 
 [00:52:01] Peter Ward:  
-Yeah, I saw the same thing. And if global warming makes Hades hotter, I hope those those leaders of ours who who have done that get consigned down to that hot place down below.
+Yeah, I saw the same thing. And if global warming makes Hades hotter, I hope those leaders of ours who have done that get consigned down to that hot place down below.
 
 [00:52:17] Art Bell:  
-Ah, yes, I I don't know. I mean, you call I call on individuals. I try and do what I can. I've got solar panels up. I've got wind power. I even though I've got some nice big cars that are fun to drive, I don't drive them for the most part. They sit in the garage, and I drive a little car, little four banger, and I guess individuals can do that. But you know the way it's going right now, we love our big cars, we love our SUVs, and we're not changing. And as you point out, China, India, other countries are emerging into. Well, in fact, I'm told China will be ahead of us in another year.
+Ah, yes, I don't know. I mean, you call I call on individuals. I try and do what I can. I've got solar panels up. I've got wind power. I even though I've got some nice big cars that are fun to drive, I don't drive them for the most part. They sit in the garage, and I drive a little car, little four banger, and I guess individuals can do that. But you know the way it's going right now, we love our big cars, we love our SUVs, and we're not changing. And as you point out, China, India, other countries are emerging into. Well, in fact, I'm told China will be ahead of us in another year.
 
 [00:53:00] Peter Ward:  
 Yeah, I've heard the same thing, Art. And the other aspect that's also troubling is that India by 2050 will be the world's most populous country. They'll have passed China.
@@ -650,7 +653,7 @@ Really?
 Yeah, as we know, China and India are both have huge emerging middle classes, and of course they want to have what we've always had, which are two cars in every garage, and it's going to certainly be economically a race between those two to see who can get that middle class in place first, and that's going to be a giant problem for controlling climate and control it. We must, Art. We absolutely cannot screw this up. We have to get a hold and reduce CO2.
 
 [00:53:41] Art Bell:  
-Well, again, I go back to this story. Most of these stories have to come through Great Britain. We don't originate them here, but this this worries me. On the let me again read a little more of it this time to you. And I had you read this yet? You had not, huh?
+Well, again, I go back to this story. Most of these stories have to come through Great Britain. We don't originate them here, but this worries me. On the let me again read a little more of it this time to you. And I had you read this yet? You had not, huh?
 
 [00:53:58] Peter Ward:  
 I heard about it yesterday from a number of the websites and
@@ -665,7 +668,7 @@ I was outraged to hear about it this morning. But it is true. You're absolutely 
 My God, it let's see. It says since the beginning of the Industrial Revolution, the world's oceans have absorbed about a quarter of the 500 gigatons of carbon emitted into the atmosphere by humans. 500 gigatons. Now, what I'm worried about again, and I really am worried about this, a thousand years. To most people listening right now, hey, that sounds pretty good. You know, that's okay for children. That's okay for grandchildren. A thousand years. That sounds pretty good. Everybody's going to okay. Let's not worry about it. What I'm worried about is some sort of trigger that would cause a release in perhaps just one of these oceans, releasing its CO two suddenly.
 
 [00:55:00] Peter Ward:  
-No, that would be a catastrophe. And again, the physics of this has been worked out. It is possible. There's an even a scarier prospect, or that's quite related to that. What if it isn't CO two that gets out, but what if it's methane? There's a guy at Northwestern named Greg Ryskin, who's a chemical engineer, a couple years ago, did some calculations that the Black Sea has at its base, at its bottom, enormous quantities of methane, which could come out of solution, and were this to happen, of course, methane is flammable. So you have this big bubble of methane come out, and it's struck by lightning. And in his scenario, he had this floating over China and burning up about half of Asia. Well, everybody laughed, ha ha ha. Except the physics is quite correct. And now, I mean, your statement about the storage of CO two the same happens to methane. And so we have these unbelievable greenhouse gases. And let's just say that the CO two does come out. You've got an all of a sudden a huge plug of new greenhouse gas into the atmosphere. And Art, you know about feedbacks. That when we melt ice, the albedo of the planet reduces. Albedo, of course, is reflectivity. So all the ice, when it goes away from Greenland and Antarctica, exposes black rock, which absorbs more sunlight, which makes the planet warmer, which melts more ice, which makes more warmth, and so you see how this this circular pattern goes. And it's funny you talk about tipping points because again, my friend Joe Kirschvink said, " Look, he's really worried about one of these runaway tipping points, and perhaps this sudden release of CO two would do just that. In which case, the thousand year estimate, as he said downstairs, is is out the window. It would be much faster.
+No, that would be a catastrophe. And again, the physics of this has been worked out. It is possible. There's an even a scarier prospect, or that's quite related to that. What if it isn't CO two that gets out, but what if it's methane? There's a guy at Northwestern named Greg Ryskin, who's a chemical engineer, a couple years ago, did some calculations that the Black Sea has at its base, at its bottom, enormous quantities of methane, which could come out of solution, and were this to happen, of course, methane is flammable. So you have this big bubble of methane come out, and it's struck by lightning. And in his scenario, he had this floating over China and burning up about half of Asia. Well, everybody laughed, ha ha ha. Except the physics is quite correct. And now, I mean, your statement about the storage of CO two the same happens to methane. And so we have these unbelievable greenhouse gases. And let's just say that the CO two does come out. You've got an all of a sudden a huge plug of new greenhouse gas into the atmosphere. And Art, you know about feedbacks. That when we melt ice, the albedo of the planet reduces. Albedo, of course, is reflectivity. So all the ice, when it goes away from Greenland and Antarctica, exposes black rock, which absorbs more sunlight, which makes the planet warmer, which melts more ice, which makes more warmth, and so you see how this this circular pattern goes. And it's funny you talk about tipping points because again, my friend Joe Kirschvink said, "Look, he's really worried about one of these runaway tipping points, and perhaps this sudden release of CO two would do just that." In which case, the thousand year estimate, as he said downstairs, is is out the window. It would be much faster.
 
 [00:56:49] Art Bell:  
 If we had a thousand parts per million right now,
@@ -674,19 +677,19 @@ If we had a thousand parts per million right now,
 Yep.
 
 [00:56:55] Art Bell:  
-What would it be like? Would we be unable to breathe? What what would the what change will occur with a thousand parts per million?
+What would it be like? Would we be unable to breathe? What would the what change will occur with a thousand parts per million?
 
 [00:57:05] Peter Ward:  
-Well, we have a pretty good geological record of past CO two, and the last time we had a thousand parts per million was sixty million years ago. It was the Eocene. It was the last time that we have the fossils of crocodiles and palm trees past the Arctic Circle all the way up almost to the North Pole. So that world would be absolutely globally warmed. But at the same time, a thousand ppm certainly you could breathe. CO two at that level isn't going to affect us physiologically. But what will happen, and the biggest danger aside from these real catastrophes that Art that you've you've honed in on, the biggest catastrophe, of course, would be the sea level rise, and I talked about a thousand years from now that we could start this this this pathway to the mass extinction. But a thousand years from now, the sea level rise will have finished, and we will have sea level two hundred and forty feet higher than we have now. So, yeah, a thousand years from now, there's a lot of trouble, but there would have been tons of trouble well before that.
+Well, we have a pretty good geological record of past CO2, and the last time we had a thousand parts per million was sixty million years ago. It was the Eocene. It was the last time that we have the fossils of crocodiles and palm trees past the Arctic Circle all the way up almost to the North Pole. So that world would be absolutely globally warmed. But at the same time, a thousand ppm certainly you could breathe. CO2 at that level isn't going to affect us physiologically. But what will happen, and the biggest danger aside from these real catastrophes that Art that you've honed in on, the biggest catastrophe, of course, would be the sea level rise, and I talked about 1,000 years from now that we could start this pathway to the mass extinction. But 1,000 years from now, the sea level rise will have finished, and we will have sea level 240 feet higher than we have now. So, yeah, 1,000 years from now, there's a lot of trouble, but there would have been tons of trouble well before that.
 
 [00:58:09] Art Bell:  
-How do you propose to convince people who have already sighed a big sigh of relief because you mentioned a thousand years? Why should they worry? They're not going to be around, nor will their children, or even their grandchildren.
+How do you propose to convince people who have already sighed a big sigh of relief because you mentioned 1,000 years? Why should they worry? They're not going to be around, nor will their children, or even their grandchildren.
 
 [00:58:25] Peter Ward:  
 Yeah, well, I try to spell this out. I hate to sound like I'm plugging a book, but I really in this recently written book of mine, I tried to have a timetable. Try to let people see in step by step fashion. First of all, why the past relates to the future? What can the past tell us, and what do we really need to do? I mean, this is sort of the ground truth, and it's the worst news about global warming comes from the past. By 2050, sea level will have risen at least by a meter. That alone is going to cause enormous and catastrophic changes on this planet, for the simple reason that if sea level rises three feet, the deltas, which now take actually give us about one quarter of our food, deltas are enormously productive. Well, with a one meter sea level rise, much of the deltaic areas on the planet, the Nile Delta, the Mississippi Delta, all of these rich agricultural regions get injection of salt. The sea doesn't have to cover them to have them turn into wasteland, because as you know, the salt runs up these freshwater estuaries and it kills the soil. So even by 2050, when we're peaking, human population will be heading towards nine billion. We should see a massive reduction in food. So that is our kids and our kids' kids.
 
 [00:59:43] Art Bell:  
-That's true. It is. I wonder how many billion people we can sustain, or the planet can sustain on the Earth. In fact, that's a very good question for you, which we will ask when we come back. A caller, oh, I don't know, last week or the week before said it last week actually, I believe, and he called up during the open line session and said, " You know what? All right, the real problem, and the real way to solve it, is population. Now, where are we right now? Six billion, headed for nine billion, or you know, I don't know, a lot of billions. Anyway, there really are many of us, and we want cars, we want washing machines and dryers, and you know, all over the world, people pretty much really want the same thing. They see our movies, believe me, they see our movies, and people are pretty much the same the world over. They want the comforts that we enjoy here in the U.S. So, you know, I wonder how many billions of people the planet can actually sustain. We'll ask Professor Ward in a moment. All right, Professor Ward. I know this is not really your area of expertise, but you must have given it some thought. Where are we now? Six billion and climbing.
+That's true. It is. I wonder how many billion people we can sustain, or the planet can sustain on the Earth. In fact, that's a very good question for you, which we will ask when we come back. A caller, oh, I don't know, last week or the week before said it last week actually, I believe, and he called up during the open line session and said, "You know what? All right, the real problem, and the real way to solve it, is population." Now, where are we right now? Six billion, headed for nine billion, or you know, I don't know, a lot of billions. Anyway, there really are many of us, and we want cars, we want washing machines and dryers, and you know, all over the world, people pretty much really want the same thing. They see our movies, believe me, they see our movies, and people are pretty much the same the world over. They want the comforts that we enjoy here in the U.S. So, you know, I wonder how many billions of people the planet can actually sustain. We'll ask Professor Ward in a moment. All right, Professor Ward. I know this is not really your area of expertise, but you must have given it some thought. Where are we now? Six billion and climbing.
 
 [01:00:59] Peter Ward:  
 Six billion and climbing fast.
@@ -695,10 +698,10 @@ Six billion and climbing fast.
 Climbing fast. And you said nine billion by when?
 
 [01:01:06] Peter Ward:  
-Well, some estimates are twenty fifty, others say twenty two hundred, but that's really parsing. We're certainly going to go up by a third within a couple of generations. That whole idea or question about how many people can the Earth support is funny. I'm in my office. I'm looking at a book by that title, written a few years ago, and it has some scary conclusions. How many people you can really stuff on this planet? It turns out a many, but their standard of living would be
+Well, some estimates are 2050, others say 2200, but that's really parsing. We're certainly going to go up by a third within a couple of generations. That whole idea or question about how many people can the Earth support is funny. I'm in my office. I'm looking at a book by that title, written a few years ago, and it has some scary conclusions. How many people you can really stuff on this planet? It turns out a many, but their standard of living would be
 
 [01:01:36] Art Bell:  
-Well, okay, let me let me qualify it a little bit. Not just stuff on the planet, professor, but stuff on the planet with the kind of standard of living that they're all going to want.
+Well, okay, let me qualify it a little bit. Not just stuff on the planet, professor, but stuff on the planet with the kind of standard of living that they're all going to want.
 
 [01:01:48] Peter Ward:  
 I don't think we can even have six billion people on this planet with the standard of living that we all want. And again, let's go back to carbon, Art. You can see that six billion people now with a coal fired lifestyle, which is pretty much what India and China are going to have. China, as you know, is putting online two to three coal fired electricity plants per week, and it's all coal because they don't have the oil to run their power plants; they don't have much in the way of nuclear, so coal it is. India is the same thing. So, because of these extra demand with all these new people that we're producing, we are rapidly changing the atmosphere of this planet. So that really is going to impact on our food production because it's not just the lifestyle of a middle class, but can you get your kids enough to eat? That's really going to dictate how the future unfolds.
@@ -728,7 +731,7 @@ We, we've seen it split and we've seen it slow down. We haven't seen it yet turn
 Yeah, turning off. And the other thing that even scares me more than turning off is if it changes position and starts dumping its cargo of water not way up north because way up north, by the time that water sinks down, it's cooled and cool water carries lots of oxygen. But if it shifts to the point where it drops water down that has this warm water, warm water carries no oxygen, and we know that at the end of the Paleocene, which was sixty three million years ago, the, the conveyor belt switched to the point that oxygen-free water gets dumped on the deep ocean. The deep ocean went anoxic, no oxygen, and over time the entire ocean became like the Black Sea. So that's the scenario. When that happens, a whole new type of bacteria can emerge, and these are bacteria that produce the very poisonous gas hydrogen sulfide as a byproduct of metabolism. If these things get to the surface, they can start releasing this hydrogen sulfide as big bubbles that come out, and that we think was caused what caused the Permian extinction, which was the biggest of all mass extinctions. My lab just discovered last week when my grad students finally found evidence that the Triassic-Jurassic mass extinction was caused by these great bubbles of hydrogen sulfide coming out 200 million years ago, and we have 12 others. It can certainly happen again, and and step one of that is removing the ice caps. When that happens, this process starts going.
 
 [01:06:19] Art Bell:  
-All right, let's get down to cases with the Northern Ice Cap, for example. I've seen photographs, and I think the audience has. It just scares the hell out of you. It looks, you know, in 40 or 50 years, it looks as though 40 percent or better of the ice at the North Pole is gone, just gone.
+All right, let's get down to cases with the Northern Ice Cap, for example. I've seen photographs, and I think the audience has. It just scares the hell out of you. It looks, you know, in 40 or 50 years, it looks as though 40% or better of the ice at the North Pole is gone, just gone.
 
 [01:06:41] Peter Ward:  
 Yeah, it's absolutely going very fast, and again, we don't worry too much about ice cap melting in terms of sea level rise because it's already
@@ -737,7 +740,7 @@ Yeah, it's absolutely going very fast, and again, we don't worry too much about 
 Right, because it's already in the water. I've got that part.
 
 [01:06:53] Peter Ward:  
-The stuff on Greenland-that's what scares a lot of us because Greenland is going really fast, and we're not talking about a thousand years from now. We're talking Greenland could be totally gone in a hundred to two hundred years from now.
+The stuff on Greenland-that's what scares a lot of us because Greenland is going really fast, and we're not talking about 1,000 years from now. We're talking Greenland could be totally gone in a hundred to two hundred years from now.
 
 [01:07:05] Art Bell:  
 Wow!
@@ -752,7 +755,7 @@ I have no idea, Professor, but I do know this: I know that when you mention when
 Well, let's try San Francisco, Seattle, New York, and Washington, D.C., then.
 
 [01:08:11] Art Bell:  
-Oh well, that that'll raise eyebrows.
+Oh well, that'll raise eyebrows.
 
 [01:08:13] Peter Ward:  
 Yeah. So let's try a six foot to eight foot sea level rise in these coastal cities, and you see what happens. You know, just as a an interesting little sidelight, I started asking myself because I'm writing a book proposal on what sea level rise would do to America,
@@ -767,13 +770,13 @@ And just trying to think about you know so much of cities, of the infrastructure
 What? What about Manhattan?
 
 [01:09:12] Peter Ward:  
-Well, Manhattan's in big trouble. I mean, just just Wall Street itself-you know, all that stuff-is right down the lower end of Manhattan. It's all at sea level, and you've just got water lapping up and affecting. Again, so much of that is built up, and you've got all the sewage, you've got all the electricity down there. Who's going to get in there and be able to work on that stuff when it gets flooded by seawater?
+Well, Manhattan's in big trouble. I mean, just Wall Street itself-you know, all that stuff-is right down the lower end of Manhattan. It's all at sea level, and you've just got water lapping up and affecting. Again, so much of that is built up, and you've got all the sewage, you've got all the electricity down there. Who's going to get in there and be able to work on that stuff when it gets flooded by seawater?
 
 [01:09:34] Art Bell:  
-You see, Professor, the problem is that a lot of people don't believe this, and they don't believe it because there has been a concerted effort to what you're saying.
+You see, Professor, the problem is that a lot of people don't believe this, and they don't believe it because there has been a concerted effort to debunk what you're saying.
 
 [01:09:48] Peter Ward:  
-Well, that's where the rock record really helps. And again, I've I've been on this radio tour for this book for the last two weeks, and I've been able to speak to stations all over the country. That's kind of fun. You get plunked down in a different living room night by night and talk to various radio personalities. Some places really don't believe it. I was talking.
+Well, that's where the rock record really helps. And again, I've been on this radio tour for this book for the last two weeks, and I've been able to speak to stations all over the country. That's kind of fun. You get plunked down in a different living room night by night and talk to various radio personalities. Some places really don't believe it. I was talking.
 
 [01:10:08] Art Bell:  
 I know.
@@ -794,13 +797,13 @@ Hostile is the right word. I get them. People are loath to come on. For example,
 Well, it's like the cigarette lobby. I heard was hired by the oil companies to work on the global warming campaign, just as well. So, part of it came from certainly from those groups.
 
 [01:10:58] Art Bell:  
-Well, I've had professors on the air, and you know, people will write in and say, " Well, look, you know, he's just doing it for the money." And the professor in question will frequently say, " Look, if I wanted money, I'd be doing it for the other side because if I want grants, if I want money, and I want to debunk global warming, I can get all the money I want.
+Well, I've had professors on the air, and you know, people will write in and say, "Well, look, you know, he's just doing it for the money." And the professor in question will frequently say, "Look, if I wanted money, I'd be doing it for the other side because if I want grants, if I want money, and I want to debunk global warming, I can get all the money I want."
 
 [01:11:21] Peter Ward:  
 Yeah, it's pretty dirty money, though, isn't it, Art?
 
 [01:11:24] Art Bell:  
-Well, if you're if you're selling out your beliefs, it certainly is.
+Well, if you're selling out your beliefs, it certainly is.
 
 [01:11:29] Peter Ward:  
 Well, the one that I keep hearing over and over from the call-ins is this idea that there's no connection between carbon dioxide and global temperature. And the second one I hear over and over, of course, is that even if there were, there are natural cycles, and humans have nothing to do with this whatsoever.
@@ -818,13 +821,13 @@ But I also argue with the fact that humans have nothing to do with it.
 Oh, I mean, I totally agree with you. And so, what I try to trot out is the rock record, which can tell us what CO2 was in the past, and can also tell us from the fossil record what types of animals were around. When you have a high CO2 from the rock record, and you recognize at the same time there were coral reefs all the way up to the Arctic, that there were palm trees in the Arctic, it's not really Arctic anymore. On the other hand, when we had very low carbon dioxide, we see times when we have glaciers; they're going all the way down to the mid-latitudes. CO2 got so low at certain times that we almost went completely glacial. These snowball events that I talked about. So there's a very good correspondence. And then, secondly, about humans doing it, we just have to look back to before the Industrial Revolution, you know, we had low CO two, one hundred and eighty to two hundred forty, bouncing around for the last three million years. Right, come humans, and bang, here we are.
 
 [01:13:00] Art Bell:  
-This tipping point thing, I I hear a great deal about it. We see it going on in a way up north now, as the ice melts, it gets hotter because it's darker; it absorbs more heat. Anybody who lives out here where I am in the desert, or even in other warm places, knows that if you have a white car, it gets pretty warm in the sun. If you've got a dark colored, or say a black car, it becomes completely intolerable when it sits in the sun.
+This tipping point thing, I hear a great deal about it. We see it going on in a way up north now, as the ice melts, it gets hotter because it's darker; it absorbs more heat. Anybody who lives out here where I am in the desert, or even in other warm places, knows that if you have a white car, it gets pretty warm in the sun. If you've got a dark colored, or say a black car, it becomes completely intolerable when it sits in the sun.
 
 [01:13:33] Peter Ward:  
 Absolutely.
 
 [01:13:34] Art Bell:  
-So that's what you're operating. Well, what I'm very concerned about this tipping point thing, because to a degree, professor, I'm kind of like everybody else. A thousand years, you know, my children, their children, all will be okay, pretty much. Although you say there'll be trouble around 2050, but a thousand years-that's a long way off. You're not going to get people motivated to change their lifestyles in any way at all with that kind of talk. But if you're saying something is going to happen pretty soon, you might motivate them.
+So that's what you're operating. Well, what I'm very concerned about this tipping point thing, because to a degree, professor, I'm kind of like everybody else. 1,000 years, you know, my children, their children, all will be okay, pretty much. Although you say there'll be trouble around 2050, but 1,000 years-that's a long way off. You're not going to get people motivated to change their lifestyles in any way at all with that kind of talk. But if you're saying something is going to happen pretty soon, you might motivate them.
 
 [01:14:10] Peter Ward:  
 Well, it looks like pretty soon is is certainly happening. If we if we look at the number of hot years, and if we look at the effect between this heat and the hurricane cycles, again, even though way off in the future the globally warmed world is very calm, getting there is another story. And again, the Atlantic hurricane forecast I just saw coming out is for another bang bang year. I think we got muddled to sleep last year. There were fewer than expected.
@@ -833,13 +836,13 @@ Well, it looks like pretty soon is is certainly happening. If we if we look at t
 That's right.
 
 [01:14:38] Peter Ward:  
-And people say, "Aha, it's over. We got through that." The other thing I keep finding about this whole global warming debate that's so troubling is is that people want it to be over, and the press kind of views it as well. We've done that story now. It's time to move on to something else.
+And people say, "Aha, it's over. We got through that." The other thing I keep finding about this whole global warming debate that's so troubling is that people want it to be over, and the press kind of views it as well. We've done that story now. It's time to move on to something else.
 
 [01:14:54] Art Bell:  
-I know that's our breath. A
+I know, that's our press.
 
 [01:14:56] Peter Ward:  
-Wishful thinking is going to go away.
+A wishful thinking is going to go away.
 
 [01:14:58] Art Bell:  
 All right, there have been some pretty wild ideas proposed by some scientists to technologically cool the planet, to put up some reflectors so not as much sunlight gets in. Perhaps to have a program of spraying to reflect light. Is there anything out there that is tempting, that's interesting, that might work?
@@ -851,16 +854,16 @@ Yeah, there's a lot of solutions, and my sense is that what we're going to have 
 Is the United States actively involved in this?
 
 [01:16:45] Peter Ward:  
-These are private companies, from what I heard.
+These are private companies, from what I've heard.
 
 [01:16:47] Art Bell:  
 Private companies.
 
 [01:16:48] Peter Ward:  
-It isn't even government. These are private companies that are thinking. You know, the solution to so much of this problem might have to be private enterprise. Well,
+It isn't even government. These are private companies that are thinking. You know, the solution to so much of this problem might have to be private enterprise.
 
 [01:16:57] Art Bell:  
-Where is the profit, though? I mean, why are private companies doing it? How do they make money?
+Well, where is the profit, though? I mean, why are private companies doing it? How do they make money?
 
 [01:17:02] Peter Ward:  
 Yeah, the contracts would come from governments, whole nations. They hope would glom on to this type of technology, realizing that you know after we have a couple of giant catastrophes. And I have another friend, David Battisti, who is a great modeler at the University of Washington, where I work, and he said he thinks it's going to take a huge couple of big shocks. And by shocks, he means a mass mortality of humans from a global warming-derived incident or two, to really get people to get their act together. And the other thing he said, the sad thing, it will almost demand not a global country, but a global governmental system that can bypass the various. Like the United Nations, what it should be instead of what it is, because it's going to take a concentrated global effort to get things done.
@@ -869,25 +872,25 @@ Yeah, the contracts would come from governments, whole nations. They hope would 
 Well, a million people just sat straight up in their seats when you said that.
 
 [01:17:56] Peter Ward:  
-I know they did,
+I know they did.
 
 [01:17:57] Art Bell:  
-And they said, " Gee, he's talking about a new world order. Well,
+And they said, "Gee, he's talking about a new world order."
 
 [01:18:04] Peter Ward:  
-Black helicopters. The trouble is, how else are we going to do it? We're seeing what one country can do-the United States-in torpedoing absolutely necessary ways of cutting back on CO two. We've got to get. We got. We can't let it go past four hundred seventy five. I've heard that is the number. Five hundred at the most is is really the tipping point at which CO two crashes, and we can't get back. So the people I talk to say, if we get above about five hundred, the game's over. So our
+Well, black helicopters. The trouble is, how else are we going to do it? We're seeing what one country can do-the United States-in torpedoing absolutely necessary ways of cutting back on CO2. We've got to get. We got. We can't let it go past 475. I've heard that is the number. 500 at the most is really the tipping point at which CO2 crashes, and we can't get back. So the people I talk to say, if we get above about 500, the game's over. So our
 
 [01:18:39] Art Bell:  
 Really?
 
 [01:18:40] Peter Ward:  
-Yeah, our our whole business now is to make sure we don't surpass five hundred. We're at 380 and climbing, so it's not as if we have a long time to get this done.
+Yeah, our whole business now is to make sure we don't surpass 500. We're at 380 and climbing, so it's not as if we have a long time to get this done.
 
 [01:18:49] Art Bell:  
 When, if we don't change anything, Professor, when might we hit 500? Can we project that?
 
 [01:18:56] Peter Ward:  
-Yeah, if it's two per year, so in 50 years there's a hundred right there, and at 380, 480. So 50 years from now, if things continue as they continue, we hit just about 500, we're at the tipping point. But things aren't continuing at the same rate because again, with these new Chinese plants, I noticed that Canada, which thinks of itself as such a green country, up in Edmonton they have the oil shale project. They're turning oil rock or oil shale into into oil, but at the same time they're discharging more carbon dioxide in a smaller area than any place on Earth.
+Yeah, if it's two per year, so in 50 years there's 100 right there, and it's 380, 480. So 50 years from now, if things continue as they continue, we hit just about 500, we're at the tipping point. But things aren't continuing at the same rate because again, with these new Chinese plants, I noticed that Canada, which thinks of itself as such a green country, up in Edmonton they have the oil shale project. They're turning oil rock or oil shale into oil, but at the same time they're discharging more carbon dioxide in a smaller area than any place on Earth.
 
 [01:19:36] Art Bell:  
 All right, Professor, hold it right there. Professor Peter Ward is my guest, and we will be right back. Indeed, here I am. My guest is Professor Peter Ward. Now, tell you what I'd like to do. He's going to bring on perhaps the professor is staying with him at the moment, and we'll chat with him. But you know what I want to do? I want to line up a bunch of skeptics. I really do. Now, that doesn't mean that I want a bunch of screaming and yelling because that's not what I'm after. But if you have a legitimate skeptical point of view that you would like to argue, I'd really like to get you on the air. That's the only way we're going to get past some of this. And I understand that many of you are reluctant to call with a contrarian point of view, but I want you to. So, if you have a contrarian point of view, please get your telephone, fill up the lines, and get ready. Professor Peter Ward, back in a moment. Well, all right, Professor Ward, welcome back.
@@ -902,10 +905,10 @@ Is your visitor of a mind to say a word or two?
 Well, I went down and pounded on the door, and he seems to be snoring away. Maybe not.
 
 [01:20:49] Art Bell:  
-All right. Look, I've invited the audience. The only way I can I I can reasonably see to drill this into people's heads and get them to understand is to have some contrarian points of view, and people are very hesitant to do that. You know, to approach a guest and say, "No, no, no, no, I think you're full of it," and here's why. And so I'd like to get we'll screen and we'll get to some of that. All right, it'll make it a much more interesting program. I don't want people just agreeing, or we don't get anywhere. I do want to ask you though, with respect to the Greenland ice sheet, which is very, very important because that ice, of course, is above sea level, and when it melts, if it melts, it will add to sea level in a way that'll make Manhattan and a lot of other places very uncomfortable. Now, what do we know about the stability of the Greenland ice sheet?
+All right. Look, I've invited the audience. The only way I can reasonably see to drill this into people's heads and get them to understand is to have some contrarian points of view, and people are very hesitant to do that. You know, to approach a guest and say, "No, no, no, no, I think you're full of it," and here's why. And so I'd like to get we'll screen and we'll get to some of that. All right, it'll make it a much more interesting program. I don't want people just agreeing, or we don't get anywhere. I do want to ask you though, with respect to the Greenland ice sheet, which is very, very important because that ice, of course, is above sea level, and when it melts, if it melts, it will add to sea level in a way that'll make Manhattan and a lot of other places very uncomfortable. Now, what do we know about the stability of the Greenland ice sheet?
 
 [01:21:38] Peter Ward:  
-Well, we certainly know that it's melting more rapidly now than any time since people began observing. Some curious stuff going on. It's thinning at the edges. Part of it is thickening in the center, and people have taken some false hope from that, saying, "See, it's right in the middle. It's getting thicker." But this is because it's snowing a little more heavily up there because of the warming going on all around. The thinning itself is what's so scary. It thins to a certain point where then big pieces of it break off, and much more rapid melting takes place. So it's not a straight line. It's a long, slow melt, and then a really rapid disintegration.
+Well, we certainly know that it's melting more rapidly now than any time since people began observing. There's some curious stuff going on. It's thinning at the edges. Part of it is thickening in the center, and people have taken some false hope from that, saying, "See, it's right in the middle. It's getting thicker." But this is because it's snowing a little more heavily up there because of the warming going on all around. The thinning itself is what's so scary. It thins to a certain point where then big pieces of it break off, and much more rapid melting takes place. So it's not a straight line. It's a long, slow melt, and then a really rapid disintegration.
 
 [01:22:20] Art Bell:  
 And a really rapid disintegration.
@@ -929,7 +932,7 @@ Oh, I did. I actually saw the screenplay before it came out.
 All right. Well, it of course was packed into a couple of hours, as you have to do with movies. So because of that reason, obvious liberties were taken with timelines and so forth, but that said, what about the basic science presented in it?
 
 [01:24:08] Peter Ward:  
-Oh, the science was good. It's been one of the the real worries, certainly, that Europe itself gets cold if we stop the thermohaline circulation. But what I've tried to do and spell out is that this is just going to be a hiccup along the way. Yeah, Europe's going to get cold, but not for long. The runup of carbon dioxide so heats the world that Europe cools and then warms right back up again in a few decades and runs right by that. It's kind of like a short term cooling event, and then it really takes off with this warming.
+Oh, the science was good. It's been one of the real worries, certainly, that Europe itself gets cold if we stop the thermohaline circulation. But what I've tried to do and spell out is that this is just going to be a hiccup along the way. Yeah, Europe's going to get cold, but not for long. The runup of carbon dioxide so heats the world that Europe cools and then warms right back up again in a few decades and runs right by that. It's kind of like a short term cooling event, and then it really takes off with this warming.
 
 [01:24:43] Art Bell:  
 Okay, all right. I would very much like to just sort of fool around, take a few calls. Chad in Oklahoma, you're on with Professor Ward.
@@ -941,7 +944,7 @@ Hey Art, how are you doing?
 I'm fine, Chad.
 
 [01:24:56] Caller 14 (Chad):  
-It's the first time I've called you. I've listened to you for a long time, Professor. How do you, how how can you change the the way the parts per million of carbon dioxide is in the air without putting us back in the horse-and-buggy era? How do you do that?
+It's the first time I've called you. I've listened to you for a long time, Professor. How do you, how can you change the way the parts per million of carbon dioxide is in the air without putting us back in the horse-and-buggy era? How do you do that?
 
 [01:25:11] Peter Ward:  
 Yeah, great question. And one of the things that that I've been really struck by is when I'm talking to engineering colleagues and listening to other people talk about this is that sure enough, there's going to be great challenges to our economy if we stop industrialization. You're right, we go back to horse and buggy. On the other hand, why don't we look at this from a capitalistic point of view? The country that figures out first how to really make equipment greener-the way that you have solutions to this-is going to require entirely new ways of engineering, entirely new ways of manufacturing. Somebody's going to get there first, and whoever gets there first gets there rich. China is trying its darndest right now to come up with engineering solutions on how to reduce greenhouse emissions and yet at the same time keep productivity up. It's that sort of solution, I think. I mean, look at look at Toyota. Toyota has become the number one auto seller in the in the world. It's not just their hybrids, but that has certainly helped because they have very quickly adapted to the marketplace, and the U.S. automakers have not. We have to be nimble, I think, in terms of business and certainly in terms of engineering.
@@ -971,7 +974,7 @@ Oh, that's a hit, all right. A lot of people in trouble.
 Yeah,
 
 [01:28:17] Art Bell:  
-And the way our country is set up, you know, we like to live in the suburbs and drive to work. So I just, in my wildest dreams, I cannot imagine, Professor, how we're gonna-you know-in a way, I understand what the the current administration is doing, and it's like they're kind of like they're in denial. And I can't say that I blame them because I don't. Kind of like that last caller said, how are we going to do this without sliding back to an earlier day that nobody's going to like?
+And the way our country is set up, you know, we like to live in the suburbs and drive to work. So I just, in my wildest dreams, I cannot imagine, Professor, how we're gonna-you know-in a way, I understand what the current administration is doing, and it's like they're kind of like they're in denial. And I can't say that I blame them because I don't. Kind of like that last caller said, how are we going to do this without sliding back to an earlier day that nobody's going to like?
 
 [01:28:54] Peter Ward:  
 Well, it's going to be the great challenge to us from an engineering point of view. In my own city, I'm seeing more and more more bicycles emerging. The downside of that is because we have more cars at the same time. There's an awful lot of nasty car bike wrecks going on around here.
@@ -1016,13 +1019,13 @@ Now, you see, Professor, you mentioned the name Al Gore.
 Yep.
 
 [01:31:55] Art Bell:  
-Now I can guarantee you that just mentioning the name Al Gore will obliterate the thinking processes of a third of the listeners. Right there, I mean, they are so upset with Al Gore, they they hate him so much that they will say, "Oh, if he's saying anything about Al Gore, then I'm turning the radio off." I guarantee it. That's kind of message I'll get.
+Now I can guarantee you that just mentioning the name Al Gore will obliterate the thinking processes of a third of the listeners. Right there, I mean, they are so upset with Al Gore, they hate him so much that they will say, "Oh, if he's saying anything about Al Gore, then I'm turning the radio off." I guarantee it. That's kind of message I'll get.
 
 [01:32:19] Peter Ward:  
 Well, have them call. Let's. This I love this. Let's. Let's have some give. Give and take here.
 
 [01:32:24] Art Bell:  
-Okay, we'll get it. Caller. Hello. Is that enough of an? I. I think what the caller wants to know is the ice. The ice ages and the the climate changes coming and going. The natural cycles. How positive are we that we can pin X number of percentage on human beings above and beyond any cycle going on?
+Okay, we'll get it. Caller. Hello. Is that enough of an? I. I think what the caller wants to know is the ice. The ice ages and the climate changes coming and going. The natural cycles. How positive are we that we can pin X number of percentage on human beings above and beyond any cycle going on?
 
 [01:32:48] Peter Ward:  
 Yeah, again, it's a really fair question. I guess the response is that we are. We have so much more CO two, and that we can directly relate that to human activities. This isn't the Earth spitting out more. more-that's been pretty constant. But you go back; the Industrial Revolution of 1800 was the point at which it just really started climbing out the window, and then with the 1950s and the huge run-up in human population, it accelerates. So you really can correlate the acceleration of industrialization to this acceleration of the rise of atmospheric CO2.
@@ -1043,7 +1046,7 @@ Hello.
 Anything else?
 
 [01:33:31] Caller 15 (Doug):  
-I was curious. At what point in human history, or I mean, excuse me, Earth history, can you go back to to see a level of CO2 similar to or comparable to what we have today?
+I was curious. At what point in human history, or I mean, excuse me, Earth history, can you go back to see a level of CO2 similar to or comparable to what we have today?
 
 [01:33:49] Art Bell:  
 Okay.
@@ -1079,19 +1082,19 @@ No, I doubt it either. It's my little joke.
 Come on, Gary Larson said it was smoking, and why not?
 
 [01:35:35] Caller 16 (Mike):  
-Yeah, why not? Listen, back. Let's get back to what the last caller was talking about, and the cyclical of it. What about the sun and the fact that it's heating up the Earth's core, and from that we're getting more volcanic activity, and can that be correlated to any of the CO two that the rise? Because we did have some major volcanic activity in the eighteen hundreds that you're talking about, when the when the rise started happening,
+Yeah, why not? Listen, back. Let's get back to what the last caller was talking about, and the cyclical of it. What about the sun and the fact that it's heating up the Earth's core, and from that we're getting more volcanic activity, and can that be correlated to any of the CO2 that the rise? Because we did have some major volcanic activity in the 1800s that you're talking about, when the rise started happening,
 
 [01:36:02] Peter Ward:  
-Yeah, the sun is getting warmer. I mean that's absolutely true. It's thirty three percent more energetic. More energy comes from it and hits the Earth now than it did when the Earth was formed. But the volcanic activity is really independent of the sun. Although it warms the planet, it doesn't warm the deep parts of the planet that would cause volcanic activity. That's all the radioactive stuff deep.
+Yeah, the sun is getting warmer. I mean that's absolutely true. It's 33% more energetic. More energy comes from it and hits the Earth now than it did when the Earth was formed. But the volcanic activity is really independent of the sun. Although it warms the planet, it doesn't warm the deep parts of the planet that would cause volcanic activity. That's all the radioactive stuff deep.
 
 [01:36:24] Art Bell:  
-No, but what about what about the atmosphere though?
+No, but what about the atmosphere though?
 
 [01:36:26] Peter Ward:  
-Well, the it's still not enough to get down. It's a trivial rise in atmosphere. You know, we it's hideous to us. But if the atmosphere is like forty degrees Fahrenheit or sixty degrees Fahrenheit, doesn't matter. It's not going to heat up rocks deep down in any way close enough to cause any more volcanic.
+Well, the it's still not enough to get down. It's a trivial rise in atmosphere. You know, we it's hideous to us. But if the atmosphere is like 40 degrees Fahrenheit or 60 degrees Fahrenheit, doesn't matter. It's not going to heat up rocks deep down in any way close enough to cause any more volcanic activity.
 
 [01:36:45] Art Bell:  
-Okay, but what about the sun as an agent in what we're calling global warming?
+Yes, okay, but what about the sun as an agent in what we're calling global warming?
 
 [01:36:50] Peter Ward:  
 Ah, now that's a much better question.
@@ -1127,7 +1130,7 @@ Yeah, there you go, indeed. How much of a possibility, Professor, is it that the
 Well, I'm sure I'm wrong about a lot in this world. In terms of the whole issue of global warming, there are so many individual aspects to it that I bet I'm wrong about a lot of it. The easiest thing is to be wrong about are the estimates of when things are going to happen. I mean, you know as well as I do that forecasting the future is a very tough business. But the overall trends, I bet I'm not wrong, and the sequence of events, I think I'm probably right on. And again, at the end of this book I've just written, Under a Green Sky, I just lay out as best I can see it what the next thousand years is going to look like.
 
 [01:39:00] Art Bell:  
-All right, Professor. Hold it right there. We've got to take a break. Professor Peter Ward is my guest. We will be right back. Here I am. I think all of us want to know if this is real, don't we? You know, you you see stories about dead zones in the ocean, areas in the ocean where nothing lives, where nothing can live, because there's either no nutrients or no oxygen or dead zones in the ocean. Scary as hell. You hear about? I read a story not long ago about. I believe it said that if nothing changes, there'll be no fish left in the ocean in 50 years. No fish left in the ocean in 50 years. Well, that's scary stuff. In a moment, we'll ask Professor Ward about exactly that. So, Professor, there were stories about no more fish in the ocean. Fifty years, if we don't change what we're doing, dead zones. Reading all about those all the time. Whales and other sea animals behaving in strange, strange ways. The oceans seem as though they're changing. What's going on?
+All right, Professor. Hold it right there. We've got to take a break. Professor Peter Ward is my guest. We will be right back. Here I am. I think all of us want to know if this is real, don't we? You know, you see stories about dead zones in the ocean, areas in the ocean where nothing lives, where nothing can live, because there's either no nutrients or no oxygen or dead zones in the ocean. Scary as hell. You hear about? I read a story not long ago about. I believe it said that if nothing changes, there'll be no fish left in the ocean in 50 years. No fish left in the ocean in 50 years. Well, that's scary stuff. In a moment, we'll ask Professor Ward about exactly that. So, Professor, there were stories about no more fish in the ocean. Fifty years, if we don't change what we're doing, dead zones. Reading all about those all the time. Whales and other sea animals behaving in strange, strange ways. The oceans seem as though they're changing. What's going on?
 
 [01:40:12] Peter Ward:  
 Yeah, these dead zones are really spooky, aren't they?
@@ -1142,13 +1145,13 @@ We've got them in in smaller bodies of water. There's a place called Hood Canal 
 All right, I'm going to just sort of keep bringing in calls, and we'll see what we get. Diana in Florida, you're on with Professor Ward.
 
 [01:41:31] Caller 17 (Diana):  
-Thank you, Art. Sir, I have all the respect for you, but I'm worried because when when we put out CO2 or C, whatever it is, carbon. I'm not smart like you. Carbon dioxide. Plants need that to live, so then they give off oxygen in return. And you talked about India and China. Okay, they're not on Mars, and Mars is heating up. So I have a feeling that this has more to do with the sun, and I think that people are just trying to cash in on it by causing a global tax on carbon dioxide, and then also on making money on fuel-efficient cars and et cetera, et cetera, et cetera.
+Thank you, Art. Sir, I have all the respect for you, but I'm worried because when we put out CO2 or C, whatever it is, carbon. I'm not smart like you. Carbon dioxide. Plants need that to live, so then they give off oxygen in return. And you talked about India and China. Okay, they're not on Mars, and Mars is heating up. So I have a feeling that this has more to do with the sun, and I think that people are just trying to cash in on it by causing a global tax on carbon dioxide, and then also on making money on fuel-efficient cars and et cetera, et cetera, et cetera.
 
 [01:42:18] Art Bell:  
 Well, you make a lot more money on the SUVs than you do on smaller cars. I'm not sure about that one, but
 
 [01:42:24] Peter Ward:  
-Yeah, that's a good point about the global warming on Mars. We should touch on that because yeah, let's. That is an interesting story that people are using to say that see, it's caused by the sun that's warmed up everything. If Mars warmed up at the same time the Earth is warming up, well, that must show that it's the sun. But some of my NASA buddies have gone back and really taken a good hard look at those data, and they're not standing up to scrutiny. I mean, your comments about carbon dioxide and perhaps it's this this whole thing is being led by some big business or governmental group trying to make money. I come from the 60s. I'm paranoid as anybody, but even now the evidence to me suggests that's probably not the case. That this thing really is real.
+Yeah, that's a good point about the global warming on Mars. We should touch on that because yeah, let's. That is an interesting story that people are using to say that see, it's caused by the sun that's warmed up everything. If Mars warmed up at the same time the Earth is warming up, well, that must show that it's the sun. But some of my NASA buddies have gone back and really taken a good hard look at those data, and they're not standing up to scrutiny. I mean, your comments about carbon dioxide and perhaps it's this whole thing is being led by some big business or governmental group trying to make money. I come from the 60s. I'm paranoid as anybody, but even now the evidence to me suggests that's probably not the case. That this thing really is real.
 
 [01:43:09] Art Bell:  
 Okay, let's move to Costa Mesa, California, and Steve, you're on the air with Professor Ward.
@@ -1166,19 +1169,19 @@ Honored.
 Glad to have you.
 
 [01:43:22] Caller 18 (Steve):  
-I read a book about 10 years ago called Entropy. I don't remember who it was by, but you you can guess where I'm going with this. The guy pretty much said that we reach a watershed with every energy thing, with coal, with wood. We're going to do the same thing with fossil fuels, and I'm just wondering where it's going to go. I mean, we're always going to have some kind of energy source, and it's going to cause some kind of problem. You know, what are we going to do? You know,
+I read a book about 10 years ago called Entropy. I don't remember who it was by, but you can guess where I'm going with this. The guy pretty much said that we reach a watershed with every energy thing, with coal, with wood. We're going to do the same thing with fossil fuels, and I'm just wondering where it's going to go. I mean, we're always going to have some kind of energy source, and it's going to cause some kind of problem. You know, what are we going to do? You know,
 
 [01:44:02] Art Bell:  
-What are we going to do? Well, that's a pretty good question, Professor. What are we going to do? Well,
+What are we going to do? Well, that's a pretty good question, Professor. What are we going to do?
 
 [01:44:10] Peter Ward:  
-It's a great question. Where's the energy going to come from?
+Well, it's a great question. Where's the energy going to come from?
 
 [01:44:13] Art Bell:  
 That's right.
 
 [01:44:14] Peter Ward:  
-Just coming off Australia, I was seeing a huge area of land with very few people in it, and what I saw taking place there is that they had a combination of giant solar fields and big wind wind generating machines that were they were fueling small villages. So what they're trying to do is is use the local sources around them instead of trying to build a plant that's large enough to to power an entire city, is do it small and do it locally and try to generate power around you. And also in Australia, they have people now that are putting solar panels on their roof and generating enough electricity that they're starting to sell it instead of they're buying electricity. They're they can start selling electricity, it's not cheap to put these panels on. It takes you about ten years of selling to break even, but after that, you're making money. And so there are solutions. And this is, of course, a very sunny place. But it's a case where Australian industries said, "Hey, let's jump on this." There's no reason why we can't have this all over Arizona, California, anywhere where we have very
+Just coming off Australia, I was seeing a huge area of land with very few people in it, and what I saw taking place there is that they had a combination of giant solar fields and big wind generating machines that were they were fueling small villages. So what they're trying to do is use the local sources around them instead of trying to build a plant that's large enough to power an entire city, is do it small and do it locally and try to generate power around you. And also in Australia, they have people now that are putting solar panels on their roof and generating enough electricity that they're starting to sell it instead of they're buying electricity. They're they can start selling electricity, it's not cheap to put these panels on. It takes you about ten years of selling to break even, but after that, you're making money. And so there are solutions. And this is, of course, a very sunny place. But it's a case where Australian industries said, "Hey, let's jump on this." There's no reason why we can't have this all over Arizona, California, anywhere where we have very
 
 [01:45:22] Art Bell:  
 Nevada
@@ -1187,7 +1190,7 @@ Nevada
 Positions.
 
 [01:45:23] Art Bell:  
-Yeah, Nevada. My state is full of lots of things. A lot of federal land. About ninety percent of it, federal land, and we have lots of wind. And Professor, we have lots of sun, and we would have very few objections to wind generators and solar panels and or anything else that the BLM would decide could be put on their land.
+Yeah, Nevada. My state is full of lots of things. A lot of federal land. About 90% of it, federal land, and we have lots of wind. And Professor, we have lots of sun, and we would have very few objections to wind generators and solar panels and or anything else that the BLM would decide could be put on their land.
 
 [01:45:46] Peter Ward:  
 Well, it's the way to go.
@@ -1196,7 +1199,7 @@ Well, it's the way to go.
 It is. Why we're not going there is a separate question altogether. Let's go to Jim in Houston, Texas. You're on the air.
 
 [01:45:56] Caller 19 (Jim):  
-Hi, Art. It's a true joy to be able to talk to you. Been a fan of yours for a dozen years or more.
+Hi, Art. It's a true joy to be able to talk to you. I've been a fan of yours for a dozen years or more.
 
 [01:46:01] Art Bell:  
 Thank you.
@@ -1253,13 +1256,13 @@ I understand.
 Oh, okay. Well, if you melt the ice in Greenland and you melt the ice in the Antarctica, Peter, what do we have?
 
 [01:50:35] Peter Ward:  
-Two hundred forty feet, the estimate.
+240 feet is the estimate.
 
 [01:50:37] Art Bell:  
-Two hundred forty feet.
+240 feet.
 
 [01:50:38] Peter Ward:  
-A rise.
+Of rise.
 
 [01:50:39] Art Bell:  
 A rise, yes. Caller.
@@ -1274,10 +1277,10 @@ Yeah, but that's the trivial. It holds more moisture, but it's still present as 
 Okay. All right, to Jim in Montana, you're on with Professor Ward.
 
 [01:51:08] Caller 20 (Jim):  
-Thank you, Art, Professor Ward. I was wondering if the professor could address the fact that there have been reports that only two percent of the CO2 emitted into the atmosphere is created by mankind.
+Thank you, Art, Professor Ward. I was wondering if the professor could address the fact that there have been reports that only 2% of the CO2 emitted into the atmosphere is created by mankind.
 
 [01:51:22] Peter Ward:  
-I'm not familiar with that particular statistic, and I think that's that's a way underestimation from what I understand. It's really tough measurement to get because you've got volcanic sources, of course, and the only way you can get an estimation of CO2 coming out of the volcanoes is to measure a few of them over a rate of time, and then do an estimate for what all of them would have to be, but there's a reverse calculation you can do that suggests that's totally not correct. And this is simply looking at the base level of CO2 before humans were around. I mean, we know what that is over long periods of time. It fluctuates up and down, up and down, but again, it goes from about 180 to about 220 or 240. But as soon as we humans start sitting around here and doing our industry, you know, we pretty much doubled that. And so we can look at the amount of time because CO2, you know, it also is taken out of the atmosphere. Plants use it; it's a sink, and this and that. But the calculation suggests there's a whole lot more than two percent that humans are doing. It's way more than that.
+I'm not familiar with that particular statistic, and I think that's a way underestimation from what I understand. It's really tough measurement to get because you've got volcanic sources, of course, and the only way you can get an estimation of CO2 coming out of the volcanoes is to measure a few of them over a rate of time, and then do an estimate for what all of them would have to be, but there's a reverse calculation you can do that suggests that's totally not correct. And this is simply looking at the base level of CO2 before humans were around. I mean, we know what that is over long periods of time. It fluctuates up and down, up and down, but again, it goes from about 180 to about 220 or 240. But as soon as we humans start sitting around here and doing our industry, you know, we pretty much doubled that. And so we can look at the amount of time because CO2, you know, it also is taken out of the atmosphere. Plants use it; it's a sink, and this and that. But the calculation suggests there's a whole lot more than 2% that humans are doing. It's way more than that.
 
 [01:52:32] Caller 20 (Jim):  
 Yes, but I mean, if you look at okay, you said earlier that there have been five mass extinctions that weren't caused by a meteor hit, correct?
@@ -1286,7 +1289,7 @@ Yes, but I mean, if you look at okay, you said earlier that there have been five
 Yep, probably fourteen actually.
 
 [01:52:42] Caller 20 (Jim):  
-And those, most of those were at least some of those could be attributed to CO two releases from the ocean.
+And those, most of those were at least some of those could be attributed to CO2 releases from the ocean.
 
 [01:52:48] Peter Ward:  
 No, it's probably they're coming from big volcanic events. But here's where we need to clarify that. I'm glad you brought that up. These things took place during times when there were things called flood basalts. This isn't a normal volcano. A flood basalt is giant cracks in the ground opening up, and enormous amounts of lava come pouring out. For instance, the whole eastern part of Washington State is all basalt. It all came out about 30 million years ago. Russia: one quarter of Siberia is covered by basalt that came out over a million years. That's the same time that the Permian extinction took place. The entire East Coast, from New York up into the Palisades, all of that is basalt that came out and covers a huge area of the Atlantic under the seabeds. That came out at the same time we had the Triassic mass extinctions. So these flood basalts are short-term times when so much lava comes out. But it's not the lava; it's the carbon dioxide that comes out of these big vents. And so these are short-term, and there are million years when we have these big CO2 events, and then they stop. They're generated by magma, and so we are doing we're doing the equivalent of a flood basalt right now. That's what humans are up to.
@@ -1295,7 +1298,7 @@ No, it's probably they're coming from big volcanic events. But here's where we n
 Okay, all right. This is interesting. East of the Rockies, it's Dale in Las Vegas. How did you get on the East of the Rockies line, Dale?
 
 [01:54:10] Caller 21 (Dale):  
-Well, I got confused. Actually, I moved out here to listen to your show better. Anyway, I worked on the super collider for a while, and I worked in high energy physics at the University of Houston, and we had a problem with bogus scientists or bad science, science fiction passing off as science, and a lot of times we'd have to just eliminate them from our group. A lot of them got into law. There's a there's a way to get funded, which on the collider we eventually didn't get funded, but I saw some scientists turn a chameleon, change to where they started researching things like this global warming, where they can make people believe the end of the world is near, and suddenly the funding comes for them, and a lot of them forsake scientific principles. They're more on the radio than in the lab, and even the FBI came and investigated our lab for a while because we we had problem with that. They're members of the New World Order. George Noory brought up some things about how it ties in with certain legal things that are happening now. The, the, the world is changing, but I I don't fear the global warming as much as the political changes going on that involve a lower standard of living and sacrificing our principles.
+Well, I got confused. Actually, I moved out here to listen to your show better. Anyway, I worked on the super collider for a while, and I worked in high energy physics at the University of Houston, and we had a problem with bogus scientists or bad science, science fiction passing off as science, and a lot of times we'd have to just eliminate them from our group. A lot of them got into law. There's a way to get funded, which on the collider we eventually didn't get funded, but I saw some scientists turn a chameleon, change to where they started researching things like this global warming, where they can make people believe the end of the world is near, and suddenly the funding comes for them, and a lot of them forsake scientific principles. They're more on the radio than in the lab, and even the FBI came and investigated our lab for a while because we had problem with that. They're members of the New World Order. George Noory brought up some things about how it ties in with certain legal things that are happening now. The, the, the world is changing, but I don't fear the global warming as much as the political changes going on that involve a lower standard of living and sacrificing our principles.
 
 [01:55:42] Art Bell:  
 Well, I'm not sure what the question is here.
@@ -1304,16 +1307,16 @@ Well, I'm not sure what the question is here.
 Well, it's not a question; it's a statement. I'm just saying that I've seen a lot of this sort of thing going on. It's political science; it's not science.
 
 [01:55:53] Art Bell:  
-All right. Well, all right. There you go, Professor Ward. There's there's the accusation.
+All right. Well, all right. There you go, Professor Ward. There's the accusation.
 
 [01:55:57] Peter Ward:  
-Well, I recommend you go on the website. There's the Scientific American article that I wrote that has an awful lot of the data explaining. And go buy my new book, where all the data is laid out. Well, the scientific references are there, and I think you can see the arguments more clearly than than trying to express it on the radio. October, two thousand six, Scientific American.
+Well, I recommend you go on the website. There's the Scientific American article that I wrote that has an awful lot of the data explaining. And go buy my new book, where all the data is laid out. Well, the scientific references are there, and I think you can see the arguments more clearly than trying to express it on the radio. October 2006, Scientific American.
 
 [01:56:21] Art Bell:  
-Well, I had a very very good professor on not long ago who again said, " Look, if you're looking for funding, there's a lot more funding available very quickly if you're willing to sacrifice what you believe and come and speak out against global warming. That there are oil companies and such that have quite a bit of money available for that sort of thing.
+Well, I had a very very good professor on not long ago who again said, "Look, if you're looking for funding, there's a lot more funding available very quickly if you're willing to sacrifice what you believe and come and speak out against global warming." That there are oil companies and such that have quite a bit of money available for that sort of thing.
 
 [01:56:47] Peter Ward:  
-Well, the funding that we get is small, and we we certainly get it because we're looking at geological events. But I think what what's new about our group is we're trying to at least tie up the past with the present and the future, and I think we ignore the rock record and we ignore the past history of this planet at our peril. Now, the last listener, I don't know if he's accusing me of being one of these guys the FBI should should pick up and carry away. You know, you call them the way you see them.
+Well, the funding that we get is small, and we certainly get it because we're looking at geological events. But I think what's new about our group is we're trying to at least tie up the past with the present and the future, and I think we ignore the rock record and we ignore the past history of this planet at our peril. Now, the last listener, I don't know if he's accusing me of being one of these guys the FBI should pick up and carry away. You know, you call them the way you see them.
 
 [01:57:17] Art Bell:  
 Yeah, we're getting close to the top of the hour, Professor. I'm curious. I really am curious. Have you ever been approached by anybody on the other side of the question? In other words, somebody wanting you to do a little research into whether all this is baloney?
@@ -1325,7 +1328,7 @@ No, I think I'm not famous enough, but no one has ever ever given me the chance 
 I see. All right, we'll continue with these calls, and ladies and gentlemen, what we're looking for and we're getting are contrarians. If you hate Al Gore, if you think this is all baloney, then you're our person. So pick up the phone and give us a call. We'd love to hear what you have to say. Professor Peter Ward is my guest. From the High Desert, I'm Art Bell. Here I am. All right. I'm going to now prove my point. During the break, I downloaded my email, knowing what would be there, and sure enough, Glenn and I won't give his last name. It's not necessary. Sends the following to Peter Ward. Peter Ward is a nutcase who got his data from the same junk science Al Gore did. There's not enough ice on the planet to raise sea levels more than twenty or thirty feet. God, that would be enough. Anyway, going on. Apparently, they forgot to remember that a sea under Antarctica that covers most of Antarctica and is eight thousand feet deep. If Antarctica was completely melted, most of the water would go nowhere. Here is the real story on greenhouse gases. Fully ninety-five percent of greenhouse gas is water vapor, which glow warmer apocalyptic computer models ignore. While there is less water vapor in drier climates like the Arctic and more in the tropics, averaged for all locations, water vapor is between two and three percent of the atmosphere. While carbon dioxide levels are four hundredths of a percent. There is sixty times as much water vapor on average in the air than CO2, which is why CO2 accounts for 3.6% of the greenhouse effect. Water vapor accounts for ninety five percent, while methane, nitrous oxide, and other gases make the remaining 1.4%. But of course, most CO2 is produced naturally, such as by plants and the oceans. Over 96.7%, in fact, human activity-those cursed gasoline engines and cars and so forth-account for some 3.2% of CO2 in the planet's air. If you multiply 3.6% times 3.2%, you get mankind's carbon dioxide contribution to the total greenhouse effect presently warming the Earth, slightly more than a tenth of one percent, one tenth one percent. That's our total contribution. All of the demands to deindustrialize America, drive less, save energy, use toilet paper. On, I don't want to read the rest of that. I guess both you and Peter Ward and the rest of the paranoid nutcases need to relax and get a grip. All the computer models are so wrong that they're a joke, and they deliberately omitted the facts to push their agenda to reduce the population to less than one billion. You tell him, or I will, that he is crazy as Al Gore, and the world would be much better without all of them. In fact, we can all hope that when they start the euthanasia, maybe the members of the global warming religion will volunteer to die first, signed Glenn. And Professor, I want you to respond to that before we break.
 
 [02:00:52] Peter Ward:  
-Well, boy, some people really need to get a life, don't they? Or maybe just relax a little and enjoy the life that they do have. That's that's a lot of burrowing away at a lot of really spurious figures.
+Well, boy, some people really need to get a life, don't they? Or maybe just relax a little and enjoy the life that they do have. That's a lot of burrowing away at a lot of really spurious figures.
 
 [02:01:05] Art Bell:  
 Okay, let's take a few of them. Not enough ice on the planet to raise the sea level more than twenty or thirty feet if it all melted.
@@ -1336,20 +1339,20 @@ Boy, well, you know as well as I do that when you have thousands of feet of ice 
 [02:01:27] Art Bell:  
 Well, he says if Antarctica was completely melted, most of the ice would go nowhere.
 
-[02:01:31] Unknown Speaker 3:  
+[02:01:31] Unknown Speaker 2:  
 Yeah,
 
 [02:01:31] Peter Ward:  
 Well, that's nonsense. Well, ice would be gone if it's melted. The ice can't go anywhere because it isn't there anymore. It's water, and the water is going to go to the ocean, which is all connected, and cause a global rise.
 
 [02:01:43] Art Bell:  
-All right, he says. Let's see. Fully ninety percent, ninety-five percent of the greenhouse gas is water vapor, which global warmer apocalyptic computer models ignore. While there is less water vapor in drier climates like the Arctic and more in the tropics, average for all locations, water vapor is between two and three percent of the atmosphere, while carbon dioxide levels are four hundredths of a percent.
+All right, he says. Let's see. Fully 90%, 95% of the greenhouse gas is water vapor, which global warmer apocalyptic computer models ignore. While there is less water vapor in drier climates like the Arctic and more in the tropics, average for all locations, water vapor is between 2% and 3% of the atmosphere, while carbon dioxide levels are 0.04%.
 
 [02:02:05] Peter Ward:  
-Well, what the your interesting listener forgot to note is that the global warming heats the entire planet, and that when he take specific parts, like yes, over the desert, there's not a lot of water vapor. We're looking at a planet-wide phenomenon of warming, and we're we're going to we're estimating at least a planetary rise in temperature between four and six degrees before the end of this century, if the worst of the models, or two to three in the best cases. But either way, significant rise of the entire planet's temperature. Now it doesn't matter whether there is or there isn't water vapor. You're looking at the entire planet. Water vapor is an excellent greenhouse gas, but as the planet gets warmer and CO2 helps it get warmer, the water vapor becomes even more efficient at helping raise temperatures. So those are all just sort of nonsense figures that I nonsense.
+Well, what the your interesting listener forgot to note is that the global warming heats the entire planet, and that when you take specific parts, like just over the desert, there's not a lot of water vapor. We're looking at a planet-wide phenomenon of warming, and we're going to we're estimating at least a planetary rise in temperature between four and six degrees before the end of this century, if the worst of the models, or two to three in the best cases. But either way, significant rise of the entire planet's temperature. Now it doesn't matter whether there is or there isn't water vapor. You're looking at the entire planet. Water vapor is an excellent greenhouse gas, but as the planet gets warmer and CO2 helps it get warmer, the water vapor becomes even more efficient at helping raise temperatures. So those are all just sort of nonsense figures that I nonsense.
 
 [02:03:00] Art Bell:  
-Okay, Professor, we're going to break here. We'll be right back. Well, all right. Professor Ward's book is " Life as We Do Not Know It." Is that correct, Professor?
+Okay, Professor, we're going to break here. We'll be right back. Well, all right. Professor Ward's book is "Life as We Do Not Know It." Is that correct, Professor?
 
 [02:03:11] Peter Ward:  
 Well, that's an older one. No, the one I've got out now is called "Under a Green Sky." Just came out two weeks ago.
@@ -1376,13 +1379,13 @@ It's an honor and a pleasure to be on your wonderful show. Thank you. Thank you 
 Professor?
 
 [02:05:05] Peter Ward:  
-Yeah, well that's a great point, and the big worrisome aspect of this whole global warming debate is that at least in planetary temperatures, we only have records, you know, as your listener pointed out, not just for, for some of the data he's talking about with CO2, but but planetary temperatures is such a short termer, and that's why a number of us are trying to come at this problem from an entirely different data set, and this is why we want to look at past climate change, where we have longer time frames to look at. The rock record lets us look comfortably at millennial time scales, and we can get very good numbers from these. The ice cores, for instance, from Antarctica, you you can segregate it down at a 20-year interval time, but you can go back over half million years or even longer. And from any one of these ice cores, we can get an exact reading, plus or minus a tiny little bit, of what the carbon dioxide level was, what the oxygen content was what the age of it was, and from these there's a really good and accurate record. And going back into deeper time, the stuff I work on from calcium carbonate nodules, we can work out what past CO2 levels were, and then we compare that to what the fossil record tells us. And so we, from this, we can watch CO2 go up or down. And in times when it went really fast up, when we had these big flood basalts, we have at the same time or soon after big mass extinctions. So that's the point here: is the past is saying that look, when we had really rapid carbon dioxide rises in the past, it has led to mass extinction. Those rises are very similar to the rates of rise we're seeing today. Will we have another mass extinction? Who knows? But would we be derelict and not pointing out this comparison? I think so.
+Yeah, well that's a great point, and the big worrisome aspect of this whole global warming debate is that at least in planetary temperatures, we only have records, you know, as your listener pointed out, not just for, for some of the data he's talking about with CO2, but planetary temperatures is such a short termer, and that's why a number of us are trying to come at this problem from an entirely different data set, and this is why we want to look at past climate change, where we have longer time frames to look at. The rock record lets us look comfortably at millennial time scales, and we can get very good numbers from these. The ice cores, for instance, from Antarctica, you can segregate it down at a 20-year interval time, but you can go back over half million years or even longer. And from any one of these ice cores, we can get an exact reading, plus or minus a tiny little bit, of what the carbon dioxide level was, what the oxygen content was what the age of it was, and from these there's a really good and accurate record. And going back into deeper time, the stuff I work on from calcium carbonate nodules, we can work out what past CO2 levels were, and then we compare that to what the fossil record tells us. And so we, from this, we can watch CO2 go up or down. And in times when it went really fast up, when we had these big flood basalts, we have at the same time or soon after big mass extinctions. So that's the point here: is the past is saying that look, when we had really rapid carbon dioxide rises in the past, it has led to mass extinction. Those rises are very similar to the rates of rise we're seeing today. Will we have another mass extinction? Who knows? But would we be derelict and not pointing out this comparison? I think so.
 
 [02:06:53] Caller 22 (Jeff):  
 My only other comment would be that is there any chance? I mean, given the amount of data we have, can we be sure that these are all cause and effect relationships, and that we're not in fact just imposing a post hoc theory here on this? That just because certain aspects are shown at these times, these great extinctions, that they were in fact the cause and not a byproduct or an unrelated event.
 
 [02:07:18] Peter Ward:  
-Well, sure. I mean, you're absolutely correct. We never, you can never prove anything in science. I think you know that well. We can disprove hypotheses, and quite often, you know, those of us speak with the greatest assurance in the world, and bang! You know, five years later, somebody comes up with with something that absolutely destroys that particular paradigm, and something new has to be built.
+Well, sure. I mean, you're absolutely correct. We never, you can never prove anything in science. I think you know that well. We can disprove hypotheses, and quite often, you know, those of us speak with the greatest assurance in the world, and bang! You know, five years later, somebody comes up with something that absolutely destroys that particular paradigm, and something new has to be built.
 
 [02:07:38] Art Bell:  
 Yeah, but there's so much at stake here.
@@ -1400,7 +1403,7 @@ I don't think any scientist is advising them. I think they're just having absolu
 Tom in Texas, you're on with Professor Peter Ward.
 
 [02:08:57] Caller 23 (Tom):  
-Good evening, gentlemen. Two points, if you don't mind, I'd like to make. First, when you speak of the carbon dioxide levels coinciding with mass extinctions in the past, why do you believe that it is the global warming that caused the mass extinction? Was the carbon dioxide not created by massive volcanic action and the ash in the air and the blanketing of the Earth, which is the traditional thought process of as to why there were extinctions? It's not the carbon dioxide; it's the it's the effect of the volcano itself.
+Good evening, gentlemen. Two points, if you don't mind, I'd like to make. First, when you speak of the carbon dioxide levels coinciding with mass extinctions in the past, why do you believe that it is the global warming that caused the mass extinction? Was the carbon dioxide not created by massive volcanic action and the ash in the air and the blanketing of the Earth, which is the traditional thought process of as to why there were extinctions? It's not the carbon dioxide; it's the effect of the volcano itself.
 
 [02:09:33] Peter Ward:  
 Yeah, that's absolutely right. I mean, CO two at that concentration doesn't hurt anything. You know, nobody's dying from CO two. But what I try to make clear, and probably didn't do it well enough, is that what the CO two does it causes conditions that produces anoxic oceans. Now we have a big lab. We're just putting together now, testing the idea from a group at Penn State that the anoxic oceans themselves become the habitat for purple sulfur bacteria. These are photosynthetic bacteria that can only live in sunlight, but can only live where there's no oxygen. So you have to have zero oxygen water at the surface. Well, there's nothing like that on the planet today, but the past oceans were anoxic over and over. They only get anoxic when global temperatures are really high. When you have such conditions, these bacteria produce hydrogen sulfide gas. Two hundred parts per million hydrogen sulfide gas is enough to kill a human, so we have very small concentrations of this stuff coming out of the ocean is certainly capable of producing the mass extinction among animals that we see. You know, not everything dies out. There's different susceptibilities, but in these chambers at my lab now, we're testing photosynthetic properties of plants and germination of seeds because it looks to me like the first thing that goes in these mass extinctions are land plants. We have really good evidence at the Permian that we have something happen, and then we have a huge wedge of sediment that comes pouring into the oceans through all the rivers. Well, the only way you can get that is if you kill off plants, the roots die off, they release all the soil, and it gets pushed into the sea. And we see this pattern over and over: a land plant extinction, a big push of sediment from the land into the oceans, followed by a marine extinction. Now, the marine extinction is powered by the fact that without plants on land, you don't get the springtime runoff with phosphates and nitrates, and that whole cycle breaks down. So, you're absolutely right. Certainly not CO two, and it's certainly not just straight global warming that caused these things. Now, the missing piece again was found just two years ago in this Penn State study, where big sulfur isotope changes were found. And these,
@@ -1436,7 +1439,7 @@ Right.
 And he works with the Department of Energy. And he's got a couple of PhDs. And one night we were talking, and we came across the debate. What I suggested to him was the observations I'd made, and he was doing some research on whether the burning of fossil fuels was contributing to CO2 emissions, or if there might be another source. And he was speculating highly that there was another source. And I began to say to him that I was taking flying lessons out of San Marcos, and when I went over a field that was 200 acres that was brown due to overgrazing, I had a tremendous thermal. So I had a very there was a huge micro environmental change of of thermal that was created by this. And flying over Austin to do a touch and go, I went over buildings, and it was rather frightening. I couldn't keep the elevation. I was even pitching forward to try to get down. But then I told him I made an observation that when Mexico was burning some fields in a two-week period, the clouds were, the sky was gray, was brown with what the smoke and that they had put up. And I, you know, I I stated to him this had a bigger effect than a hundred years of automobiles of of manufacturing. It literally polluted the skies. It was beyond anything that I could imagine. But so it looked like agriculture. And he was doing research on that. And maybe when we finish here, we can get off the air because you probably ought to get his last name and see what research he did develop. But
 
 [02:15:11] Art Bell:  
-Okay, your question is: Could could that be a greater effect?
+Okay, your question is: Could that be a greater effect?
 
 [02:15:15] Caller 24 (Edward):  
 I think that that agriculture is having, and we're so highly regulated in industrial emissions and automobile emissions.
@@ -1451,7 +1454,7 @@ Okay. Well, I'd like to see how much research he has done in this, and if he's e
 All right. All right, professor.
 
 [02:15:46] Peter Ward:  
-Well, certainly there's a there's a lot of of pollutants. You know, I lived in Sacramento Valley where they used to burn the rice fields every fall, and that that the sky would turn as brown as as your listener just mentioned. But that's particulate stuff that falls out after a week or two or three. Certainly, the burning of forests to produce fields, and that we get some of the smoke from Asia coming over the West Coast of Seattle.
+Well, certainly there's a lot of pollutants. You know, I lived in Sacramento Valley where they used to burn the rice fields every fall, and that the sky would turn as brown as your listener just mentioned. But that's particulate stuff that falls out after a week or two or three. Certainly, the burning of forests to produce fields, and that we get some of the smoke from Asia coming over the West Coast of Seattle.
 
 [02:16:11] Art Bell:  
 And I've seen it here.
@@ -1475,13 +1478,13 @@ Yeah, because I was asked the same question actually in a radio station two days
 Let us absolutely do that.
 
 [02:17:01] Peter Ward:  
-Yeah, I'll get him on. I think he'd be wonderful for your your listeners. He he discovered directionality in humans. He found that we have magnetic particles, and some people do have greater directionality. But going back to the bee question, I was asking him.
+Yeah, I'll get him on. I think he'd be wonderful for your listeners. He discovered directionality in humans. He found that we have magnetic particles, and some people do have greater directionality. But going back to the bee question, I was asking him.
 
 [02:17:16] Art Bell:  
 I'll tell you what, Professor. We're at the top of the hour. Hold the bee question until after the break. My guest is Professor Peter Ward. I'm Art Bell. Here I am. Hi, everybody. It's great to be here. My guest is Professor Peter Ward, and in a moment we will ask if there's any possibility that this whole bee thing is somehow climate related. We'll be right back. I think that to one degree or another, most all of us, whether we want to admit it or not, see the changes going on around us now. Professor, it's just asking you for a guess, but is it possible that this horrible thing going on with the bees is somehow climate related?
 
 [02:18:00] Peter Ward:  
-Well, yeah, I think it might be. Again, I was talking to friends about this today because it's everywhere, isn't it? It's not just here. We were in Australia for four months. Just came back with my family, and the honey bee problem is there. It's in Europe. A bee expert who happens to be here with me right now suggests it's viral. And I asked, " What about the parasites? " There's also a parasite dealing with these, and he thinks it's the virus. Well, viral attacks on populations-you know-they rise and they fall, but they certainly could be stimulated by something that's new or strange. So why not say change in climate?
+Well, yeah, I think it might be. Again, I was talking to friends about this today because it's everywhere, isn't it? It's not just here. We were in Australia for four months. Just came back with my family, and the honey bee problem is there. It's in Europe. A bee expert who happens to be here with me right now suggests it's viral. And I asked, "What about the parasites? " There's also a parasite dealing with these, and he thinks it's the virus. Well, viral attacks on populations-you know-they rise and they fall, but they certainly could be stimulated by something that's new or strange. So why not say change in climate?
 
 [02:18:38] Art Bell:  
 I had actually heard that Australia was one of the rare places where it wasn't going on, so it's there now too.
@@ -1493,16 +1496,28 @@ Oh yeah, Perth, Australia was being hard hit, and they have fruit growers who ar
 Yeah. All right, let's go to Paul in Inglewood, California. You are on with Professor Ward.
 
 [02:19:01] Caller 25 (Paul):  
-Well, hi. Thanks for having me on. Sure, Mr. Ward. I I didn't catch your credentials at the beginning of the show, but you are not the same Ward out of Colorado, right? The one. No,
+Well, hi. Thanks for having me on.
+
+[02:19:04] Peter Ward:  
+Sure.
+
+[02:19:04] Caller 25 (Paul):  
+Mr. Ward, I didn't catch your credentials at the beginning of the show, but you are not the same Ward out of Colorado, right? The one.
 
 [02:19:12] Peter Ward:  
-No, no. That that crazy nutcake. No.
+No, no, no. That crazy nutcake? No.
 
-[02:19:15] Caller 25 (Paul):  
-Okay, I am a different nutcake. Being facetious, actually, I knew you weren't. But I noticed that you did bring you did mention that the the CO two that was trapped under the oceans, and of course, as the oceans heat up, it's being released, right?
+[02:19:14] Caller 25 (Paul):  
+Okay.
+
+[02:19:15] Peter Ward:  
+I am a different nutcake.
+
+[02:19:16] Caller 25 (Paul):  
+Being facetious, actually, I knew you weren't. But I noticed that you did bring you did mention that the CO2 that was trapped under the oceans, and of course, as the oceans heat up, it's being released, right?
 
 [02:19:29] Peter Ward:  
-Yeah, that's what the the well, Art brought that up as as something that
+Yeah, that's what the well, Art brought that up as something that
 
 [02:19:34] Art Bell:  
 Possibility. Caller, pause for just a second. Professor Ward is a professor of biology, professor of Earth and Space Sciences, adjunct professor of astronomy at the University of Washington in Seattle, principal investigator of the University of Washington node of the NASA Astrobiology Institute, which involves a leadership of over twenty five scientists studying the probability of finding life beyond Earth. He's also senior counselor of the Paleontological Society and was awarded an affiliate professorship at the California Institute of Technology. Does that help?
@@ -1514,13 +1529,13 @@ No, that's pretty qualified, Art.
 No, it just means I got old.
 
 [02:20:13] Caller 25 (Paul):  
-One thing I do want to bring up: the world population, since we're all breathing CO two, everything that has breath, and we have gone over the billions mark now, right? And the and the deforestation, which you mentioned earlier, as as the world's deforested are being chopped up and burned down, right? And those are the things that absorb the CO two. Why wouldn't there be more CO two in the atmosphere?
+One thing I do want to bring up: the world population, since we're all breathing CO2, everything that has breath, and we have gone over the billions mark now, right? And the deforestation, which you mentioned earlier, as the world's forests are being chopped up and burned down, right? And those are the things that absorb the CO2. Why wouldn't there be more CO2 in the atmosphere?
 
 [02:20:43] Peter Ward:  
-You're absolutely right about that. And Art brought up another good one: the fact that the oceans have really been our best friend in in removing CO two, scrubbing it out. I mean, the natural systems for removing CO two are cold seawater is the best. So let's say we warm the seawater; it doesn't take as much. As the Arctic oceans warm, they're going to get rid of their CO two, and so everything accelerates as it gets warmer. It gets warmer. It sounds stupid, but it's reality.
+You're absolutely right about that. And Art brought up another good one: the fact that the oceans have really been our best friend in removing CO2, scrubbing it out. I mean, the natural systems for removing CO2 are cold seawater is the best. So let's say we warm the seawater; it doesn't take as much. As the Arctic oceans warm, they're going to get rid of their CO2, and so everything accelerates as it gets warmer. It gets warmer. It sounds stupid, but it's reality.
 
 [02:21:14] Caller 25 (Paul):  
-Well, you know, I just caught something on the Discovery Channel the other night, and they were talking about ferns fossils down in Antarctica. Now, so we we do have a history of extreme warmth periods. You know, of course, there's plate tectonics where they, you know, they they migrated, and I don't know how much that's had effect with the fossils being discovered down in Antarctica. But yeah, we are concerned. But you know, when you make statements about Karl Rove and stuff, you know, picking the you know the the lawyer thing, that that's kind of like you know, push you over there in Al Gore's camp.
+Well, you know, I just caught something on the Discovery Channel the other night, and they were talking about ferns fossils down in Antarctica. Now, so we do have a history of extreme warmth periods. You know, of course, there's plate tectonics where they, you know, they migrated, and I don't know how much that's had effect with the fossils being discovered down in Antarctica. But yeah, we are concerned. But you know, when you make statements about Karl Rove and stuff, you know, picking the you know the lawyer thing, that's kind of like you know, push you over there in Al Gore's camp.
 
 [02:21:54] Art Bell:  
 Well, I know, but caller, it was a reasonable question. My question was, with the attitude that we all observe of the administration about the climate, it's reasonable to ask: Are they acting on scientific advice at the White House or political advice?
@@ -1529,7 +1544,7 @@ Well, I know, but caller, it was a reasonable question. My question was, with th
 Well, it's a it's one of you know it's you know this to that. There's so much we're so polarized today. You know what I mean?
 
 [02:22:20] Art Bell:  
-Yes, I do. And but but listen, this is one place where we really cannot afford to be polarized. I you know it's it appears to be hard science. Now, if we want to turn that into politics, then we do it at our own peril, as the professor said. So, I thought it was a reasonable question. Carolyn in New York City, you're on with Professor Ward.
+Yes, I do. And but listen, this is one place where we really cannot afford to be polarized. I you know it's it appears to be hard science. Now, if we want to turn that into politics, then we do it at our own peril, as the professor said. So, I thought it was a reasonable question. Carolyn in New York City, you're on with Professor Ward.
 
 [02:22:44] Caller 26 (Carolyn):  
 Oh, hey, good morning. Thanks for putting me on.
@@ -1559,13 +1574,19 @@ What? What do you think he has said, ma'am, that's highly speculative?
 Well, first, let me say he really seems he seems to have an agenda that he that bioengineered solutions are the only thing you know that need to be forced you know that need to be implemented, and they you know you conveniently you know put in there that it's probably going to have to be have to be done by a one-world government. Are you aware of there's been reports like the Iron Mountain report, and that's one of the scenarios that they outlined in that report that it might be necessary to create. You know, first we all know about the alien invasion that you know they're saying they might have to create to force a government, but they they also said that an environment environmental catastrophe might have to be manipulated to create it to force through a one world government.
 
 [02:24:19] Art Bell:  
-Well, okay, Professor, clearly nations are not agreeing on any of this right now, and I think that that's probably what brought on the comment. Any mention of a one world government is going to put people up in arms, of course. But any, I, I don't know, Professor, how do we? This is a one world problem, so
+Well, okay, Professor, clearly nations are not agreeing on any of this right now, and I think that's probably what brought on the comment. Any mention of a one world government is going to put people up in arms, of course. But any, I, I don't know, Professor, how do we? This is a one world problem, so
 
 [02:24:43] Peter Ward:  
-We've got. I mean, one world government may be the wrong way to say it. I certainly didn't mean to get people up in arms, but we're going to need a one world solution. However, there
+We've got. I mean, one world government may be the wrong way to say it. I certainly didn't mean to get people up in arms, but we're going to need a one-world solution, however it comes about.
 
 [02:24:51] Art Bell:  
-You go. There you go. Getting getting governments to agree on something or anything is nearly impossible, and it may take some sort of catastrophic event to to cause that, if it can even be caused. Unfortunately, as far as the climate is concerned, by the time a truly catastrophic event clearly caused by it occurs, it'll be too late. Exactly. All right, Sam in Tucson, you're on with Professor Ward.
+There you go. Getting governments to agree on something or anything is nearly impossible, and it may take some sort of catastrophic event to cause that, if it can even be caused. Unfortunately, as far as the climate is concerned, by the time a truly catastrophic event clearly caused by it occurs, it'll be too late, won't it?
+
+[02:25:17] Peter Ward:  
+Exactly.
+
+[02:25:19] Art Bell:  
+All right, Sam in Tucson, you're on with Professor Ward.
 
 [02:25:23] Caller 27 (Sam):  
 Thank you, Art. Appreciate you having me on.
@@ -1586,7 +1607,7 @@ No, I haven't.
 What is it in that presentation, caller, that you'd like to bring up?
 
 [02:26:01] Caller 27 (Sam):  
-Well, there are several things. One is they said the scientists there maintain that the cause is is not CO two. That's the effect. The cause is the raise in temperature, and the CO2 as a result of that. The raising CO2, the the increase, is a result of the increase in temperature. And they've plotted out a graph there showing exactly that the heat increase leads the CO2 increase over time. And and so, Art, what I'd like to do is forward you an email with a link on there where you can go watch that presentation.
+Well, there are several things. One is they said the scientists there maintain that the cause is not CO2. That's the effect. The cause is the raise in temperature, and the CO2 as a result of that. The raising CO2, the increase, is a result of the increase in temperature. And they've plotted out a graph there showing exactly that the heat increase leads the CO2 increase over time. And so, Art, what I'd like to do is forward you an email with a link on there where you can go watch that presentation.
 
 [02:26:46] Art Bell:  
 You're welcome to do it. So your contention is the heat increase comes before the CO2 increase.
@@ -1634,7 +1655,7 @@ What I'd like to talk about is so back in the '60s, over 40 years ago, I was a n
 Okay.
 
 [02:28:02] Caller 28 (Sam):  
-And on the same note, I was an avid hunter till twenty three years ago. But there were days I'd go out hunting and see no wildlife. It's just days that things aren't around, and I was just wondering if if a person's got a movie to sell or a book to sell, and they don't have negative information, nobody's going to buy it.
+And on the same note, I was an avid hunter till twenty three years ago. But there were days I'd go out hunting and see no wildlife. It's just days that things aren't around, and I was just wondering if a person's got a movie to sell or a book to sell, and they don't have negative information, nobody's going to buy it.
 
 [02:28:21] Peter Ward:  
 I don't know.
@@ -1670,13 +1691,13 @@ Well, no, nobody did it. The Earth did it. And as I tried to explain before, the
 Well, they said there's more volcanoes going off at this time, more global warming everywhere around the world than ever before.
 
 [02:29:53] Peter Ward:  
-That's not true at all. Volcanic activity is slowing through time. The Earth is getting cooler and cooler because we're losing radioactive stuff down below, there's much more activity in the past than now. And
+That's not true at all. Volcanic activity is slowing through time. The Earth is getting cooler and cooler because we're losing radioactive stuff down below, there's much more activity in the past than now.
 
 [02:30:04] Caller 29 (Jim):  
-I live out here at Union on the Hood Canal, so I know what you're talking about, the Hood Canal.
+And I live out here at Union on the Hood Canal, so I know what you're talking about, the Hood Canal.
 
 [02:30:07] Peter Ward:  
-Yeah, well, that's that's septic, as you know. That's a lot of septics. All those vacation homes are now lining up on the Hood Canal.
+Yeah, well, that's septic, as you know. That's a lot of septics. All those vacation homes are now lining up on the Hood Canal.
 
 [02:30:15] Caller 29 (Jim):  
 Well, Art, thank you for taking my call. And my brother and my nephew were also married to Filipino women, and they were very, very happy.
@@ -1691,7 +1712,7 @@ Yes, Art. Thank you for letting me talk on your show, and I just wanted to, firs
 If you can connect it, as a judge would say, yeah, go ahead.
 
 [02:30:52] Caller 30 (John):  
-Okay, no, no, I can connect it. First of all, let me say that I'm a Catholic priest, and I was at the Naval Academy for two years, and I studied oceanography, and I wanted to major in meteorology, but then I chose religious life. But I've always been fascinated by meteorology, and I just wanted to quote it quote to you a meteorological forecast that was made 1,500 years ago. Now you know the cliche that " Thank you, Mr. Weatherman, we just got done shoveling 15 inches of partly cloudy out of my driveway." Yeah, see, the science is not exact, but I want to give you a statement made 1,500 years ago. Keep in mind, I'm a Catholic priest.
+Okay, no, no, I can connect it. First of all, let me say that I'm a Catholic priest, and I was at the Naval Academy for two years, and I studied oceanography, and I wanted to major in meteorology, but then I chose religious life. But I've always been fascinated by meteorology, and I just wanted to quote it quote to you a meteorological forecast that was made 1,500 years ago. Now you know the cliche that "Thank you, Mr. Weatherman, we just got done shoveling 15 inches of partly cloudy out of my driveway." Yeah, see, the science is not exact, but I want to give you a statement made 1,500 years ago. Keep in mind, I'm a Catholic priest.
 
 [02:31:34] Art Bell:  
 No, go ahead.
