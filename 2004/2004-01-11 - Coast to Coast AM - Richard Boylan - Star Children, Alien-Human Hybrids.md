@@ -420,7 +420,7 @@ No, I don't think so. That was just a plus.
 Yeah. All right.
 
 [00:30:46] Caller 6:  
-And Bud Hopkins was there, and I found the people to be very nice and very open, and I've, you know, I feel comfortable when I'm amongst people who are outside the circle who are eccentric like me.
+And Budd Hopkins was there, and I found the people to be very nice and very open, and I've, you know, I feel comfortable when I'm amongst people who are outside the circle who are eccentric like me.
 
 [00:31:04] Art Bell:  
 But remember the spider and the fly.
