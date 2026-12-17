@@ -1511,31 +1511,31 @@ All right. KSTP.
 Yes. My question is, one one of the previous callers asked you about, you know, how do you know that this information is accurate? And you said that, of course, you don't, given that it could be, you know, it could be something that you're mistaking.
 
 [03:35:27] Art Bell:  
-You can never rule out being tricked, is what
+You can never rule out being tricked, is what he said.
 
 [03:35:29] Caller 5:  
-He said. Exactly. But given that scenario, and given that all the times I've heard people talk about the devil or Satan on, you know, on the basic level that you're speaking of it, speaking of him or the entities on, there's this sense that somehow you do know something though. You spoke of the veil. You know, there's this idea that there's this veil that separates that world from ours.
+Exactly. But given that scenario, and given that all the times I've heard people talk about the devil or Satan on, you know, on the basic level that you're speaking of it, speaking of him or the entities on, there's this sense that somehow you do know something though. You spoke of the veil. You know, there's this idea that there's this veil that separates that world from ours.
 
 [03:36:01] Edward A. Dames:  
 Art mentioned that.
 
 [03:36:03] Caller 5:  
-Oh, okay, but I thought you
+Oh, okay, but I thought you said there was.
 
 [03:36:05] Edward A. Dames:  
-Said there was. And what I said was that the super, the natural world bleeds into the supernatural world, so there's really not a veil. It's sort of a bleed through. For okay,
+And what I said was that the super, the natural world bleeds into the supernatural world, so there's really not a veil. It's sort of a bleed through. For okay,
 
 [03:36:15] Caller 5:  
-Okay, But on some level there is whether we call it a veil or there is some separation, even if there is a trickle down effect, there is something
+Okay, but on some level there is whether we call it a veil or there is some separation, even if there is a trickle down effect, there is something
 
 [03:36:26] Edward A. Dames:  
 That there's an overlap.
 
 [03:36:28] Caller 5:  
-Okay, okay. My question would be, since there does seem to be this understanding that there is Satan, nobody seems to have a problem with that. Why is it that you would look at all of the scientific areas first? What you can perceive with your own natural senses, and you know, in a sense, this you are using your subconscious, but or your unconscious, I guess is what you said. But that's still your natural understanding on some level. Why is it that you wouldn't first look for what already is opposed to this in the world? Your comment before you said that Christ did not preach the message of a church. I don't see how you can say that because he did. As a matter of fact, he said that his mission to come here was to build a church. So I'm wondering where you got that information, or what you're basing that information on that he was not here to build a church. It isn't
+Okay, okay. My question would be, since there does seem to be this understanding that there is Satan, nobody seems to have a problem with that. Why is it that you would look at all of the scientific areas first? What you can perceive with your own natural senses, and you know, in a sense, this you are using your subconscious, but or your unconscious, I guess is what you said. But that's still your natural understanding on some level. Why is it that you wouldn't first look for what already is opposed to this in the world? Your comment before you said that Christ did not preach the message of a church. I don't see how you can say that because he did. As a matter of fact, he said that his mission to come here was to build a church. So I'm wondering where you got that information, or what you're basing that information on that he was not here to build a church.
 
 [03:37:38] Edward A. Dames:  
-The church that we have today. It certainly is not that. It isn't the church ate a portion of which, in the number of centuries ago, burned people at the stake. It isn't that church. That's not the church that Christ talked. Not my Christ.
+It isn't the church that we have today. It certainly is not that. It isn't the church, a portion of which, in a number of centuries ago, burned people at the stake. It isn't that church. That's not the church that Christ talked. Not my Christ.
 
 [03:37:54] Caller 5:  
 Oh, and see, that's what I'm saying. I fully understand that, but I've talked to so many different people about this. Now I'm noticing a pattern with everyone. I mean, everybody has a little bit different take on it, but the one thing they all seem to be relying on is their own understanding or concept of the church. And see, it seems to me that if Satan really is as intelligent and brilliant as everybody seems to try to give him credit for. It would seem that his real mission, and it could take any form possible, would be to separate the soul from Christ. And I don't hear too many people focusing on that issue. I mean, and if you think about it, not passing any judgment, of course, but let's say that he has deceived you, just by your making that statement, by your putting faith that you understand the historical church, he's already been successful, given that that were true. And that's one thing I find all the time is that people are willing to put a lot of stock in their own understanding of what their natural reasoning is, and that's why I actually I'm probably saying too much here. My real focus was the one question. I think I got out there some somewhat coherently, and that is what makes you think Jesus wasn't here to build a church.
@@ -1547,13 +1547,13 @@ All right, Ed.
 That is that's my call. That's just my call. I have a fallible mind. My words that reflect my thoughts are possibly very fallible, and I that's what I said tonight. We can't trust human mind. We need better teachers, and I'm that angels are, as teachers of men, can do a whole lot better job than we did with ourselves and our children. That's one of the. That's I'm saying that mind is fallible, and that hatred is one of the key ways of separating the soul. In fact, it goes through our spirit first, and it chills the spirit, and isolates the soul, so that God can't affect the soul anymore via spirituality. It is divide and conquer. It is exactly divide and conquer on the part of Satan and his lieutenants.
 
 [03:40:24] Art Bell:  
-You have obviously shaken a lot of people up. Here's one of them, who asks, " How would one of these entities that you've been speaking of steal your soul, or in effect tag it as a soul that eventually will be deleted?
+You have obviously shaken a lot of people up. Here's one of them, who asks, "How would one of these entities that you've been speaking of steal your soul, or in effect tag it as a soul that eventually will be deleted?"
 
 [03:40:40] Edward A. Dames:  
 As I mentioned earlier in the program, they can't do that. They don't own your soul. Your soul is yours and God's, the Creator. But what they can do is cause you to make decisions that, as this woman just mentioned, separates the soul out and isolates it spiritually, so that it becomes extinguished. And that is caused by, generally speaking, the stratagems that I see that I've been able to detect. Hatred, particularly hatred, that is one of the big ones. Both as a thought and as a human emotion. The stronger the hatred, the worse the decisions, and the closer to doom and perdition one one gets. That's simple, but that fell out of the work, and war is the key vehicle for accomplishing that on a massive level on the part of and the angel that we call the devil.
 
 [03:41:42] Art Bell:  
-Here's another very interesting question. Please ask it. If, in his opinion, a reconciliation between God and Satan is possible, when that might happen? Could it happen? Would it cancel everything virtually as we now know it? Could such a reconciliation occur?
+Here's another very interesting question. Please ask Ed if, in his opinion, a reconciliation between God and Satan is possible, when that might happen? Could it happen? Would it cancel everything virtually as we now know it? Could such a reconciliation occur?
 
 [03:42:03] Edward A. Dames:  
 I did think about that. I was think. My thoughts are that the God that that many of us know, especially as Christians, and not extreme extremists, is a very merciful God and a very loving God. So this angel, the devil, and the angel Satan were children of this God, and I'm sure that He loves them as much as He loves you and I. But the problem is, their minds are damaged and distorted, so that they can't recognize that love. Perhaps even hate the fact that they're loved. That these are my thoughts, and they can't make the decisions that would allow them to accept that mercy and that love anymore, because their minds became twisted and distorted because of the enormity of the sin. They had a great responsibility, and they partook of a great sin. Those are just my thoughts.
@@ -1562,10 +1562,10 @@ I did think about that. I was think. My thoughts are that the God that that many
 Gotcha. Wildcard line, you're on the air with PSI TECH's Major Ed Dames. Good morning.
 
 [03:43:15] Caller 6:  
-Thank you so much, and Art. Thank you for picking up the phone while it was ringing because it only rings for about two minutes, and then this voice comes on, says your party is not answering, and they disconnect you.
+Thank you so much. And Art, thank you for picking up the phone while it was ringing because it only rings for about two minutes, and then this voice comes on, says your party is not answering, and they disconnect you.
 
 [03:43:25] Art Bell:  
-I know. Well, we broke up the phone company. Now we reap the anyway. Where are you?
+I know. Well, we broke up the phone company. Now we reap the... Anyway, where are you?
 
 [03:43:31] Caller 6:  
 I'm in Tempe, Arizona.
@@ -1577,7 +1577,7 @@ Okay, that's where my webmaster is, Keith Rowland.
 Oh, wow. Well, hello, Keith.
 
 [03:43:38] Art Bell:  
-Yeah, your neighbors.
+Yeah, you're neighbors.
 
 [03:43:40] Caller 6:  
 That's right.
@@ -1592,7 +1592,7 @@ Okay, I have just two questions. One is, are you familiar with Hinduism, Ed?
 Yes.
 
 [03:43:52] Caller 6:  
-And you know that they believe that basically they put it in an analogy of four legs of a buffalo, and we are on the last leg of the buffalo, the age of Kali, and that basically what they've predicted all through their texts is pretty much what you're saying here, and I just wonder. I work in the university, and I work with several of the Indian students who are Hindu. And I'm just curious. There's a sense about these people. There's almost. I don't know if you want to say chosen, but in tune with this, even though they may not can consciously acknowledge that, but they just the belief in all the different manifestations of God and carriers of his message. What do you think of that? Do you think that that is a possibility, Or do you think that could be true?
+And you know that they believe that basically they put it in an analogy of four legs of a buffalo, and we are on the last leg of the buffalo, the age of Kali, and that basically what they've predicted all through their texts is pretty much what you're saying here, and I just wonder. I work in the university, and I work with several of the Indian students who are Hindu. And I'm just curious. There's a sense about these people. There's almost. I don't know if you want to say chosen, but in tune with this, even though they may not can consciously acknowledge that, but they just the belief in all the different manifestations of God and carriers of his message. What do you think of that? Do you think that that is a possibility? Or do you think that could be true?
 
 [03:45:03] Edward A. Dames:  
 Well,
