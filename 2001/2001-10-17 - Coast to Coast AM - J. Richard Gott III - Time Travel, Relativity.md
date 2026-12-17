@@ -971,7 +971,7 @@ If we survive,
 Right.
 
 [01:12:41] Art Bell:  
-My question is, is it not at least probable that we didn't survive because shouldn't there be time travelers here now?
+My question is, is it not at least probable that we didn't survive? Because shouldn't there be time travelers here now?
 
 [01:12:51] J. Richard Gott III:  
 Ah, well, that's a very interesting question. The solution that I found with cosmic strings and the solution that Kip Thorne found with the wormholes has the following property: that before you- you're taking space time and you're twisting it. When the two cosmic strings are moving past each other, as the strings pass, then you can circle around them and travel to the past. But before that, there's an epoch before which both in the wormhole and in the string solutions were there no time travelers possible yet, and so there's no using the time machine, so to speak, before you've built it. So, if you build a time machine capable of going to the past in the year 3000,
@@ -983,7 +983,7 @@ Yes,
 You might use it to go from 3002 back to 3001, but not to 2001 because that's before you built the time machine.
 
 [01:13:54] Art Bell:  
-So then, time travel to a time any second before you built that machine might not be possible.
+So then, time travel to a time any second before you built that machine might not be possible?
 
 [01:14:02] J. Richard Gott III:  
 Is not? Yes, that's right.
@@ -1631,7 +1631,7 @@ Okay. Okay. If you create the time machine today, before that, you spacetime was
 Well, that's kind of sad. I mean, I really, I always really wanted to go back to the mid-'50s. We all have. I loved the mid-'50s. I had so much fun. I was a ham operator. The sun cycle was great. God, I was having a ball. So that's not going to be possible, is it?
 
 [02:03:04] J. Richard Gott III:  
-Well, these are the solutions. This what the general relativity solutions look like. They say that time machine you can make that by twisting spacetime, and before you've made the time machine, you can't use it to go back before that epoch. Now, Li-Xin Li and I have talked about that there might be a naturally occurring time machine, not one made by us, but one that existed at the very beginning of the universe that has quit. So it existed for a while at the very beginning, and it quit. This in this picture, Professor Linde in California had shown that inflating universes can bud off baby universes like branches coming off a tree, and each branch grows up to be as big as the trunk and sprouts its own branches, and you get an infinite fractal tree of universes there. But you still might wonder where the trunk came from. So we propose that one of the branches simply curves back around and grew up to become the trunk. So you had a little time loop at the beginning. Maybe it was very short, maybe ten to the minus forty five times ten to minus forty four seconds, even, but a very tiny time loop at the beginning of the universe, naturally occurring when the universe was very young, and this would allow the universe to be its own mother, and there the time machine exists at the very beginning of the universe, but it goes out of existence, and then today again you're seeing a more or less flat universe, so it's not sufficiently twisted today.
+Well, these are the solutions. This is what the general relativity solutions look like. They say that time machine you can make that by twisting spacetime, and before you've made the time machine, you can't use it to go back before that epoch. Now, Li-Xin Li and I have talked about that there might be a naturally occurring time machine, not one made by us, but one that existed at the very beginning of the universe that has quit. So it existed for a while at the very beginning, and it quit. This in this picture, Professor Linde in California had shown that inflating universes can bud off baby universes like branches coming off a tree, and each branch grows up to be as big as the trunk and sprouts its own branches, and you get an infinite fractal tree of universes there. But you still might wonder where the trunk came from. So we propose that one of the branches simply curves back around and grew up to become the trunk. So you had a little time loop at the beginning. Maybe it was very short, maybe ten to the minus forty five times ten to minus forty four seconds, even, but a very tiny time loop at the beginning of the universe, naturally occurring when the universe was very young, and this would allow the universe to be its own mother, and there the time machine exists at the very beginning of the universe, but it goes out of existence, and then today again you're seeing a more or less flat universe, so it's not sufficiently twisted today.
 
 [02:04:49] Art Bell:  
 So it could not be reached since it ceased. You can't get back to it,
@@ -2066,7 +2066,7 @@ Sure.
 Oh, there's people landing on the moon. And you just see one track, but there are many parallel tracks. There may be a track there where World War II didn't happen. These every time anyone in this picture, any time anyone makes an irreversible decision or any irreversible thing happens, an atom changes from one energy level layer to another level to another. You have a branching off of another universes, but these are always branching off and converging and so forth.
 
 [02:33:40] Art Bell:  
-So then, professor, time travel could be happening, and these explosions of universes could be actually going on around us and we'd never know the difference would we because we're traveling down whatever track we're on.
+So then, professor, time travel could be happening, and these explosions of universes could be actually going on around us and we'd never know the difference, would we? Because we're traveling down whatever track we're on.
 
 [02:33:55] J. Richard Gott III:  
 Yeah, we're seeing one track. There could be another track over there where people discovered a time machine in 1936, you know, and used it to go back around. So yes,
@@ -2138,7 +2138,7 @@ We're out of time.
 Okay,
 
 [02:38:38] Art Bell:  
-Out of time. All right. So, Time Travel in Einstein's Universe is your book, and it's available generally around everywhere. Right, `amazon.com`, and so forth.
+Out of time. All right. So, Time Travel in Einstein's Universe is your book, and it's available generally around everywhere, right? At `amazon.com` and so forth.
 
 [02:38:46] J. Richard Gott III:  
 Yes,
