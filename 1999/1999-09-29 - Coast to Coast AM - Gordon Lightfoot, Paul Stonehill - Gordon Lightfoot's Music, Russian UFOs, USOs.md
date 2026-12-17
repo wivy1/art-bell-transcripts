@@ -56,7 +56,7 @@ Well, those are pretty powerful words. Now, I don't-I don't know how mystical it
 Spiritual, then. In other words, there's got to be something in Gordon Lightfoot's life that allows these kind of spiritual lyrics, like if you could read my mind. I mean, what inspired that? Can you tell me?
 
 [00:06:16] Gordon Lightfoot:  
-Well, probably life's changes at the time. I just know I was working on a whole bunch of stuff all at the same time, and working in an empty house at that time, and it was just one of the songs that popped out. And believe you me, the album was out for about eight months before for anyone noticed if you could read my mind at all.
+Well, probably life's changes at the time. I just know I was working on a whole bunch of stuff all at the same time, and working in an empty house at that time, and it was just one of the songs that popped out. And believe you me, the album was out for about eight months before anyone noticed if you could read my mind at all.
 
 [00:06:43] Art Bell:  
 It hit me right between the eyes, and I can only imagine it had to come from something in your life. I mean, these things don't come from. Actually, that's a good question. Where do these things come from? In other words, when you come up with some kind of fabulous song like this, that to so many means so much and is so spiritual, does it come from something that happened in your life, or is it just sort of a creative, spiritual moment for you?
@@ -65,7 +65,7 @@ It hit me right between the eyes, and I can only imagine it had to come from som
 Well, you know, it happened right around the end of my first marriage, which lasted for seven years, and it I'm sure was reflected in that song.
 
 [00:07:23] Art Bell:  
-It was. It really was. You must. Is it fair to say, Gordon, that some of the best out of musicians and artists and all kinds of creative people comes at some of the worst times.
+It was. It really was. Is it fair to say, Gordon, that some of the best out of musicians and artists and all kinds of creative people comes at some of the worst times.
 
 [00:07:41] Gordon Lightfoot:  
 Yeah, you the you just seem to get into it and it takes your mind off it. You know what I mean?
@@ -74,7 +74,7 @@ Yeah, you the you just seem to get into it and it takes your mind off it. You kn
 I know exactly what you mean. In fact, it's impossible to really for a while to get your mind off it. Maybe writing a song about it provides some kind of closure for you.
 
 [00:08:02] Gordon Lightfoot:  
-Yeah, but usually I'm working on more than one song at a time, so I'm into a flow. Like I guess on a binge, I used to write songs like on binges, and sometimes come up with quite a large number of songs over a period of weeks.
+Yeah, but usually I'm working on more than one song at a time, so I'm into a flow. I guess on a binge, I used to write songs like on binges, and sometimes come up with quite a large number of songs over a period of weeks.
 
 [00:08:23] Art Bell:  
 So it's like a creative ebb and flow. In other words, when it's there, it's almost unstoppable.
@@ -104,7 +104,7 @@ Well, you know, we made lots of new friends in the Great Lakes area as a result 
 Sure.
 
 [00:09:42] Gordon Lightfoot:  
-And one of the very first questions that I was asked was what happened. It was like do you know what might have taken place. It I had had seen it on the television. I'd seen it on TV the night of the tenth, which was God, I believe it was perhaps a Monday evening, and it was just on the TV. It had just sunk just three hours earlier. I didn't give it another thought for really for another twelve days. Then I saw an article in Newsweek magazine, and then I went back and got the newspaper articles, the Toronto Telegram and the Toronto Star, and read up on the chronological order of this thing, and already had previously stumbled on a chord progression for a musical idea that I that seemed compatible with the story, and but still no lyrics. So I took that melody and I'd been saving it, and I built a story around that.
+And one of the very first questions that I was asked was what happened. It was like do you know what might have taken place. It I had had seen it on the television. I'd seen it on TV the night of the tenth, which was God, I believe it was perhaps a Monday, a Monday evening. It was just on the TV. It had just sunk just three hours earlier. I didn't give it another thought for really for another twelve days. Then I saw an article in Newsweek magazine, and then I went back and got the newspaper articles, the Toronto Telegram and the Toronto Star, and read up on the chronological order of this thing, and already had previously stumbled on a chord progression for a musical idea that I that seemed compatible with the story, and but still no lyrics. So I took that melody and I'd been saving it, and I built a story around that.
 
 [00:10:56] Art Bell:  
 So the melody came first, the inspiration for the melody first, and then later the words.
@@ -251,7 +251,7 @@ I get it. If you listen to the words after hearing what was going on, now you ge
 That that sounds like a very acceptable interpretation to me.
 
 [00:21:07] Art Bell:  
-Well, it was it sure was mine at first, and my wife's as well. And then another surprise came along, and here's where I'm going to pin you down a little bit. One of my favorite songs of all time, is this one. It's Sundown. Let me just play a little bit of it, all right? Because I really, really want to know what some of this song means. This, and I never even knew it was Gordon. Boy, was that a surprise!
+Well, it was it sure was mine at first, and my wife's as well. And then another surprise came along, and here's where I'm going to pin you down a little bit. One of my favorite songs of all time, all time, is this one. It's Sundown. Let me just play a little bit of it, all right? Because I really, really want to know what some of this song means. This, and I never even knew it was Gordon. Boy, was that a surprise!
 
 [00:22:26] Art Bell:  
 About do it right there. Gordon, I listened to that song and loved it as one of my favorites for years, and somehow no one ever told me it was Gordon Lightfoot. The about two weeks ago, somebody said that's Gordon Lightfoot, and I said, "What?
@@ -407,7 +407,7 @@ Oh yeah, I'm straight all around, and I get a chance to play. I can play. The ve
 That's great,
 
 [00:31:08] Gordon Lightfoot:  
-And you know you just you know things like that. You know she knows. You know they worry about us when we're out there, and there were a long time ago they had every right to every reason to I guess. But it's different now. It's the work and it's the concentration and the results are what really fascinates me. We're really getting good results, and I love to play live anyway, and it is my forte after all. And
+And you know you just you know things like that. You know she knows. You know, they worry. They worry about us when we're out there, and there were a long time ago they had every right to every reason to I guess. But it's different now. It's the work and it's the concentration and the results are what really fascinates me. We're really getting good results, and I love to play live anyway, and it is my forte after all. And
 
 [00:31:42] Art Bell:  
 All right, now there's a question I want to ask. You play live both in Canada and the U.S., right?
@@ -434,13 +434,13 @@ Yeah, there you are.
 It's the same.
 
 [00:32:48] Art Bell:  
-Well, it's just that Canadian audiences tend to be sort of more laid back. I mean, Canadians in general. You think this is true, or kind of more laid back in their attitude?
+Well, it's just that Canadian audiences tend to be sort of more laid back. I mean, Canadians in general, do you think this is true, or kind of more laid back in their attitude?
 
 [00:32:58] Gordon Lightfoot:  
-Oh, I don't know. I don't. I don't think about it much. You know, we're all sort of in this together. That's the way I look at it. You know, we absolutely like the upper North American continent here.
+Oh, I don't know. I don't think about it much. You know, we're all sort of in this together. That's the way I look at it. You know, we absolutely like the upper North American continent here.
 
 [00:33:12] Art Bell:  
-Yeah. Do you worry? Well, we're on that subject. We are all in this together, and I have a lot of concerns about the environment, Gordon. It's like we're really screwing things up.
+Yeah. Do you worry while we're on that subject? We are all in this together, and I have a lot of concerns about the environment, Gordon. It's like we're really screwing things up.
 
 [00:33:24] Gordon Lightfoot:  
 I had had some involvement with that with David Suzuki for a while. I was kind of afraid, and then I started thinking about the meat and potatoes aspect of this thing, and if we don't work and do things and cause waste, how are we going to put the meat and potatoes on the table?
