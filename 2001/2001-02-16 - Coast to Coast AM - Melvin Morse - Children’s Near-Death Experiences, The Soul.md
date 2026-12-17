@@ -2081,7 +2081,7 @@ Oh no, I agree with that exactly,
 Caller, remember exactly where you are, and doctor, remember how locked in you were, and we'll break here, and come right back and continue this. Both of you hold on. From the high desert, this is Coast to Coast AM and I'm Art Bell.
 
 [02:29:07] Ross Mitchell:  
-Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295 to talk with Art on the toll free international line. Call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:29:52] Art Bell:  
 Is bumper music synchronicity or what? Good morning everybody, Dr. Melvin Morse is my guest, and it's been quite a night. If you've been listening, you'll have to admit it's been quite a night. So we'll continue and do one final segment coming up in just a moment. Stay right there. All right, let's resume the storm, shall we? The caller thinks it's two nothing. The caller has managed to get the doctor to agree that in fact we are a product of evolution. That in fact evolution, probably in all likelihood, occurred elsewhere. Probably evolution that precede ours and that will come after ours. I'm sure. So we're that far, and I'm sure the caller thinks it's two nothing. So springing on him, caller, where you to go from there?
