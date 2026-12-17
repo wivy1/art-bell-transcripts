@@ -1604,7 +1604,7 @@ Right, John.
 I would I would suggest that that there's a possibility of that. There's always a possibility that some guy sitting at a console is going to see that pop up. But in point of fact, the issue is that it's not for the purpose of identifying whether they are statements that support your constitutional right to bear arms, your appropriate personal right to bear arms, whether constitutionally guaranteed or not. But the simple fact of the matter is that you're that you're not saying anything that is inflammatory or or that is well maybe slightly inflammatory to some people's ears. It is nonetheless a legal expression. If you, however, were to be saying,
 
 [01:41:55] Art Bell:  
-First time callers, area code seven seven five seven two seven one two two two. That you know what
+First time callers, area code 775-727-1222. That you know what
 
 [01:42:02] John A. Nolan:  
 Would be would be much more highly

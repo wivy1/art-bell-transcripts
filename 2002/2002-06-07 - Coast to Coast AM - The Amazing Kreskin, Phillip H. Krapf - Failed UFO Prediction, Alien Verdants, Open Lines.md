@@ -1644,7 +1644,7 @@ This is Matt calling from Upland, California.
 Hey, man, on KFI.
 
 [01:50:16] Caller 14 (Matt):  
-The wild thing at seven seven five seven two seven one two nine five.
+The wild thing at 775-727-1295.
 
 [01:50:22] Art Bell:  
 I want to eliminate that. I I don't want to talk about that, sir.
