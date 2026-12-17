@@ -559,7 +559,7 @@ Yeah.
 Okay.
 
 [00:59:04] Art Bell:  
-I see. Now, now, are you sure? I mean, I do see these things. Now that you bring me straight to it, Don, I sure do see it. But are you sure that we're just not? I mean, you could look at these photographs until you go blind, and eventually you'll begin to see. Even in the most random video noise, you will begin to see things. And now that you pointed out, yeah, I see it. But are you sure we're not a victim of looking at lunar photographs too close up for too long?
+I see. Now, now, are you sure? I mean, I do see these things. Now that you bring me straight to it, Don, I sure do see it. But are you sure that we're just not... I mean, you could look at these photographs until you go blind, and eventually you'll begin to see. Even in the most random video noise, you will begin to see things. And now that you point it out, yeah, I see it. But are you sure we're not a victim of looking at lunar photographs too close up for too long?
 
 [00:59:39] Don Ecker:  
 Well, until I would go to the moon, Art, I would have to leave that possibility open. I personally am 95% positive that what I'm looking at are artificial anomalies.
@@ -598,7 +598,7 @@ Well, to me, it sounded like Hoagland pretty well eviscerated.
 Yeah, he won the debate. And what Richard said was that he believes we went to the moon, of course, but that the pictures are doctored. Why are the pictures doctored? Richard says because of what we found on the moon.
 
 [01:00:53] Don Ecker:  
-Exactly, and I also believe that. So right now I'm in the very curious position of defending NASA, having just as sure as you know the sun is going to rise in the morning that we went to the moon, no doubt in my mind. But also taking them to task for basically the prevarications that have come out of NASA on many items, not the least of which is what happened up on the moon. Now you've got to realize that there's so much more to this than just a group of photographs are going back to the Apollo program in the mid 1960s when we were getting ready to send first Apollo 8 to the moon, then Apollo 11 and so forth. NASA also knew that the moon had a very very rich history of hundreds of years of anomalies that have been cited by professional astronomers all over the globe. And as a result of that, they contracted and had a special report completed on lunar anomalies, on transient lunar anomalies. It's TR- It's NASA TR-277 is the report. As a matter of fact, you can find it online, and it goes back to about 1540.
+Exactly, and I also believe that. So right now I'm in the very curious position of defending NASA, having just as sure as you know the sun is going to rise in the morning that we went to the moon, no doubt in my mind. But also taking them to task for basically the prevarications that have come out of NASA on many items, not the least of which is what happened up on the moon. Now you've got to realize that there's so much more to this than just a group of photographs, Art. Going back to the Apollo program in the mid 1960s when we were getting ready to send first Apollo 8 to the moon, then Apollo 11 and so forth. NASA also knew that the moon had a very very rich history of hundreds of years of anomalies that have been cited by professional astronomers all over the globe. And as a result of that, they contracted and had a special report completed on lunar anomalies, on transient lunar anomalies. It's TR... it's NASA TR-277, is the report. As a matter of fact, you can find it online, and it goes back to about 1540.
 
 [01:02:22] Art Bell:  
 Let me be a NASA guy for a minute.
@@ -631,7 +631,7 @@ Well, I'd like to say I have a quick answer for you, but of course here at NASA 
 Now I'll tell you what happened when we-
 
 [01:04:31] Art Bell:  
-I gotta go back. Wait a minute, wait a minute. I gotta be- I gotta go back to Art and take a break. All right. Okay. Hold on, Don. Don Ecker is my guest. I don't make it a good NASA guy. I just know. I know that's about what they'd say. Something like that, anyway. Stay right where you are.
+I gotta go back. Wait a minute, wait a minute. I gotta be- I gotta go back to Art and take a break. All right. Okay. Hold on, Don. Don Ecker is my guest. I don't make it a good NASA guy. I just know... I know that's about what they'd say. Something like that, anyway. Stay right where you are.
 
 [01:06:34] Art Bell:  
 Remember that story about the keys falling out of the sky? That's getting strange out there. We're monitoring a pretty weird signal on 3.39. We'd appreciate your reports, not just during the nighttime hours, because it appears to be propagating just about everywhere, but during the daytime hours as well. And then there's a UN report out today, and then there's Don Ecker who's pointing out things on the moon, and I'll be damned. As I start looking at these, I do see them. Why would a rock on the moon, where there should not be geologic activity, jump up out of a crater and roll across the face of the moon, leaving an obvious track? Now I certainly do see that with no problem whatsoever. What's going on up there, anyway, or what has gone on?
