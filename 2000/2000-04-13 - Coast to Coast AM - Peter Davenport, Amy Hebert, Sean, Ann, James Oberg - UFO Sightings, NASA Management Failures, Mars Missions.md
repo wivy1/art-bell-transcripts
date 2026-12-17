@@ -5,7 +5,7 @@
 **Topics:** UFO Sightings, NASA Management Failures, Mars Missions  
 
 [00:00:00] Art Bell:  
-From the High Desert and the Great American Southwest, I bid you all good evening and or good morning wherever you may be across this great land of ours, commercially heard from the Tahitian and Hawaiian Islands eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north all the way to the pole, and of course worldwide on the internet. This is Coast to Coast AM, and I'm Art Bell. Hour number one, Peter Davenport. Two great reports directly ahead. Hour number two, James Oberg, who worked at NASA's Mission Control in Houston for 20 years. 20 years, and we're going to talk about NASA and what's going on with Mars and a lot of things with James, and he has a lot of things to say, actually. So it's going to be a very very interesting night. All of that gets underway after a brief pause. Here comes my old friend Peter Davenport from the National UFO Reporting Center in Seattle, where it's always busy, and you know when something is really happening, when it's happening in the now. Peter Davenport is the guy who usually gets a call. He's got a hotline up there. He's got a website up for you to give reports. It's a kind of a place that concentrates the kind of reports that we want to hear about here. And he's done it once again from Seattle, Washington. Here is Peter Davenport. Hi, Peter.
+From the High Desert and the Great American Southwest, I bid you all good evening and or good morning wherever you may be across this great land of ours, commercially heard from the Tahitian and Hawaiian Islands eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north all the way to the pole, and of course worldwide on the internet. This is Coast to Coast AM, and I'm Art Bell. Hour number one, Peter Davenport. Two great reports directly ahead. Hour number two, James Oberg, who worked at NASA's Mission Control in Houston for 20 years. 20 years, and we're going to talk about NASA and what's going on with Mars and a lot of things with James, and he has a lot of things to say, actually. So it's going to be a very very interesting night. All of that gets underway after a brief pause. Here comes my old friend Peter Davenport from the National UFO Reporting Center in Seattle, where it's always busy, and you know when something is really happening, when it's happening in the now. Peter Davenport is the guy who usually gets a call. He's got a hotline up there. He's got a website up for you to give reports. It's a kind of a place that concentrates the kind of reports that we want to hear about here. And he's done it once again. From Seattle, Washington, here is Peter Davenport. Hi, Peter.
 
 [00:02:00] Peter Davenport:  
 Good evening, Art. I think we have a couple of interesting programs for our listeners tonight. One during the first half hour, a case that happened actually about four and a half years ago that we're going to revisit tonight. I hope because we have a very interesting guest who's done some wonderful investigation, UFO investigator from Texas, and I think we have some neat, fresh, new information about a really dramatic case that happened about four and a half years ago. The second half hour, of course, some more recent information sighting that occurred over Oregon just about two nights ago. So, I think we have some interesting material for our listeners. This first half hour, you know, one of the frustrating things of the programs we do is we touch on a case and then because of how fast these cases oftentimes come in,
@@ -26,7 +26,7 @@ Do to it what we did to the MiG-25 on September '76. Disassemble it, inspect it,
 That's right.
 
 [00:03:45] Peter Davenport:  
-That's what I'd like to do too. But to set the stage tonight, I know we have a guest standing by from Texas. Here, it's pretty late out there. What I'd like to do to set the stage is replay a short, forty-second audio cut. This came into us five minutes after the incident occurred over western Pennsylvania, Adamsville, Pennsylvania, up in the northwestern corner of Pennsylvania. This is a report that came to us, one of many from Pennsylvania, from a young woman who just stepped out of her car and she saw this blue, flickering, perfectly circular ball of light go streaking across the sky. Let me play this, and then we'll go to our guest out in The Colony, Texas, and let her give us the rest of the story. Here we are, Adamsville. This is the early morning hours of the 25th of August, 1995. The same day that Windows 95 was being released out here in Seattle. Here we go. This is what happened over Pennsylvania four and a half years ago.
+That's what I'd like to do too. But to set the stage tonight, I know we have a guest standing by from Texas here. It's pretty late out there. What I'd like to do to set the stage is replay a short, 40-second audio cut. This came into us five minutes after the incident occurred over western Pennsylvania, Adamsville, Pennsylvania, up in the northwestern corner of Pennsylvania. This is a report that came to us, one of many from Pennsylvania, from a young woman who just stepped out of her car and she saw this blue, flickering, perfectly circular ball of light go streaking across the sky. Let me play this, and then we'll go to our guest out in The Colony, Texas, and let her give us the rest of the story. Here we are, Adamsville. This is the early morning hours of the 25th of August, 1995. The same day that Windows 95 was being released out here in Seattle. Here we go. This is what happened over Pennsylvania four and a half years ago.
 
 [00:04:51] Adamsville witness (recording):  
 My car and we were getting ready to pull out of the driveway, and all of a sudden I heard my mom say, "Look at that!" And I looked up in the sky, and the entire sky was like a light blue, like daytime.
@@ -131,7 +131,7 @@ Right. Well, I tried to get some researchers interested in it, and I kept callin
 Good for you.
 
 [00:10:16] Amy Hebert:  
-So I sent a copy to a copy of the information. I just said I had the footage to Peter, and Peter said, so he called me, and that's how Peter and I got together. And his investigation, together with mine, paints a much larger picture, and it's much more interesting.
+So I sent a copy to a copy of the information. I just said I had the footage to Peter, and Peter said, "Oh." So he called me, and that's how Peter and I got together. And his investigation, together with mine, paints a much larger picture, and it's much more interesting.
 
 [00:10:31] Art Bell:  
 Well, listen. You've got this. Where is this on the internet? Can I get a link to it?
@@ -143,7 +143,7 @@ Yeah, I sent it to your webmaster.
 Webmaster Keith Rowland.
 
 [00:10:41] Amy Hebert:  
-Okay. Well, it's on at posted at the Vanguard. It's capital T, capital V, all one word. Dot tripod. Dot com slash fball, F-B-A-L-L. Dot htm.
+Okay. Well, it's on at- posted at The Vanguard. It's capital T, capital V, all one word. Dot tripod.com slash fball, F-B-A-L-L, dot htm.
 
 [00:10:55] Art Bell:  
 Okay.
@@ -167,19 +167,19 @@ But it's got an animation of the video footage. I animated it, took the stills a
 All right, I am now on a web page entitled the Windsor Incident.
 
 [00:11:21] Amy Hebert:  
-Okay, if you go down the bottom, it says click here for stills or footage. Oh yeah, both of them have the Windsor Incident. You see the pictures, or do you have the article?
+Okay, if you go down the bottom, it says click here for stills or footage. Oh yeah, both of them have the Windsor Incident. Do you see the pictures, or do you have the article?
 
 [00:11:30] Art Bell:  
 Well, I'm working on getting to the photos here. Oh yes, yes indeed. Here it comes.
 
 [00:11:38] Peter Davenport:  
-The animation is stunning. Art. It leaves no doubt in the viewer of that animated video. The fact you and I have talked about fireballs on many many occasions, we've never talked about a fireball that apparently has something from ground level or close to it streak up away from the ground behind clouds in the distance, and apparently merge with the fireball as it streaks to the south.
+The animation is stunning, Art. It leaves no doubt in the viewer of that animated video. The fact you and I have talked about fireballs on many many occasions, we've never talked about a fireball that apparently has something from ground level or close to it streak up away from the ground behind clouds in the distance, and apparently merge with the fireball as it streaks to the south.
 
 [00:12:06] Art Bell:  
 Oh my God! Oh, I'm seeing it now. I've got the animation of it now, and clearly something is shot at this fireball. Oh my God!
 
 [00:12:18] Peter Davenport:  
-And I hope Keith can get that to your website so you.
+And I hope Keith can get that to your website so you-
 
 [00:12:20] Art Bell:  
 He's got it. He's already got it.
@@ -245,13 +245,13 @@ Well, I didn't do it. I just put it out there. I will send you a copy if you lik
 Well, I've got a copy now.
 
 [00:14:33] Amy Hebert:  
-No, not the actual.
+No, not the actual photo.
 
 [00:14:35] Art Bell:  
 Oh, you mean? Oh, I'd love that.
 
 [00:14:36] Amy Hebert:  
-It's just what three or four seconds, Peter.
+It's just, what, three or four seconds, Peter?
 
 [00:14:39] Peter Davenport:  
 Yeah.
@@ -259,8 +259,11 @@ Yeah.
 [00:14:39] Amy Hebert:  
 About that long.
 
-[00:14:40] Peter Davenport:  
-Oh, that's incredible. I had talked about this case as it had occurred over Pennsylvania for about four years at this point.
+[00:14:40] Art Bell:  
+Oh, that's incredible.
+
+[00:14:41] Peter Davenport:  
+I had talked about this case as it had occurred over Pennsylvania for about four years at this point.
 
 [00:14:48] Art Bell:  
 I mean, it's rare enough to catch a fireball, right? But to catch this is astounding.
@@ -332,7 +335,7 @@ Okay. The router or the Reuters? I don't know how they pronounce.
 Reuters.
 
 [00:16:56] Amy Hebert:  
-Reuters. News put out a statement saying, talking about the fireball that came down, and it said that firefighters were sent there to extinguish a blaze at an abandoned trailer park that was supposedly caused by the meteor hitting the earth. What was most interesting is what they said. They didn't confirm that it was a meteor, but he says we have police and firefighters out there now trying to recover something.
+Reuters News put out a statement saying, talking about the fireball that came down, and it said that firefighters were sent there to extinguish a blaze at an abandoned trailer park that was supposedly caused by the meteor hitting the earth. What was most interesting is what they said. They didn't confirm that it was a meteor, but he says we have police and firefighters out there now trying to recover something.
 
 [00:17:22] Art Bell:  
 Trying to recover something?
@@ -344,7 +347,7 @@ Mhm.
 Meaning out about where?
 
 [00:17:26] Amy Hebert:  
-Supposedly where this trailer park. If you go down further, you'll start to see stills that they showed. I think it was out of Detroit. One of the Channel Four news out there went to it to do the rest of the research, and they filmed people who claimed they saw the fireball come down over Windsor, and they followed it into the trailer park. In the footage you,
+Supposedly where this trailer park. If you go down further, you'll start to see stills that they showed. I think it was out of Detroit. One of the Channel 4 news out there went to it to do the rest of the research, and they filmed people who claimed they saw the fireball come down over Windsor, and they followed it into the trailer park. In the footage you'll get-
 
 [00:17:47] Art Bell:  
 But you know what? With the footage you've got, we've got a question whether it was a part of the fireball or a part of the thing that they shot at the fireball.
@@ -353,7 +356,7 @@ But you know what? With the footage you've got, we've got a question whether it 
 That's a good question.
 
 [00:17:58] Art Bell:  
-Yeah, it is. That came down the trailer park. Amy. Can you hold on a few more moments?
+Yeah, it is. That came down at the trailer park. Amy, can you hold on a few more moments?
 
 [00:18:02] Amy Hebert:  
 Sure.
@@ -362,7 +365,7 @@ Sure.
 This stuff is absolutely incredible. From the National UFO Reporting Center in Seattle, my guest is Peter Davenport. What a winner he's got this time! You have got to see this, folks. There simply is no way to explain what I'm seeing, except that something from the ground shot up at this fireball. Ask yourself, as I am, why would anybody shoot at a meteor? We'll be right back.
 
 [00:20:48] Art Bell:  
-You've got to see this. We've got it linked right from the front page. Click on the Windsor incident and look at the moving video, the moving gif, and it'll blow your mind. Now there's clearly what people called a meteor being shot at by something. Obviously being shot at by something. It's not an interceptor that we're looking at. It's what they called a meteor being shot at, going north to south. And once again, here's Amy Hebert along with Peter Davenport. And Amy, I don't want to take up much more of your time here. We have something else to do, but it's so spectacular what you've captured, what they captured, and what you found in the way you captured it that I think almost everybody who can crawl or make their way to a computer should take a look at this. And so we've got the link right on the front page called the Windsor incident. I've never seen anything like it except on shuttle footage, and I'm sure you've seen some of the STS-48, 50, 80 video.
+You've got to see this. We've got it linked right from the front page. Click on the Windsor Incident and look at the moving video, the moving GIF, and it'll blow your mind. Now there's clearly what people called a meteor being shot at by something. Obviously being shot at by something. It's not an interceptor that we're looking at. It's what they called a meteor being shot at, going north to south. And once again, here's Amy Hebert along with Peter Davenport. And Amy, I don't want to take up much more of your time here. We have something else to do, but it's so spectacular what you've captured, what they captured, and what you found in the way you captured it that I think almost everybody who can crawl or make their way to a computer should take a look at this. And so we've got the link right on the front page called the Windsor Incident. I've never seen anything like it except on shuttle footage, and I'm sure you've seen some of the STS-48, 50, 80 video.
 
 [00:21:58] Amy Hebert:  
 Exactly.
@@ -395,7 +398,13 @@ Yeah, I sure do. This is fascinating footage, Art. In my opinion, as you have st
 All right. I'll tell you what. Let's say thank you, Amy, and rush along with what we're doing. Amy, bless your heart, and I hope your site holds up.
 
 [00:23:44] Amy Hebert:  
-Okay. All right. Thank you.
+Okay.
+
+[00:23:45] Art Bell:  
+All right.
+
+[00:23:46] Amy Hebert:  
+Thank you.
 
 [00:23:47] Art Bell:  
 Thank you. Oh, thank you, Amy.
@@ -407,10 +416,10 @@ Okay.
 And good night. Okay. There's Amy, and now Peter. Why don't you go ahead very quickly? We'll fit it all in. Go ahead. Play the cut.
 
 [00:23:57] Peter Davenport:  
-Fifty-eight second cut. This is gentlemen driving on the Pennsylvania Turnpike, the 25th of August, 1995. This is what happened right after that fireball went over Windsor or Ontario, Canada. Here we go. He describes the thing when it stopped over Pennsylvania. Here we are. Okay.
+58-second cut. This is a gentleman driving on the Pennsylvania Turnpike, the 25th of August, 1995. This is what happened right after that fireball went over Windsor or Ontario, Canada. Here we go. He describes the thing when it stopped over Pennsylvania. Here we are. Okay.
 
 [00:24:15] Turnpike driver (recording):  
-Coming down a mountain pass, and suddenly, just the valley was lit up by a very strong blue stroboscopic effect. This object was very difficult to say, but anywhere from just a couple hundred yards to my left off the highway, a quarter of a mile off the highway, and was probably 200 feet in the air. I guess it was circular shaped globe. It was blue with a dark band around the midsection and a dark concentric circle towards the bottom of it. So the was pulsing with a very pronounced blue light. Pulsed, probably to be stationary, and it pulsed about eight times with a blue light and then switched to a green light.
+Coming down a mountain pass, and suddenly, just the valley was lit up by a very strong blue stroboscopic effect. This object was very difficult to say, but anywhere from just a couple hundred yards to my left off the highway, a quarter of a mile off the highway, and was probably 200 feet in the air. I guess it was circular shaped globe. It was blue with a dark band around the midsection and a dark concentric circle towards the bottom of it. So the top was pulsing with a very pronounced blue light. Pulse seemed to be stationary, and it pulsed about eight times with a blue light and then switched to a green light.
 
 [00:25:14] Peter Davenport:  
 So the object was stationary over southern Pennsylvania. Art, this is an astonishing event, and of course part of the reason I wanted to play this and describe this tonight and have Amy on, who is by the way publishing a book. She's sending it to the printers later this summer. The Pretender, she calls it, is not only to share it with our listeners tonight. It's a fascinating story, but if we have anybody in the press listening tonight, to alert them to the fact, as you have said many many times, these fast bright objects in the night sky, not all of them are meteors.
@@ -422,7 +431,13 @@ That's right, not all of them stop. All right, Peter, hold on. We're going to do
 Thank you, Art. I know we're running short of time. We have a couple university students from the University of Oregon who saw something very, very interesting two nights ago, over Springfield, Oregon. And since we're short of time, why don't we just go to our guests?
 
 [00:26:29] Art Bell:  
-Okay, they're on one phone, Peter. Oh, they are. So they may pass it back and forth. But let us begin with Sean. I think he wants to be known as Sean. Sean, welcome to the program.
+Okay, they're on one phone, Peter.
+
+[00:26:32] Peter Davenport:  
+Oh, they are.
+
+[00:26:32] Art Bell:  
+So they may pass it back and forth. But let us begin with Sean. I think he wants to be known as Sean. Sean, welcome to the program.
 
 [00:26:40] Sean:  
 Hello.
@@ -446,7 +461,7 @@ The 11th.
 Tuesday night.
 
 [00:26:49] Art Bell:  
-Okay, you're you have a pretty good technical background in physics, astronomy.
+Okay, you're- you have a pretty good technical background in physics, astronomy.
 
 [00:26:53] Sean:  
 Oh, well, I've taken a few classes.
@@ -458,7 +473,7 @@ Okay.
 I wouldn't say a great deal of background, but yeah, I've got a wide and multiple background about it.
 
 [00:27:03] Art Bell:  
-Not a professor yet.
+Not a professor yet?
 
 [00:27:04] Sean:  
 No, no, not quite. Working on it.
@@ -473,7 +488,7 @@ Yeah.
 So what did you see and under what conditions?
 
 [00:27:16] Sean:  
-Well, it was almost 10 o'clock. It was perfectly dark out. It was completely cloudy that night. We were traveling down the street, returning from home from dinner, and I noticed a an orange light on the horizon.
+Well, it was almost 10 o'clock. It was perfectly dark out. It was completely cloudy that night. We were traveling down the street, returning home from dinner, and I noticed an orange light on the horizon.
 
 [00:27:33] Art Bell:  
 Yes.
@@ -488,7 +503,7 @@ All right.
 We traveled about three or four blocks. At this point, it was closer.
 
 [00:27:51] Art Bell:  
-Three or three. I'm sorry. Let me stop you. Three or four blocks.
+Three or- three- I'm sorry. Let me stop you. Three or four blocks?
 
 [00:27:54] Sean:  
 Yeah.
@@ -515,7 +530,7 @@ We traveled about four blocks. Now it was about 75 degrees above the horizon. Th
 Oh, really?
 
 [00:29:05] Sean:  
-Only yeah, only back towards the northern direction of east. And
+Only- yeah, only back towards the northern direction of east. And-
 
 [00:29:10] Art Bell:  
 All right, well, I would immediately say the only thing I could imagine that might do that would be a helicopter, maybe.
@@ -590,7 +605,7 @@ And it would have been close enough to hear the sound.
 Oh yeah, it was almost above me at one point.
 
 [00:31:47] Art Bell:  
-Right above you.
+Right above you?
 
 [00:31:48] Sean:  
 Yeah yeah, 75 degrees out on the horizon.
@@ -647,10 +662,10 @@ Yeah.
 That will amaze you, as I'm sure what you saw will amaze you. Does the young lady with you, Amy?
 
 [00:33:17] Sean:  
-Oh, Anne.
+Oh, Ann.
 
 [00:33:19] Art Bell:  
-Anne. Yeah. Does she? I'm sorry, Anne. Does she want to say anything?
+Ann. Yeah. Does she? I'm sorry, Ann. Does she want to say anything?
 
 [00:33:23] Sean:  
 Well, I don't. She. I don't know. She doesn't. I don't know if she really has anything to contribute, but her story is basically the same. I don't know if I can get her over here. Hold on, second.
@@ -686,13 +701,13 @@ Yeah, it might have been shot down or propelled down by the object that emitted 
 Yeah. Yeah. Yeah. It definitely came down from the object, not the other way around.
 
 [00:35:02] Art Bell:  
-Well, ask Anne if she wants to come on and say, "Yeah, I saw all that."
+Well, ask Ann if she wants to come on and say, "Yeah, I saw all that."
 
 [00:35:05] Sean:  
 Oh, okay. Here she is. Hold on.
 
 [00:35:09] Art Bell:  
-Okay. Excellent. Hi, Anne.
+Okay. Excellent. Hi, Ann.
 
 [00:35:11] Ann:  
 Hi.
@@ -710,7 +725,7 @@ So, say it.
 Don pretty much summed it up. I mean, what he saw is exactly what I saw, and our stories are very similar. And I mean, like you said, it came from the southeast and was almost directly above us. It appeared and made a V and went back to the north, northern east, and we saw it emit a little ball or the same color of light from it, and then it disappeared.
 
 [00:35:45] Art Bell:  
-What do you think you saw, Anne?
+What do you think you saw, Ann?
 
 [00:35:48] Ann:  
 I don't know. I mean, I have no idea. I mean, like Don, I.
@@ -728,7 +743,7 @@ Well, it definitely does something to the mind after you've seen it. You've seen
 Exactly.
 
 [00:36:17] Art Bell:  
-All right, Anne. Thank you. And for me, please thank Sean too.
+All right, Ann. Thank you. And for me, please thank Sean too.
 
 [00:36:21] Ann:  
 I will.
@@ -758,7 +773,7 @@ Either that or opens it wide open again.
 Exactly. Thanks to Amy Hebert, we've now gotten really new, very gripping new data about this case. When you put the two together, it's really dynamite. It's very interesting stuff. And again, I invite anybody in the press to please not assume that everything that's bright and fast in the night sky is a meteor. There are alternative explanations. That's what I really like to bring to the table tonight.
 
 [00:37:14] Art Bell:  
-Well, I hate to say this, but most newsrooms, radio, even television, walk over to the teletype, they rip off what's there, they get a regional feed and a state and national feed, and if it's occurred in their region and it says meteor, They say meteor, and they never leave the newsroom. They just read the copy, and so that's how that happens, Peter.
+Well, I hate to say this, but most newsrooms, radio, even television, walk over to the teletype, they rip off what's there, they get a regional feed and a state and national feed, and if it's occurred in their region and it says meteor, they say meteor, and they never leave the newsroom. They just read the copy, and so that's how that happens, Peter.
 
 [00:37:37] Peter Davenport:  
 Yeah, I know it, and we're trying to break them of that habit. There's fascinating stuff that I think is going on right over our heads, and I hope this will help awaken them to the fact that if they just scratch the surface on some of these occasions, they're going to find a very, very interesting story.
@@ -812,13 +827,13 @@ April 12th, '81 was the first flight of Columbia, the shuttle.
 Oh, Columbia. Okay.
 
 [00:41:30] James Oberg:  
-And it also happened to be the time, the 20th anniversary of the first manned flight in space, Yuri Gagarin. So last week, a couple days ago, was the thirty-ninth anniversary of a manned flight in space, and that was definitely an event too. We remember that, and I was a kid at the time. I was a space nut even before the space age. And well,
+And it also happened to be the time, the 20th anniversary of the first manned flight in space, Yuri Gagarin. So last week, a couple days ago, was the 39th anniversary of a manned flight in space, and that was definitely an event too. We remember that, and I was a kid at the time. I was a space nut even before the space age. And-
 
 [00:41:51] Art Bell:  
-I remember that Sputnik and then Yuri Gagarin scared the hell out of us.
+Well, I remember that Sputnik and then Yuri Gagarin scared the hell out of us.
 
 [00:41:56] James Oberg:  
-They sure did, and that was a bizarre thing. Is that no one really knew what was going to happen with spaceflight, or how countries were going to spend the money on it. It turned out that us and the Russians got into this mutual panic mode and poured immense amounts of funding into space exploration and goose each other basically off the pole planet, and that's how we've done it.
+They sure did, and that was a bizarre thing. Is that no one really knew what was going to happen with spaceflight, or how countries were going to spend the money on it. It turned out that us and the Russians got into this mutual panic mode and poured immense amounts of funding into space exploration and goosed each other basically off the whole planet, and that's how we've done it.
 
 [00:42:19] Art Bell:  
 Is that why we're not doing it so much anymore?
@@ -857,10 +872,10 @@ Well, I do remember the spirit of NASA, and what you're saying is that's kind of
 Art, the spirit was very special, especially during Apollo, because they put together a team of people from all over the aviation and space and rocket industry, and they joined together to do to land on the moon, and that was something that they were going to do. And most of them realized it was just an episode in their lives, not a career, but something they're going to do for five years and then go back to the real world. And most of them did. In fact, after the Apollo landings, there was mass, not just layoffs, but an exodus of the people who had come on board, who brought outside experience with them. Other projects brought outside judgment with them. That's the key thing. It's not the knowledge of secret formulas, but your engineering judgment in just in safety and reliability and that sort of thing. These people, a large degree, left. The people who stayed were again very experienced and very smart, and they kept going through shuttle. But we've been flying the shuttles now for darn near twenty years, and there haven't been a whole lot of new projects. And when we try new projects, we find out we don't have this depth of experience, this trained intuition that people just have to get by making mistakes and overcoming them.
 
 [00:45:44] Art Bell:  
-Did you? You there during any of the Apollo missions?
+Did you- were you there during any of the Apollo missions?
 
 [00:45:47] James Oberg:  
-I got here just at the end of the Apollo Soyuz, like literally the week it was ending. I was sent down here to pick up to learn about mission control work.
+I got here just at the end of the Apollo-Soyuz, like literally the week it was ending. I was sent down here to pick up to learn about mission control work.
 
 [00:45:59] Art Bell:  
 What was so that must have been a very difficult time because everybody was sort of saying, "Well, we've done it. We've been to the moon. We didn't glean a lot of information from it." They said the race, I guess, is over for now, and it costs a lot of money, and we're not going to be going to the moon for a while. So that must have sort of demoralized. You must have come as the demoralizing effect was settling in.
@@ -872,10 +887,10 @@ No, I wouldn't really call it demoralization, Art, because people were looking f
 Did you build rockets when you were young?
 
 [00:47:43] James Oberg:  
-I watched the rockets. I blew up a few things. Yeah, that's what I mostly did too.
+I watched the rockets. I blew up a few things.
 
 [00:47:48] Art Bell:  
-I blew up things.
+Yeah, that's what I mostly did too. I blew up things.
 
 [00:47:49] James Oberg:  
 Put a lot of smoke in the basement.
@@ -893,10 +908,7 @@ I guess the big question is, 30 years plus now later, why haven't we gone back? 
 Yes.
 
 [00:49:03] Art Bell:  
-It didn't happen.
-
-[00:49:04] Art Bell:  
-Why not?
+It didn't happen. Why not?
 
 [00:49:05] James Oberg:  
 It was much. It was very difficult and expensive to do it, and the feeling was that that we have to wait for technology to over to advance to the point where the next level of technology would make going out there easier. Now, now don't forget that Apollo was such a quick program. It was within twelve years of Sputnik, which is 184 pounds of metal. There were people walking on the moon, and that was an incredibly fast span of time. It was fast because the technology was ready for it. That we built most of the equipment. There wasn't a whole lot had to be developed or invented to do it. And so the technology was ripe for manned spaceflight, but at great expense. In many ways, it was like the 100 years ago when the polar explorers were racing for the South Pole. To get there took a lot of effort. And after the first time people got there, and some people died on the way back, there were no more expeditions to the South Pole for 50 years, 40 years until new levels of technology brought people there permanently. And that's been the hope. Now, so far, there's we're still looking for those tricks. We're still looking for those magic bullets that are going to make space travel a lot easier. The shuttle wasn't. It turned out it was still expensive, took a lot of maintenance, and still does. And if you don't give it to it, it gets real persnickety.
@@ -932,7 +944,7 @@ That's right.
 So he dug all the stuff out of the archives and put it on display.
 
 [00:53:22] Art Bell:  
-So, you know, I remember James. That I remember the president's speech, President Kennedy's speech, saying we were going to go to the moon, and America was electrified. America was behind it. We were going to do it by God, and we did. And we had this goal, we had this drive that we don't that we're missing now. The one thing that's missing in America today is a goal for everybody, and it seems to me that goal is in space, and we've not really stated it. Now I've heard Mr. Goldin say that he's contemplating a trip to Mars, but nobody's laid it down in stone. No president has said we're going to Mars and we're going to be there in the next ten years or whatever. It's missing and it's having a negative effect, I think, on everybody and they don't realize it.
+So, you know, I remember, James, that I remember the president's speech, President Kennedy's speech, saying we were going to go to the moon, and America was electrified. America was behind it. We were going to do it by God, and we did. And we had this goal, we had this drive that we don't that we're missing now. The one thing that's missing in America today is a goal for everybody, and it seems to me that goal is in space, and we've not really stated it. Now I've heard Mr. Goldin say that he's contemplating a trip to Mars, but nobody's laid it down in stone. No president has said we're going to Mars and we're going to be there in the next ten years or whatever. It's missing and it's having a negative effect, I think, on everybody and they don't realize it.
 
 [00:54:18] James Oberg:  
 Sometimes with these kind of projects, you need to have a short term goal, exactly like you say are, because you look at projects that have worked, like Apollo, like the Manhattan Project, like other kinds of crises, and if they have a well defined technological challenge, they can often reach them within a short period of time because it is a dash, it is a race. On the other hand, some kind of goals like conquering cancer or these sorts of things don't have a real measurable finish line and you really can't get there. I think that there has to be more of a sense of urgency.
@@ -947,16 +959,16 @@ To because without understanding our planet and the best view of the planets fro
 James, hold time a moment. We're going to break here, and we'll be right back.
 
 [00:57:45] Art Bell:  
-What an honor! A 22-year veteran of Mission Control, NASA's Mission Control. A couple of years ago, I had a couple of very nice gentlemen on who were NASA public relations people, and that was cool. But this is cooler. He's James Oberg, and he's here to talk about our space program, past, present, and I guess future, whatever future it has, and hopefully a good one. And he'll talk about some of the missions that we have all watched very carefully, because some pretty strange stuff has been going on. That's what's happening tonight. Stay right where you are. James, the thing that brought you to my attention was you write for United Press International, and you wrote a story here just what a couple of weeks ago. I guess.
+What an honor! A 22-year veteran of Mission Control, NASA's Mission Control. A couple of years ago, I had a couple of very nice gentlemen on who were NASA public relations people, and that was cool. But this is cooler. He's James Oberg, and he's here to talk about our space program, past, present, and I guess future, whatever future it has, and hopefully a good one. And he'll talk about some of the missions that we have all watched very carefully, because some pretty strange stuff has been going on. That's what's happening tonight. Stay right where you are. James, the thing that brought you to my attention was you write for United Press International, and you wrote a story here just, what, a couple of weeks ago, I guess.
 
 [00:58:40] James Oberg:  
-Right on the Mars probe failure, that it got me called wacko, or what? Theory got called wacko by NASA.
+That's right, on the Mars probe failure, that it got me called wacko, or what? Theory got called wacko by NASA.
 
 [00:58:51] Art Bell:  
 NASA, NASA, yeah, they did come back and call you a wacko. Yeah. Now, you worked for them for 22 years. Isn't it a little difficult for them to characterize you as a wacko after an employment record like that?
 
 [00:59:05] James Oberg:  
-Well, the theories. We're facing a case here where these Mars probes are all failing, and the question was why, and NASA is basically copping a plea that it was just gross incompetence, and in fact it's a very persuasive case for that. And we can tell where the investigation been going. But I had heard some stories from people who give me good stuff in the past that some of the early tests of one of the engines, one of the landing engines, had been very irregular. The tests hadn't taken place at the right temperatures, and had they had sort of fudged these tests. Well, were they expecting it to blow up? I don't think so. But that they were expecting something good to happen, but they weren't being cautious enough. They weren't. Space is a situation that is so risky, so dangerous on its own that to bring to make to be careless back on Earth to bring extra hazards with you because of your own sloppiness is may make it impossible. In fact, in this case, it did make it impossible to land safely on Mars.
+Well, the theories. We're facing a case here where these Mars probes are all failing, and the question was why, and NASA is basically copping a plea that it was just gross incompetence, and in fact it's a very persuasive case for that. And we can tell where the investigation has been going. But I had heard some stories from people who give me good stuff in the past that some of the early tests of one of the engines, one of the landing engines, had been very irregular. The tests hadn't taken place at the right temperatures, and had they had sort of fudged these tests. Well, were they expecting it to blow up? I don't think so. But that they were expecting something good to happen, but they weren't being cautious enough. They weren't. Space is a situation that is so risky, so dangerous on its own that to bring to make to be careless back on Earth to bring extra hazards with you because of your own sloppiness is may make it impossible. In fact, in this case, it did make it impossible to land safely on Mars.
 
 [01:00:12] Art Bell:  
 James, I read a story in Science News earlier today that said that they thought it possible that when the legs extended on the craft as it was in descent, the legs of the craft actually produced some sort of spurious signal that prevented the rockets from firing as they should, you know, allowing the thing to fall down like Roadrunner.
@@ -986,7 +998,7 @@ Oh, Art, this is a serious problem. It's one that still has to be worked out bec
 Sure.
 
 [01:03:52] James Oberg:  
-And there's this dynamic tension. And Mr. Goldin is a terrific inspirer, and he speaks. He really talks the right talk and sets great challenges. And there's nothing wrong. In fact, it's just admirable the way he's been doing that. The problem comes in is when you get feedback from people in the real world to say, "Wait, that's too much. You're asking too much. We've got to back off on that." Well, experienced engineers will say that. I know that, but younger people are hired who have enthusiasm and education, but not the intuition. Will march off the cliff exactly as they did on these probes, when the experienced people were saying, "Well, I'm going to retire." You remember that Pathfinder, that that probe that landed and bounced on the surface, and a little rover came out.
+And there's this dynamic tension. And Mr. Goldin is a terrific inspirer, and he speaks. He really talks the right talk and sets great challenges. And there's nothing wrong. In fact, it's just admirable the way he's been doing that. The problem comes in is when you get feedback from people in the real world to say, "Wait, that's too much. You're asking too much. We've got to back off on that." Well, experienced engineers will say that. I know that, but younger people are hired who have enthusiasm and education, but not the intuition. Will march off the cliff exactly as they did on these probes, when the experienced people were saying, "Well, I'm going to retire." You remember that Pathfinder, that probe that landed and bounced on the surface, and a little rover came out.
 
 [01:04:41] Art Bell:  
 Oh yes,
@@ -998,7 +1010,7 @@ It was a great success, and there were a lot of things done right. The program m
 Nobody told us about that. I never heard that from Donna Shirley.
 
 [01:05:18] James Oberg:  
-Well, she's not talking about it now, and she's been people been saying about people been saying those kind of things. But this culture, this NASA can do culture, people who are used to doing miracles, who are used to doing things that no one on this planet has ever done before, and to some degree, they. If you don't have enough judgment, real world judgment, and just experience in the world, and the bruises and the black eyes and the broken bones of that life gives you, you think you can do more than you can. Especially when some people at NASA get the feeling that they're the smartest people in the world. They say that we get the smartest people in the world working for us. Well, duh. Why were you so stupid?
+Well, she's not talking about it now, and she's been- people been saying those kind of things. But this culture, this NASA can-do culture, people who are used to doing miracles, who are used to doing things that no one on this planet has ever done before, and to some degree, they. If you don't have enough judgment, real world judgment, and just experience in the world, and the bruises and the black eyes and the broken bones of that life gives you, you think you can do more than you can. Especially when some people at NASA get the feeling that they're the smartest people in the world. They say that we get the smartest people in the world working for us. Well, duh. Why were you so stupid?
 
 [01:06:03] Art Bell:  
 A lot of people right now are talking about a division between NASA and JPL, almost a almost an open warfare between the two. Do you believe there to be anything to that?
@@ -1010,7 +1022,7 @@ I don't know if that's the boundary where the division where the lines are. Ther
 Well, you mean like converting meters to feet?
 
 [01:07:10] James Oberg:  
-Well, that's in many ways. I think that's a distraction. That it was not meters to feet. It was actually Newtons to pound force, and because that was a rocket thrust. In when you design a system that humans are involved in, you're going to have hundreds of mistakes being made all the time. What you need to is a system that catches mistakes, and that that metric conversion example is one that has been widely interpreted. And I think in many ways NASA may have used that that that story to take the heat off. Well, it was just this mistake. If we hadn't done the mistake, the probe would have worked. No, the mistake was there. It had been taking place. It wasn't caught, even though for months it actually was causing the probe to be slightly off course. And the designers and the navigators and the navigation is is what I did at Mission Control, so I knew the navigators here and at JPL and knew them really well. And they were suspicious of something. They said something's wrong here. We've got a little disturbing force. We're a little bit off course. And nah, well, they never filled out the proper forms, and the management kept saying, "Well, you can't prove we're off course, so let's just assume we're happy." They got closer to Mars; they started to get worried. They said, "We should make an extra course adjustment here because something is funny about this trajectory." But the management said, "Well, define funny. Prove it's funny. Prove we're off course, and if we're not, we're going to assume that everything's fine." And finally, in the final few hours as they're getting closer to Mars, they realize they're going to hit the planet, and this is all happening. And no one said so anything there to the public. We all thought they were on a good course.
+Well, that's in many ways. I think that's a distraction. That it was not meters to feet. It was actually Newtons to pound force, and because that was a rocket thrust. In when you design a system that humans are involved in, you're going to have hundreds of mistakes being made all the time. What you need to do is a system that catches mistakes, and that metric conversion example is one that has been widely interpreted. And I think in many ways NASA may have used that story to take the heat off. Well, it was just this mistake. If we hadn't done the mistake, the probe would have worked. No, the mistake was there. It had been taking place. It wasn't caught, even though for months it actually was causing the probe to be slightly off course. And the designers and the navigators and the navigation is what I did at Mission Control, so I knew the navigators here and at JPL and knew them really well. And they were suspicious of something. They said something's wrong here. We've got a little disturbing force. We're a little bit off course. And nah, well, they never filled out the proper forms, and the management kept saying, "Well, you can't prove we're off course, so let's just assume we're happy." They got closer to Mars; they started to get worried. They said, "We should make an extra course adjustment here because something is funny about this trajectory." But the management said, "Well, define funny. Prove it's funny. Prove we're off course, and if we're not, we're going to assume that everything's fine." And finally, in the final few hours as they're getting closer to Mars, they realize they're going to hit the planet, and this is all happening. And no one said anything there to the public. We all thought they were on a good course.
 
 [01:08:48] Art Bell:  
 Well, James, this is rocket science, though, and shouldn't it have been provable? I mean, it is science.
@@ -1028,7 +1040,7 @@ They're saying that, and that and that's that that you got you put your finger o
 But if you demonstrate that the person who kept their mouth shut isn't going to have a problem, because they're not going to lay any blame, they're not going to do a deep investigation and really find out what the hell happened, then the next time you're almost ensuring that the messenger isn't going to come forward.
 
 [01:12:32] James Oberg:  
-Yeah, and like I said, I saw that around me too, and that that I think is what's got me. That I think is is the root of it. Not a problem with conversion of metric to English. Not a problem of rocket and so forth, but a culture, engineering culture, where you have this very. First, you're always running scared. I'll tell you, Art, when there's a mission going on, walking into that door into Mission Control was like walking into an arena, into a sports arena, and there was a knot in my stomach every time. And the only prayer you have is, dear God, today don't let me screw up.
+Yeah, and like I said, I saw that around me too, and that, I think, is what's got me. That, I think, is the root of it. Not a problem with conversion of metric to English. Not a problem of rocket tests and so forth, but a culture, an engineering culture, where you have this very. First, you're always running scared. I'll tell you, Art, when there's a mission going on, walking into that door into Mission Control was like walking into an arena, into a sports arena, and there was a knot in my stomach every time. And the only prayer you have is, "Dear God, today don't let me screw up."
 
 [01:13:09] Art Bell:  
 Screw up, yeah.
@@ -1043,7 +1055,7 @@ Well, it's probably a little like being an air traffic controller in some ways.
 Oh yeah.
 
 [01:13:41] Art Bell:  
-The tension must be awful at times, just absolutely awful. And I, I'm sure a lot of people developed ulcers and decided this wasn't the kind of work they could handle. Too much pressure.
+The tension must be awful at times, just absolutely awful. And I'm sure a lot of people developed ulcers and decided this wasn't the kind of work they could handle. Too much pressure.
 
 [01:13:53] James Oberg:  
 One of the things that we did well that helped this work, and is still helping it work because the people there in the control centers are just at the top of the agency. They're operational people. It's a it's an island of meritocracy where you have to earn your way up, and you earn these qualifications that are basically equivalent to graduate university graduate degrees, and then do training, and they train hard. There's some mottoes from the past where some Chinese general once said it's like 2,500 years ago. He said that the more you sweat in peace, the less you're gonna have to bleed in war, and that's true about warfare. It's true about anything tough, and it's true about mission control and space work. People there train hard. They train eight to ten hours for every actual hour of a mission, and they are trained by a special team of people who develop these simulations and these scripts, and that's an unsung team of people. The people who do the training for the mission control people and the astronauts are the ones who are responsible for the fact that these folks do perform well on the actual missions because they are trained.
@@ -1052,19 +1064,19 @@ One of the things that we did well that helped this work, and is still helping i
 Well, then we haven't really fixed anything since this series of failures. I don't see how we have anyway, unless they're doing things internally that I'm completely unaware of. If the culture is the same, then the end result is likely to be the same.
 
 [01:15:21] James Oberg:  
-Well, the culture is. This is a shock. There's definitely been a psychological shock to people there, including a lot of the younger people who thought they'd probably do more than turn out to be the case. And so there are positive results of the shock, and the positive results is in thinking. But if the process of bad news doesn't get fixed, doesn't get changed. Then we're just running. We're just exactly like you said. We have not put our finger on the cause of this, and or fix the cause of it. I think most people are realizing what the cause of it is. People within NASA, especially, they have they've seen this. I saw again. I saw it with my own eyes, and others have too. I'm deep and deeply in touch with old colleagues, old buddies of mine. So, you know, this is what's got to be fixed, and it's got to be fixed from the top.
+Well, the culture is. This is a shock. There's definitely been a psychological shock to people there, including a lot of the younger people who thought they'd probably do more than turn out to be the case. And so there are positive results of the shock, and the positive results is in thinking. But if the process of bad news doesn't get fixed, doesn't get changed. Then we're just running. We're just exactly like you said. We have not put our finger on the cause of this, and or fix the cause of it. I think most people are realizing what the cause of it is. People within NASA, especially, they have they've seen this. I saw again. I saw it with my own eyes, and others have too. I'm deeply in touch with old colleagues, old buddies of mine. So, you know, this is what's got to be fixed, and it's got to be fixed from the top.
 
 [01:16:14] Art Bell:  
 If you were sitting atop a shuttle launch or a shuttle about to be launched, would you be more nervous today than you were some years ago?
 
 [01:16:25] James Oberg:  
-Well, I'd always be nervous. So you know, it's not to say that I'm more nervous now because
+Well, I'd always be nervous. So you know, it's not to say that I'm more nervous now because-
 
 [01:16:32] Art Bell:  
 Knowing of the culture, the way it is now,
 
 [01:16:35] James Oberg:  
-Still knowing the people who are doing it, and just they're it's like a religious order of monks. He's some Knights of Rhodes or something out there in the frontier.
+Still knowing the people who are doing it, and just they're it's like a religious order of monks. These are some Knights of Rhodes or something out there in the frontier.
 
 [01:16:46] Art Bell:  
 I hear that, James. Hold on, we're at the top of the hour. We'll be right back with James Oberg.
@@ -1091,10 +1103,10 @@ Yeah, hi, Philip.
 Hi. How are you doing? I think we're warriors in the traditional sense and badly outnumbered. Major points I wanted to bring up is Mr. Oberg is completely on point. Basically, all the technical sciences. At least I've worked with NASA on one red team review, but basically most of my work has been concerning the Air Force, Navy, and Boeing, and then previous to that, McDonnell Douglas. But everything is turned into view graph engineering. Basically, if it isn't in landscape format and bulletized, nobody's going to review it. And technical reports, which you know can be two, three, four hundred pages long of very terse, tough mathematics, are rarely reviewed by anybody in charge. Chief scientists are more interested in trying to get more money for their projects, trying to brief people, and a lot of showboating.
 
 [01:23:00] Art Bell:  
-Politics
+Politics.
 
 [01:23:01] Caller 1 (Philip):  
-And politics, and the lawyers have taken over, and they have basically taken science and made it an issue of deniability or culpability. And because of that, you have a lot of people that basically lack broad knowledge in their subject areas. I mean, you have engineers who are not studying their subject. They don't pick up the periodicals in their subject area. They don't actually read this stuff, understand this stuff, live this stuff, breathe this stuff. They go to Tahoe for the weekend, and work is a forty-hour job at best, sometimes thirty-five hours. And you'll have the fifteen percent that you know really hump it and really work. And worse yet, code is not reviewed. Computer code, and I've done red team review.
+And politics, and the lawyers have taken over, and they have basically taken science and made it an issue of deniability or culpability. And because of that, you have a lot of people that basically lack broad knowledge in their subject areas. I mean, you have engineers who are not studying their subject. They don't pick up the periodicals in their subject area. They don't actually read this stuff, understand this stuff, live this stuff, breathe this stuff. They go to Tahoe for the weekend, and work is a 40-hour job at best, sometimes 35 hours. And you'll have the 15% that you know really hump it and really work. And worse yet, code is not reviewed. Computer code, and I've done red team review.
 
 [01:23:52] James Oberg:  
 Don't get me started on that, Philip.
@@ -1121,7 +1133,7 @@ Yeah, Mother Nature. You were talking about that earlier. I think she is married
 Well, that's it, and you can fake it. There are a lot of fields you can fake it in or make excuses in. People, I think, love aerospace for the reason is that when you succeed, you have faced the harshest judge in the universe, and if you've come out with your tail still intact, You have done something remarkable, and other people, other men and women in the field, recognize this and they respect each other for their successes because nothing is promised, and you can't BS your way through it.
 
 [01:25:45] Art Bell:  
-So you, Philip. Yes, I'm sorry, James. You generally agree with what Philip is saying.
+So you, Philip. Yes, I'm sorry, James. You generally agree with what Philip is saying?
 
 [01:25:52] James Oberg:  
 We're speaking from the same sheet of music here, singing the same tune.
@@ -1148,7 +1160,7 @@ And then you're not a team player.
 Well, I got a. I'm seriously considering filing a fraud, waste, and abuse on a classified project. And you know, it's terrible. I mean, you know, the whole thing doesn't work. Even if you show them the mathematics, you show them the numbers, the it doesn't matter. Everything's debatable. Everything's argued.
 
 [01:27:25] James Oberg:  
-I had to go to Congress to talk about dangers on the mirror on the fact the Russians were lying to us about the fire danger and the collision danger. And I looked at the documents. They and it wasn't they didn't want to hear. They didn't want to know it. It was worse. They wanted not to know it so that they could later on say that no one had warned them when bad things would happen.
+I had to go to Congress to talk about dangers on the Mir, on the fact the Russians were lying to us about the fire danger and the collision danger. And I looked at the documents. They- and it wasn't that they didn't want to hear it. They didn't want to know it. It was worse. They wanted not to know it so that they could later on say that no one had warned them when bad things would happen.
 
 [01:27:44] Art Bell:  
 Plausible deniability.
@@ -1160,10 +1172,10 @@ Yeah.
 Some systems, you know, they use the technique of just planning, pre-planning a PQ die to make up for the errors in the original program.
 
 [01:27:54] Art Bell:  
-Philip, thank you for. Thank you.
+Philip, thank you for joining me. Thank you.
 
 [01:27:57] James Oberg:  
-Hope you can get through my homepage and get in touch if you want.
+I hope you can get through my homepage and get in touch if you want.
 
 [01:28:02] Caller 1 (Philip):  
 Absolutely.
@@ -1190,7 +1202,7 @@ No, it does not. And no, but that's currently that's an ego thing with some of t
 Were you tempted and did you go see the movie Mission to Mars?
 
 [01:29:54] James Oberg:  
-Yes, I did, and fact, I thought it was a delightful movie.
+Yes, I did, and in fact, I thought it was a delightful movie.
 
 [01:29:59] Art Bell:  
 Were you at all surprised, James, that the place that they landed was Cydonia?
@@ -1202,13 +1214,13 @@ Oh no! If Cydonia didn't exist, it would have to be invented. And in fact, I thi
 Yeah.
 
 [01:30:39] James Oberg:  
-Whenever we go to a frontier, physical or mental frontier, people see things on the edge of the on the edge of their vision and the edge of their perception, and they fill in the gaps with marvelous imaginations. And so we have things on the moon, with bridges on the moon and flashes of light, and even now ring makers out by Saturn, according to some books. And no, I'd only be surprised.
+Whenever we go to a frontier, physical or mental frontier, people see things on the edge of their vision and the edge of their perception, and they fill in the gaps with marvelous imaginations. And so we have things on the moon, with bridges on the moon and flashes of light, and even now ring makers out by Saturn, according to some books. And no, I'd only be surprised.
 
 [01:31:08] Art Bell:  
-All right, well, here's what surprised me
+All right, well, here's what surprised me about it.
 
 [01:31:10] James Oberg:  
-About it if this stuff hadn't been imagined and written.
+If this stuff hadn't been imagined and written.
 
 [01:31:12] Art Bell:  
 Okay, but here's nevertheless what surprised me about it. As you know, I guess you were no great fan of Richard C. Hoagland for a long time.
@@ -1229,10 +1241,10 @@ And NASA's reaction to that over the years has been balderdash, light trick of l
 But their also reaction has been to cooperate with all information flow and give him all the pictures that he's requested. And he said that. So. Hey, well, but here's they sort of grit their teeth and they pass the stuff out because after all, does belong to us.
 
 [01:32:03] Art Bell:  
-Okay, but the thing is, here's what got me. Here's what I had a hard time grasping. For all the criticism that was fired at Richard, NASA consulted on the film. I mean, they were all over it. I mean, NASA was everywhere. They were a direct consultant on that film. And after so much criticism about Cydonia being a bunch of bunk, don't you think they winced a little when they figured out that it was going to be Cydonia? The mission was going to be two.
+Okay, but the thing is, here's what got me. Here's what I had a hard time grasping. For all the criticism that was fired at Richard, NASA consulted on the film. I mean, they were all over it. I mean, NASA was everywhere. They were a direct consultant on that film. And after so much criticism about Cydonia being a bunch of bunk, don't you think they winced a little when they figured out that it was going to be Cydonia the mission was going to be to?
 
 [01:32:32] James Oberg:  
-I don't know if they winced what their requirements were. They, you know, as long as you spell your name right, there's no such thing as bad publicity. And in a case like this, the movie had a lot of very interesting features about spaceflight that were very well portrayed. A lot of other stuff was kind of flaky. That was that where they just had to make some things up. But I thought it was again a charming film. In fact. Saw that other one, Rocket Man, a couple years ago, with the crazy guy who gets to go on the Mars flight. That was, and also had a great charm. It just shows you my judgment when it comes to movies. But I don't know what they would wince at. I guess if you talk to them, they wince, I guess, when they keep providing information and they keep seeing what they misinterpreted. And I can understand that because a lot of stuff that they do hand out isn't gone to people as enthusiastic and as sincere. I think as Richard is, I think it goes to other people who know they can use this material for movies and it's got great footage and they're going to show it in a show. And they never had any intention of trying to explain it. They just want to portray it as a mystery, even when there's information about some of this footage and these pictures that that would tend to give a more prosaic explanation.
+I don't know if they winced what their requirements were. They, you know, as long as you spell your name right, there's no such thing as bad publicity. And in a case like this, the movie had a lot of very interesting features about spaceflight that were very well portrayed. A lot of other stuff was kind of flaky. That was that where they just had to make some things up. But I thought it was again a charming film. In fact. Saw that other one, Rocket Man, a couple years ago, with the crazy guy who gets to go on the Mars flight. That was, and also had a great charm. It just shows you my judgment when it comes to movies. But I don't know what they would wince at. I guess if you talk to them, they wince, I guess, when they keep providing information and they keep seeing what they misinterpreted. And I can understand that because a lot of stuff that they do hand out isn't gone to people as enthusiastic and as sincere. I think as Richard is, I think it goes to other people who know they can use this material for movies and it's got great footage and they're going to show it in a show. And they never had any intention of trying to explain it. They just want to portray it as a mystery, even when there's information about some of this footage and these pictures that would tend to give a more prosaic explanation.
 
 [01:33:51] Art Bell:  
 What about a real science though? If you were going to pick the location for the first mission to Mars, would it be Cydonia or no?
@@ -1244,16 +1256,16 @@ The first location. Well, you see.
 Manned mission.
 
 [01:34:05] James Oberg:  
-We were pretty well determined to get there to look for things like life, and you look for life where there was water, and you look for water where there was outflow channels and where there's erosion and also where there's probably hot springs and there those are in the area called the Valles Marineris and there's some outflow areas there that are if you really want to take a geologist hammer to Mars, there are some spots that the guys are just drooling to get to because, for all the value of robots and all the value of these remote probes, after a certain point, you need to have the Mark One human eyeball brain on the on site, knocking rocks off the wall and cracking them open.
+We were pretty well determined to get there to look for things like life, and you look for life where there was water, and you look for water where there was outflow channels and where there's erosion and also where there's probably hot springs and there those are in the area called the Valles Marineris and there's some outflow areas there that are if you really want to take a geologist hammer to Mars, there are some spots that the guys are just drooling to get to because, for all the value of robots and all the value of these remote probes, after a certain point, you need to have the Mark I human eyeball brain on site, knocking rocks off the wall and cracking them open.
 
 [01:34:51] Art Bell:  
-So you're an advocate for sending men Mars,
+So you're an advocate for sending men to Mars?
 
 [01:34:53] James Oberg:  
-People to Mars, yes, people as soon as possible, and ten fifteen years if we can get it, because not just to Mars, but actually there's a wonderful little side trip you could stop at the moons of Mars, Phobos and Deimos, and they're just stepping stones, literally stepping stones, not just to Mars, but the whole solar system, because of their material composition, they'd be wonderful places to set up little mining colonies.
+People to Mars, yes, people as soon as possible, and 10, 15 years if we can get it, because not just to Mars, but actually there's a wonderful little side trip you could stop at the moons of Mars, Phobos and Deimos, and they're just stepping stones, literally stepping stones, not just to Mars, but the whole solar system, because of their material composition, they'd be wonderful places to set up little mining colonies.
 
 [01:35:22] Art Bell:  
-That would be so exciting to even know that it's really coming. Hold on for a moment, James. We're at the bottom of the hour. Relax. I'm Art Bell. James Oberg is my guest. He's a 22 year veteran of NASA.
+That would be so exciting to even know that it's really coming. Hold on for a moment, James. We're at the bottom of the hour. Relax. I'm Art Bell. James Oberg is my guest. He's a 22-year veteran of NASA.
 
 [01:37:39] Art Bell:  
 James Oberg is my guest, 22 years in the thick of guiding our spacecraft at NASA's Mission Control Center in Houston, and we're very lucky to have him here tonight. We've got a whole lot of stuff we want to cover, so we'll just move through what we can. This is Coast to Coast AM. All right, Dave in Minneapolis, Minnesota has sent the following fax, and I'm going to read it. It's very brief, and we'll see if James feels this is too harsh, Art, when Dr. Richard Feynman helped investigate the Challenger explosion, he found back in 1986 that NASA managers had mentally converted an O-ring burned a third of the way through from grave problem in quotes into a in quotes 66 percent safety factor. And Feynman noted that the workers at Thiokol, the booster manufacturer, were scared to death to talk to him. The problem appears to be the usual one: dumb managers. Too harsh?
@@ -1349,16 +1361,16 @@ Anything floating nearby becomes illuminated by the sun, and these little dots w
 That's right.
 
 [01:49:55] James Oberg:  
-So I think those are cases of that they turn out to be prosaic, but they don't they just sure don't look it. And there's this lot there. You need to dig into further into what goes on in these flights and publicize this information. And I think NASA has genuinely failed to adequately explain the stuff. They don't want to bother because they know it's nothing to be concerned about. But people in the public don't know all this, and I think the public does deserve a fuller documentation of it. I'm satisfied that the documentation is there, and because I've seen these things in flight.
+So I think those are cases of that they turn out to be prosaic, but they don't- they just sure don't look it. And there's just a lot there. You need to dig further into what goes on in these flights and publicize this information. And I think NASA has genuinely failed to adequately explain the stuff. They don't want to bother because they know it's nothing to be concerned about. But people in the public don't know all this, and I think the public does deserve a fuller documentation of it. I'm satisfied that the documentation is there, and because I've seen these things in flight.
 
 [01:50:29] Art Bell:  
 So then you've never seen anything that you have reviewed that you find completely inexplicable. You always find more prosaic explanations.
 
 [01:50:38] James Oberg:  
-Yeah, inexplicable or unusual. We're looking for unusual because unusual usually means something dangerous. So if you see something unusual, it's a feature of the shuttle that that you'd rather know about rather than just ignore. Back in the Apollo days, there was enough pieces seen outside the windows that could they be pieces of insulation or leaking fuel or any number of things, they were deliberate studies looking at all anomalous visual thing, dots and whatever we're seeing outside of windows and TV and video. Still they were so often that they these things appeared so often that the crew would even refer to them as moon pigeons when they had their debriefings.
+Yeah, inexplicable or unusual. We're looking for unusual because unusual usually means something dangerous. So if you see something unusual, it's a feature of the shuttle that you'd rather know about rather than just ignore. Back in the Apollo days, there was enough pieces seen outside the windows that could they be pieces of insulation or leaking fuel or any number of things, they were deliberate studies looking at all anomalous visual thing, dots and whatever we're seeing outside of windows and TV and video. Still, these things appeared so often that the crew would even refer to them as moon pigeons when they had their debriefings.
 
 [01:51:19] Art Bell:  
-Moon pigeons
+Moon pigeons?
 
 [01:51:20] James Oberg:  
 And the studies were looking for what the sources of these things were, and they tracked them down to explosive bolts and fuel leaks and flaking insulation and things that engineers really want to know about. You don't want to ignore this stuff. You don't want to close your eyes to anything unusual out there because if something's unusual, it's likely to be something. It's likely to be bad news, and you want to know about it.
@@ -1421,7 +1433,7 @@ So, yes, but a lot of us imagine that there certainly would be, and I would thin
 Well, there's there are standard channels, but when they do the medical discussions, or go private medical conferences, and or family conferences, those go over the same channels, but they're just not piped into mission control. Outside of that, there's the open channel, and the discussion's been on it. Heck, if there wasn't an open channel, there wouldn't be all these quotations alleged to astronauts about seeing various things.
 
 [02:01:44] Art Bell:  
-And there have been
+And there have been-
 
 [02:01:46] James Oberg:  
 Oh, plenty of those, and that's part of the sea serpents and mermaids of the space age.
@@ -1454,13 +1466,13 @@ Oh, that's been a problem from the beginning because we were in love with some i
 Here we go again.
 
 [02:05:24] James Oberg:  
-Yeah. So there's a whole other two hour discussion on that. I do have a speech I gave up at Rice University back in November, which I cataloged all the promises that were made for this partnership and how none of them had actually turned out to be practical, except that it looked good, and it was good for photo opportunities with the politicians.
+Yeah. So there's a whole other two-hour discussion on that. I do have a speech I gave up at Rice University back in November, which I cataloged all the promises that were made for this partnership and how none of them had actually turned out to be practical, except that it looked good, and it was good for photo opportunities with the politicians.
 
 [02:05:46] Art Bell:  
-Well, it's going. It's turning out to be a very expensive space station, indeed. Is it one of those projects that gathered forward momentum and really should have been done in a different way, and is just sort of going on its own momentum now. That's
+Well, it's going. It's turning out to be a very expensive space station, indeed. Is it one of those projects that gathered forward momentum and really should have been done in a different way, and is just sort of going on its own momentum now? That's-
 
 [02:06:02] James Oberg:  
-Let me just quote you and say it right back to you because I think that those exact words I would have used, and maybe you've read my stuff, or maybe just great minds work in parallel, Art. Because this project has been one that has always sought justification, and the main justification appears to be to build it, and they will come to build something big, anything big, and there always are going to be payoffs to that kind of work. The question always is, are they enough, and could you gotten the same payoffs for a whole lot less expenditures? The country decided to build a space station. That's national policy, and my concern is the way it's being done is both wasteful and also they're introducing new risks. Here you go again with space flight, which is inherently risky and dangerous, and is full of unpleasant surprises. And it's just inexcusable to keep adding new risks and new surprises, guarantee new surprises by bad management back on Earth.
+Let me just quote you and say it right back to you because I think that those are the exact words I would have used, and maybe you've read my stuff, or maybe just great minds work in parallel, Art. Because this project has been one that has always sought justification, and the main justification appears to be to build it, and they will come to build something big, anything big, and there always are going to be payoffs to that kind of work. The question always is, are they enough, and could you gotten the same payoffs for a whole lot less expenditures? The country decided to build a space station. That's national policy, and my concern is the way it's being done is both wasteful and also they're introducing new risks. Here you go again with space flight, which is inherently risky and dangerous, and is full of unpleasant surprises. And it's just inexcusable to keep adding new risks and new surprises, guarantee new surprises by bad management back on Earth.
 
 [02:07:02] Art Bell:  
 All right. Here's somebody I think with a really relevant question. First-time caller line. You're on the air with James Oberg. Hi.
@@ -1478,7 +1490,13 @@ Yeah. Thanks so much for having such a fascinating program.
 Sure.
 
 [02:07:16] Caller 2 (Bert):  
-You keep radio alive. I think. Thank you. I've got a question for James. It seems like many of the problems that he describes, bureaucracy and politics and the waste and the lack of accountability, that those are features of any nationalized industry, and I'm wondering why we, as a society, assume that space exploration must be publicly funded. What about privatizing NASA?
+You keep radio alive, I think.
+
+[02:07:18] Art Bell:  
+Thank you.
+
+[02:07:19] Caller 2 (Bert):  
+I've got a question for James. It seems like many of the problems that he describes, bureaucracy and politics and the waste and the lack of accountability, that those are features of any nationalized industry, and I'm wondering why we, as a society, assume that space exploration must be publicly funded. What about privatizing NASA?
 
 [02:07:40] James Oberg:  
 Oh, what a very good point, Bert. And the assumption has to be that we have to pay more attention because actually, in the past year or two, the dominance of governments in space expenditures has faded. That there's more money being spent now by private corporations than by governments around the world on space. This is a shift that has been occurring in the past five or ten years, and that has not been widely recognized. So there is private money going. There's even private money keeping the Mir space station going. There, I think there are roles though for government, and I think that part of the prosperity of our country is that the government has taken upon itself to spend the money to open frontiers for 200 years. We're going to have this bicentennial of the Lewis and Clark expedition, one of the great exploratory missions. It was the Apollo program of its day, right? And other technology development was promoted by government subsidies and government spending. These generally have paid off in the long run, and the long run payoffs are what private funding usually has a hard time accepting. It's not automatic, but it's a process that I think has proven effective in the past.
@@ -1502,10 +1520,10 @@ What do you think the role of space tourism might play in assisting a privatizat
 Bingo.
 
 [02:09:56] James Oberg:  
-I think tourism is a real sleeper industry because we see people already willing to spend a hundred thousand dollars in three months to climb Mount Everest, and a quarter of them die, and that's space will be a little more expensive, but quite a bit safer in terms of making rocket flights. That will be happening, I think, in the coming months or years, and for that matter, a tourism flight to Mir with this private Mir Corporation, MirCorp, I think, is a very likely eventuality within the next twelve months.
+I think tourism is a real sleeper industry because we see people already willing to spend $100,000 in three months to climb Mount Everest, and a quarter of them die, and that's space will be a little more expensive, but quite a bit safer in terms of making rocket flights. That will be happening, I think, in the coming months or years, and for that matter, a tourism flight to Mir with this private Mir Corporation, MirCorp, I think, is a very likely eventuality within the next 12 months.
 
 [02:10:29] Art Bell:  
-Well, with maybe a little more risk.
+Well, with maybe a little more risk?
 
 [02:10:32] James Oberg:  
 No, I think there's always ways out. There's a question of saving your skin versus making a successful mission. I think that the Russians, after all, have had a safety record of manned spaceflight that's just as good as the U.S. and some would say better. So they are not careless with the lives of their cosmonauts.
@@ -1532,7 +1550,7 @@ Good morning, Art. This is Bill from West Hartford, Connecticut. I have three im
 Go ahead.
 
 [02:13:21] Caller 3 (Bill):  
-Question number one: East of the face is a crater with a five sided pyramid on the rim of that crater and a long cliff or wall on the ejecta blanket of that same crater. Question number one: How do you naturally explain these phenomena?
+Question number one: East of the face is a crater with a five-sided pyramid on the rim of that crater and a long cliff or wall on the ejecta blanket of that same crater. Question number one: How do you naturally explain these phenomena?
 
 [02:13:35] Art Bell:  
 All right, let's stop, James.
@@ -1556,7 +1574,7 @@ I don't think people degrade photographs. I think people get this information. I
 Okay, third question. Richard Hoagland believes that Mars Polar Lander, in fact, landed at Cydonia, and Mars Climate Orbiter is working as a relay for MPL downlink to Earth. What do you think of that?
 
 [02:14:38] James Oberg:  
-And the control center is where the control center is. Where at Disney World?
+And the control center is where? The control center is where, at Disney World?
 
 [02:14:43] Caller 3 (Bill):  
 Colorado, Boulder, Colorado.
@@ -1574,7 +1592,7 @@ Hi. Hi. Good evening. I just wanted to make a comment. I find your show rather f
 Yeah, but there is a wider cultural issue here, and isolating NASA can be unfair. But also NASA does it does attract a special kind of people who want to do the space stuff. So the enthusiasm and the intelligence of these people has never been greater. It's a question simply of engineering judgment that you have to develop through experience, through making mistakes several times and being caught, and hopefully not paying too badly, and eventually catching on your own judgment. This happened to me when I was a young engineer at NASA. Was that we'd go to a review of some of our technical drawings, and the old guy would come in there, and he was only five years older than us, but he'd been around since Apollo, and he'd look at the drawing in about two seconds, he'd tap his finger over this corner and say, "We need to work on this some more," and would look back at it. By golly, nine times out of ten, he identified it. How did he do that? Well, it's a matter of experience. And twenty years later, I was doing the same thing to the young people working with me, you have to keep people like that, even though they're more expensive.
 
 [02:17:19] Art Bell:  
-Yeah, and now I was going to say, where are those guys? Now hold on, James. Bottom of the hour once again. I'm Art Bell. This is Coast to Coast AM with a 22 year NASA veteran. Good morning.
+Yeah, and now I was going to say, where are those guys? Now hold on, James. We're at the bottom of the hour once again. I'm Art Bell. This is Coast to Coast AM with a 22-year NASA veteran. Good morning.
 
 [02:19:32] Art Bell:  
 Something about that instrument I love. Always have. Very infectious. Good morning, everybody. James Oberg is here, a 22-year NASA veteran, and that's pretty much what we're talking about. With regard to the Mars Polar Lander failure, James, this is a an article from the BBC News dated March 29th of this year, and this quote here: "Jet Propulsion Laboratory director Ed Stone said better management procedures were already being implemented." He said, quote, "No heads would roll at JPL because of the Mars failures, this is not about who's to blame. This is about how to ensure success. We have to put in place a system of checks and balances to ensure success." End quote. So, I don't know if that makes sense to me. I mean, sure, it's good to say a system of checks and balances, but no heads rolling, no blame put. It's not about who's to blame, he says. I don't know. That's all worrisome to me. I know it backtracks to where we were, but there's a quote.
@@ -1634,7 +1652,7 @@ Well, not to put a plug in for your book, but happy to do it. That I think the c
 I agree,
 
 [02:26:17] James Oberg:  
-And we there are ways to first understand this better from space. It's why I think space exploration and technology will be are critical to human survival. They're not some luxury that that we can do with our spare change while funding the arts and things. It's something that without a active space program and knowledge from it, I don't think the civilization is going to last on this planet. And one of the things has to do with climate control. The things one can do with it with climate on Earth, whether you're going to start spreading things in the ocean to absorb extra carbon dioxide, or whether you want to do use these mirrors. The Russians were experimenting with small mirrors.
+And we there are ways to first understand this better from space. It's why I think space exploration and technology will be are critical to human survival. They're not some luxury that we can do with our spare change while funding the arts and things. It's something that without a active space program and knowledge from it, I don't think the civilization is going to last on this planet. And one of the things has to do with climate control. The things one can do with it with climate on Earth, whether you're going to start spreading things in the ocean to absorb extra carbon dioxide, or whether you want to do use these mirrors. The Russians were experimenting with small mirrors.
 
 [02:26:56] Art Bell:  
 Oh, I wanted to ask you about that. They were going to turn day into or night into day.
@@ -1646,7 +1664,7 @@ Yeah,
 Was that a good idea?
 
 [02:27:03] James Oberg:  
-Good idea. I think we're going to. It's one of the technologies that's very attractive. It's certainly going to confuse the mating turtles, but other concerns. It can also be used if you have mirrors that are hundreds of miles on the side that are the thickness of aluminum foil, even thinner. They might they'd weigh it. They'd be not as heavy as you might think because they're in space and they're floating in space.
+Good idea. I think we're going to have to. It's one of the technologies that's very attractive. It's certainly going to confuse the mating turtles, but there are other concerns. It can also be used if you have mirrors that are hundreds of miles on the side that are the thickness of aluminum foil, even thinner. They might they'd weigh it. They'd be not as heavy as you might think because they're in space and they're floating in space.
 
 [02:27:26] Art Bell:  
 Sure.
@@ -1655,7 +1673,7 @@ Sure.
 And they could be used for illumination, for rescue, for search and rescue, for that sort of thing. But also eventually for even warming some areas and warming a couple degrees would could save a hundred, a couple of million dollars in the citrus crops during a frost. It could warm up areas in the ocean in the path of hurricanes that affect the course of hurricanes, and we're talking about decades now in the future.
 
 [02:27:52] Art Bell:  
-Yeah, but you were talking about how Mother Nature was such a challenge.
+Yeah, but you were talking about how Mother Nature was such a challenge-
 
 [02:27:56] James Oberg:  
 Yeah.
@@ -1664,19 +1682,19 @@ Yeah.
 For the space program, now there are a lot of people who think that warming various parts of Earth by a few degrees might have challenging results.
 
 [02:28:06] James Oberg:  
-Warming or even cooling, because these are also parasols, and as they pass in front of the Earth, they reflect light away from the.
+Warming or even cooling, because these are also parasols, and as they pass in front of the Earth, they reflect light away from the Earth.
 
 [02:28:12] Art Bell:  
 That's true.
 
 [02:28:13] James Oberg:  
-Earth, the solar the sun varies by a couple percent up and down, and that variance seems to be driving a lot of the climate. But as you pointed out, I think and quite accurately, that sometimes the climate doesn't just keep shifting in a linear fashion. It makes these very sudden and catastrophic changes.
+The solar- the sun varies by a couple percent up and down, and that variance seems to be driving a lot of the climate. But as you pointed out, I think and quite accurately, that sometimes the climate doesn't just keep shifting in a linear fashion. It makes these very sudden and catastrophic changes.
 
 [02:28:34] Art Bell:  
-A lot of geologic evidence for that, yeah.
+A lot of geologic evidence for that.
 
 [02:28:36] James Oberg:  
-And I think that something deserves a whole lot more worry. And so mirrors are one thing to use. Other applications, space technology toward climate control, world climate control, and then once maybe because it's so uncertain, because it is so risky, you might want to practice it on another planet first.
+Yeah, and I think that something deserves a whole lot more worry. And so mirrors are one thing to use. There are other applications of space technology toward climate control, world climate control, and then once maybe because it's so uncertain, because it is so risky, you might want to practice it on another planet first.
 
 [02:28:59] Art Bell:  
 Do you think that there are experiments going on now with regard to climate modification?
@@ -1691,10 +1709,10 @@ You know, on an Air Force website, I can't remember just which one at the moment
 Yeah, that was a paper written, and I think it was written by several students at a military college. So it wasn't as if it was a Air Force policy, but it's the sort of thing that we're moving toward. I'd like to see one of the terraforming things I'm most interested in is the issues the hazards both from earthquakes and volcanoes, because earthquakes are very localized; they don't have a global impact, although they will certainly ruin your day locally. But volcanoes are the ones that, with ejecting all this material into the upper atmosphere, stuff that that makes an entire human industry just a footnote compared to the stuff that Mother Nature belches into the atmosphere occasionally, and those effects are global, and global and persistent, and you got to find a way to keep that stuff from reaching the stratosphere. Well, there are some technical ways that might do that, and I leave it to the imagination of the listeners because we need. But there are some ways to vent or safely vent these explosions without letting them get to 60,000 feet. And where they begin to change temperatures, where they have global as opposed to regional effects, yeah, that needs a lot more. But there's a philosophy of that, Art. The philosophy is one of intervention. People are they're saying, Nah, we shouldn't touch the earth. The only we only hurt the earth and we affect it. And if we just stop messing up ourselves, it'll heal itself and it'll continue on an even keel without human intervention, I think that's not only mistaken. I think it's a long range. It's fatal in the long range because Earth does have its own variations. Earth and the sun. We're along for the ride, and we can't tolerate kind of climatic disasters that have occurred.
 
 [02:31:48] Art Bell:  
-I couldn't agree more. The anti-environmentalists are famous for saying, well, it's egotistical to imagine that we could kill Earth, and they're right. We couldn't kill Earth, but we can kill the ability of for human humanity to continue to live upon it.
+I couldn't agree more. The anti-environmentalists are famous for saying, well, it's egotistical to imagine that we could kill Earth, and they're right. We couldn't kill Earth, but we can kill the ability for humanity to continue to live upon it.
 
 [02:32:02] James Oberg:  
-Well, and or to and especially in the era of technology, this is a wonderful topic of in fringe sciences. You know, are we the first civilization on Earth, and were there other technical civilization in the past? I don't think so. For the very simple reason is that we have eaten up all the resources, the easy resources near the surface, the easy oil, the easy metals.
+Well, and or to and especially in the era of technology, this is a wonderful topic in fringe sciences. You know, are we the first civilization on Earth, and were there other technical civilizations in the past? I don't think so. For the very simple reason is that we have eaten up all the resources, the easy resources near the surface, the easy oil, the easy metals.
 
 [02:32:25] Art Bell:  
 Yes, indeed.
@@ -1787,7 +1805,7 @@ Well, people also have used these stories, and that's another case of a public t
 Well, all right, James. We're at the top of the last hour, and I always ask my guests, "You good for one more hour?"
 
 [02:39:05] James Oberg:  
-Probably not, Art. I really got to get going, get the kids up a little while, and do some work. So I'd like to. I know it's running toward the end of your current career here, but I've had a good time. But I really
+Probably not, Art. I really got to get going, get the kids up in a little while, and do some work. So I'd like to. I know it's running toward the end of your current career here, but I've had a good time. But I really-
 
 [02:39:16] Art Bell:  
 That's it. You got to go back, James. Thank you.
