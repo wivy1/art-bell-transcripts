@@ -878,7 +878,7 @@ The second one really is three photographs.
 Well, no, it's. There's a whole bunch on that page, and I've had Keith put them in order.
 
 [00:48:40] Art Bell:  
-All right, it may be the difference in our browsers. Help out. Which one?
+All right, it may be the difference in our browsers. Help me out. Which one?
 
 [00:48:45] Richard C. Hoagland:  
 Okay, it says the title of it is "Clarke Confirms Enterprise July 18th Biological Discovery". That's the one you want.
@@ -896,16 +896,16 @@ No. No. I see one that. Okay, one says shell edges.
 Yeah, that's the one below it. It's the one above that.
 
 [00:49:16] Art Bell:  
-Okay, the first one, the one on the left.
+Okay, the first one, the one on the left?
 
 [00:49:19] Richard C. Hoagland:  
 Yep.
 
 [00:49:19] Art Bell:  
-Okay, I have click. Oh, okay. When you click on it, then you get "Clarke Confirms". All right. I've got it.
+Okay, I have click. Oh, okay. When you click on it, then you get "Clarke Confirms." All right, all right, I've got it.
 
 [00:49:26] Richard C. Hoagland:  
-Okay, we found this in a very large crater, very deep, ancient crater, massive thing, you know, a hundred miles across or more, and several miles deep, as part of our survey. And if you look at the object on the left, all right, the bottom of the graphic.
+Okay, we found this in a very large crater, very deep, ancient crater, massive thing, you know, a hundred miles across or more, and several miles deep, as part of our survey. And if you look at the object on the left, at the bottom of the graphic.
 
 [00:49:44] Art Bell:  
 Yes.
@@ -917,7 +917,7 @@ You see, it looks like kind of a teardrop shape with structure.
 Yes.
 
 [00:49:49] Richard C. Hoagland:  
-And then on the right, we have a close up of the front of it.
+And then on the right, we have a close-up of the front of it.
 
 [00:49:53] Art Bell:  
 Yes.
@@ -941,7 +941,7 @@ Well, here's my point. We published a piece, and we published this, and we publi
 Yes, yes, yes.
 
 [00:51:13] Richard C. Hoagland:  
-And I got to thinking, and this was you know just kind of free association. Suppose on Mars, like on Earth, you had a dinosaur epoch. Remember, there used to be very big guys walking around here.
+And I got to thinking, and this was, you know, just kind of free association: suppose on Mars, like on Earth, you had a dinosaur epoch. Remember, there used to be very big guys walking around here.
 
 [00:51:26] Art Bell:  
 Well, that's-
@@ -1181,7 +1181,7 @@ Well, I would say that 30 years ago too, but in the document, it strongly recomm
 Right?
 
 [01:08:19] Richard C. Hoagland:  
-And it also discussed programs of public education and conditioning, which of course is back to Hoagland and his conspiracy theory number one: that we have been prepared by friends of mine like Gene Roddenberry, Steven Spielberg, Arthur Clarke, Stanley Kubrick, etc. Over a generation, that 20 years represented in the document, Art, a generation. What was it Max Planck said, the famous physicist? He said, "New ideas in science don't take place because you know I'm paraphrasing. Old folks basically get new ideas. It's because the old folks simply die off."
+And it also discussed programs of public education and conditioning, which of course is back to Hoagland and his conspiracy theory number one: that we have been prepared by friends of mine like Gene Roddenberry, Steven Spielberg, Arthur Clarke, Stanley Kubrick, etc. Over a generation, that 20 years represented in the document, Art, a generation. What was it Max Planck said, the famous physicist? He said, "New ideas in science don't take place because," you know, I'm paraphrasing, "old folks basically get new ideas. It's because the old folks simply die off."
 
 [01:09:01] Art Bell:  
 Yes.
