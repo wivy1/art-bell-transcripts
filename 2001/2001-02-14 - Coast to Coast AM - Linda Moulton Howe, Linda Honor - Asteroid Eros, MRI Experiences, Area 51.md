@@ -359,7 +359,7 @@ And that too. Doctor, thank you for being here this night.
 My privilege. Thank you so much for inviting me.
 
 [01:16:18] Art Bell:  
-Take care, and good night. All right. Well, she certainly went out on a limb for us, didn't she? Said about as much as she could under the circumstances. I've got a couple of faxes that I want to read from people who work around MRIs and have heard stories, and then we're going to open the phone lines. And who knows what comes this night from the high desert in the dark? This is Coast to Coast AM.
+Take care, and good night. All right. Well, she certainly went out on a limb for us, didn't she? Said about as much as she could under the circumstances. I've got a couple of faxes that I want to read from people who work around MRIs and have heard stories, and then we're going to open the phone lines. And who knows what comes this night? From the high desert, in the dark, this is Coast to Coast AM.
 
 [01:21:53] Ross Mitchell:  
 Eight eight two five five. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
