@@ -572,7 +572,13 @@ Okay, great.
 All right. Let's see what we can do. East of the Rockies, you're on the air with Captain Bob Miller. Hi.
 
 [00:44:18] Caller 1 (Bruce):  
-Hello, Art. Yes, sir. Yeah, thanks. This is Bruce in Sarasota, Florida.
+Hello, Art.
+
+[00:44:19] Art Bell:  
+Yes, sir.
+
+[00:44:19] Caller 1 (Bruce):  
+Yeah, thanks. This is Bruce in Sarasota, Florida.
 
 [00:44:23] Art Bell:  
 Ah, good, Bruce. Turn your radio off, please.
