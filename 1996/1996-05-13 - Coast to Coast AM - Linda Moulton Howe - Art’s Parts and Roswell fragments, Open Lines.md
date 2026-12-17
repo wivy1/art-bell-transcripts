@@ -1343,7 +1343,7 @@ Yeah, have you heard any reports of the chupacabra being in L.A.?
 Yes.
 
 [01:46:51] Caller 30 (Mike):  
-Fillmore, California.
+Sylmar, California?
 
 [01:46:52] Art Bell:  
 Yes.
@@ -1352,7 +1352,7 @@ Yes.
 Oh man, that's where I'm calling from.
 
 [01:46:55] Art Bell:  
-Oh, it is.
+Oh, it is?
 
 [01:46:56] Caller 30 (Mike):  
 Oh yeah.
@@ -1367,7 +1367,7 @@ Well, I'm working right now.
 You know, it would bother me walking around in the dark in an area where the goat sucker had been seen. I don't think I would. I really don't think I would.
 
 [01:47:10] Caller 30 (Mike):  
-I actually, I work at a campground out here, and it's pretty out in the mountains, in the foothill mountains of Santa Clarita and Simi, it's probably like two miles. Simi, so.
+I actually, I work at a campground out here, and it's pretty out in the mountains, in the foothill mountains of Santa Clarita and Sylmar. It's probably like two miles Sylmar itself.
 
 [01:47:19] Art Bell:  
 I mean, look, you could have a 12-gauge loaded with double-aught at your side, and a creature that can go 60, 70 miles an hour would be on you before you could raise it.
