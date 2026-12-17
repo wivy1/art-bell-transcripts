@@ -32,7 +32,7 @@ We're 8,000 feet up in the Manzano Mountains, and it is amazing. I have not seen
 Oh, yeah.
 
 [00:00:43] Richard C. Hoagland:  
-About 35 north. What's amazing is that these streamers and the color is extending past the zenith to the south of it.
+About 35° north. What's amazing is that these streamers and the color is extending past the zenith to the south of it.
 
 [00:00:53] Art Bell:  
 Oh, really?
@@ -50,7 +50,7 @@ I'm watching Scorpio just rising, and there's this big, huge splotch of deep red
 That's astounding. Then, as I look, gee, like I said, maybe they're seeing it in Mazatlán, for all I know.
 
 [00:01:18] Richard C. Hoagland:  
-Well, I would think that they actually could look north and see this. This is just phenomenal. I mean, this huge mega sunspot complex, which, as you said, is about 16 times the size of the Earth, probably not surprise some of you who have been listening to me over the years. It's the peak of the sunspot cycle, and it's sitting exactly at 19 and a half north on the sun. And it let loose with this enormous eruption, the CME. And the particles take a while to get here, and they'll probably be streaming past us for the next 24 hours or so. If you go outside,
+Well, I would think that they actually could look north and see this. This is just phenomenal. I mean, this huge mega sunspot complex, which, as you said, is about 16 times the size of the Earth, will probably not surprise some of you who have been listening to me over the years. It's the peak of the sunspot cycle, and it's sitting exactly at 19.5° north on the sun. And it let loose with this enormous eruption, the CME. And the particles take a while to get here, and they'll probably be streaming past us for the next 24 hours or so. If you go outside,
 
 [00:01:50] Art Bell:  
 Yeah, but this is going to be the prime time night, I guarantee you.
@@ -68,7 +68,7 @@ It is incredibly clear here, as it usually is in New Mexico.
 Sure.
 
 [00:02:20] Richard C. Hoagland:  
-And I'm looking north now, past Polaris, and the entire northern horizon to about 30 degrees up, which is about a third of the way to the zenith, is it looks like pre-dawn. It looks like dawn is about to break.
+And I'm looking north now, past Polaris, and the entire northern horizon to about 30 degrees up, which is about a third of the way to the zenith, it looks like pre-dawn. It looks like dawn is about to break.
 
 [00:02:33] Art Bell:  
 Yes.
@@ -95,10 +95,10 @@ Now, Richard, isn't that interesting? I watched one move from the east to the we
 Well, they're moving from west to east here.
 
 [00:03:35] Art Bell:  
-Okay, that's really interesting. I watched one. I watched a whole part of the red sky, Richard, move from the east nearly toward Las Vegas from Vegas, from where I am, all the way to the west toward California.
+Okay, that's really interesting. I watched one. I watched a whole part of the red sky, Richard, move from the east nearly toward Las Vegas, from where I am, all the way to the west toward California.
 
 [00:03:48] Richard C. Hoagland:  
-Oh well, now toward you, toward the west. I'm on the portable here, but I change my orientation, the antenna pattern goes weird. I'm seeing red streamers, pale, large, diffuse red streamers. But if I look to the north, they're brilliant blue green, and I can now begin to see spikes in them, like long, spiky shafts, picking up like the classic photos you've seen of aurora. It is so bright. Get a long mic cord and go outside and do the rest of the show.
+Oh well, now toward you, toward the west. I'm on the portable here, but I change my orientation, the antenna pattern goes weird. I'm seeing red streamers, pale, large, diffuse red streamers. But if I look to the north, they're brilliant blue-green, and I can now begin to see spikes in them, like long, spiky shafts, picking up like the classic photos you've seen of aurora. It is so bright. Get a long mic cord and go outside and do the rest of the show.
 
 [00:04:17] Art Bell:  
 I wish I had that long of mic cord. I might get myself on a portable phone if it really gets berserk out there. I'm not going to be able to stand it.
@@ -110,7 +110,7 @@ Well, it's going to go on all night.
 I know it is.
 
 [00:04:29] Richard C. Hoagland:  
-For everybody who's got, as you said, a family member who's slowly slumbering peacefully, check the weather and get them up because you're not going to want them to miss this. This is literally probably a once in a lifetime event because we're at the peak of the cycle, and if we look at our hyperdimensional model, we're at the peak of several other cycles. So this particular cycle is the biggie.
+For everybody who's got, as you said, a family member who's slowly slumbering peacefully, check the weather and get them up because you're not going to want them to miss this. This is literally probably a once-in-a-lifetime event because we're at the peak of the cycle, and if we look at our hyperdimensional model, we're at the peak of several other cycles. So this particular cycle is the biggie.
 
 [00:04:50] Art Bell:  
 All right, Richard. Thank you very much, and good night. Enjoy the show.
