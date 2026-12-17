@@ -1450,5 +1450,5 @@ You're the best, Art Bell.
 [01:28:02] Art Bell:  
 Take care. That's Captain Bill Miller. If you want a copy of this program, the number is 1-800-917-4278. That's 1-800-917-4278. Tampa Triangle Dead Zone. I'm Art Bell from the High Desert to wherever you are. Good night.
 
-[01:28:28] Unknown Speaker 2:  
+[01:28:28] Art Bell (recording):  
 This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe, but don't see. Please join us again next week at this time for Dreamland.
