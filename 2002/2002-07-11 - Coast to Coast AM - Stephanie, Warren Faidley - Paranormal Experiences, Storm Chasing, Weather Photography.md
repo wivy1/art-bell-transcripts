@@ -2209,7 +2209,7 @@ Okay, I'm a storm chaser too, but I restrict myself mostly to hurricanes.
 What part of
 
 [02:03:51] Caller 12:  
-An expert on hurricanes?
+I'm an expert on hurricanes.
 
 [02:03:52] Art Bell:  
 Where are you?
