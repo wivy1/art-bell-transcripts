@@ -2416,7 +2416,7 @@ Yes, Art, Jim in Mobile, WNTM News Talk.
 Yes, sir.
 
 [02:32:25] Caller 37 (Jim):  
-I started dialing in a previous life. Wanted to talk to you about David Blaine.
+I started dialing in a previous life. I wanted to talk to you about David Blaine.
 
 [02:32:32] Art Bell:  
 Okay.
@@ -2428,13 +2428,13 @@ The difference with David Blaine is that he's strictly a street magician. He nev
 Well, that's a pretty serious difference.
 
 [02:32:50] Caller 37 (Jim):  
-It is, and when he does his levitation, and I'm a fan of magic, and I video every magic show that comes on, and on stage you can see the sleight of hand sometimes. And the reason you can't see it with David Blaine is that he edits. They edit, and he does his levitation before maybe eight or ten people, and he chooses the location so the lights and the distance and everything is good for his levitation. And then he performs it, and it wows them, and it looks great. But he was exposed.
+It is. And when he does his levitation- and I'm a fan of magic, and I video every magic show that comes on. And on stage you can see the sleight of hand sometimes. And the reason you can't see it with David Blaine is that he edits. They edit, and he does his levitation before maybe eight or ten people, and he chooses the location so the lights and the distance and everything is good for his levitation. And then he performs it, and it wows them, and it looks great. But he was exposed.
 
 [02:33:30] Art Bell:  
 Well, how do you fool the camera?
 
 [02:33:33] Caller 37 (Jim):  
-Well, how do you fool the camera? The picture you're talking about.
+Well, how do you fool the camera? The picture you're talking about?
 
 [02:33:38] Art Bell:  
 You're charging that this is an edited picture that somebody went in with Photoshop or something like that and edited the photograph. Not okay. Well, here is the problem I've got with that. Again, I just talked to a guy a little while ago who was ten feet away from the guy when he did it. You know, standing there.
@@ -2449,10 +2449,10 @@ So you know, if it's a Photoshop deal, then what did this eyewitness see?
 No, when you see him do it was done like that magician that was on with you said it's done on one toe. Now he was exposed by this masked magician, his levitation trick, and they showed how he did it. He set up the same scene and was next to a building, and he had a rig set up on top of the building after everybody left, and he had the same wires that Copperfield uses when he flies, and it lifted him off the out in the middle of the sidewalk, huh?
 
 [02:34:42] Art Bell:  
-Right. See, but what's bothering me about what you're saying, sir, is on the one hand you're saying it's a Photoshop trick that he really isn't levitating, and then on the other hand you're telling me there were wires that actually lifted him up. Now, if there were wires that lifted him up, they wouldn't need to mess around with Photoshop, would they? That just doesn't make sense to me. Now, I can understand you might think it is a trick in some way. Fine, go ahead and think that, but the way you presented that doesn't work for me. If they were lifting him with wires, there would be no need for anybody to play with Photoshop. You sound too anxious to explain away what you can't explain away. The picture is somewhat astounding. East of the Rockies, you're on the air.
+Right. See, but what's bothering me about what you're saying, sir, is on the one hand you're saying it's a Photoshop trick that he really isn't levitating, and then on the other hand you're telling me there were wires that actually lifted him up. Now, if there were wires that lifted him up, they wouldn't need to mess around with Photoshop, would they? That just doesn't make sense to me. Now, I can understand you might think it is a trick in some way. Fine, go ahead and think that. But the way you presented that doesn't work for me. If they were lifting him with wires, there would be no need for anybody to play with Photoshop. You sound too anxious to explain away what you can't explain away. The picture is somewhat astounding. East of the Rockies, you're on the air.
 
 [02:35:31] Caller 38 (Mike):  
-All right.
+Hi.
 
 [02:35:31] Art Bell:  
 Hello.
