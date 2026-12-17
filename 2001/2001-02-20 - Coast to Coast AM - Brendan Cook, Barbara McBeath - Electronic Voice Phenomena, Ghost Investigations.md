@@ -632,13 +632,13 @@ Yes.
 All right. All right. Number 6. Where are we going?
 
 [00:45:54] Barbara McBeath:  
-We're in that same cemetery. We've recorded many voices in there, and on this particular one, me and my husband had stopped and grabbed a hamburger, and we were. I had said that I was going to throw the garbage away in a garbage can that was in there.
+We're in that same cemetery. We've recorded many voices in there. And on this particular one, me and my husband had stopped and grabbed a hamburger, and we were... I had said that I was going to throw the garbage away in a garbage can that was in there.
 
 [00:46:12] Art Bell:  
 Yes.
 
 [00:46:14] Barbara McBeath:  
-I had said to my husband, "Let me go and throw this garbage away," and I recorded this voice near Mark Wood, and I've looked on the headstones since I recorded this voice, trying to find this name, and I there's a lot of Woods, you know, the last name Wood.
+I had said to my husband, "Let me go and throw this garbage away," and I recorded this voice: "Near Mark Wood." And I've looked on the headstones since I recorded this voice, trying to find this name. And I... there's a lot of Woods, you know, the last name Wood.
 
 [00:46:32] Art Bell:  
 Right.
@@ -659,7 +659,7 @@ Near Mark Wood. All right, here we go. Near Mark Wood. Is that what it said?
 Yes.
 
 [00:46:54] Art Bell:  
-That's what it sounded like. Near Mark Wood. And so you tried to find Mark Wood.
+That's what it sounded like. "Near Mark Wood." And so you tried to find Mark Wood.
 
 [00:46:59] Barbara McBeath:  
 Yes, I've looked on every headstone. There's a lot of Woods buried there, but I can't find the name Mark.
@@ -734,7 +734,7 @@ That's right.
 All right. Number 8.
 
 [00:48:56] Barbara McBeath:  
-This one was recorded on that investigation with Fox at Fort Douglas, and the curator had taken me down in the basement where they store a lot of their museum pieces, and it was just me and him down there. And I had asked, "Will you?" I think I had asked, "Will you talk to me?" And it's a woman's voice that responds, "Yes." And I was really excited when I heard this voice when I was relistening to my tape because I was expecting to get a man's voice, but not a woman's there. And I called the curator and told him that I had recorded a woman's voice when we had first gone down into the basement. And he said, "You know, that's really interesting." He says, "Because about three weeks ago, I just found out that there were women and children that lived here when the fort was first established." They called the women laundresses, and they were kept down in the basement because they were safer being in the basement than walking around on the fort grounds.
+This one was recorded on that investigation with Fox at Fort Douglas, and the curator had taken me down in the basement where they store a lot of their museum pieces, and it was just me and him down there. And I had asked, "Will you..." I think I had asked, "Will you talk to me?" And it's a woman's voice that responds, "Yes." And I was really excited when I heard this voice when I was relistening to my tape because I was expecting to get a man's voice, but not a woman's there. And I called the curator and told him that I had recorded a woman's voice when we had first gone down into the basement. And he said, "You know, that's really interesting." He says, "Because about three weeks ago, I just found out that there were women and children that lived here when the fort was first established." They called the women laundresses, and they were kept down in the basement because they were safer being in the basement than walking around on the fort grounds.
 
 [00:50:02] Art Bell:  
 So you ask, "Will you talk to me?"
@@ -758,7 +758,7 @@ Will you talk to me?
 Yes.
 
 [00:50:14] Art Bell:  
-Okay, so in the repeats you just put the yes. I could hear you asking. Let's do it again. No, no, no, no, that's the next one. Sorry about that. Where were we? Number 8.
+Okay, so in the repeats, you just put the "yes." I could hear you asking. Let's do it again. No, no, no, no, that's the next one. Sorry about that. Where were we? Number 8?
 
 [00:50:26] Barbara McBeath:  
 Yes.
@@ -773,7 +773,7 @@ Will you talk to me?
 Yes.
 
 [00:50:34] Art Bell:  
-So, you got an immediate yes, huh?
+So, you got an immediate "yes," huh?
 
 [00:50:37] Barbara McBeath:  
 Yes. I was really thrilled that the woman- the woman's voice really shocked me. I was expecting to get a man's, but not a woman's.
@@ -791,7 +791,7 @@ Mm-hmm.
 You know, and that's when he told me about the laundresses that were there on the grounds.
 
 [00:50:59] Art Bell:  
-That would be women who do laundry.
+That would be women who do laundry?
 
 [00:51:00] Barbara McBeath:  
 It was the wives of the soldiers. They weren't supposed to be there, but they were there.
