@@ -2390,10 +2390,10 @@ Yeah.
 Yeah. So you're not the only one, and that is because of the heightened awareness.
 
 [02:23:56] Art Bell:  
-There you are. Okay, east of the Rockies, you're on the air with Dr. Paglini. Hello.
+There you are. Okay, east of the Rockies, you're on the air with Dr. Paglini.
 
 [02:23:59] Caller 28 (Keith):  
-Mr. Lord.
+Hello. Hello, Art.
 
 [02:24:01] Art Bell:  
 Yes, sir.
