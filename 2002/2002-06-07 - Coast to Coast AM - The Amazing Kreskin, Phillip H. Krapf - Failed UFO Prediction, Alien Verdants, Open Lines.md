@@ -953,9 +953,7 @@ Yes, hello.
 I had called to say how much I enjoyed hearing Ramona on the radio last night.
 
 [01:15:03] Art Bell:  
-Oh
-
-Yes, well you know
+Oh yes, well you know
 
 [01:15:05] Caller 2:  
 She do it again more often.
