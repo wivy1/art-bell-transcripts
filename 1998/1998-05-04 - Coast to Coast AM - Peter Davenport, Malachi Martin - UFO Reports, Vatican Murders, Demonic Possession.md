@@ -1085,13 +1085,13 @@ All right, Father.
 Well, there's no in the Catholic tradition about the Bible. The rapture and all that is overshadowed by the normal belief of the Church for 1900 years that at one particular moment there's going to be a great assemblage in the presence of Christ of all men and women who have ever lived and are living, and there will be the general judgment and the particular judgment, and the condemnation of the wicked to hell, and the leading of the just to heaven forever.
 
 [01:32:10] Art Bell:  
-Father, on that note, hold on. We'll be right back. This is Coast to Coast AM. Good morning, Art. Father Martin talked of persons perfectly possessed by the devil.
+Father, on that note, hold on. We'll be right back. This is Coast to Coast AM. "Good morning, Art. Father Martin talked of persons perfectly possessed by the devil."
 
 [01:32:36] Malachi Martin:  
 Yes.
 
 [01:32:37] Art Bell:  
-You can ignore this question, Father, if you wish. In the opinion of Father Martin, is Bill Clinton perfectly possessed?
+You can ignore this question, Father, if you wish. "In the opinion of Father Martin, is Bill Clinton perfectly possessed?"
 
 [01:32:47] Malachi Martin:  
 No comment.
@@ -1307,7 +1307,7 @@ Thank you very much, sir.
 Cultural difference doesn't make a difference.
 
 [01:39:40] Art Bell:  
-All right, thank you, caller, and take care. Dear Art, Father Martin has made several references to a different government in the United States in the coming years or so. Can he explain what he refers to?
+All right, thank you, caller, and take care. "Dear Art, Father Martin has made several references to a different government in the United States in the coming years or so. Can he explain what he refers to?"
 
 [01:39:54] Malachi Martin:  
 Well, here's what I mean. I think that the tendency, in spite of the Congress, by the way, they were a calcutress of our Congress. I think that the whole concept of national sovereignty, is changing, and that laws will have to be passed, will have to be observed and accepted in the states not made by Americans, but made by greater bodies to which we will be bound by treaty and pact and agreement. Number one, number two, you and I have made various references tonight to the Y2K problem.
