@@ -126,7 +126,7 @@ Well, you said you didn't want the meditation was to focus away from all demons 
 Actually, I don't recall saying that. What I recall saying was I asked everybody to focus on a joyous moment in their life, and then on top of that, to try and focus on or to project intent to have them, whoever they are, show up. That's how I recall it. Hello?
 
 [00:19:55] Caller 4 (Walter):  
-Gilliland was also trying to delete the fear of demons, is what-
+Gilliland was also trying to delete the fear of demons, is what he was saying.
 
 [00:20:01] Art Bell:  
 Oh oh absolutely correct. Yeah, he was. He is aware as I am aware that people faced with something new, particularly of that magnitude, seeing something that doesn't belong in our airspace above your head is a scary thing, and if you are of a particular religious persuasion, it could well be that you think you're going to think you're facing a demon. So sure, it's possible, and that's why I think we had people sort of focus on a joyous moment. We wanted it to be a happy affair, and the showing not to be, you know, like the end of a bad movie. I'm Art Bell.
@@ -233,7 +233,7 @@ Okay.
 Well, I was like three years old. I had three questions: Who am I? Where did I come from? And what is my purpose? And everybody, I-
 
 [00:26:52] Art Bell:  
-Good. 48 years of age. You probably still have them.
+Good. At 48 years of age, you probably still have them.
 
 [00:26:55] Caller 6 (Darren):  
 No, actually, I found the answer because I spent my whole life studying to answer those questions.
@@ -544,7 +544,7 @@ I'd never seen a craft, Art, at that time.
 Just the grays. How many?
 
 [00:49:18] Dick Criswell:  
-There was two grays.
+There was two. There was two grays.
 
 [00:49:21] Art Bell:  
 Did they? Was there any physical contact?
@@ -1180,7 +1180,7 @@ Yeah. Yeah. Well, it seemed to me that night there was one.
 Yes, I recall his referring to a blue orb just after you had called. Sometime after you had called,
 
 [01:30:46] Caller 16 (Mark):  
-Right, right, and the thing was, is I think it finished to say is I thought heading towards over Lake Erie, heading towards Michigan,
+Right, right, and the thing was, is I think it finished to say is I saw it heading towards over Lake Erie, heading towards Michigan,
 
 [01:30:56] Art Bell:  
 Right.
