@@ -420,7 +420,7 @@ That's fine.
 [00:25:43] Art Bell:  
 And get the more people
 
-[00:25:44] Unknown Speaker 1:  
+[00:25:44] Lee Shargel:  
 See
 
 [00:25:45] Lee Shargel:  
@@ -606,7 +606,7 @@ Sarinet is a highly classified installation in Antarctica. HAARP and Saronet wil
 [00:33:18] Art Bell:  
 Well, not if it not if it becomes a shield. HAARP is ostensibly something to heat the ionosphere, an ionospheric heater. And they they say the two reasons for it, which may be pure baloney, who knows, are to study radio communications and to map underground tunnels and bunkers of all things. That sounds pretty far fetched to me. Well, it did to me too. In order to get underground to get enough radiation underground, after coming off the ionosphere, you would have to penetrate everything above ground, like people. Exactly. Things locked around here. Would
 
-[00:33:55] Unknown Speaker 2:  
+[00:33:55] Unknown Speaker 1:  
 Be
 
 [00:33:56] Caller 4:  
