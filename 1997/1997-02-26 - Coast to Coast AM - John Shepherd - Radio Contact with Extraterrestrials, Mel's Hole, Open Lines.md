@@ -1313,7 +1313,7 @@ Hi. How you doing?
 Hi. My name is Bill. I'm calling from West Hartford, Connecticut.
 
 [01:53:16] Art Bell:  
-Bill.
+Hi, Bill.
 
 [01:53:16] Caller 12 (Bill):  
 Hi. I have an interesting theory about UFOs about their origins that's different, much different than the classical ideas that they supposedly they came from another planet orbiting another star.
@@ -1331,19 +1331,19 @@ No.
 Okay. Okay.
 
 [01:53:34] Caller 12 (Bill):  
-The point is, since many of these beings, specifically the grays, the grays or the reptoid creatures or whatever, they're all humanoid-not human exactly, but humanoid in appearance. Humanoid. The same shape, two arms, two legs, with fingers, maybe different number of fingers, eyes, etc.
+The point is, since many of these beings, specifically the grays or the reptoid creatures or whatever, they're all humanoid, not human exactly, but humanoid in appearance. Humanoid. The same shape, two arms, two legs, with fingers, maybe a different number of fingers, eyes, etc.
 
 [01:53:51] Art Bell:  
 Yes. Yes.
 
 [01:53:52] Caller 12 (Bill):  
-My thought is they have to be related to the Earth. Going by what Carl Sagan, the late Carl Sagan, and other well-known scientists would say regarding evolution, they're too much like us to have really originated origin from another planet, many trillions of miles away. So my thinking is, it involves physics, different dimensional physics, and involves our own planet, Earth. A quick five-second version, and I'll expand on that. A five-second version would be: Could they be intelligent descendants from the dinosaurs? Let me explain. Could they be not so much spacecraft as spacetimecraft? Could they be vehicles from the Earth of a different timeline? Let me explain. In other words, what would happen if the dinosaurs? This is my thinking. If the dinosaurs had 65 million more years to evolve, in other words, if they came from the Earth in which in their timeline, their timeline from their Earth, that asteroid that hit the Earth 65 million years ago, let's say missed the Earth entirely, okay, or hit in the sea and did not generate enough immense dust and debris to have destroyed the dinosaurs. So to make it simple, let's say that asteroid was on a different trajectory, missed the Earth entirely. So on their Earth, their Earth of their dimension or their timeline, as I call it, they lived another 65 million more years. Could they have evolved into these humanoid type shapes, like dinosauroids or humanoids or whatever you want to call them, that we see these beings now? For example, dinosaurs don't have hair.
+My thought is they have to be related to the Earth. Going by what Carl Sagan, the late Carl Sagan, and other well-known scientists would say regarding evolution, they're too much like us to have really originated from another planet, many trillions of miles away. So my thinking is, it involves physics, different dimensional physics, and involves our own planet, Earth. A quick five-second version, and I'll expand on that. A five-second version would be: Could they be intelligent descendants from the dinosaurs? Let me explain. Could they be not so much spacecraft as spacetimecraft? Could they be vehicles from the Earth of a different timeline? Let me explain. In other words, what would happen if the dinosaurs? This is my thinking. If the dinosaurs had 65 million more years to evolve, in other words, if they came from the Earth in which in their timeline, their timeline from their Earth, that asteroid that hit the Earth 65 million years ago, let's say missed the Earth entirely, okay, or hit in the sea and did not generate enough immense dust and debris to have destroyed the dinosaurs. So to make it simple, let's say that asteroid was on a different trajectory, missed the Earth entirely. So on their Earth, their Earth of their dimension or their timeline, as I call it, they lived another 65 million more years. Could they have evolved into these humanoid-type shapes, like dinosauroids or humanoids or whatever you want to call them, that we see these beings now? For example, dinosaurs don't have hair.
 
 [01:55:21] Art Bell:  
-All right, I think I've got the picture. Descendants then of the dinosaurs in a different dimension,
+All right, I think I've got the picture. Descendants then of the dinosaurs in a different dimension.
 
 [01:55:26] Caller 12 (Bill):  
-In a different timeline, and they can pop in from the Earth of their timeline to our timeline, back and forth. In other words, let me expand this a little more. Dinosaurs don't have hair at all. These beings don't have hair. Dinosaurs don't have ears. They're from they're from reptiles, amphibians. They don't have ears. The eyes, maybe the eyes of these dinosaurs could have evolved to these large almond-shaped eyes that we see now. Dinosaurs are not mammals. These beings seem to be, assuming they exist, the grays and so forth. They seem to not not be able to hug the young of the of the hybrid that people claim to have seen hybrid between humans and these beings. Although they'll ask women who have been abducted, supposedly, you know, and had little beings hybrid beings taken from the universes, uteruses and so forth. They have the the right,
+In a different timeline, and they can pop in from the Earth of their timeline to our timeline, back and forth. In other words, let me expand this a little more. Dinosaurs don't have hair at all. These beings don't have hair. Dinosaurs don't have ears. They're from reptiles, amphibians. They don't have ears. The eyes, maybe the eyes of these dinosaurs could have evolved to these large almond-shaped eyes that we see now. Dinosaurs are not mammals. These beings seem to be, assuming they exist, the grays and so forth. They seem to not be able to hug the young of the hybrid that people claim to have seen hybrid between humans and these beings. Although they'll ask women who have been abducted, supposedly, you know, and had little beings hybrid beings taken from the universes, uteruses and so forth. They have the the right,
 
 [01:56:15] Art Bell:  
 All right, all right. I think I've got the idea. Thank you. Descendant from dinosaurs who were not really killed off in some alternative universe. Why is that? Why is that a likely scenario compared to the straight science version of an extinction produced by an asteroid strike? I mean, it's some pretty good hard science to say that did occur here. Now, I understand that you're talking about an alternative sort of dimensional evolution. I suppose it's as good as anybody else's theory. Hey, guess what? Arthur C. Clarke, the author of 2001, has authored a new book. It's called The Final Odyssey. The Final Odyssey. I can't wait. Three thousand and one. Three thousand and one. The Final Odyssey. Just coming out. Now I will read that right away, and I'll tell you a little bit about it. A Frank Poole could scarcely believe his eyes. He had drifted, frozen in space, for nearly a thousand years since HAL, the spaceship Discovery's errant computer murdered him by thrusting him away from his ship. Now, revived by doctors and regaining his strength, Poole peered down from a room 1,240 miles above the Earth. My God, he cried, looking out at a cylindrical elevator tower. Now hear me, a cylindrical elevator tower that tapered far, far below, all the way down to the African plains. Then he turned his gaze upward, where the tower stretched to the geosynchronous orbit, 22,000 miles high. A space elevator. That is the opening scene from Arthur C. Clarke's new novel, Three Thousand and One, The Final Odyssey. What an incredible mind this man has! First time caller line, you're on the air, huh?
@@ -1382,19 +1382,19 @@ Well, I hate to say it, but there have been studies as well about ham radio oper
 Yes. Great show, by the way.
 
 [02:00:00] Art Bell:  
-Thank you very much for the call, sir. Listen to this, folks. Hello, Art. Derek in San Antonio here. I thought you might want to know that KENS TV has obtained photographs of a chupacabra captured in a trap just south of San Antonio. Big news, folks. A rancher took photos of the beast and brought them to us. He claims there were three, one in the trap and two others. Get this, jumping up and down, and they ran when he approached. I will try my best to describe the photos for you. The creature is about as long as a human leg, pasty white, has ridges on its back like a dragon. It has two front legs and two rear legs, and at the end of each, two tiny offshoots that I would not call fingers. I wouldn't call them paws either. Almost claw-looking, you can see teeth on the thing, which is draped across the ground in an arc. The farmer says some men saw him showing the creature, and took the photo, took the creature, saying they were going to have it stuffed. He claims to know where the body is, and we are investigating it. I'll be happy to send you a copy of our story, if you'd like, or send you a video of the Polaroid photos. Contact me and it gives me a phone number tomorrow. I thought you'd want this though for your show this morning. Yours in news, Derek, in San Antonio. There you have it, folks. It looks like they may have a chupacabra, and they may have photographs of the chupacabra, and they may have a chupacabra body. Wouldn't this be incredible? Again, this is a media person, Derek, down in San Antonio, and he's referring to what KENS-TV apparently has discovered. So I would like to know more about this. As you can imagine, I am going to follow this one up later today. What are these creatures? Where are they from? Why are they here? Why now? What's going on? I sure like to know. Listen to me. We are going to Alaska. This is not anybody's Alaskan cruise. There's lots of typical Alaskan cruises out there, and we'll do all of that. But then we'll take you into the real Alaska. It begins in British Columbia, Vancouver specifically, a beautiful city. There we board a brand new Princess ship, the Dawn. The Dawn Princess, brand new, and we're going to. I don't know if you've ever been on a brand new cruise ship, but it is cool. We'll sail through the famed Inside Passage to Ketchikan, Juneau, historic Skagway, then up to the face of the towering ice fields in Glacier Bay National Park and Majestic College Fiord. That is part of most or many Alaskan cruises, but you see, here is where ours separates from all the rest. Take it from me, I know Alaska. You want to see Alaska, you need to see the interior of Alaska as well. So when we get to Seward, Alaska, we go into Anchorage. There we board the Princess Cruise Lines luxurious Ultra Dome railcars, and we travel on the Alaska Railroad to the famed Denali National Park. After that, we continue on by rail and visit Fairbanks, Alaska. You have got to come along. Ramona will be there. I will be there. Many others you know will be there. You'll be allowed to take photographs. I'll take pictures with you and all the rest of that sort of thing. By then, my new book will be out. That's by next month. It's going beyond.
+Thank you very much for the call, sir. Listen to this, folks. "Hello, Art. Derek in San Antonio here. I thought you might want to know that KENS-TV has obtained photographs of a chupacabra captured in a trap just south of San Antonio. Big news, folks. A rancher took photos of the beast and brought them to us. He claims there were three, one in the trap and two others. Get this, jumping up and down, and they ran when he approached. I will try my best to describe the photos for you. The creature is about as long as a human leg, pasty white, has ridges on its back like a dragon. It has two front legs and two rear legs, and at the end of each, two tiny offshoots that I would not call fingers. I wouldn't call them paws either. Almost claw-looking, you can see teeth on the thing, which is draped across the ground in an arc. The farmer says some men saw him showing the creature, and took the photo, took the creature, saying they were going to have it stuffed. He claims to know where the body is, and we are investigating it. I'll be happy to send you a copy of our story, if you'd like, or send you a video of the Polaroid photos. Contact me" and it gives me a phone number "tomorrow. I thought you'd want this though for your show this morning. Yours in news, Derek, in San Antonio." There you have it, folks. It looks like they may have a chupacabra, and they may have photographs of the chupacabra, and they may have a chupacabra body. Wouldn't this be incredible? Again, this is a media person, Derek, down in San Antonio, and he's referring to what KENS-TV apparently has discovered. So I would like to know more about this. As you can imagine, I am going to follow this one up later today. What are these creatures? Where are they from? Why are they here? Why now? What's going on? I'd sure like to know. Listen to me. We are going to Alaska. This is not anybody's Alaskan cruise. There's lots of typical Alaskan cruises out there, and we'll do all of that. But then we'll take you into the real Alaska. It begins in British Columbia, Vancouver specifically, a beautiful city. There we board a brand-new Princess ship, the Dawn. The Dawn Princess, brand new, and we're going to. I don't know if you've ever been on a brand-new cruise ship, but it is cool. We'll sail through the famed Inside Passage to Ketchikan, Juneau, historic Skagway, then up to the face of the towering ice fields in Glacier Bay National Park and majestic College Fjord. That is part of most or many Alaskan cruises, but you see, here is where ours separates from all the rest. Take it from me, I know Alaska. You want to see Alaska, you need to see the interior of Alaska as well. So when we get to Seward, Alaska, we go into Anchorage. There we board the Princess Cruise Lines luxurious Ultra Dome railcars, and we travel on the Alaska Railroad to the famed Denali National Park. After that, we continue on by rail and visit Fairbanks, Alaska. You have got to come along. Ramona will be there. I will be there. Many others you know will be there. You'll be allowed to take photographs. I'll take pictures with you and all the rest of that sort of thing. By then, my new book will be out. That's by next month. It's going to be out.
 
 [02:04:33] Art Bell:  
-At any rate, this is going to be the Alaska cruise. I guarantee, folks, of a lifetime. If you want to come along, you must act quickly, because it is filling quickly. East of the Rockies, the number is 1-800-633-2732. Call it, you know, about eight o'clock in the morning or something. That's 1-800-633-2732. West of the Rockies, it's 1-800-848-7120. That's 1-800-848-7120. Get that call made because it it's filling quickly. We'll be right back.
+At any rate, this is going to be the Alaska cruise, I guarantee, folks, of a lifetime. If you want to come along, you must act quickly, because it is filling quickly. East of the Rockies, the number is 1-800-633-2732. Call it, you know, about 8 o'clock in the morning or something. That's 1-800-633-2732. West of the Rockies, it's 1-800-848-7120. That's 1-800-848-7120. Get that call made because it's filling quickly. We'll be right back.
 
 [02:05:16] Ross Mitchell:  
-You are listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
+You are listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [02:06:45] Ross Mitchell:  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:07:10] Art Bell:  
-Yesterday I read you 39 reasons why dogs are better than women. So today, from San Diego, I have received 39 reasons why cats are better than men. This is not going to be easy for me to read, but in all fairness, I will. Cats only purr when you stroke them. Cats clean themselves. The only toys that cats want are catnip mice. It's okay to neuter them. They'll warm your cold feet without complaining. Their whiskers won't scratch your face. They sit on your lap, and only shed fur. The worst pest they carry is fleas. The worst mess they make is in their litter box. If you put them out at night, they never complain about it in the morning. You know they trust you when they let you scratch their tummies. They don't complain about eating dinner out of a can. You don't have to remind them to wear their coat. They never have to ask for directions. When they do go hunting, you never have to clean their prey. They don't mind wearing collars. They bite if they love you. They this one really hurts. They don't know how to open superglue. You can carry them outside the bedroom if they snore. When they run around, you don't have to divorce them. They only growl at you when you really deserve it. They can think for themselves. They won't starve if you have to be away for a couple of days, and you don't come home to a sink full of dirty dishes. It's okay to let them follow their instincts. It's okay to engage in petting someone else's cat. If they bring you a dead present, you don't have to pretend you like it. That one hurts too. Cats are never late for dinner. Their friends are not rats. They don't take it personally if you have a headache. You aren't disappointed if your cat doesn't remember your birthday. The cat never leaves the toilet seat up. That one hurts too. They never have to say they're sorry. You can ignore a cat if it plays with its food. Cats are more sensitive to your moods. Oh, that one cuts deeply. Cats are more sensitive to your mood. Your cat falls asleep on the TV, not in front of it. Ooh. Your cat won't get upset if you turn off the football game. Cats don't care how much you spend when you go shopping. And finally, your cat never tells you how to improve your driving. I suppose, in all fairness, I had to read that. East of the Rockies, you're on the air. Hello.
+Yesterday I read you 39 reasons why dogs are better than women. So today, from San Diego, I have received 39 reasons why cats are better than men. This is not going to be easy for me to read, but in all fairness, I will. Cats only purr when you stroke them. Cats clean themselves. The only toys that cats want are catnip mice. It's okay to neuter them. They'll warm your cold feet without complaining. Their whiskers won't scratch your face. They sit on your lap, and only shed fur. The worst pest they carry is fleas. The worst mess they make is in their litter box. If you put them out at night, they never complain about it in the morning. You know they trust you when they let you scratch their tummies. They don't complain about eating dinner out of a can. You don't have to remind them to wear their coat. They never have to ask for directions. When they do go hunting, you never have to clean their prey. They don't mind wearing collars. They bite if they love you. They... this one really hurts. They don't know how to open superglue. You can carry them outside the bedroom if they snore. When they run around, you don't have to divorce them. They only growl at you when you really deserve it. They can think for themselves. They won't starve if you have to be away for a couple of days, and you don't come home to a sink full of dirty dishes. It's okay to let them follow their instincts. It's okay to engage in petting someone else's cat. If they bring you a dead present, you don't have to pretend you like it. That one hurts too. Cats are never late for dinner. Their friends are not rats. They don't take it personally if you have a headache. You aren't disappointed if your cat doesn't remember your birthday. The cat never leaves the toilet seat up. That one hurts too. They never have to say they're sorry. You can ignore a cat if it plays with its food. Cats are more sensitive to your moods. Oh, that one cuts deeply. Cats are more sensitive to your mood. Your cat falls asleep on the TV, not in front of it. Ooh. Your cat won't get upset if you turn off the football game. Cats don't care how much you spend when you go shopping. And finally, your cat never tells you how to improve your driving. I suppose, in all fairness, I had to read that. East of the Rockies, you're on the air. Hello.
 
 [02:10:36] Caller 14:  
 Hello
@@ -1424,28 +1424,28 @@ Sorry, Art Bell. This is the first time I got a chance to call.
 All right. Well, here you are.
 
 [02:11:02] Caller 15:  
-I just thought your your show tonight was really interesting, and I saw something neat on Discovery this evening, where a guy in northern Oregon is going about searching for Bigfoot, and he put what like surveillance cameras in like a desolate areas.
+I just thought your show tonight was really interesting, and I saw something neat on Discovery this evening, where a guy in northern Oregon is going about searching for Bigfoot, and he put what like surveillance cameras in like a desolate areas.
 
 [02:11:17] Art Bell:  
 Yeah.
 
 [02:11:18] Caller 15:  
-Where he thought he he might find them. I thought that was a really good idea. It's about time somebody did that.
+Where he thought he might find them. I thought that was a really good idea. It's about time somebody did that.
 
 [02:11:22] Art Bell:  
 Did he find anything?
 
 [02:11:24] Caller 15:  
-Well, I don't know. Is he just trying it out?
+Well, I don't know. He's just trying it out.
 
 [02:11:26] Art Bell:  
 Oh, I see. He's just beginning the project.
 
 [02:11:28] Caller 15:  
-Right, right. It was on discovery this evening, and I was wondering know what anybody else thought about that. I thought it was pretty clever.
+Right, right. It was on Discovery this evening, and I was wondering what anybody else thought about that. I thought it was pretty clever.
 
 [02:11:34] Art Bell:  
-Well, it's along the lines of. For a while, we had a link up on my website. It may still be there somewhere. I don't know. A lady, who had a haunted house, and she put I think seven cameras around her house, including under her bed, and you could access them from the internet, and people could go in and look at this lady's house twenty four hours a day, and watch and watch for ghosts.
+Well, it's along the lines of. For a while, we had a link up on my website. It may still be there somewhere. I don't know. A lady, who had a haunted house, and she put, I think, seven cameras around her house, including under her bed, and you could access them from the internet, and people could go in and look at this lady's house 24 hours a day, and watch for ghosts.
 
 [02:11:57] Caller 15:  
 Did anybody see anything?
@@ -1456,26 +1456,23 @@ Absolutely.
 [02:12:00] Caller 15:  
 Wow, that's pretty neat. Hate when that happens, though.
 
-[02:12:03] Art Bell:  
-Well.
-
 [02:12:03] Caller 15:  
-I also wanted to compliment Keith on his web page.
+Well, I also wanted to compliment Keith on his web page.
 
 [02:12:07] Art Bell:  
 It is a good one.
 
 [02:12:08] Caller 15:  
-Oh, it's just fantastic. I, you know, I kind of write a few web pages myself now and then, and I, I just every time I go to that page, I'm impressed. You know, when it comes up, the the music comes on, the game show and everything.
+Oh, it's just fantastic. I, you know, I kind of write a few web pages myself now and then, and I just... every time I go to that page, I'm impressed. You know, when it comes up, the music comes on, the game show and everything.
 
 [02:12:20] Art Bell:  
 Yes.
 
 [02:12:21] Caller 15:  
-And I get oh, really amazed. I don't know, you know, how many many people appreciate how much work goes into that web page. But that guy spends a lot of hours, you know, slaving over the images and everything, getting it all done right. And he's just done a fantastic job. I, I really, you know, have a lot of respect for Keith.
+And I get oh, really amazed. I don't know, you know, how many people appreciate how much work goes into that web page. But that guy spends a lot of hours, you know, slaving over the images and everything, getting it all done right. And he's just done a fantastic job. I really, you know, have a lot of respect for Keith.
 
 [02:12:39] Art Bell:  
-So do I. He works very, very, very hard at what he does, and and the website is every day. There's something different there, and I think that's what has people coming back all the time. But that's a lot of work.
+So do I. He works very, very, very hard at what he does, and the website is... every day there's something different there, and I think that's what has people coming back all the time. But that's a lot of work.
 
 [02:12:52] Caller 15:  
 Let your some of your callers get a chance to talk to you, and if possible, I'd like to see if they, if anybody else saw that thing on Discovery this evening on Bigfoot.
@@ -1498,7 +1495,7 @@ Yeah, you're talking about how somebody was talking about shining lights in the 
 Yeah.
 
 [02:15:25] Caller 16 (Joel):  
-Yeah. Well, we do that out here, and every once while we get some sort of response. Not exactly sure what it is. Just kind of light comes swooping down. It's kind of a glowing light.
+Yeah. Well, we do that out here, and every once in a while we get some sort of response. Not exactly sure what it is. Just kind of light comes swooping down. It's kind of a glowing light.
 
 [02:15:37] Art Bell:  
 Well, I wonder, really, honestly, why people do that. Because suppose you really did get a visitation. I mean, suppose you were abducted. Suppose you were strapped down on something with long needles. You know that sort of thing.
@@ -1513,7 +1510,7 @@ Imagine after that you'd keep your flashlight in your pocket.
 Well, it'd teach you a lesson.
 
 [02:15:58] Art Bell:  
-Yes, it would. All right. Well, good luck to you. Remember the deformed frogs, folks. This is from the Saint Petersburg Times. It's entitled "Deformed Bugs Found in Dirty River." Fish are not the only funny-looking critters here. A pair of Florida A&M University researchers have found now deformed bugs in the North Florida stream, polluted for decades by the Buckeye Florida pulp mill. The bugs, sow bugs, and mayflies, have enlarged or extra structures on their gills. Oh my! Deformed bugs. I wonder how long it's going to take for this to move its way up the food chain. West of the Rockies, you're on the air. Hi.
+Yes, it would. All right. Well, good luck to you. Remember the deformed frogs, folks? This is from the St. Petersburg Times. It's entitled "Deformed Bugs Found in Dirty River." "Fish are not the only funny-looking critters here. A pair of Florida A&M University researchers have found now deformed bugs in the North Florida stream, polluted for decades by the Buckeye Florida pulp mill. The bugs, sow bugs, and mayflies, have enlarged or extra structures on their gills." Oh my! Deformed bugs. I wonder how long it's going to take for this to move its way up the food chain. West of the Rockies, you're on the air. Hi.
 
 [02:17:03] Caller 17 (Dan):  
 Hi, Art. This is Dan in Salem, Oregon.
@@ -1528,12 +1525,10 @@ I was wondering if you can help me out. I just moved from the Bay Area here, and
 I absolutely do, yes.
 
 [02:17:18] Caller 17 (Dan):  
-Do you think if is that KSFO that you're talking about? Because I used to listen to you on KSFO.
+Do you think if... is that KSFO that you're talking about? Because I used to listen to you on KSFO.
 
 [02:17:23] Art Bell:  
-No.
-
-Where are you now?
+No. Where are you now?
 
 [02:17:25] Caller 17 (Dan):  
 I'm in Salem, Oregon.
@@ -1545,13 +1540,19 @@ Salem, Oregon.
 And I'm wondering if there's a radio out there, maybe with a Select-A-Tenna, that I might be able to receive it during the day, if that's possible.
 
 [02:17:34] Art Bell:  
-I'm not so sure that Salem, Oregon would be an appropriate place to try to get KSFO. Mm-hmm. but there should be lots of alternatives for you there. for example, how about KYKN? Mm-hmm. 1430 on the dial in in Salem, Oregon.
+I'm not so sure that Salem, Oregon would be an appropriate place to try to get KSFO. Mm-hmm. But there should be lots of alternatives for you there. For example, how about KYKN? Mm-hmm. 1430 on the dial in Salem, Oregon.
 
 [02:17:55] Caller 17 (Dan):  
-Yeah, I I think I'm getting on you on KEX right now. That's Portland, right?
+Yeah, I think I'm getting you on KEX right now. That's Portland, right?
 
 [02:17:59] Art Bell:  
-Yes, but I'm trying to tell you there's a station right there in Salem, uh-huh, 1430 on the dial.
+Yes, but I'm trying to tell you there's a station right there in Salem.
+
+[02:18:03] Caller 17 (Dan):  
+Uh-huh.
+
+[02:18:03] Art Bell:  
+1430 on the dial.
 
 [02:18:05] Caller 17 (Dan):  
 Oh, okay.
@@ -1560,22 +1561,22 @@ Oh, okay.
 I mean, you know, that should come in on your tooth fillings or something.
 
 [02:18:09] Caller 17 (Dan):  
-Uh-huh. Okay. Well, I appreciate. That's all I really wanted to know if if I could might be able.
+Uh-huh. Okay. Well, I appreciate it. That's all I really wanted to know if I could might be able.
 
 [02:18:14] Art Bell:  
-All right, we'll tune around toward the top of the dial, and and and you'll hear us.
+All right, well, tune around toward the top of the dial, and you'll hear us.
 
 [02:18:18] Caller 17 (Dan):  
-So you don't you don't think the odds for me of being able to pick up KSFO from here is very good,
+So you don't think the odds for me of being able to pick up KSFO from here is very good, huh?
 
 [02:18:22] Art Bell:  
-Huh? Ah, no, I don't.
+Ah, no, I don't.
 
 [02:18:24] Caller 17 (Dan):  
 Okay. All right, I just wanted your opinion.
 
 [02:18:26] Art Bell:  
-Okay, well there it is. I'm being honest with you. No, I don't think so. I mean, you you might catch them, and with enough antenna gain and directionality, you might be able to pick them up. But I think it's going to be a struggle for you. First time caller line, you're on the air. Hi.
+Okay, well there it is. I'm being honest with you. No, I don't think so. I mean, you might catch them, and with enough antenna gain and directionality, you might be able to pick them up. But I think it's going to be a struggle for you. First-time caller line, you're on the air. Hi.
 
 [02:18:42] Caller 18:  
 Yeah. Hi, Art. Tonight I was. I was re-listening to that broadcast with guys talking about the Eldridge.
@@ -1584,7 +1585,7 @@ Yeah. Hi, Art. Tonight I was. I was re-listening to that broadcast with guys tal
 That would be Al Bielek, yes.
 
 [02:18:52] Caller 18:  
-Yeah, Al Bielek. Yes. Anyway, as I was sitting there listening, some stuff kind of rang a bell for the first time. I'd seen that movie about that event several times, but nothing ever soaked in. Anyway, I remembered hearing where people talked about their encounters with UFOs, and the UFOs seemed to be surrounded by some sort of like what what they call a cloud of some sort.
+Yeah, Al Bielek. Yes. Anyway, as I was sitting there listening, some stuff kind of rang a bell for the first time. I'd seen that movie about that event several times, but nothing ever soaked in. Anyway, I remembered hearing where people talked about their encounters with UFOs, and the UFOs seemed to be surrounded by some sort of like what they call a cloud of some sort.
 
 [02:19:24] Art Bell:  
 A corona.
@@ -1596,7 +1597,7 @@ Corona.
 Yes, corona.
 
 [02:19:27] Caller 18:  
-Oh, I thought they meant like a cloud of some kind, But I was just thinking, well, if it is a something like that, could be that somebody in a different dimension has like phased themselves out of their dimension and they come into this one.
+Oh, I thought they meant like a cloud of some kind, but I was just thinking, well, if it is a something like that, could be that somebody in a different dimension has like phased themselves out of their dimension and they come into this one.
 
 [02:19:48] Art Bell:  
 Could be. I don't know.
@@ -1608,7 +1609,7 @@ Kind of like you know the Eldridge disappeared, and the guy said that the only t
 Yeah, they're a very similar type thing. In other words, some sort of corona. Yes, it could be. It could be that dimensional travel is Or has associated with it this kind of corona, and it could be that the key to this kind of travel is the high-intensity magnetic and rotating RF fields, as described by Al Bielek in the Philadelphia experiment. Sure. West of the Rockies, you're on the air. Hi.
 
 [02:20:35] Caller 19:  
-Morning. How are you?
+Morning, Art. How are you?
 
 [02:20:36] Art Bell:  
 I'm okay.
@@ -1632,16 +1633,16 @@ Hi, this is Steve in Minnesota.
 Hello, Steve.
 
 [02:22:21] Caller 20 (Steve):  
-Hello. Hey, is there supposed to be some kind of a test Friday night with with HAARP that we can tune into? I heard something and
+Hello. Hey, is there supposed to be some kind of a test Friday night with HAARP that we can tune into? I heard something about that.
 
 [02:22:30] Art Bell:  
-Eighth, Steve. Yes.
+Well, it's March 7th and 8th, Steve. Yes.
 
 [02:22:39] Caller 20 (Steve):  
-You know what? Where do you go to tuning that in?
+Do you know where do you go to tuning that in?
 
 [02:22:42] Art Bell:  
-Ah, yes, I do, Steve. They're going to be experimenting on six point nine nine megahertz and three point four megahertz. And at what time? about between about zero four thirty and zero five hundred, roughly, universal time.
+Ah, yes, I do, Steve. They're going to be experimenting on 6.99 megahertz and 3.4 megahertz. And at what time? About between about 0430 and 0500, roughly, Universal Time.
 
 [02:23:03] Caller 20 (Steve):  
 Okay.
@@ -1650,22 +1651,22 @@ Okay.
 All right. Perfect. Right. Thank you. And if you happen to catch the signals and you get them, they will actually send you a card of confirmation that you have received HAARP, and you can bet that I'm going to be listening. I'm sure you will too. West of the Rockies, you're on the air. Hi. Hello. Goodbye. East of the Rockies, you're on the air.
 
 [02:23:31] Caller 21 (Will):  
-Yes, Will W T G Y Madison, Wisconsin. I had a question.
+Yes, Will, WTDY, Madison, Wisconsin. I had a question.
 
 [02:23:35] Art Bell:  
-The ever persistent Will. Answer. Hello. Hello.
+The ever-persistent Will. Answer. Hello. Hello.
 
 [02:23:40] Caller 21 (Will):  
 Yeah. If you could kindly ask the answer, factually answer. Apparently in Australia, people listening to an AM radio can put an antenna into the ocean offshore and can pick up AM radio signals from America. Has he tried to put an antenna into the Lake Michigan and can he hear anything?
 
 [02:24:00] Art Bell:  
-Well, I would say no. Mel, antennas generally are very efficient when they're operated above water, particularly for reception in lower frequencies like the AM band. And the opposite is true as well, Mel. And that means that if you want to transmit, you will notice that some of the most effective AM transmitters are located near large bodies of water, but they are generally above those large bodies of water, or adjacent to them, to use them as ground reflectors. Putting an antenna underwater would not. seems to me, be a very efficient way to to operate, whether it's in Australia or here. So you've got it close to right now. You want an antenna up above or adjacent to water, and it makes a wonderful reflector. But putting it underwater, not to the best of my knowledge. Mel, I mean Will. This is CBC, and we'll be right
+Well, I would say no. Mel, antennas generally are very efficient when they're operated above water, particularly for reception in lower frequencies like the AM band. And the opposite is true as well, Mel. And that means that if you want to transmit, you will notice that some of the most effective AM transmitters are located near large bodies of water, but they are generally above those large bodies of water, or adjacent to them, to use them as ground reflectors. Putting an antenna underwater would not, it seems to me, be a very efficient way to operate, whether it's in Australia or here. So you've got it close to right, Mel. You want an antenna up above or adjacent to water, and it makes a wonderful reflector. But putting it underwater, not to the best of my knowledge, Mel. I mean Will. This is CBC, and we'll be right back.
 
 [02:25:34] Ross Mitchell:  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [02:25:52] Ross Mitchell:  
-Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [02:26:14] Art Bell:  
 That's what it is. Top of the morning, everybody. I'm Art Bell. Great to be here. We'll get back to the phones. It'll stay open lines now through the end of the program. And and I'm very very glad you're along for whatever this ride turns out to be. And I never know night tonight. All right, this is kind of an interesting letter that relates to a lot of what we're discussing this morning. See what you think. Dear Mr. Bell, I've been a listener to Dreamland for about three years. I'm also a pilot and flight instructor and a veteran of U.S. Air Force Intel. I was in the 4602nd A.I.S.S. in the late 1950s, whatever that is. I'm certain you've heard of this unit. No, I haven't. Like you, I've had one UFO sighting. Been a member of MUFON since 1986, and continue to be interested in the subject. However, I'm also somewhat skeptical of many so-called ufologists who have emerged in the last several years. What prompts me to write to you is a rather unusual phenomenon, which I've been experiencing since early December of '96. At first, I thought it was a low hearing problem or a hearing problem, because I've been hearing low-frequency noise coming from my apartment. Not finding anything, I asked the neighbors, and finally the local electric company. Within days, I noticed I was hearing the noise-a low pulsating hum, varying in intensity and pattern, but not frequency, while hiking west, north, and northeast of Tucson, at distances of up to 15 miles apart. I thought something was amiss with my hearing, so I consulted an audiologist, a specialist here in town. I received a comprehensive hearing test, an acoustic reflex test. The doctor's equipment was able to test a person's hearing down to 125 hertz. What I was hearing, and I heard it during the tests as well, was below the capacity of his equipment, probably in the area of 20 to 80 hertz. He concluded, and I concluded, the noise was not internal, but external. The doctor mentioned to me that he had received telephone calls from three other people during the last month from divergent locations around Tucson, all reporting the same kind of sounds. Also, during a trip last week to Prescott, Arizona, 200 miles north of here, I heard the same sounds on two occasions when I was a mile or so outside of town. Another local audiologist told me that similar hearings were reported last year from the Santa Fe, Taos, New Mexico area, and the source was perhaps the Hughes missile systems and/or U.S. military. Frankly, I suspect a similar source for what I've been hearing. I understand the U.S. military was involved in the 1960s in ELF radio transmissions to submerge submarines around the world from a huge antenna array located in the Upper Peninsula of Michigan. I lived in southern Michigan for many years and heard these accounts from time to time. I'm told that normal human hearing is 20 to 20,000 hertz. However, most people cannot hear what I hear. I'd like to know whether you are aware of any military and/or corporate low-frequency experiments going on during the last month or two. Larry from Tucson, Arizona. Larry, we've got a buzz going on here where I live right now. There is some kind of low frequency something that is being heard and felt by people in my valley, the Pahrump Valley. Indeed, there was such an occurrence ongoing in New Mexico. So I thought I would toss that out for anybody out there who has also heard what Larry has heard. West of the Rockies, you're on the air. Hi. Hello. Hello.
