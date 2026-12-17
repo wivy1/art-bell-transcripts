@@ -182,7 +182,13 @@ A meeting, and the meeting seems to revolve around us, around FACETS, around the
 FACETS is the organization you formed to make this request.
 
 [00:21:33] Richard C. Hoagland:  
-To make the request, Peter Gersten wrote the letter, basically threatening a lawsuit to compel Malin to take new images and get to the bottom of this. Yes. And after 30 days, Ed Weiler, the associate administrator of space science, which is essentially the second-in-command at headquarters, right, wrote us a few days ago a really neat three-page letter.
+To make the request, Peter Gersten wrote the letter, basically threatening a lawsuit to compel Malin to take new images and get to the bottom of this.
+
+[00:21:41] Art Bell:  
+Yes.
+
+[00:21:42] Richard C. Hoagland:  
+And after 30 days, Ed Weiler, the associate administrator of space science, which is essentially the second-in-command at headquarters, right, wrote us a few days ago a really neat three-page letter.
 
 [00:21:53] Art Bell:  
 Nice letter, actually.
@@ -191,13 +197,19 @@ Nice letter, actually.
 Nice letter, all kinds of open doors, the kind of tone we should have had.
 
 [00:21:59] Art Bell:  
-Basically, it said we are granting your request. We have taken the pictures. We have actually done it. It made it seem as though at the request of your letter, specifically,
+Basically, it said we are granting your request. We have taken the pictures. We have actually done it. It made it seem as though at the request of your letter-
 
 [00:22:08] Richard C. Hoagland:  
-It says it was at the request of.
+Specifically, it says it was at the request of.
 
 [00:22:09] Art Bell:  
-It does actually, yes, and then it says, and they are on the web.
+It does, actually.
+
+[00:22:10] Richard C. Hoagland:  
+Yes.
+
+[00:22:10] Art Bell:  
+And then it says, and they are on the web.
 
 [00:22:13] Richard C. Hoagland:  
 And they're 3D. There's stereo. There's multiple images of the face on Mars.
