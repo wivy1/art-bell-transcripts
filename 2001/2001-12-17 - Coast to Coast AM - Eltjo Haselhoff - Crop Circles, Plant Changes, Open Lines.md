@@ -1301,7 +1301,7 @@ And I'm calling from Victoria, British Columbia.
 Okay.
 
 [02:28:06] Caller 10 (Bart):  
-I have two observations. One for you, Art. One for your guest.
+I have two observations, one for you, Art, and one for your guest.
 
 [02:28:09] Art Bell:  
 Sure.
@@ -1319,7 +1319,7 @@ I mean it. I've followed you for about eight months now, and you've got me turne
 That's very kind of you. Thank you.
 
 [02:28:28] Caller 10 (Bart):  
-An observation to your guest, I've noticed that I just turned into the program late, and there was a comment about the photographs being a little bit different. And one of the things that might be, I don't know who took the pictures or how the doctor came into possession of the pictures, but if somebody were using a three-dimensional camera,
+An observation to your guest. I've noticed that I just turned into the program late, and there was a comment about the photographs being a little bit different. And one of the things that might be, I don't know who took the pictures or how the doctor came into possession of the pictures, but if somebody were using a three-dimensional camera,
 
 [02:28:49] Art Bell:  
 Oh.
@@ -1334,16 +1334,16 @@ Yeah, that's right.
 Yes, that might account for what you're seeing. And if I, for the sake of argument, want to give you misleading information, I'll give you a picture taken on 3D, and I'll give you the left one and the right one, and say that's inside the circle, and then take a normal picture with another camera outside.
 
 [02:29:14] Art Bell:  
-Oh, but listen, I'm going to take your idea and run with a little bit. What an interesting thought, Professor. What if somebody were to, after what you've told me about this photograph, you have to go into a crop circle with a three-dimensional camera. I wonder then if the result might be the crop circle looking normal while the adjacent field would be distorted.
+Oh, but listen, I'm going to take your idea and run with a little bit. What an interesting thought, Professor. What if somebody were to, after what you've told me about this photograph you have, to go into a crop circle with a three-dimensional camera? I wonder then if the result might be the crop circle looking normal while the adjacent field would be distorted.
 
 [02:29:44] Eltjo Haselhoff:  
-Yes, that's a very good suggestion indeed. And actually, I have personally performed a couple of these experiments with no strange results. I must add, and it actually brings you right to the problem that many of the ideas you have are just difficult to do when you are not the full-time professional optical researcher with lots of funding. So I've done actually twice or three times. I made photographs with stereoscopic cameras.
+Yes, that's a very good suggestion indeed. And actually, I have personally performed a couple of these experiments with no strange results, I must add. And it actually brings you right to the problem that many of the ideas you have are just difficult to do when you are not the full-time professional optical researcher with lots of funding. So I've done actually twice or three times. I made photographs with stereoscopic cameras.
 
 [02:30:13] Art Bell:  
 Really?
 
 [02:30:14] Eltjo Haselhoff:  
-Yeah, and it's another very hard thing to do. Actually, we're trying to photograph these light spheres because there are many photographs of these balls of light, and I think that in many cases there are simpler explanations. So, but if you can make a stereoscopic photograph and it appears in two separate photographs, and then you can actually not only conclude that the thing must have really been there, but you can also measure its size and its distance from the cameras and so on.
+Yeah, and it's not a very hard thing to do. Actually, we're trying to photograph these light spheres because there are many photographs of these balls of light, and I think that in many cases there are simpler explanations. So, but if you can make a stereoscopic photograph and it appears in two separate photographs, and then you can actually not only conclude that the thing must have really been there, but you can also measure its size and its distance from the cameras and so on.
 
 [02:30:40] Art Bell:  
 Well, that one photograph that you mentioned, I truly would like to put that on my website for everybody to see. So my...
