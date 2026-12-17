@@ -93,11 +93,8 @@ Is it unkind?
 [00:19:42] Caller 2 (Tim):  
 No, huh?
 
-[00:19:43] Unknown Speaker 2:  
-Well,
-
-[00:19:44] Art Bell:  
-Tell me what it says then.
+[00:19:43] Art Bell:  
+Well, tell me what it says then.
 
 [00:19:45] Caller 2 (Tim):  
 Well, I'll let you read it for yourself.
@@ -258,7 +255,7 @@ Yes, you did.
 [00:26:11] Art Bell:  
 No, I don't.
 
-[00:26:11] Unknown Speaker 3:  
+[00:26:11] Unknown Speaker 2:  
 Who
 
 [00:26:12] Caller 3:  
@@ -372,7 +369,7 @@ Okay. Well, maybe that'll be it.
 [00:32:09] Caller 5:  
 I hope so.
 
-[00:32:10] Unknown Speaker 4:  
+[00:32:10] Unknown Speaker 3:  
 All
 
 [00:32:10] Art Bell:  
@@ -459,7 +456,7 @@ About
 [00:34:37] Caller 7:  
 Seven years ago.
 
-[00:34:37] Unknown Speaker 5:  
+[00:34:37] Unknown Speaker 4:  
 Oh,
 
 [00:34:38] Art Bell:  
@@ -594,7 +591,7 @@ So you've got to imagine something on a global scale, or I suppose Doug and Dave
 [00:38:13] Caller 8:  
 Well, I'm. That's my entry.
 
-[00:38:14] Unknown Speaker 6:  
+[00:38:14] Unknown Speaker 5:  
 Okay.
 
 [00:38:14] Art Bell:  
@@ -615,7 +612,7 @@ Hey, Dr. Wattenberg attributed the frog to its natural for genetic mutation.
 [00:39:28] Art Bell:  
 Well, unfortunately, scientists looking at the genome have as yet found no problems.
 
-[00:39:36] Unknown Speaker 7:  
+[00:39:36] Unknown Speaker 6:  
 Well,
 
 [00:39:37] Art Bell:  
@@ -672,7 +669,7 @@ Yep.
 [00:41:07] Art Bell:  
 Out there, raggedy tagedy, walking around.
 
-[00:41:09] Unknown Speaker 8:  
+[00:41:09] Unknown Speaker 7:  
 I
 
 [00:41:09] Caller 9:  
@@ -807,7 +804,7 @@ Thank you.
 [00:45:51] Caller 11 (Jeff):  
 One of my biggest fears that I have regarding St. Petersburg, the city of Rochester, and this is a northern city, is comprised of 78 percent. I could be off by a couple digits of minority. Okay. My wife and I are stuck with this house that we have here in a really nice part of the city. And if something like that was to happen here in Rochester, you know, I I I don't know what we would do. You know.
 
-[00:46:25] Unknown Speaker 9:  
+[00:46:25] Unknown Speaker 8:  
 Well,
 
 [00:46:26] Art Bell:  
@@ -867,7 +864,7 @@ And I believe NASA has said, according to places on the website, that they will 
 [00:49:44] Art Bell:  
 That that is correct, sir. But you know something? Originally, NASA said that they were going to show live footage of Cydonia. All right.
 
-[00:49:59] Unknown Speaker 10:  
+[00:49:59] Unknown Speaker 9:  
 Yeah.
 
 [00:50:00] Art Bell:  
@@ -1098,7 +1095,7 @@ Yeah, and he was the one, you know, that sent him over there and found, you know
 [01:02:42] Art Bell:  
 Have-if that is the kind of thing that a president has to bear, then I'll tell you this: I could never do that job.
 
-[01:02:50] Unknown Speaker 11:  
+[01:02:50] Unknown Speaker 10:  
 Oh,
 
 [01:02:50] Caller 16:  
@@ -1227,7 +1224,7 @@ Well, I've sure never heard it before.
 [01:10:15] Caller 19:  
 No, this has been several years. It might have been even earlier than that.
 
-[01:10:18] Unknown Speaker 12:  
+[01:10:18] Unknown Speaker 11:  
 Huh.
 
 [01:10:20] Caller 19:  
@@ -1272,13 +1269,13 @@ Well, you know, most people aren't familiar with a lot of these things that are 
 [01:12:01] Art Bell:  
 I see. All right. Well, thank you very much. Yes, Reuters needs to know this is nothing new, because they are certainly presenting it that way. And I have never, never, never heard Pope say anything like this. Doesn't mean it hasn't happened, I guess. But evolution is more than just a theory. That's a pretty strong statement, I would say. Somebody just sent me this, and I have no idea what it is. It's from the Rocky Mountain News. He said he was going to send it, and it's an ad for an Art Bell listeners hotline. Rocky Mountain News. Why would there be an Art Bell listeners hotline? I suppose I could call it and find out. Suppose it's for people like, you know, that are hooked on the show, or something to help them. Or I wonder what it could be-the Art Bell listeners hotline. Well, maybe I'm curious enough to try to call it. I wonder if there's anybody answering it at this time of the morning. Let me try it. Art Bell listeners hotline. Okay, let me see if we can get it. I'm not sure about this, but we will try. Let's see. Here we go. Calling the Art Bell listeners hotline, whatever that is, from the Rocky Mountain News. Now maybe nobody's there at this time of the morning. Ho hum.
 
-[01:13:45] Unknown Speaker 13:  
+[01:13:45] Unknown Speaker 12:  
 Hello.
 
 [01:13:46] Art Bell:  
 Hello there. Have I called the wrong number? I've called what is listed here as the Art Bell listeners hotline.
 
-[01:13:53] Unknown Speaker 13:  
+[01:13:53] Unknown Speaker 12:  
 You have the wrong number.
 
 [01:13:54] Art Bell:  
@@ -1515,7 +1512,7 @@ Run this by me again, Montana.
 [01:23:36] Caller 23:  
 It's in Montana.
 
-[01:23:36] Unknown Speaker 14:  
+[01:23:36] Unknown Speaker 13:  
 I'm
 
 [01:23:37] Art Bell:  
@@ -1665,7 +1662,7 @@ Sure.
 [01:30:46] Caller 25 (Terry):  
 It's kind of a roundabout way of a solution, but it's just something that occurred to me today. Whatever you think about the little crazy Texan down there, Ross Perot.
 
-[01:30:58] Unknown Speaker 15:  
+[01:30:58] Unknown Speaker 14:  
 Ross
 
 [01:30:58] Art Bell:  
@@ -1734,7 +1731,7 @@ And there's a lot of there's a lot of evidence of people saying, " Gee, it worke
 [01:34:07] Caller 26 (Chris):  
 But you know, it's very hard to do this without spending millions of dollars, and there is very little incentive to do that, considering the fact that Bob Beck has essentially given the plans on how to build those two units, literally at home, if you're so inclined.
 
-[01:34:23] Unknown Speaker 16:  
+[01:34:23] Unknown Speaker 15:  
 Yep.
 
 [01:34:24] Art Bell:  
@@ -1824,7 +1821,7 @@ Jennifer,
 [01:37:18] Caller 27 (Jennifer):  
 I'm
 
-[01:37:19] Unknown Speaker 17:  
+[01:37:19] Unknown Speaker 16:  
 Sorry.
 
 [01:37:19] Art Bell:  
@@ -2127,7 +2124,7 @@ All right.
 [01:53:15] Caller 32 (John):  
 I first I wanted to commend you on the show with the bishop or whatever the Catholic guy doing the exorcism.
 
-[01:53:23] Unknown Speaker 18:  
+[01:53:23] Unknown Speaker 17:  
 Catholic
 
 [01:53:24] Art Bell:  
@@ -2136,7 +2133,7 @@ Priest, yes.
 [01:53:25] Caller 32 (John):  
 Yeah, that was a great show. I thought any guest you've had on in the about the year that I've been listening, he was the most on the money for the questions that you asked them. But anyways, my question was, I called before one time and I got the Gabriel's horn on me before I got to finish.
 
-[01:53:43] Unknown Speaker 19:  
+[01:53:43] Unknown Speaker 18:  
 But
 
 [01:53:43] Art Bell:  
@@ -2145,7 +2142,7 @@ Oh yes.
 [01:53:44] Caller 32 (John):  
 And what it was is I was wondering if sometime you'd have somebody on to talk about Bible prophecy, and the person I would recommend is Irving Baxter.
 
-[01:53:56] Unknown Speaker 20:  
+[01:53:56] Unknown Speaker 19:  
 Who
 
 [01:53:59] Art Bell:  
@@ -2295,7 +2292,7 @@ Yes. The
 [01:57:32] Art Bell:  
 Last caller said it was by accident, and for you, it was the grapevine,
 
-[01:57:35] Unknown Speaker 21:  
+[01:57:35] Unknown Speaker 20:  
 Huh?
 
 [01:57:36] Caller 34 (Tracy):  
@@ -2432,7 +2429,7 @@ Pass that along, if you wouldn't mind.
 [02:01:28] Art Bell:  
 All right.
 
-[02:01:30] Unknown Speaker 22:  
+[02:01:30] Unknown Speaker 21:  
 Else?
 
 [02:01:32] Caller 34 (Tracy):  
@@ -2768,7 +2765,7 @@ I bet Mama pulled a good one on him.
 [02:10:25] Art Bell:  
 I bet. I'll see you.
 
-[02:10:26] Unknown Speaker 23:  
+[02:10:26] Unknown Speaker 22:  
 Paper
 
 [02:10:26] Caller 38:  
@@ -2884,7 +2881,7 @@ Okay.
 [02:22:53] Caller 41 (Jack):  
 Bye
 
-[02:22:53] Unknown Speaker 24:  
+[02:22:53] Unknown Speaker 23:  
 Bye.
 
 [02:22:53] Art Bell:  
@@ -3007,7 +3004,7 @@ I have no questions, no complaints. I have a short poem. It's called " Ode to Mr
 [02:26:02] Art Bell:  
 Oh no.
 
-[02:26:02] Unknown Speaker 25:  
+[02:26:02] Unknown Speaker 24:  
 It's
 
 [02:26:03] Caller 43 (Mary):  
@@ -3118,7 +3115,7 @@ Hi, this is Rob in St. Paul. Hi. Two
 [02:29:41] Art Bell:  
 Things.
 
-[02:29:42] Unknown Speaker 26:  
+[02:29:42] Unknown Speaker 25:  
 Okay.
 
 [02:29:43] Caller 45 (Rob):  
@@ -3190,7 +3187,7 @@ All right, not a lot of time. Well, as a matter of fact, I would do somebody a t
 [02:33:39] Art Bell:  
 Morning, everybody, and welcome back. Anybody out there?
 
-[02:33:47] Unknown Speaker 27:  
+[02:33:47] Unknown Speaker 26:  
 Any
 
 [02:33:47] Art Bell:  
@@ -3301,7 +3298,7 @@ Oh, really?
 [02:38:36] Art Bell:  
 Oh yeah.
 
-[02:38:37] Unknown Speaker 28:  
+[02:38:37] Unknown Speaker 27:  
 Okay.
 
 [02:38:38] Caller 48:  
@@ -3648,13 +3645,13 @@ You were talking
 [02:47:56] Art Bell:  
 About. How do you think? How do you think drugs get here? Across the borders.
 
-[02:47:59] Unknown Speaker 29:  
+[02:47:59] Unknown Speaker 28:  
 How do you think drugs,
 
 [02:47:59] Caller 49:  
 For the most part, get across the borders? Because there's demand.
 
-[02:48:03] Unknown Speaker 30:  
+[02:48:03] Unknown Speaker 29:  
 Oh,
 
 [02:48:04] Art Bell:  
@@ -3678,7 +3675,7 @@ They'd pay a
 [02:48:27] Art Bell:  
 Thousand dollars a gram. I I told you what I would do. Now, what would you do? Hello.
 
-[02:48:32] Unknown Speaker 31:  
+[02:48:32] Unknown Speaker 30:  
 Yes.
 
 [02:48:33] Art Bell:  
@@ -3731,7 +3728,7 @@ How about Jimir? This is just basically ribbit backwards.
 [02:49:44] Art Bell:  
 Jimir. If I hear frogs sounding like that, I'm gone.
 
-[02:49:49] Unknown Speaker 32:  
+[02:49:49] Unknown Speaker 31:  
 Okay.
 
 [02:49:53] Art Bell:  
@@ -3920,7 +3917,7 @@ Yes. And what did you see?
 [02:53:10] Caller 52 (Rick):  
 He had it showing on a room, and there were some people moving around in there and talking. I'm not sure who they were.
 
-[02:53:17] Unknown Speaker 33:  
+[02:53:17] Unknown Speaker 32:  
 Oh,
 
 [02:53:18] Art Bell:  
