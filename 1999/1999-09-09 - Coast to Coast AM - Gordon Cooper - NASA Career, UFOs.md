@@ -363,7 +363,7 @@ That's unbelievable, isn't it?
 Yes, it is unbelievable. Why?
 
 [00:28:36] Gordon Cooper:  
-Oh, you can say politics, or you can say all kinds of reasons. But I just think we have not had an administration in that really had the courage and the wisdom to really put things together and really get going on it again. And certainly a lot of it has been NASA's fault too. NASA has not had the courage or the wisdom that the NASA years ago had.
+Oh, I don't know. And you can say politics, or you can say all kinds of reasons. But I just think we have not had an administration in that really had the courage and the wisdom to really put things together and really get going on it again. And certainly a lot of it has been NASA's fault too. NASA has not had the courage or the wisdom that the NASA years ago had.
 
 [00:29:03] Art Bell:  
 Ah, well, that's exactly what I meant when I asked you that question about NASA then and NASA now. NASA then was much more of an adventuresome organization, much more of a risk taker, and I guess it's not surprising, is it, Gordon, that as an organization gets larger, it takes fewer risks? And-
