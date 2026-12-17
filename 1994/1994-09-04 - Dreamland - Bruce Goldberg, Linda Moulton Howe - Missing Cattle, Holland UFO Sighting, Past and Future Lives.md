@@ -1032,7 +1032,7 @@ They photograph. They photographed the aura, right? Right, right. I was wonderin
 [01:38:09] Bruce Goldberg:  
 It's a very good question. The problem is that I don't know of any technology where they've had video cameras of Kirlian. It's always it's always still photos, and I don't know of any research of that being done. The only thing I know that's close to that is what I mentioned earlier, the MacDougall research where they weigh the body right when when it was expiring, and there was a three-quarter-of-an-ounce difference.
 
-[01:38:25] Unknown Speaker 4:  
+[01:38:25] Art Bell:  
 Okay,
 
 [01:38:25] Art Bell:  
@@ -1154,7 +1154,7 @@ You know what you're describing here sounds like more like an energy mist of exp
 [01:43:46] Art Bell:  
 All right, we'll have to hold it there. Thank you very much, caller, doctor. Hold on, we're at bottom of the hour. We are ruled by the clock. We will break here and be back with Doctor Bruce Goldberg. He's my guest. His latest book, The Search for Grace, was a CBS movie. Hope you caught it. If not, maybe in repeats. You're listening to the CBC Radio Network.
 
-[01:44:15] Unknown Speaker 5:  
+[01:44:15] Unknown Speaker 4:  
 Four.
 
 [01:44:26] Ross Mitchell:  
@@ -1314,7 +1314,7 @@ Well, basically, I do the Learning Annex class, and I do, I do occasional. I go,
 
 Really, do that much public speaking? Is I'm asked to do a lot, but I usually don't do that much. But occasionally, I will if if the spirit moves me, and with people like you and your attitude, that usually gets me to be move a lot more than other than most.
 
-[01:54:44] Unknown Speaker 6:  
+[01:54:44] Caller 13 (Joyce):  
 Okay.
 
 [01:54:44] Art Bell:  
@@ -1411,7 +1411,7 @@ Turn, turn your radio off, ma'am.
 [01:59:52] Caller 16:  
 It is.
 
-[01:59:52] Unknown Speaker 7:  
+[01:59:52] Unknown Speaker 5:  
 Okay.
 
 [01:59:53] Caller 16:  
@@ -1476,7 +1476,7 @@ Do you have a question?
 [02:02:06] Caller 17 (Jim):  
 Yes, sir. I do.
 
-[02:02:07] Unknown Speaker 8:  
+[02:02:07] Unknown Speaker 6:  
 Go ahead.
 
 [02:02:07] Caller 17 (Jim):  
