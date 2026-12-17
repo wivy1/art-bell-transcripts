@@ -236,7 +236,7 @@ Hi, Art. Wow, you’re having an interesting time tonight.
 Yeah.
 
 [00:25:59] Caller 4 (Edson):  
-This is Edson, and I'm in Los Angeles, a suburb called Sunland. And it's not very sunny here. It's cold here. We had a little snow earlier, and it hasn't snowed here 57 years.
+This is Edson, and I'm in Los Angeles, a suburb called Sunland. And it's not very sunny here. It's cold here. We had a little snow earlier, and it hasn't snowed here in 57 years.
 
 [00:26:09] Art Bell:  
 It snowed in L.A.?
@@ -311,7 +311,7 @@ Hi, Joey.
 Ah, well, I hope you don't decide to retire again, because well, I've missed you for a long time.
 
 [00:30:20] Art Bell:  
-No, it's not going to be that. But I'm going to I'm going to do something rather radical. I'll leave it that. Don't worry, I'm not retiring.
+No, it's not going to be that. But I'm going to I'm going to do something rather radical. I'll leave it at that. Don't worry, I'm not retiring.
 
 [00:30:30] Caller 6 (Joey):  
 Anyway, I I have a question. What do you think it would take for for society to collapse? Like like if terrorists started like picking off people in small little towns, you think that would do it, or
@@ -338,7 +338,7 @@ Right. Yeah. Well, let's hope it doesn't happen. But everybody should get prepar
 Let's hope it doesn't. But everybody should be prepared for the possibility. People take oaths, and those oaths are important. But when it comes down, when it really comes down to it, how many of you would say that you would not take care of your loved one, that you would perform your public service without a thought to what's going on at home-the children, the wife, the rest of it. How many of you could honestly say-and I mean, dig down deep for this one-and you would not save your own family first? I think not too many. Right? I think half, maybe. So, that in mind, if there was a national emergency of that scale, I think what that gentleman suggested and what we observed in New Orleans would be repeated. East of the Rockies, you're on the air. Hello.
 
 [00:32:48] Caller 7 (Mark):  
-Hey, Art. This is Mark in Atlanta. Haven’t talked to you in a while.
+Hey, Art. This is Mark in Atlanta. I haven’t talked to you in a while.
 
 [00:32:50] Art Bell:  
 Yes, sir.
@@ -689,7 +689,7 @@ Well, actually, my daughter Monica, who's on the phone, drove up to the house be
 Sue, you say your daughter's on the line right now.
 
 [00:52:47] Sue Watson:  
-Yes, Monica is the first one that saw.
+Yes, Monica is the first one that saw it.
 
 [00:52:49] Art Bell:  
 Monica, are you there?
@@ -797,7 +797,7 @@ It was absolutely a craft and something solid because we were. It was right over
 Holy mackerel! Yeah,
 
 [00:56:00] Sue Watson:  
-It was that. It was phenomenal. And then we're just. It was huge. I can't even imagine how many football fields it must have consumed. You know, it's so hard now to. I remember when I called and I was asked how many fists would it take to cover it. And I was trying to. I went right outside when Peter asked me that, and since I had a long cord on my phone, and I ran outside and I was like, "Oh my gosh! Over five or six or seven fists."
+It was that. It was phenomenal. And then we're just. It was huge. I can't even imagine how many football fields it must have consumed. You know, it's so hard now to. I remember when I called and I was asked how many fists would it take to cover it. And I was just trying to. I went right outside when Peter asked me that, and since I had a long cord on my phone, and I ran outside and I was like, "Oh my gosh! Over five or six or seven fists."
 
 [00:56:30] Art Bell:  
 So then you were actually on the phone with Peter as you were seeing it.
@@ -1118,7 +1118,7 @@ Yeah, that's the whole sky.
 The whole sky, the entire sky. And I watched it as it came over the front tip. I watched as it blotted out the stars. Then I got to see the underneath of it for over a minute. I just sat and stared at this thing. And then directly as the back edge went over me, I sat up to turn around to see it, and there was nothing. I saw no gaseous fumes, no afterburners, and nothing.
 
 [01:12:03] Peter Davenport:  
-Have you seen Independence Day?
+Have you seen Independence Day either?
 
 [01:12:05] Stacey Rhodes:  
 I compare it to that, but I don't like to because then it seems more like I'm following the movie.
@@ -1223,7 +1223,7 @@ Yes, and you got a good look at it, and the object you saw on that huge formatio
 Oh, that's hilarious, Peter. No, I don't know if they were luminescent because that's light emission without heat. They were more almost, maybe they were bioluminescent for all I know, but they were rather lustrous or brilliant, like bright pearls.
 
 [01:20:52] Art Bell:  
-Of course, strangely, months later, the entire United States media woke up to what happened over a major U.S. city, and they broke the news just like it had happened the day before. The damnedest thing you ever saw. From my perspective, having covered it and then having been astounded at nothing happening, just complained bitterly on the air about it, and then three months later, just like somebody threw a switch. Damn this thing! Anyway, we're going to enter a different phase of the show now with our guest, who is Peter Davenport from the National UFO Reporting Center. By the way, I want to stop for a second here, and I want to say, look here, folks. The National UFO Reporting Center is a resource that backs up the kind of work we do here. It's a non-profit, Washington non-profit. deal, and you know it's a doggone thankless job, and it's not remunerated. It's not the only reason it even exists is because Peter pulls money out of his own pocket, something he absolutely ought not have to do. And so I'm asking you to make a donation to the organization that feeds us information on what the hell's going on out there, and I really mean out there. So if you care about it, you'll dig into your wallet a little bit and send whatever you can to Peter Davenport. Peter, how do they do it?
+Of course, strangely, months later, the entire United States media woke up to what happened over a major U.S. city, and they broke the news just like it had happened the day before. The damnedest thing you ever saw. From my perspective, having covered it and then having been astounded at nothing happening, just complained bitterly on the air about it, and then three months later, just like somebody threw a switch. Damn this thing! Anyway, we're going to enter a different phase of the show now with our guest, who is Peter Davenport from the National UFO Reporting Center. By the way, I want to stop for a second here, and I want to say, look here, folks. The National UFO Reporting Center is a resource that backs up the kind of work we do here. It's a non-profit, a Washington non-profit deal, and you know it's a doggone thankless job, and it's not remunerated. It's not the only reason it even exists is because Peter pulls money out of his own pocket, something he absolutely ought not have to do. And so I'm asking you to make a donation to the organization that feeds us information on what the hell's going on out there, and I really mean out there. So if you care about it, you'll dig into your wallet a little bit and send whatever you can to Peter Davenport. Peter, how do they do it?
 
 [01:22:22] Peter Davenport:  
 Yeah, well, thank you for that, Art, and I'll give an address. I'll give them a few seconds to get a writing implement. We really appreciate those contributions. They help us provide email and the website service and long distance and all of the expenses that we have.
@@ -1277,7 +1277,7 @@ But I thought it would be very interesting to our audience tonight, Art, after t
 All right, Dr. Lynne Kitei. Doctor, welcome to the program. I'm really curious why a physician, how a physician, what kind of doctor are you?
 
 [01:26:50] Lynne Kitei:  
-Actually, it's that's a great question, and I have to say before I get into that, that you guys are so fabulous, Peter, Art, Everyone that was involved with the investigation, because I stayed anonymous for seven years, I'll get into that. But it's teamwork here, and to get the word out there and to keep this precious information, as Peter phrased it, which is precious information, alive, is so important. And that's why I finally came forward. I have been involved not only with private practice, and I was chief clinical consultant at the Arizona Heart Institute Imaging and Wellness Center, which I gave up this past summer to complete the documentary. Wow! But my life's work, and it's really ironic, for over 30 years has been community education. My undergraduate work was in education. I started doing health tips for NBC in Philadelphia in '76, and here as well in Phoenix and USA Cable, and then started a company to produce video and workbook curriculums on vital health issues-the reality of AIDS and teen pregnancy and substance abuse. And I have to say that when this fell in my lap and was actually started two years before the mass sighting, my husband, who's also a physician, and I had a very close sighting to our home, mountainside in Paradise Valley, and I happened to get pictures of it at the time, but had no interest or knowledge of this at all. And this has been a private gated area, so when anybody brings up military, I immediately go back to the '95 sighting, which is so poignant and was such an incredible experience, which I go into detail in the book and a documentary.
+Actually, it's that's a great question, and I have to say before I get into that, that you guys are so fabulous, Peter, Art, Everyone that was involved with the investigation, because I stayed anonymous for seven years, I'll get into that. But it's teamwork here, and to get the word out there and to keep this precious information, as Peter phrased it, which is precious information, alive, is so important. And that's why I finally came forward. I have been involved not only with private practice, and I was chief clinical consultant at the Arizona Heart Institute Imaging and Wellness Center, which I gave up this past summer to complete the documentary. Wow! But my life's work, and it's really ironic, for over 30 years has been community education. My undergraduate work was in education. I started doing health tips for NBC in Philadelphia in '76, and here as well in Phoenix and USA Cable, and then started a company to produce video and workbook curriculums on vital health issues-the reality of AIDS and teen pregnancy and substance abuse. And I have to say that when this fell in my lap and it was actually started two years before the mass sighting, my husband, who's also a physician, and I had a very close sighting to our home, mountainside in Paradise Valley, and I happened to get pictures of it at the time, but had no interest or knowledge of this at all. And this has been a private gated area, so when anybody brings up military, I immediately go back to the '95 sighting, which is so poignant and was such an incredible experience, which I go into detail in the book and a documentary.
 
 [01:28:28] Art Bell:  
 Well, go into a little detail here. What happened in '95?
@@ -1337,7 +1337,7 @@ Astounding you would give up a medical career to pursue this. Have you come to a
 Well, actually, I don't know what it is, but I know that it is, and I have the evidence to prove that. You know, it still hasn't been explained to me, and I've gone to extremes to have it explained to me, and it cannot be denied. And when you really look at the whole picture, and of course, I'm sure many of your listeners know that there is a history to this. I found out. Certainly when I started lecturing with the book, especially with children. I mean, there is a chunk of history missing from our history books, and I hope with the book and now the documentary, because of my other work that I've done for so many years producing video and workbook curriculums, I also felt compelled to make a documentary.
 
 [01:37:22] Art Bell:  
-Once again, we're about done here, Dr. Lynne Kitei, and Dr. I wanted to give you one more opportunity because it's coming up. Well, is it actually tomorrow? It's on a Sunday.
+So once again, we're about done here, Dr. Lynne Kitei, and Dr. I wanted to give you one more opportunity because it's coming up. Well, is it actually tomorrow? It's on a Sunday.
 
 [01:37:34] Lynne Kitei:  
 Tomorrow, tomorrow we're celebrating the ninth anniversary of the Phoenix Lights night sighting event, the Arizona sighting event with our own internationally award-winning. By the way, I didn't even mention that we've been.
@@ -1598,7 +1598,7 @@ Well, the problem was, and as Peter will tell you, he's got a tremendous base da
 How many people did you run into that described something as dramatic as being so close that they could describe seams in the craft? Did you run into any of those people?
 
 [01:54:41] Michael Tanner:  
-Well, there were dozens of people as I was able to sort them out. And as little as 200 feet above the heads to a thousand feet, where the size of craft. And I think it was probably the same one that went over Stacey Rhodes and her family, where the craft was so low that beings were seen silhouetted in windows.
+Well, there were dozens of people as I was able to sort them out. And as little as 200 feet above the heads to a thousand feet, where the size of craft. And I think it was probably the same one that went over Stacey Rhodes and her family, where the craft was so low that beings were seen silhouetted in the windows.
 
 [01:55:04] Art Bell:  
 Beings in the windows.
