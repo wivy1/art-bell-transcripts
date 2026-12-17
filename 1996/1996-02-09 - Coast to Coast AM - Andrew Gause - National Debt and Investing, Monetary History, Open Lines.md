@@ -2447,10 +2447,10 @@ I'll do it, sir. Thank you. Well, maybe maybe not. If I were a bet man, other th
 Yes. Hello. Yes. I have a question.
 
 [02:27:24] Art Bell:  
-All
+All right.
 
 [02:27:24] Caller 31:  
-Right. I was watching. I was listening to your not your show, but the show right after yours in the morning, and they were talking about. Where
+I was watching. I was listening to your not your show, but the show right after yours in the morning, and they were talking about. Where
 
 [02:27:33] Art Bell:  
 Where are you, sir?
