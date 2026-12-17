@@ -9,7 +9,7 @@ From the high desert and the great American Southwest, I bid you all good evenin
 
 My webcam photo tonight, ladies and gentlemen, is very interesting. The webcam photo is of an area between Baker, California, and here in Pahrump. And of course, we took a ride-I don't know, a week or so ago-and to California. And on the way back, this is our desert. What you see in that photograph is water, and that water is perhaps two or three inches, maybe in places deeper. But it's miles and miles of water out there in the middle of the desert. What is usually a dry lake bed is not so dry. And when the winds come up, and believe me, they're about to. In fact, we have 45-mile-an-hour winds forecast for tomorrow, Monday. When the winds come up, that water can shift miles. It's an amazing, amazing thing out here in the middle of the desert. You've got to remember, I'm 20 miles or so from Death Valley, California, and so this is an unusual, very interesting part of our United States. And so there it is. That's two or three inches deep water that literally goes on for miles, and that's what's in my webcam tonight.
 
-And now I can't resist doing this. I'll keep it very, very short, but I am so proud of this I could squeak. This again is going to be a sort of a demo for amateur radio operators out there of this incredible new thing called ESSB. And being a ham, I've been experimenting, and I think those of you with good sharp ears are going to hear the difference big time. I added a recording of yet a further audio advance within the limitations described last week. So what you're going to hear is recorded a few hundreds of miles away, almost a thousand, in fact. And it's two different recordings. The second recording represents the big advance. I'll just give you a little pieces of it. Here's the standard 2.4 type sideband Donald Duck sounding audio that you hear that hams have always had. Here it is. No, that's the wrong. Get the right CD in there. That's my break music, Boom Boom Ba, which I love, by the way. I'm still complaining about that show dying. Anyway. Here's the first demo, 2.4. All right, this is W6OBB in Pahrump, Nevada, with a brief recording at standard bandwidth of 2.4. Hello, sounds pretty rough, huh? All right, now wait till you hear this. This is a yet further improved ESSB. Listen to this. J, W6OBB in Pahrump, Nevada, near Las Vegas, and we're doing a sound and audio check on some new software. Hello, test one two three four four three two one. The new 9000D is sitting here sparkling in front of me and working quite reasonably. All right, that's the new 9000. Yes, the new 9000D radio that I'm very privileged to be testing, and that was the audio coming from it, recorded at 3.6. So there you are. It's a giant advance, gigantic advance in amateur radio. Those of you curious about learning more, wanting to know more, go to the site `nu9n.com`. Nancy United NU9N - is it NU9N? How did I just get that screwed? `nu9n.com`. That's it. N Nancy United nine `Nancy.com`. And you can go to the MP3 pull-down menu and listen. And hear some stuff even better than I've done, but I'm getting there. And that was pretty good.
+And now I can't resist doing this. I'll keep it very, very short, but I am so proud of this I could squeak. This again is going to be a sort of a demo for amateur radio operators out there of this incredible new thing called ESSB. And being a ham, I've been experimenting, and I think those of you with good sharp ears are going to hear the difference big time. I added a recording of yet a further audio advance within the limitations described last week. So what you're going to hear is recorded a few hundreds of miles away, almost a thousand, in fact. And it's two different recordings. The second recording represents the big advance. I'll just give you a little pieces of it. Here's the standard 2.4 type sideband Donald Duck sounding audio that you hear that hams have always had. Here it is. No, that's the wrong. Get the right CD in there. That's my break music, Boom Boom Ba, which I love, by the way. I'm still complaining about that show dying. Anyway. Here's the first demo, 2.4. All right, this is W6OBB in Pahrump, Nevada, with a brief recording at standard bandwidth of 2.4. Hello. Sounds pretty rough, huh? All right, now wait till you hear this. This is a yet further improved ESSB. Listen to this. J, W6OBB in Pahrump, Nevada, near Las Vegas, and we're doing a sound and audio check on some new software. Hello, test one two three four four three two one. The new 9000D is sitting here sparkling in front of me and working quite reasonably. All right, that's the new 9000. Yes, the new 9000D radio that I'm very privileged to be testing, and that was the audio coming from it, recorded at 3.6. So there you are. It's a giant advance, gigantic advance in amateur radio. Those of you curious about learning more, wanting to know more, go to the site `nu9n.com`. Nancy United NU9N - is it NU9N? How did I just get that screwed? `nu9n.com`. That's it. N Nancy United Nine Nancy dot com. And you can go to the MP3 pull-down menu and listen. And hear some stuff even better than I've done, but I'm getting there. And that was pretty good.
 
 All right, let's look around the world a little bit, changing the tone from tough talk to friendship. President Bush and Vladimir Putin went out of their way to take a united stand on Middle East peace and terrorism Sunday. After sharp words in recent days about democratic backsliding and post-war Soviet domination, a smiling Putin even put Bush behind the wheel of his prized 1956 Volga, pristine white sedan, and let him take it for a spin around the grounds of his private compound, 25 miles west of Moscow. North Korea, it would seem, is considering exploding a nuclear device as a demonstration. They're now thought to have perhaps five, or even six, as many as five or six, nuclear weapons, and they may just let one of them off. And if they do, of course, that would be at least a partial ding-ding for Major Ed Dames. Whether it's used in anger or not, I guess would be subjective. I don't know when you set off a friendly nuclear device. An explosion of insurgent violence killed seven U.S. service members in Iraq over the weekend, even as the Shiite-dominated parliament approved four more Sunni Arabs to serve as government ministers. One of the four Sunnis rejected the post on the grounds of tokenism, tarnishing the Shiite premier's bid to include the disaffected minority believed to be driving Iraq's deadly insurgency. A deadly aircraft accident in Afghanistan, kind of a dumb thing in this case, said to be the result of asking for an exciting flight on an otherwise dull mission, demonstrating for visiting dignitaries how troops are sped into battle. So I guess they said, "Let's," you know, everything's kind of dull out there. Let's make this flight really exciting. And I guess that that's a little too much excitement.
 
@@ -21,7 +21,7 @@ The Army is bringing to the battlefield flexible plastic sheeting that, get this
 
 Well, you probably heard this headline last week. I would imagine. What a story! Four-month-old pup survives after its ears, eyes are all glued shut. Glued shut. Brittany Garcia heard her four-month-old puppy howling with pain, ran to its aid. What she discovered, astonished Des Moines police, angered the veterinarian who has cared for the dog. Dog is named Precious. This occurred last Sunday. Someone used a strong, fast-drying glue in an attempt to seal shut the puppy's mouth, nose, eyes, and other body parts. The veterinarian said it just dumbfounds you to hear about it, but it's even more shocking to see it. Precious is a Papillon-poodle mix. Garcia said she heard the dog yelping outside her home near Grandview Municipal Golf Course on the city's northeast side. She said he started to scream when I touched his ears, and I thought, what is this? She rubbed a moist towel across the puppy's eyes, and they slowly began to open. Moisture, you see, around the mouth and nose prevented the glue from sealing tightly in those areas. Using medication and general anesthesia to dull the pain, the glue was removed from the ears, eyes, and other parts of Precious's body. He said, when he paused to take a break, Precious would offer an appreciative lick. Luckily, the puppy's doing great. We managed to revive most of it. It's amazing what people will do. I think there is a, if there is a hell, then there's a very special little place in hell for people who would do that to animals. Very special place. I can only imagine what it would be like. Un- absolutely unbelievable to me.
 
-All right, we are going to take some calls now and sort of do open lines and anything you would like to talk about between now and the top of the hour. And once again, at the top of the hour, we're really going to have quite a time of it. I'm. This is a topic that. Well, for example, most of you I think commute. You drive a car certainly, and you've been buying gas lately, and you know what the price of gas is like. It's up and way out of sight. I mean, it's ridiculous. I saw today CNN Headline News was touting a big two-cent drop in gas prices nationally. Isn't that great? Two cents. We go up ten or twenty cents, and then they back off two cents, and we collectively go, "Whew! Boy, that's better." Two cents, and we forget about the eighteen still left that you know, and then it goes up another twenty cents, and we then it drops two or three cents. And I think that is the strategy of the oil companies, frankly. Ridiculous raise in prices followed by two or three cents to make us all feel better. Anyway, we'll talk about oil tonight. Wildcard line, you're on the air. Hi.
+All right, we are going to take some calls now and sort of do open lines and anything you would like to talk about between now and the top of the hour. And once again, at the top of the hour, we're really going to have quite a time of it. I'm. This is a topic that. Well, for example, most of you I think commute. You drive a car certainly, and you've been buying gas lately, and you know what the price of gas is like. It's up and way out of sight. I mean, it's ridiculous. I saw today CNN Headline News was touting a big two-cent drop in gas prices nationally. Isn't that great? 2¢. We go up 10¢ or 20¢, and then they back off 2¢, and we collectively go, "Whew! Boy, that's better." 2¢, and we forget about the 18 still left that you know, and then it goes up another 20¢, and we - then it drops 2¢ or 3¢. And I think that is the strategy of the oil companies, frankly. Ridiculous raise in prices followed by 2¢ or 3¢ to make us all feel better. Anyway, we'll talk about oil tonight. Wildcard line, you're on the air. Hi.
 
 [00:18:40] Caller 1:  
 Hello, Art. How are you this evening?
@@ -66,10 +66,10 @@ Get it in writing with the After Dark newsletter. Subscribe by calling 1-888-727
 All right, everybody, listen very closely. Our telephone numbers on the weekend are just a little bit different than during the week. So, if you want to get through, here's the way you do it:
 
 [00:23:22] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:24:04] Art Bell:  
-Hope everybody enjoyed the replay last night, by the way, which we had to do because we had promised of the Amityville Horror. There were lots-the real story of the Amityville Horror-right back with all of you. And now our leap into the gene pool. First-time caller line, you're on the air. Hello.
+Hope everybody enjoyed the replay last night, by the way, which we had to do because we had promised of the Amityville Horror. George Lutz - the real story of the Amityville Horror. We'll be right back with all of you. And now our leap into the gene pool. First-time caller line, you're on the air. Hello.
 
 [00:24:40] Caller 2 (Pete):  
 Hi, my name's Pete in San Francisco.
@@ -78,7 +78,7 @@ Hi, my name's Pete in San Francisco.
 Yes.
 
 [00:24:43] Caller 2 (Pete):  
-And I heard on Democracy Now!, they reported that the oil companies, like I guess ExxonMobil, I'm not sure, but they were 44 percent profit in the past-
+And I heard on Democracy Now!, they reported that the oil companies, like I guess ExxonMobil, I'm not sure, but they were 44% profit in the past-
 
 [00:24:52] Art Bell:  
 A 44 percent profit.
@@ -105,7 +105,7 @@ Yes. Well, as I mentioned toward the bottom of the hour, sir, what they do is th
 That's right. They're going to level it out at $2.39 a gallon. I heard. And-
 
 [00:25:52] Art Bell:  
-I drove as I mentioned. I drove down to L.A. and went through Baker, California. The price of premium in Baker was $3.19 when I came through.
+I drove - as I mentioned, I drove down to L.A. and went through Baker, California. The price of premium in Baker was $3.19 when I came through.
 
 [00:26:01] Caller 2 (Pete):  
 Oh man! Yeah, they really got us. You know, the patents on these lesser energy, environmentally, you know, better sound things should be more mandatory in our society rather than you know what's going on here?
@@ -297,7 +297,7 @@ Yes, well, that fits right in.
 Yeah, but anyway, I'm talking about what I was going to tell you about is I just heard on Drudge that the government has just put out these little planes and they've got remote control cameras, and now they can spy into everybody's house.
 
 [00:32:18] Art Bell:  
-Oh,
+Oh.
 
 [00:32:19] Caller 5:  
 This is going.
@@ -390,7 +390,7 @@ Oh, this is wonderful. This is Mike. I'm an over-the-road truck driver listening
 Yes, nevertheless, here you are.
 
 [00:37:28] Caller 7 (Mike):  
-Oh, this happened to me a few years ago. I'm a- I was laying in my sleeper in my truck, and I seen a bright, white light in front of the curtain. You know, in the over the road truck, you have the curtain that separates the front, the back of the truck.
+Oh, this happened to me a few years ago. I'm a- I was laying in my sleeper in my truck, and I seen a bright, white light in front of the curtain. You know, in the over-the-road truck, you have the curtain that separates the front from the back of the truck.
 
 [00:37:43] Art Bell:  
 Sure.
@@ -402,7 +402,7 @@ And I opened the curtain, and this was my ex-wife. We had been divorced for seve
 Jesus! Jesus! Make my ex-wife be gone.
 
 [00:38:31] Caller 7 (Mike):  
-I know it sounds crazy, but
+I know it sounds crazy, but -
 
 [00:38:33] Art Bell:  
 Did it work?
@@ -444,7 +444,7 @@ Yes, and in light of your guest next hour, I wanted to ask you about a couple of
 Okay.
 
 [00:39:28] Caller 8 (Jim):  
-That is, one was a device called a Hydristor. Was an interview you had last fall.
+That is, one was a device called a Hydristor. It was an interview you had last fall.
 
 [00:39:34] Art Bell:  
 Oh, yes.
@@ -456,19 +456,19 @@ And it certainly seemed interesting. And another seemed was a little bit more wi
 I shouldn't laugh, but I don't know about that.
 
 [00:39:57] Caller 8 (Jim):  
-I well, I don't know either. And
+I - well, I don't know either. And -
 
 [00:39:59] Art Bell:  
 If I thought putting a sticker on my gas tank would get better mileage, boy, I'd be plastered.
 
 [00:40:05] Caller 8 (Jim):  
-And yep, and it's actually for just that reason that I wanted to ask about these things because
+And yep, and it's actually for just that reason that I wanted to ask about these things because -
 
 [00:40:11] Art Bell:  
 Maybe you got to put smiley faces on there, you know, smiley faces for better mileage.
 
 [00:40:18] Caller 8 (Jim):  
-I guess my thought was have these. Is there any follow up on that, and have these things been either confirmed or challenged by either people in your world, or the Coast audience, or
+I guess my thought was, have these - is there any follow-up on that, and have these things been either confirmed or challenged by either people in your world, or the Coast audience, or -
 
 [00:40:31] Art Bell:  
 All right. I will hereby challenge the stickers. Without any further investigation, I hereby challenge the sticker idea. Much as it might be a nice thing to do, if you're going to try it, I recommend smiley faces for good mileage. East of the Rockies, you're on the air. Hello.
@@ -492,7 +492,7 @@ Oh my God! I can't believe I got through.
 Huh? You have. You have.
 
 [00:40:56] Caller 9:  
-I was hoping to do before the hour ended, just so I know you're going to another guest.
+I was hoping to do it before the hour ended, just so I know you're going to another guest.
 
 [00:40:59] Art Bell:  
 Yes.
@@ -540,7 +540,7 @@ I would guess that I wouldn't have a guess on that. I would imagine what they're
 All right, sir. I appreciate the call. I don't know. Thought a lot about that. If there are ETs, what are their motives? Benign or malignant? And I think the odds are just about an even call for either one. They may not be the fuzzy little creatures depicted in Close Encounters of the Third Kind. In fact, they may be quite malignant. We don't know that. From the High Desert in the middle of the night, where we do our best work, this is Coast to Coast AM.
 
 [00:44:58] Ross Mitchell:  
-Wanna take a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:39] Art Bell:  
 It is. You may recall a short time ago on this very program, I read an article called "The Long Emergency." It was quite a long article, and I, you know, from Rolling Stone by James Howard Kunstler, and I read the whole thing, or just very nearly the whole thing. Well, it's magic tonight. James Howard Kunstler is my guest. James Howard Kunstler graduated from the State University of New York, Brockport campus. He worked as a reporter and feature writer for a number of newspapers, and finally, as a staff writer for Rolling Stone magazine. He's lectured at Harvard, Yale, Columbia, Dartmouth, Cornell, MIT, RPI, University of Virginia, many other colleges. Has appeared before many professional organizations such as the AIA and the APA, the National Trust for Historic Preservation. Mr. Kunstler also is the author of several books and regular contributor to the New York Times Sunday Magazine and op-ed page, where he's written on environmental and economic issues. His latest book, The Long Emergency, describes the changes that American society faces in the 21st century. We're actually starting through those changes right now. In a moment, James Howard Kunstler. Oh, I forgot to put up that photograph. I'll do that actually as I'm speaking with James Howard Kunstler, and he is here right now. Welcome to the program.
@@ -624,7 +624,7 @@ So it harks back to the Jiminy Cricket syndrome, as I call it.
 All will be well. All right. Well, that's one myth down the drain. Another said frequently is that American oil wells are capped, and most of them are capped because of the price of oil. And when it when the time comes right, we will uncap them and have all the oil we need. What say you?
 
 [00:56:31] James Howard Kunstler:  
-Well, what I say is that a lot of these oils, which are in the older producing areas in Texas, Oklahoma, and California, you know, places that have been pumped for you know going on eighty, a hundred years, these wells were capped because they were producing so poorly, and they probably do have some oil left. And there is belief that if you go back in there with new technology like horizontal drilling and bottle brush drilling, that you will extract enough oil to make it worthwhile. That said, you know it doesn't mean that the fields will not then deplete entirely, or that the oil that comes out won't be you know a tremendous amount. It'll just be a bit, and there are all kinds of bottom feeders in the oil industry who can make a living extracting small amounts of oil from played out wells.
+Well, what I say is that a lot of these oils, which are in the older producing areas in Texas, Oklahoma, and California, you know, places that have been pumped for you know going on 80, 100 years, these wells were capped because they were producing so poorly, and they probably do have some oil left. And there is belief that if you go back in there with new technology like horizontal drilling and bottle brush drilling, that you will extract enough oil to make it worthwhile. That said, you know it doesn't mean that the fields will not then deplete entirely, or that the oil that comes out won't be you know a tremendous amount. It'll just be a bit, and there are all kinds of bottom feeders in the oil industry who can make a living extracting small amounts of oil from played out wells.
 
 [00:57:34] Art Bell:  
 But that's not going to fill the giant coffers and the requirements that we have.
@@ -642,7 +642,7 @@ Forget about it.
 So that one's down the drain. There's not that much oil there. What about Alaska? Now we've got one field. I wonder how much oil is left there. And of course, we're getting ready to go over to ANWR. What are the expectations there?
 
 [00:58:00] James Howard Kunstler:  
-Well, the North Slope, which we began drilling very heavily in the 1970s and '80s, was a great productive field, and it was one of the world's last great discoveries. And it is now officially past peak and in depletion, and is producing, you know, fractionally, a few percentage points less every year, and will continue to until it is finally depleted. So you know it had a good run of about 30 years, which is about you know normal. It's about what the geologists expect. That would be Prudhoe Bay and the fields associated with it. It came online around the same time as the North Sea over in England and Scotland and Norway. And the discovery of those two gigantic fields were two of the really last significant oil producing regions that were ever found in the world. And they pretty much did save our situation back in the early 1980s. And they allowed us to sort of go back into our sleepwalking mode for the next fifteen twenty years.
+Well, the North Slope, which we began drilling very heavily in the 1970s and '80s, was a great productive field, and it was one of the world's last great discoveries. And it is now officially past peak and in depletion, and is producing, you know, fractionally, a few percentage points less every year, and will continue to until it is finally depleted. So you know it had a good run of about 30 years, which is about you know normal. It's about what the geologists expect. That would be Prudhoe Bay and the fields associated with it. It came online around the same time as the North Sea over in England and Scotland and Norway. And the discovery of those two gigantic fields were two of the really last significant oil producing regions that were ever found in the world. And they pretty much did save our situation back in the early 1980s. And they allowed us to sort of go back into our sleepwalking mode for the next 15, 20 years.
 
 [00:59:24] Art Bell:  
 Boy, do we ever do that too? I mean, we had the '70s oil problem, big cars sort of went away. We retooled, the Japanese got rich with the small cars, and then as soon as we got cheap oil again, it's like we forgot it ever happened. Went right back now with the SUVs and all the rest of it.
@@ -678,10 +678,10 @@ And this is pretty much what we're going to be seeing in the months and years ah
 And I think the important thing for Americans to understand is it's not just the price of energy; it's how the price of energy affects the entire economy, since everything we get is delivered through the use of energy, right?
 
 [01:01:42] James Howard Kunstler:  
-Or made,
+Or made.
 
 [01:01:42] Art Bell:  
-Or made, Yes.
+Or made, yes.
 
 [01:01:44] James Howard Kunstler:  
 Or even created.
@@ -702,10 +702,10 @@ It's always hard to call, and the conventional wisdom is you see it in the rearv
 All right. So we see something in the rearview mirror. We're not exactly sure what it is yet, but there is an image in the rearview mirror, and it may be peak oil. James, hold on a sec. We're at the bottom of the hour. We'll be right back. Now, what does this mean? Well, it means everything for us. I mean, everything. Our whole economy. Everything you know, everything you do, is powered one way or the other. And maybe the power is almost gone. We'll be back.
 
 [01:07:05] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:07:47] Art Bell:  
-The Long Emergency, the title of James Kunstler's book, has begun. We're actually in the middle of the long emergency right now. After all, these are emergency measures we're involved in right now, aren't they? We'll be right back. The picture I promised is indeed there. I cropped it while I was talking with James, and actually sent it up. And if you look carefully, you'll see regular at $2.99, or is it yeah, $2.99? What unleaded at $3.09, supreme or premium at $3.19? Well, unusual. It's in the desert, of course, so it's a little higher. But those were the prices about a week ago. Now it's a big prices, really big prices. What percentage of oil, James, do we import right now?
+The Long Emergency, the title of James Kunstler's book, has begun. We're actually in the middle of the long emergency right now. After all, these are emergency measures we're involved in right now, aren't they? We'll be right back. The picture I promised is indeed there. I cropped it while I was talking with James, and actually sent it up. And if you look carefully, you'll see regular at $2.99, or is it - yeah, $2.99. What, unleaded at $3.09, supreme or premium at $3.19? Well, unusual. It's in the desert, of course, so it's a little higher. But those were the prices about a week ago. Now, those are big prices, really big prices. What percentage of oil, James, do we import right now?
 
 [01:08:48] James Howard Kunstler:  
 About two thirds, maybe even closer to three quarters.
@@ -717,7 +717,7 @@ Wow.
 We use about 20 million barrels a day, and that means every five days we use 100 million barrels a day.
 
 [01:09:03] Art Bell:  
-Every five days,
+Every five days.
 
 [01:09:04] Art Bell:  
 And two-thirds or better imported.
@@ -729,13 +729,13 @@ Yeah, we use about every 50 days. We use 1,000 million barrels. That's a billion
 A billion barrels.
 
 [01:09:17] James Howard Kunstler:  
-And every 350 days, we use 7 billion barrels of oil. The United States has remaining about 28 billion barrels of crude, of conventional crude oil, and so if you do the math, you'll see that we don't have a whole lot based on the fact that we use about 7 billion barrels a year. There's about 28 billion in the ground
+And every 350 days, we use 7 billion barrels of oil. The United States has remaining about 28 billion barrels of crude, of conventional crude oil, and so if you do the math, you'll see that we don't have a whole lot based on the fact that we use about 7 billion barrels a year. There's about 28 billion in the ground.
 
 [01:09:43] Art Bell:  
 Worldwide. I wonder what percentage come from people that hate us.
 
 [01:09:48] James Howard Kunstler:  
-Well, you know, I think about twenty percent comes from Saudi Arabia, and a lot of the other. We get a lot of our oil in the United States from still from Venezuela, despite the fact that we've tried to kill Hugo Chavez a couple of times, and he hates us. You know, the old saying is that oil is fungible, meaning that you know, oil produced in Nigeria finds its way into markets all over the place. And I think that that's true to a certain extent.
+Well, you know, I think about 20% comes from Saudi Arabia, and a lot of the other. We get a lot of our oil in the United States from still from Venezuela, despite the fact that we've tried to kill Hugo Chavez a couple of times, and he hates us. You know, the old saying is that oil is fungible, meaning that you know, oil produced in Nigeria finds its way into markets all over the place. And I think that that's true to a certain extent.
 
 [01:10:27] Art Bell:  
 It's a world oil market, right?
@@ -771,7 +771,7 @@ Well, that's true.
 Yeah.
 
 [01:13:37] James Howard Kunstler:  
-And so back then they, you know, they decided that it was in their interest to do this, and they've just been sort of sleepwalking through the car industry the same way that the public's been sleepwalking through the last ten years of American life.
+And so back then they, you know, they decided that it was in their interest to do this, and they've just been sort of sleepwalking through the car industry the same way that the public's been sleepwalking through the last 10 years of American life.
 
 [01:13:57] Art Bell:  
 What was the Iraq War about?
@@ -873,7 +873,7 @@ Well, they did pass Japan last year as the world's second largest consumer.
 Yes.
 
 [01:22:42] James Howard Kunstler:  
-Of oil. They don't have that much of their own. They have, I think, slightly less than we do, and they are cranking up this enormous oil based economy. I tend to refer to it as the last great industrial economy. They've started relatively late. You know, a lot of people regard China as the coming great giant dragon of the 21st century, and I have reservations about that. Are a nation for all their current power, and the great leaps that they've made in the last twenty, thirty years in cranking up their economy. They are a society which is afflicted by tremendous ecological problems, by orders of magnitude greater than anything we have here or can imagine.
+Of oil. They don't have that much of their own. They have, I think, slightly less than we do, and they are cranking up this enormous oil based economy. I tend to refer to it as the last great industrial economy. They've started relatively late. You know, a lot of people regard China as the coming great giant dragon of the 21st century, and I have reservations about that. Are a nation for all their current power, and the great leaps that they've made in the last 20, 30 years in cranking up their economy. They are a society which is afflicted by tremendous ecological problems, by orders of magnitude greater than anything we have here or can imagine.
 
 [01:23:38] Art Bell:  
 Right.
@@ -903,7 +903,7 @@ Yeah. Well, it also brings us back to this question of the United States, and re
 James, hold it right there. We're at the top of the hour. James Howard Kunstler is our guest. We're talking about the book and his article in Rolling Stone, "The Long Emergency" from the High Desert in the midst of the night. I'm Art Bell. Stay right where you are, because we don't even need a fortune teller to tell you your future.
 
 [01:28:44] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:29:26] Art Bell:  
 It's all for all of us, the sleepwalkers, and we really do sleepwalk through an awful lot of things, don't we? Right now, we're sleeping, sleepwalking right through this whole energy crisis, and we're about to hit a wall.
@@ -912,10 +912,10 @@ It's all for all of us, the sleepwalkers, and we really do sleepwalk through an 
 To talk with Art Bell,
 
 [01:29:41] Art Bell:  
-Yes,
+Yes.
 
 [01:29:41] Ross Mitchell:  
-Call the Wild Card Line at area code.
+Call the Wildcard line at area code -
 
 [01:29:44] Art Bell:  
 Yes, yes, yes. Thank you. We've had that already. Instead, this. The Long Emergency, a book by James Howard Kunstler, who is my guest right now. That Long Emergency being just about to begin. James, China. Before we leave the subject of China, how likely is it? As you pointed out, they have a massive number of nuclear weapons, fully capable of really putting us in a mess if it got down to that. How likely is it that, as the pinch gets really severe, we could end up in a conflict with China?
@@ -987,13 +987,13 @@ Well, because it depends utterly on cheap and reliable supply on reliable suppli
 And the people who have commuted from suburbia into the city eventually will no longer be able to afford to do so. Is that it?
 
 [01:37:53] James Howard Kunstler:  
-Well, that is going to be part of the picture. You know, we also have the problem that the dirty secret of the American economy for the last twenty, thirty years is that it has come to be based mainly on the creation of ever more suburbia, and the furnishing of it, and the accessorizing of it, and the servicing of it, and if you subtract all of that, you know the home building and the tanning huts and the burger barns and the strip mall building and the automobiles and you know motoring around continually, and you subtract all that activity and motion from the American economy, there isn't a whole lot left besides open heart surgery and hair cutting. And so, you know, people ask me why does the American leadership seem so clueless about this issue? Why aren't they preparing the American public for this post-cheap-oil future?
+Well, that is going to be part of the picture. You know, we also have the problem that the dirty secret of the American economy for the last 20, 30 years is that it has come to be based mainly on the creation of ever more suburbia, and the furnishing of it, and the accessorizing of it, and the servicing of it, and if you subtract all of that, you know the home building and the tanning huts and the burger barns and the strip mall building and the automobiles and you know motoring around continually, and you subtract all that activity and motion from the American economy, there isn't a whole lot left besides open heart surgery and hair cutting. And so, you know, people ask me why does the American leadership seem so clueless about this issue? Why aren't they preparing the American public for this post-cheap-oil future?
 
 [01:39:00] Art Bell:  
 How would they do that?
 
 [01:39:01] James Howard Kunstler:  
-Well, here is the problem. Well, first, let me answer my own question, my own rhetorical question. The reason that we're being so poorly prepared is that nobody wants to touch this issue about what the American economy really is, and the fact that it's utterly dependent on this chain of suburban activities, the building of ever more tract houses, you know, the building of ever more strip malls and big box stores, and sooner or later, we're going to bump up against some very uncomfortable limits. We already are. One of them is that the middle class in America has been struggling for a while to keep their incomes up, keep their wages up. In fact, it's been a losing battle, and a great deal of the retail action for the last ten years has simply been people giving their credit cards a workout, and we know where that leads.
+Well, here is the problem. Well, first, let me answer my own question, my own rhetorical question. The reason that we're being so poorly prepared is that nobody wants to touch this issue about what the American economy really is, and the fact that it's utterly dependent on this chain of suburban activities, the building of ever more tract houses, you know, the building of ever more strip malls and big box stores, and sooner or later, we're going to bump up against some very uncomfortable limits. We already are. One of them is that the middle class in America has been struggling for a while to keep their incomes up, keep their wages up. In fact, it's been a losing battle, and a great deal of the retail action for the last 10 years has simply been people giving their credit cards a workout, and we know where that leads.
 
 [01:39:59] Art Bell:  
 Yes.
@@ -1020,10 +1020,10 @@ Other options, like what?
 Well, for one thing, we may not. You know, big cities are going to be in as much trouble as suburbia, especially the biggest ones, places like Chicago, New York, L.A., New York and Chicago, especially being overburdened with exactly the kinds of skyscrapers and large buildings that we're going to have trouble with in a post-cheap energy economy. But getting back to my point, you have to look, for example, to the problems that we will encounter in agriculture when the cheap oil economy starts to falter.
 
 [01:41:50] Art Bell:  
-Okay,
+Okay.
 
 [01:41:51] James Howard Kunstler:  
-You know, we produce all the food for our nation, in essence, by pouring oil on the soils of the Midwest and pouring fertilizers made out of natural gas on the soils of the Midwest, and so we have this agriculture, you know, based on large corporate entities producing Cheese Doodles and Pepsi-Cola for the American diet, and that is not something that is going to continue for very long, and we are going to get in severe trouble with food production. The upshot of it all is that probably within the next twenty years we're going to have to be producing a lot more of our food locally, and in a different way, in a smaller scale, probably using a lot more human labor, and I think there will be a lot of turbulent movement of people away from suburbia and even away from our largest cities.
+You know, we produce all the food for our nation, in essence, by pouring oil on the soils of the Midwest and pouring fertilizers made out of natural gas on the soils of the Midwest, and so we have this agriculture, you know, based on large corporate entities producing Cheese Doodles and Pepsi-Cola for the American diet, and that is not something that is going to continue for very long, and we are going to get in severe trouble with food production. The upshot of it all is that probably within the next 20 years we're going to have to be producing a lot more of our food locally, and in a different way, in a smaller scale, probably using a lot more human labor, and I think there will be a lot of turbulent movement of people away from suburbia and even away from our largest cities.
 
 [01:42:52] Art Bell:  
 And all of this, you think, is driven by the coming energy shortage?
@@ -1050,10 +1050,10 @@ How quickly, James? Can you give the American people some idea of how soon it wi
 Well, in my opinion, we will be seeing a lot of pressure on our way of life within the next 36 months, and I think we will be seeing a lot of turbulence within the end of the decade that we're in now.
 
 [01:45:07] Art Bell:  
-Very soon is your
+Very soon, isn't it?
 
 [01:45:08] James Howard Kunstler:  
-Yeah. We'll see a lot of economic turbulence, a lot of population movement, a lot of jobs and industries changing and withering. I think national chain retail, Walmart and Target, etc., will be on the ropes within the next ten years, and we're going to see American society being compelled to reorganize itself, and it's going to be very painful, and we're going to see a certain amount of hardship. There will be a lot of economic losers created by this process.
+Yeah. We'll see a lot of economic turbulence, a lot of population movement, a lot of jobs and industries changing and withering. I think national chain retail, Walmart and Target, etc., will be on the ropes within the next 10 years, and we're going to see American society being compelled to reorganize itself, and it's going to be very painful, and we're going to see a certain amount of hardship. There will be a lot of economic losers created by this process.
 
 [01:45:51] Art Bell:  
 Does it become not reasonable any longer at some point in this emergency to be importing things from China and from other parts of the world?
@@ -1077,7 +1077,7 @@ The aviation industry is on its knees, and things really haven't even gotten tha
 That's a good point. Hold it right there. No question about what the airlines are going through. Ask anybody who works for the airlines; they really are in trouble. From the high desert, in the middle of the night, where we consider things as serious as this. You're listening to Coast to Coast AM. I'm Art Bell.
 
 [01:50:52] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:51:33] Art Bell:  
 Always follow the money, right? That's a hard and fast rule. So when you look at the oil companies, James made an awfully good point that they are not looking for new oil, particularly not investing money in that area, but instead of buying back their own stock and divesting and looking at other things, there's a very, very serious reason for that. Think about it. James Howard Kunstler writes in a very blunt, in-your-face fashion, telling you what's about to happen, what is happening with regard to energy and our economy. And it seems to me, James, that in every even biggest disasters. There are winners and losers, so there are going to be areas that will do and people that will do better than others during this long emergency. Can you pick out any of the winners or good places to be?
@@ -1086,7 +1086,7 @@ Always follow the money, right? That's a hard and fast rule. So when you look at
 Well, this is a kind of fascinating aspect in reflecting on where we're going and what's going to happen with us. And you know, of course, I don't pretend to have a crystal ball, but I think that there are some predictions that you can make. They're already pretty clear. This period I call the long emergency will be one of economic hardship, political turbulence, and some parts of the United States are going to do better than others. I'm rather pessimistic about the Southwest.
 
 [01:53:16] Art Bell:  
-Yes, I read that
+Yes, I read that.
 
 [01:53:17] James Howard Kunstler:  
 Phoenix, you know, Las Vegas, which you apparently live near.
@@ -1095,10 +1095,10 @@ Phoenix, you know, Las Vegas, which you apparently live near.
 Yeah, that's right.
 
 [01:53:22] James Howard Kunstler:  
-The excitement will be over in Las Vegas. These Tucson, these places are going to have really severe problems on top of the energy problems they face.
+The excitement will be over in Las Vegas. These - Tucson, these places are going to have really severe problems on top of the energy problems they face.
 
 [01:53:36] Art Bell:  
-You know, because of
+You know, because of -
 
 [01:53:38] James Howard Kunstler:  
 Well, first of all, you're going to have severe problems with water. You're already bumping up against those problems, especially in the Las Vegas area.
@@ -1110,7 +1110,7 @@ That's quite right.
 And they're only going to be exacerbated by the problems that you have with petroleum and natural gas. It's hard to you know, people think about, you know, cheap air conditioning in Phoenix. Phoenix is virtually unlivable without some kind of air conditioning relief. You get a hundred days a year with three digit temperatures.
 
 [01:54:17] Art Bell:  
-Correct,
+Correct.
 
 [01:54:18] James Howard Kunstler:  
 And it's really hard to take. And air conditioning has made it possible, not just air conditioning, but cheap air conditioning that most people can afford at some level.
@@ -1134,7 +1134,7 @@ All right, then let's talk.
 And so it leads to a consideration of what actually might happen, and I think what you'll see is that some of these systems of solar, wind power, hydropower-you know, there are more esoteric ones even-I think that some of them will be used on a very local basis, perhaps even on a household basis. But we're not going to just plug and play the equipment that we're now using. You know, we're not going to run the interstate highway system on biodiesel. I've been having a correspondence with biodiesel enthusiasts by email for the last ten days.
 
 [01:56:48] Art Bell:  
-Yes,
+Yes.
 
 [01:56:49] James Howard Kunstler:  
 And you know, there- I'm rather amazed at the things that they don't think about.
@@ -1164,7 +1164,7 @@ Well, not in totality, certainly, but it can help, right?
 I wonder if we're going to be able to do it at all. This is the point I'm making: is that I think we're vastly underestimating the amount of cropland we're going to have to dedicate, not only to growing food for human beings, but in addition, growing feed for working animals, which requires tremendous amount of dedicated crop land and acreage, and you know the biodiesel people have this kind of weird suburban view of things. It's a kind of a gee-whiz. You know, here I am sitting in front of my computer, having fun making algorithms and looking at the screen, but I'm not really thinking of the real world out there. And the real world is we're going to need a lot more acreage for growing food for humans and for animals. And I'm not convinced at all that there's going to be much land that we can devote to growing biomass for these biofuels.
 
 [01:59:07] Art Bell:  
-Okay,
+Okay.
 
 [01:59:08] James Howard Kunstler:  
 I think it's a chimerical kind of pursuit, a quixotic, excuse me, a quixotic pursuit.
@@ -1206,7 +1206,7 @@ It's true.
 We're just out of the habit. It's not that, you know, it's not that it's such a terrible thing. It's just that we're not used to it. The fact of the matter is, we're not going to be able to continue living the way we're living anyway. So we're going to have to do this whether we do like it or not. I think the nut of the problem we're talking about is why haven't we started talking about it? Why didn't you know? I happen to not be a Bush voter. I happen to have been a registered Democrat, although not a happy one.
 
 [02:04:17] Art Bell:  
-Okay,
+Okay.
 
 [02:04:18] James Howard Kunstler:  
 You know, John Kerry didn't say a word about restoring passenger railroad service.
@@ -1227,10 +1227,10 @@ I would start with that because it's such an easily doable thing, and it would d
 Okay. What else would you do if you had the power? I mean, what should we be doing?
 
 [02:04:54] James Howard Kunstler:  
-We should be doing everything possible to get rid of the incentives to continue to build more suburban sprawl, because everything that we put in the ground now is going to have a tragic outcome. Every housing development that is getting started now. Every new strip mall that goes in is going to be just one more dysfunctional entity in you know three or five or ten years, and is going to be a tremendous liability for American civilization.
+We should be doing everything possible to get rid of the incentives to continue to build more suburban sprawl, because everything that we put in the ground now is going to have a tragic outcome. Every housing development that is getting started now. Every new strip mall that goes in is going to be just one more dysfunctional entity in you know 3 or 5 or 10 years, and is going to be a tremendous liability for American civilization.
 
 [02:05:32] Art Bell:  
-Well,
+Well.
 
 [02:05:32] James Howard Kunstler:  
 You're going to be-
@@ -1245,7 +1245,7 @@ Yeah, yeah, there is. It's going to be hard to nobody is going to get off easy i
 Why?
 
 [02:06:06] James Howard Kunstler:  
-Well, I think what you'll see in the Sun Belt is that it will suffer in proportion exactly to the degree that it benefited from the last thirty years of the final cheap oil fiesta that we've been enjoying.
+Well, I think what you'll see in the Sun Belt is that it will suffer in proportion exactly to the degree that it benefited from the last 30 years of the final cheap oil fiesta that we've been enjoying.
 
 [02:06:22] Art Bell:  
 All right, but the Northeast doesn't get off the hook. I mean, why?
@@ -1281,13 +1281,13 @@ Well, I think we'll just see, for starters, a lot of conflict in the South betwe
 So we're going to have to rip up the concrete and plant crops.
 
 [02:09:48] James Howard Kunstler:  
-Well, I don't know that we're going to be able to rip up a whole lot of asphalt. We're going to have to work around what we got. The subdivision practices of the last fifty years have been very destructive, ruinously destructive of the integrity of the landscape. So that you know, in many places, you've actually destroyed the ability of the land to be used in a coherent, integral way for farm production.
+Well, I don't know that we're going to be able to rip up a whole lot of asphalt. We're going to have to work around what we got. The subdivision practices of the last 50 years have been very destructive, ruinously destructive of the integrity of the landscape. So that you know, in many places, you've actually destroyed the ability of the land to be used in a coherent, integral way for farm production.
 
 [02:10:18] Art Bell:  
 How can it be this serious, this close? I mean, you talked about three years. This serious and this close, and our leaders not yet jumping all over it. That answer, James. We're at the top of the hour. James Howard Kunstler, author of The Long Emergency. If you don't believe what you're hearing, then you might want to read the book because it's carefully annotated. And you know, all these things are like numbers you can add up, and the conclusions appear inescapable. Maybe there's something I'm missing, some zero point wondrous invention that'll save us, but I haven't seen it yet. Have you? I'm Art Bell.
 
 [02:12:51] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:13:33] Art Bell:  
 The book is The Long Emergency by James Howard Kunstler, and in a moment, I'm going to ask him. I wonder how it goes saying things, you know, telling the American, the world, things that it doesn't want to hear. Usually, in such situations, the messenger is not treated well at all. I'd like to remind my audience that a very great deal of the information I use, and incidentally, that relates to the long emergency. The article sent to me that I ended up reading. A lot of these things, most of them, I use on the show are sent to me. So, if you have something of great interest, an article or anything at all, really, I'm available on the internet, of course. `artbell@mindspring.com` or `artbell@aol.com`. That's A R T B E L L at `mindspring.com` or `aol.com`. Now, James, generally, when somebody like yourself writes something like you've written, you know, you're telling people things they really, really don't want to hear. As you point out, we're sleepwalking through this, and they don't want to hear the kinds of things you've said tonight. So, how's it gone down? I mean, the messenger is usually shot in situations like this.
@@ -1314,7 +1314,7 @@ Wise Fool, really?
 It was an equivocal review, and what he said in a nutshell was: these ideas that Kunstler is retailing seem pretty far out, and I'm not sure whether we can believe him or not. But they also seem maybe kind of plausible, and maybe we ought to take them seriously. So he really didn't know which way to go. Finally, and I imagine there'll be a lot more of that. But as I said earlier, you know, I'm allergic to conspiracy theories. I just I think people generally overplay them, and I don't think that there will be any you know conspiracy to keep this information away from the public.
 
 [02:17:25] Art Bell:  
-Unless it's by the unless it's by the public themselves in just not wanting to hear it.
+Unless it's by the public themselves in just not wanting to hear it.
 
 [02:17:30] James Howard Kunstler:  
 I hold the public very much accountable for their own predicament. The public wanted to build this suburban drive-in utopia for themselves, and they've gotten exactly what they wanted. You know, I see this a lot in the struggles that have occurred over Walmart over the last twenty years because I've been you know often brought into various communities to help some battle against a Walmart here and there. And the fact of the matter is there's always some sizable faction of the local population that wants the Walmart very badly. Now, in my opinion, they're often making a choice that goes very much against the self-interest of their community, because the Walmart will come in and, in effect, destroy their local economy. And it's happened time and time and time again, and we've all seen it. And yet, Americans have not been able to make the connection that you know that there's a reason why it's important to have a local class of people engaged in retail and wholesale and these fine networks of economic interdependency, and why they matter to a locality. Americans have basically sold themselves down the river to save $9 on a hair dryer, and they've done it time and time and time again. So, our own behavior collectively has been somewhat foolish over the last, you know, through the post-war period, and accelerating especially in the last twenty years or so.
@@ -1425,7 +1425,7 @@ All right, Wildcard Line, you're on the air with James Howard Kunstler. Good mor
 Good morning. This is Michael from Indio, California.
 
 [02:26:53] Art Bell:  
-Yes,
+Yes.
 
 [02:26:54] Caller 11 (Michael):  
 Which is not a very well-to-do, but rapidly growing community, which is like a mixture of Middle America and the Southwest, as he was describing.
@@ -1446,7 +1446,7 @@ Well, I think the prospects are pretty grim. I happened to be in a high school l
 Goodness.
 
 [02:28:19] James Howard Kunstler:  
-I asked them later, you know, why don't you control their behavior? And they said, well, we can't. You know, there are these elaborate bureaucratic procedures we have to go through to control them, and so it was shocking to go to the school. Anyway, it happens to be my belief that what we are going to see is that our large centralized school districts will not work very well for us anymore. You know, for very similar reasons to the other things in suburbia failing us, these schools that are that depend on these fleets of yellow school buses to drive hundreds or even thousands of miles every day, they're very hard to heat because they're all one story buildings. Moreover, I think education itself is going to change. Right now, American high school amounts to very little besides an elaborate babysitting service. You know, some kids do succeed at it on its own terms, but even they suffer from the futility of it. And I have a feeling what we will see is schooling becoming much smaller, taking place on a much more distributed basis around the places we live in smaller physical places, and that schooling for many people will may not go past the eighth grade ten twenty years from now. I think the college is going to cease to be a mass consumer activity in the sense that it is today, and it will return, if at all, to being an activity for the elite, now how much resentment and grievance that generates among the people who are disentitled from it remains to be seen. I think a lot of large universities are going to dry up and blow away. We're simply going to be a much less affluent society, and we're probably not going to be able to run many of these great universities, including the great land grant diploma mills of the Midwest.
+I asked them later, you know, why don't you control their behavior? And they said, well, we can't. You know, there are these elaborate bureaucratic procedures we have to go through to control them, and so it was shocking to go to the school. Anyway, it happens to be my belief that what we are going to see is that our large centralized school districts will not work very well for us anymore. You know, for very similar reasons to the other things in suburbia failing us, these schools that are that depend on these fleets of yellow school buses to drive hundreds or even thousands of miles every day, they're very hard to heat because they're all one story buildings. Moreover, I think education itself is going to change. Right now, American high school amounts to very little besides an elaborate babysitting service. You know, some kids do succeed at it on its own terms, but even they suffer from the futility of it. And I have a feeling what we will see is schooling becoming much smaller, taking place on a much more distributed basis around the places we live in smaller physical places, and that schooling for many people will may not go past the eighth grade 10, 20 years from now. I think the college is going to cease to be a mass consumer activity in the sense that it is today, and it will return, if at all, to being an activity for the elite, now how much resentment and grievance that generates among the people who are disentitled from it remains to be seen. I think a lot of large universities are going to dry up and blow away. We're simply going to be a much less affluent society, and we're probably not going to be able to run many of these great universities, including the great land grant diploma mills of the Midwest.
 
 [02:30:29] Art Bell:  
 My God, James, I consider myself to be pretty cynical, and I don't know I look at the negative side of things, but you make me look like a piker. I mean, you really have a kind of a bleak outlook for everything, and in the very near term at that, huh?
@@ -1455,7 +1455,7 @@ My God, James, I consider myself to be pretty cynical, and I don't know I look a
 Well, I don't consider myself bleak or cynical at all. In fact, I'm a relatively cheerful person, and I lead a relatively happy life. What I'm doing is looking at the circumstances of our society, and making I think some reasonable projections about where we're going with this. And one thing you have to remember, you know, a major discontinuity in the patterns of life is not necessarily the end of the world.
 
 [02:31:13] Art Bell:  
-No,
+No.
 
 [02:31:13] James Howard Kunstler:  
 A lot of people accuse me of being apocalyptic, and I rather resent that label because I'm not describing the end of the world. I'm describing major changes that we're going to go through in you know in American civilization that are going to change the way we do things. It may be a convulsion. It may be full of hardship, but it's not the end of the world.
@@ -1470,13 +1470,13 @@ Well, yes.
 Our world. Have you done any personal planning based on what you know?
 
 [02:31:49] James Howard Kunstler:  
-Well, I made some of the decisions that I did make quite a few years ago. I grew up in New York City, and I lived in many major cities when I was a young newspaper reporter. And I decided to move to a main street town thirty years ago, and I've been here ever since, writing books.
+Well, I made some of the decisions that I did make quite a few years ago. I grew up in New York City, and I lived in many major cities when I was a young newspaper reporter. And I decided to move to a main street town 30 years ago, and I've been here ever since, writing books.
 
 [02:32:09] Art Bell:  
 You're indeed the exact kind of place that he suggests will make out best in the long emergency. What do you say, folks? You buying into this, or do you think there'll be a miracle? That's something we need to ask more about. That possibility of a miracle, something new, radical, energy producing, free energy. Better happen. Otherwise, the road we're on is the one described in the long emergency. Good morning. I'm Art Bell.
 
 [02:34:12] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:34:57] Art Bell:  
 Perhaps nothing is as it seems. Good morning, James Howard Kunstler is my guest, and what a dire message he carries. The book is called The Long Emergency. Which of the- If you imagine the economic, social changes that have been outlined tonight by my guest, then you have to imagine a drastic change in politics, because that reflects, of course, what's going on. And so, how will American politics change through this period of time? Any projections?
@@ -1506,7 +1506,7 @@ Now, having said that, I have to qualify that by adding that I think that the fe
 Including government.
 
 [02:36:49] James Howard Kunstler:  
-Yeah, whether it's government or Walmart or large industrial, Cargill type farming operations, anything big is going to wither during the long emergency. And a lot of my friends are very disturbed about the prospect of a Big Brother government controlling their lives. You know, I think that we'll be lucky if the federal government can answer the phone twenty years from now, and that let alone regulate our lives.
+Yeah, whether it's government or Walmart or large industrial, Cargill type farming operations, anything big is going to wither during the long emergency. And a lot of my friends are very disturbed about the prospect of a Big Brother government controlling their lives. You know, I think that we'll be lucky if the federal government can answer the phone 20 years from now, and that let alone regulate our lives.
 
 [02:37:17] Art Bell:  
 All right, first.
@@ -1521,7 +1521,7 @@ Gee, you make the world government almost sound good. But first-time caller line
 Right, that was almost a perfect segue you gave me. I can give you three quick examples. You talk about big things withering. You, Mister and Missus Taxpayer, and all those listening, just finished as an example paying via your tax dollars for something big that's withering in Boston. We had a great idea to try and move traffic along by creating the well-known Big Dig. Now we find we're resorting to driving wooden pegs into the side walls of the Big Dig tunnel going through Boston Harbor to keep the water out. It simply is failing miserably, and this is a perfect example of big government withering by trying to move traffic, which you simply can't do when traffic gets to a certain level. There's nothing you can do. Another example: ever tried driving through the 405, known as the Jug Handle in Southern California, what's the government want to do there? Well, let's put up toll booths. The drivers are already paying fifty cents a gallon in taxes. Now they're going to try and sustain or foist tolls on top of that. It simply will fail miserably. You live up in the Great Lake, the Lakes region in New York, isn't it sad to see that some of the lakes down there now are unfishable? There's hydrazine in the water, which turns male animals into female. The hydrazine converts testosterone into progesterone and changes the males into females. These are telltale signs of things that are happening now. We don't have to prognosticate and say, "Oh, well, this is what's going to happen." These signs are happening around us all over the place, and the sooner people wake up and realize what you're saying is really on target, the better we'll be. Government we elect is the government we get, and unless we're willing to make a drastic change in how things are run, I'm afraid we're going to go down this path sooner rather than later.
 
 [02:40:15] Art Bell:  
-All right. Well, I don't think the American people are at all prepared to make the kinds of choices that are being discussed this morning. I just don't think they are. And
+All right. Well, I don't think the American people are at all prepared to make the kinds of choices that are being discussed this morning. I just don't think they are. And -
 
 [02:40:24] James Howard Kunstler:  
 Well, there are two points the gentleman made that I think are kind of interesting. You know. One is he's generally describing what I would call the diminishing returns of technology, meaning that you know we think that technology is only a benefit in our lives, but in fact it bites back a lot. And so we have this big project in Boston where we into you know we tried to put the expressway underneath the city, and it turned out to be very problematical. You know, there's this leads to a consideration of another big problem though. A lot of Americans are confused about the difference between technology and energy. Often in this public discussion, you'll hear people say new technology will help solve these problems for us.
@@ -1557,7 +1557,7 @@ Ah, good morning. This is Esther from New York on WABC.
 Yes, Esther.
 
 [02:43:33] Caller 13 (Esther):  
-Yeah, I also think that you know, individual, individualism, the hyperindividualism. We should realize that if you give up the,
+Yeah, I also think that you know, individual, individualism, the hyperindividualism. We should realize that if you give up the -
 
 [02:43:47] Art Bell:  
 Where'd you go? Let's try it again. Are you still there?
@@ -1698,10 +1698,10 @@ Well, then the president has to know that. If he knows that, then what's he doin
 Yeah, and I think there was also this idea that we would construct an enormous number of nuclear electric generating plants to get the hydrogen, and that we would be running the easy motoring system of America, the interstate highway, and all of its furnishings on hydrogen. But I think what you find really with hydrogen is that it doesn't scale. That's sort of an engineering term; it doesn't scale, and it's true of a lot of the alternative fuel things. You can do them on a small basis. You may be able to do them on a household basis, or even on a neighborhood basis. But we're not going to be able to run the systems of American society as presently constituted on these things.
 
 [02:52:27] Art Bell:  
-I would take it right now. Your book, The Long Emergency is available `Amazon.com`, all the bookstores?
+I would take it right now. Your book, The Long Emergency, is available `amazon.com`, all the bookstores?
 
 [02:52:34] James Howard Kunstler:  
-Yeah, Borders, Barnes & Noble, the independent booksellers. Let's not forget them. The people organized under `BookSense.com`.
+Yeah, Borders, Barnes & Noble, the independent booksellers. Let's not forget them. The people organized under `booksense.com`.
 
 [02:52:42] Art Bell:  
 How's it doing so far?
@@ -1713,7 +1713,7 @@ Well, I don't know. I think it's coming out of the box pretty well. You know, th
 And do you think, based on this information, people are beginning to make personal choices, actual decisions?
 
 [02:53:16] James Howard Kunstler:  
-Oh yes, I get emails every day from people who are making real plans to move to different places. You know, people who are going to leave Los Angeles, for example, and recognize that that may be one of the more difficult places to be. People who are thinking of new trades and vocations. People who are in college, learning things that they know that they will never be able to make a career of, like you know, public relations or marketing. You know, marketing things that are not going to be vocations thirty years from now when they're you know when they're my age.
+Oh yes, I get emails every day from people who are making real plans to move to different places. You know, people who are going to leave Los Angeles, for example, and recognize that that may be one of the more difficult places to be. People who are thinking of new trades and vocations. People who are in college, learning things that they know that they will never be able to make a career of, like you know, public relations or marketing. You know, marketing things that are not going to be vocations 30 years from now when they're you know when they're my age.
 
 [02:53:55] Art Bell:  
 All right. Well, we're going to have to hold it right there. We're out of time, but boy, you sure laid it on the line, brother.
