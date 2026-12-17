@@ -1680,7 +1680,7 @@ I had a doctor on. Do you know Doctor Klatz?
 No, I don't.
 
 [01:26:20] Art Bell:  
-He's a life extension specialist physician, and he tried Viagra, and he said on the air, he said, "Look, it would have killed me." He said, " I took it over a weekend. I never had so much sex in my whole life." He said it absolutely worked. He said though, you wouldn't last long on it. I mean,
+He's a life extension specialist physician, and he tried Viagra, and he said on the air, he said, "Look, it would have killed me." He said, "I took it over a weekend. I never had so much sex in my whole life." He said it absolutely worked. He said though, you wouldn't last long on it. I mean,
 
 [01:26:43] Alex Heard:  
 Yeah. I mean, I think we're heading for a future where you can dial up a lot of performances and moods and behaviors with drugs that will be, you know, this time around it seems like most of them will be pharmaceuticals that are available rather than banned substances.
@@ -2895,7 +2895,7 @@ Oh, I never had one of those.
 So I hope that's just limited to one little area, you know. But anyway, that's about it.
 
 [02:16:30] Art Bell:  
-Soon, somebody will come on and say, " Sorry, Y2K." All right, thank you. Well, but he is right about that, Alex, and that seems to me like it would be a good area of investigation for Wired Magazine.
+Soon, somebody will come on and say, "Sorry, Y2K." All right, thank you. Well, but he is right about that, Alex, and that seems to me like it would be a good area of investigation for Wired Magazine.
 
 [02:16:44] Alex Heard:  
 That is a good idea. I'll try to look into it. I'm not sure if it's going to be very easy to. I mean, the first thing to figure out is if that really is happening more.

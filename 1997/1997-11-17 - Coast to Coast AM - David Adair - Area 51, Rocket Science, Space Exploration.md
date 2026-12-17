@@ -47,7 +47,7 @@ Right.
 Compare that to the International Space Station; it's like comparing a Sherman tank to a Tonka toy in strength.
 
 [00:08:32] Art Bell:  
-Well, if this is such a good idea, you know, I've had some email about it, and people will say, " If it's such a good idea, then why haven't we done it?"
+Well, if this is such a good idea, you know, I've had some email about it, and people will say, "If it's such a good idea, then why haven't we done it?"
 
 [00:08:42] David Adair:  
 It's so simple. It's greed and money. See, they've got right now the aerospace companies have a cash cow money pit running in the International Space Station. They're already at God's like $80 billion or $40 billion, a phenomenal amount. We don't even have a station yet. $40 billion into R&D, and every time they do an R and D design, they trash it and do another one. They pocket the money and they keep doing that, and they don't have to produce anything. My God, why would they want to kill a cash cow like that? And so it's just a bureaucratic money pit that goes on in Washington D.C. And they just that's why they're not bothered doing it because it's just too good money right now, and nobody's raising any ruckus about it.
@@ -1013,7 +1013,7 @@ Well, I guess you were nurtured properly.
 Yeah, I had good people around me, and So anyhow, there's and the farmers' wives made us hats. Where it was a baseball cap, and they stitched this name in it-really neat name. It was Speed, and it's not S-P-E-E-D, it's S-T-E-P-D, which is short for Stampede. So my nickname stuck like glue. My name was Steve from there on.
 
 [01:10:33] Art Bell:  
-I see. All right. Well, then it wasn't that much longer until I want you to tell the Area 51 story. Okay. I really want you to tell that story again. Right. I listened the first time and I went, " Ah, come on, this can't be true."
+I see. All right. Well, then it wasn't that much longer until I want you to tell the Area 51 story. Okay. I really want you to tell that story again. Right. I listened the first time and I went, "Ah, come on, this can't be true."
 
 [01:10:50] David Adair:  
 Right.

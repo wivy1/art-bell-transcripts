@@ -416,7 +416,7 @@ All right. Thank you. Bless your heart. Oh my goodness. I almost ought to open a
 Radio Network News. I'm Jason Walker. The death toll now stands at least three in Southern California following the collision of two small airplanes. Both pilots are dead, and authorities say at least one person on the ground was killed in Corona, some 50 miles east of L.A. This man witnessed that collision.
 
 [00:55:22] Unknown Speaker 2:  
-The bigger of the plane was making a lot of noise, so I thought they were aerobatic planes or something. So I just-he wasn't doing aerobatics, but I just looked up there and glanced because I was outside of my truck in the back of the pickup. And then when I looked up and I saw the other one, and I just told another guy, " Go look at this thing, man! They're going to hit." And then sure enough, they hit.
+The bigger of the plane was making a lot of noise, so I thought they were aerobatic planes or something. So I just-he wasn't doing aerobatics, but I just looked up there and glanced because I was outside of my truck in the back of the pickup. And then when I looked up and I saw the other one, and I just told another guy, "Go look at this thing, man! They're going to hit." And then sure enough, they hit.
 
 [00:55:44] Jason Walker:  
 The cause of the crash between that twin-engine Cessna 310 and a single-engine Cessna 152 is not yet known. Federal authorities are now investigating. A jury has handed the tobacco industry a victory, finding it not liable for the cancer death of a nurse. Her family had sought billions of dollars in damages on grounds she was a victim of secondhand smoke at work. Scott Ballin is a tobacco and health policy issues consultant.
@@ -493,7 +493,7 @@ Yes, I'm talking to you over the internet, and I'm online surfing. I'm looking a
 Really?
 
 [01:10:28] Terence McKenna:  
-They demonstrated it for him, and he said, " Look, I'll buy as many of these modems as you can deliver." And I think it's the hottest thing going.
+They demonstrated it for him, and he said, "Look, I'll buy as many of these modems as you can deliver." And I think it's the hottest thing going.
 
 [01:10:37] Art Bell:  
 Well, at your location, at your very remote location, what's it like? Do you have power there? Do you have well? Obviously, you have to have power, I guess.

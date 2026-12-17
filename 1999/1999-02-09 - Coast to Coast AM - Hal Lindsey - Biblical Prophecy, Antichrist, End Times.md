@@ -239,7 +239,7 @@ And so you don't think these are the last days, huh? Well, you remember the call
 It's a sign of something. Sign of idiocy.
 
 [00:21:26] Art Bell:  
-Yeah, that's for sure. We have a little thing called Darwin Awards. Those people who take themselves out of the gene pool in most unique ways. Anyway, listen, I got a fax here. This is not a nice fax. Says "Art, I can't believe you having Hal Lindsey on your show is like having an interview with a vampire." He is now. Now listen to this. " He is a neo-Zionist, Catholic-hating, Muslim-baiting, genocidal freak. Otherwise, Hal, you're all right. Remember the old films of Hitler and how he stirred crowds to a froth? Well, it looks a lot like Houston, his hometown, born-again revival, same message, hate. Only now the devil has a different name: non-believers, a.k.a. Catholics, Muslims, Hindus, and other heathens." What say you, Hal?
+Yeah, that's for sure. We have a little thing called Darwin Awards. Those people who take themselves out of the gene pool in most unique ways. Anyway, listen, I got a fax here. This is not a nice fax. Says "Art, I can't believe you having Hal Lindsey on your show is like having an interview with a vampire." He is now. Now listen to this. "He is a neo-Zionist, Catholic-hating, Muslim-baiting, genocidal freak. Otherwise, Hal, you're all right. Remember the old films of Hitler and how he stirred crowds to a froth? Well, it looks a lot like Houston, his hometown, born-again revival, same message, hate. Only now the devil has a different name: non-believers, a.k.a. Catholics, Muslims, Hindus, and other heathens." What say you, Hal?
 
 [00:22:14] Hal Lindsey:  
 Well, I'd have to really step up to the plate to live up to all of that. Well, but I don't remember ever saying we should go out and kill anybody.
@@ -1082,7 +1082,7 @@ Well, I think we're getting into an area that that we were never supposed to get
 Right,
 
 [01:13:35] Hal Lindsey:  
-And then they would ask the second question, " Should it be done?" But he said, "We are going to arrive very soon to the point where the men in the white coats are going to say, 'Can it be done?'" And the other question is irrelevant. And I think we're there.
+And then they would ask the second question, "Should it be done?" But he said, "We are going to arrive very soon to the point where the men in the white coats are going to say, 'Can it be done?'" And the other question is irrelevant. And I think we're there.
 
 [01:13:52] Art Bell:  
 I think we're there too.

@@ -108,7 +108,7 @@ Right.
 And even.
 
 [00:13:15] Bob Guccione:  
-Who would believe that? I mean, it's such an incredible thing. When you say, when you tell this to people, they say, " You mean to tell me that our government would do something that would endanger the lives of millions of people?" And I said, " Absolutely," but it's not the government. You know, the government is an amorphous structure run by individual people, many of whom have their own private agenda. So, what has happened here is not the government that's colluding with another government department. It is individuals colluding with other individuals for their own purposes, their own end.
+Who would believe that? I mean, it's such an incredible thing. When you say, when you tell this to people, they say, "You mean to tell me that our government would do something that would endanger the lives of millions of people?" And I said, "Absolutely," but it's not the government. You know, the government is an amorphous structure run by individual people, many of whom have their own private agenda. So, what has happened here is not the government that's colluding with another government department. It is individuals colluding with other individuals for their own purposes, their own end.
 
 [00:13:50] Art Bell:  
 Well, if you look back, Bob, if you look back for example at the Tuskegee experiments, horrible as they were, there was at least an arguable motivation, scientific motivation for why they did what they did. Now, in the case of the hydrazine sulfate tests, the only conclusion, unless you can come up with some other, that I can imagine is that they don't want a cheap, easy cure for cancer, and it's money. So it's money.

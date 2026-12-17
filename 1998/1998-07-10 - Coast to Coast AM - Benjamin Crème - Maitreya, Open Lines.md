@@ -506,7 +506,7 @@ Until then, all I ask is you keep an open mind.
 All right. West of the Rockies, you are on the air with Benjamin Crème. Hi.
 
 [00:52:07] Caller 3 (Stephen):  
-Ah, hi. This is Stephen from Los Angeles. I did an interview with Bob Larson a few years ago as an abductee, and I have been having a lot of psychic abilities since my abduction, since I was a kid, and I've been the black sheep of the family because of my abilities. And Bob Larson asked me, quite frankly, says, " Who is the Antichrist?" And I gave him the answer of it's more of a consciousness, more than it is individual. Now he said the same thing. Your guest, Benjamin, and I'm very curious as to what is going on with abductees or people who experience things from the another realm.
+Ah, hi. This is Stephen from Los Angeles. I did an interview with Bob Larson a few years ago as an abductee, and I have been having a lot of psychic abilities since my abduction, since I was a kid, and I've been the black sheep of the family because of my abilities. And Bob Larson asked me, quite frankly, says, "Who is the Antichrist?" And I gave him the answer of it's more of a consciousness, more than it is individual. Now he said the same thing. Your guest, Benjamin, and I'm very curious as to what is going on with abductees or people who experience things from the another realm.
 
 [00:52:49] Benjamin Crème:  
 You mean the so-called abductees by UFOs?
@@ -1481,7 +1481,7 @@ Why? Why would I throw you off? I mean, you dialed my number.
 Yeah, I had a delay on the radio.
 
 [01:47:10] Art Bell:  
-Then I said something approximating, " Hi, you're on the air." That has meaning.
+Then I said something approximating, "Hi, you're on the air." That has meaning.
 
 [01:47:15] Caller 19 (Jeff):  
 I guess that was stupid.

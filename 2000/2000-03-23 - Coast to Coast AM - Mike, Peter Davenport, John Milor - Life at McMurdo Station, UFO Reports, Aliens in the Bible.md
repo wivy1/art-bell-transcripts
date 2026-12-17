@@ -1043,7 +1043,7 @@ Ed Dames was in the military remote viewing program. Now, Ed undertook as a proj
 Oh boy.
 
 [01:29:41] Art Bell:  
-Yeah. You know, that's what I said too. Oh boy, not such a bright idea. And you know, I said, " Are you sure you want to do this?" And he said, " Yes." And I don't think he's ever been the same since. Now.
+Yeah. You know, that's what I said too. Oh boy, not such a bright idea. And you know, I said, "Are you sure you want to do this?" And he said, "Yes." And I don't think he's ever been the same since. Now.
 
 [01:29:55] John Milor:  
 Well, he can get himself fixed really quick if he does one simple thing.
