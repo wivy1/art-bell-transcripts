@@ -419,7 +419,7 @@ It's a pleasure to speak to you. I had two quick questions. I'll take off the ai
 Right. It's already been covered, but we'll readdress it.
 
 [00:53:14] Caller 2:  
-Well, when you look at those types of distances, even traveling at the speed of light, is is it reasonable that you could have that, you can achieve that? And also concerning the planet Mars, there are some scientists that believe that there were great, great rivers on that planet, even a couple of large oceans on the on the planet Mars. I'd like to know if if if you believe that, and if that were true, what do you think happened to get rid of those rivers and all right oceans?
+Well, when you look at those types of distances, even traveling at the speed of light, is is it reasonable that you could have that, you can achieve that? And also concerning the planet Mars, there are some scientists that believe that there were great, great rivers on that planet, even a couple of large oceans on the on the planet Mars. I'd like to know if you believe that, and if that were true, what do you think happened to get rid of those rivers and all right oceans?
 
 [00:53:48] Art Bell:  
 All right, very good.
@@ -1387,7 +1387,7 @@ All right, let me help you out here because I know Stan from experience. It's th
 Well, yeah, but it's nice to put in the post office box number.
 
 [02:20:58] Art Bell:  
-All right, and and and you really give them a two-page report for you free of charge, eh?
+All right, and you really give them a two-page report for you free of charge, eh?
 
 [02:21:03] Stanton Friedman:  
 Free of charge, no question, and I we want to spread factual information. And incidentally, neither this stuff is not on my computer, so I can't email it to anybody. I'm a neophyte at that stuff, and I don't have a scanner and all that. So you know, I realize I get people emailing me, in effect, saying, "Hey, send me all you have about, or email me all you have about the physics of flying saucers."
@@ -1477,7 +1477,7 @@ And I said, oh, and he. He also said that they had proven that Truman was in Dal
 All right. So the bottom line is, you see a lot of holes.
 
 [02:29:57] Stanton Friedman:  
-Oh yes, and the careful commentary. The thing that bothered me first off the the the base here was that I worked under security for fourteen years. The notion that a cameraman would be able to keep rolls of what was clearly a top secret plus footage just in nineteen forty seven, especially, just doesn't make sense to me. That's not how classified stuff gets handled. They are not casual about it. And Kent Jeffrey has done a splendid job of gathering up some old time cameramen, military guys, respectable guys. I has found that this would violate all the rules, how the film was shot, and all the rest of that. Now, what I cannot do, art, unfortunately, is tell you that this film was made by Company X Y C on January 39, 1992, at this studio. I don't have the genesis of it, but the burden isn't on me to provide that.
+Oh yes, and the careful commentary. The thing that bothered me first off the base here was that I worked under security for fourteen years. The notion that a cameraman would be able to keep rolls of what was clearly a top secret plus footage just in nineteen forty seven, especially, just doesn't make sense to me. That's not how classified stuff gets handled. They are not casual about it. And Kent Jeffrey has done a splendid job of gathering up some old time cameramen, military guys, respectable guys. I has found that this would violate all the rules, how the film was shot, and all the rest of that. Now, what I cannot do, art, unfortunately, is tell you that this film was made by Company X Y C on January 39, 1992, at this studio. I don't have the genesis of it, but the burden isn't on me to provide that.
 
 [02:30:58] Art Bell:  
 No smoking film canisters yet.

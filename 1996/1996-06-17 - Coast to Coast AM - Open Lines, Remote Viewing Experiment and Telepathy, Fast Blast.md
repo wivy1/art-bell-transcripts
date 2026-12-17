@@ -1246,7 +1246,7 @@ Hi, Art.
 Hi.
 
 [01:06:01] Caller 15:  
-To to finish where we were, the the concepts of monsters and and things are emotional concepts. It's not what it actually looks like. It's what you associate with it. for me in particular, it's the sense of falling. If I were to run from a monster in a dream, it would be I'm running from the monster, but I'm scared to death. I'm going to fall. And most of the things that kids associate with monsters are things that are in fact associated, and not the look. It's the sound of Godzilla. It's the person who grabs you from behind. Crunch, crunch. Right. The the the jaws music, those kind of things. So the the emotions attached to something that you would see, simply are attached to a specific time or place or event.
+To to finish where we were, the the concepts of monsters and and things are emotional concepts. It's not what it actually looks like. It's what you associate with it. for me in particular, it's the sense of falling. If I were to run from a monster in a dream, it would be I'm running from the monster, but I'm scared to death. I'm going to fall. And most of the things that kids associate with monsters are things that are in fact associated, and not the look. It's the sound of Godzilla. It's the person who grabs you from behind. Crunch, crunch. Right. The jaws music, those kind of things. So the the emotions attached to something that you would see, simply are attached to a specific time or place or event.
 
 [01:06:51] Art Bell:  
 All right, I think I've got it, and we'll get-I'm sure-additional confirmation of that. But I really want to thank you.
@@ -1398,7 +1398,7 @@ Over there? Oh yeah.
 Then I presume that you could hear the show live on the real real audio.
 
 [01:14:33] Caller 18 (Salim):  
-I've been trying to get that, but see that the connections are not that well here. But the web page is is is is current, and I can get all the information out of it. I'll try again to hook up through through my personal account in the university and see if I can get the real audio through that.
+I've been trying to get that, but see that the connections are not that well here. But the web page is current, and I can get all the information out of it. I'll try again to hook up through through my personal account in the university and see if I can get the real audio through that.
 
 [01:14:51] Art Bell:  
 Okay, I would very much like to know. You are my first call from the United Arab Emirates.
@@ -2583,7 +2583,7 @@ Know. I mean, would you issue a pardon?
 Oh man, Art, don't ask me this. I mean, you know, he's such an illegitimate president. I mean, okay, I'll make it easy. I just cut her loose. How's that? That's the easiest answer.
 
 [02:01:27] Art Bell:  
-All right, thank you very much. The way I picture it happening is, as I said, on the first day when the press goes to Bill Clinton, he will say, " I have 100% confidence in my wife, 100%. She will be vindicated. Then there will be more leaks, and there will be then the indictment will get close, and he still will say, " I have 100% confidence, but we are looking into the matter." And that's how you'll know when when when there's some little qualifier like that, some little qualifier, you'll know. And then there'll be this big White House conference where there'll be a divorce announced, or that Bill has filed from divorce and is disappointed in his wife. But see, he couldn't really do that, could he? Because if there's anybody, anybody who knows where every one of the skeletons are buried, in fact, has documentation of those buried skeletons, it would be Hillary. So there would have to be a pardon. Ooh, that'd be a rough one, wouldn't it? First time caller line, you're on the air.
+All right, thank you very much. The way I picture it happening is, as I said, on the first day when the press goes to Bill Clinton, he will say, " I have 100% confidence in my wife, 100%. She will be vindicated. Then there will be more leaks, and there will be then the indictment will get close, and he still will say, " I have 100% confidence, but we are looking into the matter." And that's how you'll know when there's some little qualifier like that, some little qualifier, you'll know. And then there'll be this big White House conference where there'll be a divorce announced, or that Bill has filed from divorce and is disappointed in his wife. But see, he couldn't really do that, could he? Because if there's anybody, anybody who knows where every one of the skeletons are buried, in fact, has documentation of those buried skeletons, it would be Hillary. So there would have to be a pardon. Ooh, that'd be a rough one, wouldn't it? First time caller line, you're on the air.
 
 [02:02:37] Caller 40:  
 Hey. Hi.
@@ -2666,7 +2666,7 @@ Yes.
 I've heard. I don't know how many shows you've done with you, but I've heard the last two. Right. And each time I listen them, I I find myself walking around them like frightened, thinking, okay, how serious is this? How legitimate? But I want to ask you, how legitimate is a, to your knowledge, how legitimate is that?
 
 [02:04:40] Art Bell:  
-Well, if you look into his record and his military record and what he did for the military, and I've got quite a bit of documentation. You know, I I I don't like to legitimize future predictions based on past success.
+Well, if you look into his record and his military record and what he did for the military, and I've got quite a bit of documentation. You know, I don't like to legitimize future predictions based on past success.
 
 [02:05:02] Caller 41 (Joe):  
 Yeah.
@@ -3122,7 +3122,7 @@ Yes.
 I was thinking, and then you said. first words you said was, "Let there be light." Right. I was thinking, time. There's no time without light. So as soon as he.
 
 [02:22:40] Art Bell:  
-As soon as there was light, that's correct. Exactly right. That's the point I was trying to make. He was probably referring to the Holy Spirit. Ah. But but but yes, isn't that? Yeah, that was a brainstorm.
+As soon as there was light, that's correct. Exactly right. That's the point I was trying to make. He was probably referring to the Holy Spirit. Ah. But yes, isn't that? Yeah, that was a brainstorm.
 
 [02:22:50] Caller 82 (Matthew):  
 I heard you say. I was all sitting there by myself. I'm like, the angels. Whoa, that was a great answer.

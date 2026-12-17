@@ -1124,7 +1124,7 @@ Oh, I'm not laughing at it. I'm disgusted by it.
 But it's you know it's. I'm
 
 [01:07:15] Art Bell:  
-Disgusted by it. I mean, how can you how can you believe whites to be all supreme and and and then at the same time be a good Christian? It doesn't make sense to me. I don't understand it.
+Disgusted by it. I mean, how can you how can you believe whites to be all supreme and then at the same time be a good Christian? It doesn't make sense to me. I don't understand it.
 
 [01:07:27] Art Bell:  
 We right.
@@ -2402,7 +2402,7 @@ Uh huh. Then how do you respond to the fact that those same tests, when given to
 I I don't believe that those tests are exactly.
 
 [02:12:34] Art Bell:  
-So you believe them when when when when when they show whites outscoring blacks, but not when they show Asians outscoring whites. Interesting.
+So you believe them when they show whites outscoring blacks, but not when they show Asians outscoring whites. Interesting.
 
 [02:12:42] Caller 29 (Steve):  
 Well, I I don't know what your data is on? I think mathematically the Asians are are trained harder and they're more disciplined.
@@ -2735,7 +2735,7 @@ Other hand,
 [02:23:02] Art Bell:  
 There there are degrees of dignity, and I I guess I don't want to go too far with this, but dying with a diaper on, not in control of any of your own bodily processes. That's not much dignity either. 
 
-So, my my take on this is that it is your life. It is my life, and I can tell you this: no government would stand in my way if I decided that I was going to take my life. And I'm certainly not here telling you I am. But if I decided I was going to, no government has a right to step in my way. That's my take on it. So, in some ways, Kevorkian is a hero. I certainly don't want what Kevorkian is doing to become the way it is done. There needs to be structure. There needs to be several doctors that concur. There needs to be, eventually, and and and Kevorkian even agrees with this. There needs to be a lot of safeguards in place, so that we don't begin to get murders, convenient dispossessions of the of the older and no longer enjoyed, you know that sort of thing, and that's the slippery slope that you've got to worry about. 
+So, my my take on this is that it is your life. It is my life, and I can tell you this: no government would stand in my way if I decided that I was going to take my life. And I'm certainly not here telling you I am. But if I decided I was going to, no government has a right to step in my way. That's my take on it. So, in some ways, Kevorkian is a hero. I certainly don't want what Kevorkian is doing to become the way it is done. There needs to be structure. There needs to be several doctors that concur. There needs to be, eventually, and Kevorkian even agrees with this. There needs to be a lot of safeguards in place, so that we don't begin to get murders, convenient dispossessions of the of the older and no longer enjoyed, you know that sort of thing, and that's the slippery slope that you've got to worry about. 
 
 But as a general rule, I believe that it is our life, your life, my life, and I don't want anybody, not the government, not anybody else, telling me what to do with it. And when the pain and suffering has gone on and the the hospital expense long enough.
 

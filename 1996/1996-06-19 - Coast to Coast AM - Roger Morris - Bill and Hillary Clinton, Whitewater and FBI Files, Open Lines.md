@@ -70,7 +70,7 @@ Well, my sense is that that it will it will bear a striking parallel to what hap
 I would have to agree with you. I I don't think Bob Dole can beat Bill Clinton. I think the only person that can beat Bill Clinton is Bill Clinton, and he's doing quite well at it at the moment. Now, this statement, this statement, Roger, is kind of chilling. A White House source says, referring to the special independent prosecutor, "It's a cheap political trick that calls into question the integrity of the Independent Counsel Kenneth Starr." That's kind of chilling, isn't it?
 
 [00:14:16] Roger Morris:  
-Well, it is, and and it's typical of this White House. They don't deal with the issues. They don't discuss the substance. They attack the individuals ad hominem. They they try to smear and and slur the people. And the facts here in this trial about to unfold in in Little Rock are are quite plain. There was there there was this bank loan from the Perry County Bank. It was done in explicit return for the appointment of of Branscum to become a state highway commissioner in Arkansas, which as someone told me is next to God in that state, a very powerful position with with contract kickbacks and all the rest. Bruce Lindsey was was the bag man for the 1990 campaign, as he had been for other campaigns. He was Clinton's closest associate. He was his traveling partner. He knew where most of the bodies were buried, and and and I think was responsible for some of that. So he is indeed an intimate aide, and to name him as a as an unindicted co-conspirator is to come, as you said, very close to the president, as close as you can get.
+Well, it is, and and it's typical of this White House. They don't deal with the issues. They don't discuss the substance. They attack the individuals ad hominem. They they try to smear and and slur the people. And the facts here in this trial about to unfold in in Little Rock are are quite plain. There was there there was this bank loan from the Perry County Bank. It was done in explicit return for the appointment of of Branscum to become a state highway commissioner in Arkansas, which as someone told me is next to God in that state, a very powerful position with with contract kickbacks and all the rest. Bruce Lindsey was was the bag man for the 1990 campaign, as he had been for other campaigns. He was Clinton's closest associate. He was his traveling partner. He knew where most of the bodies were buried, and I think was responsible for some of that. So he is indeed an intimate aide, and to name him as a as an unindicted co-conspirator is to come, as you said, very close to the president, as close as you can get.
 
 [00:15:25] Art Bell:  
 Has President Clinton, and for that matter, the first lady, done anything that would be out of character for anybody who would rise to the top of the political world in Arkansas and then go to the White House?
@@ -135,7 +135,7 @@ Well, they they don't choose to keep it private. More than 20 of them have come 
 Well, and the country, by and large, seems to have decided to pretty much ignore it. You recall President Clinton and Hillary went on 60 Minutes in a campaign saving interview, really, that resulted in his election, in my opinion. Would you agree with that?
 
 [00:27:03] Roger Morris:  
-Yes, it did, and my book describes the origin of all of that. It began with, with as you may remember, Senator Gary Hart's scandal in 1987. He was running for president in '88, four years earlier, and and had a had a sex scandal which drove him out of the race. The Clintons looked at that episode and decided how they would handle it if it erupted in in in their bid for the presidency, as it did in 1992 with Gennifer Flowers. That was a very contrived appearance and at 60 Minutes, and and was quite successful. But you know, I think the issue here is not so much personal morality, which I think most Americans are willing to to excuse an American president as the abuse of power, the exploitation of state troopers and others to act as as guards at these trysts and veritable procurers of young women, the abuse of his office as governor. You know, he he swept into county fairs and state conventions and so on and had these these conquests, as it were, not just as I said, another man, but but as the governor, as the government itself.
+Yes, it did, and my book describes the origin of all of that. It began with, with as you may remember, Senator Gary Hart's scandal in 1987. He was running for president in '88, four years earlier, and and had a had a sex scandal which drove him out of the race. The Clintons looked at that episode and decided how they would handle it if it erupted in their bid for the presidency, as it did in 1992 with Gennifer Flowers. That was a very contrived appearance and at 60 Minutes, and and was quite successful. But you know, I think the issue here is not so much personal morality, which I think most Americans are willing to to excuse an American president as the abuse of power, the exploitation of state troopers and others to act as as guards at these trysts and veritable procurers of young women, the abuse of his office as governor. You know, he he swept into county fairs and state conventions and so on and had these these conquests, as it were, not just as I said, another man, but but as the governor, as the government itself.
 
 [00:28:11] Art Bell:  
 Roger, what do you know about the Clintons' personal relationship? You would think, through all of this and rumors of things with regard to the first lady, that it would be a troubled marriage. Is it?
@@ -183,7 +183,7 @@ Well, I tell you that I've been I've been given that name so often in the last f
 I recall Ronald Reagan once saying that he didn't leave the party; the party left him. Is that what you would say?
 
 [00:35:05] Roger Morris:  
-Well, that that was my feeling. I think the Democratic Party has betrayed most of its constituents and most of its principles, and and and that corruption is really a bipartisan scourge in American politics. I think being an independent is sort of the last the last refuge of sanity here.
+Well, that that was my feeling. I think the Democratic Party has betrayed most of its constituents and most of its principles, and that corruption is really a bipartisan scourge in American politics. I think being an independent is sort of the last the last refuge of sanity here.
 
 [00:35:25] Art Bell:  
 I kind of agree with you. I I'm not I I'm kind of conservative generally economically. Politically, I'm sort of all over the place, but right now independent and I feel driven to it by lack of interest in either one of the the current candidates. As a matter of fact, the American people generally, unless the scandal continues to grow, which I'm sure it will, seem politically totally unengaged right now. Do you observe that?
@@ -203,7 +203,7 @@ When they draw those connections, when they see how corrupted the process has be
 It's that bad? We don't have in effect a democracy.
 
 [00:38:30] Roger Morris:  
-I don't think so. I think it's a special interest republic. The hundred thousand lobbyists of K Street in Washington really run the Congress of the United States. They elect presidents. You know, both these candidates, the Democrat and the Republican, are going to to your hometown, Las Vegas, to to get massive support from the gambling industry and and others. There are special interests like that lining up to to back and ultimately to buy both parties, both candidates for the presidency. This I don't think is a is a democracy reflective of of of its people. I think it's very much an oligarchy which is owned by a few special interests.
+I don't think so. I think it's a special interest republic. The hundred thousand lobbyists of K Street in Washington really run the Congress of the United States. They elect presidents. You know, both these candidates, the Democrat and the Republican, are going to to your hometown, Las Vegas, to to get massive support from the gambling industry and and others. There are special interests like that lining up to to back and ultimately to buy both parties, both candidates for the presidency. This I don't think is a is a democracy reflective of its people. I think it's very much an oligarchy which is owned by a few special interests.
 
 [00:39:09] Art Bell:  
 So, Roger, if a miracle occurred and Clinton lost the election, say this stuff got hot enough and he lost the election. If we got Bob Dole, in your view, not much would change.
@@ -366,7 +366,7 @@ I think he's a very methodical prosecutor, very professional. They've assembled 
 Well, they're about halfway up that ladder now, aren't they?
 
 [00:56:14] Roger Morris:  
-Yes, they are, and and and I understand that that a number of people who have pled guilty to various charges in Arkansas are talking to the prosecutors and and grand juries, and the prosecutors have begun to talk to Governor Jim Guy Tucker and to the McDougals who were just convicted a couple of weeks ago.
+Yes, they are, and I understand that that a number of people who have pled guilty to various charges in Arkansas are talking to the prosecutors and and grand juries, and the prosecutors have begun to talk to Governor Jim Guy Tucker and to the McDougals who were just convicted a couple of weeks ago.
 
 [00:56:33] Art Bell:  
 All right, east of the Rockies, you're on the air with Roger Morris. Hello.
@@ -581,7 +581,7 @@ But we don't have. But we don't have this history that we have in just four year
 Yes, but we have, sir, we have some history. In other words, Bob Dole as majority leader and before that minority leader, his job literally was compromised.
 
 [01:14:25] Caller 9:  
-Sure, but that's not, but that's not criminal. And we have things that are that are being looked at as as has signs of of of crime attached to them with the with the Clinton administration.
+Sure, but that's not, but that's not criminal. And we have things that are that are being looked at as as has signs of crime attached to them with the with the Clinton administration.
 
 [01:14:37] Roger Morris:  
 Right.
@@ -593,7 +593,7 @@ And I'm just saying that what amazes me, and in fact, Roger, here's my compromis
 All right. I, I think we get the idea. It's a fair question, Roger. What about that?
 
 [01:15:12] Roger Morris:  
-Well, I I certainly am not going to vote for Bill Clinton, and I I I don't know that I could bring myself to vote for Bob Dole, knowing as you said what his record has been in the Senate. He's been in the pocket of special interests himself. If one looks very closely at the at the Dole record, there's not much to recommend it. But I think this is this is the end of of this system in so many ways. I think that's why we've got to to face up to the problem in both parties and and reform this system from the ground up. I don't think the Clintons are are special cases at all. I think they're emblematic of that failure, and and this election is a terrible choice.
+Well, I I certainly am not going to vote for Bill Clinton, and I don't know that I could bring myself to vote for Bob Dole, knowing as you said what his record has been in the Senate. He's been in the pocket of special interests himself. If one looks very closely at the at the Dole record, there's not much to recommend it. But I think this is this is the end of of this system in so many ways. I think that's why we've got to to face up to the problem in both parties and and reform this system from the ground up. I don't think the Clintons are are special cases at all. I think they're emblematic of that failure, and and this election is a terrible choice.
 
 [01:15:48] Art Bell:  
 Roger, who do you like?
@@ -1018,7 +1018,7 @@ I don't want to get into it.
 Well, then why did you mention it?
 
 [01:43:58] Caller 15 (Holly):  
-Because it's how I did it. I I I can communicate with anybody on this earth through mental telepathy.
+Because it's how I did it. I can communicate with anybody on this earth through mental telepathy.
 
 [01:44:05] Art Bell:  
 Wow.
@@ -1309,7 +1309,7 @@ Ask for levitation calls, and you get them.
 No, I'm serious.
 
 [01:50:28] Art Bell:  
-You floated up above the the the base of the chamber. How far?
+You floated up above the base of the chamber. How far?
 
 [01:50:33] Caller 19:  
 All the way up to the ceiling of the of the queen chamber.
@@ -2065,7 +2065,7 @@ Well, let's wait. Let's see what happens in the Supreme Court. You know, Bob Dol
 Yeah, I heard that.
 
 [02:13:08] Caller 30 (Rittmeister Gerhard):  
-And he was saying something very much in tune with that. So the conservatives are really going to turn out in California because of the CCRI. It's going to be big time in California, and Clinton is going to choke. I mean, by the time the the the scabrous, corruption-ridden Clintonistas in D DC, are through the next couple of months, they are going to be so busy trying to defend themselves from every single direction. Not to mention the direction of Paula Jones is looking at them.
+And he was saying something very much in tune with that. So the conservatives are really going to turn out in California because of the CCRI. It's going to be big time in California, and Clinton is going to choke. I mean, by the time the scabrous, corruption-ridden Clintonistas in D DC, are through the next couple of months, they are going to be so busy trying to defend themselves from every single direction. Not to mention the direction of Paula Jones is looking at them.
 
 [02:13:44] Art Bell:  
 Oh, you know, I heard a report that that might be settled. Have you heard anything about that?
@@ -2164,7 +2164,7 @@ Good morning.
 What's up with Gerbil Meister Wigfart?
 
 [02:15:54] Art Bell:  
-Now that that that's not a nice thing to say at all.
+Now that's not a nice thing to say at all.
 
 [02:15:57] Caller 32:  
 Well, I don't really know what his name is. I know it's not nice, but
@@ -2562,7 +2562,7 @@ Well, then maybe there's one part of it that I must be not doing right or someth
 You levitate.
 
 [02:34:06] Art Bell:  
-Well, no, I I I I go up a little bit. I jump. White men can jump, and then I come back down.
+Well, no, I go up a little bit. I jump. White men can jump, and then I come back down.
 
 [02:34:14] Caller 37 (Rob):  
 Well, you're still levitating for a few seconds.

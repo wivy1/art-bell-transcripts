@@ -44,7 +44,7 @@ When you orchestrate the successful penetration of those targets, that is facili
 Of. When you say select targets, you mean you were the guy who decided where the important defense facilities were, how many megatons would be placed on it, that sort of thing.
 
 [00:06:56] Edward A. Dames:  
-No, I'm talking about intelligence targeting. Intelligence targeting. For instance, what really are the parameters of a certain ICBM? Let's say the SS-18 missile. What what does it really have inside of it, and how are we going to get information? Should we should we choose this target, or should we look at say another country's biological warfare program? Those decisions were left to me, and also the actual execution of the mission after I I organized teams and. infrastructures to to to deal and adjudicate the problem.
+No, I'm talking about intelligence targeting. Intelligence targeting. For instance, what really are the parameters of a certain ICBM? Let's say the SS-18 missile. What what does it really have inside of it, and how are we going to get information? Should we should we choose this target, or should we look at say another country's biological warfare program? Those decisions were left to me, and also the actual execution of the mission after I I organized teams and. infrastructures to deal and adjudicate the problem.
 
 [00:07:37] Art Bell:  
 Did these involve on the ground, in country assets?
@@ -56,7 +56,7 @@ They involved everything. They involved boxes in the sky that looked down and th
 Right, and and so I guess that brings us to at some point, you got converted from that sort of intelligence work to what we know as and will explain in a moment, a remote viewing. How in the world can you talk about how that project got started-the genesis of it.
 
 [00:08:19] Edward A. Dames:  
-Yes, I can in both a general and a specific way, but the specifics aren't aren't that interesting. Essentially, the CIA and the Army saw some promise in using naturally gifted psychics to explore remotely-that is, at a distance-foreign intelligence problems. And an experiment was begun at Stanford Research Institute in the late 1970s under the auspices of Dr. Harold Puthoff and the Remote Viewing Laboratory there to take a look at the performance of some of these natural psychics. And it was deemed by the CIA and later by the Army that there was something worthy of being looked at, so money was thrown at that-a few million dollars a year, actually a couple of million dollars a year for the first several years. And what we were looking for was one, proof that the capability existed, and two, validation that it could be useful against in intelligence operations. And that's essentially where the money began to to to flow. All
+Yes, I can in both a general and a specific way, but the specifics aren't aren't that interesting. Essentially, the CIA and the Army saw some promise in using naturally gifted psychics to explore remotely-that is, at a distance-foreign intelligence problems. And an experiment was begun at Stanford Research Institute in the late 1970s under the auspices of Dr. Harold Puthoff and the Remote Viewing Laboratory there to take a look at the performance of some of these natural psychics. And it was deemed by the CIA and later by the Army that there was something worthy of being looked at, so money was thrown at that-a few million dollars a year, actually a couple of million dollars a year for the first several years. And what we were looking for was one, proof that the capability existed, and two, validation that it could be useful against in intelligence operations. And that's essentially where the money began to flow. All
 
 [00:09:29] Art Bell:  
 Right, I saw Stansfield Turner, former CIA head, affirm on a videotape that you sent. It was a Seattle story, I think. He affirmed, "Yes, this works." Yes, he said. We had one psychic, for example, that described specific military installations inside the Soviet Union, information that turned out to be in detail correct. So, so he said it works. And then there was the head of the Navy, at the time they interviewed as well, and he said, "Yes, there is such an operation underway. No, I won't talk about it, and I can't talk about it." So everybody way up is affirming that all this went on, but they still won't talk about it, will they?
@@ -670,7 +670,7 @@ Lot of human traffic, a lot of source of bacteria. They're geographically isolat
 Yeah, I was going to say if these winds descend on the central latitudes, then there will be climate changes elsewhere as a result as as a result of that, and so areas that previously have not been able to grow food might be able to, or areas that have been arid will be wet, or what other changes will result from this?
 
 [01:17:49] Edward A. Dames:  
-Not sure. Just storms, vicious storms, and chaos. I I would not take too much of a chance in trying to predict what might change and where might change. there'll be no continuity for crop growing unless you get crops into a place where they're protected and and and the light is maintained and controlled.
+Not sure. Just storms, vicious storms, and chaos. I I would not take too much of a chance in trying to predict what might change and where might change. there'll be no continuity for crop growing unless you get crops into a place where they're protected and the light is maintained and controlled.
 
 [01:18:10] Art Bell:  
 Key phrase is chaos. Then.
@@ -888,7 +888,7 @@ Of the new solar system.
 Yes, about eight light years or a little bit away. We've
 
 [01:37:49] Edward A. Dames:  
-Begun to take a look at that, and that's kind of an easy target for us. So we we we're beginning to sketch the planets around it. There are three planets. One is a gas giant. Two other small ones have their own moons. One five, another seven moons, and we're beginning to explore the the surfaces of each one of those planets. The two small ones planets we call them Planet Enoch and Planet Aaron. Planet Enoch appears have organic matter. We'll take a look at that and describe it for exobiologists, exogeologists. Planet Piona, we call the gas giant. That'll be the last one that we survey.
+Begun to take a look at that, and that's kind of an easy target for us. So we're beginning to sketch the planets around it. There are three planets. One is a gas giant. Two other small ones have their own moons. One five, another seven moons, and we're beginning to explore the the surfaces of each one of those planets. The two small ones planets we call them Planet Enoch and Planet Aaron. Planet Enoch appears have organic matter. We'll take a look at that and describe it for exobiologists, exogeologists. Planet Piona, we call the gas giant. That'll be the last one that we survey.
 
 [01:38:27] Art Bell:  
 With all you have to say about what has occurred to Earth and the insult to Earth, shouldn't we be expanding our space program to look toward other planets possibly that could be inhabited by by humans who don't really want to live underground?
@@ -1050,7 +1050,7 @@ KT.
 KT event, yes.
 
 [01:46:55] Edward A. Dames:  
-Event, yes. It looks as if the KT event did did kill off the dinosaurs or possibly lots of things during the Jurassic. But it did something else too that's very interesting. It appears to have sideswiped Mars to the point where it it it really disabled the atmosphere and sort of set into motion a dynamic, which robbed Mars of its atmosphere.
+Event, yes. It looks as if the KT event did did kill off the dinosaurs or possibly lots of things during the Jurassic. But it did something else too that's very interesting. It appears to have sideswiped Mars to the point where it really disabled the atmosphere and sort of set into motion a dynamic, which robbed Mars of its atmosphere.
 
 [01:47:23] Art Bell:  
 There is thought to be, and I had a physicist on the show last night. I know you heard
@@ -1092,7 +1092,7 @@ Ten. The students are required to take a mid-course break.
 Required to. In other words, it's so damn intensive they've got to take the break.
 
 [01:49:49] Edward A. Dames:  
-Yeah, they do. And not only is intensive work-wise, it changes their lives forever. One can no longer look at at at things the way they did after they've through this course.
+Yeah, they do. And not only is intensive work-wise, it changes their lives forever. One can no longer look at things the way they did after they've through this course.
 
 [01:50:03] Art Bell:  
 Major, do you accept anybody, or is there some sort of litmus test or test that you apply to those who would wish to take training with you?
@@ -1176,7 +1176,7 @@ That's just a piece of the action. There, it's one thing, and when by telling mo
 Yes.
 
 [01:56:11] Edward A. Dames:  
-My corporation has really got to double check and triple check it to work before we go public. If we have, if we attain that degree of credibility in the public eye, we really will be able to save lives. Not all of them, and people will still poo-poo the the the very existence of this kind type of thing. But others will listen and will scare people enough. Will scare mothers and fathers enough in some instances where they will take their babies off of hormone injected milk.
+My corporation has really got to double check and triple check it to work before we go public. If we have, if we attain that degree of credibility in the public eye, we really will be able to save lives. Not all of them, and people will still poo-poo the very existence of this kind type of thing. But others will listen and will scare people enough. Will scare mothers and fathers enough in some instances where they will take their babies off of hormone injected milk.
 
 [01:56:43] Art Bell:  
 Mother's milk, then.
@@ -1569,7 +1569,7 @@ Here, I agree with you. I agree with you.
 People are going to find out exactly what's going on in this country, and that's good. And as far as that guy who tried to tried to kill those Republicans, that extremist that tried to kill the Republicans, I am. I want you to know, Art, that I'm against killing Republicans. Beating beating Republicans, maybe, but I don't kill Republicans.
 
 [02:19:17] Art Bell:  
-A severe beating. Goodbye, Charlie. There is sort of a you can tell when he feels very seriously about something. He protesteth too much. Number one. Number two. His voice rises to a higher octave, whine. That's how you can know when Charles really cares about something. It goes up to it goes up to well, as a matter of fact, it it it goes from a voice about like this, and then it begins to get higher and higher and higher and higher until finally, totally whining on the radio. Oh, feel good. Into the self. Oh, no. ha ha! Yeah, I know. No shame, right? But his voice does get like that, doesn't it? Didn't that about nail it?
+A severe beating. Goodbye, Charlie. There is sort of a you can tell when he feels very seriously about something. He protesteth too much. Number one. Number two. His voice rises to a higher octave, whine. That's how you can know when Charles really cares about something. It goes up to it goes up to well, as a matter of fact, it goes from a voice about like this, and then it begins to get higher and higher and higher and higher until finally, totally whining on the radio. Oh, feel good. Into the self. Oh, no. ha ha! Yeah, I know. No shame, right? But his voice does get like that, doesn't it? Didn't that about nail it?
 
 [02:21:16] Art Bell:  
 Can you imagine daughters of a preacher man? Come on, wake up. This gets blood going, guaranteed. Adrenaline, it's gotta be pumping. Pointer Sisters.
