@@ -683,7 +683,7 @@ Few times?
 I might try to avoid.
 
 [00:33:35] Art Bell:  
-All right, back now, Mike, to you. So this went on. There was five days, pure hell. I mean, Travis was gone for five days. What did that- what happened? You you you talked to the police the first time, I guess. They arrived and you started telling them this story.
+All right, back now, Mike, to you. So this went on. There was five days, pure hell. I mean, Travis was gone for five days. What did that- what happened? You talked to the police the first time, I guess. They arrived and you started telling them this story.
 
 [00:33:55] Mike Rogers:  
 Yeah, it was it was a very harrowing five days. Believe me, it it was the worst five days of my life, and it didn't get much better the next several days after that. But, yeah, they- the sheriff, although he's always held held a line publicly that he's skeptical.
@@ -726,7 +726,7 @@ Oh, gosh, fifty to a hundred. I don't know how many. I'd just be taking guesses.
 
 Everything from pop tops to beer cans to old oil bottles. You name it. Old pieces of logging equipment. You know pieces of cable and whatnot.
 
-They literally slicked those woods up, and they'd come back and throw them in the back of the pickups. And they they they had piles of debris there that was gathered up.
+They literally slicked those woods up, and they'd come back and throw them in the back of the pickups. And they had piles of debris there that was gathered up.
 
 This is how thorough the search was. They were looking for every little speck or clue that they could find, and managed to clean up the forest in the process. And I thought that was kind of funny. I always have since then thought that was kind of an interesting little part of the whole thing.
 
@@ -832,7 +832,7 @@ No, that was- that was, again- that, you know that's the condensation of a much 
 I'm sure you were thinking, "Travis is never going to be found. I'm either going to be suspected of being or put on trial for murder or something like that."
 
 [00:40:49] Mike Rogers:  
-Yeah, by the fourth day of the search- by the second day of the search, those those accusations were beginning to arise, and and and by the end of the fourth day of the search,
+Yeah, by the fourth day of the search- by the second day of the search, those those accusations were beginning to arise, and by the end of the fourth day of the search,
 
 [00:41:01] Art Bell:  
 They were hot and heavy.
