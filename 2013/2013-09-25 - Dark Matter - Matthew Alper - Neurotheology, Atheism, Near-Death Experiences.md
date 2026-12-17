@@ -10,19 +10,19 @@ Wanna take a ride? From the high desert and the great American Southwest exclusi
 [00:01:47] Art Bell:  
 Good evening and welcome to Extraterrestrial Radio. This is Dark Matter and I am Art Bell. It's great to be here. I want to say right away that if your religious sensibilities are offended easily, please leave. Just turn off the radio and go away. If on the other hand you're intellectually challenged and your faith can take a little challenge and hold up well, stay where you are, but you know if you're gonna cry like a baby, run. That's just a little warning before the show tonight.
 
-Few things, actually, quite a few things, before we get to Matthew Alper. I got an email which I kind of liked. Art, I had a dream or a nightmare after last night's show. Art, it was that a meteor was heading straight for Earth, and NASA developed a plan to change its trajectory just by enough to make it miss Earth by a few miles. But about ten minutes before it was going to pass Earth, NASA notified the world that they screwed up on their original calculations, and the meteor was actually going to miss Earth, with no interference from man. But because of their error in calculations, it was now going to impact Earth. So it was going to pass on by, but since we screwed with it, we all died. It was a big flash, and then I woke up. Bad nightmare. Good show though, Art. Sorry about that.
+Few things, actually, quite a few things, before we get to Matthew Alper. I got an email which I kind of liked. Art, I had a dream or a nightmare after last night's show. Art, it was that a meteor was heading straight for Earth, and NASA developed a plan to change its trajectory just by enough to make it miss Earth by a few miles. But about 10 minutes before it was going to pass Earth, NASA notified the world that they screwed up on their original calculations, and the meteor was actually going to miss Earth, with no interference from man. But because of their error in calculations, it was now going to impact Earth. So it was going to pass on by, but since we screwed with it, we all died. It was a big flash, and then I woke up. Bad nightmare. Good show though, Art. Sorry about that.
 
-And this, I was shocked, surprised, and happy to see. The way the planets influence the flow of dark matter into the sun, now may explain one of the biggest mysteries in science, say particle physicists. The sun's 11-year cycle is one of science's greatest mysteries. Astronomers have watched in fascination for centuries now as the number of sunspots increases and then decreases over a regular cycle of almost exactly 11 years. More recently, they seem to have discovered that at the same time, the sun's visible light luminosity changes about 10 to the minus three, while its X-ray luminosity changes by a factor of a hundred. So anyway, they're saying that sunspots coming and going, the 11-year cycle, is all produced by what else? Dark matter. Go dark matter.
+And this, I was shocked, surprised, and happy to see. The way the planets influence the flow of dark matter into the sun, now may explain one of the biggest mysteries in science, say particle physicists. The sun's 11-year cycle is one of science's greatest mysteries. Astronomers have watched in fascination for centuries now as the number of sunspots increases and then decreases over a regular cycle of almost exactly 11 years. More recently, they seem to have discovered that at the same time, the sun's visible light luminosity changes about 10^-3, while its X-ray luminosity changes by a factor of 100. So anyway, they're saying that sunspots coming and going, the 11-year cycle, is all produced by what else? Dark matter. Go dark matter.
 
 I hear somebody listening to Shostak, Seth Shostak, last night. Reminds me of something I'd read about Thomas Jefferson. Back in his day, nobody understood meteors, and scientists didn't believe even firsthand reports. At some point, a couple of scientists from Harvard, I believe, tracked a meteor, recovered it, and proceeded to tell everybody about it. Jefferson's response was, "I'd sooner believe two Harvard doctors are lying than to believe rocks fall out of the sky." I value SETI, but you know they're searching time as well as space, and they don't know what they're looking for. Thinking that advanced societies use lots of energy is kind of like a 19th-century cowboy wondering about the horse poop problem in 21st-century New York. I had a lot of a wormhole stuff about Seth not believing in UFOs and all the rest of it. It's okay, I'm on to Shostak.
 
-All right, you now have a very good reason to go to ArtBell.com. I really got a good story up there for you. You remember the other night I mentioned that two hydrogen bombs had been mistakenly dropped on North Carolina. Didn't go off. Save for one little safety feature that had three or four volts in the right way and didn't change. Four, there were four safety things that would keep a bomb from going off after a B-52 disintegrates in midair and the bombs drop, and three of the failsafes failed. Well, the whole story was sent to me by a listener early today, and I've had Keith post it at ArtBell.com. Imagine that, all those years later, they say, "Oops, we dropped a couple of hydrogen bombs." Now, hydrogen bombs are really big. These would have been about 200 times bigger than Hiroshima and Nagasaki. So, in other words, goodbye, a lot of the East Coast, and goodbye forever, or at least you know, many, many, many generations. You were about three volts or four volts separated from eternity. You can read about it on my website if you want to.
+All right, you now have a very good reason to go to artbell.com. I really got a good story up there for you. You remember the other night I mentioned that two hydrogen bombs had been mistakenly dropped on North Carolina. Didn't go off. Save for one little safety feature that had three or four volts in the right way and didn't change. Four, there were four safety things that would keep a bomb from going off after a B-52 disintegrates in midair and the bombs drop, and three of the failsafes failed. Well, the whole story was sent to me by a listener early today, and I've had Keith post it at artbell.com. Imagine that, all those years later, they say, "Oops, we dropped a couple of hydrogen bombs." Now, hydrogen bombs are really big. These would have been about 200 times bigger than Hiroshima and Nagasaki. So, in other words, goodbye, a lot of the East Coast, and goodbye forever, or at least you know, many, many, many generations. You were about three volts or four volts separated from eternity. You can read about it on my website if you want to.
 
-Oh, the 90-minute cut off. Well, this continues to be something that SiriusXM is working on. They said they will look into it for you. I even had somebody say, you know, I downloaded something on demand or whatever it was, and it's still cut off. That's really crazy. So we'll just have to wait and see what happens. They're working on it, doing the best they can.
+Oh, the 90-minute cutoff. Well, this continues to be something that SiriusXM is working on. They said they will look into it for you. I even had somebody say, you know, I downloaded something on demand or whatever it was, and it's still cut off. That's really crazy. So we'll just have to wait and see what happens. They're working on it, doing the best they can.
 
 Remember, I said that I think people are afraid of comets because it's in our DNA. I do believe that, by the way. I think that we have an innate fear of comets, and I think it's from something that happened to man long ago, and it's in our DNA. Matthew Alper will like that concept because he thinks God is in our DNA too.
 
-Now, somebody writes: "Aren't being scared of things we don't quite understand or things out of the ordinary is a trait left over from evolution for survival? Our ancestors from eons ago needed things like this to stay alive. Weird looking animal with big fangs, stay away. Mountain man shooting flame, a flaming hot liquid, strange, stay away. Another one is kids being afraid of the dark." What do you mean, kids? I still don't like the dark. Anyway, what is that? Well, way back when, when things still went bump in the night, as if they don't now. If an infant was left alone in the dark, they should be so scared they remained silent.
+Now, somebody writes: "Art, being scared of things we don't quite understand or things out of the ordinary is a trait left over from evolution for survival. Our ancestors from eons ago needed things like this to stay alive. Weird looking animal with big fangs, stay away. Mountain man shooting flame, a flaming hot liquid, strange, stay away. Another one is kids being afraid of the dark." What do you mean, kids? I still don't like the dark. Anyway, what is that? Well, way back when, when things still went bump in the night, as if they don't now. If an infant was left alone in the dark, they should be so scared they remained silent.
 
 And then I really want to note this: the best book I ever read in my life was called Gravity. It was by a gal named Tess Gerritsen that I interviewed here on the air. Long time listeners, you'll remember it. A lot of you, I bet, read that book, and a lot of you probably now are thinking, "Wow, it was made into a movie." No, uh-uh, uh-uh. There is a movie coming out called Gravity, and strangely, it has a female up in a space station just like the book we read, and yet it is not Tess Gerritsen's book. Just so you know ahead of time, and you don't go running in to see it because you read Tess's book. Not the same.
 
@@ -83,7 +83,7 @@ Same here.
 a lot of years, right?
 
 [00:19:47] Matthew Alper:  
-A lot of years - thirteen, fourteen, fifteen years ago, a third of my life ago - we spoke.
+A lot of years - 13, 14, 15 years ago, a third of my life ago - we spoke.
 
 [00:19:53] Art Bell:  
 Oh my God, was it that long?
@@ -104,7 +104,7 @@ atheist.
 Somewhat. Well, actually, there are numerous interpretations. I take a kind of hard line approach. Okay. My definition of atheism is someone who not only does not believe in God, but does not believe in a spiritual realm. Period. See, I've gone to like atheist conventions and spoken, and you get a lot of like, rah rah, down with religion, down with the church and the Pope and whatnot, and even down with God. But then if I start probing and asking, like, well, who here thinks that they have a soul? Hands will still go up, and I'm like, that's not my atheism.
 
 [00:20:42] Art Bell:  
-So okay, so your hardline atheist means no spiritual stuff at all, zero zip. Buddhists go away. Everything, I don't care what religion you are, you're not interested.
+So okay, so you're a hardline atheist means no spiritual stuff at all, zero zip. Buddhists go away. Everything, I don't care what religion you are, you're not interested.
 
 [00:20:55] Matthew Alper:  
 Well, I basically believe in the physical realm. I don't believe that there's any type of transcendental reality that supersedes the physical.
@@ -128,7 +128,7 @@ I didn't say nightmare. I. All right, so you believe in essentially nothing. Tha
 Well, that's an easy answer: coffee. Next question. Okay.
 
 [00:22:07] Art Bell:  
-Gee, where to go from there? You threw everybody away. All right, you're the reason you're here. I mean, we're going to break tonight into two parts, I guess, because you wrote another book. Am I correct?
+Gee, where to go from there? You just blew everybody away. All right, you're the reason you're here. I mean, we're going to break tonight into two parts, I guess, because you wrote another book. Am I correct?
 
 [00:22:19] Matthew Alper:  
 Yes. Though you know we can sort of sum that one up more easily. You know, there's so much to cover. It took like eight of eight shows together, three to four hours each, to get through the God Part of the brain, so I'm all revved up and ready to tackle that one. But I'd be glad to discuss *Icarus of Brooklyn: A Spiritual Quest Gone Wrong*. The basically the prequel to God Part, how I came to writing this book, my own sort of spiritual journey gone awry.
@@ -234,7 +234,7 @@ Did this quest that you were on through college, and then as you just described,
 Absolutely, yeah, yeah. I was studying world religion, world mythology. I was dropping every psychedelic drug under the sun to see if I could transcend. I was meditating-
 
 [00:28:23] Art Bell:  
-Hopeful in seeing something. I guess I don't know, but I'm not sure that it'll lead you to God.
+It's helpful in seeing something. I guess I don't know, but I'm not sure that it'll lead you to God.
 
 [00:28:30] Matthew Alper:  
 Right? It led me to altered states of consciousness, but it never led me to anything that seemed like a definitive proof. Actually, I mean, I'll say that my you know, again, at about age 30, at that point, I was living in Germany, working as a screenwriter, and things were going well, but there was always that thorn in the back of my head, just sort of nagging, like you still haven't figured out God, and you probably never will. And but I actually kind of stopped asking. I was just like, all right, philosophy's for children, time to put all that aside and like become a member of society, get a roof over my head, pay bills and whatnot.
@@ -269,7 +269,7 @@ Well, what I'm suggesting is that basically with the evolution of self-conscious
 Right.
 
 [00:32:32] Matthew Alper:  
-However, the one that stood out to me is the most interesting and the most compelling was self-conscious awareness. We're the only animal that recognizes our own reflections, that can contemplate the meaning of existence and our place in it, that are aware of our own destinies and our own mortalities, that basically can experience existential angst, the knowledge that we and all of our loved ones are one day going to die.
+However, the one that stood out to me as the most interesting and the most compelling was self-conscious awareness. We're the only animal that recognizes our own reflections, that can contemplate the meaning of existence and our place in it, that are aware of our own destinies and our own mortalities, that basically can experience existential angst, the knowledge that we and all of our loved ones are one day going to die.
 
 [00:33:05] Art Bell:  
 So, but again, again, you are saying it is that that fear, the fear of mortality, of dying-
@@ -281,13 +281,13 @@ Right? Well, what I am saying-
 that causes us to reach out somehow or another and latch on to the concept of God.
 
 [00:33:18] Matthew Alper:  
-Okay, close, but not totally the picture, because what I am saying is that as we were evolving as an animal during the hominid evolution, the various stages we went through of primitive man from Homo erectus and Australopithecus and all of those sub creatures that came before us, that as we were evolving and we evolved this sense of self conscious awareness, that once we became aware of our own mortalities, even though again it made us the most powerful species on Earth, which is an important part of the formula because it enabled us the power of self-modification. Because for now on, because we are aware of ourselves, let's say it gets cold, we don't have to wait like all the other species and sit back dumbly and wait for natural selection to give us a thicker coat of fur five million years later. We can say, "Ooh, I'm cold," and we can sew ourselves a coat in an hour. So we've been able to transform the planet as a result of that one trait, self-conscious awareness.
+Okay, close, but not totally the picture, because what I am saying is that as we were evolving as an animal during the hominid evolution, the various stages we went through of primitive man from Homo erectus and Australopithecus and all of those subcreatures that came before us, that as we were evolving and we evolved this sense of self conscious awareness, that once we became aware of our own mortalities, even though again it made us the most powerful species on Earth, which is an important part of the formula because it enabled us the power of self-modification. Because from now on, because we are aware of ourselves, let's say it gets cold, we don't have to wait like all the other species and sit back dumbly and wait for natural selection to give us a thicker coat of fur five million years later. We can say, "Ooh, I'm cold," and we can sew ourselves a coat in an hour. So we've been able to transform the planet as a result of that one trait, self-conscious awareness.
 
-But the drawback was it made us aware of our mortalities and the anxiety that came, the existential angst that came with that awareness. I'm suggesting was so powerful, so overwhelming that it may have wiped out the species had nature not selected a cognitive modification, basically a part of the brain that compels us to believe that there's this other realm out there, so that we now feel that even though the physical body will die, that this other part, this spirit, will persevere and live forever more. So it basically it's a coping mechanism. It alleviates the horror of knowing that we're going to lose everything we have. With other species, they can fight or flee their fears. We can there's nowhere to run or fight against death.
+But the drawback was it made us aware of our mortalities and the anxiety that came, the existential angst that came with that awareness. I'm suggesting was so powerful, so overwhelming that it may have wiped out the species had nature not selected a cognitive modification, basically a part of the brain that compels us to believe that there's this other realm out there, so that we now feel that even though the physical body will die, that this other part, this spirit, will persevere and live forevermore. So it basically it's a coping mechanism. It alleviates the horror of knowing that we're going to lose everything we have. With other species, they can fight or flee their fears. We can there's nowhere to run or fight against death.
 
-So I'm suggesting that we are now hardwired. Our species has parts of our just like we have parts of our brain that are responsible for musical consciousness, language intelligence. That if you damage those parts, you lose your musical ability or your language ability. Our abilities are connected to the brain. I'm suggesting that there are parts of the brain that just as physical and compel us to have these this belief that there's this other realm out there, and which is basically what has birthed every religion and mythology from the history of man.
+So I'm suggesting that we are now hardwired. Our species has parts of our just like we have parts of our brain that are responsible for musical consciousness, language intelligence. That if you damage those parts, you lose your musical ability or your language ability. Our abilities are connected to the brain. I'm suggesting that there are parts of the brain that are just as physical and compel us to have these this belief that there's this other realm out there, and which is basically what has birthed every religion and mythology from the history of man.
 
-So it's not like it for it compels us to believe our brains. It's wired into us. It's part of the software in our heads have this sensibility, like you were talking about the Matrix, if there was one of the plugs in the Matrix that was like the religion plug, that basically had us perceiving reality from this peculiar bent that there's something else, and it kind of allowed us to deal with death and move on, and you know, so, so that's what I'm suggesting that it's wired into us. It's not like a decision we make.
+So it's not like it for it compels us to believe our brains. It's wired into us. It's part of the software in our heads to have this sensibility, like you were talking about the Matrix, if there was one of the plugs in the Matrix that was like the religion plug, that basically had us perceiving reality from this peculiar bent that there's something else, and it kind of allowed us to deal with death and move on, and you know, so, so that's what I'm suggesting that it's wired into us. It's not like a decision we make.
 
 [00:36:23] Art Bell:  
 All right, there have been a lot of years that have gone by since you presented this. Now, I think it's fair to ask you, MRIs, various ways of looking at the brain when people pray, when they're in meditative states. There must be some by now physical evidence for this God Part of the brain, right?
@@ -305,7 +305,7 @@ Okay. Well, I basically break the argument into four major points, or at least t
 Oh, that all sounds really complicated.
 
 [00:37:13] Matthew Alper:  
-No, no, I'll simplify it. I'll make it-
+No, no, I'll simplify it. I'll make it quite simple.
 
 [00:37:14] Art Bell:  
 No, no, no. Simplify it after the break. We're gonna take a quick break here. Actually, about five minutes. So relax and come back with your proof. All right. That's Matthew Alper, and I warned you. Remember, I warned you. On top of everything else, he's got a New York accent, so beware of the Alper. By the way, this is for you, Matthew.
@@ -314,14 +314,14 @@ No, no, no. Simplify it after the break. We're gonna take a quick break here. Ac
 Wanna take a ride? To initiate a dialogue sequence with Art Bell, please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [00:39:23] Art Bell:  
-Some of them want to convert you. Hi everybody, my guest is Matthew Alper, and he has written books some time ago called "Sweet Dreams (Are Made of This)." No, the God Part of the Brain. It's fascinating, and the reason I'm having him back is I don't completely disagree with him, nor do I completely agree with him.
+Some of them want to convert you. Hi everybody, my guest is Matthew Alper, and he has written a book some time ago called "Sweet Dreams (Are Made of This)." No, The God Part of the Brain. It's fascinating, and the reason I'm having him back is I don't completely disagree with him, nor do I completely agree with him.
 
 Actually, to make myself clear, my attitude is this: I kind of believe in God. However, you know, 68 years old now, contemplating my own mortality could occur any minute, and I sort of feel this way. If there's a God, that's cool, and I'm looking forward to it. If there isn't, then I'll never be disappointed. I'll never know anything. It'll just be blackness, kind of like when you go to sleep, right? You're in a good, deep sleep, and there'll be nothing. So either there's a God and it's time for a party on up, or there's not, and I won't miss a thing.
 
 Matthew, that's kind of where I stand. Now, you stand firmly on the no, there's no God, nor even spiritual stuff is out. Actually, all of it's bunk. So we were getting to the phys or the you know the proof part of this, and so proceed.
 
 [00:40:59] Matthew Alper:  
-Okay. I may have thrown out a few fancy words. If I do, I will make sure to explain them. They're easily simplified. So let's start with the socio biological argument. Sociobiology is basically it's a science. It's a sort of modern twist on basic Darwinian evolutionary theory, and it basically suggests, whereas Darwinian theory says that any trait that's universal to any species must have a genetic component. So the fact that all cats have whiskers or a tail, or that humans have a nose in the middle of their face, it's not a coincidence. It's because it's in our genetic code, somewhere in our chromosomes, or what we could call nose genes, or basically you know every part of us, skin genes, eye genes.
+Okay. I may have thrown out a few fancy words. If I do, I will make sure to explain them. They're easily simplified. So let's start with the sociobiological argument. Sociobiology is basically it's a science. It's a sort of modern twist on basic Darwinian evolutionary theory, and it basically suggests, whereas Darwinian theory says that any trait that's universal to any species must have a genetic component. So the fact that all cats have whiskers or a tail, or that humans have a nose in the middle of their face, it's not a coincidence. It's because it's in our genetic code, somewhere in our chromosomes, or what we could call nose genes, or basically you know every part of us, skin genes, eye genes.
 
 [00:41:52] Art Bell:  
 That's fair.
@@ -333,7 +333,7 @@ Okay. Right. Otherwise it would all be chaos. It would just be an accident. We'd
 What was that? That was 41 degrees. Was that?
 
 [00:42:42] Matthew Alper:  
-Yes, 41.
+Yes, 41 degrees.
 
 [00:42:43] Art Bell:  
 41 degrees. I sometimes make it 41. Yeah.
@@ -461,7 +461,7 @@ Yes,
 Even near-death.
 
 [00:53:02] Matthew Alper:  
-Yes, well that's a different phenomenon. What you're talking about is a transcranial magnetic stimulator, which electromagnetically stimulates specific points in the brain, and if you point it at like the temporal lobe, for instance, some of these other parts it can induce a religious experience, which eventually I'm going to get to with the whole that ethnobotany, the last proof I'll go to, which is when people take certain drugs or plants to do the same thing, again suggesting it's all chemical in nature.
+Yes, well that's a different phenomenon. What you're talking about is a transcranial magnetic stimulator, which electromagnetically stimulates specific points in the brain, and if you point it at like the temporal lobe, for instance, or some of these other parts it can induce a religious experience, which eventually I'm going to get to with the whole that ethnobotany, the last proof I'll go to, which is when people take certain drugs or plants to do the same thing, again suggesting it's all chemical in nature.
 
 But back to the neurophysiological, the same person who was going around with his transcranial magnetic stimulator was also interviewing people, and in his interviews with high school students, he found that one out of five of them who reportedly you said you know said that they were very religious, had also reported that they suffered some type of traumatic brain injury during their lives.
 
@@ -485,10 +485,10 @@ Yeah. Well, sorry about that, people.
 Deal with it. Yeah. Okay. Now.
 
 [00:56:01] Matthew Alper:  
-Okay. Shall I?
+Okay. Shall I sell it?
 
 [00:56:02] Art Bell:  
-There's you. You separate. Right. Religious and spiritualism. Religion and spiritualism.
+You separate, right. Religious and spiritualism. Religion and spiritualism.
 
 [00:56:10] Matthew Alper:  
 Well, basically, I write that there are two distinct instincts going on here. Two part, two separate regions in the brain that are doing two separate things. So I basically break it into the spiritual instinct and the religious instinct. So spirituality and religiosity are two separate things. So yes.
@@ -508,7 +508,7 @@ A lot of people say that.
 Yeah. So meaning they can connect with the experience of like the oneness with the universe, and that if they meditate or pray, it relaxes them. They feel, you know, again they feel one with God.
 
 [00:58:27] Art Bell:  
-All right. They cannot embrace God, but they can embrace some form of spiritual.
+All right. They cannot embrace God, but they can embrace some form of spiritual religion.
 
 [00:58:33] Matthew Alper:  
 Well, in some cases, it might be God. It doesn't mean like religion. It doesn't mean that you can be. It doesn't mean that spirituality negates God. It just means that you believe in some aspect of a spiritual realm, but you might not. You might not abide by any particular rituals. You might not feel you need to go to church or confess to a priest or any of the above. But you still feel that you're connected to the spiritual realm.
@@ -541,7 +541,7 @@ Okay.
 Why are there?
 
 [00:59:43] Matthew Alper:  
-Okay. Well, basically, for every physical trait we possess, we fall into a bell curve. You take any given population, let's say a random sample of 1,000 people, and you measure them, let's say a physical trait like height. Basically, the majority will have will fall into the category of what we will call average height, the bulge of the bell curve. And on the tapering extremes, there might be 10%, let's say, who are shorter than the norm, and 10% that are taller than the norm. Again-
+Okay. Well, basically, for every physical trait we possess, we fall into a bell curve. If you take any given population, let's say a random sample of 1,000 people, and you measure them, let's say a physical trait like height. Basically, the majority will have will fall into the category of what we will call average height, the bulge of the bell curve. And on the tapering extremes, there might be 10%, let's say, who are shorter than the norm, and 10% that are taller than the norm. Again-
 
 [01:00:16] Art Bell:  
 A bulging bell curve. I have a bulging bell curve.
@@ -553,7 +553,7 @@ Well, I'm sure that makes your wife very happy.
 No, that's not that one. Ah. Anyway.
 
 [01:00:26] Matthew Alper:  
-Okay. Anyway, so let's take something, you know, a more abstract trait like musicality. Same thing. You take a random sampling of 1,000 people from any culture, and you investigate their musical abilities, and you'll find the same bell curve will ensue. That the average person, the majority of people that you poll, will have what we would call average musical intelligence or musical ability. They can hum a tune. If you clap in rhythm, they can copy you. But on the tapering extremes, they're going to be, let's say, 15% on either side, who are going to be either tone deaf on one end and musical savants on the extreme of the other.
+Okay. Anyway, so let's take something, you know, a more abstract trait like musicality. Same thing. You take a random sampling of 1,000 people from any culture, and you investigate their musical abilities, and you'll find the same bell curve will ensue. That the average person, the majority of people that you poll, will have what we would call average musical intelligence or musical ability. They can hum a tune. If you clap in rhythm, they can copy you. But on the tapering extremes, they're going to be, let's say, 15% on either side, who are going to be either tone deaf on one end and musical savants on the extreme of the other end.
 
 [01:01:13] Art Bell:  
 All right. I don't think it makes any difference. Now, for example, I have zero musical talent, Matthew. However, I would report to you this: when I listen to music that I love, I have something that approximates a spiritual experience.
@@ -609,7 +609,7 @@ Yeah.
 Interesting.
 
 [01:04:59] Matthew Alper:  
-Yeah, which would kind of fall into the bell curve, but with most developed Western nations, we are on the low end, whereas most European countries would report something closer to between third - 20 and 30% of atheism.
+Yeah, which would kind of fall into the bell curve, but with most developed Western nations, we are on the low end, whereas most European countries would report something closer to between third - 20% and 30% of atheism.
 
 [01:05:17] Art Bell:  
 Is that so?
@@ -647,9 +647,9 @@ You're listening to Dark Matter with Art Bell. For you to really matter, please 
 I wonder if falling in love is like a spiritual experience. I wonder if falling in love is like believing in God. I wonder if falling in love is a spiritual experience. Matthew, what do you think?
 
 [01:10:04] Matthew Alper:  
-Well, and I do though. Again, the God Part of the brain mostly focuses on religious and spiritual consciousness. I do go into certain peripheral items here and there, like music or love, for instance. And I think one on one of the first shows you asked me, well, what about love? Is that also just the mechanics of the brain? Are you saying that there's nothing spiritual about that? And I said, well, give it time, and eventually they will find it's the mechanics of the brain.
+Well, and I do though. Again, The God Part of the Brain mostly focuses on religious and spiritual consciousness. I do go into certain peripheral items here and there, like music or love, for instance. And I think one on one of the first shows you asked me, well, what about love? Is that also just the mechanics of the brain? Are you saying that there's nothing spiritual about that? And I said, well, give it time, and eventually they will find it's the mechanics of the brain.
 
-And since have so basically, you've got a woman, Dr. Helen Fisher at Rutgers, and it's kind of her specialty. She writes on the neuromechanics of the experience of love, and basically has found that even though lust is governed by the hormones of estrogen and testosterone, the feeling of what we call love, of being bonded by another person, is guided by our neurotransmitters, particularly two those of oxytocin and vasopressin. So, for instance, after we have sex with someone, our bodies flood with oxytocin, vasopressin; these two neurotransmitters that make us feel very connected, or what we might call in love with the person we were just with, which-
+And since have so basically, you've got a woman, Dr. Helen Fisher at Rutgers, and it's kind of her specialty. She writes on the neuromechanics of the experience of love, and basically has found that even though lust is governed by the hormones of estrogen and testosterone, the feeling of what we call love, of being bonded by another person, is guided by our neurotransmitters, particularly two, those of oxytocin and vasopressin. So, for instance, after we have sex with someone, our bodies flood with oxytocin, vasopressin; these two neurotransmitters that make us feel very connected, or what we might call in love with the person we were just with, which-
 
 [01:11:25] Art Bell:  
 Was all chemical.
@@ -725,7 +725,7 @@ Well, no, but makes good radio.
 Out of curiosity, idle curiosity, what do you see? Have you had any experiences?
 
 [01:17:56] Matthew Alper:  
-Well, and again, this is all stuff that I discuss in Icarus of Brooklyn the prequel follow up to God Part in which I discuss my drug experiences. There's a chapter drugs and meditation, and the chapter after that is called LSD. So yeah, I was exploring all sorts of psychedelics with the hopes. Again, you know, not that I expect this to curb the flow of love letters as you call them, but you know, I want people to realize that I was just a guy looking like anyone else to find God. I was hopeful that he was out there. I mean, heck, if right now I had the option between immortality in another thirty or so odd years and then nothingness forevermore, I mean, heck, I'll take eternity. That could be interesting. Like I don't.
+Well, and again, this is all stuff that I discuss in Icarus of Brooklyn the prequel follow up to God Part in which I discuss my drug experiences. There's a chapter drugs and meditation, and the chapter after that is called LSD. So yeah, I was exploring all sorts of psychedelics with the hopes. Again, you know, not that I expect this to curb the flow of love letters as you call them, but you know, I want people to realize that I was just a guy looking like anyone else to find God. I was hopeful that he was out there. I mean, heck, if right now I had the option between immortality in another 30 or so odd years and then nothingness forevermore, I mean, heck, I'll take eternity. That could be interesting. Like I don't.
 
 [01:18:44] Art Bell:  
 You know what? Part of me hears a little bit of chink in your armor. Okay. You know, like you like with the chain. Kind of wish you would discover it.
@@ -891,7 +891,7 @@ Honestly, I am. I am just like I am so convinced by evolutionary theory over cre
 Obviously.
 
 [01:32:14] Matthew Alper:  
-Right? Okay. For the same reason, and again, based on all of this very thorough research that I've done, I have such faith in this notion that it's all based in our brain. It's all perceptual. That even if it was something specific, that I came out of a coma, and was like, I don't know, numbers eight, seven, five, and let's say listed a length of 20 numbers, and my mother turned to me and said, "Oh my God, that was your grandmother's social security number and her something else number. How did you know that?" And I said, "I don't know. I had some in my when I was out cold. My grandma came to me and she told me those numbers."
+Right? Okay. For the same reason, and again, based on all of this very thorough research that I've done, I have such faith in this notion that it's all based in our brain. It's all perceptual. That even if it was something as specific, that I came out of a coma, and was like, I don't know, numbers 8, 7, 5, and let's say listed a length of 20 numbers, and my mother turned to me and said, "Oh my God, that was your grandmother's social security number and her something else number. How did you know that?" And I said, "I don't know. I had some in my when I was out cold. My grandma came to me and she told me those numbers."
 
 [01:32:58] Art Bell:  
 Well, let's add to it then. Let's say you take those numbers after disclaiming it all, and you go down to the corner store and you bet those numbers, and you hit the lottery for about $800 million.
@@ -959,12 +959,12 @@ Well, I go beyond that. We're finding exoplanets everywhere now. In other words,
 [01:41:27] Matthew Alper:  
 Well, we've yet to find one. So as much as it might be speculated, at least within our own solar system, we've yet to find definitive life. So okay, here's my take on alien life. Do I believe that somewhere in the universe, organic forms have emerged besides man? I would probably say yes. Do I think intelligent life has formed comparable to man? Even possible. Do I think we will ever meet any of them that I do not believe, and here's my reasoning, just based in the physics. Now, of course, you can negate all of this with time travel and space machines and magic wands that make you move from galaxy to galaxy in a second. But based on physics, as I understand it, based on the principles of thermodynamics, this is the problem that I see.
 
-Let's take the closest star to Earth, Alpha Centauri. Alpha Centauri is 4.2 light-years away, and it's the closest star, so it's the closest possible solar system where other life could emerge. Is it likely that it's emerged in coincidentally the nearest star to us, probably not. But let's even take the nearest star and work with that. 4.2 light-years away. Well, light travels 186,000 miles per second, making a light year equal to approximately six trillion miles. That makes Alpha Centauri approximately 25 trillion miles away, the closest solar system to Earth to our solar system. At that distance, if you were to take the like the fastest spacecraft that humans have created, which was the Voyager, at the speed of the Voyager, it would take 75,000 years for a craft to go from Earth to Alpha Centauri, and again, this is giving a leap that we're even to say.
+Let's take the closest star to Earth, Alpha Centauri. Alpha Centauri is 4.2 light-years away, and it's the closest star, so it's the closest possible solar system where other life could emerge. Is it likely that it's emerged in coincidentally the nearest star to us, probably not. But let's even take the nearest star and work with that. 4.2 light-years away. Well, light travels 186,000 miles per second, making a light year equal to approximately 6 trillion miles. That makes Alpha Centauri approximately 25 trillion miles away, the closest solar system to Earth to our solar system. At that distance, if you were to take the like the fastest spacecraft that humans have created, which was the Voyager, at the speed of the Voyager, it would take 75,000 years for a craft to go from Earth to Alpha Centauri, and again, this is giving a leap that we're even going to say.
 
 Let's say there's life on Alpha Centauri in one of the planets in its solar system, probably not intelligent life, right? Probably not, but even let's even. I'm just going to give the benefit of the doubt. Super intelligent life, smarter than us, maybe even capable of space travel. They're bouncing around the planets in their solar system. For them to get here, again, at a super fast pace, it would take 75,000 years. Let's say it's a species. I'm going to even give another stretch. Let's say it's a species that happens to have great longevity. Each individual lives to be 5,000 years old. Now the way.
 
 [01:44:13] Art Bell:  
-Let's look at another species because I already know where you're going with that one. Let's look at a species that's been on Earth for a billion years longer than we have. Quite likely, actually, when you consider things, a billion years longer than we have. Look at what has changed for us, Matthew, in the last hundred years. Now project another billion years. Now let's start to assume that they found a way to travel faster than light, or they found a way to fold back space and jump from point A to point B. In other words, they can figure.
+Let's look at another species because I already know where you're going with that one. Let's look at a species that's been on Earth for a billion years longer than we have. Quite likely, actually, when you consider things, a billion years longer than we have. Look at what has changed for us, Matthew, in the last hundred years. Now project another billion years. Now let's start to assume that they found a way to travel faster than light, or they found a way to fold back space and jump from point A to point B. In other words, they can figure out.
 
 [01:44:50] Matthew Alper:  
 Right. Well, like I said, and I knew you know anyone where I would present this can go there. That yes, there might be technology. Again, I can't debate imaginary technologies that could do magical things. Yes, absolutely.
@@ -985,14 +985,14 @@ I know. I'm taking it back.
 Okay.
 
 [01:45:14] Matthew Alper:  
-Okay. Super technological. Major advances beyond our capacity. Agreed. All of that's possible. But I do believe that the speed of light is a constant. I don't believe we will ever travel at it. I don't believe that molecules, like in Star Trek, that they'll ever be you know where we can project the human from one place to another in an instant, where molecules will dissipate, be sent through space at beyond the speed of light, and then reemerge. I don't personally. I don't think again. And this is all just based on my understanding of the laws of physics. Maybe what we know today will one day be, you know, antiquated. And yes, we'll travel at the speed of light. I don't see it. But in the meantime, from what we do understand, yes, it would take like 20 generations of a very long living species to travel here.
+Okay. Super technological. Major advances beyond our capacity. Agreed. All of that's possible. But I do believe that the speed of light is a constant. I don't believe we will ever travel at it. I don't believe that molecules, like in Star Trek, that there'll ever be you know where we can project the human from one place to another in an instant, where molecules will dissipate, be sent through space at beyond the speed of light, and then reemerge. I don't personally. I don't think again. And this is all just based on my understanding of the laws of physics. Maybe what we know today will one day be, you know, antiquated. And yes, we'll travel at the speed of light. I don't see it. But in the meantime, from what we do understand, yes, it would take like 20 generations of a very long living species to travel here.
 
 So even let's say they can bend space, it's still going to take a lot of work, and there's probably a lot of risk involved. So why would a species risk to bend space, come to Earth, do a few anal probes, maybe cut a few circles in their in the crops? It's like when you travel a gazillion miles to ring someone's doorbell and run? Like why aren't they here? Why aren't we hanging out with them? Why haven't they dominated us? Made us their like you know their dolls to play with?
 
 [01:46:41] Art Bell:  
 Right, that's all. That's all fair comment, I suppose, and I don't have an answer for it. But I think that the other argument that they are out there somewhere and that there's somebody millions or billions of years ahead of us is a reasonable argument, and so we could be visited. You know, you can't just blanketly deny it.
 
-By the way, I want you to hear this love letter, and this is to Ian. Says, Hey Art, I just wanted to say as a former Christian and now an atheist, I agree with Mr. Alper, and I want to voice support for his views. I feel far more spiritual feeling looking at pictures from Hubble than I do from the Bible. Thanks for having him on.
+By the way, I want you to hear this love letter, and this is one, too. Ian says, "Hey, Art, I just wanted to say as a former Christian and now an atheist, I agree with Mr. Alper, and I want to voice support for his views. I feel far more spiritual feeling looking at pictures from Hubble than I do from the Bible. Thanks for having him on."
 
 [01:47:26] Matthew Alper:  
 Excellent.
@@ -1037,11 +1037,11 @@ Well, sorry.
 Sorry.
 
 [01:48:41] Matthew Alper:  
-Well, I'm always speaking on a personal level, but I'll tell you why This is my personal belief, and it kind of goes back to the theory again that basically, with the evolution of self-conscious awareness, humans have transcended the process of natural selection. Let me explain. So, up until humans, let's say there's a shift in the Earth's axis and the temperature of the planet drops 100 degrees. Well, what happens? The environment changes, and all of the animals that exist on the planet suddenly have to adapt. So let's say, for instance, the creature with the furriest coat tends to survive and reproduce long enough, lives long enough to reproduce, whereas the others in its species start to die off. Five million years later, we've got a furrier species such as the woolly mammoth.
+Well, I'm always speaking on a personal level, but I'll tell you why. This is my personal belief, and it kind of goes back to the theory again that basically, with the evolution of self-conscious awareness, humans have transcended the process of natural selection. Let me explain. So, up until humans, let's say there's a shift in the Earth's axis and the temperature of the planet drops 100 degrees. Well, what happens? The environment changes, and all of the animals that exist on the planet suddenly have to adapt. So let's say, for instance, the creature with the furriest coat tends to survive and reproduce long enough, lives long enough to reproduce, whereas the others in its species start to die off. Five million years later, we've got a furrier species such as the woolly mammoth.
 
 Now humans come along, and that's how evolution has worked from the beginning of organic matter, 3.2 billion years ago. So now all of a sudden, man comes into the picture, and because of our capacity for self-conscious awareness, the temperature drops. As I said before, it gets colder. We don't sit passively back like every other animal. We can say, "I am. I am cold," and we have the digits and mathematical and engineering capacity to manufacture a coat of fur in an hour, and that applies to every possible technology. If we look up at the sky and say, "Oh, look at those lucky birds," Think how advantageous it would be to fly. Boom! We build wings. We want to go underwater like the fish. Boom! Submarines. Whatever we want, basically, we can manufacture it.
 
-We can travel. Unlike any species, we can migrate to any portion of the planet, and we can create a synthetic environment in which we can survive. Meaning that no matter what changes take place, because that's what forces evolution. An environment changes. There's a climatic change. There's a new animal introduced into the area. Whatever the case, the tectonic plate shifts, and suddenly the Earth's surface is different. It's hotter. It's colder. There's lava pools involved. Whatever the case may be, with humans, we can migrate to any environment, and we can synthesize it to suit our needs, so that we won't change anymore. But basically, we will change our environment way sooner than the environment will change us. So we're done naturally selecting. We now modify ourselves to suit our environment in any way possible. Our imaginations are seemingly limitless. So basically, we're done. We're not going to-
+We can travel. Unlike any species, we can migrate to any portion of the planet, and we can create a synthetic environment in which we can survive. Meaning that no matter what changes take place, because that's what forces evolution. An environment changes. There's a climatic change. There's a new animal introduced into the area. Whatever the case, the tectonic plate shifts, and suddenly the Earth's surface is different. It's hotter. It's colder. There's lava pools involved. Whatever the case may be, with humans, we can migrate to any environment, and we can synthesize it to suit our needs, so that we won't change anymore. But basically, we will change our environment way sooner than the environment will change us. So we're done naturally selecting. We now modify ourselves to suit our environment in any way possible. Our imaginations are seemingly limitless. So basically, we're done. We're not going to change.
 
 [01:51:28] Art Bell:  
 How long ago do you think we got done?
@@ -1138,10 +1138,10 @@ No, no, no, and I'm not going to even try. But what I am going to say is, if you
 Yeah.
 
 [01:59:39] Art Bell:  
-those who have been relatively moral because they believe in the hereafter, which suddenly makes-
+those who have been relatively moral because they believe in the hereafter, would suddenly-
 
 [01:59:46] Matthew Alper:  
-People moral. I don't believe there's one person out there who, because he believes in the hereafter, made them a little more honest, a little less deceptive, a little less apt to like smash someone over the head with a bottle, because, and again, because I believe these are all facets of you of the human condition of the way we are hardwired to perceive reality. Religiosity is one part of the brain; moral consciousness is another. Some people are born highly moral, or with a propensity to be highly moral, regardless of their upbringing. And some people are going to be born with a propensity towards sociopathy. Again, regardless of how they're raised, you could raise someone with a predisposition to sociopathy by Mother Teresa and some other holy person and Gandhi, and they'll still go out and be Jeffrey Dahmer because they were born broken. Because it's just-
+But I don't believe that what makes people moral. I don't believe there's one person out there who, because he believes in the hereafter, made them a little more honest, a little less deceptive, a little less apt to like smash someone over the head with a bottle, because, and again, because I believe these are all facets of you of the human condition of the way we are hardwired to perceive reality. Religiosity is one part of the brain; moral consciousness is another. Some people are born highly moral, or with a propensity to be highly moral, regardless of their upbringing. And some people are going to be born with a propensity towards sociopathy. Again, regardless of how they're raised, you could raise someone with a predisposition to sociopathy by Mother Teresa and some other holy person and Gandhi, and they'll still go out and be Jeffrey Dahmer because they were born broken. Because it's just-
 
 [02:00:45] Art Bell:  
 There will be, yes, there will be some of those. But Matthew, if you took the support of religion and faith away from the masses, you really would have a different situation on your hands. Now, to you, you might think it would be an ideal world, but I don't think so. I think that that religion does, in fact, control people in a positive way. Really.
@@ -1168,7 +1168,7 @@ So that's what we're going to do. We're going to open up the phone lines. Yep. R
 Okay.
 
 [02:02:36] Art Bell:  
-And would love to have you call now. I am going to go to the extra, extra mile here to ask you to be polite. In other words, argue with Matthew all you want, but try and be civil. All right. Here are the numbers for Dark Matter, and I'm sure you would like to get to Matthew. Number and get this Matthew is 1-855-REAL-UFO. I say again 855-REAL-UFO or 855-732-5836. So there you have it. Come get him, Matthew Alper will be all yours. I've had him for a couple hours now. It's your turn from the High Desert, the Great American Southwest. Dark Matter raging in the nighttime.
+And would love to have you call now. I am going to go to the extra, extra mile here to ask you to be polite. In other words, argue with Matthew all you want, but try and be civil. All right. Here are the numbers for Dark Matter, and I'm sure you would like to get to Matthew. The number, and get this, Matthew, is 1-855-REAL-UFO. I say again 855-REAL-UFO or 855-732-5836. So there you have it. Come get him, Matthew Alper will be all yours. I've had him for a couple hours now. It's your turn from the High Desert, the Great American Southwest. Dark Matter raging in the nighttime.
 
 [02:04:41] Ross Mitchell:  
 It's XM baby, and we're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836.
@@ -1176,7 +1176,7 @@ It's XM baby, and we're very serious. To call Art Bell, please manipulate your c
 [02:04:56] Art Bell:  
 By the way, speaking to somebody fairly high up earlier in the day in XM, they said that all of you have been somewhat unexpected. In other words, the turnout here has been over the top and way more than what they thought it would be. So now you know if that has contributed to some of the server problems and some of the rest of it. There you go.
 
-And all kinds of new stuff at ArtBell.com. Make sure you take a visit. Man, there are some really good stories up there, including the hydrogen bombs dropped on North Carolina. The real story is up there, and it's amazing to me that our government can do something 50 years ago like that, and then think, well, it's okay. Fifty, you know, once 50 years has passed, the fact that they dropped a couple of hydrogen bombs that came within three volts of blowing up the whole East Coast, it's okay to tell that after 50 years. Makes you wonder what we're going to hear 50 years from now. Matthew, welcome back.
+And all kinds of new stuff at artbell.com. Make sure you take a visit. Man, there are some really good stories up there, including the hydrogen bombs dropped on North Carolina. The real story is up there, and it's amazing to me that our government can do something 50 years ago like that, and then think, well, it's okay. Fifty, you know, once 50 years has passed, the fact that they dropped a couple of hydrogen bombs that came within three volts of blowing up the whole East Coast, it's okay to tell that after 50 years. Makes you wonder what we're going to hear 50 years from now. Matthew, welcome back.
 
 [02:06:11] Matthew Alper:  
 Thanks for having me back.
@@ -1188,7 +1188,7 @@ Are you? You think you're prepared to speak to the masses?
 I am. I am ready. Set go.
 
 [02:06:23] Art Bell:  
-Well, we'll see. Okay, let's give it a shot. Dark Matter, you're on the air with Matthew Alper. Hello. Hello. Going once. Going twice. Oh wait a minute! Maybe I didn't hit the button. Or maybe, maybe somehow I'm not connected properly. Let me check that out.
+Well, we'll see. Okay, let's give it a shot. Dark Matter, you're on the air with Matthew Alper. Hello. Hello. Going once. Going twice. Oh wait a minute! Maybe I didn't hit the button. There we are. Or maybe, maybe somehow I'm not connected properly. Let me check that out.
 
 [02:06:45] Caller 1:  
 Art?
@@ -1203,7 +1203,7 @@ Massive Roswells, Art.
 Massive Roswells. Thank you.
 
 [02:06:54] Caller 1:  
-Just want to thank you for having Matthew back. I think you've clearly packed these early days with some of your most extraordinary guests you've had over the years. So thanks for that.
+I just want to thank you for having Matthew back. I think you've clearly packed these early days with some of your most extraordinary guests you've had over the years. So thanks for that.
 
 [02:07:03] Art Bell:  
 Well, a lot of people did not exactly consider Matthew to be an extraordinary guest when I first had him on. I can guarantee you.
@@ -1215,15 +1215,18 @@ It's still a very-
 But he is extraordinary, and if he doesn't make you think, then you're brain dead.
 
 [02:07:17] Caller 1:  
-Well, the United States, you know, is still in its own way, you know, highly religious in a very straight creationist way. I think for about what 60%, 70% of the population. So that's only to be expected. But you know, I enjoy the way that he forces us to think about different areas, parts of our brain, ways we interact, and to challenge. You know, if you're not challenged, that's the that's that'll be the end of us. That we don't you know keep challenging ourselves to consider these issues.
+Well, the United States, you know, is still in its own way, you know, highly religious in a very straight creationist way. I think for about what 60%, 70% of the population. So that's only to be expected. But you know, I enjoy the way that he forces us to think about different areas, parts of our brain, ways we interact, and to challenge. You know, if you're not challenged, that'll be the end of us if we don't you know keep challenging ourselves to consider these issues.
 
-But I wanted to push him a little on the question of you know this sort of Buddhist way of looking at things, the oneness of all things. You know, every single particle and wave that makes up existence as we know it, at least the visible universe, at one point, if you know take it back to the so-called Big Bang, was all together. Every bit was all together in one infinitesimally small point, something like 10 to the negative 40 in terms of you know the size of a something so small and so united. So, in other words, I hope you'll meditate on that concept and answer me this: when it comes to the Big Bang, was it either? For me, it came down to either two ways to go.
+But I wanted to push him a little on the question of you know this sort of Buddhist way of looking at things, the oneness of all things. You know, every single particle and wave that makes up existence as we know it, at least the visible universe, at one point, if you know take it back to the so-called Big Bang, was all together. Every bit was all together in one infinitesimally small point, something like 10^-40 in terms of you know the size of a something so small and so united. So, in other words, I hope you'll meditate on that concept and answer me this: when it comes to the Big Bang, was it either? For me, it came down to either two ways to go. Either you have-
 
 [02:08:30] Art Bell:  
-Either Matthew, you're breathing hard in the phone.
+Matthew, you're breathing hard in the phone.
 
-[02:08:34] Caller 1:  
-He's talking dirty to me. Well, let's put it this way: so you either have a straight creation event where an outside force creates that universe either at that moment in time, or if the universe as we know it is the result of a white hole coming out of a black hole, still you have to take it back to that earliest point. So you either have a creation event, or you have to contemplate that it's all what I would call this infinity, an infinity, a holographic infinity where everything is one total oneness, which you know is a very you know on a spiritual level. That for me was where the science, just like in the Tao of Physics, you know, if you'll take a look at that book, you have this recognition that everything on the science.
+[02:08:34] Matthew Alper:  
+You're talking dirty to me.
+
+[02:08:38] Caller 1:  
+Well, let's put it this way: so you either have a straight creation event where an outside force creates that universe either at that moment in time, or if the universe as we know it is the result of a white hole coming out of a black hole, still you have to take it back to that earliest point. So you either have a creation event, or you have to contemplate that it's all what I would call this infinity, an infinity, a holographic infinity where everything is one total oneness, which you know is a very you know on a spiritual level. That for me was where the science, just like in the Tao of Physics, you know, if you'll take a look at that book, you have this recognition that everything on the science.
 
 [02:09:18] Art Bell:  
 I'm sorry. Is there a question at the end of this?
@@ -1235,7 +1238,7 @@ Yes. Do you believe that the Big Bang was an initiated event, or do you believe 
 Okay, it's a valid question because even if one is a scientist, they still have to explore the origins of the universe, and Big Bang theory is the predominant theory at the moment. Personally, I believe that we're basically going through a series of infinite cycles of big bangs. That there is expansions, contractions. That basically, like a pulse in space, that is ongoing.
 
 [02:09:55] Caller 1:  
-An oscillating universe.
+An oscillating universe theory.
 
 [02:09:57] Matthew Alper:  
 Yeah. Okay. That I've talked about before. I think on the show years, years ago with Art.
@@ -1244,7 +1247,7 @@ Yeah. Okay. That I've talked about before. I think on the show years, years ago 
 So the question is, what started it?
 
 [02:10:03] Matthew Alper:  
-Right. Okay. Now here's where we go back to the brain. I believe that it's a matter of the way humans are hardwired to perceive reality. That part of our, part of the functioning of our cognitive capacities are to see cause and effect. It's again, we're projecting onto the universe things that are beyond the universe. It's just our personalized way of trying to make sense of the universe, so we look for where froms and where twos. So we project onto this universe that we will never understand. I won't even understand it.
+Right. Okay. Now here's where we go back to the brain. I believe that it's a matter of the way humans are hardwired to perceive reality. That part of our, part of the functioning of our cognitive capacities are to seek cause and effect. It's again, we're projecting onto the universe things that are beyond the universe. It's just our personalized way of trying to make sense of the universe, so we look for where froms and where twos. So we project onto this universe that we will never understand. I won't even understand it.
 
 [02:10:41] Art Bell:  
 Well, you've got to admit. I mean, the Big Bang that really is an event that seems to stump and stop science, and they cannot explain it. But they know that it occurred, Matthew.
@@ -1319,7 +1322,7 @@ And how do you account for that?
 And I account for that in my chapter, a biohistorical hypothesis that basically America was a rare experiment in migration. Essentially, what represents today's Americans, and we're not talking about the indigenous Indian population or Native population, but American settlers. America was initially made up of the world's zealots and fanatics, people escaping persecution and Inquisition.
 
 [02:15:01] Art Bell:  
-The most. You're claiming that has changed.
+And you're claiming that has changed?
 
 [02:15:04] Matthew Alper:  
 No, well, what I'm claiming is there's something. One of the ways that evolution occurs, it either occurs through there's a couple of ways. One is natural selection. So, for instance, it gets cold, and those with the less furry coat die off, and the furrier coats reproduce. So you end up-
@@ -1414,7 +1417,7 @@ Absolutely, absolutely. But initially, the foundation of this country was made u
 The natives as well,
 
 [02:19:21] Matthew Alper:  
-And all brought it to one island.
+And all brought into one island.
 
 [02:19:24] Caller 2:  
 The natives too.
@@ -1446,7 +1449,7 @@ No, he may or may not have. He probably can't produce proof of it. As long as he
 [02:20:54] Matthew Alper:  
 I'm not saying he cannot believe. You want to believe that UFOs live in your home? Go for it. I don't care what people believe. I don't care at all. All I'm doing is laying out a hypothesis for a theory that suggests that human beings are genetically hardwired to perceive a spiritual reality, and that's where all of our belief systems come from. And it's an evolutionary adaptation that makes us a more survivable animal in a world in which we know the terror of death. That's all I'm saying. I didn't say it's bad. You believe whatever you want. If it makes you happy, again, believe in the Great Big Bird, believe in Sea Monkeys, Ronald McDonald. I don't care. If it makes you happy, if it floats your boat, awesome. I would never condemn anyone.
 
-I would only condemn people if they try to push their views into my legislation. So if somebody comes out there and says, well, we represent the majority, so you have to believe in the great big bird too, and you have to do rituals that suggest you believe, and you have to wear the color red because that's the color of our belief system. That's where all stands.
+I would only condemn people if they try to push their views into my legislation. So if somebody comes out there and says, well, we represent the majority, so you have to believe in the great big bird too, and you have to do rituals that suggest you believe, and you have to wear the color red because that's the color of our belief system. That's where I'll stand up.
 
 [02:21:57] Caller 2:  
 I think. I think from our side, though, that we're worried that your side may try and do that.
@@ -1455,7 +1458,7 @@ I think. I think from our side, though, that we're worried that your side may tr
 In, but by what? By saying that, like you shouldn't pray at school.
 
 [02:22:07] Caller 2:  
-Well, no. By saying that everything comes down to statistics, and then we should all run our lives based on what some guy seen under a microscope and says that your brain produces this, and therefore, therefore, we should all do this. I think that you should allow people to have their ways a bit, as long as he does.
+Well, no. By saying that everything comes down to statistics, and then we should all run our lives based on what some guy's seen under a microscope and says that your brain produces this, and therefore, therefore, we should all do this. I think that you should allow people to have their ways a bit, as long as he does.
 
 [02:22:25] Matthew Alper:  
 I do. I just said I do. I just don't believe you can legislate.
@@ -1470,7 +1473,7 @@ In a multifaceted-
 I agree.
 
 [02:22:31] Matthew Alper:  
-community like America is supposed to be, the majority shouldn't rule. So if ten out of fifteen people believe in the Great Big Bird in our particular nation, they should not be able to force the other five to when they go to school to pray to Big Bird or to have Big Bird on in every storefront because it would be you know an insult to the Big Bird if we didn't have it there. That's all I'm saying. Go believe in Big Bird when you go to your church. Pray to Big Bird when you're at home. Decorate the walls with Big Bird.
+community like America is supposed to be, the majority shouldn't rule. So if 10 out of 15 people believe in the Great Big Bird in our particular nation, they should not be able to force the other five to when they go to school to pray to Big Bird or to have Big Bird on in every storefront because it would be you know an insult to the Big Bird if we didn't have it there. That's all I'm saying. Go believe in Big Bird when you go to your church. Pray to Big Bird when you're at home. Decorate the walls with Big Bird.
 
 [02:23:06] Caller 2:  
 No, no, well, I think we should all pray to the pharmaceutical companies, right?
@@ -1537,7 +1540,7 @@ Any Barnes & Noble. Not that counts for around the world. Going into Russian thi
 Really?
 
 [02:30:34] Matthew Alper:  
-Now available to 600 million more people, or you can go online, Amazon or BarnesandNoble.com.
+Now available to 600 million more people, or you can go online to Amazon or barnesandnoble.com.
 
 [02:30:44] Art Bell:  
 You wouldn't happen to know the percentage of atheists in Russia, would you?
@@ -1576,7 +1579,7 @@ Well, let me. Haven't you heard many instances of people saying like, "Well, whe
 All right. Well, thank you. I was just thinking, you know -
 
 [02:32:54] Art Bell:  
-Okay, was a good try.
+Okay, it was a good try.
 
 [02:32:55] Caller 4:  
 Beam me up kind of thing.
@@ -1615,7 +1618,7 @@ Thank you.
 Hello.
 
 [02:33:57] Caller 5:  
-Why do atheists attack Christians more than any other religion? And this is a personal question for Matthew. And please ask yourself seriously: Are you more offended by Christian symbols than you are in the other symbol of religion?
+Why do atheists attack Christians more than any other religion? And this is a personal question for Matthew. And please ask yourself seriously: Are you more offended by Christian symbols than you are any other symbol of religion?
 
 [02:34:12] Matthew Alper:  
 Not in the least. I believe that. Well, first of all, you're projecting because you're talking about in America or at least in the West. Now, why would that be true? Because Christianity dominates in the West. So, if there's a group that doesn't believe in a popular religion in our space, it's going to be Christianity. So their instinct is going to be to attack the religion that's popular for the day, the one that's trying to enforce their views and their legislation. So yes, American atheists, for instance, are more or Western atheists in general. The Europeans as well are most critical of Christianity. If you go to China, they couldn't care less about Christianity. If they're protesting because they want to have their beliefs. They're protesting against the Chinese communist government. If you tell them about, well, what do you think about Christianity? They'll be like, I don't care. So it's really-
@@ -1653,7 +1656,7 @@ Well, I am making that argument to some degree. I mean, look at us. Yes, we're a
 Yeah, but if you look at the list of happiest countries, for instance, a lot of them are Scandinavian. For instance, they have the highest rate of atheism on the planet. Go look it up. Highest rate of atheism is in Scandinavia and Northern Europe.
 
 [02:37:21] Art Bell:  
-You're right. You're right. Those are some of the happiest countries in the world. It's good point. All right, you're on the air with Matthew Alper. Hello. Yes, yes, yes. Hello.
+You're right. You're right. Those are some of the happiest countries in the world. It's a good point. All right, you're on the air with Matthew Alper. Hello. Yes, yes, yes. Hello.
 
 [02:37:33] Caller 6:  
 I can't tell if am I on the air.
@@ -1673,23 +1676,20 @@ Well, his argument is basically against the Bible, so I'm wondering why.
 [02:38:11] Matthew Alper:  
 Well, it's against every Bible. It's not just the Christian Bible.
 
-[02:38:15] Matthew Alper:  
-Right?
-
 [02:38:15] Art Bell:  
-Right.
+Right, right.
 
 [02:38:16] Caller 6:  
 Well, okay.
 
 [02:38:16] Matthew Alper:  
-Well, all right. Okay. Well, okay. The Bible of every culture.
+Well, all right. Okay. Well, okay. It's against the Bible of every culture.
 
 [02:38:20] Caller 6:  
 No, there is only one Bible, the Holy Bible.
 
 [02:38:25] Matthew Alper:  
-What as you see it? But you know, listen. Excusing this, all in all due respect, if you were born, let's say in, I don't know, Iraq-
+What as you see it? But you know, listen. Excuse me, miss. In all due respect, if you were born, let's say in, I don't know, Iraq-
 
 [02:38:36] Caller 6:  
 I know Iraq or something, I would be Muslim or something. I would be brainwashed, brainwashed by the current.
@@ -1710,7 +1710,7 @@ Okay, let me just read something to him. This is not from the Bible, okay? Okay.
 Okay, what do you want me to do with this?
 
 [02:40:02] Caller 6:  
-Now, what are you asking? What are you asking? Now, is this man is just as educated as I'm sure as Matthew and probably maybe even a little bit more substance? He is actually an astronomer and an astrophysicist. Okay, he says that the reason that-
+Now, what are you asking? What are you asking? Now, is this man is just as educated as I'm sure as Matthew and probably maybe even a little bit more so, since he is actually an astronomer and an astrophysicist. Okay, he says that the reason that-
 
 [02:40:20] Matthew Alper:  
 Listen, there are plenty of really there are Nobel Prize winners who believe in God. That's not proof of that. Is that your proof of God that you point to a guy?
@@ -1773,7 +1773,7 @@ Right.
 There was no book written on this subject, and it took about 10 years to sink in. I was this book started spreading, and scientists started talking, and academics started talking, and people were using my book to teach in their colleges. And it took about 10 years, but 10 years after you had me on, all of a sudden the cover of Newsweek is "Man the Spiritual Animal." The cover of Time magazine: "Are We Wired for God?" There are now 150 books on this subject. You can go to Columbia University in New York and be a neurotheology major. So even as ironic as it might be, as much as you might protest my theory, you helped give birth to a new science.
 
 [02:43:30] Art Bell:  
-And I meant to, buddy. I meant to. Just letting you know that. I think you're maybe more interesting now than you were then. I believed you. You were a good guest to have on then, and I believe it all the more now. So you know that's why you're here because I mean what you've got to say carries weight. You're on the air with Matthew Alper.
+Oh, I am. I meant to, buddy. I meant to. Just letting you know that. I think you're maybe more interesting now than you were then. I believed you. You were a good guest to have on then, and I believe it all the more now. So you know that's why you're here because I mean what you've got to say carries weight. You're on the air with Matthew Alper.
 
 [02:43:51] Caller 7:  
 Hey, Matt.
@@ -1829,7 +1829,7 @@ Okay, your question is.
 Well, my question is, okay, I'm pretty much an atheist too, but the near-death experience, right? The, like you pointed out, Art, the people seeing the white light and whatnot. I'm wondering about the ones that see above the operating table that they say they're floating above an out-of-body experience at that point, and they're looking down and they're seeing their body and the doctors talking, and they can repeat exactly what they said once they are off the table.
 
 [02:45:51] Matthew Alper:  
-Okay, I can answer. So again, you get any number of hallucinations. However, the only experiment that I can point to is University of Virginia did a study where they set up an LED screen on a little slit over the beds in hospitals at their clinic, and for a year they registered people having near-death experiences who reported just that because one of the phenomena of a near-death experience is an out-of-body experience. It's they sometimes go hand in hand, which I also as there's been studies that show that it can be connected to a brain region in the angular syligule, a part of the brain, and that basically it's a type of hallucination that we are capable of having.
+Okay, I can answer. So again, you get any number of hallucinations. However, the only experiment that I can point to is University of Virginia did a study where they set up an LED screen on a little slit over the beds in hospitals at their clinic, and for a year they registered people having near-death experiences who reported just that because one of the phenomena of a near-death experience is an out-of-body experience. It's they sometimes go hand in hand, which I also as there's been studies that show that it can be connected to a brain region in the angular cingulate, a part of the brain, and that basically it's a type of hallucination that we are capable of having.
 
 They set up an experiment where they put up an LED screen with a message aimed upward at the ceiling, and they wanted to see over the course of a year with, you know, a certain number, maybe 3% of people in patients who were, you know, surgery was done on, who claimed to have near-death experiences and as well as out-of-body experiences. If one of them would report more than just they looked down on themselves on the operating table, saw the tops of the doctors' heads, etc., but who would have also been able to say, and then I read this crazy LED screen that was going that said the cow jumped over the moon.
 
@@ -1887,7 +1887,7 @@ Well, yeah, that's what I meant. I mean, is that lack of belief of an afterlife 
 No, no. The answer is no. My belief, my lack of belief in an afterlife is because I don't believe not in God, but I don't believe in a soul. So I believe that consciousness, who we are, who makes up Matthew, is not contingent on some ghost in the machine, but literally the machine. And that when the machine breaks down, meaning when my brain stops functioning, that consciousness will come to an end. I don't even have to die. I could, within my lifetime, I could suffer a brain injury. I could get Alzheimer's, and I, Matthew, as a conscious entity, will cease to exist or will be a compromised version of me. So I believe that when the brain stops, consciousness stops. Meaning that when I'm officially dead, there won't be some conscious version of me, either burning or in hell or playing the harp with the angels. So it has nothing to do necessarily with a belief in God. It's more related to my belief in relation to souls versus consciousness.
 
 [02:51:42] Caller 9:  
-Okay. That's a real answer there. Okay, the next one. Now this one has to go with his theory of the whole existence of the God Part of the brain, which you've done a very good job of describing it, you know, all scientifically. But if your theory that the God brain, God Part of the brain, does exist and what it's exactly supposed to do, doesn't that then make a lack of belief of God a mental illness?
+Okay. That's a real good answer there. Okay, the next one. Now this one has to go with his theory of the whole existence of the God Part of the brain, which you've done a very good job of describing it, you know, all scientifically. But if your theory that the God brain, God Part of the brain, does exist and what it's exactly supposed to do, doesn't that then make a lack of belief of God a mental illness?
 
 [02:52:06] Matthew Alper:  
 No, would somebody who's not musically inclined be mentally ill? If somebody isn't great at math, are they mentally ill?
@@ -2058,10 +2058,7 @@ Yeah.
 Yeah. But I don't, you know. I, I guess that kind of happens, right?
 
 [03:02:22] Art Bell:  
-We're trying to figure it out.
-
-[03:02:24] Art Bell:  
-I'm gonna, I can take it another notch.
+We're trying to figure it out. I'm gonna, I can take it another notch.
 
 [03:02:26] Matthew Alper:  
 Okay.
@@ -2118,7 +2115,7 @@ Sure. Well, there's all sorts of there. There are people who make claims for pas
 No, these are not just idle claims. Now, when they got to this-
 
 [03:05:14] Matthew Alper:  
-Between a claim and an idle claim?
+What's the difference between a claim and an idle claim?
 
 [03:05:14] Art Bell:  
 Bear with me. When you get to this other life. You begin asking details: Who are you? Where did you live? Who were your friends? And you know, detail upon detail upon detail, and they came out. They got checked out, and it was real.
@@ -2198,7 +2195,7 @@ Yeah, have a nice day. Exactly.
 Well, I think the problem with that is that the organism, the life force within human beings, rejects that notion that we will not go quietly into the dark. Because to really accept what you're saying, to take that in, and to consider that as true and a true representation of reality, is to cease to exist. Before the life force would wither within us because there would be no.
 
 [03:11:17] Matthew Alper:  
-I agree. Nature, nature is smarter than I am. That's why nature wired us to be given a innate sense of purpose and meaning in an otherwise meaningless universe.
+I agree. Nature, nature is smarter than I am. That's why nature wired us to be given an innate sense of purpose and meaning in an otherwise meaningless universe.
 
 [03:11:29] Caller 12:  
 So then you are then without meaning to be an agent of evil because if your theory and if your knowledge and if your logic were to take hold within humanity, you would be the death knell in our existence.
@@ -2234,7 +2231,7 @@ Worth.
 Yeah, worth living.
 
 [03:15:34] Caller 12:  
-Well, but that's. I guess that's true. But you got to have mystery. You got to have something to drive you forward. And you know, right now, you know, I have to approach science a lot like an acolyte of a religion because I don't have a you know an atom smasher. I don't have a telescope. I can't verify anything that scientists are telling you. I have to accept by faith that these group of men that could be just like the group of men in the Vatican are telling me what the nature of reality is.
+Well, but that's. I guess that's true. But you got to have mystery. You got to have something to drive you forward. And you know, right now, you know, I have to approach science a lot like an acolyte of a religion because I don't have a you know an atom smasher. I don't have a telescope. I can't verify anything that scientists are telling me. I have to accept by faith that these group of men that could be just like the group of men in the Vatican are telling me what the nature of reality is.
 
 [03:16:04] Matthew Alper:  
 That's not true. It's not just faith because, like for instance, the phone that you're talking into right now was developed by those scientists. So they're creating real things.
@@ -2276,7 +2273,7 @@ Yes.
 Why do you still carry an ancient Jewish name if you're so anti-religious? No matter what the denomination may be.
 
 [03:20:15] Matthew Alper:  
-Well, a I didn't name myself.
+Well, A, I didn't name myself.
 
 [03:20:18] Caller 13:  
 Well, yeah, but you can change it legally. Anybody can. But beyond that, when you were talking about the-
@@ -2293,10 +2290,10 @@ Or Big Bird.
 [03:20:29] Caller 13:  
 But when you talk about the body dying and then taking evolution, that the physiology came in to slow down the heart and the brain and numb everything. How does the dying body pass on any information to the next generation?
 
-And beyond that, even, Jill, I guess maybe if you had a little religious in the family, you'd think a little differently about it. Because you say you looked over the wall, under the wall, through the wall. I think you need to look a little closer. Is the Bible like any good book, has a beginning, a middle, and then the end, and it all builds up to the end. And I grew up carrying the candle, carrying the crucifix, helping with the sacrament. But you know what? To me, it was just part of growing up. But what caught me, and years later, when I was reading the end in the Revelation, Christ said that this generation will not pass. The one that sees-
+And beyond that, even, you know, I guess maybe if you had a little religious in the family, you'd think a little differently about it. Because you say you looked over the wall, under the wall, through the wall. I think you need to look a little closer because the Bible, like any good book, has a beginning, a middle, and then the end, and it all builds up to the end. And I grew up carrying the candle, carrying the crucifix, helping with the sacrament. But you know what? To me, it was just part of growing up. But what caught me, and years later, when I was reading the end in the Revelation, Christ said that this generation will not pass. The one that sees-
 
 [03:21:27] Matthew Alper:  
-I mean, is this an ad for Christianity, or do you have a?
+I mean, is this an ad for Christianity, or do you have a question?
 
 [03:21:29] Caller 13:  
 No, no, no, no, no. It's an ad for everybody because it just comes. It comes out of the Jewish faith, like Islam did, Christianity did, and a lot of other faiths.
@@ -2305,10 +2302,10 @@ No, no, no, no, no. It's an ad for everybody because it just comes. It comes out
 All right, well, I'm an atheist.
 
 [03:21:41] Art Bell:  
-All right, all he's asking is, is there a question? Hold on. Is there a question at the end of the-
+All right, all he's asking is, is there a question? Hold on. Is there a question at the end of this?
 
 [03:21:46] Caller 13:  
-Question? Just give me a-
+Yeah, there's a question. Just give me a-
 
 [03:21:47] Art Bell:  
 Okay.
@@ -2317,7 +2314,7 @@ Okay.
 Christ said that when Israel regains its promised land for the third time, which it did, as we all know, there is no other thing that's more strong than any other prophecy. When you go to the Bible.
 
 [03:22:03] Art Bell:  
-Okay, sir. Your question is. I'm sorry, we're short on time.
+Okay, sir. Your question is? I'm sorry, we're short on time.
 
 [03:22:06] Caller 13:  
 I don't. And all it is is that what everybody is going to come to what they believe individually, not collectively. Each person sitting in that church comes to their belief individually. And for you to write a snake oil book and try to influence so many people to the negative outlook that you have because of your experiences, I think does more harm than good.
@@ -2326,7 +2323,7 @@ I don't. And all it is is that what everybody is going to come to what they beli
 Okay, that was a scintillating question. Thank you.
 
 [03:22:39] Art Bell:  
-Yeah, that was just a statement and a bash. So you did have a question. That's unfair. Hello there, you're on the air with Matthew Alper.
+Yeah, that was just a statement and a bash. So he never did have a question. That's unfair. Hello there, you're on the air with Matthew Alper.
 
 [03:22:50] Caller 14:  
 Hi.
@@ -2356,13 +2353,13 @@ Okay.
 Molecules at work.
 
 [03:24:00] Caller 15 (Jordan):  
-My name is Jordan. I called earlier. I wanted to talk about psychic ability.
+Yes, my name is Jordan. I called earlier. I wanted to talk about psychic ability.
 
 [03:24:05] Art Bell:  
 No, one call per customer, Jordan. My goodness gracious, all those people you got in place. You're on the air with Matthew Alper. Hello.
 
 [03:24:15] Caller 16 (James):  
-Hello, this is James. I'm a hold. Let me turn my radio.
+Hello, this is James. I'm a- Hold on, let me turn my radio off.
 
 [03:24:19] Art Bell:  
 Oh yes. Listen, folks. When you get on the line, you can hear the program there. You don't need the radio. Turn it off as soon as you're on hold. Go ahead.
@@ -2404,7 +2401,7 @@ Well, like I said, like-
 Who's asking it?
 
 [03:26:00] Caller 16 (James):  
-Right. Well, what I'm suggesting to you, and my question is, do you perceive this? That the part about the soul, the soul is just another word for what people call God. What I'm calling the infinite. For this whole conversation is about what you believe and what other people don't believe, and what I'm trying to point out to you and everyone in the program, including Art, is that life isn't about what you believe and what you don't believe. All that is based on what you think. All that is based in thought, and life is an expression of the infinite. Just like I'm using words, we're all using words in this exchange. In this-
+Right. Well, what I'm suggesting to you, and my question is, do you perceive this? That the part about the soul, the soul is just another word for what people call God. What I'm calling the infinite. What this whole conversation is about is about what you believe and what other people don't believe, and what I'm trying to point out to you and everyone in the program, including Art, is that life isn't about what you believe and what you don't believe. All that is based on what you think. All that is based in thought, and life is an expression of the infinite. Just like I'm using words, we're all using words in this exchange. In this-
 
 [03:26:43] Matthew Alper:  
 Okay. Listen, I would essentially agree with you. The only difference probably is that I don't ascribe any mystical sentiment to the into the infinite. To me, the infinite is just like a quality of nature that it's timeless. But I don't believe that that has any mystical property?
@@ -2425,7 +2422,7 @@ That's okay. That's okay. But what is your mysticism? Do you fly? Do you have ps
 No, no. This is what it is, and I've already said it is to share with people like you are sharing with people, you want the world to be at peace, and this is your approach. And what I'm sharing with you and everyone is that once you realize the truth, the truth is life itself. All of us are expressions of the one infinite life in the same sense. And I'm giving you examples.
 
 [03:28:07] Art Bell:  
-All right, listen, caller. I'm sorry, we're way out of time. I think he was saying that you know the whole thing is the whole point of life is I don't know what point of life is life. It's been a pleasure having you on the program again, Matthew. It really has. It's been a whale of a radio show, and I think that's the whole point. So-
+All right, listen, caller. I'm sorry, we're way out of time. I think he was saying that you know the whole thing is the whole point of life is, I don't know, the whole point of life is life. It's been a pleasure having you on the program again, Matthew. It really has. It's been a whale of a radio show, and I think that's the whole point. So-
 
 [03:28:28] Matthew Alper:  
 It's been a true roller coaster ride. Thank you for having me on again. Again, the name of the book is The God Part of the Brain. You can go to `www.godpart.com` if you want to read about it, or just look up my name. I'm all over the place, and hope you all enjoyed.
