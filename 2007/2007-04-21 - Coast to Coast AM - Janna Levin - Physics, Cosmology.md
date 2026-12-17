@@ -478,7 +478,7 @@ Well, I think that we don't have all the information on the table, so all we can
 Okay. Does that go along with other dimensions? Are we starting to talk about the possibility of other dimensions?
 
 [00:53:08] Janna Levin:  
-Well, it's independent of other dimensions, but it does ask that question, which is why is the universe three-dimensional, and we don't really, oddly enough, know an answer to that question? Why, when the universe was created, should it have three spatial dimensions? Why, when I specify my location in space, I need to say east, west, north, south, up, and down. I need to name three possibilities for where I am in space. And why aren't there maybe more spatial dimensions-four, five, six, maybe ten? And there are theories that try to move beyond Einstein's theory that require more dimensions to make sense. So they hint that maybe they're there, and that we'll discover them one day. So probably even our own little universe has more dimensions.
+Well, it's independent of other dimensions, but it does ask that question, which is why is the universe three-dimensional, and we don't really, oddly enough, know an answer to that question? Why, when the universe was created, should it have three spatial dimensions? Why, when I specify my location in space, I need to say east, west, north, south, up, and down. I need to name three possibilities for where I am in space. And why aren't there maybe more spatial dimensions-four, five, six, maybe ten? And there are theories that try to move beyond Einstein's theory that require more dimensions to make sense. So they hint that maybe they're there, and that we'll discover them one day. So possibly even our own little universe has more dimensions.
 
 [00:53:54] Art Bell:  
 Do I believe that? Yes, there are quite a few theoretical physicists who believe there are, what, up to 11 additional dimensions?
@@ -648,7 +648,7 @@ Sorry?
 Completely repeatable. In other words,
 
 [01:15:49] Janna Levin:  
-Completely repeatable. It matches experiments to stunning, stunning accuracy, and I think that is why physicists have had to accept something they do not fully understand. And so, it's really an important issue to try to understand quantum mechanics, and it's definitely still being talked about.
+It's completely repeatable. It matches experiments to stunning, stunning accuracy, and I think that is why physicists have had to accept something they do not fully understand. And so, it's really an important issue to try to understand quantum mechanics, and it's definitely still being talked about.
 
 [01:16:11] Art Bell:  
 Boy, there's something big there, isn't there?
@@ -676,7 +676,7 @@ Now, this has never been physically realized. All the ways that people imagine o
 But traveling forward in time, yes.
 
 [01:23:06] Janna Levin:  
-Yes, we well traveling forward in time. That's an interesting question. Not exactly. I fit in the sense that you mean. I can definitely imagine making a machine where the passage of time for me will seem normal, but then when I compare how much time has elapsed for me to somebody else who's not being affected by this machine, it would be very different. They'll have aged hundreds of years, and I'll have you know civilizations will have come and gone, and I'll have only aged a year. It's you know it's Planet of the Apes. They travel at the speed of light. They come back to the Earth, and something's happened. But for them, it's only been a fraction of a second. That's all within the realm of the possible. But to actually go forward in the sense that you mean, in the way, and then come back again, or jump around like that, those are all seem to be in a way theoretically possible, but not actually physically possible to build the machines.
+Yes, we well traveling forward in time. That's an interesting question. Not exactly in the sense that you mean. I can definitely imagine making a machine where the passage of time for me will seem normal, but then when I compare how much time has elapsed for me to somebody else who's not being affected by this machine, it would be very different. They'll have aged hundreds of years, and I'll have you know civilizations will have come and gone, and I'll have only aged a year. It's you know it's Planet of the Apes. They travel at the speed of light. They come back to the Earth, and something's happened. But for them, it's only been a fraction of a second. That's all within the realm of the possible. But to actually go forward in the sense that you mean, in the way, and then come back again, or jump around like that, those are all seem to be in a way theoretically possible, but not actually physically possible to build the machines.
 
 [01:24:01] Janna Levin:  
 It's not that outlandish to ask about it.
@@ -1145,7 +1145,7 @@ Doctor, it has been such a pleasure having you on the program. You've really bee
 Thank you so much, Art. It was really a lot of fun.
 
 [02:35:53] Art Bell:  
-It was fun. Good night, doctor.
+It was a lot of fun. Good night, doctor.
 
 [02:35:56] Janna Levin:  
 Good night.
