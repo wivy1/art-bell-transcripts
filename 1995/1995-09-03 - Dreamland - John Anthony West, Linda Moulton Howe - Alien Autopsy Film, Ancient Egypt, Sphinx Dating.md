@@ -634,7 +634,7 @@ Well, I I just wondered if you had any information on that. I guess the assumpti
 [01:13:38] John Anthony West:  
 Hard to say. Certainly, it was once. I mean, it had a you know perfect coating of limestone. The top of it may well have had you know gold, you know gold or silver or crystal. Some people think. Nobody knows. There's no evidence.
 
-[01:13:53] Unknown Speaker 2:  
+[01:13:53] John Anthony West:  
 Gone.
 
 [01:13:53] Art Bell:  
@@ -760,7 +760,7 @@ What you're calling comet?
 [01:21:37] Caller 6 (Mark):  
 Yes, sir. Hale-Bopp. Yeah.
 
-[01:21:38] Unknown Speaker 3:  
+[01:21:38] Unknown Speaker 2:  
 Mm-hmm.
 
 [01:21:39] Caller 6 (Mark):  
