@@ -1756,13 +1756,19 @@ They're probably going to get more serious treat, more serious and yeah,
 Yeah. I mean, yeah, it's yes, sir. It's a foregone conclusion. So more hackers busted. I would agree with that, and it's inevitable, isn't it? If so much of our economy is going to be based on e-commerce, then in order to make people comfortable with that economy, with that reality, that's what it is. It's a reality. Anybody who threatens that will be treated like a bank robber, and that's not so far off base, really, right? Robbing banks. It's the modern version of going into a bank and say, "Stick 'em up." So I would imagine they're going to get very tough. They're going to protect the economy. We're in a nation that protects its economy, wherever it may go and whatever it may be, and that's always changing. So sure, I bet you're right. East of the Rockies, you're on the air.
 
 [02:00:06] Caller 27 (Mikey):  
-Hello. Hello.
+Hello?
 
 [02:00:06] Art Bell:  
-Yes. Hello.
+Yes?
 
 [02:00:07] Caller 27 (Mikey):  
-Hello, Art. I'm sorry. This is Mikey in the Music City, listening to you on WLAC 1510.
+Hello? Hello, Art.
+
+[02:00:08] Art Bell:  
+I'm sorry.
+
+[02:00:09] Caller 27 (Mikey):  
+This is Mikey in the Music City, listening to you on WLAC 1510.
 
 [02:00:14] Art Bell:  
 Nashville. Yes, sir.
