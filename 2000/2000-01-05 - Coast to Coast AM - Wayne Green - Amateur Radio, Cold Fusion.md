@@ -1496,7 +1496,7 @@ Oh, they are getting more and more touchy about that.
 I know they are, and that's not touchy feely. Wildcard line, you're on the air with Wayne Green. Hello.
 
 [01:49:46] Caller 11:  
-Hi. Good morning. You had a little glitch too on the West Coast. On I'm listening on KSFO. It was like 120, and you were asking Wayne a question, and both of you went off the air for about 30 seconds.
+Hi. Good morning. You had a little glitch too on the West Coast. On- I'm listening on KSFO. It was like 1:20, and you were asking Wayne a question, and both of you went off the air for about 30 seconds.
 
 [01:49:56] Art Bell:  
 But it's not Y2K related.
