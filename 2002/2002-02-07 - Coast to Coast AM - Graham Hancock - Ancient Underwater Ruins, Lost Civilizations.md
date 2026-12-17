@@ -744,7 +744,7 @@ Well, what's been found off the coast of India? You have two separate sites. You
 Gee whiz, just like in Cuba,
 
 [01:22:09] Graham Hancock:  
-Just like in Cuba. Side scan sonar. However, it's gone a lot further than that. So back in May last year, they were doing this survey and they started to notice very regular geometric geometrical formations on the seabed. They had geologists with them and they just couldn't understand what these things were. They were about 120 feet down, and they were very extensive. And they focused their survey in that area, followed this up, and they found that what they seemed to be sitting on top of were two cities, roughly five miles long and about a mile wide, laid out alongside an ancient riverbeds parallel to each other but about fifteen miles apart. And to give a sense of the size of these cities, if you added them both together, you would have a city the size of Manhattan.
+Just like in Cuba. Side scan sonar. However, it's gone a lot further than that. So back in May last year, they were doing this survey and they started to notice very regular geometric geometrical formations on the seabed. They had geologists with them and they just couldn't understand what these things were. They were about 120 feet down, and they were very extensive. And they focused their survey in that area, followed this up, and they found that what they seemed to be sitting on top of were two cities, roughly five miles long and about a mile wide, laid out alongside of ancient riverbeds parallel to each other but about fifteen miles apart. And to give a sense of the size of these cities, if you added them both together, you would have a city the size of Manhattan.
 
 [01:22:56] Art Bell:  
 My God.
@@ -2033,7 +2033,7 @@ And he says that they were saying sometime, or the Eskimos were saying that the 
 Well, I have to say I believe in lots of things, or I'm open-minded to lots of things, but the Hollow Earth theory isn't one of them. I just don't buy that at all. I think it contradicts all the good evidence we have, and I think it's irrational to pursue it. Not that I object to people pursuing it if they want to. It's just not for me.
 
 [03:07:57] Art Bell:  
-Well, of course we know something about the Earth's inner innards, but not a very great deal.
+Well, of course we know something about the Earth's innards, but not a very great deal.
 
 [03:08:04] Graham Hancock:  
 No, it's true. It's a great terra incognita, literally, literally, and a fascinating subject, but sometimes I find that it's possible to move the argument on too far. So you find yourself so far out on a limb that you're not arguing about anything sensible, and that's why I personally stay away from Hollow Earth.
