@@ -116,7 +116,7 @@ Oh, the answer is. Yeah. Your point is very well taken, sir. You can't. The answ
 Good morning from the High Desert. I want you to listen to the words of some of this and see if it doesn't ring true for the situation we're in today. Listen carefully.
 
 [00:24:52] Ross Mitchell:  
-Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:25:27] Art Bell:  
 There's something that feels wrong about the anthrax story. The way it's developing, the way it's being reported, all kinds of things feel wrong about it. And I've just begun to acquire that feeling the last few days. Over the weekend, watching the coverage carefully, it just doesn't feel right. Well, all right. I see that I have absolutely been bad, and I haven't done what I should have done regarding commercials. So I'm going to have to do that right now. You know, I understand. I operate a lot on gut feelings. I really do all the time. But when I get strong ones, I can't help it. You can't go on here for hours every night and not express what your feelings are. And my feelings about this anthrax thing are not good now. There, that something is really wrong, either with the reporting or with the facts or with the scale of the attack. I'm not really sure what, but something feels askew. First time caller line, you're on the air. Hello.
@@ -752,7 +752,7 @@ All right, on that note, hold it right there. We'll try and get more truth you a
 Talk Radio 710 KCMO.
 
 [01:24:11] Ross Mitchell:  
-Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:24:46] Art Bell:  
 How many of you feel like you're being told the truth? As you watch the media coverage, how many of you feel like you're getting the dead flat truth? That's exactly what I thought. We'll be right back. Well, all right. Steve Quayle's book is "Breathe No Evil," and it was written long before all of this began to happen because he knew it was going to happen. So he's obviously a very, very interesting guest to have here. His book is 20 bucks, and you get it from him only, which goes a long way toward telling you there's going to be a lot of information in it that you're not going to get in the standard media. To be sure, the number is 1-800-424-7870, and he'll correct me if I'm wrong on that. 1-800-424-7870. There was an exercise this year, something called Dark Winter, and it actually was a bioterror exercise in which smallpox was released in the country. What happened during that, Steve?
@@ -1274,7 +1274,7 @@ Yes, and you answered it properly, in my opinion. All right, we'll break here at
 Talk radio 710 KCMO.
 
 [02:26:27] Ross Mitchell:  
-Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:27:02] Art Bell:  
 It is, and you are hearing things here tonight that you obviously will not hear elsewhere. This is Coast to Coast AM. Steve Quayle will be right back.
