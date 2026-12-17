@@ -673,8 +673,11 @@ And even if all goes well, the mapping mission is still at the mercy of whatever
 [01:39:31] Art Bell:  
 Are you completely comfortable that if he does get a good image of Cydonia, he will release it? I'll let you think about that during the break. That's not an easy question, Professor Tom Van Flandern is my guest. This is Coast to Coast AM.
 
-[01:39:58] Ross Mitchell:  
-The Talk Station, AM 1500 KSTP. Kingdom of Nye from East of the Rockies, dial 1-800-825-5033. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. 1-800-618-8255. Now again, here's Art Bell.
+[01:39:58] KSTP Station ID:  
+The Talk Station, AM 1500 KSTP.
+
+[01:40:31] Ross Mitchell:  
+To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. 1-800-618-8255. Now again, here's Art Bell.
 
 [01:40:54] Art Bell:  
 Once again, here I am, Doctor Tom Van Flandern, who, by the way, in case you haven't heard, received his PhD degree in astronomy from Yale University in 1969. Is my guest spent twenty years at the U.S. Naval Observatory, where he became chief of celestial mechanics with celestial mechanics, and he'll be back in a moment.   All right, now back to Professor Van Flandern, Doctor. The question was a tough one, I know. And Mike Malin, of course, Doctor Malin is going to have and does have, as we both know, control over these photographs for a period of time. Now, if he were to suddenly get one definitively showing that, voila, this certainly is not natural. I would think that he would go through a certain thinking process before he were to release the photograph, and part of that process would probably include talking to the people at NASA, talking to the people in our government, and then how do you calculate the odds of the photograph being released?
@@ -1078,11 +1081,20 @@ Question is, I didn't catch the very beginning of the show, but the parent plane
 [02:20:16] Art Bell:  
 Ah, all right. And on that note, we will break here at the half hour point. Caller, hold on. It is a good question. If Mars was the moon of much larger planet, how big was that planet? How much gravity would there have been, and what type of beings would have evolved? I'm Art Bell. This is Coast to Coast AM.
 
-[02:20:42] Ross Mitchell:  
-The talk station, AM 1500 KSTP. From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. Please call 1-800-825-5033. West of the Rockies, including Montana, Wyoming, eight two five five. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell.
+[02:20:42] KSTP Station ID:  
+The talk station, AM 1500 KSTP.
+
+[02:21:06] Ross Mitchell:  
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. Please call 1-800-825-5033. West of the Rockies, including Montana, Wyoming, eight two five five. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell.
 
 [02:21:37] Art Bell:  
-My guest now again here's Art. Now again here's Professor Van Flandern coming up at a moment. Oh boy! Interrupting my own announcer, great, huh? I just got a letter from a Mr. Anderson in Hackensack, New Jersey, and I guess I've got to ask the rest of you for a confirmation of this. Your show on WABC in New York, 770 AM. And thought following might interest you. This past weekend, I saw a trailer for a soon-to-be-released movie called Mercury Rising, starring Bruce Willis. I advise his character as quote Special Agent Art Bell unquote. I'm in memory for a while, then I finally put two and two together. Rather interesting, wouldn't you say? Oh no! Does anybody else out there have any confirmation of that? It's not really true. First Mars Attacks!, and now this.  All right. Once again, Doctor Van Flandern, if Mars was the moon of a planet, would you guess that planet would be?
+My guest...
+
+[02:21:37] Ross Mitchell:  
+Now again, here's Art.
+
+[02:21:39] Art Bell:  
+Now again here's Professor Van Flandern coming up at a moment. Oh boy! Interrupting my own announcer, great, huh? I just got a letter from a Mr. Anderson in Hackensack, New Jersey, and I guess I've got to ask the rest of you for a confirmation of this. Your show on WABC in New York, 770 AM. And thought following might interest you. This past weekend, I saw a trailer for a soon-to-be-released movie called Mercury Rising, starring Bruce Willis. I advise his character as quote Special Agent Art Bell unquote. I'm in memory for a while, then I finally put two and two together. Rather interesting, wouldn't you say? Oh no! Does anybody else out there have any confirmation of that? It's not really true. First Mars Attacks!, and now this.  All right. Once again, Doctor Van Flandern, if Mars was the moon of a planet, would you guess that planet would be?
 
 [02:23:03] Tom Van Flandern:  
 Yes, it's very difficult to estimate, but best guess would be a place as big as the Earth.
