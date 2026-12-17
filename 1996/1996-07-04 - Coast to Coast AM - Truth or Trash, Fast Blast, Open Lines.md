@@ -3551,7 +3551,7 @@ MUFON is the Mutual UFO Network. Yeah,
 I just got their material. I think it's great. Do you know the guy out here in Hawaii? He's a major in the Air Force. Ain't that a trip?
 
 [02:23:08] Art Bell:  
-Yep. East to the Rockies, you're on the air.
+Yep. East of the Rockies, you're on the air.
 
 [02:23:11] Caller 153:  
 The end of the world is tomorrow.
@@ -3730,7 +3730,7 @@ All right, here it comes. It's area code seven zero two seven two seven eight fo
 Yeah, the U.S. Secret Service has a lead on the Chupacabra. They find that the sightings only occur when Bill lets Hillary out at night.
 
 [02:31:34] Art Bell:  
-Oh, see, that's mean spirited too. East to the Rockies, you're on the air.
+Oh, see, that's mean spirited too. East of the Rockies, you're on the air.
 
 [02:31:37] Caller 180:  
 Yeah, all right. When's the next time you're going to be on AOL?
@@ -3748,7 +3748,7 @@ People are consumed with that, aren't they? Wildcard line, you're on the air.
 Hey, Art, this is Anson, the angel in Missoula, and I just have a little poem for you. As green as a preacher's pocket, but not nearly as deep. Whenever I take my frog to church, God, how did that go? I
 
 [02:32:04] Art Bell:  
-Don't know. First time caller line, you're on the air. East to the Rockies, you're on the air.
+Don't know. First time caller line, you're on the air. East of the Rockies, you're on the air.
 
 [02:32:12] Caller 183:  
 Yes, Art Charlie Liberal has you at a disadvantage since you argue from knowledge and that's limited, and he argues from ignorance and that's unlimited.
