@@ -63,7 +63,7 @@ All right. Huh. So here comes Mission to Mars and and the man behind it, De Palm
 Brian De Palma. Brian De Palma. Eminent director, you know, has done all kinds of extraordinary, award winning, great films of our time, a giant in the field, as they say, but has never done a quote science fiction film, and maybe he hasn't done one now.
 
 [00:06:28] Art Bell:  
-Well put, Mr. De Palma, is now and has been refusing all interviews with regard to the movie, right?
+Well, but Mr. De Palma is now and has been refusing all interviews with regard to the movie, right?
 
 [00:06:38] Richard C. Hoagland:  
 Well, this started Sunday night. The source that we're going to be quoting, which I do not want to name until Thursday night because he's still digging for information, and I think that they will talk more freely if they don't hear his name bandied about on the Art Bell show. Has been providing us information based on a series of interviews that were conducted Sunday and Monday at the press junket where Disney Touchstone flies press from all over the country, television, international print press to Hollywood for special screenings of the film.
@@ -147,7 +147,7 @@ That's right.
 So this is de rigueur. This is par for the course. Nothing of this yet would be unusual, except for De Palma's wiggling out at the last minute, which really doesn't make any sense. Because if you've got your reputation on the line, and you know, doing a campaign for a film was a little bit like doing a campaign for president.
 
 [00:11:13] Art Bell:  
-One hundred twenty million dollars is on the line.
+$120 million is on the line.
 
 [00:11:15] Richard C. Hoagland:  
 Exactly, but but for De Palma, it's not his money. It was the studio's money, but it's his reputation.
@@ -475,7 +475,7 @@ Yes.
 Has seen the light, and understands that history is bigger than NASA, and that there's going to be one heck of an interesting ending for this film, where Gary Sinise says some very remarkable things.
 
 [00:28:29] Art Bell:  
-Well, we'll just have to all. I'll tell you something, Richard. If they tried, they couldn't do a better job of driving my audience to the theater and driving me to the theater. You got me. I what? What I first need, folks, is a copy of this trailer. Somebody MPEG-3 this sucker to me as fast as you can, please, in its entirety. Now, this is not the trailer with the gray-looking alien face. This is this one will actually show the face on Mars, the one that Richard. Well,
+Well, we'll just have to all look. I'll tell you something, Richard. If they tried, they couldn't do a better job of driving my audience to the theater and driving me to the theater. You got me. I what? What I first need, folks, is a copy of this trailer. Somebody MPEG-3 this sucker to me as fast as you can, please, in its entirety. Now, this is not the trailer with the gray-looking alien face. This is this one will actually show the face on Mars, the one that Richard. Well,
 
 [00:29:01] Richard C. Hoagland:  
 According to Giammarco, who's seen it, and according to Mike Bara, who has his wife saw it.
