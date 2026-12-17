@@ -1809,7 +1809,7 @@ Right.
 [01:29:32] Caller 15 (Matt):  
 Whatever's your name, Vanilla?
 
-[01:29:34] Unknown Speaker 2:  
+[01:29:34] Caller 15 (Matt):  
 Vanilla?
 
 [01:29:36] Art Bell:  
@@ -1956,7 +1956,7 @@ So, what are you one of those new wave kooks?
 [01:32:27] Caller 23 (His Holiness Junior):  
 Yes, I'm a new wave kook. Yes.
 
-[01:32:29] Unknown Speaker 3:  
+[01:32:29] Unknown Speaker 2:  
 Okay.
 
 [01:32:29] Caller 23 (His Holiness Junior):  
@@ -1995,7 +1995,7 @@ So I,
 [01:33:11] Caller 23 (His Holiness Junior):  
 If you do not believe in God, please do not act like God.
 
-[01:33:14] Unknown Speaker 4:  
+[01:33:14] Unknown Speaker 3:  
 All right.
 
 [01:33:15] Caller 15 (Matt):  
@@ -2193,7 +2193,7 @@ Well, he believes in the Big Bang theory, and I just said, how is that any?
 [01:44:32] Art Bell:  
 Actually, I don't know that he does. He's supernatural. We haven't asked him that,
 
-[01:44:36] Unknown Speaker 5:  
+[01:44:36] Unknown Speaker 4:  
 Atheist.
 
 [01:44:36] Caller 26 (Don):  
