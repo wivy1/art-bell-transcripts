@@ -32,7 +32,7 @@ Absolutely.
 Okay, you heard what I just said about it. I'd be interested before we get into your part actually in the program itself, in your take on the program itself. What do you think?
 
 [00:09:20] William H. Doleman:  
-It fulfilled my expectations a lot. I was quite impressed when we were out there by the film crew and the quality of their professionalism. It was quite clear that Melissa Jo Peltier, the director, had probably earned the two Emmys that she's acquired during her career. A lot of educational programming, apparently, and so. And they had given me a couple of other documentaries they'd done, like the Lost Dinosaurs of Egypt, which is something if you ever get a chance to see, you definitely should see because it's really well done and it's got lots of good animation and it's got some excited and interested young paleontologists in it. So it was.
+It fulfilled my expectations a lot. I was quite impressed when we were out there by the film crew and the quality of their professionalism. It was quite clear that Melissa Jo Peltier, the director, had probably earned the two Emmys that she's acquired during her career. She's done a lot of educational programming, apparently, and so. And they had given me a couple of other documentaries they'd done, like the Lost Dinosaurs of Egypt, which is something if you ever get a chance to see, you definitely should see because it's really well done and it's got lots of good animation and it's got some excited and interested young paleontologists in it. So it was.
 
 [00:10:12] Art Bell:  
 So you knew the quality of their work anyway.
@@ -71,7 +71,13 @@ Uh huh. You know, I didn't think they gave you enough time to comment on a lot o
 No, I have a statement from them that says that the non-disclosure agreement that was part of our contract expired at 8 p.m. Eastern at the end of the first broadcast.
 
 [00:14:32] Art Bell:  
-Uh huh. Well, all right. Then it has now expired. Just. What kind of stuff? I mean, 66 bags. God, that's a lot of bags. That's a lot of stuff. That's a lot of something. So, could you take out? Could you remember any items that were recovered, and describe them?
+Uh huh. Well, all right. Then it has now expired. Just. What kind of stuff? I mean, 66 bags. God, that's a lot of bags.
+
+[00:14:41] William H. Doleman:  
+That's a lot of stuff.
+
+[00:14:42] Art Bell:  
+That's a lot of something. So, could you take out? Could you remember any items that were recovered, and describe them?
 
 [00:14:53] William H. Doleman:  
 Let me tell you about the 66 bags, and then I'll talk about items.
@@ -110,7 +116,7 @@ And been either because it was dragged into an animal burrow or into a pack rat 
 Would there have naturally, Dr. Doleman, have been a number of things like that, that even a team of GIs, you know, who usually pick up cigarette butts, are driven across the field to sort of pick up as they go. Well, there have been a number of things like you just described within, you know, probably down in the soil, one way or the other, or missed.
 
 [00:16:48] William H. Doleman:  
-You know, there's a whole slew of different things you could bring to bear on that, but the statements that you came up with would be largely speculative. Nonetheless, anybody who's dropped their mom's favorite pot or glass on a concrete floor or whatever knows that when something breaks, there are usually way more little pieces than there are big pieces, and there's actually mathematical models for how that comes out
+You know, there's a whole slew of different things you could bring to bear on that, but the statements that you came up with would be largely speculative. Nonetheless, anybody who's dropped their mom's favorite pot or glass on a concrete floor or whatever knows that when something breaks, there are usually way more little pieces than there are big pieces, and there's actually mathematical models for how that comes out.
 
 [00:17:14] Art Bell:  
 All the time. I'm in electronics, Doctor, and I'm working on something. And inevitably, you know, one little damn screw falls out, and it falls into the rug, or it falls immediately right at my feet. There's no way. I already know. I can't find it. I call my wife. Hon, come here. I'm looking for one of these. She'll find it, but I'll miss it every single time. So yeah. So I can imagine, like GIs crawling across a field, if that happened, as they have described, they'd miss a lot of little things, wouldn't they? Probably.
@@ -149,7 +155,7 @@ So, our goal was to go to this skip site or debris field. It's the initial point
 You bet.
 
 [00:25:15] William H. Doleman:  
-And find the impact mark that eyewitnesses reported, and find any of that leftover debris. And we're talking about the debris now. And so we applied a variety of methods to help us find the debris, under the assumption that most of it had been picked up, most of which was left was really small, and with the possible hope that if any bigger pieces had been there and had been dragged into a burrow or into a nest by a pack rat or something else, that it would be under the surface now. What we might be able to detect it, and the ways that we went about detecting it and digging holes and what we thought were the right places were the use of a high-powered metal detector survey that we did across the ground. Actually, it was performed by a geophysicist by the name of Dave Heineman.
+And find the impact mark that eyewitnesses reported, and find any of that leftover debris. And we're talking about the debris now. And so we applied a variety of methods to help us find the debris, under the assumption that most of it had been picked up, most of which was left was really small, and with the possible hope that if any bigger pieces had been there and had been dragged into a burrow or into a nest by a pack rat or something else, that it would be under the surface now. What we might be able to detect it, and the ways that we went about detecting it and digging holes and what we thought were the right places were the use of a high-powered metal detector survey that we did across the ground. Actually, it was performed by a geophysicist by the name of Dave Hyndman.
 
 [00:26:03] Art Bell:  
 How surprising were the results of that?
@@ -191,7 +197,7 @@ So we just looked at the lay of the land essentially and decided where those low
 Right.
 
 [00:27:56] William H. Doleman:  
-The other geophysical prospection technique that we used is called electromagnetic conductivity. To give you a little of the technical stuff, but not go into a lot of it. Essentially, it's kind of a big radio antenna, and it generates about an eight kilohertz radio wave, and that that goes into the ground. Now, when your radio picks up a radio signal, the same thing happens that happens when this radio signal goes into the ground. The radio signal wave passes across your antenna and generates a little teeny current in that antenna.
+The other geophysical prospection technique that we used is called electromagnetic conductivity. To give you a little of the technical stuff, but not go into a lot of it. Essentially, it's kind of a big radio antenna, and it generates about an eight kilohertz radio wave, and that goes into the ground. Now, when your radio picks up a radio signal, the same thing happens that happens when this radio signal goes into the ground. The radio signal wave passes across your antenna and generates a little teeny current in that antenna.
 
 [00:28:29] Art Bell:  
 Right.
@@ -239,10 +245,10 @@ This is where it was.
 That's where it was.
 
 [00:31:03] William H. Doleman:  
-We centered our whole grid system on that, and ran. And I asked him, "Well, how much uncertainty is there in this location?" And he said, "Possibly as much as 200 feet." So we went 200 feet on either side as well. In any event, when Mr. Heineman was done with his geophysical prospecting and the conductivity, and he called me, he said, "Well, I've got hot spots, and they looked to me like they're right along the alignment of the furrow." So we dug the first test pits. We did were in those anomalies because he actually did the conductivity survey first. He did the metal detection survey later, and so we put test pits into those. And later we put backhoe trenches into them. And yeah,
+We centered our whole grid system on that, and ran. And I asked him, "Well, how much uncertainty is there in this location?" And he said, "Possibly as much as 200 feet." So we went 200 feet on either side as well. In any event, when Mr. Hyndman was done with his geophysical prospecting and the conductivity, and he called me, he said, "Well, I've got hot spots, and they looked to me like they're right along the alignment of the furrow." So we dug the first test pits. We did were in those anomalies because he actually did the conductivity survey first. He did the metal detection survey later, and so we put test pits into those. And later we put backhoe trenches into them.
 
 [00:31:45] Art Bell:  
-I saw the shot of the big backhoe trench when it was finished, and they showed you pointing to an exact area in that trench.
+And yeah, I saw the shot of the big backhoe trench when it was finished, and they showed you pointing to an exact area in that trench.
 
 [00:31:54] William H. Doleman:  
 Right.
@@ -257,7 +263,7 @@ I was pointing to what I what just totally surprised me.
 And what was that?
 
 [00:32:04] William H. Doleman:  
-Well, we actually hadn't had a backhoe as part of the testing plan before we went out there because nobody thought the Bureau of Land Management would let us put backhoe trenches in their- but when I got out there and I was standing there with Schmitt and Carey and the Sci Fi people, and we were talking about, you know, the strategies we're going to use and everything, and I said, you know, if you really want to find that furrow, a backhoe is the answer to the question. We can put little test pits in, but we've only got eight volunteers instead of the twelve we thought we were going to have
+Well, we actually hadn't had a backhoe as part of the testing plan before we went out there because nobody thought the Bureau of Land Management would let us put backhoe trenches in their- but when I got out there and I was standing there with Schmitt and Carey and the Sci Fi people, and we were talking about, you know, the strategies we're going to use and everything, and I said, you know, if you really want to find that furrow, a backhoe is the answer to the question. We can put little test pits in, but we've only got eight volunteers instead of the twelve we thought we were going to have.
 
 [00:32:37] Art Bell:  
 Right.
@@ -281,7 +287,7 @@ And so digging a couple of test pits is not necessarily going to answer the ques
 So how did you get hold of the backhoe?
 
 [00:33:08] William H. Doleman:  
-I called the guy. The guy that did it was a fellow by the name of Adilio Aragon. He has been doing backhoe work for archaeologists for over twenty years.
+I called the guy. The guy that did it was a fellow by the name of Eligio Aragon. He has been doing backhoe work for archaeologists for over twenty years.
 
 [00:33:17] Art Bell:  
 No, no, no. I mean, how did you get this past the BLM? You didn't.
@@ -329,7 +335,7 @@ What I looked at was this thing that, like I said, it was a feature. The soil in
 That's right.
 
 [00:35:42] William H. Doleman:  
-And it was sitting basically right where it was supposed to be. Because when I asked Mr. Schmitt, I said, "What? What did this furrow look like? How deep was it?" He said, "Well, it was really kind of shallow. You know, maybe only a few inches deep for most of its length because the thing was skidding at that point.
+And it was sitting basically right where it was supposed to be. Because when I asked Mr. Schmitt, I said, "What? What did this furrow look like? How deep was it?" He said, "Well, it was really kind of shallow. You know, maybe only a few inches deep for most of its length because the thing was skidding at that point."
 
 [00:36:03] Art Bell:  
 Right.
@@ -353,7 +359,7 @@ Yeah, like you know, think of your flying saucer and the edge hitting it, or may
 How far down?
 
 [00:36:45] William H. Doleman:  
-Down to a depth of about, I'd say, 18 to 20 inches, and it was maybe a little over three feet wide.
+It went down to a depth of about, I'd say, 18 to 20 inches, and it was maybe a little over three feet wide.
 
 [00:36:52] Art Bell:  
 18 to 20 inches down.
@@ -464,7 +470,7 @@ There's actually a pretty simple explanation for it.
 Okay.
 
 [00:44:10] William H. Doleman:  
-On the 18th of September, came through and it brought with it a fair amount of a pretty substantial amount of precipitation for our deserts anyway.
+On the 18th of September, a front came through and it brought with it a fair amount of a pretty substantial amount of precipitation for our deserts anyway.
 
 [00:44:22] Art Bell:  
 Right.
@@ -482,7 +488,7 @@ Well, all the dirt was drying out, and you know, once you dig a hole into that g
 Gotcha. But what I'm saying is, is there now is there additional buried evidence, or is the fact that you dug the ditch and you got right into the middle of it? Does that mean it's now all gone?
 
 [00:45:38] William H. Doleman:  
-You know, that's one possibility I considered because when I finally went back and also scraped at it, I thought, well, maybe we just happened to hit the central portion of it with the backhoe and totally obliterated. Yeah, yeah. Now, did not now if you imagine the scenario that supposedly created the furrow, it should have some length to it. In other words, it wasn't like it bounced and created a little hole in the ground. It hit a glancing blow and created a gouge, a scar of some kind.
+You know, that's one possibility I considered because when I finally went back and also scraped at it, I thought, well, maybe we just happened to hit the central portion of it with the backhoe and totally obliterate it. Yeah, yeah. Now, did not now if you imagine the scenario that supposedly created the furrow, it should have some length to it. In other words, it wasn't like it bounced and created a little hole in the ground. It hit a glancing blow and created a gouge, a scar of some kind.
 
 [00:46:11] Art Bell:  
 Right.
@@ -554,7 +560,7 @@ Well, it works for him anyway.
 Yeah, I understand.
 
 [00:49:39] William H. Doleman:  
-And so he said, "I felt it. I got out. I looked at it. I pointed it out to the still photographer. The still photographer looked at it. He saw it too. And so, well, I was about to take this thing and say, well, I guess I just have to accept the fact that it's not merely the exciting thing that I thought it was. And here I have this guy telling me, well, no, it really was there. I saw it. I felt it. It was softer in the middle. So now I don't know what to think. But I had him leave it open.
+And so he said, "I felt it. I got out. I looked at it. I pointed it out to the still photographer. The still photographer looked at it. He saw it too." And so, well, I was about to take this thing and say, well, I guess I just have to accept the fact that it's not nearly the exciting thing that I thought it was. And here I have this guy telling me, "Well, no, it really was there. I saw it. I felt it. It was softer in the middle." So now I don't know what to think. But I had him leave it open.
 
 [00:50:07] Art Bell:  
 And one possibility again is that the doing what was done might have destroyed a lot of the evidence.
@@ -746,10 +752,10 @@ Right.
 When we first went out there, I'd say the at least by the second day, driving in every morning, we could see it from the road. Uh huh. It was about I don't know 150 yards from the road, and it was a little bit of a slash along the hillside. If you recall from the show, they showed some long shots of it, and you could see this linear feature going across the hillside.
 
 [01:08:52] Art Bell:  
-Yeah, it was a slash. You're right.
+Yeah, it was a slash.
 
 [01:08:54] William H. Doleman:  
-And it's the kind of thing that as archaeologists who go out and walk around the landscape looking for things. Our eyes are, we're just used to picking out subtle things that a lot of people would not notice, and nobody else had noticed it, and we kind of chuckled and chuckled about it. Finally, on the last day, as I was waiting for the backhoe to come in, he was moving real slow because he had it mounted on a big trailer and the old rutted ranch roads that he was going across made him go real slow.
+You're right. And it's the kind of thing that as archaeologists who go out and walk around the landscape looking for things. Our eyes are, we're just used to picking out subtle things that a lot of people would not notice, and nobody else had noticed it, and we kind of chuckled and chuckled about it. Finally, on the last day, as I was waiting for the backhoe to come in, he was moving real slow because he had it mounted on a big trailer and the old rutted ranch roads that he was going across made him go real slow.
 
 [01:09:24] Art Bell:  
 Sure.
@@ -923,10 +929,10 @@ And I've got pictures of that. And it was them that pointed out, and I said, "Oh
 And why not?
 
 [01:16:03] William H. Doleman:  
-There was absolutely no evidence that for you know I explored the possibilities. Original channel we've explored and it didn't seem to work.
+There was absolutely no evidence that for you know I explored the possibilities. Erosional channel we've explored and it didn't seem to work.
 
 [01:16:11] Art Bell:  
-It wasn't sound like that, no.
+That wouldn't sound like that, no.
 
 [01:16:13] William H. Doleman:  
 Because it didn't run downhill.
@@ -935,7 +941,7 @@ Because it didn't run downhill.
 Yeah.
 
 [01:16:16] William H. Doleman:  
-And you just don't get those kinds of features on the hills out there. And I thought, okay, how about an old road? And I've seen a lot of old roads, including the Camino Real and other things, and they get grown over and they become more and more subtle with time. But they pretty much you can always see their trace. I couldn't see anything. Another thing: old roads generally have ruts. The ruts are what a road, and the stuff in the middle pretty much stays intact because nothing bumps it and disturbs it.
+And you just don't get those kinds of features on the hills out there. And I thought, okay, how about an old road? And I've seen a lot of old roads, including the Camino Real and other things, and they get grown over and they become more and more subtle with time. But they pretty much you can always see their trace. I couldn't see anything. Another thing: old roads generally have ruts. The ruts are what erode, and the stuff in the middle pretty much stays intact because nothing bumps it and disturbs it.
 
 [01:16:44] Art Bell:  
 That's for darn sure.
@@ -1010,7 +1016,7 @@ But even so,
 It didn't look 50 years old to me either.
 
 [01:18:22] Art Bell:  
-Yeah. Right. Okay. So right, 50 years had to do a lot to a balloon material. But even if that had been balloon had come down right there, it didn't make that like 200-foot-long indentation, did it? I mean,
+Yeah. Right. Okay. So right, 50 years, that would do a lot to a balloon material. But even if that had been balloon had come down right there, it didn't make that like 200-foot-long indentation, did it? I mean,
 
 [01:18:37] William H. Doleman:  
 Presumably not for the reasons that we discussed earlier.
@@ -1019,7 +1025,7 @@ Presumably not for the reasons that we discussed earlier.
 Exactly.
 
 [01:18:43] William H. Doleman:  
-So I don't. But I had a. You have to admit, I had a tremendous irony on my hand, but I found a furrow and I found a balloon, hundred yards apart.
+So I don't. But I had a. You have to admit, I had a tremendous irony on my hand, but I found a furrow and I found a balloon. They were 100 yards apart.
 
 [01:18:51] Art Bell:  
 Yeah, yeah.
@@ -1037,7 +1043,7 @@ Yeah.
 That's what I thought they did, and instead they could have spent the time with that second furrow, which to me sounds eminently possible, and certainly as interesting, or perhaps more interesting than the area they specifically concentrated on.
 
 [01:19:29] William H. Doleman:  
-Quite possibly, with the following exception, I'm not sure if we discussed this earlier or not. But Dave Hyman of Sunbelt Geophysics, who did the conductivity survey and the metal detection survey,
+Quite possibly, with the following exception, I'm not sure if we discussed this earlier or not. But Dave Hyndman of Sunbelt Geophysics, who did the conductivity survey and the metal detection survey,
 
 [01:19:40] Art Bell:  
 Yes.
@@ -1049,13 +1055,13 @@ Also did another research project in which he got aerial photography that was ta
 Right.
 
 [01:19:51] William H. Doleman:  
-An aerial photography from 1954, and compared them.
+And aerial photography from 1954, and compared them.
 
 [01:19:59] Art Bell:  
 Yes.
 
 [01:19:59] William H. Doleman:  
-Thinking that if there was a gouge, it would show up on the 1954 photography, but not on the 1946 photography. And he did find a feature right smack about almost exactly where it should be on the photography, but it was also on the 1946 photography. After the project was over, and after they had done filming me looking at the weather balloon and the alternative furrow, I acquired that aerial photography from Mr. Heimann and inspected it myself. And I did it using a mirror stereoscope, which the photographs are in pairs that overlap, so you can actually see the ground in three dimensions when you use the stereoscope. And it magnifies at the same time. And I looked on it, and sure enough, there was this feature with the same curvature on the 1954 photography.
+Thinking that if there was a gouge, it would show up on the 1954 photography, but not on the 1946 photography. And he did find a feature right smack about almost exactly where it should be on the photography, but it was also on the 1946 photography. After the project was over, and after they had done filming me looking at the weather balloon and the alternative furrow, I acquired that aerial photography from Mr. Hyndman and inspected it myself. And I did it using a mirror stereoscope, which the photographs are in pairs that overlap, so you can actually see the ground in three dimensions when you use the stereoscope. And it magnifies at the same time. And I looked on it, and sure enough, there was this feature with the same curvature on the 1954 photography.
 
 [01:20:50] Art Bell:  
 Huh.
@@ -1085,7 +1091,7 @@ I have to admit, I don't think so.
 Now you're sounding like some of my other guests. That's very interesting. You're just getting out there on that limb.
 
 [01:22:01] William H. Doleman:  
-Find me out there. Well, I was. I have to admit, I got pretty excited when I found this thing on the '54 photography. Well, this is a little bit disappointed when I found it on the '46.
+You won't find me out there. Well, I was. I have to admit, I got pretty excited when I found this thing on the '54 photography. Well, this is a little bit disappointed when I found it on the '46.
 
 [01:22:13] Art Bell:  
 This is pretty intriguing stuff. The whole thing is really intriguing, and I would imagine that as projects go in the life of an archaeologist, this probably had to be for you one of the more interesting, in some ways, in certain ways.
@@ -1118,7 +1124,7 @@ I want to really thank you for being here tonight, and it's been absolutely intr
 All right, well, good night and good morning to everybody.
 
 [01:24:10] Art Bell:  
-Good morning, Doctor Doleman, Doctor Bill Doleman, William Doleman, from the University of New Mexico. You heard a few things I'd say that you didn't see on the show last night. There's more ahead, more about Roswell. I'm Art
+Good morning, Doctor Doleman, Doctor Bill Doleman, William Doleman, from the University of New Mexico. You heard a few things I'd say that you didn't see on the show last night. There's more ahead, more about Roswell. I'm Art Bell.
 
 [01:26:16] Art Bell:  
 Wasn't Doctor Doleman interesting? Very, very interesting. The archaeologist on the Sci Fi show tonight. Now, again, the best part of the Sci Fi show was the end. In terms of something that was extremely, in my opinion, extremely profound, it was that picture of General Ramey, right in the middle of all this. Now, I got the following from Jordan in Tampa Bay, Florida. Jordan says, "You know, why would the guy in the picture? He's talking about General Ramey. Why would the guy in the picture hold a top secret communique exposing, in quotes, the truth? I don't think so. Well, Jordan, I'm sorry, but there is no question about who that was, we know it was General Ramey with the dispatch in his hand, and it was Colonel Thomas DuBose, his chief of staff, immediately next to him. Right in the middle of all this, we know exactly who they are, Jordan, and so I think it's obvious. I think we've been lied to, and I think it's a big lie. It's not a little lie. It's a really really big lie. It's not a lie about Mogul. It's a big big much bigger lie. And I think this is the evidence. They have deciphered what was. You see, all those years ago, there would have been no way in a million trillion years they could have read what was on that. Not from that photograph. Although magnified, there are a few words available. They did this with a computer analysis and a very good computer analysis of a research scientist named Doctor Rudiak did it. And that man, that general, General Ramey, was holding a dispatch that said, and I'm quoting here: Fort Worth Army Airfield acknowledges that a disc in quotes is the next new find west of the cordon, and the victims of the wreck. Keyword: victims of the wreck. You forwarded to the team at Fort Worth, Texas, the aviators in the disc shipped by a B-29 special transport or C-47. I mean, come on! It was in his hand, and the words, and the victims of the wreck, and the words in the disc they will ship. Now, listen to me, folks. That's what the message in General Ramey's hand says. So, to me, that's a big lie. That's not a Mogul lie. That's a really big lie. Coming up in a moment, we'll get another perspective. Bill McDonald is going to come on the program, and he wrote me a very interesting email. He wrote, "Due to the program that Don Schmitt is doing with the Sci Fi Channel and the interview with the archaeologist that you've got scheduled for tomorrow." He wrote this yesterday. "I'd like to request the privilege of taking you on a guided tour of the interior crew cabin, the exterior hull, the interface between the flight crew and the spacecraft. Her life support system was an oxygenated fluid, and her outer skin was the engine magneto aero aeroelectro dynamics. I'll discuss the connection to Skunk Works CEOs Kelly Johnson and Ben Rich, CIC agent Frank Kaufmann, John Andrews of the Testor Corporation and the Wright-Patterson documents officer, and his air intelligence boss. A possible murder might even be connected to the Wright-Pat docs officer. I was the last person to work with Len Stringfield during the week of his death, December of 1994. I currently consult with Dr. Hal Puthoff, Dr. Eric Davis, and Dr. Bob Wood. Witness Hal Lord Jr. observed that Kelly Johnson had drawings of the Roswell spacecraft, on his drafting table in his Burbank office in 1954. They were identical to the general composite that I rendered from all surviving witnesses in 1995, the ones that we used for the Testor model." So in a moment, Bill McDonald. All right, a little bit about Bill. Bill McDonald's educational background is in the fields of military aviation via the USMC, United States Marine Corps, forensic anthropology as an artist. His work experience was as an undercover private investigator for over 12 years, working for private agencies, liaison with major metropolitan police departments, federal agencies, and the military. Meanwhile, he was a precision technical, scientific, and commercial illustrator, who fell into forensics as far back as high school. McDonald received his B.A. degree from Cal State Fullerton in criminal justice. He specializes in using correct investigative methods to conduct interviews with key specific witnesses in both criminal and paranormal cases, and the correct forensic procedures for rendering composite illustrations based on physical evidence and/or corroborated testimonies that can be used for legal inquest, commercial media, or paranormal and UFO-related case research. He was an undercover private investigator with the FELIX agency and commercial illustrator for 12 years while currently serving in the Marines. Then later with the California Army National Guard. He spent two more years with the W. E. Holland and Associates, the Emerald Group, and undercover as an undercover private investigator. So he's a very interesting character, and he promises to take us on sort of a virtual tour of the spacecraft that may have crashed at Roswell. Or in view of the evidence presented toward the end of the program, the text message would you have to say what in fact did crash at Roswell? At any rate, here he is. Welcome to the show. Great to have you, Bill.
@@ -1400,7 +1406,7 @@ That's right. That's right. That's exactly right. You would have to have the una
 Well, we interviewed J. Bond Johnson, my wife and I, in Mission Viejo, California, back around 2000, when he had the latest photo prints that he'd gotten from his original negatives that were in the custody of Texas A&M University. And I looked at those photos very carefully, and you know, with what I had on hand, I really wasn't able to resolve that. But Don Schmitt gave a presentation at the Magic Castle in Hollywood later that year, and he was already involved with trying to resolve those images. And then tonight, I saw that other guy who I assume worked with Don Schmitt on that.
 
 [01:53:58] Art Bell:  
-Yes, Doctor-
+That was Dr. Rudiak.
 
 [01:54:01] William McDonald:  
 Yeah. Yeah, absolutely.
