@@ -606,7 +606,7 @@ Well, the Chinese have stolen our W88 warhead.
 [01:12:04] Art Bell:  
 I know. We're neglecting our national defense in a lot of areas. That's a good point, Ed. Hold on, we're at the top of the hour. Major Ed Dames is my guest. PSI TECH, Ed Dames and more. We'll talk about that. Now, once again, for any information on the statement I made, you can go to my website, which is now `www.artbell.com`, or a new one, `www.coasttocoastam.com`. They'll take you to the same-
 
-[01:13:23] Ross Mitchell:  
+[01:13:23] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:13:54] Art Bell:  
