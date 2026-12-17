@@ -1297,6 +1297,7 @@ If you would like to come along in May to Hong Kong and Bangkok with us at 8 o'c
 
 What a Dreamland it has been. We'll begin once again next Sunday at 7 o'clock Pacific time. Good night.
 
+[02:00:42] Art Bell:  
 This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe but don't see. Please join us again next week at this time for Dreamland.
 
 We have - I guess I will take this time to once again say thank you for all these many, many months of Dreamland. It has been a great pleasure bringing this kind of material to you. It is an alternative kind of radio that you'll not hear anywhere else.
