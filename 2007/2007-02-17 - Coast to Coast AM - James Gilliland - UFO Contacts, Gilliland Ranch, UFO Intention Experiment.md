@@ -92,13 +92,13 @@ Hi. And several times in the past, you've shared your story about you had the ur
 Yeah, I got to actually watch them go down the sidewalk, get in the car, start it up, slam it into reverse, and hit my car.
 
 [00:23:36] Caller 4 (Wally):  
-Well, this week I was shopping for new cars, and I just got a sudden urge. Like, the salesman was with me, and as I walked up to this car, I said, "Is this a sinking feeling that you better check this car for gas?" I mean, it was you better check it. It was just overwhelming urge. Well, the car was so pinned in, so tight in the lot, and as soon as I started it, of course I'm checking mirrors to back out and everything, and I'd even then check for gas. And as soon as we got out on the freeway,
+Well, this week I was shopping for new cars, and I just got a sudden urge. Like, the salesman was with me, and as I walked up to this car, I said, "Is this a sinking feeling that you better check this car for gas?" I mean, it was you better check it. It was just an overwhelming urge. Well, the car was so pinned in, so tight in the lot, and as soon as I started it, of course I'm checking mirrors to back out and everything, and I didn't even check for gas. And as soon as we got out on the freeway,
 
 [00:24:07] Art Bell:  
 Yeah.
 
 [00:24:09] Caller 4 (Wally):  
-As soon as we got on the freeway, it ran out. And of course we, fortunately we didn't end up like your car did. But we got it pulled off, and you know, got back to the dealership. And anyway, it just it is just so strange how that that urge just came over me. And
+As soon as we got on the freeway, it ran out. And of course we, fortunately we didn't end up like your car did. But we got it pulled off, and you know, got back to the dealership. And anyway, it just it is just so strange how that urge just came over me. And-
 
 [00:24:28] Art Bell:  
 No, it isn't. It's not strange. It seems strange to you because you know you didn't listen to it, and then you know, but you read it registered in your brain, and then you didn't listen to it. You got onto the freeway, and boy, it happened. It's not strange, though. I think that a lot of us have these a lot of times. Now, what I had was not subtle, and that's a very important point. What I had was-it was like giant ocean waves crashing over my brain, again and again and again. Each time getting stronger until finally, I would say a nasty word and get up and go and look at my car. Wasn't really interested. I just was forced to do it by these strong emotions. These strong-that's the only way I can describe it. Like crashing ocean waves, something you just totally can't ignore. Most times, it's much more subtle than that, and you know something's going to happen, but you discard the feeling, and then it happens. How many times has that happened to you? Those who learn to listen to their inner selves-it sounds kind of New Agey, right? Listen to your inner self. But those who learn to listen to their inner selves have a great deal more success in life in whatever they endeavor to do. It's fascinating. First time caller line, you're on the air. Going once, going twice, gone. West of the Rockies, you're on the air. Good morning.
@@ -194,7 +194,7 @@ Okay. I actually I told this story to George a couple weeks ago on a Friday nigh
 Okay.
 
 [00:31:52] Caller 7 (John):  
-Okay. Well, actually, I'm 25 years old, but it began in 1989. I was eight. I was eight years old then, and it was either on a Saturday or a Sunday during either the spring, the summer, or the fall. And I was sitting in the living room, and I was getting up, and I was walking to my bedroom, and I was walking down the hallway, and before the hallway starts, there's the kitchen, and as I was walking down the hallway, out of the corner of my right eye, I saw like a, you know, like a black shadow. So I turned and I was looking towards the kitchen, and out of the kitchen window, I could see a black shadow.
+Okay. Well, actually, I'm 25 years old, but it began in 1989. I was eight years old then, and it was either on a Saturday or a Sunday during either the spring, the summer, or the fall. And I was sitting in the living room, and I was getting up, and I was walking to my bedroom, and I was walking down the hallway, and before the hallway starts, there's the kitchen, and as I was walking down the hallway, out of the corner of my right eye, I saw like a, you know, like a black shadow. So I turned and I was looking towards the kitchen, and out of the kitchen window, I could see a black shadow.
 
 [00:32:33] Art Bell:  
 Out of the window, in other words, outside.
@@ -206,7 +206,7 @@ Yeah, it was. Yeah, it the shadow was on the outside of the window, and when I l
 After it ducked down, part of the forehead was still showing.
 
 [00:32:59] Caller 7 (John):  
-Yes. And I didn't tell my mom or my dad or my sisters because you know I'm an eight year old child, so they would probably thought either I was lying or I was seeing things. Now, flash forward to a couple weeks later, we was it was again like a sunny weekend day, and I went back inside, and I was sitting in the living room again in a rocking chair watching TV, and I could feel you know that feeling that you get when there's someone watching you.
+Yes, exactly. And I didn't tell my mom or my dad or my sisters because you know I'm an eight year old child, so they would have probably thought either I was lying or I was seeing things. Now, flash forward to a couple weeks later, we was it was again like a sunny weekend day, and I went back inside, and I was sitting in the living room again in a rocking chair watching TV, and I could feel you know that feeling that you get when there's someone watching you.
 
 [00:33:37] Art Bell:  
 Oh yes.
@@ -224,7 +224,7 @@ And I saw that black shadow again, and I jumped out of my chair, and I was spinn
 Okay, we're almost out of time here.
 
 [00:34:24] Caller 7 (John):  
-Okay, I'll just say this part. I was sleeping in my bedroom, and I could feel something pushing on the corner of my bed, and I woke up and I saw that shadow person
+Okay, I'll just say this part. I was sleeping in my bedroom, and I could feel something pushing on the corner of my bed, and I woke up and I saw that shadow person.
 
 [00:34:38] Art Bell:  
 Again?
@@ -257,7 +257,7 @@ I'm doing fine.
 I'm. I was listening to the radio. There's something.
 
 [00:36:15] Art Bell:  
-Turn your radio. Turn your radio off, sir.
+Turn your radio off, sir.
 
 [00:36:19] Caller 8:  
 Okay. It is. It is off.
@@ -531,7 +531,7 @@ Yeah, very impressive. So you don't think it's necessarily you, James, although 
 I think it's a combination of both. It's basically, if you rise to the occasion and develop yourself spiritually, they will find you. They'll contact you.
 
 [00:59:27] Art Bell:  
-All right, hold it, hold it right there. We're at a break point, James. Now, folks, I really want to emphasize what I just said, and that is, we could bring person after person after person on here, engineers, those kinds of people who will back up what James says. So it's not idle New Age blabber. These things really do appear. I'm Art Bell. Here I am, and I said it myself. Mike, the skeptic from Myrtle Beach, South Carolina, says, "Hey, Art, actually, what your guest is saying is New Age nonsense and gibberish. There's no proof, no video, no video evidence, no official documentation, nothing. All he has is anecdotal speculation, a bunch of people who say they've seen something. It's worthless." Well, you know, if all I had was the word of James, I might feel the same way. But frankly, we have had aerospace engineers, people of all kinds of professional backgrounds, that have been to his ranch and they've seen these things clearly, unambiguously, have seen these things, person after person after person. Now, that means something. There's no question about it. Now, how many photographs does he have? In a moment, we will ask. By the way, Bob Crane called me from China the other day, two or three days ago, and boy, has he got some great news, which I cannot talk about. But it really is great news. Well, all right, James, welcome back. You heard what Mike the- Now. There's nothing you can really do for skeptics if you show them a slightly fuzzy photograph, James. They say, "Oh, another fuzzy photograph of a UFO." If you show them a crystal clear photograph, they say it's got to be a fake.
+All right, hold it, hold it right there. We're at a break point, James. Now, folks, I really want to emphasize what I just said, and that is, we could bring person after person after person on here, engineers, those kinds of people who will back up what James says. So it's not idle New Age blabber. These things really do appear. I'm Art Bell. Here I am, and I said it myself. Mike, the skeptic from Myrtle Beach, South Carolina, says, "Hey, Art, actually, what your guest is saying is New Age nonsense and gibberish. There's no proof, no video, no video evidence, no official documentation, nothing. All he has is anecdotal speculation, a bunch of people who say they've seen something. It's worthless." Well, you know, if all I had was the word of James, I might feel the same way. But frankly, we have had aerospace engineers, people of all kinds of professional backgrounds, that have been to his ranch and they've seen these things clearly, unambiguously, have seen these things, person after person after person. Now, that means something. There's no question about it. Now, how many photographs does he have? In a moment, we will ask. By the way, Bob Crane called me from China the other day, two or three days ago, and boy, has he got some great news, which I cannot talk about. But it really is great news. Well, all right, James, welcome back. You heard what Mike the skeptic- Now, there's nothing you can really do for skeptics if you show them a slightly fuzzy photograph, James. They say, "Oh, another fuzzy photograph of a UFO." If you show them a crystal clear photograph, they say it's got to be a fake.
 
 [01:01:19] James Gilliland:  
 Oh yeah.
@@ -696,7 +696,7 @@ Ah, they just said we'll come back again. You know,
 We'll come back again.
 
 [01:09:13] James Gilliland:  
-Yeah, they just said you know silly.
+Yeah, they just said, you know, "Silly people."
 
 [01:09:15] Art Bell:  
 When you're in a better mood, huh?
@@ -972,7 +972,7 @@ A gig that they have going, you know, and they want to focus mainly on nuts and 
 Why do you think ufology eats its young this way?
 
 [01:35:56] James Gilliland:  
-You know, I gave a talk at the International UFO Congress there in Las Vegas, Nevada, and that was one of the subjects I brought up. And you know, I told everybody, I said nobody has the whole pie here. We all have a piece of the pie, and we're never going to get to the bottom of this until we put the whole pie out on the table and learn to cooperate and get along. And I got a standing ovation there, you know, just by saying that because people are tired of it. People are saying, "Look, you know, we, you know, how are we going to get along with these beings that are so much different than we are, and we not we can't even get along with each other." And it's very sad when you think about it because, you know, like the photos I put on your site, some beings look like we do, and then if you scroll down a little bit, you'll see another being there that has a robe and his face looks pretty bizarre looking, and he's a very ancient one, very wise. And you know these beings step out of these plasma fields; they're interdimensional beings for contact. And you know most people would see them and would run because they can't sense the energy coming from them. They can't sense that they are extremely wise and loving and very powerful beings. So until we learn to accept, you know, differences that there are not just different colored beings on this planet. There's different colored beings on other planets, and they, you know, they look. Some of them look totally different than we do. Some are very tall. Some are very short. You know. There's all kinds of different beings out there.
+You know, I gave a talk at the International UFO Congress there in Laughlin, Nevada, and that was one of the subjects I brought up. And you know, I told everybody, I said nobody has the whole pie here. We all have a piece of the pie, and we're never going to get to the bottom of this until we put the whole pie out on the table and learn to cooperate and get along. And I got a standing ovation there, you know, just by saying that because people are tired of it. People are saying, "Look, you know, we, you know, how are we going to get along with these beings that are so much different than we are, and we not we can't even get along with each other." And it's very sad when you think about it because, you know, like the photos I put on your site, some beings look like we do, and then if you scroll down a little bit, you'll see another being there that has a robe and his face looks pretty bizarre looking, and he's a very ancient one, very wise. And you know these beings step out of these plasma fields; they're interdimensional beings for contact. And you know most people would see them and would run because they can't sense the energy coming from them. They can't sense that they are extremely wise and loving and very powerful beings. So until we learn to accept, you know, differences that there are not just different colored beings on this planet. There's different colored beings on other planets, and they, you know, they look. Some of them look totally different than we do. Some are very tall. Some are very short. You know. There's all kinds of different beings out there.
 
 [01:37:35] Art Bell:  
 Here's something I've learned, James. Maybe it'll enlighten you with respect to the flack you're getting. And that is, I don't participate in news groups, and the reason I don't is because they always start out with the very best of intentions. No matter what the subject is, it doesn't matter. They start out so well, but inevitably, as time goes on, and this is an absolute golden rule, it's just never broken. I don't care how good the topic is for the news group, it degenerates into personal attacks until finally, whoever's running the news group can't stand it anymore, then throws somebody off, or throws several people off who are perceived to be causing trouble, and then of course they that causes a fight because somebody says, well, that's censorship and you can't do that. Well, the person did it because they finally couldn't stand it anymore, and this just happens always, James. So when you get to a topic like ufology, which is already difficult, you're going to get that times ten.
@@ -1056,7 +1056,7 @@ Yeah, yeah, unfortunately, but you know, hopefully, we've evolved far enough to 
 All right, I might give this a try, James. I'm going to allow a little time to pass, a day or so. I want to get some emails. I want some. There's a lot of good intellects out there, and it's been a long time since I've done one of these experiments. And if it could go wrong, I want to know how before I do it. So, folks, I am actively considering this. I really am because not only James but Steven Greer, others who have had frequent contacts with UFOs, who have actually almost produced UFOs on demand for witnesses, good, reliable witnesses. It's all in intent, and what are our experiments if not intent? So I would like to know anybody willing to email me on the downside of this and the reason why I ought not do it. Do it now or forever hold your peace. I'm Art Bell at `mindspring.com` or Art Bell at `aol.com`. So James, I may give this a shot, and I don't do it lightly. So we'll see what happens. I'm going to want to report from you, and of course, reports from everybody else as well. But if they're really out there in force, and I guess you're convinced there are many, many craft. Is that correct?
 
 [01:48:09] James Gilliland:  
-Oh, there's flotillas out there.  You know, they've seen thousands of craft in the air in Mexico, all in one sighting. So, I mean, they're actually jockeying for parking space right now. So, you know, there's quite a few.
+Oh, there's flotillas out there. You know, they've seen thousands of craft in the air in Mexico, all in one sighting. So, I mean, they're actually jockeying for parking space right now. So, you know, there's quite a few.
 
 [01:48:25] Art Bell:  
 Jockeying for parking space. All right, are we able to detect them as our radar? We have these screens. We can track nuts and bolts in orbit around the Earth. That kind of thing. Our governments are well aware of all this, or they escape. They are invisible to that technology, or what?
@@ -1251,7 +1251,7 @@ It's that little island off of Puerto Rico that the military uses as a targeting
 Oh, there's a lot of sightings there.
 
 [02:08:04] Caller 11 (William):  
-Hey, I tell you what, we were about 25 miles just west of Vieques Island, and it was late. It was about three in the morning, and I was on watch, and of course, quartermaster stand the bridge, and there was a throbbing. It looked to me a throbbing blue light underneath the water. It was about a mile away, I guess, and
+Hey, I tell you what, we were about 25 miles just west of Vieques Island, and it was late. It was about three in the morning, and I was on watch, and of course, quartermaster stand the bridge, and there was a throbbing. It looked like to me a throbbing blue light underneath the water. It was about a mile away, I guess, and-
 
 [02:08:30] Art Bell:  
 Under the water?
@@ -1280,37 +1280,37 @@ Well, it's just completely unwise. And I'll tell you, there's another aspect to 
 [02:13:36] Art Bell:  
 Well, we didn't specify any intermediary, Michael. We just asked that we get a show in our skies, and I have this kind of odd feeling that we're going to get it. And I don't think that it's going to be anything all that awful. I think it's just, in fact, what it really already is is a bunch of sightings. We're getting all kinds of sightings. So we'll see as the next couple of days go on. In Manhattan, Kansas, it's Jeff for James.
 
-[02:14:11] Caller 13 (Jeff and Shauna):  
+[02:14:11] Caller 13 (Jeff):  
 Hey guys, I just want to let you know first of all, it's about 20 degrees here, but I went out, my wife and I, and we had some pretty powerful halogen lights. And I got out there first, and for some reason, a large yellowish white light caught my eye, and I flashed light at it a couple times and hollered at my wife. She walked out the door, and this blue plasma color ball shot right over the top of our heads and over our house.
 
 [02:14:44] Art Bell:  
 Really?
 
-[02:14:45] Caller 13 (Jeff and Shauna):  
+[02:14:45] Caller 13 (Jeff):  
 It was crazy. Yeah,
 
 [02:14:46] Art Bell:  
 You're not kidding.
 
-[02:14:47] Caller 13 (Jeff and Shauna):  
+[02:14:47] Caller 13 (Jeff):  
 No, I'm not kidding at all.
 
 [02:14:49] Art Bell:  
 Your wife? Wait a minute.
 
-[02:14:50] Caller 13 (Jeff and Shauna):  
-It didn't look like the size of a bowling ball, but it looked like it was only fifteen or twenty feet up.
+[02:14:50] Caller 13 (Jeff):  
+It didn't look like the size of a bowling ball, but it looked like it was only 15 or 20 feet up.
 
 [02:14:55] Art Bell:  
 Is your wife available?
 
-[02:14:57] Caller 13 (Jeff and Shauna):  
+[02:14:57] Caller 13 (Jeff):  
 Yeah.
 
 [02:14:58] Art Bell:  
 Put her on.
 
-[02:14:59] Caller 13 (Jeff and Shauna):  
+[02:14:59] Caller 13 (Jeff):  
 Okay, hang on.
 
 [02:15:01] James Gilliland:  
@@ -1322,7 +1322,7 @@ Yeah, well, I've got to hear this.
 [02:15:04] James Gilliland:  
 Yeah,
 
-[02:15:05] Caller 13 (Jeff and Shauna):  
+[02:15:05] Caller 13 (Jeff):  
 He wants to talk to you.
 
 [02:15:07] James Gilliland:  
@@ -1331,68 +1331,68 @@ I'll tell you a story afterwards about that.
 [02:15:10] Art Bell:  
 All right.
 
-[02:15:10] Caller 13 (Jeff and Shauna):  
-Here, he's in here, the other room, listening to the radio. Here.
+[02:15:10] Caller 13 (Jeff):  
+Here, she's in the other room listening to the radio. Here.
 
 [02:15:13] Art Bell:  
 Yeah, that's all right.
 
-[02:15:15] Caller 13 (Jeff and Shauna):  
+[02:15:15] Caller 14 (Shauna):  
 Hello.
 
 [02:15:16] Art Bell:  
 Hi, and what's your first name?
 
-[02:15:18] Caller 13 (Jeff and Shauna):  
+[02:15:18] Caller 14 (Shauna):  
 Shauna.
 
 [02:15:19] Art Bell:  
 Shauna. Shauna. You went out with your husband, and you saw what?
 
-[02:15:25] Caller 13 (Jeff and Shauna):  
+[02:15:25] Caller 14 (Shauna):  
 He said he saw something. He yelled at me to come out, and just bright flash, bright streak right over the house.
 
 [02:15:35] Art Bell:  
 And you saw it. You saw it as well.
 
-[02:15:37] Caller 13 (Jeff and Shauna):  
+[02:15:37] Caller 14 (Shauna):  
 Yeah, yeah. And I don't, you know, I don't know if I can ask him if- know, like a falling star or shooting star or something like that, could actually be, you know, could have been a UFO. I don't know. It was pretty amazing.
 
 [02:15:59] Art Bell:  
 What did it look like to you, Shauna?
 
-[02:16:03] Caller 13 (Jeff and Shauna):  
+[02:16:03] Caller 14 (Shauna):  
 Just a bright white flash.
 
 [02:16:06] Art Bell:  
-Moving or just
+Moving or just-
 
-[02:16:07] Caller 13 (Jeff and Shauna):  
+[02:16:07] Caller 14 (Shauna):  
 Yeah, moving. It looked like. I mean, it went so fast. It looked kind of like a falling star.
 
 [02:16:12] Art Bell:  
 Really.
 
-[02:16:12] Caller 13 (Jeff and Shauna):  
+[02:16:12] Caller 14 (Shauna):  
 But I don't know.
 
 [02:16:15] Art Bell:  
 All right, Shauna. I want to thank you and your husband. It's really great to have a couple of people on saying the same thing, particularly in an instance like this.
 
-[02:16:25] Caller 13 (Jeff and Shauna):  
+[02:16:25] Caller 14 (Shauna):  
 Well, we listen all the time, and this was just yeah, it was pretty amazing.
 
 [02:16:29] Art Bell:  
 This is amazing, Shauna. Shauna, thank you. I tell you what. No, hold on. Put your husband back on.
 
-[02:16:36] Caller 13 (Jeff and Shauna):  
+[02:16:36] Caller 14 (Shauna):  
 Okay.
 
 [02:16:37] Art Bell:  
 It sounds like he saw just a little bit more than Shauna, but Shauna verifies what he saw. So let's get him back on the line and get ready because we're going to continue. Hi there. All right. So you apparently saw the first part of this, or in other words, there was enough time for you to call your wife and she saw the same thing, or what?
 
-[02:16:59] Caller 13 (Jeff and Shauna):  
-The initial thing I saw was huge up in the sky, like it could have been a planet or something. And I flashed my light at it twice, and hollered at her. And within three or four seconds, that bluish plasma ball shot right over the top of our heads, and the property we own is about 800 feet above the valley surrounding.
+[02:16:59] Caller 13 (Jeff):  
+The initial thing I saw was huge up in the sky, like it could have been a planet or something. And I flashed my light at it twice, and hollered at her. And within three or four seconds, that bluish-colored plasma ball shot right over the top of our heads, and the property we own is about 800 feet above the valley surrounding.
 
 [02:17:25] Art Bell:  
 All right, buddy, I've got to split. I am sufficiently impressed. All right, we're coming on another break right now. So here's what I want everybody to do: We're not done. This is one of our serious experiments. It's been years since I've done one. Please take a moment, remember a joyous moment in your life, and then combine it with all the intent you've got in your mind and soul for something to show itself in our skies. And if you want, go take a look. Intent is focused energy, and we're sending it out right now, with millions of you hanging on it. I'm Art Bell.
@@ -1401,31 +1401,31 @@ Here I am. Well, the reports I'm getting are amazing enough. Now we'll have to w
 
 Well, James, here's somebody calling us loons. The both of us, actually. You're a loon, and I'm a close second. Well, I've got a feeling that we're going to produce some results here. I don't know if they're going to happen right away, as some of many of these Fast Blasts would indicate, or if it'll be in the next couple of days. My experience with these experiments previously was that in an hour or two, generally it started to produce results. Now we'll see. Let's go back to the phones and first time caller line, Robert in Stockton, California. You're on with James.
 
-[02:20:01] Caller 14 (Robert):  
+[02:20:01] Caller 15 (Robert):  
 Hi, hi, James. Hi, Art. At first, I wanted to say, Art, I commend you for doing this experiment. I've been praying for a long time that you would do this very experiment, and yes, us New Agey people, we do believe in the teachings of Jesus. Anyway, I have an experience. Last September, my wife Charlotte and I stayed at James's place.
 
 [02:20:24] Art Bell:  
 Oh.
 
-[02:20:24] Caller 14 (Robert):  
+[02:20:24] Caller 15 (Robert):  
 And we saw oh probably fifteen to twenty ships. You know, on average each night that we were there. And the last night that we were there, we had a wonderful night with James and his family. I would say there, and then we went back to our campground, just my wife and I. And she went into the tent to read, and I laid there in my chair, and I did exactly the experiment we're doing tonight. I laid there with simple, focused intentions, and I thought exactly the way we're doing tonight. Suddenly, right above the ranch, a light flashed, and then it flashed again. And I had a little laser in my pocket, and I so I pulled the laser out and I flashed the laser three times. The light flashed back three times. Well, needless to say, I got pretty excited at that point. So I called to my wife to get the camera. She came out there, and she handed me the camera. And she was watching. She saw the light flashing too. I flashed again three times. It flashed back three times again. So I grabbed the camera, little instant camera, and she was watching the area up there. And I started snapping pictures of that area. And she started getting really excited because she whatever was up there, flashed at exactly the moment that I was flashing the camera, and I got two very nice pictures of something up above the ranch there.
 
 [02:21:56] Art Bell:  
 The problem, Robert, is that as we discussed earlier, taking a photograph of a light, no matter how impressive it is to your eye, is never transformed well to a camera. I mean, you're taking a picture of a light against a very dark black velvet sky, basically, to the camera.
 
-[02:22:16] Caller 14 (Robert):  
+[02:22:16] Caller 15 (Robert):  
 You're absolutely right.
 
 [02:22:17] Art Bell:  
 So you got a picture of a light.
 
-[02:22:18] Caller 14 (Robert):  
+[02:22:18] Caller 15 (Robert):  
 The only thing that I could say to that, Art, is that I don't care what anybody thinks. It was
 
 [02:22:24] Art Bell:  
 I hear you.
 
-[02:22:24] Caller 14 (Robert):  
+[02:22:24] Caller 15 (Robert):  
 That it was the experience that I took home. That I felt that something connected with me. It felt my intention, and it tried to communicate back with me. And people can nay say all they want. I have that for my own, and my wife saw it herself with her very eyes. And if I can't recommend this ranch more, James was a wonderful host. This was a great place to stay. If people are in doubt, they need to go visit. Take the opportunity, you know, Seth Shostak from SETI. Go, go to the ranch. Have a look for yourself. If you devote your life to researching UFOs, this should be the first place you should go.
 
 [02:23:03] Art Bell:  
@@ -1449,13 +1449,13 @@ Well, no, the one that just called. You know, I remember them. They had quite an
 [02:24:54] Art Bell:  
 I know, I know, and you can't, and there's no way that will be taken away from that person. As I had my very, very close-up sighting, people can doubt all they want. I know what I saw. Vince in Seattle, Washington. You're on with James.
 
-[02:25:09] Caller 15 (Vince):  
+[02:25:09] Caller 16 (Vince):  
 Art, it's a pleasure. Number one, I'd like to say something to Art and then ask a question of James.
 
 [02:25:17] Art Bell:  
 Sure.
 
-[02:25:17] Caller 15 (Vince):  
+[02:25:17] Caller 16 (Vince):  
 Art, number one, I would like to see this experiment done again. But I would hope that you could do a live remote on a Saturday and Sunday night at the sanctuary and have people actually focus their attention on the sanctuary itself to see what might happen. I would think that would be very, very interesting.
 
 [02:25:43] Art Bell:  
@@ -1464,19 +1464,19 @@ Well, indeed, I'm sure it would.
 [02:25:45] James Gilliland:  
 You're welcome anytime, Art. George, too.
 
-[02:25:48] Caller 15 (Vince):  
+[02:25:48] Caller 16 (Vince):  
 And James, hi. My name is Vince. My son and I, we both went to the conference last August. I was the guy that wore the dark glasses. You have a beautiful picture of me on your website under the orbs.
 
 [02:26:01] James Gilliland:  
 Oh, okay, great.
 
-[02:26:02] Caller 15 (Vince):  
+[02:26:02] Caller 16 (Vince):  
 Orbs are everywhere around there. It's just a beautiful thing. The question I have, though, James, is that I know that you'll be going with Brooks on this expedition to the North Pole later this year in September, October, I understand.
 
 [02:26:19] Art Bell:  
 Really?
 
-[02:26:20] Caller 15 (Vince):  
+[02:26:20] Caller 16 (Vince):  
 And now are you going to have another conference there this summer prior to that expedition?
 
 [02:26:28] James Gilliland:  
@@ -1491,49 +1491,49 @@ You know I haven't completely decided yet. They want me to go as kind of a you k
 [02:27:30] Art Bell:  
 Okay, we'll see what happens. Tracy in Minnesota, you're on with James Gilliland. Hi.
 
-[02:27:35] Caller 16 (Tracy):  
+[02:27:35] Caller 17 (Tracy):  
 Hi, hi, Art. This is a definite honor. First of all, I just want to let you know that I did go outside, and it's really foggy out here in Minnesota, and so I was like, "Oh, I'm probably not going to see much." But what I did notice, and I don't-I mean, it wasn't anything very, very like definite, but it was like bright sprinkles in my periphery, and it was kind of weird because I thought it was the snow, but it was way, way up, and it was just like it kept blinking, and so I don't know. But I do have a question for James.
 
 [02:28:06] James Gilliland:  
 Yes.
 
-[02:28:07] Caller 16 (Tracy):  
+[02:28:07] Caller 17 (Tracy):  
 Okay. You mentioned really early on in the interview about somebody getting beamed with a light in their chest area.
 
 [02:28:15] James Gilliland:  
 Yeah.
 
-[02:28:16] Caller 16 (Tracy):  
+[02:28:16] Caller 17 (Tracy):  
 Well, I had a dream about a month ago, and I've never ever ever had any dreams about any UFOs or any type of alien type of dreams, and I just found that this was-it was vivid, it was real, but it was me and a bunch of people, and we were underneath this UFO and it was hovering and I was watching everybody line up to go position themselves under some sort of area to for them to get beamed. And this light just went right in the chest and would bring them to their knees and then when it was my turn to like get this beam of light in my chest, I felt this like telepathic message. I didn't hear words, but it was telepathic and it was just like, "We don't need to give it to you. You already have it inside you." And I was just baffled. I don't- like, I just wanted to know if you have anything to say about that, what you think that is.
 
 [02:29:07] James Gilliland:  
 Well, you know, I actually got beamed in the chest myself and three golden balls of energy came down and it left a burn mark on my chest.
 
-[02:29:15] Caller 16 (Tracy):  
+[02:29:15] Caller 17 (Tracy):  
 Oh my gosh!
 
 [02:29:16] James Gilliland:  
 But Brooks Agnew, Doctor Agnew, also was here, and he had a very similar experience, and they're completely life changing.
 
-[02:29:24] Caller 16 (Tracy):  
+[02:29:24] Caller 17 (Tracy):  
 Wow!
 
 [02:29:24] James Gilliland:  
 And there's an incredible transference of consciousness and energy, and after the experience, I had full memory of much of my past, you know, past lives, and some of them weren't even on this planet, and so you know, it completely changed my life when I had the experience.
 
-[02:29:44] Caller 16 (Tracy):  
+[02:29:44] Caller 17 (Tracy):  
 What do you think that's saying when I dream it, but I didn't have the physical experience like you? Because I've never even heard of that.
 
 [02:29:51] James Gilliland:  
 You know, it could be recall, like a past recall. It could be an interdimensional experience where you went out of body and had had an experience.
 
-[02:30:00] Caller 16 (Tracy):  
+[02:30:00] Caller 17 (Tracy):  
 Okay,
 
 [02:30:01] James Gilliland:  
 There's many, many different ways that could have unfolded.
 
-[02:30:06] Caller 16 (Tracy):  
+[02:30:06] Caller 17 (Tracy):  
 Wow. Okay. Cool. Thank you.
 
 [02:30:08] James Gilliland:  
@@ -1542,13 +1542,13 @@ No. Thank you.
 [02:30:08] Art Bell:  
 Okay. Thank you, Tracy, and take care. I believe from San Francisco, California, it's Angela. Hi.
 
-[02:30:16] Caller 17 (Angela):  
+[02:30:16] Caller 18 (Angela):  
 Thank you, and many, many blessings, much love to Art and James and everyone out there.
 
 [02:30:23] Art Bell:  
 Thank you.
 
-[02:30:25] Caller 17 (Angela):  
+[02:30:25] Caller 18 (Angela):  
 I wanted to ask James to please clarify what he means by plasma ships. I'll give a little bit of background. Back in 2003, I saw the astronauts on the Columbia ship either in a dream or some type of out-of-body experience, and they were watching something. When I woke up, that's when I heard about the explosion and the loss. So I've been trying to figure that out ever since. And I'd like to hear James' thoughts on plasma and if that was at all connected, or what he thinks happened to those astronauts on Columbia.
 
 [02:31:12] James Gilliland:  
@@ -1557,31 +1557,31 @@ I don't think it had a connection with the plasma ships because they're extremel
 [02:32:24] Art Bell:  
 All right, Mary in New York City, you're on with James.
 
-[02:32:28] Caller 18 (Mary):  
+[02:32:28] Caller 19 (Mary):  
 Oh hi, thank you. Yeah, first hi Art James, and thank you for another great show. I think we can all remember the first time we heard your show because that's the last time any of us got any good sleep.
 
 [02:32:40] Art Bell:  
 Thank you.
 
-[02:32:42] Caller 18 (Mary):  
+[02:32:42] Caller 19 (Mary):  
 Yeah, I got a quick kind of I guess UFO sighting, and then two questions if I can.
 
 [02:32:47] Art Bell:  
 Okay.
 
-[02:32:48] Caller 18 (Mary):  
+[02:32:48] Caller 19 (Mary):  
 This was during the afternoon, and I was on the Long Island Rail Road, kind of coming in from Queens into Penn Station, so kind of hovering over Northwest Queens. There were two very unusual clouds. Now they weren't like any other, you know, amorphous, you know, clouds. They were kind of, they were shaped like if you looked at the side of a Snickers bar, you know, kind of long rectangle. And there was kind of one above the other, and they were very unusual coloration, like pinkish, brownish, and suddenly the top one just disappeared. Within like three seconds, it faded to nothing, and hello?
 
 [02:33:30] Art Bell:  
 Yes, we're listening.
 
-[02:33:31] Caller 18 (Mary):  
-I don't know if you're still with me. Yeah, it was just very unusual because within a matter of couple seconds, the top one just disappeared.
+[02:33:31] Caller 19 (Mary):  
+I don't know if you're still with me. Yeah, it was just very unusual because within a matter of a couple seconds, the top one just disappeared.
 
 [02:33:39] Art Bell:  
 Yeah, there have been a lot of cloud type sightings that are pretty weird, and I've seen some pretty strange clouds myself. You had a couple of questions.
 
-[02:33:50] Caller 18 (Mary):  
+[02:33:50] Caller 19 (Mary):  
 Oh yeah, yeah. Well, just quickly, if these aliens are you know so benevolent, and if they're able to intervene, and you know, you think they would prevent a nuclear exchange, why have they let so many nuclear experiments go on, so that you know these missile silos are even developed? You know, if they can intervene to dismantle them, why do they even let the test and that's that kind of thing go on in the first place? And you know, I'm kind of lost in that that train of thought. If they're so now benevolent, why are they screwed up?
 
 [02:34:22] Art Bell:  
@@ -1599,13 +1599,13 @@ You know moving into a nuclear war-we, we-I mean, things are messed down here, a
 [02:35:27] Art Bell:  
 All right, first-time caller line, Joe in Florida.
 
-[02:35:31] Caller 19 (Joe):  
+[02:35:31] Caller 20 (Joe):  
 Hi, Art. Hi, James. Great show. Long time listener. I got a quick story. When I was nine years old, I was residing in St. Clair Shores, Michigan, and my mother called me home from my friend's house, and it was about five six in the evening. And as I was walking in the front of the house, I heard a humming noise-a deep, low hum.
 
 [02:35:50] Art Bell:  
 Mm-hmm.
 
-[02:35:50] Caller 19 (Joe):  
+[02:35:50] Caller 20 (Joe):  
 I did circles and looked around and didn't see anything. And I decided to look up, and there was a metallic craft hovering over me about 60 to 75 feet. And I looked up, and there was two beings looking at me through the windows. There was two windows, and it was all yellow light in the background. And the beings, I couldn't make out any facial features, but they were just all black, and the heads were larger, like the gray sort of. And then another being came in the window, and they exchanged something in their hands, and they all three looked at me at once.
 
 [02:36:20] Art Bell:  
