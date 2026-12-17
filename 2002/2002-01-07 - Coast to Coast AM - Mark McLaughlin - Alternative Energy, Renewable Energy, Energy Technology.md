@@ -1421,7 +1421,7 @@ And they have, by the way, discontinued the Geo, which really ticked me off.
 Oh, I didn't know that.
 
 [01:32:46] Art Bell:  
-Yeah, they have. It's sickening. I my wife and I swear it's because it's too damn good. It lasts too long. It uses too little. The mileage was too good. You know, I have all these
+Yeah, they have. It's sickening. I my wife and I swear it's because it's too damn good. It lasts too long. It uses too little. The mileage was too good. You know, I have all these conspiracies.
 
 [01:32:58] Mark McLaughlin:  
 Manufacturers can't make enough money off of it because it lasts too long, and then the oil companies don't get your pocket either.
@@ -1673,7 +1673,7 @@ Right.
 So that was nice. Plus, some new power generation plants have come online, right. Since then, and they are the really the two fundamental aspects. It doesn't mean that the situation certainly isn't over permanently.
 
 [01:42:49] Art Bell:  
-Well, I remember stories about power companies were going to go completely broke. Right? They were going to declare bankruptcy. All kinds of.
+Well, I remember stories about power companies were going to go completely broke. Right? They were going to declare bankruptcy. All kinds of things.
 
 [01:42:57] Mark McLaughlin:  
 Oh, that's still on the table. Edison, Conrad Edison, and yeah, that's no, they're still in court. All that stuff is still happening now. They're saying, you know, who's going to pay the ratepayers?
@@ -2039,7 +2039,7 @@ Yeah, I. Yeah, you're right. I mean, I wasn't going that far, but you're right.
 All right, east of the Rockies, you're on the air with Mark McLaughlin. Hello.
 
 [02:01:30] Caller 13:  
-Hi, I was wondering why we say Neanderthal when it comes to energy. I mean, yeah, we need to produce and get the better technologies, but I mean, like I live here in Florida. Why don't we try out wind power with the large windmills like they have over in Germany, Norway? Yeah, and over in Germany for heat at night where it's cold, they have those. I'm sure you've heard of them, Mark. Where it's like bricks and they've got them in a metal heating container. Well, through the night when the factories are shut down, yeah, the straw heats up, and then through the day there's no electric at all except for the factories.
+Hi, I was wondering why we stay Neanderthal when it comes to energy. I mean, yeah, we need to produce and get the better technologies, but I mean, like I live here in Florida. Why don't we try out wind power with the large windmills like they have over in Germany, Norway? Yeah, and over in Germany for heat at night where it's cold, they have those. I'm sure you've heard of them, Mark. Where it's like bricks and they've got them in a metal heating container. Well, through the night when the factories are shut down, yeah, the straw heats up, and then through the day there's no electric at all except for the factories.
 
 [02:02:16] Mark McLaughlin:  
 I'll tell you. He's been telling me all night. It's because you can get cheaper power from fossil fuels in Florida than you can from any other source.
@@ -2096,7 +2096,7 @@ Well, also the fact is, what he's using to create that hydrogen in his house is 
 One way or the other, yeah. One way or the other, it always backs up to the fossil fuels.
 
 [02:05:36] Mark McLaughlin:  
-That's right. I mean, I'm not. I don't want to be the guy who put the big kibosh on the opinion level on this hydrogen technology. I mean, it works. We know it works and everything. But everybody always seems to fall short. They look at the good news and say, you know what? I don't have to worry. I'm going to sit back. Everything's going to be taken care. You know, it's a technological optimist. That you know, it's like never even be concerned. And I'm not saying, oh, wring your hands and lament in the night, but I think it's important to understand the whole picture and not just look at the little plugs of good news and such.
+That's right. I mean, I'm not. I don't want to be the guy who put the big kibosh on the opinion level on this hydrogen technology. I mean, it works. We know it works and everything. But everybody always seems to fall short. They look at the good news and say, you know what? I don't have to worry. I'm going to sit back. Everything's going to be taken care of. You know, it's a technological optimist. That you know, it's like never even be concerned. And I'm not saying, oh, wring your hands and lament in the night, but I think it's important to understand the whole picture and not just look at the little plugs of good news and such.
 
 [02:06:09] Art Bell:  
 Okay, first time caller line, you're on the air with Mark McLaughlin.
@@ -2438,7 +2438,7 @@ Right. But it's not actually environmentally sound because, like your guest said
 Well, of course that's true.
 
 [02:26:28] Caller 20:  
-Yeah, what do you call that when you not my backyard?
+Yeah, what do you call that when you- not in my backyard?
 
 [02:26:31] Art Bell:  
 Well, some people call it stupid.
@@ -2534,7 +2534,7 @@ Because I agree with the caller, I mean, I understand, and I'm not trying to pic
 All right, west of the Rockies, you are on the air now with Mark McLaughlin and Art Bell. Good morning. I can. Oh, there you are.
 
 [02:29:46] Caller 22:  
-Yeah, I just sent you an email where outlined what I had intended to say. Is basically that the real cause of global warming has nothing to do with carbon dioxide,
+Yeah, I just sent you an email where I outlined what I had intended to say. Is basically that the real cause of global warming has nothing to do with carbon dioxide,
 
 [02:30:00] Art Bell:  
 That may or may not be.
