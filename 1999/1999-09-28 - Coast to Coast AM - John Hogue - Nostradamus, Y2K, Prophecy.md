@@ -112,7 +112,7 @@ Yeah, oh Bonnie Crystal, yes.
 Yeah, you had a rerun last night. I understand. Iridium went under. Have you heard from her?
 
 [00:26:37] Art Bell:  
-Well, they're still operating, sir. I believe they're in reorganization. Doesn't have anything to do with whether the phone works. She's back now.
+Well, they're still operating, sir. I believe they're in reorganization. It doesn't have anything to do with whether the phone works. She's back now.
 
 [00:26:44] Caller 2 (Cliff):  
 Oh, back?
@@ -334,7 +334,7 @@ So in other words, you think it might be a promo for the movie?
 Yeah, but we're pretty sure that's what it is.
 
 [00:32:12] Art Bell:  
-I bet that's what it is too, because we have no way get into the subconscious of another person yet and experience it. When we do, all life will. Can you imagine that? Being able to live somebody else's inner being? I don't think so.
+I bet that's what it is too, because we have no way to get into the subconscious of another person yet and experience it. When we do, all life will change. Can you imagine that? Being able to live somebody else's inner being? I don't think so.
 
 [00:32:27] Caller 3 (James):  
 You'd want to choose the person, I think.
@@ -349,7 +349,7 @@ Hi. This Andrew from Nashville.
 Hello, Andrew.
 
 [00:33:19] Caller 4 (Andrew):  
-I've been finally getting contact with you about this face on Mars movie.
+I've been trying to get in contact with you about this face on Mars movie.
 
 [00:33:26] Art Bell:  
 Yes.
@@ -475,7 +475,7 @@ No.
 What are you going to do with your remaining days?
 
 [00:36:54] Caller 5 (Dan):  
-Well, just going to spend them the way I have been. What I regret is that nobody even notices the sun is doing strange things. At sundown, it's very strange color.
+Well, just going to spend them the way I have been. What I regret is that nobody even notices the sun is doing strange things. At sundown, it's a very strange color.
 
 [00:37:08] Art Bell:  
 Yeah, but how does that translate to supernova?
@@ -679,7 +679,7 @@ Yeah, about Y2K. Actually, that little passage from Nostradamus might be a great
 Precisely. Explain it the way you did then. We were talking about, of course, Y2K. We talk about it a lot on this program, whether it'll be something or nothing, and the fact that large portions of the electrical grid could go down, if not here, in other parts of the world, it certainly could happen. And then you came in.
 
 [00:50:58] John Hogue:  
-Yes, it's it all starts with a dating. Nostradamus's prophecies. He was very specific about talking about July of 1999, and then following that up with a description of an eclipse that would happen at the end of a cycle of centuries. And then goes about describing where the shadow of the moon would pass over Europe, over Flanders and other areas.
+Yes, it's it all starts with a dating. Nostradamus's prophecies. He was very specific about talking about July of 1999, and then following that up with a description of an eclipse that would happen at the end of a cycle of centuries. And then he goes about describing where the shadow of the moon would pass over Europe, over Flanders and other areas.
 
 [00:51:19] Art Bell:  
 And of course, we saw that occur.
@@ -943,7 +943,7 @@ No no no lawnmowers no no not at all. Again, that takes it's that's out again. T
 Stop eating so much. Stop fishing the ocean so much.
 
 [01:21:37] John Hogue:  
-It's basically the first step. We is we have to look at what it is in that makes us overconsume, makes us. We got to look at ourselves like
+It's basically the first step. We is we have to look at what it is in us that makes us overconsume, makes us. We got to look at ourselves like
 
 [01:21:50] Art Bell:  
 Our humanity, John. Yep. We are consumers. Even people in third world countries, they may not have what we have, but they want what we have.
@@ -955,7 +955,7 @@ Sure, but it's mathematically impossible. It's not going to happen. You know tha
 Huh.
 
 [01:22:14] John Hogue:  
-And certainly, the thing is that to become subjective scientists,
+And certainly, the thing is that we have to become subjective scientists,
 
 [01:22:21] Art Bell:  
 There are John, and you can figure out how to comment on this or not comment at all. But there are plenty of people out there who believe that there are certain organizations or groups that understand that fully well and have plans to reduce the population to the area of about two billion at the appropriate time? Comments?
@@ -997,7 +997,7 @@ Oh yeah, large populations. And the only way to stop it as a pest controller was
 Got you.
 
 [01:25:16] John Hogue:  
-Yeah. All right. Well, I'm simply saying is that people seem to be acting like mice.
+Yeah. All right. Well, what I'm simply saying is that people seem to be acting like mice.
 
 [01:25:20] Art Bell:  
 People like mice. Yeah, we are. All right, hold on. We'll be right back. From the High Desert, this is Coast to Coast AM. I'm Art Bell.
@@ -1471,7 +1471,7 @@ Yeah.
 I was astounded. I don't know if it was Carl Sagan or who it was, but they showed a chart of the whole thing and then pointed to where we are, and we were really nowhere.
 
 [02:16:26] John Hogue:  
-Well, National Geographic has this wonderful map in this current the galaxy, it's just this amazing map, and it's also we're just a little speck way out there in the rim.
+Well, National Geographic has this wonderful map in this current issue, of the galaxy. It's just this amazing map, and it's also we're just a little speck way out there in the rim.
 
 [02:16:38] Art Bell:  
 That's all we are.
@@ -1834,7 +1834,7 @@ Fine.
 Excellent. I have a question for your guest, sir. Where is the evidence, or where can I find evidence that states that the credibility of Nostradamus exists? I've heard a lot in the papers and a lot of tabloid magazines about Nostradamus, and just you know bits and pieces here and there. But I mean his credibility as far as being similar to Moses or maybe Abraham, so that we may take these prophecies as being serious. I mean, where is the evidence that states that he is of such stature?
 
 [02:48:06] John Hogue:  
-Okay, first, what you need to do is not look into the National Post Spiral or some of the newspapers because most of the time there they don't even give you the index number to the prophecy because usually it's made up. The next place to look is at a complete examination of the prophecies. Now, in the last 35-40 years, has only been two made. One, a very fine one that's quite a skeptical approach by Edgar Leoni, and that is anybody interested in Nostradamus should look at that. The other one is the one that I wrote, which I released in 1997, and what I like to consider is that one looks at Leoni's work as well as others and tries to find kind of a middle road between skepticism and blind believers. But the other way to do it is you have to go back and find the earliest edition of Nostradamus's original French, which I did happen to find in the Aix-en-Provence library, and they were nice enough to kind enough to give me a copy of it. And then you have to at least what I've done is study the possible nuances of ancient and medieval I mean medieval and Renaissance French, Latin, and some of the local dialects like Provençal and Languedoc, to get a feel for how Nostradamus filtered what he saw, and so I mean it's quite a study, and it's not something that can be done in a shoestring or just real quick zipped through it. I am going to try to write a little pocketbook that'll be released scheduled in the spring, which will kind of give you a kind of a Cliff Notes on Nostradamus.
+Okay, first, what you need to do is not look into the National Post Spiral or some of the newspapers because most of the time there they don't even give you the index number to the prophecy because usually it's made up. The next place to look is at a complete examination of the prophecies. Now, in the last 35-40 years, has only been two made. One, a very fine one that's quite a skeptical approach by Edgar Leoni, and that is anybody interested in Nostradamus should look at that. The other one is the one that I wrote, which I released in 1997, and what I like to consider is that one looks at Leoni's work as well as others and tries to find kind of a middle road between skepticism and blind believers. But the other way to do it is you have to go back and find the earliest edition of Nostradamus's original French, which I did happen to find in the Aix-en-Provence library, and they were nice enough to kind enough to give me a copy of it. And then you have to at least what I've done is study the possible nuances of ancient and medieval I mean medieval and Renaissance French, Latin, and some of the local dialects like Provençal and Languedoc, to get a feel for how Nostradamus filtered what he saw, and so I mean it's quite a study, and it's not something that can be done on a shoestring or just real quick zipped through it. I am going to try to write a little pocketbook that'll be released scheduled in the spring, which will kind of give you a kind of a Cliff Notes on Nostradamus.
 
 [02:49:56] Caller 12:  
 Okay. One more question, actually, for both of you. I've heard some people tell me that the Antichrist is on Earth today, yes, and some people say that it's the Pope, and they say this because of some sort of Roman numerals or something like this in his clothing, or in headgear, or something like this. Does anyone know anything about this?
