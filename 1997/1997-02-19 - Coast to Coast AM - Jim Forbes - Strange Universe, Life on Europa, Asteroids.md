@@ -2794,13 +2794,13 @@ Check it out.
 It's possible.
 
 [02:53:47] Caller 37:  
-I got a few comments about asteroid for you.
+I got a few comments about Asteroid for you.
 
 [02:53:49] Art Bell:  
 Okay.
 
 [02:53:51] Caller 37:  
-You notice at the beginning of the movie, a comet hit the asteroid.
+You notice at the beginning of the movie, a comet hit the asteroid?
 
 [02:53:55] Art Bell:  
 No, a comet passed through the asteroid belt and perturbed the orbits of some asteroids is what occurred.
@@ -2812,7 +2812,7 @@ No, I thought I saw it hit one.
 No, that was before.
 
 [02:54:08] Art Bell:  
-No, no, it didn't hit one. But a comet would have a gravitational field, and it and so it would perturb the orbit, change the orbit just a little bit.
+No, no, it didn't hit one. But a comet would have a gravitational field, and it- And so it would perturb the orbit, change the orbit just a little bit.
 
 [02:54:18] Caller 37:  
 Okay, well I guess I missed that. Well then I didn't miss this. It looked like when the main assault came down on Kansas City, it lasted maybe ten minutes.
@@ -2821,10 +2821,10 @@ Okay, well I guess I missed that. Well then I didn't miss this. It looked like w
 Yeah.
 
 [02:54:28] Caller 37:  
-The Earth turns at a thousand miles an hour, rotates on its axis.
+The Earth turns at 1,000 miles an hour, rotates on its axis.
 
 [02:54:32] Art Bell:  
-Yeah, and it wouldn't just it wouldn't just keep hitting Kansas City. You're absolutely correct.
+Yeah, and it wouldn't just keep hitting Kansas City. You're absolutely correct.
 
 [02:54:37] Caller 37:  
 Yeah, in ten minutes, but between the first one and the last one would be 165 miles.
@@ -2848,13 +2848,13 @@ But I mean, this whole business of being able to predict exactly where it would 
 That's very true. They're going to bounce off the atmosphere from what, unless they're coming down.
 
 [02:55:15] Art Bell:  
-Now I'll tell you what. I'll tell you what would have been more realistic if they'd evacuated Kansas City, and then then the damn thing had hit Wichita, and wiped out everybody. Wichita. And wiped out everybody was evacuated.
+Now I'll tell you what. I'll tell you what would have been more realistic: if they'd evacuated Kansas City, and then the damn thing had hit Wichita and wiped out everybody was evacuated.
 
 [02:55:29] Caller 37:  
 Yeah, I didn't see anybody get hit by those.
 
 [02:55:31] Art Bell:  
-And then, and then they had taken that astronomer and lynched her.
+And then they had taken that astronomer and lynched her.
 
 [02:55:35] Caller 37:  
 It was all her fault. Anyway, next time you get on an airplane, you could take a military gas mask. Or
@@ -2866,7 +2866,7 @@ Oh yeah, right.
 Well, if you don't like that, I've thought of that. Get a window seat and roll the window down. Stick your head out.
 
 [02:55:51] Art Bell:  
-Well, yeah, right. About ninety below zero out there. Five hundred and fifty mile an hour winds. Just whip your head right out there. Good idea, sir. Good idea.
+Well, yeah, right. About 90 below zero out there. 550-mile-an-hour winds. Just whip your head right out there. Good idea, sir. Good idea.
 
 [02:55:59] Caller 37:  
 Well, remember what happened to Paul McCartney when he died?
@@ -2893,7 +2893,7 @@ No, I didn't.
 Pretty freaky, huh?
 
 [02:56:13] Caller 37:  
-Yeah. Well, maybe someday you'll toss under your book where you've been the last two days on the other side, what it was like.
+Yeah. Well, maybe someday you'll tell us under your book where you've been the last two days on the other side, what it was like.
 
 [02:56:18] Art Bell:  
 Goodbye, sir.
@@ -2902,7 +2902,7 @@ Goodbye, sir.
 Bye-bye.
 
 [02:56:19] Art Bell:  
-I've got a new book coming out, but don't please don't bug anybody about it yet. It's not going to be out for at least a month. It's called the Quickening. Yes, I kept that secret for a long time. But again, please don't bug anybody about it. My publisher has been going nuts. Everybody's driving him crazy about that. You can't get it yet. Don't even try. Please don't call. I will let you know when. East of the Rockies, you're on the air. Hi.
+I've got a new book coming out, but don't please don't bug anybody about it yet. It's not going to be out for at least a month. It's called The Quickening. Yes, I kept that secret for a long time. But again, please don't bug anybody about it. My publisher has been going nuts. Everybody's driving him crazy about that. You can't get it yet. Don't even try. Please don't call. I will let you know when. East of the Rockies, you're on the air. Hi.
 
 [02:56:58] Caller 38 (Mark):  
 Who? Who? Is this Art?
@@ -2917,13 +2917,13 @@ Oh, okay. This is Mark in Kansas City.
 Oh, yes.
 
 [02:57:04] Caller 38 (Mark):  
-Yeah, I'll give you a few comments we had on asteroid out here. We had a blast with it.
+Yeah, I'll give you a few comments we had on Asteroid out here. We had a blast with it.
 
 [02:57:10] Art Bell:  
 You what?
 
 [02:57:10] Caller 38 (Mark):  
-We had a blast with with asteroid on the.
+We had a blast with Asteroid on the-
 
 [02:57:12] Art Bell:  
 Is that a little pun?
@@ -2932,13 +2932,10 @@ Is that a little pun?
 Oh yeah, we had a blast with it. Yeah, we're still trying to figure out where the dam is.
 
 [02:57:18] Art Bell:  
-Oh yeah yeah yeah yeah, the dam that broke and flooded Kansas City.
+Oh, yeah, yeah, yeah, yeah, the dam that broke and flooded Kansas City.
 
 [02:57:22] Caller 38 (Mark):  
-Yeah,
-
-[02:57:23] Caller 38 (Mark):  
-We're trying to figure out where it is.
+Yeah, we're trying to figure out where it is.
 
 [02:57:24] Art Bell:  
 There is no dam like that in Kansas City.
@@ -2953,13 +2950,13 @@ No kidding.
 Oh, that and we were amazed that you couldn't get a helicopter or a jeep or a tank near the crater, but the kid made it.
 
 [02:57:36] Art Bell:  
-I was so angry about that kid. I'm telling you, I wanted to see him thrown into that pit. I wish the guy'd come up and stomped on the little kid's hands, and he's gone down there and.
+I was so angry about that kid. I'm telling you, I wanted to see him thrown into that pit. I wish the guy'd come up and stomped on the little kid's hands, and he'd gone down there and-
 
 [02:57:47] Caller 38 (Mark):  
-Yeah. Well, us in here thinking, as you mentioned, about evacuating Kansas City, and you know, I live out here, and I watch these people drive all the time. If it had rained, we'd lost half of Kansas City.
+Yeah. Well, I was sitting here thinking, as you mentioned, about evacuating Kansas City, and you know, I live out here, and I watch these people drive all the time. If it had rained, we'd have lost half of Kansas City.
 
 [02:57:56] Art Bell:  
-Like I said, what would have been realistic is Kansas City would have evacuated Wichita.
+Like I said, what would have been realistic is Kansas City would have evacuated to Wichita.
 
 [02:58:00] Caller 38 (Mark):  
 Yeah.
@@ -2974,10 +2971,10 @@ Well, I don't figure they would have got out of town.
 Well, that too.
 
 [02:58:05] Caller 38 (Mark):  
-Anyway, I'm glad to hear you're not your demise didn't come through, and I've got that same thing you've got. Best thing you just wrap up in a blanket and just stay good and warm and sweat it out.
+Anyway, I'm glad to hear you're not- Your demise didn't come through, and I've got that same thing you've got. Best thing you just wrap up in a blanket and just stay good and warm and sweat it out.
 
 [02:58:14] Art Bell:  
-Oh, I've been doing that. I tried
+Oh, I've been doing that. I tried-
 
 [02:58:16] Caller 38 (Mark):  
 That all over again.
@@ -2992,7 +2989,7 @@ It's rough.
 It's rough. Anyway, have a good one.
 
 [02:58:28] Art Bell:  
-Right. Thank you. Take care. I had the pilot of an MD-80 send me some email and said, you know, you'd flown with me, I would have turned off the recirculation. Great. West of the Rockies, you're on the air. Hi.
+Right. Thank you. Take care. I had the pilot of an MD-80 send me some email and said, "You know, if you'd flown with me, I would have turned off the recirculation." Great. West of the Rockies, you're on the air. Hi.
 
 [02:58:43] Caller 39 (Rick):  
 Hello.
@@ -3004,7 +3001,7 @@ Hello.
 Yeah. Can I talk to Art Bell, please?
 
 [02:58:47] Art Bell:  
-Yes. At the sound of the tone, say Art Bell.
+Yes. At the sound of the tone, say "Art Bell."
 
 [02:58:50] Caller 39 (Rick):  
 Bell.
@@ -3031,19 +3028,19 @@ And I would like to have a word with Art Bell. Actually, I got a couple question
 Okay. Well, you better go ahead and ask quickly because we're almost at the bottom of the hour. What are your questions?
 
 [02:59:06] Caller 39 (Rick):  
-Okay. Well, number one question is where have all the UFOs gone? I'm talking about basically my my my question is, where's the absolute proof? I mean, all we get is like people testifying this, and that, and the other.
+Okay. Well, number one question is where have all the UFOs gone? I'm talking about basically my question is, where's the absolute proof? I mean, all we get is like people testifying this, and that, and the other.
 
 [02:59:24] Art Bell:  
 Well, I have the proof, but if I were to tell you, as you know, I would have to kill you. What is your second question?
 
 [02:59:32] Caller 39 (Rick):  
-Well, my second question is, the you had a person called Tyler. I forgot the second name. Tyler. It was a book about out of body experience, and I was wondering who had the. Oh, oh, oh!
+Well, my second question is, the- You had a person called Tyler. I forgot the second name. Tyler. It was a book about out-of-body experience, and I was wondering who had the- Oh, oh, oh!
 
 [02:59:49] Art Bell:  
 Al Taylor.
 
 [02:59:50] Caller 39 (Rick):  
-Yeah,
+Yeah.
 
 [02:59:50] Art Bell:  
 Albert Taylor.
@@ -3058,7 +3055,7 @@ Okay.
 Okay. Is there any chance to retrieve their number so I can call them?
 
 [02:59:58] Art Bell:  
-To retrieve the number? No, you know I don't hang on to those numbers. All you can do is order a copy of that program, and you can do that by calling 1-800-917-4278. That's 1-800-917-4278. It's good twenty four hours a day.
+To retrieve the number? No, you know I don't hang on to those numbers. All you can do is order a copy of that program, and you can do that by calling 1-800-917-4278. That's 1-800-917-4278. It's good 24 hours a day.
 
 [03:00:54] Ross Mitchell:  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
@@ -3070,7 +3067,7 @@ Ah yes. By the way, I've just got a fax here, Art. If you had been taking colloi
 This is a guy who ran people down in Tiananmen Square with tanks. What do you mean you're paying homage to him?
 
 [03:02:46] Art Bell:  
-I suppose, I suppose you might suggest that he led China into a new economic reality, but he also slaughtered a bunch of people. So I don't know what the hell they're talking about paying homage to him. Goodbye and good riddance. West of the Rockies. You're on the air. Hello.
+I suppose you might suggest that he led China into a new economic reality, but he also slaughtered a bunch of people. So I don't know what the hell they're talking about paying homage to him. Goodbye and good riddance. West of the Rockies, you're on the air. Hello.
 
 [03:03:06] Caller 40 (Alan):  
 Yes, is Art there?
@@ -3121,7 +3118,7 @@ And I was waiting to hear, and I heard a little while ago, and it was great.
 Well, it is great.
 
 [03:03:40] Caller 40 (Alan):  
-I was wondering if you've heard anything from our friend J.C. you put him on the air a couple of nights ago.
+I was wondering if you've heard anything from our friend J.C. You put him on the air a couple of nights ago.
 
 [03:03:48] Art Bell:  
 No, no, I've been sick ever since then. In fact, I sort of blame him.
@@ -3139,31 +3136,31 @@ You know what? That's right.
 That's right.
 
 [03:03:58] Caller 40 (Alan):  
-Wow. And
+Wow. And-
 
 [03:04:00] Art Bell:  
 There are those out there who will say, "You see, putting on somebody like that, it was the hand of God who slammed you down and made you sick."
 
 [03:04:08] Caller 40 (Alan):  
-Well, I guess
+Well, I guess-
 
 [03:04:09] Art Bell:  
 I'll tell you. I get faxes like that.
 
 [03:04:11] Caller 40 (Alan):  
-You know what? I I heard his what we thought was him when he wasn't all excited and ranting and raving, and I swear good, I'd swear that was his brother or him or something.
+You know what? I heard his- what we thought was him when he wasn't all excited and ranting and raving, and I swear to goodness, I'd swear that was his brother or him or something.
 
 [03:04:23] Art Bell:  
 But who?
 
 [03:04:25] Caller 40 (Alan):  
-JC.
+J.C.
 
 [03:04:26] Art Bell:  
 You mean you know the guy?
 
 [03:04:28] Caller 40 (Alan):  
-No, no, no. When he called complaining that you had had an impostor on, or set that up to make him.
+No, no, no. When he called complaining that you had had an impostor on, or set that up to make him-
 
 [03:04:33] Art Bell:  
 Oh yeah, that's right. I mean, it sounded just like him in a calm voice, didn't it?
@@ -3184,7 +3181,7 @@ I think it was the same guy.
 So, listen, have you heard any reports of chupacabra attacking humans, or is it always animals?
 
 [03:04:50] Art Bell:  
-No, it attacks humans too, and now it's in the high. The latest is it's in the high desert up here.
+No, it attacks humans too, and now it's in the high- The latest is it's in the high desert up here.
 
 [03:04:56] Caller 40 (Alan):  
 Yeah, I heard that on your show.
@@ -3223,7 +3220,7 @@ Have you tried or maybe next time that you fly, you should try one of those surg
 You know what the problem that is? Yeah, that's exactly it. I mean, if you wear a mask onto an airplane,
 
 [03:05:50] Caller 41 (Robin):  
-Yeah,
+Yeah.
 
 [03:05:50] Art Bell:  
 Everybody is going to figure you're some kind of leper.
@@ -3235,10 +3232,10 @@ Well, either that or a hijacker, I suppose.
 Or a hijacker. That's right. Like a ski mask, huh?
 
 [03:05:59] Caller 41 (Robin):  
-Yeah. you know, I had gotten through Jim.
+Yeah. You know, I had gotten through Jim.
 
 [03:06:05] Art Bell:  
-Yes,
+Yes.
 
 [03:06:05] Caller 41 (Robin):  
 I was going to ask him. Or has he done anything on the Meteor Crater, Arizona?
@@ -3250,7 +3247,7 @@ Well, yeah, he was talking about that.
 Oh, I missed that.
 
 [03:06:15] Art Bell:  
-Okay, yeah, he was talking about that. Yeah, he was standing right down there on the edge of it with Mr. Shoemaker of Shoemaker-Levy 9, and they were talking about it. Right,
+Okay, yeah, he was talking about that. Yeah, he was standing right down there on the edge of it with Mr. Shoemaker of Shoemaker-Levy 9, and they were talking about it. Right.
 
 [03:06:24] Caller 41 (Robin):  
 Right. Have you seen that?
@@ -3259,7 +3256,7 @@ Right. Have you seen that?
 No.
 
 [03:06:27] Caller 41 (Robin):  
-Oh, I would love to go there. My parents went in September and sent us all kinds of postcards and pictures. It really is something. And I didn't know if you caught on that show. Asteroid is an asteroid and a meteor the same thing, or?
+Oh, I would love to go there. My parents went in September and sent us all kinds of postcards and pictures. It really is something. And I didn't know if you caught on that show Asteroid- Is an asteroid and a meteor the same thing, or?
 
 [03:06:38] Art Bell:  
 Well, it's all a matter of scale. A meteor is smaller. An asteroid's bigger. They're both rocks.
@@ -3268,10 +3265,10 @@ Well, it's all a matter of scale. A meteor is smaller. An asteroid's bigger. The
 Yeah, and the I don't. That astronomer lady on that movie said that it was the one that hit in Arizona. I think she said the one in Arizona was only like 30 meters in diameter.
 
 [03:06:56] Art Bell:  
-Yeah. What did you What did you think of that movie?
+Yeah. What did you think of that movie?
 
 [03:06:57] Caller 41 (Robin):  
-I totally agree with you. The first first night was was good. Yeah. You know, couldn't wait till the next night. And then here is this little kid carrying around a helicopter.
+I totally agree with you. The first night was good. Yeah. You know, couldn't wait till the next night. And then here is this little kid carrying around a helicopter.
 
 [03:07:08] Art Bell:  
 Yeah.
@@ -3283,7 +3280,7 @@ You know, in his hand.
 Yeah.
 
 [03:07:10] Caller 41 (Robin):  
-You know, just yeah. And then slipping into the ground zero. Ah, yeah. It was just too too over melodramatic for the that part, and I didn't care for it.
+You know, just yeah. And then slipping into the ground zero. Ah, yeah. It was just too, too over-melodramatic for the- that part, and I didn't care for it.
 
 [03:07:20] Art Bell:  
 Good for you.
@@ -3301,7 +3298,7 @@ Even though it was a great show, enjoyed the show. I could hear in your voice yo
 That I wasn't feeling well. Yeah, it was beginning to descend on me then. Thank you. There's absolutely no question about it. I wasn't feeling well for several days prior to my really getting sick. But that's the way it works. Now I'm taking some cold medicine, and it's wearing off. So once again, my nasal cavity is filling. You know how that goes.
 
 [03:07:59] Art Bell:  
-I guess we're meant to go through this, huh? West of the wildcard line, that is. You're on the air. Hi. Hello there. Goodbye. First-time caller line. You're on the air. Good morning.
+I guess we're meant to go through this, huh? West of- The wildcard line, that is. You're on the air. Hi. Hello there. Goodbye. First-time caller line. You're on the air. Good morning.
 
 [03:08:18] Caller 42 (Anatoly):  
 Hi, guess it's Art Bell.
@@ -3313,7 +3310,7 @@ Yes, that's me.
 Hi, Art. It's Anatoly from Florida.
 
 [03:08:24] Art Bell:  
-Yes, sir. Yes, I just where Where in Florida are you?
+Yes, sir. Yes, I just- Where in Florida are you?
 
 [03:08:27] Caller 42 (Anatoly):  
 It's Margate.
@@ -3340,7 +3337,7 @@ Yeah, I just want to tell you that I absolutely love your show.
 Thank you.
 
 [03:08:39] Caller 42 (Anatoly):  
-And I have a comment about that out of body traveling.
+And I have a comment about that out-of-body traveling.
 
 [03:08:43] Art Bell:  
 Oh yes.
@@ -3349,13 +3346,13 @@ Oh yes.
 You know, I tried that today. It didn't work for me, but I'm planning to try it tomorrow.
 
 [03:08:50] Art Bell:  
-You tried to travel out of body. Yeah. Where were you trying to go?
+You tried to travel out of body? Yeah. Where were you trying to go?
 
 [03:08:54] Caller 42 (Anatoly):  
 I don't know. Just wanted to escape. You know.
 
 [03:08:57] Art Bell:  
-Why would you want to escape from Fort Lauderdale? That's really a good place. It's
+Why would you want to escape from Fort Lauderdale? That's really a good place. It's-
 
 [03:09:00] Caller 42 (Anatoly):  
 Not from Fort Lauderdale, but from my body.
@@ -3364,10 +3361,10 @@ Not from Fort Lauderdale, but from my body.
 But I mean, especially in this time of year. I mean, you could end up in New York City or Chicago. I've been there already. All right. Well, thank you very much for the call. I mean, most people who travel this time of year would love to go to Fort Lauderdale, in or out of body. East of the Rockies, you're on the air. Hi.
 
 [03:09:21] Caller 43:  
-Hi, Art. I'm glad I finally got through this evening. I have a little story to spin for you. I talked to you briefly before you started your show. first of all, I want to tell you if I could be sick for you, man, I would definitely be there for you.
+Hi, Art. I'm glad I finally got through this evening. I have a little story to spin for you. I talked to you briefly before you started your show. First of all, I want to tell you if I could be sick for you, man, I would definitely be there for you.
 
 [03:09:39] Art Bell:  
-Well, if I could allow you to be sick for me, sir, I'd let you do it in a second. I. How's that?
+Well, if I could allow you to be sick for me, sir, I'd let you do it in a second. I- How's that?
 
 [03:09:47] Caller 43:  
 I have been listening to your show for about maybe a month now.
@@ -3382,25 +3379,25 @@ Approximately the week you aired the Steven Gibbs episode.
 Ah, yes.
 
 [03:09:58] Caller 43:  
-And since then, odd things have been happening to me. I I I wasn't even going to call in and tell your audience this story, but you had JC on the other night.
+And since then, odd things have been happening to me. I wasn't even going to call in and tell your audience this story, but you had J.C. on the other night.
 
 [03:10:10] Art Bell:  
 I did.
 
 [03:10:10] Caller 43:  
-And I figured if you would have JC speak for an hour, you could let me have a few moments to spend.
+And I figured if you would have J.C. speak for an hour, you could let me have a few moments to spend.
 
 [03:10:17] Art Bell:  
-Well, I look, I'll do anything if it's if it's interesting.
+Well, I look, I'll do anything if it's interesting.
 
 [03:10:21] Caller 43:  
-First of all, there's the issue of time itself with me. there's been several times that I've been late for work or have thought the date has been completely different, and just swore up and down that that's been the case.
+First of all, there's the issue of time itself with me. There's been several times that I've been late for work or have thought the date has been completely different, and just swore up and down that that's been the case.
 
 [03:10:34] Art Bell:  
 To your boss?
 
 [03:10:35] Caller 43:  
-Yeah, I I have like just barely gotten through work by the skin of my teeth, you know. But it's been stuff that's been unconscious to me. I've been I don't know experiencing weird things with time. That's the least thing that I could say about.
+Yeah, I have like just barely gotten through work by the skin of my teeth, you know. But it's been stuff that's been unconscious to me. I've been, I don't know, experiencing weird things with time. That's the least thing that I could say about.
 
 [03:10:52] Art Bell:  
 Well, if I'll tell you this, if I was your boss, I wouldn't buy it for a second.
@@ -3412,7 +3409,7 @@ I know, I and I haven't. I got
 Caught, caught in some kind of time warp. Yeah, sure, right.
 
 [03:10:59] Caller 43:  
-Okay, this is the second second thing that is odd. I witnessed a flash of light, and there was another person that witnessed it with me, but wasn't looking directly at it. She was looking. She was facing me, and I was facing the light, and she commented, "I was too awe-stricken by the sight of the light to even say anything." And she commented on the greatness of this light. She thought it was like a, you know, a thunderbolt. And I saw it, and it was not a thunderbolt. It was just simply a flash of light about twelve feet off the ground, about maybe seventy-five to a hundred feet. Well, what, what is that? All it was. I mean,
+Okay, this is the second thing that is odd. I witnessed a flash of light, and there was another person that witnessed it with me, but wasn't looking directly at it. She was looking. She was facing me, and I was facing the light, and she commented, "I was too awe-stricken by the sight of the light to even say anything." And she commented on the greatness of this light. She thought it was like a, you know, a thunderbolt. And I saw it, and it was not a thunderbolt. It was just simply a flash of light about 12 feet off the ground, about maybe 75 to 100 feet. Well, what is that? All it was. I mean,
 
 [03:11:43] Art Bell:  
 Did anything happen with it?
@@ -3430,7 +3427,7 @@ Okay, that could be also. I've taken. There's also a floodlight around that same
 There you are.
 
 [03:12:02] Caller 43:  
-I thought that might have flashed at that time, but it was so bright. It was so bright. This light was not. It was indescribable. The only the closest thing to describing it have been the typical light witnessing people that have witnessed lights on your show. And the third and quite definitely the oddest thing that I have to add to this story is.
+I thought that might have flashed at that time, but it was so bright. It was so bright. This light was not. It was indescribable. The only the closest thing to describing it have been the typical light witnessing people that have witnessed lights on your show. And the third and quite definitely the oddest thing that I have to add to this story is-
 
 [03:12:31] Art Bell:  
 Well, this is not a story. These are stories.
@@ -3442,7 +3439,7 @@ Well, this all is all kind of tying together to what I'm starting to believe is 
 What is that?
 
 [03:12:40] Caller 43:  
-My roommate, the same one that saw the that witnessed the flash of light from the back. She claims that she saw me at a different side of town on a day just this week, while I was sleeping, and she thought it was me and with
+My roommate, the same one that saw the- that witnessed the flash of light from the back. She claims that she saw me at a different side of town on a day just this week, while I was sleeping, and she thought it was me and with
 
 [03:13:00] Art Bell:  
 Another girl, probably.
@@ -3451,7 +3448,7 @@ Another girl, probably.
 No, no, no, not at all. Just walking down the street, drinking a soda with my head kind of hunched down. I've got kind of unique features physically, anyway, so it's kind of hard to miss me for somebody else. But she described clothes that she saw. Yep.
 
 [03:13:18] Art Bell:  
-And just deny it, sir. Flat denial. Say no, it wasn't me. I wasn't there. Who are you going to believe? Your lying eyes, or west of the Rockies, you're on the air. Hi, there. Now you're on the air. Hello.
+And just deny it, sir. Flat denial. Say, "No, it wasn't me. I wasn't there." Who are you going to believe? Your lying eyes, or- West of the Rockies, you're on the air. Hi, there. Now you're on the air. Hello.
 
 [03:13:41] Caller 44 (Tom):  
 Hi, Mr. Bell.
@@ -3466,37 +3463,37 @@ Yes, I'm calling from Chico, California. My name is Tom.
 Hi, Tom.
 
 [03:13:47] Caller 44 (Tom):  
-Yes, I just wanted to find out if you had ever heard of an incident that happened here in this town area back in the early 1900s about falling rocks
+Yes, I just wanted to find out if you had ever heard of an incident that happened here in this town area back in the early 1900s about falling rocks?
 
 [03:13:59] Art Bell:  
-In Chico.
+In Chico?
 
 [03:14:00] Caller 44 (Tom):  
-Yes, I, you know, for many many years, in fact, there was an Outer Limits back in the 60s. I think it was. I think it was an Outer Limits or one of those shows that did a dramatization of it, and there was a lot of speculation about the, you know,
+Yes, I, you know, for many, many years, in fact, there was an Outer Limits back in the '60s. I think it was. I think it was an Outer Limits or one of those shows that did a dramatization of it, and there was a lot of speculation about the, you know,
 
 [03:14:22] Art Bell:  
 Well, meteorites are falling rocks.
 
 [03:14:24] Caller 44 (Tom):  
-Well, these these were these it happened. Now this is this is the way I understand it. I'm, you know, very young, or you know, I'm not not as old as as as back at that time, but, the it happened for about a week or two, every day at the same time, around four o'clock. And it was just a big low, you know, like a like, you know, several dozen rocks falling.
+Well, these were these- It happened. Now this is the way I understand it. I'm, you know, very young, or you know, I'm not as old as back at that time, but, the it happened for about a week or two, every day at the same time, around four o'clock. And it was just a big low, you know, like a like, you know, several dozen rocks falling.
 
 [03:14:51] Art Bell:  
 Were they big rocks?
 
 [03:14:52] Caller 44 (Tom):  
-Yeah, they're big rocks. You know, probably, you know, ten fifteen pound rocks.
+Yeah, they're big rocks. You know, probably, you know, 10, 15-pound rocks.
 
 [03:14:59] Art Bell:  
-Oh man,
+Oh, man.
 
 [03:15:00] Caller 44 (Tom):  
-Falling into falling into the town.
+Falling into the town.
 
 [03:15:03] Art Bell:  
 Yeah, very bad.
 
 [03:15:03] Caller 44 (Tom):  
-And I remember, you know, my grandfather, many many, you know, my my grandfather, many many years ago, he used to say, you know, when this when when these things came up when when we were discussing this in the family, that he knew that it was possibly some guy up in the mountains who was, kicked off at the town fathers. That
+And I remember, you know, my grandfather, many, many, you know, my grandfather, many, many years ago, he used to say, you know, when this- when these things came up when we were discussing this in the family, that he knew that it was possibly some guy up in the mountains who was ticked off at the town fathers. That-
 
 [03:15:26] Art Bell:  
 That could be it.
@@ -3508,16 +3505,16 @@ That was using a catapult to do it.
 Sure.
 
 [03:15:30] Caller 44 (Tom):  
-I know that you know in the dramatization they they the papers from San Francisco and
+I know that you know in the dramatization they- the papers from San Francisco and-
 
 [03:15:36] Art Bell:  
 It surely does send a message when rocks come down.
 
 [03:15:39] Caller 44 (Tom):  
-But I mean it was never really explained, and I just was wondering if you've ever heard of anything like that, or are there heard of that incident?
+But I mean it was never really explained, and I just was wondering if you've ever heard of anything like that, or heard of that incident?
 
 [03:15:46] Art Bell:  
-Well, my first inclination would be to thank you by that explanation that there was some guy up in the mountain who was really ticked off at the town, and a catapult would definitely do the job. But it sure could ruin your day-ten, fifteen-pound rocks just coming out of the air, boosh! Wildcard line, you're on the air. Hello.
+Well, my first inclination would be to thank you by that explanation that there was some guy up in the mountain who was really ticked off at the town, and a catapult would definitely do the job. But it sure could ruin your day. 10, 15-pound rocks just coming out of the air, boosh! Wildcard line, you're on the air. Hello.
 
 [03:16:10] Caller 45:  
 Good morning, Art.
@@ -3526,13 +3523,13 @@ Good morning, Art.
 Good morning.
 
 [03:16:13] Caller 45:  
-I was wondering, do you remember the night that you put-I think it was a plaque or a statue in your in your studio and tried to have people remote view it? Yes.
+I was wondering, do you remember the night that you put-I think it was a plaque or a statue in your studio and tried to have people remote view it?
 
 [03:16:21] Art Bell:  
-Oh, yes, very well.
+Yes. Oh, yes, very well.
 
 [03:16:22] Caller 45:  
-Why don't you try that with Ed Dames? Try and put maybe-I don't know-run something out into the desert where it's buy something that he'd be able to, you know.
+Why don't you try that with Ed Dames? Try and put maybe-I don't know-run something out into the desert where it's by something that he'd be able to, you know.
 
 [03:16:33] Art Bell:  
 Well, it's because remote viewing is not something they do instantly. Right. It requires this longer process where they have a whole team of remote viewers go for it, and it just doesn't lend itself to instant results.
@@ -3544,16 +3541,16 @@ Right.
 That's why.
 
 [03:16:48] Caller 45:  
-One, one other question. I have a VTech, and I'm wondering. I put it when it's off, and I put it next to the radio. It pulses. It pulses the radio, and I'm wondering if you knew what that would be.
+One other question. I have a VTech, and I'm wondering. I put it when it's off, and I put it next to the radio. It pulses. It pulses the radio, and I'm wondering if you knew what that would be.
 
 [03:17:00] Art Bell:  
 You mean it makes a sound in the radio?
 
 [03:17:03] Caller 45:  
-Yeah, in the in the radio, coming out of the radio. When I put it right next, I mean, just the other night.
+Yeah, in the radio, coming out of the radio. When I put it right next, I mean, just the other night.
 
 [03:17:07] Art Bell:  
-Well, I would say that it's got a lot of no, it's got a lot of digital technology in it, and that produces noise. I suppose it's like sometimes you want do something interesting. Take you know the remote control for your TV.
+Well, I would say that it's got a lot of- No, it's got a lot of digital technology in it, and that produces noise. I suppose it's like sometimes you want do something interesting. Take, you know, the remote control for your TV.
 
 [03:17:26] Caller 45:  
 Uh huh.
@@ -3568,10 +3565,10 @@ Right.
 And touch it, and you'll hear it in your radio.
 
 [03:17:32] Caller 45:  
-But see, this is it doesn't when it's off.
+But see, this does it when it's off.
 
 [03:17:35] Art Bell:  
-Yeah, I understand. That's because that's yes. Thank you. That's because your digital telephone, whether it's on or off, is always in contact with the base. It's passing a digital signal back and forth to the base unit, whether it's on or off. And you're probably hearing that digital switching going on when you put it right up next to a radio. Same effect as I said with a television remote control, west of the Rockies, you're on the air. Hi.
+Yeah, I understand. That's because that's yes. Thank you. That's because your digital telephone, whether it's on or off, is always in contact with the base. It's passing a digital signal back and forth to the base unit, whether it's on or off. And you're probably hearing that digital switching going on when you put it right up next to a radio. Same effect as I said with a television remote control. West of the Rockies, you're on the air. Hi.
 
 [03:18:05] Caller 46:  
 Hi, Art.
@@ -3586,28 +3583,28 @@ Yeah, got it.
 That's good.
 
 [03:18:11] Caller 46:  
-That, you know, that that call from J.C. last week, or that interview you did with him.
+That, you know, that call from J.C. last week, or that interview you did with him?
 
 [03:18:17] Art Bell:  
 Yes.
 
 [03:18:18] Caller 46:  
-What if you did some reverse speech on him from with David Oates.
+What if you did some reverse speech on him from- with David Oates?
 
 [03:18:26] Art Bell:  
 Well, I don't know. What if we did?
 
 [03:18:27] Caller 46:  
-Well, what do you? I think that I think it would be real interesting.
+Well, what do you- I think it would be real interesting.
 
 [03:18:30] Art Bell:  
 So, what do you think we'd hear?
 
 [03:18:33] Caller 46:  
-Hard to say. I think it would probably, gosh, you'd get his true colors. I think. I I don't know. I don't think he's really what he says to be.
+Hard to say. I think it would probably, gosh, you'd get his true colors. I think. I don't know. I don't think he's really what he says to be.
 
 [03:18:43] Art Bell:  
-Well, what do you think it would come out? Would come out like, I am a sinner. I am the sinner. I am the bad one.
+Well, what do you think it would come out? Would come out like, "I am a sinner. I am the sinner. I am the bad one."
 
 [03:18:50] Caller 46:  
 Well,
@@ -3622,10 +3619,10 @@ Yeah, could be.
 Could be.
 
 [03:18:54] Caller 46:  
-And on that movie after I'd, I do the same thing you do. I record the whole thing and then watch it all at once.
+And on that movie Asteroid, I do the same thing you do. I record the whole thing and then watch it all at once.
 
 [03:19:00] Art Bell:  
-That's right. And and I am so glad because after the first episode, it showed the final, the big asteroid coming in.
+That's right. And I am so glad because after the first episode, it showed the final, the big asteroid coming in.
 
 [03:19:07] Caller 46:  
 Yeah.
@@ -3634,7 +3631,7 @@ Yeah.
 To wait 24 hours for that would have killed me.
 
 [03:19:10] Caller 46:  
-Yeah. And and you remember there was a movie about 10 years ago where Kansas City got nuked. Remember that? I don't remember the name of it, but.
+Yeah. And you remember there was a movie about 10 years ago where Kansas City got nuked. Remember that? I don't remember the name of it, but-
 
 [03:19:24] Art Bell:  
 I think that Las Vegas is destroyed in movies more frequently than Kansas City.
@@ -3643,7 +3640,7 @@ I think that Las Vegas is destroyed in movies more frequently than Kansas City.
 That could be, yeah. But I remember I was driving for an outfit. My main dispatcher was in Kansas City, and back in '83, they came out with that movie where they got nuked, and I was giving them a hard time about that. But then, then I see this movie here, and Kansas City was the target again. But they only got a little, little one there. But I don't know. It just it
 
 [03:19:58] Art Bell:  
-The whole thing. Look, the whole the whole thing fell apart. Thank you. In the second half, absolutely fell apart. I was getting so angry that dumb little rug rat just keeps on walking, leaves his grandfather, who had fallen down, and hurt himself, leaves his grandfather, and begins walking in exactly the wrong direction, exactly toward ground zero. And by the time they get to him, he's hanging on by his little hands, ready to fall into the crater. Ooh! I was so angry. I mean, I would have been pleased if they come up and stomped on the little guy's hands, and he'd fallen down anyway. East of the Rockies, you're on the air.
+The whole thing. Look, the whole thing fell apart. Thank you. In the second half, absolutely fell apart. I was getting so angry. That dumb little rug rat just keeps on walking, leaves his grandfather, who had fallen down, and hurt himself, leaves his grandfather, and begins walking in exactly the wrong direction, exactly toward ground zero. And by the time they get to him, he's hanging on by his little hands, ready to fall into the crater. Ooh! I was so angry. I mean, I would have been pleased if they'd come up and stomped on the little guy's hands, and he'd fallen down anyway. East of the Rockies, you're on the air.
 
 [03:20:43] Caller 47:  
 Hi, Art. How you doing?
@@ -3658,7 +3655,7 @@ You're sick.
 Yep.
 
 [03:20:46] Caller 47:  
-Believe me, I'm glad you're on the air, and I hope you get better better soon.
+Believe me, I'm glad you're on the air, and I hope you get better soon.
 
 [03:20:51] Art Bell:  
 I hope so too. What's on your mind, sir?
@@ -3673,31 +3670,31 @@ What?
 For the cold.
 
 [03:20:57] Art Bell:  
-You. You look. You've got. You've got your radio on. That's one serious violation right there.
+You- Look. You've got your radio on. That's one serious violation right there.
 
 [03:21:01] Caller 47:  
 I did turn that off. I'm sorry. I've got the TV on.
 
 [03:21:05] Art Bell:  
-All right. Well, that's a second violation. All right. I've got to go. That's untenable. West of the Rockies. You're on the air. Good morning.
+All right. Well, that's a second violation. All right. I've got to go. That's untenable. West of the Rockies, you're on the air. Good morning.
 
 [03:21:13] Caller 48:  
 Congratulations. You made it all the way through.
 
 [03:21:16] Art Bell:  
-Yeah. It was a. It was a close call too. You bet.
+Yeah. It was a close call too. You bet.
 
 [03:21:21] Caller 48:  
-Good will. get well.
+Get well.
 
 [03:21:22] Art Bell:  
-Get well. I wish I would, but this is going to run its course, no matter what I do. Where Where are you calling from?
+Get well? I wish I would, but this is going to run its course, no matter what I do. Where are you calling from?
 
 [03:21:30] Caller 48:  
 Oh, I'm calling you from Joshua Tree.
 
 [03:21:32] Art Bell:  
-Joshua Tree. I always thought that was kind of a cool name. Yeah. All right. Well, Joshua Joshua Tree. This night. This morning. Good night, America. You're way ahead of me, aren't you?
+Joshua Tree. I always thought that was kind of a cool name. Yeah. All right. Well, Joshua Tree. This night. This morning. Good night, America. You're way ahead of me, aren't you?
 
 [03:21:43] Caller 48:  
 Yep. And you get well.
