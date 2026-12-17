@@ -570,7 +570,7 @@ It was specifically written out in 500 and something at a council that took plac
 [00:53:02] Art Bell:  
 Sort of like the 16th Amendment, which a lot of people say never was ratified. All right, Doctor Snow, stay right there. Break time, bottom of the hour. From an area very near Dreamland, this is Dreamland.
 
-[00:53:14] Ross Mitchell:  
+[00:53:14] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255, 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:53:59] Art Bell:  
@@ -829,7 +829,7 @@ The benefits, of course, come in many different parts of your life. I find peopl
 [01:12:01] Art Bell:  
 All right. On that note, we'll lay it down for the news here at the top of the hour, and come back and lay heavily on the phones when we do. From an area near Dreamland, this is Dreamland.
 
-[01:12:19] Ross Mitchell:  
+[01:12:19] Ross Mitchell (recording):  
 From the kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255. 1-800-618-TALK. First time callers, area code 702-727-1222. 702-727-1222. Or the wildcard line at area code 702-727-1295. 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [01:12:50] Art Bell:  
