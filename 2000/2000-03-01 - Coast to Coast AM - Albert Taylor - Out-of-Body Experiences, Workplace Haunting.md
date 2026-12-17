@@ -1195,9 +1195,7 @@ And the old expression about no free lunch, right?
 After the break, if that were true, you'd be a part of it. We'll share. I'll share that.
 
 [01:26:31] Art Bell:  
-Oh, great! All
-
-Right, well, we'll be right back.
+Oh, great! All right, well, we'll be right back.
 
 [01:28:58] Art Bell:  
 Ah, good morning, everybody. Doctor Albert Taylor is here, and he's talking about out-of-body experiences, and I'm giving him a hard time. Not because we don't actually we we agree on more than we disagree on. In other words, I know. I've done it. You can definitely leave your body. I just think there may be more possibilities with regard to end destinations at Aldus. That's all.
