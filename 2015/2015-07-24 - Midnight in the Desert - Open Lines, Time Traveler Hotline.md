@@ -370,7 +370,7 @@ Yeah,
 We talk a lot about ours here. But I'm curious: do you have secret societies in Chile?
 
 [00:38:08] Caller 3:  
-Well, you know all the typical secret societies. Chile was founded by a Masonic lodge, our founding fathers were all Masons, as in almost every South American country back in the 19th century. So there has been a Masonic presence in Chile very strong. There's also, I know that the OTO even is here has a lodge in Santiago, in the capital city. I think Chile has a very long story for the secret societies also, but those would be my the most notorious. The Masonic lodges here are very strong.
+Well, you know all the typical secret societies. Chile was founded by a Masonic lodge, our founding fathers were all Masons, as in almost every South American country back in the 19th century. So there has been a Masonic presence in Chile very strong. There's also, I know that the OTO even is here has a lodge in Santiago, in the capital city. I think Chile has a very long story for the secret societies also, but those would be my the most notorious. The Masonic lodges here are very strong. are very strong.
 
 [00:38:56] Art Bell:  
 Is Chile pretty stable now?
@@ -1248,7 +1248,7 @@ Well, he speaks very highly of you. I'm a member of his program, and I will soon
 Well, thank you. Yes, I think very highly of John as well. And as I mentioned, we're both alumni, so yeah, there you are.
 
 [01:17:35] Caller 10 (Mike):  
-I have a question. You know, you've started so many of these radio programs that I listen to. It's amazing. What happened with the whole Sirius, the XM? And you were on, and then you were off, and then
+I have a question. I have a question. You know, you've started so many of these radio programs that I listen to. It's amazing. What happened with the whole Sirius, the XM? And you were on, and then you were off, and then
 
 [01:17:50] Art Bell:  
 Yes,
@@ -2019,7 +2019,7 @@ So, so I mean, you look at and it's and we don't want to mess with the bees anym
 How far in the future have you gone?
 
 [01:55:07] Caller 20:  
-Well, I don't go into the future. We more or less are concerned with current day survival of our families. I mean, if you've got kids and you've got families, you understand immediately you're interested in that. There's some people that have, but to do a future event versus a past event's much harder because, you know, wherever you're going to materialize, as they call it, is - you got to remember if you don't know where you're going, you can wind up in the middle of something. That'd be like in the middle of that ship. What was the name of that ship that was out there? There was that - not in Manhattan, but it was some ship that they were playing with gravity and they got it all monkeyed up and men were in the middle of the ship.
+Well, I don't go into the future. We more or less are concerned with current day survival of our families. I mean, if you've got kids and you've got families, you understand immediately you're interested in that. There's some people that have, but to do a future event versus a past event's much harder because, you know, wherever you're going to materialize, as they call it, is - you got to remember if you don't know where you're going, you can wind up in the middle of something. That'd be like in the middle of that ship. What was the name of that ship that was out there? There was that - not in Manhattan, but it was some ship that they were playing with gravity and they got it all monkeyed up and men were in the middle of the ship. middle of the ship.
 
 [01:55:55] Art Bell:  
 I think you may be talking about the Philadelphia Experiment.
@@ -2538,7 +2538,7 @@ Okay. Well, here's the deal. In 1986, I had a personal experience using no equip
 About a couple of minutes is all I've got.
 
 [02:22:30] Caller 27 (Scott):  
-Okay. I got married in early '86. My wife's new wedding ring did not fit right, so while it was being resized, she wore a ring that was owned by her grandmother, her mother's mother, and it had little stones representing her mother's siblings. And I was telling her about some classes I took with a psychic, where you hold an object and go with whatever impressions you get. And she said, "Can you do that?" I said, "Sure." She said, "We'll do it with this." I went on to describe events, places, people, none of which I'd ever heard of or places I'd ever been to, regarding buildings and a piano that was turned backwards.
+Okay. Okay. I got married in early '86. My wife's new wedding ring did not fit right, so while it was being resized, she wore a ring that was owned by her grandmother, her mother's mother, and it had little stones representing her mother's siblings. And I was telling her about some classes I took with a psychic, where you hold an object and go with whatever impressions you get. And she said, "Can you do that?" I said, "Sure." She said, "We'll do it with this." I went on to describe events, places, people, none of which I'd ever heard of or places I'd ever been to, regarding buildings and a piano that was turned backwards.
 
 [02:23:18] Art Bell:  
 No, wait. Is this just knowledge you had? Is it something you visualized? What?
@@ -2730,7 +2730,7 @@ I am so sorry to hear that. I thought he was sick, but I wasn't sure. I know Fat
 Yes, he has.
 
 [02:29:33] Caller 29:  
-And I wasn't sure. Oh, I'm so sorry to hear that.
+And I wasn't sure. Oh, Oh, I'm so sorry to hear that.
 
 [02:29:36] Art Bell:  
 Oh, that's.
