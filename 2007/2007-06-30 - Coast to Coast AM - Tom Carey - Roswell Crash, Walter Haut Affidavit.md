@@ -353,7 +353,7 @@ You're very welcome. No, even the the giant triangle I saw, I can't tell you tha
 Good morning, Art. Good to be with you.
 
 [00:41:30] Art Bell:  
-Great to have you. Now, listen, be aware. As you know, or I should inform the audience, I called you when I bumped into this news dot com dot au news story breaking dated July first. Now, I called you earlier in the evening, and I said, "Oh my God, this is pretty good timing." And you said, "Well, it's the last chapter in my book." I read it to the audience, not the chapter in your book, but the news news dot com dot au story in the first hour because I think it is really, really important. It's going to kind of jump ahead in terms of our interview, and I understand that, but my God, what a story!
+Great to have you. Now, listen, be aware. As you know, or I should inform the audience, I called you when I bumped into this `news.com.au` news story breaking dated July first. Now, I called you earlier in the evening, and I said, "Oh my God, this is pretty good timing." And you said, "Well, it's the last chapter in my book." I read it to the audience, not the chapter in your book, but the news `news.com.au` story in the first hour because I think it is really, really important. It's going to kind of jump ahead in terms of our interview, and I understand that, but my God, what a story!
 
 [00:42:17] Tom Carey:  
 Well, we we thought it was the the sealed statement was something that Walter Haut wanted to do in I'm sorry, in 2002.
@@ -425,7 +425,7 @@ His family, my co-author Don Schmitt, and myself.
 So he wrote he wrote this and put it where?
 
 [00:49:18] Tom Carey:  
-Well, I don't know if he kept it in a you know a empty box of White House or or a safe. I don't I don't know, but certainly with the family,
+Well, I don't know if he kept it in a you know a empty box of White Owls or or a safe. I don't I don't know, but certainly with the family,
 
 [00:49:33] Art Bell:  
 Did he ever make any reference to you, Tom, that he had signed some sort of a security, you know, promise, or that he had ever been in any way threatened?
