@@ -548,10 +548,10 @@ I know.
 And I think it's time that you the people out there support Peter Gersten financially. How about kicking in a few bucks?
 
 [00:40:13] Art Bell:  
-Yep. Well, I could not agree more. And if I had a, well, of course Peter will be back on soon, so. Well, I
+Yep. Well, I could not agree more. And if I had a, well, of course Peter will be back on soon, so.
 
 [00:40:21] Caller 4 (Fritz):  
-Think it's time
+Well, I think it's time
 
 [00:40:22] Art Bell:  
 Because the man is really
