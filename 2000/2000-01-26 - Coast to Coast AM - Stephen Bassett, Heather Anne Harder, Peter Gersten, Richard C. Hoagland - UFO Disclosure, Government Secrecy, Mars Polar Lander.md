@@ -809,7 +809,7 @@ I got it. All right, hold on, everybody. We will be right back.
 You're listening to the Twin Cities Talk Station, AM 1500 KSTP.
 
 [01:30:46] Ross Mitchell:  
-Callers may reach Art Bell in the Kingdom of Nye at 1-775-727-1222. This is Coast to Coast AM with Art Bell.
+First-time callers may reach Art Bell in the Kingdom of Nye at 1-775-727-1222. This is Coast to Coast AM with Art Bell.
 
 [01:30:55] Art Bell:  
 It is indeed. Good morning, everybody. We are doing what we call Disclosure two thousand, and I've got a really, really good fax here that I think is something I'll pose to the group in a moment. And the group is composed presently of Stephen Bassett, Peter Gersten, and Richard C. Hoagland. I'm Art Bell. In a moment, we'll get back to it. All right, the following question comes for the whole group from Joe in Bel Air, and it is as follows, Dear Art, the questions are easily answered by McCain and the other candidates, except for Gore. The answer to " Are you aware?" is no. This is the candidate speaking. No, but if it's true, when I'm elected, I'll make sure that I find out the truth. Since I'm outside the loop, as you are, I could not now say whether there's any truth to, and you get the idea. The result of this answer would be to defuse the question, gain audience sympathy, and allow it to be buried for the indefinite future. Gore, on the other hand, has a bigger problem since he should be aware of what's going on, since from the presidency, of course, who knows whether the president knows anything? How would he find out if the truth keepers don't want him to? Any comments?
