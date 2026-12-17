@@ -576,7 +576,7 @@ Of course, yeah. This is well documented for a long, long time, because I don't 
 But it, we'll see. It does.
 
 [00:58:23] John Hutchison:  
-I talked to a lawyer once about it, and he said, " Well, I'll be back tomorrow with the documentation of some dispute we're having," and I came back with the documentation, and he said, " Oh, thank God you brought the documentation." We thought you were loony as a fruitcake.
+I talked to a lawyer once about it, and he said, "Well, I'll be back tomorrow with the documentation of some dispute we're having," and I came back with the documentation, and he said, "Oh, thank God you brought the documentation." We thought you were loony as a fruitcake.
 
 [00:58:39] Art Bell:  
 Well, there is going to be that reaction among some. Now, you know, conventional scientists are going to stick their nose in the air about this,
@@ -585,7 +585,7 @@ Well, there is going to be that reaction among some. Now, you know, conventional
 Of course,
 
 [00:58:47] Art Bell:  
-And they're going to say, " Prove it to me." I mean, if they're willing to bite that you've actually done what you're saying you have done, they're going to say, " Prove it."
+And they're going to say, "Prove it to me." I mean, if they're willing to bite that you've actually done what you're saying you have done, they're going to say, "Prove it."
 
 [00:58:57] John Hutchison:  
 Prove it.
@@ -678,7 +678,7 @@ Well, I do now. I sort of reincarnated the lab because the lab was destroyed bac
 And how did the lab get destroyed?
 
 [01:03:11] John Hutchison:  
-It was basically seized. There was lawyers that were going to say, " Well, this lab can be shipped to Germany."
+It was basically seized. There was lawyers that were going to say, "Well, this lab can be shipped to Germany."
 
 [01:03:18] Art Bell:  
 You're saying the Canadian government seized your lab
@@ -750,7 +750,7 @@ About this lab being taken away and put in storage.
 Oh, I see. He was a witness then.
 
 [01:08:23] John Hutchison:  
-Yeah, he was a witness. So the mainstream television media tried to get down there, and oh no, the RCMP were out there saying, " No, you can't come in here and tape this story."
+Yeah, he was a witness. So the mainstream television media tried to get down there, and oh no, the RCMP were out there saying, "No, you can't come in here and tape this story."
 
 [01:08:32] Art Bell:  
 Eventually, though, you got half the lab back, and that's all they've got. The rest of it still,
@@ -903,7 +903,7 @@ Well, I refused to sign the military contract back in 1980s there, 85.
 Oh, now that's interesting. They came to you with the con the Canadian military came to you with a contract for what?
 
 [01:13:13] John Hutchison:  
-Oh, to work with them back in Ottawa, and I declined because it took away all my freedom to demonstrate this to the general public and to news media. So I walked away from Pharos Tech in 1986. Went to a lawyer to you know, a lawyer there to protect me, and then after that, I met up with a group from Boeing Aerospace, who then funded me, and we did the research very heavy. And by that time, what happened was they wanted to get back all the technology back into the military, and then they kicked me out of my own company. And that's when the German and Austrian teams were highly interested in what I'm doing, and got lawyers involved and other folk got me safely to Germany with the lawyers saying, " Well, don't worry about anything, you know, we'll handle everything with the lab. We'll have it shipped to you." And what happened there, of course, even a court, a BC Supreme Court order, saying that it will be a trial on the proof of ownership of this lab, which is no problem because I have all the witnesses. The government walked all over the court orders and everything else, and the lab was seized. I learned about that when I was in actually in Germany through a newspaper.
+Oh, to work with them back in Ottawa, and I declined because it took away all my freedom to demonstrate this to the general public and to news media. So I walked away from Pharos Tech in 1986. Went to a lawyer to you know, a lawyer there to protect me, and then after that, I met up with a group from Boeing Aerospace, who then funded me, and we did the research very heavy. And by that time, what happened was they wanted to get back all the technology back into the military, and then they kicked me out of my own company. And that's when the German and Austrian teams were highly interested in what I'm doing, and got lawyers involved and other folk got me safely to Germany with the lawyers saying, "Well, don't worry about anything, you know, we'll handle everything with the lab. We'll have it shipped to you." And what happened there, of course, even a court, a BC Supreme Court order, saying that it will be a trial on the proof of ownership of this lab, which is no problem because I have all the witnesses. The government walked all over the court orders and everything else, and the lab was seized. I learned about that when I was in actually in Germany through a newspaper.
 
 [01:14:26] Art Bell:  
 Well, again, I mean I've been saying this right along. If what you're saying is true, there would be so many potential military, national security type applications to it that the government would go berserk. I mean, totally berserk, and would do whatever they would have to do to get hold of the technology that could do what you claim it can do.
@@ -1338,7 +1338,7 @@ And that's prompted the Canadian government more so to act.
 Just on the rumor alone.
 
 [01:35:16] John Hutchison:  
-Well, they acted on many different stories, and they were saying, " Well, this technology is going to Europe. It's I could be committing treason." My goodness, I even had Henry Champ pull me up.
+Well, they acted on many different stories, and they were saying, "Well, this technology is going to Europe. It's I could be committing treason." My goodness, I even had Henry Champ pull me up.
 
 [01:35:28] Art Bell:  
 Oh, so they thought you were taking technology out of the country?
@@ -1617,7 +1617,7 @@ That's going to be very important indeed. All right, listen, hold on, we're at a
 From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT and T international operator and dialing toll free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [01:48:51] Art Bell:  
-You see, I've already been around long enough to see a lot of what I wrote about some number of years ago begin to come true. You know, and people say, " Hey, you wrote about that." Well, you know, someday I think the world is going to look at the kind of thing that you're hearing about tonight and reflect on the fact that you did hear about it tonight. That somebody had done this someday when the oil runs out and we're having to turn to some other energy source, and miraculously it appears just like something's you know stealthy out of the night, and it cures the world's energy problems. Then you'll hear about people reflecting on the fact that programs like this did one time talk about this kind of thing on the air. More of it in moments. John says that he can tell us how to produce a dirt cheap, he calls it shake-and-bake method of producing zero-point energy batteries. Now, why don't you give that to us, John, in an instructive way? If it's dirty and cheap, then the average person at home could try this themselves, couldn't they? As long as it's not some sort of proprietary thing for you, could you sit here right now and tell us how to put one of these batteries together and how to measure the effect?
+You see, I've already been around long enough to see a lot of what I wrote about some number of years ago begin to come true. You know, and people say, "Hey, you wrote about that." Well, you know, someday I think the world is going to look at the kind of thing that you're hearing about tonight and reflect on the fact that you did hear about it tonight. That somebody had done this someday when the oil runs out and we're having to turn to some other energy source, and miraculously it appears just like something's you know stealthy out of the night, and it cures the world's energy problems. Then you'll hear about people reflecting on the fact that programs like this did one time talk about this kind of thing on the air. More of it in moments. John says that he can tell us how to produce a dirt cheap, he calls it shake-and-bake method of producing zero-point energy batteries. Now, why don't you give that to us, John, in an instructive way? If it's dirty and cheap, then the average person at home could try this themselves, couldn't they? As long as it's not some sort of proprietary thing for you, could you sit here right now and tell us how to put one of these batteries together and how to measure the effect?
 
 [01:50:21] John Hutchison:  
 I could indeed do that already. Do
@@ -1647,7 +1647,7 @@ In terms of voltage, what kind of battery do you end up with? Is it the one we w
 Just a volt. I have some at a half electron volt up to 1.7, and they actually do power alarm clocks and calculators and that kind of thing.
 
 [01:51:34] John Hutchison:  
-So this is where an industrial person with a factory would say, " Gee, you know," because I'm kind of limited with.
+So this is where an industrial person with a factory would say, "Gee, you know," because I'm kind of limited with.
 
 [01:51:39] Art Bell:  
 I can't fault you for wanting to make some money. I suppose. I take it you really haven't done ultra well in the profit category from all of this yet? Have you?
@@ -1830,7 +1830,7 @@ Yeah. Mark A. Solis there wrote that up. It was actually during a film crew. I a
 I bet there are.
 
 [01:57:52] John Hutchison:  
-Yeah, it gets confusing, Art. So I was doing a pre-demonstration for Fox Television, and then a knock on the door, and somebody said, " Well, we saw somebody bring in some firearms here, and they were just basically Flintlock rifles and that kind of stuff, American Civil War items." And they came in and took them all out, put me in handcuffs, had the handguns out, a whole SWAT team. But the weird part about was they brought in these photographers.
+Yeah, it gets confusing, Art. So I was doing a pre-demonstration for Fox Television, and then a knock on the door, and somebody said, "Well, we saw somebody bring in some firearms here, and they were just basically Flintlock rifles and that kind of stuff, American Civil War items." And they came in and took them all out, put me in handcuffs, had the handguns out, a whole SWAT team. But the weird part about was they brought in these photographers.
 
 [01:58:18] Art Bell:  
 Well, see, this sort of thing, even as far as you've described it right now, would be a very testing experience for, say, a landlord.
@@ -2466,7 +2466,7 @@ That yeah? Because I like history and I like to study history. Electrical mechan
 Yes,
 
 [02:24:42] John Hutchison:  
-Made out these transistors out of iron sulfide and some other metals, and this thing was able to draw in a lot of energy and power light bulbs. Documented in the book called, I think it was called, " The Sea of Energy." But it happened. I mean, this event happened. But why? It's you know, why does it disappear?
+Made out these transistors out of iron sulfide and some other metals, and this thing was able to draw in a lot of energy and power light bulbs. Documented in the book called, I think it was called, "The Sea of Energy." But it happened. I mean, this event happened. But why? It's you know, why does it disappear?
 
 [02:25:02] Art Bell:  
 I don't know, John.
@@ -2795,7 +2795,7 @@ In what area?
 Well, he had the tapes back then, and and yet it sounds as though you've still not seen them. I'm proposing that there's a fundamental problem here for scientists of the category of John Hutchison, who who come on this program. They aren't able to find support, and I think we need something like a Coast to Coast AM Foundation, which will see to it that there is more progress done when people like this come forward in coordinating the information in raising funds.
 
 [02:41:26] Art Bell:  
-Okay, well you've been listening to John for some hours now, and you said an even earlier broadcast. So let me ask you a question: If somebody came to you and they laid all this out for you and said, " Would you pony up some of your own dollars to support this?" What would would you do it?
+Okay, well you've been listening to John for some hours now, and you said an even earlier broadcast. So let me ask you a question: If somebody came to you and they laid all this out for you and said, "Would you pony up some of your own dollars to support this?" What would would you do it?
 
 [02:41:43] Caller 8 (Michael):  
 Do it in a heartbeat.
@@ -2807,7 +2807,7 @@ You would
 Absolutely.
 
 [02:41:48] Art Bell:  
-I said, " He's unbelievable." That's that's the important question. And if you if you really would, then maybe such a thing would work. Who knows? I I must admit I still have some doubts. I have I'm intrigued because I I know there's something to this. I just, I don't know how much yet. I know there's something here because I've observed it myself. So,
+I said, "He's unbelievable." That's that's the important question. And if you if you really would, then maybe such a thing would work. Who knows? I I must admit I still have some doubts. I have I'm intrigued because I I know there's something to this. I just, I don't know how much yet. I know there's something here because I've observed it myself. So,
 
 [02:42:07] Caller 8 (Michael):  
 Well, I talked to Dean Radin two and a half years ago when he was on with Mike Siegel. He, he's a very serious scientist, as you know. You've talked to him.

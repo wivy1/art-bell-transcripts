@@ -92,7 +92,7 @@ When I saw it on March 12th. I sure did.
 Yeah. All right. So what did you do? Here are these, no doubt, horrid little chemtrails crossing X's, crossing your sky, whatever. What did you do?
 
 [00:09:29] Tiffany Brendt:  
-Well, I had just literally gotten off the air just a few hours before that, and I wasn't even sure what I was looking at. I had made a comment in fun, saying contrail or chemtrail, and Lou happened to look out the window, and he said, " I'm not sure." And we both went outside, and we couldn't believe it. We were seeing at that point we had seen thirty jets, not just lines, but thirty jets in forty-five minutes. We counted them.
+Well, I had just literally gotten off the air just a few hours before that, and I wasn't even sure what I was looking at. I had made a comment in fun, saying contrail or chemtrail, and Lou happened to look out the window, and he said, "I'm not sure." And we both went outside, and we couldn't believe it. We were seeing at that point we had seen thirty jets, not just lines, but thirty jets in forty-five minutes. We counted them.
 
 [00:09:57] Art Bell:  
 Thirty jets
@@ -194,7 +194,7 @@ Yes.
 As in the health of himself and or his family, that kind of thing.
 
 [00:13:42] Tiffany Brendt:  
-Yes, that was one of the first things that came out right after the interview. I had asked him at that time; it was off the record, but since I've had permission to say this, if he had experienced or his family had experienced any unusual health concerns or symptoms that they had not had in the past, and he said, " Well, by unusual, do you mean something that the doctors wouldn't know anything about?" And I said, " No, just something that, say, happens suddenly that that you never had happen to you in the past." And he told me that his wife had what he termed as sudden adult onset asthma when she had not even had as much of it as an allergy in the past, and all three of his children suffered from either asthmatic or allergic reactions and very sudden and gushing nosebleeds to the point where his infant, his son who's under two years old, who I happened to see that day, had to go to the emergency room.
+Yes, that was one of the first things that came out right after the interview. I had asked him at that time; it was off the record, but since I've had permission to say this, if he had experienced or his family had experienced any unusual health concerns or symptoms that they had not had in the past, and he said, "Well, by unusual, do you mean something that the doctors wouldn't know anything about?" And I said, "No, just something that, say, happens suddenly that that you never had happen to you in the past." And he told me that his wife had what he termed as sudden adult onset asthma when she had not even had as much of it as an allergy in the past, and all three of his children suffered from either asthmatic or allergic reactions and very sudden and gushing nosebleeds to the point where his infant, his son who's under two years old, who I happened to see that day, had to go to the emergency room.
 
 [00:14:44] Art Bell:  
 Do you think there is a relationship between these health problems and what he knows? I mean, that would imply they're already not only on to him but actively disciplining him.
@@ -236,7 +236,7 @@ Yes,
 And then Will had contacted us after that.
 
 [00:17:01] Art Bell:  
-Well, Will made a frantic call to me. I don't know that was a few days ago, Will, and I made reference to it on the air. Will said, " I not only have the smoking gun, I've got the smoking bomb," and you had a tape that you were having very great difficulty in playing. You don't have a lot of luck with tape, Will.
+Well, Will made a frantic call to me. I don't know that was a few days ago, Will, and I made reference to it on the air. Will said, "I not only have the smoking gun, I've got the smoking bomb," and you had a tape that you were having very great difficulty in playing. You don't have a lot of luck with tape, Will.
 
 [00:17:18] William Thomas:  
 Not having a lot of luck with secondhand tape,
@@ -1196,7 +1196,7 @@ Here's the real answer. The real answer to your question is your knowledge of se
 Doctor, doctor, we're at the bottom of the hour. Hold on, we'll be right back. Professor Kosko is my guest. I'm Art Bell.
 
 [01:03:49] Art Bell:  
-We're talking with Professor Bart Kosko about his book Heaven in a Chip. Some of you might say, " Sounds like hell in a chip." We'll talk about some of that in a moment. I kind of wonder if I were to be uploaded and wake up and find myself in a machine. Otherwise, I'm the same. I'm Art Bell. I'm every bit the Art Bell I am right now. Except I'm in a machine. I am a machine. No, I'm in a machine. If I did this while I was still alive, what would the other Art Bell be doing? And would we be the same individuals from that moment on out, learning experiencing, feeling, being tortured, loved-how you love a machine. Well, I do know how you love a machine, but it's not really the same. You get some of the questions that I'm about to ask. There may not be answers for them, but we'll try. Obviously, I'm going to be pushing Professor Kosko into some science fiction-like areas, although maybe not, Professor. As I just asked on the air, if and you said all of this might be possible by the year twenty-what?
+We're talking with Professor Bart Kosko about his book Heaven in a Chip. Some of you might say, "Sounds like hell in a chip." We'll talk about some of that in a moment. I kind of wonder if I were to be uploaded and wake up and find myself in a machine. Otherwise, I'm the same. I'm Art Bell. I'm every bit the Art Bell I am right now. Except I'm in a machine. I am a machine. No, I'm in a machine. If I did this while I was still alive, what would the other Art Bell be doing? And would we be the same individuals from that moment on out, learning experiencing, feeling, being tortured, loved-how you love a machine. Well, I do know how you love a machine, but it's not really the same. You get some of the questions that I'm about to ask. There may not be answers for them, but we'll try. Obviously, I'm going to be pushing Professor Kosko into some science fiction-like areas, although maybe not, Professor. As I just asked on the air, if and you said all of this might be possible by the year twenty-what?
 
 [01:05:09] Bart Kosko:  
 Well, the question is, how long will it take to have computer chips that have the sheer processing power of your brain.
@@ -1301,7 +1301,7 @@ You're touching on something a lot of us expect that someday we won't live to se
 Oh, it's much more than that. It's so much more than that. Why wouldn't? Why shouldn't we be afraid, scared to death of that? Because that kind of available reality. I mean, they talk about reality TV. This would be actually being there, doing it, feeling every cut, every bruise, every bit of pain, every everything that person experienced. That would be so overwhelming and so encompassing that it would be tempting to forego life for one extreme experience after another.
 
 [01:12:52] Bart Kosko:  
-Well, again, if you jump there first, in the same way, can you imagine, Art, a hundred years ago telling someone we're going to have two hundred people flying through the sky in metal boats? I mean, they'd say, " Are you kidding? I'd be terrified to do that." And we couldn't imagine society now without it. But if you get their degrees, I think you'll find it'll be a popular form of entertainment. There's something else going on here too, and it has.
+Well, again, if you jump there first, in the same way, can you imagine, Art, a hundred years ago telling someone we're going to have two hundred people flying through the sky in metal boats? I mean, they'd say, "Are you kidding? I'd be terrified to do that." And we couldn't imagine society now without it. But if you get their degrees, I think you'll find it'll be a popular form of entertainment. There's something else going on here too, and it has.
 
 [01:13:11] Art Bell:  
 We've got a problem now, doctor, with people watching five hours of television a day. If you offered them this, you would be offering them something that would be better than life.
@@ -1331,7 +1331,7 @@ A small subset of them, but yes.
 Yes. So, how does that not, in effect, destroy society as we have always known it and loved it and hated it? Or would you say it will do that and it'll be a better place?
 
 [01:15:39] Bart Kosko:  
-Again, the word " destroy" is pretty strong, aren't I? Think if you were to take a snapshot of a hundred years from now, I think we would all say, " My God, people want to live in that," and that's probably been true for the last hundred years, the last five hundred years. Any given hundred-year snapshot is going to be much more intense in the next, given these rapid rates of change. But getting there by degrees, I think we'll not only get there, I think people will be standing in line to get there. I think it'll be such a rich experience. Just the idea of conquering death and disease itself should be enough. It may make us all into couch potatoes of the worst kind. I mean, one of the classic problems in philosophy is called the brain in a vat problem. How can you prove that you right now aren't a brain sitting in a vat of fluid somewhere, very much like brought out in the movie Matrix? And technically, you can't.
+Again, the word " destroy" is pretty strong, aren't I? Think if you were to take a snapshot of a hundred years from now, I think we would all say, "My God, people want to live in that," and that's probably been true for the last hundred years, the last five hundred years. Any given hundred-year snapshot is going to be much more intense in the next, given these rapid rates of change. But getting there by degrees, I think we'll not only get there, I think people will be standing in line to get there. I think it'll be such a rich experience. Just the idea of conquering death and disease itself should be enough. It may make us all into couch potatoes of the worst kind. I mean, one of the classic problems in philosophy is called the brain in a vat problem. How can you prove that you right now aren't a brain sitting in a vat of fluid somewhere, very much like brought out in the movie Matrix? And technically, you can't.
 
 [01:16:24] Art Bell:  
 Technically, I can't. You're right.
@@ -1427,7 +1427,7 @@ Another thing: many surgeries now are such that the body is emptied of blood and
 I saw the 60 Minutes.
 
 [01:20:56] Bart Kosko:  
-Exactly, this is a good example. And you're according the old definitions, you're dead. But of course, we can bring that back to life. Where'd the soul go? In that case, where'd the soul go? The era of the soul arguments go back to our ancient natural language. And a good way to, I think, put this notion in perspective is someone's looking at your watch, looking at a time handle. Suddenly it stops, and I say, " Oh, where'd the motion go?" No, no, no. It's just a matter of energy and gears. In fact, there are very religious people in cryonic suspension now, and are signed up for it. I mean, it's in theory compatible with. But you're right; on its face, it does seem to fly in the face of these earlier supernatural notions about ghosts and machines.
+Exactly, this is a good example. And you're according the old definitions, you're dead. But of course, we can bring that back to life. Where'd the soul go? In that case, where'd the soul go? The era of the soul arguments go back to our ancient natural language. And a good way to, I think, put this notion in perspective is someone's looking at your watch, looking at a time handle. Suddenly it stops, and I say, "Oh, where'd the motion go?" No, no, no. It's just a matter of energy and gears. In fact, there are very religious people in cryonic suspension now, and are signed up for it. I mean, it's in theory compatible with. But you're right; on its face, it does seem to fly in the face of these earlier supernatural notions about ghosts and machines.
 
 [01:21:32] Art Bell:  
 Out of curiosity, Professor, when these people agree to be frozen as very religious people, Christians, whatever, where did they think their soul would be while they were cryogenically frozen? And when they were are retrieved, if that ever becomes possible, where do they think their soul will be then?
@@ -1451,10 +1451,10 @@ I'm not convinced of that. I mean, if we think about those sci-fi movies we used
 You could even convince a machine that here have a grape, enjoy it.
 
 [01:23:14] Bart Kosko:  
-Again, I'd stress, Art, that if aliens came now and looked at us, they would say, " What are these two machines talking about to each other?" They are machines. Ultimately, they're energy and gears.
+Again, I'd stress, Art, that if aliens came now and looked at us, they would say, "What are these two machines talking about to each other?" They are machines. Ultimately, they're energy and gears.
 
 [01:23:22] Art Bell:  
-That's very interesting. We've got a break here at the top of the hour, Doctor. Hold on. Remember, I think it was Doctor Kosko I asked. Wouldn't they? No, no, no. It was. I know who it was. It was Seth Shostak of SETI, and I said, Doctor Shostak, isn't it likely that the first beings we will encounter, the first extraterrestrials, are going to be machines? Asked him for the first time ever that question last time he was on, and he said, " Absolutely. The odds are very high indeed. They will be machines."
+That's very interesting. We've got a break here at the top of the hour, Doctor. Hold on. Remember, I think it was Doctor Kosko I asked. Wouldn't they? No, no, no. It was. I know who it was. It was Seth Shostak of SETI, and I said, Doctor Shostak, isn't it likely that the first beings we will encounter, the first extraterrestrials, are going to be machines? Asked him for the first time ever that question last time he was on, and he said, "Absolutely. The odds are very high indeed. They will be machines."
 
 [01:25:56] Art Bell:  
 A prophetic song, I imagine so. We'll ask in a moment. My guest is Professor Bart Kosko. All kinds of education, all kinds of experience in the areas that we're talking about, fuzzy logic. What's coming? Very well credentialed, and he'll be right back. Once again, Professor Bart Kosko, Professor, does that song sound perhaps a little prophetic to you?
@@ -1502,7 +1502,7 @@ You know the case.
 I know the case very well. It made national headlines.
 
 [01:29:11] Bart Kosko:  
-Right, and even inspired an episode of L.A. Law that turned out far more favorably than it worked out in real L.A. Law. But his case-he's a mathematician-was he? He said, " Look, I don't want to wait till I'm dead and possibly autopsy, which would destroy the whole thing. I want to be frozen now." And the government wouldn't allow that. And fortunately for him, his tumor was-and I understand still is-in remission, but could come back at any point.
+Right, and even inspired an episode of L.A. Law that turned out far more favorably than it worked out in real L.A. Law. But his case-he's a mathematician-was he? He said, "Look, I don't want to wait till I'm dead and possibly autopsy, which would destroy the whole thing. I want to be frozen now." And the government wouldn't allow that. And fortunately for him, his tumor was-and I understand still is-in remission, but could come back at any point.
 
 [01:29:34] Art Bell:  
 You-you know him personally?
@@ -1745,7 +1745,7 @@ Hold on, we'll pick up on that when we get back. We're at break time here. I'm A
 You know, there may be some rides that you may not want to take, or you may want to think about for a while. Not Professor Kosko; he's already decided he's going to be taking that trip. I'm Art Bell. We'll be right back. Professor, I believe you said something about 2001.
 
 [01:46:48] Bart Kosko:  
-Correct. You ask what's next in the biggest picture. If you think about the end of the book 2001, not the movie. Stanley Kubrick tried to capture this with that wonderful display, psychedelic display of colors at the end. If you read the book, you see Arthur Clarke was talking about becoming information, becoming your own thought, really capturing the idea of that great German philosopher Arthur Schopenhauer, who said, " The world is my idea of it," and ultimately mingling with space and time itself, and to weave yourself into the very fabric of the universe. And there's a lot of reasons for that. There's a relationship, as we know, between matter and energy. We're also discovering relationships between energy and information.
+Correct. You ask what's next in the biggest picture. If you think about the end of the book 2001, not the movie. Stanley Kubrick tried to capture this with that wonderful display, psychedelic display of colors at the end. If you read the book, you see Arthur Clarke was talking about becoming information, becoming your own thought, really capturing the idea of that great German philosopher Arthur Schopenhauer, who said, "The world is my idea of it," and ultimately mingling with space and time itself, and to weave yourself into the very fabric of the universe. And there's a lot of reasons for that. There's a relationship, as we know, between matter and energy. We're also discovering relationships between energy and information.
 
 [01:47:25] Art Bell:  
 I rather fancied at the end of the book that he, in essence, became a god. I guess that'd be another way to put it.
@@ -1889,7 +1889,7 @@ It's ringing a distant bell.
 A distant bell. Well, anyway,
 
 [01:59:02] Bart Kosko:  
-There's another Star Trek episode that does come to mind. And at the end of this, there's the fellow in the shiny suit, and the big revelatory moment when Bones and Spock say, " We can't figure this out, man in shiny suit." What seems to be here is an authentic manuscript of Johannes Brahms of music, and this seems to be a sculpture done by Michelangelo. There's a reason for that because I am Brahms.
+There's another Star Trek episode that does come to mind. And at the end of this, there's the fellow in the shiny suit, and the big revelatory moment when Bones and Spock say, "We can't figure this out, man in shiny suit." What seems to be here is an authentic manuscript of Johannes Brahms of music, and this seems to be a sculpture done by Michelangelo. There's a reason for that because I am Brahms.
 
 [01:59:23] Art Bell:  
 That's right.
@@ -2276,7 +2276,7 @@ Well, how about when they get natural language and abuse it like you and I do?
 But I mean, the thing is, if I'm taking your postulation and I'm saying, okay, a machine or a computer, whatever, if the mind can be downloaded or uploaded into a machine, then why not a machine having the ability to attain consciousness because of the fact that we can put the our the human intellect into a machine, or the human awareness.
 
 [02:24:03] Bart Kosko:  
-It would have the same illusion of consciousness that you and I have. Let me, if I can, cite the great Scottish philosopher David Hume, who opened this up for us in the West. Though Buddhists and Hindus were looking at this for thousands of years, a couple hundred years anyway, in the Far East, and that is Hume said, " Whenever I look inward at myself, all I see is a perception, and nothing but a perception. Therefore, I'm nothing but a bundle of perceptions. I'm the central repository of signals flowing in, and evidence today bears Hume out."
+It would have the same illusion of consciousness that you and I have. Let me, if I can, cite the great Scottish philosopher David Hume, who opened this up for us in the West. Though Buddhists and Hindus were looking at this for thousands of years, a couple hundred years anyway, in the Far East, and that is Hume said, "Whenever I look inward at myself, all I see is a perception, and nothing but a perception. Therefore, I'm nothing but a bundle of perceptions. I'm the central repository of signals flowing in, and evidence today bears Hume out."
 
 [02:24:34] Art Bell:  
 Professor, Daniel up in Wisconsin asks, "You know, your guest sounds as though he's studied Buddhism. As a Buddhist myself, he sounds like he's given up on what we can do naturally in favor of technology, our brains just need to be reprogrammed."

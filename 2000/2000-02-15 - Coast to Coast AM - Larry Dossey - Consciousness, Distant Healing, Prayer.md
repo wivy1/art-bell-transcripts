@@ -54,7 +54,7 @@ Did you, by any chance, catch the show I did last week with Matthew Alper? Or I?
 No, I did not.
 
 [00:07:53] Art Bell:  
-You didn't. All right. Matthew Alper wrote a book called " The God Part of the Brain." In it, he suggests, and he makes a very powerful argument that the greatest fear that man has is what fear of death. Greatest fear we have collectively, I guess, is of death, and that the brain, our brains, cannot cope with that fear, and as a result, through the process of evolution, our brain has developed a a portion of it which demands virtually wires us to believe in something, and it's a very interesting argument of, and that that is the only way that we overcome the fear of death by inventing a creator, inventing an afterlife, inventing life beyond the mere physical that we now experience.
+You didn't. All right. Matthew Alper wrote a book called "The God Part of the Brain." In it, he suggests, and he makes a very powerful argument that the greatest fear that man has is what fear of death. Greatest fear we have collectively, I guess, is of death, and that the brain, our brains, cannot cope with that fear, and as a result, through the process of evolution, our brain has developed a a portion of it which demands virtually wires us to believe in something, and it's a very interesting argument of, and that that is the only way that we overcome the fear of death by inventing a creator, inventing an afterlife, inventing life beyond the mere physical that we now experience.
 
 [00:08:45] Larry Dossey:  
 I'm familiar with that data, Art, and as a matter of fact, there is there are a few people out there now who are beginning to explore areas of the brain that may mediate what we call spiritual or transcendental experiences.
@@ -75,13 +75,13 @@ I I think that it it may well mediate those kinds of experiences, but there's mu
 Are you familiar? You say you say you are with the research they're doing now on that part of the brain, which would seem I've heard rumors that with the proper stimulation of that part of the brain, people have what they describe as an out-of-body experience, an epiphany, a near-death experience, whatever. How much have they really done? Is that really true? That
 
 [00:09:56] Larry Dossey:  
-Very is true. One of the key players, Art, in this field is Doctor Michael Persinger, who is at Laurentian University in Canada, and he has developed gadgets that you can put on the head, and they deliver a little microburst of electromagnetic stimulation to an area in the temporal lobe of the brain. Right. Looking at your brain from the outside, that would be just sort of above one of your ears. So they can stimulate this area of the brain, and people can have wonderful experiences. They can feel as if they're out of the body. That they sometimes have ecstatic experiences of union with with the Almighty, and so on. And so these researchers take this information and they say, " Aha! That proves, therefore, that all of this is just inside your head."
+Very is true. One of the key players, Art, in this field is Doctor Michael Persinger, who is at Laurentian University in Canada, and he has developed gadgets that you can put on the head, and they deliver a little microburst of electromagnetic stimulation to an area in the temporal lobe of the brain. Right. Looking at your brain from the outside, that would be just sort of above one of your ears. So they can stimulate this area of the brain, and people can have wonderful experiences. They can feel as if they're out of the body. That they sometimes have ecstatic experiences of union with with the Almighty, and so on. And so these researchers take this information and they say, "Aha! That proves, therefore, that all of this is just inside your head."
 
 [00:10:44] Art Bell:  
 But aha! It does not necessarily. In other words, suppose let's let's say it's given. They can do this in the lab. They can stimulate this and make it happen. How do they know the experience is not real?
 
 [00:10:56] Larry Dossey:  
-You get right to the bottom line. They don't. They make a huge leap, and it goes something like this. Their idea is that it's so implausible that there might be something out there that they simply rule out that possibility, I think that's highly irrational. It would be like saying, " Well, you know, David Letterman is inside the television set." This is silly, you know. This would, but this is the same strength of the logic that they employ by saying, " Well, since we can tweak the brain and reproduce these things, that's all there is." Well, you know, David Letterman isn't inside the television set. That completely overlooks the external source, and so these folks, with their experiments along these lines, overlook the external source. In my judgment, and I think that there's a lot of evidence out there that you can't explain the operations of consciousness just by saying it's confined locally to the brain.
+You get right to the bottom line. They don't. They make a huge leap, and it goes something like this. Their idea is that it's so implausible that there might be something out there that they simply rule out that possibility, I think that's highly irrational. It would be like saying, "Well, you know, David Letterman is inside the television set." This is silly, you know. This would, but this is the same strength of the logic that they employ by saying, "Well, since we can tweak the brain and reproduce these things, that's all there is." Well, you know, David Letterman isn't inside the television set. That completely overlooks the external source, and so these folks, with their experiments along these lines, overlook the external source. In my judgment, and I think that there's a lot of evidence out there that you can't explain the operations of consciousness just by saying it's confined locally to the brain.
 
 [00:11:58] Art Bell:  
 Well, I've had one out-of-body experience, Doctor, just one. It was incredibly impressive, incredibly fast. Lying in a hotel room bed in Paris on vacation, when I was away from my normal routine, you know, I've had dreams all my life, even weird ones, believe me. And so I know when I'm dreaming, and I know the difference. And what I had, I came out of my body. I was up above Paris. I didn't really see Paris. I knew I was there. I just shot up like a rocket. I had this feeling of intense-there aren't even words-joy, peacefulness. It was ecstatic, and I was so shocked and surprised. I banged right into my body. That was it, just once. I wasn't a volunteer. There was no precursor. There was no vibration or anything else. Boom, just happened like that, and it wasn't a dream. There's no question about it. Now, sure, this could be an artifact of a living human brain. It does not necessarily prove there's any life after this one, but it proved to me that that can happen. Now, maybe they can make this happen in the lab, but I don't see how they can possibly escape the conclusion that they simply might be producing a real phenomena, a scientifically repeatable real phenomena that is non-local. How do they know it's local?
@@ -111,7 +111,7 @@ Yes, yes, indeed.
 In other words, we're trouncing about down here, and this is not the reality at all. That is, and we are so very rarely in touch with that other reality. Is that is that about right?
 
 [00:17:08] Larry Dossey:  
-Yes, that's right. And I know that this has been belittled by skeptics and cynics rational Western world, as being just New Age and flaky and and all of that, but I must say that you could make a very long list of venerable scientists and philosophers in the West who have believed that we have not yet finished with our understanding of time. I think this is vastly misunderstood. Most people think that science has figured out time and that we know without any doubt that it's linear, that it flows, and that it goes in one direction. That's a fallacy. One of my favorite quotations about this came from the Nobel Prize-winning physicist Richard Feynman, who once, when he was asked what is time, he says, " Don't ask me. He said it's too damn difficult."
+Yes, that's right. And I know that this has been belittled by skeptics and cynics rational Western world, as being just New Age and flaky and and all of that, but I must say that you could make a very long list of venerable scientists and philosophers in the West who have believed that we have not yet finished with our understanding of time. I think this is vastly misunderstood. Most people think that science has figured out time and that we know without any doubt that it's linear, that it flows, and that it goes in one direction. That's a fallacy. One of my favorite quotations about this came from the Nobel Prize-winning physicist Richard Feynman, who once, when he was asked what is time, he says, "Don't ask me. He said it's too damn difficult."
 
 [00:17:59] Art Bell:  
 Is that what he said?
@@ -126,7 +126,7 @@ Yet in Fort Collins, Colorado, we have an atomic clock that keeps a very, very a
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:21:22] Art Bell:  
-It certainly is. My guest is Dr. Larry Dossey, and he was a very, very mainstream doctor, chief of staff, medical center Dallas, internal medicine, that kind of thing. But that's not what he's here to talk about tonight. It's going to be a very interesting show, and you're going to want to listen very carefully. Back now to Dr. Larry Dossey. Here we are again, Doctor. You said there was evidence, evidence for non-local activity. I don't want to say of our brains because I. What we were talking about time, and you quoted somebody who said, " Don't ask me about that."
+It certainly is. My guest is Dr. Larry Dossey, and he was a very, very mainstream doctor, chief of staff, medical center Dallas, internal medicine, that kind of thing. But that's not what he's here to talk about tonight. It's going to be a very interesting show, and you're going to want to listen very carefully. Back now to Dr. Larry Dossey. Here we are again, Doctor. You said there was evidence, evidence for non-local activity. I don't want to say of our brains because I. What we were talking about time, and you quoted somebody who said, "Don't ask me about that."
 
 [00:22:20] Larry Dossey:  
 That's right.
@@ -201,13 +201,13 @@ I think what you were doing, Art, is an uncontrolled experiment, which has been 
 Here, here,
 
 [00:30:01] Larry Dossey:  
-And so I think we're just going to have to take a deep breath in my profession, in particular, and sort of lighten up and just say, " Look, we've we've misunderstood what consciousness is capable of doing." Here's the evidence. We're not justified any longer in ignoring this, particularly since this can make the difference in life and death in sick people. I mean, if this were just a a trivial outcome, I suppose that you could make a case that well, this is just too difficult. I don't want to go there. It's too challenging. But when people's lives and health are concerned, I think we are obligated ethically and morally to take this
+And so I think we're just going to have to take a deep breath in my profession, in particular, and sort of lighten up and just say, "Look, we've we've misunderstood what consciousness is capable of doing." Here's the evidence. We're not justified any longer in ignoring this, particularly since this can make the difference in life and death in sick people. I mean, if this were just a a trivial outcome, I suppose that you could make a case that well, this is just too difficult. I don't want to go there. It's too challenging. But when people's lives and health are concerned, I think we are obligated ethically and morally to take this
 
 [00:30:42] Larry Dossey:  
 On.
 
 [00:30:42] Art Bell:  
-I agree with you, but I started having concerns. You know, I was getting emails and faxes from people who say things like, " Oh, there's a horrid hurricane headed for Florida or North Carolina." Concentrate on having people change the course of this thing.
+I agree with you, but I started having concerns. You know, I was getting emails and faxes from people who say things like, "Oh, there's a horrid hurricane headed for Florida or North Carolina." Concentrate on having people change the course of this thing.
 
 [00:30:58] Larry Dossey:  
 Yeah.
@@ -413,7 +413,7 @@ So these SIDS researchers asked parents of babies who died from SIDS, " Did you 
 So
 
 [00:49:37] Larry Dossey:  
-Then the researchers said, " Well, you know, the parents just get worried like this all the time, and is this just normal for parents?" So they asked parents of normal babies who had no problem whatsoever, " Did you ever have this sort of premonition?" And only two percent of them said yes. So you have this huge disparity here. And so what happened was when these twenty-one percent of parents expressed these fears, these premonitions of impending doom to their baby, to their doctor, in every case, and there was no exception to this. In every case, the doctor responded to the premonition with outrage and ridicule, and and no instance were they willing to take any special precautions to monitor these babies to save their life. And if they had, if they had had some sort of worldview or an attitude toward consciousness that would said, yeah, consciousness can manifest non locally outside of the body, outside of the present, then some of those babies art would be alive. So this is where.
+Then the researchers said, "Well, you know, the parents just get worried like this all the time, and is this just normal for parents?" So they asked parents of normal babies who had no problem whatsoever, "Did you ever have this sort of premonition?" And only two percent of them said yes. So you have this huge disparity here. And so what happened was when these twenty-one percent of parents expressed these fears, these premonitions of impending doom to their baby, to their doctor, in every case, and there was no exception to this. In every case, the doctor responded to the premonition with outrage and ridicule, and and no instance were they willing to take any special precautions to monitor these babies to save their life. And if they had, if they had had some sort of worldview or an attitude toward consciousness that would said, yeah, consciousness can manifest non locally outside of the body, outside of the present, then some of those babies art would be alive. So this is where.
 
 [00:50:38] Art Bell:  
 Boy, that's a thought.
@@ -534,7 +534,7 @@ Yes. He began to become very disenchanted with the mechanical way of practicing 
 Wow. a lot of other physicians, when they encounter, I know I've talked to physicians, for example, who have encountered people a lot of near-death experiences, and they either seem to embrace them and consider the concept, or just on a regular basis simply reject them. And I get a lot more who just simply reject them.
 
 [01:01:04] Larry Dossey:  
-Yes, my experience is exactly the same. That's one reason why I think that we need more than anything in this field a good theoretical framework which says, " Look, this is how this could happen." And you know, a lot of the problems for doctors who deny these sorts of things is that they're just simply horribly informed. Most of them don't know what the word " non-local" even means. Most of them don't know that there's a major difference between classical Newtonian physics and quantum relativistic physics, and so doctors, you know, really need to do some homework before making these confident declarations about what's possible and what isn't possible.
+Yes, my experience is exactly the same. That's one reason why I think that we need more than anything in this field a good theoretical framework which says, "Look, this is how this could happen." And you know, a lot of the problems for doctors who deny these sorts of things is that they're just simply horribly informed. Most of them don't know what the word " non-local" even means. Most of them don't know that there's a major difference between classical Newtonian physics and quantum relativistic physics, and so doctors, you know, really need to do some homework before making these confident declarations about what's possible and what isn't possible.
 
 [01:01:47] Art Bell:  
 All right. Suppose you were the medical czar in America. We like to have czars, you know, drug czars and stuff. So if you were the medical czar, and you could dictate how much alternative medicine, traditional medicine, would have to begin to embrace to properly treat patients, how much would it be?
@@ -1499,7 +1499,7 @@ Did you hear what I said before the top of the hour?
 No, I didn't. Sorry. I wanted to have my radio off.
 
 [02:11:14] Art Bell:  
-All right, no, that's fine. That's fine. Somebody mentioned the contrails, kind of off topic, and I said, " Well, all right, I'll give you one back." Then off topic.
+All right, no, that's fine. That's fine. Somebody mentioned the contrails, kind of off topic, and I said, "Well, all right, I'll give you one back." Then off topic.
 
 [02:11:22] Caller 14 (Martin):  
 Uh huh.
@@ -1694,7 +1694,7 @@ Mike.
 So if Mike was out there, he'd know you said hi.
 
 [02:22:16] Caller 17 (Jasmine):  
-Yeah. I was just gonna say that. Well, he's a really deep thinker, and that is just really neat to find that out, and I can connect with him. But the Beatles song that you played, and how the Imagine there's no heaven, and just to make your own reality here on earth be a heaven. He said, " I don't ask for much, do I?"
+Yeah. I was just gonna say that. Well, he's a really deep thinker, and that is just really neat to find that out, and I can connect with him. But the Beatles song that you played, and how the Imagine there's no heaven, and just to make your own reality here on earth be a heaven. He said, "I don't ask for much, do I?"
 
 [02:22:41] Art Bell:  
 But
@@ -2003,7 +2003,7 @@ No, no, no, no. I said like Drano cleans your. Oh, like clean your sink.
 You're giving me a parallel.
 
 [02:31:26] Caller 21:  
-Yeah, vegetables clean your system and all that. I know. What I'm trying to get at is okay. The people who's been talking about things about a year ago, I had a dream, and my I was in a big house with my family as children again. It was it was beautiful, and I went to the left, and there's a white door, and I opened it and walked up the stairs, and there's people up there in this room. They they were young again, and I asked him. I said, " Where we at?"
+Yeah, vegetables clean your system and all that. I know. What I'm trying to get at is okay. The people who's been talking about things about a year ago, I had a dream, and my I was in a big house with my family as children again. It was it was beautiful, and I went to the left, and there's a white door, and I opened it and walked up the stairs, and there's people up there in this room. They they were young again, and I asked him. I said, "Where we at?"
 
 [02:31:56] Art Bell:  
 Yeah, I've always

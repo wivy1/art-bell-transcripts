@@ -86,13 +86,13 @@ Absolutely. And this was something that I was waiting for a continuation of the 
 The Crabwood formation having sent what message do you feel?
 
 [00:05:36] Marshall Masters:  
-I think that the Crabwood formation had a spiritual message. It had a single word sentence in all upper caps: " Believe." I think it was telling us that they're they're trying to tell us in this message that some difficult times are ahead, that we've got some friends out there, but that there are also some other people who are not trustworthy, and what they're doing is they're offering false promises. To be careful of those people, and then also the message says conduit closing ends with a comma, which implies a continuation. And so this had happened in the middle of August of last year, and it represented a sequence of events over a three-year period of time, which I detail in the article, where you have elements of communication building one upon the other.
+I think that the Crabwood formation had a spiritual message. It had a single word sentence in all upper caps: "Believe." I think it was telling us that they're they're trying to tell us in this message that some difficult times are ahead, that we've got some friends out there, but that there are also some other people who are not trustworthy, and what they're doing is they're offering false promises. To be careful of those people, and then also the message says conduit closing ends with a comma, which implies a continuation. And so this had happened in the middle of August of last year, and it represented a sequence of events over a three-year period of time, which I detail in the article, where you have elements of communication building one upon the other.
 
 [00:06:29] Art Bell:  
 So, like Paul Harvey, you were waiting for the rest of the story.
 
 [00:06:32] Marshall Masters:  
-That's right. I was waiting for the other shoe to drop. And what happened was that I published an article on the ninth of August, and this one was called " Recurring Crop Circle Pictograms." be a key to a dialogue, and there was a simple glyph that kept reappearing. It appeared four times, four complete circles connected with lines. Now, the first three times it appeared, it appeared on its own. However, the fourth time it appeared, it was the first element of an extremely complex message. And so, to me, it started clicking in my head. This is a key to something. If you're familiar with the internet, and that's the lingua digital of our species, and we use the Ethernet, and Ethernet has packets of information. Every packet has a header. Now, not to get into the gobbledygook, but every header says, " Here's the addressee, and here's the sender." All right, and this is the simple part of the packet. The other part of the packet, the much larger part, is the complex part that contains the message. So, what I'm seeing is like
+That's right. I was waiting for the other shoe to drop. And what happened was that I published an article on the ninth of August, and this one was called "Recurring Crop Circle Pictograms." be a key to a dialogue, and there was a simple glyph that kept reappearing. It appeared four times, four complete circles connected with lines. Now, the first three times it appeared, it appeared on its own. However, the fourth time it appeared, it was the first element of an extremely complex message. And so, to me, it started clicking in my head. This is a key to something. If you're familiar with the internet, and that's the lingua digital of our species, and we use the Ethernet, and Ethernet has packets of information. Every packet has a header. Now, not to get into the gobbledygook, but every header says, "Here's the addressee, and here's the sender." All right, and this is the simple part of the packet. The other part of the packet, the much larger part, is the complex part that contains the message. So, what I'm seeing is like
 
 [00:07:49] Art Bell:  
 You think we just we just got the header.
@@ -269,7 +269,7 @@ But if somebody sends me a message and the only message is believe, oh my, what 
 Coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory, filling in for George. Tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT and T international operator and dialing toll free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [00:23:22] Art Bell:  
-Here I am. I find this music very mysterious and reassuring. My guest is Marshall Masters. He worked for CNN, but not now. He's into crop circles, and he wrote. Despite the fact that he he said he didn't really have any thoughts on what it was all about, he wrote the following. In the final analysis, I believe that we've been denied another important crop circle message as the early season trends in England were showing a build up to something significant. What could that message have been? Who knows. But whoever they were, I do not believe they simply wanted to ask us, " So how's the weather?" Rather, I think perhaps they may have wanted to explain the why of our intemperate weather, which, by the way, claimed over eleven thousand heat deaths in France, as well as a lot more. So, in a moment, we'll specifically ask about this.
+Here I am. I find this music very mysterious and reassuring. My guest is Marshall Masters. He worked for CNN, but not now. He's into crop circles, and he wrote. Despite the fact that he he said he didn't really have any thoughts on what it was all about, he wrote the following. In the final analysis, I believe that we've been denied another important crop circle message as the early season trends in England were showing a build up to something significant. What could that message have been? Who knows. But whoever they were, I do not believe they simply wanted to ask us, "So how's the weather?" Rather, I think perhaps they may have wanted to explain the why of our intemperate weather, which, by the way, claimed over eleven thousand heat deaths in France, as well as a lot more. So, in a moment, we'll specifically ask about this.
 
 [00:24:20] Art Bell:  
 For the last several years, I've been absolutely convinced that our weather is undergoing a profound change. I don't wonder about it anymore. I know it is, and obviously, Marshall, you had some reason to believe that the weather, or the changes in it, or what's going on right now, may have been. some part of the message. Is that correct?
@@ -365,7 +365,7 @@ So, you know, we have evolved. If you think about the slaughter we conducted on 
 Well, all right. Maybe in a way we just said no. I mean, if some government, British or American or whatever, prevented the laying down of a very important message, then in a way we just said no to them.
 
 [00:34:34] Marshall Masters:  
-Or I would come back with this: the first contact has been by exploiters, the ones that say, " Take me to your leader," because I want to exploit you through your leadership. And so, really, what's happening is that the parenting or the mentoring race is trying to contact us in a benevolent manner outside of the government, because there's already been contact by the exploiters within the government. That's another equal. You know, it's another way to look at it.
+Or I would come back with this: the first contact has been by exploiters, the ones that say, "Take me to your leader," because I want to exploit you through your leadership. And so, really, what's happening is that the parenting or the mentoring race is trying to contact us in a benevolent manner outside of the government, because there's already been contact by the exploiters within the government. That's another equal. You know, it's another way to look at it.
 
 [00:35:09] Art Bell:  
 Yeah, it's a possibility, but I I sort of give equal weight to the we're nice guys, and look out-they might not be such nice guys. I-I've seen nothing so far to absolutely put me on either side of that. I-I just, you know, it seems innocuous on the on the one side, but then again, something that's really good and going to get you and bite you in the butt at the end would sound that way in the beginning, wouldn't it?
@@ -683,7 +683,7 @@ Of the bag. At any rate.
 All right.
 
 [00:56:40] Caller 4:  
-So I'm flashing my light on on the beach. I see a penguin, an Arctic penguin, in San Francisco. I thought it was a shorebird with a broken wing. I look at it. It's a penguin. It swims out to the water like a penguin does. It does its penguin thing. I said, " Wow." Okay, so that's that's two very strange anomalies in one night. Why would you
+So I'm flashing my light on on the beach. I see a penguin, an Arctic penguin, in San Francisco. I thought it was a shorebird with a broken wing. I look at it. It's a penguin. It swims out to the water like a penguin does. It does its penguin thing. I said, "Wow." Okay, so that's that's two very strange anomalies in one night. Why would you
 
 [00:57:01] Art Bell:  
 Imagine an arctic penguin would be there?
@@ -1459,7 +1459,7 @@ Yes, it's a very interesting one. I was in Abilene, Texas, at the time. I was he
 Mm-hmm.
 
 [01:35:48] Caller 16:  
-And I was as I was setting up the chairs, I felt something said, " Stop." Now I didn't hear a voice or anything else. I just felt an impression say stop.
+And I was as I was setting up the chairs, I felt something said, "Stop." Now I didn't hear a voice or anything else. I just felt an impression say stop.
 
 [01:36:02] Art Bell:  
 Uh huh.
@@ -1495,7 +1495,7 @@ Now draw lines and circles, you know, little you know, lines and little circles 
 Yeah. And
 
 [01:37:06] Caller 16:  
-Then the impression said, " Doesn't that feel like all those problems are pulling you apart?" And I had to say yes. You know because I had to be.
+Then the impression said, "Doesn't that feel like all those problems are pulling you apart?" And I had to say yes. You know because I had to be.
 
 [01:37:24] Art Bell:  
 So this was like a disembodied motivational speech, huh?
@@ -1759,7 +1759,7 @@ But for some reason, I couldn't do it. I mean, I literally tried to scream to ge
 Right.
 
 [01:51:22] Caller 20 (Gary):  
-Now, I wasn't for some reason I wasn't as scared as my buddy, and just for the heck of it, I played games with this thing. I just basically looked up at it and said, " If you can hear us, we're going to move so many feet in this direction, and when we get there, I want you to come over to us." And I'm thinking, " Oh, that I'm just blowing wind." Well, we started walking in a. particular direction, the craft just remained there, wobbling and hovering. And then finally, when we got to a specific point, the object came over to us. I mean, so fast! I mean, you couldn't even-you didn't even have time to blink your eye. It was there that quick, and then that's when I freaked out. Well, it finally bypassed over our heads far enough and sat down in the field. The outer perimeter lights went off, and then I noticed on the lower carriage of the object a rippling effect, a wavy rippling effect, like some of the the metallic structure of the object was turning to liquid.
+Now, I wasn't for some reason I wasn't as scared as my buddy, and just for the heck of it, I played games with this thing. I just basically looked up at it and said, "If you can hear us, we're going to move so many feet in this direction, and when we get there, I want you to come over to us." And I'm thinking, "Oh, that I'm just blowing wind." Well, we started walking in a. particular direction, the craft just remained there, wobbling and hovering. And then finally, when we got to a specific point, the object came over to us. I mean, so fast! I mean, you couldn't even-you didn't even have time to blink your eye. It was there that quick, and then that's when I freaked out. Well, it finally bypassed over our heads far enough and sat down in the field. The outer perimeter lights went off, and then I noticed on the lower carriage of the object a rippling effect, a wavy rippling effect, like some of the the metallic structure of the object was turning to liquid.
 
 [01:52:32] Art Bell:  
 Where did this happen?
@@ -1801,7 +1801,7 @@ Yes, I did, and he basically in short wrote, " I must honestly say that items of
 Right.
 
 [01:55:26] Caller 20 (Gary):  
-Mr. Carpenter contacted me by phone, and his opinion was, " Well, let's forget about the red herring. Let's consider that possibly the extraterrestrial gave you the equation just to see what you would do with it."
+Mr. Carpenter contacted me by phone, and his opinion was, "Well, let's forget about the red herring. Let's consider that possibly the extraterrestrial gave you the equation just to see what you would do with it."
 
 [01:55:40] Art Bell:  
 Do Do you now know? Have any idea what the equation means?
@@ -2022,7 +2022,7 @@ Yeah.
 I don't know. I've heard so many stories over years of what appear to be steps into other dimensions, or time slips, or little things that seem out of place that happen in just regular course of life. A lot of people probably don't even notice or don't pay attention, and then every now and then somebody does, and boom, you catch it.
 
 [02:04:47] Caller 23 (Teresa):  
-Yeah, this nothing ever you know happened to us like that before. This was just a one-time occurrence, and we we both saw. If it had just been one of us, it would be different. But you know, having both seen it, and you know, everybody just saying, " No, there's only been one." We're just wondering, you know, maybe maybe a coast to coast listener has had the same experience.
+Yeah, this nothing ever you know happened to us like that before. This was just a one-time occurrence, and we we both saw. If it had just been one of us, it would be different. But you know, having both seen it, and you know, everybody just saying, "No, there's only been one." We're just wondering, you know, maybe maybe a coast to coast listener has had the same experience.
 
 [02:05:06] Art Bell:  
 Oh, that you can depend on. Thank you very much.
@@ -2052,7 +2052,7 @@ And I'm very pleased to be speaking with you because I didn't think I was going 
 I guess.
 
 [02:05:32] Caller 24 (Sean):  
-It was about, I guess, around three years ago, late September, early October of 2000. I was visiting my father in Louisville, Kentucky. It was during a time where my grandfather had had passed away, and I was I was in Ohio for his funeral, and then I decided to you know travel down to see my father. Well, while I was at my father's house one evening, my father was at work, and I was at the house with my brother and stepmother, which they had went out that evening to go run a couple of errands, and then they came back around a half hour later. My brother Derek had told me that on their way out, he had seen this strange object in the sky, not far from where my dad's house was, a little piece out in the neighborhood. And I asked him, " Well, was this object still in the sky when they came back home?" And he said, " Yeah." So we we kind of estimated that it was at least there for a half an hour. So he and I took the notion to walk down through the neighborhood to you know maybe see if this thing was still there.
+It was about, I guess, around three years ago, late September, early October of 2000. I was visiting my father in Louisville, Kentucky. It was during a time where my grandfather had had passed away, and I was I was in Ohio for his funeral, and then I decided to you know travel down to see my father. Well, while I was at my father's house one evening, my father was at work, and I was at the house with my brother and stepmother, which they had went out that evening to go run a couple of errands, and then they came back around a half hour later. My brother Derek had told me that on their way out, he had seen this strange object in the sky, not far from where my dad's house was, a little piece out in the neighborhood. And I asked him, "Well, was this object still in the sky when they came back home?" And he said, "Yeah." So we we kind of estimated that it was at least there for a half an hour. So he and I took the notion to walk down through the neighborhood to you know maybe see if this thing was still there.
 
 [02:06:36] Art Bell:  
 On on that note, hold it right there. Can you afford to hold on?

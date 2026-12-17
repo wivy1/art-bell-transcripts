@@ -264,7 +264,7 @@ I know, my friend. What I'm trying to get at is, I studied geology and paleontol
 And what was that interesting thing? A direct correlation between the amount of sun they get and
 
 [00:50:23] Caller 1:  
-There was more heat. They had more water. They grew bigger. They grew faster. And this stuff that Mister, what's his name, A. G. Gore is running around saying, " Well, it's because of our SUVs that's causing almost global warming." No, no, no, no, no, no, no. It's not that. It's all the garbage in the universe that's being funneled into the big stove, which is called the sun.
+There was more heat. They had more water. They grew bigger. They grew faster. And this stuff that Mister, what's his name, A. G. Gore is running around saying, "Well, it's because of our SUVs that's causing almost global warming." No, no, no, no, no, no, no. It's not that. It's all the garbage in the universe that's being funneled into the big stove, which is called the sun.
 
 [00:50:57] Art Bell:  
 I see. All right. So this gentleman feels that the sun, like a wood stove, continually gobbling comets and other planetary debris, like a wood stove, is getting hotter and causing global warming. Well, that's a new one on me. But one never knows, I suppose. Let's go to the first time caller line and say in Beaver Falls, Pennsylvania. Ron, you're on the air.
@@ -360,7 +360,7 @@ You could have Coast to Coast Most Wanted and have people call in. But you know,
 It is so unprofessional.
 
 [00:58:47] Caller 4 (John):  
-Yes, and you could write a book. With the first time I heard Art Bell, you know, everybody has their own story. You know, the first time I heard you was probably in 1998, and somebody had called in and said the Mormons were aliens. And the thing I heard when I was going through the radio, he said, " Oh no, not the Mormons too," and that caught me from that line.
+Yes, and you could write a book. With the first time I heard Art Bell, you know, everybody has their own story. You know, the first time I heard you was probably in 1998, and somebody had called in and said the Mormons were aliens. And the thing I heard when I was going through the radio, he said, "Oh no, not the Mormons too," and that caught me from that line.
 
 [00:59:07] Art Bell:  
 Well, they may be aliens.
@@ -375,7 +375,7 @@ It's interesting you should mention that. We're at the tail end here of the rain
 Didn't get that weather in Nevada, did you? The typhoon, earthquake.
 
 [00:59:39] Art Bell:  
-Oh yes, we. No, well, we've got plenty of lightning storms. No typhoons. The typhoon. Oh man, was that scary? Okay, sir. Thank you very much, and you have a good night. So that's west of the Rockies. Yes, the typhoon was quite an affair. If you can imagine, it was almost like a horror movie. The windows that we have, and they are particularly well-made, thick, typhoon-proof windows, and they were bending in, kind of like in a horror show. I almost felt like, and for a moment, I did. I actually went up to the window and put my hand on it and pushed the other way. And in about ten seconds, I decided, boy, is this stupid? Because if this window shatters, I'm going to be in little pieces. From Manila in the Philippines, I'm Art Bell. Here I am, indeed. Robert in Port Orchard, Washington, says, " Hey, Art, why no webcam picture?" There is a webcam. Would somebody confirm that for me, please? Up at the top of the website, and not the normal place. Because it'll pop up in the normal place tomorrow night, but tonight, because I'm filling in for George, it's up at the top of the website, very top. So please let me know it is there. He says not. He goes on. If I were invisible, I'd head for the White House first, then set my sights toward Jodie Foster's hot tub. More in a moment. Well, all right. I'm getting some confirmation that indeed the webcam photograph is being seen. On the fourth wild card line, John in Long Island, New York. You're on the air.
+Oh yes, we. No, well, we've got plenty of lightning storms. No typhoons. The typhoon. Oh man, was that scary? Okay, sir. Thank you very much, and you have a good night. So that's west of the Rockies. Yes, the typhoon was quite an affair. If you can imagine, it was almost like a horror movie. The windows that we have, and they are particularly well-made, thick, typhoon-proof windows, and they were bending in, kind of like in a horror show. I almost felt like, and for a moment, I did. I actually went up to the window and put my hand on it and pushed the other way. And in about ten seconds, I decided, boy, is this stupid? Because if this window shatters, I'm going to be in little pieces. From Manila in the Philippines, I'm Art Bell. Here I am, indeed. Robert in Port Orchard, Washington, says, "Hey, Art, why no webcam picture?" There is a webcam. Would somebody confirm that for me, please? Up at the top of the website, and not the normal place. Because it'll pop up in the normal place tomorrow night, but tonight, because I'm filling in for George, it's up at the top of the website, very top. So please let me know it is there. He says not. He goes on. If I were invisible, I'd head for the White House first, then set my sights toward Jodie Foster's hot tub. More in a moment. Well, all right. I'm getting some confirmation that indeed the webcam photograph is being seen. On the fourth wild card line, John in Long Island, New York. You're on the air.
 
 [01:01:34] Caller 5 (John):  
 Hi, Art. How are you? Just a couple of comments. First of all, being invisible, I'd have to hit the Playboy Mansion. You have to do that.
@@ -552,7 +552,7 @@ Okay, Art, my great grandfather came to Los Angeles in 1866, and in 1882 he buil
 Of course, I've been there. Yes,
 
 [01:13:18] Caller 9 (Tony):  
-I still own the building. It's a National Historic Landmark building, and with my 17-year, we'll put it mildly, very rocky marriage, I've lived in the upstairs of this building for 11 years, which used to be a dance hall. For years, Art, and I'm a retired police officer now. As a matter of fact, for years, people have said, " Aren't you afraid of being in that haunted building?" That I, yeah, blow it. I'm not listening to you. There's no haunting. It's you know, if it was, it would be my family. Let me cut to the chase. I had a tenant downstairs that was there with a video store for 16 years, and they had the largest collection of adult Asian videos in the city of L.A. Now, before every caller now starts calling in and jumping on me, oh, the policeman selling porn. I'm the landlord. Okay, what they do, it's legal. It's on them, not on me. And the kids that worked there were actually like these Japanese national, like rock and roller kids, and I truly believe that they were on drugs. And anyway, I'm. They used to say the same thing as the building haunted. That I, you know, was like, okay, yeah, I don't want to hear it. I evict them. The guy goes. The guy that owned it goes bad. I evict him. He runs back to Japan. Everything else, I'm stuck with all this porn. I start cleaning the place up. I'm sitting there, five, six o'clock in the morning, cleaning it out. Some girl in the community says, " Let's just sell it a dollar a video." So I start selling it.
+I still own the building. It's a National Historic Landmark building, and with my 17-year, we'll put it mildly, very rocky marriage, I've lived in the upstairs of this building for 11 years, which used to be a dance hall. For years, Art, and I'm a retired police officer now. As a matter of fact, for years, people have said, "Aren't you afraid of being in that haunted building?" That I, yeah, blow it. I'm not listening to you. There's no haunting. It's you know, if it was, it would be my family. Let me cut to the chase. I had a tenant downstairs that was there with a video store for 16 years, and they had the largest collection of adult Asian videos in the city of L.A. Now, before every caller now starts calling in and jumping on me, oh, the policeman selling porn. I'm the landlord. Okay, what they do, it's legal. It's on them, not on me. And the kids that worked there were actually like these Japanese national, like rock and roller kids, and I truly believe that they were on drugs. And anyway, I'm. They used to say the same thing as the building haunted. That I, you know, was like, okay, yeah, I don't want to hear it. I evict them. The guy goes. The guy that owned it goes bad. I evict him. He runs back to Japan. Everything else, I'm stuck with all this porn. I start cleaning the place up. I'm sitting there, five, six o'clock in the morning, cleaning it out. Some girl in the community says, "Let's just sell it a dollar a video." So I start selling it.
 
 [01:14:46] Art Bell:  
 Oh.
@@ -644,7 +644,7 @@ Of course, of course,
 An evil smile.
 
 [01:22:15] J.C.:  
-That's exactly how the devil operates. He smiles at you. He says, " Look at all the wonderful, salacious things I have for you to enjoy." I'm your best friend. I'm your buddy. I'm the one who gave you information when God wouldn't give you information. I'm the one that gave you sex and pleasure and pornography and drugs and rock and roll and food and all the things that you can enjoy.
+That's exactly how the devil operates. He smiles at you. He says, "Look at all the wonderful, salacious things I have for you to enjoy." I'm your best friend. I'm your buddy. I'm the one who gave you information when God wouldn't give you information. I'm the one that gave you sex and pleasure and pornography and drugs and rock and roll and food and all the things that you can enjoy.
 
 [01:22:36] Art Bell:  
 Wait a minute, what's wrong with sex?
@@ -1250,7 +1250,7 @@ He's got a forked tongue. He's got a devil lizard tongue that he sits there and 
 The fact is, you know what? Are you part of the answer or part of the problem?
 
 [01:38:44] J.C.:  
-I am the solution to the problem that plagues America. The sin that bubbles up in the streets and the boiling pits of sewage is going to consume all sinners one day forthright when God proclaims victory over the enemy and says, " I cast you down, sinner. I cast you, caller, down, down, down, beneath my feet, get beneath me, Satan! I stomp on you and step on you, and you have no power here."
+I am the solution to the problem that plagues America. The sin that bubbles up in the streets and the boiling pits of sewage is going to consume all sinners one day forthright when God proclaims victory over the enemy and says, "I cast you down, sinner. I cast you, caller, down, down, down, beneath my feet, get beneath me, Satan! I stomp on you and step on you, and you have no power here."
 
 [01:39:08] Art Bell:  
 Otherwise, it's been a great half hour, JC and caller. Thank you both. Yeah, I've got to go.
@@ -1376,7 +1376,7 @@ I've met similar people. He's got a character, personality trait that could fall
 Yes,
 
 [01:45:53] Caller 17 (Rob):  
-Yes, and he's very close. He stayed stuck. I can almost tell you about religion. I don't want to put anybody down, but he's not even willing to believe that there are other planets or the possibility of other existences out there. He would say, " Oh, it's from hell." And let alone invisibility. Ooh, that's too much. It's too much for those minds.
+Yes, and he's very close. He stayed stuck. I can almost tell you about religion. I don't want to put anybody down, but he's not even willing to believe that there are other planets or the possibility of other existences out there. He would say, "Oh, it's from hell." And let alone invisibility. Ooh, that's too much. It's too much for those minds.
 
 [01:46:11] Art Bell:  
 You know, invisibility. I've been thinking it would really turn the world on its tail. I mean, you could never be sure that you were alone. You could never be sure that you had privacy. You could never be sure of anything if invisibility becomes. Maybe there should be a law against it.
@@ -1670,10 +1670,10 @@ Initially, everybody kind of spazed out. Initially, but then the Koreans surpris
 Actually around the world, it's pretty much that way. I expected a much bigger U.S. reaction, but everybody seems like they're going to let it slide.
 
 [02:02:26] Caller 22 (Alan):  
-That's the way you know. Really, it's just like you could not even tell that anything happened over here, you know. And this morning, I'm reading the Korea Herald, and the party in power, the party that's in power right now is the Uri Party, and they're very liberal, very ultra liberal. And they sent an envoy up to North Korea and say, " Well, we have some businesses we're doing with you, and that's not going to change because you guys are actually pretty good guys, you know. We trust you." And I'm reading this, I'm going, " God, Lord, you got to be kidding!"
+That's the way you know. Really, it's just like you could not even tell that anything happened over here, you know. And this morning, I'm reading the Korea Herald, and the party in power, the party that's in power right now is the Uri Party, and they're very liberal, very ultra liberal. And they sent an envoy up to North Korea and say, "Well, we have some businesses we're doing with you, and that's not going to change because you guys are actually pretty good guys, you know. We trust you." And I'm reading this, I'm going, "God, Lord, you got to be kidding!"
 
 [02:02:56] Art Bell:  
-Yeah, I'd have the same reaction. You got to be kidding. I note that today he has said, " I'm sorry," and I thought, you know, when it comes to nuclear detonations, sorry just doesn't get it.
+Yeah, I'd have the same reaction. You got to be kidding. I note that today he has said, "I'm sorry," and I thought, you know, when it comes to nuclear detonations, sorry just doesn't get it.
 
 [02:03:09] Caller 22 (Alan):  
 I think he's sorry that it was a fizzle. That's what I think.
@@ -1973,7 +1973,7 @@ Well, you know, he's already over the edge and paranoid enough right now. So I t
 That's true. That's true. Does it concern you being so close to the area where he's located?
 
 [02:17:23] Art Bell:  
-Well, we're not that close. Listen, I've got to scoot. Thank you very much for the call. But does it concern me? No, because I think that the Philippines would not be a prime target should he decide to use one of those nasty weapons that he has now developed. Philippines would not be a prime target. But I'll tell you, when the earthquake started last night, you know, I thought for just a moment, could it be? From Manila, I'm Art Bell. Top of the day, top of the night, whatever it may be, wherever you are, Della in Bullhead City, Arizona says, " Hey, Art, don't you find it interesting that everybody's invisible priorities concern sex and money?" Not really, Della. After all, I don't think there's a whole lot of difference between the invisible world or what people would do in it versus the visible world. Those are the important things. Gary from Montreal, Quebec, echoes what many of you have said regarding hats and shadow people. He says, " I believe that shadow people are always seen in hats. It's because, well, it's because many people have signs in their windows that say ' big discount on hats for shadow people.'" I've read the wrong one. No, most are saying that it's a time slip, and people from all 1700 through perhaps the 1960s wore hats, and we are seeing a time slip. Let's go all the way to London, England, and say hello there, Deborah. You're on the air.
+Well, we're not that close. Listen, I've got to scoot. Thank you very much for the call. But does it concern me? No, because I think that the Philippines would not be a prime target should he decide to use one of those nasty weapons that he has now developed. Philippines would not be a prime target. But I'll tell you, when the earthquake started last night, you know, I thought for just a moment, could it be? From Manila, I'm Art Bell. Top of the day, top of the night, whatever it may be, wherever you are, Della in Bullhead City, Arizona says, "Hey, Art, don't you find it interesting that everybody's invisible priorities concern sex and money?" Not really, Della. After all, I don't think there's a whole lot of difference between the invisible world or what people would do in it versus the visible world. Those are the important things. Gary from Montreal, Quebec, echoes what many of you have said regarding hats and shadow people. He says, "I believe that shadow people are always seen in hats. It's because, well, it's because many people have signs in their windows that say ' big discount on hats for shadow people.'" I've read the wrong one. No, most are saying that it's a time slip, and people from all 1700 through perhaps the 1960s wore hats, and we are seeing a time slip. Let's go all the way to London, England, and say hello there, Deborah. You're on the air.
 
 [02:19:29] Caller 27 (Deborah):  
 Good morning, Art. Well, yeah, I just want to say thank you. Because of my childhood and the story I'm about to tell you, you present a forum that feeds my curiosity, interest, and wonder.
@@ -2114,7 +2114,7 @@ Hello, Art.
 Hello.
 
 [02:33:09] Caller 30 (Beatrice):  
-Hello. If I were invisible, I would first spy on the Illuminati and Black Ops to see what they're up to, and then second thing I would do is I would follow and scare JC whenever he's about to do something wrong or tell somebody off. I'd say out of nowhere, " Do you really want to do that?" or " Shame on you."
+Hello. If I were invisible, I would first spy on the Illuminati and Black Ops to see what they're up to, and then second thing I would do is I would follow and scare JC whenever he's about to do something wrong or tell somebody off. I'd say out of nowhere, "Do you really want to do that?" or " Shame on you."
 
 [02:33:33] Art Bell:  
 You know, in just the voice that you have right now, dear. All you'd have to do here's what you do. You'd find JC, which wouldn't be that hard. In fact, I'd help you if I could, and you would take several pieces of Tupperware and simply float them around the room in J.C.'s area. I think that'd do it. He'd just go right off the edge. And that laugh too-that you'd have to bring that laugh.

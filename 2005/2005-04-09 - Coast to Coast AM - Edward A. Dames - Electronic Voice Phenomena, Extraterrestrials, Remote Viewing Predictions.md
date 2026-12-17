@@ -784,7 +784,7 @@ Right. And and even even they even they admit it's the strangest thing they've e
 Right.
 
 [01:16:44] Edward A. Dames:  
-And here's this child. There's the sound of apparently what sounds, of course, appearances can be deceiving, but it sounds like a child's voice. A young child can be heard saying, " Help me! I can't breathe. I couldn't breathe." And then you hear the rest of of of the the recording, which I'm sure many of your listeners listened to.
+And here's this child. There's the sound of apparently what sounds, of course, appearances can be deceiving, but it sounds like a child's voice. A young child can be heard saying, "Help me! I can't breathe. I couldn't breathe." And then you hear the rest of of of the the recording, which I'm sure many of your listeners listened to.
 
 [01:17:01] Art Bell:  
 Oh yes.
@@ -847,7 +847,7 @@ Well, now that just made that all the more disturbing. God, that's awful. All ri
 I think we're hearing. I think what is happening. You've got there's something behind. First of all, we've got an electromagnetic field. Second of all, we've got some aspect of mind behind the electromagnetic field in order to modulate it. Okay, where's the mind though? Where's the information stored? How is it transmitted? What's the connection between the recorder and the center of any? And these these these are really questions that we may or may not be able to answer using remote viewing to establish connectivity because we may be dealing with something like the afterlife or the global mind, and we can't get into the operating system because it's what we use to do our work.
 
 [01:21:04] Art Bell:  
-Hey Ed, here's something that you might want to look at. I've got an eight-page article here, and the title of the article is by Christian Gravel, and it's called " Do Man-Made Electromagnetic Fields Influence Human Consciousness?" And it's a totally fascinating article, and in some way, certainly EMF fields probably do or could conceivably influence consciousness, or the other way around.
+Hey Ed, here's something that you might want to look at. I've got an eight-page article here, and the title of the article is by Christian Gravel, and it's called "Do Man-Made Electromagnetic Fields Influence Human Consciousness?" And it's a totally fascinating article, and in some way, certainly EMF fields probably do or could conceivably influence consciousness, or the other way around.
 
 [01:21:36] Edward A. Dames:  
 Yeah, I was involved in the classified side of that for many, many years. That's one of the hats I wore in terms of science and technology, intelligence officer Nemer, it's called non-ionizing electromagnetic radiation. How do you weaponize that? Well, we reached a point where we could, if you were at a good distance away, we could point a machine at you and modulate it the right way and and and on-off control have you drop a cup of coffee and not know what happened to you. Now, this is non-ionizing radiation, which means that the RF is so low that it doesn't heat up water more than 0.1 degrees, and I won't go into all the technical stuff. But it's not ionizing; it doesn't strip electrons away from from the nuclei of atoms. It isn't powerful, but it's about as powerful as your cell phone. And what I'm saying is that if you if you modulate the RF the right way, just the right way, so that it's in sync with your nervous system, I won't go into any technical details. Out you go. Now you have to turn this back off. You have to turn this off if you use it against a human being because a human won't be able to breathe. Their body, their nervous system won't work. So if you're pointing a weapon, let's say hypothetical weapon, at someone, you can't keep it on without killing them because you're scrambling their nervous
@@ -1327,7 +1327,7 @@ To thirty one
 Thousand miles per hour.
 
 [02:00:12] Edward A. Dames:  
-Right, right. And you know enough, but anyway, so they were they they were called fast walkers and a few other names too. So because people didn't know that name, then the government was not deceiving anybody. It just said, " Oh, here's what we have on UFOs."
+Right, right. And you know enough, but anyway, so they were they they were called fast walkers and a few other names too. So because people didn't know that name, then the government was not deceiving anybody. It just said, "Oh, here's what we have on UFOs."
 
 [02:00:29] Art Bell:  
 So there should be people out there, or have they already done it, submitting freedom of information requests for specific references to fast walkers?
@@ -1378,7 +1378,7 @@ Particularly magnetically, where things enter at these these conjugate points or
 Yes,
 
 [02:02:55] Edward A. Dames:  
-These glowing things that come right down at us, and it's great to hear the scientists say, " Oh my God, they're coming our way!" I turn around and say, " Excuse me, Ron. Did you expect anything else? Oh my God, here they come!" I said, " Yeah, that's why we're here. We expected this, but when this actually happens to some of these people, and when they actually see the very thing they're out in the field to photograph and to measure and record, they need a change of underwear."
+These glowing things that come right down at us, and it's great to hear the scientists say, "Oh my God, they're coming our way!" I turn around and say, "Excuse me, Ron. Did you expect anything else? Oh my God, here they come!" I said, "Yeah, that's why we're here. We expected this, but when this actually happens to some of these people, and when they actually see the very thing they're out in the field to photograph and to measure and record, they need a change of underwear."
 
 [02:03:24] Art Bell:  
 Yeah. Oh yeah. I believe me. I understand. I've had one very close encounter. Thank you very much. And I was in shock for a long, long time. That
@@ -1480,7 +1480,7 @@ Yes,
 Conjunction with them reporting on their own experiences, not Ed Dames, but some very prominent people, that is that is a very different animal, very very different.
 
 [02:08:36] Art Bell:  
-Well, you're right. Of course, it is. It would be at the at the least regarded as a very major incident. Photography, lots of important people to say, " Yeah, I was there. I saw it. It happened."
+Well, you're right. Of course, it is. It would be at the at the least regarded as a very major incident. Photography, lots of important people to say, "Yeah, I was there. I saw it. It happened."
 
 [02:08:48] Edward A. Dames:  
 And if if there are physical things involved here, if for instance, you obtain physical evidence, or you are transported somewhere where man cannot go, and you bring back, if you come back at all, something that cannot be found on this planet.
@@ -1675,7 +1675,7 @@ Good morning.
 Hi.
 
 [02:22:52] Caller 13:  
-Hi. Yes, I was. I've done a lot-not a lot of reading about Tesla, but the electromagnetic theory and time travel, and also through space to other planets. And I just wondered if Ed had read, you know, like the Montauk Project, of course, which is similar to the Philadelphia Experiment, and a book that I think Ed would be very interested in reading called " Flying Saucers Have Landed" by Desmond Leslie and George Adamski, and they go into detail about how the pyramids were lifted, and of course ETs, and they have pictures, and they've actually talked to this guy's talked to a Venusian.
+Hi. Yes, I was. I've done a lot-not a lot of reading about Tesla, but the electromagnetic theory and time travel, and also through space to other planets. And I just wondered if Ed had read, you know, like the Montauk Project, of course, which is similar to the Philadelphia Experiment, and a book that I think Ed would be very interested in reading called "Flying Saucers Have Landed" by Desmond Leslie and George Adamski, and they go into detail about how the pyramids were lifted, and of course ETs, and they have pictures, and they've actually talked to this guy's talked to a Venusian.
 
 [02:23:34] Art Bell:  
 Do you have a Do you have a specific question, sir?
@@ -2019,7 +2019,7 @@ Well, I have one of those, and one morning I heard a voice coming out of it.
 No, that's all right.
 
 [02:46:34] Caller 22:  
-No, it was a human voice. It wasn't a spirit. It was a guy saying, " Can anybody hear me?" It was plugged into the wall.
+No, it was a human voice. It wasn't a spirit. It was a guy saying, "Can anybody hear me?" It was plugged into the wall.
 
 [02:46:40] Art Bell:  
 You're kidding.
@@ -2085,7 +2085,7 @@ May May I just? It's a lot easier. It's very short. It'll take up the same time 
 All right, go go.
 
 [02:49:28] Caller 23:  
-Okay, thank you very much. Hello, Joseph. I'm a Canadian living in Paris, France. Since being illuminated by the book Evolution's End by Joseph Chilton Pearce, I became aware of anomalies that occurred in my dream and semi-dream states. I wish to describe a few of these to you. I'll only describe one. When I was living in the French countryside, specifically in Burgundy, I had a strange dream. I must preface this experience by telling you that we did not have television, only a monitor to view films, and did not have direct access to the news. My wife was in Paris doing a photo shoot, and I was alone in my dream. I was on a ferry crossing from mainland Australia to Hobart, the capital of Tasmania. That alone seems strange in retrospect. As I debarked at the port of Hobart, there was an outdoor cafe. It was very sunny, and there must have been between twenty and thirty people there. I looked into the eyes of several of the clients and felt profoundly the ambiance of the environment. In the next scene, I saw a blood-drenched river filled with broken glass and debris. In the next scene, I was sobbing in the presence of the premier of Tasmania, who was a female. I said, " How could something like this happen here? Why? I don't understand. How is this possible?" I woke up with tears in my eyes. I thought, " What a strange dream." I eventually just let it go as a nightmare. Two days after the dream, my agent at the time, Meyer Hymen, called me from Paris. The first words that literally came out of his mouth were the following: " Did you hear what happened in Australia today?"
+Okay, thank you very much. Hello, Joseph. I'm a Canadian living in Paris, France. Since being illuminated by the book Evolution's End by Joseph Chilton Pearce, I became aware of anomalies that occurred in my dream and semi-dream states. I wish to describe a few of these to you. I'll only describe one. When I was living in the French countryside, specifically in Burgundy, I had a strange dream. I must preface this experience by telling you that we did not have television, only a monitor to view films, and did not have direct access to the news. My wife was in Paris doing a photo shoot, and I was alone in my dream. I was on a ferry crossing from mainland Australia to Hobart, the capital of Tasmania. That alone seems strange in retrospect. As I debarked at the port of Hobart, there was an outdoor cafe. It was very sunny, and there must have been between twenty and thirty people there. I looked into the eyes of several of the clients and felt profoundly the ambiance of the environment. In the next scene, I saw a blood-drenched river filled with broken glass and debris. In the next scene, I was sobbing in the presence of the premier of Tasmania, who was a female. I said, "How could something like this happen here? Why? I don't understand. How is this possible?" I woke up with tears in my eyes. I thought, "What a strange dream." I eventually just let it go as a nightmare. Two days after the dream, my agent at the time, Meyer Hymen, called me from Paris. The first words that literally came out of his mouth were the following: "Did you hear what happened in Australia today?"
 
 [02:50:48] Art Bell:  
 All right. Sorry, we're running out of time.
@@ -2115,13 +2115,13 @@ And I fired Joe from projects that I worked because he insisted on things that w
 So that's a pretty sharp disagreement that that I was not aware of. And I'd like
 
 [02:52:24] Edward A. Dames:  
-To point out his first book, Mind Trek, in the interview in the back of the first edition, he was specifically asked, were you a remote viewer for the U.S. Army? He said, " No, it's in the book." And he also said the U.S. Army did not have a program. On the second edition, when he saw that I did not go to prison, he changed. All of a sudden, he became a remote viewer, and the army did have a program. That is speaking with a forked tongue.
+To point out his first book, Mind Trek, in the interview in the back of the first edition, he was specifically asked, were you a remote viewer for the U.S. Army? He said, "No, it's in the book." And he also said the U.S. Army did not have a program. On the second edition, when he saw that I did not go to prison, he changed. All of a sudden, he became a remote viewer, and the army did have a program. That is speaking with a forked tongue.
 
 [02:52:51] Art Bell:  
 A little disagreement there. First-time caller line. Quick question for Major Ed Dames. Hello.
 
 [02:52:57] Caller 24:  
-Yeah, the quick question. A few years ago, me and some friends were playing with the Ouija board. We asked if there was life after death, and it came up, " Phantoms fill the skies." I kind of put a goosebumps to me, like I'm getting right now, talking about
+Yeah, the quick question. A few years ago, me and some friends were playing with the Ouija board. We asked if there was life after death, and it came up, "Phantoms fill the skies." I kind of put a goosebumps to me, like I'm getting right now, talking about
 
 [02:53:09] Art Bell:  
 It.

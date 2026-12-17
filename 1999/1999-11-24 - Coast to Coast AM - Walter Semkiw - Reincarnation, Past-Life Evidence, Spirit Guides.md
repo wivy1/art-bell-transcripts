@@ -122,7 +122,7 @@ Sit right down here, sir. Have a glass of water. We'll talk to you about it. But
 [unclear: driving me all white. Can I get healed? heal.]
 
 [00:23:35] Art Bell:  
-Well, you all know because of my repetitive use of it that I love this record. It's by a little-known group called the Flirtations, and guess what I got that you can see? I got a letter from the Flirtations. That's right, they're in Great Britain, and they just wrote to me and said, " Hello, Art. First, we'd like to say happy Thanksgiving to you and all your listeners. Secondly, a very, very big thank you for all your support. We've re-recorded 'Nothing But a Heartache,' and we're seriously thinking of releasing it. But we have another song that is cooking, and we'd like to have you have it first. So, if you would like to do an interview with us, we're available anytime. Just let us know." All our love and the three flirtation sisters have signed it, and so I sent a copy along to Keith, and he's posted it up on the website with a picture of the flirtations. A record that sort of came out of nowhere, and that's kind of neat. I get about a million emails like this one, that I'm going to read you. I mean a million. Hi Art, it's from Harry. I don't know where Harry is, but he says, "Hi Art. First, thanks for everything you do so well. Second, please, please, please, please figure out a way we can get a copy of nothing but a heartache by the flirtations. I am haunted, sir. It's your fault, and you have to help me find a cure." Yeah, I know Harry. I really am not sure where you can get a copy of that song right now. I'm sure you can do a search on the web and probably come up with something. But it's about to be re-released. Now, it'll be a new version of the same song, and I wonder if it could ever really be as good. I mean, talk about a dramatic beginning to a record, this thing just absolutely rocks. I love that record. All right. Anyway, back to business and your calls in a moment.
+Well, you all know because of my repetitive use of it that I love this record. It's by a little-known group called the Flirtations, and guess what I got that you can see? I got a letter from the Flirtations. That's right, they're in Great Britain, and they just wrote to me and said, "Hello, Art. First, we'd like to say happy Thanksgiving to you and all your listeners. Secondly, a very, very big thank you for all your support. We've re-recorded 'Nothing But a Heartache,' and we're seriously thinking of releasing it. But we have another song that is cooking, and we'd like to have you have it first. So, if you would like to do an interview with us, we're available anytime. Just let us know." All our love and the three flirtation sisters have signed it, and so I sent a copy along to Keith, and he's posted it up on the website with a picture of the flirtations. A record that sort of came out of nowhere, and that's kind of neat. I get about a million emails like this one, that I'm going to read you. I mean a million. Hi Art, it's from Harry. I don't know where Harry is, but he says, "Hi Art. First, thanks for everything you do so well. Second, please, please, please, please figure out a way we can get a copy of nothing but a heartache by the flirtations. I am haunted, sir. It's your fault, and you have to help me find a cure." Yeah, I know Harry. I really am not sure where you can get a copy of that song right now. I'm sure you can do a search on the web and probably come up with something. But it's about to be re-released. Now, it'll be a new version of the same song, and I wonder if it could ever really be as good. I mean, talk about a dramatic beginning to a record, this thing just absolutely rocks. I love that record. All right. Anyway, back to business and your calls in a moment.
 
 [00:27:59] Art Bell:  
 You really got to wonder what's going to happen January 1st. I mean, are you going to walk out and find that your computer is a melted mass of plastic and prior electronic parts, sort of sitting there in a congealed mess on the floor? No. Are there going to be a lot of crashes? I'm beginning to think so. You know, this hospital thing and a lot of other things are kind of hints that something's coming. Hey, how many of you saw the Y2K movie? We interview you recall we interviewed the director of that movie for NBC, and it was kind of interesting. See of it ahead of time. I wonder what you thought of the. I kind of like the ending, the revised ending. I might add. I hope that it all works out as well, save for the revised ending, as it otherwise did in the motion picture. West of the Rockies, you're on the air, huh?
@@ -309,7 +309,7 @@ Wait a minute. Hold on. I always have to correct that. All right, now it's bette
 I just wanted to comment on the EgyptAir disaster. It's quite interesting how the how the bureaucrats suddenly jumped to the sense of or complained about people who are making comments about you know speculation as to what happened. But
 
 [00:32:27] Art Bell:  
-Well, what happened, sir, is that our State Department all of a sudden said, " Oh my God, relations with the Egyptians are tanking. We can't let this happen. End of speculation. We're not going to talk about the relief pilot anymore. That's just speculation." And that all happened because of severe political pressure from the Egyptian government. And there's a lot of sensitive things going on over there in the Middle East, as you know. And we don't we don't want to antagonize the Egyptians, so so we're soft pedaling everything.
+Well, what happened, sir, is that our State Department all of a sudden said, "Oh my God, relations with the Egyptians are tanking. We can't let this happen. End of speculation. We're not going to talk about the relief pilot anymore. That's just speculation." And that all happened because of severe political pressure from the Egyptian government. And there's a lot of sensitive things going on over there in the Middle East, as you know. And we don't we don't want to antagonize the Egyptians, so so we're soft pedaling everything.
 
 [00:33:01] Caller 4 (Eric):  
 But when I read that book about that free fall, about that the jet, the seven six seven that made a landing without any power.
@@ -375,7 +375,7 @@ Must have been the damnedest sight anybody ever saw. It
 Sure must have been, yeah. And actually, what they did was they repaired the aircraft, loaded it up with fuel, and it just flew away and took off. Yep, I know it's an amazing,
 
 [00:34:52] Art Bell:  
-Amazing story. And when I first heard it, like a lot of other things, I went, " Oh, give me a break! Yeah, can't be true."
+Amazing story. And when I first heard it, like a lot of other things, I went, "Oh, give me a break! Yeah, can't be true."
 
 [00:34:59] Caller 4 (Eric):  
 Oh, I remember the day when it happened.
@@ -680,7 +680,7 @@ Right, and you know, and again, it's not that I believe in reincarnation. I know
 Well, what launched you on this quest for the proof you say you have? Why did you become interested?
 
 [00:55:49] Walter Semkiw:  
-Well, it sort of happened to me. I didn't consciously say I wanted to find proof of reincarnation. What happened was back in 1984, I was doing my residency in occupational medicine, and a friend of mine said that she had seen this medium who was supposed to channel your guides through and your spiritual guides talk to you. Well, this sounded a little strange to me, but you know, it sounded interesting, and it only cost fifty dollars, and I thought, " What the hell? I'll give it a try." And and so I went to the medium, and the medium started to channel my guides. And when the medium channeled the guides, the voice of the medium changed drastically. You know, it was like a totally different entity. And they basically, you know, told me about my family life and what I'd be doing in the future. And in terms of my personal life, they were very, very accurate. You know, about my family and the issues that that were present. And then they told me about this lifetime that I had in Colonial America, and I wasn't really expecting this. This was not really billed as a past life reading or anything. It kind of came out of the blue, and they told me that I was this particular person in Colonial America, and that if I went back and researched this person, I would see myself. Well, I didn't know what to make of it.
+Well, it sort of happened to me. I didn't consciously say I wanted to find proof of reincarnation. What happened was back in 1984, I was doing my residency in occupational medicine, and a friend of mine said that she had seen this medium who was supposed to channel your guides through and your spiritual guides talk to you. Well, this sounded a little strange to me, but you know, it sounded interesting, and it only cost fifty dollars, and I thought, "What the hell? I'll give it a try." And and so I went to the medium, and the medium started to channel my guides. And when the medium channeled the guides, the voice of the medium changed drastically. You know, it was like a totally different entity. And they basically, you know, told me about my family life and what I'd be doing in the future. And in terms of my personal life, they were very, very accurate. You know, about my family and the issues that that were present. And then they told me about this lifetime that I had in Colonial America, and I wasn't really expecting this. This was not really billed as a past life reading or anything. It kind of came out of the blue, and they told me that I was this particular person in Colonial America, and that if I went back and researched this person, I would see myself. Well, I didn't know what to make of it.
 
 [00:57:12] Art Bell:  
 So, in other words, they gave you a name and everything. A
@@ -855,7 +855,7 @@ That's right. And
 And I think basically that's that's the whole process of of incarnating into Earth in a nutshell.
 
 [01:16:05] Art Bell:  
-I know, but where is the progression? That's what is missing for me in in the concept of reincarnation. In other words, we still have to begin as babies without an ego, without spirituality specifically, and we progress. We get an ego. We begin to mellow as we age. We become more spiritual until the end, when our ego sort of leaves, and we tend to take earthly possessions and say, " The hell with this! Who needs them?"
+I know, but where is the progression? That's what is missing for me in in the concept of reincarnation. In other words, we still have to begin as babies without an ego, without spirituality specifically, and we progress. We get an ego. We begin to mellow as we age. We become more spiritual until the end, when our ego sort of leaves, and we tend to take earthly possessions and say, "The hell with this! Who needs them?"
 
 [01:16:35] Walter Semkiw:  
 Well, there definitely is a progression, and people. One thing that's also very obvious to me in doing this research, past life research, is people bring in their their level of spiritual progression from before. And the reason that I'm talking you to you today, and the reason that I've done all this research and and and have pursued it, is because I worked on all this stuff before, and I brought it with me. And I remember in another life.
@@ -881,7 +881,7 @@ No, but see the the whole beauty of it is we still have free will, and that's th
 As kind of a simple example, I mean, everybody knows the Ten Commandments, and if everybody followed the Ten Commandments, it would be a pretty nice world. But but many people
 
 [01:18:55] Art Bell:  
-Don't. I'm laughing because one night I did a survey of my audience. I don't think it's ever been done on radio before, and I asked people to call in and say, " Tell me how many of the Ten Commandments they have broken." And some people went away and reviewed the Ten Commandments, not recalling them all. But the average at the end of the day, and I had a few tens, by the way, but the average was about six at the end of the day.
+Don't. I'm laughing because one night I did a survey of my audience. I don't think it's ever been done on radio before, and I asked people to call in and say, "Tell me how many of the Ten Commandments they have broken." And some people went away and reviewed the Ten Commandments, not recalling them all. But the average at the end of the day, and I had a few tens, by the way, but the average was about six at the end of the day.
 
 [01:19:21] Walter Semkiw:  
 No, well, it's basically Earth life. We demonstrate who we are through our free will and actions, but we we still have a predetermined itinerary or life path that takes us into the karmic scenarios that we need to go into. But but once we're there, we still have free will on how we behave, and we can make the same mistakes or we can learn,
@@ -911,7 +911,7 @@ Right.
 Well, when she got remarried and they said that she was very happy, I just had a hunch that I betcha it was the first husband from the past life who died, and then you know they got married.
 
 [01:22:49] Walter Semkiw:  
-That she had found. I said, " Please get me a picture of this guy."
+That she had found. I said, "Please get me a picture of this guy."
 
 [01:22:53] Art Bell:  
 So, in other words, you're really talking about soulmates here.
@@ -989,7 +989,7 @@ Doctor, do you think love is the strongest force in the universe?
 I guess I would agree with that.
 
 [01:32:41] Art Bell:  
-When you watched that movie, let let us talk about that for a moment. What dreams may come with Robin Williams? God, what a movie! there was a momentary-I don't know if you caught it-there was one reference to God, short, sweet, and almost went by. If you blinked, you missed it. I think at one point Robin Williams said something about God, and the answer by the guide was, " He's up there." That was it. In the whole movie, that was the only reference to God. And the storyline, of course, is Robin Williams follows or tries to follow his wife into hell. She commits suicide, and she has, in effect, condemned herself to hell. Do you believe there's a when we pass away? Is there a kind of a staging area for souls? Is is there a traditional heaven? Is there a traditional Hell, or do we have all that messed up?
+When you watched that movie, let let us talk about that for a moment. What dreams may come with Robin Williams? God, what a movie! there was a momentary-I don't know if you caught it-there was one reference to God, short, sweet, and almost went by. If you blinked, you missed it. I think at one point Robin Williams said something about God, and the answer by the guide was, "He's up there." That was it. In the whole movie, that was the only reference to God. And the storyline, of course, is Robin Williams follows or tries to follow his wife into hell. She commits suicide, and she has, in effect, condemned herself to hell. Do you believe there's a when we pass away? Is there a kind of a staging area for souls? Is is there a traditional heaven? Is there a traditional Hell, or do we have all that messed up?
 
 [01:33:47] Walter Semkiw:  
 Well, first of all, I don't, I don't really want to comment on that because I don't really know. You know, one thing I really want to be clear about is what I have evidence of and what I know from evidence.
@@ -1156,7 +1156,7 @@ Yeah. Well, let me read you a few phrases. I mean, for first of all, the ancient
 Sure.
 
 [01:43:30] Walter Semkiw:  
-And then Jesus's disciples believed in reincarnation, and and in the New Testament there's a there's a passage where Jesus says, " Who do men say I am?" And the disciples reply, " Some say that thou art John the Baptist, some Elias, others Jeremiah, or one of the prophets." So the disciples were trying to figure out who Jesus was. You know, he must have been one of the prophets before. You know, who is this guy? And Herod, who's the one who had John the Baptist beheaded, he also was trying to figure out who Jesus was. And then there's another passage where it says, " The scribes say Elias must come first," and then Jesus replies that Elias is come already, and they knew him not. And the disciples understood that he spake unto him of John the Baptist. And then he goes on, among them that were born of women, there hath not not risen a greater than John the Baptist. And if ye will receive it, this is Elias. He that has ears to hear, let him hear.
+And then Jesus's disciples believed in reincarnation, and and in the New Testament there's a there's a passage where Jesus says, "Who do men say I am?" And the disciples reply, "Some say that thou art John the Baptist, some Elias, others Jeremiah, or one of the prophets." So the disciples were trying to figure out who Jesus was. You know, he must have been one of the prophets before. You know, who is this guy? And Herod, who's the one who had John the Baptist beheaded, he also was trying to figure out who Jesus was. And then there's another passage where it says, "The scribes say Elias must come first," and then Jesus replies that Elias is come already, and they knew him not. And the disciples understood that he spake unto him of John the Baptist. And then he goes on, among them that were born of women, there hath not not risen a greater than John the Baptist. And if ye will receive it, this is Elias. He that has ears to hear, let him hear.
 
 [01:44:34] Art Bell:  
 All right, but for for all of that.
@@ -1596,7 +1596,7 @@ First of all, I am an avid listener of you. I've been listening to you for over 
 Thank you.
 
 [02:18:43] Caller 7 (Daryl):  
-And but this is the first time I've called in. I'm at home right now, so I've had the chance, and I've been listening to you tonight. And I have a question for the doctor. Of course, the good book, and I'm not going to quote it, but Elijah was taken up in a whirlwind, and in Malachi, the book of Malachi, it says, " In the last days, before the great day of shaking, that he will send him to us again for the great day of reckoning." And I somehow seem to believe these days are coming upon us. So that would be a reincarnation, would it not?
+And but this is the first time I've called in. I'm at home right now, so I've had the chance, and I've been listening to you tonight. And I have a question for the doctor. Of course, the good book, and I'm not going to quote it, but Elijah was taken up in a whirlwind, and in Malachi, the book of Malachi, it says, "In the last days, before the great day of shaking, that he will send him to us again for the great day of reckoning." And I somehow seem to believe these days are coming upon us. So that would be a reincarnation, would it not?
 
 [02:19:20] Art Bell:  
 Well, if you if you if you've been listening to the good doctor throughout the night and you follow reincarnation, reckoning is more or less an ongoing process, okay, as opposed to a single, sudden, event. What do you have to say about that, doctor? In other words, isn't isn't reincarnation sort of an ongoing,
@@ -1635,7 +1635,7 @@ Yeah. This was on the pier in Redondo Beach. I was at a restaurant about 12 year
 I, sir, how did you handle that?
 
 [02:21:36] Caller 8 (Robert):  
-I didn't quite know what to think about it. I just said, " Excuse me, miss. I have to go."
+I didn't quite know what to think about it. I just said, "Excuse me, miss. I have to go."
 
 [02:21:43] Walter Semkiw:  
 And so what happened after that?
@@ -2154,7 +2154,7 @@ Okay. And apparently, their lifespan, if they have an end to it, is much longer 
 Right.
 
 [02:46:44] Caller 17 (Greg):  
-So, what does stop a demon from dwelling within somebody's body and and faithfully chronicling every moment of their life, and then eventually that person dies, that demon moves on and eventually inhabits another body, and and impresses all the memories and thoughts and impressions upon that second person, where they believe that they're they've lived before. You know, the first lie that Satan told to mankind through Eve was, " You shall not surely die." and that and that takes all the weight out of the resurrection. If if we just keep living on and on and on, so we're like cassette recorders.
+So, what does stop a demon from dwelling within somebody's body and and faithfully chronicling every moment of their life, and then eventually that person dies, that demon moves on and eventually inhabits another body, and and impresses all the memories and thoughts and impressions upon that second person, where they believe that they're they've lived before. You know, the first lie that Satan told to mankind through Eve was, "You shall not surely die." and that and that takes all the weight out of the resurrection. If if we just keep living on and on and on, so we're like cassette recorders.
 
 [02:47:25] Art Bell:  
 Yeah, I can't deny it's eminently possible.

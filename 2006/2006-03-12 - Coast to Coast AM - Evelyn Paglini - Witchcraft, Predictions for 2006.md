@@ -47,7 +47,7 @@ Oh man, it's a blast. Do you maybe you've got some thoughts since you know you'r
 I'm not exactly sure. What did it for me was contesting. I'm very active in contesting now because it's a lot of fun just to work stations really fast. But yeah, the internet has taken some of it away, but I think a lot of it actually helps because we're able to schedule things and I can meet friends on the air, stuff like that.
 
 [00:10:28] Art Bell:  
-Oh well, the internet and ham radio have meshed big time, no question about it. But it seems like young people use it, and they look at ham radio and they say, " Well, why? You know, I can I can send email to the other side of the world in a flash. Why use radio?"
+Oh well, the internet and ham radio have meshed big time, no question about it. But it seems like young people use it, and they look at ham radio and they say, "Well, why? You know, I can I can send email to the other side of the world in a flash. Why use radio?"
 
 [00:10:43] Caller 1 (Michael):  
 Yeah, well, there is a certain magic, you know, just putting up a wire in the trees and talking to a country that most people in the United States haven't even heard of.
@@ -368,7 +368,7 @@ Yeah.
 Yeah, and then talking with people all around the world seems to be a real big attraction for youth, and then you know people of all ages.
 
 [00:23:15] Art Bell:  
-Well, the the problem again is that you know people, young people, will say, " Well, I can do that on my computer," and somehow we've got to we've got to ingrain in today's young people how much fun the magic is of of being able to do it through the air with, as the caller said a little while ago, nothing more than a wire up in the tree. It's magic. Radio is magic. It's always been magic. And I I should go on to add this that my entry into amateur radio guided my entire life. It got me jobs. You know, amateur radio is a fraternity in which other members frequently help each other out. It's like a secret society. We don't have a special handshake, but we have special numbers we use, and it's all I can tell you is that it shaped my entire life. And then my movement from amateur radio into commercial radio was a natural. You know, I entered in the technical end of things, and I'm still there. And then, of course, this side of the microphone. So it shaped my whole life. That's how much I have to thank amateur radio for. Now, again, today's youth looks at a computer and says, Ah, you know, I can do that with a computer. No, you can't. No, you can't. And in an emergency, that's certainly one appeal. You may have noticed that newspapers and radio stations, when all other communications are down, and believe me, cell phones go down like matchsticks. And when there's an emergency, the hams get through, when nobody else does. East of the Rockies, you're on the air. Hello.
+Well, the the problem again is that you know people, young people, will say, "Well, I can do that on my computer," and somehow we've got to we've got to ingrain in today's young people how much fun the magic is of of being able to do it through the air with, as the caller said a little while ago, nothing more than a wire up in the tree. It's magic. Radio is magic. It's always been magic. And I I should go on to add this that my entry into amateur radio guided my entire life. It got me jobs. You know, amateur radio is a fraternity in which other members frequently help each other out. It's like a secret society. We don't have a special handshake, but we have special numbers we use, and it's all I can tell you is that it shaped my entire life. And then my movement from amateur radio into commercial radio was a natural. You know, I entered in the technical end of things, and I'm still there. And then, of course, this side of the microphone. So it shaped my whole life. That's how much I have to thank amateur radio for. Now, again, today's youth looks at a computer and says, Ah, you know, I can do that with a computer. No, you can't. No, you can't. And in an emergency, that's certainly one appeal. You may have noticed that newspapers and radio stations, when all other communications are down, and believe me, cell phones go down like matchsticks. And when there's an emergency, the hams get through, when nobody else does. East of the Rockies, you're on the air. Hello.
 
 [00:25:00] Caller 7 (Ellen):  
 Hello?
@@ -749,7 +749,7 @@ That is correct, and I don't blame them. They're trying to, because witchcraft h
 Right, and you just will not hear people utter the words that you have just uttered. I mean, they just say it's impossible, and to that you say, " I'm sure, rubbish.
 
 [00:45:45] Evelyn Paglini:  
-Well, there's been too many traditions and cultures out there and practitioners who have proved it otherwise, and have so for thousands of years. So again, the practitioner or the Wiccan that is saying that they only do white is trying to say, " I'm a good person; I won't harm you." But that doesn't mean they can't. They're only saying they won't.
+Well, there's been too many traditions and cultures out there and practitioners who have proved it otherwise, and have so for thousands of years. So again, the practitioner or the Wiccan that is saying that they only do white is trying to say, "I'm a good person; I won't harm you." But that doesn't mean they can't. They're only saying they won't.
 
 [00:46:10] Art Bell:  
 Do you think that a Wiccan would agree with that?
@@ -785,7 +785,7 @@ Because I do an awful lot of altar work. I call upon the assistance of the eleme
 Oh, really?
 
 [00:47:58] Evelyn Paglini:  
-And it seems that Mother Nature has called upon the elements to do a cleansing on the Earth, and so I'm going to say to this audience, get prepared because what is going to be happening in the coming years, your book, " The Coming Global Superstorm," is going to see utter reality.
+And it seems that Mother Nature has called upon the elements to do a cleansing on the Earth, and so I'm going to say to this audience, get prepared because what is going to be happening in the coming years, your book, "The Coming Global Superstorm," is going to see utter reality.
 
 [00:48:25] Art Bell:  
 I've seen too much of it already. What are the elements? Can you name off the elements?
@@ -905,7 +905,7 @@ Major fires will be in California, Arizona, and even parts of the Midwest. We ar
 And and how do you get that with you know the amount of moisture?
 
 [00:59:53] Evelyn Paglini:  
-That's what I want to know. But that's what I'm seeing. I looked at all of the flooding and all of the. damage that is going to be caused by it, and I could not understand why, in the heat of summer, July, August, and again in October, November, these fires were breaking out in all these different states. And I went, " This has got to be something I've not seen before."
+That's what I want to know. But that's what I'm seeing. I looked at all of the flooding and all of the. damage that is going to be caused by it, and I could not understand why, in the heat of summer, July, August, and again in October, November, these fires were breaking out in all these different states. And I went, "This has got to be something I've not seen before."
 
 [01:00:18] Art Bell:  
 Oh, that's really weird. And
@@ -1346,7 +1346,7 @@ Yeah.
 And if they had done that to innocent victims, then that is the recourse.
 
 [01:19:52] Art Bell:  
-Maybe if they just said, " Hey, I'm a Wiccan. I just don't do anything but good, and nothing but good can actually be done," they wouldn't have been burned.
+Maybe if they just said, "Hey, I'm a Wiccan. I just don't do anything but good, and nothing but good can actually be done," they wouldn't have been burned.
 
 [01:20:00] Evelyn Paglini:  
 That's a possibility, but it is not a truism.
@@ -1442,7 +1442,7 @@ My God!
 Art, when you deal in magic, you gain knowledge and power, and power can corrupt. If you are not in balance, then you are going to be prone to lean toward the dark side because your ego is going to get involved, and you're going to want to manipulate, control, and subjugate, and intimidate.
 
 [01:24:00] Art Bell:  
-All right, let's talk about that. Controlling, for example, I've had a whole string of remote viewers on the air that I've interviewed over the years, and one subject I inevitably get to with them is remote influencing, and that means remotely making somebody do something. And you know what? They all get real quiet, where they say, " Oh no, no, no, that can't be done." Or just a few select will say, " Well, you know what? We've started to experiment with that, and it would appear as though it's possible." And then they won't say very much else about it at all, Evelyn.
+All right, let's talk about that. Controlling, for example, I've had a whole string of remote viewers on the air that I've interviewed over the years, and one subject I inevitably get to with them is remote influencing, and that means remotely making somebody do something. And you know what? They all get real quiet, where they say, "Oh no, no, no, that can't be done." Or just a few select will say, "Well, you know what? We've started to experiment with that, and it would appear as though it's possible." And then they won't say very much else about it at all, Evelyn.
 
 [01:24:38] Evelyn Paglini:  
 Well, that's because it is very dangerous. It has been used for again thousands of years. There is no practitioner out there, no matter the culture or the tradition, that has not been able to use remote influencing. When I open up my altar, when I have an effigy or a representation of an individual, the ritual I am performing is to influence that person to manipulate them in the fashion I desire. Positive,
@@ -1553,7 +1553,7 @@ Yeah, people don't realize that, but of course it's true.
 And that is remote influencing. What do you think they're trying to do?
 
 [01:30:26] Art Bell:  
-Well, all the remote viewers that you talk to, you say, " Hey, do you guys think there's still a program going on?" I mean, they all say, " Hey, Art, it worked," but they also all say, " Oh no, it shut down. It was too embarrassing, or whatever it was the excuse was." You know, so there is no way they wouldn't use it if it worked. If it worked, it's even deeper black than it ever was before, and it's going on in spades.
+Well, all the remote viewers that you talk to, you say, "Hey, do you guys think there's still a program going on?" I mean, they all say, "Hey, Art, it worked," but they also all say, "Oh no, it shut down. It was too embarrassing, or whatever it was the excuse was." You know, so there is no way they wouldn't use it if it worked. If it worked, it's even deeper black than it ever was before, and it's going on in spades.
 
 [01:30:53] Evelyn Paglini:  
 That's right. Covert operations are still in existence in that area.
@@ -1979,7 +1979,7 @@ Well, I would like to know what he has been doing in meditation. In other words,
 Okay. Well, he's gone, so I don't. I don't know. The
 
 [01:54:06] Evelyn Paglini:  
-Most important thing is visualization. To make it as clear and succinct and minute as possible, you will be able to bring into the physical plane of existence what you desire. Art. That's why we say, " What is above, so be it below." There is nothing that man has created that has not first been a thought form.
+Most important thing is visualization. To make it as clear and succinct and minute as possible, you will be able to bring into the physical plane of existence what you desire. Art. That's why we say, "What is above, so be it below." There is nothing that man has created that has not first been a thought form.
 
 [01:54:34] Art Bell:  
 Is that why a lot of people in the clergy thought that the whole meditation thing has got tinges of evil associated with it?
@@ -2039,7 +2039,7 @@ Yeah, and I want to tell you when I see the older one, I just break away from it
 That was because the essence of that spirit was able to do so.
 
 [01:57:27] Art Bell:  
-Maybe this will help some of the audience understand that there's a world going on out there that they don't they don't know about. There are people doing these practices and doing these things, and people go, " Oh, come on, this is so much baloney." But you know, when you get the callers who fully understand, like that lady, about this, you've got to know it's going on whether you support it or believe it or don't. It is going on east of the Rockies. You're on the air with Dr. Evelyn Paglini. Hello.
+Maybe this will help some of the audience understand that there's a world going on out there that they don't they don't know about. There are people doing these practices and doing these things, and people go, "Oh, come on, this is so much baloney." But you know, when you get the callers who fully understand, like that lady, about this, you've got to know it's going on whether you support it or believe it or don't. It is going on east of the Rockies. You're on the air with Dr. Evelyn Paglini. Hello.
 
 [01:58:00] Caller 14:  
 Hello.
@@ -2282,7 +2282,7 @@ It is the deciphering of it that will give you the knowledge of what you should 
 Right. If
 
 [02:06:37] Evelyn Paglini:  
-You want to stop it though, do a cleansing of your environment. Let me suggest rose geranium oil, rosemary oil, or protection oil. If you will put that on the headboard of your bed by drawing a circle using the oil on your index finger, draw about a six or an eight inch circle. Place a cross in the center of that circle using the essential oils I had mentioned. Any one of them, and then out loud and firmly state: " There is no evil or negativity that can cross this barrier." So be it. It is done, and then nothing that is evil or negative will be able to attack you while you are in repose.
+You want to stop it though, do a cleansing of your environment. Let me suggest rose geranium oil, rosemary oil, or protection oil. If you will put that on the headboard of your bed by drawing a circle using the oil on your index finger, draw about a six or an eight inch circle. Place a cross in the center of that circle using the essential oils I had mentioned. Any one of them, and then out loud and firmly state: "There is no evil or negativity that can cross this barrier." So be it. It is done, and then nothing that is evil or negative will be able to attack you while you are in repose.
 
 [02:07:35] Caller 19:  
 Right.

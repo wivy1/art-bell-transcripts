@@ -344,7 +344,7 @@ Be just about right.
 I was doing security, so I was right on stage. I hear you. All right. Anyhow, when you get a chance, pop that photo up there. I, you know, the contrail. I'd be interested since you're kind of talking to William Thomas.
 
 [00:37:45] Art Bell:  
-All right, you got it. Thank you. I hope I'm talking to William Thomas. He was supposed to include his phone number, so I re emailed him and said, " Hey, I remember you were supposed to send me your phone number." And he didn't do that. So if he does, we may have William Thomas on tomorrow night. I know he's got a lot of very shocking new information, which is embargoed until we do that show. West of the Rockies, you're on the air.
+All right, you got it. Thank you. I hope I'm talking to William Thomas. He was supposed to include his phone number, so I re emailed him and said, "Hey, I remember you were supposed to send me your phone number." And he didn't do that. So if he does, we may have William Thomas on tomorrow night. I know he's got a lot of very shocking new information, which is embargoed until we do that show. West of the Rockies, you're on the air.
 
 [00:38:12] Unknown Speaker 5:  
 Hi.
@@ -665,7 +665,7 @@ When did you turn from doing individual readings for people, which I don't do on
 We have been predicting things like earthquakes and different natural events and disasters for a while. We were involved in the Northridge earthquake, which was huge. So ever since then, we've kept an earthquake file. And since we're coming up on the millennium, we thought, well, let's try this. Let's see about doing prophecies for the millennium. And it's amazing the information that we've gotten through. It's pretty pretty interesting. Actually, we were just doing some preparation work for your show a couple days ago, and we got the information in about the Egypt air crash and the exact number of people that would die the very day that it happened. A day, you know, actually the day before the crash. So it was quite amazing. We weren't expecting to pull something in that would happen that.
 
 [00:58:13] Art Bell:  
-Now, how do you document that when you get a big piece of information like that? Obviously, people are going to sit out there and say, " Oh, come on!" They're telling us about that now.
+Now, how do you document that when you get a big piece of information like that? Obviously, people are going to sit out there and say, "Oh, come on!" They're telling us about that now.
 
 [00:58:23] Unknown Speaker 10:  
 Right.
@@ -785,7 +785,7 @@ Yeah, I was going to say that's kind of good and bad. I mean, don't you come out
 Oh, absolutely. That's the word I was going to use, Art. It's very draining, and people don't realize that because we're using all our energy, our psychic energy, to pull in this this higher vibration frequency, which is really about connecting. We're raising our vibration to the point where where we can bring in such a spirit, and it is very, very draining for us.
 
 [01:04:34] Art Bell:  
-What do you say to fundamentalist Christians who would say to you, " You are false prophets. Any prophet that is not accurate 100% of the time-you've heard it a million times, I'm sure-is a false prophet."
+What do you say to fundamentalist Christians who would say to you, "You are false prophets. Any prophet that is not accurate 100% of the time-you've heard it a million times, I'm sure-is a false prophet."
 
 [01:04:47] Unknown Speaker 10:  
 Well, we're not here to convince anyone. I don't think any prophet is 100% accurate. We've been told by three very well-known psychics that we were Nostradamus, and so if you know, I have a tendency to believe that. I do believe that many of his prophecies are still correct. I think his prediction for the end of the world in 3037 is probably the closest prediction of all that have been made.
@@ -1004,7 +1004,7 @@ Yeah.
 You don't tell them?
 
 [01:18:37] Unknown Speaker 10:  
-It depends. Sometimes we feel that it's best not to, because a lot of people just can't handle that kind of thing, and many people say, " Don't tell me, I don't want to know when I'm going to die." Some people actually do say, " I want to know when I'm going to die," and we will do our best to tell them what we're getting.
+It depends. Sometimes we feel that it's best not to, because a lot of people just can't handle that kind of thing, and many people say, "Don't tell me, I don't want to know when I'm going to die." Some people actually do say, "I want to know when I'm going to die," and we will do our best to tell them what we're getting.
 
 [01:18:55] Art Bell:  
 How close can you get?
@@ -1639,7 +1639,7 @@ Actually, the news around here started it again. Really?
 Yeah. Yeah, I don't believe it.
 
 [01:48:36] Caller 18 (Tyrone):  
-Yeah, they started saying, " Well, there's minor tremors and all of this," and talking like there's going to be a major earthquake again. Are they really? Yeah, one, not again, but you know, one coming.
+Yeah, they started saying, "Well, there's minor tremors and all of this," and talking like there's going to be a major earthquake again. Are they really? Yeah, one, not again, but you know, one coming.
 
 [01:48:49] Unknown Speaker 44:  
 I don't. I don't even think there's a major fault there, is there?
@@ -2066,7 +2066,7 @@ Yes,
 Yeah, yeah. Tremendous amount of activity with the school shootings, school violence. There's an assassination attempt in 2004 or six, and again 2017 or 18. A very high likelihood of endangerment to the president, but I don't feel it'll be successful.
 
 [02:05:36] Art Bell:  
-Okay. You know, many times after something like this is said, I get a visit from the Secret Service, and I have to always go back and say, " Look, we were dealing with prophecy, somebody who had visions or whatever," and they go and they check it out and they say, " Thank you very much," but inevitably get them get a visit.
+Okay. You know, many times after something like this is said, I get a visit from the Secret Service, and I have to always go back and say, "Look, we were dealing with prophecy, somebody who had visions or whatever," and they go and they check it out and they say, "Thank you very much," but inevitably get them get a visit.
 
 [02:05:56] Unknown Speaker 67:  
 So they can get you in trouble.
@@ -2590,7 +2590,7 @@ Yeah. It used to be a lot higher, and also along with that, we you now that that
 Gotcha.
 
 [02:27:01] Caller 34 (Ben):  
-Yeah, and so I told this this lady in San Francisco, and she said, " Oh, that sounds like something Ross Perot would come up with." So she she totally discounted it, and I thought, you know, we in Washington came up with it ourselves. It was an initiative, you know, and and it had nothing to do with Ross Perot or some other high roller, you know. We we finally got the the bull by the horns, or something else, you know. And I just don't understand why people have to sit here and go, " Oh, Ross Perot, or Democrat, or Republican, or I mean, hey, we got our stuff together, you know." Sure. And we finally did something right. And and I know, okay, we might have these construction projects on the freeways going over the passes kind of, you know, slowed down, and some things may not get done, and they may not build a Washington State Ferry every year like they have been for the last ten years. But it's not the end of the world. It just isn't.
+Yeah, and so I told this this lady in San Francisco, and she said, "Oh, that sounds like something Ross Perot would come up with." So she she totally discounted it, and I thought, you know, we in Washington came up with it ourselves. It was an initiative, you know, and and it had nothing to do with Ross Perot or some other high roller, you know. We we finally got the the bull by the horns, or something else, you know. And I just don't understand why people have to sit here and go, "Oh, Ross Perot, or Democrat, or Republican, or I mean, hey, we got our stuff together, you know." Sure. And we finally did something right. And and I know, okay, we might have these construction projects on the freeways going over the passes kind of, you know, slowed down, and some things may not get done, and they may not build a Washington State Ferry every year like they have been for the last ten years. But it's not the end of the world. It just isn't.
 
 [02:28:00] Art Bell:  
 I agree.
@@ -2731,7 +2731,7 @@ Yes. I unfortunately do not have internet, and I was wondering if you could tell
 All I can tell you is that there is a big rumor that something is going to fall from the sky. three somethings actually, will fall from the sky on November 7th. But as far as I know, it is only that a rumor. Okay. Does that make sense? Yeah. Yeah. Thanks a lot. All right. You bet. Take care. All right. I I can't emphasize that enough. As far as I know, it's nothing, folks, except a rumor. But it's a strong and persistent one on the internet. Do I really think it will happen? Not sure.
 
 [02:35:42] Art Bell:  
-Ah, good morning, everybody. Well, from Charlotte, North Carolina, Associated Press reports that the FBI is looking into religious extremists and others fearful of Armageddon and or a new world order, who may use millennium the millennium coming as a pretext for unleashing a wave of violence. FBI says we're not overreacting, we're not pushing the panic button, but we would be remiss if the U.S. did not prepare itself for this possibility. I agree. An abridged version titled " Project MEGIDDO" was released on the FBI's website Tuesday. Many extremist individual and groups place some significance on the next millennium, and as such, it will be it will present challenges to law enforcement at many levels, said the report. The significance is based primarily upon either religious beliefs relating to the apocalypse or political beliefs relating to the new world order conspiracy theory. In quotes. So they don't believe that, do you?
+Ah, good morning, everybody. Well, from Charlotte, North Carolina, Associated Press reports that the FBI is looking into religious extremists and others fearful of Armageddon and or a new world order, who may use millennium the millennium coming as a pretext for unleashing a wave of violence. FBI says we're not overreacting, we're not pushing the panic button, but we would be remiss if the U.S. did not prepare itself for this possibility. I agree. An abridged version titled "Project MEGIDDO" was released on the FBI's website Tuesday. Many extremist individual and groups place some significance on the next millennium, and as such, it will be it will present challenges to law enforcement at many levels, said the report. The significance is based primarily upon either religious beliefs relating to the apocalypse or political beliefs relating to the new world order conspiracy theory. In quotes. So they don't believe that, do you?
 
 [02:37:26] Art Bell:  
 I'm sure that the Fat Blaster product is exactly what it says it is, but I like the name Fat Blaster, and it conjures up, to me, a mental picture of the blowing up of that whale in Oregon. Now you may not have seen that; it's a classic, classic piece of video. But a giant whale rolled ashore in Oregon, and the Oregon Highway Department was tasked with doing something with the whale, and they couldn't figure out what to do. So they got a whole bunch of boxes of dynamite, and they put it on. They put the boxes of dynamite under this whale. Threw the plunger. Everybody retreated, and the whale blew up. Oh man, did it blow up! Giant pieces of whale went soaring, thousands of feet, hundreds at least feet into the air. Took a long time to come back down again. When they did, one big piece of the whale crushed a car. People who were around, including news crews, ran for their lives. Whale blubber was coming down in smelly small hunks as well, and it was an utter disaster. So somehow, when I hear Fat Blaster, it calls to mind. Of course, that's not what the product is. On the international line, you're on the air. Hello.
@@ -2902,10 +2902,10 @@ And I was wondering, did you watch Monday Night Football?
 Ah, yes, I did.
 
 [02:44:48] Caller 41 (Brian):  
-Did you happen to catch the commercial where they actually had, they had a guy walk into a supermarket, he ended up stealing a whole bunch of food. It looked like he was stealing. He walks out of the supermarket and all of a sudden a security guy touches him and says, " Sir, you forgot your receipt."
+Did you happen to catch the commercial where they actually had, they had a guy walk into a supermarket, he ended up stealing a whole bunch of food. It looked like he was stealing. He walks out of the supermarket and all of a sudden a security guy touches him and says, "Sir, you forgot your receipt."
 
 [02:45:05] Art Bell:  
-Yeah, I saw it. And the implication was that he had stolen all of this, and the security guy was about to bust him, but instead he just said, " Sir, you forgot your receipt." Now, what that commercial was saying is that it it's not going to. Soon there won't be any checkout. You just walk past the sensors. It records everything. It debits your account. Cashless society. The whole thing, right?
+Yeah, I saw it. And the implication was that he had stolen all of this, and the security guy was about to bust him, but instead he just said, "Sir, you forgot your receipt." Now, what that commercial was saying is that it it's not going to. Soon there won't be any checkout. You just walk past the sensors. It records everything. It debits your account. Cashless society. The whole thing, right?
 
 [02:45:31] Caller 41 (Brian):  
 Yeah, that it
@@ -2953,7 +2953,7 @@ Know? Well, see why if you go and you shop for a bunch of stuff and you walk out
 Well, I'm just saying in Revelation you're not supposed to get the mark. Supposedly the mark of the beast, and it's the mark of the beast, meaning that you can't buy yourself goods unless you have it. I would assume that that's what they're talking about. Where if you walk out of a store, you don't show them a card or anything.
 
 [02:46:48] Art Bell:  
-It was. I admit it was a very interesting commercial. Yes, I saw it. All right, we'll toss that out to the audience. He's right. That's exactly what it was. It showed a fellow just apparently stealing. He wasn't really stealing, even though it kind of looked like he was stealing. And he walked out, and the security guy said, " Sir, you forgot your receipt." When everybody thought he was about to get popped, or. theft, but no, everything had been recorded and debited, and he'd simply forgotten his receipt. So it was sort of sending a message, I guess. West of the Rockies, you're on the air. Hi,
+It was. I admit it was a very interesting commercial. Yes, I saw it. All right, we'll toss that out to the audience. He's right. That's exactly what it was. It showed a fellow just apparently stealing. He wasn't really stealing, even though it kind of looked like he was stealing. And he walked out, and the security guy said, "Sir, you forgot your receipt." When everybody thought he was about to get popped, or. theft, but no, everything had been recorded and debited, and he'd simply forgotten his receipt. So it was sort of sending a message, I guess. West of the Rockies, you're on the air. Hi,
 
 [02:47:30] Caller 42 (Olin):  
 Hi there. This is Olin in Culver City, California.

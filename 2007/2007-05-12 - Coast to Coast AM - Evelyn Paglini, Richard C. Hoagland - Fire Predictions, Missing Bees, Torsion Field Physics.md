@@ -189,13 +189,13 @@ Sure as hell. That's one I didn't even mention. I mean, you have been right and 
 But I don't want to be this right, Art. This is not my forte. Why this has accelerated with me, and why I have this need to talk to you about it? I don't understand. I'm just hoping that whatever warning I'm giving is going to make somebody make a decision that possibly could change their life for the better.
 
 [00:20:24] Art Bell:  
-All right, hold it right there, Evelyn Paglini, Doctor Evelyn Paglini is my guest, and I may take a few calls coming up in the next hour. So everybody, stay right where you are. You're listening to Coast to Coast AM. Well, this is different. Usually, when I have somebody on the air who makes predictions, the computer, which you know allows me to get little instant messages from the audience, is absolutely full of people saying, " Oh, what a fraud! Name one prediction that's come true. Name one thing that you know-" It's full of that kind of thing, right? But now they can't do that, so instead they vent their anger this way. Hey, Art, a scenario for you about the evil witch and her damned predictions. Maybe the evil witch is using her evil ways of magic to try and fulfill her damned predictions, and using you as Coast and Coast, Coast to Coast AM to send her evil prediction thoughts out. If it's worthy of a response, we'll get one in a moment. Well, all right, Evelyn. I don't know if you want to even respond to that, but that's somebody acknowledging, I guess, calling them your damned predictions that you're getting them right, but suggesting that you're using your evil, their words, power, to make them come true.
+All right, hold it right there, Evelyn Paglini, Doctor Evelyn Paglini is my guest, and I may take a few calls coming up in the next hour. So everybody, stay right where you are. You're listening to Coast to Coast AM. Well, this is different. Usually, when I have somebody on the air who makes predictions, the computer, which you know allows me to get little instant messages from the audience, is absolutely full of people saying, "Oh, what a fraud! Name one prediction that's come true. Name one thing that you know-" It's full of that kind of thing, right? But now they can't do that, so instead they vent their anger this way. Hey, Art, a scenario for you about the evil witch and her damned predictions. Maybe the evil witch is using her evil ways of magic to try and fulfill her damned predictions, and using you as Coast and Coast, Coast to Coast AM to send her evil prediction thoughts out. If it's worthy of a response, we'll get one in a moment. Well, all right, Evelyn. I don't know if you want to even respond to that, but that's somebody acknowledging, I guess, calling them your damned predictions that you're getting them right, but suggesting that you're using your evil, their words, power, to make them come true.
 
 [00:21:52] Evelyn Paglini:  
 Well, Art, you and your Coast to Coast audience have known me for ten years, and they know the only thing I have ever tried to do is empower people, to teach them how to tap into their own personal energy and to lift their level of awareness. I cannot believe that anybody would believe that I would cause that kind of devastation and suffering to this nation or around the world.
 
 [00:22:16] Art Bell:  
-But people get upset, Evelyn. They get upset about anybody who makes predictions on this program. Usually, they vent their anger by saying, " See, go ahead, give us one thing that person's." Yeah, but see, you've got them all right, so they can't say that.
+But people get upset, Evelyn. They get upset about anybody who makes predictions on this program. Usually, they vent their anger by saying, "See, go ahead, give us one thing that person's." Yeah, but see, you've got them all right, so they can't say that.
 
 [00:22:30] Evelyn Paglini:  
 I don't want to call them predictions. I want to call them warnings.
@@ -558,7 +558,7 @@ Well, there are desperate people who they really can't handle. Is that old line 
 Right?
 
 [00:42:42] Richard C. Hoagland:  
-And we're dealing in a situation where there's a rising curve of changes in every direction. I mean, you called it. I don't know how you did it. You probably have sources, but you wrote a whole book called " The Quickening," pointing toward exactly what we're looking at now and what we're going to be seeing in a rising curve as we get closer to this nodal point, this date of 2012. And there are times when I'm saying to myself, " How the heck did he know?" Because when you and I started talking about stuff, which was what 10, 15 years ago,
+And we're dealing in a situation where there's a rising curve of changes in every direction. I mean, you called it. I don't know how you did it. You probably have sources, but you wrote a whole book called "The Quickening," pointing toward exactly what we're looking at now and what we're going to be seeing in a rising curve as we get closer to this nodal point, this date of 2012. And there are times when I'm saying to myself, "How the heck did he know?" Because when you and I started talking about stuff, which was what 10, 15 years ago,
 
 [00:43:15] Art Bell:  
 Sure,
@@ -642,7 +642,7 @@ There are six legs sticking up in the air, and that was such an image. I mean, i
 Right.
 
 [00:50:01] Richard C. Hoagland:  
-Now we have gone through previous, I found out, epidemics of bee disasters back in the fifties and the seventies. There were major waves of catastrophic bee die-offs, where the beekeepers would come out and they would find hives full of dead bees, bees stacked around the hives, dying of pesticides and the mites and the parasites that basically attack them. That's not what's going on with this crisis. This is so X-Files. This is so Chris Carter. This is so, if I may use the term, Star Trek. This is like, or someone basically said, " Scotty, beam them up."
+Now we have gone through previous, I found out, epidemics of bee disasters back in the fifties and the seventies. There were major waves of catastrophic bee die-offs, where the beekeepers would come out and they would find hives full of dead bees, bees stacked around the hives, dying of pesticides and the mites and the parasites that basically attack them. That's not what's going on with this crisis. This is so X-Files. This is so Chris Carter. This is so, if I may use the term, Star Trek. This is like, or someone basically said, "Scotty, beam them up."
 
 [00:50:45] Art Bell:  
 Yeah,
@@ -684,7 +684,7 @@ They cannot find their way home.
 That's right.
 
 [00:54:03] Richard C. Hoagland:  
-And what happens is two bees get together and say, " Hey, tell everybody, meet us in the corner of Elm and Central." And they all show up to try to do their normal bee thing, which is very social. You know, bees are incredibly social, and they want to get together. They can't live apart. I mean, one of my musings was, I can imagine this little bee leaving the hive, the worker, going out to do its thing with the flowers and all that, and it can't get back. What does it do? How does it function? And for how long can it live all on its own? Well, if you take, for instance, one commercial carrier that I know had something like 27 million bees disappear in the space of a couple of days. Now that sounds like a lot of bees, right?
+And what happens is two bees get together and say, "Hey, tell everybody, meet us in the corner of Elm and Central." And they all show up to try to do their normal bee thing, which is very social. You know, bees are incredibly social, and they want to get together. They can't live apart. I mean, one of my musings was, I can imagine this little bee leaving the hive, the worker, going out to do its thing with the flowers and all that, and it can't get back. What does it do? How does it function? And for how long can it live all on its own? Well, if you take, for instance, one commercial carrier that I know had something like 27 million bees disappear in the space of a couple of days. Now that sounds like a lot of bees, right?
 
 [00:54:50] Art Bell:  
 Yeah.
@@ -840,7 +840,7 @@ So you go back to what has changed in the environment that the corporate bees ca
 Right.
 
 [01:07:59] Richard C. Hoagland:  
-And that's where the incredible aha, the light bulb went on, and it has to come back to the physics, because I got deeper into this. I started realizing that it was. Remember that line when Clinton was running: " It's the economy, stupid." It's the geometry, stupid. Look at a beehive. Look at a honeycomb. What do you see? A honeycomb is composed of very regular cells that are hexagonal, right?
+And that's where the incredible aha, the light bulb went on, and it has to come back to the physics, because I got deeper into this. I started realizing that it was. Remember that line when Clinton was running: "It's the economy, stupid." It's the geometry, stupid. Look at a beehive. Look at a honeycomb. What do you see? A honeycomb is composed of very regular cells that are hexagonal, right?
 
 [01:08:31] Art Bell:  
 Correct.
@@ -1026,7 +1026,7 @@ The organic guys, you know, with the God is beautiful, nature knows everything. 
 Right.
 
 [01:28:06] Richard C. Hoagland:  
-And there will be images on our articles showing these natural, beautiful honeycombs where you have large honeycomb at the top, something like 5.9 millimeters across for each of the six sided hexagonal cells, and at the very bottom in the core where the egg laying goes on at certain parts of the year, and we'll get to that in a minute. It all goes all the way down to about 4.6 millimeters. Now, the average person might say, " Wait a minute, what's the difference between a 5.9 millimeter and a 4.6 millimeter honeycomb? Why should a bee care about that little change, that little size change?" It cares if the honeycomb is like a tuned resonant receiver. And you, of all people, should understand what tuned receivers do. And it doesn't take much of a change in an antenna to throw you off frequency.
+And there will be images on our articles showing these natural, beautiful honeycombs where you have large honeycomb at the top, something like 5.9 millimeters across for each of the six sided hexagonal cells, and at the very bottom in the core where the egg laying goes on at certain parts of the year, and we'll get to that in a minute. It all goes all the way down to about 4.6 millimeters. Now, the average person might say, "Wait a minute, what's the difference between a 5.9 millimeter and a 4.6 millimeter honeycomb? Why should a bee care about that little change, that little size change?" It cares if the honeycomb is like a tuned resonant receiver. And you, of all people, should understand what tuned receivers do. And it doesn't take much of a change in an antenna to throw you off frequency.
 
 [01:28:56] Art Bell:  
 That's right. I'm willing to concede the torsion physics possibility. I'm willing to concede the measurement you talked about. What I don't think that you've proven is that there's been a frequency change, and that specifically that has affected the bees.
@@ -1124,7 +1124,7 @@ Getting warmer.
 It's getting warmer. There's more atmosphere. It's fluffier. There's clouds. There's weather. There's changes in light. There's all kind. And by the time you know the New Horizons mission gets there in a few years, end of this decade, it'll be an amazing place. The only problem being, where is the energy coming from? Because a quick calculation shows you that if it was coming from the sun, which is the latest, you know, model in vogue, the latest fad, that you know these all these planetary changes we talked about three years ago are basically the sun is doing it. If the sun was making Pluto warmer, then you and I would not be having this conversation because the life on Earth would be extinct. The sun would have to be so warm to warm Pluto up to the extent that it is so. We'd be boiling. Pluto is my canary in the mine for the hyperdimensional model that there's something bigger going on than SUVs. Yes, we on Earth have done very dumb and stupid things and continue to do them, and we should do a lot of the things to get not really, you know, cheaper SUVs and more efficient fossil fuel, you know, mechanisms. We need a radically different energy source. We need to stop emitting carbon dioxide and other, you know, fossil fuel emissions. Period. But even that won't solve the problem because the background physics is changing. So I'm not against the global warming people, the ones that say it's us that are the problem. We're just not the whole problem. We're in fact probably a small part of the problem. I listened carefully to your climatologist the other night. She made some good points, but what she's not taking into account is that this is going on all over the solar system, and it's all in consonance with our little canaries in the mine. To mix our metaphors here again, the bees. The bees are telling us there's something radically going on that's not man-made,
 
 [01:44:15] Art Bell:  
-Richard. If it is the alignment, the spin, the wobble-it's all of the alignment of the planets, whatever. Then it seems to me that's very far out of our control. And so, if we take the leap and we assume that you're correct and this is what's going wrong with the bees, then Robert in Anaheim asks, " Will you please lay down if you believe all this to be true, what you think the solution to the bee problem is?"
+Richard. If it is the alignment, the spin, the wobble-it's all of the alignment of the planets, whatever. Then it seems to me that's very far out of our control. And so, if we take the leap and we assume that you're correct and this is what's going wrong with the bees, then Robert in Anaheim asks, "Will you please lay down if you believe all this to be true, what you think the solution to the bee problem is?"
 
 [01:44:43] Richard C. Hoagland:  
 The solution is so simple for the bees.
@@ -1361,13 +1361,13 @@ The frequency and the physics are together. When I say physics, I mean frequency
 Yes.
 
 [02:01:45] Richard C. Hoagland:  
-We'll be linking him in the paper, and you can go through all his experiments and see exactly. He's got amazing data on this site. Anyway, he has a section called " Mysterious Hive Song." When I saw that, I mean, I'm going to try to play something on the radio for you. The bees appear to be singing in tune with the torsion field. Isn't that cool?
+We'll be linking him in the paper, and you can go through all his experiments and see exactly. He's got amazing data on this site. Anyway, he has a section called "Mysterious Hive Song." When I saw that, I mean, I'm going to try to play something on the radio for you. The bees appear to be singing in tune with the torsion field. Isn't that cool?
 
 [02:02:07] Art Bell:  
 Yes.
 
 [02:02:08] Richard C. Hoagland:  
-Listen to this. He says, " We know they dance, but do they sing?" I recorded an unusual hive sound. Only three times in my life have I heard this sound. It's not the common zip zip of the queen piping. It's more like a repetitive, staccato, hyper cat purring sound.
+Listen to this. He says, "We know they dance, but do they sing?" I recorded an unusual hive sound. Only three times in my life have I heard this sound. It's not the common zip zip of the queen piping. It's more like a repetitive, staccato, hyper cat purring sound.
 
 [02:02:30] Art Bell:  
 Okay.
@@ -1524,7 +1524,7 @@ I well, I don't either. But all right, we'll leave it at that. Rick in Toronto, 
 Hi, 640 AM. Richard, do you think this is the canaries with the precursor for an ice age coming in 2012? The bees are migrating to areas that they can survive in, meaning they're leaving areas that will be too cold for them to survive in.
 
 [02:13:14] Richard C. Hoagland:  
-Well, remember that was just an idea that Art threw out a couple hours ago. We have no data that the bees are migrating anywhere. We haven't had a set of calls from Canada saying, " Wait a minute, what are all these bees doing coming across the border without their passports?"
+Well, remember that was just an idea that Art threw out a couple hours ago. We have no data that the bees are migrating anywhere. We haven't had a set of calls from Canada saying, "Wait a minute, what are all these bees doing coming across the border without their passports?"
 
 [02:13:27] Art Bell:  
 While that is true, Richard, it is reasonable, I suppose, to speculate that if we're going to see Chicago go up ten degrees, and that process is actually underway right now, it may well be that an insect, a very sensitive insect, might detect this prior to our beginning to sweat about it.
@@ -1581,7 +1581,7 @@ But enough years ago, enough years ago, Richard,
 Enough years ago that that was the problem. We would have seen it a long time. This happened suddenly in November. Now, this is telling me that there is a step function that something changed suddenly in November. By the way, November is when hives are closing down, and they're basically going to winter over and all that.
 
 [02:17:22] Art Bell:  
-On the quick change, I couldn't agree more, and that's what they should be looking for. Hold tight, Richard. We're at the bottom of the hour. I'm Art Bell. This is Coast to Coast AM. We're bringing the buzz to you right here, folks. This is a pretty interesting observation, if accurate. It's from Dave in San Jose, California. Who says, " Look, why are 90% of wild bees gone? They're not limited by commercial hive size. Wild bees are practically extinct in Northern California." We'll put that one to Richard in a moment. I'm a million miles from being a bee expert, but Dave in San Jose, Richard says about 90% of the wild bees are gone. That wouldn't make sense because wild bees would construct their own natural habitats, right?
+On the quick change, I couldn't agree more, and that's what they should be looking for. Hold tight, Richard. We're at the bottom of the hour. I'm Art Bell. This is Coast to Coast AM. We're bringing the buzz to you right here, folks. This is a pretty interesting observation, if accurate. It's from Dave in San Jose, California. Who says, "Look, why are 90% of wild bees gone? They're not limited by commercial hive size. Wild bees are practically extinct in Northern California." We'll put that one to Richard in a moment. I'm a million miles from being a bee expert, but Dave in San Jose, Richard says about 90% of the wild bees are gone. That wouldn't make sense because wild bees would construct their own natural habitats, right?
 
 [02:18:10] Richard C. Hoagland:  
 Yeah, they do. The problem is we've completely wrecked the ecosystem in major parts of the farming communities, and the natural bees don't have any place to build their hives, and they can't compete with the mega corporation bees trucked in, who basically take all the food. You know, there the assembly line technique has worked to the detriment of the natural ecosystem. I know there's a study out of the University of West Virginia of West Virginia bees, and there the study says, and I will have this linked, of course, on the papers that we're putting out, that natural pollinators do 90% of the work in West Virginia of pollinating, and that the artificial bees, the domesticated bees, certainly the corporate bees, are a very minor component of the whole ecosystem. So it varies radically from state to state and region to region, depending upon how we vicissulously change the environment to fit the corporate model.
@@ -1617,7 +1617,7 @@ Hi,
 Morning.
 
 [02:19:58] Caller 13 (Ken):  
-I want to. Richard struck a resonant chord with me when he said, " Connecting the dots." I caught part of George's show, I believe it was talking about Planet X, and what hit me was that's like tossing an extra rock in the pond, which could account for change in frequency.
+I want to. Richard struck a resonant chord with me when he said, "Connecting the dots." I caught part of George's show, I believe it was talking about Planet X, and what hit me was that's like tossing an extra rock in the pond, which could account for change in frequency.
 
 [02:20:21] Richard C. Hoagland:  
 Well, planets are involved, alignments are involved. I have measured these alignments. I absolutely have replicable science. It's amazingly, it's so incredible to sit here and watch in real time the effect on a little tiny, you know, Accutron watch on my desk when Mercury crosses the Sun. Which, by the way, Art, it did in November, and that's when my beekeeper heard that sound the last time. Right. I've got to go and see his time fact because he's meticulous and he's recording, and I have to go back through the site and look and see the other times he recorded that strange sound. What did you think of that sound coming from the hive?

@@ -62,7 +62,7 @@ In fact, up to and including Mars. But we're going to have to wait till they com
 All right. We've got an awful lot to cover tonight, and the first thing I want to ask you about, I have been bitching for two weeks now. I've been getting story after story after story, Richard, that the Japanese well, they've already launched a probe to Mars, and they're talking about a manned mission to Mars. And when I heard about the probe to Mars, I said to myself, What the hell are they doing? We've sent probes. The Russian the Russians have sent probes. Now, why would they spend very scarce, undervalued yen, with the Asian crisis going on, to send a probe to Mars to duplicate, no doubt, what we have done or the Russians have done? Why are they starting a space program?
 
 [00:02:15] Richard C. Hoagland:  
-You mean an interplanetary space program? Yeah, yeah, yeah. Well, I mean these are all exquisitely interesting questions, and the most profound question no one has asked because they're not into the arcana of spaceflight the way some of us are. The real mystery, Art, is not why they're going, but why they're going early. It's kind of like that joke about the drunk, you know, who loses his keys, and he's searching around under the street lamp, and the cop comes by and he says, " What are you doing?" And the guy says, " I'm looking for my keys. Where'd you lose them?" Well, over there, and he points out in the dark. And the cop says, " Why are you looking under the light?" He says, " Well, light's better over here." The Japanese have launched, Art, five months early.
+You mean an interplanetary space program? Yeah, yeah, yeah. Well, I mean these are all exquisitely interesting questions, and the most profound question no one has asked because they're not into the arcana of spaceflight the way some of us are. The real mystery, Art, is not why they're going, but why they're going early. It's kind of like that joke about the drunk, you know, who loses his keys, and he's searching around under the street lamp, and the cop comes by and he says, "What are you doing?" And the guy says, "I'm looking for my keys. Where'd you lose them?" Well, over there, and he points out in the dark. And the cop says, "Why are you looking under the light?" He says, "Well, light's better over here." The Japanese have launched, Art, five months early.
 
 [00:03:03] Art Bell:  
 Really?
@@ -98,7 +98,7 @@ And everyone is forecasting pretty hairy stuff for the communication satellites.
 Would ruin the day of one of my satellites.
 
 [00:04:04] Richard C. Hoagland:  
-Would definitely give you a bad hair day. So why would the Japanese launch and then wait in Earth orbit? They're in this parking orbit, going around and around and around every 90 minutes or so for five months because they can't launch out of Earth orbit on the right geometry to get to Mars until December. Never has been done, and in all the discussions that I've heard, you know, and we've never talked about it because it was so mind-boggling that I kept looking for an explanation. I have been unable, as of tonight, to come up with any rational explanation. The best thing that I can propose is something that Ron Nicks, one of our geologists, proposed to me. You know, a couple days ago, he says, " Well, Dick, it's obviously the physics. They know something hyperdimensional that you don't." I mean, it's almost as good as any other because it makes no sense. Now there is one possibility which is so astonishing that I kind of hesitate even to broach it.
+Would definitely give you a bad hair day. So why would the Japanese launch and then wait in Earth orbit? They're in this parking orbit, going around and around and around every 90 minutes or so for five months because they can't launch out of Earth orbit on the right geometry to get to Mars until December. Never has been done, and in all the discussions that I've heard, you know, and we've never talked about it because it was so mind-boggling that I kept looking for an explanation. I have been unable, as of tonight, to come up with any rational explanation. The best thing that I can propose is something that Ron Nicks, one of our geologists, proposed to me. You know, a couple days ago, he says, "Well, Dick, it's obviously the physics. They know something hyperdimensional that you don't." I mean, it's almost as good as any other because it makes no sense. Now there is one possibility which is so astonishing that I kind of hesitate even to broach it.
 
 [00:05:01] Art Bell:  
 Oh, broach it!
@@ -262,7 +262,7 @@ I think you know. I mean, if you want me to say the obvious, I think you're abso
 But this indicates a certain desperation.
 
 [00:17:56] Richard C. Hoagland:  
-To get there? Well, no, no, no. It indicates a certain urgency. In other words, we have always said. We have always said. Those of us that have been on this trail now for 15 years. In fact, I said it on the back of The Monuments of Mars, the work that I wrote to describe this investigation from the beginning. I said either this these images are a complete waste of time, or this is the most important discovery in the history of mankind. There's nothing in between. And obviously now you know where I think we should vote. Well, it looks like the Japanese are agreeing with us. About time somebody agreed with the nature of what we've been discussing. And Graham Hancock has come on board with his new book, The Mars Mystery. And others are slowly coming around. I mean, I saw direct quotes in Graham's book from Mark Carlotto, for years he'd been sitting on the fence, and then he, you know, took a new look at all this data, including some of the early work that we did, through a methodology called Bayesian statistics. And you know, he used to be kind of a fence sitter. He'd say, " Well, it's fifty-fifty." Now he's saying it's like ninety ten. Doctor Van Flandern, Tom Van Flandern, who is no slouch when it comes to thinking, he's giving odds now. When he came to the University of New Mexico to do our seminar here a couple of weeks ago, he was giving odds. You better hold on to your seat on this one, of ten to the thirty-one to one in favor of intelligence.
+To get there? Well, no, no, no. It indicates a certain urgency. In other words, we have always said. We have always said. Those of us that have been on this trail now for 15 years. In fact, I said it on the back of The Monuments of Mars, the work that I wrote to describe this investigation from the beginning. I said either this these images are a complete waste of time, or this is the most important discovery in the history of mankind. There's nothing in between. And obviously now you know where I think we should vote. Well, it looks like the Japanese are agreeing with us. About time somebody agreed with the nature of what we've been discussing. And Graham Hancock has come on board with his new book, The Mars Mystery. And others are slowly coming around. I mean, I saw direct quotes in Graham's book from Mark Carlotto, for years he'd been sitting on the fence, and then he, you know, took a new look at all this data, including some of the early work that we did, through a methodology called Bayesian statistics. And you know, he used to be kind of a fence sitter. He'd say, "Well, it's fifty-fifty." Now he's saying it's like ninety ten. Doctor Van Flandern, Tom Van Flandern, who is no slouch when it comes to thinking, he's giving odds now. When he came to the University of New Mexico to do our seminar here a couple of weeks ago, he was giving odds. You better hold on to your seat on this one, of ten to the thirty-one to one in favor of intelligence.
 
 [00:19:23] Art Bell:  
 Brother,
@@ -307,7 +307,7 @@ I really do agree with that. I mean, I have come to be a believer in synchronici
 Well, I'm a believer in leaks, and a believer in leaks for those who are in the know.
 
 [00:24:23] Art Bell:  
-You think somebody in Hollywood had a sit-down meeting with somebody way high up in government, probably even higher than the government we've elected, and they said, " Look, you're going to have to start doing some movies about the possibility of something from space because."
+You think somebody in Hollywood had a sit-down meeting with somebody way high up in government, probably even higher than the government we've elected, and they said, "Look, you're going to have to start doing some movies about the possibility of something from space because."
 
 [00:24:43] Richard C. Hoagland:  
 Well, we had the scare from Brian Marsden, my good friend at the Smithsonian.
@@ -319,7 +319,7 @@ Well, I mean, there's another data point as you would like to point out. Usually
 Yes,
 
 [00:24:51] Art Bell:  
-Yeah. In other words, they said, " Well, here's something that may hit in whatever it was, 2048 or whatever." And for a day or so,
+Yeah. In other words, they said, "Well, here's something that may hit in whatever it was, 2048 or whatever." And for a day or so,
 
 [00:24:59] Richard C. Hoagland:  
 It was revised.
@@ -730,7 +730,7 @@ And all he's doing is providing data that is acquired not by remote viewing but 
 Well, Ed Dames could be black ops. I'm accused of it all the time. So he could be. I mean, he could be getting his information as you just described. Maybe that's where I'm getting it. Well,
 
 [00:56:00] Richard C. Hoagland:  
-The point is that I kind of agree with the gestalt, which is to awaken people, to get them out of their lethargy, to look outside and see the sun shining and blue sky, and say, " Oh, this is going to go on forever," because it's not. Now, you can be a doomsayer and say there's not a damn thing we can do about it, you know. What's that great line? You know, bend over, kiss your, you know what, goodbye.
+The point is that I kind of agree with the gestalt, which is to awaken people, to get them out of their lethargy, to look outside and see the sun shining and blue sky, and say, "Oh, this is going to go on forever," because it's not. Now, you can be a doomsayer and say there's not a damn thing we can do about it, you know. What's that great line? You know, bend over, kiss your, you know what, goodbye.
 
 [00:56:19] Art Bell:  
 That's right.
@@ -900,13 +900,13 @@ She is winning in the polls because people are smart. Incredible. This is wondro
 Well, this has not been the case in the past, though.
 
 [01:05:14] Richard C. Hoagland:  
-No, but remember the physics is changing, and this physics, by the way, affects people. I don't want to get digressed here from Frances, but let's get back to its consciousness application down the line in the next few minutes. Let's stick with Frances. The reason that I am really supporting Frances, up to and including the point of showing up at a fundraising dinner next Monday night, July 20th, magic July 20th, in downtown Phoenix at the Tempe Palm, the Tempe Mission Palms Hotel Resort, we are holding a fundraiser for the Barwood campaign, and I am one of the speakers, and she's the other one, and we're going to provide a lot of new data, particularly in terms of the Phoenix Lights and their relationship to the hyperdimensional model. Remember, Frances is being creamed in the local Phoenix press and by the local Republican Party because she dared, like the you know the kid in that Dickens novel (what was the... *Oliver Twist*?) You know when the little kid said, " Can I have some more, sir?"
+No, but remember the physics is changing, and this physics, by the way, affects people. I don't want to get digressed here from Frances, but let's get back to its consciousness application down the line in the next few minutes. Let's stick with Frances. The reason that I am really supporting Frances, up to and including the point of showing up at a fundraising dinner next Monday night, July 20th, magic July 20th, in downtown Phoenix at the Tempe Palm, the Tempe Mission Palms Hotel Resort, we are holding a fundraiser for the Barwood campaign, and I am one of the speakers, and she's the other one, and we're going to provide a lot of new data, particularly in terms of the Phoenix Lights and their relationship to the hyperdimensional model. Remember, Frances is being creamed in the local Phoenix press and by the local Republican Party because she dared, like the you know the kid in that Dickens novel (what was the... *Oliver Twist*?) You know when the little kid said, "Can I have some more, sir?"
 
 [01:06:17] Art Bell:  
 Yep.
 
 [01:06:18] Richard C. Hoagland:  
-And she stood up and said, " Can I have an explanation, sir?" You know what were these lights?
+And she stood up and said, "Can I have an explanation, sir?" You know what were these lights?
 
 [01:06:22] Art Bell:  
 Yeah.
@@ -918,7 +918,7 @@ And they have creamed her for daring to ask the unthinkable question.
 I know.
 
 [01:06:27] Richard C. Hoagland:  
-Simply for asking the question of doing her job for her constituents and saying, " What the hell flew over this city that was two miles wide and was seen by tens of thousands of people that you don't want to talk about?" And everything in the kitchen sink has been thrown at an honest political representative who dared ask the unthinkable, and the neatest thing is that her opponent has $200,000. I think Frances' war chest at the last count was what, a thousand bucks. I think I heard tonight, and yet she is beating her opponent in every county that I have data now for in terms of polling in Arizona. Now this is telling you something profound. It means that people are listening to radio. They're listening to your show. They're listening to the local radio shows there. They're listening to her positions. She has some very interesting positions on a wide range of issues, but her core issue is really our openness in government. It's basically if you believe in the Constitution, if you believe in government of, by, and for people, at some point people have to count, and Frances Barwood is a lone voice saying people should count. That's right. And that's why on Monday night on the 20th at the Tempe Palms, I'm going to be showing up. It's one of these dinners where actually, you know, they charge you some money, and then a major percentage of that money goes to the candidate.
+Simply for asking the question of doing her job for her constituents and saying, "What the hell flew over this city that was two miles wide and was seen by tens of thousands of people that you don't want to talk about?" And everything in the kitchen sink has been thrown at an honest political representative who dared ask the unthinkable, and the neatest thing is that her opponent has $200,000. I think Frances' war chest at the last count was what, a thousand bucks. I think I heard tonight, and yet she is beating her opponent in every county that I have data now for in terms of polling in Arizona. Now this is telling you something profound. It means that people are listening to radio. They're listening to your show. They're listening to the local radio shows there. They're listening to her positions. She has some very interesting positions on a wide range of issues, but her core issue is really our openness in government. It's basically if you believe in the Constitution, if you believe in government of, by, and for people, at some point people have to count, and Frances Barwood is a lone voice saying people should count. That's right. And that's why on Monday night on the 20th at the Tempe Palms, I'm going to be showing up. It's one of these dinners where actually, you know, they charge you some money, and then a major percentage of that money goes to the candidate.
 
 [01:07:47] Art Bell:  
 Sure.
@@ -954,7 +954,7 @@ Well, Whitley Strieber gave you a very accurate report. Oh, yes. He was blown aw
 Everybody is. I was too.
 
 [01:08:58] Richard C. Hoagland:  
-I gave him a copy and I said, " Go away and look at it." Well, he did, and he went on your show and he kind of gushed.
+I gave him a copy and I said, "Go away and look at it." Well, he did, and he went on your show and he kind of gushed.
 
 [01:09:04] Art Bell:  
 I know
@@ -1011,7 +1011,7 @@ Yeah, and that's something really new.
 It's really new because people are beginning to get it that money does not translate to integrity or honesty or service or anything. Now, there's one more very important point. There are two data points coming up on this very highly contested election. The next data point for Frances is the primary, which is September 8th, I believe. Okay, let me check my data here. We have 57 days to the primary. Arizona is a structured primary, meaning that only Republicans can vote for Republicans, and only Democrats can vote for Democrats. Which means that if people want to see Frances elected, they have to get her on the ballot. They have to actually she has to win the primary against her Republican opponent. Which means that people need to turn out in droves and register Republican, so they can vote her into the actual race on September 8. Then, if they want, they can switch back to whatever party that they actually want to belong to. But it's the way the game is played, and at some level, politics, Art, unfortunately has become a game.
 
 [01:12:29] Art Bell:  
-Well, it's a small ray of hope. You remember The Who had a song called Won't Get Fooled Again? Remember that? At the very end of the song, they said, " New boss, same as the old boss." Well, Americans, I think, are starting to figure out that whichever boss from whichever party they elect, that's the way it turns out. New boss, same as the old boss.
+Well, it's a small ray of hope. You remember The Who had a song called Won't Get Fooled Again? Remember that? At the very end of the song, they said, "New boss, same as the old boss." Well, Americans, I think, are starting to figure out that whichever boss from whichever party they elect, that's the way it turns out. New boss, same as the old boss.
 
 [01:12:48] Richard C. Hoagland:  
 Let me give out a phone number here in case people want to support us and show up at this dinner.
