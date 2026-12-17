@@ -782,7 +782,13 @@ Well, it's different.
 Yeah, it is. We enjoy it a lot.
 
 [01:13:36] Art Bell:  
-All right. Thank you very much for the call, and have a good, safe morning. East of the Rockies, you're on the air. Good morning. Hi. Hi there. Turn your radio off, please.
+All right. Thank you very much for the call, and have a good, safe morning. East of the Rockies, you're on the air. Good morning.
+
+[01:13:45] Caller 5 (Dee Dee):  
+Hi.
+
+[01:13:46] Art Bell:  
+Hi there. Turn your radio off, please.
 
 [01:13:48] Caller 5 (Dee Dee):  
 It's off.
