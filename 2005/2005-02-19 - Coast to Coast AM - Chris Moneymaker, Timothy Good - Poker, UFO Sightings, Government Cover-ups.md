@@ -234,7 +234,7 @@ Exactly. I got some endorsements and some appearance money, and things started t
 [00:21:05] Art Bell:  
 All right, playing poker, Chris Moneymaker. Hold it right there, bottom of the hour. We'll be right back.
 
-[00:23:04] Ross Mitchell:  
+[00:23:04] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:45] Art Bell:  
@@ -558,7 +558,7 @@ Hey, thank you.
 [00:43:00] Art Bell:  
 See you later. Chris Moneymaker won the 2003 World Series poker. From the high desert, middle of the night. This is Coast to Coast AM. I'm Art Bell. Coming up in a moment, the world of ufology, and Timothy Good.
 
-[00:44:59] Ross Mitchell:  
+[00:44:59] Ross Mitchell (recording):  
 Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint Access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:41] Art Bell:  
@@ -756,7 +756,7 @@ That's absolutely true. I wholeheartedly agree. I don't know all the reasons for
 [01:04:47] Art Bell:  
 All right, Timothy, hold on. We're at the bottom of the hour. My guest from London, England, is Timothy Good. On a Saturday night, Sunday morning for some of you, this is Coast to Coast AM, doing what it does best in the darkness.
 
-[01:06:59] Ross Mitchell:  
+[01:06:59] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:07:40] Art Bell:  
@@ -1019,7 +1019,7 @@ There's so much information attached to that story. I mean, this being appeared 
 [01:26:32] Art Bell:  
 All right, tell you what, Timothy, it's top of the hour. Hold tight. When we come back, we'll have a full hour. Good thing about long-form talk radio, you can get into some of these things, and we will.
 
-[01:28:45] Ross Mitchell:  
+[01:28:45] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:29:27] Art Bell:  
@@ -1274,7 +1274,7 @@ Well, exactly. That's another possibility that I've considered.
 [01:48:23] Art Bell:  
 Okay. My guest is Timothy Good. Stay right there, Timothy. Bottom of the hour. Timothy Good wrote Above Top Secret and so many other books. So many other books that by now you must have heard of his name. Certainly, if you're into ufology, you know Timothy Good. If not, keep listening, and we'll expand as we go along from the high desert in the middle of the night, this is Coast to Coast AM, rocking the night away with information you just won't get anywhere else.
 
-[01:51:02] Ross Mitchell:  
+[01:51:02] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:51:43] Art Bell:  
@@ -1448,7 +1448,7 @@ He and his family saw this giant craft just hovering and going over him. No more
 [02:10:23] Art Bell:  
 All right, all right. We are at the top of the hour, and we're going to go to the phones very shortly. Hold on, Timothy. I'll tell you what I told ABC. I told them that after seeing what I saw, whether it's us, our back engineered craft, or even our own craft that now defy gravity, or it's theirs. Either way, either way, disclosure of this, oh, that'd be a really big story, right?
 
-[02:12:03] Ross Mitchell:  
+[02:12:03] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:12:45] Art Bell:  
@@ -1663,7 +1663,7 @@ I think there could be something to it. But again, I think a lot of thing. Every
 [02:32:25] Art Bell:  
 Ah well, there are a lot of those. Timothy Good is my guest, a ufologist in Great Britain, all the way across the ocean. You have a question for him? That's what we're here for. I'm Art Bell, and this is Coast to Coast AM.
 
-[02:34:23] Ross Mitchell:  
+[02:34:23] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:35:04] Art Bell:  
