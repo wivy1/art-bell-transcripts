@@ -2549,7 +2549,13 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. 
 Holy mackerel! David in Bullhead City, Arizona says, and this will underline what that lady said. Is it David in Bullhead writes? Most women I know, Art, wish they could be raped. You know, even though you reject what that lady said and you read what David said here, you're gonna wonder if she might not be absolutely right. Now it was Tom Bodett. You got to wonder what his take on Planet X would be, you know. Hey, we invite you to spend your last day at Motel Six. I don't know. Tom Bodett is an interesting guy. He's up in Alaska. One of these, I'm flirting with the idea of interviewing him, just because he has such an attitude about things, you know. West of the Rockies, you're on the air. Good morning.
 
 [02:28:51] Caller 35:  
-Hello, Art. Yes. Do you think that planets and heavenly bodies might move in the universe like birds in the sky? The birds are filled with peace and they don't bump into each other. But but if the planets are drawn to another planet or heavenly bodies are drawn to another planet like a magnet to planets or heavenly bodies that have a negative electrical charge, because, for example, of the human beings on this planet that are filled with negativity, draw like a magnet.
+Hello, Art.
+
+[02:28:51] Art Bell:  
+Yes.
+
+[02:28:52] Caller 35:  
+Do you think that planets and heavenly bodies might move in the universe like birds in the sky? The birds are filled with peace and they don't bump into each other. But but if the planets are drawn to another planet or heavenly bodies are drawn to another planet like a magnet to planets or heavenly bodies that have a negative electrical charge, because, for example, of the human beings on this planet that are filled with negativity, draw like a magnet.
 
 [02:29:24] Art Bell:  
 Could be, but there's another thing about birds. You know, occasionally when they go over, they poop on you.
