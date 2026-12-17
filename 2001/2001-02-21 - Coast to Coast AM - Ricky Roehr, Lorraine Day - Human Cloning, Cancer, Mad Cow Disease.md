@@ -5,10 +5,10 @@
 **Topics:** Human Cloning, Cancer, Mad Cow Disease  
 
 [00:00:56] Ross Mitchell:  
-Want to take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [00:01:30] Art Bell:  
-Hey everybody, coming up in a moment is Dr. Lorraine Day, highly credentialed, very well thought of. She's going to talk about mad cow disease and a lot more. So it's been a, I know it's been a long time actually since Dr. Day and I have come together on these airwaves. It's always an interesting trip, quite a ride, and you're in for it. Coming up, we just heard from Ricky Roehr. Didn't get the first hour, you missed that. He's president of the Raelian Religion, and they are preparing to clone the first human child, a child who died, a young girl who died at ten months. They've got the tissue, and they're well on their way to human cloning. That was quite an interview. So all of that directly ahead. If you will simply strap in and get ready. All right, here we go. Dr. Day, Dr. Lorraine Day, is an internationally acclaimed orthopedic surgeon, lecturer, and best-selling author. She was for 15 years. Now listen carefully. On the faculty of the University of California, San Francisco School of Medicine as associate professor and vice chairman of the Department of Orthopedic Surgery. She was also chief of orthopedic surgery at San Francisco General Hospital. She has impressive credentials and vast experience in the public media. Has been invited to lecture extensively throughout the U.S. and the world, appearing on 400 radio and TV shows. That's a lot, including 60 Minutes, Nightline, CNN, Crossfire, Oprah Winfrey, Larry King Live. Hosted her own nationally syndicated radio program entitled Truth Serum. She's the author of the best-selling book " AIDS: What the Government Isn't Telling You." Dr. Day developed severe, advanced cancer, biopsy-proven at two major U.S. medical centers, but she refused chemotherapy. We had a photograph of that tumor on our website, and it was incredible. In fact, Keith, if you have it, put it back up there. But she refused chemotherapy, radiation, and mutilating surgery. All the methods she was taught during her medical training because of their destructive side effects, she chose instead to rebuild her immune system using the natural, simple, inexpensive therapies designed by God and available to everyone, so her body could heal itself. It's been too long, Doctor Day. Welcome back.
+Hey everybody, coming up in a moment is Dr. Lorraine Day, highly credentialed, very well thought of. She's going to talk about mad cow disease and a lot more. So it's been a, I know it's been a long time actually since Dr. Day and I have come together on these airwaves. It's always an interesting trip, quite a ride, and you're in for it. Coming up, we just heard from Ricky Roehr. Didn't get the first hour, you missed that. He's president of the Raelian Religion, and they are preparing to clone the first human child, a child who died, a young girl who died at 10 months. They've got the tissue, and they're well on their way to human cloning. That was quite an interview. So all of that directly ahead. If you will simply strap in and get ready. All right, here we go. Dr. Day, Dr. Lorraine Day, is an internationally acclaimed orthopedic surgeon, lecturer, and best-selling author. She was for 15 years. Now listen carefully. On the faculty of the University of California, San Francisco School of Medicine as associate professor and vice chairman of the Department of Orthopedic Surgery. She was also chief of orthopedic surgery at San Francisco General Hospital. She has impressive credentials and vast experience in the public media. Has been invited to lecture extensively throughout the U.S. and the world, appearing on 400 radio and TV shows. That's a lot, including 60 Minutes, Nightline, CNN, Crossfire, Oprah Winfrey, Larry King Live. Hosted her own nationally syndicated radio program entitled Truth Serum. She's the author of the best-selling book "AIDS: What the Government Isn't Telling You." Dr. Day developed severe, advanced cancer, biopsy-proven at two major U.S. medical centers, but she refused chemotherapy. We had a photograph of that tumor on our website, and it was incredible. In fact, Keith, if you have it, put it back up there. But she refused chemotherapy, radiation, and mutilating surgery. All the methods she was taught during her medical training because of their destructive side effects, she chose instead to rebuild her immune system using the natural, simple, inexpensive therapies designed by God and available to everyone, so her body could heal itself. It's been too long, Doctor Day. Welcome back.
 
 [00:04:00] Lorraine Day:  
 Well, thank you very much. It's good to be back.
@@ -44,7 +44,7 @@ That's true.
 When you do that, the person has to stay on immunosuppressive drugs indefinitely for the rest of their life.
 
 [00:04:59] Art Bell:  
-The rest of their life.
+For the rest of their life.
 
 [00:05:00] Lorraine Day:  
 Those drugs then slowly kill them.
@@ -59,7 +59,7 @@ Well, the thing is that what you can do is reverse the liver disease. You don't 
 You know that's an interesting thing. It may sound silly, but I've got a beloved cat I own, and my cat's liver shut down. I mean, it just stopped. And the vet, we first vet we went to, said you're going to have to put your cat down. You know, the liver's gone. The cat is yellow, ammonia smell. It's just, it's dying. We took it to another vet, you know, a really whoop-de-do vet, a natural veterinarian in Las Vegas, and by God, it took three weeks, but our cat's liver turned back on. One day, like somebody threw a switch, the liver turned back on, and the cat's bouncing around now.
 
 [00:06:04] Lorraine Day:  
-There you go. Okay, and thousands of people in this country have done the same thing with every kind of disease known to man. Thousands with cancer have reversed their cancer by following a natural plan. People with hepatitis B, hepatitis C, AIDS, AIDS has been reversed by following a totally natural plan. Why don't you hear about this on the national media? I'll tell you why. Let's just look at cancer. The income generated for the pharmaceutical companies, even organized medicine, the income for the care of cancer patients-just cancer patients in the U.S. for the last 20 years, their care, their diagnosis, their medical treatment, and the tests done on them amounted to between four and seven trillion dollars in 20 years.
+There you go. Okay, and thousands of people in this country have done the same thing with every kind of disease known to man. Thousands with cancer have reversed their cancer by following a natural plan. People with hepatitis B, hepatitis C, AIDS, AIDS has been reversed by following a totally natural plan. Why don't you hear about this on the national media? I'll tell you why. Let's just look at cancer. The income generated for the pharmaceutical companies, even organized medicine, the income for the care of cancer patients-just cancer patients in the U.S. for the last 20 years, their care, their diagnosis, their medical treatment, and the tests done on them amounted to between $4 trillion and $7 trillion in 20 years.
 
 [00:06:59] Art Bell:  
 That's a lot of money.
@@ -152,7 +152,7 @@ All right. Yes.
 Yes. Royal Rife discovered them, and also a man living now called Gaston Naessens in Canada, Montreal. He also discovered them, called them somatids. Bechamp called them microzymas. But the reason I say it's the same thing is because they have exactly the same physical characteristics. One of the main characteristics they have is you cannot destroy them. You cannot kill them.
 
 [00:13:54] Art Bell:  
-Oh yes, I've heard that. In other words, people, for example, burned bodies of the infected animals in giant funeral pyres. That wasn't worth a toot, wasn't?
+Oh yes, I've heard that. In other words, people, for example, burned bodies of the infected animals in giant funeral pyres. That wasn't worth a toot, was it?
 
 [00:14:04] Lorraine Day:  
 That's right. It wasn't worth anything. They say, oh, we're grinding the bodies up, making them into ash, and then we're incinerating them. Well, good luck. They admit that incinerating them doesn't destroy the organism.
@@ -182,13 +182,13 @@ So, it's not beyond the realm of possibility that a prion from a burned animal c
 Well, you know, again, the thing is that they say there's no evidence of that. I'm telling you, they've never done any studies.
 
 [00:15:25] Art Bell:  
-So then you have to imagine it's that it is a possibility.
+So then you have to imagine it's possible.
 
 [00:15:29] Lorraine Day:  
-But you see, they don't have to even worry about that because they're they when they feed rendered animal parts, which just means animal parts that aren't fit for consumption by animals or humans, they feed that to animals. The animals are going to get sick, and they're going to be fed diseased parts, and so they're going to get it that way. You don't have to worry about it being aerosolized.
+That it is a possibility. But you see, they don't have to even worry about that because they're they when they feed rendered animal parts, which just means animal parts that aren't fit for consumption by animals or humans, they feed that to animals. The animals are going to get sick, and they're going to be fed diseased parts, and so they're going to get it that way. You don't have to worry about it being aerosolized.
 
 [00:15:58] Art Bell:  
-Okay, here's something I would like to understand. Let's see, how can I put this so it makes sense? Is it the process of feeding rendered animals to other animals that actually caused this, or is that simply the main method of communication? You follow me?
+Okay, here's something I would like to understand. Let's see, how can I put this so it makes sense? Is it the process of feeding rendered animals to other animals that actually caused this, or is that simply the main method of communication? Do you follow me?
 
 [00:16:19] Lorraine Day:  
 Yeah. Well, it's part of both. The way it had to start at the beginning was animals. First of all, sheep and cows are vegetarians. That's what they-they're supposed to graze.
@@ -227,10 +227,10 @@ Let me give you an example. They have taken human experimental subjects who have
 Why never believe that cold stuff anyway?
 
 [00:18:55] Lorraine Day:  
-Seventeen percent.
+17%.
 
 [00:18:56] Art Bell:  
-Seventeen percent.
+17%.
 
 [00:18:57] Lorraine Day:  
 Okay. The reason is the strength of their immune system at the time they get exposed. You have been around people who have had a terrible cold at times and you didn't get it, right?
@@ -245,7 +245,7 @@ All right. Why?
 Because. Because I didn't. Well, I might make the argument that I didn't suck up the germ.
 
 [00:19:17] Lorraine Day:  
-Well, no. I mean, the thing is, you got germs all around you right now. You're breathing in millions of them.
+Well, no. I mean, the thing is, you've got germs all around you right now. You're breathing in millions of them.
 
 [00:19:22] Art Bell:  
 I know, but they're my germs.
@@ -254,10 +254,10 @@ I know, but they're my germs.
 No, they're everybody else's germs that are around you.
 
 [00:19:26] Art Bell:  
-Well, I live in a very isolated place. I don't.
+Well, I live in a very isolated place. I don't, you know, generally.
 
 [00:19:28] Lorraine Day:  
-You don't generally out of the house sometimes.
+But you do go out of the house sometimes.
 
 [00:19:31] Art Bell:  
 Well, I, yeah, sometimes.
@@ -281,10 +281,10 @@ Okay, because we are surrounded by bacteria and viruses all the time. We have ba
 All right, hold the illustration. We're at the bottom of the hour. We'll be right back. Prions on the wind. Great. I'm Art Bell.
 
 [00:20:59] Ross Mitchell:  
-Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line. Call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:22:07] Art Bell:  
-All right, Doctor Lorraine Day is my guest, and by the way, sort of on the medical side, we have more MRI evidence tonight. Damndest thing you ever saw. Apparently, this poor fellow who was cleaning the floors and was a new guy in the hospital came with a floor scrubber, which is metallic, into an MRI room. Floor scrubber took off across the room, and now it's ensconced entirely in this MRI machine. If you were wondering about the size of an electromagnetic field inside an MRI machine, we've got more visual evidence on my website right now at `www.artbell.com`. Now, this is completely out of left field, but I've got to ask, since Dr. Day is a doctor, and I'm sure had a lot to do with MRI. Doctor, about a week ago, a young lady called my program when we were doing a open line session, and she said she was an MRI tech and had been working with MRIs for years and years. And of course, they're monstrous electromagnetic fields, and she said that she had been seeing unusual things for years. Would never have talked about it to anybody else, but she blamed it on constantly working around the large electromagnetic field. We are, after all, electromagnetic beings, and so it's is it possible that such a large electromagnetic field could cause biological anomalies in human beings?
+All right, Doctor Lorraine Day is my guest, and by the way, sort of on the medical side, we have more MRI evidence tonight. Damndest thing you ever saw. Apparently, this poor fellow who was cleaning the floors and was a new guy in the hospital came with a floor scrubber, which is metallic, into an MRI room. Floor scrubber took off across the room, and now it's ensconced entirely in this MRI machine. If you were wondering about the size of an electromagnetic field inside an MRI machine, we've got more visual evidence on my website right now at `www.artbell.com`. Now, this is completely out of left field, but I've got to ask, since Dr. Day is a doctor, and I'm sure had a lot to do with MRI. Doctor, about a week ago, a young lady called my program when we were doing a open line session, and she said she was an MRI tech and had been working with MRIs for years and years. And of course, they're monstrous electromagnetic fields, and she said that she had been seeing unusual things for years. Would never have talked about it to anybody else, but she blamed it on constantly working around the large electromagnetic field. We are, after all, electromagnetic beings, and so it's- is it possible that such a large electromagnetic field could cause biological anomalies in human beings?
 
 [00:23:40] Lorraine Day:  
 Oh, absolutely! Because I've always been concerned about MRIs. They are touted as being safer because they're not radiation, but what they do is they turn your cells in a different direction than they're actually going.
@@ -332,7 +332,7 @@ As written.
 I do.
 
 [00:26:32] Art Bell:  
-What makes us think that these prions, these malformed prions, or would you say disease prions? I don't know what you'd say. Malformed, I guess.
+What makes us think that these prions, these malformed prions, or would you say disease prions? I don't know what you'd say. Malformed, I guess, prions.
 
 [00:26:45] Lorraine Day:  
 Malformed.
@@ -401,7 +401,7 @@ Oh yes, they are very good. They clean up a wound better than anything. It's all
 So, so in the United States, if they look at a cow that's died, and they see a malformed prion, and it doesn't match the malformed prion in Europe where they know they have mad cow disease, they say, well, it's not the same thing.
 
 [00:32:26] Lorraine Day:  
-Well, they're not really looking at a malformed prion because you can't really see those well the way they're looking at them. You can on high powered microscopes that that others outside of orthodox medicine have invented. But what they're really looking for is the gross pathological changes. And gross, I don't mean grotesque. I mean the macro instead of microscopic. They'll look at a cow's brain, and if it doesn't have the holes in it like a sponge, like it does in Britain, they'll say this cow doesn't have mad cow disease. That's what they're doing.
+Well, they're not really looking at a malformed prion because you can't really see those well the way they're looking at them. You can on high powered microscopes that others outside of orthodox medicine have invented. But what they're really looking for is the gross pathological changes. And gross, I don't mean grotesque. I mean the macro instead of microscopic. They'll look at a cow's brain, and if it doesn't have the holes in it like a sponge, like it does in Britain, they'll say this cow doesn't have mad cow disease. That's what they're doing.
 
 [00:33:03] Art Bell:  
 How would you imagine that the British form of mad cow could come to the U.S. or did come to the U.S. Depending on what you believe.
@@ -437,13 +437,13 @@ Well, the thing is, here's the thing. Everybody in America, almost everybody, is
 Right.
 
 [00:34:02] Lorraine Day:  
-Ah, there is a way to escape and reverse the damage that's already done, even if you have ingested some bad meat. Okay. First of all, the incubation period can be as long as twenty years.
+Ah, there is a way to escape and reverse the damage that's already done, even if you have ingested some bad meat. Okay. First of all, the incubation period can be as long as 20 years.
 
 [00:34:20] Art Bell:  
-Twenty years.
+20 years.
 
 [00:34:20] Lorraine Day:  
-However, even babies have gotten it, so it can be a very short incubation period. And once the symptoms start, death is usually very rapid within a year or so. Okay, so but the thing is that you can reverse all disease. They say this is a hundred percent fatal, but that's not true.
+However, even babies have gotten it, so it can be a very short incubation period. And once the symptoms start, death is usually very rapid within a year or so. Okay, so but the thing is that you can reverse all disease. They say this is 100% fatal, but that's not true.
 
 [00:34:42] Art Bell:  
 You can. I know, but I remember the way you reversed your cancer. Right. Incredible story to be sure. But you drank enough carrot juice to turn into a carrot. You turned orange, right?
@@ -470,7 +470,7 @@ Yes,
 And it was just a flat-out lie. I found out later, on October 2, 1987, the first nurse that they admitted had gotten AIDS from a single needle stick in the country, and she was a nurse at the hospital where I worked. Now they finally admitted that you could that healthcare workers could get AIDS from needle sticks. However, I realized at that time that either they had known before and weren't telling, or they should have known, and didn't. They just had to be stupid.
 
 [00:36:41] Art Bell:  
-Which you?
+Which do you-
 
 [00:36:42] Lorraine Day:  
 Well, I found out later that they had known two years earlier because I later met the man who investigated the cases two years earlier. Found out definitely that nurses had gotten AIDS from a single needle stick, and kept after the Centers for Disease Control to publish this. And his name is Gus Sermos. He wrote a book that we carry called "Doctors of Deceit and the AIDS Epidemic." He was the investigator that investigated the cases, and when he said, "You've got to tell the public. You've got to tell the healthcare workers," they just then isolated him in a room with nothing to do and said, "You'll sit here until you quit."
@@ -482,7 +482,7 @@ You'll sit here until you quit.
 That's right.
 
 [00:37:24] Art Bell:  
-Uh huh. Okay, so that I understand again, this part is a mystery to me. People say that it was a process of feeding the dead to the living, rendered animals to living animals, that actually caused this. But that that might be not true, or they might not ever know. Certainly, it is a method of transmission. We know that, but we don't know for sure that's actually what caused it. Do we?
+Uh huh. Okay, so that I understand again, this part is a mystery to me. People say that it was a process of feeding the dead to the living, rendered animals to living animals, that actually caused this. But that might be not true, or they might not ever know. Certainly, it is a method of transmission. We know that, but we don't know for sure that's actually what caused it. Do we?
 
 [00:37:52] Lorraine Day:  
 Well, if you take a child and you feed it chocolate bars for every meal,
@@ -494,7 +494,7 @@ Yeah.
 That child will eventually get sick, right?
 
 [00:38:04] Art Bell:  
-More fat.
+Or fat.
 
 [00:38:05] Lorraine Day:  
 Well, it'll get sick.
@@ -533,7 +533,7 @@ Horses and cows and deer are vegetarians.
 Yes.
 
 [00:38:36] Lorraine Day:  
-The bad news, maybe for you and others listening, is human beings are also vegetarians. Now you might say, "Oh no, we all eat meat." If you look at the intestine of a human being and compare it to the intestine of the horse and the deer and the cow, it's thirty feet long. It's long and coiled. It's totally different from the intestine of a meat eater. And so when you start feeding the wrong things to any animal or human being, eventually they will get sick.
+The bad news, maybe for you and others listening, is human beings are also vegetarians. Now you might say, "Oh no, we all eat meat." If you look at the intestine of a human being and compare it to the intestine of the horse and the deer and the cow, it's 30 feet long. It's long and coiled. It's totally different from the intestine of a meat eater. And so when you start feeding the wrong things to any animal or human being, eventually they will get sick.
 
 [00:39:08] Art Bell:  
 But to be technically accurate here, we don't really know what caused case zero of mad cow. It could have been an errant bit of radiation hitting a prion in the wrong way and malforming it and beginning the whole thing, and then the transmission. Of course, obviously, if you feed the dead to the living, that's going to cause a transmission, particularly with prions which last forever or something.
@@ -587,18 +587,18 @@ I have thousands of friends who don't look sickly and emaciated either.
 Actually, you look quite good, Doctor. Hold on, we're at the top of the hour. I see it too. Me too. There it is, big moon up there, and all the cows are looking at that big full moon. Moon.
 
 [00:42:45] Ross Mitchell:  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:43:19] Art Bell:  
 My guest is the Carrot Lady, Dr. Lorraine Day, and before you chuckle too much like I do about all of this, I would suggest you go visit my website right now, Keith. Thanks to Keith once again. We have actually put up photographs of the tumor that Doctor Day had. This is no ordinary tumor. I think I told Doctor Day before it's more like something out of the movie Alien. It was gigantic. It was a horrible, horrible, malignant tumor. We've got photographs of it up there, and she cured herself of that in the way she's describing. Now, what I would suggest to you is going to my website, and when you get there, just go to let's see, not bookmarks, Arthur. Back. Okay, here we go. You go to program on the left hand side. Tonight's guest info. You'll see Ricky Roehr from Clonaid, and then below that, Dr. Day, my current guest, and you will see graphic photos: Tumor One, Tumor View One, Tumor View Two. And you, in your life, have never seen anything as horrible as this. This was had to be close to a terminal situation for the doctor. It's graphic, photographic evidence. Understand that it is very graphic, but you will hear how she cured herself of that. And so, chuckle along as I may. In some areas, this is very serious, and what she's saying should carry a lot of weight. I mean, you're talking about somebody with a tremendous mainstream credentials who has gone the other way completely, so it bears listening to, and she'll be back in a moment, Dr. Lorraine Day.
 
-Don't ask me why I save things like this, but I do. The following is an email I received that I've been saving for an appropriate moment, and you'd think there'd never be one, but this is. Our friend of mine, one of the divers that stay at my house, got married and went to South America on his honeymoon. After he got back, he had this bite mark on his leg that itched. He did the normal things that you do for an insect bite, but it kept getting worse. He showed it to me when he was here. He noticed that the festering wound sometimes changed shape, and he could feel something moving inside. He looked up tropical insects and came across botflies. Went to the doctor, suggested that he was perhaps carrying a botfly larva. They all laughed at him, but decided to open the wound and irrigate to clean out the infection. When they injected lidocaine to numb the skin, the bug didn't like it, stuck his head out of the hole and looked around. It, unlike the maggots, eat good flesh, and by eating makes his home bigger as he grows. The doctor stopped the procedure. At all the other doctors that were at the hospital to watch the removal of the botfly. They put it into a bottle and kept it. He asked for it back, but they refused, saying it was the only sample they had and they needed to study. South America has some nasty bugs. But in another case, when they cut into his leg, it was full of maggots. They said it was what saved him. That the maggots eat only the dead tissue and then leave, you know, as flies. Oh lordy, but so it's true, doctor. Maggots actually could save you.
+Don't ask me why I save things like this, but I do. The following is an email I received that I've been saving for an appropriate moment, and you'd think there'd never be one, but this is. Art, a friend of mine, one of the divers that stay at my house, got married and went to South America on his honeymoon. After he got back, he had this bite mark on his leg that itched. He did the normal things that you do for an insect bite, but it kept getting worse. He showed it to me when he was here. He noticed that the festering wound sometimes changed shape, and he could feel something moving inside. He looked up tropical insects and came across botflies. Went to the doctor, suggested that he was perhaps carrying a botfly larva. They all laughed at him, but decided to open the wound and irrigate to clean out the infection. When they injected lidocaine to numb the skin, the bug didn't like it, stuck his head out of the hole and looked around. It, unlike the maggots, eat good flesh, and by eating makes his home bigger as he grows. The doctor stopped the procedure. At all the other doctors that were at the hospital to watch the removal of the botfly. They put it into a bottle and kept it. He asked for it back, but they refused, saying it was the only sample they had and they needed to study. South America has some nasty bugs. But in another case, when they cut into his leg, it was full of maggots. They said it was what saved him. That the maggots eat only the dead tissue and then leave, you know, as flies. Oh lordy, but so it's true, doctor. Maggots actually could save you.
 
 [00:47:04] Lorraine Day:  
 Well, that's correct. Again, every level of nature has a cleanup crew, and that is the cleanup crew for that level, and the bacteria, viruses, fungi, and prions are the cleanup crew for the microscopic level.
 
 [00:47:21] Art Bell:  
-But we don't actually. Again, we don't really know what caused that first prion to malform or whatever happened to it that caused it to become.
+But we don't actually. Again, we don't really know what caused that first prion to malform or whatever happened to it that caused it to become malformed.
 
 [00:47:30] Lorraine Day:  
 Actually, we do. We do. We do know because again, orthodox medicine will not admit this. But all disease is caused by a violation of ten laws of health. All right. Now you know that there are laws that govern the nature, such as the law of gravity. Right. The law of gravity is working whether you know about it or not, whether you like it or not. Right. It's working.
@@ -613,25 +613,25 @@ That's right. And the laws of momentum and inertia and the laws of the tides-the
 Yes.
 
 [00:48:05] Lorraine Day:  
-There are laws about our bodies. There are laws of health that are working, whether we know about them or not, whether we want to be in concert with them or against them. They are still working. Just like I said, if you feed a kid chocolate for every meal, the child will get sick. And if you keep feeding them chocolate for every meal, they will eventually die-a premature death. There are those laws that that work. Now, if we never exercise, we will start getting certain kinds of diseases. If we're never out in the sun, we will not be healthy. If we do not breathe fresh air, we will be healthy unhealthy. We-if we eat the wrong kind of fuel for our bodies will start to break down and get sick, and we will die a premature death over, under the years that we were supposed to live. So, these laws in our bodies operate whether we like them or not.
+There are laws about our bodies. There are laws of health that are working, whether we know about them or not, whether we want to be in concert with them or against them. They are still working. Just like I said, if you feed a kid chocolate for every meal, the child will get sick. And if you keep feeding them chocolate for every meal, they will eventually die-a premature death. There are those laws that work. Now, if we never exercise, we will start getting certain kinds of diseases. If we're never out in the sun, we will not be healthy. If we do not breathe fresh air, we will be healthy- unhealthy. We- if we eat the wrong kind of fuel for our bodies, our bodies will start to break down and get sick, and we will die a premature death over, under the years that we were supposed to live. So, these laws in our bodies operate whether we like them or not.
 
 [00:49:02] Art Bell:  
 How does a vegetarian get enough protein?
 
 [00:49:06] Lorraine Day:  
-Spinach is 49 percent protein. Legumes, beans, rice, grains have plenty of protein in them. The average American eats four times more protein than they need, and that's one of the things that causes disease. A high protein diet, that's one of the things that causes cancer. In fact, I've got a an article right here in front of me, put out by the American Cancer Society. Now that's about as mainstream as you can get.
+Spinach is 49% protein. Legumes, beans, rice, grains have plenty of protein in them. The average American eats four times more protein than they need, and that's one of the things that causes disease. A high protein diet, that's one of the things that causes cancer. In fact, I've got a an article right here in front of me, put out by the American Cancer Society. Now that's about as mainstream as you can get.
 
 [00:49:36] Art Bell:  
 That's true.
 
 [00:49:37] Lorraine Day:  
-Cancer Journal for Clinicians. This is the November-December 1999 issue. On page 347, they admit that a vegetarian diet coupled with exercise could prevent 33 percent of cancers. Now the Harvard School of Public Health says that those two measures will prevent 66 percent of cancers.
+Cancer Journal for Clinicians. This is the November-December 1999 issue. On page 347, they admit that a vegetarian diet coupled with exercise could prevent 33% of cancers. Now the Harvard School of Public Health says that those two measures will prevent 66% of cancers.
 
 [00:49:57] Art Bell:  
 What about the old quality of life argument? In other words, if somebody were to tell me now, no more hamburgers, no more steaks, no more barbecue, none of that. You're done. It's spinach time, baby. Well, I don't know what kind of quality of life that would be. I mean, if we're calculating years, you're going to talk about quality of life from a health point of view, and I'm going to talk about it from an enjoying life point of view.
 
 [00:50:26] Lorraine Day:  
-Well, there are lots of things that you can eat. You don't have to eat spinach. I was just using that as an illustration that people think that you know it's hard to get your protein. There are lots of legumes that have 30 to 35 percent protein. You really only need a small percentage of protein in your diet because protein is meant for growth and repair. All right, now let's talk about two things: quality of life.
+Well, there are lots of things that you can eat. You don't have to eat spinach. I was just using that as an illustration that people think that you know it's hard to get your protein. There are lots of legumes that have 30% to 35% protein. You really only need a small percentage of protein in your diet because protein is meant for growth and repair. All right, now let's talk about two things: quality of life.
 
 [00:50:50] Art Bell:  
 Yes.
@@ -643,7 +643,7 @@ And we'll talk about the need for protein.
 Okay.
 
 [00:50:53] Lorraine Day:  
-The need for protein is easily handled by a totally vegetarian diet. The more protein you eat, particularly animal protein. The more osteoporotic you will become. The more milk you drink, the more osteoporotic women will become. Okay, even though the milk and dairy council doesn't want you to know that. The more meat, poultry, and fish, and dairy products, and eggs you eat, the more prone you are to cancer and virtually every other disease. The quality of life is is relative, and that is, you get used to eating certain things. When you are in pain and when you are sick, nothing else in life matters.
+The need for protein is easily handled by a totally vegetarian diet. The more protein you eat, particularly animal protein. The more osteoporotic you will become. The more milk you drink, the more osteoporotic women will become. Okay, even though the milk and dairy council doesn't want you to know that. The more meat, poultry, and fish, and dairy products, and eggs you eat, the more prone you are to cancer and virtually every other disease. The quality of life is relative, and that is, you get used to eating certain things. When you are in pain and when you are sick, nothing else in life matters.
 
 [00:51:35] Art Bell:  
 Right.
@@ -661,7 +661,7 @@ Okay. So when you are not in pain.
 Well, I'd take a remote control right here and I bash them over the head until they stop.
 
 [00:51:56] Lorraine Day:  
-When you are not in pain, we have a tendency to want to do what we want to do. People say to me, " I don't like that," and I say to them, " What does that have to do with it? Are we going to do whatever feels good? Are we going to look at a later time in our life and make sure that our whole life is healthy rather than saying I'm going to do whatever I want now and damn be the consequences?
+When you are not in pain, we have a tendency to want to do what we want to do. People say to me, " I don't like that," and I say to them, "What does that have to do with it?" Are we going to do whatever feels good? Are we going to look at a later time in our life and make sure that our whole life is healthy rather than saying, "I'm going to do whatever I want now and damn be the consequences"?
 
 [00:52:23] Art Bell:  
 Well, that's most people.
@@ -700,7 +700,7 @@ Right. Yes. Right.
 Okay. Because you have not been as sick as I have been.
 
 [00:54:38] Art Bell:  
-Very few people in the world have been as sick as you have been. As I mentioned, I've got those photographs on the website. I now of course I'm not a doctor, but I was a medic in the Air Force, and I've seen tumors, but I have never, in all the years that that I've seen tumors, seen a tumor like the one you had.
+Very few people in the world have been as sick as you have been. As I mentioned, I've got those photographs on the website. I now of course I'm not a doctor, but I was a medic in the Air Force, and I've seen tumors, but I have never, in all the years that I've seen tumors, seen a tumor like the one you had.
 
 [00:54:58] Lorraine Day:  
 Right. Most doctors have never seen a tumor that big because most patients, when they have a tumor that's even very small, go and have radiation and chemotherapy. Now I didn't sit around with that tumor like that growing steadily for a long period of time. I that grew very rapidly in a period of three weeks. However, I would not have had chemotherapy and radiation even if it had been growing slowly.
@@ -721,7 +721,7 @@ Yes.
 Yeah, and so that everybody knows what you did, you immediately went on your diet. You want to describe to people what you did to rid yourself of this tumor.
 
 [00:55:49] Lorraine Day:  
-Yes, I started eating fruits, vegetables, and grains in their most natural form. I went back to the Garden of Eden diet and started eating just what was natural. And you know the animals were designed to be our friends rather than our dinner. And so I started eating everything that was natural, and I didn't eat anything that had ever had a face on it. So I started drinking a lot of. I had ate three meals a day of natural food, 75 percent of my food raw. I cooked my potatoes and my rice and things like that. But I and my grains. But I ate a lot of my vegetables raw because then the enzymes are in it. One of the biggest causes of disease and aging. If you want to quit, if you want to stop aging and even reverse aging, you can start eating more of your food raw. And if you sprout your bean seeds and grains, you will increase their nutritional content by up to six or seven hundred percent over cooked food. So I started drinking a lot of fresh homemade vegetable juice too, carrot juice and green leafy vegetable juice to nourish my body because a cancerous body or any body that's diseased has to have a lot of nutrition rapidly. So I started drinking the juice. I started eliminating all harmful substances from my diet. No sugar, no caffeine, no NutraSweet, none of those things. So I ate no processed.
+Yes, I started eating fruits, vegetables, and grains in their most natural form. I went back to the Garden of Eden diet and started eating just what was natural. And you know the animals were designed to be our friends rather than our dinner. And so I started eating everything that was natural, and I didn't eat anything that had ever had a face on it. So I started drinking a lot of. I had ate three meals a day of natural food, 75% of my food raw. I cooked my potatoes and my rice and things like that. But I and my grains. But I ate a lot of my vegetables raw because then the enzymes are in it. One of the biggest causes of disease and aging. If you want to quit, if you want to stop aging and even reverse aging, you can start eating more of your food raw. And if you sprout your bean seeds and grains, you will increase their nutritional content by up to six or seven hundred percent over cooked food. So I started drinking a lot of fresh homemade vegetable juice too, carrot juice and green leafy vegetable juice to nourish my body because a cancerous body or any body that's diseased has to have a lot of nutrition rapidly. So I started drinking the juice. I started eliminating all harmful substances from my diet. No sugar, no caffeine, no NutraSweet, none of those things. So I ate no processed.
 
 [00:57:08] Art Bell:  
 And these are things that you had been eating previously, correct?
@@ -736,7 +736,7 @@ Yes. You must have gone through, aside from the fact that you were very ill, you
 No. Well, when I first did this, I wasn't really ill. I only had a small tumor at that time, and I did this. And you can say, well, you mean the diet didn't work? The diet was the right diet, but it's not enough by itself. You have to do other things. But I did not. I just decided I was going to do that. I decided I didn't want to die.
 
 [00:57:39] Art Bell:  
-Mm-hmm. Why? Why did? What? What gave you the clues? Since you had previously been like everybody else. What gave you the clue to start doing this? I mean, when did the light bulb go off? What caused it?
+Mm-hmm. Why? Why did? What? What gave you the clue? Since you had previously been like everybody else. What gave you the clue to start doing this? I mean, when did the light bulb go off? What caused it?
 
 [00:57:51] Lorraine Day:  
 Well, when I was speaking out on the AIDS issue, all over the world, and I was on all these radio shows and television shows, a lot of people started writing to me, and they said, "If you think there's a big cover-up in AIDS, you ought to see the cover-up in cancer." And I thought, "Oh, come on, you know, I'm very high up in medicine. How could that be? Why wouldn't I know?" And then I thought, "Well, you know, I didn't know about the AIDS cover-up at the beginning, so I'll investigate this." And when I did, I was shocked to find out there was so much information about the cover-up in cancer. So then, for about a year, I started going around the country investigating alternative doctors and found patients who had been cancer-free for 12 and 14 years with liver cancer and pancreatic cancer, cancers that are 100% fatal with orthodox methods. And I found out they had been biopsied by legitimate doctors in legitimate hospitals, and here they were 12 and 14 years later, totally well and cancer-free. And I was shocked. I was absolutely amazed. And I started investigating how they did it. And in fact, one of the biggest things they did was they all changed their diet.
@@ -751,7 +751,7 @@ No, not just the diet alone, because I changed to the diet, and the diet was the
 Well, a lot of scientists say that sunlight causes skin cancer.
 
 [00:59:39] Lorraine Day:  
-No, it actually doesn't. I'll tell you the study that shows that's not true. First of all, didn't our ancestors live outdoors for thousands of years, and they never got skin cancer? Skin cancer is a new phenomenon in the last fifty years or so.
+No, it actually doesn't. I'll tell you the study that shows that's not true. First of all, didn't our ancestors live outdoors for thousands of years, and they never got skin cancer? Skin cancer is a new phenomenon in the last 50 years or so.
 
 [00:59:53] Art Bell:  
 But are they not able to document that people who spent excessive amounts of time in the sun have higher skin cancer rates?
@@ -802,16 +802,16 @@ No, but I'm saying instinctively, yeah, we seem to know that a hospital is not h
 Right, well that's correct because it's not good to be there because generally only sick people go there.
 
 [01:02:24] Art Bell:  
-But
+But-
 
 [01:02:25] Lorraine Day:  
-But that's right. So so what I did was change my diet and I started drinking huge amounts of water and I stopped coffee. I was a big coffee drinker. I stopped coffee and all caffeine because caffeine is a diuretic. It takes more water out of your body than comes in with the drink.
+But that's right. So what I did was change my diet and I started drinking huge amounts of water and I stopped coffee. I was a big coffee drinker. I stopped coffee and all caffeine because caffeine is a diuretic. It takes more water out of your body than comes in with the drink.
 
 [01:02:40] Art Bell:  
 Oh, I've got a cup right here, Doctor. Hold on, we're at the bottom of the hour. We'll be right back. I have a sip of coffee.
 
 [01:03:44] Ross Mitchell:  
-Wanna take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295, and to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295, and to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:04:43] Art Bell:  
 Well, I ask myself, give up cigarettes, coffee, meat, all of the things that make life what it is right now. Well, not all, but a big part. On the one hand, and a healthy lifestyle on the other. Then I ask myself, well, suppose I continue as I am now, and then when I get sick, I drown myself in carrots, which I would likely do, as the doctor points out. I wonder if that would work. Think I'll ask. We'll be right back. Wonder how you do a five-hour radio talk show on carrot juice. Doctor Day, welcome back. What about this? Now, suppose I can I continue my evil consumptive ways, and I get sick. I agree with you. At the point that I get sick, anything's better than that. Carrot juice, spinach, whatever. You know, all of that icky stuff. I'd consume it like crazy if I was going to die to keep myself from dying.
@@ -865,7 +865,7 @@ That's correct because the government's not doing anything to stop it. Even the 
 How many cases in Europe of mad cow human variety? That's where I want to go now. Have they thus far had confirmed?
 
 [01:08:30] Lorraine Day:  
-Well, they only admit to about 84 to 90 cases, but they know that that have died. All right, but they know of many more that are infected. But I can tell you this: they're not. They never report those things. Over at a major hospital, not far from where I live, the University Medical Center, when they had a lot of Gulf War victims in there, they were only reporting. Apparently, according to somebody on the inside, they were only reporting about ten percent of those as Gulf War syndrome when they died.
+Well, they only admit to about 84 to 90 cases, but they know that that have died. All right, but they know of many more that are infected. But I can tell you this: they're not. They never report those things. Over at a major hospital, not far from where I live, the University Medical Center, when they had a lot of Gulf War victims in there, they were only reporting. Apparently, according to somebody on the inside, they were only reporting about 10% of those as Gulf War syndrome when they died.
 
 [01:09:06] Art Bell:  
 I know,
@@ -910,7 +910,7 @@ Can.
 If they eat infected meat, yes, they can. Right, but again, you have to go back to where it started. It started in animals that were being fed other animals when the animals are supposed to be vegetarians. You just can't do it. See again what the factory farmers have done is they have violated a natural law, which is you cannot make vegetarian animals into meat eaters and have them stay healthy.
 
 [01:10:56] Art Bell:  
-Why is mad cow such more so much more prevalent in Europe than it is here right now?
+Why is mad cow such more- so much more prevalent in Europe than it is here right now?
 
 [01:11:03] Lorraine Day:  
 Who says it is? You know, I mean, is that what we're being told?
@@ -919,7 +919,7 @@ Who says it is? You know, I mean, is that what we're being told?
 Press says it is.
 
 [01:11:10] Lorraine Day:  
-Well, yeah, you know what the press does. The incidence of Alzheimer's is just skyrocketing, and many doctors know that that they are just calling this CJD, Creutzfeldt-Jakob disease, Alzheimer's, Creutzfeldt-Jakob disease.
+Well, yeah, you know what the press does. The incidence of Alzheimer's is just skyrocketing, and many doctors know that they are just calling this CJD, Creutzfeldt-Jakob disease, Alzheimer's, Creutzfeldt-Jakob disease.
 
 [01:11:28] Art Bell:  
 So then you're suggesting fast onset Alzheimer's is misdiagnosed.
@@ -931,13 +931,13 @@ Yes. Yes. In fact, I have a friend who just died in the last two years. She was 
 Wouldn't they be able to do some sort of brain scan or an autopsy that would confirm that the brain erosion that you had talked about was present.
 
 [01:12:09] Lorraine Day:  
-Oh, of course. Would they tell anybody? Okay. The whole point is we have documents and stories of people who. One man told his story. His son was very very sick, and he went to the doctor with him. And the two neurologists were arguing with each other in front of the father, saying, "You tell him." The other guy says, "No, you tell him." And so then they said, "Your son has mad cow disease." And they said, "But don't tell the press." I mean, this is the kind of thing that's going on. This is juvenile behavior because the government does not, the government is in the business of protecting the beef industry and the whole meat industry. It's a billion dollar industry.
+Oh, of course. Would they tell anybody? Okay. The whole point is we have documents and stories of people who. One man told his story. His son was very very sick, and he went to the doctor with him. And the two neurologists were arguing with each other in front of the father, saying, "You tell him." The other guy says, "No, you tell him." And so then they said, "Your son has mad cow disease." And they said, "But don't tell the press." I mean, this is the kind of thing that's going on. This is juvenile behavior because the government does not, the government is in the business of protecting the beef industry and the whole meat industry. It's a billion-dollar industry.
 
 [01:12:54] Art Bell:  
 Oh yes.
 
 [01:12:55] Lorraine Day:  
-The USDA has never been in the habit of protecting the consumer; they protect the industry. And so this is what they're going to do. Always, the FDA does not protect the American public; they protect the pharmaceutical industry. So the thing is that that whether I mean it's up to every individual what they want to continue eating, but I think that everybody has a right to know what's really going on, and they have a right not to be lied to.
+The USDA has never been in the habit of protecting the consumer; they protect the industry. And so this is what they're going to do. Always, the FDA does not protect the American public; they protect the pharmaceutical industry. So the thing is that whether I mean it's up to every individual what they want to continue eating, but I think that everybody has a right to know what's really going on, and they have a right not to be lied to.
 
 [01:13:27] Art Bell:  
 So there is no for a meat eater if you were in a place where mad cow was prevalent, there would be nothing you could do to that meat that would make it safe to eat.
@@ -955,7 +955,7 @@ Well, because what we've done is we've violated all of the laws, and so that's w
 Yes. Oh, yeah. Okay,
 
 [01:14:31] Lorraine Day:  
-And that's only in about sixty years.
+And that's only in about 60 years.
 
 [01:14:34] Art Bell:  
 In fact, actually, they're running out of new effective antibiotics, aren't they?
@@ -988,16 +988,16 @@ Yes.
 Okay. So you know now. What are you going to do about it? Are you going to go have an operation? Well, you're going to go have chemotherapy or going to have go have radiation. If you have a problem, what you know how to reverse that problem. At least I know how to reverse that problem.
 
 [01:16:00] Art Bell:  
-Okay, but you've got to initially know that you've got the problem. And
+Okay, but you've got to initially know that you've got the problem. And-
 
 [01:16:03] Lorraine Day:  
-Well, the only way you'd know if you have a problem is you have symptoms, and if you have symptoms, you've got a problem, because the MRI won't tell you what kind of tumor you have. It will only it's only a shadow picture. An X-ray is a shadow picture. Women go and they will have a mammogram. Okay, mammograms are X-rays. X-ray is radiation. Every time a woman has a mammogram, she increases her chance of getting breast cancer by two percent. If a woman gets a mammogram twice a year, which is what they're promoting for many postmenopausal women,
+Well, the only way you'd know if you have a problem is you have symptoms, and if you have symptoms, you've got a problem, because the MRI won't tell you what kind of tumor you have. It will only it's only a shadow picture. An X-ray is a shadow picture. Women go and they will have a mammogram. Okay, mammograms are X-rays. X-ray is radiation. Every time a woman has a mammogram, she increases her chance of getting breast cancer by 2%. If a woman gets a mammogram twice a year, which is what they're promoting for many postmenopausal women,
 
 [01:16:34] Art Bell:  
-I've heard that
+I've heard that-
 
 [01:16:34] Lorraine Day:  
-Within ten years she will increase her chances 40 percent of getting the very disease she doesn't want to get.
+Within 10 years she will increase her chances 40% of getting the very disease she doesn't want to get.
 
 [01:16:40] Art Bell:  
 Okay, but the other side of the coin would be if the mammogram shows an early, very small, suspicious area and that's removed, that might save her.
@@ -1009,7 +1009,7 @@ Well, the thing is that a breast exam by a physician has the same accuracy rate 
 Well, that's surprising. I didn't. That's true.
 
 [01:17:07] Lorraine Day:  
-The studies have
+The studies have-
 
 [01:17:08] Art Bell:  
 Even for the smallest.
@@ -1021,7 +1021,7 @@ That's correct. That's correct. Because I'll tell you this: you when you they ha
 Really?
 
 [01:17:43] Lorraine Day:  
-Yes. So so the whole point is, if when you have a lump, now I didn't know this at the beginning. That's why I had a biopsy. But if I knew then what I know now, I wouldn't have even had a biopsy.
+Yes. So the whole point is, if when you have a lump, now I didn't know this at the beginning. That's why I had a biopsy. But if I knew then what I know now, I wouldn't have even had a biopsy.
 
 [01:17:58] Art Bell:  
 You would have assumed the worst, and you would have began self treatment.
@@ -1042,13 +1042,13 @@ Yes. I bet other doctors, hospitals, pharmacies, I can think of all kinds of ind
 Well, yes, and what they say is you are scaring people. Like with my videos, I have a new video called Cancer Doesn't Scare Me Anymore, and I expose all the horrible side effects of chemotherapy and radiation right from the medical textbooks. There are whole textbooks on the side effects, the horrible side effects of radiation and chemotherapy. They document them there, okay? And they're saying that I am scaring people away from the very treatment that they need. Except every doctor knows that chemotherapy and radiation do not cure cancer.
 
 [01:19:30] Art Bell:  
-Right, to mad cow once more. I mean, the statement you made about mad cow making AIDS look like a walk in the park or whatever. Right. What kind of world are we looking at, and what kind of timetable are we talking about? Do you suppose?
+All right, to mad cow once more. I mean, the statement you made about mad cow making AIDS look like a walk in the park or whatever. Right. What kind of world are we looking at, and what kind of timetable are we talking about? Do you suppose?
 
 [01:19:47] Lorraine Day:  
 Well, I can't. I can't give you an exact timetable. However, I mean, you must have heard of. I don't know that that mad cow disease is a deliberate attempt on population control. I would not go that far. I think it's a bad experiment that's gone out of hand. And when I say experiment, I don't mean that the government is experimenting on its citizens. In this case, this is a result of corporate greed.
 
 [01:20:12] Art Bell:  
-Well, whatever it's a result of. When you look ahead and you see where it's going to go, if it becomes worldwide, what's that going to do to the world? How's that going to change things? It's
+Well, whatever it's a result of. When you look ahead and you see where it's going to go, if it becomes worldwide, what's that going to do to the world? How's that going to change things? It's-
 
 [01:20:22] Lorraine Day:  
 Going to change everything dramatically. There will be a tremendous decrease in the population. And but I can tell you this: the only people who will survive are the ones who are eating vegan, vegetarian. They will be the only ones who survive.
@@ -1075,7 +1075,7 @@ No,
 No. Well, all right. Anyway, it's a bunch of people put on an island or some inhospitable place where they don't get much in the way of protein, and these people start wasting away.
 
 [01:21:44] Lorraine Day:  
-Well, again, the protein is. Let me give you an illustration of that. Protein is needed only for growth and repair. It is not needed to run your body. Your body is fueled on carbohydrate, and I'm not talking about Twinkies and Ho Hos. I'm talking about fruits, grains, and vegetables in their natural form. That's what the body and the brain run on. Protein is only needed for growth and repair. Once you are grown, you don't need it for growth anymore. You only need it for repair. Now, meat, poultry, and fish are 40 percent protein on the average. Dairy and eggs are 20 percent protein. Fruits, grains, and vegetables are 5 percent protein. There's protein in all fruits, grains, and vegetables.
+Well, again, the protein is. Let me give you an illustration of that. Protein is needed only for growth and repair. It is not needed to run your body. Your body is fueled on carbohydrate, and I'm not talking about Twinkies and Ho Hos. I'm talking about fruits, grains, and vegetables in their natural form. That's what the body and the brain run on. Protein is only needed for growth and repair. Once you are grown, you don't need it for growth anymore. You only need it for repair. Now, meat, poultry, and fish are 40% protein on the average. Dairy and eggs are 20% protein. Fruits, grains, and vegetables are 5% protein. There's protein in all fruits, grains, and vegetables.
 
 [01:22:25] Art Bell:  
 Right.
@@ -1090,19 +1090,19 @@ Correct.
 Sure. Okay, so that is the period of time when you need the highest percentage of protein in your diet.
 
 [01:22:43] Art Bell:  
-Okay. And then after that, only for repair, something.
+Okay. And then after that, only for repair, something like that.
 
 [01:22:46] Lorraine Day:  
-After no after you're grown, after you know are totally grown, that's only for repair. But the highest percentage of protein needed is when you're growing the fastest, and that's birth to six months.
+No, after you're grown, after you know are totally grown, that's only for repair. But the highest percentage of protein needed is when you're growing the fastest, and that's birth to six months.
 
 [01:22:57] Art Bell:  
 All right, Doctor. Listen, hold on. We're at the top of the hour. Rest, and we'll be right back. Doctor Lorraine Day is my guest. I'm Art Bell.
 
 [01:24:04] Ross Mitchell:  
-Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:24:41] Art Bell:  
-It is indeed. My guest is Dr. Lorraine Day, and in a moment we're going to open the phone lines and let you speak with her as well. You can ask her what you will, and I don't know. I'm running out of options here. I've never been a big veggie person. When I was young, we had a rule in our house. You had to eat all your food or you didn't get dessert. You know, the chocolate. You had to eat every scrap on your plate. And the most hated vegetable, the vegetable from hell, is lima beans. Lima beans, lima beans have no place on earth, as far as I'm concerned. In order to get to my dessert, I used to have to eat lima beans one at a time. I swallowed them whole with milk, little lime of bean root on the tongue, little milk down it goes like a pill, whole unchewed, so that it doesn't foul your teeth and your taste buds. That's how I feel about vegetables. So I'm going to be a hard case, no question about it. But back in a moment to Doctor Day. Just in case you think all of this is BS, a UN report issued the other day said, this is actually from the United Nations Food and Agricultural Organization, that mad cow disease, quoting, "could spread to as many as 100 countries across the globe, and should not be dismissed as purely a European phenomena." As the European Union struggles to calm consumer panic, that has seen beef consumption fall by more than a quarter since October, the FAO urged countries that imported meat and bone meal or cattle from the EU to ban the feeding of MBM and increase surveillance to try to eradicate the disease. Quoting our research suggests that at least 100 countries are at risk from BSE because of cattle or meat meal imported from Europe during the 1980s. That sound right, Doctor?
+It is indeed. My guest is Dr. Lorraine Day, and in a moment we're going to open the phone lines and let you speak with her as well. You can ask her what you will, and I don't know. I'm running out of options here. I've never been a big veggie person. When I was young, we had a rule in our house. You had to eat all your food or you didn't get dessert. You know, the chocolate. You had to eat every scrap on your plate. And the most hated vegetable, the vegetable from hell, is lima beans. Lima beans, lima beans have no place on earth, as far as I'm concerned. In order to get to my dessert, I used to have to eat lima beans one at a time. I swallowed them whole with milk, little lima bean, root on the tongue, little milk, down it goes like a pill, whole unchewed, so that it doesn't foul your teeth and your taste buds. That's how I feel about vegetables. So I'm going to be a hard case, no question about it. But back in a moment to Doctor Day. Just in case you think all of this is BS, a UN report issued the other day said, this is actually from the United Nations Food and Agricultural Organization, that mad cow disease, quoting, "could spread to as many as 100 countries across the globe, and should not be dismissed as purely a European phenomena." As the European Union struggles to calm consumer panic, that has seen beef consumption fall by more than a quarter since October, the FAO urged countries that imported meat and bone meal or cattle from the EU to ban the feeding of MBM and increase surveillance to try to eradicate the disease. Quoting our research suggests that at least 100 countries are at risk from BSE because of cattle or meat meal imported from Europe during the 1980s. That sound right, Doctor?
 
 [01:26:54] Lorraine Day:  
 They have imported it in the 1990s as well. In 1997, even there have been evidences. In fact, just recently, Purina admitted that they had fed Texas cattle contaminated feed. Okay, they said it was an accident. Well, it still got in there, whether it was an accident or not.
@@ -1141,7 +1141,7 @@ During that period of time, we changed from a plant-based diet to a flesh food-b
 Well, now wait a minute. Going back, I don't care. You can go all the way back to the Viking days. They were chewing on big hunks of meat.
 
 [01:28:22] Lorraine Day:  
-No, what I'm saying is, in 1909, the average American ate 300 pounds of grain and 200 pounds of potatoes a year. By 1985, the amount of grains the average American ate had dropped by 50 percent. The amount of potatoes they ate dropped by 50 percent. The amount of meat eating doubled. The amount of milk drinking doubled. And the amount of chicken eating went up 300 percent. During that period of time, the cancer rate went from one out of 33 to one out of three, and now it's one out of two.
+No, what I'm saying is, in 1909, the average American ate 300 pounds of grain and 200 pounds of potatoes a year. By 1985, the amount of grains the average American ate had dropped by 50%. The amount of potatoes they ate dropped by 50%. The amount of meat eating doubled. The amount of milk drinking doubled. And the amount of chicken eating went up 300%. During that period of time, the cancer rate went from one out of 33 to one out of three, and now it's one out of two.
 
 [01:28:53] Art Bell:  
 All right, let's go to the phone line.
@@ -1150,13 +1150,13 @@ All right, let's go to the phone line.
 Right.
 
 [01:28:57] Art Bell:  
-By the way, that is the way I eat lima beans. I eat them.
+By the way, that is the way I eat lima beans. I ate them-
 
 [01:29:00] Lorraine Day:  
 I got a kick out of that.
 
 [01:29:02] Art Bell:  
-Swallowed them exactly like pills, and like get my dessert. All right, first time caller line. You're on the air with Dr. Lorraine Day. Hi.
+Swallowed them exactly like pills until I could get my dessert. All right, first-time caller line. You're on the air with Dr. Lorraine Day. Hi.
 
 [01:29:10] Caller 1 (Wayne):  
 Hi, Art.
@@ -1165,7 +1165,13 @@ Hi, Art.
 Hello.
 
 [01:29:12] Caller 1 (Wayne):  
-I'm Wayne from Omaha, Nebraska. Yes, and I'm sitting here reading the Thursday, February 22 edition of the Omaha World-Herald, the sports section, and they have an article that kind of confirms what Dr. Day is saying, that the state's planning a deer kill, and authorities hope to determine the extent of chronic wasting disease in western Nebraska. And according to the article, chronic wasting disease, as I understand it, is the same thing as mad cow disease. Is that right?
+I'm Wayne from Omaha, Nebraska.
+
+[01:29:15] Art Bell:  
+Yes, Wayne.
+
+[01:29:15] Caller 1 (Wayne):  
+And I'm sitting here reading the Thursday, February 22nd edition of the Omaha World-Herald, the sports section, and they have an article that kind of confirms what Dr. Day is saying, that the state's planning a deer kill, and authorities hope to determine the extent of chronic wasting disease in western Nebraska. And according to the article, chronic wasting disease, as I understand it, is the same thing as mad cow disease. Is that right?
 
 [01:29:44] Lorraine Day:  
 That's correct. It is. Yes, that's right. The wasting disease is essentially the same thing as mad cow disease. By the way, on my website at `drday.com`, I have a whole section on mad cow disease for anybody who wants to go look at it. Yeah.
@@ -1180,7 +1186,7 @@ These dates kind of coincide, don't they, Doctor?
 That's correct. And of course, the wild animals would eat a lot of the feed that was given to the domesticated animals, and then there were certain herds that were actually being fed this same high-protein pellet, which was ground up dead animals, they were being fed by the game department.
 
 [01:30:54] Caller 1 (Wayne):  
-I see. Why? They said that they were going to kill on March the fifth, 100 to 150 of the wild deer in Nebraska, and they were going to test them for the chronic wasting disease and also some other diseases. Article mentioned.
+I see. Why? They said that they were going to kill on March the 5th, 100 to 150 of the wild deer in Nebraska, and they were going to test them for the chronic wasting disease and also some other diseases. Article mentioned.
 
 [01:31:10] Lorraine Day:  
 That's right, but you're never going to hear the truth on whether these animals actually had it or not. You know, they'll cover that up. You just never hear about it again.
@@ -1189,7 +1195,7 @@ That's right, but you're never going to hear the truth on whether these animals 
 Well, let's, for the sake of our discussion, assume that they have it, or some percentage of them have it, and they find that. My question would be, when these hunters go out and kill deer and take them home and eat them. What does that mean, if anything?
 
 [01:31:36] Lorraine Day:  
-Well, that means that they can get the disease. And in fact, there have been documented cases of humans getting it from eating these animals that have been shot. There is there's one herd that that has the disease, and the government's been thinking about what to do with it for over about eight or nine months. They're trying to decide whether they should destroy the herd or not. I mean, you would think that they could make a decision a little faster than that. Yes, it can be transmitted from. In fact, hunters are being warned not to eat the meat.
+Well, that means that they can get the disease. And in fact, there have been documented cases of humans getting it from eating these animals that have been shot. There is there's one herd that has the disease, and the government's been thinking about what to do with it for over about eight or nine months. They're trying to decide whether they should destroy the herd or not. I mean, you would think that they could make a decision a little faster than that. Yes, it can be transmitted from. In fact, hunters are being warned not to eat the meat.
 
 [01:32:11] Art Bell:  
 Really?
@@ -1201,7 +1207,7 @@ Yeah.
 Caller, I appreciate it.
 
 [01:32:14] Caller 1 (Wayne):  
-Welcome. Thank you much.
+You're welcome. Thank you much.
 
 [01:32:16] Art Bell:  
 Thank you very much. This is pretty dire stuff. What kind of world are we going to have on our hands when all this is done? And I guess you're going to say it's our fault.
@@ -1258,7 +1264,7 @@ Good.
 And but I got a question. What do you feel, just personally, is the extent of mad cow disease in the human population in the United States, and what do you feel can be done about it?
 
 [01:34:04] Lorraine Day:  
-Well, I can't. I don't know the extent of it. I know it's far greater than they're telling us because Creutzfeldt-Jakob disease is is going up very rapidly, and that is the equivalent of mad cow disease. Alzheimer's is being diagnosed when it's really Creutzfeldt-Jakob, and the statistics are being jerry-rigged. So it is a far greater problem than anybody is letting on. What can be done about it? What you're doing about it. And that is going vegan.
+Well, I can't. I don't know the extent of it. I know it's far greater than they're telling us because Creutzfeldt-Jakob disease is going up very rapidly, and that is the equivalent of mad cow disease. Alzheimer's is being diagnosed when it's really Creutzfeldt-Jakob, and the statistics are being jerry-rigged. So it is a far greater problem than anybody is letting on. What can be done about it? What you're doing about it. And that is going vegan.
 
 [01:34:35] Caller 2 (Eric):  
 Okay.
@@ -1297,13 +1303,13 @@ I'm a Seventh Day Adventist, and I believe I heard that you are or were a Sevent
 Well, I was raised a Seventh Day Adventist, but I was out of the church for many years, and I am a Christian now, and I believe in many of the Seventh Day Adventist doctrines, but I'm not a member of a church.
 
 [01:35:11] Caller 3 (Dale):  
-I understand. I think that's good. I don't have a problem with that. So I wondered if you would comment on the writings of Ellen White, who's a writer of many books for our church, who claimed to have visions and messages from God. I know that, as you know probably, that the health message figures very prominently in her writings. Where in some of her work, she basically said that as we approach the last days of you know right before Christ's second coming, that there would be basically be impossible to eat that meat would become totally unsafe to eat. My second question: I would like to know what one can do theoretically. I know this is taking a lot of this will take a lot of speculation, but what can do if they have or may have already been contaminated with mad cow prions? Does the body have any way to naturally eliminate prions, or like something like oral chelation, or any type of herbs that help eliminate, you know, something. Because I know proteins have to break down and they are eliminated. Is it simply a process to where the addition of more prions takes over the ability of the body to eliminate it? Is it kind of a balance or we call a war going on with good proteins versus bad proteins? And just what could you?
+I understand. I think that's good. I don't have a problem with that. So I wondered if you would comment on the writings of Ellen White, who's a writer of many books for our church, who claimed to have visions and messages from God. I know that, as you know probably, that the health message figures very prominently in her writings. Where in some of her works, she basically said that as we approach the last days of you know right before Christ's second coming, that there would be basically be impossible to eat meat, that meat would become totally unsafe to eat. My second question: I would like to know what one can do theoretically. I know this is taking a lot of this will take a lot of speculation, but what can do if they have or may have already been contaminated with mad cow prions? Does the body have any way to naturally eliminate prions, or like something like oral chelation, or any type of herbs that help eliminate, you know, something. Because I know proteins have to break down and they are eliminated. Is it simply a process to where the addition of more prions takes over the ability of the body to eliminate it? Is it kind of a balance or we call a war going on with good proteins versus bad proteins? And just what could you?
 
 [01:36:23] Art Bell:  
 Okay.
 
 [01:36:23] Lorraine Day:  
-Well, first of all, you're working against yourself because the first thing you talked about was Ellen White and her predictions about what would happen to the food supply. And if you look on my website at `www.drday.com` and click on where it says Mad Cow Disease at the bottom of my homepage, you will see a whole section on Mad Cow Disease. At the end of that, I have an addendum, because she predicted over a hundred years ago exactly what's happening now. She said there is no safety in the eating of the flesh of dead animals, and in a short time it will not be safe to use anything that comes from the animal creation. That was written in 1898. All right, and she wrote many things way back in 1865 and 1870, which predicted exactly what's happening now. She said what the farmers would do to the animals and how they would raise them and how they would get very diseased, including milk and eggs and all those things. So yes, she did predict that, but she also wrote out a plan how we can get well, which is the natural laws of health, and so that can reverse any disease, and that's the way I got well. So there is no disease that's irreversible, including mad cow disease. But herbs and things like that are not the cure. It is reversing the factors that cause them, and those are the ten laws of health. By the way, if anybody I know, I don't want to discriminate against those who are not on the internet. If you want more information about these kinds of things, you can go to the phone and dial a toll free number, which is 1-800-574-2437.
+Well, first of all, you're working against yourself because the first thing you talked about was Ellen White and her predictions about what would happen to the food supply. And if you look on my website at `www.drday.com` and click on where it says Mad Cow Disease at the bottom of my homepage, you will see a whole section on Mad Cow Disease. At the end of that, I have an addendum, because she predicted over 100 years ago exactly what's happening now. She said there is no safety in the eating of the flesh of dead animals, and in a short time it will not be safe to use anything that comes from the animal creation. That was written in 1898. All right, and she wrote many things way back in 1865 and 1870, which predicted exactly what's happening now. She said what the farmers would do to the animals and how they would raise them and how they would get very diseased, including milk and eggs and all those things. So yes, she did predict that, but she also wrote out a plan how we can get well, which is the natural laws of health, and so that can reverse any disease, and that's the way I got well. So there is no disease that's irreversible, including mad cow disease. But herbs and things like that are not the cure. It is reversing the factors that cause them, and those are the ten laws of health. By the way, if anybody I know, I don't want to discriminate against those who are not on the internet. If you want more information about these kinds of things, you can go to the phone and dial a toll free number, which is 1-800-574-2437.
 
 [01:37:57] Art Bell:  
 Is that a 24-hour number?
@@ -1339,13 +1345,13 @@ Well, I'll tell you what they're doing with the stats.
 What?
 
 [01:39:05] Lorraine Day:  
-If you lived past your childhood diseases a hundred years ago, you had the same life expectancy as now. The only reason they say we're living longer is because a hundred years ago, children died of childhood diseases, and women died in childbirth, and children died in childbirth because of bad sanitation and that sort of thing. But when a child dies, when it's say a year old or at birth, you are then decreasing the general statistics by say seventy years. So all of it is on the front end.
+If you lived past your childhood diseases 100 years ago, you had the same life expectancy as now. The only reason they say we're living longer is because 100 years ago, children died of childhood diseases, and women died in childbirth, and children died in childbirth because of bad sanitation and that sort of thing. But when a child dies, when it's say a year old or at birth, you are then decreasing the general statistics by say 70 years. So all of it is on the front end.
 
 [01:39:40] Art Bell:  
 Wow.
 
 [01:39:41] Lorraine Day:  
-See what I mean?
+You see what I mean?
 
 [01:39:41] Art Bell:  
 Wow. Yes.
@@ -1375,7 +1381,7 @@ Hi. I'm running out of battery. I'm on a cell phone. Good evening. Oh, good morn
 Diet and exercise, but you have to be committed to doing it. On my video, Diseases Don't Just Happen, I give the way to reverse adult onset diabetes. The main cause of adult onset diabetes is too much fat and sugar in the diet and lack of exercise. The main cause of the onset of juvenile onset diabetes, that's type one diabetes in children that have to be on insulin, is drinking milk. There is a protein in the milk that is almost identical to a protein in the pancreatic cells, and the body produces antibodies against the cow's milk, and it turns on the pancreas and destroys them, and the child is a lifelong diabetic. But adult onset diabetes you can reverse by diet and exercise.
 
 [01:41:09] Caller 4:  
-Okay, is there a book that I can read to make be more knowledgeable about this?
+Okay, is there a book that I can read to make me more knowledgeable about this?
 
 [01:41:13] Lorraine Day:  
 Well, the thing is, there may be a book out there you can read. It's on my video Diseases Don't Just Happen, and you can see that on the website. There's also information on some diabetes where I, if you click on personal letter from Dr. Day at the homepage.
@@ -1387,7 +1393,7 @@ All right. Well, I guess that's all right. He's gone. So most people can get to 
 1-800-574-2437.
 
 [01:41:44] Art Bell:  
-People are slow and they're scrambling at nightstands for something to write on. It's 1-800-574-2437. That number is open right now. First time caller line. You're on the air with Dr. Lorraine Day. Hello.
+People are slow and they're scrambling at nightstands for something to write on. It's 1-800-574-2437. That number is open right now. First-time caller line. You're on the air with Dr. Lorraine Day. Hello.
 
 [01:42:00] Caller 5 (Sharon):  
 Hi, Art. This is Sharon. I'm also in the High Desert, a bit north of you, up in Southern Idaho.
@@ -1396,13 +1402,13 @@ Hi, Art. This is Sharon. I'm also in the High Desert, a bit north of you, up in 
 Well, hi there.
 
 [01:42:06] Caller 5 (Sharon):  
-Hi. Listen, Dr. Day, I am taking currently an herbal thy, not herbal, but a glandular thyroid supplement, a natural, and it has a bovine source. And from what you're saying, it doesn't seem to matter whether it's bovine or not. And I've become concerned about this because of the mad cow thing. Do you know if the pharmaceutical thyroid is is chemically manufactured? If that would be a better way to go? You were starting to talk about that this is showing up in a lot of things other than the meat.
+Hi. Listen, Dr. Day, I am taking currently an herbal thyroid, not herbal, but a glandular thyroid supplement, a natural, and it has a bovine source. And from what you're saying, it doesn't seem to matter whether it's bovine or not. And I've become concerned about this because of the mad cow thing. Do you know if the pharmaceutical thyroid is chemically manufactured? If that would be a better way to go? You were starting to talk about that this is showing up in a lot of things other than the meat.
 
 [01:42:43] Lorraine Day:  
 Yes, it's showing up. I mean, it's in gelatin. It's in supplements. It's in medications like thyroid medication, various things like that.
 
 [01:42:54] Caller 5 (Sharon):  
-So even the pharmaceuticals.
+So even the pharmaceutical thyroid?
 
 [01:42:55] Lorraine Day:  
 Oh yes. Oh yes.
@@ -1432,7 +1438,7 @@ Okay, thank you very much.
 Okay.
 
 [01:43:46] Art Bell:  
-All right, thank you. So almost everything has almost has the same answer. But for a lot of people, you're saying that are taking some sort of pharmaceutical medication now, there could be damage by going off it too soon
+All right, thank you. So almost everything has almost has the same answer. But for a lot of people, you're saying that are taking some sort of pharmaceutical medication now, there could be damage by going off it too soon-
 
 [01:43:59] Lorraine Day:  
 Or too. You don't want to stop medication abruptly, but you have to you know get off of it slowly. Although I will say that even my 85 year old mother, I was able to get her off of all of her four high blood pressure medications she'd been on for 35 years. I got her off in three weeks.
@@ -1441,7 +1447,7 @@ Or too. You don't want to stop medication abruptly, but you have to you know get
 Well, okay. Hold it right there, doctor. We'll be right back from the high desert. This is Coast to Coast AM. That's kind of the revenge of the daughter, I guess, huh? Remember when she said you got to drink milk? Well, mom, you got to take this. I guess mom took it. Anyway, hang in and we'll be right back.
 
 [01:44:59] Ross Mitchell:  
-Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the Wild Card line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:46:08] Art Bell:  
 My guest is Dr. Lorraine Day. Dr. Day has impeccable mainstream credentials. I mean, absolutely impeccable. She was on the faculty of the University of California, San Francisco School of Medicine as associate professor and vice chairman of the Department of Orthopedic Surgery. She was also chief of orthopedic surgery at San Francisco General Hospital, but she sings a very definitely different song now. It's a rough tune to listen to, but I guess it's the one you have to listen to if you want to get well. So we'll continue with phone calls, and we'll continue with Doctor Day in a moment. Filet mignon, hamburger. See how oriented we are once again, Doctor Lorraine Day. Doctor Day, welcome back.
@@ -1453,10 +1459,10 @@ Thank you.
 Well, you're probably scaring the hell out of everybody. I would imagine you certainly are scaring me.
 
 [01:47:10] Lorraine Day:  
-Well, the thing is, it's better to know than not to know because then you have the option to do whatever you want to do. Again, I've never told anybody how they have to eat. I don't tell anybody they have to follow the plan I used to get well. But everybody has the right to have the option available to them to remain healthy. Because everybody's sick and dying now, and there's not one family that hasn't been touched by cancer. And now cancer is the second leading cause of death in children. This is a terrible thing when parents realize that they have fed their children the very thing that that helped cause their disease. They don't want to do that, so they have to have the option of at least knowing what's going on. The diet that people are feeding their children is also causing very premature puberty. When children enter puberty at a very young age, it destroys their lives and it increases their risk of getting cancer. Little girls who enter puberty early have a much higher risk of getting breast cancer. If they become sexually active at a young age and have an abortion, they have a much higher risk of getting breast cancer. These are the kinds of things that parents need to know, and they're not being told by the medical establishment.
+Well, the thing is, it's better to know than not to know because then you have the option to do whatever you want to do. Again, I've never told anybody how they have to eat. I don't tell anybody they have to follow the plan I used to get well. But everybody has the right to have the option available to them to remain healthy. Because everybody's sick and dying now, and there's not one family that hasn't been touched by cancer. And now cancer is the second leading cause of death in children. This is a terrible thing when parents realize that they have fed their children the very thing that helped cause their disease. They don't want to do that, so they have to have the option of at least knowing what's going on. The diet that people are feeding their children is also causing very premature puberty. When children enter puberty at a very young age, it destroys their lives and it increases their risk of getting cancer. Little girls who enter puberty early have a much higher risk of getting breast cancer. If they become sexually active at a young age and have an abortion, they have a much higher risk of getting breast cancer. These are the kinds of things that parents need to know, and they're not being told by the medical establishment.
 
 [01:48:24] Art Bell:  
-Steve, in Niagara Falls, on the Canadian side, on the fast blast, asks Dr. Day, "You remarked on the negativity of coffee and so forth. Are these not vegetable-based items?"
+Steve, in Niagara Falls, on the Canadian side, on the Fast Blast, asks Dr. Day, "You remarked on the negativity of coffee and so forth. Are these not vegetable-based items?"
 
 [01:48:39] Lorraine Day:  
 Well, arsenic is a vegetable-based item too. I mean, you have to really be a little bit discriminating. Just because something is a vegetable, doesn't mean that it is edible. So that that's not really a legitimate question.
@@ -1477,7 +1483,7 @@ Dr. Day. I wanted to ask you about the water. How do we get the water, you know,
 Well, first of all, tap water is very contaminated. It contains lots of bacteria and viruses. The Centers for Disease Control publishes the statistics on waterborne illness in America, and it is huge. They don't tell the public, but they do tell the doctors. So I get those statistics. Also, tap water contains chlorine, which is a poisonous gas, and it contains fluoride, which is a constituent of rat poison, and it is very damaging to the body. And you don't want to use it. It can cause death in toothpaste if a child just swallows the amount of fluoride in toothpaste that they would use to brush their teeth. They can die. That's why they're now putting warning labels on toothpaste.
 
 [01:49:57] Caller 6 (Shirley):  
-But what I'm asking you, where would, how would we get the water, freshed, you know, able to drink instead, because the tap water here is poisonous.
+But what I'm asking you, where would, how would we get the water fresh, you know, able to drink it then? Because the tap water here is poisonous.
 
 [01:50:04] Lorraine Day:  
 I know. Well, the first thing you can do is either you can buy bottled water, you can get distilled water or purified drinking water, and check on the way that the company purifies it, or you can get your own distiller for about $250. You can distill all your own water, or you can get a system of reverse osmosis and carbon filtration put in your home.
@@ -1531,7 +1537,7 @@ But isn't this unnatural way of doing things that you describe? Doesn't it ultim
 Well, it can, but again, you know, it's like pesticides. When the animal eats grain or something with pesticides on it will concentrate those pesticides in its flesh. So when you eat one steak, you are eating far more pesticides than you if you eat like you know a quarter of a truckload of vegetables and fruits because of the concentration that the animal does of the pesticides.
 
 [01:53:40] Art Bell:  
-Okay, first time caller line. You're on the air with Dr. Lorraine Day. Good morning. Hello.
+Okay, first-time caller line. You're on the air with Dr. Lorraine Day. Good morning. Hello.
 
 [01:53:48] Caller 7 (Marcy):  
 Hello.
@@ -1579,13 +1585,13 @@ All right.
 Okay. Thank you.
 
 [01:55:32] Art Bell:  
-Right. Thank you. Mad cat disease, doctor?
+All right. Thank you. Mad cat disease, doctor?
 
 [01:55:35] Lorraine Day:  
 Yeah. Yeah.
 
 [01:55:36] Art Bell:  
-They've discovered mad cat. Mad cat disease. Well, look, cats. I know. I have three of them, and I promise you, if you put a vegetable, if you even if you know, you get them interested because you're eating, right? So they want some of whatever it is. If you put a vegetable down on the floor, there is no way the cat is going to the cat is going to sniff that, and they're going to look at you like, are you out of your mind?
+They've discovered mad cat disease. Mad cat disease. Well, look, cats. I know. I have three of them, and I promise you, if you put a vegetable, if you even if you know, you get them interested because you're eating, right? So they want some of whatever it is. If you put a vegetable down on the floor, there is no way the cat is going to sniff that, and they're going to look at you like, are you out of your mind?
 
 [01:55:59] Lorraine Day:  
 Well, maybe if you let them go for a couple of days without food, maybe they'll be more interested. You know, you do that with kids, children. If they don't want to eat their vegetables, you can just say, well, you know, you sit there till you eat it, or you know you'll get hungry.
@@ -1621,10 +1627,10 @@ Yes, indeed.
 That's correct, and they say they don't have to worry about looking over their shoulder while they're sleeping for someone to attack them.
 
 [01:57:41] Art Bell:  
-And they know that the warden's a veggie guy, and they're more likely to get on his. They want to get on his good side because that's the way you get out sooner. You're converted vegetarian.
+And they know that the warden's a veggie guy, and they're more likely to get on his- They want to get on his good side because that's the way you get out sooner. You're a converted vegetarian.
 
 [01:57:51] Lorraine Day:  
-Get out sooner, but I can tell you their lives are changing much more rapidly, and the return rate from that side of the prison is about one fourth of every other prison.
+Well, I don't know that they get out sooner, but I can tell you their lives are changing much more rapidly, and the return rate from that side of the prison is about one-fourth of every other prison.
 
 [01:58:02] Art Bell:  
 Now, why would that be?
@@ -1726,7 +1732,7 @@ Ah, with the mad cow disease, 1960s, the first farm I worked on, the farmer ther
 Right.
 
 [02:00:59] Caller 9:  
-Also, for our on the cats and the dogs.
+Also, for Art, on the cats and the dogs.
 
 [02:01:03] Art Bell:  
 Yes.
@@ -1756,7 +1762,7 @@ They love grass.
 They absolutely love grass. But they, I believe they eat it to throw up.
 
 [02:01:39] Lorraine Day:  
-Well, they eat it to be well. Well, when they're
+Well, they eat it to be well. Well, when they're-
 
 [02:01:44] Art Bell:  
 Frequently to be well. Yeah, but a lot of times after they eat grass, they throw up, right?
@@ -1822,13 +1828,13 @@ So, does anybody ever put down on a death certificate that a person died of the 
 Yeah, would that be a career-ending death certificate, doctor?
 
 [02:03:33] Lorraine Day:  
-Well, it could well be a career-ending death certificate when people would refuse to lie about certain diseases, such as those, they would lose their jobs. So, but see, BSE or bovine spongiform encephalopathy is technically a disease that occurs in cows. The disease that occurs in human beings is Creutzfeldt-Jakob, and that would be what would go down on the death certificate. But they don't really admit that Creutzfeldt-Jakob is actually human mad cow disease, except it didn't start. It what really wasn't discovered in America until after they started feeding rendering meats to animals.
+Well, it could well be a career-ending death certificate when people would refuse to lie about certain diseases, such as those, they would lose their jobs. So, but see, BSE or bovine spongiform encephalopathy is technically a disease that occurs in cows. The disease that occurs in human beings is Creutzfeldt-Jakob, and that would be what would go down on the death certificate. But they don't really admit that Creutzfeldt-Jakob is actually human mad cow disease, except it didn't start. It- what really wasn't discovered in America until after they started feeding rendering meats to animals.
 
 [02:04:18] Art Bell:  
 But again, doctor, aren't they able to show a difference between the prion seen in Europe and the prion seen here?
 
 [02:04:28] Lorraine Day:  
-Well, not necessarily in the on what they're showing is that the downer cows have a slightly different
+Well, not necessarily in the prion. What they're showing is that the downer cows have a slightly different-
 
 [02:04:37] Art Bell:  
 Different, yeah.
@@ -1846,13 +1852,13 @@ Well, I'll be happy to stay if you want me to.
 Oh, I'd love you to stay. All right, all right, then. In that case, stay right where you are. We'll break here at the top of the hour, and you will continue to have an opportunity to ask Dr. Lorraine Day whatever you will. From the high desert, this is Coast to Coast AM, and I'm Art Bell.
 
 [02:06:54] Ross Mitchell:  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:07:29] Art Bell:  
-Those are the correct numbers. If you want to talk to Doctor Day, and we're into telephones, open line, open lines with Doctor Day. We'll get right back to that. Once again, in the darkness, possibly in the storm. Here is Doctor Lorraine Day. Doctor, I've got another doctor who wrote me a fast blast here from California. Sounds like pure vegan propaganda to me, but see if you agree with this. We have no right to inflict suffering or death on any living creature, and until mankind can extend the circle of his compassion to include all living things, he'll never know peace.
+Those are the correct numbers. If you want to talk to Doctor Day, and we're into telephones, open line, open lines with Doctor Day. We'll get right back to that. Once again, in the darkness, possibly in the storm. Here is Doctor Lorraine Day. Doctor, I've got another doctor who wrote me a Fast Blast here from California. Sounds like pure vegan propaganda to me, but see if you agree with this. We have no right to inflict suffering or death on any living creature, and until mankind can extend the circle of his compassion to include all living things, he'll never know peace.
 
 [02:08:16] Lorraine Day:  
-Well, I think that's certainly right. I am not an animal rights activist. I think it would be wise for society to treat all creatures with kindness and humainness. But that's not primarily the reason I'm a vegetarian. I agree, as I said, I think that animals were meant to be our friends and not our dinner. But it is not healthy for people to eat them. What we don't want to do is start worshiping animals and you know make them the objects of our worship. But we certainly should treat them humanely.
+Well, I think that's certainly right. I am not an animal rights activist. I think it would be wise for society to treat all creatures with kindness and humaneness. But that's not primarily the reason I'm a vegetarian. I agree, as I said, I think that animals were meant to be our friends and not our dinner. But it is not healthy for people to eat them. What we don't want to do is start worshiping animals and you know make them the objects of our worship. But we certainly should treat them humanely.
 
 [02:08:55] Art Bell:  
 All right. Well, here's one more. Nick in Miami, Florida, says, Art. I hate to disagree with you. That's all right. Lots of people do. But my Rottweiler eats lima beans and squash. That's great. But yeah, but he goes on. But then again, he also eats grasshoppers and small rocks.
@@ -1879,7 +1885,7 @@ Really?
 Because she will eat. She will literally strip the tomatoes off the plants and eat them. And she's also a big fan of carrots, cucumbers, mushrooms, and onions.
 
 [02:09:54] Art Bell:  
-Okie, okie.
+Okie dokie.
 
 [02:09:55] Lorraine Day:  
 See, it's definitely your cat has definitely an inherited condition from the family.
@@ -1888,7 +1894,7 @@ See, it's definitely your cat has definitely an inherited condition from the fam
 Oh yeah, yeah. I'm a big vegetable eater myself. That's hard to believe. And hard to believe. All right. A piece of advice for changing the vegetables is start out with a vegetable that you like to eat, and get used to that, and then build.
 
 [02:10:18] Art Bell:  
-Short of going to jail, the one she talked about, there's no hope for me. All right. Thank you very much. First time caller line, you're on the air with Dr. Lorraine Day.
+Short of going to jail, the one she talked about, there's no hope for me. All right. Thank you very much. First-time caller line, you're on the air with Dr. Lorraine Day.
 
 [02:10:27] Caller 12:  
 Hi there, Art. Hi. Hi, Doctor Day.
@@ -1942,7 +1948,7 @@ Yes.
 Which is the same if you're eating vegetables or meat, you aren't getting the enzymes. If you eat it cooked, I'm not suggesting that people eat raw meat. That is very dangerous. All right, but when they did this study, they found out when the animals ate the food cooked that their offspring were starting to be defective, and within three to four generations, their offspring could no longer reproduce. There's a big infertility rate in America now that is being caused.
 
 [02:13:55] Art Bell:  
-Is that true? I you know I've heard.
+Is that true? I- you know, I've heard.
 
 [02:13:57] Lorraine Day:  
 It's true.
@@ -2005,22 +2011,28 @@ I mean, of course. I mean, they call it these things. It's an Asian flu or the C
 It is.
 
 [02:17:35] Lorraine Day:  
-Absolutely. Okay. So so the thing is, they cannot immunize you against the flu that's coming up unless they know and they have. May I'm not even suggesting that they are producing the flu virus, but the thing is, only way they could know what was coming up next is if they produced it. Otherwise, they have to vaccinate you against last year's flu, which will never be this year's flu.
+Absolutely. Okay. So the thing is, they cannot immunize you against the flu that's coming up unless they know and they have. May I'm not even suggesting that they are producing the flu virus, but the thing is, only way they could know what was coming up next is if they produced it. Otherwise, they have to vaccinate you against last year's flu, which will never be this year's flu.
 
 [02:17:57] Art Bell:  
-Well, I personally always suspected. I mean, if you watch the ads on TV, they know damn well when the flu is going around. They know exactly when flu is going around because that's when they advertise. And I've always suspected these little vice presidents being sent out with vials to our reservoirs. I'm sure that's not true, but
+Well, I personally always suspected. I mean, if you watch the ads on TV, they know damn well when the flu is going around. They know exactly when flu is going around because that's when they advertise. And I've always suspected these little vice presidents being sent out with vials to our reservoirs. I'm sure that's not true, but-
 
 [02:18:13] Lorraine Day:  
 But they're not going to. If they're going to put it in there, they're not going to vaccinate you against that one. All right, but if you go to my website at `drday.com`, I have a whole portion on vaccinations. Are they safe or effective? And I tell you how you can get waivers and how you never want to get another vaccination. One thing I'd like to finish up also,
 
 [02:18:34] Art Bell:  
-But just before you do, you said never another vaccination, Doctor. You said that the longevity that we do have now is attributed to the fact that childhood diseases have, to some degree, been eradicated. Not eradicated. How have they been? Yes, they have.
+But just before you do, you said never another vaccination, Doctor. You said that the longevity that we do have now is attributed to the fact that childhood diseases have, to some degree, been eradicated.
+
+[02:18:47] Lorraine Day:  
+Not by vaccination.
+
+[02:18:48] Art Bell:  
+How have they been eradicated? Yes, they have.
 
 [02:18:49] Lorraine Day:  
 No.
 
 [02:18:50] Art Bell:  
-Polio.
+Polio?
 
 [02:18:51] Lorraine Day:  
 No. No.
@@ -2029,7 +2041,7 @@ No. No.
 No.
 
 [02:18:52] Lorraine Day:  
-No. No. No. If you look, if you look on my website, you will see a book reference there showing that, in fact, these are government statistics showing that the incidence of polio was coming down dramatically long before vaccinations, because of better sanitation and things like that. So the incidence was coming way down with the introduction of both the oral and the injectable polio vaccine. The slope of the curve did not change one bit, meaning that it had no effect, except that after vaccinations were introduced, 80 percent of all cases of polio were caused by the vaccination that the child received.
+No. No. No. If you look, if you look on my website, you will see a book reference there showing that, in fact, these are government statistics showing that the incidence of polio was coming down dramatically long before vaccinations, because of better sanitation and things like that. So the incidence was coming way down with the introduction of both the oral and the injectable polio vaccine. The slope of the curve did not change one bit, meaning that it had no effect, except that after vaccinations were introduced, 80% of all cases of polio were caused by the vaccination that the child received.
 
 [02:19:35] Art Bell:  
 So you're saying the polio vaccine didn't kill polio? Polio died a natural death.
@@ -2059,7 +2071,7 @@ Yes. Good evening.
 Good evening.
 
 [02:20:41] Caller 13:  
-I just wondered if you heard the report. They're going to kill 400,000 head in I think it's France, but India or something. Phoned them up and asked if they could have them cows before they killed them. What? I heard that today on the radio. I also heard the thing about the cats. They're getting because the cats, the cows in the cat food, and also fish are now starting to do circles or something like that. I heard that in also.
+I just wondered if you heard the report. They're going to kill 400,000 head in I think it's France, but India or something. Phoned them up and asked if they could have them cows before they killed them. What? I heard that today on the radio. I also heard the thing about the cats. They're getting because the cats, the cow is in the cat food, and also fish are now starting to do circles or something like that. I heard that also.
 
 [02:21:13] Art Bell:  
 Yeah, there's a twirling disease.
@@ -2071,7 +2083,13 @@ Yeah, twirling disease. That's right. Okay, I have one question too. My brother-
 Yeah.
 
 [02:21:26] Caller 13:  
-Does your plan will it address that? Yeah. Can he go on it to get fixed up? Yes. Because now he just had a colostomy and he has to wear that bag and everything.
+Does your plan- will it address that? Yeah. Can he go on it to get fixed up?
+
+[02:21:31] Lorraine Day:  
+Yes.
+
+[02:21:32] Caller 13:  
+Because now he just had a colostomy and he has to wear that bag and everything.
 
 [02:21:35] Art Bell:  
 All right. Well, she's saying yes.
@@ -2080,10 +2098,10 @@ All right. Well, she's saying yes.
 Yes, he can reverse his colon disease, his colon cancer, because cancer is cancer, no matter where it is. It's caused by a violation of these ten laws of health. And one of the biggest causes of colon cancer is meat eating. You know, it goes through your intestines very slowly. It putrefies, and you reabsorb the toxins.
 
 [02:21:57] Art Bell:  
-Right. You talked about a few of the ten laws. You want to go through them?
+All right. You talked about a few of the ten laws. You want to go through them?
 
 [02:22:02] Lorraine Day:  
-Okay. Proper nutrition, as I talked about, I spent quite a bit of time. Exercise, water. Your body needs a minimum of ten glasses of water a day. When you drink caffeine, it causes your body to lose water, more water than comes in with the drink. The body is 75 percent water. The brain is 85 percent water. One of the biggest causes of Alzheimer's and Lou Gehrig's disease and Parkinson's is and cancer is dehydration. The next one is sunlight. Sunlight reduces the size of internal cancers, tumors, boosts your immune system. The next one is called temperance, where you eliminate the harmful substances from your diet, including refined sugar and NutraSweet and MSG and nicotine and caffeine and alcohol and things like that. Alcohol is a diuretic too, and so that dries out your body. You put alcohol on your hands, it dries out your skin. If you drink it dries out the inside of your body. And then the next one is fresh air. As I said, that the kind of air you breathe is very important because inside air causes your tumor to grow. And then proper rest at the proper time of night. The body needs to have its rest, and you cannot repair a car while you're driving it. So you have to have your proper rest at night, and then you have to learn how to get rid of your stress.
+Okay. Proper nutrition, as I talked about, I spent quite a bit of time. Exercise, water. Your body needs a minimum of ten glasses of water a day. When you drink caffeine, it causes your body to lose water, more water than comes in with the drink. The body is 75% water. The brain is 85% water. One of the biggest causes of Alzheimer's and Lou Gehrig's disease and Parkinson's is and cancer is dehydration. The next one is sunlight. Sunlight reduces the size of internal cancers, tumors, boosts your immune system. The next one is called temperance, where you eliminate the harmful substances from your diet, including refined sugar and NutraSweet and MSG and nicotine and caffeine and alcohol and things like that. Alcohol is a diuretic too, and so that dries out your body. You put alcohol on your hands, it dries out your skin. If you drink it dries out the inside of your body. And then the next one is fresh air. As I said, that the kind of air you breathe is very important because inside air causes your tumor to grow. And then proper rest at the proper time of night. The body needs to have its rest, and you cannot repair a car while you're driving it. So you have to have your proper rest at night, and then you have to learn how to get rid of your stress.
 
 I started out with meditation and visualization. I had some pretty horrible experiences. I went to the medical literature and found out that when you are practicing Eastern type of meditation, when you are subsequently confronted by another stress, your body reacts worse than if you hadn't been doing meditation at all. Whereas if you are practicing Bible study and prayer, and that's in the medical literature, that when you are then subsequently confronted by another stress, your body reacts far better. So I started reading my Bible. I started praying, and I learned to give my stress to the Lord. And the next one is an attitude of gratitude. Your attitude makes all the difference in the world. You have to give up grudge holding. Anger is the number one cause of death in America, and you have to get rid of it in order for your body to heal. You cannot heal if you are angry or harboring grudges. And the last one is benevolence. Selfishness is a problem with almost everyone, and you have to get outside yourself, and you have to forgive and forget and be interested in other people and willing to care for them. And then with those things, your health will spring forth speedily. You know, when you're angry, your stomach contracts, so you can't digest your food. Your intestinal peristalsis nervous system stops. You can't eliminate your waste, and your adrenal glands pour out all sorts of hormones like cortisol and adrenaline. That-
 
@@ -2118,22 +2136,22 @@ You will stipulate, though, that as of at least right now we all die.
 Oh yes, the thing, but we're not supposed to die of disease. We can die from just getting old and wearing out. If you look at certain figures, say in the Bible, Moses was 120 years old. He climbed Mount Sinai and laid down and died. Abraham died a natural death without disease. His wife Sarah did. His son Jacob did. Son Jacob did. These are people who died a natural death, but not from disease. Disease is not necessary for a person to die.
 
 [02:26:05] Art Bell:  
-So you think the biblical story of people living to incredible ages
+So you think the biblical story of people living to incredible ages-
 
 [02:26:11] Lorraine Day:  
-Before the flood
+Before the flood.
 
 [02:26:12] Art Bell:  
 Before the flood was absolutely correct? And you attributed to the way they lived and what they ate.
 
 [02:26:18] Lorraine Day:  
-Well, there were several other things. There was first of all, the atmosphere was much different. It was much higher oxygen content before the flood, and so so they could live longer. Secondly, there was a water canopy around the earth before the flood, which caused much more temperate conditions, and not the extremes of hot and cold. And then the other thing was they were not eating meat. When they started eating meat and all these other things changed, the oxygen content went down and all that. The life expectancy dropped from close to a thousand years to 120 years in like eight or ten generations.
+Well, there were several other things. There was first of all, the atmosphere was much different. It was much higher oxygen content before the flood, and so they could live longer. Secondly, there was a water canopy around the earth before the flood, which caused much more temperate conditions, and not the extremes of hot and cold. And then the other thing was they were not eating meat. When they started eating meat and all these other things changed, the oxygen content went down and all that. The life expectancy dropped from close to a thousand years to 120 years in like eight or ten generations.
 
 [02:26:57] Art Bell:  
 All right. Well, there you are, doctor. Hold on. We're at the bottom of the final hour. Doctor Lorraine Day is my guest. Food, and I'll bet even sex is a problem. Oh, it is. We covered that actually in prior shows.
 
 [02:27:44] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [02:28:59] Art Bell:  
 That's me, all right. Good morning, everybody. Dr. Lorraine Day is here with a pretty tough to swallow message in more ways than one. But you don't kill the messenger. You might argue about the message, but you don't kill the messenger. And so we'll get back to the messenger in a moment. All right, back to it. Dr. Lorraine Day is my guest. Now there's a link to her website on mine. If you're used to doing that, just go to the guest area and you can jump right over to her website and/or go directly. She also has a telephone number you may call if you are not a webby. And that phone number, 24 hours a day, is 1-800-574-2437. That's 1-800-574-2437. Right, doctor?
@@ -2142,13 +2160,13 @@ That's me, all right. Good morning, everybody. Dr. Lorraine Day is here with a p
 That's correct.
 
 [02:29:56] Art Bell:  
-Okay. All right. A lot of people are writing on the fast blast here. The lady needs a good steak.
+Okay. All right. A lot of people are writing on the Fast Blast here. The lady needs a good steak.
 
 [02:30:06] Lorraine Day:  
 Well, I'm well, and I survived what the doctors diagnosed as terminal cancer. And the people who are writing that are waiting for their own.
 
 [02:30:18] Art Bell:  
-Our first time caller line, you're on the air with Doctor Day.
+Our first-time caller line, you're on the air with Doctor Day.
 
 [02:30:23] Caller 14 (Mark):  
 Hi. Are we speaking to me?
@@ -2157,19 +2175,19 @@ Hi. Are we speaking to me?
 Yeah, we're speaking to you.
 
 [02:30:26] Caller 14 (Mark):  
-Okay, thank you. Yeah, I'm Mark from the suburban Philadelphia area, and on a cell phone.
+Okay, thank you. Yeah, I'm Mark from the suburban Philadelphia area.
 
 [02:30:31] Art Bell:  
-I can tell a cell. Yes, sir.
+And on a cell phone. I can tell a cell phone. Yes, sir.
 
 [02:30:32] Caller 14 (Mark):  
-Yes, sir. That's correct. I have kind of a two pronged question. One's concerning my doctor. I have glaucoma, and I go to a an ophthalmologist who is a surgeon at one of the probably one of the best known hospitals in the country as far as eyes are concerned. And in conversation with her, I listened to something that always struck me as a little strange up until tonight when I listened to some of the things that Dr. Day was saying. This lady has a hobby and spends all of her spare time working in her garden growing vegetables, and she will not use any pesticides or commercial fertilizers. She complains about the grubs and things like that, and she works like a dog to prevent these from spreading. And I'm just wondering if that's because she knows what Dr. Day knows.
+Yes, sir. That's correct. I have kind of a two-pronged question. One's concerning my doctor. I have glaucoma, and I go to a an ophthalmologist who is a surgeon at one of the probably one of the best known hospitals in the country as far as eyes are concerned. And in conversation with her, I listened to something that always struck me as a little strange up until tonight when I listened to some of the things that Dr. Day was saying. This lady has a hobby and spends all of her spare time working in her garden growing vegetables, and she will not use any pesticides or commercial fertilizers. She complains about the grubs and things like that, and she works like a dog to prevent these from spreading. And I'm just wondering if that's because she knows what Dr. Day knows.
 
 [02:31:31] Lorraine Day:  
 Well, that's right. What if you were at my house and I fixed a nice big salad for you, and I said before you can eat it, I have to spray it with Raid.
 
 [02:31:40] Caller 14 (Mark):  
-You know
+You know-
 
 [02:31:41] Lorraine Day:  
 That would not be very appetizing.
@@ -2217,7 +2235,7 @@ I can actually hear my stomach sloshing around.
 Well, good. That's a good sign.
 
 [02:34:08] Art Bell:  
-But it's not fun. I mean, you have this monstrous glass of water put in front of you several times a day, and oh man, another glass of water. Shh.
+But it's not fun. I mean, you have this monstrous glass of water put in front of you several times a day, and oh man, another glass of water. Sheesh.
 
 [02:34:19] Lorraine Day:  
 Well, that's one reason you feel as well as you do.
@@ -2238,7 +2256,7 @@ In the desert of the White Sea, if you know it, white doesn't snow. Lorraine, wh
 What?
 
 [02:34:44] Caller 15 (Missing Learjet Tim):  
-And plugged it. Pulled out the juicer and destroyed a bunch of carrots.
+I unplugged it. Pulled out the juicer and destroyed a bunch of carrots.
 
 [02:34:47] Lorraine Day:  
 Good for you. Good for you.
@@ -2295,7 +2313,7 @@ Well, I'll tell you a little story for all you juicers out there, and this is a 
 That's because you have beets in it.
 
 [02:37:49] Art Bell:  
-That's right. There were beets in it, and I-I'll tell you, I thought I-I said, "Come here, this is it. It's the end." Yeah. Yeah. Well.
+That's right. There were beets in it, and I'll tell you, I thought I- I said, "Honey, come here, this is it. It's the end." Yeah. Yeah. Well.
 
 [02:37:58] Lorraine Day:  
 Well, beets will also make your stool red as well as your urine red. You just have to know that.
@@ -2304,7 +2322,7 @@ Well, beets will also make your stool red as well as your urine red. You just ha
 Yeah, but you don't know that until you've had your first juice.
 
 [02:38:08] Lorraine Day:  
-With is not beet juice in every juice.
+Well, there's not beet juice in every juice.
 
 [02:38:11] Art Bell:  
 God, I thought I was dying. That was it. East of the Rockies, you're on the air with Dr. Lorraine Day. Hello. Hello. Going once.
@@ -2328,13 +2346,13 @@ Hi. I got one question.
 Yes.
 
 [02:38:28] Caller 16 (Jerry):  
-Gary Null had a he was quoting from the Lancet and was a test done late last year and has something to do with a triggering mechanism possibility that creates mad cow because he had rats. The scientists tested on like 30 rats that showed the symptoms. I had the spongiform in the brain, but they didn't show the symptoms that rats would normally have going through mazes. They didn't bump into walls, all that kind of stuff that would indicate that they were infected. Then they ground, but these animals lived a normal life and they had no symptoms at all. But their brain was Swiss cheese. Then they did they ground up the brain tissue and injected it into the animals unaffected. Within 60 days, these animals came down with the disease and died, thereby hinting that there might be a triggering mechanism. My thinking is, with these five-year-olds that were getting it in England, could this prion be attaching itself to, let's say, the sperm or the ovum, and have a let's say an already a 15-year or cycle to its existence, and when it gets into a child, its immune system is already compromised by all the dumb food they're eating and the fact that they have an immature immune system. Bang! All of a sudden, they get the disease and they die.
+Gary Null had a- he was quoting from The Lancet and was a test done late last year and it had something to do with a triggering mechanism possibility that creates mad cow because he had rats. The scientists tested on like 30 rats that showed the symptoms. I had the spongiform in the brain, but they didn't show the symptoms that rats would normally have going through mazes. They didn't bump into walls, all that kind of stuff that would indicate that they were infected. Then they ground, but these animals lived a normal life and they had no symptoms at all. But their brain was Swiss cheese. Then they did they ground up the brain tissue and injected it into the animals unaffected. Within 60 days, these animals came down with the disease and died, thereby hinting that there might be a triggering mechanism. My thinking is, with these five-year-olds that were getting it in England, could this prion be attaching itself to, let's say, the sperm or the ovum, and have a let's say an already a 15-year or 20-year cycle to its existence, and when it gets into a child, its immune system is already compromised by all the dumb food they're eating and the fact that they have an immature immune system. Bang! All of a sudden, they get the disease and they die.
 
 [02:40:00] Lorraine Day:  
 Well, first of all, I'd have to look at that article and look at it to see if clearly that's what it says.
 
 [02:40:09] Caller 16 (Jerry):  
-Well, Gary said it was just preliminary, so I
+Well, Gary said it was just preliminary, so I-
 
 [02:40:11] Lorraine Day:  
 Yeah, well, it's probably we'd have to see a lot more evidence for that. But the problem is the children now are developing cancer. Some children are born with cancer. It doesn't have to have anything attached to the sperm. We children are getting cancer at younger and younger ages. You have to look at what the mother has been eating, and the way she's been living.
@@ -2376,7 +2394,7 @@ Okay.
 Dr. Day, I am a vegetarian, and I have been diagnosed with FSGS kidney disease, and I get acupuncture and chiropractic.
 
 [02:41:50] Lorraine Day:  
-When you say FSGS, just excuse me for a minute. I'm sorry. When you say FSGS, you're going to have to suggest what you're meaning because there are many different acronyms in medicine that mean different things. So
+When you say FSGS, just excuse me for a minute. I'm sorry. When you say FSGS, you're going to have to suggest what you're meaning because there are many different acronyms in medicine that mean different things. So-
 
 [02:42:00] Caller 17 (Jen):  
 It's focal segmental glomerulosclerosis.
@@ -2388,7 +2406,7 @@ Glomerulosclerosis. Okay.
 Yes, and I have been told there's no cure for it. I lead a very healthy lifestyle, and what can I do about this disease? Is am I just doomed to be put on dialysis and kidney transplant, or is there anything that I can do?
 
 [02:42:22] Lorraine Day:  
-No, there. There. Yes, there is something you can do. You are not doomed. There is no incurable disease. Okay. There is no incurable disease, and even if you are eating quite well, I would suggest that you start looking at other things in your life besides your food, and you may not be eating as pure as you think. If you look at my video Diseases Don't Just Happen, you will see the kinds of things that we're doing to ourselves to destroy ourselves, and you may get some idea. If you go my website and look at a personal letter, look at that, and then the video " Diseases Don't Just Happen." I think you'll find the answers.
+No, there. There. Yes, there is something you can do. You are not doomed. There is no incurable disease. Okay. There is no incurable disease, and even if you are eating quite well, I would suggest that you start looking at other things in your life besides your food, and you may not be eating as pure as you think. If you look at my video Diseases Don't Just Happen, you will see the kinds of things that we're doing to ourselves to destroy ourselves, and you may get some idea. If you go my website and look at a personal letter, look at that, and then the video "Diseases Don't Just Happen." I think you'll find the answers.
 
 [02:42:58] Caller 17 (Jen):  
 Okay,
@@ -2403,27 +2421,27 @@ Awesome, thank you.
 Okay,
 
 [02:43:02] Art Bell:  
-All right. Thank you for the call. First time caller line, your turn with Dr. Day.
+All right. Thank you for the call. First-time caller line, your turn with Dr. Day.
 
-[02:43:07] Caller 18:  
+[02:43:07] Caller 18 (Dorothy):  
 Hi.
 
 [02:43:07] Art Bell:  
 Hello.
 
-[02:43:07] Caller 18:  
+[02:43:07] Caller 18 (Dorothy):  
 I'm calling from Southern New Mexico.
 
 [02:43:11] Art Bell:  
 Okay.
 
-[02:43:11] Caller 18:  
-Dr. Day, I am right now suffering from widespread urticaria, hives, with resultant sleep loss, and my blood pressure has gone sky high. My pulse is racing, and I went to my doctor today, and she's an internist. I have faith in her. However, I feel like I'm getting overmedicated. Is this my system breaking down? My immune system breaking down, or what is happening?
+[02:43:11] Caller 18 (Dorothy):  
+My name is Dorothy. I am right now suffering from widespread urticaria, hives, with resultant sleep loss, and my blood pressure has gone sky high. My pulse is racing, and I went to my doctor today, and she's an internist. I have faith in her. However, I feel like I'm getting overmedicated. Is this my system breaking down? My immune system breaking down, or what is happening?
 
 [02:43:44] Lorraine Day:  
 Yes, it is your immune system breaking down, and your urticaria, which is generalized itching, which can be very severe, is not due to a deficiency of drugs. She's giving you medication. It's not going to cure your problem. What it is doing, it is going to make you more lethargic, and it's going to have lots of other side effects. What you need to do is stop the things that are causing this severe itching. One of the things can be dairy products. The other thing is not enough water. You've got to rehydrate your body. Eliminate all dairy products, including cheese, and all of those kinds of things, and start looking at what you're putting in your body, as well as the stress that you're under.
 
-[02:44:23] Caller 18:  
+[02:44:23] Caller 18 (Dorothy):  
 Well, I all of those things. Great deal.
 
 [02:44:25] Lorraine Day:  
@@ -2433,7 +2451,7 @@ And again, you go to my website. You can look. I've got information on the video
 You know, Doctor Day, I want to ask you this on behalf of all of us out here who are probably like I am. Almost everything that's fun isn't good for you. Now, I suppose you would argue that it's only fun because that's what we're used to as having fun. But tell me, you can really get to the point where all you want, all you want in life, is a good carrot, or you know, a good squash, or a good bunch of celery, or something, and you don't occasionally want a big quarter pounder with fries.
 
 [02:45:26] Lorraine Day:  
-No, no, I never want a quarter pounder with fries. Never tell you that. No, never. But I'll tell you this: I enjoy eating. I enjoy eating as much as most people do, but it's not the main focus of my life. And so when my life is at stake, I can give up whatever is necessary, and besides that, I enjoy eating a lot. And anybody who comes to my house, whether they're a meat eater or not, always enjoys the food. I mean, and it's not just passable; it is excellent. I could cook you meal after meal after meal that you would enjoy, and you would never miss your meat.
+No, no, I never want a Quarter Pounder with fries, I can tell you that. No, never. But I'll tell you this: I enjoy eating. I enjoy eating as much as most people do, but it's not the main focus of my life. And so when my life is at stake, I can give up whatever is necessary, and besides that, I enjoy eating a lot. And anybody who comes to my house, whether they're a meat eater or not, always enjoys the food. I mean, and it's not just passable; it is excellent. I could cook you meal after meal after meal that you would enjoy, and you would never miss your meat.
 
 [02:46:03] Art Bell:  
 Oh, that's a challenge. I'd like to see that.
@@ -2448,10 +2466,10 @@ Well, all right. I've got. I would have to see that to believe it. I mean, if th
 Absolutely.
 
 [02:46:24] Art Bell:  
-All right. Let's run over it one more time. Your website is
+All right. Let's run over it one more time. Your website is?
 
 [02:46:29] Lorraine Day:  
-`www.drday.com`, and the phone number is 1-800-574-2437. That's 1-800-574-2437. And there's information on mad cow disease, vaccinations, cancer, AIDS, attention deficit disorder, and just about anything else you'd like to know.
+`www.drday.com`, `drday.com`, and the phone number is 1-800-574-2437. That's 1-800-574-2437. And there's information on mad cow disease, vaccinations, cancer, AIDS, attention deficit disorder, and just about anything else you'd like to know.
 
 [02:46:52] Art Bell:  
 All right. When do you anticipate that American health authorities will have no choice but to admit that mad cow is present, and they'll begin to talk about steps they're taking and so forth and so on?
@@ -2460,7 +2478,7 @@ All right. When do you anticipate that American health authorities will have no 
 Well, they're already doing that. They're already talking about steps that they're taking to make sure that they don't have it here. Although I'm sure they know that it's already here. Even Stan Prusiner says it is most likely in this country. He's being politically correct. I would think that within three years they would not be able to avoid it. Although I can't tell, they can lie a lot. They did in the AIDS epidemic for a long, long time, and they continue to lie.
 
 [02:47:36] Art Bell:  
-Yes, but with the pressure of knowing what's happening in Europe, it seems to me that at some point it will
+Yes, but with the pressure of knowing what's happening in Europe, it seems to me that at some point it will-
 
 [02:47:42] Lorraine Day:  
 Break.
