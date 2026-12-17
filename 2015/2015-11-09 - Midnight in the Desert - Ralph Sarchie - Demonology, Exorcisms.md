@@ -23,16 +23,16 @@ All right. Well, you heard what I said before the break, and I really am startin
 Well, it's a good question, and I don't believe there's a simple answer to that, and I don't believe you know there is a single factor. I think there's a lot of things attributing to it, you know, things that we don't see. You know, I look at the total breakdown of society as far as you know any kind of spirituality is concerned, and I see God being pushed out of society more and more.
 
 [00:08:26] Art Bell:  
-It actually goes right into our topic, doesn't
+It actually goes right into our topic, doesn't it?
 
 [00:08:29] Ralph Sarchie:  
-It? Yeah, pretty much it does. Everything leads back to those roads, as far as I'm concerned. You know, that's the way I view the world.
+Yeah, pretty much it does. Everything leads back to those roads, as far as I'm concerned. You know, that's the way I view the world.
 
 [00:08:38] Art Bell:  
-When did you and I last interview,
+When did you and I last interview, Ralph?
 
 [00:08:39] Ralph Sarchie:  
-Ralph? It was October of 2001.
+It was October of 2001.
 
 [00:08:44] Art Bell:  
 Holy mackerel! Okay, back then I asked you about Father Malachi, and you and I share a trait. We both were friends with Father Martin, and I asked you about his death. Then, boy, there has been so much speculation and talk about Father Martin's death. Do you have any further thoughts on it, or do you think as you thought then?
