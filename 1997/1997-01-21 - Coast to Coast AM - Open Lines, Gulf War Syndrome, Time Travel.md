@@ -1326,7 +1326,7 @@ Yes.
 Okay. I'd like to order one of those.
 
 [00:51:52] Art Bell:  
-Well, I I don't take orders. You'll have to call one eight hundred five two two eight eight six three.
+Well, I I don't take orders. You'll have to call 1-800-522-8863.
 
 [00:51:58] Caller 21:  
 Okay, that's not the reason why I was calling.
