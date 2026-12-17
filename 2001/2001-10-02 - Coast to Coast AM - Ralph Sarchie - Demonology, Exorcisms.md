@@ -1063,19 +1063,19 @@ Have you ever, during the course of an exorcism, begun to feel yourself fail in 
 Well, probably one of the most profound things that happened to me in an exorcism was these frightening visions that pop into your mind, things that I wouldn't even want to discuss. You know, I wrote about a lot of these things in the book. I wouldn't go into them because I really just don't. I don't want to relive that.
 
 [01:26:08] Art Bell:  
-All right, your book. It's called Beware of the Night.
+All right, your book. It's called *Beware of the Night*.
 
 [01:26:13] Ralph Sarchie:  
-Beware the Night, right?
+*Beware the Night*, right?
 
 [01:26:13] Art Bell:  
-Beware the Night, and of course, as always, it's available. I think, folks, on `Amazon.com`. I presume it is, right?
+*Beware the Night*. And of course, as always, it's available, I think, folks, on `amazon.com`. I presume it is, right?
 
 [01:26:20] Ralph Sarchie:  
 Yes.
 
 [01:26:21] Art Bell:  
-Okay, Sergeant. So people can go to my website, `ArtBell.com`. Just go to tonight's guest info; it'll take you over there for the book, Beware the Night, which is, I guess, a detailed account of some of these things you went through, Sergeant.
+Okay, Sergeant. So people can go to my website, `artbell.com`. Just go to tonight's guest info. It'll take you over there for the book, *Beware the Night*, which is, I guess, a detailed account of some of these things you went through, Sergeant?
 
 [01:26:36] Ralph Sarchie:  
 Yes, yes. I've gone into specific cases that I felt was consistent with the point that I wanted to bring about demonic and how they, you know, how they work in our lives. So it's not just a book of cases; it's a book of where I go into explaining exactly what's going on in the case and why it's going on,
@@ -1111,7 +1111,7 @@ Yep. All right. By the way, your compatriots, Brooklyn South 67th Precinct, are 
 Call Art Bell in the Kingdom of Nye, from west of the Rockies at 1-800-618-8255, east of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:31:19] Art Bell:  
-Beware the night. Has a title I like, and I can get into Beware the Night. That's the title of the sergeant's book, and if you'd like to look into it, go to my website, simply `artbell.com`. Just click on. Actually, let me take you right there. Click on tonight's guest information. You will see Sergeant's name. Click on the link and you'll go over to `Amazon.com` and you'll be able to order the book. Get it on the way. Good late night reading, I would think. Is it possible to be possessed without knowing?
+*Beware the Night*. Has a title I like, and I can get into *Beware the Night*. That's the title of the sergeant's book, and if you'd like to look into it, go to my website, simply `artbell.com`. Just click on. Actually, let me take you right there. Click on tonight's guest information. You will see the sergeant's name. Click on the link and you'll go over to `amazon.com` and you'll be able to order the book, get it on the way. Good late night reading, I would think. Is it possible to be possessed without knowing?
 
 [01:31:57] Ralph Sarchie:  
 Well, usually what happens is they'll know something is wrong. There is something alien. A lot of people don't understand what's happening to them, though. Especially when they're attacked through the intellect. There are demons that will attack through intellect. There are other demons that I call the brutes. They just attack with brute force. They just possess somebody. It's plain and simple, just like that.
@@ -1594,7 +1594,7 @@ Sergeant, sir, congratulations on your book sales moving up a bit.
 Thank you. Thank you.
 
 [02:04:07] Caller 16 (Mark):  
-And that's not all, Art. Although he's a big help, you pretty much have sold your own book, sir.
+And that's not all Art. Although he's a big help, you pretty much have sold your own book, sir.
 
 [02:04:14] Ralph Sarchie:  
 Thank you very much.
