@@ -5,9 +5,9 @@
 **Topic:** Search for Extraterrestrial Intelligence  
 
 [00:00:00] Art Bell:  
-From Tom on the wormhole, Art, the earbuds are so good from the C. Crane Company that I can hear you snort when you laugh? Really? You mean like that? I got the premium wood ones. He says I highly recommend. They fit well and love me! Thanks for the excellent advice. Regards, Tom in Reno with an H. I guess it's Rhino. Anyway, Telos for the great sound. Thank you, Keith Rowland, my webmaster, I've found out, of 20 years now. My producer, Heather Wade. All of you out there, the BellGab website, great bunch of vaguely lovable, grumpy, interesting people. A site called People Who Love Art Bell, `midnightindesert.com`. The BellGab web. I said that The StreamGuys who get it to you `LV.net`, and they get it to the StreamGuys, and then of course our, you know, our commercial guy. If you want to run a commercial, you'd be well served since we have so few. Contact Peter Eberhart. You can find him at `ArtBell.com`.
+From Tom on the wormhole, Art, the earbuds are so good from the C. Crane Company that I can hear you snort when you laugh? Really? You mean like that? I got the premium wood ones. He says I highly recommend. They fit well and love me! Thanks for the excellent advice. Regards, Tom in Reno with an H. I guess it's Rhino. Anyway, Telos for the great sound. Thank you, Keith Rowland, my webmaster, I've found out, of 20 years now. My producer, Heather Wade. All of you out there, the BellGab website, great bunch of vaguely lovable, grumpy, interesting people. A site called People Who Love Art Bell, `midnightindesert.com`. The BellGab web. I said that The StreamGuys who get it to you `lv.net`, and they get it to the StreamGuys, and then of course our, you know, our commercial guy. If you want to run a commercial, you'd be well served since we have so few. Contact Peter Eberhardt. You can find him at `artbell.com`.
 
-All right. Just a couple things to note. One, China rattled entire global financial markets by announcing they are devaluing their currency. Now, Do you know what that means? And that means that things from China are going to get cheaper. They're trying to stimulate their economy. It declined by 1.9 percent. That's big. That really is big, folks. The biggest drop in a decade. And so things from China will get cheap, but it's not necessarily good for us. The Donald made a big deal of that, and he's right about that. A young Mississippi couple who are charged with attempting to join the Islamic State were held without bail Tuesday. So two more want to go over there and fight. Why I don't know. Why Americans are doing that I don't know. A random encounter leads to astonishing discoveries. This is pretty amazing. Between two men, who get this, they didn't know each other, but they had still managed to lead the same life, with wives, and children all of the same name. They had the same cars, the same vacation spot, which is, by the way, where they met each other. Psychologist Chris Mackey says, in his years spent as a therapist, he's begun to understand something about synchronicity. I mean, what are the odds of that? Right, two lives identically led, just less than one tenth of one percent difference between them. Actually, no difference at all. It would just be too weird. It's like I would go on vacation, meet another guy who looks like me, meet his wife named Airyn, and his daughter named Asia, and we're driving identical cars, color everything. That is just simply too weird. That was from `Anonymous.com`, `Anomalous.com`, and what a good website that is.
+All right. Just a couple things to note. One, China rattled entire global financial markets by announcing they are devaluing their currency. Now, Do you know what that means? And that means that things from China are going to get cheaper. They're trying to stimulate their economy. It declined by 1.9 percent. That's big. That really is big, folks. The biggest drop in a decade. And so things from China will get cheap, but it's not necessarily good for us. The Donald made a big deal of that, and he's right about that. A young Mississippi couple who are charged with attempting to join the Islamic State were held without bail Tuesday. So two more want to go over there and fight. Why I don't know. Why Americans are doing that I don't know. A random encounter leads to astonishing discoveries. This is pretty amazing. Between two men, who get this, they didn't know each other, but they had still managed to lead the same life, with wives, and children all of the same name. They had the same cars, the same vacation spot, which is, by the way, where they met each other. Psychologist Chris Mackey says, in his years spent as a therapist, he's begun to understand something about synchronicity. I mean, what are the odds of that? Right, two lives identically led, just less than one tenth of one percent difference between them. Actually, no difference at all. It would just be too weird. It's like I would go on vacation, meet another guy who looks like me, meet his wife named Airyn, and his daughter named Asia, and we're driving identical cars, color everything. That is just simply too weird. That was from `anonymous.com`, `anomalous.com`, and what a good website that is.
 
 All right, I'm going to read this and then I'll break. Now I don't want a response to this tonight. Maybe we'll do it Friday. It's going to open the doors of whatever I don't know what's going to open. Have you noticed there is- This is all over the internet. So I just simply can't and won't ignore it. "Have you noticed there is a tremendous amount of internet buzz about the month of September 2015? Never before have I seen so much speculation about what would happen in one particular month. Some people believe that we're going to see an economic collapse next month. Others believe there's going to be some sort of historic natural disaster. Others convinced judgment day is coming. So right now, large numbers of Americans are apparently stocking up on emergency food and supplies like crazy. I'm beginning to get a little concerned about the period myself. Several weeks ago, I think I did express a belief that chaos will begin once the summer ends. These are the last days of normal life in America." People are saying, "just about everything that we currently take for granted is about to be shaken." "It seems a lot of people lately are having a gut feeling that something really, really big is about to unfold, but nobody knows exactly what it is. Maybe people are feeling this way because of the events that you know are taking place around them now. Signs in the heavens, military stockpiling, politically disturbing events. There does appear to be a confluence of activity in both the political and spiritual realms, culminating in 2015, causing people's alarms to go off." So this is all over the internet. I'm not going to talk about it. In fact, I refuse to talk about it now. But we may talk about it Friday. It will open the gates of whatever.
 
@@ -47,7 +47,7 @@ How long has it been since we talked?
 Well, I don't really know. I think it's-I don't know-maybe three years, two, three years, something like that.
 
 [00:07:50] Art Bell:  
-Mm-hmm. At least that long, I would say. SETI, it goes on to say, the search for extraterrestrial intelligence is an exploratory science that seeks evidence of life in the universe by looking for some signature of its technology. And in a moment, when we get back, I will ask Seth exactly what kind of? It's very interesting. What kind of signatures they might be looking for? As we have Seth on, I'm going to dispense with some telephone number stuff right now. You've got the landline number right. It's area code 952-225-5278. Once again, 952-225-5278. Now, you can also call us on Skype from North America. The way to do it on your iPhone or your computer, whatever, just bring up Skype and put in MITD51, MITD51. If you're outside the U.S., MITD55. That's as in Midnight in the Desert, MITD55, and give us a call anytime. We may start taking calls during the show with Seth, sort of occasionally, you know, peppering it with calls, sort of just playing around with a different format. All right, welcome back, Seth.
+Mm-hmm. At least that long, I would say. SETI, it goes on to say, the search for extraterrestrial intelligence is an exploratory science that seeks evidence of life in the universe by looking for some signature of its technology. And in a moment, when we get back, I will ask Seth exactly what kind of? It's very interesting. What kind of signatures they might be looking for? As we have Seth on, I'm going to dispense with some telephone number stuff right now. You've got the landline number right. It's area code 952-225-5278. Once again, 952-225-5278. Now, you can also call us on Skype from North America. The way to do it on your iPhone or your computer, or whatever, just bring up Skype and put in MITD51, MITD51. If you're outside the U.S., MITD55. That's as in Midnight in the Desert, MITD55, and give us a call anytime. We may start taking calls during the show with Seth, sort of occasionally, you know, peppering it with calls, sort of just playing around with a different format. All right, welcome back, Seth.
 
 [00:09:16] Seth Shostak:  
 Thanks, Art. I'm here. I'm awaiting those calls.
@@ -128,7 +128,7 @@ Well, it is. They don't have to do that. It's not that they're you know kind of 
 Arecibo.
 
 [00:15:54] Seth Shostak:  
-Yeah, Arecibo, but you know, Arecibo's fixed in the ground. It's a big antenna down in Puerto Rico. It's a thousand feet across. It's huge, but you know, it can't. You can't turn it. You can't twist it. You can't build that kind of structure. It's too expensive. So you build a lot of. It's like taking Arecibo and hitting it with a hammer or something, break it up into, you know, dozens, maybe hundreds of small antennas, and then you can get very much the same performance with something you can afford to build.
+Yeah, Arecibo, but you know, Arecibo's fixed in the ground. It's a big antenna down in Puerto Rico. It's 1,000 feet across. It's huge, but you know, it can't. You can't turn it. You can't twist it. You can't build that kind of structure. It's too expensive. So you build a lot of. It's like taking Arecibo and hitting it with a hammer or something, break it up into, you know, dozens, maybe hundreds of small antennas, and then you can get very much the same performance with something you can afford to build.
 
 [00:16:18] Art Bell:  
 Mm-hmm. So if you were to suddenly start getting some kind of signal, just an example, something weak, you could focus all of your antennas, or as many as possible, on that one source. Have the collective gain hear it better.
@@ -158,7 +158,7 @@ Right? It's depressing, but it's good for the Silicon Valley. So they'll sell yo
 All right, we well actually, not everybody knows about the Wow signal. Let's go over that incredible event that occurred to SETI. You had what you called the Wow signal, which is?
 
 [00:18:36] Seth Shostak:  
-Well, Wow signal. Yeah, we didn't pick it up actually. In fact, it was before the SETI Institute, which is where I work, before the SETI Institute was actually founded. That came later, but this was a SETI experiment being run at Ohio State University, which is in Columbus, Ohio, I think. And they had a big antenna there that they'd been using for astronomy, radio astronomy. But the you know it sort of outlived its usefulness, but it was still there, and it was a perfectly good antenna. So they said, okay, what we're going to do is just put the brakes on it. We're going to have it just park here, just aimed in one direction. You might think, well, that's not terribly interesting, but of course the Earth does rotate, and so you know it's looking at one spot on the sky, but you know the sky kind of sweeps across it as the Earth revolves, and so they just put a you know I think it was like a 64-channel receiver. I don't know how many channels their receiver had. It wasn't thirty million. It was a small number. This was in 1977, and you know it would just look for signals, and every morning, one of the astronomers, a guy by the name of Jerry Ehman, actually that was the guy's name, he would come in to the observing room. In those days, they print out the results on paper, for people who remember those big line printers that computers used to have, and he would just flip through the paper and look for a signal. And one day, he came in and there was a big signal, and he wrote "Wow!" next to it. So that became known as the Wow signal. I mean, this is maybe the triumph of marketing over product, because you know all those other signals that were found, and there were many others that were found in those days. They didn't have such a nifty name, and they're not remembered. But the question is, was it ET?
+Well, Wow signal. Yeah, we didn't pick it up actually. In fact, it was before the SETI Institute, which is where I work, before the SETI Institute was actually founded. That came later, but this was a SETI experiment being run at Ohio State University, which is in Columbus, Ohio, I think. And they had a big antenna there that they'd been using for astronomy, radio astronomy. But the you know it sort of outlived its usefulness, but it was still there, and it was a perfectly good antenna. So they said, okay, what we're going to do is just put the brakes on it. We're going to have it just park here, just aimed in one direction. You might think, well, that's not terribly interesting, but of course the Earth does rotate, and so you know it's looking at one spot on the sky, but you know the sky kind of sweeps across it as the Earth revolves, and so they just put a you know I think it was like a 64-channel receiver. I don't know how many channels their receiver had. It wasn't 30 million. It was a small number. This was in 1977, and you know it would just look for signals, and every morning, one of the astronomers, a guy by the name of Jerry Ehman, actually that was the guy's name, he would come in to the observing room. In those days, they'd print out the results on paper, for people who remember those big line printers that computers used to have, and he would just flip through the paper and look for a signal. And one day, he came in and there was a big signal, and he wrote "Wow!" next to it. So that became known as the Wow signal. I mean, this is maybe the triumph of marketing over product, because you know all those other signals that were found, and there were many others that were found in those days. They didn't have such a nifty name, and they're not remembered. But the question is, was it ET?
 
 [00:20:07] Art Bell:  
 Okay? What have do you have a recording of the Wow signal?
@@ -191,7 +191,7 @@ So, in other words, these were meaningful.
 They were just the intensity of the signal. That's all it was. It just went up and it came back down, and that's it. And if you listened to it, you wouldn't hear anything. You would just hear some static that went. That's it.
 
 [00:21:29] Art Bell:  
-That's it. Pretty cool.
+That's it. That's pretty cool.
 
 [00:21:31] Seth Shostak:  
 Yeah, that's kind of neat. But you can't dance to it. The thing is that that telescope was programmed to automatically reobserve everything a minute later. They sort of you know check it out.
@@ -200,7 +200,7 @@ Yeah, that's kind of neat. But you can't dance to it. The thing is that that tel
 Yeah, but the Earth is turning.
 
 [00:21:46] Seth Shostak:  
-It is, it is. But they offset the receiver in such a way that it would look at the same.
+It is, it is. But they offset the receiver in such a way that it would look at the same spot in the sky.
 
 [00:21:52] Art Bell:  
 I see, I see, I see.
@@ -224,7 +224,7 @@ Yes, there have been attempts since that time. I mean, this is quite a while ago
 Got it.
 
 [00:23:09] Leo Ashcraft:  
-For Dark Matter News, I'm Leo Ashcraft. Our next story comes to us from Open Minds TV. There, they headline a leaked UFO video that was captured by Homeland Security. A group of UFO researchers with backgrounds in science have come together to analyze an alleged UFO video that they have confirmed comes from the Department of Homeland Security. The object in the video was captured by a thermal imaging camera on DHS aircraft, and according to the researchers, it exhibits characteristics that cannot be explained by any known aircraft or natural phenomenon. The video is overlaid with the sort of telemetry one would expect from a military or law enforcement thermal image camera. It shows an object apparently moving very quickly over land and then into the ocean. It seems to be tumbling or changing shape. It moves over buildings, through trees, and eventually over the ocean. Then things get weird. The object appears to go in and out of the ocean without slowing down, and at the end of the video, is either joined by another object or breaks into two. Several communications from alleged DHS employees indicate the video has caused quite a stir on the base. Is alien technology being demonstrated in this video? You can take a look at the report yourself, which researchers say took over 1,000 man-hours to complete. It indicates that whatever took place, it is certainly unusual. The entire report is 161 pages long and thoroughly explains their work and how they came to their conclusions. To take a look at the report and this astonishing UFO video, visit `darkmatternews.com`. Mel's Hole may have been found. A listener, Aaron S, sends in a report that Mel's Hole is not sitting out in an isolated region of the Manastash Ridge. It is being guarded by a closely knit group of locals. Check out `ArtBell.com` for the photos and tell us what you think.
+For Dark Matter News, I'm Leo Ashcraft. Our next story comes to us from Open Minds TV. There, they headline a leaked UFO video that was captured by Homeland Security. A group of UFO researchers with backgrounds in science have come together to analyze an alleged UFO video that they have confirmed comes from the Department of Homeland Security. The object in the video was captured by a thermal imaging camera on DHS aircraft, and according to the researchers, it exhibits characteristics that cannot be explained by any known aircraft or natural phenomenon. The video is overlaid with the sort of telemetry one would expect from a military or law enforcement thermal image camera. It shows an object apparently moving very quickly over land and then into the ocean. It seems to be tumbling or changing shape. It moves over buildings, through trees, and eventually over the ocean. Then things get weird. The object appears to go in and out of the ocean without slowing down, and at the end of the video, is either joined by another object or breaks into two. Several communications from alleged DHS employees indicate the video has caused quite a stir on the base. Is alien technology being demonstrated in this video? You can take a look at the report yourself, which researchers say took over 1,000 man-hours to complete. It indicates that whatever took place, it is certainly unusual. The entire report is 161 pages long and thoroughly explains their work and how they came to their conclusions. To take a look at the report and this astonishing UFO video, visit `darkmatternews.com`. Mel's Hole may have been found. A listener, Aaron S, sends in a report that Mel's Hole is not sitting out in an isolated region of the Manastash Ridge. It is being guarded by a closely knit group of locals. Check out `artbell.com` for the photos and tell us what you think.
 
 A new theory suggests that humans with blood type Rh negative belong to an extraterrestrial lineage. Humans can have four general blood types: A, B, AB, and O. This classification is derived according to scientists from proteins which are found on the surface of cells which are designed to fight off bacteria and viruses in the human body. The vast majority of human beings on this planet have these proteins, which means they are Rh positive. But a minor group, the Rh negative lacks these proteins. So, how is this crucial difference explained scientifically, and why does it even exist? Throughout the years, several scientific studies have searched for the answer. Now, scientists believe they have found out a fascinating thing in regards of Rh positive and negative. According to the scientific theory, in the distant past, extraterrestrial beings visited the Earth and created through genetic manipulation the Rh negative, with an intention of creating a race of slaves. The Basque people of Spain and France have the highest percentage of Rh negative blood. About 30 percent have Rh negative, and about 60 percent carry one Rh negative gene. But aliens, really? According to investigators, this would explain why Rh negative mothers do not tolerate fetuses with Rh positive blood. Rh positive and Rh negative groups tend to repel each other instead of merging. Interestingly, the Rh negative strain is characteristic, for example, of the British royal family, which has generated controversial theories about a possible extraterrestrial lineage. Although this hypothesis has not been confirmed, the disturbing questions it generates floats in the air. How civilized world would react to the fact that a small portion of Earth's population has a genetic code that has been altered in the distant past by highly advanced extraterrestrial beings? What if it is possible, after all of our skeptical views, that in the end the negative Rh group of people have a connection to beings not from Earth? And what if there still is a mysterious bond that connects them? How would life on Earth change? I'm Leo Ashcraft for Dark Matter News.
 
@@ -262,7 +262,7 @@ Called the president of the local Rotary Club. No, I didn't call the president. 
 That's right.
 
 [00:30:45] Seth Shostak:  
-Yeah, didn't happen. Nobody was interested. I mean, you know, there were people were interested, and by the time it was all over, the newspapers were calling because they knew about it by then. But no, the government never showed any interest.
+Yeah, it didn't happen. Nobody was interested. I mean, you know, there were people who were interested, and by the time it was all over, the newspapers were calling because they knew about it by then. But no, the government never showed any interest.
 
 [00:30:56] Art Bell:  
 If the signal had been a description of how to build a better bomb,
@@ -340,7 +340,7 @@ Well, I'm not sure I've thought of a better way. Ah, I can think of ways that yo
 Like what?
 
 [00:33:55] Seth Shostak:  
-Well, the most obvious thing is simply to have antennas and equipment that's a hundred or a thousand times more sensitive. See, we're listening for signals that have to be fairly powerful. In other words, the Klingons or whoever they are up there, they have to invest a fair amount of money in their transmitting setup. Unless they know we're here and they're deliberately targeting the Earth, and they can, you know, they can make a very focused, if you will, a very beamed signal, and then it doesn't cost them so much. But if they don't know we're here and they're just you know giving the if you will the galactic weather forecast, or maybe it's the galactic internet signal, or whatever it is, if it isn't really intended directly for us, we're only going to hear it if it's, you know, an incredibly powerful transmitter, and that might be unrealistic. Maybe they don't want to pay for all those kilowatt hours. So, and in that case, if you had receivers that were a thousand times more sensitive, then maybe the landscape changes.
+Well, the most obvious thing is simply to have antennas and equipment that's 100 or 1,000 times more sensitive. See, we're listening for signals that have to be fairly powerful. In other words, the Klingons or whoever they are up there, they have to invest a fair amount of money in their transmitting setup. Unless they know we're here and they're deliberately targeting the Earth, and they can, you know, they can make a very focused, if you will, a very beamed signal, and then it doesn't cost them so much. But if they don't know we're here and they're just you know giving the if you will the galactic weather forecast, or maybe it's the galactic internet signal, or whatever it is, if it isn't really intended directly for us, we're only going to hear it if it's, you know, an incredibly powerful transmitter, and that might be unrealistic. Maybe they don't want to pay for all those kilowatt hours. So, and in that case, if you had receivers that were 1,000 times more sensitive, then maybe the landscape changes.
 
 [00:34:51] Art Bell:  
 Okay, so we pretty well summed up the signals not received to date.
@@ -358,7 +358,7 @@ Now I'm going to say something here because this is enough years after it happen
 Okay, there you have it. I'd like to get your reaction to that.
 
 [00:37:08] Seth Shostak:  
-Well, I'll try and moderate myself here. I actually do remember the show when Steven Greer came on your program, as he says, and he went on for well a couple hours about how he knew that we had found a signal. Now, first off, you got to ask yourself: if we had found a signal, why wouldn't we tell the world? That would really help our funding,
+Well, I'll try and moderate myself here. I actually do remember the show when Steven Greer came on your program, as he says, and he went on for well, a couple of hours about how he knew that we had found a signal. Now, first off, you got to ask yourself: if we had found a signal, why wouldn't we tell the world? That would really help our funding,
 
 [00:37:29] Art Bell:  
 Right. But at that time, to be fair, he didn't say how he knew this.
@@ -493,7 +493,7 @@ Well, when we transmitted from Arecibo in that very controversial transmission, 
 Very little information. 1,679 bits. That's not much. Any page of text in a magazine has considerably more.
 
 [00:43:55] Art Bell:  
-More than blank carrier, though.
+More than a blank carrier, though.
 
 [00:43:57] Seth Shostak:  
 It was done with two carriers. It was done with two carriers, and you might be able to get that. But the point is really a different one. The point is, you're picking up a signal. There's no danger in picking up a signal if somebody tunes in their favorite talk show host right in their car radio.
@@ -718,10 +718,10 @@ Well, that's a lot. Yes, I mean that could be. It could be. Yes, a couple of thi
 Well, what do you mean? So what? Well, they would come. They would they would wish us gone, and we'd be gone if that's what they wanted. That's how powerful they would be.
 
 [00:55:59] Seth Shostak:  
-They could be very powerful. But again, we all we did was pick up their signal. They didn't know that we did that. And the other thing is the fact that it's old information. In this case, your example there, Art, a thousand years old. So what? I read Julius Caesar in high school. That information was two thousand years old. It was still interesting to read, and Julius Caesar wasn't going to attack me for it, and I didn't have to worry about the fact that if I talked back to him, he was now more advanced, anything like that. So what? I mean, the fundamental point is that if you pick up a signal, yes, it's old. It might only be ten or twenty or fifty or hundred or five hundred years old. It might be a thousand years old. A million is much much farther than any of us ever have looked.
+They could be very powerful. But again, we all we did was pick up their signal. They didn't know that we did that. And the other thing is the fact that it's old information. In this case, your example there, Art, 1,000 years old. So what? I read Julius Caesar in high school. That information was 2,000 years old. It was still interesting to read, and Julius Caesar wasn't going to attack me for it, and I didn't have to worry about the fact that if I talked back to him, he was now more advanced, anything like that. So what? I mean, the fundamental point is that if you pick up a signal, yes, it's old. It might only be 10 or 20 or 50 or 100 or 500 years old. It might be 1,000 years old. A million is much much farther than any of us ever have looked.
 
 [00:56:40] Art Bell:  
-Let's stay in the middle, but five hundred years. My God, Seth, think of us if you can even try and imagine us five hundred years from now.
+Let's stay in the middle, but 500 years. My God, Seth, think of us if you can even try and imagine us 500 years from now.
 
 [00:56:51] Seth Shostak:  
 Yeah,
@@ -778,13 +778,13 @@ Thanks, Art.
 It's always fun to have you on the air. I really enjoy you on the air. You've got a certain bounce back to you that I like.
 
 [01:00:14] Seth Shostak:  
-Well, keeps me awake.
+Well, it keeps me awake.
 
 [01:00:15] Art Bell:  
 I hear your computer making little noises. By the way,
 
 [01:00:18] Seth Shostak:  
-Really? Yeah, I don't know where that is. I've been trying to turn it off, but I'll just.
+Really? Yeah, I don't know where that is. I've been trying to turn it off, but I'll just turn it off.
 
 [01:00:21] Art Bell:  
 It's all right.
@@ -802,7 +802,7 @@ You know,
 Come on! I need an answer here.
 
 [01:00:48] Seth Shostak:  
-Well, the answer is yes. Answer is yes. You know, look. You know, I could make excuses and so forth and so on, but the facts are we would do that. And there's a lot of historical precedent for naming telescopes after the guy who writes the check.
+Well, the answer is yes. The answer is yes. You know, look. You know, I could make excuses and so forth and so on, but the facts are we would do that. And there's a lot of historical precedent for naming telescopes after the guy who writes the check.
 
 [01:01:04] Art Bell:  
 Yeah, he really likes stuff named after him. So there you have it. Let's go where to? I don't know. Wilmington, North Carolina. Hi, it's midnight. You're on with Seth.
@@ -898,7 +898,7 @@ I couldn't think of a better show to pose this question.
 Okay,
 
 [01:05:34] Caller 4 (Ken):  
-It kind of goes along with the line to your last caller. In regards to the frequencies that you span, I know most of it's in microwave spectrum, but from what I understand, gravitational waves travel much faster. And another thing that you might want to add to that comment from the other caller is our brains have magnetite in them, and we're subject to magnetic field influences and possibly gravitational waves. Could it not be that what she's trying to relate to is that mental communication with the brain is a possibility and much faster than speed of light if it's on a gravitational wave?
+It kind of goes along with the lines of your last caller. In regards to the frequencies that you span, I know most of it's in microwave spectrum, but from what I understand, gravitational waves travel much faster. And another thing that you might want to add to that comment from the other caller is our brains have magnetite in them, and we're subject to magnetic field influences and possibly gravitational waves. Could it not be that what she's trying to relate to is that mental communication with the brain is a possibility and much faster than speed of light if it's on a gravitational wave?
 
 [01:06:15] Art Bell:  
 I sure don't rule it out, Seth.
@@ -919,7 +919,7 @@ Spooky matter. Well, there is spooky action at a distance. That was Einstein's w
 Right.
 
 [01:06:47] Seth Shostak:  
-But, Ken, just to make sure that you get this, according to Einstein, gravity waves travel at the speed of light. They don't go faster than light. They don't go faster than radio waves, and they're really hard to detect because we haven't even detected them yet. We got you know millions of dollars worth of equipment looking for gravity waves, and they still haven't scored. And to generate a gravity wave that's strong enough for somebody to pick it up, you know, in some other star system, you know, requires doing something really impressive, like shaking your planet or shaking a star, something like that. It's hard.
+But, Ken, just to make sure that you get this, according to Einstein, gravity waves travel at the speed of light. They don't go faster than light. They don't go faster than radio waves, and they're really hard to detect because we haven't even detected them yet. We got you know millions of dollars worth of equipment looking for gravity waves, and they still haven't scored. And to generate a gravity wave that's strong enough for somebody to pick it up, you know, in some other star system, you know, requires doing something really impressive, like shaking your planet or shaking a star, or something like that. It's hard.
 
 [01:07:20] Caller 4 (Ken):  
 What if it's brain to brain communication? I mean, ESP has been long known as a possibility.
@@ -946,11 +946,11 @@ One last comment: the CIA has used it in remote viewing, so I know that some of 
 All right, Ken. Thanks. All right, thank you, thank you, Seth. Hold on, we are at this nice longer bottom of the hour break.
 
 [01:08:49] Leo Ashcraft:  
-For Dark Matter News. I'm Leo Ashcraft. Authorities say Tony Lara, known for appearing on the Discovery Channel's Deadliest Catch, died Saturday morning in Sturgis, South Dakota. According to the Associated Press, Lara, age 50, died early Saturday morning at a private residence in Sturgis. The Meade County Sheriff is currently awaiting an autopsy result. He said currently it appeared that Lara had died of a heart attack. Has the Curiosity rover found wheels on Mars and evidence of an ancient civilization on the surface of Mars? Many ufologists seem to think so. Is this object in fact the ultimate proof that life existed on the surface of our neighbor planet in the distant past? Are these the remains of an ancient civilization? It's nothing new to come across images like this from Mars lately. In this latest image beamed back by NASA's rover exploring the red planet, we clearly see what appear to be wheels on the surface of the red planet. But hold on a minute. How's that possible? The Martian crab-like creature, the pyramid, the helmet, squirrel, cube, and now axle wheels on Mars. Let's take a minute here. Are all these objects the result of pareidolia, or are we not being told something? Has Curiosity discovered the remains of an ancient Martian vehicle on the red planet? It is possible, according to many UFO hunters, who claim that Mars was inhabited in the distant past. Decide for yourself. Check out the Mars rover photos at `DarkMatterNews.com`.
+For Dark Matter News. I'm Leo Ashcraft. Authorities say Tony Lara, known for appearing on the Discovery Channel's Deadliest Catch, died Saturday morning in Sturgis, South Dakota. According to the Associated Press, Lara, age 50, died early Saturday morning at a private residence in Sturgis. The Meade County Sheriff is currently awaiting an autopsy result. He said currently it appeared that Lara had died of a heart attack. Has the Curiosity rover found wheels on Mars and evidence of an ancient civilization on the surface of Mars? Many ufologists seem to think so. Is this object in fact the ultimate proof that life existed on the surface of our neighbor planet in the distant past? Are these the remains of an ancient civilization? It's nothing new to come across images like this from Mars lately. In this latest image beamed back by NASA's rover exploring the red planet, we clearly see what appear to be wheels on the surface of the red planet. But hold on a minute. How's that possible? The Martian crab-like creature, the pyramid, the helmet, squirrel, cube, and now axle wheels on Mars. Let's take a minute here. Are all these objects the result of pareidolia, or are we not being told something? Has Curiosity discovered the remains of an ancient Martian vehicle on the red planet? It is possible, according to many UFO hunters, who claim that Mars was inhabited in the distant past. Decide for yourself. Check out the Mars rover photos at `darkmatternews.com`.
 
-Our next story comes from OpenMinds.tv. A New Jersey witness at Montvale reported watching a saucer-like disc that appeared to be 150 feet across. The witness admits not being able to recognize the object first seen about 10:15 p.m. on July 22nd this year, shortly after passing the Montvale service area along the Garden State Parkway from the northbound lanes, he says his view of the object was extremely clear and distinct. It appeared to be some 150 feet across and about one half mile away when he was closest to it, just above the tree line to the east. He said the object appeared to be hovering. He said it seemed to be moving slowly to the north, or was stationary, as he says he was able to get much closer to the object driving towards the New York State Thruway. He said as he continued north, it seemed to change its appearance. Said it appeared brightest on the bottom with a golden glow, fading further up the object to orange, reddish, and then dark on top. Despite the apparent color change, it was still very illuminated, apparently from within, having taken on an overall dusky orange color with what he describes as three red lights on the bottom. The rim appeared to have tilted so that the closer portion was lower than the far end. This made the craft look somewhat like the planet Saturn, but much closer. He said. Also, like Saturn, there seemed to be a gap between the rim and sphere. He said. Others likely saw this as well, as cars on the Golden State drove northbound, almost all slowed down dramatically, whether because their occupants were afraid of it or they simply wanted a better look. Read the full story at `DarkMatterNews.com`.
+Our next story comes from OpenMinds.tv. A New Jersey witness at Montvale reported watching a saucer-like disc that appeared to be 150 feet across. The witness admits not being able to recognize the object first seen about 10:15 p.m. on July 22nd this year, shortly after passing the Montvale service area along the Garden State Parkway from the northbound lanes, he says his view of the object was extremely clear and distinct. It appeared to be some 150 feet across and about one half mile away when he was closest to it, just above the tree line to the east. He said the object appeared to be hovering. He said it seemed to be moving slowly to the north, or was stationary, as he says he was able to get much closer to the object driving towards the New York State Thruway. He said as he continued north, it seemed to change its appearance. Said it appeared brightest on the bottom with a golden glow, fading further up the object to orange, reddish, and then dark on top. Despite the apparent color change, it was still very illuminated, apparently from within, having taken on an overall dusky orange color with what he describes as three red lights on the bottom. The rim appeared to have tilted so that the closer portion was lower than the far end. This made the craft look somewhat like the planet Saturn, but much closer. He said. Also, like Saturn, there seemed to be a gap between the rim and sphere. He said. Others likely saw this as well, as cars on the Golden State drove northbound, almost all slowed down dramatically, whether because their occupants were afraid of it or they simply wanted a better look. Read the full story at `darkmatternews.com`.
 
-Is there an alien base on the moon? More and more people are coming forward with stories that might prove this is true. Rumors say that there is an alien moon base on the far side of the moon, the side we never see from Earth. It's been reported that China has released moon footage of alien bases. Dr. Michael Salla has indicated that there is a military-industrial extraterrestrial complex, and that the Earth is being assimilated by an alien agenda, which also operates on Earth's moon. The photos purported to be from the government of China and taken by the high-resolution camera on Chang'e-2 Moon Orbiter seems to show buildings and structures on the moon's surface. The report continues to say that China will be releasing all the data and images from the Chang'e-2 Moon Orbiter in the coming weeks and months. Some interesting photos have been released that show something of a building-like structure. Take a look at them yourself at `DarkMatterNews.com`.
+Is there an alien base on the moon? More and more people are coming forward with stories that might prove this is true. Rumors say that there is an alien moon base on the far side of the moon, the side we never see from Earth. It's been reported that China has released moon footage of alien bases. Dr. Michael Salla has indicated that there is a military-industrial extraterrestrial complex, and that the Earth is being assimilated by an alien agenda, which also operates on Earth's moon. The photos purported to be from the government of China and taken by the high-resolution camera on Chang'e-2 Moon Orbiter seems to show buildings and structures on the moon's surface. The report continues to say that China will be releasing all the data and images from the Chang'e-2 Moon Orbiter in the coming weeks and months. Some interesting photos have been released that show something of a building-like structure. Take a look at them yourself at `darkmatternews.com`.
 
 [01:12:50] Art Bell:  
 When you come in on Skype, you know if you are wearing a headset mic, Boy, do you sound good! And if you are not, then just get up really, really close to where the microphone is on your computer, if you can find it. It's like a little hole or something, and you can use that. But you have the potential to sound really good on Skype. And by the way, here once again is the senior astronomer and director of the Center for SETI Research, Seth Shostak, along with somebody named Michelle somewhere else in the world. Hi, Michelle. Where are you?
@@ -965,7 +965,7 @@ From oh, that's right, Japan. From Japan. Okay, excellent.
 Yeah. First of all, did you get the picture of Mount Fuji I sent you?
 
 [01:13:34] Art Bell:  
-I have not yet. You sent it to `ArtBell@ArtBell.com`?
+I have not yet. You sent it to `ArtBell@artbell.com`?
 
 [01:13:39] Caller 5 (Michelle):  
 Hopefully, you'll get it.
@@ -1016,7 +1016,7 @@ Okay. On single sideband, I would love to have you explain this. There were seve
 Well, it depends on the medium, but normally, which travels at the speed of light, at least in a vacuum,
 
 [01:17:10] Art Bell:  
-Or actually, it's slightly under, I think, speed of light. Anyway, maybe whatever it goes fast, right? So it couldn't even be the moon if you do the math. Three, almost four seconds. It couldn't even be the moon, Seth. And there are a lot of ham operators that back me up. This is true. I grant you, I'm operating high power, legal limit, all that stuff, big antenna, yeah. But it's not possible. Now you're going to say somebody was screwing around with you, playing you back to yourself. No, because in order to prove it to myself, I went sliding up a few kilohertz, one way or the other, several times, and each time it came back on the same frequency. How could that be?
+Or actually, it's slightly under, I think, the speed of light. Anyway, maybe whatever it goes fast, right? So it couldn't even be the moon if you do the math. Three, almost four seconds. It couldn't even be the moon, Seth. And there are a lot of ham operators that back me up. This is true. I grant you, I'm operating high power, legal limit, all that stuff, big antenna, yeah. But it's not possible. Now you're going to say somebody was screwing around with you, playing you back to yourself. No, because in order to prove it to myself, I went sliding up a few kilohertz, one way or the other, several times, and each time it came back on the same frequency. How could that be?
 
 [01:17:56] Seth Shostak:  
 Well, Art, I'm not sure I can answer the question. I long delay echoes. I've certainly heard about them, and you know, depending on the angle of the antenna and all that, it's conceivable maybe the signal bounced from the you know the ionosphere back to Earth and back up to the ionosphere all the way around the Earth. Maybe that doesn't sound.
@@ -1055,7 +1055,7 @@ It is off.
 Okay, excellent. Thank you. All right, it's midnight. You're on with Seth. Go ahead.
 
 [01:19:17] Caller 6 (Wade):  
-Hello, Art. How you doing? This is Wade. Ham radio operators around the world are listening to you this evening, and I've got a question about the reason you need high powered transmitters to listen. The spacecraft that just did the Pluto flyby has a maximum output of 12 watts. 12 watts isn't a lot of power, and it's got about a 30 dB gain antenna. That's one, and the other one it is called long path, and the signal does skip around the world. And a lot of times, I've been unable to work stations pointing my beam type antenna directly at them, but been able to operate with them through the long path.
+Hello, Art. How are you doing? This is Wade. Ham radio operators around the world are listening to you this evening, and I've got a question about the reason you need high powered transmitters to listen. The spacecraft that just did the Pluto flyby has a maximum output of 12 watts. 12 watts isn't a lot of power, and it's got about a 30 dB gain antenna. That's one, and the other one it is called long path, and the signal does skip around the world. And a lot of times, I've been unable to work stations pointing my beam type antenna directly at them, but been able to operate with them through the long path.
 
 [01:19:53] Art Bell:  
 All right, opposite direction
@@ -1073,7 +1073,7 @@ No, no, and another thing: a quick invitation. Come by 3973 and six after the sh
 All right. Thank you very, very much for the call. No, there's just really no way to explain it, Seth. No, no way.
 
 [01:20:24] Seth Shostak:  
-I wouldn't give up, Art. I think there is a way to explain it, but I got to say, the moon would work. But the 20 over 9, which of course is ham lingo for really powerful receive signal.
+I wouldn't give up, Art. I think there is a way to explain it, but I got to say, the moon would work. But the 20 over 9, which of course is ham lingo for a really powerful receive signal.
 
 [01:20:35] Art Bell:  
 Yes.
@@ -1085,7 +1085,7 @@ Yes. You know that's the hard part.
 It's impossible, Seth. It's just not mathematically possible. But I guarantee you, it happened. All right, James. James on Skype. You're on with Seth. It's midnight. Go.
 
 [01:20:50] Caller 7 (James):  
-Yes, sir. Art, how you doing tonight?
+Yes, sir. Art, how are you doing tonight?
 
 [01:20:52] Art Bell:  
 Really well, thank you.
@@ -1109,7 +1109,7 @@ And what you see is indeed this fixed camera there on the ISS, and it's looking 
 Yes,
 
 [01:22:16] Seth Shostak:  
-And you see these little, you know, little dots, these white dots, and they're moving. Looks like they're coming up out of the atmosphere, kind of thing.
+And you see these little, you know, little dots, these white dots, and they're moving. It looks like they're coming up out of the atmosphere, kind of thing.
 
 [01:22:23] Art Bell:  
 Yes,
@@ -1163,7 +1163,7 @@ It's really there in seven in four different pictures. That's on the raw data, a
 Okay.
 
 [01:26:00] Caller 8 (Plasmon Polariton):  
-It's in all four im-
+It's in all four images.
 
 [01:26:01] Art Bell:  
 Have you presented this to Richard C. Hoagland?
@@ -1208,7 +1208,7 @@ Okay? I will promise to send it to you, and I'll send it to Seth as well.
 All right, excellent. Thank you. I do think that's what happens when you go too deep with not enough pixels. You begin to see, frankly, what you want to see, or your imagination can run. It's like looking at clouds, kind of. Do you agree with that, Seth?
 
 [01:29:02] Seth Shostak:  
-No, absolutely. That that's the problem. I mean, we're our brains are really good at recognizing things that we already know about in you know complicated visual images, like in a forest and so what? I mean, you can see why we're so good at that because a hundred thousand years ago, it was really important that you recognize things like predators, for example, in a complicated landscape. So, and yet a lot of times you would think, oh man, that's a lion, better get out of here, and it's not a lion, you know. But it's better to err on the side of caution from the standpoint of your own survival and your own genetic inheritance. Okay, than not to. So we're really good at that. We're good at seeing things with very little information.
+No, absolutely. That that's the problem. I mean, we're our brains are really good at recognizing things that we already know about in you know complicated visual images, like in a forest and so what? I mean, you can see why we're so good at that because 100,000 years ago, it was really important that you recognize things like predators, for example, in a complicated landscape. So, and yet a lot of times you would think, oh man, that's a lion, I better get out of here, and it's not a lion, you know. But it's better to err on the side of caution from the standpoint of your own survival and your own genetic inheritance. Okay, than not to. So we're really good at that. We're good at seeing things with very little information.
 
 [01:29:42] Art Bell:  
 We are. Denton, Texas. Your turn. It's midnight for you.
@@ -1259,7 +1259,7 @@ Caller, would that be enough of an argument to get you to approve the money?
 Honestly, no.
 
 [01:31:53] Art Bell:  
-All right, that's what I thought. All right, the senior astronomer, and we're kidding around with him a lot. This is a very serious scientist, actually, senior astronomer and director of the Center for SETI Research, Seth Shostak. Seth, that last caller at the end said, frankly, no, wouldn't fund you.
+All right, that's what I thought. All right, once again, the senior astronomer, and we're kidding around with him a lot. This is a very serious scientist, actually, senior astronomer and director of the Center for SETI Research, Seth Shostak. Seth, that last caller at the end said, frankly, no, wouldn't fund you.
 
 [01:32:17] Seth Shostak:  
 Yeah.
@@ -1274,7 +1274,7 @@ Well, you know, he might not have funded Captain Cook either. I mean, it's explo
 True, true, true.
 
 [01:32:27] Seth Shostak:  
-And you don't know when you're going to discover something. And the fact that you've sailed around for a couple of months and haven't found anything, I mean, that might mean there's nothing to find. Might mean that you shouldn't give up too early.
+And you don't know when you're going to discover something. And the fact that you've sailed around for a couple of months and haven't found anything, I mean, that might mean there's nothing to find. It might mean that you shouldn't give up too early.
 
 [01:32:36] Art Bell:  
 No, fair enough. All right, let's return to those that are there.
@@ -1292,7 +1292,7 @@ Yeah. Well, you were just talking about something very dear to my heart, and tha
 Oh.
 
 [01:33:00] Caller 10 (Dave):  
-So for Art, remember your antenna story where you're saying you're developing a voltage, static voltage.
+So for Art, remember your antenna story where you're saying you're developing a voltage, a static voltage.
 
 [01:33:06] Art Bell:  
 Oh yes, yes, yes, yes.
@@ -1382,7 +1382,7 @@ Okay, I apologize.
 Yeah.
 
 [01:37:45] Caller 11 (Marty):  
-Sorry about the noise. It was basically referring to the caller a couple of calls ago about the NASA footage that suddenly cut
+Sorry about the noise. It was basically referring to the caller a couple of calls ago about the NASA footage that was suddenly cut
 
 [01:37:55] Art Bell:  
 Yes
@@ -1457,7 +1457,7 @@ Right.
 But here's some coordinates on the sky and a frequency range. See if you can find any signal in there. And if they find it too, then at that point you probably would just, you know, just have a press conference. But the facts are that by then it's already in the papers. It's already out there. That's our experience because there's no policy of secrecy. So every time you find a signal, you know people are putting it on their blog or they're sending emails to their friends.
 
 [01:41:17] Art Bell:  
-I would like to believe that what you're telling me is the absolute truth of the way it would come down. But if it was obviously a really big signal, it was intelligent life. Yeah, I guess it might leak out. But also, I'm thinking that you would have to notify. I mean, there would be an official chain. I'm sure there is in your protocols. There's got to be more than press conference. You don't go straight to the press, do you? Really?
+I would like to believe that what you're telling me is the absolute truth of the way it would come down. But if it was obviously a really big signal, it was intelligent life. Yeah, I guess it might leak out. But also, I'm thinking that you would have to notify. I mean, there would be an official chain. I'm sure there is in your protocols. There's got to be more than a press conference. You don't go straight to the press, do you? Really?
 
 [01:41:46] Seth Shostak:  
 Well, we don't go to the press. Actually, the press comes to us. That's what happened. Well, you know, when we've had these false alarms, it isn't that we start calling the papers because we still hadn't checked it out. You know, we found this really interesting signal, and we thought, you know, this has all the hallmarks. Maybe this is it. You know, I wasn't going home and going to sleep. I was just staying at the institute, looking at the computer screen.
@@ -1466,7 +1466,7 @@ Well, we don't go to the press. Actually, the press comes to us. That's what hap
 Sure,
 
 [01:42:08] Seth Shostak:  
-Okay, and everybody else was too. I was pretty sleepy. And nine in the morning, I'm half asleep at my desk. We couldn't follow the signal at that point because you know the Earth rotates and the star just dropped below the horizon. So we had to wait something like twelve hours before we could see it again. But you know, when I'm half asleep on the desk, at the desk, the phone rings and it's the New York Times. So that's what actually happens. It's you know the media are calling you. And the difficulty here is not due with secrecy. It's the fact that they're going to be interested in stories even when you haven't verified the signal. So you can expect that there are going to be false alarms.
+Okay, and everybody else was too. I was pretty sleepy. At 9 in the morning, I'm half asleep at my desk. We couldn't follow the signal at that point because you know the Earth rotates and the star just dropped below the horizon. So we had to wait something like 12 hours before we could see it again. But you know, when I'm half asleep on the desk, at the desk, the phone rings and it's the New York Times. So that's what actually happens. It's you know the media are calling you. And the difficulty here is not due with secrecy. It's the fact that they're going to be interested in stories even when you haven't verified the signal. So you can expect that there are going to be false alarms.
 
 [01:42:46] Art Bell:  
 So I'm Frank Rothschild calling you from the New York Times. Now we understand you've received a signal. Is that true?
@@ -1481,7 +1481,7 @@ I have no idea. I just picked a name.
 Okay. Well, it was Bill Broad. Actually, he still writes for the New York Times, and he, yeah, yeah, I mean, I actually met the guy, and he said, "So what about that signal you're following?" That's what he said. That was his first sentence, and I said, "Well, we are following a signal, but you know, we're trying to check it out, and I'll know more in three hours. Can you wait three hours?" He says, "I'll call you back in three hours." And in three hours, we had tracked it down. It was a European Solar Research satellite, and the you know the telemetry, the signals coming back from that satellite with the data that was necessary for that satellite happened to be on the same frequencies we were looking, and it was in the right part of the sky, and all that. So there was little doubt that's what it was.
 
 [01:43:42] Art Bell:  
-So you flatly deny that you would have to, you know, if big thing came in, you'd have to notify the government before whoever from the New York Times.
+So you flatly deny that you would have to, you know, if the big thing came in, you'd have to notify the government before whoever from the New York Times.
 
 [01:43:55] Seth Shostak:  
 Yeah, I will flatly deny that. It's true. There's no there's no law that says if SETI finds a signal, the first thing you do is call the White House or call the State Department or anything else. You know, call the IRS, call whoever you want to call. But no, no.
@@ -1589,7 +1589,7 @@ You're on the air with Seth. Midnight. Go.
 I just wanted to see what your thoughts were on the idea of a multiverse and it being fractal, and the idea of a simulation theory existing within a multiverse.
 
 [01:48:52] Seth Shostak:  
-Well, Don, that's a whole bunch of stuff. I can't say much about whether it's fractal or not fractal. The idea of a multiverse, the fact that there may be more than one universe, for people who are not into multi, you know, multi universes. There's something appealing about it, in that it kind of provides a natural explanation for why so many things in our universe are kind of niftily set up for life. You know, the value of the gravitational constant, to give a very trivial one. If that were a little bit stronger, you know, then you'd have problems in one direction with planets and life and so. If the gravitational constant was a lot smaller, then you might not have stars or planets at all, that kind of thing. And if you have a lot of universes, when I say a lot, I don't mean ten or a hundred, but if you have you know a gazillion, whatever that number is, you have an enormous number of them. Then by chance, some of them are going to be just right for life, and those are the ones where we're going to be sitting around asking the question about why is our universe so great. So that's the appeal of the multiverse. It kind of provides a possible explanation for that, but nobody's been able to prove whether they exist or not. I mean that's something. It's just an idea at this point. What was you had another question in there? Can you remind me what your third question was? Because the second one was about fractals, but.
+Well, Don, that's a whole bunch of stuff. I can't say much about whether it's fractal or not fractal. The idea of a multiverse, the fact that there may be more than one universe, for people who are not into multi, you know, multi universes. There's something appealing about it, in that it kind of provides a natural explanation for why so many things in our universe are kind of niftily set up for life. You know, the value of the gravitational constant, to give a very trivial one. If that were a little bit stronger, you know, then you'd have problems in one direction with planets and life and so forth. If the gravitational constant was a lot smaller, then you might not have stars or planets at all, that kind of thing. And if you have a lot of universes, when I say a lot, I don't mean ten or a hundred, but if you have you know a gazillion, whatever that number is, you have an enormous number of them. Then by chance, some of them are going to be just right for life, and those are the ones where we're going to be sitting around asking the question about why is our universe so great. So that's the appeal of the multiverse. It kind of provides a possible explanation for that, but nobody's been able to prove whether they exist or not. I mean that's something. It's just an idea at this point. What was you had another question in there? Can you remind me what your third question was? Because the second one was about fractals, but.
 
 [01:50:16] Caller 13 (Dallin):  
 Just my thoughts on it are that it could be fractal in nature.
@@ -1619,7 +1619,7 @@ All right,
 I may give you only a partial answer.
 
 [01:51:49] Art Bell:  
-Well, all right, here we go. They're making fractal antennas now, and I was wondering if you might not get a really big bump if that thing out at the end of the dish contained some new version of a fractal antenna in what was sending into you. You know, that much higher gain potentially is that something being looked into?
+Well, all right, here we go. They're making fractal antennas now, and I was wondering if you might not get a really big bump if that thing out at the end of the dish contained some new version of a fractal antenna in what it was sending into you. You know, that's a much higher gain potentially. Is that something being looked into?
 
 [01:52:16] Seth Shostak:  
 Well, we have looked into fractal antennas. In fact, a guy by the name of Nathan Cohen in Massachusetts, I think he started a company to make fractal antennas. So he was certainly into it, and he was also very much into SETI, and he was looking into the application of fractal antennas for SETI, you know, it turns out in a way there's no free lunch. If you really want to be able to pick up very weak signals from the cosmos, you just need a big bucket, and so you know you need just a big antenna, and it's hard to get around that. I mean, the fractal antenna may help you at in some ways, but
@@ -1628,7 +1628,7 @@ Well, we have looked into fractal antennas. In fact, a guy by the name of Nathan
 High gain, low noise, you know,
 
 [01:52:52] Seth Shostak:  
-Yeah, it might be broadband, that kind of thing. Those are things that you might look at. We're building some new feeds, some new receivers, if you will, that are able to tune the radio dial all the way from one gigahertz to fifteen gigahertz. Thanks to a gentleman down in San Diego, who's given the money for that.
+Yeah, it might be broadband, that kind of thing. Those are things that you might look at. We're building some new feeds, some new receivers, if you will, that are able to tune the radio dial all the way from 1 gigahertz to 15 gigahertz. Thanks to a gentleman down in San Diego, who's given the money for that.
 
 [01:53:09] Art Bell:  
 Very exciting.
@@ -1708,7 +1708,7 @@ No, no.
 But the null hypothesis has to say
 
 [02:01:25] Seth Shostak:  
-All you can do is prove that it is true. You can't prove that it's not true. And by the way, I would say this. You know, I did say 2050. If we don't pick up a signal with our SETI experiments, I would say you know I'd be inclined to think, all right, are we doing the right experiment? But I think long before 2050, we're going to find life in space, and not of the intelligent variety necessarily. You know, it could be that we will find microbes, dead or alive, on Mars. But there's six other places in the solar system besides Mars that we know about already, where you could have life, microbial life. It's true. It's not going to be you know something that holds up its side of the conversation. But if you found biology, for example, on one of the moons of Jupiter or Saturn, you know what would that say? Well, they'd say, well, at least biology is not anything terribly special, because you know there's several worlds in our own solar system that have it, and there are trillion planets in the galaxy, and a hundred billion other galaxies, each with a trillion planets. So I guess that's what I'm really saying when I say a miracle. When I say a miracle, you shouldn't interpret this as some sort of religious statement. It isn't that. What it is is saying, if you know, did we win an incredibly, you know, a lottery ticket out of ten thousand billion billion lottery tickets? We got the winner, or are there a lot of winners out there? That's really the question.
+All you can do is prove that it is true. You can't prove that it's not true. And by the way, I would say this. You know, I did say 2050. If we don't pick up a signal with our SETI experiments, I would say you know I'd be inclined to think, all right, are we doing the right experiment? But I think long before 2050, we're going to find life in space, and not of the intelligent variety necessarily. You know, it could be that we will find microbes, dead or alive, on Mars. But there's six other places in the solar system besides Mars that we know about already, where you could have life, microbial life. It's true. It's not going to be you know something that holds up its side of the conversation. But if you found biology, for example, on one of the moons of Jupiter or Saturn, you know what would that say? Well, they'd say, well, at least biology is not anything terribly special, because you know there's several worlds in our own solar system that have it, and there are a trillion planets in the galaxy, and a hundred billion other galaxies, each with a trillion planets. So I guess that's what I'm really saying when I say a miracle. When I say a miracle, you shouldn't interpret this as some sort of religious statement. It isn't that. What it is is saying, if you know, did we win an incredibly, you know, a lottery ticket out of ten thousand billion billion lottery tickets? We got the winner, or are there a lot of winners out there? That's really the question.
 
 [02:02:47] Caller 14:  
 But your statement was you want to prove it one way or the other, and wouldn't you agree that when Frank Drake first turned on his radio telescope or whatever he used, he expected probably within a week to hear half a dozen different ET signals, and it's been
@@ -1720,13 +1720,13 @@ I've never heard him say that.
 Well, no, but I'd say if it was as pervasive of out there as what was once thought, first of all, it's been proved that there is no not a single ET civilization who wants to broadcast itself to the galaxy and has the capability to do it. Wouldn't you agree to that, Seth?
 
 [02:03:29] Seth Shostak:  
-No,
+No, absolutely not.
 
 [02:03:30] Art Bell:  
-Absolutely no, no, no, not proven, not proven. Now you're on the wrong side of it, caller. Not proven, Seth.
+No, no, no, not proven, not proven. Now you're on the wrong side of it, caller. Not proven, Seth.
 
 [02:03:38] Seth Shostak:  
-Yeah, no, no. The fact that you haven't found a signal doesn't prove that they are they're not doing that. It means you haven't found a signal. Right? Maybe you've been listening the wrong part of the radio dial. Maybe you don't have enough sensitivity. Maybe you're pointing the antennas in the wrong direction. That's just to name three things you could be doing wrong, and there are many more. So the fact that you haven't found them yet, I you know, I wouldn't lose hope. Don't if this is something you hope for, I wouldn't give up just because you've looked at the you know one. This is what it comes down to. You've looked at one acre of Africa and decided, well, no megafauna in Africa because you didn't see any elephants in that one acre.
+Yeah, no, no. The fact that you haven't found a signal doesn't prove that they are they're not doing that. It means you haven't found a signal. Right? Maybe you've been listening to the wrong part of the radio dial. Maybe you don't have enough sensitivity. Maybe you're pointing the antennas in the wrong direction. That's just to name three things you could be doing wrong, and there are many more. So the fact that you haven't found them yet, I you know, I wouldn't lose hope. Don't if this is something you hope for, I wouldn't give up just because you've looked at the you know one. This is what it comes down to. You've looked at one acre of Africa and decided, well, no megafauna in Africa because you didn't see any elephants in that one acre.
 
 [02:04:11] Art Bell:  
 I had more of a feeling that he was hoping you wouldn't find anything.
@@ -1768,7 +1768,7 @@ I am in Chicago, bearing the noise and having flyover surveillance currently goi
 Ah, don't we all?
 
 [02:05:54] Caller 15 (Twala):  
-Oh, it's kind of crazy. I can email you, so I'll get to that. Okay. But for Seth, know, living next to the airport, there's been a lot of different things flying over the bat. You know, let me see.
+Oh, it's kind of crazy. I can email you, so I'll get to that. Okay. But for Seth, you know, living next to the airport, there's been a lot of different things flying over the bat. You know, let me see.
 
 [02:06:09] Art Bell:  
 Mostly airplanes, right?
@@ -1810,13 +1810,13 @@ Hey, Seth. Yes,
 Go ahead.
 
 [02:09:51] Caller 16:  
-Hey, Art. Hey, Seth. I just dedicated a Alienware laptop that I have to BOINC for SETI@home, and I was hoping he can talk a little bit about that and how it works.
+Hey, Art. Hey, Seth. I just dedicated an Alienware laptop that I have to BOINC for SETI@home, and I was hoping he can talk a little bit about that and how it works.
 
 [02:10:06] Art Bell:  
 You bet. Of course, he can. Seth, we haven't talked about SETI@home, and we haven't talked about it in a long, long time. What is SETI@home? How can people help? Is it still a viable thing to be doing?
 
 [02:10:21] Seth Shostak:  
-Well, it is. It's not our project, though. I have to say that you're talking about BOINC. That's the I guess the operating system for it, or the environment in which it runs. But that's a University of California Berkeley project. They do SETI as well. In fact, they just got a very large, a private donation to do more SETI. But that's SETI@home. I think has had on the order of ten million people that have downloaded the SETI@home screensaver, and it's used to reduce the data that they collect. They use the Arecibo telescope primarily for those data, and you know you get tremendous compute power when you have ten million people running their home computers.
+Well, it is. It's not our project, though. I have to say that you're talking about BOINC. That's the I guess the operating system for it, or the environment in which it runs. But that's a University of California Berkeley project. They do SETI as well. In fact, they just got a very large, a private donation to do more SETI. But that's SETI@home. I think has had on the order of 10 million people that have downloaded the SETI@home screensaver, and it's used to reduce the data that they collect. They use the Arecibo telescope primarily for those data, and you know you get tremendous compute power when you have 10 million people running their home computers.
 
 [02:10:57] Art Bell:  
 Sure.
@@ -1834,10 +1834,10 @@ Yeah. Good evening, gentlemen. Yes, I got a real quick question for Seth. Of if 
 I don't know. What do you know about it, caller?
 
 [02:11:39] Caller 17:  
-Well, it's just been on different talk shows before. Supposedly, it's this ancient satellite, black satellite that's orbiting backwards from all the other ones from pole to pole, and you know, it's supposedly supposed to be there. They got pictures of it and stuff. So, you know, I just wonder if Seth knew anything about
+Well, it's just been on different talk shows before. Supposedly, it's this ancient satellite, black satellite that's orbiting backwards from all the other ones from pole to pole, and you know, it's supposedly supposed to be there. They got pictures of it and stuff. So, you know, I just wonder if Seth knew anything about it.
 
 [02:12:00] Seth Shostak:  
-I don't. I guess I don't have the right clearance to know. No, I don't know anything about it. It's hard to launch. By the way, just as a point, you know, launching a satellite that goes, if you will, the wrong direction is a little bit harder than launching one that goes in the right direction.
+I don't. I guess I don't have the right clearance to know. No, I don't know anything about it. I'm sorry. It's hard to launch. By the way, just as a point, you know, launching a satellite that goes, if you will, the wrong direction is a little bit harder than launching one that goes in the right direction.
 
 [02:12:15] Art Bell:  
 Well, I think he might have been intimating that it wasn't launched at all, Seth. That it was put into orbit.
@@ -1852,7 +1852,7 @@ From elsewhere, not if you've got the technology. Gosh, Skype, you're on the air
 Hi, Art. I guess this question is reflecting the mindset of a lot of the callers and your fans. But is there anyone else at SETI that has this sort of mindset that we have? That a lot of callers are calling for.
 
 [02:12:49] Seth Shostak:  
-Yeah, you mean that thinks that there is good evidence for visitation? You mean that kind of?
+Yeah, you mean that thinks that there is good evidence for visitation? You mean that kind of thing?
 
 [02:12:53] Caller 18:  
 Yeah. Are you dealing with this with coworkers as well?
@@ -1870,10 +1870,10 @@ What would it take to convince you?
 Some good physical evidence. You know, witness testimony is absolutely worthless in science, so that isn't good enough. Photos, if they're unambiguous, if they're really good photos, that that might be convincing.
 
 [02:13:53] Art Bell:  
-Ah, you can't depend on photos anymore. Not with
+Ah, you can't depend on photos anymore. Not with Photoshop.
 
 [02:13:56] Seth Shostak:  
-Photos. It's hard. I agree with you, but you know that that's a difficulty. So yeah, we physical evidence. You just pick something up that you can cart to a local lab.
+Well, it's hard. I agree with you, but you know that that's a difficulty. So yeah, we physical evidence. You just pick something up that you can cart to a local lab.
 
 [02:14:05] Caller 18:  
 Thank you.
@@ -1882,7 +1882,7 @@ Thank you.
 All right. Well, thank you very much for the call, and I want to give you a moment. We're coming to the end of the show already so quickly, but I want you to talk to people and tell them how they can contact you, how they can help, what they can do. People are interested, Seth, in SETI. They really are. So, what do you say to them here at the end of the program?
 
 [02:14:30] Seth Shostak:  
-Well, I listen. I welcome their interest. I really do. I think it's important that people be interested in this. And you know, we're an open research organization. Our observatory is open to visitors. All that. I mean, there's no secrecy here. And if they want to get in touch, I mean, the first thing they should do is just go to the SETI Institute website. It's just `SETI.org`. It's a nonprofit. `SETI.org`. And of course, you can find my email address. And but I'll give it out on the air. Art warned me not to do this years ago, and I got you know hundreds of emails. But
+Well, I listen. I welcome their interest. I really do. I think it's important that people be interested in this. And you know, we're an open research organization. Our observatory is open to visitors. All that. I mean, there's no secrecy here. And if they want to get in touch, I mean, the first thing they should do is just go to the SETI Institute website. It's just `seti.org`. It's a nonprofit. `seti.org`. And of course, you can find my email address. And but I'll give it out on the air. Art warned me not to do this years ago, and I got you know hundreds of emails. But
 
 [02:14:59] Art Bell:  
 Include your cell number.
