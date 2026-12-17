@@ -5007,13 +5007,13 @@ AM 840 KXNT.
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [05:11:25] Art Bell:  
-You know what this is? This song. I've played it for years. I think I've been playing this song now for, I don't know, ten years. It's a very special piece. It's called Little Ballerina Blue. It's by George Fischoff. And a couple of years ago, George Fischoff contacted me, and I was desperate. I had an old tape, you know, and it was from something very scratchy. But I would play it anyway because I love the piano so much. And somehow George Fischoff in New York got hold of me and thanked me for playing the record and said, "I said send me, gotta send me a copy." And so he said, "Well, there aren't any. Well, maybe a couple of forty-five." So he found a new forty-five of it and sent it to me, and I got it and I realized I don't have a record player. I don't have anything that would play a record, a vinyl record. But my network did, so I sent it to my network, and they of course preserved it for me on a better medium. And that's what this is, George Fischoff and Little Ballerina Blue. I'm Art Bell, and it's a new millennium, and it looks like it's going pretty well out there, folks. these years, I like that. All right. Let us now examine some of the somewhat pathetically incorrect predictions made for 1999 in 1998. Number 63, China marches into North Korea. Bonk. Number 64, Denver wins the Super Bowl by three. Now I'm not sure about this one, but as I remember, it was more of a knockout than that. So I'm going to give it a bonk if I'm wrong. Somebody correct me. Number 65, the 49ers by 14. Well, bonk. Number 66. sixty-six, a device to stop interrupting yourself will be devised.
+You know what this is? This song. I've played it for years. I think I've been playing this song now for, I don't know, ten years. It's a very special piece. It's called Little Ballerina Blue. It's by George Fischoff. And a couple of years ago, George Fischoff contacted me, and I was desperate. I had an old tape, you know, and it was from something very scratchy. But I would play it anyway because I love the piano so much. And somehow George Fischoff in New York got hold of me and thanked me for playing the record and said, "I said send me, gotta send me a copy." And so he said, "Well, there aren't any. Well, maybe a couple of 45s." So he found a new 45 of it and sent it to me, and I got it and I realized I don't have a record player. I don't have anything that would play a record, a vinyl record. But my network did, so I sent it to my network, and they of course preserved it for me on a better medium. And that's what this is, George Fischoff and Little Ballerina Blue. I'm Art Bell, and it's a new millennium, and it looks like it's going pretty well out there, folks. these years, I like that. All right. Let us now examine some of the somewhat pathetically incorrect predictions made for 1999 in 1998. Number 63, China marches into North Korea. Bonk. Number 64, Denver wins the Super Bowl by three. Now I'm not sure about this one, but as I remember, it was more of a knockout than that. So I'm going to give it a bonk if I'm wrong. Somebody correct me. Number 65, the 49ers by 14. Well, bonk. Number 66, a device to stop interrupting yourself will be devised.
 
 [05:13:37] Art Bell:  
-Ding, ding, ding, ding. You know what? As horrid as it is, this stupid little sound actually has prevented me from interrupting myself. See, I can stop it like that. But it has done that, so you've got to give that a ding. Number sixty-seven, Matt Drudge to go to work for the Inquirer. Bonk. Number sixty-eight, Ken Starr indicted for abuse of power. Bonk. He was, I believe, investigated but not indicted. Number sixty-nine major drug bust in Menlo Park, and I believe there was ding, ding, ding. I'm going to call that a ding. Number seventy, Prince Charles dies in ninety-nine. Monk. Number seventy-one, big UFO sting at Area fifty. Oh, sighting. I'm sorry, at Area fifty-one.
+Ding, ding, ding, ding. You know what? As horrid as it is, this stupid little sound actually has prevented me from interrupting myself. See, I can stop it like that. But it has done that, so you've got to give that a ding. Number 67, Matt Drudge to go to work for the Inquirer. Bonk. Number 68, Ken Starr indicted for abuse of power. Bonk. He was, I believe, investigated but not indicted. Number 69, major drug bust in Menlo Park, and I believe there was ding, ding, ding. I'm going to call that a ding. Number 70, Prince Charles dies in '99. Bonk. Number 71, big UFO sting at Area 50. Oh, sighting. I'm sorry, at Area 51.
 
 [05:14:36] Art Bell:  
-Not really. I mean, there's sightings all the time, but not not a big one. Number seventy-two, a nuclear reactor melts in South Korea. Oh no! Somewhere in the world, monk. Nothing melted. Number seventy-three in April, a fifteen percent drop in the Dow average. Now, you know that might be a. I'm going to ding that one because we had didn't we have the Asian crisis about then? I think that's about right. I'm going to give that a ding. Number seventy four, device to help a blind blind people to drive would be invented, and I'm going to put a question mark by that because I don't know of one, but it may be. Number seventy five on New Year's Eve, predicting now for 1999, it would be wild, crazy, and rioting. Well, there sure was in Las Vegas. Ding, ding, ding, ding. Number seventy six, there would be an advance in alien knowledge. I've got to bonk that because I there may be, but I just don't know about it. Number seventy seven, the Pope dies. Bonk. He, in fact, made it, folks. The Pope made it. I really didn't give him a big chance, but you've got to, you've got to know that man had intestinal fortitude, and he just pushed himself to make it. Number seventy-eight. Grocery stores to require membership. Bonk. That would have to be at least the majority of them. So, that brings us to number seventy-nine. As we continue in last year to take new predictions, and on the first-time caller line, you're on the air.
+Not really. I mean, there's sightings all the time, but not a big one. Number 72, a nuclear reactor melts in South Korea. Oh no! Somewhere in the world, bonk. Nothing melted. Number 73, in April, a 15% drop in the Dow average. Now, you know that might be it. I'm going to ding that one because we had didn't we have the Asian crisis about then? I think that's about right. I'm going to give that a ding. Number 74, device to help blind people to drive would be invented, and I'm going to put a question mark by that because I don't know of one, but it may be. Number 75, on New Year's Eve, predicting now for 1999, it would be wild, crazy, and rioting. Well, there sure was in Las Vegas. Ding, ding, ding, ding. Number 76, there would be an advance in alien knowledge. I've got to bonk that because I there may be, but I just don't know about it. Number 77, the Pope dies. Bonk. He, in fact, made it, folks. The Pope made it. I really didn't give him a big chance, but you've got to, you've got to know that man had intestinal fortitude, and he just pushed himself to make it. Number 78. Grocery stores to require membership. Bonk. That would have to be at least the majority of them. So, that brings us to number 79. As we continue in last year to take new predictions, and on the first-time caller line, you're on the air.
 
 [05:16:21] Caller 44 (Bill):  
 Yes, this is Bill from Anchorage, Alaska.
@@ -5034,10 +5034,10 @@ We had approximately, or news were estimating, ten thousand people in the city o
 Yeah, unusual to have that happen. I said earlier that Anchorage is kind of a close community. Yes, it is. It's now a bigger city than when I lived there, but still. Sorry to hear it. Anyway, welcome to the program. What's up?
 
 [05:17:39] Caller 44 (Bill):  
-Well, I wanted to let everyone know that I heard your call the last day when you had Lady from Fairbanks call, and why would we live in Fairbanks at fifty below? Well, she of course has lived there all her life and knows nothing other than. Well, I I lived there in nineteen sixty four, and my oldest son was born at seventy-five below. Really, twenty-five below when I brought him home, and thawed him out. Yes. And I stayed there until sixty-seven. And you finally? And
+Well, I wanted to let everyone know that I heard your call the last day when you had a lady from Fairbanks call, and why would we live in Fairbanks at 50 below? Well, she of course has lived there all her life and knows nothing other than. Well, I lived there in 1964, and my oldest son was born at 75 below. Really, 25 below when I brought him home, and thawed him out. Yes. And I stayed there until '67.
 
 [05:18:15] Art Bell:  
-What drove you away finally?
+And you finally? And what drove you away finally?
 
 [05:18:17] Caller 44 (Bill):  
 Nothing. I'm in Anchorage. The only thing that drove me away from Fairbanks. Oh come on!
@@ -5046,25 +5046,25 @@ Nothing. I'm in Anchorage. The only thing that drove me away from Fairbanks. Oh 
 Anchorage is the banana belt compared to Fairbanks.
 
 [05:18:24] Caller 44 (Bill):  
-Oh yes, it is. Let's see. I got washed out during the flood. Oh, I
+Oh yes, it is. Let's see. I got washed out during the flood.
 
 [05:18:27] Art Bell:  
-See.
+Oh, I see.
 
 [05:18:27] Caller 44 (Bill):  
-They said it wasn't going to. You know, wasn't going to be any problem when the snow melted. It moved the the river, which is on First Avenue. It moved it to Sixth
+They said it wasn't going to. You know, wasn't going to be any problem when the snow melted. It moved the river, which is on First Avenue. It moved it to Sixth Avenue.
 
 [05:18:38] Art Bell:  
-Avenue. Actually, a lot of people don't know this, but Anchorage is not, except for a couple of weeks, maybe during the winter, not that bad. really. You get more snow in Wisconsin and places like that. Yes,
+Actually, a lot of people don't know this, but Anchorage is not, except for a couple of weeks, maybe during the winter, not that bad, really. You get more snow in Wisconsin and places like that.
 
 [05:18:49] Caller 44 (Bill):  
-You
+Yes, you do.
 
 [05:18:51] Art Bell:  
-Do. And on average, it might even be colder. But I have seen it just about well between now and about the middle of February, it can get down to fifty below in Anchorage. I've
+And on average, it might even be colder. But I have seen it just about well between now and about the middle of February, it can get down to 50 below in Anchorage.
 
 [05:19:03] Caller 44 (Bill):  
-Seen that. Well, it hasn't the last fifteen twenty years. I've lived in Anchorage since '67. February is the coldest. It's I can remember back in all the early '80s. It got down to twenty-five below in Anchorage. I remember fifty-four degrees below. Now I was outside of Anchorage, but why? Yes, not not that far out. Just on the. You were at Eagle at Eagle River or down in Gerwood, yes, you get. Yeah, well, that's not that's not very far out of town. No.
+I've seen that. Well, it hasn't the last 15, 20 years. I've lived in Anchorage since '67. February is the coldest. It's I can remember back in all the early '80s. It got down to 25 below in Anchorage. I remember 54 degrees below. Now I was outside of Anchorage, but why? Yes, not that far out. Just on the. You were at Eagle River or down in Girdwood, yes, you get. Yeah, well, that's not very far out of town. No.
 
 [05:19:35] Art Bell:  
 All right. Well, listen. Do you have a prediction for us?
@@ -5076,13 +5076,13 @@ I predict that your listening audience will double within the next year.
 Listening, that's that would be really something. I'm not sure there's that many people in the world.
 
 [05:19:49] Caller 44 (Bill):  
-Oh well. You produce a show that is right on, and really makes people think and question. It does do that. I hear a
+Oh well. You produce a show that is right on, and really makes people think and question.
 
 [05:20:00] Art Bell:  
-Little tutoring in
+It does do that. I hear a little tutoring in the background there.
 
 [05:20:01] Caller 44 (Bill):  
-The background there. Yes, yes. We have a friend of ours in New Year's Eve with us, and she has all your books, and even even the newest one. Even the newest one. Matter of fact, that's what she gave me for Christmas year and last year she gave me the Beijing and gave my wife the light. All right, sponsors provide.
+Yes, yes. We have a friend of ours in New Year's Eve with us, and she has all your books, and even the newest one. Even the newest one. Matter of fact, that's what she gave me for Christmas this year and last year she gave me the BayGen and gave my wife the light. All right, sponsors provide.
 
 [05:20:25] Art Bell:  
 Well, I thank you for the call and all that obvious support. Thanks so much. Thank you, sir. Take care. All right, that's Anchorage, Alaska. Well, I guess then they did have a bomb threat. Shame. So many cities down here in what they call the Lower 48. They say they call it other things down here too. We went through it without being scathed, basically. Keith tells me the Naval Observatory clock screwed up. Now that would be something. That report on a website about the Naval Observatory clock. So there's you know there's going to be a lot that's going to happen over the next few days. East of the Rockies, you're on the air.
@@ -5097,7 +5097,7 @@ Hi, Tom.
 You want to hear my prediction, or do you want to play the game first?
 
 [05:21:19] Art Bell:  
-Well, I'm. I tell you, two o'clock is a cutoff, Tom. For for the game. Oh, okay. The hundred dollar challenge. Okay. Well, we don't just give you my prediction. All right. Well, no, it's not two o'clock here yet. Okay. So I mean, you're still in the ballpark. Let's hear your prediction.
+Well, I'm. I tell you, two o'clock is a cutoff, Tom. For the game. Oh, okay. The $100 challenge. Okay. Well, we don't just give you my prediction. All right. Well, no, it's not two o'clock here yet. Okay. So I mean, you're still in the ballpark. Let's hear your prediction.
 
 [05:21:37] Caller 45 (Tom):  
 My prediction is that the biggest new internet service provider will be Kmart when they offer it for free.
@@ -5106,7 +5106,7 @@ My prediction is that the biggest new internet service provider will be Kmart wh
 You think they're going to do that?
 
 [05:21:45] Caller 45 (Tom):  
-Are. As a matter of fact, I know they're going to do it, and I think they're going to do very well. Believe it or not, it's going to be called BlueLight dot com.
+Yes, they are. As a matter of fact, I know they're going to do it, and I think they're going to do very well. Believe it or not, it's going to be called bluelight.com.
 
 [05:21:52] Art Bell:  
 You know what? I think there's going to be a lot of that, a lot of free service. It's not exactly free. In other words, there's going to be advertising.
@@ -5124,43 +5124,40 @@ Yeah. I got one more thing want to tell you. I know you play that song Highwayma
 Yes.
 
 [05:22:11] Caller 45 (Tom):  
-Did you know that Jimmy Webb wrote
+Did you know that Jimmy Webb wrote that?
 
 [05:22:13] Art Bell:  
-That? I think I did. Yes. Yeah. Very unusual for him, I think. It's a very unusual song. Yeah. All right.
+I think I did. Yes. Yeah. Very unusual for him, I think. It's a very unusual song. Yeah. All right.
 
 [05:22:21] Caller 45 (Tom):  
-So yeah, hit me with your rhythm
+So yeah, hit me with your rhythm stick.
 
 [05:22:23] Art Bell:  
-Stick. All right. Here it comes. Listen very carefully. Oh, that's Blueway by Joe Kennedy. Oh boy, you said that awful fast. Every tone do I have to get? That worries me. All
+All right. Here it comes. Listen very carefully. Oh, that's Blueway by Joe Kennedy. Oh boy, you said that awful fast. Every tone do I have to get? That worries me. All right.
 
 [05:22:36] Unknown Speaker 51:  
-Right. Sway's with a. Okay, that's
+Sways with a…
 
 [05:22:40] Caller 45 (Tom):  
-She sways with a wiggle, with a wiggle when she walks. I think it was the freshman, but I can't be certain
+Okay, that's "She sways with a wiggle, with a wiggle when she walks." I think it was the freshman, but I can't be certain about it.
 
 [05:22:47] Art Bell:  
-About it. Well, I'm not going to require you to get the the artist right. Okay. So, all right, here we go. Oh, oh,
+Well, I'm not going to require you to get the artist right. Okay. So, all right, here we go.
 
 [05:22:56] Caller 45 (Tom):  
-That's the Four Seasons, Sherry Baby. Oh,
+Oh, oh, that's the Four Seasons, Sherry Baby.
 
 [05:22:59] Art Bell:  
-You're
+Oh, you're on.
 
 [05:23:00] Caller 45 (Tom):  
-On. I tell you what, send in the check. I'll take a fine book. Well,
+I tell you what, instead of a check, I'll take a signed book.
 
 [05:23:03] Art Bell:  
-We're not done yet.
-
-[05:23:04] Caller 45 (Tom):  
-You haven't won.
+Well, we're not done yet. You haven't won.
 
 [05:23:05] Art Bell:  
-You've got to get all the way through the CD to make it. Go ahead. All right, here we go. Oh, guys, it could be billion things. Let me see.
+You've got to get all the way through the CD to make it. Go ahead. All right, here we go. Oh, guys, it could be a billion things. Let me see.
 
 [05:23:26] Art Bell:  
 Let me give it to you again. Let me give it to you. All right, that's a pretty big piece there. Okay, I want to say it's a little too fast, but is it like Bobby's girl? I want to be Bobby's girl. No, you know what it is. No. Do you? It was sung by. I'll give you a hint. It was sung by twins.
@@ -5172,16 +5169,13 @@ Oh.
 What is it?
 
 [05:23:54] Art Bell:  
-It's a group called the Kalin Twins, and the name of the song is When and You Lose. What year was that? Long time ago. I was like in the fifties. Well, I'm fifty. I didn't. I didn't mean to make it easy. You know what?
+It's a group called the Kalin Twins, and the name of the song is "When." And you lose. What year was that? Long time ago. I was like in the fifties. Well, I'm fifty. I didn't. I didn't mean to make it easy.
 
 [05:24:09] Caller 45 (Tom):  
-I want to ask you one last thing. Was did you ever heard that one last kiss version by Pearl Jam?
-
-[05:24:14] Unknown Speaker 52:  
-Oh
+You know what? I want to ask you one last thing. Was did you ever heard that one last kiss version by Pearl Jam?
 
 [05:24:14] Art Bell:  
-Yes.
+Oh yes.
 
 [05:24:15] Caller 45 (Tom):  
 Yeah, I was wondering if you ever got around to playing those back to back.
@@ -5205,10 +5199,16 @@ You do, huh?
 Yeah, I sure do.
 
 [05:24:32] Art Bell:  
-We're coming up with the deadline. You got eight minutes, and then, so I'm going to take you through the the rest of this CD. Let me let me start you. Yeah, I know. Let me start you right
+We're coming up with the deadline. You got eight minutes, and then, so I'm going to take you through the rest of this CD. Let me start you. Yeah, I know. Let me start you right here.
+
+[05:24:46] Caller 46 (Bob):  
+"When" by the Kalin Twins.
+
+[05:24:49] Art Bell:  
+All right.
 
 [05:24:52] Caller 46 (Bob):  
-by Jimmy Jones.
+"Good Timin'" by Jimmy Jones.
 
 [05:24:54] Art Bell:  
 Oh man, you're a dangerous one. I can tell right away. All right.
@@ -5336,7 +5336,7 @@ Not real happy. You got to admit
 [05:28:30] Art Bell:  
 Good. The guy's good, right? All right. Well, you you get to take his name and address and write write out the check. I can't believe it. In the last minute here.
 
-[05:28:40] Unknown Speaker 53:  
+[05:28:40] Unknown Speaker 52:  
 For my contest, I'd be [unclear: crap] right now.
 
 [05:28:45] Art Bell:  
@@ -5345,7 +5345,7 @@ I can't believe that guy. He was really too good. Honolulu, Honolulu. Yes, comin
 [05:28:54] Art Bell:  
 And down in the Tahitian Islands. Coming up. All right. Well, I don't feel like saying anything else. I just lost a hundred dollars.
 
-[05:29:04] Unknown Speaker 54:  
+[05:29:04] Unknown Speaker 53:  
 That's the best contest you'll ever have.
 
 [05:29:06] Art Bell:  
@@ -5650,7 +5650,7 @@ Well, I guess Anchorage is increasing pretty much, but up here in Fairbanks, it 
 [05:49:21] Art Bell:  
 Well, I would really like to come back to Alaska, and I told my wife I wanted to come to Alaska, and she said, " Well, fine, buy a fur coat, and if you buy me a fur coat, I'll go. And so I bought her a fur coat, and I really ought to book a flight up to Fairbanks.
 
-[05:49:37] Unknown Speaker 55:  
+[05:49:37] Unknown Speaker 54:  
 Oh,
 
 [05:49:38] Caller 48 (Chris):  
@@ -5731,7 +5731,7 @@ And all right, sir, I've got a scoot. As a matter of fact, I didn't do a break, 
 [05:55:31] Art Bell:  
 You know that reminds me. We just had a commercial by Larry King, the first one I've ever had. I was on Larry's show, and he promised me he would come on my program. A promise he has not kept yet. So any of you with connections to Larry King, email him, write him, remind him he promised to come on my program, and he's been back trying to get me back on his program again. And I sent a message back to the producer, now a new person, and said Larry promised to come on mine. So if you have any sway with Larry, remind him he promised to come on my program, and I promised to play this record. So here it is. Couldn't let the night go without it. I'm Art Bell.
 
-[05:57:06] Unknown Speaker 56:  
+[05:57:06] Unknown Speaker 55:  
 AM 840 KXNT.
 
 [05:58:06] Ross Mitchell:  
@@ -5740,7 +5740,7 @@ Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. E
 [05:58:44] Art Bell:  
 Well, this absolutely marks my longest show. It's going to be an eight-hour show in about twenty-four and a half minutes, and it will be the new year in Samoa, which is the last time zone at the top of this coming hour, and we will have gone all the way around.
 
-[05:59:03] Unknown Speaker 57:  
+[05:59:03] Unknown Speaker 56:  
 I know your daddies are so petty.
 
 [05:59:05] Art Bell:  
@@ -5878,7 +5878,7 @@ I predict for the population of Pahrump to increase thirty thousand more.
 [06:04:00] Art Bell:  
 Thirty thousand in one year? Double. Oh man. You could be right. The freeway. Yeah. Freeway is why. Yeah, I know. Population of Pahrump doubles in one year. That would be too much.
 
-[06:04:19] Unknown Speaker 58:  
+[06:04:19] Unknown Speaker 57:  
 Yeah.
 
 [06:04:21] Art Bell:  
@@ -5950,7 +5950,7 @@ Sure. You
 [06:07:25] Art Bell:  
 Know, so I was very honored. Sure thing. And I, I'm pleased that he has such good taste as to listen to the same radio as I do. Oh, that's kind. But I did not know it was in that magazine.
 
-[06:07:37] Unknown Speaker 59:  
+[06:07:37] Unknown Speaker 58:  
 Oh
 
 [06:07:37] Art Bell:  
@@ -6229,13 +6229,13 @@ The show. Well, you know we we were going to have a big New Year's party tonight
 [06:18:21] Art Bell:  
 That's it, folks. That's eight hours in a row.
 
-[06:18:23] Unknown Speaker 60:  
+[06:18:23] Unknown Speaker 59:  
 Boy, long haul.
 
 [06:18:25] Art Bell:  
 Long haul, but it was fun.
 
-[06:18:27] Unknown Speaker 60:  
+[06:18:27] Unknown Speaker 59:  
 Happy New Year, everyone.
 
 [06:18:28] Art Bell:  
