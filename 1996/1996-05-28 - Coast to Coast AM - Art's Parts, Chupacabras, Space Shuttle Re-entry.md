@@ -2414,73 +2414,73 @@ To enter the kingdom of Nye from east of the Rockies, call 1-800-825-5033. 1-800
 [02:06:44] Art Bell:  
 Thank you, Ross. That's Ross Mitchell. Good to be with you. Here's another advantage for people who stay up late at night. From Bryn Marie in San Francisco, and a good friend of mine up in San Jose, similar information. A reminder: fire up your transistor radio so you can make a quick dash outdoors at about 25 minutes to four this morning Pacific time. Why? Because the space shuttle is going to be making, if they're on schedule, a very rare seen descent over Northern California as it comes in for a landing in Florida. If all goes well, that means if they're on time, there should be a bright orangey light following a bright white arrow visible across the night sky. It will begin as kind of a fuzzy orange ball in the in the western sky, and all of a sudden, it will go flying across the sky. And if you're very lucky, and it's close, you'll hear a big sonic boom. Keep looking up. Bryn says she's going outside around 3:30 Pacific time, and we want you all to call in with reports. So we'll monitor this, and if they stay on schedule, something they do about half the time, it should be a dynamic re-entry. Wildcard line, you're on the air. Hello,
 
-[02:08:13] Caller 39 (Charlie):  
+[02:08:13] Caller 39 (Charlie Liberal):  
 Charlie, liberal in California.
 
 [02:08:16] Art Bell:  
 Hello there.
 
-[02:08:17] Caller 39 (Charlie):  
+[02:08:17] Caller 39 (Charlie Liberal):  
 Well, again, the Republicans senselessly attacking Bill Clinton.
 
 [02:08:24] Art Bell:  
 No, to
 
-[02:08:25] Caller 39 (Charlie):  
+[02:08:25] Caller 39 (Charlie Liberal):  
 Say wait,
 
 [02:08:25] Art Bell:  
 Wait a minute. Who who attacked Bill Clinton? You mean you mean the Kenneth Starr? You mean the jury?
 
-[02:08:33] Caller 39 (Charlie):  
+[02:08:33] Caller 39 (Charlie Liberal):  
 Well, yeah, actually, Kenneth Kenneth Starr is a is a dogged extremist Republican, and I think it's the.
 
 [02:08:38] Art Bell:  
 No, no, no, no, no. Wait, wait. What about what about a jury of their peers in Arkansas? Everybody concerned on both sides.
 
-[02:08:45] Caller 39 (Charlie):  
+[02:08:45] Caller 39 (Charlie Liberal):  
 Well, you know, I don't
 
 [02:08:46] Art Bell:  
 Said it was a fair trial.
 
-[02:08:47] Caller 39 (Charlie):  
+[02:08:47] Caller 39 (Charlie Liberal):  
 I don't have any problems with this conviction, but it it strikes me as absolutely ridiculous that the Republicans again and again want to tie Bill Clinton into this because they they, I don't know why they don't want a campaign.
 
 [02:09:05] Art Bell:  
 Now wait a minute. Now I remember when some of Ronald Reagan's acquaintances got in trouble, and you liberals tied everything and everybody and anybody's trouble, anybody who went to jail or got in trouble, all of it was tied to Ronald Reagan.
 
-[02:09:19] Caller 39 (Charlie):  
+[02:09:19] Caller 39 (Charlie Liberal):  
 That's difference. There's a little difference here. The difference is that Ronald Reagan was in the White House at the time when we're talking about people like Rita Genret. He was in the White House at the time that she was ripping off the the Department of Housing. These people weren't even these people aren't even part of Bill Clinton's administration. That's the difference. And you guys are going after going going to Arkansas because you can't find anything on a solid administration. That's what the problem is, you guys. And again, you guys look pathetic doing that. Really. And the American people are not paying attention to Whitewater. Why? Because it's boring as hell.
 
 [02:09:54] Art Bell:  
 You know what though? You know what, Charlie? They are beginning to pay attention now. Sure.
 
-[02:09:59] Caller 39 (Charlie):  
+[02:09:59] Caller 39 (Charlie Liberal):  
 Well, you can go ahead and live live in your dream world, but I guarantee you that the average Joe, if you want to win a political campaign, you go after taxes, you go after crime, you go after those issues. You don't go after after something that happened in a little state called Arkansas.
 
 [02:10:15] Art Bell:  
 Now, see, now that's all we're doing here. We're going after crime, Charlie.
 
-[02:10:19] Caller 39 (Charlie):  
+[02:10:19] Caller 39 (Charlie Liberal):  
 Yeah, right. Anyway, on this religious religious taxes thing. What do you think about? Say that you know something that I don't have a problem with church. Well, yeah, I do have a problem with church, but the the thing about church is that when churches become too strong and too powerful, they become a threat to this country. And if you look at the what's happened, especially with the Christian churches, with the far right extremist Christian churches, they try to as they try to get political power, they need to be they need to be slowed down and they need to be watched. And I think that the I think that not only do they need to be taxed, I think they need to be monitored because the thing is, is that when churches become too powerful, they start to threaten they start to threaten the average citizen's right.
 
 [02:11:06] Art Bell:  
 All right, all right, all right. Hold it. You said that. Now let me ask you this: Do you think the government, which is who certainly where the burden is going to fall to take care of these people. Once the churches are taxed, we'll be able to do a better job than the churches.
 
-[02:11:24] Caller 39 (Charlie):  
+[02:11:24] Caller 39 (Charlie Liberal):  
 As far, hell yeah, the church. Let me tell you something. That you look at the guys who are running some of these churches. You know what they're interested in? They're interested in themselves. Let's get let's get this straight right now. They're not. We're not. This country does not have the compassion that it used to have, and it's a big bunch of phony baloney that these churches.
 
 [02:11:43] Art Bell:  
 So you're saying there is more greed, more selfishness, more self interest in the churches than there is in government? Is that correct?
 
-[02:11:50] Caller 39 (Charlie):  
+[02:11:50] Caller 39 (Charlie Liberal):  
 Oh, you're damn straight. I guess you never heard of that incident with the gal with the makeup and the the guy that went to jail and there's. I mean, the churches are absolutely.
 
 [02:12:01] Art Bell:  
 Jim and Tammy. That was Jim and Tammy.
 
-[02:12:02] Caller 39 (Charlie):  
+[02:12:02] Caller 39 (Charlie Liberal):  
 Yeah. Well, what about? Oh, now not only Jim and Tammy. How about that guy who said, "Oh, send me thousands of dollars, or God will kill me on the spot." I mean, that's the type of situation that we're talking about now. And now they're getting into the political arena.
 
 [02:12:15] Art Bell:  
