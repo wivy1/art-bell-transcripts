@@ -361,7 +361,7 @@ You know, I think it was good that we got him alive. So you know, it was like pr
 [00:20:17] Art Bell:  
 Well, you're right about that. You know, no matter how he had died, if he had died, we would have been blamed for killing him. So he has a very good point there, because everybody thought, why we're the, you know, he wouldn't be coming back. The dead or alive part, it would just be dead. So maybe in a way, we've proven something about ourselves, which I think is good. I hope it's good. Anyway, more open lines, unscreened riffum taram. Open lines coming up. This is Coast to Coast AM in the nighttime.
 
-[00:20:52] Ross Mitchell:  
+[00:20:52] Ross Mitchell (recording):  
 The official website of Coast to Coast AM is `www.coasttocoastam.com`. Log on now. To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222 to talk with Art Bell from east of the Rockies. Call toll free at 1-800-825-5033. From west of the Rockies, call Art at 1-800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:00] Art Bell:  
@@ -841,10 +841,10 @@ I don't know. I say they should try him in Iraq, but I still don't know even why
 [00:41:18] Art Bell:  
 Well, I do. Yes, I don't know that I agree with it, but I know what you're saying. Sure. Actually, I was against the war. To be honest with you, I was pretty much against the whole concept in the first place, as you well know. I am nevertheless very pleased that the United States has this mass murderer in custody, and I think if you can draw any conclusions from what we've heard tonight in this first hour, it would be the majority of you calling, given a random sample, of course, think that he ought to be tried in his own country, that we should turn him over to the Iraqis, perhaps wait until the government's a little more stabilized than it is presently, and then let them be tried there. We will be right back with Harry Helms. Stay right where you are.
 
-[00:42:21] Ross Mitchell:  
+[00:42:21] Ross Mitchell (recording):  
 Find out more about tonight's guest. Log on to `coasttocoastam.com`.
 
-[00:43:54] Ross Mitchell:  
+[00:43:54] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free 1-800-825-5033. From west of the Rockies. Call 1-800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:44:36] Art Bell:  
@@ -1078,7 +1078,7 @@ Along with generating a good bit of radio interference in the process.
 [01:03:20] Art Bell:  
 Yes, well I was going to get to that part right after the break, and that's what we're going to do. We're at the break point. Harry Helms is my guest. He knows about radio, and we will address the BPL broadband over the power lines issue in a moment, and then, a boom ba indeed. We'll talk about shadow government.
 
-[01:04:29] Ross Mitchell:  
+[01:04:29] Ross Mitchell (recording):  
 Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:05:54] Art Bell:  
@@ -1306,8 +1306,8 @@ Certainly would. But as I point out in the book, since 1933, for all but nine mo
 [01:24:49] Art Bell:  
 Hold it right there. Oh boy. Heartaches. Indeed. Nothing but heartaches, in fact.
 
-[01:26:25] Ross Mitchell:  
-With Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call Art at 1-800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+[01:26:25] Ross Mitchell (recording):  
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call Art at 1-800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:27:06] Art Bell:  
 Catalina, I'll tell you, folks, think of it as maybe I don't know. How about an internment camp for wrong-thinking Americans, Catalina? Make good one. Twenty-six miles across the sea. We're talking about the shadow government, and a lot of times when I talk about shadow government or I conceive of it, I think of things like that. You know, internment camps and that sort of thing. We'll touch on all of that. Be assured of it. Stay right there. Harry Helms is my guest. Well, okay. How about it, Harry? Internment camps, is that something? You know, there's always rumors of it. I mean, you hear these internet rumors that pilots have been seeing these sequestered off internment camps, waiting for wrong-thinking Americans who're going to be on the wrong side of an executive order, that kind of thing. You've heard about all that, right?
@@ -1813,7 +1813,7 @@ Well, it sure is hard to be legal and constitutional when the other side can do 
 [02:07:51] Art Bell:  
 Better would be good. This is Coast to Coast AM, cruising through the nighttime with Harry Helms. I'm Art Bell. Good morning.
 
-[02:09:23] Ross Mitchell:  
+[02:09:23] Ross Mitchell (recording):  
 Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call Art at 1-800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:10:04] Art Bell:  
@@ -2119,7 +2119,7 @@ Very cheap for what you get.
 [02:29:18] Art Bell:  
 Oh boy, is it ever for what you get! Ham radio is one fun hobby, and I'd like to encourage as many of you as I can toward it. My guest is Harry Helms. We're talking, yes, about the shadow government, but also about radio and any other topic you'd like to bring up. Cause you're the ones in the spotlight now on the phones.
 
-[02:31:01] Ross Mitchell:  
+[02:31:01] Ross Mitchell (recording):  
 Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:31:42] Art Bell:  
