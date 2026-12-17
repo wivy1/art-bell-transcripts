@@ -74,7 +74,7 @@ Well, I showed. I've shown it in programs that I'm doing to help develop the fac
 All right. You were just in Egypt, there's been a new discovery in Egypt, hasn't there?
 
 [00:03:48] Dannion Brinkley:  
-Absolutely. You know, Art, when we started talking about this so long ago and looking at it together, and with what was going on in the arena, I never thought that by the time we do this cruise and how we define and look at what's going on, the things that would be happening-it's amazing. We're living in times of such discovery and such reevaluation of so many things. But when I was in Egypt, I had to-you know-I have to go and find out. In it, they had just finished the celebration of the complete restoration of the things, and being there at that time when the whole world looks at Egypt in a small, obscure Egyptian paper, was a discovery of a tomb or a monument in a place called Toshka. Toshka.
+Absolutely. You know, Art, when we started talking about this so long ago and looking at it together, and with what was going on in the arena, I never thought that by the time we do this cruise and how we define and look at what's going on, the things that would be happening-it's amazing. We're living in times of such discovery and such reevaluation of so many things. But when I was in Egypt, I had to-you know-I have to go and find out, and they had just finished the celebration of the complete restoration of the things, and being there at that time when the whole world looks at Egypt in a small, obscure Egyptian paper, was a discovery of a tomb or a monument in a place called Toshka. Toshka.
 
 [00:04:43] Art Bell:  
 Where is that?
@@ -89,16 +89,22 @@ Right.
 So they're digging there to lay out a set of pipes, and they discover this monument that, without question, because of the layers of the mud and what they're looking at and how they're looking at it. This thing was over ten thousand years old.
 
 [00:05:22] Art Bell:  
-Uh huh. And it kind of ten thousand messes up Egyptology, doesn't it? Actually, yes, it certainly does. Because, as you well know, there are many who have suggested that the Sphinx and the pyramids are a lot older than the Egyptians would have them be. Now, what this might suggest or threaten is the whole concept that Egyptians built pyramids.
+Uh-oh.
+
+[00:05:22] Dannion Brinkley:  
+And it kind of messes up Egyptology, doesn't it?
+
+[00:05:27] Art Bell:  
+Actually, yes, it certainly does. Because, as you well know, there are many who have suggested that the Sphinx and the pyramids are a lot older than the Egyptians would have them be. Now, what this might suggest or threaten is the whole concept that Egyptians built pyramids.
 
 [00:05:48] Dannion Brinkley:  
 Well, I can tell you this: it definitely will threaten when they said they built them. You know, I watch this like the Abydos.
 
 [00:05:58] Art Bell:  
-Now, let's get this clear. Built pyramids. How long ago?
+Now, let's get this clear. They claim to have built pyramids how long ago?
 
 [00:06:02] Dannion Brinkley:  
-Well, you know, Abydos is like the oldest place that they knew where to think about where pyramids began to be built.
+Well, you know, Abydos is like the oldest place that they knew to think about where pyramids began to be built.
 
 [00:06:09] Art Bell:  
 Right.
@@ -128,7 +134,7 @@ No, but you know, I don't think that anything will harm.
 Bauval and Hancock.
 
 [00:07:09] Dannion Brinkley:  
-Yeah, well, I didn't hear that, but yeah, there are. There's a lot of why we want to do the cruises and why we want to do the debates. I mean, there's two definitive places: the cruise that's in May, and then next year the conference in Egypt. Because thanks to your help, I mean, there listening who really want to know the answers, we have two definitive times when this information will be presented, and the debates will be laid forth, and people will hear it for themselves as all these factions and parties come together.
+Yeah, well, I didn't hear that, but yeah, there are. There's a lot of why we want to do the cruises and why we want to do the debates. I mean, there's two definitive places: the cruise that's in May, and then next year the conference in Egypt. Because thanks to your help, I mean, and people out there listening who really want to know the answers, we have two definitive times when this information will be presented, and the debates will be laid forth, and people will hear it for themselves as all these factions and parties come together.
 
 [00:07:44] Art Bell:  
 Yeah, I've got something here from the Guardian Spotlight, an interview with Dr. Zahi Hawass, and let me read. Guardian: "I am sure that you're aware that Robert Bauval and Graham Hancock are publicly saying negative things about you and others who oversee the treasures of ancient Egypt?" Dr. Hawass: "Yes, it is unfortunate the things they are saying. For example, Hancock and Bauval are asking people to sign petitions to stop secretive work at Giza, but there is no secret work at Giza," and he goes on, but he absolutely denies there's any secret work going on. Now, I know you walk a tightrope because you're a very good friend of Doctor Hawass's. Dannion, do you think there is any secret work going on at Giza?
@@ -431,10 +437,16 @@ I'm fine, and I'm-
 No, no, no. Where are you?
 
 [00:41:18] Caller 1 (Dave):  
-Oh, where am I? This Dave. I'm calling from northeastern Kansas.
+Oh, where am I? This is Dave. I'm calling from northeastern Kansas.
 
 [00:41:22] Art Bell:  
-All right, Dave. You're fine in northeastern Kansas. All right, Dave. Go ahead.
+All right.
+
+[00:41:22] Dannion Brinkley:  
+Hi, Dave.
+
+[00:41:23] Art Bell:  
+You're fine in northeastern Kansas. All right, Dave. Go ahead.
 
 [00:41:28] Caller 1 (Dave):  
 And I'm glad to hear that you're in better shape, Dannion.
