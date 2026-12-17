@@ -26,13 +26,13 @@ I do. I do.
 I'm very protective, and I know someone like you can appreciate that.
 
 [00:03:43] Art Bell:  
-Actually, something I wanted to bring up before we get into all we have to do tonight. You have a lot of enemies, don't you?
+Actually, that's something I wanted to bring up before we get into all we have to do tonight. You have a lot of enemies, don't you?
 
 [00:03:52] Bob Larson:  
 Sure. Yeah. Well, Jesus Christ did, so I guess I'm in good company.
 
 [00:03:56] Art Bell:  
-I guess you are. But you do. I mean, you said when we first talked, I don't know what a couple of weeks ago, you said you're going to hear a lot from my enemies, and I have. They are relentless, aren't they? They absolutely hate you. Now, these are your enemies. A lot of people that love you too, but I'm telling you, you've got serious enemies. So did my guest last night. Did you happen to hear any of my guest last night?
+I guess you are. But you do. I mean, you said when we first talked, I don't know what a couple of weeks ago, you said, "You're going to hear a lot from my enemies," and I have. They are relentless, aren't they? They absolutely hate you. Now, these are your enemies. A lot of people that love you too, but I'm telling you, you've got serious enemies. So did my guest last night. Did you happen to hear any of my guest last night?
 
 [00:04:23] Bob Larson:  
 You know, I really wish I would have. No, I didn't.
@@ -56,7 +56,7 @@ Has caused the brain to develop a part of the brain which can be measured and se
 Seems to me that's very much akin to what I would believe that God's created a vacuum inside man that can only be satisfied in a relationship with God, and it could well be that he and the others are discovering what God did to the human nature of all who we all are in the beginning.
 
 [00:06:08] Art Bell:  
-That's what I said to him. In other words, he can't prove a negative. Of course, he can't prove there isn't a God. And I said, " Well, look, this spot of the brain that you have identified, science has now identified. Why can't that be, in fact, from God? And well, you know, he can't really deny that. So that's true. How long have you been a reverend?
+That's what I said to him. In other words, he can't prove a negative. Of course, he can't prove there isn't a God. And I said, "Well, look, this spot of the brain that you have identified, science has now identified. Why can't that be, in fact, from God?" And well, you know, he can't really deny that. So that's true. How long have you been a reverend?
 
 [00:06:32] Bob Larson:  
 I've been in the ministry more than twenty years, doing radio, television, writing books, traveling, and public speaking. It's only been in the last three plus years, going back to March 12, 1988, that I've actually been doing these public exorcisms that have created so much attention.
@@ -134,7 +134,7 @@ All right. I've had a whole bunch of a whole string of guests, experts on OBEs, 
 You got it. That's exactly what can and does happen. In fact, I've encountered many cases of possession that occurred when people, for whatever reason, had OBEs, because at that point, the animation of the will or the process of the moral defense of human nature is sort of in neutral.
 
 [00:14:15] Art Bell:  
-So then, these guests that I've had, they're all. I've challenged them again and again and again on this point, and they always say, "No, no, it's safe." You're saying, "No, no, is not safe."
+So then, these guests that I've had, they're all. I've challenged them again and again and again on this point, and they always say, "No, no, it's safe." You're saying, "No, no, it is not safe."
 
 [00:14:28] Bob Larson:  
 Well, I remember one particular gentleman, you know, talking about the typical experience of floating above your body, seeing the cord. Sometimes they describe it as a silver cord or whatever attached. He's up there, and he saw this dark shadow moving toward his body, and he knew that he had to get back there quick, or that thing was going to get in, and it was a race for him to get back before this dark shadow came into it.
@@ -983,10 +983,10 @@ Yeah. Yeah, I.
 You know, I had a number of questions popping up on my computer screen about people speaking in languages. There you are. Oh my! In every case so far, I would have to say, you know, if somebody's faking this, I can't even imagine how they could do that. These voices do not sound human.
 
 [01:31:50] Bob Larson:  
-Well, and keep in mind, you're hearing just a handful of hundreds of examples, and a small portion of what may have gone on for an hour, and that this has been witnessed hundreds of times in scores of cities all over America in front of thousands and thousands of people. I it amuses me when people say, " Oh, you know, he these people are paid actors, or he sets these people up because the infrastructure to organize all of that in all these cities would be monumental and impossible. And after all of this time and the thousands of people, somebody surely would have broken the silence by now and said, oh, this was an
+Well, and keep in mind, you're hearing just a handful of hundreds of examples, and a small portion of what may have gone on for an hour, and that this has been witnessed hundreds of times in scores of cities all over America in front of thousands and thousands of people. I it amuses me when people say, " Oh, you know, he these people are paid actors, or he sets these people up because the infrastructure to organize all of that in all these cities would be monumental and impossible. And after all of this time and the thousands of people, somebody surely would have broken the silence by now and said, "Oh, this was an actor."
 
 [01:32:32] Art Bell:  
-Act. Sure, oh, absolutely.
+Sure, oh, absolutely.
 
 [01:32:33] Bob Larson:  
 But these are identifiable people, and you know, we've had sixty minutes, MSNBC, the New York Times, LA Times, investigate this. Talk to many of these people afterwards. Go into their homes with television cameras.
