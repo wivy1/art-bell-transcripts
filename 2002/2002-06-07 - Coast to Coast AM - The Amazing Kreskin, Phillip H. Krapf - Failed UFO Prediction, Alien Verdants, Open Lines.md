@@ -25,10 +25,10 @@ Oh, we had the camera until, gee whiz, past midnight. But anyway, let's let's co
 Right?
 
 [00:08:19] Art Bell:  
-So so that I could sort of get the flavor, you know, of what was going on. Yeah. And let's see. At at ten twenty, approximately, I understand you dropped a couple of hankies.
+So so that I could sort of get the flavor, you know, of what was going on. Yeah. And let's see. At 10:20, approximately, I understand you dropped a couple of hankies.
 
 [00:08:30] The Amazing Kreskin:  
-Actually, ten fifteen, about I dropped a couple hankies,
+Actually, 10:15, about. I dropped a couple hankies,
 
 [00:08:33] Art Bell:  
 And then you told everybody it was all over and left.
@@ -79,7 +79,7 @@ Let's. You sent me a press release today, or your people did.
 Yeah.
 
 [00:09:42] Art Bell:  
-You know, your people originally contacted me to get on there, and that's fine. And and then today I got this press release, and what the press release says in part, quoting you, " My original intention was to demonstrate a scenario how an enemy possessing the same skill and abilities as myself might create a mass happening on an even larger scale and over a much greater territorial area," said Kreskin. Now, so in other words, your original intention was deception.
+You know, your people originally contacted me to get on there, and that's fine. And and then today I got this press release, and what the press release says in part, quoting you, "My original intention was to demonstrate a scenario how an enemy possessing the same skill and abilities as myself might create a mass happening on an even larger scale and over a much greater territorial area," said Kreskin. Now, so in other words, your original intention was deception.
 
 [00:10:12] The Amazing Kreskin:  
 My original intention was using psychological persuasion to show how.
@@ -115,7 +115,7 @@ Uh huh. But I'm not a psychic. You you do say you're a mentalist, right?
 I'm a mentalist, but I'm not a psychic.
 
 [00:10:51] Art Bell:  
-In fact, you corrected me. Anyway, so so and anyway, I have a lot of people on the program. You must understand as guests who are do claim to be psychic or visionary in one way or another, and they're honest people. And sometimes they predict things and they're wrong, but they didn't plan from the beginning to deceive. You know, and so what I think you did is really lame. I'm telling you, face to face, lame, lame, lame. Not only that, but I now understand that you have you've reneged on your deal to give fifty thousand dollars. You are not giving fifty thousand dollars to charity, right?
+In fact, you corrected me. Anyway, so so and anyway, I have a lot of people on the program. You must understand as guests who are do claim to be psychic or visionary in one way or another, and they're honest people. And sometimes they predict things and they're wrong, but they didn't plan from the beginning to deceive. You know, and so what I think you did is really lame. I'm telling you, face to face, lame, lame, lame. Not only that, but I now understand that you have you've reneged on your deal to give $50,000. You are not giving $50,000 to charity, right?
 
 [00:11:33] The Amazing Kreskin:  
 The reason is because of the success of the prediction.
@@ -160,13 +160,13 @@ But I'd like to finish.
 Go ahead.
 
 [00:12:16] The Amazing Kreskin:  
-What happened was that the prediction also stated that the the the phenomena would take place between the quarter of ten and midnight. That was the time that I mentioned many many times, and I told the audience in the theater. Now you understand. When we went outside, there were about a thousand other people there who were partying and drunk and so forth. I mean, they they didn't really. They were they weren't even with it. The audience.
+What happened was that the prediction also stated that the phenomena would take place between the quarter of ten and midnight. That was the time that I mentioned many many times, and I told the audience in the theater. Now you understand. When we went outside, there were about a thousand other people there who were partying and drunk and so forth. I mean, they they didn't really. They were they weren't even with it. The audience.
 
 [00:12:39] Art Bell:  
-Actually, there were thousands. There were other locations where people
+Actually, there were thousands. There were other locations where people gathered.
 
 [00:12:42] The Amazing Kreskin:  
-Gathered. But the people outside did not know what I had told the audience in the theater, and that was that this whole plan was, first of all, to show something that had worried me greatly since 9/11, how a ruthlessly a an enemy could utilize and manipulate the the imagination of people's minds and use it in a very very deleterious manner.
+But the people outside did not know what I had told the audience in the theater, and that was that this whole plan was, first of all, to show something that had worried me greatly since 9/11, how a ruthlessly a an enemy could utilize and manipulate the the imagination of people's minds and use it in a very very deleterious manner.
 
 [00:13:04] Art Bell:  
 Yeah, but that's what you did.
@@ -198,7 +198,7 @@ I haven't finished. Yes. Okay. So that we might. I may have finished what
 Happened. Yeah, there was an object seen and filmed.
 
 [00:14:04] The Amazing Kreskin:  
-No, no, there wasn't. There wasn't an object seen. What happened at 11:03, as the as the as the crews were packing, is that one of the people glanced up and saw what I had suggested as a green light form, but of course I was I was inside being interviewed. Further, starting in the same pattern as the others had hallucinated at 11:04, a second one appeared, and by thank God, a gentleman from from NBC here in in in Las Vegas, his camera was still on. I know. So he called Steve Troop. He called and interrupted the news broadcast, and literally thousands of people saw this this phenomenon take place. As a matter of fact, there are two people who left letters here.
+No, no, there wasn't. There wasn't an object seen. What happened at 11:03, as the crews were packing, is that one of the people glanced up and saw what I had suggested as a green light form, but of course I was I was inside being interviewed. Further, starting in the same pattern as the others had hallucinated at 11:04, a second one appeared, and by thank God, a gentleman from NBC here in Las Vegas, his camera was still on. I know. So he called Steve Crupi. He called and interrupted the news broadcast, and literally thousands of people saw this this phenomenon take place. As a matter of fact, there are two people who left letters here.
 
 [00:14:56] Art Bell:  
 But you know what, Kreskin? It doesn't matter because you you intended you to. You intended to deceive from the beginning.
@@ -228,10 +228,10 @@ Was a way of showing. It was a way of showing. How ruthlessly people are conditi
 Ruthless, yeah, that's right.
 
 [00:15:53] The Amazing Kreskin:  
-If people are conditioned, it was ruthless. This could have been done on a larger scale, art, and that is the fear. I needed to tell you something.
+If people are conditioned, it was ruthless. This could have been done on a larger scale, Art, and that is the fear. I needed to tell you something.
 
 [00:16:00] Art Bell:  
-Now let me tell you something. I needed. I needed. I had a lady from Channel 41 Television who was there and grabbed a quick interview with you, and she asked you because we played it on the air. She held the phone up to the recorder, and she said, " You know, some poor lady came down here and from Seattle. Let me finish and and and and and spend six hundred dollars coming down here. And you said, " Well, I didn't tell her to come down here.
+Now let me tell you something. I needed. I needed. I had a lady from Channel 41 Television who was there and grabbed a quick interview with you, and she asked you because we played it on the air. She held the phone up to the recorder, and she said, "You know, some poor lady came down here and from Seattle." Let me finish. "And spent $600 coming down here." And you said, "Well, I didn't tell her to come down here."
 
 [00:16:26] The Amazing Kreskin:  
 I did not tell her to come down.
@@ -261,7 +261,7 @@ Kreskin, I know you didn't, but it seems to me
 I would never have suggested anyone do something like that.
 
 [00:17:06] Art Bell:  
-Yeah, well, even if you don't give the fifty thousand dollars, you ought to give that lady her money back.
+Yeah, well, even if you don't give the $50,000, you ought to give that lady her money back.
 
 [00:17:10] The Amazing Kreskin:  
 I did not tell her.
@@ -270,7 +270,7 @@ I did not tell her.
 Well, then she should
 
 [00:17:12] The Amazing Kreskin:  
-Have perhaps if she flew first class. But the point of the matter is, there was a sighting involving thousands of people, and it was live. And as as MSNBC and and and Fox News, in in long discussions with me, verified, it did take place in the hour of a quarter of ten to to twelve midnight. Yes, it did. And consequently, I was successful in that that part of the the the prediction came about. You had planned. Okay. Yeah. Listen. I'll. By the way, I had it. I happened to have been the night before, performing fifty. I don't even want to tell you how close to the twin towers. Five days later, I walk there while Regis was coming back towards me, and it's a setting I can never forget. Yeah,
+Have perhaps if she flew first class. But the point of the matter is, there was a sighting involving thousands of people, and it was live. And as MSNBC and Fox News, in long discussions with me, verified, it did take place in the hour of a quarter of ten to to twelve midnight. Yes, it did. And consequently, I was successful in that that part of the prediction came about. You had planned. Okay. Yeah. Listen. I'll. By the way, I had it. I happened to have been the night before, performing fifty. I don't even want to tell you how close to the twin towers. Five days later, I walk there while Regis was coming back towards me, and it's a setting I can never forget. Yeah,
 
 [00:18:00] Art Bell:  
 And what you did? The twin towers have no relationship whatsoever, except they're both acts. In my opinion of terrorism, take care, Kreskin. I'll tell you something else. I'll tell you something else. I have in in all the years that I've done this this kind of programming, I have never banned, but let's see, one, two, three, or four people from my show. So you can still count it on one hand, but add one, Kreskin. You're you're banned from my show. He hung up. He's banned forevermore from my show. While I do this program, he will never again appear. I I know exactly how it came down, and I read his press release today. And in his own press release, he admits that he intended to deceive, as compared to what he said twice on my program, to the entire listening audience. It was, I thought, very clear. Was it not very clear to you? He claims 41 people here saw it. This again is in his own press release, dated today, June 7th, from his office, and it has quotes around his words. " Quote: My original intention was to demonstrate a scenario how an enemy possessing the same skill and abilities as myself might create a mass happening on an even larger scale and over a much larger territorial area. End quote. In other words, from the he knew damn well when he came on my program and said there would be as many as three or four craft. It would be the sighting of the century, and there would be hundreds of people involved in seeing it. And he went out there and about at about ten fifteen or twenty in that area and dropped two handkerchiefs. Now he had done some work with an audience and maintained about three hundred of that audience inside during a show, and he'd been doing a little mental work with them. And I guess the dropping of the handkerchief was some sort of key for them to see something. So his original intent, whatever the hell happened later in the night after everybody left and was packing up is completely irrelevant, totally, completely irrelevant. And I draw a line between those guests that I have on the program who claim to be visionaries or mentalists or psychics or whatever word they use and claim to have had a vision or information come to them that's come to them that says something or another will happen. Well, if it doesn't happen, at least they came to me honestly, and I don't feel that was the case with the somewhat, in my opinion, very much less than amazing Kreskin. That was not the case. He did not come to me honestly, and yes, I'm pissed. You bet, I'm pissed. And he is banned, banned from the show forever. I'm Art Bell. This is Coast.
@@ -299,10 +299,10 @@ Oh, I think I think it's authorized. Yeah.
 Yeah. Okay. Why don't I would rather have you read this than read it again myself. Why don't you just go ahead and read what the Verdants have said?
 
 [00:25:32] Phillip H. Krapf:  
-Okay. Well, let's see. The
+Okay. Well, let's see.
 
 [00:25:35] Art Bell:  
-Headline is " Verdants bags are packed."
+The headline is "Verdants' bags are packed."
 
 [00:25:38] Phillip H. Krapf:  
 Yeah, right. That that was on the book's website, the website that my publishers set up, and it says, and this was May thirtieth, I believe, or is there thirty days in September? May thirty-one days in May, I think there are.
@@ -389,7 +389,7 @@ Yeah, and so yeah, they they weren't happy, so they discussed that, and then, bu
 Yes,
 
 [00:33:56] Phillip H. Krapf:  
-Because it was just-it was just-we came so close. They-they said, " Okay, it's going to go ahead," and it was supposed to start at the beginning of this year. And then nineteen days later,
+Because it was just-it was just-we came so close. They-they said, "Okay, it's going to go ahead," and it was supposed to start at the beginning of this year. And then nineteen days later,
 
 [00:34:06] Art Bell:  
 September,
@@ -413,10 +413,10 @@ I don't think there's any. I don't think there's any any doubt about that. And a
 Oh, really?
 
 [00:35:29] Phillip H. Krapf:  
-Oh, yeah. From and I don't remember. I was talking to my publisher the other day. We were discussing this, and I said I don't remember if I put it in the book. I know I had it in my notes, but we had a discussion on this one time where they take a a real, real long view of people's religions. They have great respect for people's religions, and they themselves are religious, and they. not get involved in make any judgments whatsoever on how people worship, and I think if I remember the discussion, that one of the reasons they don't interfere is that they feel that God has a plan for every species, and that they they don't know what that plan is. They don't know what God's plan is. Let's say for the humans, whether we're supposed to, you know, you
+Oh, yeah. From and I don't remember. I was talking to my publisher the other day. We were discussing this, and I said I don't remember if I put it in the book. I know I had it in my notes, but we had a discussion on this one time where they take a a real, real long view of people's religions. They have great respect for people's religions, and they themselves are religious, and they. not get involved in make any judgments whatsoever on how people worship, and I think if I remember the discussion, that one of the reasons they don't interfere is that they feel that God has a plan for every species, and that they they don't know what that plan is. They don't know what God's plan is. Let's say for the humans, whether we're supposed to, you know.
 
 [00:36:33] Art Bell:  
-Cannot imagine how interesting that is. You're suggesting they they believe in a creative force.
+You cannot imagine how interesting that is. You're suggesting they they believe in a creative force.
 
 [00:36:39] Phillip H. Krapf:  
 Yes, they do.
@@ -425,13 +425,13 @@ Yes, they do.
 How did you how did you discern that from them?
 
 [00:36:46] Phillip H. Krapf:  
-We had we had discussions, and again, I don't I don't remember if I put it in the book. That
+We had we had discussions, and again, I don't I don't remember if I put it in the book.
 
 [00:36:51] Art Bell:  
-Would be a big one to miss.
+That would be a big one to miss.
 
 [00:36:53] Phillip H. Krapf:  
-Ah, yeah. I I know, and I'm trying to think. I have to go back. I know. I remember the conversation. Quite frankly, that was that time when I was in with these aliens, when I was not, when I was kind of frozen out of the the dinner meeting with the with the humans who were up there who didn't want me to kind of you know associate with them, and and so we had we had these discussions where I discovered their sense of humor. We discussed we discussed invisibility and reincarnation. We discussed all kinds of stuff in this kind of informal little dinner we had, and we had we had a heck of a good time.
+Ah, yeah. I I know, and I'm trying to think. I have to go back. I know. I remember the conversation. Quite frankly, that was that time when I was in with these aliens, when I was not, when I was kind of frozen out of the the dinner meeting with the humans who were up there who didn't want me to kind of you know associate with them, and and so we had we had these discussions where I discovered their sense of humor. We discussed we discussed invisibility and reincarnation. We discussed all kinds of stuff in this kind of informal little dinner we had, and we had we had a heck of a good time.
 
 [00:37:31] Art Bell:  
 Well, gee, you don't get into much of a conversation about reincarnation without talking about souls and creators and the nature of the universe.
@@ -443,13 +443,13 @@ Yes, that's true. That's true. And as I say, I think that's. I think this is whe
 Otherwise known as free will, I guess.
 
 [00:38:18] Phillip H. Krapf:  
-Yeah, it's the laws of nature. You know, you know, quite frankly, you know, you you know, just watching TV, the Discovery Channel stuff, I I found out that the nine, I if these figures are correct, ninety nine point ninety nine percent of all species that ever existed on Earth are extinct. Well, you know, that's just that's just the laws of nature. That's that's a fact of life. Ninety
+Yeah, it's the laws of nature. You know, you know, quite frankly, you know, you you know, just watching TV, the Discovery Channel stuff, I I found out that the nine, I if these figures are correct, 99.99% of all species that ever existed on Earth are extinct. Well, you know, that's just that's just the laws of nature. That's that's a fact of life.
 
 [00:38:44] Art Bell:  
-Nine point nine
+99.9%.
 
 [00:38:45] Phillip H. Krapf:  
-Percent. Ninety nine point nine nine percent. Nine. I heard it on the Discovery Channel on one of those, I don't know, one of those you know, documentaries they have. Of all the species that have ever lived on Earth are extinct. That's an you know so there's there's an awful lot of animals. Well, you know you're talking about microbes and and you know sea sea urchins and animals like that. You know
+99.99%. Nine. I heard it on the Discovery Channel on one of those, I don't know, one of those you know, documentaries they have. Of all the species that have ever lived on Earth are extinct. That's an you know so there's there's an awful lot of animals. Well, you know you're talking about microbes and and you know sea sea urchins and animals like that. You know
 
 [00:39:11] Art Bell:  
 Still it's a bunch.
@@ -491,25 +491,25 @@ Ah, good morning, everybody. How are you? My guest right now is Phillip Krapf, a
 Oh, thanks, Art.
 
 [00:42:29] Art Bell:  
-So you know, just so there are going to be some people out there that tonight, because of the new new affiliates and whatever, are hearing you for the the first time. Give us a real quick version of the original contact with Phil Krapf, the retired L.A. Times newspaper guy, huh? What happened? Just the real quick one. A real
+So you know, just so there are going to be some people out there that tonight, because of the new new affiliates and whatever, are hearing you for the the first time. Give us a real quick version of the original contact with Phil Krapf, the retired L.A. Times newspaper guy, huh? What happened? Just the real quick one.
 
 [00:42:49] Phillip H. Krapf:  
-Short version.
+A real short version.
 
 [00:42:49] Art Bell:  
 Sure.
 
 [00:42:50] Phillip H. Krapf:  
-Real short version. Mainstream guy didn't believe in this stuff. Retired from the L.A. Times after thirty years in journalism. In ninety three, in ninety seven, I had my own experience that I had been reading about other people having experiences that I didn't believe. Now I was a believer. What
+Real short version. Mainstream guy didn't believe in this stuff. Retired from the L.A. Times after thirty years in journalism. In ninety three, in ninety seven, I had my own experience that I had been reading about other people having experiences that I didn't believe. Now I was a believer.
 
 [00:43:09] Art Bell:  
-Happened to you?
+What happened to you?
 
 [00:43:10] Phillip H. Krapf:  
-I was taken aboard a ship, as many thousands of other people also have been
+I was taken aboard a ship, as many thousands of other people also have been.
 
 [00:43:17] Art Bell:  
-Taken from your bed.
+Taken from your bed?
 
 [00:43:18] Phillip H. Krapf:  
 Yeah. Well, from my bedroom.
@@ -539,10 +539,10 @@ For us, and we were beginning to look pretty good.
 Yes.
 
 [00:44:48] Art Bell:  
-And now we've gone and blown it, or we're very close to blowing it, and it could certainly go that way easily, couldn't
+And now we've gone and blown it, or we're very close to blowing it, and it could certainly go that way easily, couldn't it?
 
 [00:44:56] Phillip H. Krapf:  
-It? It it it could it could go that way, but you know what? I really do want to emphasize because people are misreading it. They're getting it secondhand, and they're sending me emails. They think that the that the Verdants have made a prediction that there's going to be a nuclear war. That is
+It could go that way, but you know what? I really do want to emphasize because people are misreading it. They're getting it secondhand, and they're sending me emails. They think that the that the Verdants have made a prediction that there's going to be a nuclear war. That is
 
 [00:45:12] Art Bell:  
 Not not true. Not true.
@@ -560,10 +560,10 @@ Well, that's. I think they made that pretty clear. That's exactly what they do. 
 Period. Did they suggest to you at any point how common life is everywhere? In other words, is is life all over the place? Is it a fairly rare thing? You know what?
 
 [00:46:55] Phillip H. Krapf:  
-You know what? We really didn't. I don't remember discussing that with them at all. They did say that they have there are twenty seven thousand member species in their organization. That's
+You know what? We really didn't. I don't remember discussing that with them at all. They did say that they have there are 27,000 member species in their organization.
 
 [00:47:08] Art Bell:  
-Pretty big.
+That's pretty big.
 
 [00:47:09] Phillip H. Krapf:  
 That's actually not very many at all.
@@ -596,16 +596,10 @@ Yeah, quarantined. I guess. Yeah, right. Yeah, they they use the word isolation.
 So, in other words, they might stop back and see if anything crawled out of the ashes other than cockroaches.
 
 [00:48:53] Phillip H. Krapf:  
-Well, yeah. Well, even if we, yeah, even if we, you know, don't completely annihilate ourselves, incinerate ourselves, I think they're going to still be watching to see what goes on because, you know, you know, in the future, I think as we evolve, if we continue to evolve and don't destroy ourselves, I think we're going to evolve to that point where we can, you know, basically a lot of people writing to me they say, you know, what what can we do? What is what is what is the the answer? You know, what is the problem? It's quite simple. I was mentioning it before the break.
+Well, yeah. Well, even if we, yeah, even if we, you know, don't completely annihilate ourselves, incinerate ourselves, I think they're going to still be watching to see what goes on because, you know, you know, in the future, I think as we evolve, if we continue to evolve and don't destroy ourselves, I think we're going to evolve to that point where we can, you know, basically a lot of people writing to me they say, you know, what what can we do? What is the answer? You know, what is the problem? It's quite simple. I was mentioning it before the break.
 
 [00:49:32] Art Bell:  
-I
-
-[00:49:32] Phillip H. Krapf:  
-Feel
-
-[00:49:32] Art Bell:  
-Very perilous.
+I feel very perilous.
 
 [00:49:33] Phillip H. Krapf:  
 Yeah, I know, but you know, when but to verbalize it is quite simple, and most of the problems in the world today are a result of intolerance. One group being intolerant of another group's beliefs, the a an intolerance for diversity of beliefs. To and so you know the what's the answer? Hey, you know, stop fighting, stop killing each other.
@@ -641,7 +635,7 @@ Although maybe that's what the Verdants thought. Maybe the Verdants thought that
 Well, I think yeah, I think they probably figured into it. Yeah, yeah. But they they they before they did take anonymous people before. Of course, I'm also anonymous. I'm not one of the ambassadors. I'm what they call a deputy envoy. The important people are the ambassadors, and they're recruiting them to help lay the groundwork. And you know, it's really not.
 
 [00:52:17] Art Bell:  
-What was this message, Phil? Yeah. A direct communicate? Do you think to the ambassadors? In other words, giving them the or was that just for domestic total consumption. Do you think the ambassadors received specific instructions different from this?
+What was this message, Phil? Yeah. A direct communiqué, do you think, to the ambassadors? In other words, giving them the or was that just for domestic total consumption. Do you think the ambassadors received specific instructions different from this?
 
 [00:52:37] Phillip H. Krapf:  
 I just can't say. I do know that they probably are more in contact with the aliens than I am. I got that indication before that they have more. You see, I've had difficulty in I've tried to establish communications and have not been very successful. And and when they want me to have information, somehow they seem to get it to me, and that's what has occurred in this in this situation here. Information has gotten to me. So there's as I say, there's this tenuous conduit that has kind of opened up, but I'm not actually exploiting it by saying, okay, I got I got the line open, you know. Now, quick, get in a whole bunch of questions and start, you know, you know, engaging them in conversation and everything else. I I don't want to push it, so I just kind of wait because I know that the the conduit is open right now, tenuously. I don't expect it to last much longer, and and this this information came to me along that line, you know. So.
@@ -707,7 +701,7 @@ Were there ever any during your contact with them? Were there any dire warnings 
 Well, there are factions among them that that became evident on my second visit, and I named a couple of the characters. And there are factions who are who who do believe that we are not ready, but the decision came down to go ahead anyway. In August of two thousand and one, they overruled this faction.
 
 [00:56:22] Art Bell:  
-And by now, the factions are probably saying, " We told you so."
+And by now, the factions are probably saying, "We told you so."
 
 [00:56:25] Phillip H. Krapf:  
 We told you so. Yeah. Right. Yeah. Yeah. Yeah. I think. I think there. You know, there are. There are even actually some ambassadors who who believe that we just haven't measured up. It just hasn't worked out, and that we're not ready yet. Yeah.
@@ -719,7 +713,7 @@ Are you going to write another book? Are you going to continue to give talks? Wh
 Well, I'm. I'm thinking of another book, but you know, I have to. I have to have something to write about. you know, if something, if I had another experience, and I don't know that I ever will. I never know from one day to the next, you know, if I'm ever going to see them again, you know, because it was like, the first time was in ' 97, and it was two and a half years went by before I even heard from them again.
 
 [00:57:14] Art Bell:  
-Well, I suppose if something awful does happen, you can write something that would be titled " What Could Have Been" or something like that.
+Well, I suppose if something awful does happen, you can write something that would be titled "What Could Have Been" or something like that.
 
 [00:57:21] Phillip H. Krapf:  
 Yeah, if if if I'm still, you know, if if I'm living in Los Angeles, you know, if if Los Angeles survives,
@@ -737,25 +731,25 @@ Even after you had contact, Phil.
 Right.
 
 [00:57:47] Art Bell:  
-How long did you think about it before? I mean, somebody with your background writes a book like this. How long? How much thinking about it did you have to do before you finally said to yourself, " Now the hell with it. I'm retired. I'm going to just tell the truth."
+How long did you think about it before? I mean, somebody with your background writes a book like this. How long? How much thinking about it did you have to do before you finally said to yourself, "Now the hell with it. I'm retired. I'm going to just tell the truth."
 
 [00:58:02] Phillip H. Krapf:  
-Well, I really didn't give it to. I my hesitation actually was up there because I first I first refused to do it. I said, " No, I don't want to get involved in that. You know, I got I got too much to lose. I you know because the people people there's still a stigma attached to this. I know. There's 50 percent of the people or more in the country. I would guess. I mean, I'm just guessing. I don't know the exact figure who think you're you're loony. You know, talking about this sort of thing.
+Well, I really didn't give it to. I my hesitation actually was up there because I first I first refused to do it. I said, "No, I don't want to get involved in that. You know, I got I got too much to lose. I you know because the people people there's still a stigma attached to this. I know. There's 50 percent of the people or more in the country. I would guess. I mean, I'm just guessing. I don't know the exact figure who think you're you're loony. You know, talking about this sort of thing.
 
 [00:58:28] Art Bell:  
 I know.
 
 [00:58:29] Phillip H. Krapf:  
-I got. I just received some. I received letters from some very, very high-powered, important people. I mean, you know, not not world leaders or anything like that. I'm talking about people in the community. You know, this medical doctor. You know, and his. You know, he he is interested in this sort of thing, and he told me that his wife says, " Don't tell anybody you're interested in this or reading books about it. Don't let them know about it." You know, I've heard from several physicians. I've heard from professors at major universities. So more and more, actually, more and more credible people are coming out these days than would have come out ten, fifteen, twenty years ago, in which they would have put you in a rubber room. You know, you talk about this sort of thing. You're a certified wacko.
+I got. I just received some. I received letters from some very, very high-powered, important people. I mean, you know, not not world leaders or anything like that. I'm talking about people in the community. You know, this medical doctor. You know, and his. You know, he he is interested in this sort of thing, and he told me that his wife says, "Don't tell anybody you're interested in this or reading books about it. Don't let them know about it." You know, I've heard from several physicians. I've heard from professors at major universities. So more and more, actually, more and more credible people are coming out these days than would have come out ten, fifteen, twenty years ago, in which they would have put you in a rubber room. You know, you talk about this sort of thing. You're a certified wacko.
 
 [00:59:15] Art Bell:  
 That's right.
 
 [00:59:16] Phillip H. Krapf:  
-I think it's getting more and more acceptance, but it's slow. It's slow. And oh, you asked me how long did I take to think about it? Well, once I got back, I already made up my mind. Yeah, I was going to go ahead and do it. I knew I was going to pay a price. There's no doubt about that. But I knew that I also was retired, so I didn't have to worry about the ridicule and the derision at work, and I didn't have to worry about you know getting knocked off my career track
+I think it's getting more and more acceptance, but it's slow. It's slow. And oh, you asked me how long did I take to think about it? Well, once I got back, I already made up my mind. Yeah, I was going to go ahead and do it. I knew I was going to pay a price. There's no doubt about that. But I knew that I also was retired, so I didn't have to worry about the ridicule and the derision at work, and I didn't have to worry about you know getting knocked off my career track or anything like that.
 
 [00:59:39] Art Bell:  
-Or anything like that. Yeah, but there's still 25 years of colleagues there that are going to be looking at your work. Half of them, by your own your own estimate, there probably going. Poor Phil has cracked up on us.
+Yeah, but there's still 25 years of colleagues there that are going to be looking at your work. Half of them, by your own your own estimate, there probably going. Poor Phil has cracked up on us.
 
 [00:59:51] Phillip H. Krapf:  
 Oh, absolutely. What's he smoking these days?
@@ -794,7 +788,7 @@ Okay, bye.
 Good night. That's Phil Krapf, and there you have it from the man who wrote it. And essentially, it is the Verdants' bags are are packed. I mean, that's pretty serious news for the human race. If so, thought you'd want to hear it from Phil.
 
 [01:01:21] Art Bell:  
-We're about to go on open lines. It's Friday night, Saturday morning, and I really, really, really enjoy open lines. So anything wild that any of you have out there is fair game. The only thing I don't want to do is get into a discussion about the Kreskin affair because I've said what I have to say about that. He is banned from my program forever and ever, and so I have no more to say. And and I don't want to I don't want to enlarge on that, debate that, or argue that with callers one way or the other. You heard what I had to say. I have banned in in my years on this job. I banned less than one handful finger, you know, five fingers full of people. And he joins that list now, and that's it to me. He's I don't I don't even know that name anymore. You follow me? I don't even know that name. I don't care if if a gigantic ship came down and little green men came out at eleven o'clock or whatever, I mean, some people saw something or claimed to. Fine, or they got something even on film. Fine. Maybe it was something. Maybe it was nothing. The intent was, in my opinion, to deceive. Deceive me. Deceive the audience, and it was quite clear there would be hundreds of people seeing the largest event of the century. Hundreds of people seeing the largest event of the century. Well, even if you take into account what happened, it was far from the largest event in a century. I mean, miles and miles and miles from the largest event in a century. something that would change lives when you see it, all that sort of thing, and he even admits in his own press release, which I have, and I'm damn well in, I may post it, that his intent was to demonstrate some sort of, in my view, a very lame demonstration about how people could be deceived by a foreign enemy or some or another. And by the way, while we're at it, there were thousands out there, so if there was a bunch of people deceived, it was what 41, something like that. It is, it didn't exactly prove that point either. So it was an attempt to debunk and and be seen as well. I just mentalized. I'll use that word. Mentalized, all these folks into seeing something, you know. The forty-one, he said, saw it or whatever. Then it was not a very good, not a very good job, I would say, because it wasn't hundreds and hundreds were required. Or he was going to give fifty thousand to charity. Now he's decided he's not going to give fifty thousand dollars to charity. Well, so be it. To me, that's the end of that. You know, it's the end of that, and I don't want to talk about that. The El Nino in our Pacific is building. Now temperatures are increasing right now in a large portion of the Pacific, including along the coasts of Ecuador, Peru, temperatures up 1.8 degrees Fahrenheit, which is actually a lot. It represents a quote significant transition end quote from local warm areas earlier in the year toward a more extensive basin-wide warming type typical of El Nino. So we've got one going. We'll see what happens. There is now drought across much of the U.S. Very very serious drought across a whole lot of the U.S. As a matter of fact, drought emergencies have been declared in many parts of the country. So in a moment we'll come back and we'll jump into open lines and anything other than this Kreskin thing is open Open for comment. All right, here we go into the unknown. East of the Rockies, you're on the air. Good morning.
+We're about to go on open lines. It's Friday night, Saturday morning, and I really, really, really enjoy open lines. So anything wild that any of you have out there is fair game. The only thing I don't want to do is get into a discussion about the Kreskin affair because I've said what I have to say about that. He is banned from my program forever and ever, and so I have no more to say. And and I don't want to I don't want to enlarge on that, debate that, or argue that with callers one way or the other. You heard what I had to say. I have banned in in my years on this job. I banned less than one handful finger, you know, five fingers full of people. And he joins that list now, and that's it to me. He's I don't I don't even know that name anymore. You follow me? I don't even know that name. I don't care if if a gigantic ship came down and little green men came out at eleven o'clock or whatever, I mean, some people saw something or claimed to. Fine, or they got something even on film. Fine. Maybe it was something. Maybe it was nothing. The intent was, in my opinion, to deceive. Deceive me. Deceive the audience, and it was quite clear there would be hundreds of people seeing the largest event of the century. Hundreds of people seeing the largest event of the century. Well, even if you take into account what happened, it was far from the largest event in a century. I mean, miles and miles and miles from the largest event in a century. something that would change lives when you see it, all that sort of thing, and he even admits in his own press release, which I have, and I'm damn well in, I may post it, that his intent was to demonstrate some sort of, in my view, a very lame demonstration about how people could be deceived by a foreign enemy or some or another. And by the way, while we're at it, there were thousands out there, so if there was a bunch of people deceived, it was what 41, something like that. It is, it didn't exactly prove that point either. So it was an attempt to debunk and and be seen as well. I just mentalized. I'll use that word. Mentalized, all these folks into seeing something, you know. The forty-one, he said, saw it or whatever. Then it was not a very good, not a very good job, I would say, because it wasn't hundreds and hundreds were required. Or he was going to give $50,000 to charity. Now he's decided he's not going to give $50,000 to charity. Well, so be it. To me, that's the end of that. You know, it's the end of that, and I don't want to talk about that. The El Nino in our Pacific is building. Now temperatures are increasing right now in a large portion of the Pacific, including along the coasts of Ecuador, Peru, temperatures up 1.8 degrees Fahrenheit, which is actually a lot. It represents a quote significant transition end quote from local warm areas earlier in the year toward a more extensive basin-wide warming type typical of El Nino. So we've got one going. We'll see what happens. There is now drought across much of the U.S. Very very serious drought across a whole lot of the U.S. As a matter of fact, drought emergencies have been declared in many parts of the country. So in a moment we'll come back and we'll jump into open lines and anything other than this Kreskin thing is open Open for comment. All right, here we go into the unknown. East of the Rockies, you're on the air. Good morning.
 
 [01:05:42] Caller 1:  
 Good morning, Art. How you doing?
@@ -832,11 +826,8 @@ That had planets that would would likely harbor life. Even our astronomers are c
 [01:07:23] Caller 1:  
 Now the next question would be the distance.
 
-[01:07:27] Art Bell:  
-There isn't
-
-[01:07:28] Caller 1:  
-Anything that's really any closer than about four light years from where we're at? Say, I think it's about four point five.
+[01:07:27] Caller 1:  
+There isn't anything that's really any closer than about four light years from where we're at? Say, I think it's about four point five.
 
 [01:07:34] Art Bell:  
 Right.
@@ -845,7 +836,7 @@ Right.
 So, and we don't know if there's a solar system there or not, or do we?
 
 [01:07:40] Art Bell:  
-Well, we know, for example, there there there would be some things that would be that could be done if you could get up near the speed of light. You could travel to some adjacent systems that hold some promise. Zeta Reticuli, for example.
+Well, we know, for example, there would be some things that would be that could be done if you could get up near the speed of light. You could travel to some adjacent systems that hold some promise. Zeta Reticuli, for example.
 
 [01:07:53] Caller 1:  
 Right. How far away is that about?
@@ -875,16 +866,13 @@ The other the other thing is I don't know if you're a Star Trek devotee or not. 
 Oh, I've watched it since its first come on since ' sixty-six.
 
 [01:09:00] Art Bell:  
-Well, there are there are many who believe that space can, in effect, be folded. You know, like just imagine you take a sheet of paper. A lot of modern physicists believe this. Take a sheet of paper, right? And if if an ant gets on one side of the paper and you just hold the paper out straight, and the ant has to crawl all the way along across the paper to get one one side to the other, it takes him a long time. But but if you if you fold that paper together, then then all he does is jump from one
-
-[01:09:29] Caller 1:  
-Side to the next.
+Well, there are there are many who believe that space can, in effect, be folded. You know, like just imagine you take a sheet of paper. A lot of modern physicists believe this. Take a sheet of paper, right? And if if an ant gets on one side of the paper and you just hold the paper out straight, and the ant has to crawl all the way along across the paper to get one one side to the other, it takes him a long time. But but if you if you fold that paper together, then all he does is jump from one side to the next.
 
 [01:09:30] Art Bell:  
-Yeah, and and and you've really gone essentially all that
+Yeah, and you've really gone essentially all that distance.
 
 [01:09:34] Caller 1:  
-Distance. Well, if that can be done,
+Well, if that can be done,
 
 [01:09:36] Art Bell:  
 Well,
@@ -950,10 +938,10 @@ We don't really know for sure, but
 It's what some fundamentalists believe.
 
 [01:10:40] Caller 1:  
-Yeah. So if that were true, then there couldn't have been much that occurred on this planet other than prehistoric type. There wouldn't have been any cavemen. That's
+Yeah. So if that were true, then there couldn't have been much that occurred on this planet other than prehistoric type. There wouldn't have been any cavemen.
 
 [01:10:48] Art Bell:  
-Right. That's right. And and and so you know, I I have a very very difficult time getting next to that concept that it all began six thousand years ago. And I know there are there are many very articulate people who make arguments and pretty good arguments that it did all begin six thousand years ago. It's just that there is so much real hard science that tears that to bits. In fact, actually, now the pendulum is swinging virtually, totally in the other direction, and we're beginning to find signs of prior civilizations, and we're beginning to dip, you know, dip back into first tens of thousands of years, and then hundreds of thousands of years, and by golly, have something found 2,200 feet off the coast of Cuba, millions of years perhaps. Now, I'm glad you said what you did about George Noory. I think he also is a very, very, very capable fill-in, and so I would like to announce something that I'm going to do that might strike some of you as strange, but but it kind of isn't. As you know, I've had a very, very difficult year, and it's like God's had his foot down on me. I've been waiting for him to lift it so I could crawl out. You know, we had a lot of back trouble. I had a lot of back trouble, and that kept me out for a while. And then I had some mysterious, God-forsaken disease, no doubt blown in by the same stinking ill wind that's going to blow later to tomorrow, my time zone. And then my wife had it, an asthma attack, and all the rest of it. So, you know, I missed some time. But coming up June twentieth, with which is I think three days after my birthday, June twentieth, I am going to take a vacation, a real vacation, not one where you're screaming because of your back, and not one where you have a fever of a hundred and three or four, but a real vacation. Despite the time that that I took off, I'm going to take an actual vacation, and I'm not going to fly anywhere. I'm going to Ramona and myself are going to take, you know, maybe a day or two away at a time, and you know, go to some close locations and try and enjoy ourselves and just have some real, honest-to-God, healthy R and R. And during that time, the exceptionally capable George Noory is going to take over. So that'll be from about June 20th through the 1st of July. Now, let me add something here. In the broadcast business, a survey goes on literally all the time, the entire year. There are spring, summer, fall, and winter books, so-called by Arbitron, and they measure audience. You know, so it's very important that you be here. There is one, and only one time of the entire year that there is not an Arbitron underway, or in TV they'd call them the sweeps. The only once in the whole year that it's not underway, and that time is roughly between June 20th and and July 1st. So, in that time period, you get the opportunity to enjoy George Noory, and George gets it. George really gets it. George is a pretty cool guy of all the people, and we've had some very capable hosts in here over the years. I would say, perhaps better than any of them, George gets it, and that's the only way I know to put it. He gets it. He's new at it, but he gets it, and that's really important. So George Noory will be here from June twentieth through July first. Just thought I'd let you know. Wildcard line, you're on the air. Good morning. Hello.
+That's right. That's right. And and and so you know, I I have a very very difficult time getting next to that concept that it all began six thousand years ago. And I know there are there are many very articulate people who make arguments and pretty good arguments that it did all begin six thousand years ago. It's just that there is so much real hard science that tears that to bits. In fact, actually, now the pendulum is swinging virtually, totally in the other direction, and we're beginning to find signs of prior civilizations, and we're beginning to dip, you know, dip back into first tens of thousands of years, and then hundreds of thousands of years, and by golly, have something found 2,200 feet off the coast of Cuba, millions of years perhaps. Now, I'm glad you said what you did about George Noory. I think he also is a very, very, very capable fill-in, and so I would like to announce something that I'm going to do that might strike some of you as strange, but but it kind of isn't. As you know, I've had a very, very difficult year, and it's like God's had his foot down on me. I've been waiting for him to lift it so I could crawl out. You know, we had a lot of back trouble. I had a lot of back trouble, and that kept me out for a while. And then I had some mysterious, God-forsaken disease, no doubt blown in by the same stinking ill wind that's going to blow later to tomorrow, my time zone. And then my wife had it, an asthma attack, and all the rest of it. So, you know, I missed some time. But coming up June twentieth, with which is I think three days after my birthday, June twentieth, I am going to take a vacation, a real vacation, not one where you're screaming because of your back, and not one where you have a fever of a hundred and three or four, but a real vacation. Despite the time that that I took off, I'm going to take an actual vacation, and I'm not going to fly anywhere. I'm going to Ramona and myself are going to take, you know, maybe a day or two away at a time, and you know, go to some close locations and try and enjoy ourselves and just have some real, honest-to-God, healthy R and R. And during that time, the exceptionally capable George Noory is going to take over. So that'll be from about June 20th through the 1st of July. Now, let me add something here. In the broadcast business, a survey goes on literally all the time, the entire year. There are spring, summer, fall, and winter books, so-called by Arbitron, and they measure audience. You know, so it's very important that you be here. There is one, and only one time of the entire year that there is not an Arbitron underway, or in TV they'd call them the sweeps. The only once in the whole year that it's not underway, and that time is roughly between June 20th and and July 1st. So, in that time period, you get the opportunity to enjoy George Noory, and George gets it. George really gets it. George is a pretty cool guy of all the people, and we've had some very capable hosts in here over the years. I would say, perhaps better than any of them, George gets it, and that's the only way I know to put it. He gets it. He's new at it, but he gets it, and that's really important. So George Noory will be here from June twentieth through July first. Just thought I'd let you know. Wildcard line, you're on the air. Good morning. Hello.
 
 [01:14:56] Caller 2:  
 Hello.
@@ -1003,7 +991,7 @@ Well, I appreciate it. Thank you.
 Yeah.
 
 [01:15:54] Art Bell:  
-Take care. They're fine. Our news cat Yeti. He he's an amazing cat. He his entire life is devoted to play, and he plays hard. I mean, you can get into a pitched battle with Yeti, and and and it it makes his day, and he will come for you as hard as you come for him, if not actually harder at times. He is an amazing cat. No, all of our cats are well. Yet Abby, who very nearly died, Abby had used up one of his cat lives. Is particularly healthy since he had his near death experience. He actually did stop breathing. It's a whole different story. He's come back. He's trimmed down. His gray hair has gone away. He has shiny black hair. It's absolutely amazing. I mean, it's just amazing. So he is once again among the healthy and wealthy and cat food and cat toys and that sort of thing. West of the Rockies, you are on the air. Good morning.
+Take care. They're fine. Our newest cat, Yeti. He he's an amazing cat. He his entire life is devoted to play, and he plays hard. I mean, you can get into a pitched battle with Yeti, and and and it it makes his day, and he will come for you as hard as you come for him, if not actually harder at times. He is an amazing cat. No, all of our cats are well. Yet Abby, who very nearly died, Abby had used up one of his cat lives. Is particularly healthy since he had his near death experience. He actually did stop breathing. It's a whole different story. He's come back. He's trimmed down. His gray hair has gone away. He has shiny black hair. It's absolutely amazing. I mean, it's just amazing. So he is once again among the healthy and wealthy and cat food and cat toys and that sort of thing. West of the Rockies, you are on the air. Good morning.
 
 [01:17:07] Caller 3:  
 Good morning. How are you?
@@ -1033,10 +1021,10 @@ A double a double lung and liver.
 Yes.
 
 [01:17:31] Art Bell:  
-Oh my
+Oh my goodness.
 
 [01:17:32] Caller 3:  
-Goodness. He has cystic fibrosis.
+He has cystic fibrosis.
 
 [01:17:33] Art Bell:  
 Oh, I'm so sorry.
@@ -1096,10 +1084,10 @@ I was just I I love you, Art, man, but I don't know about George Noory.
 Well, give the guy a break. He's new.
 
 [01:19:16] Caller 4 (Jason):  
-Oh, I I know. I just I listen. I
+Oh, I I know. I just...
 
 [01:19:19] Art Bell:  
-I have listened to many hosts fill in on this program, and we've had some good ones and some not so good ones and some mediocre ones and you know whole range. I just think I just I just think that George, basically, gets it, and and and you know so, to me that's really important because I frankly, I haven't said that of too many of the rest of them. Their their approach has been one way or another, but they don't quite get what the program's all about. George gets it, so give him cut him some slack, and I think you'll find out. I think you'll find out.
+Listen, I have listened to many hosts fill in on this program, and we've had some good ones and some not so good ones and some mediocre ones and you know whole range. I just think I just I just think that George, basically, gets it, and you know so, to me that's really important because I frankly, I haven't said that of too many of the rest of them. Their their approach has been one way or another, but they don't quite get what the program's all about. George gets it, so give him cut him some slack, and I think you'll find out. I think you'll find out.
 
 [01:19:58] Caller 4 (Jason):  
 I just enjoy hearing you because you're knowledgeable about all kinds of things, and I just enjoy your kind of interviews.
@@ -1158,7 +1146,7 @@ Absolutely, I sort of if you look at it, like since nine eleven and that, there'
 Yes, I quite agree with that.
 
 [01:23:49] Caller 5:  
-I think people are really looking back and saying, " Wow, you know, maybe this maybe this is our chance to to maybe stop things from like the genie's out of the bottle, but maybe we can stop these things from happening.
+I think people are really looking back and saying, "Wow, you know, maybe this maybe this is our chance to to maybe stop things from like the genie's out of the bottle, but maybe we can stop these things from happening.
 
 [01:24:01] Art Bell:  
 Maybe, I'm sure. Off on the side of, I'm praying that we do.
@@ -1227,13 +1215,13 @@ Ah, with Bob Lazar.
 Yes, the truth is out there. I get the truth off your shows, and I call the Television News Enquirer News.
 
 [01:26:34] Art Bell:  
-Well, sometimes, not always on my program. I mean, let's face it. I have a wide array of guests. Let's even
+Well, sometimes, not always on my program. I mean, let's face it. I have a wide array of guests.
 
 [01:26:43] Caller 6:  
-Quail
+And that's Stephen Quayle, too.
 
 [01:26:44] Art Bell:  
-Too. There you are, with a wide amount of believability. Some of them not. Some of them are. Some exceptionally believable people. Bob Lazar is into the exceptionally believable category for me. I mean, the man. I've known him for years. His story has never been embellished. It's never changed. Last night we got some new details, but you know the guy is rock solid.
+There you are, with a wide amount of believability. Some of them not. Some of them are. Some exceptionally believable people. Bob Lazar is into the exceptionally believable category for me. I mean, the man. I've known him for years. His story has never been embellished. It's never changed. Last night we got some new details, but you know the guy is rock solid.
 
 [01:27:06] Caller 6:  
 Right.
@@ -1245,10 +1233,10 @@ So what do you say?
 It comes across, and you know whether whether some of the things are true or not. There's a variety. I have a lot to choose from. There's always something I like about it, and I love George Noory too.
 
 [01:27:20] Art Bell:  
-Good for you. So
+Good for you.
 
 [01:27:21] Caller 6:  
-You have a good vacation when he when he's on and enjoy it.
+So you have a good vacation when he's on and enjoy it.
 
 [01:27:25] Art Bell:  
 Thank you very much. Yeah, we're looking forward to that-an actual vacation where we're not incapacitated in some manner or another. Real vacation, and this this time it's not going to be a. You know, maybe we can prevent. Now, of course, every time I go on have gone on vacation in years past, Something awful has happened, but you see, I've always, I've always flown. You know, my wife and I love Paris, France, and you know, it's very romantic. And so, I, I fly her to Paris when I get the chance. And under ordinary circumstances, by God, I'd fly her to Paris, and we'd sit on the Seine, and you know, eat bread and drink wine, and catch up on each other because we live very busy lives. But not this time. You know, something's changed since nine eleven, and I don't know. It just, it feels better staying domestic. So that's, I'm going to stay pretty close to home. I mean, we're going to take a few trips in the. The giant mobile out there, but but we're going to stay close to home. And and it's just a feeling I have, and I think it's shared by a lot of Americans right now. You know, people are flying. I note for business reasons. Certainly, they're still flying for business reasons, and they're flying when they have to for family reasons. You know, important reasons. I understand that when you go coast to coast, you got to fly. Take five six days to drive it, and you'll be tired when you get there. Otherwise, so gotta fly. But what people are not doing is a whole lot of optional flying. You know, enjoyment flying. You know, let's let's just take off and and go down Mexico for the weekend or something like that. that sort of thing, isn't happening as much since nine eleven. And I feel it too. West of the Rockies, you're on the air. Hello.
@@ -1326,10 +1314,10 @@ Somebody that has a technology or a power that definitely exceeds ours.
 You betcha.
 
 [01:32:01] Caller 7 (John):  
-I definitely have come to that conclusion. So
+I definitely have come to that conclusion.
 
 [01:32:04] Art Bell:  
-Have I. But the one thing.
+So have I. But the one thing.
 
 [01:32:07] Caller 7 (John):  
 The one thing, though, that I've been rolling around in my brain for a long time, and I don't know whether it's a comfort to the families or whether it's a comfort to myself or or what have you, but, and and when I say this, I'm not talking about the FBI or the CIA. I've always, in almost the days days after it happened, I sat there and I said, this is like an event like the Titanic. This is an event like Pearl Harbor. This is an event
@@ -1473,10 +1461,10 @@ Pardon?
 Howard has back troubles.
 
 [01:39:42] Caller 10 (Bill):  
-Yes, he had back
+Yes, he had back troubles.
 
 [01:39:42] Art Bell:  
-Troubles. Probably spent too much time on his back, actually.
+Probably spent too much time on his back, actually.
 
 [01:39:45] Caller 10 (Bill):  
 Yeah, until he consulted with Doctor Sarno.
@@ -1557,7 +1545,7 @@ Well, it's true.
 If we could overcome the fears.
 
 [01:44:12] Art Bell:  
-But it's I agree with you. Thank you. But it's the other. You see, it's the 180. I feel that love is probably ultimately the most potent force in the universe. I really believe that. But there's also, and I said this earlier myself. There's a primal part of me that wants to kill every last one of those bastards that knocked those buildings down, and killed our citizens. It was an act of war. Clear, clear, clear, act of war. As clear as you can get, my opinion. And I think they should be dead. And if they and if they think of reincarnation, then it's time for them to reincarnate, or whatever. but they should be dead. So the primal part of me fights with the the knowing part of me about love, and I do not have that resolved, which may mean that I am not as evolved as some would would would hope that I would be. But you see, I think that's that's true of very many of us. Wildcard line, you're on the air. Hello.
+But it's I agree with you. Thank you. But it's the other. You see, it's the 180. I feel that love is probably ultimately the most potent force in the universe. I really believe that. But there's also, and I said this earlier myself. There's a primal part of me that wants to kill every last one of those bastards that knocked those buildings down, and killed our citizens. It was an act of war. Clear, clear, clear, act of war. As clear as you can get, my opinion. And I think they should be dead. And if they and if they think of reincarnation, then it's time for them to reincarnate, or whatever. but they should be dead. So the primal part of me fights with the the knowing part of me about love, and I do not have that resolved, which may mean that I am not as evolved as some would hope that I would be. But you see, I think that's that's true of very many of us. Wildcard line, you're on the air. Hello.
 
 [01:45:23] Caller 12:  
 Good morning, Art.
@@ -1599,10 +1587,10 @@ Yes, sir.
 I had a few things. Could you imagine? Like I think the White House probably would have been history if it wasn't for people on board having cell phones.
 
 [01:48:18] Art Bell:  
-I think that's pretty good. A pretty good estimation, sir. I
+I think that's pretty good. A pretty good estimation, sir.
 
 [01:48:22] Caller 13 (Tim):  
-Certainly think the other people would have liked a chance to be heroes and know what their fate was going to be.
+I certainly think the other people would have liked a chance to be heroes and know what their fate was going to be.
 
 [01:48:28] Art Bell:  
 No question about it. If
@@ -1617,7 +1605,7 @@ Yeah, I know. Let them
 Drink their blood.
 
 [01:48:37] Art Bell:  
-Yeah, I know. This is yeah, it's a primal side of us, you know, and and and it's not wrong. I mean, we're entitled to self-defense, and that's all there is to it.
+Yeah, I know. This is yeah, it's a primal side of us, you know, and it's not wrong. I mean, we're entitled to self-defense, and that's all there is to it.
 
 [01:48:48] Caller 13 (Tim):  
 Have we got time for a ghost story?
@@ -1671,7 +1659,7 @@ Okay. So let's move on to something else.
 Sorry, sorry. Love is a powerful thing. I just want to tell you a quick story before I ask you a question. I had I lost my grandpa a couple weeks ago, and I was so sad because I never got to see him before he had passed, and I just kept writhing. Or you know, finally, I had a dream that seemed so real, as if he came to me in my dream and like forgave me for it, and we embraced in the dream, and I cried and stuff, and it seemed so real. It was just amazing, you know. That was like just backing up the love.
 
 [01:50:54] Art Bell:  
-Well, you can figure two possibilities, right? One possibility is that your brain wanting this settled, caused you to have that dream. True. Or, it really happened, and science now is finally to the point where they're beginning to investigate whether the the the latter is possible, one possibility, and I think it is.
+Well, you can figure two possibilities, right? One possibility is that your brain wanting this settled, caused you to have that dream. True. Or, it really happened, and science now is finally to the point where they're beginning to investigate whether the latter is possible, one possibility, and I think it is.
 
 [01:51:16] Caller 14 (Matt):  
 Yeah, definitely. And the question I just wanted to ask you was if you could give me a breakdown of the concept of non-locality thing. Ah, non-locality. Yeah, because
@@ -1788,7 +1776,7 @@ Yeah, yeah. No, and and I I really you know I really like the way your your hone
 Yeah.
 
 [01:57:16] Caller 16:  
-But I'm just thinking that that the those guys wouldn't you don't you think those those those folks over there could be characterized as sort of extremely hateful people?
+But I'm just thinking that that the those guys wouldn't you don't you think those folks over there could be characterized as sort of extremely hateful people?
 
 [01:57:30] Art Bell:  
 Mm-hmm.
@@ -1868,7 +1856,7 @@ Where the evil winds are forecast to blow later in the kingdom of Nye. They're g
 That's that's right, yeah.
 
 [02:01:24] Art Bell:  
-Yeah, well, that's exactly what it is. I have taken years ago. I took a bedroom in my house, and I converted it to a full studio. Now, when you hear other hosts, you know ones who fill in for me, and in fact, most all talk show hosts across America, they're sitting there at a desk with a microphone and a headphone on, and they're receiving orders and break cues and listening to someone else run their bumper music and play their commercials, and they just sit there in front of that mic and talk when it comes time for them to talk. That's even the case with you know, like George Norie, for example, or any of the other people who fill in here. And it's the modern way of doing things. Now, I'm not real modern, and so I have everything here in this room you talked about. I've got the control board. I've got the. I answer all the telephones myself. I don't let anybody else do that. I have cart machines, so I I I do all my own commercials right from here. They're not done from somewhere else. They're done here. I pick and play all of my own bumper music. So in other words, I'm doing it all right here. And so the job that they have in Medford, you know, for the person who is there, is reduced to watching levels and perhaps adding a subaudible tone or something like that for affiliate stations, and so that's what I do now. There was a day when I didn't let anybody else do anything. For example, I pre-interviewed all of my own guests.
+Yeah, well, that's exactly what it is. I have taken years ago. I took a bedroom in my house, and I converted it to a full studio. Now, when you hear other hosts, you know ones who fill in for me, and in fact, most all talk show hosts across America, they're sitting there at a desk with a microphone and a headphone on, and they're receiving orders and break cues and listening to someone else run their bumper music and play their commercials, and they just sit there in front of that mic and talk when it comes time for them to talk. That's even the case with you know, like George Noory, for example, or any of the other people who fill in here. And it's the modern way of doing things. Now, I'm not real modern, and so I have everything here in this room you talked about. I've got the control board. I've got the. I answer all the telephones myself. I don't let anybody else do that. I have cart machines, so I I I do all my own commercials right from here. They're not done from somewhere else. They're done here. I pick and play all of my own bumper music. So in other words, I'm doing it all right here. And so the job that they have in Medford, you know, for the person who is there, is reduced to watching levels and perhaps adding a subaudible tone or something like that for affiliate stations, and so that's what I do now. There was a day when I didn't let anybody else do anything. For example, I pre-interviewed all of my own guests.
 
 [02:03:13] Caller 17:  
 Wow!
@@ -2012,13 +2000,13 @@ That's interesting.
 Well, they've created a four-foot scale model by accident, and it was a.
 
 [02:07:28] Art Bell:  
-But but how? Just before you get going too much, even in fifteen hundred feet, there can't be enough pressure, can there, really, to account for that much energy?
+But but how? Just before you get going too much, even in 1,500 feet, there can't be enough pressure, can there, really, to account for that much energy?
 
 [02:07:41] Caller 18 (Gary):  
-Well, at fifteen hundred feet, the air, the barometric pressure, is different than here on
+Well, at 1,500 feet, the air, the barometric pressure, is different than here on planet Earth. But it's a.
 
 [02:07:47] Art Bell:  
-Planet. But it's a. I beg your pardon? Oh, you you mean at fifteen hundred feet, sir? I live in the high desert. We're at twenty six hundred plus here. Okay. So.
+I beg your pardon? Oh, you you mean at 1,500 feet, sir? I live in the high desert. We're at 2,600 plus here. Okay. So.
 
 [02:08:00] Caller 18 (Gary):  
 But the altitude differential.
@@ -2030,10 +2018,10 @@ Is it makes a little barometric pressure difference? I agree with you, but it's 
 Is just the ambient that they need. Well, when they and when they take out all the air pressure on the top, It will then, so to speak, open up the hatch.
 
 [02:08:18] Art Bell:  
-Right. The
+Right.
 
 [02:08:18] Caller 18 (Gary):  
-Air pressure will then suck in, and doesn't matter if it's rain and snow and blowing or what. The air pressure then will be sucked into the shaft on the top,
+The air pressure will then suck in, and doesn't matter if it's rain and snow and blowing or what. The air pressure then will be sucked into the shaft on the top,
 
 [02:08:27] Art Bell:  
 Right,
@@ -2087,10 +2075,10 @@ Good morning, Art. Good morning, Cat from near San Francisco.
 Yes.
 
 [02:12:22] Caller 20 (Cat):  
-Two things. First of all, should our dear primal friends in Pakistan decide to do something incredibly stupid? There's a rather prophetic little song they should be serenaded with, and that is the Kingston Trio's " Mary Minuet." Wow. I don't know if you're familiar with it. I am. Oh, okay. okay. You know what I'm talking
+Two things. First of all, should our dear primal friends in Pakistan decide to do something incredibly stupid? There's a rather prophetic little song they should be serenaded with, and that is the Kingston Trio's " Mary Minuet." Wow. I don't know if you're familiar with it. I am. Oh, okay. okay. You know what I'm talking about?
 
 [02:12:46] Art Bell:  
-About. I do, you know, but it's hard to decide. You know, I've thought about who the aggressor is going to be, maybe in this thing, and I'm more likely to put my money on India. And let me tell you why. India continues to accuse that Pakistan is allowing all of these militant, radical, bad guy people like Al Qaeda to infiltrate into Kashmir.
+I do, you know, but it's hard to decide. You know, I've thought about who the aggressor is going to be, maybe in this thing, and I'm more likely to put my money on India. And let me tell you why. India continues to accuse that Pakistan is allowing all of these militant, radical, bad guy people like Al Qaeda to infiltrate into Kashmir.
 
 [02:13:14] Caller 20 (Cat):  
 Which is probably true.
@@ -2198,7 +2186,7 @@ Of course, she even met my father.
 And of course, all of this. Yeah, I'm sure they just sat there. They knew all this, so they just sat there and their jaws hit their chests, huh?
 
 [02:18:29] Caller 21 (Andre):  
-Yeah, and and my mother said, " Well, how do you know? How did you know this?" I said, " Well, I was I was there. I saw you."
+Yeah, and and my mother said, "Well, how do you know? How did you know this?" I said, "Well, I was I was there. I saw you."
 
 [02:18:35] Art Bell:  
 How did they react to all this?
@@ -2237,13 +2225,7 @@ Well, the interesting thing about it was, is I had the great opportunity to live
 Right,
 
 [02:21:38] Caller 22:  
-And it just appeared, and then disappeared, and about a minute a minute later, appeared on closer towards the base, and the amazing thing about it was completely silent. And he's a private pilot, and we estimated the wingspan of this thing to be at least seven hundred and fifty feet
-
-[02:21:58] Art Bell:  
-In
-
-[02:21:58] Caller 22:  
-Length, and completely quiet, no noise. And out in Tucaboo Valley, if there's a plane flying, you can hear it for miles.
+And it just appeared, and then disappeared, and about a minute later, appeared on closer towards the base, and the amazing thing about it was completely silent. And he's a private pilot, and we estimated the wingspan of this thing to be at least 750 feet in length, and completely quiet, no noise. And out in Tucaboo Valley, if there's a plane flying, you can hear it for miles.
 
 [02:22:05] Art Bell:  
 I know.
@@ -2387,10 +2369,10 @@ Oh man, Las Vegas for for a long time was really dormant. It was weird.
 And and we we didn't have as much an effect because you don't most people that come here don't go on a plane. Well, this season started like a bloody sledgehammer, and it's like everybody's here and they're here way early. And we were trying to figure out why. And one of my coworkers speculated that perhaps they're trying to get their summer vacation in before anybody starts lobbing nukes at anybody else.
 
 [02:27:32] Art Bell:  
-Well. And
+Well.
 
 [02:27:34] Caller 23 (Brandy):  
-Then I thought, wait a minute. You know, maybe these are people who might have gone to DC or or Disney World or, you know, but now they don't want to get on a plane, so they get in the car and they come here.
+And then I thought, wait a minute. You know, maybe these are people who might have gone to DC or or Disney World or, you know, but now they don't want to get on a plane, so they get in the car and they come here.
 
 [02:27:45] Art Bell:  
 Well, in a way, it's a good thing. People will see more of America. People will patronize places like yours. It's a good thing.
@@ -2461,7 +2443,7 @@ You you could. To
 Their to their sense of sanity.
 
 [02:30:35] Art Bell:  
-Well, no, because you would walk in and you would say, " Look, what do you say about a trade?" You know, and we all know it's much lower destructive power, so they're going to figure they're going to trade off their stuff when they're just about to have a war and the other side has nukes. Yeah.
+Well, no, because you would walk in and you would say, "Look, what do you say about a trade?" You know, and we all know it's much lower destructive power, so they're going to figure they're going to trade off their stuff when they're just about to have a war and the other side has nukes. Yeah.
 
 [02:30:52] Caller 24:  
 Well, maybe you're right. I don't know. But I, I think I think they might listen to me though. I called in on your out of the box night.
@@ -2584,13 +2566,13 @@ Yeah. Well, I thought it was my dog. You know.
 Oh, I see.
 
 [02:36:27] Caller 27:  
-Yeah, I
+Yeah.
 
 [02:36:28] Art Bell:  
-See. I see. Yes, huh?
+I see. I see. Yes, huh?
 
 [02:36:30] Caller 27:  
-Yeah, and just before I put my arm around him, I thought, " Wait a minute, my dog's outside."
+Yeah, and just before I put my arm around him, I thought, "Wait a minute, my dog's outside."
 
 [02:36:35] Art Bell:  
 Yeah.
@@ -2638,7 +2620,7 @@ And I started raising up away from it. Same time, it started pulling away from m
 Huh.
 
 [02:38:07] Caller 27:  
-But no, I just I felt this energy come over me, like like like all these bells were going off in my head, if you know what I mean.
+But no, I just I felt this energy come over me, like all these bells were going off in my head, if you know what I mean.
 
 [02:38:16] Art Bell:  
 Yes.
