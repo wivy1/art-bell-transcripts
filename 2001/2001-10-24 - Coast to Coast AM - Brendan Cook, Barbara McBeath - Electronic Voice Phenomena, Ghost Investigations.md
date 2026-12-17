@@ -1562,13 +1562,13 @@ That's right.
 And that could really be what this is.
 
 [01:23:16] Art Bell:  
-Here's somebody, Casey in California, writes. My dog doesn't like these recordings. He's barking and growling at all of them, except the one that said Holly, which caused him to run from the room, whimpering with his ears back and his tail down.
+Here's somebody, Casey in California, writes: "My dog doesn't like these recordings. He's barking and growling at all of them, except the one that said 'Holly,' which caused him to run from the room, whimpering with his ears back and his tail down."
 
 [01:23:30] Brendan Cook:  
-Really.
+Really?
 
 [01:23:31] Art Bell:  
-Yeah, you may be finding out something new tonight. I'm getting a lot of these fast blasted to me. A lot of animals out there have reacted to these. That's.
+Yeah, you may be finding out something new tonight. I'm getting a lot of these fast-blasted to me. A lot of animals out there have reacted to these. That's...
 
 [01:23:39] Barbara McBeath:  
 That is quite interesting.
@@ -1577,7 +1577,7 @@ That is quite interesting.
 It sure is.
 
 [01:23:42] Barbara McBeath:  
-I have a cat and a dog, and they just might be used to the tone of these voices, but they, I've never seen them react to it.
+I have a cat and a dog, and they just might be used to the tone of these voices, but they... I've never seen them react to it.
 
 [01:23:50] Art Bell:  
 Well, as you point out, though, they've been hearing the dead for years.
@@ -1598,7 +1598,7 @@ Yes. All right. Now, this is an extremely interesting voice. It was recorded by 
 Oh, really?
 
 [01:24:36] Brendan Cook:  
-Yes. And Barbara will actually, you can hear on this recording explaining that rule that they must observe strict silence, especially when visitors are there. Must not make eye contact with a visitor. So, you know, and after death, they're still going to think that way. But anyway, what you're going to hear on this clip is Barbara's reading those rules, and you'll hear a voice whisper, "We'll talk. We'll talk."
+Yes. And Barbara will actually... you can hear her on this recording explaining that rule that they must observe strict silence, especially when visitors are there. Must not make eye contact with a visitor. So, you know, and after death, they're still going to think that way. But anyway, what you're going to hear on this clip is Barbara's reading those rules, and you'll hear a voice whisper, "We'll talk. We'll talk."
 
 [01:25:01] Art Bell:  
 All right, let's see if that's what we get.
@@ -1622,13 +1622,13 @@ Ooh, that's really bizarre. That's really bizarre. That only came on one track, 
 Yeah, in fact, all of them should be on two tracks. I just realized that I probably screwed that one up when I was inputting it into the system.
 
 [01:25:35] Art Bell:  
-We'll talk. Now, do you take that as a, in other words, what they could not do in life, they will damn well do in death?
+"We'll talk." Now, do you take that as a... in other words, what they could not do in life, they will damn well do in death?
 
 [01:25:45] Brendan Cook:  
 Yeah, probably just a defiant thing. You know, they might have even realized they're dead, and whoever had control of them in life doesn't have control of them anymore.
 
 [01:25:55] Art Bell:  
-Maybe, except you would have to ask yourself. Well, then, how come they're still here?
+Maybe, except you would have to ask yourself, "Well, then, how come they're still here?"
 
 [01:26:03] Brendan Cook:  
 Well, you know, it could be a mental thing. I mean, just they're so mentally tortured by it, they still think they're trapped.
@@ -1646,7 +1646,7 @@ Right.
 And this is what you're getting.
 
 [01:26:41] Art Bell:  
-And we are getting the results of that.
+Oh, and we are getting the results of that.
 
 [01:26:43] Brendan Cook:  
 Yeah. On all three investigations.
