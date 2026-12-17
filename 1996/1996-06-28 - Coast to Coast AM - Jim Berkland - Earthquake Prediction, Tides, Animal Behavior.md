@@ -2266,7 +2266,7 @@ C
 [02:14:48] Jim Berkland:  
 H Oh. While you're at it, let me talk to the author Thurston Clarke. Thurston Clarke C L A R K E, who got a Guggenheim And got a National Geographic award for previous books. He's recently come out with a book called California Fault, and he starts at the north end of the San Andreas and works his way clear down to about the Mexican border, talking to people such as myself. I've got a large part of the chapter in there, and he interviews predictors and cultists and historians. It's really an excellent sociological study. And if you want to get to the right to the trace, it's chapter twenty-eight: Lost Cats and Smashed Pigeons.
 
-[02:15:34] Unknown Speaker 18:  
+[02:15:34] Caller 16:  
 Chapter twenty-eight.
 
 [02:15:36] Jim Berkland:  
@@ -2585,7 +2585,7 @@ Houston. Houston.
 [02:32:56] Caller 19 (Melissa):  
 Hi, Melissa. Another fascinating, a very interesting guest, Art. Thank you. As always, I wanted to ask both of you if you are aware that beginning this month, the entire West Coast from Mexico to Seattle will be having a multi-jurisdictional task force exercise. Exercise 140, I think they call it.
 
-[02:33:18] Unknown Speaker 19:  
+[02:33:18] Unknown Speaker 18:  
 Really?
 
 [02:33:19] Caller 19 (Melissa):  
@@ -2723,7 +2723,7 @@ Yes.
 [02:38:57] Caller 20 (Smokin’ Joe):  
 And they have a Fortean Times. I really love that website. It's my favorite.
 
-[02:39:02] Unknown Speaker 20:  
+[02:39:02] Unknown Speaker 19:  
 Huh.
 
 [02:39:05] Caller 20 (Smokin’ Joe):  
@@ -2833,7 +2833,7 @@ Well, keep them small.
 [02:42:14] Art Bell:  
 This program, the one we're doing right now, is going to repeat Sunday night, Monday morning.
 
-[02:42:21] Unknown Speaker 21:  
+[02:42:21] Unknown Speaker 20:  
 Oh. Oh,
 
 [02:42:22] Art Bell:  
