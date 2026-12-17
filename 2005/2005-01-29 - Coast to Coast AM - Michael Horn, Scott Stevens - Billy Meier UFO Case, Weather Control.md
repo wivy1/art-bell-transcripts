@@ -32,7 +32,7 @@ Well, here's how it's looked at. As far as they're concerned, and they was telli
 Well, I don't like to be cynical, but if that's true, we're doomed.
 
 [00:07:59] Michael Horn:  
-We may well be. And I don't want to be cynical either, and that's why when I have I consider this tonight to be the most important appearance regarding the Meier case I've ever done in my life. It's you know albeit for you and I it's relatively brief, but I think in the period of time that we have, I will give you and your listeners something to think about. And if anybody can come away with anything less than this is the most important story in history, and we need to wake up-they're free to, as they sometimes do, harangue me with emails.
+We may well be. And I don't want to be cynical either, and that's why when I have I consider this tonight to be the most important appearance regarding the Meier case I've ever done in my life. It's you know albeit for you and I it's relatively brief, but I think in the period of time that we have, I will give you and your listeners something to think about. And if anybody can come away with anything less than this is the most important story in history, and we need to wake up - they're free to, as they sometimes do, harangue me with emails.
 
 [00:08:31] Art Bell:  
 Uh huh. Well, when I said doomed, I mean I don't think that I've known a time in the world where there is less individual responsibility going on than today. And maybe that's just my aging.
@@ -98,7 +98,7 @@ It's `theyfly.com`.
 Yep.
 
 [00:13:39] Michael Horn:  
-T H E Y. You know, and there's a link from your site. Thank you. On the front page, there's a line that says scientists confirm Meier's information 30 years later. If they click on that, they're going to get to a page called Breaking News, where we not only have all the PDFs, we've got some of this stuff that I've been talking about, where the documents already exist, and I even put some of the quotes in there.
+T-H-E-Y. You know, and there's a link from your site. Thank you. On the front page, there's a line that says scientists confirm Meier's information 30 years later. If they click on that, they're going to get to a page called Breaking News, where we not only have all the PDFs, we've got some of this stuff that I've been talking about, where the documents already exist, and I even put some of the quotes in there.
 
 [00:13:59] Art Bell:  
 Indeed, he does have all of this there. I'm looking at a PDF right now. There it is. Called "Indonesian Tsunami, Probably Tripped By"- Then it gives a name of an oil company.
@@ -138,10 +138,10 @@ Sure.
 All right, stay right there, and believe me, I do have that. Check the internet, it's all over the place. But I thought I'd let those of you who haven't heard it hear it, coming right up.
 
 [00:23:07] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:49] Art Bell:  
-It is indeed. Michael Horn is here. He is the official, I guess, worldwide or at least U.S. representative for Billy Meier in Switzerland, the famous contactee-I don't think abductee would be the right word-contactee. And in a moment, I've got some criticism that was sent to me by one of my listeners, asking me if it's true or if any of it's true. Richard says, "Art, is there any truth to this report? Will you please ask him about it during sometime during your Saturday show?" Well, in a moment, Richard, I'm going to do that. It's posting on the internet by something called Underground Video Inc. In a moment, since we have the American representative for Billy Meier here, it seems an appropriate time to read this. The following is a statement from Underground Video Inc. I don't know who they are about the alleged photographs and stories of Billy Meier concerning the Pleiadian visitors he encountered. Billy Meier exposed exclamation mark. Recently, Underground Video has begun an in-depth inquiry into the most sensational UFO case in history. Our investigation first began as a supportive effort to verify the known facts of the Meier case, to present the truth of alien human contacts to skeptics. With the assistance of members from the Hollywood special effects team of the Ultra-Matrix Corporation, we studied the Meier photographs and claims made by Meier's Talmud Jmmanuel, Genesis III Publishing, Light Years by Gary Kinder, the Pleiadian Connection by Randolph Winters, and the movie Contact. We also spent considerable time tracking the claims of computer expert and Ph.D. Jim Dilettoso, as well as claims made through Michael Hesemann and Guido Moosbrugger from Meier's FIGU F.I.G.U. cult in Switzerland. After six months of intense inquiry, with the assistance of cinematographers, physicists, computer analysts from Total Research, we found the claims of the representatives of the Meier case to absolutely be untrue. We discovered miniature models, miniature models, a variety of deceptive methods used to create this hoax. Additionally, an undercover hidden camera investigation penetrated the Meier cult in Switzerland, revealing irrefutable scientific evidence of fraud. Underground Video was one of the foremost defenders of the Meier material. We are disappointed to now learn the entire case is a hoax. Representatives of any authenticity, representations rather of any authenticity with regard to this case, made by alleged scientific examination, proved to be totally unreliable and misleads the general public into believing a carefully fabricated lie. The persons who authenticated the Meier case are not credible scientists nor investigators. Any previous representations of authenticity of the Meier case in the Underground Video catalog should be ignored. Our findings will be presented to the Attorney General for possible prosecution for a consumer class action for fraud.
+It is indeed. Michael Horn is here. He is the official, I guess, worldwide or at least U.S. representative for Billy Meier in Switzerland, the famous contactee - I don't think abductee would be the right word-contactee. And in a moment, I've got some criticism that was sent to me by one of my listeners, asking me if it's true or if any of it's true. Richard says, "Art, is there any truth to this report? Will you please ask him about it during sometime during your Saturday show?" Well, in a moment, Richard, I'm going to do that. It's posting on the internet by something called Underground Video Inc. In a moment, since we have the American representative for Billy Meier here, it seems an appropriate time to read this. The following is a statement from Underground Video Inc. I don't know who they are about the alleged photographs and stories of Billy Meier concerning the Pleiadian visitors he encountered. Billy Meier exposed exclamation mark. Recently, Underground Video has begun an in-depth inquiry into the most sensational UFO case in history. Our investigation first began as a supportive effort to verify the known facts of the Meier case, to present the truth of alien human contacts to skeptics. With the assistance of members from the Hollywood special effects team of the Ultra-Matrix Corporation, we studied the Meier photographs and claims made by Meier's Talmud Jmmanuel, Genesis III Publishing, Light Years by Gary Kinder, the Pleiadian Connection by Randolph Winters, and the movie Contact. We also spent considerable time tracking the claims of computer expert and Ph.D. Jim Dilettoso, as well as claims made through Michael Hesemann and Guido Moosbrugger from Meier's FIGU F.I.G.U. cult in Switzerland. After six months of intense inquiry, with the assistance of cinematographers, physicists, computer analysts from Total Research, we found the claims of the representatives of the Meier case to absolutely be untrue. We discovered miniature models, miniature models, a variety of deceptive methods used to create this hoax. Additionally, an undercover hidden camera investigation penetrated the Meier cult in Switzerland, revealing irrefutable scientific evidence of fraud. Underground Video was one of the foremost defenders of the Meier material. We are disappointed to now learn the entire case is a hoax. Representatives of any authenticity, representations rather of any authenticity with regard to this case, made by alleged scientific examination, proved to be totally unreliable and misleads the general public into believing a carefully fabricated lie. The persons who authenticated the Meier case are not credible scientists nor investigators. Any previous representations of authenticity of the Meier case in the Underground Video catalog should be ignored. Our findings will be presented to the Attorney General for possible prosecution for a consumer class action for fraud.
 
 It goes on. Along with Underground Video's statement, is a photograph showing one of Billy Meier's alleged Pleiadian beam ships, taken in 1981. After computer enhancement and careful scrutiny, it has been shown the beam ship is really a miniature model, made out of an upside down cake pan, disconnected copper hose fitting, a bracelet, carpet tacks, and various other unidentifiable or identifiable objects. The Meier photograph of the beautiful Pleiadian alien Semjase turned out to be a photocopy of a model from a Sears catalog. Another one of Meier's photographs, where he allegedly traveled into the future aboard a Pleiadian beam ship to photograph the aftermath of a 9.0 earthquake in San Francisco, showing the toppled Transamerica building, turned out to be a realistic-looking painting from a geology magazine article about earthquakes. On top of these damning examples, every single one of Billy Meier's photographs of Pleiadian ships have been shown to be of third, fourth, and even fifth generation. Of photographs of photographs. This means he likely airbrushed suspension wires and other signs of fraud. There is not one example of an original first-generation Billy Meier photograph. On top of that, it has been shown that the reflections on some of the Pleiadian ships are not consistent with the position of the sun, indicating possible superimposition techniques. To top it off, a reporter found a bunch of miniature models exactly matching many of the Pleiadian ships shown in his photos. His ex-wife has come out to denounce him as a fraud. The evidence is overwhelming that the whole Billy Meier story is unquestionably, absolutely, completely, and totally 100% bogus. Case closed. Billy Meier and his cohorts have made a lot of money out of this scam. I applaud Underground Video for seeking the truth about the Billy Meier scam and disassociating itself from any involvement with Meier. Billy Meier has done more to hurt the legitimate field of UFO research than any other person alive today. It's really a shame. Signed, Michael Taylor. There you have it.
 
@@ -176,7 +176,7 @@ I cannot find Underground Video any longer. They were around with the video comp
 All right. Good.
 
 [00:30:25] Michael Horn:  
-Oh my goodness, where do we start? Well, we'll start somewhere near the top when he speaks about a Hollywood special effects team. Well, it just so happens that six months ago, I went to an Academy Award-winning special effects company in LA, and I've promised not to reveal their name until they either do or do not attempt duplication. But here's what they said: I could say, I showed them Meier's photos and films. And by the way, these people won multi-million dollar, an award rather for multi-million dollar science fiction special effects with spaceships. So you might be able to figure out which one it was. I showed them the photographs and films. I said, "Can you duplicate these?" They said, "If we can, we will need computer generated imagery." I showed them the filmed clip that the skeptics said was an easily duplicated hoax. I said, "Is this a model where they scratched the negative, as the skeptics said?" And they laughed at me and they said, "Of course not. That's way beyond it." I said, "Are these films and photographs not, as I assume them to be, of better quality than any commercially produced film, sci-fi UFOs and spaceships made up to and including the date of Meier's?" They said, "There's no doubt about it. Whoever did the Ultra-Matrix Corporation has never come forward to refute it. Now this is let me jump one by one here, and I'll. But I don't want to miss the other points. I'm here to do. Basically, they say they had a hidden underground camera investigation, and it's revealing irrefutable scientific evidence of fraud. Will somebody please bring that forward? Why didn't they help out the poor hapless skeptics at CFI West when you booted them off the air because they couldn't even duplicate with 21st century technology what Meier was doing in 1975 with no computers, no Photoshop? I'll hit you a couple other things here. There were models here. They were made by the investigative team of highly reputable investigators led by Wendelle Stevens.
+Oh my goodness, where do we start? Well, we'll start somewhere near the top when he speaks about a Hollywood special effects team. Well, it just so happens that six months ago, I went to an Academy Award-winning special effects company in LA, and I've promised not to reveal their name until they either do or do not attempt duplication. But here's what they said: I could say, I showed them Meier's photos and films. And by the way, these people won multi-million dollar, an award rather for multi-million dollar science fiction special effects with spaceships. So you might be able to figure out which one it was. I showed them the photographs and films. I said, "Can you duplicate these?" They said, "If we can, we will need computer generated imagery." I showed them the filmed clip that the skeptics said was an easily duplicated hoax. I said, "Is this a model where they scratched the negative, as the skeptics said?" And they laughed at me and they said, "Of course not. That's way beyond it." I said, "Are these films and photographs not, as I assume them to be, of better quality than any commercially produced film, sci-fi UFOs and spaceships made up to and including the date of Meier's?" They said, "There's no doubt about it." Whoever did the Ultra-Matrix Corporation has never come forward to refute it. Now this is let me jump one by one here, and I'll. But I don't want to miss the other points. I'm here to do. Basically, they say they had a hidden underground camera investigation, and it's revealing irrefutable scientific evidence of fraud. Will somebody please bring that forward? Why didn't they help out the poor hapless skeptics at CFI West when you booted them off the air because they couldn't even duplicate with 21st century technology what Meier was doing in 1975 with no computers, no Photoshop? I'll hit you a couple other things here. There were models here. They were made by the investigative team of highly reputable investigators led by Wendelle Stevens.
 
 [00:32:10] Art Bell:  
 All right. So what reporter found a bunch of miniature models?
@@ -221,10 +221,10 @@ Are now are these photographs of photographs?
 No. What I will have to defer on the exact technology of it. There will be a new book where many of the photographs that we've seen were digitally enhanced. They weren't altered. By the way, there are no strings and things in Meier's photographs. And I'm happy to do even an hour on the evidence in the case.
 
 [00:33:42] Art Bell:  
-Okay. Well, I think they said that the strings and things, as you put it,
+Okay. Well, I think they said that the strings and things, as you put it -
 
 [00:33:45] Michael Horn:  
-I met a man
+I met a man -
 
 [00:33:45] Art Bell:  
 Were airbrushed out, is what they said.
@@ -233,7 +233,7 @@ Were airbrushed out, is what they said.
 Meier doesn't have airbrush equipment. This is 1975 to 78. I in Santa Clara, California, in August of last year, I met a man who did work for Kal Korff, this debunker that they are relying on.
 
 [00:33:59] Art Bell:  
-Oh, I know Kal well. Yes,
+Oh, I know Kal well. Yes.
 
 [00:34:00] Michael Horn:  
 I know you do. He has been thoroughly discredited. He had to apologize to you as a public liar and defamer. James Deardorff and Jeroen Jansen have links on my website where they shred everything he said. Now, just for the sake, if I may, and I'm not going to back away from, I'll defend all the physical evidence. But what we have here this week, there was on Frontline the Al Qaeda threat to Western Europe. That's a very specific thing that was reviewed and mentioned in Frontline. They had an article on the internet. We have that PDF that people can read. Meier was warned about that as long ago as 1981. It's in even in the 1987 Enoch prophecies, which I brought back in German language from Switzerland in 2002. They're for free, available on my website as a link from the book *And Still They Fly!* All of this stuff is in the DVD before it happened. So just if you want, if you folks want to teach anybody a lesson, here it is. Okay, that's on the stuff relating to that. Then we've got the animal human hybrid controversy.
@@ -272,13 +272,13 @@ I could not get anything specifically on a Michael Taylor. But hey, Art, right n
 Well, no, get hold of me.
 
 [00:36:20] Michael Horn:  
-Fine,
+Fine.
 
 [00:36:20] Art Bell:  
 And then I'll have them on with you, and you can meet them.
 
 [00:36:24] Michael Horn:  
-Absolutely,
+Absolutely.
 
 [00:36:25] Art Bell:  
 We'll find out what's what.
@@ -293,7 +293,7 @@ I do think you know the weight is on them. In other words, they really need to p
 Pretty hard when you've got CFI West and the Amazing Randi backing down, failing to meet the challenge, and now claiming the case isn't a hoax, how are these guys going to back it up? Well, maybe they're going to be very inventive.
 
 [00:36:50] Art Bell:  
-Exactly. Where did the Amazing
+Exactly. Where did the Amazing -
 
 [00:36:53] Michael Horn:  
 Randi retract it?
@@ -305,7 +305,7 @@ No. Where did he? Where did all this come up, and how did it come up?
 I entered into a debate, if you will, with all the professional skeptics: Michael Shermer from Skeptic Magazine, the Amazing Randi, Vaughn Rees, all these guys. And on one of their pages, iig dot com or something like that, there must be thirty or forty email exchanges. And in there, Randi, in I think it was like March of 2002 or something, or 2003. I don't have this in front of me. He says the Meier case is a farce that a child could see through, and blah blah. He goes on and on. Well, after you boot the guys off the air from CFI West, I think it's April of 2003. He claims he never said the Meier cases are hoax. Oh, so must have misunderstood me.
 
 [00:37:39] Art Bell:  
-Oh,
+Oh!
 
 [00:37:39] Michael Horn:  
 You know, to me that's a retraction, folks. He didn't write the check. I'm not waiting for it. I know Billy isn't. But you know, come on, take us on, show us the big hoax here. But just so I do this and make my case for you and your listeners, and people can now do this for themselves. Scientists confirm mad cow disease in goat.
@@ -332,13 +332,13 @@ Yes.
 Let's cover those very quickly. What is ahead?
 
 [00:39:47] Michael Horn:  
-Okay. Well, let me just take a breath here on this one because this is-it's hard for me only because I live here and you live here and we're all in this together.
+Okay. Well, let me just take a breath here on this one because this is - it's hard for me only because I live here and you live here and we're all in this together.
 
 [00:39:55] Art Bell:  
 That's right.
 
 [00:39:57] Michael Horn:  
-And this is just-let me say it, and everybody that wants to be mad about it, you can be mad. On September 9th of this year, and let me also go back to say that on my web page there is a Billy's Documents page where you will find documents from Meier from about 2001 or so.
+And this is just - let me say it, and everybody that wants to be mad about it, you can be mad. On September 9th of this year, and let me also go back to say that on my web page there is a Billy's Documents page where you will find documents from Meier from about 2001 or so.
 
 [00:40:11] Art Bell:  
 Gotta hurry here, Michael.
@@ -404,7 +404,7 @@ I love it. Thanks, Art.
 Take care. That's Michael Horn, the American representative for Billy Meier. And remember, if you want that email address to finish that email, I know you're writing. It's on his website. We've got a link up there to his website. We'll be right back.
 
 [00:45:04] Ross Mitchell:  
-Wanna take a ride? To talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:45] Art Bell:  
 I have always, always been fascinated by weather. When I was in the Air Force, stationed at Amarillo Air Force Base in Texas, Lyn Whitlake, who I've actually had on the show, and myself, used to pack ourselves inside a little Volkswagen and chase tornadoes, and take video and peddle it to local TV stations and stuff. And you know, we would chase them sometimes all the way up into Oklahoma. So we were pretty crazy and pretty wild about violent weather. Scott Stevens has been fascinated himself with weather since he began keeping a weather diary for a Scouting merit badge. That would have been a long time ago. Now, a year later, he was reporting conditions in his small town in Idaho to the area TV stations. By his senior year in high school, he was working at KIFI-TV, the NBC affiliate in Idaho Falls, as a studio camera operator, then as a photographer for the news department. Scott went on to the University of Kansas to study meteorology. During his sophomore year at KU, he auditioned for an opening at KTKA in Topeka, and five months later, he in fact landed a job. However, it cost him twice as much to keep the job as it paid. Typical beginnings in broadcasting. But thirteen months later, he had gone from a two and a half hour, five day a week job to being the main guy, that can happen in broadcasting too. Not long afterward, a phone call came from the Omaha, from Omaha, Nebraska. That would be RFD-TV. He also spent a year in the Capital District of New York as chief for WRGB. In 1996, returned home to Eastern Idaho, where he does weather on KPVI-TV. So he is a TV weatherman. Is that fair to say, Scott?
@@ -440,7 +440,7 @@ Maybe four minutes.
 That's not a lot of on camera time. How much time is required? I mean, is it like a full time job?
 
 [00:48:35] Scott Stevens:  
-Oh, it's definitely a full time job because what you need to do is spread out across the course of the day, and thank you for the internet and the ability to access so much information from home, you can go to work essentially prepared for the days, the day's tasks, and you finalize and the last minute data comes in, you know in the hour well in the two to three hours prior to showtime, but essentially you've got a very good handle on what's happening during the course of the day. Now there are surprises as we're well aware of, but you know 80 percent of the work is done before you even go in.
+Oh, it's definitely a full time job because what you need to do is spread out across the course of the day, and thank you for the internet and the ability to access so much information from home, you can go to work essentially prepared for the days, the day's tasks, and you finalize and the last minute data comes in, you know in the hour well in the two to three hours prior to showtime, but essentially you've got a very good handle on what's happening during the course of the day. Now there are surprises as we're well aware of, but you know 80% of the work is done before you even go in.
 
 [00:49:10] Art Bell:  
 What is your as a weatherman? I mean all weathermen across the country, I'm sure, have similar batting averages. They're mostly working from the National Weather Service information and so forth and so on. So it's not an exact science. We all know that. What is what do you think is your rough accuracy?
@@ -458,22 +458,22 @@ And now at four days out, I'm at about four degrees error.
 Which, well, okay, that's only the temperature. I mean, there's a whole bunch of different things. There's whether it's going to rain or be sunny, whether it's going to be partly cloudy, mostly cloudy, or the sun shall shine upon us. I mean, there's all these, and then there's humidity and barometric pressure and all kinds of different variables, not just temperature, right?
 
 [00:50:13] Scott Stevens:  
-That's just the one factor, exactly, and that's the one that's easiest to quantify, and so that's probably why it's done. The other is precipitation, obviously, and it's a yes or no: did it rain, did it snow, or did it not? And so we give a range of values: 20 percent, 40 percent.
+That's just the one factor, exactly, and that's the one that's easiest to quantify, and so that's probably why it's done. The other is precipitation, obviously, and it's a yes or no: did it rain, did it snow, or did it not? And so we give a range of values: 20%, 40%, 60%.
 
 [00:50:30] Art Bell:  
-How's your accuracy? How's the well? That's right. That's what they are doing these days: a 20 or a 30 percent chance of rain instead of maybe rain.
+How's your accuracy? How's the - well, that's right. That's what they are doing these days: a 20% or a 30% chance of rain instead of maybe rain.
 
 [00:50:39] Scott Stevens:  
-Yeah, instead of yes or no, and with snow out here, they want to know how much rather than
+Yeah, instead of yes or no, and with snow out here, they want to know how much rather than -
 
 [00:50:44] Art Bell:  
-Sure
+Sure.
 
 [00:50:44] Scott Stevens:  
 The yes or no, and that's not something that's necessarily required when we do liquid in the warmer months. How much rain are we going to get? Well, we'll just say a couple hours of thunderstorms, and then clearing as the day moves on. But when it comes to snow, we need to quantify that, and so that adds another variable that we try to nail down.
 
 [00:51:03] Art Bell:  
-Okay,
+Okay.
 
 [00:51:03] Scott Stevens:  
 Sometimes with success and sometimes not so much with success.
@@ -554,7 +554,7 @@ And that's weatherwars.info.
 Uh huh. I'm there.
 
 [00:53:34] Scott Stevens:  
-And you know,
+And you know -
 
 [00:53:35] Art Bell:  
 Show me to a square cloud.
@@ -593,7 +593,7 @@ Yes.
 Oh, okay.
 
 [00:54:05] Art Bell:  
-I mean, look at it. Doesn't look like a-
+I mean, look at it. Doesn't look like a bird?
 
 [00:54:07] Scott Stevens:  
 It could be a bird. We're- Sometimes it's fun to just lay back in the grass and look at the clouds.
@@ -608,7 +608,7 @@ When we find hard right angles, the capital letter L shows up frequently, and fr
 Okay, I've been going down the page. These are very interesting.
 
 [00:54:50] Scott Stevens:  
-You see the second picture? It looks like a carpenter square, and at the apex of the square, there's another square cloud.
+You see the second picture? It looks like a carpenter's square, and at the apex of the square, there's another square cloud.
 
 [00:54:57] Art Bell:  
 Actually, it does.
@@ -617,7 +617,7 @@ Actually, it does.
 Formed off of that, and these are just regular summer afternoon cumulus clouds.
 
 [00:55:03] Art Bell:  
-All right, what's
+All right, what's -
 
 [00:55:04] Scott Stevens:  
 That are forming? And the drier an atmosphere, the easier it'll be to spot these signatures.
@@ -665,13 +665,13 @@ Yeah, further down. Fine.
 We're looking at a late July evening in 2004.
 
 [00:58:28] Art Bell:  
-What do you want me to? Oh, further down on the same page. Yeah, yeah. The best squares. Okay,
+What do you want me to? Oh, further down on the same page. Yeah, yeah. The best squares. Okay.
 
 [00:58:32] Scott Stevens:  
 Stick with this.
 
 [00:58:33] Art Bell:  
-Okay,
+Okay.
 
 [00:58:34] Scott Stevens:  
 And these squares will manifest themselves in all kinds of clouds. They can be low-level cumulus clouds, you know, altocumulus clouds, or alto cirrus, or even higher up in the cirrus clouds that we just looked at. They'll manifest themselves in all of those varieties, and it just looks like somebody's come along and taken a stamp and just cut out chunks of these clouds, and for no reason at all would you expect to see these hard right angles or long.
@@ -743,7 +743,7 @@ Came down to May of 2004. It says this one just made me shake my head. How does 
 You know, and I took one picture of that formation. I and I wish now, having gone back and downloaded the pictures from that day's trip, that I had taken a couple of a couple more. But it's a phenomenal picture of I don't know how you describe it. It's a central bar or a central cloud, and then there's a sharp right angle headed west on the lower end of it.
 
 [01:02:54] Art Bell:  
-Okay, I can see a little bit, Scott, where the person who processed this photograph put a little bit too much contrast. Brought up a little too much contrast, but it doesn't change
+Okay, I can see a little bit, Scott, where the person who processed this photograph put a little bit too much contrast. Brought up a little too much contrast, but it doesn't change -
 
 [01:03:06] Scott Stevens:  
 The shape.
@@ -752,10 +752,10 @@ The shape.
 The shape of the-
 
 [01:03:09] Scott Stevens:  
-I bring up the contrast
+I bring up the contrast -
 
 [01:03:10] Art Bell:  
-At all
+At all.
 
 [01:03:11] Scott Stevens:  
 First of all to find out what the high clouds are like beyond it, behind it.
@@ -767,7 +767,7 @@ Ah.
 And there's actually two darker areas in the center, and then in the upper left portion of the cloud where the high cloud, the high clouds simply aren't there. And we'll find that there are holes, pluses and minuses where it looks like the sky has been pushed and pulled simultaneously, and that gives us a kind of symmetry.
 
 [01:03:34] Art Bell:  
-It's a good point
+It's a good point.
 
 [01:03:35] Scott Stevens:  
 That shows up in the overcast.
@@ -812,13 +812,13 @@ And it's there. It's there. And it becomes obvious because it just doesn't fit i
 All right, all right, all right. Hold on, hold on, Scott. Hold it right there. We now are at the bottom of the hour. Scott Stevens, who is a TV weatherman, who is speaking out, and you don't find them very frequently. That is, people like Scott. Most TV weathermen, they would scoff at a suggestion of the hand of man in the formation of some clouds, but you really, really might want to take a look at these. We've got a link at `coasttocoastam.com`, weatherwars.info. See you there.
 
 [01:07:31] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:08:12] Art Bell:  
 It is indeed. My guest is well worth a listen. His name is Scott Stevens. He's never been on with us before, and what he's basically telling us is there's something wrong with the weather. Now, that's what he does for a living. He's a TV weatherman, just like the TV weatherman you've got there at home. He's on KPVI-TV, which I guess is in eastern Idaho. That's where he does the weather, and he knows something is wrong with the weather. And a little while ago, he said a lot had to happen for me to get here. In a moment, we'll ask. I'm curious myself. What had to happen for him to get here? Would you TV weatherman who would say, "Hey, there's something wrong with the weather." Now, this is not exactly the norm. You just don't go out and find TV weathermen who are saying what Scott is saying. So, I am curious: How did you get here? What was the process involved in getting on this program to probably make life hard for yourself?
 
 [01:09:31] Scott Stevens:  
-Well, I hope it doesn't make hard. What it could do is put us all out of work. Truly, if you think about it, if things are as advanced as I now believe they are, you could have your forecast show up in your mailbox Sunday night for the entire week, and by Saturday have it 95 to 99 percent accurate. It's just it.
+Well, I hope it doesn't make hard. What it could do is put us all out of work. Truly, if you think about it, if things are as advanced as I now believe they are, you could have your forecast show up in your mailbox Sunday night for the entire week, and by Saturday have it 95% to 99% accurate. It's just it.
 
 [01:09:55] Art Bell:  
 You think it is that manipulated?
@@ -830,16 +830,16 @@ Yep, I really do. I really, really do. And how it came to that conclusion was se
 Oh, I know. Let's back up a little bit. I want to know how you got here. I mean, did you began a website? I don't think you've written a book yet that I'm aware of.
 
 [01:10:25] Scott Stevens:  
-No,
+No.
 
 [01:10:26] Art Bell:  
-But you're a weatherman, TV weatherman. So how do you get from there to Coast to Coast AM?
+Okay. But you're a weatherman, TV weatherman. So how do you get from there to Coast to Coast AM?
 
 [01:10:31] Scott Stevens:  
 Very quickly, it happened in about three months' time, Art.
 
 [01:10:34] Art Bell:  
-Okay,
+Okay.
 
 [01:10:35] Scott Stevens:  
 Three months' time, it happened just that rapidly.
@@ -851,7 +851,7 @@ There must have been a first step, something you did that got somebody's attenti
 I had written, Art, what's his name, George Ure, his UrbanSurvival site, and he had a little article about whether there was an imprint within the hurricanes or an intentionality within those hurricanes that affected Florida this past summer. I wrote back and said I believe there was, and then presented some images showing examples of this scalar imprint in the clouds, in the radar, and so forth, and he posted a page, and it has just snowballed since the second week of October.
 
 [01:11:21] Art Bell:  
-Okay,
+Okay.
 
 [01:11:21] Scott Stevens:  
 So it's happened very very quickly.
@@ -866,25 +866,25 @@ I was on it before. I was definitely on it before. I had received emails from pe
 How do they not? Well, okay. Weather is an extremely complex system, I suppose, only explained by somebody who understands chaos theory or something.
 
 [01:12:02] Scott Stevens:  
-Well, and that's what you have to start with is the randomness of nature, and then you see the imprints or the local effects of the mountains, the orographics. So we would see lenticular clouds on mountain tops, and then the echoes downstream out of the open valleys. But clouds were showing up with resonances that did not match the local terrain, nowhere close. And even these lines would suddenly jump a half a resonance, and then where one line would end, the next one would start at basically that exact width next to it. So it's like taking four fingers and taking three, and then trying to interlock them, and it just it showed the hand of man in a natural process.
+Well, and that's what you have to start with is the randomness of nature, and then you see the imprints or the local effects of the mountains, the orographics. So we would see lenticular clouds on mountaintops, and then the echoes downstream out of the open valleys. But clouds were showing up with resonances that did not match the local terrain, nowhere close. And even these lines would suddenly jump a half a resonance, and then where one line would end, the next one would start at basically that exact width next to it. So it's like taking four fingers and taking three, and then trying to interlock them, and it just it showed the hand of man in a natural process.
 
 [01:12:48] Art Bell:  
 And you think this is some kind of scalar technology?
 
 [01:12:53] Scott Stevens:  
-There are probably other technologies that are capable of playing within the skies, but I think this is the one that is the most prevalent. And who and where and when, you know,
+There are probably other technologies that are capable of playing within the skies, but I think this is the one that is the most prevalent. And who and where and when, you know -
 
 [01:13:05] Art Bell:  
 That was about where I was going to go. In other words, do you imagine this to be a product of something like HAARP that originates on ground in Alaska? Is it a product of something being manipulated by satellite? There have been a lot of rumors of that. What do you think?
 
 [01:13:20] Scott Stevens:  
-I think all are a possibility. I think we have to consider all of those options. HAARP is, from my understanding, it's one antenna, and what we're looking at in the sky is a resonance or the interference patterns of many. I mean, ultimately, many, many happening simultaneously. So I believe it's far more advanced than just simply HAARP. That's a wonderful toy, and I'm sure they're having fun playing with it. But
+I think all are a possibility. I think we have to consider all of those options. HAARP is, from my understanding, it's one antenna, and what we're looking at in the sky is a resonance or the interference patterns of many. I mean, ultimately, many, many happening simultaneously. So I believe it's far more advanced than just simply HAARP. That's a wonderful toy, and I'm sure they're having fun playing with it. But -
 
 [01:13:49] Art Bell:  
 Then possibly satellite? The Russians brag they can control weather, perhaps the path of a cyclone, or even the creation of a cyclone by satellite.
 
 [01:13:58] Scott Stevens:  
-Let's take them at the word and say they can. Let's take them at their word, because you look at the storms, and as these hurricanes tend to spin up and approach a certain velocity, almost to the limit of what the atmosphere can handle, because it looks like they're being spun up again towards Category Five and beyond, or very close to that limit, they're revealing bars, solid lines crossing the eyewalls in an exceptionally high shear environment.
+Let's take them at their word and say they can. Let's take them at their word, because you look at the storms, and as these hurricanes tend to spin up and approach a certain velocity, almost to the limit of what the atmosphere can handle, because it looks like they're being spun up again towards Category Five and beyond, or very close to that limit, they're revealing bars, solid lines crossing the eyewalls in an exceptionally high shear environment.
 
 [01:14:28] Art Bell:  
 I did see some really weird things with some of the hurricanes that were approaching Florida. Some, oh, some of the oddest things happened. For example, it actually stopped at one point, and I can't forget, I can't remember. It was, I think it was in the, it might have been in the Gulf of Mexico. I'm trying to recall this last hurricane season. One hurricane stopped in front of an island.
@@ -929,7 +929,7 @@ Well, now you're telling an even more convoluted story, or the possibility of on
 Well, I'm not saying we're doing it to ourselves. I'm just saying it's happened.
 
 [01:16:58] Art Bell:  
-Well, I doubt
+Well, I doubt -
 
 [01:16:59] Scott Stevens:  
 That's a side benefit.
@@ -1001,7 +1001,7 @@ Well, I called the National Weather Service because I read the weather from my l
 Well, and something else that they have to do is blend, say Vegas's forecast with Salt Lake's at the interface of Southern Utah,
 
 [01:20:57] Art Bell:  
-Sure,
+Sure.
 
 [01:20:57] Scott Stevens:  
 Or with Flagstaff in Northern Arizona,
@@ -1013,7 +1013,7 @@ Sure.
 And if you've got a forecaster in Flagstaff who doesn't like what the guy in Vegas is doing, they have to hammer out an agreement on those bordering counties.
 
 [01:21:09] Art Bell:  
-I see,
+I see.
 
 [01:21:10] Scott Stevens:  
 And it's not pretty. So one guy can be right and one guy can be totally wrong, but because they have to come to some agreement, they'll both be wrong.
@@ -1043,19 +1043,19 @@ Well, you've got a website up. What's the peer review word in on what you've pub
 You know, if I was to do that, there would be a big debate. I figured it's just better to put the information out there and let people absorb it.
 
 [01:23:47] Art Bell:  
-What I mean is, you surely you've had feedback.
+What I mean is, though, surely you've had feedback.
 
 [01:23:49] Scott Stevens:  
-I have had feedback, and it's stunned disbelief, stunned disbelief,
+I have had feedback, and it's stunned disbelief, stunned disbelief.
 
 [01:23:55] Art Bell:  
-Stunned disbelief. Well, the implication of that is that they're stunned at what they see and what they don't. They just absolutely don't believe what they're seeing, or they refuse to believe that
+Stunned disbelief. Well, the implication of that is that they're stunned at what they see and what they don't. They just absolutely don't believe what they're seeing, or they refuse to believe that -
 
 [01:24:09] Scott Stevens:  
 They need time to let it sink in, and they need to go out and then see the geometry in the sky for themselves, and then that knowing happens. But it doesn't happen at once. It doesn't happen in one sitting. It has to be just slowly absorbed because it's a mind shift. Okay, so having the carpet ripped out from underneath you.
 
 [01:24:31] Art Bell:  
-Then, as a weather man, you just have it comes down. You just said it. A knowing. In other words, you've looked at enough of these malformed clouds to know that there's man's hand in there. Those are manipulated formations.
+Then, as a weatherman, you just have it comes down. You just said it. A knowing. In other words, you've looked at enough of these malformed clouds to know that there's man's hand in there. Those are manipulated formations.
 
 [01:24:47] Scott Stevens:  
 There's no question in my mind. There's no question. I had that epiphany back on June 7th, and when that epiphany occurred, I got sick to my stomach, and I got chills that just rolled across my body, because I understood what was happening. At looking at some of this imagery, it just I mean the epiphany occurred, and I knew what was happening.
@@ -1064,10 +1064,10 @@ There's no question in my mind. There's no question. I had that epiphany back on
 Do you recall the triggering event?
 
 [01:25:14] Scott Stevens:  
-Yeah, it was a satellite picture, and it was it's on this site. I'll have to dig it up here, but
+Yeah, it was a satellite picture, and it was it's on this site. I'll have to dig it up here, but -
 
 [01:25:22] Art Bell:  
-I'd very much like to see that. So when you find it, we've got a break coming up pretty soon. You can direct me to it, and we'll all take a look. I would like to see that myself. But one day you just took a look at a
+I'd very much like to see that. So when you find it, we've got a break coming up pretty soon. You can direct me to it, and we'll all take a look. I would like to see that myself. But one day you just took a look at a -
 
 [01:25:33] Scott Stevens:  
 The geometry in a regular cold front, and it was regular. There were these odd squares at the end of the tail end of this front that just did not match with terrain. And when I saw it, I just I knew that if one boring little cold front in early June was being altered, then that meant it all had to be. It was yes or no, and that was the yes moment for me.
@@ -1088,7 +1088,7 @@ That's what's happening.
 All right, Scott, hold tight. We're at the top of the hour. A TV weatherman named Scott Stevens is my guest, and he's saying there's no question about it. It's our weather. It's being manipulated by man's hand.
 
 [01:28:54] Ross Mitchell:  
-Talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:29:36] Art Bell:  
 My guest is Scott Stevens. He's a television weatherman for KPVI-TV in Eastern Idaho, and I must say he's stepping out on a limb. There's no question about that. For a television weatherman to come on the air nationally on national radio and say, "Ladies and gentlemen, our weather is being manipulated," no matter whether it would be by us or someone else, believe me, you're walking out on a limb. On the other hand, I have this feeling that a lot of you out there agree with him. So if you'll stay right where you are, there's much more to come. You're listening to Coast to Coast AM in the night. You know, Scott, there's always a danger in speaking out. I guess you realize that, don't you?
@@ -1106,7 +1106,7 @@ I mean, you know what's encouraging, Art, is that people are the ones emailing t
 Okay, let's talk about those a little bit.
 
 [01:31:41] Scott Stevens:  
-Fine,
+Fine.
 
 [01:31:41] Art Bell:  
 Let's talk about them a little bit. Clouds, you said, for example, that do not move with the wind patterns. Now that seems impossible.
@@ -1115,10 +1115,10 @@ Let's talk about them a little bit. Clouds, you said, for example, that do not m
 It put up time lapse. Put up time lapse and take. You could do. You could verify it two ways. We call it a VAD profile. You take the Doppler radar that scans the sky in the area and it'll give you wind movements as it detects particles, we moisture or birds or dust or something reflective in the atmosphere, and then you can get a good idea of which direction the winds are moving over a certain period of time. Put a camera up and look at the same area and watch the clouds grow.
 
 [01:32:20] Art Bell:  
-All right,
+All right.
 
 [01:32:21] Scott Stevens:  
-And they don't match, or they just
+And they don't match, or they just -
 
 [01:32:23] Art Bell:  
 They don't match. Which means there has to be manipulation. There's no other.
@@ -1166,7 +1166,7 @@ Southern Montana, Eastern Idaho, Northwestern. I guess it should be Wyoming.
 Okay.
 
 [01:33:47] Scott Stevens:  
-What I was looking at was the cold front working through southern Montana, and
+What I was looking at was the cold front working through southern Montana, and -
 
 [01:33:54] Art Bell:  
 Yeah, you can actually see it.
@@ -1184,7 +1184,7 @@ But a couple of you can see how the clouds are simply notched at regular interva
 I do.
 
 [01:34:14] Scott Stevens:  
-You see how about every four kilometers, every four or five kilometers, they're just hatched, and it's the regular interval. And when you begin to climb up from the back of that cold front, there is an opening or a large square, and where that opening begins, the clouds are shifted exactly ninety degrees.
+You see how about every four kilometers, every four or five kilometers, they're just hatched, and it's the regular interval. And when you begin to climb up from the back of that cold front, there is an opening or a large square, and where that opening begins, the clouds are shifted exactly 90 degrees.
 
 [01:34:30] Art Bell:  
 Oh, I do see that.
@@ -1199,13 +1199,13 @@ All right. When you're doing the weather on TV, and I take it you present these 
 But I haven't pointed them out.
 
 [01:34:49] Art Bell:  
-Okay, so
+Okay, so -
 
 [01:34:50] Scott Stevens:  
 Not all the time. So after doing this show, I have to. I have to.
 
 [01:34:55] Art Bell:  
-Yes,
+Yes.
 
 [01:34:56] Scott Stevens:  
 It changes everything. And over, follow the northern border of Wyoming, and across the valley that includes Billings, Montana. There's a perfectly square cloud.
@@ -1238,7 +1238,7 @@ Not in that terrain. Not in that terrain. And that's not the only anomaly on the
 It is weird.
 
 [01:35:40] Scott Stevens:  
-There are many other anomalies in that image. That if you just sit and look at it, the geometry is just wrong. These thunderstorms are not lighting up. When we heat the afternoon day, we begin to see thunderstorms building off the tops of mountain ridges. I mean, that's how it's supposed to work,
+There are many other anomalies in that image. That if you just sit and look at it, the geometry is just wrong. These thunderstorms are not lighting up. When we heat the afternoon day, we begin to see thunderstorms building off the tops of mountain ridges. I mean, that's how it's supposed to work.
 
 [01:35:59] Art Bell:  
 Right?
@@ -1259,13 +1259,13 @@ But I'm a Discovery person too. I love it.
 And looking at World War II footage for the clouds, especially the color stuff.
 
 [01:37:47] Art Bell:  
-Yes,
+Yes.
 
 [01:37:48] Scott Stevens:  
 And that's at least one avenue where you can begin to see something that's normal. Because as I have delved into this farther and farther, oh, that red pill just doesn't end. That the prop this has been going on as long as I've been alive. So I don't know that I've ever seen a time when clouds were entirely natural, and that it just kind of leaves you a little woozy inside, knowing that what has been promoted as natural, and I mean all of these bad weather events happening, and people praying to God, praying, you know, for an end to the drought, for an end to the rain.
 
 [01:38:27] Art Bell:  
-Yes,
+Yes.
 
 [01:38:28] Scott Stevens:  
 And it's not in that hand.
@@ -1277,7 +1277,7 @@ You are, in fact, experiencing a drought. I believe in Idaho, aren't you?
 Oh, it's we're in our sixth winter of drought. And let's roll up on this page because there's a wonderful example, and it's the second picture down.
 
 [01:38:40] Art Bell:  
-All right,
+All right.
 
 [01:38:41] Scott Stevens:  
 Of how droughts happen, and it's a simple theft of rain. You, we have storms come through that I'm sure the frequency of the storms is similar to what is natural. What is unusual is the intensity of the storms that are not leaving rainfall.
@@ -1286,7 +1286,7 @@ Of how droughts happen, and it's a simple theft of rain. You, we have storms com
 Yeah, I’ll sure buy intensity of storms.
 
 [01:39:01] Scott Stevens:  
-Well, and that intensity is focused in very small places rather than being spread out over the western edge of the continent or the full breadth of the storm. It's focused, and so large swaths of area are receiving less rainfall out of a said storm than they would otherwise. While others will get two two and a half times normal rainfall.
+Well, and that intensity is focused in very small places rather than being spread out over the western edge of the continent or the full breadth of the storm. It's focused, and so large swaths of area are receiving less rainfall out of a said storm than they would otherwise. While others will get two, two and a half times normal rainfall.
 
 [01:39:22] Art Bell:  
 All right. I'm not a weatherman, but I well most weather here moves west to east generally. So if you wanted to control the weather for the west coast, you'd be working out in the Pacific Ocean. If you wanted to control it for the east coast, you'd probably be working with formations and systems in the west or the southwest.
@@ -1295,13 +1295,13 @@ All right. I'm not a weatherman, but I well most weather here moves west to east
 And you begin in the Pacific, and you essentially trap the jet stream. And once you trap the jet stream, and if you know and can manage, and what happens when you heat? You use this energy to heat a layer of the atmosphere. What happens when you heat a gas? It expands, and as it expands, it exerts pressure on the layers above and below. And as you gently add pressure farther upstream to guide a storm in a certain direction, you're going to limit its movement in that direction you're trying to guide it to. And it becomes a relatively simple process once you understand how to do it. And so the entire jet stream can be trapped and captured and guided.
 
 [01:40:28] Art Bell:  
-Well, certainly, I think even casual watchers of weather pretty much know that the big weather seems to be pushed and controlled by the jet stream. Is that an accurate?
+Well, certainly, I think even casual watchers of weather pretty much know that the big weather seems to be pushed and controlled by the jet stream. Is that an accurate representation?
 
 [01:40:40] Scott Stevens:  
 Oh, sure, it is.
 
 [01:40:41] Art Bell:  
-Okay,
+Okay.
 
 [01:40:42] Scott Stevens:  
 In these latitudes, in these mid latitudes, that's the primary factor in driving storms across the country and indeed around the whole hemisphere.
@@ -1319,7 +1319,7 @@ Is that the one marked October 17th?
 That's the one.
 
 [01:41:06] Art Bell:  
-Okay,
+Okay.
 
 [01:41:07] Scott Stevens:  
 And in the center of the picture, there's just a parallelogram or a square, a rectangle tilted on its side, about 45.
@@ -1346,10 +1346,10 @@ Yes.
 Visible satellite imagery. And the second picture down. First, it doesn't hit you, and then all of a sudden, boom! There it is. It's a large, I would call it rectangular area, bereft of the weather that is all the way around everywhere else. It's like somebody took a giant. How much land does that represent?
 
 [01:42:09] Scott Stevens:  
-I think we're looking at every bit of about 110 miles long by about
+I think we're looking at every bit of about 110 miles long by about -
 
 [01:42:13] Art Bell:  
-Wow,
+Wow!
 
 [01:42:14] Scott Stevens:  
 60 miles wide.
@@ -1391,7 +1391,7 @@ But some control.
 And it's intentional.
 
 [01:43:21] Art Bell:  
-Yeah, I yeah
+Yeah, I yeah -
 
 [01:43:22] Scott Stevens:  
 Yeah. The weather is so unusual. We've had so many bizarre events happen that three and four standard deviations from normal, which are three, four, five hundred year events, that the weather is displaying intent, and this is just a simple example of intent being displayed in the weather.
@@ -1523,7 +1523,7 @@ Holy crap! I see it, folks. All right, he's got Ivan. This is as it was already 
 Yep. It was the next morning.
 
 [01:47:03] Art Bell:  
-The next morning. Okay, and you have delineated in yellow the exact same kind of areas
+The next morning. Okay, and you have delineated in yellow the exact same kind of areas -
 
 [01:47:10] Scott Stevens:  
 Where you can see just north of Atlanta.
@@ -1532,10 +1532,10 @@ Where you can see just north of Atlanta.
 Yes.
 
 [01:47:13] Scott Stevens:  
-Yeah, where it's just been punched out,
+Yeah, where it's just been punched out.
 
 [01:47:15] Art Bell:  
-You sure can,
+You sure can.
 
 [01:47:17] Scott Stevens:  
 And that's these guys at work.
@@ -1568,7 +1568,7 @@ Twenty entities with twenty different agendas.
 Mm-hmm. It was one of the military services. I can't recall which. Which not long ago, suggested by, what was it, 2050, or some year like that, they would own the weather. That was our military. So I wonder if we've taken, you know, partial possession of the weather already. You've got to see these pictures that Scott is talking about. Then all of a sudden the light begins to go on as you see these squares, these manipulated bits of large systems. We'll be right back.
 
 [01:50:37] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:51:18] Art Bell:  
 Indeed, if the war is going on with the clouds over our heads, what good is it?
@@ -1580,7 +1580,7 @@ I think the average person just following along with us this evening and looking
 About the potential. If you had this technology and had had very nearly mastered it,
 
 [01:52:53] Art Bell:  
-Yes,
+Yes.
 
 [01:52:54] Scott Stevens:  
 What doors would be open to you?
@@ -1595,7 +1595,7 @@ Yeah, exactly. Most of them. You would have people knocking at your door. I need
 Gigantic.
 
 [01:53:09] Scott Stevens:  
-Yeah,
+Yeah.
 
 [01:53:09] Art Bell:  
 Monstrous.
@@ -1658,7 +1658,7 @@ Well, last season though, hurricane wise, we saw a lot of really weird things. F
 Yeah, was it Florence that kind of stalled off the coast of Florida on top of Freeport, Bahamas?
 
 [01:55:04] Art Bell:  
-Oh yes,
+Oh yes.
 
 [01:55:05] Scott Stevens:  
 And just became this monster, monster ninety mile width eye beast as she just churned in that area. And she stalled, waiting for the next storm to come in from the Rockies to scoop her up and give her the next direction. It's true. Slow it down. Wait for the storm to come in from the west, and then we can make the two and have a nice little rain or along the east coast, and you focus summer after summer of these heavy rainfalls pouring off the east coast, and then you begin to affect the ocean currents flowing northbound through the Gulf Stream, where dumping incredible amounts of fresh water into this Gulf Stream.
@@ -1694,13 +1694,13 @@ Now, Scott, where does all this fit in? With perhaps fit in or not with global w
 That's a big question, and I think that's one that needs some serious attention, and it needs to happen very quickly. Because of this happening, of this weather modification happening.
 
 [01:57:05] Art Bell:  
-Yes,
+Yes.
 
 [01:57:06] Scott Stevens:  
-I don't think we have an appropriate baseline to see how big or how severe global warming truly is, and indeed, is it warming at all because of this project? So much of the warming has happened within the last thirty years, which corresponds with the activity that's been happening with this technology.
+I don't think we have an appropriate baseline to see how big or how severe global warming truly is, and indeed, is it warming at all because of this project? So much of the warming has happened within the last 30 years, which corresponds with the activity that's been happening with this technology.
 
 [01:57:28] Art Bell:  
-Oh, okay. So, but I sort of asked you that before, and you said, well, that's going to take a lot of research, and now you're saying that about thirty years, there's a point where you can see this technology beginning to emerge in our cloud patterns, in our climate, in our whatever, right?
+Oh, okay. So, but I sort of asked you that before, and you said, well, that's going to take a lot of research, and now you're saying that about 30 years, there's a point where you can see this technology beginning to emerge in our cloud patterns, in our climate, in our whatever, right?
 
 [01:57:46] Scott Stevens:  
 We use 30 years as normals when we go and say, "All right, January 30th normal high is 37 degrees." We compare that to the previous 30 years, not the previous hundred or not the previous 500 years.
@@ -1709,7 +1709,7 @@ We use 30 years as normals when we go and say, "All right, January 30th normal h
 Okay.
 
 [01:58:00] Scott Stevens:  
-So this what is normal is the most recent 30 years stretch of time.
+So this what is normal is the most recent 30-year stretch of time.
 
 [01:58:06] Art Bell:  
 Gotcha.
@@ -1739,7 +1739,7 @@ That's why I'm here. Is that I want that awareness to happen? I want some of the
 Tired of being wrong?
 
 [02:00:43] Scott Stevens:  
-No, I. It's not my issue. Well, several times we had we get into the summer monsoon. It's been awfully short these summers, but we get the moisture coming up from Mexico through Arizona and Utah. The dew points go up the summertime.
+No, I. It's not my issue. Well, several times we had we get into the summer monsoon. It's been awfully short these summers, but we get the moisture coming up from Mexico through Arizona and Utah. The dew points go up in the summertime.
 
 [02:01:00] Art Bell:  
 Oh, I get plenty of it here.
@@ -1748,10 +1748,10 @@ Oh, I get plenty of it here.
 Oh, you do.
 
 [02:01:02] Art Bell:  
-Yes,
+Yes.
 
 [02:01:03] Scott Stevens:  
-But these storms will not cross certain boundaries. They just-it's like they can't break out of a box. And where I live, we're on the edge of one of those boxes.
+But these storms will not cross certain boundaries. They just - it's like they can't break out of a box. And where I live, we're on the edge of one of those boxes.
 
 [02:01:14] Art Bell:  
 Ah, so am I.
@@ -1763,7 +1763,7 @@ And frequently, they approach the city and approach the city. All right, guys, y
 Uh-huh.
 
 [02:01:23] Scott Stevens:  
-It never gets here. And then you go outside, you look at the thunderstorm, and you begin to see this herringbone pattern as it runs into this edge of
+It never gets here. And then you go outside, you look at the thunderstorm, and you begin to see this herringbone pattern as it runs into this edge of -
 
 [02:01:35] Art Bell:  
 Of what?
@@ -1781,7 +1781,7 @@ I've seen them. I've seen them. And you have to go through. And when we're prese
 Bad frames.
 
 [02:02:20] Scott Stevens:  
-Bad frames. It's what they are. And so you go through and pull it out, pull it out, pull it out. You get a little jump, but
+Bad frames. It's what they are. And so you go through and pull it out, pull it out, pull it out. You get a little jump, but -
 
 [02:02:26] Art Bell:  
 Can you delineate between bad frames and abnormal frames? In other words,
@@ -1820,7 +1820,7 @@ And those areas would be?
 As I just said, today it was the Black Hills and portions of the Texas Gulf Coast that should have been cloudy were cleared out.
 
 [02:04:01] Art Bell:  
-So you're speaking of they being able to manipulate anywhere, and as see, I was trying to. I guess I was trying to ask: are there certain areas where it's constantly manipulated, or
+So you're speaking of they being able to manipulate anywhere, and as see, I was trying to. I guess I was trying to ask: are there certain areas where it's constantly manipulated, or -
 
 [02:04:14] Scott Stevens:  
 Everywhere?
@@ -1850,7 +1850,7 @@ And how does your program director respond to this? You know, I mean, is it like
 The truth is the truth, Art. It is what it is.
 
 [02:06:16] Art Bell:  
-But I mean,
+But I mean -
 
 [02:06:16] Scott Stevens:  
 Whether you believe it or not is irrelevant.
@@ -1913,7 +1913,7 @@ And what I would like to do is put together a DVD set of the best stuff, and sha
 All right, good enough. All right, hold it right there. Listeners is what you're going to encounter when we come back. We're going to open the phone lines for Scott Stevens. He's a TV weatherman in Idaho now, and he says our weather is being manipulated. No question about it. And in my eyes, I think he's provided the proof. All you've got to do is go and look. If you have questions, we'll be back to deal with those in a moment.
 
 [02:12:23] Ross Mitchell:  
-With Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:13:04] Art Bell:  
 It is. My guest is Scott Stevens. He's a television weatherman in Eastern Idaho, and I think that he's come up with some pretty solid proof that indeed our weather is being manipulated by man. I think it's pretty good proof. I've just had a sort of a tour of it, and I hope many of you have as well. In a moment, if you have a question for Scott, that's what we're up to. Coming right up. Absolutely incumbent on me to ask at least this before we plunge to the phones. Barry in Los Angeles, California, says what many do. He says, "I observe a fiberglass-looking clouds over Los Angeles," resulting from what he says is chemtrail spraying, even on hot, dry days when no jet contrails are even possible. "Who is it spraying? What is being sprayed, and why?" Do you first of all, do you believe, Scott, that there is spraying going on in our skies that is not the normal contrail that we all have seen and even admired at times from jet planes? That it's more than that. That it's chemicals.
@@ -1928,10 +1928,10 @@ And you did.
 And I did, and I did, and now, I see them all the time.
 
 [02:15:15] Art Bell:  
-Do you believe that to be part of weather modification, or is it just an unknown? In other words, you agree it's there, but
+Do you believe that to be part of weather modification, or is it just an unknown? In other words, you agree it's there, but -
 
 [02:15:22] Scott Stevens:  
-I think they wouldn't be doing it if it didn't have an effect. It wouldn't be doing it if it didn't have some kind of effect. And either reduce sunshine, it could be warming the planet because we're adding an insulating blanket of cloud cover. There are multiple things that that this could do, and because it's mobile, you can deliver it at certain locations, pre-storm, post-storm, during a storm-I mean, the possibilities are endless with what is capable. And it-I don't know. We-I mean, you live out west with me.
+I think they wouldn't be doing it if it didn't have an effect. It wouldn't be doing it if it didn't have some kind of effect. And either reduce sunshine, it could be warming the planet because we're adding an insulating blanket of cloud cover. There are multiple things that this could do, and because it's mobile, you can deliver it at certain locations, pre-storm, post-storm, during a storm-I mean, the possibilities are endless with what is capable. And it-I don't know. We - I mean, you live out west with me.
 
 [02:15:56] Art Bell:  
 Mm-hmm.
@@ -1943,7 +1943,7 @@ You know what our blue skies used to be like. I mean, how beautiful it is out he
 Most sure
 
 [02:16:07] Scott Stevens:  
-Sky-and it doesn't happen anymore. Very few days can I say with certainty in a forecast sunny. There are not many of those anymore. And I'll even say-and this has become rather blatant since that that August afternoon. You know, we'll start with blue skies, and then we'll the contrails will generate high clouds.
+Sky - and it doesn't happen anymore. Very few days can I say with certainty in a forecast sunny. There are not many of those anymore. And I'll even say - and this has become rather blatant since that August afternoon. You know, we'll start with blue skies, and then we'll the contrails will generate high clouds.
 
 [02:16:28] Art Bell:  
 Have you said that? Oh, you have.
@@ -1958,7 +1958,7 @@ So we'll begin with blue skies, but later this afternoon, folks, the contrails a
 Yep. We'll end up with high clouds from the contrails. You have to say that because that's what we do. We're observers. We observe a science. We describe the process and infer what's going to happen from that process. And when you see day after day after day after day this process, sooner or later it's going to hit you on the head, and you have to incorporate that in your forecasting.
 
 [02:17:03] Art Bell:  
-All right, here we go to the phones. First time caller line, you are on the air with Scott Stevens. Good morning.
+All right, here we go to the phones. First-time caller line, you are on the air with Scott Stevens. Good morning.
 
 [02:17:09] Caller 1:  
 Good morning. Good morning, Art. Good morning, Scott.
@@ -1994,7 +1994,7 @@ Yes, and I'm going to open up by saying what I know about the weather is pretty 
 Yes.
 
 [02:17:52] Caller 1:  
-But I do know a little bit about energy physics, and I'm not disputing anything Scott has said. But I'd like to suggest that if weather is being manipulated on a global scale, the only place you can do that from is space. You can't do it from Earth. You might be able to use cloud seeding and 747s to change the shape of cloud patterns, depending on where the chemicals fall. But the manipulation of hurricanes and tornadoes-I mean, I've lived through Great Plains thunderstorms and tornadoes, and was on the edge of a hurricane. And the amount of energy you're talking about is just unbelievable.
+But I do know a little bit about energy physics, and I'm not disputing anything Scott has said. But I'd like to suggest that if weather is being manipulated on a global scale, the only place you can do that from is space. You can't do it from Earth. You might be able to use cloud seeding and 747s to change the shape of cloud patterns, depending on where the chemicals fall. But the manipulation of hurricanes and tornadoes - I mean, I've lived through Great Plains thunderstorms and tornadoes, and was on the edge of a hurricane. And the amount of energy you're talking about is just unbelievable.
 
 [02:18:39] Art Bell:  
 Immense.
@@ -2048,13 +2048,13 @@ All right, wildcard line. You're on the air with Scott Stevens. Hello.
 Yes, great show. And Scott, I think you're on the money. I believe the weather is being manipulated. I thought it was very interesting that the series of hurricanes over Florida happened right around election time, at which time FEMA came in and offered all of this money to help rebuild, and it looked very good politically. But the point that I wanted to make was this: if the weather, in fact, is being manipulated with the scalar wave technology, which some of our guests in the past have alluded to,
 
 [02:22:24] Art Bell:  
-Certainly,
+Certainly.
 
 [02:22:25] Caller 2:  
 Then the question is: if we have that technology, why are we not using it to end our own droughts?
 
 [02:22:31] Art Bell:  
-Yes,
+Yes.
 
 [02:22:32] Caller 2:  
 If we are not using this technology against ourselves, who in the hell is, and can we identify who it is, and can we retaliate?
@@ -2117,7 +2117,7 @@ Yes.
 This conspiracy theory just blows my mind. You are, I believe, a few months back, were complaining about, or you were bringing to somebody's attention that you were noticing electromagnetic energy around your own property.
 
 [02:24:16] Art Bell:  
-Oh,
+Oh!
 
 [02:24:17] Caller 3 (Gary):  
 Remember that story?
@@ -2132,7 +2132,7 @@ So I say that this electromagnetic problem is all related to those solar flares 
 All right, let's ask Scott about that. Solar flares and solar activity in general, and the sun in general.
 
 [02:24:51] Scott Stevens:  
-Well, what we're
+Well, what we're -
 
 [02:24:52] Art Bell:  
 Certainly affects our weather, right?
@@ -2162,7 +2162,13 @@ Okay. Well, well, what I saw was about six trails. Excuse me, that went through 
 Oh, and they started early, didn't they?
 
 [02:26:22] Caller 4:  
-They did early. They did. Now let me throw this situation past you. If you recall, about four hours later during that day, excuse me, they had a very large drug bust in Pocatello that involved several federal agencies. And something that I found was quite strange was that they were going to charge these suspects $4 million.
+They did.
+
+[02:26:22] Scott Stevens:  
+Early, they did.
+
+[02:26:23] Caller 4:  
+Now let me throw this situation past you. If you recall, about four hours later during that day, excuse me, they had a very large drug bust in Pocatello that involved several federal agencies. And something that I found was quite strange was that they were going to charge these suspects $4 million.
 
 [02:26:47] Scott Stevens:  
 Oh, that was the potential penalty, wasn't it?
@@ -2171,7 +2177,7 @@ Oh, that was the potential penalty, wasn't it?
 Yes. I wonder if that has any correlation with the chemtrails in the sky and the federal government.
 
 [02:26:56] Scott Stevens:  
-Well,
+Well -
 
 [02:26:57] Art Bell:  
 That's a pretty big connect. How do you make that connection, caller?
@@ -2183,7 +2189,7 @@ Yeah.
 Well, I'm just wondering if they had that was a precursor to the drug bust. They were spraying something in the air to manipulate communications.
 
 [02:27:11] Scott Stevens:  
-Oh, I think they've they
+Oh, I think they've they -
 
 [02:27:12] Caller 4:  
 You think that's going a little too far.
@@ -2195,10 +2201,10 @@ Yeah, I think that's a connection that you can't prove.
 We're different agencies.
 
 [02:27:19] Art Bell:  
-I understand people are always looking at this event and that event, trying to see if they're connected. But that seems like too much of a
+I understand people are always looking at this event and that event, trying to see if they're connected. But that seems like too much of a -
 
 [02:27:26] Scott Stevens:  
-Yeah. We're now they were. I've set up some time lapse cameras around the house because I think in understanding how this weather works, you have to be able to speed it up. We step outside, we have you know 15 seconds before we get to the car, and we may get one glance up. It all looks fine,
+Yeah. We're now they were. I've set up some time-lapse cameras around the house because I think in understanding how this weather works, you have to be able to speed it up. We step outside, we have you know 15 seconds before we get to the car, and we may get one glance up. It all looks fine,
 
 [02:27:44] Art Bell:  
 Right?
@@ -2240,13 +2246,13 @@ Yes, I do.
 You do. We're getting a lot of your viewers, Scott. Pretty cool. All right, caller, go ahead.
 
 [02:28:54] Caller 5 (Jason):  
-Well, I'm just wondering. You know, well, first of all, I'd like to say that if people think that you know that when you look at some of these picture stuff, you think that this isn't you know man made, I think that's being pretty naive. I mean, look at some of this. I mean,
+Well, I'm just wondering. You know, well, first of all, I'd like to say that if people think that you know that when you look at some of these picture stuff, you think that this isn't you know man made, I think that's being pretty naive. I mean, look at some of this. I mean -
 
 [02:29:11] Art Bell:  
 I agree with you. I agree with you, caller. I'm new to it. You know, I just saw it all for the first time, and it looks man-made to me.
 
 [02:29:18] Caller 5 (Jason):  
-Yeah, nature doesn't just come up with you know ninety-degree angles like that. So, but one thing I'd like to know is, now that he's opened this can of worms, I'm wondering if any of this is going to have any effect on his, you know, on the way he brings us the weather here in Pocatello.
+Yeah, nature doesn't just come up with you know, 90-degree angles like that. So, but one thing I'd like to know is, now that he's opened this can of worms, I'm wondering if any of this is going to have any effect on his, you know, on the way he brings us the weather here in Pocatello.
 
 [02:29:34] Art Bell:  
 Now, that's such a good question.
@@ -2267,7 +2273,7 @@ Well, either that or they'll torture you as a cat would torture a mouse. In othe
 Let them. Let them. The audience will view them as fools as time goes on.
 
 [02:30:44] Caller 5 (Jason):  
-Well, it's also nice to know that we don't just have some cat giving us the weather. That
+Well, it's also nice to know that we don't just have some cat giving us the weather. That -
 
 [02:30:48] Art Bell:  
 Yeah, you apparently have a really gutsy weather person.
@@ -2279,13 +2285,13 @@ Exactly, so we're kind of lucky on that, man.
 Obviously, you are. I mean, most of them. Well, some of them are very good looking, female variety, and you just know they're not out studying the sky, right?
 
 [02:31:04] Scott Stevens:  
-Well, you know, it's a job I love doing. You know,
+Well, you know, it's a job I love doing. You know -
 
 [02:31:09] Art Bell:  
-Obviously, yes,
+Obviously, yes.
 
 [02:31:10] Scott Stevens:  
-I enjoy it. The sky is a great place to. It's different every time you look up, and I think that's what I enjoy about it. Is that every day is just a little bit different. We have these long stretches like we're going into in this week out west, where the storms are being split and the drought will go on. The snowpack will continue to be down another five or eight percent between this week and next week, there just isn't any change. It's status quo.
+I enjoy it. The sky is a great place to. It's different every time you look up, and I think that's what I enjoy about it. Is that every day is just a little bit different. We have these long stretches like we're going into in this week out west, where the storms are being split and the drought will go on. The snowpack will continue to be down another 5% or 8% between this week and next week, there just isn't any change. It's status quo.
 
 [02:31:33] Art Bell:  
 Well, caller, I bet you'll not be looking at his weather quite the same way ever again as you watch, huh?
@@ -2300,7 +2306,7 @@ All right, for you. Thank you very, very much for the call. Wonderful that we've
 If it was not the truth, then there would be problems. But it's the truth, and so we have to ride the wave, and it's going to be a wave. And we've discussed doing or not doing this story. As I talked to our executive producer on Friday.
 
 [02:32:19] Art Bell:  
-Oh, I bet
+Oh, I bet.
 
 [02:32:20] Scott Stevens:  
 You know because they're aware of it. You know, and the photos come back. Hey, Scott, I saw this and that and, you know.
@@ -2315,10 +2321,10 @@ Yeah.
 We're at a break point. We'll be right back. This is Coast to Coast AM in the nighttime.
 
 [02:34:21] Ross Mitchell:  
-With Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:35:02] Art Bell:  
-It is indeed my guest this night, a TV weatherman named Scott Stevens, and he's let the cat out of the bag. He's saying yes, our weather is controlled. All right, we're back with our. Oh, I'm sorry, I got carried away. Scott Stevens is my guest, and we're talking about weather control. Scott, welcome back.
+It is indeed my guest this night, a TV weatherman named Scott Stevens, and he's let the cat out of the bag. He's saying yes, our weather is controlled. All right, we're back with our - oh, I'm sorry, I got carried away. Scott Stevens is my guest, and we're talking about weather control. Scott, welcome back.
 
 [02:35:41] Scott Stevens:  
 Thank you.
@@ -2330,7 +2336,7 @@ Is there anything that you would like to say to your obviously present TV? Did t
 I had. I think once your producer called me, and it was put on your website.
 
 [02:35:58] Art Bell:  
-Yes,
+Yes.
 
 [02:35:58] Scott Stevens:  
 I actually got a call from the local paper.
@@ -2363,7 +2369,7 @@ The Idaho State Journal.
 The Idaho State Journal.
 
 [02:36:47] Scott Stevens:  
-Yep,
+Yep.
 
 [02:36:48] Art Bell:  
 They'll run this.
@@ -2372,7 +2378,7 @@ They'll run this.
 Oh, okay. And then so will others as the story gets out.
 
 [02:36:53] Art Bell:  
-First time caller line. You're on the air with Scott Stevens. Hello.
+First-time caller line. You're on the air with Scott Stevens. Hello.
 
 [02:36:56] Caller 6:  
 Hi, Art. Hi, Scott.
@@ -2399,7 +2405,7 @@ All right, so you are imagining a chemical scalar interaction.
 I believe that's a necessity. I truly it's like adding studs to the snow tire. You just get a little better traction, because you'll see those thin wispy clouds with that pale pink and green hue,
 
 [02:38:21] Art Bell:  
-Yes,
+Yes.
 
 [02:38:22] Scott Stevens:  
 And then the ripples are there, and the ripples will be in opposing directions. It's just okay. It's turned on and it's grabbing a hold of that content first, and the cloud forms first at that layer, and then grows from there. And I'm coming to the conclusion that the spraying is connected to the scalar activity, and it's just I really want to say that they know what's going on.
@@ -2414,7 +2420,7 @@ Hi, Art. Hi, Scott.
 Hi.
 
 [02:39:11] Caller 7:  
-Everything, Scott, that you said-it brought back memories about eight or nine years ago. A coworker who used to go to the shows in America brought back pamphlets about the weather war and that America was having, and it was from other countries. And the North Americans were actually like we were more like the victims, and they had said that they were using strong electromagnetic waves to hit, you know, like the shorelines, and it was causing a lot of you know erratic weather directions and behaviors, and also I want to know. My question is: Didn't Nikola Tesla create a rain or a storm in a room?
+Everything, Scott, that you said - it brought back memories about eight or nine years ago. A coworker who used to go to the shows in America brought back pamphlets about the weather war and that America was having, and it was from other countries. And the North Americans were actually like we were more like the victims, and they had said that they were using strong electromagnetic waves to hit, you know, like the shorelines, and it was causing a lot of you know erratic weather directions and behaviors, and also I want to know. My question is: Didn't Nikola Tesla create a rain or a storm in a room?
 
 [02:39:56] Art Bell:  
 That's a pretty interesting question. Nikola Tesla did some pretty strange things. We don't know all about them because the government, of course, took a great deal of his research. But do you think he was toying with the powers that perhaps are being used now?
@@ -2423,7 +2429,7 @@ That's a pretty interesting question. Nikola Tesla did some pretty strange thing
 Oh, this is his work. This is his work. I mean, it without question is his work. This is how the first caller and scratching the head, wondering where the energy is coming from.
 
 [02:40:28] Art Bell:  
-Yes,
+Yes.
 
 [02:40:29] Scott Stevens:  
 If Tesla had been allowed over Edison, if Tesla's work had been accepted and ingrained within society, we would be free of oil. We would be free of coal fired power stations, natural gas, hydroelectric. I mean, the man drove a car without a drop of gasoline for fourteen years. For goodness sakes,
@@ -2534,7 +2540,7 @@ Yes, there are people who would say a billion watts is a lot of power, and it is
 Well, and what I'm finding is that there is something like a carrier wave just rolling constantly across the earth, and then there are smaller interference points where additional waves are introduced, and you get these standing wave patterns. And you can look in the marine layer, the low clouds that are off the California coast.
 
 [02:45:30] Art Bell:  
-Yes,
+Yes.
 
 [02:45:31] Scott Stevens:  
 And that's a wonderful test bed because there's no terrain around, no no orographic effects, and you're looking for thousands of miles, and you can see this pulsing through the top of that marine layer, and it works from on an angle from west southwest to east northeast, and it gradually it lifts slowly north. And when storms approach, it changes, and you get deeper cuts, straight lines, parallel straight lines running hundreds of miles in this marine layer. And it's just it's one area that that I watch. It's not impacted by man. Sure, there's some boats out there, but on the whole, this technology controls or does what these clouds want it to do. And think about being able to blanket a whole ocean with low cloud cover. Again, you're retaining heat or holding heat in. It's an incredible insulator. So we've got our pulse on the planet and trying to do either disguise warming that's happening much much faster than is publicly stated, or other just simple control agendas that have nothing beyond terror involved.
@@ -2561,10 +2567,10 @@ Okay. Okay.
 But believe me, I'm convinced.
 
 [02:47:05] Scott Stevens:  
-I was just going to say for the folks to look at broken clouds, where clouds are simply cut, and they're cut to look normal. You it doesn't make sense, but intuitively it does make sense. And there, look for just bands of clouds where there's just this little thin slice between them. The clouds are simply broken, and then where the breaks are in the clouds, sometimes the cloud next to it does not line up on the base. Remember the beginning we talked about this lifted condensation level, which is the support for the cloud bottoms, and they don't. The cloud right next to it is maybe 200 feet higher. There's just no natural explanation for this.
+I was just going to say for the folks to look at broken clouds, where clouds are simply cut, and they're cut to look normal. Now, you know, it doesn't make sense, but intuitively it does make sense. And there, look for just bands of clouds where there's just this little thin slice between them. The clouds are simply broken, and then where the breaks are in the clouds, sometimes the cloud next to it does not line up on the base. Remember the beginning we talked about this lifted condensation level, which is the support for the cloud bottoms, and they don't. The cloud right next to it is maybe 200 feet higher. There's just no natural explanation for this.
 
 [02:47:47] Art Bell:  
-All right, first time caller line, you're on the air with Scott Stevens. Good morning.
+All right, first-time caller line, you're on the air with Scott Stevens. Good morning.
 
 [02:47:51] Caller 11 (HB):  
 Good morning.
@@ -2597,7 +2603,7 @@ And you're trying your best, but what you're saying is you can't provide that le
 The certainty has been removed.
 
 [02:49:27] Art Bell:  
-Yeah, got it. Wildcard line, you're on the air with Scott Stevens. Hello,
+Yeah, got it. Wildcard line, you're on the air with Scott Stevens. Hello.
 
 [02:49:32] Caller 12 (Steve):  
 Hello, Art. This is Steve in Kansas City.
@@ -2609,7 +2615,7 @@ Yes, Steve.
 What a pleasure to be on with you and Scott. I can't tell you how many times in the past couple of years I've seen the sky look like an Etch A Sketch.
 
 [02:49:45] Art Bell:  
-Yeah,
+Yeah.
 
 [02:49:46] Caller 12 (Steve):  
 And it has really upset me. I a comment and a question. I used to live in Fairbanks, Alaska, about three years ago.
