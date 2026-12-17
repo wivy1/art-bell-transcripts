@@ -311,7 +311,7 @@ Sure.
 Do you remember the reply we got back in nineteen in back in two thousand and one? Do you remember
 
 [00:35:44] Art Bell:  
-Talking about the crop circle?
+You're talking about the crop circle?
 
 [00:35:46] Caller 6 (Kevin):  
 Yes, the crop circle itself. We got the reply from the Greys themselves.
