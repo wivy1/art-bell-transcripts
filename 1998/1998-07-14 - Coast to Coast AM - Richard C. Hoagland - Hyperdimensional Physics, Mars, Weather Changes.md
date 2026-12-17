@@ -62,7 +62,7 @@ In fact, up to and including Mars. But we're going to have to wait till they com
 All right. We've got an awful lot to cover tonight, and the first thing I want to ask you about, I have been bitching for two weeks now. I've been getting story after story after story, Richard, that the Japanese well, they've already launched a probe to Mars, and they're talking about a manned mission to Mars. And when I heard about the probe to Mars, I said to myself, What the hell are they doing? We've sent probes. The Russian the Russians have sent probes. Now, why would they spend very scarce, undervalued yen, with the Asian crisis going on, to send a probe to Mars to duplicate, no doubt, what we have done or the Russians have done? Why are they starting a space program?
 
 [00:02:15] Richard C. Hoagland:  
-You mean an interplanetary space program? Yeah, yeah, yeah. Well, I mean these are all exquisitely interesting questions, and the most profound question no one has asked because they're not into the arcana of spaceflight the way some of us are. The real mystery, Art, is not why they're going, but why they're going early. It's kind of like that joke about the drunk, you know, who loses his keys, and he's searching around under the street lamp, and the cop comes by and he says, "What are you doing?" And the guy says, "I'm looking for my keys. Where'd you lose them?" Well, over there, and he points out in the dark. And the cop says, "Why are you looking under the light?" He says, "Well, light's better over here." The Japanese have launched, Art, five months early.
+You mean an interplanetary space program? Yeah, yeah, yeah. Well, I mean these are all exquisitely interesting questions, and the most profound question no one has asked because they're not into the arcana of spaceflight the way some of us are. The real mystery, Art, is not why they're going, but why they're going early. It's kind of like that joke about the drunk, you know, who loses his keys, and he's searching around under the street lamp, and the cop comes by and he says, "What are you doing?" And the guy says, "I'm looking for my keys." He says, "Where'd you lose them?" "Well, over there," and he points out in the dark. And the cop says, "Why are you looking under the light?" He says, "Well, light's better over here." The Japanese have launched, Art, five months early.
 
 [00:03:03] Art Bell:  
 Really?
@@ -187,10 +187,10 @@ Well, I only say that because of where I live, where I choose to live, they call
 Well, in the days of the internet, it's no longer possible to be a recluse or having phone lines or fax lines.
 
 [00:10:28] Art Bell:  
-Actually, you could look at exact opposite way. Now, with the internet and all the rest of technology, it is possible to be recluse. In other words, you don't physically have to go anywhere. It all comes to you.
+Actually, you could look at it the exact opposite way. Now, with the internet and all the rest of technology, it is possible to be a recluse. In other words, you don't physically have to go anywhere. It all comes to you.
 
 [00:10:40] Richard C. Hoagland:  
-All comes to you. That's right. Including people. In fact, this is a really elegant segue into what I was going to do before the break. Yesterday, I had an old friend of mine who was an optical and acoustic engineer drop by, who's been part of our project for several years. Just appeared suddenly out of nowhere on his way back from the East Coast, driving back to Los Angeles. More people have stopped by this mountain since I've been here.
+All comes to you. That's right. Including people. In fact, this is a really elegant segue into what I was going to do before the break. Yesterday, I had an old friend of mine who was an optical and acoustic engineer drop by, who's been part of our project for several years. He just appeared suddenly out of nowhere on his way back from the East Coast, driving back to Los Angeles. More people have stopped by this mountain since I've been here.
 
 [00:11:04] Art Bell:  
 That's right. I'm sure they have.
@@ -232,7 +232,7 @@ Is like 0.001 percent or something. In other words, you would you wouldn't even 
 Right.
 
 [00:14:05] Richard C. Hoagland:  
-And leave the impression of the CCD fingerprints because that would be part of the process that you couldn't get rid of. And when he went through this to me, I looked at him and I asked myself. I said, and I asked him. I said, John, there's got to be two people, more than two people in the whole country of 260 million people, that know this. Which he had a very short and very elegant answer. He says, Yes, there are, and they're all working for NASA. The point is, you have a very limited technical club, Art, of people who are in the know on something so arcane. I keep using the term priesthood, and it's more than a metaphor, because when you have people all feeding at the same federal trough for very scarce dollars, the bright guys that are looking at this and saying, oh, they're not going to say anything in public. They're not going to come forward and corroborate what we're talking about right now, because if they do, their contracts go off the window tomorrow.
+And leave the impression of the CCD fingerprints because that would be part of the process that you couldn't get rid of. And when he went through this to me, I looked at him and I asked myself. I said, and I asked him. I said, John, there's got to be two people, more than two people in the whole country of 260 million people, that know this. Which he had a very short and very elegant answer. He says, Yes, there are, and they're all working for NASA. The point is, you have a very limited technical club, Art, of people who are in the know on something so arcane. I keep using the term priesthood, and it's more than a metaphor, because when you have people all feeding at the same federal trough for very scarce dollars, the bright guys that are looking at this and saying, oh, they're not going to say anything in public. They're not going to come forward and corroborate what we're talking about right now, because if they do, their contracts go out the window tomorrow.
 
 [00:15:01] Art Bell:  
 Has NASA yet made any definitive statements with regard to the Cydonia strips?
@@ -325,7 +325,7 @@ Yeah. In other words, they said, "Well, here's something that may hit in whateve
 It was revised.
 
 [00:25:00] Art Bell:  
-Yeah, but for a day or so, we thought maybe that's it.
+Yeah, but for a day or so, we thought maybe, maybe that's it.
 
 [00:25:04] Richard C. Hoagland:  
 That's right. Now, remember, a few weeks ago, we had a remarkable announcement, which was that if in fact an asteroid or comet or something is identified on a collision course prior to impact,
@@ -1423,7 +1423,7 @@ Then that is the first little baby step toward eventually, possibly even elimina
 The anti-gravity, and what my thinking is, and what we're going to talk about at the Barwood dinner is that what the public NASA guys, the honest part of the system, are now beginning to duplicate, is what the black projects have been doing very successfully for probably the last ten or twenty years.
 
 [01:37:08] Art Bell:  
-I can buy into that one. I think I had one of those things fly over my head. All right, we're going to pause here at the top of the hour, and when we come back in those markets in which we come back, which are many, we are going to take calls. So if you have a question for Richard C. Hoagland, now is a good time to pick up the phone and begin to dial. You know the numbers. I'm Art Bell, and this is Coast to Coast AM.
+I can buy into that one. I think I had one of those things fly over my head. All right, we're going to pause here at the top of the hour, and when we come back in those markets in which we come back, which are many, we are going to take calls. So if you have a question for Richard C. Hoagland, now is a good time to pick up the phone and begin to dial. You know the numbers. I'm Art Bell, and this, this is Coast to Coast AM.
 
 All right, you ready for some calls?
 
@@ -1644,7 +1644,7 @@ The other way around. The physics changing is affecting the spin. And if you loo
 That's true.
 
 [01:48:01] Richard C. Hoagland:  
-That kind of throws that one into the ash can. There's something going on there, not telling us.
+That kind of throws that one into the ash can. There's something going on they're not telling us.
 
 [01:48:05] Art Bell:  
 Well, it's still accurate. It just means they have corrected for whatever.
