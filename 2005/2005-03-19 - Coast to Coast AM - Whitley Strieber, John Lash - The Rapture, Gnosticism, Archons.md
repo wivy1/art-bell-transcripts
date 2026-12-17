@@ -347,7 +347,7 @@ As a president, I don't think I could have made that call.
 It's quite a different situation for the United States than it is for other countries that have signed it because of the. But there is something else. Look at the DuPont company, which is a big enterprise that has done absolute wonders with its own emissions, reducing its own emissions. And do you know that emissions control is a major profit center for DuPont? They're making money reducing emissions, and that is like you could never get the board of directors of Exxon to even entertain that as a possibility. But it is possible, even for oil companies. Phillips is showing that they can do it. It is definitely possible. Creative science in these companies can work wonders, but it takes a will and it takes a desire, and above all, it takes leadership. And for example, on Unknown Country on the Quick Watch Superstorm Quick Watch page, if you just scroll down the page, you find the Canadian Prime Minister's challenge of what individuals can do to reduce their carbon output, and it's not hard. It's just a few little things, but you can reduce your carbon output by tons a year. It's not difficult. One of the reasons this whole death wish thing is going on is because of the lack of leadership. People think we're helpless, and it's all going to happen anyway, and there's no way to stop it. Ultimately, we are part of a larger natural cycle, and yes, it is things are going to happen. But we don't. It does not have to destroy us. We can actually use it. And my guess would be that God, being God, and man, being man, it'll turn out that if we put our minds to this, the changing cycle will turn out to be making able to make life better.
 
 [00:37:14] Art Bell:  
-I hope you're correct. I guess if it's not a complete extinction event, there are things we can do to end up a little bit better off on the other side. But I really am not convinced that we can affect the outcome all much. I'm looking at this very hard. You're very optimistic on it, and I'm kind of pessimistic.
+I hope you're correct. I guess if it's not a complete extinction event, there are things we can do to end up a little bit better off on the other side. But I really am not convinced that we can affect the outcome all that much. I'm looking at this very hard. You're very optimistic on it, and I'm kind of pessimistic.
 
 [00:37:37] Whitley Strieber:  
 Well, I think that I'm not. I'm not sure. I think ultimately, in 5,000 years, this planet is going to be in one of two states. It's either going to be in an ice age, or it's going to be in a runaway global warming condition where the what happened basically was that the ice age cycle was defeated, and a lot of gases kind of locked into the atmosphere, and it began to trap heat, and it overheated. In which case, it'll be sterile. And if that's the case, well, this particular phase of life has ended, and eventually the planet's atmosphere will get less locked in like that, and less the heat will gradually radiate out. There'll be solar changes, and over millions of years, it'll freshen up again, but without us.
@@ -409,7 +409,7 @@ Have a good night, Whit.
 You too, sir.
 
 [00:43:17] Art Bell:  
-Good night. All right, that's a little something to think about. The first hour, huh? Coming up in the next hour from a country unknown, because I don't know this country code, is a gentleman named John Lash from the high deserts, middle of the night, is just where we belong. I'm Art Bell.
+Good night. All right, that's a little something to think about in the first hour, huh? Coming up in the next hour from a country unknown, because I don't know this country code, is a gentleman named John Lash. From the high desert, middle of the night, which is just where we belong. I'm Art Bell.
 
 [00:44:47] Ross Mitchell:  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
@@ -478,7 +478,7 @@ I am indeed, and there's a library not far from where I am right now, that is a 
 I would imagine. What have you discovered? I mean, what did they believe and know?
 
 [00:51:20] John Lash:  
-Well, what I've discovered mainly, Art, is that there was a special group of these pagans who were called Gnostics, and they seem to have had the special knowledge regarding these aliens. They seem to have, in a sense, been dedicated to the particular task investigating what alien intrusion is and how it affects us and where those beings originate, and so I have been concentrating for my textual sources for the text evidence on the writings of these Gnostics, which, as you probably know, were discovered in December 1945 in Egypt.
+Well, what I've discovered mainly, Art, is that there was a special group of these pagans who were called Gnostics, and they seem to have had the special knowledge regarding these aliens. They seem to have, in a sense, been dedicated to the particular task of investigating what alien intrusion is and how it affects us and where those beings originate, and so I have been concentrating for my textual sources for the text evidence on the writings of these Gnostics, which, as you probably know, were discovered in December 1945 in Egypt.
 
 [00:52:05] Art Bell:  
 Yes.
@@ -502,7 +502,7 @@ Well, as I just said, one of the reasons why that knowledge disappeared was beca
 Yes.
 
 [00:53:52] John Lash:  
-Yeah, these documents were destroyed wholesale over a period of a number of centuries, from about 150 A.D. down to well, quite well into the Middle Ages, and the destruction. I have to tell you that I've studied this for a long time. At first, I was rather skeptical, but I'm convinced now that the destruction must have been massive and deliberate, because there's very, very little that remains of vast body of writings. It's as if to give you just a rough example, someone came along and wiped out all the libraries connected with the University of California on all the campuses.
+Yeah, these documents were destroyed wholesale over a period of a number of centuries, from about 150 A.D. down to well, quite well into the Middle Ages, and the destruction. I have to tell you that I've studied this for a long time. At first, I was rather skeptical, but I'm convinced now that the destruction must have been massive and deliberate, because there's very, very little that remains of a vast body of writings. It's as if to give you just a rough example, someone came along and wiped out all the libraries connected with the University of California on all the campuses.
 
 [00:54:37] Art Bell:  
 Do we know who did this?
@@ -688,7 +688,7 @@ It was only in the 1930s with Hubble that we even realized we were in a galaxy.
 Yes.
 
 [01:11:22] John Lash:  
-Yeah. Now, of course, with the Hubble space photographs, I think everyone has been dazzled by this image of galaxies scattered through infinite space, like seeds. The Gnostics actually describe this in some of the Nag Hammadi texts, such as the Sophia of Christ is one text, or the Eugnostos, as it's also called, talks about the infinite plenitude of the galaxies.
+Yeah. Now, of course, with the Hubble space photographs, I think everyone has been dazzled by this image of galaxies scattered through infinite space, like seeds. The Gnostics actually describe this in some of the Nag Hammadi texts, such as the Sophia of Christ is one text, or the Eugnostos, as it's also called, it talks about the infinite plenitude of the galaxies.
 
 [01:11:49] Art Bell:  
 And yes, we have certainly confirmed that.
@@ -736,7 +736,7 @@ And until very, very recently, scientists did not realize that occasionally ther
 Having what effect when it occurs?
 
 [01:14:20] John Lash:  
-Well, this is what they don't know, but I believe that the Gnostics were that in Gnostic cosmology, we can find a certain explanation of this effect. The effect is, as far as I can see, that when there is a plasmic surge from the galactic core, and some of that high powered energy flows out into the galactic limbs, it can produce in the matter of the galactic limbs certain conditions, certain configurations, according to what is called autopoiesis by physics. That is, it can give rise to certain forms of life. And according to the Gnostic cosmology, this is exactly what happened as our solar system was forming. And you know, solar systems form all the time in the galactic limbs. Stars are born, and solar systems are formed and evolved constantly. When our solar system was born in this galactic limb that we inhabit, at a certain moment in the early part of its formation, there was a plasmatic surge, and that plasmatic surge swept over the forming solar system and produced this race of archons. It produced this premature species, in a sense. That's exactly how they describe it, and I would say it corresponds very closely what some of the more advanced astrophysicists are working on right now.
+Well, this is what they don't know, but I believe that the Gnostics were that in Gnostic cosmology, we can find a certain explanation of this effect. The effect is, as far as I can see, that when there is a plasmic surge from the galactic core, and some of that high powered energy flows out into the galactic limbs, it can produce in the matter of the galactic limbs certain conditions, certain configurations, according to what is called autopoiesis by physics. That is, it can give rise to certain forms of life. And according to the Gnostic cosmology, this is exactly what happened as our solar system was forming. And you know, solar systems form all the time in the galactic limbs. Stars are born, and solar systems are formed and evolved constantly. When our solar system was born in this galactic limb that we inhabit, at a certain moment in the early part of its formation, there was a plasmatic surge, and that plasmatic surge swept over the forming solar system and produced this race of archons. It produced this premature species, in a sense. That's exactly how they describe it, and I would say it corresponds very closely to what some of the more advanced astrophysicists are working on right now.
 
 [01:15:50] Art Bell:  
 So, would you describe it as the energy of destruction and creation, or would that be correct?
@@ -820,7 +820,7 @@ Mm-hmm.
 You really think that's an appropriate description as cousins?
 
 [01:22:14] John Lash:  
-I'm not sure. I'm not entirely comfortable with that. But I think that we do need to recognize that there is a certain kind of kinship because they are they belong not to the Earth. Again, I emphasize this, but to the solar system, and the Earth belongs the solar system, so you put that together. Somewhere, we are related to them in a cosmic sense.
+I'm not sure. I'm not entirely comfortable with that. But I think that we do need to recognize that there is a certain kind of kinship because they are they belong not to the Earth. Again, I emphasize this, but to the solar system, and the Earth belongs to the solar system, so you put that together. Somewhere, we are related to them in a cosmic sense.
 
 [01:22:38] Art Bell:  
 What about all right? What about their motivations? In other words, what are they after? What do they want? Why are they here? They're still here today, right?
@@ -1081,7 +1081,7 @@ Well -
 Because they can't succeed.
 
 [01:46:40] Art Bell:  
-But they're driven to to.
+But they're driven to be able to do it.
 
 [01:46:41] John Lash:  
 But they're driven to do it anyway. For me, you know, one of the things that was most enlightening when I, after I made the Archon alien connection, and then I started to read a lot of Jacques Vallée, and at one point I think it's in Messengers of Deception, Jacques Vallée says, "The way to a man's belief is through absurdity," and that really struck me as a very revealing comment because, from what I can make out of the alien behavior, alien Archon behavior, it's really quite absurd, and I think that -
@@ -1198,7 +1198,7 @@ Indeed, we do. I've read Jacobs' books. I have been staggered by what I've read,
 Of course.
 
 [01:56:51] John Lash:  
-And we have a mind body connection that the archons can't even get close to, but they can meddle with our mind-body connection, perhaps, and cause phenomena to occur in the mind-body zone that perhaps make these events happen. I'm sure these events are very real. I have complete respect and compassion for the people who experienced them. At the same time, I follow Gnostic view that all this is happening because there is some alien force intruding in our minds that is so affecting our reality that it makes us believe things that are not so.
+And we have a mind body connection that the archons can't even get close to, but they can meddle with our mind-body connection, perhaps, and cause phenomena to occur in the mind-body zone that perhaps make these events happen. I'm sure these events are very real. I have complete respect and compassion for the people who experienced them. At the same time, I follow the Gnostic view that all this is happening because there is some alien force intruding in our minds that is so affecting our reality that it makes us believe things that are not so.
 
 [01:57:34] Art Bell:  
 All with the goal in mind of taking the energy from the shock and the wonderment and the amazement of this event that they've created.
@@ -1315,7 +1315,7 @@ They were the exact parallel. Pagan civilization before the era of Christ, say 6
 Well, it seems reasonable to me, and I've always rather thought that the American natives had, even though that was a derisive term used then, dirt worshippers. Really, I don't know. It makes sense to me, and I think it makes sense to a lot of other people as well.
 
 [02:09:36] John Lash:  
-I think it does, and one of the things that I've learned from the study of Native American wisdom and from discussing some of people who represent it, the survivors, is that they also were sophisticated shamans who had a perception of many types of interdimensional beings that interact with us, and because they were able to perceive these beings, they had the psychic ability. They were also able to determine which of those beings were predatory, and which were benign or neutral. That's an extremely important point.
+I think it does, and one of the things that I've learned from the study of Native American wisdom and from discussing some of the people who represent it, the survivors, is that they also were sophisticated shamans who had a perception of many types of interdimensional beings that interact with us, and because they were able to perceive these beings, they had the psychic ability. They were also able to determine which of those beings were predatory, and which were benign or neutral. That's an extremely important point.
 
 [02:10:13] Art Bell:  
 By the way, should we be thinking of archons as interdimensional beings? Is that fair?
@@ -1483,7 +1483,7 @@ How you doing?
 I'm doing all right, sir.
 
 [02:20:54] Caller 2:  
-Great to speak with you, Art. Okay, question for your guest is his message. at this particular time.
+Great to speak with you, Art. Okay, question for your guest: is his message timely at this particular time?
 
 [02:21:05] Art Bell:  
 Is it timely right now? You mean?
