@@ -322,11 +322,11 @@ Yeah, and I guess you also, by the way, another thing too is here's another inte
 Yeah.
 
 [00:31:52] Bruce Goldberg:  
-And this is not gold coins, but American dollars. But what they what they said to me was that. What about the the rights fees? Well, Ivy or the real Ivy signed over the rights to me. She did not get a cent from this. In fact, her advice to me was prior to me dealing with CBS. She said, I want you, Dr. Goldberg, to get the message out in only the way you know how to do, which means, of course, using the media for education and and and getting getting the point across as I am you know well known to do. So here's a woman who got nothing out of this, zero. I mean nothing. No one knows who she is except for me.
+And this is not gold coins, but American dollars. But what they what they said to me was that. What about the the rights fees? Well, Ivy or the real Ivy signed over the rights to me. She did not get a cent from this. In fact, her advice to me was prior to me dealing with CBS. She said, I want you, Dr. Goldberg, to get the message out in only the way you know how to do, which means, of course, using the media for education and getting getting the point across as I am you know well known to do. So here's a woman who got nothing out of this, zero. I mean nothing. No one knows who she is except for me.
 
 And in fact, I'll show you another validation, which is kind of indirect. I got a call from an attorney in Buffalo, New York, who called me about a few days after the movie aired. The granddaughters of Grace Doze, who are alive, they're in their their baby boomers, if you will. They had to contact an attorney to get to contact me. They want to meet the real the real Ivy because they obviously believe that she is their the reincarnation of their grandmother. And so I mean here is an attorney and four granddaughters, one of which who looks exactly like the real Grace Doze, have already contacted me trying to get me to hook up with with the real Ivy.
 
-So I mean there's so much information coming up here. There's so many things that are happening that are just. There's nothing to disavow it. There's everything to support it. And like I say, what what what is her benefit? She has nothing to to gain by it. So I mean, this is something that the research itself was very properly done and was done by an independent organization, not by me. And therefore, you know, I mean, it there's there's no way to disavow it. So I mean, this is not going to be a reincarnation of what Dr. John Mack went through.
+So I mean there's so much information coming up here. There's so many things that are happening that are just. There's nothing to disavow it. There's everything to support it. And like I say, what is her benefit? She has nothing to to gain by it. So I mean, this is something that the research itself was very properly done and was done by an independent organization, not by me. And therefore, you know, I mean, it there's there's no way to disavow it. So I mean, this is not going to be a reincarnation of what Dr. John Mack went through.
 
 [00:33:24] Art Bell:  
 All right, Doctor, I want to understand what launched you into this whole search in the first place. In other words, how did you get from retirement, dental retirement, to where you are now? What launched you into this search to find out about reincarnation?
@@ -376,7 +376,7 @@ She she had two habits and a phobia that I wasn't even aware of. She was a smoke
 
 As a result of going through these regressions, she overcame each of those three issues, and I wasn't even trying to work with her. I never gave her any direct suggestions or any techniques. She just by going through the experience and by going through what I didn't know at that time was a technique I was led to to document and develop called the subconscious mindset, which we'll talk about, was able to actually help her to raise her own soul's energy and rise above the issue, like the immune system, if you will, and was able to permanently. I mean, I knew her for about 13 years. Or 12 or 13 years later, she eventually moved up to the East Coast, and I knew her professionally as we were colleagues. So here's a woman who overcame this issue is very, very extremely.
 
-So that really got me into the idea that you know something this deserves more attention. I immediately developed a part-time practice even before I developed my full-time my my my my dental practice. I was actually a resident at the time, and when I moved back to Baltimore to do open my dental office, I practiced dentistry only two years full-time and hypnotherapy part-time. Within two years, hypnotherapy was now my full-time practice, and dentistry was about 10 hours a week. So it was it was a very intense dedication and commitment very early to hypnotherapy.
+So that really got me into the idea that you know something this deserves more attention. I immediately developed a part-time practice even before I developed my full-time my dental practice. I was actually a resident at the time, and when I moved back to Baltimore to do open my dental office, I practiced dentistry only two years full-time and hypnotherapy part-time. Within two years, hypnotherapy was now my full-time practice, and dentistry was about 10 hours a week. So it was it was a very intense dedication and commitment very early to hypnotherapy.
 
 [00:39:02] Art Bell:  
 All right, something I really want to ask you about, and it's that moment. In other words, you may have heard, read, done research about people with prior lives and all the rest of it, but I doubt that it can compare to getting your first subject under, and that moment when you realize you have led them into another life. It must have raised the hair on the back of your neck.
@@ -647,7 +647,7 @@ What I said on the news. Now this is a three minute clip that went nationwide. I
 [01:04:59] Bruce Goldberg:  
 Yes. The what happened was I discussed if you can recall the news clip. I discussed accessing the higher self, the superconscious mind level, perceiving the soul's awareness, perceiving its past and future lives, being able to change your your future by empowerment, and what people responded to, as lovely as they were, and was so appreciative. This is one of the reasons why I did it, was that they said, you know, doctor, I've never in my entire life ever watched the eleven o'clock news and talk and had somebody talk about the superconscious mind on the eleven o'clock news, and they just never got it before. I mean, you know, it just never never came, especially from a credible source. And therefore, that was one of the main effects people got. Even those that, of course, many of them had their experiences and came to see me. I'm still getting lots of referrals from that. But what what they said was that we really appreciate you having the guts to go to say that, having that aired, and being willing to take that stand, fearing, you know, knowing that of the potential response. The response was all positive. I mean, and I knew it would be, but the point was that I have a certain cosmic purpose or sub cycle in this life of education, and I do not believe in education by, by shall we say, by eggshellness. I believe in education by confrontation and by doing whatever has to be done.
 
-And the network was kind enough to they edited, of course, it down, but they they they they left the sound bites in and the key points. So it was a very nice response and very appreciated. Even people who didn't come to see me just called in. I had calls from all over the country. People said, you know, I I can't come to Los Angeles to see you, but you know, doctor, keep up the good work, and I'm really glad to hear what you did.
+And the network was kind enough to they edited, of course, it down, but they left the sound bites in and the key points. So it was a very nice response and very appreciated. Even people who didn't come to see me just called in. I had calls from all over the country. People said, you know, I I can't come to Los Angeles to see you, but you know, doctor, keep up the good work, and I'm really glad to hear what you did.
 
 [01:06:29] Art Bell:  
 Well, it's wonderful. All of this begs all kinds of questions to me about the nature of time itself. The nature of time. Is there anything you can say about that?
@@ -809,7 +809,7 @@ Well, it's not quite. You have more than one phone call, and I wouldn't like to 
 I'm being I'm being a little-
 
 [01:24:44] Bruce Goldberg:  
-I know, but but but your listeners out there, unfortunately, they've been brainwashed to think of it as in forms of that, and that's what I'm trying to clear up. It's really a very open place where whatever you're dying from, if you're suffering from a disease, illness, pain, you are totally free from. It's a very ethereal, beautiful, like a library in the sky, if you will.
+I know, but your listeners out there, unfortunately, they've been brainwashed to think of it as in forms of that, and that's what I'm trying to clear up. It's really a very open place where whatever you're dying from, if you're suffering from a disease, illness, pain, you are totally free from. It's a very ethereal, beautiful, like a library in the sky, if you will.
 
 So, but the communication, you'll find that these communications that people receive from these spirits, if you will, or poltergeists, are really quite positive and very beautiful. They're not like desperate.
 
@@ -872,7 +872,7 @@ What happened during that that time that you were out? Now,
 Very much like what you speak of, I my experience was of a feeling of a cylinder of a color of a green blue. Into I went. I don't know. I was there in in an experience of multiples of the same kind of cylinders, with an obvious significant soul partner next to me, but not every one had that.
 
 [01:29:16] Bruce Goldberg:  
-You see, now what you were doing then? Let me just interrupt you. This is beautiful because you see, everybody's experience is is is personalized to whatever you expect. If you expect a cylinder, you get a cylinder. But what these cylinders represent are the parallel frequencies of your future options. You see?
+You see, now what you were doing then? Let me just interrupt you. This is beautiful because you see, everybody's experience is personalized to whatever you expect. If you expect a cylinder, you get a cylinder. But what these cylinders represent are the parallel frequencies of your future options. You see?
 
 [01:29:29] Caller 4:  
 Yeah, well, that's the time thing. See, I I was aware of all things being forward and backwards was all the same. Time was time. Right. I mean, kind of like in the song "Amazing Grace." When you live ten thousand years, you have as many days as when you first began. Right. Right. That was a very overwhelming feeling.
@@ -991,7 +991,7 @@ Well, that that's what you but that that's what you're describing. What you're d
 Yeah, I did hear that.
 
 [01:36:38] Bruce Goldberg:  
-Well, that because he was describing the more exotic one. His was more visual with the lights and things like that. But basically, the feeling of a freedom of the physical body, a disorientation, a feeling of peace and serenity, a feeling of loving energy around you. This is what an out-of-body experience is is is characterized by. See, a near-death experience is only one kind of out-of-body experience.
+Well, that because he was describing the more exotic one. His was more visual with the lights and things like that. But basically, the feeling of a freedom of the physical body, a disorientation, a feeling of peace and serenity, a feeling of loving energy around you. This is what an out-of-body experience is characterized by. See, a near-death experience is only one kind of out-of-body experience.
 
 [01:37:00] Art Bell:  
 All right, listen. Thank you very much, doctor. I want to ask you. You know, I asked him at the time, did it scare you? And you know, there are people who have been scared to death. I mean, if you've got a heart condition or something, and suddenly, like that man who called, your head pops into another dimension. It seems to me it could almost scare you to death.
@@ -1332,13 +1332,13 @@ Could memories of a past life be just memories of a progenitor or ancestor that 
 [01:55:06] Bruce Goldberg:  
 Or suggestibility? It's a very good question, and I hear it a lot. We call that the genetic lineage theory. But let me tell you the problem here.
 
-The problem with the genetic lineage theory is that number one, Ivy, who is Grace, who was Grace Doze in a past life, and this was documented by CBS, was was was not in any way related genetically to Grace Doze. In fact, about less than one half of one percent of any of the regression I've ever done has anybody ever stayed in the same family, but more importantly, from my undergraduate background in biochemistry, the the chromosome or DNA dies or is becomes dust when the physical body- There's no way the DNA can reincarnate because it actually it's like having a cell die. This is actually deoxyribonucleic acid, but it's actually it's impossible for the chromosomes to survive death.
+The problem with the genetic lineage theory is that number one, Ivy, who is Grace, who was Grace Doze in a past life, and this was documented by CBS, was not in any way related genetically to Grace Doze. In fact, about less than one half of one percent of any of the regression I've ever done has anybody ever stayed in the same family, but more importantly, from my undergraduate background in biochemistry, the the chromosome or DNA dies or is becomes dust when the physical body- There's no way the DNA can reincarnate because it actually it's like having a cell die. This is actually deoxyribonucleic acid, but it's actually it's impossible for the chromosomes to survive death.
 
 [01:55:54] Art Bell:  
 Well, but but in a way it does, though. I mean the DNA is the messenger, but the message survives.
 
 [01:56:00] Bruce Goldberg:  
-What the message is really what surviving though is the energy. See that's where the soul comes in. The soul is like the DNA, only the soul isn't DNA. The soul is electromagnetic radiation. Again, unless you're hung up on the term DNA, it's not it's not DNA. It's the soul's energy that survives, that carries the messages message as does the DNA in the physical body when when when when when you go through fertilization and and recreation of a species.
+What the message is really what surviving though is the energy. See that's where the soul comes in. The soul is like the DNA, only the soul isn't DNA. The soul is electromagnetic radiation. Again, unless you're hung up on the term DNA, it's not it's not DNA. It's the soul's energy that survives, that carries the messages message as does the DNA in the physical body when you go through fertilization and and recreation of a species.
 
 But to understand almost all of the regressions that I've ever done, I mean 99.5% have been of people of different family lines, which would destroy completely the concept of any genetics. I see. Okay.
 
@@ -1363,7 +1363,7 @@ It's simply an issue that has been based upon society's mentality. Religion has 
 It might be interesting, though, to ask: Is abortion then, Doctor, just sort of another karmic another karmic trail, I guess. It's a good question.
 
 [01:57:47] Bruce Goldberg:  
-It's actually a karmic choice. If you- let's say that you're about to reincarnate, you've already chosen a body, but now, of course, you would know this in the higher planes. Which is why, which is why it's a little bit of a moot argument. But let's say that, for example, that you you you chose a body and your mother decided to have an abortion three or four months into into into term.
+It's actually a karmic choice. If you- let's say that you're about to reincarnate, you've already chosen a body, but now, of course, you would know this in the higher planes. Which is why, which is why it's a little bit of a moot argument. But let's say that, for example, that you chose a body and your mother decided to have an abortion three or four months into into into term.
 
 [01:58:06] Art Bell:  
 It's kind of a karmic crap out, really.
