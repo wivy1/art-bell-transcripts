@@ -545,7 +545,7 @@ Okay. Well, maybe that's it, and maybe somebody got made a deal. You know, one o
 Want to time travel? Go back to past shows on Streamlink. Sign up online at `coasttocoastam.com`. To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222 to talk with Art Bell from east of the Rockies. Call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:44:02] Art Bell:  
-For all these years of doing this program, I've heard these rumors approaching the giant myth category about Cleve Backster and his work, and I've seen and talked to people who have recited some of Cleve Backster's work, but tonight here is Cleve Backster. Cleve Backster is the founder of the Backster Research Foundation, and currently teaches at the Backster School of Lie Detection. He's also on the teaching faculty at California Institute for Human Science and serves on the advisory board at the Institute of HeartMath. Cleve is an international speaker on the subject of biocommunication. Has been a professional observer of human psycho psychological tracings since 1948. Long, long time since 1966. Cleve has conducted extensive research related to observed electrical responses in plant life, and at a cellular level in other living organisms. His research into what he has called-or has been called-the Backster effect has attracted worldwide attention. And as I mentioned, has been sort of recited here. Sometimes I thought almost as myth the work Cleve Backster has done. In a moment, from the man himself. As promised, here he is, Cleve Backster. Cleve, welcome to the program.
+For all these years of doing this program, I've heard these rumors approaching the giant myth category about Cleve Backster and his work, and I've seen and talked to people who have recited some of Cleve Backster's work, but tonight here is Cleve Backster. Cleve Backster is the founder of the Backster Research Foundation, and currently teaches at the Backster School of Lie Detection. He's also on the teaching faculty at California Institute for Human Science and serves on the advisory board at the Institute of HeartMath. Cleve is an international speaker on the subject of biocommunication. Has been a professional observer of human psycho-physiological tracings since 1948. Long, long time. Since 1966, Cleve has conducted extensive research related to observed electrical responses in plant life, and at a cellular level in other living organisms. His research into what he has called-or has been called-the Backster effect has attracted worldwide attention. And as I mentioned, has been sort of recited here. Sometimes I thought almost as myth the work Cleve Backster has done. In a moment, from the man himself. As promised, here he is, Cleve Backster. Cleve, welcome to the program.
 
 [00:45:46] Cleve Backster:  
 Thank you very much.
@@ -986,7 +986,7 @@ Well, I don't know beyond the very idea of just the pure scientific aspect of it
 Oh, so that's fascinating.
 
 [01:11:38] Cleve Backster:  
-Yeah, and here, you know, back in my counterintelligence course days in the Central Intelligence Agency, my big chase around the world practically was to find out what spooky secret interrogation method the Russians were using. I had a team that could go anywhere to study this.
+Yeah, and here, you know, back in my Counter-Intelligence Corps days in the Central Intelligence Agency, my big chase around the world practically was to find out what spooky secret interrogation method the Russians were using. I had a team that could go anywhere to study this.
 
 [01:11:54] Art Bell:  
 Right,
@@ -1973,7 +1973,7 @@ Oh yeah, of course.
 And the men sort of sneak out at night and talk to their tomatoes and so forth to make them grow better than the neighbors' tomatoes. So I just heard hundreds of anecdotal stuff that come from these people.
 
 [02:18:19] Art Bell:  
-I wonder how many men secretly go out and talk to their-
+I wonder how many men secretly go out and talk to their tomatoes?
 
 [02:18:23] Cleve Backster:  
 Yeah, sometimes they don't admit it. You know, it's interesting that the years that I've been doing this research, I have scientists come up all the time and say, "You know, the work you did back in the you know the '60s and early '70s back in New York really changed their lives." And of course, it isn't automatic that they're going to feel that they can travel with this information because it could hurt them. In other words, on grant requests and so forth, if they sounded like they're a little too far out. But how it affected them personally are the stories that I get from.
@@ -2144,7 +2144,7 @@ Well, you can get it from `Amazon.com` and also from the website `PrimaryPercept
 But the name of the book is Primary Perception, and so a lot of people are going to be hunting for that.
 
 [02:25:58] Cleve Backster:  
-And this is my one and only book. I've had a lot of stuff written about my.
+And this is my one and only book. I've had a lot of stuff written about my book.
 
 [02:26:01] Art Bell:  
 What finally drove you to writing it?
@@ -2495,7 +2495,7 @@ Right. Okay. I'll recognize that, and I would be very anxious to communicate fur
 Well, we do a paranormal company, and I would love to play with this myself. So that's
 
 [02:46:33] Art Bell:  
-One hundred EEG machines. Copy me on that email too.
+100 EEG machines. Copy me on that email too.
 
 [02:46:38] Cleve Backster:  
 Well, I'll tell you, I think we could get rid of those in a hurry for you.
