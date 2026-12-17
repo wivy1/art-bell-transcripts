@@ -174,11 +174,8 @@ I, gosh, I almost forgot what I wanted to talk to you about. Uh huh. First thing
 [00:24:58] Art Bell:  
 Maybe he means adrenaline. When that sucker starts to get big, boy, she'll be flowing.
 
-[00:25:03] Unknown Speaker 1:  
-No,
-
 [00:25:03] Caller 4 (Brett):  
-I, no, I really don't think that's what he means.
+No, I, no, I really don't think that's what he means.
 
 [00:25:07] Art Bell:  
 Okay.
@@ -201,7 +198,7 @@ One subject I don't even want to touch.
 [00:25:20] Art Bell:  
 Okay.
 
-[00:25:22] Unknown Speaker 2:  
+[00:25:22] Unknown Speaker 1:  
 Okay.
 
 [00:25:23] Caller 4 (Brett):  
@@ -271,10 +268,7 @@ I'm in fine shape. I got creeks on both sides. It's about a foot, about two and 
 I know.
 
 [00:28:00] Caller 5 (Waldron):  
-It's a hundred-year flood and then some,
-
-[00:28:02] Unknown Speaker 3:  
-Huh?
+It's a hundred-year flood and then some, huh?
 
 [00:28:02] Art Bell:  
 All right, sir. Thank you. A hundred, yeah, and then some. I think that's what it is. I too have heard this. The countdown going on on 940. Well, I think it's probably a publicity stunt and a good one, because it gets everybody saying, " What's that? 940? It's 940 on that. What is that?" all you hear is a countdown. Well, it's a good idea, but that's just my guess. They're counting down to a new format, or something considerably more spectacular. Consider if that is what they're doing-a publicity stunt. And then at the end of their countdown, something really horrible happens, like a gigantic California earthquake, right at the very end of their countdown. How would they ever, ever, ever explain that? Wonder if they thought of that possibility. First-time caller line, you're on the air.
@@ -894,12 +888,6 @@ Oh, I don't know the answer honestly on that count. Well,
 [01:00:28] Art Bell:  
 All right, but that-that-that is what we're trying to find out. I appreciate your call and your stab at it. And insofar as you said what you said, I'm sure you're correct. We'll be right back.
 
-[01:01:02] Unknown Speaker 4:  
-My way? I said no one could take your place. And
-
-[01:01:08] Unknown Speaker 5:  
-If you get hurt.
-
 [01:02:10] Art Bell:  
 Two interesting faxes here. One saying they finally have determined the frequency of the transmission from Hail Mary, accompanying Hale-Bopp, and the frequency is 940 on the AM band. Wonder what that could mean. Ah well. Discard these until we can find out what they really mean. And and that particularly is being heard most strongly in the Central California area. But I'm sure it means nothing. And this, Art, the only reason for college football, especially the bowl games, is to figure out which individuals are going to end up in the NFL. It's a great preview of upcoming stars in the NFL. It's fun to try and guess who's going to make the next step to the next level. Okay. And east of the Rockies, you're on the air. Good morning.
 
@@ -1032,7 +1020,7 @@ You, you can try.
 [01:06:09] Caller 16:  
 And brilliance and good thinking here. Is there any way that this man could be put in school and and maybe further educated? He said he had gone two years, I think, to some college.
 
-[01:06:26] Unknown Speaker 6:  
+[01:06:26] Unknown Speaker 2:  
 Yeah,
 
 [01:06:26] Caller 16:  
@@ -1419,23 +1407,17 @@ Hey, have you checked your email lately? I sent you. I sent you an email about t
 [01:18:01] Art Bell:  
 No, not that recently.
 
-[01:18:02] Unknown Speaker 7:  
-Okay,
-
-[01:18:03] Caller 22:  
-It's on Barry McCaffrey's position that he said about the new marijuana laws for medicinal marijuana in Arizona and
-
-[01:18:11] Caller 22:  
-California.
+[01:18:02] Caller 22:  
+Okay, it's on Barry McCaffrey's position that he said about the new marijuana laws for medicinal marijuana in Arizona and California.
 
 [01:18:12] Art Bell:  
-Yes,
+Yes, yes, yes, yes.
 
 [01:18:12] Caller 22:  
-Yes, yes, yes. Yeah, he said that the voters were asleep at the switch, that they didn't know what they were voting.
+Yeah, he said that the voters were asleep at the switch, that they didn't know what they were voting for.
 
 [01:18:20] Art Bell:  
-What an arrogant!
+What an arrogant bunch of-
 
 [01:18:21] Caller 22:  
 Can you believe that?
@@ -1731,7 +1713,7 @@ I love you so much. I really do.
 [01:28:01] Art Bell:  
 All right, my dear. Thank you very much for the call and hang loose in Redding. Ah.
 
-[01:28:10] Unknown Speaker 8:  
+[01:28:10] Unknown Speaker 3:  
 Ah.
 
 [01:28:11] Art Bell:  
@@ -1800,17 +1782,11 @@ It shows the wings go in an oval direction.
 [01:29:33] Art Bell:  
 Right.
 
-[01:29:33] Unknown Speaker 9:  
-Okay.
+[01:29:33] Caller 26 (Tony):  
+Okay. The these are oval gyros. They throw the weight in a instead of centralizing the weight in all equally different directions, it throws it in one direction, and thereby it it can counter gravity.
 
-[01:29:34] Caller 26 (Tony):  
-The these are oval gyros. They throw the weight in a instead of centralizing the weight in all equally different directions, it throws it in one direction, and thereby it it can counter gravity.
-
-[01:29:53] Art Bell:  
-Well,
-
-[01:29:54] Caller 26 (Tony):  
-It's the most inexpensive anti gravity.
+[01:29:53] Caller 26 (Tony):  
+Well, it's the most inexpensive anti gravity.
 
 [01:29:58] Art Bell:  
 Well, yeah, but I mean, what are its uses? I mean, for example, could you put it in my Geo Metro?
@@ -2409,14 +2385,14 @@ Her? Oh yes.
 [01:49:11] Caller 35 (David):  
 And oh, she sounds great.
 
-[01:49:13] Unknown Speaker 10:  
-Huh.
+[01:49:13] Art Bell:  
+Uh-huh.
 
 [01:49:14] Caller 35 (David):  
-I hope she. I mean, I
+I hope she. I mean,
 
 [01:49:15] Art Bell:  
-Asked her if I could put it on the web page. She said no.
+I asked her if I could put it on the web page. She said no.
 
 [01:49:17] Caller 35 (David):  
 She looks as good as she sounds.
@@ -2448,11 +2424,8 @@ Yes, I'm calling about a. Last night, I was. I heard you from talking to Madman 
 [01:50:18] Art Bell:  
 Madman Marcum, yes.
 
-[01:50:20] Unknown Speaker 11:  
-Yes,
-
 [01:50:20] Caller 36:  
-And I heard you mention the Philadelphia project. Yes. I was wondering if you could talk a little more about that. And I didn't know. I never heard about that.
+Yes, and I heard you mention the Philadelphia project. Yes. I was wondering if you could talk a little more about that. And I didn't know. I never heard about that.
 
 [01:50:35] Art Bell:  
 All right. I'll tell you what you do. Go out to your local video store tomorrow and rent a movie called The Philadelphia Experiment.
@@ -2461,15 +2434,19 @@ All right. I'll tell you what you do. Go out to your local video store tomorrow 
 Okay.
 
 [01:50:45] Art Bell:  
-All right. Okay. And then call me back.
+All right.
 
-[01:50:48] Unknown Speaker 12:  
+[01:50:46] Caller 36:  
+Okay.
+
+[01:50:46] Art Bell:  
+And then call me back.
+
+[01:50:48] Caller 36:  
 Okay.
 
 [01:50:48] Art Bell:  
-All
-
-Right. Thank you. And have a good morning, first time caller line. You're on the air.
+All right. Thank you. And have a good morning. First time caller line, you're on the air.
 
 [01:50:52] Caller 37:  
 Hey, how you doing?
@@ -2669,11 +2646,8 @@ Why is that?
 [01:53:32] Art Bell:  
 Hell, I don't know. Oh. Guess people getting sick of California. I guess I don't know.
 
-[01:53:36] Unknown Speaker 13:  
-Yeah,
-
-[01:53:37] Caller 38 (Wayne):  
-I can kind of see where they that come from.
+[01:53:36] Caller 38 (Wayne):  
+Yeah, I can kind of see where they that come from.
 
 [01:53:39] Art Bell:  
 Low taxes.
@@ -2849,14 +2823,11 @@ Well, best of luck to you. We hope you do it.
 [01:56:35] Art Bell:  
 All right, my friend.
 
-[01:56:36] Unknown Speaker 14:  
-Okay,
-
 [01:56:36] Caller 39 (Tim):  
-Art. Have
+Okay, Art. Have a good night.
 
 [01:56:37] Art Bell:  
-A good night. Thank you. Okay, let's see. East of the Rockies, you're on the air. Hi. Hello.
+Thank you. Okay, let's see. East of the Rockies, you're on the air. Hi. Hello.
 
 [01:56:45] Caller 40 (John):  
 This Art Bell.
@@ -2915,7 +2886,7 @@ Now. And that's what? What do you think? You know, I I've thought this to be one
 [01:58:27] Caller 40 (John):  
 Well, I was thinking, What they ought to do, if the vote is no confidence, the state of Arizona should, like, enact a law, I guess, to say that any law enforcement authority at the federal level that they would not recognize that individual's authority to arrest or detain citizens of Arizona.
 
-[01:58:52] Unknown Speaker 15:  
+[01:58:52] Unknown Speaker 4:  
 Huh.
 
 [01:58:53] Caller 40 (John):  
@@ -3029,10 +3000,7 @@ Robert,
 Yes.
 
 [02:02:55] Caller 33 (Robert):  
-Getting
-
-[02:02:56] Caller 33 (Robert):  
-Disconnected from you. This is about the the static electricity.
+Getting disconnected from you. This is about the the static electricity.
 
 [02:03:02] Art Bell:  
 Oh yes, what happened?
@@ -3055,7 +3023,7 @@ No,
 [02:03:15] Art Bell:  
 No,
 
-[02:03:16] Unknown Speaker 16:  
+[02:03:16] Unknown Speaker 5:  
 No, no, no.
 
 [02:03:16] Caller 33 (Robert):  
@@ -3334,7 +3302,7 @@ Thank you, Art.
 [02:13:44] Art Bell:  
 Take care. Well, looks like we may have crashed this room. It says error 444. Network connection closed. Disconnected. Network connection closed.
 
-[02:13:55] Unknown Speaker 17:  
+[02:13:55] Unknown Speaker 6:  
 Ha ha ha ha ha ha ha ha.
 
 [02:14:00] Art Bell:  
@@ -3736,7 +3704,7 @@ You've heard it before.
 [02:23:05] Caller 46:  
 Yes. It was a couple years ago. A friend of mine and I were driving around, and we heard it all of a sudden broadcast on the air, and we were we were freaked out by it, and it's you know it counts down.
 
-[02:23:19] Unknown Speaker 18:  
+[02:23:19] Unknown Speaker 7:  
 Yep.
 
 [02:23:20] Caller 46:  
@@ -3913,7 +3881,7 @@ Hi, Chris.
 [02:31:52] Caller 49 (Chris):  
 And there was the guy who called earlier about the dreams.
 
-[02:31:56] Unknown Speaker 19:  
+[02:31:56] Unknown Speaker 8:  
 Yes.
 
 [02:31:57] Caller 49 (Chris):  
@@ -3994,7 +3962,7 @@ Right.
 [02:34:11] Caller 50 (John):  
 And she was supposed to come in July fourth, and I was kind of paranoid about it.
 
-[02:34:16] Unknown Speaker 20:  
+[02:34:16] Unknown Speaker 9:  
 Ah.
 
 [02:34:17] Caller 50 (John):  
@@ -4024,13 +3992,13 @@ You know what? Now I'm beginning to remember. I yes, I remember the seismologist
 [02:35:54] Caller 51:  
 Hey, Art. Three quick points, if I may, with more ultraviolet and X-rays reaching the upper atmosphere due to the thinning ozone layer.
 
-[02:36:04] Unknown Speaker 21:  
+[02:36:04] Unknown Speaker 10:  
 Yes.
 
 [02:36:05] Caller 51:  
 I think we can expect more meteor meteorological commotions as the ocean water heats up and and the air rises and more cold air comes in, bringing rain and snow, as we're getting here in the winter. But the approach of not only rogue comets and asteroids, of which it's estimated there are over 30 trillion throughout the Milky Way,
 
-[02:36:28] Unknown Speaker 22:  
+[02:36:28] Unknown Speaker 11:  
 Yep,
 
 [02:36:28] Caller 51:  
