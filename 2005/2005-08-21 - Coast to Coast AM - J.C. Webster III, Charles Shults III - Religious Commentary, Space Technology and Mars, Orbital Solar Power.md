@@ -930,7 +930,7 @@ What country are you calling from?
 Are poodles demonic?
 
 [00:31:44] Art Bell:  
-Yeah, he just simply wants to know poodles are demonic like cats, J.C.?
+Yeah, he just simply wants to know if poodles are demonic like cats, J.C.?
 
 [00:31:48] J.C. Webster III:  
 Poodles? Yes, they are because they're French.
@@ -1340,7 +1340,7 @@ That's just the tip of the iceberg, you know.
 Well, yes, and of course the next question is about a Kagan kind of scenario. Is it reasonable? Is it economically feasible to put a spacecraft in orbit to collect sunlight and then microwave it back to Earth? The safety part of it we'll put off for a moment. Is it technically and economically feasible?
 
 [00:49:03] Charles Shults III:  
-Absolutely, yes, it is. In fact, you know, I had talked to about Gene Meyers and his efforts to put a system up for his launch system and how we were cooperating about orbital power stations.
+Absolutely, yes, it is. In fact, you know, I had talked to you about Gene Meyers and his efforts to put a system up for his launch system and how we were cooperating about orbital power stations.
 
 [00:49:15] Art Bell:  
 Yes.
@@ -1706,7 +1706,7 @@ It's just been such an interesting place, and there were so many things I learne
 All right. Skipping to the chase, you know, you have looked at Mars really hard. What would be the headline that you would write about what you found on Mars?
 
 [01:06:23] Charles Shults III:  
-That Mars is a fossil planet, and life was common throughout both Mars and Earth at the same times. And not only that, but we now know where the water is, and that's the big thing right now.
+That Mars is a fossil planet, and life was common throughout both Mars and Earth at the same times. And not only that, but not only that, we now know where the water is, and that's the big thing right now.
 
 [01:06:37] Art Bell:  
 Why is there water at all on Mars?
@@ -1724,7 +1724,7 @@ Indeed, it looks as if the whole planet were covered by water at some point.
 The whole planet.
 
 [01:07:19] Charles Shults III:  
-It must have undergone ice ages as well as our world, and so at this point, the areas that the two rovers are looking at presently, Gusev Crater and Meridiani, were both estimated to be at least a meter deep in water. They're about the same elevation, and Mars doesn't have its continents moving around. There's no tectonic activity, so we know the altitudes of those areas must have remained constant for many millions of years, possibly billions. So, the sedimentary rocks, and they have admitted they are sedimentary rocks, were formed by water. So minerals were being eroded in the weather and deposited in this water. And now, as you look at those areas, you see all of these huge polygons, and all these spirals. The water was lost because of its weaker gravity and thin atmosphere. But there's still water underground, and there's still water.
+It must have undergone ice ages as well as our world, and so at this point, the areas that the two rovers are looking at presently, Gusev Crater and Meridiani Planum, were both estimated to be at least a meter deep in water. They're about the same elevation, and Mars doesn't have its continents moving around. There's no tectonic activity, so we know the altitudes of those areas must have remained constant for many millions of years, possibly billions. So, the sedimentary rocks, and they have admitted they are sedimentary rocks, were formed by water. So minerals were being eroded in the weather and deposited in this water. And now, as you look at those areas, you see all of these huge polygons, and all these spirals. The water was lost because of its weaker gravity and thin atmosphere. But there's still water underground, and there's still water.
 
 [01:08:10] Art Bell:  
 But wait, if there was at once water on Mars, then something must have changed. You said its gravity, its atmosphere. At one time they were sufficient to hold the water. So what happened?
@@ -1952,7 +1952,7 @@ We seem to do a lot of planning and generate tons of paper, but get very little 
 Uh huh. Well, if there was really a good reason other than to beat the other guy to get to the moon, it seems to me we'd be going.
 
 [01:19:02] Charles Shults III:  
-Well, and you know, it all is going to depend on when we if we start building power stations. The moon would be the best place for materials because it would be things we wouldn't have to launch from Earth. It's economically feasible right now to make most of the power station in the form of mirrors and generators and heat exchangers from lunar materials, than to ship it up from the planet.
+Well, and you know, it all is going to depend on when we if we start building power stations. The moon would be the best place for the materials because it would be things we wouldn't have to launch from Earth. It's economically feasible right now to make most of the power station in the form of mirrors and generators and heat exchangers from lunar materials, than to ship it up from the planet.
 
 [01:19:22] Art Bell:  
 Well, let's talk about NASA a little bit, shall we? I'd be quite interested, I think, in your perspective now on NASA, I know that you began as something of an innocent with NASA. Certainly, with some of the discoveries that you've made on Mars, and I'm sure that you've had some discussions and interaction with NASA. And I wonder how you feel about NASA now as an agency.
@@ -2099,7 +2099,7 @@ And what spread spectrum, folks means that a frequency is hopping around at what
 Well, it could. And Fourier analysis, which is a special type of mathematical analysis dealing with frequencies and time and energy, might be able to tell us whether or not this is the case, but understand that they're only looking at a very narrow band of frequencies, and not at these other signals. But we've got a disadvantage as well. Our environment around us is very very noisy, so it would be next to impossible to sort out what was being generated by our machinery and technology versus what was actually coming from space.
 
 [01:28:51] Art Bell:  
-Well, it would be nice to know somebody's going to go to work on that because it sounds so logical. I'm going to have to give that one some serious thought. Have you been contacted at all, Sir Charles, by anybody within the government? Forget NASA for a moment, but any other area of the government.
+Well, it would be nice to know somebody who's going to go to work on that because it sounds so logical. I'm going to have to give that one some serious thought. Have you been contacted at all, Sir Charles, by anybody within the government? Forget NASA for a moment, but any other area of the government.
 
 [01:29:10] Charles Shults III:  
 Well, it's good you ask that. I have not been directly connected, but my website, as you know, most websites do record the types of visitors and how often.
@@ -2204,7 +2204,7 @@ Well, it could. It really depends on the type of organism. They've discovered a 
 I'm very, I'm so curious, Sir Charles. What do you think all these agencies really want? I mean, they're working. These agencies have, you know, the same NASA photographs available to them. Presumably they know all this stuff already. What's why?
 
 [01:33:51] Charles Shults III:  
-I think that it's in the presentation of the data. You know, the fact is, a lot of the stuff is very difficult for people to spot without looking through masses of data. And on my site, well, we spend a great deal of time finding the most obvious fossils and presenting them and the information about them in a very concise manner. And you can find everything right there. If you go to the NASA site, all the information is there, but you can't find it. Think about an encyclopedia and the index required for it. It's the same way.
+I think that it's in the presentation of the data. You know, the fact is, a lot of the stuff is very difficult for people to spot without looking through masses of data. And on my site, well, we spend a great deal of time finding the most obvious fossils and presenting them and the information about them in a very concise manner. And you can find everything right there. If you go to the NASA site, all of the information is there, but you can't find it. Think about an encyclopedia and the index required for it. It's the same way.
 
 [01:34:20] Art Bell:  
 Do you? Of course, there's probably no way for you to know the level of the people that are coming in. But of course, we have a lot of government workers, and a lot of them do work for different agencies. You don't have any way of knowing how high up the food chain it's been going, do you?
@@ -2294,7 +2294,7 @@ I don't know if it was rain, but I do know that there are active geysers. It may
 Okay. All right. Why should we be interested in Mars again? What possible reason could we have for going to Mars, expensive as it would be? What would we gain?
 
 [01:38:56] Charles Shults III:  
-Well, for one thing, there is a great deal of material available on Mars in forms of metals and chemicals and minerals that we cannot easily get to in those quantities on the Earth. So industrial development and living space would be very easy to manufacture on Mars using the available materials. Another is it provides a whole biological laboratory for us to study the development of life. And this is a very important question: where do we come from? Who are we? Where are we going? You know, what is life and the universe like? And how common is it? We can discover a lot of that just from looking at Mars. And of course, the climate issue, as we discussed earlier, the global warming points. So there are many things we can learn from Mars. And anytime you have a place where people can go, if it's possible for them to live there, they'll make a frontier of it and they'll move there. This is to be expected. People will be going, and there's some support from the government, actually, in a small form. In a recent discussion between Mike Griffin, the new chief administrator of NASA, and Gene Meyers,
+Well, for one thing, there is a great deal of material available on Mars in the forms of metals and chemicals and minerals that we cannot easily get to in those quantities on the Earth. So industrial development and living space would be very easy to manufacture on Mars using the available materials. Another is it provides a whole biological laboratory for us to study the development of life. And this is a very important question: where do we come from? Who are we? Where are we going? You know, what is life and the universe like? And how common is it? We can discover a lot of that just from looking at Mars. And of course, the climate issue, as we discussed earlier, the global warming points. So there are many things we can learn from Mars. And anytime you have a place where people can go, if it's possible for them to live there, they'll make a frontier of it and they'll move there. This is to be expected. People will be going, and there's some support from the government, actually, in a small form. In a recent discussion between Mike Griffin, the new chief administrator of NASA, and Gene Meyers,
 
 [01:39:56] Art Bell:  
 Yes.
@@ -2849,7 +2849,7 @@ Well -
 It only moves 190 kilometers per hour.
 
 [02:12:19] Art Bell:  
-That would require a little provisioning on the way, a couple Hershey bars or something.
+That would require a little provisioning on the way, a couple of Hershey bars or something.
 
 [02:12:24] Charles Shults III:  
 It'd be like a cruise.
@@ -3020,7 +3020,7 @@ Edna, if you're still listening, J.C. is a madman. Make a run for it while you c
 All right, thank you. Yes, we're well aware of that. First-time caller line, you're on the air with Sir Charles. Hello.
 
 [02:24:55] Caller 18:  
-Hello. I'd like to start this brief conversation here by saying everyone across the planet has heard the common saying of "Think globally, act locally." Well, I just wanted to say that I believe it's time. I also have a question, but I believe it's time for us to start saying "Think universally, act globally," and it's time for us to step up. And one thing that has been the common thread in all the things that Charles talks about is the centralization of everything that has to do with energy. So we're not able to provide for ourselves. And my question for you, Sir Charles, is: I believe decentralization would help people to be able to contribute and act globally or locally or however you want to say it. But a question is: there's devices. I just like to hear your comment and tell me that this is not possible. If you take a regenerative solid oxide fuel cell that's taking hydrogen in, and is also regenerating some of that hydrogen back out as fuel, and then is outputting its heat, which is significant, to a Stirling engine device, which is a heat engine, which is capable of working on a free piston type system and turning the heat into energy, taking the energy from the solid oxide fuel cell, as well as taking the hydrogen that comes back out from the regenerative fuel cell, is it not possible that we have the technology right now, right here on Earth, to deploy to people just to make it commercially viable and available through just common plastics? And I also like to say.
+Hello. I'd like to start this brief conversation here by saying everyone across the planet has heard the common saying of "Think globally, act locally." Well, I just wanted to say that I believe it's time. I also have a question, but I believe it's time for us to start saying "Think universally, act globally," and it's time for us to step up. And one thing that has been the common thread in all the things that Sir Charles talks about is the centralization of everything that has to do with energy. So we're not able to provide for ourselves. And my question for you, Sir Charles, is: I believe decentralization would help people to be able to contribute and act globally or locally or however you want to say it. But a question is: there's devices. I just like to hear your comment and tell me that this is not possible. If you take a regenerative solid oxide fuel cell that's taking hydrogen in, and is also regenerating some of that hydrogen back out as fuel, and then is outputting its heat, which is significant, to a Stirling engine device, which is a heat engine, which is capable of working on a free piston type system and turning the heat into energy, taking the energy from the solid oxide fuel cell, as well as taking the hydrogen that comes back out from the regenerative fuel cell, is it not possible that we have the technology right now, right here on Earth, to deploy to people just to make it commercially viable and available through just common plastics? And I also like to say.
 
 [02:26:38] Art Bell:  
 Okay, hold on, sir. That's a lot to comment on. So hold right there, please. In other words, does this kind of system exist now? Could it be deployed? Could it be done? Are we just ignoring it? Are the oil companies burying it? What's the deal?
