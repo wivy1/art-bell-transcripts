@@ -790,16 +790,16 @@ Yes, sir.
 Okay, just allow me two short digressions. First, was your first syndicator the Business Radio Network, or were you actually on a few stations even before that?
 
 [00:55:44] Art Bell:  
-Oh, before that, sir. We began as a totally private concern, one radio station, then two, then three, and so forth. And then we went through a few different owners, and finally, now, of course, owned by Premier. But we began at ground zero.
+Oh, before that, sir. We began as a totally private concern. One radio station, then two, then three, and so forth. And then we went through a few different owners, and finally, now, of course, owned by Premiere. But we began at ground zero.
 
 [00:56:04] Caller 13 (Scott):  
 Okay, I've been listening to you since. Excuse me, I've been listening to you since about June of '86, and I think you were just on KDWN at that point.
 
 [00:56:10] Art Bell:  
-That may be about right. I think yes. There are very, very few radio programs like this one. Most radio programs, most all network radio programs, are launched by a network in the first place. You know, as Rush when he jumped into syndication, Dr. Laura, and I could go through just almost all of them. They're launched by networks. They may be picked up from one single station, but they're launched by networks. We created a network.
+That may be about right, I think. Yes. There are very, very few radio programs like this one. Most radio programs, most all network radio programs, are launched by a network in the first place. You know, as Rush when he jumped into syndication, Dr. Laura, and I could go through just almost all of them. They're launched by networks. They may be picked up from one single station, but they're launched by networks. We created a network.
 
 [00:56:43] Caller 13 (Scott):  
-Exactly. Yeah. I tell you, I have a copy of The Art of Talk signed copy from when it first came out, and I guess you're having an offer on that this weekend. And
+Exactly. Yeah. I tell you, I have a copy of *The Art of Talk*, signed copy from when it first came out, and I guess you're having an offer on that this weekend. And...
 
 [00:56:51] Art Bell:  
 Yeah, this is the end of the line on that too.
@@ -811,7 +811,7 @@ Yeah, and I'll tell you, the one thing I picked up from that book is the reason 
 I try to.
 
 [00:57:03] Caller 13 (Scott):  
-Yeah. Okay. And then I'm my question. I'm a high-ranking official in the Libertarian Party.
+Yeah. Okay. And then I'm... my question. I'm a high-ranking official in the Libertarian Party.
 
 [00:57:07] Art Bell:  
 Oh.
@@ -1312,7 +1312,7 @@ This is Mary in New Jersey.
 Yes, Mary.
 
 [01:16:53] Caller 19 (Mary):  
-I wanted to. I'm called to tell you about a book entitled "What the Animals Tell Me" by Sonya Fitzpatrick.
+I wanted to... I'm called to tell you about a book entitled *What the Animals Tell Me* by Sonya Fitzpatrick.
 
 [01:16:59] Art Bell:  
 Mary, I'm so sorry, dear. You're going to have to call another line because this is our special Area 51 line for tonight. So ring me up on any other line. We're holding that open for Area 51 workers and government workers wishing to blow the whistle. A wild card line. You are on the air. Hello.
