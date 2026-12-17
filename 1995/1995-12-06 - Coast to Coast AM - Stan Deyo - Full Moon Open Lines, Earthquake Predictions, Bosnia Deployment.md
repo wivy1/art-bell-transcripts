@@ -2167,16 +2167,16 @@ Yes.
 Well, it was about six forty here in the morning, and my husband, son, and myself went out, and it took about five to ten minutes out there, I guess.
 
 [02:27:17] Art Bell:  
-Oh, you mean did I? Oh, you mean did I go outside and see? No, no, I did not. Here
+Oh, you mean did I? Oh, you mean did I go outside and see? No, no, I did not.
 
 [02:27:21] Caller 33:  
-Came both of them. It
+Here came both of them. It
 
 [02:27:22] Art Bell:  
-Was no, but what I what I did see is the shuttle reentry, and it was absolutely awesome. Well,
+Was no, but what I what I did see is the shuttle reentry, and it was absolutely awesome.
 
 [02:27:27] Caller 33:  
-I just was going to say it was the most awesome wonder you can imagine, and they were in view, plain view, for probably forty five seconds.
+Well, I just was going to say it was the most awesome wonder you can imagine, and they were in view, plain view, for probably forty five seconds.
 
 [02:27:37] Art Bell:  
 Oh, no question about it. And following
