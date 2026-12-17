@@ -2255,7 +2255,7 @@ Yeah, I'm not responsible for what happens to you. Go.
 Okay. Here goes.
 
 [02:34:32] Art Bell:  
-Well, at the very least, she woke everybody up. He woke everybody up. For Richard C. Hoagland coming up next. Hey, listen, Mike. Thank you so very much for being on the program. It has been an absolute pleasure, and you obviously know as much as can be known about Bigfoot today. So, we'll have you back sometime. Just thanks for being here, buddy.
+Well, at the very least, she woke everybody up. He woke everybody up for Richard C. Hoagland coming up next. Hey, listen, Mike. Thank you so very much for being on the program. It has been an absolute pleasure, and you obviously know as much as can be known about Bigfoot today. So, we'll have you back sometime. Just thanks for being here, buddy.
 
 [02:34:53] Michael Rugg:  
 All right, very, very good to be here. Thank you, Art.
