@@ -930,7 +930,7 @@ But there's no way to tell if she was very feisty.
 [01:19:44] Art Bell:  
 Well, that's true, unless you could go back and get the opinion of somebody who knew her.
 
-[01:19:49] Unknown Speaker 6:  
+[01:19:49] Barbara McBeath:  
 Yes.
 
 [01:19:50] Art Bell:  
