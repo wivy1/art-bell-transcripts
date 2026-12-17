@@ -1276,10 +1276,10 @@ No, concepts are made for this kind of ability to communicate, Adair. So don't w
 Well, not really. Not really.
 
 [02:16:39] Adair Butchins:  
-No, because Penrose is another great mathematician. States that he believes in, he actually believes in the Big Bang. But the trouble is, nobody really knows what went on with the Big Bang. What we do have is a theory of inflation, which is also quite interesting, which can take us back to the steady state universe again. Now,
+No, because Penrose is another great mathematician. States that he believes in, he actually believes in the Big Bang. But the trouble is, nobody really knows what went on with the Big Bang. What we do have is a theory of inflation, which is also quite interesting, which can take us back to the steady state universe again.
 
 [02:17:09] Art Bell:  
-I thought it took us back to the Carter administration. Listen, I've got a lot of people that want to talk to you and ask questions, and so you know I've dominated you. Let me bring in a few callers and let's see what they ask you. All right. Okay. All right. Good. On the wild card line, you're on the air with Adair Butchins and Art Bell. Hello. Hello. Yes, sir. Hi.
+Now, I thought it took us back to the Carter administration. Listen, I've got a lot of people that want to talk to you and ask questions, and so you know I've dominated you. Let me bring in a few callers and let's see what they ask you. All right. Okay. All right. Good. On the wild card line, you're on the air with Adair Butchins and Art Bell. Hello. Hello. Yes, sir. Hi.
 
 [02:17:30] Adair Butchins:  
 Hi.
@@ -1309,7 +1309,7 @@ Yeah.
 At any rate, sir.
 
 [02:18:05] Caller 5 (Eric):  
-Worse than skip distance. Yeah,
+It's worse than skip distance.
 
 [02:18:07] Art Bell:  
 Yeah.
@@ -1542,7 +1542,7 @@ And that is faith, because we can't prove that the outside world is exactly as o
 [02:32:01] Art Bell:  
 Yeah, a lot of people have faith in science, perhaps misplaced. Wildcard line, you're on the air with Adair Butchins. Hello.
 
-[02:32:07] Caller 8:  
+[02:32:07] Adair Butchins:  
 Hello.
 
 [02:32:08] Art Bell:  
@@ -1597,7 +1597,7 @@ Well, that was Adair's analogy, folks, not mine. And he's across the sea, where 
 Oh, oh, great show, Art. I really appreciate it. Three quick questions for your guest, but first, I have an idea for a line tomorrow night. How about reserving a amateur astronomer line.
 
 [02:34:32] Unknown Speaker 1:  
-Ah, flatulence! I see it. It's coming. It's coming.
+Ah, Planet X! I see it. It's coming. It's coming.
 
 [02:34:35] Art Bell:  
 Maybe we'll see. Okay,
@@ -1609,7 +1609,7 @@ Three quick questions. If the Virgo supercluster, our supercluster, is 180 milli
 You know what, you better pause and take some of the answers here.
 
 [02:35:32] Caller 9:  
-One one more question.
+One more question.
 
 [02:35:33] Art Bell:  
 Nevertheless, sir, pause. Take some of the answers. Okay, Adair.
