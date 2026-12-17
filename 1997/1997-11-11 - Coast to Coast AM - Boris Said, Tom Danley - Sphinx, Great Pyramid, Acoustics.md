@@ -4,7 +4,7 @@
 **Guests:** Boris Said, Tom Danley  
 **Topics:** Sphinx, Great Pyramid, Acoustics  
 
-[00:00:02] KSTP Announcer:  
+[00:00:02] KSTP Announcer (recording):  
 Geography scholars, Minnesota is east of the Rockies, and you're listening to AM 1500 KSTP.
 
 [00:00:28] Art Bell:  
@@ -529,7 +529,7 @@ I think so. One of the questions that.
 [01:02:41] Art Bell:  
 All right, hold that thought, Tom. And I think everybody out there knows what I'm driving at, don't you? Can you imagine a computer or a CD that could take you exactly where you go when you go to the Now that would be quite a product, wouldn't it? He thinks commercially. I'm Art Bell. This is Coast to Coast AM.
 
-[01:03:09] KSTP Announcer:  
+[01:03:09] KSTP Announcer (recording):  
 The talk station, AM 1500, KSTP.
 
 [01:04:20] Ross Mitchell (recording):  
