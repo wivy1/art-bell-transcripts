@@ -305,7 +305,7 @@ Don't blame him.
 He wouldn't go back by himself, I should say, and he hadn't been back since that I know of.
 
 [00:36:25] Art Bell:  
-Don't blame.
+Don't blame him.
 
 [00:36:25] Ron Morehead:  
 Pretty frightening, very religious man. He didn't know where to put this with his religious structure because it just didn't fit in his paradigm.
@@ -488,7 +488,7 @@ Oh, I'm quite certain they're just from the evidence that we have. We have to as
 Do you have a like a measurement of the biggest? I don't want to say the biggest Bigfoot, but the average height of a Bigfoot is there any way to make a guess at that?
 
 [00:45:49] Ron Morehead:  
-There really isn't. Depends if they're a young one or not, or just I've I reason to believe there's some that are 12 foot tall.
+There really isn't. It depends if they're a young one or not, or just I've I reason to believe there's some that are 12 foot tall.
 
 [00:45:57] Art Bell:  
 Wow.
@@ -1486,7 +1486,7 @@ Right. Fire away.
 Some people talk about digital recording devices opposed to the older cassettes and stuff. Do you think that has any effect on what you're getting?
 
 [02:00:32] Ron Morehead:  
-Oh, I'm sure it would. I think the digital recorders are better. Cassettes is all we had during the 70s when these things were real close to us. I use a H2 Zoom N now, which very small, very lightweight. It'll record in omnidirectional on four or four different channels, and you can put lithium batteries in that with a large chip, and it'll last a long time. But that's.
+Oh, I'm sure it would. I think the digital recorders are better. Cassettes is all we had during the 70s when these things were real close to us. I use a H2 Zoom N now, which is very small, very lightweight. It'll record in omnidirectional on four or four different channels, and you can put lithium batteries in that with a large chip, and it'll last a long time. But that's.
 
 [02:00:58] Art Bell:  
 Oh, I have a question. There have been reports of people in the presence of Bigfoot with recorders like we're talking about right now, but with batteries dying. It happens.
@@ -1762,7 +1762,7 @@ All right, we're going to hold it there, Trish, because there's noise coming on 
 All right.
 
 [02:12:34] Ron Morehead:  
-Okay. They're omnivores. I'm quite sure. They like we do. They have the protein needs like we do. The hair, the scat, all that we turn into different facilities in the 70s, but at that time DNA wasn't up for grabs. If we had the same evidence now, we could probably get some DNA out of it. Their scat, defecation they leave is masticated, chewed, like I mean huge though, and they could tell you what it was eating at the time, but they couldn't tell you what it was.
+Okay. They're omnivores. I'm quite sure. They eat like we do. They have the protein needs like we do. The hair, the scat, all that we turn into different facilities in the 70s, but at that time DNA wasn't up for grabs. If we had the same evidence now, we could probably get some DNA out of it. Their scat, defecation they leave is masticated, chewed, like I mean huge though, and they could tell you what it was eating at the time, but they couldn't tell you what it was.
 
 [02:13:09] Art Bell:  
 All right, let's go to Delano, California, on the phone. Hi.
@@ -2192,7 +2192,7 @@ Nope. Stay tuned.
 That's just a perfect line for this show. Thank you very much. Thank you both.
 
 [02:37:19] Ron Morehead:  
-Thank you, Art. Our honor.
+Thank you, Art. It's our honor.
 
 [02:37:21] Scott Nelson:  
 Thank you, Art.
