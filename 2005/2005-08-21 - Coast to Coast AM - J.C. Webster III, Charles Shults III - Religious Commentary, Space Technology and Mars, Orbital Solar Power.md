@@ -75,7 +75,7 @@ I recall. I recall that we published on the website several years ago a couple o
 I was kind. You have the guts to put the new commandments on your website, and
 
 [00:12:31] Art Bell:  
-Yes,
+Yes.
 
 [00:12:32] J.C. Webster III:  
 And we are still getting pornography.
@@ -108,7 +108,7 @@ Because I'm not going to get into the details, but she seems to think that she w
 What in heaven's name could have brought her to a decision like that?
 
 [00:13:18] J.C. Webster III:  
-She,
+She -
 
 [00:13:18] Art Bell:  
 A warm, caring person like yourself.
@@ -126,13 +126,13 @@ And about the pornography, and I don't want people sending pornography to her an
 Boiling pits of sewage.
 
 [00:13:49] J.C. Webster III:  
-Boiling pits of sewage
+Boiling pits of sewage.
 
 [00:13:51] Art Bell:  
 At `yahoo.com`.
 
 [00:13:52] J.C. Webster III:  
-That's
+That's -
 
 [00:13:52] Art Bell:  
 Is that a real address? Are you putting us on?
@@ -339,7 +339,7 @@ That eating sound.
 No, I'm not. I don't have to do what you say.
 
 [00:19:15] Art Bell:  
-Come on,
+Come on.
 
 [00:19:18] J.C. Webster III:  
 Mr. Bell, you're trying to get me off my message.
@@ -387,7 +387,7 @@ You know, a lot of people are curious, J.C. What part of the country are you fro
 I am not going to disclose my secret location. Just God will reveal to those who are faithful to come calling to our new ground.
 
 [00:20:09] Art Bell:  
-Just the. Well, how can all these people come if they don't know where you are?
+Just the - well, how can all these people come if they don't know where you are?
 
 [00:20:14] J.C. Webster III:  
 God's going to tell him. He's going to speak to the hearts of the faithful.
@@ -399,7 +399,7 @@ Is that right?
 We are going to be relocating anyway to a new compound in Idaho.
 
 [00:20:41] Art Bell:  
-Cute little furry cats. They're beautiful. Look,
+Cute little furry cats. They're beautiful. Look -
 
 [00:20:44] J.C. Webster III:  
 Cats are demonic creatures, Mister Bell.
@@ -417,7 +417,7 @@ They are not.
 Yes, they are.
 
 [00:20:50] Art Bell:  
-They are the sweetest little fur balls you will ever want to meet.
+They are the sweetest little furballs you will ever want to meet.
 
 [00:20:53] J.C. Webster III:  
 They're evil.
@@ -483,7 +483,7 @@ And you don't join in on that. I take it.
 I hate homosexuals. Is that clear?
 
 [00:23:42] Art Bell:  
-All right, yeah, it's clear. First time caller line, you're on the air with J.C.
+All right, yeah, it's clear. First-time caller line, you're on the air with J.C.
 
 [00:23:45] Caller 1 (Adam):  
 Hello, it's me.
@@ -609,10 +609,10 @@ Wild card.
 God doesn't want them.
 
 [00:26:21] Art Bell:  
-Wild card line. You're on the air with J.C.
+Wildcard line. You're on the air with J.C.
 
 [00:26:24] Caller 2 (Tim):  
-Hey J.C. Oh, I'm sorry. Hey Art, it's Tim from L.A.
+Hey, J.C. Oh, I'm sorry. Hey, Art, it's Tim from L.A.
 
 [00:26:26] Art Bell:  
 Yes.
@@ -627,7 +627,7 @@ Okay. Hey J.C., I know you're for book burning, but does this include like burni
 Why would I burn the Bible? You're an idiot. You're an idiot. Shut up.
 
 [00:26:41] Caller 2 (Tim):  
-Oh, you shut up, you idiot. Hey Art,
+Oh, you shut up, you idiot. Hey, Art -
 
 [00:26:43] J.C. Webster III:  
 Just shut your mouth. Saying I would burn the Bible.
@@ -639,13 +639,13 @@ I know where.
 You're right. He couldn't spell global warming.
 
 [00:26:48] J.C. Webster III:  
-Less book learning, more book burning. I burn books by like
+Less book learning, more book burning. I burn books by, like -
 
 [00:26:53] Caller 2 (Tim):  
-I know where headquarters of
+I know where headquarters of -
 
 [00:26:56] J.C. Webster III:  
-Clive Baker and Stephen King.
+Clive Barker and Stephen King.
 
 [00:26:56] Art Bell:  
 Hold on, J.C. You know where J.C.'s what?
@@ -819,7 +819,7 @@ He is the devil's mouthpiece.
 I don't think. Oh, J.C. I think you need to get your head checked out.
 
 [00:29:41] J.C. Webster III:  
-I think you you're Canadian.
+I think you're Canadian.
 
 [00:29:42] Caller 4 (Jason):  
 I love cats.
@@ -831,7 +831,7 @@ A damn thing.
 You like?
 
 [00:29:45] Caller 4 (Jason):  
-I love cats. And
+I love cats. And -
 
 [00:29:47] J.C. Webster III:  
 Yeah, I bet you do.
@@ -843,13 +843,13 @@ Pardon me.
 I bet you do.
 
 [00:29:50] Caller 4 (Jason):  
-I do. They're a wonderful, wonderful creatures.
+I do. They're a - wonderful, wonderful creatures.
 
 [00:29:53] J.C. Webster III:  
 You degenerate Canadian. I don't like degenerate Canadians.
 
 [00:29:59] Caller 4 (Jason):  
-Anyway, I just wanted to call and say that J.C. There, you know, God doesn't come to those who uninvited. If you seek Him, He will come to you.
+Anyway, I just wanted to call and say that J.C. there, you know, God doesn't come to those who are uninvited. If you seek Him, He will come to you.
 
 [00:30:09] Art Bell:  
 You hear that, J.C.?
@@ -867,13 +867,13 @@ You are the devil's mouthpiece, Bell. No, listen to him. He's revealing his true
 You've heard this sound many times, haven't you?
 
 [00:30:33] J.C. Webster III:  
-Revealing his voice
+Revealing his voice.
 
 [00:30:34] Art Bell:  
 In your bed, J.C.
 
 [00:30:34] J.C. Webster III:  
-Better listen, good.
+Better listen good.
 
 [00:30:37] Art Bell:  
 You've heard this sound before, J.C. In your bed, late at night.
@@ -957,7 +957,7 @@ I was going to give you the truth. I told you this a couple years ago how he rec
 How he? How he? What?
 
 [00:32:14] J.C. Webster III:  
-He stole money from you,
+He stole money from you.
 
 [00:32:15] Art Bell:  
 J.C., George Noory?
@@ -972,7 +972,7 @@ Yeah, well, that's pretty good because George Noory's never been anywhere near m
 Baloney, Bell. I know you are all at the compound together.
 
 [00:32:34] Art Bell:  
-I really
+I really -
 
 [00:32:35] J.C. Webster III:  
 All at the compound together. Yes, don't try.
@@ -1044,7 +1044,7 @@ You know what? Grow up. Get back in your kitchen and get off the phone.
 Get off my back, little man.
 
 [00:33:47] J.C. Webster III:  
-Little man, who you calling? A little man.
+Little man, who you calling a little man?
 
 [00:33:49] Caller 6:  
 You. You're lucky I'm even calling you, little man.
@@ -1098,19 +1098,19 @@ Yeah, I mean this eating of them and then beating of them and eating of them.
 That's just the beginning of hell, Mr. Bell. He's gonna poke him with his pitchfork over and over again.
 
 [00:35:13] Art Bell:  
-Doesn't it bother you, J.C., that I bring on the average person here, and you're getting the same thing again and again. I mean, there is
+Doesn't it bother you, J.C., that I bring on the average person here, and you're getting the same thing again and again? I mean, there is -
 
 [00:35:19] J.C. Webster III:  
-Because you won't open the I agree with J.C. line, and you're keeping the people who agree with me off the air.
+Because you won't open the "I agree with J.C." line, and you're keeping the people who agree with me off the air.
 
 [00:35:24] Art Bell:  
 I well okay, let's open the I agree with J.C. line at 775-727-1222. Now I bet it doesn't even ring.
 
 [00:35:32] J.C. Webster III:  
-Oh, I bet it rings off the hook, Mister Bell. You may even have a thousand listeners.
+Oh, I bet it rings off the hook, Mister Bell. You may even have 1,000 listeners.
 
 [00:35:35] Art Bell:  
-First time caller line, you're on with J.C. Hello.
+First-time caller line, you're on with J.C. Hello.
 
 [00:35:39] Caller 8 (Nate):  
 Hi, this is Nate from Massachusetts.
@@ -1122,7 +1122,7 @@ Yes, Nate.
 Hi, I was wondering. I had a question for J.C. I know he's a ten star general.
 
 [00:35:46] Art Bell:  
-Yeah, well,
+Yeah, well -
 
 [00:35:47] J.C. Webster III:  
 Correct. That's correct.
@@ -1313,13 +1313,13 @@ Absolutely correct. Yes, David Kagan is he's kind of a friend of mine, and he wr
 Yes. Well, what I wanted to point out, and I think he wasn't truly aware of the amount of energy involved. If you have a piece of, let's say, a steak in the microwave, or a piece of meat in the microwave would be barbaric to do a steak, but let's say some piece of meat, you generally get an energy level of about five watts per square centimeter cooking the meat, there is a thin piece of perforated metal stuck in the glass window of your microwave, and that little piece of perforated metal blocks the signal, and you don't get cooked.
 
 [00:47:28] Art Bell:  
-Right
+Right.
 
 [00:47:28] Charles Shults III:  
 Takes very little to block that signal. Of course, you always see the signs that say you know users of pacemakers stay away from the microwave, but personally, I've never seen anybody have any difficulty. I've never certainly seen anybody drop dead from having a pacemaker around the microwave.
 
 [00:47:42] Art Bell:  
-I stand in front of it all the time, waiting for my coffee. So,
+I stand in front of it all the time, waiting for my coffee. So -
 
 [00:47:46] Charles Shults III:  
 Well, there you go. And so that bit of metal is enough to shield you from any effects, and that's a very energetic beam. By comparison, sunlight would be about 96 milliwatts or thousandths of a watt per square centimeter, far less dense, about 50 times less dense than what you're getting from microwaving a piece of meat in the microwave oven, and the microwave power beam from the power satellite would be about 23 milliwatts, one fourth of that level.
@@ -1343,16 +1343,16 @@ Well, yes, and of course the next question is about a Kagan kind of scenario. Is
 Absolutely, yes, it is. In fact, you know, I had talked to about Gene Meyers and his efforts to put a system up for his launch system and how we were cooperating about orbital power stations.
 
 [00:49:15] Art Bell:  
-Yes,
+Yes.
 
 [00:49:15] Charles Shults III:  
 And he was speaking in terms of $10 billion for the project over seven years, but that includes the development of the entire launch system. If you were simply putting up a demonstrator power satellite, you could probably do it for as low as $3 billion if you weren't using reusable hardware, so we're talking about something that's actually quite doable. When you consider what it costs to build power plants or gasoline cracking plants to produce fuel, then you're not far off. In fact, I live in Orlando, and Universal is down here, the theme park, and they spent over $3 billion on their expansion just a few years ago.
 
 [00:49:55] Art Bell:  
-Oh,
+Oh.
 
 [00:49:55] Charles Shults III:  
-And that's a theme park,
+And that's a theme park.
 
 [00:49:56] Art Bell:  
 Right?
@@ -1373,7 +1373,7 @@ Holy smokes!
 And by the time you converted it to electrical power and beamed it to the ground in the form of microwaves,
 
 [00:50:35] Art Bell:  
-Yes,
+Yes.
 
 [00:50:35] Charles Shults III:  
 You could collect between 30 and 60 billion watts, depending on your efficiency. So you could replace between 30 and 60 power plants, at the bottom line.
@@ -1397,13 +1397,13 @@ Do we have the? Do we have collectors that are efficient enough now and would wi
 Well, it depends on the design. There are two competing designs right now: solar cells or photovoltaics that convert sunlight directly into electricity.
 
 [00:51:37] Art Bell:  
-Right,
+Right.
 
 [00:51:37] Charles Shults III:  
 Actually, are a little delicate and a little expensive to make, and they have a limited lifespan. They have about a 20% conversion efficiency. So, in my mind, solar cells really wouldn't be your best bet. If you went to a mechanical system where you actually had steam boilers, collected the sunlight with reflectors and lenses,
 
 [00:51:55] Art Bell:  
-And actually really and made steam in space in boilers
+And actually - really - and made steam in space in boilers.
 
 [00:51:59] Charles Shults III:  
 And run it through a turbine. That's correct, and you can get about 89% conversion efficiency there.
@@ -1487,7 +1487,7 @@ I mean, that is the big worry, of course.
 That's true. See, you've got two things working on your side. The power density is only a quarter of sunlight. And remember, for the microwave oven, you've got about five watts per square centimeter. For this beam, you've got about 0.023.
 
 [00:55:23] Art Bell:  
-Boy, that's low
+Boy, that's low.
 
 [00:55:24] Charles Shults III:  
 Per square centimeter.
@@ -1565,7 +1565,7 @@ It seems. What would hold it? Just the strength. Just yeah. What would hold it u
 Actually, it's much simpler than people might imagine. It's actually in orbit. So the hub of this whole assembly is in orbit, just as any satellite would be. And if we place it in orbit above the equator at the geostationary point,
 
 [01:00:01] Art Bell:  
-Yes,
+Yes.
 
 [01:00:02] Charles Shults III:  
 And that is, as you said, 22,300 miles up. Then it would not move with relation to the ground,
@@ -1664,10 +1664,10 @@ That's correct. You'd beam power up to it either through microwaves or laser bea
 Huh. And I wonder what kind of journey we're talking about here. If you were to get into an elevator attached to this thing at the bottom and start up, how long would it take you to get there?
 
 [01:03:44] Charles Shults III:  
-Well, if you went to the geostationary point where the main station would be, it would take about eight hours.
+Well, if you went to the geostationary point where the main station would be, it would take about 8 hours.
 
 [01:03:50] Art Bell:  
-Eight hours.
+8 hours.
 
 [01:03:50] Charles Shults III:  
 Quite a while. That's no more unreal than an airline flight, you know.
@@ -1802,7 +1802,7 @@ Well, yes. You know, we haven't kept good records over the last two thousand or 
 Or Alaska.
 
 [01:12:57] Charles Shults III:  
-Well, yes, Greenland wasn't named Greenland just because somebody was thinking wishfully. It was actually green just a thousand years ago.
+Well, yes, Greenland wasn't named Greenland just because somebody was thinking wishfully. It was actually green just 1,000 years ago.
 
 [01:13:07] Art Bell:  
 Senator McCain just came back, I guess, from Alaska, and he virtually said the place is melting. And those Alaskans I've talked to verify that the tundra is turning to mush.
@@ -1811,7 +1811,7 @@ Senator McCain just came back, I guess, from Alaska, and he virtually said the p
 And it doesn't surprise me.
 
 [01:13:21] Art Bell:  
-Parts of the state,
+Parts of the state.
 
 [01:13:22] Charles Shults III:  
 Like it looks like very much that these sorts of changes might be natural, and there's very little that we can do about it directly.
@@ -1856,7 +1856,7 @@ Well, certainly, you know I've been looking at the situation with petroleum and 
 Oh yes.
 
 [01:15:33] Charles Shults III:  
-Three trillion barrels there.
+3 trillion barrels there.
 
 [01:15:35] Art Bell:  
 Yeah.
@@ -1883,7 +1883,7 @@ Well, I knew as the price went up, all of a sudden, all sorts of things that wer
 Well, I think a lot of people don't realize that the price of gasoline or the price of oil affects everything in the economy because you have to pay for shipping to get things places and that takes diesel fuel.
 
 [01:16:36] Art Bell:  
-Yes,
+Yes.
 
 [01:16:37] Charles Shults III:  
 You know energy to manufacture things.
@@ -1895,7 +1895,7 @@ So the price to extract this and then turn it into something usable is now sudde
 It's in reach. It's in reach now.
 
 [01:16:48] Art Bell:  
-It's in reach,
+It's in reach.
 
 [01:16:50] Charles Shults III:  
 And it will happen.
@@ -1934,10 +1934,10 @@ Possibly helium-3, but think about all the minerals that nobody claims. They're 
 I guess it is not proven to the American people nor the lawmakers that allocate the money for this sort of thing because we don't seem inclined to go back to the moon, do we?
 
 [01:18:40] Charles Shults III:  
-At this point, there's only been talk about it. I haven't seen any really
+At this point, there's only been talk about it. I haven't seen any really -
 
 [01:18:44] Art Bell:  
-No action
+No action.
 
 [01:18:44] Charles Shults III:  
 Commitment to it.
@@ -2003,7 +2003,7 @@ And why do you think NASA doesn't want this endorsed?
 I'm not certain if it really would be in keeping with what they want to do. Some people have expressed to me that if it was discovered that there was life on Mars,
 
 [01:22:51] Art Bell:  
-Yes,
+Yes.
 
 [01:22:51] Charles Shults III:  
 That they would lose funding for the presently planned exploratory missions.
@@ -2015,7 +2015,7 @@ Why?
 Because then people would say, well, you know, you've answered that question. There's no reason to spend a half a billion on this satellite that you're going to send there because we know the answer now. But I don't really see it that way. You know, economics and politics make very strange decisions about what we should and shouldn't do, and I think this is right there, and the other one is the religious standpoint. Many people who are strongly religious have a problem with accepting life anywhere other than on Earth.
 
 [01:23:24] Art Bell:  
-Bingo! Now I think you've hit it. Now I
+Bingo! Now I think you've hit it. Now I -
 
 [01:23:28] Charles Shults III:  
 That may very well be the case.
@@ -2297,7 +2297,7 @@ Okay. All right. Why should we be interested in Mars again? What possible reason
 Well, for one thing, there is a great deal of material available on Mars in forms of metals and chemicals and minerals that we cannot easily get to in those quantities on the Earth. So industrial development and living space would be very easy to manufacture on Mars using the available materials. Another is it provides a whole biological laboratory for us to study the development of life. And this is a very important question: where do we come from? Who are we? Where are we going? You know, what is life and the universe like? And how common is it? We can discover a lot of that just from looking at Mars. And of course, the climate issue, as we discussed earlier, the global warming points. So there are many things we can learn from Mars. And anytime you have a place where people can go, if it's possible for them to live there, they'll make a frontier of it and they'll move there. This is to be expected. People will be going, and there's some support from the government, actually, in a small form. In a recent discussion between Mike Griffin, the new chief administrator of NASA, and Gene Meyers,
 
 [01:39:56] Art Bell:  
-Yes,
+Yes.
 
 [01:39:56] Charles Shults III:  
 They spoke for a couple of hours on the phone. One of the things that Mike Griffin told him was that they really supported shuttle-derived launch vehicles, but he also admitted that he and the president were very keen on turning over the development of low Earth orbit space to industry and commerce.
@@ -2591,7 +2591,7 @@ Really? So it is time, then, in your opinion, to retire the shuttle, even if it 
 I don't think we're going to see a completion of the space station, and at this point,
 
 [01:55:29] Art Bell:  
-Really,
+Really?
 
 [01:55:30] Charles Shults III:  
 Looking at the results of the research done in the station, I really don't see that we're getting our money's worth out of it. There are a lot of experiments you can't do on the space station. In fact, there are many experiments that cannot be done on a manned station at all, because human beings and the machines to keep them alive produce a lot of vibrations and it's a dirty environment.
@@ -2600,7 +2600,7 @@ Looking at the results of the research done in the station, I really don't see t
 All right, I want to take some calls, and they certainly are here. First-time caller line, you're on the air with Sir Charles Shults. Hi.
 
 [01:55:55] Caller 9 (Sharon):  
-Hi. This is Sharon in LA.
+Hi. This is Sharon in L.A.
 
 [01:55:57] Art Bell:  
 Hello, Sharon.
@@ -2630,16 +2630,16 @@ That's right. And we certainly would not want to beam that sort of power down to
 Do we, Sir Charles, really know enough about the long-term effects of low, low dosages of microwave?
 
 [01:58:08] Charles Shults III:  
-Well, you know, the studies that have shown that microwaves in very low doses over a long period of time don't seem to have any effects, don't seem to be getting as much airtime as the ones that claim gloom and doom. I mean, that's the same situation with people saying, "Oh, I live near a power wire.
+Well, you know, the studies that have shown that microwaves in very low doses over a long period of time don't seem to have any effects, don't seem to be getting as much airtime as the ones that claim gloom and doom. I mean, that's the same situation with people saying, "Oh, I live near a power wire."
 
 [01:58:26] Art Bell:  
-Yeah,
+Yeah.
 
 [01:58:26] Charles Shults III:  
-I'm worried about my animals." You know.
+"I'm worried about my animals." You know.
 
 [01:58:28] Art Bell:  
-Okay. Right. Wild card line, you're on the air with Sir Charles. Good morning.
+Okay. Right. Wildcard line, you're on the air with Sir Charles. Good morning.
 
 [01:58:33] Caller 10:  
 Yes, good morning, Art, and good morning to Sir Charles. Art, first, a pleasure. Thank you very much for taking my call.
@@ -2651,7 +2651,7 @@ You're very welcome.
 And I'm very fascinated by the space-based microwave because I'm kind of mindful of the pharmaceutical companies want to hear about that. In that, well, people don't need drugs, so there's no impetus for them to proceed. And I'm wondering what kind of an impedance you're finding from industries such as oil, as far as developing not only just this, but you know, wind and solar and those kinds of things. And one other thing, Art, if you wouldn't mind repeating the website for the short wave, I would certainly appreciate that.
 
 [01:59:09] Art Bell:  
-Okay, happy to do it. And remember, folks, there may or may not be something there when you go up. I mean, you're listening to short wave. It's not a commercial broadcast. It's simply short wave. But it's `www.smeter.net`. That's S, letter S, M E T E R dot net, and you'll sort of have a little window into short wave. The good, the bad, the ugly, all of it. So, Sir Charles, the impedance.
+Okay, happy to do it. And remember, folks, there may or may not be something there when you go up. I mean, you're listening to short wave. It's not a commercial broadcast. It's simply short wave. But it's `www.smeter.net`. That's S, letter S, M E T E R dot net, and you'll sort of have a little window into shortwave. The good, the bad, the ugly, all of it. So, Sir Charles, the impedance.
 
 [01:59:36] Charles Shults III:  
 Yes, we don't seem to be having any impediments because right now everybody is feeling the cost of generating power, and people, you know, man on the street, he's going to be very concerned, and already people are very concerned about the cost of petroleum because of what it's doing at the gas pump, for instance, and what is it going to do to our power bills when the winter comes and we have to start heating? I don't see, and I certainly haven't seen any problems with power companies. Big oil, as you know, depends on the ability to produce petroleum. When the costs get this high, it costs more than a barrel to produce four barrels of oil. Then they realize they're not going to make as much profit because at some point people are just going to stop paying for it. They're going to choke on it. So it is in everybody's best interest, including oil companies, to begin to diversify.
@@ -2816,7 +2816,7 @@ Thank you.
 Do you have something? You know, I'm. I know you've got a website, so please promote that, and anything else you have, please promote away.
 
 [02:11:31] Charles Shults III:  
-Okay. Well, first off, the book is nearly finished. I now need to locate a publisher, and I'm working on that right away. Second, I wanted to give some thanks to Andy Doane, my new webmaster, who redesigned my site, and I know everybody who sees it appreciates it. `Xenotechresearch.com`. X-E-N-O-T-E-C-H. Dot com. I'm sorry. X-E-N-O-T-E-C-H. R-E-S-E-A-R-C-H.
+Okay. Well, first off, the book is nearly finished. I now need to locate a publisher, and I'm working on that right away. Second, I wanted to give some thanks to Andy Doane, my new webmaster, who redesigned my site, and I know everybody who sees it appreciates it. `xenotechresearch.com`. X-E-N-O-T-E-C-H. Dot com. I'm sorry. X-E-N-O-T-E-C-H. R-E-S-E-A-R-C-H.
 
 [02:11:53] Art Bell:  
 Could have made it easier, you know.
@@ -2825,25 +2825,25 @@ Could have made it easier, you know.
 Yeah, I could have.
 
 [02:11:58] Art Bell:  
-So that's Xenotech. `Xenotechresearch.com`.
+So that's Xenotech. `xenotechresearch.com`.
 
 [02:12:02] Charles Shults III:  
-Okay,
+Okay.
 
 [02:12:03] Art Bell:  
 And we have a link. We have a link, by the way, folks.
 
 [02:12:05] Charles Shults III:  
-Oh, very good. And I needed to correct one thing. I said eight hours for the space elevator to reach the midpoint, the orbital point, geostationary. It would be eight days. I'm sorry about that.
+Oh, very good. And I needed to correct one thing. I said 8 hours for the space elevator to reach the midpoint, the orbital point, geostationary. It would be 8 days. I'm sorry about that.
 
 [02:12:15] Art Bell:  
-Eight days.
+8 days.
 
 [02:12:16] Charles Shults III:  
-Yes, eight days.
+Yes, 8 days.
 
 [02:12:17] Art Bell:  
-Well,
+Well -
 
 [02:12:17] Charles Shults III:  
 It only moves 190 kilometers per hour.
@@ -3017,7 +3017,7 @@ Okay, we appreciate the information. That's amazing. So it's already occurring. 
 Edna, if you're still listening, J.C. is a madman. Make a run for it while you can.
 
 [02:24:48] Art Bell:  
-All right, thank you. Yes, we're well aware of that. First time caller line, you're on the air with Sir Charles. Hello.
+All right, thank you. Yes, we're well aware of that. First-time caller line, you're on the air with Sir Charles. Hello.
 
 [02:24:55] Caller 18:  
 Hello. I'd like to start this brief conversation here by saying everyone across the planet has heard the common saying of "Think globally, act locally." Well, I just wanted to say that I believe it's time. I also have a question, but I believe it's time for us to start saying "Think universally, act globally," and it's time for us to step up. And one thing that has been the common thread in all the things that Charles talks about is the centralization of everything that has to do with energy. So we're not able to provide for ourselves. And my question for you, Sir Charles, is: I believe decentralization would help people to be able to contribute and act globally or locally or however you want to say it. But a question is: there's devices. I just like to hear your comment and tell me that this is not possible. If you take a regenerative solid oxide fuel cell that's taking hydrogen in, and is also regenerating some of that hydrogen back out as fuel, and then is outputting its heat, which is significant, to a Stirling engine device, which is a heat engine, which is capable of working on a free piston type system and turning the heat into energy, taking the energy from the solid oxide fuel cell, as well as taking the hydrogen that comes back out from the regenerative fuel cell, is it not possible that we have the technology right now, right here on Earth, to deploy to people just to make it commercially viable and available through just common plastics? And I also like to say.
@@ -3032,13 +3032,13 @@ Okay, any system that consumes fuel has a loss, and if it's generating fuel when
 That's amazing.
 
 [02:27:46] Charles Shults III:  
-We were simply to make the roofs reflective or silver. We'd eliminate an immense load on our air conditioning, and if we actually use it to generate power, you could have your air conditioning essentially for free. Depends on how much it costs to set up, however.
+If we were simply to make the roofs reflective or silver, we'd eliminate an immense load on our air conditioning, and if we actually use it to generate power, you could have your air conditioning essentially for free. Depends on how much it costs to set up, however.
 
 [02:27:59] Art Bell:  
 Well, I think the kind of world that you describe cannot be far off, or put another way, had better not be very far off. Looking at current conditions, Sir Charles, it has been a pleasure having you here tonight. Our time has evaporated.
 
 [02:28:16] Charles Shults III:  
-Well,
+Well -
 
 [02:28:17] Art Bell:  
 Much like the water on Mars. Okay, my friend. Thank you so very much, and good luck from the high desert this night. Though that's it. I'm Art Bell. Have a great night. Later.
