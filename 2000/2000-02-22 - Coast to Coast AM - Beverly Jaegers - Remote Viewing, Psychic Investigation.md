@@ -348,7 +348,7 @@ Was given.
 [00:16:17] Art Bell:  
 You know. You know. The answer I get from most of them, most psychics, they say, if you were to use this power, say
 
-[00:16:26] Unknown Speaker 1:  
+[00:16:26] Art Bell:  
 They,
 
 [00:16:27] Art Bell:  
