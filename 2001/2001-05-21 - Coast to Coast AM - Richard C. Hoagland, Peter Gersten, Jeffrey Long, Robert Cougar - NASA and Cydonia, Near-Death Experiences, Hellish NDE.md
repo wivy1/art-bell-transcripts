@@ -365,7 +365,7 @@ I want my pony.
 Up there on the web, but they're not there now. We can enlist the aid of the audience in trying to find it. Though a thorough search has already been conducted, everybody, we will tell you about it anyway. Now think about this. They're saying we've got a high res picture of the face on Mars, which is open, they say, to interpretation. So where's the damn picture, anyway? Isn't that an amazing letter and an amazing response and an even more amazing missing photograph? I'm Art Bell.
 
 [00:22:23] Art Bell:  
-So let's see if I have this straight. Some old, well-known characters, some of which I have on the phone, an organization to write a letter to NASA to get what they might not otherwise get using their normal names. NASA answers, says we're doing it, we've done it, it's posted on the website. At long last, the photo that everybody has been waiting for, the face on Mars. It's on the website. Only, it's not there. Tonight at the top of the hour, Doctor Jeff Long will be here with a NDE sent rival or surpass in its terror the rendition of its terror that of Sarah's. We've just got a lot to. It's going to be a big program tonight. Already is a big program. I guess let me start out by asking Richard, have you posted these letters, the ones sent to NASA and the answer on your website?
+So let's see if I have this straight. Some old, well-known characters, some of which I have on the phone, form an organization to write a letter to NASA to get what they might not otherwise get using their normal names. NASA answers, says we're doing it, we've done it, it's posted on the website. At long last, the photo that everybody has been waiting for, the face on Mars. Hallelujah, it's on the website. Only, it's not there. Tonight at the top of the hour, Doctor Jeff Long will be here with a NDE sent rival or surpass in its terror the rendition of its terror that of Sarah's. We've just got a lot to. It's going to be a big program tonight. Already is a big program. I guess let me start out by asking Richard, have you posted these letters, the ones sent to NASA and the answer on your website?
 
 [00:23:44] Richard C. Hoagland:  
 Okay, we're assembling a package that'll be up by tomorrow of our first letter, the one that Peter wrote on May 16th, March 16th.
@@ -404,7 +404,7 @@ So I called NASA today and I asked for Dr. Weiler and he's out of town for a cou
 Uh-huh.
 
 [00:25:20] Peter Gersten:  
-And that they looked up and they thought that this individual would be the action office and they connected me to him. Unfortunately, he was not in. I left a message on his voicemail that I would like to speak to him, and he never called me back. I'm hoping he will call me back tomorrow, but you know, the case file on my request, on the facets request, should be very interesting. What they did with the letter, where it went to, the responses to the letter, and that's obtainable under the Freedom of Information Act.
+And that they looked up and they thought that this individual would be the action officer, and they connected me to him. Unfortunately, he was not in. I left a message on his voicemail that I would like to speak to him, and he never called me back. I'm hoping he will call me back tomorrow, but you know, the case file on my request, on the facets request, should be very interesting. What they did with the letter, where it went to, the responses to the letter, and that's obtainable under the Freedom of Information Act.
 
 [00:25:49] Art Bell:  
 But you know, you know this to be an authentic letter.
@@ -416,7 +416,7 @@ Oh yeah, it's definitely authentic.
 Authentic. Okay, wow.
 
 [00:25:55] Richard C. Hoagland:  
-Weiler may not have written, but he signed it.
+Weiler may not have written it, but he signed it.
 
 [00:25:57] Art Bell:  
 Yeah, I've got you. I've got you. All right.
