@@ -1698,7 +1698,7 @@ But you know, I saw I, you know, when I first seen it, I thought it was maybe a 
 Yes,
 
 [02:35:28] Caller 12:  
-And it looked pretty big, but the lights, like I say, the lights didn't just flash on from corner to corner. They actually moved from the top down to the right and back.
+And it looked pretty big, but the lights, like I say, the lights didn't just flash on from corner to corner. They actually moved from the top down to the right and then back to the top.
 
 [02:35:40] Art Bell:  
 Did it stay there, sir?
@@ -1992,7 +1992,7 @@ They seem rather than being recessed to be protruding.
 Protruding.
 
 [02:44:44] Caller 17 (Steve):  
-Yeah, if you look closely at the
+Yeah, if you look closely at the top of the circle.
 
 [02:44:45] Art Bell:  
 Oh, I see what you're saying.
