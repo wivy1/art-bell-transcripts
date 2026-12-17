@@ -50,10 +50,10 @@ Which is what gave me the idea for the story. But goodness, that's it's certainl
 How creepy is right?
 
 [00:04:56] Art Bell:  
-Somehow, I finally concluded after this bothered me for literally years. I finally concluded, look, God, you know, getting into heaven isn't which door do you choose kind of situation. No. So it's not going to be a trick. I
+Somehow, I finally concluded after this bothered me for literally years. I finally concluded, look, God, you know, getting into heaven isn't which door do you choose kind of situation. No. So it's not going to be a trick.
 
 [00:05:09] Whitley Strieber:  
-Don't think so either. I think that that I mean, there may have been a time when system that I was trapped in for so many years would have would have caused me to cough up an idea like that, but I don't think so. Anything like that anymore. I don't think it's a it's a very there seems to be a lot of a lot of sort of independence, as it were. And I think if you're going to go somewhere bad, it's because you that's where you decide to go.
+I don't think so either. I think that that I mean, there may have been a time when system that I was trapped in for so many years would have would have caused me to cough up an idea like that, but I don't think so. Anything like that anymore. I don't think it's a it's a very there seems to be a lot of a lot of sort of independence, as it were. And I think if you're going to go somewhere bad, it's because you that's where you decide to go.
 
 [00:05:46] Art Bell:  
 I'm with you.
@@ -319,10 +319,10 @@ Sometime in the late '80s. I think. I think it did too. I think you're absolutel
 We're going to whatever is next.
 
 [00:33:28] Whitley Strieber:  
-But here's here's the thing about time, and about becoming hyperconscious and getting to the point where human the human mind exits time. Does that mean that we then go back across we learn how to to shift between parallel universes into the one where we want to center our attention into the one that's the most acceptable for us. Exactly what happens, I don't know, but I do know this: that the changes that are going to take place are far more fundamental than just Earth changes. I am talking about a change of mind so great that it it becomes possible for human beings to gain control over the physical environment with the mind. That the mind is about to make a gigantic evolutionary leap. I
+But here's here's the thing about time, and about becoming hyperconscious and getting to the point where human the human mind exits time. Does that mean that we then go back across we learn how to to shift between parallel universes into the one where we want to center our attention into the one that's the most acceptable for us. Exactly what happens, I don't know, but I do know this: that the changes that are going to take place are far more fundamental than just Earth changes. I am talking about a change of mind so great that it it becomes possible for human beings to gain control over the physical environment with the mind. That the mind is about to make a gigantic evolutionary leap.
 
 [00:34:29] Art Bell:  
-Was going to say evolutionary leap.
+I was going to say evolutionary leap.
 
 [00:34:30] Whitley Strieber:  
 Absolutely, no question about it. And my guess is that the whole visitor phenomenon and the cracks that have opened up in reality, and the near death experience, like Dannion Brinkley's book, Embraced by the Light. My wife was pointing out to me the other day, Saved by the Light. Pointing out to me the other day, he describes after his near death experience a trip back in time, just like what I had back in nineteen, right before I had my first visitor encounters. I mean, he describes this. I had this in Breakthrough this and in Transformation this thing about these nine knocks that seem to be the harbingers of change coming on the side of my house in three groups of three.
@@ -615,13 +615,13 @@ Almost the almost the premise of 2001. Almost,
 But even less mythological than that. I think it's going to be incredibly personal. That this that this relationship between the individual and God is going to be like the most like the deepest, oldest, most perfect, most difficult, most beautiful, most sentimental, most objective marriage that could ever exist. All right.
 
 [00:56:42] Art Bell:  
-On that note, relax. You've got several minutes. Whitley Strieber is my guest. I'm well aware you're going to want a copy of this interview. If you do, you can get it by calling 1-800-917-4278. I'm going to repeat that number, and I will not repeat it again. So perhaps at the end of the show, take it down. I know you want a copy. It's 1-800-917-4278. This is CBC. Whitley Strieber, and there's a million people waiting, of course, to talk to you. Somebody, Dave from Redwood City, just said, "Simply bingo. God was lonely, thus man was created." Yeah, I
+On that note, relax. You've got several minutes. Whitley Strieber is my guest. I'm well aware you're going to want a copy of this interview. If you do, you can get it by calling 1-800-917-4278. I'm going to repeat that number, and I will not repeat it again. So perhaps at the end of the show, take it down. I know you want a copy. It's 1-800-917-4278. This is CBC. Whitley Strieber, and there's a million people waiting, of course, to talk to you. Somebody, Dave from Redwood City, just said, "Simply bingo. God was lonely, thus man was created."
 
 [00:57:32] Whitley Strieber:  
-Think that's something like
+Yeah, I think that's something like that.
 
 [00:57:34] Art Bell:  
-That. Something like that, huh? All right. And one other fact. Whitley might be able to answer this for me. I've heard that if you have been abducted once, then you'll be kept track of, or in all likelihood, you will, for the rest of your life. Is that, do you think, a general truth?
+Something like that, huh? All right. And one other fact. Whitley might be able to answer this for me. I've heard that if you have been abducted once, then you'll be kept track of, or in all likelihood, you will, for the rest of your life. Is that, do you think, a general truth?
 
 [00:57:52] Whitley Strieber:  
 Well, I think that in my own life, the evidence I see of that is that wherever I go, and this has been documented not only by me but by many other people, it's in many lives. Walking under streetlights, driving under them, they will go out. Electronic appliances are affected by my presence. There's even a an organization in England for people who have this phenomenon around them, and there has to be a reason for it. I mean, I think we must be giving off some kind of a signal, and my guess is this would be why.
@@ -836,10 +836,10 @@ Is that to suggest that occasionally today, that a person, a mortal person, as t
 Yeah, absolutely. I think it happens all the time.
 
 [01:15:38] Art Bell:  
-Wow. I
+Wow.
 
 [01:15:39] Whitley Strieber:  
-Think that it's that it that that gradually. Right now, we probably live about ninety-five percent, ninety percent on this level. But at some time in the future, we'll be living on this level, like five percent and ninety percent, and other levels. There's also another interesting thing about this I referred to earlier in the interview: the the relationship between this and the near-death experience.
+I think that it's that it that that gradually. Right now, we probably live about ninety-five percent, ninety percent on this level. But at some time in the future, we'll be living on this level, like five percent and ninety percent, and other levels. There's also another interesting thing about this I referred to earlier in the interview: the the relationship between this and the near-death experience.
 
 [01:16:04] Art Bell:  
 Yes.
