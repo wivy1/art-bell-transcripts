@@ -1299,13 +1299,13 @@ Hi, Craig.
 [01:55:05] Caller 6 (Craig):  
 Mr. Morton, let me start with.
 
-[01:55:07] Unknown Speaker 1:  
+[01:55:07] Unknown Speaker 1 (recording):  
 Call us toll free at 1-800-618-8255.
 
 [01:55:13] Caller 6 (Craig):  
 Because I.
 
-[01:55:14] Unknown Speaker 1:  
+[01:55:14] Unknown Speaker 1 (recording):  
 First time callers, area 702-727-1222.
 
 [01:55:20] Caller 6 (Craig):  
@@ -1317,11 +1317,11 @@ No, let's confirm. I know that.
 [01:55:23] Caller 6 (Craig):  
 Correct.
 
-[01:55:25] Unknown Speaker 1:  
-Call the wild card lines, area seven zero two seven two seven one two nine
+[01:55:25] Unknown Speaker 1 (recording):  
+Call the wild card lines, area 702-727-1295.
 
 [01:55:30] Art Bell:  
-Right. Well, there's no point in going on with that one, I suppose. He'll just keep saying that and saying it on the toll-free line. You're on the air with Sean Morton.
+All right. Well, there's no point in going on with that one, I suppose. He'll just keep saying that and saying it. On the toll-free line, you're on the air with Sean Morton.
 
 [01:55:38] Art Bell:  
 Hello.
