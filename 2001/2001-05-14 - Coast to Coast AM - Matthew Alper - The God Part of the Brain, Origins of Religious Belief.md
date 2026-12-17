@@ -21,10 +21,10 @@ It's been a while. Back? Yeah, it's been a while. You're in. You're in New York 
 Brooklyn.
 
 [00:07:22] Art Bell:  
-Brooklyn. That's right. I'm curious, Matthew. You know, after writing the book you wrote and catching all the hell that you've caught, what was it like seeing the cover of Newsweek? Seeing Newsweek come out with this, you must have flipped.
+Brooklyn. That's right. I'm curious, Matthew. You know, after writing the book you wrote and catching all the hell that you've caught, what was it like seeing the cover of Newsweek, seeing Newsweek come out with this? You must have flipped.
 
 [00:07:40] Matthew Alper:  
-Well, the only reason I flipped was because I gave the author of that article, Sharon Begley, the editor, the science editor of Newsweek, my book three or four years ago, actually. Right. And she simply asked me my credentials, and when I said I didn't have a PhD but that I had a groundbreaking idea and that she should investigate it, she told me, you know, thanks, but I can't help you. Now four years later, she puts out an article, "God and the Brain," pretty close to the title of my book, "The God Part of the Brain."
+Well, the only reason I flipped was because I gave the author of that article, Sharon Begley, the editor, the science editor of Newsweek, my book three or four years ago, actually. Right. And she simply asked me my credentials, and when I said I didn't have a PhD but that I had a groundbreaking idea and that she should investigate it, she told me, you know, "Thanks, but I can't help you." Now, four years later, she puts out an article, "God and the Brain," pretty close to the title of my book, "The God Part of the Brain."
 
 [00:08:12] Art Bell:  
 Sure.
@@ -36,7 +36,7 @@ In which the headline on my press release that I gave her was "Are we wired for 
 Well, it absolutely does, and then also you just heard me read this Boston Globe article. Same rough idea, right?
 
 [00:08:49] Matthew Alper:  
-Oh yeah, it's all over now. It's on MSNBC. It's on Discovery. They did a whole Discovery of God in the Brain. It was on a couple of weeks ago. Discovery Channel. It's they're calling it neurotheology, and it's now the pioneer hot science. And as far as I'm concerned, it's still incomplete, and it's still five years behind. And stuff that people are going to be hearing tonight, because I've been investigating this for longer than they have, is going to be more advanced than what's out there, and will be for maybe another five or ten years. Which is why I'd also like to kind of give a push for my book's new fifth edition, which has 30 new pages, two new chapters, and is full of so many, so much more neurophysiological evidence supporting my ideas that's come out in the last two years because of the invention of these functional MRIs that can now peek into every aspect of brain activity.
+Oh yeah, it's all over now. It's on MSNBC. It's on Discovery. They did a whole Discovery of God in the Brain. It was on a couple of weeks ago, Discovery Channel. It's—they're calling it neurotheology, and it's now the pioneer hot science. And as far as I'm concerned, it's still incomplete, and it's still five years behind. And stuff that people are going to be hearing tonight, because I've been investigating this for longer than they have, is going to be more advanced than what's out there, and will be for maybe another five or ten years. Which is why I'd also like to kind of give a push for my book's new fifth edition, which has 30 new pages, two new chapters, and is full of so many, so much more neurophysiological evidence supporting my ideas that's come out in the last two years because of the invention of these functional MRIs that can now peek into every aspect of brain activity.
 
 [00:09:46] Art Bell:  
 So this is the fifth edition, huh? Not bad, not bad, Matthew.
@@ -45,7 +45,7 @@ So this is the fifth edition, huh? Not bad, not bad, Matthew.
 Well, I'd like to keep on top of this science. I'd like to keep ahead of people like Newsweek. So if you want to read what's going to be the cover of Newsweek five years from now, I suggest you go out and buy my fifth edition.
 
 [00:10:02] Art Bell:  
-Okay, well we'll plug that plenty tonight. But it's available. It's what in bookstores, `amazon.com`, all the usual suspects, or
+Okay, well we'll plug that plenty tonight. But it's available. It's what, in bookstores, `amazon.com`, all the usual suspects, or—
 
 [00:10:11] Matthew Alper:  
 Or go to my website `godpart.com` and you can order it signed directly there. But yeah, Amazon, `barnesandnoble.com`, Barnes & Noble Books, etc.
@@ -60,7 +60,7 @@ I hope I'm wrong too.
 Do you?
 
 [00:10:29] Matthew Alper:  
-Well, sure. I mean, you know, what's wrong with an afterlife? What's wrong with immortality? You know, the notion that I have a good twenty, thirty years ahead of me, and then that's it, then infinite darkness, which I won't even be aware of. You know, isn't the most comforting notion? You know, to be joined with one's loved ones for eternity.
+Well, sure. I mean, you know, what's wrong with an afterlife? What's wrong with immortality? You know, the notion that I have a good 20, 30 years ahead of me, and then that's it, then infinite darkness, which I won't even be aware of, you know, isn't the most comforting notion. You know, to be joined with one's loved ones for eternity.
 
 [00:10:47] Art Bell:  
 No, it's not. It's not completely discomforting either. I'll tell you what's discomforting is the prospect of hell. Now that's discomforting. I would rather face infinite sleep. They say sleep is a little slice of death, right? When you just have no conscious thoughts. I would rather face that than I would the hot coals and whatever else is in store for one in the traditional classic hell.
