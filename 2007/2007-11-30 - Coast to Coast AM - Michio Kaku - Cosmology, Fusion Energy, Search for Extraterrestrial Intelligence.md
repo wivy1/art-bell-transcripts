@@ -896,10 +896,10 @@ I guess that's what I'm asking in a way. In other words, once out of the atmosph
 Well, there's no friction in outer space. There's gas in outer space to absorb electromagnetic radiation, but the radiation would damp roughly as the inverse square law, similar to a light bulb. If you go away from the light bulb, the energy from the light bulb drops as the inverse square. Right. So if you double your distance, the amount of light hitting you went down by a factor of four. Okay. So it does damp. However, these radio telescopes are extremely sensitive. In principle, you could pick up an emission from a transistor radio, you know, billions of miles from the Earth. That's how sensitive these things are. And we're going to have 350 of them. That's an enormous amount of firepower. And we're not going to have to share the time with pure scientists. This is a dedicated system of 350 radio telescopes, exclusively for the search for extraterrestrial intelligence.
 
 [01:38:25] Art Bell:  
-Well, that certainly is encouraging. Very
+Well, that certainly is encouraging.
 
 [01:38:27] Michio Kaku:  
-Encouraging. This is the best shot we've had in a generation. And again, I'm not saying that we're going to make contact, but I'm saying that this is the best shot we've ever had. The convergence of these two technologies, looking for extrasolar planets, and
+Very encouraging. This is the best shot we've had in a generation. And again, I'm not saying that we're going to make contact, but I'm saying that this is the best shot we've ever had. The convergence of these two technologies, looking for extrasolar planets, and
 
 [01:38:41] Art Bell:  
 Professor, hold it, hold it, hold it right there. Now, don't get me wrong. I'm just a questioning son of a gun. But if Dr. Professor Kaku is getting excited about SETI, then I'm going to get excited about SETI. If we have 350 dishes pointed in directions, looking with a thousand times the look or listening power that we previously had, and there's really a significant chance, as compared to what we had, of detecting life elsewhere. There could not be anybody more for it than myself, and I'm sure many of you will be right back, Doctor Kaku. I've had the pleasure to interview people from SETI previously, and I've always asked, you know, if we got a signal, if we actually received something that was unambiguously alien, would we, honestly, I would ask, would we hear about it right away, or would it be some sort of national security issue right away, and they always say, " Oh no, Art! You'd hear about it right away. Oh, it'd be all over the internet. It'd be everywhere. It'd be out right away." Do you agree with that?
@@ -1145,10 +1145,10 @@ That's right. Exactly. You got
 It. All right. CNN the other day did an interesting survey. They found that sixty plus percentage of people surveyed, in this case Republicans, think that they want a president who is religious, a president who worships the same God They do, and such a president would make a far better leader. Surprised?
 
 [02:02:20] Michio Kaku:  
-No, I mean it's a free country. People are definitely allowed to you know have opinions like this. My only point of view is that as a scientist, I always believe that you know scientific investigation presents us with the best options, and the best possible hope for you know cures for diseases and solutions for problems. But then the taxpayer, has to look at this data and make up their own mind as to what they want to do about
+No, I mean it's a free country. People are definitely allowed to you know have opinions like this. My only point of view is that as a scientist, I always believe that you know scientific investigation presents us with the best options, and the best possible hope for you know cures for diseases and solutions for problems. But then the taxpayer, has to look at this data and make up their own mind as to what they want to do about it.
 
 [02:02:51] Art Bell:  
-It. Okay. Well, that said, that of course in religion you have these you know these Ten Commandment things and all these precepts that dictate that even though not followed all the time, that evil not be done. What precepts, similar precepts, are in science ensuring that evil not be done?
+Okay. Well, that said, that of course in religion you have these you know these Ten Commandment things and all these precepts that dictate that even though not followed all the time, that evil not be done. What precepts, similar precepts, are in science ensuring that evil not be done?
 
 [02:03:11] Michio Kaku:  
 Well, doctors, for example, have to take the Hippocratic oath, and the first principle of the Hippocratic oath is do no harm. Right. Well,
