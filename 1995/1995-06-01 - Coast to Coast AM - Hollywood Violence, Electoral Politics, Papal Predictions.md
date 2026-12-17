@@ -1390,16 +1390,22 @@ Well, I think that the military monitors mail from sensitive areas, and if the m
 Okay, and that was it.
 
 [01:53:52] Art Bell:  
-All right, sir. Have a good night. You too, and thank you very much for the call and the kind words. Wildcard line, you're on the air.
+All right, sir.
+
+[01:53:52] Caller 24 (John):  
+Have a good night.
+
+[01:53:53] Art Bell:  
+You too, and thank you very much for the call and the kind words. Wildcard line, you're on the air.
 
 [01:53:58] Caller 25 (Dan):  
 Hi, this is Dan from San Diego.
 
 [01:54:00] Art Bell:  
-Yes. Yes.
+Yes.
 
 [01:54:01] Caller 25 (Dan):  
-About the entertainment industry, I kind of think that the far right uses the entertainment industry the way the left uses gun control. It's kind of like one of those superfluous issues that's only used there to push hot buttons.
+Yes. About the entertainment industry, I kind of think that the far right uses the entertainment industry the way the left uses gun control. It's kind of like one of those superfluous issues that's only used there to push hot buttons.
 
 [01:54:18] Art Bell:  
 Well, then, then my only question would be: then, if that's true, how come the far right makes absolutely no progress against the entertainment industry, and and the left gets guns banned?
