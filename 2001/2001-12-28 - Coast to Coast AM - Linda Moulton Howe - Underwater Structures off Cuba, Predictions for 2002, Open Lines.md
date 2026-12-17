@@ -20,7 +20,7 @@ And the ocean engineer who found those structures is Paulina Zelitsky, who is a 
 Right.
 
 [00:03:28] Linda Moulton Howe:  
-And if you go to my website `earthfiles.com` right now, the top headline and also the top headline in science has one of those actual side scan sonar images right now of that exact description, and I talked with Paulina about it. As you look at it, it is without doubt the to me. I've seen a lot of side scan now in the past year working on this story.
+And if you go to my website `earthfiles.com` right now, the top headline and also the top headline in science has one of those actual side scan sonar images right now of that exact description, and I talked with Paulina about it. As you look at it, it is without doubt to me... I've seen a lot of side scan now in the past year working on this story.
 
 [00:04:03] Art Bell:  
 Right.
@@ -41,10 +41,10 @@ This article was written by a person who never met or spoke to any of the people
 And that's why Dr. La Rosa got so upset.
 
 [00:07:22] Paulina Zelitsky (recording):  
-And Dr. La Rosa got upset, and other people, apparently, upset as well, you know, because they asked Prensa Latina to reconsider.
+And Dr. La Rosa got upset, and other people apparently got upset as well, you know, because they asked Prensa Latina to reconsider.
 
 [00:07:36] Linda Moulton Howe (recording):  
-Did Dr. Gabino La Rosa has he seen the videotape that you have showing one of the stones that appear to have the carved ovals in them?
+Did Dr. Gabino La Rosa... Has he seen the videotape that you have showing one of the stones that appear to have the carved ovals in them?
 
 [00:07:50] Paulina Zelitsky (recording):  
 Yes, he did. He studied videotapes.
@@ -59,7 +59,7 @@ It appears to him that they are artificial because they are completely smooth, f
 Right. And I was curious if he could see the cross, oval, the ovals of the cross that we had talked about.
 
 [00:08:57] Paulina Zelitsky (recording):  
-Yes. Yes. Actually, Cuban television now broadcasting. They are showing and describing close.
+Yes. Yes. Actually, Cuban television now broadcasting. They are showing and describing cross.
 
 [00:09:04] Linda Moulton Howe (recording):  
 Now, do they have videotape from you to show?
@@ -101,7 +101,7 @@ It's taken in 2001 because this is video. Video was taken in 2001, and sonar ima
 Okay, so the pyramid is a video frame.
 
 [00:11:03] Paulina Zelitsky (recording):  
-Yes, the pyramid is video frame. But what is very important is to point out that we haven't made definite conclusions because we don't have sufficient data. We have number of hypotheses. And very strong hypothesis. One of the hypotheses that is very strong in our opinion is that these structures are natural, but reshaped and accommodated by intelligent beings.
+Yes, the pyramid is video frame. But what is very important is to point out that we haven't made definite conclusions because we don't have sufficient data. We have a number of hypotheses. And very strong hypothesis... One of the hypotheses that is very strong in our opinion is that these structures are natural, but reshaped and accommodated by intelligent beings.
 
 [00:11:30] Linda Moulton Howe (recording):  
 Dr. La Rosa himself feels that he's looking at data that certainly suggests artificial structure?
