@@ -116,7 +116,7 @@ I heard like something about the comet LINEAR.
 Yes.
 
 [00:32:08] Caller 2 (Teresa):  
-Yes. What happened? I don't like.
+Yes. What happened? I don't like it.
 
 [00:32:10] Art Bell:  
 Okay, listen to me. What has happened is the astronomers were watching it one day recently, and by golly, it split right in two, right down the middle, right down the middle. Poof! And then when it did, it got one hundred times brighter. And you can only imagine what the astronomers who were watching at the time said when that happened.
@@ -128,16 +128,16 @@ Yeah,
 I wonder what they did say.
 
 [00:32:36] Caller 2 (Teresa):  
-See, I read this book, Maya Cosmogenesis, and it said something about something striking the Earth in 2012. And I didn't know, you know, is the comet LINEAR, pass by Earth's orbit or anything?
+Well, see, I read this book, *Maya Cosmogenesis*, and it said something about something striking the Earth in 2012. And I didn't know, you know, is the comet LINEAR... pass by Earth's orbit or anything?
 
 [00:32:52] Art Bell:  
-Well, it'll be long gone by 20-, back again by 2012. I don't know, or sucked into the sun.
+Well, it'll be long gone by 20... or back again by 2012. I don't know, or sucked into the sun.
 
 [00:32:57] Caller 2 (Teresa):  
 Would it be on a new orbit?
 
 [00:32:59] Art Bell:  
-It all kinds. Well, lots of things could happen. It could just keep on trucking, or it could get sucked into the sun. Now, now, that's the interesting one. When these things get sucked into the sun, they do. They cause the sun to do disproportionately large, weird things.
+It... all kinds... well, lots of things could happen. It could just keep on trucking, or it could get sucked into the sun. Now, now, that's the interesting one. When these things get sucked into the sun, they do. They cause the sun to do disproportionately large, weird things.
 
 [00:33:15] Caller 2 (Teresa):  
 Ah.
