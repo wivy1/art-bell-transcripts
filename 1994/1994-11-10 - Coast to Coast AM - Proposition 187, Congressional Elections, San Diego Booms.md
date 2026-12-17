@@ -1810,7 +1810,7 @@ Oh yes, we we over. We did so good that, like I told Doc, I'm telling Doc Democr
 It really is true.
 
 [01:49:20] Caller 30 (the Representative Republic):  
-It is an absolute, honest, God truth. But we had to have a president like this in order to get the people out there awake and saying, " Hey, enough is enough."
+It is an absolute, honest, God truth. But we had to have a president like this in order to get the people out there awake and saying, "Hey, enough is enough."
 
 [01:49:29] Art Bell:  
 Well, it worked.

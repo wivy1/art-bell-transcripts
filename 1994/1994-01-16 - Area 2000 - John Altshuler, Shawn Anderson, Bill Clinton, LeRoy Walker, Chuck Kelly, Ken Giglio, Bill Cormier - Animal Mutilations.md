@@ -274,7 +274,7 @@ And at the end of the workshop, two and a half hours later, I cannot tell you, I
 Well, that's remarkable.
 
 [00:32:37] John Altshuler:  
-I think that, but yet I would defy you to find any physician who has had any experience to go into the doctor's lounge, surgery, or anywhere else and say, " Guess what? This is what I believe, or this is what I saw, or this is what I've done." I'd never do it, and I don't know anybody of my colleagues, any of them, that would, because it is a threat, and I think
+I think that, but yet I would defy you to find any physician who has had any experience to go into the doctor's lounge, surgery, or anywhere else and say, "Guess what? This is what I believe, or this is what I saw, or this is what I've done." I'd never do it, and I don't know anybody of my colleagues, any of them, that would, because it is a threat, and I think
 
 [00:33:01] Art Bell:  
 Sure, good way to end a career.

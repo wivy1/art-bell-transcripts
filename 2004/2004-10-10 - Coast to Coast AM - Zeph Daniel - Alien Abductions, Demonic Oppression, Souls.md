@@ -385,7 +385,7 @@ Ed.
 Yeah, they're ahead of me.
 
 [00:39:25] Art Bell:  
-Yeah, you know, I got a bunch of funny messages last night. People saying, " Hey, that's my damn gold. You better not set foot anywhere near it."
+Yeah, you know, I got a bunch of funny messages last night. People saying, "Hey, that's my damn gold. You better not set foot anywhere near it."
 
 [00:39:34] Caller 9:  
 Well, this farm's been in my family for several decades, going back to the '20s and '30s.
@@ -1798,7 +1798,7 @@ Light,
 Light. God, God, God. Association, right? Light, God.
 
 [02:25:13] Zeph Daniel:  
-We do know this. Here's this is kind of you know tricky territory, if you will, that that that the that Lucifer appears as often as an angel of light. A lot of the things of the devil are beautiful and they look godly, and you go, " Whoa!" You know, it can impress you that way. And at the same time, he also appears as the, you know, the angel of darkness and evil. But he goes everywhere on that continuum. He's everywhere, and he's good and bad, but in relative earthly terms, rather than ultimate, objective, absolute terms.
+We do know this. Here's this is kind of you know tricky territory, if you will, that that that the that Lucifer appears as often as an angel of light. A lot of the things of the devil are beautiful and they look godly, and you go, "Whoa!" You know, it can impress you that way. And at the same time, he also appears as the, you know, the angel of darkness and evil. But he goes everywhere on that continuum. He's everywhere, and he's good and bad, but in relative earthly terms, rather than ultimate, objective, absolute terms.
 
 [02:25:56] Art Bell:  
 Hey, Zeph, is life a circle or a straight line? Don't answer that. East of the Rockies, you're on the air with Zeph Daniel. Hello.

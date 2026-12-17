@@ -387,7 +387,7 @@ Tests have been done with someone who's in that level of hypnosis, and if that's
 Right, but through a series of proper posthypnotics.
 
 [00:40:22] Elaine Stevens:  
-Yes, if you had access to someone at that level, but in the tests that I've read about that have been done, a somnambulistic level subject will be told, " You're in danger. Lying beside you is a knife. I am going to harm you. Pick the knife up and defend yourself. Stab me." The subject will reach over and pick up the knife. They will draw it back as though they're intending to stab someone, and then they will drop it in confusion and bring themselves out of hypnosis and not understand what's happening.
+Yes, if you had access to someone at that level, but in the tests that I've read about that have been done, a somnambulistic level subject will be told, "You're in danger. Lying beside you is a knife. I am going to harm you. Pick the knife up and defend yourself. Stab me." The subject will reach over and pick up the knife. They will draw it back as though they're intending to stab someone, and then they will drop it in confusion and bring themselves out of hypnosis and not understand what's happening.
 
 [00:40:59] Art Bell:  
 All right, but that was a one-session attempt.

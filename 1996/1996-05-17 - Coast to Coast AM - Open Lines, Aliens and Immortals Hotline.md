@@ -847,7 +847,7 @@ Well, we're out ahead in a lot of things.
 Oh, you certainly are. That's why I like it. You're cutting edge.
 
 [00:53:13] Art Bell:  
-But that's okay. You know, I mean, when I when when we get them on the air, and we do them, people go, " There goes Bell again, cracked as can be." And then about a week or two weeks later, it hits the mainstream press, and people go, "Oh..."
+But that's okay. You know, I mean, when I when when we get them on the air, and we do them, people go, "There goes Bell again, cracked as can be." And then about a week or two weeks later, it hits the mainstream press, and people go, "Oh..."
 
 [00:53:25] Caller 13 (Pete):  
 Oh yeah, like Tom Leica, he really cracked me up with a with a meteor, with a comet. I had two things I wanted to to make a statement about. Yes, your parts of the alleged UFO you received. Have you thought about carbon dating?

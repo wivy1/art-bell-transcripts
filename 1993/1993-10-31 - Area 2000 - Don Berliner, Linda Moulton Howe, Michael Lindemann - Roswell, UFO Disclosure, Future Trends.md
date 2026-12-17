@@ -851,7 +851,7 @@ And that's life. If this does happen, you never can pin down a single witness. Y
 Well, thank you very much. I appreciate it.
 
 [01:15:12] Art Bell:  
-Thank you, caller. Don, if I were in the disinformation business, or I wanted to quiet all this down, I think what I would do is I would create a very believable UFO incident, something that really seemed solid, and then a little time later, I think I would prove that it was a complete fraud. And most of the public, in their minds anyway, would suddenly go, " Ah, yeah, see, nothing, nothing to it really." I mean, it would be- it would really be a service to the disinformation folks.
+Thank you, caller. Don, if I were in the disinformation business, or I wanted to quiet all this down, I think what I would do is I would create a very believable UFO incident, something that really seemed solid, and then a little time later, I think I would prove that it was a complete fraud. And most of the public, in their minds anyway, would suddenly go, "Ah, yeah, see, nothing, nothing to it really." I mean, it would be- it would really be a service to the disinformation folks.
 
 [01:15:45] Don Berliner:  
 Yeah, but it could also be very difficult to prove that it was a fraud. This is certainly the case with the main MJ-12 document, the Eisenhower briefing paper. No one has ever proven that it's a hoax, even though a lot of people assume this.

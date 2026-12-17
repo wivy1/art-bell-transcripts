@@ -957,7 +957,7 @@ Or, or, you know, send a Morse code and with with the flashlight if you got a fl
 And they wouldn't do it.
 
 [00:55:26] Richard C. Hoagland:  
-Oh, guess what they said? The guys at NASA. This wasn't coming from the outside, although we'd also thought of it. This came from within the system, from their own guys, Art. They sent down this very urgent request: "Let's do this," to NASA headquarters, and headquarters sent the message back to Goddard: " No, we can't. It's too expensive." They've just lost a billion-dollar mission. They got egg all over their face. The Congress is up in arms, and it's too expensive to aim a flashlight at the Earth and try to see it.
+Oh, guess what they said? The guys at NASA. This wasn't coming from the outside, although we'd also thought of it. This came from within the system, from their own guys, Art. They sent down this very urgent request: "Let's do this," to NASA headquarters, and headquarters sent the message back to Goddard: "No, we can't. It's too expensive." They've just lost a billion-dollar mission. They got egg all over their face. The Congress is up in arms, and it's too expensive to aim a flashlight at the Earth and try to see it.
 
 [00:55:57] Art Bell:  
 None of this makes any-

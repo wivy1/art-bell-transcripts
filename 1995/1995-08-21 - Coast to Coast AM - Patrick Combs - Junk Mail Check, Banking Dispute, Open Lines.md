@@ -182,7 +182,7 @@ Okay, I have two things I'd like to tell you. First of all, I tried to call you 
 Yeah.
 
 [00:39:52] Caller 5 (Janae):  
-And in our same newspaper, we had a headline that read, " Old decomposed headless body found in plastic bag. Police suspect foul play."
+And in our same newspaper, we had a headline that read, "Old decomposed headless body found in plastic bag. Police suspect foul play."
 
 [00:40:03] Art Bell:  
 Great.

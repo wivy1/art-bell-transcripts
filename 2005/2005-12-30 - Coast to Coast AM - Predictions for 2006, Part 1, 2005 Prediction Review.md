@@ -304,7 +304,7 @@ Yeah,
 I can imagine. I, you know, with the weather turning the way it has, and the hurricane seasons becoming so vicious, something like you've suggested, you saw, really could happen.
 
 [00:26:30] Caller 6 (Jeff):  
-I really feel it, man. I just seen it, and I said, " Wow."
+I really feel it, man. I just seen it, and I said, "Wow."
 
 [00:26:33] Art Bell:  
 Got it. All right, sir. Registered number six and recorded. Now that was kind of cool. I could imagine. I mean, after seeing what Katrina did in places, and they had a kind of a pictorial analysis done on CNN the other day, in which they showed buildings that were there prior to Katrina, beautiful buildings with landscaping, you know, big solid buildings in the New Orleans area, and then the aftermath, and of course they were gone, and there was not even a trace left-not even a trace. Occasionally, perhaps a couple of bricks of the foundation, a little bit of the foundation left, and that was it. In other cases, not even that. East of the Rockies, you're on the air.
@@ -685,7 +685,7 @@ Okay.
 Like the X-Files, I heard about the X-Files. There's going to be a show made from the FBI X archives, and they're going to make a you know X Files out of it to watch out some of their files. And then that became popular, and I knew it was going to be popular.
 
 [00:42:43] Art Bell:  
-Well, that's history, buddy. And I wish we had it recorded, but we don't. So make a prediction now for 2006 that we can record and then clap for you. You know, say, " Hey, you did it."
+Well, that's history, buddy. And I wish we had it recorded, but we don't. So make a prediction now for 2006 that we can record and then clap for you. You know, say, "Hey, you did it."
 
 [00:42:54] Caller 14 (Robert):  
 2006, something your listeners and you will love. Mel Gibson is going to release a movie, one of the most controversial movies ever released. This movie is going part of the name of the movie is going to be Apocalypse Something. This movie is going to be about this country being held hostage by fundamental Islamists with nuclear weapons. And this war actually, this movie is going to be. It may not even be allowed to be released in this country because the national defense DOD people have reviewed the information. I'm sure of this movie.
