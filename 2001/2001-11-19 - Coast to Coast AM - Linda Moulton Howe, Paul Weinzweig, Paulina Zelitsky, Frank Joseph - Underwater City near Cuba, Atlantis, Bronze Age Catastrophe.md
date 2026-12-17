@@ -104,7 +104,7 @@ He doesn't want this to happen.
 I appreciate the call, sir. Thank you. Take care. Take care. Listen, it's entirely possible that what we view as human history is total baloney. A lot of forbidden archaeology and a lot of evidence exists that we may have been here far, far longer than we imagine. That civilizations may have come and gone, and virtually been washed away by sufficient time, or maybe I should say, almost washed away, almost obliterated. But there are those who see signs, and there are also those who reject those signs and that evidence, and they sort of put it up on the shelf and just, you know, they say, well, it can't be, it doesn't fit our model, so out you go. We don't believe you. We don't want to hear about you, and we write papers and we don't want our papers challenged. East of the Rockies, you're on the air. Hello.
 
 [00:28:01] Caller 3 (Mike):  
-Oh, Art, this is Mike from Cleveland?
+Oh, Art, this is Mike from Cleveland.
 
 [00:28:04] Art Bell:  
 Yes, Mike. How's Cleveland this morning?
@@ -116,7 +116,7 @@ It's getting over the 60s.
 Mm-hmm.
 
 [00:28:09] Caller 3 (Mike):  
-It's going down to 30s. Just got over a warming trend.
+It's going down to the 30s. Just got over a warming trend.
 
 [00:28:12] Art Bell:  
 Winter cometh.
@@ -131,7 +131,7 @@ That's not how we prepare for it here.
 Oh, it could have been out there the desert.
 
 [00:28:24] Art Bell:  
-Yeah, here, daytimes in the winter are about 70, 65, degrees typically.
+Yeah, here, daytimes in the winter are about 70, 65, 70 degrees typically.
 
 [00:28:32] Caller 3 (Mike):  
 And in the evening?
@@ -149,7 +149,7 @@ Anyway, what's up?
 How serious is global warming? Can most of the place like Antarctica and Iceland melt up, and thousands of years will go over your head?
 
 [00:28:51] Art Bell:  
-Oh, the answer to your question is global warming is, in my opinion, very, very serious. And I don't want to get into a war. And I'll get emails I know about. Oh, we're so tired. We don't want to hear about global. It's the truth. Whether you want to talk about ocean levels, air temperatures, everything that that goes with the climate change we are experiencing, it is not just forecast to happen; it is happening now. And I don't care whether you believe it's a natural cyclical event or the hand of man is hurrying it along. I don't care. Fact is, it is obviously without argument occurring. Well, there could be some argument, but I personally don't see it. Personally, I see extremely strong evidence that it is occurring right now. Now, where is it going? Oh, that's a really good question. What kind of mountain or valley are we headed toward? I don't know. That's a really good question. Are we about to be 2,200 feet down? Hope not. But you never know. West of the Rockies, you are on the air. Good morning.
+Oh, the answer to your question is global warming is, in my opinion, very, very serious. And I don't want to get into a war. And I'll get emails, I know, about, "Oh, we're so tired. We don't want to hear about global warming." It's the truth. Whether you want to talk about ocean levels, air temperatures, everything that that goes with the climate change we are experiencing, it is not just forecast to happen; it is happening now. And I don't care whether you believe it's a natural cyclical event or the hand of man is hurrying it along. I don't care. Fact is, it is obviously without argument occurring. Well, there could be some argument, but I personally don't see it. Personally, I see extremely strong evidence that it is occurring right now. Now, where is it going? Oh, that's a really good question. What kind of mountain or valley are we headed toward? I don't know. That's a really good question. Are we about to be 2,200 feet down? Hope not. But you never know. West of the Rockies, you are on the air. Good morning.
 
 [00:30:01] Caller 4 (Jennifer):  
 Hello.
@@ -761,13 +761,13 @@ So the brief article that you have in the September-October issue of Ancient Ame
 Yeah, I think so. I think it's it works out real well. Unfortunately, I've not been able to verify that report any more than you've seen, but I would bet that it was part of the 1200 BC destruction because it was so massive at that time. We know, for example, that many parts of the world, like Britain and Germany, lost nine tenths of their human population all at once. So we're dealing with a massive, almost an extinction, human extinction in various parts of the world all at the same time, and I think that that's entirely possible. That would explain also perhaps how this structure that's now found off of Cuba is where it is. We understand that possibly it was part of a much larger complex. I'm beginning to think that what they're finding there was something much larger originally, and that what they're finding now is just really a small part, a remnant. It was perhaps on a kind of a shelf which sank vertically. That's not impossible. Things like that have known to happen before in the Atlantic, and that this part remained upright, and that's what they're finding.
 
 [01:10:08] Linda Moulton Howe:  
-Oh, yeah. Until I interviewed Frank Joseph this weekend, I had not heard about this Cambridge, England conference on natural catastrophes during Bronze Age civilizations that was held in 1997, and the proceedings were released the following year, and they have a website which I don't know if we would bring that website down, but I'll give it on the air. It's `www.knowledge.co.uk/sis/camproc.htm`, and there you will see. Yeah, you will see all of these papers, and the reason why I thought I would give that out on the air is this what you have just heard? Frank Joseph describe is a summary from this gigantic series of reports that were put together after this conference at Cambridge. And what I asked Frank was, how could there be this kind of evidence of a major catastrophe in 1200 BC, and we don't hear about it?
+Oh, yeah. Until I interviewed Frank Joseph this weekend, I had not heard about this Cambridge, England conference on natural catastrophes during Bronze Age civilizations that was held in 1997, and the proceedings were released the following year, and they have a website which I don't know if we would bring that website down, but I'll give it on the air. It's `www.knowledge.co.uk/sis/camproc.htm`, and there you will see- yeah, you will see all of these papers, and the reason why I thought I would give that out on the air is this what you have just heard Frank Joseph describe is a summary from this gigantic series of reports that were put together after this conference at Cambridge. And what I asked Frank was, "How could there be this kind of evidence of a major catastrophe in 1200 BC, and we don't hear about it?"
 
 [01:11:43] Art Bell:  
 Damn right, like our own navy telling us, for example.
 
 [01:11:46] Linda Moulton Howe:  
-Yeah, and he said that it mystifies him because the information is there, scientists know it, and here it is now beginning to emerge as being so relevant and important to the Atlantis. Possibly,
+Yeah, and he said that it mystifies him because the information is there, scientists know it, and here it is now beginning to emerge as being so relevant and important to the Atlantis. Possibly Atlantis.
 
 [01:12:02] Art Bell:  
 Linda. There is no question about the fact that our navy, which surely patrols the waters in and around Cuba, for example, and elsewhere, would absolutely have to know about this.
