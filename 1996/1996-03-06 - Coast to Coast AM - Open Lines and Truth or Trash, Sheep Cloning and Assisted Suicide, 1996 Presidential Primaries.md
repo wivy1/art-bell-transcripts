@@ -244,13 +244,13 @@ Hey, Art, can you hear me?
 I hear you.
 
 [00:16:56] Caller 5:  
-Yeah, I'm listening to, I guess, the Native American Indian station Khow.
+Yeah, I'm listening to, I guess, the Native American Indian station KHOW.
 
 [00:17:03] Art Bell:  
 Native Native American Indian.
 
 [00:17:05] Caller 5:  
-Khow.
+KHOW.
 
 [00:17:06] Art Bell:  
 In Denver.
@@ -274,7 +274,7 @@ Let's see, Art. What are the chances of you getting Neil Young on Dreamland?
 Neil Young?
 
 [00:17:20] Caller 5:  
-Yeah, he came out with an album in ' 69 called I think it was After the Gold Rush.
+Yeah, he came out with an album in '69 called I think it was After the Gold Rush.
 
 [00:17:29] Art Bell:  
 Why would that qualify him to be? Well, because the song it was the same song After the Gold Rush on the album talks about silver spaceships.
@@ -346,10 +346,10 @@ Hi, Art. I'm from Twin Cities in Minnesota, where KSTP radio.
 You bet, the
 
 [00:19:32] Caller 6:  
-Biggest. Huh? The big one. The big one. That's right. I just wanted to call you and say something about this cloning business. I'm totally against it. I believe that every individual has their own right to exist in their own body, not to be cloned. If people clone, I mean, it'd be like creating a a world full of slaves, almost.
+Biggest. Huh? The big one. The big one. That's right. I just wanted to call you and say something about this cloning business. I'm totally against it. I believe that every individual has their own right to exist in their own body, not to be cloned. If people clone, I mean, it'd be like creating a world full of slaves, almost.
 
 [00:19:51] Art Bell:  
-Well, they they could be slaves. Now it depends on what you think they are. Now you're against the idea, but let's talk about what you think they are. If there was an exact duplicate made of you, what would that be? Would that be a human being with all the rights and with the soul of an individual, or would that be some cheap imitation of you, without a soul and any right to even exist?
+Well, they could be slaves. Now it depends on what you think they are. Now you're against the idea, but let's talk about what you think they are. If there was an exact duplicate made of you, what would that be? Would that be a human being with all the rights and with the soul of an individual, or would that be some cheap imitation of you, without a soul and any right to even exist?
 
 [00:20:22] Caller 6:  
 I consider it without a soul, and I mean, I know this sounds weird, okay?
@@ -394,7 +394,7 @@ I don't know. I I kind of I I look at it, you know, as morally unjust because yo
 All right, well, a creature. All right, a creature. We'll be right back.
 
 [00:22:19] Art Bell:  
-We're talking about a number of things, not too much about politics because I, it's one of those nights for me, and I've kind of hunted up here with politics, Kemp, as you must know today, that's I guess the big news of the day, endorsed Forbes against the best advice of Newt Gingrich, who said if he did he'd be finished in the party. Buchanan said we're going to continue fighting until hell freezes over, and then we're going to fight on the ice. So it sounds like he's staying in. But even he admits Bob Dole is the inevitable nominee. So, you know, I don't know what to say about that except it's not too interesting. We'll see what happens in New York, but even that is not too interesting. There's going to be an opportunity to see the runaway satellite in the morning for about the bottom or south third of the U.S. A line stretching-I'll draw the line for you-and if you're north of this line, this imaginary line I'm going to draw for you, you're not going to see it. If you're south, you've got a pretty good shot. Beginning, I would say, in San Francisco, dipping down to below above Las Vegas, north of Albuquerque, just north of Oklahoma City, then starting up again to Memphis and curving up toward Norfolk, Virginia. If you're south of that line, you've got a pretty good shot. Dallas, for example, at about 5:31 this morning. Here in Las Vegas, about 5:04 in the morning. 5:04 if you're going to be up, and I'll kind of pick some different areas and give you an idea, and you can probably or should be able to adjust your viewing from that. Yuma, Arizona, 5:45 a.m. on the seventh, and I'll look for some more of them here. I believe I've got Los Angeles somewhere, but you get the idea. As well, the shuttle is due to return just after about 4:00 a.m. Pacific time. Now that may make for quite a sight if they're going to Florida, and I wish somebody would tell me. I'm not sure whether they're going to land. I would presume at that time it would be in Florida. If so, it's quite quite a sight to see that shuttle coming in. Quite as quite a sight, and it's very clear here, so we'd get a very good look at it. Now, believe it or not, we've been talking about cloning. They have cloned sheep in Scotland. Scientists just announced they have cloned sheep. It was on CNN last night. Now, cloning means you're producing a precise duplicate, an exact duplicate, not close, not a twin, an exact duplicate with the same DNA, a clone. And there are lots of questions. You know, if they can do it with sheep, then they can do it with us. The process is the same. That means we now have the ability to clone human beings. They just sort of drop that in. They said, " We know it sounds like science fiction, but here it is. It has been done." Now I've had a few faxes on the subject, dear Art. Speaking of cloning, a little humor, and we can use some of that. There was a scientist who had finally perfected the art of cloning. And being a person who was a loner and very much absorbed in his work, he decided to make a clone of himself to handle all the mundane tasks. Well, it worked well. He no longer had to go out and get the groceries, mow the lawn, and all the other little things that took him away from his work in the lab. Unfortunately, the clone developed a very bad habit. He learned to swear and was constantly doing it all over town. Of course, everyone thought it really was the scientist, and he was getting a very bad reputation. He'd spoken to the clone about it numerous times, but to no avail. One night they got into a very serious argument, and it ended up in a fistfight. He punched the clone very hard, and the clone fell down the stairs and was killed. Just then the cops broke down the door and arrested him. Of course, naturally he protested, told the cops that they can't arrest him for murder since it wasn't really a person; it was just a clone that he had created in the lab. Whereupon the cops told him, " We're not arresting you for murder. You're under arrest for making an obscene clone fall." Did you get that? You're under arrest for making an obscene clone fall. Hey, Art, it's good to hear that the long-awaited technology of cloning is finally here. I can imagine the useful applications. We can clone the best soldier in each branch of the armed services and have the world's greatest army. Of course, so could everyone else, but we deal with that later. Or, if someone in your family is a black sheep, you could have them cloned and start all over again. This time, raising or treating them differently. The question of nature vs. nurture could finally be answered. The most important application, of course, would be to clone yourself. Imagine being able to send yourself out for pizza while you stay home and watch the big game. I strongly feel that any ethical questions would be outweighed by these positive uses. Bill, in Seattle, and so it goes. I've got many, many more. First time caller line, you're on the air.
+We're talking about a number of things, not too much about politics because I, it's one of those nights for me, and I've kind of hunted up here with politics, Kemp, as you must know today, that's I guess the big news of the day, endorsed Forbes against the best advice of Newt Gingrich, who said if he did he'd be finished in the party. Buchanan said we're going to continue fighting until hell freezes over, and then we're going to fight on the ice. So it sounds like he's staying in. But even he admits Bob Dole is the inevitable nominee. So, you know, I don't know what to say about that except it's not too interesting. We'll see what happens in New York, but even that is not too interesting. There's going to be an opportunity to see the runaway satellite in the morning for about the bottom or south third of the U.S. A line stretching-I'll draw the line for you-and if you're north of this line, this imaginary line I'm going to draw for you, you're not going to see it. If you're south, you've got a pretty good shot. Beginning, I would say, in San Francisco, dipping down to below above Las Vegas, north of Albuquerque, just north of Oklahoma City, then starting up again to Memphis and curving up toward Norfolk, Virginia. If you're south of that line, you've got a pretty good shot. Dallas, for example, at about 5:31 this morning. Here in Las Vegas, about 5:04 in the morning. 5:04 if you're going to be up, and I'll kind of pick some different areas and give you an idea, and you can probably or should be able to adjust your viewing from that. Yuma, Arizona, 5:45 a.m. on the seventh, and I'll look for some more of them here. I believe I've got Los Angeles somewhere, but you get the idea. As well, the shuttle is due to return just after about 4:00 a.m. Pacific time. Now that may make for quite a sight if they're going to Florida, and I wish somebody would tell me. I'm not sure whether they're going to land. I would presume at that time it would be in Florida. If so, it's quite quite a sight to see that shuttle coming in. Quite as quite a sight, and it's very clear here, so we'd get a very good look at it. Now, believe it or not, we've been talking about cloning. They have cloned sheep in Scotland. Scientists just announced they have cloned sheep. It was on CNN last night. Now, cloning means you're producing a precise duplicate, an exact duplicate, not close, not a twin, an exact duplicate with the same DNA, a clone. And there are lots of questions. You know, if they can do it with sheep, then they can do it with us. The process is the same. That means we now have the ability to clone human beings. They just sort of drop that in. They said, "We know it sounds like science fiction, but here it is. It has been done." Now I've had a few faxes on the subject, dear Art. Speaking of cloning, a little humor, and we can use some of that. There was a scientist who had finally perfected the art of cloning. And being a person who was a loner and very much absorbed in his work, he decided to make a clone of himself to handle all the mundane tasks. Well, it worked well. He no longer had to go out and get the groceries, mow the lawn, and all the other little things that took him away from his work in the lab. Unfortunately, the clone developed a very bad habit. He learned to swear and was constantly doing it all over town. Of course, everyone thought it really was the scientist, and he was getting a very bad reputation. He'd spoken to the clone about it numerous times, but to no avail. One night they got into a very serious argument, and it ended up in a fistfight. He punched the clone very hard, and the clone fell down the stairs and was killed. Just then the cops broke down the door and arrested him. Of course, naturally he protested, told the cops that they can't arrest him for murder since it wasn't really a person; it was just a clone that he had created in the lab. Whereupon the cops told him, "We're not arresting you for murder. You're under arrest for making an obscene clone fall." Did you get that? You're under arrest for making an obscene clone fall. Hey, Art, it's good to hear that the long-awaited technology of cloning is finally here. I can imagine the useful applications. We can clone the best soldier in each branch of the armed services and have the world's greatest army. Of course, so could everyone else, but we deal with that later. Or, if someone in your family is a black sheep, you could have them cloned and start all over again. This time, raising or treating them differently. The question of nature vs. nurture could finally be answered. The most important application, of course, would be to clone yourself. Imagine being able to send yourself out for pizza while you stay home and watch the big game. I strongly feel that any ethical questions would be outweighed by these positive uses. Bill, in Seattle, and so it goes. I've got many, many more. First time caller line, you're on the air.
 
 [00:28:26] Caller 7:  
 Hey, Art.
@@ -433,13 +433,13 @@ Around what time for Phoenix? Do you have? Ah, let me see. Phoenix, Phoenix, Pho
 I'm setting my alarm clock. That's why.
 
 [00:28:56] Art Bell:  
-Ah, let's see. March seventh at six o'h three a.m. is what it says. Six o'h three. Mm-hmm. Pacific. Yes. Okay. Thanks a lot. Okay, so that'd be five o'h three, I guess, right? Pardon? It'd be five o'h three for you.
+Ah, let's see. March 7th at 6:03 a.m. is what it says. 6:03. Mm-hmm. Pacific. Yes. Okay. Thanks a lot. Okay, so that'd be 5:03, I guess, right? Pardon? It'd be 5:03 for you.
 
 [00:29:11] Caller 7:  
-If it's six o'h three Pacific, it would be seven o'h three, right?
+If it's 6:03 Pacific, it would be 7:03, right?
 
 [00:29:14] Art Bell:  
-O three, right? Seven o three.
+O three, right? 7:03.
 
 [00:29:16] Caller 7:  
 Yeah, I believe.
@@ -664,7 +664,7 @@ For the evening, anyway. I'd like to say, the sheep cloning thing?
 Yes.
 
 [00:37:40] Caller 11 (Steve):  
-Okay, and the other facts you read last night and repeated today about the population continuing at a rapid pace.
+Okay, and the other fax you read last night and repeated today about the population continuing at a rapid pace.
 
 [00:37:47] Art Bell:  
 Yes.
@@ -694,13 +694,13 @@ It's real. It really is.
 Yeah.
 
 [00:38:13] Caller 11 (Steve):  
-What about the population thing? It
+What about the population thing? It was on CNN last night.
 
 [00:38:14] Art Bell:  
-Was on CNN last night. Well, I don't know. That's somebody who sent me a fax.
+Well, I don't know. That's somebody who sent me a fax.
 
 [00:38:18] Caller 11 (Steve):  
-Okay. One, one, one last thing for the evening, Art. I wasn't going to tell anybody, but Bill Clinton.
+Okay. One last thing for the evening, Art. I wasn't going to tell anybody, but Bill Clinton.
 
 [00:38:23] Art Bell:  
 Yes.
@@ -715,10 +715,10 @@ Surely you jest. Not kidding. Bill Clinton used to be Steve. Yes, sir.
 No.
 
 [00:38:35] Caller 11 (Steve):  
-Check it out. What was it? What
+Check it out.
 
 [00:38:37] Art Bell:  
-Was his full name?
+What was it? What was his full name?
 
 [00:38:39] Caller 11 (Steve):  
 Stephen J. Clinton.
@@ -777,15 +777,15 @@ Yeah.
 Well, so that-that-that's answered your question. Yeah, there's-you know-there's a good part of animal in human beings.
 
 [00:40:04] Caller 12 (Mike):  
-Yeah. Yeah, but the the question about FEMA, when I first heard that, I immediately thought, gee, maybe they know something we don't.
+Yeah. Yeah, but the question about FEMA, when I first heard that, I immediately thought, gee, maybe they know something we don't.
 
 [00:40:13] Art Bell:  
-Maybe. Thank you very much for the call. Remember when I was a youngster, we stopped near a slaughterhouse, and I had a golden retriever dog, and I had never-I never saw that dog so scared in my whole life. She was whining and crying, and She understood and felt the adjacent death that was going on, and I felt something too. It was really weird.
+Maybe. Thank you very much for the call. Remember when I was a youngster, we stopped near a slaughterhouse, and I had a golden retriever dog, and I had never-I never saw that dog so scared in my whole life. She was whining and crying, and she understood and felt the adjacent death that was going on, and I felt something too. It was really weird.
 
 Slaughterhouse.
 
 [00:41:23] Art Bell:  
-Truth or Trash coming up in about a half hour. Hi Art, just think, if we clone the president, the president can do what he wants, and if it doesn't work out, he can blame his clone instead of the Republicans. John from Detroit. Dear Art, well, well, David Rockefeller's Aaron boy running against David Rockefeller's Aaron boy again. Why am I not surprised? With the exception of Ronald Reagan's first term only, we have been cloning the same president since Wilson. The sheep in Scotland are kid stuff. Bill in Santa Ana. Well said, Bill. Yes, cloned presidents. A race between Bob Dole and Bill Clinton doesn't exactly inspire. Here's somebody who says in Phoenix the satellite time is going to be 5:25 a.m. So there you go. About 15 degrees above the south horizon. Or this. Listen to this, folks. Oh wow, this is incredible. I can't believe my facts got through. Aren't you sound different on the facts from the way you do on the air? Seriously, I'm glad things look good for assisted suicide in Oregon. If the S.O.B.s had let that law stand in the first place, maybe my dying uncle would not have chosen to shoot himself a couple of months ago. He could have gone out with less pain and a great deal more dignity. So we are talking about that because of the decision of the Ninth Circuit Court of Appeals, and it's a fairly controversial decision. Basically, says the anybody with a terminal illness has an absolute right to take their life if they want to. East of the Rockies, you're on the air.
+Truth or Trash coming up in about a half hour. "Hi Art, just think, if we clone the president, the president can do what he wants, and if it doesn't work out, he can blame his clone instead of the Republicans." John from Detroit. "Dear Art, well, well, David Rockefeller's errand boy running against David Rockefeller's errand boy again. Why am I not surprised? With the exception of Ronald Reagan's first term only, we have been cloning the same president since Wilson. The sheep in Scotland are kid stuff." Bill in Santa Ana. Well said, Bill. Yes, cloned presidents. A race between Bob Dole and Bill Clinton doesn't exactly inspire. Here's somebody who says in Phoenix the satellite time is going to be 5:25 a.m. So there you go. About 15 degrees above the south horizon. Or this. Listen to this, folks. Oh wow, this is incredible. I can't believe my fax got through. Art, you sound different on the fax from the way you do on the air? Seriously, I'm glad things look good for assisted suicide in Oregon. If the S.O.B.s had let that law stand in the first place, maybe my dying uncle would not have chosen to shoot himself a couple of months ago. He could have gone out with less pain and a great deal more dignity. So we are talking about that because of the decision of the Ninth Circuit Court of Appeals, and it's a fairly controversial decision. Basically, says the anybody with a terminal illness has an absolute right to take their life if they want to. East of the Rockies, you're on the air.
 
 [00:43:14] Caller 13:  
 Yes, all right. We're talking about clones.
@@ -815,13 +815,13 @@ Same soul, sir.
 Well, will he even want to comb its hair the same way you do? You know.
 
 [00:44:11] Art Bell:  
-Forget the hair, sir. Forget the hair. Same soul. Come on now. I don't
+Forget the hair, sir. Forget the hair. Same soul. Come on now.
 
 [00:44:16] Caller 13:  
-Believe so. I mean, because you
+I don't believe so. I mean, because
 
 [00:44:18] Art Bell:  
-Don't believe. Wait a minute. You don't believe what in souls?
+You don't believe. Wait a minute. You don't believe what, in souls?
 
 [00:44:20] Caller 13:  
 No, I don't believe so. I didn't say soul.
@@ -830,7 +830,7 @@ No, I don't believe so. I didn't say soul.
 Oh, you don't believe so? So it would be the same in every way except the soul.
 
 [00:44:28] Caller 13:  
-Yeah, I mean, what what makes you you is the experiences that have happened to you. I mean, they've cloned trees like the the big thousand year old Sherwood tree.
+Yeah, I mean, what makes you you is the experiences that have happened to you. I mean, they've cloned trees like the big thousand year old Sherwood tree.
 
 [00:44:36] Art Bell:  
 Yes.
@@ -842,7 +842,7 @@ But if you take that and plant it in your yard, Art Bell, you know it might not 
 It's true. Lightning might hit one part of it and make it look different.
 
 [00:44:51] Caller 13:  
-And think about it. I mean, if if you were your own clone, would you do what you say? I mean, probably not, because you have strong willpower. You
+And think about it. I mean, if you were your own clone, would you do what you say? I mean, probably not, because you have strong willpower. You
 
 [00:45:01] Art Bell:  
 Clone have willpower?
@@ -863,7 +863,7 @@ I, I think it would be a separate individual, but it gets-
 I mean, twins are very much the same, and they're not always the same exactly. But if you took one and separated, and they grew up in Michigan, and you took another one and you know put it in L.A., they're they're not going to be the same.
 
 [00:45:31] Art Bell:  
-But there have been look, I I'm not giving up here because there have been some very interesting experiments with twins that have grown up in different places, and the truth is the similarities are so striking, the paths in life are so similar that it would scare you to death. Now that's a twin. That's not a clone. A clone is an exact duplicate of yourself. That's what they have done with sheep in Scotland, according to CNN. And if they can do that with sheep in Scotland, they can do it with people in Detroit, or LA, or wherever. And I, I really think they might be doing it right now. The fact they've done it in Scotland means it can be done. If you can do it with sheep, you can do it with humans. And what have you produced? What have you produced? There is a reasonable philosophical argument to be had about what that being is. Is it a separate entity, a soul? Does it have a soul of its own? Is the soul the only difference between clone A and clone B and clone C and clone D? I don't know. West of the Rockies, you're on the air.
+But there have been look, I'm not giving up here because there have been some very interesting experiments with twins that have grown up in different places, and the truth is the similarities are so striking, the paths in life are so similar that it would scare you to death. Now that's a twin. That's not a clone. A clone is an exact duplicate of yourself. That's what they have done with sheep in Scotland, according to CNN. And if they can do that with sheep in Scotland, they can do it with people in Detroit, or LA, or wherever. And I, I really think they might be doing it right now. The fact they've done it in Scotland means it can be done. If you can do it with sheep, you can do it with humans. And what have you produced? What have you produced? There is a reasonable philosophical argument to be had about what that being is. Is it a separate entity, a soul? Does it have a soul of its own? Is the soul the only difference between clone A and clone B and clone C and clone D? I don't know. West of the Rockies, you're on the air.
 
 [00:46:49] Caller 14 (Daryl):  
 Hi, Mr. Bell. This is Daryl in Salt Lake.
@@ -976,10 +976,10 @@ I think that's a good idea that they've given dignity to people like that. My fa
 Sure.
 
 [00:50:08] Caller 15 (Mark):  
-And the the fellow went off on this. Really made this all. He actually went off within one hour of his actual birth date and birth time, and did it with great dignity.
+And the fellow went off on this. Really made this all. He actually went off within one hour of his actual birth date and birth time, and did it with great dignity.
 
 [00:50:22] Art Bell:  
-Well, I I do favor it. I know that a lot of people think it leads to a very slippery slope, but I I think that here is one place you do have choice. It's your life, not another. It's yours, and if you decide you're not going to suffer a lingering, expensive, painful death, I'm sorry. To me, that's your choice. I
+Well, I do favor it. I know that a lot of people think it leads to a very slippery slope, but I I think that here is one place you do have choice. It's your life, not another. It's yours, and if you decide you're not going to suffer a lingering, expensive, painful death, I'm sorry. To me, that's your choice. I
 
 [00:50:44] Caller 15 (Mark):  
 I think so too. And I've got one thing I want you ask Hoagland when you talk to him next.
@@ -1042,7 +1042,7 @@ It's my hope that that Mr. Dole will get the nomination and choose a vice presid
 Can you believe that, Steve? Listen, we've got a terrible connection. What do you want to say about cloning?
 
 [00:52:58] Caller 16:  
-Oh well, I I I'm just really I'm just really scared of the whole cloning thing. I think it's I think it's wrong. And what I wonder is, they clone these things, and and do you have to? I mean, say you go out and you have a clone mate of yourself. do you then have to wait for this thing to to grow up? I mean, it's going to be an embryo, right?
+Oh well, I'm just really scared of the whole cloning thing. I think it's wrong. And what I wonder is, they clone these things, and do you have to? I mean, say you go out and you have a clone mate of yourself. Do you then have to wait for this thing to grow up? I mean, it's going to be an embryo, right?
 
 [00:53:20] Art Bell:  
 Yes, but presumably we could begin to clone. Well, for example, listen on the radio, sir. Boy, that's a terrible connection. Why not clone five or six similar beings, or maybe there's not even really a limit? Beginning all at the same time, then you would have five or six identical beings. I'm going to be generous here, and I'm going to say beings. And I don't the uses, you know, would be endless. I mean, you, for example, sir, could be home tilting a cold one while your clone was out doing the five hours a night in the truck. Oh, I tell you, science is moving. I think a little fast for our social ability to deal with it, and that too is part of the quickening. But it is very interesting. Cloning-they actually have so that you've got to know. I'm telling you the truth. CNN last night reported that a Scottish scientists have indeed now cloned sheep. Actually, cloned sheep. West of the Rockies, you're on the air. Hi.
@@ -1111,7 +1111,7 @@ There are,
 And it's nice to have a format.
 
 [00:56:55] Art Bell:  
-And this is the home for them, ma'am. Thank you very much for the call. The strange, the unusual, the bizarre, the different-this is definitely the home for it. And I don't mind, as I keep saying, there really is an awful lot more to life than politics. And I now, every now and then, I just sort of get up here with politics. I mean, I could do it, you know, I can. And but I just-I don't know. I get excited about it when something exciting happens. But right now, all I see ahead is dole, dole, dole, dole. Far as the eye can see, it's dole, and I am uninspired. I go back to my famous favorite statement made by a little CNN gal the other night: voting for for Bob Dole, kind of like kissing your sister. Nobody's doing it with much passion, but they are doing it. Art could could this cloning thing be the abomination that causes desolation? Think about it. Could a soulless being created by humans actually become the anti-human or anti-Christ? Sounds like a very bad B movie, don't you think, Vicky in Farmington, New Mexico? Vicky, life in the modern U.S. of A. is kind of like a bad B movie. Many days, of the Rockies, you're on the air. Hello.
+And this is the home for them, ma'am. Thank you very much for the call. The strange, the unusual, the bizarre, the different-this is definitely the home for it. And I don't mind, as I keep saying, there really is an awful lot more to life than politics. And I now, every now and then, I just sort of get up here with politics. I mean, I could do it, you know, I can. And but I just-I don't know. I get excited about it when something exciting happens. But right now, all I see ahead is Dole, Dole, Dole, Dole. Far as the eye can see, it's Dole, and I am uninspired. I go back to my famous favorite statement made by a little CNN gal the other night: voting for Bob Dole, kind of like kissing your sister. Nobody's doing it with much passion, but they are doing it. "Art, could this cloning thing be the abomination that causes desolation? Think about it. Could a soulless being created by humans actually become the anti-human or anti-Christ? Sounds like a very bad B movie, don't you think?" Vicky in Farmington, New Mexico. Vicky, life in the modern U.S. of A. is kind of like a bad B movie. Many days, of the Rockies, you're on the air. Hello.
 
 [00:58:32] Caller 18 (Jack):  
 Yes, it's Jack in Charleston, South Carolina.
@@ -1126,10 +1126,10 @@ I think that OJ missed his chance to use the cloning defense. I want to ask you 
 Oh, sure.
 
 [00:58:48] Caller 18 (Jack):  
-Because I was trying to, rather than going to my bookshelf and looking, do you know which story has had ethical suicide centers in it? And they
+Because I was trying to, rather than going to my bookshelf and looking, do you know which story has had ethical suicide centers in it? And they stole the idea.
 
 [00:59:01] Art Bell:  
-Stole the idea. Now I should be able to immediately tell you, and I can't. I'm sorry. It'll come to me.
+Now I should be able to immediately tell you, and I can't. I'm sorry. It'll come to me.
 
 [00:59:06] Caller 18 (Jack):  
 And they stole the idea from Kurt Vonnegut for Soylent Green, by the way. Soylent Green, yeah. I'm thinking about Crossfire. You had Hurricane Hugo in 1989, and I lost my cable for about six weeks. And before that, you know, Crossfire was Tom Braden on the left, and Pat Buchanan, of course, on the right. Yes. And after I got my cable back six weeks later, it was when Michael Kinsley was worst there. Do you know what ever happened to Tom Braden?
@@ -1162,7 +1162,7 @@ Oh, that's good.
 I have sort of a general loose theory that people who argue every single day from the left eventually spontaneously combust. Okay. In other words, once you reach a certain level of insincerity and you have told one lie too many, and the level of hypocrisy reaches an absolute zenith, you combust. You self-eliminate. You turn into ash, and so we will see a continuing line of people arguing and then turning into flames from the left. I have no idea what I'm talking about, but you get you get what I'm saying, don't you? Yeah. See you later. No, I don't know what happened to them. I'm sure they're still around somewhere. We'll be right back.
 
 [01:01:56] Art Bell:  
-Hot off the fax machine, and it goes with the topic that we've been discussing for a couple of days now about anxiety and all the rest of that. Art, yes, I too have the feeling of impending dole. Impending dole, and that's about as much as I want to say about politics, because I'm in finally here in a mood where I would like to play some truth or trash, and we're going to do that here in a minute. I'll tell you about it now. Somebody sent this to me, and I thought, well, I guess first I better tell you what is truth or trash. A lot of you will never have heard it. It is an opportunity for one person at a time to come on the air and tell a story, and I establish a special phone line for calling in with truth or trash stories. Now, the story you tell should be kinky and weird. No UFO stories. No ghost stories, unless they're really cool, because we have no way of adequately letting the audience judge such a story. You know, it's kind of like you're word against. So we don't do those. What we want are weird and bizarre stories, things that have happened to you in life that are almost beyond the pale. I have an example here, and we let you tell us your story. And by the way, one thing I should add: if you want, it can be a boldface lie, in other words, utter trash. But your challenge is to lie so well that you fool our audience, because after you have told your story, I will put you on hold, and I will then inquire of those calling whether they believe your story is truth or trash. Now the audience is allowed to ask questions of the storyteller. I will be the judge of the stories. If your story is not cool enough, I will not submit it to the panel. That's the name of that tune. So then we will go and survey three out of four, and we will see whether the audience thinks you have told the absolute truth or whether it's total garbage. And if your job is to fool them, one way or the other. So if you are a good prevaricator, or you have a true, absolutely true but hard to believe story to tell, either way, we'd love to have you participate. Now, as of this moment, the truth or trash line is: everybody else, don't call. The only place you can tell a story is on this one line. Area code seven o two seven two seven one two two two. Now write it down. That's the only place you can call to tell a story: seven o two seven two seven one two two two. Now here's what got me started. I got the following in email from Dave. I work nights at a local grocery store as a night stalker. Sorry, night stocker. Three of us on the crew keep our dials set at KOMO 1000 AM to listen to your show. We especially enjoyed the Halloween special and Truth or Trash. Thus, I have a Truth or Trash for you. Understandably, I realize these segments are sporadic, but I just had to tell this story. I grew up in a Seattle area house that was built by a doctor early in the century. He used the building as his home and office, and his reputation is spotless among the older community members. He died in the early 60s, and his wife sold the multiple bedroom house to my parents. With five boys in the family, we enjoyed the space inside and the large yard outside. Well, when I was in the first grade, we were studying archaeology, and the teacher-that's pretty heavy for the first grade-and the teacher wanted us to go home and try a little digging in our own backyard. My closest friend at the time, Anthony, and myself began chipping away at a grass-covered mound in the yard, and we were thrilled to find a bone for show and tell. We figured it to be a dog bone, and the teacher displayed the find right along with the rest of the classes digging treasures in glass case in the hallway. One day the next week, I noticed our bone was gone. Asking the teacher, I found that someone thought the bone smelled bad, so it was thrown away. Disheartened, I vowed to dig up another that very day. Well, upon my arrival home, I could see a number of unfamiliar cars in the driveway. Mom and Dad met me at the end of the driveway, and our car said we were going to stay at our grandparents for a few days. When I asked about the strange cars, they said our septic system needed some work. A few days later, we returned home to find the cars gone, along with the grassy mound in the backyard, which must be the location of the septic tank. Well, a few years ago, my parents were selling the house to move into something more manageable with all the kids out of the house. They were itching to get away, so I volunteered to watch the place while they made the week-long trip to Reno. Real estate agent dropped by with a few prospective buyers, and I accompanied them about the yard. A question was asked about the septic system, and I showed them where I figured the tank to exist. The agent looked at me quizzically. " It's on the other side of the house," he said. I disagreed until he, until he showed me a site plan drawn up by my father, clearly showing the septic tank on the other side of the property. The next day, I began digging into records at the county building department. I found the well log and approved septic tank plan for the location noted by my dad. There was no record of any changes to the system in the mid ' 60s. Now, mom and dad weren't due back home for a few days, so I decided to do a little more archaeological study. Our local police chief, an old friend of the family, saw me digging in the yard and stopped to make some cracks about digging to China. Didn't your parents fix that septic system years ago? He said. My pickaxe froze in midair above my head. Talking with the chief, I found that he was told all the commotion during that week back in ' 68 was just some septic tank work. He offered to do a little more investigating for me. Next night, about nine o'clock at night, there was a knock at the door. The police chief had a strange look on his face. He said, " Forget the septic tank thing. Don't ask me anything. This is too confusing and dangerous to mess with. Let your parents sell the place and move on." But what about? I began to say. Just forget it, he said. I was young, and impressionable. But I'm willing to take that risk today. I've begun an investigation into this situation. Maybe the good doctor wasn't so good. Truth or trash? Well, I have no way of knowing whether that story is true or not. And what I'm going to do is take three quick, maybe four quick calls, and find out whether you think that is truth or trash. And then we will depend on him emailing or faxing us with a result. But you've got to admit it's a hell of a story. Do you think that story was truth or trash?
+Hot off the fax machine, and it goes with the topic that we've been discussing for a couple of days now about anxiety and all the rest of that. "Art, yes, I too have the feeling of impending Dole." Impending Dole, and that's about as much as I want to say about politics, because I'm in finally here in a mood where I would like to play some truth or trash, and we're going to do that here in a minute. I'll tell you about it now. Somebody sent this to me, and I thought, well, I guess first I better tell you what is truth or trash. A lot of you will never have heard it. It is an opportunity for one person at a time to come on the air and tell a story, and I establish a special phone line for calling in with truth or trash stories. Now, the story you tell should be kinky and weird. No UFO stories. No ghost stories, unless they're really cool, because we have no way of adequately letting the audience judge such a story. You know, it's kind of like you're word against. So we don't do those. What we want are weird and bizarre stories, things that have happened to you in life that are almost beyond the pale. I have an example here, and we let you tell us your story. And by the way, one thing I should add: if you want, it can be a boldface lie, in other words, utter trash. But your challenge is to lie so well that you fool our audience, because after you have told your story, I will put you on hold, and I will then inquire of those calling whether they believe your story is truth or trash. Now the audience is allowed to ask questions of the storyteller. I will be the judge of the stories. If your story is not cool enough, I will not submit it to the panel. That's the name of that tune. So then we will go and survey three out of four, and we will see whether the audience thinks you have told the absolute truth or whether it's total garbage. And if your job is to fool them, one way or the other. So if you are a good prevaricator, or you have a true, absolutely true but hard to believe story to tell, either way, we'd love to have you participate. Now, as of this moment, the truth or trash line is: everybody else, don't call. The only place you can tell a story is on this one line. Area code seven o two seven two seven one two two two. Now write it down. That's the only place you can call to tell a story: seven o two seven two seven one two two two. Now here's what got me started. I got the following in email from Dave. I work nights at a local grocery store as a night stalker. Sorry, night stocker. Three of us on the crew keep our dials set at KOMO 1000 AM to listen to your show. We especially enjoyed the Halloween special and Truth or Trash. Thus, I have a Truth or Trash for you. Understandably, I realize these segments are sporadic, but I just had to tell this story. I grew up in a Seattle area house that was built by a doctor early in the century. He used the building as his home and office, and his reputation is spotless among the older community members. He died in the early 60s, and his wife sold the multiple bedroom house to my parents. With five boys in the family, we enjoyed the space inside and the large yard outside. Well, when I was in the first grade, we were studying archaeology, and the teacher-that's pretty heavy for the first grade-and the teacher wanted us to go home and try a little digging in our own backyard. My closest friend at the time, Anthony, and myself began chipping away at a grass-covered mound in the yard, and we were thrilled to find a bone for show and tell. We figured it to be a dog bone, and the teacher displayed the find right along with the rest of the classes digging treasures in glass case in the hallway. One day the next week, I noticed our bone was gone. Asking the teacher, I found that someone thought the bone smelled bad, so it was thrown away. Disheartened, I vowed to dig up another that very day. Well, upon my arrival home, I could see a number of unfamiliar cars in the driveway. Mom and Dad met me at the end of the driveway, and our car said we were going to stay at our grandparents for a few days. When I asked about the strange cars, they said our septic system needed some work. A few days later, we returned home to find the cars gone, along with the grassy mound in the backyard, which must be the location of the septic tank. Well, a few years ago, my parents were selling the house to move into something more manageable with all the kids out of the house. They were itching to get away, so I volunteered to watch the place while they made the week-long trip to Reno. Real estate agent dropped by with a few prospective buyers, and I accompanied them about the yard. A question was asked about the septic system, and I showed them where I figured the tank to exist. The agent looked at me quizzically. " It's on the other side of the house," he said. I disagreed until he, until he showed me a site plan drawn up by my father, clearly showing the septic tank on the other side of the property. The next day, I began digging into records at the county building department. I found the well log and approved septic tank plan for the location noted by my dad. There was no record of any changes to the system in the mid-'60s. Now, mom and dad weren't due back home for a few days, so I decided to do a little more archaeological study. Our local police chief, an old friend of the family, saw me digging in the yard and stopped to make some cracks about digging to China. Didn't your parents fix that septic system years ago? He said. My pickaxe froze in midair above my head. Talking with the chief, I found that he was told all the commotion during that week back in '68 was just some septic tank work. He offered to do a little more investigating for me. Next night, about nine o'clock at night, there was a knock at the door. The police chief had a strange look on his face. He said, " Forget the septic tank thing. Don't ask me anything. This is too confusing and dangerous to mess with. Let your parents sell the place and move on." But what about? I began to say. Just forget it, he said. I was young, and impressionable. But I'm willing to take that risk today. I've begun an investigation into this situation. Maybe the good doctor wasn't so good. Truth or trash? Well, I have no way of knowing whether that story is true or not. And what I'm going to do is take three quick, maybe four quick calls, and find out whether you think that is truth or trash. And then we will depend on him emailing or faxing us with a result. But you've got to admit it's a hell of a story. Do you think that story was truth or trash?
 
 [01:10:27] Caller 19:  
 I'd say the truth.
@@ -1345,10 +1345,10 @@ Uh-
 Call the wildcard lines, area 702-727-1295.
 
 [01:16:39] Caller 26:  
-I I do not have my radio right now, so I had no idea what's been going on. I've just been. Well,
+I I do not have my radio right now, so I had no idea what's been going on. I've just been.
 
 [01:16:44] Art Bell:  
-Then you shouldn't call. You should never call.
+Well, then you shouldn't call. You should never call.
 
 [01:16:46] Caller 26:  
 Oh, okay. I'm sorry.
@@ -1447,10 +1447,10 @@ I'm sure she had more to the. I think it's true, but I'm wondering why she could
 All right, Velma, do you have an answer, or was that the story?
 
 [01:19:04] Caller 25 (Velma):  
-That is the story. All right,
+That is the story.
 
 [01:19:06] Art Bell:  
-There you are.
+All right, there you are.
 
 [01:19:06] Caller 25 (Velma):  
 It is. Only I did try one more time about five years ago, and I even picked another one of his books. I thought, well, well.
@@ -1468,10 +1468,10 @@ I understand. So the answer is, Velma, it's absolutely true.
 Absolutely true. Well, the panel got you. They said it was true. You told it too well. We'll be right back.
 
 [01:20:08] Art Bell:  
-This is a big favor from Jim in Honolulu, Honolulu. After a quick review of all the SatTrac orbital predictions for the Tethered Satellite System TSS, Florida is the best place to observe on Thursday, March 7th, today. The best pass over Florida should be at 5:53 a.m. and last for about 10 minutes. Here are some details if you're interested. From Jacksonville, Florida, 32 degrees, 32.3 above the horizon at the peak. Miami will be 87.1 above at the peak, and Orlando 46.7 at the peak. Note that in Miami, it will be directly overhead at about 5:58 a.m. Eastern Standard Time. A pair of binoculars makes it even more interesting. Art, I've seen this thing, and it's worth missing breakfast for just a glimpse. Hope to hear the impressions of some of your lucky Florida listeners. And now to our Truth or Trash line. Hello there. Yeah,
+This is a big favor from Jim in Honolulu, Honolulu. After a quick review of all the SatTrac orbital predictions for the Tethered Satellite System TSS, Florida is the best place to observe on Thursday, March 7th, today. The best pass over Florida should be at 5:53 a.m. and last for about 10 minutes. Here are some details if you're interested. From Jacksonville, Florida, 32 degrees, 32.3 above the horizon at the peak. Miami will be 87.1 above at the peak, and Orlando 46.7 at the peak. Note that in Miami, it will be directly overhead at about 5:58 a.m. Eastern Standard Time. A pair of binoculars makes it even more interesting. Art, I've seen this thing, and it's worth missing breakfast for just a glimpse. Hope to hear the impressions of some of your lucky Florida listeners. And now to our Truth or Trash line. Hello there.
 
 [01:21:17] Caller 32 (Cy):  
-It's Cy in Bakersfield, California.
+Yeah, it's Cy in Bakersfield, California.
 
 [01:21:19] Art Bell:  
 What is your first name?
@@ -1507,7 +1507,7 @@ And real good friends of ours, and they came up one weekend in the summer, and t
 Yes.
 
 [01:22:12] Caller 32 (Cy):  
-Up in Monterey, it was going to be a big thing. And I asked my mom if we could go, and she said, " No, you're 17." I was a good Mormon boy. She said, " No, I want my son going with all these guys and girls, and a couple of guys looked kind of scary, and he's not going to go out of town overnight." And you know, I couldn't go. Disappointed. And the rest is history as far as the Monterey Pop Festival, about a few weeks later, the the band came back to Bakersfield,
+Up in Monterey, it was going to be a big thing. And I asked my mom if we could go, and she said, " No, you're 17." I was a good Mormon boy. She said, " No, I want my son going with all these guys and girls, and a couple of guys looked kind of scary, and he's not going to go out of town overnight." And you know, I couldn't go. Disappointed. And the rest is history as far as the Monterey Pop Festival, about a few weeks later, the band came back to Bakersfield,
 
 [01:22:35] Art Bell:  
 Right.
@@ -1636,13 +1636,13 @@ That was brush. My brush was immortal. Primed in, yeah, very true story.
 Yeah, you'd have
 
 [01:26:29] Caller 32 (Cy):  
-Been. Story I've told a million times. In fact, now one guy was pretty close. It was the first FM station in Bakersfield. It was KIFM. It was pretty much the first. The first station. It was the first back in ' 67. You didn't have you. You didn't have much AOL in those days.
+Been. Story I've told a million times. In fact, now one guy was pretty close. It was the first FM station in Bakersfield. It was KIFM. It was pretty much the first. The first station. It was the first back in '67. You didn't have you. You didn't have much AOL in those days.
 
 [01:26:46] Art Bell:  
-Man, that must have been a really a a big temptation. I mean, there were a lot of good-looking women around, Charlie, and there was a lot going on-sex, drugs, and rock and roll, as you said. But well, you know what? You better go back and thank your mama.
+Man, that must have been a really a big temptation. I mean, there were a lot of good-looking women around, Charlie, and there was a lot going on-sex, drugs, and rock and roll, as you said. But well, you know what? You better go back and thank your mama.
 
 [01:27:02] Caller 32 (Cy):  
-Yeah, now my friend still thanks me today that I talked him out of out of that.
+Yeah, now my friend still thanks me today that I talked him out of that.
 
 [01:27:06] Art Bell:  
 All right. Well, you you fooled him, but good, Cy.
@@ -1678,7 +1678,7 @@ Yeah, sure. Well, actually, I have two.
 Well, we can only take one, Jim. The best one.
 
 [01:28:08] Caller 37 (Jim):  
-Okay. just around 1964, I had a ' 64 Le Mans. You know how the bumpers are shaped on them?
+Okay. Just around 1964, I had a '64 Le Mans. You know how the bumpers are shaped on them?
 
 [01:28:19] Art Bell:  
 Not exactly.
@@ -1696,7 +1696,7 @@ Okay.
 Yeah.
 
 [01:28:24] Caller 37 (Jim):  
-Out with a bunch of friends of mine, riding around doing things teenagers shouldn't be doing, got to the house to drop a buddy off, and my car wouldn't start. He lived up on a hill, and somebody said, " Hey, why don't you go up and you know bring the car down and help jump me off?" So I'm standing there trying to get the hood open, and all of a sudden somebody says, " Oh my gosh!" And I looked up just in time to see a ' 74 Buick Wildcat rolling backwards down the driveway toward me.
+Out with a bunch of friends of mine, riding around doing things teenagers shouldn't be doing, got to the house to drop a buddy off, and my car wouldn't start. He lived up on a hill, and somebody said, "Hey, why don't you go up and you know bring the car down and help jump me off?" So I'm standing there trying to get the hood open, and all of a sudden somebody says, " Oh my gosh!" And I looked up just in time to see a '74 Buick Wildcat rolling backwards down the driveway toward me.
 
 [01:28:59] Art Bell:  
 Oh my god!
@@ -1723,7 +1723,7 @@ Really?
 Completely. It's just I think it's the delivery.
 
 [01:30:07] Art Bell:  
-You didn't like his delivery. Correct. All right. I I appreciate your call and didn't like his delivery. Now remember, you can ask questions. I mean, if there's something that's really piquing your interest or that could sway you one way or the other, Jim is sitting here ready to answer your questions. East of the Rockies, you're on the air. Jim's bumper story from Tupelo: Truth or Trash?
+You didn't like his delivery. Correct. All right. I appreciate your call and didn't like his delivery. Now remember, you can ask questions. I mean, if there's something that's really piquing your interest or that could sway you one way or the other, Jim is sitting here ready to answer your questions. East of the Rockies, you're on the air. Jim's bumper story from Tupelo: Truth or Trash?
 
 [01:30:32] Caller 39:  
 Definitely the truth.
@@ -1735,22 +1735,22 @@ Truth. Really?
 Yep.
 
 [01:30:36] Art Bell:  
-What makes you say that? How do you think? Why do you think that any human being could stand having his knees crushed up against a bumper to the point they put Big Ben in it and not have any damage.
+What makes you say that? How do you think? Why do you think that any human being could stand having his knees crushed up against a bumper to the point they put big dent in it and not have any damage?
 
 [01:30:47] Caller 39:  
-Well, just the way he sounded,
+Well, just the way he sounded, basically.
 
 [01:30:51] Art Bell:  
-Basically. Oh, you went by his voice. All right. Well, that's how Clinton got elected. Wildcard line, you're on the air. What do you think of Jim's bumped knee story? Truth or trash?
+Oh, you went by his voice. All right. Well, that's how Clinton got elected. Wildcard line, you're on the air. What do you think of Jim's bumped knee story? Truth or trash?
 
 [01:31:03] Caller 40:  
 I think it sounded to me like trash, but just the way that he told the story, Art, I think that it could be true.
 
 [01:31:12] Art Bell:  
-So you're going? So I'm
+So you're going?
 
 [01:31:13] Caller 40:  
-Going true. I the story sounds too far too far fetched to believe, but the way that he told it, I find it believable.
+So I'm going true. I- the story sounds too far-fetched to believe, but the way that he told it, I find it believable.
 
 [01:31:21] Art Bell:  
 Okay. Where are you?
@@ -1774,19 +1774,19 @@ I say it's trash. I think he messed up on the years, didn't he say a 1974 Wildca
 No, now let's find out. Let's check this out, Jim.
 
 [01:31:46] Caller 37 (Jim):  
-My car was a ' 64. Mine, his was a ' 74 Wildcat.
+My car was a '64. Mine, his was a '74 Wildcat.
 
 [01:31:50] Caller 41:  
-And you said it happened in ' 64? Got to be trash.
+And you said it happened in '64? Got to be trash.
 
 [01:31:52] Caller 37 (Jim):  
-No, it didn't happen in ' 64.
+No, it didn't happen in '64.
 
 [01:31:54] Caller 41:  
 Oh, okay.
 
 [01:31:55] Caller 37 (Jim):  
-My car was a ' 64, but it was an older car.
+My car was a '64, but it was an older car.
 
 [01:31:59] Caller 41:  
 Well, I still think it's trash.
@@ -1845,17 +1845,14 @@ Good enough. All right, Chris. Do you have a good story?
 [01:33:29] Caller 42 (Chris):  
 Yeah.
 
-[01:33:30] Art Bell:  
-Well, I
-
 [01:33:30] Caller 42 (Chris):  
-Think it is.
+Well, I think it is.
 
 [01:33:31] Art Bell:  
 Well, lay it on us.
 
 [01:33:32] Caller 42 (Chris):  
-All right. in let's see, about 1978, my grandfather died.
+All right. In, let's see, about 1978, my grandfather died.
 
 [01:33:38] Art Bell:  
 Yes.
@@ -1984,10 +1981,10 @@ You think the Oregon authorities chased her all over the country, taking away he
 I wouldn't doubt that a bit.
 
 [01:42:58] Art Bell:  
-Are you in
+Are you in Oregon?
 
 [01:42:58] Caller 44:  
-Oregon? Washington, Vancouver. All right.
+Washington, Vancouver. All right.
 
 [01:43:04] Art Bell:  
 Well, all right. I think that's kind of a cynical comment on our government, huh? Now we'll see. This is going to be interesting. Wildcard line, you're on the air. What do you think of Dolores's story of torture by Oregon government officials?
@@ -2011,13 +2008,13 @@ She was kind of, she was getting angrier as the story went on. I do agree.
 I do agree.
 
 [01:43:36] Caller 45:  
-I I live in Washington myself, so
+I live in Washington myself, so
 
 [01:43:38] Art Bell:  
-I see. And
+I see.
 
 [01:43:39] Caller 45:  
-I I I know a girl from Oregon who who went almost to the same thing, so that's why I kind of think it's.
+And I know a girl from Oregon who went almost to the same thing, so that's why I kind of think it's.
 
 [01:43:45] Art Bell:  
 That's incredible. All right, thank you very much. My God, we're cynical out there. Wildcard line, you're on the air. Hello, what do you think of Dolores's story?
@@ -2029,13 +2026,7 @@ I have to say, it is truth. Really? about five years ago, I about wouldn't belie
 You've been ruined.
 
 [01:44:09] Caller 46:  
-I have. I've losing faith in the government,
-
-[01:44:12] Art Bell:  
-And
-
-[01:44:12] Caller 46:  
-Like you discussed a couple nights ago, that you know we are the government.
+I have. I've losing faith in the government, and like you discussed a couple nights ago, that you know we are the government.
 
 [01:44:16] Art Bell:  
 Yes, we are.
@@ -2299,13 +2290,13 @@ And I'm heading off, and I hear I hear my friend fall. You know, he's down along
 Yeah.
 
 [01:51:23] Caller 53 (Todd):  
-So I walk over, and then it wasn't Bruce. Bruce does not smell that bad, just to put it succinctly. Really. The hair stood up on the back of my neck. I was looking for a tree to climb, but because the snow gets pretty deep there in the winter times, the branches they you know are all small and stunted. scared the heck out of me. I just backed up, took off, turned out I had passed Bruce. It was not Bruce, and basically, I believe we were peeked by a Bigfoot and ended up smelling him. All right, Todd, can you hold on?
+So I walk over, and then it wasn't Bruce. Bruce does not smell that bad, just to put it succinctly. Really. The hair stood up on the back of my neck. I was looking for a tree to climb, but because the snow gets pretty deep there in the winter times, the branches they you know are all small and stunted. Scared the heck out of me. I just backed up, took off, turned out I had passed Bruce. It was not Bruce, and basically, I believe we were peeked by a Bigfoot and ended up smelling him. All right, Todd, can you hold on?
 
 [01:51:55] Caller 53 (Todd):  
 Yes, sir.
 
 [01:51:55] Art Bell:  
-All right, I'm putting you on hold. I have a commercial I've got to do while people consider what you just said. Todd, peeked by Bigfoot, truth or trash? Well, okay, here we go. Peaked by Bigfoot. Can you imagine the side of the tent coming up? The stench of Bigfoot wafting through the tent. West of the Rockies, you're on the air. What do you think of Todd's Peaked by Bigfoot story?
+All right, I'm putting you on hold. I have a commercial I've got to do while people consider what you just said. Todd, peeked by Bigfoot, truth or trash? Well, okay, here we go. Peeked by Bigfoot. Can you imagine the side of the tent coming up? The stench of Bigfoot wafting through the tent. West of the Rockies, you're on the air. What do you think of Todd's Peeked by Bigfoot story?
 
 [01:52:54] Caller 54 (Rebecca):  
 Well, actually, I believe it's true. This is Rebecca calling from Marysville.
@@ -2314,10 +2305,10 @@ Well, actually, I believe it's true. This is Rebecca calling from Marysville.
 Hi, Rebecca. You think it's true?
 
 [01:53:00] Caller 54 (Rebecca):  
-I think it's true. In fact, my brother Tom had a very similar experience in the Cascade Mountains on a camping trip at least 12, 13 years ago. So I believe that it's 100% true because my brother had a witness. His friend also had seen something that looked very strange and looked like Bigfoot, as we know it. Sort
+I think it's true. In fact, my brother Tom had a very similar experience in the Cascade Mountains on a camping trip at least 12, 13 years ago. So I believe that it's 100% true because my brother had a witness. His friend also had seen something that looked very strange and looked like Bigfoot, as we know it.
 
 [01:53:20] Art Bell:  
-Of Sasquatch.
+Sort of Sasquatch.
 
 [01:53:21] Caller 54 (Rebecca):  
 Exactly.
@@ -2419,7 +2410,7 @@ That's disgusting. What did you do with it?
 We threw it back in the lake. We're
 
 [01:55:49] Art Bell:  
-So. Well, you know, you know, you'd have to, you'd have to wonder about that. I mean, would that be the right thing to do, or could you're throwing that two-tailed fish back in the lake, possibly have caused or allowed it to multiply, causing more two-tailed fish and genetic change forever? Have you ever wondered about that?
+So. Well, you know, you'd have to wonder about that. I mean, would that be the right thing to do, or could you're throwing that two-tailed fish back in the lake, possibly have caused or allowed it to multiply, causing more two-tailed fish and genetic change forever? Have you ever wondered about that?
 
 [01:56:10] Caller 57 (Owen):  
 Well, I don't know. We never fished on that lake again. I'll tell you, we got off that lake mighty quick.
@@ -2479,10 +2470,10 @@ Oh man.
 Yeah, but
 
 [01:57:24] Art Bell:  
-Would you have thrown it back? No,
+Would you have thrown it back?
 
 [01:57:26] Caller 59:  
-I wouldn't have.
+No, I wouldn't have.
 
 [01:57:26] Art Bell:  
 No, you would have put it in formaldehyde, or you would have just
@@ -2839,10 +2830,10 @@ I sure do.
 Why? I mean, it's a pretty tall tale.
 
 [02:10:50] Caller 71 (James):  
-Well, I I think that trading cigarettes for vodka's a good idea. I'd try it
+Well, I think that trading cigarettes for vodka's a good idea. I'd try it if I was you.
 
 [02:10:55] Art Bell:  
-If I was you. Well, they got his vodka anyway, according to his story. All right.
+Well, they got his vodka anyway, according to his story. All right.
 
 [02:11:00] Caller 71 (James):  
 Probably drank it.
@@ -2854,10 +2845,10 @@ Well, they-you know-they probably did. Thank you very much for the call. I mean,
 I think it's not true.
 
 [02:11:24] Art Bell:  
-The trash. In other words, you think it's absolute
+The trash. In other words, you think it's absolute trash.
 
 [02:11:26] Caller 72:  
-Trash. Trash.
+Trash.
 
 [02:11:27] Art Bell:  
 Why?
@@ -2871,11 +2862,8 @@ Little too James Bondy for you.
 [02:11:38] Caller 72:  
 Yeah, exactly.
 
-[02:11:38] Art Bell:  
-Trying to
-
 [02:11:39] Caller 72:  
-Like distract us from from how ludicrous it was.
+Trying to like distract us from how ludicrous it was.
 
 [02:11:42] Art Bell:  
 All right, all right, all right. Well, all right. Wildcard line, you're on the air. Dave's tobacco and vodka swap story.
@@ -2908,10 +2896,10 @@ All right, thank you. Well, Dave, they they you you made it the truth by one vot
 Yeah.
 
 [02:12:27] Art Bell:  
-Three to two, they say it's a truth. What do you? Well, it
+Three to two, they say it's a truth. What do you?
 
 [02:12:30] Caller 70 (Dave):  
-Is absolutely true. And the reason I was talking so fast is because I was trying to get this a very long story, and I was trying to get it really short and get it in. But
+Well, it is absolutely true. And the reason I was talking so fast is because I was trying to get this a very long story, and I was trying to get it really short and get it in. But
 
 [02:12:37] Art Bell:  
 Of course,
@@ -3055,10 +3043,10 @@ Well, once after a couple minutes into the launch, somebody appeared on the brid
 Yeah.
 
 [02:18:27] Caller 75 (Doug):  
-Second in command. Quick, Doug. We we're
+Second in command.
 
 [02:18:29] Art Bell:  
-Running out of time here.
+Quick, Doug. We're running out of time here.
 
 [02:18:30] Caller 75 (Doug):  
 He's so drunk he couldn't stand up. So I stopped the launch twice.
