@@ -725,7 +725,7 @@ Now I have I've recently been in touch with Sightings regarding this, and we've 
 [01:03:46] Art Bell:  
 Wow. Do you remember the old movie Journey to the Center of the Earth? I'm sure you do.
 
-[01:03:51] Unknown Speaker 5:  
+[01:03:51] John Rhodes:  
 Yeah. Wasn't that great?
 
 [01:03:52] Art Bell:  
@@ -832,7 +832,7 @@ All right. East of the Rockies, you're on the air with John Rhodes. Hi.
 [01:11:11] Caller 2:  
 Good evening, gentlemen.
 
-[01:11:12] Unknown Speaker 6:  
+[01:11:12] Unknown Speaker 5:  
 Hi.
 
 [01:11:12] Caller 2:  
@@ -1177,12 +1177,12 @@ Thank you very much, Art.
 [01:34:15] Art Bell:  
 Take care. Remember, our bulletin board number is area code 702-727-1709. To get a tape of this or any other program, call 1-800-917-4278. From the high desert adjacent to Dreamland. Good night.
 
-[01:34:39] Unknown Speaker 7:  
+[01:34:39] Unknown Speaker 6:  
 This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe but don't see.
 
 Please join us again next week at this time for Dreamland.
 
-[01:35:55] Unknown Speaker 7:  
+[01:35:55] Unknown Speaker 6:  
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First time callers, area code 702-727-1222, 702-727-1222. Or the wildcard line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [01:36:25] Art Bell:  
@@ -1557,5 +1557,5 @@ Well, yeah. I mean, she's more than welcome to contact me, as well as I invite a
 [02:12:13] Art Bell:  
 Here's a quick -
 
-[02:12:14] Unknown Speaker 8:  
+[02:12:14] Unknown Speaker 7:  
 This is Talk 102.
