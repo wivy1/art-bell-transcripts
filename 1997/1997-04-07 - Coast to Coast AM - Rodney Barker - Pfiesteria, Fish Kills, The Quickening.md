@@ -956,10 +956,10 @@ Why do they call it the
 Food? Why do they call it the food chain? It's a food chain, right? huh. Uh huh. We're at the top of it.
 
 [01:27:57] Rodney Barker:  
-Oh, I see. Yeah, I
+Oh, I see. Yeah, I know.
 
 [01:28:00] Art Bell:  
-Know. East of the Rockies, you're on the air with first time callers. Call area 702-727-1222. Oh, hold it, Steve. We can't allow you to put a last name on the air.
+East of the Rockies, you're on the air with first time callers. Call area 702-727-1222. Oh, hold it, Steve. We can't allow you to put a last name on the air.
 
 [01:28:12] Caller 6 (Steve):  
 Okay.
