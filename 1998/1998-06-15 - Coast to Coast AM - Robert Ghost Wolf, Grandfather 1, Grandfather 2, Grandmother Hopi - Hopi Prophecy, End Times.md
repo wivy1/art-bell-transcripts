@@ -4,8 +4,8 @@
 **Guests:** Robert Ghost Wolf, Grandfather 1, Grandfather 2, Grandmother Hopi  
 **Topics:** Hopi Prophecy, End Times  
 
-[00:01:01] Ross Mitchell:  
-Talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A., then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
+[00:01:01] Ross Mitchell (recording):  
+To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A., then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [00:01:45] Art Bell:  
 It is good morning everybody. I'm Art Bell and if we get our phones hooked up right and we've just had a disconnect problem, we are going to in this half hour sometime in this half hour have two Hopi elders on the program. We've never tried this before. Unfortunately we just got a disconnect and we're getting a busy signal trying to get back through. So bear with us. We will have all this connected shortly. We do have Robert Ghost Wolf on the line from I believe one of the Dakotas, we'll find out about that in a moment, and he'll give us kind of a preamble to what's going to happen. Here we go. This has never been tried on national radio before, so anything may happen here, folks. I have no idea. First, we are going to go to Robert Ghost Wolf, who is out somewhere in the Dakota. Where are you, Robert?
@@ -136,8 +136,8 @@ It's not a matter of quick change. If you wanted to change now and to go and cha
 [00:19:43] Art Bell:  
 All right, we are going to stop for a moment now for a few minutes. So everybody relax. Thank you very much. It is a great honor indeed. We have Grandfather One and Two with us, Robert Ghost Wolf, in the Black Hills, and we're talking about Hopi prophecy. And when we come back, we'll try and press for some details as best we can. I'm Art Bell. This is Coast to Coast AM.
 
-[00:20:49] Ross Mitchell:  
-Of Nye, this is Coast to Coast AM with Art Bell. First time callers may reach Art at area code 702-727-1222, 702-727-1222. Now here again is Art.
+[00:20:49] Ross Mitchell (recording):  
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First time callers may reach Art at area code 702-727-1222, 702-727-1222. Now here again is Art.
 
 [00:21:03] Art Bell:  
 Once again, here I am. Good morning, everybody. We have with us in South Dakota, the Black Hills, Robert Ghost Wolf, and from Phoenix, Arizona, we have two Hopi elders from the Hopi Sinom, Grandfather One and Grandfather Two, and we are discussing Hopi prophecy, and we'll get back to it in a moment. What you're hearing now, as far as I know, has never been done on national radio before. So listen very carefully. Let's go back to the Black Hills and see if Robert Ghost Wolf is still here. Are you there, Robert?
@@ -262,7 +262,7 @@ Yes.
 [00:41:17] Art Bell:  
 Grandfather. We must take a break now. When we come back, we will look for the answer to that question. All right? Okay. All right. Everybody, stay right there. Thank you very much. You are listening to what I believe to be a first on radio. You're listening to two Hopi elders, and we are discussing Hopi prophecy, something that has not been done in public until now. I hope you're listening carefully. From the high desert, I'm Art Bell, and this is Coast to Coast AM.
 
-[00:42:52] Ross Mitchell:  
+[00:42:52] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye on the Wildcard line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
 
 [00:43:08] Art Bell:  
@@ -343,7 +343,7 @@ Add a little bit to this from what he just said, and this is, you know, referrin
 [01:01:16] Art Bell:  
 We have exactly the same problem with trying to understand the nature of who these beings are. All right, we are at the bottom of the hour, so everybody can relax for a few moments. We are being honored with the presence of two Hopi elders, Grandfather One, who is speaking Hopi, and Grandfather Two, who is translating for us. They're in the Phoenix, Arizona area, in the Black Hills of South Dakota. We've got Robert Ghost Wolf, and we are discussing the details, the specific details of Hopi prophecy, something many many did not want done on national radio or national anything. I'm Art Bell, and this is Coast to Coast AM.
 
-[01:02:43] Ross Mitchell:  
+[01:02:43] Ross Mitchell (recording):  
 If you have a fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499, 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Here again is Art.
 
 [01:03:04] Art Bell:  
@@ -433,7 +433,7 @@ What will life be like then?
 [01:22:22] Art Bell:  
 That's right. So that is exactly what we'll do. All right, everybody. I'm Art Bell, and I don't think this has ever been done before, and we're trying to do it tonight. You're listening to two Hopi elders from the Hopi Sinom in Arizona. You're listening to Robert Ghost Wolf, who is in the Black Hills of South Dakota. I'm Art Bell in Pahrump, Nevada. By the way, to get a copy of this program, you can call. Let me give you the number now. We're getting a lot of faxes on it already. The number is 1-800-917-4278. Please write it down. Once again, the number is 1-800-917-4278. By the time it's all done, it will be a four-hour program. I'm Art Bell, and this is Coast to Coast AM.
 
-[01:23:15] Ross Mitchell:  
+[01:23:15] Ross Mitchell (recording):  
 Talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255, 1-800-618-8255. Now again, here's Art Bell.
 
 [01:24:12] Art Bell:  
@@ -520,7 +520,7 @@ Does Grandfather understand how some lives will be saved, while other lives will
 [01:42:00] Art Bell:  
 Grandfather, I'm sorry, I must interrupt. Please apologize for me. We are on a break now. If he could finish the answer, and we will get the answer when we come back, would that be all right? Okay. Okay, thank you. Breaking right here. This is Coast to Coast AM from the high desert. I'm Art Bell.
 
-[01:43:29] Ross Mitchell:  
+[01:43:29] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First-time callers may reach Art at area code 702-727-1222, 702-727-1222. Now, here again is Art.
 
 [01:43:47] Art Bell:  
@@ -610,7 +610,7 @@ We'll stay.
 [02:03:30] Art Bell:  
 All right, there you have it, folks. There you have it. If you would like a copy of this program, again, they're pretty jammed up down there. So the number is 1-800-917-4278. Let me give that one more time. 1-800-917-4278. This is Coast to Coast AM.
 
-[02:04:29] Ross Mitchell:  
+[02:04:29] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. If you're a first time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [02:05:18] Art Bell:  
