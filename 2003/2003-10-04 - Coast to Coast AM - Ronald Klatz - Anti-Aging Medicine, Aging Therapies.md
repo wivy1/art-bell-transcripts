@@ -621,7 +621,7 @@ It could be someday. It's not like Doctor Jekyll and Mister Hyde. When I say, wh
 Sure, sure, but I mean, what? right. Well, hold on. We'll we'll get back to this in a second. Dr. Ronald Klatz is my guest. Oh, what's coming? You're not going to believe it. He'll talk about what may be possible during our lifetimes. You know, so if you can make it to a certain age, then maybe, maybe you've got it made.
 
 [01:04:04] Ross Mitchell:  
-Subscribe to After Dark. Call toll free one eight eight eight seven two seven five five zero five.
+Subscribe to After Dark. Call toll free 1-888-727-5505.
 
 [01:04:13] Unknown Speaker 2:  
 Electricity so fine. Look and dry your eyes.
@@ -902,7 +902,7 @@ But if you act in a in a prudent manner and do things in a reasonable way, it's 
 Well, it certainly is. It's changing the world in untellable ways. Okay, my guest is Dr. Ronald Klatz. We'll talk more about Viagra actually when we get back, it's very interesting.
 
 [01:25:36] Ross Mitchell:  
-The After Dark newsletter. Subscribe now by calling toll free one eight eight eight seven two seven fifty five zero five.
+The After Dark newsletter. Subscribe now by calling toll free 1-888-727-5505.
 
 [01:25:54] Ross Mitchell:  
 Wanna take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, the wildcard line is open at 1-775-727-1295, and to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
