@@ -11,7 +11,7 @@ So let's see. News. The president, in his first State of the Union address, prom
 
 A 7,000-pound satellite is to fall to Earth some time or another this week, though NASA says probably, probably now, key word, will not hit any populated areas. That's a 7,000-pound satellite. Now only a few pieces of metal are expected to hit Earth, but they're pretty good pieces. It's the Extreme Ultraviolet Explorer, and it has explored. It is now on its way home, and it is falling at about 15 miles a day, a rate of about 15 miles a day from an orbit about 124 miles out. And of course, you know they try to say soothing things, but they have no idea where it's going to be actually coming down. In fact, the reentry point is expected to be determined about 12 hours prior to the final fall. Which means, as of right now, they have no idea where it's going to go. I think they make these predictions based on the probability, since what is it, two-thirds of our world or something is water, right? The odds of it actually hitting the water are pretty good, but only pretty good. The odds of it hitting something else are at least substantial, and they don't talk that part out. Let's see. NASA engineers say it was possible that up to nine stainless steel and titanium pieces, ah, that's a interesting metal, weighing up to 100 pounds, will in fact reach the Earth's surface. So, what can I tell you?
 
-Here's a pretty interesting piece of news. You're not going to believe this. The prolific King of Horror Stephen King said that he may be hanging it up. There was a interview in Sunday's L.A. Times. Said, after he publishes five more books, two of which already are scheduled for 2002, including collection of short stories as well as work on a limited series for ABC, he's ending his career in publishing. "Then that's it," he said. "I'm done, done writing books." "Why?" they ask. "Well, you get to a point where you get to the edge of a room and you can go back and go where you've been and basically recycle stuff," he said, referring to the novel From a Buick 8 scheduled for release in the fall. He noted, "I've seen it in my own work. People, when they read Buick 8, are going to think Christine. It's about a car that's not normal, okay?" He added, "You can either go out on top, top of my game, or not." So he says he will leave it, but I don't think so. Nevertheless, based on the even slim possibility that Stephen King might not write anymore, perhaps my network would be willing to go to work on trying to get Mr. King on the air. I would very much like to interview Stephen King. I wonder if he would be interested in doing a long-form interview. That's what we do here: long-form interviews. They're very different, very much more fun for the people being interviewed because you're not reduced to sound bites as you are on TV. Even the very best of television, and that's Larry King. You know, in a full hour, you get some substance out on Larry King. Otherwise, television is a wash. You just, you know. But here on radio, where we really have the time to get down and find out what somebody's all about, where you really get a feel for the person. I'd love to interview Stephen King if he's really- Either way, he won't give it up. I predict that. You know, he might give it up, say, "I quit, that's it," and go away for a while, but then he'll start thinking. And before you know it, he'll think of some new horror ditty that he can write that becomes day by day by day more irresistible, and every time he passes a computer with a word processor, a typewriter, however he does it, you know, he'll be drawn to it. Be stronger and stronger, and eventually, we'll have a Stephen King back. I would predict, but you never know. I mean, some people do that, and just they're gone.
+Here's a pretty interesting piece of news. You're not going to believe this. The prolific King of Horror Stephen King said that he may be hanging it up. There was a interview in Sunday's L.A. Times. He said, after he publishes five more books, two of which already are scheduled for 2002, including a collection of short stories as well as work on a limited series for ABC, he's ending his career in publishing. "Then that's it," he said. "I'm done, done writing books." "Why?" they ask. "Well, you get to a point where you get to the edge of a room and you can go back and go where you've been and basically recycle stuff," he said, referring to the novel From a Buick 8 scheduled for release in the fall. He noted, "I've seen it in my own work. People, when they read Buick 8, are going to think Christine. It's about a car that's not normal, okay?" He added, "You can either go out on top, top of my game, or not." So he says he will leave it, but I don't think so. Nevertheless, based on the even slim possibility that Stephen King might not write anymore, perhaps my network would be willing to go to work on trying to get Mr. King on the air. I would very much like to interview Stephen King. I wonder if he would be interested in doing a long-form interview. That's what we do here: long-form interviews. They're very different, very much more fun for the people being interviewed because you're not reduced to sound bites as you are on TV. Even the very best of television, and that's Larry King. You know, in a full hour, you get some substance out on Larry King. Otherwise, television is a wash. You just, you know. But here on radio, where we really have the time to get down and find out what somebody's all about, where you really get a feel for the person. I'd love to interview Stephen King if he's really- Either way, he won't give it up. I predict that. You know, he might give it up, say, "I quit, that's it," and go away for a while, but then he'll start thinking. And before you know it, he'll think of some new horror ditty that he can write that becomes day by day by day more irresistible, and every time he passes a computer with a word processor, a typewriter, however he does it, you know, he'll be drawn to it. Be stronger and stronger, and eventually, we'll have a Stephen King back. I would predict, but you never know. I mean, some people do that, and just they're gone.
 
 Again, reminding you, if you didn't hear it last night, a representative, Dennis Kucinich, has rewritten H.R. 2977, which originally called for the end to chemtrails, particle beams, electromagnetic radiation, plasmas, extreme low-frequency energy, mind control technologies, and all of that has now been written out of the bill. You can check it out. I think we've got a link on the website that will tell you all about it. At any rate, that's it. He's changed his entire bill. As far as we are concerned, the things that interested us, which we were so amazed at, they're all gone. I wonder if the representative- And now he's probably not going to want to do the interview, right? We're going to interview him here. I bet he won't do it now, because we'd have to ask, you know, questions like, "Who came to visit you, Representative? How come you put it in in the first place? And Representative, if you put it in in the first place, it must have been because you were concerned about these things. You'd heard of them, obviously, or you- we would not have put them in your bill. What political pressure or government pressure caused you to remove all of them?" I mean, questions like that. Now, of course, if he's willing to answer questions like that, I'm certainly in a mood to ask them. More in a moment.
 
@@ -455,7 +455,7 @@ Hey, I'll tell you, we got some strange things in the woods out here. You ever h
 Well, I'm certainly familiar with the term watchers. Let's hear how you apply it. What do you call a watcher?
 
 [00:36:58] Caller 6 (Leo):  
-Oh, something that we feel is- we live in a very dense area along the Fox River, and is- something feels like it's just staring at you at times, and there's other times it just seems to be really calm. I just stepped outside here right now, and I'm looking out in the woods, and I just heard a very strange animal that I've never heard before in my life.
+Oh, something that we feel is- we live in a very dense area along the Fox River, and there's something that feels like it's just staring at you at times, and there's other times it just seems to be really calm. I just stepped outside here right now, and I'm looking out in the woods, and I just heard a very strange animal that I've never heard before in my life.
 
 [00:37:15] Art Bell:  
 Just now?
@@ -1055,13 +1055,13 @@ That's a lot of money.
 And you know, I had agreed for them to let me relocate in Australia, a place that I love and actually wish I can go back to, but that's neither here nor there.
 
 [01:01:06] Art Bell:  
-Well, you did in fact go to Australia because I had a couple of emails. Oh yeah, when you were there,
+Well, you did in fact go to Australia because I had a couple of emails from you. Oh yeah, when you were there,
 
 [01:01:11] Mel Waters:  
-I would contact you from time to time just to let you know I was okay.
+I would contact you from time to time there just to let you know I was okay.
 
 [01:01:15] Art Bell:  
-And you were in Australia. I know that's true. So you had taken the money, and I figured you were probably sipping martinis in some nice Aussie outback location with lots of nice young Australian, yes, and just having a nice life,
+And you were in Australia. Oh, I know that's true. So you had taken the money, and I figured you were probably sipping martinis in some nice Aussie outback location with lots of nice young Australian, yes, and just having a nice life,
 
 [01:01:33] Mel Waters:  
 Combing my beard and all that stuff.
@@ -1094,7 +1094,7 @@ They got me right through that. I got the red carpet treatment.
 You were the king of the hole, no doubt about it.
 
 [01:02:14] Mel Waters:  
-That was that. That was it. I was living good. I was happy, and you know, basically, you know, doing fine, doing my work out there. Did a lot of work out there on wombat rescue and wombat restoration. There was great.
+That was that. That was it. I was living good. I was happy, and you know, basically, you know, doing fine, doing my work out there. Did a lot of work out there on wombat rescue and wombat restoration there. It was great.
 
 [01:02:31] Art Bell:  
 How many quarter million dollar payments did they actually come through with?
@@ -1106,7 +1106,7 @@ Well, I was there from. Yeah, I haven't tallied it up there, but I was basically
 Okay, all right. Mel, hold on, hold on. We're at the bottom of the hour. I'm Art Bell. Mel Waters is my guest. Much more ahead.
 
 [01:05:16] Art Bell:  
-Of the network vaults of time information, informed me that Mel Waters was originally on program February 21st of 1997. Then again February 24th, three days later. Then he wasn't on until April of 2000, that would have been I guess when he came back to the U.S. So that's the timeline we've got. That sounds about right, Mel. So, you know, they paid you, Mel, a lot of money. I mean, there were several payments of a quarter million dollars, right?
+Of the network vaults of time information, informed me that Mel Waters was originally on the program February 21st of 1997. Then again February 24th, three days later. Then he wasn't on until April of 2000, that would have been I guess when he came back to the U.S. So that's the timeline we've got. That sounds about right, Mel. So, you know, they paid you, Mel, a lot of money. I mean, there were several payments of a quarter million dollars, right?
 
 [01:05:49] Mel Waters:  
 Oh yeah, just nice as every month it was.
@@ -1145,7 +1145,7 @@ No, no, no. This was the millennium. I mean, you know, zero, zero.
 Uh huh.
 
 [01:06:28] Mel Waters:  
-You know, I was in the USA, and I thought we'd just kind of exactly actually would have been a boring interview. It would just been oh how life was good in Australia and how wonderful things were. Yeah. Blah blah. But everybody would know hey Mel's alive, he's doing okay. Basically, at that point, I was helping my nephew move from Tacoma to Olympia, and I would on during the day, before the interview.
+You know, I was in the USA, and I thought we'd just kind of exactly actually would have been a boring interview. It would have just been oh how life was good in Australia and how wonderful things were. Yeah. Blah blah. But everybody would know hey Mel's alive, he's doing okay. Basically, at that point, I was helping my nephew move from Tacoma to Olympia, and I would on during the day, before the interview.
 
 [01:06:56] Art Bell:  
 Right.
@@ -1229,7 +1229,7 @@ Kind of wrap things up. I wanted to bring up some things because you probably no
 Oh, yeah, I remember that.
 
 [01:11:10] Mel Waters:  
-I mean, and you know, monks working with herbs and stuff. I'm kind of a an itinerant jeweler as well, and I make things. And I, you know, I went back to Ellensburg, and because I sold a number of these similar belt buckles at the farmers market and through little consignment jewelry stores in Ellensburg,
+I mean, and you know, monks working with herbs and stuff. I'm kind of a an itinerant jeweler as well, and I make things. And I, you know, I went back to Ellensburg, and because I had sold a number of these similar belt buckles at the farmers market and through little consignment jewelry stores in Ellensburg,
 
 [01:11:32] Art Bell:  
 Right,
@@ -1829,7 +1829,7 @@ Ended up in a warehouse facility in Ellensburg, so that's pretty much where I am
 Now it suddenly brings the whole belt buckle thing down in San Fran into focus. My God, that's incredible! Now that's incredible.
 
 [01:33:39] Mel Waters:  
-I mean, you know, it's funny, Art. You look at some things and you don't put two into. You say it's a dime. I mean, I told you about it's a 1943 Roosevelt dime. Yeah. What the heck? That's a dime. What? What are you know, going bohu about your dime? Until you realize, well, it all-it finally all drove it home to me.
+I mean, you know, it's funny, Art. You look at some things and you don't put two and two. You say it's a dime. I mean, I told you about it's a 1943 Roosevelt dime. Yeah. What the heck? That's a dime. What? What are you know, going bohu about your dime? Until you realize, well, it all-it finally all drove it home to me.
 
 [01:33:58] Art Bell:  
 All right, all right.
@@ -2465,7 +2465,7 @@ I got home the night that you did the show as the reaper.
 That's right. You told me. Okay.
 
 [01:58:00] Mel Waters:  
-And so it was. It was one of you know it's probably Richard Hoagland saying one of those synchronous moments there where oh you know I mean I'm talking to this guy and he's talking to Mel Waters and the truck and he and then I hear myself and then and it's like hey I mean so it was just too much and so I had again touch with you
+And so it was. It was one of you know it's probably Richard Hoagland saying one of those synchronous moments there where oh you know I mean I'm talking to this guy and he's talking to Mel Waters and the truck and he and then I hear myself and then and it's like hey I mean so it was just too much and so I had to get in touch with you
 
 [01:58:19] Art Bell:  
 Okay. Well, again, what did these locals, what was the lore that they told you about the hole? What did-
@@ -3032,7 +3032,7 @@ Hold it, hold it right there, Mel. Here's this thing on the ground now. Not movi
 Call Art Bell in the Kingdom of Nye from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the Wildcard line is open at 1-775-727-1295. On the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:25:59] Art Bell:  
-Well, I knew that Mel had found another hole, but I didn't know anything about all of this. This is incredible. Pretty freaky stuff. A number of questions from Mel. We'll try and get the phones in this last half hour. Everybody, stay right where you are. I'm Art Bell. This is Coast to Coast AM. Once again, Mel Waters. So here is this thing staring at each and every one of you, examining you. Obviously intelligent in some way, and it looks like a seal, not like a sheep at all. Something like a sheep. Yeah. So that came out of this godforsaken tumor that was in this thing. What did you? What happened?
+Well, I knew that Mel had found another hole, but I didn't know anything about all of this. This is incredible. Pretty freaky stuff. A number of questions for Mel. We'll try and get to the phones in this last half hour. Everybody, stay right where you are. I'm Art Bell. This is Coast to Coast AM. Once again, Mel Waters. So here is this thing staring at each and every one of you, examining you. Obviously intelligent in some way, and it looks like a seal, not like a sheep at all. Something like a sheep. Yeah. So that came out of this godforsaken tumor that was in this thing. What did you? What happened?
 
 [02:26:46] Mel Waters:  
 Well, you know, we got I got this the seal and he's you know he's kind of grinding, waddles around a little bit in the direction of the hole and he's just sort of is watching us some more and we're sort of kind of at a safe distance but we kind of encroach upon a little bit there and I'm telling Basque, you're the big brave Basque here. You know, don't be afraid of this thing here. I'm just you know just ordinary old guy here. Just so you know, we did we went up to it there and it just looked at us here and the look that it was giving us was the only way I can describe it. It was like the most compassionate look that I'd ever seen from any face. It just the way the eyes were looking and feeling this, and so some amount of time elapsed, and the little seal there starts to waddle again towards the hole, and I get this feeling that it wants to go up on the ledge, on the collar.
