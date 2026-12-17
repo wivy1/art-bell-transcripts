@@ -503,7 +503,7 @@ Well, they have to implant it on the person.
 Well, yeah, sure. I mean, but that could happen anywhere, right? That could happen in the dentist chair.
 
 [00:36:07] Caller 8:  
-Sure. It allows them to, you know, interrogate someone. To all they do is ask them questions, and the person would just have to think of the answers, but not want to say them. It also allows them to do like deep undercover operations.
+Sure. It allows them to, you know, interrogate someone. All they have to do is ask them questions, and the person would just have to think of the answers, but not want to say them. It also allows them to do like deep undercover operations.
 
 [00:36:26] Art Bell:  
 Oh yes,
@@ -1255,7 +1255,7 @@ Carefully.
 Well, yeah, carefully is right. Hold on. We're at the top of the hour. I'm Art Bell.
 
 [01:25:47] Art Bell:  
-Anybody who interprets my remark as a couple fast blasters did to mean that I agree with Ted Turner's- out of your mind. I think that his statement is pure delunacy. The reason the World Trade Center got hit is because there are a lot of people living out there in abject poverty who don't have any hope for a better life. I don't know why they did it. They did it because of a clash of belief systems, and in their belief system, we're all a bunch of barbarians who have to die so that their belief system can spread, and so I don't agree with this at all. If you've got that impression, you're wrong.
+Anybody who interprets my remark as a couple fast blasters did to mean that I agree with Ted Turner is out of your mind. I think that his statement is pure delunacy. The reason the World Trade Center got hit is because there are a lot of people living out there in abject poverty who don't have any hope for a better life. I don't know why they did it. They did it because of a clash of belief systems, and in their belief system, we're all a bunch of barbarians who have to die so that their belief system can spread, and so I don't agree with this at all. If you've got that impression, you're wrong.
 
 Anyway, we've got with us Michael C. Luckman. We're talking about a new face on Mars, and yes, this is one you've got to see. Other fast blasters are saying, "Lead me to it." I missed what you said. All right, last time I'm going to do this because you really do have to see this. So go to my website, `ArtBell.com`. Click on Program, or hold your cursor over Program. Just simply click on tonight's guest info. All right, Wednesday night, Thursday morning, Michael C. Luckman's name will appear. Click on his website. You get that, Cosmic Majority, like Moral Majority, and then click on either one of the choices, and then click on the red planet. When you do, go all the way to the bottom. Read what's there if you wish. Go all the way to the bottom, and on the left, at the very bottom, it'll say the new face on Mars. Click on that and go down, and there will be the face. Now, there's absolutely no doubt about it. Though the pigmentation has been added for effect, otherwise the photo is unretouched, and this is a human face. To me, it's a man's human face, human man's face. Very well, a very very well defined. Now, could this be the product of the hundred monkey syndrome? You know, look, zillions of strips dumped on us from NASA. Yeah, maybe. Could it be? It is indeed a human face. Could be. And then one more thing: a lot of people who are seeing this are seeing a second face. Lots and lots of fast blasters saying there is a second face there. And I'm not exactly sure that I've seen it yet. I'm looking. It's hard harder to see because you've got to ignore the pigmentation, what I should do is get this GIF and take the pigmentation out, and then look and see if the second face hits me hard, as it has some, and in quite a few fast blasting, there is a second face there. We'll talk about that in a moment. At any rate, whatever you do, you do really have to get over and see this. It may have very, very, very significant meaning.
 
@@ -1746,7 +1746,7 @@ And in turn accelerating the interest in a manned mission, which is something, o
 Current spacecraft up there.
 
 [01:57:51] Michael C. Luckman:  
-Yeah. Do you? But I do admit it's a very interesting thing that they're making it a priority at this particular time.
+Yeah. Do you? But I do have to admit it's a very interesting thing that they're making it a priority at this particular time.
 
 [01:58:01] Art Bell:  
 Yes, it is. Do you think there will be? If you were to guess, Michael, do you think when we get the photographs, there is there going to be this incredible, startling admission that maybe there is something to it after all? And by God, we might be able to justify a Mars mission.
@@ -1906,7 +1906,7 @@ No, no, I'm really not.
 Oh, that's something you should look into at the Vatican. Michael is absolutely right about that. So there, but that's a little tiny crack in the armor, really, Michael. Even amazing as his comments are, it's still a tiny crack.
 
 [02:14:49] Michael C. Luckman:  
-Yeah, I think what's going to happen is I really think that what's going to happen is as things continue to decline, unfortunately, I hate to say that, but I think that's really the picture as things continue to decline environmentally, and as this war thing continues to grind on and apparently expand and you know, knows where it's going. But it's going to be perhaps for our entire lifetime, unfortunately, as the government has stated. I think that there probably will be more UFO activity on a more pronounced basis, and I do feel that there will be a choosing up of sides, if you will, of people who feel as I do that these beings represented by UFOs are or traveling UFOs are positive or at the very least neutral in the main, and others who feel that they're negative entities and should be stayed away from it at all costs. And I think that there will be polarization.
+Yeah, I think what's going to happen is I really think that what's going to happen is as things continue to decline, unfortunately, I hate to say that, but I think that's really the picture as things continue to decline environmentally, and as this war thing continues to grind on and apparently expand and you know, who knows where it's going. But it's going to be perhaps for our entire lifetime, unfortunately, as the government has stated. I think that there probably will be more UFO activity on a more pronounced basis, and I do feel that there will be a choosing up of sides, if you will, of people who feel as I do that these beings represented by UFOs are or traveling UFOs are positive or at the very least neutral in the main, and others who feel that they're negative entities and should be stayed away from it at all costs. And I think that there will be polarization.
 
 [02:15:54] Art Bell:  
 Let me play the devil's advocate a little bit with you, Michael. If you generally believe they're positive, correct?
@@ -1963,7 +1963,7 @@ Who was that? Dune. Dune. Dune.
 Well, I haven't read it myself. The movie was based on.
 
 [02:17:07] Art Bell:  
-Yeah, I've read it. Caller, what's point?
+Yeah, I've read it. Caller, what's the point?
 
 [02:17:10] Caller 11 (Earl):  
 Well, as opposed to the tunnels that were on Mars and based thereafter, I know it's an understanding of fiction, or therefore nonfiction. But it would there's a lot of information behind that book that would do with a lot to our first mission to the moon and some of its representatives talking there. I don't want to get into that. It's personal. By the way, this is Earl, and I'm listening to you on KFH in Wichita.
@@ -2071,7 +2071,7 @@ Yes. When I was a geology student, I once was trying to understand plate tectoni
 Right.
 
 [02:22:39] Caller 13:  
-What I came up with was looked like a fractured sphere with a large part of it missing.
+What I came up with was what looked like a fractured sphere with a large part of it missing.
 
 [02:22:45] Art Bell:  
 Right.
@@ -2458,7 +2458,7 @@ You said it was twice as tall as the trade centers.
 Well, no. What I said was that the that there are pyramids. It hasn't now. This is separate from the old face and the new face. There's another area entirely called Elysium, and that area has pyramids that are twice as tall. I would say at least five or six pyramids shown in one photo that are twice as tall as the height of what the World Trade Center used to be.
 
 [02:41:29] Caller 22:  
-Well, that's amazing because the big pyramid in Giza, right, was about forty four stories. What?
+Well, that's amazing because the big pyramid in Giza, right, was about 44 stories, wasn't it?
 
 [02:41:40] Michael C. Luckman:  
 Yeah,
