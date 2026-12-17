@@ -448,7 +448,7 @@ We know that the Earth has a fair amount of water, and we know that the Earth wa
 Is there any other way you can imagine that there what there there appears to be water on the Moon?
 
 [00:37:45] Alan Hale:  
-That seems that would be the by far the most likely source of it. Keeping in mind that the reports that came out last year, which I'm sure the ones are you referring to, the Clementine data.
+That seems that would be the by far the most likely source of it. Keeping in mind that the reports that came out last year, which I'm sure are the ones that you're referring to, the Clementine data.
 
 [00:37:56] Alan Hale:  
 Huh. We haven't verified that that's water ice yet. We've got an interesting radar signal. In fact, it was the result of a deliberate search, but that's really all it is right now. Now, the Lunar Prospector mission, which is supposed to be launched later this year, is designed to verify that one way or the other, whether or not we're actually seeing water ice on the at the Moon's south pole, if we do, cometary impacts is almost certainly where that water came from.
@@ -661,7 +661,7 @@ I've been to Australia several times. It's a lovely place, and I look for any ex
 Well, that's a good one. All right. What is the best viewing time for us, and does it vary in the U.S. from where we are in the Southwest, say, to the Northeast corridor or Florida? Does it vary at all?
 
 [00:50:29] Alan Hale:  
-Not really. It's because the comet's basically visible in the same location from anywhere on the Earth. Just as the Earth turns, obviously, you know, the hours are different depending on where you're located, whether North America, Europe, whoever. Right now, the comet, as you know, is a morning object. Although it is far enough north now that it is starting to become visible in the evening sky during dusk, but very, very low in the northwest. When I've not seen it myself, that, but because I don't, I've got mountains in that direction. I can't. I don't have a bit horizon in that direction.
+Not really. It's because the comet's basically visible in the same location from anywhere on the Earth. Just as the Earth turns, obviously, you know, the hours are different depending on where you're located, whether North America, Europe, whoever. Right now, the comet, as you know, is a morning object. Although it is far enough north now that it is starting to become visible in the evening sky during dusk, but very, very low in the northwest. When I've not seen it myself, that, but because I don't, I've got mountains in that direction. I can't. I don't have a good horizon in that direction.
 
 [00:51:01] Art Bell:  
 Right. By when would you say it will be a good evening object?
@@ -955,7 +955,7 @@ Oh, I've seen some of those, and offhand, off the top of my head, I don't have t
 Several tons.
 
 [01:10:42] Alan Hale:  
-I believe it. Don't quote me on that. It's somewhere around that. But of course, but by our standards, you know, you just heard me say that a comet was supposed to nothing as you can get and still be something. That's on a planetary standard. By our own standards, a comet is still a massive object, certainly something like this. So it can lose figures like that and still lose a very tiny percentage of its mass.
+I believe it. Don't quote me on that. It's somewhere around that. But of course, but by our standards, you know, you just heard me say that a comet was about as close to nothing as you can get and still be something. That's on a planetary standard. By our own standards, a comet is still a massive object, certainly something like this. So it can lose figures like that and still lose a very tiny percentage of its mass.
 
 [01:11:07] Art Bell:  
 Oh, so as it goes round and round, eventually, if it is all ice, It will. If someday it'll just be gone, or is there, is there a core to it?
@@ -1606,7 +1606,7 @@ That's a HTTP colon slash slash, just like all web addresses are.
 Yes.
 
 [01:50:59] Alan Hale:  
-Www `www.dot.spaceportmemphis.all` together no no no breaks or anything.`dot.com`.
+www dot spaceportmemphis, all together, no no no breaks or anything, dot com.
 
 [01:51:07] Art Bell:  
 Spaceport Memphis.
