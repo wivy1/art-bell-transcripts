@@ -5,7 +5,7 @@
 **Topics:** Climate Change, Open Lines  
 
 [00:00:01] Art Bell:  
-In fact, before I knew that Dr. Spencer was going to be on this evening, I had a question for you concerning the environmental situation. Kind of an overall question that I'm going to ask in open lines whenever we get to that, and we will. But this was way, way too good an opportunity to pass up. So the last moment, Dr. Spencer became available, and we grabbed him. Now, George, thank you for a nice night to fill in. Hope you enjoy the time off, and good evening, everybody. Roy Spencer, Dr. Spencer, is a principal research scientist at the University of Alabama in Huntsville. He has been senior scientist for climate studies at NASA's Marshall Space Flight Center in Huntsville, Alabama. He directs research into the development and application of satellites' passive microwave remote sensing techniques for measuring global temperature, water vapor, and precipitation. Dr. Spencer is the recipient of NASA's Medal for Exceptional Scientific Achievement and the American Meteorological Society's Special Award for his satellite-based temperature monitoring work. He is the author of numerous scientific articles that have appeared in Science, Nature, Journal of Climate, Monthly Weather Review, Journal of Atmospheric and Oceanic Technology, Journal of Climate and Applied Meteorology, Remote Sensing Reviews, Advances in Space Research, and climate change. Dr. Spencer received his Ph.D. in meteorology from the University of Wisconsin in 1981. In a moment, you will meet Dr. Spencer.
+In fact, before I knew that Dr. Spencer was going to be on this evening, I had a question for you concerning the environmental situation. Kind of an overall question that I'm going to ask in open lines whenever we get to that, and we will. But this was way, way too good an opportunity to pass up. So at the last moment, Dr. Spencer became available, and we grabbed him. Now, George, thank you for a nice night to fill in. Hope you enjoy the time off, and good evening, everybody. Roy Spencer, Dr. Spencer, is a principal research scientist at the University of Alabama in Huntsville. He has been senior scientist for climate studies at NASA's Marshall Space Flight Center in Huntsville, Alabama. He directs research into the development and application of satellites' passive microwave remote sensing techniques for measuring global temperature, water vapor, and precipitation. Dr. Spencer is the recipient of NASA's Medal for Exceptional Scientific Achievement and the American Meteorological Society's Special Award for his satellite-based temperature monitoring work. He is the author of numerous scientific articles that have appeared in Science, Nature, Journal of Climate, Monthly Weather Review, Journal of Atmospheric and Oceanic Technology, Journal of Climate and Applied Meteorology, Remote Sensing Reviews, Advances in Space Research, and climate change. Dr. Spencer received his Ph.D. in meteorology from the University of Wisconsin in 1981. In a moment, you will meet Dr. Spencer.
 
 [00:01:46] Art Bell:  
 I've got a really nice long article here on the dustup that Dr. Hansen just had, and you all have heard about with Dr. Hansen, who's been warming about warning about global warming now for in an alarming way for some time, much to the displeasure, I might add, of NASA. And so, what an opportunity to have Dr. Spencer here. Welcome, Doctor.
@@ -29,7 +29,7 @@ Well, to some extent, but also I sympathize with NASA's side of this whole thing
 Does that include talking to people like me?
 
 [00:03:38] Roy Spencer:  
-You're allowed to, but you're supposed to go through channels through management chain and make public affairs office aware of what you're doing, get the material cleared, which is what I always had to do, especially if you're testifying for Congress, which Jim and I have both done, Jim Hansen.
+You're allowed to, but you're supposed to go through channels through management chain and make public affairs office aware of what you're doing, get the material cleared, which is what I always had to do, especially if you're testifying for Congress, which Jim and I have both done, Jim Hansen and I.
 
 [00:03:54] Art Bell:  
 Right. Okay. Understandable, but if you have made requests and they've not been fully granted or in a way that satisfies you, and you're not able to speak out, and the issue is so damn big, I mean, how do you weigh that out?
@@ -98,7 +98,7 @@ Oh, there sure are.
 So what? How much is it going to warm in the future? What are we going to be using for fuels in thirty or forty years, with technological progress? But even if we don't have any technological progress that can get us past fossil fuels in the next fifty years, what can we do about it anyway? If you get into the policy and look at alternative fuels and the direction humanity is going, especially to developing parts of the world like India and China, I just don't see any way to keep from having this upward trend in increasing carbon dioxide concentration in the atmosphere.
 
 [00:11:09] Art Bell:  
-I'm afraid I'm with you. I've been to China and took the tour into. then on up into Canton, and this was years ago, Doctor, and it scared the hell out of me. I I passed forty miles of factories on both sides of the road. I mean, it was unbelievable, and that was years ago. So,
+I'm afraid I'm with you. I've been to China and took the tour into Shenzhen and then on up into Canton, and this was years ago, Doctor, and it scared the hell out of me. I I passed forty miles of factories on both sides of the road. I mean, it was unbelievable, and that was years ago. So,
 
 [00:11:29] Roy Spencer:  
 Yeah, well, they're going through their industrial revolution that you know we went through a hundred years ago.
@@ -629,7 +629,7 @@ Sure.
 Okay. Not fret. Open lines coming up directly after this segment with Dr. Spencer. Just way too good an opportunity not to take advantage of. And by the way, Dr. Spencer, you have a website, don't you?
 
 [00:56:58] Roy Spencer:  
-Ah, yeah, I've got a few. I guess the two that that I enjoy the most these days, one is called `ecoenquirer.com`, which is sort of an environmental satire website. All the stories there-they're-they're faux news stories on environmental topics, and it's up to the people reading them to see whether they're true or not. I'll give you a hint: I made them all up, but people can't tell half the time which ones are made up. And then also `weatherstreet.com` is a nice forecasting site that me and another guy put together. Doesn't have all those flash and ads and stuff that bug you so much on the big weather websites. So those are the two, `ecoenquirer.com` and `weatherstreet.com`.
+Ah, yeah, I've got a few. I guess the two that that I enjoy the most these days, one is called `ecoenquirer.com`, which is sort of an environmental satire website. All the stories there-they're-they're faux news stories on environmental topics, and it's up to the people reading them to see whether they're true or not. I'll give you a hint: I made them all up, but people can't tell half the time which ones are made up. And then also `weatherstreet.com` is a nice forecasting site that me and another guy put together. It doesn't have all those flash and ads and stuff that bug you so much on the big weather websites. So those are the two, `ecoenquirer.com` and `weatherstreet.com`.
 
 [00:57:47] Art Bell:  
 `weatherstreet.com`. Well, they'll take a lot of hits now, so I hope you're ready.
@@ -734,10 +734,10 @@ You think he'll? Do you think he he will now even even further increase the stri
 He's had a pretty strident tone lately. Oh yeah. Hard for me to imagine it getting more severe than it is now, but who knows? You know, he's on a mission. He's he's trying to save the world. I understand what he's what he's trying to do.
 
 [01:06:49] Art Bell:  
-Well, there has to be some percentage of chance that he is right, and if he is right, no
+Well, there has to be some percentage of chance that he is right, and if he is right.
 
 [01:06:55] Roy Spencer:  
-Idea what that percentage is though.
+I have no idea what that percentage is, though.
 
 [01:06:57] Art Bell:  
 Well, right, but but if he is right, then of course the world is in some degree of fairly serious trouble, and and raising his voice to that degree, you said it earlier. You'd probably have done the same thing if you believed as he did or does.
@@ -1372,7 +1372,7 @@ Interesting.
 That's Schumann Schumann resonance, is what you're talking about frequency, right?
 
 [01:47:07] Caller 9 (Kalum):  
-Okay, let let me tie this directly.
+Okay, let let me tie this directly into.
 
 [01:47:09] Art Bell:  
 All right, you better do it real quick.
@@ -1504,7 +1504,7 @@ Hi. Thanks for taking my call.
 Certainly.
 
 [01:55:40] Caller 13:  
-I'm just so glad to hear that you're still on the air. I've listened to you for a couple years, and it is an awesome privilege to be on your show.
+I'm just so glad to hear that you're still on the air. I've listened to you for a couple of years, and it is an awesome privilege to be on your show.
 
 [01:55:48] Art Bell:  
 Thank you.
@@ -1812,7 +1812,7 @@ Five year calendar. It's over. Way to go.
 But
 
 [02:09:55] Caller 18:  
-Anyway, well, I had a couple callers ago, or maybe the last caller. I'm not sure. They were saying that humans have no impact on the environment, or
+Anyway, well, I had a couple callers ago, or maybe it was the last caller. I'm not sure. They were saying that humans have no impact on the environment, or
 
 [02:10:05] Art Bell:  
 That's what he said.
@@ -2097,7 +2097,7 @@ At the time, you mentioned that that's no way to run a desert.
 That's right.
 
 [02:17:59] Caller 22:  
-I believe was the last solar minimum we had when the rains come, and they seem to go in cycles like this all the time.
+I believe it was the last solar minimum we had when the rains come, and they seem to go in cycles like this all the time.
 
 [02:18:07] Art Bell:  
 Well, I've long correlated solar activity in my mind with earthquake activity, but that's just been me. I've kind of watched that, so we all come up with our little favorites.
@@ -2214,7 +2214,7 @@ That's it's urban legend, I think.
 Is that an urban legend? And so when this guy sleeps with his girlfriend, he finds that hell really did freeze over.
 
 [02:24:15] Art Bell:  
-Yeah, I appreciate it. Thank you. It's getting difficult, isn't it, on the internet? Separate urban legend from fact. Very difficult. East of the Rockies, you're on the air. Hello.
+Yeah, I appreciate it. Thank you. It's getting difficult, isn't it, on the internet to separate urban legend from fact? Very difficult. East of the Rockies, you're on the air. Hello.
 
 [02:24:30] Caller 25:  
 Hello. Hi. Is it me?
