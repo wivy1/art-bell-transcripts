@@ -5,14 +5,14 @@
 **Topics:** Ancient Civilizations, Vedic Cosmology, Open Lines
 
 [00:00:53] Ross Mitchell:  
-Wanna take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:01:29] Art Bell:  
 Art Bell, who's lucky he's not glowing in the dark. I don't think I am yet, anyway. The whole story of the outage, the bizarre circumstances surrounding the outage last night, if that's what you want to call it. I call it an electromagnetic attack. And I don't raise the level of verbiage frequently that high. Electromagnetic attack on this valley last night. That's what happened. We've got the proof on my website right now. Go sift through it for yourself. Terrestrial microwave, satellite microwave frequencies separated by many gigahertz, all deader than a doornail as something descended on this valley. That story on the website.
 
 The story of the ice circles is on the website right now, along with photographs, so you can actually see them for yourselves. One remote viewer in Hawaii last hour thought it was human, human stuff. Might be, don't know. That's pretty thin ice, though. More ways than one.
 
-Coming up in a moment, Mysteries of the Sacred Universe is the book. That sounds pretty good, huh? Mysteries of the Sacred Universe. Dr. Thompson is going to be my guest. I think Dr. Richard L. Thompson, in fact, is a mathematician who received his PhD in probability theory and statistical mechanics from Cornell University in 1974. He has written over 25 academic papers, scripts for several video productions and several books on science and philosophy, including Vedic Cosmography and Astronomy, Alien Identities, Mechanistic and Nonmechanistic Science with Michael Cremo, Forbidden Archeology. He was co-author, and The Hidden History of the Human Race. He also has a number of published works in the field of mathematical biology. But in a moment, for the most part, we're going to talk about Mysteries of the Sacred Universe. Coming up next.
+Coming up in a moment, Mysteries of the Sacred Universe is the book. That sounds pretty good, huh? Mysteries of the Sacred Universe. Dr. Thompson is going to be my guest. I think Dr. Richard L. Thompson, in fact, is a mathematician who received his PhD in probability theory and statistical mechanics from Cornell University in 1974. He has written over 25 academic papers, scripts for several video productions and several books on science and philosophy, including Vedic Cosmography and Astronomy, Alien Identities, Mechanistic and Nonmechanistic Science. With Michael Cremo, Forbidden Archeology, he was co-author, and The Hidden History of the Human Race. He also has a number of published works in the field of mathematical biology. But in a moment, for the most part, we're going to talk about Mysteries of the Sacred Universe. Coming up next.
 
 All right, Dr. Thompson, welcome to the program.
 
@@ -37,7 +37,7 @@ Well, the traditional date for the text, of course, is something a bit controver
 3,000.
 
 [00:05:35] Richard L. Thompson:  
-But in terms of modern accepted scholarship, the text dates back from anything to a thousand years ago to 2,000 years ago.
+But in terms of modern accepted scholarship, the text dates back from anything to 1,000 years ago to 2,000 years ago.
 
 [00:05:48] Art Bell:  
 All of this is leading up to evidence you feel for a scientifically advanced civilization in the distant past. How distant?
@@ -61,7 +61,7 @@ Yes, of the solar system. In fact, you see one interesting thing about the solar
 Right.
 
 [00:07:20] Richard L. Thompson:  
-And the plane of that orbit is called the ecliptic, and all of the planets orbit in nearly the same plane. They orbit in planes that are tilted by maybe let's say five degrees at most from the ecliptic plane. So if you look at all the planetary orbits, basically that is flat. And it turns out that the flat Earth actually was that plane of the solar system.
+And the plane of that orbit is called the ecliptic, and all of the planets orbit in nearly the same plane. They orbit in planes that are tilted by maybe let's say 5 degrees at most from the ecliptic plane. So if you look at all the planetary orbits, basically that is flat. And it turns out that the flat Earth actually was that plane of the solar system.
 
 So to get back to your original question, what does this have to do with an ancient, more scientifically advanced civilization? Well, the dimensions of the orbits, as indicated from the text, and I'll tell you how you arrive at this. But the basic conclusion is that these dimensions are quite accurate from the point of view of modern astronomy,
 
@@ -147,7 +147,7 @@ Well, there's evidence that that has happened. For example, I've proposed that a
 Egypt, okay.
 
 [00:14:02] Richard L. Thompson:  
-Yeah, and in India, there's what was called the Indus Valley civilization, which flourished around, let's say, 2300 BC, in that vicinity, so what happened is we know historically the Indus Valley civilization apparently died out, and it died out to such an extent that city life basically stopped in the area of India and Pakistan where that civilization flourished. So, and that civilization is famous for having very well laid out cities. Instead of just sort of higgly piggly streets going every which way like you find in old medieval towns, they had cities that were laid out geometrically in a very precise way, but city life itself seems to have stopped for a period of centuries, and then maybe around 800, 700 BC or so, it began to start up again, and continued up to the present time in the India-Pakistan area.
+Yeah, and in India, there's what was called the Indus Valley civilization, which flourished around, let's say, 2300 BC, in that vicinity, so what happened is we know historically the Indus Valley civilization apparently died out, and it died out to such an extent that city life basically stopped in the area of India and Pakistan where that civilization flourished. So, and that civilization is famous for having very well laid out cities. Instead of just sort of higgledy-piggledy streets going every which way like you find in old medieval towns, they had cities that were laid out geometrically in a very precise way, but city life itself seems to have stopped for a period of centuries, and then maybe around 800, 700 BC or so, it began to start up again, and continued up to the present time in the India-Pakistan area.
 
 [00:15:20] Art Bell:  
 Well, but if ancient people had knowledge of the construct of the solar system, that would really indicate a rather high level of scientific knowledge.
@@ -156,7 +156,7 @@ Well, but if ancient people had knowledge of the construct of the solar system, 
 Yes, the remarkable implication is that at least if they knew in the same way that we know today, they had to have the technology of telescopes and various scientific ideas based on how to use them and how to measure distances in the solar system.
 
 [00:15:54] Art Bell:  
-All of this would give, I would think, religious scholars and fundamentalists a bit of a difficult time because, of course, they have their own way of looking at all this. You know, Adam and Eve and Garden of Eden and the ejection and on from there and the whole story told in the Bible. I mean, this would this predates that so far that it would be it would be a problem, wouldn't it, for religious institutions to grasp what you're saying?
+All of this would give, I would think, religious scholars and fundamentalists a bit of a difficult time because, of course, they have their own way of looking at all this. You know, Adam and Eve and Garden of Eden and the ejection and on from there and the whole story told in the Bible. I mean, this would this predates that so far that it would be a problem, wouldn't it, for religious institutions to grasp what you're saying?
 
 [00:16:26] Richard L. Thompson:  
 Well, in one sense, I suppose some religious institutions would find it to be more or less in agreement with their views.
@@ -165,15 +165,15 @@ Well, in one sense, I suppose some religious institutions would find it to be mo
 Oh,
 
 [00:16:37] Richard L. Thompson:  
-I mean, even if you look at Christian fundamentalism, which just since you mentioned that they have the idea that before the flood there was a more advanced civilization that got wiped out. So, and I just mentioned offhand it's sort of a coincidence, but the story of the flood comes up in talking about this date of 3000 B.C., which is something we can also come to.
+I mean, even if you look at Christian fundamentalism, which just since you mentioned that they have the idea that before the flood there was a more advanced civilization that got wiped out. So, and I'll just mention offhand, it's sort of a coincidence, but the story of the flood comes up in talking about this date of 3000 B.C., which is something we can also come to.
 
 But the real objection to this kind of idea concerning ancient civilization really comes from modern scholarship. The basic standpoint of modern scholarship is that if you go back, let's say, to the known classical period, the time of the Greeks and the Romans and the Babylonians and so forth, people were pretty scientifically undeveloped in those days. And then, if you go back further, they must have been even more scientifically undeveloped. So there's a tendency to argue that if there is evidence that they were more advanced, there must be something wrong with that evidence.
 
 [00:17:53] Art Bell:  
-So it argues it's like Forbidden Archeology. Then it it's the scientists who would be most upset if they had to come to terms with what you believe to be true.
+So it argues it's like Forbidden Archeology. Then it's the scientists who would be most upset if they had to come to terms with what you believe to be true.
 
 [00:18:05] Richard L. Thompson:  
-Yes, basically, and there are political factors involved in this too. You know, in Forbidden Archeology, we introduce the concept of the knowledge filter, which is that knowledge that disagrees with the predominant paradigm tends to get filtered out.
+Yes, basically, and there are political factors involved in this too. You know, in Forbidden Archeology, we introduced the concept of the knowledge filter, which is that knowledge that disagrees with the predominant paradigm tends to get filtered out.
 
 [00:18:25] Art Bell:  
 Right.
@@ -182,7 +182,7 @@ Right.
 So we're dealing with something similar in this case, and from a political standpoint, one of the motives behind the filtering process in this case is the tension between the cultures of the East, India, and so forth, and of the West. So there's a tendency, for example, from people on the side of people in India to say, "Well, our civilization is very glorious and it goes back a very long time." Whereas there's a tendency to say, "Well, this is actually just due to their national pride, and it doesn't really go back so far. In fact, it doesn't go back as far as our civilization."
 
 [00:19:13] Art Bell:  
-Well, if we go back to the religious discussion for a moment, I think that they, it is widely believed that the flood was a result of angels down here messing around with earth women and God getting upset and saying, " Okay, flood. That's it. Everybody out of the pool. Whatever. That's kind of what's believed, right?
+Well, if we go back to the religious discussion for a moment, I think that they, it is widely believed that the flood was a result of angels down here messing around with earth women and God getting upset and saying, "Okay, flood. That's it. Everybody out of the pool." Whatever. That's kind of what's believed, right?
 
 [00:19:36] Richard L. Thompson:  
 Basically.
@@ -209,24 +209,24 @@ Yeah, climate change might be something as boring as a drought that lasted for a
 All right, doctor, hold it right there for a moment. So it might have been a climate change. Now let me see. I've been hearing something recently about a climate change. If that's what sort of stalls civilizations and puts them in a big black period where everything falls like the market did the other day, climate change. I know I've heard something about climate change recently. Could we be coming up on one of those periods?
 
 [00:22:21] Ross Mitchell:  
-To reach Art Bell in the Kingdom of Nye from west of the Rockies, dial 1-800-618-8255 East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+To reach Art Bell in the Kingdom of Nye from west of the Rockies, dial 1-800-618-8255 East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:23:05] Art Bell:  
-Good morning. By the way, I was so disrupted by everything that happened last night with the outage that I forgot to welcome a big new radio station to the network. WHAS in Louisville, Kentucky. Louisville, 840 on the dial. There are 50,000 clear-channel watts, and they go in a giant circle from Louisville to about a third of the nation. So we're on in Louisville now on WHAS. It's a monster, one of the top big signals in the nation. Welcome Louisville and WHAS. And by the way, hi to I think it's Kelly Carls, who's the PD, and Steve Kirkland, who's the assistant PD there. Glad to be on board in Louisville. Welcome to one of the weirdest shows in the world.
+Good morning. By the way, I was so disrupted by everything that happened last night with the outage that I forgot to welcome a big new radio station to the network. WHAS in Louisville, Kentucky. Louisville, 840 on the dial. They're 50,000 clear-channel watts, and they go in a giant circle from Louisville to about a third of the nation. So we're on in Louisville now on WHAS. It's a monster, one of the top big signals in the nation. Welcome Louisville and WHAS. And by the way, hi to I think it's Kelly Carls, who's the PD, and Steve Kirkland, who's the assistant PD there. Glad to be on board in Louisville. Welcome to one of the weirdest shows in the world.
 
 This is Coast to Coast AM. My guest is Dr. Richard L. Thompson, and we're talking about what came before, way before. Climate change. Dr. Richard L. Thompson is my guest, and we're talking about his brand new book. And we're going to keep talking about it for as long as we can keep Dr. Thompson here. He may not be with us too long tonight, but I want to get in as much as I can. This is so intriguing. So, Doctor, you think it might have been a vast climate change, the biblical flood, whatever you want to call it, something, something that occurred that just knocked everybody back.
 
 [00:24:48] Richard L. Thompson:  
-Well, we're not sure how a flood comes into it. We know that people in ancient times were rather preoccupied with the idea of a flood. As for climate change, you'll find many scholars have argued that in fact there were periods of very intense drought in which civilization just couldn't keep going because the agricultural base was lost and
+Well, we're not sure how a flood comes into it. We know that people in ancient times were rather preoccupied with the idea of a flood. As for climate change, you'll find many scholars have argued that in fact there were periods of very intense drought in which civilization just couldn't keep going because the agricultural base was lost and-
 
 [00:25:14] Art Bell:  
-there goes no food.
+There goes the- No food.
 
 [00:25:16] Richard L. Thompson:  
 No food. People had to revert to a nomadic way of life. So there's evidence for that.
 
 [00:25:24] Art Bell:  
-Doctor, just for the fun of it, a lot of us have noticed that we seem to be going through a climate change right now, or at the beginning of one. Could another or a similar thing occur today? And if it did, would it knock modern civilization back quite a few steps? Should it occur, if a vast drought or a vast flood or global warming came along, the temperatures came up, the oceans began to inundate coastal cities, that sort of thing, could it knock mankind back again?
+Doctor, just for the fun of it, a lot of us have noticed that we seem to be going through a climate change right now, or at the beginning of one. Could another or a similar thing occur today? And if it did, would it knock modern civilization back quite a few steps? Should it occur, if a vast drought or a vast flood or a global warming came along, the temperatures came up, the oceans began to inundate coastal cities, that sort of thing, could it knock mankind back again?
 
 [00:25:58] Richard L. Thompson:  
 Well, presumably it could.
@@ -238,7 +238,7 @@ That just-that's what I thought. All right. How convincing is the evidence that 
 Well, there's a lot of interlocking evidence. The evidence that I'm focusing on is mostly quantitative. It's a matter of numbers. For example, this map of the solar system that I was talking about, you find that this ancient text, the Bhagavata Purana, is the name of it. But in any case, this ancient text describes this disk of the Earth, and it gives numbers for the dimensions of the disk. And in the surface of this disk, there's a series of rings, and numbers are given for the dimensions of those rings. Now those numbers are in a certain unit of measurement, and we have some evidence as to how long that was. So given that, you know how big the rings are, and you compare those with planetary orbits, and you find that things match up, so it's a question of the numbers matching up, which indicates that well, either they've matched up just by chance, it's just a coincidence, or somebody must have known something.
 
 [00:27:20] Art Bell:  
-What did you say? One in twenty thousand.
+What did you say? 1 in 20,000.
 
 [00:27:22] Richard L. Thompson:  
 Yeah, for this solar system map, I came up with an estimate about 1 in 20,000 that the match would be that good.
@@ -247,7 +247,7 @@ Yeah, for this solar system map, I came up with an estimate about 1 in 20,000 th
 How? Of course, we sit here and we say how could they have known all of this then how?
 
 [00:27:47] Richard L. Thompson:  
-Well, let's give an indication of what they, what kind of knowledge we're talking about. Maybe I could, since we mentioned floods, I can tell the story of that the date of the flood. I've mentioned 3000 B.C.
+Well, let's give an indication of what they, what kind of knowledge we're talking about. Maybe I could, since we mentioned floods, I can tell the story of that- the date of the flood. I've mentioned 3000 B.C.
 
 [00:28:06] Art Bell:  
 Right.
@@ -259,7 +259,7 @@ The traditional date is February 18th, 3102 B.C. And to some people, that may so
 Oh.
 
 [00:28:29] Richard L. Thompson:  
-Yeah. Now, if you go to India, you'll find that there are astronomical texts, which are basically traditionally used by astrologers for calculating horoscopes. They give you a way of saying, for a given date, where do the planets line up around the ecliptic, and what are called the signs of the zodiac. So, these texts all assume that on February 18, 3102 BC, that the planets all lined up, just like the horses at the start of a race.
+Yeah. Now, if you go to India, you'll find that there are astronomical texts, which are basically traditionally used by astrologers for calculating horoscopes. They give you a way of saying, for a given date, where do the planets line up around the ecliptic, in what are called the signs of the zodiac. So, these texts all assume that on February 18, 3102 BC, that the planets all lined up, just like the horses at the start of a race.
 
 [00:29:08] Art Bell:  
 Now, is that confirmed by astronomers? In other words, we can, you can mathematically back up. I would presume almost forever. Can you not and move the planets in reverse with a computer until you get to 3102 BC, February 18th?
@@ -277,7 +277,7 @@ Well, you don't, but you find a thing that's equally interesting. What you find 
 Okay. Well, that's good enough. As closely lined up as they ever get.
 
 [00:29:53] Richard L. Thompson:  
-Yeah. Well, you see, the interesting thing is the planets. At least, if you if you run back the positions of the planets for thousands of years, like I did it for the span of time from 4000 B.C. up to 2000 A.D., 6,000 year period, using a modern computer program for calculating the positions of the planets.
+Yeah. Well, you see, the interesting thing is the planets. At least, if you run back the positions of the planets for thousands of years, like I did it for the span of time from 4000 B.C. up to 2000 A.D., 6,000 year period, using a modern computer program for calculating the positions of the planets.
 
 [00:30:15] Art Bell:  
 Gotcha.
@@ -286,7 +286,7 @@ Gotcha.
 And I looked at how closely the planets line up. Well, they never line up exactly during that entire time. Probably they never do exactly. But if you look at how close they lined up at that date, and ask how many other dates there were in which they lined up equally closely or even more so, in that entire period, going day by day, there was only two other dates in which they lined up that closely.
 
 [00:30:47] Art Bell:  
-The reason I ask about this is because we had a planetary alignment. I can't remember how long ago it was. Everybody ran down to Sedona and chanted and everything. But the reason I'm asking is because nothing really happened then, or maybe it did, and I didn't. We all didn't recognize it. I have no idea. But astronomers generally will tell us that it's all silliness. That planets lining up virtually means absolutely nothing. The gravitational influences are so weak that to imagine any effect from the planets simply lining up is is ludicrous. A lot of astronomers will say that.
+The reason I ask about this is because we had a planetary alignment. I can't remember how long ago it was. Everybody ran down to Sedona and chanted and everything. But the reason I'm asking is because nothing really happened then, or maybe it did, and I didn't. We all didn't recognize it. I have no idea. But astronomers generally will tell us that it's all silliness. That planets lining up virtually means absolutely nothing. The gravitational influences are so weak that to imagine any effect from the planets simply lining up is ludicrous. A lot of astronomers will say that.
 
 [00:31:28] Richard L. Thompson:  
 Yes.
@@ -313,7 +313,7 @@ Now, whether they were right in doing so or not, is another question.
 Well, if in fact they had a giant flood, 3102 before Christ, 3,102 years before Christ, February 18th, then you can imagine they would begin to attach a significance to it.
 
 [00:32:06] Richard L. Thompson:  
-Well, perhaps that's how the traditions came up. But you see, the interesting thing is the significance of this date. As I say, if you look at a modern calculation, taking into account the planets and which were, you know, considered to be part of this alignment, you find that that date is right on the nose to the day for one of the closest alignments of planets to occur in an entire 6,000-year period. And you might ask, well, okay, how did that tradition come about? Well, we know that that date was talked about as far back as 500 A.D. There's a famous astronomer named Aryabhatta who talked about that date, for example, and that's when he lived. So in 500 A.D., what did they know about astronomy?
+Well, perhaps that's how the traditions came up. But you see, the interesting thing is the significance of this date. As I say, if you look at a modern calculation, taking into account the planets and which were, you know, considered to be part of this alignment, you find that that date is right on the nose to the day for one of the closest alignments of planets to occur in an entire 6,000-year period. And you might ask, well, okay, how did that tradition come about? Well, we know that that date was talked about as far back as 500 A.D. There's a famous astronomer named Aryabhata who talked about that date, for example, and that's when he lived. So in 500 A.D., what did they know about astronomy?
 
 You see, I calculated backwards using a modern computer program.
 
@@ -321,19 +321,19 @@ You see, I calculated backwards using a modern computer program.
 Right.
 
 [00:33:04] Richard L. Thompson:  
-What could they do in 500 A.D.
+What could they do in 500 A.D.?
 
 [00:33:08] Art Bell:  
 So not that.
 
 [00:33:09] Richard L. Thompson:  
-Not that for sure. Well, the question is, well, how did they arrive at that date? Now, there's a standard story of how they did it. Now, interesting thing, if you go to Oxford University and around the late Middle Ages, you'll find that that very same date was given as the date for the flood.
+Not that for sure. Well, the question is, well, how did they arrive at that date? Now, there's a standard story of how they did it. Now, interesting thing, if you go to Oxford University in around the late Middle Ages, you'll find that that very same date was given as the date for the flood.
 
 [00:33:31] Art Bell:  
 So maybe the astronomers are correct and there is no effect from the planets lining up. However, to the people who experienced the synchronicity of the planets lining up and the flood occurring, that could be how it all began, and that could be why we're all concerned about when the planets line up today.
 
 [00:33:50] Richard L. Thompson:  
-Yeah, well, what the scholarly assessment of this is that what was happening, they trace all this back to Persia in a few, couple centuries B.C. or so, and they say that there were astronomers in Persia who wanted to know when the flood occurred. They were concerned about that, and they believed that the flood was caused by some alignment of planets. So the story goes that they were calculating backwards, trying to find when all the planets lined up because that would tell them when the flood was. So the idea is that they looked at conjunctions of Jupiter and Saturn-that's where Jupiter and Saturn line up. That happens about every 20 years, and they are going back by 20-year jumps, checking the other planets to see when everything lined up.
+Yeah, well, what the scholarly assessment of this is that what was happening, they trace all this back to Persia in a few, couple centuries B.C. or so, and they say that there were astronomers in Persia who wanted to know when the flood occurred. They were concerned about that, and they believed that the flood was caused by some alignment of planets. So the story goes that they were calculating backwards, trying to find when all the planets lined up because that would tell them when the flood was. So the idea is that they looked at conjunctions of Jupiter and Saturn-that's where Jupiter and Saturn line up. That happens about every 20 years, and they were going back by 20-year jumps, checking the other planets to see when everything lined up.
 
 [00:34:41] Art Bell:  
 Right,
@@ -378,7 +378,7 @@ That alignment does.
 That alignment that would have occurred at 3102 BC. Right on February 18th. If you look at the positions of Uranus, Neptune, and Pluto, they're in there too. The planets, as I say, aren't exactly lined up. They're sort of clustered. But Uranus, Neptune, and Pluto could theoretically be anywhere around the whole circle of the ecliptic.
 
 [00:38:17] Art Bell:  
-So if you if you had to lean toward one explanation or the other between the planets or the alignment of the planets actually was the causative agent, and the other explanation, which is that it was a grand coincidence that they were clustered and noticed by a civilization, an advanced civilization at that time, and then sort of mythologically carried forth as " look out when the planets align." Which explanation would you lean toward?
+So if you had to lean toward one explanation or the other between the planets or the alignment of the planets actually was the causative agent, and the other explanation, which is that it was a grand coincidence that they were clustered and noticed by a civilization, an advanced civilization at that time, and then sort of mythologically carried forth as "Look out when the planets align." Which explanation would you lean toward?
 
 [00:38:46] Richard L. Thompson:  
 Well, I would lean towards the historical explanation, namely saying that we're dealing with a tradition actually coming down from that time period, and there's a number of reasons for that. Basically, the way all the evidence fits together suggests to me that there's something historical.
@@ -407,12 +407,12 @@ Now these in ancient times or just like today, these units tend to be based on h
 All right, but it wasn't actually a measurement of a human body part. It just happened to align with that. All right, doctor, hold on, we're at the top of the hour. We'll be right back.
 
 [00:42:58] Ross Mitchell:  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:43:33] Art Bell:  
 Maybe we don't know all we think we know about where we came from and the history of humanity. Maybe there's a lot more history there than we think there is. My guest is Dr. Richard L. Thompson, co-author of Forbidden Archeology. You remember that one, right? And his brand new book, Mysteries of the Sacred Universe. We may go way back. We'll be right back.
 
-Once again, Dr. Richard L. Thompson, Doctor. A lot of people say, " Look." In fact, I've got this message from somebody in Carson City, Nevada. Any high-tech civilization would leave behind lots of high-tech trash. Where is the advanced building materials? Where are the titanium tools? There'd be a lot of this kind of stuff left behind. If not that high-tech, then certainly high-tech enough that we'd be able to dig it up and find it.
+Once again, Dr. Richard L. Thompson, Doctor. A lot of people say, "Look." In fact, I've got this message from somebody in Carson City, Nevada. Any high-tech civilization would leave behind lots of high-tech trash. Where is the advanced building materials? Where are the titanium tools? There'd be a lot of this kind of stuff left behind. If not that high-tech, then certainly high-tech enough that we'd be able to dig it up and find it.
 
 [00:44:34] Richard L. Thompson:  
 Well, that's a good question. However, you can't assume necessarily that when we talk about a more advanced civilization, that it was like our present civilization. I mean, where is the New York City of you know 3,000 BC? New York City should leave quite a bit of trash on in the environment. All those huge steel girders and so forth. A few thousand years from now, that should still be laying there so that people could look at it.
@@ -462,13 +462,13 @@ Right,
 or you can shift it towards the more spiritual side, and say, well, there could be a higher civilization of some kind on a spiritual level.
 
 [00:48:22] Art Bell:  
-Either way, they either had to figure it out on their own, and absent the evidence of the hardware that would have allowed that, doesn't that make more likely the intervention scenario, whether it be spiritual or extraterrestrial?
+Either way, they either had to figure it out on their own, and absent the evidence of the hardware that would have allowed that, doesn't that make it more likely the intervention scenario, whether it be spiritual or extraterrestrial?
 
 [00:48:41] Richard L. Thompson:  
 It's possible to me, though the intervention scenario-the thing that really sort of indicates more that people could do it by themselves-is that there's a lot of evidence that, in fact, they were doing it by themselves. Although you can still say, well, maybe the key information that's hard to get came from some external source. That's hard to say, but if you go to this ancient Egyptian evidence that I mentioned,
 
 [00:49:16] Art Bell:  
-All right, let's talk a little bit about that. We know that the measurements at the pyramids, for example, are astoundingly accurate. The way the pyramids were put together defies explanation to this very day, we don't know. I went and talked to the curator of Giza, and the bottom line is that he doesn't have the slightest idea of how it was it was all done.
+All right, let's talk a little bit about that. We know that the measurements at the pyramids, for example, are astoundingly accurate. The way the pyramids were put together defies explanation to this very day, we don't know. I went and talked to the curator of Giza, and the bottom line is that he doesn't have the slightest idea of how it was all done.
 
 [00:49:44] Richard L. Thompson:  
 Yeah, not only were the pyramids built with great accuracy, but the interesting thing is the units that were used in measurement are related to earth measurement, mainly latitude.
@@ -481,7 +481,7 @@ That's right.
 [00:50:10] Richard L. Thompson:  
 Well, or the cubit. Well, the more standard thing we have is there's some rod which is kept in the king's palace or the government buildings which is the standard, and everyone refers to that. So that's the standard foot, let's say. But how do you get your standard in the first place? Well, one way to do it is to say, take the length of a degree of latitude and subdivide it, and that gives you your unit. That way you refer your unit to the dimensions of the earth, so you've really defined it, because later on if somebody wants to know what it is if they measure the earth, then they can find out what the unit is. So that's done today. Well, that's the origin of the metric system, for example.
 
-The meter was defined as one ten thousandth of the length of the meridian from the equator to the North Pole, that's the original definition. Of course, now they use atomic measurements and so forth to define it. But originally, that's how it was done.
+The meter was defined as 1/10,000 of the length of the meridian from the equator to the North Pole, that's the original definition. Of course, now they use atomic measurements and so forth to define it. But originally, that's how it was done.
 
 Well, the indication is that if you go back to the Old Kingdom of Egypt, the units that were being used, and as you say, the Great Pyramid, for example, was laid out in a very precise way. So you can tell very precisely what some of the units were that were involved in that, and they turn out to be subdivisions of a degree of latitude. And that's the start of a whole long story. There's a fellow named Livio Stecchini, who I think deserves to be better known, he reported on a whole study of ancient units, and his basic argument was that the units going back as far as this time period, let's say Old Kingdom of Egypt, were in fact based on accurate Earth measurements. So units of length, volume, and weight were all based scientifically on measurements of latitude.
 
@@ -489,7 +489,7 @@ Well, the indication is that if you go back to the Old Kingdom of Egypt, the uni
 Yeah, but we didn't have the technology to do that.
 
 [00:52:22] Richard L. Thompson:  
-Right. So, but if the units are laying around, then it's either a coincidence that they relate to this latitude, or people had to know something. There's another person who's written a lot about this who deserves to be better known too. His name is Schwaller de Lubicz.
+Right. So, but if the units are laying around, then it's either a coincidence that they relate to units of latitude, or people had to know something. There's another person who's written a lot about this who deserves to be better known too. His name is Schwaller de Lubicz.
 
 [00:52:45] Art Bell:  
 Never heard of him.
@@ -507,21 +507,21 @@ Well, Schwaller de Lubicz was the person who first pointed out the erosion marks
 Oh, great! Let's nail that one down. You say here the Egyptians not only knew the diameter of the Earth, but they also knew the magnitude of the Earth's equatorial bulge, which is not easy to measure even today. I mean, how, in God's name, I guess I'll say that, could they, could they possibly have known the diameter of the Earth? How could the Egyptians possibly have known? There's no way they could have known, and yet you're saying they knew.
 
 [00:54:09] Richard L. Thompson:  
-Well, the just to say why would you say that they knew? Well, I'll give you an example from Schwaller de Lubicz. This illustrates the kind of thing that you're dealing with. So he was measuring this temple at Luxor, as a matter of fact. Okay, there's this big room inside the temple, oriented north south. So you measure the northern wall of the temple, and you find that it's 12 fathoms. Now a fathom, of course that's the English word for it. In terms of body parts, if you stretch your arms out, that's the distance from one fingertip to the other. But again, that had an exact definition. It turns out that the fathom is one thousandth of a minute of latitude. So, using modern figures for latitude, and taking one thousandth of that for the fathom, you find that the northern wall of the of this room in the temple is twelve fathoms, and the southern wall, the length is twelve fathoms.
+Well, the just to say why would you say that they knew? Well, I'll give you an example from Schwaller de Lubicz. This illustrates the kind of thing that you're dealing with. So he was measuring this temple at Luxor, as a matter of fact. Okay, there's this big room inside the temple, oriented north south. So you measure the northern wall of the temple, and you find that it's 12 fathoms. Now a fathom, of course that's the English word for it. In terms of body parts, if you stretch your arms out, that's the distance from one fingertip to the other. But again, that had an exact definition. It turns out that the fathom is 1/1,000 of a minute of latitude. So, using modern figures for latitude, and taking 1/1,000 of that for the fathom, you find that the northern wall of the- of this room in the temple is 12 fathoms, and the southern wall, the length is 12 fathoms.
 
-But there's a trick here. The two lengths are not exactly the same, because when you speak of a one thousandth of a minute of latitude, what latitude are you talking about? If the Earth was a perfect sphere, that would be the same anywhere from the equator up to the North Pole.
+But there's a trick here. The two lengths are not exactly the same, because when you speak of a one-thousandth of a minute of latitude, what latitude are you talking about? If the Earth was a perfect sphere, that would be the same anywhere from the equator up to the North Pole.
 
 [00:55:36] Art Bell:  
 But it's not.
 
 [00:55:37] Richard L. Thompson:  
-But it's not because the Earth bulges out at the at the equator.
+But it's not because the Earth bulges out at the equator.
 
 [00:55:40] Art Bell:  
 Correct.
 
 [00:55:42] Richard L. Thompson:  
-So, it's slightly different. Well, what he found was the northern wall was twelve fathoms, using the fathom as defined at the North Pole. The southern wall was twelve fathoms, as using the fathom that's slightly different, defined at the equator.
+So, it's slightly different. Well, what he found was the northern wall was 12 fathoms, using the fathom as defined at the North Pole. The southern wall was 12 fathoms, as using the fathom that's slightly different, defined at the equator.
 
 And he said, well, you can call it a coincidence. But then he said, but I've made many measurements of various monuments in Egypt, and I found this kind of thing coming up again and again. So let's call it a repeating coincidence.
 
@@ -531,13 +531,13 @@ All right.
 [00:56:18] Richard L. Thompson:  
 So, this is an example of the sort of evidence that is there. It comes down to making many different measurements and finding this kind of thing coming up again and again.
 
-Now, another curious point has to do with the meter. As I mentioned, the meter is defined as originally is a ten millionth of the meridian quadrant, that is, from the equator up to the North Pole. But the Egyptians used the meter, and well, how accurately did they use it? Well, again, he based this on measurements of different buildings. For example, one wall comes out to 25 meters with an error plus or minus one centimeter. Another height of a wall comes out to two meters with a similar kind of very small error. And there are a lot of measurements like that, which all seem to suggest that they were using the meter as a unit. But then again, why did they come up with that particular unit? I mean, if you're just going to come up with a unit arbitrarily, it could be anything.
+Now, another curious point has to do with the meter. As I mentioned, the meter is defined as originally- as a ten-millionth of the meridian quadrant, that is, from the equator up to the North Pole. But the Egyptians used the meter, and well, how accurately did they use it? Well, again, he based this on measurements of different buildings. For example, one wall comes out to 25 meters with an error plus or minus one centimeter. Another height of a wall comes out to two meters with a similar kind of very small error. And there are a lot of measurements like that, which all seem to suggest that they were using the meter as a unit. But then again, why did they come up with that particular unit? I mean, if you're just going to come up with a unit arbitrarily, it could be anything.
 
 [00:57:37] Art Bell:  
 Sure.
 
 [00:57:39] Richard L. Thompson:  
-So, but that unit is defined in terms of measurements of latitude. So, the indication is that the Egyptians did know about about these things, and it's you can get some insight into the way they approached science. It's rather interesting. For example, to us, numbers are expressed in a pretty utilitarian way, like you say seven point three four or whatever, and that's it. That's the number. The numbers that Schwaller de Lubicz was talking about were first of all they tended to be defined by geometrical constructions, and furthermore, they tended to have philosophy associated with them. So what you're seeing is a whole different approach to numbers. It's often said that the Egyptians had very crude ways of representing numbers.
+So, but that unit is defined in terms of measurements of latitude. So, the indication is that the Egyptians did know about these things, and it's you can get some insight into the way they approached science. It's rather interesting. For example, to us, numbers are expressed in a pretty utilitarian way, like you say 7.34 or whatever, and that's it. That's the number. The numbers that Schwaller de Lubicz was talking about were first of all they tended to be defined by geometrical constructions, and furthermore, they tended to have philosophy associated with them. So what you're seeing is a whole different approach to numbers. It's often said that the Egyptians had very crude ways of representing numbers.
 
 [00:58:44] Art Bell:  
 But the bottom line, Doctor, still is the Egyptians were aware of the diameter of the Earth, something they could not possibly have been aware of.
@@ -555,10 +555,10 @@ Well, as I say, the approach I take is empirical to these things. In other words
 Yes.
 
 [00:59:40] Richard L. Thompson:  
-Okay, that's one thing. You go to India, you look at this old text, and you say, well, I can discern here a map of the solar system, and they had accurate knowledge of the size of the planetary orbits. But then you find that those two things mesh perfectly. In other words, the way they mesh is this unit called the yojana and the different subdivisions called hastas or what we use the word cubits. They completely match units that were being used in Egypt. So you have
+Okay, that's one thing. You go to India, you look at this old text, and you say, well, I can discern here a map of the solar system, and they had accurate knowledge of the size of the planetary orbits. But then you find that those two things mesh perfectly. In other words, the way they mesh is this unit called the yojana and the different subdivisions called hastas or what we use the word cubits. They completely match units that were being used in Egypt. So you have-
 
 [01:00:15] Art Bell:  
-That's just it's not possible though.
+That's just- it's not possible though.
 
 It's not possible. I mean, they weren't communicating. They weren't traveling. It just is not possible.
 
@@ -569,7 +569,7 @@ Well, they must have been traveling. Now, speaking of traveling,
 Yes,
 
 [01:00:29] Richard L. Thompson:  
-there's another whole category of evidence that indicates that people were not only traveling between India and Egypt, which isn't so far-fetched. I mean, they had camels in those days too. You could go from basically the Pakistan northern India area over to, to Egypt, would have been a long trip, but it was possible.
+there's another whole category of evidence that indicates that people were not only traveling between India and Egypt, which isn't so far-fetched. I mean, they had camels in those days too. You could go from basically the Pakistan northern India area over to, to Egypt. It would have been a long trip, but it was possible.
 
 But there is indication of transoceanic travel, also involved with this ancient cosmological system. I can tell you that story briefly. Basically, the way it works is if you look at this system, of cosmology, as I mentioned, it talks about astronomy and geographical terms. Because as I was saying, one thing we started out with is the whole idea of the flat Earth. This cosmology has a flat Earth, but it turns out to be the solar system.
 
@@ -595,7 +595,7 @@ Yeah, they had the same kind of idea at about the same time.
 All right, all right, we've got to hold it right there. We're at the bottom of the hour already. But that's an awful lot of coincidence, wouldn't you say? I'm Art Bell. This is Coast to Coast AM, moving through the night, a little warily this night after what happened last night here.
 
 [01:03:44] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255, East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255, East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:04:33] Art Bell:  
 It is indeed, Dr. Richard L. Thompson is my guest. He's co-author of Forbidden Archeology. Know a lot about that, and he's author of a brand new book called Mysteries of the Sacred Universe. And of course, we've got a link to that on our website as usual. If you want to learn more about what you're hearing tonight, just to think how wrong we could be about all of it.
@@ -621,16 +621,16 @@ Take the Sioux Indians, for example, who live up in the Dakota area. Now, in the
 
 So you go to the Sioux Indians living in the plains of America. They have a story about four ages that go in a cycle, and there is a buffalo, a sacred buffalo, and it loses one leg during each of the four ages, and finally in the last age, it's left on one leg, and when that finally collapses, there is oddly enough a flood, and the whole cycle starts over again.
 
-So the parallel is pretty close. So that would seem to indicate that somehow or other, the same tradition wound up there in North America, this Indian tribe, that was there in India, and of course the connection is there with Greece. So, you see evidence that somehow people did get around.
+So the parallel is pretty close. So that would seem to indicate that somehow or other, the same tradition wound up there in North America in this Indian tribe, that was there in India, and of course the connection is there with Greece. So, you see evidence that somehow people did get around.
 
 [01:08:29] Art Bell:  
 Well, okay, but how? But how? Some somehow they got around, or information got around.
 
 [01:08:41] Richard L. Thompson:  
-Yeah, they could have. Of course, you know the really slow way to do it is to
+Yeah, they could have. Of course, you know the really slow way to do it is to-
 
 [01:08:46] Art Bell:  
-walk
+Walk.
 
 [01:08:47] Richard L. Thompson:  
 to walk, and you know take boats over small stretches of ocean. In a way, it's not so surprising.
@@ -656,7 +656,7 @@ Because we're talking about continents away at a time when, well, I don't know. 
 Yeah, well, you see, I mean, to take the British Empire as an example, that was based on wooden ships and, of course, chronometers for navigating. And they had the technology to, at a certain point, make accurate astronomical measurements. For example.
 
 [01:11:01] Art Bell:  
-Yes, but we have lots of physical evidence of all of that. And to have that much knowledge so long, thousands of years ago, there should be at least some physical evidence left of how that was achieved scientifically, and then and then transported or communicated worldwide.
+Yes, but we have lots of physical evidence of all of that. And to have that much knowledge so long, thousands of years ago, there should be at least some physical evidence left of how that was achieved scientifically, and then transported or communicated worldwide.
 
 [01:11:21] Richard L. Thompson:  
 Right, well let me give you another example of what can happen to physical evidence.
@@ -689,16 +689,16 @@ When was it found? A few decades ago.
 Few decades ago, and when was it dated?
 
 [01:12:27] Richard L. Thompson:  
-Well, they dated pretty accurately to I think about 64 A.D. 64 A.D.
+Well, they date it pretty accurately to, I think, about 64 A.D.
 
 [01:12:32] Art Bell:  
-A.D.
+64 A.D.
 
 [01:12:34] Richard L. Thompson:  
-in the Roman period. It was a Greek ship, a merchant ship, and it had trade goods which they can date based on you know the kind of trade goods that were there, different pottery styles and things like that. So on that basis, they get the date. So the interesting thing is, this was apparently a pretty sophisticated device. It was a bit hard to figure out exactly how it was constructed because the different plates of metal were fused together by corrosion. But they x-rayed it, and they were able to determine basically what it was, and it used a very sophisticated system of gear wheels and shafts.
+A.D., in the Roman period. It was a Greek ship, a merchant ship, and it had trade goods which they can date based on you know the kind of trade goods that were there, different pottery styles and things like that. So on that basis, they get the date. So the interesting thing is, this was apparently a pretty sophisticated device. It was a bit hard to figure out exactly how it was constructed because the different plates of metal were fused together by corrosion. But they x-rayed it, and they were able to determine basically what it was, and it used a very sophisticated system of gear wheels and shafts.
 
 [01:13:22] Art Bell:  
-At 64 A.D.
+At 64 A.D.?
 
 [01:13:24] Richard L. Thompson:  
 Right now, technologically, that was certainly as advanced, if not more advanced, than a good clock, a good mechanical clock.
@@ -731,13 +731,13 @@ I have no reason to doubt the date.
 Huh.
 
 [01:14:42] Richard L. Thompson:  
-I mean, that's pretty standard conventional dating based on the you know the goods in the ship. So yeah, the date is pretty clear. The fact that it's one of a kind is you know that's factual. So what one has to infer is there must have been some body of knowledge involved, first of all, in the theory of how the thing works, and secondly, in the technology of how you actually do that with gear wheels to make a machine like that. And there must have been a market for it too.
+I mean, that's pretty standard conventional dating based on the you know the goods in the ship. So yeah, the date is pretty clear. The fact that it's one of a kind is you know that's factual. So what one has to infer is there must have been some body of knowledge involved, first of all, in the theory of how the thing works, and secondly, in the technology of how you actually do that with gear wheels to make a machine like that. And there must have been a market for it too. In other words-
 
 [01:15:20] Art Bell:  
-In other words, it was on the way to go somewhere.
+It was on the way to go somewhere.
 
 [01:15:24] Richard L. Thompson:  
-It was going somewhere, and we know, of course, why people would have been interested because astrology was very important in ancient times, and so people had a reason for having a machine like that. It would certainly make it easier. You just set the dial, and you have your horoscope. So, in any case, but the apart from that one example, all the evidence has disappeared, including any reference to such a thing.
+It was going somewhere, and we know, of course, why people would have been interested because astrology was very important in ancient times, and so people had a reason for having a machine like that. It would certainly make it easy. You just set the dial, and you have your horoscope. So, in any case, but the apart from that one example, all the evidence has disappeared, including any reference to such a thing.
 
 [01:15:53] Art Bell:  
 And how would you account for that disappearance? If there was one machine, there should have been many machines, unless it was a prototype being transported somewhere. But I mean, that's a reach. There must have been a lot of similar technology to support that to get to that point. Where has all that gone?
@@ -749,18 +749,18 @@ Right, it disappeared, and that seems to be one observation to make about the pa
 That's a good point. So the evidence may be there, and we just haven't found it yet. There's a lot we haven't done.
 
 [01:16:39] Richard L. Thompson:  
-Yeah. So it's possible that many things could be could be lost. Now another thing concerning science is the whole question of technical knowledge and secrecy. Of course, there are traditions saying that in ancient times there were schools of knowledge that were kept secret.
+Yeah. So it's possible that many things could be lost. Now another thing concerning science is the whole question of technical knowledge and secrecy. Of course, there are traditions saying that in ancient times there were schools of knowledge that were kept secret.
 
-And the fact is, a lot of scholars will tend to basically criticize that idea, saying, " Well, that's a very likely story."
+And the fact is, a lot of scholars will tend to basically criticize that idea, saying, "Well, that's a very likely story."
 
 [01:17:11] Art Bell:  
 You're not one of them, I take it.
 
 [01:17:13] Richard L. Thompson:  
-Well, the point I'd like to make about secrecy, two things. One is there are traditions of secrecy and knowledge. I know in India, if you look at the astronomical texts, you'll find actual statements in them saying that this is only to be taught to, you know, a student of the guru who has been
+Well, the point I'd like to make about secrecy, two things. One is there are traditions of secrecy and knowledge. I know in India, if you look at the astronomical texts, you'll find actual statements in them saying that this is only to be taught to, you know, a student of the guru who has been-
 
 [01:17:38] Art Bell:  
-That's right
+That's right.
 
 [01:17:39] Richard L. Thompson:  
 loyally serving for so and so many years and so forth.
@@ -859,7 +859,7 @@ Well, going further, the literature contains some references to machines that co
 But without the technology, at least the basic technology to imagine such things, how they had no reference point for from which to imagine such things, even in science fiction.
 
 [01:21:45] Richard L. Thompson:  
-Yeah, well, that's where you get to this other aspect of the literature. You see, there's a lot of literature about automata in the palaces of kings. Now, just to give you an example, one is a an automatic door opener. It's sort of
+Yeah, well, that's where you get to this other aspect of the literature. You see, there's a lot of literature about automata in the palaces of kings. Now, just to give you an example, one is a an automatic door opener. It's sort of-
 
 [01:22:03] Art Bell:  
 An automatic door opener.
@@ -929,14 +929,14 @@ Boy, how would you like to be the king's science advisor? You're called before t
 I've been thinking. There is one other way that an entire culture could be destroyed, and we've got a really recent example of it. Think for a second. Do you know what it is?
 
 [01:25:36] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:26:12] Art Bell:  
 Have you got it yet? No. Keep thinking. We'll get to it after the commercial break.
 
 Once again, Doctor Richard L. Thompson, we're going to go to the phone shortly. But Doctor, a few things occurred to me as we were thinking about how, you know, culture or science of a certain period might be erased. I was watching TV the other day, and I was watching. I'm sure you saw the Taliban in Afghanistan taking two gigantic statues of Buddha, gigantic things, built into the side of mountains, and blowing the hell out of them with dynamite or whatever they used, just absolutely destroying every artifact in Afghanistan that they thought would be some sort of false idol. I mean, just destroying it, erasing it, erasing history, and it's enough to cry about. It's like why didn't they burn some books while they were at it?
 
-Then, or you can go back not all that far and recall Mao's Cultural Revolution, where everybody with eyeglasses was shot, and anybody who was thought to be smart or have knowledge was was killed. And then go back and look at what the Germans were up to, and so you know, really humanity has been doing this for a long, long time, and one can imagine there were some pretty sick periods in humanity's history where we decided we were going to erase something we didn't like, right?
+Then, or you can go back not all that far and recall Mao's Cultural Revolution, where everybody with eyeglasses was shot, and anybody who was thought to be smart or have knowledge was killed. And then go back and look at what the Germans were up to, and so you know, really humanity has been doing this for a long, long time, and one can imagine there were some pretty sick periods in humanity's history where we decided we were going to erase something we didn't like, right?
 
 [01:27:57] Richard L. Thompson:  
 Yes, indeed.
@@ -950,7 +950,7 @@ Sure.
 I guess it was burned three times. One accidentally in the time of Antony and Cleopatra, and then the Christians burned it, and the Muslims finally finished it off. So, and that library contained a vast number of ancient documents. Actually, many of us don't realize how fragmentary our knowledge of ancient times really is. A lot of references we have to ancient authors are only contained in the works of other authors, in which they just referred to them or summarized what they said, but we don't have the actual original works.
 
 [01:28:48] Art Bell:  
-All right, I'd like to go to the phones and let a few people ask questions. On the first time caller line, hello there. You're on the air with Dr. Thompson. Hello. Hello. Yes. Hi. Hello.
+All right, I'd like to go to the phones and let a few people ask questions. On the first-time caller line, hello there. You're on the air with Dr. Thompson. Hello. Hello. Yes. Hi. Hello.
 
 [01:28:59] Caller 1 (Leslie):  
 Hi. Hi. This is Leslie in Portland.
@@ -959,7 +959,7 @@ Hi. Hi. This is Leslie in Portland.
 Hi, Leslie.
 
 [01:29:02] Caller 1 (Leslie):  
-I just actually I've been I read a lot about Egypt. I'm really interested in that ancient Egypt, and I do know they found a couple of boats buried there that are about you know 143 feet, I believe, long. Anyways, I've read a little bit, and I've heard that they can, they would actually be seaworthy if the prows are high enough, and they could actually be sailed on the sea. So I thought that might, you know, kind of go along with what you were saying about how the information is spread out so far.
+I just- actually, I've been- I read a lot about Egypt. I'm really interested in that ancient Egypt, and I do know they found a couple of boats buried there that are about you know 143 feet, I believe, long. Anyways, I've read a little bit, and I've heard that they can, they would actually be seaworthy if the prows are high enough, and they could actually be sailed on the sea. So I thought that might, you know, kind of go along with what you were saying about how the information is spread out so far.
 
 [01:29:43] Art Bell:  
 Doctor,
@@ -1000,7 +1000,7 @@ And yet, they did.
 Well, the official sort of scholarly accepted maps of the Mediterranean in those days looked horrible. They were completely distorted. But these Portolano maps, which were used by the uneducated sailors, were highly accurate. And so you can ask, well, how did that come about? I actually did a computer study of those portolano maps, in which you match the portolano map with a modern map, and see how accurate it is. And they're quite amazing.
 
 [01:33:11] Art Bell:  
-All right, thank you very much, caller. Doctor, Brian from Covina, California, brings up an interesting point too. He says, " What if diseases are what wiped out old cultures, and archaeology is what brings them back to us? After all, he says, diseases like AIDS, mad cow, and so forth always spring up out of nowhere, right?
+All right, thank you very much, caller. Doctor, Brian from Covina, California, brings up an interesting point too. He says, "What if diseases are what wiped out old cultures, and archaeology is what brings them back to us?" "After all," he says, "diseases like AIDS, mad cow, and so forth always spring up out of nowhere, right?"
 
 [01:33:36] Richard L. Thompson:  
 Mm-hmm.
@@ -1039,7 +1039,7 @@ Portland, Oregon. Once again.
 Yes, sir.
 
 [01:35:02] Caller 2 (Eric):  
-This is Eric Tom or Eric calling out of Portland.
+This is Eric calling out of Portland.
 
 [01:35:05] Art Bell:  
 Right.
@@ -1054,12 +1054,12 @@ Yes.
 I do have to comment because I am a former resident of Las Vegas, and I was actually in contact with some people down there, and we're having more than one affirmation as to something strange. And secondly, to you, Art, if you actually leave the office today and get out into the open desert, you might find that glow you're looking for.
 
 [01:35:34] Art Bell:  
-Might. Do you have a question for my guest?
+Right. Do you have a question for my guest?
 
 [01:35:36] Caller 2 (Eric):  
 Yes, I do. Absolutely, Doctor Richard. I have a question regarding this. First of all, the Sphinx and the predating of Old Kingdom Egypt. Frankly, funny thing is, is that you had an earlier caller, which Art, I think is a very good colleague of yours, Richard C. Hoagland, that made quite a few references to backdating Old Kingdom Egypt and the Sphinx as well to prior to the flood, which was according to carbon dating, which carbon dating is not really a good theory for basis of anything anymore. But quite frankly, that the erosion of the Sphinx had to have come from water that had settled within the region that couldn't happen anywhere before the flood, which would make the Sphinx far more backdated than 3000 BC.
 
-Secondly, quite frankly, in relation to cultures visiting this Earth, we'd have to look to Cydonia and kind of wondering maybe is it pre planetary visitors from Cydonia that actually came to this Earth. Simply put, were we simply spawns of Martian civilization.
+Secondly, quite frankly, in relation to cultures visiting this Earth, we'd have to look to Cydonia and kind of wondering maybe is it pre planetary visitors from Cydonia that actually came to this Earth. Simply put, were we simply spawns of Martian civilization?
 
 [01:37:33] Art Bell:  
 All right, I don't know, were we spawns of Martian civilization or of some other alien civilization? It's one possibility, right, Doctor?
@@ -1083,9 +1083,9 @@ Which has a different appearance.
 That's right.
 
 [01:38:12] Richard L. Thompson:  
-So, and geologist. Let's see. As I mentioned, Schwaller de Lubicz first noted this, and then John Anthony West followed up on it.
+So, and a geologist- Let's see. As I mentioned, Schwaller de Lubicz first noted this, and then John Anthony West followed up on it.
 
-And he got a geologist whose name I forget at the moment from Boston University, who confirmed that this really does seem to be what any geologist would call effects of water erosion. And of course, the point is that this is a desert region, and the last time that it rained there would have been in what was called the Pleistocene period, toward the end of the last ice age. At which time the Sahara desert region would have been well watered and with flourishing vegetation and so forth. So, the indication was well, the Sphinx must date back that far if it has these erosion marks because where could the water come from?
+And he got a geologist whose name I forget at the moment from Boston University, who confirmed that this really does seem to be what any geologist would call effects of water erosion. And of course, the point is that this is a desert region, and the last time that it rained there would have been in what was called the pluvial period, toward the end of the last ice age. At which time the Sahara desert region would have been well watered and with flourishing vegetation and so forth. So, the indication was well, the Sphinx must date back that far if it has these erosion marks because where could the water come from?
 
 [01:39:09] Art Bell:  
 Is there another answer?
@@ -1155,7 +1155,7 @@ Well, curiously enough, there are two categories of flying machine accounts. Now
 Right.
 
 [01:42:33] Richard L. Thompson:  
-Something that flies in a way that we don't understand. For example, the just briefly to mention the vimana associated with King Salva. Some of the Indian historical literature, it was brightly glowing. It danced through the sky like a firefly in a wind.
+Something that flies in a way that we don't understand. For example, the- just briefly to mention the vimana associated with King Salva in some of the Indian historical literature. It was brightly glowing. It danced through the sky like a firefly in a wind.
 
 It could sometimes make multiple images of itself. Sometimes it would disappear.
 
@@ -1169,7 +1169,7 @@ Right, and there are a number of accounts like that. So one category is you coul
 And the other?
 
 [01:43:18] Richard L. Thompson:  
-The other is the human manufacturable type of vimana. Now, for example, there's a description of the light wooden vimana, Lagu Daru Vimana actually, it has wings. It's made of a light wooden framework.
+The other is the human manufacturable type of vimana. Now, for example, there's a description of the light wooden vimana, Laghu Daru Vimana actually, it has wings. It's made of a light wooden framework.
 
 [01:43:39] Art Bell:  
 Wings, as in an airplane, fixed wing aircraft, or wings, as in a bird.
@@ -1187,18 +1187,18 @@ That much we know, and it's said to be powered by something involving heating me
 Ha ha ha ha ha.
 
 [01:44:29] Richard L. Thompson:  
-So it sounds like something that human beings could build, except of course, obviously, one thinks they couldn't build it, you know, before Orville and Wilbur. But in any case,
+So it sounds like something that human beings could build, except of course, obviously, one thinks they couldn't build it, you know, before Orville and Wilbur.
 
 [01:44:46] Art Bell:  
-You're just wrecking all kinds of things this morning, just really wrecking all kinds of things that we thought were true. Doctor, hold on, we're at the bottom of the hour. Doctor Richard L. Thompson is my guest, and his book is The Mysteries of the Sacred Universe, door openers, airplanes, you name it. Apparently we've had it all before.
+But in any case, you're just wrecking all kinds of things this morning, just really wrecking all kinds of things that we thought were true. Doctor, hold on, we're at the bottom of the hour. Doctor Richard L. Thompson is my guest, and his book is The Mysteries of the Sacred Universe, door openers, airplanes, you name it. Apparently we've had it all before.
 
 You know, if you think about it, maybe we always go back to where we started from.
 
 [01:46:43] Ross Mitchell:  
-To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:47:19] Art Bell:  
-Dr. Richard L. Thompson is my guest, co-author of Forbidden Archeology, and the author of the brand new book called Mysteries of the Sacred Universe. Right back where we started from. Ooh, that sound works so well for so many things, like climate change. All right, Dr. Thompson, welcome back. Let's do one more segment and answer some phone calls. We've got so many people who would like to talk to you. Okay. First time caller line, you're on the air with Dr. Thompson. Hello.
+Dr. Richard L. Thompson is my guest, co-author of Forbidden Archeology, and the author of the brand new book called Mysteries of the Sacred Universe. Right back where we started from. Ooh, that sound works so well for so many things, like climate change. All right, Dr. Thompson, welcome back. Let's do one more segment and answer some phone calls. We've got so many people who would like to talk to you. Okay. First-time caller line, you're on the air with Dr. Thompson. Hello.
 
 [01:47:58] Caller 3 (Mike):  
 Hi, this is Mike calling from Azusa, California.
@@ -1248,19 +1248,19 @@ And I haven't really seen much reason to doubt that. Now, of course, you can say
 in the Vedic scriptures, yeah,
 
 [01:49:33] Richard L. Thompson:  
-Vedic cosmological system, they speak about very long time spans, like the day of Brahma is a bit more than four billion years in length. So, that's compatible with the geological timescale, although the events that occur during those time periods, as described in the Vedic literatures, would be different from the events in the geological history.
+Vedic cosmological system, they speak about very long time spans, like the day of Brahma is a bit more than 4 billion years in length. So, that's compatible with the geological timescale, although the events that occur during those time periods, as described in the Vedic literatures, would be different from the events in the geological history.
 
 [01:50:01] Art Bell:  
 Okay, all right, thank you. Thank you, Wildcard Line. You are on the air with Dr. Thompson. Good morning.
 
 [01:50:08] Caller 4 (Christopher):  
-Good morning, Art. Good morning, Doctor. This is Christopher calling from Honolulu, Hawaii, listening to you on KHVH, the big 830 AM
+Good morning, Art. Good morning, Doctor. This is Christopher calling from Honolulu, Hawaii, listening to you on KHVH, the big 830 AM.
 
 [01:50:18] Art Bell:  
 And once you get it started, people do those promos. It's great.
 
 [01:50:20] Caller 4 (Christopher):  
-Well, that's what you wanted, yes, sir. I try to remember every time. Well, two things, doctor. I like to talk to you about the first subject you touched on, and then the next subject. I'll try to make it brief, so hopefully somebody else can get on.
+Well, that's what you wanted, yes, sir. I try to remember every time. Well, two things, doctor. I'd like to talk to you about the first subject you touched on, and then the next subject. I'll try to make it brief, so hopefully somebody else can get on.
 
 Art, I just wanted to say, last night I got in at the last minute, and I didn't get a chance to finish what I wanted to say. And that what I really wanted to say at the end was, I thought you were magnificent last night, the way you handled that debate as a moderator.
 
@@ -1293,7 +1293,7 @@ Doctor, in fact, that's exactly the point. The second point I wanted to touch on
 
 And even if our civilization stopped today because of something, the people who are surviving in the jungles of Borneo, South America, and Africa are living precisely the way they've lived for the past 500,000 years. They haven't been touched by these changes.
 
-So that's the point I like to make: is that we we're too arrogant. We think that our civilization. Oh, if we have satellites, that makes us special. But hey, Mir’s falling on our head right now. And if there were satellites up there 10,000 years ago, you think they're still orbiting when gravity is pulling them inexorably in? So that's my point. And I'll bid you good night again.
+So that's the point I'd like to make is that we're too arrogant. We think that our civilization. Oh, if we have satellites, that makes us special. But hey, Mir’s falling on our head right now. And if there were satellites up there 10,000 years ago, you think they're still orbiting when gravity is pulling them inexorably in? So that's my point. And I'll bid you good night again.
 
 [01:54:45] Art Bell:  
 All right, thank you very much. It's actually a point well taken. Yeah, well, there could, you know, he just raised a pretty good point. There could have been satellites orbiting the Earth, and they would have long since crashed back and burned up.
@@ -1323,28 +1323,28 @@ Oh, okay. Hi, I'm calling from Miami.
 Yes, sir.
 
 [01:55:43] Caller 5:  
-I had a couple of questions, actually. As far as
+I had a couple of questions, actually. As far as-
 
 [01:55:53] Art Bell:  
 You've forgotten your question,
 
 [01:55:55] Caller 5:  
-I sure.
+I sure have.
 
 [01:55:57] Art Bell:  
-It just relax. It'll come rushing right back to you.
+Just relax. It'll come rushing right back to you.
 
 [01:56:00] Caller 5:  
-As far as ancient people, we know that scientists were pretty much taboo, I guess, and they were really spiritual people, also. What do you think of the possibility that all the they didn't have technology as we see it today, per se. But if they didn't need the technology because they were spiritual, and they had a form of remote viewing, and this is how they transmitted information.
+As far as ancient people, we know that scientists were pretty much taboo, I guess, and they were really spiritual people, also. What do you think of the possibility that all the they didn't have technology as we see it today, per se. But if they didn't need the technology because they were spiritual, and they had a form of remote viewing, and this is how they-
 
 [01:56:39] Art Bell:  
-Yeah. Okay. I think I've got it. I don't know that science was always taboo. I think that it's gone through periods when it's been taboo, as I explained a little earlier, where we have tried to erase a certain science or a certain knowledge. We've killed people for it. We've blown things up, as they're doing in Afghanistan today. You don't have to look very far back to see the efforts that have been made. So science has not always been taboo. It appears to have come and gone. Would that be closer, Doctor?
+Transmitted information. Yeah. Okay. I think I've got it. I don't know that science was always taboo. I think that it's gone through periods when it's been taboo, as I explained a little earlier, where we have tried to erase a certain science or a certain knowledge. We've killed people for it. We've blown things up, as they're doing in Afghanistan today. You don't have to look very far back to see the efforts that have been made. So science has not always been taboo. It appears to have come and gone. Wouldn't that be closer, Doctor?
 
 [01:57:15] Richard L. Thompson:  
 Well, yes. And the approach to science wasn't necessarily the same as it is today. I mentioned earlier regarding the units in Egypt. If you look at this book by Schwaller de Lubicz, for example, he explains how the numbers were treated geometrically and philosophically. So the people were thinking about things in a different way, but yet they were just as intelligent as we are, and they were able to make scientific observations and analyses, but their whole perspective was different.
 
 [01:57:52] Art Bell:  
-Now he did raise one interesting point, and that was that perhaps people had skills. Today we talk about remote viewing and various ways of knowing things at great distances, actually being able to describe physical things at a great distance, things that were are sort of cutting-edge technology today that may have been commonplace thousands of years ago. That's certainly possibility, isn't it?
+Now he did raise one interesting point, and that was that perhaps people had skills. Today we talk about remote viewing and various ways of knowing things at great distances, actually being able to describe physical things at a great distance, things that were are sort of cutting-edge technology today that may have been commonplace thousands of years ago. That's certainly a possibility, isn't it?
 
 [01:58:17] Richard L. Thompson:  
 Well, I could tell you a story relating to that. I was going to mention another perspective on the ancient astronaut theory.
@@ -1359,7 +1359,7 @@ And I got into vimanas, but what I was leading up to was: there's this book call
 Yeah, here we go. Sure.
 
 [01:59:16] Richard L. Thompson:  
-Yeah, what happened was there was this guy Subbaraya Shastry, who was a fairly ignorant village boy in India, no education particularly. And the story goes that a yogi cured him of smallpox. He was nearly dying of it. The yogi cured him, and he stayed with the yogi for about a year. And at a certain point, the yogi, the story goes, asked him, " Well, young man, what do you want to do in life?" And he said, " Well, I would like to be known as a very famous learned person. But I want to know the material scriptures, not the spiritual scriptures, because so many people know the spiritual scriptures. But I want to know the material texts from ancient times. So the yogi supposedly said, " Well, okay, so be it."
+Yeah, what happened was there was this guy Subbaraya Shastry, who was a fairly ignorant village boy in India, no education particularly. And the story goes that a yogi cured him of smallpox. He was nearly dying of it. The yogi cured him, and he stayed with the yogi for about a year. And at a certain point, the yogi, the story goes, asked him, "Well, young man, what do you want to do in life?" And he said, "Well, I would like to be known as a very famous learned person. But I want to know the material scriptures, not the spiritual scriptures, because so many people know the spiritual scriptures. But I want to know the material texts from ancient times." So the yogi supposedly said, "Well, okay, so be it."
 
 Well, anyway, the story goes that Subbaraya Shastry came back into regular society, and he would go into a kind of trance state and start speaking Sanskrit at a normal conversational pace without any pauses, which a language he had not studied, and it's a very difficult language at that. And people, some people, would write down what he was saying. Well, he recited whole texts, and one of them is this Vaimanika Shastra, and we at least know it's a fact that he did recite that. The text exists. It's written not only in Sanskrit, but a very archaic Sanskrit. It would be like writing in Old English or something like that. So that's one part of the story.
 
@@ -1381,22 +1381,22 @@ and in fact, alloys were produced that corresponded to the descriptions in the t
 Invisible.
 
 [02:02:11] Richard L. Thompson:  
-Yeah. Well, he had this made. It's metal alloy which turns out it absorbs light very strongly. You could shine a laser at it, and practically no light reflects back. It's a sort of stealth technology.
+Yeah. Well, he had this made. It's a metal alloy which turns out it absorbs light very strongly. You could shine a laser at it, and practically no light reflects back. It's a sort of stealth technology.
 
 [02:02:27] Art Bell:  
 I was going to say, kind of like the F-117 technology.
 
 [02:02:31] Richard L. Thompson:  
-Yeah. So, so this is rather interesting. So, okay, the story then is you have this guy coming out of nowhere, reciting all this stuff which sounds totally fantastic, and then an engineer studies it, translates it, finds formulas for alloys that really work, and give you know metals that have unusual properties as described in the text. So
+Yeah. So, so this is rather interesting. So, okay, the story then is you have this guy coming out of nowhere, reciting all this stuff which sounds totally fantastic, and then an engineer studies it, translates it, finds formulas for alloys that really work, and give you know metals that have unusual properties as described in the text. So-
 
 [02:03:00] Art Bell:  
-Yeah, that that sends chills down my spine actually to listen to that.
+Yeah, that sends chills down my spine actually to listen to that.
 
 [02:03:05] Richard L. Thompson:  
 So, I mean, you might say the most obvious face value interpretation would be that there exists another dimension or level at which knowledge is being pursued, and this fellow tapped into it through the arrangement of this yogi.
 
 [02:03:31] Art Bell:  
-Which could be said to be psychic ability or remote viewing or you know whatever you wanna whatever stamp.
+Which could be said to be psychic ability or remote viewing or you know whatever you wanna- whatever stamp you wanna put on it.
 
 [02:03:38] Richard L. Thompson:  
 Yeah, I guess channeling would be the probably the most likely word that this because people do that sometimes. There are so many channeled books. A person will sit down and start talking and produce this long piece of writing, which is a bit difficult to explain.
@@ -1420,7 +1420,7 @@ Doctor, we are coming to the end of the hour. Where is your book available?
 Well, we have a website, sacreduniverse.com. The book is available there, and apart from that, bookstores like Borders, Books, Amazon.com.
 
 [02:05:03] Art Bell:  
-All the all the usual suspects.
+All the usual suspects.
 
 [02:05:05] Richard L. Thompson:  
 Yeah.
@@ -1435,13 +1435,13 @@ Okay, well thank you,
 Doctor. Thank you and good night.
 
 [02:05:26] Richard L. Thompson:  
-Yep, night.
+Yep, good night.
 
 [02:05:27] Art Bell:  
 Good night, Doctor Richard L. Thompson, and that should have opened up your mind a little bit, brother. Robots, automatic door openers, computers. Somehow we've all done it before, and I guess we're all destined to do it again. I'm Art Bell, and this is Coast to Coast AM, roaring through the night.
 
 [02:06:46] Ross Mitchell:  
-Wanna take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:07:22] Art Bell:  
 Tomorrow night, everybody, a very serious program. William Thomas will be here, and we're going to revisit the whole contrail thing, or is it chemtrails? That's what you'll have to decide, I guess, tomorrow night. There was a rumor that those of us that went to the Super Bowl got sprayed. We'll ask about that tomorrow night, and I've got a letter from a lady you're not going to believe. And William Thomas has a lot of evidence he's going to lay on the table tomorrow night.
@@ -1450,7 +1450,7 @@ The following night, guess who's going to be here? Evelyn Paglini. That's who. A
 
 Anyway, I'm not going to really set anything up this hour. I wanted to do sort of one last hour of pure open lines, unscreened. You name it, you figure out what you want to talk about. Open lines. So if you've got something wild you want to lay down for us, I'm appropriating the time right now.
 
-[02:09:12] Maggie:  
+[02:09:12] Maggie (recording):  
 Hello everybody from the desert of the sea. This is Maggie. Do you want to take a ride?
 
 [02:09:23] Art Bell:  
@@ -1502,7 +1502,7 @@ Yes, he in fact was, and I did. I've talked to Dannion many times since then, an
 Because I don't want a near-death experience that goes all the way with him. Anyway, and another thing I was thinking was with all this hoof and mouth stuff, what's going to happen to all the little crop circle watchers traipsing around the countryside? Are they going to not want them? You know, they're going to have to feet disinfected every second when they come back to town.
 
 [02:12:31] Art Bell:  
-I don't know. I have this awful feeling. There was a there was a an order that went out from McDonald's to the beef industry in America yesterday, and I just have this terrible feeling that we should all enjoy our burgers and our steaks while we can.
+I don't know. I have this awful feeling. There was an order that went out from McDonald's to the beef industry in America yesterday, and I just have this terrible feeling that we should all enjoy our burgers and our steaks while we can.
 
 [02:12:51] Caller 6:  
 Well, I'm vegetarian, but I'm more concerned about the whether it's going to mess up the crop circle season.
@@ -1514,7 +1514,7 @@ You know. No, in fact, it would be my bet that we have a bigger crop circle seas
 I haven't. I haven't looked. No, but I don't.
 
 [02:13:29] Art Bell:  
-Well, when you when you get a chance to get to my website, you go look.
+Well, when you get a chance to get to my website, you go look.
 
 [02:13:32] Caller 6:  
 Because I've heard that they've had ice circles like in the mountains of Afghanistan and stuff, where nobody's with a stick with a sharp end on it is going to be able to set it down on the top.
@@ -1526,7 +1526,7 @@ The way it's going in Afghanistan right now, they probably blow them up.
 Yeah. Oh God.
 
 [02:13:47] Art Bell:  
-I appreciate your call. Thank you. Take care. First time caller line, you're on the air. Hi.
+I appreciate your call. Thank you. Take care. First-time caller line, you're on the air. Hi.
 
 [02:13:52] Caller 7 (Roger):  
 Hey Art, it's great to talk to you. This is Roger in Portland.
@@ -1553,10 +1553,10 @@ Oh, they're both brilliant. Both brilliant. Actually, there's a related couple t
 Yes, it's always a problem of, you know, wanting somebody on and then being able to actually get hold of them to ask them on. Believe me, those are two different things.
 
 [02:14:31] Caller 7 (Roger):  
-I believe it. I've heard that Alexander Shulgin actually has a website where he answers questions directly. I'll try and pass that URL on to you. Maybe that would help some success.
+I believe it. I've heard that Alexander Shulgin actually has a website where he answers questions directly. I'll try and pass that URL on to you.
 
 [02:14:41] Art Bell:  
-That would really.
+Maybe we'll have some success. That would really help.
 
 [02:14:42] Caller 7 (Roger):  
 I'm really surprised too that with all the talk about DMT that no one's mentioned the similarities between the effects of DMT and some of the really similar effects of OBE experiences.
@@ -1594,7 +1594,7 @@ Yes.
 Have you ever considered having Phil Hendrie on your show?
 
 [02:15:50] Art Bell:  
-I met I met Phil the other day at the R&R talk convention.
+I met Phil the other day at the R&R talk convention.
 
 [02:15:57] Caller 7 (Roger):  
 Right.
@@ -1645,12 +1645,12 @@ And I want to mention a metal alloy. It's actually a carbon alloy that could rev
 Yes, what alloy are you talking about?
 
 [02:16:50] Caller 8 (Nick):  
-It's the nanotubes. It's carbon nanotubes. It's harder, more heat resistance, more dense than any other known material known to man. It's getting into our light bulbs, into our computer displays. It's got current capacities like some of those cyclotrons and so on. And who knows if this will introduce quantum mechanical effects and into you know into computing and do some pretty exotic stuff in time. It's just started. The first products are just now coming out in Japan, Korea, and it's been in the science magazines, you know, like Science Today and so on. You see blurbs about it once in a while, right? And it says that the light bulbs last for many thousands of hours, and it's based on carbon. It's the hardest substance known to man, and also more can conduct hundreds of times more heat than regular systems.
+It's the nanotubes. It's carbon nanotubes. It's harder, more heat resistant, more dense than any other known material known to man. It's getting into our light bulbs, into our computer displays. It's got current capacities like some of those cyclotrons and so on. And who knows if this will introduce quantum mechanical effects and into you know into computing and do some pretty exotic stuff in time. It's just started. The first products are just now coming out in Japan, Korea, and it's been in the science magazines, you know, like Science Today and so on. You see blurbs about it once in a while, right? And it says that the light bulbs last for many thousands of hours, and it's based on carbon. It's the hardest substance known to man, and also more can conduct hundreds of times more heat than regular systems.
 
 So the most fascinating thing is that it eliminates copper wiring. You're getting the first start of electronic effect that's based on light or quantum mechanical effects, rather than conduct actual conduction, it's actually parts of our transistors are already using the effect, and it's not being publicized. They still call them transistors, but they're really a totally new principle. Emits pure electrons, just like lasers emit light.
 
 [02:18:15] Art Bell:  
-Who's who's doing most of the work with it now?
+Who's doing most of the work with it now?
 
 [02:18:18] Caller 8 (Nick):  
 The Japanese.
@@ -1661,7 +1661,7 @@ Stanford is doing a lot of the work. Stanford, Georgia Institute of Technology, 
 So this has no relationship to, for example, the Philips bulbs that last thousands of hours.
 
 [02:18:37] Caller 8 (Nick):  
-I don't believe so. That's not mentioned in this
+I don't believe so. That's not mentioned in this-
 
 [02:18:39] Art Bell:  
 Separate technology. All right.
@@ -1791,7 +1791,7 @@ Yes, according to the CSIRO down here in Australia, they reckon that Melbourne h
 On record. Well, there's a lot of that going on. We're having records made all the time now in almost every category of weather that you can name. So I'm not surprised that Australia is feeling it too.
 
 [02:22:41] Caller 10:  
-Well, the CSIRO are saying that the temperature has gone up by about two degrees.
+Well, the CSIRO are saying that the temperature has gone up by about 2 degrees.
 
 [02:22:48] Art Bell:  
 An average of two.
@@ -1803,7 +1803,7 @@ That's right.
 And what was the hottest day? Do you recall?
 
 [02:22:55] Caller 10:  
-About 36.5.
+About 36.5 Celsius.
 
 [02:22:58] Art Bell:  
 Which translates to what Fahrenheit?
@@ -1821,23 +1821,23 @@ We talk in Celsius, not Fahrenheit.
 I know, I know, I understand, and I really should know. I have a conversion chart somewhere, but not in front of me. So that shows to go you. Here, here we are. We're all glued to Fahrenheit here, and you all are glued to Celsius there. And we both have charts in front of us. But hot,
 
 [02:23:25] Caller 10:  
-Yeah, yeah, very hot. And in actual fact, it's still hot now down here in Victoria, which is which is sort of strange because this time of year should be cooling down.
+Yeah, yeah, very hot. And in actual fact, it's still hot now down here in Victoria, which is sort of strange because this time of year should be cooling down.
 
 [02:23:36] Art Bell:  
-I'm afraid we're all going to see a lot more violent weather with the heat, both in the ocean and in the air, increasing. That's a lot of energy. You might think of a couple of degrees, two or three degrees, as not much, but baby, that's a lot of energy when you're talking about storms forming.
+I'm afraid we're all going to see a lot more violent weather with the heat, both in the ocean and in the air, increasing. That's a lot of energy. You might think of a couple of degrees, 2 or 3 degrees, as not much, but baby, that's a lot of energy when you're talking about storms forming.
 
 [02:23:56] Caller 10:  
 Well, CSIRO was saying that they're predicting that by the year 2050 it'll go up another degree.
 
-So I think I think we're in a lot of trouble.
+So I think we're in a lot of trouble.
 
 [02:24:08] Art Bell:  
 I do too. I do too. Thank you very much, my friend. That's from down under Australia. If you want to give us a call on the international line, wherever you are, when I have a guest on, let me give you a little clue. When I have a guest on, I'm using the international line for the guest, so international callers can't get through. But when we're in open lines, you can get through. So wherever you are in the world, give it a shot. The number is 800-893-0903. That's 800-893-0903.
 
-First time caller line, you're on the air. Hi.
+First-time caller line, you're on the air. Hi.
 
 [02:24:45] Caller 11:  
-You doing, Art?
+How are you doing, Art?
 
 [02:24:46] Art Bell:  
 I'm doing all right. Where are you?
@@ -1875,13 +1875,13 @@ Well, I appreciate you sharing it with me, and I'll sit here and think about it.
 This is Coast to Coast AM and we'll be right back with more open lines. Don't touch that dial.
 
 [02:28:36] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:29:15] Art Bell:  
-Some young lady heard this song and it's driving her absolutely bananas. And she would keep sending me emails saying, " What is it? What is? What is? Jenny was sweet. What is it? Name of that song. Have to have it. I understand that happens. It's called Driver's Seat. Good morning, everybody. I'm Art Bell, and this is Coast to Coast AM. Back in a flash. Back we go to open lines. Anything you want to talk about? Fair game. Wildcard line. You are on the air. Hey there. Hey there.
+Some young lady heard this song and it's driving her absolutely bananas. And she would keep sending me emails saying, "What is it? What is it? What is it? Jenny was sweet. What is it? Name of that song. Have to have it." I understand that happens. It's called "Driver's Seat." Good morning, everybody. I'm Art Bell, and this is Coast to Coast AM. Back in a flash. Back we go to open lines. Anything you want to talk about? Fair game. Wildcard line. You are on the air. Hey there. Hey there.
 
 [02:29:46] Caller 12 (LD):  
-This is LD in Omaha, KFAB 1110, the super station, 50,000 watts coming at you.
+This is LD in Omaha with KFAB 1110, the Superstation, 50,000 watts coming at you.
 
 [02:29:53] Art Bell:  
 It does that. That's the way to do a promo, and you're on a cell phone too, aren't you?
@@ -1895,7 +1895,7 @@ Ancient technology, you know.
 All right.
 
 [02:30:01] Caller 12 (LD):  
-Hey, your guest was great tonight. And a theory I kind of wanted to run by him, I'll run by you. Is the Tower of Babel, which occurred around the same time as the flood, supposedly that time everyone spoke the same language, which would go to say we probably could share a lot of technology at that time. And then all of a sudden God said, Hey, this isn't going to happen anymore, and everybody's going to have their own little language. Which I would rate it today as if somebody said, Okay, we're not going to have the World Wide Web anymore. We're going to take it away, and you know China is going to have their world, their web. We're going to have our web.
+Hey, your guest was great tonight. And a theory I kind of wanted to run by him, I'll run by you. Is the Tower of Babel, which occurred around the same time as the flood, supposedly that time everyone spoke the same language, which would go to say we probably could share a lot of technology at that time. And then all of a sudden God said, "Hey, this isn't going to happen anymore, and everybody's going to have their own little language." Which I would rate it today as if somebody said, Okay, we're not going to have the World Wide Web anymore. We're going to take it away, and you know China is going to have their world, their web. We're going to have our web.
 
 You know Mexico is going to have their web, and so we wouldn't be able to share all the information and technology that we have.
 
@@ -1909,7 +1909,7 @@ Exactly.
 All right, sir. Thank you very much. Yes, Omaha, big radio station in Omaha, reaches across a lot of the country east of the Rockies. You're on the air. Hi.
 
 [02:31:07] Caller 13:  
-Hi. Good morning. I wonder if you've been, if you've ever heard of the.
+Hi. Good morning. I wonder if you've been, if you've ever heard of the theory.
 
 [02:31:12] Art Bell:  
 Turn your radio off, please.
@@ -1927,7 +1927,7 @@ And basically, what that did was, through the refraction of the sunlight, gave a
 Yes, it would do that.
 
 [02:31:43] Caller 13:  
-And basically, the theory is that it just seems to be getting some bearing being true through some of the geological surveys being done. And
+And basically, the theory is that it just seems to be getting some bearing being true through some of the geological surveys being done. And-
 
 [02:31:53] Art Bell:  
 Well, maybe we're headed right back there.
@@ -1954,13 +1954,13 @@ Could be.
 I mean, he's going to be spewing a. I mean,
 
 [02:32:58] Art Bell:  
-We know we've we know we've got an oil guy there, right?
+We know we've got an oil guy there, right?
 
 [02:33:01] Caller 14 (Dave):  
 Ah, sure. And we know those ozone holes are getting bigger and bigger, letting in radiation. They say that by 2010 that there's going to be 50,000 people dead in Australia from being burned to death from radiation from these ozone holes. And look at Bush, he's sitting there just ripping them wider.
 
 [02:33:19] Art Bell:  
-And I know, but look, sure I know you've got an oil guy there. What's he going to do? Is he going to is he going to start peddling solar panels and wind generators, ocean wave generated power? Is he going to start working on hydrogen fuel cells, or is he going to sell oil? Duh. First time caller line, you're on the air. Hello.
+And I know, but look, sure I know you've got an oil guy there. What's he going to do? Is he going to start peddling solar panels and wind generators, ocean wave generated power? Is he going to start working on hydrogen fuel cells, or is he going to sell oil? Duh. First-time caller line, you're on the air. Hello.
 
 [02:33:46] Caller 15 (Tim):  
 This is Tim from Michigan.
@@ -2005,7 +2005,7 @@ Yeah, it's interesting. It is. Well, God, so many questions. A little time. God,
 I understand. All right. Well, think it. I'll tell you a good thing to do when you think you might get through is just make a little, you know, two or three notes on a piece of paper. And so when you get through, you're not blown away, and you can remember what you wanted to say.
 
 [02:35:18] Caller 15 (Tim):  
-How close do you think we are to
+How close do you think we are to-
 
 [02:35:23] Art Bell:  
 Armageddon?
@@ -2014,7 +2014,7 @@ Armageddon?
 In your personal, like your personal feelings, if you will, how close do you think we are to the edge?
 
 [02:35:31] Art Bell:  
-Real close. You wanted my opinion. You just got it. Real close. I think I think the signs are everywhere.
+Real close. You wanted my opinion. You just got it. Real close. I think the signs are everywhere.
 
 [02:35:40] Caller 15 (Tim):  
 Yeah. Does that frighten you, or are you okay with that? I mean,
@@ -2035,7 +2035,7 @@ Well, that's true.
 So you know, come to terms. Change the things that you can change, and those you cannot, you've got to come to terms with.
 
 [02:35:59] Caller 15 (Tim):  
-Of all the people that you've interviewed in the past, who stands out in your mind as I won't say the most intelligent, but the most creative, maybe. In our time, that's probably a difficult question to pin down. But
+Of all the people that you've interviewed in the past, who stands out in your mind as I won't say the most intelligent, but the most creative, maybe. In our time, that's probably a difficult question to pin down. But-
 
 [02:36:17] Art Bell:  
 Terence McKenna.
@@ -2107,7 +2107,7 @@ Yes. I was listening when you had the people on doing the ghost picks, the recor
 They're going to be on again soon, by the way, with a whole new set of voices.
 
 [02:37:42] Caller 16:  
-Wow. Yep. My friend, I called in that night as well and told you about my friend who sees spirits. Well, I told him about the show, and so he decided to take a tape recorder to where he lived. His parents' house is is where the hauntings have taken place, or some of them have. But and he took a tape recorder and decided to record while he was sleeping there. He is doing some teaching at the high school in the town, and he naps during the day at his parents' place, and he recorded about an hour, hour and a half of nothingness, and then you can hear him get restless and start breathing heavy, like something was disturbing him.
+Wow. Yep. My friend, I called in that night as well and told you about my friend who sees spirits. Well, I told him about the show, and so he decided to take a tape recorder to where he lived. His parents' house is where the hauntings have taken place, or some of them have. But and he took a tape recorder and decided to record while he was sleeping there. He is doing some teaching at the high school in the town, and he naps during the day at his parents' place, and he recorded about an hour, hour and a half of nothingness, and then you can hear him get restless and start breathing heavy, like something was disturbing him.
 
 [02:38:26] Art Bell:  
 Right.
@@ -2140,7 +2140,7 @@ All right,
 and I'll attach the file.
 
 [02:39:10] Art Bell:  
-All right, please do. Thank you. Yes, electronic voice phenomena is what that man is talking about. And I don't think I'd like that. If I set a recorder going with an empty tape, that's one of the criteria. And you just you just record. Now, my guests took this to a cemetery and would frequently get incredible things on tape. But to imagine putting it at your bedside, to hear yourself getting restless and beginning to make some sounds, and then to hear screams that came not from you, but from the other side. I don't know about that one.
+All right, please do. Thank you. Yes, electronic voice phenomena is what that man is talking about. And I don't think I'd like that. If I set a recorder going with an empty tape, that's one of the criteria. And you just record. Now, my guests took this to a cemetery and would frequently get incredible things on tape. But to imagine putting it at your bedside, to hear yourself getting restless and beginning to make some sounds, and then to hear screams that came not from you, but from the other side. I don't know about that one.
 
 Listen, I just took kind of an interesting photograph, and I haven't done this in-I bet it's been a year. But people have been asking what happened to your wildcat, your-and boy, we do have a wildcat here, a feral cat named Comet. Well, I just took a picture of Comet on my webcam. So if you want to see what Comet looks like now a year later, take a look. See, it's on my webcam right now.
 
@@ -2180,7 +2180,7 @@ Yes.
 And now the pineal gland metabolizes melatonin is the first step.
 
 [02:41:00] Art Bell:  
-Now, did you did you hear all of what he said about the production of DMT? For example, the spike in the fetus on the on the 49th day.
+Now, did you hear all of what he said about the production of DMT? For example, the spike in the fetus on the 49th day.
 
 [02:41:08] Caller 17 (James):  
 Yes. Now that's Rick Strassman out of DMT: The Spirit Molecule book.
@@ -2189,33 +2189,33 @@ Yes. Now that's Rick Strassman out of DMT: The Spirit Molecule book.
 Okay.
 
 [02:41:15] Caller 17 (James):  
-And now there's other things too that cause it. Now it spikes, yes, at 49 days, but it also continual continues to produce in massive amounts even after you're born.
+And now there's other things too that cause it. Now it spikes, yes, at 49 days, but it also continual- continues to produce in massive amounts even after you're born.
 
 [02:41:27] Art Bell:  
-Right
+Right.
 
 [02:41:28] Caller 17 (James):  
 Now, which means that when babies come out of the womb, they are fully psychedelic.
 
-this has been proven, and Dennis started to tell you about J. C. Callaway.
+This has been proven, and Dennis started to tell you about J. C. Callaway.
 
 [02:41:39] Art Bell:  
 Well, think of the trip they just made.
 
 [02:41:41] Caller 17 (James):  
-Yeah, absolutely. And Dennis told you about J. C. Callaway that was doing tests on blood levels and spiking. But what he didn't what he didn't tell you is that J. C. Callaway tested people that were in institutions dying, and as they were getting ready to die, they were doing blood tests on them, and they their levels of DMT spiked again.
+Yeah, absolutely. And Dennis told you about J. C. Callaway that was doing tests on blood levels and spiking. But what he didn't tell you is that J. C. Callaway tested people that were in institutions dying, and as they were getting ready to die, they were doing blood tests on them, and they their levels of DMT spiked again.
 
 [02:42:05] Art Bell:  
 Precisely. Well, Dr. McKenna covered that. He said that research on NDEs has confirmed people near death indeed spike DMT levels.
 
 [02:42:18] Caller 17 (James):  
-Uh huh. Now, J. C. Callaway, who he was talking about, did research for almost ten years on this at the Kuopio Institute in Finland. Now, there's other things that cause your pineal gland to do spikes, and one of the things is is stress. One of the things is sleep deprivation or change in sleep habits.
+Uh huh. Now, J. C. Callaway, who he was talking about, did research for almost ten years on this at the Kuopio Institute in Finland. Now, there's other things that cause your pineal gland to do spikes, and one of the things is stress. One of the things is sleep deprivation or change in sleep habits.
 
 [02:42:38] Art Bell:  
 Right.
 
 [02:42:38] Caller 17 (James):  
-When you were on the plane and you flew over there, and then you got out and you said you said when you were describing your OBE that your sleep cycle was all messed up.
+When you were on the plane and you flew over there, and then you got out and you said when you were describing your OBE that your sleep cycle was all messed up.
 
 [02:42:48] Art Bell:  
 Absolutely.
@@ -2253,7 +2253,7 @@ But I began to see things, sir, and I moved into an entirely different world. So
 [02:43:55] Caller 17 (James):  
 Yeah. Well, see, even though that happened years and years before, that was setting you up because what it was doing was reopening and reawakening your pineal gland. And there's people that are in Norway right now, the Atanodan Institute, that are doing light deprivation and light isolation for 14 days, which reactivates the pineal gland because there's a lot of things that happen in life that cause your pineal gland to atrophy, shut down, and actually calcify.
 
-In fact, I just got an email and I haven't had a chance to read through it completely yet from the BlueHoney.org webmaster that is talking about how when you take fluoride into your body that it's attracted by the pineal gland, it soaks it up for some strange reason and causes it to calcify, which is really weird and goes into the you know all the conspiracy theory about
+In fact, I just got an email and I haven't had a chance to read through it completely yet from the BlueHoney.org webmaster that is talking about how when you take fluoride into your body that it's attracted by the pineal gland, it soaks it up for some strange reason and causes it to calcify, which is really weird and goes into the you know all the conspiracy theory about-
 
 [02:44:49] Art Bell:  
 They're killing our DMT, polluting our vital bodily fluids.
@@ -2265,7 +2265,7 @@ The mention of DMT in our pineal glands.
 I know, but our teeth are cool though.
 
 [02:44:59] Caller 17 (James):  
-Yeah, right. So I thought you'd I thought you'd like that because I think your OBE is a direct result of a DMT experience.
+Yeah, right. So I thought you'd like that because I think your OBE is a direct result of a DMT experience.
 
 [02:45:07] Art Bell:  
 That could easily be true, but it was all natural.
@@ -2304,13 +2304,13 @@ Yes.
 I fell asleep. I was on the road all day, and I sat down to listen to it, and I fell asleep. Did you get much response on that?
 
 [02:45:52] Art Bell:  
-I did get some. Yes, it's fascinating. A ghost seems to be, or at least one possibility of a ghost, is that it's a sort of a repetitive loop tape of something that somebody did when they were alive. Well, it also seems to be true that people who are still alive and have left places where they were for a very long time leave the same repetitive tape. Kind of an
+I did get some. Yes, it's fascinating. A ghost seems to be, or at least one possibility of a ghost, is that it's a sort of a repetitive loop tape of something that somebody did when they were alive. Well, it also seems to be true that people who are still alive and have left places where they were for a very long time leave the same repetitive tape. Kind of an-
 
 [02:46:19] Caller 18 (Steve):  
 expectation.
 
 [02:46:21] Art Bell:  
-Something or another behind. So that's something I had never even occurred to me to investigate before. But once you open it up, all of a sudden you've got people coming forward saying, "Oh yes, I experienced that."
+Something or another behind. So that's something it had never even occurred to me to investigate before. But once you open it up, all of a sudden you've got people coming forward saying, "Oh yes, I experienced that."
 
 [02:46:35] Caller 18 (Steve):  
 And the other thing I was wondering also is the near-death experiences you were just talking about with the other caller.
@@ -2319,13 +2319,13 @@ And the other thing I was wondering also is the near-death experiences you were 
 Yes.
 
 [02:46:41] Caller 18 (Steve):  
-There was a Russian study you're aware of where they did the weight testing. Why can't they get together with hospice and you know consent from the dying patients
+There was a Russian study you're aware of where they did the weight testing. Why can't they get together with hospice and you know consent from the dying patients?
 
 [02:46:52] Art Bell:  
-to do a modern study
+To do a modern study.
 
 [02:46:53] Caller 18 (Steve):  
-and do a modern study with all of the various radiation and rays of light photography and the weight and the Kirlian photography and everything that
+and do a modern study with all of the various radiation and rays of light photography and the weight and the Kirlian photography and everything that-
 
 [02:47:03] Art Bell:  
 The answer is because we live in you would think a very scientifically forward age, but actually, sir, in a lot of ways, we've taken a giant step in reverse. We cannot politically do that kind of thing. Any institute that would try and do a study of that nature today would be run out of town on a political rail. I guarantee.
