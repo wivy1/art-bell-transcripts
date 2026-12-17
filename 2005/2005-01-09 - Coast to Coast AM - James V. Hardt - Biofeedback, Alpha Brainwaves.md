@@ -41,7 +41,7 @@ Ah, yes.
 Now we are going to be able to see it from Earth here, and that date was going to be on the Fourth of July. Did you hear anything about that?
 
 [00:13:21] Art Bell:  
-Well, I didn't hear that it would be July 4th. I'm well aware that we are going to smack into an asteroid at rather high speed. Some sort of scientific purpose, but I wasn't aware it was on Fourth of July. I certainly wasn't aware that we'd be able to see it. But -
+Well, I didn't hear that it would be July 4th. I'm well aware that we are going to smack into an asteroid at rather high speed for some sort of scientific purpose, but I wasn't aware it was on Fourth of July. I certainly wasn't aware that we'd be able to see it. But -
 
 [00:13:37] Caller 1 (Jamie):  
 Yeah, they announced it on Sundays.
@@ -182,7 +182,7 @@ Yeah, I did that.
 That's the first thing you should do, yes, sir.
 
 [00:18:19] Caller 4:  
-Yeah, my grandpa a couple like few days ago told me about. He was listening to your show a couple years ago.
+Yeah, my grandpa a couple, like, a few days ago told me about. He was listening to your show a couple years ago.
 
 [00:18:26] Art Bell:  
 Yes.
@@ -320,7 +320,7 @@ When you get to Charlottesville, that more or less the foothills of Blue Ridge, 
 Yeah.
 
 [00:25:55] Caller 6:  
-Well, last year at the big first week of December, we had a 4.5 in this area, and then exactly almost to the day a year later, we had a 2, 2.5, I think it was, and then the north side of the city here, they have put in some seismic act- You call it? Recording devices, because they've had these booms. Now no one knew what these booms were coming from. Now they think it's just underneath the ground, just a shaking kind of a small amount.
+Well, last year at the big first week of December, we had a 4.5 in this area, and then exactly almost to the day a year later, we had a 2, 2.5, I think it was, and then the north side of the city here, they have put in some seismic act- What do you call it? Recording devices, because they've had these booms. Now no one knew what these booms were coming from. Now they think it's just underneath the ground, just a shaking kind of a small amount.
 
 [00:26:29] Art Bell:  
 My dear lady, my dear lady, we have been experiencing the booms you're talking about out west here forever.
@@ -368,7 +368,7 @@ You mean in the? You're talking about the tsunami?
 The Indonesian earthquake.
 
 [00:27:40] Caller 6:  
-Oh no, I did not know.
+Oh no, I did not know that.
 
 [00:27:41] Art Bell:  
 Oh, he's been all over that for a long time.
@@ -653,7 +653,7 @@ So you won't miss it.
 Great, great. Well, keep up the good work. Oh, by the way, I'm prediction number 68 that those comet parts are coming down and starting the fires.
 
 [00:38:34] Art Bell:  
-Ah, that's right. He made a prediction about us hitting a comet, and then there being fires because of pieces and parts that come scorching their way into Earth. Yes, we did a special, which I thought was, in fact, it accounted for a ding with regard to the mainstream press. They came here, and Peter Jennings is doing a big special now. What ABC has told me, is that this is going to be a not you know not a chuckle piece. It's not going to. It's going to take a serious, hard look at ufology, and that's what they have promised. We'll see whether that's what they deliver or not. But it should be coming in February, perhaps March, but I think February, and you'll begin to see the promos for it when they decide on an air date. First-time caller line, you're on the air. Hi.
+Ah, that's right. He made a prediction about us hitting a comet, and then there being fires because of pieces and parts that come scorching their way into Earth. Yes, we did a special, which I thought was, in fact, it accounted for a ding with regard to the mainstream press. They came here, and Peter Jennings is doing a big special now. What ABC has told me, is that this is going to be a not, not, you know, not a chuckle piece. It's not going to. It's going to take a serious, hard look at ufology, and that's what they have promised. We'll see whether that's what they deliver or not. But it should be coming in February, perhaps March, but I think February, and you'll begin to see the promos for it when they decide on an air date. First-time caller line, you're on the air. Hi.
 
 [00:39:28] Caller 13 (Chris):  
 Hey, Art. This is Chris.
@@ -698,7 +698,7 @@ Hi, Art. This is Pete from Detroit listening on CKLW 800.
 Welcome.
 
 [00:40:28] Caller 14 (Pete):  
-Hi, I just wanted to talk to you about that Global Consciousness Project and some of the information they've recovered over these a couple events recently.
+Hi, I just wanted to talk to you about that Global Consciousness Project and some of the information that they've recovered over these a couple events recently.
 
 [00:40:36] Art Bell:  
 Yes, I made sure, incidentally, a weekend ago, that the results from the sixty-some odd EGGs with regard to the tsunami event were posted. I hope you saw them.
@@ -761,7 +761,7 @@ But baby, it's going to be a big story. All right. Yeah, I can tell your bias to
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:28] Art Bell:  
-My pleasure to escort you through the weekend. Coming up now, Doctor James V. Hardt. That's H A R D T. Hardt serves as the president and founder of Biocybernaut Institute. That's right, Biocybernaut Institute Inc. He holds a B.S. in physics from Carnegie Institute of Technology, an M.S. and Ph.D. in psychology from Carnegie Mellon University. Has done postdoctoral training in psychophysiology at the University of California in San Francisco. Dr. Hardt has earned a national reputation as a preeminent research scientist for his over 30 years of work in biofeedback. He regularly presents at numerous prestigious national and international meetings, and has published in leading scholarly journals such as Science, Psychophysiology, and the Journal of Experimental Psychology. In a moment, Doctor Hardt.
+My pleasure to escort you through the weekend. Coming up now, Doctor James V. Hardt. That's H A R D T. Hardt serves as the president and founder of Biocybernaut Institute. That's right, Biocybernaut Institute Inc. He holds a B.S. in physics from Carnegie Institute of Technology, an M.S. and Ph.D. in psychology from Carnegie Mellon University. He has done postdoctoral training in psychophysiology at the University of California in San Francisco. Dr. Hardt has earned a national reputation as a preeminent research scientist for his over 30 years of work in biofeedback. He regularly presents at numerous prestigious national and international meetings, and has published in leading scholarly journals such as Science, Psychophysiology, and the Journal of Experimental Psychology. In a moment, Doctor Hardt.
 
 [00:46:53] Art Bell:  
 One has to admit the term or word biocybernaut is really fascinating, and we're about to ask Doctor Hardt what it is. If I were to be asked what a biocybernaut was, do you remember that movie in which a number of medical people were shrunk along with their submarine, and then they were injected into the living human body that was ill, and they went coursing around the veins and vital organs of this person, fixing and dodging as they went. That seems to me it would be a biocybernaut. But we'll ask the man who really knows, Doctor Hardt. Doctor Hardt, welcome to the program.
@@ -779,7 +779,7 @@ Well, easiest way to figure it is a biocybernaut is to inner space what an astro
 Still sounds like what I was talking about.
 
 [00:47:59] James V. Hardt:  
-Inner space being inner space of the mind.
+Inner space being the inner space of the mind.
 
 [00:48:02] Art Bell:  
 Okay.
@@ -1244,7 +1244,7 @@ Yeah, but that being said, that could still perhaps happen. And anyway, hold on,
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:07:14] Art Bell:  
-It is indeed yes. What if this process, whatever it would be, sucked the - I don't know - the mean chief executive officer who would have thought nothing about sucking up little companies and totally devastating them for his personal and corporate profit, and he could no longer do that because he thought about the men and women who were working in this little company. He couldn't stand affecting their lives. Well, he'd be a better guy, but that company - oh, she's going under. Once again, Dr. James Hardt, and Dr. Hardt, before we return to our CEO, because I do want to ask about that again. Laura in Hell's Canyon, Washington, there's a name for you. Says, "Hey, Art, you know the techniques your guest is describing are almost exactly like those of Scientology." That was my little religious reference.
+It is indeed yes. What if this process, whatever it would be, sucked the - I don't know - the mean chief executive officer who would have thought nothing about sucking up little companies and totally devastating them for his personal and corporate profit, and he could no longer do that because he thought about the men and women who were working in this little company. He couldn't stand affecting their lives. Well, he'd be a better guy, but that company - oh, she's going under. Once again, Dr. James Hardt, and Dr. Hardt, before we return to our CEO, because I do want to ask you about that again. Laura in Hell's Canyon, Washington, there's a name for you. Says, "Hey, Art, you know the techniques your guest is describing are almost exactly like those of Scientology." That was my little religious reference.
 
 [01:08:26] James V. Hardt:  
 I know.
@@ -1655,7 +1655,7 @@ Well, no, he was coaching us more on how to run the business.
 Yes.
 
 [01:31:04] James V. Hardt:  
-For example, he was saying, for a marketing person, you need to find somebody who successfully marketed an intangible. Then you need to find somebody who has done that and built an organization of people who could successfully market an intangible. So he was willing to provide us with knowledge about what to look for. And in fact, we're looking for such a person to help us with marketing. I might add parenthetically that our building was sold on Monday, and we're also looking for a new building to move into.
+For example, he was saying, for a marketing person, you need to find somebody who successfully marketed an intangible. Then you need to find somebody who has done that and built an organization of people who could successfully market an intangible. So he was willing to provide us with knowledge about what to look for. And in fact, we're looking for such a person to help us with the marketing. I might add parenthetically that our building was sold on Monday, and we're also looking for a new building to move into.
 
 [01:31:35] Art Bell:  
 Sold your building out from under you?
@@ -2507,7 +2507,7 @@ Exactly, and so in the truth telling that went on in the training, when they bot
 So you know the results then are not always predictable.
 
 [02:15:07] James V. Hardt:  
-You know they're not, and sometimes we are very surprised by that. We're continuing to learn things. I am a student of this process myself, and I'm always learning. It's very humbling experience to go in and encounter. Can I talk about the thing you said on music on the break?
+You know they're not, and sometimes we are very surprised by that. We're continuing to learn things. I am a student of this process myself, and I'm always learning. It's a very humbling experience to go in and encounter. Can I talk about the thing you said on music on the break?
 
 [02:15:25] Art Bell:  
 Yes, please.
@@ -3074,7 +3074,7 @@ Yes.
 And I was wondering if that was good because most of the people were very mad at having to go on their day off.
 
 [02:44:31] Art Bell:  
-Yeah, yeah. Well, they shouldn't have gone on their day off. Do you remember the nature of the training, ma'am?
+Yeah, yeah. Well, they shouldn't send them on their day off. Do you remember the nature of the training, ma'am?
 
 [02:44:36] Caller 25:  
 Yes, it was something. It was a program called HeartMath. And basically, what you were doing, you put your finger in a little finger thing to measure your pulse rate, and you had to try to like think good thoughts and breathe out the bad and breathe in through your heart.
