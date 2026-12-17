@@ -1068,7 +1068,7 @@ All right, well that's kind of a long shot, but look, I appreciate the report, s
 [01:01:42] Unknown Speaker 2:  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
-[01:01:53] Art Bell:  
+[01:01:53] Art Bell (recording):  
 This is Art Bell, and you've never heard anything like it. We don't do your standard cookie cutter talk radio. What we do here is different, sometimes even bizarre, strange, cutting edge. Everybody seems to like it. The surveys are going great. Something you've never heard before, but it sure is fun. CBC, Chancellor Broadcasting Company. For the strange and unusual, it's Dreamland with Art Bell. What do we discuss on Dreamland? Two fascinating areas. Is there life after death, and are we alone in the universe? Two ultimate questions mankind's been trying to answer for thousands of years. We'll be talking about it this week right here on Dreamland.
 
 [01:02:59] Ross Mitchell:  
