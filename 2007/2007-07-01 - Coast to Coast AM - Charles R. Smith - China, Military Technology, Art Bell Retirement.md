@@ -80,7 +80,7 @@ Oh, okay.
 Okay.
 
 [00:25:22] Caller 2:  
-All right. And when you and Ramona saw the triangle, I called you about one in ' 87. Did you have any missing time afterwards?
+All right. And when you and Ramona saw the triangle, I called you about one in '87. Did you have any missing time afterwards?
 
 [00:25:31] Art Bell:  
 No, none that I'm aware of. I suppose you can have missing time and simply not look at a watch and not be aware of the fact that you've missed time. Wonder how many people have ever thought about that one. You could have missing time, and unless you had reference, you know, if you're having a fairly laid-back day, your time could just go and you wouldn't even know it. But no, to the best of my knowledge, we did not. We stood there and watched the damn thing float out across the valley, and I mean float, and then got in the car and came home in kind of a state of shock. Now there was that. We were in a state of shock for a while. You cannot see something like that that close. Wasn't a close encounter of the third kind, but it was very close to it, and not be in some kind of shock. And and we both were. East of the Rockies, you're on the air. Hi. Hello. Hello. Hello. Going once.

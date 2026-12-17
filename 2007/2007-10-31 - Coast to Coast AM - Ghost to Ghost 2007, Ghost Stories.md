@@ -943,7 +943,7 @@ Yes, I would like to share one of my spooky moments.
 Go right ahead.
 
 [01:22:04] Caller 20 (Beverly):  
-Well, back in the mid ' 70s, when The Exorcist first came out, I, my husband and I, bought a home, and it was in the country in a lovely setting. And in the newness of the home, every evening when I was fixing supper, the basement door would open up.
+Well, back in the mid '70s, when The Exorcist first came out, I, my husband and I, bought a home, and it was in the country in a lovely setting. And in the newness of the home, every evening when I was fixing supper, the basement door would open up.
 
 [01:22:31] Art Bell:  
 All by itself.
@@ -1300,7 +1300,7 @@ Yeah. Hi, Art. Hi. I guess I'm a first time and probably a last time caller as w
 Really?
 
 [01:53:47] Caller 28:  
-Well, I was going to tell you I had a. It was in the mid ' 80s. I was a quite a youngster. My brother and I were a couple troublemakers. Being from Idaho, you can guess that we're kind of like hicks and a stick. We thought we'd scare some people with the Ouija board. We had a Halloween party, and along with the bobbing for apples, I don't have you ever tried to bob for apples?
+Well, I was going to tell you I had a. It was in the mid '80s. I was a quite a youngster. My brother and I were a couple troublemakers. Being from Idaho, you can guess that we're kind of like hicks and a stick. We thought we'd scare some people with the Ouija board. We had a Halloween party, and along with the bobbing for apples, I don't have you ever tried to bob for apples?
 
 [01:54:14] Art Bell:  
 Oh, sure.
