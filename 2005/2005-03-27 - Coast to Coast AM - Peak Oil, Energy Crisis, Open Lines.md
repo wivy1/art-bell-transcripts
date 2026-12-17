@@ -1870,23 +1870,20 @@ Oh.
 [02:03:15] Art Bell:  
 But I haven't seen it.
 
-[02:03:15] Caller 22:  
-I
-
-[02:03:16] Art Bell:  
-Haven't
+[02:03:15] Art Bell:  
+I haven't seen it, though.
 
 [02:03:16] Caller 22:  
-Seen it though. No.
+No.
 
 [02:03:19] Art Bell:  
-Have you? Probably
+Have you?
 
 [02:03:19] Caller 22:  
-Never
+Probably never will.
 
 [02:03:19] Art Bell:  
-Will. Well, okay.
+Well, okay.
 
 [02:03:21] Caller 22:  
 Well, look here. The crisis is real.
