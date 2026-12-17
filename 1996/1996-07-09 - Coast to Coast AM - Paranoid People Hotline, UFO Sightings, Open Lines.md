@@ -9,7 +9,7 @@ From the high desert and the great American Southwest. I bid you all good evenin
 [00:11:53] Art Bell:  
 We've got a story here. It says simply wiretapping rises sharply under Clinton, and the fact of the matter is have about doubled the number of federal wiretaps under the Clinton administration, and it is going faster and faster and faster. And so, I am more than convinced, and I really can't tell you how that my phone is tapped, Linda Moulton Howe's phone is tapped, Dan's phone is tapped.
 
-[00:12:25] Unknown Speaker 1:  
+[00:12:25] Art Bell:  
 And so what?
 
 [00:12:28] Art Bell:  
@@ -56,7 +56,7 @@ Who are you talking about?
 [00:25:40] Caller 1 (Jim):  
 SMI. The guy used language, you know.
 
-[00:25:44] Unknown Speaker 2:  
+[00:25:44] Unknown Speaker 1:  
 SMI.
 
 [00:25:44] Art Bell:  
