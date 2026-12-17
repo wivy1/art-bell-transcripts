@@ -205,7 +205,7 @@ Thank you so much. Take care. That's Danuta. Five years, folks, with Pat Roberts
 Art Bell is taking calls on the Wildcard line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222.
 
 [00:21:56] Art Bell:  
-Now here again, Art Bell. Once again, here I am. Good morning, everybody. All right. Usually we call it. They did big, big piece last night on CBS about Trevor Baylis, the inventor of the Baygen Freeplay Radio. But after all the news lately, Bob Crane is going to start calling it the El Nino Radio. Have you seen the forecast for the El Nino? Oh my God! Five to ten degrees raise in ocean temperatures. They're talking about three times the normal rainfall along the west coast and the southwest. Sounds like we're in trouble, weatherwise. But that's nothing new on this program. We've been saying it for oh, I don't know, a couple of years, and certainly months and months now with Stan Deyo in Australia. Remember, folks, you heard it here first-not by a day or two, but by months. Anyway, when the weather gets bad, the power goes out. I mean, that's how it works. Power goes out. When you've had big storms, I'm sure you've noticed that your power flickers, dims, and then generally goes out. That's when you're going to want the Baygen Radio, and I wouldn't wait one more minute to get one. You get AM and FM and seven bands of shortwave. It's a full-size portable. It was built in South Africa, and I tell you, it's built like a tank. It's got a crank on the outside, and here's the deal: you turn the crank for thirty seconds, and this full-size portable weighs seven pounds, plays at full room volume on AM, FM, or shortwave for thirty minutes. Now, if you can think of a better emergency radio to have around, you better go buy it. There is no better. This is it. Get one in the morning from Bob Green. The number is 1-800-522-8863. That's 1-800-522-8863. 
+Now here again, Art Bell. Once again, here I am. Good morning, everybody. All right. Usually we call it. They did big, big piece last night on CBS about Trevor Baylis, the inventor of the Baygen Freeplay Radio. But after all the news lately, Bob Crane is going to start calling it the El Nino Radio. Have you seen the forecast for the El Nino? Oh my God! Five to ten degrees raise in ocean temperatures. They're talking about three times the normal rainfall along the west coast and the southwest. Sounds like we're in trouble, weatherwise. But that's nothing new on this program. We've been saying it for oh, I don't know, a couple of years, and certainly months and months now with Stan Deyo in Australia. Remember, folks, you heard it here first-not by a day or two, but by months. Anyway, when the weather gets bad, the power goes out. I mean, that's how it works. Power goes out. When you've had big storms, I'm sure you've noticed that your power flickers, dims, and then generally goes out. That's when you're going to want the Baygen Radio, and I wouldn't wait one more minute to get one. You get AM and FM and seven bands of shortwave. It's a full-size portable. It was built in South Africa, and I tell you, it's built like a tank. It's got a crank on the outside, and here's the deal: you turn the crank for thirty seconds, and this full-size portable weighs seven pounds, plays at full room volume on AM, FM, or shortwave for thirty minutes. Now, if you can think of a better emergency radio to have around, you better go buy it. There is no better. This is it. Get one in the morning from Bob Crane. The number is 1-800-522-8863. That's 1-800-522-8863. 
 
 Now, how did the debate that is about to ensue get started?
 
@@ -1294,7 +1294,7 @@ We have a two major announcements tonight, and I guess Los Angeles has now joine
 That's right.
 
 [01:29:40] Richard C. Hoagland:  
-That's right. A few weeks ago on your show, we did a rather remarkable historical thing, which was a simulcast on your show from Phoenix on the internet, et cetera. We are holding a sequel in Pasadena on September 11th, which is a little less than a month away now. That night at around 6:30 California time, Pacific time, the second NASA spacecraft headed for Mars arrives. Mars Surveyor will be put into orbit. The deorbit burn will take place at about 6:30 California time.
+That's right. A few weeks ago on your show, we did a rather remarkable historical thing, which was a simulcast on your show from Phoenix on the internet, et cetera, et cetera. We are holding a sequel in Pasadena on September 11th, which is a little less than a month away now. That night at around 6:30 California time, Pacific time, the second NASA spacecraft headed for Mars arrives. Mars Surveyor will be put into orbit. The deorbit burn will take place at about 6:30 California time.
 
 [01:30:13] Art Bell:  
 Yes.
@@ -1531,7 +1531,7 @@ And that Earth and that shot. James, let me ask. You know, given the state of th
 I totally understand that, but I don't have it. And in my investigation, that was just one of the points. If I think you and I both agree, they faked a lot of video.
 
 [01:46:24] Richard C. Hoagland:  
-No, I said they faked some. I didn't say a lot. Okay, some. I'll be very careful on a case by case to make the decision.
+No, I said they faked some. I didn't say a lot. Okay, some. I'll be very careful on a case-by-case basis to make the decision.
 
 [01:46:31] James Collier:  
 Okay, then the other thing I says they never threw anything up in the air to show one-sixth gravity.
@@ -2271,7 +2271,7 @@ What? The question I want to ask is as follows: If this is all true, if what you
 Big time.
 
 [02:44:14] Richard C. Hoagland:  
-Because why didn't they make it big enough so it all be plausible?
+Because why didn't they make it big enough so it would all be plausible?
 
 [02:44:17] James Collier:  
 That's exactly what Jerry Kluger said. He said, " In quote, he says, and I have it on video.
@@ -2292,7 +2292,7 @@ He never flew it on Earth. The LM never flew on Earth.
 And I have photographs of him in the simulations, in a spacesuit, in a pressure suit.
 
 [02:44:45] James Collier:  
-All right. The LM never flew on Earth. Never. What they had to tell the astronauts, Richard, is look, two things. They had to go to their wives and say, look, we're going to be guinea pigs. One, we're going to go through the Van Allen radiation belt, and if we don't die, all right.
+All right. The LM never flew on Earth. Never. What they have to tell the astronauts, Richard, is look, two things. They had to go to their wives and say, look, we're going to be guinea pigs. One, we're going to go through the Van Allen radiation belt, and if we don't die, all right.
 
 [02:45:00] Art Bell:  
 Yeah, you are. Hold it, gentlemen, gentlemen, gentlemen. Hold it a second. We're at the top of the hour again, Richard. I just want to ask you one more time, seriously now. A straight out on answer to the question: Could we? You're the one who would know. Could we have faked it, Richard?
