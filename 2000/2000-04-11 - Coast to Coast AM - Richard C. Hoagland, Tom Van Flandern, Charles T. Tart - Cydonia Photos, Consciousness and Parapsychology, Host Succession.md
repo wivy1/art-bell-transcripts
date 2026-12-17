@@ -412,7 +412,7 @@ Clear skies, a few clouds out there, and still cooling off at 57 degrees in Seat
 [00:15:39] KOMO Announcer:  
 Entertaining, stimulating, provocative. It's Coast to Coast with Art Bell on KOMO News Talk 1000.
 
-[00:16:44] Ross Mitchell:  
+[00:16:44] Ross Mitchell (recording):  
 Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [00:17:20] Art Bell:  
