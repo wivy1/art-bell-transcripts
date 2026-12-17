@@ -792,7 +792,7 @@ Oh, I would probably tell that story, yes, but not with any great hopes of toppl
 Suppose I said, fine, you go public with this, and a, nobody is going to believe you, and b, we're going to ruin you.
 
 [01:07:56] Michael Lindemann:  
-Actually, that would be highly believable. That that that they could ruin me is beyond beyond dispute. If they if they choose to, yes, that they could do that.
+Actually, that would be highly believable. That they could ruin me is beyond beyond dispute. If they if they choose to, yes, that they could do that.
 
 [01:08:06] Art Bell:  
 Would that statement? Yes.
