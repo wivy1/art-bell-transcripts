@@ -595,7 +595,7 @@ Make the seeds smaller.
 Yeah, you said he made the seeds smaller.
 
 [00:37:49] Art Bell:  
-Well, then that's this is an original thing. You had to steal this from movie.
+Well, then this isn't original then. You had to steal this from a movie.
 
 [00:37:53] Caller 11:  
 Small joke.
@@ -1627,7 +1627,7 @@ As a matter of curiosity, though, how would you, as God, prevent this? You know,
 Well, that's the thing that a lot of us don't understand. There is no free will. You can't have a predestined life and the will of choice. Both don't go together. So.
 
 [01:28:29] Art Bell:  
-So there really is no. In other words, everything is predestined, which means that it was God's design, is what you're saying.
+So there really is no free will. In other words, everything is predestined, which means that it was God's design, is what you're saying.
 
 [01:28:36] Caller 29 (Jamal):  
 Exactly. We have problems getting understanding out of things. I mean, I say it in the book. I created man in our image. Let us create man in our image.
