@@ -1566,9 +1566,7 @@ Well, I can I I well know what their stance would be, ma'am. Thank you. Let me p
 Hello.
 
 [02:05:57] Art Bell:  
-I
-
-Can barely hear you, dear. You're going to have to get into the phone and shout at us.
+I can barely hear you, dear. You're going to have to get into the phone and shout at us.
 
 [02:06:00] Caller 17:  
 Oh, okay. I'm in Houston.
