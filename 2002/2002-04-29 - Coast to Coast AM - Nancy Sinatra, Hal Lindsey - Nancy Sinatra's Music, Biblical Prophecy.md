@@ -4,7 +4,7 @@
 **Guests:** Nancy Sinatra, Hal Lindsey  
 **Topics:** Nancy Sinatra's Music, Biblical Prophecy  
 
-[00:01:37] Ross Mitchell:  
+[00:01:37] Ross Mitchell (recording):  
 Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:02:11] Art Bell:  
