@@ -748,11 +748,8 @@ I think I would. I think I would. I would step out there and take the chance lik
 [01:07:17] Art Bell:  
 Since you're not testifying now before Congress, you you really could answer that question here if you wish to.
 
-[01:07:26] Unknown Speaker 1:  
-Well,
-
 [01:07:26] Roy Spencer:  
-No, actually I I can because now that I've you know given testimony. Now, since I'm a university employee, you know, university people, as you can tell from the news lately, get to say whatever they want to, right?
+Well, no, actually I I can because now that I've you know given testimony. Now, since I'm a university employee, you know, university people, as you can tell from the news lately, get to say whatever they want to, right?
 
 [01:07:39] Art Bell:  
 Yeah, sure. Huh? Absolutely, yes. Just whisper it in my ear.
@@ -1602,7 +1599,7 @@ Well, that makes sense to me because the Bible states that the direction of hell
 [02:00:24] Art Bell:  
 Ha ha! Being air vents of hell, huh?
 
-[02:00:26] Unknown Speaker 2:  
+[02:00:26] Unknown Speaker 1:  
 Well,
 
 [02:00:26] Caller 14:  
