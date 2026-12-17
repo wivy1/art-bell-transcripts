@@ -47,7 +47,7 @@ Well, more than a little shaky, I think. But, but at the moment, entirely unclea
 All right. Well, you're cutting up the pro-life pie right now with Pat Buchanan. How would you define a difference between your position and his on pro-life?
 
 [00:05:00] Alan Keyes:  
-I don't know that there is one. I think we're both strongly committed to keeping the pro-life plank in the Republican platform. And I think that that's been important to me. I do think that Pat may have gotten a little shy at first about this issue because in the first stages of the campaign he wasn't articulating it. When I stood up, for instance, in Louisiana, I was the only candidate who was putting this forward at the time, and, and in, I think, Arizona after that it was still the case. But gradually, I think others came to realize, one, that this issue itself, pro-life, is very important, and I'm glad to see that that that Pat has put it back, I guess, in a position of prominence.
+I don't know that there is one. I think we're both strongly committed to keeping the pro-life plank in the Republican platform. And I think that that's been important to me. I do think that Pat may have gotten a little shy at first about this issue because in the first stages of the campaign he wasn't articulating it. When I stood up, for instance, in Louisiana, I was the only candidate who was putting this forward at the time, and, and in, I think, Arizona after that it was still the case. But gradually, I think others came to realize, one, that this issue itself, pro-life, is very important, and I'm glad to see that Pat has put it back, I guess, in a position of prominence.
 
 And others like Phil Gramm and others are now beginning to recognize that the grassroots people of the Republican Party are insisting that the real moral crisis of this country be put front and center, and that we have to address it, or we're not going to be able to deal with most of the other problems that we're facing.
 
@@ -284,7 +284,7 @@ I don't know. How do you have affirmative action without quotas? Really, I don't
 [00:24:16] Alan Keyes:  
 The notion, if you were to return to the original notion that you were going to have, oh, I don't know, outreach. If you were going to make sure that certain portions and areas of the country and disadvantaged groups of people were given, you know, information, access, that you make sure your recruiters for companies would visit high schools that were in these areas, make sure kids were apprised of opportunities, help to create programs that would give people who were disadvantaged special training and so forth. That kind of action, I don't think anybody in the country objects to, especially if you're targeting disadvantage to bring people up to a you know even place at the starting line.
 
-That is different than establishing quotas and preferences that are based on gender, based on sort of biological factors and racial factors. I think most Americans see that as simply unfair. It's a return to the principle that you're going to be judged by your lineage, your heritage, your background, and so forth and so on, instead of being judged on the basis of your individual merit. And I think that that contradicts a long-standing American tradition that goes all the way back to the the beginning of the of the colonies in this country, where people came here to escape that kind of system of ancestral privilege in in in the Old World. It is just a wrong principle, and I think it contradicts the basic American sense of fairness.
+That is different than establishing quotas and preferences that are based on gender, based on sort of biological factors and racial factors. I think most Americans see that as simply unfair. It's a return to the principle that you're going to be judged by your lineage, your heritage, your background, and so forth and so on, instead of being judged on the basis of your individual merit. And I think that that contradicts a long-standing American tradition that goes all the way back to the the beginning of the of the colonies in this country, where people came here to escape that kind of system of ancestral privilege in the Old World. It is just a wrong principle, and I think it contradicts the basic American sense of fairness.
 
 [00:25:36] Art Bell:  
 Congressman Mfume, who heads the Black Caucus yesterday, said, quote, "Senator Dole, Senator Gramm, Governor Wilson, Mr. Buchanan, we challenge you and others, as yet unmentioned" - that would be you, I guess - "to once again present improved alternatives to fight discrimination." In other words, you're going to do away with affirmative action. How do you continue to fight discrimination?
@@ -330,7 +330,7 @@ Let's for second, imagine that something turns up in Whitewater that creates a b
 Well, you know, I think that most Republicans would certainly prefer that you have a malingering Bill Clinton who is suffering from what appears to be a low-grade but reasonably fatal political fever.
 
 [00:29:04] Art Bell:  
-Well, gee, that that that's going to give him a tough choice. Suppose they come up with something that would in fact take him out.
+Well, gee, that's going to give him a tough choice. Suppose they come up with something that would in fact take him out.
 
 [00:29:10] Alan Keyes:  
 Well, but that's the point I'm making. If you if you take Clinton out, there would be the possibility, I think, that the Democrats would actually turn to somebody electable, who would give the Republicans a run. It would not necessarily decide the outcome, of course, because I think that, as shown in 1994, the American people, I think, are very deeply suspicious of the agenda that Democrats have to offer, and of the dominance in the Democratic Party of a liberal (read socialist) wing that really prefers government-dominated solutions and high taxes and high government spending. I think any Democrat is going to have to run with that wing of the party hanging around their neck, which I think is basically one that does not correspond to the values and preferences of the American people.
@@ -1288,7 +1288,7 @@ Don't we have minorities in the presidential cabinet?
 [01:50:12] Caller 11 (Charles):  
 Actually, that's not that's not as true as it used to be. Thanks to some thanks to the Supreme Court ruling, and the president is doing his job for the minorities here. You asked the question.
 
-The problem is, is that when a when a Black person is going to qualify, say, as a police officer, or is going, or a Black company wants to get a certain contract, that company generally, or that Black person generally, has to go to a white person and ask that white person for a job. Now, are you racist? Let me make my point. If that white person happens to dislike Black people, have a cousin who who who happens to be a buddy of his that he wants to push up a couple notches, and guess what? That minority person is not going to get that position.
+The problem is, is that when a when a Black person is going to qualify, say, as a police officer, or is going, or a Black company wants to get a certain contract, that company generally, or that Black person generally, has to go to a white person and ask that white person for a job. Now, are you racist? Let me make my point. If that white person happens to dislike Black people, have a cousin who happens to be a buddy of his that he wants to push up a couple notches, and guess what? That minority person is not going to get that position.
 
 [01:50:55] Caller 12 (DJ):  
 Well, guess what, Charlie? It happens to white people too. It happens to Asian people. It happens to Black people. It happens to Hispanic people. I'm sure it's happened to you before. It's called nepotism. Not...
@@ -2039,7 +2039,7 @@ Good morning, Art. How you doing?
 Okay, sir.
 
 [02:26:54] Caller 21 (David):  
-This is David. Morning again. I was listening to Charlie's debate a little bit, and you know, he sounded like he was back in the '60s and '70s. I think they'll never get up to the '90s at all. I was talking to a young man. He was a entrepreneur, and he's he's a black American, and and and we talked about the affirmative action thing a little bit. And he said it was good for the '60s and '70s, but now there's too many good too many stuff in the books or on the law books to correct that if something does happen into that into that area.
+This is David. Morning again. I was listening to Charlie's debate a little bit, and you know, he sounded like he was back in the '60s and '70s. I think they'll never get up to the '90s at all. I was talking to a young man. He was a entrepreneur, and he's he's a black American, and we talked about the affirmative action thing a little bit. And he said it was good for the '60s and '70s, but now there's too many good too many stuff in the books or on the law books to correct that if something does happen into that into that area.
 
 [02:27:26] Art Bell:  
 And
@@ -2079,7 +2079,7 @@ How? What do you do for fun in Ivins?
 All for fun. Well, mostly some yard work once in a while.
 
 [02:31:51] Art Bell:  
-Yard work. Actually, you know, it's funny as you get older, yard work actually does get to be fun, and that's how you know you're getting older because when you were younger, oh man, we're talking serious drudgery here. I I used to have a lawn so big, sir, and and and I had a good mower. I had a lawn so big that when I finished mowing was time to start on the first piece again. There you go. Yeah, that's great. Endless lawn. All right. Well, listen. Thank you very much, and KDXU for sending you along. I did. I. You know that's horrible. I mean, it's horrible. A lawn so big that even going out and spending like an hour and a half, two hours a day, doing nothing but cutting lawn, by the time you're done, it's time to start on the first thing again. So it's like a never-ending situation. I used to pray for cold weather.
+Yard work. Actually, you know, it's funny as you get older, yard work actually does get to be fun, and that's how you know you're getting older because when you were younger, oh man, we're talking serious drudgery here. I I used to have a lawn so big, sir, and I had a good mower. I had a lawn so big that when I finished mowing was time to start on the first piece again. There you go. Yeah, that's great. Endless lawn. All right. Well, listen. Thank you very much, and KDXU for sending you along. I did. I. You know that's horrible. I mean, it's horrible. A lawn so big that even going out and spending like an hour and a half, two hours a day, doing nothing but cutting lawn, by the time you're done, it's time to start on the first thing again. So it's like a never-ending situation. I used to pray for cold weather.
 
 Anyway. Art, just spent the last half hour trying to call. Lots of busies. Think I'd rather try my chances getting through this way on fax. Couple things. I listened with great interest the other night to the interview with Ray Santilli. I thought he was eminently credible, a breath of fresh air in the UFO biz. With regard to that, and also Mr. Hoagland, since there are so many conspiracy theorists and so many theories, I wonder how you sort through it all and decide what you think is credible.
 
@@ -2162,7 +2162,7 @@ Hello.
 I've been trying to get a hold of you for two weeks. It's finally paid off, and I know you just got through. I just got through. Hear you saying you didn't want any suggestions for your book, but I've been
 
 [02:37:32] Art Bell:  
-Well. It's like, see, now you started on the air, and and and you can't get it stopped.
+Well. It's like, see, now you started on the air, and you can't get it stopped.
 
 [02:37:36] Caller 24:  
 Inside, Inside the Bell.

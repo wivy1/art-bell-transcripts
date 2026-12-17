@@ -263,7 +263,7 @@ We, we - this is critical. We have got to have the photographer clearly. If if t
 That's right.
 
 [00:14:45] Kevin Randle:  
-Well, we must have the photographer so that we can establish the the the provenance of the film. This is absolutely critical.
+Well, we must have the photographer so that we can establish the provenance of the film. This is absolutely critical.
 
 [00:14:52] Art Bell:  
 Okay, Kevin, that difficulty for a second aside, then your view of the film.
@@ -289,13 +289,13 @@ What I would like to do, I think what's critical is we get a number of experts i
 But I mean, any other questions for Ray Santilli?
 
 [00:17:20] Kevin Randle:  
-I think we we need to establish the precise date, the precise location of the crash, as as as identified from from the materials. Is is President Truman in the film? Those rumors have circulated around that Truman is in the film. He's on he's in part of the autopsy. He's he's on the debris field. Is he in fact in the film?
+I think we we need to establish the precise date, the precise location of the crash, as identified from from the materials. Is is President Truman in the film? Those rumors have circulated around that Truman is in the film. He's on he's in part of the autopsy. He's he's on the debris field. Is he in fact in the film?
 
 [00:17:43] Art Bell:  
 All right, we'll ask.
 
 [00:17:45] Kevin Randle:  
-I would like to see, and and of course, it's not a question that you can ask, but I would like to see some of the the the film stock analyzed because I understand that Kodak can tell when the image was laid on the film. So if we have film from 1947, but the image was laid down in 1990, clearly, we have a problem.
+I would like to see, and and of course, it's not a question that you can ask, but I would like to see some of the film stock analyzed because I understand that Kodak can tell when the image was laid on the film. So if we have film from 1947, but the image was laid down in 1990, clearly, we have a problem.
 
 [00:18:02] Art Bell:  
 All right, my friend. Listen, we're out of time.
@@ -601,7 +601,7 @@ That's exactly what it is. Sunday evening Dreamland underway. My guest is Doctor
 That is examined evidence that would lead one to believe there is or is not afterlife. He firmly believes there is, and we were about well, sort of in the middle of a bit of a discussion of exorcism, and we'll get back to that just a moment. Right, exorcisms. Did you study any particular exorcism? And everybody remembers the movie The Exorcist and all the things that went on-the head twisting and turning, and the green pea soup, and all the rest of it. What what generally is an exorcism really like, and what what symptoms would a typically afflicted person or possessed person demonstrate?
 
 [00:39:49] James R. Lewis:  
-Well, well, the interesting thing about exorcism is that you have the phenomenon of possession, exorcism across the globe. It's not just something that confined to the West. And yeah, that that that's very interesting, and I I really hadn't had a awareness of that until I until I really looked into it. And there's frequently some kind of struggle between the person doing the the exorcism and the spirit who's doing the possession.
+Well, well, the interesting thing about exorcism is that you have the phenomenon of possession, exorcism across the globe. It's not just something that confined to the West. And yeah, that's very interesting, and I I really hadn't had a awareness of that until I until I really looked into it. And there's frequently some kind of struggle between the person doing the the exorcism and the spirit who's doing the possession.
 
 [00:40:29] Art Bell:  
 Well, we all know what it would be like in our culture, say with a Catholic priest, and I know the church is very carefully investigates, very carefully investigates any case before they okay an extreme measure like an exorcism.
@@ -793,7 +793,7 @@ Oh, you're you look. We promote the heck out of your book because your book real
 Yes.
 
 [00:57:37] James R. Lewis:  
-Well, I, I don't. A lot of the the little accoutrements of of magic vary across from one culture to another. I mean, I don't think that that that those things are what's effective. Like some people believe that if you take a certain kind of a substance from the earth and a certain, say, a certain verbal formula, that that's effective. I think that to the extent that there is a that there is magic, I think it in terms of the will of the individual magician.
+Well, I, I don't. A lot of the the little accoutrements of of magic vary across from one culture to another. I mean, I don't think that those things are what's effective. Like some people believe that if you take a certain kind of a substance from the earth and a certain, say, a certain verbal formula, that that's effective. I think that to the extent that there is a that there is magic, I think it in terms of the will of the individual magician.
 
 [00:58:22] Art Bell:  
 Okay, okay, we're we're at a break point. We've got a break here, and that's where we'll pick up because that provokes a wonderful question. We'll be back. This is Dreamland.
@@ -839,7 +839,7 @@ And I mean, that raises all kinds all kinds of very strange questions.
 Well, you may recall in the O.J. Simpson trial there was testimony about a dream that O.J. supposedly described to somebody that was supposed to be evidence in helping to convict him of those murders.
 
 [01:02:17] James R. Lewis:  
-Yeah, yes. I mean, when we start blurring these boundaries, it does raise all kinds. It it it it makes the whole system much more complicated when we start admitting these kinds of realities. And as you say, maybe this is maybe this is a new pioneer area for lawyers. Maybe we should-
+Yeah, yes. I mean, when we start blurring these boundaries, it does raise all kinds. It makes the whole system much more complicated when we start admitting these kinds of realities. And as you say, maybe this is maybe this is a new pioneer area for lawyers. Maybe we should-
 
 [01:02:40] Art Bell:  
 All right.
@@ -1208,7 +1208,7 @@ Well, I think the answer to that is mixed because I think that seeing so-called 
 You understand the implication of the question. In other words, if they if they see what they expect to see, then obviously the chances they made it up in their own mind are greater.
 
 [01:28:09] James R. Lewis:  
-Right. And you know, and and and then in other cases, you know, I think that the person is actually seeing something of a spiritual or quasi-spiritual nature.
+Right. And you know, and then in other cases, you know, I think that the person is actually seeing something of a spiritual or quasi-spiritual nature.
 
 [01:28:21] Art Bell:  
 Something real.

@@ -223,7 +223,7 @@ The locals there in Rachel, the the vast majority don't have any connection to t
 I think that most most of the interest is is coming from Las Vegas. Most of the workers to this base come from Las Vegas. What you get up there is simply having access at that time to a hill where you could see the base.
 
 [00:23:52] Art Bell:  
-Right, right. But occasionally, I think you you you will admit things would pop over the hill, and so the locals in Rachel must have been treated to occasional shows of this and that, and there must be a lot of local stories.
+Right, right. But occasionally, I think you will admit things would pop over the hill, and so the locals in Rachel must have been treated to occasional shows of this and that, and there must be a lot of local stories.
 
 [00:24:08] Glenn Campbell:  
 Unfortunately, no. The the majority of the stories that I hear come from, frankly, from outsiders who are looking to the sky. As figure, if you are living in a small town, you go about your daily business, you go to sleep at night, you keep your your eyes down, and you don't notice things.
@@ -337,7 +337,7 @@ All right, Bob Lazar, the physicist you talked about, specified there was an are
 That is correct, and it's a very good place to put a secret saucer base, whether you're fictionalizing one or creating a real one, because this is a place where you simply cannot go, where you simply cannot see. You look at satellite images, for example, the Russian satellite image, and you see nothing there. But Bob Lazar describes something that's built into the hillside that where you wouldn't see anything. I've I've talked to former workers who who don't laugh off the Bob Lazar story because when they were there, although they were compartmentalized, they knew that there was some project going all going on across the hill over in this area, and this area was referred to as S-4.
 
 [00:33:18] Art Bell:  
-That's it. Well, as you know, a lot of people who work there live in the Pahrump area, and and and commute as well. Now, there are a lot of people who over coffee or in a private moment will sort of give you a wink and a nod and maybe a little more, indicating that they know damn well something was going on up there and is going on up there, but they won't talk about it.
+That's it. Well, as you know, a lot of people who work there live in the Pahrump area, and commute as well. Now, there are a lot of people who over coffee or in a private moment will sort of give you a wink and a nod and maybe a little more, indicating that they know damn well something was going on up there and is going on up there, but they won't talk about it.
 
 [00:33:43] Glenn Campbell:  
 Right.
@@ -403,7 +403,7 @@ I'm here.
 Okay, that's what I saw. There was no mistaking it. It was not a light in the sky. It was a lot more than that. It was close to me. Either it's technology that we we don't even have a hint about, or it's something from someplace else. I wouldn't know either way. But have you heard reports of that?
 
 [00:41:25] Glenn Campbell:  
-I'm in the same position that you are. I I just don't know. Now the the the point that I would focus in on is not the object itself, but the reaction from the Air Force. Now, if the Air Force is telling you what essentially sounds like a cover story, that certainly implies an Air Force involvement.
+I'm in the same position that you are. I I just don't know. Now the point that I would focus in on is not the object itself, but the reaction from the Air Force. Now, if the Air Force is telling you what essentially sounds like a cover story, that certainly implies an Air Force involvement.
 
 [00:41:42] Art Bell:  
 Correct.
@@ -497,7 +497,7 @@ There is another. I'm trying to give them the practical now. There is a place yo
 [00:46:28] Glenn Campbell:  
 There remain number of distant mountains that you can climb to again see the base, but from a much greater distance. This would be 25 miles, which across the desert you you can still see the base, but you're going to need a pretty good telescope to see very much. Being Tikaboo Peak, for example, is an 8,000-foot peak. It takes it's a it's a strenuous two-hour hike to to get to it. You can't get there in the winter when it's snowed in.
 
-But if you're willing to take this hike, you can see the base, and it might be a better viewpoint in some ways than the Freedom Ridge viewpoint because whenever anyone was in Freedom Ridge, the guards would report right back that someone's there, and as they say, watch dog goes into effect, meaning that they they they will call off secret aircraft and suppress operations while you're there.
+But if you're willing to take this hike, you can see the base, and it might be a better viewpoint in some ways than the Freedom Ridge viewpoint because whenever anyone was in Freedom Ridge, the guards would report right back that someone's there, and as they say, watch dog goes into effect, meaning that they will call off secret aircraft and suppress operations while you're there.
 
 [00:47:21] Art Bell:  
 Huh. So they've they've annexed that now, correct? In other words, you can no longer go up there. And one can only wonder if operations, really secret stuff, or even the saucers, have been transferred elsewhere. Then then then why are they doing that?
@@ -537,7 +537,7 @@ However, if you stick your big toe across that line, you're suddenly going to fi
 And
 
 [00:51:06] Glenn Campbell:  
-You you you're probably there for an hour or so until they call the local sheriff, who eventually hauls you off and charges you.
+You're probably there for an hour or so until they call the local sheriff, who eventually hauls you off and charges you.
 
 [00:51:13] Art Bell:  
 All right, you, I'm a scanner nut. I love scanners, and I've got the BC 2500XLT unit in Bearcat. It has the advantage of, you know, covering lots of military frequencies, and I notice it in your book. You list the military frequencies up in that area. Even one called Dreamland Control. Are those are those accurate frequencies?
@@ -738,7 +738,7 @@ Roswell, etc.
 [01:03:37] Glenn Campbell:  
 Roswell, etc. Maybe there's some that we don't know about that we're we're effectively covered up. If any of that is true, if we recovered hardware, what happened then? And this is where Jarod's story picks up.
 
-He says that in fact there were, we did make, we picked up hardware, we picked up bodies, and we also picked up a few live ones, a few live aliens. And these resulted. These were the. This was the basic story that resulted in our a portion of our government having contact with the aliens. So it makes a great story, true or false. It makes a great story that that that could make its way into Hollywood at some point, you know.
+He says that in fact there were, we did make, we picked up hardware, we picked up bodies, and we also picked up a few live ones, a few live aliens. And these resulted. These were the. This was the basic story that resulted in our a portion of our government having contact with the aliens. So it makes a great story, true or false. It makes a great story that could make its way into Hollywood at some point, you know.
 
 But it's this is the sort of thing I pursue, and I pursue it by a different tack than most people would say. Most people would say the moment you mentioned a story like that, well, have you checked his credentials? Have you have you nailed down everything about his past? And I've done some basic work there, but no, I haven't. I look at the man himself and say, is this somebody I trust? Do I understand how his mind works?
 
@@ -1488,7 +1488,7 @@ Right?
 [01:40:30] Caller 15 (the Professor):  
 And that's very interesting. And the perception I got from you was one strictly as someone searching for truth.
 
-Okay. Tonight, I'm pretty sure I heard you tell Art that you believe that there there there is alien intelligence. However, you feel it is non-threatening. Is that correct?
+Okay. Tonight, I'm pretty sure I heard you tell Art that you believe that there is alien intelligence. However, you feel it is non-threatening. Is that correct?
 
 [01:40:48] Glenn Campbell:  
 That's right.
@@ -1636,7 +1636,7 @@ I wouldn't disagree with that at all. Thanks, Fritz. George Knapp, a guest here 
 Glenn, John has said some things, though, about the aliens that go beyond, I'm sure, where you would be willing to go. And John actually does connect it and does think it possible they are evil entities. Really has moved in that direction in the last few years. Certainly. And you agree with that assessment of where he's gone?
 
 [01:45:31] Glenn Campbell:  
-Again, I don't make those interpretations. I'm like Bob Lazar. I stick to the facts, and I think Bob would probably agree with me that he doesn't have that that that inclination to say they're they're good or evil.
+Again, I don't make those interpretations. I'm like Bob Lazar. I stick to the facts, and I think Bob would probably agree with me that he doesn't have that inclination to say they're they're good or evil.
 
 [01:45:44] Art Bell:  
 But John has actually come to the point where he firmly believes they're evil. Number one and number two will finally dispense the advice: Something awful is going to happen. Just lead your life, love your family, enjoy the time you have left. Stand, stand by, Glenn. I'll be right back to you. He's made statements of that sort on my program. It's pretty chilling stuff, and it's particularly chilling because he says it with a certain very calm kind of resignation that would chill you if you heard it. And on that note, we'll be right back.

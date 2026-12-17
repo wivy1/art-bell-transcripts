@@ -405,7 +405,7 @@ Yes. Think of what happens to prisoners of war. Think of the, the way their mind
 Patty Hearst,
 
 [00:41:24] Elaine Stevens:  
-Yeah, yeah, Patty Hearst, when when when she was held captive, I think
+Yeah, yeah, Patty Hearst, when she was held captive, I think
 
 [00:41:27] Art Bell:  
 They call it the Stockholm syndrome.
@@ -498,7 +498,7 @@ Would the revelation that beings exist from any other place in the universe shat
 Well, I think that we're far more flexible than we're given credit for, and thousands upon thousands of people are having contact, and they're not thrown into a tizzy. As a matter of fact, they're very powerful, strong people to have that kind of knowledge and be able to function in a world that chooses, for the most part, not to believe that.
 
 [00:47:52] Art Bell:  
-Well, you know, Elaine, I I listen to you, and you sound so sure of yourself, and and and you've talked to so many people, and I do shows like this all the time. And this gives people out there opportunities to take potshots at me, which they do all the time.
+Well, you know, Elaine, I I listen to you, and you sound so sure of yourself, and you've talked to so many people, and I do shows like this all the time. And this gives people out there opportunities to take potshots at me, which they do all the time.
 
 [00:48:09] Art Bell:  
 If I were a pincushion, I'd be full. That's okay. I don't mind. What do you run into? Are you criticized for working in these, even for a hypnotherapist, sort of different areas?
@@ -850,7 +850,7 @@ Yes. So then, why is the answer to my previous question no? In other words, I wo
 Well, I I have never directed a group to a time before like 2300, and because you have to consider that while we are part of the mass of men, we are part of a collective consciousness, if you will. We are also individuals, and
 
 [01:06:59] Art Bell:  
-Okay, but but but at 2300, you see a very controlled life, but you you do see a life, and you said, and you said you see not all of those future lives at all on this planet.
+Okay, but at 2300, you see a very controlled life, but you you do see a life, and you said, and you said you see not all of those future lives at all on this planet.
 
 [01:07:12] Elaine Stevens:  
 Yes,
@@ -1703,7 +1703,7 @@ You can't recreate it.
 No, that's true. That's true
 
 [01:54:33] Elaine Stevens:  
-Because your mind is designed to protect you. And and and the same thing holds true. I can't go rummaging in your mind, nor can you, and discover things that would be hurtful to you now. Your mind is designed. It is. It is designed by something far beyond what we can even conceive of to protect us and to support us and to help us. 
+Because your mind is designed to protect you. And the same thing holds true. I can't go rummaging in your mind, nor can you, and discover things that would be hurtful to you now. Your mind is designed. It is. It is designed by something far beyond what we can even conceive of to protect us and to support us and to help us. 
 
 And the minute we set up this, oh, what if I remember I'm Attila the Hun? Or what if I remember these horrible things?
 

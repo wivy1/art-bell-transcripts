@@ -864,7 +864,7 @@ Well you know they say there was, but I mean I mean who knows, sir? I don't. You
 It's proof that the aliens operated differently two million years ago. Instead of they replaced all the major species after they exterminated all life on Earth, as opposed to what they did 65 million years ago, they did not replace the dinosaurs.
 
 [01:16:51] Art Bell:  
-Uh-huh. All right, sir. I'm converted. Thanks for the call. God. I mean, how is that supposed to prove anything? I'm very interested, of course, as you know, in in in looking toward trying to get proof of something. But a call like that discourages me. I mean, first of all, I don't know about what has or hasn't plowed into the Earth, but I fail to see how aliens have anything to do with it.
+Uh-huh. All right, sir. I'm converted. Thanks for the call. God. I mean, how is that supposed to prove anything? I'm very interested, of course, as you know, in looking toward trying to get proof of something. But a call like that discourages me. I mean, first of all, I don't know about what has or hasn't plowed into the Earth, but I fail to see how aliens have anything to do with it.
 
 On the other hand, listen to this story from the Herald News. Area farmers who have been swathing and baling hay in the early morning hours have had their long and tedious tasks enlivened considerably in recent weeks. Farmers from Bonanza to Klamath Falls have reported seeing unidentified flying objects overhead as they work. One rancher reportedly sighted a cylindrical object. He said was the size of a football field. There have been ten reports in the area since the early morning hours of July 31. Now, that too proves nothing, but it is very interesting. West of the Rockies, you're on the air. Hi.
 
@@ -2541,7 +2541,7 @@ Hello, this is Mark in Honolulu.
 Hello, Mark.
 
 [02:43:55] Caller 37 (Mark):  
-Hi, how you doing? You've had a really interesting show tonight, and you're absolutely correct. My facts, she did. It was in a total panic. It was absolutely fantastic flowers because she really called me in a panic, and and and she goes, " I don't know what I'm going to do. I've absolutely ran out of vases. I don't know where I'm going to put all these things. They're absolutely wonderful. I got big marks.
+Hi, how you doing? You've had a really interesting show tonight, and you're absolutely correct. My facts, she did. It was in a total panic. It was absolutely fantastic flowers because she really called me in a panic, and she goes, " I don't know what I'm going to do. I've absolutely ran out of vases. I don't know where I'm going to put all these things. They're absolutely wonderful. I got big marks.
 
 [02:44:20] Art Bell:  
 Thank you for calling and verifying that. Yeah,

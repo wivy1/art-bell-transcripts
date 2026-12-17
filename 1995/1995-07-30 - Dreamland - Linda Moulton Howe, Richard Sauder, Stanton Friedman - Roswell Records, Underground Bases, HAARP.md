@@ -249,7 +249,7 @@ That's absolutely true. The phone company's underground installation. Evidently,
 A lot of what we do that's underground uses that same reasoning, doesn't it?
 
 [00:34:23] Richard Sauder:  
-A certain amount of it, not all of it by any means, but but but some of it, particularly what the Defense Department is doing, or at least that is what one would gather from the documentation that has been put out for public consumption. The the AT&T facilities, I understand, have have living and and survival headquarters. If what I've been told is true, it's a bit on the Spartan side.
+A certain amount of it, not all of it by any means, but some of it, particularly what the Defense Department is doing, or at least that is what one would gather from the documentation that has been put out for public consumption. The the AT&T facilities, I understand, have have living and and survival headquarters. If what I've been told is true, it's a bit on the Spartan side.
 
 [00:34:52] Art Bell:  
 Figures. If the rest of us fry, at least the phone company survives, huh?
@@ -671,7 +671,7 @@ There's quite a bit more to it, but individually, two of them also confirmed tha
 Interesting inside information. We appreciate what you told us, sir. Thank you. And especially anything about the phone company.
 
 [01:09:49] Richard Sauder:  
-You know, I would say I was in in in Denver- Denver area last week, and one of the facilities I mentioned in my book as a possible location for an underground installation is Table Mountain, which is just north of Boulder, about ten or fifteen miles off of Route 36. If you're from the Denver-Boulder area, you may know what I'm referring to. This show airs in that area, doesn't it, Art?
+You know, I would say I was in Denver- Denver area last week, and one of the facilities I mentioned in my book as a possible location for an underground installation is Table Mountain, which is just north of Boulder, about ten or fifteen miles off of Route 36. If you're from the Denver-Boulder area, you may know what I'm referring to. This show airs in that area, doesn't it, Art?
 
 [01:10:14] Art Bell:  
 Oh, yes.

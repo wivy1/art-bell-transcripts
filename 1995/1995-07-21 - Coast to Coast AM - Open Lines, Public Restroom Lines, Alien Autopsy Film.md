@@ -355,7 +355,7 @@ Yeah.
 And like I said, the ability to create incredible forgeries with technology will get better and better, so we're going to need more convincing proof to convince the general populace, but again, I try to keep an open mind.
 
 [00:44:17] Art Bell:  
-All right, sir. Thank you. I would say, and I'm being honest with you, 90% of the faxes that I've received from people that have seen these photographs of the alleged alien abduction believe that it's real, and I'm going to stick my neck out too. And it's been chopped off before, so who cares? I tend to think it's real myself. I guess that's why I've been paying so much attention to this. I think it's real. Think these are real photographs. Now, or the photographs are authentically taken from the 16-millimeter film, which I think is real. If I were a betting person, I would bet the larger bit bit of the money on on it being real. Not saying I might not hedge it to some degree, but and I've got my neck out a little here. I I I tell you, it looks real to me. It's the damnedest set of photographs I've ever seen in my life.
+All right, sir. Thank you. I would say, and I'm being honest with you, 90% of the faxes that I've received from people that have seen these photographs of the alleged alien abduction believe that it's real, and I'm going to stick my neck out too. And it's been chopped off before, so who cares? I tend to think it's real myself. I guess that's why I've been paying so much attention to this. I think it's real. Think these are real photographs. Now, or the photographs are authentically taken from the 16-millimeter film, which I think is real. If I were a betting person, I would bet the larger bit bit of the money on on it being real. Not saying I might not hedge it to some degree, but and I've got my neck out a little here. I tell you, it looks real to me. It's the damnedest set of photographs I've ever seen in my life.
 
 And by the way, I said this yesterday, but I'm pretty proud of myself. I I've done a lot of work on these, and I have sharpened them. I've done a lot of enhancement work, not not changing the nature of the photographs, but getting more detail out of them than was originally in them. I've done a lot of work, and so we've got a wonderful set of five photographs that we have been given nearly exclusive permission by Ray Santilli to publish. They're going into the newsletter. The newsletter is going to be going out and will hit your house fully two or three weeks before the national release. So we've got some pretty hot stuff here.
 
@@ -1166,7 +1166,7 @@ And those are the well-behaved cats you have ever seen.
 All of them?
 
 [01:33:55] Caller 18 (Jim):  
-Yes, sir. They don't never. I got a I got a bass boat out in the back, and I catch like ketchup and stuff. They don't even get in my boat. And she she she she adores them. You all see them when she had little bitty babies. You can hear me where going.
+Yes, sir. They don't never. I got a I got a bass boat out in the back, and I catch like ketchup and stuff. They don't even get in my boat. And she adores them. You all see them when she had little bitty babies. You can hear me where going.
 
 [01:34:07] Unknown Speaker 4:  
 Yeah.
@@ -2101,7 +2101,7 @@ So comes this message across the internet from George. For several years, I've b
 
 This does not make sense in view of the very healthy subsidies benefiting private autos and trucks. Realizing that little will be done by our leaders to change this situation, I too purchased a Geo Metro that regularly gets 60 miles per gallon, easily breaks all speed limits, and is a far better automobile than most others. I heard you mention over KOH Reno that you owned one of these, and my estimate of your intelligence and powers of perception increased another notch. The three-cylinder engine in the Metro is elegantly designed, very durable, even at high speeds. You did not mention this factor. Several years ago, I bought a predecessor of it, the Sprint, which now has 100,000 miles on it. Still doesn't use oil, has all of its original power. Could find no indication in the instructions that there was any need to service the car, except for changing the oil, filling the gas tank, and replacing worn tires. So that is all I've got to say. The Metro is least trouble to own of any car I know of. Signed, G. W. H.
 
-I agree, and I don't care what people think of me. Even having achieved some degree of success now, I feel no burning need to take my, by the way, paid for Geo Metro, paid for, I said, and and and and and just sort of turn it away and and put some gas guzzling, large, heavy metallic machine out there that I won't drive anyway. Nah, not me. So take me to task if you want. Who cares?
+I agree, and I don't care what people think of me. Even having achieved some degree of success now, I feel no burning need to take my, by the way, paid for Geo Metro, paid for, I said, and just sort of turn it away and and put some gas guzzling, large, heavy metallic machine out there that I won't drive anyway. Nah, not me. So take me to task if you want. Who cares?
 
 West of the Rockies, you're on the air.
 

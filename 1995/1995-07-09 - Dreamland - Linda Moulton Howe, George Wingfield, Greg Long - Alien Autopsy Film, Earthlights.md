@@ -357,7 +357,7 @@ In fact, let me stop you there, Greg. I don't know if you have studied it, but I
 Oh, that right?
 
 [00:47:13] Art Bell:  
-Oh, yes, yes, and and and the quake reports hit me daily. So, are you suggesting and can you document a connection?
+Oh, yes, yes, and the quake reports hit me daily. So, are you suggesting and can you document a connection?
 
 [00:47:26] Greg Long:  
 Well, the tectonic strain theory of UFOs. Let's take a look at that, and that way I can answer your question. As humans, what we really are, a very very small beings that live on a thin crustal skin on planet Earth, and the Earth is eight thousand miles in diameter, and of those eight thousand miles, only twenty five miles of that distance is composed of what we really call the surface of the Earth, the rock that we live on, and this rock is really composed of plates. These plates are moving under pressure caused by subterranean forces by liquid magma which is boiling beneath us, and when these plates move up against each other and slip suddenly, of course we have an earthquake.
@@ -415,7 +415,7 @@ Here's another report from Centralia, Washington. This is March 18th, 1971. June
 I have numerous accounts here. I probably have at least a two dozen of these, and it's clear to me that in some cases there is an object associated with it, and in many cases, it is a ball of light. So there seems to be something rather intriguing here that that perhaps balls of light are emitting a beeping sound. They do affect automobile engines. They do affect animals in some cases.
 
 [00:55:44] Art Bell:  
-All right, that that that would suggest a large electromagnetic field to affect an automobile.
+All right, that would suggest a large electromagnetic field to affect an automobile.
 
 [00:55:51] Greg Long:  
 Yeah, well that's true. That's true.
@@ -596,7 +596,7 @@ There are the Brown Mountain Lights, I believe, in North Carolina, which is a fa
 But they don't seem to be related to the kind of things we're talking about here.
 
 [01:10:26] Greg Long:  
-Well, they very well may be. You know, if when I got into subject, I I wrote to the U.S. Geological Survey and I said, give me all you know about earthquake faults in the United States. I got a map that's about four feet by two and a half feet in in in dimensions.
+Well, they very well may be. You know, if when I got into subject, I I wrote to the U.S. Geological Survey and I said, give me all you know about earthquake faults in the United States. I got a map that's about four feet by two and a half feet in dimensions.
 
 And the United States remarkably is very very heavily faulted. The only area of the United States that is not filled with faults is the upper Midwest portion of the United States. The Appalachians and the Eastern Seaboard are heavily faulted, and I wouldn't be surprised if some of these things that are being observed in those areas are related to earthquakes.
 
@@ -948,7 +948,7 @@ Mean
 Really?
 
 [01:43:28] Greg Long:  
-They are made of matter. That is, they they they they're a form of energy. We can see them. We can record them not only on film but with our observational, our personal observational systems or visual systems. They're there. They've been repeated all over this country and other and other countries independently of each other.
+They are made of matter. That is, they're a form of energy. We can see them. We can record them not only on film but with our observational, our personal observational systems or visual systems. They're there. They've been repeated all over this country and other and other countries independently of each other.
 
 So indeed, it's real. My conclusion is as far as whether it's a UFO phenomenon or not is that indeed it is a UFO phenomenon and that we don't understand what it is. It remains unidentified and unexplained.
 

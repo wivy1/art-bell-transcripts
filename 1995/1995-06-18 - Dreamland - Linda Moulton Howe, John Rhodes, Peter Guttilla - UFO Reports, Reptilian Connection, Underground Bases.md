@@ -405,7 +405,7 @@ That's true. That's true.
 You can also include in that category dragon, lizards, and any of the reptilian species, but primarily the serpent, the snake, and and/or the dragon.
 
 [00:36:49] Art Bell:  
-John, are there not some religions? It strikes me back in the Appalachian Mountains, particularly Christian religions, serious thumper religions, where they they use a snake as a demonstration of how they can overcome. And I hesitate to use the word evil. I don't know if evil is right, but overcome something or another, and they use them in in in in religion.
+John, are there not some religions? It strikes me back in the Appalachian Mountains, particularly Christian religions, serious thumper religions, where they they use a snake as a demonstration of how they can overcome. And I hesitate to use the word evil. I don't know if evil is right, but overcome something or another, and they use them in religion.
 
 [00:37:21] John Rhodes:  
 Yeah, they dance with the snakes and they tempt them, almost to bite them.
@@ -924,7 +924,7 @@ Baton Rouge, Louisiana.
 Yes, sir.
 
 [01:19:44] Caller 4:  
-I've studied reptiles for many years, and one of the things about reptiles that's rather interesting is that the male's genitalia are located in many species, most species, on both sides of the tail. There are two, and they have very unique shape in such a manner that they will uniquely fit the female of that species and and and no other. There was a comment earlier about rape of abductees, and it seems to me that this would be one interesting way to try to validate those.
+I've studied reptiles for many years, and one of the things about reptiles that's rather interesting is that the male's genitalia are located in many species, most species, on both sides of the tail. There are two, and they have very unique shape in such a manner that they will uniquely fit the female of that species and no other. There was a comment earlier about rape of abductees, and it seems to me that this would be one interesting way to try to validate those.
 
 [01:20:25] John Rhodes:  
 Well, that's an interesting point you're bringing up. I don't know the particulars of what you're talking about as regards to the the sexual genitalia of the reptile as opposed to the human being. That's something that I haven't really looked into, so I couldn't give you an informative opinion on that.

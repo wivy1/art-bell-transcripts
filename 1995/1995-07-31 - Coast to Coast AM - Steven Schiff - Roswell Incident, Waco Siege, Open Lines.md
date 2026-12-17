@@ -418,7 +418,7 @@ Well, certainly in this particular instance, let's stay with this one.
 Fine.
 
 [00:32:50] Steven Schiff:  
-Even if there was no no cover up here, the Air Force acted like there was a cover up, and that that that's just as bad because it puts that idea in people's minds. In other words, when I first wrote to the military, they should have responded with whatever they were going to respond with. And when they don't do that, when they send, in this case, me, but also a number of other members of Congress, I have since learned, to an agency, the National Archives, which has no information on the subject, what are people supposed to think? And so, there's no way I can definitively resolve the matter. Should you trust your government?
+Even if there was no no cover up here, the Air Force acted like there was a cover up, and that's just as bad because it puts that idea in people's minds. In other words, when I first wrote to the military, they should have responded with whatever they were going to respond with. And when they don't do that, when they send, in this case, me, but also a number of other members of Congress, I have since learned, to an agency, the National Archives, which has no information on the subject, what are people supposed to think? And so, there's no way I can definitively resolve the matter. Should you trust your government?
 
 [00:33:27] Art Bell:  
 How would you tell you
@@ -450,7 +450,7 @@ Well, I think there are suspicions about other branches of government. I don't r
 Yeah, I'm sure they do a lot lately, as a matter of fact. All right, onward. I guess you know it stops where it stops until somebody figures out how to go further with this.
 
 [00:35:26] Steven Schiff:  
-Well, and and and there's a possibility that could happen. The GAO told me that about 20 members of Congress had registered requests with them for copies of the report when when it was available. And we just therefore a number of members are are already showing interest in it, and they might have a suggestion. And that that brings me to the how to order part, if I can if I can take a second here.
+Well, and there's a possibility that could happen. The GAO told me that about 20 members of Congress had registered requests with them for copies of the report when when it was available. And we just therefore a number of members are are already showing interest in it, and they might have a suggestion. And that that brings me to the how to order part, if I can if I can take a second here.
 
 [00:35:51] Art Bell:  
 You certainly may. It's
@@ -612,7 +612,7 @@ Can I just say first, very quickly, once again, the main purpose of the Waco hea
 Sure.
 
 [00:45:35] Steven Schiff:  
-So that the American public can make up its own mind. Yes, and we may have individual conclusions. I'm sure we will as members of Congress, but really, the the the testimony is there, and I hope people have had the maximum opportunity to watch it live or rebroadcast. It's there, really, for the public to make up its own mind.
+So that the American public can make up its own mind. Yes, and we may have individual conclusions. I'm sure we will as members of Congress, but really, the testimony is there, and I hope people have had the maximum opportunity to watch it live or rebroadcast. It's there, really, for the public to make up its own mind.
 
 With respect to Bill Zeliff's conclusion, I've listened. I've listened to Bill, and I and I've heard about this White House response.
 
@@ -768,7 +768,7 @@ But this is all one government, and at the very least, what Secretary Bentsen sh
 Janet Reno, shortly after the Waco incident tragedy, offered to resign. In retrospect, knowing what we now know, and maybe it's a little ahead of time since she'll be on the stand tomorrow, in effect, in front of you, should should the president have accept- you know, with regrets or whatever, accepted that resignation?
 
 [00:59:13] Steven Schiff:  
-Well, people are going to have to answer that for themselves. If it it it depends on what conclusions people come to. If the conclude- excuse me, if conclusions are that this was a a mess and that caused by the government and Janet Reno is responsible, then I guess you could say the president should have accepted a resignation. If to turn it completely around, the the the government had an an impossibly difficult situation at least at the time the siege began, and all decisions were risky, and Janet Reno acted in good faith and did the best made the best possible choice, then there'd be no reason for for such a resignation.
+Well, people are going to have to answer that for themselves. If it it it depends on what conclusions people come to. If the conclude- excuse me, if conclusions are that this was a a mess and that caused by the government and Janet Reno is responsible, then I guess you could say the president should have accepted a resignation. If to turn it completely around, the government had an an impossibly difficult situation at least at the time the siege began, and all decisions were risky, and Janet Reno acted in good faith and did the best made the best possible choice, then there'd be no reason for for such a resignation.
 
 Now we'll we'll all hear from the attorney general tomorrow. I want to say again that I think the crux of the attorney general's decision was what information were you given that it was based upon?
 
@@ -1402,7 +1402,7 @@ That.
 Because
 
 [01:59:37] Art Bell:  
-That that that one's healing right now. I mean, he really got me.
+That one's healing right now. I mean, he really got me.
 
 Our little cat is great. She… Now it's to the point where, about half the time they'll fight, but the other half of the time, he'll sit there and let her lick his face.
 
@@ -2630,7 +2630,7 @@ Well, the point- the alternative then is to is to just quietly let yourself be t
 No.
 
 [03:09:48] Caller 28:  
-Well, I don't. That's the alternative. Sometimes there aren't any easy alternatives. You know, I mean, the point is that are people going to sit sit around let themselves be turned into into robots, little puppets, or are they going to do something about it? Now, the the the alternative may be unpleasant, but you know, what choice do you have?
+Well, I don't. That's the alternative. Sometimes there aren't any easy alternatives. You know, I mean, the point is that are people going to sit sit around let themselves be turned into into robots, little puppets, or are they going to do something about it? Now, the alternative may be unpleasant, but you know, what choice do you have?
 
 [03:10:04] Art Bell:  
 I appreciate the call, sir. Look, I don't know. I can tell you that I would not allow that, nor would a lot of Americans of my generation. Now, of the next generation, I don't know. The one that follows that, I don't know. I really don't know. Maybe they will follow along like so many modern sheep. I don't know.

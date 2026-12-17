@@ -2509,7 +2509,7 @@ Yeah, it was great.
 Excellent.
 
 [02:31:21] Caller 34:  
-I appreciate the the fact that you got him on. What I was really calling about, though, is yesterday you you you had your little poll was that yesterday? I think it was yesterday. A poll about whether pot or whether drugs should be legal.
+I appreciate the the fact that you got him on. What I was really calling about, though, is yesterday you had your little poll was that yesterday? I think it was yesterday. A poll about whether pot or whether drugs should be legal.
 
 [02:31:39] Art Bell:  
 Oh, that was actually Friday night, Saturday morning, and that show that show repeated yesterday.

@@ -376,7 +376,7 @@ And they had these all spread all over the floor, and they were trying basically
 That's amazing.
 
 [00:24:14] Richard C. Hoagland:  
-They've done everything they can to hide it, to deny it, to get rid of it, to to to denigrate it, to ignore it, and to castigate any of those of us who were dumb enough out here to try to explore it.
+They've done everything they can to hide it, to deny it, to get rid of it, to denigrate it, to ignore it, and to castigate any of those of us who were dumb enough out here to try to explore it.
 
 But the fact is that the face on Mars, which is 1,500 feet high, bilaterally symmetric (that means it has a left and a right half), it looks like a statue. All of our independent analysis now says it probably is a statue, much much bigger than the Sphinx, much bigger than any monument on Earth, looking straight up into space at those orbiters, a thousand miles overhead, in a complex of pyramids and other remarkable geometric structures laid out in a redundant mathematical you know plan or design, all of that came down on the telemetry pipeline that Sunday with this picture of the face on Mars and began what to this day is probably NASA's worst nightmare, because somebody in NASA has not wanted to explore this in public or to admit that in fact Viking succeeded and we found evidence of life on Mars, very ancient, former, now long gone, extinct life, and the agency has done everything in terms of those handful of people who know to try not to tell all the rest of you out there tonight or anybody else.
 
@@ -449,7 +449,7 @@ For absolute logical fairness in testing what was a robust hypothesis, which he 
 Had he not delivered that paper, would that spacecraft have disappeared?
 
 [00:30:46] Richard C. Hoagland:  
-Well, you know it's interesting because in this document, one of the one of the things he he he says outright is that he felt this was on the eve of going into orbit, with NASA still declaring they had no guarantee that they were ever going to take even one picture in two years of Cydonia, the pyramids, the face, whatever. He said NASA is about to make one of the most egregious errors in the history in science- in the history of science. And a few hours after that statement was delivered to NASA headquarters, that whole spacecraft just up and disappeared.
+Well, you know it's interesting because in this document, one of the one of the things he says outright is that he felt this was on the eve of going into orbit, with NASA still declaring they had no guarantee that they were ever going to take even one picture in two years of Cydonia, the pyramids, the face, whatever. He said NASA is about to make one of the most egregious errors in the history in science- in the history of science. And a few hours after that statement was delivered to NASA headquarters, that whole spacecraft just up and disappeared.
 
 [00:31:19] Art Bell:  
 Well, I say it again. Had that report not shown up, do you think the spacecraft would still be winging its way around the red planet?
@@ -2463,7 +2463,7 @@ Well, yes and no. I mean, these are really kind of wild theories because the pro
 Right.
 
 [02:16:00] Richard C. Hoagland:  
-Because of the high temperatures and and and all of the associated melting of the surface that those rocks seem to imply. In our theory, what the astronauts actually brought home, either deliberately or inadvertently, and the geologists got a chance to analyze, are basically the high temperature remains and remnants of some of these dome cities. If you take computers and buildings and you know subways and you smash them together and expose them to, know, impacts for a billion years, it would look like rocks.
+Because of the high temperatures and all of the associated melting of the surface that those rocks seem to imply. In our theory, what the astronauts actually brought home, either deliberately or inadvertently, and the geologists got a chance to analyze, are basically the high temperature remains and remnants of some of these dome cities. If you take computers and buildings and you know subways and you smash them together and expose them to, know, impacts for a billion years, it would look like rocks.
 
 Remember, dust thou art, and unto dust thou shalt return. Yes. All of the things that we make our high tech civilization out of, originally came from the rocks. Rocks are made of high tech stuff. It just doesn't look like high tech stuff. It's ores and mineral compounds and elements and things like that.
 
@@ -2557,7 +2557,7 @@ No,
 You're putting something on your board, and you don't know who did it.
 
 [02:18:34] Art Bell:  
-No, I I I was trying to tell you I didn't put that up.
+No, I was trying to tell you I didn't put that up.
 
 [02:18:36] Richard C. Hoagland:  
 Ah. But I mean, you allow it on the board.
@@ -2953,7 +2953,7 @@ When everybody in this audience, coast to coast, goes to see the movie, I want y
 Well, all right,
 
 [02:41:31] Richard C. Hoagland:  
-And I have a lot of reasons for thinking that, and we don't have time to go into the details. But in some future show, we will, as further corroboration is beginning to mount. Now, if that's true, it means that the sudden ending of the Apollo program was basically because we we we did it. We got there, we got what we went there, and we had to end the program so the people would not find out.
+And I have a lot of reasons for thinking that, and we don't have time to go into the details. But in some future show, we will, as further corroboration is beginning to mount. Now, if that's true, it means that the sudden ending of the Apollo program was basically because we did it. We got there, we got what we went there, and we had to end the program so the people would not find out.
 
 And then we never went back because, of course, you'd never want anybody to find out what was there. If Brookings or something like it was in operation, you would take this stuff, you'd try to mold it into a secret program, mine the technology, mine the information, produce things, and lo and behold, 30 years later we suddenly have STS-48 with spacecraft able to accelerate off toward the moon at 14,000 g's without rockets. You think maybe there could be a connection, Art?
 
@@ -3189,7 +3189,7 @@ No, he's not out of a job. He's just hoping that he will have a job.
 Yeah.
 
 [02:53:24] Richard C. Hoagland:  
-And I think this is kind of preventive medicine. And you know, I I I can't blame him. But this this reveals something that people need to think about out there. A lot of people, when they get into this, they think of it as either something cute, or what I call the intellectual cocktail party, or whatever.
+And I think this is kind of preventive medicine. And you know, I can't blame him. But this this reveals something that people need to think about out there. A lot of people, when they get into this, they think of it as either something cute, or what I call the intellectual cocktail party, or whatever.
 
 [02:53:41] Art Bell:  
 Sure.
@@ -3383,7 +3383,7 @@ Okay. The planet that crashed, or the heavenly body that crashed Earth and gave 
 No, it is interesting, and I know you went and visited the the Hopi. Yeah,
 
 [03:00:28] Richard C. Hoagland:  
-That's a long and complex answer that I would have to give because when you begin to deal in mythologies, and you know, Sitchin is decoding Sumerian stuff. She's making allusions to the Hopi and and the and the Wormwood reference in, in biblical traditions is, of course, Judeo-Christian. Things get murky. I mean, we're, we're- I am dealing with things that stand still. We can kick the tires. We can see the structures. We can see the geometry. We've got umpteen photographs now to confirm what's there. In terms of meaning, I would prefer to to to leave that alone for the time being because we don't have time to do it justice.
+That's a long and complex answer that I would have to give because when you begin to deal in mythologies, and you know, Sitchin is decoding Sumerian stuff. She's making allusions to the Hopi and and the and the Wormwood reference in, in biblical traditions is, of course, Judeo-Christian. Things get murky. I mean, we're, we're- I am dealing with things that stand still. We can kick the tires. We can see the structures. We can see the geometry. We've got umpteen photographs now to confirm what's there. In terms of meaning, I would prefer to leave that alone for the time being because we don't have time to do it justice.
 
 [03:01:01] Art Bell:  
 All right. Well, I I do want to go this way. Now you've got the Clementine stuff. You've got more proof. It seems to me you've got so much proof. It's beginning to get to be ridiculous for anybody to sit down and look at it all and not believe.
