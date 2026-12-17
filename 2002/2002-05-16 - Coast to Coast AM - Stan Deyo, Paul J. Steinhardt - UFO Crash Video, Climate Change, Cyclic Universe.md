@@ -146,7 +146,7 @@ This is what they do. They'd send it off to me without explanation, and I would 
 Well, I think that this is all connected, actually, because if you look at where those pieces have been calving off of the ice shelf down there, south of New Zealand, and a little bit to the east of that, I think it is. You will see if you go to, well, I guess you go to my website there, where we've got the geophysical button, and go into the Finmoc, F-N-M-O-C, the U.S. Naval Center OTIS maps, and go to the one for anomalies today, right now.
 
 [00:13:05] Art Bell:  
-Boy, you're getting ahead of me here. Let's see, da da da da da. Do we have your oh Millennium Ark that you- You know what? We don't have it up there. Oh no, we don't have your website up there. What is your web website?
+Boy, you're getting ahead of me here. Let's see, da da da da da. Do we have your oh Millennium Ark that you- You know what? We don't have it up there. Oh no, we don't have your website up there. What is your website?
 
 [00:13:19] Stan Deyo:  
 It's just have them type in http colon stroke stroke Millennium with two L's and two N's, Millennium, and then a dash, an ark, A-R-K, dot net.
@@ -674,7 +674,7 @@ What an example I gave. That kind of gas will cause the universe to slow down it
 Shouldn't then we be or shouldn't we be able to extrapolate then? For example, take our moon. For example, we know what the mass of the moon is, or I think we know, don't we? Yeah. So we should be able to extrapolate based, but it doesn't have any atmosphere. It's missing many components that we have here on Earth. Does it's a simple the simple mass conversion account for the amount of gravity on the moon? If it does,
 
 [00:55:12] Paul J. Steinhardt:  
-So for the moon we'd have to the same calculation, and we would discover that the mass alone accounts for by far and away most of the gravity. So using just the mass alone, you'd do a pretty good job at ignoring all the other contributions that Einstein would have you contribute included there, you would do an excellent job predicting the motion of the moon. But try that same experiment for Mercury, which runs rather close to the sun, which has a strong, you're closer to a stronger gravitational field, and you would find that you would make a slight error in predicting the orbit of Mercury. This is what was discovered in the 19th century.
+So for the moon we'd have to do the same calculation, and we would discover that the mass alone accounts for by far and away most of the gravity. So using just the mass alone, you'd do a pretty good job at ignoring all the other contributions that Einstein would have you contribute included there, you would do an excellent job predicting the motion of the moon. But try that same experiment for Mercury, which runs rather close to the sun, which has a strong, you're closer to a stronger gravitational field, and you would find that you would make a slight error in predicting the orbit of Mercury. This is what was discovered in the 19th century.
 
 [00:55:53] Art Bell:  
 So then the mass for the mass is not linear.
@@ -890,7 +890,7 @@ And that would last a minimum of hundreds of billions of years, perhaps trillion
 And you're suggesting it has only now just begun, or we have just documented it.
 
 [01:13:31] Paul J. Steinhardt:  
-We is only just begun. In other words, when the universe was forming its stars and galaxies, we know that during that period the universe had to have its expansion rate had to be slowing down during that period. Otherwise, it would be stretching so fast you couldn't form stars and galaxies. So after the stars and galaxies have formed, then only we let's say even only recently on a cosmic timescale has this period of accelerated expansion begun, and it will pick up it will pick up speed over the coming billions of years. So every 15 billion years or so now the universe is going to double in linear size, or its volume is going to increase by a factor. Is it going to be stretched by a factor of eight? And if you repeat that 15 billion years, 15 billion years again and again, increasing by eight each time, then after a trillion years already, the universe will seem essentially empty. This will not stretch apart us. This will not stretch apart our galaxy. But we will all the distant galaxies will begin to disappear from our field of view.
+It has only just begun. In other words, when the universe was forming its stars and galaxies, we know that during that period the universe had to have its expansion rate had to be slowing down during that period. Otherwise, it would be stretching so fast you couldn't form stars and galaxies. So after the stars and galaxies have formed, then only we let's say even only recently on a cosmic timescale has this period of accelerated expansion begun, and it will pick up speed over the coming billions of years. So every 15 billion years or so now the universe is going to double in linear size, or its volume is going to increase by a factor. Is it going to be stretched by a factor of eight? And if you repeat that 15 billion years, 15 billion years again and again, increasing by eight each time, then after a trillion years already, the universe will seem essentially empty. This will not stretch apart us. This will not stretch apart our galaxy. But all the distant galaxies will begin to disappear from our field of view.
 
 [01:14:43] Art Bell:  
 So the stars away from us, the stars in the night sky, will go away.
@@ -1262,7 +1262,7 @@ Oh, very controversial. I was just wondering if in your theory of everything, wh
 Not likely. That's kind of small potatoes. That's like that's a really local neighborhood. We're talking about you know when we talk about those distances, those are tiny compared to the kinds of scales that we're talking. We're talking about the universe as a whole.
 
 [02:01:19] Art Bell:  
-But with your theory, short of black holes or something close to that magnitude, everything else would virtually vaporize, and there would then be what a long period of time, of almost nothingness, or would there be immediate recreation? Would it be-
+But with your theory, short of black holes or something close to that magnitude, everything else would virtually vaporize, and there would then be what a long period of time, of almost nothingness, or would there be immediate recreation? Would it be immediately?
 
 [02:01:38] Paul J. Steinhardt:  
 Well, well, first, so yeah. So the order would be first, the universe. That's what it's doing now. It spreads out to the point where the universe becomes a vacuum for some extended period. Right. You spin things so out so much that essentially it looks like a vacuum. If you, and then comes this period in which suddenly new matter and radiation is created, and any anything left, any little remnants that have been spread out and left behind, other than black holes, would be vaporized, and then the universe would go through a period of evolution like it did since the last bang. It would begin to rapidly cool and condense to form new stars and galaxies, and 14 or 15 billion years later, it would look a lot like the universe that we see today.
@@ -1331,7 +1331,7 @@ Well, it was a sort of self conscious effort. I should say that I you mentioned 
 From our point of view on Earth, Professor, would there be cycles within cycles? I mean, life as we know it certainly exists on a very narrow margin. Everything has to be just right, you know-the oxygen in our air and the-you know-it's a fairly delicate balance that keeps us here. And it wouldn't take a whole lot of change for us not to be here. Sure, the globe would continue to spin, but would there be cycles within these cycles? Do you imagine that?
 
 [02:08:56] Paul J. Steinhardt:  
-Well, you have- are many aspects of the universe that seem to be cyclic in nature. Just because, well, as you mentioned, our globe is orbiting the sun.
+Well, you have- there are many aspects of the universe that seem to be cyclic in nature. Just because, well, as you mentioned, our globe is orbiting the sun.
 
 [02:09:17] Art Bell:  
 Yeah.
@@ -1436,7 +1436,7 @@ Well, a black hole in sort of the open field, that is to say, in between the gal
 Yes.
 
 [02:19:41] Paul J. Steinhardt:  
-You're right. The matter would be thinning out. There'd be less for it to, to, to grab, to suck in.
+You're right. The matter would be thinning out. There'd be less for it to grab, to suck in.
 
 [02:19:49] Art Bell:  
 Does that mean-
