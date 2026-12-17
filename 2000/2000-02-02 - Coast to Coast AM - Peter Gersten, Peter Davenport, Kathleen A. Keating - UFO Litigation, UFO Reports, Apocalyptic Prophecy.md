@@ -527,7 +527,7 @@ Thank you, Art. Always a pleasure.
 Take care. All right. So there's a lot going on, folks, in court with Peter Gersten on Monday, and something through the ice in Missouri, and so much more. I'm Art Bell.
 
 [00:36:30] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295, to talk with Art on the toll free international line. Call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [00:37:05] Art Bell:  
 Once again, in a stunning and surprising defeat for the government and its proponents of secrecy, a U.S. district judge in Phoenix, Arizona, rebuked a Department of Defense attempt to deny a group of UFO activists the opportunity to argue its case in court. And so it's going to be argued. It's CAUS's Peter Gersten, folks. He's going to court. Judge is going to listen. It's a gigantic crack in the wall. He's going to hear arguments. 
@@ -1273,7 +1273,7 @@ All right, all right, Kathleen, hold it right there. We are at the top of an hou
 [unclear: Kingdom]
 
 [01:15:45] Ross Mitchell:  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild guard line is open at 1-775-727-1295. To reach us on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Ghost to Ghost AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:16:49] Art Bell:  
 Good morning. I probably should have issued this earlier, but I feel compelled to do so now. What you're listening to tonight is religious prophecy, and it's pretty scary stuff. So if this kind of thing drives you into feeling very disturbed, you might not want to listen. If you have small children around, even though you shouldn't at this hour, you might not want to have them listen. Having said that, we will continue in a moment. Kathleen Keating is my guest. Stay right there. All right, I've said this before, and I want to say it again. I am not a prophet. I am a talk show host. That's all I am. Don't think of me as anything more. I'm a talk show host. However, based on what I've been able to see, years ago I wrote a book called The Quickening. It got on the New York Times bestseller list. It was about our world today, and when I say today, I mean though it was written several years ago, today. that everything is speeding up toward an event that was the the core story of the quickening, and you can still get that book, by the way. It details our social behavior, our environmental problems, our business situation, our world government. It details every aspect of human endeavor these days, just about, and explains to you that we are going through a process of a quickening, time in effect speeding up. 
@@ -1858,7 +1858,7 @@ And it's like pushing a peanut up Mount Everest.
 Hold on. Who knows? I, I understand. Hold on, Kathleen. We'll be right back. What we're going to do is open the lines when we get back. Kathleen Keating is my guest. I'm Art Bell, and this is a fairly scary Coast to Coast AM.
 
 [01:51:44] Ross Mitchell:  
-1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the international line. Call your AT&T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:52:43] Art Bell:  
 Well, this must be really bringing out the best in some of you. I've got a fax here from Stephen.
@@ -2172,7 +2172,7 @@ And the last pope would be Peter Romanus. So it's like the Alpha and the Omega. 
 All right. Hold on, Kathleen. We'll be right back. I guess that would be a world without love, which a lot of people will do. Good morning, everybody. Kathleen Keating is my guest, and we're talking about some pretty heavy stuff. So, I again warn you, if this sort of thing disturbs you, there are other stations, and if there are children in the room, you might want to consider what you want them to hear.
 
 [02:10:14] Ross Mitchell:  
-Is coast to coast AM with Art Bell from the Kingdom of Nye.
+This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:10:18] Art Bell:  
 The movie, of course, was The Rapture with Mimi Rogers, and I would recommend this movie to anyone. It has a very shocking beginning, and for that matter, a shocking ending, and a lot of people never get past the beginning, but I urge you to do so. The first minutes of the movie are liable to turn those off who ought not be turned off. It's not a movie for children, but go rent it. It's called The Rapture, and it's by with Mimi Rogers. And again, in the first minutes of the movie, there is some adult objectionable material. Get past that because that's not what it's about. Believe me. Maybe in a way it is. My guest is Kathleen Keating, and she'll be right back. Kathleen Keating's book is called The Final Warning. It's not out yet. When it is, it'll probably be priced about $25 or something like that. It's not available yet, but it will be available ultimately at `Amazon.com` and your bookstore and all that. But right now, because she's on the air with me, they've got a special deal going. You can get in a pre-order, I guess. You can order it for how much?
@@ -2535,7 +2535,7 @@ All right, then, so be it. My guest is Kathleen Keating. She is an acquaintance,
 You imagine that turning down $1 billion. Why do you think they did it?
 
 [02:30:44] Ross Mitchell:  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies. 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:31:58] Art Bell:  
 I bet you didn't see this one coming tonight, huh? Kathleen Keating is here. Is our weather changing? From Time Magazine, January thirty first, two thousand. What do you think the scientists are saying about the weather right now? here is an article from Time, in part entitled " Wacky Weather Ahead." December of '99 was mild, deceptively mild. It now seems, for if January is any indication of what lies in store, then the winter that came in like a lamb could go out like a lion, as could many more winters that follow. Summers could turn nastier as well, bringing more droughts to the Southwest U.S. and more hurricanes to the Southeast. Why? What do you imagine the scientists have to say here? It goes on. A growing number of scientists believe that a long-term climate cycle, known as the Pacific Decadal Oscillation, is showing signs of shifting gears. The latest tantalizing hint that this may be the case comes from satellite images released last week by NASA's Jet Propulsion Lab. The reds and the whites in the picture depict large areas where sea surface temperatures are above normal. The blues and pinks signify colder waters. And so and so forth and so on. So that's what the scientists are saying, and they will always have something to say. They will observe what's going on, the changes that are occurring, and they will try and come up with a reason for those changes. That's what they're saying to Time Magazine right now about the changes. 
@@ -2977,7 +2977,7 @@ I know you do. I can tell.
 All right. Well, I appreciate your call. Everybody, hold on. We'll break here at the bottom of the hour. Be right back. I'm Art Bell. This is Coast to Coast AM. Listen to the words.
 
 [02:50:34] Ross Mitchell:  
-Is Coast to Coast AM with Art Bell.
+This is Coast to Coast AM with Art Bell.
 
 [02:50:36] Art Bell:  
 It is. My guest is Kathleen Keating, and I bet you didn't see this one coming, did you? Good morning. We'll get back to Kathleen in just a moment. All right, here we go once again, Kathleen Keating. Boy, you've been hanging right in there. You're doing fine.
