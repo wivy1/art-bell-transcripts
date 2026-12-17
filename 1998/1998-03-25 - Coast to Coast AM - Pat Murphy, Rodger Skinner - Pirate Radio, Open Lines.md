@@ -113,7 +113,7 @@ Oh, God! I was hoping he was. I loved him, heard him.
 Oh, he was. He was an incredible guy. And let me tell you something.
 
 [00:05:46] Caller 1 (Dave):  
-I'm never going to sleep at night listening to.
+I'm never going to sleep at night listening to him.
 
 [00:05:48] Art Bell:  
 He was. He was the same way in person as he was on the air.
@@ -122,7 +122,7 @@ He was. He was the same way in person as he was on the air.
 He was a character.
 
 [00:05:55] Art Bell:  
-Yes, he. A character is putting it mildly. Thank you. Yeah, sure. Yeah, Wolf. Well, I did a. I was honored to do a show with Wolfman many years ago up in Anchorage. He he did a short little stint where he was going into syndication, and KENI was going to pick up his syndicated show. So he flew up to Alaska, and we did a show together. Together, it was a it was a riot, absolutely a riot. Wolfman, I did have something about as thick as a big city, New York City phone book or LA phone book, and it had all his favorite expressions in it. And so when he'd enter the studio, he'd come in with this mass of stuff and these phone book sized renditions of his favorite sayings, and sit down and God, the guy was a blast.
+Yes, he. A character is putting it mildly. Thank you. Yeah, sure. Yeah, Wolf. Well, I did a. I was honored to do a show with Wolfman many years ago up in Anchorage. He he did a short little stint where he was going into syndication, and KENI was going to pick up his syndicated show. So he flew up to Alaska, and we did a show together. Together, it was a it was a riot, absolutely a riot. Wolfman did have something about as thick as a big city, New York City phone book or LA phone book, and it had all his favorite expressions in it. And so when he'd enter the studio, he'd come in with this mass of stuff and these phone book sized renditions of his favorite sayings, and sit down and God, the guy was a blast.
 
 All right, back now to Rodger. Are you there, Rodger?
 
@@ -1186,10 +1186,10 @@ On cable.
 On and free TV, sometimes they even loan you equipment, which is pretty neat, and you can get your views out in a different medium.
 
 [00:57:09] Art Bell:  
-I know it. You know, let me tell you something. It's about damn time that cable came through on their promise. We have had cable TV in America for how long now? I mean, lots and lots of years. The original promise of cable television was that it would become an interactive medium, and that there would be lots of local access and all that sort of stuff. And for years, they ignored it. They ignored it. I mean, why, for example, isn't cable TV carrying talk shows, radio talk shows? You know how they have channels up where they have a billboard and they've got music behind it,
+I know it. You know, let me tell you something. It's about damn time that cable came through on their promise. We have had cable TV in America for how long now? I mean, lots and lots of years. The original promise of cable television was that it would become an interactive medium, and that there would be lots of local access and all that sort of stuff. And for years, they ignored it. They ignored it. I mean, why, for example, isn't cable TV carrying talk shows, radio talk shows? You know how they have channels up where they have a billboard and they've got music behind it?
 
 [00:57:47] Caller 11 (Super Dave):  
-Right?
+Right.
 
 [00:57:48] Art Bell:  
 What the hell's the matter with those people? It should be talk shows. It should be something interactive. They're really missing the boat.
@@ -1461,7 +1461,7 @@ Hey Art.
 Hey, yes.
 
 [01:08:06] Caller 14 (Eric):  
-Surprise! I got through.
+Surprised I got through.
 
 [01:08:07] Art Bell:  
 Everybody is.
@@ -1479,13 +1479,13 @@ Well, I've got some interesting news for you. By the way, my name is Eric. I rea
 All right. Eric from an undefined geographic location.
 
 [01:08:29] Caller 14 (Eric):  
-Basically, they were setting up an expedition here about all about a month ago. Basically, a local guy. He had a kind of a small kind of wonders of the universe type of store kind of going on a museum, and he was setting up an expedition or an expedition.
+Basically, they were setting up an expedition here about all about a month ago. Basically, a local guy. He had a kind of a small kind of wonders of the universe type of store kind of going on in the museum, and he was setting up an expedition or an expedition.
 
 [01:08:51] Art Bell:  
 What was the goal of the expedition?
 
 [01:08:54] Caller 14 (Eric):  
-Basically, he basically said that he had proof that they existed, and he could. And this expedition was going to go out and find them,
+Basically, he basically said that he had proof that they existed, and this expedition was going to go out and find them.
 
 [01:09:01] Art Bell:  
 And then do what? Capture or kill?
@@ -1497,7 +1497,7 @@ No, neither or just basically just observe. He didn't want anything to do with a
 Yeah.
 
 [01:09:17] Caller 14 (Eric):  
-Well, it got canceled out of a sudden out of the blue. It just got canceled.
+Well, it got canceled. Out of the blue, it just got canceled.
 
 [01:09:22] Art Bell:  
 Okay.
