@@ -111,14 +111,11 @@ Well, I think that the, the main thing that caught people was, was that I was ar
 
 And yet it's increasingly clear that those problems are related to phenomena that have at their root moral rather than material causes, mainly the collapse of the marriage-based family due to, I believe, the adoption of a corrupt concept of freedom that actually contradicts the moral and emotional attitudes that are needed to sustain family life. And so a lot of people have come to the conclusion that we don't have money problems, we have moral problems.
 
-[00:10:17] Unknown Speaker 1:  
-How how
-
-[00:10:18] Unknown Speaker 2:  
-Is
+[00:10:17] Art Bell:  
+How, how-
 
 [00:10:18] Alan Keyes:  
-The line in the speech that was very much, I think, on the minds of people who responded to it?
+Is the line in the speech that was very much, I think, on the minds of people who responded to it.
 
 [00:10:23] Art Bell:  
 How do you believe the definition of freedom has been corrupted?
@@ -258,13 +255,13 @@ So then, how is the president's position morally defended? Period.
 I don't know. You see, because I think that we ought to have the courage to exert the kind of leadership that we need to in this situation. And if that arms embargo is wrong, we should not be constrained to pursue a wrong-headed policy just because our allies don't have the sense to abandon it. And I think under those circumstances, that's a time when American leadership has sometimes to be exerted on the basis of our ability to act unilaterally. And I think also we need to induce our allies to understand that you shouldn't have peacekeepers in a situation where there is no peace to keep.
 
 [00:21:02] Art Bell:  
-That's for sure. But but to seemingly return to a policy that was just demonstrated as a failed policy, you know, here within the last couple of months, is incredible. They're absolutely without direction.
+That's for sure. But to seemingly return to a policy that was just demonstrated as a failed policy, you know, here within the last couple of months, is incredible. They're absolutely without direction.
 
-[00:21:16] Unknown Speaker 3:  
+[00:21:16] Alan Keyes:  
 Absolutely.
 
 [00:21:16] Art Bell:  
-Ambassador. Hold on. We're at the bottom of the hour. Take a rest. Drink a cup of coffee or something. We'll be right back to you. Okay. Ambassador Alan Keyes, candidate for president. Back in a moment.
+Ambassador, hold on. We're at the bottom of the hour. Take a rest. Drink a cup of coffee or something. We'll be right back to you. Okay. Ambassador Alan Keyes, candidate for president. Back in a moment.
 
 [00:22:20] Art Bell:  
 My guest is presidential candidate, Ambassador Alan Keyes. We'll get back to him in just a moment. Let me take care of a little bit of business here, right at the beginning, and then it'll be clear sailing to the top of the hour. We've only got them for an hour, so we've got to make max use of the time. Back now to Ambassador Alan Keyes. Ambassador, welcome back.
@@ -845,7 +842,7 @@ North American Man-Boy Love Association.
 [01:22:12] Caller 6:  
 Yeah, use the BTF.
 
-[01:22:13] Unknown Speaker 4:  
+[01:22:13] Unknown Speaker 1:  
 Wants
 
 [01:22:14] Caller 6:  
@@ -869,10 +866,10 @@ California. All right, thank you. You know, he's got an awfully good point. I me
 East of the Rockies, you're on the air. Hi.
 
 [01:22:53] Caller 7 (Bryce):  
-Hi, Art. How you doing? It's Bryce in Wichita. Hi,
+Hi, Art. How you doing? It's Bryce in Wichita.
 
 [01:22:56] Art Bell:  
-Bryce.
+Hi, Bryce.
 
 [01:22:57] Caller 7 (Bryce):  
 KFH.
@@ -910,7 +907,7 @@ I have no idea on a question like that.
 [01:23:49] Art Bell:  
 Dan, Dan,
 
-[01:23:50] Unknown Speaker 5:  
+[01:23:50] Unknown Speaker 2:  
 Good question.
 
 [01:23:50] Caller 7 (Bryce):  
@@ -1053,7 +1050,7 @@ Yes. Huh.
 [01:38:58] Caller 9 (Joe):  
 They wouldn't even show the pictures jury when they were taking the car out of the lake. One of the little baby's hands was on the window. It made me sick. You know the way I feel? They should give her the same kind of death.
 
-[01:39:18] Unknown Speaker 6:  
+[01:39:18] Unknown Speaker 3:  
 Death.
 
 [01:39:18] Caller 9 (Joe):  
@@ -1255,11 +1252,11 @@ You're a mouth breather. All right. Here's DJ in Phoenix. Subject: affirmative a
 [01:49:11] Caller 12 (DJ):  
 Well, good evening to you, Charlie, and I'll make you a deal right up front.
 
-[01:49:16] Unknown Speaker 7:  
-DJ, I
+[01:49:16] Unknown Speaker 4:  
+DJ.
 
 [01:49:18] Caller 12 (DJ):  
-Won't call you any names.
+I won't call you any names.
 
 [01:49:19] Art Bell:  
 Well, he can't cut a deal like that.
@@ -1268,10 +1265,10 @@ Well, he can't cut a deal like that.
 The word is, don't act like any names, and you won't have any problem.
 
 [01:49:24] Art Bell:  
-DJ, speak up, good and loud, or you're going to get buried by this guy. Okay. All right.
+DJ, speak up, good and loud, or you're going to get buried by this guy.
 
 [01:49:28] Caller 12 (DJ):  
-So why should we? Why should we keep affirmative action, Charlie?
+Okay. All right. So why should we? Why should we keep affirmative action, Charlie?
 
 [01:49:32] Caller 11 (Charles):  
 We should keep affirmative action because we still need affirmative action. We still need protection for minority groups. We still have racism in this country, and the problem is, is that we don't know where that racism is. And when you have, when you have minorities generally having to go to the white power structure and ask them for jobs, we need to make sure that those people have equal ground to compete. And affirmative action is a way of doing that.
@@ -1320,7 +1317,7 @@ It has always been there, and it will always be there.
 [01:51:44] Caller 11 (Charles):  
 These people are don't think it's
 
-[01:51:46] Unknown Speaker 8:  
+[01:51:46] Unknown Speaker 5:  
 That.
 
 [01:51:46] Caller 12 (DJ):  
@@ -1505,12 +1502,10 @@ It is the Pahrump Animal Shelter, Post Office Box 460, 460. That's Post Office B
 [02:09:00] Art Bell:  
 I'm really stuck on this piece of music. This has happened to me with more Cusco. I hear it, then I hear it again, then about the third time, I get stuck. I love this. I absolutely love this piece of music. God, it's so different. It's so good for the soul. It's just good music.
 
-[02:09:22] Unknown Speaker 9:  
-That
+[02:09:22] Art Bell:  
+That nice.
 
 [02:09:25] Art Bell:  
-Nice.
-
 Anyway, welcome back. Final live hour. Then those radio stations that go on and take the- a repeat of the first portion of the show that many times has been missed will get a repeat of the interview with Ambassador Keyes, presidential candidate Alan Keyes, very dynamic individual, and one station that is going to be carrying that. There's a big surprise.
 
 In fact, let me again repeat: KDXU, KDXU, in St. George, Utah, now carries the show, and they're doing it early. It was due to begin, we thought, around the 26th, but lo and behold, there we are. So, let me hold open my toll-free line for about a half hour here, west of the Rockies, for people in or hearing St. George, Utah, 890 on the dial, 890. And so, if you are one of the people hearing St. George, Utah, on 890, brand new. I don't know. This morning, maybe they were here yesterday. I don't know. Anyway, they're here. So if you're listening on KDXU, 890 on the dial, from St. George, Utah, big signal. Give us a call at 1-800-618-8255. Everybody else, please hold off and let the listeners of KDXU get through. The number again: 1-800-618-8255. We'll find out when we came on there. Maybe it was. Maybe it was just tonight. I mean, who knows?
@@ -1580,7 +1575,7 @@ Okay. I don't know what you've done when you were in that state, so it's a littl
 [02:12:27] Art Bell:  
 Well, it's not. I'm not asking. It's not a matter of what was done.
 
-[02:12:32] Unknown Speaker 10:  
+[02:12:32] Unknown Speaker 6:  
 Huh.
 
 [02:12:32] Art Bell:  
@@ -1909,14 +1904,8 @@ Well, one of the main differences between the Mexican population and the America
 [02:23:12] Art Bell:  
 You didn't call earlier, did you? No. No. Sounds like an extension of my earlier call.
 
-[02:23:17] Caller 17 (Old Joe):  
-And
-
-[02:23:19] Unknown Speaker 11:  
-So
-
-[02:23:19] Art Bell:  
-The difference is
+[02:23:17] Art Bell:  
+And so the difference is
 
 [02:23:20] Caller 17 (Old Joe):  
 The difference is that we're not disarmed yet.
@@ -1924,7 +1913,7 @@ The difference is that we're not disarmed yet.
 [02:23:24] Art Bell:  
 Well, that's true.
 
-[02:23:26] Unknown Speaker 12:  
+[02:23:26] Art Bell:  
 And
 
 [02:23:27] Caller 17 (Old Joe):  
@@ -1933,7 +1922,7 @@ And
 [02:23:28] Art Bell:  
 For that matter, the Mexicans are not really. There's a lot of guns in Mexico, sir. I mean, they're
 
-[02:23:32] Unknown Speaker 13:  
+[02:23:32] Unknown Speaker 7:  
 They're
 
 [02:23:32] Caller 17 (Old Joe):  
@@ -2434,12 +2423,12 @@ Don't do it. You know, Doc. You know what that is? That's the, that's the thousa
 Exactly.
 
 [02:47:29] Art Bell:  
-Yes, that's George Bush's thousand points.
+Yes, that's George Bush's thousand points of light.
 
 [02:47:31] Caller 28 (Doctor Democrat):  
 And even Newt Gingrich yesterday said, "We better not move too fast on this."
 
-[02:47:34] Unknown Speaker 14:  
+[02:47:34] Unknown Speaker 8:  
 Huh.
 
 [02:47:35] Caller 28 (Doctor Democrat):  
@@ -2451,16 +2440,16 @@ Oh, for heaven's sake!
 [02:47:44] Caller 28 (Doctor Democrat):  
 Anyhow, before we run out of time,
 
-[02:47:45] Unknown Speaker 15:  
+[02:47:45] Art Bell:  
 We cannot survive equal opportunity.
 
-[02:47:48] Unknown Speaker 16:  
+[02:47:48] Art Bell:  
 Yes, sir.
 
 [02:47:49] Caller 28 (Doctor Democrat):  
 I'm talking about people are really emotional about this. The minorities, and just keep in mind that America is made up about one third of America's population is minorities, and you get one third of the people angry at society. What's going to happen to our inner cities? Burner
 
-[02:48:06] Unknown Speaker 17:  
+[02:48:06] Unknown Speaker 9:  
 Doll.
 
 [02:48:06] Art Bell:  
@@ -2472,7 +2461,7 @@ So you're saying they'll burn our cities?
 Republicans are trying to divide us.
 
 [02:48:12] Art Bell:  
-All right, Doc. Thanks. Yeah, little burner. Thousand points of affirmative action light. Yes, sir, sir. If that's what he was calling for, then that's utterly legitimate, and I have no problem with it at all. But see, I was listening to him, and he seemed to be saying to me that he wanted to change affirmative action, not eliminate it, but change it. Now, if it's utterly voluntary, if the whole thing is voluntary, then we're talking about a thousand points of affirmative action light, and I have no problem with that at all, none whatsoever.
+All right, Doc. Thanks. Yeah, little burner. Thousand points of affirmative action light. Yes, siree, sir. If that's what he was calling for, then that's utterly legitimate, and I have no problem with it at all. But see, I was listening to him, and he seemed to be saying to me that he wanted to change affirmative action, not eliminate it, but change it. Now, if it's utterly voluntary, if the whole thing is voluntary, then we're talking about a thousand points of affirmative action light, and I have no problem with that at all, none whatsoever.
 
 But that that just isn't what I heard our president say, and it seems to me that if you retain affirmative action, then you're saying there must be, because of the definition of it, there's got to be some sort of preference given, some sort of a quota fulfilled. It inevitably inexorably leads to that. It must lead to that. So how do you have both? How do you have both? No, I'm sorry, Doc. I I just didn't hear it as a thousand points of light speech. I heard it as we shouldn't end it yet. I'm pretty sure that's what he said, Doc. Actually,
 
