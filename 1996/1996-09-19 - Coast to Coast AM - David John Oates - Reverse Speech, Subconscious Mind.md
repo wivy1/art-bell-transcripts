@@ -1775,13 +1775,13 @@ Well, it's different.
 Let me ask you this: Do you believe Richard C. Hoagland?
 
 [01:56:58] Art Bell:  
-Ah, with respect to what? every word he uttered?
+Ah, with respect to what? Every word he uttered?
 
 [01:57:01] Caller 5 (Alan):  
-Oh, the
+Oh, the items on the moon.
 
 [01:57:03] Art Bell:  
-Items on the moon. All right. I think that if you look carefully into it, there is something to what Mr. Hoagland says. He spent hours and hours with regard to the artifacts on the moon, and I think there is something there. Oh, do I believe him with regard to what's on the moon? I believe that he is sincerely convinced by his research. I cannot claim to be as deeply into it, nor as convinced. The Mars research is quite clear and quite compelling, and there's been a lot of scientific backup work done to what Mr. Hoagland has said, he wrote a paper on life on Europa 17 years ago, for which he has been now finally really given credit in the major media. So I guess that would be my answer. Wildcard line, you're on the air. Hello.
+All right. I think that if you look carefully into it, there is something to what Mr. Hoagland says. He spent hours and hours with regard to the artifacts on the moon, and I think there is something there. Oh, do I believe him with regard to what's on the moon? I believe that he is sincerely convinced by his research. I cannot claim to be as deeply into it, nor as convinced. The Mars research is quite clear and quite compelling, and there's been a lot of scientific backup work done to what Mr. Hoagland has said, he wrote a paper on life on Europa 17 years ago, for which he has been now finally really given credit in the major media. So I guess that would be my answer. Wildcard line, you're on the air. Hello.
 
 [01:58:03] Caller 6 (Les):  
 Yeah, hi Art. My name is Les, and I'm calling from Salt Lake City, Utah.
@@ -1808,10 +1808,10 @@ Okay. All right. Is that an older one?
 Yes.
 
 [01:58:27] Caller 6 (Les):  
-Okay. now what did you play at the bottom of this hour? Was that also Cusco?
+Okay. Now what did you play at the bottom of this hour? Was that also Cusco?
 
 [01:58:32] Art Bell:  
-Ah, yeah, that that was. I'm sure you're referring to this thing, right?
+Ah, yeah, that was. I'm sure you're referring to this thing, right?
 
 [01:58:37] Caller 6 (Les):  
 No, I was talking. I was talking about the one from the hour before that, at the bottom of the hour.
@@ -1823,13 +1823,10 @@ Now you're talking about the hour before that.
 Yeah, it sounds like. I think it was like from one of those classic rock groups.
 
 [01:58:49] Art Bell:  
-Sing it to me. It
+Sing it to me.
 
 [01:58:50] Caller 6 (Les):  
-It it has the, it kind of sounds like water dripping.
-
-[01:58:53] Unknown Speaker 11:  
-Do do do do do do.
+It has the, it kind of sounds like water dripping. Do do do do do do.
 
 [01:58:54] Art Bell:  
 Oh, sure. That's Pink Floyd.
@@ -1898,13 +1895,13 @@ And helped himself to the Northeast. I know, and you got these idiots in Utah. I
 Well, you're not demonstrating how brilliantly environmentalist he is. You're demonstrating how brilliantly political he is. In other words, he doesn't give a rat's behind about the people of Utah. What he cares about is votes from California.
 
 [02:00:40] Caller 7 (Charlie):  
-Well, I think it's a little bit of both. I think it's a little bit of both. I think Al Gore is more of an environmentalist than Clinton, and I think it shows you that Howard does have Clinton's ear. But I think the interesting thing, you know, here's a complaint that a lot of people have about the way American politics works in the Electoral College. Very small states like Utah that only have five electoral votes or six or whatever it is, basically have no voice.
+Well, I think it's a little bit of both. I think it's a little bit of both. I think Al Gore is more of an environmentalist than Clinton, and I think it shows you that Al Gore does have Clinton's ear. But I think the interesting thing, you know, here's a complaint that a lot of people have about the way American politics works in the Electoral College. Very small states like Utah that only have five electoral votes or six or whatever it is, basically have no voice.
 
 [02:01:04] Art Bell:  
 I know. I live in a state like that. Remember Nevada. Remember the screw Nevada bill. This is simply the screw Utah signature.
 
 [02:01:11] Caller 7 (Charlie):  
-Ah, so well, the thing, the thing of it is, is that that's a negative to our system. So you know, these people who are crying for the end of the Electoral College, that is a major, that is a major thorn right there. Unfortunately, we're going to be stuck with this old worn-out thing until until we have another election where somebody gets the majority of the popular vote and loses in the electoral college.
+Ah, so well, the thing, the thing of it is, is that that's a negative to our system. So you know, these people who are crying for the end of the Electoral College, that is a major, that is a major thorn right there. Unfortunately, we're going to be stuck with this old worn-out thing until we have another election where somebody gets the majority of the popular vote and loses in the electoral college.
 
 [02:01:32] Art Bell:  
 I thought you were talking about the president there.
@@ -1919,10 +1916,10 @@ You know what? I really wish that I thought President Clinton did that for envir
 Well, you know, this is why I love Clinton Gore. Clinton is a political animal, a ruthless political animal.
 
 [02:02:05] Art Bell:  
-Yes, he is. Gore,
+Yes, he is.
 
 [02:02:06] Caller 7 (Charlie):  
-On the other hand, is a true is a true liberal environmentalist.
+Gore, on the other hand, is a true liberal environmentalist.
 
 [02:02:10] Art Bell:  
 Yes, he is.
@@ -1934,28 +1931,16 @@ And they are a terrific team.
 I actually, Charlie, I actually agree with you, but Mr. Clinton's decision to do what he did in Utah didn't have a damn thing to do with anything whispered in his ear by Al Gore. It had to do with raw politics. Here are the votes. I can get them if I do this, and I can do this with my signature. So let me do it. I doubt he even talked to Al Gore about it.
 
 [02:02:34] Caller 7 (Charlie):  
-You know what? I don't have it. Is this the thing? A problem that I have with you, conservatives? You know what? You're probably 100 percent right, and basically, I could care less about it. Bill Clinton understands that winning re-election is the bottom line, and and as far as I'm concerned, if that if that helps in this end, as far as helping us liberals, that's fine. Because I'll tell you what, he's been very ruthless on the other end. He signed that welfare bill, and he signed a lot of conservative things, also that that made us unhappy on this end. So
+You know what? I don't have it. Is this the thing? A problem that I have with you, conservatives? You know what? You're probably 100% right, and basically, I could care less about it. Bill Clinton understands that winning re-election is the bottom line, and as far as I'm concerned, if that helps in this end, as far as helping us liberals, that's fine. Because I'll tell you what, he's been very ruthless on the other end. He signed that welfare bill, and he signed a lot of conservative things, also that made us unhappy on this end. So
 
 [02:03:04] Art Bell:  
-Well, I
-
-[02:03:05] Caller 7 (Charlie):  
-Hope somebody
-
-[02:03:05] Art Bell:  
-I hope somebody's taping you and they'll come and play you in reverse.
+Well, I hope somebody's taping you and they'll come and play you in reverse.
 
 [02:03:09] Caller 7 (Charlie):  
-Well, well, I I think it's good to have an intelligent because this is one thing I'll give you Republicans credit for. The last twenty years, you guys have had the best politicians. Along finally, we get a a Democrat that happens to be a decent politician, and that's a it's a major major relief. Because I'll tell you what, we've had our Dukakis's, our Mondales, and they've been nice.
+Well, well, I think it's good to have an intelligent because this is one thing I'll give you Republicans credit for. The last 20 years, you guys have had the best politicians along. Finally, we get a Democrat that happens to be a decent politician, and that's a it's a major, major relief. Because I'll tell you what, we've had our Dukakis's, our Mondales, and they've been nice.
 
 [02:03:32] Art Bell:  
-That's like
-
-[02:03:33] Caller 7 (Charlie):  
-Saying
-
-[02:03:33] Art Bell:  
-When you're talking about a decent politician, those words just don't. It's like saying a decent second story man.
+That's like saying, when you're talking about a decent politician, those words just don't. It's like saying a decent second-story man.
 
 [02:03:40] Caller 7 (Charlie):  
 Well, it's a you know it's a sad story because the bottom line is that to be a politician, unfortunately, you have to have some ruthlessness to your nature, and a lot of guys who happen to be like Jimmy Carter is a terrific guy, nice guy, but he's soft-hearted as hell. Same thing true with Bob Dole. And to be a good politician, it's unfortunate, but you do have to be somewhat ruthless.
@@ -1966,37 +1951,37 @@ Well, the difference is though, Charles, if you look for example at Ronald Reaga
 [02:05:26] Art Bell:  
 Back to the lines, wildcard line. You're on the air. Good morning.
 
-[02:05:33] Caller 8:  
+[02:05:33] Caller 8 (George):  
 Hi, Eric.
 
 [02:05:34] Art Bell:  
 Yes, sir.
 
-[02:05:34] Caller 8:  
-Mr. George, you're up here in Edmonton, Alberta, Canada again.
+[02:05:34] Caller 8 (George):  
+This is George here, up here in Edmonton, Alberta, Canada again here.
 
 [02:05:37] Art Bell:  
-Here,
+CHED.
 
-[02:05:38] Caller 8:  
-C A G D. Yeah, but the problem is, is they don't carry you until I think it's two o'clock your time.
+[02:05:38] Caller 8 (George):  
+Yeah, but the problem is, is they don't carry you until I think it's two o'clock your time.
 
 [02:05:44] Art Bell:  
 That is correct.
 
-[02:05:45] Caller 8:  
+[02:05:45] Caller 8 (George):  
 Three hours of your show I missed. I didn't get to hear that gentleman talking about reverse speech.
 
 [02:05:50] Art Bell:  
-I know, and it was an absolutely awesome, awesome program. Now that maybe they carry more of it on the weekend, we'll have to find out. In the meantime, it was such an unusual, interesting interview that maybe I'll figure a way to carry it one of these nights later in the show, so you can. In the meantime, you guys call C H E D if you want to hear more of the program.
+I know, and it was an absolutely awesome, awesome program. Now that maybe they carry more of it on the weekend, we'll have to find out. In the meantime, it was such an unusual, interesting interview that maybe I'll figure a way to carry it one of these nights later in the show, so you can. In the meantime, you guys call CHED if you want to hear more of the program.
 
-[02:06:13] Caller 8:  
+[02:06:13] Caller 8 (George):  
 Yeah. Hey, could I ask you one question?
 
 [02:06:15] Art Bell:  
 Sure.
 
-[02:06:15] Caller 8:  
+[02:06:15] Caller 8 (George):  
 I'm just curious to know what came out when that baby said, "What's that?" To about the video recorder there.
 
 [02:06:23] Art Bell:  
@@ -2821,7 +2806,7 @@ Yes, he did. Well, sometimes it is in metaphors. Sometimes it's quite clear, and
 [02:52:02] Caller 19 (Jane):  
 Yeah, that'd be fun.
 
-[02:52:03] Unknown Speaker 12:  
+[02:52:03] Unknown Speaker 11:  
 Okay,
 
 [02:52:04] Caller 19 (Jane):  
