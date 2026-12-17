@@ -8,7 +8,7 @@ From the high desert and the great American Southwest, I bid you all good evenin
 
 It is of particular interest to me, covering something we covered last night. This incredible new antenna that I put up. This is the mother of all antennas. It's a you know big giant thousand foot loop times two, with one being at seventy feet and one being at sixty three feet, and a circumference of one thousand feet. Is a really big antenna with unusual properties, producing about four hundred volts right now. Mysteriously. Or maybe not. Maybe there is an answer to this. And in fact, in a moment, I'll go into that. If I don't do this, I'm liable to forget it. So let's take the initial break here, shall we? And then I'll launch. 
 
-There are photographs on the coastcoastam. dot com website of the antenna that I was telling you about. Very exciting. Got it up just yesterday, actually. Let's see. Was it yesterday? Yes. No. The day before, actually. The night before, in the dark. It was pretty incredible. Anyway, I got a million emails about this. Thank you all very much. Here's one from Ken, W6MRN. He's a ham. Hi Art, I've been keeping tabs on your signal strength here in Tujunga. After the second added loop, due to the current instability of the ionosphere, due to the barrage of CMEs, that's from the sun, right, folks? Coronal mass ejections. It's difficult to gauge at this point because of that, but my first impression is that the signal is more consistent. In other words, less frequent QSB dips. It's now at plus 30 to 35, and he goes on and on about my signal. Thank you very much. He says, with regard to your antenna, I suspect that you have discovered the very same thing that others have observed. Shall we probe the secrets? In quotes, the secrets of our early protege, the one and only Nikola Tesla. Of late, we've had very high levels of interplanetary magnetic field values. Could this be the cutting of the magnetic lines of force flowing in and out of the planet? We know that very high levels of magnetic disturbances from the sun cause disruptions. In other words, popping of circuit breakers of high-voltage inner city long-distance transmission lines from time to time, and so forth. Yes, indeed. Can I think it's entirely possible that we should be looking toward Nikola Tesla and what he was doing in answer to what I'm experiencing, I don't know yet. Maybe not. Maybe there's some very conventional explanation for the voltage that ought not be there. Certainly, a lot more research about it is in order, especially now with the addition of this second wire and the additional voltage. It's crazy. We're further away from any induction from the power line, so I don't know. It's a mystery. 
+There are photographs on the `coasttocoastam.com` website of the antenna that I was telling you about. Very exciting. Got it up just yesterday, actually. Let's see. Was it yesterday? Yes. No. The day before, actually. The night before, in the dark. It was pretty incredible. Anyway, I got a million emails about this. Thank you all very much. Here's one from Ken, W6MRN. He's a ham. Hi Art, I've been keeping tabs on your signal strength here in Tujunga. After the second added loop, due to the current instability of the ionosphere, due to the barrage of CMEs, that's from the sun, right, folks? Coronal mass ejections. It's difficult to gauge at this point because of that, but my first impression is that the signal is more consistent. In other words, less frequent QSB dips. It's now at plus 30 to 35, and he goes on and on about my signal. Thank you very much. He says, with regard to your antenna, I suspect that you have discovered the very same thing that others have observed. Shall we probe the secrets? In quotes, the secrets of our early protege, the one and only Nikola Tesla. Of late, we've had very high levels of interplanetary magnetic field values. Could this be the cutting of the magnetic lines of force flowing in and out of the planet? We know that very high levels of magnetic disturbances from the sun cause disruptions. In other words, popping of circuit breakers of high-voltage inner city long-distance transmission lines from time to time, and so forth. Yes, indeed. Can I think it's entirely possible that we should be looking toward Nikola Tesla and what he was doing in answer to what I'm experiencing, I don't know yet. Maybe not. Maybe there's some very conventional explanation for the voltage that ought not be there. Certainly, a lot more research about it is in order, especially now with the addition of this second wire and the additional voltage. It's crazy. We're further away from any induction from the power line, so I don't know. It's a mystery. 
 
 And then there's also WB6OHK, another ham, says he knows the area and says there's an iron mountain south of me. That's important about here that occasionally shoots lightning bolts. He says in the ionosphere in March of 1955, two of us spent a month based in Pahrump prospecting for uranium. We had a Super Cub and a Jeep. Stayed at a retired prospector's home on the countryside, southwest of the only store there at the time. As true, there used to be one here. It had a dirt road, and we staked down high ropes for the cub and parked it next to the miner's home. His name was Rusty. He taught us how to use dynamite. We had an airborne simulator and another handheld too. We traveled all over the Pahrump Valley. When we took the jeep or the airplane to Las Vegas, we noticed one particular mountain shoots bolts up into the sky over 15 times. We saw it 15 times. Have you noticed it? No. I sent an email to NASA when the shuttle went down, telling them about the mountain that could have been the bolt through it. Viewers in Eastern California reported a blue streak from the shuttle as it passed over the mountain at this time. That's true. They did. I'm not certain it was this, but he says anyway. This iron mountain is the source of a tremendous electrical field, and your antenna, by the way, is at the northern side of that electrical field. The bigger antenna, the more voltage you'll pick up. Yes, well, obviously. 
 
@@ -505,7 +505,13 @@ Not specifically, but I can picture it occurring.
 And I'm wondering if that's the reason. You know, we were ordered off the moon according to a Robert O. Dean report on George Noory.
 
 [00:41:07] Art Bell:  
-Uh huh. You mean when Robert O. Dean was on with George? Yes. Robert said we were ordered off the moon.
+Uh huh. You mean when Robert O. Dean was on with George?
+
+[00:41:10] Caller 6 (Charlie):  
+Yes.
+
+[00:41:11] Art Bell:  
+Robert said we were ordered off the moon.
 
 [00:41:13] Caller 6 (Charlie):  
 That's right. Okay,
@@ -1282,11 +1288,8 @@ Well, the future's brighter already. So you're saying that human beings begin to
 [01:29:18] Caller 15 (Cross):  
 That is correct.
 
-[01:29:20] Art Bell:  
-And
-
 [01:29:20] Caller 15 (Cross):  
-I believe, from my understanding of the experience and visually seeing what was going on, it's all brought about by, in a sense, a higher being from somewhere. I don't know if it's a religious entity or if it's a spiritual entity or if it's a outer space type entity or whatnot. But something comes to Earth and has touched these individuals in the future, and it has taught them the old age capabilities, I guess, in the sense that all humans have, and how to reuse them that they haven't used in a long time. And at the point in 2045, it's almost already has been for good five six years, so it's almost evolved to a point where it's natural occurrence, and that's why the technology is washed away and the lack of need for the modern day need of communication.
+And I believe, from my understanding of the experience and visually seeing what was going on, it's all brought about by, in a sense, a higher being from somewhere. I don't know if it's a religious entity or if it's a spiritual entity or if it's a outer space type entity or whatnot. But something comes to Earth and has touched these individuals in the future, and it has taught them the old age capabilities, I guess, in the sense that all humans have, and how to reuse them that they haven't used in a long time. And at the point in 2045, it's almost already has been for good five six years, so it's almost evolved to a point where it's natural occurrence, and that's why the technology is washed away and the lack of need for the modern day need of communication.
 
 [01:30:13] Art Bell:  
 There goes the Nasdaq again. Ah, well, interesting. And so then you saw people walking around serenely in a state of contemplative communication with each other, and it was a totally different world than we have today. But you're not quite sure what got us there, whether it was alien intervention, God's hand coming down and changing everything, or evolution, or just what, huh?
@@ -1319,10 +1322,10 @@ Oh, I certainly do.
 Because well, I know you and Ramona are really animal lovers and all that, but
 
 [01:31:43] Art Bell:  
-Well, no, it's obvious. I mean, cats see shadow beings or whatever they are. Cats see them. There's no question about it. Cats see them.
+Well, no, it's obvious. I mean, cats see shadow beings or whatever they are. Cats see them. There's no question about it.
 
 [01:31:52] Caller 16 (Barbara):  
-You know, because I work at a horse ranch, and we've got a tree farm that's adjacent to us, and you know, for I kept catching these glimpses of things out of the corner of my eye, and I thought, whatever, I've been in this desert sun too long, and you know, I just blew it off.
+Cats see them. You know, because I work at a horse ranch, and we've got a tree farm that's adjacent to us, and you know, for I kept catching these glimpses of things out of the corner of my eye, and I thought, whatever, I've been in this desert sun too long, and you know, I just blew it off.
 
 [01:32:09] Art Bell:  
 Well, there is that possibility, Barbara.
@@ -2453,7 +2456,7 @@ Well, it was the government for a while there,
 Or at least you could take that point of view. It certainly seems that way. That it's a controlling. It's a very large controlling force when you control behavior.
 
 [02:26:15] Caller 25:  
-All right. Well, that's all I had. But I'm just going to keep tuning in. I just wanted to throw out the whole theory of that idea. And I thank you for.
+All right. Well, that's all I had. But I'm just going to keep tuning in. I just wanted to throw out the whole theory of that idea. And I thank you for having me.
 
 [02:26:24] Art Bell:  
 So, you think the Nephilim?
