@@ -327,10 +327,10 @@ Or digital. Oh, congratulations! You finally made the jump, huh?
 Well, only because I can't find a good micro cassette.
 
 [00:41:25] Art Bell:  
-I see. Well, there was a big. I know there was a big debate between yourself and Brendan about the advocacy of using digital recording, but it appears as though digital recording works just fine.
+I see. Well, there was a big. I know there was a big debate between yourself and Brendan about the advocacy of using digital recording, but it appears as though digital recording works just fine, number one.
 
 [00:41:40] Barbara McBeath:  
-Number one, work, and it's very clear. It's a lot clearer than the tapes.
+It does work, and it's very clear. It's a lot clearer than the tapes.
 
 [00:41:48] Art Bell:  
 Of course, yeah. The noise floor is virtually non-existent with digital as compared to tape, and so you're always having to sort of dig it out of the tape noise because it is so low. But with digital, thank God, we eliminate a lot of the noise, and so what we hear is quite a bit clearer. And we've been doing this through the years since you began with tape. Now, another important thing for the audience to know is that you don't make money doing this, right?
@@ -1457,7 +1457,7 @@ Okay, on this one, you're going to hear Brendan say, "Okay, this is our second r
 Great. Here we go.
 
 [02:03:03] Brendan Cook (recording):  
-Okay, this is our second recording from. We are now getting ready to leave.
+Okay, this is our second recording from the building. We are now getting ready to leave.
 
 [02:03:11] Unknown Speaker 9 (recording):  
 It's dead. It's dead. It's dead.
@@ -1466,7 +1466,7 @@ It's dead. It's dead. It's dead.
 It's dead. I think it's saying it's dead. One more time.
 
 [02:03:25] Brendan Cook (recording):  
-Okay, this is our second recording from. We are now getting ready to leave.
+Okay, this is our second recording from the building. We are now getting ready to leave.
 
 [02:03:33] Unknown Speaker 9 (recording):  
 It's dead.
