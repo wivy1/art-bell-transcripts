@@ -29,13 +29,13 @@ Awesome, me too. And awesome.
 And he says, "Well, you know those effects aren't even finished."
 
 [00:05:24] Art Bell:  
-Yeah, I gasped. I, you know, we watched the trailer. My wife and I.
+Yeah, I gasped. I, you know, we watched the trailer. My wife and I, wow.
 
 [00:05:28] Whitley Strieber:  
-Wow. Everybody in the theater gasped. It's pretty good.
+Everybody in the theater gasped.
 
 [00:05:30] Art Bell:  
-Yeah.
+It's pretty good, yeah.
 
 [00:05:31] Whitley Strieber:  
 Yeah. And, you know, I wrote the novelization of it.
