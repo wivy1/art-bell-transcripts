@@ -871,11 +871,8 @@ They had kind of acted like we were crazy.
 [01:00:17] Art Bell:  
 Really? Now, now isn't that interesting?
 
-[01:00:19] Unknown Speaker 1:  
-Right.
-
-[01:00:20] Monica Watson:  
-And so they were they were kind of trying to tone us tone us down maybe and and and then again like you know as my mom had mentioned referred us given us Peter's number at that at that point but but yeah like my mom had said if no one else can come up with anything a better explanation you can't help but but I guess wonder what what else it could have been because it was it was enormous it was awesome it was just phenomenal I mean, you're just nothing like I had ever seen. So
+[01:00:19] Monica Watson:  
+Right. And so they were they were kind of trying to tone us tone us down maybe and and and then again like you know as my mom had mentioned referred us given us Peter's number at that at that point but but yeah like my mom had said if no one else can come up with anything a better explanation you can't help but but I guess wonder what what else it could have been because it was it was enormous it was awesome it was just phenomenal I mean, you're just nothing like I had ever seen. So
 
 [01:00:49] Art Bell:  
 You too think you saw a spaceship?
@@ -895,7 +892,7 @@ Oh, I see. Something we had done that would, and the major announcement would be
 [01:01:09] Sue Watson:  
 Right,
 
-[01:01:10] Unknown Speaker 2:  
+[01:01:10] Unknown Speaker 1:  
 Right.
 
 [01:01:10] Art Bell:  
@@ -952,7 +949,7 @@ All right.
 [01:04:26] Stacey Rhodes:  
 It's about midway, and I have my daughter in the back seat, passenger side, and her friend was in the. Or my daughter was driver's seat, and my her friend was passenger seat, and I was rear middle.
 
-[01:04:40] Unknown Speaker 3:  
+[01:04:40] Unknown Speaker 2:  
 Right.
 
 [01:04:40] Stacey Rhodes:  
@@ -1300,7 +1297,7 @@ Once again, Doctor Lynne Kitei, and Doctor, it's always fascinating to know what
 [01:32:18] Lynne Kitei:  
 Well, there's so much more to the story than March 13th. Actually, two months before the mass sighting, the lights came back, and of course, the two years in between, I did wonder what this advanced technology was. If I would ever find out what we saw, what was all about.
 
-[01:32:33] Unknown Speaker 4:  
+[01:32:33] Unknown Speaker 3:  
 Right.
 
 [01:32:33] Lynne Kitei:  
@@ -1648,7 +1645,7 @@ May I just interrupt briefly to ask Peter? Can you confirm that chase aircraft w
 [01:59:22] Peter Davenport:  
 Yeah, isn't that an interesting aspect of all of this?
 
-[01:59:25] Unknown Speaker 5:  
+[01:59:25] Unknown Speaker 4:  
 Well,
 
 [01:59:26] Art Bell:  
@@ -1878,7 +1875,7 @@ Yes,
 [02:21:14] Peter Davenport:  
 It's a local homicide or yes accidental death of some variety. Don't know that foul play was involved, but the mutilation suggests almost certainly there was, and it would not have fallen under federal jurisdiction. There was no kidnapping across a state line, etc. Now it gets even more interesting, Art. It is asserted that the some two hundred members of that search party, which had who had just scoured the mountain top. By the way, the body was found very close to Mr. Sees' house, only about one or two hundred meters from the house he had left at five o'clock that Sunday morning. Oh, well, the interesting thing is, it is asserted by people with whom I've corresponded, who allege to have been members of that search party, that all of the members of the search party were ordered to go to a local fire station, where they were told that under no circumstance would they talk about this case or that search.
 
-[02:22:24] Unknown Speaker 4:  
+[02:22:24] Unknown Speaker 3:  
 Huh?
 
 [02:22:25] Peter Davenport:  
