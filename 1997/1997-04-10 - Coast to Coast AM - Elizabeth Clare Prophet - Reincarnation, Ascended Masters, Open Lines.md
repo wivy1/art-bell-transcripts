@@ -1415,10 +1415,10 @@ But you, so you say that scripture is untrue then, right?
 I wouldn't say that it is untrue. I think you and I have differing understandings of that scripture.
 
 [01:56:32] Caller 13:  
-Okay then. Okay, thanks. Anyways,
+Okay then. Okay, thanks. Anyways, bye.
 
 [01:56:34] Art Bell:  
-Bye. Well, thank you. Now that struck me as somebody who didn't really want to listen. His his mind was already made up, and he was just going to try to suggest that you don't properly understand it, Elizabeth. It has been a very rare opportunity, and you have surprised me, and I suspect you've surprised many others. I want to give you a chance, real quickly. If you would tell us again where you're going to be in the near future and when?
+Well, thank you. Now that struck me as somebody who didn't really want to listen. His his mind was already made up, and he was just going to try to suggest that you don't properly understand it, Elizabeth. It has been a very rare opportunity, and you have surprised me, and I suspect you've surprised many others. I want to give you a chance, real quickly. If you would tell us again where you're going to be in the near future and when?
 
 [01:57:03] Elizabeth Clare Prophet:  
 Okay, let me tell you right now.
