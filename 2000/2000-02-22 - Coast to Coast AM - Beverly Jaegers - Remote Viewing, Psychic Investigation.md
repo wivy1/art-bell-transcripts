@@ -2117,7 +2117,7 @@ I guess we could put it another way. How bad will the environmental degradation 
 [01:53:52] Caller 8 (Donald):  
 Yeah,
 
-[01:53:53] Unknown Speaker 4:  
+[01:53:53] Caller 8 (Donald):  
 That's not hard to answer.
 
 [01:53:54] Art Bell:  
@@ -2429,7 +2429,7 @@ Oh yeah, and I know in in a few years he probably would cut our taxes, but
 [02:10:11] Art Bell:  
 No, he means it. I I mean he's talking about restructuring the whole damn tax thing, and that's exactly what
 
-[02:10:17] Unknown Speaker 5:  
+[02:10:17] Unknown Speaker 4:  
 He.
 
 [02:10:17] Caller 12:  
@@ -2603,7 +2603,7 @@ I don't think crazy. I don't. Do you? I I guess the question that I have is: Is 
 [02:15:05] Art Bell:  
 Yes, sir. I think there is. I'll tell you what you do. You listen tomorrow night. Tonight, actually. Is it real? Yes, it is. In other words, are ghosts real? Yes, they are. They sure are. And if you'll listen tomorrow night, you'll. By the time it's over, you won't have any doubts. It's a really, really important topic. On top of being really scary to listen to, and some people like it just for that part alone. And it's scary. It's. It's a proof. if you listen carefully, that we exist beyond the physical, and that's why I do those programs. I think that's why they're so popular. I don't know. It seems such a universal thing that people like you experience things like that associated with death. That so many times we get stories of people who have just passed giving signals. I know, I know. You can argue sometimes, or you can try that. Well, it's just the human mind grieving. But what did the man who was just on the line have to grieve about that night? Or is he just connecting an event and a weird feeling with something that occurred the next day, creating his own sort of coincidence. I don't know, but I definitely lean toward the side that what you're going to hear tomorrow night, and you've heard on other shows like it, is simply as real in its own way as the life that we lead consciously right now. Does that make sense? It does to me. A half-hour break. We will be right back.
 
-[02:17:14] Unknown Speaker 6:  
+[02:17:14] Unknown Speaker 5:  
 As the old saying goes, don't touch that dial.
 
 [02:18:24] Ross Mitchell:  
