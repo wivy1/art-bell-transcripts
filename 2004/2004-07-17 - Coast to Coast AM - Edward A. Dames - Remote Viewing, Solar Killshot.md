@@ -71,7 +71,7 @@ Well, actually, sir, what they're saying is that the entire field is about to re
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:20] Art Bell:  
-It is, and oh, I forgot to mention on the website tonight, `coasttocoastam.com`. Well, last week during one of my breaks, I snuck in with a camera and took a photograph of all four of our cats together. Now I've cropped that so you can see them quite well, and there's a higher res picture of it up on the website right now. I've never obtained a shot of all four of our cats together-not the feral one, not Comet-and so that you might know which of these furry things is which, we actually a friend of mine labeled them: Abby, Comet, Shadow, and Yeti, and they're labeled, and so now you'll know exactly which is which. And I thank Ben Gardner, friend of mine, for labeling them. And it's entitled the Bell Board of Directors. And I'll tell you, that is not far from a true statement because when you have cats in the house, well, from a cat's point of view, those that were worshipped by the Egyptians, they run you. You don't run them. It is their house, not yours. And so, perhaps then aptly titled the Bell Board, the Board of Directors. And yes, I caught them by surprise. You can see it in their little shiny eyes. And so, where shall we begin? How about here tonight, east of the Rockies? You are on the air. Hello.
+It is, and oh, I forgot to mention on the website tonight, `coasttocoastam.com`. Well, last week during one of my breaks, I snuck in with a camera and took a photograph of all four of our cats together. Now I've cropped that so you can see them quite well, and there's a higher res picture of it up on the website right now. I've never obtained a shot of all four of our cats together-not the feral one, not Comet-and so that you might know which of these furry things is which, we actually a friend of mine labeled them: Abby, Comet, Shadow, and Yeti, and they're labeled, and so now you'll know exactly which is which. And I thank Ben Gardner, a friend of mine, for labeling them. And it's entitled the Bell Board of Directors. And I'll tell you, that is not far from a true statement because when you have cats in the house, well, from a cat's point of view, those that were worshipped by the Egyptians, they run you. You don't run them. It is their house, not yours. And so, perhaps then aptly titled the Bell Board, the Board of Directors. And yes, I caught them by surprise. You can see it in their little shiny eyes. And so, where shall we begin? How about here tonight, east of the Rockies? You are on the air. Hello.
 
 [00:24:56] Caller 2:  
 Hello.
@@ -452,7 +452,7 @@ I trained. I gave Sir Ben Kingsley a crash course for the movie, Art.
 Really?
 
 [00:48:33] Edward A. Dames:  
-Yeah, and that was great fun. And I coached Aaron Eckhart, and this will be his first starring role, his real first starring role. The Core was kind of a starring role, but this one puts him toe-to-toe with Sir Ben.
+Yeah, and that was great fun. And I coached Aaron Eckhart, and this will be his first starring role, or his real first starring role. The Core was kind of a starring role, but this one puts him toe-to-toe with Sir Ben.
 
 [00:48:48] Art Bell:  
 I like The Core, by the way. That was a good movie.
@@ -791,7 +791,7 @@ Understood.
 And there, I would say that half of them are probably better than me.
 
 [01:11:41] Art Bell:  
-And does that talent that allows one to remote view actually have to do with one's allow a little license here psychic quotient a psychic IQ?
+And does that talent that allows one to remote view actually have to do with one's allow a little license here, a psychic quotient, a psychic IQ?
 
 [01:11:56] Edward A. Dames:  
 It does to some extent. In my case, I would call myself my psychic IQ, my psychic antenna, is about average, right there at the average mark. So I had to work much harder and much more to make up for that innate lack. My birthright didn't allow me to be really psychic. So I had to work harder to be an all-star.
@@ -854,7 +854,7 @@ I, with, beyond doubt, beyond any doubt that I or my colleagues have,
 Yes. Okay. The crop circles are the crop circles. The doings of those same beings are they the doings of UFOs? How do? What are crop circles?
 
 [01:16:06] Edward A. Dames:  
-That they are produced by an alien agency for all intents and purposes. Ones that we've talked about on your show for the last seven and a half years. They are produced by an other than human agency.
+That they are produced by an alien agency for all intents and purposes, the ones that we've talked about on your show for the last seven and a half years. They are produced by an other than human agency.
 
 [01:16:22] Art Bell:  
 All right.
@@ -1013,7 +1013,7 @@ There was once a motion picture that used this music as its opening theme. I won
 I am.
 
 [01:29:03] Art Bell:  
-Okay, good. I think, and I hope this one will be better. We live in this. I said it earlier. We live in an era where it's like we've taken a step forward. Everybody's got a cell phone, an easy-to-use phone, and now we broke up the phone company. We've all got little plastic pieces of things made in China somewhere.
+Okay, good. I think, and I hope this one will be better. We live in this. I said it earlier, Ed. We live in an era where it's like we've taken a step forward. Everybody's got a cell phone, an easy-to-use phone, and now we broke up the phone company. We've all got little plastic pieces of things made in China somewhere.
 
 [01:29:20] Edward A. Dames:  
 Yep, they're all made in China.
@@ -1250,7 +1250,7 @@ I think what happens is that the Earth actually undergoes the way we've outlined
 All right. Well, the implication of this Ed would be that those who are watching over us or watching us, those in the UFOs, if you will, are actually benign and in the end helpful. But if they're really out there and they really have all this incredible ability and they're warning us with these subtle and they are kind of subtle. I mean, why not say stand here not to get roasted, but instead there are these beautiful designs. So why not prevent this roasting in the first place? If do they have that kind of power, or they don't?
 
 [01:52:41] Edward A. Dames:  
-I think they're working within this the idea of a prime directive, where they can't interfere, but they can pose they can in terms of carrot and stick they can propose carrots in the form of a conundrum, a puzzle to be solved. That's why I think these consciousness tools, the ones I'm talking about here, and our in our era, remote viewing, are really an evolutionary step because we can see the meanings of things that one might think is alien. We don't associate crop circles with anything other than aesthetics or nonsense, because they're not utilitarian. We can't do anything with them.
+I think they're working within this the idea of a prime directive, where they can't interfere, but they can pose they can in terms of carrot and stick they can propose carrots in the form of a conundrum, a puzzle to be solved. That's why I think these consciousness tools, the ones that I'm talking about here, and our in our era, remote viewing, are really an evolutionary step because we can see the meanings of things that one might think is alien. We don't associate crop circles with anything other than aesthetics or nonsense, because they're not utilitarian. We can't do anything with them.
 
 [01:53:23] Art Bell:  
 That's right.
@@ -1913,7 +1913,7 @@ How many people with psychic ability, have intentionally sought you out to apply
 Hundreds, hundreds, but I've only accepted into professional programs less than, say, 30, because many psychics have really big egos that they cannot set aside. I have a big ego, but I know how to set it aside. When my pen hits the paper and I go into this very alert remote viewing state, I can strap the ego back on when I'm done. But psychics sometimes they've been told how good they are so much they sometimes can't get shucked off that ego when they start the session, and no matter how many times you bang them about the head and shoulders, they still think they're right, and what-that's the problem. They're thinking, and we are not allowed to think during a session in remote viewing.
 
 [02:36:53] Art Bell:  
-I don't-I don't get a lot of emails saying, "You know, Ed ought to get some self-assurance, a little ego." You know, I don't get a lot of those.
+I don't-I don't get a lot of emails saying, "Gee, you know, Ed ought to get some self-assurance, a little ego." You know, I don't get a lot of those.
 
 [02:37:00] Edward A. Dames:  
 Right. It's-it's both arrogance and confidence, but all of that is still ego, and it has to be out the door when you do a session.
