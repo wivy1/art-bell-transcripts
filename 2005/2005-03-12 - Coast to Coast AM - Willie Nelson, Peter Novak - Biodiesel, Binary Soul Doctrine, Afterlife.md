@@ -64,7 +64,7 @@ Well, it beats the usual diesel smell because you know it can't be that healthy,
 Plus, Willie, I'm sure it's self perpetuating. As you tool on down the highway, smelling like a French fry, probably 15 cars behind you get hungry.
 
 [00:14:32] Willie Nelson:  
-Well, you know, I told you that story. You know about you know when I was accepting a environmental award in L.A. a few weeks ago, and I was telling that me and my wife have automobiles that are environmentally friendly that runs on biodiesel. And I said the other night I pulled my car in the garage and closed the door, left the motor running, went to sleep, woke up the next morning, I'd gained five pounds. It is that safe.
+Well, you know, I told you that story. You know about you know when I was accepting a environmental award in L.A. a few weeks ago, and I was telling them that me and my wife have automobiles that are environmentally friendly that runs on biodiesel. And I said the other night I pulled my car in the garage and closed the door, left the motor running, went to sleep, woke up the next morning, I'd gained five pounds. It is that safe.
 
 [00:15:04] Art Bell:  
 Other than the five pounds, that's a true story?
@@ -91,7 +91,7 @@ All right. The next obvious question is where can a person? I mean, I'd love to 
 Well, the way to find out is to go to `biodiesel.org`, and they will show you maps around the country where you can get it. I was well after I talked to you earlier today. I was trying to find a spot in your area and where it could you know where you could get it, and what I found with Sparks, Nevada, was the closest thing I could find. But you know, we last night we had a truck come to our hotel and filled up our buses right there at the hotel. We didn't have to go anywhere.
 
 [00:15:59] Art Bell:  
-Oh, be darned! So there are plenty of spots. Anyway, after all, it's an RV. I travel now. Suppose I got to a place where I could fill up with biodiesel, and I had, let's say, half a quarter of a tank or a half a tank left of regular diesel. Could I put the bio right in behind it without?
+I'll be darned! So there are plenty of spots. Anyway, after all, it's an RV. I travel now. Suppose I got to a place where I could fill up with biodiesel, and I had, let's say, half a quarter of a tank or a half a tank left of regular diesel. Could I put the bio right in behind it without?
 
 [00:16:16] Willie Nelson:  
 Yes, you can. Yes, you can. You can put it right on top of it, and any blend will work. And I'm using 100%. A lot of the truckers that run in cold weather like to use a B20, which they say runs better in cold weather, and when we get into cold weather in the winter, we'll probably use a blend also. But right now we're using a hundred percent.
@@ -166,7 +166,7 @@ Ah, you do the same. We'll be listening.
 All right, see you later. Willie Nelson, folks, and biodiesel. He's using it, and you can too. And I'm going to give it a try. I'll find one of these sites, fill up, and French fry my way down the road. As I said, it's self-perpetuating. Everybody's going to get hungry behind you. Something pretty cool stuff from the high desert in the middle of the night. Open lines directly ahead.
 
 [00:22:45] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [00:23:26] Art Bell:  
 Rocking through the nighttime. My guest at the top of the hour is going to be Peter Novak, and the first question listed for Mister Novak is a grabber. It's what makes you think you've discovered the secret of death? What makes you think you've discovered the secret of death? Now that's the way to begin an interview. One of my favorite topics, indeed, is kind of life after death or whether there is even any. That's where we're going tonight. If you'll just stay right there. All right, then let's rock. Open lines is what it shall be. Wildcard line, you're on the air. Hi.
@@ -202,10 +202,10 @@ Those are support arches, supporting a transparent shield, underneath which, in 
 Well, if it's that, then that'll certainly shake up the world, sir.
 
 [00:25:09] Caller 1 (Roger):  
-I don't know what else it could be, sir. If you look closely at it, I'm looking at it print out on paper under a bright light.
+I don't know what else it could be, sir. If you look closely at it, I'm looking at it printed out on paper under a bright light.
 
 [00:25:14] Art Bell:  
-Right. Right. No, it's as interesting a theory as any. Until we actually get to Mars, we're not going to know. Without question, the apparent or seemingly glass type tubes that he's talking about are fascinating, absolutely fascinating. They look not unnatural, right? They look like they've been built, or there's some sort of transportation system, or you know who knows what. They just don't look natural. Hopefully, we'll get there in our lifetimes to find out. East of the Rockies, you're on the air. Hello? Hello?
+Right. Right. No, it's as interesting a theory as any. Until we actually get to Mars, we're not going to know. Without question, the apparent or seemingly glass type tubes that he's talking about are fascinating, absolutely fascinating. They look not natural, right? They look like they've been built, or there's some sort of transportation system, or you know who knows what. They just don't look natural. Hopefully, we'll get there in our lifetimes to find out. East of the Rockies, you're on the air. Hello? Hello?
 
 [00:25:52] Caller 2 (Chris):  
 Hello.
@@ -241,7 +241,7 @@ Thank you very much. You'd be surprised what the private enterprise system can d
 Hi, Art. I fully agree with you. That was a great interview with Willie, and we need to do something about these this evil empire of oil that keeps raising the prices and putting the people down.
 
 [00:27:30] Art Bell:  
-Yeah,
+Yeah.
 
 [00:27:31] Caller 3 (Etzen):  
 I think we should have an energy independence day, and you know, run on soybeans. And do you think there's a conspiracy going on? I'm sure there is, because these oil prices here in Southern California. I live in Los Angeles, and this is Etzen. I'm calling from Los Angeles.
@@ -346,13 +346,19 @@ Right. Agree with that, but you know people seem to think that biodiesel is goin
 Sure, sure.
 
 [00:31:01] Caller 5:  
-So what you lose on the back end, you pick up on the front end on increased cost to produce the fuel
+So what you lose on the back end, you pick up on the front end on increased cost to produce the fuel.
 
 [00:31:09] Art Bell:  
-Until it's produced in mass. And then I guess you know, look, if we do nothing more than help American farmers, and it would help American farmers if you can make it out of soybeans, for goodness' sake. Absolutely. And we wean ourselves off the foreign oil. That's enough for me right there.
+Until it's produced in mass. And then I guess you know, look, if we do nothing more than help American farmers, and it would help American farmers if you can make it out of soybeans, for goodness' sake.
+
+[00:31:21] Caller 5:  
+Absolutely.
+
+[00:31:21] Art Bell:  
+And we wean ourselves off the foreign oil. That's enough for me right there.
 
 [00:31:25] Caller 5:  
-Oh, and I have no problem with that. I agree with that. I just you know want people to understand that from an environmental standpoint, it's not necessarily as clean as you know. It's like burning methanol. You know, methanol helps farmers, no doubt about it. But it's still you have things on the back end of this that you we aren't that most people don't consider when.
+Oh, and I have no problem with that. I agree with that. I just you know want people to understand that from an environmental standpoint, it's not necessarily as clean as you know. It's like burning methanol. You know, methanol helps farmers, no doubt about it. But it's still you have things on the back end of this that you we aren't that most people don't consider when it's done.
 
 [00:31:46] Art Bell:  
 No, well, there is a price. Look, there's a price for everything, and I'm sure that there are some greenhouse-like emissions. So, it's not the I don't think there is any magic, absolute magic key that we can glom onto and begin to use. So, I'm sure there is some price, but again, if we manage to not use foreign oil, thousands, millions of gallons of barrels of it, then that's a good thing, isn't it? If we help American farmers who can grow the fuel, then that's really a good thing, isn't it? And we still have to keep worrying and be concerned about greenhouse gases at the same time. East of the Rockies, you're on the air. Good morning.
@@ -373,7 +379,7 @@ Oh, really?
 Yeah, we're actually working on a campaign right now to get the university to put biodiesel in the buses. But I just wanted to let anyone else know who may be in the university system that this is definitely a good alternative to the diesel that the buses run on now, and something that we as students should definitely work to promote, you know, throughout the university systems as a whole.
 
 [00:33:05] Art Bell:  
-I think so. I couldn't agree more. Thank you very much. It is, yeah, it is, and it's something we can do right now. It's something we can do with no change, and even if you're forced to buy regular diesel at the next stop, for example, you've begun the process. So when you find these locations as are available on that website, where did I put it? `Biodiesel.org` will document the locations for you. Then let's do it now. Let's rock. First-time caller line. You're on the air. Hello.
+I think so. I couldn't agree more. Thank you very much. It is, yeah, it is, and it's something we can do right now. It's something we can do with no change, and even if you're forced to buy regular diesel at the next stop, for example, you've begun the process. So when you find these locations as are available on that website, where did I put it? `biodiesel.org` will document the locations for you. Then let's do it now. Let's rock. First-time caller line. You're on the air. Hello.
 
 [00:33:43] Caller 7 (Larry):  
 Hi, Art. This is Larry again, Florida. The signal on my cell phone died while I was talking to you during the break.
@@ -397,7 +403,7 @@ Yeah, somebody just mentioned that a moment ago, and your cell phone's breaking 
 Right. Yeah, that was me that mentioned it.
 
 [00:34:15] Art Bell:  
-Yes,
+Yes.
 
 [00:34:15] Caller 7 (Larry):  
 I lived in Indiana, and the farmers that were producing the corn for the methanol were beginning to lose their government subsidies because of producing the corn for the methanol.
@@ -646,7 +652,7 @@ A big change too. Yeah. Actually, as an electrical engineer, there are probably 
 Yeah. Apparently, with all this, sir, there's not even a modification that you've got to do. No modification needed. Soybeans, right into the truck. Ah, my. Maybe we'll change the world. Listen, this is Coast to Coast AM. When we get back, Peter Novak. We're going to talk about what happens when you die. I'm Art Bell.
 
 [00:44:58] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint Access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint Access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:38] Art Bell:  
 What is the greatest question in life? What do you think the greatest question in life is? Well, for me, I think there is no question about it. It's whether there's anything after. What is the nature of death? Is it really the end? The worms crawl in. The worms crawl out. The end of consciousness. The big sleep. Nothing on the other side. Or, as thousands have suggested, there is something. They say those who have come back on the other side. It's the biggest question there is for humanity. A former psychological counselor, Peter Novak, walked away from patient care in 1985 to devote himself to the full-time study of death and the afterlife. He has examined and compared the afterlife beliefs of dozens of cultures, old and new. Interviewed hundreds of near-death experiencers, past life regression subjects, psychologists, parapsychologists, theologians, and religious scholars around the world. He spent the last nineteen years studying an ancient religious belief, the binary soul doctrine, which he says provides a scientific explanation for virtually all afterlife phenomena being reported today, as well as the majority of mankind's cultural traditions about the afterlife. Peter has been interviewed on several radio programs, appeared on a number of TV shows, has been a featured speaker at several conferences. In addition, his research has been featured in a number of academic and professional journals as well as magazines. There is no bigger question here to deal with it in a moment. Peter Novak. Over the years, I have interviewed many people who have gone to the door of death. They've been physically dead and they've come back, and I've heard things that have curled my hair. But you know, there's always that seed of doubt. I think all of us wish very strongly, in our hearts, to believe there is something that comes after death. It's a very, very strong desire, maybe the strongest of them all. But there is always that seed of doubt. If you haven't been there and done that, well, there's a seed of doubt. And there cannot be a better way to open up any interview than to ask this first question, Peter. What makes you think you have discovered the secret of death? Ah, that's some question, Peter.
@@ -682,7 +688,7 @@ Near death experience.
 That's right. How's how truly similar are they?
 
 [00:51:34] Peter Novak:  
-Well, they seem to be to follow a basic pattern. They start off with a dark phase, and then they end up with a light phase, and statistically they've shown that majority of people actually report the dark phase more than the light phase. However, the people that
+Well, they seem to be to follow a basic pattern. They start off with a dark phase, and then they end up with a light phase, and statistically they've shown that majority of people actually report the dark phase more than the light phase. However, the people that -
 
 [00:52:00] Art Bell:  
 What do you mean by dark? Did you say dark face or-
@@ -697,7 +703,7 @@ Phase.
 Right.
 
 [00:52:05] Art Bell:  
-So in other words,
+So in other words -
 
 [00:52:06] Peter Novak:  
 You know, in the beginning they will say that you know they rose from their body and then they found themselves in a black void or a black tunnel.
@@ -715,10 +721,10 @@ Out of curiosity, Peter, I once interviewed a young lady named Sarah, who had an
 Well, how many report visits to heaven or hell?
 
 [00:53:16] Art Bell:  
-Yes, or you know, visions of, I guess what could be
+Yes, or you know, visions of, I guess what could be visions of heaven or hell?
 
 [00:53:20] Peter Novak:  
-Visions of heaven or- Actually, it's an interesting distinction. Some people report both. Some people report visions or visits to heaven or visits to hell. Some people will report a visit to heaven and then a vision of hell. They're looking into hell from the outside. How many people do this? How many people have the have? That's what I call the light experience, where they have a period where they encounter a huge area and it's filled with all kinds of forms and structures and meaning and a great deal of memory that they were experiencing, and a great deal of emotion that they were experiencing during this phase. Of all the people that do have the near death experiences, it is less that report this than the people that just report the dark phase. I don't know the exact numbers, but it is less. The majority, the single most commonly reported element of near death experiences is the dark phase, where they're just floating alone.
+Actually, it's an interesting distinction. Some people report both. Some people report visions or visits to heaven or visits to hell. Some people will report a visit to heaven and then a vision of hell. They're looking into hell from the outside. How many people do this? How many people have the have? That's what I call the light experience, where they have a period where they encounter a huge area and it's filled with all kinds of forms and structures and meaning and a great deal of memory that they were experiencing, and a great deal of emotion that they were experiencing during this phase. Of all the people that do have the near death experiences, it is less that report this than the people that just report the dark phase. I don't know the exact numbers, but it is less. The majority, the single most commonly reported element of near death experiences is the dark phase, where they're just floating alone.
 
 [00:54:35] Art Bell:  
 Peter, if we were to do a survey in modern America and ask how many Americans believe there is an existence, a consciousness that is after death, what kind of result do you think we would get?
@@ -736,7 +742,7 @@ And I think that the numbers are high. I think they're in the high 80 percentile
 Well, just because people are becoming perhaps less religious in a structural way, that doesn't mean I don't know. That doesn't mean that.
 
 [00:55:38] Peter Novak:  
-Well, not spiritual, but
+Well, not spiritual, but -
 
 [00:55:39] Art Bell:  
 Yes, that doesn't mean they don't have a different spiritual view, perhaps, but still a spiritual view. Why is it so important in this day and age for people to believe in life after death?
@@ -769,7 +775,7 @@ All right, but I've got a guy I interview, Matthew Alper, and he wrote a book ca
 Well, that's absolutely true. See, that is the other option. Either there is a genuine experience, a genuine survival, a genuine life after death, right? Or, all the stories we hear about it are just people making up stories, and that's why I think my research is so important because it shows that all of these stories are basically saying the same thing. They're all consistent, and you wouldn't have that consistency if people were just randomly making up stories.
 
 [00:58:53] Art Bell:  
-Well, another part of it is a life, a full life review of those Peter who report a life after death experience. How many report a full life review? Kind of a fast, you know, real
+Well, another part of it is a life, a full life review of those Peter who report a life after death experience. How many report a full life review? Kind of a fast, you know, real -
 
 [00:59:08] Peter Novak:  
 Of the people. Well, first of all, the life review actually tends to occur at the very beginning of the light stage, or during the transition between the dark phase and the light phase. I mean, after they're floated in the dark void, and then they go through the tunnel, and then they find themselves in the realm of light. Usually, the life review occurs at the very beginning of that light phase, and I think that it occurs in the majority of the cases of people that report a light phase.
@@ -802,7 +808,7 @@ I think it's certainly possible. I'm certainly, I'm sure that some of them are. 
 I would tend to go along with that, but I suppose somebody might concoct such a story, particularly somebody with a religious background. That's one way to certainly proselytize, isn't it? If you can go up to somebody and say, look, there is a God. There is another side because I've been there and done that. That's a way of imparting and proselytizing your religion. What is this binary soul doctrine that you talk about?
 
 [01:02:20] Peter Novak:  
-Okay. It seems that two, three, four thousand years ago, cultures all over the planet, religions all over the planet, had the same idea about what happened after you die. They believe that people have, people possess while you are alive, two separate souls, and when you die, these two souls would separate from each other, and they would go off and have very, very different kinds of afterlife experiences. Now, the interesting thing about that theory is that a lot of these traditions describe those two souls the same way that modern science now describes the conscious and the unconscious, or the left brain and the right brain. And if you ask yourself, well, what would happen if the conscious and the unconscious actually did survive death, but divided apart in the process? That theory explains virtually everything you can find about different kinds of afterlife phenomena. It explains near-death experiences. It explains ghosts. It explains poltergeists. It explains past life regression. It explains reincarnation and heaven and hell. It explains limbo. I think that it even explains traditions about zombies and vampires.
+Okay. It seems that 2,000, 3,000, 4,000 years ago, cultures all over the planet, religions all over the planet, had the same idea about what happened after you die. They believe that people have, people possess while you are alive, two separate souls, and when you die, these two souls would separate from each other, and they would go off and have very, very different kinds of afterlife experiences. Now, the interesting thing about that theory is that a lot of these traditions describe those two souls the same way that modern science now describes the conscious and the unconscious, or the left brain and the right brain. And if you ask yourself, well, what would happen if the conscious and the unconscious actually did survive death, but divided apart in the process? That theory explains virtually everything you can find about different kinds of afterlife phenomena. It explains near-death experiences. It explains ghosts. It explains poltergeists. It explains past life regression. It explains reincarnation and heaven and hell. It explains limbo. I think that it even explains traditions about zombies and vampires.
 
 [01:03:45] Art Bell:  
 Are you a religious person, Peter? Yourself?
@@ -814,10 +820,10 @@ I think that depends on how you define the term. I guess you'd have to say that 
 Well, the question would be whether you claim any of them as your own.
 
 [01:04:08] Peter Novak:  
-I would have to. I would have to go back about fifteen, sixteen hundred years before I found one that really spoke to my heart.
+I would have to. I would have to go back about 1,500, 1,600 years before I found one that really spoke to my heart.
 
 [01:04:17] Art Bell:  
-Fifteen or sixteen hundred years.
+1,500 or 1,600 years.
 
 [01:04:20] Peter Novak:  
 Yeah.
@@ -826,13 +832,13 @@ Yeah.
 Wow.
 
 [01:04:22] Peter Novak:  
-Yeah, actually, I think that the first two, three hundred years of Christianity had the story pretty much true.
+Yeah, actually, I think that the first 200, 300 years of Christianity had the story pretty much true.
 
 [01:04:32] Art Bell:  
 All right, hold it right there, Peter. We're at the bottom of the hour, so we'll break here and come back with Peter Novak and the secrets of death from the high desert, middle of the night. I'm Art Bell.
 
 [01:06:48] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:07:29] Art Bell:  
 You know, actually, that's something I've always worried about. That one reason for religion might be to keep everybody sort of in control. And Peter said it himself that that's the reason people need to, you know, believe in life after death. Because otherwise, there would be no control. Every day now, we get more stories about people walking into churches with guns and opening fire, or office buildings, or whatever, and then doing themselves at the end. It seems like that might be that kind of people. You know, if you didn't believe there was anything coming after, then what would stop you from doing something like that? Again, you know the whole premise that people need to believe in life after death, so that there's a little bit of control out there. Otherwise, we've got more people marching into churches with guns, doing away with people and then themselves. It worries me because the whole darn premise is just so logical as a reason to have that belief. In other words, control of the masses, Peter. You see, it doesn't help me believe it. It makes me worry because it's a logical premise to keep people in control. You know the big lie, and I'm not saying it's that because we're as bad as anybody in my audience, I want to believe, Peter, but that's a pretty logical premise for people keeping people under control.
@@ -847,13 +853,13 @@ That's why we need to believe.
 We need to believe as far as we need to have something that we can believe in, in order to maintain society, to keep society from self destructing. But the problem is, okay, we're in the modern age, right?
 
 [01:09:30] Art Bell:  
-Yes,
+Yes.
 
 [01:09:31] Peter Novak:  
 And we have all this information and data coming in from every quarter.
 
 [01:09:36] Art Bell:  
-Yes,
+Yes.
 
 [01:09:37] Peter Novak:  
 And you know this is not the way it was a hundred years ago, two hundred years ago, a thousand years ago. And nowadays, things are very different. Nowadays we hear all these different kinds of stories about near death experiences and about past life regression, about this belief from this culture and that belief from that culture, and they all seem to be very different. And because of this, people are having a hard time saying, "Well, you know, why should I believe in anything?" They all seem to be telling me something different. Why should I believe in anything?
@@ -907,7 +913,7 @@ Oh yes.
 These are second person reports of presumably what will be an afterlife experience.
 
 [01:14:37] Art Bell:  
-Well, that's true. I mean, of course, that's true. And there have been regressions into what appear to be prior lives. But the skeptic would say, okay, this is something a fantasy concocted in a living brain that you're hearing about. That I had this prior life and I died in such a way. And now getting back onto your side of things, people seem to be able to make, you know, give details of these prior lives that are then verifiable, and that does. I've got to admit, that's pretty strong stuff. But
+Well, that's true. I mean, of course, that's true. And there have been regressions into what appear to be prior lives. But the skeptic would say, okay, this is something a fantasy concocted in a living brain that you're hearing about. That I had this prior life and I died in such a way. And now getting back onto your side of things, people seem to be able to make, you know, give details of these prior lives that are then verifiable, and that does. I've got to admit, that's pretty strong stuff. But -
 
 [01:15:15] Peter Novak:  
 There are some very, very good reports of verified past life memories. Yes, but what gets me excited is that there is a pattern within all these different sets of reports that it's a consistent pattern that I don't think could happen by chance. It would definitely not happen if these were figments of people's imagination, whether they were deluding themselves, or whether they were intentionally creating these stories, this pattern that is occurring within all the different sets would not be there if they were just being created out of the person's imagination. I think this pattern represents proof that all these different sets are actually looking at legitimate, objective phenomena.
@@ -916,7 +922,7 @@ There are some very, very good reports of verified past life memories. Yes, but 
 Well, do you have any examples of people who have described prior lives, and then the proof has been obtained that they were right, or in some cases wrong, or I mean, how does that work out?
 
 [01:16:22] Peter Novak:  
-Well, actually, you'd want to look at the basically the life work of Ian Stevenson. He's professor at the University of Virginia, and he has devoted his entire life to researching memories of past lives. It's not past life regression; it's spontaneous memories of past lives. And you know, he's written many books and articles, and he's basically devoted his entire professional life to researching this. And he's come up with you know an entire mountain of data suggestive that these past life memories have been validated. He goes and he looks at the memories, he writes them down, and he verifies you know different details within the recorded memories. So you know, there's a lot of deal like that out there. It's very impressive.
+Well, actually, you'd want to look at the basically the life work of Ian Stevenson. He's professor at the University of Virginia, and he has devoted his entire life to researching memories of past lives. It's not past life regression; it's spontaneous memories of past lives. And you know, he's written many books and articles, and he's basically devoted his entire professional life to researching this. And he's come up with you know an entire mountain of data suggestive that these past life memories have been validated. He goes and he looks at the memories, he writes them down, and he verifies you know different details within the recorded memories. So you know, there's a lot of data like that out there. It's very impressive.
 
 [01:17:18] Art Bell:  
 Can you cite any specific examples? You know, the hard proof kind of stuff of what people have said and then has been verified later. Are there any good examples of that?
@@ -955,13 +961,13 @@ You're absolutely right. Early on in the Christian Church, and then it was appar
 It seems to have been removed from doctrine, and there's a very good reason why they may have wanted to do that.
 
 [01:20:42] Art Bell:  
-And I think I know what that reason is. I mean, we were talking about it a little bit earlier. You just covered it. Really, you said, "What's the point?" Isn't that why it was removed? Because
+And I think I know what that reason is. I mean, we were talking about it a little bit earlier. You just covered it. Really, you said, "What's the point?" Isn't that why it was removed? Because -
 
 [01:20:52] Peter Novak:  
 Well, no, actually, I don't think that that was why.
 
 [01:20:55] Art Bell:  
-Oh,
+Oh.
 
 [01:20:55] Peter Novak:  
 I don't think that's why they removed it. I think that they removed it in the early part of the fourth century when the church merged with the Roman Empire with the Roman government, because, okay, if you're the government and you have control over the church and the church is saying to everyone, "Okay, you have many lives, you reincarnate many times, you want to get things right with things." Okay, well then, that reduces the control that the state has over you. However, if the state has the power not only to kill you in this life but also to permanently condemn you to an eternity in heaven or hell, that gives the state an awful lot more power. But in order to do that, the state has to deny the existence of reincarnation. So I think that they did that in order to increase the state's ability to control the population. They said, not only can we kill you, but we can permanently convict you to heaven or hell for the rest of your life. We have that kind of power over you, so you better pay attention and do what we want.
@@ -979,7 +985,7 @@ Yes, yes, that's quite true. But you know, it leads me back to my chief worry ab
 No, I think that if we cannot believe, we're in a lot of trouble. But that's not why we should believe. We should believe because the evidence points in that direction. We are intelligent people. We have gotten to the point in our communications on this planet in the twenty first century that we're not going to accept some minute little belief system anymore. We have the whole world to look at and all the world's reports to consider. And if those reports don't come up with, if those reports don't convince us of life after death,
 
 [01:23:57] Art Bell:  
-Yes,
+Yes.
 
 [01:23:57] Peter Novak:  
 Then the world is going to be in a lot of trouble. But we are intelligent. That fact is not going to change. You know, if we look at these reports, we do not see a consistent vision of life after death. We are not going to believe in life after death, regardless of whether it's going to destroy civilization or not. That's irrelevant. We are logical creatures. We're only going to believe in life after death if logically it makes sense to us.
@@ -997,7 +1003,7 @@ What is it about them?
 Okay, well let me give you a little preview of the passages. When you start into the pyramid, it's a single passage going down at about a I don't know a 30- or 45-degree angle.
 
 [01:24:48] Art Bell:  
-Yes,
+Yes.
 
 [01:24:49] Peter Novak:  
 And it goes down and almost gets to ground level before it forks off, and it forks off and has one passage going upward, another passage going downward. The passage going downward goes to like a rough hewn cell or crypt. Meanwhile, the passage upward goes up for a ways, and then it splits off into two different passages. One of which goes to like a burial chamber called the Queen's Chamber, and then the one higher goes up to the burial chamber called the King's Chamber. But now this- So there's so in this in the pyramids, passageways there's basically two forks in the road. The first fork in the road, actually, is the fork that goes up. And the first fork of the road is actually closed off by a, I believe, a granite plug. Whereas the second fork in the road, it's similarly defined, similarly clarified, because the larger the passageway to the King's Chamber is enlarged, right? So in the on the first fork in the road, the upper passage is blocked, whereas in the second fork in the road, the upper passage is actually enhanced. It's like saying, "Oh, come this way. This is a better way to come."
@@ -1006,7 +1012,7 @@ And it goes down and almost gets to ground level before it forks off, and it for
 All right. So, Peter, hold it right at that point. We're at the top of the hour, and at a fork in the road, I guess. One blocked and one available for passage. We'll find out what that means when we get back from the high desert in the night. This is Coast to Coast AM.
 
 [01:28:18] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll-free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll-free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:28:59] Art Bell:  
 My guest is Peter Novak, and Peter's a little nervous, but he's got something very important to talk to you about, and that's whether there's actually life after death. That is what we're talking about, and at the moment about the Great Pyramids. We'll be right back. Tell you a little secret, Peter. When I used to first get on the air, you know, when I was very early in my career, before I'd get on the air every night, I'd have panic attacks. Yeah, I'd have a hard time breathing. I'd break out into a cold sweat, and I don't know. It'd go on for a while, and then the program would start, and they'd stop as soon as I started doing what I wanted to do. Would all go away, and I'd forget all about it. But it went on night after night after night when I used to get a panic attack. So I understand getting nervous. I mean, you've written two books: The Lost Secrets of Death and The Division of Consciousness.
@@ -1030,7 +1036,7 @@ Original Christianity.
 Original Christianity. Good. We'll talk about that a little bit. I'd love to talk about that a little bit, as a matter of fact. But we were in the pyramids. Let's get that out of the way.
 
 [01:30:40] Peter Novak:  
-Right. Art, I think that two, three, four thousand years ago, there was a single world religion, and you know the Christians are going to be all upset with that phrase because they think it's coming. But I think that was something that happened a long time ago.
+Right. Art, I think that 2,000, 3,000, 4,000 years ago, there was a single world religion, and you know the Christians are going to be all upset with that phrase because they think it's coming. But I think that was something that happened a long time ago.
 
 [01:30:56] Art Bell:  
 You think there was an original world religion?
@@ -1096,7 +1102,7 @@ But then the second fork in the road represents the what the binary soul doctrin
 Well, what it does mean is that that's what the Egyptians may well have believed.
 
 [01:34:25] Peter Novak:  
-Right,
+Right.
 
 [01:34:26] Art Bell:  
 But it doesn't necessarily lend any sort of absolute reality, the way testimony does about a prior life, for example, of life after death, it sort of illustrates what the Egyptians.
@@ -1198,7 +1204,7 @@ Right?
 And another part of it, if I've got this right, proceeds to heaven or hell.
 
 [01:41:45] Peter Novak:  
-Well,
+Well -
 
 [01:41:46] Art Bell:  
 Is that-?
@@ -1213,16 +1219,16 @@ I've got that, Peter. Let me be absolutely straight. The part that splits these 
 No, the conscious part is the part that reincarnates.
 
 [01:42:35] Art Bell:  
-See, I could have understood if it was the unconscious part because that would account for the lack of the bringing forth of the memories and
+See, I could have understood if it was the unconscious part because that would account for the lack of the bringing forth of the memories and -
 
 [01:42:44] Peter Novak:  
 But see, memory is contained in the unconscious. Memory is stored in the unconscious. The conscious mind, by itself, alone by itself, it has no memory. It has no emotion. It has no. It's completely dispassionate. It's verbal. It has free will. It has the ability to make choices, but it does not contain memory. All the ancient religions specified this. They said that one half of the soul, it had free will. It had intellect. It had the spark of life. You know, it never died. The other half, the soul, it had memory. It had emotion.
 
 [01:43:31] Art Bell:  
-Okay, I think I do understand where you're coming from. So the unconscious part of the mind storing all the memories is what goes to heaven or hell or on to the next level. I guess we'll talk about that here in a while, but goes in that direction while the conscious portion, which is only in the here and now and doesn't contain all the memories, that's what reincarnates and that accounts for the fact that
+Okay, I think I do understand where you're coming from. So the unconscious part of the mind storing all the memories is what goes to heaven or hell or on to the next level. I guess we'll talk about that here in a while, but goes in that direction while the conscious portion, which is only in the here and now and doesn't contain all the memories, that's what reincarnates and that accounts for the fact that -
 
 [01:43:55] Peter Novak:  
-That you lose your memory between life
+That you lose your memory between life -
 
 [01:43:57] Art Bell:  
 That you lose your memory. It's just the here and now part of the mind. That's kind of interesting. So, and then okay, so let's break over to the other part. That part, that unconscious part that has memories, that's what has the near death experience.
@@ -1237,7 +1243,7 @@ Somebody once said something to me. It was actually John Lear repeating somethin
 This is actually something that I believe that they teach in Tibetan Buddhism.
 
 [01:45:57] Art Bell:  
-Ah,
+Ah.
 
 [01:45:58] Peter Novak:  
 And-
@@ -1264,7 +1270,7 @@ Yeah, basically sour grapes.
 That's remarkable. I'd never heard, frankly, of this division of the minds before and now, how it's treated by the various religions is absolutely fascinating. All right, Peter, we're at the top of the hour, so hold tight, right where you are, and we will continue. Peter Novak is my guest. Life, death, and a big question mark.
 
 [01:51:00] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:51:49] Art Bell:  
 All right, so there are two parts to our mind, the binary mind, if you will. One part, the conscious part. Now, this is exactly opposite of the way I would have thought, but it's intriguing to think of it this way. The conscious part, actually, just being that part which lives in the moment, not the part that has any of our memories or any of our experience at all, but just that part of our mind that lives in the moment, the conscious moment, and that's the part that reincarnates with no memory of the past. So I don't know then what is the substance to that part of the mind. On the other hand, Peter says the substantive part of our mind is that which holds the memories and the experiences, and that is a subconscious part of the mind that goes in a very different direction. In a moment, once again, Peter Novak. I guess it really is humorous in a way. All these years since hearing that trick thing, it's bothered the hell out of me, and I don't see how I'm possibly going to pass on and get to that fork in the road, the darkness and the light, without I don't know pausing there on the path and looking back and forth. Darkness. Light. John Lear. Darkness, light, darkness, light. Big choice, right? Probably be stuck there looking back and forth. Peter, welcome back.
@@ -1327,13 +1333,13 @@ It's the part that has free will, right?
 Right.
 
 [01:57:23] Art Bell:  
-Okay. So
+Okay. So -
 
 [01:57:23] Peter Novak:  
 And so, if one half of your mind is rejecting the other half of your mind while you're alive, then when you die, it does not surprise me if those two halves of the mind completely divide apart from each other. If, on the other hand, over the course of your life,
 
 [01:57:39] Art Bell:  
-Oh,
+Oh.
 
 [01:57:40] Peter Novak:  
 You listened to your moral voice of your unconscious, you embraced it. You recognized it. You tried to integrate its messages into the way you live your life. Then you would not divide yourself in two in life, and then you would not divide apart when you die.
@@ -1441,7 +1447,7 @@ Right.
 Within his own mind, he could be experiencing that he's in hell. It's very interesting if you look at different reports of hell from near death experiences. There are two different kinds of reports about this. One in which people, during a near death experience, they discover, oh, I am in hell, or it feels like I'm in hell, and they would describe a scene of extreme agony and torture. You know, it's very, very horrible to even read these reports. But then you also hear different kind of reports about people who go to heaven and then they get to look into hell, and what they see there is a very different kind of thing. They see these creatures that are walking around and they're just kind of aimless and they're just kind of having internal surges of anxiety and distress.
 
 [02:05:46] Art Bell:  
-You're right,
+You're right.
 
 [02:05:46] Peter Novak:  
 And they're not aware of what's going on around them.
@@ -1471,7 +1477,7 @@ Huh.
 I think that for the person who has a separated mind,
 
 [02:06:41] Art Bell:  
-Yes,
+Yes.
 
 [02:06:42] Peter Novak:  
 It is basically a dream world experience. It's a dream reality. It's a construct that they have created with their own minds, within their own minds.
@@ -1501,7 +1507,7 @@ In other words, their free will is gone, but they don't.
 They're basically having a happy dream.
 
 [02:07:54] Art Bell:  
-Yeah, they're having a happy dream, so they don't care. They don't care that their free will is gone
+Yeah, they're having a happy dream, so they don't care. They don't care that their free will is gone.
 
 [02:07:59] Peter Novak:  
 Because they don't really realize it. But there's a whole different level. A whole different level of people, I believe, whose minds do not divide apart at death, and I can only look to different traditions that have reported the experiences of these people. They actually describe them as like many gods. They are immortal. They have supreme happiness and complete freedom. And I think to be perfectly honest, it's probably close to impossible for us to describe what it is they're experiencing.
@@ -1516,7 +1522,7 @@ Right. Now, you don't know if they have their mind whole. You do not know if the
 So they could reincarnate as some kind of gods, or some kind of aliens, or some kind of something that we can't possibly even understand.
 
 [02:09:42] Peter Novak:  
-Right, right. But what they had done was they had basically graduated from
+Right, right. But what they had done was they had basically graduated from -
 
 [02:09:52] Art Bell:  
 Graduated?
@@ -1525,7 +1531,7 @@ Graduated?
 Graduated from Earth, right? Because right now, everyone here we're struggling with this recurring cycle of soul division. We reincarnate, we divide, we reincarnate, we divide. If someone escapes that cycle,
 
 [02:10:11] Art Bell:  
-Yes,
+Yes.
 
 [02:10:12] Peter Novak:  
 You know, they would discover a freedom that I really think that we could probably not even comprehend. But they would be completely free of the limitations of that human being experience in this world.
@@ -1540,7 +1546,7 @@ Yeah, exactly.
 All right, hold it right there. When we get back, we'll begin to explore questions from all of you. For Peter Novak, I wonder if you were able to. Actually, I was quite able to follow along with this. It's an intriguing and different way to think about it all. From the High Desert, I'm Art Bell.
 
 [02:12:22] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:13:03] Art Bell:  
 It's always absolutely fascinating watching the audience reaction, and as it began to sink in, people have paid my guest compliments. My guest, by the way, Peter Novak. Everything from I think he's virtually discovered the religious equivalent of the theory of everything to a simple "Come on, Art, Christians don't believe in that reincarnation BS." You know, they regard it as heretical. So you get all lines of opinion. One thing's for sure, though, it's a lot to think about. One thing's for sure. If you listen to this program in order to sort of get some brain food and something different to think about, you've definitely received your money's worth this morning. Peter Novak is my guest, and he's talking about the binary mind, the splitting of the mind, with respect to life after death, with respect to whether we retain consciousness or not, it's been quite a story. Peter, welcome back.
@@ -1579,7 +1585,7 @@ I do.
 I think the actual, the only conflict is whether or not we should listen to our own conscience, or whether we should listen to our own fear.
 
 [02:16:41] Art Bell:  
-I think a lot of people who have listened to what you've said this morning feel some truth about it deep in their soul, but you just never know what people think. We're about to find out. First time caller line, you're on the air with Peter Novak. Good morning.
+I think a lot of people who have listened to what you've said this morning feel some truth about it deep in their soul, but you just never know what people think. We're about to find out. First-time caller line, you're on the air with Peter Novak. Good morning.
 
 [02:16:56] Caller 11 (Sarah):  
 Good morning. Hi, this is Sarah from Indiana.
@@ -1633,13 +1639,13 @@ Well, no, how is that fair? Now, now, Peter, listen to me. If it's a conscious p
 Okay, well,
 
 [02:18:52] Art Bell:  
-Yes,
+Yes.
 
 [02:18:53] Peter Novak:  
 It still did those things.
 
 [02:18:55] Art Bell:  
-Well,
+Well -
 
 [02:18:56] Peter Novak:  
 It still made those choices. Now, its unconscious is suffering in its own hell. Its conscious mind has reincarnated, but it still has to confront the consequences of its behavior. The person, even if it divides apart, that person- that's not a way out. That's not a way to avoid justice.
@@ -1648,7 +1654,7 @@ It still made those choices. Now, its unconscious is suffering in its own hell. 
 Well, okay, but it's it seems like to me it seems like strapping a crazy person into the electric chair.
 
 [02:19:31] Peter Novak:  
-Okay, but you're seeing that because you think that
+Okay, but you're seeing that because you think that -
 
 [02:19:37] Art Bell:  
 That it's unfair.
@@ -1672,7 +1678,7 @@ Generations later, we would still be justified in confronting the consequences o
 Got it. Got it. All right. Wildcard line. You're on the air with Peter Novak. Hi.
 
 [02:20:21] Caller 12:  
-Yes. Hi. I was reading in the Book of Mary Magdalene, and Jesus was talking about each of the different parts of the mind, and he talks about the soul, the psyche, and what they call the nous or naus. You ever heard about this?
+Yes. Hi. I was reading in the Book of Mary Magdalene, and Jesus was talking about each of the different parts of the mind, and he talks about the soul, the psyche, and what they call the nous or N-A-U-S. You ever heard about this?
 
 [02:20:38] Peter Novak:  
 You're talking about the Gospel of Mary, right?
@@ -1714,7 +1720,7 @@ All right.
 I'll hang up and listen. Okay.
 
 [02:23:09] Art Bell:  
-All right, Peter. There you have it. Pretty conventional view, and
+All right, Peter. There you have it. Pretty conventional view, and -
 
 [02:23:14] Peter Novak:  
 It is. What was the first thing you said again?
@@ -1723,7 +1729,7 @@ It is. What was the first thing you said again?
 He's gone now.
 
 [02:23:19] Peter Novak:  
-He's gone now. He said that- I forgot what it was. Is conventional view, however, the Bible actually does describe a person as having two separate parts. He said that he believed that the Bible said that when you're born, God gives you an immortal soul at that point in time. Actually, the Bible does not say that. That was a decision that a basically a political group decided to believe in around in the fourth century. Actually,
+He's gone now. He said that- I forgot what it was. It is a conventional view, however, the Bible actually does describe a person as having two separate parts. He said that he believed that the Bible said that when you're born, God gives you an immortal soul at that point in time. Actually, the Bible does not say that. That was a decision that a basically a political group decided to believe in around in the fourth century. Actually,
 
 [02:23:59] Art Bell:  
 Well, Peter, I think he said that man was created in God's image, right?
@@ -1798,7 +1804,7 @@ Yes.
 And then Peter, you said that's like the sour grapes situation, and I'm kind of wondering if maybe the Eastern people believe to choose light for reincarnation for a second chance of being better in a different life because maybe they know they've screwed up and they're too afraid of judgment quite yet, and maybe they think that because there is the opinion to go to, or I'm sorry, because there is an option to go both ways instead of just one way that maybe they're just not quite ready for judgment, and maybe the Western thinks that we should choose the dark way for a chance of final judgment and hopes to get into heaven even if they're even if they've had a less than perfect life, and hoping that they would have forgiveness from Jesus.
 
 [02:26:21] Art Bell:  
-Peter,
+Peter?
 
 [02:26:23] Peter Novak:  
 Well the division where you have the choice between the light and the dark. I don't think you actually have a choice there. The light phase, if you think about the conscious mind as being a light bulb, it is very objective. It looks and sees things around it, but by itself, that light bulb is surrounded by nothing but darkness. So even though that light bulb is illuminating, just showing off, it's shedding off light. It still perceives itself as being in a realm of complete darkness, so I believe that the conscious mind, after death, it actually experiences itself as being in a realm of darkness, even though it is shedding the light. It does not see anything reflecting that light back to itself.
@@ -1843,7 +1849,7 @@ No, this is a Republican.
 This is a Republican, conservative.
 
 [02:29:27] Peter Novak:  
-The left brain mind recognizes details and differences between itself and other people, and that's because it sees itself as a whole unto itself. Everything else is separate from itself. Whereas the unconscious, the right brain, sees itself as
+The left brain mind recognizes details and differences between itself and other people, and that's because it sees itself as a whole unto itself. Everything else is separate from itself. Whereas the unconscious, the right brain, sees itself as -
 
 [02:29:47] Art Bell:  
 Yes.
@@ -1858,7 +1864,7 @@ Or, in other words, the- that's all right as you whack up a lung. So that would 
 Yes.
 
 [02:30:32] Art Bell:  
-Huh. All right, got it. First time caller line. You're on the air with Peter. Hello.
+Huh. All right, got it. First-time caller line. You're on the air with Peter. Hello.
 
 [02:30:37] Caller 15 (Chu):  
 Hello.
@@ -1876,19 +1882,19 @@ I hear you.
 Oh yeah. Oh, my name is Chu. I myself grew up in Taiwan, and I came to United States three years ago.
 
 [02:30:49] Art Bell:  
-Yes,
+Yes.
 
 [02:30:50] Caller 15 (Chu):  
 And because in Taiwan, usually people have a common idea that we all have a. For example, if somebody has some bad thing happen to him, for example, you have some kind of disease or have some kind of car accident.
 
 [02:31:08] Art Bell:  
-Yes,
+Yes.
 
 [02:31:08] Caller 15 (Chu):  
 People will say that oh, in your previous life, you must have done something wrong.
 
 [02:31:14] Art Bell:  
-Yes,
+Yes.
 
 [02:31:14] Caller 15 (Chu):  
 And for a long time I don't believe it, and but I came to United States three years ago.
@@ -1900,7 +1906,7 @@ And you believe that? You believe it now?
 Yeah, kind of. And last year I went back to Taiwan to have a surgery to correct my deviated septum.
 
 [02:31:33] Art Bell:  
-Yes,
+Yes.
 
 [02:31:33] Caller 15 (Chu):  
 It's a very simple surgery. But however, the doctor he removed all my turbinate, and right now I have many many problem breathing, and many many they call it atrophic rhinitis. And I call one guy, and he lives in Texas. He's Caucasian, he's American, and he's a Christian too. So he has some kind of psychic ability or something, and he told me many things that about my past and my future. He didn't tell anything about my previous life.
@@ -1915,7 +1921,7 @@ I think so.
 Uh huh. A consequence of what you did in your prior life. All right, my guest is Peter Novak, and we're taking questions for him. Actually, it's a fascinating look at who we might be and where we might go when this life is over. From the High Desert, I'm Art Bell.
 
 [02:34:27] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:35:08] Art Bell:  
 It is. My guest is Peter Novak. He'll be back in a moment. Tomorrow night. Jim Berkland will be here, and with all the volcanoes popping, you know, of course, Mount St. Helens this last week, and that's not all. In Russia, all around the world, and a lot of earthquakes occurring. It's well, actually, a perfect time for Jim Berkland. Now we'll talk about what's going on with the Earth tomorrow night. It could use a little discussion, I would say, but in a moment, back to Peter Novak. Once again, here's Peter Novak. Peter, in your own personal life, do you think that you've connected the two halves of your mind sufficiently that you expect reincarnation as a whole?
@@ -1963,7 +1969,7 @@ I certainly think that's possible. A lot of different cultures believed that you
 Well, the whole well, I sort of jumped when you said that anyway. And abductions, a connection with wow.
 
 [02:38:29] Peter Novak:  
-Well, I was just wondering if it's possible that these alien abductions are actually out of body experiences rather than actual physical abductions. There are some connections that seem to be potentially there as far as out of body experiences. If it is only the unconscious mind that is being taken away, that would explain for a couple of things. It would explain why the experience is- why they have such a strong emotional experience during these things, and it also explains why they seem to be without any free will or initiative. They often describe that they are frozen, that they're unable to move. Well, that would be
+Well, I was just wondering if it's possible that these alien abductions are actually out of body experiences rather than actual physical abductions. There are some connections that seem to be potentially there as far as out of body experiences. If it is only the unconscious mind that is being taken away, that would explain for a couple of things. It would explain why the experience is- why they have such a strong emotional experience during these things, and it also explains why they seem to be without any free will or initiative. They often describe that they are frozen, that they're unable to move. Well, that would be -
 
 [02:39:18] Art Bell:  
 What it wouldn't explain, unless you can tell me how is how there would be eyewitnesses to abductions. They've actually seen bodies rising through the air.
@@ -1978,7 +1984,7 @@ Yeah, no, it wouldn't explain that. Wildcard line, you're on the air with Peter 
 Yes, Mr. Novak.
 
 [02:39:37] Peter Novak:  
-Yes,
+Yes.
 
 [02:39:38] Caller 17:  
 I wonder if you are familiar with Jane Roberts' work.
@@ -2095,7 +2101,7 @@ My last living thoughts, yes. My final experiences were almost like the tapping 
 All right, Peter.
 
 [02:45:19] Peter Novak:  
-What's very interesting is that if you look at reports of near-death experiences, the first phase, the dark phase, the floating alone in empty void, or going through an empty tunnel, it's very often described as a complete lack of emotion, a sense of
+What's very interesting is that if you look at reports of near-death experiences, the first phase, the dark phase, the floating alone in empty void, or going through an empty tunnel, it's very often described as a complete lack of emotion, a sense of -
 
 [02:45:40] Art Bell:  
 Detachment,
@@ -2206,7 +2212,7 @@ That's right.
 Maybe there's something to that yin yang. You know, the negative, positive, and all of this. Maybe might be responsible for the splitting, and even more so, it'd be interesting to find out who the architects are responsible for creating that splitting. Now, another thing that reminded me of is now Michio Kaku. He's been a guest on your program many times before, and he mentioned like the many worlds theory, 12 dimensions and perhaps more.
 
 [02:51:47] Art Bell:  
-Yes,
+Yes.
 
 [02:51:48] Caller 21:  
 Which subscribes to the potentiality that there might be duplicates, there are versions of ourselves that reside within these parallel dimensions. Would that not also mean that we may have more duplicates of our souls there too?
@@ -2239,16 +2245,16 @@ It's Lost Secret, singular.
 Oh, a secret singular. Okay.
 
 [02:53:14] Peter Novak:  
-I would direct everyone to my website. It's `divisiontheory.com`. Division.
+I would direct everyone to my website. It's `divisiontheory.com`.
 
 [02:53:20] Art Bell:  
-Oh, I'm glad you gave that to me. You should have done that earlier in the show. Say it again.
+Division Theory. Oh, I'm glad you gave that to me. You should have done that earlier in the show. Say it again.
 
 [02:53:24] Peter Novak:  
-`Divisiontheory.com`. `Divisiontheory.com`.
+`divisiontheory.com`.
 
 [02:53:27] Art Bell:  
-All right. Well, I hope a lot of people go there, and I hope a lot of people look into what you have said, and I trust that they will, Peter, because you know, at first when I heard you tonight, I wasn't sure that it was going to all sink in with me, but it kind of congealed, you know, into the second half hour, hour. It began to congeal, and I suddenly got it, buddy. So thank you for being here.
+`divisiontheory.com`. All right. Well, I hope a lot of people go there, and I hope a lot of people look into what you have said, and I trust that they will, Peter, because you know, at first when I heard you tonight, I wasn't sure that it was going to all sink in with me, but it kind of congealed, you know, into the second half hour, hour. It began to congeal, and I suddenly got it, buddy. So thank you for being here.
 
 [02:53:52] Peter Novak:  
 Thanks for having me.
