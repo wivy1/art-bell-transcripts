@@ -2849,7 +2849,7 @@ Yes, TPC on the IRC. Come on in.
 All right, west of the Rockies, you're on the air.
 
 [02:14:05] Caller 50:  
-Oh, hi, Art. The Edinson, California. Major Dames said that the Arts Parts was actually part of a time machine.
+Oh, hi, Art. The Edinson, California. Major Dames said that the Art's Parts was actually part of a time machine.
 
 [02:14:12] Art Bell:  
 He did.
