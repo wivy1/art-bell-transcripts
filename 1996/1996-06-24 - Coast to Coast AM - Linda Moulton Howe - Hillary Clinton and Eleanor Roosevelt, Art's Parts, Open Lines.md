@@ -2955,7 +2955,7 @@ Said I don't disagree with that.
 Yeah, I think they could do a heck of a lot more. And I think though, when they when we start playing Democrats against Republicans and vice versa, nothing really gets done. We get some kind of impartial leadership.
 
 [02:23:15] Art Bell:  
-Is what the American people vote for, sir. They vote generally a president of one party and a Congress of the other. Have you noticed? Look at all of recent history. The American people vote for gridlock, and maybe there is some wisdom attached to what they do. Some sort of deep wisdom that we may not understand. That they don't want government to do too much, one way or the other. And if you've got one party in one branch and another party in another branch, government ends up not doing too much. And maybe that's just the way the Americans do the wild thing. It's seven zero two seven two seven one two nine five. I'm sorry, but you're not allowed to give your last name on the air.
+Is what the American people vote for, sir. They vote generally a president of one party and a Congress of the other. Have you noticed? Look at all of recent history. The American people vote for gridlock, and maybe there is some wisdom attached to what they do. Some sort of deep wisdom that we may not understand. That they don't want government to do too much, one way or the other. And if you've got one party in one branch and another party in another branch, government ends up not doing too much. And maybe that's just the way the Americans do the wild thing. It's 702-727-1295. I'm sorry, but you're not allowed to give your last name on the air.
 
 [02:24:05] Caller 53 (Ursula):  
 I know, I'm sorry.
