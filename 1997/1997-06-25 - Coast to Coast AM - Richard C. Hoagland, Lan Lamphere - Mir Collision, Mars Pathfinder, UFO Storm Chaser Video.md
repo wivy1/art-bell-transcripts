@@ -383,7 +383,7 @@ A very very devastating tornado. I saw the damage, and they had taken off down t
 Sure. Of course.
 
 [00:55:13] Lan Lamphere:  
-Yeah. It's what makes the headlines. So they took off down there to get it, and they had really missed the good storms that we had run on Matt Moreland. No, excuse me, not Matt Moreland. Matt Biddle, the Rat Matt Biddle, and myself and Charles. Had been assisting. We had been assisting Charles with this entire thing. He had had a fellow chaser quit him in the middle of the season. That was involved with Cloud Nine Tours. So we were all lending a hand to Charles. We ran on. We basically got this cheese NATO down South Las Mesa, and it was really really bad. I mean, it was the only thing the Japanese had to star in their film. So we kind of felt bad about that. When we got back to Norman, I had about two days worth of rest, and Charles called me up about nine o'clock in the morning, and he's telling me that the Japanese would like to get some of the footage that we had shot Memorial Day weekend. Sure. The Blanchard tornado, Purcell, Duncan Tornadoes. So I and Matt Moreland sat down in front of our editing machine, and we threw this video together, and his off high eight, mine off digital. And we took it up to the Hampton Inn in Norman, just off I thirty five. We went into the conference room. We all sat down. It was about twelve, thirteen of us in there. The Japanese crew, the producers, the directors, the cameraman, the gophers, the whole nine yards. I'm sitting back talking with Matt, who's sitting to my left, who had brought a friend along with him, and had just met him. And the producer, not excuse me, producer, the director, Mike, who's based out of New York, turned to me and said, " So, Lan, what are we looking at?" And I said, " Well, I looked up at the screen and said, " Well, we're looking at a wall cloud and forming tornadoes to the right." And he says, " No, that's not what I'm talking about." So he ran it back. Yes. And what appeared to be a baseball at first had, you know, looked like something had been thrown in front of the camera lens. This flashed across the screen.
+Yeah. It's what makes the headlines. So they took off down there to get it, and they had really missed the good storms that we had run on Matt Moreland. No, excuse me, not Matt Moreland. Matt Biddle, the Rat Matt Biddle, and myself and Charles. Had been assisting. We had been assisting Charles with this entire thing. He had had a fellow chaser quit him in the middle of the season. That was involved with Cloud Nine Tours. So we were all lending a hand to Charles. We ran on. We basically got this cheese NATO down South Las Mesa, and it was really really bad. I mean, it was the only thing the Japanese had to star in their film. So we kind of felt bad about that. When we got back to Norman, I had about two days worth of rest, and Charles called me up about nine o'clock in the morning, and he's telling me that the Japanese would like to get some of the footage that we had shot Memorial Day weekend. Sure. The Blanchard tornado, Purcell, Duncan Tornadoes. So I and Matt Moreland sat down in front of our editing machine, and we threw this video together, and his off high eight, mine off digital. And we took it up to the Hampton Inn in Norman, just off I thirty five. We went into the conference room. We all sat down. It was about twelve, thirteen of us in there. The Japanese crew, the producers, the directors, the cameraman, the gophers, the whole nine yards. I'm sitting back talking with Matt, who's sitting to my left, who had brought a friend along with him, and I had just met him. And the producer, not excuse me, producer, the director, Mike, who's based out of New York, turned to me and said, " So, Lan, what are we looking at?" And I said, " Well, I looked up at the screen and said, " Well, we're looking at a wall cloud and forming tornadoes to the right." And he says, " No, that's not what I'm talking about." So he ran it back. Yes. And what appeared to be a baseball at first had, you know, looked like something had been thrown in front of the camera lens. This flashed across the screen.
 
 [00:57:21] Art Bell:  
 Let me be clear. This was Memorial Day.
@@ -404,10 +404,10 @@ You've never been a ufologist type person.
 Absolutely not. Storm chaser. No, I am a storm chaser. That is what we do. Wind chaser films specializes in chasing severe weather worldwide. That's what we do. My executive producer, Sharon Ramsey, she's based out of Gadsden, Alabama. She has put a lot of money out for us to go out here and form a new company in a new direction. What Wind Chaser does is, if you are a scientist, if you are, and I'm not plugging the company, I'm just trying to explain.
 
 [00:59:35] Art Bell:  
-No, that's fine. You go right ahead and plug your company.
+No, that's fine. You can go right ahead and plug your company.
 
 [00:59:37] Lan Lamphere:  
-Okay, I'm not plugging. I really am not. What Wind Chaser does, if a scientific research group or an independent research group or a corporation needs to do any type of research on whether for any private type of industry, for example, a remote sensing unit for tornado, sure, okay, things like that, we go out. We can be contracted to go out and film with a trained meteorologist to gather data to gather the information that the company needs. At the same time, Windchaser films this information, compacts it, puts it together in a presentable package, and then we just we give it to the company.
+Okay, I'm not plugging. I really am not. What Wind Chaser does, if a scientific research group or an independent research group or a corporation needs to do any type of research on weather for any private type of industry, for example, a remote sensing unit for tornado, sure, okay, things like that, we go out. We can be contracted to go out and film with a trained meteorologist to gather data to gather the information that the company needs. At the same time, Windchaser films this information, compacts it, puts it together in a presentable package, and then we just we give it to the company.
 
 [01:00:18] Art Bell:  
 Yeah, your life is really exciting enough without UFOs.
@@ -515,7 +515,7 @@ Yeah, I'm trying to. I really appreciate you having me on. I really look forward
 Did they present it on television without snickering?
 
 [01:12:25] Lan Lamphere:  
-No. Yeah, absolutely, they did. Man, they have been the greatest people in the whole. Koco is the most fantastic group of people I've ever met in my life. They are just absolutely wonderful. Cherokee and Scotty have gone to major extents, almost to the point where actually getting fired from their jobs to go to bat for me on this and what I believe to be the truth. And now let me back up here and say something about the truth. I wanted to present this in the light that because I didn't really know what I had. I never wanted to say it was a UFO because of the stigmatism and the stereotypical bullcrap that goes along with it.
+No. Yeah, absolutely, they did. Man, they have been the greatest people in the whole world. KOCO is the most fantastic group of people I've ever met in my life. They are just absolutely wonderful. Cherokee and Scotty have gone to major, major extents, almost to the point where they're actually getting fired from their jobs to go to bat for me on this and what I believe to be the truth. And now let me back up here and say something about the truth. I wanted to present this in the light that because I didn't really know what I had. I never wanted to say it was a UFO because of the stigmatism and the stereotypical bullcrap that goes along with it.
 
 [01:13:05] Art Bell:  
 Yeah, I know.
@@ -533,7 +533,7 @@ Absolutely. And I did not want to address the quacks at all, or even the semi-sc
 So NASA contacted you?
 
 [01:13:39] Lan Lamphere:  
-Yes, they did, and I'm fixing to go there. But I want to tell you about the truth about this. Since day one, I was on two radio broadcasts this morning. About seven thirty, I went to bed at five o'clock this morning, so I'm very tired. And they call me seven thirty, and they were like, "Hey, Lan, can you do this?" I'm like, "No problem." You know, I sit back and talk with you about this. And I told them, and I'm telling you, and telling the rest of your viewing or listening audience that since day one, I have dedicated myself one hundred percent to finding out the truth about this matter to the point. Now here's where we go to NASA. After NASA called and contacted me, after another government affiliation contacted me, which I can't go there. I have given my word on it, and I'm just not going to go there. NASA contacted me, and I told NASA that I would deliver this tape to them for evaluation. They were just right off the bat, just thrilled. Okay, and I'm not blasting NASA. I'm not at all. But NASA is a government-funded organization. Right. The hell with them. Okay. Let's just forget about that at this point and say I'm not going to give this thing to NASA until the private market. Until the two thousand dollars that I have spent has gone out there, and we've gotten documents and paperwork, and we have got letters and reports back with people's names and signatures on, which I'm going to post on my web.
+Yes, they did, and I'm fixing to go there. But I want to tell you about the truth about this. Since day one, I was on two radio broadcasts this morning. About seven thirty, I went to bed at five o'clock this morning, so I'm very tired. And they call me seven thirty, and they were like, "Hey, Lan, can you do this?" I'm like, "No problem. I'll sit back and talk with you about this." And I told them, and I'm telling you, and telling the rest of your viewing or listening audience that since day one, I have dedicated myself one hundred percent to finding out the truth about this matter to the point. Now here's where we go to NASA. After NASA called and contacted me, after another government affiliation contacted me, which I can't go there. I have given my word on it, and I'm just not going to go there. NASA contacted me, and I told NASA that I would deliver this tape to them for evaluation. They were just right off the bat, just thrilled. Okay, and I'm not blasting NASA. I'm not at all. But NASA is a government-funded organization. Right. The hell with them. Okay. Let's just forget about that at this point and say I'm not going to give this thing to NASA until the private market. Until the two thousand dollars that I have spent has gone out there, and we've gotten documents and paperwork, and we have got letters and reports back with people's names and signatures on, which I'm going to post on my web.
 
 [01:15:09] Art Bell:  
 By the way, okay. I don't need a name, but what level of NASA contacted you?
@@ -638,7 +638,7 @@ Oh, okay.
 On the gallery photograph.
 
 [01:22:23] Art Bell:  
-I take it had not hit ground yet then.
+I take it it had not hit ground yet then.
 
 [01:22:26] Lan Lamphere:  
 Yes, it was on the ground.
@@ -689,7 +689,7 @@ Sure.
 If you're more happy to. Well, I really appreciate that, and we're going to follow this story because you've got something very very important to a continuing investigation, and I know it's hard to say the word UFO, but I refuse to say it. It's really fair to say it. Unidentified flying object is certainly what you've got.
 
 [01:24:47] Lan Lamphere:  
-Well, I'm not necessarily sure that. When I have someone who tells me that's what it is, yeah. When they crunch the numbers down and show me on,
+Well, I'm not necessarily sure of that. When I have someone who tells me that's what it is, yeah. When they crunch the numbers down and show me on,
 
 [01:24:55] Art Bell:  
 Well, let's put it this way. And until it's identified,
@@ -1520,7 +1520,7 @@ I know, but I've got this feeling. I've just got this really intense feeling, an
 Yes.
 
 [02:23:58] Caller 13 (Joe):  
-And after that happens, who knows what? The guest suggestion is: I have a friend who lives in a town called Chillicothe, Oregon. If you have any idea where that is,
+And after that happens, who knows what? The guest suggestion is: I have a friend who lives in a town called Chiloquin, Oregon. If you have any idea where that is,
 
 [02:24:08] Art Bell:  
 I do not.
@@ -1823,7 +1823,7 @@ In other words, if you played, if you turn backward speech around, would it be f
 Okay. All right. Yep.
 
 [02:38:38] Art Bell:  
-Well, I'm glad that answered it for you. That was a lot of pain to go through to get all that, but yes. What is played forward can be played in reverse. What is played in reverse, will be indeed what was said forward. In other words, put another way, reverse speech is nothing but a precise, mere image of what is said forward, but in reverse. I hope that doesn't confuse you. Wildcard line, you're on the air.
+Well, I'm glad that answered it for you. That was a lot of pain to go through to get all that, but yes. What is played forward can be played in reverse. What is played in reverse, will be indeed what was said forward. In other words, put another way, reverse speech is nothing but a precise mirror image of what is said forward, but in reverse. I hope that doesn't confuse you. Wildcard line, you're on the air.
 
 [02:39:09] Caller 18:  
 Good morning, Art.
