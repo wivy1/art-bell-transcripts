@@ -668,7 +668,13 @@ Yellow eyes are not good. They're not quite as bad as glowing red eyes, but they
 Who knew?
 
 [00:37:08] Art Bell:  
-I appreciate your call, sir. Thank you. Thank you. And again, folks, I have got a class A ghost photograph on the website right now. Again, I go through hundreds, no, thousands of ghost photographs that are sent to me, rejecting ninety nine point nine percent, just because of you know what I don't You can look and you can generally tell it was a camera strap and a blur. It was a lighting anomaly of some sort. Or there, you can make a lot of calls and reject a lot very easily. But there are a certain percentage you cannot reject easily. And I've got one up there like that right now. I would be most interested in your opinion of this photograph taken in Indonesia. I think we have captured a ghost here, or somebody has. East of the Rockies, you are on the air. Hello.
+I appreciate your call, sir. Thank you.
+
+[00:37:11] Caller 10:  
+Thank you.
+
+[00:37:12] Art Bell:  
+And again, folks, I have got a class A ghost photograph on the website right now. Again, I go through hundreds, no, thousands of ghost photographs that are sent to me, rejecting ninety nine point nine percent, just because of you know what I don't You can look and you can generally tell it was a camera strap and a blur. It was a lighting anomaly of some sort. Or there, you can make a lot of calls and reject a lot very easily. But there are a certain percentage you cannot reject easily. And I've got one up there like that right now. I would be most interested in your opinion of this photograph taken in Indonesia. I think we have captured a ghost here, or somebody has. East of the Rockies, you are on the air. Hello.
 
 [00:38:01] Caller 11 (Tawasi):  
 Hello, Art. This is Tawasi.
