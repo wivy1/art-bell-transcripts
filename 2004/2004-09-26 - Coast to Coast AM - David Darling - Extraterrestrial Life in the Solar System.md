@@ -2156,25 +2156,25 @@ Yeah, yeah, and I know people have seen these things. I know somebody personally
 You've got to stay close to the phone for me. There you go.
 
 [02:27:42] David Darling:  
-Of a large triangle, you know, maybe hundred feet across something like that yes typical size yes lit up like a Christmas tree not hiding that's the interesting thing about and they don't seem to be
+Of a large triangle, you know, maybe hundred feet across, something like that. Yes, typical size, yes. Lit up like a Christmas tree. Not hiding. That's the interesting thing about them. They don't seem to be.
 
 [02:27:55] Art Bell:  
-Well actually even beyond that Professor, NIDS did a study on these triangular craft and found that they tend to frequent the interstate highways
+Well, actually, even beyond that, Professor, NIDS did a study on these triangular craft and found that they tend to frequent the interstate highways.
 
 [02:28:04] David Darling:  
-I know and in populated areas like they're going out of their way brazenly to
+I know, and in populated areas, like they're going out of their way brazenly to
 
 [02:28:08] Art Bell:  
-That's right
+That's right.
 
 [02:28:09] David Darling:  
-Expose themselves and that's weird I mean if it's a covert military operation why would they do that
+Expose themselves. And that's weird. I mean, if it's a covert military operation, why would they do that?
 
 [02:28:14] Art Bell:  
-They wouldn't
+They wouldn't.
 
 [02:28:15] David Darling:  
-If it's extraterrestrials why would they do that so it presents a huge mystery because you know they're putting themselves out in plain view apparently and they're on the increase and it's difficult to explain why something would plant itself in that way, but obviously people are seeing things, and they're not you know they're not regular planes; they block out part of the sky.
+If it's extraterrestrials, why would they do that? So it presents a huge mystery because, you know, they're putting themselves out in plain view, apparently, and they're on the increase, and it's difficult to explain why something would plant itself in that way, but obviously people are seeing things, and they're not, you know, they're not regular planes; they block out part of the sky.
 
 [02:28:40] Art Bell:  
 Well, that's the point I was trying to make earlier, Professor. I saw this thing; it was defying gravity. It wasn't flying.
