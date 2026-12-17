@@ -801,10 +801,10 @@ The center of the universe. You can't even imagine. There are so there. You can'
 Dannion, hold tight, hold tight right there. I'm going to go ahead and run this as bumper. This is a group called Cusco, and this was inspired by a trip to Cusco, Peru. You're listening to Dreamland. I'm Art Bell. We'll be right back.
 
 [01:20:58] Ross Mitchell:  
-Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255 one eight hundred six one eight T A L K. First time callers, area code 702-727-1222 702-727-1222 or the wildcard line at area code 702-727-1295 seven two seven one two nine five in the seven zero two area code. Now again, here's Art Bell. Here
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First time callers, area code 702-727-1222, 702-727-1222, or the wildcard line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [01:21:26] Art Bell:  
-Again, I am from the high desert to the world via the internet and this whole great country way beyond. It's good to be here. I I guess I'm going to repeat something I said earlier, and it really falls right in with what Dannion has been saying regarding change on the way. Oh, there's change on the way. All right, all right. Back now to my guest, Dannion Brinkley. And during the news, I left some of Cusco on. I just sort of let it go through the news. You didn't hear it, but Dannion did hear it.
+Here again, I am from the high desert to the world via the internet and this whole great country way beyond. It's good to be here. I guess I'm going to repeat something I said earlier, and it really falls right in with what Dannion has been saying regarding change on the way. Oh, there's change on the way. All right, all right. Back now to my guest, Dannion Brinkley. And during the news, I left some of Cusco on. I just sort of let it go through the news. You didn't hear it, but Dannion did hear it.
 
 [01:21:57] Dannion Brinkley:  
 It was terrific.
