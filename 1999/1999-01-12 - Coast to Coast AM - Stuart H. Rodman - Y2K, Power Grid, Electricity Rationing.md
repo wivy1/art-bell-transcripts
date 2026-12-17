@@ -2353,7 +2353,7 @@ Well, my pleasure. Thanks again.
 [02:10:15] Art Bell:  
 All right, in some markets, we'll be back with more. Stay right where you are, or as the old saying goes, and don't touch that dial.
 
-[02:10:55] Ross Mitchell:  
+[02:10:55] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the USA, then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wild Card Line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [02:11:39] Art Bell:  
