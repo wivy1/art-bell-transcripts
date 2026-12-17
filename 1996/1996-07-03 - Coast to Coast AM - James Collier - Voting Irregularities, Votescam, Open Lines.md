@@ -3433,7 +3433,7 @@ That's right. Well, you have a good day.
 All right. Thank you, and take care. You do have to think about that one a little bit, don't you? I mean, what if they would have gone back to communism, but somebody managed to rig it so that the reforms continued west of the Rockies? You're on the air. Hello.
 
 [02:51:23] Caller 38:  
-Hi, Art. Good morning. I haven't heard you do an update lately on Art's parts, and I was just wondering what's the status of that right now.
+Hi, Art. Good morning. I haven't heard you do an update lately on Art's Parts, and I was just wondering what's the status of that right now.
 
 [02:51:30] Art Bell:  
 More serious all the time. There's going to be a big update on them this Sunday on Dreamland. All right. They're undergoing some very significant testing at the moment.
