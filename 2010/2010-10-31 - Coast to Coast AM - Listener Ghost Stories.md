@@ -69,10 +69,10 @@ Okay, I'll remember that.
 All right, listen. Thank you very, very much for the first ghost story tonight.
 
 [00:16:21] Caller 1 (John):  
-Thank you.
+Thank you. Take care.
 
 [00:16:22] Art Bell:  
-And take care. You know, it's a good thing there was a history, or he'd probably be dead. He'd be the one to be the ghost. Oh gosh! All right, a wild card line without a name. You're a ghost, I guess. Until we catch up with you, you're on the air.
+You know, it's a good thing there was a history, or he'd probably be dead. He'd be the one to be the ghost. Oh gosh! All right, a wild card line without a name. You're a ghost, I guess. Until we catch up with you, you're on the air.
 
 [00:16:41] Caller 2 (Crystal):  
 Hello, Art.
