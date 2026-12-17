@@ -716,7 +716,7 @@ And you're assuming that they can't see you, and so you feel rather safe.
 Correct.
 
 [00:58:07] Morgan Spence:  
-And even if the other person on the other side isn't really a danger to you, if suddenly they can see you suddenly feel vulnerable.
+And even if the other person on the other side isn't really a danger to you, if suddenly they can see you, you suddenly feel vulnerable.
 
 [00:58:13] Art Bell:  
 I'll tell you what else will do it. If they get up from their chair and go on the window and say, "Hey, you in there?"
@@ -725,16 +725,16 @@ I'll tell you what else will do it. If they get up from their chair and go on th
 Exactly, exactly. It's just sort of a you know thinking that you're undetected, and then realizing that you are detected is unnerving. That's just a normal response of any sort of being, I would think.
 
 [00:58:33] Art Bell:  
-All right, but if so many here's another one for you, if all across the country, and other parts of the world, I'm getting email and letters from people who are seeing these beings now, who haven't seen them before, or have just begun to see them as you did early in life. This is a relatively new phenomena. In other words, for sure, this wasn't going on a hundred years ago. It wasn't going on two hundred years ago. It would have been written about. You know, maybe the beings were there, but what I'm saying is, the new aspect of the phenomena is that we're beginning to see them in large numbers. I might add, and so something is driving that. Any thoughts on what?
+All right, but if so many here's another one for you, if all across the country, and other parts of the world, I'm getting email and letters from people who are seeing these beings now, who haven't seen them before, or have just begun to see them as you did early in life. This is a relatively new phenomenon. In other words, for sure, this wasn't going on a hundred years ago. It wasn't going on two hundred years ago. It would have been written about. You know, maybe the beings were there, but what I'm saying is, the new aspect of the phenomena is that we're beginning to see them in large numbers. I might add, and so something is driving that. Any thoughts on what?
 
 [00:59:19] Morgan Spence:  
-Well, I do believe it has to do with electromagnetic energy and other types of energies, and there's so much of it. One of the things that I've learned from speaking to many different people, doing interviews with them, is that the more electronic gadgets they have in their homes, and of course lasers as well, but not just laser, it could be television, radio, any number of things.
+Well, I do believe it has to do with electromagnetic energy and other types of energies, and there's so much of it. One of the things that I've learned from speaking to many different people, doing interviews with them, is that the more electronic gadgets they have in their homes, and of course lasers as well, but not just lasers. It could be television, radio, any number of things.
 
 [00:59:44] Art Bell:  
-Well, you know, if that's it, I should be seeing armies of them. I have more electronics and microwave flying around here than the man in the moon, and I haven't seen one shadow being yet.
+Well, you know, if that's it, I should be seeing armies of them. I have more electronics and microwaves flying around here than the man in the moon, and I haven't seen one shadow being yet.
 
 [00:59:56] Morgan Spence:  
-Well, my question would be: Are the windows and doors open frequently in that dwelling.
+Well, my question would be: Are the windows and doors open frequently in that dwelling?
 
 [01:00:02] Art Bell:  
 No, no, they're not. Well, we open windows for fresh air here in the desert at night in the summer. Let me qualify what I said. Here's how all of this began, and I actually have seen something in my peripheral vision. In fact, when I began the program Dreamland many years ago, I wrote an intro to Dreamland which said, "Seeing a thing seen from the corner of your eye in a flash, or something like that." I'm paraphrasing what I said, but something like that. Things seen just at the very edge of vision in your peripheral vision. Now I've seen things move like that, but I have never seen anything dead on. What I would describe as a just sort of a quick movement out of corner of my eye that I've seen.
@@ -839,7 +839,7 @@ Define demon.
 Well, demon meaning, you know, in the biblical sense of evil spirits or something like that.
 
 [01:13:15] Art Bell:  
-All right. Representative of the foraged one.
+All right. Representative of the forked one.
 
 [01:13:18] Morgan Spence:  
 Exactly.
