@@ -32,7 +32,7 @@ Grant Cameron, and you sent me some email, didn't you, Grant?
 Yep.
 
 [00:03:50] Art Bell:  
-Saying that you actually were the caller who called Dick Cheney, and I'm not familiar with the Diane Rehm show, and you said it was what NPR or something?
+Saying that you actually were the caller who called Dick Cheney, and I'm not familiar with The Diane Rehm Show, and you said it was, what, NPR or something?
 
 [00:04:00] Grant Cameron:  
 Yeah, and it's a show out of Washington, and she has quite a few of the Washington insiders on her show from time to time.
@@ -74,7 +74,7 @@ And here you are in Canada, and you start, I guess, dialing, wanting to ask a qu
 Yep, first caller's through.
 
 [00:04:48] Art Bell:  
-You were the first caller through. It's like winning the lottery. And so obviously the vice president is not going to really be ready for what you're about to ask. I what did they screen your call?
+You were the first caller through. It's like winning the lottery. And so obviously the vice president is not going to really be ready for what you're about to ask. I... what... did they screen your call?
 
 [00:05:02] Grant Cameron:  
 They did, yes.
@@ -86,7 +86,7 @@ Would you tell them? You certainly- you couldn't have told them you were going t
 Yeah, yeah.
 
 [00:05:08] Art Bell:  
-You did.
+You did?
 
 [00:05:09] Grant Cameron:  
 Yeah. Well, she's had a few. She had Anthony Lake, who was the national security advisor for President Clinton, on there. He faced the UFO question. She's had Carter on a couple times. I actually was on with Carter one time, but didn't get to ask the question. The show ended. He's faced the UFO question on that show, so it's not that unusual that they would- they screened it. She just said that she wanted it short and sweet because he was only taking- I think he took about five questions. That was it. He was only on for about three quarters of an hour, and part of it was the interview.
@@ -110,7 +110,7 @@ Eyes and are quite. You're quite a historian on this issue. I can see.
 Right, I'm fairly interested in the- you know, instead of going to people in the Air Force or something, to me it made sense to somebody go after the chief executive officer. The whole thing.
 
 [00:06:30] Art Bell:  
-Go right to the top. Always sure. Why? Why not? But a Canadian, it's. You weren't just trying to embarrass our vice president.
+Go right to the top, always. Sure. Why? Why not? But a Canadian, a Canadian, it's... you weren't just trying to embarrass our vice president?
 
 [00:06:44] Grant Cameron:  
 No, no, no.
@@ -122,7 +122,7 @@ I mean, out of Canadian nationalistic fervor.
 No, no.
 
 [00:06:48] Art Bell:  
-Okay. All right, so you called and you got through and you got the vice president of the United States and you asked him, a what?
+Okay. All right, so you called and you got through and you got the vice president of the United States and you asked him what?
 
 [00:06:57] Grant Cameron:  
 Well, for the record, I'll give you the actual question that I asked him.
