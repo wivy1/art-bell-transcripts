@@ -679,7 +679,7 @@ But I think that Grant's argument was that even if there are errors, if they're
 Not errors. They're just spelling style,
 
 [01:38:16] Art Bell:  
-Or whatever you want to call it. Inaccuracy is from what originally was intended. How about if we use that phrase? That it wouldn't destroy the Bible code. It would just perhaps cripple it a little bit. But you would see enough of the code because-
+Or whatever you want to call it. Inaccuracies from what originally was intended. How about if we use that phrase? That it wouldn't destroy the Bible code. It would just perhaps cripple it a little bit. But you would see enough of the code because-
 
 [01:38:32] Michael Heiser:  
 Not in this fifteen verse sample. You take 115 letter differences in the span of only 990 letters.
@@ -709,10 +709,10 @@ And are there variants between those?
 Between those texts, yes. One B probably favors. Let me get this right. B probably favors the Septuagint a little bit more than A. But
 
 [01:39:20] Grant Jeffrey:  
-The fact A is the variant there between the two. Doesn't that argue that what you've got is error or variation that is occurring in the Dead Sea Scrolls? The those people who translated the King James Bible, many of us from our tradition believe that God basically not only inspired the word, but was assured it was transmitted and carried down. Not necessary that there's not a letter wrong anywhere, but the fact that in the Dead Sea Scrolls you have variant readings when you have multiple examples of a particular passage, doesn't that argue that perhaps the Dead Sea Scrolls, well, they're fantastic to confirm the basic text, that the basic meaning, and it does prove that the words have been transmitted, the message has not been lost or even altered. That in fact the variant spellings in that that is not necessary that's the one you should go with.
+The fact that A is a variant there between the two, doesn't that argue that what you've got is error or variation that is occurring in the Dead Sea Scrolls? The those people who translated the King James Bible, many of us from our tradition believe that God basically not only inspired the word, but was assured it was transmitted and carried down. Not necessarily that there's not a letter wrong anywhere, but the fact that in the Dead Sea Scrolls you have variant readings when you have multiple examples of a particular passage, doesn't that argue that perhaps the Dead Sea Scrolls, well, they're fantastic to confirm the basic text, that the basic meaning, and it does prove that the words have been transmitted, the message has not been lost or even altered. That in fact the variant spellings in that that is not necessary that's the one you should go with.
 
 [01:40:24] Michael Heiser:  
-No, it doesn't prove that at all because I think we're missing the point between errors and as in manuscript differences.
+No, it doesn't prove that at all because I think we're missing the point between errors, as in manuscript differences.
 
 [01:40:31] Art Bell:  
 May I ask about a difference?
@@ -736,16 +736,16 @@ That is correct. Correct. Okay.
 I just people who are going to the page, I think, should understand that.
 
 [01:40:52] Michael Heiser:  
-The same scribes who wrote the great who copied the great Isaiah scroll used the same spelling conventions as the one who did Isaiah B, which is far less complete. Isaiah, the great Isaiah scroll, is the one that I took the example from, and that is within the Masoretic tradition. Well, is your contention that we're not talking about different text families? We're not talking about word disagreements between text families. We're talking about letter differences, which is crucial for the code. And I think that the Dead Sea Scrolls, particularly this example, is completely undermining the point.
+The same scribes who wrote the great- who copied the Great Isaiah Scroll used the same spelling conventions as the one who did Isaiah B, which is far less complete. Isaiah, the great Isaiah scroll, is the one that I took the example from, and that is within the Masoretic tradition. Well, is your contention that we're not talking about different text families? We're not talking about word disagreements between text families. We're talking about letter differences, which is crucial for the code. And I think that the Dead Sea Scrolls, particularly this example, is completely undermining the point.
 
 [01:41:26] Grant Jeffrey:  
 Is your contention that in the Torah that it's also that you've got hopeless degree of variance between the Dead Sea Scrolls and the Masoretic in the Torah?
 
 [01:41:36] Michael Heiser:  
-Yeah, they use the same spelling conventions. It's not we're not talking about hopeless errors. Okay, we're talking about spelling. Again, color versus you know, or versus our. It's just a fact. But the fact that the Bible code occurred. Hold on one second.
+Yeah, they use the same spelling conventions. It's not we're not talking about hopeless errors. Okay, we're talking about spelling. Again, color versus, you know, O-R versus O-U-R. It's just a fact. But the fact that the Bible code occurred. Hold on one second.
 
 [01:41:53] Art Bell:  
-No, no. Let me interject something. If you took a British book, a contemporary British book, and its American equivalent, and throughout the book, or in special places at least, there was a code. Is it not probable that there would be enough similar letters, or the similarities would be so much greater than the disparities, that if there was a code, you would see signs of the code. You could begin to verify signs of the code, despite the errors.
+No, no. Let me interject something. If you took a British book, a contemporary British book, and its American equivalent, and throughout the book, or in special places at least, there was a code, is it not probable that there would be enough similar letters, or the similarities would be so much greater than the disparities, that if there was a code, you would see signs of the code. You could begin to verify signs of the code, despite the errors.
 
 [01:42:24] Michael Heiser:  
 Well, the way to apply your question is: let's say we took a British book, and we did ELS sequencing to it, and then along comes a guy like me that says, "Wait a minute, take out all the U's from O-U-R endings,
@@ -754,7 +754,7 @@ Well, the way to apply your question is: let's say we took a British book, and w
 Right,
 
 [01:42:39] Michael Heiser:  
-And see what you get.
+And see what you get."
 
 [01:42:40] Art Bell:  
 Right, and there would be others.
