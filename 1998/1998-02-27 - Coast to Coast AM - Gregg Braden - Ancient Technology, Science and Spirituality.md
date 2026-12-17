@@ -226,7 +226,7 @@ No.
 [00:19:27] Art Bell:  
 Nowhere near 20%. All right, hold on. We'll be back to you. I know I'm kind of hung up on that, but I'm so in touch with all of you out there, and 80% of you, I know, are going to say baloney. I'm ready, man. I can handle it. Give me an ancient civilization. Let me know that I was genetically constructed from somebody else. I don't have a problem with that. 80% of you, but fully, 20% of you couldn't even begin to handle it. I rest my case. This is Coast to Coast AM.
 
-[00:20:27] Ross Mitchell:  
+[00:20:27] Ross Mitchell (recording):  
 From the Kingdom of Nye, more Coast to Coast AM with Art Bell. Here again is Art.
 
 [00:20:34] Art Bell:  
@@ -526,7 +526,7 @@ You know, they went up on the shuttles for testing, and once they were testing, 
 [00:39:59] Art Bell:  
 And that too is another discussion, and maybe we'll have it. We're at the top of the hour. I'm Art Bell. Gregg Braden is my guest, and this, of course, is Coast to Coast AM.
 
-[00:40:29] Ross Mitchell:  
+[00:40:29] Ross Mitchell (recording):  
 From the Kingdom of Nye, Coast to Coast AM continues with Art Bell.
 
 [00:40:35] Art Bell:  
