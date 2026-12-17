@@ -188,10 +188,10 @@ Good evening, Art. How you doing, sir?
 I'm fine.
 
 [00:31:49] Caller 4 (Stephen):  
-Fantastic. Getting kind of deep here, aren't we? Really?
+Fantastic. Getting kind of deep here, aren't we?
 
 [00:31:54] Art Bell:  
-Sometimes it's inevitable.
+Really? Sometimes it's inevitable.
 
 [00:31:56] Caller 4 (Stephen):  
 It sure is. Personally, I've got a few years left to go, and I just rather not think about my demise, if you know what I mean.
@@ -698,10 +698,10 @@ I don't know, Art. I mean, I was only eight years old at the time. I really can'
 Yes, it does. All right. Circulating around the internet recently, there has been a photograph apparently taken by one of your cute little machines of what absolutely looks like a skull. Now, I'm sure you've seen this photograph. Comments?
 
 [01:27:48] Jim Bell:  
-I don't know exactly which one you're talking about, and I'm not trying to be coy, to be honest with you, because I've seen an enormous number of rocks and landforms that you know one could say kind of looks like a skull. It looks like a funny rock or whatever, but I don't know exactly which one you're talking about.
+I don't know exactly which one you're talking about, and I'm not trying to be coy, to be honest with you, because I've seen an enormous number of rocks and landforms that you know one could say kind of looks like a skull. It looks like a funny rock or whatever, but I don't know exactly which one you're talking about, to be honest.
 
 [01:28:12] Art Bell:  
-To be really, maybe one of my web gurus back there can get it quickly posted up on the site.
+Really? Maybe one of my web gurus back there can get it quickly posted up on the site.
 
 [01:28:18] Jim Bell:  
 Okay, that would. I'd be happy to look at that. Yeah,
@@ -960,10 +960,10 @@ Most all private funding now. People visionaries, you know, saying hey, let's lo
 It would be awfully sad if in the end we don't find anything, to contemplate the fact that of all of this, to go back to the movie Contact, what an incredible waste of space!
 
 [02:05:24] Jim Bell:  
-What a waste of space! One of my favorite lines. Yeah, you know, I agree with you, but I also think that we are just in the infancy of doing the search art. I mean, we have the technology, and we've been looking for enough time to survey a you know a tiny number of stars in our neighborhood, and this is a search that can go on for a very long time before we could get positive or negative results. Our galaxy is enormous, and it's just one of you know an enormous number of galaxies, and There may, you know, one possible end result of this may be, and it may not be possible for us to know this, but it may be the case that our galaxy and other galaxies are teeming with civilizations, advanced civilizations, and we just have no way of communicating with each other because the distances are so vast. I mean, that that's a possibility.
+What a waste of space! One of my favorite lines. Yeah, you know, I agree with you, but I also think that we are just in the infancy of doing the search art. I mean, we have the technology, and we've been looking for enough time to survey a you know a tiny number of stars in our neighborhood, and this is a search that can go on for a very long time before we could get positive or negative results. Our galaxy is enormous, and it's just one of you know an enormous number of galaxies, and There may, you know, one possible end result of this may be, and it may not be possible for us to know this, but it may be the case that our galaxy and other galaxies are teeming with civilizations, advanced civilizations, and we just have no way of communicating with each other because the distances are so vast. I mean, that that's a possibility. I have no idea.
 
 [02:06:20] Art Bell:  
-I have no- there's one other possibility, Professor, and that is that we are being visited. Now, it is very difficult to ignore all of the sightings that there have been and there continue to be. I mean, I certainly can't. I've had my own sightings. Now, these are things that are just completely inexplicable, and I suppose it could be some experimental U.S. Craft that I saw, but it certainly didn't seem that way. And maybe we are being visited. Maybe, perhaps we are being monitored. Have you ever wondered about that?
+There's one other possibility, Professor, and that is that we are being visited. Now, it is very difficult to ignore all of the sightings that there have been and there continue to be. I mean, I certainly can't. I've had my own sightings. Now, these are things that are just completely inexplicable, and I suppose it could be some experimental U.S. Craft that I saw, but it certainly didn't seem that way. And maybe we are being visited. Maybe, perhaps we are being monitored. Have you ever wondered about that?
 
 [02:07:02] Jim Bell:  
 Oh, sure. I think everybody wonders, and you know, people watch enough TV and we're bombarded with this kind of stuff. So of course, everybody wonders. You know, I agree with you that there are many unexplained phenomenon, and some of them may be natural, some of them may be human made, and some of them may have other reasons, other explanations. I don't know how to explain these things personally. I know there have been commissions convened and governments looked into some of these things, and many of them still come out as unexplained. But just as an individual, that doesn't push me over the edge to believing in you know aliens and things like that, because I just haven't I personally haven't experienced any of this myself, so I'm not coming from that perspective. And I just haven't seen evidence that is that you know would stand up in a court of law or even just a crowd of kindergartners.
