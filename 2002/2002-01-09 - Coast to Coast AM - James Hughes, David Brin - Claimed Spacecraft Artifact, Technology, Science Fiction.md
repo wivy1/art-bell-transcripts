@@ -1874,11 +1874,8 @@ The Brookings report. Briefly, you know, the Brookings Institute was commissione
 [01:52:49] David Brin:  
 Yes, I'm familiar with that,
 
-[01:52:51] Art Bell:  
-And
-
 [01:52:51] David Brin:  
-It's the biggest pile lard I ever saw.
+And it's the biggest pile of lard I ever saw.
 
 [01:52:55] Art Bell:  
 Lard.
