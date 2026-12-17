@@ -1528,8 +1528,8 @@ Yes.
 [01:44:35] Art Bell:  
 Yeah, yeah, yes. You know, you're listen. I don't just don't have much more time here. Sorry. But wait a minute. That isn't what I wanted. That isn't what I wanted. That wasn't going to work right anyway. I've got a special piece of music I want for you. This works right. The words just fit just right. Yeah. You roll those war dice. You're rolling the dice.
 
-[01:46:17] Ross Mitchell:  
-Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+[01:46:47] Ross Mitchell:  
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:47:22] Art Bell:  
 It is indeed. Good morning, everybody. We are talking about what else and where it's leading, and it's got lots of directions it can go. We really are opening. Well, I guess you could really say they opened the can of worms, didn't they? And I guess we're going to keep it going. There's no choice. We have to do what's coming. And any reasonable person looking at this agrees it's an act of war, a big, full, no question about it. Not going to interfere with somebody else this time. Act of war. There's no arguments to be made about interfering with some other country's business, they came and they bombed our buildings, killed our people. Clear, act of war. Got to do it. It's just a lot of you need to give more thought to what's a coming, and it could be potentially very serious. It's going to be something to see how it's handled. This is a somebody who apparently tried to volunteer, Robert. Robert, you back in New York?
