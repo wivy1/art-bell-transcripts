@@ -594,19 +594,16 @@ Luba, Americans tend to look at what used to be the Soviet Union or Russia in a 
 No, it never be the same.
 
 [01:04:12] Art Bell:  
-All right, it's
+All right.
 
 [01:04:13] Luba Brezhneva:  
-Impossible. Russia won't go back to the old days.
+It's impossible. Russia won't go back to the old days.
 
 [01:04:16] Art Bell:  
 All right. Well, I think it is important Americans understand that there is a middle ground.
 
-[01:04:21] Luba Brezhneva:  
-All
-
 [01:04:22] Art Bell:  
-Right. Wildcard line, you're on the air with Luba Brezhnev. Whoops, would have been east of the Rockies. You're on the air with Luba Brezhnev. Hello, where are you?
+All right. Wildcard line, you're on the air with Luba Brezhnev. Whoops, would have been east of the Rockies. You're on the air with Luba Brezhnev. Hello, where are you?
 
 [01:04:30] Caller 4 (John):  
 I'm in Florida. This is John.
