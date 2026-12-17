@@ -2488,7 +2488,7 @@ But as I looked at it, it raised up and looked at me in the face. And when our e
 Aye, aye, aye.
 
 [03:49:57] Caller 28 (Francis):  
-And like I said, it wasn't frightening. And the next morning, when I did remember this, I really felt like you know my grandmother was saying, "Please, I'm showing you how close you are. Something.
+And like I said, it wasn't frightening. And the next morning, when I did remember this, I really felt like you know my grandmother was saying, "Please, I'm showing you how close you are. Do something."
 
 [03:50:15] Art Bell:  
 Well, maybe that was the bottom that most alcoholics talk about
@@ -2497,4 +2497,4 @@ Well, maybe that was the bottom that most alcoholics talk about
 That was that morning I called AA, but
 
 [03:50:25] Art Bell:  
-In a way you went. Listen, I'm sorry, I don't mean to cut you short, but the program is ending, and I want to take a moment first to thank everybody for an incredible night tonight, no doubt about it, and also if I might to take just a second to wish all of you and truly a Merry Christmas. And of course we'll be here between Christmas and the New Year for predictions as we do every year, but I really wanted to say Merry Christmas and leave you with the song that Crystal Gayle sang for me, Tata.
+And away you went. Listen, I'm sorry, I don't mean to cut you short, but the program is ending. And I want to take a moment first to thank everybody for an incredible night tonight, no doubt about it. And also, if I might, to take just a second to wish all of you truly a Merry Christmas. And of course we'll be here between Christmas and the New Year for predictions, as we do every year. But I really wanted to say Merry Christmas and leave you with the song that Crystal Gayle sang for me. Ta-ta.
