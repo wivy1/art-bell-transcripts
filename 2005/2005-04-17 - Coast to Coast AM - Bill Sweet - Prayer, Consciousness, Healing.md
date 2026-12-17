@@ -200,10 +200,10 @@ No, don't put it on the air.
 No, I'm not going to. I think it was. I won't. But anyway, she mentioned it. Says you know, it's basically we have an exemption. They have sought an exemption, and I'm thinking, well, if they're telling her that, where's she getting this information? Because I hope that's not a ruse, because your guests, the guests, have been saying one thing, but she's told me we have sought an exemption from that, so it will not apply to us.
 
 [00:34:08] Art Bell:  
-All right. Well, I hope for her sake that that's true. Either way, the fact that they're considering the legislation of that kind of depth is very worrisome. And what happened to individual freedom? I understand we need an FDA and regulations to a certain degree to protect the American public. We don't want some wholesale disaster on our hands, but there are limits, and this so-called Codex seems to be well beyond them as far as the average freedom-loving American is concerned. Good morning. You're on the air, Coast to Coast AM, with Art Bell.
+All right. Well, I hope for her sake that that's true. Either way, the fact that they're considering the legislation of that kind of depth is very worrisome. And what happened to individual freedom? I understand we need an FDA and regulations to a certain degree to protect the American public. We don't want some wholesale disaster on our hands, but there are limits, and this so-called Codex seems to be well beyond them as far as the average freedom-loving American is concerned. Good morning. You're on the air, Coast to Coast AM, with Art Bell. Hello.
 
 [00:34:47] Caller 6 (Paul):  
-Hello. Good morning, Mr. Bell.
+Good morning, Mr. Bell.
 
 [00:34:47] Art Bell:  
 Good morning.
