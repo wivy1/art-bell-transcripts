@@ -874,7 +874,7 @@ I've got a scoop. We are going to talk about time tonight, as we already have be
 [00:37:31] Art Bell:  
 Romantic notion, a secret place in time.
 
-[00:37:35] Ross Mitchell:  
+[00:37:35] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [00:38:21] Art Bell:  
@@ -1570,7 +1570,7 @@ String. Well, a little bit different. The concept is with a rotating cylinder. T
 [01:34:30] Art Bell:  
 Doctor, hold it! Holy smokes, hold it right there. We'll be right back. Oh my goodness! My guest, Doctor David Anderson. I'm Art Bell.
 
-[01:35:41] Ross Mitchell:  
+[01:35:41] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the Wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is coast to coast AM with Art Bell from the Kingdom of Nye.
 
 [01:36:16] Art Bell:  
@@ -2371,7 +2371,7 @@ I will make it. Make it happen.
 [02:36:07] Art Bell:  
 All right, let's make it happen then. Shall we? Maybe with this technology, we won't have quite the same wait. That occur to anybody out there? I'm Art Bell. I've got to tell you, I've-
 
-[02:37:45] Ross Mitchell:  
+[02:37:45] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:38:19] Art Bell:  
