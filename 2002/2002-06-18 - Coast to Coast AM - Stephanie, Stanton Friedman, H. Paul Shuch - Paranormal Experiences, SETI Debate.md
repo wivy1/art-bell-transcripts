@@ -9,7 +9,7 @@ Israel suffers another bombing, bus bombing, and now it's moving. and And will h
 
 President Vicente Fox, Vicente Fox. Somebody sent me an email saying there is no real word for Fox in Spanish. The name Fox, but Fox in Spanish means Zorro. Therefore, the president of Mexico is Zorro. Anyway, Vicente Fox opened to public scrutiny nearly 80 million once-secret files that could expose a government legacy of dirty tricks and the torture and murder of opponents. So he says, you know, it shows that Mexico is now beginning to come clean. 
 
-Now here's some big shaking news for you. You may recall Gordon-Michael Scallion on the program, and he warned to watch of an earthquake on the New Madrid fault. Do you remember that? Well, the New been really quiet except today. It wasn't. There has been an earthquake which shook a wide area around southern Indiana on Tuesday afternoon, according to the U.S. Geological Survey. No immediate reports of damage, though it was felt widely. The earthquake was centered in a rural area. Thank goodness, its potential for damage was low. Johnson said the quake was on the north arm of the New Madrid fault zone. The New Madrid system caused four catastrophic quakes, estimated at magnitude seven or greater, in the Midwest in the years 1811 and 1812. The quakes of over six in 1843 and 1895. Seven other tremors of five or better have happened in the fault system since then. It is said when the big one ran backward. Now, this is a five magnitude earthquake on the New Madrid, and they just don't have. I mean, the last ones were in the 1800s. And again, I remind you, lest people forget this kind of thing. Gordon-Michael Scallion said, " Watch for earthquake or a shake on the New Madrid fault. If that occurs, look out." And so I'm just reminding you of what he said. 
+Now here's some big shaking news for you. You may recall Gordon-Michael Scallion on the program, and he warned to watch of an earthquake on the New Madrid fault. Do you remember that? Well, the New been really quiet except today. It wasn't. There has been an earthquake which shook a wide area around southern Indiana on Tuesday afternoon, according to the U.S. Geological Survey. No immediate reports of damage, though it was felt widely. The earthquake was centered in a rural area. Thank goodness, its potential for damage was low. Johnson said the quake was on the north arm of the New Madrid fault zone. The New Madrid system caused four catastrophic quakes, estimated at magnitude seven or greater, in the Midwest in the years 1811 and 1812. The quakes of over six in 1843 and 1895. Seven other tremors of five or better have happened in the fault system since then. It is said when the big one ran backward. Now, this is a five magnitude earthquake on the New Madrid, and they just don't have. I mean, the last ones were in the 1800s. And again, I remind you, lest people forget this kind of thing. Gordon-Michael Scallion said, "Watch for earthquake or a shake on the New Madrid fault. If that occurs, look out." And so I'm just reminding you of what he said. 
 
 Earlier, I got an email from a young lady, Stephanie, I won't give her last name right now. In New York, that reads: I'm 36 years old. I'm the mother of two children, ages four- fourteen and seven. Two nights ago, my seven-year-old daughter woke horrified. She told me she had seen three aliens, small like children, flying around the room. They were green, had several eyes, and winged, like with big heads. Our cat Boo was in the room, going nuts. He was jumping up and down from the bunk bed to the floor. She said that he was scratching one of these aliens. The cat was then when he scratched it, they all disappeared. There wasn't any blood stains on the bedroom walls. is though a brownish, like something or another that feels slimy, and it just goes on and on. And she gives her phone number, and so I. This is pretty weird stuff, and I thought that I would bring Stephanie on the on the line tonight and get the rest of the story, as Paul would say. Stephanie, welcome to the program.
 
@@ -128,22 +128,16 @@ But.
 So I got rid of that Ouija board. I mean, I would never play with something like that again.
 
 [00:07:56] Art Bell:  
-Yeah, I know. But when when a door is open, someone comes through, and you close the door, all you do is lock it in. Sometimes, and and so I was thinking, here's some sort of evil spirit, perhaps, frankly, inhabiting you. But but but now you're telling me that at one point, it or something warned you of how to escape an otherwise fatal accident. So I
+Yeah, I know. But when when a door is open, someone comes through, and you close the door, all you do is lock it in. Sometimes, and and so I was thinking, here's some sort of evil spirit, perhaps, frankly, inhabiting you. But but but now you're telling me that at one point, it or something warned you of how to escape an otherwise fatal accident. So-
 
 [00:08:21] Stephanie:  
-Don't know what it is.
+I don't know what it is.
 
 [00:08:21] Art Bell:  
-Yeah, that doesn't exactly
+Yeah, that doesn't exactly-
 
 [00:08:23] Stephanie:  
-Have both evil and an angel and
-
-[00:08:24] Art Bell:  
-Evil
-
-[00:08:25] Stephanie:  
-Spirit. I don't know, mixed up there.
+Maybe I have both evil and an angel and an evil spirit. I don't know, mixed up there.
 
 [00:08:27] Art Bell:  
 Maybe two nights ago, what happened in your home?
@@ -188,7 +182,7 @@ Okay. Well, then you should be.
 That's another. That's another program.
 
 [00:10:04] Art Bell:  
-Then you should you should you should be aware then that the bed shaking, shouldn't you?
+Then you should be aware then that the bed shaking, shouldn't you?
 
 [00:10:09] Stephanie:  
 Well, it also happened to me. That was one of my other stories. Was from when I moved here. You know, my bed was shaking too, like two years ago.
@@ -215,7 +209,7 @@ Then our cat Boo starts going crazy again, and he, start clawing around, the bot
 A claw.
 
 [00:11:11] Stephanie:  
-So then I open up the light, and he's screaming, and just then I got out my Bible. I'm trying to say scriptures and everything. I said, " In Jesus' name, you have no power here. Leave my children alone." And I said this a few times. I sat on my son's bed saying this. Then I put the nightlight on, and I left it on all night. And then the next day, I see on top of the bunk beds is like brownish red. They're like pointy marks.
+So then I open up the light, and he's screaming, and just then I got out my Bible. I'm trying to say scriptures and everything. I said, "In Jesus' name, you have no power here. Leave my children alone." And I said this a few times. I sat on my son's bed saying this. Then I put the nightlight on, and I left it on all night. And then the next day, I see on top of the bunk beds is like brownish red. They're like pointy marks.
 
 [00:11:38] Art Bell:  
 Brownish red, pointy marks on the bed.
@@ -263,7 +257,7 @@ I was surprised I even got through to you today. You know, I was praying that I'
 You know, so I know your program there. You know, I'm.
 
 [00:13:15] Art Bell:  
-You know, it sounds like something has a. There's only two possibilities I can think of. One is something has attached itself to you, and it's still there, and you're going to have to do something about
+You know, it sounds like something has a. There's only two possibilities I can think of. One is something has attached itself to you, and it's still there, and you're going to have to do something about it.
 
 [00:13:30] Stephanie:  
 Yeah, I don't know what.
@@ -272,13 +266,13 @@ Yeah, I don't know what.
 Or, or it's coming from you.
 
 [00:13:37] Stephanie:  
-I don't know. I don't know. I also had my a cat, another cat that was 17, and he died. And when he died, he died up in our room here. So the night he died, I buried him out in the back. And when he died, you know we were we were hearing all things up here like thumping and running around. And we were just like scared. My kids were like clinging to me, very scared to death.
+I don't know. I don't know. I also had my a cat, another cat that was 17, and he died. And when he died, he died up in our room here. So the night he died, I buried him out in the back. And when he died, you know we were hearing all things up here like thumping and running around. And we were just like scared. My kids were like clinging to me, very scared to death.
 
 [00:14:03] Art Bell:  
-Mm-hmm. And
+Mm-hmm.
 
 [00:14:04] Stephanie:  
-But I felt it was him, you know, just coming back to say one last goodbye.
+And but I felt it was him, you know, just coming back to say one last goodbye.
 
 [00:14:08] Art Bell:  
 Right.
@@ -302,10 +296,10 @@ So, you're scared.
 I'm scared, because I'm a Christian. I believe, like, you know, we have power, power over the evil, you know.
 
 [00:14:27] Art Bell:  
-Well, didn't you tell me you just said " be gone" in the name of Jesus? And
+Well, didn't you tell me you just said "be gone" in the name of Jesus?
 
 [00:14:31] Stephanie:  
-So it's still not, you know, it wasn't gone, you know.
+And so it's still not, you know, it wasn't gone, you know.
 
 [00:14:34] Art Bell:  
 Yeah, I get that. I get that. You really need-I think-you need to be in touch with somebody, somebody who can really help you out. Somebody.
@@ -373,16 +367,13 @@ Okay. Take care, Steph. All right.
 Good night.
 
 [00:16:19] Art Bell:  
-Good night. All right. That's Stephanie from New York. Yeah, you know, after hearing all of that, and obviously there was more we didn't hear. That's a case I think of. I can only consider two possibilities. But you know who the hell am I? I can only consider that she has allowed something in that is still with her and may always be with her. It echoes last night's program about the Bell Witch, or it's coming from her. You know, young teenage girls, boy, again and again and again, you hear about these stories. But here it is, still with her. Here's something that I would like to help you have you all follow up on for me. It comes from a listener in Toledo, Ohio, Maggie. Maggie, Art, I heard a news story this morning at 8:30 or 9 o'clock on Clear Channel WSPD in Toledo, Ohio. About a bottomless pothole in the middle of the street. Firefighters put a 1,000 foot line down that hole and didn't hit bottom. I only heard part of the story and think they said it was in a place called Washington or Washington Township. Anyway, think this may be another of the bottomless holes like Mel's. Let's do a real quick break. Well, I almost did it again. I get so involved in what I'm doing that I blow right through breaks. I do it all the time. Things on my mind. You. My back is, by the way, threatening to ruin my vacation. My back is really giving me fits right now, and it may steal my vacation from me. I, I hope not. So I'm doing a little back. Get better. Knocks on the wood. All right, listen. We're going to take the regular network break now, and we'll be back shortly with a couple of more items. Boy, there's an awful lot going on out there. Can you believe an earthquake on the New Madrid Fault? Gordon Michael said, " Watch for it." I'm Art Bell, and this from the Left Coast Gives Coast.
+Good night. All right. That's Stephanie from New York. Yeah, you know, after hearing all of that, and obviously there was more we didn't hear. That's a case I think of. I can only consider two possibilities. But you know who the hell am I? I can only consider that she has allowed something in that is still with her and may always be with her. It echoes last night's program about the Bell Witch, or it's coming from her. You know, young teenage girls, boy, again and again and again, you hear about these stories. But here it is, still with her. Here's something that I would like to help you have you all follow up on for me. It comes from a listener in Toledo, Ohio, Maggie. Maggie, Art, I heard a news story this morning at 8:30 or 9 o'clock on Clear Channel WSPD in Toledo, Ohio. About a bottomless pothole in the middle of the street. Firefighters put a 1,000 foot line down that hole and didn't hit bottom. I only heard part of the story and think they said it was in a place called Washington or Washington Township. Anyway, think this may be another of the bottomless holes like Mel's. Let's do a real quick break. Well, I almost did it again. I get so involved in what I'm doing that I blow right through breaks. I do it all the time. Things on my mind. You. My back is, by the way, threatening to ruin my vacation. My back is really giving me fits right now, and it may steal my vacation from me. I, I hope not. So I'm doing a little back. Get better. Knocks on the wood. All right, listen. We're going to take the regular network break now, and we'll be back shortly with a couple of more items. Boy, there's an awful lot going on out there. Can you believe an earthquake on the New Madrid Fault? Gordon Michael said, "Watch for it." I'm Art Bell, and this from the Left Coast is Coast.
 
 [00:18:44] Unknown Speaker 1:  
 Had to give, why did it have
 
-[00:19:27] Unknown Speaker 1:  
-To recharge
-
 [00:19:55] Ross Mitchell:  
-Bell in the Kingdom of Nye, from West of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+To reach Art Bell in the Kingdom of Nye, from West of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:20:31] Art Bell:  
 Well, you know there is kind of like this song says, the one thing I cannot abide is being lied to. And somebody zapped me today, and it's not going to happen again. I can tell you that. All this on top of my back, right? Well, the Chicago Tribune out with a story today saying Deep Throat is over, the mystery solved. Students say, guess who it was? students there say the person who was deep throat was Pat Buchanan? And they've studied the issue and looked at it very carefully, and it was Pat Buchanan. You'd say, Oh, come on, Pat Buchanan, that doesn't make sense. But Pat Buchanan, say the students, was really miffed with President Nixon for his overtures to China. It's so miffed that he became deep throat. That's not me saying that. That's the Chicago Tribune story on what these students had to say. Isn't that interesting? You think it might have been? Could it have been Pat Buchanan? Could it have been? Okay, here we go into the night. There seems to be some dispute. By the way, I'm getting word that there is a big UFO flap possibly going on in, I think it was New Hampshire. And maybe my wife will come in. I know Peter called just prior to the show and said that he couldn't confirm anything yet, but that there was something going on in New Hampshire. He's getting some sort of word. So consider that one sort of as stand. No doubt, we'll say before the night is over in the gray box, and and we'll see what what happens. West of the Rockies, you're on the air. Good morning. Hi.
@@ -391,16 +382,16 @@ Well, you know there is kind of like this song says, the one thing I cannot abid
 I just wanted to call and inform you about the bottomless pit in Seattle, Washington. I think it is.
 
 [00:22:37] Art Bell:  
-Well, let's see what did say. Let's see, about a bottomless hole in the middle of the street, firefighter. So it didn't say, but yeah, what about?
+Well, let's see. What did it say? Let's see, about a bottomless hole in the middle of the street, firefighter. So it didn't say, but yeah, what about?
 
 [00:22:48] Caller 1:  
-It's in King County, Washington. Okay.
+It's in King County, Washington.
 
-[00:22:50] Unknown Speaker 2:  
-Yeah,
+[00:22:50] Art Bell:  
+Okay.
 
 [00:22:51] Caller 1:  
-I heard about it on the radio today. But I guess like the firefighters or the street people went to go try to fix just what they thought was a hole, and that's when they dropped the rope down, and then it just never ended or never stopped, and then they pulled. Well,
+Yeah, I heard about it on the radio today. But I guess like the firefighters or the street people went to go try to fix just what they thought was a hole, and that's when they dropped the rope down, and then it just never ended or never stopped, and then they pulled it. Well,
 
 [00:23:03] Art Bell:  
 I'll tell you, there's something about Washington State, isn't there?
@@ -433,10 +424,10 @@ This is this is under a street.
 Uh huh. So I would say that it probably disappeared because I don't see people building a street over a bottomless hole.
 
 [00:23:38] Art Bell:  
-Wow, I wonder how many Chevys have gone down there. I
+Wow, I wonder how many Chevys have gone down there.
 
 [00:23:40] Caller 1:  
-Don't know.
+I don't know.
 
 [00:23:41] Art Bell:  
 Fords.
@@ -502,13 +493,7 @@ Yeah, that stress is terrible. You're pulling up, and you know you're like an A-
 I know, but those things are-they were built like.
 
 [00:25:34] Caller 2 (Don):  
-Oh yeah, they were. But
-
-[00:25:35] Art Bell:  
-You're putting
-
-[00:25:35] Caller 2 (Don):  
-Thirty years of. I know. I would. I was within. I've been with the airlines for thirty-three years.
+Oh yeah, they were. But you're putting thirty years of- I know. I would. I was within. I've been with the airlines for thirty-three years.
 
 [00:25:41] Art Bell:  
 Yeah. Anyway, I got two stories on why they're grounded. One because of the crash, and two because the winds were so fierce in Colorado, they couldn't fly today. So I don't know. Maybe maybe both are true.
@@ -592,10 +577,10 @@ But what this picture is telling me, because I was looking for a job and I don't
 Yes.
 
 [00:29:12] Caller 3:  
-So this picture is telling me that my son is sending me the message, don't work at a mall because behind him there's hardly anybody in that mall. There are two women walking in front. I've got the printout in front of me. Him standing right in front of the scaffolding and men are working on it. Do
+So this picture is telling me that my son is sending me the message, don't work at a mall because behind him there's hardly anybody in that mall. There are two women walking in front. I've got the printout in front of me. Him standing right in front of the scaffolding and men are working on it.
 
 [00:29:29] Art Bell:  
-You think that? Do you think that's the message, really?
+Do you think that? Do you think that's the message, really?
 
 [00:29:31] Caller 3:  
 I do.
@@ -664,13 +649,25 @@ Okay.
 All right, sir. Well, thank you, and have a good evening.
 
 [00:31:56] Art Bell:  
-You have one yourself. Yeah. You know that hit me right between the eyes, as it did a zillion other people. I mean, this is pretty fresh in everybody's mind. What Gordon said about the New Madrid fault. Now there will be others. I say, as little controversy about what fault line it's on, but according to CNN, it was New Madrid, east of the Rockies. You're on the air. Good morning. Hello. Hi. Turn your radio off, please. Sure. It's always number one. Where are you calling from? How you doing?
+You have one yourself. Yeah. You know that hit me right between the eyes, as it did a zillion other people. I mean, this is pretty fresh in everybody's mind. What Gordon said about the New Madrid fault. Now there will be others. I say, as little controversy about what fault line it's on, but according to CNN, it was New Madrid, east of the Rockies. You're on the air. Good morning. Hello. Hi. Turn your radio off, please.
+
+[00:32:25] Caller 5:  
+Sure.
+
+[00:32:25] Art Bell:  
+It's always number one. Where are you calling from?
 
 [00:32:27] Caller 5:  
-I'm calling from Cape Cod.
+How you doing? I'm calling from Cape Cod, Art.
 
 [00:32:30] Art Bell:  
-Our Cape Cod. All right. Nice to hear from you. well, actually, good to hear from you since you called.
+Cape Cod. All right.
+
+[00:32:31] Caller 5:  
+Nice to hear from you.
+
+[00:32:33] Art Bell:  
+Well, actually, good to hear from you since you called.
 
 [00:32:35] Caller 5:  
 Great. Actually, just wanted to comment on the wildfires happening right now.
@@ -679,10 +676,10 @@ Great. Actually, just wanted to comment on the wildfires happening right now.
 God, it's awful,
 
 [00:32:43] Caller 5:  
-Isn't
+Isn't it?
 
 [00:32:44] Art Bell:  
-It? Yeah, awful.
+Yeah, awful.
 
 [00:32:45] Caller 5:  
 Yeah,
@@ -702,11 +699,8 @@ Sure.
 [00:32:58] Art Bell:  
 Okay, proceed.
 
-[00:32:59] Unknown Speaker 3:  
-Okay.
-
 [00:32:59] Caller 5:  
-I mean, basically, what do you think should happen to that woman there?
+Okay. I mean, basically, what do you think should happen to that woman there?
 
 [00:33:06] Art Bell:  
 Oh, yeah. Let me talk a little bit about that. He refers to the Forest Service employee who allegedly. This is an incredible story about how this big fire got started. Allegedly, oh, I guess out in the forest, she got a letter from her ex-husband, and I guess she was so angry, she burned the letter. And it is alleged that's what began the fire, this whole fire. And so they're thrashing all that out. I, I, you know, I don't know. You know, I just, I don't know. On the one hand, how to look at this. You know, if you were, if you were a judge, how to look at this. She, she was probably really angry, and I doubt she intended to start a forest fire. So I don't know enough of the details to say what I think ought to happen. Letter from an ex-husband. Yeah, yeah. West of the Rockies, you're on the air. Hello.
@@ -730,10 +724,10 @@ Yeah, it's there's a back machine that certain physical therapists and chiroprac
 A back machine.
 
 [00:34:57] Caller 6:  
-Yeah, it's a very expensive. It's a fifty thousand dollar machine. Oh
+Yeah, it's a very expensive. It's a $50,000 machine.
 
 [00:35:00] Art Bell:  
-My God!
+Oh my God!
 
 [00:35:01] Caller 6:  
 Only certain of the you know physical therapy, sports injury offices have it. But find one of those, and I'm promising you, it'll it'll work a miracle for you. It helps for me.
@@ -748,7 +742,7 @@ Yeah, the other issue that I wanted to ask if you could ever get those four Army
 Yeah, I interviewed them.
 
 [00:35:29] Caller 6:  
-Yeah, I just I know that you had interviewed them years ago. I wondered if you'd done a recent one or
+Yeah, I just I know that you had interviewed them years ago. I wondered if you'd done a recent one or not?
 
 [00:35:35] Art Bell:  
 No. The story. I appreciate the call, but the story hasn't changed. It was a very strange story involving a Ouija board and soldiers that went AWOL and ended up in Florida, and I interviewed them years ago. And there's not been a change to that story yet. It was weird then. It's weird now. Very very strange story. First time caller line. You're on the air. Hello.
@@ -802,10 +796,10 @@ Hi, Art.
 Hi.
 
 [00:38:10] Caller 8:  
-I want to give
+I want to give you-
 
 [00:38:10] Art Bell:  
-You. Turn your radio off, please.
+Turn your radio off, please.
 
 [00:38:12] Caller 8:  
 Okay, hang on, man.
@@ -817,13 +811,13 @@ Okay, always, folks, have it next to you so that you can turn it off the minute 
 Yes.
 
 [00:38:20] Caller 8:  
-Okay. I want to give you something because you have been giving us something for so long. we've completely gotten rid of our TV. We don't have cable anymore.
+Okay. I want to give you something because you have been giving us something for so long. We've completely gotten rid of our TV. We don't have cable anymore.
 
 [00:38:30] Art Bell:  
 Really.
 
 [00:38:30] Caller 8:  
-And
+And we've got-
 
 [00:38:31] Art Bell:  
 Big move. That's a big move. Who made the decision?
@@ -843,14 +837,11 @@ Oh, I hope so. If my back will permit me to walk straight, I'm sort of bowed a l
 [00:39:24] Caller 8:  
 Yeah.
 
-[00:39:25] Art Bell:  
-It's
-
 [00:39:25] Caller 8:  
-Sort of like when with your vehicles. My mom always told me, don't talk about when you have extra money in front of your vehicles or your. Or
+It's sort of like when with your vehicles. My mom always told me, don't talk about when you have extra money in front of your vehicles or your portfolio.
 
 [00:39:33] Art Bell:  
-They'll take it. Or they'll take it, right?
+Or they'll take it. Or they'll take it, right?
 
 [00:39:35] Caller 8:  
 Uh huh.
@@ -864,11 +855,11 @@ I recently had a conversation in my Firebird. I've got a Firebird Trans Am. I ba
 [00:40:29] Unknown Speaker 1:  
 Up
 
-[00:41:12] Unknown Speaker 4:  
+[00:41:12] Unknown Speaker 2:  
 From falling
 
 [00:41:44] Ross Mitchell:  
-Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:42:18] Art Bell:  
 It certainly is. This is going to be very interesting and engrossing, and it's a good thing because it will keep my mind off other things. You know, you would imagine, I kind of imagine that the SETI group and Dr. Stanton Friedman, who really is the father of what was discovered about Roswell, would have a whole lot in common, but not necessarily. They're they're both looking for life, but they really don't have a lot in common because one believes that life is here now and or has visited Earth, and the other thinks that we've got to be looking for it light years away. So they do have something in common, and yet they don't. So coming up in a moment, we will have a debate of sorts between Dr. Paul Shuch, also known as Dr. SETI, has been described as a cross between Tom Lehrer and Carl Sagan. Armed with a laptop computer and a classical guitar, he travels the world, making the search for life in space accessible to audiences as diverse as humanity itself. Since the formation of the nonprofit, membership supported SETI League in 1994. The doctor has served as its executive director, coordinating its science mission and delivering hundreds of SETI presentations to thousands of enthusiasts in dozens of countries on five continents and more than half the U.S. At college campuses, science centers, public lecture halls, and on TV and radio, Dr. SETI's unique mix of science and song seeks to educate as well as entertain. He compels the listener to contemplate a fundamental question, which has haunted humankind since we first realized that the points of light in the night-you know, those big points of light-are actually suns. Are we alone? that is a big question, isn't it? And then comes Stanton Friedman, who I'm sure is convinced we are not alone. He received his B.S. and M.S. degree in physics from the University of Chicago, 1955 and 1956, where Carl Sagan also was a classmate. See, they have commonality there. He worked for 14 years as a nuclear physicist for such companies as GE, General Motors, Westinghouse, TRW, Aerojet General Nucleonics, and McDonnell Douglas on such advanced, highly classified, eventually canceled projects as nuclear aircraft, fission and fusion rockets, and nuclear power plants for space. Stan is the original civilian investigator on the Roswell incident. He co-authored *Crash at Corona*, and instigated the Unsolved Mysteries Roswell program. He was heavily involved in both the 1979 documentary UFOs Are Real, and the 1993 and 96 videos Flying Saucers Are Real. Stan has provided testimony to congressional hearings, appeared twice at the United Nations, pioneered many aspects of ufology, including Betty Hill's star map work, crashed saucers analysis, of the Delphos physical trace case, and challenges to the SETI. So coming up in just a moment, these two gentlemen head to head. First, from way the heck up north and east comes Stanton Friedman. Stanton, are you there?
@@ -955,7 +946,7 @@ Okay, but that's not a giant point of disagreement, really. Not really. I mean, 
 Well, Stan and I have the same goal, Art, and we also have differing ways of getting there, and we are working, in my opinion, compatibly with each other.
 
 [00:54:04] Stanton Friedman:  
-Well, the big thing here, Art, is that neither the amateur nor the pro groups, and I think I hope we'll give out information so people can find out about the SETI League because several people I talked to never heard of it, and I said, " Wait a minute, you want to interested in SETI? This is the way to go."
+Well, the big thing here, Art, is that neither the amateur nor the pro groups, and I think I hope we'll give out information so people can find out about the SETI League because several people I talked to never heard of it, and I said, "Wait a minute, you want to interested in SETI? This is the way to go."
 
 [00:54:20] Art Bell:  
 Don't worry, we'll get there.
@@ -964,10 +955,10 @@ Don't worry, we'll get there.
 Where either where both groups are in agreement is that no significant part of their resources are being devoted to the only data we have that clearly indicates that there is somebody out there. That is the UFO data. The presumption is that there's nobody coming here because if there were, they'd be looking at that evidence, which is far better than the evidence they have that There's anybody out there sending a signal?
 
 [00:54:47] Art Bell:  
-Well, that's what I was about to ask. Who's got the best evidence? I mean, SETI, both the amateurs and the pros alike, haven't found a damn thing yet. That's right. No big wows yet. Well,
+Well, that's what I was about to ask. Who's got the best evidence? I mean, SETI, both the amateurs and the pros alike, haven't found a damn thing yet. That's right. No big wows yet.
 
 [00:54:58] H. Paul Shuch:  
-In that regard, Art, I've got to state that the SETI league, with its meager budget, has been just as successful as the professionals
+Well, in that regard, Art, I've got to state that the SETI League, with its meager budget, has been just as successful as the professionals
 
 [00:55:03] Art Bell:  
 In finding nothing.
@@ -994,13 +985,13 @@ Yeah, I wonder why those are your favorites, Stan.
 Well, for an obvious reason, and I think that if the SETI people were looking, and I've just I've been trying to find if they've done any looking. It's not published yet. Any if they have, these two stars are not only just down the street, thirty nine light years away according to the latest data, but they're both sunlike stars, and they're an eighth of a light year apart. So they're thirty five times closer to each other than our star, the sun, is to the nearest other star, Alpha Centauri.
 
 [00:57:50] Art Bell:  
-And I'm told we can't really see them with telescopes from the northern hemisphere. That's
+And I'm told we can't really see them with telescopes from the northern hemisphere.
 
 [00:57:54] Stanton Friedman:  
-A northern
+That's a northern hemisphere object.
 
 [00:57:55] H. Paul Shuch:  
-Hemisphere object. That's true.
+That's true.
 
 [00:57:56] Stanton Friedman:  
 There's one other point about this. These two stars are roughly a billion years older than the sun.
@@ -1027,16 +1018,16 @@ So then you you're not looking for a needle in a haystack. You're looking for a 
 Oh, that's a wonderful analogy. I like that very much. Sure. If you take any one civilization, the odds of it being at the electromagnetic communicative stage right now are slim. On the other hand, if you take enough billions of civilizations, and I think Stan and I both agree that the opportunity is very great for there to be billions of technological civilizations. Sure. If you take enough of them, all at different points along their developmental continuum,
 
 [01:00:05] Art Bell:  
-Well, you're going to find one
+Well, you're going to find one that's like us.
 
 [01:00:06] H. Paul Shuch:  
-That's like us. Then the odds are very good that at any given moment, one of them will be at the electromagnetic leakage stage, and we have a chance of detecting.
+Then the odds are very good that at any given moment, one of them will be at the electromagnetic leakage stage, and we have a chance of detecting.
 
 [01:00:13] Art Bell:  
 Well, then they're going to be like us in a lot of ways. Then, about as advanced technologically. Hold on, gentlemen. It's the bottom of the hour. I'm Art Bell, and this is Coast to Coast AM.
 
 [01:01:29] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The Wild Card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is coast to coast AM with Art Bell from the Kingdom of Nye.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The Wild Card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:02:21] Art Bell:  
 It certainly is. My guests, nuclear physicist Stanton Friedman and Dr. Paul Shuch of the SETI League, and it's a kind of a debate. It's a discussion about how we best decide if we are either encountering or have encountered alien life, or should just keep spending money-not taxpayer money, I would like to add-or even keep the amateurs pointing their dishes into space looking for life that way. Now, there is one thing to add here, and we'll ask about that in a moment. That is that if there's a big signal, you know, a big signal, a strong signal coming in, kind of like in astronomy, you know, you ever notice that astronomers, professional astronomers, are often put into the dirt by the amateurs. The amateurs discover a whole lot more of these comets, it seems like, than the pros do. You ever wonder why that is? Well, it's because the pros are looking at real deep space. The amateurs are looking at pretty close space, and so they find these these comets. Now, an amateur with a smaller dish and a larger beam width is more likely to hear a big signal. The guys at Arecibo-that's something to think about, I suppose. Actually, that's really interesting to think about. So, in other words, we got a signal, and it wasn't from very far away-you know, thirty or forty light years, something like that. Thirty or forty light years. I mean, it means it would take at the speed of light thirty or forty years to get here. So it wouldn't be all that far away. It would be generated by a civilization like ours, or or at about the stage of development that ours is at. So we could imagine then the little green guys running around with cell phones, right?
@@ -1069,7 +1060,7 @@ It's the people who choose to commute that I'm concerned about,
 And I'm interested in their neighbors who would choose to telecommute. And you know, we're both looking for the same thing. We're looking for different manifestations.
 
 [01:05:29] Art Bell:  
-Well, hey, you two, how about this one? Maybe both of you want to move this one around a little bit. Australian scientists claim teleporting success. Now, they have moved in Australia a laser beam from point A to point B, and they say distance really is not an object. Now, it's early teleportation. I'll give you that. But if we're beginning to teleport now, the day is going to come when we can teleport a human being instantly. Now, if we if we can do that, and distance is not a real problem, doesn't that sort of throw a cog in everything?
+Well, hey, you two, how about this one? Maybe both of you want to move this one around a little bit. Australian scientists claim teleporting success. Now, they have moved in Australia a laser beam from point A to point B, and they say distance really is not an object. Now, it's early teleportation. I'll give you that. But if we're beginning to teleport now, the day is going to come when we can teleport a human being instantly. Now, if we can do that, and distance is not a real problem, doesn't that sort of throw a cog in everything?
 
 [01:06:02] H. Paul Shuch:  
 Well, certainly, if we have teleportation technology, we don't need the kinds of space vehicles that that Stan and his colleagues have been studying and looking for. There's going to be a technological continuum, and we are just at the beginning of it. I have no doubt that we are going to discover things we cannot now begin to imagine.
@@ -1102,10 +1093,10 @@ Narrow, right?
 You said it yourself. Very, very narrow. Okay. And with a catalog of a thousand stars out of the four hundred billion stars in our galaxy, they will eventually maybe scratch the surface. Now, this is good research because if you pick right, if you choose well with your candidate stars, you may maximize your chances of success.
 
 [01:08:01] Art Bell:  
-Well, and it suggests. But, but, doctor, why not look at Zeta Reticuli? It's right. It
+Well, and it suggests. But, but, doctor, why not look at Zeta Reticuli? It's right there.
 
 [01:08:05] H. Paul Shuch:  
-Should indeed be. It should indeed be one of the stars on their candidate list, or one of the binaries on their candidate list. However, let me point out that for every star we know, there are billions that we never heard of that do not appear on our list.
+It should indeed be. It should indeed be one of the stars on their candidate list, or one of the binaries on their candidate list. However, let me point out that for every star we know, there are billions that we never heard of that do not appear on our list.
 
 [01:08:18] Art Bell:  
 Yeah, but shouldn't the near neighbors we want? Shouldn't this be like on the top ten of the first ones you would look at?
@@ -1126,10 +1117,10 @@ Well, Stan, you must have thoughts on why it really hasn't been looked at yet by
 There are the straightforward scientific ones. The spectral class is one. The big searches of individual stars, and right now we're talking. I'm aligning this in a sense with the search for planets around other stars, where they're using optical telescopes, but still the basic focus is on certain types of stars because Zeta Reticuli doesn't fall quite within the middle. Now, I would object to the use of the term binary in the traditional sense. The two stars are far enough apart, so there's no problem at all with having independent planetary orbits around either one without influencing the other one. People, when they use the term binary, mean two stars that are revolving around each other, and it's conceivable they actually revolve
 
 [01:11:01] H. Paul Shuch:  
-Around a common center of
+Around a common center of mass.
 
 [01:11:03] Stanton Friedman:  
-Mass. Well, okay, that's true, but still, it's much more difficult to have stationary planetary orbits around that kind of a system than when you've got two separate stars that are close, Zeta One and Zeta Two, are close enough to be useful, but far enough apart to be sort of independent. So it's not too close to your in-laws.
+Well, okay, that's true, but still, it's much more difficult to have stationary planetary orbits around that kind of a system than when you've got two separate stars that are close, Zeta One and Zeta Two, are close enough to be useful, but far enough apart to be sort of independent. So it's not too close to your in-laws.
 
 [01:11:24] Art Bell:  
 Yeah, Stan, are you you are convinced? Are you not that there's a gigantic cover-up that our government is damn well aware of? Of contact?
@@ -1162,10 +1153,10 @@ Stan.
 Sure, but they're not going to share it with us if they're not coming here, and they're not sharing it with us now. I don't think.
 
 [01:14:47] Art Bell:  
-Stan, if Dr. Shuch or his colleagues found something, I mean, really found something, do you think that they would be allowed to just go to the Washington Post or whatever with their a story, or do you think that they would be met by some fellows in suits? I
+Stan, if Dr. Shuch or his colleagues found something, I mean, really found something, do you think that they would be allowed to just go to the Washington Post or whatever with their a story, or do you think that they would be met by some fellows in suits?
 
 [01:15:07] Stanton Friedman:  
-Think that it depends what they find. If they find a from the all sky survey that some star out there, out there meaning tens, dozens, hundreds of light years away, is sending a signal, I don't think anybody would stop them from communicating that. That's very different than saying if they picked up a saucer in an alien body and they want to go public, you know, on national television, I think that's where the trouble would come in, and that's what the government is concerned about. I mean, you know, you're eating your breakfast and you read about hey they picked up a radio signal that might be from an intelligently produced source, you know, pass the butter. But if it landed next door and abducted the daughter of the people next door, then we get a different kind of problem altogether, one that has enormous impacts on the whole question of government. Who speaks for the planet, for example? Who deals with these guys?
+I think that it depends what they find. If they find a from the all sky survey that some star out there, out there meaning tens, dozens, hundreds of light years away, is sending a signal, I don't think anybody would stop them from communicating that. That's very different than saying if they picked up a saucer in an alien body and they want to go public, you know, on national television, I think that's where the trouble would come in, and that's what the government is concerned about. I mean, you know, you're eating your breakfast and you read about hey they picked up a radio signal that might be from an intelligently produced source, you know, pass the butter. But if it landed next door and abducted the daughter of the people next door, then we get a different kind of problem altogether, one that has enormous impacts on the whole question of government. Who speaks for the planet, for example? Who deals with these guys?
 
 [01:16:05] H. Paul Shuch:  
 There are some international protocols in place that address this very question. I'm not certain they would actually be followed in the event of a confirmed.
@@ -1177,10 +1168,7 @@ The governments really haven't had anything to say about those protocols, as you
 Actually, actually, I constantly get in, uh, email from people saying that there is a law against contact between U.S. citizens and alien beings.
 
 [01:16:25] H. Paul Shuch:  
-Do
-
-[01:16:26] H. Paul Shuch:  
-You think that's an enforceable law, Art?
+Do you think that's an enforceable law, Art?
 
 [01:16:27] Art Bell:  
 I don't. I didn't say it was enforceable.
@@ -1216,7 +1204,7 @@ Yes. Yeah. I
 Mean, clearly there are good reasons for national secrecy when working with high levels of technology for military purposes. I have no problem with that. Where I draw the line is that when there is science to benefit all of humankind, let's face it. If you receive a piece of physical evidence of a visitor, that visitor didn't come to visit a particular government. He came to visit our planet. If I receive a confirmed, undeniable, conclusive signal, that wasn't a person-to-person call. That was a call to our entire planet, and and for a government to try to stifle knowledge of it, of course, it probably will happen. Of course, The governments are in the business of misinformation. Maybe they cover up. Maybe they lie.
 
 [01:18:51] Art Bell:  
-Well, you really are in stark disagreement with Seth Shostak, who said, " Look, if we get a signal, there is no way in the world any kind of signal. He doesn't even differentiate any kind of signal. There's no way in the world that the government could keep it secret." You disagree with Seth?
+Well, you really are in stark disagreement with Seth Shostak, who said, "Look, if we get a signal, there is no way in the world any kind of signal. He doesn't even differentiate any kind of signal. There's no way in the world that the government could keep it secret." You disagree with Seth?
 
 [01:19:07] H. Paul Shuch:  
 Well, I believe that governments will probably try. I think long term, they will probably fail, because especially when you have an international effort at the level of the level of cooperation going on within the SETI community, it would be very hard for any one government to pull the plug on a discovery.
@@ -1261,7 +1249,7 @@ Stan, let's try this unfrustrated. We don't have to go that far to find evidence
 Holy mackerel! All right, hold on. Such agreement, I never imagined. Such a stipulation, I never imagined. And yet there it was, from a SETI league guy.
 
 [01:23:25] Ross Mitchell:  
-Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network,
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:24:01] Art Bell:  
 Exactly what it is. My guest, Stanton Friedman, a nuclear physicist and UFO researcher, and Dr. Paul Shuch, who is a SETI League member. In fact, head of the SETI League, and we're having sort of a discussion slash debate about how to look, why to look, why we're looking, what might really be the case. And Dr. Shuch just made very interesting statements, stipulating right at the break that life has visited other life has visited Earth. We'll find out more in a moment. Well, all right. Once again, Stanton Friedman and Dr. Paul Shuch. Dr. Shuch, we've got to immediately follow up because gee, right at break, you said you stipulate that alien life has visited Earth. That's kind of a little bombshell, or is it?
@@ -1312,10 +1300,10 @@ Oh, bad, bad microbe. I'm going to send you to Earth.
 We probably were a penal- Uh-huh. We probably were a penal colony. I see signs of it everywhere. Yeah, corporate America, government, everywhere.
 
 [01:26:37] Stanton Friedman:  
-I mean, look, Georgia and Australia were settled by prisoners. That's right. Anybody in Georgia listening, please don't worry about it. That's not a personal insult. This
+I mean, look, Georgia and Australia were settled by prisoners. That's right. Anybody in Georgia listening, please don't worry about it. That's not a personal insult.
 
 [01:26:47] H. Paul Shuch:  
-Is interesting speculation, but I think we have the opportunity to do some hard scientific research here. Certainly, if we do discover extraterrestrials in whatever form, artifacts, visitation, radio signals, robotic probes-any of these gives us an opportunity to learn a lot more about our origin, our history, and perhaps our future. And that's what's both SETI and Stan's research, which I like to call SETV ( SETV) research for extraterrestrial visitation. Both of these forms of research are seeking the same goal using different tools.
+This is interesting speculation, but I think we have the opportunity to do some hard scientific research here. Certainly, if we do discover extraterrestrials in whatever form, artifacts, visitation, radio signals, robotic probes-any of these gives us an opportunity to learn a lot more about our origin, our history, and perhaps our future. And that's what's both SETI and Stan's research, which I like to call SETV ( SETV) research for extraterrestrial visitation. Both of these forms of research are seeking the same goal using different tools.
 
 [01:27:20] Stanton Friedman:  
 Yeah, but there's a difference in the immediacy. If the government recovered a crash-flying saucer, two of them actually in Roswell, and wreckage pieces as well as bodies, that puts a whole different look at things than say listening for signals.
@@ -1333,10 +1321,10 @@ Okay. Given that something crashed and something was recovered, the question is:
 Well, Doctor Shuch, you did see the infamous Roswell news conference, didn't you, with the dummies that they held up and all the rest of that?
 
 [01:28:18] H. Paul Shuch:  
-Oh well, there's all kinds of misinformation that's being put out. I mean, we know there was no. I mean, that was
+Oh well, there's all kinds of misinformation that's being put out. I mean, we know there was no weather balloon.
 
 [01:28:22] Art Bell:  
-Our
+I mean, that was our balloon.
 
 [01:28:22] H. Paul Shuch:  
 Yeah,
@@ -1383,16 +1371,13 @@ I'm a dual citizen. I turn my face whichever way I feel like, but that's on the 
 Well, we're heard all across Canada, so we'll get lots of reports.
 
 [01:30:41] Stanton Friedman:  
-That's what I. That's why I mentioned it, Art, because I know that you're what 37 cities in Canada. Oh yeah, all a
+That's what I. That's why I mentioned it, Art, because I know that you're what 37 cities in Canada.
 
 [01:30:47] Art Bell:  
-Pleasure.
-
-[01:30:48] Stanton Friedman:  
-And
+Oh, yeah, all over the place, sure.
 
 [01:30:48] H. Paul Shuch:  
-All over the U.S. If you'll indulge me just a second, Art, I have to take advantage of your wonderful transmitter here to say hi to my brother-in-law in Anchorage, listening on KENI 650, and my daughter in San Francisco, listening on 560 KSFO, and of course my wife Muriel in Williamsport, Pennsylvania, 1400 WRAK, where she listens to you.
+And all over the U.S. If you'll indulge me just a second, Art, I have to take advantage of your wonderful transmitter here to say hi to my brother-in-law in Anchorage, listening on KENI 650, and my daughter in San Francisco, listening on 560 KSFO, and of course my wife Muriel in Williamsport, Pennsylvania, 1400 WRAK, where she listens to you.
 
 [01:31:05] Art Bell:  
 You're scattered all over my affiliates, aren't you? You and your family.
@@ -1458,19 +1443,19 @@ My back hurts tonight.
 Well, Stan raises an interesting point about the possibility of time travel, and I will accept that the interstellar traveler hypothesis is an interesting one. The time traveler hypothesis is also an interesting one, and I don't believe we really know which, or maybe some alternative hypothesis. There are a lot of unexplained phenomenon out there. That doesn't mean they don't exist. It just means we haven't yet explained them.
 
 [01:33:55] Stanton Friedman:  
-But the fact that we don't-it doesn't matter how they get here. The question is whether they're here or not. In other words, people come to me with that. Well, how about time travel? I say, look, I don't care whether they get here on the kind of fusion rockets that I worked on forty years ago, God forbid, or any other system you can think of. The question is, are we dealing with intelligent life that originates elsewhere in time and space than planet Earth? My answer is yes. Am I smart enough to know the latest in technology for Zeta Reticulans? Of course not. I haven't been around that long. I don't know that much. Our civilization. I mean, one of the things that's happened in the in the past century is a recognition of how deep our history is. You know, you go back to Bishop Ussher a few hundred years ago, and you know, six thousand years. That's it. That's the lifespan of Earth.
+But the fact that we don't-it doesn't matter how they get here. The question is whether they're here or not. In other words, people come to me with that. Well, how about time travel? I say, look, I don't care whether they get here on the kind of fusion rockets that I worked on forty years ago, God forbid, or any other system you can think of. The question is, are we dealing with intelligent life that originates elsewhere in time and space than planet Earth? My answer is yes. Am I smart enough to know the latest in technology for Zeta Reticulans? Of course not. I haven't been around that long. I don't know that much. Our civilization. I mean, one of the things that's happened in the past century is a recognition of how deep our history is. You know, you go back to Bishop Ussher a few hundred years ago, and you know, six thousand years. That's it. That's the lifespan of Earth.
 
 [01:34:48] H. Paul Shuch:  
 I thought he put it more like four thousand.
 
 [01:34:50] Stanton Friedman:  
-What? I
+What?
 
 [01:34:50] H. Paul Shuch:  
-Thought he's he put it more like four thousand years. Four
+I thought he put it more like 4,000 years.
 
 [01:34:52] Stanton Friedman:  
-Thousand BC.
+4,000 BC.
 
 [01:34:53] H. Paul Shuch:  
 Oh, okay,
@@ -1481,13 +1466,13 @@ Very well.
 Six thousand total years that everything has been here. I interviewed somebody just like that last week.
 
 [01:34:59] H. Paul Shuch:  
-Well, that leads us into into an important question, Stan. Do you believe in a supreme being?
+Well, that leads us into an important question, Stan. Do you believe in a supreme being?
 
 [01:35:04] Stanton Friedman:  
-Depends on how you define it. If you want the astronaut, the chief astronaut for the local neighborhood, I suppose I do. Okay, does that chief astronaut
+Depends on how you define it. If you want the astronaut, the chief astronaut for the local neighborhood, I suppose I do.
 
 [01:35:12] H. Paul Shuch:  
-Is he intelligent, he or she or it? Is an intelligence?
+Okay, does that chief astronaut- is he intelligent, he or she or it? Is this an intelligence?
 
 [01:35:16] Stanton Friedman:  
 I think there may well be some form of what I would call super intelligence because I don't know what else to call it. I think one of the things we get sidetracked when we get into UFOs and radio telescopes about the physical world, and I think aliens would know a great deal about the spiritual world. Call it telepathy and reincarnation and the whole business of you know karma and all this kind of stuff. I think when you study biology, you learn to live a long time and you learn to live a long time and have super super computers. You develop wisdom, and then you might find out that there's more to life than the physical hard stuff. You know the chairs we sit on, the people we see.
@@ -1520,19 +1505,19 @@ You're a cherry picker too, Stan, right?
 Well, I guess you'd have to say yes, Art. I was raised Jewish as well, sang in the choir, you know, the whole business. And my notion-I think it's an insult to the concept of God to think of one little planet, and this is it, and that's all there is, and that's all he's managed to do. Because then he's been a failure. If you look at us, a primitive society, major activity, tribal warfare. My goodness, this is God. But if you look at it as this is an aberrant place that has missed the way, when I said before, primitive society, then it takes on a different you. And you know these are interesting times with what's happening in the Middle East and with everybody invoking God. Most of the world's problems right now seem to be sort of religion based, whether it's India, you know, or the Middle East. And Ireland is simmered down a little bit, but there are serious problems all over the world that have to do with: Is there a God, and whose side is he on or she on? So that's an area that I I tend to stay away from only because what can I do about it?
 
 [01:38:00] Art Bell:  
-Well, it it might come back to the ET question because considering considering our present behavior, would would would any civilization that advanced consider contacting us or quarantining. I think
+Well, it it might come back to the ET question because considering our present behavior, would any civilization that advanced consider contacting us or quarantining?
 
 [01:38:18] Stanton Friedman:  
-Quarantining.
+I think quarantining.
 
 [01:38:19] H. Paul Shuch:  
 Well, if God created extraterrestrials, which I believe is a distinct possibility, then perhaps we can learn more about ourselves and our spiritual heritage from our cosmic neighbors. Well,
 
 [01:38:29] Stanton Friedman:  
-I'm saying they're coming here. Let's the government open up the books and let's find out. There is another point here too. Are we worth talking to in the sense of equals? I don't think we've demonstrated competence to be a member of a galactic federation. I
+I'm saying they're coming here. Let's the government open up the books and let's find out. There is another point here too. Are we worth talking to in the sense of equals? I don't think we've demonstrated competence to be a member of a galactic federation.
 
 [01:38:49] H. Paul Shuch:  
-Certainly don't expect that anybody's going to be beaming Encyclopedia Galactica our way unless we just happen to be incredibly lucky. The best we can hope for realistically is to intercept somebody else's interstellar communication. If we are able to eavesdrop, at least if we can answer that fundamental question, whether they're here or not, if we know that they're out there, maybe we can look here and look into ourselves and learn something.
+I certainly don't expect that anybody's going to be beaming Encyclopedia Galactica our way unless we just happen to be incredibly lucky. The best we can hope for realistically is to intercept somebody else's interstellar communication. If we are able to eavesdrop, at least if we can answer that fundamental question, whether they're here or not, if we know that they're out there, maybe we can look here and look into ourselves and learn something.
 
 [01:39:13] Stanton Friedman:  
 I think aliens would realize that we haven't learned to look after ourselves here on this planet.
@@ -1562,10 +1547,10 @@ Oh, there's been action through the UN to prohibit the deliberate transmission t
 Maybe it's because they know something,
 
 [01:40:26] H. Paul Shuch:  
-Or maybe it's because they are just plain afraid of the consequences of their actions. Either way, I think at some point we will have to. You
+Or maybe it's because they are just plain afraid of the consequences of their actions. Either way, I think at some point we will have to.
 
 [01:40:34] Art Bell:  
-Know what, guys? That's another thing we want to talk about. Maybe we should be afraid of the consequences of those kinds of actions. Who's to say they're going to be friendly? Anybody know that for sure that they're friendly? No.
+You know what, guys? That's another thing we want to talk about. Maybe we should be afraid of the consequences of those kinds of actions. Who's to say they're going to be friendly? Anybody know that for sure that they're friendly? No.
 
 [01:40:45] Stanton Friedman:  
 But except that they've been here long enough to say if their intention was just to swat us like a fly on the table, they haven't done it. So that. Well,
@@ -1574,13 +1559,13 @@ But except that they've been here long enough to say if their intention was just
 On this much, I think Stan and I can agree. If an extraterrestrial civilization is malevolent and sufficiently advanced, we're already goners.
 
 [01:41:01] Stanton Friedman:  
-Yeah, not much we can do about it. Bye, fellas. You know, enjoy. And some people have suggested that one of the reasons for the cover-up is the government knows something absolutely terrible is going to happen, and there's nothing we can do about it. so, you know, eat, drink, and be merry for tomorrow we die, kind of thing. I don't have to buy that viewpoint because
+Yeah, not much we can do about it. Bye, fellas. You know, enjoy. And some people have suggested that one of the reasons for the cover-up is the government knows something absolutely terrible is going to happen, and there's nothing we can do about it. so, you know, eat, drink, and be merry for tomorrow we die, kind of thing. I don't have to buy that viewpoint because I think-
 
 [01:41:21] Art Bell:  
-I think. Oh well, on that point of view, I want to ask about Planet X. Hold on, gentlemen. Planet X. Not much time. Time, time, time. Not much time. The Planet X people say. I think we'll ask if it's all baloney in their opinion. Time, time,
+Oh well, on that point of view, I want to ask about Planet X. Hold on, gentlemen. Planet X. Not much time. Time, time, time. Not much time. The Planet X people say. I think we'll ask if it's all baloney in their opinion. Time, time,
 
 [01:43:03] Ross Mitchell:  
-Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is coast to coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:43:41] Art Bell:  
 It is indeed Dr. Stanton Friedman, is physicist Stanton Friedman, is my guest, along with Dr. Paul Shuch. Shock! I'll get it right. I can never get that right. Dr. Paul Shock is my guest, also from the SETI League. And by the way, if you'll go to my website under Interact, you'll find out the team Art Bell, the SETI team Art Bell, the SETI@home team Art Bell has been resurrected, and we're going to go rock them again. Again, get to my website under Interact, and you will find under new management an all new team. Our belt, SETI team. Our belt. So you know, I do support that. We need need to get out there and get units under our belts because who knows? It may be one of you that does the big wow out there. All right. It seems to me that these two guys don't really disagree with each other at all. I mean, I could maybe I'll be proven wrong here, and we're gonna we're gonna try that here in a moment. But it seems to me that I could have had a probably a bigger debate between Dr. Paul Shuch and somebody from the SETI Institute. Dr. Shuch, what do you think about that? I mean, by itself, Shostak here. It seems to me you've got more disagreement with him than you do with Stan Friedman.
@@ -1589,7 +1574,7 @@ It is indeed Dr. Stanton Friedman, is physicist Stanton Friedman, is my guest, a
 Well, Seth and I have respectfully disagreed for years about many of the specifics of our research, but the fundamentals I think we are in agreement that we are in a universe that's teeming with life, and that we have at least one set of tools that has a fighting chance of detecting that life.
 
 [01:45:15] Art Bell:  
-All right, but but again, I'm going to say it again. Maybe you don't want to admit it, or maybe you do. You would have more a difference with Shostak from from the SETI Institute than than you do with Stan. Yes. Well,
+All right, but but again, I'm going to say it again. Maybe you don't want to admit it, or maybe you do. You would have more a difference with Shostak from the SETI Institute than you do with Stan. Yes. Well,
 
 [01:45:28] H. Paul Shuch:  
 Stan and I have some disagreements also. I think SETI, like all science, demands a healthy skepticism, and my approach to Seth's research, to my own research, to Stan's research is show me undisputable facts.
@@ -1598,7 +1583,7 @@ Stan and I have some disagreements also. I think SETI, like all science, demands
 That's the key point in my article about *UFOs: Challenge to SETI Specialists*, is that all the SETI people, the SETI Institute people, if you will, present company accepted, however you want to put that, ignore the facts about flying saucers. They all mention flying saucers. UFO shows up in all all the books, but never with any reference to the huge amount of data. They're proclamations without a basis. And as a scientist, I am personally affronted when scientists make proclamations without having done their homework. It's easy to say there is no evidence or the evidence isn't convincing without dealing with that evidence. What meaning do those claims have? None, as far as I'm concerned. other words, if you look at the references given, I reference SETI stuff because I try to pay attention to it. I'm interested in the search for extraterrestrial intelligence. When they talk about UFOs, they don't reference any of the large-scale scientific studies. That's one of my pet peeves. If you're going to talk about make a pronouncement from on high because your professor so and so, doctor so and so, whatever, editor so and so, they're just as bad. Then you should study the evidence first. Personal opinions aren't the same as professional opinions, to my mind, anyway. That is why, and
 
 [01:47:05] H. Paul Shuch:  
-That is why, and precisely why, I defer to experts in the field of ufology, people like Stanton Friedman, who have done their research. Now, Stan has been one of the first to admit that there are in the U F O field charlatans, and of course there are there are in the SETI field as well. So we have to be very careful when we analyze data.
+That is why, and precisely why, I defer to experts in the field of ufology, people like Stanton Friedman, who have done their research. Now, Stan has been one of the first to admit that there are in the U F O field charlatans, and of course there are in the SETI field as well. So we have to be very careful when we analyze data.
 
 [01:47:24] Stanton Friedman:  
 Hey, what did you just say? You mean there are charlatans?
@@ -1610,10 +1595,10 @@ There, you said yourself that there are charlatans in the U F O field.
 Oh, yes,
 
 [01:47:31] H. Paul Shuch:  
-And there are charlatans in the SETI field as well. Certainly, in all fields, there are people who would distort their facts. We had proof of that three years ago. Last time I was on on this very show with the EQ Pegasi hoax, a claimed detection that turned out to be totally bogus. And
+And there are charlatans in the SETI field as well. Certainly, in all fields, there are people who would distort their facts. We had proof of that three years ago. Last time I was on on this very show with the EQ Pegasi hoax, a claimed detection that turned out to be totally bogus.
 
 [01:47:46] Art Bell:  
-While we're on the subject, either one or both of you want to comment on Planet X?
+And while we're on the subject, either one or both of you want to comment on Planet X?
 
 [01:47:51] Stanton Friedman:  
 Sure. Yeah, I've done done some recent looking. I'll step back from that and say some people are claiming there's a huge planet out there that's going to destroy because it's going to come close. What is it? The mid? It's June of next year, isn't it, Arnold?
@@ -1652,13 +1637,13 @@ No, but our descendants will have migrated by then. We hope.
 Well, Paul, would you say there is real evidence that such a massive object exists, or is this something that falls out of? I can't find another explanation, so it must be it.
 
 [01:51:09] H. Paul Shuch:  
-There is certainly good circumstantial evidence that something caused the mass extinctions, and that something most likely was dislodging of comets. Now, what physically is causing that disruption of the Oort cloud? I think you've got to got to take at hypotheses here, and this is a workable hypothesis, but it's not really being proven. On the other hand, it's awfully hard to disprove.
+There is certainly good circumstantial evidence that something caused the mass extinctions, and that something most likely was dislodging of comets. Now, what physically is causing that disruption of the Oort cloud? I think you've got to take at hypotheses here, and this is a workable hypothesis, but it's not really being proven. On the other hand, it's awfully hard to disprove.
 
 [01:51:31] Art Bell:  
-Yeah. All right. Well, at least I wanted to touch on it. So, where would you two say the biggest areas of disagreement between you two are? I see you two is pretty close, frankly. I we
+Yeah. All right. Well, at least I wanted to touch on it. So, where would you two say the biggest areas of disagreement between you two are? I see you two as pretty close, frankly. I-
 
 [01:51:43] H. Paul Shuch:  
-Are very close because we are both. I like to say. I like to think we're both responsible scientists. Where we differ is in how we choose to apply our resources.
+We are very close because we are both. I like to say. I like to think we're both responsible scientists. Where we differ is in how we choose to apply our resources.
 
 [01:51:51] Art Bell:  
 Doctor is is Seth Shostak a responsible scientist?
@@ -1727,34 +1712,34 @@ Then we have to run a diagnostic on ourselves to make sure we're not lying to us
 Well, I can assure you, I can assure you that once you sent out the emails, you'd be telling everybody.
 
 [01:56:07] H. Paul Shuch:  
-Then, right. This is our intention. This is not the sort of thing we would want to keep private or secret, because after all, this is a message that impacts all of humanity. If we manage to receive a verifiable signal, we all need to know about
+Then, right. This is our intention. This is not the sort of thing we would want to keep private or secret, because after all, this is a message that impacts all of humanity. If we manage to receive a verifiable signal, we all need to know about it.
 
 [01:56:18] Art Bell:  
-It. And if our government were to come to you before all the emails went out, somehow they found out just before all the emails went out, and they came to you and they said, " Look, doctor, you've you've made a great find. This is something we've known about for years. This is an absolute national security issue. It's an issue for the security of the entire world. In fact, and we're asking you as a patriotic American to hold off."
+And if our government were to come to you before all the emails went out, somehow they found out just before all the emails went out, and they came to you and they said, "Look, doctor, you've you've made a great find. This is something we've known about for years. This is an absolute national security issue. It's an issue for the security of the entire world. In fact, and we're asking you as a patriotic American to hold off."
 
 [01:56:46] H. Paul Shuch:  
-That puts me in a difficult position because I can respect national security needs to a point, but the question is, how long would we hold off? And that's that's a difficult one to answer without having more specifics. I would probably want to know a little bit more about why they're making that request before I would know exactly how to respond. Well, all right, but it's kind of moot because by the time I verify the signal, my colleagues in Eastern Europe and Australia and South Africa, yeah, have already verified. Yeah, sure. If you'd
+That puts me in a difficult position because I can respect national security needs to a point, but the question is, how long would we hold off? And that's that's a difficult one to answer without having more specifics. I would probably want to know a little bit more about why they're making that request before I would know exactly how to respond. Well, all right, but it's kind of moot because by the time I verify the signal, my colleagues in Eastern Europe and Australia and South Africa, yeah, have already verified the signal.
 
 [01:57:17] Art Bell:  
-Already sent off the emails.
+Yeah, sure. If you'd already sent off the emails.
 
 [01:57:19] H. Paul Shuch:  
 Well, the process of verification is already pretty well underway to the point that as soon as something is detected by one station, there is a closed email list that immediately relays the coordinates and the frequency and the specifics to all of our other stations around the world.
 
 [01:57:35] Art Bell:  
-Well, if this government that you both admit lies like a bandit and watches us all very carefully and intercepts any email that goes anywhere anytime, that seems important to it, it could it could crush that baby in the crib.
+Well, if this government that you both admit lies like a bandit and watches us all very carefully and intercepts any email that goes anywhere anytime, that seems important to it, it could crush that baby in the crib.
 
 [01:57:51] H. Paul Shuch:  
 Well, that's the beauty of amateur radio. Many of our members are hams. Have you ever tried to stop a ham radio signal from propagating around the world? It can't be done.
 
-[01:57:59] Unknown Speaker 5:  
+[01:57:59] Unknown Speaker 3:  
 Well,
 
 [01:58:00] Stanton Friedman:  
 Now if we could only get one of these hams to find a crashed saucer. As a matter of fact, Jesse Marcel was a ham radio operator.
 
 [01:58:07] Art Bell:  
-Well, there's a G5 RV. That's that's private, Joe. Okay. Anyway, so I'm still looking for areas where the two of you basically disagree, and I I don't find them. I I see. Well,
+Well, there's a G5RV. That's a private joke. Okay. Anyway, so I'm still looking for areas where the two of you basically disagree, and I I don't find them. I I see. Well,
 
 [01:58:21] H. Paul Shuch:  
 Yes, there is an area. Stan has said on some occasions that SETI is a waste of time and money.
@@ -1808,10 +1793,10 @@ Well, doctor, doctor, that's your objective, right? To find out about extraterre
 And for that reason, I believe that Stan's research and ours are complementary and both worthy of time and effort on the part of those most expert in those fields.
 
 [02:00:26] Stanton Friedman:  
-I wonder how many PhD theses have been done altogether on the two areas, or at least a dozen on ufology. It must be much more than that, Paul. Aren't there on radio astronomy? There have
+I wonder how many PhD theses have been done altogether on the two areas, or at least a dozen on ufology. It must be much more than that, Paul. Aren't there on radio astronomy?
 
 [02:00:37] H. Paul Shuch:  
-Been many dissertations written on radio astronomy, but very few on SETI, because in the scientific community, Stan SETI is still somewhat of a four-letter word.
+There have been many dissertations written on radio astronomy, but very few on SETI, because in the scientific community, Stan, SETI is still somewhat of a four-letter word.
 
 [02:00:46] Stanton Friedman:  
 You mean like truth for the government?
@@ -1826,10 +1811,10 @@ I live in Canada.
 So you also pay taxes to a different government.
 
 [02:01:04] Stanton Friedman:  
-Yeah, we're a peaceful country. I think this subject comes up in that documentary. It's going to be on tonight about, you know, government versus people. Stanton T. Friedman is real. It's a snapshot of a life which is hard to capsize. All right. Well,
+Yeah, we're a peaceful country. I think this subject comes up in that documentary. It's going to be on tonight about, you know, government versus people. Stanton T. Friedman is real. It's a snapshot of a life which is hard to encapsulate.
 
 [02:01:25] Art Bell:  
-That's a second. That's a second plug for you. Now, Eric,
+All right. Well, that's a second plug for you. Now, Eric,
 
 [02:01:29] Stanton Friedman:  
 I want to hear about the SETI League.
@@ -1846,29 +1831,23 @@ Now, to do that, you would ideally have a satellite dish, maybe one of the big C
 [02:02:07] H. Paul Shuch:  
 Well, that's what our hundred and fifteen stations around the world are using right now: converted backyard satellite TV dishes in the three to five meter diameter range, that's ten to fifteen feet or so. You add some electronics, which we help our members to construct, and we identify sources. Right. Our SETI League tech manual gives you a lot of this information, and there's detailed construction information in my new hypertext book, *Tune In The Universe!*, which is available through the non-profit SETI League and also linked from the Art Bell website.
 
-[02:02:40] Unknown Speaker 6:  
+[02:02:40] Unknown Speaker 4:  
 Huh.
 
 [02:02:41] H. Paul Shuch:  
-*Tune In The Universe!* is a hypertext book on CD-ROM. You read it on your computer using your web browser software. It's compatible with Windows, Unix, and Macintosh systems, and it leads you step by step through the process of constructing your own radio telescope. It also tells you how to do the search. It gives you a an overview of the history of SETI, some of
+*Tune In The Universe!* is a hypertext book on CD-ROM. You read it on your computer using your web browser software. It's compatible with Windows, Unix, and Macintosh systems, and it leads you step by step through the process of constructing your own radio telescope. It also tells you how to do the search. It gives you an overview of the history of SETI, some of the technology.
 
 [02:03:02] Art Bell:  
-The technology. Okay, we're we're at a break here. I've got to stop you, Stan. All of that a benign waste of time.
+Okay, we're at a break here. I've got to stop you. Stan, all of that a benign waste of time?
 
 [02:03:08] Stanton Friedman:  
-No, I don't think so. I think
-
-[02:03:10] Art Bell:  
-Get people
-
-[02:03:11] Stanton Friedman:  
-Involved. That's good.
+No, I don't think so. I think get people involved. That's good.
 
 [02:03:12] Art Bell:  
 All right, hold, both of you hold on. You agreeers, you hold on. I'm Art Bell from the High Desert. This is Coast to Coast AM.
 
 [02:04:57] Ross Mitchell:  
-Reach Art Bell in the Kingdom of Nye, from west of the Rockies dial 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies dial 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:05:33] Art Bell:  
 These are two great men in their own fields: a nuclear physicist, Stanton Friedman, and Dr. Paul Shuch, who is headed. He has been head of the SETI League and continues to be involved in the SETI League. And they both, frankly, have a great deal in common. In fact, really, all three of us have a great deal in common in terms of what we're looking for, what we imagine might be true. So, what I think I'll do is to begin opening the phone lines for the audience and let them field your questions. That's coming right up. By the way, when I'm in the next hour, two a.m. Pacific time, in about I don't know forty-seven minutes or so from now, I will be myself radiating heavily on thirty-eight thirty on the seventy-five meter ham band. That's three eight three zero thirty-eight thirty on the seventy-five meter ham band. You might find it very very interesting. Ham radio is an awful lot of fun, as the good doctor I'm sure would would tell you, isn't it, doctor?
@@ -1877,16 +1856,10 @@ These are two great men in their own fields: a nuclear physicist, Stanton Friedm
 Oh, absolutely. Ham radio is a training ground for all kinds of technological careers. I mean, you and I got our start in ham radio, and look where it's taken us.
 
 [02:06:48] Art Bell:  
-I have directly ham radio to thank for being here right now. If it wasn't for ham radio, I wouldn't be here. And
+I have directly ham radio to thank for being here right now. If it wasn't for ham radio, I wouldn't be here.
 
 [02:06:57] H. Paul Shuch:  
-By the way, I'm looking at you hard on your webcam picture right now with that beautiful ham shack in the background.
-
-[02:07:01] Art Bell:  
-But
-
-[02:07:02] H. Paul Shuch:  
-I've got to compliment your Arecibo Observatory T-shirt. Now, next time I'm, I'm going to send you a SETI League shirt to wear next time I'm on your program.
+And by the way, I'm looking at you, Art, on your webcam picture right now with that beautiful ham shack in the background. But I've got to compliment your Arecibo Observatory T-shirt. Now, next time I'm, I'm going to send you a SETI League shirt to wear next time I'm on your program.
 
 [02:07:08] Art Bell:  
 Oh, send it. I'll wear it.
@@ -1931,13 +1904,10 @@ I'm not sure what complementary creation means.
 I'm not either.
 
 [02:08:27] Caller 9 (John):  
-Well, coming from a biblical standpoint, I don't. I don't have much of another one, but I feel like we're supposed to live forever, given the capacity of our brain and the universe seems to be almost infinite. And I asked Art, " What if it? What if we're quarantined to this planet until we get rid of the the way we destroy things?
+Well, coming from a biblical standpoint, I don't. I don't have much of another one, but I feel like we're supposed to live forever, given the capacity of our brain and the universe seems to be almost infinite. And I asked Art, "What if it? What if we're quarantined to this planet until we get rid of the way we destroy things?"
 
-[02:08:46] Art Bell:  
-Oh, what
-
-[02:08:47] Caller 9 (John):  
-If God's not letting us go out into the universe because we just mess it up?
+[02:08:46] Caller 9 (John):  
+Oh, what if God's not letting us go out into the universe because we just mess it up?
 
 [02:08:50] Art Bell:  
 All right, all right, it really doesn't matter. See, that's what I mean about phone system. I sound like I'm suddenly in the bottom of a barrel. Hold on a minute, gentlemen. I'm going to try and correct this situation. I'm not sure we're going to be able to take callers because of exactly that weird phenomena. And I think I've got you both back now. He brought up the word quarantine again.
@@ -2039,25 +2009,22 @@ All right, gentlemen. Here's another one for you. Since it's so hard to go to th
 Yes.
 
 [02:18:44] Art Bell:  
-Just wrote a pretty, I think, important white paper to consider, and I had him on the program last night talking about it, entitled " Cosmic Deception: Let the Citizen Beware." And boiled down, I mean, it's fascinating reading. I don't know if either one of you have yet read it.
+Just wrote a pretty, I think, important white paper to consider, and I had him on the program last night talking about it, entitled "Cosmic Deception: Let the Citizen Beware." And boiled down, I mean, it's fascinating reading. I don't know if either one of you have yet read it.
 
 [02:18:59] Stanton Friedman:  
-Not yet. I've got it on my. I'm ready, but not
+Not yet. I've got it on my. I'm ready, but not yet.
 
-[02:19:02] Art Bell:  
-Yet. No, I haven't. It
-
-[02:19:03] H. Paul Shuch:  
-Had a chance to
+[02:19:02] H. Paul Shuch:  
+No, I haven't yet had a chance to read it.
 
 [02:19:04] Art Bell:  
-Read it. Here's what it boils down to. He is convinced by talking to military witnesses and people that he considers to be very credible, who had the clearances and all the rest of it, that there is in the planning stages a cosmic deception that one way or the other we possess technology that we have back engineered or saucers that we have or God knows what we have developed. You both admit we probably have, and that because we don't have a good enemy right now to keep up this one billion dollar a day spending on defense, there is going to be a staged event, something so horrifying, so scary, that the world would quickly unite and the defense contractors would quickly bloat as we tried to get our space war weapons ready.
+Here's what it boils down to. He is convinced by talking to military witnesses and people that he considers to be very credible, who had the clearances and all the rest of it, that there is in the planning stages a cosmic deception that one way or the other we possess technology that we have back engineered or saucers that we have or God knows what we have developed. You both admit we probably have, and that because we don't have a good enemy right now to keep up this one billion dollar a day spending on defense, there is going to be a staged event, something so horrifying, so scary, that the world would quickly unite and the defense contractors would quickly bloat as we tried to get our space war weapons ready.
 
 [02:19:57] H. Paul Shuch:  
 Oh, science fiction authors have long speculated that it would take a common enemy to bring Earth together. I would love to see our planet cooperating, although I would hope that it would not be in the capacity of waging war against our neighbors.
 
 [02:20:10] Stanton Friedman:  
-Ronald Reagan several times said, " You know, if only if there were an alien presence. We and the Russians would unite. I don't know what that means, really, because I see a planet on which the seeking of power is a primary concern of people on of many different countries, and I don't know that they're willing to give that up. And you know, if you have a united planet, who runs the show? Who speaks for the planet? That's a problem we haven't solved. So,
+Ronald Reagan several times said, "You know, if only if there were an alien presence. We and the Russians would unite. I don't know what that means, really, because I see a planet on which the seeking of power is a primary concern of people on of many different countries, and I don't know that they're willing to give that up. And you know, if you have a united planet, who runs the show? Who speaks for the planet? That's a problem we haven't solved. So,
 
 [02:20:43] Art Bell:  
 George George Bush.
@@ -2068,7 +2035,7 @@ I don't think the planet looks upon George Bush as the the spokesman for planet 
 [02:20:52] H. Paul Shuch:  
 Or even the son of a bush.
 
-[02:20:53] Unknown Speaker 7:  
+[02:20:53] Unknown Speaker 5:  
 Well,
 
 [02:20:53] Art Bell:  
@@ -2095,30 +2062,19 @@ But you ought to be. But wait a minute, Stan. In a way, you ought to be with him
 Most of it's very expensive, Art. Oh yeah, problem.
 
 [02:22:27] H. Paul Shuch:  
-Oh no, I understand. But well, we're Dr. Greer and I part company is that he seems to attribute all of our advanced technology to extraterrestrial influences. And I don't. I think I think that's selling humankind short. I think we have tremendous ability to develop very good technology on our own. Witness our ability to destroy our planet should we choose to. We didn't get that from extraterrestrials. We did that ourselves.
+Oh no, I understand. But well, where Dr. Greer and I part company is that he seems to attribute all of our advanced technology to extraterrestrial influences. And I don't. I think I think that's selling humankind short. I think we have tremendous ability to develop very good technology on our own. Witness our ability to destroy our planet should we choose to. We didn't get that from extraterrestrials. We did that ourselves.
 
 [02:22:47] Art Bell:  
-Well, we got that from people like Stan. Hey, hey, hey!
+Well, we got that from people like Stan.
 
 [02:22:51] Stanton Friedman:  
-How did
-
-[02:22:52] Stanton Friedman:  
-I get
-
-On
-
-The
-
-High
-
-Seas?
+Hey, hey, hey, how did I get on the hot seat there?
 
 [02:22:52] Art Bell:  
-Hey, you too. Hold on, all right. We're at the bottom of the hour and we'll be right back. Stanton Friedman, Dr. Paul Shuch, my guest. I'm Art Bell. This is Coast to Coast AM.
+Hey, you two. Hold on, all right. We're at the bottom of the hour and we'll be right back. Stanton Friedman, Dr. Paul Shuch, my guest. I'm Art Bell. This is Coast to Coast AM.
 
 [02:24:36] Ross Mitchell:  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. first-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:25:09] Art Bell:  
 It is that nuclear physicist Stan Friedman and Dr. Paul Shuch are my guests, both very nice gentlemen, both actually more in agreement than disagreement on most points. Actually, at least that's a sort of my assessment, and that's just fine. We'll continue to sort of pummel them with interesting questions, if you will remain right where you are. Now, somebody sent me a picture of a really funny billboard. I thought it was funny anyway. That was in Canada, and the billboard had a picture of you know the Canadian maple leaf, and it said on it, " Canada leads the world in being just north of the United States." You know, a lot of Canadians took umbrage to that and said, " Well, they said a lot of things that I can't repeat here." I actually love Canada. In fact, I'm going to be traveling in Canada the first opportunity I get. I've traveled extensive. I love Canada, so I didn't mean anything nasty by it. Was just a, I thought it was funny. But you do lead. I'll tell you what, Stanton, I'm going to give you another shot at a plug here because not only do you lead us in being just north, but you you're going to be on a program that we're not going to get to see, right?
@@ -2166,13 +2122,13 @@ Yeah, they do. Stan Friedman, post office box nine five eight, Houlton, H O U L 
 All right, give give the address again. Nobody ever gets it first time.
 
 [02:30:09] Stanton Friedman:  
-Yeah, Post Office Box nine five eight, Houlton H O U L T O N, Maine M E O four seven three zero dash O nine five eight. And my web address is my website address is on yours of `www.v-j-enterprises.com/sfpage.html`. Oh my God, go to go to my
+Yeah, Post Office Box nine five eight, Houlton H O U L T O N, Maine M E O four seven three zero dash O nine five eight. And my web address is my website address is on yours of `www.v-j-enterprises.com/sfpage.html`.
 
 [02:30:43] Art Bell:  
-Website. Yeah, hit the link. Listen, Raymond in San Leandro asks both of you, " What about nobody ever seems to talk about these ocean cases? We have people who have been on Navy ships, aircraft carriers, who have seen large UFOs emerge from or or dive into our ocean. Now we've got to remember we've got more water than we've got land on the world, and and this is a whole separate class of of UFOs. Comments? I
+Oh my God, go to my website. Yeah, hit the link. Listen, Raymond in San Leandro asks both of you, " What about nobody ever seems to talk about these ocean cases? We have people who have been on Navy ships, aircraft carriers, who have seen large UFOs emerge from or or dive into our ocean. Now we've got to remember we've got more water than we've got land on the world, and and this is a whole separate class of of UFOs. Comments? I
 
 [02:31:17] H. Paul Shuch:  
-Need to comment that when people ask, " Do UFOs exist?", I have to say, absolutely. By definition, UFO means something that is in the sky that you cannot identify, and certainly this phenomenon fits that description. Whether it is an extraterrestrial manifestation or not, I don't know. But certainly, it is unknown, unidentified. It is a flying object, therefore worthy of study.
+Need to comment that when people ask, "Do UFOs exist?", I have to say, absolutely. By definition, UFO means something that is in the sky that you cannot identify, and certainly this phenomenon fits that description. Whether it is an extraterrestrial manifestation or not, I don't know. But certainly, it is unknown, unidentified. It is a flying object, therefore worthy of study.
 
 [02:31:40] Stanton Friedman:  
 Yeah, there have been many such reports. Even scarier to me, though, when it comes to Navy reports or aircraft carrier reports, where you know four pilots go up and only two come back.
@@ -2181,16 +2137,13 @@ Yeah, there have been many such reports. Even scarier to me, though, when it com
 Yes.
 
 [02:31:52] Stanton Friedman:  
-Same thing up in the northern reaches of Canada. You know, several pilots scrambled. Some of them don't come back. And that may be one of the reasons they're not telling us what's going on because we've lost pilots to aliens who say, " Hey, get off my back, fellow."
+Same thing up in the northern reaches of Canada. You know, several pilots scrambled. Some of them don't come back. And that may be one of the reasons they're not telling us what's going on because we've lost pilots to aliens who say, "Hey, get off my back, fellow."
 
 [02:32:10] Art Bell:  
 All right. Another subject. I've got a quick blast here from Lex in Virginia Beach, Virginia, and he's a contactee, and and then there are abductees. Now, this gets a little further out on the fringe. Abduction cases. Stan.
 
 [02:32:29] Stanton Friedman:  
-Yeah, I'm satisfied that many Earthlings have indeed been abducted
-
-[02:32:33] Art Bell:  
-By aliens.
+Yeah, I'm satisfied that many Earthlings have indeed been abducted by aliens.
 
 [02:32:34] Stanton Friedman:  
 Yes, I am. I'm well acquainted with, say, Budd Hopkins, David Jacobs, John Mack. I'm satisfied that their research is quite legitimate. What it all means, I don't know. One can think of reasons for, you know, whether it's hybridization or lab experiments. I cut up a frog when I was in school. Maybe alien guys to get their degree have to pick up a certain number of abductees. On the other hand,
@@ -2244,10 +2197,10 @@ In fact, I can tell you that from Arecibo, I don't think they can see that Retic
 Yes. However, they have colleagues in down under, indeed.
 
 [02:36:05] H. Paul Shuch:  
-Yes, but those colleagues are doing astrophysical research, not SETI, for the most part. the radio telescopes spend most of their time looking for natural objects, natural phenomenon. If we're lucky, we can borrow a little bit of that time, or as the SETI Institute does, spend thousands of dollars to rent a little bit of that time to do SETI research. But most of the time, those telescopes are not available to
+Yes, but those colleagues are doing astrophysical research, not SETI, for the most part. the radio telescopes spend most of their time looking for natural objects, natural phenomenon. If we're lucky, we can borrow a little bit of that time, or as the SETI Institute does, spend thousands of dollars to rent a little bit of that time to do SETI research. But most of the time, those telescopes are not available to us.
 
 [02:36:29] Stanton Friedman:  
-Us. We haven't looked for planets around them either, as far as I know.
+We haven't looked for planets around them either, as far as I know.
 
 [02:36:32] Art Bell:  
 Oh, we we have not. We're beginning, of course, now to find planets, and it's now thought that planets, even Earth-like size planets around Earth-like stars, are going to turn out to be rather common.
@@ -2271,7 +2224,7 @@ Exactly.
 If you're looking for something and you don't see very well, what you'll see is the big things first. If you look at our solar system from 40 light years out, you'll see the sun and Jupiter. And as Arthur Clarke likes to say, our solar system is the sun and Jupiter and assorted debris.
 
 [02:37:38] Art Bell:  
-But all right, but you know, if all these planets are out there, even Earth-like ones, and we have not yet heard a thing, SETI Institute or SETI League, not so much as one confirmation, not one confirmation of any stray signal that was obviously intelligent life, even sending their version of I Love Lucy or whatever. We have nothing, zero. Is it possible that the people who say, " Look, we've been here six thousand years. God created us literally, just the way it says in the Bible, and there is no other life out there. And the guest I had on last week said, if there is, it's fairly nearby, and it was seeded from Earth because that's the only place where life exists. Lefty
+But all right, but you know, if all these planets are out there, even Earth-like ones, and we have not yet heard a thing, SETI Institute or SETI League, not so much as one confirmation, not one confirmation of any stray signal that was obviously intelligent life, even sending their version of I Love Lucy or whatever. We have nothing, zero. Is it possible that the people who say, "Look, we've been here six thousand years. God created us literally, just the way it says in the Bible, and there is no other life out there. And the guest I had on last week said, if there is, it's fairly nearby, and it was seeded from Earth because that's the only place where life exists. Lefty
 
 [02:38:30] Stanton Friedman:  
 Robertson or Jerry Falwell.
@@ -2295,16 +2248,16 @@ Very prolific. The fact is, some of my friends have more, some have fewer. Some 
 Well, how in the world do you ever find the time to listen to anything?
 
 [02:39:18] H. Paul Shuch:  
-Well, the fact is, he doesn't need
+Well, the fact is-
 
 [02:39:20] Stanton Friedman:  
-Much sleep.
+He doesn't need much sleep.
 
 [02:39:21] H. Paul Shuch:  
-He didn't stop at one, and and I can't imagine a divine creator stopping at one. Good
+He didn't stop at one, and and I can't imagine a divine creator stopping at one.
 
 [02:39:29] Stanton Friedman:  
-Analogy. I think there's life all over the place, and I think some of it's coming here, and it's time we recognize that as part of our view of the universe. It's not they're out there and here we are, and never the twain shall meet, sort of Kipling revised, but
+Good analogy. I think there's life all over the place, and I think some of it's coming here, and it's time we recognize that as part of our view of the universe. It's not they're out there and here we are, and never the twain shall meet, sort of Kipling revised, but
 
 [02:39:46] Art Bell:  
 All right then for both of you because you both can probably answer this question. If there is confirmation, and that means the SETI League discovers a Wow signal, or the saucer and the physical evidence become absolutely indisputable. In other words, whichever one of your disciplines turns out to yield something productive and absolute, how would that change Earth? How would that change? Well, Earth wouldn't change. How would it change the residents of Earth?
@@ -2318,7 +2271,7 @@ I don't think we qualify for the cosmic kindergarten yet. Frankly, not even a co
 [02:41:01] H. Paul Shuch:  
 On the other hand, we have to consider the possibility: what if we do the research and do it well and come up empty, come up completely dry for generations? We do our best science, and what if we did come to the conclusion that we are alone? I don't believe so, but if that happened, that would profoundly influence us too. Because if we are the only game in town, we better take care of our local neighborhood. Well, okay,
 
-[02:41:22] Unknown Speaker 8:  
+[02:41:22] Unknown Speaker 6:  
 All right.
 
 [02:41:23] Art Bell:  
@@ -2334,13 +2287,10 @@ So far, us. Yes.
 Yeah, but he's looking at longer timelines.
 
 [02:42:17] Stanton Friedman:  
-Yeah, but he's he's not a soothsayer any more than Paul or I. On the other
-
-[02:42:22] H. Paul Shuch:  
-Hand, Michio's speculation is just as valid and just as limited as my own.
+Yeah, but he's not a soothsayer any more than Paul or I. On the other hand, Michio's speculation is just as valid and just as limited as my own.
 
 [02:42:27] Stanton Friedman:  
-But that's where why it's so important. If aliens are coming here, somebody got through that stage.
+But that's why it's so important. If aliens are coming here, somebody got through that stage.
 
 [02:42:32] Art Bell:  
 By the way, Stanton Friedman is no Oppenheimer. You you you didn't have anything to do with no. They had nuclear weapons. You didn't. Did you have the opportunity?
@@ -2388,4 +2338,4 @@ Good night, gentlemen.
 Good night. Thanks.
 
 [02:43:59] Art Bell:  
-Right. Sorry, we couldn't take more calls, folks. It was a technical issue, as you as you heard with the with the telephone. So we just sort of grabbed them off the fast blast. The computer is wonderful. If you have a computer, you can just fire me a question. At any rate, I'm off to the land of 75 meter ham radio. I'll be on 3830, 3830 lower sideband, radiating electromagnetically. So, y'all take care. I'm going to go. What I need is somebody in high heels to stand on my back or something. Have a great night, everybody. From the high desert, I'm Art Bell. Good night.
+Right. Sorry, we couldn't take more calls, folks. It was a technical issue, as you heard with the telephone. So we just sort of grabbed them off the fast blast. The computer is wonderful. If you have a computer, you can just fire me a question. At any rate, I'm off to the land of 75 meter ham radio. I'll be on 3830, 3830 lower sideband, radiating electromagnetically. So, y'all take care. I'm going to go. What I need is somebody in high heels to stand on my back or something. Have a great night, everybody. From the high desert, I'm Art Bell. Good night.
