@@ -353,10 +353,10 @@ Okay, thank you very much.
 I love the show, and you're doing a great job.
 
 [00:16:10] Art Bell:  
-Thank you, and have a good night. You too. Quiet night, I hope. Oh,
+Thank you, and have a good night. You too. Quiet night, I hope.
 
 [00:16:14] Stephanie:  
-All right. Ready to go to sleep. That's why I listen to you all night.
+Oh, you're ready to go to sleep. That's why I listen to you all night.
 
 You know.
 
