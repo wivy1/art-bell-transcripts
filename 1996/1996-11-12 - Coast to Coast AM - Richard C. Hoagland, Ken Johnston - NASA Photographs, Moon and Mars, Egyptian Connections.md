@@ -1256,7 +1256,7 @@ In fact got a pretty good head on her shoulders, and she understands that there 
 [02:03:22] Art Bell:  
 Time. All right, caller.
 
-[02:03:25] Unknown Speaker 6:  
+[02:03:25] Caller 11:  
 Well, okay, I understand. But NASA's agenda is to conceal this world leader that is about to come on the world.
 
 [02:03:33] Richard C. Hoagland:  
@@ -1265,25 +1265,25 @@ Again, again, there is a world leader, sir, sir, madam. I don't know what what N
 [02:04:00] Art Bell:  
 All right. Well, that's where your difference is, and you can see where she's coming from with her perspective. East of the Rockies, you're on the air with Richard C. Hoagland. Hi.
 
-[02:04:07] Caller 11:  
+[02:04:07] Caller 12:  
 Hi. It's a pleasure to listen to Richard C. Hoagland for five hours. I could listen to him every night. Where
 
 [02:04:13] Art Bell:  
 Are you, sir?
 
-[02:04:14] Caller 11:  
+[02:04:14] Caller 12:  
 Tulsa, Oklahoma.
 
 [02:04:15] Art Bell:  
 All right.
 
-[02:04:16] Caller 11:  
+[02:04:16] Caller 12:  
 I'm in Tulsa. I I read your book early on and bought about a half a dozen copies for family and friends. I wrote the first-hand book on the Atlas missile flight control system and the acceptance test procedures for the lunar excursion module baffle velocity sensors. So, I've touched the aerospace program, and I don't mean to to take the Christian callers on odd homonym, but to me it's like a perfect example of having cash pearls that you don't want. I have a question. Don't you think, from a totally practical point of view, that NASA has concealed their agenda simply because they're afraid of losing their money, their funding? That
 
 [02:05:05] Richard C. Hoagland:  
 Could be part of it. All right. But see, if you go to the American people and ask for money to find unbelievable things, and then you find them, and you don't tell them, I mean, I have done in various speeches I've given, you know, even before I got into the into this business of looking at possible artifacts. When I was, you know, when I was straight, I was able to draw curves and show that that the public support for NASA went monotonically down from 1965 forward, for the simple reason that NASA went to the American people and said we're going to find life out there, and when it didn't find life, politically their support waned and waned and waned and withered. When when I was standing there at the Cape with John Zarrella on my right and somebody from AP on my left, and I'm listening to all their pieces and watching them on on on TV, the refrain of every single one of those correspondents into their television cameras, out to the American people, was, "This is a mission to search for life on Mars." NASA has gone to us again, and in the most hypocritical fashion, is picking our pocket to search for life. It knows it's got the proof. It's hiding the proof, and it's lying through its teeth politically. And that's what I can't abide.
 
-[02:06:21] Caller 11:  
+[02:06:21] Caller 12:  
 Can I ask you one more question? Sure. Somewhat aside, I haven't been to New York City in 45 years, but I was born and raised there. What are you doing there? Why would you live there?
 
 [02:06:30] Richard C. Hoagland:  
@@ -1292,61 +1292,61 @@ Well, I don't live in New York. I live overlooking New York, and the main reason
 [02:06:41] Art Bell:  
 Well, that's true. West of the Rockies, you're on the air with Richard Hoagland. Not a lot of time. Hi.
 
-[02:06:46] Caller 12 (Chris):  
+[02:06:46] Caller 13 (Chris):  
 Hello. I got four quick questions for Richard.
 
 [02:06:48] Art Bell:  
 All right. Where are you?
 
-[02:06:49] Caller 12 (Chris):  
+[02:06:49] Caller 13 (Chris):  
 I'm in Fairbanks, Alaska. My name is Chris.
 
 [02:06:51] Art Bell:  
 Wow. All right. Go ahead.
 
-[02:06:52] Caller 12 (Chris):  
+[02:06:52] Caller 13 (Chris):  
 The question is this. I just recently saw your moon videos, and you said that if you take two equilateral triangles and intersect them in three-dimensional equilateral triangles, you'll get three-dimensional Star David. Yep. Now you rotate that in the sphere. It'll intersect the sphere at 19.5 degrees north and south latitude. That's right. My questions are these. What is the energy? How do you measure it? Can you change it into electricity? And can you use it to generate gravity fields? The answer is yes to all the above. How do you measure it though? That's that's one of them. All right. It is it is what I call matrix specific, depending upon the physical
 
 [02:07:31] Richard C. Hoagland:  
 Upon the physical system that that this this process is is is generated in, it is what I call matrix specific. Depending upon the physical system that that this this process is is is generated in, so as if it's a mechanical system, you'll get additional angular momentum. Okay. If it's an electrical system, you'll get an increased voltage.
 
-[02:07:55] Caller 12 (Chris):  
+[02:07:55] Caller 13 (Chris):  
 Okay. If it's a fluid flow, you'll get increased fluidity. Ah, so I got to electrify the system and get an increase in electricity. Well, that's the voltage. That's where the end machine and some of the rotating systems you know that De Palma has been working with come in. And so I've been thinking about doing is building it using the sphere, yeah, and using a powerful motor to rotate it, and I think if I do that, I can generate a gravity field to surround it. Well, the the gravity
 
 [02:08:22] Richard C. Hoagland:  
 Aspects are much more complicated, and it has to do with frequency. It's not a simple rotation; it has to do with frequencies.
 
-[02:08:28] Caller 12 (Chris):  
+[02:08:28] Caller 13 (Chris):  
 Okay, but you're basically looking in the right direction. Okay. Right. Oh, and it's from a right-wing Christian perspective. Not that you say it contradicted the Bible. I don't think so. And it's just going right along with what the Bible says.
 
 [02:08:45] Richard C. Hoagland:  
 You've got to re-read your Bible.
 
-[02:08:46] Caller 12 (Chris):  
+[02:08:46] Caller 13 (Chris):  
 Yeah, I know.
 
 [02:08:46] Richard C. Hoagland:  
 You know, when when it talks about the Nephilim and there were giants in those days,
 
-[02:08:51] Caller 12 (Chris):  
+[02:08:51] Caller 13 (Chris):  
 I know,
 
 [02:08:51] Richard C. Hoagland:  
 Mighty men, men of renown. Ask yourself who these giants were.
 
-[02:08:55] Caller 12 (Chris):  
+[02:08:55] Caller 13 (Chris):  
 Well, that's what I'm saying. I'm saying that all you said tonight goes right along with what the Bible says. says, but hasn't contradicted it.
 
 [02:09:01] Richard C. Hoagland:  
 See, in fact, I think the Bible is a lot more astonishing and amazing than most people believe because they've been listening to ministers as opposed to really, really getting into what the words are saying. And that's a very good point. Also, one of the other things I have for you on your video about the moon and the structure that was found on one of the moon photographs that led you to discover that there might have been hexagonal structures on the moon. Yes. Have you done any more research on that, and have you found out any more information? Bob Fiertek, one of the architects, has, and in this new video series, we're going to probably produce two or three videos from the filming we've been doing in the last couple of three months, starting with the press conference back in March. All that will be laid out with 3D computer graphics. There's some astonishing things to show you. because I was using the tetrahedral geometry, and I'm thinking about getting the Wallace patent for an anti-gravity device. And if I get it working, or I'll send you one. All right. And you can hook it up to your geo.
 
-[02:09:54] Unknown Speaker 7:  
+[02:09:54] Unknown Speaker 6:  
 I'll look forward to that. It'll be a beta test for
 
 [02:09:57] Art Bell:  
 You. I want to just be able to float to Las Vegas. You know, I'm not even floating that mountain anymore, except in the air.
 
-[02:10:02] Caller 12 (Chris):  
+[02:10:02] Caller 13 (Chris):  
 Well, I don't blame it.
 
 [02:10:02] Art Bell:  
