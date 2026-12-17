@@ -5,7 +5,7 @@
 **Topic:** Electronic Voice Phenomena  
 
 [00:00:22] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, whatever time of day it is, wherever you are in the world, which we cover quite handily with a program called Coast to Coast AM. It's Friday night, Saturday morning. I'm Art Bell, and I'm going to try and dive into open lines as quickly as I can in this first hour. Weeks coming, I will have open line shows on Friday. Look, of course, we move toward Halloween, for a ghost to ghost show, let's look around the world very quickly. The Associated Press has 13 days before the September 11 attacks. A frustrated FBI agent warned headquarters that "quote someday someone will die." End quote. After he was denied permission to pursue a man who would become one of the hijackers, a congressional panel was told Friday that the agent's efforts were among many missed opportunities to stop two of the hijackers after they were spotted attending an Al Qaeda meeting in Malaysia in January of 2000. Oh my! Israel is tightening its siege on Yasser Arafat. They're doing all kinds of things, using tanks to destroy a stairwell in the compound, digging a deep trench, running coils of barbed wire around his offices. Of course, he got big guns pointed at him. So you would think that Yasser would eventually get the message, maybe. President Bush appealed Friday to a reluctant Russian President Vladimir Putin to please back a new UN Security Council resolution threatening war with Iraq if it doesn't destroy its weapons stockpiles. But despite a basic ally and warm relationship and cooperation against terrorism and all the rest of it, Russia held to its view that the threat should be deferred at least until the UN weapons inspectors take up President Saddam Hussein's offer to resume the searches after nearly four years. You know they probably got him now at the bottom of a thousand-foot mine, right? It was pretty horrible. I'm sure a lot of you saw it on CNN during the day. A woman wanted in the videotape beating of her four-year-old daughter. They caught it on videotape outside a department store. They're hoping she'll turn herself in to authorities. It was an incredible piece of video, and she put the child in the back. Everybody's of course worried about the child, but I mean she just beat the hell out of that child on videotape, and it went on for some time. It's pretty. It was actually kind of hard to watch. Hurricane Isidore pounded Cuba's sparsely populated western end with heavy rains, winds more than 100 miles an hour Friday, as it makes its way toward the Gulf of Mexico. This will be bad, prompting the evacuation of offshore oil rigs. Hopefully, it goes south. Not that I would wish anything bad on our Central or South American neighbors, but this looks like one of those that you don't want to get into the warm Gulf and head up toward Texas, Louisiana, that kind of thing. They're looking for 12 foot tides, by the way. Governor Paul Patton on Friday tearfully admitted to a quote inappropriate personal relationship end quote with a woman who is suing him for sexual harassment, but denied her charges. Said that he, the charges rather, that he used his influence to target her business after she ended the relationship. He said, quote, I have now apologized to the people of Kentucky and asked for your forgiveness. The married governor said, quote, I do believe that now I'm on the right path. End quote. Now, what I've got here, I'm going to let you be the judge of this. The it's in the journal Nature. You know, very well respected Nature, and the headline is Electrodes Trigger OBEs, Out of Body Experience. This is a very interesting story, and I wonder how you all will react to it. Activity in one region of our brain could explain OBEs. Researchers in Switzerland have triggered the phenomena using electrodes. People describe out-of-body experiences as feeling that their consciousness becomes detached from their bodies, often floating above it. Because these lucid states are popularly linked to the paranormal, a lot of people are reluctant to talk about them. That's according to Olaf Blanke of the Geneva University Hospital. He said that he found that electrically stimulating one brain region, the right angular gyrus, repeatedly triggers out-of-body experiences. Blanke and his team were using electrodes to excite the brain of a woman being treated for epilepsy. The right angular gyrus integrates visual information, the sight of your body, in other words, information that creates the mind's representation of your body. This is based on balance and feedback from your limbs about their position and space. It makes perfect sense, agrees Peter Brugger of University Hospital Zurich in Switzerland, who studies the phenomena. We have representations of our entire body that can be dissociated from our real body, says he. But this is an isolated case, he points out, with gentle stimulation, the woman who could speak during the operation felt that she was falling or growing lighter as the intensity increased. She told them, "I see myself lying in bed from above." When asked to look at her raised arm, she thought it was coming to punch her. The observation suggests that alien hand syndrome, when people feel that a limb is foreign or phantom limbs that people can feel after amputations, could be related to OBEs. Out-of-body experiences are incredibly common, says clinical neurologist John Marshall of the Radcliffe Infirmary in Oxford, UK. Some are part of near-death experiences. Some believe the events have religious or spiritual causes, or that a person really leaves their physical body behind. They may, for example, interpret them as evidence that the physical and spiritual body can separate again after death. The new experiments cannot disprove such ideas, says Marshall. It doesn't show that people with paranormal beliefs are wrong. It simply demonstrates one way that the experience can be stimulated. Nevertheless, I think it would give great comfort to patients who, he says, frequently question their own sanity. Thrill seekers are going to be hard pushed to artificially create their own OBEs, adds Brugger, because you see you can't stimulate that precisely without opening up the skull. So in other words, if you want to give that a try at home and you don't use a traditional method for stimulating an OBE, you're going to have to take a big slice out of your head and put some electrodes in that sort of thing. And I rather doubt that's a try at home kind of deal. Now I received this just a little while ago tonight, and you know me and ghost stories, right? But this one, oh man, short and sweet, Dear Art. Last week my wife went to her beauty shop, and talked to a lady that she sees there from time to time. My wife asked how things were, you know, small talk, and the lady related the following. About six weeks ago, her father died of a stroke. Her mom was devastated, and she died three weeks later. That frequently happens. People in love, doesn't it? Both were cremated, and the lady and her sons decided to take those ashes to another state for interment. Both urns were packed in a box, and she took them as carry-on luggage. The X-ray examiner asked what the contents were, and she said, "My parents' ashes." So the box went into the X-ray machine, and the operator asked, "What else was in the box?" She said, "Just the ashes." The operator said, "There is a photograph in the box," and asked the lady to look at the screen. On that scope was the image of her dad's face. Well, the lady became hysterical. Her sons rushed over, and they also saw the image. As did about five other people, including the examiner's supervisor. Easily the most bizarre story I've ever heard. From Lloyd Cloud from San Diego, California. Oh my God! Can you imagine that? That would do you in, all right. I mean, there you are with your parents' ashes going through the X-ray machine, and they ask you what they are. They always do, of course. And you tell them, and they look inside, and inside an urn, and but there's no photograph. There's just an image showing up on that screen. Well, there wasn't any little wire down tickling anybody's part of the brain for that one. Drudge, of course, this week saying that Russia would seem to be missing a couple of hundred. That's 200 nuclear warheads. 200. 200. In other words, of 2,400 nuclear warheads that were on Ukrainian territory, only 2,200 of 2,400, only 2,200 still are there. That means 200 nuclear warheads appear to be missing. Now, if you were to hazard a guess about where those 200 nuclear warheads might be, what would you think? Think any of them might be here? IBM said Wednesday it sold the U.S. Air Force a supercomputer to help it identify unidentified flying objects. The Air Force's space surveillance team, based in Maui, Hawaii, is going to use the supercomputer to hunt outer space for old satellites, foreign spacecraft, and other UFOs that may be hurtling toward Earth. According to IBM, the IBM system will be used to detect and identify some 9,000 objects currently flying around in Earth's orbit. 9,000 objects, 9,000 things flying around up there. And then I suppose if the IBM computer suddenly detects 9,001, it says, "What's that?" The blue screen of notification, huh? Does the statement "We've always done it that way" ring any bells for you, folks? The North American standard railroad gauge, in other words, distance between the rails, is four feet eight point five inches. That's an odd number, and a lot of people have wondered why that gauge was used. Now, listen to me. No, it's not a metric conversion because that's the way they built them in England, and English expatriates built the U.S. railroads. Now, why did the English build them like that? Well, because the first rail lines were built by the same people who built the pre-railroad tramways, and then that's the gauge. That's gauge they used. Why did they use the gauge then? Because the people who built the tramways used the same jigs and tools that they used for building wagons, which used that wheel spacing. Okay, why did the wagons have that particular odd spacing? Well, if they tried to use any other spacing, the wagon wheels would break on some of the old long roads in England. That's because that's the spacing of the wheel ruts. So, who built those old rutted roads? Imperial Rome built the first long distance roads in Europe and England for their legions. The roads have been used ever since. And the ruts in the road? Well, Roman war chariots formed the initial ruts, which everyone else had to match for fear of destroying their wagon wheels. Since the chariots were made for Imperial Rome, they were all alike in the matter of wheel spacing. The North American standard railroad gauge of four feet eight point five inches is, in fact, derived from the original specifications for an Imperial Roman war chariot. And bureaucracies live forever, as we all know. So the next time you're handed a specification and wonder what horse's ass came up with it, you may be exactly right. You see, because the Imperial Roman war chariots were made just wide enough to accommodate the back ends of two war horses. Now the twist of the story: when you see a space shuttle sitting on its launch pad in all its glory, there are two big booster rockets attached to the sides of that main fuel tank. These are solid rocket boosters, or SRBs, right? The SRBs are made by Thiokol at their factory in Utah. The engineers who designed the SRBs would have preferred to have made them a bit larger, but the SRBs you see had to be shipped by train from the factory to the launch site, right? The railroad line from the factory happens to run through a tunnel in the mountains. The SRBs had to fit through the tunnel. The tunnel is slightly wider than the railroad track, and the railroad track, as you now know, is about as wide as two horses' behinds. So, a major space shuttle design feature, of what is arguably the world's most advanced transportation system, was determined over 2,000 years ago by the width of a horse's ass. And you may have thought being a horse's ass was not important. It's just one of those things that you make note of, I guess. Let's rock. East of the Rockies, you're on the air. Good morning.
+From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, whatever time of day it is, wherever you are in the world, which we cover quite handily with a program called Coast to Coast AM. It's Friday night, Saturday morning. I'm Art Bell, and I'm going to try and dive into open lines as quickly as I can in this first hour. Weeks coming, I will have open line shows on Friday. Look, of course, we move toward Halloween, for a ghost to ghost show, let's look around the world very quickly. The Associated Press has 13 days before the September 11 attacks. A frustrated FBI agent warned headquarters that "quote someday someone will die." End quote. After he was denied permission to pursue a man who would become one of the hijackers, a congressional panel was told Friday that the agent's efforts were among many missed opportunities to stop two of the hijackers after they were spotted attending an Al Qaeda meeting in Malaysia in January of 2000. Oh my! Israel is tightening its siege on Yasser Arafat. They're doing all kinds of things, using tanks to destroy a stairwell in the compound, digging a deep trench, running coils of barbed wire around his offices. Of course, he got big guns pointed at him. So you would think that Yasser would eventually get the message, maybe. President Bush appealed Friday to a reluctant Russian President Vladimir Putin to please back a new UN Security Council resolution threatening war with Iraq if it doesn't destroy its weapons stockpiles. But despite a basic ally and warm relationship and cooperation against terrorism and all the rest of it, Russia held to its view that the threat should be deferred at least until the UN weapons inspectors take up President Saddam Hussein's offer to resume the searches after nearly four years. You know they probably got him now at the bottom of a thousand-foot mine, right? It was pretty horrible. I'm sure a lot of you saw it on CNN during the day. A woman wanted in the videotape beating of her four-year-old daughter. They caught it on videotape outside a department store. They're hoping she'll turn herself in to authorities. It was an incredible piece of video, and she put the child in the back. Everybody's of course worried about the child, but I mean she just beat the hell out of that child on videotape, and it went on for some time. It's pretty. It was actually kind of hard to watch. Hurricane Isidore pounded Cuba's sparsely populated western end with heavy rains, winds more than 100 miles an hour Friday, as it makes its way toward the Gulf of Mexico. This will be bad, prompting the evacuation of offshore oil rigs. Hopefully, it goes south. Not that I would wish anything bad on our Central or South American neighbors, but this looks like one of those that you don't want to get into the warm Gulf and head up toward Texas, Louisiana, that kind of thing. They're looking for 12 foot tides, by the way. Governor Paul Patton on Friday tearfully admitted to a quote inappropriate personal relationship end quote with a woman who is suing him for sexual harassment, but denied her charges. Said that he, the charges rather, that he used his influence to target her business after she ended the relationship. He said, quote, I have now apologized to the people of Kentucky and asked for your forgiveness. The married governor said, quote, I do believe that now I'm on the right path. End quote. Now, what I've got here, I'm going to let you be the judge of this. The it's in the journal Nature. You know, very well respected Nature, and the headline is Electrodes Trigger OBEs, Out of Body Experience. This is a very interesting story, and I wonder how you all will react to it. Activity in one region of our brain could explain OBEs. Researchers in Switzerland have triggered the phenomena using electrodes. People describe out-of-body experiences as feeling that their consciousness becomes detached from their bodies, often floating above it. Because these lucid states are popularly linked to the paranormal, a lot of people are reluctant to talk about them. That's according to Olaf Blanke of the Geneva University Hospital. He said that he found that electrically stimulating one brain region, the right angular gyrus, repeatedly triggers out-of-body experiences. Blanke and his team were using electrodes to excite the brain of a woman being treated for epilepsy. The right angular gyrus integrates visual information, the sight of your body, in other words, information that creates the mind's representation of your body. This is based on balance and feedback from your limbs about their position and space. It makes perfect sense, agrees Peter Brugger of University Hospital Zurich in Switzerland, who studies the phenomena. We have representations of our entire body that can be dissociated from our real body, says he. But this is an isolated case, he points out, with gentle stimulation, the woman who could speak during the operation felt that she was falling or growing lighter as the intensity increased. She told them, "I see myself lying in bed from above." When asked to look at her raised arm, she thought it was coming to punch her. The observation suggests that alien hand syndrome, when people feel that a limb is foreign or phantom limbs that people can feel after amputations, could be related to OBEs. Quote, "Out-of-body experiences are incredibly common," says clinical neurologist John Marshall of the Radcliffe Infirmary in Oxford, UK. Some are part of near-death experiences. Some believe the events have religious or spiritual causes, or that a person really leaves their physical body behind. They may, for example, interpret them as evidence that the physical and spiritual body can separate again after death. The new experiments cannot disprove such ideas, says Marshall. It doesn't show that people with paranormal beliefs are wrong. It simply demonstrates one way that the experience can be stimulated. Nevertheless, I think it would give great comfort to patients who, he says, frequently question their own sanity. Thrill seekers are going to be hard pushed to artificially create their own OBEs, adds Brugger, because you see you can't stimulate that precisely without opening up the skull. So in other words, if you want to give that a try at home and you don't use a traditional method for stimulating an OBE, you're going to have to take a big slice out of your head and put some electrodes in that sort of thing. And I rather doubt that's a try at home kind of deal. Now I received this just a little while ago tonight, and you know me and ghost stories, right? But this one, oh man, short and sweet, Dear Art. Last week my wife went to her beauty shop, and talked to a lady that she sees there from time to time. My wife asked how things were, you know, small talk, and the lady related the following. About six weeks ago, her father died of a stroke. Her mom was devastated, and she died three weeks later. That frequently happens. People in love, doesn't it? Both were cremated, and the lady and her sons decided to take those ashes to another state for interment. Both urns were packed in a box, and she took them as carry-on luggage. The X-ray examiner asked what the contents were, and she said, "My parents' ashes." So the box went into the X-ray machine, and the operator asked, "What else was in the box?" She said, "Just the ashes." The operator said, "There is a photograph in the box," and asked the lady to look at the screen. On that scope was the image of her dad's face. Well, the lady became hysterical. Her sons rushed over, and they also saw the image. As did about five other people, including the examiner's supervisor. Easily the most bizarre story I've ever heard. From Lloyd Cloud from San Diego, California. Oh my God! Can you imagine that? That would do you in, all right. I mean, there you are with your parents' ashes going through the X-ray machine, and they ask you what they are. They always do, of course. And you tell them, and they look inside, and inside an urn, and but there's no photograph. There's just an image showing up on that screen. Well, there wasn't any little wire down tickling anybody's part of the brain for that one. Drudge, of course, this week saying that Russia would seem to be missing a couple of hundred. That's 200 nuclear warheads. 200. 200. In other words, of 2,400 nuclear warheads that were on Ukrainian territory, only 2,200 of 2,400, only 2,200 still are there. That means 200 nuclear warheads appear to be missing. Now, if you were to hazard a guess about where those 200 nuclear warheads might be, what would you think? Think any of them might be here? IBM said Wednesday it sold the U.S. Air Force a supercomputer to help it identify unidentified flying objects. The Air Force's space surveillance team, based in Maui, Hawaii, is going to use the supercomputer to hunt outer space for old satellites, foreign spacecraft, and other UFOs that may be hurtling toward Earth. According to IBM, the IBM system will be used to detect and identify some 9,000 objects currently flying around in Earth's orbit. 9,000 objects, 9,000 things flying around up there. And then I suppose if the IBM computer suddenly detects 9,001, it says, "What's that?" The blue screen of notification, huh? Does the statement "We've always done it that way" ring any bells for you, folks? The North American standard railroad gauge, in other words, distance between the rails, is 4 feet 8.5 inches. That's an odd number, and a lot of people have wondered why that gauge was used. Now, listen to me. No, it's not a metric conversion because that's the way they built them in England, and English expatriates built the U.S. railroads. Now, why did the English build them like that? Well, because the first rail lines were built by the same people who built the pre-railroad tramways, and then that's the gauge. That's gauge they used. Why did they use the gauge then? Because the people who built the tramways used the same jigs and tools that they used for building wagons, which used that wheel spacing. Okay, why did the wagons have that particular odd spacing? Well, if they tried to use any other spacing, the wagon wheels would break on some of the old long roads in England. That's because that's the spacing of the wheel ruts. So, who built those old rutted roads? Imperial Rome built the first long distance roads in Europe and England for their legions. The roads have been used ever since. And the ruts in the road? Well, Roman war chariots formed the initial ruts, which everyone else had to match for fear of destroying their wagon wheels. Since the chariots were made for Imperial Rome, they were all alike in the matter of wheel spacing. The North American standard railroad gauge of 4 feet 8.5 inches is, in fact, derived from the original specifications for an Imperial Roman war chariot. And bureaucracies live forever, as we all know. So the next time you're handed a specification and wonder what horse's ass came up with it, you may be exactly right. You see, because the Imperial Roman war chariots were made just wide enough to accommodate the back ends of two war horses. Now the twist of the story: when you see a space shuttle sitting on its launch pad in all its glory, there are two big booster rockets attached to the sides of that main fuel tank. These are solid rocket boosters, or SRBs, right? The SRBs are made by Thiokol at their factory in Utah. The engineers who designed the SRBs would have preferred to have made them a bit larger, but the SRBs you see had to be shipped by train from the factory to the launch site, right? The railroad line from the factory happens to run through a tunnel in the mountains. The SRBs had to fit through the tunnel. The tunnel is slightly wider than the railroad track, and the railroad track, as you now know, is about as wide as two horses' behinds. So, a major space shuttle design feature, of what is arguably the world's most advanced transportation system, was determined over 2,000 years ago by the width of a horse's ass. And you may have thought being a horse's ass was not important. It's just one of those things that you make note of, I guess. Let's rock. East of the Rockies, you're on the air. Good morning.
 
 [00:15:33] Caller 1 (Mike):  
 Hi, for open lines, right till two.
@@ -71,7 +71,7 @@ Yes,
 And you know they maybe reference how much the Egyptians that they might have compared with the precise construction to line up so precisely with stars and whatever else. And I think maybe one or two of your guests have mentioned whether you've talked like Central and South America. Has any cross talk ever been made to say?
 
 [00:17:07] Art Bell:  
-Well, I'm ready to cross talk about it. You know that's always amazed me, and that is that during the time that we're talking about right now, and there really does need to be a lot more attention to be paid to all of this. During the time that we're talking about, there wasn't exactly the internet. There wasn't even exactly airliners. There weren't even exactly ships that went across the sea to carry a message from hither to yon. There was nothing. There was no way that one continent communicated with another continent, and yet we see the building of the similar measurements and building in pyramids all over the world. Now I know we all saw Zahi Hawass the other night say, and he made the point again and again as Zahi always does that the Egyptians built the pyramids? Maybe they did. But what about all the other pyramids? Did the Egyptians build the same stuff the Mayans? How did the Mayans figure out what the Egyptians did? I mean, did they have plans sent by FedEx or something? These are all things to wonder about, and it's not just the Mayans; it's all over the world that we see these pyramids. How did they get there? How did the communication occur? What commonality was there? Lots of good questions. West of the Rockies, you're on the air. Hello.
+Well, I'm ready to cross talk about it. You know that's always amazed me, and that is that during the time that we're talking about right now, and there really does need to be a lot more attention to be paid to all of this. During the time that we're talking about, there wasn't exactly the internet. There wasn't even exactly airliners. There weren't even exactly ships that went across the sea to carry a message from hither to yon. There was nothing. There was no way that one continent communicated with another continent, and yet we see the building of the similar measurements and building in pyramids all over the world. Now I know we all saw Zahi Hawass the other night say, and he made the point again and again as Zahi always does that the Egyptians built the pyramids? Maybe they did. But what about all the other pyramids? Did the Egyptians build the same stuff the Mayans did? How did the Mayans figure out what the Egyptians did? I mean, did they have plans sent by FedEx or something? These are all things to wonder about, and it's not just the Mayans; it's all over the world that we see these pyramids. How did they get there? How did the communication occur? What commonality was there? Lots of good questions. West of the Rockies, you're on the air. Hello.
 
 [00:18:31] Caller 2:  
 Hello, Art.
@@ -98,7 +98,7 @@ Well, Ernst Zündel is a Canadian, and he wrote two books. One of them called "U
 Oh yes.
 
 [00:18:52] Caller 2:  
-And he's one of these people who believes that the Fuhrer is still alive.
+And he's one of these people who believes that the Führer is still alive.
 
 [00:18:56] Art Bell:  
 How would he be?
@@ -134,7 +134,7 @@ Yeah.
 Oh, okay, all right. Hitler was some sort of a being from beyond, not a real human. Well, there was a lot of humanity in Hitler.
 
 [00:21:50] Ross Mitchell:  
-To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:22:26] Art Bell:  
 Coming up at the top of the hour is one of the scariest programs we ever do, in my estimation, and I'll explain to you in detail why. The GIS, the ghosts from the other side, people, the dead people, the five cents a minute, talk to the dead people, people. Well, all right, back to it. We go open lines, many as we can get in between now and the top of the hour. West of the Rockies, you're on the air. Hello.
@@ -185,7 +185,7 @@ As the low fog rolls in, so that you can't even see your own feet, and there's s
 Yeah, with all that fog, you won't be able to see where your car is.
 
 [00:24:24] Art Bell:  
-That's right. You wouldn't be able to see your own feet.
+That's right. You wouldn't even be able to see your own feet.
 
 [00:24:28] Caller 3:  
 Yeah.
@@ -200,10 +200,10 @@ Yeah.
 No, not for me. Appreciate the call, though.
 
 [00:24:36] Caller 3:  
-Thank you.
+Thank you, Arthur.
 
 [00:24:36] Art Bell:  
-Right. Take care. No, that's yeah. Coming up at the top of the hour, GIS, Ghost Investigators Society. I think that's what it stands for, right? E V Ghost Investigative Society, indeed, and EVP, Electronic Voice Phenomena, and you know I've looked at this every way from Sunday, and that's why we keep having these people back because you can't find any holes in it. I mean they use brand new tapes, brand new recorders, and these voices are coming from where? Where? Nowhere. They're coming from nowhere. They're coming across, and here once again we have no electrodes attached to anybody's brain. This is phenomena that we can actually listen to and hear now in real time. That really does seem to be interactive, which would indicate that there is an interactive entity sending the message over on what we, for lack of a better term, call the other side, right? First time caller line, you're on the air. Hi.
+Right. Take care. No, that's yeah. Coming up at the top of the hour, GIS, Ghost Investigators Society. I think that's what it stands for, right? EVP. Ghost Investigators Society, indeed, and EVP, Electronic Voice Phenomena, and you know I've looked at this every way from Sunday, and that's why we keep having these people back because you can't find any holes in it. I mean they use brand new tapes, brand new recorders, and these voices are coming from where? Where? Nowhere. They're coming from nowhere. They're coming across, and here once again we have no electrodes attached to anybody's brain. This is phenomena that we can actually listen to and hear now in real time. That really does seem to be interactive, which would indicate that there is an interactive entity sending the message over on what we, for lack of a better term, call the other side, right? First-time caller line, you're on the air. Hi.
 
 [00:25:42] Caller 4 (Andy):  
 Hello, Art.
@@ -293,10 +293,10 @@ Are you? Are you really? Well, as this baby heads toward the Gulf of Mexico, of 
 Oh, oh, very much so.
 
 [00:30:33] Art Bell:  
-Now, I have always marveled at, you know, when you watch CNN, who is it that gets sent by CNN to be the guy who gets to go down and be in the eye of the hurricane as it passes over, you know, holding on to a pole for dear life as the cameraman holds on for dear life, trying to take a picture of the guy holding on to the pole for dear life. I wonder if they have like an office, you know, like a drawing or something, you know, or maybe it would be
+Now, I have always marveled at, you know, when you watch CNN, who is it that gets sent by CNN to be the guy who gets to go down and be in the eye of the hurricane as it passes over, you know, holding on to a pole for dear life as the cameraman holds on for dear life, trying to take a picture of the guy holding on to the pole for dear life. I wonder if they have like an office, you know, like a drawing or something, you know?
 
 [00:31:04] Caller 6 (Glenn):  
-An anti-lottery.
+Or maybe it would be an anti-lottery.
 
 [00:31:06] Art Bell:  
 Or yeah, yeah, maybe it's the new guy, you know.
@@ -371,19 +371,25 @@ All right, fire away.
 What would prevent us? Everybody's concerned about going to war with them. Why can't we do like they did in days of yore and just put them under siege and blockade them, where they when they don't have any food and water, pretty soon they'll capitulate, won't they?
 
 [00:33:03] Art Bell:  
-Well, we've been doing that now for years, sir. Where have you been? We've been blockading Iraq. We haven't bought their oil. We've starved their people to the point where their children are dying while they continue to produce biological nuclear weapons. That kind of thing. Yeah, that's what we've done. And I think you know, the president. I mean, totally
+Well, we've been doing that now for years, sir. Where have you been? We've been blockading Iraq. We haven't bought their oil. We've starved their people to the point where their children are dying while they continue to produce biological nuclear weapons. That kind of thing. Yeah, that's what we've done. And I think you know, the president.
 
 [00:33:22] Caller 7 (Jim):  
-Isolated.
+I mean, totally isolated?
 
 [00:33:23] Art Bell:  
-Yeah. Yes, pretty much, sir. And you know, other than say Jordan, that'll always deal with them. But I mean, the president has pretty much come to the end of his line with that. Yeah, that's true. It doesn't work.
+Yeah. Yes, pretty much, sir. And you know, other than say Jordan, that'll always deal with them. But I mean, the president has pretty much come to the end of his line with that.
+
+[00:33:31] Caller 7 (Jim):  
+Yeah, that's true.
+
+[00:33:32] Art Bell:  
+It doesn't work.
 
 [00:33:34] Caller 7 (Jim):  
 I just thought if we sent our troops over rather than attack them in the streets, because you know they're going to put their military sites where the civilians are, just encircle their country with troops and let them sit there until they start. I don't know.
 
 [00:33:47] Art Bell:  
-Yeah, I appreciate the call and the thought. I, you know, if we actually have to do what the president appears to want to do, it's going to be horrible. Because what Saddam Hussein will do will be to put a substantial portion of his army in Baghdad, and it'll be house to house warfare. And you all may remember what happened in Somalia. I mean, that's tough stuff, really tough stuff. When you've got snipers, and you've got an urban area, and you know there's everywhere to hide, and you don't know who the enemy is, and you don't know who the poor civilians are, and oh God, it's going to be a mess. There's no question about that. First time caller line, you're on the air. Hello.
+Yeah, I appreciate the call and the thought. I, you know, if we actually have to do what the president appears to want to do, it's going to be horrible. Because what Saddam Hussein will do will be to put a substantial portion of his army in Baghdad, and it'll be house to house warfare. And you all may remember what happened in Somalia. I mean, that's tough stuff, really tough stuff. When you've got snipers, and you've got an urban area, and you know there's everywhere to hide, and you don't know who the enemy is, and you don't know who the poor civilians are, and oh God, it's going to be a mess. There's no question about that. First-time caller line, you're on the air. Hello.
 
 [00:34:33] Caller 8:  
 Hi, how are you doing?
@@ -449,7 +455,7 @@ Son of a gun! You mean to say you are suspicious that they might have done somet
 Yeah, like a lot of other people, I think that yeah, they had pre-planned it and it was staged.
 
 [00:35:55] Art Bell:  
-Yeah, yeah. I wonder how many doors there are. I mean, like it could be twenty-five Fox specials.
+Yeah, yeah. I wonder how many doors there are. I mean, like it could be 25 Fox specials.
 
 [00:36:00] Caller 8:  
 I agree.
@@ -488,7 +494,7 @@ He's definitely plugging that the Egyptians did it, but
 Yeah,
 
 [00:36:44] Caller 8:  
-And I even noticed how he said that that he wanted to point out that they didn't use slaves and all that. Remember when he said that?
+And I even noticed how he said that he wanted to point out that they didn't use slaves and all that. Remember when he said that?
 
 [00:36:51] Art Bell:  
 Yeah, he, I know. Well, I mean, look, Zahi is an Egyptian, and he doesn't want anything. I mean, he's a true blooded Egyptian, like you're a true blooded American, and you don't want anything bad said about America, right?
@@ -578,10 +584,10 @@ Yeah. Or spaceship.
 Well, you know, I think that's what some people believe that there had to have been some sort of global information exchange that we can't even imagine today, although you know there is one other possibility, sir and everybody, think about this for a second. Remember the New York State Lotto Pick 3, 9-1-1. Could it be? Could it be that mass consciousness was as effective or even more effective then than it is now?
 
 [00:43:13] Ross Mitchell:  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach us on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is coast to coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:43:48] Art Bell:  
-All I can say is it's night time and there's a big full moon out there. Well, that's a big full moon out there, and we're about to talk with the GIS. And I warn you, what you're about to hear is pretty scary stuff. So if you're out there trucking along on the highway in the middle of the night, you might well want to consider whether you might want to go to listen to country and western music for a little while or something else because this is, I guarantee, pretty creepy stuff. Brendan Cook and Barbara McBeath are both members of what's called the Ghost Investigators Society, G.I.S. for short. The Ghost Investigators Society is a non-profit organization dedicated to the investigation of ghosts. Not only do they conduct investigations, but also instruct, assist, and educate anybody who believes they may be experiencing ghostly phenomena, or those who are just simply curious. So, how about you, cats out there? In an effort to educate the public about ghosts, the G.I.S. hopes the EVPs or electronic voice phenomena that are going to be presented tonight will help demonstrate that the consciousness that we all know we have does survive after the body dies, and that these voices may help to give a different perspective about life, death, and ghosts. But I warn you, it's scary stuff. Get prepared. Well, all right. Once again, I want to specify at the beginning of the program that the reason that I keep having these two back again is because it is the GIS is a non-profit organization. They don't sell stuff. They don't sell books. They don't sell anything. They don't profit. They just go out and they record electronic voice phenomena, which is, by the way, not a new phenomena. It goes way back. It's time to welcome Brendan Cook and Barbara McBeath, both GIS members. Welcome to the program.
+All I can say is it's nighttime and there's a big full moon out there. Well, that's a big full moon out there, and we're about to talk with the GIS. And I warn you, what you're about to hear is pretty scary stuff. So if you're out there trucking along on the highway in the middle of the night, you might well want to consider whether you might want to go to listen to country and western music for a little while or something else because this is, I guarantee, pretty creepy stuff. Brendan Cook and Barbara McBeath are both members of what's called the Ghost Investigators Society, G.I.S. for short. The Ghost Investigators Society is a non-profit organization dedicated to the investigation of ghosts. Not only do they conduct investigations, but also instruct, assist, and educate anybody who believes they may be experiencing ghostly phenomena, or those who are just simply curious. So, how about you, cats out there? In an effort to educate the public about ghosts, the G.I.S. hopes the EVPs or electronic voice phenomena that are going to be presented tonight will help demonstrate that the consciousness that we all know we have does survive after the body dies, and that these voices may help to give a different perspective about life, death, and ghosts. But I warn you, it's scary stuff. Get prepared. Well, all right. Once again, I want to specify at the beginning of the program that the reason that I keep having these two back again is because it is the GIS is a non-profit organization. They don't sell stuff. They don't sell books. They don't sell anything. They don't profit. They just go out and they record electronic voice phenomena, which is, by the way, not a new phenomena. It goes way back. It's time to welcome Brendan Cook and Barbara McBeath, both GIS members. Welcome to the program.
 
 [00:45:59] Brendan Cook:  
 Thank you, Art. Thank you.
@@ -605,7 +611,7 @@ Oh, you certainly could! Oh my God, could you put together CDs?
 Yes.
 
 [00:46:40] Art Bell:  
-You want to explain? It's just absolutely necessary for those who have never heard it before. First of all, electronic voice phenomena-a voices appearing out of the blue on magnetic tape-is not a new thing. Electronic voice phenomena goes back how far?
+You want to explain? It's just absolutely necessary for those who have never heard it before. First of all, electronic voice phenomena, voices appearing out of the blue on magnetic tape, is not a new thing. Electronic voice phenomena goes back how far?
 
 [00:46:57] Brendan Cook:  
 Actually, to about the '50s. Edison and Marconi both were working on some kind of machine that runs along the same lines as EVP. It's really-it really has been around since the '50s. Some of the earliest people that reported recording voices were there. Was two monks that were recording Gregorian chants and reported picking up voices while they were recording them.
@@ -740,10 +746,10 @@ Which means that the noise is almost gone compared to tape noise.
 Yes, there's no tape hiss. There's no internal motor noises.
 
 [00:52:45] Art Bell:  
-Oh, gee, my goodness, folks. This throws
+Oh, gee, my goodness, folks.
 
 [00:52:50] Barbara McBeath:  
-A whole new thing in that.
+This throws a whole new thing in that.
 
 [00:52:52] Art Bell:  
 It does. It throws the whole thing up in the air a little bit. In fact, a lot of us. Well, how long ago did you get it?
@@ -803,13 +809,13 @@ Sure.
 But yeah, I believe there's a vast amount of difference just because there is no tape hiss and there's no. I mean, the voices are so much more lifelike. In fact, we ran into the problem hoping that nobody would think these are fake because some of the voices sound so clear, like they're actually there.
 
 [00:55:28] Art Bell:  
-Well, you see that that would figure. I mean, as if you could pick them up on something as clear as a digital imprint on a hard drive, then yes, yes, I can see that would perhaps be so clear they wouldn't appear real to those who would hear them. That's a and then once you get done, what do you do? Do you format the hard drive or, in what- what you reformat the hard drive?
+Well, you see that would figure. I mean, as if you could pick them up on something as clear as a digital imprint on a hard drive, then yes, yes, I can see that would perhaps be so clear they wouldn't appear real to those who would hear them. That's a and then once you get done, what do you do? Do you format the hard drive or, in what- what you reformat the hard drive?
 
 [00:55:59] Brendan Cook:  
 Yes.
 
 [00:56:01] Art Bell:  
-All right, let's try it. I'm dying to hear what one of these sounds like. So let's do number one, see what it sounds like.
+All right, let's try it. I'm dying to hear what one of these sounds like. So let's do number 1, see what it sounds like.
 
 [00:56:11] Barbara McBeath:  
 All right, we had been contacted by a funeral director, who recently, within the last three months, started having activity in his home. He has lived in this home for several years, and this is just a recent occurrence. And he contacted us to come and do an investigation. And we, these are from the preliminary investigation. We will be going back there tomorrow to do a follow up.
@@ -830,7 +836,7 @@ Yes,
 And said, "Can you help? Can you tell me what I've got or what's going on?"
 
 [00:57:02] Barbara McBeath:  
-He has visually seen a small child and also a man in the house. And in fact, his wife came home from work this past week, and she thought that there was an intruder in the house. She grabbed her purse and cell phone and called him at work. He immediately left, called the police that there was an intruder in the home because she heard boxes being slid across the floor, and so they thought, you know, for sure that there was somebody that had broken into the home. And the police arrived at the same time he arrived home, and they went in and searched the premises, and there was nothing bothered or no sign of forced entry anywhere or anything. But this first voice you're going to hear is you're going to hear Brendan say, "Will you talk with me?" And there's a child's voice that responds, and it says either father or others.
+He has visually seen a small child and also a man in the house. And in fact, his wife came home from work this past week, and she thought that there was an intruder in the house. She grabbed her purse and cell phone and called him at work. He immediately left, called the police, said that there was an intruder in the home because she heard boxes being slid across the floor, and so they thought, you know, for sure that there was somebody that had broken into the home. And the police arrived at the same time he arrived home, and they went in and searched the premises, and there was nothing bothered or no sign of forced entry anywhere or anything. But this first voice you're going to hear is you're going to hear Brendan say, "Will you talk with me?" And there's a child's voice that responds, and it says either father or others.
 
 [00:58:11] Art Bell:  
 All right, here it comes. You're going to hear Brendan's voice first. Will you talk with me? And then you will hear something from the other side.
@@ -911,13 +917,13 @@ I believe that it's a state of mind that you're in.
 Both here and there, I guess. All right, hold on, we're at the bottom of the hour. It's cold and it's dark in here, in a very frightened child's voice. That you know, that just doesn't exactly alleviate the fear of dying for many, including me. I'm Art Bell, and this is Coast to Coast AM.
 
 [01:03:20] Ross Mitchell:  
-Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:03:56] Art Bell:  
 Oh, it should have occurred to me before. A hard drive is an electromagnetic device. Of course it is. Unlike a CD, I was thinking of CDs and CD, you know, laser burning CD, right? A little different process, but with a hard drive, you're still in the electromagnetic arena, but you are in the digital arena as well, which means that you get clarity, but it's still electromagnetic. Ah, should have hit me. You know, it really should have hit me the moment I started talking about it. A hard drive is electromagnetic, unlike a CD. I was somehow stuck on mini CDs and that sort of thing, which are burned with lasers. So this is really still in the electromagnetic realm. It's just going to be a whole lot cleaner, right?
 
 [01:04:45] Barbara McBeath:  
-That's correct. Glad you explained it to me because I couldn't understand it.
+That's correct. I'm glad you explained it to me because I couldn't understand it.
 
 [01:04:50] Art Bell:  
 Yeah, well, it just hit me all of a sudden. Okay, so the next, how many roughly?
@@ -935,7 +941,7 @@ Yeah, well, and they're actually from the same house.
 From the same house.
 
 [01:05:07] Brendan Cook:  
-Yeah, this house was extremely active, and a lot of it, and you'll hear this in the recordings, seems to be the kid. I mean, you'll hear the kid. They've seen the kid. We've seen the kid being there. When we first pulled up into the driveway, the first night we went and conducted the preliminary investigation, the two owners of the house were sitting out on the driveway, and they wouldn't even go in their house. And as soon as we pulled in, we saw they had. It's like it's a three-story home, no, a two-story home. And up on the second story, there's two sets of windows. And we just pulled in, and I'd looked up and saw something walk across the window. It was almost like a shadow. And I immediately asked the owner, "Is anybody inside the house?" And he said, "No, no one's inside the house. We're sitting out here waiting for you."
+Yeah, this house was extremely active, and a lot of it, and you'll hear this in the recordings, seems to be the kid. I mean, you'll hear the kid. They've seen the kid. We've seen the kid being there. When we first pulled up into the driveway, the first night we went and conducted the preliminary investigation, the two owners of the house were sitting out on the driveway, and they wouldn't even go in their house. And as soon as we pulled in, we saw they had. It's like it's a three-story home, no, a two-story home. And up on the second story, there's two sets of windows. And we had just pulled in, and I looked up and saw something walk across the window. It was almost like a shadow. And I immediately asked the owner, "Is anybody inside the house?" And he said, "No, no one's inside the house. We're sitting out here waiting for you."
 
 [01:05:59] Art Bell:  
 And.
@@ -956,7 +962,7 @@ And so he shall continue to do it. But he does think it's connected to what he d
 Yes, and we do too. I mean, we think something probably has followed him home.
 
 [01:06:50] Art Bell:  
-All right, let's do another one. And again, these are going to be from the same house that you just heard described. Everybody, what do we have here, number two?
+All right, let's do another one. And again, these are going to be from the same house that you just heard described. Everybody, what do we have here, number 2?
 
 [01:06:59] Brendan Cook:  
 All right, this one. I need to explain. You're going to hear the man, the owner, one of the owners of the house, say, "You can go and play in Derek's room, okay?" And then you're going to hear the kid say, "Okay." And then the owner will say, "Go ahead and go play." Well, the owner, there was no kid there at the time at all. We had told the owner to refer to the ghost, which the ghost of the kid, as being a living person, to talk to it like you would a living person.
@@ -970,13 +976,13 @@ Yeah, just not to treat it any differently than a living person. So some of thes
 [01:07:49] Art Bell:  
 Well, all right, good enough. Here it comes. Let's all listen very carefully. Here we go.
 
-[01:07:53] EVP recording:  
-You can go to play in Derek's room. Okay. Go ahead, go play.
+[01:07:53] Funeral Director (recording):  
+You can go to play in Derek's room, okay? Go ahead, go play.
 
 [01:07:58] Art Bell:  
 Oh wow. Okay. Okay. Oh, that was clearly, clearly, clearly a child, and clearly responding to a contemporary offer. You know, go play. Listen. Oh man, this is one of the better ones. Listen to this again.
 
-[01:08:15] EVP recording:  
+[01:08:15] Funeral Director (recording):  
 Go to play in Derek's room, okay? Go ahead, go play.
 
 [01:08:27] Art Bell:  
@@ -991,8 +997,11 @@ In fact, there's some automated toys that, when the son hasn't been home, that'l
 [01:09:16] Art Bell:  
 Ah, one more time. I have got to hear this one more time. You see, I don't hear these folks in purposely until the show. I don't want to hear them because I want to react the way I think the audience might be reacting. This one really grabs me.
 
-[01:09:32] EVP recording:  
-You can go to play in Derek's room. Okay. Go ahead, go play. Okay. Okay.
+[01:09:32] Funeral Director (recording):  
+You can go to play in Derek's room, okay? Go ahead, go play.
+
+[01:09:36] EVP recording:  
+Okay. Okay.
 
 [01:09:42] Art Bell:  
 That's too much. That's really too much. I mean, how do you all react when you hear? I mean, there's no mistaking that one. That is a child's voice. That is a child's voice, straight out. No mistaking. No hiss on the tape. There is no tape. It's a child's voice. So, I know, Barbara, it troubles you, kind of the way it troubles me.
@@ -1025,7 +1034,7 @@ I mean, an adult, for example, that is ill, might have an expectation that they 
 That's correct, and that's the only thing I can think of why we do record so many children's voices is that they do not realize that they are dead.
 
 [01:12:02] Art Bell:  
-Okay, here comes number three again. I assume from the same house.
+Okay, here comes number 3 again. I assume from the same house.
 
 [01:12:07] Barbara McBeath:  
 Yes. In this clip, you're going to hear the homeowner. He's referring to his wife. She had felt some like a rush towards her the previous night before we had got there, and felt she said it almost felt like she was being hugged, like somebody hugged her around her stomach. You know.
@@ -1039,14 +1048,20 @@ And so you're going to hear the owner, and he's referring to his wife. He'll say
 [01:12:53] Art Bell:  
 All right, let's see what we hear. Here it comes.
 
-[01:12:56] EVP recording:  
-Did you hug her last night? Just be okay. Just be okay. Just be okay.
+[01:12:56] Funeral Director (recording):  
+Did you hug her last night?
+
+[01:12:58] EVP recording:  
+Just be okay. Just be okay. Just be okay.
 
 [01:13:07] Art Bell:  
 Oh, oh boy, is that clear? I think it be okay is what it sounds like. I want to again. I've got to hear it. Here we go.
 
-[01:13:16] EVP recording:  
-Did you hug her last night? Just be okay.
+[01:13:16] Funeral Director (recording):  
+Did you hug her last night?
+
+[01:13:19] EVP recording:  
+Just be okay.
 
 [01:13:28] Art Bell:  
 Just be okay. Just be okay. Okay. Wow. It's immaterial. It's going to be okay. It'd be okay. I don't know one or the other, but clearly there's no way that's not a child's voice. That's a child's voice.
@@ -1058,7 +1073,7 @@ Definitely a child.
 Yeah. Oh. I can only imagine that the two of you, even more, sitting around a table, running into these on the hard drive, must have totally freaked.
 
 [01:13:54] Barbara McBeath:  
-Well, they're quite astounding. I mean, you when you do record this type of thing, you're sometimes it's astounding. No matter how many times you get EVP, when you hear these voices, you know sometimes you're just completely blown away by
+Well, they're quite astounding. I mean, you when you do record this type of thing, you're sometimes it's astounding. No matter how many times you get EVP, when you hear these voices, you know sometimes you're just completely blown away by it.
 
 [01:14:15] Brendan Cook:  
 But you know you're definitely correct, especially with the digital recorder. It really did blow us away, just because we were expecting not to get anything, and especially to hear the clarity when we did get something. That really shocked us.
@@ -1066,7 +1081,7 @@ But you know you're definitely correct, especially with the digital recorder. It
 [01:14:33] Art Bell:  
 Well, it's a big leap for the GIS to be moving into this, obviously, and for the program here because it's the clarity is just. I mean, it's absolutely astounding. One last time for my benefit.
 
-[01:14:48] EVP recording:  
+[01:14:48] Funeral Director (recording):  
 Did you hug her last night?
 
 [01:14:58] Art Bell:  
@@ -1082,7 +1097,7 @@ But you didn't otherwise process them.
 No, not at all. You don't need to.
 
 [01:15:15] Art Bell:  
-Oh boy! All right, number four.
+Oh boy! All right, number 4.
 
 [01:15:19] Brendan Cook:  
 All right. Well, this one, I was with the homeowner, and we were up in his bedroom, which is another place where he said he's seen the child. And he had one of his son's toys because he knows that the ghost child seemed to like to play with his son's toys. And so he set the toy on the ground, and you'll hear him say, "Here, buddy."
@@ -1096,8 +1111,11 @@ The homeowner, yes, that's correct. And right after that, you hear a child say, 
 [01:15:56] Art Bell:  
 Here it comes.
 
-[01:15:58] EVP recording:  
-Hey, buddy. Okay. Okay. Okay. Okay.
+[01:15:58] Funeral Director (recording):  
+Hey, buddy.
+
+[01:16:03] EVP recording:  
+Okay. Okay. Okay. Okay.
 
 [01:16:13] Art Bell:  
 Oh my God.
@@ -1108,8 +1126,11 @@ Okay.
 [01:16:17] Art Bell:  
 Okay. Oh God! I'm telling you, these are too much. These really are too much. These are the wildest ones you've ever come to me with yet. We're going to do this one more time. And there's a pause. There's a pause in that child's voice. That's kind of creepy. It's kind of like a conclusive thing for the child. Good. Then good. Listen very carefully. One more time.
 
-[01:16:50] EVP recording:  
-Hey, buddy. Okay. Okay. Okay. Okay. Okay. Okay.
+[01:16:50] Funeral Director (recording):  
+Hey, buddy.
+
+[01:16:53] EVP recording:  
+Okay. Okay. Okay. Okay. Okay. Okay.
 
 [01:17:13] Art Bell:  
 Oh, and you can hear the change in intonation in the child's voice in the second "good." Oh my God, is that creepy?
@@ -1126,8 +1147,11 @@ You can't imitate it.
 [01:17:41] Art Bell:  
 There's that change in. Well, you're right. You can't imitate that, can you? No. That's a. Oh man.
 
-[01:17:47] EVP recording:  
-Hey, buddy. Okay. Okay. Let's see. Okay. Let's see. Okay. Okay.
+[01:17:47] Funeral Director (recording):  
+Hey, buddy.
+
+[01:17:49] EVP recording:  
+Okay. Okay. Let's see. Okay. Let's see. Okay. Okay.
 
 [01:18:09] Art Bell:  
 All right. Now I could hear in the background, very lightly in the background. I think I heard somebody else say something. Somebody was in the room, or I couldn't make it out, but I could hear some other sort of muffled voice compared to that.
@@ -1175,7 +1199,7 @@ That's right.
 Yeah, I asked him that when he called.
 
 [01:19:39] Brendan Cook:  
-And what we'll do is a few voices down here. Voice number eight. We'll get into that a little bit more because it kind of goes along with the story of the voice.
+And what we'll do is a few voices down here. Voice number 8. We'll get into that a little bit more because it kind of goes along with the story of the voice.
 
 [01:19:49] Art Bell:  
 How is this man handling this? I mean, you know, it would be bad enough to think that you're haunted to the degree you'd pick up a phone and call somebody like GIS. But then to hear what GIS records in your home, that would be over the top totally. I mean, if you lived in that home, it's easy enough to sit out here in the audience and you know rationalize this away. But if you were the guy who had called you, and then you heard this, and I presume you played all these for him, right?
@@ -1190,7 +1214,7 @@ Oh, you have not?
 No, we'll do that tomorrow night.
 
 [01:20:24] Barbara McBeath:  
-We'll do it tomorrow night when we do our follow-up.
+Maybe we'll do it tomorrow night when we do our follow-up.
 
 [01:20:27] Art Bell:  
 Has it occurred to you he might be listening?
@@ -1217,10 +1241,7 @@ And so I don't believe that there's just one. I think that there is more than on
 So then, what is the implication here that those who attend the dying, or no, excuse me, the dead, within a very short period of time of that death, may have something attached to them?
 
 [01:21:22] Barbara McBeath:  
-Yeah, I mean, I wouldn't be surprised. I, it would be interesting if there are any other people that work in funeral homes tonight
-
-[01:21:35] Brendan Cook:  
-Would let us know or let you know.
+Yeah, I mean, I wouldn't be surprised. I, it would be interesting if there are any other people that work in funeral homes tonight would let us know or let you know.
 
 [01:21:38] Art Bell:  
 I bet most of them are going to be unwilling to even talk about it.
@@ -1262,10 +1283,19 @@ Well, yeah, I mean that's just a personal preference, but I don't think it would
 I've got you. All right, we'll be back. Stay put, everybody.
 
 [01:24:52] Ross Mitchell:  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:25:27] Art Bell:  
-Oh, you know I do this kind of material, and I've done it for years and years and years. And every now and then, there's something that's too much for me. Once upon a time, when you were nine, that that last EVP is haunting me, and I'm not exactly sure why. I think it has to do with the obvious intonation, and it's clear enough, you know, that you can hear that child's voice pause in between words, meditate almost, and then add an intonation that makes it so unbearably dramatic if you listen very closely. And you know, the man in the house says, "Here, buddy," as though he's talking to a child, and just listen, just listen. Once again, welcoming GIS members Barbara and Brendan back to the program.
+Oh, you know I do this kind of material, and I've done it for years and years and years. And every now and then, there's something that's too much for me. Once upon a time, when you were nine, that last EVP is haunting me, and I'm not exactly sure why. I think it has to do with the obvious intonation, and it's clear enough, you know, that you can hear that child's voice pause in between words, meditate almost, and then add an intonation that makes it so unbearably dramatic if you listen very closely. And you know, the man in the house says, "Here, buddy," as though he's talking to a child, and just listen, just listen.
+
+[01:26:15] Funeral Director (recording):  
+Here, buddy.
+
+[01:26:21] EVP recording:  
+Okay. Okay. Okay. Okay. Okay.
+
+[01:26:46] Art Bell:  
+All right, once again, welcoming GIS members Barbara and Brendan back to the program.
 
 [01:26:51] Brendan Cook:  
 Thank you.
@@ -1334,13 +1364,13 @@ Well, sure. Are you experimenting with that? And what we're talking about here, 
 That's correct. A man named Christopher Helms has built us. Well, initially he built us two real-time recorders, and you know we played some voices from them on the last show we did with you, and there were a couple bugs that need to be worked out with tape delay and background hiss and things like that. We're actually working on our fifth model right now, and you know, just testing it. It is so much clearer than the previous models.
 
 [01:31:46] Art Bell:  
-This, of course, could also be done. It would require a little tricky electronics, but it could be done with a hard drive as well. By the way, let's proceed. Number five. We're not going fast enough here. Number five.
+This, of course, could also be done. It would require a little tricky electronics, but it could be done with a hard drive as well. By the way, let's proceed. Number 5. We're not going fast enough here. Number 5.
 
 [01:31:59] Barbara McBeath:  
 Okay. This next one, we had just entered into the house, and you'll hear the homeowner say, "Oh, let me close this door," and then you'll hear this child say, "Hi," and it sounds like it giggles and then says, "Hi" again.
 
 [01:32:15] Art Bell:  
-Really? All right, here we go. All right, number one, clearly a child's voice. In this one, I can't so clearly identify that it is a giggle, necessarily.
+Really? All right, here we go. All right, number 1, clearly a child's voice. In this one, I can't so clearly identify that it is a giggle, necessarily.
 
 [01:32:39] Barbara McBeath:  
 To me, it sounded like it was saying something, but I can't make out what it says. Brendan thought that it might be a giggle.
@@ -1385,7 +1415,7 @@ Well, I mean, if it was me, this would be comforting. I mean, as weird as that s
 Okay.
 
 [01:34:18] Brendan Cook:  
-Ah, number six. All right. Well, this one, I was in the basement with the homeowner again, and you'll hear the voice. It's the child's voice again, at the very beginning of the clip, and you hear the child say "You, Daddy," and then next you will hear the homeowner. Excuse me, the homeowner say, "Now you've been recording for the voices," and he's talking to me. He's asking, "So you've been recording for the voices?" And then I kind of say, "Mm-hmm."
+Ah, number 6. All right. Well, this one, I was in the basement with the homeowner again, and you'll hear the voice. It's the child's voice again, at the very beginning of the clip, and you hear the child say "You, Daddy," and then next you will hear the homeowner. Excuse me, the homeowner say, "Now you've been recording for the voices," and he's talking to me. He's asking, "So you've been recording for the voices?" And then I kind of say, "Mm-hmm."
 
 [01:34:47] Art Bell:  
 Okay, but the child's voice is "You, Daddy," huh?
@@ -1397,10 +1427,19 @@ Yeah, and it's almost like he's referring. The child's referring to the homeowne
 Ah, okay. Here we go.
 
 [01:35:01] EVP recording:  
-Yeah. Now you've been recording for the voices. Mm-hmm. Yeah. Yeah. That's you, Daddy.
+Yeah.
+
+[01:35:01] Funeral Director (recording):  
+Now you've been recording for the voices?
+
+[01:35:04] Brendan Cook (recording):  
+Mm-hmm.
+
+[01:35:05] EVP recording:  
+Yeah. Yeah.
 
 [01:35:13] Art Bell:  
-You, Daddy. I mean, you can clearly hear, "You, Daddy." That would imply, I wonder what, "You, Daddy." That the child thinks of this man as dad, or that the child might be communicating with, in fact, its father.
+That's you, Daddy. You, Daddy. I mean, you can clearly hear, "You, Daddy." That would imply, I wonder what, "You, Daddy." That the child thinks of this man as dad, or that the child might be communicating with, in fact, its father.
 
 [01:35:32] Barbara McBeath:  
 That's possible too.
@@ -1421,7 +1460,7 @@ Well, if it is a child, and this child is trapped in this plane, and this child 
 No, but we there have been occasions when we have told them that they don't have to stay here. There was an occasion at one old torn down, well, rundown theater that's been torn down since, but that had a lot of ghost activity in it. A lot of children's voices we recorded, some that we've played on your shows. And there was one particular night I told them that they do not have to stay here. There's no reason for them to be in this building. Right. Right. They can go on.
 
 [01:37:15] Art Bell:  
-All right. Let's move to number seven. Again, same house, same. What have we got here?
+All right. Let's move to number 7. Again, same house, same. What have we got here?
 
 [01:37:25] Barbara McBeath:  
 On this one, you'll hear the homeowner say, "Oh, really," and you'll hear this voice say, "You don't have to tell me."
@@ -1429,8 +1468,11 @@ On this one, you'll hear the homeowner say, "Oh, really," and you'll hear this v
 [01:37:35] Art Bell:  
 Ah, and here we go.
 
-[01:37:37] EVP recording:  
-Oh really? You don't have to tell me.
+[01:37:37] Funeral Director (recording):  
+Oh really?
+
+[01:37:38] EVP recording:  
+You don't have to tell me.
 
 [01:37:47] Art Bell:  
 I think that's what I heard. You don't have to tell me. Is that what it was? Oh really? You don't have to tell me. That's exactly what it sounds like, isn't it? You don't have to tell me. Some voices are clearer than other voices, aren't they? Correct.
@@ -1469,7 +1511,7 @@ In some way. And you never received anything minus a mic, huh?
 That's correct. We never did.
 
 [01:39:16] Art Bell:  
-All right. On to number eight.
+All right. On to number 8.
 
 [01:39:19] Brendan Cook:  
 All right. This voice is interesting because when I heard it, I was noticeably shaken by it. I couldn't believe that I did record it. The story that goes along with it is rather interesting too.
@@ -1529,7 +1571,7 @@ Yeah, I remember that.
 That's what I saw.
 
 [01:41:25] Art Bell:  
-I remember the scene. Oh well, gee, that sounds cheery. All right, and so number eight here is what?
+I remember the scene. Oh well, gee, that sounds cheery. All right, and so number 8 here is what?
 
 [01:41:31] Brendan Cook:  
 All right. Well, what you're going to hear is me say, "Is anyone here?" And then there'll be a slight pause, and then a voice comes in, it's a child's voice, saying, "Either I'm game or I'm Gabe." And at that time, that's right when I saw this thing in the mirror, and right after that, you'll hear me say, "No way," because I'm trying to rationalize it, saying, "There's no way I just saw that," and then you hear the kid laughing.
@@ -1538,13 +1580,13 @@ All right. Well, what you're going to hear is me say, "Is anyone here?" And then
 Oh my! Here we go.
 
 [01:41:57] Brendan Cook (recording):  
-Is anyone here? No
+Is anyone here? No way. No way. No way.
 
 [01:44:03] Ross Mitchell:  
-To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:44:51] Art Bell:  
-Oh, that one goes right over the top. Not only do you see the entity, the child. Not only do you see it, but you hear it as well. We'll replay that one for you in a moment. I agree with Darren in Decatur, Illinois, who just ass blasted me. Brendan's "No way" clinches it in that last clip. I would have totally freaked. Actually, I'm freaking anyway. Yeah, I hear you. I hear you, Darren. Here it is once again. This is not only interactive, but this is an entity sighted, seen by Brendan as the conversation went on. Listen very carefully. The first voice you hear is Brendan saying, as they usually do at GIS, is anyone here? You know, it is anybody around? Listen to this. Is anyone here? As the way it begins.
+Oh, that one goes right over the top. Not only do you see the entity, the child. Not only do you see it, but you hear it as well. We'll replay that one for you in a moment. I agree with Darren in Decatur, Illinois, who just fast-blasted me. Brendan's "No way" clinches it in that last clip. I would have totally freaked. Actually, I'm freaking anyway. Yeah, I hear you. I hear you, Darren. Here it is once again. This is not only interactive, but this is an entity sighted, seen by Brendan as the conversation went on. Listen very carefully. The first voice you hear is Brendan saying, as they usually do at GIS, "Is anyone here?" You know, it is anybody around? Listen to this. "Is anyone here?" is the way it begins.
 
 [01:45:44] Brendan Cook (recording):  
 Is anyone here? No way. No way. No way.
@@ -1556,7 +1598,7 @@ I'm game, is what the child says. I'm game, and then the giggle. There's no poss
 Well, I, personally, every time something happens to me, barring EVP, you know, I visually see something. I try my best to rationalize it. I mean, I try everything possible to rationalize it. And this, to me, is one of the few times I can't rationalize it. I cannot figure out any other explanation.
 
 [01:46:52] Art Bell:  
-We'll let the audience decide for themselves. Number nine.
+We'll let the audience decide for themselves. Number 9.
 
 [01:46:57] Barbara McBeath:  
 Okay. On this next one, you'll hear the lady of the house.
@@ -1577,13 +1619,19 @@ She'll ask, "What's your mom and dad's name?" And the reply sounds like Oliver.
 Oh really? All right. Let's take a listen.
 
 [01:47:11] EVP recording:  
-Hey, what's your mom and dad's name?
+Hey.
+
+[01:47:12] Funeral Director's Wife (recording):  
+What's your mom and dad's name?
 
 [01:47:22] Art Bell:  
 All right, so here's the wife of this poor man who's had this follow him home participating, asking I guess on behalf of the GIS, what's your mom and dad's name? It does sound like Oliver.
 
 [01:47:35] EVP recording:  
-Thanks, Brendan. What's your mom and dad's name?
+Thanks, Brendan.
+
+[01:47:36] Funeral Director's Wife (recording):  
+What's your mom and dad's name?
 
 [01:47:45] Art Bell:  
 All right. All right. All right. Yeah, it sure does sound like Oliver. It could be something else, but that's what I would have guessed as well. And again, the child's voice. Ay, ay, ay.
@@ -1601,13 +1649,22 @@ Right at the beginning when she started to ask the question.
 Let me do that again.
 
 [01:48:09] EVP recording:  
-Okay, what's your mom and dad's name?
+Okay.
+
+[01:48:10] Funeral Director's Wife (recording):  
+What's your mom and dad's name?
 
 [01:48:11] Art Bell:  
 Oh yeah. Okay, no no no. Listen to the very beginning. You can hear the child's voice just before the question. Hear it. Listen very carefully.
 
 [01:48:19] EVP recording:  
-Okay, what's your mom and dad's name? Okay. Okay. Okay.
+Okay.
+
+[01:48:19] Funeral Director's Wife (recording):  
+What's your mom and dad's name?
+
+[01:48:21] EVP recording:  
+Okay. Okay. Okay.
 
 [01:48:29] Art Bell:  
 You're right. That child was saying something.
@@ -1646,10 +1703,10 @@ Yeah.
 Because you don't realize that they're saying something at the time.
 
 [01:49:04] Art Bell:  
-All right. Now we're moving on, and at number ten, what have we here?
+All right. Now we're moving on, and at number 10, what have we here?
 
 [01:49:11] Brendan Cook:  
-Well, number ten was recorded in an old rundown hotel called the Parco Hotel in Wyoming.
+Well, number 10 was recorded in an old rundown hotel called the Parco Hotel in Wyoming.
 
 [01:49:17] Art Bell:  
 Okay.
@@ -1682,7 +1739,7 @@ Oh, okay. Here we go. Yeah, that's pretty clear. That's a man's voice, right?
 Yes.
 
 [01:50:27] Art Bell:  
-And it's clearly, I think, saying barber or bar. It couldn't be Barbara. I didn't hear that much. It sounds like yeah, it sounds like barber. Ooh, weird. Okay, and number eleven.
+And it's clearly, I think, saying barber or bar. It couldn't be Barbara. I didn't hear that much. It sounds like yeah, it sounds like barber. Ooh, weird. Okay, and number 11.
 
 [01:50:40] Barbara McBeath:  
 This was also recorded in the same hotel by Roger. You're going to hear Barry, GIS member Barry, say that's just a piece of crap my kid let me use, and you're going to hear EVP. They were walking out of the ballroom, Roger and Barry, and you're going to hear somebody call after them, "Hurry back!"
@@ -1691,7 +1748,7 @@ This was also recorded in the same hotel by Roger. You're going to hear Barry, G
 Really? All right, let's listen to this.
 
 [01:51:02] Barry (recording):  
-That's just piece of crap in my kitchen.
+That's just a piece of crap my kid let me use.
 
 [01:51:02] EVP recording:  
 I'll hurry back. I'll hurry back. I'll hurry back.
@@ -1700,7 +1757,7 @@ I'll hurry back. I'll hurry back. I'll hurry back.
 That's the same man's voice, clearly saying, "Hurry back."
 
 [01:51:22] Barry (recording):  
-That's just piece of crap in my kitchen.
+That's just a piece of crap my kid let me use.
 
 [01:51:22] EVP recording:  
 I'll hurry back. I'll hurry back. I'll hurry back.
@@ -1724,7 +1781,7 @@ Exactly.
 Yeah.
 
 [01:52:02] Art Bell:  
-Exactly. You know they're there, and they know that you know. Mm-hmm. And that's really really interesting. But I don't know. I don't think I'd go stay in a hotel like that. But it's got to be better in a graveyard. All right. On to number twelve.
+Exactly. You know they're there, and they know that you know. Mm-hmm. And that's really really interesting. But I don't know. I don't think I'd go stay in a hotel like that. But it's got to be better in a graveyard. All right. On to number 12.
 
 [01:52:17] Brendan Cook:  
 All right. Well, in this one, we're in a graveyard. So. Me and GIS member Barry were walking around in a cemetery in Wyoming, and I had made a comment that a lot of the headstones we were passing were Mason headstones.
@@ -1769,7 +1826,7 @@ You record them?
 Yeah.
 
 [01:53:26] Brendan Cook (recording):  
-Go.
+Good.
 
 [01:53:36] Art Bell:  
 I'm sure, and so indeed, you got the voice.
@@ -1778,7 +1835,7 @@ I'm sure, and so indeed, you got the voice.
 Yes, you did.
 
 [01:53:41] Art Bell:  
-An older woman. Okay. We just need to keep moving. We have so many, and we've been talking so much. Number thirteen.
+An older woman. Okay. We just need to keep moving. We have so many, and we've been talking so much. Number 13.
 
 [01:53:54] Barbara McBeath:  
 This was recorded up in Idaho at an old school that's now a museum, you'll hear the gentleman that brought us there saying, "There's a lot of neat history behind the building." And we were walking along the side of the building outside, but there was a voice that told us to get out.
@@ -1786,14 +1843,17 @@ This was recorded up in Idaho at an old school that's now a museum, you'll hear 
 [01:54:16] Art Bell:  
 Get out, get oh really get out. All right, let's listen.
 
-[01:54:21] EVP recording:  
+[01:54:21] Guide (recording):  
 There's a lot of neat history behind the building.
 
 [01:54:37] Art Bell:  
 Yeah, it said get out. That's not good. Let's hear it one more time. And it was sort of a if you listened to the again the intonation, it's a kind of a real get out, you know, like you get the hell out of here kind of get out.
 
-[01:54:56] EVP recording:  
-There's a lot of neat history behind the building. Okay. Okay. Okay.
+[01:54:56] Guide (recording):  
+There's a lot of neat history behind the building.
+
+[01:55:00] EVP recording:  
+Okay. Okay. Okay.
 
 [01:55:02] Art Bell:  
 Now, when you get back, of course you don't hear that at the moment it's said, but when you get back to the GIS office, whatever that is, and you sit down and you have dredged this up, particularly in that tone of voice, do you make it a policy not to go back to that?
@@ -1820,13 +1880,13 @@ To you, maybe typical ghost activity, not to me. I mean, when you
 Art, I want you to go out with us sometime.
 
 [01:56:11] Art Bell:  
-Oh yeah, right. I'll make plans now. Can't we have a nice like a night like tonight? See, there's a big full moon and like I was describing to some caller earlier, you know, a mist that covers about half the headstones, so you can't even see your feet, right?
+Oh yeah, right. I'll make plans now. Can't we have a nice like a night like tonight? See, there's a big full moon and like I was describing to some caller earlier, you know, a mist that covers about half the headstones, so thick you can't even see your feet, right?
 
 [01:56:27] Barbara McBeath:  
 We would give you a whole different perspective.
 
 [01:56:29] Art Bell:  
-Yeah, I'm sure it would. I'll put that on the I'm thinking about it in gray box. All right, number fourteen.
+Yeah, I'm sure it would. I'll put that on the "I'm thinking about it" in the gray box. All right, number 14.
 
 [01:56:39] Brendan Cook:  
 All right. Well, this one was recorded at the same school, and you're going to hear a child's voice at the very beginning, and we're not sure what the child's saying.
@@ -1852,8 +1912,11 @@ We're not. I've listened to it over and over again. I just can't figure it out. 
 [01:57:12] Art Bell:  
 Well, let's see if we can get it.
 
-[01:57:29] EVP recording:  
-I think that house play should have. Who what? I just imagine.
+[01:57:29] Chris (recording):  
+I think that house probably should have...
+
+[01:57:31] EVP recording:  
+Who what? I just imagine.
 
 [01:57:33] Art Bell:  
 I can't get that either. I can't make it out.
@@ -1870,11 +1933,14 @@ Yeah. Well, just playing it over and over again-that's how it sounds.
 [01:57:45] Art Bell:  
 All right, let's hear it one more time. Now, listening for something very fast.
 
-[01:57:50] EVP recording:  
-I think that house play should have. For what? I just named him. No,
+[01:57:50] Chris (recording):  
+I think that house probably should have...
+
+[01:57:53] EVP recording:  
+For what? I just named him. No,
 
 [01:58:06] Art Bell:  
-I know. I can't say that I hear a lot of speed there, and I can't make out what I do hear. So I'll just put a big question mark by that one. But that is a child's voice. That's about all I can say. Yeah. Number fifteen.
+I know. I can't say that I hear a lot of speed there, and I can't make out what I do hear. So I'll just put a big question mark by that one. But that is a child's voice. That's about all I can say. Yeah. Number 15.
 
 [01:58:20] Barbara McBeath:  
 This was recorded by Roger. We were at a cemetery, and he had said something funny. You'll hear Jenny laughing, and she's saying, "I think I'm going to go sit it back in the car because the mosquitoes were so bad." And this one is quite comical. You'll hear a woman. It's she sings so long.
@@ -1904,16 +1970,16 @@ That's correct. And you know, to me, that's one of the most fascinating aspects 
 To me, that's the most worrisome aspects of EVP.
 
 [01:59:54] Brendan Cook:  
-Oh, I mean, that's all on your own personal.
+Oh, I mean, that's all on your own personal list.
 
 [01:59:56] Art Bell:  
-Well, yeah, it is. But look, it indicates to me that they've died, and that they're still hanging around the cemetery, waiting for you all together. Now, I know that you say, or you've said in past shows, that cemeteries are not necessarily any better or worse for gathering these sorts of things. But then you keep going to the cemetery, so they must be better.
+Well, yeah, it is. But look, it indicates to me that they've died, and that they're still hanging around the cemetery, waiting for you all to get there. Now, I know that you say, or you've said in past shows, that cemeteries are not necessarily any better or worse for gathering these sorts of things. But then you keep going to the cemetery, so they must be better.
 
 [02:00:24] Barbara McBeath:  
 Well, there's particular ones that are better. I mean, we've gone to cemeteries and it has not yielded EVP. You know, at certain places, you know, but there are some that do give you good EVP.
 
 [02:00:38] Art Bell:  
-Well, then that that I mean, I would say I'm just going to guess in all the shows that we've done, 60%, maybe 70%, 60 to 70% of the EVPs we've played on this program have come from cemeteries.
+Well, then that, I mean, I would say I'm just going to guess in all the shows that we've done, 60%, maybe 70%, 60 to 70% of the EVPs we've played on this program have come from cemeteries.
 
 [02:00:56] Brendan Cook:  
 Well, and to be honest, though, a lot of that was from one or two cemeteries. I mean, over and over again because we go back there so much because of the results we've gotten previously.
@@ -1928,13 +1994,13 @@ Well, no, because like Barbara was saying, there's some where we get absolutely 
 May I ask this? Have you made any correlation between, for example, I was in Paris, and I went to a very, very, very old cemetery. I mean, you know, 1600s, 1500s, people who died really a long time ago, right? And I wonder if you would get as many EVPs in a cemetery of that nature as you would where there have been people recently taken down, you know, very recently taken down. Any comments?
 
 [02:01:59] Brendan Cook:  
-Well, you know, to be honest, I think you would in older cemeteries, and the reason is not so much. Well, let me put it this way: I think a lot of the reason we do get voices in certain cemeteries is the emotion that's involved in it. I think that ghosts feed on emotion, and what better place to have emotion than in a cemetery? And cemeteries that have been around longer have obviously more emotion built up. There's been more families that visited graves, and
+Well, you know, to be honest, I think you would in older cemeteries, and the reason is not so much. Well, let me put it this way: I think a lot of the reason we do get voices in certain cemeteries is the emotion that's involved in it. I think that ghosts feed on emotion, and what better place to have emotion than in a cemetery? And cemeteries that have been around longer have obviously more emotion built up. There's been more families that visited graves and things.
 
 [02:02:29] Art Bell:  
 Yes, I know. But if your other contention is that you're still conscious on the other side, you're still aware, you still have emotions and feelings and thoughts and awareness of self, then that's pretty frightening because even in the very old cemeteries, those entities are still there.
 
 [02:02:51] Brendan Cook:  
-Yes, I really don't believe they have that much of a concept of time. I mean, I and I've said that.
+Yes, I really don't believe they have that much of a concept of time. I mean, I and I've said that before.
 
 [02:02:57] Art Bell:  
 Yeah, but we do.
@@ -1952,10 +2018,10 @@ But and honestly, I don't think that's something that we can understand. I mean,
 Hold on, we're here at the top of the hour. There is no way that I understand it. I am, however, amazed by it.
 
 [02:05:11] Ross Mitchell:  
-Art Bell in the Kingdom of Nye from West of the Rockies at 1-800-618-8255 East of the Rockies 1-800-825-5033 First time callers may reach Art at 1-775-727-1222 and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903 This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:05:46] Art Bell:  
-There is one particular cut I'm not going to identify right now, but I will before the hour's out that just is going to haunt me until the day I die that I've heard tonight. I guess it's different, you know, for everybody. We will allow GIS members Barbara and Brendan to answer your questions this hour. As soon as we go through the balance of what we got to do, and that's a little bit here, so we'll get to it as quickly as we can. I know a lot of you have questions. How can you not after what you've heard? Creepy, creepy, creepy stuff. Once again, back to the Ghost Investigators Society, the GIS. Barbara McBeath and of course Brendan. And I don't know what to say. There really was one earlier that just will haunt me forever, and we'll come back to it this hour, but I guess we've got to get through what we can here. Number sixteen. Is that where we are? Number sixteen. All right. What can you tell me about it?
+There is one particular cut I'm not going to identify right now, but I will before the hour's out that just is going to haunt me until the day I die that I've heard tonight. I guess it's different, you know, for everybody. We will allow GIS members Barbara and Brendan to answer your questions this hour. As soon as we go through the balance of what we got to do, and that's a little bit here, so we'll get to it as quickly as we can. I know a lot of you have questions. How can you not after what you've heard? Creepy, creepy, creepy stuff. Once again, back to the Ghost Investigators Society, the GIS. Barbara McBeath and of course Brendan. And I don't know what to say. There really was one earlier that just will haunt me forever, and we'll come back to it this hour, but I guess we've got to get through what we can here. Number 16. Is that where we are? Number 16. All right. What can you tell me about it?
 
 [02:06:54] Brendan Cook:  
 All right. Well, this one was recorded in the cemetery, and it was recorded by GIS member Roger. And in this clip, you'll hear me say about every cemetery in northern Utah, and I'm referring to that we've probably been to every cemetery in northern Utah.
@@ -2054,7 +2120,7 @@ Of the unknown, but somebody on the other side they don't know day from night, d
 No, if they're there, they're there. You know and you know there is less noise at nighttime. You know, there's not as much traffic. There's not you're not having to be bothered by other people in the cemetery at nighttime. But other than that, you can still record EVP during the day.
 
 [02:10:01] Art Bell:  
-All right, number seventeen.
+All right, number 17.
 
 [02:10:03] Barbara McBeath:  
 This one was recorded by Roger at Parco Hotel, and you'll hear Barry say he was talking to me, and he says, "Remember that you said they used to make them smell nice." He was talking about potpourri. Use potpourri for fragrance, you know, to in the olden days.
@@ -2063,7 +2129,7 @@ This one was recorded by Roger at Parco Hotel, and you'll hear Barry say he was 
 Yes.
 
 [02:10:27] Barbara McBeath:  
-And you'll hear I was fooling around my camera. I wasn't paying too much attention, and I kind of stammer around and say yes, and then you'll hear somebody say forget it.
+And you'll hear I was fooling around with my camera. I wasn't paying too much attention, and I kind of stammer around and say yes, and then you'll hear somebody say forget it.
 
 [02:10:36] Art Bell:  
 Forget it, huh? All right, let's see if that's what we hear. Now, you know, this is another case of the EVP getting mixed up with something else being said by somebody
@@ -2078,19 +2144,19 @@ Yes, right.
 Yeah, the EVP was talking over one of the other members.
 
 [02:11:07] Art Bell:  
-I bet that just drives you crazy, and I bet it does. How many times have you had really good EVPs mixed up with?
+I bet that just drives you crazy, and I bet it does. How many times have you had really good EVPs mixed up with something?
 
 [02:11:14] Barbara McBeath:  
-Can't count many.
+Can't count how many.
 
 [02:11:14] Brendan Cook:  
-There's quite a lot that we do, and it really does drive us nuts. I mean, there's nothing you can do about it.
+There's been quite a lot that we do, and it really does drive us nuts. I mean, there's nothing you can do about it.
 
 [02:11:22] Art Bell:  
 No, there really isn't, because you've got to solicit. You feel that the solicitation for whoever's there or whatever is there to talk is an important part of the whole thing, right?
 
 [02:11:32] Brendan Cook:  
-Oh, definitely, definitely. That's I think one of the most important parts of it is to talk to them
+Oh, definitely, definitely. That's I think one of the most important parts of it is to talk to them.
 
 [02:11:38] Art Bell:  
 Early on in the projects that you know, going to cemeteries and so forth. Did you all try the other, in other words, just sitting there in utter absolute silence, or even taking a tape recorder and just leaving it on a headstone all night long, coming back the next morning and getting it?
@@ -2108,7 +2174,7 @@ Really? Huh. That's really interesting. So that it's
 Like you know, if you don't talk to people, more than likely they're not going to talk to you.
 
 [02:12:11] Art Bell:  
-Gotcha. Number eighteen.
+Gotcha. Number 18.
 
 [02:12:13] Brendan Cook:  
 All right. This voice was recorded by a man named Joe Bolman. He's the same guy that donated the digital recorder to us.
@@ -2201,10 +2267,10 @@ Yeah, that's more interesting.
 When it doesn't happen, you mean?
 
 [02:14:54] Brendan Cook:  
-Yeah, when it only picks up on one recorder and
+Yeah, when it only picks up on one recorder and should have recorded on at least one other one.
 
 [02:14:57] Barbara McBeath:  
-The other and should have recorded on at least one other one, and it doesn't.
+And it doesn't.
 
 [02:15:02] Art Bell:  
 Can you assign a percentage to us? I mean, what percentage of the time is it recorded on both versus not?
@@ -2216,7 +2282,7 @@ I couldn't even guess.
 It happens. It happens where it's recorded on more than one most of the time. There are the occasions that it is only picked up by one.
 
 [02:15:21] Art Bell:  
-Okay, but more than not, it's okay. Well, that's even more concerning. All right, number nineteen.
+Okay, but more than not, it's okay. Well, that's even more concerning. All right, number 19.
 
 [02:15:28] Barbara McBeath:  
 This one was recorded by Roger at the Parco Hotel, and he was talking to a woman that had. We were asked to talk to some of the people in town, and he was asking a woman if he says you want to wait a little longer for other people to show up, and this EVP comes in, kind of either cranky or sarcastic, and says, "Well, yes," because she hadn't answered.
@@ -2230,14 +2296,20 @@ Yeah.
 [02:16:01] Art Bell:  
 All right, let's listen.
 
-[02:16:02] EVP recording:  
-Are you going to wait a little longer? Well, yeah. Well, yeah. Well, yeah.
+[02:16:02] Roger (recording):  
+Are you going to wait a little longer?
+
+[02:16:04] EVP recording:  
+Well, yeah. Well, yeah. Well, yeah.
 
 [02:16:09] Art Bell:  
 That's a pretty good one. Let's hear that one more time. There's some emotion behind that. Well, yes.
 
-[02:16:21] EVP recording:  
-Are you going to wait a little longer? Well, yeah. Well, yeah. Well.
+[02:16:21] Roger (recording):  
+Are you going to wait a little longer?
+
+[02:16:23] EVP recording:  
+Well, yeah. Well, yeah. Well.
 
 [02:16:30] Art Bell:  
 Well, there's definite emotion behind that. That's pretty good. That's a good one. You know, but that would suggest that there's everything on the other side. We could still call the even if it's not a final destination, it's still for us the other side, right?
@@ -2258,10 +2330,10 @@ Uh huh. Okay.
 A different form of life.
 
 [02:17:00] Art Bell:  
-Yeah, a different form of life. All right, number twenty.
+Yeah, a different form of life. All right, number 20.
 
 [02:17:02] Brendan Cook:  
-All right. Well, number twenty, we played this on your show once before.
+All right. Well, number 20, we played this on your show once before.
 
 [02:17:05] Art Bell:  
 Oh, really?
@@ -2354,7 +2426,7 @@ Utah. And zip code again, please?
 That's correct.
 
 [02:20:37] Art Bell:  
-Huh. We've got one more, and so let's squeeze it in quickly. Number twenty-one.
+Huh. We've got one more, and so let's squeeze it in quickly. Number 21.
 
 [02:20:45] Barbara McBeath:  
 This was recorded by Brendan with the digital, and we were at the school, this old school up in Idaho, and you'll hear Brendan say, "Will you let us know you're here?" And
@@ -2420,13 +2492,16 @@ Obviously it'll save us a fortune on tapes if we do.
 All right, hold on. We'll come back if it's okay with you and ask some questions. Let the audience ask some questions. Sounds great. All right, good. All right, stay right there. I'm Art Bell from the High Deserts, where we don't have fog halfway up the gravestones, headstones, but we do have a real clear sky and a full moon. I'm Art Bell and this is Coast to Coast AM, raging through the nighttime. Stay right where you are.
 
 [02:25:16] Ross Mitchell:  
-Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:25:52] Art Bell:  
-Ever noticed I pick a lot of Doors music for programs like this? Have you ever noticed? Remember that story about Paris that I told you about? Paris. My wife and I went to visit a cemetery. Well, you might be interested to know the cemetery we went to, and we went way out of our way in suburban Paris to go there. It was eerie, a very very old cemetery. Was the cemetery where Jim Morrison was buried? We actually went to visit that cemetery to visit the gravesite of Jim Morrison, which in fact we did. All right, I said I would very quickly identify the one that totally freaks me out, and I'm going to do it again right now. Okay, it's number four that got me and gets me, and always will get me, I guess. There's something about it. This was recorded digitally. It's very clear. It's clearly, obviously a child, and this child is in a moment of internal reflection, and you can hear it in the voice, because the child says, you know, the man of the house says, "Here, buddy," putting a toy down, and the child clearly says, "I see, good." And there's a pause, and that's the reflective, thoughtful moment that just grabbed me by the privates and shook me around for a while here when I heard it, and then says, "Good again." Listen, listen very closely to the intonation.
+Ever noticed I pick a lot of Doors music for programs like this? Have you ever noticed? Remember that story about Paris that I told you about? Paris. My wife and I went to visit a cemetery. Well, you might be interested to know the cemetery we went to, and we went way out of our way in suburban Paris to go there. It was eerie, a very very old cemetery. Was the cemetery where Jim Morrison was buried? We actually went to visit that cemetery to visit the gravesite of Jim Morrison, which in fact we did. All right, I said I would very quickly identify the one that totally freaks me out, and I'm going to do it again right now. Okay, it's number 4 that got me and gets me, and always will get me, I guess. There's something about it. This was recorded digitally. It's very clear. It's clearly, obviously a child, and this child is in a moment of internal reflection, and you can hear it in the voice, because the child says, you know, the man of the house says, "Here, buddy," putting a toy down, and the child clearly says, "I see, good." And there's a pause, and that's the reflective, thoughtful moment that just grabbed me by the privates and shook me around for a while here when I heard it, and then says, "Good again." Listen, listen very closely to the intonation.
 
-[02:27:30] EVP recording:  
-Hey, buddy. Okay. Okay. Okay. Okay. Okay. Okay. Okay. Okay. Okay.
+[02:27:30] Funeral Director (recording):  
+Hey, buddy.
+
+[02:27:34] EVP recording:  
+Okay. Okay. Okay. Okay. Okay. Okay. Okay. Okay. Okay.
 
 [02:27:46] Art Bell:  
 Do you understand why that one hit me so?
@@ -2441,7 +2516,7 @@ Yeah.
 But that one, I mean, it definitely shows there's some kind of consciousness behind it. I mean, behind what's being said.
 
 [02:28:13] Art Bell:  
-Yeah, those aren't just words. They're emotions, consideration, thoughtfulness. Everything was in that pause. There's a lot in human speech that you can hear. It was all in that pause. All right. Well, look. Go to the lines. We shall. Let's do this. First time caller line. You're on the air with GIS. Hi.
+Yeah, those aren't just words. They're emotions, consideration, thoughtfulness. Everything was in that pause. There's a lot in human speech that you can hear. It was all in that pause. All right. Well, look. Go to the lines. We shall. Let's do this. First-time caller line. You're on the air with GIS. Hi.
 
 [02:28:35] Caller 10:  
 Hi. I had two questions for you.
@@ -2495,7 +2570,7 @@ Yeah, that was the first thing I had to ask.
 Okay.
 
 [02:29:22] Caller 10:  
-The second thing was on number fourteen on your recordings.
+The second thing was on number 14 on your recordings.
 
 [02:29:27] Brendan Cook:  
 Yeah.
@@ -2506,8 +2581,11 @@ I don't know if I could hear it real clear, but that was the one that you couldn
 [02:29:38] Art Bell:  
 Really, really, okay. Let's see.
 
-[02:29:43] EVP recording:  
-I think that house place should have. What? As you mentioned. I.
+[02:29:43] Chris (recording):  
+I think that house probably should have...
+
+[02:29:46] EVP recording:  
+What? As you mentioned. I.
 
 [02:29:59] Barbara McBeath:  
 I don't hear that.
@@ -2588,16 +2666,19 @@ Just be you find it you know an old junk mic that you can cut the plug off of.
 Yeah.
 
 [02:33:52] Caller 12:  
-And for number fourteen, what I am hearing, I'm using an earbud, so I'm getting a very clear sound. I'm hearing in our house, it sounds like he's asking if this is in our house. In our house.
+And for number 14, what I am hearing, I'm using an earbud, so I'm getting a very clear sound. I'm hearing in our house, it sounds like he's asking if this is in our house. In our house.
 
 [02:34:07] Art Bell:  
-The only way to test that, unfortunately, is to listen again. Actually, that was number fifteen. He wanted number fourteen. I am so sorry.
+The only way to test that, unfortunately, is to listen again. Actually, that was number 15. He wanted number 14. I am so sorry.
 
-[02:34:30] EVP recording:  
-I think that half play should have. Who was? I just mentioned about a quarter and a half.
+[02:34:30] Chris (recording):  
+I think that house probably should have...
+
+[02:34:34] EVP recording:  
+Who was? I just mentioned about a quarter and a half.
 
 [02:34:39] Art Bell:  
-You still hear a caller?
+You still hear it, caller?
 
 [02:34:48] Caller 12:  
 Yeah. No, I can hear that in our house. It's like he's asking it with an emphasis on in our house.
@@ -2615,10 +2696,10 @@ Actually, I'm going to do this. I'm. My son just bought a brand new miniature ta
 It is fascinating.
 
 [02:35:17] Caller 12:  
-A little scary, but a
+A little scary, but fascinating.
 
 [02:35:19] Art Bell:  
-Little scary, but fascinating. Yeah, I've had. I can't tell you. I know I've had hundreds of people, who have emailed me after these shows, who have gone out and tried it, and they're all sending me these MPEG threes of what they got. You know.
+And a little scary, but fascinating. Yeah, I've had. I can't tell you. I know I've had hundreds of people, who have emailed me after these shows, who have gone out and tried it, and they're all sending me these MPEG threes of what they got. You know.
 
 [02:35:32] Caller 12:  
 Can I tell you of one that happened to me back in the '60s? It was really scary.
@@ -2714,7 +2795,13 @@ I can't. It doesn't get any worse.
 So I can't even imagine that.
 
 [02:40:53] Art Bell:  
-Yeah, either can I. So she'll get through anything. That's good spirit. I heard there good spirit. All right, first time caller line. You're on the air with the GIS. Hello. Hello. Yes, sir.
+Yeah, either can I. So she'll get through anything. That's good spirit I heard there. Good spirit. All right, first-time caller line. You're on the air with the GIS. Hello.
+
+[02:41:04] Caller 14:  
+Hello.
+
+[02:41:05] Art Bell:  
+Yes, sir.
 
 [02:41:06] Caller 14:  
 Yeah. Hi. Actually, got to say I really like your show.
@@ -2732,7 +2819,7 @@ Yes, thirteen said.
 So that's what I'm thinking. If it's the same schoolhouse, it makes sense that the kid was saying they're back, like they're back again.
 
 [02:41:46] Art Bell:  
-All right. Having said all this, sir, how do you feel about what you're hearing? I mean, what is it? What you're hearing? What does that mean to you?
+All right. Having said all this, sir, how do you feel about what you're hearing? I mean, what is it? What you're hearing tonight, what does that mean to you?
 
 [02:41:56] Caller 14:  
 Personally, I've always believed in the afterlife, so to me, it doesn't change anything. I think there's life after death, and I think some people get caught between both worlds.
@@ -2804,4 +2891,10 @@ Thank you, Art.
 Well, thank you, Art, for inviting us back.
 
 [02:44:26] Art Bell:  
-Good night. Good night. Well, folks, that's it. I will be back, of course, next week. George Noory will be here in the interim as Coast continues. This was really some program, wasn't it? From the High Desert. One one three. Good night.
+Good night.
+
+[02:44:27] Brendan Cook:  
+Good night.
+
+[02:44:40] Art Bell:  
+Well, folks, that's it. I will be back, of course, next week. George Noory will be here in the interim as Coast continues. This was really some program, wasn't it? From the High Desert. 113. Good night.
