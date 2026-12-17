@@ -335,7 +335,7 @@ Question one. How do we know the image is not a painting?
 Yes.
 
 [01:11:00] Art Bell:  
-All right. I'm there and I'm waiting for something to come up. So I may have spoken too soon. Everybody's no doubt following along with me, and we may be murdering your site right now. Wait a minute, something's coming. Yeah. How do we know the image is not a painting. The shroud image has the quality of a photographic negative. Boy, is it going to take a long time for all of this to come up, Doctor?
+All right. I'm there and I'm waiting for something to come up. So I may have spoken too soon. Everybody's no doubt following along with me, and we may be murdering your site right now. Wait a minute, something's coming. Yeah. How do we know the image is not a painting? The shroud image has the quality of a photographic negative. Boy, is it going to take a long time for all of this to come up, Doctor?
 
 [01:11:24] Gilbert Lavoie:  
 Well, on your website you have it there too. You've got these two pictures: a positive and negative face.
@@ -350,13 +350,13 @@ All right, your site would be negative face. That would be positive. The negativ
 84. Okay, let's see. Sorry about the wait. Here it is. Okay, I'm there. I'm looking at it.
 
 [01:12:02] Gilbert Lavoie:  
-Okay well back in let's go back to 1898 when the first photograph of the shroud was taken and what they if what people saw was simply that particular face that you're looking at right now a black and white of that a black and white picture of that face is every it's the only thing that anybody saw for centuries and that particular face something had happened in 1898 the first photograph was taken it was taken by a man called Secondo Pia and he didn't go there with his little camera but he went there with a in those days a very large camera with a very large negative plate and he took his picture of the shroud of what you're looking at and the not just the face, but the entire shroud. And then he went back to his dark room, and when he did that, he was developing his negative plate. And all of a sudden, as he was developing his negative plate, he saw what looks like a positive image of a man, and that would be figure 85.
+Okay, well, back in… let's go back to 1898 when the first photograph of the shroud was taken. And what they… if what people saw was simply that particular face that you're looking at right now a black-and-white of that, a black-and-white picture of that face is every… it's the only thing that anybody saw for centuries. And that particular face, something had happened in 1898. The first photograph was taken. It was taken by a man called Secondo Pia. And he didn't go there with his little camera but he went there with a… in those days, a very large camera with a very large negative plate and he took his picture of the shroud of what you're looking at and the not just the face, but the entire shroud. And then he went back to his darkroom, and when he did that, he was developing his negative plate. And all of a sudden, as he was developing his negative plate, he saw what looks like a positive image of a man, and that would be figure 85.
 
 [01:13:08] Art Bell:  
 Ah, oh my! You see now, this is just my side comment. That looks like the classical Jesus that we see depicted in churches, on paintings, on walls, and it's what we think Jesus looked like, essentially, isn't it?
 
 [01:13:28] Gilbert Lavoie:  
-It is, and that's what a lot of work. I don't get into this in my book, Resurrected, but the what is believed is that this cloth was found. We have sort of a history of this cloth that brings us back into Constantinople, and we find there the beginning of iconography in pictures of Jesus, and there's a tremendous congruence of the pictures of Jesus to this shroud, and it is believed that by those who have done the studies that they had the shroud available to them and they were copying it.
+It is, and that's what a lot of work. I don't get into this in my book, Resurrected, but the what is believed is that this cloth was found. We have sort of a history of this cloth that brings us back into Constantinople, and we find there the beginning of iconography in pictures of Jesus, and there's a tremendous congruence of the pictures of Jesus to this shroud, and it is believed by those who have done the studies that they had the shroud available to them and they were copying it.
 
 [01:14:10] Art Bell:  
 Well, that would make sense. I mean, usually these things start somewhere, and this would be an obvious place, especially with the way it looks. So this is a positive rendition of the negative.
@@ -398,7 +398,7 @@ So the fact that you have a negative on an ancient cloth, I mean, that's a very 
 Of course,
 
 [01:25:55] Gilbert Lavoie:  
-Because who would create a negative before even understanding what their negative image would be? Result in a positive.
+Because who would create a negative before even understanding what their negative image would be… result in a positive?
 
 [01:26:02] Art Bell:  
 Oh, right, they couldn't have. So there's no question about that.
