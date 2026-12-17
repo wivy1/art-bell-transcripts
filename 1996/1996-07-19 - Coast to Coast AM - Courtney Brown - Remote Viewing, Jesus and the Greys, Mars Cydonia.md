@@ -774,13 +774,13 @@ Very much like that.
 No, quite literally, it's very much like that. We've seen that happen.
 
 [01:43:52] Art Bell:  
-All
+All right.
 
 [01:43:52] Courtney Brown:  
-Right, you look at a lot of deaths when we do remote viewing because a lot of interesting events have deaths in
+You look at a lot of deaths when we do remote viewing because a lot of interesting events have deaths in it.
 
 [01:43:57] Art Bell:  
-It. Indeed, dramatic, traumatic moments. All right, you,
+Indeed, dramatic, traumatic moments. All right, you,
 
 [01:44:01] Courtney Brown:  
 Art, if I could just interject one thing just before the break, you made a comment that that might frighten some people, thinking that you know, like disaster is imminent, like should we start digging? And I want to say that I have no indication of anything like that. If anything, I have, you know, the indication that the changes that are going to happen are going to be gradual, and that you know the very near term future for humans on this planet is this is one of the most exciting times to be alive. As you'll see when we talk more about the ETS and so on, like that.
@@ -1226,16 +1226,16 @@ I'm gonna I'm gonna get your book tomorrow, and I'm wondering if I'll be able to
 Absolutely well actually in the back of the book there is a section for contacting the author at the Farsight Institute. So the the the P.O. box and and everything the address is there in the book. I want to also say that on the web page people can contact us contact us on the web page and and we're also in the phone book and so on like that. So information about us is easily accessible. We have information packets plus applications that we mail out. In addition, if you go onto the web page, you can not only find us find out about us, but you can also see some of the student results. We're trying to get them posted as fast as we can. By the end of the summer, we'll have a whole bunch of new stuff. But we've got we've got eleven people's stuff posted now. Lots more is coming.
 
 [02:39:03] Art Bell:  
-All
+All right.
 
 [02:39:03] Courtney Brown:  
-Right, but yeah,
+But yeah,
 
 [02:39:05] Art Bell:  
 Thank you very much. So there is the answer, caller. All the information you need for contact is in the book, and the book is in any book, just about any bookstore.
 
 [02:39:15] Courtney Brown:  
-It's in all the bookstores. It's a it's a it's a it's selling very very well, and I should also say that there eventually will be a paperback version, but that probably won't be till nineteen ninety seven.
+It's in all the bookstores. It's selling very very well, and I should also say that there eventually will be a paperback version, but that probably won't be till nineteen ninety seven.
 
 By the way, if a bookstore is sold out, just tell them to order it; they can get it quickly.
 
