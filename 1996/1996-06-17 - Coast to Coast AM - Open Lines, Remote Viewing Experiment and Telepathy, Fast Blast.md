@@ -1575,7 +1575,19 @@ Okay.
 Thank you. No, it's very specific, very specific. And if anybody gets this, it is going to mean that that remote viewing is real. And all I can promise is, top of the hour, I'm going to concentrate really hard on this. So, be careful about getting your guess out too fast, or your vision out too fast. While the news is on, I will spend intense moments in concentration. First time caller line, you're on the air.
 
 [01:22:16] Caller 23:  
-Hello. Hello. Yes, Art. Yes. I'm about a half hour late, but happy birthday.
+Hello.
+
+[01:22:17] Art Bell:  
+Hello.
+
+[01:22:18] Caller 23:  
+Yes, Art?
+
+[01:22:19] Art Bell:  
+Yes.
+
+[01:22:20] Caller 23:  
+I'm about a half hour late, but happy birthday.
 
 [01:22:23] Art Bell:  
 Ah, thank you.
@@ -1590,13 +1602,13 @@ Right?
 But happy birthday! We share this date, that's why I remember it.
 
 [01:22:41] Art Bell:  
-Oh, you you you also
+Oh, you also had a...
 
 [01:22:43] Caller 23:  
-Yes
+Yes.
 
 [01:22:43] Art Bell:  
-Birthday today?
+...birthday today?
 
 [01:22:44] Caller 23:  
 Yes.
@@ -1617,13 +1629,13 @@ I do.
 I never understood why that why that girl's song never really was or she wasn't just considered the best.
 
 [01:22:59] Art Bell:  
-Maria Muldaur.
+Maria Muldaur?
 
 [01:23:00] Caller 23:  
-Absolutely. People
+Absolutely.
 
 [01:23:02] Art Bell:  
-Like yourself, myself, either love her, or then there's a bunch of people out there who hate her guts.
+People like yourself, myself, either love her, or then there's a bunch of people out there who hate her guts.
 
 [01:23:09] Caller 23:  
 Well, I never could understand it. I mean, I always thought it was just the best.
