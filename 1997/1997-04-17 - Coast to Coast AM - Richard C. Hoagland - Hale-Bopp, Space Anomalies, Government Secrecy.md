@@ -59,25 +59,19 @@ Okay, so it's not actually there.
 It's not there yet. It will be later in the morning, and I'm. Why don't we wait until it's there before we kind of get into the nitty-gritty.
 
 [00:09:26] Art Bell:  
-All right, all right, all right. Very good. let's for a second talk about NORAD and Cheyenne Mountain. in all of my adult life, I have never seen what's going on, what went on yesterday, and to some degree is still going on right now. And I'm not clear. As a matter matter of fact, I called our now mutual friend Sarah McClendon and asked her, "Sarah, what the hell went on out at NORAD?"
-
-[00:09:52] Unknown Speaker 1:  
-Good
+All right, all right, all right. Very good. Let's for a second talk about NORAD and Cheyenne Mountain. In all of my adult life, I have never seen what's going on, what went on yesterday, and to some degree is still going on right now. And I'm not clear. As a matter of fact, I called our now mutual friend Sarah McClendon and asked her, "Sarah, what the hell went on out at NORAD?"
 
 [00:09:52] Richard C. Hoagland:  
-For you.
-
-[00:09:53] Unknown Speaker 2:  
-And
+Good for you.
 
 [00:09:53] Art Bell:  
-She said, "I'll send you a story." And as a matter of fact, I faxed it to you. It was in raw form at that point. Okay. And nobody is still sure why there was an alert, why there was a lockdown, why ID was suddenly required. I mean, they they really got into a serious condition, and they may still be in one there. And I, you know, just just little talk show me. I'm thinking Cheyenne Mountain was supposed to withstand. Correct me if I'm wrong. A direct nuclear hit of some proportion. Pretty close, yeah. Pretty close, yeah. So, an A ten smashing into it, or a five hundred pound bomb going off over it, or even some guy's big old truck bomb exploding in front of it,
+And she said, "I'll send you a story." And as a matter of fact, I faxed it to you. It was in raw form at that point. Okay. And nobody is still sure why there was an alert, why there was a lockdown, why ID was suddenly required. I mean, they they really got into a serious condition, and they may still be in one there. And I, you know, just just little talk show me. I'm thinking Cheyenne Mountain was supposed to withstand. Correct me if I'm wrong. A direct nuclear hit of some proportion. Pretty close, yeah. Pretty close, yeah. So, an A ten smashing into it, or a five hundred pound bomb going off over it, or even some guy's big old truck bomb exploding in front of it,
 
 [00:10:41] Richard C. Hoagland:  
-Wouldn't
+Wouldn't even notice.
 
 [00:10:41] Art Bell:  
-Even notice. Wouldn't even notice. So, to go into lockdown condition and to explain it as a concern about domestic terrorism just doesn't get it with me.
+Wouldn't even notice. So, to go into lockdown condition and to explain it as a concern about domestic terrorism just doesn't get it with me.
 
 [00:10:55] Richard C. Hoagland:  
 Well, there is a lot of skepticism. We have our sources at the networks, including CNN, and you know we were talking to them yesterday and talking to them today, and they don't buy the story. But one of the problems that the press has is they're so loath to venture an opinion or to question authority without a press release. It's like we have become a media by press release. Unless an official says something, no correspondent will stand up and say there's something weird going on, and no one's telling us the truth.
@@ -101,16 +95,16 @@ May I ask a question here?
 Anything?
 
 [00:12:44] Art Bell:  
-Only single level, I think. if just for the sake of conversation, you were going to steal an A ten, and you wished to divert attention for a while, what would stop you from dropping one of your five hundred pound bombs? Would would that create an IR signature of the sort they saw? and then the plane, of course, would fly on to some other place. I'm not saying that has occurred. I'm just asking if that would be technically feasible.
+Only single level, I think. If just for the sake of conversation, you were going to steal an A ten, and you wished to divert attention for a while, what would stop you from dropping one of your five hundred pound bombs? Would would that create an IR signature of the sort they saw? and then the plane, of course, would fly on to some other place. I'm not saying that has occurred. I'm just asking if that would be technically feasible.
 
 [00:13:18] Richard C. Hoagland:  
-Yeah, of course it would be. The problem is that the bomb itself would not create the kind of sustained infrared signature that would indicate an aircraft
+Yeah, of course it would be. The problem is that the bomb itself would not create the kind of sustained infrared signature that would indicate an aircraft crash.
 
 [00:13:28] Art Bell:  
-Crash. Okay. It
+Okay.
 
 [00:13:28] Richard C. Hoagland:  
-Would be more like a blip. it you know set fire to a forest or something. What I would actually do, you know, and of course we're violently speculating here, is have a bunch of good old boys have a fuel dump and basically just set it on fire. Time to coincide with my landing on a road, not an airfield, just a road with a tanker truck waiting conveniently. I mean, this thing is supposed to be able to get in and out of non-existent airfields, and they're looking at airfields. You know, the lack of imagination by these guys in looking for this is mind-boggling. But then, of course, you have to understand that this is a charade. The fact that we are being treated to daily press conferences, the fact that all these assets are are being set in motion. The fact that the SR-71 is flying and the U-2s are flying out of San Francisco, Mountain View, which is south of San Francisco, is some indication of the seriousness, probably up through the Pentagon and maybe even beyond, with which this little incident is being treated. And I just have the feeling that what we're seeing at the press conferences out there is really a diversion for a much more concentrated effort. And in fact, maybe the the NORAD alert was designed to get radar linked around the world to see if there was any unusual movement of anything that should not be moving from point A to point B.
+It would be more like a blip, unless it, you know, set fire to a forest or something. What I would actually do, you know, and of course we're violently speculating here, is have a bunch of good old boys have a fuel dump and basically just set it on fire. Time to coincide with my landing on a road, not an airfield, just a road with a tanker truck waiting conveniently. I mean, this thing is supposed to be able to get in and out of non-existent airfields, and they're looking at airfields. You know, the lack of imagination by these guys in looking for this is mind-boggling. But then, of course, you have to understand that this is a charade. The fact that we are being treated to daily press conferences, the fact that all these assets are are being set in motion. The fact that the SR-71 is flying and the U-2s are flying out of San Francisco, Mountain View, which is south of San Francisco, is some indication of the seriousness, probably up through the Pentagon and maybe even beyond, with which this little incident is being treated. And I just have the feeling that what we're seeing at the press conferences out there is really a diversion for a much more concentrated effort. And in fact, maybe the the NORAD alert was designed to get radar linked around the world to see if there was any unusual movement of anything that should not be moving from point A to point B.
 
 [00:14:57] Art Bell:  
 Boy, I wonder what they're worried about. Richard, hold on. We're at the bottom of the hour, and we'll be right back to you. My guest is Richard C. Hoagland. I know you've been waiting for this one. It should be a fascinating night, so buckle in and get ready.
@@ -125,43 +119,37 @@ I'm Art Bell, and this is CBC.
 Now here again, Art Bell.
 
 [00:15:42] Art Bell:  
-Well, good morning, everybody. I've got Richard C. Hoagland on the line. He'll be back in a moment. It's going to be a fascinating, absolutely fascinating night. Did you know? Little Paw. Thanks to Ken at K A R N Radio in Little Rock, Arkansas. The very latest on Cheyenne Mountain. Interesting. Let me read this to you. Tighter security remains in force at a key air defense site today. Commanders at the North American Aerospace Defense Command say the threat targeted the agency Cheyenne Mountain complex in Colorado. But since the tougher security took effect, officials have begun to backpedal a bit. the information about the threat came third hand, and one commander says it appears the source of the information wasn't that credible. Still, though, the extra security measures remain in effect for now. It's the Associated Press, Richard. You know, I don't buy
+Well, good morning, everybody. I've got Richard C. Hoagland on the line. He'll be back in a moment. It's going to be a fascinating, absolutely fascinating night. Did you know? Little Paw. Thanks to Ken at K A R N Radio in Little Rock, Arkansas. The very latest on Cheyenne Mountain. Interesting. Let me read this to you. Tighter security remains in force at a key air defense site today. Commanders at the North American Aerospace Defense Command say the threat targeted the agency Cheyenne Mountain complex in Colorado. But since the tougher security took effect, officials have begun to backpedal a bit. The information about the threat came third hand, and one commander says it appears the source of the information wasn't that credible. Still, though, the extra security measures remain in effect for now. It's the Associated Press, Richard, you know, I don't buy any of this.
 
 [00:16:57] Richard C. Hoagland:  
-Any of this. Well, given what we are going to talk about as the evening progresses, particularly the SDS eighty footage which we've now gotten our hands on, and the fact that something pretty interesting showed up on a couple of satellite images which you posted on your website yesterday, and I had
-
-[00:17:15] Art Bell:  
-Tonight.
-
-[00:17:15] Richard C. Hoagland:  
-Okay, I would think that you know something is up. And normally, when something interesting is going on, they would like to keep us in the dark for as long as possible, particularly if it's serious. And I just have this feeling that something is
+Well, given what we are going to talk about as the evening progresses, particularly the STS-80 footage which we've now gotten our hands on, and the fact that something pretty interesting showed up on a couple of satellite images which you posted on your website yesterday, and I had Keith put on ours tonight. Okay, I would think that you know something is up. And normally, when something interesting is going on, they would like to keep us in the dark for as long as possible, particularly if it's serious. And I just have this feeling that something is up.
 
 [00:17:33] Art Bell:  
-Up. There are reports of increased military activity at just about every base that I have an opportunity to talk to somebody near. Planes, a lot more planes taking off, that sort of thing. But I mean, they're trying to have it both ways here in the story. They're saying the tighter security remains in place, but ah, you know, it was a third-hand kind of a warning, and it wasn't credible. And yet they're keeping the thing locked down. That doesn't make sense. Well,
+There are reports of increased military activity at just about every base that I have an opportunity to talk to somebody near. Planes, a lot more planes taking off, that sort of thing. But I mean, they're trying to have it both ways here in the story. They're saying the tighter security remains in place, but ah, you know, it was a third-hand kind of a warning, and it wasn't credible. And yet they're keeping the thing locked down. That doesn't make sense.
 
 [00:18:04] Richard C. Hoagland:  
-If you didn't want someone, see, they have tours. You can actually get on a bus and go to the gate,
+Well, if you didn't want someone, see, they have tours. You can actually get on a bus and go to the gate,
 
 [00:18:10] Art Bell:  
 Right?
 
 [00:18:10] Richard C. Hoagland:  
-And make an appointment and go and see, you know, what we used to have as the global command center for World War III. Well, it
+And make an appointment and go and see, you know, what we used to have as the global command center for World War III.
 
 [00:18:17] Art Bell:  
-Still is, isn't it?
+Well, it still is, isn't it?
 
 [00:18:19] Richard C. Hoagland:  
-And and there are huge screens and computer consoles and you know guys in blue and women in blue and all that. And if if they don't want someone to see what's on those screens and what steps are being taken to respond to whatever is on the screens, obviously you want to keep the tourists out. But you can't just say, okay, you can't come in. You have to give a plausible reason why you can't
+And and there are huge screens and computer consoles and you know guys in blue and women in blue and all that. And if if they don't want someone to see what's on those screens and what steps are being taken to respond to whatever is on the screens, obviously you want to keep the tourists out. But you can't just say, okay, you can't come in. You have to give a plausible reason why you can't come in.
 
 [00:18:45] Art Bell:  
-Come in? They haven't
+They haven't done that yet.
 
 [00:18:47] Richard C. Hoagland:  
-Done that yet. Terrorism has become the plausible reason. When in doubt, talk about terrorism, and no one will ask
+Terrorism has become the plausible reason. When in doubt, talk about terrorism, and no one will ask any questions.
 
 [00:18:53] Art Bell:  
-Any questions. I can imagine that under normal circumstances, for example, at the White House, say, all right, or even a federal government building. But Cheyenne Mountain, to remain locked down like this, I don't know. I just I'm having a really hard time with this. I just can't imagine a terrorist making a big dent in Cheyenne Mountain.
+I can imagine that under normal circumstances, for example, at the White House, say, all right, or even a federal government building. But Cheyenne Mountain, to remain locked down like this, I don't know. I just I'm having a really hard time with this. I just can't imagine a terrorist making a big dent in Cheyenne Mountain.
 
 [00:19:19] Richard C. Hoagland:  
 No, and maybe someone in your vast audience. We know it's a vast audience, Art. All right. I have the numbers. We'll call in who is actually connected to whatever's going on, and without revealing any national secrets, might give us some further information.
@@ -173,10 +161,10 @@ Well, I sure would like it. If you had to make a guess, first of all, tell us wh
 All of that.
 
 [00:19:51] Art Bell:  
-All of
+All of it.
 
 [00:19:51] Richard C. Hoagland:  
-It. Yeah. It used to be the Soviet Union. It used to be you know all out nuclear war, MAD, mutual assured destruction, a response to a Soviet first strike, et cetera, et cetera. Now that we are friends with the Russians, and now that we are not mutually targeting, so we are told, missiles on each other's territory. Do you believe that, by the way? actually, yes, because my strong suspicion is that an awful lot of the Cold War was more hype than real to begin with, having to do with much more interesting agendas. And again, the deeper you get into this morass of who's telling you the truth and when and how much, the more you become very distrustful of anything you are told. Anything. I didn't used to be that way. Yeah, I am now.
+Yeah. It used to be the Soviet Union. It used to be you know all out nuclear war, MAD, mutual assured destruction, a response to a Soviet first strike, et cetera, et cetera. Now that we are friends with the Russians, and now that we are not mutually targeting, so we are told, missiles on each other's territory. Do you believe that, by the way? actually, yes, because my strong suspicion is that an awful lot of the Cold War was more hype than real to begin with, having to do with much more interesting agendas. And again, the deeper you get into this morass of who's telling you the truth and when and how much, the more you become very distrustful of anything you are told. Anything. I didn't used to be that way. Yeah, I am now.
 
 [00:20:37] Art Bell:  
 That's both of us. I used to be very trustful. Actually, when the FBI, for example, would come to the podium when I was young and say something, it was like gold. I mean, it was just true.
@@ -206,40 +194,40 @@ Well,
 All right. So all of that is backdrop for the fact that tonight we're sitting here not knowing quite why our central, you know, geopolitical monitoring system headquartered in Cheyenne Mountain in Colorado is on alert.
 
 [00:26:24] Art Bell:  
-Okay, now it's got to be speculation because that's all we can do. But if we assume that it's not the Russians up to no good, and it's not some third world country ready to launch something nasty at us, and we don't buy the explanation of domestic terrorism, then what else can you imagine would cause such a
+Okay, now it's got to be speculation because that's all we can do. But if we assume that it's not the Russians up to no good, and it's not some third world country ready to launch something nasty at us, and we don't buy the explanation of domestic terrorism, then what else can you imagine would cause such a hubbub?
 
 [00:26:47] Richard C. Hoagland:  
-Hubbub? Well, the night of March 10th through March 13th, which was the beginning of a remarkable set of events that we. described when I was on your show on the nineteenth.
+Well, the night of March 10th through March 13th, which was the beginning of a remarkable set of events that we described when I was on your show on the nineteenth.
 
 [00:27:03] Art Bell:  
 Yes,
 
 [00:27:03] Richard C. Hoagland:  
-Including Bill Clinton having problems with his knees, including the the old Navy business, which we'll get to. You keep laughing about that.
+Including Bill Clinton having problems with his knees, including the Old Navy business, which we'll get to. You keep laughing about that.
 
 [00:27:13] Art Bell:  
-I do because I fielded so many of the responses that came in after that. Yeah, so did we. Hundreds and hundreds of responses, and they ranged, by the way, from split down the middle, about fifty-fifty. I would say people who said, " Yes, you know, I called that number and I got a back door by hitting the asterisks pound sign or whatever, and I got a message to people who went into the store and were apparently apparently taken seriously, and then I would say there was another half who, when they approached the you know the store owner, got a response like, " Oh no, here comes another one," or something to that effect. And so it was a great mixed response. But I was shocked because frankly, you couldn't see me when you came out with this old Navy store business. I was sitting here shaking my head, going, " Oh, Richard, what are we doing? What are we doing?" And yet it came back mixed. And so there I was shaking my head at the responses, going, " What the hell? What
+I do because I fielded so many of the responses that came in after that. Yeah, so did we. Hundreds and hundreds of responses, and they ranged, by the way, from split down the middle, about fifty-fifty. I would say people who said, "Yes, you know, I called that number and I got a back door by hitting the asterisks pound sign or whatever, and I got a message," to people who went into the store and were apparently taken seriously, and then I would say there was another half who, when they approached the you know the store owner, got a response like, "Oh no, here comes another one," or something to that effect. And so it was a great mixed response. But I was shocked because frankly, you couldn't see me when you came out with this Old Navy store business. I was sitting here shaking my head, going, "Oh, Richard, what are we doing? What are we doing?" And yet it came back mixed. And so there I was shaking my head at the responses, going, "What the hell? What is going on?"
 
 [00:28:24] Richard C. Hoagland:  
-Is going on?" Yeah. Well, the way you bury a signal is to mix it in with noise. A signal is only a signal if you recognize it is a signal. If you're communicating in code, that's why codes exist. Art during World War II, in an effort to foil the Japanese, the U.S. government, the army hired Navajo code talkers. Right. And because Navajo is not exactly a household language in Japan, our codes, unlike the Japanese code and unlike the Enigma code of the Germans, remained unbroken throughout the war.
+Yeah. Well, the way you bury a signal is to mix it in with noise. A signal is only a signal if you recognize it is a signal. If you're communicating in code, that's why codes exist. Art during World War II, in an effort to foil the Japanese, the U.S. government, the army hired Navajo code talkers. Right. And because Navajo is not exactly a household language in Japan, our codes, unlike the Japanese code and unlike the Enigma code of the Germans, remained unbroken throughout the war.
 
 [00:29:04] Art Bell:  
-By the way, Richard, we are now on KTNN. It's a radio station in Window Rock, Arizona, of 50,000 watts on 660. Right, right. It's right in the middle of the Navajo capital, and
+By the way, Richard, we are now on KTNN. It's a radio station in Window Rock, Arizona, of 50,000 watts on 660. Right, right. It's right in the middle of the Navajo capital.
 
 [00:29:24] Richard C. Hoagland:  
-Just east of the Barringer Crater.
+And just east of the Barringer Crater.
 
 [00:29:26] Art Bell:  
-So you're talking to a lot of Navajo folk right now when you
+So you're talking to a lot of Navajo folk right now when you say that.
 
 [00:29:29] Richard C. Hoagland:  
-Say that. Okay. Well, a code is only valuable if the people who are not privy to it don't get it, and those who are privy to it can understand it and and use it.
+Okay. Well, a code is only valuable if the people who are not privy to it don't get it, and those who are privy to it can understand it and and use it.
 
 [00:29:43] Art Bell:  
 Sure.
 
 [00:29:43] Richard C. Hoagland:  
-So I was not surprised that the the faxes and the phone calls and other messages coming in were mixed, because I expected that if you're going to bury a secret organization designed to do something interesting under the cover of a regular, normal, everyday clothing outlet, there would be some stores, maybe even most stores, that would be doing exactly that-they'd be selling clothes. But there'd be some that would be doing that plus something else. And what I found really remarkably intriguing was that most of the reports I got back were that the people, the stores approached by folks who let us know, did not know anything about the sale. There were no shirts marked down from nineteen fifty, nineteen point five to sixteen fifty. Right.
+So I was not surprised that the the faxes and the phone calls and other messages coming in were mixed, because I expected that if you're going to bury a secret organization designed to do something interesting under the cover of a regular, normal, everyday clothing outlet, there would be some stores, maybe even most stores, that would be doing exactly that-they'd be selling clothes. But there'd be some that would be doing that plus something else. And what I found really remarkably intriguing was that most of the reports I got back were that the people, the stores approached by folks who let us know, did not know anything about the sale. There were no shirts marked down from $19.50, $19.50 to $16.50. Right?
 
 [00:30:35] Art Bell:  
 Yes.
@@ -251,60 +239,57 @@ First thing, no sale of Scotch plaid shirts. All right, plaid shirts.
 Yes.
 
 [00:30:41] Richard C. Hoagland:  
-Number two, they the personnel were outfitted with the most interesting high tech communications gear. True, they were wearing headsets. Yep. Now, what's interesting is that one report that came in a few hours ago, literally, of someone who went back a couple of times, said that the personnel in this one store were all female. There was no one in the store, and yet they were all communicating with each other over these headsets. I mean, this is pretty weird. Now we had one of our. Let's see, how should I say this? Fraternity, how's that? We'll coin our own fraternity here. That'll work. Who surveyed one of the major outlets in the Northeast, old Navy store outlets, and reported that in front of this particular outlet, which was in a major U.S. city on a major thoroughfare, at 10 o'clock at night, a set of communications trucks lowering something like a mile of one-inch fiber optic cable were deployed precisely in front of the old Navy store. Now, you know, American cities have a lot of stuff under them. If you were to excavate in 10,000 years, you know, bring an archaeologist from Alpha Centauri and go through American cities, you'd find that they are about as deep as they are high, Particularly cities like Boston, New York, and Baltimore, and Philadelphia, and whatever. There's a lot of stuff under the city, right?
+Number two, they the personnel were outfitted with the most interesting high tech communications gear. True, they were wearing headsets. Yep. Now, what's interesting is that one report that came in a few hours ago, literally, of someone who went back a couple of times, said that the personnel in this one store were all female. There was no one in the store, and yet they were all communicating with each other over these headsets. I mean, this is pretty weird. Now we had one of our. Let's see, how should I say this? Fraternity, how's that? We'll coin our own fraternity here. That'll work. Who surveyed one of the major outlets in the Northeast, Old Navy store outlets, and reported that in front of this particular outlet, which was in a major U.S. city on a major thoroughfare, at 10 o'clock at night, a set of communications trucks lowering something like a mile of one-inch fiber optic cable were deployed precisely in front of the Old Navy store. Now, you know, American cities have a lot of stuff under them. If you were to excavate in 10,000 years, you know, bring an archaeologist from Alpha Centauri and go through American cities, you'd find that they are about as deep as they are high, Particularly cities like Boston, New York, and Baltimore, and Philadelphia, and whatever. There's a lot of stuff under the city, right?
 
-[00:32:22] Unknown Speaker 3:  
+[00:32:22] Art Bell:  
 Sure.
 
 [00:32:22] Richard C. Hoagland:  
 Sure. Water mains and electrical supply lines and subways and whatever. Normally the conduits for cabling. When you're outfitting, you know, a section of a city with new cabling, you go down 10, 20, maybe 30 feet, and then you go horizontally. And you have to have a facility, a device to pull the cable along horizontally because it's very heavy, and the friction will take over, and you can't just lower the cable into a hole. All right. You got to have a device that moves it laterally under the streets. All right. In this case, this observer who was pretty conversant with these technologies observed that the cable on huge drums was being positioned on a crane, so it would fall vertically down through the hole in the street, and that meant that it was a free fall, not twenty, thirty, forty feet, but the length of each of these huge drums. I mean, as big as a two-story building.
 
 [00:33:26] Art Bell:  
-Sounds like Mel's
+Sounds like Mel's Hole.
 
 [00:33:28] Richard C. Hoagland:  
-Hole. Exactly. It sounded like a very deep lowering of high density, high bandwidth, modern, ultra modern, resistant communications technology.
+Exactly. It sounded like a very deep lowering of high density, high bandwidth, modern, ultra modern, resistant communications technology.
 
 [00:33:42] Art Bell:  
 That's weird.
 
 [00:33:43] Richard C. Hoagland:  
-Right in front of an old Navy store. Now he also, this individual, was able to secure video using some techniques and image enhancement techniques of the upper floors of this store. The entire block was this store, including several floors above the lighted outlet where the clothes were being sold. And behind the shades, behind the slatted shades of the upper floors, can be discerned on this enhanced video some very peculiar communications antennae, which are recognizable because you can't cheat the laws of physics. You know, coax and waveguides and things like that are kind of of recognizable.
+Right in front of an Old Navy store. Now he also, this individual, was able to secure video using some techniques and image enhancement techniques of the upper floors of this store. The entire block was this store, including several floors above the lighted outlet where the clothes were being sold. And behind the shades, behind the slatted shades of the upper floors, can be discerned on this enhanced video some very peculiar communications antennae, which are recognizable because you can't cheat the laws of physics. You know, coax and waveguides and things like that are kind of of recognizable.
 
 [00:34:31] Art Bell:  
 Sure.
 
 [00:34:31] Richard C. Hoagland:  
-So, what in the world is an old Navy store being, being doing, being used as a headquarters for some kind of very ultra modern communications gear, which requires, among other things, the vertical emplacement of about a mile of high bandwidth fiber optic cable vertically down a hole in front of the store. Well,
+So, what in the world is an Old Navy store being, being doing, being used as a headquarters for some kind of very ultra modern communications gear, which requires, among other things, the vertical emplacement of about a mile of high bandwidth fiber optic cable vertically down a hole in front of the store.
 
 [00:34:55] Art Bell:  
-I don't have that answer, Richard. Nor do I actually know what the old Navy store is, according to you, were even up to.
+Well, I don't have that answer, Richard. Nor do I actually know what the Old Navy stores, according to you, were even up to.
 
 [00:35:03] Richard C. Hoagland:  
 And now, the third piece of data before we get off the subject.
 
 [00:35:05] Art Bell:  
-Oh, I don't intend to get off it at all. I I want to know from you what it's all about. And I don't know what it's all about.
+Oh, I don't intend to get off it at all. I want to know from you what it's all about. And I don't know what it's all about.
 
 [00:35:12] Richard C. Hoagland:  
-What I'm trying to do is to gather information. one of the third pieces of information that I want to communicate. Well,
+What I'm trying to do is to gather information. One of the third pieces of information that I want to communicate.
 
 [00:35:18] Art Bell:  
-You're going to have to hold that till the top of the hour here. Can you do that? All right, and then we'll try and find out what this is all about. The old Navy stories-that was one of the strangest events on this program in all of its history. The old Navy stories. Well, I could tell you stories about people who went in, absolutely incredible. My guest is Richard C. Hoagland. It's going to be a very, very interesting evening. So strap in, stay put, and it'll just keep coming. You know it will. With Richard, this is CBC.
+Well, you're going to have to hold that till the top of the hour here. Can you do that? All right, and then we'll try and find out what this is all about. The Old Navy stores. That was one of the strangest events on this program in all of its history. The Old Navy stores. Well, I could tell you stories about people who went in, absolutely incredible. My guest is Richard C. Hoagland. It's going to be a very, very interesting evening. So strap in, stay put, and it'll just keep coming. You know it will. With Richard, this is CBC.
 
-[00:36:01] Unknown Speaker 4:  
-Call
-
-[00:36:02] Ross Mitchell:  
-Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC
+[00:36:01] Ross Mitchell:  
+Call Art Bell toll free west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [00:36:23] Art Bell:  
-Radio Network. That's what it is. Good morning, everybody. I'm Art Bell. My guest is Richard C. Hoagland, and we are going to talk of many things this evening. The lockdown at NORAD Europa, which Richard has finally been given proper credit for, and many, many more things. So as I said prior to the hour, buckle down. Lots of interesting stuff and a couple of big announcements coming up next.
+That's what it is. Good morning, everybody. I'm Art Bell. My guest is Richard C. Hoagland, and we are going to talk of many things this evening. The lockdown at NORAD Europa, which Richard has finally been given proper credit for, and many, many more things. So as I said prior to the hour, buckle down. Lots of interesting stuff and a couple of big announcements coming up next.
 
 [00:36:52] Art Bell:  
 First, though, the BayGen Freeplay Radio.
 
-[00:36:54] Unknown Speaker 5:  
+[00:36:54] Unknown Speaker 1:  
 And start your collection of After Dark newsletters. Call toll free 1-800-917-4278. Call right now.
 
 [00:37:05] Art Bell:  
@@ -314,16 +299,13 @@ All right, this is something that I've done about four times a year, and I'm goi
 You can take a moment if you want.
 
 [00:40:11] Art Bell:  
-I'm
-
-[00:40:13] Unknown Speaker 6:  
-Pretty. That's
+I'm pretty.
 
 [00:40:13] Richard C. Hoagland:  
-An excellent rating.
+That's an excellent rating. That's really amazing.
 
 [00:40:14] Art Bell:  
-That's really amazing. Yeah, I'm pretty proud.
+Yeah, I'm pretty proud.
 
 [00:40:16] Richard C. Hoagland:  
 I was looking down here. KCBS is way down on the list.
@@ -347,10 +329,10 @@ Yeah.
 It's the subject matter you deal with. It's the fact that you allow people, sometimes a little too much, to come to their own conclusion. I mean, you mix madly your metaphors, and some nights you will have total dingbats on.
 
 [00:40:47] Art Bell:  
-You're
+You're right.
 
 [00:40:47] Richard C. Hoagland:  
-Right. And the next night you'll have someone who is deadly serious, and you never tell your audience, even with a wink, which is which.
+And the next night you'll have someone who is deadly serious, and you never tell your audience, even with a wink, which is which.
 
 [00:40:55] Art Bell:  
 It's intentional.
@@ -368,10 +350,10 @@ Yeah. Well, it's showing up obviously in the numbers.
 Yeah.
 
 [00:42:16] Richard C. Hoagland:  
-And that's why you have the numbers. Yeah. Which allows us, you know, when we come on to basically lay out where we are in this investigation. I want to get back to this old Navy thing because I know
+And that's why you have the numbers. Yeah. Which allows us, you know, when we come on to basically lay out where we are in this investigation. I want to get back to this Old Navy thing because I know every time I mention it, you smile.
 
 [00:42:28] Art Bell:  
-Every time I mention it, you smile. I do. In fact, I even sometimes chuckle just because of the reactions. The old Navy stores. Could you give us just a little hint, Richard? What you suspected about the old Navy stores that led you to do what you did?
+I do. In fact, I even sometimes chuckle just because of the reactions. The Old Navy stores. Could you give us just a little hint, Richard? What you suspected about the Old Navy stores that led you to do what you did?
 
 [00:42:43] Richard C. Hoagland:  
 Okay. All it's not rocket science. It's very simple. We started out looking at data. All right, data indicating that this government was not telling us the total truth. These are the extraterrestrial artifacts, habitation, personages, entities, beings, members of the dysfunctional family, whatever you want to call them. All right. And for many years, for over a decade and a half now, we've been pursuing what I hope is a reasonable scientific study involving a lot of other people in looking at artifacts first on Mars and on the Moon, and you know, recently some work we did even before I could say that I was occupied with this full time. That is the Europa, you know, insights have now borne rather interesting and remarkable fruit. So, we're expanding our search through the solar system, and about 20 years ago we were ahead of the pack, and probably I can say with some justification we may be 20 years ahead of them still, which is very depressing because we don't have 20 years for everybody to catch up. There's a lot of practical things that this knowledge and this investigation should be turned to. Well, as part of this investigation, part of discovering that NASA has found evidence of structures on other planets, and because of the Brookings report, because of this official study that they themselves commissioned back 19. you know, I'm sorry, 37 years ago, that they haven't gotten around to to leveling with the American people and telling us the truth, we began to strongly suspect that in addition to the science, we had to open a political wing to the investigation. We had to deal with this as if, in fact, somebody was deliberately not telling us the truth. And so we've had our feelers out, and we've had sources, and we have cultivated, you know, inside people, and we've had a lot of people now at NASA who are as basically affronted by this contradiction to the charter as as we are. Provide us with data and leads and sources. We've had people in the aerospace community who have labored, you know, at no cost to do analyses to to try to corroborate what we have found. We've had independent researchers, some of whom I'm going to be mentioning by name, and their their work in the next few weeks, both on our website at Enterprise Mission as well as on your show, if you would like to hear about it, who have duplicated and verified and extended our work in terms of the artifacts. And as we have pursued this science, it has become more and more apparent that there is a parallel, hidden political agenda by some to keep the rest of us in the dark regarding these related subjects. And so, I became very interested in who's behind the plot, who's behind the conspiracy. Oh my God, I've said it. The the the c word, dreaded c word. You know why do we have the RICO statute? Because the federal government, in its infinite wisdom, foresaw several years ago that you needed a racketeering statute to basically confront a conspiracy where a whole bunch of people get together and don't tell the outside crowd what's going on and do things that are not good for the society. Well, we have found that there is a group of people who seem to be transgovernmental, transagency, transnational. They seem to owe allegiance to no one nation, but an ideology, a philosophy, which, for want of a better term, can be termed a secret society-secret cabal.
@@ -380,25 +362,25 @@ Okay. All it's not rocket science. It's very simple. We started out looking at d
 Cabal makes it-it almost sounds too formal. All right, this is-and people tend to put labels on things, and it's so easy to haul up your latest hate group and say, "Okay, they're responsible." In fact, it's not that simple. There's an awful lot of gamesmanship. There's an awful lot of deception. There's an awful lot of-you know-leading with your left when you're doing something over on the right. But somebody, for whatever reason, has made a concerted effort to keep us from knowing that the human race has a much more extraordinary history than most of the textbooks talk about, and as the space program developed, they made darn sure that the data that came back to Earth first was filtered through key eyes and hands. And what the American people, and the political people, and the so-called people in responsible positions at NASA and others got was sanitized information. Because it's now very obvious that 99.9 percent of the space agency doesn't know what's out there.
 
 [00:47:50] Art Bell:  
-All right. Well, then, Richard, are you saying that this group, whoever they are, whatever they are, need a means to communicate and coordinate? and was it then your suspicion that this group of clothing stores somehow was a front for or involved in this this coordination in communication? Is that what is that what it comes down?
+All right. Well, then, Richard, are you saying that this group, whoever they are, whatever they are, need a means to communicate and coordinate? and was it then your suspicion that this group of clothing stores somehow was a front for or involved in this this coordination in communication? Is that what it comes down to?
 
 [00:48:15] Richard C. Hoagland:  
-No, that's what it comes down to. I use the the comparison with the old man from Uncle TV series, where you would enter the little dry cleaning store,
+No, that's what it comes down to. I use the comparison with the old Man from U.N.C.L.E. TV series, where you would enter the little dry cleaning store,
 
 [00:48:23] Art Bell:  
 Yep,
 
 [00:48:24] Richard C. Hoagland:  
-And you'd pull the third coat hanger from the left, and you'd go down in the secret elevator, and there you were with with control and Mister whatever his name was, I forget, Napoleon Solo's boss. All right, it is turning out from reports we got in from all over the country and reports you got that we tripped over, we uncovered the tip of an iceberg here that is frankly much richer than I would have imagined. Because it turned out there were honest old Navy stores that didn't have a darn idea what the heck anybody was talking about. Right. And then there were the other kind.
+And you'd pull the third coat hanger from the left, and you'd go down in the secret elevator, and there you were with with control and Mister whatever his name was, I forget, Napoleon Solo's boss. All right, it is turning out from reports we got in from all over the country and reports you got that we tripped over, we uncovered the tip of an iceberg here that is frankly much richer than I would have imagined. Because it turned out there were honest Old Navy stores that didn't have a darn idea what the heck anybody was talking about. Right. And then there were the other kind.
 
 [00:48:59] Art Bell:  
 Who probably would have liked to have strangled Richard C. Hoagland if they could have found him.
 
 [00:49:03] Richard C. Hoagland:  
-Well, but it's my intention to let them know we know because what's happening now tonight with NORAD on alert, with aircraft disappearing, with with bizarre goings on overhead, with shuttle video that was deliberately leaked to us from Houston by somebody, again honest folks who want us to know that we are not being told what's going on literally over our heads, who are preoccupying our time with tragic diversions like Heaven's Gate, and as I'm speaking, you know, one of the spokespersons is on MSNBC. Even as I'm talking to you now, you know, an absolutely tragic monopolization of the attention of the middle of the curve, the middle of the American electorate, who are getting their introduction to extraterrestrial phenomenon through the most sickening and distorted prism one can imagine. That, in fact, I believe, is part of a concerted effort to disinform, while important and relevant developments are going on behind the scenes that we are not hearing about because we're much more preoccupied with how Newt Gingrich is going to pay back three hundred
+Well, but it's my intention to let them know we know because what's happening now tonight with NORAD on alert, with aircraft disappearing, with with bizarre goings on overhead, with shuttle video that was deliberately leaked to us from Houston by somebody, again honest folks who want us to know that we are not being told what's going on literally over our heads, who are preoccupying our time with tragic diversions like Heaven's Gate, and as I'm speaking, you know, one of the spokespersons is on MSNBC. Even as I'm talking to you now, you know, an absolutely tragic monopolization of the attention of the middle of the curve, the middle of the American electorate, who are getting their introduction to extraterrestrial phenomenon through the most sickening and distorted prism one can imagine. That, in fact, I believe, is part of a concerted effort to disinform, while important and relevant developments are going on behind the scenes that we are not hearing about because we're much more preoccupied with how Newt Gingrich is going to pay back $300,000.
 
 [00:50:26] Art Bell:  
-Thousand dollars. Yeah, really? Who cares? I've got a loan from Bob Dole. You know, on the Heaven's Gate business, my complaint that I've been voicing very loudly for a long time was if you read their suicide note, which the media has not bothered to show, they won't show it. In fact, at least the first half of it, the very first sentence says whether or not Comet Hale-Bopp has a companion is irrelevant. And further down, it says the marker for what we're going to do, or something. I'm paraphrasing now. Is the comet itself? Well, for some reason, the media decided that it was not going to listen to that, Richard, and they wanted to talk about UFOs because that was the hook to the story. They wanted the UFO angle, and so God help anybody who would get in their way with actual evidence to the contrary. And they grabbed that UFO thing and they ran with it. And I suspect that's what you're talking about.
+Yeah, really? Who cares? I've got a loan from Bob Dole. You know, on the Heaven's Gate business, my complaint that I've been voicing very loudly for a long time was if you read their suicide note, which the media has not bothered to show, they won't show it. In fact, at least the first half of it, the very first sentence says whether or not Comet Hale-Bopp has a companion is irrelevant. And further down, it says the marker for what we're going to do, or something. I'm paraphrasing now. Is the comet itself? Well, for some reason, the media decided that it was not going to listen to that, Richard, and they wanted to talk about UFOs because that was the hook to the story. They wanted the UFO angle, and so God help anybody who would get in their way with actual evidence to the contrary. And they grabbed that UFO thing and they ran with it. And I suspect that's what you're talking about.
 
 [00:51:28] Richard C. Hoagland:  
 Well, you can look at this two ways. You can say that the the mainstream media, all right, are innately quite conservative. Their job, as some friends of mine in television used to say, is not to investigate; it is to coronate. You know, television, most television exists not to break new ground, but to basically celebrate familiar ground.
@@ -413,10 +395,10 @@ And the whole UFO phenomenology, extraterrestrial life, if it doesn't come from 
 Well,
 
 [00:55:04] Richard C. Hoagland:  
-The reason I'm saying that is because I have grave suspicions that these people are did not commit suicide. Oh
+The reason I'm saying that is because I have grave suspicions that these people are did not commit suicide.
 
 [00:55:12] Art Bell:  
-My God! All right, well that's yet another twist. Hold on, we'll come back and pick up on that point. Did not commit suicide. Well, and yet another can of worms is opened in the early morning. Good morning, everybody. I'm Art Bell, and from the High Desert, this
+Oh, my God! All right, well that's yet another twist. Hold on, we'll come back and pick up on that point. Did not commit suicide. Well, and yet another can of worms is opened in the early morning. Good morning, everybody. I'm Art Bell, and from the High Desert, this
 
 [00:56:10] Ross Mitchell:  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
@@ -439,7 +421,7 @@ I did.
 [01:00:01] Richard C. Hoagland:  
 When when you know Doe was Bo and T was Peeble, right? Right. You know these people had a consistent philosophical position and some considered perspective in exactly how they were going to transcend their fellow human relationships, and it had to do with a physical. I repeat, a physical transition, a la a spacecraft. All right, and nothing in their literature, nothing in the twenty years that I've been able to find, nothing in the dialogues or reportage or personal statements and recollections of the various former members, like Dick Josselyn, who was on Larry King a couple of times, right? Contradict that. Everyone, to a person who was a former member, has expressed surprise that these people committed suicide, and no one has picked up on it. No one in authority has said, "Hey, wait a minute, maybe there's a problem here." You know, because they're kooks. Because we've written them off as less, not more than human, less than human, because they have a different belief system. And you know, I'm working from the advantage of having who called me early on as this thing was unfolding, unfolding, and who frankly told me that they had been approached 20 some years ago by Doe, who was calling himself Bo at that time, Applegate. And the reason this individual did not get involved is because these two people, Bo and Peep, were government agents.
 
-[01:01:53] Unknown Speaker 7:  
+[01:01:53] Art Bell:  
 Really?
 
 [01:01:54] Richard C. Hoagland:  
@@ -449,13 +431,13 @@ Now, if I can get that information. Now, I mean, obviously, people call me becau
 How much assurance do you give to that information?
 
 [01:02:05] Richard C. Hoagland:  
-Because this is someone that I know extremely well and have worked with on a source basis for a long time, and they have been found to be extraordinarily reliable in areas that are pretty much at the edge of the paper. I give it a great deal of credence, Art. But what disturbs me is that officials are not thinking the obvious. It is so easy to look at that video and see these excited people who had dressed up, who had made their uniforms, who had made little hyperdimensional tetrahedral patches. Did you notice them? The equilateral triangle. Yes. The metaphor, Heaven's Gate. The
+Because this is someone that I know extremely well and have worked with on a source basis for a long time, and they have been found to be extraordinarily reliable in areas that are pretty much at the edge of the paper. I give it a great deal of credence, Art. But what disturbs me is that officials are not thinking the obvious. It is so easy to look at that video and see these excited people who had dressed up, who had made their uniforms, who had made little hyperdimensional tetrahedral patches. Did you notice them? The equilateral triangle. Yes. The metaphor, Heaven's Gate.
 
 [01:02:48] Art Bell:  
-Purple shrouds. You
+The purple shrouds.
 
 [01:02:49] Richard C. Hoagland:  
-Know, well, the purple shrouds are. You know, I'm not. I'm talking about when these people were alive and sitting there on television in that common room. All right.
+You know, well, the purple shrouds are. You know, I'm not. I'm talking about when these people were alive and sitting there on television in that common room. All right.
 
 [01:02:58] Art Bell:  
 Yes.
@@ -476,25 +458,16 @@ Does it show?
 If anybody had shown this video to these people, they would have had zero doubt, Art, as you will when you see it, that if they were told that a spaceship was going to land in the backyard by the pool at 9:30 in the morning, it would be there, no question, because this video is that good. What is in the video? Objects photographed from the shuttle that are pursuing flight dynamics in Earth orbit that are absolutely violating every law Newton ever wrote.
 
 [01:04:19] Art Bell:  
-What about the NASA explanation of ice crystals and all
+What about the NASA explanation of ice crystals and all that stuff?
 
 [01:04:24] Richard C. Hoagland:  
-That stuff? If you show me how an ice crystal can suddenly decide to stop in mid-flight, reverse direction, and move off in another direction with no obvious thruster firings and no outside forces perturbing it, among other things. All right, and go back and forth in and out of the airglow layer at the horizon a couple of times, and move off at you know station keep with the shuttle, then move off at five miles per second and not get dimmer. All right, I will entertain that that that explanation. In fact, if I had shown this video that we have that we're having analyzed exhaustively to any of the Heaven's Gate group, there would have been no doubt in their minds they were looking at spacecraft. And if I told them someone was going to land at nine thirty in the morning, they'd be there dressed with their bags packed. Now let me just put out a possible scenario. and again, I'm not attached to any of this. I'm simply being-I can use this term-a devil's advocate here. Okay.
+If you show me how an ice crystal can suddenly decide to stop in mid-flight, reverse direction, and move off in another direction with no obvious thruster firings and no outside forces perturbing it, among other things. All right, and go back and forth in and out of the airglow layer at the horizon a couple of times, and move off at you know station keep with the shuttle, then move off at five miles per second and not get dimmer. All right, I will entertain that that that explanation. In fact, if I had shown this video that we have that we're having analyzed exhaustively to any of the Heaven's Gate group, there would have been no doubt in their minds they were looking at spacecraft. And if I told them someone was going to land at nine thirty in the morning, they'd be there dressed with their bags packed. Now let me just put out a possible scenario. And again, I'm not attached to any of this. I'm simply being-I can use this term-a devil's advocate here. Okay.
 
 [01:05:22] Art Bell:  
-Well, they will attach you, so
+Well, they will attach you, so be careful what you say.
 
 [01:05:25] Richard C. Hoagland:  
-Be careful what you say. I don't care.
-
-[01:05:26] Art Bell:  
-The
-
-[01:05:26] Unknown Speaker 8:  
-Truth is
-
-[01:05:26] Richard C. Hoagland:  
-Stronger than.
+I don't care. The truth is stronger than.
 
 [01:05:27] Art Bell:  
 I do understand. I understand what you're saying. So go right ahead.
@@ -518,7 +491,13 @@ No, no, no, no, not the leader.
 Not not the lead. I'm sorry, not the leader, but the surviving member.
 
 [01:07:33] Richard C. Hoagland:  
-No, no, it's not him. It's not who is it? It is his employer.
+No, no, it's not him.
+
+[01:07:34] Art Bell:  
+It's not? Who is it?
+
+[01:07:35] Richard C. Hoagland:  
+It is his employer.
 
 [01:07:37] Art Bell:  
 His employer?
@@ -548,10 +527,16 @@ Right. Right.
 Right. Where their event, their passing, their whatever, would cause the greatest impact. I mean, if this group of people had done what everyone thinks they did in the middle of nowhere in New Mexico, it would have been a thirty-second read on you know on Dan Rather. Think so? There would never have been the kind of press. But the fact that it took place in a plush, posh suburb of San Diego.
 
 [01:09:09] Art Bell:  
-Did you know, Richard, that in America, thirty thousand eight hundred people in the last year measured committed suicide? Mm-hmm. That's what I'm saying. To have this in perspective, thirty thousand eight hundred committed suicide. It
+Did you know, Richard, that in America, thirty thousand eight hundred people in the last year measured committed suicide?
+
+[01:09:16] Richard C. Hoagland:  
+Mm-hmm. That's what I'm saying.
+
+[01:09:17] Art Bell:  
+To have this in perspective, thirty thousand eight hundred committed suicide.
 
 [01:09:20] Richard C. Hoagland:  
-Would have been a thirty-second blip. The fact that it was done in the middle of one of the wealthiest communities, among neighbors who were shocked and horrified, and where those things are not supposed to happen.
+It would have been a thirty-second blip. The fact that it was done in the middle of one of the wealthiest communities, among neighbors who were shocked and horrified, and where those things are not supposed to happen.
 
 [01:09:32] Art Bell:  
 Sure.
@@ -560,7 +545,7 @@ Sure.
 And again, if one is being suspicious, one would say that that was by design, someone's design. In fact, when this individual called me and said that the reason that they did not participate 20 years ago in this program is because they they had absolute proof that these two individuals were government agents. I got very interested because you see, you don't have to believe they were government agents to believe that they had an agenda. A lot of people think that the government is doing things that I am rapidly coming to believe are not done by government at all. That brings us back to secret societies, organizations that have the technology, the funding, the global resources, the long-term agenda to be as efficient as government is thought to be, but in fact is never all right that efficient, and yet really has no interface with the normal day-to-day occurrences of government as you and I understand the term. I just think there are lots of questions here that have never been, never even been addressed, let alone answered. For instance, did the coroner look for needle tracks? It would be so simple to inject these people after they were comatose with a deadly dose of what was found in the toxicology reports in their in their blood. And because they're kooks, because they're less than human, no one's asking questions. We don't really want to know. We just want to get rid of them out of sight, out of mind. Unless we're, you know, the media that are using them to hype ratings and to draw out this agony and these terrible family stories of of people who can't understand why their loved ones did something so strange and so baffling and so unreal. This is just another example of how we don't get answers from our media. We simply get extended hype and the verbiageation of a particular spin. And in this case, I think we should be asking much harder questions because the political effect of what transpired was to turn off an awful lot of people. Just as you had really provocative events occurring in the real world of extraterrestrial phenomena, such as the events over Phoenix, which occurred just a few nights earlier.
 
 [01:11:58] Art Bell:  
-No question. you suspect it was murder?
+No question. You suspect it was murder?
 
 [01:12:06] Richard C. Hoagland:  
 I suspect it was a setup.
@@ -575,25 +560,25 @@ One of the reasons I suspect it was a setup is because when I first heard about 
 Yes.
 
 [01:12:23] Richard C. Hoagland:  
-I looked at the latitudes. I tend to do that these days. I know. And I said, "Oh my gosh," because it looked as if the deaths occurred at 33 degrees. Well, some colleagues have provided me now with site survey maps from the city of San Diego, of Rancho Santa Fe, and Art, that house that they rented, it's precisely at thirty three degrees north latitude. Which
+I looked at the latitudes. I tend to do that these days. I know. And I said, "Oh my gosh," because it looked as if the deaths occurred at 33 degrees. Well, some colleagues have provided me now with site survey maps from the city of San Diego, of Rancho Santa Fe, and Art, that house that they rented, it's precisely at thirty three degrees north latitude.
 
 [01:12:55] Art Bell:  
-Means
+Which means what?
 
 [01:12:56] Richard C. Hoagland:  
-What? Well, thirty three degrees is a key number in secret society traditions. You know, in the Masonic tradition, there's thirty three. That's true. I am not indicting Masons. I want to be absolutely clear.
+Well, thirty three degrees is a key number in secret society traditions. You know, in the Masonic tradition, there's thirty three. That's true. I am not indicting Masons. I want to be absolutely clear.
 
 [01:13:08] Art Bell:  
-And by the way, nor are you indicting Old Navy
+And by the way, nor are you indicting Old Navy stores.
 
 [01:13:11] Richard C. Hoagland:  
-Stores. No, of course not. I
+No, of course not.
 
 [01:13:13] Art Bell:  
-Do want to clear that up because it makes it sound as though the Old Navy stores are leading some giant conspiracy, and we don't know that to be the fact at all. Of
+I do want to clear that up because it makes it sound as though the Old Navy stores are leading some giant conspiracy, and we don't know that to be the fact at all.
 
 [01:13:24] Richard C. Hoagland:  
-Course not. What I'm saying is there is a group, an institution, which is trans transinstitutional, meaning that it has members in interesting places, both government and non-government, corporate and non-corporate, private, whatever. And in concert, these individuals are pursuing an agenda that is very fixated on extraterrestrial phenomenology, very fixated on our true ancient history, viz. Egypt.
+Of course not. What I'm saying is there is a group, an institution, which is trans transinstitutional, meaning that it has members in interesting places, both government and non-government, corporate and non-corporate, private, whatever. And in concert, these individuals are pursuing an agenda that is very fixated on extraterrestrial phenomenology, very fixated on our true ancient history, viz. Egypt.
 
 [01:13:53] Art Bell:  
 All right. All right. Then, then let me ask you this: Do you would this be fair to say that things were getting too hot, that people were beginning to get too close to possibly the truth, and somebody somewhere, I'm trying to think as you're thinking now, wanted to shut it down, and I think you're saying that they used the Heaven Gate suicides. We'll put that in quotes now as a means to shut that down. Is that what you're saying?
@@ -604,8 +589,11 @@ It's a possible hypothesis. I'm not saying that's what happened. I'm saying that
 [01:15:13] Art Bell:  
 And and you believe on purpose, Richard. Hold tight. We're at the top of the hour. Rest. We will be back. My guest is Richard C. Hoagland. This is CBC.
 
-[01:15:30] Unknown Speaker 9:  
-Hi, this is Joe Garri. Call free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033.
+[01:15:30] Unknown Speaker 2:  
+Hi, this is Joe Garri.
+
+[01:15:31] Ross Mitchell:  
+Toll free west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033.
 
 [01:15:49] Ross Mitchell:  
 This is the CBC Radio Network.
@@ -614,52 +602,43 @@ This is the CBC Radio Network.
 That's who we are. Good morning, my guest from Manhattan is Richard C. Hoagland. And if you've missed the first two hours, he is suggesting the possibility the Heaven's Gate suicides were not suicides. We'll get back to him in a moment. Six four three eight. Absolutely fresh flowers. Now back to Richard C. Hoagland. Richard, welcome back. you know, you really are right about one thing, and that is that I'm not aware of investigation details that would but a suicide. In other words, there were very few details released. They seem to conclude quickly and positively and completely that it was a suicide. And and I'll give it back to you in one second. But I want to read the suicide note that came from Heaven'sGate . com, and I want to discuss this with you a little bit. It reads as follows. I quote: Whether Hale-Bopp has a companion or not is irrelevant from our perspective. However, its arrival is joyously very significant to us at Heaven's Gate. The joy is that our older member in the level above human, the kingdom of heaven, has made it clear to us that Hale-Bopp's approach is the marker we've been waiting for-the time for the arrival of the spacecraft from the level above human to take us home to their world in the literal heavens. Our 22 years of classroom here on planet Earth is finally coming to conclusion-graduation from the human evolutionary level. We are happily prepared to leave this world and go with T's crew. If you study the material on this website, you will hopefully understand our joy and what our purpose here on Earth has been. You may even find your boarding pass to leave with us during this brief window. Obviously, inviting other suicides. We are so very thankful that we have been recipients of this opportunity to prepare for membership in their kingdom, and to experience their boundless caring and nurturing. End quote. That is the the note that that was left on their
 
 [01:18:26] Richard C. Hoagland:  
-Now. All right,
+Now. All right, let me ask a question.
 
 [01:18:27] Art Bell:  
-Let me ask a question. Yeah, sure. Where does
+Yeah, sure.
 
 [01:18:29] Richard C. Hoagland:  
-It mention suicide?
+Where does it mention suicide?
 
-[01:18:31] Unknown Speaker 10:  
+[01:18:31] Art Bell:  
 Nowhere.
 
-[01:18:32] Art Bell:  
+[01:18:32] Richard C. Hoagland:  
 Exactly. You make the assumption.
 
 [01:18:34] Art Bell:  
-It talks about graduation from human. Yeah. You and everyone
+It talks about graduation from human.
 
 [01:18:38] Richard C. Hoagland:  
-Else who's dealt with this story is making an assumption, because you don't think they're real spaceships.
+Yeah. You and everyone else who's dealt with this story is making an assumption, because you don't think they're real spaceships.
 
 [01:18:43] Art Bell:  
 Well, I don't think they thought of it as suicide.
 
 [01:18:47] Richard C. Hoagland:  
-But see, you're trying to put yourself in their mindset, as opposed to reading the language. No, no, no. Oh, I
+But see, you're trying to put yourself in their mindset, as opposed to reading the language. No, no, no.
 
 [01:18:53] Art Bell:  
-See. Well, yeah, you're
+Oh, I see. Well, yeah, you're right.
 
 [01:18:54] Richard C. Hoagland:  
-Right.
-
-[01:18:54] Art Bell:  
-Don't read metaphors.
-
-[01:18:56] Richard C. Hoagland:  
-Size. Simply read the
+Don't metaphorize. Simply read the language.
 
 [01:18:58] Art Bell:  
-Language. Okay. The language indicates that they are going to transcend human physical presence. Well, most
+Okay. The language indicates that they are going to transcend human physical presence.
 
 [01:19:07] Richard C. Hoagland:  
-People can't get on a spaceship tonight.
-
-[01:19:09] Art Bell:  
-All right, I can buy a ticket for a seven forty-seven and go to London.
+Well, most people can't get on a spaceship tonight. All right, I can buy a ticket for a seven forty-seven and go to London.
 
 [01:19:12] Art Bell:  
 Yeah.
@@ -680,10 +659,10 @@ The larger overall picture here is important. If you're suggesting that this all
 If I'm right,
 
 [01:20:08] Art Bell:  
-Thirty nine murders was done to crush crush any further investigation into ufology, into what's present now, and we're about to talk about that. You believe on and or around our
+Thirty nine murders was done to crush crush any further investigation into ufology, into what's present now, and we're about to talk about that. You believe on and or around our planet.
 
 [01:20:25] Richard C. Hoagland:  
-Planet. Well, when you say crush, no, I mean that's too final. I think, as in all psychological wars, there is an ebb and flow, and there is a great fear on the part of some that events are getting out of hand.
+Well, when you say crush, no, I mean that's too final. I think, as in all psychological wars, there is an ebb and flow, and there is a great fear on the part of some that events are getting out of hand.
 
 [01:20:41] Art Bell:  
 Too much flow, not enough ebb. That's right. So
@@ -698,16 +677,10 @@ Off? Well,
 This would do it. Question.
 
 [01:20:49] Art Bell:  
-Let me tell you something I know of, Richard. Evidence. There is a 50 year anniversary going on at Roswell right now. Stan Friedman, a lot of other people I know, know, friends are down there for this fiftieth anniversary
+Let me tell you something I know of, Richard. Evidence. There is a 50 year anniversary going on at Roswell right now. Stan Friedman, a lot of other people I know, know, friends are down there for this fiftieth anniversary of Roswell.
 
 [01:21:03] Richard C. Hoagland:  
-Of Roswell. Isn't that a little early? well,
-
-[01:21:06] Art Bell:  
-It
-
-[01:21:06] Richard C. Hoagland:  
-Was July, wasn't it?
+Isn't that a little early? Well, it was July, wasn't it?
 
 [01:21:09] Art Bell:  
 Anyway, it's beginning, so that's not my point. Bear with me, and I'll connect the dots for you. Okay. that event was to be sponsored by some very major, U.S. companies. After the Heaven's Gate incident, those companies canceled their sponsorship. Now the event goes on, nevertheless, but there was one major effect that just occurred.
@@ -737,7 +710,13 @@ Well, what I thought interesting about the timepiece, the piece in Time magazine
 Yes,
 
 [01:23:28] Richard C. Hoagland:  
-It dealt with your show. It dealt with the the discussion of the so called companion, and then out of the blue, it dealt with you. It rang us into it. Yeah, I know. And that to me was really interesting because it was obviously a carefully calculated political act to create guilt by association. When I when I raise the specter that these people were murdered, you have a very broad and inquiring and expanding audience, heart.
+It dealt with your show. It dealt with the discussion of the so called companion, and then out of the blue, it dealt with you. It rang us into it.
+
+[01:23:39] Art Bell:  
+Yeah, I know.
+
+[01:23:40] Richard C. Hoagland:  
+And that to me was really interesting because it was obviously a carefully calculated political act to create guilt by association. When I raise the specter that these people were murdered, you have a very broad and inquiring and expanding audience, Art.
 
 [01:24:06] Art Bell:  
 Yes,
@@ -760,29 +739,26 @@ Was it? That's my point, Art. That's the contradiction. When you pack your bags 
 [01:25:46] Art Bell:  
 Your point is well taken. Your point is well taken. Let's move on, if we can now. Leave this alone, and for a second, talk about this new video. And I would presume, maybe I shouldn't, that the new material is now up on the website.
 
-[01:26:04] Unknown Speaker 11:  
-No,
-
 [01:26:04] Richard C. Hoagland:  
-No, no, no. This is not the video we're going to talk about tonight. The video is on in the process of analysis. This came to my attention into our hands a couple, a ago. What is it? What is it? It is official footage from the space shuttle mission of Columbia in Earth orbit in December of 1996. The mission where the astronauts were supposed to take several spacewalks and go outside and basically build mock space station furniture, duplicating some of the tasks that will be undertaken during the construction and assembly of the space station components later in the next couple of years. Just
+No, no, no, no. This is not the video we're going to talk about tonight. The video is on in the process of analysis. This came to my attention into our hands a couple few days ago. What is it? What is it? It is official footage from the space shuttle mission of Columbia in Earth orbit in December of 1996. The mission where the astronauts were supposed to take several spacewalks and go outside and basically build mock space station furniture, duplicating some of the tasks that will be undertaken during the construction and assembly of the space station components later in the next couple of years.
 
 [01:26:50] Art Bell:  
-Prove they could do the
+Just prove they could do the work.
 
 [01:26:51] Richard C. Hoagland:  
-Work. Well, you know, you have temperature, you have time and time and what do they call those? Time and motion studies. You know, you have a lot of right building something in orbit. we're not really ready to build a big thing in orbit, and
+Well, you know, you have temperature, you have time and time and what do they call those? Time and motion studies. You know, you have a lot of right building something in orbit. We're not really ready to build a big thing in orbit, and we're trying to get ready.
 
 [01:27:02] Art Bell:  
-We're trying to get ready. STS one, STS
+STS-1?
 
 [01:27:06] Richard C. Hoagland:  
-Eighty. STS stands for Space Transportation System. Eighty. That's NASA's technical name for the shuttle. Mission number eighty.
+STS-80. STS stands for Space Transportation System. Eighty. That's NASA's technical name for the shuttle. Mission number 80.
 
 [01:27:15] Art Bell:  
 All right.
 
 [01:27:16] Richard C. Hoagland:  
-As the previous mission was STS forty-eight. Well, STS eighty went up in December and spent something like twelve days. And along about the third or fourth day, when they tried to go outside, remember they couldn't get the hatch open. I recall. Well, it now turns out, in looking at this video, which we have, you know, examined maybe fifty, sixty times now. I've been making copies and sending them out, so I've had a lot of chance to look at it. can well imagine why NASA didn't want to let their guys go out and play, because the activity going on outside that spacecraft by things that are behaving in a stunningly non-Newtonian fashion. I mean, it's one thing when you see motion pictures of inside the shuttle to see astronauts tossing things back and forth.
+As the previous mission was STS-48. Well, STS-80 went up in December and spent something like twelve days. And along about the third or fourth day, when they tried to go outside, remember they couldn't get the hatch open. I recall. Well, it now turns out, in looking at this video, which we have, you know, examined maybe fifty, sixty times now. I've been making copies and sending them out, so I've had a lot of chance to look at it. I can well imagine why NASA didn't want to let their guys go out and play, because the activity going on outside that spacecraft by things that are behaving in a stunningly non-Newtonian fashion. I mean, it's one thing when you see motion pictures of inside the shuttle to see astronauts tossing things back and forth.
 
 [01:28:09] Art Bell:  
 Right.
@@ -809,16 +785,10 @@ Well, stopping is truly impossible.
 Absolutely. Then it changes direction and drifts off the Earth again, back into space, as a kind of a twirling dosey do around a series of other objects that have appeared, you know, both from the Earth and from up in space. And all the while, the astronaut or whoever's controlling the camera is trying to keep these things in the field of view and zooming in and trying to get close ups and zooming back.
 
 [01:30:22] Art Bell:  
-Richard, I've got a couple of questions. The original mission where we saw these anomalous objects was was that STS 48?
+Richard, I've got a couple of questions. The original mission where we saw these anomalous objects was that STS-48?
 
 [01:30:31] Richard C. Hoagland:  
-That was 48.
-
-[01:30:31] Art Bell:  
-September
-
-[01:30:31] Richard C. Hoagland:  
-1991\.
+That was 48. September 1991.
 
 [01:30:32] Art Bell:  
 Everybody, almost who listens to my show will recall that those are the ones where NASA said we had ice crystals.
@@ -829,89 +799,83 @@ That's right. But although extensive analyses by myself, Dr. Mark Carlotto, and 
 [01:31:10] Art Bell:  
 Right.
 
-[01:31:10] Unknown Speaker 12:  
+[01:31:10] Unknown Speaker 3:  
 Okay.
 
 [01:31:11] Richard C. Hoagland:  
 Can't wait to see what Jim Oberg's response is going to be to the analysis we're going to put forth on this one.
 
 [01:31:16] Art Bell:  
-All right. Well, that was then. This is now. So this is a new item. I wanted to be sure the audience understood
+All right. Well, that was then. This is now. So this is a new item. I wanted to be sure the audience understood we were talking about something new.
 
 [01:31:21] Richard C. Hoagland:  
-We were talking about something new. It's a brand new item, brand new mission, 1996, and the behavior of the objects is probably two or three orders of magnitude more bizarre, and more blatant, and more non-Newtonian, and decidedly non-ice crystals. I mean, if these are ice crystals, they're the most damnedest intelligent ice crystals
+It's a brand new item, brand new mission, 1996, and the behavior of the objects is probably two or three orders of magnitude more bizarre, and more blatant, and more non-Newtonian, and decidedly non-ice crystals. I mean, if these are ice crystals, they're the most damnedest intelligent ice crystals I've ever seen.
 
 [01:31:44] Art Bell:  
-I've ever seen. All right, Richard. My question is this: After STS 48, it was widely believed that there would be no more shooting of random video out the window of the
+All right, Richard. My question is this: After STS-48, it was widely believed that there would be no more shooting of random video out the window of the shuttle.
 
 [01:31:54] Richard C. Hoagland:  
-Shuttle. Well, it's not only believed, but we know that there's a 50 second delay.
+Well, it's not only believed, but we know that there's a 50 second delay.
 
 [01:31:58] Art Bell:  
-Right. You operate
+Right.
 
 [01:31:59] Richard C. Hoagland:  
-On what? A seven second delay?
+You operate on what? A seven second delay?
 
 [01:32:01] Art Bell:  
-Yes,
+Yes, I do.
 
 [01:32:02] Richard C. Hoagland:  
-I do. Okay. Well, NASA has put in a 50 second delay so that when you see the super on CNN or C-SPAN live NASA video, it ain't live, folks. It's almost a minute old by the time you get to see it.
+Okay. Well, NASA has put in a 50 second delay so that when you see the super on CNN or C-SPAN live NASA video, it ain't live, folks. It's almost a minute old by the time you get to see it.
 
 [01:32:15] Art Bell:  
-See it. All right, so I have several questions. All of this anomalous video from STS 80 that you're talking about-how
+See it. All right, so I have several questions. All of this anomalous video from STS-80 that you're talking about, how did it get out?
 
 [01:32:22] Richard C. Hoagland:  
-Did it get out? It's obvious.
+It's obvious.
 
 [01:32:24] Art Bell:  
 No, no, it is.
 
 [01:32:24] Richard C. Hoagland:  
-Somebody wanted us to
+Somebody wanted us to see it.
 
 [01:32:26] Art Bell:  
-See it. Somebody wanted us.
+Somebody wanted us to see it.
 
 [01:32:29] Richard C. Hoagland:  
 All right, it's obvious now. There's a war going on inside, a war between the keep it under a lid as desperately as long as possible, and the other side, which is the hangout crowd, the folks that for whatever reason want to come clean. They want things to be revealed. They want us to come up to speed that there's a lot more in heaven and earth than is dreamed of in your philosophy, Horatio. And apparently, those folks won one the other night back in December when they downlinked this thing on satellite live, and it was recorded like the other was recorded by people around the country, and they have provided us this video. Now we are looking,
 
 [01:33:10] Art Bell:  
-Richard, official sources. Who took this video? Was this taken from inside the shuttle through a window, or was it taken? Well, I guess it had to have been. Or was it taken by an
+Richard, official sources. Who took this video? Was this taken from inside the shuttle through a window, or was it taken? Well, I guess it had to have been. Or was it taken by an external camera?
 
 [01:33:21] Richard C. Hoagland:  
-External camera? It appears to be an external camera in the payload bay, and those cameras were typically are typically under control of Houston by remote control. So there is a flight controller sitting at a at a console. Those
-
-[01:33:36] Art Bell:  
-You
-
-[01:33:36] Richard C. Hoagland:  
-Know,
+It appears to be an external camera in the payload bay, and those cameras were typically are typically under control of Houston by remote control. So there is a flight controller sitting at a console, those, you know.
 
 [01:33:37] Art Bell:  
-Probably with a little joystick kind of thing, or yeah,
+Probably with a little joystick kind of thing, or something.
 
 [01:33:39] Richard C. Hoagland:  
-Those horrible blue looking things. They replaced mission control with those you know very bizarre bizarre-looking blue consoles.
+Yeah, those horrible blue looking things. They replaced mission control with those you know very bizarre-looking blue consoles.
 
 [01:33:46] Art Bell:  
 Yes.
 
 [01:33:47] Richard C. Hoagland:  
-And there's someone sitting there with a keypad and a bunch of buttons and a and a couple of monitors who can switch between the payload bay cameras. And the astronauts are busily doing whatever they're doing, and they're not looking outside. So basically, there's one guy on the ground, probably a gal sometimes, who's in charge of downlinking and recording all this video. Well, whoever was in charge wanted us, those not inside, to see this video and arrange to have it broadcast over the Teaser satellite
+And there's someone sitting there with a keypad and a bunch of buttons and a and a couple of monitors who can switch between the payload bay cameras. And the astronauts are busily doing whatever they're doing, and they're not looking outside. So basically, there's one guy on the ground, probably a gal sometimes, who's in charge of downlinking and recording all this video. Well, whoever was in charge wanted us, those not inside, to see this video and arrange to have it broadcast over the Teaser satellite live.
 
 [01:34:18] Art Bell:  
-Live. All right. Well, I haven't seen the video, so I would ask you. You already talked about it. I
+All right. Well, I haven't seen the video, so I would ask you. You already talked about it.
 
 [01:34:23] Richard C. Hoagland:  
-Will make a copy. I will get it to you. I've FedExed to you.
+I will make a copy. I will get it to you. I've FedExed to you.
 
 [01:34:26] Art Bell:  
-But I mean, are are you suggesting here on the air that this STS 80 video unambiguously-that's a
+But I mean, are you suggesting here on the air that this STS-80 video unambiguously, that's a strong word, shows...
 
 [01:34:36] Richard C. Hoagland:  
-Strong word-shows. Have you ever heard me use that before?
+Have you ever heard me use that before?
 
 [01:34:38] Art Bell:  
 No, I just used it.
@@ -923,16 +887,22 @@ Let me tell you why I'm using that term.
 Why? Because I have. You didn't yet. You didn't yet. Are you now using that?
 
 [01:34:45] Richard C. Hoagland:  
-I'm now using it. I'll tell you why. I have had in the last 48 hours what I consider to be some expert experts reviewing this video. Yes. I've sent it to them. They are veterans of the aerospace community.
+I'm now using it. I'll tell you why. I have had in the last 48 hours what I consider to be some expert experts reviewing this video.
 
-[01:35:01] Unknown Speaker 13:  
+[01:34:56] Art Bell:  
+Yes.
+
+[01:34:56] Richard C. Hoagland:  
+I've sent it to them. They are veterans of the aerospace community.
+
+[01:35:01] Art Bell:  
 Yes.
 
 [01:35:02] Richard C. Hoagland:  
 They literally worked hand in glove with people like Buzz Aldrin and Neil Armstrong and the other astronauts.
 
 [01:35:09] Art Bell:  
-Hi, Talib.
+High caliber.
 
 [01:35:09] Richard C. Hoagland:  
 They have worked literally shoulder to shoulder with all three space efforts of this nation: the man efforts, Mercury, Gemini, and Apollo.
@@ -947,10 +917,16 @@ These engineers design the rendezvous and docking procedures. They know flight d
 All right, hold it right there. We'll be right back to Richard C. Hoagland. My my, this is CBC. I'm Art Bell.
 
 [01:35:46] Art Bell:  
-Stay right there. Are you comfortable enough for the world? Five five seven four six two seven. Now back to Richard C. Hoagland and Richard, you're saying there objects out there flying about the shuttle, scooting about in our atmosphere, and I presume out. Would you say that? Now, now, for some reason we have lost Richard again. Before I even went to ask the question, I just noticed the line is once again dead. Now, I'm beginning to get a little curious about this because I have a system here that locks in lines so that they cannot hang up.
+Stay right there. Are you comfortable enough for the world? 557-4627. Now back to Richard C. Hoagland and Richard, you're saying there are objects out there flying about the shuttle, scooting about in our atmosphere, and I presume out. Would you say that? Now, now, for some reason we have lost Richard again. Before I even went to ask the question, I just noticed the line is once again dead. Now, I'm beginning to get a little curious about this because I have a system here that locks in lines so that they cannot hang up.
 
 [01:36:33] Art Bell:  
-So I have no idea. I have. I must tell you, I have absolutely no idea how this can happen, none whatsoever. I'm going to get Richard back on the line. Take another quick break break here, sorry folks, and get Richard back on the line. But I am beginning to be a little irritated and concerned and suspicious about the loss of our connection. This is very bizarre stuff. So stand by, we'll be right back. How would four six five three five seven two? All right, Richard, are you there? I'm here. I'll tell you something, Richard. We have a system here that locks the line in, and it's literally impossible for it to be hung up on. So we are losing the connection, and this is the second time around now. And it's beginning to bother me in more ways than one. But I'll leave that alone and let us just proceed. And I guess not let that bother us. You've made a very important statement. You're saying things are flying around out there in space, in the atmosphere, outside the atmosphere, near the shuttle, and you're saying these things are one. Let it. Let's just be clear. Do you think these things are our things, or do you think that it's likely these are UFOs?
+So I have no idea. I have. I must tell you, I have absolutely no idea how this can happen, none whatsoever. I'm going to get Richard back on the line. Take another quick break here, sorry folks, and get Richard back on the line. But I am beginning to be a little irritated and concerned and suspicious about the loss of our connection. This is very bizarre stuff. So stand by, we'll be right back. How would 465-3572? All right, Richard, are you there?
+
+[01:37:07] Richard C. Hoagland:  
+I'm here.
+
+[01:37:08] Art Bell:  
+I'll tell you something, Richard. We have a system here that locks the line in, and it's literally impossible for it to be hung up on. So we are losing the connection, and this is the second time around now. And it's beginning to bother me in more ways than one. But I'll leave that alone and let us just proceed. And I guess not let that bother us. You've made a very important statement. You're saying things are flying around out there in space, in the atmosphere, outside the atmosphere, near the shuttle, and you're saying these things are one. Let it. Let's just be clear. Do you think these things are our things, or do you think that it's likely these are UFOs?
 
 [01:37:52] Richard C. Hoagland:  
 Well, let me let me start with what I can see in the video and what my colleagues are willing to attest to, and and the reason I'm not mentioning them by name is I don't want to put you guys under a lot of pressure, but I want them to do their work in quiet and peace. And in a few days, that's fine. When they've given the analysis, we'll put it on the web. We'll provide it to you. You can interview them. You can talk to them. They'll stand behind their work. I mean, we're not keeping any secrets here. All right. I just want them to have peace and quiet because it's really important that this be done right the first time. This is a major breakthrough.
@@ -959,19 +935,19 @@ Well, let me let me start with what I can see in the video and what my colleague
 I agree.
 
 [01:38:26] Richard C. Hoagland:  
-It's an order of magnitude or more beyond what we had with SDS 48. And let me start with what we can absolutely say in terms of the video. All
+It's an order of magnitude or more beyond what we had with STS-48. And let me start with what we can absolutely say in terms of the video.
 
-[01:38:35] Unknown Speaker 14:  
-Right.
+[01:38:35] Unknown Speaker 4:  
+All right.
 
 [01:38:36] Richard C. Hoagland:  
-This is not ice crystals. It's not debris. It's not rockets. It's not meteors. It's nothing conventional. Nothing trivial. What we're looking at is obviously intelligently controlled systems, vehicles, whatever that move across the field of view, hang motionless, station keep with the shuttle for a
+This is not ice crystals. It's not debris. It's not rockets. It's not meteors. It's nothing conventional. Nothing trivial. What we're looking at is obviously intelligently controlled systems, vehicles, whatever that move across the field of view, hang motionless, station keep with the shuttle for a while.
 
 [01:39:02] Art Bell:  
-While.
+Yeah.
 
 [01:39:03] Richard C. Hoagland:  
-Yeah. Then decide to move in another direction and rendezvous with each other, and twinkle. And there's one portion where, and this is really amazing. And I didn't notice it until I looked at the tape a couple, three or four times. When you have a chunk of ice in space or or debris, it normally is not just sitting there. It's moving in a certain direction. It continues to move.
+Then decide to move in another direction and rendezvous with each other, and twinkle. And there's one portion where, and this is really amazing. And I didn't notice it until I looked at the tape a couple, three or four times. When you have a chunk of ice in space or or debris, it normally is not just sitting there. It's moving in a certain direction. It continues to move.
 
 [01:39:25] Art Bell:  
 Absolutely.
@@ -980,18 +956,18 @@ Absolutely.
 Out of sight. All right. Yes. And it's usually tumbling because of the forces that kicked it off. Let's say it's a chunk of urine from a urine dump. It's frozen in space. When it releases from the shuttle, there are torques. It's tumbling end over end. And if you if it's far enough away and you can't see the chunk of ice. What you'll see is it reflecting sunlight. Blink, blink, blink, blink, blink.
 
 [01:39:53] Art Bell:  
-So we're not dealing with tumbling
+So we're not dealing with tumbling urine.
 
 [01:39:55] Richard C. Hoagland:  
-Urine. Well, my point is that objects in space, not under intelligent or self-control, move move in straight lines, and they tumble and they blink at a constant rate. In one part of this video, the camera operator, who was presumably at Houston, right, is really intrigued with this thing which flew into the field of view, station kept for a while, then left at five miles per second without getting dimmer. That's one really neat trick. How's a little tiny ice particle, smaller than your fingernail, get obviously ten, twenty, thirty, forty, fifty miles away from the shuttle, and stay the same brightness. There's a little thing called the one over r squared law, the inverse square law. If I am shining by reflected sunlight, and I start out at a certain distance from you, and then I move back to twice that distance, the laws of physics say that I will apparently become one quarter as bright. I will be dimmed by a factor of four, two squared divided into one. Of course,
+Well, my point is that objects in space, not under intelligent or self-control, move move in straight lines, and they tumble and they blink at a constant rate. In one part of this video, the camera operator, who was presumably at Houston, right, is really intrigued with this thing which flew into the field of view, station kept for a while, then left at five miles per second without getting dimmer. That's one really neat trick. How's a little tiny ice particle, smaller than your fingernail, get obviously ten, twenty, thirty, forty, fifty miles away from the shuttle, and stay the same brightness. There's a little thing called the one over r squared law, the inverse square law. If I am shining by reflected sunlight, and I start out at a certain distance from you, and then I move back to twice that distance, the laws of physics say that I will apparently become one quarter as bright. I will be dimmed by a factor of four, two squared divided into one.
 
-[01:41:03] Unknown Speaker 15:  
-Yes.
+[01:41:03] Art Bell:  
+Of course, yes.
 
 [01:41:04] Richard C. Hoagland:  
 Three times farther away, I'm one ninth as bright. Five times, one twenty-fifth is bright, and so on. When these objects move away, they maintain constant brightness, even though it's demonstrable, because they're moving with the ground speed of the clouds below the shuttle, that they're getting five miles further away each second. So we're seeing several laws of physics just casually, rather frivolously violated by what these things are doing. And the most interesting and the most hilarious, and that's why I'm really smiling about this, is when the camera operator on the ground, through the Teeter satellite remote control, sends up the signals to frantically zoom in on one set of objects, kind of cavorting at the edge of the atmosphere above the airglow. You can see before he starts the zoom that this object is blinking at a certain rate. You can time it: blink, blink, blink, blink. zooms in, the blink rate suddenly goes blink, blink, blink, blink, blink, blink, blink, blink.
 
-[01:42:07] Unknown Speaker 16:  
+[01:42:07] Unknown Speaker 5:  
 Right.
 
 [01:42:08] Richard C. Hoagland:  
@@ -1001,25 +977,25 @@ Okay. And when he zooms back out, it goes back to blink, blink, blink. In other 
 All right. What do you estimate or imagine these objects to be, Richard?
 
 [01:42:54] Richard C. Hoagland:  
-Well, they're obviously spacecraft. The big question you asked it correctly is, are they ours or someone else's? And my rigorous answer is, I don't know. Dot dot dot. Yet, I strongly suspect that some of them are ours. The reason I suspect this is because a we know there's a physics that makes this possible. I had a fax earlier tonight asking me if the events taking place over Phoenix, the so-called UFOs, oh yes, that appeared over Phoenix, which by the way looked remarkably like these things, and there were seven of them, and they were in a cometary arc, and according to some information, they hung over the horizon at 19.5 degrees. God, is that a familiar number? Yes. Anyway, their motive power is yes, hyperdimensional. That's the physics of moving through space without rockets. All right, that's we're all on the same page. Now, we know from tracking the papers and the studies and whatever that that 30, 40 years ago, our guys were looking into this physics in terms of technology. It went underground. It went black. It went secret. And I would not be at all surprised. In fact, I really believe it's probably deriguer that after 30 or 40 years under wraps, this technology is now mature and some of what we're seeing cavorting around is our stuff, our guys, our hyper-dimensional spacecraft. As I
+Well, they're obviously spacecraft. The big question you asked it correctly is, are they ours or someone else's? And my rigorous answer is, I don't know. Dot dot dot. Yet, I strongly suspect that some of them are ours. The reason I suspect this is because a we know there's a physics that makes this possible. I had a fax earlier tonight asking me if the events taking place over Phoenix, the so-called UFOs, oh yes, that appeared over Phoenix, which by the way looked remarkably like these things, and there were seven of them, and they were in a cometary arc, and according to some information, they hung over the horizon at 19.5 degrees. God, is that a familiar number? Yes. Anyway, their motive power is yes, hyperdimensional. That's the physics of moving through space without rockets. All right, that's we're all on the same page. Now, we know from tracking the papers and the studies and whatever that that 30, 40 years ago, our guys were looking into this physics in terms of technology. It went underground. It went black. It went secret. And I would not be at all surprised. In fact, I really believe it's probably deriguer that after 30 or 40 years under wraps, this technology is now mature and some of what we're seeing cavorting around is our stuff, our guys, our hyper-dimensional spacecraft, as I said.
 
 [01:44:22] Art Bell:  
-Said, some of, but not necessarily all of.
+Some of, but not necessarily all of.
 
 [01:44:25] Richard C. Hoagland:  
-Well, the reason I use the qualifier is because the blink rates are different, the behavior seems to be different, and some of them appear to be used being used for target practice. Things are being exchanged. There are high-velocity things moving from one vehicle or one blinking light to another, which is kind of interesting. In fact, it's this kind of interesting stuff that if I were Houston and the guy said, " We are ready to go outside, Houston," I would have said, " Over my dead body! Are you outside? Have something happen with the door? Well,
+Well, the reason I use the qualifier is because the blink rates are different, the behavior seems to be different, and some of them appear to be used being used for target practice. Things are being exchanged. There are high-velocity things moving from one vehicle or one blinking light to another, which is kind of interesting. In fact, it's this kind of interesting stuff that if I were Houston and the guy said, "We are ready to go outside, Houston," I would have said, "Over my dead body! Are you going outside? Have something happen with the door?"
 
 [01:45:04] Art Bell:  
-My recollection is when they got back down on the ground, they found a screw or something that was lodged in the mechanism that wouldn't allow them to open the door.
+Well, my recollection is when they got back down on the ground, they found a screw or something that was lodged in the mechanism that wouldn't allow them to open the door.
 
 [01:45:12] Richard C. Hoagland:  
-Aren't really?
+Art, really?
 
 [01:45:14] Art Bell:  
-I'm just repeating what they
+I'm just repeating what they said.
 
 [01:45:16] Richard C. Hoagland:  
-Said. No, exactly. You're repeating what they said.
+No, exactly. You're repeating what they said.
 
 [01:45:18] Art Bell:  
 Yeah.
@@ -1033,29 +1009,29 @@ Absolutely not.
 [01:45:22] Richard C. Hoagland:  
 Do you know if anybody actually saw a screw?
 
+[01:45:24] Art Bell:  
+I don't know.
+
 [01:45:25] Richard C. Hoagland:  
-I don't know. Do you know of any engineering group that went and did a failure analysis on the actual hardware as opposed to simulations? Which, by the way, NASA, the honest side of NASA during this incident, went around the clock trying to duplicate the failure
+Do you know of any engineering group that went and did a failure analysis on the actual hardware as opposed to simulations? Which, by the way, NASA, the honest side of NASA during this incident, went around the clock trying to duplicate the failure
 
 [01:45:42] Art Bell:  
 And couldn't.
 
 [01:45:43] Richard C. Hoagland:  
-And they couldn't. this is why I am extraordinarily skeptical. So you
+And they couldn't. This is why I am extraordinarily skeptical.
 
 [01:45:49] Art Bell:  
-Think they were ordered not to go
+So you think they were ordered not to go out?
 
 [01:45:52] Richard C. Hoagland:  
-Out? Absolutely, and they had to come up with a cover
-
-[01:45:53] Art Bell:  
-Story.
+Absolutely, and they had to come up with a cover story.
 
 [01:45:55] Richard C. Hoagland:  
 And when I present this video to appropriate people in the media who I know quite well,
 
 [01:46:00] Art Bell:  
-When will that occur? By the way,
+When will that occur, by the way?
 
 [01:46:02] Richard C. Hoagland:  
 When we're ready.
@@ -1064,10 +1040,10 @@ When we're ready.
 Well,
 
 [01:46:03] Richard C. Hoagland:  
-I want this analysis done by people whose integrity and expertise is impeccable. Because they're the folks that got us to and from the moon. Okay, this is
+I want this analysis done by people whose integrity and expertise is impeccable. Because they're the folks that got us to and from the moon.
 
 [01:46:12] Art Bell:  
-Very important, though. Guess for me at a timeline.
+Okay, this is very important, though. Guess for me at a timeline.
 
 [01:46:15] Richard C. Hoagland:  
 We're talking days.
@@ -1091,7 +1067,7 @@ All right. All right. We're not going to get to this yet, but before the top of 
 I've been killing myself to prepare it for tonight.
 
 [01:47:38] Art Bell:  
-I know, and and so it is there now. Everybody, you can take a look. Richard, as you know, I want to know if this is tied in, and I guess you're the only person I know to ask. Really, I've authored a book. You know about it's called The Quickening.
+I know, and so it is there now. Everybody, you can take a look. Richard, as you know, I want to know if this is tied in, and I guess you're the only person I know to ask. Really, I've authored a book. You know about it. It's called The Quickening.
 
 [01:47:54] Richard C. Hoagland:  
 I heard something about it.
@@ -1109,16 +1085,16 @@ Exactly. It
 It it fourth edition. Okay, we even have an eight hundred number.
 
 [01:48:08] Art Bell:  
-We'll get so it's rumored. We'll get it on. Richard, it documents a lot of crap that's going wrong on Earth right now, socially, in the economy, with the weather, with Earth changes, with every single aspect of human endeavor. It documents things going south at a fast rate and an ever increasing rate. And I've got a feeling that what this human race is headed toward, in what I call the quickening, ties in in some way with with what's beginning to go on at a faster and faster rate that you've been talking about tonight, it all ties in somehow. Now I'm just a talk show host, and I documented what's going on. I think quite well in that book, but I would like to know if you think it ties in to this headlong race. We're headed toward an event, Richard,
+We'll get so it's rumored. We'll get it on. Richard, it documents a lot of crap that's going wrong on Earth right now, socially, in the economy, with the weather, with Earth changes, with every single aspect of human endeavor. It documents things going south at a fast rate and an ever increasing rate. And I've got a feeling that what this human race is headed toward, in what I call the quickening, ties in in some way with with what's beginning to go on at a faster and faster rate that you've been talking about tonight, it all ties in somehow. Now I'm just a talk show host, and I documented what's going on. I think quite well in that book, but I would like to know if you think it ties in to this headlong race. We're headed toward an event, Richard, of some sort.
 
 [01:49:07] Richard C. Hoagland:  
-Of some sort. Well, you want the long or the short answer? and for me, that's
+Well, you want the long or the short answer? And for me, that's something.
 
 [01:49:12] Art Bell:  
-Something. I know well. I know you well enough to ask for the short answer. yes,
+I know well. I know you well enough to ask for the short answer.
 
 [01:49:19] Richard C. Hoagland:  
-Unequivocally. Look, I've been talking about a changing physics. We have proposed, based on this 15 years of trying to figure this out, we are all immersed. Reality is modulated by a background physics which is variable. I give you one very critical example. I have had a researcher in the field for the last couple of weeks trying to get to the bottom of a very interesting mystery, which is why twenty some years ago, when we established the atomic clock in Boulder at the National Bureau of Standards,
+Yes, unequivocally. Look, I've been talking about a changing physics. We have proposed, based on this 15 years of trying to figure this out, we are all immersed. Reality is modulated by a background physics which is variable. I give you one very critical example. I have had a researcher in the field for the last couple of weeks trying to get to the bottom of a very interesting mystery, which is why twenty some years ago, when we established the atomic clock in Boulder at the National Bureau of Standards,
 
 [01:49:58] Art Bell:  
 Right?
@@ -1130,19 +1106,13 @@ Why in the last twenty four years have we had to add twenty leap seconds to the 
 And the answer is
 
 [01:50:14] Richard C. Hoagland:  
-Something's changing, and when you try to get a serious, straight answer from the physicists and the geologists and the geophysicists, nobody involved with this will give you a straight answer. And it is mind-boggling to imagine that the Earth has slowed down by 20 seconds in the last 24 years, given that measured rates of slowdown or despinning of the Earth are usually measured in milliseconds over thousands of years. On the other hand, it is equally insane to believe that these incredibly precise atomic clocks, which now are the basis system and military aids, and the search crews looking for the A ten, and the positioning and guidance of the ICBMs, and you know boaters and hikers and skiers and I mean our entire infrastructure depends on constant atomic time to within seconds in thousands of years. It's insane to believe that those clocks are all going crazy and have to be readjusted every year. We're going to add in the leap second on June thirtieth of this year, a few weeks from now. So what's the answer? The answer is the physics is changing, and none of the folks in the know have the guts to simply level with all the rest of us because this changing physics in their mind presages, can use a belism, some event.
+Something's changing, and when you try to get a serious, straight answer from the physicists and the geologists and the geophysicists, nobody involved with this will give you a straight answer. And it is mind-boggling to imagine that the Earth has slowed down by 20 seconds in the last 24 years, given that measured rates of slowdown or despinning of the Earth are usually measured in milliseconds over thousands of years. On the other hand, it is equally insane to believe that these incredibly precise atomic clocks, which now are the basis system and military aids, and the search crews looking for the A ten, and the positioning and guidance of the ICBMs, and you know boaters and hikers and skiers and I mean our entire infrastructure depends on constant atomic time to within seconds in thousands of years. It's insane to believe that those clocks are all going crazy and have to be readjusted every year. We're going to add in the leap second on June thirtieth of this year, a few weeks from now. So what's the answer? The answer is the physics is changing, and none of the folks in the know have the guts to simply level with all the rest of us because this changing physics in their mind presages, if I can use a Bellism, some event.
 
 [01:51:49] Richard C. Hoagland:  
 Now, actually, Art, it's not an event; it's a series of events.
 
 [01:51:52] Art Bell:  
-That may
-
-[01:51:53] Richard C. Hoagland:  
-Well
-
-[01:51:53] Art Bell:  
-Be.
+That may well be.
 
 [01:51:53] Richard C. Hoagland:  
 It is a. If you would draw this on graph paper,
@@ -1151,16 +1121,16 @@ It is a. If you would draw this on graph paper,
 I'm not a prophet. I don't know. I don't come to conclusions about what it's going to be. I don't know, Richard.
 
 [01:52:01] Richard C. Hoagland:  
-The physics is changing. I keep terming it a rise in the physics. Why do I call it a rise? Because, for one thing, things are happening at a faster and faster pace. That's a
+The physics is changing. I keep terming it a rise in the physics. Why do I call it a rise? Because, for one thing, things are happening at a faster and faster pace.
 
 [01:52:13] Art Bell:  
-Fact.
+That's a fact.
 
 [01:52:13] Richard C. Hoagland:  
-That's the quickening you talk about. You
+That's the quickening you talk about.
 
 [01:52:15] Art Bell:  
-Bet.
+You bet.
 
 [01:52:15] Richard C. Hoagland:  
 For another thing, things are becoming more polarized. The good are getting better, and the bad are getting worse. You have huge mass, you know, conflagrations. You have inordinate examples of human inhumanity to other humans. I'm thinking of Rwanda and things like that.
@@ -1175,13 +1145,13 @@ Irrelevant.
 That's right.
 
 [01:52:48] Richard C. Hoagland:  
-And only CNN and C-SPAN seem to care anymore. The American people are light years beyond it. They don't give a damn where you know what's his name borrowed his money from. Yeah,
+And only CNN and C-SPAN seem to care anymore. The American people are light years beyond it. They don't give a damn where you know what's his name borrowed his money from.
 
 [01:52:57] Art Bell:  
-You're
+Yeah, you're exactly right.
 
 [01:52:58] Richard C. Hoagland:  
-Exactly right. He's not going to pay it back anyway. So the things are going to happen. So who cares? It's interesting that they put off the payback till after 2005. That's another whole show, all right. Where what they think is going to happen and when, all right. Did you notice a few months ago that we were absolutely on both sides, deadlocked over getting a balanced budget, and it had to be in seven years.
+He's not going to pay it back anyway. So the things are going to happen. So who cares? It's interesting that they put off the payback till after 2005. That's another whole show, all right. Where what they think is going to happen and when, all right. Did you notice a few months ago that we were absolutely on both sides, deadlocked over getting a balanced budget, and it had to be in seven years.
 
 [01:53:23] Art Bell:  
 Yes.
@@ -1193,30 +1163,24 @@ How many times has seven years come up? Seven years, seven years, seven years. W
 All right, Richard.
 
 [01:53:32] Richard C. Hoagland:  
-Somebody thinks something's going
-
-[01:53:33] Art Bell:  
-To
-
-[01:53:33] Richard C. Hoagland:  
-Happen.
+Somebody thinks something's going to happen.
 
 [01:53:34] Art Bell:  
-Okay, hold tight. We'll pick this up after the top of the hour. All right. Let me quickly mention, and then we will hear from Richard after the top of the hour about his book. I do have a book. It's called The Quickening, and the the first edition is nearly sold out. If you order now, you will get an autographed first edition copy. Within the next few days, it's going to be sold out. I've never seen. I guess publisher said it. He's never seen anything like it in his whole life. So if you want an autographed copy of the quickening, call 1-800-864-7991. That's 1-800-864-7991.
+Okay, hold tight. We'll pick this up after the top of the hour. All right. Let me quickly mention, and then we will hear from Richard after the top of the hour about his book. I do have a book. It's called The Quickening, and the first edition is nearly sold out. If you order now, you will get an autographed first edition copy. Within the next few days, it's going to be sold out. I've never seen. I guess my publisher said it. He's never seen anything like it in his whole life. So if you want an autographed copy of The Quickening, call 1-800-864-7991. That's 1-800-864-7991.
 
-[01:54:22] Unknown Speaker 17:  
-Right now. We'll be right
+[01:54:22] Art Bell:  
+Right now. We'll be right back.
 
 [01:54:49] Ross Mitchell:  
-Of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio
+Call Art Bell toll free. West of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [01:55:11] Art Bell:  
-Network. It is good morning. My guest is Richard C. Hoagland, Angstrom Science Award winner, one-time advisor to NASA and Walter Cronkite, and much more. What'll I have to do? If you're over five two two eight eight six three, the C. Crane Company. Now, back to Richard C. Hoagland. And Richard, I want to give you an opportunity before we proceed. You indeed have your own book. In fact, you have. How many publications
+It is. Good morning. My guest is Richard C. Hoagland, Angstrom Science Award winner, one-time advisor to NASA and Walter Cronkite, and much more. What'll I have to do? If you're over five two two eight eight six three, the C. Crane Company. Now, back to Richard C. Hoagland. And Richard, I want to give you an opportunity before we proceed. You indeed have your own book. In fact, you have. How many publications do you have, Richard?
 
 [01:55:44] Richard C. Hoagland:  
-Do you have, Richard? I've lost track. We have been publishing on this for the last fifteen years, and it includes, you know, the books and the monographs and the various videos at NASA and the UN and Ohio State and other places. And we've assembled them all in our own website ship stores,
+I've lost track. We have been publishing on this for the last fifteen years, and it includes, you know, the books and the monographs and the various videos at NASA and the UN and Ohio State and other places. And we've assembled them all in our own website ship stores,
 
-[01:56:03] Unknown Speaker 7:  
+[01:56:03] Art Bell:  
 Sure,
 
 [01:56:04] Richard C. Hoagland:  
@@ -1226,25 +1190,25 @@ Which can be reached now through your website. If people go to the top of your w
 Just click on it.
 
 [01:56:13] Richard C. Hoagland:  
-Click on that, and it takes you directly the good stuff. Yep. From which you can go back to our homepage and start reading this interesting stuff on Hail Bop that we're going to talk about in the next few minutes. Right. The way we support this investigation is via this material. We are not supported by government grants. We do have some private donors who are providing us some very important assistance in doing several research projects. Computer time, for instance, to analyze leaked videos of spacecraft zipping around the shuttle.
+Click on that, and it takes you directly to the good stuff. Yep. From which you can go back to our homepage and start reading this interesting stuff on Hale-Bopp that we're going to talk about in the next few minutes. Right. The way we support this investigation is via this material. We are not supported by government grants. We do have some private donors who are providing us some very important assistance in doing several research projects. Computer time, for instance, to analyze leaked videos of spacecraft zipping around the shuttle.
 
 [01:56:46] Art Bell:  
 Sure.
 
 [01:56:47] Richard C. Hoagland:  
-Is not cheap. And to produce high quality video product from that to provide the information to people out of the hinterlands all across the country tonight. That's not
+Is not cheap. And to produce high quality video product from that to provide the information to people out of the hinterlands all across the country tonight. That's not cheap.
 
 [01:56:58] Art Bell:  
-Cheap. Yeah, it all costs money.
+Yeah, it all costs money.
 
 [01:57:00] Richard C. Hoagland:  
-Defray this and to keep this investigation going in the in the face of some significant political opposition, and we won't mention that any further, but it's obvious that somebody doesn't want people to know this stuff. Requires an independent source of funds. Well, the simplest and most direct way of doing that is to basically let people pay the freight. If you think this is valuable, you know, buy a book, buy a video, make a gift to somebody, and let them in on what's going on. All right,
+So to defray this and to keep this investigation going in the face of some significant political opposition, and we won't mention that any further, but it's obvious that somebody doesn't want people to know this stuff. Requires an independent source of funds. Well, the simplest and most direct way of doing that is to basically let people pay the freight. If you think this is valuable, you know, buy a book, buy a video, make a gift to somebody, and let them in on what's going on. All right,
 
 [01:57:27] Art Bell:  
 Let's.
 
 [01:57:28] Richard C. Hoagland:  
-Don't think it's valuable. You won't support it. All right, let's. Simple,
+If you don't think it's valuable, you won't support it. All right, let's. Simple,
 
 [01:57:30] Art Bell:  
 Richard. Let's try this approach. If you're new to Richard C. Hoagland and all that's being said tonight, and you were to try to recommend a good starting point for somebody to order one of your books or tapes, what would you recommend they order?
@@ -1252,95 +1216,95 @@ Richard. Let's try this approach. If you're new to Richard C. Hoagland and all t
 [01:57:45] Richard C. Hoagland:  
 If you want to go historically and chronologically, I would order the temperature. I started in nineteen. When did I start? Nineteen eighty-three, which has now gone through four editions. We recently revised it just at the end of last year, January, and it's now in its fourth edition.
 
-[01:58:03] Unknown Speaker 7:  
+[01:58:03] Unknown Speaker 6:  
 Okay.
 
 [01:58:04] Richard C. Hoagland:  
 It's available through 1-800-864-7991. That is a very familiar number. Doesn't that have a familiar ring to it? 1-800-864-7991. Hundreds
 
 [01:58:18] Art Bell:  
-Materials. Probably not. Well, it's a nice idea. Why don't we
+Materials. Probably not. Well, it's a nice idea.
 
 [01:58:23] Richard C. Hoagland:  
-Say to Warner, you know, think about it. All right. Apparently, we're in the catalog, and I haven't seen haven't seen the catalog yet, but I understand that they've done a neat job. Anyway, if you really want to get a feel for how this all started and why, you know, a former Cronkite science advisor and Angstrom medal winner and all that, got into airy fairy extraterrestrial ruins. This gives you the blow-by-blow. The if you don't have a lot of time to read, and as an author, you'll make me cry if I hear you don't. But if you don't have a lot of time to read, then I would recommend that if you're brand new to this, you get one of the videos. I was invited to NASA five times over the last several years in the front door, briefed thousands of the rank and file of engineers. You'd think they would have gotten wise to us after the first couple of times, but they kept inviting us back. Isn't
+Why don't we say to Warner, you know, think about it. All right. Apparently, we're in the catalog, and I haven't seen the catalog yet, but I understand that they've done a neat job. Anyway, if you really want to get a feel for how this all started and why, you know, a former Cronkite science advisor and Angstrom medal winner and all that, got into airy fairy extraterrestrial ruins. This gives you the blow-by-blow. The if you don't have a lot of time to read, and as an author, you'll make me cry if I hear you don't. But if you don't have a lot of time to read, then I would recommend that if you're brand new to this, you get one of the videos. I was invited to NASA five times over the last several years in the front door, briefed thousands of the rank and file of engineers. You'd think they would have gotten wise to us after the first couple of times, but they kept inviting us back. Isn't that interesting?
 
 [01:59:17] Art Bell:  
-That
-
-[01:59:17] Richard C. Hoagland:  
-Interesting? It
-
-[01:59:17] Art Bell:  
-Is,
+It is, yes.
 
 [01:59:19] Richard C. Hoagland:  
-Yes. So we put one of these on video. The first major briefing where the head of the Lewis Research Center literally told the assembled audience, which was about a thousand engineers and scientists in the auditorium there in Cleveland, as well as four thousand around the rest of the center watching on closed circuit television, all of whom were given an official government ID account number so they could charge their time watching my briefing to their official account. Isn't this rather extraordinary? That is, yes. Very, very. Anyway, we we they tape the whole thing.
+So we put one of these on video. The first major briefing where the head of the Lewis Research Center literally told the assembled audience, which was about a thousand engineers and scientists in the auditorium there in Cleveland, as well as four thousand around the rest of the center watching on closed circuit television, all of whom were given an official government ID account number so they could charge their time watching my briefing to their official account. Isn't this rather extraordinary? That is, yes. Very, very. Anyway, we we they tape the whole thing.
 
 [01:59:55] Art Bell:  
 All right, so they
 
 [01:59:55] Richard C. Hoagland:  
-And they provided us the tape, and we made that tape now available, and it's called the the NASA briefing-that's tape number one. Then we went on to the UN through Susan's efforts back in ' 92. That is really an overview, not only of the Mars material but also of the physics. You'll hear me mention 19.5 an awful lot on Art Bell's show. That's because it turns out that the ruins at Sedonia on Mars and on the Moon have been encoded with a particular recurring, repeating, redundant geometry. Was that redundant enough? And that geometry is in turn the code key to a new/slash very old physics. It turns out a physics which not only allows us to predict the quickening, the rise in physics, the changes in weather, the geology, the you know bursts coming from the sun, all those interesting things, but also to basically lim out the motive power to allow spaceships like we're seeing in this STS eighty video, which is not yet available, but will be. We'll join the pack pretty soon to be expli explained. It's getting late.
+And they provided us the tape, and we made that tape now available, and it's called the NASA Cydonia Briefings. That's tape number one. Then we went on to the UN through Susan's efforts back in '92. That is really an overview, not only of the Mars material but also of the physics. You'll hear me mention 19.5 an awful lot on Art Bell's show. That's because it turns out that the ruins at Cydonia on Mars and on the Moon have been encoded with a particular recurring, repeating, redundant geometry. Was that redundant enough? And that geometry is in turn the code key to a new/slash very old physics. It turns out a physics which not only allows us to predict the quickening, the rise in physics, the changes in weather, the geology, the you know bursts coming from the sun, all those interesting things, but also to basically lim out the motive power to allow spaceships like we're seeing in this STS-80 video, which is not yet available, but will be. We'll join the pack pretty soon to be explained. It's getting late.
 
 [02:01:13] Art Bell:  
 Yeah, it is.
 
-[02:01:15] Richard C. Hoagland:  
-All right. So all of that 1-800-864-7991. Then of course there are the monographs. There's the work on Clementine we've been doing on the moon, which is now analyzing you know the Apollo imagery, the Lunar Orbiter imagery, the Clementine data, then there is the paper itself that is getting a lot of press this week. That Ted Koppel very gently and graciously acknowledged.
+[02:01:15] Art Bell:  
+All right. So all of that.
+
+[02:01:16] Richard C. Hoagland:  
+1-800-864-7991. Then of course there are the monographs. There's the work on Clementine we've been doing on the moon, which is now analyzing you know the Apollo imagery, the Lunar Orbiter imagery, the Clementine data, then there is the paper itself that is getting a lot of press this week. That Ted Koppel very gently and graciously acknowledged.
 
 [02:01:38] Art Bell:  
 Yes.
 
 [02:01:39] Richard C. Hoagland:  
-And Terence Dickinson and Arthur Clarke and Bob Jastrow and many others that I wrote almost 20 years ago. We have resurrected it from the stacks of Star and Sky. Ah, may she rest in peace. We put it together. We provided to you in hard copy. I will even sign it if you want. All you have to do is call 1-800-864-7991, or log on to our website enterprisemission dot com or Art Bell's website, and you'll see the Enterprise logo at the top. Follow the little arrows, and it will take you to Ships Stores.
+And Terence Dickinson and Arthur Clarke and Bob Jastrow and many others that I wrote almost 20 years ago. We have resurrected it from the stacks of Star and Sky. Ah, may she rest in peace. We put it together. We provide it to you in hard copy. I will even sign it if you want. All you have to do is call 1-800-864-7991, or log on to our website enterprisemission.com or Art Bell's website, and you'll see the Enterprise logo at the top. Follow the little arrows, and it will take you to Ship's Stores.
 
 [02:02:13] Art Bell:  
-All right, Richard, want a couple of real quick things, then we'll go on to help Bob. And it is this: last night on the program, I had an array of people. One of them was Peter Davenport from the UFO Reporting Center
+All right, Richard, want a couple of real quick things, then we'll go on to Hale-Bopp. And it is this: last night on the program, I had an array of people. One of them was Peter Davenport from the UFO Reporting Center in Seattle.
 
 [02:02:29] Richard C. Hoagland:  
-In Seattle. Know Peter quite well.
+Know Peter quite well.
 
 [02:02:32] Art Bell:  
-He had some Goz Nine satellite photographs that appeared to show an anomaly both in infrared and analog.
+He had some GOES-9 satellite photographs that appeared to show an anomaly both in infrared and analog.
 
 [02:02:40] Richard C. Hoagland:  
-These were sensors on the same spacecraft, right? Yeah, that's right. Two different sensors.
+These were sensors on the same spacecraft, right?
+
+[02:02:42] Art Bell:  
+Yeah, that's right.
+
+[02:02:42] Richard C. Hoagland:  
+Two different sensors.
 
 [02:02:44] Art Bell:  
 Actually, five sensors, including radar and some others. I'm not. I really don't know, but a total of five sensors that saw this thing. Peter talked to the government employee who had received the images. He specifically asked him if it was an artifact, could be an artifact, you know, some sort of packet drop or something that would create an artifact. A glitch. That employee very strongly suggested no, but now I've received this. We have received some technical information that explains how an anomaly such as this can appear in both visible and infrared. At this point, we believe the likely explanation is a data drop caused by missing header or trailer information in multiple data blocks on a single scan line from the imager instrument. Now, earlier when I talked to Peter, he had again spoken to this government employee who was standing by his guns. So we have conflicting information, as we usually do, about whether we've really got something here anomalous or whether we've got a simple information drop. I don't know which it is, but it sure is interesting.
 
 [02:03:55] Richard C. Hoagland:  
-But keep in mind, we're at
-
-[02:03:59] Art Bell:  
-DEFCON four. Well,
+But keep in mind, we're at DEFCON four.
 
 [02:04:00] Richard C. Hoagland:  
-Why is Cheyenne Mountain on alert, and why did the alert coincide with the appearance of this anomalous object on synchronous satellite data over the Pacific, just off San Francisco?
+Well, why is Cheyenne Mountain on alert, and why did the alert coincide with the appearance of this anomalous object on synchronous satellite data over the Pacific, just off San Francisco?
 
 [02:04:14] Art Bell:  
 I don't know. Oh, do you know for certain that we're at DEFCON four, or is there a lesser security lockdown procedure for Cheyenne?
 
 [02:04:23] Richard C. Hoagland:  
-I had a fax tonight claiming we were at DEFCON four. We have tried to actually ascertain the level of the alert, and sources at CNN cannot get that information. All they're saying is, no visitors are being allowed. They've got concrete barriers up. They're not allowing vehicular traffic in. In essence, they've got a good excuse to seal the mountain down. Now, the only reason you seal a nuclear hardened facility because, as we said at the top of the show hours ago, a terrorist threat is not credible against a place like Cheyenne
+I had a fax tonight claiming we were at DEFCON four. We have tried to actually ascertain the level of the alert, and sources at CNN cannot get that information. All they're saying is, no visitors are being allowed. They've got concrete barriers up. They're not allowing vehicular traffic in. In essence, they've got a good excuse to seal the mountain down. Now, the only reason you seal a nuclear hardened facility because, as we said at the top of the show hours ago, a terrorist threat is not credible against a place like Cheyenne Mountain.
 
 [02:04:55] Art Bell:  
-Mountain. Yeah.
+Yeah.
 
 [02:04:56] Richard C. Hoagland:  
 Although there are some facilities aren't that are outside, not protected. I find that rather remarkable.
 
 [02:05:03] Art Bell:  
-What the general interviewed said, the specific target was Cheyenne
+What the general interviewed said, the specific target was Cheyenne Mountain.
 
 [02:05:08] Richard C. Hoagland:  
-Mountain.
+Itself.
 
 [02:05:09] Art Bell:  
-Itself. Itself.
+Itself.
 
 [02:05:10] Richard C. Hoagland:  
-Well, this sounds again, as I said a while ago, like a good excuse to keep people out because there's something going on on the screens you don't want unwanted eyes to see. Now, if there is something hanging in orbit, see again. If we didn't have this STS 80 video, I would be looking at this very differently, and I would not be discussing this as forthrightly and as candidly as I am able to this morning. But we got the goods. We have waited all these years for when someone would give us the goods. Now, you literally can almost see them waving when you zoom in on something out the shuttle, and it blinks back at you, changes frequency, and it's not. By the way, and we've eliminated this as a trivial explanation. When zoom in and out on a scanning TV system, you can get what's called a maré effect. It's like a beat frequency phenomenon because the scan is one rhythmic process taking place, and the tumbling or the blinking is another. So you put the two together. It's the reason, for instance, that wagon wheels on old westerns would go backward on the stagecoaches because of the stroboscopic effect between the shutter and the wheel turning.
+Well, this sounds again, as I said a while ago, like a good excuse to keep people out because there's something going on on the screens you don't want unwanted eyes to see. Now, if there is something hanging in orbit, see again. If we didn't have this STS-80 video, I would be looking at this very differently, and I would not be discussing this as forthrightly and as candidly as I am able to this morning. But we got the goods. We have waited all these years for when someone would give us the goods. Now, you literally can almost see them waving when you zoom in on something out the shuttle, and it blinks back at you, changes frequency, and it's not. By the way, and we've eliminated this as a trivial explanation. When zoom in and out on a scanning TV system, you can get what's called a maré effect. It's like a beat frequency phenomenon because the scan is one rhythmic process taking place, and the tumbling or the blinking is another. So you put the two together. It's the reason, for instance, that wagon wheels on old westerns would go backward on the stagecoaches because of the stroboscopic effect between the shutter and the wheel turning.
 
 [02:06:31] Art Bell:  
 Yes.
@@ -1361,67 +1325,55 @@ All right.
 When there's no relative motion of the camera and the the phosphor relative to the object out in front.
 
 [02:06:56] Art Bell:  
-No, I
+No, I understand the reasoning.
 
 [02:06:58] Richard C. Hoagland:  
-Understand the reasoning. Well, I want the audience who's not seen this to get very clearly in mind that when they see this video, which will be provided through Enterprise shortly in the next hopefully you know couple three weeks or maybe two weeks at the outside studio time we have to book and all that. Sure. they're going to be boggled. And if that is only a precursor, remember that was shot back in December.
+Well, I want the audience who's not seen this to get very clearly in mind that when they see this video, which will be provided through Enterprise shortly in the next hopefully you know couple three weeks or maybe two weeks at the outside studio time we have to book and all that. Sure. They're going to be boggled. And if that is only a precursor, remember that was shot back in December.
 
-[02:07:21] Art Bell:  
-Who
+[02:07:21] Richard C. Hoagland:  
+Who knows what's going on upstairs? Who knows why the shuttle that went up on a 16-day mission a few days ago suddenly came down? I mean, we discussed at that time that maybe there were other reasons than broken fuel cells, and I still think that it was rather interesting that they came down so quickly, but not as quickly as one would imagine in terms of an emergency. They came down within four days when the solar flare that was predicted was going to hit.
 
-[02:07:22] Richard C. Hoagland:  
-Knows what's going on upstairs? Who knows why the shuttle that went up on a 16-day mission a few days ago suddenly came down. I mean, we discussed at that time that maybe there were other reasons than broken fuel cells, and I still think that it was rather interesting that they came down so quickly, but not as quickly as one would imagine in terms of an emergency. They came down within four days when the solar flare that was predicted was
-
-[02:07:53] Unknown Speaker 18:  
-Going to hit. Okay. All right.
+[02:07:53] Unknown Speaker 7:  
+Okay.
 
 [02:07:54] Art Bell:  
-One quick backtrack, and then away we go on the comet because we've got to get to that. But I think this is worth reading. It's from Sherri in Hollywood, California. Dear Art, I think Mr. Hoagland just might be right about the Heaven's Gate event, and if so, one might look for the same secret society to be behind the Courtney Brown fake photo. It certainly makes more sense to think that Courtney was acting out of fear than out of some strange ethical sense when he refused to reveal the source of the photograph. Does that make any sense?
+All right. One quick backtrack, and then away we go on the comet because we've got to get to that. But I think this is worth reading. It's from Sherri in Hollywood, California. Dear Art, I think Mr. Hoagland just might be right about the Heaven's Gate event, and if so, one might look for the same secret society to be behind the Courtney Brown fake photo. It certainly makes more sense to think that Courtney was acting out of fear than out of some strange ethical sense when he refused to reveal the source of the photograph. Does that make any sense?
 
 [02:08:32] Richard C. Hoagland:  
-Well, keeping in mind that I was not involved in the whole companion thing. In fact, I tried gently to bring Tom Van Planderen on. Right, great
+Well, keeping in mind that I was not involved in the whole companion thing. In fact, I tried gently to bring Tom Van Flandern on. Right, great segue.
 
-[02:08:39] Art Bell:  
-Segue.
-
-[02:08:40] Unknown Speaker 3:  
+[02:08:40] Art Bell:  
 Right.
 
 [02:08:40] Richard C. Hoagland:  
-Well, to basically look at another set of reasons why this comet was extraordinary, having nothing to do with potential spaceships. Yeah, I know. That notwithstanding, if if we are in a war, and I don't use that term literally, I'm using it metaphorically and psychologically, a war for the hearts and minds and souls of people.
+Well, to basically look at another set of reasons why this comet was extraordinary, having nothing to do with potential spaceships. Yeah, I know. That notwithstanding, if we are in a war, and I don't use that term literally, I'm using it metaphorically and psychologically, a war for the hearts and minds and souls of people.
 
 [02:09:04] Art Bell:  
 Yes.
 
 [02:09:04] Richard C. Hoagland:  
-About reality. What's at stake is reality. Sure. All right. Then, you know that old saw: "All's fair in love and war." There are casualties in war. If if one side believes it has absolute truth, and it's absolutely the guardian of that truth, and it will do anything because it's heaven sent mandate to keep the truth on track, then what are a few casualties here and there along the way? In other words, we have ample human experience that when the stakes are high enough, casualties are acknowledged as being acceptable and inevitable. and inevitable. So, in other words,
+About reality. What's at stake is reality. Sure. All right. Then, you know that old saw: "All's fair in love and war." There are casualties in war. If if one side believes it has absolute truth, and it's absolutely the guardian of that truth, and it will do anything because it's heaven sent mandate to keep the truth on track, then what are a few casualties here and there along the way? In other words, we have ample human experience that when the stakes are high enough, casualties are acknowledged as being acceptable and inevitable.
 
 [02:09:49] Art Bell:  
-You agree it might be some, some, maybe expendable.
+So, in other words, you agree it might be some, some, maybe expendable.
 
 [02:09:54] Richard C. Hoagland:  
-And again, this is a hypothesis, and I'm raising it because there could be people out there in your very vast and quite alert audience that may have information that they themselves don't realize they have, because it's almost like unless someone enunciates it, and I've been listening and listening and listening, and people have come close, but no one has hit it on the head. So tonight, as we were discussing this, I said to myself, " Well, Hoagland, do you want to go out on one more limb? That cracking sound you hear behind you." And then I said, " What the hell? I have determined, and I said on your show before, I'm going to tell the truth wherever it leads, and the only way I can keep confidence with you know this constituency, with people who are following what we're finding out, is to tell them what we know just about when we know it. Now there are certain times when we know a little more than I can talk about, and I'm protecting sources like tonight, the analysis of this tape. Right. But by and large, when I have verifiable, demonstrable evidence, I will go out on the limb, and the and the old Navy thing was a clear example where we took a leap into the unknown, and marvelous things came came back. Which by the way reminds me, I want to close one loop. One of the things reported were some people found scrawled in the cement, scratched in the cement of the sidewalk, or on the store, or in the form of neon projections. There was a common symbol outside of certain old Navy stores, almost like an identification. This is the place. What I need is for people to either fax me, or better yet, take photographs of these symbols. I'm not going to tell you what the symbol was because I want independent confirmation, and I want to leave the witnesses. All right.
+And again, this is a hypothesis, and I'm raising it because there could be people out there in your very vast and quite alert audience that may have information that they themselves don't realize they have, because it's almost like unless someone enunciates it, and I've been listening and listening and listening, and people have come close, but no one has hit it on the head. So tonight, as we were discussing this, I said to myself, " Well, Hoagland, do you want to go out on one more limb? That cracking sound you hear behind you." And then I said, " What the hell? I have determined, and I said on your show before, I'm going to tell the truth wherever it leads, and the only way I can keep confidence with you know this constituency, with people who are following what we're finding out, is to tell them what we know just about when we know it. Now there are certain times when we know a little more than I can talk about, and I'm protecting sources like tonight, the analysis of this tape. Right. But by and large, when I have verifiable, demonstrable evidence, I will go out on the limb, and the Old Navy thing was a clear example where we took a leap into the unknown, and marvelous things came back. Which by the way reminds me, I want to close one loop. One of the things reported were some people found scrawled in the cement, scratched in the cement of the sidewalk, or on the store, or in the form of neon projections. There was a common symbol outside of certain Old Navy stores, almost like an identification. This is the place. What I need is for people to either fax me, or better yet, take photographs of these symbols. I'm not going to tell you what the symbol was because I want independent confirmation, and I want to leave the witnesses. All right.
 
 [02:11:45] Art Bell:  
 Right.
 
 [02:11:45] Richard C. Hoagland:  
-I want you to send the photographs to 122 Dodd, to the Enterprise Mission. Look up our website. Go into Art's website. It's 122 Dodd, Weehawken, New Jersey, 07087, or fax me at 201 two seven one one seven zero three, and as many people who can provide me independent confirmation that these symbols in fact identify the interesting old navy stores from just the run of the mill old navy stores, the better.
+I want you to send the photographs to 122 Dodd, to the Enterprise Mission. Look up our website. Go into Art's website. It's 122 Dodd, Weehawken, New Jersey, 07087, or fax me at 201 two seven one one seven zero three, and as many people who can provide me independent confirmation that these symbols in fact identify the interesting Old Navy stores from just the run of the mill Old Navy stores, the better.
 
 [02:12:22] Art Bell:  
-Ah, all right. Well, we'll see what happens. now, Comet Hale-Bopp. Ah, there has been a great continuing argument about whether we have got a single large snowball, dirty snowball comet. That's what they call it. It's what Alan Hale called it on this program, or whether, as Tom Van suggested, several or even many orbiting objects that make up what we think is one object. Do I have that about right? That's
+Ah, all right. Well, we'll see what happens. Now, Comet Hale-Bopp. Ah, there has been a great continuing argument about whether we have got a single large snowball, dirty snowball comet. That's what they call it. It's what Alan Hale called it on this program, or whether, as Tom Van Flandern suggested, several or even many orbiting objects that make up what we think is one object. Do I have that about right?
 
 [02:12:56] Richard C. Hoagland:  
-Exactly right. Uh huh. And the reason that we care. I mean, if if it was just because we want to know whether it's one object or a set of objects, I would, I'd be getting a lot of sleep right now.
+That's exactly right. Uh huh. And the reason that we care. I mean, if if it was just because we want to know whether it's one object or a set of objects, I would, I'd be getting a lot of sleep right now.
 
 [02:13:08] Art Bell:  
-All right.
-
-[02:13:08] Richard C. Hoagland:  
-Why
-
-[02:13:09] Art Bell:  
-Is it important?
+All right. Why is it important?
 
 [02:13:09] Richard C. Hoagland:  
 Ah, it is critical. It is crucial. It is perhaps the single most important astronomical observation that can be made in our solar system.
@@ -1432,13 +1384,10 @@ All right,
 [02:13:21] Richard C. Hoagland:  
 Because it's the key to our past.
 
-[02:13:22] Unknown Speaker 19:  
-All
+[02:13:22] Art Bell:  
+All right, hold it right there. To get Richard's materials or to get my book, The Quickening, Richard has a whole bunch of materials. Monuments of Mars would be a good place to start. In my book, The Quickening. You can call now. 1-800-864-7991. That's 1-800-864-7991. Hale-Bopp, just ahead.
 
-[02:13:23] Art Bell:  
-Right, hold it right there. To get Richard's materials or to get my book, The Quickening, Richard has has a whole bunch of materials. Monuments of Mars would be a good place to start. In my book, The Quickening. You can call now. 1-800-864-7991. That's 1-800-864-7991. Hail Bob, just ahead.
-
-[02:13:53] Unknown Speaker 7:  
+[02:13:53] Unknown Speaker 6:  
 Parents.
 
 [02:14:15] Ross Mitchell:  
@@ -1454,28 +1403,19 @@ Okay, as I said before the break, because if it's more than one chunk, more than
 Yes,
 
 [02:15:44] Richard C. Hoagland:  
-Then via the calculable properties of a discipline called celestial mechanics, which is the art form of calculating orbits of celestial
-
-[02:15:56] Art Bell:  
-Objects,
-
-[02:15:58] Richard C. Hoagland:  
-Then Flandern has demonstrated compellingly that if it's more than one chunk, that those chunks got together not in a primordial process, but in a catastrophic former planet that blew up in relatively recent solar system history and changed everything. The so-called quickening, the change in physics, the deterioration of the general solar system environment, a lot of other things that are going to happen to this planet that have happened before on a cyclic pattern in terms of what we've been working on. All of this can be traced now to Van Flandern's so-called missing planet and the shrapnel from that gargantuan, humongous, incredible, mind-bending explosion. If you can imagine an entire world, you know, blazing into incandescence, and the pieces, you know, that which is not vaporized, shooting into space in all directions. Most of them to escape forever from the solar system, and a few pieces raining back after millions of years to return as a long long-period comets that we see-you know, I threw a ball into the air; it fell to Earth, I know not where. The things that are coming back, the long-period comets with millions of years periods-if Tom is right-are the returning fragments of a world that was destroyed.
+Then via the calculable properties of a discipline called celestial mechanics, which is the art form of calculating orbits of celestial objects, then Flandern has demonstrated compellingly that if it's more than one chunk, that those chunks got together not in a primordial process, but in a catastrophic former planet that blew up in relatively recent solar system history and changed everything. The so-called quickening, the change in physics, the deterioration of the general solar system environment, a lot of other things that are going to happen to this planet that have happened before on a cyclic pattern in terms of what we've been working on. All of this can be traced now to Van Flandern's so-called missing planet and the shrapnel from that gargantuan, humongous, incredible, mind-bending explosion. If you can imagine an entire world, you know, blazing into incandescence, and the pieces, you know, that which is not vaporized, shooting into space in all directions. Most of them to escape forever from the solar system, and a few pieces raining back after millions of years to return as a long long-period comets that we see-you know, I threw a ball into the air; it fell to Earth, I know not where. The things that are coming back, the long-period comets with millions of years periods-if Tom is right-are the returning fragments of a world that was destroyed.
 
 [02:17:35] Art Bell:  
-What does that mean for
+What does that mean for us?
 
-[02:17:37] Richard C. Hoagland:  
-Us?
-
-[02:17:37] Unknown Speaker 20:  
+[02:17:37] Unknown Speaker 8:  
 Well,
 
 [02:17:37] Art Bell:  
 Today,
 
 [02:17:38] Richard C. Hoagland:  
-In in in in in concrete terms, two things happen because this world was shattered, and I say was because the evidence now is pretty compelling that he's right, that Tom is right. Because this world was shattered, the physics of the solar system took a tragic turn. They took a left-hand turn. We are not living in the appropriate hyper-dimensional environment that we should be living in. Things have gotten weird. I mean, just look at history. You really think same people do this to each other on a developing planet elsewhere than here? We now have a possible reason why life on Earth is basically quite strange, and that's a whole other discussion which I can't get into right now. But we should probably spend some time discussing it some night when we know a little more. All right. The other important thing is you have to ask the question: What would cause a planet to blow up? Well, we had in last 30 years a bunch of guys, generals, you know, who basically crafted a policy called MAD, Mutual Assured Destruction. Right. Where we threatened a counterpart on the other side of the planet, a a people with reasonably high technology and cultural values and history and and all the human qualities that we have. Sure. We threatened them with annihilation, as well as the rest of the world, just by casual, you know, side effect, if they launched a nuclear strike against us.
+In concrete terms, two things happen because this world was shattered, and I say was because the evidence now is pretty compelling that he's right, that Tom is right. Because this world was shattered, the physics of the solar system took a tragic turn. They took a left-hand turn. We are not living in the appropriate hyper-dimensional environment that we should be living in. Things have gotten weird. I mean, just look at history. You really think same people do this to each other on a developing planet elsewhere than here? We now have a possible reason why life on Earth is basically quite strange, and that's a whole other discussion which I can't get into right now. But we should probably spend some time discussing it some night when we know a little more. All right. The other important thing is you have to ask the question: What would cause a planet to blow up? Well, we had in last 30 years a bunch of guys, generals, you know, who basically crafted a policy called MAD, Mutual Assured Destruction. Right. Where we threatened a counterpart on the other side of the planet, a a people with reasonably high technology and cultural values and history and and all the human qualities that we have. Sure. We threatened them with annihilation, as well as the rest of the world, just by casual, you know, side effect, if they launched a nuclear strike against us.
 
 [02:19:23] Art Bell:  
 Right.
@@ -1490,61 +1430,49 @@ Yes.
 Who was a quintessential example of a of a man of a madman out of control, wearing a business suit and smoking cigars, who appeared on a day to day basis to be totally sane, but in fact was totally insane, totally insane.
 
 [02:19:55] Art Bell:  
-Why do you
+Why do you say that?
 
 [02:19:56] Richard C. Hoagland:  
-Say that? Because if you read any of his writings and read what he did and the policies he implemented, he quietly could contemplate the deaths of millions of people just because he wanted to win. He, when the when the Cuban Missile Crisis was, you know, at its height, at its maximum danger.
+Because if you read any of his writings and read what he did and the policies he implemented, he quietly could contemplate the deaths of millions of people just because he wanted to win. He, when the when the Cuban Missile Crisis was, you know, at its height, at its maximum danger.
 
 [02:20:16] Art Bell:  
 Well, there was a time, Richard, in in our history when we thought, or even imagined, that a nuclear war was winnable.
 
 [02:20:23] Richard C. Hoagland:  
-Well, not by anybody who really
+Well, not by anybody who really knew.
 
 [02:20:25] Art Bell:  
-Knew. Well, it became less and less viable as a theory. Remember, Oppenheimer
+Well, it became less and less viable as a theory.
 
 [02:20:34] Richard C. Hoagland:  
-Himself, when he built the damn thing, when he saw it go off, he said, "I have become death, the destroyer of worlds."
+Remember, Oppenheimer himself, when he built the damn thing, when he saw it go off, he said, "I have become death, the destroyer of worlds."
 
 [02:20:40] Art Bell:  
 Yes,
 
 [02:20:41] Richard C. Hoagland:  
-Of course. Imagine the power to destroy a world in the hands of someone like Curtis Lemay. And it's if Tom Van Flandern is pursued to his logical conclusion, then the fact that in the nucleus of Hale Bomb there is not one object tonight spinning, but apparently several objects orbiting each other. We'll get to how we have inferred that in a few minutes. That is telling us that a the comets are in fact the reining back fragments of this former shattered world. I have become death, the destroyer of worlds, and the destruction of that world by the mindset that fueled the Cold War at its height, only with bigger toys and playthings that could destroy whole planets. That has irrevocably changed solar system history for the worse. The last several
+Of course. Imagine the power to destroy a world in the hands of someone like Curtis LeMay. And it's if Tom Van Flandern is pursued to his logical conclusion, then the fact that in the nucleus of Hale Bomb there is not one object tonight spinning, but apparently several objects orbiting each other. We'll get to how we have inferred that in a few minutes. That is telling us that a the comets are in fact the reining back fragments of this former shattered world. I have become death, the destroyer of worlds, and the destruction of that world by the mindset that fueled the Cold War at its height, only with bigger toys and playthings that could destroy whole planets. That has irrevocably changed solar system history for the worse the last several million years.
 
 [02:21:38] Art Bell:  
-Million years. I would like to argue with you a little bit on your statement of insanity of General Lemay. I served under him. You those were different times. I mean, it was his job to consider what would happen or what what might happen if we were attacked and how we would respond. And I, you know, nuclear war, of course, is in itself insane. But I'm not sure General LeMay was actually insane. It was his job to consider the unthinkable.
+I would like to argue with you a little bit on your statement of insanity of General LeMay. I served under him. You those were different times. I mean, it was his job to consider what would happen or what what might happen if we were attacked and how we would respond. And I, you know, nuclear war, of course, is in itself insane. But I'm not sure General LeMay was actually insane. It was his job to consider the unthinkable.
 
 [02:22:07] Richard C. Hoagland:  
-Well, during the Cuban Missile Crisis, and I don't want to get into it, you know, a shouting match over Curtis LeMay. He's gone. But during the the crisis, when Kennedy was trying every way to keep from annihilating all of us, sure, LeMay was pushing the envelope, and he wanted a war with the Russians. He did everything but push the button, and that to me is evidence of of congenital insanity, because Lemay at that time, this was now in 1962.
+Well, during the Cuban Missile Crisis, and I don't want to get into it, you know, a shouting match over Curtis LeMay. He's gone. But during the the crisis, when Kennedy was trying every way to keep from annihilating all of us, sure, LeMay was pushing the envelope, and he wanted a war with the Russians. He did everything but push the button, and that to me is evidence of of congenital insanity, because LeMay at that time, this was now in 1962.
 
 [02:22:41] Richard C. Hoagland:  
-All right. Yes. We knew enough. We had enough tests. Enough islands had been vaporized and blown away. Enough of the in crowd had seen what this technology was doing to the hyperdimensional physics, and that's another long discussion. All right. Remember, it was Curtis Lemay that told Senator Barry Goldwater to take a long walk off a short pier.
+All right. Yes. We knew enough. We had enough tests. Enough islands had been vaporized and blown away. Enough of the in crowd had seen what this technology was doing to the hyperdimensional physics, and that's another long discussion. All right. Remember, it was Curtis LeMay that told Senator Barry Goldwater to take a long walk off a short pier.
 
 [02:23:02] Art Bell:  
 Oh, I know.
 
 [02:23:03] Richard C. Hoagland:  
-When Goldwater tried to find out as a civilian authority,
-
-[02:23:06] Art Bell:  
-Actually, as
-
-[02:23:07] Richard C. Hoagland:  
-Chairman of the committee.
+When Goldwater tried to find out as a civilian authority, actually, as chairman of the committee.
 
 [02:23:09] Art Bell:  
-Yeah, I know. He's that said actually, and that things that couldn't even be repeated on the air. And I've got Goldwater saying that, so I know it's true. Yes,
+Yeah, I know. He's that said actually, and that things that couldn't even be repeated on the air. And I've got Goldwater saying that, so I know it's true.
 
 [02:23:16] Richard C. Hoagland:  
-Well, this man had abrogated himself powers that even presidents are only supposed to hold, and he felt nothing but contempt for the civilian constitutional authority because he felt that generals knew how to fight and win wars better
-
-[02:23:31] Art Bell:  
-Than
-
-[02:23:32] Richard C. Hoagland:  
-Civilians.
+Yes, well, this man had abrogated himself powers that even presidents are only supposed to hold, and he felt nothing but contempt for the civilian constitutional authority because he felt that generals knew how to fight and win wars better than civilians.
 
 [02:23:32] Art Bell:  
 He nevertheless, though, did continue to take orders from civilian authority constitutionally.
@@ -1556,7 +1484,7 @@ Yeah, and we're all alive because he did, aren't we?
 Well, that's right. So the system worked.
 
 [02:23:44] Richard C. Hoagland:  
-My point is that if you look at his policies, if you look at the carpet bombing, if you look at the saturation bombing, the so-called strategic bombing which he instigated in World War II, where for the first time mass civilians were simply massacred Indiscriminately, Dresden, etc.
+My point is that if you look at his policies, if you look at the carpet bombing, if you look at the saturation bombing, the so-called strategic bombing which he instigated in World War II, where for the first time mass civilians were simply massacred indiscriminately, Dresden, etc.
 
 [02:24:02] Art Bell:  
 Yes,
@@ -1568,13 +1496,13 @@ Is that sanity?
 No, no, Richard. War is not sanity.
 
 [02:24:07] Richard C. Hoagland:  
-All right, but that kind of war. There used to be a chivalry with war. A soldier died, but civilians were protected. Curtis Lemay and people like him, you know, changed that whole equation. Made it thinkable to consider the unthinkable, which included the mass extinction of millions of people in an all-out nuclear exchange to preserve. You know, remember that phrase, "Better dead than red."
+All right, but that kind of war. There used to be a chivalry with war. A soldier died, but civilians were protected. Curtis LeMay and people like him, you know, changed that whole equation. Made it thinkable to consider the unthinkable, which included the mass extinction of millions of people in an all-out nuclear exchange to preserve. You know, remember that phrase, "Better dead than red."
 
 [02:24:32] Art Bell:  
 Oh, of course.
 
 [02:24:33] Richard C. Hoagland:  
-That came from that kind of thinking. What I'm saying, by metaphor, is that if you had equipped those people, of which Lemay was only one, there were a lot of others. All right, With the proper tools, they would have given half a chance, blown up the planet to save it. And it looks like if Anflandin's data is now to be, you know, followed, that someone did that millions of years ago. This raises such profound questions, given the existence of demonstrable artifacts on other nearby worlds tonight, on Mars and the Moon, and maybe other places. Europa. Now Europa's.
+That came from that kind of thinking. What I'm saying, by metaphor, is that if you had equipped those people, of which LeMay was only one, there were a lot of others. All right, With the proper tools, they would have given half a chance, blown up the planet to save it. And it looks like if Van Flandern's data is now to be, you know, followed, that someone did that millions of years ago. This raises such profound questions, given the existence of demonstrable artifacts on other nearby worlds tonight, on Mars and the Moon, and maybe other places. Europa. Now Europa's.
 
 [02:25:18] Art Bell:  
 No artifacts on Europa.
@@ -1588,14 +1516,11 @@ Possibly life.
 [02:25:25] Richard C. Hoagland:  
 Yeah, obviously, and we're talking about an ocean.
 
-[02:25:28] Art Bell:  
-We're talking about millions
-
 [02:25:28] Richard C. Hoagland:  
-Of
+We're talking about millions of years.
 
 [02:25:28] Art Bell:  
-Years. We're going to get sidetracked here. So your point is that
+We're going to get sidetracked here. So your point is that
 
 [02:25:32] Richard C. Hoagland:  
 My point is that given that this solar system has had obviously intelligent activity prior to some incredible line of demarcation.
@@ -1604,12 +1529,12 @@ My point is that given that this solar system has had obviously intelligent acti
 Yes, sir.
 
 [02:25:44] Richard C. Hoagland:  
-Where on the one side of the line things were going along, and then suddenly there's a whole missing planet. Yep. Everything goes downhill from that point, and that's why it's critical to verify if Tom Van Flandern's right. All
+Where on the one side of the line things were going along, and then suddenly there's a whole missing planet. Yep. Everything goes downhill from that point, and that's why it's critical to verify if Tom Van Flandern's right.
 
 [02:25:58] Art Bell:  
-Right, Richard. If Van Flandern is correct, and there was a planet that blew up, blew to smithereens, blown up, blown up. All
+All right, Richard. If Van Flandern is correct, and there was a planet that blew up, blew to smithereens, blown up, blown up. All
 
-[02:26:07] Unknown Speaker 21:  
+[02:26:07] Unknown Speaker 9:  
 Right, blown
 
 [02:26:07] Richard C. Hoagland:  
@@ -1622,40 +1547,46 @@ Definitely blown up, detonated.
 As a possibility.
 
 [02:26:11] Art Bell:  
-All right. Let's say, for the sake of conversation, that that is an accurate I describe now, loosely called the quickening, is that? It's a direct result. In other words, are we in the process of repeating that ancient history again, and is the quickening that process?
+All right. Let's say, for the sake of conversation, that that is an accurate model. Is this thing I describe now, loosely called the quickening? Is that a direct result? In other words, are we in the process of repeating that ancient history again, and is the quickening that process?
 
 [02:26:32] Richard C. Hoagland:  
 It's on a much smaller scale, and again, I'm now talking about this physics we've been working on. And what happens, you see, is that when, and this is hard to describe without diagrams, but if you if you look at the solar system as a system, which at one point, prior to this catastrophe, which is of unimaginable consequences and magnitude, was in tune, was in tune, harmonious system. Remember Kepler's phrase, "the harmony of the spheres, the music of the spheres." Yes, sir. This was a poetic metaphor for a physics that related all the solar system objects to each other at a level where each interacted like a piece of well oiled machinery in its place, in its orbit, with its frequency, doing what it was designed to do. Now, you take one of those components out, you blow it up. The rest of the system notices that something's missing. It's like any well well crafted piece of machinery. You take a gear out, you take you know sprockets out, you take the you you you detune your carburetor or whatever, and what used to run smoothly runs badly if at all, or runs downhill, or grinds to a shuddering halt. In other words, if you gum up the machinery, things don't work. And removing a major planet in the planetary system, in terms of what we've now reconstructed for this physics, had shattering and overwhelming long-term consequences. Not only physical terms of the geology of other worlds, in terms of axes, planetary axes flipping back and forth, searching for an equilibrium that can't be found, but also a profound effect on psychology, on extinctions, on appearance of strange organisms, on the disappearance of other organisms, on aberrations of weather and vagaries of geology, all of which rises and falls in a series of short and long term cycles, as the system as a whole is desperately trying to reach a new equilibrium, which it can never find.
 
 [02:28:55] Art Bell:  
-Richard, where do you think we are in that cycle
+Richard, where do you think we are in that cycle now?
 
 [02:28:58] Richard C. Hoagland:  
-Now? Coming up to a nodal point. You talk about an event. I talk about a nodal point. What's a nodal point? It's when the the curves peak.
+Coming up to a nodal point. You talk about an event. I talk about a nodal point. What's a nodal point? It's when the curves peak.
 
 [02:29:06] Art Bell:  
 Yeah.
 
 [02:29:07] Richard C. Hoagland:  
-When something happens in in in in mathematics, it's called a singularity. When all the numbers go to zero or go to infinity. We're coming up on a nodal point, on a singularity, and I can make some modest predictions based again on hyperdimensional physics as to what might be happening, and some specific predictions in terms of indicators that that which we're predicting is in fact occurring. But in terms of the specifics, an awful lot of it has to do with mindset. It has to do with how we approach this singularity. Whether we succumb to what is now called millennial madness, which is another word for fear, or we look with anticipation at the possibilities. Because remember, this physics makes things possible that have not been possible by its very nature, as it rises, we gain more control, and that's an unseen aspect which is not being promulgated. In fact, the fearmongers would like to have you believe things are more out of control. When in fact, because the physics is rising, if you decide you're going to see a different outcome, there will be more control to that which you would like to see
+When something happens in mathematics, it's called a singularity. When all the numbers go to zero or go to infinity. We're coming up on a nodal point, on a singularity, and I can make some modest predictions based again on hyperdimensional physics as to what might be happening, and some specific predictions in terms of indicators that that which we're predicting is in fact occurring. But in terms of the specifics, an awful lot of it has to do with mindset. It has to do with how we approach this singularity. Whether we succumb to what is now called millennial madness, which is another word for fear, or we look with anticipation at the possibilities. Because remember, this physics makes things possible that have not been possible by its very nature, as it rises, we gain more control, and that's an unseen aspect which is not being promulgated. In fact, the fearmongers would like to have you believe things are more out of control. When in fact, because the physics is rising, if you decide you're going to see a different outcome, there will be more control to that which you would like to see occur.
 
 [02:30:28] Art Bell:  
-Occur. Well, it sounds like you're talking. You're beginning to to mix physics with metaphysics. Oh my gosh! Hers. Are you? Are you not?
+Well, it sounds like you're talking. You're beginning to mix physics with metaphysics.
+
+[02:30:36] Richard C. Hoagland:  
+Oh my gosh!
+
+[02:30:37] Art Bell:  
+Horrors. Are you? Are you not?
 
 [02:30:38] Richard C. Hoagland:  
 Yes, of course.
 
 [02:30:40] Art Bell:  
-Uh huh. That's when
+Uh huh. That's
 
 [02:30:41] Richard C. Hoagland:  
-I say the background to reality. What do you think I'm talking about?
+When I say the background to reality. What do you think I'm talking about?
 
 [02:30:43] Art Bell:  
-That is no small step for Richard. It is no
+That is no small step for Richard.
 
 [02:30:46] Richard C. Hoagland:  
-Small physics, of course. Why do you think it's so important that we reconnect with what Maxwell and those folks 100 years ago were trying to do? They were trying to invent this physics, reinvent it, rediscover it. And if something hadn't happened, which I'm beginning to strongly suspect was political, which was a deterrence to keep us from looking in all aspects of this set of possibilities, then we would be 100 years further down the road to gaining an upper hand in how to use this, how to create appropriate technologies that would utilize it, how to basically understand the changes that are occurring and view them in a different perspective psychologically than fearing you know. This is why I don't totally agree with your saying that everything is going to hell in a handbasket. I see an awful lot of very positive things that are breaking out. For one thing, I keep getting faxes from lots of people asking questions who never ask questions before.
+It is no small physics, of course. Why do you think it's so important that we reconnect with what Maxwell and those folks 100 years ago were trying to do? They were trying to invent this physics, reinvent it, rediscover it. And if something hadn't happened, which I'm beginning to strongly suspect was political, which was a deterrence to keep us from looking in all aspects of this set of possibilities, then we would be 100 years further down the road to gaining an upper hand in how to use this, how to create appropriate technologies that would utilize it, how to basically understand the changes that are occurring and view them in a different perspective psychologically than fearing you know. This is why I don't totally agree with your saying that everything is going to hell in a handbasket. I see an awful lot of very positive things that are breaking out. For one thing, I keep getting faxes from lots of people asking questions who never ask questions before.
 
 [02:31:45] Art Bell:  
 Well, you misinterpret what I say. I'm not saying everything's going to hell in a handbasket. I'm saying that events of all natures are moving faster. You'll discern that if you get to read my book.
@@ -1664,25 +1595,25 @@ Well, you misinterpret what I say. I'm not saying everything's going to hell in 
 Well, if someone were to send me an autographed copy, I might consider.
 
 [02:32:01] Art Bell:  
-I will send you an autographed copy, but no events in all categories of life, Richard, are getting faster at truly an exponential Now that includes some good things. It's not all bad. I'm just saying we're moving toward you call it a node point or whatever. I call it some sort of event. It may be spiritual. I don't even rule that out. I mean, I look. Let me
+I will send you an autographed copy, but no events in all categories of life, Richard, are getting faster at truly an exponential Now that includes some good things. It's not all bad. I'm just saying we're moving toward you call it a node point or whatever. I call it some sort of event. It may be spiritual. I don't even rule that out. I mean, I look.
 
 [02:32:31] Richard C. Hoagland:  
-Give you an example why I talk about good things. If if half the stuff on SDSAD's tape now
+Let me give you an example of why I talk about good things. If half the stuff on STS-80's tape now is ours.
 
 [02:32:37] Art Bell:  
-Is ours. Yeah. All
+Yeah.
 
 [02:32:38] Richard C. Hoagland:  
-Right. Some secret black
+All right. Some secret black project.
 
 [02:32:39] Art Bell:  
-Project. Yes.
+Yes.
 
 [02:32:40] Richard C. Hoagland:  
-Then all we have to do is get the damn car keys. Now what is that going to do for us? It means that we have developed your tax dollars and mine a functioning hyperdimensional technology which isn't just used to kill people, which is what the Lemay types would have us believe is the only use for any of this stuff. but it's also free energy. It's also a way to feed everybody on the planet. It's a way to provide lighting and housing and all the things that people desperately need to live a halfway decent life. This technology, this insight, this physics, which we have bought and paid for, and is flitting around in Earth orbit.
+Then all we have to do is get the damn car keys. Now what is that going to do for us? It means that we have developed your tax dollars and mine a functioning hyperdimensional technology which isn't just used to kill people, which is what the LeMay types would have us believe is the only use for any of this stuff. But it's also free energy. It's also a way to feed everybody on the planet. It's a way to provide lighting and housing and all the things that people desperately need to live a halfway decent life. This technology, this insight, this physics, which we have bought and paid for, and is flitting around in Earth orbit.
 
 [02:33:18] Art Bell:  
-All right, again, trying to be fair to Lemay, there's a word called deterrence.
+All right, again, trying to be fair to LeMay, there's a word called deterrence.
 
 [02:33:22] Richard C. Hoagland:  
 Deterrence,
@@ -1691,19 +1622,19 @@ Deterrence,
 Yes, deterrence. And indeed, reflecting on history, though we got close, it worked. I mean, so far it's worked.
 
 [02:33:32] Richard C. Hoagland:  
-Well, but again, you're taking history as we've been given it through the official channels. Are you sure it worked? Are you sure the Cold War really existed at all? That it wasn't one huge shaggy dog story to all occupied while the really important events of history were quietly going on underground and behind
+Well, but again, you're taking history as we've been given it through the official channels. Are you sure it worked? Are you sure the Cold War really existed at all? That it wasn't one huge shaggy dog story to all occupied while the really important events of history were quietly going on underground and behind the scenes.
 
 [02:33:50] Art Bell:  
-The scenes. Well, we've had an opportunity to crush some SSATs and other things that were clearly. Oh, lots of neat toys that
+Well, we've had an opportunity to crush some SSATs and other things that were clearly. Oh, lots of neat toys that
 
 [02:33:57] Richard C. Hoagland:  
 Were never used.
 
 [02:33:58] Art Bell:  
-But they were clearly they could have been used. Are you
+But they were clearly they could have been used.
 
 [02:34:01] Richard C. Hoagland:  
-Sure? Are you sure?
+Are you sure? Are you sure?
 
 [02:34:04] Art Bell:  
 Well.
@@ -1721,70 +1652,61 @@ No, no, no, no. It's not that it would work. It's would it ever have been used? 
 Which is what you're suggesting. Which is what you're saying.
 
 [02:34:24] Richard C. Hoagland:  
-Which is what not only me is saying, but a lot of inside NASA folks who have the courage to stand up at a press conference and lay their careers on the line? More of them coming every day. All
+Which is what not only me is saying, but a lot of inside NASA folks who have the courage to stand up at a press conference and lay their careers on the line? More of them coming every day.
 
 [02:34:35] Art Bell:  
-Right.
+All right.
 
 [02:34:36] Richard C. Hoagland:  
-If that's true, what else might also be a blind
+If that's true, what else might also be a blind alley?
 
 [02:34:40] Art Bell:  
-Alley? All right. We will consider that. Stay right where you are. To get my book, The Quickening, or Richard's materials, including the Monuments of Mars, call 1-800-864-7991. I'm Art Bell, and this is CBC.
+All right. We will consider that. Stay right where you are. To get my book, The Quickening, or Richard's materials, including the Monuments of Mars, call 1-800-864-7991. I'm Art Bell, and this is CBC.
 
-[02:34:59] Unknown Speaker 22:  
+[02:34:59] Unknown Speaker 10:  
 Five
 
 [02:35:11] Art Bell:  
-North American Trading, America's trusted name in assets. You don't have to be rich to own gold, just smart gold, gold, gold. Hey, you want to hear Art Bell sound just like Richard C. Hoagland? Watch this. Hey, Richard. Did you know that gold is nineteen point five times heavier than water?
+North American Trading, America's trusted name in private hard assets. You don't have to be rich to own gold, just smart gold, gold, gold. Hey, you want to hear Art Bell sound just like Richard C. Hoagland? Watch this. Hey, Richard. Did you know that gold is 19.5 times heavier than water?
 
 [02:35:34] Richard C. Hoagland:  
 Yes.
 
 [02:35:37] Art Bell:  
-Sorry, couldn't resist. People, I want to talk for a second about this. When when I have you on the air and we do a program as we are tonight, I get reactions that vary from "Man, this guy is traddling on about nothing" or "This is boring" to "Oh my God, the light bulb went on. This is the most exciting thing I've ever heard." and it seems to depend on how people listen to you. If they really listen to you, they get it. If they just sort of casually have the radio on, they don't get it at all. It doesn't sink in. No light bulbs go on, and they just hear chatter. And I get a mix. There's no middle ground. They either seem to not get it, or they completely get it. Have you noticed that in in the reaction that you get to people who write
+Sorry, couldn't resist. People, I want to talk for a second about this. When I have you on the air and we do a program as we are tonight, I get reactions that vary from "Man, this guy is traddling on about nothing" or "This is boring" to "Oh my God, the light bulb went on. This is the most exciting thing I've ever heard." And it seems to depend on how people listen to you. If they really listen to you, they get it. If they just sort of casually have the radio on, they don't get it at all. It doesn't sink in. No light bulbs go on, and they just hear chatter. And I get a mix. There's no middle ground. They either seem to not get it, or they completely get it. Have you noticed that in the reaction that you get to people who write to you?
 
 [02:36:29] Richard C. Hoagland:  
-To you? Well, yeah. I mean, over the last 15 years, there's been an extraordinarily broad segment of of people that we've exposed, you know, our data to. Sure. And a lot of people, because we're not used in this culture taking anything
-
-[02:36:42] Art Bell:  
-Seriously,
-
-[02:36:42] Richard C. Hoagland:  
-Except the Fed or you know Newt bank account, or you know stuff like that. This does sound like it's coming from outer space to most people. They have no reference. Now your audience is different because they're used to thinking about things that normally folks don't think about. It's true. But even so, as I said at the top of the show, you yourself do not often tell your audience when you're being serious as opposed to when you have things on that are just fun and games. And because we don't have an educational system that's worth anything in terms of discernment, in terms of figuring things out, what most people do is they listen for a familiar authority figure. that Ted Koppel says nice things about me, that Arthur Clark says nice things about me, that Bob Jastro says nice things about me-these are people that some people know, and everybody knows Koppel. For a lot of people, it's going to be, oh, Ted Koppel says something. Maybe I should listen to him, even though they haven't a clue to what I'm talking about. It's just that Ted Koppel, an authority figure that they see every night on ABC, you know, acknowledge that I did something 20 years ago before NASA said it's true. That puts you in a whole different ballpark. Yeah.
+Well, yeah. I mean, over the last 15 years, there's been an extraordinarily broad segment of people that we've exposed, you know, our data to. Sure. And a lot of people, because we're not used to in this culture taking anything seriously, except the Fed or you know Newt Gingrich's bank account, or you know stuff like that. This does sound like it's coming from outer space to most people. They have no reference. Now your audience is different because they're used to thinking about things that normally folks don't think about. It's true. But even so, as I said at the top of the show, you yourself do not often tell your audience when you're being serious as opposed to when you have things on that are just fun and games. And because we don't have an educational system that's worth anything in terms of discernment, in terms of figuring things out, what most people do is they listen for a familiar authority figure. The fact that Ted Koppel says nice things about me, that Arthur Clarke says nice things about me, that Bob Jastrow says nice things about me-these are people that some people know, and everybody knows Koppel. For a lot of people, it's going to be, oh, Ted Koppel says something. Maybe I should listen to him, even though they haven't a clue to what I'm talking about. It's just that Ted Koppel, an authority figure that they see every night on ABC, you know, acknowledge that I did something 20 years ago before NASA said it's true. That puts you in a whole different ballpark.
 
 [02:38:00] Art Bell:  
-How do you think that got to Mr. Koppel?
+Yeah. How do you think that got to Mr. Koppel?
 
 [02:38:03] Richard C. Hoagland:  
 I know exactly how.
 
 [02:38:05] Art Bell:  
-How? We'll tell us. How?
+How? Well, tell us. How?
 
 [02:38:07] Richard C. Hoagland:  
-Should I tell you? Well,
+Should I tell you?
 
 [02:38:09] Art Bell:  
-Yes.
+Well, yes.
 
 [02:38:09] Richard C. Hoagland:  
-This reminds me of that old joke about from my grandmother during during the Depression when there wasn't a lot of food, and they were having guests over, and one of the young guys, one of the young kids, was was trying to help with setting up the table, and and my grandmother said to him, " Now look, there really isn't enough. I want our guests to have seconds. So if I pass you the potatoes, and I say, ' Will you have some more?' Then you can have some more. If I pass them and I say, ' Won't you have some more?' That means there's not enough to go around. You're supposed
+This reminds me of that old joke about from my grandmother during the Depression when there wasn't a lot of food, and they were having guests over, and one of the young guys, one of the young kids, was trying to help with setting up the table, and my grandmother said to him, "Now look, there really isn't enough. I want our guests to have seconds. So if I pass you the potatoes, and I say, 'Will you have some more?' Then you can have some more. If I pass them and I say, 'Won't you have some more?' That means there's not enough to go around. You're supposed to, you know, pass them."
 
-[02:38:41] Art Bell:  
-To, you know, pass them.
-
-[02:38:43] Unknown Speaker 23:  
+[02:38:43] Unknown Speaker 11:  
 Decline,
 
 [02:38:43] Richard C. Hoagland:  
-Yes. So dinner comes and dinner served, and eventually my grandmother, you know, passes the potatoes around and says, you know, ' Won't you have some more?' And he sits there and he looks at the ceiling and he says, ' Nutsy now. Will I or won't I? Will I or won't I tell you how we got information to Ted Koppel?
+Yes. So dinner comes and dinner is served, and eventually my grandmother, you know, passes the potatoes around and says, you know, "Won't you have some more?" And he sits there and he looks at the ceiling and he says, "Let's see now. Will I or won't I?" Will I or won't I tell you how we got information to Ted Koppel?
 
 [02:39:07] Art Bell:  
-We'll
+Well, I'll have some more.
 
 [02:39:08] Richard C. Hoagland:  
-Have some more. We have known Mr. Koppel for some years, and his his interest in our work has been more than casual behind the scenes. He's been looking at this. He told me once that he could not believe that there could be the kind of conspiracy that I am talking about, because since he's been in Washington for twenty five years, if anything like this had been going on, he would know about it. You know, this is an extremely interesting position because it implies that just because you're Ted Koppel, you know everything that's going on. It's a very dangerous position. In fact, that's how media are manipulated by giving them the illusion, you know, that if it's something important, they will be notified. They will. They will. It'll be leaked to them.
+We have known Mr. Koppel for some years, and his interest in our work has been more than casual behind the scenes. He's been looking at this. He told me once that he could not believe that there could be the kind of conspiracy that I am talking about, because since he's been in Washington for twenty five years, if anything like this had been going on, he would know about it. You know, this is an extremely interesting position because it implies that just because you're Ted Koppel, you know everything that's going on. It's a very dangerous position. In fact, that's how media are manipulated by giving them the illusion, you know, that if it's something important, they will be notified. They will. They will. It'll be leaked to them.
 
 [02:39:58] Art Bell:  
 Yes.
@@ -1793,52 +1715,55 @@ Yes.
 Well, but I mean, he says this in absolutely, you know, straight face sincerity. This is what Ted firmly believes.
 
 [02:40:05] Art Bell:  
-That is dangerous.
-
-[02:40:07] Unknown Speaker 24:  
-Yes.
+That is dangerous, yes.
 
 [02:40:07] Richard C. Hoagland:  
-When he properly acknowledged our priority in terms of the Europa material, I have it on excellent authority because a friend of mine was there. That when he got into the elevator and was going down to leave that that morning in his car, he made the comment to this crowded elevator that a lot of of other things that had been revealed to him on this subject matter appeared to be coming true. So it looks like there has been a learning curve and a learning process that that at you know underway even in Washington at major media levels. My my my point of all this art was you cannot listen to people based only on who you think they are. You have to listen to the words. You have to listen to the logic. You have to actually follow the evidence, follow the reasoning, follow the paper trail. And if it's internally consistent and it's testable, and you can go out and verify pieces of it, even if you can't verify all of it, Then you should look further. If you can't verify it, if none of it makes sense, then turn the dial. Nobody has to listen to me.
+When he properly acknowledged our priority in terms of the Europa material, I have it on excellent authority because a friend of mine was there. That when he got into the elevator and was going down to leave that morning in his car, he made the comment to this crowded elevator that a lot of other things that had been revealed to him on this subject matter appeared to be coming true. So it looks like there has been a learning curve and a learning process that that at you know underway even in Washington at major media levels. My point of all this, Art, was you cannot listen to people based only on who you think they are. You have to listen to the words. You have to listen to the logic. You have to actually follow the evidence, follow the reasoning, follow the paper trail. And if it's internally consistent and it's testable, and you can go out and verify pieces of it, even if you can't verify all of it, then you should look further. If you can't verify it, if none of it makes sense, then turn the dial. Nobody has to listen to me.
 
-[02:41:22] Unknown Speaker 25:  
+[02:41:22] Richard C. Hoagland:  
 All right?
 
 [02:41:24] Art Bell:  
-Well, that's right. They don't have to listen to you. But to me, I do listen to you, and you do make sense to me. Sometimes it takes a while to get there, but you make sense to me, and so that I understand why some of the audience, particularly the newbies, are missing it because they just don't stick with it long enough to to understand the point that you're trying to make. And to some, getting there seems tedious. But these really are important points, and you can't just leap there. Are you going to really sound like a coot? You've got to lay the base. or it doesn't mean anything.
+Well, that's right. They don't have to listen to you. But to me, I do listen to you, and you do make sense to me. Sometimes it takes a while to get there, but you make sense to me, and so that I understand why some of the audience, particularly the newbies, are missing it because they just don't stick with it long enough to understand the point that you're trying to make. And to some, getting there seems tedious. But these really are important points, and you can't just leap there. Are you going to really sound like a coot? You've got to lay the base or it doesn't mean anything.
 
 [02:42:03] Richard C. Hoagland:  
-Well, in the judicial system, we've all had this incredible experience, Ola Simpson, of being reacquainted with our judicial system. Sure. There is a procedure called laying appropriate foundation.
+Well, in the judicial system, we've all had this incredible experience, à la Simpson, of being reacquainted with our judicial system.
+
+[02:42:09] Art Bell:  
+Sure.
+
+[02:42:10] Richard C. Hoagland:  
+There is a procedure called laying appropriate foundation.
 
 [02:42:13] Art Bell:  
 That's right.
 
 [02:42:14] Richard C. Hoagland:  
-In a court of law, you cannot introduce evidence without laying appropriate foundation. What I try to do, Art, many times, is to lay an appropriate foundation because I know that ninety-nine percent of what I'm talking about, for most people, is like speaking Greek. They've never heard it before, or certainly never heard it in this context. When I put together the material tonight for the web on Tom Van Slanderen's, you know, material, Ola Hale-Bopp, I had to put in a lot of background material to bring people who are going to come to this for the first time up on who Van Flannery is, commentary models, the standard perceptions of the astronomical community, why we now think looking at Hale-Bopp we're seeing very striking, clear, if indirect evidence of these satellite fragments whirling around inside the nucleus. Have
+In a court of law, you cannot introduce evidence without laying appropriate foundation. What I try to do, Art, many times, is to lay an appropriate foundation because I know that ninety-nine percent of what I'm talking about, for most people, is like speaking Greek. They've never heard it before, or certainly never heard it in this context. When I put together the material tonight for the web on Tom Van Flandern's, you know, material, à la Hale-Bopp, I had to put in a lot of background material to bring people who are going to come to this for the first time up on who Van Flandern is, cometary models, the standard perceptions of the astronomical community, why we now think looking at Hale-Bopp we're seeing very striking, clear, if indirect evidence of these satellite fragments whirling around inside the nucleus.
 
 [02:43:06] Art Bell:  
-You had any reaction from Alan Hale or anybody in the astronomical community beyond Van Flannery with regard to this
+Have you had any reaction from Alan Hale or anybody in the astronomical community beyond Van Flandern with regard to this model?
 
 [02:43:16] Richard C. Hoagland:  
-Model? Well, he and I talked. Tom and I talked. In fact, we talked earlier this evening, and we've been trying to get the Hubble people to turn Hubble toward the comet. The most extraordinary outrage is taking place, and I don't know quite what to do about it. So we might have some thoughts before the end of the evening. We had been told that because of the constraints of not pointing Hubble toward the sun and the geometry of the comet vis-a-vis the Earth and all that, that the next opportunity for Hubble to actually get close-ups of the comet will not be until
+Well, he and I talked. Tom and I talked. In fact, we talked earlier this evening, and we've been trying to get the Hubble people to turn Hubble toward the comet. The most extraordinary outrage is taking place, and I don't know quite what to do about it. So we might have some thoughts before the end of the evening. We had been told that because of the constraints of not pointing Hubble toward the sun and the geometry of the comet vis-a-vis the Earth and all that, that the next opportunity for Hubble to actually get close-ups of the comet will not be until August.
 
 [02:43:55] Art Bell:  
-August. Oh my God! It's moving. It'll
+Oh my God! It's moving.
 
 [02:43:57] Richard C. Hoagland:  
-Be gone.
+And that means it'll be gone.
 
 [02:43:57] Art Bell:  
-Yeah, it's moving
+Yeah, it's moving away.
 
 [02:43:59] Richard C. Hoagland:  
-Away. Absolutely.
+Absolutely.
 
 [02:44:00] Art Bell:  
-Very
+Very rapidly now,
 
 [02:44:00] Richard C. Hoagland:  
-Rapidly now, because of the of the nearness, you know, roughly one AU astronomical unit away, roughly the Earth distance to the sun, right? And the size, the brightness, and the clarity of the various phenomena. I was very adamant that Tom should be pursuing inside NASA all efforts to get observations made of the nucleus with the extraordinary resolving power of this two billion dollar instrument we've all paid for in Earth orbit. When I was at the Hayden Planetarium many years ago, we had a comet come through called Kohoutek.
+Because of the nearness, you know, roughly one AU astronomical unit away, roughly the Earth distance to the sun, right? And the size, the brightness, and the clarity of the various phenomena. I was very adamant that Tom should be pursuing inside NASA all efforts to get observations made of the nucleus with the extraordinary resolving power of this two billion dollar instrument we've all paid for in Earth orbit. When I was at the Hayden Planetarium many years ago, we had a comet come through called Kohoutek.
 
 [02:44:38] Art Bell:  
 Yes.
@@ -1850,19 +1775,19 @@ Remember Kohoutek?
 Certainly.
 
 [02:44:40] Richard C. Hoagland:  
-The first of what were termed comets of the century. I remember the fuss everybody was was making at that time. This was back in the see early nineteen seventies. All right, seventy three, seventy four, and we had crews going up Skylab right after the the moon missions at that time, and it was such an extraordinary possibility of surveying a comet from airless space that I remember that the astronauts in Skylab were doing observations and relaying them down to Houston by radio, taking pictures, taking quest stars, using solar instruments to make some observations of Kohoutek, which was nowhere near as interesting as this extraordinary thing called Hale-Bopp.
+The first of what were termed comets of the century. I remember the fuss everybody was making at that time. This was back in the see early nineteen seventies. All right, seventy three, seventy four, and we had crews going up Skylab right after the moon missions at that time, and it was such an extraordinary possibility of surveying a comet from airless space that I remember that the astronauts in Skylab were doing observations and relaying them down to Houston by radio, taking pictures, taking quest stars, using solar instruments to make some observations of Kohoutek, which was nowhere near as interesting as this extraordinary thing called Hale-Bopp.
 
 [02:45:27] Art Bell:  
 Right.
 
 [02:45:28] Richard C. Hoagland:  
-Well, the other day when the shuttle astronauts were in were in the shuttle in orbit, there was not one experiment or one mission directive or one reference by that crew to this comet. And even more astonishing, we have an instrument up there that was just serviced and upgraded with new instruments, you know Hubble, and I found out through sources that Hal Weaver, who is a young astronomer at in Baltimore at the Space Telescope Institute, who basically his beat is comets with with Hubble. He was the one that directed the incredible Hubble shots of the impact of Shoemaker-Levy 9 on Jupiter.
+Well, the other day when the shuttle astronauts were in the shuttle in orbit, there was not one experiment or one mission directive or one reference by that crew to this comet. And even more astonishing, we have an instrument up there that was just serviced and upgraded with new instruments, you know Hubble, and I found out through sources that Hal Weaver, who is a young astronomer at in Baltimore at the Space Telescope Institute, who basically his beat is comets with Hubble. He was the one that directed the incredible Hubble shots of the impact of Shoemaker-Levy 9 on Jupiter.
 
 [02:46:07] Art Bell:  
 Right.
 
 [02:46:08] Richard C. Hoagland:  
-Hal Weaver had applied to Dan Golden and the hierarchy at NASA to hide in the shadow of the Earth, which would allow them to point close to the sun, which would be hidden by the Earth itself, and to get extraordinary close-ups of the intimate, exquisite details with the full resolving power and all the instruments aboard Hubble, and had been turned down. Tom Van Flandern, at my urging, tried to renew the request and go above Weaver and get to the people who were actually in charge of the decision. And he was told, literally yesterday afternoon, that they didn't do it because it would mean too many other observations would have to be postponed, and there was no basic scientific value in it.
+Hal Weaver had applied to Dan Goldin and the hierarchy at NASA to hide in the shadow of the Earth, which would allow them to point close to the sun, which would be hidden by the Earth itself, and to get extraordinary close-ups of the intimate, exquisite details with the full resolving power and all the instruments aboard Hubble, and had been turned down. Tom Van Flandern, at my urging, tried to renew the request and go above Weaver and get to the people who were actually in charge of the decision. And he was told, literally yesterday afternoon, that they didn't do it because it would mean too many other observations would have to be postponed, and there was no basic scientific value in it.
 
 [02:46:58] Art Bell:  
 No scientific value.
@@ -1871,19 +1796,13 @@ No scientific value.
 Now this is an outrage because Hubble is the only instrument in existence which could peer from Earth into the heart of this brilliant comet and could discern whether there is one object twirling on its axis or multiple objects, and as I've laid out in the last few minutes, if there are multiple objects, according to Van Platten and his calculations, it means that these objects, these comets, are formed by an extraordinary event in solar system history, et cetera, et cetera, et cetera, and the implications for astrophysics, for astronomy, geology, sociology, who we are, what's happened in the solar system, for everything, is profound. Now I cannot believe in in real conscience that they're telling Tom the truth. I think they have taken this data, and it's one of those things that is being kept secret and away from the people who are paying for this mission.
 
 [02:47:59] Art Bell:  
-Okay, Richard, at the. possible expense of myself going out on a limb again, there are still reports coming in of very anomalous things occurring with regard to Hale-Bopp. I sent you a couple of faxes, I think, earlier tonight about it. Mm-hmm. And because I suppose of the big hubbub, they're being buried. They're not being talked about. But there are many anomalous things about Hale-Bopp, and to imagine that they're not taking their best shot with their best facility to take a look at this and settle this very important argument.
+Okay, Richard, at the possible expense of myself going out on a limb again, there are still reports coming in of very anomalous things occurring with regard to Hale-Bopp. I sent you a couple of faxes, I think, earlier tonight about it. Mm-hmm. And because I suppose of the big hubbub, they're being buried. They're not being talked about. But there are many anomalous things about Hale-Bopp, and to imagine that they're not taking their best shot with their best facility to take a look at this and settle this very important argument.
 
 [02:48:35] Richard C. Hoagland:  
-Well, Tom is talking with the operations director of the of the telescope this afternoon. For some reason, they bumped him over, you know, one receptionist to another, and he got to talk to the guy who actually designs the observations, and he admitted that they've now worked out a procedure whereby they can cheat on this close aiming toward the sun, so they didn't have to hide in the shadow of the Earth as the spacecraft would sail into the shadow and have about five minutes of clear viewing. They can look at Hale-Bopp from the day side of the Earth, meaning they could have a half an hour or three quarters of an hour observation. But they're not doing it. Now I think this is an outrage, and I'll tell you what I would like to do. I would like some of those fifteen million open-minded people who follow you every night, Art, to pick up their fax machines and to put in a piece of paper and to send it to Dan Golden at NASA headquarters. I would like NASA to know that the American taxpayer thinks this is an egregious abridgment of the of the normal procedure, whereby science is addressed in this country now, which is at the taxpayer's expense.
+Well, Tom is talking with the operations director of the telescope this afternoon. For some reason, they bumped him over, you know, one receptionist to another, and he got to talk to the guy who actually designs the observations, and he admitted that they've now worked out a procedure whereby they can cheat on this close aiming toward the sun, so they didn't have to hide in the shadow of the Earth as the spacecraft would sail into the shadow and have about five minutes of clear viewing. They can look at Hale-Bopp from the day side of the Earth, meaning they could have a half an hour or three quarters of an hour observation. But they're not doing it. Now I think this is an outrage, and I'll tell you what I would like to do. I would like some of those fifteen million open-minded people who follow you every night, Art, to pick up their fax machines and to put in a piece of paper and to send it to Dan Goldin at NASA headquarters. I would like NASA to know that the American taxpayer thinks this is an egregious abridgment of the normal procedure, whereby science is addressed in this country now, which is at the taxpayer's expense.
 
 [02:49:45] Art Bell:  
-So clearly, you're saying they can image Hubble
-
-[02:49:48] Richard C. Hoagland:  
-Technically without without
-
-[02:49:50] Art Bell:  
-Risk without
+So clearly, you're saying they can image Hubble technically without risk.
 
 [02:49:51] Richard C. Hoagland:  
 Without risk, with no problems.
@@ -1895,10 +1814,10 @@ And they're not doing it.
 They're not doing it. At least that's what they're saying. They're not doing. In fact, I don't think anybody in their right mind would let this opportunity go by and not bring all those instruments to bear on extraordinary problems which have incredible implications. Even if you discount Van Flandern totally,
 
 [02:50:14] Art Bell:  
-So then then, you think they're doing it, and we're not getting the data. Exactly.
+So then, you think they're doing it, and we're not getting the data?
 
 [02:50:19] Richard C. Hoagland:  
-Good. And what I would like to do is have a whole set of faxes show up on on Dan Golden's carpet, because then I can direct media people like Ted Koppel to ask Mr. Golden why, in God's name, aren't you taking some data? And see what he says. Remember, Ted Koppel is my friend now. He thinks I'm right about something.
+Exactly. Good. And what I would like to do is have a whole set of faxes show up on Dan Goldin's carpet, because then I can direct media people like Ted Koppel to ask Mr. Goldin why, in God's name, aren't you taking some data? And see what he says. Remember, Ted Koppel is my friend now. He thinks I'm right about something.
 
 [02:50:43] Art Bell:  
 Be careful. Okay. Be careful.
@@ -1907,28 +1826,28 @@ Be careful. Okay. Be careful.
 Well, look, Art, it's only good if you use it.
 
 [02:50:48] Art Bell:  
-Oh no, you're right. Do
+Oh no, you're right.
 
 [02:50:49] Richard C. Hoagland:  
-Any damn good if you don't use it. No,
+You can't do any damn good if you don't use it.
 
 [02:50:50] Art Bell:  
-You're right. I, it's like political capital. There's no question about it. You've got to use it. You've
+No, you're right. I, it's like political capital. There's no question about it. You've got to use it.
 
 [02:50:56] Richard C. Hoagland:  
-Got
+You've got to use it.
 
 [02:50:56] Art Bell:  
-To use it. But be careful about calling Ted your friend. I mean, he said something nice about you, but look out for tomorrow.
+But be careful about calling Ted your friend. I mean, he said something nice about you, but look out for tomorrow.
 
 [02:51:03] Richard C. Hoagland:  
-Well, actually, I have new data. There's another data
+Well, actually, I have new data. There's another data point.
 
 [02:51:06] Art Bell:  
-Point. All right, another data point. We shall get to shortly. If you would like Richard C. Hoagland's material, and a good starting point, I think would be the Monuments of Mars. or you would like a signed first edition? That is an autographed copy, first edition of my book, which is now only going to be available for a few more days. That's how fast it's, and the whole first printing is going to be gone. Either way, for Richard's materials or my new book, The Quickening, you can call 24 hours a day 1-800-864-7991. That's 1-800-864-7991. From the High Desert, this is CBC.
+All right, another data point we shall get to shortly. If you would like Richard C. Hoagland's material, and a good starting point, I think would be The Monuments of Mars, or you would like a signed first edition? That is an autographed copy, first edition of my book, which is now only going to be available for a few more days. That's how fast it's, and the whole first printing is going to be gone. Either way, for Richard's materials or my new book, The Quickening, you can call 24 hours a day 1-800-864-7991. That's 1-800-864-7991. From the High Desert, this is CBC.
 
-[02:52:05] Unknown Speaker 26:  
-The talk station, AM fifteen hundred KSTP.
+[02:52:05] Unknown Speaker 12:  
+The talk station, AM 1500 KSTP.
 
 [02:52:46] Ross Mitchell:  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
@@ -1937,10 +1856,10 @@ Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1
 Good morning, everybody. Richard C. Hoagland is my guest, and this morning's program has not been, as you can tell, a caller-driven program. We may get to a few calls here. I don't know. I've got something that I think Richard is going to very much enjoy in a moment, or maybe not.
 
 [02:53:32] Art Bell:  
-It is a fresh Associated Press report. Maybe he can explain it. I sure can. Nine six six zero six zero. All right. What I'm going to do is read an Associated Press story. Clear the wire at 3:09 a.m. Sent to me by Robert, my affiliate at K2MS. It's entitled "Physicist Theorizes Space Is Not the Same in All Directions." Far from a random jumble of galaxies in empty space, two physicists now say the universe may have an ordered structure. The Kansas and New York scientists say they studied scores of distant galaxies and they found that radio signals from one part of the heavens acted differently than those from other parts. Essentially, they say the universe has structure that extends billions of light years across space. The discovery, should it hold, could have any number of explanations, according to the researchers. Among them, that the Big Bang that many believe created the universe was not a uniform blast, but in effect bulged out in more than one direction, or it could mean there's some physical force that scientists have previously overlooked.
+It is a fresh Associated Press report. Maybe he can explain it. I sure can. Nine six six zero six zero. All right. What I'm going to do is read an Associated Press story. Clear the wire at 3:09 a.m. Sent to me by Robert, my affiliate at K2MS. It's entitled "Physicists Theorize Space Is Not the Same in All Directions." Far from a random jumble of galaxies in empty space, two physicists now say the universe may have an ordered structure. The Kansas and New York scientists say they studied scores of distant galaxies and they found that radio signals from one part of the heavens acted differently than those from other parts. Essentially, they say the universe has structure that extends billions of light years across space. The discovery, should it hold, could have any number of explanations, according to the researchers. Among them, that the Big Bang that many believe created the universe was not a uniform blast, but in effect bulged out in more than one direction, or it could mean there's some physical force that scientists have previously overlooked.
 
 [02:54:58] Art Bell:  
-Their theory will be published Monday in the journal Physical Review Letters. Richard, what what does that mean?
+Their theory will be published Monday in the journal Physical Review Letters. Richard, what does that mean?
 
 [02:55:07] Richard C. Hoagland:  
 Well, you know that there's been a long discussion for the last ten years or so about so-called dark matter. All right. Yes. Dark matter, for those that don't know what we're talking about, is matter that's dark, it's invisible. Stars shine by internal energy sources,
@@ -1949,46 +1868,34 @@ Well, you know that there's been a long discussion for the last ten years or so 
 Right?
 
 [02:55:30] Richard C. Hoagland:  
-Planets shine by reflected light. The
-
-[02:55:32] Art Bell:  
-Only
-
-[02:55:33] Richard C. Hoagland:  
-Planets we can see are those in the solar system. Anything beyond the solar system, if it's not shining by its own internal luminosity, its own energy source, we ain't
+Planets shine by reflected light. The only planets we can see are those in the solar system. Anything beyond the solar system, if it's not shining by its own internal luminosity, its own energy source, we ain't going to see it.
 
 [02:55:44] Art Bell:  
-Going to see it. Well, we have detected a few only by their passage in front of light
+Well, we have detected a few only by their passage in front of light sources.
 
 [02:55:48] Richard C. Hoagland:  
-Sources. yeah, well, those events are extremely controversial because it depends on. Well, they're just rare and controversial.
+Yeah, well, those events are extremely controversial because it depends on. Well, they're just rare and controversial.
 
 [02:55:57] Art Bell:  
 Yes.
 
 [02:55:58] Richard C. Hoagland:  
-We do see in in the galaxy, in this spiral pinwheel, about a hundred thousand light years across, clouds of gas and dust. The dust is shining by reflected light, but by and large, the stuff we see in the rest of the universe, if it isn't self-luminous, We don't see it. Right. About 20 years ago, a young astronomer named Virginia Trimble-I'm sorry, Vera Rubin-not Virginia Trimble, Vera Rubin was measuring rotations of galaxies using a technique that we don't have to get into. Okay. And she discovered that galaxies are rotating very differently than had been predicted by all previous models. When you look at the solar system, which is shaped kind of like a very thin disc with the planets all orbiting in one plane, Mercury goes around the sun every 88 days. Pluto goes around in 248 years, and they're about four billion miles apart.
+We do see in the galaxy, in this spiral pinwheel, about a hundred thousand light years across, clouds of gas and dust. The dust is shining by reflected light, but by and large, the stuff we see in the rest of the universe, if it isn't self-luminous, we don't see it. Right. About 20 years ago, a young astronomer named Virginia Trimble-I'm sorry, Vera Rubin-not Virginia Trimble, Vera Rubin was measuring rotations of galaxies using a technique that we don't have to get into. Okay. And she discovered that galaxies are rotating very differently than had been predicted by all previous models. When you look at the solar system, which is shaped kind of like a very thin disc with the planets all orbiting in one plane, Mercury goes around the sun every 88 days. Pluto goes around in 248 years, and they're about four billion miles apart.
 
 [02:57:03] Richard C. Hoagland:  
-In other words, the inner planets are racing around, and the outer planets move very slowly. This is this is because of something called Kepler's third law. Well, astronomers like Dr. Rubin expected that when we look deep into the universe and we're looking at rotations of old galaxies, that galaxies like solar systems, like our solar system, would revolve with the central part spinning very fast around the center, and the outer edges trailing very far behind and moving very slowly. In fact, what Vera and her colleagues discovered was that galaxies, unlike the solar system, rotate essentially like LP records, like solid objects. Even though they're composed of billions and billions of separate stars and a lot of other stuff, right? Meaning that the outer parts go around in the same period of time that the inner parts go around, which from known laws of physics was impossible.
+In other words, the inner planets are racing around, and the outer planets move very slowly. This is because of something called Kepler's third law. Well, astronomers like Dr. Rubin expected that when we look deep into the universe and we're looking at rotations of old galaxies, that galaxies like solar systems, like our solar system, would revolve with the central part spinning very fast around the center, and the outer edges trailing very far behind and moving very slowly. In fact, what Vera and her colleagues discovered was that galaxies, unlike the solar system, rotate essentially like LP records, like solid objects. Even though they're composed of billions and billions of separate stars and a lot of other stuff, right? Meaning that the outer parts go around in the same period of time that the inner parts go around, which from known laws of physics was impossible.
 
 [02:58:08] Art Bell:  
-Yes. So
+Yes.
 
 [02:58:10] Richard C. Hoagland:  
-Using that known law, which was basically Newton's theory of gravitation, there came into being the idea that well, to account for these anomalous rotations, there had to be more stuff in the galaxy that could be accounted for by the luminous stars, and they modeled how it was distributed and how much there was and where it was above and below the plane. All that ultimately it turned out that to account for the rotations of galaxies that are observed all over space now by spectroscopes and big telescopes, including Hubble, ninety nine percent of the matter in the universe that accounted for these rotations had to be totally invisible. Now where am I going with this? Well, here's the point: the whole theory, the whole chain of logic for proposing that there is all this dark matter that has never been observed directly, art right. There's not one test, one observation where you can say, "Okay, there it is." It's all indirect, and it's the motions of matter we can see in terms of the presence, the inferred presence of stuff of matter that we can't see. And the and the connection, the glue, is the Newtonian laws of motion. Now here's an interesting wrinkle. Suppose Newton is wrong. Suppose over the enormous distance scales, Tom Van Flander goes into this in his book a bit. Over enormous distance scales, gravity does not behave the way it does above the Earth or in the solar system, but in fact there are different scaling laws when you get into truly immense distances, thousands of light, opposed to you know a few light hours or a few light seconds. If that were true, it would mean that the motions that that they're seeing of these galaxies are in fact observable or explainable by not invoking that 99 percent of the universe is composed of matter that has never been seen and can never be seen. In other words, we're proposing the existence of something based solely on our theory, theory is wrong, the observational conclusions will be incorrect, and you'll go down the wrong canyon. So it's interesting that these guys are going to publish a paper, which says that if you look in certain directions in space,
-
-[03:00:59] Art Bell:  
-The
-
-[03:01:01] Richard C. Hoagland:  
-Signals somehow are different than they are here. I obviously don't know any of the details. I need to read the paper. But what it seems to me to be approaching is the hyperdimensional model, which says that space, the structure of space, the reality of space, the laws of physics themselves are uniquely determined by what's going on in terms of mass rotating in that region of space, and that all of the space can't be viewed as uniform with the laws the same all over simultaneously from one end of the universe, whatever that means, to the other.
+So using that known law, which was basically Newton's theory of gravitation, there came into being the idea that well, to account for these anomalous rotations, there had to be more stuff in the galaxy that could be accounted for by the luminous stars, and they modeled how it was distributed and how much there was and where it was above and below the plane. All that ultimately it turned out that to account for the rotations of galaxies that are observed all over space now by spectroscopes and big telescopes, including Hubble, ninety nine percent of the matter in the universe that accounted for these rotations had to be totally invisible. Now where am I going with this? Well, here's the point: the whole theory, the whole chain of logic for proposing that there is all this dark matter that has never been observed directly, art right. There's not one test, one observation where you can say, "Okay, there it is." It's all indirect, and it's the motions of matter we can see in terms of the presence, the inferred presence of stuff of matter that we can't see. And the and the connection, the glue, is the Newtonian laws of motion. Now here's an interesting wrinkle. Suppose Newton is wrong. Suppose over the enormous distance scales, Tom Van Flandern goes into this in his book a bit. Over enormous distance scales, gravity does not behave the way it does above the Earth or in the solar system, but in fact there are different scaling laws when you get into truly immense distances, thousands of light, opposed to you know a few light hours or a few light seconds. If that were true, it would mean that the motions that they're seeing of these galaxies are in fact observable or explainable by not invoking that 99 percent of the universe is composed of matter that has never been seen and can never be seen. In other words, we're proposing the existence of something based solely on our theory, theory is wrong, the observational conclusions will be incorrect, and you'll go down the wrong canyon. So it's interesting that these guys are going to publish a paper, which says that if you look in certain directions in space, the signals somehow are different than they are here. I obviously don't know any of the details. I need to read the paper. But what it seems to me to be approaching is the hyperdimensional model, which says that space, the structure of space, the reality of space, the laws of physics themselves are uniquely determined by what's going on in terms of mass rotating in that region of space, and that all of the space can't be viewed as uniform with the laws the same all over simultaneously from one end of the universe, whatever that means, to the other.
 
 [03:01:41] Art Bell:  
 Yeah, I really thought you might say that. Oh, it was just a guess.
 
 [03:01:45] Richard C. Hoagland:  
-Oh, just just an average guess. Just an average guess,
+Oh, just an average guess. Just an average guess,
 
 [03:01:49] Art Bell:  
 Or maybe,
@@ -2036,34 +1943,28 @@ Good morning, sir.
 Good morning. Where are you?
 
 [03:02:13] Caller 1 (Robert):  
-This is Robert, San Joaquin Valley, honor to talk with you, sir. And I, I would say that I'm sure you recall last year Wednesday, August the seventh, nineteen ninety six, is a day in history. Sir, do you, Richard?
+This is Robert, San Joaquin Valley, honor to talk with you, sir. And I would say that I'm sure you recall last year Wednesday, August the seventh, nineteen ninety six, as a day in history. Sir, do you, Richard?
 
 [03:02:36] Richard C. Hoagland:  
-Wednesday, Aug. Oh, of course, of course. That was a NASA press conference.
+Wednesday, August. Oh, of course, of course. That was a NASA press conference.
 
 [03:02:38] Caller 1 (Robert):  
-That was the ALH eight four zero zero one when they announced
+That was the ALH84001 when they announced
 
 [03:02:43] Richard C. Hoagland:  
-The microfossil
+The microfossil from Mars.
 
 [03:02:45] Caller 1 (Robert):  
-From
-
-[03:02:45] Richard C. Hoagland:  
-Mars.
-
-[03:02:45] Caller 1 (Robert):  
-Yes, sir. And David McKay, the geochemist of NASA's Johnson Space Center, he and his team said that they are convinced that there was life on Mars. and I congratulate you, sir. They're finally catching up.
+Yes, sir. And David McKay, the geochemist of NASA's Johnson Space Center, he and his team said that they are convinced that there was life on Mars. And I congratulate you, sir. They're finally catching up.
 
 [03:03:04] Richard C. Hoagland:  
 Well, thank you,
 
 [03:03:05] Caller 1 (Robert):  
-Thank you very much, sir. Thank
+Thank you very much, sir.
 
 [03:03:06] Art Bell:  
-You very much for the call. East of the Rockies, you're on the air with Richard C. Hoagland.
+Thank you very much for the call. East of the Rockies, you're on the air with Richard C. Hoagland.
 
 [03:03:12] Caller 2 (Steve):  
 Hi. Hi, Art. Steve from South Dakota.
@@ -2075,10 +1976,7 @@ Hello, Steve. Ah,
 Hi, Steve.
 
 [03:03:17] Caller 2 (Steve):  
-Hi,
-
-[03:03:19] Caller 2 (Steve):  
-Richard.
+Hi, Richard.
 
 [03:03:23] Richard C. Hoagland:  
 How are you? I won't give your secret away. No, don't do that. I'm always going to wonder what secret we're talking about. Steve has been independently researching some of the lunar data, and at a future time, Art, he has some pretty interesting things to lay out, both on our website and maybe in a program with you.
@@ -2090,13 +1988,13 @@ Okay.
 Thank you. Independent confirmations to be avidly sought.
 
 [03:03:41] Caller 2 (Steve):  
-Yes, sir. My, radio sort of faded out when I thought I heard you say, Richard, that the SDS eighty video would be made available to the public.
+Yes, sir. My radio sort of faded out when I thought I heard you say, Richard, that the STS-80 video would be made available to the public.
 
 [03:03:52] Richard C. Hoagland:  
-Yep, we're going to make them both available. We now have the first generation of SDS forty eight, which we didn't have when I did the extension of the UN. So what we're going to do is a composite tape with analysis and computer overlays, and this critical assessment by this team of aerospace professionals who literally worked out all the round of equations and to work with our space hardware for the last thirty years. And when they say this stuff is doing things that can't be done, people will believe them because they're the guys who got us to and from the moon, among other things, with old fashioned rockets. Whatever we're looking at in this video, it ain't rockets.
+Yep, we're going to make them both available. We now have the first generation of STS-48, which we didn't have when I did the extension of the UN. So what we're going to do is a composite tape with analysis and computer overlays, and this critical assessment by this team of aerospace professionals who literally worked out all the round of equations and to work with our space hardware for the last thirty years. And when they say this stuff is doing things that can't be done, people will believe them because they're the guys who got us to and from the moon, among other things, with old fashioned rockets. Whatever we're looking at in this video, it ain't rockets.
 
 [03:04:31] Caller 2 (Steve):  
-Right. Second question. I've done a four-page FAQ just a little while ago on some NASA JPL pictures of yes, yes, I got it. And they were put in there by the director of publications of Mrs. Anderson, who, incidentally, I'm going to send a fax to to respectfully request that she and your company access your paper. And they had a picture of low-heat flows with volcanic vents on the moon. On
+Right. Second question. I've done a four-page fax just a little while ago on some NASA JPL pictures of yes, yes, I got it. And they were put in there by the director of publications of Mrs. Anderson, who, incidentally, I'm going to send a fax to to respectfully request that she and your company access your paper. And they had a picture of lobate flows with volcanic vents on the moon. On
 
 [03:05:04] Richard C. Hoagland:  
 On Europa.
@@ -2105,16 +2003,16 @@ On Europa.
 Yeah. How can that be possible?
 
 [03:05:07] Richard C. Hoagland:  
-Well, it may be that this so-called planet-wide ocean or satellite-wide ocean that we've been talking about, that I was talking about, may not be not be on it. Why? There may actually be pieces of solid stuff sticking up, i.e., continents. In which case, we have an even more eerie analog to Earth in terms of Europa, and that portends a whole other discussion, which we have no time to get into tonight.
+Well, it may be that this so-called planet-wide ocean or satellite-wide ocean that we've been talking about, that I was talking about, may not be planet-wide. There may actually be pieces of solid stuff sticking up, i.e., continents. In which case, we have an even more eerie analog to Earth in terms of Europa, and that portends a whole other discussion, which we have no time to get into tonight.
 
-[03:05:30] Unknown Speaker 7:  
+[03:05:30] Unknown Speaker 6:  
 Sure.
 
-[03:05:32] Richard C. Hoagland:  
-Well, I hope to talk to you soon, and thank
+[03:05:32] Caller 2 (Steve):  
+Well, I hope to talk to you soon, and thank you, and thanks a lot, Art.
 
 [03:05:33] Art Bell:  
-You, and thanks a lot, Art. Thank you, Steve. Take care. West of the Rockies, you're on the air with Richard C. Hoagland. Hi.
+Thank you, Steve. Take care. West of the Rockies, you're on the air with Richard C. Hoagland. Hi.
 
 [03:05:43] Caller 3 (Boris):  
 Good morning, Art. I'm calling from Seattle.
@@ -2123,15 +2021,13 @@ Good morning, Art. I'm calling from Seattle.
 Seattle, yes, sir.
 
 [03:05:48] Caller 3 (Boris):  
-And well, I was trying to reach you for a couple of days. My name is Boris. We play defense from Russia originally.
+And well, I was trying to reach you for a couple of days. My name is Boris. I would say that I'm from Russia originally.
 
-[03:05:53] Art Bell:  
+[03:05:53] Richard C. Hoagland:  
 I can barely hear you, Boris.
 
-He's from
-
-[03:05:56] Richard C. Hoagland:  
-Russia.
+[03:05:56] Art Bell:  
+He's from Russia.
 
 [03:05:57] Caller 3 (Boris):  
 Right, I am from Russia, and I'm freelance
@@ -2167,51 +2063,31 @@ Real TV, yes. Right.
 So I sent a tape to them, I talked to the folks, and they called me back and said, "Unfortunately, we cannot accept it right now because we don't have a have much interest for your vote."
 
 [03:06:47] Art Bell:  
-All right. Well, if you will send it to me, I I will show some interest and watch it and and pass it on to other people. East of the Rockies, you're on
-
-[03:06:58] Art Bell:  
-The air with Richard C. Hoagland. Hi.
+All right. Well, if you will send it to me, I will show some interest and watch it and pass it on to other people. East of the Rockies, you're on the air with Richard C. Hoagland. Hi.
 
 [03:06:59] Caller 4 (Mo):  
-Hi.
-
-[03:07:00] Caller 4 (Mo):  
-This is Mo
-
-[03:07:02] Caller 4 (Mo):  
-From Chicago.
+Hi. This is Mo from Chicago.
 
 [03:07:03] Art Bell:  
 Chicago, yes, sir.
 
 [03:07:04] Caller 4 (Mo):  
-Sir, I have a question. What's your opinion
-
-[03:07:08] Caller 4 (Mo):  
-About the upcoming polar shift? Again, when is it going to be one?
+Sir, I have a question. What's your opinion about the upcoming polar shift? Again, when is it going to be one?
 
 [03:07:09] Art Bell:  
-All right, Richard. Does a polar
-
-[03:07:10] Art Bell:  
-Shift at any point seem part of the model if things continue in a direction that we hope they don't?
+All right, Richard. Does a polar shift at any point seem part of the model if things continue in a direction that we hope they don't?
 
 [03:07:22] Richard C. Hoagland:  
-Well, we know there have been shifts in the past. The problem is the precision of predicting when they will occur in the future. it's very difficult to get precision in terms of times. All we can say is it happened before and they will happen again. The problem is pinning down when.
+Well, we know there have been shifts in the past. The problem is the precision of predicting when they will occur in the future. It's very difficult to get precision in terms of times. All we can say is it happened before and they will happen again. The problem is pinning down when.
 
 [03:07:42] Art Bell:  
-All right. First time caller line. You're on the air with Richard C.
-
-[03:07:46] Art Bell:  
-Hoagland. Hi.
+All right. First time caller line. You're on the air with Richard C. Hoagland. Hi.
 
 [03:07:47] Caller 5:  
 Hello. Hello. Hey. Is this? Who is this?
 
 [03:07:50] Art Bell:  
-Well,
-
-Who who are you calling?
+Well, who are you calling?
 
 [03:07:51] Caller 5:  
 Oh, I'm calling you. I'm totally shocked that I got through. Okay. Okay. Yeah. The radio's on, so I thought, and I didn't.
@@ -2220,15 +2096,15 @@ Oh, I'm calling you. I'm totally shocked that I got through. Okay. Okay. Yeah. T
 Turn it off.
 
 [03:07:59] Caller 5:  
-Oh yeah. Okay. I turn it off. Okay. I have something interesting that well might interest you guys. I I'm from Auburn, Washington.
+Oh yeah. Okay. I turn it off. Okay. I have something interesting that well might interest you guys. I'm from Auburn, Washington.
 
 [03:08:08] Art Bell:  
 Yes.
 
 [03:08:08] Caller 5:  
-Okay. There's a super mall here. That has the Navy store here.
+Okay. There's a super mall here that has the Old Navy store here.
 
-[03:08:18] Unknown Speaker 27:  
+[03:08:18] Unknown Speaker 13:  
 Okay. Okay.
 
 [03:08:21] Caller 5:  
@@ -2252,7 +2128,7 @@ Exactly.
 [03:09:37] Caller 5:  
 You know what I'm talking about? Yeah. You know, and so it was just weird because I went in. She never looked up at me once, not even once. No eye contact. But I, I just decided to leave. But I, I said, well, can you tell me where the nearest bathroom is? Because I'm four months along, pregnant, you know, first I had to go to the bathroom at the wrong time. But she goes, yes. She goes, the closest one is right outside the doorway, down the hall, and to the right. So before, which is stupid, what I did is I did exactly what she said. But I went down this hallway in the mall, thinking you know it's just a hallway in the mall, never looking up to see what the hallway sign said above where I was going, right? I went down this hallway. I swear to you, this is a hundred percent true story. I have no reason to lie. I went down this hallway, which had cameras, you know, like cameras when you see in the malls, in the hallways. But then I took a left because then it did say down there that there was a bathroom, and I saw two huge rooms with cast iron like steel doors, and they said that there was there showers, shower rooms which I don't know why they have in the mall, but I'm just trying to everything I saw down there. Then I saw someone opening a door. I was a man dressed like she was, but it was a man. I mean he had this head set on too.
 
-[03:10:52] Unknown Speaker 27:  
+[03:10:52] Unknown Speaker 13:  
 Mm-hmm.
 
 [03:10:53] Caller 5:  
@@ -2265,13 +2141,10 @@ What were they doing?
 I have no idea. I can only tell you that I saw one. Are you not? Hello.
 
 [03:11:09] Richard C. Hoagland:  
-Were they sitting at desks or
-
-[03:11:10] Richard C. Hoagland:  
-Consoles?
+Were they sitting at desks or consoles?
 
 [03:11:11] Caller 5:  
-No, no, walking. They're walking, and I couldn't see. See, I only got in here because I'm walking towards the bathroom. So one of them walks into this room. He opens the door, so I just see a crack. So no, I was no one showed me in or anything. But I thought it was really strange, and I thought it was strange that there were shower rooms and there was hundreds of rooms down there that weren't they didn't like they did they weren't entrances. You know, like I've worked in a mall before, and I've worked like you walk out of the back of the office and it'll say you know enter this exit or whatever to go back into your own little store. You know, and they they weren't marked like the stores.
+No, no, walking. They're walking, and I couldn't see. See, I only got in here because I'm walking towards the bathroom. So one of them walks into this room. He opens the door, so I just see a crack. So no, I was no one showed me in or anything. But I thought it was really strange, and I thought it was strange that there were shower rooms and there was hundreds of rooms down there that weren't they didn't like they did they weren't entrances. You know, like I've worked in a mall before, and I've worked like you walk out of the back of the office and it'll say you know enter this exit or whatever to go back into your own little store. You know, and they weren't marked like the stores.
 
 [03:11:52] Art Bell:  
 Well, there you go, Richard.
@@ -2337,10 +2210,10 @@ No, I agree. All right, we're at the end of another program.
 Oh no, already?
 
 [03:13:13] Art Bell:  
-Oh yes. Oh, you must understand that from from the way the sun is coming up.
+Oh yes. Oh, you must understand that from the way the sun is coming up.
 
 [03:13:19] Richard C. Hoagland:  
-Oh, that's what that stuff was coming. Oh, I I wondered it was getting light out. Anyway, you've done it again.
+Oh, that's what that stuff was coming. Oh, I wondered it was getting light out. Anyway, you've done it again.
 
 [03:13:26] Art Bell:  
 Yeah. Well, you've done it again. Thank you, Richard. And it's not a goodbye. It's until next time, and I have a feeling that's not going to be far away.
