@@ -1122,11 +1122,8 @@ I think a lot of people are ready for that.
 [02:34:16] Art Bell:  
 What is it? Yes, what is it? What is it? What is it?
 
-[02:34:18] Unknown Speaker 3:  
-Okay.
-
 [02:34:18] John Hogue:  
-The the first the first thing is we don't live in a democracy. We will confront the fact that we live in a mobocracy, where the mob rules, and that usually leads inherently into a period of fascism, which I'm talking about.
+Okay, the the first the first thing is we don't live in a democracy. We will confront the fact that we live in a mobocracy, where the mob rules, and that usually leads inherently into a period of fascism, which I'm talking about.
 
 [02:34:36] Art Bell:  
 If it's not democracy, I'm sorry, John. If it's not democracy, how can we get beyond it?
@@ -1182,7 +1179,7 @@ Ah, oh well, that would have cleared it all up. A caller, anything else?
 [02:38:36] John Hogue:  
 You're my editor.
 
-[02:38:37] Unknown Speaker 4:  
+[02:38:37] Unknown Speaker 3:  
 Anything,
 
 [02:38:40] Art Bell:  
@@ -1283,7 +1280,7 @@ Hello, my name is Dan. I'm from Saint Paul, Minnesota.
 [02:46:55] Art Bell:  
 Okay.
 
-[02:46:57] Unknown Speaker 5:  
+[02:46:57] Unknown Speaker 4:  
 Hi,
 
 [02:46:57] Caller 11 (Dan):  
@@ -1381,7 +1378,7 @@ Hi.
 [02:52:18] Caller 13:  
 Hi. Okay. Is it me?
 
-[02:52:20] Unknown Speaker 4:  
+[02:52:20] Unknown Speaker 3:  
 It is you. Who else could it be?
 
 [02:52:25] Art Bell:  
@@ -1435,7 +1432,7 @@ That is because of a very interesting thing that I'm studying that deals with co
 [02:55:02] Art Bell:  
 Hogue, hello. Hello. Hi.
 
-[02:55:06] Unknown Speaker 6:  
+[02:55:06] Unknown Speaker 5:  
 Hi.
 
 [02:55:07] Art Bell:  
@@ -1477,7 +1474,7 @@ Hey, how's it going, guys? Well, my question was. My question is, it was the las
 [02:58:28] John Hogue:  
 Well, Art wanted a simple yes or no from me, but actually I was going to actually expose a mistake of mine in predictions that we had on this show. But now that you've re asked the question, I can talk about something I got wrong. Okay. I said that, and may I mean maybe I won't get it wrong, but we're getting very close. I said that some of our on on his show long ago, I said that around the middle of this decade we would probably find that the planets that we're looking at with our new telescopes will see artificial light or something in evidence in the spectrum that shows a civilization is existing in a nearby world, and that is how we will come to understand that there is extraterrestrial life, and it will become a mainstream understanding. Now we're getting really close to me being wrong on that.
 
-[02:59:14] Unknown Speaker 7:  
+[02:59:14] Unknown Speaker 6:  
 Okay.
 
 [02:59:16] Art Bell:  
