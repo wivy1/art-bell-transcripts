@@ -89,7 +89,7 @@ Hold on a minute. This is Merle Haggard, the only one I know of that sings count
 Hey there, Art Bell. This is your friend Michael Harrison, editor of Talkers Magazine, the trade publication in talk radio, and also occasional weekend broadcaster on the Talk Radio Countdown Show heard across the nation. Taking this opportunity to wish you a very happy birthday, and certainly also to congratulate you on, according to our research, being the number four most listened to talk show host in America. And of course, you are getting kind of old, and if you're able to hang in there, maybe soon you'll be number three, two, and one. But you're definitely a testimony to how people can continue to live productive lives into their senior years. Nevertheless, I'm only kidding. Best wishes to your continued success and happy birthday, Art.
 
 [00:09:19] Bob Crane (recording):  
-This is Bob Crane from C. Crane Company. Art, happy 52nd birthday. This is a significant event indeed, and a few significant thoughts come to mind, which is a significant event in itself. Sometimes, Area 51 is 52 miles away, and there are 52 weeks until your next birthday. And select antennas are on sale tonight for $52. Seriously, have a happy birthday from all of us here at C. Crane Company, and thanks.
+This is Bob Crane from C. Crane Company. Art, happy 52nd birthday. This is a significant event indeed, and a few significant thoughts come to mind, which is a significant event in itself. Sometimes, Area 51 is 52 miles away, and there are 52 weeks until your next birthday. And Select-A-Tennas are on sale tonight for $52. Seriously, have a happy birthday from all of us here at C. Crane Company, and thanks.
 
 [00:09:45] Whitley Strieber (recording):  
 It's Whitley. I want to wish you a happy 413th birthday, or whatever it is, maybe the 412. Many happy returns of the day, and I will wish you a happy birthday on behalf of Victor too, but this is not and never has been Victor.
@@ -131,7 +131,7 @@ So Bob Crane really was onto something.
 Absolutely.
 
 [00:15:23] Art Bell:  
-And the select antenna is $52 tonight. It's almost too much.
+And the Select-A-Tenna is $52 tonight. It's almost too much.
 
 [00:15:28] Richard C. Hoagland:  
 Furthermore, in specific honor of the day that Art Bell was born, we move gently Hale Bopp out of Orion tonight.
@@ -1047,7 +1047,7 @@ Hold on a minute. This is Merle Haggard, the only one I know of that sings count
 Hey there, Art Bell. This is your friend Michael Harrison, editor of Talkers Magazine, the trade publication in talk radio, and also occasional weekend broadcaster on the talk radio countdown show heard across the nation. Taking this opportunity to wish you a very happy birthday, and certainly also to congratulate you on, according to our research, being the number four most listened to talk show host in America. And of course, you are getting kind of old, and if you're able to hang in there, maybe soon you'll be number three, two, and one. But you're definitely a testimony to how people can continue to live productive lives into their senior years. Nevertheless, I'm only kidding. Best wishes to you, continued success, and happy birthday, Art.
 
 [01:29:56] Bob Crane (recording):  
-This is Bob Crane from C Crane Company. Art, happy 52nd birthday. This is a significant event indeed, and a few significant thoughts come to mind, which is a significant event in itself. Sometimes, Area 51 is 52 miles away, and there are 52 weeks until your next birthday. And select antennas are on sale tonight for $52. Seriously, have a happy birthday from all of us here at C. Crane Company, and thanks.
+This is Bob Crane from C. Crane Company. Art, happy 52nd birthday. This is a significant event indeed, and a few significant thoughts come to mind, which is a significant event in itself. Sometimes, Area 51 is 52 miles away, and there are 52 weeks until your next birthday. And Select-A-Tennas are on sale tonight for $52. Seriously, have a happy birthday from all of us here at C. Crane Company, and thanks.
 
 [01:30:22] Whitley Strieber (recording):  
 Hi, Art. It's Whitley. I want to wish you a happy 413th birthday, or whatever it is, maybe the 412. Many happy returns of the day, and I will wish you a happy birthday on behalf of Victor too. But this is not, and never has been, Victor.
