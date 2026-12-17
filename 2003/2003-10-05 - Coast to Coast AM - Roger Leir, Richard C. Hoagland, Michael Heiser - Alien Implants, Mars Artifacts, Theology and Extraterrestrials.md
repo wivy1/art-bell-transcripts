@@ -2212,7 +2212,7 @@ We are taping it, and if you go to Mike's site, you'll see a videotape discount.
 Yeah, a lot of people are going to want to do that.
 
 [02:11:51] Richard C. Hoagland:  
-Exactly. Yeah. So that number for the God, Man, and ET video-actually, it's seven videos, nine hours total-is. is one eight hundred three five zero four six three nine. That's one eight hundred three five zero four six three nine. There are people not there right now. There's a tape machine. If you leave your phone number, they will call you back. Everybody who calls will get a call back, and you just put your name on the list for the pre-order discount, and that's good up until the day of the conference.
+Exactly. Yeah. So that number for the God, Man, and ET video-actually, it's seven videos, nine hours total-is. is 1-800-350-4639. That's 1-800-350-4639. There are people not there right now. There's a tape machine. If you leave your phone number, they will call you back. Everybody who calls will get a call back, and you just put your name on the list for the pre-order discount, and that's good up until the day of the conference.
 
 [02:12:29] Art Bell:  
 All right, Richard, you mentioned Buddhists.
@@ -2512,7 +2512,7 @@ Okay, it's on the it's the University of Wisconsin-Parkside campus, which is in 
 Okay. And again, you know, if you can't make it there, then there's going to be a videotape available, and I I suspect because yeah, several seven tapes, seven tapes,
 
 [02:32:39] Richard C. Hoagland:  
-Hours and hours, and the number for that is one eight hundred three five zero four six three nine one eight hundred three five zero four six three nine. If you call now, you'll get a nice tape recording. Leave your number. They'll call you back. They'll take down your information, and you will get a discount for pre-ordering up until two weeks from now, which is the twenty-fifth, the day of the conference.
+Hours and hours, and the number for that is 1-800-350-4639 1-800-350-4639. If you call now, you'll get a nice tape recording. Leave your number. They'll call you back. They'll take down your information, and you will get a discount for pre-ordering up until two weeks from now, which is the twenty-fifth, the day of the conference.
 
 [02:33:03] Art Bell:  
 Richard, if and Mike, if if Brookings, just for the sake of discussion, if Brookings was right then, and they're right now, and you wanted to change that, how would you do it?
@@ -2818,7 +2818,7 @@ It will be in Kenosha, Wisconsin, which is just south of Milwaukee, and the numb
 That's a good deal. All right.
 
 [02:49:06] Richard C. Hoagland:  
-There are links on Enterprise main page, and if you want an eight hundred number to get the videos, if you can't make it to Kenosha, it's one eight hundred three five zero four six three nine.
+There are links on Enterprise main page, and if you want an eight hundred number to get the videos, if you can't make it to Kenosha, it's 1-800-350-4639.
 
 [02:49:18] Art Bell:  
 All right, you two. Good night.
