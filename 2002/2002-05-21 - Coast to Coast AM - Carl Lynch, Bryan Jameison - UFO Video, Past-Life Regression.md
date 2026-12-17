@@ -11,7 +11,7 @@ From the high desert and the Great American Southwest, I bid you good evening, g
 Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the Toll-Free International Line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:20:30] Art Bell:  
-Wow. Under the category of Ask and Ye Shall Receive, the man who took the video, Carl, the one that I just sent you up there to see, the one that I told you is pretty close to close encounters of the third kind. This incredible craft, this nighttime video of this craft. I've got Carl's telephone number and I actually have Carl on the line. Thank you, Keith Rowland. It got emailed right away, so I'm coming up in a moment. The man who this amazing video, Carl. Well, all right. Again, the video I've got up on my website right now is so kick-ass. I mean, it's just unbelievable. You don't get many of this quality ever, ever. And it's in it's under What's New, Video UFO at Night. It says, and here's the man who took the video. How's that for karma? His name is Carl. Carl, welcome to the program.
+Wow. Under the category of Ask and Ye Shall Receive, the man who took the video, Carl, the one that I just sent you up there to see, the one that I told you is pretty close to close encounters of the third kind. This incredible craft, this nighttime video of this craft. I've got Carl's telephone number and I actually have Carl on the line. Thank you, Keith Rowland. It got emailed right away, so I'm coming up in a moment. The man who took this amazing video, Carl. Well, all right. Again, the video I've got up on my website right now is so kick-ass. I mean, it's just unbelievable. You don't get many of this quality ever, ever. And it's in it's under What's New, Video UFO at Night. It says, and here's the man who took the video. How's that for karma? His name is Carl. Carl, welcome to the program.
 
 [00:21:37] Carl Lynch:  
 Thank you very much. All right, glad to be here.
@@ -410,7 +410,7 @@ Uh huh.
 Is going to be on the program. Ah, that's actually coming up Thursday, not Friday. Thursday night, Friday morning. Okay. Donna Good Higbee on human invisibility, spontaneous human invisibility.
 
 [00:38:14] Caller 2 (Marie):  
-Oh, that's because from this catalog, I bought this book called "Invisibility and Levitation."
+Oh, that's good, because from this catalog, I bought this book called "Invisibility and Levitation."
 
 [00:38:19] Art Bell:  
 We've had a really hard time tracking her down,
@@ -1145,7 +1145,7 @@ Well, if past lives are real and if reincarnation is real, then at least on some
 Sure, and it is, and it is. Yeah, yeah. But that doesn't prove that the person you're regressing was the person they're talking about in the regression. It just proves that they know something about that former person that they would have no logical way of knowing. I've done that. I've gone to past life settings with people, and we've checked it out, and it's held water. Dr. Ian Stevenson of the University of Virginia.
 
 [01:17:17] Art Bell:  
-I've interviewed him.
+I've interviewed him a lot.
 
 [01:17:19] Bryan Jameison:  
 Have you? Well, he came up with all kinds of spontaneously recalled past lives, usually of children, where they we were coming up with data that they would have no way of fantasizing.
@@ -1904,7 +1904,7 @@ Oh, that's a great story. Apparently they do.
 They don't. I haven't found any evidence of animals reincarnating as human. But I'll bump onto people who have had the same cat or the same entity as a cat for thousands of years, or dogs, or whatever. Yeah.
 
 [02:03:17] Caller 4:  
-Yeah, and they seem to do the same exact things, have the same little traits, and they never knewed each other. It's just we got a stray cat, another one stray cat, but it stared at the same spot where the fish tank was. It was no longer there, and there's no reason for the cat to sit there all the time staring at one spot.
+Yeah, and they seem to do the same exact things, have the same little traits, and they never knewed each other. It's just like when we've got a stray cat, another one stray cat, but it stared at the same spot where the fish tank was. It was no longer there, and there's no reason for the cat to sit there all the time staring at one spot.
 
 [02:03:32] Bryan Jameison:  
 No animals. From what I've seen, animals do reincarnate, but they don't come back as human.
@@ -2492,7 +2492,7 @@ Of lives.
 What's wrong with that?
 
 [02:33:01] Art Bell:  
-Well, I'm not sure there's anything wrong.
+Well, I'm not sure there's anything wrong with that.
 
 [02:33:04] Bryan Jameison:  
 If you're enjoying it, if you're doing what you're meant to be doing, you're going to enjoy being here. You wouldn't want to be anywhere else. So I, you know, I think that's good.
