@@ -11,7 +11,7 @@ Looking briefly at the world news, I see that the big health care vote is about 
 
 And this is very, very interesting. A couple of items are very interesting. One is the Big Bang machine, the Big Collider. Scientists switched on the world's largest atom smasher Friday night for the very first time since the $10 billion machine suffered a spectacular failure. That was about a year ago. It took one year of repairs before beams of protons finally went happily circulating around late Friday in the Large Hadron Collider for the first time since it was heavily damaged by nothing more than a simple electrical fault. Now, as you know, it's going to be so interesting to see what happens with this because there are those who believe that the Large Collider is actually being sabotaged from the future. In other words, it could be the end of all mankind. There are a few who believe that. You never know. Making black holes, you never know, right? So some people believe that, and we'll have to see. This is only the beginning. They've got it working apparently again in some fashion, and I don't know when they plan to try to make a black hole, but I assume they'll take it slowly. And I'm sure that something like a large bird will fly in and destroy the whole thing. And if that happens, that's going to give a lot of weight to that sabotage from the future thing. And then this, a Vatican researcher, has rekindled the age-old debate over the Shroud of Turin, saying that faint writing on the linen is now proving that it was indeed the burial cloth of Jesus. Experts say the historian may be reading too much into the markings, and they stand by carbon dating that points to the shroud being a medieval forgery. But Barbara Frale, a researcher at the Vatican Archives, says - listen carefully now - in a new book, that she used computer-enhanced images of the shroud to decipher family, rather, faintly written words in - get this - Greek, Latin, and Aramaic, scattered all across the cloth. So maybe it is real. Aramaic, huh? That's kind of how the world looks at the moment. Until they really get that Large Hadron Collider going and create their first black hole, and then who knows if we'll have a world.
 
-All right. Following a break, we're going to have a very interesting program. Starfire Tor. I've never interviewed her. I know George has, but her subject is time, and I'm absolutely fascinated with time. Always have been. Always will be. Starfire Tor is going to talk about time in several different respects, and Whitley Strieber will join us 30 minutes or so into the show. Starfire Tor is a respected PSI researcher, scholar, author, and experiencer - means she's part of this - who discovered the unified field theory of PSI (that alone is interesting), time shifts, the core matrix, and has developed applied reality shift PSI science, including reality shift manifestation. These are going to all require definitions for us. Explanation. Starfire Tor has published many research reports and investigations. Was the head science writer for Quest Magazine. Wow, and at one time was a chief brain at a private think tank. Starfire Tor, is currently working on her innovative interactive television series, Earth Quirks, which incorporates her cutting edge research and discoveries. She has vast knowledge. She's published works, lectures, interviews, field investigations, internet presence. Starfire Tor is also writing her first how-to book, Reality Shift Manifestation, which is based on the manifestation protocols she developed over years of research. So this is going to be one way or the other a very, very interesting program. And again, we'll be joined by Whitley Strieber at some point. With all that in mind, we'll take a quick break and we'll get underway. It's very interesting. Just before we bring on Starfire, Jeremy - I'll give his last name - in Tal Afar, Iraq is listening to me right now, and I guess I ignore the fact that you know we're on around the world. So he listens. He says, "Hi, Art, welcome back. I'm a soldier in Iraq who listens to Coast to Coast AM from 9 a.m. to 1 p.m." So there you go. It really is all around the world. "I've been listening since you were the regular host in the late '90s. Wish I could hear you more often. Take care, buddy. Jeremy." So there you go, all the way on the other side of the world in Iraq. Be safe, Jeremy. All right, Starfire Tor, welcome to Coast to Coast AM. I should say, welcome back.
+All right. Following a break, we're going to have a very interesting program. Starfire Tor. I've never interviewed her. I know George has, but her subject is time, and I'm absolutely fascinated with time. Always have been. Always will be. Starfire Tor is going to talk about time in several different respects, and Whitley Strieber will join us 30 minutes or so into the show. Starfire Tor is a respected PSI researcher, scholar, author, and experiencer - means she's part of this - who discovered the unified field theory of PSI (that alone is interesting), time shifts, the core matrix, and has developed applied reality shift PSI science, including reality shift manifestation. These are going to all require definitions for us. Explanation. Starfire Tor has published many research reports and investigations. Was the head science writer for Quest Magazine. Wow, and at one time was a chief brain at a private think tank. Starfire Tor is currently working on her innovative interactive television series, *Earthquirks*, which incorporates her cutting-edge research and discoveries. She has vast knowledge. She's published works, lectures, interviews, field investigations, internet presence. Starfire Tor is also writing her first how-to book, Reality Shift Manifestation, which is based on the manifestation protocols she developed over years of research. So this is going to be one way or the other a very, very interesting program. And again, we'll be joined by Whitley Strieber at some point. With all that in mind, we'll take a quick break and we'll get underway. It's very interesting. Just before we bring on Starfire, Jeremy - I'll give his last name - in Tal Afar, Iraq is listening to me right now, and I guess I ignore the fact that you know we're on around the world. So he listens. He says, "Hi, Art, welcome back. I'm a soldier in Iraq who listens to Coast to Coast AM from 9 a.m. to 1 p.m." So there you go. It really is all around the world. "I've been listening since you were the regular host in the late '90s. Wish I could hear you more often. Take care, buddy. Jeremy." So there you go, all the way on the other side of the world in Iraq. Be safe, Jeremy. All right, Starfire Tor, welcome to Coast to Coast AM. I should say, welcome back.
 
 [00:12:10] Starfire Tor:  
 Hello, Art. Nice to meet you.
@@ -47,19 +47,19 @@ Before we get into the, you know, we've got a bunch of questions that I guess yo
 Oh, I have. You know, when I actually made my discoveries of time shifts and coexisting timelines and time slips, I wasn't looking to solve the mystery of time. I was actually trying to solve the mystery of paranormal events and other anomalies and enigmas that happen on the planet. And it's my research that actually brought me to the moment when I had that eureka moment in research, where I tripped across what I've now discovered. And in that, I discovered the source and nature of time itself, and the fact that we don't actually live in a singular timeline that is in the now and has a past and has a forward, but we are actually involved in many coexisting timelines, each slightly, just a little bit altered from the next, and they are separated not as parallel timelines because there's really no such thing. It's actually altered by frequencies, very much the way that your radio show, if it's going out as a broadcast medium, you have all of these radio stations and you tune in the station that you want, and that's what you'll hear. But it doesn't mean that every other broadcasting radio station in the world has suddenly stopped functioning. No, it's still there, and it's not in a parallel world. It's just slightly altered by frequency. So these coexisting timelines function very much the same way.
 
 [00:15:05] Art Bell:  
-Theoretical physicists now are talking about as many as eleven separate dimensions. Are you in agreement with that thought? Are there different dimensions as such?
+Theoretical physicists now are talking about as many as 11 separate dimensions. Are you in agreement with that thought? Are there different dimensions as such?
 
 [00:15:20] Starfire Tor:  
-Well, I'm always happy any time that the quantum researchers step into the fray and begin to talk about that there are more than one timeline, whether they call it timelines or dimensions or multiple worlds. Right now, anyone who would be calling it eleven dimensions, I'm just going to sit back and let them work through their own research because they have a ways to go if that's where they're at. But I applaud them for stepping out and bringing it into the public, just as I have.
+Well, I'm always happy any time that the quantum researchers step into the fray and begin to talk about that there are more than one timeline, whether they call it timelines or dimensions or multiple worlds. Right now, anyone who would be calling it 11 dimensions, I'm just going to sit back and let them work through their own research because they have a ways to go if that's where they're at. But I applaud them for stepping out and bringing it into the public, just as I have.
 
 [00:15:57] Art Bell:  
 Okay, you said you discovered the source and nature of time itself. The way I understand things, before there was anything, before there was a big bang, Starfire, there was nothing essentially a great empty vacuum, and then there was the big bang. As soon as you had the big bang, then you had two objects, and a lot more than two objects. But as soon as you have at least two, then you have movement of two objects that you can measure, and once you can begin to measure, then you can begin to measure time. So time must have begun, I guess, when the Big Bang began, with no objects, no movement. There could be no measure, so there could be no time. Does that seem logical to you? You said you discovered the source and nature of time.
 
 [00:16:49] Starfire Tor:  
-Actually, there are two distinct ways that the brain understands the creation of everything, as you were discussing, and the Big Bang theory, and that actually works. However, there is another layer, a deeper one. You see, we are actually in a biological, what I call a core matrix, and that core matrix functions as a computer's hard drive. Except this hard drive, the core matrix, is life. It's not just a machine, and everything that we experience in our consciousness happens because there is a program running in this core matrix. And part of that program, which spawns the universe, the world, and everything we see, has its own physics. But the deeper physics is actually sourced through the core matrix. And what I do is I find a way to blend both worlds without interloping one into the other. So the Big Bang exists, all of quantum physics exists, but you have to know about the core matrix because if you don't, you're not going to understand the actual true nature of how the world works, and that includes the paranormal anomalies, ghosts, hauntings, time travel, the way that our world seems to slightly alter from time to time, odd things like that. All of these phenomena are explained from my research and my discoveries. And it's
+Actually, there are two distinct ways that the brain understands the creation of everything, as you were discussing, and the Big Bang theory, and that actually works. However, there is another layer, a deeper one. You see, we are actually in a biological, what I call a core matrix, and that core matrix functions as a computer's hard drive. Except this hard drive, the core matrix, is life. It's not just a machine, and everything that we experience in our consciousness happens because there is a program running in this core matrix. And part of that program, which spawns the universe, the world, and everything we see, has its own physics. But the deeper physics is actually sourced through the core matrix. And what I do is I find a way to blend both worlds without interloping one into the other. So the Big Bang exists, all of quantum physics exists, but you have to know about the core matrix because if you don't, you're not going to understand the actual true nature of how the world works, and that includes the paranormal anomalies, ghosts, hauntings, time travel, the way that our world seems to slightly alter from time to time, odd things like that. All of these phenomena are explained from my research and my discoveries. And it's-
 
 [00:18:39] Art Bell:  
-Brad- Brad's. I'm sorry, Brad Steiger. There's a slight delay between this side of the world and that, so it causes us to collide every now and then. Brad Steiger and I wrote a book called "The Source," and it-I don't know if you ever had a chance to peruse it, but the basic tenet is that everything you described, all of these phenomena, are sourced in roughly the same place. It all comes from the same place, and I take it, though you may not, we may not agree on the place, that you feel the same way.
+Brad- Brad's. I'm sorry, Brad Steiger. There's a slight delay between this side of the world and that, so it causes us to collide every now and then. Brad Steiger and I wrote a book called "The Source," and it- I don't know if you ever had a chance to peruse it, but the basic tenet is that everything you described, all of these phenomena, are sourced in roughly the same place. It all comes from the same place, and I take it, though you may not, we may not agree on the place, that you feel the same way.
 
 [00:19:14] Starfire Tor:  
 All I can say because I have to research it from the position of being in this human body, using this human brain.
@@ -77,30 +77,30 @@ One quick question, because we're on a break, was all of this created?
 Oh yes.
 
 [00:20:11] Art Bell:  
-Yes, all created. All right. Well, that's what I wanted to know. My guest is Starfire Tor, and we're talking about several. Actually, we're talking about almost all of the paranormal. But we're going to talk about specifically time shifts and some weird things that do occur with time, and they really do occur. I'm sure many of you have had these experiences. So, Starfire Tor, Whitley Strieber. I'm Art Bell for George Noory, and we'll be right back. You are indeed all the way from the Philippines in Southeast Asia. Great to be here. Hop, skip, and a jump from Bangkok or Hong Kong. It's all about an hour, hour and a half plane flight away. So that's where we are, and it is never, ever, I guess, normal for me to feel that I can sit here in Southeast Asia and speak to all of you around the world, all across the world, from so far away, it's just amazing. I don't think that anybody has ever ever done a long form talk show. I mean, I've got a lot of admiration for Premiere Radio to be able to have the guts to even try this. It's just astounding. All right, my guest is Starfire Tor, and we're talking about time. We'll be joined shortly by Whitley Strieber. But this has been a fascination all my life. We may not really know about the nature of time, the true nature of time, until we get that unified field theory that Einstein was working so hard on, that may be the moment, or there may never be a moment until we meet our creator. Then we may know. We'll be right back.
+Yes, all created. All right. Well, that's what I wanted to know. My guest is Starfire Tor, and we're talking about several. Actually, we're talking about almost all of the paranormal. But we're going to talk about specifically time shifts and some weird things that do occur with time, and they really do occur. I'm sure many of you have had these experiences. So, Starfire Tor, Whitley Strieber. I'm Art Bell for George Noory, and we'll be right back. You are indeed all the way from the Philippines in Southeast Asia. Great to be here. Hop, skip, and a jump from Bangkok or Hong Kong. It's all about an hour, hour and a half plane flight away. So that's where we are, and it is never, ever, I guess, normal for me to feel that I can sit here in Southeast Asia and speak to all of you around the world, all across the world, from so far away, it's just amazing. I don't think that anybody has ever, ever done a long-form talk show. I mean, I've got a lot of admiration for Premiere Radio to be able to have the guts to even try this. It's just astounding. All right, my guest is Starfire Tor, and we're talking about time. We'll be joined shortly by Whitley Strieber. But this has been a fascination all my life. We may not really know about the nature of time, the true nature of time, until we get that unified field theory that Einstein was working so hard on, that may be the moment, or there may never be a moment until we meet our creator. Then we may know. We'll be right back.
 
-I'd like to remind everybody that you can email me. I'd love to get emails, and I answer as many as I'm able to. I'm Art Bell, A-R-T-B-E-L-L at `mindspring.com`. `artbell@mindspring.com`. Now, Joe in, I believe it's Centertown, Kentucky, is being critical and says "She says that the different timelines are separated by, in quotes, frequency. Frequency," says Joe, "requires something to be vibrating. What's vibrating? How does one measure the frequency? Requires some real measurable physics, otherwise it's not science." Well, I'm not sure that she claims that it is. Certainly, she doesn't claim to be a physicist just to have discovered some oddities in time, Joe. And by the way, with regard to your comment on frequency, what about strings, Joe? I'm sure you've had an opportunity to listen to Michio Kaku, Doctor Kaku, who talks frequently about other dimensions, which is why I mentioned them, and string theory, of which he was a co-author of the discovery of string theory, and that that would be the theory of vibrating strings. Yes. All right, Starfire, welcome back.
+I'd like to remind everybody that you can email me. I'd love to get emails, and I answer as many as I'm able to. I'm Art Bell, A-R-T-B-E-L-L at `mindspring.com`. `artbell@mindspring.com`. Now, Joe in, I believe it's Centertown, Kentucky, is being critical and says "She says that the different timelines are separated by, in quotes, frequency. Frequency," says Joe, "requires something to be vibrating. What's vibrating? How does one measure the frequency? Requires some real measurable physics, otherwise it's not science." Well, I'm not sure that she claims that it is. Certainly, she doesn't claim to be a physicist just to have discovered some oddities in time, Joe. And by the way, with regard to your comment on frequency, what about strings, Joe? I'm sure you've had an opportunity to listen to Michio Kaku, Doctor Kaku, who talks frequently about other dimensions, which is why I mentioned them, and string theory, of which he was a co-author of the discovery of string theory, and that would be the theory of vibrating strings. Yes. All right, Starfire, welcome back.
 
 [00:23:16] Starfire Tor:  
 Thank you.
 
 [00:23:21] Art Bell:  
-We're going to bring Whitley on shortly, but before we do, I you know I want to get an idea of what you consider a time shift to be.
+We're going to bring Whitley on shortly, but before we do, I- you know, I want to get an idea of what you consider a time shift to be.
 
 [00:23:31] Starfire Tor:  
-A time shift occurs when the conscious world around you, the everyday reality that you are used to, suddenly alters. Something in it alters. One of the more recognizable time shifts is when someone is very aware of time because they've looked at their watch and they walk into a building to a meeting, let's say at two p.m. They're in the meeting for about an hour, and as they're leaving, it's suddenly 11 a.m. 11 a.m. Time has shifted. Why? They don't know. Suddenly, they find that the meeting was always for 10 a.m., but they have an actual memory marker that the meeting was for two. They were there at two, and suddenly there's been this change, and they don't know what to make of it. This happens to people all the time when time shifts. What has actually happened is the entire timeline has been altered, and I always talk about it in terms of computers and also frequencies because that's the best way for me to communicate in a way that most people can understand. Obviously, it's a much deeper, more complex science than that. So, this is the type of anomaly that not only was I researching, but that I've experienced on a number of occasions. Was it just the locale where time was shifting? And then I began to write articles, including Quest Magazine, about people who had experienced driving up and down the street where they live, where they've driven up and down thousands of times, and all of a sudden, right there, just a couple of houses away, is a whole completely other home. It's not the house that was there when they went away for lunch, and they come back, and there's completely other building. Now, everyone in the neighborhood says, "What are you talking about? That's the house that's always been there." But this person has a memory marker, and they're not crazy. That says no, there has been a change. Someone can have a favorite shirt, and it might be yellow in color, and they hang it up, and the next day they pull it out, and it's blue, and it's not because it went through the wash and came out wrong. No, something has altered. These literally happen with absolutely no scientific reasoning. In fact, no scientist except myself ever really tackled these anomalies, and this is what I mean by a time shift. That's the simplest way that people actually experience them.
+A time shift occurs when the conscious world around you, the everyday reality that you are used to, suddenly alters. Something in it alters. One of the more recognizable time shifts is when someone is very aware of time because they've looked at their watch and they walk into a building to a meeting, let's say at 2 p.m. They're in the meeting for about an hour, and as they're leaving, it's suddenly 11 a.m. 11 a.m. Time has shifted. Why? They don't know. Suddenly, they find that the meeting was always for 10 a.m., but they have an actual memory marker that the meeting was for 2. They were there at 2, and suddenly there's been this change, and they don't know what to make of it. This happens to people all the time when time shifts. What has actually happened is the entire timeline has been altered, and I always talk about it in terms of computers and also frequencies because that's the best way for me to communicate in a way that most people can understand. Obviously, it's a much deeper, more complex science than that. So, this is the type of anomaly that not only was I researching, but that I've experienced on a number of occasions. Was it just the locale where time was shifting? And then I began to write articles, including Quest Magazine, about people who had experienced driving up and down the street where they live, where they've driven up and down thousands of times, and all of a sudden, right there, just a couple of houses away, is a whole completely other home. It's not the house that was there when they went away for lunch, and they come back, and there's completely other building. Now, everyone in the neighborhood says, "What are you talking about? That's the house that's always been there." But this person has a memory marker, and they're not crazy. That says no, there has been a change. Someone can have a favorite shirt, and it might be yellow in color, and they hang it up, and the next day they pull it out, and it's blue, and it's not because it went through the wash and came out wrong. No, something has altered. These literally happen with absolutely no scientific reasoning. In fact, no scientist except myself ever really tackled these anomalies, and this is what I mean by a time shift. That's the simplest way that people actually experience them.
 
 [00:26:17] Art Bell:  
 Okay, I know what you're saying because it's occurred to me, and I think it's occurred to most people. I, how are you able to be even reasonably sure that it's not some sort of just mental aberration? Certainly, in some cases, it is, but it's kind of like ufology. You know, how can you be sure of what you've seen? How can you be sure it wasn't something that your mind is you know putting in front of you, and you think you see it, but you don't really? How do we differentiate between a mental slip and a real time slip?
 
 [00:26:59] Starfire Tor:  
-Right. Well, when I first began this research, of course, everything that I was pursuing was anecdotal. So the first phenomenon that I'm faced with is this is an incredible human experience. If this is a mental illness, then wow, it's not even being addressed by psychiatrists or psychiatry at all. It's like what Dr. John Mack used to say about alien abduction phenomenon. If this isn't actually happening, then it is one of the greatest unspoken of psychiatric conditions, which is global and historical. Well, I was faced with the same problem with this until I actually got documented evidence, actual physical documented evidence, which I have to this day. And once I got
+Right. Well, when I first began this research, of course, everything that I was pursuing was anecdotal. So the first phenomenon that I'm faced with is this is an incredible human experience. If this is a mental illness, then wow, it's not even being addressed by psychiatrists or psychiatry at all. It's like what Dr. John Mack used to say about alien abduction phenomenon. If this isn't actually happening, then it is one of the greatest unspoken of psychiatric conditions, which is global and historical. Well, I was faced with the same problem with this until I actually got documented evidence, actual physical documented evidence, which I have to this day. And once I got that-
 
 [00:27:55] Art Bell:  
 All right, before we move to actual physical documented evidence, which I would love. How did you discover the phenomena yourself?
 
 [00:28:04] Starfire Tor:  
-I,
+I-
 
 [00:28:04] Art Bell:  
 In other words, something happened to you, right?
@@ -124,7 +124,7 @@ Oh yeah.
 It's been a while on the air. Now, I didn't know you were involved with Starfire at all. Actually, until yesterday, that's how out of the loop I guess I am. But you've actually had experience in this area, right?
 
 [00:29:49] Whitley Strieber:  
-Well, I'm gonna. Yes, I have. And the interesting thing about knowing Starfire is this: that before we knew her, Anne and I had never been conscious of anything like this. If they these experiences, and a little while later, I'm going to tell you a doozy. They happen actually probably a lot. Starfire could tell you how often. But once you're around her and she's, you listen to her explaining this stuff, you begin to notice them. And we had a couple that I talked about with George the other night, and one I didn't mention to him happened right at the same period, right after we had met Starfire and really gotten into this a little bit and gotten to thinking about it. And that was we were walking home, and it was a perfectly normal afternoon, and we knew where we were. There was no secret. We were crossing a street, we were about three blocks from home, and we were in the middle of the street. I just looked up and down the street, and then suddenly we were in front of our building, in front of our condo, with absolutely no. It was just astonishing.
+Well, I'm gonna- Yes, I have. And the interesting thing about knowing Starfire is this: that before we knew her, Anne and I had never been conscious of anything like this. If they these experiences, and a little while later, I'm going to tell you a doozy. They happen actually probably a lot. Starfire could tell you how often. But once you're around her and she's, you listen to her explaining this stuff, you begin to notice them. And we had a couple that I talked about with George the other night, and one I didn't mention to him happened right at the same period, right after we had met Starfire and really gotten into this a little bit and gotten to thinking about it. And that was we were walking home, and it was a perfectly normal afternoon, and we knew where we were. There was no secret. We were crossing a street, we were about three blocks from home, and we were in the middle of the street. I just looked up and down the street, and then suddenly we were in front of our building, in front of our condo, with absolutely no. It was just astonishing.
 
 [00:31:12] Art Bell:  
 In other words, you were just suddenly there.
@@ -136,10 +136,10 @@ I mean, there was no feeling of movement. There was nothing unusual about it. An
 And here's what I guess I want to ask you.
 
 [00:31:32] Whitley Strieber:  
-Right.
+There was nothing else we could do.
 
 [00:31:32] Art Bell:  
-Here's what I want to ask you. Is it possible that you and Anne were involved in a significant, deep conversation about something or another?
+Right. Here's what I want to ask you. Is it possible that you and Anne were involved in a significant, deep conversation about something or another?
 
 [00:31:41] Whitley Strieber:  
 Absolutely not. We weren't at all. In fact, we were walking home from the farmer's market with some food we'd bought, and we weren't in any kind of a deep conversation. It was a Saturday morning at about eleven, maybe a little, maybe it was in the early afternoon. Actually, more like about one. I think it was because the farmer's market had just been closing before we left, and it closes at one, so it was early afternoon. And no, we weren't in any kind of a deep. In fact, we weren't even talking. We had I had looked both ways because we were crossing a street that had stop signs, only on one side. The street we were, the part we were on, had stop signs, but the street we were crossing had none. And so I was being very careful, so that you know we wouldn't have a car come speeding down while we were crossing the street.
@@ -148,19 +148,19 @@ Absolutely not. We weren't at all. In fact, we were walking home from the farmer
 Of course, yeah.
 
 [00:32:32] Whitley Strieber:  
-It was it.
+That was it.
 
 [00:32:34] Art Bell:  
 So no, you were just suddenly there with no explanation of where that time went at all.
 
 [00:32:43] Whitley Strieber:  
-That was the explanation. That's what we finally decided.
+Except for that, that was the explanation. That's what we finally decided.
 
 [00:32:46] Art Bell:  
 Yeah. Did you look down to see how much actual time had passed?
 
 [00:32:51] Whitley Strieber:  
-No, I couldn't because I hadn't been looking at my watch. In other words, I couldn't. If I had glanced at my watch right before, yeah, that would have been valid. But since I hadn't looked at my watch at all, I did certainly look at the time, and it seemed like we'd been. It takes about half hour to walk from the farmers market, and I think we came to the conclusion that we'd been walking for about twelve minutes, approximately. We were just estimating, maybe fifteen at most, but certainly not more than fifteen or twenty. We were at least ten minutes. At least we got in there at least ten minutes faster than we should have, and probably more actually.
+No, I couldn't because I hadn't been looking at my watch. In other words, I couldn't. If I had glanced at my watch right before, yeah, that would have been valid. But since I hadn't looked at my watch at all, I did certainly look at the time, and it seemed like we'd been. It takes about a half hour to walk from the farmers market, and I think we came to the conclusion that we'd been walking for about 12 minutes, approximately. We were just estimating, maybe 15 at most, but certainly not more than 15 or 20. We were at least 10 minutes. At least we'd gotten there at least 10 minutes faster than we should have, and probably more actually.
 
 [00:33:42] Art Bell:  
 I would be willing to bet that if we open the phone lines, which we'll do much later, but if we did and began to seek people who have had this experience, the phone lines would lock up. It would be total gridlock because this is actually a fairly common occurrence. It happens to people, and I have no rational explanation for it. But I know that it's true. What you're saying is true. What Starfire is saying is true. These things occur. I can't explain them. Apparently, Starfire thinks that she can.
@@ -172,7 +172,7 @@ Well, I don't know if it's a perceptual thing or not. Only there are other thing
 I've had so many of those, Whitley. It was so many of those.
 
 [00:34:43] Whitley Strieber:  
-Well, exactly. They're very common. Only in my case, annoyingly enough, it never involves things like the stock market or the lottery numbers. But
+Well, exactly. They're very common. Only in my case, annoyingly enough, it never involves things like the stock market or the lottery numbers. But-
 
 [00:34:55] Art Bell:  
 In fact, here's one for both of you. I talked about this years ago. I thought in my world that Nelson Mandela. Remember Nelson Mandela?
@@ -253,7 +253,7 @@ Well, Art, I, you know, listening to that comment about grounding it more in the
 No, that's absolutely right, Whitley, and then I also believe there's an observational problem with quantum physics in the first place. In other words, when you actually watch it happen, it won't happen.
 
 [00:43:10] Whitley Strieber:  
-Well, exactly, but the thing that most one of the most interesting things about the whole idea of quantum events taking place at a large on a larger scale has been recent. It's been recently discovered. Previously, was always believed that quantum events and things like superposition and indeterminacy and quantum entanglement only happened on a very very very small scale, like the things that like photons and electrons and nothing larger. Recently, it's been discovered that a fullerene, which is an actual particle, it's certainly not large, but by our standards, but in terms and compared to a photon, it's enormous. It can also be observed in superposition. This means that physical matter actually can go into superposition, and what that means in terms of our perception and our experience of the world, nobody actually knows.
+Well, exactly, but the thing that most one of the most interesting things about the whole idea of quantum events taking place at a large on a larger scale has been recent. It's been recently discovered. Previously, it was always believed that quantum events and things like superposition and indeterminacy and quantum entanglement only happened on a very very very small scale, like the things that like photons and electrons and nothing larger. Recently, it's been discovered that a fullerene, which is an actual particle, it's certainly not large, but by our standards, but in terms and compared to a photon, it's enormous. It can also be observed in superposition. This means that physical matter actually can go into superposition, and what that means in terms of our perception and our experience of the world, nobody actually knows.
 
 [00:44:18] Art Bell:  
 In other words, Starfire, if I may interrupt, with regard to what Leo asked, do these time shifts happen to some people more than others? Do some people remain mostly in one timeline while others are shifting sort of back and forth or observing things that are changing?
@@ -310,7 +310,7 @@ Well, yeah, actually, Art, I have an experience that happened in December of 200
 No, go ahead.
 
 [00:54:30] Whitley Strieber:  
-Yeah. Okay. Well, this was once again. You know, I had at this point known Starfire for a couple of years, and I had just published the book 2012: The War for Souls, and right after the book was published in August. In September, David Deutsch. This is a book about parallel universes, *2012*. And David Deutsch at Oxford published an announcement to the effect that he thought that parallel universes were physically real, which was quite startlingly coincidental because my book was about this poor doofus writer who's writing a novel that turns out to be an actual history in a parallel universe, and they start coming after him to try to change the novel in order to change history in their own world. It's interesting, but anyway, I went to bed that night in December 7, 2007 at about 11:30, I woke up and meditated for a while at around two o'clock in the morning. Then I woke up at 4:53, and at this point in my life, I was always any time anything unusual happened, I was looking at the clock because of Starfire, knowing her, and it was so exactly 4:53. I woke up because I felt somebody clutching the two fingers of my right hand, which was Anne was asleep. She sleeps on the other side of the bed, so it was you know wakes you right up because there's not supposed to be anyone else in the house. And I opened my eyes, looked at the clock, and I could see something outside glowing. It was a very stormy night; the clouds were just pouring past. I could see the single light in the sky, and I sat up. And as soon as I moved, the light was gone. But I went down again, so I thought, well, maybe I just dreamed it. And there it was again. So I woke Anne. We didn't; neither one of us could see it, except from just that one position. So I was trying to get a camera to take a picture of it and so forth. But then I eventually couldn't. It went away, and we couldn't see any more of it. It was a very strange feeling about it, though, because it really seemed like some kind of a UFO.
+Yeah. Okay. Well, this was once again. You know, I had at this point known Starfire for a couple of years, and I had just published the book *2012: The War for Souls*, and right after the book was published in August. In September, David Deutsch. This is a book about parallel universes, *2012*. And David Deutsch at Oxford published an announcement to the effect that he thought that parallel universes were physically real, which was quite startlingly coincidental because my book was about this poor doofus writer who's writing a novel that turns out to be an actual history in a parallel universe, and they start coming after him to try to change the novel in order to change history in their own world. It's interesting, but anyway, I went to bed that night in December 7, 2007, at about 11:30. I woke up and meditated for a while at around 2 o'clock in the morning. Then I woke up at 4:53, and at this point in my life, I was always any time anything unusual happened, I was looking at the clock because of Starfire, knowing her, and it was so exactly 4:53. I woke up because I felt somebody clutching the two fingers of my right hand, which was Anne was asleep. She sleeps on the other side of the bed, so it was- you know, it wakes you right up because there's not supposed to be anyone else in the house. And I opened my eyes, looked at the clock, and I could see something outside glowing. It was a very stormy night; the clouds were just pouring past. I could see the single light in the sky, and I sat up. And as soon as I moved, the light was gone. But I went down again, so I thought, well, maybe I just dreamed it. And there it was again. So I woke Anne up. We didn't- neither one of us could see it, except from just that one position. So I was trying to get a camera to take a picture of it and so forth. But then I eventually couldn't. It went away, and we couldn't see any more of it. It was a very strange feeling about it, though, because it really seemed like some kind of a UFO.
 
 Then I went to bed. I went back to sleep. Then suddenly, I was awake, and I was started awake, and I went into the thought that something was wrong. I could hear something in the living room, and I got up. I went into the living room, and it was completely different. It was another room. It had four decorative plants in it. It was just not the same room at all.
 
@@ -371,13 +371,13 @@ A lot of Circuit Cities disappeared in recent years. You know, they went. Well, 
 I know.
 
 [01:07:05] Art Bell:  
-So what you're saying is you had an establishing shot, June 29, 2001, of this parking lot
+So what you're saying is you had an establishing shot, June 29, 2001, of this parking lot-
 
 [01:07:11] Starfire Tor:  
 And a huge parking lot.
 
 [01:07:13] Art Bell:  
-All right. And you're saying that the space that the Circuit City occupied today
+All right. And you're saying that the space that the Circuit City occupied today-
 
 [01:07:23] Starfire Tor:  
 Wasn't there then.
@@ -392,7 +392,7 @@ That is correct. There were large other buildings on the fringe, rimming this pa
 Okay.
 
 [01:07:48] Starfire Tor:  
-And the Circuit City did not take over any of those buildings. The Circuit City building came into manifestation, and within this 45-minute time that we went to lunch, it just appeared in a place where there was no building before. And I have the videotape. It's not even a still shot. It's a videotape of this, and because it's an establishing shot. Brandon, I ask Brandon to pan, and he pans so you can see the other buildings, the restaurant, the tire store, the parking lot, and where the Circuit City building later appeared a few months later. There's just no building there. There's just a parking lot and some trees, and that's about it. That's evidence. And I have
+And the Circuit City did not take over any of those buildings. The Circuit City building came into manifestation, and within this 45-minute time that we went to lunch, it just appeared in a place where there was no building before. And I have the videotape. It's not even a still shot. It's a videotape of this, and because it's an establishing shot. Brandon, I asked Brandon to pan, and he pans so you can see the other buildings, the restaurant, the tire store, the parking lot, and where the Circuit City building later appeared a few months later. There's just no building there. There's just a parking lot and some trees, and that's about it. That's evidence. And I have-
 
 [01:08:38] Art Bell:  
 That's evidence. Have you posted all this on your website?
@@ -407,10 +407,10 @@ No?
 No. I have not. I've shared it with academia, you know, but I have not yet decided on the vehicle that I want to release this. I intend to release this, I want to share this. The reason I talk to the public is I do want to turn on the light switch in their brain. I just don't want to be one of those people who just has an opinion. You know, I've done some interesting research, and here's my opinion. No, my opinions are based on hard evidence. So that when I do come across anecdotal information, I have created a scientific criteria to investigate the anomaly or the experience.
 
 [01:09:35] Art Bell:  
-All right. Well, what you've told me is absolutely incredible. I mean, fine. It does sound like hard evidence. Now, how many people have you shared this with, and what have they said when you presented them with the evidence?
+All right. Well, what you've told me is absolutely incredible. I mean, fine. It does sound like hard evidence. Now, how many people have you shared this with, and what have they said when you've presented them with the evidence?
 
 [01:09:48] Starfire Tor:  
-I've shared it with about fifty or sixty people.
+I've shared it with about 50 or 60 people.
 
 [01:09:51] Art Bell:  
 Huh.
@@ -422,7 +422,7 @@ Obviously, the people who were there at that time, because I got there, I had th
 Right.
 
 [01:09:59] Starfire Tor:  
-From their own point of view, I've showed it to certain people that I work with, some scientists. You know, I have researched that particular land. I want to know what's underneath it, what's above it. So I talk to geologists. There's an earthquake fault that is very near there. You know, I check those things out when it comes. There's what I believe is a vortex there. This is an area where time goes wonky quite a bit. So I do deal with quite a number of people, and I really didn't want to present this hard evidence without having the right platform and without having enough data to go with it. That I was really going to make a positive contribution to the understanding of the nature of our world. And now I know
+From their own point of view, I've showed it to certain people that I work with, some scientists. You know, I have researched that particular land. I want to know what's underneath it, what's above it. So I talk to geologists. There's an earthquake fault that is very near there. You know, I check those things out when it comes. There's what I believe is a vortex there. This is an area where time goes wonky quite a bit. So I do deal with quite a number of people, and I really didn't want to present this hard evidence without having the right platform and without having enough data to go with it. That I was really going to make a positive contribution to the understanding of the nature of our world. And now I know-
 
 [01:10:47] Art Bell:  
 You said you presented this to some academics. Academics are interesting people. They look at facts. So when they look at the establishing shot from June 29, 2001, and then the November stuff, and all the affidavits, you know that is proof. And so how do they react to that? How do they write it off? Do they say I have no idea? Or what do they say?
@@ -446,7 +446,7 @@ That's okay.
 Egos are pretty invested in.
 
 [01:13:29] Starfire Tor:  
-That's okay. Different scientists. Some of them, they go and they get grants, and so they can't even say they know me. You know, publicly, they can't even say they know me because they lose their grant money. And I understand this. You know, I'm independent. You know, I don't depend on politics, so I can sit here and talk with you and tell you I'm going to present all of these things to the public in the right format with the right support system because I want you to have it. And remember, this is only just one of my pieces of hard evidence. And anybody would take a look at this hard documentation and say, "What has happened? What is going on here?" And so I want them to tear it to shreds. I want them to take a look, like I said at the very beginning: is there manipulation of the video? Is there somehow the video was taken from a strange angle that makes it look like the building's not there when it was there all the time? All of that has been gone through because that's how I think. When I deal, when I work with other experts in a variety of fields, I look at their work and I'm critiquing it myself, going, "Is this somebody who can really meet me and bring to the table everything they know, and if they discover something that I have that they realize alters their data, are they willing to advance their data?" Those are the type of people that I'm.
+That's okay. Different scientists. Some of them, they go and they get grants, and so they can't even say they know me. You know, publicly, they can't even say they know me because they lose their grant money. And I understand this. You know, I'm independent. You know, I don't depend on politics, so I can sit here and talk with you and tell you I'm going to present all of these things to the public in the right format with the right support system because I want you to have it. And remember, this is only just one of my pieces of hard evidence. And anybody would take a look at this hard documentation and say, "What has happened? What is going on here?" And so I want them to tear it to shreds. I want them to take a look, like I said at the very beginning: is there manipulation of the video? Is there somehow the video was taken from a strange angle that makes it look like the building's not there when it was there all the time? All of that has been gone through because that's how I think. When I deal, when I work with other experts in a variety of fields, I look at their work and I'm critiquing it myself, going, "Is this somebody who can really meet me and bring to the table everything they know, and if they discover something that I have that they realize alters their data, are they willing to advance their data?" Those are the type of people that I'm-
 
 [01:15:17] Art Bell:  
 Yeah, a lot of scientists, of course, are not willing to do that at all. But okay, that's one very good piece of evidence. I will admit, we've got time, so if you have other evidence, other things that you've documented, I'd love to hear about them.
@@ -464,10 +464,10 @@ Okay, one of the things I know that Whitley Strieber is very aware of, and so is
 I do indeed.
 
 [01:17:59] Starfire Tor:  
-Okay, and now privately on my interdimension list, we had been experimenting, seeing if we could do a reality shift manifestation to bring rain to where there are fires, and we had had some success. And so, for these wildfires, my group and I decided that we would also do it to help out, and we do this privately, quietly, not for the public. But
+Okay, and now privately on my interdimension list, we had been experimenting, seeing if we could do a reality shift manifestation to bring rain to where there are fires, and we had had some success. And so, for these wildfires, my group and I decided that we would also do it to help out, and we do this privately, quietly, not for the public. But-
 
 [01:18:31] Art Bell:  
-All right, Starfire, we are at another break point, so hold tight. Reality shift manifestation, bringing rain to an area that has wildfires. I think we can work in that area a little bit. We've done some of that, haven't we? From Manila in the Philippines, Southeast Asia. I'm Art Bell. We'll be right back. Here I am filling in for George. A well-deserved night off for George. Doing the show every night is quite an incredible feat, and so it's a well-deserved night off. All right. Starfire mentioned reality shift manifestation, and in that context, bringing rain to an area that needed rain when the wildfires were going on-that of course, it forced me to immediately remember, recall the experiments that we did. I forget eight or nine experiments, and these experiments, I imagine, Starfire knows about them, but we produced rain. We tried focus. I don't know a lot of you are new listeners, but years ago we tried. I got very interested in all this focusing intention and causing weather changes, and we did a whole number of experiments. And we did in fact produce rain in areas that not only needed it but had no forecast for rain. Areas that had drought and all the rest of it, and all of this went on to manifest itself in people suggesting that we turn storms, you know, hurricanes and that sort of thing. And then I finally got cold feet, and I got cold feet because it worked. It absolutely worked, and the evidence for that is all over the airwaves in years past. You can go back and listen to it if you wish. If you don't believe it, we tried to focus millions of minds. We did in fact do that, and we did that rather, and we did in fact accomplish it. We produced rain. There's no question about it. A couple of the experiments involved people's health. That also worked. You can regard it as anecdotal evidence if you want to, but the weather changes that we did were real, and all of it is documented and was broadcast on the air. So call it reality shift manifestation, or call it focusing intention, or whatever you want to call it. But in years past, we did that. We'll talk more about all of that with Starfire Tor in a moment. Right back.
+All right, Starfire, we are at another break point, so hold tight. Reality shift manifestation, bringing rain to an area that has wildfires. I think we can work in that area a little bit. We've done some of that, haven't we? From Manila in the Philippines, Southeast Asia. I'm Art Bell. We'll be right back. Here I am filling in for George. A well-deserved night off for George. Doing the show every night is quite an incredible feat, and so it's a well-deserved night off. All right. Starfire mentioned reality shift manifestation, and in that context, bringing rain to an area that needed rain when the wildfires were going on-that of course, it forced me to immediately remember and recall the experiments that we did. I forget eight or nine experiments, and these experiments, I imagine, Starfire knows about them, but we produced rain. We tried to focus. I don't know if a lot of you are new listeners, but years ago we tried. I got very interested in all of this focusing intention and causing weather changes, and we did a whole number of experiments. And we did in fact produce rain in areas that not only needed it but had no forecast for rain. Areas that had drought and all the rest of it, and all of this went on to manifest itself in people suggesting that we turn storms, you know, hurricanes and that sort of thing. And then I finally got cold feet, and I got cold feet because it worked. It absolutely worked, and the evidence for that is all over the airwaves in years past. You can go back and listen to it if you wish. If you don't believe it, we tried to focus millions of minds. We did in fact do that, and we did that rather, and we did in fact accomplish it. We produced rain. There's no question about it. A couple of the experiments involved people's health. That also worked. You can regard it as anecdotal evidence if you want to, but the weather changes that we did were real, and all of it is documented and was broadcast on the air. So call it reality shift manifestation, or call it focusing intention, or whatever you want to call it. But in years past, we did that. We'll talk more about all of that with Starfire Tor in a moment. Right back.
 
 Well, all right, Starfire, reality shift manifestation. I have the luxury, or I had the luxury at that time, and I guess in a way now as well, of being on the air in front of millions of people. So we did these experiments. It came out of consciousness experimentation that was going on at various universities. At any rate, we did. Are you aware of the experiments? I would imagine you are.
 
@@ -484,7 +484,7 @@ I'm aware, not of what you're talking about. You're making it rain. That I did n
 Okay, all right. Well, we did this on the air in front of millions of people, and we did it eight or nine times. Oh, you should definitely look into that because it is as real as a heart attack. So, you call it one thing, call it focusing intention or mass consciousness or whatever you want to call it. But do you see it as different from reality shift manifestation?
 
 [01:22:06] Starfire Tor:  
-No, no, no. As I said, I did not discover reality shift. They are a natural part of the human ability. What I did do was I discovered what it actually is, how it works, the mechanism. And because I discovered the mechanism, I've been able to create protocols that, if you follow my protocols, you get a reality shift. Okay. So. Here's how it worked in a nutshell. I've already explained that the brain is the interface to the core matrix, and even the dreaming brain accesses the streaming data from coexisting timelines. That's mainly what dreams are. So what I've taught is that let's say you have these wildfires in California. In fact, this is exactly how we did it. This is documented. Anybody can come onto my list, or they can join my Facebook, and they can actually see. They can go back and look at the timestamps and read what I wrote and read the responses, including Whitley Strieber's, and you will see that this actually happened. Okay, and yes, those will be very familiar to you now, Art.
+No, no, no. As I said, I did not discover reality shifts. They are a natural part of the human ability. What I did do was I discovered what it actually is, how it works, the mechanism. And because I discovered the mechanism, I've been able to create protocols that, if you follow my protocols, you get a reality shift. Okay. So. Here's how it worked in a nutshell. I've already explained that the brain is the interface to the core matrix, and even the dreaming brain accesses the streaming data from coexisting timelines. That's mainly what dreams are. So what I've taught is that let's say you have these wildfires in California. In fact, this is exactly how we did it. This is documented. Anybody can come onto my list, or they can join my Facebook, and they can actually see. They can go back and look at the timestamps and read what I wrote and read the responses, including Whitley Strieber's, and you will see that this actually happened. Okay, and yes, those will be very familiar to you now, Art.
 
 [01:23:11] Art Bell:  
 Okay.
@@ -526,7 +526,7 @@ Actually, it's not, and I'm going to give you an example of the fallibility of t
 And so it did. And you have all of this. You have all of this.
 
 [01:30:18] Starfire Tor:  
-This is documented. Any of your listeners, you don't have to be a scientist. Any of your listeners can join my Facebook or my interdimension list, and you can go. It's right there. It's timestamped. It's on my profile page. You can see where I post what I'm going to do. You can see when I did it. You can see the comment during the comment after, where people are bringing the evidence forward, and they are posting links to pouring rain here and pouring rain there, and the moisture going up here. It was great. And normally, I do this sort of work very privately. Either I'm doing it myself, or with a small group, or through my research list. The reason why I chose to make this public at that time was I saw this as the perfect conditions to show people that these reality shifts are instantaneous as far as their consciousness is concerned, and they can all see that there was no rain forecast before, and now there's rain on time, as I said there would be. So now I am demonstrating the accuracy of my understanding of the research that I do and the claims that I'm making. That I understand how the mechanics of how it works, and I've just proven it to you. So
+This is documented. Any of your listeners, you don't have to be a scientist. Any of your listeners can join my Facebook or my interdimension list, and you can go. It's right there. It's timestamped. It's on my profile page. You can see where I post what I'm going to do. You can see when I did it. You can see the comment during the comment after, where people are bringing the evidence forward, and they are posting links to pouring rain here and pouring rain there, and the moisture going up here. It was great. And normally, I do this sort of work very privately. Either I'm doing it myself, or with a small group, or through my research list. The reason why I chose to make this public at that time was I saw this as the perfect conditions to show people that these reality shifts are instantaneous as far as their consciousness is concerned, and they can all see that there was no rain forecast before, and now there's rain on time, as I said there would be. So now I am demonstrating the accuracy of my understanding of the research that I do and the claims that I'm making. That I understand how the mechanics of how it works, and I've just proven it to you. So-
 
 [01:31:46] Art Bell:  
 No, you haven't. You've proven to me that what you did worked. You haven't proven to me that what you call reality shift manifestation is in any way different than the focusing of intention. Well, it may be a different method to the same end.
@@ -591,13 +591,13 @@ Yes,
 So many people are focused on 2012 being this disaster. I'd like to change that. I'd like to see that change. I mean, from my perspective, if we change the intent to that date is a day of when we all sort of get more enlightened as to what we can do to help ourselves and help each other and be better people and stop all this ridiculous violent nonsense. Now that's a shift I could get behind. And if you're talking about intent, we can do that.
 
 [01:43:04] Art Bell:  
-Well, if you believe intent is the driving force, we can do that. And if you believe intent is the driving force, Starfire, then
+Well, if you believe intent is the driving force, we can do that. And if you believe intent is the driving force, Starfire, then-
 
 [01:43:13] Starfire Tor:  
 No, I think-
 
 [01:43:14] Art Bell:  
-According to you, a reality shift manifestation can be accomplished by, I.e., one person.
+According to you, a reality shift manifestation can be accomplished by, i.e., one person.
 
 [01:43:22] Starfire Tor:  
 Uh huh. That's a really good question. I hope not. It's possible, but I think it would be better if the planet sort of participated. You know, I just want to comment. You were saying, well, maybe reality shift manifestation doesn't work for people. It does. I've done for years reality shift manifestation, particularly reality shift healing. And what I'm putting into my book, I have permission to talk about the various people documented who have been healed because of reality shift manifestations. And these are documented cases. One of which was a family. The wife was pregnant, and sophisticated tests showed that the child had some very serious medical problems. We did reality shift manifestation healing, and almost miraculously, instantaneously, the baby's fine. The baby's born. It's great. People have done my reality shift manifestation healing protocols, and they no longer have cancer. They no longer have this and that. It works when you follow the protocols. So it does work for people, Art. But it's still a work in progress. I don't have all the answers. Right.
@@ -645,7 +645,7 @@ No, all these things are absolutely real. I know they're documented. They happen
 There's science. There's a science. There has to be a science that explains.
 
 [01:48:54] Art Bell:  
-Well, I agree that ultimately, there, science will discover why these things are occurring.
+Well, I agree that ultimately, the science will discover why these things are occurring.
 
 [01:49:00] Starfire Tor:  
 Right.
@@ -657,10 +657,10 @@ But I'm not sure we've discovered it yet.
 These are forms of time travel. This may not be the standard sci-fi or quantum physical theory of time travel where you get into the machine and you want to go forward or backward in time, like the movie Back to the Future. But at the very basic level, and I'm not saying it's not there, but the very basic level, when you have a dream about a future event, like I do all the time, and I post that, and it's very specific. And then that happens, like an hour later, or a day later, or a week later. What am I doing? It's a form of time travel. It has to be. And guess what? Millions of people are just like me.
 
 [01:49:50] Art Bell:  
-Well, maybe it's time travel, and maybe it's precognition. I've had a precognitive experience that I can't ever explain, will never be able to explain. But that could be precognition, and not. I guess it's a time. It's time travel of a sort. In that you're seeing something that's going to occur at a future moment or future day.
+Well, maybe it's time travel, and maybe it's precognition. I've had a precognitive experience that I can't ever explain, will never be able to explain. But that could be precognition, and not- I guess it's a time- it's time travel of a sort, in that you're seeing something that's going to occur at a future moment or a future day.
 
 [01:50:13] Starfire Tor:  
-With you, where my research is at this moment with
+Let me share with you where my research is at this moment with that.
 
 [01:50:17] Art Bell:  
 Star, fire away.
@@ -718,7 +718,7 @@ I'm ready.
 Okay, here we go. Let's go to I think Houston, Texas brings us John, and John, you're on the air with Starfire. Hi,
 
 [02:00:38] Caller 1 (John):  
-Thank you. I've got three incidences. One has to do with an after wedding reception, I've never caught a garter because I'm blind. They're just nearly so. I was nearly blinded anyway. I imagined how I wanted the garter to arc through the air and glance off a guy's shoulder and into a cup that I was holding halfway.
+Thank you. I've got three incidences. One has to do with an after-wedding reception. I've never caught a garter because I'm blind, or just nearly so. I was nearly blind anyway. I imagined how I wanted the garter to arc through the air and glance off a guy's shoulder and into a cup that I was holding halfway.
 
 [02:01:13] Art Bell:  
 Yes,
@@ -736,7 +736,7 @@ The other, yeah, that's probably what she'll think too. The other deal was I was
 Okay, well, I'm going to key on the word responsibility, Starfire. When we were doing all of these experiments years ago with the weather, it finally got to the point where I got cold feet. I actually got scared because I realized that I was, with the aid of millions of people, attempting to manipulate a complex system like the weather that I didn't understand properly in the first place, and so I got concerned that oh, for example, we might try to alter the course of a hurricane that was due to hit the coast, and we might make a horrible mistake. For example, we might move the hurricane away from its original area, and what had been a Category 1 now goes back out into the Gulf and finds warm water and grows and becomes a Category 4 or 5 or something, and then hits. In other words, I had such little understanding of the mechanism driving this that I realized we could make a horrible mistake, and I stopped doing it. Have you had any concerns like that with what you call reality shift manifestation?
 
 [02:03:47] Starfire Tor:  
-Yes, in fact, I had the exact fear that you had when I first created a change in weather. I just wasn't thorough enough, and instead I created a tornado. Fortunately, it didn't hit land, but it did disrupt a regatta I think in Australia. It scared me a lot, and I stopped doing that for a while until I did more research, put more into it, put more integrity behind it, and limited what I was doing to a certain type of weather modification. Even when I did the wildfires in California, I was so concerned that I might create mud flows, you know that doesn't matter if somebody dies from a fire or a mud flow, you know. So yes, fear. All right, I'm right with you there. So I'm very respectful of it, and I'm very sparingly do weather modification. I do not, and I have not in years touched a hurricane because of
+Yes, in fact, I had the exact fear that you had when I first created a change in weather. I just wasn't thorough enough, and instead I created a tornado. Fortunately, it didn't hit land, but it did disrupt a regatta I think in Australia. It scared me a lot, and I stopped doing that for a while until I did more research, put more into it, put more integrity behind it, and limited what I was doing to a certain type of weather modification. Even when I did the wildfires in California, I was so concerned that I might create mud flows, you know that doesn't matter if somebody dies from a fire or a mud flow, you know. So yes, fear. All right, I'm right with you there. So I'm very respectful of it, and I very sparingly do weather modification. I do not, and I have not in years touched a hurricane because of-
 
 [02:04:54] Art Bell:  
 All right. Howard from my home state in Nevada, you're on the air with Starfire. Good morning.
@@ -748,25 +748,19 @@ Oh, is this me, Howard?
 Ah, yes, it is. Only you know that for sure, but it's like you, yes.
 
 [02:05:07] Caller 2 (Howard Beale):  
-Yeah, Howard Beale calling, Art. Super cool. One of my goals is accomplished. I used to be a dumb old farm boy in the Pacific Northwest when you were like an independent doing your political stuff, and I would catch you on the skip. Anyway, so I get to talk to Art Bell. Anyway, to Starfire, my question was if you would try to shift time at this very very moment. Tell me, what would you like to do? We can do it now.
+Yeah, Howard Beale calling, Art. Super cool. One of my goals is accomplished. I used to be a dumb old farm boy in the Pacific Northwest when you were like an independent doing your political stuff, and I would catch you on the skip. Anyway, so I get to talk to Art Bell. Anyway, to Starfire, my question was if you would try to shift time at this very, very moment. Tell me, what would you like to do? We can do it now.
 
 [02:05:48] Starfire Tor:  
 Actually, human beings, people, even with great intent, cannot create time shifts. That's not within the program. You can create localized reality shifts for yourself, but not time shifts. So can't help you there.
 
 [02:06:04] Art Bell:  
-So time shifts are something that we don't understand sufficiently yet to control in any way. I don't know of anybody who has ever claimed.
+So time shifts are something that we don't understand sufficiently yet to control in any way. I don't know of anybody who has ever claimed they controlled a time shift.
 
-[02:06:13] Starfire Tor:  
-I wouldn't control the time shift.
-
-[02:06:15] Art Bell:  
-They just happen.
-
-[02:06:16] Starfire Tor:  
-I'm very talented with reality shifts, and even I wouldn't claim a time shift. I'm not even sure that we would have the capability. I'm not sure that we have what it takes to do that. That may be a you know a protection that's built into the program possibly, but I don't know. I haven't gotten to that end of the road yet.
+[02:06:15] Starfire Tor:  
+They just happen. I'm very talented with reality shifts, and even I wouldn't claim a time shift. I'm not even sure that we would have the capability. I'm not sure that we have what it takes to do that. That may be a you know a protection that's built into the program possibly, but I don't know. I haven't gotten to that end of the road yet.
 
 [02:06:35] Art Bell:  
-Okay, I don't know is a good answer, David in Victoria, British Columbia. How you doing, David?
+Okay, "I don't know" is a good answer. David in Victoria, British Columbia. How are you doing, David?
 
 [02:06:40] Caller 3 (David):  
 Oh, I'm doing great. Thanks, honor, Art and Starfire. It's a dynamic duo going there. I wanted to relate a, what I thought for years was a precognitive dream. I only remembered this a few years ago, but like fifty five, it would have been forty years, forty five years ago. I was ten, and I had a really super lucid dream about. I even saw myself walking in the PJs down a path by the house. I was taken to this like, sort of a chrome big giant pill. It was like a ship or some sort, and I was shown these screens. Eventually, got a little awareness of a being that was like a cocoon, sort of from the movie guy, like glowy guy. But this is way before the movie came out. Anyway, showed me these screens where there were these like, urban warfare, and it seemed to be like in North America, and tanks rolling through cities, and mommies screaming, clutching their babies, and stuff-just horrible stuff. And for I thought it was, well, was that precognitive? Oh no, no.
@@ -811,7 +805,7 @@ Okay, you're kind of mixing up a little the science there. You're talking about 
 I asked specifically how dreaming accesses other shifting reality timelines at the level of the synapse in the brain. The actual mechanism that would allow us to have that experience, which would be a cause and not just the descriptive effects that you have been describing.
 
 [02:11:23] Starfire Tor:  
-Right. Okay. You're talking about accessing. I'm just going to call coexisting timelines or that data. The dreaming brain. You know, scientists even to this day cannot really tell you the source of the dreaming brain. They know what parts of the brain become active. They know that the brain is firing off. They know the synapses, the neurons, and all that are firing off, but they don't understand why. And the most that we get from them is that it's psychological. That it's some retread of either the day that we've had or our brain is putting together scenes that reflect our psychological state.
+Right. Okay. You're talking about accessing. I'm just going to call it coexisting timelines or that data. The dreaming brain. You know, scientists even to this day cannot really tell you the source of the dreaming brain. They know what parts of the brain become active. They know that the brain is firing off. They know the synapses, the neurons, and all that are firing off, but they don't understand why. And the most that we get from them is that it's psychological. That it's some retread of either the day that we've had or our brain is putting together scenes that reflect our psychological state.
 
 [02:12:05] Art Bell:  
 Okay, he's asking how the brain accesses these other timelines.
@@ -859,7 +853,7 @@ Correct.
 Dave in Fort Myers, Florida, fast blast the following: Art, it's hard to believe someone when they say they had video proof of an event now for eight years, but they don't want to release it to the public. And that's you know, it's fair. It's fair comment.
 
 [02:17:34] Starfire Tor:  
-Well, actually, Dave, I've had very similar evidence that goes back farther than that. My interest is the research and to get it right and to not just to go to the public and say, oh, look what I found, oh, look what I have. That's
+Well, actually, Dave, I've had very similar evidence that goes back farther than that. My interest is the research and to get it right and to not just to go to the public and say, oh, look what I found, oh, look what I have. That's-
 
 [02:17:52] Art Bell:  
 But that is what you're doing.
@@ -883,7 +877,7 @@ I'm sharing this because I think that people have gotten to a point where a good
 That's right. Drugs, like for example, DMT and other similar drugs that produce very big mind altering events. Do you think they're keys to these other realities? Okay. These.
 
 [02:19:01] Starfire Tor:  
-I well okay. Personally, I want to say that I personally do not drink alcohol and I do not take mind altering drugs.
+I- well, okay. Personally, I want to say that I personally do not drink alcohol and I do not take mind-altering drugs.
 
 [02:19:08] Art Bell:  
 Okay.
@@ -892,7 +886,7 @@ Okay.
 That's a personal choice. I don't want anything to corrupt what I already have going. I respect my brain very much. Now I know that drugs, mind altering drugs, have been around since the ancient times, and have been used by natives and drug culture. I'm very mixed bag about this, because I've seen, like everyone else has, how much damage to the brain that has been done to people who have gone on trips, gone on drug trips. So right now, I'm going to say that unless such a drug adventure were done under the strictest of scientific control, where it would be guaranteed that that person's brain was not fried or altered in a negative way, I'd say stay away from it. Otherwise, I'm sure.
 
 [02:20:03] Art Bell:  
-Well, I'm sure that's good advice. It's standard advice. But again, the question was, do you think the drugs, mind altering drugs, could be an open door to these kinds of experiences?
+Well, I'm sure that's good advice. It's standard advice. But again, the question was, do you think the drugs, mind-altering drugs, could be an open door to these kinds of experiences?
 
 [02:20:16] Starfire Tor:  
 Yes, yes.
@@ -913,7 +907,7 @@ One of the things I want to mention about the electromagnetic field is we got to
 Right? I guess actually the question is: Do you think that something like all the Philadelphia experiment was an interesting story? Al Bielek told it. There are others who have told it. It was an electromagnetic experiment to make a ship disappear. I'm sure you know all about it. So could some of these things that you have described, these reality shift manifestations, perhaps be produced by some sort of machine and electromagnetic field?
 
 [02:21:38] Starfire Tor:  
-Well, I'm sorry to disappoint Chris, but it is my opinion that the Philadelphia experiment never happened. That was a hoax. I'm not saying that electromagnetic testings of something else weren't done, but the Philadelphia experience, no, and it should not be used to explore time travel. Anyone who has latched into the Philadelphia experiment would simply, in my opinion, be a caution. So I'm sorry, but I can't discuss the Philadelphia experiment as if it's something that was real when I don't believe it was. And by the way, the ship, the Eldridge, research indicates that it was sold to I think Greece. I followed all the numbers, as have a few other researchers like myself. And let me tell you something: reality here. The government would not have let go of anything like a ship or even pieces of a ship to a foreign country if it were involved in such an outstanding, cutting edge research like that. You know, that's part of the way that I that
+Well, I'm sorry to disappoint Chris, but it is my opinion that the Philadelphia experiment never happened. That was a hoax. I'm not saying that electromagnetic testings of something else weren't done, but the Philadelphia experience, no, and it should not be used to explore time travel. Anyone who has latched into the Philadelphia experiment would simply, in my opinion, be a caution. So I'm sorry, but I can't discuss the Philadelphia experiment as if it's something that was real when I don't believe it was. And by the way, the ship, the Eldridge, research indicates that it was sold to I think Greece. I followed all the numbers, as have a few other researchers like myself. And let me tell you something: reality here. The government would not have let go of anything like a ship or even pieces of a ship to a foreign country if it were involved in such an outstanding, cutting-edge research like that. You know, that's part of the way that I- that-
 
 [02:22:46] Art Bell:  
 I agree with you, and I think Anthony in Arizona does too. I heard him saying, "Oh yeah," in the background. He's with us now, Anthony. Hello.
@@ -922,7 +916,7 @@ I agree with you, and I think Anthony in Arizona does too. I heard him saying, "
 Yes. How are you doing, Mr. Bell?
 
 [02:22:57] Art Bell:  
-Doing okay.
+I'm doing okay.
 
 [02:22:58] Caller 7 (Anthony):  
 Yeah. Hi, Starfire.
@@ -931,7 +925,7 @@ Yeah. Hi, Starfire.
 Oh, hi.
 
 [02:23:01] Caller 7 (Anthony):  
-I love your show, Mr. Bell. I've been listening over twelve years. You're a definite impact in my life, and I hope nobody goes anywhere. In fact, the show's replaced in place on my TV, so I don't even watch TV anymore. But I have a couple of things I just want to bring up again with the Circuit City situation.
+I love your show, Mr. Bell. I've been listening for over 12 years. You're a definite impact in my life, and I hope nobody goes anywhere. In fact, the show's replaced in place of my TV, so I don't even watch TV anymore. But I have a couple of things I just want to bring up again with the Circuit City situation.
 
 [02:23:24] Starfire Tor:  
 Okay?
@@ -946,7 +940,7 @@ And other examples as such. I was just wondering, how would you pinpoint or get 
 Oh, that's a very good question, Starfire.
 
 [02:23:40] Starfire Tor:  
-Okay. Well, years and years and years of research, and I noticed that a lot of the time anomalies that I was finding were where earthquakes were, earthquake fault lines. And so basically, I just got a map and I started to follow earthquake fault lines, and so I do a lot of my research around or on earthquake faults. And the Circuit City building is right by an earthquake fault. So that's actually
+Okay. Well, years and years and years of research, and I noticed that a lot of the time anomalies that I was finding were where earthquakes were, earthquake fault lines. And so basically, I just got a map and I started to follow earthquake fault lines, and so I do a lot of my research around or on earthquake faults. And the Circuit City building is right by an earthquake fault. So that's actually-
 
 [02:24:10] Art Bell:  
 That's yeah, it's very intriguing. Do you know that there are electromagnetic anomalies associated with tectonic movement?
@@ -1033,10 +1027,10 @@ Hi, hi, Art. Hi, Starfire. It's an honor to speak to the two of you.
 Hi.
 
 [02:30:32] Caller 10 (Sophie):  
-I just finished reading Robert A. Monroe, and it was a.
+I just finished reading Robert A. Monroe, and it was a-
 
 [02:30:38] Art Bell:  
-You're cutting out on us. Are you on a?
+You're cutting out on us. Are you on a-
 
 [02:30:41] Caller 10 (Sophie):  
 Yeah.
@@ -1045,10 +1039,10 @@ Yeah.
 Are you on a cell phone or something? You're cutting out.
 
 [02:30:44] Caller 10 (Sophie):  
-No, I'm on Skype. I just want some tips and tricks on having out of body experience a body when I'm having an out of body experience.
+No, unfortunately, I'm on Skype. I just want some tips and tricks on having out-of-body experience- a body when I'm having an out-of-body experience.
 
 [02:30:54] Art Bell:  
-Okay. I don't know how into out of body experiences you are, Starfire.
+Okay. I don't know how into out-of-body experiences you are, Starfire.
 
 [02:30:59] Starfire Tor:  
 I actually teach it, so if you just go to my interdimension list and join, I'll give you everything. It's totally free.
@@ -1105,7 +1099,7 @@ I have-I'm in the entertainment industry. I have a production company.
 Okay.
 
 [02:34:50] Starfire Tor:  
-That's, and I also am a consultant with a lot of other companies. Art.
+That's, and I also am a consultant with a lot of other companies, Art.
 
 [02:34:56] Art Bell:  
 I understand. Very, very interesting. And I don't know how you've been going all these years, and we've not previously connected.
@@ -1114,10 +1108,10 @@ I understand. Very, very interesting. And I don't know how you've been going all
 By gee, Art. It must be a time shift.
 
 [02:35:07] Art Bell:  
-Maybe it is a good example of a time shift. I'm not sure. Anyway, listen. It has been an absolute pleasure having you on the program. Not everybody understands your presentation or method of presentation, but I certainly understand the things that you've been working on, and they're very much like an awful lot of things we've worked on on this program. So it's a good fit, Starfire. Thank you very very much.
+Maybe it is a good example of a time shift. I'm not sure. Anyway, listen. It has been an absolute pleasure having you on the program. Not everybody understands your presentation or method of presentation, but I certainly understand the things that you've been working on, and they're very much like an awful lot of things we've worked on on this program. So it's a good fit, Starfire. Thank you very, very much.
 
 [02:35:32] Starfire Tor:  
 Thank you.
 
 [02:35:34] Art Bell:  
-And have a very good night. I'm sure we'll do this again one day. And again, yes, very very interesting. You know, people react in interesting ways to somebody's presentation. They like, they don't like, but the actual substance, the material that she's talking about, resonates with so much of what we've been doing over the years. And I guess that's it for this night. We're out of time, so given another opportunity, one of these days, you'll hear me back here again from Manila, Philippines. I'm Art Bell. Night, all.
+And have a very good night. I'm sure we'll do this again one day. And again, yes, very, very interesting. You know, people react in interesting ways to somebody's presentation. They like, they don't like, but the actual substance, the material that she's talking about, resonates with so much of what we've been doing over the years. And I guess that's it for this night. We're out of time, so given another opportunity, one of these days, you'll hear me back here again from Manila, Philippines. I'm Art Bell. Night, all.
