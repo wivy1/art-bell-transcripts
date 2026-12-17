@@ -352,20 +352,17 @@ Right.
 [00:25:39] Art Bell:  
 And I have noticed that there are many times that in my mind, I'm always a little bit ahead of what my mouth is doing.
 
-[00:25:48] Unknown Speaker 2:  
+[00:25:48] David John Oates:  
 Right.
 
 [00:25:48] Art Bell:  
-And I'm considering my next sentence or whatever. And there are many times when I will suddenly, though I meant to say one thing, absolutely, absolutely, something else comes out. Oh,
+And I'm considering my next sentence or whatever. And there are many times when I will suddenly, though I meant to say one thing, absolutely, absolutely, something else comes out.
 
 [00:25:59] David John Oates:  
-Absolutely, it happens all the time. How many times have you know you've been you've been talking to someone, for example, and you're thinking something, you are just about to say that, and then the other person in the room says it before you say it.
-
-[00:26:13] Unknown Speaker 1:  
-Oh
+Oh, absolutely, it happens all the time. How many times have you know you've been you've been talking to someone, for example, and you're thinking something, you are just about to say that, and then the other person in the room says it before you say it.
 
 [00:26:13] Art Bell:  
-Yes.
+Oh yes.
 
 [00:26:14] David John Oates:  
 Because the reverse speech is a com commune communication process. We are all receiving the reversals of of of others all the time, and I maintain that is a lot of what human intuition is all about. We just get a gut sense. We know and feel there's more to what's being said than what's been said, and it's very common in reverse to see entire conversations backwards. People are actually communicating in reverse. It's that it's that second form of communi communication.
@@ -385,7 +382,7 @@ I have some stunning reversals on O.J. Simpson. O.J. Simpson is-I love doing his
 [00:28:24] David John Oates:  
 Listen very carefully to what O.J. is saying forwards.
 
-[00:28:27] Unknown Speaker 2:  
+[00:28:27] Art Bell:  
 All right.
 
 [00:28:28] David John Oates:  
@@ -394,53 +391,41 @@ In this next example.
 [00:28:29] Art Bell:  
 Okay, here we go.
 
-[00:28:30] Unknown Speaker 3 (recording):  
-The worst thing you can have that you can ever have is have your argument tape. I I would say anybody out there that's married or in a relationship, just turn a tape recorder on the next time you have an argument and play it back. You will
+[00:28:30] O. J. Simpson (recording):  
+The worst thing you can have that you can ever have is have your argument tape. I I would say anybody out there that's married or in a relationship, just turn a tape recorder on the next time you have an argument and play it back. You will not believe that was you.
 
 [00:28:43] Art Bell:  
-Not believe that was you. Maybe you should have said play back backwards.
+Maybe you should have said play back backwards.
 
 [00:28:45] David John Oates:  
-Yeah, right. I'll just play that one more section forwards again because that's how I've got it queued up in my computer. So just listen to the forwards words again. Just play it back. You would not believe that that is
+Yeah, right. I'll just play that one more section forwards again because that's how I've got it queued up in my computer. So just listen to the forwards words again. Just play it back. You would not believe that that is you.
 
 [00:28:55] Art Bell:  
-You. All right.
+All right.
 
-[00:28:57] Unknown Speaker 3 (recording):  
+[00:28:57] O. J. Simpson (recording):  
 Turn a tape recorder on the next time you have an argument and play it back. You will not believe that was you.
 
 [00:29:02] David John Oates:  
 And backwards he says, I skinned them all.
 
-[00:29:07] Unknown Speaker 3 (recording):  
+[00:29:07] O. J. Simpson (recording):  
 I skinned them all. I skinned them all. I skinned them all.
 
 [00:29:12] David John Oates:  
 And what I and what I want to do now is just play it forwards and backwards, forwards and backwards at at the precise point where the reversal occurs. In essence, all we just turn a tape recorder on next time, and that is the exact word that caused that speech reversal to occur. So here it is: forwards, backwards, forwards, backwards.
 
-[00:29:33] Unknown Speaker 3 (recording):  
+[00:29:33] O. J. Simpson (recording):  
 Just turn the tape recorder on the next time. Now it's getting tomorrow. Just turn the tape recorder on the next time. Now it's getting tomorrow.
 
 [00:29:42] David John Oates:  
-And there's
-
-[00:29:42] Unknown Speaker 3:  
-OJ
-
-[00:29:43] David John Oates:  
-Simpson.
-
-[00:29:43] Unknown Speaker 4:  
-Quite
-
-[00:29:45] David John Oates:  
-Stunning stuff,
+And there's O.J. Simpson. Quite stunning stuff, hey?
 
 [00:29:46] Art Bell:  
-Hey? Yes.
+Yes.
 
 [00:29:47] David John Oates:  
-Yeah, I I I've been dying to one of one of one of my fondest dreams is to see OJ face to face and play him these speech reversals and just see what his reaction I would love to do that.
+Yeah, I've been dying to one of one of one of my fondest dreams is to see OJ face to face and play him these speech reversals and just see what his reaction I would love to do that.
 
 [00:30:01] Art Bell:  
 I would love to see that.
@@ -458,7 +443,7 @@ Yeah. Okay. So let's do some more on OJ.
 All right. Oh, absolutely.
 
 [00:30:13] David John Oates:  
-Yeah. One of the things you One of the things you see in reverse speech is is past conversations repeated. So, for example, if I'm telling you something I said to someone a week a week ago, the the unconscious mind accesses that event, and if what you're saying forwards is not what was actually said, the speech reversal will say, in essence, what the real conversation was. So, in light of that, this is OJ talking forwards about what a lovely, compassionate man he is towards Nicole.
+Yeah. One of the things you see in reverse speech is is past conversations repeated. So, for example, if I'm telling you something I said to someone a week a week ago, the the unconscious mind accesses that event, and if what you're saying forwards is not what was actually said, the speech reversal will say, in essence, what the real conversation was. So, in light of that, this is OJ talking forwards about what a lovely, compassionate man he is towards Nicole.
 
 [00:30:48] O. J. Simpson (recording):  
 I mean, she had some very emotional issues with the men that she was involved with. She came to me. I don't think a woman would do that if she felt that this person was insensitive or abusive, and certainly not jealous or or possessive.
@@ -472,7 +457,7 @@ Wait a minute. Wait a minute. Say that again. Never see lovers.
 [00:31:15] Art Bell:  
 No, no. I'm sorry. Never see lovers.
 
-[00:31:18] Unknown Speaker 5:  
+[00:31:18] Unknown Speaker 2:  
 Never see lovers.
 
 [00:31:23] Art Bell:  
@@ -502,11 +487,11 @@ Damn your lust. Never see lovers. That's right. Now let's do another one on the 
 [00:32:12] Art Bell:  
 Okay. One because
 
-[00:32:15] Unknown Speaker 3 (recording):  
+[00:32:15] O. J. Simpson (recording):  
 Because at one point I couldn't speak. I wanted to speak on NBC, and that is the only aborted interview.
 
 [00:32:21] David John Oates:  
-And backwards, he says, " Where are we? Damn it! You you see men. I give snow. In this case, snow being a street term for coke, coke, cocaine.
+And backwards, he says, "Where are we? Damn it! You you see men. I give snow." In this case, snow being a street term for coke, coke, cocaine.
 
 [00:32:35] Art Bell:  
 Okay, now so damn it! You...
@@ -529,14 +514,8 @@ Okay, I heard that. Not as clearly, perhaps, as some of the others, but it was i
 [00:33:05] David John Oates:  
 Yeah. Okay. Okay. So let's look at some more on O.J. Simpson. Reverse speech has a fairly peculiar complementarity. What you're saying forwards will generally relate to what's being saying in reverse. So, in light of that, here he is talking about the American institution block block blocking him from making his from making some money. So here it is forward.
 
-[00:33:33] Unknown Speaker 3:  
-I've been a good American. I'm just as innocent as any of them. I should have the right to support my family and earn a living, and they have been blocking me or attempting to block me in
-
-[00:33:44] David John Oates:  
-The
-
-[00:33:45] Art Bell:  
-Avenue,
+[00:33:33] O. J. Simpson (recording):  
+I've been a good American. I'm just as innocent as any of them. I should have the right to support my family and earn a living, and they have been blocking me or attempting to block me in every other avenue.
 
 [00:33:45] David John Oates:  
 And backwards he says he cowed when you missed your aim. He cowed my bay bayonet, and what he's reliving is Ron Goldman blocking him from his knife knife knife swing. So here he is. This is actually a fairly long reversal. He cowed when you missed your aim. He cowed my bayonet.
@@ -544,20 +523,20 @@ And backwards he says he cowed when you missed your aim. He cowed my bay bayonet
 [00:34:08] Art Bell:  
 All right.
 
-[00:34:09] Unknown Speaker 3:  
-In Harlem, it's destroying me. Harlem, my baby. In Harlem, it's destroying me. Harlem, my baby. In Harlem, it's destroying me. Harlem, my
+[00:34:09] O. J. Simpson (recording):  
+In Harlem, it's destroying me. Harlem, my baby. In Harlem, it's destroying me. Harlem, my baby. In Harlem, it's destroying me. Harlem, my baby.
 
 [00:34:21] Art Bell:  
-Baby. All right, David. Question.
+All right, David. Question.
 
 [00:34:24] David John Oates:  
 Yes.
 
 [00:34:24] Art Bell:  
-Two of them really. Yes. One. Does reverse speech exist in foreign languages. Yes,
+Two of them really. Yes. One. Does reverse speech exist in foreign languages?
 
 [00:34:32] David John Oates:  
-It does. I am currently training a student from Germany right now. What we are finding is that the reversals are occurring in the language that you are thinking in at the time. So if you are speaking in English but thinking in German and translating, the reversals will be in German.
+Yes, it does. I am currently training a student from Germany right now. What we are finding is that the reversals are occurring in the language that you are thinking in at the time. So if you are speaking in English but thinking in German and translating, the reversals will be in German.
 
 [00:34:53] Art Bell:  
 Wow! Now that's really impressive. Yeah. That's really impressive. Now it must be tough for you because you can't be conversing in all these languages.
@@ -583,14 +562,14 @@ All right. Now have you studied yourself? You're an interesting case because you
 [00:35:41] David John Oates:  
 Well, surprisingly enough, when I have a when I have my speech stutter, which is my speech impediment, I have very few reversals on my actual speech impediment. But when I speak normally, you know, and I have the normal stutters and pauses that everyone does. That is where you'll find the reversals.
 
-[00:36:02] Unknown Speaker 2:  
+[00:36:02] Art Bell:  
 Absolutely.
 
 [00:36:03] David John Oates:  
-Yeah, and I've been doing my speech for 13 years. It can be a pretty scary thing, you know, because we tend to live in a world of denial and create our own reality. What, what, what, what we think is real, and then to suddenly be confronted with your, with your, with your own voice
+Yeah, and I've been doing my speech for 13 years. It can be a pretty scary thing, you know, because we tend to live in a world of denial and create our own reality. What, what, what, what we think is real, and then to suddenly be confronted with your, with your, with your own voice backwards.
 
 [00:36:23] Art Bell:  
-Backwards. All right. All right. Well, listen. Let's move on and do another one. Anything that you think is is interesting from your files.
+All right. All right. Well, listen. Let's move on and do another one. Anything that you think is is interesting from your files.
 
 [00:36:29] David John Oates:  
 Well, why don't we move on to some on the JFK assassination, Lee Harvey Oswald? Would you be interested in that?
@@ -613,7 +592,7 @@ All right.
 [00:36:54] David John Oates:  
 All right. So let's look at. We'll just look at a couple. First of all, let's look at the live commentary of the President Kennedy assassination in Dallas, Texas. This is a fascinating example because, like the Neil Armstrong, it's live and on the spot. So this is actually catching his actual thoughts as the shooting was occurring. All right. See here we have it forwards
 
-[00:37:18] Unknown Speaker 6:  
+[00:37:18] Unknown Speaker 4:  
 First. Boston Hospital. There has been a shooting. Boston Hospital has been advised to stand by for a severe gunshot wound. The
 
 [00:37:25] Unknown Speaker 1:  
@@ -634,7 +613,7 @@ Well, it sure does.
 [00:37:42] Unknown Speaker 1:  
 He shot bad.
 
-[00:37:45] Unknown Speaker 7:  
+[00:37:45] Unknown Speaker 5:  
 Hold it. Look
 
 [00:37:50] David John Oates:  
@@ -682,7 +661,7 @@ Right. Okay. We'll try this backwards. He says the killer was careful.
 [00:40:19] Unknown Speaker 1:  
 Yes. Yes. Yes. Yes. Yes.
 
-[00:40:25] Unknown Speaker 8:  
+[00:40:25] Unknown Speaker 6:  
 Yes.
 
 [00:40:26] David John Oates:  
@@ -787,7 +766,7 @@ Yeah.
 [00:49:46] Art Bell:  
 All right, and again, the contention is, if somebody, for example, is lying,
 
-[00:49:50] Unknown Speaker 9:  
+[00:49:50] David John Oates:  
 Yeah,
 
 [00:49:50] Art Bell:  
@@ -799,59 +778,53 @@ Don't say that too loud, please.
 [00:49:58] David John Oates:  
 I have a little bit of fear about when this thing launches. Well, I'm launching now. You know, I decided six months ago that it was time to finally get this thing out. I've been sitting on it for so long, you know.
 
-[00:50:10] Unknown Speaker 10:  
-Well,
-
 [00:50:10] Art Bell:  
-David, it's well grounded fear.
+Well, David, it's well grounded fear.
 
 [00:50:13] David John Oates:  
-Oh, absolutely, it's well based in fact, and see too, it's been well documented for years that the brain has reversing functions. Like sight, for example, is reversed before it's processed by the brain. We have the condition of dys dyslexia where speech is reversed. The left and right brain hemispheres mirror each other. Chinese philosophy talks about the yin and the yang. You know, the the whole of creation is surrounded with opposites. The point of fact, I actually think it takes more faith to believe that this doesn't exist than it does exist. It's so logical and so natural, you know. And it's like any new theory that hits the planet. You know, the world is round. I mean, how can you say that? You'll fall. You'll fall off. You know, or the horseless carriage, or whatever you want to think about. Whenever any new discovery hits the face of the planet, we go, Oh no, that's crazy. That can't be true. And it's simply because it's outside of our realm of of of experience. It's true. It falls in into the same cat cat cat degree.
+Oh, absolutely, it's well based in fact, and see too, it's been well documented for years that the brain has reversing functions. Like sight, for example, is reversed before it's processed by the brain. We have the condition of dys dyslexia where speech is reversed. The left and right brain hemispheres mirror each other. Chinese philosophy talks about the yin and the yang. You know, the the whole of creation is surrounded with opposites. The point of fact, I actually think it takes more faith to believe that this doesn't exist than it does exist. It's so logical and so natural, you know. And it's like any new theory that hits the planet. You know, the world is round. I mean, how can you say that? You'll fall. You'll fall off. You know, or the horseless carriage, or whatever you want to think about. Whenever any new discovery hits the face of the planet, we go, Oh no, that's crazy. That can't be true. And it's simply because it's outside of our realm of experience. It's true. It falls into the same category.
 
 [00:51:26] Art Bell:  
-It's true. All right, let's try another example. And again, I'm depending on you to pick out the ones that you disagree. No,
+It's true. All right, let's try another example. And again, I'm depending on you to pick out the ones that you disagree.
 
 [00:51:32] David John Oates:  
-That's fine. Well, let's look at a couple more kids, okay? Because that, because kids, because kids are so clear. You know. All right.
-
-[00:51:37] Unknown Speaker 11:  
-All right.
+No, that's fine. Well, let's look at a couple more kids, okay? Because that, because kids, because kids are so clear. You know.
 
 [00:51:37] Art Bell:  
-Fire away.
+All right, all right, fire away.
 
 [00:51:38] David John Oates:  
-Here is my child. I think she's 10 months of age, and she's sitting on my lap. I'll play it forwards
+Here is my child. I think she's 10 months of age, and she's sitting on my lap. I'll play it forwards first.
 
 [00:51:45] Art Bell:  
-Right. And
+Right.
 
 [00:51:51] David John Oates:  
-Listen, this one's so clear. I think you're better hear this with, with, without me telling you.
+And listen, this one's so clear. I think you better hear this without me telling you.
 
-[00:51:56] Unknown Speaker 2:  
-All
+[00:51:56] Art Bell:  
+All right.
 
 [00:51:57] David John Oates:  
-Right. Run it backwards at three speeds. Listen to very carefully and tell me what you hear.
+Run it backwards at three speeds. Listen to very carefully and tell me what you hear.
 
 [00:52:01] Art Bell:  
 All right.
 
-[00:52:06] Unknown Speaker 12:  
-Daddy
+[00:52:06] Unknown Speaker 7 (recording):  
+Daddy loves. Daddy loves. Daddy loves.
 
 [00:52:13] David John Oates:  
-Loves.
+What did you hear there?
 
 [00:52:14] Art Bell:  
-Daddy loves.
+Daddy loves something.
 
 [00:52:16] David John Oates:  
-Daddy loves. What did you hear there? Daddy loves something. Daddy loves mum. And what you heard? The mum normally confuses people because it's the Aussie accent. It's not daddy loves mom. It's daddy loves mum. Mum, of course. Your
+Daddy loves mum. And what you heard? The mum normally confuses people because it's the Aussie accent. It's not daddy loves mom. It's daddy loves mum. Mum, of course.
 
 [00:52:28] Art Bell:  
-Accent, I understand. Play it again, please.
+Your accent, I understand. Play it again, please.
 
 [00:52:31] David John Oates:  
 Here, here, here. This is, this is, this is. Strike back with the straight face.
@@ -893,46 +866,28 @@ Reverse speech goes straight to it. I mean, you know exactly what they're thinki
 All right, what have you got in good celebrities?
 
 [00:56:54] David John Oates:  
-Oh, goodly, I got some great ones. Let's go to let's go to Whoopi Goldberg first. Here she is. I'm just going to cue this one. Here she is talking about her latest movie, and she's asked why. Anyway, so let's so let's play. This is just coming online now. Yeah, I tend not to get into celebrities and politicians all that much, quite frankly, because most of my work is spent in my practice, and I normally have the TV going in the background. And if some interesting sound clip comes on, I whack it on. So here's Whoopi Goldberg. How much fun was this film then to do?
+Oh, goodly, I got some great ones. Let's go to let's go to Whoopi Goldberg first. Here she is. I'm just going to cue this one. Here she is talking about her latest movie, and she's asked why. Anyway, so let's so let's play. This is just coming online now. Yeah, I tend not to get into celebrities and politicians all that much, quite frankly, because most of my work is spent in my practice, and I normally have the TV going in the background. And if some interesting sound clip comes on, I whack it on. So here's Whoopi Goldberg.
+
+[00:57:32] Unknown Speaker 8 (recording):  
+How much fun was this film then to do?
 
 [00:57:35] Whoopi Goldberg (recording):  
 Well, it was it was a lot of fun, you know, because I got to play with all these guys.
 
 [00:57:41] David John Oates:  
-And this is a fairly long one, but you should be able to pick it out now. She says, " See all the wealth that I got. I suck the money. See all the wealth that I got. I suck the money.
+And this is a fairly long one, but you should be able to pick it out now. She says, "See all the wealth that I got. I suck the money. See all the wealth that I got. I suck the money."
 
 [00:57:52] Art Bell:  
 Right, let's see.
 
-[00:57:53] Unknown Speaker 13:  
-She
-
-[00:57:53] David John Oates:  
-Wants the wealth, but
-
-[00:57:56] Art Bell:  
-I
-
-[00:57:56] Unknown Speaker 14:  
-Got as much money.
-
-[00:58:00] Unknown Speaker 2:  
-She wants
-
-[00:58:00] Unknown Speaker 15:  
-The
-
-[00:58:01] Unknown Speaker 14:  
-Wealth,
-
-[00:58:07] Unknown Speaker 2:  
-But I got as much money. She wants the wealth, but I got as much money. And
+[00:57:53] Whoopi Goldberg (recording):  
+She wants the wealth, but I got as much money. She wants the wealth, but I got as much money. She wants the wealth, but I got as much money.
 
 [00:58:09] David John Oates:  
-That one should have been fairly clear. Yeah, and that anyone who knows Will Be Goldberg is going to know that's a fairly typical of the. And I have just lost my sound program, and here it comes after. All
+And that one should have been fairly clear. Yeah, and that anyone who knows Whoopi Goldberg is going to know that's a fairly typical of the. And I have just lost my sound program, and here it comes after.
 
-[00:58:18] Unknown Speaker 2:  
-Right.
+[00:58:18] Art Bell:  
+All right.
 
 [00:58:20] David John Oates:  
 Yeah. So that one was fairly clear too. And see, I need to stress these things are happening once every five or ten seconds of speech, as clear as that. And I mean, it's a it's a monumental find. It's a monumental discovery, and I firmly believe it's going to.
@@ -1016,10 +971,10 @@ All right.
 Let me move on to something a little bit different. Okay.
 
 [01:02:07] Art Bell:  
-All
+All right.
 
 [01:02:07] David John Oates:  
-Right. Let's look at the communication in reverse, because reverse speech is a communication process. We are constantly having conversations forwards and but backwards. So I'll just lead into this slowly at first. This is this is me conducting a session with a client who's attempting to give up cigarette smoking. And partway into the session, I'm wanting to know her, wanting to know her her age. So you'll hear me, you'll hear me start to ask a question, and before I can finish the question, she actually chips in and asks and answers it for me.
+Let's look at the communication in reverse, because reverse speech is a communication process. We are constantly having conversations forwards and but backwards. So I'll just lead into this slowly at first. This is this is me conducting a session with a client who's attempting to give up cigarette smoking. And partway into the session, I'm wanting to know her, wanting to know her her age. So you'll hear me, you'll hear me start to ask a question, and before I can finish the question, she actually chips in and asks and answers it for me.
 
 [01:02:44] Art Bell:  
 So
@@ -1031,10 +986,10 @@ How long have you been smoking? Since I was 17. And you're? I'm 47. Okay, I'm ju
 Older.
 
 [01:03:14] David John Oates:  
-So what I'm going to do now is I'm going to play the soundtrack forwards again, and I'm going to splice the reversal right into the forward track. So you'll actually hear the reversal mixed in the forward dialogue, and you'll hear how she directly responds to
+So what I'm going to do now is I'm going to play the soundtrack forwards again, and I'm going to splice the reversal right into the forward track. So you'll actually hear the reversal mixed in the forward dialogue, and you'll hear how she directly responds to my speech.
 
 [01:03:28] Art Bell:  
-My speech. That's that's fine. Go ahead.
+That's that's fine. Go ahead.
 
 [01:03:31] David John Oates:  
 Yeah.
@@ -1126,40 +1081,37 @@ Okay, let me find let me find some stuff on Vincent
 [01:11:41] Art Bell:  
 Foster. Oh yes, oh please, by all means, oh by all means.
 
-[01:11:44] Unknown Speaker 16:  
-Okay,
-
 [01:11:44] David John Oates:  
-And I mean you know I've got a whole bunch of stuff here. I mean you know there's no one's heard these these have been in my files for years. You know. Okay, here he is talking about the in inverted commas of Winston Foster. Let me just the system's loading up. I'll just pick it up halfway in. I think it's a fairly long forward section. I'm not too sure how much I've got. I haven't played this. I've never played this one publicly. We're just debating it here, and I decided I would.
+Okay, and I mean you know I've got a whole bunch of stuff here. I mean you know there's no one's heard these these have been in my files for years. You know. Okay, here he is talking about the in inverted commas of Winston Foster. Let me just the system's loading up. I'll just pick it up halfway in. I think it's a fairly long forward section. I'm not too sure how much I've got. I haven't played this. I've never played this one publicly. We're just debating it here, and I decided I would.
 
 [01:12:19] Art Bell:  
 All right.
 
 [01:12:20] Bill Clinton (recording):  
-When we were little bitty kids, he was a remarkable man, and
+When we were little bitty kids, he was a remarkable man, and I miss him.
 
-[01:12:24] Unknown Speaker 18 (recording):  
-I'm listening. The special counsel says he's going to look into that too. Is that fair game?
+[01:12:24] Larry King (recording):  
+This special counsel says he's going to look into that too. Is that fair game?
 
 [01:12:30] Bill Clinton (recording):  
-Well, I think you know because he had some files that were relevant to it. I think he has to look into what was there, and he'll just whatever he wants to do is you know let him do that. That's not my
+Well, I think you know because he had some files that were relevant to it. I think he has to look into what was there, and he'll just whatever he wants to do is you know let him do that. That's not my business to comment on.
 
 [01:12:42] David John Oates:  
-Business, counsel. Okay, and backwards he says. Now this is fairly long, so I'll read it out to you. It says, " Silly, silly, excuse me, silly hit nerves are worn. They killed to stay, get out of it. I'll say it again. Silly hit nerves are worn. They killed to stay, get out of it.
+Okay, and backwards he says. Now this is fairly long, so I'll read it out to you. It says, "Silly, silly, excuse me, silly hit nerves are worn. They killed to stay, get out of it." I'll say it again. "Silly hit nerves are worn. They killed to stay, get out of it."
 
 [01:13:03] Art Bell:  
 Alright.
 
-[01:13:05] Unknown Speaker 3:  
-Silly hit nerves are worn. They killed to stay, get out of it. Silly hit nerves are worn. They killed to stay, get out of it. Okay,
+[01:13:05] Bill Clinton (recording):  
+Silly hit nerves are worn. They killed to stay, get out of it. Silly hit nerves are worn. They killed to stay, get out of it.
 
 [01:13:21] Art Bell:  
-Now that one was not as clear to me.
+Okay, now that one was not as clear to me.
 
 [01:13:23] David John Oates:  
 Right. Let me. Okay. Yeah, it's fairly long. That's the trouble. Let me. Let me just turn the treble up. We'll do it one more time and see when we get when we get into the long ones. It gets a bit tough. Let's try again.
 
-[01:13:37] Unknown Speaker 3:  
+[01:13:37] Bill Clinton (recording):  
 Silly hit.
 
 [01:13:42] David John Oates:  
@@ -1172,19 +1124,13 @@ The part that I could get clearly was silly hit.
 Right.
 
 [01:13:46] Art Bell:  
-Silly hit. That was very clear and deteriorated. Then
-
-[01:13:49] Unknown Speaker 17:  
-I
+Silly hit. That was very clear and deteriorated. Then I couldn't.
 
 [01:13:50] David John Oates:  
-Couldn't. Right. Okay. Essentially, what I'm getting,
-
-[01:13:52] Unknown Speaker 18:  
-Well,
+Right. Okay. Essentially, what I'm getting,
 
 [01:13:53] Art Bell:  
-Now, now again, David, I understand that it's a matter of ear calibration. Correct. I work for the County of Monterey, California, as a 911 dispatcher. All right. And for weeks before they would allow you to begin work, they would require that you literally sit there with a pair of headphones next to a real dispatcher, a full dispatcher, and listen because, frankly, you things were occurring so rapidly and you were trying to keep track of so much that your ear wasn't calibrated, and you literally didn't hear things. And so they had you sit there for weeks in training, learning how to hear it.
+Well, now, now again, David, I understand that it's a matter of ear calibration. Correct. I work for the County of Monterey, California, as a 911 dispatcher. All right. And for weeks before they would allow you to begin work, they would require that you literally sit there with a pair of headphones next to a real dispatcher, a full dispatcher, and listen because, frankly, you things were occurring so rapidly and you were trying to keep track of so much that your ear wasn't calibrated, and you literally didn't hear things. And so they had you sit there for weeks in training, learning how to hear it.
 
 [01:14:25] David John Oates:  
 Right, and that's exactly what I do with with with reverse speech training as well. It's literally sitting down for hundreds and hundreds of hours, getting used to the different sounds of backward speech. It takes it takes it takes a long time.
@@ -1210,41 +1156,29 @@ That's quite clear.
 [01:15:55] David John Oates:  
 Yes, that one's quite clear. Now, okay. Now listen to what the reporter says. This is now the reporter hears that and then responds forward.
 
-[01:16:03] Unknown Speaker 21 (recording):  
-If a Republican Congress sent you legislation cracking down on abortion, would you sign
+[01:16:03] Unknown Speaker 9 (recording):  
+If a Republican Congress sent you legislation cracking down on abortion, would you sign it?
 
 [01:16:08] David John Oates:  
-It? And backwards he says, I now see you will show them. So what he so what happens is he he perceives that Steve Forbes is being very con conruant in in his statement, and his reversal confirms that using exactly the same words because he says show them in Steve Forbes, and then the reporter says, " I now see you will show them."
+And backwards he says, I now see you will show them. So what he so what happens is he he perceives that Steve Forbes is being very congruent in his statement, and his reversal confirms that using exactly the same words because he says show them in Steve Forbes, and then the reporter says, "I now see you will show them."
 
 [01:16:31] Art Bell:  
-I've got
+I've got you.
 
-[01:16:33] Unknown Speaker 3:  
-You. And I'll see doing the showman.
-
-[01:16:34] Art Bell:  
-And
-
-[01:16:36] Unknown Speaker 3:  
-I'll see doing the showman. And I'll
-
-[01:16:39] Unknown Speaker 19:  
-See doing the showman. I
+[01:16:33] Unknown Speaker 9 (recording):  
+And I'll see doing the showman. And I'll see doing the showman. And I'll see doing the showman.
 
 [01:16:41] Art Bell:  
-Know that's quite clear. Yeah. And it's interesting that you're able to demonstrate it in three separate speeds in reverse because it holds together.
+I know that's quite clear. Yeah. And it's interesting that you're able to demonstrate it in three separate speeds in reverse because it holds together.
 
 [01:16:50] David John Oates:  
 Correct. Correct. It does hold together. One of the reasons why I do it in three speeds, besides that, is that when you run the tape backwards, the syllable count tends to increase, and so you have the illusion that it's running faster.
 
 [01:17:07] Art Bell:  
-I've
-
-[01:17:08] Unknown Speaker 20:  
-Got
+I've got you.
 
 [01:17:08] David John Oates:  
-You. And the reason why it increases is because reverse speech uses all the subtle intonations of of might say a four-syllable phrase forwards. I might say I like this book, but yet I'll put an emphasis on book, and I might say I, and so that will actually reverse to be two or three syllables. So the syllable count nearly always increases as we continue.
+And the reason why it increases is because reverse speech uses all the subtle intonations of of might say a four-syllable phrase forwards. I might say I like this book, but yet I'll put an emphasis on book, and I might say I, and so that will actually reverse to be two or three syllables. So the syllable count nearly always increases as we continue.
 
 [01:17:35] Art Bell:  
 All right, David, we've got about 12 more minutes, so hit us with some of your best. Okay,
@@ -1252,7 +1186,7 @@ All right, David, we've got about 12 more minutes, so hit us with some of your b
 [01:17:41] David John Oates:  
 Let's. Ah, look, this is a classic one. This one got me into a lot of trouble in Australia. This is I'm just going down my computer screen now and just pulling out some simple sound.
 
-[01:17:51] Unknown Speaker 21:  
+[01:17:51] Art Bell:  
 Sure. Sure.
 
 [01:17:52] David John Oates:  
@@ -1265,19 +1199,25 @@ And as part of his election campaign, he swore off
 Alcohol.
 
 [01:18:14] David John Oates:  
-So he wins the election, and a reporter very sarcastically says to him, " Well, how do you plan to celebrate?" And he replies, " Forward several cups of tea."
+So he wins the election, and a reporter very sarcastically says to him, "Well, how do you plan to celebrate?" And he replies forward, "Several cups of tea."
 
-[01:18:24] Unknown Speaker 22:  
-Yeah,
+[01:18:24] Art Bell:  
+Yeah.
 
 [01:18:24] David John Oates:  
 Here we are.
 
-[01:18:26] Unknown Speaker 1:  
-What's your celebration
+[01:18:26] Unknown Speaker 10 (recording):  
+What's your celebration plan?
+
+[01:18:28] Bob Hawke (recording):  
+Oh, several cups of tea.
 
 [01:18:35] David John Oates:  
-Plan? Oh, several cups of tea. That was, he says, used to smoke the best marijuana. Yes, the best one.
+That was, he says, used to smoke the best marijuana.
+
+[01:18:41] Bob Hawke (recording):  
+Yes, the best one.
 
 [01:18:43] Art Bell:  
 Oh my God. Oh my! Yeah. Ah, no wonder you're here. Did they run you out of town on a rail?
@@ -1519,7 +1459,7 @@ Hi, Marty.
 [01:42:04] Caller 1 (Marty):  
 Hi. I wanted to ask a question. You know, you had Richard C. Hoagland on last Friday night, and he was talking about the superconductivity.
 
-[01:42:15] Unknown Speaker 23:  
+[01:42:15] Art Bell:  
 Mm-hmm.
 
 [01:42:16] Caller 1 (Marty):  
@@ -1574,22 +1514,28 @@ Good morning. Where where are you?
 Rochester.
 
 [01:44:19] Art Bell:  
-All
+All right.
 
 [01:44:20] Caller 2:  
-Right, New York. Yes, sir. I still can't find the Mayo Clinic. Living here 15 years, but anyway, you know I admire you so much that you don't have screeners.
+New York.
+
+[01:44:21] Art Bell:  
+Yes, sir.
+
+[01:44:22] Caller 2:  
+I still can't find the Mayo Clinic. Living here 15 years, but anyway, you know I admire you so much that you don't have screeners.
 
 [01:44:32] Art Bell:  
 Well, it's just more fun.
 
 [01:44:35] Caller 2:  
-Yeah, that's what I would say. The the one of the things I'd like to make I'll give you a complaint about your program. Sometimes you have a little bit of a screwball on your program. At the other times, though, you if it wasn't for you, I don't think I'd be voting for Harry Brown this year.
+Yeah, that's what I would say. The the one of the things I'd like to make I'll give you a complaint about your program. Sometimes you have a little bit of a screwball on your program. At the other times, though, you if it wasn't for you, I don't think I'd be voting for Harry Browne this year.
 
 [01:44:59] Art Bell:  
-Well, look. My program is literally different every night. I do an experiment with all kinds of different things, from the norm that you'll hear on political elsewhere, political talk shows elsewhere, to the unusual, and that's what I do. I mean, you can choose to listen or not. I just no, I do
+Well, look. My program is literally different every night. I do an experiment with all kinds of different things, from the norm that you'll hear on political elsewhere, political talk shows elsewhere, to the unusual, and that's what I do. I mean, you can choose to listen or not. I just
 
 [01:45:21] Caller 2:  
-Listen to you all the time.
+No, I do listen to you all the time.
 
 [01:45:23] Art Bell:  
 Well, okay.
@@ -1645,7 +1591,7 @@ So that you could determine what sort of man he is. But you only got two minutes
 [01:49:05] Art Bell:  
 Let's take the word kook. Yeah, that's what that caller said. Sometimes you have kooks on. A lot of times, the the use of the word kook, when you examine it carefully, comes from somebody who simply is suddenly being exposed to a new idea that they don't understand. So to them, it is kooky. That doesn't make it kooky, it just makes it kooky from your perspective or your lack of understanding. So that's what we do here. Sometimes we have kooky people on, but sometimes they're really not so kooky. After you, after you, you know, you've had an opportunity to sit down and think about it a little bit. You start to you're provoked and you begin to think about it. Then all of a sudden, it doesn't seem quite so kooky. I love that kind of stuff, you know I do. Art thought you might find this interesting. I normally listen to Dreamland, but due to increased business, I don't normally listen during the week anymore. I just can't get getting old, I guess. Anyway, There was a news bulletin handed to Rush this afternoon, and it's not verbatim, but it basically says the following: The President, Bill Clinton, announced today a new space policy that will benefit all of the people of the world. He announced a policy to put robot space vehicles on Mars by the year 2000, thereby expanding the space program and opening up Earth to quote free and fair trade with anyone or anything occupying other worlds. End quote.
 
-[01:50:49] Unknown Speaker 24:  
+[01:50:49] Art Bell:  
 Amazing.
 
 [01:50:51] Art Bell:  
@@ -1694,16 +1640,13 @@ Okay, I had tried to catch almost all of the program, and I you know I may well 
 Yeah, that's the whole idea. If you tell the truth in forward speech, according to my guest,
 
 [01:53:13] Caller 3 (Bennett):  
-Yes, that
+Yes.
 
 [01:53:14] Art Bell:  
-Is affirmed in reverse speech. If you lie, okay. That is contradicted in reverse speech.
-
-[01:53:19] Unknown Speaker 25:  
-Aha!
+That is affirmed in reverse speech. If you lie, okay. That is contradicted in reverse speech.
 
 [01:53:19] Caller 3 (Bennett):  
-All right, there is, you know, there is obviously the key point there.
+Aha! All right, there is, you know, there is obviously the key point there.
 
 [01:53:23] Art Bell:  
 Mm-hmm. Oh,
@@ -1789,7 +1732,7 @@ You poor thing, you.
 [01:56:24] Caller 5 (Alan):  
 Oh, it's great. In Honolulu.
 
-[01:56:25] Unknown Speaker 26:  
+[01:56:25] Unknown Speaker 11:  
 What is?
 
 [01:56:26] Art Bell:  
@@ -1894,7 +1837,7 @@ Sing it to me. It
 [01:58:50] Caller 6 (Les):  
 It it has the, it kind of sounds like water dripping.
 
-[01:58:53] Unknown Speaker 27:  
+[01:58:53] Unknown Speaker 12:  
 Do do do do do do.
 
 [01:58:54] Art Bell:  
@@ -1955,22 +1898,13 @@ Well, made it back, huh?
 Let me tell you. Yeah, I was kicking back for a while. Let me tell you about these idiots in Utah and their five lousy electoral votes and how intelligent Bill Clinton is, and Bill Clinton has just grabbed the environmentalist vote today.
 
 [02:00:06] Art Bell:  
-Yeah,
-
-[02:00:07] Unknown Speaker 28:  
-I
+Yeah, I know.
 
 [02:00:07] Caller 7 (Charlie):  
-Know, and helped himself to the Northeast. I know, and you got these idiots in Utah. It's kind of funny. Here they are complaining and threatening Clinton, like we're not going to give you our five lousy electoral votes that we've never given a Democrat in the first thing.
+And helped himself to the Northeast. I know, and you got these idiots in Utah. It's kind of funny. Here they are complaining and threatening Clinton, like we're not going to give you our five lousy electoral votes that we've never given a Democrat in the first thing.
 
 [02:00:21] Art Bell:  
-Well, you're not demonstrating how brilliantly environmentalist he is. You're demonstrating how brilliantly political he is. In other words, he
-
-[02:00:31] Unknown Speaker 29:  
-Doesn't give he doesn't give
-
-[02:00:31] Art Bell:  
-He doesn't give a rat's behind he doesn't give he doesn't give a rat's behind about the people of Utah. What he cares about is votes from California.
+Well, you're not demonstrating how brilliantly environmentalist he is. You're demonstrating how brilliantly political he is. In other words, he doesn't give a rat's behind about the people of Utah. What he cares about is votes from California.
 
 [02:00:40] Caller 7 (Charlie):  
 Well, I think it's a little bit of both. I think it's a little bit of both. I think Al Gore is more of an environmentalist than Clinton, and I think it shows you that Howard does have Clinton's ear. But I think the interesting thing, you know, here's a complaint that a lot of people have about the way American politics works in the Electoral College. Very small states like Utah that only have five electoral votes or six or whatever it is, basically have no voice.
@@ -2422,7 +2356,7 @@ Yes.
 [02:23:18] Caller 12:  
 Usually the crickets there are deafening. Nothing. Nothing. No. And the air was a vacuum. And I looked down into this little pool of water and I saw this little tiny baby, maybe nine months old, with a little white dress on, laying in the bottom of the water. Now she wasn't there when we sat down there. You know, just talking and looking into the water.
 
-[02:23:42] Unknown Speaker 30:  
+[02:23:42] Art Bell:  
 Huh.
 
 [02:23:42] Caller 12:  
@@ -2585,22 +2519,19 @@ KID, man.
 Yes, sir.
 
 [02:35:00] Caller 15 (Matt):  
-A couple things. The reverse beat stuff was fascinating.
+A couple things. The reverse speech stuff was fascinating.
 
 [02:35:03] Art Bell:  
-Oh, yes, it was. I
+Oh, yes, it was.
 
 [02:35:06] Caller 15 (Matt):  
-Was kind of got into listening a little bit of you know back when the big rock music scare and all the satanic stuff.
-
-[02:35:12] Unknown Speaker 31:  
-The
+I was kind of got into listening a little bit of you know back when the big rock music scare and all the satanic stuff.
 
 [02:35:12] Art Bell:  
-Masking, yes.
+The masking, yes.
 
 [02:35:13] Caller 15 (Matt):  
-Yeah, that was stairway to heaven. Had a couple interesting things.
+Yeah, that was Stairway to Heaven. Had a couple interesting things.
 
 [02:35:17] Art Bell:  
 That's right.
@@ -2899,7 +2830,7 @@ Yes, he did. Well, sometimes it is in metaphors. Sometimes it's quite clear, and
 [02:52:02] Caller 19 (Jane):  
 Yeah, that'd be fun.
 
-[02:52:03] Unknown Speaker 32:  
+[02:52:03] Unknown Speaker 13:  
 Okay,
 
 [02:52:04] Caller 19 (Jane):  
