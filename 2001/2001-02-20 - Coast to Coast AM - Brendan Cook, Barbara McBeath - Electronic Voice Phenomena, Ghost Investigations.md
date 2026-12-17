@@ -2291,4 +2291,4 @@ So. All right, then we're going to do it again. This was hot stuff. Thank you bo
 Well, thank you.
 
 [02:06:03] Art Bell:  
-Thank you. Good night. And for those of you that catch the last hour, hang in there. It's coming up. It's going to be absolutely open lines all the way from the high desert. I'm Art Bell, and this is Coast to Coast AM.
+Thank you. Good night. And for those of you that catch the last hour, hang in there. It's coming up. It's going to be absolutely open lines all the way. From the high desert, I'm Art Bell, and this is Coast to Coast AM.
