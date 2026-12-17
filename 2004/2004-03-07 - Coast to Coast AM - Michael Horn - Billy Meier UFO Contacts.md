@@ -366,7 +366,7 @@ That is remarkable. Listen, a number of skeptics have tried to duplicate the Mei
 Yeah.
 
 [00:36:05] Art Bell:  
-And what do you know about that? I know what evidence have been made and how much success.
+And what do you know about that? I know about that. What efforts have been made, and how much success?
 
 [00:36:10] Michael Horn:  
 Oh yes, well this is this is like been my pet project for a little while here. Three years ago, I took a reel of the Meier films that were on video and that lovely picture book that many of us have, and I went over to visit some fine fellows at a place called CFI West Center for Inquiry West. And Center for Inquiry is an international professional skeptics organization. I met with a case investigator named Mr. Vaughn Rees, a very nice gentleman, and he and I went over the films and photographs, and he told me that they were all easily duplicated hoaxes. He took the time to explain.
