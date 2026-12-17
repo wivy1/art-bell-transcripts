@@ -974,7 +974,7 @@ So you know, you can sign up for the newsletter that the Lucidity Institute send
 [01:50:00] Art Bell:  
 Okay. Sexual dreams. Yeah.
 
-[01:50:04] Dominick Attisani:  
+[01:50:04] Art Bell:  
 I guess yes,
 
 [01:50:08] Art Bell:  
@@ -1329,7 +1329,10 @@ Right. Well, I'd say that one of the most important things is to get a lot of sl
 Well, I mean, I have lucid dreamed before. I mean, that you know, but no,
 
 [02:29:45] Art Bell:  
-She's just saying her sleep patterns have changed, so she's now heavily sleeping. Right.
+She's just saying her sleep patterns have changed, so she's now heavily sleeping.
+
+[02:29:50] Dominick Attisani:  
+Right.
 
 [02:29:51] Caller 6 (Pat):  
 Right, and so I'm. I don't. Well, maybe I'll just try that because I, you know, try going back to sleep afterwards. I mean, I used to do it all the time, though. That's why I was wondering if you could do that.
