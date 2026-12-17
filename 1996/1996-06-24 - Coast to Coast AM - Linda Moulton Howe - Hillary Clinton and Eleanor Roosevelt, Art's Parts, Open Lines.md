@@ -685,10 +685,10 @@ C. Crane Company. What radio would that be?
 That was the one that advertises that you can tape for three hours.
 
 [00:57:05] Art Bell:  
-Oh, you mean Real Talk? Yes.
+Oh, you mean Reel-Talk, yes?
 
 [00:57:06] Caller 9:  
-Yes, was wonderful. The size was wonderful. It didn't take up space on a night table because it goes up instead of out.
+Yes. It was wonderful. The size was wonderful. It didn't take up space on a night table because it goes up instead of out.
 
 [00:57:14] Art Bell:  
 That's right.
