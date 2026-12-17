@@ -1285,7 +1285,7 @@ I'm Todd from Seattle.
 Hi, Todd.
 
 [02:16:29] Caller 15 (Todd):  
-I can't believe the air.
+I can't believe I'm on the air.
 
 [02:16:33] Art Bell:  
 Yes.
@@ -1297,7 +1297,7 @@ Okay, I got the story about the hole with Mel.
 Yes.
 
 [02:16:38] Caller 15 (Todd):  
-Okay. I've came across a hole in the same kind of spot in Ellensburg.
+Okay. I came across a hole in the same kind of spot in Ellensburg.
 
 [02:16:46] Art Bell:  
 Oh.
@@ -1315,10 +1315,10 @@ Exactly. I'm trying to explain.
 Well, maybe Washington is littered with these endless bottomless pits.
 
 [02:17:13] Caller 15 (Todd):  
-Yes. I can't. I I gotta get my breath because I can't believe I got through. Because I've been dying because I've been hearing people bad mouthing you know his story and stuff like that.
+Yes. I can't. I gotta get my breath because I can't believe I got through. Because I've been dying because I've been hearing people bad-mouthing, you know, his story and stuff like that.
 
 [02:17:21] Art Bell:  
-Yeah. Well, I mean, you know, it's a wild story, so people tend to disbelieve, and it's their right to do so. In fact, I'm not even sure myself. I you know I tried to ask him as many questions as I could think of. Yeah.
+Yeah. Well, I mean, you know, it's a wild story, so people tend to disbelieve, and it's their right to do so. In fact, I'm not even sure myself. I, you know, I tried to ask him as many questions as I could think of. Yeah.
 
 [02:17:33] Caller 15 (Todd):  
 No, I totally believed him because I've been to a hole similar, and he was like explaining how you know wide it was and like enough for a refrigerator and stuff like that.
@@ -1327,7 +1327,7 @@ No, I totally believed him because I've been to a hole similar, and he was like 
 Yeah. Yeah.
 
 [02:17:42] Caller 15 (Todd):  
-And it was like the same like width and all that. Because I remember like throwing rocks down there and not being able to hear like when it hits the bottom. It's gone so far down. You know, I've never like put fishing line down or anything like that, but I've heard you know like throwing rocks and only can hear is just hitting the sides, but then you don't hear any more echo or anything like that.
+And it was like the same like width and all that. Because I remember like throwing rocks down there and not being able to hear like when it hits the bottom. It's gone so far down. You know, I've never like put fishing line down or anything like that, but I've heard you know like throwing rocks and all you can hear is just hitting the sides, but then you don't hear any more echo or anything like that.
 
 [02:18:02] Art Bell:  
 Where do you think such a hole goes?
@@ -1363,13 +1363,19 @@ Well, basically they're going to step in.
 Yeah.
 
 [02:21:53] Caller 16:  
-And how how do I say? I don't know. And take his take his property. Take his hole,
+And how do I say it?
+
+[02:21:56] Art Bell:  
+I don't know.
+
+[02:21:57] Caller 16:  
+And take his property.
 
 [02:21:59] Art Bell:  
-Yeah.
+Take his hole, yeah.
 
 [02:22:00] Caller 16:  
-Right, because now everybody's debt. Now it's government hole. There's nothing that can be done.
+Right, because now everybody's doubting. Now it's government hole. There's nothing that can be done.
 
 [02:22:05] Art Bell:  
 Oh, I see what you're saying. Without the support of people believing his story, the government's going to have their hole.
@@ -1381,13 +1387,13 @@ Correct. They're gonna. They've got their end then.
 What do you think? What do you think the government would do with the hole?
 
 [02:22:21] Caller 16:  
-Maybe it's part of some type of research they're doing. Maybe it relates in some way to to our deficit and our our debt.
+Maybe it's part of some type of research they're doing. Maybe it relates in some way to our deficit and our debt.
 
 [02:22:31] Caller 16:  
 No, well it could in a way. Yeah.
 
 [02:22:34] Art Bell:  
-You know, great big hole deficit. Well, it's like a never ending hole. There's no question about that. West of the Rockies, you're on the air. Good morning.
+You know, great big hole deficit. Well, it's like a never-ending hole. There's no question about that. West of the Rockies, you're on the air. Good morning.
 
 [02:22:44] Caller 17 (Jason):  
 Hello, Art.
@@ -1411,12 +1417,10 @@ Well, it's not little.
 Well, okay, Mel's big hole.
 
 [02:22:57] Art Bell:  
-Potential
+Potentially endless.
 
 [02:22:59] Caller 17 (Jason):  
-Analyst.
-
-I've heard something like that. just a few miles from where I live here in Vancouver, we got Battleground Lake, and supposedly this thing is bottomless. I've never actually found the bottom of it.
+I've heard something like that. Just a few miles from where I live here in Vancouver, we got Battle Ground Lake, and supposedly this thing is bottomless. I've never actually found the bottom of it.
 
 [02:23:07] Art Bell:  
 Really?
@@ -1434,7 +1438,7 @@ Yeah.
 But I was thinking that he mentioned something about like a circle of stones, right?
 
 [02:23:26] Art Bell:  
-Oh, actually, yes. and and something that resembled Stonehenge.
+Oh, actually, yes. And something that resembled Stonehenge.
 
 [02:23:31] Caller 17 (Jason):  
 Yeah.
@@ -1443,28 +1447,28 @@ Yeah.
 Uh huh.
 
 [02:23:32] Caller 17 (Jason):  
-Well, he was talking, you know, some about researching Indian legends. And I know there's a guy up in Kelso or Longview area of Washington, over here on the western side of the of the Cascades.
+Well, he was talking, you know, some about researching Indian legends. And I know there's a guy up in Kelso or Longview area of Washington, over here on the western side of the Cascades.
 
 [02:23:43] Art Bell:  
 Yes.
 
 [02:23:44] Caller 17 (Jason):  
-His name is Chief Maluska.
+His name is Chief Lelooska.
 
 [02:23:45] Art Bell:  
 Yes.
 
 [02:23:47] Caller 17 (Jason):  
-This guy is like an Indian guy who knows pretty much all the legends. I mean, I went there when I was a grade school kid, and he like you know knows all the legends and stuff, and has like a big public service thing he does. And so I figure, know, maybe Mel should give him a call and see what he can tell him about any, you know, legends the Indians might have about these holes or something.
+This guy is like an Indian guy who knows pretty much all the legends. I mean, I went there when I was a grade school kid, and he like you know knows all the legends and stuff, and has like a big public service thing he does. And so I figure, you know, maybe Mel should give him a call and see what he can tell him about any, you know, legends the Indians might have about these holes or something.
 
 [02:24:09] Art Bell:  
-Well, that's as good a suggestion as any. I I really don't know what to say about the whole affair. I'm waiting to see what happens, like everybody else.
+Well, that's as good a suggestion as any. I really don't know what to say about the whole affair. I'm waiting to see what happens, like everybody else.
 
 [02:24:17] Caller 17 (Jason):  
 Well,
 
 [02:24:18] Art Bell:  
-But I I you know I'm getting a lot of calls from people in your area suggesting there are other holes. There are other, as you suggest, a lake.
+But I, you know, I'm getting a lot of calls from people in your area suggesting there are other holes. There are other, as you suggest, a lake.
 
 [02:24:26] Caller 17 (Jason):  
 Yeah.
@@ -1473,7 +1477,7 @@ Yeah.
 Well, the
 
 [02:24:28] Caller 17 (Jason):  
-Ape Caves just up north from me a little ways. Yeah. I mean, I've been to those numerous times, and there's big lava tubes. And I don't know what the acoustic effect of you know lava rock would be, but I mean, the ape caves were found by some guy that just stumbled on the opening one day, like caved in in front of him, and he discovered these like it's about a mile long, I think total.
+Ape Caves just up north from me a little ways. Yeah. I mean, I've been to those numerous times, and there's big lava tubes. And I don't know what the acoustic effect of you know lava rock would be, but I mean, the Ape Caves were found by some guy that just stumbled on the opening one day, like caved in in front of him, and he discovered these like it's about a mile long, I think total.
 
 [02:24:48] Art Bell:  
 I guess you people better be careful where you walk.
@@ -1497,10 +1501,10 @@ However, the Chicago Tribune and the Madison, Wisconsin, this Sunday's papers pu
 Well, who cares? I mean, cloning is cloning. Once the the genie's out, whoever you know, they can fight over whoever discovered it. But it's out. It's done. We're cloning.
 
 [02:25:47] Caller 18 (Will):  
-Well, there's a nice sentence. If I could just finish with this, kindly, may I,
+Well, there's a nice sentence. If I could just finish with this, kindly, may I?
 
 [02:25:52] Art Bell:  
-Kindly? I don't know. Are you kindly? Okay,
+Kindly? I don't know. Are you kindly? Okay.
 
 [02:25:54] Caller 18 (Will):  
 [unclear] the Tribune now.
@@ -1518,7 +1522,7 @@ You're yelling again.
 Oh, sorry. Embargoed by the journal Nature.
 
 [02:26:06] Art Bell:  
-All right. Well, thanks, Will. You know, I don't care who discovered it. If it's out, it's out. They're going to fight over who discovered this embargoed, stolen. Oh, Mel! Imagine a hundred, a thousand, ten thousand Mel's, huh? Would you still want to live west of the Rockies? You're on the air.
+All right. Well, thanks, Will. You know, I don't care who discovered it. If it's out, it's out. They're going to fight over who discovered this embargoed, stolen. Oh, Mel! Imagine 100, 1,000, 10,000 Mels, huh? Would you still want to live west of the Rockies? You're on the air.
 
 [02:26:32] Caller 19:  
 Hello, Art.
@@ -1530,7 +1534,7 @@ Hello.
 Has anyone suggested you having David Oates check on Mel's story?
 
 [02:26:40] Art Bell:  
-No, but every time I have somebody, anybody, turn your radio off, please. Anybody on here with an unusual story? People call and suggest David Oates check it out. Everybody, you know, they want everybody checked out.
+No, but every time I have somebody, anybody, turn your radio off, please. Anybody on here with an unusual story, people call and suggest David Oates check it out. Everybody, you know, they want everybody checked out.
 
 [02:26:53] Caller 19:  
 Yeah.
@@ -1554,7 +1558,7 @@ Well, I mean, I'm sure David Oates saves up a lot of the interesting interviews 
 Okay.
 
 [02:27:15] Art Bell:  
-And I bet he had some some buts in there too, because Mel, you know, he would pause every now and then, and that's when you tend to get the really good reversals in those pauses.
+And I bet he had some beauts in there too, because Mel, you know, he would pause every now and then, and that's when you tend to get the really good reversals in those pauses.
 
 [02:27:25] Caller 19:  
 Yep, he did pause quite a bit.
@@ -1593,7 +1597,7 @@ Oh, you know, do I have to have my own clone, or can I have somebody else's?
 I suppose, like cattle, there would be theft of clones and all that sort of thing, and clone rustling and. Yeah.
 
 [02:28:46] Caller 20:  
-Hey, you know how you laughed at Ramona when you heard her toe?
+Hey, you know how you laughed at Ramona when she hurt her toe?
 
 [02:28:49] Art Bell:  
 Yeah, it was a terrible thing, but it's the truth. I know.
@@ -1605,13 +1609,13 @@ Don't you feel bad? I feel bad because I'm that way too. I had this friend once.
 Yeah.
 
 [02:28:59] Caller 20:  
-And was like stairs, stairs, stairs, stairs. Then a landing, then stairs, stairs, stairs. And he fell down, and he tumbled down like a cartoon. He made all this noise, and it was so funny. I was in total tears by the time he got to the bottom.
+It was like stairs, stairs, stairs, stairs. Then a landing, then stairs, stairs, stairs. And he fell down, and he tumbled down like a cartoon. He made all this noise, and it was so funny. I was in total tears by the time he got to the bottom.
 
 [02:29:15] Art Bell:  
-Like
+It's horrible.
 
 [02:29:18] Caller 20:  
-Awful movie. He's going, shut up, get out! I really got hurt.
+It was just like off a movie. He's going, "Shut up, get out! I really got hurt."
 
 [02:29:21] Art Bell:  
 I know, here I am.
@@ -1620,40 +1624,40 @@ I know, here I am.
 Look at his bones sticking out here. I know.
 
 [02:29:26] Caller 20:  
-You know, she want me to call nine one one or what? And I'm just laughing at him. It was horrible. I felt so guilty. Sophie's listening.
+You know, I said, "Do you want me to call 911 or what?" And I was just laughing at him. It was horrible. I felt so guilty. Sophie's listening.
 
 [02:29:33] Art Bell:  
-Well, but you know, being on the receiving end of that, I mean, when I when I did glue my lips shut, it wasn't funny.
+Well, but you know, being on the receiving end of that, I mean, when I did glue my lips shut, it wasn't funny.
 
 [02:29:41] Caller 20:  
-It's hard too. It was funny.
+It was hard too. It was funny.
 
 [02:29:47] Art Bell:  
-I. It wasn't. It. It was not funny.
+It wasn't. It was not funny.
 
 [02:29:51] Caller 20:  
-Yes, it was. It was. It was funny. I said, with his lips glued shut, he might as well have a heart attack. very funny.
+Yes, it was. It was. It was funny. I said, with his lips glued shut, he might as well have a heart attack. It was very funny.
 
 [02:30:02] Art Bell:  
-You're still you still appear to be enjoying it.
+You still appear to be enjoying it.
 
 [02:30:05] Caller 20:  
 It was great. I still imagine you have a little sore on your lip too.
 
 [02:30:09] Art Bell:  
-I do. I guess you're lucky. A little sore is a little sore is not the word. There is a portion of this side of my lip that's gone.
+I do. I guess you're lucky. A little sore is not the word. There is a portion of this side of my lip that's gone.
 
 [02:30:17] Caller 20:  
 That's gone. You'll have to pass that on down to the children.
 
 [02:30:19] Art Bell:  
-Flat gone. It's it was got thrown away in the ashtray.
+Flat gone. It got thrown away in the ashtray.
 
 [02:30:23] Caller 20:  
-Listen, like an old World War II story. I lost this piece of my lip and brings new life to the old expression.
+Listen, like an old World War II story. "I lost this piece of my lip."
 
 [02:30:32] Art Bell:  
-Given given someone lip.
+Bring a new life to the old expression, giving someone lip.
 
 [02:30:33] Art Bell:  
 I could have mailed. I got to go now. I got to go.
@@ -1665,13 +1669,13 @@ You're sick.
 Yeah, I know. Goodbye. Sick is what I was. We'll be back.
 
 [02:32:41] Art Bell:  
-I'm telling you, I love this song. It just gets me going. I was something about it keeps going through my head. You know, it's one of those, one of those things.
+I'm telling you, I love this song. It just gets me going. I was something about it keeps going through my head. You know, it's one of those things.
 
 [02:35:30] Art Bell:  
 From Bryn Marie in San Fran. Art, I was telling my husband John about your adventures with the cart rack. He said, "Well, there are some people who shouldn't be around. Super glue." I represent that remark, Bryn. P.S. She says, "Clone, sign me up for six Timothy Daltons, please." Oh, the end is near. Here's another one. Art, Just a couple of quick notes. Have you heard that NASA is now in the process of putting together another mission to put a man on the moon? It was news to me, but I'm corresponding with a young woman who says her cousin's heading the project up. I'm trying to establish correspondence with him through her. I'll keep you informed. Mel's hole. Today, I called the Kittitas County Sheriff near Mel's location. Check this out, folks. The woman I talked to said she was a longtime resident of the area. In fact, lives in the Manastash Ridge area, and has not heard any unusual military activity regarding anyone's private property. She is friends with an older couple who are among the original homesteaders in the area. They never heard of such a hole. Interesting note, however, she recalls that about two nights ago, the sheriff's office received a call from someone claiming to have an anomalous hole on their property. That's all she knew about the call. She said the call was probably on tape somewhere, but couldn't put her hands on it at the moment. Said she'd call me back if she found any further information. I will keep you informed on this. Gary in KOMO country, home of the world's first alien pinup girls.
 
 [02:37:19] Art Bell:  
-It's true. And this advice might go for all of you. Art, please look out your window right now to the east and slightly to the north, at about thirty degrees there is a very bright, fuzzy star. I just can't imagine your mountain blocking it this high. It's even better with binoculars. This is my first fax. Hope it makes it. Love your show. A friend in Kansas City, Gary. He's talking, of course, about Hale-Bopp, and I am going to, as soon as the show ends this morning, going to go out and take a look, see if I can see it, see if it has risen above my mountain west of the Rockies. You're on the air. Hello.
+It's true. And this advice might go for all of you. "Art, please look out your window right now to the east and slightly to the north. At about 30 degrees, there is a very bright, fuzzy star. I just can't imagine your mountain blocking it this high. It's even better with binoculars. This is my first fax. Hope it makes it. Love your show. A friend in Kansas City, Gary." He's talking, of course, about Hale-Bopp, and I am going to, as soon as the show ends this morning, I'm going to go out and take a look, see if I can see it, see if it has risen above my mountain. West of the Rockies, you're on the air. Hello.
 
 [02:38:04] Caller 21 (Arnie):  
 Yeah. Good morning, Art.
