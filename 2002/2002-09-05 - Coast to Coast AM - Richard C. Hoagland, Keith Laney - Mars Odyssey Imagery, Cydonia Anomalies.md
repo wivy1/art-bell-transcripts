@@ -92,7 +92,7 @@ And there are a whole bunch of reasons that we're going to go through. All the t
 Now. And I would like to also add, in the next hour, we're going to bring on the NASA-associated man who supplied you with these images. Is that correct?
 
 [00:07:27] Richard C. Hoagland:  
-Because what makes this so extraordinary, Art, is this. Data did not come to us directly. It was filtered through a trusted colleague, who has been working for a year or two with the NASA Ames Mars Web program, doing image processing for them as part of this worldwide virtual Mars network that they have set up for investigators to plug in to NASA data anywhere in the world. And as part of that system, he has established a lot of contacts with the NASA Ames people, with people in Washington, other NASA centers, with Dr. Malin and his group. And it was to him that this image actually was lovingly and cherishedly bequeathed, not to us, and we believe that this was part of someone's plan to give the data-the pristine, stunning, real, famous infrared data of Cydonia-not to Hoagland and Company, who instantly would be accused of making everything up, because of course we want it to be real, but to someone that was one of their own, someone that it would be a little harder to accuse of fabrication, of fraud, of hoax, et cetera, et cetera. As the spin doctors will go to work, and you know they will.
+Because what makes this so extraordinary, Art, is this. Data did not come to us directly. It was filtered through a trusted colleague, who has been working for a year or two with the NASA Ames Marsoweb program, doing image processing for them as part of this worldwide virtual Mars network that they have set up for investigators to plug in to NASA data anywhere in the world. And as part of that system, he has established a lot of contacts with the NASA Ames people, with people in Washington, other NASA centers, with Dr. Malin and his group. And it was to him that this image actually was lovingly and cherishedly bequeathed, not to us, and we believe that this was part of someone's plan to give the data-the pristine, stunning, real, famous infrared data of Cydonia-not to Hoagland and Company, who instantly would be accused of making everything up, because of course we want it to be real, but to someone that was one of their own, someone that it would be a little harder to accuse of fabrication, of fraud, of hoax, et cetera, et cetera. As the spin doctors will go to work, and you know they will.
 
 [00:08:47] Art Bell:  
 Well, so why don't I ask you right away? To what degree are you certain that you have not been hoaxed? That's a very important question.
@@ -431,7 +431,7 @@ Yes, because of the laser. I had a long discussion this afternoon with Ron Nicks
 Of course.
 
 [00:25:17] Richard C. Hoagland:  
-Preparing a paper, technical paper on this, we'll publish later in the week or maybe early next week. Every time we give an estimate as to how long it's going to take us to do something on this, it's just so extraordinary, and we have to check so many things.
+And he's preparing a paper, technical paper on this, we'll publish later in the week or maybe early next week. Every time we give an estimate as to how long it's going to take us to do something on this, it's just so extraordinary, and we have to check so many things.
 
 [00:25:31] Art Bell:  
 Yeah,
@@ -653,7 +653,7 @@ In the strip photograph.
 I'm sorry. In the what?
 
 [00:30:22] Richard C. Hoagland:  
-In the strip.
+In the strip photograph.
 
 [00:30:22] Art Bell:  
 Oh, in the strip photograph.
