@@ -1488,10 +1488,10 @@ All
 Right. Well, you've been so good coming on in an area that really is not generally your area. I very much appreciate it. Is there a phone number people can call if they are interested?
 
 [01:22:00] Joyce Murphy:  
-Yes, there sure is. It's an 800 number, and it's when I'm out of the country, it's usually you know has a machine on it, but it's 800 259 8747. 8747.
+Yes, there sure is. It's an 800 number, and it's when I'm out of the country, it's usually you know has a machine on it, but it's 800-259-8747. 8747.
 
 [01:22:13] Art Bell:  
-That's 800 259 8747, right?
+That's 800-259-8747, right?
 
 [01:22:20] Joyce Murphy:  
 Right.
