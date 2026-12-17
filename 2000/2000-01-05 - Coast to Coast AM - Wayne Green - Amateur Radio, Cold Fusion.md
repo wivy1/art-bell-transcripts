@@ -2099,13 +2099,13 @@ Hi, Brett.
 West of the Rockies, call toll free 1-800-618-8255.
 
 [02:18:37] Caller 19 (Brett):  
-You mentioned there is a
+You mentioned there is a...
 
 [02:18:38] Art Bell:  
-But actually prefer that you don't.
+I would actually prefer that you don't.
 
 [02:18:40] Caller 19 (Brett):  
-Okay,
+Okay.
 
 [02:18:41] Art Bell:  
 That's all over and done with. Okay. Anything else?
