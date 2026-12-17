@@ -4,7 +4,7 @@
 **Topics:** Polygamy, Hale-Bopp, Marijuana Legalization  
 
 [00:00:50] Art Bell:  
-From the high desert and the great American Southwest, where it is basically dry. I bid you all good evening, good morning, as the case may be, across all these many time zones stretching from the Hawaiian and Tahitian island chains eastward across this great land to the Caribbean and the U.S. Virgin Islands. Soon, now Puerto Rico, south into South America, north to the pole, and worldwide on the internet. This is Coast to Coast AM. How about the morning, everybody? All night radio at its best. Great to be here. I'm Art Bell. Not a lot to talk about. It's not a lot of news, and so we're going to have open lines, is what we're going to do tonight. It is the last hour of the first day of the new year on the West Coast. Many of you left the holiday sphere, and I must say, it is nice. It's always nice, and I like to see the holidays come. I like Christmas. It is my favorite, but I'm always glad to see it go too. I don't know about you, but I'm always glad to see it go and to kind of get back to normal. Frankly, a lot of people between actually a time prior to Christmas. and right now, they don't do anything. Commerce, the exception of the retail business, stops. People slow down; they stop doing things as they normally do, and that's fine. But I'm always glad when it's over. I don't know about you. Trouble, as usual, in the Middle East. Hebron is supposed to be turned over to the Palestinians, but an Israeli soldier, not wild and warm and fuzzy about that idea, wanting to spoil the peace process, opened fire on a group of Palestinians at a market, wounded six, one critically. It is, of course, a case of two fundamentalist religious groups claiming the same land. Same old story. It's been going on since long before we walked upon the earth. In Oregon, Washington, and California, the heavens have opened and they haven't stopped. Some coastal areas indeed got winds of a hundred miles an hour. The rain seems never ending. Rivers are still rising. Many of them will peak during my program tonight. Mudslides, Sinkholes, you name it, people are sandbagging. It is a mess. From Scott, hi Art, happy new year. Two days ago, when one of your callers said the rain and the weather in the Pacific Northwest was nothing unusual, I wanted to reach through the radio and shake them silly. I've lived in Oregon all my 38 years, and I tell you this is not normal. In a normal year, Portland will get about 37 inches of rain. In 1996, we got about 64 inches of rain. The snowpack is double what it ought to be, and we are again faced with severe flooding. I remember a Ray Bradbury book about humans that settled on another planet. The weather was always the same, constant rain. It never stopped. After a few years, the space colonists began to go insane due to the incessant rain. Some even committed suicide. How did they do it? They lay down, tip their heads back, and let the rain drown them. It's not that bad here, yet. Scott, we might talk a little bit about marijuana. Dear Mr. Bell, I just read that the Clinton administration is planning to sanction doctors who prescribe marijuana for medical use, medicinal use. I was shocked to read it. By the way, Art, I'm not a militia kind type. I just believe in states' rights. It's an outrage. Did not the citizens of California and Arizona speak when they voted to allow the use of marijuana? How dare the federal government step in and attempt to negate what the citizens of these states have voted to allow? Art, I would look forward to hearing your opinion on this topic during tonight's show. That's Jeff. I completely agree, Jeff, on two scores. One, with regard to states' rights, people of Arizona and California did speak. The federal government is trying to rationalize they didn't know what they were saying, they didn't know what they were thinking, and they could not possibly have known what they were voting for. That's one angle. So the feds are going to move in, and they are going to do what the state authorities apparently are not going to do, and that is enforce the marijuana laws strictly, not just sanction, but take away the licenses of any doctor who would dare prescribe marijuana. But that's just one angle. The other is it has long since been time that the U.S. reshape its attitude, you know, about marijuana in general, and begin to separate it from the other hard drugs. That has been my position for many years. And it seems to me the federal government had an opportunity here to either do nothing or to give states an opportunity one by one to decide if it was time for a change, but the federal government obviously is not going to do that, and they're taking the exact opposite tack. Seven more hostages released in Lima, Peru. The captives walked out of the besieged Japanese ambassador's residence with Red Cross reps. The release leaves 74 in captivity. Americans welcomed 1997 with parades, football games, but the gambling capital of Las Vegas brought in the new year with a bang, literally. Not to be outdone by the street party, featuring about a half million, in Times Square, the celebration in the Nevada desert climaxed with the Hacienda Hotel being demolished in an explosion. Oh, it was great! It almost looked like Independence Day. Boom, boom, boom, boom, boom, boom, boom, boom, and then a slow sort of reaction and a crumbling. Dear Art. First of all, let me say Happy New Year. Since Madman Marcum wants to be the very first to step through his gateway, the next time you talk to him, would you ask him for me if he has any problems with me going through second, I figure if he goes to the future, the past, or another dimension, there'd be an excellent opportunity for me to spread the word. That is from Pastor Bradley, and it is just about time to have Madman back live for an update. Those of you who had joined the show late last night finally got an opportunity to hear the Madman Marcum story. So, with me saying this, obviously we are live this night. This is not a repeat, and assuming that the floods don't get our network, which is in Medford and is under siege right now. We will continue to be live throughout the night tonight. I think. Hey Art, I think I've got it figured out. Regarding Hale-Bopp Hail Mary and the possibility of an alien invasion, it's got to be Super Bowl Sunday, when every man around the world is totally defenseless and watching football. If my team is losing, well, I'll be in the right frame of mind to fight anyway, should it become necessary. That's That's Bill in waterlogged Portland. And I've got a few other items here. Oh, by the way, the great IRC war the other night was victorious. And prior to my going off the air at about 3:15, the chat room was happily reclaimed by the hordes of soldiers who were sent to do it. So we thank you. I don't know. You get that many people good at hacking and doing what has to be done on a mission of a mercy and righteousness, and inevitably they triumph, and they did. So my thanks to all who helped out. Other than that, I thought we would do the dangerous thing that we do on this show most frequently, and that is leave it up to you. Anything you want to talk about is fair game. With respect to an update on Hale-Bopp, expect it this coming Sunday with Whitley Strieber, my guest on Dreamland. So we will no doubt broach that subject. In the meantime, in a moment, open line. And so, off to the land of post-holiday, unscreened, a very dangerous open lines. We'll just punch it and do it as usual, and we'll see what's out there. East of the Rockies, you're on the air. Hi.
+From the high desert and the great American Southwest, where it is basically dry. I bid you all good evening, good morning, as the case may be, across all these many time zones stretching from the Hawaiian and Tahitian island chains eastward across this great land to the Caribbean and the U.S. Virgin Islands. Soon, now Puerto Rico, south into South America, north to the pole, and worldwide on the internet. This is Coast to Coast AM. Top of the morning, everybody! All night radio at its best. Great to be here. I'm Art Bell. Not a lot to talk about. It's not a lot of news, and so we're going to have open lines, is what we're going to do tonight. It is the last hour of the first day of the new year on the West Coast. Many of you left the holiday sphere, and I must say, it is nice. It's always nice, and I like to see the holidays come. I like Christmas. It is my favorite, but I'm always glad to see it go too. I don't know about you, but I'm always glad to see it go and to kind of get back to normal. Frankly, a lot of people between actually a time prior to Christmas, and right now, they don't do anything. Commerce, with the exception of the retail business, stops. People slow down; they stop doing things as they normally do, and that's fine. But I'm always glad when it's over. I don't know about you. Trouble, as usual, in the Middle East. Hebron is supposed to be turned over to the Palestinians, but an Israeli soldier, not wild and warm and fuzzy about that idea, wanting to spoil the peace process, opened fire on a group of Palestinians at a market, wounded six, one critically. It is, of course, a case of two fundamentalist religious groups claiming the same land. Same old story. It's been going on since long before we walked upon the earth. In Oregon, Washington, and California, the heavens have opened and they haven't stopped. Some coastal areas indeed got winds of 100 miles an hour. The rain seems never ending. Rivers are still rising. Many of them will peak during my program tonight. Mudslides, Sinkholes, you name it, people are sandbagging. It is a mess. From Scott, hi Art, happy new year. Two days ago, when one of your callers said the rain and the weather in the Pacific Northwest was nothing unusual, I wanted to reach through the radio and shake them silly. I've lived in Oregon all my 38 years, and I tell you this is not normal. In a normal year, Portland will get about 37 inches of rain. In 1996, we got about 64 inches of rain. The snowpack is double what it ought to be, and we are again faced with severe flooding. I remember a Ray Bradbury book about humans that settled on another planet. The weather was always the same, constant rain. It never stopped. After a few years, the space colonists began to go insane due to the incessant rain. Some even committed suicide. How did they do it? They lay down, tip their heads back, and let the rain drown them. It's not that bad here, yet. Scott, we might talk a little bit about marijuana. Dear Mr. Bell, I just read that the Clinton administration is planning to sanction doctors who prescribe marijuana for medical use, medicinal use. I was shocked to read it. By the way, Art, I'm not a militia kind type. I just believe in states' rights. It's an outrage. Did not the citizens of California and Arizona speak when they voted to allow the use of marijuana? How dare the federal government step in and attempt to negate what the citizens of these states have voted to allow? Art, I would look forward to hearing your opinion on this topic during tonight's show. That's Jeff. I completely agree, Jeff, on two scores. One, with regard to states' rights, people of Arizona and California did speak. The federal government is trying to rationalize they didn't know what they were saying, they didn't know what they were thinking, and they could not possibly have known what they were voting for. That's one angle. So the feds are going to move in, and they are going to do what the state authorities apparently are not going to do, and that is enforce the marijuana laws strictly, not just sanction, but take away the licenses of any doctor who would dare prescribe marijuana. But that's just one angle. The other is it has long since been time that the U.S. reshape its attitude, you know, about marijuana in general, and begin to separate it from the other hard drugs. That has been my position for many years. And it seems to me the federal government had an opportunity here to either do nothing or to give states an opportunity one by one to decide if it was time for a change, but the federal government obviously is not going to do that, and they're taking the exact opposite tack. Seven more hostages released in Lima, Peru. The captives walked out of the besieged Japanese ambassador's residence with Red Cross reps. The release leaves 74 in captivity. Americans welcomed 1997 with parades, football games, but the gambling capital of Las Vegas brought in the new year with a bang, literally. Not to be outdone by the street party, featuring about a half million, in Times Square, the celebration in the Nevada desert climaxed with the Hacienda Hotel being demolished in an explosion. Oh, it was great! It almost looked like Independence Day. Boom, boom, boom, boom, boom, boom, boom, boom, and then a slow sort of reaction and a crumbling. Dear Art. First of all, let me say Happy New Year. Since Madman Marcum wants to be the very first to step through his gateway, the next time you talk to him, would you ask him for me if he has any problems with me going through second, I figure if he goes to the future, the past, or another dimension, there'd be an excellent opportunity for me to spread the word. That is from Pastor Bradley, and it is just about time to have Madman back live for an update. Those of you who had joined the show late last night finally got an opportunity to hear the Madman Marcum story. So, with me saying this, obviously we are live this night. This is not a repeat, and assuming that the floods don't get our network, which is in Medford and is under siege right now. We will continue to be live throughout the night tonight. I think. Hey Art, I think I've got it figured out. Regarding Hale-Bopp Hail Mary and the possibility of an alien invasion, it's got to be Super Bowl Sunday, when every man around the world is totally defenseless and watching football. If my team is losing, well, I'll be in the right frame of mind to fight anyway, should it become necessary. That's That's Bill in waterlogged Portland. And I've got a few other items here. Oh, by the way, the great IRC war the other night was victorious. And prior to my going off the air at about 3:15, the chat room was happily reclaimed by the hordes of soldiers who were sent to do it. So we thank you. I don't know. You get that many people good at hacking and doing what has to be done on a mission of a mercy and righteousness, and inevitably they triumph, and they did. So my thanks to all who helped out. Other than that, I thought we would do the dangerous thing that we do on this show most frequently, and that is leave it up to you. Anything you want to talk about is fair game. With respect to an update on Hale-Bopp, expect it this coming Sunday with Whitley Strieber, my guest on Dreamland. So we will no doubt broach that subject. In the meantime, in a moment, open line. And so, off to the land of post-holiday, unscreened, a very dangerous open lines. We'll just punch it and do it as usual, and we'll see what's out there. East of the Rockies, you're on the air. Hi.
 
 [00:12:32] Caller 1 (Jeff):  
 Hi there, Art. This is Jeff from Fort Wayne.
@@ -19,61 +19,67 @@ I got something that I don't think I've ever heard you guys talk about before.
 Okay.
 
 [00:12:40] Caller 1 (Jeff):  
-I am kind of curious, and I've done a little checking up on it, but I can't seem to find the answer. answer. How is it that the men of the old biblical times, like Jacob and David and stuff, how comes they could have more than one wife, and today it's kind of like like a no-no-you can't do that. Why is it? Why can they have like three, four wives, and they don't ever say that it was wrong in the Bible? And I don't know-it just kind of threw me for a loop when I, because I, you know,
+I am kind of curious, and I've done a little checking up on it, but I can't seem to find the answer. How is it that the men of the old biblical times, like Jacob and David and stuff, how comes they could have more than one wife, and today it's kind of like a no-no- you can't do that. Why is it? Why can they have like three, four wives, and they don't ever say that it was wrong in the Bible? And I don't know- it just kind of threw me for a loop when I, because I, you know,
 
 [00:13:11] Art Bell:  
 I don't have the answer.
 
 [00:13:14] Caller 1 (Jeff):  
-I-I'd like to see if I can find that out. If you could throw that out there to your audience, I-I
+I'd like to see if I can find that out. If you could throw that out there to your audience.
 
 [00:13:18] Art Bell:  
-Frankly have always wondered about the preamble to the Constitution, where it talks about your happiness and stuff, pursuit of happiness, that sort of thing, wouldn't that seem to guarantee? I mean, what if two or three wives made you happy?
+I frankly have always wondered about the preamble to the Constitution, where it talks about your happiness and stuff, pursuit of happiness, that sort of thing, wouldn't that seem to guarantee? I mean, what if two or three wives made you happy?
 
 [00:13:36] Caller 1 (Jeff):  
-Yeah, that's that's strange, you know, because you know one of the Ten Commandments says, you know, Thou shalt not commit adultery. Well, isn't isn't that adultery having more than one wife? But
+Yeah, that's strange, you know, because you know one of the Ten Commandments says, you know, Thou shalt not commit adultery. Well, isn't that adultery having more than one wife? But-
 
 [00:13:48] Art Bell:  
-Well, no, if if it's legal to have more than one wife, then obviously it is not adultery. However, if you had four wives and you cheated on them, think about that.
+Well, no, if it's legal to have more than one wife, then obviously it is not adultery. However, if you had four wives and you cheated on them, think about that.
 
 [00:14:02] Caller 1 (Jeff):  
 This is true.
 
 [00:14:04] Art Bell:  
-So, I'm not exactly sure what the answer to your question really is. I mean, really, it was closer to the time of the, you know. the walking of Jesus on Earth, and you would think the rules about wives, if if it comes from God, would have been even more clearly defined then, rather than now.
+So, I'm not exactly sure what the answer to your question really is. I mean, really, it was closer to the time of the, you know, the walking of Jesus on Earth, and you would think the rules about wives, if it comes from God, would have been even more clearly defined then, rather than now.
 
 [00:14:31] Caller 1 (Jeff):  
 Yeah, yeah.
 
 [00:14:33] Art Bell:  
-So, you know what? I don't know the answer to your question. Well,
+So, you know what? I don't know the answer to your question.
 
 [00:14:36] Caller 1 (Jeff):  
-You know, I didn't expect you to come up with an answer. I was just kind of curious. But you got a lot of listeners out there, and maybe they can help me out here because, I mean, I I like to think that I'm a religious person, but one of my friends asked me this question, and I didn't know what to
+Well, you know, I didn't expect you to come up with an answer. I was just kind of curious. But you got a lot of listeners out there, and maybe they can help me out here because, I mean, I like to think that I'm a religious person, but one of my friends asked me this question, and I didn't know what to tell him. I didn't have the answer.
 
 [00:14:49] Art Bell:  
-Tell him. Have the answer? Well, I don't either. Let's see what the audience says.
+Well, I don't either. Let's see what the audience says.
 
 [00:14:53] Caller 1 (Jeff):  
 All right. Thanks a lot, Art.
 
 [00:14:54] Art Bell:  
-You bet. Sure. We'll throw that one out. Why would it be The ancients had multiple wives, and it was okay. But now we can't. I could understand a common sense explanation that one woman is clearly difficult enough, and trying to balance two or three or four in one household. Well, that doesn't make any common sense at all. None. So I'm not exactly sure. Not really sure what the answer to this is. I suppose society. as represented by our government, might feel that I I don't know I don't know. Wildcard line, you're on the air. Hello.
+You bet. Sure. We'll throw that one out. Why would it be the ancients had multiple wives, and it was okay? But now we can't. I could understand a common sense explanation that one woman is clearly difficult enough, and trying to balance two or three or four in one household. Well, that doesn't make any common sense at all. None. So I'm not exactly sure. Not really sure what the answer to this is. I suppose society, as represented by our government, might feel that- I don't know. I don't know. Wildcard line, you're on the air. Hello.
 
 [00:15:58] Caller 2 (Dana):  
-Hi, Art. Hi. This is Dana in Tennessee.
+Hi, Art.
+
+[00:15:58] Art Bell:  
+Hi.
+
+[00:15:59] Caller 2 (Dana):  
+This is Dana in Tennessee.
 
 [00:16:01] Art Bell:  
 Welcome.
 
 [00:16:02] Caller 2 (Dana):  
-Friday night, your ten called and was talking about her new cat.
+Friday night, your Ten called and was talking about her new cat.
 
 [00:16:07] Art Bell:  
-Oh yes, yes,
+Oh yes, yes, yes.
 
 [00:16:08] Caller 2 (Dana):  
-Yes. You know that she got for Christmas and how she was having problems with the other cats. You know, behavior towards the new one, and asked for advice. And I thought maybe I'd have some for her. I'm sure she probably listens every night, and the advice would help you with Abby too.
+You know that she got for Christmas and how she was having problems with the other cats. You know, behavior towards the new one, and asked for advice. And I thought maybe I'd have some for her. I'm sure she probably listens every night, and the advice would help you with Abby too.
 
 [00:16:21] Art Bell:  
 All right.
@@ -88,10 +94,10 @@ Yep.
 And so the thing, you know, the cats are young. The new cat has invaded the territory. You just need to spend a little extra time showing the cat you already had in the household that you really care about. You know, if there's across the room, just sitting there, get up and walk over to the cat and pick it up and give it a hug, and you just something like that. You know, it makes a difference. I've got twelve.
 
 [00:16:53] Art Bell:  
-Now, I, I, I like the tough love approach. In other words, when the other cats begin to gang up on the new cat, which they inevitably do, one by one, you walk to the old cats and you step on their tails, and they get right in line. You know?
+Now, I like the tough love approach. In other words, when the other cats begin to gang up on the new cat, which they inevitably do, one by one, you walk to the old cats and you step on their tails, and they get right in line. You know?
 
 [00:17:11] Caller 2 (Dana):  
-Oh no, that's so. But no, no, it really. I mean, you know. So my oldest cat is 14 years old, and I've got my youngest one is four months old, and everything in between. And I've been through this a bunch, and it they just feel they they they feel left out. Like the new cat, you know, always gets a little more attention. It seems like, and they feel very they're jealous. And if you just go ahead and and reinforce that you still really care about the first cat, it it will eventually maybe not be best buddies with the new one, but it will accept the fact that well, this cat's here too, and and Abby will quit biting and scratching you, and and maybe Tenz Gray cat will quit.
+Oh no, that's so. But no, no, it really. I mean, you know. So my oldest cat is 14 years old, and I've got my youngest one is four months old, and everything in between. And I've been through this a bunch, and it- they just feel, they feel left out. Like the new cat, you know, always gets a little more attention. It seems like, and they feel very they're jealous. And if you just go ahead and reinforce that you still really care about the first cat, it will eventually maybe not be best buddies with the new one, but it will accept the fact that well, this cat's here too, and Abby will quit biting and scratching you, and maybe Ten's gray cat will quit.
 
 [00:17:53] Art Bell:  
 It's Abby's attitude. Abby is never going to stop doing that.
@@ -100,7 +106,7 @@ It's Abby's attitude. Abby is never going to stop doing that.
 No.
 
 [00:17:57] Art Bell:  
-No. No. I appreciate. appreciate the advice, but I'm telling you right now, Abby has actually. So does Comet. Comet is really gentle. Comet has long, sharp back claws, but Comet intentionally does not use them. Abby, on the other hand, who is now a middle-aged cat with long claws, knows darn well how to launch himself off your lap using full claw power and leaving an indentation identical to all of his claws digging in at once. He knows exactly what he's doing, exactly what he's doing. Wildcard line, you're on the air.
+No. No. I appreciate the advice, but I'm telling you right now, Abby has actually. So does Comet. Comet is really gentle. Comet has long, sharp back claws, but Comet intentionally does not use them. Abby, on the other hand, who is now a middle-aged cat with long claws, knows darn well how to launch himself off your lap using full claw power and leaving an indentation identical to all of his claws digging in at once. He knows exactly what he's doing, exactly what he's doing. Wildcard line, you're on the air.
 
 [00:18:49] Caller 3 (War Dancer):  
 Hey, Mister Bill, this is War Dancer right here, Portland, Oregon, surviving the flood.
@@ -111,8 +117,11 @@ How's it going?
 [00:18:54] Caller 3 (War Dancer):  
 It's you know, it's going out here. I feel sorry for all the people who've lived here all their lives, and now all the dumb Californians decided to come up here and denude our soil and whatnot and change our ecology.
 
-[00:19:05] Caller 3 (War Dancer):  
-Oh. So that's what it is.
+[00:19:05] Art Bell:  
+Uh-oh.
+
+[00:19:06] Caller 3 (War Dancer):  
+So that's what it is.
 
 [00:19:07] Art Bell:  
 So you're blaming it on the Californians?
@@ -124,19 +133,19 @@ The out-of-staters.
 Those who have bought houses, chopped down the trees that normally would have absorbed all of this.
 
 [00:19:17] Caller 3 (War Dancer):  
-Exactly. Ecology one-on-one. Very simple. And next year, what's going to happen when Hale-Bopp's residue flies through?
+Exactly. Ecology 101. Very simple. And next year, what's going to happen when Hale-Bopp's residue flies through?
 
 [00:19:26] Art Bell:  
-Hailbop's residue. Now it's first one I've heard about that Hale-Bopp's residue.
+Hale-Bopp's residue. Now it's the first one I've heard about that. Hale-Bopp's residue.
 
 [00:19:32] Caller 3 (War Dancer):  
-Well, the chondritic material it'll be. Well, if Halley's comet left our meteor shower that we catch in August, the Perseids, I guess, what Hale-Bopp going to leave
+Well, the chondritic material it'll be. Well, if Halley's comet left our meteor shower that we catch in August, the Perseids, I guess, what's Hale-Bopp going to leave it?
 
 [00:19:44] Art Bell:  
-It? If I knew, I wouldn't be able to say.
+If I knew, I wouldn't be able to say.
 
 [00:19:47] Caller 3 (War Dancer):  
-Okay, well maybe we'll get a astronomer out there knows the answer.
+Okay, well maybe we'll get a good astronomer out there who knows the answer.
 
 [00:19:51] Art Bell:  
 You will maybe.
@@ -157,7 +166,7 @@ All right, we're going to pause here at the bottom of the hour. You know, I real
 Once again, here I am from our friends at KIDO in Boise, Idaho. Small stream flood warning continues in west central Idaho and eastern Oregon. The National Weather Service in Boise has extended a small stream warning through noon Mountain Time for west central Idaho and eastern Oregon. Small streams continue over their banks in many parts of west central Idaho and eastern Oregon due to continuing rains and melting snow. Several roads have been closed by water or by mud and rock slides in Idaho. State Highway 21 from Milepost 21 near Robie Creek to Milepost 34 near Moore's Creek have been closed to all but emergency vehicles. Several hundred feet of U.S. 95 were washed out about nine miles north of Council. In eastern Oregon, Highway 86 was closed between Halfway and Oxbow. Rains will continue in these areas, heavy at times, through the night and tomorrow morning. Do not attempt to cross flooded streams or roads. Persons living near small streams should monitor water levels and be prepared to move to higher ground. It's not good. Art Governor Miller is declaring an emergency in Carson City, Douglas, Storey, and Washoe counties. The Truckee River is going to crest at 17 feet. The Carson River at 14, both far beyond previous records. This is a 100-year flood. Been here a long time now. Never seen it this bad. Last week Carson City had all its trees flattened by snow. Still looks like a war zone here. Now we're getting washed away. Roads in all directions in northern Nevada are closed from mudslides, washed-out bridges, or simply underwater. So there you have it. It's awful up there. A lot of people are actually sandbagging. And we may open a line for people in that area shortly and find out how it's going, how they're doing, whether you're holding up, whether you think it's going to get worse before it gets better, or whether this is going to be the night of terror tonight. A lot of the rivers, I believe, are going to crest during the time we are on the air this night. East of the Rockies, you're on the air. Hi.
 
 [00:24:17] Caller 4 (Brett):  
-Hello, Warren. That was really quick. It only rang a couple times.
+Hello, Art. That was really quick. It only rang a couple times.
 
 [00:24:20] Art Bell:  
 That's the way it can be.
@@ -166,10 +175,10 @@ That's the way it can be.
 Yeah. This is Brett calling from Ohio.
 
 [00:24:24] Art Bell:  
-Yes, sir. And
+Yes, sir.
 
 [00:24:24] Caller 4 (Brett):  
-I, gosh, I almost forgot what I wanted to talk to you about. Uh huh. First thing I wanted to talk about was a guy on a short wave program. I heard a couple weeks ago or a couple nights ago said that there is a part of the Bible that he believes refers to Hale-Bopp will be bringing a level of higher consciousness to all people on this planet, and his name is Stuart Best, and I think he'd be a real good guest to have on your show.
+And I, gosh, I almost forgot what I wanted to talk to you about. Uh huh. First thing I wanted to talk about was a guy on a shortwave program. I heard a couple weeks ago or a couple nights ago said that there is a part of the Bible that he believes refers to Hale-Bopp will be bringing a level of higher consciousness to all people on this planet, and his name is Stuart Best, and I think he'd be a real good guest to have on your show.
 
 [00:24:58] Art Bell:  
 Maybe he means adrenaline. When that sucker starts to get big, boy, she'll be flowing.
@@ -232,10 +241,10 @@ And I was driving along a few nights ago, and I heard this tape, and it's counti
 I would say you picked it up on 940 AM, right?
 
 [00:27:00] Caller 5 (Waldron):  
-Let's see. It is actually a little more than that. Yeah, about nine sixty.
+Let's see. It is actually a little more than that. Yeah, about 960.
 
 [00:27:04] Art Bell:  
-Yeah, nine forty actually.
+Yeah, 940, actually.
 
 [00:27:06] Caller 5 (Waldron):  
 What is that anyway?
@@ -259,10 +268,10 @@ Well, that's what I'm going to lay my money on. All right.
 Well, thanks, Art. All right. We're about ready to wash away here in California.
 
 [00:27:45] Art Bell:  
-All right, I know. How bad is it where you are? Oh,
+All right, I know. How bad is it where you are?
 
 [00:27:47] Caller 5 (Waldron):  
-I'm in fine shape. I got creeks on both sides. It's about a foot, about two and a half feet down. No problems. The big floodplain beyond us. I'm on a ranch, but we never have floods here. But boy, oh boy, oh boy!
+Oh, I'm in fine shape. I got creeks on both sides. It's about a foot, about two and a half feet down. No problems. The big floodplain beyond us. I'm on a ranch, but we never have floods here. But boy, oh boy, oh boy!
 
 [00:27:59] Art Bell:  
 I know.
@@ -271,10 +280,16 @@ I know.
 It's a hundred-year flood and then some, huh?
 
 [00:28:02] Art Bell:  
-All right, sir. Thank you. A hundred, yeah, and then some. I think that's what it is. I too have heard this. The countdown going on on 940. Well, I think it's probably a publicity stunt and a good one, because it gets everybody saying, "What's that? 940? It's 940 on that. What is that?" all you hear is a countdown. Well, it's a good idea, but that's just my guess. They're counting down to a new format, or something considerably more spectacular. Consider if that is what they're doing-a publicity stunt. And then at the end of their countdown, something really horrible happens, like a gigantic California earthquake, right at the very end of their countdown. How would they ever, ever, ever explain that? Wonder if they thought of that possibility. First-time caller line, you're on the air.
+All right, sir. Thank you. A hundred, yeah, and then some. I think that's what it is. I too have heard this. The countdown going on on 940. Well, I think it's probably a publicity stunt and a good one, because it gets everybody saying, "What's that? 940? It's 940 on that. What is that?" And all you hear is a countdown. Well, it's a good idea, but that's just my guess. They're counting down to a new format, or something considerably more spectacular. Consider if that is what they're doing- a publicity stunt. And then at the end of their countdown, something really horrible happens, like a gigantic California earthquake, right at the very end of their countdown. How would they ever, ever, ever explain that? Wonder if they thought of that possibility. First-time caller line, you're on the air.
 
 [00:29:14] Caller 6 (Les):  
-Yeah, hi, Art. Hello. Yeah, this is Les from St. Paul. How you doing?
+Yeah, hi, Art.
+
+[00:29:15] Art Bell:  
+Hello.
+
+[00:29:15] Caller 6 (Les):  
+Yeah, this is Les from St. Paul. How you doing?
 
 [00:29:18] Art Bell:  
 Fine.
@@ -286,7 +301,7 @@ See, I got a little scenario. I've been listening to your show for a while now, 
 You mean science fiction writers preparing us for what is coming?
 
 [00:29:58] Caller 6 (Les):  
-Yeah, to the extent of where you know, letting us know, you know, the the awakening, so to speak, that this is really can happen, and it is happening. I mean, I firmly believe we've already been visited, and I mean, good grief, we're not the only planet out there that has life on it, you know. And I just thought all these people that are writing all these great shows that are out there should be like letting the public know, in in in their own way, of what really is going to happen someday here. I mean, I get a feeling with all the stuff that's happening in the world and and everything that some of this stuff is really true, you know. And I just thought it would lay it on the public out there and just think about it, you know, the the Area 51 and all the kind of stuff, you know. Well,
+Yeah, to the extent of where you know, letting us know, you know, the awakening, so to speak, that this really can happen, and it is happening. I mean, I firmly believe we've already been visited, and I mean, good grief, we're not the only planet out there that has life on it, you know. And I just thought all these people that are writing all these great shows that are out there should be like letting the public know, in their own way, of what really is going to happen someday here. I mean, I get a feeling with all the stuff that's happening in the world and everything that some of this stuff is really true, you know. And I just thought it would lay it on the public out there and just think about it, you know, the Area 51 and all the kind of stuff, you know. Well,
 
 [00:30:39] Art Bell:  
 I'm going to say this again, and I think I really mean it. If I had an alien armada of ships, like in Independence Day,
@@ -298,19 +313,25 @@ Right?
 Capable of destroying entire cities. And I studied our planet for a while and watched our behavior. Day to day, I'd put the mother saucers over the cities, and I'd blow them to smithereens. Yeah.
 
 [00:31:10] Caller 6 (Les):  
-Yes. Well, that yeah. Now that would be like they would actually be studying us for a while, but if let's let's say that the companion they call. But I mean, what kind
+Yes. Well, that yeah. Now that would be like they would actually be studying us for a while, but if, let's say, that the companion they call it. But I mean, what kind of-
 
 [00:31:18] Art Bell:  
-Of what kind of a conclusion do you think they would come to?
+What kind of a conclusion do you think they would come to?
 
 [00:31:22] Caller 6 (Les):  
 Either total domination, or they want our planet for some reason.
 
 [00:31:26] Art Bell:  
-Well, I kind of like the way it was in Independence Day. Thank you. They didn't have any real bargaining they wanted to do. The aliens didn't want to bargain with us. They didn't even really want to enslave us. They had no other motivation of a negotiation with us. They simply wanted us to die, and I thought that was the coolest part of the movie. Had that movie been very realistic, we would have died. They would have won. And if I had written the script for that movie, I would not have departed into that silliness at Area 51 with the president and all the rest of it, and the the flying at the saucers. You know, I suppose they had do that, right? so that we are victorious. But in reality, any technology that far advanced would have continued doing exactly what they were doing, blowing things to smithereens. I think that's probably the way I would have written that movie. But then again, theirs made hundreds of millions of dollars, and so who can complain? East of the Rockies, you're on the air.
+Well, I kind of like the way it was in Independence Day. Thank you. They didn't have any real bargaining they wanted to do. The aliens didn't want to bargain with us. They didn't even really want to enslave us. They had no other motivation of a negotiation with us. They simply wanted us to die, and I thought that was the coolest part of the movie. Had that movie been very realistic, we would have died. They would have won. And if I had written the script for that movie, I would not have departed into that silliness at Area 51 with the president and all the rest of it, and the flying at the saucers. You know, I suppose they had do that, right? so that we are victorious. But in reality, any technology that far advanced would have continued doing exactly what they were doing, blowing things to smithereens. I think that's probably the way I would have written that movie. But then again, theirs made hundreds of millions of dollars, and so who can complain? East of the Rockies, you're on the air.
 
 [00:32:44] Caller 7:  
-Hello, Art Bell. Hello. Now I hear you talking about Independence Day, and I've probably missed it, but you have seen Mars Attacks! or just heard of it?
+Hello, Art Bell.
+
+[00:32:45] Art Bell:  
+Hello.
+
+[00:32:46] Caller 7:  
+Now I hear you talking about Independence Day, and I've probably missed it, but you have seen Mars Attacks! or just heard of it?
 
 [00:32:52] Art Bell:  
 Only heard of it, sir.
@@ -346,16 +367,16 @@ I know. All right, one thing though, sir. This March, I know you're past your pr
 All right.
 
 [00:33:33] Caller 7:  
-I don't know the date, but in March, the movie Private Parts with Howard Stern comes out. It'll gross over a hundred million.
+I don't know the date, but in March, the movie Private Parts with Howard Stern comes out. It'll gross over $100 million.
 
 [00:33:41] Art Bell:  
-Well, now see that that's conjecture, not that it will come out, but how much it will gross.
+Well, now see, that's conjecture, not that it will come out, but how much it will gross.
 
 [00:33:48] Caller 7:  
 It's a prediction, though.
 
 [00:33:50] Art Bell:  
-All right, well, fair enough. Private Parts when I haven't even seen Mars Attacks.
+All right, well, fair enough. Private Parts when I haven't even seen Mars Attacks?
 
 [00:33:57] Caller 7:  
 Wow, we're talking Howard Stern here. I mean, you do like Howard, right?
@@ -367,10 +388,10 @@ Yeah, I do like Howard.
 All right.
 
 [00:34:03] Art Bell:  
-All right. Howard had
+All right.
 
 [00:34:04] Caller 7:  
-A nice year.
+Howard's having a nice year.
 
 [00:34:05] Art Bell:  
 All right, take care. But there are very few movies that I will go to see in the box office, and Howard's would not be at the top of my list. As he said, I haven't even seen Mars Attacks yet. Now, everybody I've talked to thought it was a riot. Just particularly my little town getting blown up, people in my town, corrupt. Incredible, absolutely incredible. First time caller line, you're on the air.
@@ -457,16 +478,16 @@ Good. Why?
 Well, Jesus said, out of the hardness of their hearts, Moses let them have more than one wife, but it wasn't so from the beginning, because in the beginning, remember, remember, Adam only had one wife, and now you guys, because you're not hard-hearted, you don't get more than one wife.
 
 [00:37:23] Art Bell:  
-And
+And?
 
 [00:37:24] Caller 9 (Pat):  
-What else? Oh, you know, I saw fire in the sky tonight, the first time.
+What else? Oh, you know, I saw Fire in the Sky tonight, the first time.
 
 [00:37:28] Art Bell:  
 Really?
 
 [00:37:29] Caller 9 (Pat):  
-And I didn't like it. I thought when the guys were on your your program talking was much better.
+And I didn't like it. I thought when the guys were on your program talking, it was much better.
 
 [00:37:34] Art Bell:  
 Well, that was the real thing. Fire in the Sky was the dramatic production.
@@ -475,10 +496,10 @@ Well, that was the real thing. Fire in the Sky was the dramatic production.
 I know, and it wasn't that good.
 
 [00:37:40] Art Bell:  
-Well, it's a little like I mean, when you hear it on my show with Travis Walton and company, you're hearing the real thing, real life, no question about it. When you're seeing
+Well, it's a little like I mean, when you hear it on my show with Travis Walton and company, you're hearing the real thing, real life, no question about it. When you're seeing-
 
 [00:37:50] Caller 9 (Pat):  
-Reasonable, you know, it sounded real and true.
+It's reasonable, you know, it sounded real and true.
 
 [00:37:52] Art Bell:  
 Yeah, that's right. It's like reading a book and then going to see a movie. It's never the same.
@@ -496,16 +517,16 @@ I do, but you've caused me many a sleepless night.
 Well, I have a lot of sleepless nights myself.
 
 [00:38:08] Caller 9 (Pat):  
-Well, yeah, but you get paid for it. Ha
+Well, yeah, but you get paid for it.
 
 [00:38:09] Art Bell:  
-Ha ha! That's right. All right, thank you very much.
+Ha ha ha! That's right. All right, thank you very much.
 
 [00:38:12] Caller 9 (Pat):  
 Good talking to you.
 
 [00:38:13] Art Bell:  
-Take care. Well, there's plenty of you know. See, I still don't get it. There's plenty of hard-hearted people out there now, more today perhaps than ever. I I don't know that that precisely explains why. Why they were allowed then to have multiple wives, but we are not now. Just exactly whose law is that, anyway? I think it's one of those very gray areas. Myself, east of the Rockies, you're on the air.
+Take care. Well, there's plenty of you know. See, I still don't get it. There's plenty of hard-hearted people out there now, more today perhaps than ever. I don't know that that precisely explains why. Why they were allowed then to have multiple wives, but we are not now. Just exactly whose law is that, anyway? I think it's one of those very gray areas myself. East of the Rockies, you're on the air.
 
 [00:38:48] Caller 10 (Donald):  
 Good morning, Art. This is Donald from KRV in Russell. How you doing?
@@ -520,7 +541,7 @@ Well, Art, I hadn't heard you talk about it tonight, and I might have a little s
 All right.
 
 [00:38:58] Caller 10 (Donald):  
-Well, I was listening at the midnight news. We get the CBS news.
+Well, I was listening at the midnight news. We get the CBS News.
 
 [00:39:02] Art Bell:  
 Yes, sir.
@@ -535,7 +556,7 @@ Hey, listen, can you hold on through the news?
 Sure.
 
 [00:39:22] Art Bell:  
-We have news coming up here at top of the hour. That's big news, so I need to hold you over. Okay. Stay right there, please. And this is for the people in all the flooded out areas.
+We have news coming up here at the top of the hour. That's big news, so I need to hold you over. Okay. Stay right there, please. And this is for the people in all the flooded out areas.
 
 [00:39:48] Art Bell:  
 Pass the sandbags.
@@ -544,7 +565,7 @@ Pass the sandbags.
 Asteroid update right after the news break.
 
 [00:41:33] Art Bell:  
-It's great to be here. I'm Art Bell, and we're doing anything you want to do all night long. Open line talk radio. Hey Art, in addition to federal action taken to nullify the effect of medical marijuana initiatives, over the weekend Clinton also proposed all teenagers seeking their first driver's license have got to pass a drug test in order to qualify for it. Clinton has instructed his minions to find a way to force this new policy on the fifty states, and of course, they have a way to do that. You just hold up highway funds-that's the usual trick. East of the Rockies, with asteroid news, you're back on the air. Now, let's get this straight. You said CBS. What radio?
+It's great to be here. I'm Art Bell, and we're doing anything you want to do all night long. Open line talk radio. Hey Art, in addition to federal action taken to nullify the effect of medical marijuana initiatives, over the weekend Clinton also proposed all teenagers seeking their first driver's license have got to pass a drug test in order to qualify for it. Clinton has instructed his minions to find a way to force this new policy on the 50 states, and of course, they have a way to do that. You just hold up highway funds. That's the usual trick. East of the Rockies, with asteroid news, you're back on the air. Now, let's get this straight. You said CBS, what, radio?
 
 [00:42:20] Caller 10 (Donald):  
 Yeah, CBS Radio. We took a break. Of course, we take a break every top of the hour, and this was at the midnight hour Central Time.
@@ -562,7 +583,7 @@ Oh yes. Did they suggest that any of them were on a trajectory for Earth?
 Well, they talked like it, but they didn't just. They said possibly is what I heard, and I'm just wondering if any of the other callers out there had heard this. It wasn't on. We just went to CBS News a minute ago, and it wasn't on there.
 
 [00:43:14] Art Bell:  
-We know. In February, I believe it is. NBC is going to do a special called Asteroid. Were you aware of that?
+Well, you know, in February, I believe it is, NBC is going to do a special called Asteroid. Were you aware of that?
 
 [00:43:27] Caller 10 (Donald):  
 No, I wasn't.
@@ -577,7 +598,7 @@ I don't know. They were talking about them being in some kind of orbit right now
 Oh, yes, yes indeed. All right, sir, very troubling. I'm going to see if I can get some confirmation of that. All right.
 
 [00:43:55] Caller 10 (Donald):  
-All right, hey, I sure do appreciate it. And one more thing, during the break, there was a man calling here in town. He heard me on the radio with you, and he he was wanting to know when you was going to have that man on that was talking about colloidal silver. I hadn't heard of that, but
+All right, hey, I sure do appreciate it. And one more thing, during the break, there was a man calling here in town. He heard me on the radio with you, and he was wanting to know when you was going to have that man on that was talking about colloidal silver. I hadn't heard of that, but-
 
 [00:44:10] Art Bell:  
 Well, we've done a number of shows on it, and we will have somebody on again, maybe Wayne Green. Who knows about that?
@@ -586,7 +607,7 @@ Well, we've done a number of shows on it, and we will have somebody on again, ma
 Okay. Like I said, I just heard it at the twelve o'clock hour, and I hadn't heard nothing of it since.
 
 [00:44:22] Art Bell:  
-All right, we'll see if we can get confirmation. Anybody else hear that? Asteroids, some sort of collision, new orbits, new trajectories. oh. Anybody else hear anything? A rock slash mudslide has closed totally westbound Interstate eighty near the California Nevada border. Westbound Sacramento bound I eighty is totally closed. One lane of the eastbound roadway is closed. One eastbound lane remains open. Caltrans officials at the site, one and a half miles east of the Nevada state line in Nevada, say mud rocks and trees are covering both westbound lanes. Boy, it's getting bad. For a distance of about a half mile, there's also two feet of water on the roadway. Caltrans workers are assisting the Nevada Department of Transportation. The cleanup estimated will take five to seven hours to complete. Estimated reopening for westbound I-80 is early tomorrow morning, sometime. And Joyce faxing from I don't know where. Somebody called earlier and said, "Why, Art, can we only have one wife? When even many of the religious icons of our past, closer to the time Christ walked on Earth, had more than one wife? So why is there a rule today saying we can only have one?" Joyce simply wrote, "Ask Ramona, why." That's all right. And this, Art, on plural marriage, about a third of Earth's believers accept it. Muslims, for example, as ordained of God, as did the patriarchs of the Old Testament, under the limitations of the First Amendment of the Bill of Rights, prohibiting Congress from interfering with the free exercise of religion, and the Fourteenth Amendment prohibiting states likewise, the recent Freedom of Religious Act bigamy laws are void. Well, you know, since this has been broached, I think that this person is probably right. It is probably not constitutional to limit a person to one wife, and I, or ladies, a two for that matter, one husband. I'm trying to think of why it is legal or constitutional to do that, and I don't have a ready answer. Didn't then for the caller, and don't now. First-time caller line, you're on the air.
+All right, we'll see if we can get confirmation. Anybody else hear that? Asteroids, some sort of collision, new orbits, new trajectories. Oh. Anybody else hear anything? A rock slash mudslide has closed totally westbound Interstate 80 near the California-Nevada border. Westbound Sacramento-bound I-80 is totally closed. One lane of the eastbound roadway is closed. One eastbound lane remains open. Caltrans officials at the site, one and a half miles east of the Nevada state line in Nevada, say mud rocks and trees are covering both westbound lanes. Boy, it's getting bad. For a distance of about a half mile, there's also two feet of water on the roadway. Caltrans workers are assisting the Nevada Department of Transportation. The cleanup estimated will take five to seven hours to complete. Estimated reopening for westbound I-80 is early tomorrow morning, sometime. And Joyce faxing from I don't know where. Somebody called earlier and said, "Why, Art, can we only have one wife? When even many of the religious icons of our past, closer to the time Christ walked on Earth, had more than one wife? So why is there a rule today saying we can only have one?" Joyce simply wrote, "Ask Ramona, why." That's all right. And this, Art, on plural marriage, about a third of Earth's believers accept it. Muslims, for example, as ordained of God, as did the patriarchs of the Old Testament, under the limitations of the First Amendment of the Bill of Rights, prohibiting Congress from interfering with the free exercise of religion, and the Fourteenth Amendment prohibiting states likewise, the recent Freedom of Religious Act bigamy laws are void. Well, you know, since this has been broached, I think that this person is probably right. It is probably not constitutional to limit a person to one wife, and I, or ladies, a two for that matter, one husband. I'm trying to think of why it is legal or constitutional to do that, and I don't have a ready answer. Didn't then for the caller, and don't now. First-time caller line, you're on the air.
 
 [00:47:23] Caller 11 (Robert):  
 Hi, Art. I'm Robert. Listening to you on KOH in Fairfield, California.
@@ -619,7 +640,7 @@ Not at all.
 Not at all.
 
 [00:47:59] Art Bell:  
-So, somebody could challenge it.
+So, somebody could challenge it?
 
 [00:48:03] Caller 11 (Robert):  
 Yeah, that's true.
@@ -631,7 +652,7 @@ Somebody, for example, arrested for bigamy, could challenge it.
 Yeah, I would assume so. I mean, it is a federal law. It was used by Congress, like I said, too. It was used as a ploy when the Mormon Church announced the the and quit using the system of plural marriage. It was within a couple of years after that they were allowed statehood and allowed to continue on with their religion. They were actually the reason why they were there. And you might have somebody from Missouri check on this, but I believe up until 1976, it was legal to shoot Mormons on sight in that state. They were actually chased. Really,
 
 [00:48:38] Art Bell:  
-Really,
+Really?
 
 [00:48:39] Caller 11 (Robert):  
 Yes.
@@ -643,7 +664,13 @@ Gee, we didn't treat them very well at all, did we?
 Well, you know, we did it to the Indians, we did it to the Mexicans, we did it to everybody else. So, what's the difference?
 
 [00:48:49] Art Bell:  
-All right. Well, I appreciate your input, sir. Thank you. Thank you. I still, it's a hard question to answer. It wasn't mine. Somebody called me up right first call, and I just didn't have an answer. I've never really understood this. I mean, you think about it a little bit. Why would it be constitutional to have a law that says that limits your freedom? I, I don't. I really don't get that one. East of the Rockies, you're on the air.
+All right. Well, I appreciate your input, sir.
+
+[00:48:51] Caller 11 (Robert):  
+Thank you.
+
+[00:48:52] Art Bell:  
+Thank you. I still, it's a hard question to answer. It wasn't mine. Somebody called me up right first call, and I just didn't have an answer. I've never really understood this. I mean, you think about it a little bit. Why would it be constitutional to have a law that says that limits your freedom? I don't. I really don't get that one. East of the Rockies, you're on the air.
 
 [00:49:33] Caller 12 (Steve):  
 Hi, Art. Steve from South Dakota.
@@ -658,7 +685,7 @@ How was your New Year's?
 Ah, just excellent.
 
 [00:49:37] Caller 12 (Steve):  
-Great. I I want you to hear sort of hear me out on this. Remember, I mentioned a while back, I think it was before Christmas, that I was into lunar work and I had ordered the maps from the USGS on the moon.
+Great. I want you to hear- sort of hear me out on this. Remember, I mentioned a while back, I think it was before Christmas, that I was into lunar work and I had ordered the maps from the USGS on the moon.
 
 [00:49:54] Art Bell:  
 Yes.
@@ -685,10 +712,10 @@ No.
 I.
 
 [00:50:07] Art Bell:  
-However, however, yeah, all of my mail. We opened mail for several hours today, and we have several more days of several hours work to go.
+However, however, yeah, all of my mail. We opened mail for several hours today, and we have several more days of several hours' work to go.
 
 [00:50:19] Caller 12 (Steve):  
-Well, I, you know, sort of hope you get it. I thought that you might be interested in seeing it. But before I, you know, you know, you know, sent this to you, I got to thinking of a little picture in my mind. You know, you are the king of you know talk radio, and I am sort of you know, like imagine you sitting on a throne, and you know living in a you know like a you know Frank Lloyd glass concrete structure. And then I thought of like a little moral to the whole thing, and I thought to myself, people who live in glass houses should still thrones.
+Well, I, you know, sort of hope you get it. I thought that you might be interested in seeing it. But before I, you know, sent this to you, I got to thinking of a little picture in my mind. You know, you are the king of you know talk radio, and I am sort of you know, like imagine you sitting on a throne, and you know living in a you know like a you know Frank Lloyd glass concrete structure. And then I thought of like a little moral to the whole thing, and I thought to myself, people who live in glass houses should still thrones.
 
 [00:51:00] Art Bell:  
 My! No throne. I am not the king of anything. I just do a talk show. I have wondered though what it would be like to be a king. What do you think it would be like to be royalty? Didn't I mention that on the air the other day? I think I did. To be royalty, in other words, your entire self, your persona, what you are, what you will ever be, is what you were at birth. Royal blood. You're special. You're above all others. You're royalty, blue blood. It's a concept most Americans simply can't grasp, and I really can't. Can you imagine that? From birth, you're special. People wait on you. You have man and woman servants. Your every wish is their command, and you have done nothing to deserve this, other than to be born in a certain lucky jackpot genetic way. I wonder what it's like. I bet they they really they lead miserable lives, huh? Wouldn't that be your guess? First time caller line, you're on the air.
@@ -706,16 +733,22 @@ Yes, I'm calling in regard to two or three things. I first of all, I sent you a 
 Yes.
 
 [00:52:51] Caller 13 (Thomas):  
-The coming of the next millennium.
+The Coming of the Next Millennium.
 
 [00:52:52] Art Bell:  
 Oh, I've got it. Yes.
 
 [00:52:54] Caller 13 (Thomas):  
-And yeah, I I wanted to let your listeners know that yeah, it's out on the market now and for eight ninety nine, and they can call me at five. No, no, no, no,
+And yeah, I wanted to let your listeners know that yeah, it's out on the market now and for $8.99, and they can call me at five-
+
+[00:53:07] Art Bell:  
+No, no, no, no, no.
+
+[00:53:08] Caller 13 (Thomas):  
+No.
 
 [00:53:09] Art Bell:  
-No, no, no. Can't give out the number.
+No. Can't give out the number.
 
 [00:53:11] Caller 13 (Thomas):  
 Okay.
@@ -742,25 +775,25 @@ How you doing?
 I'm doing.
 
 [00:55:52] Caller 14:  
-Who is this, Arpil?
+Who is this, Art Bell?
 
 [00:55:54] Art Bell:  
 I'm the only one here, sir.
 
 [00:55:56] Caller 14:  
-Okay, I'm.
+Okay, I'm-
 
 [00:55:56] Art Bell:  
 It's got to be me.
 
 [00:55:57] Caller 14:  
-I'm calling in regards to the.
+I'm calling in regards to the-
 
 [00:55:59] Art Bell:  
 Turn your radio off, please. That's number one.
 
 [00:56:03] Caller 14:  
-Calling in regards to so many people, so many people having more than one wife.
+Calling in regards to so many people having more than one wife.
 
 [00:56:08] Art Bell:  
 Yes.
@@ -784,31 +817,31 @@ Absolutely horrible.
 Yes, it's in the book.
 
 [00:56:56] Art Bell:  
-What right do the bankers have to break our, our constitutional rights?
+What right do the bankers have to break our constitutional rights?
 
 [00:57:01] Caller 14:  
-They are. They wanted us in debt for the rest of our life, and that's what they did. They put us in slavery, and that is what. What I what I don't understand.
+They are. They wanted us in debt for the rest of our life, and that's what they did. They put us in slavery, and that is the real truth.
 
 [00:57:11] Art Bell:  
-Truth. Yeah. What I don't understand is, how did multiple wives help pay off houses? Well,
+Yeah. What I don't understand is, how did multiple wives help pay off houses?
 
 [00:57:19] Caller 14:  
-Because see, if I was married, if I had five wives, they could I could have five different families, and each of the wives would go out there and purchase a house, and we could, I could turn around and have each of the wives turn around and pay for this in cash.
+Well, because, see, if I was married, if I had five wives, they could- I could have five different families, and each of the wives would go out there and purchase a house, and we could, I could turn around and have each of the wives turn around and pay for this in cash.
 
 [00:57:35] Art Bell:  
 Yeah, but you were required, particularly then, as opposed to now, to be the breadwinner. You know, pay off the mortgage.
 
 [00:57:42] Caller 14:  
-But I could send my wives out and do it. and that's that's what they were doing. They were sending their wives out to work and everything else, and the man was staying home. It
+But I could send my wives out and do it. And that's what they were doing. They were sending their wives out to work and everything else, and the man was staying home.
 
 [00:57:52] Art Bell:  
-Just doesn't make sense.
+It just doesn't make sense.
 
 [00:57:53] Caller 14:  
-That's the way it is. Yeah, but those those
+That's the way it is.
 
 [00:57:55] Art Bell:  
-Were the days when wives didn't work, though.
+Yeah, but those were the days when wives didn't work, though.
 
 [00:57:57] Caller 14:  
 It's in the history book. All right, all right,
@@ -835,13 +868,13 @@ Well, the Supreme Court interprets these issues. And suppose that you and I belo
 Wait a minute. Let's just remove the entire religious argument from this for a second, and say that a man wants to have two wives. For him, that's happiness. That's what he wants. Why, under the general tenets of freedom covered by many portions of the Bill of Rights, doesn't he have the right, or shouldn't he have the right to have several wives?
 
 [01:00:25] Caller 15 (Michael):  
-Oh, I don't know the answer honestly on that count. Well,
+Oh, I don't know the answer honestly on that count.
 
 [01:00:28] Art Bell:  
-All right, but that-that-that is what we're trying to find out. I appreciate your call and your stab at it. And insofar as you said what you said, I'm sure you're correct. We'll be right back.
+Well, all right, but that is what we're trying to find out. I appreciate your call and your stab at it. And insofar as you said what you said, I'm sure you're correct. We'll be right back.
 
 [01:02:10] Art Bell:  
-Two interesting faxes here. One saying they finally have determined the frequency of the transmission from Hail Mary, accompanying Hale-Bopp, and the frequency is 940 on the AM band. Wonder what that could mean. Ah well. Discard these until we can find out what they really mean. And and that particularly is being heard most strongly in the Central California area. But I'm sure it means nothing. And this, Art, the only reason for college football, especially the bowl games, is to figure out which individuals are going to end up in the NFL. It's a great preview of upcoming stars in the NFL. It's fun to try and guess who's going to make the next step to the next level. Okay. And east of the Rockies, you're on the air. Good morning.
+Two interesting faxes here. One saying they finally have determined the frequency of the transmission from Hail Mary, accompanying Hale-Bopp, and the frequency is 940 on the AM band. Wonder what that could mean. Ah well. Discard these until we can find out what they really mean. And that particularly is being heard most strongly in the Central California area. But I'm sure it means nothing. And this, Art, the only reason for college football, especially the bowl games, is to figure out which individuals are going to end up in the NFL. It's a great preview of upcoming stars in the NFL. It's fun to try and guess who's going to make the next step to the next level. Okay. And east of the Rockies, you're on the air. Good morning.
 
 [01:03:24] Caller 16:  
 Hi, how are you?
@@ -880,10 +913,10 @@ Do you happen to remember what your show was about?
 Predictions.
 
 [01:03:47] Caller 16:  
-Okay. We
+Okay.
 
 [01:03:47] Art Bell:  
-Were doing predictions for 1997. Why?
+We were doing predictions for 1997. Why?
 
 [01:03:51] Caller 16:  
 Well, I was up a little late that night. I'm not usually up that late, and I stayed up late tonight. I can just barely get your show. I'm in Shreveport, Louisiana. I don't know if you have any stations that are any better than 810. That's in Chicago, and I don't have any extra antenna on my little radio. I can barely hear you.
@@ -907,7 +940,7 @@ I would -
 150 miles from Monroe.
 
 [01:04:29] Art Bell:  
-All right. I would say try twelve hundred on the dial, which is the mighty San Antonio WOAI.
+All right. I would say try 1200 on the dial, which is the mighty San Antonio WOAI.
 
 [01:04:36] Caller 16:  
 I am familiar with it. What time do you? Is that live?
@@ -916,7 +949,13 @@ I am familiar with it. What time do you? Is that live?
 Well, sure.
 
 [01:04:42] Caller 16:  
-Really? Yes. Okay, great. I can get that every now and then if atmospheric conditions are good.
+Really?
+
+[01:04:43] Art Bell:  
+Yes.
+
+[01:04:44] Caller 16:  
+Okay, great. I can get that every now and then if atmospheric conditions are good.
 
 [01:04:49] Art Bell:  
 Well, you need a good radio.
@@ -946,13 +985,13 @@ I know you're not goading him, but he sounded so pathetic last night when you to
 That was recorded. Yes.
 
 [01:05:26] Caller 16:  
-Okay. So when you said, "Well, this could be a real obituary for you," it
+Okay. So when you said, "Well, this could be a real obituary for you."
 
 [01:05:31] Art Bell:  
-Could be. It could be. But but look here. Look here. Look. Here's how to think of this. All right. I've reasoned it through. And you think
+It could be. It could be. But look here. Look here. Look. Here's how to think of this. All right. I've reasoned it through.
 
 [01:05:40] Caller 16:  
-He's going to do it regardless?
+And you think he's going to do it regardless?
 
 [01:05:42] Art Bell:  
 Yeah, I do. But I mean, people die. They walk in front of eighteen wheelers. Smush. They're gone. They get diseases. They slowly deteriorate, and they go that way. There's lots. Everybody's going to go one time or another.
@@ -970,7 +1009,7 @@ Well, could I intercede here a little bit?
 You, you can try.
 
 [01:06:09] Caller 16:  
-And brilliance and good thinking here. Is there any way that this man could be put in school and and maybe further educated? He said he had gone two years, I think, to some college.
+And brilliance and good thinking here. Is there any way that this man could be put in school and maybe further educated? He said he had gone two years, I think, to some college.
 
 [01:06:26] Unknown Speaker 2:  
 Yeah,
@@ -979,13 +1018,13 @@ Yeah,
 Yeah, yeah. Uh huh. Could we all get together and get this man an education and maybe he could actually do something with this? The fact that he likes,
 
 [01:06:38] Art Bell:  
-Ma'am, maybe he will. I mean, what if? Look, I I tend not to look down my nose on on people doing. It's like Spaceship Al. He's building a saucer.
+Ma'am, maybe he will. I mean, what if? Look, I tend not to look down my nose on people doing. It's like Spaceship Al. He's building a saucer.
 
 [01:06:49] Caller 16:  
 Right.
 
 [01:06:50] Art Bell:  
-That's his thing, and I I think he should be commended for it. Same thing with Madman. You never know. What if Madman opens a portal to somewhere else? Huh? Then what will you be saying? Then you'll be saying, "What a genius!"
+That's his thing, and I think he should be commended for it. Same thing with Madman. You never know. What if Madman opens a portal to somewhere else? Huh? Then what will you be saying? Then you'll be saying, "What a genius!"
 
 [01:07:07] Caller 16:  
 But you know, we'll never know if he vaporizes where he is.
@@ -1009,10 +1048,10 @@ Well, there are miracles, sir.
 I dialed the number one time and it started ringing.
 
 [01:08:01] Art Bell:  
-These well,
+These- well, there you are.
 
 [01:08:02] Caller 17:  
-There you are. It's never done that. Yeah. Hey. Anyway, Art, I kind of wondered when can we start this quickening or awakening of all the listeners,
+It's never done that. Yeah. Hey. Anyway, Art, I kind of wondered when can we start this quickening or awakening of all the listeners?
 
 [01:08:16] Art Bell:  
 Sir, you can wake up anytime you want.
@@ -1036,19 +1075,19 @@ I'll send you my fax number. You want it?
 Yeah, yeah.
 
 [01:08:46] Art Bell:  
-It's area code seven zero two.
+It's area code 702.
 
 [01:08:48] Caller 17:  
 Okay.
 
 [01:08:49] Art Bell:  
-Seven two seven.
+727.
 
 [01:08:50] Caller 17:  
 Okay.
 
 [01:08:51] Art Bell:  
-Eight four nine nine.
+8499.
 
 [01:08:53] Caller 17:  
 Okay. It'll be easy enough.
@@ -1072,7 +1111,7 @@ All right, sir.
 Thanks.
 
 [01:09:06] Art Bell:  
-I'll look forward to it. Yeah, some of you out in Central California might check nine forty. The the fax here says the rumor is that that's where the companion is transmitting at the moment on nine forty. West of the Rockies, you're on the air. Hello.
+I'll look forward to it. Yeah, some of you out in Central California might check 940. The fax here says the rumor is that that's where the companion is transmitting at the moment on 940. West of the Rockies, you're on the air. Hello.
 
 [01:09:26] Caller 18:  
 Yeah, Happy New Year, Art.
@@ -1099,28 +1138,25 @@ That's a good one. Yeah. Anyway, I don't. Nevada legalized ladies being topless 
 Yeah.
 
 [01:10:08] Caller 18:  
-Topless bars. Well. In Brussels.
+Topless bars. Well. And brothels.
 
 [01:10:11] Art Bell:  
 Yeah.
 
 [01:10:12] Caller 18:  
-And another thing is
+And another thing is-
 
 [01:10:14] Art Bell:  
-Some some counties in Nevada.
+Some counties in Nevada.
 
 [01:10:16] Caller 18:  
-Yeah, and another thing is, I don't. The cement masons and bricklayers contribute to the floods at the Truckee River and build portable walls to replace being
+Yeah, and another thing is, why don't the cement masons and bricklayers contribute to the floods at the Truckee River and build portable walls to replace the sacks being used?
 
 [01:10:35] Art Bell:  
-Used. Well, it wouldn't be a problem if you had multiple wives because you'd send them down there, and they would all of them would sandbag together.
-
-[01:10:42] Caller 18:  
-Your
+Well, it wouldn't be a problem if you had multiple wives because you'd send them down there, and they would- all of them would sandbag together.
 
 [01:10:42] Art Bell:  
-Home would be cool. All right, thank you. First time caller line, you're on the air. Hello.
+Your home would be cool. All right, thank you. First time caller line, you're on the air. Hello.
 
 [01:10:55] Caller 19:  
 Hi, this is a call from Houston.
@@ -1135,13 +1171,13 @@ And I need to ask you something.
 Okay.
 
 [01:11:03] Caller 19:  
-You know, all the talk about Hale Bop.
+You know, all the talk about Hale-Bopp.
 
 [01:11:05] Art Bell:  
 Yes.
 
 [01:11:06] Caller 19:  
-And I've heard you mention, and or several other people mention it. Mr. Hale has said this and this and this, or he has thus and so on his on his website.
+And I've heard you mention, and or several other people mention it. Mr. Hale has said this and this and this, or he has thus and so on his website.
 
 [01:11:13] Art Bell:  
 Yes.
@@ -1177,19 +1213,19 @@ I have another weird observation for you.
 This, this dear lady, is the home of weird observations. Go right ahead.
 
 [01:11:43] Caller 19:  
-Probably no one but me has noticed this, but I've noticed in the last two years all the new car models that are coming out. Not all of them, but a goodly portion of them have headlights very similar to the shape of the eyes of the grays.
+Probably no one but me has noticed this, but I've noticed in the last two years all the new car models that are coming out. Not all of them, but a goodly portion of them have headlights very similar to the shape of the eyes of the Greys.
 
 [01:11:57] Art Bell:  
 Of what?
 
 [01:11:58] Caller 19:  
-Of the grays.
+Of the Greys.
 
 [01:11:59] Art Bell:  
 Of the Greys.
 
 [01:12:00] Caller 19:  
-Have you noticed the shape of the headlamps? The outline of the headlamps on the head on on the new cars.
+Have you noticed the shape of the headlamps? The outline of the headlamps on the head- on the new cars.
 
 [01:12:06] Art Bell:  
 Now that you mention it,
@@ -1219,7 +1255,7 @@ Good night. Take care.
 Thank you.
 
 [01:12:48] Art Bell:  
-Talk about an insidious, slowly boiling frog, huh? As our cars slowly morph into an image of the Grays. East of the Rockies, you're on the air. Hi.
+Talk about an insidious, slowly boiling frog, huh? As our cars slowly morph into an image of the Greys. East of the Rockies, you're on the air. Hi.
 
 [01:13:00] Caller 20 (Brian):  
 Good morning.
@@ -1228,25 +1264,19 @@ Good morning.
 Good morning.
 
 [01:13:02] Caller 20 (Brian):  
-Is Mr. Bell?
+Is this Mr. Bell?
 
 [01:13:04] Art Bell:  
 Yeah, I'm the only one here, sir. At the risk of being nauseatingly repetitive, turn your radio off, please.
 
 [01:13:11] Caller 20 (Brian):  
-All right. Yeah, I was just listening to a show, but it
-
-[01:13:14] Art Bell:  
-Must
-
-[01:13:14] Caller 20 (Brian):  
-Not be the night show.
+All right. Yeah, I was just listening to a show, but it must not be tonight's show.
 
 [01:13:15] Art Bell:  
 Yes, it is. There's a delay.
 
 [01:13:18] Caller 20 (Brian):  
-Oh, it is. Oh, Mom, I'm Brian. I'm just calling from Lincoln, Nebraska. I was just calling to say you got a great show, and it's delivered nothing but unturned stones and undiscovered doors. And just want to say props for 315.
+Oh, it is? Oh, Mom, I'm Brian. I'm just calling from Lincoln, Nebraska. I was just calling to say you got a great show, and it's delivered nothing but unturned stones and undiscovered doors. And just want to say props for 315.
 
 [01:13:32] Art Bell:  
 All right. Well, thank you very much. 315 affiliates now. Yeah, a lot of unturned stones and unopened doors and questions. We probably generate more questions than we do answers. But that's kind of the way life is. There are ready answers for very few things, including, by the way, why we can only have one wife. East of the Rockies, you're on the air. Good morning.
@@ -1258,28 +1288,28 @@ Good morning.
 Yes, sir. Where are you?
 
 [01:14:02] Caller 21 (Tim):  
-All fair to Midland. This is Tim down in Southeast Texas.
+Oh, fair to middling. This is Tim down in Southeast Texas.
 
 [01:14:06] Art Bell:  
 Fair to Midland, Texas, huh? All right.
 
 [01:14:09] Caller 21 (Tim):  
-Closing up.
+Close enough.
 
 [01:14:10] Art Bell:  
-Yes.
+Yes, sir.
 
 [01:14:11] Caller 21 (Tim):  
 Some time back, you were speaking about some volcanic activity in Iceland.
 
 [01:14:15] Art Bell:  
-Oh yeah,
+Oh yeah.
 
 [01:14:16] Caller 21 (Tim):  
 And I never heard any follow-up on it.
 
 [01:14:17] Art Bell:  
-Well, what happened is a volcano, sir, went went off literally underneath an ice floe, blew a hole through 200 meters of ice, and began to melt the the ice. And now they're having severe flooding problems. I talked to a man in Iceland the other morning. He was telling us about it.
+Well, what happened is a volcano, sir, went off literally underneath an ice floe, blew a hole through 200 meters of ice, and began to melt the ice. And now they're having severe flooding problems. I talked to a man in Iceland the other morning. He was telling us about it.
 
 [01:14:39] Caller 21 (Tim):  
 Yes, sir. It's been about a month or so. You talked about some volcanic activity. I didn't catch all of it. I think in the Caribbean,
@@ -1291,7 +1321,7 @@ Montserrat, Montserrat is on red alert, getting ready to blow in the Caribbean. 
 Specific, I'm not too worried about. But has anybody done a study about a tsunami in the Caribbean or in the Gulf?
 
 [01:15:12] Art Bell:  
-Well, tsunamis anywhere, bad news, sir.
+Well, tsunamis anywhere are bad news, sir.
 
 [01:15:15] Caller 21 (Tim):  
 Yes, but if the volcano blows out, that could be the cause of it. And considering I live on the coast,
@@ -1312,7 +1342,13 @@ Hi, Art.
 Yes, sir.
 
 [01:16:57] Caller 22:  
-Hi. I have a question about one of the Clinton aides. She was a lady that was supposedly keeping track of the Gulf War. Turned up that a bunch of the pages were missing, and she is subsequently turned up missing. Have you heard anything about her?
+Hi. I have a question about one of the Clinton aides. She was a lady that was supposedly keeping track of the Gulf War. Turned up that a bunch of the pages were missing.
+
+[01:17:12] Art Bell:  
+Oh, yes.
+
+[01:17:12] Caller 22:  
+And she is subsequently turned up missing. Have you heard anything about her?
 
 [01:17:16] Art Bell:  
 Not a word. I did hear about the missing texts, records.
@@ -1369,13 +1405,13 @@ It passed in Arizona. It passed by 65%.
 Yeah, and they're saying the people were asleep at the switch simply because they don't agree with what the voters have done. That is the most arrogant piece of B.S. I've ever heard.
 
 [01:18:39] Caller 22:  
-It's incredible. Clinton is now saying that they're going to put the doctors in jail for
+It's incredible. Clinton is now saying that they're going to put the doctors in jail for prescribing it.
 
 [01:18:43] Art Bell:  
-Prescribing know. Remove their licenses as well.
+Well, I know. Remove their licenses as well.
 
 [01:18:48] Caller 22:  
-It's amazing; these guys can. There's, there's, there's other drugs in that classification, that category that can be that can be prescribed by the doctors. They just choose for that certain drug not to be able to be allowed.
+It's amazing; these guys can. There's other drugs in that classification, that category that can be prescribed by the doctors. They just choose for that certain drug not to be able to be allowed.
 
 [01:19:00] Art Bell:  
 Yeah, I think they've lost their minds back there.
@@ -1387,7 +1423,13 @@ It's crazy.
 All right, thank you. Right, what happens is the government juggernaut gets going in a certain direction, and they don't know how to turn around. With regard to the drug war, they don't know how to change what they've already said. They can't say marijuana is a dangerous, terrible drug on the one hand, and show frying pan with drug your brain on drugs and all the rest of it, and claim for this amount of time how awful it is, and then go in any other direction without appearing to be hypocritical. So anything that would pop along like Arizona and California's voter initiatives, well, they would have to claim that people were just crazy, didn't know what they were doing, asleep at the switch. The caller said, "Arrogant, B.S. Maybe they were asleep at the switch when they elected the people that are back there issuing this crap." Think about that, guys. East of the Rockies, you're on the air.
 
 [01:20:06] Caller 23 (Dave):  
-Oh, hello, Art. Hello. Spooked me. I'm not used to people to like you actually answering.
+Oh, hello, Art.
+
+[01:20:07] Art Bell:  
+Hello.
+
+[01:20:08] Caller 23 (Dave):  
+You spooked me. I'm not used to people like you actually answering.
 
 [01:20:12] Art Bell:  
 I know.
@@ -1405,10 +1447,10 @@ Actually, no. That's just not my politics.
 I see.
 
 [01:20:25] Caller 23 (Dave):  
-About what the last caller said, I think I think it's about time the government realizes the drug war ended a long time ago, and I think we lost.
+About what the last caller said, I think it's about time the government realizes the drug war ended a long time ago, and I think we lost.
 
 [01:20:35] Art Bell:  
-Well, I you know I don't. We are losing, but I I don't fully agree with that. In other words, I draw a line between marijuana and what comes beyond it, and I think the most intelligent thing we could do right now, since we're not going to get a change elsewhere, is to begin to tell the truth about marijuana. And begin to have the law reflect the relative danger of marijuana.
+Well, I you know I don't. We are losing, but I don't fully agree with that. In other words, I draw a line between marijuana and what comes beyond it, and I think the most intelligent thing we could do right now, since we're not going to get a change elsewhere, is to begin to tell the truth about marijuana. And begin to have the law reflect the relative danger of marijuana.
 
 [01:21:02] Caller 23 (Dave):  
 Well, that's true. There is a certain danger to it, but it is a lot less dangerous than a lot of the other drugs out there.
@@ -1417,7 +1459,7 @@ Well, that's true. There is a certain danger to it, but it is a lot less dangero
 Yes, it is.
 
 [01:21:09] Caller 23 (Dave):  
-Now, I wish I'd been able to get through to you on last Friday or Monday to get in a prediction. Did did you do you recall if anybody got in any predictions related to the internet?
+Now, I wish I'd been able to get through to you on last Friday or Monday to get in a prediction. Did you- do you recall if anybody got in any predictions related to the internet?
 
 [01:21:23] Art Bell:  
 Not specifically. What would yours be?
@@ -1456,7 +1498,7 @@ I'm pretty good.
 All right. What's on your mind?
 
 [01:24:11] Caller 24:  
-Well, basically, just that our time is going to end around the year two thousand.
+Well, basically, just that our time is going to end around the year 2000.
 
 [01:24:21] Art Bell:  
 Oh, darn.
@@ -1468,34 +1510,46 @@ I know you hate to hear it.
 I do.
 
 [01:24:26] Caller 24:  
-I hate to say it. How's it going to end? Well, it's going to end miserably, but. Really. You know, that's just the way it is.
+I hate to say it.
+
+[01:24:27] Art Bell:  
+How's it going to end?
+
+[01:24:29] Caller 24:  
+Well, it's going to end miserably, but- really, you know, that's just the way it is.
 
 [01:24:36] Art Bell:  
 Well, I mean, what's going to happen?
 
 [01:24:38] Caller 24:  
-Well, we're two thirds of the world is going to die miserably. It's From what? From fire in the sky. Really? Yeah.
+Well, we're- two-thirds of the world is going to die miserably. It's-
+
+[01:24:45] Art Bell:  
+From what?
+
+[01:24:46] Caller 24:  
+From fire in the sky.
+
+[01:24:48] Art Bell:  
+Really?
+
+[01:24:49] Caller 24:  
+Yeah.
 
 [01:24:51] Art Bell:  
 You're right. I wouldn't like that.
 
 [01:24:52] Caller 24:  
-No, I don't like it either. But that's just the way
+No, I don't like it either. But that's just the way it is.
 
 [01:24:57] Art Bell:  
-It is. So, how do you plan to spend these next few precious
-
-[01:25:03] Caller 24:  
-Years
-
-[01:25:04] Art Bell:  
-Before the sky gets
+So, how do you plan to spend these next few precious years before the sky gets-
 
 [01:25:05] Caller 24:  
-Well in the middle United States? In the
+Well, in the middle United States.
 
 [01:25:11] Art Bell:  
-Middle United States?
+In the middle United States?
 
 [01:25:12] Caller 24:  
 Well, sure. I'm going to stay. I'm a third. I'm going to survive.
@@ -1510,19 +1564,19 @@ Oh, geez. I'm sorry. I just assumed that.
 Well,
 
 [01:25:28] Caller 24:  
-That's
+That's just the way it-
 
 [01:25:29] Art Bell:  
-Just the way it You've seen. You've seen people delineate out assumed on the blackboard, right? Well, sure. Well, the whole thing could crack right down the middle, and you could fall in like a squished bug.
+You've seen people delineate out "assumed" on the blackboard, right?
+
+[01:25:35] Caller 24:  
+Well, sure.
+
+[01:25:36] Art Bell:  
+Well, the whole thing could crack right down the middle, and you could fall in like a squished bug.
 
 [01:25:40] Caller 24:  
-Yeah,
-
-[01:25:42] Art Bell:  
-You're you're
-
-[01:25:42] Caller 24:  
-You're right.
+Yeah, you're right.
 
 [01:25:42] Art Bell:  
 I know I am, sir. I thank you for the call. Think about it. West of the Rockies, you're on the air.
@@ -1540,13 +1594,13 @@ I will.
 All right. Waiting for that to get off.
 
 [01:25:56] Caller 25:  
-Is that
+Is that better?
 
 [01:25:57] Art Bell:  
-Better?
+Oh, that's better.
 
 [01:25:58] Caller 25:  
-Oh, that's better. Okay, Art. I need to know when you were speaking in terms of Hale-Bopp.
+Okay, Art. I need to know when you were speaking in terms of Hale-Bopp.
 
 [01:26:05] Art Bell:  
 Yes.
@@ -1567,10 +1621,10 @@ Yes.
 On a different frequency.
 
 [01:26:11] Art Bell:  
-Nine forty.
+940.
 
 [01:26:11] Caller 25:  
-Something about 940 AM I tuned in just then.
+Something about 940 AM. I tuned in just then.
 
 [01:26:14] Art Bell:  
 Yeah.
@@ -1585,7 +1639,7 @@ Well, what are you hearing?
 I'm hearing that they're going to give us a message tomorrow morning.
 
 [01:26:28] Art Bell:  
-And I mean, what are you hearing on the radio? That's all they're saying. We will give you a message tomorrow morning.
+And I mean, what are you hearing on the radio? That's all they're saying? "We will give you a message tomorrow morning"?
 
 [01:26:35] Caller 25:  
 Well, Art, I woke up. I tuned you in.
@@ -1594,25 +1648,28 @@ Well, Art, I woke up. I tuned you in.
 Yes.
 
 [01:26:39] Caller 25:  
-You're my everything. And this is what I heard: something about Hale-Bopp and the companion, and then we went on to hear about Nikola Tesla. Nikola, yeah, someone called me about that and about water's effect on landmass. By the way, I'm calling from Redding.
+You're my everything. And this is what I heard: something about Hale-Bopp and the companion, and then we went on to hear about Nikola Tesla.
+
+[01:26:53] Art Bell:  
+Nikola, yeah, someone called about Nikola Tesla.
+
+[01:26:55] Caller 25:  
+Tell me about that and about water's effect on landmass. By the way, I'm calling from Redding.
 
 [01:27:02] Art Bell:  
 I see.
 
-[01:27:02] Caller 25:  
-Right
-
 [01:27:06] Art Bell:  
-In the middle of it all, aren't you?
+Right in the middle of it all, aren't you?
 
 [01:27:08] Caller 25:  
 Don't you love it?
 
 [01:27:10] Art Bell:  
-Well, I'm glad you've got a sense of humor about it. You guys are about to wash away, aren't
+Well, I'm glad you've got a sense of humor about it. You guys are about to wash away, aren't you?
 
 [01:27:14] Caller 25:  
-You? I am about to wash away. I'm alone. I'm here. The lights keep going on and off, and finally, I found my way from my hospital bed, hospital bed art, to find some swab sticks and light them and light my candles. There wasn't one damn match in the house.
+I am about to wash away. I'm alone. I'm here. The lights keep going on and off, and finally, I found my way from my hospital bed, hospital bed, Art, to find some swab sticks and light them and light my candles. There wasn't one damn match in the house.
 
 [01:27:31] Art Bell:  
 I see. Well, obviously, you've got a radio working.
@@ -1633,16 +1690,16 @@ Yeah, and it's got what? It's got a very strange countdown going on, doesn't it?
 Yeah.
 
 [01:27:48] Art Bell:  
-Huh. And
+Huh.
 
 [01:27:49] Caller 25:  
-I believe that.
+And I believe that.
 
 [01:27:51] Art Bell:  
-Now I would be the
+Now I would be the last-
 
 [01:27:52] Caller 25:  
-Last. Someone's coming to visit. Guess who's coming to dinner?
+Someone's coming to visit. Guess who's coming to dinner?
 
 [01:27:56] Art Bell:  
 Guess who's coming to dinner?
@@ -1663,22 +1720,19 @@ There are some things just too good not to take advantage of. Wildcard line, you
 Hey, Art. How you doing? I'm doing. That genetically submutated human star being abandoned for being nonusable to the ETS, at least as far as I've been told. Tony from Las Vegas.
 
 [01:28:25] Art Bell:  
-Well, I'd have said that to you, Tony, if you'd just asked. Hey,
+Well, I'd have said that to you, Tony, if you'd just asked.
 
 [01:28:30] Caller 26 (Tony):  
-Looks like my prediction is coming true about the meteor shower and it being broadcast first.
+Hey, it looks like my prediction is coming true about the meteor shower and it being broadcast first.
 
 [01:28:37] Art Bell:  
-Well, you know what? This thing about the asteroids,
-
-[01:28:41] Art Bell:  
-Huh, it is true.
+Well, you know what? This thing about the asteroids, huh, it is true.
 
 [01:28:42] Caller 26 (Tony):  
-Well, and I told you the other-I'm-I'm mine's number twenty-eight.
+Well, and I told you the other- I'm- mine's number 28.
 
 [01:28:46] Art Bell:  
-And and already your prediction is seemingly
+And already your prediction is seemingly-
 
 [01:28:48] Caller 26 (Tony):  
 Already true.
@@ -1687,7 +1741,7 @@ Already true.
 Seeming well.
 
 [01:28:51] Caller 26 (Tony):  
-Well, it's not true, but it it might come true.
+Well, it's not true, but it might come true.
 
 [01:28:53] Art Bell:  
 Yeah,
@@ -1696,7 +1750,7 @@ Yeah,
 I think it is going to come true.
 
 [01:28:55] Art Bell:  
-I I would say the odds have gone up.
+I would say the odds have gone up.
 
 [01:28:57] Caller 26 (Tony):  
 Yeah, and also a couple weeks ago, you had somebody call and talk about supposed gyros, weight tossing gyros.
