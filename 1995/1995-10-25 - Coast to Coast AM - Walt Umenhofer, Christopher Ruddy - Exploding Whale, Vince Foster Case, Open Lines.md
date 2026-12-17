@@ -2068,10 +2068,10 @@ All right. The man makes a good point, and I'm not saying the Bible is infallibl
 Welcome to the program, those of you who join at this hour. Anything is possible tonight, anything at all. Who knows? But then again, that's kind of the way I like it.
 
 [02:35:58] Art Bell:  
-Thank you for waiting. You're back on the air again, Art.
+Thank you for waiting. You're back on the air again.
 
 [02:36:00] Caller 23 (Elwood):  
-I appreciate your patience with me. I'm a first-time caller. I've listened to you for some time, and I'm really excited by the things you've been able to get across. I'm really impressed with such people as Larry Wilson and Michael Scallion.
+Art, I appreciate your patience with me. I'm a first-time caller. I've listened to you for some time, and I'm really excited by the things you've been able to get across. I'm really impressed with such people as Larry Wilson and Michael Scallion.
 
 [02:36:17] Art Bell:  
 Oh yes, and
