@@ -56,10 +56,10 @@ Well, for example, what do you think is unique about a Coast to Coast listener? 
 Ah, what's unique about a coast listener? What's unique is they're every single age group from the youngest to the very oldest. There's the demographics to this program are would knock you off your feet. And maybe what you got to do is write to the network and get the information on that because it would make an interesting part of your article. In other words, the very youngest and the very oldest and everybody in between listens. So that's a that's a big deal. so that's one answer.
 
 [00:14:16] Caller 1:  
-Next, well, what do you think makes someone want to listen to Coast to Coast? What appeals to Coast to Coast? What's appealing about it to to
+Next, well, what do you think makes someone want to listen to Coast to Coast? What appeals to Coast to Coast? What's appealing about it to listeners?
 
 [00:14:24] Art Bell:  
-Listeners? It's different. All right. In other words, you go up and look. You go up and down the dial day and night, and we've got politics, politics, politics, politics, politics, politics, and then all of a sudden you get to one spot and it's not. So, bingo. Anything else?
+It's different. All right. In other words, you go up and look. You go up and down the dial day and night, and we've got politics, politics, politics, politics, politics, politics, and then all of a sudden you get to one spot and it's not. So, bingo. Anything else?
 
 [00:14:42] Caller 1:  
 What would you say to someone who thinks the material discussed on Coast to Coast is superstition or silly or unscientific or just doesn't take it seriously?
@@ -510,10 +510,10 @@ Okay, I'm sorry, but could it possibly be that after seven years, and he finally
 And
 
 [00:37:34] Caller 11:  
-What does he get for
+What does he get for it?
 
 [00:37:35] Art Bell:  
-It? Wait a minute. You mean it took him seven? Did I just hear you say it took him seven years to come to the realization that that was her wish? Is that what I heard?
+Wait a minute. You mean it took him seven? Did I just hear you say it took him seven years to come to the realization that that was her wish? Is that what I heard?
 
 [00:37:48] Caller 11:  
 Okay, if I understand this correctly,
