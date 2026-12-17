@@ -568,13 +568,13 @@ Oh, I have tried so hard.
 Yeah. But in terms of pinwheels, extremely sensitive systems, yes, I've seen things that I think are real. Most of the evidence for mind matter interaction are random systems, or what we've been doing recently, involving optical systems with interferometers and things of that sort.
 
 [00:46:51] Art Bell:  
-Right. I know the Russians did a lot of experiments in this area. Do you think, when we get back, we're in a break? Do you think any of that is real? And so we'll pick up on that when we get back. But boy, the Russians really did some impressive stuff.
+Right. I know the Russians did a lot of experiments in this area. Do you think, when we get back (we're in a break), do you think any of that is real? And so we'll pick up on that when we get back. But boy, the Russians really did some impressive stuff.
 
 [00:47:06] Art Bell:  
 His latest book is Supernormal. And we're beginning to talk about supernormal things here, and indeed they are. And I did mention at the break the Russians. Boy, they did some seemingly really incredible experiments that were captured on video some time ago, and I'm sure that in your quest you've looked at those. And I wonder what you concluded.
 
 [00:47:31] Dean Radin:  
-Yes, I've looked at those, and the keyword you mentioned is seeming. I would say that it's very, very difficult to know based on the videos, even videos that haven't been made public, as to whether or not what we're seeing is real or perhaps disinformation.
+Yes, I've looked at those, and the key word that you mentioned is seeming. I would say that it's very, very difficult to know based on the videos, even videos that haven't been made public, as to whether or not what we're seeing is real or perhaps disinformation.
 
 [00:47:49] Art Bell:  
 Have you- are you privy to videos that are not public?
@@ -754,7 +754,7 @@ And some of them probably will.
 So, nothing wrong with that attitude about it as you enter into it.
 
 [01:01:25] Dean Radin:  
-Well, from a classical yoga perspective, you're told to not put a lot of attention on the siddhis, because you'll be seduced by the power, and if and by the way you actually don't need to reach samadhi in order to have these abilities. That some of them are going to spontaneously arise pretty quickly, but if you get just overjoyed with having occasional telepathy, you might stop doing your practice, and that's the warning in classical yoga that you're that's not the goal. The goal is to go way beyond that.
+Well, from a classical yoga perspective, you're told to not put a lot of attention on the siddhis, because you'll be seduced by the power, and if and by the way you actually don't need to reach samadhi in order to have these abilities. That some of them are going to spontaneously arise pretty quickly, but if you get just overjoyed with having occasional telepathy, you might stop doing your practice, and that's the warning in classical yoga that that's not the goal. The goal is to go way beyond that.
 
 [01:01:55] Art Bell:  
 Doctor Dean Radin is the chief scientist at the Institute of Noetic Sciences. He is my guest tonight, and boy, we are in the deep stuff here. No question about that.
@@ -1589,7 +1589,7 @@ So, Doctor Radin, when you were talking about these supernormal powers and psych
 That is so interesting, caller. I've got some of the very same memories. That is so weird. I actually sort of, kind of remember being able to levitate, Doctor Radin.
 
 [02:09:04] Dean Radin:  
-Oh, yeah. So my first inclination in such a thing is to assume that the story is real. How would we go about testing it? Well, it's possible, of course. I mean, we need to find cohorts of four-year-olds who have the ability, or at least claim to have the ability, and just start by taking videos. That's not so easy to do. However, doing studies with children, especially children who are sleeping and claiming special abilities, it is possible to do. But so far, I don't know anyone's actually done it.
+Oh, yeah. So my first inclination in such a thing is to assume that the story is real. How would we go about testing it? Well, it's possible, of course. I mean, we need to find cohorts of four-year-olds who have the ability, or at least claim to have the ability, and just start by taking videos. That's not so easy to do. However, doing studies with children, especially children who are sleeping and claiming special abilities, it is possible to do. But so far, I don't know anyone who's actually done it.
 
 [02:09:41] Art Bell:  
 It's up to the moms out there. When you go in and little Johnny's four feet in the air.
