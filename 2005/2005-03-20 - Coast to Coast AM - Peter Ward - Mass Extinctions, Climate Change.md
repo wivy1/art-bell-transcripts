@@ -43,7 +43,7 @@ This is Brian in Bakersfield. Long time no talk. Good to hear you again. I just 
 [00:19:33] Art Bell:  
 Okay, take care. Well, you know it's all over the news. It's an emotional thing. It's all over the internet. So many people are getting emotional about it. I know. And I thought very hard about it, and I thought, why, why isn't it easier just to err on the side of life again? No signed document. She didn't leave word. You know, unless you are willing to take the word of her husband, and I'm only willing to take when it comes down to life. A question of life and death. Then I'm only willing to take the word of the person who's in that situation, whether it was a signed document that was prepared before their very difficult situation or not, I want that document. If I don't have that document, then you really don't-you can't know for sure without question, beyond any shadow of a doubt. Kind of like in a courtroom, right? There is some shadow of a doubt here, and when there's shadow of a doubt, then you err on the side of life, because you never know. Somebody could wake up-they do it all the time-from comas. No, the doctors will say it's a vegetative state. Well, every now and then, the doctors are wrong. It happens. Sure, you have only six months to live. A lot of people, eighteen and twenty years later, are around, you know, tell everybody that's what the doctors told them. Somehow they're still around, so it's not like they know everything. That's the question. You err on the side of life. That's simple. From the high desert in the middle of the night, which is where we do business. This is Coast to Coast AM. I'm Art Bell.
 
-[00:22:55] Ross Mitchell:  
+[00:22:55] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:36] Art Bell:  
@@ -574,7 +574,7 @@ Help us to find.
 [00:44:56] Unknown Speaker 4:  
 Life, life as you saw. Take this place on this trip. Just call me. Park. Take a.
 
-[00:45:06] Ross Mitchell:  
+[00:45:06] Ross Mitchell (recording):  
 Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:48] Art Bell:  
@@ -958,7 +958,7 @@ Lot of those heartaches. I
 [01:06:45] Unknown Speaker 6:  
 Got a lot of those tear
 
-[01:06:56] Ross Mitchell:  
+[01:06:56] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:07:37] Art Bell:  
@@ -1234,10 +1234,10 @@ Well, we did get through that. You know, there was no no Russian Holocaust.
 [01:26:39] Art Bell:  
 All right, hold on. I'm going to play a love song right in the middle of all of this. A simple love song from the High Desert in the middle of the night. I'm Art Bell. My guest is a scientist, Peter Ward, and the words well, the words are kind of dire.
 
-[01:27:03] Ross Mitchell:  
+[01:27:03] Ross Mitchell (recording):  
 Get it in writing with the After Dark newsletter. Subscribe by calling 1-888-727-5505.
 
-[01:28:29] Ross Mitchell:  
+[01:28:29] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:29:15] Art Bell:  
@@ -1501,7 +1501,7 @@ It's far more related, I think, to just really crappy. Well, you know what we di
 [01:48:01] Art Bell:  
 Well, I just certainly learned something. I seem to recall in the Dust Bowl the people wishing, praying, dancing for rain, as though there had not been rain in a very great amount of time. I mean, it's certainly portrayed in the media as a climate event of some sort that there just was no rain. Peter, hold it right there. I mean, I'm learning something this night. How about the rest of you? Did you know that the Great Dust Bowl event was not a climate thing? I certainly didn't. I always thought that was exactly what it was-not poor mom and pop farming. This is the first time I've ever heard anything like that. But then again, that's what this program is for-learning things you didn't know. Peter Ward is my guest. I'm Art Bell. Oh yeah.
 
-[01:50:28] Ross Mitchell:  
+[01:50:28] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903.
 
 [01:51:20] Art Bell:  
@@ -1921,7 +1921,7 @@ It'll all miss you, so that's what you want to do.
 [02:10:31] Art Bell:  
 All right, stay right there, Peter. Yes, we are going to go to the phones when we get back with Peter Ward. Sometimes it's such a joy picking bumper music from the high desert. I'm Art Bell. This is Coast to Coast AM.
 
-[02:12:40] Ross Mitchell:  
+[02:12:40] Ross Mitchell (recording):  
 Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:13:21] Art Bell:  
@@ -2260,7 +2260,7 @@ Well,
 [02:32:49] Art Bell:  
 That was by request, and as much as I could get in there, I've been begged to do that. I always play little pieces. There, you've got it.
 
-[02:34:37] Ross Mitchell:  
+[02:34:37] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:35:18] Art Bell:  
