@@ -447,7 +447,7 @@ Definitely, definitely.
 So how you got from there to here is what we'll look at next. Hold on, stay right there. We'll be right back.
 
 [00:30:12] Art Bell:  
-Oh, I've always wanted to fly. This kind of flying, suspended, floating, moving, flying. I, of course, I tried it in Alaska with a hang glider because I thought that'd be closest thing to it. I broke my arm, compound fracture, very disappointing. The actual flight time was in the seconds. The crashing time was- Anyway, you get the idea. So since then, I've wanted to try it, and someone told me that if I would just get on an ultralight with a- with an engine, it would be all right. I've been thinking about that real hard. There's a vice president of Intel Corporation, who's a good friend of mine, and he wants to take me up, up and away. And I've been thinking real hard about it. My wife keeps saying no. My boss keeps saying no. And I keep thinking yes. So we'll see. Maybe one of these days, that's exactly what I'm going to do. If not, then there is Dr. Albert Taylor's way. And it seems like they're going to bring back The Outer Limits. 22 brand-new episodes of The Outer Limits is going to be on the Sci-Fi Channel, and they wanted to come on the program. So, you bet. Ah, The Outer Limits. What a great show that was. So, at some point, we will have the people from Outer Limits on. Didn't know that was coming back, did you? Yeah. So anyway, that's how I feel about this flying. God, I would love to fly. And that's what it is. It is. Tell me, it is like that, Albert?
+Oh, I've always wanted to fly. This kind of flying. Suspended, floating, moving, flying. I, of course, I tried it in Alaska with a hang glider because I thought that'd be closest thing to it. I broke my arm, compound fracture, very disappointing. The actual flight time was in the seconds. The crashing time was- Anyway, you get the idea. So since then, I've wanted to try it, and someone told me that if I would just get on an ultralight with a- with an engine, it would be all right. I've been thinking about that real hard. There's a vice president of Intel Corporation, who's a good friend of mine, and he wants to take me up, up and away. And I've been thinking real hard about it. My wife keeps saying no. My boss keeps saying no. And I keep thinking yes. So we'll see. Maybe one of these days, that's exactly what I'm going to do. If not, then there is Dr. Albert Taylor's way. And it seems like they're going to bring back The Outer Limits. 22 brand-new episodes of The Outer Limits is going to be on the Sci-Fi Channel, and they wanted to come on the program. So, you bet. Ah, The Outer Limits. What a great show that was. So, at some point, we will have the people from Outer Limits on. Didn't know that was coming back, did you? Yeah. So anyway, that's how I feel about this. Flying. God, I would love to fly. And that's what it is. It is. Tell me it is like that, Albert.
 
 [00:32:09] Albert Taylor:  
 Well, I'd say it's even better than that because you don't have to worry about-
@@ -459,13 +459,13 @@ Crashing.
 Even breaking an arm.
 
 [00:32:16] Art Bell:  
-Yeah, very good point. How did you get your doc? What is your doctorate in?
+Yeah, very good point. How did you get your doc- What is your doctorate in?
 
 [00:32:21] Albert Taylor:  
-It's in psych my I went to Trinity University and my doctorate is in psychology, but my master's is in aeronautical engineering.
+It's in psych- my- I went to Trinity University, and my doctorate is in psychology, but my master's is in aeronautical engineering.
 
 [00:32:32] Art Bell:  
-Huh. All right. Well, then you're well equipped, I guess, to speak on both subjects. You're right. You wouldn't crash. That's the way to fly, and not.
+Huh. All right. Well, then you're well equipped, I guess, to speak on both subjects. You're right. You wouldn't crash. That's the way to fly, and not-
 
 [00:32:41] Albert Taylor:  
 Well, I tell you, I broke my arm eight months ago, and I thought I was I got the young fever or whatever you call it, and I bought one of these motorized Go-Ped things, and I ended up getting dumped into the street and broke my arm. So.
@@ -894,7 +894,7 @@ Because I thought it was a dream.
 Oh. Okay.
 
 [00:59:48] Caller 3 (Brenna):  
-And it just kept getting weirder and weirder, and I saw myself, and just that fast, I was. I thought I was sitting on the side of my bed. I thought, okay, this is really weird, and I'll just wake up now, and that happened five times. It just kept happening, and I thought I was awake, and I wasn't.
+And it just kept getting weirder and weirder, and I saw myself, and just that fast, I was- I thought I was sitting on the side of my bed. I thought, "Okay, this is really weird, and I'll just wake up now." And that happened five times. It just kept happening, and I thought I was awake, and I wasn't.
 
 [01:00:09] Albert Taylor:  
 So now that it's happened five times, what do you think of it?
@@ -906,7 +906,7 @@ It was- it scared the hell out of me to do that.
 Does it still scare you?
 
 [01:00:18] Caller 3 (Brenna):  
-No, it hasn't happened since then. I finally, when I finally really did wake up, I went and turned on every light in the house and splashed water in my face.
+No, it hasn't happened since then. I finally- when I finally really did wake up, I went and turned on every light in the house and splashed water in my face.
 
 [01:00:24] Albert Taylor:  
 And you sound like me. Oh yeah, I went running through my house, turning on all the lights too.
