@@ -325,10 +325,16 @@ John, do you believe the Antichrist lives now?
 The Antichrist is, I see it is, is that which chooses not to grow, and I see the Messiah as the collective consciousness, the will to become human beings. I don't see it as personifications. I think that's where a lot of people may miss what's coming because. Jesus, who even quoted verbatim some of Buddha's ideas like doing to others what you haven't done to you, comes. It was totally not in the mainstream's agenda. And now what we have is people, collectively in the mainstream, expecting a Jesus Christ from two thousand years ago to basically come again. And as all too predictable, the vast majority of people will miss the actual event because of their prejudice.
 
 [00:47:00] Art Bell:  
-East of the Rockies, you're on the air with John Hogue. Good evening. Good evening. Where are you, sir?
+East of the Rockies, you're on the air with John Hogue. Good evening.
+
+[00:47:03] Caller 2 (Steve):  
+Good evening.
+
+[00:47:04] Art Bell:  
+Where are you, sir?
 
 [00:47:05] Caller 2 (Steve):  
-I'm in Ohio.
+I'm Steve in Ohio.
 
 [00:47:06] Art Bell:  
 All right, Steve, go ahead.
