@@ -10,7 +10,7 @@ From the high desert and the great American Southwest, adjacent to the infamous 
 [00:23:13] Art Bell:  
 Now everybody listen very closely because the numbers on the weekend are a little different. Here they are.
 
-[00:23:20] Ross Mitchell:  
+[00:23:20] Ross Mitchell (recording):  
 To talk with Art Bell, call the wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:24:01] Art Bell:  
@@ -425,7 +425,7 @@ All right, in fact, you can't be right now because this hour has ended, my dear.
 [00:43:32] Unknown Speaker 1:  
 I've
 
-[00:44:22] Ross Mitchell:  
+[00:44:22] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wild Card Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:03] Art Bell:  
@@ -740,7 +740,7 @@ Well, okay, I asked when I was at NASA. I asked, you know,
 [01:04:15] Art Bell:  
 No, no, wait, wait. I'll tell you what. Hold on. That's a good one. That's a good hook. We'll just leave them all right there. We're at the bottom of the hour. My guest is Tess Doctor Tess Gerritsen. She's with us from Maine, and she's written a book that I just I'm in love with it. It's called Gravity. Go to `Amazon.com` or wherever, find Gravity and buy it.
 
-[01:06:14] Ross Mitchell:  
+[01:06:14] Ross Mitchell (recording):  
 Wanna take a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:06:57] Art Bell:  
@@ -1062,7 +1062,7 @@ I think just considerations of osteoporosis.
 [01:26:08] Art Bell:  
 All right. On that note, hold tight. Dr. Tess Gerritsen is my guest. She wrote a book called Gravity. That if you don't go out right now and buy and read and enjoy, you're gonna love it. If you're a techie medical thriller type person, this will knock you right over. It's called Gravity. I'm Art Bell.
 
-[01:27:32] Ross Mitchell:  
+[01:27:32] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:28:14] Art Bell:  
@@ -1424,7 +1424,7 @@ Well, well, sure. Doctor, hold on. We'll be right back. Doctor Tess Gerritsen is
 [01:49:28] Unknown Speaker 2:  
 Let
 
-[01:49:32] Ross Mitchell:  
+[01:49:32] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wild Card Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:50:14] Art Bell:  
@@ -1815,7 +1815,7 @@ That's evolution.
 [02:09:18] Art Bell:  
 All right, stay right there, doctor. That's the kind of evolution that could devolve the human population. That's what we were just talking about. Tess Gerritsen, Doctor Tess Gerritsen is my guest. I'm Art Bell from the High Desert in the middle of the night where we do our work.
 
-[02:11:27] Ross Mitchell:  
+[02:11:27] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903, from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:12:08] Art Bell:  
@@ -2211,7 +2211,7 @@ And definitely not the brains.
 [02:31:06] Art Bell:  
 Oh right. Okay, doctor, hold tight. Definitely not the brains. No problem here. Never ever, I guarantee, will you hear me say, "Hey, pass the brains, please." Not a chance. From the high desert, in the middle of the night, we're with Dr. Tess Gerritsen. My favorite book that she's written is Gravity, but it's not the only one. We'll tell you about the others.
 
-[02:32:52] Ross Mitchell:  
+[02:32:52] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll-free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the Internet, this is Coast to Coast AM with Art Bell.
 
 [02:33:33] Art Bell:  
