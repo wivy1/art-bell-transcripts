@@ -129,7 +129,7 @@ We have since hence continued to do surveillance on number two as of today, or n
 I'm sure that would be true. Yes.
 
 [00:14:32] Mike:  
-I I'd like to correct a couple little things you you mentioned in in your your your brief little summary here at the beginning.
+I I'd like to correct a couple little things you you mentioned in in your brief little summary here at the beginning.
 
 [00:14:38] Art Bell:  
 Okay.
@@ -1066,7 +1066,7 @@ Mike, as Art has stated a couple nights ago, the national media could cover itse
 All right. Well, yeah. Let me rephrase what he said, Mike. In the beginning, right after the blast, oh my God! There were reports everywhere. CNN would say such and such a television station is reporting the following, and even I can understand. For example, NBC, CBS, NBC, CNN - they might all not, you know, be able to get the people out in the field to do and cover the investigative work that you've done and verify it all and get it on the air themselves. But that certainly has never stopped anybody from reporting what another major network affiliate radio or television station has just reported. And it is odd to me and everybody else that this has been so quiet.
 
 [01:16:24] Mike:  
-I just like we were talking earlier, Art. I the ones that I'm aware of, there's at least nine there that that that have showed interest, and by my being in the news station on a daily basis, I've there's calls coming in continually all day long, whether you know whether these people are wanting to source information and wanting to the station to to divulge, you know who they are and want to do their own investigation. The sources won't be revealed.
+I just like we were talking earlier, Art. I the ones that I'm aware of, there's at least nine there that have showed interest, and by my being in the news station on a daily basis, I've there's calls coming in continually all day long, whether you know whether these people are wanting to source information and wanting to the station to to divulge, you know who they are and want to do their own investigation. The sources won't be revealed.
 
 [01:16:50] Art Bell:  
 Okay, look, let's-
@@ -1224,7 +1224,7 @@ Sure, and if he's not guilty, why flee? And you know who knows? You know who who
 Do you think that the FBI's, in fact, telling you to go ahead and broadcast? I mean, Channel Four to go ahead and broadcast might have been, from their point of view, a good idea because John Doe No. 2 suspect, if he did see the broadcast, would probably pack his bags and begin heading for parts unknown.
 
 [01:26:03] Mike:  
-You know, we're we're assuming this man has a television set. I mean, you you you kind of have to know a little bit more of the the investigation.
+You know, we're we're assuming this man has a television set. I mean, you kind of have to know a little bit more of the the investigation.
 
 [01:26:10] Art Bell:  
 If if not, maybe he's got a radio, huh?
@@ -1316,7 +1316,7 @@ And they said-
 [01:38:26] Mike:  
 They said, "Do it." They said they had no objections to them airing the show or airing any of the pieces. Before each piece is put on the air. The FBI is contacted and let know you know what is going to be put and you know give them a chance to say, "Hey, don't put that on the air. It might screw up an investigation," or "You guys are completely on you know on the wrong track."
 
-And, and one thing you have to realize here are your your your your listeners have to realize is the news station that's doing this. You know the ratings, Nielsen ratings, just came in. They swept it in Oklahoma City. They're number one in every category at every time, so you're you're dealing with the highest credibility as far as media in town, and they have that reputation. They they they they are not going to put something that is not you know dead solid that they don't feel and back 100 percent.
+And, and one thing you have to realize here are your your your your listeners have to realize is the news station that's doing this. You know the ratings, Nielsen ratings, just came in. They swept it in Oklahoma City. They're number one in every category at every time, so you're you're dealing with the highest credibility as far as media in town, and they have that reputation. They are not going to put something that is not you know dead solid that they don't feel and back 100 percent.
 
 [01:39:16] Art Bell:  
 Okay then, Mike. Again, and we've got to retrench this one too. Having said what you just said about their credibility, it brings back the question. My God, this is the NBC affiliate radio station in the very city where the bombing occurred, breaking a story saying, "Look, there's here. We think we have John Doe No. 2. We think there's an international connection. We think that he fought in the war against America. We think all of this," and, and not one major network - NBC, CBS, and so forth - has yet picked it up. Or now you've got a list of those who have now picked up the story, and it's beginning to grow. Read that list again. Who's picked it up now?
@@ -1473,7 +1473,7 @@ You know, it's-it's all I hear is coincidence. I mean, our investigation - the d
 But you don't know.
 
 [01:47:17] Mike:  
-We don't know. We we we have nothing in our investigation that you know. There's nothing. There's as far as we're concerned, so far the guy we have under surveillance, we've found absolutely no tie to any Waco.
+We don't know. We have nothing in our investigation that you know. There's nothing. There's as far as we're concerned, so far the guy we have under surveillance, we've found absolutely no tie to any Waco.
 
 [01:47:27] Art Bell:  
 To a date, yeah. So there you are, man.
