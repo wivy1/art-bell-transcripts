@@ -7,21 +7,21 @@
 [00:00:01] Art Bell:  
 From the Southeast Asian capital city of the Philippines, 7,107 islands in total. Manila. I'm Art Bell, and howdy do. This is Coast to Coast AM, whatever time zone you happen to be listening in. All 24 of them, and I think it is confirmed now. There are actually 24. It's kind of varied around a little bit. I'm more than honored to be escorting you through the balance of the weekend. It's going to be a very interesting night. It's an Ed Dames kind of night. People out there absolutely love to love and love to hate Ed Dames. It's kind of an odd mixture of emotions that everybody has about Ed Dames. You know, they call him Doctor Doom, and there's a good reason for that because he predicts a lot of doom-like things, doomish things. I suppose you could say that's really not a word, is it? Doomish. It ought to be though.
 
-Listen, the webcam photograph up there tonight is one of myself and Airyn, and that is Abydos, and we caught Abydos at a pretty good moment. So that's pretty neat webcam photograph. You might want to take a look. `CoastToCoastAM.com`, of course. And listen, I don't just put things up to put them up. When I put something up that I think is interesting, it really is interesting. And there was a gentleman who went to visit the Vatican. And while he was at the Vatican, he had a you know a camera rolling, a webcam, not webcam, but a video cam rolling. And there's no question about the fact that he caught a ghost in the Vatican. He caught a ghost in the Vatican. If it's not a ghost, I have no idea what it is, but it certainly looks good to me. I have not over the years posted a lot of these, but when I post them, they're pretty good. I want you to take a look at this, and I would like your analysis of what you think about this video. It's a Vatican City ghost, and it is right now on `CoastToCoastAM.com`. I looked at it earlier in the week, and I went, " Oh my God, this really does look like a ghost." So you let me know what you think.
+Listen, the webcam photograph up there tonight is one of myself and Airyn, and that is Abydos, and we caught Abydos at a pretty good moment. So that's pretty neat webcam photograph. You might want to take a look. `coasttocoastam.com`, of course. And listen, I don't just put things up to put them up. When I put something up that I think is interesting, it really is interesting. And there was a gentleman who went to visit the Vatican. And while he was at the Vatican, he had a you know a camera rolling, a webcam, not webcam, but a video cam rolling. And there's no question about the fact that he caught a ghost in the Vatican. He caught a ghost in the Vatican. If it's not a ghost, I have no idea what it is, but it certainly looks good to me. I have not over the years posted a lot of these, but when I post them, they're pretty good. I want you to take a look at this, and I would like your analysis of what you think about this video. It's a Vatican City ghost, and it is right now on `coasttocoastam.com`. I looked at it earlier in the week, and I went, "Oh my God, this really does look like a ghost." So you let me know what you think.
 
 Now, yesterday, I read an essay on the war on terrorism, which got a hell of a lot of response. Boy, did it get a lot of response! I am told that Major General Dr. Vernon Chong is indeed a real person. The essay was not written by him. It was something he apparently came across, then forwarded to an acquaintance via email, thereby attaching his name to it. And you know the internet inadvertently causing other recipients to erroneously assume he was its author. Who was, we don't know. Some attorney we think, and something called "A Letter to My Sons". So we're not sure, but it doesn't matter. It was the sentiment, the words, and the meaning that counted. So whoever did it, I agree.
 
 Looking a little bit around the world right now, in Baghdad, authorities on Sunday announced the capture of Al Qaeda's number two leader there, accusing him of brutal, merciless terror operations, including the bombing of a Shiite shrine. That one touched off the sectarian bloodletting, pushing Iraq toward civil war. Iraq's national security adviser said this Abu Humam, perhaps or Abu Rana as he's known, was arrested a few days ago as he hid in a residential building southwest of Baquba. Iran, well, it looks like Iran is not making much progress. The UN chief got little satisfaction Sunday as the close of his trip to Tehran, snubbed by Iran's leader over international demands to stop enriching uranium and ignored the warnings, not to incite hatred by questioning the Holocaust. Crouched alone in the silence of a locker room, a pro tennis player no more, a red-eyed Andre Agassi twisted his torso in an attempt to conquer the seemingly mundane task of simply pulling a white T-shirt over his head. Never more than at that moment did Agassi seem so vulnerable, looking far older than his 36 years, wrestling not simply with his bad back, but also with two overwhelming and conflicting emotions. I know how you feel, Andre. I also have a bad back, and it continues to be bad. For those who have asked, it kind of comes and goes, and I take Celebrex for my back, and it helps. But I still have really bad, bad days. A candle in an apartment without electricity. Boy, those candles do in a lot of people. Believed to be the cause of the city's deadliest and most heartbreaking fires in years, now in Chicago, a blaze there Sunday that killed six children, ages three to fourteen, some of whom screamed, " We're burning!" As neighbors watched helplessly, the mother of most of the victims and three siblings, were injured. That is kind of a look at the bleak world, such as it usually is. It's pretty bleak, folks. In a moment, we'll look at some of the rest of the news out there.
 
-A man, you know, I'm very skeptical about these kind of claims, and I've been skeptical about them for years. But this one seems to have legs, traction, as it were. So I'm going to read it to you, and I think there may be something to it. Wouldn't it be a miracle? A man who claims to have developed a free energy technology, which could power everything from mobile phones to cars-that's right, automobiles-has received more than 400 applications from scientists testing. I'm sure you've heard about this. Fox ran a big story on it. Sean McCarthy says that nobody was more skeptical than he when Steorn, his small tech firm in Dublin, hit upon a way of generating clean, free, constant energy from the interaction of magnetic fields. Fascinating. I knew it would come that way. It wasn't so much a eureka moment as a get back in there and check your instruments, moment. Although in far more colorful language, said McCarthy. I'm sure. But when he attempted to share his findings, he says scientists either put the phone down on him or refused to endorse him publicly in case they well might damage their academic reputation. So last week he took out a full-page advert in the Economist magazine, challenging the scientific community to examine his technology. McCarthy now says it provides five times the amount of energy a mobile phone battery will generate for the same size, and does not have to be recharged. Within 36 hours of the advert appearing, he had been contacted by 420 scientists in Europe, America, and Australia, and a further 4,606 people had registered to receive the results. So, do we have free energy? Well, we don't know yet, and I guess we'll know soon. But this one does sound promising. And usually I skip over these, but this one really did catch my attention.
+A man, you know, I'm very skeptical about these kind of claims, and I've been skeptical about them for years. But this one seems to have legs, traction, as it were. So I'm going to read it to you, and I think there may be something to it. Wouldn't it be a miracle? A man who claims to have developed a free energy technology, which could power everything from mobile phones to cars - that's right, automobiles - has received more than 400 applications from scientists testing. I'm sure you've heard about this. Fox ran a big story on it. Sean McCarthy says that nobody was more skeptical than he when Steorn, his small tech firm in Dublin, hit upon a way of generating clean, free, constant energy from the interaction of magnetic fields. Fascinating. I knew it would come that way. It wasn't so much a eureka moment as a get back in there and check your instruments, moment. Although in far more colorful language, said McCarthy. I'm sure. But when he attempted to share his findings, he says scientists either put the phone down on him or refused to endorse him publicly in case they well might damage their academic reputation. So last week he took out a full-page advert in the Economist magazine, challenging the scientific community to examine his technology. McCarthy now says it provides five times the amount of energy a mobile phone battery will generate for the same size, and does not have to be recharged. Within 36 hours of the advert appearing, he had been contacted by 420 scientists in Europe, America, and Australia, and a further 4,606 people had registered to receive the results. So, do we have free energy? Well, we don't know yet, and I guess we'll know soon. But this one does sound promising. And usually I skip over these, but this one really did catch my attention.
 
 There are three major storms now active around the planet, more developing quickly. Tropical Storm Ernesto, of course, causing flooding along the U.S. Eastern Seaboard. Hurricane John struck Baja California, put a lot of people out of their homes, and a lot of people inconvenienced by not being able to get out of Baja. Super Typhoon Ioke, that's the one out this way, has completely inundated Wake Island with 40 foot waves. After the entire population of 200 U.S. Air Force personnel were evacuated, Wake Island has a maximum elevation of 18 feet. So think about it for a moment: 40 foot waves. The island is only 18 feet high. Ioke is the strongest Central Pacific typhoon in 12 years. It was the first time Wake has been evacuated in 30 years. Oceanic hotspots like the East Central Pacific, Caribbean, and most particularly Gulf of Mexico, continue to be areas where storms can become dangerous very quickly. The storm had winds reportedly of up to 100. Well, actually, more than 155 miles an hour. My God, that's a big storm. It thankfully is not headed toward me out in the Philippines, but rather appears headed northwest toward Japan. How big and how dangerous it will be when it gets to Japan remains to be seen. But we've had our rainy season, and I hope we've seen the last of our typhoon season here in the Philippines. We had typhoon after typhoon after typhoon go through. It was pretty rainy for a long, long time here.
 
-Scientists fear that global warming will bring climatic turbulence with changes coming in. Get this: big jumps rather than gradually. This is by Fred Pearce of the Guardian newspaper in Great Britain. Richard Alley's eyes glint as we sit in his office in the University of Pennsylvania, discussing how fast global warming could cause sea levels to rise. Scientist sums up his state of knowledge: " We, you know, we used to think it would take ten thousand years for melting at the surface of an ice sheet to penetrate down to the bottom. Now we know it doesn't take ten thousand years. It takes ten seconds. How can that be?" Well, the article fortunately continues. That quote highlights most vividly why scientists are getting very panicky now about the sheer speed and violence with which climate change could take hold. They're realizing that their old ideas about gradual change-that would be the smooth lines on graphs showing warming and sea level rise and gradually shifting weather patterns-simply don't represent how the world's climate system works anymore. Dozens of scientists told me the same thing while I was researching my book, The Last Generation: climate change does not happen gradually. In the past, it did not, nor will it in the future. Now, what they're finding is that scientists forgot about crevasses. What is actually happening is that ice is melting at the surface, then forming lakes that drain down into the crevasses. In about ten seconds, the water is at the base of the ice sheet, where it lubricates the joint between the ice and the rock, then the whole ice sheet begins to float downhill toward the ocean. "These flows completely change our understanding of the dynamics of the ice sheet destruction," said Alley. Even five years ago, we didn't know about this. Well, this summer, lakes several kilometers across formed on the Greenland ice sheet, then suddenly drained away to the bottom. Scientists measured how, within hours of the lakes forming, the vast ice sheets physically rose up as if floating on water, and slid into the ocean. That is why Greenland glaciers are growing fast, and there are more icebergs breaking off into the Atlantic Ocean. That is why average sea level rise has increased from two millimeters a year in the early 1990s to more than three millimeters a year now. Soon it could be a great deal more. Jim Hansen of NASA, that's the top guy on climate at NASA. George Bush's top climate modeller predicts that the sea level rise will be ten times faster within a few years as Greenland destabilizes. Building an ice sheet takes a long time, but destroying it can be explosively rapid, he said.
+Scientists fear that global warming will bring climatic turbulence with changes coming in. Get this: big jumps rather than gradually. This is by Fred Pearce of the Guardian newspaper in Great Britain. Richard Alley's eyes glint as we sit in his office in the University of Pennsylvania, discussing how fast global warming could cause sea levels to rise. Scientist sums up his state of knowledge: "We, you know, we used to think it would take 10,000 years for melting at the surface of an ice sheet to penetrate down to the bottom. Now we know it doesn't take 10,000 years. It takes ten seconds. How can that be?" Well, the article fortunately continues. That quote highlights most vividly why scientists are getting very panicky now about the sheer speed and violence with which climate change could take hold. They're realizing that their old ideas about gradual change - that would be the smooth lines on graphs showing warming and sea level rise and gradually shifting weather patterns - simply don't represent how the world's climate system works anymore. Dozens of scientists told me the same thing while I was researching my book, The Last Generation: climate change does not happen gradually. In the past, it did not, nor will it in the future. Now, what they're finding is that scientists forgot about crevasses. What is actually happening is that ice is melting at the surface, then forming lakes that drain down into the crevasses. In about ten seconds, the water is at the base of the ice sheet, where it lubricates the joint between the ice and the rock, then the whole ice sheet begins to float downhill toward the ocean. "These flows completely change our understanding of the dynamics of the ice sheet destruction," said Alley. Even five years ago, we didn't know about this. Well, this summer, lakes several kilometers across formed on the Greenland ice sheet, then suddenly drained away to the bottom. Scientists measured how, within hours of the lakes forming, the vast ice sheets physically rose up as if floating on water, and slid into the ocean. That is why Greenland glaciers are growing fast, and there are more icebergs breaking off into the Atlantic Ocean. That is why average sea level rise has increased from two millimeters a year in the early 1990s to more than three millimeters a year now. Soon it could be a great deal more. Jim Hansen of NASA, that's the top guy on climate at NASA. George Bush's top climate modeller predicts that the sea level rise will be ten times faster within a few years as Greenland destabilizes. Building an ice sheet takes a long time, but destroying it can be explosively rapid, he said.
 
-Then there's this area off the central part of the Oregon coast, which is becoming a bigger and bigger crab and fish graveyard. It was first discovered back in 2002, but according to the Christian Science Monitor, researchers at Oregon State University have taken a close look at this coastal dead zone, and things are getting a lot worse. A few weeks ago, the researchers measured the level of dissolved oxygen in this part of the ocean. What did they find? Levels were 10 to 30 times lower than normal, down to 0.5 millimeters per liter-a characteristic of hypoxia. That's a lack of oxygen. Because they have no explanation about this phenomenon, they're still envisioning a total absence of oxygen. Here is the somewhat dramatic introduction of the CSM article: Half dozen scientists huddled in a cramped lab aboard the research vessel Akra, bracing themselves against rolling swells, as they stare at a pair of TV monitors. Images of an aquatic graveyard slide slowly across the screens. Some one hundred and fifty feet below, a robotic submarine, looking something more like a portable generator with thrusters than a submarine, motors just above the bottom, capturing macabre images of Oregon's newly minted and poorly understood dead zone. God, what a name, a dead zone. So they've got a photograph which I cannot relay to you here right now, but they describe it this way: the zone is a bottom-hugging layer of water with oxygen levels so low that cannot support a variety of marine life that typically lives in these nearshore coastal waters. The bottom is littered with dead crabs, worms, and starfish. This is scary stuff. These are areas of the ocean. It's not the only one either. Off the Oregon coast, there's others that are off the Louisiana coast and others around the world that we found. And nothing lives in these areas, folks. Nothing lives. Nothing. There's not enough oxygen to support any kind of life that we understand. So it is all dead. Now the ocean, it sustains our life. The ocean. Well, we probably originally came from the ocean ourselves. So, if the ocean dies, I've got this feeling that we're not long behind. We harvest a great deal from the ocean. It does a whole lot for us. I'm not a scientist. I can't tell you everything it does, but I have a distinct feeling that if the oceans of the world were to begin to die, we would too.
+Then there's this area off the central part of the Oregon coast, which is becoming a bigger and bigger crab and fish graveyard. It was first discovered back in 2002, but according to the Christian Science Monitor, researchers at Oregon State University have taken a close look at this coastal dead zone, and things are getting a lot worse. A few weeks ago, the researchers measured the level of dissolved oxygen in this part of the ocean. What did they find? Levels were 10 to 30 times lower than normal, down to 0.5 millimeters per liter - a characteristic of hypoxia. That's a lack of oxygen. Because they have no explanation about this phenomenon, they're still envisioning a total absence of oxygen. Here is the somewhat dramatic introduction of the CSM article: Half dozen scientists huddled in a cramped lab aboard the research vessel Akra, bracing themselves against rolling swells, as they stare at a pair of TV monitors. Images of an aquatic graveyard slide slowly across the screens. Some 150 feet below, a robotic submarine, looking something more like a portable generator with thrusters than a submarine, motors just above the bottom, capturing macabre images of Oregon's newly minted and poorly understood dead zone. God, what a name, a dead zone. So they've got a photograph which I cannot relay to you here right now, but they describe it this way: the zone is a bottom-hugging layer of water with oxygen levels so low that cannot support a variety of marine life that typically lives in these nearshore coastal waters. The bottom is littered with dead crabs, worms, and starfish. This is scary stuff. These are areas of the ocean. It's not the only one either. Off the Oregon coast, there's others that are off the Louisiana coast and others around the world that we found. And nothing lives in these areas, folks. Nothing lives. Nothing. There's not enough oxygen to support any kind of life that we understand. So it is all dead. Now the ocean, it sustains our life. The ocean. Well, we probably originally came from the ocean ourselves. So, if the ocean dies, I've got this feeling that we're not long behind. We harvest a great deal from the ocean. It does a whole lot for us. I'm not a scientist. I can't tell you everything it does, but I have a distinct feeling that if the oceans of the world were to begin to die, we would too.
 
-Here's an interesting article. You all may recall the guest I've had many times about the God part of the brain. This article says the human brain indeed does not contain a single God spot responsible for mystical and religious experiences. Instead, the sense of union with God or something greater than the self, often described by those who have undergone such experiences, involves the recruitment and activation of a variety of brain regions normally implicated in different functions, such as self-consciousness, emotion, and body representation. The finding, detailed in the current issue of Neuroscience Letters, contradicts previous suggestions by other researchers that there might indeed be a specific region in our brains designed for communication with God. What it means? "The main goal of the study was to identify the neural correlates of a mystical experience," said study leader Mario Beauregard of the University of Montreal in Canada. " This does not diminish the meaning and value of any such experience, and neither does it confirm nor disconfirm the existence of God." In the study, 15 cloistered Carmelite nuns, ranging in age from 23 to 64, had their brains scanned while asked to relive the most intense mystical experience they have ever had as members of that religious order. The nuns were asked... not asked to try and actually achieve a state of spiritual union with God during the experiment, because, as the nuns put it, "God cannot be summoned at will." Joy and love. Nevertheless, the researchers believe their method was justified because previous studies have shown that actors are asked to enter a particular state, activated the very same brain regions as people actually experiencing those emotions. As a control, the nuns were instructed to relive the most intense state of union with another human ever felt in their lives while in the Carmelite order. The study found that mystical experiences activate more than a dozen different areas of the brain all at once. One of the regions called the caudate nucleus has been implicated in positive emotions. Listen to this carefully now, such as happiness, romantic love, underline romantic love, and maternal love. The researchers speculate that activation of this brain region during mystical experiences is related to feelings of joy, and unconditional love, as the nuns described it. Isn't that interesting?
+Here's an interesting article. You all may recall the guest I've had many times about the God part of the brain. This article says the human brain indeed does not contain a single God spot responsible for mystical and religious experiences. Instead, the sense of union with God or something greater than the self, often described by those who have undergone such experiences, involves the recruitment and activation of a variety of brain regions normally implicated in different functions, such as self-consciousness, emotion, and body representation. The finding, detailed in the current issue of Neuroscience Letters, contradicts previous suggestions by other researchers that there might indeed be a specific region in our brains designed for communication with God. What it means? "The main goal of the study was to identify the neural correlates of a mystical experience," said study leader Mario Beauregard of the University of Montreal in Canada. "This does not diminish the meaning and value of any such experience, and neither does it confirm nor disconfirm the existence of God." In the study, 15 cloistered Carmelite nuns, ranging in age from 23 to 64, had their brains scanned while asked to relive the most intense mystical experience they have ever had as members of that religious order. The nuns were asked... not asked to try and actually achieve a state of spiritual union with God during the experiment, because, as the nuns put it, "God cannot be summoned at will." Joy and love. Nevertheless, the researchers believe their method was justified because previous studies have shown that actors are asked to enter a particular state, activated the very same brain regions as people actually experiencing those emotions. As a control, the nuns were instructed to relive the most intense state of union with another human ever felt in their lives while in the Carmelite order. The study found that mystical experiences activate more than a dozen different areas of the brain all at once. One of the regions called the caudate nucleus has been implicated in positive emotions. Listen to this carefully now, such as happiness, romantic love, underline romantic love, and maternal love. The researchers speculate that activation of this brain region during mystical experiences is related to feelings of joy, and unconditional love, as the nuns described it. Isn't that interesting?
 
 Bayer CropScience kept it a secret. What? That it's genetically modified, contaminated public food supplies. Its rice, that is to say, was contaminated. The government was only too happy to help. Last week, the U.S. Department of Agriculture announced that the U.S. commercial long grain rice supplies were are indeed contaminated with trace amounts of genetically engineered rice unapproved for human consumption. The genetically engineered rice, also known as LibertyLink LL601, its genetic code had been modified to provide resistance to herbicides and is illegal for marketing to humans because it has not undergone environmental and health impact reviews. And the Food and Drug Administration was field testing from 1998 to 2001 under permits granted by the USDA. But Bayer CropScience, the developer of the experimental rice, did not seek commercial approval for it. The contamination was only disclosed after Bayer notified the USDA itself. Currently, the government relies on self reporting. Self reporting from food companies to determine genetically engineered contamination, rather than a federal testing system. The USDA dismisses concerns that companies might not always self report or even be aware of their mistakes, which would lead to further undetected contamination or unapproved genetically engineered food, it appears a separate company. Now, listen carefully here. A separate company first detected the contamination in January of this year, and that Bayer may have known about the contamination since May. But the government was not notified until July 31st. It took another 18 days for the USDA to tell the public. Now, the Japanese almost immediately suspended any imports of rice from the United States. So it had fairly serious consequences. Japanese are not wild about importing rice from the United States anyway. They're very - what's right word? They're very sensitive about rice, it comprises about a third or so of their diet, as does the diet here in the Philippines. All right, we're going to take a break, and then we're going to do open lines for the next segment. Top of the hour, of course, Major Ed Dames. From Manila in the Philippines. I'm Art Bell.
 
@@ -97,7 +97,7 @@ Yeah, I'm very sorry.
 Yeah, she said it was July 18th or 19th that he passed away. Because I really enjoyed him and I was really trying to get a hold of him. Do you happen to know if there's anybody taking his place doing exorcisms?
 
 [00:25:33] Art Bell:  
-No, I'm not aware of it, and of course, and as you know, there have been others over the years that I've interviewed and that I've lost. And I, no, I don't know immediately that there's anybody taking his place at all. I don't know, in fact, who does exorcisms anymore at all. I think that it is being done, and I would very much like to be contacted if there is another Catholic priest out there that is currently doing exorcisms and would like, you know, I hesitate to use the word publicity, but would not mind being interviewed by like somebody like myself. I certainly would like to be contacted, and as a matter of fact, let me give out my contact information. I love hearing from all of you, and if there is another Catholic priest, or one of you knows of a Catholic priest, Malachi Martin was, of course, another example. And Father Martin and I were very, very, very close. Gosh, we were close. We talked in private moments about things that I still cannot talk to all of you about because I promised. You give a promise, you keep a promise. At any rate, if there's anybody out there of that genre that would like to would it would be willing to be interviewed, I don't know how many people like being interviewed. Some, I suppose, but who would be willing to be interviewed about exorcisms? There's a very great deal of interest in this in the audience, and so please contact me. I am Art Bell, A R T B E L L at `aol.com`, or `artbell@mindspring.com`. That would be A R T B E L L lowercase at mindspring m I n d s p r I n g dot com. That's `artbell@mindspring.com`. Wildcard line, you're on the air. Hi.
+No, I'm not aware of it, and of course, and as you know, there have been others over the years that I've interviewed and that I've lost. And I, no, I don't know immediately that there's anybody taking his place at all. I don't know, in fact, who does exorcisms anymore at all. I think that it is being done, and I would very much like to be contacted if there is another Catholic priest out there that is currently doing exorcisms and would like, you know, I hesitate to use the word publicity, but would not mind being interviewed by like somebody like myself. I certainly would like to be contacted, and as a matter of fact, let me give out my contact information. I love hearing from all of you, and if there is another Catholic priest, or one of you knows of a Catholic priest, Malachi Martin was, of course, another example. And Father Martin and I were very, very, very close. Gosh, we were close. We talked in private moments about things that I still cannot talk to all of you about because I promised. You give a promise, you keep a promise. At any rate, if there's anybody out there of that genre that would like to - would it - would be willing to be interviewed, I don't know how many people like being interviewed. Some, I suppose, but who would be willing to be interviewed about exorcisms? There's a very great deal of interest in this in the audience, and so please contact me. I am Art Bell, A-R-T-B-E-L-L at `aol.com`, or `artbell@mindspring.com`. That would be A-R-T-B-E-L-L lowercase at MindSpring, M-I-N-D-S-P-R-I-N-G dot com. That's `artbell@mindspring.com`. Wildcard line, you're on the air. Hi.
 
 [00:27:28] Caller 3 (Robert):  
 Hello, Art.
@@ -130,7 +130,7 @@ Well, we're just happy to have you back on the air.
 Oh, it's good to be here. Believe me.
 
 [00:28:28] Caller 3 (Robert):  
-Okay, I'd like to talk to you about time travels. I know this is one of the things that is always interests you, and I just want to put it from the perspective is that if we pick a point in time that we're leaving from, let's say now, and a point of time where we're going back to whatever time, where is this all in relationship to the expansion of the universe and where you know where everything is organized in space? Never mind time, because if I'm leaving Earth at this point in time and say going forward to a destination on Earth at a you know say a thousand years from now, just where is Earth a thousand years from now?
+Okay, I'd like to talk to you about time travels. I know this is one of the things that is always interests you, and I just want to put it from the perspective is that if we pick a point in time that we're leaving from, let's say now, and a point of time where we're going back to whatever time, where is this all in relationship to the expansion of the universe and where you know where everything is organized in space? Never mind time, because if I'm leaving Earth at this point in time and say going forward to a destination on Earth at a - you know, say, 1,000 years from now, just where is Earth 1,000 years from now?
 
 [00:29:07] Art Bell:  
 Well, hopefully, hopefully time space takes care of that problem. But I mean, you're absolutely right. Earth, of course, is in orbit about our sun, and beyond that, everything is moving. So, frankly, if you came back to the same spot, you might more than likely you would come back to empty space. Now, hopefully, time and space itself in that kind of movement would take care of it, and you would land on the Earth of you know, however many future or past years you had designated. Otherwise, you're trying to suck space.
@@ -148,7 +148,7 @@ Hi, Art. I've been listening to you since 1985 at KDWN.
 A long time.
 
 [00:31:04] Caller 4:  
-Yeah, that's a long time. Before you got into the wild stuff. My question is, when paleontologists talk about dinosaurs becoming birds, they talk about their bones becoming thinner and hollow, and they develop wings. If I flap my wings for a million years, I couldn't become a bird. Have you ever thought of having a paleontologist, maybe like Jack Horner, on the air to see if how they come about these wild fantasies.
+Yeah, that's a long time. Before you got into the wild stuff. My question is, when paleontologists talk about dinosaurs becoming birds, they talk about their bones becoming thinner and hollow, and they develop wings. If I flap my wings for a million years, I couldn't become a bird. Have you ever thought of having a paleontologist, maybe like Jack Horner, on the air to see if - how they come about these wild fantasies of the birds?
 
 [00:31:30] Art Bell:  
 All right, now wait a minute. Wait, hold on a second. I don't think they say dinosaurs became birds. I think they're saying that birds are the last surviving representation of dinosaurs. They don't. They don't say that dinosaurs, you know, suddenly became birds. But birds, birds are as old as dinosaurs. So they're sort of part of the dinosaur family, and they're still around.
@@ -166,10 +166,10 @@ Well, that's why I wondered if you thought about having Jack Horner or some othe
 Well, why don't you try?
 
 [00:32:25] Caller 4:  
-Yeah,
+Yeah, that'd be a good idea.
 
 [00:32:26] Art Bell:  
-Be a good idea. And if you do, I want pictures. No, all right, I'll take your suggestion to heart. Why not?
+And if you do, I want pictures. No, all right, I'll take your suggestion to heart. Why not?
 
 [00:32:32] Caller 4:  
 All right, I ask George, maybe get somebody on.
@@ -217,40 +217,34 @@ Fire away.
 Do you enjoy ice cream?
 
 [00:34:04] Art Bell:  
-I keep a constant supply of chocolate ice cream in the freezer. If that yes, every night, sir.
+I keep a constant supply of chocolate ice cream in the freezer. If that - yes, every night, sir.
 
 [00:34:15] Caller 5 (Jim):  
 Well, may I direct your attention to an ice cream product of the Philippines? I don't recall the brand, so I know there's no plugging involved, but it was made with cheddar cheese.
 
 [00:34:27] Art Bell:  
-Really.
-
-[00:34:28] Caller 5 (Jim):  
-And
-
-[00:34:30] Art Bell:  
-Don't know if that sounds good to me.
+Really? And I don't know if that sounds good to me.
 
 [00:34:32] Caller 5 (Jim):  
-Well, it worked. I never would have thought of it myself, but-
+Well, it worked. I never would have thought of it myself, but -
 
 [00:34:37] Art Bell:  
 Nor me.
 
 [00:34:40] Caller 5 (Jim):  
-No, I was with my lady friend who was a native of the Philippines, and you know she was pointing out these you know this stuff in an Asian store, and sure enough, ice cream made with cheddar cheese
+No, I was with my lady friend who was a native of the Philippines, and you know she was pointing out these you know this stuff in an Asian store, and sure enough, ice cream made with cheddar cheese.
 
 [00:34:53] Art Bell:  
 Doesn't sound appetizing to me.
 
 [00:34:57] Caller 5 (Jim):  
-Well,
+Well -
 
 [00:34:57] Art Bell:  
 I mean I can almost imagine. I mean if you imagine the smell of cheddar cheese and you project it into some ice cream, I don't know if that seems right.
 
 [00:35:05] Caller 5 (Jim):  
-No, I would have thought that it would be about as bad as taco sauce in ice cream, but it really really worked. I mean it's a rich dairy product. In a rich dairy product.
+No, I would have thought that it would be about as bad as taco sauce in ice cream, but it really, really worked. I mean it's a rich dairy product. In a rich dairy product.
 
 [00:35:19] Art Bell:  
 Uh huh. Yeah, I'm a gigantic fan of ice cream. And sitting watching television, watching a movie or something at night, inevitably I reach out and grab about a pint of ice cream and down it.
@@ -265,7 +259,7 @@ Have you tasted it?
 Yes.
 
 [00:35:47] Art Bell:  
-And
+And?
 
 [00:35:47] Caller 5 (Jim):  
 Oh yeah, I thought it was great stuff. I wouldn't have suggested it otherwise.
@@ -295,7 +289,7 @@ Hey, buddy.
 Hey, what's happening? The reason why I'm calling is because you were talking about how your back hurts really bad. Well, I used to have back problems too because growing up I took karate and I used to get punched, hit, and thrown on the floor, and I, you know, messed up my back. And about a couple few years ago, I got hit by a big rig, and my back was totally messed up. But then I read a book by this guy named an MD by the name of Doctor John Sarno, and he was talking about back pain, and he said you really don't need drugs or anything. And basically, it was essentially talked about mind over matter, and my back pain was gone.
 
 [00:37:16] Art Bell:  
-Well, you're a lucky one, buddy. That's all I can tell you. My back pain was born originally of a fall that I took off a pole, and I came down on my butt and my elbow, and it impacted L4 and L5. Now this has haunted me forever. I have good days and bad days. Most times when I wake up in the morning, I'm sort of bent over at an odd angle for about an hour. Then after about an hour, I'm just fine. Incidentally, John of Guam says, " Hey Art, you're on live this afternoon on Guam. Normally, we record and time-shift the show, but it's Labor Day today, so our afternoon drive team has the day off." Thank you, John. So hello over there in Guam. That's pretty cool news. I'm here in the Philippines, where it also is afternoon. I'm not quite sure what time it is in Guam. It's about make that I don't know about one fifty-three and 30 in the afternoon here in the Philippines, and I assume some time in the afternoon on the island of Guam. That's really cool. So hi in Guam, and by the way, I'm looking for somebody on the island of Okinawa. So just in case the station in Guam makes it all the way to Okinawa, if anybody on the island of Okinawa is there, I need a favor by somebody on the island of Okinawa. So email me if you would. Again, `artbell@mindspring.com`. Let's go to East of the Rockies. You're okay. I'm instructed. I need to take a break, so we'll do that and be right back. You know, radio's absolutely in my blood. It runs through my veins, and occasionally that happens. I totally forget to take a break. I get so involved in what I'm doing, and these calls have been so good that I just I totally blow off, and they hate that. You know, they really hate it because the commercials totally, so totally support this program. Wildcard line, you're on the air. Hello.
+Well, you're a lucky one, buddy. That's all I can tell you. My back pain was born originally of a fall that I took off a pole, and I came down on my butt and my elbow, and it impacted L4 and L5. Now this has haunted me forever. I have good days and bad days. Most times when I wake up in the morning, I'm sort of bent over at an odd angle for about an hour. Then after about an hour, I'm just fine. Incidentally, John of Guam says, " Hey Art, you're on live this afternoon on Guam. Normally, we record and time-shift the show, but it's Labor Day today, so our afternoon drive team has the day off." Thank you, John. So hello over there in Guam. That's pretty cool news. I'm here in the Philippines, where it also is afternoon. I'm not quite sure what time it is in Guam. It's about make that I don't know about one fifty-three and 30 in the afternoon here in the Philippines, and I assume some time in the afternoon on the island of Guam. That's really cool. So hi in Guam, and by the way, I'm looking for somebody on the island of Okinawa. So just in case the station in Guam makes it all the way to Okinawa, if anybody on the island of Okinawa is there, I need a favor by somebody on the island of Okinawa. So email me if you would. Again, `artbell@mindspring.com`. Let's go to East of the Rockies. You're - okay. I'm instructed. I need to take a break, so we'll do that and be right back. You know, radio's absolutely in my blood. It runs through my veins, and occasionally that happens. I totally forget to take a break. I get so involved in what I'm doing, and these calls have been so good that I just - I totally blow off, and they hate that. You know, they really hate it because the commercials totally, so totally support this program. Wildcard line, you're on the air. Hello.
 
 [00:39:34] Caller 7 (Mario):  
 Hey, Art.
@@ -307,7 +301,7 @@ Yes, sir.
 My name is Mario. I'm calling from San Antonio, Texas. I'm a totally blind listener of your show, and I understand that you are a radio person through and through, and I'm curious about ham radio, and I was wondering if you could tell me a little bit about how a person gets started.
 
 [00:39:54] Art Bell:  
-All right, I see. I'm right up against the end of this hour, so I will do exactly that, my friend. I'll come back and say a few words about how to get started. From the Philippines, I'm Art Bell. Hi, everybody. Coming up in a moment, Ed Dames. I've got a couple things I want to cover very briefly, and one is amateur radio, ham radio, and there are a lot of people who think that ham radio is passe now that we have the internet. Not true. There is nothing in the world like the magic of sending your voice around the world on shortwave radio. There's nothing like the magic. I mean, yeah, you can do it on a computer, and you can even have a video conference, but bouncing your voice, courtesy of radio frequency off the ionosphere around the world. There's nothing like it in the world. So I don't know what I can say. Contact a local club in your area. There's ham radio clubs in most towns across America, and get involved. They will escort you through the licensing process, help you through the licensing process, and probably help you with equipment. There's endless amounts of used equipment out there. And by the way, I've got all my ham equipment here in the Philippines with me. I have yet to get to it. I've got to go down and go through the. We have a licensing exchange system with the United States here in the Philippines, and so I've got to go present my license and get a license, and then I've got to get an antenna up on the roof. Now that may be a little more difficult than one might imagine, even though I'm very near the roof. I'll have an antenna 200 feet in the air. I have made several trips up scouting the roof. They're doing a little work on the roof right now, so I'm waiting. I'm also waiting for the official end of the rainy season, so I don't attract lightning. And then, by hook or crook, I'm going to get an antenna of some sort up there, and I'm going to get on the air. It's been not the highest priority, but it's one that nags at me, and it's going to happen soon.
+All right, I see. I'm right up against the end of this hour, so I will do exactly that, my friend. I'll come back and say a few words about how to get started. From the Philippines, I'm Art Bell. Hi, everybody. Coming up in a moment, Ed Dames. I've got a couple things I want to cover very briefly, and one is amateur radio, ham radio, and there are a lot of people who think that ham radio is passé now that we have the internet. Not true. There is nothing in the world like the magic of sending your voice around the world on shortwave radio. There's nothing like the magic. I mean, yeah, you can do it on a computer, and you can even have a video conference, but bouncing your voice, courtesy of radio frequency off the ionosphere around the world. There's nothing like it in the world. So I don't know what I can say. Contact a local club in your area. There's ham radio clubs in most towns across America, and get involved. They will escort you through the licensing process, help you through the licensing process, and probably help you with equipment. There's endless amounts of used equipment out there. And by the way, I've got all my ham equipment here in the Philippines with me. I have yet to get to it. I've got to go down and go through the - we have a licensing exchange system with the United States here in the Philippines, and so I've got to go present my license and get a license, and then I've got to get an antenna up on the roof. Now that may be a little more difficult than one might imagine, even though I'm very near the roof. I'll have an antenna 200 feet in the air. I have made several trips up scouting the roof. They're doing a little work on the roof right now, so I'm waiting. I'm also waiting for the official end of the rainy season, so I don't attract lightning. And then, by hook or crook, I'm going to get an antenna of some sort up there, and I'm going to get on the air. It's been not the highest priority, but it's one that nags at me, and it's going to happen soon.
 
 The other is when we finish the show this evening. My wife Airyn heard that a British group that she has loved all her life called Westlife. I don't know how many of you have heard of Westlife. Are coming to Araneta Coliseum in Quezon City, and so that's where we're headed when I get off the air this evening to see a concert by Westlife. And she was just jumping up and down, and so I bought tickets right up front. It should be a lot of fun. That's Westlife at Araneta Coliseum. So we'll be doing that after the program.
 
@@ -458,10 +452,10 @@ Oh yes, we did. Yes, we did.
 Or for a period of time, I guess.
 
 [01:06:43] Edward A. Dames:  
-He was a very good student. We had good times together. We did some great work for Japanese TV together too. But
+He was a very good student. We had good times together. We did some great work for Japanese TV together too. But -
 
 [01:06:50] Art Bell:  
-He actually is a very interesting guy, Ed. He's you know on the kind of the dark side of things. But as in terms of doing an interview with him, he's a fascinating guy.
+He actually is a very interesting guy, Ed. He's, you know, on the kind of the dark side of things. But as in terms of doing an interview with him, he's a fascinating guy.
 
 [01:06:59] Edward A. Dames:  
 Yeah. So would Adolf Hitler be. There's lots of fascinating folks out there. That's it.
@@ -662,19 +656,19 @@ We were supposed to do a lot of things, but the model that Ingo developed was no
 And all right, well you're right. There were some comments made recently on the program about you. You want to respond to them?
 
 [01:35:29] Edward A. Dames:  
-Oh yes, oh yes, yes. This is this Mr. Russell Targ, Dr. Russell Targ, who was one of the founders, the co-founders of the original remote viewing laboratory at Stanford Research Institute, SRI International, now. And the first thing I would like to say is that you know don't make the mistake of saying you have 20 years of experience when all you have is one year repeated 20 times, because these folks are doing the same experiments over and over again. To wit, validating the existence of remote viewing abilities, psi phenomena, over and over and over again. While we've been out on the streets and trenches, putting it to use, learning a whole bunch of stuff, even the idea that you could use what was called coordinate remote viewing and turn that into something that could be used to solve problems-what was called in the business the topical search-is unknown to Russell Targ. He doesn't know how to do it. He doesn't know how to task mind or focus consciousness with solving a problem. There's no way they could-they can do anything close to what my team can do.
+Oh yes, oh yes, yes. This is this Mr. Russell Targ, Dr. Russell Targ, who was one of the founders, the co-founders of the original remote viewing laboratory at Stanford Research Institute, SRI International, now. And the first thing I would like to say is that you know don't make the mistake of saying you have 20 years of experience when all you have is one year repeated 20 times, because these folks are doing the same experiments over and over again. To wit, validating the existence of remote viewing abilities, psi phenomena, over and over and over again. While we've been out on the streets and trenches, putting it to use, learning a whole bunch of stuff, even the idea that you could use what was called coordinate remote viewing and turn that into something that could be used to solve problems - what was called in the business the topical search - is unknown to Russell Targ. He doesn't know how to do it. He doesn't know how to task mind or focus consciousness with solving a problem. There's no way they could - they can do anything close to what my team can do.
 
 [01:36:34] Art Bell:  
-Well, if I recall correctly, Russell,
+Well, if I recall correctly, Russell -
 
 [01:36:36] Edward A. Dames:  
-He's run into my students. They're very good remote viewers. He says. Right. He says remote viewing is easy to teach. Well, they're very good remote viewers because they're availing themselves of the best training system in the world, and the
+He's run into my students. They're very good remote viewers. He says. Right. He says remote viewing is easy to teach. Well, they're very good remote viewers because they're availing themselves of the best training system in the world, and the -
 
 [01:36:46] Art Bell:  
-All right. Well, I didn't he say something, Ed, like that you were in fact a very good remote viewing teacher, but not much of a remote viewer, or something like that.
+All right. Well, I - didn't he say something, Ed, like that you were in fact a very good remote viewing teacher, but not much of a remote viewer, or something like that?
 
 [01:36:56] Edward A. Dames:  
-He said that was a. He said that everybody says I'm a good teacher, and they know I'm a good teacher. I know it too. Okay, now that's ego talking and arrogance. And remember, now for all you new students, you can have ego and arrogance, but make sure when you put your pen on that paper that that's out, because the remote viewing process itself is purely objective and robotic. That's the only way we can keep the information clean. But
+He said that was a - he said that everybody says I'm a good teacher, and they know I'm a good teacher. I know it too. Okay, now that's ego talking and arrogance. And remember, now for all you new students, you can have ego and arrogance, but make sure when you put your pen on that paper that that's out, because the remote viewing process itself is purely objective and robotic. That's the only way we can keep the information clean. But -
 
 [01:37:20] Art Bell:  
 Well, perhaps Russell feels. Well, maybe Russell feels after listening to you on the program, and after all, you can hear some arrogance in that in what you say. Maybe he feels an ego of that apparent size cannot be suppressed, even in the best of times when you attempt to remote view.
@@ -797,10 +791,10 @@ We don't have to do that here. We can just lay it out the way you see it. Everyb
 Well, you're going to start by seeing lime pits in North America pretty soon. Where we're going to have to start killing lots and lots, millions and millions of birds. Those will go into lime pits. That's how it will start.
 
 [01:50:50] Art Bell:  
-Well, now you're living up to your name, all right. Ed, when do you actually move back to Ukraine? What's the timetable for that? Soon?
+Well, now you're living up to your name, all right. Ed, when do you actually move back to Ukraine? What's the timetable for that? How soon?
 
 [01:51:00] Edward A. Dames:  
-In the next for the rest of the year, I'll be in Ukraine most of the time, and then I'm moving permanently January February. I'll only be stateside a little bit. I have two workshops. These are my marketers don't want me to say this, but I feel that I have to say it. These are my last two in person workshops in Las Vegas, basic and advanced workshops, and I'll only be teaching subsequently on the internet at my DVD training site from that point.
+In the next - for the rest of the year, I'll be in Ukraine most of the time, and then I'm moving permanently January February. I'll only be stateside a little bit. I have two workshops. These are my marketers don't want me to say this, but I feel that I have to say it. These are my last two in person workshops in Las Vegas, basic and advanced workshops, and I'll only be teaching subsequently on the internet at my DVD training site from that point.
 
 [01:51:31] Art Bell:  
 All right, all right. Are the workshops already full, or do you want to promote them? I mean, you are a very good remote viewing teacher. Whatever anybody else thinks about anything else you say, you are a good teacher. So, are they full, or are there still spots left, or what?
@@ -884,7 +878,7 @@ That would be the first thing I do.
 Yes. As a matter of fact, for yourself, be very careful of that. Something we also have to be aware of here, where I am. So, all right, Ed. Coming up after the break, we're going to take some calls, and as I said, I love it when people ask you to take on this or that, and you know eventually something that is suggested is going to hit your fancy, and you're going to take it on. Are you up for that?
 
 [01:58:41] Edward A. Dames:  
-Well, I'm up for that, but keep in mind now I'm in transition, like you are, and you know how long it takes to move. Also, I'm getting married, and it's like right out of My Big Fat Greek Wedding. 300 villagers at a wedding with a guy that doesn't speak Russian-that's going to be a trip. And then setting up a household, so I'll be out of the net for a while. I will take on locating you and tracking you down like the dog that you are, finding well where you live. We'll do that. That's fun. But I'm gonna I will take other challenges, but we'll have to put them on the back burner. My team likes to do this.
+Well, I'm up for that, but keep in mind now I'm in transition, like you are, and you know how long it takes to move. Also, I'm getting married, and it's like right out of My Big Fat Greek Wedding. 300 villagers at a wedding with a guy that doesn't speak Russian - that's going to be a trip. And then setting up a household, so I'll be out of the net for a while. I will take on locating you and tracking you down like the dog that you are, finding, well, where you live. We'll do that. That's fun. But I'm gonna - I will take other challenges, but we'll have to put them on the back burner. My team likes to do this.
 
 [01:59:18] Art Bell:  
 All right. How does your team feel about your taking off for Ukraine?
@@ -899,19 +893,19 @@ Okay, listen, we got to hold it there. We'll be right back. Phone lines coming o
 Yes, it is Aswang.
 
 [02:00:21] Art Bell:  
-Aswang. Okay, Aswang. All right, Aswang is a creature, and the reason I'm doing this is I want Ed Dames to take a look at this creature for me. But believe me, we got into a talk about this creature, and Airyn said that she absolutely maintains this thing is completely real. It's you're sure this is real, right?
+Aswang. Okay, Aswang. All right, Aswang is a creature, and the reason I'm doing this is I want Ed Dames to take a look at this creature for me. But believe me, we got into a talk about this creature, and Airyn said that she absolutely maintains this thing is completely real. It's - you're sure this is real, right?
 
 [02:00:44] Airyn Bell:  
 Yeah, I'm sure. Especially, I am a province girl. We do believe we can really hear.
 
 [02:00:51] Art Bell:  
-All right. So one night, this aswang attacked your house. This was what from some the people are aswang. Also, is that right?
+All right. So one night, this aswang attacked your house. This was from what? From some - the people are aswang also, is that right?
 
 [02:01:02] Airyn Bell:  
 Yeah, there are people in the morning, but at night they become some creature. I don't know what really the face, but we do believe they are real because we can. All of us know many people heard and also some of our neighbors see.
 
 [02:01:21] Art Bell:  
-So you actually, some of your neighbors have actually seen this aswang.
+So you actually - some of your neighbors have actually seen this aswang?
 
 [02:01:25] Airyn Bell:  
 Yeah, the real one, but I don't know if I believe because I don't see one.
@@ -929,7 +923,7 @@ Okay, so this is a big deal in the Philippines. I said no, no, no. This is just 
 Yeah.
 
 [02:01:48] Art Bell:  
-And you said that's. And you said what?
+And you said that's - and you said what?
 
 [02:01:51] Airyn Bell:  
 I said it's true.
@@ -1013,13 +1007,16 @@ I'm sorry.
 Have you heard of that committee?
 
 [02:11:14] Edward A. Dames:  
-I haven't heard that that name, but I am apprised of an organization that is indeed very powerful.
+I haven't heard that name, but I am apprised of an organization that is indeed very powerful.
 
 [02:11:22] Art Bell:  
 Okay, last caller or last questioning caller.
 
 [02:11:26] Caller 10 (Sulaiman):  
-Oh yeah, Ed, I think you should stay in the United States or come into Canada. I don't think that your trip to Ukraine is going to be a positive one for you and your family. Thank you.
+Oh yeah, Ed, I think you should stay in the United States or come into Canada. I don't think that your trip to Ukraine is going to be a positive one for you and your family.
+
+[02:11:40] Edward A. Dames:  
+Thank you.
 
 [02:11:42] Art Bell:  
 Okay, there you are. Of course, a lot of people served me up warnings before I left the U.S. as well.
@@ -1040,7 +1037,7 @@ No, I'll teach the daily three protocols, the lottery protocols, and I'll teach 
 Okay. Will you be putting out something in the future on that?
 
 [02:13:08] Edward A. Dames:  
-My marketers want me to, but they're going to have to twist my arm real real hard, and it's only going to be after I fill my coffers.
+My marketers want me to, but they're going to have to twist my arm real, real hard, and it's only going to be after I fill my coffers.
 
 [02:13:16] Caller 11 (George):  
 Okay. Well, I look forward to seeing you and meeting you in October.
@@ -1049,7 +1046,7 @@ Okay. Well, I look forward to seeing you and meeting you in October.
 That pleasure will be mine.
 
 [02:13:22] Art Bell:  
-All right. Take care. There's a to-be student. How about that? First time caller line. You're on the air with Major Ed Dames. Hi.
+All right. Take care. There's a to-be student. How about that? First-time caller line. You're on the air with Major Ed Dames. Hi.
 
 [02:13:31] Caller 12:  
 Hello.
@@ -1247,13 +1244,13 @@ Hi Art, hi Ed, how you guys doing?
 Okay, great.
 
 [02:24:07] Caller 17:  
-It's great to talk to you guys. I'm a little little sleepy here, so I hope I make a little sense. I'd be an ingrate if I didn't say I'm listening to you on 1440 AM WAJR in Morgantown, West Virginia. It's ironic that you're on the show, Ed, because I believe the last time I listened to the show, you were one of the guests as well. That's been several years ago. I believe the first part of the show was dedicated to Mel's Hole too, and you were on the show talking to Art about Project Starman, where you were planning contact with what you said maybe our progenitors, and you were going to have a respected filmmaker film that event. Whatever happened with that?
+It's great to talk to you guys. I'm a little sleepy here, so I hope I make a little sense. I'd be an ingrate if I didn't say I'm listening to you on 1440 AM WAJR in Morgantown, West Virginia. It's ironic that you're on the show, Ed, because I believe the last time I listened to the show, you were one of the guests as well. That's been several years ago. I believe the first part of the show was dedicated to Mel's Hole too, and you were on the show talking to Art about Project Starman, where you were planning contact with what you said maybe our progenitors, and you were going to have a respected filmmaker film that event. Whatever happened with that?
 
 [02:24:48] Edward A. Dames:  
-It's ongoing, and specifically, Starman deals with the agency that orchestrated contact with at with the Ariel School students outside of Harare, Zimbabwe, and there is a particular area where that agency, let's say for lack of a better word, has agreed to meet, and that's ongoing. It's ongoing. I don't want to talk any more about it right now.
+It's ongoing, and specifically, Starman deals with the agency that orchestrated contact with - at - with the Ariel School students outside of Harare, Zimbabwe, and there is a particular area where that agency, let's say for lack of a better word, has agreed to meet, and that's ongoing. It's ongoing. I don't want to talk any more about it right now.
 
 [02:25:19] Art Bell:  
-All right, wildcard line. You are on the air with Ed Dames.
+All right, Wildcard line. You are on the air with Major Ed Dames.
 
 [02:25:23] Caller 18:  
 Good afternoon, or good morning, depending on where you're at.
@@ -1280,7 +1277,7 @@ All right. And for the record, that toll free number was 866-607-8439. Is that m
 It's manned and womaned all the time.
 
 [02:26:22] Art Bell:  
-Okay, a wild card line. You're on the air with Major Ed Dames.
+Okay, a Wildcard line. You're on the air with Major Ed Dames.
 
 [02:26:26] Caller 19 (Lego):  
 Hello, sirs. Greetings from Lego in beautiful San Diego.
@@ -1421,7 +1418,7 @@ Hi. Hi. Hello. I'm Brad from Toronto, Canada. It's good to be on the air with yo
 If you go to our website, there's video clips and you can watch us work. It is, it's more of ideas that come in in a very structured, formatted way. It's totally formatted. It's like collecting pieces of a puzzle, and then in the end, we put the pieces back together. We totally do an end run around the thinking, creative mind. Take a look at the yeah `learnrv.com`.
 
 [02:34:09] Caller 23 (Brad):  
-All right, so you don't actually visually see the information that you're.
+All right, so you don't actually visually see the information that you're -
 
 [02:34:16] Edward A. Dames:  
 We do rarely on some circumstances. In fact, if the if what we see is a clear, static visual that you can return to in your mind's eye over and over again, we know that's always imagination as opposed to a dim, fleeting, blurry visual, that's target-related data.
@@ -1433,7 +1430,7 @@ All right, Ed. Just as a matter of interest, and to describe to you how bad your
 Okay, that's then. That's a good comparison. I'll try to do better in Ukraine.
 
 [02:34:52] Art Bell:  
-Actually, well, you probably will do better in Ukraine. First time caller line, you're on the air with Major Ed Dames. Hello.
+Actually, well, you probably will do better in Ukraine. First-time caller line, you're on the air with Major Ed Dames. Hello.
 
 [02:34:59] Caller 24:  
 Hi. How are you?
@@ -1454,7 +1451,7 @@ If the vision is a correct one, if it's actually clairvoyant, the difference is 
 West of the Rockies, your turn with Major Ed Dames. Hi.
 
 [02:35:47] Caller 25 (Stephen):  
-Hi, Art. Hi, Ed. This is Stephen from Mesa, Arizona. My question for Ed is why hasn't he accepted the million dollar challenge put forth by James Randi?
+Hi, Art. Hi, Ed. This is Stephen from Mesa, Arizona. My question for Ed is why hasn't he accepted the $1 million challenge put forth by James Randi?
 
 [02:35:59] Edward A. Dames:  
 Art can answer that. It's loaded.
@@ -1463,7 +1460,7 @@ Art can answer that. It's loaded.
 Say what? Actually, Art is not going to answer it. You go ahead and answer it yourself, Ed.
 
 [02:36:10] Edward A. Dames:  
-The less than amazing Randi has loaded that question. It's he biases it. No matter what you do, you lose. That's why, and we know that for sure. And why we can make a million dollars in Las Vegas a whole lot easier and have more fun.
+The less than amazing Randi has loaded that question. It's - he biases it. No matter what you do, you lose. That's why, and we know that for sure. And why we can make $1 million in Las Vegas a whole lot easier and have more fun.
 
 [02:36:24] Art Bell:  
 Yeah, others have referenced things like moving goalposts, that sort of thing.
@@ -1499,13 +1496,13 @@ Oh, cool. Sorry. My question was regarding have you ever remote viewed Mars? Whe
 All right, what a wonderful final question. We're really out of time. He has, in fact, remote viewed Mars. Real quickly, Ed.
 
 [02:37:08] Edward A. Dames:  
-Things are waking up on Mars. They're partially; they look like machines, but they're moving and they're on the ground. And there was an ancient civilization on Mars. We don't know if the machines that are there now, the sentient machines, are part of that ancient civilization or another race. We think they're from another race somewhere else.
+Things are waking up on Mars. They're partially - they look like machines, but they're moving and they're on the ground. And there was an ancient civilization on Mars. We don't know if the machines that are there now, the sentient machines, are part of that ancient civilization or another race. We think they're from another race somewhere else.
 
 [02:37:25] Art Bell:  
 Well, buddy, I'll sure say this for you: you are absolutely consistent over the years in what you've said, so Ed, thank you as always for being on the program. If we get to do another one before you leave the states, great. If not, I will talk to you next, I guess, from Ukraine.
 
 [02:37:40] Edward A. Dames:  
-Well, I have to get your. I'll get together with your producer and send you Dr. Lee's contact information so you're in Hong Kong. You can, you know, be treated with a red carpet.
+Well, I have to get your - I'll get together with your producer and send you Dr. Lee's contact information so you're in Hong Kong. You can, you know, be treated with a red carpet.
 
 [02:37:52] Art Bell:  
 Take care, buddy. See you later. And for all the rest of you, it has been a fantastic weekend. Thank you all from Manila in the Philippines. I'm Art Bell. Good day, everybody.
