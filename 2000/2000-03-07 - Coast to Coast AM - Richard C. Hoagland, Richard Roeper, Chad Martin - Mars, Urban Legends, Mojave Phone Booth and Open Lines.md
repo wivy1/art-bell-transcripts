@@ -289,8 +289,8 @@ Probably not.
 [00:18:20] Art Bell:  
 I have a request of my audience coming up in a moment. Stay right there, Richard. It's the bottom of the hour. We'll be right back and get ready for my request.
 
-[00:18:55] Ross Mitchell:  
-Take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell.
+[00:18:55] Ross Mitchell (recording):  
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell.
 
 [00:19:31] Art Bell:  
 Well, good morning, everybody. Richard C. Hoagland is here. We're talking about Mission to Mars now. Once again, I need your help, and here's how I need it. If any of you have this new Mission to Mars trailer on tape, videotape, or you can tape it, turn it into an MPEG-3 file and send it to me in email. You'll never know how much I would appreciate that. I'm Art Bell at `mindspring.com`, and I need a copy of this quickly. Consider, consider what's on on this trailer, in authoritative voiceover. Now, ask yourself as I read this: Would NASA approve this? “For 25 years, the government has concealed evidence of a life-like formation on Mars.” Script approval? Then wide shot of Mars, and then a close-up of the real face on Cydonia. Cydonia. Now you you think about it. You think they would have approved that one? You know the way NASA has been about face on Mars, right? So there are two trailers out there, and I need a copy of this trailer from somebody in the audience. As soon as in a moment, we'll discuss if true what this might mean.
