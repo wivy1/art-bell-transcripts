@@ -33,7 +33,7 @@ Sign up for Streamlink at `www.coasttocoastam.com`, and you can hear tonight's s
 Morning, everybody. I'm Art Bell, and if you'll only listen very carefully, I've got telephone numbers so that you can get on the show if you've got something intriguing to tell us all about. They're a little bit different on the weekends, so listen very closely.
 
 [00:23:29] Ross Mitchell:  
-To talk with Art Bell. Call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell. call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:24:11] Art Bell:  
 Imagine being an American submarine commander and having to come back to base and explain to the Pacific Command that your submarine is limping back into base because it collided with a giant mountain of congealed, gathered condoms. Incidentally, there are photographs to go with the Stonehill story tonight. UFO photographs that we've got up on the website, so you really might want to take a look at that. As well as mentioning again this Yahweh thing, crazy. I admit, absolutely crazy. However, I mean, there it is. It's just it's astounding. It really did happen. They really did catch the video. He stood there and prayed for the UFOs, and there they came. So a couple of people have complained they can't find the video. I was sending the link around to some friends, so it is up there. I'm not. I'm just not sure where. So, Channel 13. Somebody tell Channel 13 to get that out there prominently. First-time caller line, you're on the air. Hi.
@@ -81,25 +81,25 @@ Good evening, Art. This is Blair in Sedona.
 Yes.
 
 [00:27:19] Caller 2 (Blair):  
-Peter Gersten, the UFO lawyer, forward me this thing today. Actually, it's called Gear Up for Deep Impact Comet Crash, and it tells who can see it at the best location and time.
+Peter Gersten, the UFO lawyer, forwarded me this thing today. Actually, it's called "Gear Up for Deep Impact Comet Crash," and it tells who can see it at the best location and time.
 
 [00:27:32] Art Bell:  
 Yes.
 
 [00:27:32] Caller 2 (Blair):  
-And it happens to be the folks in the westernmost region of North America, us around 11 p.m. Pacific Daylight Time on July 3rd. And it's supposed to-
+And it happens to be the folks in the westernmost region of North America, us, around 11 p.m. Pacific Daylight Time on July 3rd. And it's supposed to-
 
 [00:27:43] Art Bell:  
 On July 3rd?
 
 [00:27:44] Caller 2 (Blair):  
-Well, this is going to be it'll be Fourth of July for people on the East Coast. Yeah, three hours.
+Well, this is going to be - it'll be Fourth of July for people on the East Coast. Yeah, three hours.
 
 [00:27:48] Art Bell:  
 Gotcha. Okay. Right.
 
 [00:27:50] Caller 2 (Blair):  
-And you look low in the southwestern sky in the constellation of Virgo, about three and a half degrees northeast of the bright star, Spica or Spica.
+And you look low in the southwestern sky in the constellation of Virgo, about 3.5 degrees northeast of the bright star, Spica or Spica?
 
 [00:28:00] Art Bell:  
 I don't know.
@@ -123,7 +123,7 @@ Well, yeah, there's some folks that believe it's by design, a part of the electr
 All right, thank you very much for the call. And yes, he did make a New Year's prediction about this very event. I don't know that I buy into the sort of resonating a domino effect. I don't think I buy into that. But inevitably, something goes wrong with you know schemes like this. East of the Rockies, you're on the air. Hello.
 
 [00:29:14] Caller 3 (Don):  
-Good evening, Art. My name is Don from Coplay, Pennsylvania near Allentown. I hope I can mention two things. I know time is short. You mentioned about the flu stories and that they just keep coming.
+Good evening, Art. My name is Don from Coplay, Pennsylvania, near Allentown. I hope I can mention two things. I know time is short. You mentioned about the flu stories and that they just keep coming.
 
 [00:29:25] Art Bell:  
 Yes.
@@ -222,13 +222,13 @@ I wouldn't do that.
 No.
 
 [00:35:20] Art Bell:  
-No, I would. I don't think I'd do that.
+No, I would - I don't think I'd do that.
 
 [00:35:23] Caller 5 (Dave):  
 All right. I'm just curious, out of the blue, there.
 
 [00:35:26] Art Bell:  
-Actually, believe it or not, there are legal tangles that develop, and if you actually live in a haunted house, I believe that it is incumbent upon you, in many places, to inform the potential buyers that you live in a haunted house. So, I think the better policy would be don't tell. And if you do, I mean, just think of what it's going to put the people through. First time caller line, you're on the air. Hello.
+Actually, believe it or not, there are legal tangles that develop, and if you actually live in a haunted house, I believe that it is incumbent upon you, in many places, to inform the potential buyers that you live in a haunted house. So, I think the better policy would be don't tell. And if you do, I mean, just think of what it's going to put the people through. First-time caller line, you're on the air. Hello.
 
 [00:35:58] Caller 6:  
 Yeah. Hi, Art. How you doing?
@@ -297,7 +297,7 @@ Workers at Sheri's Ranch? You know, that could be insane.
 Why not? Why not? This is such an unusual place we live in out here. It's unlike any other. It really is. Nevada itself is an unusual state, a wondrous and unusual state that doesn't follow along very much behind its neighbor. East of the Rockies, you're on the air. Hi.
 
 [00:38:35] Caller 8 (Larry):  
-Hi, Art. This Larry in Florida.
+Hi, Art. This is Larry in Florida.
 
 [00:38:38] Art Bell:  
 Yes, Larry.
@@ -348,7 +348,7 @@ Make it actually happen. You know, I've always thought, you know, maybe the Maya
 I think that's what's going to happen.
 
 [00:40:32] Art Bell:  
-The monster from the id, right? Yes, that's what it is-the monster from the id inside. I appreciate the call, thank you. First time caller line. We're short on time, but you're on the air.
+The monster from the id, right? Yes, that's what it is - the monster from the id inside. I appreciate the call, thank you. First-time caller line. We're short on time, but you're on the air.
 
 [00:40:45] Caller 10 (Terry):  
 Hi.
@@ -420,10 +420,10 @@ What an insult! I flew in C-130s, man. They'd rattle your teeth. This was no C-1
 Thank you, Art.
 
 [00:43:06] Art Bell:  
-Appreciate it. You have a good night. Drive safely out there. From the high desert in the middle of the darkness. In the next hour, we're going to explore what the Russians have to say since the wall came down. I'm Art Bell.
+Appreciate it. You have a good night. Drive safely out there. From the high desert in the middle of the darkness, in the next hour, we're going to explore what the Russians have to say since the wall came down. I'm Art Bell.
 
 [00:45:07] Ross Mitchell:  
-Wanna take a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:48] Art Bell:  
 It is indeed. I'll tell you what I've done. I've sent the Channel Thirteen link with the Yahweh video to Lex, the `coasttocoastam.com` webmaster. Lex, if you're listening, if you would please prominently post that so people can go take a look for themselves. You know, I admit it's absolutely incredible. All right, on the same subject of UFOs, coming up, Paul Stonehill. Paul Stonehill is accented because he was born in Kiev, the USSR, in 1959, and immigrated here to the U.S. in 1972. In his youth, Paul helped smuggle people out from behind the Iron Curtain aided dissidents, smuggled banned literature into the USSR. Graduated from California State University with a BA in political science and wrote a thesis on the Soviet invasion of Afghanistan. He's lucky to be here alive at all tonight, and also about UFO and anomalous phenomena. In October of 1993, Omni magazine featured a story about Paul's work and the research center that he had created back in '91, the Russian Ufology Research Center. After the fall of communism, his articles were published throughout Russia and the Ukraine. Since 1989, Paul has consulted for American television and motion picture production companies, as well as corporate entities. His areas of expertise are Russian history, Soviet covert operations, corporate security issues for expatriate workers, warfare in the former USSR, cross-cultural training, anomalous phenomena in Eastern Europe, Russia, Central Asia, and China. He has published writing in the following areas: Soviet and Russian military research, paranormal phenomena, KGB and paranormal phenomena, underwater unidentified phenomena, mysteries of Soviet space programs, mysteries of ancient history, Eastern Europe, Central Asia, Mongol Empire, Siberia, time travel experiments in Russia. Wow, ghost trains of Eurasia, mysteries of ancient China, Soviet mind control programs, ESP, and famous psychics, UFO phenomena in Russia, Ukraine, the Baltics, and China. Anomalous zones in Eurasia, Russian cryptozoology, lost creatures of Eurasia, ghost trains of Eurasia. A new book to be called "Paranormal Eurasia" is seeking a publisher. Now, in a moment. Boy, that's a lot of area to cover. In a moment, Paul Stonehill.
@@ -531,7 +531,7 @@ All right, all right, hold it right there. Paul Stonehill is going to tell us th
 Sign up now for Streamlink. Now with podcasting, get it today at `coasttocoastam.com`.
 
 [01:07:17] Ross Mitchell:  
-To talk with Art Bell, call the wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:07:59] Art Bell:  
 You really got to wonder what they were doing when they did what they did. I refer now to the objects that hovered over U.S. silos, disabling quite a large number of ICBMs, literally taking them out of service, they ripped everything up. Never could find the cause for it. But then imagine an officer in the Soviet rocket service down in his silo, watching the code being entered and watching the launch sequence to the end of the world begin as the saucers hovered right above your facility, watching the beginning of the end of the world. That must have been some experience. I wonder if the message was simply, "We are in control of what happens. We can cause war, or we can stop retaliation." I don't know, but I'll bet you at the highest levels, both here in America and in the Soviet Union at that time, a lot of wondering about all that went on, huh, Paul?
@@ -753,7 +753,7 @@ One of my best sources is a Russian professor mentioned throughout the book, ver
 All right, hold it right there. We're at the top of the hour. We'll pick this up and so much more, like what Soviet cosmonauts have reported. Our astronauts are pretty tight-lipped, but some of the cosmonauts have had quite a bit to say about whispers in outer space.
 
 [01:28:23] Ross Mitchell:  
-Bell, call the Wild Card line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:29:02] Art Bell:  
 Well, perhaps man with a slow four-fingered hand, huh? Good morning. We're talking UFOs with Paul Stonehill. Paul is from Ukraine, and he smuggled lots and lots of secrets out of what used to be the USSR, and we're going to explore them this morning. Astronauts, I had the privilege, of course, of interviewing Ed Mitchell, who walked on the moon, and interviewing the man who would walk on the moon would be-you would think-a very interesting prospect, and it was in the sense that I got down to asking him. Well, you know, when you were walking on the moon, when you were actually on the moon, what did what were you thinking? What were you seeing? What were you absorbing? And he gave the strangest answer. I mean, surely you would think that what you had done, going to the moon, would be indelibly imprinted in your mind. But it wasn't. In a lot of ways, he said, "I have a hard time remembering a lot of what happened." I thought that such a strange answer. You would think every footstep, every grain of memory from an experience like that would be indelibly imprinted. Many of our other astronauts act as though they're hiding something in the sense that they've had very difficult lives, some with alcohol abuse, marriages that haven't worked out, a very difficult time with U.S. astronauts. And I'm not saying that it is that they are hiding some gigantic secret, but that's one possibility. With and they make tantalizing remarks. Even well, anyway, let's find out if we look at the Russian side of things, and they've had as many people in space for longer periods of time than we have, and the cosmonauts report some kind of strange whispering or something, don't they?
@@ -939,7 +939,7 @@ Absolutely, people started finding out it's not so. The things that happen in th
 All right, hold it right there, Paul. We're at a break point. Fascinating stuff. It really is. Paul Stonehill is my guest. I wonder if any of those spacecraft, perhaps just one step from being activated. Well, gee, they might well still be in orbit if they really got there, huh? From the high desert, in the middle of the darkness, this is Coast to Coast AM.
 
 [01:50:22] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:51:03] Art Bell:  
 Kind of close your eyes for a moment and picture in the cold, dead quiet of space a Soviet-era spacecraft, still very much alive, still very much orbiting the globe, probably about every 90 minutes, with something on board that would create a magnetic pulse if trained properly on the Earth's population, that would affect mind control of well, perhaps an entire continent or something like that. And that switch, as yet, hasn't been thrown. Or looking around these days, perhaps it has. I very, very much doubt to this very day we at all have a good understanding of the kinds of things that the Soviets might have had in orbit, and for that matter, might still be in orbit. For example, Paul, there was a very large, regular news story about Russia promising a Southeast Asian country, which at that time was undergoing terrible fires. I mean, just thousands and thousands of miles of timber was burning, and I believe it was Russia that offered to create a cyclone with one of their with one of their satellites. They claimed they could create a cyclone and would do it free of charge the first time to put out the forest fires. And that ran in the world's press. Was that a true story?
@@ -1121,7 +1121,7 @@ The After Dark Newsletter. Subscribe now by calling toll free 1-888-727-5505.
 Good morning, everybody. We have an expert on the Soviet side of, I don't know, this strange world we live in. His name is Paul Stonehill, and he knows a lot of their secrets. So if you have questions, and I can't imagine you don't, based on what you've heard already, here are the numbers
 
 [02:12:34] Ross Mitchell:  
-To talk with Art Bell. Call the Wild Card Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell. call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:13:15] Art Bell:  
 It is, and this radio program is unlike any other in the world. Which, by the way, is why I think it works so well. I mean, where else do you hear stuff like this? We'll be right back with Paul Stonehill. Once again, Paul Stonehill's book, which obviously would require reading, if you've heard any of tonight's program and don't want to read that, I'd be quite amazed, offers apparently quite a bit of proof for what it contends. It's called UFO USSR, and if you'd like a copy, it can be obtained by calling 888-953-2665. It's always fair to give a guest who is willing to come on and tell about these things. Sometimes you get a guest comes on and says, "Well, you know, you want to know, read my book." Paul hasn't done that. He's stuck with this right through, so he deserves the plug, in my opinion. UFO USSR 888-8. Let me start again. 888-953-2665. Now, Paul, just a couple of other questions before we go to the phones, and one is: In the Soviet here in the U.S., we have people and so forth who claim to have UFO fragments, pieces of crashed UFO craft that are reportedly hidden at certain air bases here in the U.S., physical evidence-that kind of thing. What has happened to that, to the equivalent of that in Russia, in the Soviet Union?
@@ -1340,7 +1340,7 @@ Chemtrails and stuff. Yes. Yes. I think so. I believe so. What? There is not eno
 Yes, very dangerous indeed. Hold it right there, Paul. We'll be right back. I'm Art Bell, and this, of course, is Coast to Coast AM. Good morning.
 
 [02:34:25] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:35:06] Art Bell:  
 You absolutely are getting a perspective and sort of a story on what's happened over the years in the Soviet Union, when it was all blacked out, what's happening now in the former Soviet Union? From somebody who really knows, Paul Stonehill. I'm Art Bell. We'll be right back. Once again, here's Paul Stonehill. And Paul, I have a question for you. We had our program to put men on the moon. The Russians had a program to put men on the moon. What happened to the Russian program, to the Soviet program, to put men on the moon-a little mystery there.
@@ -1523,7 +1523,7 @@ Hello.
 Hello.
 
 [02:47:09] Caller 19 (Brett):  
-Hi, this is my name's Brett. I'm from Kennewick, Washington.
+Hi, this is - my name's Brett. I'm from Kennewick, Washington.
 
 [02:47:12] Art Bell:  
 Okay.
@@ -1553,7 +1553,7 @@ And I told you today about a microchip that the Soviet scientists had looked at 
 Yes. Yes. So it may have gone on all over the world, for all we know. West of the Rockies, you're on the air with Paul Stonehill. Hello.
 
 [02:49:18] Caller 20 (Hippie Dave):  
-Yes, I would like. This is Dave, Hippie Dave, over in Madera, California.
+Yes, I would like - this is Dave, Hippie Dave, over in Madera, California.
 
 [02:49:22] Art Bell:  
 Yes.
@@ -1574,13 +1574,13 @@ Oh, over a decade ago, sir.
 That's when I started listening to you go up and down that hill.
 
 [02:49:43] Art Bell:  
-Uh huh. All right. Paul.
+Uh huh. All right. Paul?
 
 [02:49:46] Paul Stonehill:  
 No.
 
 [02:49:47] Art Bell:  
-No, he's never. Okay, that's the answer. First time caller line. You're on the air with Paul Stonehill.
+No, he's never. Okay, that's the answer. First-time caller line. You're on the air with Paul Stonehill.
 
 [02:49:53] Caller 21 (Rocky):  
 Hi. Listen, my name is Rocky. I'm a little afraid to talk to you. I'm worried I may be put in jail or an asylum or something, but I'm going to talk to you anyway. I know how they manipulate the weather and cause it to rain.
@@ -1652,4 +1652,4 @@ All right, my friend, that's a place to end. You've been an excellent guest, Pau
 Thank you, and feel free to call me anytime.
 
 [02:53:58] Art Bell:  
-You bet. Good luck with your book, Paul Stonehill. Ladies and gentlemen, I'm afraid that's it for this weekend. It's been a real winner from the high desert. I'm Art Bell. We'll be here, of course, next weekend. Till then, good night, all.
+You bet. Good luck with your book, Paul Stonehill. Ladies and gentlemen, I'm afraid that's it for this weekend. It's been a real winner. From the high desert, I'm Art Bell. We'll be here, of course, next weekend. Till then, good night, all.
