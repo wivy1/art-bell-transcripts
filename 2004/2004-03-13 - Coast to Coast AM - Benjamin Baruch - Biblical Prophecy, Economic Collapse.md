@@ -164,7 +164,7 @@ That's right. We're all very anxious. You know, we're dying to see what they hav
 You haven't gotten a sneak preview?
 
 [00:24:46] Art Bell:  
-Oh no, no, I haven't seen any more than anybody else has, which amounts to a trailer. But oh, what a trailer it is! Have you seen it?
+Oh no, no, I haven't seen it any more than anybody else has, which amounts to a trailer. But oh, what a trailer it is! Have you seen it?
 
 [00:24:54] Caller 4 (Patricia):  
 Actually, I have. I cannot tell a lie.
@@ -914,7 +914,7 @@ Sure, I understand. And people will also say, "How do you know you're talking to
 Well, like I said, my sheep know my voice. That would be one test. The other is you've got to test everything by the Scripture, because there's clearly a lot of voices out there today. You know, you mentioned psychics; they're hearing something from some source.
 
 [01:03:26] Benjamin Baruch:  
-You know, there's probably a lot of noise around us if we had the ears to hear it. And how do you know which voices of God and which one is not? The only test I know is God's obviously going to tell the truth. It's obviously going to line up with the Holy Scriptures, and it's going to be wisdom and good whatever he says. He's not going to tell you something crazy.
+You know, there's probably a lot of noise around us if we had the ears to hear it. And how do you know which voice is of God and which one is not? The only test I know is God's obviously going to tell the truth. It's obviously going to line up with the Holy Scriptures, and it's going to be wisdom and good whatever he says. He's not going to tell you something crazy.
 
 [01:03:51] Art Bell:  
 Well, now I don't know. He told you quite a bit about the future of America, didn't he?
@@ -947,7 +947,7 @@ Told you, be interesting. Benjamin Baruch, a lot of Fast Blasts just like this f
 Well, thank you, Art.
 
 [01:07:37] Art Bell:  
-All right. I don't know. You sound like a pretty square guy to me, pretty straight up, and yet you talk to God. God talks to you, more likely. But when you say, in fact, there was a fellow wrote a book called Conversations with God. So you're sure not alone. There are a lot of people who say they talk to God, and so.
+All right. I don't know. You sound like a pretty square guy to me, pretty straight up, and yet you talk to God, or God talks to you, more likely. But when you say, in fact, there was a fellow who wrote a book called Conversations with God. So you're sure not alone. There are a lot of people who say they talk to God, and so.
 
 [01:08:05] Benjamin Baruch:  
 And God surely talks to.
@@ -968,7 +968,7 @@ Well, that's a that's a complex subject, but let me just share one one other exa
 Yeah, we're about to get all that,
 
 [01:08:53] Benjamin Baruch:  
-And so on. And you know, they were looking at me with kind of a smirk on their face, and you know, I could tell thought I was kind of a goofball.
+And so on. And you know, they were looking at me with kind of a smirk on their face, and you know, I could tell they thought I was kind of a goofball.
 
 [01:09:03] Art Bell:  
 Well, you got to admit, Benjamin. There's a lot of people that are going to react. You can. There are going to be people that are going to react that way.
@@ -1921,7 +1921,7 @@ They've got to go back and work on the memo.
 Did they put that in a memo somewhere?
 
 [02:01:14] Benjamin Baruch:  
-This was officially announced when they're supposed to release this data every month, and they came out and said, "Well, we're working on revising the calculation. We just don't understand the answer we're getting right now."
+This was officially announced when they were supposed to release this data every month, and they came out and said, "Well, we're working on revising the calculation. We just don't understand the answer we're getting right now."
 
 [02:01:26] Art Bell:  
 Ah ha. Okay, that's interesting.
@@ -2248,7 +2248,7 @@ Yeah, nice talk to you, Art. Got a great show, Benjamin.
 Yes.
 
 [02:18:01] Caller 13 (Dan):  
-Yeah, you talked earlier about, like you said, you were talking to a person, and God took over the conversation, like you wanted him to, you know. And it's happened to me twice, and it's so neat because it's just like words coming out. I don't know how it happened to you. That's what I wanted to ask. It's like words coming out of your mouth. Your mouth is opening, and the words are coming out, but they're not your words. Is that how it came to you? That you're telling the person?
+Yeah, you talked earlier about, like you said, you were talking to a person, and then God took over the conversation, like you wanted him to, you know. And it's happened to me twice, and it's so neat because it's just like words coming out. I don't know how it happened to you. That's what I wanted to ask. It's like words coming out of your mouth. Your mouth is opening, and the words are coming out, but they're not your words. Is that how it came to you? That you're telling the person?
 
 [02:18:33] Benjamin Baruch:  
 I wouldn't describe it like that. Yeah. No, but clearly, it was not my. It was not from me to tell this group the four judgments were coming, and then to grab one of the young men by the shoulder and say, "And it's just like your arm." I mean, that wasn't originating in my mind. Moments later, when confronted with this, I didn't even remember saying it, but in fact, I did. So clearly, it was being directed by, in my opinion, the spirit of God.
@@ -2802,7 +2802,7 @@ How do you and how do you interpret those long absences without word? Do you beg
 Well, no, no. I don't question my sanity, and I don't doubt God or His word. But I do feel a whole lot better when He's talking to me than when it's all quiet for years at a time.
 
 [02:50:11] Art Bell:  
-Yeah, there are a lot of us would like that to happen. God has never had one word with me, not one word, and so I've got a feeling that I'm probably in pretty good company. In other words, you're pretty rare, not not entirely rare. I mean, I'm seeing computer messages. God talks to me too, so I guess a lot of people believe that, Benjamin.
+Yeah, there are a lot of us who would like that to happen. God has never had one word with me, not one word, and so I've got a feeling that I'm probably in pretty good company. In other words, you're pretty rare, not not entirely rare. I mean, I'm seeing computer messages. God talks to me too, so I guess a lot of people believe that, Benjamin.
 
 [02:50:36] Benjamin Baruch:  
 Yeah, there's a large group of people that believe they hear from God. I have spoken to a number of them, and in this hour, I'm skeptical of a lot of what is quoted as from God is in fact real. We were warned in the Bible that in the last days many false prophets would come, and the caller beforehand basically said someone who claims to be quoting God is a prophet is operating as a in the office of a prophet.
