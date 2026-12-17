@@ -130,7 +130,7 @@ I will.
 All right, that web page is my web page, which is www.artbell.com. www.artbell.com on the World Wide Web, and I think you'll enjoy it. And we'll get photographs of the material I have, if possible, up there tomorrow night. Linda, how else do they contact you other than the web?
 
 [00:17:47] Linda Moulton Howe:  
-Thanks, Art. One of the best, fastest ways is my toll free eight hundred number seven zero seven nine nine nine three. Toll free eight hundred seven zero seven nine nine nine three, and my mailbox is post office box three hundred in Jamison, Pennsylvania, zip code one eight nine two nine. That's post office box three hundred, Jamison, J A M I S O N, Pennsylvania, zip code one eight nine two nine. And Art, we are have many mysteries here that we're tracking, and it will be interesting to see how they unfold in the next few weeks.
+Thanks, Art. One of the best, fastest ways is my toll free eight hundred number seven zero seven nine nine nine three. Toll free 800-707-9993, and my mailbox is post office box three hundred in Jamison, Pennsylvania, zip code one eight nine two nine. That's post office box three hundred, Jamison, J A M I S O N, Pennsylvania, zip code one eight nine two nine. And Art, we are have many mysteries here that we're tracking, and it will be interesting to see how they unfold in the next few weeks.
 
 [00:18:31] Art Bell:  
 One other thing to mention before we go, we have just about a minute here, and that is the remarkable statements made by astronaut Mitchell.
