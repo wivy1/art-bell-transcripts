@@ -445,7 +445,7 @@ And we'll carry on with that. Coming up in a moment, Chuck Barris. From the High
 [00:22:02] Art Bell:  
 Gotta listen to the words here. It's relevant.
 
-[00:22:04] Ross Mitchell:  
+[00:22:04] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:22:57] Art Bell:  
@@ -685,7 +685,7 @@ Yeah, and I thought you know the audience was going to create was really excited
 [00:40:46] Art Bell:  
 No, a good observation. Now hold on, Chuck Barris is my guest. We're talking about one of Chuck's lives right now, and we'll slide into another one of Chuck's lives from the High Desert. I'm Art Bell. This is Coast to Coast AM. That's it, Palisades Park. Indeed, that was one big monster record. That was one of the things that Chuck Barris had to do with. And you haven't heard the whole story yet. Stay right where you are. This is Coast to Coast AM.
 
-[00:42:37] Ross Mitchell:  
+[00:42:37] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [00:43:10] Art Bell:  
@@ -1003,7 +1003,7 @@ Oh yeah.
 [01:02:03] Art Bell:  
 All right, hold it right there, and we will be right back. Chuck Barris is my guest, and we're going to get what we can from him. Game show host, producer, CIA hitman, the movie coming out December 31st. That should be interesting. From the High Desert, I'm Art Bell.
 
-[01:02:24] Ross Mitchell:  
+[01:02:24] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. And the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:03:47] Art Bell:  
@@ -1591,7 +1591,7 @@ Yeah.
 [01:39:14] Art Bell:  
 All right, Chuck. I stay right there. Hold on, Chuck Barris, Dating Game, Gong Show, and that other life. He's my guest right now, and you know this is this good bumper music. You think about it. You listen to it very carefully. It's all about people and why people do things, the kind of things they did on those shows. And I don't know what the answer is, but they do them.
 
-[01:41:09] Ross Mitchell:  
+[01:41:09] Ross Mitchell (recording):  
 Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:41:42] Art Bell:  
