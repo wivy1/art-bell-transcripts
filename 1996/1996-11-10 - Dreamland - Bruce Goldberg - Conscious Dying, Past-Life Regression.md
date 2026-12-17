@@ -938,10 +938,10 @@ All right.
 That's right, and the search for Grace available how?
 
 [00:57:53] Bruce Goldberg:  
-Well, the Past Lives, Future Lives is a Ballantine book, which they can get in any bookstore, or they can call my one eight hundred Karma for You number, or 1-800-527-6248. The search for Grace right now is only available through my office. Next year, Llewellyn, the new publisher of Soul Healing, will.
+Well, the Past Lives, Future Lives is a Ballantine book, which they can get in any bookstore, or they can call my 1-800-KARMA-4-U number, or 1-800-527-6248. The search for Grace right now is only available through my office. Next year, Llewellyn, the new publisher of Soul Healing, will.
 
 [00:58:10] Art Bell:  
-Okay, but it's one eight hundred Karma for You for what's out there right now.
+Okay, but it's 1-800-KARMA-4-U for what's out there right now.
 
 [00:58:13] Bruce Goldberg:  
 Correct, correct, correct.
@@ -1499,7 +1499,7 @@ Sense. Makes sense. He said, "Father said, nitroglycerin for the soul." How woul
 Well, again, he's referring to what I alluded to earlier about the mystery school mentality and about things that are metaphysical must be evil. Or if people, if the average person, just like I'm doing, is conscious dying, if the average person doesn't need the agent, namely the minister, priest, the rabbi, then what do you need the church for? And that goes against self-interest, and that means you must make it evil so people don't do it.
 
 [01:22:56] Art Bell:  
-All right, Doctor Goldberg, we are at the end of a program. Again, they just go like that. The books that you have out now that are available now are available by calling one eight hundred Karma for You. Is that correct?
+All right, Doctor Goldberg, we are at the end of a program. Again, they just go like that. The books that you have out now that are available now are available by calling 1-800-KARMA-4-U. Is that correct?
 
 [01:23:08] Bruce Goldberg:  
 That's correct. It's 1-800-527-6248. It's Past Lives, Future Lives, Ballantine book, and the Search for grace. I'll also be in Virginia Beach at December 29th and 30th for the ARE conscious dying and past life regression workshop. I'll be in Beverly Hills at the Beth Jacob Congregation on Olympic Boulevard in Beverly Hills, Los Angeles, week from tonight on the 17th of November. And the again, by the way, your listeners will call me. There, I'll be happy to send them a free little hypnotic exercise about how they can enter into their own trance without the paralysis that we discussed, and information how they can do their own conscious dying too.
@@ -1511,7 +1511,7 @@ All right, and that that also is available. Same number.
 Same number.
 
 [01:23:45] Art Bell:  
-All right, one eight hundred Karma for you, doctor. Thank you.
+All right, 1-800-KARMA-4-U, doctor. Thank you.
 
 [01:23:48] Bruce Goldberg:  
 Thank you, Art.
