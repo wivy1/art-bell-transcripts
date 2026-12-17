@@ -80,7 +80,7 @@ Yeah, this area was prehistorically an inland sea. The Gulf of Mexico went up in
 Mm-hmm.
 
 [00:13:22] Steve Smith:  
-And so, eons of sedimentation building built the limestone layers that are the bedrock underneath this part of the country. Okay, and he would crack these samples open and see if he could find any fossils in them. In one particular sample, he had one of these little spelunker type hammers and hit it, and it broke into two pieces. And something fell out on the table in front of him, and he picked it up and looked at it, and he said it looked like a tooth. And he took it to the man that owned the company. I don't believe it was a big company, and showed it to him. And the man thought it was some kind of a little hoof or something. He didn't know what it was, and it was just curiosity. And my dad put in a little sample glass sample vial and kind of put it away. And we would get it's in a shoebox with rock samples. And when we were growing up, we'd get it out and look at it, and then look at the rocks, the different. In fact, there's even a core piece of a core sample in the shoebox. So some that you know, like as a kid, you'd ask your dad about. Yeah, yeah, of course, it had the some tiny fossils in it, so that was fascinating for us as kids, you know. And I forgot all about it. And a few years ago, I had just read Chapman's Fingerprints of the Gods.
+And so, eons of sedimentation building built the limestone layers that are the bedrock underneath this part of the country. Okay, and he would crack these samples open and see if he could find any fossils in them. In one particular sample, he had one of these little spelunker type hammers and hit it, and it broke into two pieces. And something fell out on the table in front of him, and he picked it up and looked at it, and he said it looked like a tooth. And he took it to the man that owned the company. I don't believe it was a big company, and showed it to him. And the man thought it was some kind of a little hoof or something. He didn't know what it was, and it was just curiosity. And my dad put in a little sample glass sample vial and kind of put it away. And we would get it's in a shoebox with rock samples. And when we were growing up, we'd get it out and look at it, and then look at the rocks, the different. In fact, there's even a core piece of a core sample in the shoebox. So some that you know, like as a kid, you'd ask your dad about. Yeah, yeah, of course, it had the some tiny fossils in it, so that was fascinating for us as kids, you know. And I forgot all about it. And a few years ago, I had just read Graham Chapman's Fingerprints of the Gods.
 
 [00:15:02] Art Bell:  
 Graham Hancock,
@@ -224,7 +224,7 @@ Yeah. So this one was tagged at I think 4,300 feet, and he was just seeing what 
 Well, how has this affected the two of you? You know, your dad, Bill, obviously, as you say, is sort of still nonplussed, but you and your brother.
 
 [00:21:45] Steve Smith:  
-We've talked about it. I mean, it's just you know what can you say? It's staggering implications. That I mean, that's I believe that I looked up that's Jurassic, you know, raptors and T. rex and all that mess. Hundred million. Yeah. Yes. Oh, yes. So you know, here humanoids of some type, a child back then, and you know the way the sedimentary rock forms, this thing had to have fallen down into the water, fallen on the bottom, and then layer after layer of sediment built up on it for millions and millions. This was in solid rock, you know. Right. You know what should we do from here? I wonder. In other words, I have no clue.
+We've talked about it. I mean, it's just you know what can you say? It's staggering implications. That I mean, that's I believe that I looked up that's Jurassic, you know, raptors and T. rex and all that mess. Hundred million. Yeah. Yes. Oh, yes. So you know, here humanoids of some type, a child back then, and you know the way the sedimentary rock forms, this thing had to have fallen down into the water, fallen on the bottom, and then layer after layer of sediment built up on it for millions and millions of years. This was in solid rock, you know. Right. You know what should we do from here? I wonder. In other words, I have no clue.
 
 [00:22:30] Art Bell:  
 Well, we have a lot of resources because we have a lot of investigative tools and people that are willing to devote time to examination of this sort of thing. Do you have any email address or any way for people to contact you if there is a resource that could develop this story?
@@ -854,7 +854,7 @@ I'll be honest, Mark.
 Mark. I'm Art.
 
 [01:27:58] Michael Horn:  
-Art. That's right. I get all excited about this stuff. I have not yet finished researching everything. To the best of my knowledge, what I found so far, the closest thing I can say to that is he was given dates for things which I will get to that were missed in some cases by four to five days at least, according to the searches I did on the internet as to when these things.
+Art. That's right. I get all excited about this stuff. I have not yet finished researching everything. To the best of my knowledge, what I found so far, the closest thing I can say to that is he was given dates for things which I will get to that were missed in some cases by four to five days at least, according to the searches I did on the internet as to when these things were happening.
 
 [01:28:19] Art Bell:  
 But that's as much of a miss as you've seen?
@@ -1511,13 +1511,13 @@ So you are the one sent forth by the publishers.
 And I want to do it. And I'm going to be in Laughlin at that International UFO Congress. I'm going to be speaking at MUFON in Los Angeles. There are links on our sites that give those dates.
 
 [02:28:28] Art Bell:  
-I have a feeling you're going to be a very popular speaker. All right, people can- is this book on Amazon? There's a link to people over to Amazon.
+I have a feeling you're going to be a very popular speaker. All right, people can- is this book on Amazon? Does the link take people over to Amazon?
 
 [02:28:39] Michael Horn:  
 I believe it is available on Amazon. Yes, we hope they'll go right to our site because we can fulfill the orders right away, and that's what the publishers, you know, would love to do. However, let them get it any way they can if they want it.
 
 [02:28:52] Art Bell:  
-Publishers are real open about that; they don't care how they sell it.
+Believe me, publishers are real open about that; they don't care how they sell it.
 
 [02:28:55] Michael Horn:  
 No, they
