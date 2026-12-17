@@ -539,7 +539,7 @@ Well, Dr. Gold is a very interesting fellow, and he has, you know, brought forth
 All right, doctor, hold tight right there. We're at the bottom of the hour, which is where we must break clockwise, and we'll be right back. My guest is Dr. Ronald Klatz, who says, Hey out there, if you can hang on another thirty years, you just might be around forever, immortality. This is Coast to Coast AM.
 
 [00:59:22] Ross Mitchell:  
-Art Bell in the Kingdom of Nye on the Wild Card Line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
+Call Art Bell in the Kingdom of Nye on the Wild Card Line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
 
 [00:59:39] Art Bell:  
 All right, back now to Doctor Klatz, Doctor. I don't want to bore in and stay on this subject, but with regard to hydrazine sulfate, do you think, as you know, Bob Guccione from Penthouse, I've had him on the air several times along, I might add, with Doctor Gold, make claims that would seem to suggest that hydrazine sulfate can do a lot more than just prevent wasting, though that is the main claim. But that it can actually cause remission, or would it? Would you think that the effect of the hydrazine sulfate would simply be to strengthen the immune system, causing spontaneous remission in some cases, or what?
