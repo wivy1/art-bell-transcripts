@@ -427,7 +427,7 @@ Oh, cool! Yeah, because in this book here, there's also has prayers on how to ma
 [00:38:58] Art Bell:  
 Well, I would be really. Thank you very much. I'd be very interested. Sure, I'll watch. I guess. So he's going to go up on top of a building, stand there for a long time, and then fall off. Is what she said. Now I have no idea if that's exactly really what's going to happen. But if he falls off, it seems to me, probably he's going to die. Now maybe he knows something I don't. But it sounds like a big squish thing to me. Live, huh? I'm Art Bell. This is Coast to Coast AM. Stay in your seats.
 
-[00:39:44] Ross Mitchell:  
+[00:39:44] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:40:21] Art Bell:  
@@ -1171,7 +1171,7 @@ They were.
 [01:18:13] Art Bell:  
 All right, hold on, Bryan. Bryan Jameison is here, and the research that he refers to is indeed irrefutable. I understand that a lot of Christians who believe in the traditional heaven and hell don't even want to hear about anything like this. But there is a lot of irrefutable evidence out there if you're willing to look.
 
-[01:19:20] Ross Mitchell:  
+[01:19:20] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [01:19:45] Art Bell:  
@@ -1819,7 +1819,7 @@ I have no doubts. But see, I haven't checked their work. I've made it a point no
 [01:56:27] Art Bell:  
 Yeah. All right. I'd like to take some phone calls if you're up for it in the next hour. Okay, good. Stick around. We'll do exactly that. My guest is Bryan Jameison, and it's interesting. I used to listen to other talk show hosts constantly, you know, religiously, in fact. And I haven't done that in years. I don't listen now to other talk show hosts for that exact reason. I just I don't want that influence. I don't want to be influenced at all by what I think and therefore what I say on the radio and what I explore on the radio, so I stopped doing that some years ago. I'm Art Bell from the High Desert.
 
-[01:57:05] Ross Mitchell:  
+[01:57:05] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:57:56] Art Bell:  
@@ -2149,7 +2149,7 @@ Yeah. So and I've also bumped onto people that have counterpart selves living li
 [02:14:57] Art Bell:  
 That's remarkable, and it answers so many questions if it's true, all right, hold tight. We'll be right back. Bryan Jameison is my guest. His book is The Search for Past Lives. There are many.
 
-[02:16:02] Ross Mitchell:  
+[02:16:02] Ross Mitchell (recording):  
 Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [02:16:49] Art Bell:  
