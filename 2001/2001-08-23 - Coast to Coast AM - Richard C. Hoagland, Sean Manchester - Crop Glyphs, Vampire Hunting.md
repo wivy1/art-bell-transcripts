@@ -775,7 +775,7 @@ And thank you for being there.
 [00:38:02] Art Bell:  
 Good night, my friend. You too. All right. Get to my website. Crawl, run. Get to my website. You're just not going to believe this stuff.
 
-[00:39:53] Ross Mitchell:  
+[00:39:53] Ross Mitchell (recording):  
 Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card Line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [00:40:23] Art Bell:  
@@ -877,8 +877,8 @@ Yes, I'm afraid so. That has been my experience over certainly more than three d
 [00:56:44] Art Bell:  
 All right, Bishop, hold it right there, and we'll take a bottom of the hour break. So many questions for the Bishop Sean Manchester coming to us all the way from Great Britain. Before it's over, we'll talk of vampires dark
 
-[00:57:42] Ross Mitchell:  
-Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+[00:57:42] Ross Mitchell (recording):  
+Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:59:01] Art Bell:  
 From Great Britain, my guest is Bishop Sean Manchester, who sounds so much like Father Malachi Martin in some ways that it gives me the chills. We're talking of things evil, good and evil, but a bit on the dark side tonight. So this kind gets to you. Why you are going to want to turn your radio off? Stay right where you are. Back now to the somewhat misty, probably cool atmosphere in Bishop Manchester, as part of England. Back to you, sir. A lot of people here in America say that there is no real evil. There is evil in the mind of man, as there is good, but there is no real evil, a separate entity, an evil entity, a devil, Satan. It's not real, Bishop.
