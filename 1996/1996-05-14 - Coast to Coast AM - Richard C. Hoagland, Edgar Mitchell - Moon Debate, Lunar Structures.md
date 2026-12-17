@@ -26,7 +26,7 @@ Yeah, I think I can agree that's poppycock.
 I think I can agree too.
 
 [00:00:54] Art Bell:  
-All right, so we start on a point of agreement. Otherwise, what I'd like to do is let this be fairly free-willing and and let you two have what Doctor, you did receive the photographs Richard sent, correct?
+All right, so we start on a point of agreement. Otherwise, what I'd like to do is let this be fairly freewheeling and and let you two have what Doctor, you did receive the photographs Richard sent, correct?
 
 [00:01:08] Edgar Mitchell:  
 Yes, I sent. I received the computer disk. I have run them through my computer and want to hear Richard describe what he what he has there. All
@@ -35,7 +35,7 @@ Yes, I sent. I received the computer disk. I have run them through my computer a
 Right, Richard.
 
 [00:01:19] Richard C. Hoagland:  
-Well, I'd like to hear what N has to say about what what we have saw and sent.
+Well, I'd like to hear what Ed has to say about what what we have saw and sent.
 
 [00:01:25] Edgar Mitchell:  
 I'd like to know what we're looking for. I I will make the statement that I saw no unusual artifacts, unnatural artifacts, and so if Richard thinks that there's evidence that they're there, I need to know what he considers that evidence.
@@ -53,7 +53,7 @@ Yeah, it's been it has been some time. No, it hasn't been quite twenty five year
 The last time I saw you was with Carol Rosin,
 
 [00:02:13] Edgar Mitchell:  
-As a matter of fact. we were the same event in New York here about seven or eight years ago or less with talking about the pyramids
+As a matter of fact. we were at the same event in New York here about seven or eight years ago or less with talking about the pyramids
 
 [00:02:27] Richard C. Hoagland:  
 On Mars. You mean?
@@ -182,7 +182,7 @@ To
 Those. I don't have all those numbers. I have the well, the NASA numbers. Let me answer this question: Which types of photos are you comparing with? Okay, really only the originals here that are
 
 [00:19:16] Richard C. Hoagland:  
-Vital. Yeah, these these are the color prints that were made from the reversal film that all of you took to the moon during all the missions. All the color film was a a transparency reversal film. It was equivalent to Ektachrome X ASA 64, and the original transparencies when they were the film was brought home and developed in in Houston in the in the lab there by Underwood and his guys. This was then a a slide a 70 millimeter slide in essence, and then from those slides, inter negatives were produced. From the inter negatives, prints were made. So we're down third generation now. Johnston's prints are directly from those inter negatives, so they're third generation pristine, you know, held in a vault for 30 years. The NSSDC prints are, next generation unknown numbers of intermediate masters have been pulled from the from the archived originals in Houston, and so there had been grain buildup. But what's really remarkable, Ed, is that the same general features on this one photo we've had time to look at and compare, 9301, are there on both sets of prints separated by 30 years. And on the second set of prints that we got from Bobby Tice at NSSDC on my way down about a month ago to a meeting with Sarah McClendon, he literally sat in the parking lot to hand me these photos. And when we got back here a week later, we compared them. You know, they're from the originals that Constand had given me, and from the copy that Tice had given me that's 30 years younger, and the same general features above the horizon, north of you, putting up the TV camera, are present on both sets of images. Well, that is reaffirming to me that we're looking at physics and not something that we're doing in the computer or something that crept in in the lab in one batch. You know, it's kind of checking that you wanted to make sure you're looking at
+Vital. Yeah, these these are the color prints that were made from the reversal film that all of you took to the moon during all the missions. All the color film was a a transparency reversal film. It was equivalent to Ektachrome X ASA 64, and the original transparencies when they were the film was brought home and developed in in Houston in the in the lab there by Underwood and his guys. This was then a a slide a 70 millimeter slide in essence, and then from those slides, inter negatives were produced. From the inter negatives, prints were made. So we're down third generation now. Johnston's prints are directly from those inter negatives, so they're third generation pristine, you know, held in a vault for 30 years. The NSSDC prints are, next generation unknown numbers of intermediate masters have been pulled from the from the archived originals in Houston, and so there had been grain buildup. But what's really remarkable, Ed, is that the same general features on this one photo we've had time to look at and compare, 9301, are there on both sets of prints separated by 30 years. And on the second set of prints that we got from Bobby Tice at NSSDC on my way down about a month ago to a meeting with Sarah McClendon, he literally sat in the parking lot to hand me these photos. And when we got back here a week later, we compared them. You know, they're from the originals that Johnston had given me, and from the copy that Tice had given me that's 30 years younger, and the same general features above the horizon, north of you, putting up the TV camera, are present on both sets of images. Well, that is reaffirming to me that we're looking at physics and not something that we're doing in the computer or something that crept in in the lab in one batch. You know, it's kind of checking that you wanted to make sure you're looking at
 
 [00:21:17] Edgar Mitchell:  
 Science. I can't agree with that. I agree that it is physics of something. I'm not quite sure it's physics of the moon. The what would be far more telling if we're looking at a physical object that virtually every photograph taken with every camera in a particular direction of that object would show it, and the in the frame thirty years later or a different generation, but regardless of which camera or which film, black and white, color, if it was of the same object and a physical object, then it should show up in that picture. And that's a more important question to me than whether a different generation thirty years later it's preserved.
@@ -287,7 +287,7 @@ Yep, absolutely.
 And what we're looking at may be so thin in terms of density that the stuff we're seeing Ed could be tens of miles away from you, and you had no hope of ever physically walking up to it and putting your glove on it. That's consistent with these surface pictures, which is why I was so excited when Johnston gave them to us and we found what appears to be on them.
 
 [00:34:08] Edgar Mitchell:  
-Okay, fine. Let me continue my description here. The if we look to the east end of our little rectangular strap, the east of it goes to the edge of Cone Crater, which is a crater about five to six hundred feet above the surface that we climbed up to investigate. The west end of it is a little past where the lunar module landed, about 150 yards beyond where the lunar module Antares is sitting on the surface, and that's where ALSEP station, our scientific station and telemetry station, was set up. So it's that region that we physically traversed and did a lot of work. Now, Richard is relying rather heavily on the pan that we took in the vicinity of of the lunar module. We took actually a pan about every 15 minutes or less, so there are dozens of pans.
+Okay, fine. Let me continue my description here. The if we look to the east end of our little rectangular strip, the east of it goes to the edge of Cone Crater, which is a crater about five to six hundred feet above the surface that we climbed up to investigate. The west end of it is a little past where the lunar module landed, about 150 yards beyond where the lunar module Antares is sitting on the surface, and that's where ALSEP station, our scientific station and telemetry station, was set up. So it's that region that we physically traversed and did a lot of work. Now, Richard is relying rather heavily on the pan that we took in the vicinity of of the lunar module. We took actually a pan about every 15 minutes or less, so there are dozens of pans.
 
 [00:35:16] Richard C. Hoagland:  
 Right. We have the green books.
@@ -407,7 +407,7 @@ There are other details.
 That's misleading.
 
 [00:47:31] Richard C. Hoagland:  
-In the seismic data, there were patterns observed to this ringing. The seismometers had an X, Y, and Z axis sensor. It could detect motion up and down, left and right, and back and forth. In terms of looking at the alignment of these sensors from mission to mission to mission, what Layton and his colleagues in a series of papers noted was there appeared to be an alignment to the ringing, consistent with a geometry, and that geometry is reflected and is consistent with what we're seeing in the photographs, particularly the orbital photographs that we looked at and that we presented in Washington at the press conference. Now this is all preliminary. I'm not saying this is conclusive. I'm saying it's purely preliminary. Arthur, and you're
+In the seismic data, there were patterns observed to this ringing. The seismometers had an X, Y, and Z axis sensor. It could detect motion up and down, left and right, and back and forth. In terms of looking at the alignment of these sensors from mission to mission to mission, what Latham and his colleagues in a series of papers noted was there appeared to be an alignment to the ringing, consistent with a geometry, and that geometry is reflected and is consistent with what we're seeing in the photographs, particularly the orbital photographs that we looked at and that we presented in Washington at the press conference. Now this is all preliminary. I'm not saying this is conclusive. I'm saying it's purely preliminary. Arthur, and you're
 
 [00:48:21] Edgar Mitchell:  
 Really misleading when you are pushing it in this direction. Consistency is one thing, but claiming that something above the surface is what is affecting this is really pushing your data down the
@@ -449,7 +449,7 @@ By the way, anomalies is a nice catch-all phrase. I know it. If we're not lookin
 I think that's what you're looking at is optical.
 
 [00:52:19] Richard C. Hoagland:  
-Well, but wait a minute. We've had four years of a lot of people, a lot of photographic experts that have looked at this film. We had eight scientists standing with us on the day as of the National Press Club in Washington. People who don't want to look silly and get egg on their face, who did not commit to go in public and talk about this without a lot of soul searching and a lot of looking at this data. You mean we're all mistaking this? We're you're the only one that can be right about this, and we all.
+Well, but wait a minute. We've had four years of a lot of people, a lot of photographic experts that have looked at this film. We had eight scientists standing with us on the dais of the National Press Club in Washington. People who don't want to look silly and get egg on their face, who did not commit to go in public and talk about this without a lot of soul searching and a lot of looking at this data. You mean we're all mistaking this? We're you're the only one that can be right about this, and we all.
 
 [00:52:43] Edgar Mitchell:  
 I don't know. Not saying that at all. Not saying that at all. But I am saying that you're pushing your data much, much too hard. That there's got to be other explanation.
@@ -590,7 +590,7 @@ Is a several hundred-page document with a section related specifically to the im
 That may that may be true, Richard. We have been told with the fact that it's written in a record.
 
 [01:09:49] Richard C. Hoagland:  
-What I'm saying is that the act itself provides, in law, the mechanism for the administrator, for whom you work, for whom you sign documents. All right, to restrict dissemination of this information if it ever came to pass. Now, the the problem I'm having is that you know we're all lawful individuals. We all presume we operate under the law. If this, in fact, was a a a a reality, then sitting on the radio this morning, you could not, in consonance with what you had signed, admit to the presence of remarkable anomalies there, in consonance with the administrator's classification. Well, he is
+What I'm saying is that the act itself provides, in law, the mechanism for the administrator, for whom you work, for whom you sign documents. All right, to restrict dissemination of this information if it ever came to pass. Now, the the problem I'm having is that you know we're all lawful individuals. We all presume we operate under the law. If this, in fact, was a a a a reality, then sitting on the radio this morning, you could not, in conscience with what you had signed, admit to the presence of remarkable anomalies there, in consonance with the administrator's classification. Well, he is
 
 [01:10:33] Edgar Mitchell:  
 Putting it way out of context. Let's say that at the time that was done, it was undoubtedly considered a prudent policy to write such a thing into effect. In practice, what has happened, however, is that I know of no administrators since that time who have really considered, as far as operating as crews and people on the job doing it, had utterly no effect on us whatso ever. All
@@ -599,7 +599,7 @@ Putting it way out of context. Let's say that at the time that was done, it was 
 Right, there's one
 
 [01:11:06] Edgar Mitchell:  
-Final answer. And I have signed nothing that suggests that I am aware of that or that I am be circumspect in what I say. It simply doesn't exist. Okay, that is a bit of theoretical structure in 40 years that has virtually no practical bearing on what we're talking.
+Final answer. And I have signed nothing that suggests that I am aware of that or that I am required to be circumspect in what I say. It simply doesn't exist. Okay, that is a bit of theoretical structure in 40 years that has virtually no practical bearing on what we're talking.
 
 [01:11:29] Richard C. Hoagland:  
 I am quoting from the law, the enabling legislation. That's enabling on page on page 11 in section I. It says the administration, meaning NASA, shall be considered a defense agency of the United States. Now we always operated on the assumption. When I was with CBS, I absolutely would have sworn on a stack of Bibles and Korans that NASA was the civilian agency for space exploration in the government of the United States. Literally a few days ago, when I read this carefully, I was stunned to see in the in the language, the actual act says that NASA shall be considered a defense agency of the United States.
@@ -620,7 +620,7 @@ In principle, I think you may be right, if that language that you've just read.
 It's
 
 [01:13:15] Edgar Mitchell:  
-On the left. Dan, however, in in practice, that simply is not the way it happened. That isn't the way sites were selected. That isn't the way missions were chosen. That sort of knowledge that you're talking about might have existed, simply didn't exist. How it have existed in the first place, simply didn't exist. It didn't operate. So what we're getting awfully close to in this discussion is some more of the great conspiracy theories, which we hear a lot of floating around the country at this point, which simply don't hold water. They they should be looked at. I don't want to dismiss them till they're out of hand. Yes, there are people within government who might hold that point of view, but very frankly, in this particular area, in in going to the moon during the Apollo program, during the entire NASA program, that sort of conspiracy and that sort of cover up simply did not have it. those rules. All right, we didn't. However,
+On the left. Dan, however, in in practice, that simply is not the way it happened. That isn't the way sites were selected. That isn't the way missions were chosen. That sort of knowledge that you're talking about might have existed, simply didn't exist. How it have existed in the first place, simply didn't exist. It didn't operate. So what we're getting awfully close to in this discussion is some more of the great conspiracy theories, which we hear a lot of floating around the country at this point, which simply don't hold water. They they should be looked at. I don't want to dismiss them totally out of hand. Yes, there are people within government who might hold that point of view, but very frankly, in this particular area, in in going to the moon during the Apollo program, during the entire NASA program, that sort of conspiracy and that sort of cover up simply did not have it. those rules. All right, we didn't. However,
 
 [01:14:16] Art Bell:  
 Gentlemen, I've got to break in. We've got one more hour. If you can both give us one more hour-
