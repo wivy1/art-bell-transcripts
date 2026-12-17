@@ -142,7 +142,7 @@ And I want to know why the government is holding the 911 recordings back because
 [00:19:23] Art Bell:  
 I suppose it's all, quote, part of the investigation, right? Now the criminal investigation, end quote. But you know, who knows? I agree with you. I don't see why we can't get to hear these things. It doesn't seem like it would compromise an investigation. Listen, I got to run. Thank you. Take care. I'm Art Bell. This is Coast to Coast AM.
 
-[00:19:44] Ross Mitchell:  
+[00:19:44] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:20:36] Art Bell:  
@@ -1579,7 +1579,7 @@ Sure.
 [01:59:28] Art Bell:  
 Stay right where you are. We will be right back. Coast to Coast AM in the nighttime.
 
-[01:59:40] Ross Mitchell:  
+[01:59:40] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [02:00:17] Art Bell:  
