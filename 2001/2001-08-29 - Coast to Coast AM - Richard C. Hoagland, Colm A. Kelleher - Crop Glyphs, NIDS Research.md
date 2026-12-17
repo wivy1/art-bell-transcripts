@@ -8,7 +8,7 @@
 I'm with Art Bell on the Premiere Radio Networks.
 
 [00:00:06] Art Bell:  
-Good morning. If you want to see what everybody's talking about, join us at `artbell.com`. That's my website, `artbell.com`. When you get there, click on tonight's, click on program tonight's guest. The name Richard C. Hoagland, you'll see, and then, let me see, and then it says topic crop glyph images. Click on those. Go down to I don't know image number two first because that'll blow your mind. That's the new glyph with the apparent answer from the Arecibo message in '74 right in front of that telescope. The physical picture of it. Then go down to image number three and you'll see a detailed presentation of the Arecibo message and the Chilbolton glyph. Take a look at that, and then if that's not enough for you, go down to image number seven, and you will see the complexity on the ground that would have been required in the middle of the night to produce something as complicated as what's in that field. I say impossible. Well, nothing's impossible, but very nearly impossible. I think that's the real McCoy. That's what everybody's talking about. In a moment, coming up, we've got Colm Kelleher from NIDS. He is the deputy administrator of the National Institute of Discovery Science. He runs day-to-day operations. He's their researcher. He's going to obviously have something to say about this and related topics, animal mutilations, what went on in New Jersey. There's just a lot going on out there right now, and I imagine they're having a big debate. We'll hear all about it. Now, from across the hill in Las Vegas, from NIDS, which is now actually is honored to be the first and only reporting number in the official FAA manual for UFO-related stuff. You know, for pilots and FAA people to report are actually listed in the FAA manual. What an honor, huh? NIDS has come a long way, and with it, Colm Kelleher, the deputy administrator and researcher for NIDS, welcome back to the program, Colm.
+Good morning. If you want to see what everybody's talking about, join us at `artbell.com`. That's my website, `artbell.com`. When you get there, click on tonight's, click on program tonight's guest. The name Richard C. Hoagland, you'll see, and then, let me see, and then it says topic crop glyph images. Click on those. Go down to, I don't know, image number two first, because that'll blow your mind. That's the new glyph with the apparent answer from the Arecibo message in '74 right in front of that telescope. The physical picture of it. Then go down to image number three and you'll see a detailed presentation of the Arecibo message and the Chilbolton glyph. Take a look at that, and then if that's not enough for you, go down to image number seven, and you will see the complexity on the ground that would have been required in the middle of the night to produce something as complicated as what's in that field. I say impossible. Well, nothing's impossible, but very nearly impossible. I think that's the real McCoy. That's what everybody's talking about. In a moment, coming up, we've got Colm Kelleher from NIDS. He is the deputy administrator of the National Institute of Discovery Science. He runs day-to-day operations. He's their researcher. He's going to obviously have something to say about this and related topics, animal mutilations, what went on in New Jersey. There's just a lot going on out there right now, and I imagine they're having a big debate. We'll hear all about it. Now, from across the hill in Las Vegas, from NIDS, which is now actually is honored to be the first and only reporting number in the official FAA manual for UFO-related stuff. You know, for pilots and FAA people to report are actually listed in the FAA manual. What an honor, huh? NIDS has come a long way, and with it, Colm Kelleher, the deputy administrator and researcher for NIDS, welcome back to the program, Colm.
 
 [00:02:17] Colm Kelleher:  
 Great to be here again, Art.
@@ -20,7 +20,7 @@ Well, gosh, Colm, it's kind of an interesting time.
 Yeah, it seems like a lot is happening.
 
 [00:02:27] Art Bell:  
-Yeah, a lot is happening, and I guess we could begin with this incredible Chilbolton glyph. That's what we're calling it. It doesn't-it doesn't really seem like a traditional crop circle to us, so we're calling it a glyph. But it's in crop, so I don't know. I don't know. What's your take? What do you think? When did you hear about it? What's going on?
+Yeah, a lot is happening, and I guess we could begin with this incredible Chilbolton glyph. That's what we're calling it. It doesn't-it doesn't really seem like a traditional crop circle to us, so we're calling it a glyph. But it's in crops, so I don't know. I don't know. What's your take? What do you think? When did you hear about it? What's going on?
 
 [00:02:49] Colm Kelleher:  
 Well, we heard about it about a week ago or less than a week ago, and since then, it's provoked probably the most intense discussion on our email lists, that I've seen in a long time. In other words, our science advisory board with backgrounds in physics, and a lot of consultants have chimed in on this topic. And the main point of argument is how could it be done? And most of the arguments have focused on whether it could be done successfully from the air by a government aircraft.
@@ -44,7 +44,7 @@ Oh yes.
 To us that was a departure because of the technical perfection.
 
 [00:04:53] Art Bell:  
-You want to hear something interesting that somebody wrote to me about that, and this is just speculation about the 409 circles.
+You want to hear something interesting that somebody wrote to me about that? And this is just speculation about the 409 circles.
 
 [00:05:00] Colm Kelleher:  
 Sure.
@@ -53,10 +53,10 @@ Sure.
 It says if I'm right about the 409 circles being a geometric representation of the 409 elements that structure the universe, I predict that when they investigate, they will find a trace amount of each of those elements in each circle.
 
 [00:05:19] Colm Kelleher:  
-Now that I haven't heard before,
+Now that I haven't heard before.
 
 [00:05:22] Art Bell:  
-Right? Nor have I. I wasn't even aware that 409 elements made up the universe.
+Right, nor have I. I wasn't even aware that 409 elements made up the universe.
 
 [00:05:29] Colm Kelleher:  
 But the you know the head of SEPRA, which is a French organization, dedicated to the study of UFOs and other things, but it was funded originally by the French government, and it is still in existence, but on a much lower level than it used to be. The head of SEPRA is Jean-Jacques Velasco. Several years ago, he wrote a very interesting paper on the electromagnetic requirements of creating crop circles or crop formations or glyphs from an aircraft, and in other words, he put in some of the physics and some of the electromagnetic requirements. There's been a lot of discussion on our list from people who are very sympathetic to the idea that this may be some form of weapon or some form of instrumentation that's being tested and calibrated and perfected over several years. And the question of why it would be used for so long, obviously, is an interesting one.
@@ -101,10 +101,10 @@ And it's I can't actually see the triple helical DNA, but I do know that triple 
 Colm, this is unambiguously intended to be an answer to the Arecibo signal. You would agree with that, certainly.
 
 [00:10:01] Colm Kelleher:  
-Definitely. Yeah, definitely.
+Definitely.
 
 [00:10:02] Art Bell:  
-All right. So, if government, if some government did this from a plane with some new experimental technology, why would they do this? I mean, why would they do this? Why would they provide an answer to what was sent from Arecibo? Why would a government do that? I can see they might make circles. They might do other things, but why would they? Why would they do this? That doesn't make sense.
+Yeah, definitely. All right. So, if government, if some government did this from a plane with some new experimental technology, why would they do this? I mean, why would they do this? Why would they provide an answer to what was sent from Arecibo? Why would a government do that? I can see they might make circles. They might do other things, but why would they? Why would they do this? That doesn't make sense.
 
 [00:10:30] Colm Kelleher:  
 Well, I think you could certainly look at it from the humor because really, you know, the particularly the humanoid figure stuck in there with the large head, which is very classical Hollywood. You could also point out that silicon has been for decades has been discussed in the science fiction literature as the alternative to carbon based life.
@@ -258,7 +258,7 @@ From my memory, and I'm really going on my memory, he did find differences in wh
 Well, you know, I just I don't know what to say about all this except that obviously we've turned a corner with this thing. Up until now, they've been mysterious. They've been beautiful. They've been a puzzle. Everybody's, you know, but all of a sudden you've got you turn a corner. I mean, you've got a face, and then you've got this incredible answer to Arecibo's message. Unambiguously, it's a it's turning a corner.
 
 [00:26:11] Colm Kelleher:  
-Yeah, I think it's definitely a new level of sophistication, and beginning with that Milk Hill formation with the 409 circles, I think that quickly followed by the face, which in turn was quickly followed by these the Arecibo glyph. I think yes, we have turned a corner in terms of sophistication. Prior to that, I did not see anything this summer that really raised any interest. Certainly, there was no discussion in our group on crop formations up till the appearance of the face, actually. And then we backtrack to talk about the Mill Hill formation too.
+Yeah, I think it's definitely a new level of sophistication, and beginning with that Milk Hill formation with the 409 circles, I think that's quickly followed by the face, which in turn was quickly followed by these- the Arecibo glyph. I think yes, we have turned a corner in terms of sophistication. Prior to that, I did not see anything this summer that really raised any interest. Certainly, there was no discussion in our group on crop formations up till the appearance of the face, actually. And then we backtracked to talk about the Milk Hill formation, too.
 
 [00:26:50] Art Bell:  
 Any comments on the face itself, other than the technical aspects of how it might have been made? How does the face strike you?
@@ -267,7 +267,7 @@ Any comments on the face itself, other than the technical aspects of how it migh
 Well, I've got a printout on my wall which I'm looking right at right now. I just printed it out from the Crop Circle Connector website, and to me, my interpretation is that it looks definitely human, and it looks like a almost like a teenager looking out through a very very small window. And I know there's been lots of interpretations about sure pre you know Neanderthal type features and this kind of thing, but as I'm looking at right across the room and I it's you know it's a superficial look. That's what I see. It's just a young boy just looking out a small window, with an expression that is not particularly happy.
 
 [00:27:52] Art Bell:  
-What do you think the media ultimately is going to? There is a warming up that's going on right now. I mean, it's been on Fox, you know, it's been on CNN.
+What do you think the media ultimately is going to do? There is a warming up that's going on right now. I mean, it's been on Fox, you know, it's been on CNN.
 
 [00:28:02] Colm Kelleher:  
 Yeah.
