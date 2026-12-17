@@ -2177,7 +2177,7 @@ Area 51.
 Yeah, that's right. Were you an employee, or are you now?
 
 [01:51:48] Caller 14:  
-I a former employee. Former employee. I was let go on a medical discharge about a week ago, and I've kind of been running across the country. Oh man, I don't know where to start. They're gonna they'll triangulate on this position really really soon.
+I'm a former employee. Former employee. I was let go on a medical discharge about a week ago, and I've kind of been running across the country. Oh man, I don't know where to start. They're gonna they'll triangulate on this position really really soon.
 
 [01:52:11] Art Bell:  
 So you can't spend a lot of time on the phone. So give us something quick.
@@ -3530,7 +3530,10 @@ All right, Tony. Bless your heart. I thank you for coming on the air and telling
 Thank you, Art.
 
 [02:42:32] Art Bell:  
-That's Tony Howell at our network in Oregon. So, my transmitter didn't blow up, even though it acted like it blew up because it lost everything. My transmitter lost everything, and the network using the same satellite to transfer it to New Jersey, did not lose it, but it wasn't because of anything that happened here. It was because the satellite itself, they say, lost Earth, the link to Earth, didn't know where Earth was anymore, or at least a portion of it, and took about a quarter of the totality of the channels, 250, off the air. Now, is that weird or what? All right, what I'm going to do is my I'm going to do my little commercial set here, and then I want the folks at the network to back it up at least two minutes, at least two minutes or more before failure, and I want to replay that, and I want to hear it myself. I want to hear it myself. So I'm going to be listening to it down here. So if the network would please prepare to do that on my Area 51 line, you're on the air. Hello.
+That's Tony Howell at our network in Oregon. So, my transmitter didn't blow up, even though it acted like it blew up because it lost everything. My transmitter lost everything, and the network using the same satellite to transfer it to New Jersey, did not lose it, but it wasn't because of anything that happened here. It was because the satellite itself, they say, lost Earth, the link to Earth, didn't know where Earth was anymore, or at least a portion of it, and took about a quarter of the totality of the channels, 250, off the air. Now, is that weird or what? All right, what I'm going to do is my I'm going to do my little commercial set here, and then I want the folks at the network to back it up at least two minutes, at least two minutes or more before failure, and I want to replay that, and I want to hear it myself. I want to hear it myself. So I'm going to be listening to it down here. So if the network would please prepare to do that.
+
+[02:43:39] Art Bell (recording):  
+On my Area 51 line, you're on the air. Hello.
 
 [02:43:43] Caller 14 (recording):  
 Hello, Art.
@@ -3551,7 +3554,7 @@ Area 51.
 Yeah, that's right. Were you an employee, or are you now?
 
 [02:43:59] Caller 14 (recording):  
-I, a former employee. Former employee. I was let go on a medical discharge about a week ago, and I've kind of been running across the country. Oh man, I don't know where to start. They're gonna they'll triangulate on this position really really soon.
+I'm a former employee. Former employee. I was let go on a medical discharge about a week ago, and I've kind of been running across the country. Oh man, I don't know where to start. They're gonna they'll triangulate on this position really really soon.
 
 [02:44:22] Art Bell (recording):  
 You can't spend a lot of time on the phone, so give us something quick.
