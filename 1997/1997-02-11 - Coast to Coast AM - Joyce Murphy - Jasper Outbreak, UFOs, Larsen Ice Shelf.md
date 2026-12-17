@@ -1543,10 +1543,16 @@ You are listening to Coast to Coast AM with Art Bell. Listeners west of the Rock
 Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:25:05] Art Bell:  
-Well, good morning. We just finished doing two hours with Joyce Murphy on a very very strange subject. Students suddenly collapsing after being on a playground in a little town called Jasper, Arkansas. Confirmation from people in Jasper. Confirmation apparently of some kind of substance detected in their bloodstream and their urine. Very strange story. Not possible to repeat it all now. A follow-up. Somebody called about children in Southern California succumbing to bacterial infection. And sure enough, here is a newspaper story sent by Melissa at KXNT in Las Vegas. Dear Art, here's a story about the bacteria in California. Bacterial infection leaves two children gravely ill. It says, and they have no idea what it is. They're trying to trying to figure out what it is. Officials at the San Diego County Health Department said experts do not know why some people develop infections and some don't. Strange occurrences around our nation, folks. We will go to open lines here shortly tomorrow night. Whitley Strieber on two very, very important topics. One, asteroids. There's a lot going on with asteroids, and I mean not just the movie coming up, but real close encounters, maybe too close for comfort. We'll talk about that tomorrow night. In addition, the Larsen ice shelf in in the Antarctic is thought to be breaking up. I know, you think I'm crazy. I've got the AP story on it here, and Whitley will fill you in tomorrow night. That's right. The Larsen ice shelf in the Antarctic is breaking up. So anyway, open lines coming up shortly. No, I don't care to talk about O.J. Simpson. If you want to, you can. O.J. Simpson's comment yesterday: This is far from over. Referring, of course, to the 33 and a half million he owes now. I guess to me it sounded like a threat that he's going to keep the subject alive in front of the American people, no matter what. Well, all right. We're going to go to open lines now. I was on vacation, as you know, and I'm back now. Was in Mazatlán down in Mexico, and had a blast. Here's a fax from Bob in El Paso, Texas. Dear Art, I'm Bob from El Paso. I too just returned from Mazatlán. I was there February 2nd through the 9th. Had to leave on the 9th because all the rooms everywhere were booked up. But I still caught the first edge of Mardi Gras, or Carnival, as it's known down there. And yes, indeed, I was there for Carnival. And he wanted to look me up. You know, it blew my mind. But there I was in Mazatlán, and I was getting recognized. I'm a radio guy, and I was getting-I had people. I mean, it's 2,000 miles south, or 1,500, 2,000, whatever it is, away down there, and below the tip of Baja, and people were recognizing me, taking photographs. Unbelievable! But it was a blast. Carnival was going on, and everybody was in a very festive mood, and they get wild. I will never ever understand the the theory behind a carnival or a Mardi Gras, if you will, which basically is that you go out and party really hard, and you party and you party and you party and you party, and it gets wilder and wilder and wilder, and more sinful, until you get to Ash Wednesday, and then on Ash Wednesday, I guess you stop all of that and you repent, and think about that which you have just done. But this occurs on a yearly basis. In other words, you do evil, you do sin, and then you get clean on Ash Wed beginning on Ash Wednesday. And I've never quite fully understood the psychology of that, or maybe I maybe I do. Strange, anyway. And of course, Mardi Gras in full swing right now. I would imagine. Well, or just ended. Somebody might call from New Orleans. Let me know what the deal is. I guess it really just at midnight it would have ended. Ash Wednesday. Now, strange. Anyway, it was going on in in Mazatlán, and then to make matters even stranger, Mexican MTV was there set up, and every teenager from a gazillion miles away somehow knew they were there, and so there were Mexican teenagers all over the place, all over the place. Matter of fact, I took a lot of photographs. We'll probably publish some of those for you. But it was a good trip. So back in the saddle again. Open lines. Anything you want to talk about is fine with me, except O.J. Simpson. West of the Rockies, you're on the air. Hello.
+Well, good morning. We just finished doing two hours with Joyce Murphy on a very very strange subject. Students suddenly collapsing after being on a playground in a little town called Jasper, Arkansas. Confirmation from people in Jasper. Confirmation apparently of some kind of substance detected in their bloodstream and their urine. Very strange story. Not possible to repeat it all now. A follow-up. Somebody called about children in Southern California succumbing to bacterial infection. And sure enough, here is a newspaper story sent by Melissa at KXNT in Las Vegas. Dear Art, here's a story about the bacteria in California. Bacterial infection leaves two children gravely ill. It says, and they have no idea what it is. They're trying to trying to figure out what it is. Officials at the San Diego County Health Department said experts do not know why some people develop infections and some don't. Strange occurrences around our nation, folks. We will go to open lines here shortly tomorrow night. Whitley Strieber on two very, very important topics. One, asteroids. There's a lot going on with asteroids, and I mean not just the movie coming up, but real close encounters, maybe too close for comfort. We'll talk about that tomorrow night. In addition, the Larsen ice shelf in the Antarctic is thought to be breaking up. I know, you think I'm crazy. I've got the AP story on it here, and Whitley will fill you in tomorrow night. That's right. The Larsen ice shelf in the Antarctic is breaking up. So anyway, open lines coming up shortly. No, I don't care to talk about O.J. Simpson. If you want to, you can. O.J. Simpson's comment yesterday: This is far from over. Referring, of course, to the 33 and a half million he owes now. I guess to me it sounded like a threat that he's going to keep the subject alive in front of the American people, no matter what. Well, all right. We're going to go to open lines now. I was on vacation, as you know, and I'm back now. Was in Mazatlán down in Mexico, and had a blast. Here's a fax from Bob in El Paso, Texas. Dear Art, I'm Bob from El Paso. I too just returned from Mazatlán. I was there February 2nd through the 9th. Had to leave on the 9th because all the rooms everywhere were booked up. But I still caught the first edge of Mardi Gras, or Carnival, as it's known down there. And yes, indeed, I was there for Carnival. And he wanted to look me up. You know, it blew my mind. But there I was in Mazatlán, and I was getting recognized. I'm a radio guy, and I was getting-I had people. I mean, it's 2,000 miles south, or 1,500, 2,000, whatever it is, away down there, and below the tip of Baja, and people were recognizing me, taking photographs. Unbelievable! But it was a blast. Carnival was going on, and everybody was in a very festive mood, and they get wild. I will never ever understand the theory behind a carnival or a Mardi Gras, if you will, which basically is that you go out and party really hard, and you party and you party and you party and you party, and it gets wilder and wilder and wilder, and more sinful, until you get to Ash Wednesday, and then on Ash Wednesday, I guess you stop all of that and you repent, and think about that which you have just done. But this occurs on a yearly basis. In other words, you do evil, you do sin, and then you get clean on Ash Wed beginning on Ash Wednesday. And I've never quite fully understood the psychology of that, or maybe I maybe I do. Strange, anyway. And of course, Mardi Gras in full swing right now. I would imagine. Well, or just ended. Somebody might call from New Orleans. Let me know what the deal is. I guess it really just at midnight it would have ended. Ash Wednesday. Now, strange. Anyway, it was going on in Mazatlán, and then to make matters even stranger, Mexican MTV was there set up, and every teenager from a gazillion miles away somehow knew they were there, and so there were Mexican teenagers all over the place, all over the place. Matter of fact, I took a lot of photographs. We'll probably publish some of those for you. But it was a good trip. So back in the saddle again. Open lines. Anything you want to talk about is fine with me, except O.J. Simpson. West of the Rockies, you're on the air. Hello.
 
 [01:30:54] Caller 12:  
-Hello. Yes, sir, Mr. Bell, sir. Yes. Yes, I've been listening with interest. I think you have a very interesting show and share a lot of good information with American people. And I'm wondering if you said if a person has information on what's happening in Jasper to call in.
+Hello. Yes, sir, Mr. Bell, sir?
+
+[01:30:56] Art Bell:  
+Yes.
+
+[01:30:58] Caller 12:  
+Yes, I've been listening with interest. I think you have a very interesting show and share a lot of good information with American people. And I'm wondering if you said if a person has information on what's happening in Jasper to call in?
 
 [01:31:15] Art Bell:  
 Yes. Oh, absolutely, yes.
@@ -1582,13 +1588,13 @@ Well, no. The main thing is that I think there's a basic misunderstanding here.
 What are we misunderstanding?
 
 [01:32:10] Caller 12:  
-Well, the first of all, let let me ask you, sir. You are a patriotic man.
+Well, the first of all, let me ask you, sir. You are a patriotic man.
 
 [01:32:17] Art Bell:  
-I don't know. What does that mean? That I I love my country? Yes, I do.
+I don't know. What does that mean? That I love my country? Yes, I do.
 
 [01:32:25] Caller 12:  
-Yes. Well, of course you do. We we know that you are a patriotic man, and we we feel that that you would understand certain certain necessities, certain things.
+Yes. Well, of course you do. We know that you are a patriotic man, and we feel that you would understand certain necessities, certain things.
 
 [01:32:38] Art Bell:  
 Look, whether I am or not is not material to what you have to say. You called here to talk on the air in front of millions of people about something. So go ahead and spit it out.
@@ -1603,7 +1609,7 @@ Necessary to make our schoolkids sick.
 Well, we have a certain experimentation. But the title, the Title 50, we have to understand is what you know. The government, what the government has put forth is, you, you would, I'm sure you would agree, is good for the American people.
 
 [01:33:33] Art Bell:  
-No, no, I, I, I wouldn't agree with that at all. No.
+No, no, I wouldn't agree with that at all. No.
 
 [01:33:37] Caller 12:  
 Well,
@@ -1612,25 +1618,25 @@ Well,
 Why would it be good? Why would it be good for the American people for them to be experimented on with chemical or biological agents, why would that be good?
 
 [01:33:47] Caller 12:  
-Well, the the bottom card here is civilian control.
+Well, the bottom card here is civilian control.
 
 [01:33:53] Art Bell:  
 National security.
 
 [01:33:54] Caller 12:  
-Well, we it it is a it's a it's a double thing here. It's sir, it's civilian control, and we need to know you know how these agents will react. But it's also for civilian control. Now, can you imagine what would happen if we had a rebellion against the executive branch of the government, for instance?
+Well, we- it is a- it's a double thing here. It's- sir, it's civilian control, and we need to know you know how these agents will react. But it's also for civilian control. Now, can you imagine what would happen if we had a rebellion against the executive branch of the government, for instance?
 
 [01:34:15] Art Bell:  
-Oh, I see. So in other oh, I think I've got you now. Here is a way to disable civilians if they get a little rebellious. Why we just give them all headaches and have them fall down on the floor, and they get rashes and sick, and who's going to rebel under those circumstances? Do I have that about right?
+Oh, I see. So in other words- oh, I think I've got you now. Here is a way to disable civilians if they get a little rebellious. Why we just give them all headaches and have them fall down on the floor, and they get rashes and sick, and who's going to rebel under those circumstances? Do I have that about right?
 
 [01:34:34] Caller 12:  
 Well, well, yes.
 
 [01:34:37] Caller 12:  
-It's true that I'm not fully, fully comfortable with all the aspects of of this.
+It's true that I'm not fully, fully comfortable with all the aspects of this.
 
 [01:34:43] Art Bell:  
-All right. Well, I look. I appreciate your call. You damn well ought not be comfortable. If what you're telling me is true, and I have some doubts, then it's sickening. And if you're even the least bit comfortable with it, then I wonder, sir, about your patriotism. Since you brought up the word, I don't I don't like to overuse that word, but if this is as you are alluding to some sort of government experimentation, so we can decide whether we can control civilians under anarchistic conditions, and we're testing it on little schoolkids. Then I've got a real serious problem with that. I'm not just a little uncomfortable with some aspects. Aspects, I've got a real problem with that. Now I'm not saying that's what it is. You're the one who seemed to be saying that. First time caller line, you're on the air. Hi.
+All right. Well, I look. I appreciate your call. You damn well ought not be comfortable. If what you're telling me is true, and I have some doubts, then it's sickening. And if you're even the least bit comfortable with it, then I wonder, sir, about your patriotism. Since you brought up the word, I don't like to overuse that word, but if this is as you are alluding to some sort of government experimentation, so we can decide whether we can control civilians under anarchistic conditions, and we're testing it on little schoolkids. Then I've got a real serious problem with that. I'm not just a little uncomfortable with some aspects. Aspects, I've got a real problem with that. Now I'm not saying that's what it is. You're the one who seemed to be saying that. First time caller line, you're on the air. Hi.
 
 [01:35:42] Caller 13:  
 Hi, Art. How are you?
@@ -1675,7 +1681,13 @@ Well, yeah. It does give you a fever, a rash, but the rash is not a red rash. It
 A black rash.
 
 [01:36:54] Caller 13:  
-Correct. Yes. Now, when you had Joyce on the air,
+Correct.
+
+[01:36:54] Art Bell:  
+Yes.
+
+[01:36:55] Caller 13:  
+Now, when you had Joyce on the air,
 
 [01:36:57] Art Bell:  
 Yes,
@@ -1708,13 +1720,19 @@ Oh, where are you, sir?
 I'm in Little Rock, Arkansas.
 
 [01:38:06] Art Bell:  
-Little Rock, Arkansas. Boy, I said.
+Little Rock, Arkansas. Boy, I said, how are you?
 
 [01:38:08] Caller 14:  
 I was talking to you a minute ago.
 
 [01:38:10] Art Bell:  
-Oh well, you're only allowed to call one time. I appreciate the call, sir, but it is one call per customer per night. That is the rule of the show. The only one of our few hard rules, and that is that you can only call once. Call toll free 1-800-618-8255. You cannot number one. You can't use your last name. Number two, you're going to have to get into that phone and just about yell at us. So give us your first name only.
+Oh well, you're only allowed to call one time. I appreciate the call, sir, but it is one call per customer per night. That is the rule of the show. The only one of our few hard rules, and that is that you can only call once.
+
+[01:38:26] Art Bell (recording):  
+Call toll free 1-800-618-8255.
+
+[01:38:32] Art Bell:  
+You cannot- number one, you can't use your last name. Number two, you're going to have to get into that phone and just about yell at us. So give us your first name only.
 
 [01:38:41] Caller 15 (Mary):  
 Mary Doe from California.
@@ -1765,7 +1783,7 @@ Well, I'm not involved in it. It kind of like goes with prayer and meditation, a
 All right. Well, I appreciate your call, but I have no idea what you're talking about. First time caller line, you're on the air. Hello.
 
 [01:40:20] Caller 16 (Jim):  
-Hi. this is Jim calling from Tennessee.
+Hi. This is Jim calling from Tennessee.
 
 [01:40:22] Art Bell:  
 Hi, Jim.
@@ -1777,7 +1795,7 @@ I was wondering if maybe you all have heard anything about a train incident in A
 No, I hadn't heard about this.
 
 [01:40:49] Caller 16 (Jim):  
-Well, it was on CNN about two, two, two and a half weeks ago.
+Well, it was on CNN about two, two and a half weeks ago.
 
 [01:40:53] Art Bell:  
 A train in Arizona was blown up,
@@ -1801,15 +1819,19 @@ The entire crew.
 The entire crew.
 
 [01:41:22] Caller 16 (Jim):  
-Yeah, and after this time, I watched, I watched the news the following day. Excuse me. Suddenly, the story disappeared.
+Yeah, and after this time, I watched the news the following day. Excuse me.
 
-[01:41:31] Art Bell:  
-Right. Excuse me.
+[01:41:29] Art Bell:  
+Suddenly, the story disappeared, right?
 
+[01:41:31] Caller 16 (Jim):  
+Excuse me?
+
+[01:41:32] Art Bell:  
 Suddenly, the story disappeared.
 
 [01:41:34] Caller 16 (Jim):  
-Right, and I called the local news here in Tennessee, the newspapers, to see if the the research department had any information, but no one knew anything. They called me back, and she said, "Well, that sounds like a mystery. It could be something interesting." And she said, she said that she would personally look into it and call me back if she had any information. You know, but to me, it's just a big, a big story, and no one has covered it at all.
+Right, and I called the local news here in Tennessee, the newspapers, to see if the research department had any information, but no one knew anything. They called me back, and she said, "Well, that sounds like a mystery. It could be something interesting." And she said that she would personally look into it and call me back if she had any information. You know, but to me, it's just a big, a big story, and no one has covered it at all.
 
 [01:41:59] Art Bell:  
 You're right. It is, if it's true. And now, what I can do? We're heard all over Arizona, and I can ask the people in Arizona for some help and see if it is a true story.
@@ -1818,19 +1840,25 @@ You're right. It is, if it's true. And now, what I can do? We're heard all over 
 Okay, great. So I'll stay tuned.
 
 [01:42:15] Art Bell:  
-All right, stay tuned. All right. Well, I've learned not to scoff at that which I hear of this sort. People in Arizona, what do you know about this? Is there any truth to it? Should we expect to see these people, this crew, this disappeared crew, drop from the skies like a mid fifties automobile? Maybe a decade from now. What's going on out there? Anyway, anybody in Arizona know what this man was talking about? I've certainly heard of some sabotage being committed against rail lines and trains, but nothing about entire crews disappearing. What is going on out there? From the high desert, right in the middle of high weirdness, this is CBC.
+All right, stay tuned. All right. Well, I've learned not to scoff at that which I hear of this sort. People in Arizona, what do you know about this? Is there any truth to it? Should we expect to see these people, this crew, this disappeared crew, drop from the skies like a mid-'50s automobile? Maybe a decade from now. What the hell's going on out there, anyway? Anybody in Arizona know what this man was talking about? I've certainly heard of some sabotage being committed against rail lines and trains, but nothing about entire crews disappearing. What is going on out there? From the high desert, right in the middle of high weirdness, this is CBC.
 
 [01:43:15] Unknown Speaker 4:  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [01:44:03] Ross Mitchell:  
-Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255, east of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [01:44:25] Art Bell:  
 It certainly is. Top of the morning, everybody. Great to be here. I'm Art Bell, and we are talking about anything you want to talk about. All right, back now to the phones. First time caller line, you're on the air. Good morning.
 
 [01:44:38] Caller 17 (Frank):  
-Yes, Art. Hi. Hi. This is Frank from Reno.
+Yes, Art.
+
+[01:44:39] Art Bell:  
+Hi.
+
+[01:44:39] Caller 17 (Frank):  
+Hi. This is Frank from Reno.
 
 [01:44:41] Art Bell:  
 Hello, Frank.
@@ -1851,7 +1879,7 @@ Right.
 They all over Alaska. All the passengers see a UFO. They're all talking about it. The pilots talking about it. It's on the news. It's a second story on ABC. The next day, you don't hear a thing about it. But it seems like in the last six months, that is increasing. There's a lot more stories that you hear about one day. Some of them like TWA, they keep going on, and you hear a lot more about it. But other things like this train derailment or this situation that took place here in Jasper, suddenly they just disappear out of the into thin air, and it makes you wonder. The government at times seems at odds with the news media, but yet at other times they seem to have a lot of control over what stories have a continuing?
 
 [01:45:47] Art Bell:  
-Well, now you would normally you would normally expect if fifty people got sick over something that they could not explain, that is a large national story.
+Well, now you would normally expect if 50 people got sick over something that they could not explain, that is a large national story.
 
 [01:45:58] Caller 17 (Frank):  
 Absolutely.
@@ -1869,19 +1897,28 @@ Yep,
 That's what makes you think that the government has something to do with it, even though it may sound way out there. But it makes you think the government must have something to do with it because we're not hearing about it.
 
 [01:46:43] Art Bell:  
-I'm with you, my friend. It's amazing,
+I'm with you, my friend.
 
 [01:46:45] Caller 17 (Frank):  
-Great show, Art.
+It's amazing. Great show, Art.
 
 [01:46:45] Art Bell:  
-Thank you. Take care. We'll be right back.  East of the Rockies, you're on the air. Good morning. Hello. Yes, sir. Hello.
+Thank you.
+
+[01:46:46] Caller 17 (Frank):  
+Take care.
+
+[01:46:47] Art Bell:  
+We'll be right back.
+
+[01:47:53] Art Bell:  
+East of the Rockies, you're on the air. Good morning. Hello. Yes, sir. Hello.
 
 [01:47:59] Caller 18 (Sam):  
 Yes, this is Sam.
 
 [01:48:01] Art Bell:  
-Sam, turn turn your radio off.
+Sam, turn your radio off.
 
 [01:48:03] Caller 18 (Sam):  
 Yeah, I'm going. All right, got it.
@@ -1902,7 +1939,7 @@ I just had a simple, couple of statements. A lot of them got lost waiting. let's
 All right.
 
 [01:48:27] Caller 18 (Sam):  
-Let's see. you were talking often about the quickening. I've heard you talk about that more than once.
+Let's see. You were talking often about the quickening. I've heard you talk about that more than once.
 
 [01:48:32] Art Bell:  
 For years, Sam.
@@ -1917,13 +1954,19 @@ Okay.
 Only off and on. I just now started working nights, so.
 
 [01:48:41] Art Bell:  
-Oh, I see. Okay. Well, go ahead.
+Oh, I see.
+
+[01:48:42] Caller 18 (Sam):  
+Okay.
+
+[01:48:42] Art Bell:  
+Well, go ahead.
 
 [01:48:45] Caller 18 (Sam):  
-Occurred to me, and I know this might sound silly to some of your other listeners, but it occurred to me maybe you ought to check out the Revelation of
+It occurred to me, and I know this might sound silly to some of your other listeners, but it occurred to me maybe you ought to check out the Revelation of John, the Revelation of the Bible.
 
 [01:48:54] Art Bell:  
-John, the Revelation of the Bible. Well, I I've read the Bible, Sam. My observation is not based on any anything that I've read in the Bible. It's based on simple observation of current events, Sam.
+Well, I've read the Bible, Sam. My observation is not based on anything that I've read in the Bible. It's based on simple observation of current events, Sam.
 
 [01:49:12] Caller 18 (Sam):  
 Well, that comes right back to what I was saying at the time that I noticed the same thing that you've been noticing. I had never read the Bible myself, and someone suggested that I go and look at that, and at the time I did, and I didn't really think much of it, but that's because I couldn't understand half the words in it. The King James version is not really written for anyone other than someone who was alive at the time King James was to read it.
@@ -1977,7 +2020,7 @@ You know, not a lot of people know that.
 No, they don't, huh?
 
 [01:50:26] Art Bell:  
-So what's what's going on up there besides rain?
+So what's going on up there besides rain?
 
 [01:50:30] Caller 19 (Angela):  
 Not much. It's snowing a little bit. It snowed about three inches last night.
@@ -1995,7 +2038,7 @@ No, no. The answer to that is no. But I thought of that myself, and I think that
 Me too.
 
 [01:50:57] Art Bell:  
-And we don't have to have somebody die to give it a shot. so I'm all for it. I thought of it myself.
+And we don't have to have somebody die to give it a shot. So I'm all for it. I thought of it myself.
 
 [01:51:03] Caller 19 (Angela):  
 Yeah, I was listening to one of your reruns, and I was wondering-you know-that would be great if someone who can control it would weigh themselves and see.
@@ -2013,7 +2056,7 @@ All right. It is hereby suggested.
 Okay. Well, thanks, Art, and I'm glad to have you back.
 
 [01:51:44] Art Bell:  
-Thank you. Good to be back from Juneau, Alaska, capital of Alaska. I am going to Alaska soon. Now, I'm not going to say any more about it right now than just that teaser. But I'm going to Alaska soon. East of the Rockies, you'll be hearing about it. East of the Rockies, you're on the air. Hi.
+Thank you. Good to be back. From Juneau, Alaska, capital of Alaska. I am going to Alaska soon. Now, I'm not going to say any more about it right now than just that teaser. But I'm going to Alaska soon. East of the Rockies, you'll be hearing about it. East of the Rockies, you're on the air. Hi.
 
 [01:52:06] Caller 20 (Blue Biker):  
 Hello, Art. This is the Blue Biker from Branson area.
@@ -2034,7 +2077,7 @@ Yeah. All right. I've got some notes here. We live not too far from the area tha
 Yes, sir,
 
 [01:52:30] Caller 20 (Blue Biker):  
-Just north north of the border, and it was on the Springfield channel on television, and they didn't take it very lightly. They they thought it was pretty serious, and
+Just north of the border, and it was on the Springfield channel on television, and they didn't take it very lightly. They thought it was pretty serious, and
 
 [01:52:44] Art Bell:  
 Well, I should say so.
@@ -2055,22 +2098,22 @@ Unbelievable.
 And you were talking about why the other networks and things don't pick this up and talk about these things. Well, I think most of us listen. I think that your programs with Major Ed Dames are some of the most dynamite things we could ever listen to, and they're pretty damn scary.
 
 [01:54:10] Art Bell:  
-Well, a lot of what we do here is scary, and it varies from the surreal to the real to science fiction. You know, I'll let the audience pick apart. Well,
+Well, a lot of what we do here is scary, and it varies from the surreal to the real to science fiction. You know, I'll let the audience pick apart.
 
 [01:54:19] Caller 20 (Blue Biker):  
-Sure, but when you think about that, if that has any grounds to it whatsoever, how come we haven't heard that from anywhere else? You know, we depend on you for that. But if there is any real meat to that, what Major Ed Dames comes up with, you would think that there would be someone else that would be latching on to it and going, "Hey, guess what?"
+Well, sure, but when you think about that, if that has any grounds to it whatsoever, how come we haven't heard that from anywhere else? You know, we depend on you for that. But if there is any real meat to that, what Major Ed Dames comes up with, you would think that there would be someone else that would be latching on to it and going, "Hey, guess what?"
 
 [01:54:41] Art Bell:  
-Well, the problem is, like most, thank you, like most Sears. predictors, remote viewers, whatever, the the media is going to treat that kind of like a prediction. You know, even Jeane Dixon made predictions, and when she would make some pretty strange predictions, you remember she predicted Kennedy was going to be shot, many other things. Late Jeane Dixon, but even her dire predictions would not be publicized necessarily nationally. It just is not something the American mainstream press does. That's all. But you know, this thing in Arkansas it's a whole different story. That's a big story. First time caller line, you're on the air. Hi,
+Well, the problem is, like most, thank you, like most seers, predictors, remote viewers, whatever, the media is going to treat that kind of like a prediction. You know, even Jeane Dixon made predictions, and when she would make some pretty strange predictions, you remember she predicted Kennedy was going to be shot, many other things. Late Jeane Dixon, but even her dire predictions would not be publicized necessarily nationally. It just is not something the American mainstream press does. That's all. But you know, this thing in Arkansas it's a whole different story. That's a big story. First time caller line, you're on the air. Hi.
 
 [01:55:29] Caller 21 (John):  
-Art. This is John from Cape May, New Jersey. There must be something wrong with your wildcard line. It's been busy all night long, and you haven't picked it up.
+Art, this is John from Cape May, New Jersey. There must be something wrong with your wildcard line. It's been busy all night long, and you haven't picked it up.
 
 [01:55:39] Art Bell:  
 Well, look, it's just that there are a lot of people calling. There are 325 radio stations out there now, and so it's busy. That's the name of the tune.
 
 [01:55:48] Caller 21 (John):  
-Well, I just I just wanted to mention that we better be careful about our UFO sightings that were in these areas where things happen, like around this school. It might be the government trying to get us against the aliens or UFOs or whatnot. You know, to part of this new world order thing.
+Well, I just wanted to mention that we better be careful about our UFO sightings that were in these areas where things happen, like around this school. It might be the government trying to get us against the aliens or UFOs or whatnot. You know, to part of this new world order thing.
 
 [01:56:08] Art Bell:  
 All right. Well, thank you. I would think their interest would be exactly the opposite. There really is something to this new world order, they would be trying to promote it, not be against it. Right? West of the Rockies, you're on the air. Hi.
@@ -2094,7 +2137,13 @@ Was wondering, curious if there was any word on Taylor Kramer from Ed Dames.
 Ah, none yet. Not yet, huh? People need not ask about this stuff, my friend. When I know, you'll know.
 
 [01:56:41] Caller 22:  
-Okay. How's that? That's great. How about? Are you going to be cutting your mustache soon?
+Okay.
+
+[01:56:42] Art Bell:  
+How's that?
+
+[01:56:42] Caller 22:  
+That's great. How about- are you going to be cutting your mustache soon?
 
 [01:56:46] Art Bell:  
 I no. No.
@@ -2112,10 +2161,7 @@ Oh, okay.
 Well, yesterday now and tomorrow. And it's just too much on top of my vacation, so I had to turn it down.
 
 [01:57:12] Caller 22:  
-I see.
-
-[01:57:13] Art Bell:  
-But nothing coming up in the future, huh?
+I see. But nothing coming up in the future, huh?
 
 [01:57:15] Art Bell:  
 Well, yeah, no doubt.
@@ -2124,7 +2170,7 @@ Well, yeah, no doubt.
 No doubt. Okay, Art. Again, it's great to have you back live.
 
 [01:57:20] Art Bell:  
-See you later. Thank you. I was going to do a pretty big part in *Dark Skies*, but I just didn't want to be gone for for that period of time. In flight, L.A. twice. Yikes. Too much. So I declined, and they're going to recast that part. And at some date in the future, I will do it again. Now, tomorrow night, *Hard Copy* is going to be here at the house, and I'll tell you more about that. East of the Rockies, you're on the air. Good morning.
+See you later. Thank you. I was going to do a pretty big part in *Dark Skies*, but I just didn't want to be gone for that period of time and fly to L.A. twice. Yikes. Too much. So I declined, and they're going to recast that part. And at some date in the future, I will do it again. Now, tomorrow night, *Hard Copy* is going to be here at the house, and I'll tell you more about that. East of the Rockies, you're on the air. Good morning.
 
 [01:57:59] Caller 23 (Craig):  
 Hello, Art. This is Craig in Hickory, Kentucky.
@@ -2172,7 +2218,7 @@ Exceptionally satisfied.
 Glad. I was wondering when you were in Mexico. Folks here in the United States are always hearing about the political problems in Mexico and the potential for revolution.
 
 [01:58:42] Art Bell:  
-Thank you for asking. Yes, I I have some news about that, and and I'll get it on the air. I of course was in San Luis in Mexico, and I asked a number of people about the political situation in Mexico, and all of them gave me a thumbs down, indicating the situation is deteriorating rapidly. Now this has come from every single person that I've talked to. so I'm warning you. I'm telling you that you're not hearing about the political dissatisfaction in Mexico. But if you think people are dissatisfied here, you should see the way they are in Mexico. Expect trouble. That's what I would tell you. Expect trouble in Mexico. West of the Rockies, you're on the air.
+Thank you for asking. Yes, I have some news about that, and I'll get it on the air. I, of course, was in Sinaloa in Mexico, and I asked a number of people about the political situation in Mexico, and all of them gave me a thumbs down, indicating the situation is deteriorating rapidly. Now this has come from every single person that I've talked to. so I'm warning you. I'm telling you that you're not hearing about the political dissatisfaction in Mexico. But if you think people are dissatisfied here, you should see the way they are in Mexico. Expect trouble. That's what I would tell you. Expect trouble in Mexico. West of the Rockies, you're on the air.
 
 [01:59:39] Caller 24:  
 Well, hello, Art. How are you doing?
@@ -2193,22 +2239,25 @@ Well, there was a derailment about two and a half weeks ago.
 Yeah.
 
 [01:59:52] Caller 24:  
-And the it's true that the people that were running the train weren't there. They were about ten miles further east.
-
-[02:00:00] Caller 24:  
-What happened is they switched tracks to get another load of cars, and they're at the top of a hill.
+And the- it's true that the people that were running the train weren't there. They were about 10 miles further east. What happened is they switched tracks to get another load of cars, and they're at the top of a hill.
 
 [02:00:07] Art Bell:  
 Yeah,
 
 [02:00:07] Caller 24:  
-And evidently this is the first time it happens. But the train, the rest of the train, started rolling backwards, and they had to go catch up with it. And by the time they got ten miles down the road, there was a crash.
+And evidently this is the first time it happens. But the train, the rest of the train, started rolling backwards, and they had to go catch up with it. And by the time they got 10 miles down the road, there was a crash.
 
 [02:00:16] Art Bell:  
-Wait, wait, wait, wait, wait, wait. Let's take this a little slower. Okay, a train is up on top of a hill. Well, they've got wait, they've got cars on the train. Is that correct?
+Wait, wait, wait, wait, wait, wait. Let's take this a little slower.
+
+[02:00:20] Caller 24:  
+Okay.
+
+[02:00:21] Art Bell:  
+A train is up on top of a hill. Well, they've got- wait, they've got cars on the train. Is that correct?
 
 [02:00:26] Caller 24:  
-Right, they're at the top of a of a sort of a slow slow hill, but
+Right, they're at the top of a sort of a slow hill, but
 
 [02:00:32] Art Bell:  
 Oh great, all right. And so somehow a portion or half the train becomes disconnected from the other half.
@@ -2223,16 +2272,16 @@ So the train began going downhill.
 Right. Never happened before.
 
 [02:00:52] Art Bell:  
-Without without an engine.
+Without an engine.
 
 [02:00:54] Caller 24:  
-Right, and it went about ten miles because it's
+Right, and it went about 10 miles because it's
 
 [02:00:56] Art Bell:  
-Ten miles.
+10 miles.
 
 [02:00:57] Caller 24:  
-A straight run, and then there's a little town at the bottom, and it it did.
+A straight run, and then there's a little town at the bottom, and it did.
 
 [02:01:02] Art Bell:  
 I bet they were thrilled. I bet they were thrilled. Here comes a runaway train.
@@ -2246,28 +2295,34 @@ But you know, there was no government involvement there. It was just no
 No explosion. No explosion.
 
 [02:01:17] Caller 24:  
-There was. I think there was a fear of a of a fire and so forth, but there was a little bit of a problem there, but nothing major. It could have been major. I understand. I understand there was some some chemicals in one of the car, but was contained and they got it out of there real quick. So, but no problems there. About one, your one caller there, I guess he implied that he was a government agent or a government representative. Yeah,
+There was. I think there was a fear of a fire and so forth, but there was a little bit of a problem there, but nothing major. It could have been major. I understand. I understand there was some chemicals in one of the car, but was contained and they got it out of there real quick. So, but no problems there. About one, your one caller there, I guess he implied that he was a government agent or a government representative.
 
 [02:01:44] Art Bell:  
-What do you think of that?
+Yeah, what do you think of that?
 
 [02:01:44] Caller 24:  
-I I thought was a hoax. You know, my feeling is if the government ever sprays chemicals and involves kids, boy, I'll tell you what, there will be some heads rolling from the top. I mean, I would be outraged.
+I thought it was a hoax. You know, my feeling is if the government ever sprays chemicals and involves kids, boy, I'll tell you what, there will be some heads rolling from the top. I mean, I would be outraged.
 
 [02:01:58] Art Bell:  
 Well, now just a moment. I would like to agree with you. And years ago, I certainly would have. But our own Hazel O'Leary admitted that they fed pregnant women plutonium and children plutonium and on and on and on. So it's not like they haven't done it, sir.
 
 [02:02:16] Caller 24:  
-No, I agree, but I think the attitude today is a whole lot different than it was, say, twenty, thirty, forty years ago.
+No, I agree, but I think the attitude today is a whole lot different than it was, say, 20, 30, 40 years ago.
 
 [02:02:22] Art Bell:  
-Absolutely. When you hear about something they did forty years ago, you go, "So in another forty years, maybe we'll hear about what occurred in Arkansas."
+Absolutely. When you hear about something they did 40 years ago, you go, "So in another 40 years, maybe we'll hear about what occurred in Arkansas."
 
 [02:02:31] Caller 24:  
 Probably true. Yeah, unfortunately, you might be right. So, yeah, I really enjoy your show.
 
 [02:02:38] Art Bell:  
-Thank you very much. Fantastic. All right, take care. It deals with different topics. Tomorrow night, for example, Whitley Strieber is going to be here, and we're going to talk about the possibility of something hitting Earth, specifically an asteroid near Earth asteroids, and we're going to talk about something very worrisome, and that is the breakup of the Larsen ice shelf in in the Antarctic. It's the dampest thing you've ever heard. I've got from Sydney, Australia. I've got a story. Deep holes, cracks several miles long are spreading through an Antarctic ice shelf, and scientists who examine them predict the shelf will soon collapse. Two years ago, the northern section of the 620 mile long Larsen ice shelf collapsed after a period of warmer than usual temperatures. They are now suggesting that one scientist said, quote, "It will be destroyed without any doubt." This is a scientist who has spent the past seven years observing that area, and he now believes the entire ice shelf is going to. So we're going to be talking about that tomorrow. And I don't mean to unnecessarily worry you, but this is a real story, strange but true. So Whitley Strieber here tomorrow night talking about near Earth asteroids, as well as this problem, apparent problem with the Larsen ice shelf. I I know, folks, if it isn't the quickening, then what in the world is it? We're going to break here at the top of the hour. I'm Art Bell from the High Desert, the apparent new home of the Chupacabra. This is CBC.
+Thank you very much.
+
+[02:02:38] Caller 24:  
+Fantastic.
+
+[02:02:39] Art Bell:  
+All right, take care. It deals with different topics. Tomorrow night, for example, Whitley Strieber is going to be here, and we're going to talk about the possibility of something hitting Earth, specifically an asteroid near Earth asteroids, and we're going to talk about something very worrisome, and that is the breakup of the Larsen ice shelf in the Antarctic. It's the damnedest thing you've ever heard. I've got from Sydney, Australia. I've got a story. Deep holes, cracks several miles long are spreading through an Antarctic ice shelf, and scientists who examine them predict the shelf will soon collapse. Two years ago, the northern section of the 620-mile-long Larsen ice shelf collapsed after a period of warmer than usual temperatures. They are now suggesting that one scientist said, quote, "It will be destroyed without any doubt." This is a scientist who has spent the past seven years observing that area, and he now believes the entire ice shelf is going to. So we're going to be talking about that tomorrow. And I don't mean to unnecessarily worry you, but this is a real story, strange but true. So Whitley Strieber here tomorrow night talking about near Earth asteroids, as well as this problem, apparent problem with the Larsen ice shelf. I know, folks, if it isn't the quickening, then what in the world is it? We're going to break here at the top of the hour. I'm Art Bell from the High Desert, the apparent new home of the Chupacabra. This is CBC.
 
 [02:04:54] Unknown Speaker 5:  
 You are listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
@@ -2303,7 +2358,7 @@ Like menin-I think it was meningococcemia.
 Something like that.
 
 [02:06:55] Caller 25:  
-Was that it? Well, meningio refers to the three layers of membrane that surrounds surrounds the brain and the spinal cord.
+Was that it? Well, meningio refers to the three layers of membrane that surrounds the brain and the spinal cord.
 
 [02:07:05] Art Bell:  
 Right.
@@ -2336,10 +2391,10 @@ Well, they might. They might say I work for the government, but I have high susp
 Yeah, I agree. Thank you for your show.
 
 [02:07:44] Art Bell:  
-Thank you for your call, and thank you for the explanation of that otherwise unpronounceable word. It is an inflammation that has something to do with the the brain. So I'm sure she is exactly correct. A lot of strange things occurring out there right now. East of the Rockies, you're on the air. Hi.
+Thank you for your call, and thank you for the explanation of that otherwise unpronounceable word. It is an inflammation that has something to do with the brain. So I'm sure she is exactly correct. A lot of strange things occurring out there right now. East of the Rockies, you're on the air. Hi.
 
 [02:08:04] Caller 26:  
-Oh, Art. Hi. Oh, I thought I I I thought I'd get another a screener first.
+Oh, Art. Hi. Oh, I thought I'd get another screener first.
 
 [02:08:12] Art Bell:  
 I don't have a screener, sir. We don't screen calls.
@@ -2363,16 +2418,16 @@ Well, they're not really demons. It's just a scare tactic, so you don't.
 Well, that was your word, not mine.
 
 [02:09:05] Caller 26:  
-All right. Yeah. Well, a lot of people. I heard some people talk on your show that way, but actually, they're not really. It's just a figment of your imagination. But you can actually go through them if you find if you don't have any fear, you can go through them and answer almost any question that you have by doing it. It takes a lot of takes a lot courage.
+All right. Yeah. Well, a lot of people. I heard some people talk on your show that way, but actually, they're not really. It's just a figment of your imagination. But you can actually go through them if you find- if you don't have any fear, you can go through them and answer almost any question that you have by doing it. It takes a lot of courage.
 
 [02:09:30] Art Bell:  
-Well, okay. I I presume you've done it, right?
+Well, okay. I presume you've done it, right?
 
 [02:09:33] Caller 26:  
 Yes.
 
 [02:09:33] Art Bell:  
-So what what answers do you have that you can enlighten us all with?
+So what answers do you have that you can enlighten us all with?
 
 [02:09:38] Caller 26:  
 That. Well, the DNA. There's some hieroglyphics that can't be read. they find out that in DNA, they there is the messages or ideas are put in between the genes, and they're attached by enzymes. But the the Mayans knew how to start these enzymes. Somebody will catch on. I know. I know. It's pretty simple. If you go to the hieroglyphics and you find out how the mind works, it takes a scientist because I've been going through a lot of DNA stuff because my son had a brain tumor, and that's what gave me the courage to go through these fears in order to find the answer, but it's actually you have to change your belief systems, and you have to have the truth. And once you find that, you will find the answers. It it'll take me about an hour to explain it all, but I don't want to do that on the air, because people will get the wrong idea. And that's about all I can say, Art.
@@ -2387,7 +2442,7 @@ Hi, Art. I got some requests.
 All right.
 
 [02:12:22] Caller 27:  
-What about the truth or trash? Play that Steve Collin game. See here, I want to hear the folks the Bigfoot yell. And I want to hear that song with Willie Nelson and Johnny Cash, Reincarnation.
+What about the Truth or Trash? Play that Steve Collin game. Let's see here. I want to hear the folks the Bigfoot yell. And I want to hear that song with Willie Nelson and Johnny Cash, Reincarnation.
 
 [02:12:36] Art Bell:  
 You don't want much, huh?
@@ -2399,7 +2454,7 @@ No, no, I'm an easygoing guy.
 I'll take it under advisement.
 
 [02:12:42] Caller 27:  
-All right, I'll throw to that T-Man guy. Yeah, you're full of it, big guy from the government.
+All right, also to that G-man guy. Yeah, you're full of it, big guy from the government.
 
 [02:12:47] Art Bell:  
 Yeah,
@@ -2417,25 +2472,25 @@ Yeah. All right, Art. Thanks.
 You're welcome. See you later. We'll get to all of that in due time. East of the Rockies, you're on the air. Good morning.
 
 [02:12:59] Caller 28:  
-Yeah, sir. Well, Rock Collins, K R N.
+Yes, Art. Little Rock calling, KARN.
 
 [02:13:02] Art Bell:  
 Ah, yes, sir.
 
 [02:13:03] Caller 28:  
-You can call Sharon Lee at nine twenty tomorrow between two and three Central Time.
+You can call Sharon Lee at 920 tomorrow between 2 and 3 Central Time.
 
 [02:13:10] Art Bell:  
 Yes, sir.
 
 [02:13:10] Caller 28:  
-And that's your news person at K R N, your affiliate. And keep in mind, Sandra Nichols is a woman. Got the head of the health department.
+And that's your news person at KARN, your affiliate. And keep in mind, Sandra Nichols is a woman, the head of the health department.
 
 [02:13:20] Art Bell:  
 Yes.
 
 [02:13:21] Caller 28:  
-And she was a replacement for Jocelyn Elders, the former Surgeon General.
+And she was a replacement for Joycelyn Elders, the former Surgeon General.
 
 [02:13:26] Art Bell:  
 Yes.
@@ -2501,10 +2556,10 @@ I thought the reason why I asked if it was live because I think one of your hour
 It would seem so.
 
 [02:15:35] Caller 29 (Fred):  
-319\. Well, I'm glad to speak to you, and I wanted to ask if you have If you've heard anything, if anybody has said anything about this huge ice field that has, they suspect is breaking away and is going is has already split and.
+319\. Well, I'm glad to speak to you, and I wanted to ask if you have- if you've heard anything, if anybody has said anything about this huge ice field that has, they suspect is breaking away and is going- is- has already split and-
 
 [02:15:58] Art Bell:  
-Yeah, I've been I've been talking about it all morning, sir. The the Larsen ice shelf.
+Yeah, I've been talking about it all morning, sir. The Larsen ice shelf.
 
 [02:16:02] Caller 29 (Fred):  
 Larsen ice shelf. Okay.
@@ -2519,13 +2574,13 @@ Well, I've got a very. Comment was made, or I, you know, believe probably asked 
 Yeah.
 
 [02:16:15] Caller 29 (Fred):  
-I heard. I didn't substantiate it, and I don't know what source it came from, but it was in regard to the news of this ice breaking away. The comment was made that it would. it would of course begin melting as it reached the warmer climate.
+I heard. I didn't substantiate it, and I don't know what source it came from, but it was in regard to the news of this ice breaking away. The comment was made that it would- it would, of course, begin melting as it reached the warmer climate.
 
 [02:16:36] Art Bell:  
 Correct.
 
 [02:16:36] Caller 29 (Fred):  
-And that it would raise the water, the ocean level by a certain amount. Footage. I didn't recall, or perhaps I didn't hear the exact footage.
+And that it would raise the water, the ocean level by a certain amount of footage. I didn't recall, or perhaps I didn't hear the exact footage.
 
 [02:16:49] Art Bell:  
 Well,
@@ -2540,19 +2595,16 @@ Yeah, that's a rather critical bit of information.
 Yeah. Well, I'm since
 
 [02:16:56] Art Bell:  
-There's another thing, sir, that it would do, and I also would like to know the impact of this. In other words, that ice is primarily fresh water, not salt. All right.
+There's another thing, sir, that it would do, and I also would like to know the impact of this. In other words, that ice is primarily fresh water, not salt. All right?
 
 [02:17:08] Caller 29 (Fred):  
 Correct.
 
 [02:17:09] Art Bell:  
-When that mixes with salt water, there is going to be an effect. I don't know what that effect is. I'm not a scientist, but obviously the Larsen Ice Shelf breaking off is a very serious event, and we've got to figure out who to talk to to find out.
+When that mixes with salt water, there is going to be an effect. I don't know what that effect is. I'm not a scientist, but obviously the Larsen Ice Shelf breaking off is a very serious event, and we've got to figure out who to talk to, to find out.
 
 [02:17:25] Caller 29 (Fred):  
-Well, what we need to do, Art, is we need to go up there before it breaks, it gets into the one of the current streams, and anchor it up there, and then take off the fresh water and market it. I hear the Japanese have taken ice cubes off of some of those icebergs that, because the purity and clarity of the water makes excellent ice cubes. I don't know why we don't just anchor that thing up there and put put a claim on it.
-
-[02:17:57] Caller 29 (Fred):  
-But I'm going to find out a little more about it, and I'll fax you some info.
+Well, what we need to do, Art, is we need to go up there before it breaks, it gets into the one of the current streams, and anchor it up there, and then take off the fresh water and market it. I hear the Japanese have taken ice cubes off of some of those icebergs that, because the purity and clarity of the water makes excellent ice cubes. I don't know why we don't just anchor that thing up there and put a claim on it. But I'm going to find out a little more about it, and I'll fax you some info if you want.
 
 [02:18:00] Art Bell:  
 All right, I'll look forward to it. I think the problem may run a little deeper. In other words, whether it's global warming, or it's something else that's causing this, they're saying here that the average temperature has risen 4.5 degrees over the last 50 years, and it does not take very much of a change in temperature to cause something like an ice shelf, which is actually ecologically very delicate, to completely change. Now we have gone through ice ages before, and then I suppose periods when it warms. But remember that our presence here is a rather delicate balance, and I want to understand, and I'm sure you do too, exactly what the implications are. This is not a maybe. This is occurring, folks. Worrisome as it may be, it is occurring. It's a 4,600 square mile ice shelf on the Antarctic Peninsula, and it is predicted to collapse completely within the next two years. I want to know what it's going to do. How about you? West of the Rockies, you're on the air. Hi.
@@ -2579,13 +2631,19 @@ Okay. Proceed.
 Okay. Yes, sir. I was just calling to ask about, well, you know, about Major Isart, right?
 
 [02:19:42] Art Bell:  
-Yes. Okay. The only one here, sir.
+Yes.
+
+[02:19:43] Caller 30:  
+Okay.
+
+[02:19:44] Art Bell:  
+The only one here, sir.
 
 [02:19:44] Caller 30:  
-Okay. Yeah. Well, I was listening to on the radio right now, and it didn't coincide. There's a delay.
+Okay. Yeah. Well, I was listening to you on the radio right now, and it didn't coincide.
 
 [02:19:50] Art Bell:  
-That's why we have people like you turn the radio down.
+There's a delay. That's why we have people like you turn the radio down.
 
 [02:19:53] Caller 30:  
 Oh, okay. That's fine. Well, I'm glad for that. Anyway, yes, I was curious on the mutated frogs and everything that people have been finding now with this ice thing and the bacteria found and everything.
@@ -2600,13 +2658,13 @@ Yeah. You know, it seems to me that you know that you guys do have a definite po
 We have a point.
 
 [02:20:16] Caller 30:  
-Yes. Oh yeah, yeah. It's unfortunate. You know, with all the stuff going on, and as far as that one guy goes, I myself am in in part of the government myself.
+Yes. Oh yeah, yeah. It's unfortunate. You know, with all the stuff going on, and as far as that one guy goes, I myself am in part of the government myself.
 
 [02:20:28] Art Bell:  
 You are.
 
 [02:20:28] Caller 30:  
-Yes, I am, sir. And and and internal security, and it sounded to me. I'm at work right now. It sounded to me like that. You know, one way or another, that his story didn't. I don't know. Didn't really. You know, that it didn't match for some reason. You know, as far as that goes, but you know, who's to say?
+Yes, I am, sir. And internal security, and it sounded to me. I'm at work right now. It sounded to me like that. You know, one way or another, that his story didn't. I don't know. Didn't really. You know, that it didn't match for some reason. You know, as far as that goes, but you know, who's to say?
 
 [02:20:49] Art Bell:  
 So you're actually a government employee on duty, in internal security. You said right now.
@@ -2657,31 +2715,49 @@ Right, the American people's.
 Okay.
 
 [02:21:31] Art Bell:  
-So, so ultimately, you see, if contractor or direct employee, your money is coming from the American taxpayer. Just wanted to point that out.
+So ultimately, you see, if contractor or direct employee, your money is coming from the American taxpayer. Just wanted to point that out.
 
 [02:21:41] Caller 30:  
 Okay. Well, yeah. Yeah. But anyway, getting back to what I was saying. No. Yeah. I. I don't know about all this crap that's going on. But I was going to ask you, as far when were you going to have either Ed Dames back or Joyce Riley back on?
 
 [02:22:00] Art Bell:  
-Well, I just had Ed Dames. Yeah, he was just on. And Joyce Riley will be coming up shortly.
+Well, I just had Ed Dames.
+
+[02:22:02] Caller 30:  
+Yeah.
+
+[02:22:03] Art Bell:  
+He was just on. And Joyce Riley will be coming up shortly.
 
 [02:22:06] Caller 30:  
-Okay. All right. I'll be listening.
+Okay.
+
+[02:22:07] Art Bell:  
+All right.
+
+[02:22:08] Caller 30:  
+I'll be listening.
 
 [02:22:08] Art Bell:  
 All right.
 
 [02:22:15] Art Bell:  
-It it never ceases to amaze me how people rationalize their own activities and how they. Anyway, you heard the call. East of the Rockies, you're on the air. Hello.
+It never ceases to amaze me how people rationalize their own activities and how they. Anyway, you heard the call. East of the Rockies, you're on the air. Hello.
 
 [02:22:30] Caller 31 (Jim):  
-Hi, Art. Yes. This is Jim from the U.P. in Michigan.
+Hi, Art.
+
+[02:22:31] Art Bell:  
+Yes.
+
+[02:22:32] Caller 31 (Jim):  
+This is Jim from the U.P. in Michigan.
 
 [02:22:34] Art Bell:  
 Ah, hello, Jim.
 
 [02:22:35] Caller 31 (Jim):  
-I was just wondering why you were on vacation. They replayed earlier broadcast of the photos you received.
+I was just wondering, while you were on vacation, they replayed earlier broadcast of the photos you received.
 
 [02:22:44] Art Bell:  
 That's right.
@@ -2714,10 +2790,7 @@ Well, if you were listening the other day, that's what the whole program was abo
 But they, you tried to get them to name names.
 
 [02:23:26] Art Bell:  
-And they wouldn't, and they still haven't. Nothing,
-
-[02:23:28] Art Bell:  
-Nothing has happened.
+And they wouldn't, and they still haven't. Nothing has happened.
 
 [02:23:29] Caller 31 (Jim):  
 Nothing. It's just dead ended.
@@ -2756,10 +2829,10 @@ I am. We'll be right back.
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [02:25:31] Ross Mitchell:  
-Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255, east of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255, east of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [02:25:52] Art Bell:  
-It is, and listen, if anybody out there has any information on what this ice shelf is going to do when it breaks up, what changes it will bring on, and what it means, I would appreciate the input by email at artbell at aol dot com or fax me at area code seven o two, seven two seven, eight four nine nine. Don't send any more than three pages, or I'll never see it. But that's seven o two, seven two seven, eight four nine nine. West of the Rockies, you're on the air. Hi.
+It is, and listen, if anybody out there has any information on what this ice shelf is going to do when it breaks up, what changes it will bring on, and what it means, I would appreciate the input by email at artbell@aol.com or fax me at area code 702-727-8499. Don't send any more than three pages, or I'll never see it. But that's 702-727-8499. West of the Rockies, you're on the air. Hi.
 
 [02:26:31] Caller 32 (Michael):  
 Hi, Art.
@@ -2798,7 +2871,13 @@ Well, I know for a fact, sometime this year, and I can't say when, but there wil
 How do you know this?
 
 [02:27:11] Caller 32 (Michael):  
-This is one of the prophecies. One of it has to do with Our Lady of Fatima, which Father Malachi Martin lightly covered. He was also mentioning about keeping your eyes up in the heavens and toward the month of April.
+This is one of the prophecies. One of it has to do with Our Lady of Fatima.
+
+[02:27:16] Art Bell:  
+Oh, yes.
+
+[02:27:16] Caller 32 (Michael):  
+Which Father Malachi Martin lightly covered. He was also mentioning about keeping your eyes up in the heavens and toward the month of April.
 
 [02:27:27] Art Bell:  
 That's right.
@@ -2807,7 +2886,7 @@ That's right.
 Well, this is approximately, and I'm not saying this is an exact fact because I don't really know for sure. But there's a very good possibility that it could happen then.
 
 [02:27:38] Art Bell:  
-Well, I I I understand, my friend, and I appreciate it. There are people saying all kinds of things, and it is true that Father Martin said, "Keep your eye on the sky this spring." So sure, something could happen. I don't know. I'm not a prophet. I'm not a religious leader. I'm just a talk show host. But I do have my ear to the ground in more ways than one. And what I call the quickening is as real as can be to me. I've given this very, very deep thought. Believe me. I better not say any more right now. I'm going to have some news for you soon. Wildcard line. You're on the air. Hello.
+Well, I understand, my friend, and I appreciate it. There are people saying all kinds of things, and it is true that Father Martin said, "Keep your eye on the sky this spring." So sure, something could happen. I don't know. I'm not a prophet. I'm not a religious leader. I'm just a talk show host. But I do have my ear to the ground in more ways than one. And what I call the quickening is as real as can be to me. I've given this very, very deep thought. Believe me. I better not say any more right now. I'm going to have some news for you soon. Wildcard line. You're on the air. Hello.
 
 [02:28:31] Caller 33 (Cindy):  
 Hello, Mr. Bell. How are you?
@@ -2831,7 +2910,7 @@ It is. Well, we're in the desert, Cindy.
 Ah no, I just got done watching a terrific meteor shower.
 
 [02:28:47] Art Bell:  
-You know what? I I've been hearing from a number of people that they're falling like like rain out there.
+You know what? I've been hearing from a number of people that they're falling like rain out there.
 
 [02:28:54] Caller 33 (Cindy):  
 They are. They're coming like from the southwest.
@@ -2852,7 +2931,7 @@ Yeah, there was quite a few of them about a half hour ago, but
 People don't understand how clear our skies are out here.
 
 [02:29:15] Caller 33 (Cindy):  
-No, they're gorgeous, and the the the critters-they're all they're all anxious, nervous tonight.
+No, they're gorgeous, and the critters-they're all anxious, nervous tonight.
 
 [02:29:22] Art Bell:  
 Well, they're probably pods, Cindy.
@@ -2885,7 +2964,7 @@ Thanks, Cindy.
 Okay.
 
 [02:29:40] Art Bell:  
-See you later, Cindy. Right here in Pahrump. Figure the odds of that. One night, I've got to do it again. Open a Pahrump line. There are strange people here. I say that affectionately. The people who live in Pahrump, Nevada, are independent. little different. I mean, you've got to be. This is like the last frontier. I have heard there is a meteor shower going on. As a matter of fact, my wife said something about it on the way back. She took my mom to the airport. She's safely on her way, I trust now. And said there was a meteor shower going on. So I guess I'm going to have to go out and take a look. East of the Rockies, you're on the air.
+See you later, Cindy. Right here in Pahrump. Figure the odds of that. One night, I've got to do it again. Open a Pahrump line. There are strange people here. I say that affectionately. The people who live in Pahrump, Nevada, are independent, a little different. I mean, you've got to be. This is like the last frontier. I have heard there is a meteor shower going on. As a matter of fact, my wife said something about it on the way back. She took my mom to the airport. She's safely on her way, I trust now. And said there was a meteor shower going on. So I guess I'm going to have to go out and take a look. East of the Rockies, you're on the air.
 
 [02:30:29] Caller 34:  
 Hi. Hi, Art Bell.
@@ -2900,13 +2979,13 @@ Yeah, I'm calling from Austin, Texas.
 Austin, all right.
 
 [02:30:36] Caller 34:  
-I have first of all a question. Stephen Gibbs, a guest that you had last month.
+I have first of all a question. Steven Gibbs, a guest that you had last month.
 
 [02:30:43] Art Bell:  
-Time machine, Gibbs. Yes. Yes.
+Time machine, Gibbs. Yes.
 
 [02:30:44] Caller 34:  
-I just recently got on the internet and pulled up some information. I didn't find any information on how to reach Mr. Gibbs. How to obtain his catalog?
+Yes. I just recently got on the internet and pulled up some information. I didn't find any information on how to reach Mr. Gibbs. How to obtain his catalog?
 
 [02:30:56] Art Bell:  
 Well, we gave out that address on the air.
@@ -2915,25 +2994,28 @@ Well, we gave out that address on the air.
 I know. I know. And I had to miss it for that period of time. I came back and somebody said that they gave the address out and nobody wrote it down for me.
 
 [02:31:07] Art Bell:  
-I'm sorry. I don't have it with me.
-
-[02:31:10] Art Bell:  
-About all I can suggest.
+I'm sorry. I don't have it with me. About all I can suggest-
 
 [02:31:11] Caller 34:  
-I email you and get that sent back to me. Maybe. Okay. I'll go ahead and try that. I'll give that a shot. I next thing I would like to throw up.
+I email you and get that sent back to me?
+
+[02:31:15] Art Bell:  
+Maybe.
+
+[02:31:16] Caller 34:  
+Okay. I'll go ahead and try that. I'll give that a shot. Next thing I would like to throw up.
 
 [02:31:25] Art Bell:  
 Well, not here on the air. I mean, do it after.
 
 [02:31:29] Caller 34:  
-Thanks for the wit. I I could use the late night news. actually, I believe it's okay to go ahead and say this on the air. what I believe to be the truth is the whole OJ situation currently is a diversion. from
+Thanks for the wit. I could use the late night news. Actually, I believe it's okay to go ahead and say this on the air. What I believe to be the truth is the whole O.J. situation currently is a diversion from-
 
 [02:31:51] Art Bell:  
 Well, it's not working on my program because you're the only one who's even mentioned the word.
 
 [02:31:55] Caller 34:  
-I know, I know, I realize this. but I'm talking about the general public and the the mainstream media. that everybody's being diverted by obviously by oh,
+I know, I know, I realize this. But I'm talking about the general public and the mainstream media, that everybody's being diverted by obviously by oh,
 
 [02:32:06] Art Bell:  
 The whole thing is idiotic. I'm so sad. He's not going to pay the money. They're not going to get the money.
@@ -2942,7 +3024,7 @@ The whole thing is idiotic. I'm so sad. He's not going to pay the money. They're
 Exactly.
 
 [02:32:12] Art Bell:  
-Well, this war doesn't mitigate a damn thing. damn thing. There are lives lost, and and the money is not going to mitigate anything.
+Well, this award doesn't mitigate a damn thing. There are lives lost, and the money is not going to mitigate anything.
 
 [02:32:20] Caller 34:  
 When things happen like Jasper, for instance,
@@ -2951,10 +3033,10 @@ When things happen like Jasper, for instance,
 Yes,
 
 [02:32:23] Caller 34:  
-It's easy to use something like OJ and Menendez boys, and and you know stuff like that to divert everybody's attention.
+It's easy to use something like O.J. and Menendez boys, and you know stuff like that to divert everybody's attention.
 
 [02:32:31] Art Bell:  
-Well, it's not exactly. Look, the public will talk about what they're interested in. There are some talk shows that are stuck on OJ like a bad dream. I'm not one of them.
+Well, it's not exactly. Look, the public will talk about what they're interested in. There are some talk shows that are stuck on O.J. like a bad dream. I'm not one of them.
 
 [02:32:40] Caller 34:  
 I know.
@@ -2962,10 +3044,10 @@ I know.
 I didn't really want to infect your show with it. I just wanted to make it clear that that's all that's about.
 
 [02:32:48] Art Bell:  
-All right. Well, you did. Thank you. I I I don't even want I don't want to talk about it. I don't care. All right. I I will read you one thing that I think is relevant if I can find it about OJ here. one thing that I think is relevant. Yeah, here it is. See if you agree with this, because I do. All right. Concerning the recent civil lawsuits against O.J. Simpson, which the jury awarded a total of 33.5 million dollars for the plaintiffs, over the last several nights, I recalled a statement that you once made. Quote: "There are many different prisons in one's life." End quote. Yes, I said that. It may be true in Mr. Simpson's situation that civil prison, consisting of losing all of his assets, endorsement income, and future appearances in Naked Gun sequels, will prove worse than spending time in the pokey. Furthermore, even though he'll be free to walk the streets, He'll probably be shunted like a leper. I feel that two wrongs have been mitigated, but I believe also that the juice has placed himself in the worst prison of all. Mark. And you know what? I agree with it. First time caller line, you're on the air.
+All right. Well, you did. Thank you. I don't even want- I don't want to talk about it. I don't care. All right. I will read you one thing that I think is relevant if I can find it about O.J. here. One thing that I think is relevant. Yeah, here it is. See if you agree with this, because I do. All right. Concerning the recent civil lawsuits against O.J. Simpson, which the jury awarded a total of $33.5 million for the plaintiffs, over the last several nights, I recalled a statement that you once made. Quote: "There are many different prisons in one's life." End quote. Yes, I said that. It may be true in Mr. Simpson's situation that civil prison, consisting of losing all of his assets, endorsement income, and future appearances in Naked Gun sequels, will prove worse than spending time in the pokey. Furthermore, even though he'll be free to walk the streets, he'll probably be shunted like a leper. I feel that two wrongs have been mitigated, but I believe also that the Juice has placed himself in the worst prison of all. Mark. And you know what? I agree with it. First time caller line, you're on the air.
 
 [02:34:09] Caller 35:  
-Well, how ya're?
+Well, how are you?
 
 [02:34:11] Art Bell:  
 Well, hi there.
@@ -2983,7 +3065,7 @@ First of all, did you ever find out? Is the Telstar 401 actually gone from its o
 Well, I've heard both. Stanton Friedman, who I respect, is suggesting it is gone from its orbit. I know of nobody who has confirmed it is still there. It certainly is not functioning in any way at all. None of the telemetry is being heard. It's not doing its job as a TV repeater. So, it's gone.
 
 [02:34:47] Caller 35:  
-Well, alrighty. I guess probably the only people that can tell wouldn't tell us if they didn't want to. And I pulled up a priest letter on your web web page. I think it was on your web page.
+Well, alrighty. I guess probably the only people that can tell wouldn't tell us if they didn't want to. And I pulled up a priest letter on your web page. I think it was on your web page.
 
 [02:34:58] Art Bell:  
 Yes, it was.
@@ -2992,10 +3074,7 @@ Yes, it was.
 Ever hear back from that fella?
 
 [02:35:01] Art Bell:  
-No.
-
-[02:35:02] Art Bell:  
-When when I do, you'll know.
+No. When I do, you'll know.
 
 [02:35:03] Caller 35:  
 Alrighty. And one last thing. I was just speculating. They sent up the space shuttle to do an upgrade. I guess on the Hubble.
@@ -3004,19 +3083,16 @@ Alrighty. And one last thing. I was just speculating. They sent up the space shu
 The Hubble.
 
 [02:35:12] Caller 35:  
-Yep. Just thought that might be interesting sir. Pure speculation, but I don't know exactly what they were, what they were upgrading it to do.
+Yep. Just thought that might be interesting sir. Pure speculation, but I don't know exactly what they were upgrading it to do.
 
 [02:35:21] Art Bell:  
 Oh, probably to see comets better.
 
 [02:35:24] Caller 35:  
-Yeah, that's what I was thinking.
-
-[02:35:26] Caller 35:  
-All right, well have a good evening.
+Yeah, that's what I was thinking. All right, well, have a good evening.
 
 [02:35:28] Art Bell:  
-Take care. Yeah, they're doing a an upgrade. Wonder what they're doing. They did not specifically say. I didn't hear what the upgrade was supposed to be. Maybe a new lens. Who knows? West of the Rockies, you're on the air. Good morning.
+Take care. Yeah, they're doing an upgrade. Wonder what they're doing. They did not specifically say. I didn't hear what the upgrade was supposed to be. Maybe a new lens. Who knows? West of the Rockies, you're on the air. Good morning.
 
 [02:35:44] Caller 36 (Bob):  
 Hi, is this Art Bell?
