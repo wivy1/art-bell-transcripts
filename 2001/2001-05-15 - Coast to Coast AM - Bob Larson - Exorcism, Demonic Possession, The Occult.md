@@ -1574,13 +1574,13 @@ Good morning.
 Good morning.
 
 [02:16:37] Caller 8:  
-I'm listening to you from PEI, Anchorage, Alaska. Anchorage, Alaska.
+I'm listening to you from KENI in Anchorage, Alaska.
 
 [02:16:41] Art Bell:  
-Yes,
+Anchorage, Alaska. Yes.
 
 [02:16:42] Caller 8:  
-Yes. I didn't realize that you were off the air for a while. I know Chuck Harder went off for a while, but I do have for the people newsletters from him occasionally.
+Yes. I didn't realize that you were off the air for a while. I know Chuck Harder went off for a while, but I do have For the People newsletters from him occasionally.
 
 [02:16:54] Art Bell:  
 Yes, I was off for a while.
@@ -2093,4 +2093,4 @@ Okay, I'll absolutely buy that.
 Can you ask your remote viewers about the solar flares connection to having to depend on groundwater?
 
 [02:46:20] Art Bell:  
-That'll be tonight. All right, sir. Thank you very much, and take care. Yes, when we come back tonight, we are going to have a couple of the original remote viewers on the program, Paul Smith and Russell Targ. That's when we're back tonight. And oh, one more thing, the story in Kentucky about the foals is growing to momentous size, and I've asked Linda Moulton Howe to investigate for us, so she may have that in one additional report tonight. In the first hour, we don't know yet. It depends on whether she's able to get the interview today. Anyway, guess that's enough for one night for me, huh? See you tonight, tada.
+That'll be tonight. All right, sir. Thank you very much, and take care. Yes, when we come back tonight, we are going to have a couple of the original remote viewers on the program, Paul Smith and Russell Targ. That's when we're back tonight. And oh, one more thing, the story in Kentucky about the foals is growing to momentous size, and I've asked Linda Moulton Howe to investigate for us, so she may have that and one additional report tonight in the first hour. We don't know yet. It depends on whether she's able to get the interview today. Anyway, guess that's enough for one night for me, huh? See you tonight, tada.
