@@ -96,7 +96,7 @@ Hey, howdy. This is Bernard, Williamsport, Pennsylvania.
 Yes, sir.
 
 [00:19:38] Caller 3 (Bernard):  
-I wanted to bring something to your attention. I was listening to the radio here this weekend, and I heard a story I haven't heard anywhere else about a David Copperfield living in the Bahamas and some group of islands. Supposedly found a in his little group of islands a fountain of youth. He hired scientists to check it out and stuff, and I was wondering if you heard anything about that.
+I wanted to bring something to your attention. I was listening to the radio here this weekend, and I heard a story I haven't heard anywhere else about a David Copperfield living in the Bahamas and some group of islands. Supposedly, he found in his little group of islands a fountain of youth. He hired scientists to check it out and stuff, and I was wondering if you heard anything about that.
 
 [00:19:59] Art Bell:  
 Oh no, sir, I have not. However, I would like at this moment, if I can do so, to place an order for several liters. You see, I've converted over here several liters of whatever it is that he's found.
@@ -129,7 +129,7 @@ Why would you go to King Tut?
 Because of the pyramids.
 
 [00:23:28] Art Bell:  
-Because of the pyramids. Well, I think that's a okay, Brandy. I think that's an admirable destination to have in mind. I've also thought heavily about it over the years. I would go to the time of Christ. I there's nothing that I would more like to see for my. You know, I actually sat down and watched a number of religious movies. I watched the Ten Commandments here recently, and a couple of others, and to have seen all that for yourself, to have seen the parting of the sea, to have seen the healings that are recorded, and all the rest of it, would make faith so easy, wouldn't it? Trying to gather an absolute faith otherwise is very difficult for me. I'm a very hands on kind of person, and so I'm working very hard on this faith business. But to have actually seen it, to go back to the time of Christ and to see Christ and to see for yourself what occurred would be I don't know absolutely awesome. Let's go to the international line and say, yo, you are on the air. Hello. International line, you're on the air. Yes. Hello.
+Because of the pyramids. Well, I think that's a - okay, Brandy. I think that's an admirable destination to have in mind. I've also thought heavily about it over the years. I would go to the time of Christ. I there's nothing that I would more like to see for my. You know, I actually sat down and watched a number of religious movies. I watched the Ten Commandments here recently, and a couple of others, and to have seen all that for yourself, to have seen the parting of the sea, to have seen the healings that are recorded, and all the rest of it, would make faith so easy, wouldn't it? Trying to gather an absolute faith otherwise is very difficult for me. I'm a very hands on kind of person, and so I'm working very hard on this faith business. But to have actually seen it, to go back to the time of Christ and to see Christ and to see for yourself what occurred would be I don't know absolutely awesome. Let's go to the international line and say, yo, you are on the air. Hello. International line, you're on the air. Yes. Hello.
 
 [00:24:52] Caller 5 (Gina):  
 Hi.
@@ -156,7 +156,7 @@ Yeah.
 Are you sure it was a man?
 
 [00:25:05] Caller 5 (Gina):  
-No, it was a-
+No, it was a -
 
 [00:25:06] Art Bell:  
 Okay. So you saw a shadow person.
@@ -210,16 +210,16 @@ Yeah, but she says we don't stray. We don't go out with other people. We have a 
 Oh, look, I you know there's nothing, Joe, that is universally true. I'm sure that it occurs.
 
 [00:29:15] Caller 6 (Joe):  
-Oh yeah, she said that too. But she says, on the whole, we really don't believe in going against our man.
+Oh yeah, she said that too. But she says, on the whole, we really don't believe in going against our man when we're talking about it.
 
 [00:29:21] Art Bell:  
-That's pretty fair statement. Yeah.
+That's a pretty fair statement. Yeah.
 
 [00:29:24] Caller 6 (Joe):  
 Yeah. Now, my last topic is. I like your comment on Gonzales. I heard on the news that he's trying to get warrantless searches into people's homes, and I like your comment. I know you're a libertarian. You're against that, but I wanted to hear your comments on it.
 
 [00:29:41] Art Bell:  
-Well, my comments are simple, and yeah, you're damn right. I'm against warrantless searches into people's homes. Look, we do have a constitution. We still have a constitution, strained at the edges, though it may be, and warrantless searches into people's homes. No, in fact, I'm not even sure about warrants. I think frequently they're obtained under somewhat shady circumstances. So warrantless searches, not a chance. Not a chance. I suppose there's a definite need for you know warrant searches where they actually have to go to a judge and prove that there is a compelling reason to violate somebody's civil rights. But warrantless searches, no. That was an easy no, buddy. A very easy no. First time caller line, you are on the air. Hello.
+Well, my comments are simple, and yeah, you're damn right. I'm against warrantless searches into people's homes. Look, we do have a constitution. We still have a constitution, strained at the edges, though it may be, and warrantless searches into people's homes. No, in fact, I'm not even sure about warrants. I think frequently they're obtained under somewhat shady circumstances. So warrantless searches, not a chance. Not a chance. I suppose there's a definite need for you know warrant searches where they actually have to go to a judge and prove that there is a compelling reason to violate somebody's civil rights. But warrantless searches, no. That was an easy no, buddy. A very easy no. First-time caller line, you are on the air. Hello.
 
 [00:30:33] Caller 7 (Kathy):  
 Hello.
@@ -234,7 +234,7 @@ Oh, hi, Art. This is Kathy. How are you?
 Quite well, Kathy.
 
 [00:30:38] Caller 7 (Kathy):  
-Right. Well, I have a story about my son. And first off, I want to say that we're you know I believe in God, but we haven't gone to church a lot. So, at the time that he told me the story, he had probably been to church maybe three times, and he had asked me. He said, "Mom, if I tell you a story, will you think that I'm odd?" And I said, "No, of course not." So he started telling me the story, and I about drove off the road because we were in our car. So when we got back home, I set him down and I had him tell me the whole story. It took about an hour.
+Right. Well, I have a story about my son. And first off, I want to say that we're - you know, I believe in God, but we haven't gone to church a lot. So, at the time that he told me the story, he had probably been to church maybe three times, and he had asked me. He said, "Mom, if I tell you a story, will you think that I'm odd?" And I said, "No, of course not." So he started telling me the story, and I about drove off the road because we were in our car. So when we got back home, I set him down and I had him tell me the whole story. It took about an hour.
 
 [00:31:11] Art Bell:  
 Well, I don't have an hour, so give me the short version, will you? I'm going to break.
@@ -255,7 +255,7 @@ Oh, okay. Yes, please.
 Governor Murkowski went to the village and declared disaster immediately as the seeing the fire and everything else and the houses that went down. And everybody's doing good. The elders, they're taking care of the elders, and of course the children. And it's getting cold, of course, very fast up here. So they're doing things to help build homes and that sort of thing. And the people of Alaska have been very, very helpful and-
 
 [00:33:46] Art Bell:  
-People of Alaska, Rose, are wonderful. I want to ask you a question, Rose. You sound like you're a native Alaskan, is that?
+People of Alaska, Rose, are wonderful. I want to ask you a question, Rose. You sound like you're a native Alaskan. Is that -
 
 [00:33:53] Caller 8 (Rose):  
 Yes, I am a Yup'ik Eskimo.
@@ -276,10 +276,10 @@ Hi, Art. How are you doing? First of make sure that people know that polygamy is
 Well, that could certainly be true in part, but obviously, Dave, there are a number of people who truly believe that polygamy is part of their lifestyle and part of their religion.
 
 [00:35:48] Caller 9 (Dave):  
-Well, I was brought up that way. My father.
+Well, I was brought up that way. My father -
 
 [00:35:51] Art Bell:  
-There you go. There you go. So what I was trying to say earlier is, if we live in a country where the U.S. Supreme Court can declare that burning a flag is part of the freedoms we enjoy, then probably the pursuit of happiness could considered to be that of a polygamist as well.
+There you go. There you go. So what I was trying to say earlier is, if we live in a country where the U.S. Supreme Court can declare that burning a flag is part of the freedoms we enjoy, then probably the pursuit of happiness could be considered to be that of a polygamist as well.
 
 [00:36:09] Caller 9 (Dave):  
 Well, the women aren't happy. There's no happiness in that.
@@ -312,10 +312,10 @@ Ah, you can probably catch it on demand right now, and they're starting to film 
 Okay.
 
 [00:36:37] Caller 9 (Dave):  
-So-
+So -
 
 [00:36:38] Art Bell:  
-Yeah, I'm sure. I mean, I'm sure you're correct, and I'll try and catch it. I'm sure that there are negative aspects to it as well, and there's probably abuse involved in some of it as well. But there, you know, there's nothing absolute. And name one case. I don't think makes a case completely. And again, I know that it's a stretch for many of us to think of polygamy as part of freedom, but it's also a stretch to think of burning the flag as part of freedom. And yet, it has been declared so, hasn't it? Ah, let's go. Well, let's see. East of the Rockies. We'll go there. You're on the air. Hello.
+Yeah, I'm sure. I mean, I'm sure you're correct, and I'll try and catch it. I'm sure that there are negative aspects to it as well, and there's probably abuse involved in some of it as well. But there, you know, there's nothing absolute. And to name one case, I don't think makes a case completely. And again, I know that it's a stretch for many of us to think of polygamy as part of freedom, but it's also a stretch to think of burning the flag as part of freedom. And yet, it has been declared so, hasn't it? Ah, let's go. Well, let's see. East of the Rockies. We'll go there. You're on the air. Hello.
 
 [00:37:15] Caller 10 (Rob):  
 Hi, Art.
@@ -369,11 +369,11 @@ No, I'm not. Flying humanoids, flying people, in other words.
 Yeah, that. But they are considered aliens, and there was a report from January 2004. This was on a TV special. A police officer in Mexico City claimed he was attacked by one, and he fought his way out, and the creature got away. He was so scared.
 
 [00:40:27] Art Bell:  
-Okay, listen, we're at the end of the hour, so I'm going to have to break away. Flying humanoids-I guess they would be considered alien, wouldn't they? All right, we're going to take a break. When we come back, Joshua Warren is going to be here, and we're going to be talking about ghosts of various sorts, including the ghosts of pets. From Manila in the Philippines, I'm Art Bell.
+Okay, listen, we're at the end of the hour, so I'm going to have to break away. Flying humanoids - I guess they would be considered alien, wouldn't they? All right, we're going to take a break. When we come back, Joshua Warren is going to be here, and we're going to be talking about ghosts of various sorts, including the ghosts of pets. From Manila in the Philippines, I'm Art Bell.
 
 It is from Manila in the Philippines. How y'all doing? Coming up in a moment, Joshua Warren. You know, life is short. That's something the coroner, following my late wife's death, pounded into me, and boy, is he right about that. Life is short, and one of the things, no matter what your age is out there right now, no matter where you are listening, one of the very big things since the inception of Coast to Coast AM has been the discussion of ghosts, and it seems to me there would be no topic on a program of this sort, or really any other program, not that they all touch on it, or that many of them do, should cover that would be more important than ghosts, because I guess we all want to know: Is this it? Is this all there is, or is there in fact something that follows? Do we really have an immortal soul that either goes onward or is manifested in some manner as a ghost here on earth or whatever? So, ghosts have been a fascination for me, well, always, and of course this year, as always, I will do a show on Halloween Ghost to Ghost AM.
 
-Coming up in a moment, Joshua Warren wrote his first book at age thirteen. His first book at thirteen. Since then, he's had six more books, including "Haunted Asheville," "The Evil in Asheville," and his latest book, "How to Hunt Ghosts." Joshua is the president of his multimedia productions company, Shadowbox Enterprises, LLC. He's also the founder and president of the Paranormal Research Team, LEMUR. That would be the League of Energy Materialization and Unexplained Phenomena Research. In addition, each January Warren produces and hosts an interactive paranormal conference. So, in a moment, we'll talk about ghosts. The evil in Asheville. Interesting. My mom is in Asheville, North Carolina, so certainly he would not have been writing about her. Joshua Warren, welcome to Coast to Coast AM or back to, I should say.
+Coming up in a moment, Joshua Warren wrote his first book at age thirteen. His first book at thirteen. Since then, he's had six more books, including "Haunted Asheville," "The Evil in Asheville," and his latest book, "How to Hunt Ghosts." Joshua is the president of his multimedia productions company, Shadowbox Enterprises, LLC. He's also the founder and president of the Paranormal Research Team, LEMUR. That would be the League of Energy Materialization and Unexplained Phenomena Research. In addition, each January Warren produces and hosts an interactive paranormal conference. So, in a moment, we'll talk about ghosts. "The Evil in Asheville." Interesting. My mom is in Asheville, North Carolina, so certainly he would not have been writing about her. Joshua Warren, welcome to Coast to Coast AM, or back to, I should say.
 
 [00:43:29] Joshua P. Warren:  
 Thank you, Art. It's certainly my pleasure.
@@ -412,7 +412,7 @@ In some cases, certainly. But the problem with that is that we have ghosts of in
 All right, now wait. The same type of signature. Now, whether it's an inanimate object or it was an apparently once living thing, you say you find the same kind of signatures. What kind of signatures are you talking about?
 
 [00:49:43] Joshua P. Warren:  
-Well, I am especially intrigued by electrostatic charges that seem to build up at the time these things occur. And indeed, if I were only looking at the energy fields that I could measure, I, based upon that, could not directly tell you if it was living or non-living. And so it makes me, right off the bat, question the boundary between living things and non-living things. I mean, after all, we are all essentially composed of the same elements. But the electrostatic and the electromagnetic signatures are the ones that seem to be most prevalent and most reliable. For example, I can take electrostatic generators like a Wimshurst machine or a Van de Graaff machine and produce hundreds of thousands of volts, which are actually quite safe to experiment with because amperage is, you know, really where the-
+Well, I am especially intrigued by electrostatic charges that seem to build up at the time these things occur. And indeed, if I were only looking at the energy fields that I could measure, I, based upon that, could not directly tell you if it was living or non-living. And so it makes me, right off the bat, question the boundary between living things and non-living things. I mean, after all, we are all essentially composed of the same elements. But the electrostatic and the electromagnetic signatures are the ones that seem to be most prevalent and most reliable. For example, I can take electrostatic generators like a Wimshurst machine or a Van de Graaff machine and produce hundreds of thousands of volts, which are actually quite safe to experiment with because amperage is, you know, really where the -
 
 [00:50:37] Art Bell:  
 Very low current, yeah.
@@ -457,7 +457,7 @@ That's right.
 You know, it takes a little bit more charge for this to happen than, of course, you could measure if you had one of these devices specifically geared for that purpose. But you know that's the best thing the average person can use. Aside from that, if you want to measure electromagnetic or magnetic anomalies, well, you know a compass, of course, is always supposed to point north. If it doesn't point north or it starts spinning or doing something weird, well, there's probably a magnetic anomaly there. And you can also just turn on an AM radio to a blank frequency, and if there's some sort of electromagnetic interference, well, you're going to hear that on the band as well. And so I really do my best to try to look at different types of basic tools that are affordable and available to the average person, that you can use to investigate these things, so that if you have enough there that makes you feel that it's worthy of further research, well then you can decide to invest the extra money and learn even more about your phenomenon.
 
 [00:55:00] Art Bell:  
-No, absolutely makes sense. A fluorescent bulb light would act exactly as you suggest. An AM radio would certainly indicate any interference going on in the area, so that would work. And what was the other?
+No, it absolutely makes sense. A fluorescent bulb light would act exactly as you suggest. An AM radio would certainly indicate any interference going on in the area, so that would work. And what was the other?
 
 [00:55:16] Joshua P. Warren:  
 A compass.
@@ -472,7 +472,7 @@ Well, over about the past 15 years, I would, I mean, and I'm simply pulling this
 I'm very well aware, Joshua. I, of course, have seen my own UFO close up. You know, close encounter of the real close kind. And you're absolutely correct. On the other hand, I've never seen a ghost. Now, I wonder if you've looked into other aspects of your research. For example, as you know, I interview these folks who do EVP research. Have you looked into that very far?
 
 [00:57:32] Joshua P. Warren:  
-Yes, and you know, I have a sort of strange and complex fascination with EVP. And I'll tell you why. If we were ever able to create a device that is literally like a telephone to the other side, which is sort of ultimately what EVP is all about. Well, then we wouldn't need any of these other tools. I mean, all you know, this warehouse of technology that my team and I have built up over the years, and we lug around in caravans of cars, would be unnecessary because we'd be cutting straight to the chase. Would be able to talk to people on the other side, and so therefore, this goal of having that communication device is a paramount ideal. On the other-
+Yes, and you know, I have a sort of strange and complex fascination with EVP. And I'll tell you why. If we were ever able to create a device that is literally like a telephone to the other side, which is sort of ultimately what EVP is all about. Well, then we wouldn't need any of these other tools. I mean, all you know, this warehouse of technology that my team and I have built up over the years, and we lug around in caravans of cars, would be unnecessary because we'd be cutting straight to the chase. Would be able to talk to people on the other side, and so therefore, this goal of having that communication device is a paramount ideal. On the other -
 
 [00:58:18] Art Bell:  
 Well, wait a minute. Let's qualify this a little bit, Joshua. The folks that I have on the air here do, for the most part, blind recording, and they get voices that are apparently from the other side. I firmly, actually believe they are from the other side. Now, George Meek and others were doing some experiments that involved what you were just talking about-kind of a telephone to the other side. In other words, ongoing, contemporary, right now, two-way communication with somebody on the other side. Meek was doing that, and I wish somebody else would pick up on that work. But even the work that's being done by my two friends in Utah from GIS is compelling work-very, very compelling. I can't imagine where else these voices are coming from. Can you?
@@ -490,16 +490,16 @@ So yeah, it goes back to the possible connection to the location. There is - I'v
 Well, wait a minute now. With EVP, Joshua, they can do that. Not that it can be repeated on absolute demand, but I've had countless numbers of people after programs that we've done of the GIS go out with recorders themselves and inevitably, or more times than not, come back with an EVP. Not that they can get it on demand, but they usually come back with one. Joshua.
 
 [01:00:17] Joshua P. Warren:  
-Well, I've gotten EVP as well. You know, I have gotten voices as well. But you have to have that on demand factor. You see, that's the problem. You are a perfectly living physical person, and still, I might call you a hundred times, and you only pick up the phone once or twice, and you aren't a ghost. So, how difficult is it to call somebody on the other side and get them to pick up enough to give us a reliable sort of or a reliable ratio of feedback, so that's the problem. You see, if EVP were something that would eventually lead us in the direction of getting that reliable communication, it is the most important thing we could utilize.
+Well, I've gotten EVP as well. You know, I have gotten voices as well. But you have to have that on-demand factor. You see, that's the problem. You are a perfectly living physical person, and still, I might call you a hundred times, and you only pick up the phone once or twice, and you aren't a ghost. So, how difficult is it to call somebody on the other side and get them to pick up enough to give us a reliable sort of - or a reliable ratio of feedback, so that's the problem. You see, if EVP were something that would eventually lead us in the direction of getting that reliable communication, it is the most important thing we could utilize.
 
 [01:00:58] Art Bell:  
-Oh, Joshua, hold that thought. Hold that thought. We'll come back to EVP. We've got a break here at the bottom of the hour from the Philippines, Manila. I'm Art Bell. That's fact. Hello there from rainy Manila in the Philippines, Southeast Asia. My guest is Joshua Warren. We're talking about ghosts. We're talking about and this is the first time we've done that. Really, inanimate objects as well as objects that what you know at one time were animated. It's very interesting because as I think about it, the things Joshua named were at one time pretty much connected with human beings, right? Ghost ships, that sort of thing. They were one time connected with things that were, well, people that were living. So I wonder if inanimate objects actually have the ability to reappear or hang in the ether as things that once had a soul do, or they simply reappear because they were part of many lives. I don't know. Something we'll think about. Joshua Warren, back in just a moment. Okay, we'll talk a little more about EVP, but I do want to touch on that, Joshua. I'm really interested. The inanimate objects you spoke about, it did occur to me that you're right. I mean, there are ghost ships, there are ghost planes, there are, you know, there's this and that, things that appear and disappear that people see. But these are things that, at one time or another, were pretty much all connected to living human beings. Isn't that true?
+Oh, Joshua, hold that thought. Hold that thought. We'll come back to EVP. We've got a break here at the bottom of the hour from the Philippines, Manila. I'm Art Bell. That's fact. Hello there from rainy Manila in the Philippines, Southeast Asia. My guest is Joshua Warren. We're talking about ghosts. We're talking about - and this is the first time we've done that, really - inanimate objects as well as objects that, what, you know, at one time were animated. It's very interesting because as I think about it, the things that Joshua named were at one time pretty much connected with human beings, right? Ghost ships, that sort of thing. They were at one time connected with things that were, well, people that were living. So I wonder if inanimate objects actually have the ability to reappear or hang in the ether as things that once had a soul do, or they simply reappear because they were part of many lives. I don't know. Something we'll think about. Joshua Warren, back in just a moment. Okay, we'll talk a little more about EVP, but I do want to touch on that, Joshua. I'm really interested. The inanimate objects you spoke about, it did occur to me that you're right. I mean, there are ghost ships, there are ghost planes, there are, you know, there's this and that, things that appear and disappear that people see. But these are things that, at one time or another, were pretty much all connected to living human beings. Isn't that true?
 
 [01:02:50] Joshua P. Warren:  
-The most prominent examples are. However, the funny thing and the tricky thing about that question is that the data that we have, for the most part, about ghostly phenomena? I guess you could say maybe altogether is based upon human observation, and so you're talking about places where humans usually are in order for these things to be observed. But in some cases, it goes perhaps well. It might be pushing it because we do have things like time slips, as we call them, where someone actually turns around in an old house and sees that entire house the way it was a hundred years before, before renovations and everything, and the whole environment looks different. Now, still, like you said, I mean, there is a connection to humans because we're basing it on a human observation, so it's almost like the, I guess the Heisenberg uncertainty principle-the idea that you can't truly measure something in its basic essence because that the very fact that you are observing it changes what is being observed, and so that's why this is so very complex because that you have to place ghostly experiences and ghostly encounters in context based upon the observer's position to get a full round scope of the experience. Whereas even though we may have all this other data, we can apply data in and of itself doesn't really tell you necessarily anything about what's happening if you don't have the human observer there to interpret it.
+The most prominent examples are. However, the funny thing and the tricky thing about that question is that the data that we have, for the most part, about ghostly phenomena? I guess you could say maybe altogether is based upon human observation, and so you're talking about places where humans usually are in order for these things to be observed. But in some cases, it goes perhaps well. It might be pushing it because we do have things like time slips, as we call them, where someone actually turns around in an old house and sees that entire house the way it was 100 years before, before renovations and everything, and the whole environment looks different. Now, still, like you said, I mean, there is a connection to humans because we're basing it on a human observation, so it's almost like the, I guess the Heisenberg uncertainty principle - the idea that you can't truly measure something in its basic essence because that the very fact that you are observing it changes what is being observed, and so that's why this is so very complex because that you have to place ghostly experiences and ghostly encounters in context based upon the observer's position to get a full round scope of the experience. Whereas even though we may have all this other data, we can apply data in and of itself doesn't really tell you necessarily anything about what's happening if you don't have the human observer there to interpret it.
 
 [01:04:37] Art Bell:  
-Okay, Joshua, I want to ask you about something. This is probably-I don't know-I might have discussed this before, but I don't think so. It's been very hard for me to talk about after my wife passed in January. Ah, I went through a period of time very, very close in. I'm talking about the first few days after she passed, Joshua. I'm normally a guy who likes the house nice and cool. I will turn the air conditioners down, and I just love it cool. That's just the way I am. I've always been that way, and I guess I always will be that way. However, in the first several days after my wife passed, I started. I was absolutely freezing, Joshua. I mean, I was freezing. So I turned the air conditioning up. It got up to around 80 degrees in the house, and that's just unheard of for me. I keep it at about 68 or better, and it got up to about 80 degrees. And I was still, Joshua. I'm telling you, I was so freezing cold. My teeth were chattering. I could feel it in every bone and sinew of my body. It got so damn cold that I had to go into the shower, turn the shower on hot, and just I literally sat in the shower and let the hot water beat on me. And it didn't get better for about thirty minutes, it was the doggondest thing I ever felt in my whole life. She was there, or somebody was there, and I'm convinced it was her. Joshua, have you heard reports? I know there are many reports of cold associated with some sort of presence. What can you tell me?
+Okay, Joshua, I want to ask you about something. This is probably - I don't know - I might have discussed this before, but I don't think so. It's been very hard for me to talk about after my wife passed in January. Ah, I went through a period of time very, very close in. I'm talking about the first few days after she passed, Joshua. I'm normally a guy who likes the house nice and cool. I will turn the air conditioners down, and I just love it cool. That's just the way I am. I've always been that way, and I guess I always will be that way. However, in the first several days after my wife passed, I started. I was absolutely freezing, Joshua. I mean, I was freezing. So I turned the air conditioning up. It got up to around 80 degrees in the house, and that's just unheard of for me. I keep it at about 68 or better, and it got up to about 80 degrees. And I was still, Joshua. I'm telling you, I was so freezing cold. My teeth were chattering. I could feel it in every bone and sinew of my body. It got so damn cold that I had to go into the shower, turn the shower on hot, and just I literally sat in the shower and let the hot water beat on me. And it didn't get better for about thirty minutes, it was the doggondest thing I ever felt in my whole life. She was there, or somebody was there, and I'm convinced it was her. Joshua, have you heard reports? I know there are many reports of cold associated with some sort of presence. What can you tell me?
 
 [01:06:19] Joshua P. Warren:  
 Well, right off the bat, that makes me feel that there's a good chance that not only Ramona may have been there, but she may have actually been trying very hard to manifest. And the reason I say that is because we have gone to so many of these places that are haunted, where these cold spots float around, and we use all kinds of temperature gauges, and we don't find any significant measurement to show us that there actually is a drop in the external temperature. However, you can feel it, and so that's why we went into the laboratory and we started doing experiments with what we call an ion wind. And when you have a flow of electrostatic charges moving across your flesh, I mean, it can absolutely freeze you. It feels icy cold. You wouldn't know the difference if I took, you know, a canister of compressed air and blew it across you. And we find that when there is intense movement of electrostatic charges, you get that ion wind that makes you feel cold. Now, there is no actual drop in temperature, so that's the funny thing about it. You can measure the electron or the electrostatic flow.
@@ -580,22 +580,22 @@ That is, it's one of the most amazing things I've ever seen in my life.
 Unless they were, unless they thought they were being bamboozled somehow or another.
 
 [01:20:29] Joshua P. Warren:  
-Well, I, you know, we all saw that. We said, wow, we have hit the jackpot. You know, we came here and actually got something that is so compelling. I mean, this is going to be a-
+Well, I, you know, we all saw that. We said, "Wow, we have hit the jackpot." You know, we came here and actually got something that is so compelling. I mean, this is going to be a funny thing.
 
 [01:20:37] Art Bell:  
-Well, all right. You know, the producer, you know, who was there along with the cameramen and all the rest of it. They must have had some comment about what was caught on camera, right? They must have gone, oh my God, look at this.
+Well, all right. You know, the producer, you know, who was there along with the cameramen and all the rest of it. They must have had some comment about what was caught on camera, right? They must have gone, "Oh my God, look at this."
 
 [01:20:50] Joshua P. Warren:  
-Oh yeah, they were just ecstatic. I mean, it really was that point where we to me it was a distinct point, and I think for them it was the distinct point where this crossed over from being another prospective program to this is a classic show. We have
+Oh yeah, they were just ecstatic. I mean, it really was that point where we - to me, it was a distinct point, and I think for them it was the distinct point where this crossed over from being another prospective program to "This is a classic show." We have conversations.
 
 [01:21:05] Art Bell:  
-All right, Joshua. Hold it right there. We're at the top of the hour. It sounds like they caught the smoking snake, so to speak. And in Roswell, can't beat that. From Manila in the Philippines. I'm Art Bell. It is. I you know I know the people at Discovery pretty well. They're some pretty good people, and I can't for one second imagine they would catch something really significant like a snake like apparition that would appear over a group of people doing a séance in Roswell, New Mexico, and then not air it. So perhaps somebody at the network would like to get hold of me and explain to me why this is not being aired. We'll find out more about what's not being aired in a moment with Joshua. But you know, if anybody at the network would like to get hold of me, I'm `artbell@aol.com` or `artbell@mindspring.com`. That's Art Bell A-R-T-B-E-double L at `aol.com`, or more likely at `mindspring.com`. Sure would like to hear from Discovery about what it is they're not airing. We'll be right back. Joshua, aside from that incredible snake like apparition that appeared above the seance, was there anything else in that program that you can think of that would have caused them to make a decision not to air?
+All right, Joshua. Hold it right there. We're at the top of the hour. It sounds like they caught the smoking snake, so to speak. And in Roswell, can't beat that. From Manila in the Philippines. I'm Art Bell. It is. I - you know, I know the people at Discovery pretty well. They're some pretty good people, and I can't for one second imagine they would catch something really significant like a snake-like apparition that would appear over a group of people doing a séance in Roswell, New Mexico, and then not air it. So perhaps somebody at the network would like to get hold of me and explain to me why this is not being aired. We'll find out more about what's not being aired in a moment with Joshua. But you know, if anybody at the network would like to get hold of me, I'm `artbell@aol.com` or `artbell@mindspring.com`. That's Art Bell A-R-T-B-E-double L at `aol.com`, or more likely at `mindspring.com`. Sure would like to hear from Discovery about what it is they're not airing. We'll be right back. Joshua, aside from that incredible snake-like apparition that appeared above the seance, was there anything else in that program that you can think of that would have caused them to make a decision not to air?
 
 [01:23:05] Joshua P. Warren:  
 Well, the only thing that I was told by the producer director is that they felt that the fact everybody present agreed that something paranormal happened did not seem objective enough for Discovery Channel, but I mean that's the only thing that I've been told, and which is kind of ironic because I mean you would hope that when Discovery puts together and by the way this was a Discovery project, this was not something somebody came up with and pitched to Discovery. I mean this came from Discovery originally. We had Discovery producers in the field, on the scene with us the whole time, overseeing the production. There were producers there when this happened. You would think that given those circumstances, they would say, "Okay, we put together a team of people here who have experienced something extraordinary, and that gives us all the more reason to air it." But then the only thing that I heard afterward was that they figured that since everybody there agreed, something paranormal had occurred that it seemed to jeopardize the objectivity of the event.
 
 [01:24:14] Art Bell:  
-That doesn't make sense to me, Joshua. I mean, if everybody agreed and they caught it on a high def camera, then they had. It seems to me that met their objectives. Period. And so that's not subjective at all. They had evidence.
+That doesn't make sense to me, Joshua. I mean, if everybody agreed and they caught it on a high-def camera, then they had - it seems to me that met their objectives. Period. And so that's not subjective at all. They had evidence.
 
 [01:24:31] Joshua P. Warren:  
 You know, in fact, at least I personally have a copy of the footage. I mean, Jim Castle, the guy who directed this thing, sent me a copy, and he'd probably be happy to send you a copy as well.
@@ -628,7 +628,7 @@ There should be more evidence. There should be more hair. There should be more f
 I could not agree with you more. And so then perhaps for only short periods are they able to, in essence, be in this dimension, affecting physicality in this dimension. In other words, leaving footprints and that sort of thing. And that might account for why we suddenly see those footprints, and as though the thing had just gone straight up into the air or something.
 
 [01:29:57] Joshua P. Warren:  
-Yeah, perfect example. Absolutely. And I mean cryptozoologists hate it when you talk like that. But-
+Yeah, perfect example. Absolutely. And I mean cryptozoologists hate it when you talk like that. But -
 
 [01:30:03] Art Bell:  
 I know.
@@ -658,13 +658,13 @@ Yes, that is what we have to achieve, and that is why that you see so far when i
 Well, specifically in the Meek case, what they did was, yeah, it was kind of like white noise, and the idea was that the entity on the other side, being unable to vocalize, could instead find a way to modulate this white noise in a way that would make it vocal and make us able to actually hear something to understand something.
 
 [01:34:44] Joshua P. Warren:  
-Yeah, it's like giving it an electronic voice box to work.
+Yeah, it's like giving it an electronic voice box to work with.
 
 [01:34:47] Art Bell:  
 That's right. That's right. Exactly.
 
 [01:34:49] Joshua P. Warren:  
-But you see, that is only the first step. As you were suggesting, the next step is now to figure out how do we change the frequency of this realm and that realm so that our frequencies converge closer together, so that that voice box, so to speak, will become more useful. And that's why we have to look at wide scale manipulation of the frequency, it almost reminds you of something like the Philadelphia Experiment or some of these Tesla-type experiments where you create something that resonates the entire piece of property itself, so that that chunk of space-time is able to shift in a similar fashion to what may happen naturally at these places such as Point Pleasant, West Virginia, before some big event occurs. And the problem is, if we ever are able to create the technology to do that, and you know, we may already have, frankly, well, then we don't really know how detrimental this could be altogether to our well-being by resonating by, you know-
+But you see, that is only the first step. As you were suggesting, the next step is now to figure out how do we change the frequency of this realm and that realm so that our frequencies converge closer together, so that that voice box, so to speak, will become more useful. And that's why we have to look at wide scale manipulation of the frequency, it almost reminds you of something like the Philadelphia Experiment or some of these Tesla-type experiments where you create something that resonates the entire piece of property itself, so that that chunk of space-time is able to shift in a similar fashion to what may happen naturally at these places such as Point Pleasant, West Virginia, before some big event occurs. And the problem is, if we ever are able to create the technology to do that, and you know, we may already have, frankly, well, then we don't really know how detrimental this could be altogether to our well-being by resonating by, you know -
 
 [01:36:01] Art Bell:  
 It's opening a door is what it's doing, Joshua. It's opening - swinging it wide open. In fact, and so right, I have no idea whether that would be a good or a bad thing. I think the possibilities are probably about equal.
@@ -702,7 +702,7 @@ Yeah, that's a perfect example because our team has been in places before where 
 The Bigelow Ranch. I guess you're probably familiar with Bob Bigelow, right? He's now in aerospace, launched a spacecraft, but he was very much into paranormal research, and at his ranch, using night vision equipment. Some very credible people that I've interviewed were able to actually view an opening, some sort of dimensional opening, and something crawling through it. I know this sounds strange as hell, but it's true, and it was seen by a number of people. And anyway, look, I want to get back to this surveillance business. I started thinking about that. Why would our government surveil somebody like you? What would they be interested in? Well, probably nothing that they don't already know. In other words, they've done a lot of work in this area, so they must already know something. What they must be concerned about, Joshua, is that one of you all will discover something they already know that they don't want made public.
 
 [01:46:29] Joshua P. Warren:  
-Well, in my experience, government agencies-and by the way, it's not directly the government. Instead, it is private businesses, private corporations that are contracted with the government who are doing the real research because they are protected by privacy rights that public agencies don't have.
+Well, in my experience, government agencies - and by the way, it's not directly the government. Instead, it is private businesses, private corporations that are contracted with the government who are doing the real research because they are protected by privacy rights that public agencies don't have.
 
 [01:46:47] Art Bell:  
 Yeah, well, it's still the government, though. I mean, remember Air America?
@@ -747,7 +747,7 @@ Let me ask you this: Is there anything about the moon that you know that we shou
 Well, for about the past fifteen years, I have been mentored by a man named Charles Yost, who worked for NASA. He actually died last year, and so I feel much more willing to talk about certain things that I wouldn't have before that. I worked with him on projects that I felt had some elements that I wouldn't have discussed prior to his death. He's actually in the NASA Hall of Fame for being an inventor of Tempur-Pedic memory foam, and not too long before he died, he gave me some footage that NASA had showing, and I think this was from Apollo 8. This is on my website `lemurteam.com`, where there is a craft flying over the surface of the moon, and at one point something that looks very much like a tower sticking up out of the moon is visible. And as the camera flies over, this thing shifts perspective, and right as the camera is about to pass over top of it, this what appears to be something like a puff of smoke is ejected from this tower.
 
 [01:54:29] Art Bell:  
-Huh. Now a lot of people are going to want to see this, so let me stop and say it's `www.lemur` that's L-E-M-U-R, team, T-E-A-M, dot com. Right?
+Huh. Now a lot of people are going to want to see this, so let me stop and say it's www.lemur - that's L-E-M-U-R, team, T-E-A-M, dot com. Right?
 
 [01:54:40] Joshua P. Warren:  
 That's right.
@@ -780,7 +780,7 @@ And then you know you go back to Roswell and all the outgoing messages from the 
 Well, as you know, there are many people who have said there are things on the moon that have been hidden from us, from large glass crystalline structures that Richard C. Hoagland and others have talked about, to many other things. There are those who even suggest the soul that there's some sort of repeater that collects souls on the moon. I mean, there's all kinds of lore about the moon, and there is some evidence that there may be something on the moon that they don't want us to know about. You believe that?
 
 [01:59:13] Joshua P. Warren:  
-Oh, absolutely. At this point, you know it's funny. If you are the kind of person who says I am never going to form an opinion until I know something one hundred percent, well, then you may as well just keep your mouth shut and never say anything because you're never going to know anything one hundred percent. That's not the nature of reality. For all we know, this whole experience is just some kind of dream. You know, I. How do you know the difference between the two? Because a dream seems realistic. But if you are the kind of person who realizes, okay, there comes a certain point. Okay, yeah, there are.
+Oh, absolutely. At this point, you know it's funny. If you are the kind of person who says I am never going to form an opinion until I know something 100%, well, then you may as well just keep your mouth shut and never say anything because you're never going to know anything 100%. That's not the nature of reality. For all we know, this whole experience is just some kind of dream. You know, I. How do you know the difference between the two? Because a dream seems realistic. But if you are the kind of person who realizes, okay, there comes a certain point. Okay, yeah, there are.
 
 [01:59:53] Art Bell:  
 I'm right here.
@@ -816,13 +816,13 @@ No, from my knowledge, and of course, I'm only going upon the way it was shot. A
 No, it's interesting. You cannot. What are you unable to talk about? What does the contract prohibit you from specifically saying?
 
 [02:04:25] Joshua P. Warren:  
-This is the most comprehensive contract that I've ever signed in my entire life. In fact, I have talked to people who are experts in these kinds of contracts, working with Discovery, and they said that they've never seen a contract like this. And so-
+This is the most comprehensive contract that I've ever signed in my entire life. In fact, I have talked to people who are experts in these kinds of contracts, working with Discovery, and they said that they've never seen a contract like this. And so -
 
 [02:04:43] Art Bell:  
 Are you in violation of it just in telling us what you already have?
 
 [02:04:48] Joshua P. Warren:  
-Well, I don't know. I don't know. But you know, I do know this that I if I have come across at all tonight as hesitant or limited in what I can say, it is because of that. But that that whole Discovery situation, it's something that I've talked with and other people involved have talked with George about in the past, and it's the kind of thing. If you wanted to take a whole show one night to discuss it, it's that extensive. We have that much that we could discuss. But in terms of violation of the contract, I certainly do not intend to violate it, and that's why I must.
+Well, I don't know. I don't know. But you know, I do know this, that I - if I have come across at all tonight as hesitant or limited in what I can say, it is because of that. But that whole Discovery situation, it's something that I've talked with and other people involved have talked with George about in the past, and it's the kind of thing. If you wanted to take a whole show one night to discuss it, it's that extensive. We have that much that we could discuss. But in terms of violation of the contract, I certainly do not intend to violate it, and that's why I must -
 
 [02:05:28] Art Bell:  
 All right. I'll tell you what. Before I would call upon the public to bombard Discovery with calls or emails, I would invite Discovery to contact me, `artbell@aol.com` or `artbell@mindspring.com`, and tell me what's going on, and that way I can pass it on to the audience, and you can avoid a zillion phone calls. How about that? East of the Rockies, you're on the air with Joshua Warren. Hi.
@@ -873,7 +873,7 @@ So you saw the cat first, Dean, and then you saw the black cloud afterwards. Is 
 Right.
 
 [02:10:10] Joshua P. Warren:  
-Well, I think it-
+Well, I think it -
 
 [02:10:11] Art Bell:  
 Well, but he was trying to get an EVP and got some kind of spike on a meter. I don't know what kind of meter it was. Maybe you can tell us, caller. What do you mean?
@@ -903,7 +903,7 @@ Yeah, like a something like a black cloud. Yeah.
 Well, you know that's intriguing actually, because I have always been looking as to toward what changes happen in the environment at large when a manifestation occurs, and the fact that you not only had this experience but also saw the black cloud reminds me of what you were talking about the first hour, Art, in terms of the shadow people. To me, whenever you have something black like that, I mean, what that basically means is that there's something so dense that it's preventing the amount of light that is able to pass through. Now, I don't know specifically what that means, but I will say that I've always felt everybody looks to shadow people as possibly being some kind of different manifestation than a regular ghost. I don't understand why that is, because a shadow person may simply be a ghost that is only able to manifest just enough to block the light. Now, I have some other ideas as well about what shadow people may be, but when you talk about seeing a cloud over your head, it may be to your perception something nebulous, but in fact, it was a result of the fact that the environment itself was at that time conducive to a manifestation, and it allowed this thing to materialize only so much that you could just see it as a dark form, and but that's as far as I can speculate.
 
 [02:12:16] Art Bell:  
-All right, first time caller line, you're on the air with Joshua Warren. Hello.
+All right, first-time caller line, you're on the air with Joshua Warren. Hello.
 
 [02:12:21] Caller 15 (Mike):  
 Hey, how you doing, Art?
@@ -930,7 +930,7 @@ Hi, I'm Kathy, calling from Ontario, Canada.
 Hey there.
 
 [02:16:22] Caller 16 (Kathy):  
-And I'm calling to let you know. Last April, me and my boyfriend. It was just after midnight, and what we saw-I live over like by the lake-and what we saw come-I don't know if we actually saw it come down, but it was just there. It appeared to be a big red sphere, almost like a planet, like transparent, and it kind of got really intense in like a reddish, bluish color. And then it was there for like about four minutes, and when it closed down, like it kind of zoomed down, and out of that came this big white orb, and it flew straight up into the sky in like up over the lake. And the night before that, we also just seen the orb flying around the lake and like above the island and the trees and that.
+And I'm calling to let you know. Last April, me and my boyfriend. It was just after midnight, and what we saw - I live over like by the lake - and what we saw come - I don't know if we actually saw it come down, but it was just there. It appeared to be a big red sphere, almost like a planet, like transparent, and it kind of got really intense in like a reddish, bluish color. And then it was there for like about four minutes, and when it closed down, like it kind of zoomed down, and out of that came this big white orb, and it flew straight up into the sky in like up over the lake. And the night before that, we also just seen the orb flying around the lake and like above the island and the trees and that.
 
 [02:17:22] Art Bell:  
 So, out of curiosity, Kathy, what is it you think that you saw?
@@ -966,16 +966,16 @@ How are you?
 Okay.
 
 [02:19:38] Caller 17 (Amy):  
-Great. Well, first I want to say I'm a longtime listener, first time caller, so it's great to finally get through. I have just two quick things to say, and then a question. One is, I wanted to say, as far as when we were talking, you were talking about the animal ghosts. I firmly, you know, have had experiences with a dog from my childhood that had passed away, and actually, the dog was very sick while I was out of town attending a summer program at a college when I was 16, and I truly believe the dog waited to die until I got home because the dog was very old and sick, and it was about three years after that, I literally saw a dent in my bed where the dog used to lay, and could just feel the presence of the dog. That's the only time I've ever felt the presence of that particular dog. But
+Great. Well, first I want to say I'm a longtime listener, first-time caller, so it's great to finally get through. I have just two quick things to say, and then a question. One is, I wanted to say, as far as when we were talking, you were talking about the animal ghosts. I firmly, you know, have had experiences with a dog from my childhood that had passed away, and actually, the dog was very sick while I was out of town attending a summer program at a college when I was 16, and I truly believe the dog waited to die until I got home because the dog was very old and sick, and it was about three years after that, I literally saw a dent in my bed where the dog used to lay, and could just feel the presence of the dog. That's the only time I've ever felt the presence of that particular dog. But -
 
 [02:20:26] Art Bell:  
 You had thousands of emails like that, huh?
 
 [02:20:28] Caller 17 (Amy):  
-Yeah, I mean, and since then, never felt the presence of her. But it was about a year or two after she passed away. You know, firmly believe that she was there that night. But
+Yeah, I mean, and since then, never felt the presence of her. But it was about a year or two after she passed away. You know, firmly believe that she was there that night. But -
 
 [02:20:40] Art Bell:  
-All right, just about out of time here. So
+All right, just about out of time here. So -
 
 [02:20:42] Caller 17 (Amy):  
 Also, I wanted to ask Joshua if he's ever heard. I grew up in a small town called Freeport, PA, and I don't know if he's ever heard of the Abbott House, which is actually a documented haunted house. And one of the guys that, actually, a guy that's my age, grew up there.
@@ -990,19 +990,19 @@ Nope, never have.
 Never have. All right. On that note, we're going to break and take more calls after the break. At the bottom of the hour from Manila, the Philippines. I'm Art Bell. There really is never going to be enough proof for those who do not believe. Aaron from Houston, Texas, says, "Hey, Art, one of my favorite quotes applies to this topic. A man with an experience is never at the mercy of a man with an argument. I hold on to that all the time. You can debate all you want, but you cannot take away from my experience." Once again, Joshua Warren, and he's got a couple of books, folks. One is How to Hunt Ghosts. The latest one is Pet Ghosts. Now, again, Pet Ghosts is not apparently as you would think from the title, all about pets. While it is covered in the book, there's a lot more. Correct, Joshua?
 
 [02:22:18] Joshua P. Warren:  
-Oh yes, it really covers everything related to non-human apparitions. In fact, I had to invent the term phantimals just to describe all of these creatures that are not necessarily ghosts, but are at very least ghostly. And what I would like for all of your listeners to do, who have an interest in this subject matter and who would like updates on the work that we're doing and would like to attend events with us, is to go to `lemurteam.com`. We have a place there where you can put your email address into my database for my free and spam-free e-newsletter, and I will personally email you from time to time with updates because I'm always going around with my team and investigating places like the Bermuda Triangle. We have a cruise, or we have Pirates of Charleston coming up, and a ghost and Bigfoot retreat, and you know also something else that I will throw out here is that I mentioned that when I was in Roswell last fall, I was there with Jim Marrs, while also Nick Redfern was with me and various other paranormal experts. And because that we are prevented from speaking abruptly and frankly about what we experienced there, we have decided we'd like to try to go around in person and talk the best we can about some of our experiences in Roswell. And if anybody's interested in that, we are going to be in Kansas City, Missouri, on December 9th for an all-day-long conference. But the only problem is we're only going to do this if at least 55 people buy tickets between now and October 1st. We've sold two tickets so far, so I'd like to put out a request there. If your listeners would like to hear me and Jim Marrs and Nick Redfern speak, please buy your tickets right now for that. And there's information.
+Oh yes, it really covers everything related to non-human apparitions. In fact, I had to invent the term "phantimals" just to describe all of these creatures that are not necessarily ghosts, but are at very least ghostly. And what I would like for all of your listeners to do, who have an interest in this subject matter and who would like updates on the work that we're doing and would like to attend events with us, is to go to `lemurteam.com`. We have a place there where you can put your email address into my database for my free and spam-free e-newsletter, and I will personally email you from time to time with updates because I'm always going around with my team and investigating places like the Bermuda Triangle. We have a cruise, or we have Pirates of Charleston coming up, and a ghost and Bigfoot retreat, and you know also something else that I will throw out here is that I mentioned that when I was in Roswell last fall, I was there with Jim Marrs, while also Nick Redfern was with me and various other paranormal experts. And because that we are prevented from speaking abruptly and frankly about what we experienced there, we have decided we'd like to try to go around in person and talk the best we can about some of our experiences in Roswell. And if anybody's interested in that, we are going to be in Kansas City, Missouri, on December 9th for an all-day-long conference. But the only problem is we're only going to do this if at least 55 people buy tickets between now and October 1st. We've sold two tickets so far, so I'd like to put out a request there. If your listeners would like to hear me and Jim Marrs and Nick Redfern speak, please buy your tickets right now for that. And there's information.
 
 [02:24:20] Art Bell:  
 And how do they? Okay, I'm sorry, it's on your website.
 
 [02:24:25] Joshua P. Warren:  
-Yeah, if you go to `lemurteam.com`, `L-E-M-U-R-T-E-A-M.com`.
+Yeah, if you go to `lemurteam.com`, L-E-M-U-R-T-E-A-M dot com.
 
 [02:24:29] Art Bell:  
 Okay.
 
 [02:24:29] Joshua P. Warren:  
-Just click on the news section and it's all there. And this is just purely an experiment for us, but and we're trying our darnedest to see if we can get permission from Discovery to show the footage that we got at this event.
+Just click on the news section and it's all there. And this is just purely an experiment for us, but - and we're trying our darnedest to see if we can get permission from Discovery to show the footage that we got at this event.
 
 [02:24:48] Art Bell:  
 Well, good luck on that one, and I'm looking forward to hearing from Discovery. First-time caller line, you're on the air with Joshua Warren. Hello.
@@ -1023,7 +1023,7 @@ Okay.
 You know that's a wonderful question, Matt. That is a question that I have pondered over for a long time because I hear these stories about people who see ghosts and they don't even realize that they're looking at a ghost until they realize that, say, the floor is at the knee level of the individual, and it indicates that person is at a previous floor level. At this point, I think that whether or not a ghost appears completely physical and tangible, or looks sort of translucent and luminescent, probably depends upon two things. One is or the environmental condition, and humidity makes a big difference there. If the humidity is lower, I feel that they look more tangible because the electrostatic charges are able to manifest in a more condensed, concentrated manner. However, if the humidity is high, then that sort of reduces the opacity. The other factor may simply be the ability of the individual to see that particular wavelength that seems to give it substance. And that's why I would love to do an experiment where I have, say, 100 LEDs that are producing a range of wavelengths from infrared to ultraviolet, and take people who have seen ghosts as well as people who have not, have them look through, you know, a little viewer and tell me what range that person can see. Because from a subjective perspective, that would give us great insight. And we have done experiments to prove that some people can see auras, and I don't know if you want to go into that or not.
 
 [02:27:03] Art Bell:  
-No, no, no, no. That's a very, very interesting line of research. In other words, to actually, it's kind of like a hearing test in a way, except for the eye, and you're going to expose them to waves that are just outside normal human vision and see. I wonder if there is a correlation. That's a wonderful experiment. I wish you luck with that. First time, no wild card line. You're on the air with Joshua Warren. Hi.
+No, no, no, no. That's a very, very interesting line of research. In other words, to actually, it's kind of like a hearing test in a way, except for the eye, and you're going to expose them to waves that are just outside normal human vision and see. I wonder if there is a correlation. That's a wonderful experiment. I wish you luck with that. First time - no, Wildcard line. You're on the air with Joshua Warren. Hi.
 
 [02:27:31] Caller 19 (John):  
 Hi. This is John in Savannah, Georgia.
@@ -1134,7 +1134,7 @@ And what happened was the gentleman was getting ready to explain to us what the 
 Well, as far as I know, the puff of smoke was what it saw, and he said a large structure, right? And then from it, a puff of smoke. That was the end of the story, as far as I know.
 
 [02:37:26] Caller 23 (Leonardo):  
-No, he was getting ready to say what happened when the puff of smoke came up, and you cut him off and asked for his website. So can you finish tell us what that was after the camera?
+No, he was getting ready to say what happened when the puff of smoke came up, and you cut him off and asked for his website. So can you finish - tell us what that was after the camera?
 
 [02:37:36] Art Bell:  
 Well, obviously he's not here. But again, I think that was the end of the story. The puff of smoke was what was seen.
@@ -1143,7 +1143,7 @@ Well, obviously he's not here. But again, I think that was the end of the story.
 Well, this structure it looks almost like a black hair, but I was told by Charles Yost that from that altitude, if indeed this is an accurate image, that tower would look like something that was 1,000 feet tall. And so, I mean, you're talking about an extremely large black smokestack type structure sticking out. And when the puff of smoke comes out, well, then the clip ended and so we don't know what happened afterward. But it makes you think that the moon itself may have some structures protruding from it. And without getting into a great deal of detail, I will tell you that there is a lot of data that indicates the moon is actually hollow. And I mean, it rings like a bell when it's struck by a meteorite, for example. So it may be that either we or someone else are using the moon or have used the moon to mine resources from the inside, and that the whole project is not ended so far. And I'm confident in saying that.
 
 [02:39:00] Art Bell:  
-All right, first time caller line. I've got a feeling you're going to be the last caller for Joshua Warren. Hi.
+All right, first-time caller line. I've got a feeling you're going to be the last caller for Joshua Warren. Hi.
 
 [02:39:06] Caller 24:  
 Hi. Well, I've got two questions for him. I would love to know where I could take maybe online a paranormal type investigation course to be certified. And I'm wondering where do you get cost effectively good paranormal investigation equipment?
@@ -1152,7 +1152,7 @@ Hi. Well, I've got two questions for him. I would love to know where I could tak
 Okay. Okay. Let's tackle both. Is there any such thing as a certification, Joshua?
 
 [02:39:30] Joshua P. Warren:  
-Well, you know, certification is somewhat wishy washy because you're talking about being certified to study something that is unexplained. So it's almost paradoxical in some ways. But the first thing I would do is go to `paranormalcollege.com`. If you go to `paranormalcollege.com`, that's a good place to start. And I myself have a website because I get contacted all the time by people asking me where can I find instrumentation and equipment to research the paranormal. Go to `howtohuntghosts.com`. One of my books is called How to Hunt Ghosts. If you go to `howtohuntghosts.com`, you will find not only a selection of equipment, but also a kit that I have personally put together that I have researched. And aside from that, the best thing that any listener can do who wants to know about the work that I'm conducting and the events that I have coming up is to go to either `howtohuntghosts.com` or `lemurteam.com`. L-E-M-U-R-T-E-A-M dot com. Put your email address into my spam-free email database, and I will send you my e-newsletter, and you personally find out what I have to offer.
+Well, you know, certification is somewhat wishy-washy because you're talking about being certified to study something that is unexplained. So it's almost paradoxical in some ways. But the first thing I would do is go to `paranormalcollege.com`. If you go to `paranormalcollege.com`, that's a good place to start. And I myself have a website because I get contacted all the time by people asking me where can I find instrumentation and equipment to research the paranormal. Go to `howtohuntghosts.com`. One of my books is called "How to Hunt Ghosts." If you go to `howtohuntghosts.com`, you will find not only a selection of equipment, but also a kit that I have personally put together that I have researched. And aside from that, the best thing that any listener can do who wants to know about the work that I'm conducting and the events that I have coming up is to go to either `howtohuntghosts.com` or `lemurteam.com`. L-E-M-U-R-T-E-A-M dot com. Put your email address into my spam-free email database, and I will send you my e-newsletter, and you can personally find out what I have to offer.
 
 [02:40:44] Art Bell:  
 All right, Joshua, we're out of time. That's it, buddy. It's been great. Thank you, and we'll look forward to having you on again.
@@ -1161,4 +1161,4 @@ All right, Joshua, we're out of time. That's it, buddy. It's been great. Thank y
 Thank you, Art.
 
 [02:40:51] Art Bell:  
-I particularly, by the way, enjoyed the holding the fluorescent tube. That was a good one. I'll see you all tomorrow night from Manila in the Philippines. Night all.
+I particularly, by the way, enjoyed the - holding the fluorescent tube. That was a good one. I'll see you all tomorrow night from Manila in the Philippines. Night, all.
