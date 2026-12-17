@@ -55,10 +55,10 @@ Hi. Well, I guess I'm a Generation Xer, and I just wanted to say what George Har
 Please do.
 
 [00:14:24] Caller 2 (Dennis):  
-There's so many baby boomers, you know, on the air talking about what he meant to them when they were young, and I just wanted to tell you about a weekend I had back in, I guess, 1987. I was an adolescent, and I was just discovering music for the first time. And well, it was they did a thing on a radio station where they played six Beatles songs every hour, and I mean, I listened to that the whole weekend. I didn't even sleep, and when I did sleep, I recorded it. That was like having Beatlemania. Their whole catalog, and not just the you know the first year, but their whole six or seven year catalog, all at once. It was a very powerful experience.
+There's so many baby boomers, you know, on the air talking about what he meant to them when they were young, and I just wanted to tell you about a weekend I had back in, I guess, 1987. I was an adolescent, and I was just discovering music for the first time. And, well, it was- they did a thing on a radio station where they played six Beatles songs every hour, and I mean, I listened to that the whole weekend. I didn't even sleep, and when I did sleep, I recorded it. That was like having Beatlemania. Their whole catalog, and not just the you know the first year, but their whole six- or seven-year catalog, all at once. It was a very powerful experience.
 
 [00:15:11] Art Bell:  
-The yeah, the Beatles are were very powerful. What they did, the music they wrote, the music they sang. That's right, were very powerful indeed, and always will be. Still is. That was the one thing that cheered me up today. Is that the music is always going to be there for us, there to inspire other musicians to try to rise to that level. It'll always be there. At least that hasn't left. As the individuals do, sadly, the music doesn't. It's still there; it'll always be there. What a legacy! Most of us can't begin to leave that sort of legacy to the world, so that's a good thing. Wildcard line. You're on the air. Hello.
+The- yeah, the Beatles are- were very powerful. What they did, the music they wrote, the music they sang. That's the right word. Very powerful indeed, and always will be. Still is. That was the one thing that cheered me up today, is that the music is always going to be there for us, there to inspire other musicians to try to rise to that level. It'll always be there. At least that hasn't left. As the individuals do, sadly, the music doesn't. It's still there; it'll always be there. What a legacy! Most of us can't begin to leave that sort of legacy to the world, so that's a good thing. Wildcard line. You're on the air. Hello.
 
 [00:16:01] Caller 3 (Anne):  
 Hello, Art.
@@ -205,7 +205,7 @@ No.
 Yeah. Maybe not.
 
 [00:26:42] Caller 5:  
-It won't happen because society at that time was just young enough and naive enough to be hit with this heavy promotion that brought them to our shores. That people were.
+It won't happen because society at that time was just young enough and naive enough to be hit with this heavy promotion that brought them to our shores. That people were-
 
 [00:26:59] Art Bell:  
 But hey, we've got lots of groups, sir, that get tons of promotion.
