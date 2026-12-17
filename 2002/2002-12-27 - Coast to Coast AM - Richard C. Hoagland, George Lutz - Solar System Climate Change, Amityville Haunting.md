@@ -47,7 +47,7 @@ That's all right.
 You know, it's bizarre. I was thinking all day after you called me and said you want to do something tonight, and thought, what the heck are we going to talk about?
 
 [00:07:32] Art Bell:  
-Well, we're about you know, I mean, it's time is short
+Well, we're about you know, I mean, it's time is short.
 
 [00:07:35] Richard C. Hoagland:  
 Because, well, we've hit all the specifics. Everybody knows the landscape. What I wanted to do in the little time we have left, since this is our last show, is to be a little more philosophical. I'd like to turn the tables. I'd like to interview you on a couple of things.
@@ -62,13 +62,13 @@ Okay. Like you've been at this now in this incarnation of Coast to Coast, dealin
 Yeah.
 
 [00:08:14] Richard C. Hoagland:  
-Or at least ten, fifteen years,
+For at least 10, 15 years.
 
 [00:08:19] Art Bell:  
-Closer to the fifteen mark. But yeah, that's right. Yes.
+Closer to the 15 mark. But yeah, that's right. Yes.
 
 [00:08:22] Richard C. Hoagland:  
-And what I wanted to ask, and I'm sure everybody wants to know the answer, is, what do you think you've learned?
+And what I wanted to ask, and I'm sure everybody wants to know the answer, is, Art, what do you think you've learned?
 
 [00:08:30] Art Bell:  
 I've learned a lot, Richard.
@@ -191,10 +191,10 @@ Way out there.
 Way out there. It's four billion plus miles. It's actually it's it comes inside the orbit of Neptune for a period of time, and then it goes back out. It's a very elliptical orbit, tilted very very significantly to the rest of the.
 
 [00:13:04] Art Bell:  
-Yeah, well, it's way out there. What evidence do we have? There's warming on Pluto?
+Yeah, well, it's way out there. What evidence do we have there's warming on Pluto?
 
 [00:13:07] Richard C. Hoagland:  
-Well, a few years ago, the only way they can really discern climate on Pluto is by watching it pass in front of a star. And what they do is they send teams to various islands or little tiny parts of continents where the shadow of the star. It's basically
+Well, a few years ago, the only way they can really discern climate on Pluto is by watching it pass in front of a star. And what they do is they send teams to various islands or little tiny parts of continents where the shadow of the star. It's basically a spectral eclipse.
 
 [00:13:27] Art Bell:  
 Spectral photography, I suppose.
@@ -236,10 +236,10 @@ But it was inside the orbit of Neptune, so it was expected because it was closer
 Right.
 
 [00:15:40] Richard C. Hoagland:  
-I mean, four billion miles. That's so.
+I mean, four billion miles. That's-
 
 [00:15:43] Art Bell:  
-If we were out on Pluto looking back at good old Sol?
+So if we were out on Pluto looking back at good old Sol?
 
 [00:15:47] Richard C. Hoagland:  
 It would be a brilliant star, but it would absolutely it would chill your bones because it's liquid nitrogen temperatures three four hundred degrees below zero on a sunny day. All right. What was bizarre about the observations are is that even though Pluto was moving away, and should be a lot colder, it's warmer.
@@ -263,7 +263,7 @@ Yeah, how could that be?
 No, exactly.
 
 [00:16:16] Art Bell:  
-All right, you know, first jump I would make, Richard. I mean, the only common thread locally would be what the sun getting hotter, the sun getting brighter, the sun changing in some way, causing changes in all the planets that it shares relative space with. That's what you know. The first talk show host, yeah, right.
+All right, you know, first jump I would make, Richard. I mean, the only common thread locally would be what? The sun. The sun getting hotter, the sun getting brighter, the sun changing in some way, causing changes in all the planets that it shares relative space with. That's what you know. The first talk show host, yeah, right.
 
 [00:16:38] Richard C. Hoagland:  
 The problem with that is it ain't happening. The sun is doing exactly, except for the sunspot cycle, which is very, very minor. The sun is radiating exactly as much heat and light as it always has. It's not getting brighter. It's not, you know, being an expanding variable. It's not doing any of the weird stuff that would cause these progressive changes, warming all over the solar system from Earth all the way out to Pluto.
@@ -380,7 +380,7 @@ I won't say bell.
 Yeah, you know, you found the crow.
 
 [00:25:41] Richard C. Hoagland:  
-If even one is inexplicably bizarre, to the point where it demands more answers, we have done our job. Do you know that that set of images, that infrared image that was released to us under the most bizarre circumstances this summer, has elicited more over-the-top reaction from our enemies probably than anything that we've been involved in since 1998 when you went through something.
+If even one is inexplicably bizarre, to the point where it demands more answers, we have done our job. Do you know that that set of images, that infrared image that was released to us under the most bizarre circumstances this summer, has elicited more over-the-top reaction from our enemies probably than anything that we've been involved in since 1998 when you went through something?
 
 [00:26:10] Art Bell:  
 Yeah, I'm not surprised, Richard. That is over. It's way over the top. I mean, it's a damn city. Of course, it elicited a lot of reaction.
@@ -398,7 +398,7 @@ Here is the segue. Apart from the hard data that we presented, what are your tho
 I've always had a big problem with that, Richard.
 
 [00:27:15] Richard C. Hoagland:  
-Well, tell me why
+Well, tell me why.
 
 [00:27:16] Art Bell:  
 The ritual aspect of it. In other words, I'll go this far, Richard. I think that there is a connection to ancient Egypt, but I don't think it's as complex a connection as you have drawn over the years. Remember Old Navy?
@@ -530,7 +530,7 @@ When Mars will be closer than it has been, and you keep reading that number, it'
 Either way, a long time.
 
 [00:34:48] Richard C. Hoagland:  
-Well, the reason that that is important is because that number is referenced in some bizarre channelings that were done in Kentucky some 25 or 30 years ago in connection with Mars. That 75,000 years and this cyclic apparition of Mars, when it comes closer than it is at any other time, and we're not talking by a lot. We're talking by maybe half a million miles, but it's literally symbolically closer than it has been for an immense period of time. Seventy-five thousand years is three precessional cycles. That's an immense amount of time. If there was a group following these rituals, following the symbolism, then this would be following their connections.
+Well, the reason that that is important is because that number is referenced in some bizarre channelings that were done in Kentucky some 25 or 30 years ago in connection with Mars. That 75,000 years and this cyclic apparition of Mars, when it comes closer than it is at any other time, and we're not talking by a lot. We're talking by maybe half a million miles, but it's literally symbolically closer than it has been for an immense period of time. 75,000 years is three precessional cycles. That's an immense amount of time. If there was a group following these rituals, following the symbolism, then this would be following their connections.
 
 [00:35:41] Art Bell:  
 Would be very very important to them.
@@ -683,7 +683,7 @@ Good night.
 Good night.
 
 [00:41:59] Art Bell:  
-All right. Coming up in a moment. Somebody that I've wanted. I really wanted this interview my entire career. Our father Malachi Martin said that the Amityville house from the Amityville Horror, was one of the most haunted places in America. He said that on my program. In a moment, we're going to talk to the man who suffered through all of this with his family, George Lutz. From the high desert, this is Coast to Coast AM. I'm Art Bell.
+All right. Coming up in a moment. Somebody that I've wanted to interview. I've really wanted this interview my entire career. Father Malachi Martin said that the Amityville house from The Amityville Horror was one of the most haunted places in America. He said that on my program. In a moment, we're going to talk to the man who suffered through all of this with his family, George Lutz. From the high desert, this is Coast to Coast AM. I'm Art Bell.
 
 [00:44:05] Ross Mitchell:  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
@@ -923,10 +923,10 @@ Okay.
 Kathy has a ministry that feeds thousands of people in Phoenix every year, homeless people.
 
 [00:57:00] Art Bell:  
-Then you met this, and you're going to have to help me with his name, Father Ralph. Is it Father Ralph
+Then you met this, and you're going to have to help me with his name, Father Ralph, is it?
 
 [00:57:06] George Lutz:  
-Pecoraro?
+Father Ralph Pecoraro.
 
 [00:57:07] Art Bell:  
 Pecoraro. Okay. When did you come in contact with him, and under what circumstance?
@@ -968,7 +968,13 @@ I one of my hobbies was building Harleys then, and friend of mine Jimmy Luscalzo
 Right?
 
 [00:59:45] George Lutz:  
-He said, "You've got to get the house blessed," and I said, "What are you talking about?" And he said, "You've got to get a priest to get the house blessed." And I went home from that and asked Kathy about that, and she said, "Oh yeah, that's something you do if you're Catholic and you buy a new house, you do that, and especially in this case." And we didn't know any priests, so Kathy was a non-practicing Catholic at the time, and so I called Father Ray, asked him if he would do it, and he said, "Yes, sure, I'd be glad to." Little did I realize that wasn't the kind of thing that a this was.
+He said, "You've got to get the house blessed," and I said, "What are you talking about?" And he said, "You've got to get a priest to get the house blessed." And I went home from that and asked Kathy about that, and she said, "Oh yeah, that's something you do if you're Catholic and you buy a new house, you do that."
+
+[01:00:02] Art Bell:  
+And especially in this case.
+
+[01:00:04] George Lutz:  
+And we didn't know any priests, so Kathy was a non-practicing Catholic at the time, and so I called Father Ray, asked him if he would do it, and he said, "Yes, sure, I'd be glad to." Little did I realize that wasn't the kind of thing that I-
 
 [01:00:17] Art Bell:  
 This was after you moved in, George?
@@ -977,25 +983,25 @@ This was after you moved in, George?
 No, this is before we actually closed on the house.
 
 [01:00:23] Art Bell:  
-Ah, okay, so it's one of
+Ah, okay.
 
 [01:00:24] George Lutz:  
-Those things you do supposedly as soon as you can when you buy it.
+So it's one of those things you do supposedly as soon as you can when you buy it.
 
 [01:00:27] Art Bell:  
-All right, so
+All right.
 
 [01:00:28] George Lutz:  
-It was coordinated that he would come in the day that we actually had the closing that afternoon.
+So it was coordinated that he would come in the day that we actually had the closing that afternoon.
 
 [01:00:32] Art Bell:  
 Gotcha.
 
 [01:00:33] George Lutz:  
-So we were moving in when he showed up to do that,
+So we were moving in when he showed up to do that.
 
 [01:00:36] Art Bell:  
-And so boom, boom, boom! Here he comes and begins what moving through the house to bless it. I don't know how that's done.
+And so boom, boom, boom! Here he comes and begins what, moving through the house to bless it? I don't know how that's done.
 
 [01:00:44] George Lutz:  
 Well, I hadn't actually even seen him arrive, and I hadn't seen him since I had seen him in his office, that I recall now when I think back about it. It was the first time I'd seen him in months. I talked to him quite a bit, but always on the phone. So, there he is going into the house, and I waved. I was in the back of the truck unloading the U-Haul, and a number of our friends, even one of Jimmy's brothers, was there helping unload the you know the stuff and moving it into the house.
@@ -1085,7 +1091,13 @@ Well, she is going to be now. Mary, welcome to the program.
 Well, good evening, Lee, and how are you?
 
 [01:08:19] George Lutz:  
-Hi, Mary. Hey, honey, how are you?
+Hi, Mary.
+
+[01:08:20] Mary Pascarella:  
+Hey, honey.
+
+[01:08:21] George Lutz:  
+How are you?
 
 [01:08:22] Art Bell:  
 Where are you, Mary?
@@ -1181,7 +1193,7 @@ Okay, when you go up the stairs from the first stair to the seventh stair, there
 But there was evil, real evil, in that house.
 
 [01:16:53] Mary Pascarella:  
-Absolutely, absolutely. After the investigation, there was. I could never go to the third floor. When you walk down the hall on the right hand side, there's a stairwell. Well, I'm not allowed sometimes to do things because I'm one of these people that still be believing a Bambi and the Tooth Fairy and things like that and so I'm not good with evil or bad things.
+Absolutely, absolutely. After the investigation, there was. I could never go to the third floor. When you walk down the hall on the right hand side, there's a stairwell. Well, I'm not allowed sometimes to do things because I'm one of these people that still believe in Bambi and the Tooth Fairy and things like that and so I'm not good with evil or bad things.
 
 [01:17:23] Art Bell:  
 I don't think many of us have confronted pure evil directly. Father Malachi Martin spoke of it many times and I still I even the concept of evil as an entity as a pure thing is it will stand the hair on the back of my neck straight up and I have a sense but that's all. I've never confronted it directly and nor do I wish to.
@@ -1238,10 +1250,10 @@ And Mary, you believe that house is going to, as you put it, implode again?
 Absolutely. You get somebody that's very susceptible.
 
 [01:24:11] Art Bell:  
-Mary, we're out of the thing. You walk time, and I've got to go. But I want to thank you for calling in, and thank you so much.
+Mary, we're out of the thing you walk, time, and I've got to go. But I want to thank you for calling in, and thank you so much.
 
 [01:24:17] Mary Pascarella:  
-Okay, and I'm Kelly. I'm on and listening.
+Okay, and tell Lee I'm on and listening.
 
 [01:24:19] Art Bell:  
 All right, Mary. Mary Pascarella, George Lutz is my guest. She walks time. That was some stroll she took in that house. I'm Art Bell.
@@ -1250,7 +1262,7 @@ All right, Mary. Mary Pascarella, George Lutz is my guest. She walks time. That 
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:26:35] Art Bell:  
-Indeed so. My guest is George Lutz, who lived with his family the Amityville Horror. Incidentally, I'd like to thank Dan Farrands for helping to make all of this possible and assisting with some of the material from the History Channel's documentaries, which he did on the Amityville Horror. In a moment, we'll get right back to George Lutz. Welcome back to the program.
+Indeed so. My guest is George Lutz, who lived with his family the Amityville Horror. Incidentally, I'd like to thank Dan Farrands for helping to make all of this possible and assisting with some of the material from the History Channel's documentaries, which he did on the Amityville Horror. In a moment, we'll get right back to George Lutz. George, welcome back to the program.
 
 [01:27:04] George Lutz:  
 Hi, Art.
@@ -1286,7 +1298,7 @@ Of course not.
 And so when the opportunity came to put together the psychics that went in and investigate the house. The idea was that they would fix it.
 
 [01:28:37] Art Bell:  
-Yeah, but there was obviously a lot wrong to fix, and that's what I want to know about. I mean, what the hell happened in that house to even bring the psychics on?
+Yeah, but there was obviously a lot wrong to fix, and that's what I want to know about. I mean, what the hell happened in that house to even bring the psychics on? What things?
 
 [01:28:46] George Lutz:  
 What made us leave, in other words?
@@ -1418,7 +1430,7 @@ The flies were. Tell me about that.
 The flies were. This is the winter time, and the back bedroom, that one sewing room, had flies from the day we moved in, and they became more and more and more, and they were there when the investigators went in, just on the back window, and they. That's the same window that Mary saw the. I guess you'd call it an apparition or a person from, looking up at it. Flies were always there.
 
 [01:35:13] Art Bell:  
-They were always?
+They were always there?
 
 [01:35:14] George Lutz:  
 Didn't go away. You'd kill them and they'd still come back.
@@ -1433,7 +1445,7 @@ Not the oozing out of the walls.
 Not the oozing out of the walls.
 
 [01:35:25] George Lutz:  
-That was it. It's one of those things that, in fact, is sometimes, in my mind, at least, stranger than fiction. What really happened that I think they tried to draw that from. What really happened in the house was that there were keyholes, old, old-style doors. This house was built in the '30s and it had old style keyholes.
+That was it. It's one of those things that, in fact, is sometimes, in my mind, at least, stranger than fiction. What really happened that I think they tried to draw that from. What really happened in the house was that there were keyholes, old, old-style doors. This house was built in the '30s and it had old-style keyholes.
 
 [01:35:48] Art Bell:  
 I remember them. Yes.
@@ -1463,10 +1475,10 @@ Was like spots. It wasn't like a, you know, a big mess of some kind. It just, it
 Huh.
 
 [01:36:40] George Lutz:  
-And Kathy would wipe it up and just move on.
+And Kathy would wipe it up.
 
 [01:36:45] Art Bell:  
-So that was occurring every day?
+And just move on. So that was occurring every day?
 
 [01:36:48] George Lutz:  
 No, that would. I mean, you couldn't depend on anything. The one thing, thank God, is the lights didn't go out. At no time did they. You know, they would flicker, but they did not go out.
@@ -1667,7 +1679,13 @@ What a cold!
 Yeah, yeah.
 
 [01:51:02] George Lutz:  
-And he had had a similar problem in his house when he was in a house that evidently was haunted. And he said, "You go around, you bless, you do the house blessing yourself. You go around, you open a window in each room, you say the Lord's Prayer, you tell whatever's there to leave, and then you close the window." Well, that seemed like a reasonable solution, especially since it was someone that had worked for, and he had heard the footsteps and he knew the kids were asleep. So, we went. We did that. My son Danny's hands were caught in the window in the sewing room, and they were flattened. His hands were down, and the window had flattened the hands. And immediate reaction is we got to go to the hospital, and we start to go get ready to go.
+And he had had a similar problem in his house when he was in a house that evidently was haunted. And he said, "You go around, you bless, you do the house blessing yourself. You go around, you open a window in each room, you say the Lord's Prayer, you tell whatever's there to leave, and then you close the window." Well, that seemed like a reasonable solution, especially since it was someone that had worked for, and he had heard the footsteps and he knew the kids were asleep. So, we went. We did that. My son Danny's hands were caught in the window in the sewing room, and they were flattened. His hands were down.
+
+[01:51:47] Art Bell:  
+Oh, my God.
+
+[01:51:48] George Lutz:  
+And the window had flattened the hands. And immediate reaction is we got to go to the hospital, and we start to go get ready to go.
 
 [01:51:55] Art Bell:  
 And what happened? This window of its apparent own accord came slamming down on his hands.
@@ -1727,7 +1745,7 @@ And they had nice stuff. It wasn't like this was blood spattered or anything. It
 Yeah. Yeah.
 
 [01:53:49] George Lutz:  
-Dining set was extraordinary. The kitchen set was lovely. The some of the dressers that were up in Missy's room were fine. There was no reason not to buy all of that. It was there.
+The dining room set was extraordinary. The kitchen set was lovely. The some of the dressers that were up in Missy's room were fine. There was no reason not to buy all of that. It was there.
 
 [01:54:01] Art Bell:  
 Yeah, and really, if you're buying the house and you're walking into that, you know it happened. Then what's the difference between that and the furniture or the whatever?
@@ -1796,7 +1814,7 @@ Unfortunately, in America, we live in a time where little boys have done some pr
 Was different on each of us, Art, but it wasn't. I don't think of it in those terms. I haven't never considered that that was a strong possibility. One of the things we did, going back to your previous question, though, and this will probably help with this, is we tried to talk to Father Ray a number of times. We got phone static, got hung up on, unable to call him from the house. I would go to my office and I'd be able to talk to him and tell him what was going on. We asked him to come back to the house to bless it. You know, the blessing hadn't worked. The that when we got through to him the next morning after our last night there, and he asked us why we were still there. That's when it was, like slammed home. We got to leave. He's not coming here. He's not going to do anything, and we're not going through any more of this.
 
 [01:58:43] Art Bell:  
-Well, did he ever break down and actually tell you what he really thought about that house? Obviously, if he said you're still there like that,
+Well, did he ever break down and actually tell you what he really thought about that house? Obviously, if he said, "You're still there?" like that-
 
 [01:58:50] George Lutz:  
 Yes, he did. And then it was after we moved out.
@@ -1883,13 +1901,7 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. 
 The Amityville Horror, the real thing. George Lutz is here. He, with his family, lived the Amityville Horror, the real thing. That's what we're talking about tonight. We'll get right back to it. Stay right there. Don't fear the Reaper. I don't fear death, but I do fear evil. There's a big difference, I think. Now, George, I'm going to revisit this again, and I know you've never really answered this publicly. When I asked you about your state of mind through this, and whether you ever thought that you were perhaps on the edge, or even considering, even flitting through your mind that you might do something bad, there was a story that you took your gun. You had a gun.
 
 [02:09:19] George Lutz:  
-Yes,
-
-[02:09:20] Art Bell:  
-I'm sorry.
-
-[02:09:21] George Lutz:  
-I can't get this to go off the speakerphone now, so I'm going to have to talk to you on the speaker. I hope that.
+Yes, I'm sorry. I can't get this to go off the speakerphone now, so I'm going to have to talk to you on the speaker. I hope that's not-
 
 [02:09:25] Art Bell:  
 Oh, that's really bad. Let's see. Just put it on hold, and then pick up the phone. Try that.
@@ -1898,10 +1910,10 @@ Oh, that's really bad. Let's see. Just put it on hold, and then pick up the phon
 Didn't work.
 
 [02:09:35] Art Bell:  
-It didn't work.
+It didn't work?
 
 [02:09:36] George Lutz:  
-Oh, sure. For the whole break, I've been trying to get this to go off the speaker. I was on the speaker so I could make sure I got back here on time.
+No, sir. For the whole break, I've been trying to get this to go off the speaker. I was on the speaker so I could make sure I got back here on time.
 
 [02:09:42] Art Bell:  
 Oh my goodness. All right. All right. Maybe it's still following you from Amityville. I mean, that shouldn't be.
@@ -1910,10 +1922,10 @@ Oh my goodness. All right. All right. Maybe it's still following you from Amityv
 No, this is the first time it's ever happened with us.
 
 [02:09:53] Art Bell:  
-So I'll tell you what I'm going to do. I'm going to call your number back. Okay.
+So I'll tell you what I'm going to do. I'm going to call your number back.
 
 [02:09:56] George Lutz:  
-If you hang up on me, that then I'll just pick it up and it won't be on speaker.
+Okay, if you hang up on me, then I'll just pick it up and it won't be on speaker.
 
 [02:10:00] Art Bell:  
 You got it.
@@ -2087,13 +2099,13 @@ And so we would be asked and would say, "Yeah, you know, it appears to be over. 
 No, of course.
 
 [02:25:20] George Lutz:  
-The Anson did a deal with us that it was about eight, nine years later that we discovered that he and Ron Saland, who he had worked for at the time at Professional Films, they became the producers for the movie. And so far, they've made about $22 million personally between the two of them.
+Anson did a deal with us that it was about eight, nine years later that we discovered that he and Ron Saland, who he had worked for at the time at Professional Films, they became the producers for the movie. And so far, they've made about $22 million personally between the two of them.
 
 [02:25:41] Art Bell:  
 So, in other words, a lot of people have made a lot of money.
 
 [02:25:44] George Lutz:  
-Well, Anson and Saland, from this, the author of the original book, he made at least ten million for himself.
+Well, Anson and Saland, from this, the author of the original book, he made at least $10 million for himself.
 
 [02:25:50] Art Bell:  
 Millions and millions, and you've cleared maybe $300,000.
@@ -2102,7 +2114,7 @@ Millions and millions, and you've cleared maybe $300,000.
 We cleared after taxes and lawyers, yeah.
 
 [02:25:55] Art Bell:  
-Three hundred thousand.
+$300,000.
 
 [02:25:56] George Lutz:  
 So we got the sequel rights, so no one can do anything with the Amityville Horror story in the future without our permission.
@@ -2186,7 +2198,7 @@ Did they interview you?
 Well, they you know they asked questions. Frankly, it wasn't a formal interview where we sat down and they you know said, well, let's take notes. It wasn't the kind of thing a reporter does. But yeah, they definitely questioned me, and they definitely.
 
 [02:33:44] George Lutz:  
-And is someone that you knew back then?
+And is she someone that you knew back then?
 
 [02:33:47] Joel Martin:  
 Was it was he?
@@ -2234,7 +2246,7 @@ There was no never brought up in the trial, not by Weber. No one.
 No.
 
 [02:34:38] George Lutz:  
-So for all practical purposes, in the seventies, she didn't exist.
+So for all practical purposes, in the '70s, she didn't exist.
 
 [02:34:42] Joel Martin:  
 For all practical purposes, there was a girl who looked like that, but in terms of the story she tells, no, I never heard that story in the seventies. I never heard that story until much, much more recently. But you know, I recall the face, but that doesn't necessarily suggest that what she says is you know exactly what happened.
@@ -2282,7 +2294,7 @@ Yeah, still, I can't for one second imagine that you would have two seconds of i
 And this guy killed that. I mean, he just literally took that possibility of DeFeo not sitting in jail for no, and I shouldn't say no reason, but for no good purpose. I mean, he belongs in jail. Do you understand that? But a mental jail, one where he can get some help.
 
 [02:38:36] Art Bell:  
-Yeah, I understand. And we're so short on time. First-time caller line, very quickly. You're on the air with George Lutz. Do you have a question? Hello. Going once. Going twice. Go on. Wildcard line. You're on the air with George Lutz. Do you have a question?
+Yeah, I understand. And we're so short on time. First-time caller line, very quickly. You're on the air with George Lutz. Do you have a question? Hello. Going once. Going twice. Gone. Wildcard line. You're on the air with George Lutz. Do you have a question?
 
 [02:38:52] Caller 1:  
 Art.
@@ -2291,7 +2303,7 @@ Art.
 Yes.
 
 [02:38:54] Caller 1:  
-Okay. Has I want to ask him if the proof of this personal proof of evil in his life has resulted in, really, a personal proof of goodness. I mean.
+Okay. Has- I want to ask him if the proof of this personal proof of evil in his life has resulted in, really, a personal proof of goodness. I mean.
 
 [02:39:08] Art Bell:  
 Oh yeah, that's a good question. I think we answered it the other way around. Yeah. But really, George, the fact that you experience that evil validates the fact there's this good as well, right?
@@ -2324,13 +2336,13 @@ Yes.
 Hello.
 
 [02:40:20] Caller 3:  
-Hello. Art Bell is my last farewell. I'm a great fan.
+Hello. Art Bell, this is my last farewell. I'm a great fan.
 
 [02:40:23] Art Bell:  
 Thank you.
 
 [02:40:24] Caller 3:  
-God bless you, and I'll probably last time I'll be ever talking to you for the rest of my life. So God bless you, and I hope and pray that your back will heal.
+God bless you, and probably the last time I'll be ever talking to you for the rest of my life. So God bless you, and I hope and pray that your back will heal.
 
 [02:40:32] Art Bell:  
 Thank you.
@@ -2366,7 +2378,7 @@ Well, we've never been their favorite people, that's for sure.
 No, huh? All right, wildcard line, you're on the air with George Lutz. Hello.
 
 [02:43:23] Caller 4:  
-Hi. Hi, Lee. I just want you're obviously right about giving Art the respect these two. I'm honored they took my call. I just want to say, Lee, this whole experience is obviously very personal to you. But as I heard, I listened very intently to Art's whole interview with you. I was kind of shocked when he got to the part that you said you and Kathy weren't together anymore. And I was wondering if you can say when you divorced and why, if it had anything to do with this or her turning into an old woman. It just that just seemed kind of
+Hi. Hi, Lee. I just want- you're obviously right about giving Art the respect he's due. I'm honored that he took my call. I just want to say, Lee, this whole experience is obviously very personal to you. But as I heard, I listened very intently to Art's whole interview with you. I was kind of shocked when he got to the part that you said you and Kathy weren't together anymore. And I was wondering if you can say when you divorced and why, if it had anything to do with this or her turning into an old woman. It just- that just seemed kind of odd.
 
 [02:43:56] George Lutz:  
 Her turning into an old woman didn't have anything to do with it.
