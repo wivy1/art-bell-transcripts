@@ -274,7 +274,7 @@ But the same thread, really.
 Yes, same thread. Love.
 
 [00:27:41] Art Bell:  
-Love is right. What Dreams May Come. Now, the world was ready for What Dreams May Come. When I interviewed you on a Dreamland, you had it had not yet. I had not yet seen it, and you were trying to describe it to me and trying to describe What Dreams May Come. Not exactly what I would call an easy thing to do.
+Love is right. What Dreams May Come. Now, the world was ready for What Dreams May Come. When I interviewed you on Dreamland, I had not yet seen it, and you were trying to describe it to me and trying to describe What Dreams May Come. Not exactly what I would call an easy thing to do.
 
 [00:28:04] Stephen Simon:  
 No.
