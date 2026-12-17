@@ -363,7 +363,7 @@ How about instead of thinking about actually affecting something, why don't we a
 [00:38:17] Art Bell:  
 Well, all right. Because it's a Steve, the same thing. Now you've got your radio on in the background. I've got to go anyway because we're about to do a break at the top of the hour, and then speaker for the dead. But I don't. I don't see the difference whether we create an event or we attempt to manipulate the weather or we do any other mass mind experiment. I really feel like we are. We're tampering with things that we don't even begin to understand. I certainly don't.
 
-[00:39:27] Ross Mitchell:  
+[00:39:27] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wild card line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903 This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:40:07] Art Bell:  
@@ -773,7 +773,7 @@ Mm
 [01:18:46] Art Bell:  
 All right. When we get back, I have a study which I would like to discuss with you a little bit. Done back in the late 1800s, I think, or early 1900s. We're at a break point, so relax and we'll be right back. All right. Thank you. Stay right there. Dr. Janis Amatuzio is my guest, M.E. We'll be right back.
 
-[01:19:23] Ross Mitchell:  
+[01:19:23] Ross Mitchell (recording):  
 This is Coast to Coast AM with Art Bell on the Premiere Radio Network
 
 [01:19:27] Art Bell:  
@@ -953,7 +953,7 @@ I have only read about those.
 [01:37:40] Art Bell:  
 Uh huh. All right, stay right where you are. I mean, to the degree in Dannion's case that it became like a noise that he couldn't block out no matter how hard he tried. He would hear others' thoughts to the point where he had to be alone. I'm Art Bell. This is Coast to Coast AM with Dr. Janis Amatuzio. M.E., stay right there.
 
-[01:38:28] Ross Mitchell:  
+[01:38:28] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the Wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:39:02] Art Bell:  
