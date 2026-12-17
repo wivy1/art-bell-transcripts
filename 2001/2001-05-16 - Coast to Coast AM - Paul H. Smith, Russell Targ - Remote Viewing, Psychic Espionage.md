@@ -140,7 +140,7 @@ But how does a modern day physicist account? I mean, this cuts across all concep
 Well, Henry Stapp, that you quoted earlier, who was the chairman of the physics department at University of California, Berkeley said that the discovery of nonlocality may be the most important discovery in all of science. The recognition in the laboratory that things that appear to be separate actually have an aspect that are connected one to the other.
 
 [00:14:53] Art Bell:  
-Is there any limitation with regard to time? Other words, you can look across any distance. Apparently, can you look across time as well?
+Is there any limitation with regard to time? In other words, you can look across any distance, apparently. Can you look across time as well?
 
 [00:15:10] Paul H. Smith:  
 Well, one thing that we've determined over the years that remote viewing has been both researched and practiced is that it seems the past is just as open to investigation as the present using remote viewing.
@@ -164,7 +164,7 @@ Harder to do, or impossible?
 It's not impossible. Every once in a while, something will happen in a predictive sense where someone makes a description of a future event that turns out to be so close to perfect that it's just astonishing. Other, you know, other times you get bits and pieces of the future.
 
 [00:15:53] Russell Targ:  
-We have dreams oftentimes that come true the next day. The book you mentioned, Experiment with Time, yes, is one of those that I just republished by J. W. Dunne, the English aeronautical engineer. And in his An Experiment with Time, he showed that night after night he would write down his dreams, and they would occur the next day. So in his psychic world, his principal focus for experiencing his expanded awareness was to have a direct experience with what was going to happen the next day, and in this book he wrote down a number of his dreams that were quite remarkable. Tells people how to get in touch with their dream life, and then gives a theory for our consciousness having equal access to the future as it does to the present. We've actually spoken for twenty minutes now without a disagreement, and I would have to say that the work at SRI, Stanford Research Institute, indicated pretty convincingly that it was no harder to look into the near future than it is to look into the present.
+We have dreams oftentimes that come true the next day. The book you mentioned, Experiment with Time, yes, is one of those that I just republished by J. W. Dunne, the English aeronautical engineer. And in his An Experiment with Time, he showed that night after night he would write down his dreams, and they would occur the next day. So in his psychic world, his principal focus for experiencing his expanded awareness was to have a direct experience with what was going to happen the next day, and in this book he wrote down a number of his dreams that were quite remarkable. Tells people how to get in touch with their dream life, and then gives a theory for our consciousness having equal access to the future as it does to the present. And we've actually spoken for twenty minutes now without a disagreement, and I would have to say that the work at SRI, Stanford Research Institute, indicated pretty convincingly that it was no harder to look into the near future than it is to look into the present.
 
 [00:17:08] Art Bell:  
 Oh my, gentlemen, hold on, we're at a break point here. No harder to look into the future than it is the present or the past. Think about that. Good morning. We're talking about remote viewing. If you've never heard about it before, it's an eye opener. I'm Art Bell. This is Coast to Coast AM. Stay right where you are.
@@ -185,13 +185,13 @@ Well, actually, probably it can be changed. Ah. In fact, there's an opportunity 
 So it's malleable. The whole timeline is malleable.
 
 [00:21:06] Paul H. Smith:  
-That seems to be the case now. That may not be true of the past. Although there are people who think it might be, it seems to be much less so true of the past. In any case, but the future.
+That seems to be the case. Now, that may not be true of the past, although there are people who think it might be. It seems to be much less so true of the past, in any case. But the future-
 
 [00:21:16] Russell Targ:  
 I certainly don't think you can change the past. But all the modern data for spiritual healing indicates you can change the future. There's now many published scientific articles about research with people who are on a very bad trajectory from bad health to worse health, and a spiritual healer can intervene, seeing the situation psychically, reading the medical reports, and changing the outcome, putting the person on a different trajectory, so that instead of following the world line that they appear to be on, which leads to illness and death, they take a different world line in which they recover.
 
 [00:22:01] Art Bell:  
-If somebody were to find a way to manipulate an event in the past, we'd never know it, would we? In other words, I could pick anything. We've actually been investigating this on the program lately, thinking about it a little bit. That is to say, if something was changed in the past, it would change the whole timeline. Would suddenly move and become parallel, and everybody simply would not remember what did happen. They'd remember what the history books now say happened from the point of manipulation on.
+If somebody were to find a way to manipulate an event in the past, we'd never know it, would we? In other words, I could pick anything. We've actually been investigating this on the program lately, thinking about it a little bit. That is to say, if something was changed in the past, it would change- the whole timeline would suddenly move and become parallel, and everybody simply would not remember what did happen. They'd remember what the history books now say happened from the point of manipulation on.
 
 [00:22:37] Paul H. Smith:  
 There's an old philosophy thought experiment in which they say, "Well, what would happen if every distance in the universe was doubled overnight while everybody was asleep? If you woke up in the morning, would you be able to tell?" And of course, you know, philosophers have argued over that for years. The basic bottom line is, no, you wouldn't be able to tell because there's no point of reference.
@@ -200,7 +200,7 @@ There's an old philosophy thought experiment in which they say, "Well, what woul
 That's correct.
 
 [00:22:58] Paul H. Smith:  
-And same thing applies. And I think I see where you're getting at. Well, it may be the past is changeable. We would never know if it was because once it had been changed, that would become our past.
+And the same thing applies. And I think I see where you're getting at. Well, it may be the past is changeable, but we would never know if it was because once it had been changed, that would become our past.
 
 [00:23:08] Art Bell:  
 The reason I mention this to you both, and you might find it intriguing, is that I'll just pluck an example out of the air here. I had a lot of people who said, you know what? I remember vaguely that Nelson Mandela died. He never got out of jail. He died in jail. He never went on to lead South Africa, be free, get free, and lead South Africa. And I had all of these people after one call. All of these people said, you know, I had the same exact memory. It's vague, but I remember that's the way it happened. And I'll bet you I had two, three hundred emails from people who had a sort of a different, vague memory of something that was. Only they know, of course, that today we know he did was freed and did go on to lead South Africa, but they remember it a very different way. And just something to toss out in the air for you.
@@ -498,7 +498,7 @@ And what we think of as curled up dimensions.
 Yes.
 
 [00:53:09] Russell Targ:  
-The description for how psychic ability might work involves a expansion of our ordinary understanding of the four-space that we live in, so that our consciousness actually has on a better level to expand. So that what you discover is that we actually are expanded awareness. That's who we are, is not what it says on our business card necessarily. But we have the opportunity to reside in a state of expanded awareness, and frequently the payoff. The remote viewing has a lot of interesting things you can do with it. You can find your car keys or parking space.
+The description for how psychic ability might work involves an expansion of our ordinary understanding of the four-space that we live in, so that our consciousness actually has an ability to expand. So that what you discover is that we actually are expanded awareness. That's who we are, is not what it says on our business card necessarily. But we have the opportunity to reside in a state of expanded awareness, and frequently the payoff. The remote viewing has a lot of interesting things you can do with it. You can find your car keys or parking space.
 
 [00:53:54] Art Bell:  
 Yes.
