@@ -150,7 +150,7 @@ Midnight in the Desert doesn't screen calls. We trust you, but remember the NSA.
 Professor Ronald Mallett is my guest. He is indeed a professor, and that's an interesting question in itself. I mean, here he is teaching physics to college students and talking about time travel, and I wonder, Professor, how that works out for you, from a, I don't know, a professional point of view. In other words, I take it you're tenured, so probably that part's okay. But I would think there would be some critical comments that come your way every now and then from colleagues.
 
 [00:27:25] Ronald L. Mallett:  
-Well, yeah, I mean the thing is, is that when I had decided way back when I was 11 that I wanted to build a time machine, even at that early age, I knew people were already concerned about me, and so I already was astute enough to realize that I probably shouldn't share the fact that I wanted to build a time machine because that might not lead the consequences that I wanted to have, and that so I kept it to myself, and I pretty much did that throughout my whole career because it was my secret project. The thing is, is that what I realized is that even in college that I was going to have to do something that was going to relate to it, but not be obvious, and that's where Einstein's work in the theory of black holes came in. And if you look at all of my publications after I, you know, started as faculty member at the University of Connecticut, they're on cosmology and black holes and you know topics like that, none of them has to do with time travel. And however, Einstein's work, which we'll go into more detail later, but the thing is, is that it was key to understanding time. So I could understand things like black holes and write papers about it, and that would still allow me to study time. So that's what I built my career on. If I had come to the during my interview at UConn, if I had said, "Well, I'm interested in building a time machine," we wouldn't be having this conversation here. So that's something that I just didn't do. And it wasn't until actually at the turn of the century that I had my breakthrough. And by that time, I was a tenured full professor, and I like to use a really terrible analogy. But you know, being a tenured full professor is very roughly equivalent to being like a made man in the mafia.
+Well, yeah, I mean the thing is, is that when I had decided way back when I was 11 that I wanted to build a time machine, even at that early age, I knew people were already concerned about me, and so I already was astute enough to realize that I probably shouldn't share the fact that I wanted to build a time machine because that might not lead to the consequences that I wanted to have, and that so I kept it to myself, and I pretty much did that throughout my whole career because it was my secret project. The thing is, is that what I realized is that even in college that I was going to have to do something that was going to relate to it, but not be obvious, and that's where Einstein's work in the theory of black holes came in. And if you look at all of my publications after I, you know, started as faculty member at the University of Connecticut, they're on cosmology and black holes and you know topics like that, none of them has to do with time travel. And however, Einstein's work, which we'll go into more detail later, but the thing is, is that it was key to understanding time. So I could understand things like black holes and write papers about it, and that would still allow me to study time. So that's what I built my career on. If I had come to the during my interview at UConn, if I had said, "Well, I'm interested in building a time machine," we wouldn't be having this conversation here. So that's something that I just didn't do. And it wasn't until actually at the turn of the century that I had my breakthrough. And by that time, I was a tenured full professor, and I like to use a really terrible analogy. But you know, being a tenured full professor is very roughly equivalent to being like a made man in the mafia.
 
 [00:29:31] Art Bell:  
 They're probably not going to be wild about you using that analogy, but yes, okay.
@@ -243,7 +243,7 @@ I think now they're actually theorizing something smaller than Higgs, right?
 Well, there has been a long time that people have been talking about other particles. Well, actually, there's been this notion of there's two different types of theories. One of them is called supersymmetric theories, in which they say that there are other groups of subatomic particles that are sort of counterparts of the particles that we already know, and then there's superstring theories, which say that they're trying to explore and say that all of our particles are actually vibrations of these strings in many many dimensions.
 
 [00:42:10] Art Bell:  
-Yes, indeed, Professor. May I ask you something? And it concerns CERN. So, just to put everybody's mind at rest, or perhaps not, there are people who theorize that at CERN they may create a black hole. Now, I have heard it said that that black hole would be very minor and would blink out very quickly. Are they? Would you say that you're a hundred percent certain that if that black hole is created, there would be no adverse worldwide possible effect?
+Yes, indeed, Professor. May I ask you something? And it concerns CERN. So, just to put everybody's mind at rest, or perhaps not, there are people who theorize that at CERN they may create a black hole. Now, I have heard it said that that black hole would be very minor and would blink out very quickly. Are they? Would you say that you're 100% certain that if that black hole is created, there would be no adverse worldwide possible effect?
 
 [00:42:51] Ronald L. Mallett:  
 Yeah. What one of the things that's important to realize is that when that sort of thing came out, it was part of the hype to get people interested in the Large Hadron Collider.
@@ -358,7 +358,7 @@ Which says time slows down for a moving clock, and I was mentioning the Large Ha
 
 There was an experiment that was done in 1971 at the Naval Observatory, U.S. Naval Observatory, which they took two atomic clocks. One was kept at rest at the Naval Observatory. The other was put on an ordinary passenger jet and flown around the world. When they brought it back, they found that the atomic clock on the passenger jet had actually slowed down. It had lost time in exactly the way Einstein predicted in the Special Theory of Relativity. This means that this plane actually flew into the future, but by just fractions of a second. Because even though it was traveling at the speed of sound, that's very very slow compared to the speed of light. And when we have planes and rockets, or when we have rockets rather that can go close to the speed of light, and NASA does work on some of these rockets, they have exotic names like ion engines. Then we will eventually have the effect that when astronauts go out in space, if they're traveling close to the speed of light and come back, only a few years may have passed for those astronauts, but they could have arrived, you know, decades into the far future that travel. And in fact, there was a movie-one of the science fiction movies that is one of my favorites-that got it right. It was the original Planet of the Apes with Charlton Heston. They thought they had landed on another planet that was ruled by apes. What had happened is that what they realized later is that they had been traveling so close to the speed of light that when they that they had actually landed back on the Earth in the distant future, but they didn't realize that because things you know they thought they were in this weird planet. So that effect is travel to the future, and we actually have already been able to do that. As I said, until on a human scale, it's going to be a while till we can do it, but we can do it.
 
-It's time travel to the past that I was interested in, and you can't do that from the special theory of relativity. So once again, the special theory of relativity says that time for a moving clock slows down, and that allows for time travel into the future, which we already have achieved, just not on a dramatic scale. Now. Time travel into the past. How does that happen? Well, Einstein's general theory of relativity does not have to do with speed. What Einstein's general theory of relativity says is that time is affected by gravity, and that's part of the key of my work because what Einstein meant by that was that the stronger gravity is, the more time slows down. That means a clock here at the surface of the Earth, where gravity is stronger, is actually ticking slower than a clock at high altitude, and that is that's important to realize that. And we actually know that that effect is real. As a matter of fact, our GPS system works because of Einstein's theory.
+It's time travel to the past that I was interested in, and you can't do that from the special theory of relativity. So once again, the special theory of relativity says that time for a moving clock slows down, and that allows for time travel into the future, which we already have achieved, just not on a dramatic scale. Now. Time travel into the past. How does that happen? Well, Einstein's general theory of relativity does not have to do with speed. What Einstein's general theory of relativity says is that time is affected by gravity, and that's part of the key of my work because what Einstein meant by that was that the stronger gravity is, the more time slows down. That means a clock here at the surface of the Earth, where gravity is stronger, is actually ticking slower than a clock at high altitude, and that is that's important to realize that. And we actually know that that effect is real. As a matter of fact, our GPS system works because of Einstein's theory of gravity.
 
 [00:55:32] Art Bell:  
 All right. If I'm following what you're saying, would that suggest that with enough gravity, you could slow time dramatically and potentially go into the past?
@@ -376,7 +376,7 @@ Because you're still just slowing -
 Right.
 
 [00:55:49] Ronald L. Mallett:  
-You're still you're just slowing time down. Okay. It's it the effect of slowing time down is what allows you go into the future.
+You're still you're just slowing time down. Okay. It's it the effect of slowing time down is what allows you to go into the future.
 
 [00:55:57] Art Bell:  
 Okay. Well, that then does not get you into the past.
@@ -797,7 +797,7 @@ Go ahead.
 First, Professor, have you seen the movie Primer about time travel?
 
 [01:46:03] Ronald L. Mallett:  
-Yeah, yeah. In fact, I'm glad you bring that movie up because it's one of the few movies that actually talks about the limitation of going back into the past in a rational way. It's a very little known movie and very low tech, but they do point out that you can't go back in time earlier than the device that caused.
+Yeah, yeah. In fact, I'm glad you bring that movie up because it's one of the few movies that actually talks about the limitation of going back into the past in a rational way. It's a very little known movie and very low tech, but they do point out that you can't go back in time earlier than the device that caused it.
 
 [01:46:25] Caller 2:  
 Yeah, I thought the notion of the failsafe was pretty novel and unique.
@@ -815,7 +815,7 @@ Yeah. No, actually, I have heard about this notion that we might be living in a 
 The Matrix, of course.
 
 [01:47:24] Ronald L. Mallett:  
-Right. Yeah. The thing is, is that once again, it has to be how does one verify that? You know, that's the limitation. In other words, yeah, maybe it's a possibility, but how do you actually verify it? So, it's one of these things that it's an interesting conjecture, but it's hard to know how one actually can, in an operational way, verify.
+Right. Yeah. The thing is, is that once again, it has to be how does one verify that? You know, that's the limitation. In other words, yeah, maybe it's a possibility, but how do you actually verify it? So, it's one of these things that it's an interesting conjecture, but it's hard to know how one actually can, in an operational way, verify it.
 
 [01:47:47] Caller 2:  
 Sure. And my last question is maybe I just wasn't following earlier, but if you're able to talk about the realistic and I guess the large scale implications of being able to send information back to the past, maybe I wasn't following, but it sounds like you were saying that information sent back might go to a different timeline. So it just essentially just be charity to different universes. What am I misunderstanding?
@@ -833,10 +833,10 @@ But no, but it not on the physics level, but on a technological level. In other 
 Yes, yes, yes. So it could be either immensely harmful or helpful. Who would know?
 
 [01:49:27] Ronald L. Mallett:  
-That would be a real problem, but as far as the basic laws of physics, they have to be the same, or we won't be able to get the information from them at all. In other words, the basic laws have to be the same in both.
+That would be a real problem, but as far as the basic laws of physics, they have to be the same, or we won't be able to get the information from them at all. In other words, the basic laws of physics have to be the same in both of them.
 
 [01:49:41] Art Bell:  
-All right, thank you very much for the call. Al on Skype, You're on the air.
+All right, thank you very much for the call. Al on Skype, you're on the air.
 
 [01:49:46] Caller 3 (Al):  
 Hi there. Hi.
@@ -935,7 +935,7 @@ Right, right. That's a very excellent question. The thing is, is that the way yo
 Right.
 
 [01:57:02] Ronald L. Mallett:  
-And what you do is the top of this. Remember, the laboratory is moving in space, as you pointed out. The thing is, is that the top of the slinky is going to adjust itself and be with the laboratory wherever it is in the universe. So that the so that at some later time, the top of the slinky is way over here. And what have to do is you, in other words, to get back to the past, you are actually going to have to spiral back along the loops of the slinky, and you can go back to any point, and you'll be where the Earth was at that point, all the way back up to when you turn the device on.
+And what you do is the top of this. Remember, the laboratory is moving in space, as you pointed out. The thing is, is that the top of the slinky is going to adjust itself and be with the laboratory wherever it is in the universe. So that the so that at some later time, the top of the slinky is way over here. And what you have to do is you, in other words, to get back to the past, you are actually going to have to spiral back along the loops of the slinky, and you can go back to any point, and you'll be where the Earth was at that point, all the way back up to when you turn the device on.
 
 [01:57:40] Caller 5 (Michelle):  
 Right. But what if you were to actually physically move the device to another place. I guess is the question. Would it have to be stationary in one place?
@@ -1076,7 +1076,7 @@ Point. Yes, Doctor Who. I'm a huge fan.
 Yeah.
 
 [02:02:48] Caller 7 (Josh):  
-The Doctor talks about these fixed points in time, where you can go through time, but there are certain things that you cannot change or influence. And I'm wondering, that probably going to be true when we get time travel?
+The Doctor talks about these fixed points in time, where you can go through time, but there are certain things that you cannot change or influence. And I'm wondering, is that probably going to be true when we get time travel?
 
 [02:03:05] Ronald L. Mallett:  
 See, that's one of those things that we don't know until we do it, because as I mentioned, this notion of parallel universes is actually just one possible conjecture. I mentioned that, you know, Stephen Hawking had another, and there's also the possibility, which I didn't mention, of the fact that what we think of as being part of our life, if time travel had been invented earlier, is something that is that we don't even realize is different. What you were talking about as far as fixed things, that would play into Hawking's chronology protection hypothesis, that there would be things that you couldn't alter. So we. But once again, we don't know. And then there's that scary other possibility, which is the fact that when we do go back in time, we really do alter our real universe and change it. And that the only person who realizes that is the person who altered it.
