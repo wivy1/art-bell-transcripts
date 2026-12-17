@@ -2155,7 +2155,10 @@ Okay.
 Okay, right there.
 
 [01:43:16] Art Bell:  
-Good morning, everybody. Dates from Hell and whatever else you want to talk about-fair game for tonight. We'll be right back. All right, you're back on the air again.
+Good morning, everybody. Dates from Hell and whatever else you want to talk about-fair game for tonight. We'll be right back.
+
+[01:43:30] Art Bell:  
+All right, you're back on the air again.
 
 [01:43:32] Caller 25 (Kathy):  
 Hi.
