@@ -566,7 +566,7 @@ We appear briefly for two seconds in the crowd in the trailer on this. There's a
 I guess being an extra, you don't get a sense of the larger story in the movie, do you?
 
 [00:27:56] Caller 3 (Eric):  
-Not really, except the assistant directors wander around saying, "Okay, people, remember the planet's undergoing wacky weather and everyone's dead, and you're trying to get south, so you know, look sad, look, freaked out." Hard because it's so funny, it's hilarious. You know, it was hard work, but it was heck of a lot of fun.
+Not really, except the assistant directors wander around saying, "Okay, people, remember the planet's undergoing wacky weather and everyone's dead, and you're trying to get south, so you know, look sad, look, freaked out." Hard because it's so funny, it's hilarious. You know, it was hard work, but it was a heck of a lot of fun.
 
 [00:28:13] Art Bell:  
 Yeah, television and the movies, they are hard work. There's no question about it.
@@ -578,7 +578,7 @@ Millions here, though.
 Oh, I'm sure.
 
 [00:28:21] Caller 3 (Eric):  
-Listen, a huge refugee camp that was you know half mile on a side. They had thousands of well, hundreds at least of RVs and cars.
+It was a huge refugee camp that was, you know, a half mile on a side. They had thousands of well, hundreds at least of RVs and cars.
 
 [00:28:31] Art Bell:  
 Oh yeah. Did you have a very dejected refugee-like looking face? I mean, did you manage that?
