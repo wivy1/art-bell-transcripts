@@ -2374,10 +2374,10 @@ Well, I think it came from a lot of involvement with extraterrestrial life, inte
 Well, everything you've described, Doctor, about the vibrational shifting, both of the alien creature in the woods of you with the bracelet on, all of that smacks of vibration. Of course, smacks of frequency, and frequency seems to be at issue here. In terms,
 
 [03:05:33] Jonathan Reed:  
-Let me say something about that, Art, and it's good that you bring that up. All of the religions of the world talk about harmony, and they're in their basic rule. Their basic rule. I'm not talking about. I'm not talking about their protracted politics. I'm talking about their basic rule, and harmony in science. Harmony translates to frequency, and frequency translates to energy in science. All of them talk about finding the harmony within your family, within yourself, and extending that harmony, extending that frequency, to bring us back into balance. You talked last. Yeah, I'm sorry. Go ahead.
+Let me say something about that, Art, and it's good that you bring that up. All of the religions of the world talk about harmony, and they're in their basic rule. Their basic rule. I'm not talking about. I'm not talking about their protracted politics. I'm talking about their basic rule, and harmony in science. Harmony translates to frequency, and frequency translates to energy in science. All of them talk about finding the harmony within your family, within yourself, and extending that harmony, extending that frequency, to bring us back into balance. You talked last night. Yeah, I'm sorry.
 
 [03:06:23] Art Bell:  
-It's gonna make sense to a lot of people.
+Go ahead. It's gonna make sense to a lot of people.
 
 [03:06:26] Jonathan Reed:  
 Last night, you talked with Dr. Greer about the fact that our world is out of balance. Well, that's what they're telling me. Every time I've gone away, every time I've been able to speak with these elders, these incredibly warm, loving, gifted angels. They talk about finding the balance in our life. That it's so simple. We've made it difficult. We're the ones who have put on blinders and refused to bring it back home. You want to find love in your life, Art? Look in your daughter's eyes.
