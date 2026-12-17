@@ -1822,7 +1822,7 @@ Well, I have, yeah. Very, very often, people who are in fundamentalist groups, t
 Ah, you believe in God, the Big G?
 
 [02:25:57] Alan Vaughan:  
-Well, I think you have. You know, I used to be a skeptic about that. I didn't believe in God when I was young, and you know, like during my college years and so on. But as soon as I began to experience the phenomena of higher consciousness, all the things that I had been taught to believe didn't exist-you know, like ghosts, what have you-and came in first-hand contact with that. It was the most extraordinary revelation. You know that not only is there a God, but I was in contact, participating with God, and that I had a spark of God myself-the higher self. So it's a very profound, very emotional feeling. I mean, when you make that contact, have that experience.
+Well, I think you have. You know, I used to be a skeptic about that. I didn't believe in God when I was young, and you know, like during my college years and so on. But as soon as I began to experience the phenomena of higher consciousness, all the things that I had been taught to believe didn't exist-you know, like ghosts, what have you-and came in first-hand contact with that. It was the most extraordinary revelation. You know that not only is there a God, but I was in contact, participating with God, and that I had a spark of God myself-the higher self. So it's a very profound, very emotional feeling. I mean, when you make that contact. Have you had that experience, Art?
 
 [02:26:48] Art Bell:  
 I can't say that I have. No.
