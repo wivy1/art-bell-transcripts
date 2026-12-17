@@ -659,7 +659,7 @@ Right.
 Yeah.
 
 [00:52:40] Albert Taylor:  
-And and you know it's funny because I I'm, you know I do this once in a while. I'm in the grassy knoll on AOL, and one of the members in there asked me. He mentioned the Audie Murphy movie to Hell and back.
+And and you know it's funny because I I'm, you know I do this once in a while. I'm in the Grassy Knoll on AOL, and one of the members in there asked me. He mentioned the Audie Murphy movie to Hell and back.
 
 [00:52:52] Art Bell:  
 Right.
@@ -1432,7 +1432,7 @@ I said I never believed in you. I didn't come looking for you. You came looking 
 Yeah, I see it coming.
 
 [01:44:01] Albert Taylor:  
-And then yeah, you see it coming. So, I mean, I went to bed and I got up the next morning and I went to my my computer and I opened my email and I'm just scanning through the email because I knew American Online was going to cut it off in about a week. There was one email in there from an individual, and the email said, "My name is Art Bell. Call me." I opened up the email and there was a phone number. I thought it was a joke. I called this phone number and there was a guy answering the phone who sounded just like you, Art. I was convinced it was you. You and that was less than 24 hours after this prayer. That and I said to you, you told me that you got a fax. I later found out that that woman in Fresno that got up and interrupted my lecture that one time was the woman that sent you a fax. I spent my last few pennies on going on that tour. I happened and I'm glad I did because I never would have met that woman. She never would have faxed you. You never would have IM'd me, or I mean, I emailed me. I never would have called you. That day, you said you asked me to be on your show, and I said, "How long?" You said, "You said an hour." We ended up doing the whole five-hour show.
+And then yeah, you see it coming. So, I mean, I went to bed and I got up the next morning and I went to my my computer and I opened my email and I'm just scanning through the email because I knew America Online was going to cut it off in about a week. There was one email in there from an individual, and the email said, "My name is Art Bell. Call me." I opened up the email and there was a phone number. I thought it was a joke. I called this phone number and there was a guy answering the phone who sounded just like you, Art. I was convinced it was you. You and that was less than 24 hours after this prayer. That and I said to you, you told me that you got a fax. I later found out that that woman in Fresno that got up and interrupted my lecture that one time was the woman that sent you a fax. I spent my last few pennies on going on that tour. I happened and I'm glad I did because I never would have met that woman. She never would have faxed you. You never would have IM'd me, or I mean, I emailed me. I never would have called you. That day, you said you asked me to be on your show, and I said, "How long?" You said, "You said an hour." We ended up doing the whole five-hour show.
 
 [01:45:13] Art Bell:  
 That's right.
@@ -1885,7 +1885,7 @@ Tell it.
 Oh shoot. And one night, I was sitting with my sister, and we went to bed. We weren't drinking or anything. We were up late talking, and I went to bed and laid on my right side in the fetal position. When all of a sudden I got a lot of visions in my head of my whole life, not nothing negative, just the happy things that happened in my life, almost like snapshots. Interesting. all of a sudden, I was above the bed, and I looked down and I saw my body. And I said, "Oh my God, I'm dead." And I was floating around the room, and I made the motion to bring the hands in front of my face, and there were no hands. I said, "My God, there's no hands." But I made that motion, and I said, "What a feeling this is!" I said, "This is such a fantastic feeling. I love it." I said, "I'm going to go visit my friends," and I was floating towards the window, wanting to leave, when all of a sudden I felt a massive tug on my body. I made the motion to turn around. I saw my body, and it was coming closer and closer. And I tried to fight it. I tried to get away because the feeling was so good, and my body got closer and closer and closer. I didn't go in through the head or anything. I just merged with my body, and my eyes opened, and I said, "What the heck was that?" And that was the last time I had it, and I've been trying to recreate that experience since then, and I have never been able to do it. But because of that experience, I do believe in life after death.
 
 [02:16:02] Albert Taylor:  
-There you go. That's awesome. Yeah, that was a great experience. The body has this automatic recall thing, so no matter how much you want to fight it, someone. I'm in the grassy knoll art. I was telling you, someone asked me how what's the longest that I've ever stayed out of body.
+There you go. That's awesome. Yeah, that was a great experience. The body has this automatic recall thing, so no matter how much you want to fight it, someone. I'm in the Grassy Knoll, Art. I was telling you, someone asked me how what's the longest that I've ever stayed out of body.
 
 [02:16:17] Unknown Speaker 1:  
 Right.
