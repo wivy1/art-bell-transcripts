@@ -444,7 +444,7 @@ Castro tonight took his pitch for lifting the economic embargo on Cuba to a chur
 [00:46:02] Unknown Speaker 5:  
 One oh six.
 
-[00:46:32] Ross Mitchell:  
+[00:46:32] Ross Mitchell (recording):  
 T-A-L-K. First-time callers, area code 702, seven. Area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [00:46:46] Art Bell:  
@@ -956,7 +956,7 @@ It is. Well, I'll put it this way. I flew for 12 years a Junkers Ju 52, German t
 [01:25:21] Art Bell:  
 Oh no, kidding! All right, we're at the we're at the top of the hour. Hold on, we've got one more hour to go. My guest is Martin Caidin. Take a break, Martin. We'll be right back to you. This is Dreamland.
 
-[01:30:44] Ross Mitchell:  
+[01:30:44] Ross Mitchell (recording):  
 From the kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222, or the wildcard line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [01:31:50] Art Bell:  
