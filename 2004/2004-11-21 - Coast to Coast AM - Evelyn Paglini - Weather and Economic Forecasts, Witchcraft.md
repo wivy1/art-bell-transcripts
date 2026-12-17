@@ -460,7 +460,7 @@ He's a writer. I've heard him interviewed on several daytime shows. He's a staff
 Wouldn't you think, sir? I'm not saying there wasn't any contact, but wouldn't you think that if there was extensive contact, that through our invasion now occupation of Iraq, virtually looking in every corner, you know that we would have turned up really convincing stuff if there had been a connection by now?
 
 [00:41:36] Caller 10 (Vince):  
-Well, I think that we have, but it's the pack mentality by the liberal media has just decided that wasn't the case.
+Well, I think that we have, but it's the pack mentality by the liberal media has just decided that it wasn't the case.
 
 [00:41:45] Art Bell:  
 Well,
@@ -487,7 +487,7 @@ All right.
 Good job. Thanks, Art.
 
 [00:42:25] Art Bell:  
-Right, thank you very much, and take care. Whenever we can, we will look where others do not. It's one of the main reasons we're here. So indeed, I would interview him or anybody else with contrary views. I do that frequently. In fact, just last weekend was a fine example of it. We do it all the time. There is no preaching from this pulpit. We just do a talk show here, and it's dedicated to looking at what's out there that might be real and not told by others. And in that vein, and coming up in just very few moments, we're going to talk to a witch. Her name is Dr. Evelyn Paglini.
+Right, thank you very much, and take care. Whenever we can, we will look where others do not. It's one of the main reasons we're here. So indeed, I would interview him or anybody else with contrary views. I do that frequently. In fact, just last weekend was a fine example of it. We do it all the time. There is no preaching from this pulpit. We just do a talk show here, and it's dedicated to looking at what's out there that might be real and not told by others. And in that vein, and coming up in just a very few moments, we're going to talk to a witch. Her name is Dr. Evelyn Paglini.
 
 [00:45:01] Ross Mitchell:  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
@@ -606,7 +606,7 @@ And you're going to now start to see then record bankruptcies, and they will be 
 What? Okay. Do you have any clue as to what precipitates this?
 
 [00:55:14] Evelyn Paglini:  
-I feel, first of all, that there was going to be a rise in interest rates, and I think it's going to rise very fast in the next year to year and a half. And you're going to see inflation. Okay, really rear its ugly hell- head, and I think that's going help to push the economy toward a deep recession,
+I feel, first of all, that there was going to be a rise in interest rates, and I think it's going to rise very fast in the next year to year and a half. And you're going to see inflation. Okay, really rear its ugly hell- head, and I think that's going to help to push the economy toward a deep recession,
 
 [00:55:35] Art Bell:  
 Really rear its ugly hell. Was that a witch slip?
@@ -666,7 +666,7 @@ Well, something must precipitate the necessity of this massive buildup. Because 
 Gotcha.
 
 [00:58:24] Evelyn Paglini:  
-Now, another thing that bothered me was I saw a lot of older Americans that will not be able make ends meet, they will need to return to the workplace just to survive. So, because of the business slowdown, housing prices are going to drop, and many people can lose their homes because of this here spiral downturn in the housing market. And again, I feel that this is going to start to rear its ugly head spring and summer.
+Now, another thing that bothered me was I saw a lot of older Americans that will not be able to make ends meet, they will need to return to the workplace just to survive. So, because of the business slowdown, housing prices are going to drop, and many people can lose their homes because of this here spiral downturn in the housing market. And again, I feel that this is going to start to rear its ugly head spring and summer.
 
 [00:59:01] Art Bell:  
 Well,
@@ -1134,7 +1134,7 @@ Would you pay 15 cents to hear this show in its entirety? That's the daily charg
 Wanna take a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five and dialing toll-free 800-893-0903, from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:28:44] Art Bell:  
-You're solidly on board this ride tonight, aren't you? My, my, my! What ride we're having tonight? So, just sit back and soak it in. In the meantime, your ticket is paid for by- A lot of Evelyn's work has involved people having curses put on them, people attacking other people. So this, what we've heard tonight, at least in terms of Coast to Coast AM and what you've ever said on the program, is new stuff. You've never stepped out and made these kinds of predictions before, or really predictions at all, for that matter. I suppose a few, but this is really a first. Evelyn, is having all of this information. It must be, I don't know, it must be kind of an awful burden in a way to see these things and to know these things.
+You're solidly on board this ride tonight, aren't you? My, my, my, what a ride we're having tonight. So, just sit back and soak it in. In the meantime, your ticket is paid for by- A lot of Evelyn's work has involved people having curses put on them, people attacking other people. So this, what we've heard tonight, at least in terms of Coast to Coast AM and what you've ever said on the program, is new stuff. You've never stepped out and made these kinds of predictions before, or really predictions at all, for that matter. I suppose a few, but this is really a first. Evelyn, is having all of this information. It must be, I don't know, it must be kind of an awful burden in a way to see these things and to know these things.
 
 [01:29:56] Evelyn Paglini:  
 In a way, it is. But to me, forewarned is forearmed, and what I'm in the business of doing is giving people the edge, giving them an opportunity to see what's going to happen, and possibly get out of harm's way. For those people who are going to start having problems with finances. There is a prosperity and better ritual that they can learn how to do, and this can bring in more money, bring in contacts and opportunities, or possibly even hold down the job that they already have or open up the door to a new job.
@@ -1494,7 +1494,7 @@ Evelyn, you're going to have to hold that story for the break here at the bottom
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:50:34] Art Bell:  
-It is, and you're welcome to take anything that you've heard tonight and toss it right out the window and say, "What a bunch of hooey! I don't believe any of that." You're welcome to do that, but you've got to imagine that it might just might be at your own peril. So be careful. In a few moments, I'm going to open the phone lines for Evelyn. Now, I would ask a couple of things. One, we are not going to do personal readings. No personal readings. She does that as business. If you wish a personal reading, you can contact her. We have a wider range of questions that we're looking for here that concern the craft. That's right, the craft, witchcraft. That's what Evelyn does, and she has been a guest now many years on this program. So once again, that's about the only rule I can think of: no readings, personal type readings. Other than that, anything, anything your heart desires, I think, would be reasonable with respect to a question. Evelyn, you said you were going to tell something about something your grandfather said to you.
+It is, and you're welcome to take anything that you've heard tonight and toss it right out the window and say, "What a bunch of hooey! I don't believe any of that." You're welcome to do that, but you've got to imagine that it might just might be at your own peril. So be careful. In a few moments, I'm going to open the phone lines for Evelyn. Now, I would ask a couple of things. One, we are not going to do personal readings. No personal readings. She does that as business. If you wish a personal reading, you can contact her. We have a wider range of questions that we're looking for here that concern the craft. That's right, the craft, witchcraft. That's what Evelyn does, and she has been a guest now many years on this program. So once again, that's about the only rule I can think of: no readings, personal type readings. Other than that, anything, anything your heart desires, I think, would be reasonable with respect to a question. Evelyn, you said you were going to tell us something about something your grandfather said to you.
 
 [01:52:06] Evelyn Paglini:  
 Oh, it was just a cute little story. When I looked at the moon and it was full, and then I said, "Why all the different phases?" And beside what I was learning, he gave me this story that God sent the angels down throughout the month so that He would collect the souls. And when the moon was full, that is when rebirth occurred. In the waning of the moon, and so it was watching the moon grow full that I realized that that's where all the souls would go. And then we believe in reincarnation, and so when the waning of the moon came, I knew that there was an awful lot of rebirth going on.
@@ -2271,7 +2271,7 @@ Well, there was a day when I mean, it was comic book stuff, other dimensions, ab
 To talk with Art Bell. Call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:34:10] Art Bell:  
-Indeed, so in my own defense, if you would please kindly go and get a pencil and pen or paper, whatever. We're going to give out Evelyn's contact information here in a moment, and please do not send me an email for it because what we're about to do is give it out on the air very carefully, so you can write it down and be sure of what you've got. Pencil, paper, and readiness. Coming right up. All right, here's the follow through. I'll tell you what. I'll give the phone number for Evelyn, and she can give the address. The phone number. Write this down. Area code 818-407-1951. That's area code 818-407-1951. Now, Evelyn, I would assume, even though this is sort of a, you know, a stopper number, it gets you catalogs that sort of thing. But there probably is some way, isn't there, if the person is desperate to speak with you personally? There's probably some avenue to eventually have that occur when they call that number. Is that correct?
+Indeed, so in my own defense, if you would please kindly go and get a pencil and pen or paper or whatever. We're going to give out Evelyn's contact information here in a moment, and please do not send me an email for it because what we're about to do is give it out on the air very carefully, so you can write it down and be sure of what you've got. Pencil, paper, and readiness. Coming right up. All right, here's the follow through. I'll tell you what. I'll give the phone number for Evelyn, and she can give the address. The phone number. Write this down. Area code 818-407-1951. That's area code 818-407-1951. Now, Evelyn, I would assume, even though this is sort of a, you know, a stopper number, it gets you catalogs that sort of thing. But there probably is some way, isn't there, if the person is desperate to speak with you personally? There's probably some avenue to eventually have that occur when they call that number. Is that correct?
 
 [02:35:34] Evelyn Paglini:  
 That's correct.
@@ -2394,7 +2394,7 @@ Oh well, listen. Have you ever heard of an Indian wind talker?
 I have, yes.
 
 [02:41:19] Caller 21 (Brooke):  
-I knew you would. Okay, on opening day of the Boston Red Sox first game, the Boston Red Sox management invited Chester Nez from New Mexico to perform a blessing and a decursing of the team.
+I knew you would. Okay, on opening day of the Boston Red Sox's first game, the Boston Red Sox management invited Chester Nez from New Mexico to perform a blessing and a decursing of the team.
 
 [02:41:38] Art Bell:  
 I'm well aware that they've tried many, many, many things like that.
@@ -2595,7 +2595,7 @@ Evelyn, the Egyptians worshipped cats.
 Yeah, they knew what they were doing.
 
 [02:49:38] Art Bell:  
-What is it that the Egyptians knew about cats that a lot of people in modern world don't have a clue about?
+What is it that the Egyptians knew about cats that a lot of people in the modern world don't have a clue about?
 
 [02:49:46] Evelyn Paglini:  
 Well, beside them being very sensitive, beside them being able to see and feel spirits, they are also used as familiars, and they can be used to go out and let's say spy, or let's say gain knowledge, or even to be a familiar to go out and do the bidding of the individual.
