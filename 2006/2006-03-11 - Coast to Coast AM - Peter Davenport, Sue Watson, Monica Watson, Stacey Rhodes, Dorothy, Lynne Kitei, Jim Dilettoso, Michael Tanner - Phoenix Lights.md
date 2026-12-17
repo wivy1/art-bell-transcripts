@@ -734,10 +734,10 @@ If I might ask, how old are you, Monica?
 I'm 29.
 
 [00:53:29] Art Bell:  
-29\. All right.
+29\.
 
 [00:53:29] Monica Watson:  
-Yes. So I was, I guess I was 21.
+All right. Yes. So I was, I guess I was 21.
 
 [00:53:31] Art Bell:  
 And so, and so there you were looking at, would you call it a craft or many crafts?
