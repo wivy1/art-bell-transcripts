@@ -1903,7 +1903,7 @@ Hello.
 Hello.
 
 [02:09:50] Caller 23:  
-Hey, this is Art Bell show.
+Hey, is this Art Bell show?
 
 [02:09:52] Art Bell:  
 Yes.
