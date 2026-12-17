@@ -46,7 +46,7 @@ Boggy Creek.
 Boggy Creek? No, I don't offhand. I'm sorry, but that's all right. Go ahead.
 
 [00:08:38] Caller 1 (Virgil):  
-That's one of the Bigfoot movies. Anyhow, the wife and I were working a dairy down in the north of Baton Rouge, Louisiana, and that was one morning I had to go out and get those cows in out of the pasture after going and seeing that movie, and we had an old cow that was called Sleepy that did not come up. And Mr. Bell, it was so darn foggy you couldn't see your hands in front of your face. I'm out there hunting those cows, yeah. And old Sleepy come up behind me, nudge me in the back, and said, "Ooh!" I beat the cows to the barn. I guarantee it scared me so bad. I come in that barn, and the wife looked at me and said, "What's wrong with you?" And I said nothing, and I just fell completely down.
+That's one of the Bigfoot movies. Anyhow, the wife and I were working a dairy down in the north of Baton Rouge, Louisiana, and that was one morning I had to go out and get those cows in out of the pasture after going and seeing that movie, and we had an old cow that was called Sleepy that did not come up. And Mr. Bell, it was so darn foggy you couldn't see them. Couldn't see your hands in front of your face. I'm out there hunting those cows, yeah. And old Sleepy come up behind me, nudge me in the back, and said, "Ooh!" I beat the cows to the barn. I guarantee it scared me so bad. I come in that barn, and the wife looked at me and said, "What's wrong with you?" And I said nothing, and I just fell completely down.
 
 [00:09:28] Art Bell:  
 Well, there have been a few times in my life I can say that I have been. How about the rest of you? How many times have you been scared so badly that you virtually fell down or went down to your knees? There have been a few times in my life, you know, heart attack stuff. Movies never really got to me. I've never been a person to particularly be affected by, you know, by a movie and then be scared later. I suppose I've had a few bad dreams, but there are several times in my life that I'd actually make a good question for the audience where I've been virtually scared out of my wits. Wild card line, you're on the air. Good evening.
@@ -76,7 +76,7 @@ Well, thank you. I talk to you here real quick. I keep having déjà vu, and you
 Maybe it's just work, you know. In other words, when you get a new job, you said to yourself, "Oh my God, I'm working again."
 
 [00:11:15] Caller 2:  
-My God, I'm here. Before I can't put my finger on it. I come to a guy, and he's a Christian man, and he says, "Well, maybe you've been showing something in your life." Well, this keeps occurring every time I've had the last jobs I've had. I don't know how to put my finger on it because every time I start to turn around, I get into the job, start working the job, and it's like, hey, I've been here before, I've done this before. Why? Okay, Friday, last Friday, not this past Friday, but the Friday before last, here in Denver, I looked up in the sky, and I've seen UFO. I pointed it out to several people, and they laughed at me, and I said, "Hey, there's only one object there. I wonder if anybody else is seeing this." Okay. And every time that I bring any of these subjects up, everybody says I'm crazy. Well, I see this object.
+Oh, my God, I'm here. I've been here before. I can't put my finger on it. I come to a guy, and he's a Christian man, and he says, "Well, maybe you've been showing something in your life." Well, this keeps occurring every time I've had the last jobs I've had. I don't know how to put my finger on it because every time I start to turn around, I get into the job, start working the job, and it's like, hey, I've been here before, I've done this before. Why? Okay, Friday, last Friday, not this past Friday, but the Friday before last, here in Denver, I looked up in the sky, and I've seen UFO. I pointed it out to several people, and they laughed at me, and I said, "Hey, there's only one object there. I wonder if anybody else is seeing this." Okay. And every time that I bring any of these subjects up, everybody says I'm crazy. Well, I see this object.
 
 [00:12:16] Art Bell:  
 Well, now wait a minute. You said you pointed out in the sky. Did they see it?
@@ -348,7 +348,7 @@ Good. Am I on the air right now?
 That's what it means when I say you're on the air.
 
 [00:25:18] Caller 9:  
-I didn't hear you. Okay, a couple of things, Art. I just wanted to let you know that I saw a bunch of bees outside my apartment building today.
+I didn't hear you say it. Okay, a couple of things, Art. I just wanted to let you know that I saw a bunch of bees outside my apartment building today.
 
 [00:25:29] Art Bell:  
 Yeah, you know, I'm getting a lot of reports from Canadians that they are seeing quite a few bees now.
@@ -546,13 +546,13 @@ Yeah, Rich from Arizona.
 Yes.
 
 [00:34:42] Caller 14 (Rich):  
-Yeah. You know, I've seen that movie you're talking about, and I think in the name of that movie was The Abyss.
+Yeah. You know, I've seen that movie you're talking about, and I think the name of that movie was The Abyss.
 
 [00:34:50] Art Bell:  
-No. Wait. Sphere. I think it was called Sphere. Yeah,
+No. Wait. Sphere. I think it was called Sphere.
 
 [00:34:55] Caller 14 (Rich):  
-The sphere. Yeah. Yeah, I've seen that one, and I remember all that breathing with the liquid. But what I was going to say, I could be wrong, but I think with as far as Afghanistan and Iraq, the way it's going, I think, as a last resort, vaporize them.
+Yeah, the Sphere. Yeah. Yeah, I've seen that one, and I remember all that breathing with the liquid. But what I was going to say, I could be wrong, but I think with as far as Afghanistan and Iraq, the way it's going, I think, as a last resort, vaporize them.
 
 [00:35:22] Art Bell:  
 Vaporize them-is that what you said?
@@ -734,7 +734,7 @@ Today I wish I had one of those.
 Yeah, exactly. And I just finished replacing a computer where the motherboard went belly up. No doubt some small stinky little component, capacitor or diode or something, went belly up, and that's it.
 
 [00:44:19] Mark Eberhart:  
-Yeah,
+Yeah.
 
 [00:44:20] Art Bell:  
 You know what you find out after owning a computer for four or five years is one little tiny component goes, nothing else is compatible, and therefore you have to replace the entire thing.
@@ -809,7 +809,7 @@ I suppose you're right. Our imagination keeps coming up with these new high tech
 Yeah, absolutely. I mean, you think of anything that's been created, and you'll realize that it not only relies on energy now, but it builds on things that required energy in the past. And so we've kind of built all of our knowledge we've acquired through the exploitation of energy, and so our world today is really one that we have built with our minds using energy.
 
 [00:50:20] Art Bell:  
-Is there a way to measure how much actual energy of all forms that we're using today versus fifty years ago, a hundred years ago, one hundred and fifty years ago, two hundred years ago, that kind of thing?
+Is there a way to measure how much actual energy of all forms that we're using today versus 50 years ago, 100 years ago, 150 years ago, 200 years ago, that kind of thing?
 
 [00:50:32] Mark Eberhart:  
 Oh, absolutely. You can look at the growth curves. I can't give you exact numbers, but that's readily available. And we are using energy yet we're exploiting our energy use is increasing at an exponential rate. And it, you know, I won't even hazard to guess at numbers, but it's just an astronomical increase over the last half century.
@@ -827,7 +827,7 @@ Enemies.
 Those nations in the Middle East that we would, yeah, our enemies. And you know, if there is a tremendous act of terrorism someday, and we want to follow that, we pretty well can. We're paying for that every time we fill up our cars. And then, of course, the other issue is the one that Vice President Gore has brought up that of global warming and global climate change.
 
 [00:52:15] Art Bell:  
-Yes,
+Yes.
 
 [00:52:16] Mark Eberhart:  
 The more we're reliant on fossil fuels, the more CO2 we produce in the atmosphere. And if you're not concerned about it now, you have to forecast twenty years into the future when China is doubled its energy usage, most of it in the form of coal.
@@ -962,7 +962,7 @@ Right now, I would begin by turning to our oil shale, I would turn to our oil sh
 Good technology, but of course we haven't figured out exactly what to do with the waste. They want to put it in my state here in Nevada, and we have to, I'm told, be good caretakers of it for perhaps hundreds of thousands of years, and I don't know what we've taken care of. We can go back to your other book, "Why Things Break."
 
 [01:06:53] Mark Eberhart:  
-Yeah,
+Yeah.
 
 [01:06:54] Art Bell:  
 Talk about that.
@@ -986,7 +986,7 @@ Well, part of that is the fact that they had a very well thought out reactor pro
 I've heard about that.
 
 [01:09:50] Mark Eberhart:  
-Yeah,
+Yeah.
 
 [01:09:50] Art Bell:  
 Is that what France is doing?
@@ -1040,13 +1040,13 @@ Well, solar dimming-that that's a very interesting thing because oftentimes, and
 Yes.
 
 [01:16:13] Mark Eberhart:  
-And these reflect light and interact with the clouds in a different way, and they reflect light. And so, actually, the light falling on the surface of the amount of light that reaches the Earth now is has been reduced by about 5% over the last fifty, sixty years.
+And these reflect light and interact with the clouds in a different way, and they reflect light. And so, actually, the light falling on the surface of the amount of light that reaches the Earth now is has been reduced by about 5% over the last 50, 60 years.
 
 [01:16:30] Art Bell:  
 Well then, in my average mind, that says that things should be cooler. If you have 5% less light hitting Earth, then you have a cooler.
 
 [01:16:41] Mark Eberhart:  
-That and that's what was going on in the seventies. And so you've got two effects: you've got solar dimming making it cooler, and then you've got global warming because of CO2 greenhouse gases making it warmer. And what happened was in the seventies with the Clean Air Act, immediately the United States, or very close to immediately, stopped producing particulates, greatly reduced the sulfate production, and now the solar dimming over the United States diminished. The CO2 production went up, and so all of a sudden you've got the CO2 production, the global warming outrunning the solar dimming. Now what's scary about this is that the Chinese, who are burning coal like crazy, have got this huge problem with particulates. I've seen, I've never been to China, but I've seen pictures, and it's just it looks horrible. It looks like the worst days in L.A.
+That and that's what was going on in the '70s. And so you've got two effects: you've got solar dimming making it cooler, and then you've got global warming because of CO2 greenhouse gases making it warmer. And what happened was in the '70s with the Clean Air Act, immediately the United States, or very close to immediately, stopped producing particulates, greatly reduced the sulfate production, and now the solar dimming over the United States diminished. The CO2 production went up, and so all of a sudden you've got the CO2 production, the global warming outrunning the solar dimming. Now what's scary about this is that the Chinese, who are burning coal like crazy, have got this huge problem with particulates. I've seen, I've never been to China, but I've seen pictures, and it's just it looks horrible. It looks like the worst days in L.A.
 
 [01:17:38] Art Bell:  
 Well, it is. I was recently there. I've been to Bangkok. Bangkok is so bad, Professor, that about 40% of the street police have lung problems, lung disease. It actually hurts to breathe most days in Bangkok, and if you go on up into the industrial areas of mainland China, same deal. It's beyond. It's beyond anything you can imagine.
@@ -1178,7 +1178,7 @@ When you see the information about where we built the bases and they're there to
 Well, I think virtually every president has reaffirmed that we would go to war to prevent a choke point in the Straits of Hormuz, right?
 
 [01:29:44] Mark Eberhart:  
-Yeah,
+Yeah.
 
 [01:29:45] Art Bell:  
 Yeah. So that makes it very much a national security issue. If you're saying you're willing to start throwing around nukes if you have to to protect the oil pipeline, then you're admitting it's a gigantic national security issue, and if it's that big, then let's do something about it.
@@ -1271,7 +1271,7 @@ So we would need millions of years to generate new oil in the manner you just de
 Absolutely, yeah. Now we can
 
 [01:38:08] Art Bell:  
-Okay. No dino in the tank. I don't know. All right, professor. Hold on. We're at the bottom of the hour. Dr. Mark Eberhart is my guest. We're talking about energy, and we will be right back. Here I am, my guest, Professor Mark Eberhart. We're talking about energy. Dave, I think it is. Let's see, where was Dave calling from? Where is Dave? Here he is, Washington D.C. Says Art, please get Ron Paul on the show. Did you really think it was dinosaurs? Well, yes, Dave. Actually, I did. I guess not in totality, but I thought the dinosaurs had a lot to do with that compaction that eventually became oil, and I suppose they did to some degree, but not for the most part, apparently. Doctor Eberhart, back with all of you in a moment. Well, okay, Doctor. So it wasn't the dinosaurs, although, even you would have to admit that they probably were part, at least, of the biomass that then became oil millions of years later.
+Okay. No dino in the tank. I don't know. All right, professor. Hold on. We're at the bottom of the hour. Dr. Mark Eberhart is my guest. We're talking about energy, and we will be right back. Here I am, my guest, Professor Mark Eberhart. We're talking about energy. Dave, I think it is. Let's see, where was Dave calling from? Where is Dave? Here he is, Washington, D.C. Says, "Art, please get Ron Paul on the show. Did you really think it was dinosaurs?" Well, yes, Dave. Actually, I did. I guess not in totality, but I thought the dinosaurs had a lot to do with that compaction that eventually became oil, and I suppose they did to some degree, but not for the most part, apparently. Doctor Eberhart, back with all of you in a moment. Well, okay, Doctor. So it wasn't the dinosaurs, although, even you would have to admit that they probably were part, at least, of the biomass that then became oil millions of years later.
 
 [01:39:09] Mark Eberhart:  
 Yes, possibly, but you know, the my dinosaurs is actually in coal beds. Your coal probably has a part of dinosaurs in it. They do find fossils in coal beds.
@@ -1280,7 +1280,7 @@ Yes, possibly, but you know, the my dinosaurs is actually in coal beds. Your coa
 Well, then the process that created oil, to some degree, is always underway.
 
 [01:39:28] Mark Eberhart:  
-Yes,
+Yes.
 
 [01:39:30] Art Bell:  
 But not enough of it.
@@ -1298,7 +1298,7 @@ No, ah, we can. In fact, that's what oil shale is. In the oil shale, the organic
 Okay, Nigel in Texas asks, "How viable is using hemp as a fuel source?"
 
 [01:40:42] Mark Eberhart:  
-I've heard people talk about hemp again. That's that would be a cellulosic ethanol, and that should be if we spend more time actually exploring how to use cellulose, which would include hemp. That's a reasonable thing to do. That would make a large number of things we could then start using to make alcohol. Yeah,
+I've heard people talk about hemp again. That's that would be a cellulosic ethanol, and that should be if we spend more time actually exploring how to use cellulose, which would include hemp. That's a reasonable thing to do. That would make a large number of things we could then start using to make alcohol. Yeah.
 
 [01:41:09] Art Bell:  
 Fusion, hot fusion, and cold fusion. I guess cold fusion is still.
@@ -1346,7 +1346,7 @@ Well, our president said it, so I would assume that he had some science behind w
 Okay, if you're talking about water, you have to put more in to the water than you're going to get out from burning the hydrogen.
 
 [01:47:47] Art Bell:  
-Well, gee,
+Well, gee.
 
 [01:47:49] Mark Eberhart:  
 So it's costing you energy to generate the hydrogen.
@@ -1358,7 +1358,7 @@ Ah, I've heard it suggested that you could use solar power and wind power to put
 Absolutely, and that would be great. And there's a lot of good research going on in that, where you actually use hydrogen as a storage medium. Now, what you're doing is you're taking electric power that you get either from solar voltaics or sunlight, and you're just storing that in the form of hydrogen, and that's fine, and that's wonderful. But in George Bush's address, what he was calling for is we're going to make hydrogen by burning fossil fuels to make hydrogen.
 
 [01:48:35] Art Bell:  
-Oh,
+Oh.
 
 [01:48:35] Mark Eberhart:  
 Because right now the technologies to make hydrogen from solar energy aren't very efficient. That's probably not the way we'd want to go. But there's a lot of good research going on in that area, and that's a long term research.
@@ -1406,7 +1406,7 @@ Yeah, that was in the report in 2006, I believe.
 Pardon me?
 
 [01:54:35] Caller 20 (Steve):  
-There was a report in 2006 about the in situ. They've been talking about that forever,
+There was a report in 2006 about the in situ. They've been talking about that forever.
 
 [01:54:39] Mark Eberhart:  
 And it's it. Shell seems to have found a way that they can make it economically viable.
@@ -1553,7 +1553,7 @@ Yeah, I can't comment. I don't know for sure. Of course, I've seen, and I've act
 Right.
 
 [02:11:16] Mark Eberhart:  
-Nothing that I have ever seen that has been tested out in a scientific setting has ever come near giving the benefits that we're talking about here of going to a hundred or eighty miles to the gallon. I'm not saying they're not out there, but the big question that always comes to my mind as soon as we start talking about carburetors having produced this, you would expect to see something along the same line with injectors because that gives you better combustion as well. And we see a modest improvement in mileage when we go to injectors, but we don't see this kind of major improvement we've been talking about. So you know, for now, I just treat it as a skeptical scientist that I have yet to see the data,
+Nothing that I have ever seen that has been tested out in a scientific setting has ever come near giving the benefits that we're talking about here of going to 100 or 80 miles to the gallon. I'm not saying they're not out there, but the big question that always comes to my mind as soon as we start talking about carburetors having produced this, you would expect to see something along the same line with injectors because that gives you better combustion as well. And we see a modest improvement in mileage when we go to injectors, but we don't see this kind of major improvement we've been talking about. So you know, for now, I just treat it as a skeptical scientist that I have yet to see the data.
 
 [02:12:01] Art Bell:  
 And you haven't seen a room at Shell Oil lined with carburetors.
@@ -1589,7 +1589,13 @@ Not necessarily. It can also be charged using solar energy or wind energy.
 Well, the batteries themselves have to be produced. In other words, everything in the process uses energy. Is there a net gain, Doctor, with electric cars that would bear examination?
 
 [02:13:14] Mark Eberhart:  
-Sure, because one of the things you can do with electric cars, and the EV1 was not particularly successful, but the new car out there, the one that's being produced in the United States now, called the Tesla, which is using lithium ion that gets 200-mile range and zero to sixty in five seconds, I believe.
+Sure, because one of the things you can do with electric cars, and the EV1 was not particularly successful, but the new car out there, the one that's being produced in the United States now, called the Tesla, which is using lithium-ion.
+
+[02:13:26] Art Bell:  
+I've heard about that.
+
+[02:13:28] Mark Eberhart:  
+It gets 250-mile range and 0 to 60 in 5 seconds, I believe.
 
 [02:13:35] Art Bell:  
 Wow!
@@ -1703,10 +1709,10 @@ I mean it, man. When I was 13 years old, I went to the Smithsonian Institution i
 No, I know. I know about the turbine cars by Chrysler. Absolutely.
 
 [02:25:20] Caller 31 (Lloyd):  
-Right there, you go. So there's a high mileage vehicle, but Ford and Chevrolet sued them because they said, "Listen, this would put us out of business." Now, right there is a high mileage vehicle. If we could combine high mileage vehicles and drill our own oil, and it seems to me that in the end term over the next two or three hundred years, if we use our own oil, well, man, gas prices could come down, and eventually we'd develop our own technology. What do you think about that?
+All right, there you go. So there's a high mileage vehicle, but Ford and Chevrolet sued them because they said, "Listen, this would put us out of business." Now, right there is a high mileage vehicle. If we could combine high mileage vehicles and drill our own oil, and it seems to me that in the interim over the next 200 or 300 years, if we use our own oil, well, man, gas prices could come down, and eventually we'd develop our own technology. What do you think about that?
 
 [02:25:43] Mark Eberhart:  
-I agree. The interesting thing about the turbine car is what was slowing the process down then was the turbine cars. What gives them the better mileages? They operate at much higher temperatures, and the temperatures at which they were operating, they couldn't find the materials, the turbine blades to operate at those high temperatures for any reliable length of time, and very expensive when they did it. That the cost was just well beyond that of what people would pay for an ordinary car. However, the advances in jet turbines now may make it possible, literally, to get those advantages. So it's something we're thinking about. Yes.
+I agree. The interesting thing about the turbine car is what was slowing the process down then was the turbine cars. What gives them the better mileage is they operate at much higher temperatures, and the temperatures at which they were operating, they couldn't find the materials, the turbine blades to operate at those high temperatures for any reliable length of time, and very expensive when they did it. That the cost was just well beyond that of what people would pay for an ordinary car. However, the advances in jet turbines now may make it possible, literally, to get those advantages. So it's something we're thinking about. Yes.
 
 [02:26:24] Art Bell:  
 Okay, Tom in Indiana, you're on the air with Professor Eberhart.
@@ -1721,7 +1727,7 @@ And so, what would you replace these cars we're addicted to with?
 The only solution, the only way out of this box, is rail. In 1940, we had an extensive rail passenger rail network. Not only was it heavy rail, but we had an inter we had interurbans. The trolley car system extended into the between the cities. There was a way to get from virtually anywhere to anywhere else by rail. Now the question is, and as U.S. News and World Reports just in their May issue detailed, we have a commuter. At 96% of all the Americans use the car to commute. Only 4% use rail. It was probably the opposite in 1940. The problem is we have to get. We're not, as I say, oil addicted. We're car addicted. We have to get people out of the cars. Now the question is the cost. How do you construct? We've dismantled the passenger rail system, and the trolley car system, and the interurban system in this country. We've dismantled it. We're third world status in terms of rail. How do we build it? That's the question. And where's the money coming from? We're the world's largest debtor nation. The only answer is social thermodynamics. To take a cue from the professor, social. We have massive human energy in this country in the form of our youth. I say, create a 1930s WPA program. The WPA was a remarkable. It built most of the infrastructure in this country that's still being used. From unemployed people, built it, and they and their future was improved. The youth have tremendous energy. It's not being tapped. It's going into all kinds of sort of degenerate. It's degenerating and not being used properly. It's not helping them at all. The kind of activities, the kind of energy that they expend doesn't really help them, and it doesn't help America.
 
 [02:29:59] Art Bell:  
-All right. Well, I listen. I think we get the idea. I don't think you're going to get Americans out of their cars. I could be wrong about that. I think that a switch to electric cars is more likely to occur than rebuilding an entire rail system, Professor.
+All right. Well, listen, I think we get the idea. I don't think you're going to get Americans out of their cars. I could be wrong about that. I think that a switch to electric cars is more likely to occur than rebuilding an entire rail system, Professor.
 
 [02:30:15] Mark Eberhart:  
 Oh, I agree partly with what he says. I agree with you also. The idea of getting-I just came back from Europe, and boy, getting around Europe is wonderful. I would make short hops. I would prefer to get on a train that goes 300 miles an hour and takes me 800 miles than getting on an airplane anymore. Going through security and the takeoffs and landings-yeah, yeah-wants it. So I can see a huge advantage here with having improving our rail system. Also, we could take a lead here and say, "Yeah, why don't we go to a personal electric car that literally hooks up to a third rail?" And that would have a huge number of advantages. It would reduce the weight of the car. You would be getting your electric from somebody else. You'd only need a very small battery. You could also then put sensors in that, which would have advantages as far as crash protection and that kind of thing. So, I think some sort of a hybrid where we're going to electric cars that somehow interface smoothly with a rail system offers some real potential here, and that's one of the methods I suggested in my book.
@@ -1769,13 +1775,13 @@ Feeding the Fire.
 Feeding the Fire, and it's been available how long?
 
 [02:34:24] Mark Eberhart:  
-It came out May eighth.
+It came out May 8th.
 
 [02:34:25] Art Bell:  
-May eighth. Oh, it's new. All right. So `Amazon.com`, that sort of place.
+May 8th. Oh, it's new. All right. So `amazon.com`, that sort of place.
 
 [02:34:29] Mark Eberhart:  
-`Amazon.com` is great, and if you like it, write a nice little review. If you don't like it, don't say anything.
+`amazon.com` is great, and if you like it, write a nice little review. If you don't like it, don't say anything.
 
 [02:34:39] Art Bell:  
 All right, it's been a pleasure having you on the program, and with the way the world's going, you can be sure you'll be on again.
