@@ -745,10 +745,10 @@ Oh, here it is. If people don't believe us after all the results we've produced,
 Well, I think he's leaving it to others to kind of follow in on his work. Although I'm, you know, I have to say, you know, their results we're looking at, you know, two or three parts out of a ten thousand kind of thing. They're statistically not very significant. I mean, I would have liked to have seen a little more solid data in that respect.
 
 [00:59:09] Art Bell:  
-Well, at 76 years of age, he deserves to go rest for a while and have fun. All right, Jennifer, hold tight. Jennifer Ouellette is my guest. Promise you, it's going to be a very interesting night from the High Desert. I'm Art Bell. Here I am. Jennifer Ouellette is my guest. She's written a book called "The Physics of the Buffyverse," and we'll get to what the Buffyverse is like, as well as a lot more. We'll be back in a moment. Once again, Jennifer Ouellette. Jennifer, welcome back.
+Well, at 76 years of age, he deserves to go rest for a while and have fun. All right, Jennifer, hold tight. Jennifer Ouellette is my guest. Promise you, it's going to be a very interesting night. From the High Desert, I'm Art Bell. Here I am. Jennifer Ouellette is my guest. She's written a book called "The Physics of the Buffyverse," and we'll get to what the Buffyverse is like, as well as a lot more. We'll be back in a moment. Once again, Jennifer Ouellette. Jennifer, welcome back.
 
 [00:59:40] Jennifer Ouellette:  
-No thanks.
+Well, thanks.
 
 [00:59:41] Art Bell:  
 All right. So telepathy, telekinesis, all of these interesting things that have been experimented with and looked at. I take it you don't really believe human beings can do them, or do you?
