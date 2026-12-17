@@ -1063,7 +1063,7 @@ Well, that's the thing. There's nothing but the absence of rumor, and you know, 
 [01:25:15] Jordan Maxwell:  
 Well, my answer to that is that I also have experience in Masonry, though I am not one. But members of my family were. I understand what you're saying. I am not in any way imputing anything bad to Freemasons as people. But I will tell you that there is something to be looked at into the the history of the Scottish and York Rite as it is connected to the Grand Lodge in England. And there's a lot of very important information I have on that. If you'd like to write me, I'll send you all of this material and be happy to send it to you.
 
-[01:25:48] Unknown Speaker 5:  
+[01:25:48] Art Bell:  
 Aha!
 
 [01:25:49] Art Bell:  
@@ -1114,7 +1114,7 @@ The comment I'd like to make: Jordan was the first person I have heard that had 
 
 And the penal judicial system in America is such a disgrace. All the people that fill the prisons in America are basically there for drugs and for all these minor offenses and so forth. And the few few percentages of hard-core criminals that can't be, you know, conditioned with therapy and released into society, if they cleared out all the people that didn't belong, basically, there'd be so much room for for people that do belong. Plus maybe white-collar crime to me, which is, you know, total total insanity. That's the first time I heard anyone else making those sort of comments. I agree with you 100%. And totally agree. Okay, you- it's funny. My my stepfather, who was a federal judge, would go around, you know, putting drug dealers in jail for 30 years, and then come home and get drunk, you know. And I'd see this and go, it just doesn't make sense to me, you know.
 
-[01:28:41] Unknown Speaker 6:  
+[01:28:41] Jordan Maxwell:  
 Oh, I know.
 
 [01:28:42] Caller 16 (Randy):  
