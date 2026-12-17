@@ -729,13 +729,13 @@ All right, let's go to the telephones and see what people have to say to you. On
 What an interview, Representative Duke. Congratulations.
 
 [01:11:20] Charles Duke:  
-Well, thank you,
+Well, thank you.
 
 [01:11:22] Caller 7:  
-Art. Thank you for having him on.
+Art, thank you for having him on.
 
 [01:11:23] Art Bell:  
-Sure. Where Where are you calling from?
+Sure. Where are you calling from?
 
 [01:11:25] Caller 7:  
 Oh, I'm sorry. I'm first time caller. I don't know the. I'm calling from Wash, Bothell, Washington, KVI.
