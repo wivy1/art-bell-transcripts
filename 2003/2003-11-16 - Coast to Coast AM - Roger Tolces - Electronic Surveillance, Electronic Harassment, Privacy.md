@@ -143,11 +143,11 @@ We're there now. Yeah, we need to. We need to just keep doing what we're doing. 
 [00:19:47] Art Bell:  
 We have the best military in the world. Period. There's no even argument about that. But there can be legitimate argument about the orders that they are given. And I don't know that Iraq was a wise war for the United States. I tend to think not. But again, I would much rather focus on the fact that we are there now, and how we change the dynamic. I don't agree with this caller that it is at all satisfactory to. We're just doing great and just keep doing what we're doing. Well, what we're doing right now is getting picked off a lot, right? Daily accounts, maybe not the numbers of Nam right now, but daily accounts of death, and it's all meaningful. So we need to change the dynamic, turn the tables somehow on the people who hide behind women, children, and buildings, and get them before they get us. That's war.
 
-[00:20:58] Ross Mitchell:  
+[00:20:58] Ross Mitchell (recording):  
 After Dark Newsletter. Subscribe now by calling toll free 1-888-727-5505.
 
-[00:22:25] Ross Mitchell:  
-In the Kingdom of Nye from west of the Rockies at 1-800-618-8255, east of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+[00:22:25] Ross Mitchell (recording):  
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255, east of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:22:59] Art Bell:  
 Ramona and myself were very very lucky. We had an opportunity to fly supersonic in the Concorde to Paris before they actually retired the Concorde, which was very recently. But don't worry. If you didn't get a chance to fly supersonic, then hang on because this announcement from Moscow-a new aircraft that you could fly in for a few bucks anyway-and go. Well, say, how does Moscow to New York in one hour sound? Russian aerospace experts say they could be just ten years away from developing an aircraft capable of doing exactly that-Moscow to New York in less than an hour, dubbed the Cosmoplane. Get this: the 250-foot-long aircraft would fly at a height of 650,000 feet and carry up to 1,200 people at speeds of up to 18,000 miles an hour. Whoo-hoo! That's escape velocity. Plans for the Cosmoplane have been unveiled by experts from the Russian Aviation Institute at the International Aviation Aeronautics 2003 exhibition in the Russian capital. Now, this thing would be big. It would be round in shape, round, round, weighing up to 800 tons. The g forces during the flight would be only similar to those experienced in an Express Lift elevator. You know, the Cosmoplane flight from Moscow to New York will take about 50 minutes to Tokyo, 53 minutes, and to Sydney, Australia, in 66 minutes. Ooh, baby, that's moving. But should you desire a seat, a plane seat here will not be cheap. Initial calculations by MAI, the organization doing this, I guess, suggest that a ticket would cost at least 10,000 English pounds. We'll be right back.
@@ -544,10 +544,10 @@ Okay.
 [00:42:07] Art Bell:  
 All right. I'll look for it. Thank you. I mean, you never know, folks. But what if? Stranger things have happened, haven't they?
 
-[00:42:22] Ross Mitchell:  
+[00:42:22] Ross Mitchell (recording):  
 To access the audio archives of Coast to Coast AM, log on to `coasttocoastam.com`.
 
-[00:43:28] Ross Mitchell:  
+[00:43:28] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255, East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:44:17] Art Bell:  
@@ -807,7 +807,7 @@ Yeah. They did. They did charge her with something, and I think they settled it 
 [01:03:29] Art Bell:  
 Interesting. We'll be right back. Microphones, cameras. You can hear and see for miles, miles and miles.
 
-[01:03:50] Ross Mitchell:  
+[01:03:50] Ross Mitchell (recording):  
 Miss part of the show? Listen online with Streamlink. Log on to `coasttocoastam.com`.
 
 [01:05:31] Ross Mitchell:  
@@ -1434,7 +1434,7 @@ Including Howard Hughes, because he used to have his phone swept there on the to
 [01:46:45] Art Bell:  
 All right, hold it right there, Roger. Roger Tolces is my guest, and he is an expert at bugs. You know both sides of that fence, really. Be honest with you. Fascinating, fascinating man who does a fascinating thing. I'm Art Bell, and this is Coast to Coast AM.
 
-[01:48:23] Ross Mitchell:  
+[01:48:23] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255, east of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:48:58] Art Bell:  
@@ -1730,7 +1730,7 @@ Yeah.
 [02:08:02] Art Bell:  
 So I guess. Yeah. Well, I can see that. I mean, bad information thought to be good is every bit as good as what the person was trying to do to you. Right. Okay. Hold on, Roger. We will open the phones in the next hour, and I know there's going to be a million questions out there, as there should be, for a guest of this caliber. We do, after all, live in a different day and age. So, 1984 was prophecy, I guess it was, wasn't it? This is Coast to Coast AM.
 
-[02:09:50] Ross Mitchell:  
+[02:09:50] Ross Mitchell (recording):  
 Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:10:25] Art Bell:  
@@ -2039,10 +2039,10 @@ Very close.
 [02:29:20] Art Bell:  
 That's really something. All right, Roger, hold tight. We'll do some more telephones and talk to you a little more about this wild business you're in. And it is a wild business, isn't it? For a wild world. Incredible stuff. And it's all right here on Coast to Coast AM, roaring through the night time like a freight train.
 
-[02:29:49] Ross Mitchell:  
+[02:29:49] Ross Mitchell (recording):  
 Miss part of the show? Listen online with Streamlink. Log on to `coasttocoastam.com`.
 
-[02:31:37] Ross Mitchell:  
+[02:31:37] Ross Mitchell (recording):  
 Call Art Bell from West of the Rockies at 1-800-618-8255, East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:32:11] Art Bell:  
