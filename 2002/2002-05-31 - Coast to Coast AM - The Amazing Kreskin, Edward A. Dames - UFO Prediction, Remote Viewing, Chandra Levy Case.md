@@ -1513,7 +1513,7 @@ They can order on the telephone, or they can go to the website via your website.
 Right, we have your link. But I mean, on the phone. On the
 
 [01:56:30] Edward A. Dames:  
-Phone, anytime live operators are at one eight hundred four four one eight five four seven.
+Phone, anytime live operators are at 1-800-441-8547.
 
 [01:56:40] Art Bell:  
 One eight hundred. Go ahead again.
@@ -1540,7 +1540,7 @@ How much information is contained on the tape? I mean, what's in there?
 There's eight hours of instruction. is It's a a very intensive workshop. It's all of the meat of the eight hour workshop on day one of our. It's a two day workshop, and day one is the basic remote viewing skills, and that will allow you to get your feet wet in remote viewing. It's very well well done.
 
 [01:57:27] Art Bell:  
-All right. So that's a good deal. All right. The eight hundred number again, folks, is eight hundred four four one eight five four seven. That's one eight hundred four four one eight five four seven. Twenty four twenty four seven. I think right.
+All right. So that's a good deal. All right. The eight hundred number again, folks, is 800-441-8547. That's 1-800-441-8547. Twenty four twenty four seven. I think right.
 
 [01:57:40] Edward A. Dames:  
 Yep, that's correct.
@@ -2057,7 +2057,7 @@ We'll take a look. Again, these are advanced student sessions, and they're perfe
 All right, I want to give you a chance to plug one more time your tapes and whatever else you would like to plug, and give out the number here. We're at the end of the program.
 
 [02:30:26] Edward A. Dames:  
-Okay, great. We have we have monthly remote viewing workshops in Los Angeles, and we have two two fine products: the Mindazzle Remote Viewing Training Kit and any award-winning produced video from our workshop day one. It's eight hours of instruction. The material, and there's a question and answer session at the end with me on some of these topics that we discussed in the Art Bell show. That tape is 49.95 with a 50 page workbook, instruction book, and that's a fraction of the cost of the workshop. And you can get it at 1 800 441 8547.
+Okay, great. We have we have monthly remote viewing workshops in Los Angeles, and we have two two fine products: the Mindazzle Remote Viewing Training Kit and any award-winning produced video from our workshop day one. It's eight hours of instruction. The material, and there's a question and answer session at the end with me on some of these topics that we discussed in the Art Bell show. That tape is 49.95 with a 50 page workbook, instruction book, and that's a fraction of the cost of the workshop. And you can get it at 1-800-441-8547.
 
 [02:31:07] Art Bell:  
 That's a 24 seven number, so they could call it right now or tomorrow or whatever, right?
@@ -2066,7 +2066,7 @@ That's a 24 seven number, so they could call it right now or tomorrow or whateve
 Correct, and there are live operators there.
 
 [02:31:14] Art Bell:  
-Okay, good. 1 800 441 8547. Always, always Ed. Boy, it's always something to have you on with me, and we'll do it again very soon. You're always a bundle of surprises. What I expect is never what I get, and that's great.
+Okay, good. 1-800-441-8547. Always, always Ed. Boy, it's always something to have you on with me, and we'll do it again very soon. You're always a bundle of surprises. What I expect is never what I get, and that's great.
 
 [02:31:30] Edward A. Dames:  
 Stay well, Art, so we can do it again.
