@@ -704,7 +704,13 @@ And here is oh no, wait, just one more item before we go to Alan Mesher, and tha
 Hi. All right. I'm not going to build an H bomb, but I'm going to buy that light. I live in L.A. You know, I'm going to need a few of those.
 
 [00:48:51] Art Bell:  
-It's going to be a hard summer in California. It is, no question about it. You've got a little hum on your phone.
+It's going to be a hard summer in California.
+
+[00:48:53] Alan Mesher:  
+It is.
+
+[00:48:53] Art Bell:  
+No question about it. You've got a little hum on your phone.
 
 [00:48:57] Alan Mesher:  
 Yeah, I can hear that too.
@@ -719,7 +725,7 @@ Yeah, let me change to another phone.
 Yeah, let's do that.
 
 [00:49:01] Alan Mesher:  
-Hold on,
+Hold on.
 
 [00:49:01] Art Bell:  
 I'm all for that. I like experiments where you get to try different stuff. I like good audio.
@@ -740,7 +746,7 @@ Well, it's actually a little better. Yes, I can barely hear it now.
 Okay, good.
 
 [00:49:16] Art Bell:  
-It is still there, but it
+It is still there, but it-
 
 [00:49:18] Alan Mesher:  
 May just be in the line too. I'm not sure.
@@ -752,13 +758,13 @@ Yeah, I know. You've got another phone number, right?
 No, that's it.
 
 [00:49:23] Art Bell:  
-That's it.
+That's it?
 
 [00:49:24] Alan Mesher:  
 Yep.
 
 [00:49:24] Art Bell:  
-That's your only phone number.
+That's your only phone number?
 
 [00:49:26] Alan Mesher:  
 Unfortunately, where I am.
@@ -770,7 +776,7 @@ What kind of American only has one phone line?
 This kind. The best kind.
 
 [00:49:33] Art Bell:  
-I've often wondered, you know, Alan, what it would be like to own your own, at least atom bomb. I mean, you don't have to go all the way to H, I suppose, but your own atom bomb. I mean, you'd have respect
+I've often wondered, you know, Alan, what it would be like to own your own, at least atom bomb. I mean, you don't have to go all the way to H, I suppose, but your own atom bomb. I mean, you'd have respect-
 
 [00:49:46] Alan Mesher:  
 From who?
@@ -785,19 +791,25 @@ Yeah, you'd have a lot of fear. I don't know if that would be respect.
 Well, they're interchangeable sometimes.
 
 [00:49:53] Alan Mesher:  
-Yeah, it's true. That's true. In the world of you know power politics, they sure are.
+Yeah, it's true. That's true. In the world of, you know, power politics, they sure are.
 
 [00:49:58] Art Bell:  
-They sure are. Why would we even be dealing with the Russians if they didn't have one? Not likely. I don't know if you've been to Russia lately, but
+They sure are. Why would we even be dealing with the Russians if they didn't have one? Not likely. I don't know if you've been to Russia lately, but-
 
 [00:50:06] Alan Mesher:  
-Not lately, are?
+Not lately, Art.
 
 [00:50:07] Art Bell:  
-It's a total disaster area. I know. You know, they would be more or less a third world nation were it not for the bomb.
+It's a total disaster area.
+
+[00:50:09] Alan Mesher:  
+I know.
+
+[00:50:10] Art Bell:  
+You know, they would be more or less a third-world nation were it not for the bomb.
 
 [00:50:15] Alan Mesher:  
-Well, they have the bomb, but internally they are a third world nation.
+Well, they have the bomb, but internally they are a third-world nation.
 
 [00:50:18] Art Bell:  
 Yeah, they are. They are. All right. Well, so you sent me a list of things that we might talk about tonight, and I'd like to skip all the way to the last thing, and ask you.
@@ -812,16 +824,16 @@ Yeah. Well,
 You're not very nice to me.
 
 [00:50:37] Art Bell:  
-I- but this is- I really like this question. What do you think is the purpose of life, man? What a question.
+I- but this is- I really like this question. What do you think is the purpose of life? Man, what a question.
 
 [00:50:43] Alan Mesher:  
-You know, it is. It is a great question, and when I do my seminars and in person in front of groups, I always ask that. That's my leadoff question because I always want to know what people are going to respond to that.
+You know, it is. It is a great question, and when I do my seminars in person in front of groups, I always ask that. That's my leadoff question because I always want to know what people are going to respond to that.
 
 [00:50:56] Art Bell:  
 Well, you put it down here last.
 
 [00:50:57] Alan Mesher:  
-Yeah, I know. One feller at one of these seminars, a younger guy who was there with a very attractive young woman raised his hand and he said, "The purpose of life is to breed." And I said, "Well, no, it's basically true." He left early.
+Yeah, I know. One feller at one of these seminars, a younger guy who was there with a very attractive young woman, raised his hand and he said, "The purpose of life is to breed." And I said, "Well, no, it's basically true." He left early.
 
 [00:51:10] Art Bell:  
 He had to go breed.
@@ -833,10 +845,10 @@ But you know, I think that the answer to that question, actually, all puns and h
 But aren't these two concepts completely at odds?
 
 [00:52:04] Alan Mesher:  
-And you know that is a very good, astute question. And the answer to that is they have been. And then the question one should ask right after that is, but why should they be?
+And you know that is a very good, astute question. And the answer to that is they have been. And then the question one should ask right after that is, "But why should they be?"
 
 [00:52:18] Art Bell:  
-Well, well, because I think because there's a general impression that to get ahead in business requires a certain level of a non-spiritual ruthlessness necessary to business and to the Western way of living and our economy and the way we do biz over here and all the rest of it. It's somewhat ruthless, so it's going to be antagonistic to a love your brother, do no wrong, do unto others, and all the rest of those sayings that I could come up with, right?
+Well, because- I think because there's a general impression that to get ahead in business requires a certain level of a non-spiritual ruthlessness necessary to business and to the Western way of living and our economy and the way we do biz over here and all the rest of it. It's somewhat ruthless, so it's going to be antagonistic to a "love your brother," "do no wrong," "do unto others," and all the rest of those sayings that I could come up with, right?
 
 [00:52:56] Alan Mesher:  
 Well, you know that's true. That model has existed, but it doesn't always have to be true. I mean, you don't have to be weak. I mean, because what you're saying about the spiritual concepts and principles is the connotation under that is one of weakness, and the connotation under the ruthlessness is one of strength.
@@ -854,22 +866,22 @@ Well, a lot of people would disagree with you.
 Well, sure, but that does not make it not true.
 
 [00:54:05] Art Bell:  
-How many examples at the top? Because that's where the kind of people we're talking about ought to be at the top. Could you give me a you know people who have followed a spiritual path to get there?
+How many examples at the top- because that's where the kind of people we're talking about ought to be, at the top- could you give me a- you know, people who have followed a spiritual path to get there?
 
 [00:54:19] Alan Mesher:  
-You know, that's a good point. And
+You know, that's a good point. And-
 
 [00:54:21] Art Bell:  
 I mean, name one politician, for example. They all leave bodies behind them.
 
 [00:54:26] Alan Mesher:  
-Oh yeah,
+Oh yeah.
 
 [00:54:27] Art Bell:  
-Corporate leaders. They all leave bodies behind them. Yeah, yeah, yeah. I don't mean as in murder and that sort of thing, but I mean.
+Corporate leaders. They all leave bodies behind them. Yeah, yeah, yeah. I don't mean as in murder and that sort of thing, but I mean-
 
 [00:54:34] Alan Mesher:  
-But I do know that a lot of people that have got to the top. I mean, the only name that comes to my mind right away because this is not a topic that I generally get into. It's not something where I have a lot of expertise or data to come back at you, whether to add to the discussion. But I do know that a fellow like Andrew Carnegie, back in the 19th century, one of the principles of which he operated and believed that would help him become more successful was to tithe. He felt that by giving a certain amount of his profits and his income and his business away, that he would get more. And that has been a principle that people have used in the church, they have used in business, and they have used to increase their success. So that's one example where people have gone against the normal grain of business. You don't give anything away because if you give away, you're going to have less to have. You're going to have less profit.
+But I do know that a lot of people that have got to the top- I mean, the only name that comes to my mind right away- because this is not a topic that I generally get into. It's not something where I have a lot of expertise or data to come back at you with or to add to the discussion. But I do know that a fellow like Andrew Carnegie, back in the 19th century, one of the principles of which he operated and believed that would help him become more successful was to tithe. He felt that by giving a certain amount of his profits and his income and his business away, that he would get more. And that has been a principle that people have used in the church, they have used in business, and they have used to increase their success. So that's one example where people have gone against the normal grain of business. You don't give anything away because if you give away, you're going to have less to have. You're going to have less profit.
 
 [00:55:28] Art Bell:  
 Yeah, but to climb toward the top of any business means many times crushing your competition.
@@ -884,19 +896,19 @@ Right?
 Yeah.
 
 [00:55:36] Art Bell:  
-And I don't see how you would get there without encountering that that fork in the road.
+And I don't see how you would get there without encountering that fork in the road.
 
 [00:55:44] Alan Mesher:  
 Well, that could be true, but yet at the same time, it's not necessarily an exclusive term or argument. I do believe that one can be a decent, good person and succeed in business.
 
 [00:55:58] Art Bell:  
-I think so. And
+I think so.
 
 [00:56:00] Alan Mesher:  
 And many of the people that do succeed are decent. Not all of them are horrible.
 
 [00:56:04] Art Bell:  
-Boy, boy, do we have a terrible phone line, Alan? Just terrible. All right. Well, I will allow there are no doubts some, but we stray a bit. The purpose of life. So the purpose of life then is to succeed while remaining what somewhat level with yourself in terms of your karma, that kind of thing.
+Boy, boy, do we have a terrible phone line, Alan? Just terrible. All right. Well, I will allow there are no doubt some, but we stray a bit. The purpose of life. So the purpose of life, then, is to succeed while remaining, what, somewhat level with yourself in terms of your karma, that kind of thing?
 
 [00:56:28] Alan Mesher:  
 Well, so karma is an interesting thing. Yes, to stay level with yourself, but karma also means that you can't talk about karma without also talking about free will. And we all have free will. I mean, the game of life is really quite an exquisite game. Let's talk about that for a minute because that could be part of the discussion here.
@@ -905,19 +917,25 @@ Well, so karma is an interesting thing. Yes, to stay level with yourself, but ka
 Sure.
 
 [00:56:48] Alan Mesher:  
-Because in the game of life, we are given free will. We can do what we want every day. We may have choices. Are we going to get up and have a good day? Right. Are we going to get up and eat good food? Are we going to get up and take a shower and look good and go out and give the day and our work the best we can give it. We all have choices to make every day, and that's wonderful to have free will. But on the other hand, there's another part of the equation that people oftentimes overlook, and that's the notion of karma, and that is the fruit of your actions. If you act good, you build up energy and momentum in your karmic bank account, and eventually good comes back to you. If you act badly, if you act ruthlessly, you know you can succeed by hurting people, by stomping them, by destroying them. Many people do that. It really is the path to the top. But you know the Buddha once said that people can do this, but eventually their evil actions will come back to them. Now he also said they may not come back to them in this lifetime. It may be other lifetimes up the road. But it is ah well, there's
+Because in the game of life, we are given free will. We can do what we want every day. We may have choices. Are we going to get up and have a good day? Right. Are we going to get up and eat good food? Are we going to get up and take a shower and look good and go out and give the day and our work the best we can give it? We all have choices to make every day, and that's wonderful to have free will. But on the other hand, there's another part of the equation that people oftentimes overlook, and that's the notion of karma, and that is the fruit of your actions. If you act good, you build up energy and momentum in your karmic bank account, and eventually good comes back to you. If you act badly, if you act ruthlessly, you know you can succeed by hurting people, by stomping them, by destroying them. Many people do that. It really is the path to the top. But you know the Buddha once said that people can do this, but eventually their evil actions will come back to them. Now he also said they may not come back to them in this lifetime. It may be other lifetimes up the road. But it is- ah, well, there's-
 
 [00:57:53] Art Bell:  
-Yeah, but there's the catch. Yeah, there's a lot of people who don't believe there are other lifetimes, nor for that matter do they believe there's really any particular hereafter. You know, up there, down there, and if that is your belief, then to achieve the goals you talked about earlier, the quickest, best path is obviously to tread on, no matter who gets in your way or whatever gets in your way. Just
+Yeah, but there's the catch. Yeah, there's a lot of people who don't believe there are other lifetimes, nor for that matter do they believe there's really any particular hereafter. You know, up there, down there.
+
+[00:58:05] Alan Mesher:  
+Absolutely true.
+
+[00:58:06] Art Bell:  
+And if that is your belief, then to achieve the goals you talked about earlier, the quickest, best path is obviously to tread on, no matter who gets in your way or whatever gets in your way. Just-
 
 [00:58:19] Alan Mesher:  
-Yes, and that is true. But you know,
+Yes, and that is true. But you know-
 
 [00:58:22] Art Bell:  
-Isn't that excuse me? Isn't that the purpose of organized religion in America to some degree to make people to keep them toeing the line, to keep people somewhat in line, believing that there will be some accounting for their actions.
+Isn't that- excuse me. Isn't that the purpose of organized religion in America to some degree, to make people- to keep them toeing the line, to keep people somewhat in line, believing that there will be some accounting for their actions?
 
 [00:58:37] Alan Mesher:  
-Absolutely, absolutely, but that does not mean that it isn't so. For instance, there people used to believe that the world was flat. People used to believe that if you set sail across the ocean, you'd fall off the world.
+Absolutely, absolutely, but that does not mean that it isn't so. For instance, there- people used to believe that the world was flat. People used to believe that if you set sail across the ocean, you'd fall off the world.
 
 [00:58:53] Art Bell:  
 Yes, right.
@@ -950,7 +968,7 @@ I'm just playing the devil's advocate here a little bit.
 Art, I want to tell you something. You do it well.
 
 [00:59:48] Art Bell:  
-I have curiosities about it, and I wonder about it, but I don't know about it, Alan. I don't know. There's, you know, some other existence, conscious existence after this one. I suspect there is strongly, but that's as far as I can go. I've really got to get my hands on before I can believe. That's a problem.
+I have curiosities about it, and I wonder about it, but I don't know about it, Alan. I don't know there's, you know, some other existence, conscious existence after this one. I suspect there is, strongly, but that's as far as I can go. I've really got to get my hands on before I can believe. That's a problem.
 
 [01:00:11] Alan Mesher:  
 You know, there have been so many people's accounts of hearing the voices of loved ones that have passed on.
@@ -959,7 +977,7 @@ You know, there have been so many people's accounts of hearing the voices of lov
 Oh, I know.
 
 [01:00:19] Alan Mesher:  
-You know, it's sort of endless stuff. There is, there's so much. There are so many of these personal anecdotes, and the only way that one can enter into those realms or even begin to think about them, we can't yet prove them scientifically. Our science is not at a point where it can go into these realms. There's no way to measure something that isn't material, so we can't measure these things. So the only way, the only doorway that we have available to us is one personal experience, or the anecdotal evidence of others.
+You know, it's sort of endless stuff. There is, there's so much. There are so many of these personal anecdotes, and the only way that one can enter into those realms or even begin to think about them, we can't yet prove them scientifically. Our science is not at a point where it can go into these realms. There's no way to measure something that isn't material, so we can't measure these things. So the only way, the only doorway that we have available to us is, one, personal experience or the anecdotal evidence of others.
 
 [01:00:55] Art Bell:  
 Yeah, but you know what? Science may soon actually give us the answer to these questions. They're getting closer all the time. The metaphysical and the scientific are beginning to get closer and closer and closer. And I often wonder, what would our world be like if we conclusively, scientifically, knew there was an afterlife? That would change a lot of things, wouldn't it?
@@ -974,10 +992,10 @@ All right. You believe the world is headed for a great big change, and that we a
 Correct.
 
 [01:01:53] Art Bell:  
-Well, you join almost all my guests in believing that we all seem to agree on that fact that something big is on the way, and that we're either seeing signs of the change around us right now, or it will suddenly occur. And oh, most people would say in the next ten or fifteen years, do you agree with that timetable?
+Well, you join almost all my guests in believing that. We all seem to agree on that fact that something big is on the way, and that we're either seeing signs of the change around us right now, or it will suddenly occur. And oh, most people would say in the next 10 or 15 years. Do you agree with that timetable?
 
 [01:02:18] Alan Mesher:  
-I think the timetable will actually. My feeling is that the timetable will be a little longer. I would say I think we'll see beginnings of emerging changes of the new order, whatever you want to call it, in the next 10 to 15. But I think it's going to be it'll happen more in the next 20 to 30.
+I think the timetable will actually- my feeling is that the timetable will be a little longer. I would say I think we'll see beginnings of emerging changes of the new order, whatever you want to call it, in the next 10 to 15. But I think it's going to be- it'll happen more in the next 20 to 30.
 
 [01:02:35] Art Bell:  
 20\. Well, that's not a big difference. Either way, it's well within the lifetimes of many of my audience. A really, really big change, and we're in the cusp right now. My guest is Alan Mesher, and from the high desert to the world out there, this is Coast to Coast AM.
@@ -986,16 +1004,16 @@ I think the timetable will actually. My feeling is that the timetable will be a 
 Alan Mesher is here. He's my guest. We've got yet another telephone plugged in. We may be in luck this time, and we may have jinxed the hum that we had on the line. We'll find out in a moment.
 
 [01:04:58] Art Bell:  
-By the way, thanks for all the new art on the front of the web page. No pun intended. The artwork that you see come up, and every time you load it, just about you get a different one, is all sent by those of you out there, very very talented people. Anybody wishing to submit artwork can do it by sending it to `webmaster@artbell.com`, but it really is cool stuff. I mean, some of these are- you are very talented people. There's no question about it. So we don't make that up. Nobody's commissioned. It's all done by those of you out there who submit the artwork. Really good stuff. Back to Alan Mesher now. Alan, let's back way up now. You say that we're in a cusp period. So let's back up even further and define. Well, I guess we know where we are now, most of us. The question is, where are we going? Where is the planet headed? What do you see ahead for us?
+By the way, thanks for all the new art on the front of the web page. No pun intended. The artwork that you see come up, and every time you load it, just about, you get a different one, is all sent by those of you out there, very, very talented people. Anybody wishing to submit artwork can do it by sending it to `webmaster@artbell.com`, but it really is cool stuff. I mean, some of these are- you are very talented people. There's no question about it. So we don't make that up. Nobody's commissioned. It's all done by those of you out there who submit the artwork. Really good stuff. Back to Alan Mesher now. Alan, let's back way up now. You say that we're in a cusp period. So let's back up even further and define- well, I guess we know where we are now, most of us. The question is, where are we going? Where is the planet headed? What do you see ahead for us?
 
 [01:05:55] Alan Mesher:  
 In the cusp period or after the cusp?
 
 [01:05:57] Art Bell:  
-No, no, no. What is this event that we're headed toward.
+No, no, no. What is this event that we're headed toward?
 
 [01:06:02] Alan Mesher:  
-Well, I don't know that it's going to be just one event. You know, it could be some forms of disasters occur during this period that will lead us to what will be the new system in the world, a new order.
+Well, I don't know that it's going to be just one event. You know, it could be some forms of disasters occur during this cusp period that will lead us to what will be the new system in the world, a new order.
 
 [01:06:16] Art Bell:  
 You're going to have to stay real close to your phone.
@@ -1010,37 +1028,31 @@ If your lips are touching the phone, you're close enough.
 I'm close enough. Can I kiss you?
 
 [01:06:23] Art Bell:  
-That's much better. Yes. All right. So, so if we're in between what we are now and what we're going to be, or what's going to happen, what are we headed toward?
-
-[01:06:33] Alan Mesher:  
-Flat out,
-
-[01:06:33] Art Bell:  
-I want to know.
+That's much better. Yes. All right. So if we're in between what we are now and what we're going to be, or what's going to happen, what are we headed toward? Flat out, I want to know.
 
 [01:06:34] Alan Mesher:  
-Well, flat out, no one absolutely knows. No one can say that. But what I can say about it is this: I think that the new system that the world will enter into, or the new order will become will be defined by certain concepts. One is inclusion. I think inclusion is critical. I think we're going to enter a time where people will learn to get along. Do remember back when we had the riots and a little after riots when the police attacked that guy Rodney King and they caught it on video camera and he was screaming, "Why can't we get along? Why can't we get along?"
+Well, flat out, no one absolutely knows. No one can say that. But what I can say about it is this: I think that the new system that the world will enter into, or the new order it will become, will be defined by certain concepts. One is inclusion. I think inclusion is critical. I think we're going to enter a time where people will learn to get along. Do you remember back when we had the riots and a little after riots when the police attacked that guy Rodney King and they caught it on video camera and he was screaming, "Why can't we get along? Why can't we get along?"
 
 [01:07:07] Art Bell:  
-I saw it ten thousand times.
+I saw it 10,000 times.
 
 [01:07:09] Alan Mesher:  
-Yeah, exactly. Everyone did. But that's sort of the question: Why can't we get along? And I think we will start getting along. There will be more inclusion. But I think what goes on before we get into what the big events will be, where we're going, I would like to touch into the cusp. But the nature of the cusp is about because I think that is really important to an understanding of where we're going.
+Yeah, exactly. Everyone did. But that's sort of the question: Why can't we get along? And I think we will start getting along. There will be more inclusion. But I think what goes on before we get into what the big events will be, where we're going, I would like to touch into the cusp, what the nature of the cusp is about, because I think that is really important to an understanding of where we're going.
 
 [01:07:28] Art Bell:  
 All right.
 
 [01:07:29] Alan Mesher:  
-Okay. So in the cusp period, we have a lot of instability, a lot of fluidity, and a lot of unexpected things occurring. And in addition to that, the energy that people are experiencing is is energy that is going downward into their lower centers, which means that there's so much instability, so much self-absorption, so much emphasis on sexuality as a form of identity, so much rudeness and crudeness in the world, and that's where all of this comes from. So all of these qualities are what one can term lump together and call lower nature qualities. And the lower nature in people is getting stimulated fiercely, and it's causing a lot of the things we're seeing in the world.
+Okay. So in the cusp period, we have a lot of instability, a lot of fluidity, and a lot of unexpected things occurring. And in addition to that, the energy that people are experiencing is energy that is going downward into their lower centers, which means that there's so much instability, so much self-absorption, so much emphasis on sexuality as a form of identity, so much rudeness and crudeness in the world, and that's where all of this comes from. So all of these qualities are what one can term- lump together and call lower nature qualities. And the lower nature in people is getting stimulated fiercely, and it's causing a lot of the things we're seeing in the world.
 
 [01:08:09] Art Bell:  
 Why? Why is it being stimulated abnormally?
 
 [01:08:13] Alan Mesher:  
-Well, let me get into that because that is where I'm going. You asked the right question at the right time, because I think what it's doing is stimulating this negative part of people, so it comes to the surface, so it can be looked at, examined, and become eventually cleared. And that's where someone like me comes in, because my work is really about clearing all that up. And I've never seen a time arc like I have in the last ten to fifteen years, and more the last five of that, where people's negative aspects are closer to the surface and ready to be discharged than they are now. Everyone is at the breaking point or the boiling point.
+Well, let me get into that because that is where I'm going. You asked the right question at the right time, because I think what it's doing is stimulating this negative part of people, so it comes to the surface, so it can be looked at, examined, and become eventually cleared. And that's where someone like me comes in, because my work is really about clearing all that up. And I've never seen a time, Art, like I have in the last 10 to 15 years, and more the last five of that, where people's negative aspects are closer to the surface and ready to be discharged than they are now. Everyone is at the breaking point or the boiling point.
 
 [01:08:52] Art Bell:  
-Yeah,
+Yeah.
 
 [01:08:52] Alan Mesher:  
 And this stuff is boiling.
@@ -1049,16 +1061,22 @@ And this stuff is boiling.
 And my question is, though, why?
 
 [01:08:56] Alan Mesher:  
-Because this is the end of what has been, and it's preparation for where we're going into what will be. How can people get along if I'm right about this notion of inclusion? If we're filled with anger, stress, and hatred and prejudice, how can we get along? And the answer to that is simply we can't. So we have to go through this period where the lower nature is stimulated, and all these horrible things are happening, and our culture seems to be going into the sink, so that all of this stuff can come up and be dealt with and cleared. It is crucial. It is crucial to the future. So all of us are here now for this opportunity to grow and move this negativity out of our systems, so that we can move forward into what will be the new. And another thought.
+Because this is the end of what has been, and it's preparation for where we're going into what will be. How can people get along, if I'm right about this notion of inclusion, if we're filled with anger, stress, and hatred and prejudice? How can we get along? And the answer to that is simply we can't. So we have to go through this period where the lower nature is stimulated, and all these horrible things are happening, and our culture seems to be going into the sink, so that all of this stuff can come up and be dealt with and cleared. It is crucial. It is crucial to the future. So all of us are here now for this opportunity to grow and move this negativity out of our systems, so that we can move forward into what will be the new. And another thought.
 
 [01:09:45] Art Bell:  
 So this is no external thing. This is just a process. Is that what you're saying?
 
 [01:09:50] Alan Mesher:  
-What do you mean external? You mean well, the big event?
+What do you mean, "external thing"? You mean, well, the big event?
 
 [01:09:52] Art Bell:  
-No, no. I mean we're just right now talking about why people are so negative. Why there are there's so much road rage out there. Why there is so much sexual predation. Why I don't know. Why society is in such a pickle right now. I'm asking you: Is this just a process that has to occur, or yes, or is there something else at work? Some. In other words, I've talked with guests who believe that we are part of the Earth and that the Earth is going through a change, right now, and with it we'll see Earth changes and other things that will occur. But you know we're part of that process, and so we're beginning to feel the anxiety of what lies directly ahead.
+No, no. I mean we're just right now talking about why people are so negative. Why there are- there's so much road rage out there. Why there is so much sexual predation. Why, I don't know, why society is in such a pickle right now. I'm asking you: Is this just a process that has to occur, or-
+
+[01:10:16] Alan Mesher:  
+Yes.
+
+[01:10:17] Art Bell:  
+Or is there something else at work? Some- in other words, I've talked with guests who believe that we are part of the Earth and that the Earth is going through a change, right now, and with it we'll see Earth changes and other things that will occur. But you know we're part of that process, and so we're beginning to feel the anxiety of what lies directly ahead.
 
 [01:10:45] Alan Mesher:  
 Well, you know I have no disagreement with that.
@@ -1067,13 +1085,13 @@ Well, you know I have no disagreement with that.
 Okay.
 
 [01:10:50] Alan Mesher:  
-I think that is all that is true. But I also think that that is a result of the fact that there are higher frequency energies pouring down on this Earth, greater light that's pouring down and causing great stress in sort of the Earth of our systems, the lower centers of our systems, our own internal Earth, and it's affecting the Earth as well. I mean everything is moving towards this amazing peak, and will there be earth changes? Will there be earthquakes? Will there be mass destruction? Will millions and billions of people die? These are all questions that are legitimate, and the fact is, no one knows the exact answer. It could go in many different ways. But if enough of us do enough work to help ourselves and clear this debris, then we reduce significantly the amount of pressure that is being placed on our planet, and we become agents to help us move forward, than being victims that will get caught in the crunch of what may be coming down. And I'll also say this: all right, the clearer that we can be internally, the easier it's going to be able. We're going to be able to pick up on our internal radios. What's going to be happening, and we'll be warned, and we will move in ways that will save us from where we shouldn't be to where we could be and where we will be safe. So that's going on too. I mean, I just think that the world is in a great, great clearing process, and clearing processes are inherently unstable, and they are inherently unpredictable and chaotic. Fluid, chaotic. That is the word. They are very chaotic, and that is how I would define the cusp period as one of chaos.
+I think that is- all that is true. But I also think that that is a result of the fact that there are higher frequency energies pouring down on this Earth, greater light that's pouring down and causing great stress in sort of the Earth of our systems, the lower centers of our systems, our own internal Earth, and it's affecting the Earth as well. I mean everything is moving towards this amazing peak, and will there be earth changes? Will there be earthquakes? Will there be mass destruction? Will millions and billions of people die? These are all questions that are legitimate, and the fact is, no one knows the exact answer. It could go in many different ways. But if enough of us do enough work to help ourselves and clear this debris, then we reduce significantly the amount of pressure that is being placed on our planet, and we become agents to help us move forward, than being victims that will get caught in the crunch of what may be coming down. And I'll also say this: all right, the clearer that we can be internally, the easier it's going to be able- we're going to be able to pick up on our internal radios what's going to be happening, and we'll be warned, and we will move in ways that will save us from where we shouldn't be to where we could be and where we will be safe. So that's going on too. I mean, I just think that the world is in a great, great clearing process, and clearing processes are inherently unstable, and they are inherently unpredictable and chaotic. Fluid, chaotic. That is the word. They are very chaotic, and that is how I would define the cusp period as one of chaos.
 
 [01:12:32] Art Bell:  
 Okay. So, how long do you imagine us to be in this cusp chaotic period?
 
 [01:12:42] Alan Mesher:  
-I would say at least another twenty years.
+I would say at least another 20 years.
 
 [01:12:44] Art Bell:  
 That's a long time.
@@ -1082,7 +1100,7 @@ That's a long time.
 Yeah, yeah, yeah. It's going to get worse before it gets better. I have no doubt about that.
 
 [01:12:52] Art Bell:  
-I'm a little bit conflicted about how to advise people to live through the cusp period. In other words, they live in a world where there's greed, fear, materialism, sex, control, selfishness, all the things you talked about in here, and they've got to live in that world and they've got to manage to prosper in that world, which brings us back to the conversation we are having earlier. I just don't know how they do both at the same time. Twenty years, that's a long time.
+I'm a little bit conflicted about how to advise people to live through the cusp period. In other words, they live in a world where there's greed, fear, materialism, sex, control, selfishness, all the things you talked about in here, and they've got to live in that world and they've got to manage to prosper in that world, which brings us back to the conversation we are having earlier. I just don't know how they do both at the same time. 20 years, that's a long time.
 
 [01:13:22] Alan Mesher:  
 It's a long time, you know. But let's think about it this way too. Let's think about in the United States, we've had it very good for a long period of time. Oh, very good. Relatively speaking, we've had it the best of any place in the world.
@@ -1115,34 +1133,46 @@ I think we should call it an Art bomb.
 Imagine the extension of road rage.
 
 [01:14:22] Alan Mesher:  
-Yeah, the extension of road rage. It's pretty.
+Yeah, the extension of road rage. It's pretty easy.
 
 [01:14:24] Art Bell:  
 Somebody flips you off, and you just hold your switch up, you know, with your thumb on it.
 
 [01:14:29] Alan Mesher:  
-Blow them away. Yeah, yeah, but you know,
+Blow them away.
+
+[01:14:31] Art Bell:  
+Yeah, yeah.
+
+[01:14:32] Alan Mesher:  
+But, you know-
 
 [01:14:33] Art Bell:  
-I mean, how do you? Let's get really down to the nitty gritty. I live out here where I don't have to thank God contend with traffic, but I've driven in Los Angeles, and you know, so I know road rage, and I, I've had it myself. I mean, we all have. You're locked up in traffic. People around you are doing incredibly stupid things, and it makes you angry. Now, explain to me how, in this situation, in this physical situation, you get yourself so centered that you go, "Ah, stupid guy, poor soul. I wish him well." You know that kind of an attitude, that good spiritual attitude that one should have. When really, what you want to have is a machine gun to be able to blow him out of the way.
+I mean, how do you- let's get really down to the nitty-gritty. I live out here where I don't have to, thank God, contend with traffic, but I've driven in Los Angeles, and you know, so I know road rage, and I've had it myself. I mean, we all have. You're locked up in traffic. People around you are doing incredibly stupid things, and it makes you angry. Now, explain to me how, in this situation, in this physical situation, you get yourself so centered that you go, "Ah, stupid guy, poor soul. I wish him well." You know that kind of an attitude, that good spiritual attitude that one should have. When really, what you want to have is a machine gun to be able to blow him out of the way.
 
 [01:15:18] Alan Mesher:  
-Well, you know that's not the attitude I have. I mean, I don't have poor soul, nice guy. You know, I don't have that attitude.
+Well, you know that's not the attitude I have. I mean, I don't have "poor soul, nice guy." You know, I don't have that attitude.
 
 [01:15:25] Art Bell:  
-Bless him and his family. May bless him and his family. May he prosper and do well in the world. For he driveth not well.
+Bless him and his family. Bless him and his family. May he prosper and do well in the world. For he driveth not well.
 
 [01:15:34] Alan Mesher:  
-Yeah, well, that's cool, but I don't do that. No, no, and I don't. I don't use machine guns either. I just say, "Well, there's another idiot." I'm just not going to react. I'm just going to take a deep breath and relax. I'm not going to allow myself to get bent out of shape.
+Yeah, well, that's cool, but I don't do that.
+
+[01:15:36] Art Bell:  
+No?
+
+[01:15:36] Alan Mesher:  
+No, and I don't. I don't use machine guns either. I just say, "Well, there's another idiot." I'm just not going to react. I'm just going to take a deep breath and relax. I'm not going to allow myself to get bent out of shape.
 
 [01:15:47] Art Bell:  
 Well, I wish I could do that. I mean, I'm type A plus.
 
 [01:15:51] Alan Mesher:  
-Well, I might be type A minus plus. I mean, I'm probably just a notch down from you, aren't? But I tell you, see,
+Well, I might be type A minus plus. I mean, I'm probably just a notch down from you, Art. But I tell you-
 
 [01:15:57] Art Bell:  
-If I had the machine gun, there's no telling.
+See, if I had the machine gun, there's no telling.
 
 [01:15:59] Alan Mesher:  
 Well, I'm glad you're in the desert.
@@ -1157,7 +1187,7 @@ There's a reason for everything. I'm in L.A. and I drive in this traffic all the
 It's hideous. Yes.
 
 [01:16:09] Alan Mesher:  
-It's hideous. And the worst thing for me is not so much the craziness out there, locked up in traffic, wasting time, but it's very enervating. It takes your energy away. You know, so I have to come home and get quiet and meditate a little bit, or whatever it is I can do, or maybe go to the gym or ride my bike or whatever, just to get a flow back, just build the energy back because I find that being out in the masses and the crowds can be very energy enervating. It takes your energy down. Yeah, you know. But I think one of the most important things one can do, you know, and I want to drop the word. I want to sort of step out of the box where we've been, sort of conflicting spirituality and materialism. Just to step out of that box for a minute and say this: one of the most important things anyone can do in any realm of experience and in any realm of life is to have strong, effective boundaries. Where you say, "I'm not going to put up with this," or "No, I'm not going to allow myself to be manipulated," or "No, I'm not going to react to you," or "No, you're not going to get me. I'm not going to let you make me feel bad." You know, all of these things are very, very important, and they are very affirming of oneself. So, you know, if I'm in a situation where there's a lot of road rage, I'm just going to say to myself, and people are doing crazy things, you know, or they challenge ability to stay on the road. I'm going to say, I'm not going to react. I'm not going to let it get me. And the more I practice that, the easier it becomes to follow it. And you really have to be able to do that in L.A. So living here is a real test of how centered you can keep yourself without reacting and flipping out.
+It's hideous. And the worst thing for me is not so much the craziness out there, locked up in traffic, wasting time, but it's very enervating. It takes your energy away. You know, so I have to come home and get quiet and meditate a little bit, or whatever it is I can do, or maybe go to the gym or ride my bike or whatever, just to get a flow back, just to build the energy back because I find that being out in the masses and the crowds can be very energy enervating. It takes your energy down. Yeah, you know. But I think one of the most important things one can do, you know, and I want to drop the word. I want to sort of step out of the box where we've been, sort of conflicting spirituality and materialism. Just to step out of that box for a minute and say this: one of the most important things anyone can do in any realm of experience and in any realm of life is to have strong, effective boundaries. Where you say, "I'm not going to put up with this," or "No, I'm not going to allow myself to be manipulated," or "No, I'm not going to react to you," or "No, you're not going to get me. I'm not going to let you make me feel bad." You know, all of these things are very, very important, and they are very affirming of oneself. So, you know, if I'm in a situation where there's a lot of road rage, I'm just going to say to myself, and people are doing crazy things, you know, or they've challenged my ability to stay on the road- I'm going to say, "I'm not going to react. I'm not going to let it get me." And the more I practice that, the easier it becomes to follow it. And you really have to be able to do that in L.A. So living here is a real test of how centered you can keep yourself without reacting and flipping out.
 
 [01:17:54] Art Bell:  
 Yes.
@@ -1166,37 +1196,37 @@ Yes.
 You know.
 
 [01:17:56] Art Bell:  
-Oh, I do know. Yes, I- nuts down there. I can't.
+Oh, I do know. Yes, it's nuts down there. I can't-
 
 [01:17:59] Alan Mesher:  
-It's nice.
+It's very nuts.
 
 [01:18:00] Art Bell:  
-I can't do it. It's life sucking, as you said.
+I can't do it. It's life-sucking, as you said.
 
 [01:18:02] Alan Mesher:  
-It's very life sucking, and I'll say this: I've gone out of L.A. on occasion, and I was with a friend in Santa Barbara, and we were driving back, and we're both rather sensitive creatures. And as you got closer to L.A., you could really feel the energy changing.
+It's very life-sucking, and I'll say this: I've gone out of L.A. on occasion, and I was with a friend in Santa Barbara, and we were driving back, and we were both rather sensitive creatures. And as you got closer to L.A., you could really feel the energy changing.
 
 [01:18:17] Art Bell:  
 Yes.
 
 [01:18:17] Alan Mesher:  
-And it felt as we came into L.A. that we're entering into a black hole.
+And it felt as we came into L.A. that we were entering into a black hole.
 
 [01:18:21] Art Bell:  
 Oh, you're so right.
 
 [01:18:22] Alan Mesher:  
-You know, and it felt like, "God, it's so hard to breathe here. Why are we living here?" So yeah, L.A. L.A. I think is the toughest town in America in which to live. I really.
+You know, and it felt like, "God, it's so hard to breathe here. Why are we living here?" So yeah, L.A., I think, is the toughest town in America in which to live. I really-
 
 [01:18:32] Art Bell:  
-Las Vegas is not a lot different. It's just over the hill from me, and it's overpopulated and has dirty air and blah blah blah.
+Las Vegas is not a lot different. It's just over the hill from me, and it's overpopulated and has dirty air and blah, blah, blah.
 
 [01:18:39] Alan Mesher:  
 Right.
 
 [01:18:39] Art Bell:  
-So anyway, that's modern America, not just Las Vegas and L.A., but a lot of America. It's the same all over. People are pretty much the same all over. At any rate, you say we can use the cusp slash chaos period, to serve us rather than destroy us.
+So anyway, that's modern America, not just Las Vegas and L.A., but a lot of America. It's the same all over. People are pretty much the same all over. At any rate, you say we can use the cusp/chaos period to serve us rather than destroy us.
 
 [01:18:58] Alan Mesher:  
 Right. That's very correct. You want me to comment on that?
@@ -1208,22 +1238,22 @@ Yeah, absolutely. I do. Sure. Well, how does it serve us?
 It serves us very well because, as I said earlier, with all this energy pouring into the lower nature and all of these negative tendencies in people getting activated and people getting stressed out and reacting in ways they normally wouldn't, what it also means is that all of their hidden emotional, energetic blocks, they're coming to the surface. They're sort of becoming mobilized, and when this material becomes mobilized, if they're open and willing to get healing, then it's easy to move that material out of their system. Let me just give you an example of something that affects an awful lot of people in this vein. I was working today with a client of mine, a wonderful woman in another part of the country, and we've been working for a while, several sessions. And when she was a kid growing up, she had a mom who was critical of her, who never really gave her much support or acknowledgement or approval or just love. I mean, she grew up without that. And as a child, she believed that the reason she didn't get that approval and that love and that acceptance, which every human being craves, was because there was something wrong with her. If a mother couldn't love her easily, there must be something wrong with her. So all her life, she has striven in vain to get love, approval, and acceptance that always is sort of over the horizon.
 
 [01:20:30] Art Bell:  
-Right,
+Right.
 
 [01:20:30] Alan Mesher:  
-And it's something that she can never reach out and quite step into and claim. And the reason she can't is because she believes she does not deserve it. Now that is a definition, really, of shame, of toxic shame. She was shame. She believes that there's some part of her that is bad that can never be reformed, that can never be fixed. And I call this the silent agony syndrome, and it really affects millions and millions of people in our country, all over the world.
+And it's something that she can never reach out and quite step into and claim. And the reason she can't is because she believes she does not deserve it. Now that is a definition, really, of shame, of toxic shame. She was shamed. She believes that there's some part of her that is bad that can never be reformed, that can never be fixed. And I call this the silent agony syndrome, and it really affects millions and millions of people in our country, all over the world.
 
 [01:21:01] Art Bell:  
 So then, what kind of behavior does that result in?
 
 [01:21:04] Alan Mesher:  
-Well, in her case, it just results in her being very repressed, trying to be nice, and trying to get people to like her and love her, but never really succeeding in doing so because she is unable to feel love in herself for herself. So these parts of her lower nature, this repressed stuff, this pain of not being able to get love, that's the way it's being expressed in her life. But I also say this, Art: you know, this is someone that has a broken heart, and I really believe, after working for 25 years doing this work on thousands of folks, that this is the planet of the broken-hearted. Which was the creature in the Wizard of Oz that was in search of the heart?
+Well, in her case, it just results in her being very repressed, trying to be nice, and trying to get people to like her and love her, but never really succeeding in doing so because she is unable to feel love in herself for herself. So these parts of her lower nature, this repressed stuff, this pain of not being able to get love, that's the way it's being expressed in her life. But I also say this, Art: you know, this is someone that has a broken heart, and I really believe, after working for 25 years doing this work on thousands of folks, that this is the planet of the broken-hearted. Which was the creature in The Wizard of Oz that was in search of the heart?
 
 [01:21:43] Art Bell:  
 God, that's a song title. "The Planet of the Brokenhearted."
 
 [01:21:46] Alan Mesher:  
-The Planet of the Brokenhearted. I think it was a Tin Man, and we're like we're all Tin Men, where everyone's here for an oil change, you know, and fill up the gas tank. We're all here to get that. So part of this thing that I see going on with people and all of this negative material coming up.
+The Planet of the Brokenhearted. I think it was a Tin Man, and we're like- we're all Tin Men, where everyone's here for an oil change, you know, and fill up the gas tank. We're all here to get that. So part of this thing that I see going on with people and all of this negative material coming up.
 
 [01:22:02] Art Bell:  
 Yes.
@@ -1235,19 +1265,19 @@ All of this hurt and all of this anger and all of this rage.
 Yes.
 
 [01:22:05] Alan Mesher:  
-Underneath all of that, in virtually every case, there is a broken heart, and when we go deep enough, it always comes up. And I always love it when we get there because people they just they feel pain in their heart, they feel grief, they feel agony, and they explode. But it's not rage coming out; it's grief coming out. That's the underside of it. Underside of the anger, the underside of anger and grief, and excuse me, the other side of anger and rage is grief.
+Underneath all of that, in virtually every case, there is a broken heart, and when we go deep enough, it always comes up. And I always love it when we get there because people, they just- they feel pain in their heart, they feel grief, they feel agony, and they explode. But it's not rage coming out; it's grief coming out. That's the underside of it. Underside of the anger, the underside of anger and grief, and- excuse me- the other side of anger and rage is grief.
 
 [01:22:31] Art Bell:  
 You believe in reincarnation, don't you?
 
 [01:22:33] Alan Mesher:  
-Well, you know, I do, and I guess I would have to say personally that I have a predilection that way. But just in terms of my working with people, the events that have come up out of them, the experiences that they have had as we have worked on, lead me to believe that yes, it's very true. Would you like me to give you some examples of why I believe it's true?
+Well, you know, I do, and I guess I would have to say personally that I have a predilection that way. But just in terms of my working with people, the events that have come up out of them, the experiences that they have had as we have worked on, lead me to believe that, yes, it's very true. Would you like me to give you some examples of why I believe it's true?
 
 [01:22:53] Art Bell:  
 Sure.
 
 [01:22:54] Alan Mesher:  
-I'll give you the story of a client of mine from some years ago. She came to me with the onset of cervical cancer. She was really freaked out. She said, "I know you can heal me." And I said, "I can guarantee nothing. I will do the best I can to help you, and that is all I can do." And she said, "Let's do it. It's good enough for me." So I put my hands on her, and I put one hand on the base of her spine and the other over the pelvic region, and I could feel my hands getting really, really hot. And I could, you know, I have a certain kind of sight; I can see energies and I can see these things that reality. And I could see all this fire all around her pelvis, and I said, "Ooh, this is really good." But you know what? She got really cold. She turned grayish blue. Her eyes closed, and her head kept shifting back and forth from side to side, and it got faster and faster. And finally, she broke wide open as she started screaming, "I can't see! I can't see! I can't see!" And I said, "Now take a breath. Just take a breath. Relax, and let your mind come right down to the pelvic region where we're working, and tell me what you're feeling and seeing in there." And before you knew it, she found herself back in this experience, and she found herself back in Nazi Germany, and she was married to a, as she saw it, a German general, and the man was off killing people, killing Jews, and she was spending the war using her station as a wife of a Nazi general, to take Jews into a house and get them out of the country. She saved lives, he killed them. The war is over, the general comes home. He tells his wife how much he's hated, what he's had to do, how he's, how much guilty he is for killing all the people he's had to kill and all the Jews, and she says to herself, I feel so guilty for my secret for doing behind his back what I have done. I'm going to tell him the truth.
+I'll give you the story of a client of mine from some years ago. She came to me with the onset of cervical cancer. She was really freaked out. She said, "I know you can heal me." And I said, "I can guarantee nothing. I will do the best I can to help you, and that is all I can do." And she said, "Let's do it. It's good enough for me." So I put my hands on her, and I put one hand on the base of her spine and the other over the pelvic region, and I could feel my hands getting really, really hot. And I could, you know, I have a certain kind of sight; I can see energies and I can see these things that reality. And I could see all this fire all around her pelvis, and I said, "Ooh, this is really good." But you know what? She got really cold. She turned grayish blue. Her eyes closed, and her head kept shifting back and forth from side to side, and it got faster and faster. And finally, she broke wide open as she started screaming, "I can't see! I can't see! I can't see!" And I said, "Now take a breath. Just take a breath. Relax, and let your mind come right down to the pelvic region where we're working, and tell me what you're feeling and seeing in there." And before you knew it, she found herself back in this experience, and she found herself back in Nazi Germany, and she was married to a, as she saw it, a German general, and the man was off killing people, killing Jews, and she was spending the war using her station as a wife of a Nazi general, to take Jews into her house and get them out of the country. She saved lives, he killed them. The war is over, the general comes home. He tells his wife how much he's hated what he's had to do, how he's- how much guilt he has for killing all the people he's had to kill and all the Jews, and she says to herself, "I feel so guilty for my secret for doing behind his back what I have done. I'm going to tell him the truth."
 
 [01:24:40] Art Bell:  
 Oh, probably a bad move.
@@ -1256,13 +1286,13 @@ Oh, probably a bad move.
 Bad, bad move.
 
 [01:24:44] Art Bell:  
-I knew it. All right, hold on, Alan. We're at the break point here, the top of the hour. They've always said to me, don't tell bad news.
+I knew it. All right, hold on, Alan. We're at the break point here, the top of the hour. They've always said to me, "Don't tell." Bad move.
 
 [01:26:59] Art Bell:  
-There are very few movies that affected me more profoundly than The Green Mile. How many of you saw The Green Mile? How many of you have seen it? Yet, absolutely an incredible movie. It involved healing. Alan Mesher can heal. Little surprise about him, you didn't know. And that's where we were, and that's where we're going right after the break.
+There are very few movies that affected me more profoundly than The Green Mile. How many of you saw The Green Mile? How many of you have seen it yet? Absolutely an incredible movie. It involved healing. Alan Mesher can heal. Little surprise about him, you didn't know. And that's where we were, and that's where we're going right after the break.
 
 [01:27:46] Art Bell:  
-Again, back to Alan Mesher. We'll spend the next hour with him, then do some open lines. Every week, I try to get some open lines in. Alan, you can heal, and I just told the audience, and it's the truth. I saw The Green Mile, and cried. That movie just flat blew me away. And you can heal, can't you?
+Again, back to Alan Mesher. We'll spend the next hour with him, then do some open lines. Every week, I try to get some open lines in. Alan, you can heal, and I just told the audience, and it's the truth. I saw The Green Mile and cried. That movie just flat blew me away. And you can heal, can't you?
 
 [01:28:11] Alan Mesher:  
 Yes.
@@ -1271,13 +1301,13 @@ Yes.
 You were describing that a moment ago. Yeah. How does one come to the conclusion that one can heal?
 
 [01:28:22] Alan Mesher:  
-Well, a lot of people feel they can. You know, it's interesting, Art, because I've been with you before and with Mike when he was on, and we get a lot of calls from people who said, who always say, "I feel like I'm a healer, but I just don't know how do I go about doing it."
+Well, a lot of people feel they can. You know, it's interesting, Art, because I've been with you before and with Mike when he was on, and we get a lot of calls from people who said- who always say, "I feel like I'm a healer, but I just don't know- how do I go about doing it?"
 
 [01:28:35] Art Bell:  
-So, question.
+That's a good question.
 
 [01:28:36] Alan Mesher:  
-Yeah, it's a real good question. So, I developed a training program, and what's been interesting is the training program is very experiential. In other words, people start. We dive right into it right away. We set up these tables in a room, massage tables, and we work four people to a table, and each person gets to be on that table for about an hour every day. We work the trainings go three days, and then for the rest of the time, they're working on the other people in their group. So they're always in the power. Now it's very interesting. I have fought my way into a higher measure of light over the last 25 years, and I'm very comfortable with a degree of light and power that will come through me when I work with people. I know what it can do, and what's also very amazing to me is that when these people come to learn how to do this, that power is in the room. I mean, it's enormous; it's palpable.
+Yeah, it's a real good question. So, I developed a training program, and what's been interesting is the training program is very experiential. In other words, people start- we dive right into it right away. We set up these tables in a room, massage tables, and we work four people to a table, and each person gets to be on that table for about an hour every day. We work- the trainings go three days, and then for the rest of the time, they're working on the other people in their group. So they're always in the power. Now it's very interesting. I have fought my way into a higher measure of light over the last 25 years, and I'm very comfortable with a degree of light and power that will come through me when I work with people. I know what it can do, and what's also very amazing to me is that when these people come to learn how to do this, that power is in the room. I mean, it's enormous; it's palpable.
 
 [01:29:24] Art Bell:  
 All right, is this something everybody can do with practice, or is this something imbued in a special few?
@@ -1301,7 +1331,7 @@ Probably.
 Okay, so that isn't the way it really is.
 
 [01:30:40] Alan Mesher:  
-No, no. The people that come to me that come to these workshops, for instance, we've had doctors, veterinarians, chiropractors, dentists, secretaries, people from all walks of life that feel this calling. It's very interesting, and I think as we go more and more into the period, Art, we're more we're coming more into chaos and more into crises, and people are more stressed. There's more of this call. People, there's like almost like a universal call goes out, and all these people are responding to it. They want to learn how to do it. So you know, in this training that I'm speaking of, that we did in L.A. last summer, a filmmaker friend of mine came down and recorded the whole thing. And so it was very interesting to go back and watch part of it because you can feel the energy of that workshop is recorded on that tape, and you can actually feel that energy coming at you while you're viewing the tape. So what happens to these people is that what I worked for 25 years to attain, they're experiencing that weekend, and their whole system is becoming attuned to it. So now they're becoming cleaner because they've released some of the blockages in their body.
+No, no. The people that come to me that come to these workshops, for instance, we've had doctors, veterinarians, chiropractors, dentists, secretaries, people from all walks of life that feel this calling. It's very interesting, and I think as we go more and more into the cusp period, Art, we're more- we're coming more into chaos and more into crises, and people are more stressed. There's more of this call. People, there's like- almost like a universal call goes out, and all these people are responding to it. They want to learn how to do it. So you know, in this training that I'm speaking of, that we did in L.A. last summer, a filmmaker friend of mine came down and recorded the whole thing. And so it was very interesting to go back and watch part of it because you can feel the energy of that workshop is recorded on that tape, and you can actually feel that energy coming at you while you're viewing the tape. So what happens to these people is that what I worked for 25 years to attain, they're experiencing that weekend, and their whole system is becoming attuned to it. So now they're becoming cleaner because they've released some of the blockages in their body.
 
 [01:31:43] Art Bell:  
 Alan, can you prove you've healed? And by that I mean, for example, you talked about a lady with cervical cancer.
@@ -1325,40 +1355,40 @@ Yes.
 You did what you do. Right. Your hands got hot. She couldn't see.
 
 [01:32:06] Alan Mesher:  
-Well, let me just- it's a great story. Let me finish it. Yeah. Because in this particular case, there was documented conclusion. You know, there was documented.
+Well, let me just- it's a great story. Let me finish it. Yeah. Because in this particular case, there was documented conclusion. You know, there was documented conclusion.
 
 [01:32:14] Art Bell:  
-What I want to hear.
+That's what I want to hear.
 
 [01:32:15] Alan Mesher:  
-Okay, so anyway, she's on the table and her head's going back and forth, and she's screaming, "I can't see." And then what she experiences, excuse me, is that this man who was her husband attacked her. He beat her. He raped her. He ripped out her eyes, and he left her to die. And so that's how that life ended. But at the meantime, as she's going through this, she now is starting to scream in German. And what she's saying, because I don't know German, and when she's in her normal self, she doesn't know German either.
+Okay, so anyway, she's on the table and her head's going back and forth, and she's screaming, "I can't see." And then what she experiences, excuse me, is that this man who was her husband attacked her. He beat her. He raped her. He ripped out her eyes, and he left her to die. And so that's how that life ended. But at the meantime, as she's going through this, she now is starting to scream in German. And I don't know what she's saying, because I don't know German, and when she's in her normal self, she doesn't know German either.
 
 [01:32:45] Art Bell:  
 Right.
 
 [01:32:46] Alan Mesher:  
-And she's screaming, "Helmut this and Helmut that." That must have been his name. And she's going on and on in German. And then all of a sudden it ends. And all of a sudden the energy shifts, and instead of being this fiery energy going into her, it becomes this beautiful pastel golden energy, and she gets incredibly peaceful, just so peaceful. And after it's over, she told me that she was felt herself floating above her body in this brilliant golden light. She had never felt that peaceful and complete ever before, and she never wanted it to end. And I said, "Well, time's up. It's over. You know, and you got what you needed. Now go see your doctor and get this checked out."
+And she's screaming, "Helmut this and Helmut that." That must have been his name. And she's going on and on in German. And then all of a sudden it ends. And all of a sudden the energy shifts, and instead of being this fiery energy going into her, it becomes this beautiful pastel golden energy, and she gets incredibly peaceful, just so peaceful. And after it's over, she told me that she felt herself floating above her body in this brilliant golden light. She had never felt that peaceful and complete ever before, and she never wanted it to end. And I said, "Well, time's up. It's over. You know, and you got what you needed. Now go see your doctor and get this checked out."
 
 [01:33:22] Art Bell:  
 Yes.
 
 [01:33:23] Alan Mesher:  
-It took her a while to get back in to see the doctor, but she did, and he ran some tests. And lo and behold, the cervical cancer was no longer present in her body. That was in the mid-'80s. I saw her at a wedding actually, just last year. She's perfectly fine now.
+It took her a while to get back in to see the doctor, but she did, and he ran some tests. And lo and behold, the cervical cancer was no longer present in her body. That was in the mid-'80s. I saw her at a wedding actually, just last year. She's perfectly fine.
 
 [01:33:38] Art Bell:  
-Who really did that? Did Alan Mesher do that? Was Alan Mesher the conduit for that, or was did that lady you told me now when that lady came to you she said, I know you can heal me.
+Now, who really did that? Did Alan Mesher do that? Was Alan Mesher the conduit for that, or was- did that lady- you told me now, when that lady came to you, she said, "I know you can heal me."
 
 [01:33:51] Alan Mesher:  
-Right,
+Right.
 
 [01:33:51] Art Bell:  
-Right, right. So, we have to talk about the possibility placebo effect. I mean, here was a lady who believed with everything in her that you could heal her, and I'm not saying you didn't. But what I'm asking is, what about those who would say, look, the brain is really powerful, and if she believed you healed her, then her brain went to work, and by God, she got healed.
+Right, right. So, we have to talk about the possibility of placebo effect. I mean, here was a lady who believed with everything in her that you could heal her, and I'm not saying you didn't. But what I'm asking is, what about those who would say, "Look, the brain is really powerful, and if she believed you healed her, then her brain went to work, and by God, she got healed"?
 
 [01:34:16] Alan Mesher:  
 Well, golly, that's great. I wish all my clients could do that. I would love that. But I would say to that, Art, I don't care. I don't care how it happened, as long as she was healed. And you know, I can't do that alone. The power- it's- I'm the conduit of that power. The power is not me; it exists inside me. It comes inside me, but it also exists outside of me.
 
 [01:34:39] Art Bell:  
-Then let me ask you this: How important is it to the final result, percentage-wise, with regard to those that you have healed, that the person believe you can heal them? How many come to you saying, "I don't believe in this kind of crap," but you know, hey, this is cancer.
+Then let me ask you this: How important is it to the final result, percentage-wise, with regard to those that you have healed, that the person believe you can heal them? How many have come to you saying, "I don't believe in this kind of crap, but, you know, hey, this is cancer"?
 
 [01:34:57] Alan Mesher:  
 Oh, that's a great story. Let me- that's a great question. Let me answer that with a story. May I do that?
@@ -1373,7 +1403,7 @@ Okay. This girl that I had seen for a while as a client, a woman, sent her boyfr
 Okay.
 
 [01:35:18] Alan Mesher:  
-Okay. I said, fine. Let's do it, and let's see what happens. So he got on the table, and we started putting the energy through him. And all of a sudden, he looked up at the ceiling. His eyes flooded, and they opened wide like, and then they closed again. And all of a sudden, he started shaking, just shaking like crazy. His whole complexion turned gray. He started getting freezing cold. You know, this is in Austin, Texas, where I used to live. It's the middle of summer. I mean, you shouldn't be cold then. We put some blankets over him. It didn't matter. He was ice cold. And then at a certain point, about a half an hour later in the session, he just broke into tears, broke down completely, and just sobbed and sobbed for the rest of the session. When it was over, he was just still ice cold. We wrapped him up, and I just let him sit there for about forty minutes until he could get his bearings and leave. And then, in those last few minutes, I said, "Stephen, tell me, what did you experience when you were on the table? Tell me what you were seeing."
+Okay. I said, "Fine. Let's do it, and let's see what happens." So he got on the table, and we started putting the energy through him. And all of a sudden, he looked up at the ceiling. His eyes flooded, and they opened wide like- and then they closed again. And all of a sudden, he started shaking, just shaking like crazy. His whole complexion turned gray. He started getting freezing cold. You know, this is in Austin, Texas, where I used to live. It's the middle of summer. I mean, you shouldn't be cold then. We put some blankets over him. It didn't matter. He was ice cold. And then at a certain point, about a half an hour later in the session, he just broke into tears, broke down completely, and just sobbed and sobbed for the rest of the session. When it was over, he was just still ice cold. We wrapped him up, and I just let him sit there for about 40 minutes until he could get his bearings and leave. And then, in those last few minutes, I said, "Stephen, tell me, what did you experience when you were on the table? Tell me what you were seeing."
 
 [01:36:13] Art Bell:  
 Right.
@@ -1382,10 +1412,10 @@ Right.
 He said, "Well, when I was looking up at the ceiling, I saw this white cross. I've never seen anything like that. And then the next thing I knew, I found myself back in ancient Egypt, and I was a slave. And there were long lines of people pulling stones across the desert, and there were overseers along the lines whipping people who they thought were not performing as they should."
 
 [01:36:35] Art Bell:  
-Now I know I've seen that movies.
+Now I know I've seen that in movies.
 
 [01:36:36] Alan Mesher:  
-Yeah, there you go. And he said the woman in front of me got pulled out, and she got whipped to death right in front of me, and I couldn't show any emotion. Otherwise, it would have happened to me. And that woman was my wife. And he said, "I don't think I've ever experienced or felt the grief or done the grieving I needed to do." Then, and he just- that's what it was about. And his body was freezing cold because all of that energy inside him was ancient. It's ancient energy, and ancient energy is dead energy, and it is ice cold. So when it comes up to be cleared, people are going to be freezing cold. Now, this is interesting, Art, because up until that time, he had been working in a bar, he had been having one night affairs, and he had been doing a lot of marijuana and other recreational drugs. His girlfriend wanted him to stop all that, and what was interesting is that after the session, he did stop all of that, and he got a job with IBM. He became a good salesman, and three months later, he was engaged to another girl, not the girl that wanted him to stop, but to another girl. Well, that's the way it goes sometimes, you know. And a mutual friend of theirs called me up and said, "Did you hear how Stephen interpreted what you did to him?" And I said, "No. What did he say?" He said that you had LSD on your fingertips, and when you put them on his feet, you transferred the LSD into his feet, and that's why he had that experience.
+Yeah, there you go. And he said, "The woman in front of me got pulled out, and she got whipped to death right in front of me, and I couldn't show any emotion. Otherwise, it would have happened to me. And that woman was my wife." And he said, "I don't think I've ever experienced or felt the grief or done the grieving I needed to do then." And he just- that's what it was about. And his body was freezing cold because all of that energy inside him was ancient. It's ancient energy, and ancient energy is dead energy, and it is ice cold. So when it comes up to be cleared, people are going to be freezing cold. Now, this is interesting, Art, because up until that time, he had been working in a bar, he had been having one-night affairs, and he had been doing a lot of marijuana and other recreational drugs. His girlfriend wanted him to stop all that, and what was interesting is that after the session, he did stop all of that, and he got a job with IBM. He became a good salesman, and three months later, he was engaged to another girl, not the girl that wanted him to stop, but to another girl. Well, that's the way it goes sometimes, you know. And a mutual friend of theirs called me up and said, "Did you hear how Stephen interpreted what you did to him?" And I said, "No. What did he say?" "He said that you had LSD on your fingertips, and when you put them on his feet, you transferred the LSD into his feet, and that's why he had that experience."
 
 [01:37:56] Art Bell:  
 Well, whatever.
@@ -1394,10 +1424,10 @@ Well, whatever.
 So there's a situation with a guy coming in, highly skeptical, highly not into it, could care less, and yet he had that experience. I would say this: there are four categories of clients that come to see me. Category one: they're open to it consciously, they think it will help, and their unconscious is ready, their soul is ready, so that we can move forward very quickly. That woman was a category one. Category two is people have conscious resistance. They're skeptical about it, but internally, their unconscious is really ready for the healing to take place.
 
 [01:38:30] Art Bell:  
-Yes,
+Yes.
 
 [01:38:31] Alan Mesher:  
-That fella was category two. Okay. Okay. Category three is they're open consciously. They think you know this will work for them. They want to do it. They believe in it, but they're not quite ready internally. The soul, the unconscious, the energies inside have not been sufficiently mobilized. These people are hard work. It means I've got to do several sessions with them to start mobilizing, softening, loosening up all that blocked energy before anything will happen. And sometimes they will stop the process and think, Ah, this is baloney. It isn't working. I'm not getting anywhere. I can't afford the money. But if they stay the course and they do enough sessions, then that stuff is going to be mobile and they'll become a category one. Then there's category four, who I rarely ever see, and they are people that don't believe it consciously, nor do they believe it unconsciously. It isn't going to work for them. They're the ones I generally never ever encounter. So that's how I would answer that question. You know, you don't have to believe it for it to work.
+That fella was category two. Okay. Okay. Category three is they're open consciously. They think, you know, this will work for them. They want to do it. They believe in it, but they're not quite ready internally. The soul, the unconscious, the energies inside have not been sufficiently mobilized. These people are hard work. It means I've got to do several sessions with them to start mobilizing, softening, loosening up all that blocked energy before anything will happen. And sometimes they will stop the process and think, "Ah, this is baloney. It isn't working. I'm not getting anywhere. I can't afford the money." But if they stay the course and they do enough sessions, then that stuff is going to be mobile and they'll become a category one. Then there's category four, who I rarely ever see, and they are people that don't believe it consciously, nor do they believe it unconsciously. It isn't going to work for them. They're the ones I generally never ever encounter. So that's how I would answer that question. You know, you don't have to believe it for it to work.
 
 [01:39:30] Art Bell:  
 Think Charlie Manson would be a category four?
@@ -1418,7 +1448,13 @@ So, what condition they're in when they come to you, spiritually, is a pretty go
 Right, right. Category one and category two are much easier to work with because the unconscious is ready, and that is the key. The unconscious is ready. Categories three and four, the unconscious is not ready.
 
 [01:40:13] Art Bell:  
-How many cases of actual physical healing, and that's frankly what people who are skeptics look at. Right. You know where there's been MRIs or something, and you know there's a physical disease that has been cured.
+How many cases of actual physical healing, and that's frankly what people who are skeptics look at.
+
+[01:40:20] Alan Mesher:  
+Right.
+
+[01:40:20] Art Bell:  
+You know, where there's been MRIs or something, and you know there's a physical disease that has been cured.
 
 [01:40:27] Alan Mesher:  
 Right.
@@ -1427,13 +1463,13 @@ Right.
 How much of that kind of stuff have you done?
 
 [01:40:30] Alan Mesher:  
-You know, over the years, probably an awful lot, a great deal of it. You know, I just give you one more example, and I hate to keep bringing up cancer, but it's what is coming to mind.
+You know, over the years, probably an awful lot, a great deal of it. You know, I'll just give you one more example, and I hate to keep bringing up cancer, but it's what is coming to mind.
 
 [01:40:40] Art Bell:  
 Oh, it's a good convincer.
 
 [01:40:41] Alan Mesher:  
-Yeah, it's a good convincer, and you know what the statistics say that ninety five one out of three in the population would get a cancer in their lifetime.
+Yeah, it's a good convincer, and you know what the statistics say, that 95- one out of three in the population would get a cancer in their lifetime.
 
 [01:40:49] Art Bell:  
 Right.
@@ -1451,31 +1487,37 @@ Yeah, it's unbelievable.
 I don't think I knew it, but I'm not surprised.
 
 [01:40:57] Alan Mesher:  
-So this lady came to me who was in her mid-sixties. She had been a family attorney, wonderful woman, and she had had a huge tumor attached to her ovary, about the size of a grapefruit.
+So this lady came to me who was in her mid-60s. She had been a family attorney, wonderful woman, and she had had a huge tumor attached to her ovary, about the size of a grapefruit.
 
 [01:41:09] Art Bell:  
 Big one.
 
 [01:41:10] Alan Mesher:  
-Big one that she had had removed surgically.
+A big one that she had had removed surgically.
 
 [01:41:12] Art Bell:  
-Uh huh.
+Uh-huh.
 
 [01:41:13] Alan Mesher:  
-However, the cancer had spread liver, and the spleen, and I believe also the pancreas.
+However, the cancer had spread to the liver and the spleen, and I believe also the pancreas.
 
 [01:41:19] Art Bell:  
 Okay, well that's usually the end.
 
 [01:41:21] Alan Mesher:  
-This is usually the end, you know. And she was starting a course with chemotherapy when she came to see me, right? And we started working, and I probably worked on her five, six, seven times. And what the results of that were that number one, going through the chemotherapy was much easier. She was able to endure it much more. You know, you just it was just easier. It didn't just destroy her. And she was a very sensitive and fairly frail woman, so that that was fairly amazing. But what also happened is that there were some tests that they do the kind of cancer she had, ovarian cancer. That I forget the name of it, but her testing levels had been exceedingly high. Like she was up about sixty-four to sixty-six when she first came in to see me. I think we did two sessions, and she went in for her first chemo session. Then after the chemo session, they ran that test to find out what the numbers were, and it had decreased by half. The doctor wasn't shocked because he had never seen this. I mean, this was how could this be? It was this chemotherapy.
+This is usually the end, you know. And she was starting a course of chemotherapy when she came to see me.
+
+[01:41:27] Art Bell:  
+Right.
+
+[01:41:28] Alan Mesher:  
+And we started working, and I probably worked on her five, six, seven times. And what the results of that were that, number one, going through the chemotherapy was much easier. She was able to endure it much more. You know, you just- it was just easier. It didn't just destroy her. And she was a very sensitive and fairly frail woman, so that that was fairly amazing. But what also happened is that there were some tests that they do for the kind of cancer she had, ovarian cancer, that- I forget the name of it, but her testing levels had been exceedingly high. Like she was up about 64 to 66 when she first came in to see me. I think we did two sessions, and she went in for her first chemo session. Then after the chemo session, they ran that test to find out what the numbers were, and it had decreased by half. The doctor wasn't shocked because he had never seen this. I mean, this was- how could this be? It was this chemotherapy.
 
 [01:42:24] Art Bell:  
 All right, Alan. Where does the power to physically heal in the way you do come from? Where do you believe the power comes from?
 
 [01:42:32] Alan Mesher:  
-Well, the power ultimately comes from God. It comes from certainly higher up food chain, shall we say?
+Well, the power ultimately comes from God. It comes from certainly higher up in the food chain, shall we say?
 
 [01:42:41] Art Bell:  
 Are you sure?
@@ -1484,22 +1526,22 @@ Are you sure?
 Yeah.
 
 [01:42:43] Art Bell:  
-Are you sure that God is well? Let's leave out God for a second. Are you sure that a human mind, as complex and interesting as a human mind is, may not be capable of the physical healings that you have done all on its very own?
+Are you sure that God is- well, let's leave out God for a second. Are you sure that a human mind, as complex and interesting as a human mind is, may not be capable of the physical healings that you have done all on its very own?
 
 [01:43:02] Alan Mesher:  
-It's possible
+It's possible.
 
 [01:43:04] Art Bell:  
-That it does not require a specific intervention by God through your hands or anybody's to do these healings. That it might not just be that the human mind has this incredible capacity, and it can be manifested ways that you manifested.
+That it does not require a specific intervention by God through your hands or anybody's to do these healings. That it might not just be that the human mind has this incredible capacity, and it can be manifested in ways that you manifest it.
 
 [01:43:22] Alan Mesher:  
-Well, it's possible, but then if you say that, how come you know everyone who's sick can't do that for themselves?
+Well, it's possible, but then if you say that, how come, you know, everyone who's sick can't do that for themselves?
 
 [01:43:29] Art Bell:  
 Well, maybe because they're type three or four. I don't know.
 
 [01:43:34] Alan Mesher:  
-I don't know. But if they have mind, what does it matter what category they're in? If they want to heal themselves hard enough and they focus mentally, yes. But if they do whatever it is they can do mentally to do it, why can't they?
+I don't know. But if they have mind, what does it matter what category they're in? If they want to heal themselves hard enough and they focus mentally, yes. But if they do whatever it is they can do mentally to do it, why can't they heal themselves?
 
 [01:43:45] Art Bell:  
 Well, if they're not subconsciously ready for it, as you outlined a little while ago, it's not going to happen anyway. Particularly with doing it to themselves, right?
@@ -1508,16 +1550,16 @@ Well, if they're not subconsciously ready for it, as you outlined a little while
 Right.
 
 [01:43:52] Art Bell:  
-So, I'm just asking. I you gave me the answer, and I'm happy with your answer.
+So, I'm just asking. I- you gave me the answer, and I'm happy with your answer.
 
 [01:43:58] Alan Mesher:  
-But it's a good question. But you know what was interesting, Art, and I just want to go back to that, the training thing because it was so fascinating. Number of those people have gone out now and they're healing, and the stories that I'm hearing back from them are very similar to what I do.
+But it's a good question. But you know what was interesting, Art, and I just want to go back to that, the training thing because it was so fascinating. A number of those people have gone out now and they're healing, and the stories that I'm hearing back from them are very similar to what I do.
 
 [01:44:12] Art Bell:  
 Sure.
 
 [01:44:12] Alan Mesher:  
-So, you know, I'm thrilled that skill is that we can pass that on, okay, and that too that these people can be tapping into and utilizing the same frequency that I'm able to utilize, and they don't have to work 25 years to get it. And it's needed in the world now. The call for healing is so huge in the world right now with the chaos and the stress and the negativity like never before. And the other thing is more and more people are ready for it than ever before. It's a time for it.
+So, you know, I'm thrilled that skill is passed, that we can pass that on, okay, and that, too, that these people can be tapping into and utilizing the same frequency that I'm able to utilize, and they don't have to work 25 years to get it. And it's needed in the world now. The call for healing is so huge in the world right now with the chaos and the stress and the negativity like never before. And the other thing is more and more people are ready for it than ever before. It's a time for it.
 
 [01:44:42] Art Bell:  
 Well, I will agree with you. There's certainly a greater need for it, and I guess you're right. More people are ready for it. As a result, business is good. But that's because the world isn't so good right now.
@@ -1529,7 +1571,7 @@ That's right.
 So in the healing business, it's hot times.
 
 [01:45:00] Alan Mesher:  
-Yeah, it's a good time. It's a good time for that. It's, but it's really needed. You know, it's a good time. It's a good thing. It's there because the need is so great.
+Yeah, it's a good time. It's a good time for that. It's- but it's really needed. You know, it's a good time. It's a good thing it's there because the need is so great.
 
 [01:45:09] Art Bell:  
 It must be a wonderful thing to be able to, with your own hands, take away somebody's physical pain. Just a wonderful thing. Alan, hold on. We're at the bottom of the hour. Can you imagine? It does work. Healing does work. I've seen it work. If you haven't seen The Green Mile, be sure and see it. I'm Art Bell. Listen carefully to the words. Can you imagine a country where time goes back?
@@ -1538,10 +1580,10 @@ It must be a wonderful thing to be able to, with your own hands, take away someb
 We're spiritual here, but we also have a link up tonight on how to build your own H bomb.
 
 [01:48:12] Art Bell:  
-All right, let's do another session with Alan Mesher, and Alan Mesher can heal physically, heal a physical, real physical problems, cancer. I suppose many other or any other. Is there anything that you cannot heal, Alan?
+All right, let's do another session with Alan Mesher, and Alan Mesher can heal, physically heal a physical- real physical problems, cancer, I suppose many other or any other physical- Is there anything that you cannot heal, Alan?
 
 [01:48:28] Alan Mesher:  
-Well, you know there are certain forms of cancer that are very tricky, and, Art, you know, you can't heal everything, and you can't heal every one of everything. Yeah, there are certainly certain things I can't heal, and oftentimes it's more on an individual basis and on a illness and a disease itself. Some people are ready to heal. Some people are not. Some people will respond. Some people will not.
+Well, you know there are certain forms of cancer that are very tricky, and, Art, you know, you can't heal everything, and you can't heal every one of everything. Yeah, there are certainly certain things I can't heal, and oftentimes it's more on an individual basis than on an illness, on a disease itself. Some people are ready to heal. Some people are not. Some people will respond. Some people will not.
 
 [01:48:54] Art Bell:  
 All right. Healers often take on the conditions of their patients. Has this been a problem for you?
@@ -1556,10 +1598,16 @@ Is that a problem for some healers?
 It certainly can be. Yes. Oh yes.
 
 [01:49:21] Art Bell:  
-Huh. Oh yes. All right. Well, I notice that you even say this can be done over the phone, and I, you know, I know it can, because I've had family members that have used it, right, and they absolutely swear by it. But I must tell you, Alan, I have a real hard time with it. I real hard time with it, believing that you can. I could call you up from here in Pahrump, and tell you about some very difficult thing happening in my life or a physical illness, and that you could heal me over the phone.
+Huh. Oh yes. All right. Well, I notice that you even say this can be done over the phone, and I, you know, I know it can, because I've had family members that have used it.
+
+[01:49:34] Alan Mesher:  
+Right.
+
+[01:49:34] Art Bell:  
+And they absolutely swear by it. But I must tell you, Alan, I have a real hard time with it. Real hard time with it, believing that you can- I could call you up from here in Pahrump, and tell you about some very difficult thing happening in my life or a physical illness, and that you could heal me over the phone.
 
 [01:49:54] Alan Mesher:  
-I could help you over the phone. There's no doubt about it. I make no claims to being able to heal you. What I will tell you is, I will give you 100 of what I have, and what happens will happen, because in this work, you can't really make claims that you're going to heal someone of something. It may happen, it can happen, but it won't necessarily always happen. But I'll tell you, I'll give you an open invitation. Call me up. We'll do some work over the telephone, and you'll experience the energy and power and see for yourself.
+I could help you over the phone. There's no doubt about it. I make no claims to being able to heal you. What I will tell you is, I will give you 100% of what I have, and what happens will happen, because in this work, you can't really make claims that you're going to heal someone of something. It may happen, it can happen, but it won't necessarily always happen. But I'll tell you, I'll give you an open invitation. Call me up. We'll do some work over the telephone, and you'll experience the energy and power and see for yourself.
 
 [01:50:23] Art Bell:  
 I might try it.
@@ -1580,16 +1628,22 @@ I don't know if I want to do that. I mean, I'm a pragmatic.
 Well, but we'll take away the H bomb then.
 
 [01:50:48] Art Bell:  
-Oh, the H bomb. Oh well, all right. Anyway, you know, I don't really want an H bomb. Good. Well, maybe I do. I'm not sure about that. Actually, it's an intriguing idea.
+Oh, the H bomb. Oh well, all right. Anyway, you know, I don't really want an H bomb.
+
+[01:50:55] Alan Mesher:  
+Good.
+
+[01:50:55] Art Bell:  
+Well, maybe I do. I'm not sure about that. Actually, it's an intriguing idea.
 
 [01:51:00] Alan Mesher:  
-You know, I tell you what I can do. That would be interesting. This might be interesting for you, right? It might get your skeptical curiosity, yes, risen sufficiently to want to check it out.
+You know, I tell you what I can do that would be interesting. This might be interesting for you, right? It might get your skeptical curiosity, yes, risen sufficiently to want to check it out.
 
 [01:51:11] Art Bell:  
 Make me an offer.
 
 [01:51:12] Alan Mesher:  
-Here it is. I have a couple of CDs. One called Harmony and Balance. The other called Vitality. And on one level, they have some very nice music. I hired a very good professional L.A. musician to do some wonderful music. And then, but underneath that, we have recorded that healing energy. It is on these CDs, and depending on people's degrees of sensitivities, they have all sorts of experience with it. Some people find that if they have trouble sleeping, they play Harmony and Balance, they sleep very well. Other people have found that Vitality charges them up. I mean, the energy. So
+Here it is. I have a couple of CDs. One called Harmony and Balance. The other called Vitality. And on one level, they have some very nice music. I hired a very good professional L.A. musician to do some wonderful music. And then- but underneath that, we have recorded that healing energy. It is on these CDs, and depending on people's degrees of sensitivities, they have all sorts of experience with it. Some people find that if they have trouble sleeping, they play Harmony and Balance, they sleep very well. Other people have found that Vitality charges them up. I mean, the energy. So-
 
 [01:51:46] Art Bell:  
 There are hidden messages, right?
@@ -1601,7 +1655,7 @@ No, there are no messages.
 Really?
 
 [01:51:49] Alan Mesher:  
-Energy. We have recorded the energy. Just the energy has no sound, but it is on these CDs. In fact, you know, if you were to play the CD in the background while you're doing your show, yes, you might find yourself feeling, Wow, I feel so good. I can't believe this. I'm going to stay up for 36 hours. But you know, but these things, you know, people have had remarkable experiences using these CDs. And so, when people buy my books, they often will buy a CD to accompany it because what the books talk about, the CD can help people experience.
+It's energy. We have recorded the energy. Just the energy has no sound, but it is on these CDs. In fact, you know, if you were to play the CD in the background while you're doing your show, yes, you might find yourself feeling, "Wow, I feel so good. I can't believe this. I'm going to stay up for 36 hours." But, you know, but these things, you know, people have had remarkable experiences using these CDs. And so, when people buy my books, they often will buy a CD to accompany it because what the books talk about, the CD can help people experience.
 
 [01:52:21] Art Bell:  
 All right.
@@ -1619,10 +1673,10 @@ Okay.
 I'll give it a try.
 
 [01:52:29] Alan Mesher:  
-I'll put one. I'll put them. Would you like them both or one?
+I'll put one- I'll put them- Would you like them both or one?
 
 [01:52:31] Art Bell:  
-Well, I don't know. Do I need? Do I need both?
+Well, I don't know. Do I need both?
 
 [01:52:34] Alan Mesher:  
 Well, you might enjoy them.
@@ -1637,7 +1691,7 @@ Yeah, there sure is. There sure is. And what I've noticed in a number of clients
 Yes.
 
 [01:53:09] Alan Mesher:  
-There's a real blockage in the pelvic region, right around where the sexual energy center or chakra is, and that's cut off, and when that energy is cut off, they don't know who they are. And when it gets all opened up and the energy starts flowing through the sexual center up and through the rest of the chakras, then that confusion begins to disappear, and they become more confident in who they are, and they feel much much better about themselves.
+There's a real blockage in the pelvic region, right around where the sexual energy center or chakra is, and that's cut off, and when that energy is cut off, they don't know who they are. And when it gets all opened up and the energy starts flowing through the sexual center up and through the rest of the chakras, then that confusion begins to disappear, and they become more confident in who they are, and they feel much, much better about themselves.
 
 [01:53:32] Art Bell:  
 What is the translation for that? They need to go have sex, or what?
@@ -1652,7 +1706,7 @@ Well, that's what I said. They need to go have sex.
 No, no, having sex is not going to clear it.
 
 [01:53:42] Art Bell:  
-Oh,
+Oh.
 
 [01:53:42] Alan Mesher:  
 Having sex is just having sex. But I'm talking about an energy blockage in their systems in their bodies that's right there, and sexual activity is not going to heal that. In fact, many people that have this problem, this is the interesting thing, will project a lot of sexual energy out there to try to get people to get caught up in that sexual charisma, come towards them. You know, they try to use it as a vehicle for getting what they want, because they aren't who they are.
@@ -1664,7 +1718,7 @@ Have you ever seen the TV show The Weakest Link?
 I don't think I have.
 
 [01:54:12] Art Bell:  
-Oh no, too bad. I don't think I have. Well, the lady who runs that, she looks like she needs to have sex. So you'll understand that when you see.
+Oh no, too bad. Well, the lady who runs that, she looks like she needs to have sex. So you'll understand that when you see her.
 
 [01:54:20] Alan Mesher:  
 But what I'm telling you is, a lot of people that are highly sexual have a lot of blockage here, and it's rife in Hollywood. You know, Hollywood. The sexual energy in Hollywood is amazing, and it really is a town of lost souls.
@@ -1673,22 +1727,22 @@ But what I'm telling you is, a lot of people that are highly sexual have a lot o
 Yeah, it is. And why is that so true in L.A., Hollywood, and particularly in Hollywood? Why?
 
 [01:54:44] Alan Mesher:  
-Well, because all the- I think a lot of people come to Hollywood trying to be someone because they feel like they're no one. They've had really bad childhoods. They're looking for love, approval, and acceptance, just like that other lady did. I mean,
+Well, because all the- I think a lot of people come to Hollywood trying to be someone because they feel like they're no one. They've had really bad childhoods. They're looking for love, approval, and acceptance, just like that other lady did. I mean-
 
 [01:54:55] Art Bell:  
-Why are they necessarily wrong? In other words, if a young starlet goes traipsing off to Hollywood, you know, how can you suggest to her that the way to fame and stardom is not sexual? In other words, look at the stars today in Hollywood. Most of them, certainly the women, are there because of, to some large degree, sex appeal. Right?
+Yeah, but why are they necessarily wrong? In other words, if a young starlet goes traipsing off to Hollywood, you know, how can you suggest to her that the way to fame and stardom is not sexual? In other words, look at the stars today in Hollywood. Most of them, certainly the women, are there because of, to some large degree, sex appeal. Right?
 
 [01:55:24] Alan Mesher:  
-Absolutely, sex sells. You know, and particularly in this period where the focus is so much on the sexual energies; it's even more powerful than it ever has been. I mean, everything in the media is sex,
+Absolutely, sex sells. You know, and particularly in this period where the focus is so much on the sexual energies; it's even more powerful than it ever has been. I mean, everything in the media is sex.
 
 [01:55:36] Art Bell:  
 And yet you say it's all lost souls.
 
 [01:55:38] Alan Mesher:  
-I'm not saying it's all lost souls. I'm just the majority
+I'm not saying it's all lost souls. I'm-
 
 [01:55:40] Art Bell:  
-Or a big part of them, or a lot of them.
+Just the majority, or a big part of them, or a lot of them.
 
 [01:55:42] Alan Mesher:  
 Well, a lot of them are. I mean, they really don't know who they are, and that's why they're actors. You know, it's easy for those types of people to go into being someone else rather than being who they are because they don't know who they are. It's very common, but there's also because there's a lot of blocked energy with a number of folks who are in the lost soul category in that sexual energy. They will misuse sexual energy; it gets misused.
@@ -1712,7 +1766,7 @@ Oh, sure.
 Yeah.
 
 [01:56:45] Art Bell:  
-I'm sure it is. Oh, it is. But, if you were to counsel them in spiritual matters, what makes you think their path in Hollywood would be an easier one than the path they've chosen.
+I'm sure it is. Oh, it is. But, if you were to counsel them in spiritual matters, what makes you think their path in Hollywood would be an easier one than the path they've chosen?
 
 [01:57:02] Alan Mesher:  
 Well, you know, I have had a lot of those people. I've had a number of people that are very well known come to me, and you know, in the Hollywood set, very big people.
@@ -1724,25 +1778,25 @@ Yes.
 And what I can tell you is that they have so much pain inside them; it's remarkable. And as we go through the process of beginning to clear it out, their load lightens. They feel much better about themselves. They carry themselves with a bit more dignity, and they lighten up. They lighten up tremendously. And in some of these cases, the identity problem has been transformed and changed, and no longer a big thorn in their side. With some of them, they didn't go far enough, and it's still there.
 
 [01:57:42] Art Bell:  
-Huh? So this is a big relationship between one's sexuality, and their overall identity, or at least the identity they perceive as important for their goals.
+Huh? So this is a big relationship between one's sexuality and their overall identity, or at least the identity they perceive as important for their goals.
 
 [01:57:53] Alan Mesher:  
-Oh yes, absolutely. All right. You know, we're bigger than our gonads. You know, and the sad thing is,
+Oh yes, absolutely. All right. You know, we're bigger than our gonads. You know, and the sad thing is-
 
 [01:58:04] Art Bell:  
-Although some gonads are admirably big,
+Although some gonads are admirably big.
 
 [01:58:06] Alan Mesher:  
-Yeah, but even if so, what we're still bigger than our gonads. Yes. And you know, if we never see that, and a lot of people don't, that's tragic.
+Yeah, but even if- so what? We're still bigger than our gonads. Yes. And you know, if we never see that, and a lot of people don't, that's tragic.
 
 [01:58:16] Art Bell:  
-Well, it is. Listen, back to where we were. Go ahead. Where do you imagine present trends, given? Because that's all we have to go on right now. Present trends, given that the planet is headed in the next twenty years.
+Well, it is. Listen, back to where we were. Go ahead. Where do you imagine, present trends given, because that's all we have to go on right now, present trends given, that the planet is headed?
 
 [01:58:33] Alan Mesher:  
-Where will it be in twenty years?
+In the next 20 years, where will it be in 20 years?
 
 [01:58:34] Art Bell:  
-Yeah, that's a good question. Sure,
+Yeah, that's a good question. Sure.
 
 [01:58:36] Alan Mesher:  
 I think we're going to be entering the age of inclusivity, connectivity, and greater spirituality. That's what I think will happen. I think we're going to be coming into a time when people learn how to get along because we will have cleared out enough of the lower nature issues and crap so that we can move beyond it.
@@ -1754,16 +1808,16 @@ Which part of all of known mankind's history would support that?
 Very little.
 
 [01:59:01] Art Bell:  
-So you're saying something really, really new is a coming.
+So you're saying something really, really new is a-coming?
 
 [01:59:05] Alan Mesher:  
-I think something really, really new is a coming, and what the ultimate form of it will be, nobody knows. And will it be completely that way? I doubt it. But I think the tone and the tenor will be more and more towards that.
+I think something really, really new is a-coming, and what the ultimate form of it will be, nobody knows. And will it be completely that way? I doubt it. But I think the tone and the tenor will be more and more towards that.
 
 [01:59:21] Art Bell:  
 And so these things in our society now that seem new and are so puzzling to us, like kids killing kids, like all the drug use, and like all the negativity and everything we talked about earlier, you think this is very transitory, huh?
 
 [01:59:37] Alan Mesher:  
-Yeah, I do. I don't think it's going to last fifty years. Let's put it that way. That's my take on it. That is my thesis.
+Yeah, I do. I don't think it's going to last 50 years. Let's put it that way. That's my take on it. That is my thesis.
 
 [01:59:48] Art Bell:  
 I wish I had the same hope you do, the same optimism you do.
@@ -1772,13 +1826,13 @@ I wish I had the same hope you do, the same optimism you do.
 Well, let's put it this way, Art. I hope for all of us that I'm right. And for our children too.
 
 [01:59:59] Art Bell:  
-But our children, indeed, and you're going to continue working. I know as hard as you can. You instruct people then on the phone sometimes about healing, about how to heal. Do you do that?
+For our children, indeed, and you're going to continue working, I know, as hard as you can. You instruct people then on the phone sometimes about healing, about how to heal. Do you do that?
 
 [02:00:11] Alan Mesher:  
 I don't tell them how to do it on the phone. That's what the seminars are for. You can't really do that over the telephone.
 
 [02:00:16] Art Bell:  
-What is it you do on the phone
+What is it you do on the phone?
 
 [02:00:18] Alan Mesher:  
 With people?
@@ -1787,13 +1841,13 @@ With people?
 Yes.
 
 [02:00:19] Alan Mesher:  
-Well, people call me up, and the way I always start working is I just say I'm going to put my hand, one hand on the base of your spine. I'm putting my other hand on the base of your skull, and you tell me when you start feeling relaxed. That generally will take one or two minutes. While that is going on, and the energy is flowing over the phone lines into them, and they're getting relaxed, I'm for me, it's like taking an X-ray. I'm looking within. I'm scanning their bodies, and I'm seeing where the blockages are, and I'm seeing what has caused it? In general, I'll say something. Well, you know, tell me about a period when you were like two to five years. For instance, I had a fella, and I said, you know, I see a young boy standing and feeling very shamed, and he's done something like, and it has something to do with peeing where he shouldn't pee, and there's a tremendous amount of shame with that. And I see a young boy. Tell me about that. And he remembered that when he was a young boy, he used to wet his bed, and that his parents got some sort of plastic cover on there that every time he peed in his bed, an alarm would go off. So there was a shock to his system. There was shame to his system, and that really did shut him down in a very specific way. So I could see what the blockage was, and we started. Then I would start sending the energy into the blockage, and have him make sound as if it was coming right out of that blockage. Because what we need to do is connect the head with where the blockage is in the body, so we have that neural connection. And as we do that, then we can bring up all of this heavy, dead, stuck, negative emotional energy and begin to clear it out of the system. And we do that by making sound, not verbal sound, not language, but guttural or rational sounds like ah or you know whatever.
+Well, people call me up, and the way I always start working is I just say, "I'm going to put my hand, one hand on the base of your spine. I'm putting my other hand on the base of your skull, and you tell me when you start feeling relaxed." That generally will take one or two minutes. While that is going on, and the energy is flowing over the phone lines into them, and they're getting relaxed, I'm- for me, it's like taking an X-ray. I'm looking within. I'm scanning their bodies, and I'm seeing where the blockages are, and I'm seeing what has caused it. In general, I'll say something: "Well, you know, tell me about a period when you were like two to five years." For instance, I had a fella, and I said, "You know, I see a young boy standing and feeling very shamed, and he's done something like, and it has something to do with peeing where he shouldn't pee, and there's a tremendous amount of shame with that. And I see a young boy. Tell me about that." And he remembered that when he was a young boy, he used to wet his bed, and that his parents got some sort of plastic cover on there that every time he peed in his bed, an alarm would go off. So there was a shock to his system. There was shame to his system, and that really did shut him down in a very specific way. So I could see what the blockage was, and we started. Then I would start sending the energy into the blockage, and have him make sound as if it was coming right out of that blockage. Because what we need to do is connect the head with where the blockage is in the body, so we have that neural connection. And as we do that, then we can bring up all of this heavy, dead, stuck, negative emotional energy and begin to clear it out of the system. And we do that by making sound, not verbal sound, not language, but guttural, irrational sounds like "ah" or, you know, whatever.
 
 [02:01:56] Art Bell:  
 Yes.
 
 [02:01:56] Alan Mesher:  
-And as those sounds get come on, first it seems sort of funny to do it, but as you get into it and as all that material comes up, all of a sudden it has a life of its own, and you'll find yourself making sounds you never heard before and saying things you can't believe you said. And your body might be moving and shaking and twisting and kicking, and you might be perspiring and getting very hot or very cold or shaking, all sorts of phenomena will occur as this energy is cleared, and that's generally what will happen when I work with somebody over the phone. We'll get into these spaces.
+And as those sounds get- come on, first it seems sort of funny to do it, but as you get into it and as all that material comes up, all of a sudden it has a life of its own, and you'll find yourself making sounds you never heard before and saying things you can't believe you said. And your body might be moving and shaking and twisting and kicking, and you might be perspiring and getting very hot or very cold or shaking. All sorts of phenomena will occur as this energy is cleared, and that's generally what will happen when I work with somebody over the phone. We'll get into these spaces.
 
 [02:02:24] Art Bell:  
 All right, whether you're over the phone or in person, Alan. Yeah. And you release this negative energy. Where does this energy go?
@@ -1811,7 +1865,7 @@ No, but you can transform it. You can clean it up. That negative energy goes out
 But it has to go somewhere.
 
 [02:02:49] Alan Mesher:  
-Yeah, but it gets cleaned up and it goes back into the universal pool of energy,
+Yeah, but it gets cleaned up and it goes back into the universal pool of energy.
 
 [02:02:54] Art Bell:  
 Where it will descend on some other poor soul.
@@ -1820,7 +1874,7 @@ Where it will descend on some other poor soul.
 No, no, no. It gets cleared up.
 
 [02:02:58] Art Bell:  
-You really think then it's just it's gone.
+You really think, then, it's just- it's gone?
 
 [02:03:01] Alan Mesher:  
 Well, it gets cleared up, and whatever isn't cleared up, I'll cleanse it in my house. You know, because I'll pick a lot of it up.
@@ -1832,7 +1886,7 @@ So then, sometimes you bring home your work with you.
 Oh yeah, I bring home my work with me all the time, but I clean it up, I burn it up. You know, it's like you said, you ignite it spiritually, and it gets cleared up, it gets refined, it gets clean.
 
 [02:03:24] Art Bell:  
-So tell me again, you've got I know that you've got the CDs.
+So tell me again, you've got- I know that you've got the CDs.
 
 [02:03:28] Alan Mesher:  
 Yes.
@@ -1844,16 +1898,16 @@ And what else do you have to offer?
 Well, we have the two CDs. We have the book, The T Zone, and we have it on tape as well. And we have the training seminars.
 
 [02:03:38] Art Bell:  
-Oh, you have book on tape.
+Oh, you have a book on tape?
 
 [02:03:39] Alan Mesher:  
 Yeah, the book is on tape. We have the training seminar, and we have the individual consultations for those who might want that as well.
 
 [02:03:47] Art Bell:  
-All right. For those who are interested, and I know they are many, how would they get hold of these things? We've got a link to your website, of course.
+All right. For those who are interested, and I know there are many, how would they get hold of these things? We've got a link to your website, of course.
 
 [02:03:55] Alan Mesher:  
-Right. Right. Well, first of all, there's the website, and it's `www.siriuscreations.com`, and you spell Sirius Creations like the star, S-I-R-I-U-S creations, and creations is plural. `siriuscreations.com`.
+Right. Right. Well, first of all, there's the website, and it's `www.siriuscreations.com`, and you spell Sirius Creations like the star, S-I-R-I-U-S Creations, and Creations is plural. `siriuscreations.com`.
 
 [02:04:12] Art Bell:  
 We've got a link, folks.
@@ -1868,7 +1922,7 @@ Yeah. And then the phone number is area code 310.
 228\.
 
 [02:04:19] Art Bell:  
-Two two eight.
+228\.
 
 [02:04:19] Alan Mesher:  
 3100\.
@@ -1877,10 +1931,10 @@ Two two eight.
 3100\.
 
 [02:04:23] Alan Mesher:  
-Yeah. 310-228-3100
+Yeah. 310-228-3100.
 
 [02:04:26] Art Bell:  
-And that number operates during the day, or
+And that number operates during the day, or 24-hour?
 
 [02:04:28] Alan Mesher:  
 It operates 24 hours a day.
@@ -1901,10 +1955,10 @@ That's an order number, but they can leave a message that they want that, or the
 How hard is it to get an appointment with you?
 
 [02:04:54] Alan Mesher:  
-Well, it depends. Sometimes it's very hard. Sometimes it's not terribly hard. It's on a first come, first served basis, and what I will say is that we will get to everyone as soon as we can.
+Well, it depends. Sometimes it's very hard. Sometimes it's not terribly hard. It's on a first-come, first-served basis, and what I will say is that we will get to everyone as soon as we can.
 
 [02:05:09] Art Bell:  
-As soon as we can. Do you find more requests coming from people who want to be healed, or more requests coming from people who want to know how to develop this power.
+As soon as we can. Do you find more requests coming from people who want to be healed, or more requests coming from people who want to know how to develop this power?
 
 [02:05:22] Alan Mesher:  
 I would say, both, almost equally.
@@ -1931,7 +1985,7 @@ I don't know. You know, I don't know. Maybe I'll get a machine gun one of these 
 I don't think so.
 
 [02:06:02] Alan Mesher:  
-I don't think
+I don't think so.
 
 [02:06:03] Art Bell:  
 You don't sound like the type.
@@ -1940,7 +1994,7 @@ You don't sound like the type.
 No, I'm not.
 
 [02:06:06] Art Bell:  
-All right, Alan. Thank you for being.
+All right, Alan. Thank you for being here.
 
 [02:06:09] Alan Mesher:  
 All right, thank you for having me. It's been a delight.
@@ -1952,7 +2006,7 @@ Good night.
 Night.
 
 [02:06:12] Art Bell:  
-All right, that's Alan Mesher, and he really can heal. And healing really is something that some people obviously can do. I mean, there are lots of documented cases. The only thing about me and healing is I don't understand how it happens and why it happens. But I do understand that in fact it does happen. All right. Coming up next, we're going to go into open lines. Anything you want to talk about is fair game, anything at all in the world, and there's a lot to talk in the world about in the world. We could talk about Mr. Tito and NASA. I think he's doing just the right thing, absolutely the right thing. Same thing I'd do if I had that much money. I'd take it and I'd go for that ride. How about you?
+All right, that's Alan Mesher, and he really can heal. And healing really is something that some people obviously can do. I mean, there are lots of documented cases. The only thing about me and healing is I don't understand how it happens and why it happens. But I do understand that in fact it does happen. All right. Coming up next, we're going to go into open lines. Anything you want to talk about is fair game, anything at all in the world, and there's a lot to talk about in the world. We could talk about Mr. Tito and NASA. I think he's doing just the right thing, absolutely the right thing. Same thing I'd do if I had that much money. I'd take it and I'd go for that ride. How about you?
 
 [02:09:01] Art Bell:  
 On the side of economy, I'm going to go ahead and take my caller from Korea and then run my commercial set. That's for the bean counters of the network. Hey there, welcome back.
