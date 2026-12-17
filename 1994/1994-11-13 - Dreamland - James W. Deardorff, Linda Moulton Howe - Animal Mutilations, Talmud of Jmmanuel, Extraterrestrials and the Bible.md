@@ -1049,7 +1049,7 @@ It sure is, and this is Dreamland. Good evening. My guest is Professor Emeritus 
 Yes. Hello.
 
 [01:20:22] Art Bell:  
-Hi. All right. Here's a couple of questions by fax. Dear Art, this is really fascinating information, but I'm a little confused about something. Is Emmanuel another name for Jesus?
+Hi. All right. Here's a couple of questions by fax. "Dear Art, this is really fascinating information, but I'm a little confused about something. Is Emmanuel another name for Jesus?"
 
 [01:20:34] James W. Deardorff:  
 Yes, indeed. It indicates that Jmmanuel was his true given name at birth, and you'll find the name Emmanuel spelled with a capital I or E in the Gospel of Matthew in the birth story there. But as a fulfillment of the prophecy of Emmanuel being born of a maiden or a virgin, that's in Isaiah.
@@ -1097,7 +1097,7 @@ Okay, so no carbon dating then.
 Right, and no photographs of it either. And so you know, this is nothing a scholar could touch. Just the claim of a lead historical Aramaic document.
 
 [01:22:35] Art Bell:  
-All right, and then finally, I've read much of Jesus's travels to India during the missing years, but have never heard about his travels after the crucifixion. Has Professor Deardorff seen any other documentation on this period?
+All right, and then finally, "I've read much of Jesus's travels to India during the missing years, but have never heard about his travels after the crucifixion. Has Professor Deardorff seen any other documentation on this period?"
 
 [01:22:48] James W. Deardorff:  
 Yes, actually, that's what I've been looking into most the last three or four years. There's oh, some fifteen or so independent little bits of evidence indicating he had been traveling around that area from Iran, Iraq, eastward Afghanistan, Pakistan, and Kashmir. Most of it's in Kashmir, where his tomb is claimed to be. 
