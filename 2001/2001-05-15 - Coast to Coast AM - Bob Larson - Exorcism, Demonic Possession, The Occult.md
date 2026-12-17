@@ -626,7 +626,7 @@ Well, those may just simply be convenient explanations for human wisdom and know
 All right, hold it right there. We'll be right back.
 
 [01:02:17] Ross Mitchell:  
-Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:02:53] Art Bell:  
 Brace yourself, it gets worse. Bob Larson, Reverend Bob Larson, is my guest, and we're talking about exorcism. We're doing more than talk about it. We're actually playing you clips from exorcisms, which, by the way, take quite some time to do as a general course. In fact, we'll ask about that in a moment. Stay right where you are. Back now to the Reverend Larson, Reverend. Frequently, how long do exorcisms vary widely in the amount of time that it takes?
