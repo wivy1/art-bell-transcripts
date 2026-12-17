@@ -513,7 +513,7 @@ I wouldn't disagree with you for a second. It's entirely possible.
 Yeah, that's the way I look at it, and I think within the next few years we are going to find out something along these lines that's just going to blow the socks off of everybody.
 
 [00:37:59] Art Bell:  
-Well, the socks are coming off right now. Thank you very much. There was an article that I read the other night on quantum entanglement, and what's being suggested is that they have now managed to have quantum entanglement, which means that they can perhaps soon, take a thing, a desk, a lamp, a clock, something or another, and move it from point A to point B. Which could mean, if finally developed, and in other words, a star Trek transporter, something that would break down the elements, transmit them, and then reassemble them on the other end. Can you imagine what that would do to the airline industry if that should come to pass? Quantum entanglement may be the first step that we're taking toward the Star Trek transporter. I don't know that we'll ever see that in our lifetimes, but I do believe we'll see it. Our children or our grandchildren will see it. Wouldn't that be something? Want to go to Sydney, Australia? All right, set the coordinates. Okay, locked in on Sydney. You step into the device, and you go poof, and you step out of the device, and you're in Sydney, Australia. Probably still cost a lot of money to do anyway, huh? We'll be right back.
+Well, the socks are coming off right now. Thank you very much. There was an article that I read the other night on quantum entanglement, and what's being suggested is that they have now managed to have quantum entanglement, which means that they can perhaps soon, take a thing, a desk, a lamp, a clock, something or another, and move it from point A to point B. Which could mean, if finally developed, and in other words, a Star Trek transporter, something that would break down the elements, transmit them, and then reassemble them on the other end. Can you imagine what that would do to the airline industry if that should come to pass? Quantum entanglement may be the first step that we're taking toward the Star Trek transporter. I don't know that we'll ever see that in our lifetimes, but I do believe we'll see it. Our children or our grandchildren will see it. Wouldn't that be something? Want to go to Sydney, Australia? All right, set the coordinates. Okay, locked in on Sydney. You step into the device, and you go poof, and you step out of the device, and you're in Sydney, Australia. Probably still cost a lot of money to do anyway, huh? We'll be right back.
 
 [00:39:33] Art Bell:  
 Good morning, everybody. Well, not long ago I had a guest on who said that hydrogen power wasn't viable because hydrogen power would have to have fossil fuels to create it. So you know we trade one devil for the other. That's what he said. Tonight's guest says basically baloney, and here's how we're going to do it. He's Harry Braun, and he's coming up in just a moment. Harry Braun has worked as an energy analyst for the past 25 years. Is author of The Phoenix Project. That's a good name, you know, rising from the ashes, right? Shifting from oil to hydrogen. He is currently chairman and CEO of Sustainable Partners Inc., a diversified energy and publications company that's involved in the development of a number of renewable energy technologies and projects. Wonder if it's a division of Enron. Probably not, huh? We'll ask. We'll see if he can recall. For the last two decades, Harry's worked in cooperation with senior engineers Boeing, Lockheed, BMW, Shell, NASA, and the U.S. Department of Energy. Oh my! In the development of both state-of-the-art and advanced solar, wind, and hydrogen production, storage, transmission, and end-use technologies, his specific focus has been to identify the most cost-effective and renewable energy technologies that could be mass-produced for large-scale hydrogen production. Hydrogen is the only zero-carbon emission universal fuel that can displace fossil and nuclear fuels on a worldwide basis forever. Oh, that's a strong word, forever. This shift from oil to hydrogen is being advocated by hundreds of scientists and engineers from over 82 countries, as well as many major oil companies, including Shell, Chevron, Texaco, and BP. Wow. The Phoenix Project also provides key insights into exponential growth, photobiology, molecular biology, and the inevitable evolution of designer genes. We'll soon be able to switch off the biological mechanisms of aging and disease. Well, well, we can do that. We're going to need a lot of energy. Harry is a graduate of Arizona State University, where his academic interests evolved from get this, history to anthropology to evolutionary biology. Oh, do I have a question for him? Molecular and photobiology, protein evolution, and nanotechnology. Whoo, lots to talk about with Harry. He's been an advisory board member of the International Association for Hydrogen Energy since 1981. Coming right up. All right. Here is Harry Braun. Am I pronouncing your name correctly, Harry?
@@ -654,7 +654,7 @@ You really do believe that?
 Oh, absolutely.
 
 [00:50:22] Art Bell:  
-It's incidentally, by the way, I didn't mean to ask. Sustainable Partners Inc. Not a division of Enron, right?
+It's incidentally, by the way, I did mean to ask. Sustainable Partners Inc. Not a division of Enron, right?
 
 [00:50:29] Harry Braun:  
 Not a division of Enron.
@@ -672,7 +672,7 @@ You have any comments on that story?
 Well, I've known Enron a long time. I've always had you, having been closely associated with them in the past. You always kind of roll your eyes when they come into the room. Couldn't happen to a nicer group in many respects. But I think it's a classic example of if you let people get away with murder, they will.
 
 [00:50:56] Art Bell:  
-All right. Achieve immortality in our span of lives, now those of us that make it, it's going to change a lot of things. I mean, right now, for example, we have what are they saying six over six billion people on the planet? Isn't that about right?
+All right. If we achieve immortality in our span of lives, now those of us that make it, it's going to change a lot of things. I mean, right now, for example, we have what are they saying six over six billion people on the planet? Isn't that about right?
 
 [00:51:17] Harry Braun:  
 It's about right. And we already have too many in many respects. If you look at it in just the global carrying capacity of the earth.
@@ -684,7 +684,7 @@ Well, when I remember when I was eighteen, Harry, I was really in a reproductive
 Yeah, you can't do one without the other, and there's no question that if you switch off the biological mechanisms of aging and allow cells and organisms to continue to regenerate, then you're also going to have to switch off the reproductive components of the DNA until such time as we're off the Earth and heading off into space somewhere on large spacecraft that can accommodate large numbers of
 
 [00:52:30] Art Bell:  
-Say now switch off the biological ability to reproduce.
+You say now switch off the biological ability to reproduce.
 
 [00:52:35] Harry Braun:  
 Yes, that is what you said, right? There's just a few genes that you can switch off, and then you can have all the sex you want, and you won't be reproducing.
@@ -744,7 +744,7 @@ Well, I mean, but either way, we do have a lot of water. So the water part of th
 Because you get the water back anyway.
 
 [00:57:31] Art Bell:  
-But what is significant is the 45 kilowatts that it takes to produce the equivalent to one gallon of gasoline. That's what I want. We're going to break here at the bottom of the hour, and that's exactly what I want to talk about when we get back. I want to understand very thoroughly the economics of this. 45 kilowatts of electricity is quite a bit of electricity. I'm Art Bell, and this is Coast to Coast AM.
+But what is significant is the 45 kilowatts that it takes to produce the equivalent to one gallon of gasoline. That's what I want to know. We're going to break here at the bottom of the hour, and that's exactly what I want to talk about when we get back. I want to understand very thoroughly the economics of this. 45 kilowatts of electricity is quite a bit of electricity. I'm Art Bell, and this is Coast to Coast AM.
 
 Just one little biological genetic switch, and you're 18 again. Well, actually, it would take several of those, but it's doable. Harry Braun says in no, that's 10 to 20 years, and that means we could all live forever, immortality. Well, we are going to need a lot of energy. I've got some really hard questions about this. 45 kilowatts of electricity equals, along with water, one gallon of gasoline, 45 kilowatts. Look, that's a lot of electricity. Questions coming up.
 
@@ -1807,7 +1807,7 @@ Well, I certainly think it's something that will be happening over the next twen
 Yes.
 
 [01:52:04] Harry Braun:  
-When supplies tighten worldwide, is they're going to do? And most of the analysts who look at global oil reserves have been doing this for a long time, and nobody really debates the numbers. In this country, for example, the U.S. has three percent of the known oil reserves. That's it. And our friends in the Middle East, our enemies in the Middle East, depending on how you look at it, they have most of it. And why are we enriching them at our expense?
+When supplies tighten worldwide, as they're going to do. And most of the analysts who look at global oil reserves have been doing this for a long time, and nobody really debates the numbers. In this country, for example, the U.S. has three percent of the known oil reserves. That's it. And our friends in the Middle East, our enemies in the Middle East, depending on how you look at it, they have most of it. And why are we enriching them at our expense?
 
 [01:52:33] Art Bell:  
 So you don't really, you can't really give me a number of years that we could continue to use oil at present, or even the exponential rates you're talking about of increase. How much longer could we use oil? How much is left?
@@ -2010,7 +2010,7 @@ Right, but also scientifically, if you do something, there's always side effects
 There's always a catch.
 
 [02:05:17] Caller 11:  
-Exactly, there's always.
+Exactly, there's always a catch.
 
 [02:05:18] Art Bell:  
 Would we stop all medical research?
