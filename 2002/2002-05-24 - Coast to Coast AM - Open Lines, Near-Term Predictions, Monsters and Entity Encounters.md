@@ -286,7 +286,7 @@ Okay.
 All right.
 
 [00:38:38] Caller 4 (Matt):  
-I just read you a while back to a book about UFOs going into and out of the water called Invisible Residents.
+I referred you a while back to a book about UFOs going into and out of the water called Invisible Residents.
 
 [00:38:45] Art Bell:  
 Oh yes.
@@ -2425,7 +2425,7 @@ You have a good weekend too, and tell everybody out there good night.
 Thank you. Good night.
 
 [02:42:07] Art Bell:  
-That's the way to do it. All right. Here's the song that Crystal Gayle sang for me. On the high desert. Good night.
+That's the way to do it. All right. Here's the song that Crystal Gayle sang for me. From the high desert, good night.
 
 [02:44:41] Art Bell:  
-And finally got the whole thing in. All right, good night, everybody. Once again, and listen, next week, beginning of the week, we've got a guest coming on, and the subject is anti-gravity. He believes he stumbled into it, invented it. Coming up. Good night.
+Well, we finally got the whole thing in. All right, good night, everybody. Once again, and listen, next week, beginning of the week, we've got a guest coming on, and the subject is anti-gravity. He believes he stumbled into it, invented it. Coming up. Good night.
