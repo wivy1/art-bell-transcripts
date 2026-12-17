@@ -1509,7 +1509,7 @@ Thank you so much, Art.
 Good night. That's Doctor Eugene Mallove, editor in chief of Infinite Energy Magazine. They are not minor stakes, are they? Well, I thank you all. And in some markets, we will be back with more in a moment. In other markets, it's good night. I'm Art Bell, and this is CBC.
 
 [02:34:59] Ross Mitchell:  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at seven zero two 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:35:33] Art Bell:  
 Open lines just ahead. Good morning, everybody. It's been funny how old songs come back to haunt you. Would you like to take her breath away? I know how. All right, we are going to open line radio now. Anything you want to talk about is fair game. It's up to you. So if you have something on your mind, that is what this hour is going to be devoted to. Tomorrow night, we're going to be talking to Jim Marrs, who has authored a very, very controversial book called *Alien Agenda*. I'm sure that many of you have heard about it. If not, you certainly will tomorrow night. You're not going to want to miss that. Jim Marrs and *Alien Agenda*. East of the Rockies, you're on the air. Good morning.
