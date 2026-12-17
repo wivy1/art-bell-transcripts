@@ -1640,10 +1640,7 @@ I think that I mean the man that said all that that major that said all that stu
 Are you talking about the Air Force? Are you talking about the Air Force press conference?
 
 [02:31:52] Caller 3:  
-Oh my goodness, Colonel. I'm talking about Colonel
-
-[02:31:55] Caller 4:  
-Haynes.
+Oh my goodness, Colonel. I'm talking about Colonel Haynes.
 
 [02:31:56] Richard C. Hoagland:  
 All right, I'm talking about the government. Art, please be a little gentle here. Please take careful attention.
@@ -1786,19 +1783,19 @@ No, he was on the phone. Remember, they were going to the auditorium to von Karm
 [02:40:34] Art Bell:  
 No, I know, but I mean, he the vice president had to have been in the area because no, no, no, no, he was. Goldin was going to go talk to him on the phone. Okay, Washington. All right, I see. All right, west of the Rockies, you're on the air with Richard C. Hoagland. Hi.
 
-[02:40:46] Caller 5:  
+[02:40:46] Caller 4:  
 Hi, I got a question for Richard.
 
 [02:40:48] Art Bell:  
 Yes.
 
-[02:40:49] Caller 5:  
+[02:40:49] Caller 4:  
 I wanted to know if he thinks that the United States and NASA isn't good enough to land on Mars.
 
 [02:40:57] Art Bell:  
 What do you mean isn't good enough?
 
-[02:40:59] Caller 5:  
+[02:40:59] Caller 4:  
 Technically competent.
 
 [02:41:00] Art Bell:  
@@ -1816,19 +1813,19 @@ Not from my point of view, of course not.
 [02:41:21] Art Bell:  
 Okay, straight answer. First time caller line. You're on the air with Richard C. Hoagland.
 
-[02:41:25] Caller 6:  
+[02:41:25] Caller 5:  
 Hi. Yes. Good evening, Art. Good evening, Richard. Evening. Just wanted to make a comment and want you both of you to think about this. And Richard, good idea on the reversals, by the way. Remind yourselves of the reversals of the NASA people and Haynes. Richard, what you said about Egypt, Phoenix, and Cydonia, Ty, and Larry Hunter, and that ceremony, which he did not go into when you were talking about it. That ceremony is a key, gentlemen. Good evening.
 
 [02:41:57] Art Bell:  
 All right.
 
-[02:41:57] Caller 6:  
+[02:41:57] Caller 5:  
 Well, I guess that's all I wanted to say.
 
 [02:41:59] Art Bell:  
 Okay. You're on the air with Richard C. Hoagland. Hi.
 
-[02:42:03] Caller 7:  
+[02:42:03] Caller 6:  
 Hi. I'd like to agree with Richard very much. Part of me wanted to believe that this was going on, but the whole thing just seemed too slick.
 
 [02:42:16] Richard C. Hoagland:  
@@ -1855,13 +1852,13 @@ No stereo and no digital taking revealed.
 [02:43:20] Art Bell:  
 Yep. Well, they think they're going to be able to correct it, but they let's watch it carefully. Well, so we shall. East of the Rockies, you're on the air with Richard C. Hoagland. Hello.
 
-[02:43:30] Caller 8:  
+[02:43:30] Caller 7:  
 Yes, hello. I have two questions for Richard C. Hoagland.
 
 [02:43:33] Art Bell:  
 All right.
 
-[02:43:34] Caller 8:  
+[02:43:34] Caller 7:  
 Yes, Richard. Hi. I'm calling from West Hartford, Connecticut. I admire you greatly. I've talked to you in the past. I think you're fantastic. Question number one: Could it be possible that the extra fuel on the main bus of the spacecraft was there because there might be a second lander, which could be and then sent around Mars and landed on the twentieth?
 
 [02:43:55] Art Bell:  
@@ -1879,7 +1876,7 @@ Well, in other words, we know what the payload capacity of the Delta is, all rig
 [02:44:23] Art Bell:  
 I see. All right.
 
-[02:44:25] Caller 8:  
+[02:44:25] Caller 7:  
 Second question: Then the point is, the two important points to me seems to be a. Why was that 36-hour delay in relating that course correction? And b. Why was there so much fuel in the first place?
 
 [02:44:37] Art Bell:  
@@ -1891,19 +1888,19 @@ That's right. I mean, no engineer in the right mind overspecs by five to one on 
 [02:44:56] Art Bell:  
 Right. Wildcard line: You're on the air with Richard C. Hoagland. Hello.
 
-[02:45:00] Caller 9:  
+[02:45:00] Caller 8:  
 Yeah, let me turn my radio down.
 
 [02:45:01] Art Bell:  
 By all means, turn it on.
 
-[02:45:03] Caller 9:  
+[02:45:03] Caller 8:  
 Yeah, Art, I'm real pleased to be able to talk to Richard and you. Very interested. I've been watching the Mariner, the Pathfinder, all day. I'm sitting here watching NASA Select right now.
 
 [02:45:15] Art Bell:  
 Right.
 
-[02:45:17] Caller 9:  
+[02:45:17] Caller 8:  
 Basically, yeah, he has some interesting ideas. One of the confounding thing on the so-called STS 94, which should be 84.
 
 [02:45:27] Art Bell:  
@@ -1912,19 +1909,19 @@ No, that's really not true. We can explain that, Richard. Can you explain that w
 [02:45:36] Richard C. Hoagland:  
 Yeah, it has to do with these numbers are assigned to payloads long before flight time, and they would switch and mix and match, and so the numbers have gotten totally out of sync.
 
-[02:45:45] Caller 9:  
+[02:45:45] Caller 8:  
 Yeah, well, this is a replay of the 83 mission. That's right.
 
 [02:45:48] Richard C. Hoagland:  
 That's right.
 
-[02:45:49] Caller 9:  
+[02:45:49] Caller 8:  
 So it's that payload, with the so-called fire starter payload. Yes. Yeah. So that's what they're doing right now. So they just gave it a number out of the order ahead of the shuttle program.
 
 [02:46:02] Art Bell:  
 Yeah, it's a make-up mission.
 
-[02:46:04] Caller 9:  
+[02:46:04] Caller 8:  
 Yeah. Okay. All right. Well, I was really curious about that. The other thing is, are you familiar with the thing about Wake Island?
 
 [02:46:12] Art Bell:  
@@ -1933,25 +1930,25 @@ Huh.
 [02:46:12] Richard C. Hoagland:  
 Wake Island.
 
-[02:46:15] Caller 9:  
+[02:46:15] Caller 8:  
 This spring they had a thing in our local TV, a clip that says Wake Island is now open for tourists for the first time in fifty years. It's been a sequestered national defense site.
 
 [02:46:25] Richard C. Hoagland:  
 I would take lead-lined undershorts.
 
-[02:46:28] Caller 9:  
+[02:46:28] Caller 8:  
 Pardon? Well, they said it had the same perimeters as you have at Groom Lake. No overflights, shootdown orders. Ships warned off 200 miles perimeter.
 
 [02:46:41] Art Bell:  
 Ah, so you're suggesting there were secret things going on on Wake Island, and now it's opening up. He could have been right about that. I really don't know what the status of Wake has been. I know it's been a stop off point for a lot of people during the war.
 
-[02:46:55] Caller 9:  
+[02:46:55] Caller 8:  
 It was.
 
 [02:46:56] Art Bell:  
 Yeah, west of the Rockies. You're on the air with Richard C. Hoagland. Hello.
 
-[02:46:59] Caller 10 (Byron):  
+[02:46:59] Caller 9 (Byron):  
 Hi. I'm Byron in Long Beach, California. What ever became of that dust storm that was a few days was threatening to obscure the landing sites?
 
 [02:47:08] Art Bell:  
@@ -1963,61 +1960,61 @@ Well, no. The project guy tonight said that the opacity is about 0.5, meaning on
 [02:47:50] Art Bell:  
 Gotcha. All right, east of the Rockies, you're on the air with Richard C. Hoagland. Hi.
 
-[02:47:55] Caller 11:  
+[02:47:55] Caller 10:  
 Yeah, I just wanted to know why didn't NASA just come out on the 20th or say that they were going to land on the 20th, instead of saying, okay, it's going to be on July 4th, and you know, do all this.
 
 [02:48:06] Art Bell:  
 Well, the answer to that is a long drawn out one that we have covered extensively in five hour programs. The answer is, and I can give it, saving a lot of trouble here, that there are things that they want to look at in the Cydonia region that they don't want us to look at. Put simply, things that would indicate that we are not alone, or that at one time we were not alone. However, you want to look at it. First time caller line, you're on the air with Richard C. Hoagland.
 
-[02:48:35] Caller 12 (Chad):  
+[02:48:35] Caller 11 (Chad):  
 Hi, Art. This is Chad of Dallas, Texas.
 
 [02:48:38] Art Bell:  
 Hi.
 
-[02:48:38] Caller 12 (Chad):  
+[02:48:38] Caller 11 (Chad):  
 I just wanted to make a comment based upon something that Richard mentioned a little while ago. He was talking about some intelligence that he had about some secret base activity going on in Dallas,
 
 [02:48:49] Art Bell:  
 Right down there where you are. Yes.
 
-[02:48:50] Caller 12 (Chad):  
+[02:48:50] Caller 11 (Chad):  
 Yeah. Well, I live just to the east of Dallas in a place called Deep Ellum, and I have to take 30 into 75 every day. There's a building that's just on the east side of Dallas that just in the last week suddenly has a massive array of satellite dish antennas suddenly installed there. It was something we just noticed today. Actually, I haven't driven there in the last couple of days, and like I said, I take this route all the time. One of the reasons why I kind of look that direction, well, it's the skyline of Dallas for one thing, but there's a lottery Billboard that tells you how much lottery's for in Texas and everything, and the building is just right to the southeast of the Trammell Crow building, and it's not a very conspicuous building, but it is now. There's at least 30 very large, identical antenna, a dish antenna, up there that are Manila colored, and they all face to kind of the southeast, which if you're in Dallas and with the Hale-Bopp and everything that happened last couple of months, I have a tendency to just kind of look up and you know check out the stars and everything, and you know Mars was pretty spectacular about a month ago, and it tracked kind to the southeast of Dallas, so that might be something that can lend some credence to.
 
 [02:50:20] Art Bell:  
 Can you get us some video?
 
-[02:50:22] Caller 12 (Chad):  
+[02:50:22] Caller 11 (Chad):  
 Yeah, sure.
 
 [02:50:23] Art Bell:  
 Yeah, in other words, go. In better yet, take some 35 millimeter photography and some video and get it to us.
 
-[02:50:30] Caller 12 (Chad):  
+[02:50:30] Caller 11 (Chad):  
 Sure. If you just tell me where to mail it to, Art.
 
 [02:50:33] Art Bell:  
 Send it to me.
 
-[02:50:35] Caller 12 (Chad):  
+[02:50:35] Caller 11 (Chad):  
 Is is it on the web page that I have here, your address?
 
 [02:50:39] Art Bell:  
 My look. Do you have a pencil?
 
-[02:50:43] Caller 12 (Chad):  
+[02:50:43] Caller 11 (Chad):  
 Ah yes, somewhere around here, sure.
 
 [02:50:45] Art Bell:  
 Well, if it's going to be difficult, my e. Do you have a computer? Uh huh. Okay. My email address is ArtBell at AOL dot com.
 
-[02:50:55] Caller 12 (Chad):  
+[02:50:55] Caller 11 (Chad):  
 Mhm.
 
 [02:50:55] Art Bell:  
 Or you can get send me email through the website.
 
-[02:51:00] Caller 12 (Chad):  
+[02:51:00] Caller 11 (Chad):  
 Okay. All right.
 
 [02:51:01] Art Bell:  
@@ -2029,13 +2026,13 @@ This is corroborating our other information.
 [02:51:07] Art Bell:  
 Wildcard line, you're on the air with Richard C. Hoagland.
 
-[02:51:11] Caller 13:  
+[02:51:11] Caller 12:  
 Yes, I have a comment, then a question for Richard.
 
 [02:51:14] Art Bell:  
 All right, speak up, good and loud.
 
-[02:51:16] Caller 13:  
+[02:51:16] Caller 12:  
 Okay. The comment is, it seems to me that this was a conspiracy. Someone asked why NASA would stage a conspiracy. Seems to me it should be a good way to channel an awful lot of money into some sort of black project. And the question for Richard is, there's a photograph of one of the astronauts' footprint in on the moon. I was wondering how the footprint could be made with lack of any sort of moisture.
 
 [02:51:45] Art Bell:  
