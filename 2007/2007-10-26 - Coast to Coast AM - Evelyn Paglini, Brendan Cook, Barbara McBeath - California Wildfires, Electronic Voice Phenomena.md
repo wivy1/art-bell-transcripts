@@ -257,7 +257,7 @@ Hold it right there. Hold it right there. We'll be right back. George was just a
 Yes, you can. Mass consciousness, the experiments that you have done, if they are focused and done correctly, can be a great benefit. People listening to their own intuition, their own psychic ability, which their consciousness is being raised. People now are getting warning signals and are starting to heed them, and that certainly is going to be a benefit. So there are many ways that you can alter. Be forewarned is forearmed.
 
 [00:22:06] Art Bell:  
-Okay. Well, then, if you were able to pin down the next major disaster, which you have not yet done, you see it coming, but you don't know quite what it is yet. But if you did, then it really might be worth a mass consciousness experiment, which I don't jump lightly into to try to alter it. Of course, I suppose if we did that, people would say, "Well, you know, was never going to happen anyway." But that issue aside, you've hit so many on the head that I think it would be probably worth a try. And I don't jump into those experiments lightly.
+Okay. Well, then, if you were able to pin down the next major disaster, which you have not yet done, you see it coming, but you don't know quite what it is yet. But if you did, then it really might be worth a mass consciousness experiment, which I don't jump lightly into to try to alter it. Of course, I suppose if we did that, people would say, "Well, you know, it was never going to happen anyway." But that issue aside, you've hit so many on the head that I think it would be probably worth a try. And I don't jump into those experiments lightly.
 
 [00:22:39] Evelyn Paglini:  
 Neither would I, but if I felt that there was something that really needed our attention, I certainly would try it.
@@ -728,7 +728,7 @@ Yep. Yeah.
 So people who are doubters find out very quickly that this is real. Now, other people will say, "Isn't it possible that it would be a radio station somehow getting picked up in the circuitry or whatever, and that's what you're hearing?" And what traditionally has been your response to that?
 
 [00:53:30] Brendan Cook:  
-There, you know, originally I was a skeptic. I didn't believe this. I thought there's just no way. There's no way you're going to go to a cemetery at one o'clock in the morning, basically start talking to yourself, and expect to hear anything. And until I got that first voice, I was like, you know, there's just no way. But when I heard the first voice, I was. I mean, it's almost life changing because all of a sudden you're like, well, there is something. There's, you know, whether it's ghost or whatever, there's something there, and you know. Then again, being very rational about it, I was trying to figure out, well, what could it be? Could it be radio transmission? Could it be, you know, we've heard baby monitors because we pick up kids' voices. They could be baby monitor. The problem with that is when you start getting the contemporary information, you start getting voices that respond to you or what's going on at the time. You know, the odds of that being a skip transmission or anything like that-it's just I don't buy it.
+There, you know, originally I was a skeptic. I didn't believe this. I thought there's just no way. There's no way you're going to go to a cemetery at one o'clock in the morning, basically start talking to yourself, and expect to hear anything. And until I got that first voice, I was like, you know, there's just no way. But when I heard the first voice, I was. I mean, it's almost life changing because all of a sudden you're like, well, there is something. There's, you know, whether it's a ghost or whatever, there's something there, and you know. Then again, being very rational about it, I was trying to figure out, well, what could it be? Could it be radio transmission? Could it be, you know, we've heard baby monitors because we pick up kids' voices. They could be baby monitor. The problem with that is when you start getting the contemporary information, you start getting voices that respond to you or what's going on at the time. You know, the odds of that being a skip transmission or anything like that-it's just I don't buy it.
 
 [00:54:34] Art Bell:  
 Extremely low. I don't buy it either. I think that what you're getting is absolutely legitimate. I've never quite figured out what it means about life after death. I think it does confirm that there is some continuation of consciousness after death. It does confirm that, but it doesn't so much confirm the nature of it. Or would you two say you have kind of figured it out?
@@ -764,7 +764,7 @@ It's G H O S T P I X dot com.
 Okay, and on there you've got not only recordings, but you've got photographs and video as well. Correct.
 
 [00:56:20] Brendan Cook:  
-Yep. And we were actually just now we've just completely redesigned, revamped the site, so should be a lot easier to navigate for everybody.
+Yep. And we were actually just now we've just completely redesigned and revamped the site, so it should be a lot easier to navigate for everybody.
 
 [00:56:30] Art Bell:  
 All right. Again, they don't make money doing this, folks. Their motives, I believe, are absolutely pure. Their methods, I think, are. Let's see what's the right word for that. Your methods, I would call them, also pure, I guess. I, in other words, there's nothing. There's nothing on these various devices that you use for recording, that would somehow be left over. We're not hearing an echo of something that had been previously recorded, correct?
@@ -782,7 +782,7 @@ All right. This first one is from Virginia City in Nevada. I'm sure you know whe
 Oh yes.
 
 [00:57:26] Brendan Cook:  
-There's a house there. It's actually a hotel now called the Brewery Lodge. Built in, I believe, eighteen twenty something like that. We actually did an overnight investigation in this, in this house and had some interesting happenings.
+There's a house there. It's actually a hotel now called the Brewery Lodge. Built in, I believe, eighteen twenty something like that. We actually did an overnight investigation in this, in this house, and it had some interesting happenings.
 
 [00:57:44] Art Bell:  
 Okay. As a matter of fact, I guess we're going to get about six recordings that were done at this Brewery Lodge.
@@ -812,7 +812,7 @@ And it's part of the Gold Hill Hotel now that they've incorporated this brewery 
 Yeah, why did you go here?
 
 [00:58:33] Brendan Cook:  
-There had been we had reports that people emailing into us saying that they had stayed there and they had seen things, and so obviously you know if we get enough reports about a certain location, we will call the place that they haven't contacted us saying, "Hey, you know we've had these reports. Would you mind if we come out and look at it?"
+There had been we had reports that people emailing into us saying that they had stayed there and they had seen things, and so obviously you know if we get enough reports about a certain location, we will call the place that they haven't contacted us saying, "Hey, you know we've had these reports. Would you mind if we come out there and look at it?"
 
 [00:58:52] Art Bell:  
 All right, we're not going to have enough time, so tonight we're going to go to a brewery lodge, then a mausoleum, Deer Lodge, an exchange, whatever that is, a witch's house, and then I guess a mortician's. So you can see the kind of places that these two pick. I've asked this before, and there's no real reason to, for example, go to a cemetery. Though one can readily expect that in a cemetery you would encounter those who have passed on. In a moment, we'll begin. My guests are Brendan Cook and Barbara McBeath. They comprise GIS, and in a moment, we're going to launch into voices from the other side. Some of what you're about to hear is going to freak you out. I really would be interested in what some of you conclude it is you're hearing. Feel free to email me `artbell@mindspring.com`, `artbell@aol.com`. After the program, I'd like to know what you conclude from what you're about to hear, and so it begins. To the Brewery Lodge. And number 1, what are we about to hear, folks?
@@ -977,7 +977,7 @@ That's pretty much all we can say about that.
 Okay. We don't need to identify it beyond that. The first one in the mausoleum, then.
 
 [01:05:55] Brendan Cook:  
-All right. Now this one, you're going to hear me say, all right, let's go see if Barb's upstairs, and of course I'm in the basement, the mausoleum, talking to another member, and we thought we heard something upstairs at the time, so we wanted to see if it was Barbara making this noise, and then you're going to hear a kid say, "I can't see."
+All right. Now this one, you're going to hear me say, all right, let's go see if Barb's upstairs, and of course I'm in the basement of the mausoleum talking to another member, and we thought we heard something upstairs at the time, so we wanted to see if it was Barbara making this noise, and then you're going to hear a kid say, "I can't see."
 
 [01:06:16] Art Bell:  
 Oh, these worry me. Here we go.
@@ -1987,7 +1987,7 @@ How often? Out of curiosity.
 Oh,
 
 [01:54:56] Barbara McBeath:  
-It happens. I mean, you know, I mean, the majority of time we're pretty lucky, and one of us will record something. You know, but there have been occasions when we've gone to a location that we have recorded EVPs before, and we won't get anything. None of us, you know, will get any kind of recording. So it happens, and I don't know what the conditions are.
+It happens. I mean, you know, I mean, the majority of the time we're pretty lucky, and one of us will record something. You know, but there have been occasions when we've gone to a location that we have recorded EVPs before, and we won't get anything. None of us, you know, will get any kind of recording. So it happens, and I don't know what the conditions are.
 
 [01:55:18] Art Bell:  
 Well, on the one hand, you have said in the past that you can get recordings anywhere,
@@ -2218,7 +2218,7 @@ Now, and you know what's interesting? Barbara brought this up tonight to me. Thi
 They have a big monument
 
 [02:08:51] Brendan Cook:  
-Thing there, but it was where the Mormons, you know, originally settled in the Salt Lake Valley. And this was recorded in. It was called the Kimball House, which was actually a prophet of the Mormon Church, and it was recorded right next to his first wife's bedroom. Oh, so I mean, take it what you will. It's obviously a woman's voice, and recorded right next to her bedroom.
+Thing there, but it was where the Mormons, you know, originally settled in the Salt Lake Valley. And this was recorded in. It was called the Kimball House, which was actually a prophet of the Mormon Church, and it was recorded right next to his first wife's bedroom. Oh, so I mean, take of it what you will. It's obviously a woman's voice, and recorded right next to her bedroom.
 
 [02:09:12] Art Bell:  
 Could be the first wife, then.
@@ -2688,7 +2688,7 @@ Okay,
 Yeah, that and a little ghost thing that I encountered when I was living in Butte, Montana. Me and my cousin were walking down to my other cousin's house, and there's this little bridge over a street. And as we were like 20, 25 feet, I saw something out of the top of my eye, and I looked up, and I saw a girl there with reddish hair that was kind of half naked on top, and she was looking at us.
 
 [02:29:57] Caller 17 (Mark):  
-And when I looked up, and I saw her like that. I was kind of freaked out, and I asked her, "Like, are you okay? What happened?" Like that, and she just looked at me with like freaked out too, like she was surprised that I could see her when I was talking to her.
+And when I looked up, and I saw her like that. I was kind of freaked out, and I asked her, "Like, are you okay? What happened?" Like that, and she just looked at me and was, like, freaked out too, like she was surprised that I could see her when I was talking to her.
 
 [02:30:12] Brendan Cook:  
 Really,
@@ -2799,7 +2799,7 @@ No, no, we present everything that we do as free on our website. You can go ther
 This isn't our purpose to make money, so.
 
 [02:34:30] Caller 20 (Gay):  
-Well, I didn't mean for making money. I just thought, you know, be on your website. Do you do follow up? Is that would that be kosher?
+Well, I didn't mean for making money. I just thought, you know, it'd be on your website. Do you do follow up? Is that would that be kosher?
 
 [02:34:38] Brendan Cook:  
 Oh yeah,
