@@ -226,7 +226,13 @@ Oh, please! Oh, please! No, don't start putting me in that league. No, no. You w
 Why are you being so modest?
 
 [00:27:31] Art Bell:  
-Because I am, sir. Thank you very much for the call. But no, no, don't do that. I'm not in that league. Don't. Wouldn't ever begin to think so, and don't need you telling me that I'm not. And I just do a talk show. That's all. And my contribution, I'll be well to be remembered, you know, at all in some circles. But the Beatles, huh? Huh? The Beatles changed everything forever. Bless them. East of the Rockies, you're on the air. Hello. Hello. Yes, yes, yes.
+Because I am, sir. Thank you very much for the call. But no, no, don't do that. I'm not in that league. Don't. Wouldn't ever begin to think so, and don't need you telling me that I'm not. And I just do a talk show. That's all. And my contribution, I'll be well to be remembered, you know, at all in some circles. But the Beatles, huh? Huh? The Beatles changed everything forever. Bless them. East of the Rockies, you're on the air.
+
+[00:28:06] Caller 6 (Ryan):  
+Hello. Hello?
+
+[00:28:09] Art Bell:  
+Yes, yes, yes.
 
 [00:28:10] Caller 6 (Ryan):  
 Oh gosh, Ryan here.
