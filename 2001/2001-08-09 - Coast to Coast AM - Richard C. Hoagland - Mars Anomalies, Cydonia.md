@@ -1247,10 +1247,10 @@ Yes, it's gorgeous. It really is. One of the things I missed when I lived in San
 Yeah.
 
 [01:01:23] Richard C. Hoagland:  
-And we had thunderstorms, and everybody got up. The whole city-Berkeley, Oakland-they all, everybody, waked everybody. They call everybody, and there was a huge all-night block party, as people watched lightning, and rain, and heard thunder.
+And we had thunderstorms, and everybody got up. The whole city-Berkeley, Oakland-they all, everybody, waked everybody. They called everybody, and there was a huge all-night block party as people watched lightning and rain and heard thunder.
 
 [01:01:38] Art Bell:  
-Well, I don't have block parties here, Richard. We have it occasionally. This is the month when we get it. When you have a hundred-foot tower in your backyard during a big thunderstorm, you don't go observe the. Well, you do, but you sit out there and mostly pray. Please don't hit my tower.
+Well, I don't have block parties here, Richard. We have it occasionally. This is the month when we get it. When you have a hundred-foot tower in your backyard during a big thunderstorm, you don't go observe the... Well, you do, but you sit out there and mostly pray, "Please don't hit my tower."
 
 [01:01:54] Richard C. Hoagland:  
 I know the feeling. Remember, I'm 8,000 feet, and I have electronic gadgets like you do.
@@ -1280,22 +1280,22 @@ All right. We're also going to have some very interesting photographs for you, p
 I remember when we could do radio and not have to worry about the pictures.
 
 [01:02:52] Art Bell:  
-Well, look, there's nothing like pictures to punctuate what it, whatever you're saying, Richard. No, no, no.
+Well, look, there's nothing like pictures to punctuate what it... whatever you're saying, Richard.
 
 [01:02:59] Richard C. Hoagland:  
-I mean, I'm obviously, you know, tongue in cheek here because we have developed through, you know, your show this incredible combined medium.
+No, no, no. I mean, I'm obviously, you know, tongue-in-cheek here because we have developed through, you know, your show this incredible combined medium.
 
 [01:03:08] Art Bell:  
 Yeah.
 
 [01:03:08] Richard C. Hoagland:  
-You know, remember we did the first internet radio simulcast.
+You know, remember we did the first internet radio simulcast?
 
 [01:03:12] Art Bell:  
 I remember. They absolutely should be combined, and I will continue to combine them as long as I'm here, increasing that every time I get an opportunity. Anyway, then there's this gas thing on Mars. I want to understand that controversy, Richard.
 
 [01:03:24] Richard C. Hoagland:  
-Well, this all right. This segues nicely because, as I said in '76, there I was at the JPL with Gene on my right, Eric on my left, and 1,500 friends watching Viking land. Now, Viking was built by NASA as the search for life on Mars for a good reason.
+Well, this all right. This segues nicely because, as I said in '76, there I was at the JPL with Gene on my right, Eric on my left, and 1,500 friends watching Viking land. Now, Viking was billed by NASA as a search for life on Mars for a good reason.
 
 [01:03:42] Art Bell:  
 Right.
