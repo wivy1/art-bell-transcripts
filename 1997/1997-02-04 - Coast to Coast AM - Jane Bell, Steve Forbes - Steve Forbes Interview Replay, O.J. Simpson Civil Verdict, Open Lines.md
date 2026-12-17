@@ -1531,7 +1531,7 @@ Hi.
 Hi.
 
 [01:20:22] Caller 21 (Dean):  
-You know, Mom has art. Yeah, Mom has a lovely voice. She sounds like the sweetest person. You listen a lot to Art. I'd like to know what's your favorite subject. He covers so many things. I've listened to her for a long time, and he's he's gotten rather rather upset with stuff like Gulf War syndrome and looks like some kind of conspiracy that, but with aliens and all the different subjects, what you like the best?
+You know, Mom has art. Yeah, Mom has a lovely voice. She sounds like the sweetest person. You listen a lot to Art. I'd like to know what's your favorite subject. He covers so many things. I've listened to Art for a long time, and he's he's gotten rather rather upset with stuff like Gulf War syndrome and looks like some kind of conspiracy that, but with aliens and all the different subjects, what do you like the best?
 
 [01:20:55] Art Bell:  
 All right. Is there a question? What do you like?
@@ -1543,7 +1543,7 @@ That's for me.
 No.
 
 [01:20:59] Jane Bell:  
-Well, I listen every night, and I find the mix fascinating. I mean, if you talked about politics all the time, I think I like politics, but I think I'd be bored. And it's- the show is a constant surprise to me.
+Well, I listen every night, and I find the mix fascinating. I mean, if you talked about politics all the time, I think I like politics, but I think I'd be bored. And this show is a constant surprise to me.
 
 [01:21:14] Art Bell:  
 Me too.
@@ -2232,7 +2232,7 @@ Rochester. Rochester, New York.
 Okay.
 
 [01:43:12] Caller 34 (Fred):  
-I'm an abductee. Got a few stories to tell you. Seen a white buffalo when I was nine years old. I could go on forever, but I enjoy your program. We'll get into it some other time.
+I'm an abductee. Got a few stories to tell you. I've seen a white buffalo when I was nine years old. I could go on forever, but I enjoy your program. We'll get into it some other time.
 
 [01:43:22] Art Bell:  
 All right.
@@ -4116,7 +4116,7 @@ I'm on the air. Okay, how you doing there?
 I'm doing.
 
 [02:47:04] Caller 65:  
-Oh, the best of the Bell family, the whole clan. There, your mom. I did want to ask her a question about when you were a child. What was more fascinating to you nature, was it the skies, the desert, the forest, the ocean seas, or could you remember?
+Oh, the best of the Bell family, the whole clan. There, your mom. I did want to ask her a question about when you were a child. What was more fascinating to you with nature? Was it the skies, the desert, the forest, the ocean seas, or could you remember?
 
 [02:47:21] Art Bell:  
 At what age?
