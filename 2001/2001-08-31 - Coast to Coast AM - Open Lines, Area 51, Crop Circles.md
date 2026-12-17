@@ -862,7 +862,7 @@ I heard about this. Yes.
 Okay. Las Vegas time is going to be at 5:01 a.m.
 
 [00:58:54] Art Bell:  
-Excellent time.
+Excellent time for that.
 
 [00:58:55] Caller 14:  
 That's when it's going to disappear. It'll reappear on the other side at 6:23.
@@ -871,7 +871,7 @@ That's when it's going to disappear. It'll reappear on the other side at 6:23.
 Oh, that's a perfect time for me.
 
 [00:59:00] Caller 14:  
-Yeah, yeah. It'll be a little earlier here in Oklahoma, but that's going to be easy. And if you've never seen anything like that, this is going to knock your eyes.
+Yeah, yeah. It'll be a little earlier here in Oklahoma, but that's going to be easy. And if you've never seen anything like that, this is going to knock your eyes out.
 
 [00:59:07] Art Bell:  
 Telescopes are really cool.
@@ -889,19 +889,19 @@ I sent you some mail on it, some snail mail, so you'll probably get it. You'll s
 That was really nice of them.
 
 [00:59:23] Caller 14:  
-Oh, it was. It was. That was real nice of them to do that for. Okay, that's one target. Okay, the second target. You get off work tonight. Drag that six-inch out. Chase down a little comet. It was discovered back in August.
+Oh, it was. It was. That was real nice of them to do that for you. Okay, that's one target. Okay, the second target. You get off work tonight. Drag that six-inch out. Chase down a little comet. It was discovered back in August.
 
 [00:59:35] Art Bell:  
 Oh.
 
 [00:59:36] Caller 14:  
-And it's should be according to the maps. They're claiming on the first of September, which I'm hoping that'll be. Usually they set those for the morning, the night of the day before, in the morning of. Right below Jupiter. Now the moon's not quite full; won't be full till Sunday night, but it's still it's blocking. This is a real dim thing. Real small, and it should be directly below Jupiter.
+And it should be, according to the maps. They're claiming on the first of September, which I'm hoping that'll be. Usually they set those for the morning, the night of the day before, in the morning of. Right below Jupiter. Now the moon's not quite full; won't be full till Sunday night, but it's still, it's blocking. And this is a real dim thing. Real small, and it should be directly below Jupiter.
 
 [00:59:57] Art Bell:  
 Yeah, there's a lot of moonlight out there, right?
 
 [00:59:59] Caller 14:  
-There you know, like I say, it won't be full till Sunday night, but there's enough to wipe a lot of stuff out. It's very, very dim. It's only about tenth magnitude, which is that's within range of that six inch.
+There is. You know, like I say, it won't be full till Sunday night, but there's enough to wipe a lot of stuff out. It's very, very dim. It's only about tenth magnitude, which is that's within range of that six inch.
 
 [01:00:09] Art Bell:  
 Oh, sure.
