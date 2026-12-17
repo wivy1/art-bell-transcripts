@@ -487,7 +487,7 @@ Reverse engineering.
 Now, what that means is you've got something and you don't know what it is or where it came from, and you, in effect, try to figure it out in reverse. Instead of inventing, you're sort of trying to figure out how it was invented.
 
 [00:46:33] Dan:  
-Yeah, a good example would be back in the ' 70s, a MiG was flown into the China area, I believe, not China, but so I guess into Hong Kong or one of those areas.
+Yeah, a good example would be back in the '70s, a MiG was flown into the China area, I believe, not China, but so I guess into Hong Kong or one of those areas.
 
 [00:46:47] Art Bell:  
 All right.
@@ -638,7 +638,7 @@ Well, basically, I'll try to use simpler terms. A lifting body could be consider
 The reason I referred to the material from a lifting body is some of the tests that I was able to conduct over a two-week period with the the material itself. Bismuth is a very, as I call it, phenomenal product that hasn't been discussed virtually at all in the aerospace industry, or in a good portion of the publications.
 
 [00:55:33] Art Bell:  
-Well, there's a very interesting aspect to this, Dan. There was a lot of discussion about bismuth in the early ' 70s, and there were a number of scientific papers published, leading in the directions of discussion with regard to its anti-gravitic nature, and so forth and so on. And then all of a sudden, all papers and all information on bismuth simply disappeared and stopped being published, and there hasn't been anything since. And everybody we're talking to is incredibly tight-lipped about it.
+Well, there's a very interesting aspect to this, Dan. There was a lot of discussion about bismuth in the early '70s, and there were a number of scientific papers published, leading in the directions of discussion with regard to its anti-gravitic nature, and so forth and so on. And then all of a sudden, all papers and all information on bismuth simply disappeared and stopped being published, and there hasn't been anything since. And everybody we're talking to is incredibly tight-lipped about it.
 
 [00:56:07] Dan:  
 Yeah, and that's interesting. There was an individual that published a series of three patents back in, I believe 1971 through 1973.
@@ -2023,7 +2023,7 @@ Past the refinery.
 Yes, sir.
 
 [02:13:16] Caller 26 (Bruce):  
-Okay, and this goes back to the ' 60s, but it is in reference to UFOs, not not Art's Parts.
+Okay, and this goes back to the '60s, but it is in reference to UFOs, not not Art's Parts.
 
 [02:13:28] Art Bell:  
 Well, there may not be a discernible difference. We'll find out. I'm
@@ -2187,10 +2187,10 @@ I suggest that he does go public right away.
 Well, he sort of has. He can go the rest of the way. I gave him the opportunity, and he said he'd think about it to give his last name. I'm not sure it's necessary now because we have a fax with his name and all the information about him, and a lot of other information we've received previously. So, in a way, he's already protected. But he may want to go all the way.
 
 [02:20:24] Caller 29:  
-I think he should. I was kind of got wrapped up in a little problem in Central America in the late ' 80s, and
+I think he should. I was kind of got wrapped up in a little problem in Central America in the late '80s, and
 
 [02:20:32] Art Bell:  
-There were a lot of problems in Central America in the late ' 80s.
+There were a lot of problems in Central America in the late '80s.
 
 [02:20:34] Caller 29:  
 Yeah, we were going to go public with something about some soldiers down there.
@@ -2208,7 +2208,7 @@ And maybe we'll try and pull it out of you here in a moment. But this is my Satu
 Well, that is the Dreamland theme. Dreamland runs seven to ten Pacific time on Sunday. This Sunday, Curt Sutherly, author of *Strange Encounters: UFOs, Aliens and Monsters Among Us*, it should be a winner. Coming up this Sunday, along with the latest report on Art's Parts, the affectionate name assigned to those Roswell fragments allegedly sent to me. And if you don't have Dreamland, if your radio station does not carry Dreamland, in a nice, polite voice, call them up and ask them to carry it. Radio stations, by the way, Dreamland now 201 affiliates. This program at 277 affiliates. For those of you keeping track of such things, radio stations can delay broadcast Dreamland if they wish, which means they can record it as it comes down the network. Shoot at seven o'clock Pacific, and delay broadcasted if they wish. So, you might suggest that to your radio station in case they've got something they're running on Sunday that interferes in some way. Back now to our friend, and we're going to now drag all kinds of secrets from him about Central America.
 
 [02:22:47] Caller 29:  
-Oh, not too many secrets, Art. Not too many secrets. No, we were going to go public with. I was a fire team leader in Central America in the late ' 80s.
+Oh, not too many secrets, Art. Not too many secrets. No, we were going to go public with. I was a fire team leader in Central America in the late '80s.
 
 [02:22:55] Art Bell:  
 Yes, sir.

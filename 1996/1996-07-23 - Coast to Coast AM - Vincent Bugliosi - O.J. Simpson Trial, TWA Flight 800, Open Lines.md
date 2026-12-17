@@ -805,7 +805,7 @@ Or just just Democrats in general?
 Just in general, because what they're saying is that we we don't want to hurt the children. Every every political argument, it's about the children. And on Clinton's air on on the on the 800 airplane, you're going to start seeing seeing the president's plane using. They're going to be dropping flares on takeoff from now on.
 
 [01:34:18] Art Bell:  
-Man, all right, thank you. Well, if it gets to the point where they've got to start dropping chaff and and flares when the president takes off in Air Force One. Well, then we've turned a corner in this country, a sharp corner. Hey, listen, I just got a very interesting call from James at KFAB, our monster of an affiliate in Omaha, and he played me a report, a most remarkable report, about something going on down in Florida. Police in South Florida are now, at this hour, hunting for and brace yourself, an animal that is killing pets and clawing cars. I'm serious, killing pets and clawing cars. Something out there put deep claw marks in a ' 94 Lexus. Deep scratches. They've recovered footprints, large claw footprints, and they've got hair samples, and they're presently testing them. And I thought I would let you know. And so I want to talk to somebody in South Florida. I want to get an update on this. What the hell's going on in South Florida? So would everybody on my East of the Rockies line please leave it alone for a minute? I want the people in South. I want to get an update on this. What could put deep claw marks in a ' 94 Lexus? No kitty cat, big or little, that I know about. I'm serious about this. Just cleared CBS story. I heard the actuality myself, so I'm telling you, I'm telling you, this really is going on. And I want to thank James at KFAB, our [unclear: McGungus] affiliate in Omaha, for calling this to my attention. So please, the East of our Rockies line, South Florida only, at 1-800-825-5033. South Florida only. With so many listeners out there, it's getting very hard to restrict lines, but I still am compelled to try. South Florida only, 1-800-825-5033. You might want to confirm for me that I've got the details of this story roughly correct. Yikes! First time caller line, you're on the air. Hi, how
+Man, all right, thank you. Well, if it gets to the point where they've got to start dropping chaff and and flares when the president takes off in Air Force One. Well, then we've turned a corner in this country, a sharp corner. Hey, listen, I just got a very interesting call from James at KFAB, our monster of an affiliate in Omaha, and he played me a report, a most remarkable report, about something going on down in Florida. Police in South Florida are now, at this hour, hunting for and brace yourself, an animal that is killing pets and clawing cars. I'm serious, killing pets and clawing cars. Something out there put deep claw marks in a '94 Lexus. Deep scratches. They've recovered footprints, large claw footprints, and they've got hair samples, and they're presently testing them. And I thought I would let you know. And so I want to talk to somebody in South Florida. I want to get an update on this. What the hell's going on in South Florida? So would everybody on my East of the Rockies line please leave it alone for a minute? I want the people in South. I want to get an update on this. What could put deep claw marks in a '94 Lexus? No kitty cat, big or little, that I know about. I'm serious about this. Just cleared CBS story. I heard the actuality myself, so I'm telling you, I'm telling you, this really is going on. And I want to thank James at KFAB, our [unclear: McGungus] affiliate in Omaha, for calling this to my attention. So please, the East of our Rockies line, South Florida only, at 1-800-825-5033. South Florida only. With so many listeners out there, it's getting very hard to restrict lines, but I still am compelled to try. South Florida only, 1-800-825-5033. You might want to confirm for me that I've got the details of this story roughly correct. Yikes! First time caller line, you're on the air. Hi, how
 
 [01:37:03] Caller 6:  
 You doing,
@@ -856,7 +856,7 @@ Well, you you know what I want to know about. I this story. we've got a story th
 Miami.
 
 [01:39:43] Art Bell:  
-Miami. We've got a story. I don't know exactly where a South Florida town is. All it says they won't define it. That there's some creature killing people's pets, but more interestingly, leaving deep claw marks in the ' 94 Lexus car. Now, what does that?
+Miami. We've got a story. I don't know exactly where a South Florida town is. All it says they won't define it. That there's some creature killing people's pets, but more interestingly, leaving deep claw marks in the '94 Lexus car. Now, what does that?
 
 [01:40:02] Caller 7:  
 I haven't heard anything about that.
@@ -964,7 +964,7 @@ Oh my! Then
 She takes that dog out in the car because she's afraid to walk in the neighborhood.
 
 [01:42:10] Art Bell:  
-I don't know what the hell would put deep scratch or even could put deep scratch marks in a ' 94 Lexus, for heaven's sakes.
+I don't know what the hell would put deep scratch or even could put deep scratch marks in a '94 Lexus, for heaven's sakes.
 
 [01:42:17] Caller 10:  
 Well, they showed part of the bumper, and it was like torn apart.

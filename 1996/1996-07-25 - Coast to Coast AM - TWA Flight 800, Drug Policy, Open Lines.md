@@ -734,7 +734,7 @@ You know, I just wanted to call you and comment on that nitwit Charlie from Sout
 Yes. And
 
 [00:53:31] Caller 11 (Scott):  
-What is so difficult about seeing that these people in the White House, the thing they're doing wrong is not admitting that what they did was wrong. All they're doing is saying, "So what? I smoked pot back in the ' 70s." Well, I, I
+What is so difficult about seeing that these people in the White House, the thing they're doing wrong is not admitting that what they did was wrong. All they're doing is saying, "So what? I smoked pot back in the '70s." Well, I, I
 
 [00:53:47] Art Bell:  
 Frankly think it's close to the time when both sides regarding pot ought to drop the whole thing. That's the only part that I thought he was right about. We've got a whole generation. Look, a lot of people that smoke pot. Let's get down to cases here. All right, a lot of people that, when they were in their teens, smoked pot because it was a thing to do, have now grown up, become wiser, and have become conservatives. Another group of them never got wiser, remained liberals. Both sides, probably the majority of them, or a good half half of them anyway, of the whole generation, smoke pot. So it's probably time to stop on both sides. I I really do agree with that. The only thing that I found ridiculous, like the rest of the country, is the " I didn't inhale" part.
@@ -1535,7 +1535,7 @@ Yeah, I was kind of surprised. I'd never heard anyone mention the Biefeld-Brown 
 Well, I don't know if anything is obvious. It is a trail to follow.
 
 [01:37:15] Caller 22 (Don):  
-Well, the the Biefeld-Brown effect has been known since the ' 30s, and you know the the first tests were done with X rays, and a lot of the first landing sites quote unquote UFOs had radiation at the at the landing sites, high levels of it. Which I think that might have something to do with it. I think that possibly many of these are our own.
+Well, the the Biefeld-Brown effect has been known since the '30s, and you know the the first tests were done with X rays, and a lot of the first landing sites quote unquote UFOs had radiation at the at the landing sites, high levels of it. Which I think that might have something to do with it. I think that possibly many of these are our own.
 
 [01:37:46] Art Bell:  
 It's entirely possible. It's entirely possible. I I just don't rule that out at all.
@@ -2987,7 +2987,7 @@ You know, we we really haven't gone into that yet. We're going to do that one of
 Okay, well, hey, I enjoy your show, and thank you for being on for me. You've caused me severe insomnia by now, but
 
 [02:34:15] Art Bell:  
-All right, thank you. I'll tell you what we have done. This is a secret for those of you that are going on going to Russia and Scandinavia with me. I shouldn't say this because it should be a surprise, but we have made up a special six color memorial T-shirt for the ' 96 tour of Russia and Scandinavia. It is beautiful, absolutely beautiful, and I could describe it, but that part I will keep secret. How's that? East of the Rockies, you're on the air. Hello.
+All right, thank you. I'll tell you what we have done. This is a secret for those of you that are going on going to Russia and Scandinavia with me. I shouldn't say this because it should be a surprise, but we have made up a special six color memorial T-shirt for the '96 tour of Russia and Scandinavia. It is beautiful, absolutely beautiful, and I could describe it, but that part I will keep secret. How's that? East of the Rockies, you're on the air. Hello.
 
 [02:34:51] Caller 42 (Marcia):  
 Oh, all right. Yes, this is Marcia in Tennessee.

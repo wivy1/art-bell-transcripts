@@ -299,7 +299,7 @@ I'll pull it down and have a listen.
 All right, good. Yeah, by it's in the first half hour of Dreamland last Sunday. Let's go.
 
 [00:32:53] Stan Deyo:  
-Because I told you before, I really think that what you've got there is is is real parts from something at Roswell because In ' 62, I think it was, or ' 61, whenever I was talking that young fella in Dallas, his dad recovered something that had layers or pieces to it. Till I saw that in your report, till that last piece came in with a layered surface,
+Because I told you before, I really think that what you've got there is is is real parts from something at Roswell because In '62, I think it was, or '61, whenever I was talking that young fella in Dallas, his dad recovered something that had layers or pieces to it. Till I saw that in your report, till that last piece came in with a layered surface,
 
 [00:33:12] Art Bell:  
 Yes,

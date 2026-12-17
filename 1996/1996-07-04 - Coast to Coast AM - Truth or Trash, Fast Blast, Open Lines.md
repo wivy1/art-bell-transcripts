@@ -1412,7 +1412,7 @@ Yes, I saw two guys standing by the car, well over eight feet tall, probably fou
 Big guys.
 
 [01:04:44] Caller 37 (Lance):  
-Yeah, big was dressed in black. Biggest guys I ever saw in my life. I was in a ' 57 Chevrolet doing about seventy miles an hour down the causeway, and
+Yeah, big was dressed in black. Biggest guys I ever saw in my life. I was in a '57 Chevrolet doing about seventy miles an hour down the causeway, and
 
 [01:04:53] Art Bell:  
 Well, wait a minute now. Did you stop?
@@ -3233,7 +3233,7 @@ Yes, Art. I just like to tell you that I love your show. This first time I've ev
 Probably every now and then. Keep listening. First time caller line, you're on the air.
 
 [02:13:46] Caller 115:  
-Bob Dole and Admiral Stockdale in ' 96.
+Bob Dole and Admiral Stockdale in '96.
 
 [02:13:52] Art Bell:  
 Wildcard line, you're on the air. Hello.
@@ -3817,7 +3817,7 @@ I got a question for you. Is Doctor Pepsi going to be on any time in the near di
 In the near distant future, yes. West of the Rockies, you're on the air.
 
 [02:34:08] Caller 191:  
-Yeah, for those HP Lovecraft fans out there, Cthulhu and Yog-Sothoth for President ' 96.
+Yeah, for those HP Lovecraft fans out there, Cthulhu and Yog-Sothoth for President '96.
 
 [02:34:13] Art Bell:  
 All right, first time caller line. Hi,
