@@ -1637,7 +1637,7 @@ And you know, being a young man here in St. Louis and interacting with a lot of 
 [01:58:34] Art Bell:  
 Oh, me too.
 
-[01:58:35] Unknown Speaker 2:  
+[01:58:35] Caller 21 (Otis):  
 How many come to me and argue with me all the time?
 
 [01:58:38] Art Bell:  
