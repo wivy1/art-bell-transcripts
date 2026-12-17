@@ -320,7 +320,7 @@ Oh my gosh, yes. Most people think they're just little heaps of dirt, and they a
 The upper world to the lower world.
 
 [00:21:23] Gregory Little:  
-That's right. They're spiritual magic machines. There were 200,000 mounds when the Smithsonian very first got involved in investigating mounds. There were 200,000 known in America back in the early 1800s. There's not nearly that many left today, but I assume we've plowed a lot of mounds. Oh, we've plowed them. We've used them for up and down the Mississippi River. The levees that we have, a lot of the dirt and the levees were taken from mounds near the river. Farmers, some of the best dirt you can find. So farmers have flattened it. People, looters have gone in and taken things out of them. How do we know these mounds were not natural? Oh well, you can tell that if you actually dig into one yourself, you'll be able to see the piles of dirt where somebody actually dumped a basket load of dirt and then pounded it down. You can see the contours of it, and then of course there's artifacts throughout it. Most mounds today, when you find them, if you want to tell if it's a real mound, go there after a rain and just look at the surface. Don't dig into it. That's probably not legal anyway. But just look at-
+That's right. They're spiritual magic machines. There were 200,000 mounds when the Smithsonian very first got involved in investigating mounds. There were 200,000 known in America back in the early 1800s. There's not nearly that many left today, but I assume we've plowed a lot of mounds. Oh, we've plowed them. We've used them for up and down the Mississippi River. The levees that we have, a lot of the dirt in the levees were taken from mounds near the river. Farmers, some of the best dirt you can find. So farmers have flattened it. People, looters have gone in and taken things out of them. How do we know these mounds were not natural? Oh well, you can tell that if you actually dig into one yourself, you'll be able to see the piles of dirt where somebody actually dumped a basket load of dirt and then pounded it down. You can see the contours of it, and then of course there's artifacts throughout it. Most mounds today, when you find them, if you want to tell if it's a real mound, go there after a rain and just look at the surface. Don't dig into it. That's probably not legal anyway. But just look at-
 
 [00:22:33] Art Bell:  
 Where are these mounds?
@@ -742,7 +742,7 @@ Yeah, we'd be actually we'd be in we'd be blind.
 Yeah, we'd be blind. Lights all around us. That's exactly right.
 
 [00:53:30] Gregory Little:  
-But anyway, I believe that the electromagnetic energy spectrum is the reality spectrum, and I believe I know that we are close to in the middle of it. And about five percent of the physical world and the light within the physical world rests in the visible light range, and the ninety-five percent outside of it, I think, represents the two spiritual realms, higher and lower, on the far end of one end going up to cosmic rays and what I like to call stellar nurseries, where stars are born and actually energy appears to be created. I think that is heaven, and the other end where energy comes to a complete standstill, I believe that is hell. And energy would come to a complete standstill when actually in a black hole. Theoretically.
+But anyway, I believe that the electromagnetic energy spectrum is the reality spectrum, and I believe I know that we are close to in the middle of it. And about 5% of the physical world and the light within the physical world rests in the visible light range, and the 95% outside of it, I think, represents the two spiritual realms, higher and lower, on the far end of one end going up to cosmic rays and what I like to call stellar nurseries, where stars are born and actually energy appears to be created. I think that is heaven, and the other end where energy comes to a complete standstill, I believe that is hell. And energy would come to a complete standstill when actually in a black hole. Theoretically.
 
 [00:54:25] Art Bell:  
 Ah, well, I'm not a physicist, but let's see.
@@ -919,7 +919,7 @@ And seems to be squarely on course with biblical prophecy.
 Well, yeah, I think biblical prophecy simply mirrors what was going on back then, and it's kind of like an inevitable outcome. It's like a chess match where you can see twenty moves into the future and tell what's going to happen.
 
 [01:04:50] Art Bell:  
-Now you see, Cayce should have had some comments on all. He did. In other words, are we all but puppets on a string, acting out a larger play?
+Now you see, Cayce should have had some comments on all of this. He did. In other words, are we all but puppets on a string, acting out a larger play?
 
 [01:05:00] Gregory Little:  
 Good. Imagine that there is a larger play, but each one of us, we're not puppets. Every one of us has true freedom of choice. We can choose.
@@ -1156,7 +1156,7 @@ I know he would because he is in league. He is in league with the devil. He's th
 Now he just understands the devil. That doesn't mean he has anything to do with it. J.C. Address my guest, Doctor Gregory.
 
 [01:16:16] Caller 2 (J.C.):  
-I am about to, and I want to say, who are you, Mister? Who are you, an atheistic, drug abusing, hippie, new ageer, to come and tell us to usurp 6,000 years of truth and right from the Bible. Call us Bible thumpers. Listen to this. I love the Bible. I thump the Bible. I live by the Bible. And if you want to know about hell, you tell me about hell. Hell is not a Star Trek black hole. Hell is the pits of boiling sewage where your skin is pulled from your face and you are dunked into the boiling sewage. And spiders crawl over your bodies and snakes in every orifice of your body will cover you. If that's what you want more, you want more. That is hell. You know nothing of hell.
+I am about to, and I want to say, who are you, Mister? Who are you, an atheistic, drug abusing, hippie, New Ager, to come and tell us to usurp 6,000 years of truth and right from the Bible. Call us Bible thumpers. Listen to this. I love the Bible. I thump the Bible. I live by the Bible. And if you want to know about hell, you tell me about hell. Hell is not a Star Trek black hole. Hell is the pits of boiling sewage where your skin is pulled from your face and you are dunked into the boiling sewage. And spiders crawl over your bodies and snakes in every orifice of your body will cover you. If that's what you want more, you want more. That is hell. You know nothing of hell.
 
 [01:16:57] Art Bell:  
 More, J.C., give us more. I've always wanted to know what your hell was like, and boiling pits of sewage. I remember that.
