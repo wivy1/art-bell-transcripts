@@ -14,7 +14,7 @@ All right, Joyce Riley. Who is she? Graduated from the University of Kansas in n
 Good evening, Art.
 
 [00:04:05] Art Bell:  
-Good evening. Great to have you back again. Your your first appearance stirred up a hornet's nest.
+Good evening. Great to have you back again. Your first appearance stirred up a hornet's nest.
 
 [00:04:12] Joyce Riley:  
 Well, I must tell you, I'm sure glad to hear that. I am very pleased to hear that, and it's time. It is absolutely time.
@@ -65,7 +65,7 @@ Oh, I'm hearing that so much. In fact, I saw the autopsy report of one 26-year-o
 Gosh, I'm sorry, go ahead.
 
 [00:08:26] Joyce Riley:  
-Yeah, who further deteriorated, and and let me just tell you, she made a statement, and I I I must tell you how much I commend this lady. She lives in Salt Lake City, and she said to the doctor, she said, "No, doctor, you don't understand. Guys in the 82nd Airborne don't have tight apron strings, or they wouldn't jump out of airplanes in the first place." Now, how dare we put our men and women in this position?
+Yeah, who further deteriorated, and let me just tell you, she made a statement, and I must tell you how much I commend this lady. She lives in Salt Lake City, and she said to the doctor, she said, "No, doctor, you don't understand. Guys in the 82nd Airborne don't have tight apron strings, or they wouldn't jump out of airplanes in the first place." Now, how dare we put our men and women in this position?
 
 [00:08:47] Art Bell:  
 Unbelievable.
@@ -89,7 +89,7 @@ Yes, it is. And I'd like to again take the opportunity to separate and make clea
 Please.
 
 [00:10:57] Joyce Riley:  
-Because we're now being faced with the the misinformation that is creating, unfortunately, the problem of the disease here in the United States. Now, the chemical illness, first of all, is the one that the U.S. government, the Department of Defense, is wanting us to focus on.
+Because we're now being faced with the misinformation that is creating, unfortunately, the problem of the disease here in the United States. Now, the chemical illness, first of all, is the one that the U.S. government, the Department of Defense, is wanting us to focus on.
 
 [00:11:15] Joyce Riley:  
 The chemical illness can be something such as oil well fires, the effects of that. It could be the pyridostigmine bromide, the pills that they took, nerve agent pills. It could be a result of the parathion or the D, the pesticides, organophosphates. Now, the chemical fires are one issue, and yes, I believe they're a problem, and yes, I believe it's very important. But it is not a problem that you bring home to your family. So, if you are exposed exposed to oil well fires or mustard gas or some type of nerve agent, you don't bring that home to your family and give it to your spouse via sex, etc.
@@ -116,7 +116,7 @@ Well, I think that they're going to have to, and have to very shortly for this r
 Joyce, it's news management. Look, it doesn't relate, but we were having a big debate about guns in the United States, and the news media continually showed on television what should have been a semi-automatic gun, and of course on TV it was a machine gun. Well, we don't, unless you have a license, have machine guns in the U.S. But they portrayed it and sold it to the American people as a machine gun-a bunch of baloney. But that's what most of the American people believe. And look, I watch CNN, I watch all the other newscasts. How many times have I seen the explosion at Khamisiyah? I've seen it again and again and again, and it's fixed in the minds of the American people that well, maybe there were a few who got exposed to chemicals, and that's all they know about.
 
 [00:15:31] Joyce Riley:  
-Well, I think we need to talk about Khamisiyah also. That that certainly deserves some time.
+Well, I think we need to talk about Khamisiyah also. That certainly deserves some time.
 
 [00:15:35] Art Bell:  
 Sure.
@@ -128,7 +128,7 @@ You are exactly right. You see, a lie told enough times becomes the truth.
 It sure does.
 
 [00:15:42] Joyce Riley:  
-It does on the media, unfortunately, and my anger, my frustration right now is that I do listen to these phone calls day and night from men and women who serve this country. And recent, most recent, I got a phone call from a Navy SEAL. He was sick, he was angry, and he had just seen the videotape that we did. And in doing this videotape, or in in providing it throughout the SEAL team there, they had all become quite angry and thinking that no one has told them the truth. And he said to me, and he made this statement. He said, " You don't lie to your Navy SEALs, and you know that is so true. You're going to see a backlash, unfortunately, among the military now. And I am not trying to create anything, but my God, they were they were placed in harm's way, brought back here, told there's nothing wrong with them, placed on Prozac, placed on Halcyon in the VAs. They have been told there's nothing wrong. You're just imagining this illness. Now they find out they've given it to their children. They may be having malformed children or miscarriages. And yes, they are angry. Their families did not consent to this kind of treatment.
+It does on the media, unfortunately, and my anger, my frustration right now is that I do listen to these phone calls day and night from men and women who serve this country. And recent, most recent, I got a phone call from a Navy SEAL. He was sick, he was angry, and he had just seen the videotape that we did. And in doing this videotape, or in providing it throughout the SEAL team there, they had all become quite angry and thinking that no one has told them the truth. And he said to me, and he made this statement. He said, " You don't lie to your Navy SEALs, and you know that is so true. You're going to see a backlash, unfortunately, among the military now. And I am not trying to create anything, but my God, they were they were placed in harm's way, brought back here, told there's nothing wrong with them, placed on Prozac, placed on Halcyon in the VAs. They have been told there's nothing wrong. You're just imagining this illness. Now they find out they've given it to their children. They may be having malformed children or miscarriages. And yes, they are angry. Their families did not consent to this kind of treatment.
 
 [00:16:56] Art Bell:  
 It is the beginning and the dawning of a new age, Joyce. That war, and most particularly all future wars, are probably going to have biological agents in them, aren't they? Oh,
@@ -146,7 +146,7 @@ I know that seems bizarre. I know that seems incredible.
 It does.
 
 [00:18:26] Joyce Riley:  
-We go through and and and meet each one of the new groups that come down there. In fact, the television station from Houston went over there and asked them, and they did admit there's only three at a time. Now these young men are have been on waiting list. The one that is there right now has been on a waiting list since April of 1994 to get in here. Now, this is why they keep saying the numbers are artificially lower than they really are. Is because they only treat three or four in a facility at a time.
+We go through and meet each one of the new groups that come down there. In fact, the television station from Houston went over there and asked them, and they did admit there's only three at a time. Now these young men are have been on waiting list. The one that is there right now has been on a waiting list since April of 1994 to get in here. Now, this is why they keep saying the numbers are artificially lower than they really are. Is because they only treat three or four in a facility at a time.
 
 [00:18:59] Art Bell:  
 When you go to them and you ask about this insane policy, how do they explain it?
@@ -170,13 +170,13 @@ If he's got his information together tomorrow night, Richard Hoagland, that's a 
 Now back to Joyce Riley. Joyce, how many Gulf War vets really have died?
 
 [00:23:44] Joyce Riley:  
-Well, we believe that the the figure to be over fifteen thousand. I know that seems astronomical to people because you see, you have not been hearing any stories about any deaths of any Gulf War veterans in the major media. Now I was on with one of the claims analysts from the VFW today, in which he said my person being on the show is to argue the figure of how many Gulf War veterans have died. He said I disagree with your figure of fifteen thousand. My statement to his to him was, "Well, would ten thousand make you feel better, or twelve thousand, or five thousand?" You see, the issue is not the number. The issue is the U.S. government is denying that any Gulf War veterans essentially have died as a result of the war, other than the 143 that died during the Persian Gulf War, hundred-hour war. Now, my problem with all of this is I am seeing autopsy reports of 26-year-old men, 27-year-old men, up to around 30, 35 years of age that shouldn't be dying of these kinds of diseases. Now the mortality rate, the morbidity rate, is even much, much greater. Now with their own figure of being two hundred thousand, and that does not even include the families and spouses. Of course, that does not even include the coalition forces that served alongside of us. And just recently, the Czechs came out and stated that their troops are dying. You know, America is going to have to understand that we have got to regain the accountability of our government and put it within ourselves. We have too long accepted the fact that somebody somewhere in Washington was taking care of all these things. Because when I put all of these facts and figures together, art and one day realized, my God, our military is dying. These men are vanishing, and nobody even knows why.
+Well, we believe that the figure to be over fifteen thousand. I know that seems astronomical to people because you see, you have not been hearing any stories about any deaths of any Gulf War veterans in the major media. Now I was on with one of the claims analysts from the VFW today, in which he said my person being on the show is to argue the figure of how many Gulf War veterans have died. He said I disagree with your figure of fifteen thousand. My statement to his to him was, "Well, would ten thousand make you feel better, or twelve thousand, or five thousand?" You see, the issue is not the number. The issue is the U.S. government is denying that any Gulf War veterans essentially have died as a result of the war, other than the 143 that died during the Persian Gulf War, hundred-hour war. Now, my problem with all of this is I am seeing autopsy reports of 26-year-old men, 27-year-old men, up to around 30, 35 years of age that shouldn't be dying of these kinds of diseases. Now the mortality rate, the morbidity rate, is even much, much greater. Now with their own figure of being two hundred thousand, and that does not even include the families and spouses. Of course, that does not even include the coalition forces that served alongside of us. And just recently, the Czechs came out and stated that their troops are dying. You know, America is going to have to understand that we have got to regain the accountability of our government and put it within ourselves. We have too long accepted the fact that somebody somewhere in Washington was taking care of all these things. Because when I put all of these facts and figures together, art and one day realized, my God, our military is dying. These men are vanishing, and nobody even knows why.
 
 [00:25:33] Art Bell:  
 There's a dark old joke about physicians burying their mistakes, and I wonder if that's what the Pentagon is doing. If you wait long enough, why they go away? Oh,
 
 [00:25:43] Joyce Riley:  
-I don't think that's any question, and I am sorry to have to say that, but I do believe that now. And here again, I usually give this statement at the beginning, but I apologize to any Gulf War veterans that are hearing this for the first time. There is one young man who called me-not so young-but he called me after your program the last time, and I need to specifically say this because this is not easy to hear. This when you're serving your country. You know, I served, and I would have done it again. Now knowing what I know, I probably couldn't, but I believed in this country. My father was in the Air Force. My mother was in the Navy. We were a military family, or we believed in in serving. And he called me. He said he called me on the phone and he said, " Ma'am, I need to tell you, I'm a 22 and a half year old sergeant." He said, " I'm a senior master sergeant in the Army." And he said, " I just heard you on Art Bell last night." And he said, " I've been sick. My wife has been sick. My daughter has been sick." And he said, " I knew something was wrong." But he said, " When I heard you say it, it all came together, and I knew it was the truth." And he said, " Ma'am," he said, and he started to cry. He said, " Ma'am," he says, " I'm a big old black sergeant." He says, and I, he says, " I love this country more than anybody." And he says, " You know, ma'am," he says, " I can take anything. I could have died for this country. He says, but you know, he said I cannot remain in service knowing my country has betrayed me. And he cried on the phone, and it broke my heart. And please understand, I am not being anti-American, anti-government. Don't label me with those labels because I'm trying to get the truth out. You see, Art, some radio programs have been calling me and asking me to be on now and saying, " Gee, doesn't it feel good to be vindicated now, Joyce? Now that the truth is coming out?" Well, you know, you see, I never did anything wrong. I don't have to be vindicated. I have been saying this very same thing for three years. I have shown this information to the major media. I have shown it to the House of Representatives, to the senators, and no one had the guts to come forward with it. How many people have died needlessly that could have been saved? In fact, that's what Representative Shays said of Connecticut. He said, " Had Dr. Stephen Joseph of the Pentagon, who was the number two man in the Pentagon, told the Congress the truth, how many of our Gulf War veterans' lives could have been saved?" I ask you, is this not treason? We are in a state of war right now. We are continuing to fight Saddam Hussein, and that is because Public Law 102-25 has not severed our ties from the war. We are still at war, and I ask you all if we are in a state of war, and if our troops are getting sicker and sicker, and if they are not being treated when there is a treatment available, and if we are not bringing in the Kurdish rebels in this country as we just did in Houston to give them a new home, and we are bringing in bringing in Iraqi nationals to treat them with liver transplants in Oklahoma City, and if we are doing this for the enemy and we are allowing our troops to die, I am sorry, but I must say some very harsh things right here. Is this not treason?
+I don't think that's any question, and I am sorry to have to say that, but I do believe that now. And here again, I usually give this statement at the beginning, but I apologize to any Gulf War veterans that are hearing this for the first time. There is one young man who called me-not so young-but he called me after your program the last time, and I need to specifically say this because this is not easy to hear. This when you're serving your country. You know, I served, and I would have done it again. Now knowing what I know, I probably couldn't, but I believed in this country. My father was in the Air Force. My mother was in the Navy. We were a military family, or we believed in serving. And he called me. He said he called me on the phone and he said, " Ma'am, I need to tell you, I'm a 22 and a half year old sergeant." He said, " I'm a senior master sergeant in the Army." And he said, " I just heard you on Art Bell last night." And he said, " I've been sick. My wife has been sick. My daughter has been sick." And he said, " I knew something was wrong." But he said, " When I heard you say it, it all came together, and I knew it was the truth." And he said, " Ma'am," he said, and he started to cry. He said, " Ma'am," he says, " I'm a big old black sergeant." He says, and I, he says, " I love this country more than anybody." And he says, " You know, ma'am," he says, " I can take anything. I could have died for this country. He says, but you know, he said I cannot remain in service knowing my country has betrayed me. And he cried on the phone, and it broke my heart. And please understand, I am not being anti-American, anti-government. Don't label me with those labels because I'm trying to get the truth out. You see, Art, some radio programs have been calling me and asking me to be on now and saying, " Gee, doesn't it feel good to be vindicated now, Joyce? Now that the truth is coming out?" Well, you know, you see, I never did anything wrong. I don't have to be vindicated. I have been saying this very same thing for three years. I have shown this information to the major media. I have shown it to the House of Representatives, to the senators, and no one had the guts to come forward with it. How many people have died needlessly that could have been saved? In fact, that's what Representative Shays said of Connecticut. He said, " Had Dr. Stephen Joseph of the Pentagon, who was the number two man in the Pentagon, told the Congress the truth, how many of our Gulf War veterans' lives could have been saved?" I ask you, is this not treason? We are in a state of war right now. We are continuing to fight Saddam Hussein, and that is because Public Law 102-25 has not severed our ties from the war. We are still at war, and I ask you all if we are in a state of war, and if our troops are getting sicker and sicker, and if they are not being treated when there is a treatment available, and if we are not bringing in the Kurdish rebels in this country as we just did in Houston to give them a new home, and we are bringing in bringing in Iraqi nationals to treat them with liver transplants in Oklahoma City, and if we are doing this for the enemy and we are allowing our troops to die, I am sorry, but I must say some very harsh things right here. Is this not treason?
 
 [00:29:05] Art Bell:  
 Treason.
@@ -256,7 +256,7 @@ Right.
 [00:38:17] Joyce Riley:  
 That is not true. Now, here's what they also want you to think: is that Khamisiyah was just a little bunker. Khamisiyah contained over 100 warehouses, each one of them the size of a Walmart.
 
-[00:38:32] Unknown Speaker 1:  
+[00:38:32] Art Bell:  
 God.
 
 [00:38:33] Joyce Riley:  
@@ -305,10 +305,10 @@ No, it doesn't.
 It. They have made the categorical statement. There is no evidence, classified or unclassified, to prove the use of biological weapons. That is a lie. Now I want to refer you.
 
 [00:42:44] Art Bell:  
-Joyce, can you fax that to me? We'll
+Joyce, can you fax that to me?
 
 [00:42:47] Joyce Riley:  
-Talk about that. You know, there's certain implications in faxing and sending off classified documents. So just please respect that. But I can certainly get it to you.
+We'll talk about that. You know, there's certain implications in faxing and sending off classified documents. So just please respect that. But I can certainly get it to you.
 
 [00:42:57] Art Bell:  
 Well, what you've got is a bombshell.
@@ -325,13 +325,10 @@ Yes, I am.
 [00:43:19] Art Bell:  
 Yeah, don't blame you. Hold on, we're at the top of the hour, and we will be right back. My guest is Joyce Riley. We're talking about the Gulf War.
 
-[00:43:29] Unknown Speaker 1:  
-What
+[00:43:29] Art Bell:  
+What? Syndrome? Disaster? There'll be more.
 
-[00:43:31] Art Bell:  
-Syndrome? Disaster? There'll be more.
-
-[00:43:53] Unknown Speaker 2:  
+[00:43:53] Unknown Speaker 1:  
 Oh, please
 
 [00:44:52] Art Bell:  
@@ -340,11 +337,11 @@ Joyce Riley, RN, is reading a classified document, and she has some concerns abo
 [00:45:18] Art Bell:  
 Anyway, good morning. Back to Joyce Riley and that document in the morning, in in a moment, in the morning, in a moment.
 
-[00:45:24] Unknown Speaker 3:  
+[00:45:24] Unknown Speaker 2:  
 Ha ha ha.
 
 [00:47:50] Art Bell:  
-All right, back now to Joyce Riley. Joyce, you've got a classified document. The document seems to to be saying there were biological agents in the in the field in the Gulf War that killed Iraqi soldiers in a location where our troops were. It's a bombshell if it's true. Would you go ahead and read it, please?
+All right, back now to Joyce Riley. Joyce, you've got a classified document. The document seems to be saying there were biological agents in the in the field in the Gulf War that killed Iraqi soldiers in a location where our troops were. It's a bombshell if it's true. Would you go ahead and read it, please?
 
 [00:48:14] Joyce Riley:  
 The Iraqi authorities took about a hundred soldiers to a hospital in Baghdad, where doctors failed to treat them. The medical treatment failed. An Egyptian physician told Al-Hakimah that following his escape from the hospital and crossing the Syrian border, that the microbe is still at the hospital, and efforts in eradicating, decontaminating the area have not been successful. He added, the Iraqi soldiers that died upon arrival at the hospital were the ones guarding the facility. This explains their exposure to large doses of the organism that caused acute pulmonary inflammation and blood poisoning, and intestinal and intestinal poisoning. All efforts to treat them failed. That is essentially the guts of this particular document. Now, it may have been declassified. I don't know. I will tell you that there is another one that has now been declassified. That is the biological and chemical warfare logs of CENTCOM, and I want to go back to that and read you the actual document. This is one that may be one of the ones that are being reported as missing. I don't know, but this is dated March. I believe it's March 1st, and it states Lieutenant Colonel Wade advised that Colonel Dunn has confirmed that the soldier of the Third AD, that's the Armored Division, does have blisters characteristic of H chemical agent, that's mustard gas, on his upper and lower left arm. Now, Art, I hope your people understand because I know you can see the significance of this. Of what I just read to you is one of those maybe missing logs. I don't know because we've had these logs for some time. They were smuggled out of the Pentagon and provided to us before they were unfortunately burned or destroyed or whatever. So this document right here that I'm reading to you, which I can provide you a copy of this, flies in the face of everything that the Pentagon, the Department of Defense, the VA, Schwarzkopf, and Powell have been stating over the past five years.
@@ -389,7 +386,7 @@ Oh, we will definitely do that, Joyce. I want to ask you a question about motiva
 Well, here's where I have to veer off into opinion or conjecture, and I don't like to do that because I like to speak from straight documentation.
 
 [00:53:40] Art Bell:  
-I know, but when you're trying to decide about a crime, Joyce, one of the things you have to look at is motivation. And if you're talking about a crime, about treason-that's the word you used-then then it's reasonable to look at motivation. In other words, why would our own government do this to our own people?
+I know, but when you're trying to decide about a crime, Joyce, one of the things you have to look at is motivation. And if you're talking about a crime, about treason-that's the word you used-then it's reasonable to look at motivation. In other words, why would our own government do this to our own people?
 
 [00:54:05] Joyce Riley:  
 There is a paper written by Dr. Lindsey Arison of the Pentagon, and I'd like to refer to him for this answer because he wrote the paper, the cover-up of the Gulf War illness, and he lists the reasons why they have done this.
@@ -398,7 +395,7 @@ There is a paper written by Dr. Lindsey Arison of the Pentagon, and I'd like to 
 All right.
 
 [00:54:17] Joyce Riley:  
-Now I believe in what he says. I believe this is pretty much my opinion. First of all, the financial compensation would destroy our government. There is no way they can financially compensate everyone that should be given compensation for what they have been subjected to. Number two, we violated Geneva Convention regulations of 1972. There are tremendous political and criminal implications in what has taken place. Both the Bush and the Clinton administration are involved in this. This right there. I mean, with what I am telling you tonight, and and I am sure your listeners understand that this is the story of America's history. They are hearing information tonight that is like the most significant anywhere, any time ever said. We're talking about the absolute intentional neglect of our military and criminal intent in allowing them to suffer. Now we violated Geneva Convention regulations. There is a writer named John Galt who's been writing some incredible material in the Spotlight newspaper. You've probably heard about it.
+Now I believe in what he says. I believe this is pretty much my opinion. First of all, the financial compensation would destroy our government. There is no way they can financially compensate everyone that should be given compensation for what they have been subjected to. Number two, we violated Geneva Convention regulations of 1972. There are tremendous political and criminal implications in what has taken place. Both the Bush and the Clinton administration are involved in this. This right there. I mean, with what I am telling you tonight, and I am sure your listeners understand that this is the story of America's history. They are hearing information tonight that is like the most significant anywhere, any time ever said. We're talking about the absolute intentional neglect of our military and criminal intent in allowing them to suffer. Now we violated Geneva Convention regulations. There is a writer named John Galt who's been writing some incredible material in the Spotlight newspaper. You've probably heard about it.
 
 [00:55:27] Art Bell:  
 I know about the Spotlight, but wait a minute. We violated Geneva Convention protocols. In what way? I can understand that perhaps the Iraqis violated them, but I don't know that we used biologicals or chemicals. So the violation of Geneva Convention protocols on the part of the Iraqis?
@@ -416,16 +413,16 @@ Both the United States and Iraq utilized chemical agents during the Gulf War.
 You're saying we did?
 
 [00:55:57] Joyce Riley:  
-Absolutely. Absolutely, I'm saying that we did. Now this comes from the evidence or the information, the firsthand accounts of those that were responsible for the chemical agents, for those who were responsible for teaching others how to use the chemical agents. We had them on the battlefield. There's no question about that. There's any number of your troops out there that can can give testimony to that, and they were used. There are many troops that have told me that they had weapons with the biohazard emblem on it. They knew exactly what they were. In artillery rounds, primarily is how the U.S. used them. The chemicals were used by the Iraqis primarily via the Scud missiles and artillery rounds.
+Absolutely. Absolutely, I'm saying that we did. Now this comes from the evidence or the information, the firsthand accounts of those that were responsible for the chemical agents, for those who were responsible for teaching others how to use the chemical agents. We had them on the battlefield. There's no question about that. There's any number of your troops out there that can give testimony to that, and they were used. There are many troops that have told me that they had weapons with the biohazard emblem on it. They knew exactly what they were. In artillery rounds, primarily is how the U.S. used them. The chemicals were used by the Iraqis primarily via the Scud missiles and artillery rounds.
 
 [00:56:45] Art Bell:  
 Did Did you know there was a report by a U.N. group the other day? Some U.N. inspectors drilled into, drilled into a rocket warhead, and out poured, guess what? Sarin gas.
 
 [00:57:01] Joyce Riley:  
-Well, you know, if they're going to be stupid enough to do that, once it's got the biohazard marking on the outside of it, I mean, I'm surprised because they knew that was sarin gas inside Khamisiyah. They knew it was mustard gas inside Khamisiyah. They didn't need to drill into any rocket to find that. Now, also, Senator Riegle has made a statement. Now, let me just read this. This is from page six, and I can give you the cite on this. This is 103-900 Senate Report. It's an unclassified document. The findings of this report, prepared at the request of Chairman Riegle, detail many other events reported by U.S. servicemen and women that, in some cases, confirm the detection of chemical agents by U.S. forces. In other cases, these reports indicate the need for further investigation. But he said they had actual evidence of chemicals and biologicals that were used during the time of the Gulf War. What are we waiting for? Now, further on, during a November 10, 1993, unclassified briefing for members of the U.S. Senate, in response to direct questioning, then Under Secretary of Defense John Deutch said that the Department of Defense was withholding classified information on the exposure of U.S. forces to biological materials. Now, they made this statement earlier in 1990 or later in 1994. There was no evidence, classified or unclassified, John Deutch either lied or he has admitted to the fact that there is classified material on the exposure of these weapons on our our troops. I can tell you, and I can provide to you individuals who have told the Pentagon we know chemical agents were used. What more does it take than the actual suffering of those that lost their skin and that lost their lives to chemical weapons? What more does it take to prove that biological and chemical agents were used?
+Well, you know, if they're going to be stupid enough to do that, once it's got the biohazard marking on the outside of it, I mean, I'm surprised because they knew that was sarin gas inside Khamisiyah. They knew it was mustard gas inside Khamisiyah. They didn't need to drill into any rocket to find that. Now, also, Senator Riegle has made a statement. Now, let me just read this. This is from page six, and I can give you the cite on this. This is 103-900 Senate Report. It's an unclassified document. The findings of this report, prepared at the request of Chairman Riegle, detail many other events reported by U.S. servicemen and women that, in some cases, confirm the detection of chemical agents by U.S. forces. In other cases, these reports indicate the need for further investigation. But he said they had actual evidence of chemicals and biologicals that were used during the time of the Gulf War. What are we waiting for? Now, further on, during a November 10, 1993, unclassified briefing for members of the U.S. Senate, in response to direct questioning, then Under Secretary of Defense John Deutch said that the Department of Defense was withholding classified information on the exposure of U.S. forces to biological materials. Now, they made this statement earlier in 1990 or later in 1994. There was no evidence, classified or unclassified, John Deutch either lied or he has admitted to the fact that there is classified material on the exposure of these weapons on our troops. I can tell you, and I can provide to you individuals who have told the Pentagon we know chemical agents were used. What more does it take than the actual suffering of those that lost their skin and that lost their lives to chemical weapons? What more does it take to prove that biological and chemical agents were used?
 
 [00:59:02] Art Bell:  
-Let me tell you what I think the motivation is, Joyce. At the beginning of the war and prior to, and then once the war began, we, without equivocation, told the Iraqis, if you use biologicals or chemicals, we will respond with nuclear weapons. If we found out at some point during the war that that was occurring, we might have made a decision not to make that public because the clamor, the demand, would have been for the use of nuclear weapons, and internationally we would have become a pariah had we used them. So, I really think that that was one deep, dark political motivation for for sealing all this under, for not admitting it, not even talking about it, and now you're getting ready to blow it up in their faces.
+Let me tell you what I think the motivation is, Joyce. At the beginning of the war and prior to, and then once the war began, we, without equivocation, told the Iraqis, if you use biologicals or chemicals, we will respond with nuclear weapons. If we found out at some point during the war that that was occurring, we might have made a decision not to make that public because the clamor, the demand, would have been for the use of nuclear weapons, and internationally we would have become a pariah had we used them. So, I really think that that was one deep, dark political motivation for sealing all this under, for not admitting it, not even talking about it, and now you're getting ready to blow it up in their faces.
 
 [00:59:57] Joyce Riley:  
 Well, I think it's very possible, and I have no problem with that, but the issue is after the war is over, you tell your troops, we've got a problem, let's get it taken care of, and let's address that, and then go on. You don't give your general population a communicable illness. You don't take the disease back to America. It is now being spread in the blood. It is being spread by sex and by perspiration. So whatever their motivation was, now we know that Israel gave the same deterrent. They said, you send us biologicals, and we guarantee you nuclear in return.
@@ -434,10 +431,10 @@ Well, I think it's very possible, and I have no problem with that, but the issue
 Yes.
 
 [01:00:31] Joyce Riley:  
-It worked. But I do have evidence on one of the NBC logs that showed that there was a Scud missile loaded with an agent called GF, a chemical agent, that went into Israel. We do know they received at least one Scud missile full of GF. They did not receive biologicals, to my knowledge. But you see, this problem now is spread throughout the world. We've got 28 coalition countries that served alongside of us. We have now sent four million troops into the Persian Gulf arena. We now have people being exposed on three-month rotations to Kuwait that are coming home now and saying they have the illness. They're showing the rash. They're experiencing the same problem. So we are obviously intentionally spreading this disease. Now, what is it going to take America before we call them into accountability? Start with some serious look at the treatment first of all, and then let's bring to justice those who have kept this information from the American
+It worked. But I do have evidence on one of the NBC logs that showed that there was a Scud missile loaded with an agent called GF, a chemical agent, that went into Israel. We do know they received at least one Scud missile full of GF. They did not receive biologicals, to my knowledge. But you see, this problem now is spread throughout the world. We've got 28 coalition countries that served alongside of us. We have now sent four million troops into the Persian Gulf arena. We now have people being exposed on three-month rotations to Kuwait that are coming home now and saying they have the illness. They're showing the rash. They're experiencing the same problem. So we are obviously intentionally spreading this disease. Now, what is it going to take America before we call them into accountability? Start with some serious look at the treatment first of all, and then let's bring to justice those who have kept this information from the American people.
 
 [01:01:35] Art Bell:  
-People. If this is an AIDS-like disease, let us address that for a moment. I understand that for a lot of what is being called the Gulf War syndrome, penicillin or large doses of antibiotics have been effective. Effective. It does not seem as though that should be the case because certainly antibiotics thrown at AIDS, totally useless.
+If this is an AIDS-like disease, let us address that for a moment. I understand that for a lot of what is being called the Gulf War syndrome, penicillin or large doses of antibiotics have been effective. Effective. It does not seem as though that should be the case because certainly antibiotics thrown at AIDS, totally useless.
 
 [01:02:00] Joyce Riley:  
 Okay, the effectiveness of doxycycline, which is a very very common unpatented generic antibiotic,
@@ -458,7 +455,7 @@ So we are not talking about the AIDS virus. We're talking about part of the enve
 Mm-hmm.
 
 [01:03:02] Joyce Riley:  
-Thus, the mycoplasma, which is a microorganism without a cell, is treated effectively with the doxycycline. Does it stop the disease? I don't think so. Does it cure it? I don't think so. But it stops the ravaging effects of the disease, and at least it will buy us some time. Now, the Department of Defense has been told about this research and and work that Dr. Nicolson has done. And the reason that he found out about it was because his stepdaughter was in the 101st Airborne. She came home. She was sick, and the entire family got sick.
+Thus, the mycoplasma, which is a microorganism without a cell, is treated effectively with the doxycycline. Does it stop the disease? I don't think so. Does it cure it? I don't think so. But it stops the ravaging effects of the disease, and at least it will buy us some time. Now, the Department of Defense has been told about this research and work that Dr. Nicolson has done. And the reason that he found out about it was because his stepdaughter was in the 101st Airborne. She came home. She was sick, and the entire family got sick.
 
 [01:03:34] Art Bell:  
 Well, maybe this is a problem for the Pentagon. Once you admit there is an effective treatment, then you're admitting there's a problem.
@@ -508,9 +505,9 @@ Hi, Jim.
 [01:08:41] Caller 1 (Jim):  
 Hi.
 
-I sent you an email about ten days ago, and kind of talked about what I was going through. I pretty much agree with everything that's been said on the show. As far as me, what happened to me was kind of weird. Before I went over there, I took a physical for reenlistment and was in perfect shape. There was no nothing abnormal. When I came back, I was really sick, and they said they'd lost my paperwork and wanted me to redo the blood test. And the weird thing was, I came back. My RPR was reactive for syphilis, and I had no symptoms. hadn't had sex with anybody. There there wasn't really any women over there to have sex with anyway. But and ever since then, I've been really sick. And they they send me down to the hospital about every six months, give me a bunch of antibiotics. They can't seem to cure it. And another thing that's really weird is it stays in really low levels in the blood, but it went straight to the brain within three years.
+I sent you an email about ten days ago, and kind of talked about what I was going through. I pretty much agree with everything that's been said on the show. As far as me, what happened to me was kind of weird. Before I went over there, I took a physical for reenlistment and was in perfect shape. There was no nothing abnormal. When I came back, I was really sick, and they said they'd lost my paperwork and wanted me to redo the blood test. And the weird thing was, I came back. My RPR was reactive for syphilis, and I had no symptoms. Hadn't had sex with anybody. There wasn't really any women over there to have sex with anyway. But and ever since then, I've been really sick. And they send me down to the hospital about every six months, give me a bunch of antibiotics. They can't seem to cure it. And another thing that's really weird is it stays in really low levels in the blood, but it went straight to the brain within three years.
 
-[01:09:42] Unknown Speaker 4:  
+[01:09:42] Unknown Speaker 3:  
 Boy,
 
 [01:09:44] Joyce Riley:  
@@ -523,10 +520,10 @@ No, they didn't give it to me. Give me just regular penicillin.
 Well, penicillin. Now, let me first of all here give the disclaimer. I am not a physician, and I am not practicing medicine. But I want to share with you all, since you're not hearing it from any other area, the fact that if you have the true Gulf War illness with the weaponized mycoplasma, the mycoplasma incognitus, penicillin will make you worse. It does not treat the disease. Okay. Now, the VA has been made aware of this, but they are continuing to deny the use of doxycycline.
 
 [01:10:16] Joyce Riley:  
-Huh. First of all, about I'd say seventy percent of all the medical records are now missing. We we pretty well know why. Secondly, did you say you were at the LAVA?
+Huh. First of all, about I'd say seventy percent of all the medical records are now missing. We pretty well know why. Secondly, did you say you were at the LAVA?
 
 [01:10:28] Caller 1 (Jim):  
-Yes. Okay. Actually, I'm still on active duty. I was going to active duty doctors, and the one doctor that I was going to, who was kind of in charge of the, there was quite a few people that were sick in my group, and he was kind of in charge of it. And he was apparently on the board in Washington, and what he had told us is that he'd pretty much made it known. Yeah, we we know that you were exposed. We're not exactly sure what it is, and it doesn't really matter. We're just going to treat it with a bunch of antibiotics and try and kill it.
+Yes. Okay. Actually, I'm still on active duty. I was going to active duty doctors, and the one doctor that I was going to, who was kind of in charge of the, there was quite a few people that were sick in my group, and he was kind of in charge of it. And he was apparently on the board in Washington, and what he had told us is that he'd pretty much made it known. Yeah, we know that you were exposed. We're not exactly sure what it is, and it doesn't really matter. We're just going to treat it with a bunch of antibiotics and try and kill it.
 
 [01:10:55] Joyce Riley:  
 Well, the doxycycline is is the effective agent for the mycoplasma. Okay. So I'll simply say that, and you may have to go to a private doctor to get that because DOD facilities are not allowed to use doxycycline right now. But please contact me. I'd like to give you the video. It's free of charge to Gulf War veterans. I'd like to get you the doxynet package and the information that we have on the doxycycline to provide for you.
@@ -537,11 +534,11 @@ Let's get it to everybody. Now you say it's free of charge to Gulf War vets, and
 [01:11:24] Joyce Riley:  
 They can get it. We, I give it free to Gulf War veterans, free to journalists, free to government people, and free to medical people.
 
-[01:11:31] Unknown Speaker 5:  
-All
+[01:11:31] Art Bell:  
+All right.
 
 [01:11:31] Joyce Riley:  
-Right. So if you will write to me, you can get that. And all I ask is the Gulf War veterans send me a letter with their unit and their symptoms, so we can correlate who was where, and I'll get the information out to you.
+So if you will write to me, you can get that. And all I ask is the Gulf War veterans send me a letter with their unit and their symptoms, so we can correlate who was where, and I'll get the information out to you.
 
 [01:11:41] Art Bell:  
 All right, Joyce, wonderful. East of the Rockies, you're on the air with Joyce Riley. Hi.
@@ -574,10 +571,10 @@ All right, and do you have a problem? What is wrong?
 Yes, sir. I've lost a lot of circulation in my lower extremities, and it seems to be a daily thing where I feel poor circulation and pain in my legs. And previous to going to the Gulf War, I had a I was a straight A student in school, and now I'm going to college, but I find it a lot more difficult to concentrate and a lot more difficult to remember things. And I didn't know exactly what symptoms were associated with the Gulf War, and I thought maybe Judy could inform me.
 
 [01:12:40] Joyce Riley:  
-Well, the the confusion, mental confusion, is one of them. The the loss of memory is another one. Let me say that probably the most significant thing here is the loss of function or use of the lower extremities, because this is happening among many of the troops. And I would encourage you to number one, file a claim. And I'm not here to try and get people to file claims, but you need to protect yourself. Number two, you need to sign up with the Persian Gulf Registry. Although I disagree with their philosophical beliefs, we want the numbers in there to show the Gulf War veterans that are sick. Then get the information from me, and I will be glad to answer any questions after you look at it. The use, the loss of the use of the legs and the hands is very, very important, and it's happening. They have had over 700 cases at the LAVA of this very same thing. But every one of them that comes through, they say, "Gee, you're the first one we've ever seen." in your particular case, since you have not found any treatment, go ahead and start the paperwork and get the video first of all, and it'll explain a lot of this to you. It gives the documentation to support what I've been saying tonight. But you deserve treatment, and yes, the mental confusion is a real big problem. The biologicals and chemicals that were exposed to the troops over there have affected that sensitive brain tissue, and they're having terrible problems with memory.
+Well, the confusion, mental confusion, is one of them. The loss of memory is another one. Let me say that probably the most significant thing here is the loss of function or use of the lower extremities, because this is happening among many of the troops. And I would encourage you to number one, file a claim. And I'm not here to try and get people to file claims, but you need to protect yourself. Number two, you need to sign up with the Persian Gulf Registry. Although I disagree with their philosophical beliefs, we want the numbers in there to show the Gulf War veterans that are sick. Then get the information from me, and I will be glad to answer any questions after you look at it. The use, the loss of the use of the legs and the hands is very, very important, and it's happening. They have had over 700 cases at the LAVA of this very same thing. But every one of them that comes through, they say, "Gee, you're the first one we've ever seen." in your particular case, since you have not found any treatment, go ahead and start the paperwork and get the video first of all, and it'll explain a lot of this to you. It gives the documentation to support what I've been saying tonight. But you deserve treatment, and yes, the mental confusion is a real big problem. The biologicals and chemicals that were exposed to the troops over there have affected that sensitive brain tissue, and they're having terrible problems with memory.
 
 [01:13:54] Caller 2:  
-Yes, ma'am. I didn't. I didn't know exactly what the symptoms were, so I didn't want to file any file any false claims or or trying to the government about something that may not have happened. All right. In particular.
+Yes, ma'am. I didn't. I didn't know exactly what the symptoms were, so I didn't want to file any file any false claims or trying to the government about something that may not have happened. All right. In particular.
 
 [01:14:06] Art Bell:  
 All right, sir. Follow her advice, and I'll tell you something, Joyce. I think that man represents a lot of men out there. You know, not mama's boys. These were guys who were in war. These are guys who volunteered, who joined the military service. These are not Mama's boys. I really, really object to anybody being painted that way. And if you listen to that man carefully, he didn't-he didn't want to file anything. He didn't want to claim something that-and I think a lot of them are that way, don't you, Joyce?
@@ -598,7 +595,13 @@ Yes.
 West of the Rockies, you're on the air with Joyce Riley. Hello.
 
 [01:15:03] Caller 3:  
-Hello. I was a staff adjutant that worked with under Seventh Corps over in the Gulf. I worked right under the S2, and I was privy to certain information. I just like to tell Joyce that she's on the right track. Exactly. There wasn't a worry over there at the time that that the Rockies could possibly use bacteriological agents. That's just one minor factor. know if you're familiar with depleted uranium. Yes, I am. In its natural state, sitting in the back of an M1 tank, it's not too toxic.
+Hello. I was a staff adjutant that worked with under Seventh Corps over in the Gulf. I worked right under the S2, and I was privy to certain information. I just like to tell Joyce that she's on the right track. Exactly. There wasn't a worry over there at the time that that the Rockies could possibly use bacteriological agents. That's just one minor factor. I don't know if you're familiar with depleted uranium.
+
+[01:15:51] Joyce Riley:  
+Yes, I am.
+
+[01:15:53] Caller 3:  
+In its natural state, sitting in the back of an M1 tank, it's not too toxic.
 
 [01:16:07] Art Bell:  
 It's when it's fired. Yeah, it's when the munitions are fired.
@@ -610,15 +613,12 @@ Exactly. Exactly. The isotope uranium 128, when it impacts against composite arm
 All right, Joyce, the man has a point. I've heard a great deal about the depleted uranium problem. Now he brought up the fact that when it when it hits a tank, it creates a dust. I'm sure it does. But when it's fired, it creates a dust as well. What do you know about that?
 
 [01:17:11] Joyce Riley:  
-I
-
-[01:17:12] Joyce Riley:  
-Am not an expert on depleted uranium. I do want to say though that the government does recognize this as having been a problem. And anyone who wants to get a GAO report, there's a report that's declassified, Operation Desert Storm. The Army was not adequately prepared to deal with depleted uranium contamination. And that GAO report is 93-90. And I would encourage people to get that. That's a whole different area. Yes, do I believe it's a problem? Absolutely. But I just am not dealing with that mainly because I'm more concerned about the contagious disease right now that's being brought home.
+I am not an expert on depleted uranium. I do want to say though that the government does recognize this as having been a problem. And anyone who wants to get a GAO report, there's a report that's declassified, Operation Desert Storm. The Army was not adequately prepared to deal with depleted uranium contamination. And that GAO report is 93-90. And I would encourage people to get that. That's a whole different area. Yes, do I believe it's a problem? Absolutely. But I just am not dealing with that mainly because I'm more concerned about the contagious disease right now that's being brought home.
 
 [01:17:44] Art Bell:  
 All right. Well, that makes sense. First time caller line. You're on the air with Joyce Riley.
 
-[01:17:48] Unknown Speaker 6:  
+[01:17:48] Caller 4:  
 Hi.
 
 [01:17:49] Joyce Riley:  
@@ -637,7 +637,7 @@ You're welcome.
 I'm a family member. My ex was in the Gulf, but you said two things tonight that that because I've been diagnosed with fibromyalgia, and I went and I kept thinking, where do I get this? What is this? How how is this related?
 
 [01:18:15] Joyce Riley:  
-Well, fibromyalgia is a co-factor or is a similar disease to the Gulf War illness. It's very very similar. In fact, the spouses are now being diagnosed with fibromyalgia, as are the Gulf War veterans. Fibromyalgia is really a compilation of symptoms. It's a very painful muscle disease. What I would say to you at this point is probably they have tried to put you on Prozac or Advan. Is that correct? Yes, yes. Now this is what the the U.S. government has been doing with the troops also is placing them on psychotropic drugs. It's got to stop. These are not mental illness. No, this pain, this pain is, this pain is not my head. No, it's not. It's very real. Oh, it's the fibromyalgia is a Gulf War related illness. Is all I can really go into at this point. There's some information available on it, and I can provide it to you if you'll write to me. But you deserve treatment. You don't deserve being told that you're a head case. It's very real. It's very painful, and it gets worse too if it's not treated.
+Well, fibromyalgia is a co-factor or is a similar disease to the Gulf War illness. It's very very similar. In fact, the spouses are now being diagnosed with fibromyalgia, as are the Gulf War veterans. Fibromyalgia is really a compilation of symptoms. It's a very painful muscle disease. What I would say to you at this point is probably they have tried to put you on Prozac or Advan. Is that correct? Yes, yes. Now this is what the U.S. government has been doing with the troops also is placing them on psychotropic drugs. It's got to stop. These are not mental illness. No, this pain, this pain is, this pain is not my head. No, it's not. It's very real. Oh, it's the fibromyalgia is a Gulf War related illness. Is all I can really go into at this point. There's some information available on it, and I can provide it to you if you'll write to me. But you deserve treatment. You don't deserve being told that you're a head case. It's very real. It's very painful, and it gets worse too if it's not treated.
 
 [01:19:12] Caller 4:  
 Yeah, it's it gets to debilitating.
@@ -646,10 +646,7 @@ Yeah, it's it gets to debilitating.
 Absolutely,
 
 [01:19:16] Caller 4:  
-And I I just thought, my God, you know, I'm out in the community, I wasn't there, and and like you said, the this stuff is so on the increase. I mean, I I can tell you, I mean, how many people I have met that say that have have this, and I'm
-
-[01:19:28] Caller 4:  
-Going, where did this come from? All this right now.
+And I just thought, my God, you know, I'm out in the community, I wasn't there, and like you said, the this stuff is so on the increase. I mean, I can tell you, I mean, how many people I have met that say that have this, and I'm going, where did this come from? All this right now.
 
 [01:19:30] Joyce Riley:  
 This has-is this something that was always there that didn't have a name, or is this something new and now has a name? But where did it come from? That's what they're telling you. It was something that didn't have a name, but it's always been with us. No, I'm sorry. It came over in some scud missiles, and it has affected our troops, be it from the immunizations, which we really haven't talked about, or whatever. But we now have it, and it is contagious, and people are getting this disease. Entire families are now getting it, and my heart goes out to you. And please write to me, and I'll send you the information.
@@ -664,7 +661,7 @@ Well, they have to go to a private physician. The problem is, they go to a docto
 Well, there are two problems here. One is, and I found this out firsthand over the last many months and years. If Dan Rather doesn't say it, it ain't true. And if he does say it, unfortunately, it is true. So if Dan Rather says there is no Gulf War illness, that is the that is the perception. Sure.
 
 [01:20:46] Joyce Riley:  
-And the the problem right now is that we do not have a truthful media, and I'm sorry, but I have shown all of this information to all the major networks. They have declined to air it, and I'm not talking about opinions here, I'm talking about documentation. All right, I want to know about that.
+And the problem right now is that we do not have a truthful media, and I'm sorry, but I have shown all of this information to all the major networks. They have declined to air it, and I'm not talking about opinions here, I'm talking about documentation. All right, I want to know about that.
 
 [01:21:03] Art Bell:  
 When you go to them and you've got some very serious stuff now, what do they say?
@@ -700,19 +697,19 @@ Yeah, I'm a Gulf War vet. I was assigned with the psychological operations unit.
 I don't have any symptoms, and I'm just wondering because our unit was kind of tasked out to other units. My myself, I was attached with the British armor division. And my question to Joyce, I guess, is what's the report with the other the other Allied force?
 
 [01:22:16] Joyce Riley:  
-Okay, that's a good question. It
+Okay, that's a good question.
 
 [01:22:17] Art Bell:  
-Sure is.
+It sure is.
 
 [01:22:18] Joyce Riley:  
-Out of the 28 coalition countries, I have been told by Dr. Nicolson now that 27 of those 28 coalition countries now report sick and dying Gulf War veterans. only country that does not report dying Gulf War veterans is France.
+Out of the 28 coalition countries, I have been told by Dr. Nicolson now that 27 of those 28 coalition countries now report sick and dying Gulf War veterans. The only country that does not report dying Gulf War veterans is France.
 
-[01:22:36] Unknown Speaker 7:  
+[01:22:36] Unknown Speaker 4:  
 France
 
 [01:22:36] Joyce Riley:  
-France did two things differently. They did not inoculate their troops, number one, and second, they gave prophylactic, preventative doxycycline on a daily basis. Now, I've talked with those that served under the French flag, and they told me they were given 400 milligrams of doxycycline in the morning and 500 at night. It's a huge, huge dose, and they told me they had to eat three MREs, the meals ready to eat, just to keep it down. But they seem to be pretty clear of the disease. Now, did they know something? Well, I think they did, and they are the only ones not reporting sick or dying Gulf War veterans. Now, Britain has a real problem right now. Out of the 50,000 troops that they sent, 3,500 of them are now ill. I don't have a number of the the ones that have died right now, but I know they're having a a serious problem in Britain. I've been talking with the British Go For Veterans Association there, and they're fighting the issue now. The the British Go For Veterans have filed a lawsuit collectively against the Ministry of Defense. They have sued their government for having placed them in harm's way. I don't know how that particular case is coming out, but as you know in the U.S. you can't do that, so they have sued the makers of all the biological and chemical agents. I'm glad you're doing well, and I hope you continue to do well. Just let me ask you, do you have the night sweats?
+France did two things differently. They did not inoculate their troops, number one, and second, they gave prophylactic, preventative doxycycline on a daily basis. Now, I've talked with those that served under the French flag, and they told me they were given 400 milligrams of doxycycline in the morning and 500 at night. It's a huge, huge dose, and they told me they had to eat three MREs, the meals ready to eat, just to keep it down. But they seem to be pretty clear of the disease. Now, did they know something? Well, I think they did, and they are the only ones not reporting sick or dying Gulf War veterans. Now, Britain has a real problem right now. Out of the 50,000 troops that they sent, 3,500 of them are now ill. I don't have a number of the ones that have died right now, but I know they're having a serious problem in Britain. I've been talking with the British Gulf War Veterans Association there, and they're fighting the issue now. The British Gulf War veterans have filed a lawsuit collectively against the Ministry of Defense. They have sued their government for having placed them in harm's way. I don't know how that particular case is coming out, but as you know in the U.S. you can't do that, so they have sued the makers of all the biological and chemical agents. I'm glad you're doing well, and I hope you continue to do well. Just let me ask you, do you have the night sweats?
 
 [01:23:59] Art Bell:  
 No, he's not here. He's not here now. Let's go to one more call. First time caller line. You're on the air with Joyce Riley. Hi.
@@ -733,10 +730,10 @@ That's all right. Just say what you want to say, sir.
 Well, that show really got me going. I, I'd, I'd like to thank Joyce for what she's doing. here just a couple days ago, I just I recently received her information, her tapes, and so forth in the mail, and. I just I just really want to thank her. There was a lot of information on that show that just went to the heart of a lot of things that I've been wondering about.
 
 [01:24:55] Art Bell:  
-I I'm thankful. All right, sir. Thank you very much.
+I'm thankful. All right, sir. Thank you very much.
 
 [01:24:58] Joyce Riley:  
-God bless you. I hope you do well and and stay in touch with me if I can help you.
+God bless you. I hope you do well and stay in touch with me if I can help you.
 
 [01:25:01] Art Bell:  
 All right, wildcard line. You're on the air with Joyce Riley. Hello.
@@ -750,18 +747,18 @@ This is Mitch in Seattle.
 Hi, Mitch.
 
 [01:25:07] Caller 7 (Mitch):  
-Hi. I'm an expat. I was stationed in in Riyadh, Saudi Arabia during the Gulf War. Scud hit about three clicks from my compound. So I guess I just wanted to give a voice to all the expatriates in the area during the time. You haven't mentioned anything about about us. I do remember on your last show you mentioned that it was airborne and that it could travel. hundreds of miles, so if you could just give a little information about that, myself I have come down with some of the symptoms, such as the rash, chronic fatigue, and some other ailments. But I've been too nervous to speak about it myself.
+Hi. I'm an expat. I was stationed in Riyadh, Saudi Arabia during the Gulf War. Scud hit about three clicks from my compound. So I guess I just wanted to give a voice to all the expatriates in the area during the time. You haven't mentioned anything about us. I do remember on your last show you mentioned that it was airborne and that it could travel. hundreds of miles, so if you could just give a little information about that, myself I have come down with some of the symptoms, such as the rash, chronic fatigue, and some other ailments. But I've been too nervous to speak about it myself.
 
 [01:25:45] Art Bell:  
 Well, there were a lot of scuds blown up over the Riyadh area as well, or that were destroyed one way or the other, or impacted. Joyce, he's got a good point.
 
 [01:25:55] Joyce Riley:  
-Oh yes, there were many, many scuds. Let me say that the area that we find that is affected with this disease now goes into United Arab Emirates, Bahrain, all around the the theater of operations. Even people that were in Germany and Turkey are now ill. So this disease did not keep itself right there in the central area. That equipment is now spreading the disease. Many of those that took care of the patients or the equipment coming out of that area are also sick. You know, he said he has been afraid to speak about this disease. I need to address this because a lot of the active duty military are not allowed to talk about it. They cannot mention Gulf War illness. He just mentioned the primary symptoms: chronic fatigue, the rash. They get lymph node swelling, night sweats, migraine headaches, memory loss, concentration loss, and then it goes into more significant things after that. But this is not a disease. It's just a rash.
+Oh yes, there were many, many scuds. Let me say that the area that we find that is affected with this disease now goes into United Arab Emirates, Bahrain, all around the theater of operations. Even people that were in Germany and Turkey are now ill. So this disease did not keep itself right there in the central area. That equipment is now spreading the disease. Many of those that took care of the patients or the equipment coming out of that area are also sick. You know, he said he has been afraid to speak about this disease. I need to address this because a lot of the active duty military are not allowed to talk about it. They cannot mention Gulf War illness. He just mentioned the primary symptoms: chronic fatigue, the rash. They get lymph node swelling, night sweats, migraine headaches, memory loss, concentration loss, and then it goes into more significant things after that. But this is not a disease. It's just a rash.
 
 [01:26:45] Art Bell:  
 Yeah, but it's so much like AIDS. Joyce, hold on. We'll do another hour. Stay right where you are. Joyce Riley is my guest. We're talking about the Gulf War mess, and oh, it is a mess in more ways than one.
 
-[01:27:07] Unknown Speaker 8:  
+[01:27:07] Unknown Speaker 5:  
 Nineteen Riley.
 
 [01:28:42] Art Bell:  
@@ -798,10 +795,10 @@ No, Joyce Riley, sir. Joyce.
 One thing I have a problem with is names and events. I have not much difficulty with, you know, a set course of events in order to accomplish a task. I can do that, but I forget names. What happened to me was I came back from the war in March, and apparently I was fine until July. I got sick. I got so sick that they hospitalized me. I had a 105 degree temperature, and then a couple about a couple weeks later, maybe a month, I got real sick. I had ocular palsy. I had loss of sensation in the fingertips of both hands. Loss of reflexes in all extremities. They were afraid that I was going to go into respiratory arrest. They hospitalized me at Fort Bragg. My wife is extremely scared. I would like to know what is the mortality rate? Those who have expressed that they have some symptoms, how many of them have or will die within, you know, a couple of years?
 
 [01:34:54] Joyce Riley:  
-Oh, there's. I I can't give you any estimate. I don't know because a lot of this has to do with the strength of your own immune system. If you get treatment, there's a lot of alternative agents out there that help. Alternative medicine items that work. I don't. I I don't know how to answer your question. I can simply say find out as much as you can about the disease. Get outside the VA because you're not going to be told the truth inside the VA. Get some help. Does your wife have have any symptoms?
+Oh, there's. I can't give you any estimate. I don't know because a lot of this has to do with the strength of your own immune system. If you get treatment, there's a lot of alternative agents out there that help. Alternative medicine items that work. I don't. I don't know how to answer your question. I can simply say find out as much as you can about the disease. Get outside the VA because you're not going to be told the truth inside the VA. Get some help. Does your wife have any symptoms?
 
 [01:35:21] Caller 8 (Matthew):  
-She has a few. one of the ones I do have is night sweats. She's really complained about that. she has expressed some some concern to you.
+She has a few. One of the ones I do have is night sweats. She's really complained about that. She has expressed some concern to you.
 
 [01:35:29] Joyce Riley:  
 Yeah, night sweats is spread from husband to wife by the perspiration, and literally both of you will develop it if you don't already have it. It goes into the joint pain, and then the fevers, and on and on. This is the disease that is passing throughout the general population, and it doesn't even you know limit itself to Gulf War families. America, we're talking about a disease. We're talking about a holocaust. We're talking about an epidemic. And here I am saying this on a national news, a national radio program, and what is happening? They're continuing to suffer and continuing to die. And go call me and get the information so that you all can get treated. Okay,
@@ -809,7 +806,7 @@ Yeah, night sweats is spread from husband to wife by the perspiration, and liter
 [01:36:02] Caller 8 (Matthew):  
 What was the name of the drug again, please? And then
 
-[01:36:04] Unknown Speaker 9:  
+[01:36:04] Unknown Speaker 6:  
 The.
 
 [01:36:04] Joyce Riley:  
@@ -819,13 +816,13 @@ Well, doxycycline. Doxycycline is a tetracycline antibiotic. D O X Y C Y C L I N
 Is that a broad spectrum antibiotic?
 
 [01:36:13] Joyce Riley:  
-Yes, it's a tetracycline, and if you are allergic to tetracycline, you can utilize cipro or zithromax. C I P R O or zithromax. But please write to me, and I can send you all the information on
+Yes, it's a tetracycline, and if you are allergic to tetracycline, you can utilize cipro or zithromax. C I P R O or zithromax. But please write to me, and I can send you all the information on that.
 
 [01:36:26] Art Bell:  
-That. All right. As with this little piece of, I don't know what you call it. Nothing I can call it on the air about somebody about to attack us or something that's floating around on the internet. How do you separate? How do you separate the truth from? information. How do you do that?
+All right. As with this little piece of, I don't know what you call it. Nothing I can call it on the air about somebody about to attack us or something that's floating around on the internet. How do you separate? How do you separate the truth from false information? How do you do that?
 
 [01:36:48] Joyce Riley:  
-Okay, the way I started out was, I will tell you right off the bat. I was given some documents by an external asset from the Customs Department. This person approached me with documentation that biologicals and chemicals had been sold to Saddam Hussein. I had no idea up to this point, Art, because I was a captain in the Air Force, served my country, loved being a flight nurse. That's all I knew, except that I was sick. This person provided me four four-inch binders worth of documents of the transfer of biological and chemical agents through Jordan into Iraq. This was a total shock to me. I I thought George Bush was the greatest thing I'd ever met. I mean, I was so patriotic, and I still am. But when I got this information, it changed my whole attitude. I had to start looking in a different direction to find out why people were sick. So I started looking at biological and chemical. Now, everything that I get, be it a government document or whatever, I try to get a first-hand source that can verify that source and then move on from there. But a lot of this material that's floating around, people do have to be very careful because there are a lot of people that are trying to discredit me right now.
+Okay, the way I started out was, I will tell you right off the bat. I was given some documents by an external asset from the Customs Department. This person approached me with documentation that biologicals and chemicals had been sold to Saddam Hussein. I had no idea up to this point, Art, because I was a captain in the Air Force, served my country, loved being a flight nurse. That's all I knew, except that I was sick. This person provided me four four-inch binders worth of documents of the transfer of biological and chemical agents through Jordan into Iraq. This was a total shock to me. I thought George Bush was the greatest thing I'd ever met. I mean, I was so patriotic, and I still am. But when I got this information, it changed my whole attitude. I had to start looking in a different direction to find out why people were sick. So I started looking at biological and chemical. Now, everything that I get, be it a government document or whatever, I try to get a first-hand source that can verify that source and then move on from there. But a lot of this material that's floating around, people do have to be very careful because there are a lot of people that are trying to discredit me right now.
 
 [01:37:51] Art Bell:  
 I know.
@@ -873,10 +870,10 @@ Yes, sir. They were never decontaminate. We were already working on them by the 
 What was the attitude of the intelligence community? I mean, if you had chemical casualties and you knew it, then obviously there was a chance you were going to do something. You were going to do something like you're doing right now and go on a radio talk show and say it.
 
 [01:39:48] Caller 9 (Ed):  
-Well, we were mashing it. They're in and out. I don't think. It's
+Well, we were mashing it. They're in and out. I don't think.
 
 [01:39:52] Art Bell:  
-A good point.
+It's a good point.
 
 [01:39:53] Caller 9 (Ed):  
 Something I was said. I do have symptoms. I have muscle pains. I was diagnosed with Guillain-Barré syndrome here a while back.
@@ -894,7 +891,7 @@ Yeah. Yeah. Please do get in touch with me. Now, hear what he is saying. Art is 
 What does he have?
 
 [01:40:34] Joyce Riley:  
-Well, he has Guillain-Barré, a neuromuscular disease, which many of the Gulf War veterans have, and and this is very tragic because it can get much much worse. And what he is saying, though, is he was with the Third AD, a MASH unit with the Third AD. The Third Armor Division is one of the sickest units, other than the 101st and the 82nd Airborne. The Third AD is one of the sickest, the hardest hit. He was with the MASH unit, taking care of those guys. Those guys, the Third and the First AD, saw many chemical casualties. There are so many people out there that know about this. We have full knowledge chemicals were used from day one by both sides in this war. Now, by denying the fact that they have had chemical exposure, they're getting worse, and they're dying. And by denying the fact they had biological exposure, they're giving the disease to other people. Now I have a an individual who has reported to me that he watched nine individuals die with chemical exposure, and he said it took an hour and thirty-seven minutes for them to die. He said it is the most godawful experience you will ever ever see, and he said my only regret is I did not put a bullet through their head and get them out of their misery. Now these people are out there, and the Pentagon is lying as fast as they can to tell everybody that that what is really the truth is not the truth. And America, you've got to come to our aid. I cannot do it alone. Art Bell cannot do it alone.
+Well, he has Guillain-Barré, a neuromuscular disease, which many of the Gulf War veterans have, and this is very tragic because it can get much much worse. And what he is saying, though, is he was with the Third AD, a MASH unit with the Third AD. The Third Armor Division is one of the sickest units, other than the 101st and the 82nd Airborne. The Third AD is one of the sickest, the hardest hit. He was with the MASH unit, taking care of those guys. Those guys, the Third and the First AD, saw many chemical casualties. There are so many people out there that know about this. We have full knowledge chemicals were used from day one by both sides in this war. Now, by denying the fact that they have had chemical exposure, they're getting worse, and they're dying. And by denying the fact they had biological exposure, they're giving the disease to other people. Now I have a an individual who has reported to me that he watched nine individuals die with chemical exposure, and he said it took an hour and thirty-seven minutes for them to die. He said it is the most godawful experience you will ever ever see, and he said my only regret is I did not put a bullet through their head and get them out of their misery. Now these people are out there, and the Pentagon is lying as fast as they can to tell everybody that that what is really the truth is not the truth. And America, you've got to come to our aid. I cannot do it alone. Art Bell cannot do it alone.
 
 [01:41:56] Art Bell:  
 All right, caller, would you contact Joyce Riley at two eight one five eight seven five four three seven.
@@ -954,13 +951,10 @@ Okay, what it is is it states that as of January 16th of 1996, the Department of
 Oh come on!
 
 [01:44:54] Joyce Riley:  
-Absolutely, get it for yourself. It also states that the only thing that the DoD or their contractor must do is give 30 days notice to the civilian authority that they are going to do the
+Absolutely, get it for yourself. It also states that the only thing that the DoD or their contractor must do is give 30 days notice to the civilian authority that they are going to do the experiment.
 
 [01:45:08] Art Bell:  
-Experiment. What? Well, what does that mean? That DoD contacts the local dog catcher and
-
-[01:45:14] Art Bell:  
-Says, "This is your 30 day notice that we're going to be spraying some kind of aerosol over San Francisco or something." Good God! How can they possibly? Who authorized this?
+What? Well, what does that mean? That DoD contacts the local dog catcher and says, "This is your 30 day notice that we're going to be spraying some kind of aerosol over San Francisco or something." Good God! How can they possibly? Who authorized this?
 
 [01:45:25] Joyce Riley:  
 Well, it's United States Code annotated. I don't know who authorized it, but it's in the USCA, so you can all get it and download it yourself. I have found people that are incredibly appalled about this that didn't even know it in the government.
@@ -972,25 +966,25 @@ That's insanity! That's insanity!
 There's no question; it's insanity. This whole thing is insanity.
 
 [01:45:42] Art Bell:  
-All right, give me the URL. Where can we? Okay, it's
+All right, give me the URL. Where can we get it?
 
 [01:45:45] Joyce Riley:  
-USCA, United States Code Annotated, Title Fifty, Chapter Thirty Two, Section Fifteen Twenty.
+Okay, it's USCA, United States Code Annotated, Title 50, Chapter 32, Section 1520.
 
 [01:45:56] Art Bell:  
-All right. Again, please, USCA, Title Fifty, Chapter
+All right. Again, please, USCA, Title 50, Chapter
 
 [01:46:00] Joyce Riley:  
-Thirty Two,
+32,
 
 [01:46:01] Art Bell:  
-Thirty Two,
+32,
 
 [01:46:02] Joyce Riley:  
-Section Fifteen Twenty.
+Section 1520.
 
 [01:46:04] Art Bell:  
-Section Fifteen Twenty. What kinds of things could? I mean, what are they talking about here? Releasing what sort of things?
+Section 1520. What kinds of things could? I mean, what are they talking about here? Releasing what sort of things?
 
 [01:46:15] Joyce Riley:  
 Well, I happen to know that there have been some incidents of quote unquote spraying. Now, I know of some individuals that have quote unquote come down with the Gulf War illness because of some spraying incidents, because of the smell of the spray that was sprayed on them, and they nearly died. And I don't want to be, you know, conspiratorial about this, but I do know that it happened in one particular area. Also, the testing of biological and chemical weapons at the Texas Department of Corrections in Huntsville, Texas, prior to the Gulf War. We haven't gotten into that, but that's where the primary biological agent was tested prior to being utilized in the Persian Gulf War. So we know that it's gone on, and we know that that appears there on the internet and in the USCA. You can get it from the law library.
@@ -1017,7 +1011,7 @@ Hi. Glad to get through. Joyce, I caught your first show with Art Bell a few mon
 Thank you.
 
 [01:47:28] Caller 11 (Robert):  
-Yeah, this is really fantastic information. I was a an MP assigned to the First Brigade of the Third Armor Division, and one of the things that we noticed, one of the last jobs we did before we pulled out of Iraq itself, was we did a checkpoint on the Basra Kuwait City Highway, called Checkpoint Charlie, and we were the the northernmost troops at that time in that area. We were only about two miles south of Basra, and all these Iraqi civilians were, and soldiers were fleeing into the south to try to get away from the Republican Guard, and we'd been receiving reports that from the Iraqis themselves that the Republican Guard was gassing Iraqi civilians in Basra itself. And though I didn't see any evidence of that myself, as far as you know, people that you know showed symptoms of being mustard, you know, having mustard agents or anything like that. The only thing I could think of is that they were too recently exposed for the symptoms to have shown up. We asked about it, and within about one or two days, we were told, " No, it's a false alarm. Don't worry about it. I was wondering if you'd heard anything on that.
+Yeah, this is really fantastic information. I was a an MP assigned to the First Brigade of the Third Armor Division, and one of the things that we noticed, one of the last jobs we did before we pulled out of Iraq itself, was we did a checkpoint on the Basra Kuwait City Highway, called Checkpoint Charlie, and we were the northernmost troops at that time in that area. We were only about two miles south of Basra, and all these Iraqi civilians were, and soldiers were fleeing into the south to try to get away from the Republican Guard, and we'd been receiving reports that from the Iraqis themselves that the Republican Guard was gassing Iraqi civilians in Basra itself. And though I didn't see any evidence of that myself, as far as you know, people that you know showed symptoms of being mustard, you know, having mustard agents or anything like that. The only thing I could think of is that they were too recently exposed for the symptoms to have shown up. We asked about it, and within about one or two days, we were told, " No, it's a false alarm. Don't worry about it. I was wondering if you'd heard anything on that.
 
 [01:48:48] Joyce Riley:  
 Well, I've heard about the large numbers of Iraqi men, women, and children that were found dead with no discernible cause of death. What we don't know is who used what on whom.
@@ -1062,10 +1056,10 @@ Are they trying to tell us mental illness is communicable?
 Well, they would make you believe that because they have no explanation for it.
 
 [01:57:31] Art Bell:  
-That's not going to go down real easily. Wildcard line, you're on the air with Joyce Riley. Hello. Oh
+That's not going to go down real easily. Wildcard line, you're on the air with Joyce Riley. Hello.
 
 [01:57:36] Caller 13 (Kent):  
-Yeah, this is Kent from Honolulu. Hello, Joyce.
+Oh, yeah, this is Kent from Honolulu. Hello, Joyce.
 
 [01:57:39] Joyce Riley:  
 Hello, Kent.
@@ -1089,10 +1083,7 @@ Thank you very much.
 East of the Rockies, you're on the air with Joyce Riley. Hi.
 
 [01:58:19] Caller 14 (Mike):  
-Ah
-
-[01:58:20] Caller 14 (Mike):  
-Yes. This is Mike from Columbia.
+Ah, yes. This is Mike from Columbia.
 
 [01:58:23] Art Bell:  
 Oh, Columbia, Missouri.
@@ -1128,7 +1119,7 @@ Four seven. Four seven.
 Okay.
 
 [01:59:01] Caller 14 (Mike):  
-Yeah, and I didn't really notice any problems when I came back, other than maybe some fatigue for the first few months, and I never had any problems after that. Really, I did get myself checked, but at the VA, but know, like I said, I never had any symptoms, and you know, it does seem to me that most of the people that are having problems were in in rear deployed units that you know possibly would have been better targets for a for an area weapon like chemical or biological. But I did have some concerns. You mentioned pyridostigmine bromide.
+Yeah, and I didn't really notice any problems when I came back, other than maybe some fatigue for the first few months, and I never had any problems after that. Really, I did get myself checked, but at the VA, but know, like I said, I never had any symptoms, and you know, it does seem to me that most of the people that are having problems were in rear deployed units that you know possibly would have been better targets for a for an area weapon like chemical or biological. But I did have some concerns. You mentioned pyridostigmine bromide.
 
 [01:59:40] Joyce Riley:  
 Yes.
@@ -1143,7 +1134,7 @@ Well, people are having nerve muscle damage from that, primarily nerve damage. I
 Let's touch on the inoculations. What inoculations were given and what impact did they have? A lot of people think that's the cause of this.
 
 [02:00:32] Joyce Riley:  
-Well, that's what that's what Schwarzkopf is trying to say right now. Is it must be the immunizations? But we don't know. Here's the problem: they weren't put in the shot records. You were not allowed to have several of your immunizations placed in there, you were told, "Shut up, get your shot, and move on." Now, because of that, they violated Nuremberg Code. They said it was because we don't want the enemy to know what we're inoculating you with, or they'll use that agent, and that was primarily anthrax. Well, now they're telling the world we're going to inoculate 1.2 million of our troops or whatever with the anthrax, and they're not making any bones about it. I am sorry, but I don't think we got what we thought we were getting. I don't think we will ever know what we got. I do believe it's a problem because those like myself that got sick that did not serve in the Persian Gulf had to have gotten it either from the exposure to the troops or the immunizations, either one. And by the way, for everybody wondering why this has not been carried on the news, it recently broke in the news in Spokane, Washington. KREM TV, a CBS affiliate with Tom Grant, broke the entire story. Ten segments. If you're, you know, and you can get that, you would be amazed at what he told on the air. For the first time in America, somebody had the the guts to stand up and tell the truth about the Gulf War illness. KREM News, two CBS affiliate in Spokane, and I commend them heartily.
+Well, that's what that's what Schwarzkopf is trying to say right now. Is it must be the immunizations? But we don't know. Here's the problem: they weren't put in the shot records. You were not allowed to have several of your immunizations placed in there, you were told, "Shut up, get your shot, and move on." Now, because of that, they violated Nuremberg Code. They said it was because we don't want the enemy to know what we're inoculating you with, or they'll use that agent, and that was primarily anthrax. Well, now they're telling the world we're going to inoculate 1.2 million of our troops or whatever with the anthrax, and they're not making any bones about it. I am sorry, but I don't think we got what we thought we were getting. I don't think we will ever know what we got. I do believe it's a problem because those like myself that got sick that did not serve in the Persian Gulf had to have gotten it either from the exposure to the troops or the immunizations, either one. And by the way, for everybody wondering why this has not been carried on the news, it recently broke in the news in Spokane, Washington. KREM TV, a CBS affiliate with Tom Grant, broke the entire story. Ten segments. If you're, you know, and you can get that, you would be amazed at what he told on the air. For the first time in America, somebody had the guts to stand up and tell the truth about the Gulf War illness. KREM News, two CBS affiliate in Spokane, and I commend them heartily.
 
 [02:01:55] Art Bell:  
 All right, maybe there'll be more of it west of the Rockies. You're on the air with Joyce Riley. Hi.
@@ -1155,7 +1146,7 @@ Hi, this is Mike. I'm from Tacoma, Washington.
 Yes, Mike.
 
 [02:02:02] Caller 15 (Mike):  
-Yeah, Joyce. I was served in the in the Gulf over there in the Third Armored Division, 38 Cav, and I was there from December ' 90 until June of ' 91. And I haven't heard anything about the kind of illnesses. I've had a couple things go on here with like a cyst, and they sprur up on my my hands and my feet, and I've had a couple of my groin area there, and I haven't heard anything about that. Well, I'm not the kind of person that'll go out and and go seek medical attention. You know, I just kind of treat it myself.
+Yeah, Joyce. I was served in the Gulf over there in the Third Armored Division, 38 Cav, and I was there from December '90 until June of '91. And I haven't heard anything about the kind of illnesses. I've had a couple things go on here with like a cyst, and they spurred up on my hands and my feet, and I've had a couple of my groin area there, and I haven't heard anything about that. Well, I'm not the kind of person that'll go out and go seek medical attention. You know, I just kind of treat it myself.
 
 [02:02:39] Joyce Riley:  
 Sure, and you're like most of the guys, really, because when these little things come up, you don't pay any attention to them. Well, those cysts, if they're removed, will probably come back. That's what I'm getting reported.
@@ -1167,13 +1158,13 @@ That's what happened to me. They keep coming back, or it leaves a scar, a real h
 That's right, and some of these cysts are turning into tumors. There has now been, and I don't want to scare you all, but I want to tell you there is a confidential not for release, document from the VA that shows that there is over a 600 percent increase in the tumor rates in the active duty military from ' 91 to ' 94. Now that is horrendous. That is horrendous that you haven't been told about that. And Representative Shays has that information. But yes, tumors and cysts-it's a-it's a very big problem. We don't know why. Again, is-is it biological? Is it chemical? Is it depleted uranium? I don't know.
 
 [02:03:25] Caller 15 (Mike):  
-What kind of worries me is that I have a rash on my calves. Also, sometimes at night my arms go numb, and I wake up and my my whole arm is just numb.
+What kind of worries me is that I have a rash on my calves. Also, sometimes at night my arms go numb, and I wake up and my whole arm is just numb.
 
 [02:03:37] Joyce Riley:  
 Okay, now
 
 [02:03:37] Caller 15 (Mike):  
-That's and I'm wondering if it's something that internal that I can't feel or or know about.
+That's and I'm wondering if it's something that internal that I can't feel or know about.
 
 [02:03:42] Joyce Riley:  
 That's one of the biggest symptoms reported: is your arms going numb at nighttime. Hopefully, it will not progress to the daytime where your arms can be numb in the daytime also.
@@ -1184,17 +1175,17 @@ No, once you exercise, they're okay.
 [02:03:53] Joyce Riley:  
 Right, exactly. Once you move around. Now, I had that problem terribly. It drives you up a wall.
 
-[02:03:57] Unknown Speaker 10:  
+[02:03:57] Unknown Speaker 7:  
 Right.
 
 [02:03:58] Joyce Riley:  
 But hopefully, yours won't get any worse. Mine did get better, and I'm fine now. So, I hope it works for you too.
 
 [02:04:04] Caller 15 (Mike):  
-Right. Also, I I read something or I heard it on the radio. I'm not sure. A letter that's supposed to go out to veterans of the Gulf War to go seek medical attention from the VA hospital. I haven't received one myself, and I'm retired. Like I said,
+Right. Also, I read something or I heard it on the radio. I'm not sure. A letter that's supposed to go out to veterans of the Gulf War to go seek medical attention from the VA hospital. I haven't received one myself, and I'm retired. Like I said,
 
 [02:04:21] Joyce Riley:  
-Most people haven't. Even the people that were at the Khamisiyah bunker have not received that letter. I've got a list of all the people: twenty thousand eight hundred sixty-seven that are supposed to receive that letter that were at Khamisiyah from four to fifteen of March of ninety one. Unfortunately, most of them have not received the letter. I have seen a couple of them, but the the whole problem is. So what if you get a letter? They're going to send you in. They're going to evaluate you, take your blood, and not treat you. And I'm unfortunately, I'm sorry. I know what's going on.
+Most people haven't. Even the people that were at the Khamisiyah bunker have not received that letter. I've got a list of all the people: twenty thousand eight hundred sixty-seven that are supposed to receive that letter that were at Khamisiyah from four to fifteen of March of ninety one. Unfortunately, most of them have not received the letter. I have seen a couple of them, but the whole problem is. So what if you get a letter? They're going to send you in. They're going to evaluate you, take your blood, and not treat you. And I'm unfortunately, I'm sorry. I know what's going on.
 
 [02:04:51] Art Bell:  
 All right, east of the Rockies, you're on the air with Joyce Riley. Hi.
@@ -1239,7 +1230,7 @@ Very good.
 I'm just worried. I don't want to have something coming down the line or anything like that, you know.
 
 [02:06:02] Joyce Riley:  
-Well, you you may be one of the safe units, so go ahead and get the video anyway. At least you'll have the information. All righty.
+Well, you may be one of the safe units, so go ahead and get the video anyway. At least you'll have the information. All righty.
 
 [02:06:07] Art Bell:  
 All right. So back to the phones. Not a lot of time. West of the Rockies. You're on the air with Joyce Riley.
@@ -1257,7 +1248,7 @@ I have a daughter was in the Gulf War, and I worked for the VA during the Agent 
 Well, there is that, and then there is the question to you, Joyce, and that is, a lot of people are sitting out there this morning, absolutely horrified at all this. How do they help?
 
 [02:07:00] Joyce Riley:  
-Okay, great. Please call Representative Shays's of Connecticut. I don't have his number handy, but call the Congress switchboard. Tell Congressman Shea's you want Joyce Riley and Dr. Goss, Dr. Larry Goss, to testify before the oversight hearings. We need to get the truth out, and thus far, they have not allowed me to present this evidence. I am not afraid that anyone can refute what I say, but they will not let me before the oversight committee. This information needs to get out, and America deserves to know the truth. Also, I'm going to be in Missoula, Montana, tomorrow night to see the Gulf War veterans there, and at the University of Montana on Saturday night. We have got to have America's help to do this, and I thank you so much, Art, for this opportunity.
+Okay, great. Please call Representative Shays of Connecticut. I don't have his number handy, but call the Congress switchboard. Tell Congressman Shays you want Joyce Riley and Dr. Goss, Dr. Larry Goss, to testify before the oversight hearings. We need to get the truth out, and thus far, they have not allowed me to present this evidence. I am not afraid that anyone can refute what I say, but they will not let me before the oversight committee. This information needs to get out, and America deserves to know the truth. Also, I'm going to be in Missoula, Montana, tomorrow night to see the Gulf War veterans there, and at the University of Montana on Saturday night. We have got to have America's help to do this, and I thank you so much, Art, for this opportunity.
 
 [02:07:41] Art Bell:  
 Why in the world won't they let you testify? That's insane.
@@ -1281,13 +1272,13 @@ They don't want America to know the truth because we have a communicable illness
 You know, if you did read a classified document, you are certainly an irritation to them, Joyce. You concerned? They may come a knocking.
 
 [02:08:58] Joyce Riley:  
-You know, Art. At this point, there's a million Gulf War veterans' lives at stake. I am sure that I'm going to be found guilty of some unbelievable crime, probably that I never even knew anything about. I am sure that I will be removed from the scene somehow. We have said over and over that, in fact, I call George Bush when I'm on the radio in Houston and say, " Do not think that silencing our story will silence the issue. It will only make us stronger, because America now knows about this and we're not going to stop. And if I have to confront the Pentagon directly, in fact, I'd like for you to have Dr. Stephen Joseph on. I would love to debate him from the Pentagon as to what in the world they think they're doing by trying to lie to the American public, because they have access to the major media. They can tell America that black is white, and America's believing
+You know, Art. At this point, there's a million Gulf War veterans' lives at stake. I am sure that I'm going to be found guilty of some unbelievable crime, probably that I never even knew anything about. I am sure that I will be removed from the scene somehow. We have said over and over that, in fact, I call George Bush when I'm on the radio in Houston and say, " Do not think that silencing our story will silence the issue. It will only make us stronger, because America now knows about this and we're not going to stop. And if I have to confront the Pentagon directly, in fact, I'd like for you to have Dr. Stephen Joseph on. I would love to debate him from the Pentagon as to what in the world they think they're doing by trying to lie to the American public, because they have access to the major media. They can tell America that black is white, and America's believing it.
 
 [02:09:45] Art Bell:  
 That's the sad part. That really is the sad part.
 
 [02:09:48] Joyce Riley:  
-It is, and you know, you have Dr. Lynn Horowitz on your program, which I must commend you for. The guy has a tremendous book out called Emerging Viruses, and there you will see more of the ugly truth. It is there, America. Avail yourself, and we must do something because Art they have crossed the line in the sand. You know, I got letters after the last program of World War II pilots, and literally, this one guy said, "I'm listening to Art Bell, and I'm writing to you, and the blotches on this paper are the tears that I cannot control. I had no idea this was going on. I can never trust my government again."
+It is, and you know, you have Dr. Len Horowitz on your program, which I must commend you for. The guy has a tremendous book out called Emerging Viruses, and there you will see more of the ugly truth. It is there, America. Avail yourself, and we must do something because Art they have crossed the line in the sand. You know, I got letters after the last program of World War II pilots, and literally, this one guy said, "I'm listening to Art Bell, and I'm writing to you, and the blotches on this paper are the tears that I cannot control. I had no idea this was going on. I can never trust my government again."
 
 [02:10:23] Art Bell:  
 I had many very similar responses, Joyce. It's I'd like to say it's been a pleasure, but it's been kind of a horror having you on, and yet a pleasure to have you here personally. We will have you on again. I wish you well in your quest. Stay safe out there.
@@ -1314,18 +1305,21 @@ Yes, you are.
 Okay.
 
 [02:18:30] Art Bell:  
-Turn your radio off. Turn your radio off. Hello. Can't talk until you get it off.
+Turn your radio off. Turn your radio off.
 
-[02:18:36] Unknown Speaker 11:  
-All
+[02:18:34] Caller 19:  
+Hello.
 
-[02:18:36] Unknown Speaker 12:  
-Right.
+[02:18:34] Art Bell:  
+Can't talk until you get it off.
+
+[02:18:36] Caller 19:  
+All right.
 
 [02:18:37] Art Bell:  
 If it stays on, I got to move on.
 
-[02:18:39] Unknown Speaker 12:  
+[02:18:39] Caller 19:  
 Oh, I got it. We're on the air.
 
 [02:18:42] Art Bell:  
@@ -1383,13 +1377,13 @@ Mm-hmm.
 They're treating with Ellavil.
 
 [02:21:47] Art Bell:  
-All right, look, I I can't answer these questions. Joyce Riley perhaps could have, but I can't. And the best advice I could give you is to call that number, and and get information from Joyce.
+All right, look, I can't answer these questions. Joyce Riley perhaps could have, but I can't. And the best advice I could give you is to call that number, and get information from Joyce.
 
 [02:22:00] Caller 21 (Thomas):  
 Okay.
 
 [02:22:01] Art Bell:  
-All right. Thank. Thank you very much. I I don't dispense medical advice. I'm not qualified, and so if you call me up and say I'm taking the following for the following symptoms, I I wish I could help you, but that's not my field. Wildcard line, you're on the air.
+All right. Thank. Thank you very much. I don't dispense medical advice. I'm not qualified, and so if you call me up and say I'm taking the following for the following symptoms, I wish I could help you, but that's not my field. Wildcard line, you're on the air.
 
 [02:22:15] Caller 22 (Downtown Dave):  
 Hello, Art. This is Downtown Dave from Anchorage, Alaska.
@@ -1467,13 +1461,13 @@ I've been listening to you tonight. You was talking to that lady named Joyce.
 Yes.
 
 [02:25:44] Caller 24:  
-Okay. I'm a cab driver, and I work at the Birmingham Airport. And about halfway between Birmingham and Atlanta, in a town called
+Okay. I'm a cab driver, and I work at the Birmingham Airport. And about halfway between Birmingham and Atlanta, in a town called Anniston.
 
 [02:25:59] Art Bell:  
-Anniston. Yes, I've heard of it.
+Yes, I've heard of it.
 
 [02:26:00] Caller 24:  
-There's a military base called Fort McReynolds.
+There's a military base called Fort McClellan.
 
 [02:26:03] Art Bell:  
 Right.
@@ -1481,14 +1475,14 @@ Right.
 [02:26:03] Caller 24:  
 Okay. They have two schools there. They have the MP school, and they have the Chemical and Biological Weapons School.
 
-[02:26:11] Unknown Speaker 1:  
+[02:26:11] Art Bell:  
 Mm-hmm.
 
 [02:26:13] Caller 24:  
-Okay. Back in the summer. picked up a man at the airport in Birmingham, and I took him to Fort McPherson, which is not uncommon. That happens all the time. Sure,
+Okay. Back in the summer, I picked up a man at the airport in Birmingham, and I took him to Fort McClellan, which is not uncommon. That happens all the time.
 
 [02:26:24] Art Bell:  
-Sure, I'm sure it does.
+Sure, sure, I'm sure it does.
 
 [02:26:27] Caller 24:  
 Okay, while we were on the way, we got to talking, and one thing led to another, and he happened to mention that he was an instructor at the Biological and Chemical Weapons School.
@@ -1500,22 +1494,28 @@ Yes.
 And he told me that he was going to tell me some things that he wasn't supposed to, but he wasn't going to tell me his name.
 
 [02:26:49] Art Bell:  
-So what did he tell you? He
+So what did he tell you?
 
 [02:26:52] Caller 24:  
-Told me that there definitely was biological weapons used in the Gulf War.
+He told me that there definitely was biological weapons used in the Gulf War.
 
 [02:26:57] Art Bell:  
-Our side, their side, both. He
+Our side, their side, both?
 
 [02:26:59] Caller 24:  
-Didn't that they were definitely used, and he said that if I said anything and it got back to him, he would deny it.
+He didn't say. But he did say that they were definitely used, and he said that if I said anything and it got back to him, he would deny it.
 
 [02:27:08] Art Bell:  
-Well, fortunately, you've kept your mouth shut. Yeah. All right, sir. Thank you very much. I think it's becoming pretty clear that they were used. Did we use them? I don't have evidence of that. I don't know. Were they used? Obviously. A government that would test biological and chemical agents against its own population, its own population. This is not the America I knew. First time caller line, you're on the air. Hello. Hello,
+Well, fortunately, you've kept your mouth shut.
+
+[02:27:10] Caller 24:  
+Yeah.
+
+[02:27:11] Art Bell:  
+All right, sir. Thank you very much. I think it's becoming pretty clear that they were used. Did we use them? I don't have evidence of that. I don't know. Were they used? Obviously. A government that would test biological and chemical agents against its own population, its own population. This is not the America I knew. First time caller line, you're on the air. Hello.
 
 [02:27:46] Caller 25 (Don):  
-Art.
+Hello, Art.
 
 [02:27:47] Art Bell:  
 That's me.
@@ -1530,22 +1530,22 @@ Yes, Don.
 I've got the number for Congressman Shea.
 
 [02:27:55] Art Bell:  
-All right. Well, I can't let you give it on the air because I'd have to check it out first. We can't afford to give out a wrong number. Okay,
+All right. Well, I can't let you give it on the air because I'd have to check it out first. We can't afford to give out a wrong number.
 
 [02:28:01] Caller 25 (Don):  
-Joyce Riley, give it
+Okay, Joyce Riley, give it to me.
 
 [02:28:02] Art Bell:  
-To me. Mm-hmm.
+Mm-hmm. All right, sir.
 
 [02:28:03] Caller 25 (Don):  
-All right, sir. Working with Joyce now. Here's some other suggestions what we're doing up here in Minnesota. We're contacting our senators, getting them on it. We've given them the tapes. We're also contacting the state legislatures and getting them on it. Working on this thing to get something done in Washington, and we've been working all over Wisconsin, Michigan, Minnesota, Iowa. We also are having some of these television stations that are public access that are playing the tape, and it's getting the word out. Good, good, sir. So we're getting a lot of movement on here.
+I'm working with Joyce now. Here's some other suggestions what we're doing up here in Minnesota. We're contacting our senators, getting them on it. We've given them the tapes. We're also contacting the state legislatures and getting them on it. Working on this thing to get something done in Washington, and we've been working all over Wisconsin, Michigan, Minnesota, Iowa. We also are having some of these television stations that are public access that are playing the tape, and it's getting the word out. Good, good, sir. So we're getting a lot of movement on here.
 
 [02:28:46] Art Bell:  
-That's the only. It's the only way you're going to get things done. We
+That's the only. It's the only way you're going to get things done.
 
 [02:28:48] Caller 25 (Don):  
-Really got to appreciate what Joyce is doing.
+We really got to appreciate what Joyce is doing.
 
 [02:28:51] Art Bell:  
 All right, sir. Thank you. I also recommend you quickly go take a look at this statute. You know, this is past the point, in my opinion, of a debatable atrocity. I mean, this is so horrible that it's it's. I just, I know, if a caller had called up and said, "Hey Art, did you know there's a statute that allows our own government to experiment with biological and chemical weapons on the general U.S. population?" I, I would have responded with absolute, utter, complete disbelief. It's insanity, actual insanity. West of the Rockies, you're on the air. Going once, go on. Wildcard line, you're on the air. Good morning.
@@ -1574,7 +1574,7 @@ Okay. Well, you know about the bubonic plague that was acquired by this gentlema
 [02:30:15] Art Bell:  
 Yes, the man who bought the bubonic plague from a lab. Yes.
 
-[02:30:19] Unknown Speaker 13:  
+[02:30:19] Unknown Speaker 8:  
 Huh.
 
 [02:30:19] Caller 26:  
@@ -1629,7 +1629,13 @@ It can't be true.
 Well, I guess I don't know what else we can do about it except to sit here and hopefully enough people will get involved and we can just take this country back. I don't know. We don't need to do it by force. We just need to get involved.
 
 [02:31:50] Art Bell:  
-I feel like punching somebody. Yeah, you know that's what it makes feel like. You feel like punching somebody.
+I feel like punching somebody.
+
+[02:31:52] Caller 28 (Scott):  
+Yeah.
+
+[02:31:52] Art Bell:  
+You know, that's what it makes you feel like. You feel like punching somebody.
 
 [02:31:55] Caller 28 (Scott):  
 And the thing about it is, it's always a few people. It's always a few people that get a lot of power in and go crazy and just.
@@ -1647,40 +1653,37 @@ It's ridiculous, is right. All right, I've got to run. Look, I'm in a chat room 
 If you feel the need to talk with others, and that's about half of why I do it, hearing this kind of information, I I surely do understand that. That's why we've opened up in a chat room. If you'd like to join us, you're certainly welcome to. It's on America Online, and with their new policy, that is to say, whatever it is, seventeen, nineteen, ninety-five, or something for unlimited online time, I think it's going to perk up the chat rooms considerably. And besides, when you're hearing these kinds of things, you really do need to talk to somebody else about it. Otherwise, you get feeling the way I do anyway. And I swear, there are not that many times I feel violent. But you know, I read something like this, and I'd like to punch somebody. I'd like to lay somebody right out. How the hell can our own government do this? How can they do it? I mean, out in the open, there it is. Somebody just sent me a fax. Why shouldn't the government test weapons against its enemies? In other words, the citizens. You know, I was in the Air Force. I came up the old-fashioned way, and I just I'm breathless. I can't believe this could be true, and yet there it is. And we've got a link to it. Go read it. It's on the web page. Link right up there to the Cornell Law link, and you can read this statute. It's insane. You got to laugh lest you cry. At any rate, if you want to join us in the chat room, it's on American Line and. it's in an area called Periscope. Periscope, and you can get there by going online and just hitting keyword. And then when you get keyword, type in Art Bell, or type in Periscope. Either way, you'll go to the Periscope area. And then when you get there, click on Grassy Knoll chat room. Boys thought that was pretty cool name for a chat room, the Grassy Knoll. So there you are.
 
 [02:37:52] Art Bell:  
-Well, all right, here we go. There's a headline, a lead story this morning. In some places, not leads, in other, in other places, the a Saudi Arabian Airlines crew saw what they described as a flare like object. Now, interestingly, the headline here on Reuters is airline flare sighting reported. Airline flare sighting reported. How do they know it was a flare? I wonder. It was a 747 flying. I understand near the same area as the other airliner. Now, if that's true, they would have been at some altitude. Now, I don't know a lot about flares, but if they were at 10,000 feet or more, there aren't too many flares that an airliner, I would think, would even see. Oh, they might if they were looking almost straight down or at an angle from it. But it certainly wouldn't appear threatening, would it? Or was this aircraft closer to Kennedy, closer to landing or taking off? I don't know. Or is there something out there? Is there something out there? Now this is what the second time that a major airliner has reported such an incident. Could there be something out there, waiting, praying on our airliners? I don't know. Is that an unreasonable assumption? East of the Rockies, you're on the air. Hi. Hello.
+Well, all right, here we go. There's a headline, a lead story this morning. In some places, not leads, in other, in other places, the a Saudi Arabian Airlines crew saw what they described as a flare like object. Now, interestingly, the headline here on Reuters is airline flare sighting reported. Airline flare sighting reported. How do they know it was a flare? I wonder. It was a 747 flying. I understand near the same area as the other airliner. Now, if that's true, they would have been at some altitude. Now, I don't know a lot about flares, but if they were at 10,000 feet or more, there aren't too many flares that an airliner, I would think, would even see. Oh, they might if they were looking almost straight down or at an angle from it. But it certainly wouldn't appear threatening, would it? Or was this aircraft closer to Kennedy, closer to landing or taking off? I don't know. Or is there something out there? Is there something out there? Now this is what the second time that a major airliner has reported such an incident. Could there be something out there, waiting, preying on our airliners? I don't know. Is that an unreasonable assumption? East of the Rockies, you're on the air. Hi.
 
 [02:39:30] Caller 29:  
-Good morning, Art.
+Hello. Good morning, Art.
 
 [02:39:31] Art Bell:  
 Good morning.
 
 [02:39:33] Caller 29:  
-I just had two kind of follow-up questions for you. I was curious if you ever heard anything back from the gentleman, I think in Arkansas, I
+I just had two kind of follow-up questions for you. I was curious if you ever heard anything back from the gentleman, I think in Arkansas?
 
 [02:39:46] Art Bell:  
-Have many times now said the same thing, sir. I got a a fax from him indicating he had been attacked, physically attacked. The entity released, and then he gave me a number, and I've tried that number a gazillion times, and I can't get hold of him. That is as far as it has gone.
-
-[02:40:04] Unknown Speaker 14:  
-Okay,
+I have many times now said the same thing, sir. I got a fax from him indicating he had been attacked, physically attacked. The entity released, and then he gave me a number, and I've tried that number a gazillion times, and I can't get hold of him. That is as far as it has gone.
 
 [02:40:04] Caller 29:  
-I remember you saying that that you weren't going to be able to get a hold for him or a hold of him for about a week.
+Okay, I remember you saying that you weren't going to be able to get a hold for him or a hold of him for about a week.
 
 [02:40:12] Art Bell:  
-Well, that's right. He sent me a number that he said would be good in a week, and when that week went by, I've been trying it every day. Okay,
+Well, that's right. He sent me a number that he said would be good in a week, and when that week went by, I've been trying it every day.
 
 [02:40:19] Caller 29:  
-I didn't hear that.
+Okay, I didn't hear that.
 
 [02:40:20] Art Bell:  
 Okay, now you know.
 
 [02:40:23] Caller 29:  
-The other thing I wanted to ask: Have you ever heard of anyone that had successfully sued the United States government to have the money returned to them that they had paid into Social Security.
+The other thing I wanted to ask: Have you ever heard of anyone that had successfully sued the United States government to have the money returned to them that they had paid into Social Security?
 
 [02:40:40] Art Bell:  
-No, I have not, sir. But that doesn't mean that it has not occurred. I think I think that there are people who have successfully withdrawn from the Social Security program. Now, I'm not sure that there are people who have recovered their money. I I would tend to doubt that one, but who knows? Wildcard line, you're on the air.
+No, I have not, sir. But that doesn't mean that it has not occurred. I think I think that there are people who have successfully withdrawn from the Social Security program. Now, I'm not sure that there are people who have recovered their money. I would tend to doubt that one, but who knows? Wildcard line, you're on the air.
 
 [02:41:02] Caller 30:  
 Yes, hi, Art. Hello. Say, I've got that same exact document that you got. In fact, I was trying to get it over to you, but Keith kind of beat me to it.
@@ -1692,25 +1695,31 @@ Well, now it's available for everybody.
 Right.
 
 [02:41:14] Art Bell:  
-But it it does it strike you as surreal that there could even be such a thing? It's
+But it... does it strike you as surreal that there could even be such a thing?
 
 [02:41:21] Caller 30:  
-Actually unbelievable, you know. It really is, but it's absolutely on the net. I had really no trouble finding it.
+It's actually unbelievable, you know. It really is, but it's absolutely on the net. I had really no trouble finding it.
 
 [02:41:27] Art Bell:  
 Yeah,
 
 [02:41:27] Caller 30:  
-I was trying to call you when Miss Riley was on the show. It's real as a heart
+I was trying to call you when Miss Riley was on the show.
 
 [02:41:32] Art Bell:  
-Attack. I mean, this is a document saying they can experiment on us.
+It's real as a heart attack. I mean, this is a document saying they can experiment on us.
 
 [02:41:36] Caller 30:  
-Yeah. Now there's something else I got to tell you. I have a friend, okay, and he was involved in the radiation experiment the government conducted a few years back. And I did some research on the internet and found his files, and got those to him. But he is in a suit with the government over this radiation experiment that were done on him a number of years. Well, there are
+Yeah. Now there's something else I got to tell you. I have a friend, okay, and he was involved in the radiation experiment the government conducted a few years back. And I did some research on the internet and found his files, and got those to him. But he is in a suit with the government over this radiation experiment that were done on him a number of years ago.
 
 [02:42:05] Art Bell:  
-People who, yes, many who were experimented upon. Thank you, children, pregnant women, and I know this is it marks a very, very small difference, but at least they kept the damn thing secret, and it was revealed years later. Hazel O'Leary came forth and said, "Oh yes, we did this, we did this, and we did that, and we're not proud of it, and that's that." And that was then, and this is now. And now, they just say it straight out. You make it part of the make it the law. God, we've lost our minds. I'm telling you, this is way beyond the pale. This is so awful. Maybe I'm not misreading this. I know I'm not misreading this. Go take a look yourself. There's a link right down my web page. It will take you to the Cornell Law Library, and you will read. you'll be able to read this particular, a section, of code. It's real. East of the Rockies, you're on the air.
+Well, there are people who, yes, many who were experimented upon.
+
+[02:42:08] Caller 30:  
+Thank you.
+
+[02:42:09] Art Bell:  
+Children, pregnant women, and I know this is it marks a very, very small difference, but at least they kept the damn thing secret, and it was revealed years later. Hazel O'Leary came forth and said, "Oh yes, we did this, we did this, and we did that, and we're not proud of it, and that's that." And that was then, and this is now. And now, they just say it straight out. You make it part of the make it the law. God, we've lost our minds. I'm telling you, this is way beyond the pale. This is so awful. Maybe I'm not misreading this. I know I'm not misreading this. Go take a look yourself. There's a link right down my web page. It will take you to the Cornell Law Library, and you will read. You'll be able to read this particular, a section, of code. It's real. East of the Rockies, you're on the air.
 
 [02:43:11] Caller 31:  
 Hello, Art. Hello. With regard to the government testing biological weapons on civilians and chemicals. Yeah, and chemicals. Well, it doesn't surprise me. As a matter of fact, you may recall about it's been about a decade ago there was this huge scandal about the government testing chemical and biological weapons on civilians in the subways of New York?
@@ -1725,7 +1734,7 @@ Yes.
 I mean, we've gone from it's a scandal. Oh God, we did it. It was awful. To let's make it part of the law and just do it on a regular basis.
 
 [02:43:55] Caller 31:  
-Exactly. Now you think they would have learned something? Another thing about the use of biological weapons during the Gulf War. Whoever who there's like it is now an open question as to who released those weapons because if Saddam Hussein Had used those weapons, then we would have probably would have heard about Israelis coming down with with the Gulf War syndrome.
+Exactly. Now you think they would have learned something? Another thing about the use of biological weapons during the Gulf War. Whoever who there's like it is now an open question as to who released those weapons because if Saddam Hussein Had used those weapons, then we would have probably would have heard about Israelis coming down with the Gulf War syndrome.
 
 [02:44:25] Art Bell:  
 Well, the Israelis, sir.
@@ -1752,7 +1761,7 @@ Apparently, it was public BS. Wasn't it?
 Yes,
 
 [02:45:24] Art Bell:  
-Public BS. Thank you very much for the call. What what the hell good are nuclear devices if you're not going to use them? What good is the deterrent, the threat, if you're not, if you don't have the backbone to use it?
+Public BS. Thank you very much for the call. What the hell good are nuclear devices if you're not going to use them? What good is the deterrent, the threat, if you're not, if you don't have the backbone to use it?
 
 [02:45:44] Art Bell:  
 East of the Rockies, you're on the air.
@@ -1781,7 +1790,7 @@ Okay, there's your first example. That was a pneumonic plague virus. It's the sa
 [02:46:17] Art Bell:  
 Sir.
 
-[02:46:17] Unknown Speaker 15:  
+[02:46:17] Unknown Speaker 9:  
 U.S.
 
 [02:46:18] Caller 32:  
@@ -1815,7 +1824,7 @@ Long time listener, first time caller.
 Yes, sir.
 
 [02:47:10] Caller 33 (Greg):  
-The reason that I was calling, I was listening tonight, and excuse me, I'm a little nervous. when I when I hear about like the Gulf War disease, it always reminds me of people like going back to the time before the war when they first heard about it, and they were upset that we were even going there. And Saddam Hussein is still there, and you know these people like are soldiers, and we sent them over there to fight a war, and people get hurt. And I'm not advocating that that these people are sick. You know, I mean, sorry, I'm just really passionate about this. it just makes me mad because it's not, you know, I mean, I listen to your show, and you know, like I hear people talking about, you know, the government dupes us or people dupes, and it's like, man, you know, I I have like so many instances where this has happened to people year after year. There's always something that comes up, and you know,
+The reason that I was calling, I was listening tonight, and excuse me, I'm a little nervous. when I when I hear about like the Gulf War disease, it always reminds me of people like going back to the time before the war when they first heard about it, and they were upset that we were even going there. And Saddam Hussein is still there, and you know these people like are soldiers, and we sent them over there to fight a war, and people get hurt. And I'm not advocating that that these people are sick. You know, I mean, sorry, I'm just really passionate about this. it just makes me mad because it's not, you know, I mean, I listen to your show, and you know, like I hear people talking about, you know, the government dupes us or people dupes, and it's like, man, you know, I have like so many instances where this has happened to people year after year. There's always something that comes up, and you know,
 
 [02:48:13] Art Bell:  
 I mean, you know, let me put it to you this way, sir. There was a time when at least we had the illusion that our government was fairly moral. Fairly moral. We had that illusion. We had the illusion that when the FBI said something, you could generally believe it. We had the illusion that when we, as a nation, did something, there was a moral principle behind it. Try and explain to me, if you can, the morality of a provision, a statute that allows experimentation with biological weapons on civilian populations. Good God! East of the Rockies, you're on the air. Hello. Going once. Going twice. Gone. First time caller line. You're on the air.
@@ -1851,16 +1860,16 @@ Okay. A few years, a few years back, during the Rodney King, the aftermath, the 
 Yes.
 
 [02:49:28] Caller 34 (Brian):  
-I noticed something. reminded me of when I was when I was a kid. I had an operation and was administered an anesthetic.
+I noticed something. Reminded me of when I was a kid. I had an operation and was administered an anesthetic.
 
 [02:49:41] Art Bell:  
 Anesthetic, sir.
 
 [02:49:42] Caller 34 (Brian):  
-Anesthetic. Thank you. During that time, in the aftermath of the Rodney King trial, I noticed I smelled an odor, okay, in the air, and I also I felt fatigued. And I was just wondering. I've always had this thought that maybe the government put something in the air to, so to say, calm down the populace during the during the aftermath of the of the of the trial. That was you
+Anesthetic. Thank you. During that time, in the aftermath of the Rodney King trial, I noticed I smelled an odor, okay, in the air, and I also I felt fatigued. And I was just wondering. I've always had this thought that maybe the government put something in the air to, so to say, calm down the populace during the aftermath of the trial.
 
 [02:50:12] Art Bell:  
-In L.A.
+Are you in L.A.?
 
 [02:50:13] Caller 34 (Brian):  
 No, I'm in St. Louis, sir. But I and I.
@@ -1881,7 +1890,7 @@ That didn't.
 I see what you're driving at, and I, you know, it's not unreasonable to imagine. Look, not unreasonable at all. I mean, based on what we've got right here, hell yeah. I mean, why would they be experimenting on the American civilian population? Experimenting on us for what?
 
 [02:50:39] Caller 34 (Brian):  
-Exactly, and and I've you know I've talked I've talked to friends around the country, and I just brought that up, and I didn't I didn't indicate that that's what I had that's what I had thought, and they and I talked about them, they and a lot of them, one in Miami said, yeah, you know, I felt real fatigued, tired, you know, we're on the same time, and I thought to myself, you know, just little things that you put together and it kind of gives you a big, you know, kind of gives you a big picture. But in my mind, I always had that, I always had that idea that maybe the urban areas, the larger urban areas, that they might have done something like that to call the populace down.
+Exactly, and I've you know I've talked I've talked to friends around the country, and I just brought that up, and I didn't I didn't indicate that that's what I had that's what I had thought, and they and I talked about them, they and a lot of them, one in Miami said, yeah, you know, I felt real fatigued, tired, you know, we're on the same time, and I thought to myself, you know, just little things that you put together and it kind of gives you a big, you know, kind of gives you a big picture. But in my mind, I always had that, I always had that idea that maybe the urban areas, the larger urban areas, that they might have done something like that to call the populace down.
 
 [02:51:12] Art Bell:  
 Well, maybe that's just one of the that would be. Well, listen. Thanks for the call. I've got to calm down to try to get my thoughts together. I'm too angry. I'm too angry. I'll listen. If you want to read a copy of the letter that was the subject matter discussed during yesterday's program, it's on the web page. If you want to see this utter insanity that seems so impossible but is obviously true, The link there to Cornell, to the Cornell Law School, is on my webpage now. I really, really, really, before they take the link down or something, suggest you go get it, print it out, show it to your friends, stew about it yourself. I really don't know what I'm going to do about this, but I'm going to do something. They've lost their minds. Absolutely, have lost their minds. So that's on the website, and I, you know, I haven't even really had an opportunity to say this because I've been so angry. There were three really nice guys down at Disneyland who did a really nice thing for me, and there's a photograph of them up on the website, so you can go take a look at that too. It's something a little lighter in this heavy, heavy week. That's on the website. You take a look at that. The website is `www.artbell.com`. `www.artbell.com`. First time caller line, you're on the air. Hi.
@@ -1902,7 +1911,7 @@ Oh, you're a war monger.
 Hell yeah, that's what they called me. I went to Nam, and then back when the Desert Storm started, they were taking a poll on whether we should use an atomic bomb or not, and I and my opinion was, if you're going to send soldiers out to fight, you should never, you know, not allow them to use something if necessary.
 
 [02:53:26] Art Bell:  
-I actually hold I hold the same view, and it was particularly appropriate to consider it under the circumstances, and and certainly in retrospect, even more so.
+I actually hold I hold the same view, and it was particularly appropriate to consider it under the circumstances, and certainly in retrospect, even more so.
 
 [02:53:38] Caller 35:  
 Well, the reason I was calling is that woman in Seattle had mentioned about the little bit of a illness that they picked up in November. Some people did.
@@ -1913,7 +1922,7 @@ Yes,
 [02:53:48] Caller 35:  
 And I believe they used that supposedly because of their gasoline fumes and so forth. They used that additive that supposedly brings down the the in the air. Well, they did that up here in Alaska. You know
 
-[02:54:02] Unknown Speaker 16:  
+[02:54:02] Unknown Speaker 10:  
 That
 
 [02:54:03] Art Bell:  
@@ -1922,7 +1931,7 @@ That stuff smells absolutely foul. I mean, it is horrible smelling.
 [02:54:08] Caller 35:  
 I used
 
-[02:54:08] Unknown Speaker 17:  
+[02:54:08] Unknown Speaker 11:  
 To
 
 [02:54:08] Art Bell:  
@@ -1941,10 +1950,10 @@ You never know.
 That's right. You never know. Hey, is it starting to get cold in Fairbanks?
 
 [02:54:34] Caller 35:  
-It's not too bad. It's actually warmed up a little bit today. It's around around
+It's not too bad. It's actually warmed up a little bit today. It's around zero.
 
 [02:54:38] Art Bell:  
-Zero. Oh, regular heat wave, huh?
+Oh, regular heat wave, huh?
 
 [02:54:41] Caller 35:  
 Yeah,
