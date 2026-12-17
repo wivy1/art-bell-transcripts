@@ -242,10 +242,10 @@ Very impressive. I wanted to tell you on the air about a very large triangular c
 Okay,
 
 [00:33:19] Caller 5 (Wade):  
-They're real. Yeah, it was unbelievable. I pointed it out to my father, and he said weather balloon. And I just how
+They're real. Yeah, it was unbelievable. I pointed it out to my father, and he said weather balloon. And I just-
 
 [00:33:30] Art Bell:  
-Old are you now? How old are you now?
+How old are you now? How old are you now?
 
 [00:33:32] Caller 5 (Wade):  
 I'm 55 now.
@@ -284,10 +284,10 @@ Hello. Yes, Art. This is Kevin from Iroquois Falls, Ontario.
 Hey there.
 
 [00:34:58] Caller 6 (Kevin):  
-Hey, how's it going? Yes, I'd like to. First of all, let's hide my pals on Pal Talk, and second of all, you're talking about SETI. That's going to be the talk about SETI with. No,
+Hey, how's it going? Yes, I'd like to. First of all, let's say hi to my pals on Paltalk, and second of all, you're talking about SETI. That's going to be the talk about SETI with.
 
 [00:35:10] Art Bell:  
-Actually, Dr. Kaku wants to talk about SETI, which is something of a surprise to me.
+No, actually, Dr. Kaku wants to talk about SETI, which is something of a surprise to me.
 
 [00:35:15] Caller 6 (Kevin):  
 Yes, well, if you want to talk about SETI, I think you don't have to look any further than the Arecibo reply. Do you remember the Arecibo reply back in two thousand and one?
@@ -359,7 +359,7 @@ You imagine? Can you imagine not being able to give a child-I mean, giving a chi
 And arrest you? I am, you know what, Art? I am one of these people that ordinarily I don't even believe in corporal punishment. But let me tell you, I was born, I was raised in an upper middle class family, and I got swatted a few times on the butt. And let me-and this is way over the top, way over the top. And we, as a free American society, we need to speak up, speak out. I haven't seen the most recent movie with Tom Cruise and Meryl Streep and Robert Redford, but I read a little like excerpt, and Robert Redford was saying something to that effect: We cannot let people, ignorant people and evil people, overrun this country. This country is great because we have voices.
 
 [00:39:17] Art Bell:  
-All right. Look, we can't let the country become overrun by idiots. That's the bottom line. Idiots. I saw a movie. She mentioned movies. I think it was yesterday in which the genetic undoing of America was, in a comedic way, described rather accurately. You know, those with money and wits didn't reproduce, and the idiots did, and maybe that's happening to us. We'll be right back. You know, I am filling in for George Noory this Friday night, Saturday morning. Coming up in a moment, Dr. Michio Kaku. He is an internationally recognized authority in theoretical physics and the environment. He holds the Henry Semat Professorship in theoretical physics at City College and the Graduate Center of the City University of New York. He has lectured all around the world, and his Ph.D. level textbooks are required reading at many of the top physics laboratories. Dr. Kaku graduated from Harvard in 1968, summa cum laude, number one in his physics class received a PhD from the University of California at Berkeley Radiation Lab in 1972. Held a lectureship at Princeton University in 1973. Then joined the faculty of the City University of New York, where he has been a professor of theoretical physics for 25 years. Indeed, is one of the brightest minds in the world right now, and he'll be up next. Dr. Michio Kaku, welcome back to Coast AM, my friend.
+All right. Look, we can't let the country become overrun by idiots. That's the bottom line. Idiots. I saw a movie. She mentioned movies. I think it was yesterday in which the genetic undoing of America was, in a comedic way, described rather accurately. You know, those with money and wits didn't reproduce, and the idiots did, and maybe that's happening to us. We'll be right back. You know, I am filling in for George Noory this Friday night, Saturday morning. Coming up in a moment, Dr. Michio Kaku. He is an internationally recognized authority in theoretical physics and the environment. He holds the Henry Semat Professorship in theoretical physics at City College and the Graduate Center of the City University of New York. He has lectured all around the world, and his Ph.D. level textbooks are required reading at many of the top physics laboratories. Dr. Kaku graduated from Harvard in 1968, summa cum laude, number one in his physics class received a PhD from the University of California at Berkeley Radiation Lab in 1972. Held a lectureship at Princeton University in 1973. Then joined the faculty of the City University of New York, where he has been a professor of theoretical physics for 25 years. Indeed, is one of the brightest minds in the world right now, and he'll be up next. Dr. Michio Kaku, welcome back to Coast to Coast AM, my friend.
 
 [00:41:03] Michio Kaku:  
 Glad to be back on the show, Art. It's been too long.
@@ -935,10 +935,10 @@ Well, some have been drafted, you know. But again, you know, no one takes them s
 I know.
 
 [01:41:24] Michio Kaku:  
-We used to always say that these are just exercises in futility. Now that you know billionaires are beginning to put up money, and you know NSF and the government is backing these billionaires with extra funds. Now, now it's serious. Now we're in the big leagues. We're no longer in the minor leagues now. Now we're in the big leagues with big equipment. The kind of equipment that they always dreamed about is now being built, and now the protocols I think are going to have to be revised. And I think it would be downright stupid to simply say that if we make contact, we'll put it on the internet and leave it at that. Right? So, how
+We used to always say that these are just exercises in futility. Now that you know billionaires are beginning to put up money, and you know NSF and the government is backing these billionaires with extra funds. Now, now it's serious. Now we're in the big leagues. We're no longer in the minor leagues now. Now we're in the big leagues with big equipment. The kind of equipment that they always dreamed about is now being built, and now the protocols I think are going to have to be revised. And I think it would be downright stupid to simply say that if we make contact, we'll put it on the internet and leave it at that. Right?
 
 [01:42:03] Art Bell:  
-Do you imagine? Well, first of all, I guess I should ask: Do you really know what the protocols are? And if you do, are you unable to discuss them?
+So, how do you imagine? Well, first of all, I guess I should ask: Do you really know what the protocols are? And if you do, are you unable to discuss them?
 
 [01:42:13] Michio Kaku:  
 Well, the several versions of protocols exist. Okay, and I've seen versions of some, and they're all laughable. Okay, in the sense that no one takes them seriously. And
