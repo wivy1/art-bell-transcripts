@@ -46,7 +46,7 @@ Well, for one thing, the causes of the war aren't that the Muslim fundamentalist
 Yeah, but one thing that can be said for America, sir, is that we do have them all. You see, that that's the difference. We every country has propaganda, and America propagandizes its own citizens like every other country in the world. The difference, though, and there is a difference, is that here you can have those points of view, those wicked right or left wing points of view, radical as they may be. You live in a country where you're still entitled, for the most part, to express them without fear. Right? I mean, that is the difference. In a lot of other countries, if you say something they don't like at a national level, why? Who knows what digit or piece of yourself you could lose if not your entire being? Wildcard line, you're on the air.
 
 [00:26:32] Caller 2 (Stephen):  
-Hey, Orin, how you doing today?
+Hey, Art, how you doing today?
 
 [00:26:34] Art Bell:  
 Doing okay, sir.
@@ -142,7 +142,7 @@ All right, Art. I got a Charley story for you.
 Where are you?
 
 [00:31:50] Caller 4:  
-Well, right now I'm on my way to feeding some. Hear that?
+Well, right now I'm on my way to Phoenix. Hear that?
 
 [00:31:54] Art Bell:  
 Yes.
@@ -265,7 +265,7 @@ Well, I hope you're wrong too. It's always worth asking people like this. Did yo
 Ah, well, it was. I saw when I called my dad. It was six twelve p.m. When I woke up, on nine two. But it didn't say when. It's
 
 [00:38:31] Art Bell:  
-What I wanted to know. All right. Well, listen. Thank you very much for the call and the ominous possibility. And now you have managed to register it for all time in case it should occur. First time caller line. You're on the air. Hi. Hello. Going once. Going twice. Gone. Wildcard line. You're on the air. Hi.
+That's what I wanted to know. All right. Well, listen. Thank you very much for the call and the ominous possibility. And now you have managed to register it for all time in case it should occur. First time caller line. You're on the air. Hi. Hello. Going once. Going twice. Gone. Wildcard line. You're on the air. Hi.
 
 [00:38:52] Caller 7 (Paul):  
 Well, hey, how are you doing?
@@ -514,7 +514,7 @@ Well, depends what you call hard science. I mean, I, there's a lot of work being
 Correct.
 
 [00:59:54] Rupert Sheldrake:  
-The way you detect an electromagnetic field is through electrical or magnetic effects. Right. it through gravitational effects.
+The way you detect an electromagnetic field is through electrical or magnetic effects. Right. You detect it through gravitational effects.
 
 [01:00:01] Rupert Sheldrake:  
 The way you detect quantum fields is through quantum effects. The way you detect perceptual fields is through perceptual effects. All fields are detected through their effects, and there's no reason to suppose that you should be able to detect any field with an electrical meter. You detect electrical fields with electrical meters, but you don't detect gravitational fields with electrical meters. You detect them with pendulums and weights and that kind of thing.
@@ -580,10 +580,10 @@ And what has that proven?
 And what that's proved, interesting enough, is that people can tell when someone's looking at their image on a TV screen in another room. And in those experiments, in my experiments, people just guess. It's very simple to do. These are more complicated and sophisticated. The closed circuit television experiments.
 
 [01:04:09] Art Bell:  
-Oh, they certainly are. Hold on, we're here at the bottom of the hour, Rupert. So just hold tight for a moment. So it even works over a closed circuit type arrangement. I wonder what that tells us about the field and the whole thing. What does that tell us? That you don't have to be there. Physic fascinating?
+Oh, they certainly are. Hold on, we're here at the bottom of the hour, Rupert. So just hold tight for a moment. So it even works over a closed circuit type arrangement. I wonder what that tells us about the field and the whole thing. What does that tell us? That you don't have to be there physically. Fascinating.
 
 [01:05:12] Ross Mitchell:  
-We'll be right back. To talk with Art Bell, call the Wildcard Line at area code seven five seven two seven twelve ninety five. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903.
+We'll be right back. To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903.
 
 [01:06:31] Art Bell:  
 Rupert Sheldrake is my guest. We're talking about things that, well, it's kind of an extension of last night's program and the whole mass consciousness thing that we've been onto now for so long. That may account for why I went so directly to the center of all of this, Rupert Sheldrake, right back. Hey, Cambridge PhD in biochemistry at Cambridge, fellow of course. You know, it's really Doctor or Professor Rupert Sheldrake, actually. So, Professor, welcome back to the program. Hello, Professor. You know, this program that I do on the weekends, and then is done during the week by George. Every night, we talk about things very much like this, and what I've noted is, with what's going on at Princeton University and people like Stephan Schwartz, people like yourself, and so many others now, there is a shift in science that's beginning to occur, and it looks like it's going to be a big shift, and it looks like it's going to be to the kinds of areas that you're investigating right now. It hasn't happened yet, but I bet it's like next or maybe the thing after that, but it's about to be a really big thing, isn't it?
