@@ -1898,7 +1898,7 @@ Which is really, really what they did. They think at the Philadelphia experiment
 That's what I understand.
 
 [02:35:53] Caller 6 (Mike):  
-Art's parts is made of some strange material.
+Art's Parts is made of some strange material.
 
 [02:35:55] Art Bell:  
 It is bismuth and magnesium. It's some parts that I've got. They still haven't figured out. But what he was just talking about really was kind of what they were working on in Philadelphia way back when.
