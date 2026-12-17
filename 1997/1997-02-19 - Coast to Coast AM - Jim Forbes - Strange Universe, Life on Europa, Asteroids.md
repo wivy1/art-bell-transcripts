@@ -5,34 +5,34 @@
 **Topics:** Strange Universe, Life on Europa, Asteroids  
 
 [00:00:31] Art Bell:  
-From the high desert in the Great American Southwest, I bid you all good evening, good morning, as the case may be, across all these many, many time zones, from the Hawaiian and Tahitian Islands eastward to the Caribbean, the U.S. Virgin Islands, south into South America and north to the pole. Worldwide on the internet, this is Coast to Coast AM, and I'm Art Bell. Great to be here. Great to be alive, barely. As you may have noticed, I have been gone the last couple of days. Ooh, sick! I have been so sick, and it's still with me. So it's problematic whether I'll make it through the entire evening. But I'm going to have some very harsh things to say later in open lines about airplanes, recirculated air, and the fact that every damn time I've flown, I have I've gotten sick. That's the only time I get sick is when I fly. And if you count back when this particular illness began to descend on me, it it falls squarely into the period when I was on the airplane coming back from Mexico. A few days of vacation followed by dire illness. Someone has something to say. It's really time that we did something about airplanes. I don't know what, but recirculating the air of sick people, and and you know, if you fly up and down the the airplane, and I was flying 757s, Boeing 757, there's people coughing and sneezing and hacking, and they're recirculating that with some smaller percentage of fresh air, and everybody's getting subjected to germs. And I'm so angry I could spit. I don't like being off the air. I like being on the air. It's what I do. And when I sit around here, just being sick, it frustrates me and it makes me angry. And so I'm here tonight, frustrated and angry at being sick, not liking kicking around the house with nothing to do. So we'll see if my voice will hold up, because this is going to be this is going to be fun. Jim Forbes is here. Jim Forbes is the senior correspondent for the nationally syndicated television show Strange Universe. Strange Universe, and we are brothers in material. Strange Universe covers the same kind of material that I cover on this program, mainly the bizarre, the unusual, the incredible, the entertaining, the fascinating. In other words, very much like my program, Strange Universe seems to have no limits with regard to what it will do. And so they're a natural. Now I'll tell you a little story in a moment about how Strange Universe came to interview me, at any rate, a little bit about Mr. Forbes, who moved to L.A. in 1985 after being hired as an investigative reporter for CBS-owned KCBS TV. You know that station. Was immediately thrust into covering the Night Stalker serial murders. During the past dozen years, while being based in Los Angeles, Forbes has covered nearly all major events, including earthquakes, floods, fires, airline disasters, sensational trials, presidential elections, and the L.A. riots. Wonder how he lived through all that. This work was performed for a variety of local and national news outlets, including CBS, Fox, PBS, and the now defunct FNN. As a producer for Extra (I didn't know that), Forbes coordinated the month-long on-site coverage of the 1996 Atlanta Olympics. For the past two seasons, Forbes was the road-based co-host of Financial News Network's *The American Entrepreneur*, produced producing more than a hundred long-form profiles in 40 states. So, in a moment, we will go and speak with Jim Forbes, and again, he has covered just about all of the same kind of material that we have covered here, so it should be a very, very interesting interview. Tell you a funny little story as we get ready to go to Jim Forbes here. You know me in TV. I don't like television very much. I like to watch it, and I use it as an information source. But in terms of being on it myself, it's not been one of my favorite things to do. And Jim called me. Oh, I don't know. Gosh, this goes back half a year now, and said we'd like to do a story on you. And I said, I don't do TV. And Jim was absolutely persistent, and we finally got down to discussing the psychology of this, and I was saying, look, there's just no way on television that you can do a piece in a short amount of time that is going to be reflective of what this program really is all about. It's going to be absolutely impossible. It's not going to come out right. I just don't think you can translate it well. Jim Forbes did, and the piece he did was just absolutely perfect. I mean, it just really told the story of this program. I don't know if you happen to catch it or not, but Strange Universe did did indeed a piece on my program, and they really, really, really captured what the program was all about. I was surprised, but the reason it happened is this man, Jim Forbes, and so we're going to reverse roles. I'm going to interview Jim Forbes of Strange Universe. Hi, Jim.
+From the high desert in the Great American Southwest, I bid you all good evening, good morning, as the case may be, across all these many, many time zones, from the Hawaiian and Tahitian Islands eastward to the Caribbean, the U.S. Virgin Islands, south into South America and north to the pole. Worldwide on the internet, this is Coast to Coast AM, and I'm Art Bell. Great to be here. Great to be alive, barely. As you may have noticed, I have been gone the last couple of days. Ooh, sick! I have been so sick, and it's still with me. So it's problematic whether I'll make it through the entire evening. But I'm going to have some very harsh things to say later in open lines about airplanes, recirculated air, and the fact that every damn time I've flown, I have I've gotten sick. That's the only time I get sick is when I fly. And if you count back when this particular illness began to descend on me, it it falls squarely into the period when I was on the airplane coming back from Mexico. A few days of vacation followed by dire illness. Someone has something to say. It's really time that we did something about airplanes. I don't know what, but recirculating the air of sick people, and and you know, if you fly up and down the the airplane, and I was flying 757s, Boeing 757, there's people coughing and sneezing and hacking, and they're recirculating that with some smaller percentage of fresh air, and everybody's getting subjected to germs. And I'm so angry I could spit. I don't like being off the air. I like being on the air. It's what I do. And when I sit around here, just being sick, it frustrates me and it makes me angry. And so I'm here tonight, frustrated and angry at being sick, not liking kicking around the house with nothing to do. So we'll see if my voice will hold up, because this is going to be this is going to be fun. Jim Forbes is here. Jim Forbes is the senior correspondent for the nationally syndicated television show Strange Universe. Strange Universe, and we are brothers in material. Strange Universe covers the same kind of material that I cover on this program, mainly the bizarre, the unusual, the incredible, the entertaining, the fascinating. In other words, very much like my program, Strange Universe seems to have no limits with regard to what it will do. And so they're a natural. Now I'll tell you a little story in a moment about how Strange Universe came to interview me, at any rate, a little bit about Mr. Forbes, who moved to L.A. in 1985 after being hired as an investigative reporter for CBS-owned KCBS TV. You know that station. Was immediately thrust into covering the Night Stalker serial murders. During the past dozen years, while being based in Los Angeles, Forbes has covered nearly all major events, including earthquakes, floods, fires, airline disasters, sensational trials, presidential elections, and the L.A. riots. Wonder how he lived through all that. This work was performed for a variety of local and national news outlets, including CBS, Fox, PBS, and the now defunct FNN. As a producer for Extra (I didn't know that), Forbes coordinated the month-long on-site coverage of the 1996 Atlanta Olympics. For the past two seasons, Forbes was the road-based co-host of Financial News Network's *The American Entrepreneur*, produced producing more than a hundred long-form profiles in 40 states. So, in a moment, we will go and speak with Jim Forbes, and again, he has covered just about all of the same kind of material that we have covered here, so it should be a very, very interesting interview. Tell you a funny little story as we get ready to go to Jim Forbes here. You know me in TV. I don't like television very much. I like to watch it, and I use it as an information source. But in terms of being on it myself, it's not been one of my favorite things to do. And Jim called me. Oh, I don't know. Gosh, this goes back half a year now, and said we'd like to do a story on you. And I said, I don't do TV. And Jim was absolutely persistent, and we finally got down to discussing the psychology of this, and I was saying, look, there's just no way on television that you can do a piece in a short amount of time that is going to be reflective of what this program really is all about. It's going to be absolutely impossible. It's not going to come out right. I just don't think you can translate it well. Jim Forbes did, and the piece he did was just absolutely perfect. I mean, it just really told the story of this program. I don't know if you happened to catch it or not, but Strange Universe did indeed a piece on my program, and they really, really, really captured what the program was all about. I was surprised, but the reason it happened is this man, Jim Forbes, and so we're going to reverse roles. I'm going to interview Jim Forbes of Strange Universe. Hi, Jim.
 
 [00:06:49] Jim Forbes:  
 Oh, all right. Good morning.
 
 [00:06:52] Art Bell:  
-Is that about?
+Is that about right?
 
 [00:06:52] Jim Forbes:  
 I can't live up to that.
 
 [00:06:54] Art Bell:  
-Is isn't that about right, though? The the chronology of of how that occurred.
+Isn't that about right, though? The chronology of how that occurred.
 
 [00:06:58] Jim Forbes:  
-The chronology is absolutely correct. You mind if I tell your listeners exactly how that came about, though, and what?
+The chronology is absolutely correct. You mind if I tell your listeners exactly how that came about, though, and what-
 
 [00:07:04] Art Bell:  
 No, no, go ahead.
 
 [00:07:04] Jim Forbes:  
-Prompted me to continue. You're what your listeners can't see, Art, is where you are, and the setting in which you speak. And as I kept badgering you, I guess would be the word. I told you that you know, in in the olden days, VAB before Art Bell, when I hadn't heard you just yet, because my schedule, being as it is, I'm not listening to late night radio usually.
+Prompted me to continue? You're- What your listeners can't see, Art, is where you are, and the setting in which you speak. And as I kept badgering you, I guess would be the word. I told you that you know, in the olden days, B.A.B., before Art Bell, when I hadn't heard you just yet, because my schedule, being as it is, I'm not listening to late night radio usually.
 
 [00:07:33] Art Bell:  
 Sure.
 
 [00:07:34] Jim Forbes:  
-And I'm driving across the desert on Labor Day Sunday. It's 116 degrees, 10:30 at night, two and a half hours after the sun's gone down, and I'm coming into Baker, California, driving from Los Angeles or from Las Vegas to Los Angeles. And you come on the airways. My two young children are there, and I figure they're probably getting spooked. And I start to change the channel. No, don't touch that, Dad.
+And I'm driving across the desert on Labor Day Sunday. It's 116 degrees, 10:30 at night, two and a half hours after the sun's gone down, and I'm coming into Baker, California, driving from Los Angeles or from Las Vegas to Los Angeles. And you come on the airwaves. My two young children are there, and I figure they're probably getting spooked. And I start to change the channel. "No, don't touch that, Dad."
 
 [00:07:59] Art Bell:  
 Do you remember what I was talking about?
@@ -41,10 +41,10 @@ Do you remember what I was talking about?
 Yeah, I do. You were talking with Steven Greer in North Carolina.
 
 [00:08:04] Art Bell:  
-Oh, Steven Greer, Doctor Greer. As a matter of fact, I'm going to have him on this coming Friday, if if I live. Anyway, so I had Doctor Greer on,
+Oh, Steven Greer, Doctor Greer. As a matter of fact, I'm going to have him on this coming Friday, if I live. Anyway, so I had Doctor Greer on.
 
 [00:08:12] Jim Forbes:  
-And and the kids can't stop listening. I can't stop listening. And Strange Universe is two weeks from going on the air, and I come back and I speak with Margaret Roberts, or one of our executive producers, and I said, Margaret, we've got to do a story on Art Bell. She said, Well, you know, we tried to do it with our pilot, but Art said he doesn't do television. Right, Art's got to do television.
+And the kids can't stop listening. I can't stop listening. And Strange Universe is two weeks from going on the air, and I come back and I speak with Margaret Roberts, one of our executive producers, and I said, "Margaret, we've got to do a story on Art Bell." She said, "Well, you know, we tried to do it with our pilot, but Art said he doesn't do television." Right, Art's got to do television.
 
 [00:08:32] Jim Forbes:  
 But I drive up there, fast forwarding, in November, fast driving. As a matter of fact, as the Nevada Highway Patrol now knows, as I'm coming over the hill in Pahrump.
@@ -59,22 +59,22 @@ They got me because you know I was running late because I took the wrong turn, a
 That's right, you're gone. That's it.
 
 [00:08:54] Jim Forbes:  
-I was down the wrong road, and what your listeners have really got to understand is you are out there by yourself, speaking to what three hundred and twenty-seven stations now?
+I was down the wrong road, and what your listeners have really got to understand is you are out there by yourself, speaking to what, 327 stations now?
 
 [00:09:05] Art Bell:  
-That's right,
+That's right.
 
 [00:09:06] Jim Forbes:  
-Three hundred twenty-seven,
+327.
 
 [00:09:07] Art Bell:  
-Three twenty-eight actually, as of today, I think.
+328, actually, as of today, I think.
 
 [00:09:10] Jim Forbes:  
 Keep clicking up every day. Yep. And Pahrump is what population?
 
 [00:09:16] Art Bell:  
-Huh. Well, it's boomed. I believe that we're up to twenty thousand.
+Huh. Well, it's boomed. I believe that we're up to 20,000.
 
 [00:09:20] Jim Forbes:  
 It's a fairly good size city.
@@ -83,10 +83,10 @@ It's a fairly good size city.
 Huh.
 
 [00:09:22] Jim Forbes:  
-About sixty miles northwest of Las Vegas.
+About 60 miles northwest of Las Vegas.
 
 [00:09:26] Art Bell:  
-One one stoplight, Jim.
+One stoplight, Jim.
 
 [00:09:28] Jim Forbes:  
 And just over the range from Dreamland.
@@ -104,10 +104,10 @@ Way out there.
 As I think I described it in the piece with the reptilians.
 
 [00:09:39] Art Bell:  
-That's right, the lizards, and and
+That's right, the lizards.
 
 [00:09:42] Jim Forbes:  
-From there you speak to the world. The world of this nation, and you conjure up wonderful images, and that's great television. That's what it's all about. You are television on radio.
+And from there you speak to the world. The world of this nation, and you conjure up wonderful images, and that's great television. That's what it's all about. You are television on radio.
 
 [00:09:53] Art Bell:  
 Well, I didn't think that you'd be able to capture it, and we finally got down to kind of a philosophical discussion about whether television, in a short time, would be capable of catching the mood. And I just didn't believe it. I just, frankly, did not believe that you could do it. But you really did. You did, and it was a wonderful story. So, anyway, how long have you been? You've been with Strange Universe since the very beginning.
@@ -116,13 +116,13 @@ Well, I didn't think that you'd be able to capture it, and we finally got down t
 Since the very beginning of last fall, when we went on the air, and I'm proud to say we're reaching more and more people all the time. We're consistently beating a well-known talk show host in New York and even in L.A. at the same hour, and what that you know really underscores is what you've known all along: is people are very interested in this subject matter. You mentioned earlier all the things I've covered. I don't recall any subject matter that people have come up and talked to me more about than this once they knew I was doing this show.
 
 [00:10:51] Art Bell:  
-Well, yeah, that's where I was going. Why there is this sudden dramatic increase in this kind of subject material, and it's real. It's a very wide field, Jim. It's not just a narrow part of the paranormal, but it's a very wide. As as the name of your TV show says "Strange Universe." You cover just about everything. I mean, I I cover things from Chevrolets falling out of the sky to I had Pamela on. Remember Pamela?
+Well, yeah, that's where I was going. Why there is this sudden dramatic increase in this kind of subject material, and it's real. It's a very wide field, Jim. It's not just a narrow part of the paranormal, but it's a very wide. As the name of your TV show says "Strange Universe." You cover just about everything. I mean, I cover things from Chevrolets falling out of the sky to I had Pamela on. Remember Pamela?
 
 [00:11:27] Jim Forbes:  
 Never forget Pamela. And we've covered a lot of the same things. Just really no limits. Anything bizarre and interesting and strange.
 
 [00:11:36] Art Bell:  
-But the public has suddenly, I don't know, they have a giant hunger for all of this. Why do you think? What's what's going on?
+But the public has suddenly, I don't know, they have a giant hunger for all of this. Why do you think? What's going on?
 
 [00:11:44] Jim Forbes:  
 I think we're breaking the mold of what is. I mean, a lot of what is on television and radio right now has become white noise. Yeah, it's people recycling, recirculating the same old stuff, trying to tell it in a somewhat different style. what what your show and ours are doing is touching into the imagination, and everyone's got one. And the more you touch into it and touch base with it, you know, everybody takes from it what they will. And I think that's pretty exciting stuff. You know, I think one of the most exciting stories right now. I think so much of this, as you were starting to say, is is it's not just paranormal. Paranormal is an element of it.
@@ -131,19 +131,19 @@ I think we're breaking the mold of what is. I mean, a lot of what is on televisi
 An element, right?
 
 [00:12:24] Jim Forbes:  
-But one of the most exciting stories that is going on right now, and I was as a little league coach was at practice earlier and and telling some people there, and they're saying you're kidding me, and that's the story of Europa, and and so few people really understand it. That is very real, serious science.
+But one of the most exciting stories that is going on right now, and I was as a little league coach was at practice earlier and telling some people there, and they're saying, "You're kidding me," and that's the story of Europa, and so few people really understand it. That is very real, serious science.
 
 [00:12:41] Art Bell:  
-Okay, what do you know about Europa now? many years ago, Richard C. Hoagland speculated that there might be life on Europa. That it would be below the ice on Europa in an ocean. And it it looks like that's what they're suggesting might be the case. So, what do you know?
+Okay, what do you know about Europa now? Many years ago, Richard C. Hoagland speculated that there might be life on Europa. That it would be below the ice on Europa in an ocean. And it looks like that's what they're suggesting might be the case. So, what do you know?
 
 [00:13:04] Jim Forbes:  
 You know what's interesting about that, as you know, many very people who would consider themselves serious scientists would want to keep arms length from Richard C. Hoagland.
 
 [00:13:15] Art Bell:  
-I know,
+I know.
 
 [00:13:16] Jim Forbes:  
-And yet these same scientists, right now, some are contained and some not, in suggesting that very thing. Galileo, since last summer, you know, it it it broke almost a week, I think, after the discovery of the anaerobic life on Mars,
+And yet these same scientists, right now, some are contained and some not, in suggesting that very thing. Galileo, since last summer, you know, it broke almost a week, I think, after the discovery of the anaerobic life on Mars,
 
 [00:13:33] Art Bell:  
 Right?
@@ -155,7 +155,7 @@ And it was sort of lost in that everybody was concentrating on Mars. But speak t
 Sure.
 
 [00:14:11] Jim Forbes:  
-So the recent images of Galileo would have just come back in in the last month. The high resolution images as it's making closer passes of Europa, the closest of which is this month E6, I believe, is what it is. Now, understand. Draw this picture. As I understand, Galileo is about twice the distance from Europa as our moon is to Earth, and it's taking images about the size of a football stadium, and it's sending them back four to six hundred million miles away. That in itself is strange, bizarre, phenomenal, and what they are seeing is images that very much confirm what they thought last summer. I saw. scientist from Brown University sit there and say, you know, Europa is so bizarre, it makes the X-Files look like a predictable soap opera.
+So the recent images of Galileo would have just come back in the last month. The high-resolution images as it's making closer passes of Europa, the closest of which is this month, E6, I believe, is what it is. Now, understand. Draw this picture. As I understand, Galileo is about twice the distance from Europa as our moon is to Earth, and it's taking images about the size of a football stadium, and it's sending them back four to six hundred million miles away. That in itself is strange, bizarre, phenomenal, and what they are seeing is images that very much confirm what they thought last summer. I saw a scientist from Brown University sit there and say, you know, "Europa is so bizarre, it makes the X-Files look like a predictable soap opera."
 
 [00:15:12] Art Bell:  
 Really?
@@ -167,10 +167,10 @@ Not your typical scientific analysis. There are a number of people, Eugene Shoem
 Would he say that on the record?
 
 [00:15:20] Jim Forbes:  
-Oh, he said it on the record. On the record. He said it on the record, and we ran that on our piece. We did a major piece on Europa about three weeks ago, and that is exactly what he said. And a week after that, I was at Meteor Crater outside of Flagstaff with, of course, the eminent geologist Eugene Shoemaker, and and he was, we were talking about it, and he was saying very much the same thing. He said, you know, his only frustration is he feels that some of his colleagues are being a bit more contained than they need to be. That there's much more to it, and they know there is much more to it, but they're waiting for the the coming high-resolution images of Europa to pretty much confirm what they believe. And again, it's that the crust of ice is thin that they believe there are oceans there, oceans which very well may contain water, and again, where this water is life. Now, what's most exciting about this is Shoemaker, Chris McKay up at NASA Ames, Jim Head, the the scientists with Brown that I mentioned. What they're saying now is everyone or a number of entities, NASA Ames included, JPL included, are designing missions to go to Europa, unmanned missions to land, send a submarine-type vehicle to break through the ice, go down, explore, and send us those images. Can you imagine that?
+Oh, he said it on the record. On the record. He said it on the record, and we ran that on our piece. We did a major piece on Europa about three weeks ago, and that is exactly what he said. And a week after that, I was at Meteor Crater outside of Flagstaff with, of course, the eminent geologist Eugene Shoemaker, and he was, we were talking about it, and he was saying very much the same thing. He said, you know, his only frustration is he feels that some of his colleagues are being a bit more contained than they need to be. That there's much more to it, and they know there is much more to it, but they're waiting for the coming high-resolution images of Europa to pretty much confirm what they believe. And again, it's that the crust of ice is thin that they believe there are oceans there, oceans which very well may contain water, and again, where this water is life. Now, what's most exciting about this is Shoemaker, Chris McKay up at NASA Ames, Jim Head, the scientists with Brown that I mentioned. What they're saying now is everyone or a number of entities, NASA Ames included, JPL included, are designing missions to go to Europa, unmanned missions to land, send a submarine-type vehicle to break through the ice, go down, explore, and send us those images. Can you imagine that?
 
 [00:16:48] Art Bell:  
-What I what I have always tried to imagine is when we do discover not if but I think when we do discover life elsewhere and Europa is a great candidate. What it's going to do to our entire social structure, to our religious paradigms, to everything, Jim. What do you What do you think the reaction would be like if we if we put a submarine under there and found ourselves staring at what appears to be some form of life, not necessarily like ours, but with a distinct possibility of being intelligent, I mean, this is what we're talking about, right?
+What I have always tried to imagine is when we do discover not if but I think when we do discover life elsewhere and Europa is a great candidate. What it's going to do to our entire social structure, to our religious paradigms, to everything, Jim. What do you think the reaction would be like if we put a submarine under there and found ourselves staring at what appears to be some form of life, not necessarily like ours, but with a distinct possibility of being intelligent, I mean, this is what we're talking about, right?
 
 [00:17:31] Jim Forbes:  
 I think. Well, they're of course saying that what they expect to see is anaerobic life, very much some of the the type of things that we're seeing already through the glacial crust in the Antarctic. You know, NASA has been going. Ames has been down there conducting experiments for the past fifteen or so years, and those have been in the vein of going to Mars and the eventual terraforming of Mars, which Chris McKay and Robert Zubrin are such great proponents of doing, and they found that there is life, much to their surprise, and very vibrant life under in the water of the Antarctic.
@@ -179,19 +179,19 @@ I think. Well, they're of course saying that what they expect to see is anaerobi
 Well, the only way that Europa could not be frozen solid, I think, would be if there is a force that we don't understand, or there's some volcanic venting, and I think that's what they're leaning toward-volcanic venting-that would, in effect, heat things up, allow life to gather near it, because we have found volcanic venting and life near it at ocean depths here on Earth that shouldn't be.
 
 [00:18:39] Jim Forbes:  
-Exactly, and what they say that they find most remarkable is not only Europa, but when they look at the other Jovian moons, such as Ganymede, Io, that each has its own fingerprint, and they're so telling in that, and so that they are leaning very much to volcanic venting. It needs to be confirmed, but that's what they're leaning toward, and believe that's that's the case. I mean, Eugene Shoemaker sat on the edge of Meteor Crater, and at dusk, at a beautiful setting, we're talking about comet collisions, and drift over to Europa, and he looked at me dead in the eye and said, "You know, that is the greatest, as we know it now, that is the greatest chance for life in our universe at this moment."
+Exactly, and what they say that they find most remarkable is not only Europa, but when they look at the other Jovian moons, such as Ganymede, Io, that each has its own fingerprint, and they're so telling in that, and so that they are leaning very much to volcanic venting. It needs to be confirmed, but that's what they're leaning toward, and believe that's the case. I mean, Eugene Shoemaker sat on the edge of Meteor Crater, and at dusk, at a beautiful setting, we're talking about comet collisions, and drift over to Europa, and he looked at me dead in the eye and said, "You know, that is the greatest, as we know it now, that is the greatest chance for life in our universe at this moment."
 
 [00:19:22] Art Bell:  
 Would you like to report that story?
 
 [00:19:25] Jim Forbes:  
-We that we are working on, as matter of fact, that that Shoemaker interview will be in an upcoming story in which we're also going to start exploring that almost the technical side, but the imaginative side of how they would send an unmanned mission to Europa and get through the crust and send us back those images. And in fact, I said, "What time frame are we looking at?" Because you know terraforming, you hear various time frames ranging from within the the next century to century to a hundredths, a thousandth of years from now. And Eugene Shoemaker's opinion was, "Well, that could be within the next seven, eight years."
+We- That we are working on, as a matter of fact. That Shoemaker interview will be in an upcoming story in which we're also going to start exploring that almost the technical side, but the imaginative side of how they would send an unmanned mission to Europa and get through the crust and send us back those images. And in fact, I said, "What time frame are we looking at?" Because you know terraforming, you hear various time frames ranging from within the next century to hundreds of thousands of years from now. And Eugene Shoemaker's opinion was, "Well, that could be within the next seven, eight years."
 
 [00:19:58] Art Bell:  
 All right, hold that thought. We'll be right back to you. Jim Forbes, senior correspondent for Strange Universe, is my guest. I'm Art Bell, and this is CBC.
 
 [00:20:51] Ross Mitchell:  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:21:15] Art Bell:  
 Once again, here I am. My guest is Jim Forbes, and really, in a lot of ways, we both do the same kind of job, different mediums, but the same kind of job. And we'll get back to him in a moment. I kind of wonder how he picks. I know how I pick my guests, and I kind of wonder how they decide what they're going to cover. And we'll find that out, I guess, in a moment. All right, Jim, how do you decide what you're going to do? I mean, there's a lot of pressure, and I've been close enough now to TV to know how it goes, and it's like minute to minute to minute, tremendous pressure. And I'm wondering, what is the process in Strange Universe for deciding what you're going to cover? How do you find stories?
@@ -203,34 +203,34 @@ Well, you know, Art, it's a matter of what's strange, and strange is, you know, 
 Right.
 
 [00:22:08] Jim Forbes:  
-So it really leaves us a pretty broad landscape out there to pick and choose. So as we were just talking about, from Europa to to Mugsy Bogues. I mean, Muggsy Bogues is five foot three and has been a starting guard in the National Basketball Association for ten years. Strange as it is, two feet shorter than Shaquille O'Neal, Philip Taylor Kramer. The I know you had Kathy Kramer on a couple of weeks ago. Correct. The second anniversary of his disappearance was last Wednesday. We ran a piece then. It's a it's a compelling story. Mysteries, anything that is of mystery or of the unknown. For instance, early in the second season of the show, we did a piece on the Museum of Jurassic Technology in a very obscure corner of Culver City, California. And essentially, what they've done there is gather what mainstream museums would not gather. I mean, he's got one exhibit that is the The city of angels on wheels, and essentially it's a tribute to the the history of the trailer park in Los Angeles.
+So it really leaves us a pretty broad landscape out there to pick and choose. So as we were just talking about, from Europa to Muggsy Bogues. I mean, Muggsy Bogues is five foot three and has been a starting guard in the National Basketball Association for ten years. Strange as it is, two feet shorter than Shaquille O'Neal, Philip Taylor Kramer. The I know you had Kathy Kramer on a couple of weeks ago. Correct. The second anniversary of his disappearance was last Wednesday. We ran a piece then. It's a compelling story. Mysteries, anything that is of mystery or of the unknown. For instance, early in the second season of the show, we did a piece on the Museum of Jurassic Technology in a very obscure corner of Culver City, California. And essentially, what they've done there is gather what mainstream museums would not gather. I mean, he's got one exhibit that is the City of Angels on Wheels, and essentially it's a tribute to the history of the trailer park in Los Angeles.
 
 [00:23:22] Art Bell:  
 What?
 
 [00:23:24] Jim Forbes:  
-Really? And collectibles. You know, there are certain people who have lived in these trailers who have essentially have incredible collections of China that they've assembled from around the world. There's one woman who had a collection of bottles. I think there's three thousand of them. You're hard pressed to wonder how they fit in there.
+Really? And collectibles. You know, there are certain people who have lived in these trailers who have essentially have incredible collections of china that they've assembled from around the world. There's one woman who had a collection of bottles. I think there's 3,000 of them. You're hard pressed to wonder how they fit in there.
 
 [00:23:43] Art Bell:  
-Do you generally do? Do you have people who come to you, send you letters, send you email, and do you do you go after stories that way? Is is that much of a component? People suggesting stuff to you?
+Do you generally do? Do you have people who come to you, send you letters, send you email, and do you go after stories that way? Is that much of a component? People suggesting stuff to you?
 
 [00:23:56] Jim Forbes:  
-That's certainly a source. We're very active on the internet, as you know. We've linked with you. As a matter of fact, at the time we did the the story on you,
+That's certainly a source. We're very active on the internet, as you know. We've linked with you. As a matter of fact, at the time we did the story on you,
 
 [00:24:04] Art Bell:  
 Right?
 
 [00:24:04] Jim Forbes:  
-And we're told that a certain cult has developed on the internet concerning Strange Universe, and said, "Have you gotten stunned tonight?" SDU, stunned, and that's that's certainly a source. People coming to us are absolutely we welcome anyone who would come to us with ideas. And a lot of it, what I personally like to do, and something I've relied on for years, is after being in this industry twenty years and in fact fourth generation journalist, is use personal instincts. If I find something strange myself or different, being exposed to as many things as we are, just by the nature of what we do, I figure that our audience will be just as interested and find it just as strange. Tomorrow, I hop a plane in the morning to go up to Santa Clara to do a story on the four-time defending national champion synchronized swim team.
+And we're told that a certain cult has developed on the internet concerning Strange Universe, and said, "Have you gotten stunned tonight?" SDU, stunned, and that's certainly a source. People coming to us are absolutely we welcome anyone who would come to us with ideas. And a lot of it, what I personally like to do, and something I've relied on for years, is after being in this industry twenty years and in fact fourth generation journalist, is use personal instincts. If I find something strange myself or different, being exposed to as many things as we are, just by the nature of what we do, I figure that our audience will be just as interested and find it just as strange. Tomorrow, I hop a plane in the morning to go up to Santa Clara to do a story on the four-time defending national champion synchronized swim team.
 
 [00:25:03] Art Bell:  
 Really?
 
 [00:25:04] Jim Forbes:  
-And the reason we're doing that is they're the Santa Clara Aqua Maids. Well, the Aqua Maids are about to have an Aqua Male for the first time ever. There's a male, seventeen-year-old young man by the name of Bill May, who has come from Syracuse to train with the Aqua Maids. stands an excellent chance of making the national team. And frankly, three years from now, according to the coach of the Aqua Maids, who's Chris Carver, who's the with the Olympic coach in ' 96, with the gold medal-winning team, he stands a great chance of making the Olympic team. But one twist:
+And the reason we're doing that is they're the Santa Clara Aquamaids. Well, the Aquamaids are about to have an Aqua Male for the first time ever. There's a male, 17-year-old young man by the name of Bill May, who has come from Syracuse to train with the Aquamaids. Stands an excellent chance of making the national team. And frankly, three years from now, according to the coach of the Aquamaids, who's Chris Carver, who's the with the Olympic coach in '96, with the gold medal-winning team, he stands a great chance of making the Olympic team. But one twist:
 
 [00:25:37] Art Bell:  
-Yes,
+Yes?
 
 [00:25:37] Jim Forbes:  
 The IOC wouldn't let him compete. He's a male in an all-female sport. Now, there's a twist, son.
@@ -248,7 +248,7 @@ Let me read you this, and I-it's from a good, reliable source, and you might wan
 Yeah, Nessie in the lake.
 
 [00:26:44] Art Bell:  
-Yeah. Would Would they send you if you know if this turned out to be something, you know, at at least possible? Would your network? Would you production companies send you all the way over to Scotland?
+Yeah. Would they send you if you know if this turned out to be something, you know, at least possible? Would your network? Would you production companies send you all the way over to Scotland?
 
 [00:27:00] Jim Forbes:  
 Without a doubt. Without a doubt, especially Forbes being from Aberdeen.
@@ -272,60 +272,60 @@ All right. When people accuse you of being a tabloid journalist, which inevitabl
 I hate to shy from that, Art, but I can honestly say, and those who know me well, I have never been accused of that.
 
 [00:29:01] Art Bell:  
-You haven't.
+You haven't?
 
 [00:29:02] Jim Forbes:  
 I have never been accused of that.
 
 [00:29:04] Art Bell:  
-Never.
+Never?
 
 [00:29:05] Jim Forbes:  
 Never personally.
 
 [00:29:06] Art Bell:  
-Even when, even when you interviewed Pamela,
+Even when you interviewed Pamela?
 
 [00:29:08] Jim Forbes:  
-I I was able not to.
+I was able not to.
 
 [00:29:14] Art Bell:  
 I see.
 
 [00:29:14] Jim Forbes:  
-Yeah. No, I I can honestly, and and I don't say that in any other way than, you know, my father was with the New York Daily News for 43 years. That's a tabloid. that doesn't mean you're a tabloid journalist. And so, it it really is a matter of approach and balance and fairness. And that's really what we're doing. One reason our show, I think, is is hit so well so far is that, we're not we're not here to, simply swallow anything that somebody's willing to feed us. there's balance in the show. There's fairness. There's, for instance, we we do. I just finished doing a story today, concerning a a Russian physicist, his wife, who's a chemical engineer, and a Chinese chi master, all of whom converged on Columbus, Ohio, after immigrating from the respective countries, they suggest that they have been able to essentially bottle chi, capture it, bottle chi,
+Yeah. No, I can honestly, and I don't say that in any other way than, you know, my father was with the New York Daily News for 43 years. That's a tabloid. That doesn't mean you're a tabloid journalist. And so, it really is a matter of approach and balance and fairness. And that's really what we're doing. One reason our show, I think, has hit so well so far is that we're not here to simply swallow anything that somebody's willing to feed us. There's balance in the show. There's fairness. There's, for instance, we do. I just finished doing a story today, concerning a Russian physicist, his wife, who's a chemical engineer, and a Chinese chi master, all of whom converged on Columbus, Ohio, after immigrating from their respective countries. They suggest that they have been able to essentially bottle chi, capture it, bottle chi,
 
 [00:30:22] Art Bell:  
 Bottle chi, bottle chi. So they, what are they doing with it? Are they marketing it like spring water?
 
 [00:30:29] Jim Forbes:  
-Well, they're beginning to. They're beginning to. It's not mass marketed, but even more so. What they've said is that they tell tell people what chi is.
+Well, they're beginning to. They're beginning to. It's not mass marketed, but even more so. What they've said is that they tell people what chi is.
 
-Well, it's not easily explained, but essentially, it is the ancient Chinese belief of the energy and matter within each of us, and that it's being in harmony, your mind and your body and your soul in harmony with the universe, and and gaining the maximum of your own potential. And there are many ways. I mean, it could be acupuncture. It could be the use of Chinese herbs. In some cases, it's the martial arts. It's very wide and varied. As a matter of fact, as Chi Master said, it's essentially it's the core of Chinese medicine.
+Well, it's not easily explained, but essentially, it is the ancient Chinese belief of the energy and matter within each of us, and that it's being in harmony, your mind and your body and your soul in harmony with the universe, and gaining the maximum of your own potential. And there are many ways. I mean, it could be acupuncture. It could be the use of Chinese herbs. In some cases, it's the martial arts. It's very wide and varied. As a matter of fact, as Chi Master said, it's essentially it's the core of Chinese medicine.
 
 [00:31:16] Art Bell:  
 Wow.
 
 [00:31:17] Jim Forbes:  
-And the other form. I mean, the bottle of water is one thing, but they they propose that they have the physicist and his wife, the chemical engineer, have proposed that they have figured out the mathematical equation to take this energy, this chi, and put it on electromagnetic tape. Now you don't hear a thing.
+And the other form. I mean, the bottle of water is one thing, but they propose that they have the physicist and his wife, the chemical engineer, have proposed that they have figured out the mathematical equation to take this energy, this chi, and put it on electromagnetic tape. Now you don't hear a thing.
 
 [00:31:38] Art Bell:  
 To put it on tape.
 
 [00:31:40] Jim Forbes:  
-You put it on your cassette tape, stick it in your cassette player, and you hear absolute silence. Now the reason I bring this up is showing the balance. On the one hand, we brought it to an audio technician here in Los Angeles, gentleman who has worked on major films from Pocahontas to major television shows, and and he put it side by side and checked the waveform compared to an absolutely blank audio cassette.
+You put it on your cassette tape, stick it in your cassette player, and you hear absolute silence. Now the reason I bring this up is showing the balance. On the one hand, we brought it to an audio technician here in Los Angeles, gentleman who has worked on major films from Pocahontas to major television shows, and he put it side by side and checked the waveform compared to an absolutely blank audio cassette.
 
 [00:32:07] Art Bell:  
-A chiless tape.
+A chi-less tape.
 
 [00:32:09] Jim Forbes:  
-A chiless tape. And the chi tape and the chiless tape showed the exact same waveform. In other words, it was his conclusion
+A chi-less tape. And the chi tape and the chi-less tape showed the exact same waveform. In other words, it was his conclusion
 
 [00:32:17] Art Bell:  
 That there was nothing on the tape.
 
 [00:32:18] Jim Forbes:  
-There was nothing on the tape; that nothing had been recorded. So what I'm saying is, we're not buying lock, stock, and barrel what they propose. On the other hand of that, though, listen to this: they're based in Columbus, Ohio. Wright State University is in Dayton, Ohio. They've had a pretty decent history in in the with their basketball team, but this year it's miserable. Young team, not doing well at all.
+There was nothing on the tape; that nothing had been recorded. So what I'm saying is, we're not buying lock, stock, and barrel what they propose. On the other hand of that, though, listen to this: they're based in Columbus, Ohio. Wright State University is in Dayton, Ohio. They've had a pretty decent history in the- with their basketball team, but this year it's miserable. Young team, not doing well at all.
 
 [00:32:39] Art Bell:  
 Yeah.
@@ -334,16 +334,16 @@ Yeah.
 And two of the followers of these people who've come up with this idea, one teaches Eastern religion at Wright State, another teaches karate at Wright State. And they went to the basketball coach of the university and suggested that, "Why don't you try this tape?" So for the next six games, one hour prior to each game, the Wright State players sit in their locker room, put towels over their heads to block out any other sort of, you know, distraction, and they play this tape that has no sound. And all I can tell you is that they won only three of their first seventeen games, and they've won three of the six since they've started doing this. And they believe it. So in the belly of Middle America, they're into Eastern philosophy right now. So that's the balance.
 
 [00:33:38] Art Bell:  
-Well, who's to say that perhaps chi on a tape is simply not detectable by conventional means.
+Well, who's to say that perhaps chi on a tape is simply not detectable by conventional means?
 
 [00:33:48] Jim Forbes:  
-Exactly right,
+Exactly right.
 
 [00:33:49] Art Bell:  
 And I'm sure that's what they're saying.
 
 [00:33:51] Jim Forbes:  
-That's exactly what they're saying, and that's that's why I say, in in terms of the charge of of tabloid, if what we're not drawing a conclusion one way or the other, we're presenting those various sides.
+That's exactly what they're saying, and that's why I say, in terms of the charge of tabloid, if what we're not drawing a conclusion one way or the other, we're presenting those various sides.
 
 [00:34:02] Art Bell:  
 Exactly what I do.
@@ -364,7 +364,7 @@ Yep.
 I said, "That's right. I should have a great big stick."
 
 [00:35:40] Jim Forbes:  
-That's it, and that's the point. I mean, there's there's a responsible way to do it, and any responsible way to do it. And what you're doing is a tremendous service in giving a forum to for people who are otherwise unheard to speak their mind. Now, the the day that we were there doing the story, you had Scott Mandelker on.
+That's it, and that's the point. I mean, there's a responsible way to do it, and an irresponsible way to do it. And what you're doing is a tremendous service in giving a forum to for people who are otherwise unheard to speak their mind. Now, the day that we were there doing the story, you had Scott Mandelker on.
 
 [00:36:02] Art Bell:  
 That's right.
@@ -382,10 +382,10 @@ But you gave him a forum.
 I did.
 
 [00:36:15] Jim Forbes:  
-Does he have any others aside from you and our
+Does he have any others aside from you and our show?
 
 [00:36:18] Art Bell:  
-Show? I don't know.
+I don't know.
 
 [00:36:22] Jim Forbes:  
 And publishing his own books.
@@ -409,10 +409,10 @@ That's right.
 And does that do a disservice? I don't think so. It sparks the imagination.
 
 [00:36:42] Art Bell:  
-Well, there are a lot of people. people in my industry, other talk show hosts, who look at what I'm doing and don't understand it, Jim, and they're afraid of it. Frankly, it's getting big ratings. It's doing very well. People are absolutely fascinated with it, and they don't understand it. They don't like it. They're afraid of it, and so they criticize it. And I've learned a long time ago to get very tough skin. What about mainstream journalism, the news departments of networks, regular newspapers, and other people in journalism? They must look at you and what you're doing in much the same way other people in my field look at me and what I'm doing. Are you getting any of that?
+Well, there are a lot of people, people in my industry, other talk show hosts, who look at what I'm doing and don't understand it, Jim, and they're afraid of it. Frankly, it's getting big ratings. It's doing very well. People are absolutely fascinated with it, and they don't understand it. They don't like it. They're afraid of it, and so they criticize it. And I've learned a long time ago to get very tough skin. What about mainstream journalism, the news departments of networks, regular newspapers, and other people in journalism? They must look at you and what you're doing in much the same way other people in my field look at me and what I'm doing. Are you getting any of that?
 
 [00:37:29] Jim Forbes:  
-You know, the funny thing about it is, I was at a lunch just yesterday, as a matter of fact, with some former colleagues of mine, and we were talking about it. And they must have been working at the hour we were aired here in L.A. because they really hadn't seen the show, and they were asking me that very question. Yep. And they said, "You of all people, I can't imagine you doing this." And I said, "Why so?" And they said, "Well, doing stories on." Well, they had no clue of what it is that we're doing. And as I told them many of the stories I'd done, some of which I've just mentioned, they said, "Oh, we did that." I said, "Well, I know you did. You did it after us." Mainstream journalism. I've walked that road for 18 years, and I frankly feel I still am. It's the subject matter. Is there's a a niche. We're in niche television.
+You know, the funny thing about it is, I was at a lunch just yesterday, as a matter of fact, with some former colleagues of mine, and we were talking about it. And they must have been working at the hour we were aired here in L.A. because they really hadn't seen the show, and they were asking me that very question. Yep. And they said, "You of all people, I can't imagine you doing this." And I said, "Why so?" And they said, "Well, doing stories on." Well, they had no clue of what it is that we're doing. And as I told them many of the stories I'd done, some of which I've just mentioned, they said, "Oh, we did that." I said, "Well, I know you did. You did it after us." Mainstream journalism. I've walked that road for 18 years, and I frankly feel I still am. It's the subject matter. Is there's a niche. We're in niche television.
 
 [00:38:17] Art Bell:  
 All right. Well, here's another thing, Jim. Let me approach it from a different direction. What you're doing now, and what I'm doing, is becoming so popular that it is beginning. And this is a sensitive subject. It is beginning to affect the mainstream network newscasts. This is sort of the other side of the coin. In other words, if you watch NBC these days and you look at the amount of time that they're devoting to stories they would not have touched previously, it's going up and up and up. And it shows like yours that are pushing it. You're pushing that envelope, aren't you?
@@ -436,13 +436,13 @@ The formation of our universe.
 The birth of stars.
 
 [00:39:46] Jim Forbes:  
-Absolutely,
+Absolutely.
 
 [00:39:47] Art Bell:  
 Unbelievable pictures, unbelievable photographs.
 
 [00:39:50] Jim Forbes:  
-Just phenomenal. The the recent ones and confirming the long held theory, long held as in Einstein, of black holes at the center of each galaxy.
+Just phenomenal. The recent ones and confirming the long held theory, long held as in Einstein, of black holes at the center of each galaxy.
 
 [00:40:01] Art Bell:  
 Yes.
@@ -454,25 +454,25 @@ Now these images Hubble has been sending back consistently. With the upgrade, ho
 Absolutely true.
 
 [00:40:21] Jim Forbes:  
-And we're doing a weekly space report. One, our audiences demanded it. Frankly, in doing the focus groups, which our industry does when they sit down people and say what do you like and what don't you like that was one of the things they really latched onto where the weekly space report that I've been doing which is a very straight serious science report did the piece on Europa and the comet collisions with Eugene Shoemaker and consistently covering Hubble.
+And we're doing a weekly space report. One, our audiences demanded it. Frankly, in doing the focus groups, which our industry does when they sit down people and say, "What do you like and what don't you like?" that was one of the things they really latched onto were the weekly space report that I've been doing, which is a very straight, serious science report. I did a piece on Europa, on the comet collisions with Eugene Shoemaker and consistently covering Hubble.
 
 [00:40:49] Art Bell:  
-I want to ask you about asteroids because of course there was just this big movie and there's also some recent news that we just barely got missed by a real asteroid 250,000 miles or something like that not long ago so Jim hold tight we'll be right back and we will get to the phones I'm Art Bell my guest is Strange Universe's Jim Forbes he's their top dog correspondent. We'll be right back.
+I want to ask you about asteroids because, of course, there was just this big movie, and there's also some recent news that we just barely got missed by a real asteroid, 250,000 miles or something like that, not long ago. So, Jim, hold tight. We'll be right back, and we will get to the phones. I'm Art Bell. My guest is Strange Universe's Jim Forbes. He's their top dog correspondent. We'll be right back.
 
 [00:41:48] Ross Mitchell:  
-Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll-free west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [00:42:10] Art Bell:  
-It is indeed my affiliate, Los Angeles KABC. Earlier in the day, called up and tried to verify the rumor that Art Bell was dead. They actually called up and said, "Is it true? Is Art dead?" No, I'm not dead. Close, but not dead. I have had an illness which was the birth of which occurred on the airplane that I took, I believe, back from Mexico. If you count the days back, the germination period is absolutely perfect. So I'm going to have quite a bit to say about airliners, and their recirculating air. I have a guest at the moment. His name is Jim Forbes, and he's really a nice guy. He is the senior correspondent for Strange Universe, which covers a lot of topics, very much like the ones I cover here. We travel a lot of the same roads, and in a moment, during my delirium, I did digest Asteroid, the movie, the other night. I have some comments on on Asteroid. Some of them a little bit harsh, I suppose. I mean, I really hate it when I'm sick. I have nothing to do around the house, nothing, and I'd really rather be on the air, but I was too sick to be on the air. Maybe I am tonight. I don't know. But I watched, and maybe this affected the way I watched this movie. But I watched Asteroid, and I thought it was really a cool premise. The the special effects were superb, absolutely excellent for television, particularly good. But then they they got off on this tangent of this little kid. Remember the little kid in the second part of the movie? They spent all the time looking for this little kid who didn't have enough common sense to stay with his grandfather, who had fallen into a pit. By the time it was all over, this this toward the end, this little kid was actually at Ground Zero. He had he had managed to make his annoying little feet take him to Ground Zero, right in the middle of the crater, and here he was hanging on somehow in the worst possible position, about to fall in the crater. And I was so upset, I was ready to throw him in the crater. I'd been there. Go ahead, step on his hands. Let the little guy go down there and burn to a crisp. He deserves it. See, I was in a foul mood. Otherwise, it was a great movie. Jim, did did you did you see that?
+It is indeed my affiliate, Los Angeles KABC. Earlier in the day, called up and tried to verify the rumor that Art Bell was dead. They actually called up and said, "Is it true? Is Art dead?" No, I'm not dead. Close, but not dead. I have had an illness which was the birth of which occurred on the airplane that I took, I believe, back from Mexico. If you count the days back, the germination period is absolutely perfect. So I'm going to have quite a bit to say about airliners, and their recirculating air. I have a guest at the moment. His name is Jim Forbes, and he's really a nice guy. He is the senior correspondent for Strange Universe, which covers a lot of topics, very much like the ones I cover here. We travel a lot of the same roads, and in a moment, during my delirium, I did digest Asteroid, the movie, the other night. I have some comments on Asteroid. Some of them a little bit harsh, I suppose. I mean, I really hate it when I'm sick. I have nothing to do around the house, nothing, and I'd really rather be on the air, but I was too sick to be on the air. Maybe I am tonight. I don't know. But I watched, and maybe this affected the way I watched this movie. But I watched Asteroid, and I thought it was really a cool premise. The the special effects were superb, absolutely excellent for television, particularly good. But then they they got off on this tangent of this little kid. Remember the little kid in the second part of the movie? They spent all the time looking for this little kid who didn't have enough common sense to stay with his grandfather, who had fallen into a pit. By the time it was all over, this this toward the end, this little kid was actually at Ground Zero. He had he had managed to make his annoying little feet take him to Ground Zero, right in the middle of the crater, and here he was hanging on somehow in the worst possible position, about to fall in the crater. And I was so upset, I was ready to throw him in the crater. I'd been there. Go ahead, step on his hands. Let the little guy go down there and burn to a crisp. He deserves it. See, I was in a foul mood. Otherwise, it was a great movie. Jim, did did you did you see that?
 
 [00:44:47] Jim Forbes:  
-I no, I I missed it. But now I'm sorry, I did.
+I- No, I missed it. But now I'm sorry I did.
 
 [00:44:50] Art Bell:  
-Didn't see asteroid. All right. I've got a story here that is very serious, and it basically is saying that Earth is in fact overdue for a collision with an asteroid or comet that could cause devastation, similar to that to that is thought to have destroyed the dinosaurs 65 million years ago. Has Strange Universe yet covered the whole asteroid danger business? I would imagine you have.
+Didn't see Asteroid. All right. I've got a story here that is very serious, and it basically is saying that Earth is in fact overdue for a collision with an asteroid or comet that could cause devastation, similar to that that is thought to have destroyed the dinosaurs 65 million years ago. Has Strange Universe yet covered the whole asteroid danger business? I would imagine you have.
 
 [00:45:18] Jim Forbes:  
-We have, and we will. We did a piece titled "Asteroids of Doom," and I just did one that is referring to earlier comet collisions. I mean, there's so many developments going on. And frankly, I think the world woke up with Shoemaker-Levy 9.
+We have, and we will. We did a piece titled "Asteroids of Doom," and I just did one that I was referring to earlier, "Comet Collisions." I mean, there's so many developments going on. And frankly, I think the world woke up with Shoemaker-Levy 9.
 
 [00:45:33] Art Bell:  
 Yes.
@@ -490,37 +490,37 @@ I guess it depends where it was headed toward.
 Well, Kansas City.
 
 [00:46:19] Jim Forbes:  
-Well, Kansas City would not be; it would be Ground Zero, and wouldn't be the place to be. You know, when we stood on the edge of Meteor Crater with Eugene Shoemaker and I, I stood there and I said, "First of all, it certainly gives you; it makes you quite humble with respect as to who we all are and where we sit in the universe.
+Well, Kansas City would not be; it would be Ground Zero, and wouldn't be the place to be. You know, when we stood on the edge of Meteor Crater with Eugene Shoemaker and I stood there and I said, "First of all, it certainly gives you; it makes you quite humble with respect as to who we all are and where we sit in the universe."
 
 [00:46:37] Art Bell:  
 It sure does.
 
 [00:46:38] Jim Forbes:  
-I mean, that happened forty nine thousand years ago, which geologically speaking was yesterday. So next time we're ten minutes late, think about that. And you know, it's forty thirty five forty miles east of Flagstaff, and I standing on the edge said to Dr. Shoemaker, "I said, now this was in the middle of nowhere. Obviously, forty nine thousand miles or thousand years ago, it still is in the middle of nowhere. No real damage if it were to hit now. But what if this were Midtown Manhattan?" And he quite glibly says, "Well, that's the end of Midtown Manhattan." I think there are a couple things to answer your question more directly. Art one is where we know it's coming, and that's where our danger is right now. And it's the point that Eugene Shoemaker makes. It's the point Paul Chodas at JPL makes, John Matese at Southwestern Louisiana State University make, and that is that right now we are looking at a quarter of the sky about a quarter of the time.
+I mean, that happened 49,000 years ago, which geologically speaking was yesterday. So next time we're ten minutes late, think about that. And you know, it's forty thirty five forty miles east of Flagstaff, and I standing on the edge said to Dr. Shoemaker, "I said, now this was in the middle of nowhere. Obviously, 49,000 miles or thousand years ago, it still is in the middle of nowhere. No real damage if it were to hit now. But what if this were Midtown Manhattan?" And he quite glibly says, "Well, that's the end of Midtown Manhattan." I think there are a couple things to answer your question more directly. Art, one is where we know it's coming, and that's where our danger is right now. And it's the point that Eugene Shoemaker makes. It's the point Paul Chodas at JPL makes, John Matese at Southwestern Louisiana State University make, and that is that right now we are looking at a quarter of the sky about a quarter of the time.
 
 [00:47:31] Art Bell:  
 You bet.
 
 [00:47:32] Jim Forbes:  
-And we have the absolute capability of finding all of the asteroids in the asteroid belt, but we haven't invested in doing that. Right now, you know, the billions of dollars spent on NASA, we are spending one million a year mapping the asteroids. Whereas Shoemaker will tell you that if we were to spend as little as four million a year, we would be able to map them all and know exactly where they are and know what potential dangers we have. As it is, we only know ten percent of the ones that are up there.
+And we have the absolute capability of finding all of the asteroids in the asteroid belt, but we haven't invested in doing that. Right now, you know, the billions of dollars spent on NASA, we are spending $1 million a year mapping the asteroids. Whereas Shoemaker will tell you that if we were to spend as little as $4 million a year, we would be able to map them all and know exactly where they are and know what potential dangers we have. As it is, we only know 10% of the ones that are up there.
 
 [00:48:00] Art Bell:  
-Oh no, you're exactly right. I I have this vision, and I've had it for a long time, of Senate hearings that would occur after the disaster. You know, after Kansas City goes up in smoke, there would be JPL and NASA people there, and senators would be grilling them. Why? Why didn't you alert us to this danger? And of course, there there would be then budgets set up, and people would be looking for asteroids suddenly like crazy. But only after the fact, because we operate almost everything we do in this country by crisis.
+Oh no, you're exactly right. I have this vision, and I've had it for a long time, of Senate hearings that would occur after the disaster. You know, after Kansas City goes up in smoke, there would be JPL and NASA people there, and senators would be grilling them. "Why? Why didn't you alert us to this danger?" And of course, there would be then budgets set up, and people would be looking for asteroids suddenly like crazy. But only after the fact, because we operate almost everything we do in this country by crisis.
 
 [00:48:37] Jim Forbes:  
 Reactionary society.
 
 [00:48:38] Art Bell:  
-Yeah,
+Yeah.
 
 [00:48:39] Jim Forbes:  
-And that was the point I tried to get across in the piece. Where shoemakers were walking again along the edge, and I turned to him and I said, Look, I don't want to be alarmist about this. This this very well could be a million to five million years from now. What's to say it couldn't happen tomorrow?" And he turned to me, and this is the eminent geologist in this field. And he turned to me and said, "There's nothing to say it couldn't be tomorrow. Nothing at all.
+And that was the point I tried to get across in the piece. Where shoemakers were walking again along the edge, and I turned to him and I said, "Look, I don't want to be alarmist about this. This very well could be a million to five million years from now. What's to say it couldn't happen tomorrow?" And he turned to me, and this is the eminent geologist in this field. And he turned to me and said, "There's nothing to say it couldn't be tomorrow. Nothing at all."
 
 [00:49:01] Art Bell:  
-That's correct."
+That's correct.
 
 [00:49:02] Jim Forbes:  
-And and that's what you know. Again, Shoemaker Levy nine hopefully started to awaken people, but not enough that we're spending the money to go out and map it as rapidly as we should. It's a small investment. We're talking four million a year. They're basketball players. They're baseball players that make twice that salary in a year. Now, where are the priorities?
+And that's what you know. Again, Shoemaker-Levy 9 hopefully started to awaken people, but not enough that we're spending the money to go out and map it as rapidly as we should. It's a small investment. We're talking $4 million a year. There are basketball players. There are baseball players that make twice that salary in a year. Now, where are the priorities?
 
 [00:49:22] Art Bell:  
 Like to
