@@ -1470,7 +1470,7 @@ Was it?
 And they- originally we were using amber lights, amber LEDs, for caving, and we- I worked on these about 10 years ago, and we were using those. But then the white ones came out, and now we use the white ones a lot now.
 
 [01:41:25] Art Bell:  
-I can imagine having a few of those in your backpack is a comforting feeling. I mean, if all else-
+I can imagine having a few of those in your backpack is a comforting feeling. I mean, if all else fails.
 
 [01:41:30] Bonnie Crystal:  
 Certainly is.
@@ -2007,7 +2007,7 @@ How many spelunkers disappear?
 There's a few that disappear every once in a while, and maybe are found years later. That- there was one that was found dead, of course, some years back, who had been missing for about five years underground, and you know, some cavers had gone into an area cave to explore an area of the cave that wasn't on the cave map, and found the caver, laying there in a passage.
 
 [02:12:52] Art Bell:  
-Any idea what had happened? Why he was laying there in a passage, dead?
+Do you have any idea what had happened? Why he was laying there in a passage, dead?
 
 [02:12:58] Bonnie Crystal:  
 He probably ran out of light. Was caving solo, which is really kind of frowned upon in the caving community.
