@@ -2143,10 +2143,10 @@ You're not really all that far away from mainstream geology and evolution and a 
 I think you're right, Art, and that's deliberate. I I don't want to I don't want to get out there in left field and have a bunch of crazy ideas. I try to hold it right to the facts, you know, and not to spread out. And so, in a sense, I'm very conservative.
 
 [02:49:59] Art Bell:  
-All right, first time caller line. You're on the air with John Cogan. Good morning. Hello there.
+All right, first time caller line. You're on the air with John Cogan. Good morning.
 
 [02:50:05] Caller 24:  
-Hello.
+Hello there. Hello.
 
 [02:50:06] Art Bell:  
 Hello.
