@@ -982,7 +982,7 @@ All right. Now this one, you're going to hear me say, all right, let's go see if
 [01:06:16] Art Bell:  
 Oh, these worry me. Here we go.
 
-[01:06:29] Unknown Speaker 5:  
+[01:06:29] Art Bell:  
 Yeah,
 
 [01:06:33] Art Bell:  
