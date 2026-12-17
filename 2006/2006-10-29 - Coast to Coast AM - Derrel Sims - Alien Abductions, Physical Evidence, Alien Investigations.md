@@ -198,7 +198,7 @@ Yeah, that's I've looked on you know the internet and whatnot, and it's all old 
 You know, here's what I'll say: all the time travel people, from Dr. Anderson to I won't even read off the list, but there are many, many, many time travel people over the years that I've interviewed that I consider to be legitimate in their fields, and I must tell you, they all have disappeared. They're gone. Now, they may have just simply chosen to disappear, or they may have done what they do, and that is to say, they may be in a different time. Who knows? It certainly is fascinating to consider, isn't it? East of the Rockies, you're on the air in Houston, Texas, Mike.
 
 [00:37:50] Caller 7 (Mike):  
-Hey, how you doing? I heard you comment earlier about the U.S. space program kind of floundering or really fizzling a little bit over the years.
+Hey, how you doing? Art, I heard your comment earlier about the U.S. space program kind of floundering or really fizzling a little bit over the years.
 
 [00:38:01] Art Bell:  
 I think that's right. Yes.
@@ -210,7 +210,7 @@ Okay, and I've noticed that too. That since the development of the space shuttle
 Well, it's about halfway finished right now, and of course we just resumed a little bit of construction on it, but it's only about halfway done, right?
 
 [00:38:31] Caller 7 (Mike):  
-But you know, on the other hand, Hubble sits out there and hangs out there in space, and they're providing all kinds of discoveries, you know, about the universe. And I question you being here in Houston, you know, why don't we focus more on space exploration? Go back to the moon, go back to go to Mars, and then kind of leave the space station alone. And I'm just kind of wondering what you thought about that.
+But you know, on the other hand, Hubble sits out there and hangs out there in space, and they're providing all kinds of discoveries, you know, about the universe. And I question, you know, being here in Houston, you know, why don't we focus more on space exploration? Go back to the moon, go back to go to Mars, and then kind of leave the space station alone. And I'm just kind of wondering what you thought about that.
 
 [00:38:58] Art Bell:  
 Well, what I think is that once a project like the space station, hundreds of billions of dollars begins, wasn't supposed to be that much in the beginning. There's a bureaucratic base that builds with it, sir. That's almost impossible to stop. You know, it's a project underway, and whether or not it's worth what we're now having to spend on it or not, I think we're going to continue with it. And whether it turns out to pay for itself, I think is highly in question. I'm with you. I think we should be looking outward, going outward. I know that it costs money, but hey, America's a rich nation. It can pretty much afford to walk and chew gum at the same time.
@@ -484,7 +484,7 @@ The best physical evidence that I've enjoyed, and is some of the physical eviden
 Yeah, I'm looking at it right now. You say four inches larger than yours.
 
 [01:23:32] Derrel Sims:  
-If when they're stretched out, they're curled down. They're longer than mine, even though they're curled down. If you straighten them out, they're about four inches longer. They're very, very similar to the young man I saw on your website. A young man that had a handprint across his chest, and I wrote him about his event, and I said, "I want you to look at this hand that I'm going to put up there tonight." I said, "The reason I'm asking you to do this is because very similar to the same size of the hand that's on your chest." And I said -
+If when they're stretched out, they're curled down. They're longer than mine, even though they're curled down. If you straighten them out, they're about four inches longer. They're very, very similar to the young man I saw on your website. A young man that had a handprint across his chest, and I wrote him about his event, and I said, "I want you to look at this hand that I'm going to put up there tonight." I said, "The reason I'm asking you to do this is because it's very similar to the same size of the hand that's on your chest." And I said -
 
 [01:24:05] Art Bell:  
 Yeah, it's very hard in this photograph that you've supplied, and I'm looking at it right now to make out the scale, the size, the actual size.
@@ -493,16 +493,22 @@ Yeah, it's very hard in this photograph that you've supplied, and I'm looking at
 Look at the if you can go to the. I'm going to pull that up myself here, but if you can,
 
 [01:24:22] Art Bell:  
-Okay, you all right. You've got a oh, I see. All right, just pan down. You've got a ruler there. Yeah, you've got a ruler there.
+Okay, you - all right. You've got a - oh, I see. All right.
+
+[01:24:26] Derrel Sims:  
+Just pan down.
+
+[01:24:26] Art Bell:  
+You've got a ruler there. Yeah, you've got a ruler there.
 
 [01:24:29] Derrel Sims:  
 Yes, sir.
 
 [01:24:30] Art Bell:  
-Wow, the thing is huge.
+Wow.
 
 [01:24:33] Derrel Sims:  
-I've never seen one that big in the UFO phenomena. That's just very unusual.
+The thing is huge. I've never seen one that big in the UFO phenomena. That's just very unusual.
 
 [01:24:37] Art Bell:  
 Yeah, I needed to scroll down. Yeah, I see you've got all kinds of scaling here. Okay, yeah, it's big. All right, holy smokes!
@@ -894,7 +900,7 @@ How long has it been out?
 It's just been out a few months. I have just after 38 years I wrote it, and a movie director asked me, says, "Why did it take you 38 years to write a book?" And I said, "Because I didn't think we could make a case until now." I said, "But I think we can now."
 
 [02:12:45] Art Bell:  
-You believe your book makes a case.
+Do you believe your book makes a case?
 
 [02:12:47] Derrel Sims:  
 I think that it indicates that there, in fact, is plenty of evidence around, and that it shows abductees and other people how to find their own evidence and process a lot of their own stuff. You don't need forty scientists and thirty other people to tell you what to do or how to think. All you need is good directions, and the directions are in the book.
