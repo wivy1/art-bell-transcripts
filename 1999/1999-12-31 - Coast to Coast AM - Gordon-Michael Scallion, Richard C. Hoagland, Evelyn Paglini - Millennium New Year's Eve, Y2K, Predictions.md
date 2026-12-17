@@ -818,7 +818,7 @@ Good morning. The new millennium is on our shores.
 [01:44:59] Art Bell:  
 Are you watching New York? Incredible. Only in America does the giant sign come down, the giant ball, the tetrahedron of the ball. And as the new year, as the new millennium touches America, the tetrahedron touches the Discover card sign.
 
-[01:45:28] Ross Mitchell:  
+[01:45:28] Ross Mitchell (recording):  
 Reach Art Bell in the Kingdom of Nye. From west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:46:04] Art Bell:  
@@ -5737,7 +5737,7 @@ You know that reminds me. We just had a commercial by Larry King, the first one 
 [05:57:06] Unknown Speaker 49:  
 AM 840 KXNT.
 
-[05:58:06] Ross Mitchell:  
+[05:58:06] Ross Mitchell (recording):  
 Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [05:58:44] Art Bell:  
