@@ -211,7 +211,7 @@ Extended observation.
 Yes.
 
 [00:21:59] Ron Morehead:  
-Well, Scott and I have been up there. We're trying to get more. We were trying to get more quavery sounds for him, but they're very elusive and they're very, I guess, sensitive to the human exploitation of them. And it just hasn't worked out yet that we're able to record them again. Sometimes you'll hear them, but you're not walking with your recorder on all the time, and it's just it's a battle to, or I shouldn't say a battle. It's just a ongoing quest, I guess, to get that. But that hasn't been what I've been trying to do so much. That's what Scott, I think, has been wanting to do. We've spent quite a bit of time up there, 2009 on to 2011, I guess it was. But it's never able to capture the sounds that, like we did in the 70s. I've heard them, as he may have also. But again, you're not running around with your tape recorder on all the time, and just I don't know. These things are there's an enigma associated with these, which we can get into. But I think they're a lot more intelligent than what we gave them credit for in the 70s. We underestimated what we were dealing with at the time, and it's just it's been an ongoing adventure for me is trying to find out just what they're all about, trying to connect the dots, so to speak, and what they might be.
+Well, Scott and I have been up there. We're trying to get more. We were trying to get more quavery sounds for him, but they're very elusive and they're very, I guess, sensitive to the human exploitation of them. And it just hasn't worked out yet that we're able to record them again. Sometimes you'll hear them, but you're not walking around with your recorder on all the time, and it's just it's a battle to, or I shouldn't say a battle. It's just a ongoing quest, I guess, to get that. But that hasn't been what I've been trying to do so much. That's what Scott, I think, has been wanting to do. We've spent quite a bit of time up there, 2009 on to 2011, I guess it was. But it's never able to capture the sounds that, like we did in the 70s. I've heard them, as he may have also. But again, you're not running around with your tape recorder on all the time, and just I don't know. These things are there's an enigma associated with these, which we can get into. But I think they're a lot more intelligent than what we gave them credit for in the 70s. We underestimated what we were dealing with at the time, and it's just it's been an ongoing adventure for me is trying to find out just what they're all about, trying to connect the dots, so to speak, and what they might be.
 
 [00:23:26] Art Bell:  
 All right. Well, a lot of people in the audience, not a lot. I would say you've got a more friendly audience than you would have nearly anywhere else. But even some in this audience would say, "Oh, come on, Bigfoot." How do we prove there really is such an animal, such a mammal? I guess he would be a mammal, certainly. So, best evidence, either one of you.
@@ -737,7 +737,7 @@ Yep. Is that
 There's just too many characteristics of language evident in the tapes that they that it's undeniable. It's undeniable anymore.
 
 [01:03:48] Art Bell:  
-All right. One question for you, Scott, is how do you know these tapes are real? And actually, you know, have you been there when they were? Some of them were recorded, or-
+All right. One question for you, Scott, is how do you know these tapes are real? And actually, you know, have you been there when they were... some of them were recorded, or-
 
 [01:03:59] Scott Nelson:  
 No.
@@ -767,7 +767,7 @@ There are, I believe, right. There are, I believe, certain ways to prove if some
 Absolutely correct.
 
 [01:05:09] Art Bell:  
-Whether it's an original recording or not. So yeah, I'll buy. I'll buy that. All right, let's move on to number three. And again, we recorded roughly in the same place, or what?
+Whether it's an original recording or not. So yeah, I'll buy. I'll buy that. All right, let's move on to number three. And again, recorded roughly in the same place, or what?
 
 [01:05:22] Ron Morehead:  
 Same place. Same place.
@@ -1378,7 +1378,7 @@ Yeah, I've experienced those wood knocks real close in the dark. It's startling 
 You do.
 
 [01:53:48] Caller 2 (Max):  
-The oh no, I forgot what it was. I saw on Facebook here that you might be doing a couple shows, some Bigfoot conventions and whatnot in the next year. I was wondering if there's anything you wanted to talk about there. And then I had an opportunity to sit down with Bob Gimlin a few years ago. And when you talk to Bob, of course, he was the other half of the Patterson footage. Bob was there with Roger when they got that footage there. When you talk to Bob, you know he's kind of iffy as to whether or not that encounter was something he wished had happened in his life. He's had a lot of negativity come of the publicity and whatnot. Of course, he's made up for it in years in recent years. But overall, he kind of has said that you know he wished if he had it all over to do again that it didn't happen to him just because of that. How do you feel? What if you had it to do all over again? What if you have done the recordings and brought them forward and all of that, or what do you wish you'd kind of kept it to yourself? And thank you.
+The oh no, I forgot what it was. I saw on Facebook here that you might be doing a couple shows, some Bigfoot conventions and whatnot in the next year. I was wondering if there's anything you wanted to talk about there. And then I had an opportunity to sit down with Bob Gimlin a few years ago. And when you talk to Bob, of course, he was the other half of the Patterson footage. Bob was there with Roger when they got that footage there. When you talk to Bob, you know he's kind of iffy as to whether or not that encounter was something he wished had happened in his life. He's had a lot of negativity come of the publicity and whatnot. Of course, he's made up for it in recent years. But overall, he kind of has said that you know he wished if he had it all over to do again that it didn't happen to him just because of that. How do you feel? What if you had it to do all over again? What if you have done the recordings and brought them forward and all of that, or what do you wish you'd kind of kept it to yourself? And thank you.
 
 [01:54:53] Ron Morehead:  
 No, I sure. Thanks for the question, but no, I would do just what I'm doing. At the time, I didn't know that I'd be doing this. Believe me, Al Berry, who is deceased now, but he's the one who talked me into just start talking about it because I could get my. Well, we were invited. He got out because he wrote the book, so the word got out, and the people that were involved in it got out. So we started talking about it. But I would do it again. It was a very exciting time. It's a very exciting time still for me. I've traveled, as you know, all over the world researching this phenomenon, and it's something I think we need to know. I need to know more, but I think I've got some ideas that are very compelling.
