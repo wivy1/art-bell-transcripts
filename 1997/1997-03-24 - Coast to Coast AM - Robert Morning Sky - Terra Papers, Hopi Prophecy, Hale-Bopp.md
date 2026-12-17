@@ -479,19 +479,19 @@ Right. I've got to say that in in that regard, in some of the claims that I have
 Yeah,
 
 [01:24:45] Robert Morning Sky:  
-I will try to in a very very brief period of time here. As a matter of fact, as I said, there is a book that we we just released in Zurich, and there is one that I want to release, make it available as of this evening with you, in which we get into the prophecies. However, we also explain who and what we believe is behind the prophecies behind the comet Hale-Bopp. Let me, and and it's probably going to take some of your listeners aback here, but let me briefly say that if one goes back in time, if one studies the religions of our planet, one of the first things that suddenly looms in front of one's eyes is that the concept of a divinity as a male essence, as a male god, is relatively recent. It's only a couple of thousand years or so old. Most of the oldest religions, and I'm being very careful with the word most. So far, I haven't found one that does not suggest that the divine essence is female. For example, even in ancient Egypt, with the religions that were the precursors to the Hebrew and the Christian, even some of the names that are assigned to to God in the Bible in Egypt, these names had been used for thousands of years prior in regards to a female divinity. In essence, I am saying that the concept of God have for a much longer time been professed to be a female religion as opposed to a male religion. Robert,
+I will try to in a very very brief period of time here. As a matter of fact, as I said, there is a book that we we just released in Zurich, and there is one that I want to release, make it available as of this evening with you, in which we get into the prophecies. However, we also explain who and what we believe is behind the prophecies behind the comet Hale-Bopp. Let me, and and it's probably going to take some of your listeners aback here, but let me briefly say that if one goes back in time, if one studies the religions of our planet, one of the first things that suddenly looms in front of one's eyes is that the concept of a divinity as a male essence, as a male god, is relatively recent. It's only a couple of thousand years or so old. Most of the oldest religions, and I'm being very careful with the word most. So far, I haven't found one that does not suggest that the divine essence is female. For example, even in ancient Egypt, with the religions that were the precursors to the Hebrew and the Christian, even some of the names that are assigned to to God in the Bible in Egypt, these names had been used for thousands of years prior in regards to a female divinity. In essence, I am saying that the concept of God have for a much longer time been professed to be a female religion as opposed to a male religion.
 
 [01:26:41] Art Bell:  
-I can't imagine God having
+Robert, I can't imagine God having
 
-[01:26:48] Caller 1:  
-That's
+[01:26:48] Robert Morning Sky:  
+That's correct.
 
 [01:26:48] Art Bell:  
-Correct a sexual love exactly in that sense, but perhaps in the compassionate, nurturing aspect of femininity, one might imagine what you're
+a sexual love exactly in that sense, but perhaps in the compassionate, nurturing aspect of femininity, one might imagine what you're
 
 [01:27:00] Robert Morning Sky:  
-Exactly, and and see, I mean, this is the the marvel of art, Bel. You're exactly correct because these religions that that predate the present day religions don't specifically assign what we would call a physical sex to the divinity, but more of, and again, I use the word essence very carefully. The female essence is creative. If we look even to something like the Big Bang, that the theory that says that the entire universe is born from one tiny little point that exploded and it and everything issues forth.
+Exactly, and see, I mean, this is the marvel of Art Bell. You're exactly correct because these religions that that predate the present day religions don't specifically assign what we would call a physical sex to the divinity, but more of, and again, I use the word essence very carefully. The female essence is creative. If we look even to something like the Big Bang, that the theory that says that the entire universe is born from one tiny little point that exploded and it and everything issues forth.
 
 [01:27:39] Art Bell:  
 Right.
@@ -544,31 +544,31 @@ According to the prophecy, the first calf was going to turn brown and it would p
 [01:32:17] Art Bell:  
 All right, Robert. Here it comes. First time caller line. You're on the air with Robert Morning Sky. Good morning.
 
-[01:32:24] Caller 2:  
+[01:32:24] Caller 1:  
 Good morning.
 
 [01:32:24] Art Bell:  
 Where are you?
 
-[01:32:26] Caller 2:  
+[01:32:26] Caller 1:  
 Lake Oroville, California.
 
 [01:32:27] Art Bell:  
 Yes.
 
-[01:32:28] Caller 2:  
+[01:32:28] Caller 1:  
 I have a question for Robert Morning Star in regards to Hale-Bopp.
 
 [01:32:34] Art Bell:  
 Robert Morning Sky, but go ahead.
 
-[01:32:36] Caller 2:  
+[01:32:36] Caller 1:  
 Sky, okay, sorry.
 
 [01:32:37] Art Bell:  
 That's quite all right.
 
-[01:32:39] Caller 2:  
+[01:32:39] Caller 1:  
 Last year I thought I saw Hale-Bopp. I had a houseboat out on the lake, and I was tied to shore. And about 2:30 in the morning, my dogs had to go out, and I went out with them and sat out on the front deck. And I looked up in the sky. Directly above the houseboat was this humongous, looked like a huge amoeba, with a light shining from the back of it, and it sort of was pink and looked like a huge cotton candy ball. It was just incredible. I thought it was Hale-Bopp.
 
 [01:33:10] Art Bell:  
@@ -619,37 +619,37 @@ Yeah.
 [01:37:16] Art Bell:  
 Yeah. East of the Rockies, you're on the air with Robert Morning Sky. Hello. Yes,
 
-[01:37:21] Caller 3:  
+[01:37:21] Caller 2:  
 Art.
 
 [01:37:22] Art Bell:  
 Yes, where are you, please? Yes.
 
-[01:37:24] Caller 3:  
+[01:37:24] Caller 2:  
 Thank you. I'm in Central New Jersey. Okay. Okay. I'm on WCTC New Brunswick.
 
 [01:37:31] Art Bell:  
 I, you know, I love those call letters. WCTC. Right. That's coast to coast.
 
-[01:37:38] Caller 3:  
+[01:37:38] Caller 2:  
 Okay. Well, Art, Greta has been. We've been viewing. My son, his friends, my uncle, have been viewing Hale-Bopp tonight. We have spectacular view. We are. Yes. Oh, I'm sorry. We, I, we actually saw Hale-Bopp, and we saw a piece of it come off and angle down to the right, down into the sun.
 
 [01:38:06] Art Bell:  
 Oh.
 
-[01:38:07] Caller 3:  
+[01:38:07] Caller 2:  
 And also, it was beautiful. We had a beautiful sky here. It's very quiet, very calm. Here, like a calm before the storm, almost. So we're sitting out. We're watching, waiting, waiting. We listen to your show all the time, Robert. Hello, Robert.
 
 [01:38:27] Robert Morning Sky:  
 Yes, sir.
 
-[01:38:28] Caller 3:  
+[01:38:28] Caller 2:  
 I'd like to say about seven or eight months ago, I went to a spiritual gypsy, and she had told me that in my exit from the visit that when I first came in, she could not read me. She she she refused to read me. She was too much energy, too much. We
 
 [01:38:52] Art Bell:  
 Don't have a lot of time here,
 
-[01:38:53] Caller 3:  
+[01:38:53] Caller 2:  
 Sir. Okay. So anyway, she has brought me back to my my roots, which my father was an Orthodox Catholic Russian, and she's brought me back into my religion again. That day transferred me. So if anything's happened, it's coming from our skies.
 
 [01:39:13] Art Bell:  
@@ -667,97 +667,97 @@ Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1
 [01:40:49] Art Bell:  
 Once again, here I am. Good morning, everybody. My guest is Robert Morning Sky, and we're very very proud to have him with us this morning. If you have questions for him, I would suggest you come now. Phone banks are all lit up as they have been since the beginning of the show, but we are going to begin concentrating more on the phones. So get your dialer ready, and we'll dig in. Coming up next. Back now to Robert Morning Sky, and if you're ready, a lot of people have questions. So let's see what we can do. Wildcard line, you're on the air. Hi.
 
-[01:41:25] Caller 4 (Robert):  
+[01:41:25] Caller 3 (Robert):  
 Good morning, Mr. Bell.
 
 [01:41:27] Art Bell:  
 Good morning, sir.
 
-[01:41:27] Caller 4 (Robert):  
+[01:41:27] Caller 3 (Robert):  
 Thank you, sir. Another fine program.
 
 [01:41:30] Art Bell:  
 I'm glad you're enjoying it. Where are you?
 
-[01:41:32] Caller 4 (Robert):  
+[01:41:32] Caller 3 (Robert):  
 I'm in the. This is Robert. I'm in the San Joaquin Valley, California.
 
 [01:41:35] Art Bell:  
 Okay.
 
-[01:41:36] Caller 4 (Robert):  
+[01:41:36] Caller 3 (Robert):  
 Before I mention the two things, that to Robert, you might want to know that at the top of the hour, KOMO News.
 
 [01:41:42] Art Bell:  
 Yes.
 
-[01:41:43] Caller 4 (Robert):  
+[01:41:43] Caller 3 (Robert):  
 The lady mentioned that our ex-president, Mr. George Bush, is going to be making a parachute jump in Arizona.
 
 [01:41:51] Art Bell:  
 That's
 
-[01:41:51] Caller 4 (Robert):  
+[01:41:51] Caller 3 (Robert):  
 Right. First time in his 73 years since he was in the
 
 [01:41:56] Art Bell:  
 Military. That's correct. Yes, I was aware of that.
 
-[01:41:57] Caller 4 (Robert):  
+[01:41:57] Caller 3 (Robert):  
 And she also added that maybe he would land on Art Bell, giving Mr. Bell another program. Anyway, they got to kill that. I'd like to hear
 
 [01:42:08] Art Bell:  
 That. Did she really say that?
 
-[01:42:12] Caller 4 (Robert):  
+[01:42:12] Caller 3 (Robert):  
 Yes, sir. She did at the top of the off.
 
 [01:42:17] Art Bell:  
 My God! All right.
 
-[01:42:20] Caller 4 (Robert):  
+[01:42:20] Caller 3 (Robert):  
 Mr. Morning Sky.
 
 [01:42:21] Robert Morning Sky:  
 Yes, sir.
 
-[01:42:22] Caller 4 (Robert):  
+[01:42:22] Caller 3 (Robert):  
 It's an extreme pleasure to talk to you, sir.
 
 [01:42:24] Robert Morning Sky:  
 It's a pleasure to speak to you, sir.
 
-[01:42:25] Caller 4 (Robert):  
+[01:42:25] Caller 3 (Robert):  
 I agree with you a hundred percent. I feel it inside of me, and what you said about respect of women-that's how I live, taking care of this beautiful planet. I'm with you a hundred percent on that. And the two quick things I'd like to mention to you, sir. Your name is quite apropos, Morning sky, because we look to the heavens in the morning to view Hale-Bopp in the morning sky.
 
 [01:42:51] Art Bell:  
 That's true.
 
-[01:42:52] Caller 4 (Robert):  
+[01:42:52] Caller 3 (Robert):  
 And Mr. Bell, we mentioned about the Steves of the world. I like you or Robert. Maybe I'm to join with you in helping to keep the Steves from taking over this world. To do the right thing.
 
 [01:43:04] Art Bell:  
 All right. Well, that's the joke. I I wish I had caught that thing on on KOMO. Yeah. First time caller line. You're on the air with Robert Morning Sky. Hello.
 
-[01:43:15] Caller 5 (Mal):  
+[01:43:15] Caller 4 (Mal):  
 Hi. I'm Mal from Missoula.
 
 [01:43:17] Art Bell:  
 Yes. Hi.
 
-[01:43:18] Caller 5 (Mal):  
+[01:43:18] Caller 4 (Mal):  
 And I've been enjoying this very much. All that you have said, Robert Morning Sky. My sister was adopted into the Hopi Indian tribe, and I attended a white buffalo calf ceremony five years ago as an initiation five day program. I mean five days in 1983. But I have a question also. I've been very interested in the crop circles, and the changes from simple to complex. And my question is: Has first of all, when was the second white buffalo calf born? How recent was that? I mean this year, or no?
 
 [01:43:52] Robert Morning Sky:  
 Actually, let me think. I hope I got the the year right, but I know that I have the date right. And for those who have heard what we've talked about in the past about the number 23, the white buffalo calf was born on September the 22nd. I believe it was 1994, just the year just prior to Hale-Bopp.
 
-[01:44:13] Caller 5 (Mal):  
+[01:44:13] Caller 4 (Mal):  
 I see.
 
 [01:44:13] Robert Morning Sky:  
 And then the second Buffalo Camp was born May, and I'm sorry, the actual in May of ' 95, just prior to the announcement of the Hale-Bopp comet. So September, I believe. Yes, I'm sure it was '
 
-[01:44:28] Caller 5 (Mal):  
+[01:44:28] Caller 4 (Mal):  
 95\. Because I want to relate it to crop circles, you see. Yes. And I thank you for giving that because I follow the crop circles. I lived in Europe until last summer, and the crop circles have expanded, and the signs have become more complex. My question is, have some of the more recent crop circle signs have any of them related, instead of mathematics, to any Hopi symbols?
 
 [01:44:52] Art Bell:  
@@ -829,13 +829,13 @@ Thank you for that.
 [01:50:56] Art Bell:  
 You bet. East of the Rockies, you're on the air with Robert Morning Sky. Hello.
 
-[01:51:00] Caller 6:  
+[01:51:00] Caller 5:  
 Yeah, I want to say hey to Robert. I was just wondering, you know, I mean, when we, you know, how you were talking about all the religions saying, you know, that we come from the stars.
 
 [01:51:10] Art Bell:  
 Yes.
 
-[01:51:10] Caller 6:  
+[01:51:10] Caller 5:  
 But like, I mean, you think about Buddhism and the thought of maybe possibility of reincarnation, you know, and the thought of us who continue here. You talk about like the comet that comes to expel the bad people, you know. What what will be the focus in life, you know, afterwards? I mean, now. Oh, afterwards.
 
 [01:51:28] Art Bell:  
@@ -862,7 +862,7 @@ Almost everybody says that.
 [01:53:27] Robert Morning Sky:  
 Yeah, well, and you know, it's funny. Let me very quickly. I I always hate to be put into the crowd, and where you're all, you know, everybody's saying the same thing. In my past, any time everybody says the same thing, the renegade in me goes like, " Okay, wait a minute, what's happening here? If everybody's saying the same thing, there must be wrong." But I find it fascinating for the first time in my life to be part of a group of people, for example, like Father Malachi, some Aborigines in Australia, some some scientists, some physicists, some Native Americans. Everybody from so many different walks of life are saying the same thing. We're looking at a change, folks, and that is astounding to me. That is the first time in my life I feel like, gee, I am extremely proud to be able to stand in front of a group in Switzerland where you have an astronomer, you have a computer specialist, you have somebody from Italy who is, you know, suffering from stigmata, or I should say blessed with. But we're saying the same thing, and it is the first time in my life I'm not offended by someone saying you're saying the same thing everybody else is. We are facing a change. What's going to happen to individuals? My guess, worst case scenario, my guess is that we're going to come back to this planet in another 500, a thousand, ten thousand years, and we're going to have to do it all over again. My worst fear is that if there was an end, I would have to come back here and do it again. It's kind of like that Groundhog Day. We have to do it over and over until you do it right.
 
-[01:55:00] Caller 6:  
+[01:55:00] Caller 5:  
 Right.
 
 [01:55:00] Robert Morning Sky:  
@@ -871,25 +871,25 @@ Frankly, I would just as soon right now go back to the old ways, go back to the 
 [01:55:31] Art Bell:  
 No, I know, but see, you're talking about graduation, and the way I see it right now, we're flunking. Oh, west of the Rockies, you're on the air with Robert Morning Sky. Hello.
 
-[01:55:40] Caller 7:  
+[01:55:40] Caller 6:  
 Yes, I had a question for him.
 
 [01:55:42] Art Bell:  
 Oh, good. Where are you?
 
-[01:55:44] Caller 7:  
+[01:55:44] Caller 6:  
 I'm in Washington State.
 
 [01:55:45] Art Bell:  
 All right.
 
-[01:55:46] Caller 7:  
+[01:55:46] Caller 6:  
 Now I've heard this guy named Monty Judah, and he's talking about how Hale-Bopp has an electric field going around it, and that it will actually, as it approaches the Earth last night, I guess it was, that it will affect our poles and make us have longer days, and you know.
 
 [01:56:07] Art Bell:  
 Well, I don't know who this person is you're talking about, but I haven't heard any of that.
 
-[01:56:11] Caller 7:  
+[01:56:11] Caller 6:  
 Oh no,
 
 [01:56:12] Robert Morning Sky:  
@@ -898,43 +898,43 @@ I agree. I've not heard the name, and I haven't heard the the prediction.
 [01:56:15] Art Bell:  
 All right, first time caller line. You're on the air with Robert Morning Sky. Hello.
 
-[01:56:20] Caller 8:  
+[01:56:20] Caller 7:  
 Hi.
 
 [01:56:21] Art Bell:  
 Hi.
 
-[01:56:21] Caller 8:  
+[01:56:21] Caller 7:  
 How are you?
 
 [01:56:22] Art Bell:  
 I'm all right. Where are
 
-[01:56:22] Caller 8:  
+[01:56:22] Caller 7:  
 My radio buttons?
 
 [01:56:24] Art Bell:  
 Yeah, that's good. Get that sucker off. Where are you?
 
-[01:56:26] Caller 8:  
+[01:56:26] Caller 7:  
 I'm in San Diego, California.
 
 [01:56:27] Art Bell:  
 All right, KFMB.
 
-[01:56:29] Caller 8:  
+[01:56:29] Caller 7:  
 Yes, thank you. I was just up at the High Desert this weekend, up by Joshua Tree.
 
 [01:56:34] Art Bell:  
 Yes.
 
-[01:56:35] Caller 8:  
+[01:56:35] Caller 7:  
 And I was, you know, I had heard something about the comet on your on our show before about, you know, the prophecy, but I've never heard it related like from the Hopi, the way Morning Sky has presented it. And it was really really weird because right after we we went up into this high little valley and there's this one gentleman that was 10 acres and it's just all natural and it's completely secluded and I felt like it was like a I got a really spiritual experience from it, but the main thing was, is this little raven, like you know, circled and and just I was kind of feeling just that great energy. And this little raven came on the rock right next to me, and he just like looked at me, and then he flew like right up. And I I had just observed the comet that you know all weekend long. I've seen it like three, four times, but I I swear he flew right up at the sky, and and then I kind of caught like a shadow of the comet again, and I got a sense of peace. And then I flashed on the Ixtlan the Carlos Castaneda about birds being being able to see like a bird would see without being learned without having everything that had been taught to you
 
 [01:57:36] Art Bell:  
 Seeing
 
-[01:57:36] Caller 8:  
+[01:57:36] Caller 7:  
 It from the eyes of outside, you know.
 
 [01:57:38] Art Bell:  
@@ -982,55 +982,55 @@ Good morning, sir.
 [02:01:59] Art Bell:  
 Hi. All right, here they come. First time caller line. You're on the air. Where are you calling from, please?
 
-[02:02:05] Caller 9 (Jonathan):  
+[02:02:05] Caller 8 (Jonathan):  
 Aloha. This is Jonathan on the Big Island.
 
 [02:02:08] Art Bell:  
 The Big Island of Hawaii.
 
-[02:02:10] Caller 9 (Jonathan):  
+[02:02:10] Caller 8 (Jonathan):  
 Yes, sir. Yeah. Well, I'm kind of like really in a little bit of shock here. This is my first time calling the Art Bell show.
 
 [02:02:17] Art Bell:  
 Whoa!
 
-[02:02:18] Caller 9 (Jonathan):  
+[02:02:18] Caller 8 (Jonathan):  
 I want to thank you both for being at the head of your field. Art, I want to thank you. This is like the most important radio show on the planet.
 
 [02:02:26] Art Bell:  
 Ah, thank you.
 
-[02:02:27] Caller 9 (Jonathan):  
+[02:02:27] Caller 8 (Jonathan):  
 I agree, sir. Robert, you might remember me.
 
 [02:02:30] Robert Morning Sky:  
 Oh yes, I think I do remember you, there, little brother.
 
-[02:02:35] Caller 9 (Jonathan):  
+[02:02:35] Caller 8 (Jonathan):  
 Well, we spent a lot of time in in the UFO conference in Las Vegas together, and I made friends with Robert, and I really respect what he's doing, and for the people out there in radio land, open ears. What you hear now is special, and Robert Morning Sky is a very special brother.
 
 [02:02:52] Robert Morning Sky:  
 And I thank you very much for that, John. And I will say that I have not made arrangements to make any appearances, save one with Brother John in Hawaii next. I think it's in November, sir. Yeah, thank you for the opportunity.
 
-[02:03:05] Caller 9 (Jonathan):  
+[02:03:05] Caller 8 (Jonathan):  
 November fourteenth, fifteenth, and sixteenth.
 
 [02:03:07] Robert Morning Sky:  
 Yes, sir. Thank you.
 
-[02:03:09] Caller 9 (Jonathan):  
+[02:03:09] Caller 8 (Jonathan):  
 We're going to have the second Pacific UFO conference on the Big Island. Well, there are harder first one.
 
 [02:03:15] Art Bell:  
 There are harder places to go than Hawaii.
 
-[02:03:19] Caller 9 (Jonathan):  
+[02:03:19] Caller 8 (Jonathan):  
 Yeah, well, we're real, real blessed here in paradise. I think that we have a lot to offer as far as setting an example for the rest of the world. So we're all trying our best.
 
 [02:03:28] Art Bell:  
 All right, any specific question?
 
-[02:03:31] Caller 9 (Jonathan):  
+[02:03:31] Caller 8 (Jonathan):  
 Yes, Robert. When I met with you at the conference, we discussed certain things about alien visitations and alien civilizations, which have contact with our world, whether or not the normal human beings realize it.
 
 [02:03:48] Robert Morning Sky:  
@@ -1054,31 +1054,31 @@ I, my people, I am a result of a group of people who blindly accepted the benevo
 [02:06:40] Art Bell:  
 Well, remember the white guys who showed up on the East Coast. There you go, and their unidentified floating objects. card line, you're on the air with Robert Morning Sky. Hello.
 
-[02:06:49] Caller 10:  
+[02:06:49] Caller 9:  
 Hello there, Mr. Morning Sky, and much admiration for you and Mr. Bell. Thank you, sir. Last week on Art Bell show, he was interviewing Richard Hoagland, and Ed Dames sent in a fax, and I believe he said that he thought that this comet would split in two.
 
 [02:07:10] Art Bell:  
 Yes.
 
-[02:07:11] Caller 10:  
+[02:07:11] Caller 9:  
 And could that be, or would that be any indication in your prophecies as the twins?
 
 [02:07:21] Art Bell:  
 You know, even even with Ed Dames and his remote viewing and commenting about Hale-Bopp splitting in two, you've got to sit back and wince a couple of times when you hear about the two tails. Now I don't. I don't know that that means that it is split at all. In fact, we don't even fully understand the nature of comets. It may be several orbiting objects. It may be one object. It may be many things. But one thing's for sure, you can look up yourself and discern it. It's got two distinct tails: one white, one blue. East of the Rockies, you're on the air with Robert Morning Sky. Hello.
 
-[02:07:57] Caller 11:  
+[02:07:57] Caller 10:  
 Hello. Where are you? I am in Minnesota.
 
 [02:08:00] Art Bell:  
 Okay.
 
-[02:08:01] Caller 11:  
+[02:08:01] Caller 10:  
 First, I'd like to say great show as always.
 
 [02:08:04] Art Bell:  
 Thank you.
 
-[02:08:04] Caller 11:  
+[02:08:04] Caller 10:  
 And I'd like to ask Mr. Morning Sky, if the purifier fulfills his task, with speaking about the Mother Earth as we have been, I was wondering if there would be any geological changes. Are we talking about Earth changes? Yep. Yes. My sense of it is that that's just a natural process of Mother Earth that it's going to
 
 [02:08:29] Robert Morning Sky:  
@@ -1087,19 +1087,19 @@ Happen anyway. However, I do believe that we're causing a lot of the problems th
 [02:10:20] Art Bell:  
 Does that help?
 
-[02:10:21] Caller 11:  
+[02:10:21] Caller 10:  
 Yes, it does.
 
 [02:10:22] Art Bell:  
 All right, very good. Thank you. And west of the Rockies, you're on the air with Robert Morning Sky. Good morning.
 
-[02:10:29] Caller 12 (Bill):  
+[02:10:29] Caller 11 (Bill):  
 Good morning. My name is Bill, and I'm calling from Crete, Colorado.
 
 [02:10:33] Art Bell:  
 Hi, Bill.
 
-[02:10:34] Caller 12 (Bill):  
+[02:10:34] Caller 11 (Bill):  
 Wanted to make a comment, quick comment, and ask a question for Robert. I lived in Arizona for a while, and was spending time on the Salt River by the White River, by the White Mountain Reservation, and saw a UFO come down and land on the reservation. And I thought somebody was coming and visiting with a medicine person, maybe passing on some information or something. The question that I had to ask is: Robert, familiar with Mary Summerine's writings, the Phoenix Rising, that prophecy?
 
 [02:11:11] Robert Morning Sky:  
@@ -1117,13 +1117,13 @@ Well, I think flares are the rough. You know, when you're down in Florida, it's 
 [02:14:03] Robert Morning Sky:  
 I guess so. Would you believe we actually had a media person suggest that there was some sort of the equivalent of a desert swamp gas that might be causing
 
-[02:14:14] Caller 12 (Bill):  
+[02:14:14] Caller 11 (Bill):  
 This? I
 
 [02:14:15] Robert Morning Sky:  
 Believe this. They actually went on the air and said this.
 
-[02:14:18] Caller 12 (Bill):  
+[02:14:18] Caller 11 (Bill):  
 However, well, they can't resist.
 
 [02:14:19] Robert Morning Sky:  
@@ -1132,7 +1132,7 @@ One one of the prophecies, and we touched on it last time I was on your program.
 [02:14:56] Art Bell:  
 All right, first time caller line. You're on the air with Robert Morning Sky. Good morning.
 
-[02:15:01] Caller 13 (Danny):  
+[02:15:01] Caller 12 (Danny):  
 Good morning. My name is Danny. I'm calling from Jacksonville, Florida. Yes, sir. My my question is about the crop circles. Now I may be wrong, but I mean, I it's obvious that they're made by someone or something intelligent trying to communicate. If if I was trying to communicate with another planet, I would I would try to give them something basic to start with interpreting, and then maybe first the warning, and then after that the message about what to do. Do you think that that possibly could be why the first crop circles were so basic, and then now they've become more detailed?
 
 [02:15:39] Art Bell:  
@@ -1150,34 +1150,34 @@ Yes, I think you've explained the and answered your own question. Absolutely, th
 [02:16:02] Art Bell:  
 All right, wildcard line. You're on the air with Robert Morning Sky. Hello.
 
-[02:16:07] Caller 14:  
+[02:16:07] Caller 13:  
 Hi, Art. How are you doing tonight?
 
 [02:16:08] Art Bell:  
 Just fine. Where are you?
 
-[02:16:10] Caller 14:  
+[02:16:10] Caller 13:  
 I'm in Eagle Point, Oregon. Okay.
 
-[02:16:12] Caller 14:  
+[02:16:12] Caller 13:  
 I kind of went shopping around flea markets last Sunday, and I found two things that were of interest. One was a poster of the Pointer Sisters, an original playbill. Thought you might be interested in that.
 
 [02:16:27] Art Bell:  
 You know, I would.
 
-[02:16:28] Caller 14:  
+[02:16:28] Caller 13:  
 Yeah. Well, I got it for you if you want it.
 
 [02:16:31] Art Bell:  
 All right.
 
-[02:16:32] Caller 14:  
+[02:16:32] Caller 13:  
 The other thing is, I found a book, and it was titled " Miracle of the Ages," and it was written by a guy named Worth Smith in 1931. And on page 150, it mentions the quickening, a tremendous quickening that people will go through. And the book is all about the ancient pyramids. And page 145 refers to a star called the Evil One that appeared in BC 2144, and it says that the second time it appears, it'll be seven times lower in the horizon than before, and will signal the complete dethronement of Satan. Now, if you add 2144 to 1977, that comes up to 4141, which is about the approximate orbit of Hale-Bopp. And then it also says that on September 17th of 20 there of 2001, Christ's millennial rule will begin. And so I thought that was rather an interesting book, and I was wondering if you'd be interested in having a copy of that.
 
 [02:17:47] Art Bell:  
 You know, I would. Again, comes the answer. Any questions for Robert?
 
-[02:17:52] Caller 14:  
+[02:17:52] Caller 13:  
 Well, I was just wondering, in regards to the pyramids, it seems to me like most religion really begins and ends with the pyramids, and I was wondering if he has any comments about that.
 
 [02:18:06] Unknown Speaker 6:  
@@ -1210,25 +1210,25 @@ Yes, sir. Good morning.
 [02:20:59] Art Bell:  
 Ah, good morning. All right, lads, people, first-time caller line. You're on the air with Robert Morning Sky. Hi.
 
-[02:21:06] Caller 15:  
+[02:21:06] Caller 14:  
 Good morning. I'm from South Dakota, and I'm Native American too.
 
 [02:21:09] Art Bell:  
 All right.
 
-[02:21:10] Caller 15:  
+[02:21:10] Caller 14:  
 What I have, many years ago, my grandmother told me a story about the white buffalo.
 
 [02:21:17] Art Bell:  
 Sir, I can barely hear you.
 
-[02:21:18] Caller 15:  
+[02:21:18] Caller 14:  
 The white buffalo.
 
 [02:21:19] Art Bell:  
 The white buffalo. Yes.
 
-[02:21:20] Caller 15:  
+[02:21:20] Caller 14:  
 Yeah. Are you aware of that story?
 
 [02:21:22] Art Bell:  
@@ -1240,19 +1240,19 @@ Well, actually, it seems to have appeared in other cultures and other eras. I kn
 [02:22:44] Art Bell:  
 And here I thought those girls were just selling bubble gum. Wildcard line, you're on the air with Robert Morning Sky. Hi. Hello.
 
-[02:22:53] Caller 16:  
+[02:22:53] Caller 15:  
 Hello. Oh hi, great.
 
 [02:22:54] Art Bell:  
 It's you. Yes, where are you?
 
-[02:22:56] Caller 16:  
+[02:22:56] Caller 15:  
 I'm in San Diego.
 
 [02:22:57] Art Bell:  
 All right.
 
-[02:22:57] Caller 16:  
+[02:22:57] Caller 15:  
 Anyway, I was just curious. This is like probably the most sensible culmination of all the different types of philosophies in a rational way of you know how people are supposed to act and what we're all here for. I think it's great. Anyway, I was curious how the the way the Hopi civilization or society was is you know directed, or is there like, is it a high? How could it be translated into, or how can we change ours simply, like from a grassroots level, to kind of slowly incorporate those ways of living? You know what I mean?
 
 [02:23:27] Art Bell:  
@@ -1264,7 +1264,7 @@ Right. You know that's a difficult question because obviously I grew up in the c
 [02:24:53] Art Bell:  
 That's
 
-[02:24:53] Caller 16:  
+[02:24:53] Caller 15:  
 Right.
 
 [02:24:54] Robert Morning Sky:  
@@ -1275,67 +1275,67 @@ Love is something you know when you feel it.
 
 It's as simple as that. Yeah. East of the Rockies. You're on the air with Robert Morning Sky. Where are you, please?
 
-[02:25:26] Caller 17 (Chris):  
+[02:25:26] Caller 16 (Chris):  
 Hello.
 
 [02:25:27] Art Bell:  
 Hello.
 
-[02:25:27] Caller 17 (Chris):  
+[02:25:27] Caller 16 (Chris):  
 Is this the R Bell Show?
 
 [02:25:28] Art Bell:  
 Yes, it is.
 
-[02:25:29] Caller 17 (Chris):  
+[02:25:29] Caller 16 (Chris):  
 This is Chris from Chicago, Illinois.
 
 [02:25:32] Art Bell:  
 Hi, Chris.
 
-[02:25:33] Caller 17 (Chris):  
+[02:25:33] Caller 16 (Chris):  
 And I'm also of Native American extraction myself. And one of the things getting to the crop circle phenomenon, I've been studying them for some time, you know, trying to make some sense out of them. And some of them appear to be some kind of machines, like magnetrons, for an example. And others appear to be very similar to some of the sigils used in ancient books on black magic. One that comes to mind specifically is the spirit furnace. And well, from one thing was that I have a a new kind of magnet, one that I've been told is physically impossible, but I designed it myself. And when I was drawing the the diagram for it, one day I happened it was to look through a magazine and found one of these crop circles that was identical to the was to the thing that I have. This is an electromagnet that has two like poles. I know all the experts say it's impossible, but I have four of these things right in my place.
 
 [02:26:42] Art Bell:  
 Well,
 
-[02:26:42] Caller 17 (Chris):  
+[02:26:42] Caller 16 (Chris):  
 Because I built it myself.
 
 [02:26:44] Art Bell:  
 Send one along. We'll take a look. Okay. All right. We look forward to it. West of the Rockies, you're on the air with Robert Morning Sky. Good morning.
 
-[02:26:53] Caller 18:  
+[02:26:53] Caller 17:  
 Hello, Ike. Hi. I'm calling from Fairbanks, Alaska.
 
 [02:26:57] Art Bell:  
 Wow, way up there.
 
-[02:26:58] Caller 18:  
+[02:26:58] Caller 17:  
 Oh, and it's beautiful and Hale-Bopp. Believe it or not, is almost two inches long in the sky.
 
 [02:27:04] Art Bell:  
 Oh, you know, I've heard I've heard that way up north there in Fairbanks that it it flies across just about the center of the sky. Yes,
 
-[02:27:14] Caller 18:  
+[02:27:14] Caller 17:  
 It does.
 
 [02:27:15] Art Bell:  
 Oh, that must be something.
 
-[02:27:16] Caller 18:  
+[02:27:16] Caller 17:  
 And I'm in Fairbanks, and even with the lights, you can see it. It's as clear as day. I'd like to ask Morning Sky if a two a two part question.
 
 [02:27:30] Art Bell:  
 Sure.
 
-[02:27:31] Caller 18:  
+[02:27:31] Caller 17:  
 Morning Sky, I've been to the Hopi Reservation to Old Oraibi many many times, and I have a couple friends there. And I would being up here in Alaska, retired now. I'd like to ask you. Could you please explain the first part? What the white angel is that the people on the in Old Oraibi refer to as the white angels? And the second part is. Hold
 
 [02:28:05] Art Bell:  
 On, one part at a time.
 
-[02:28:07] Caller 18:  
+[02:28:07] Caller 17:  
 Okay.
 
 [02:28:08] Art Bell:  
@@ -1344,7 +1344,7 @@ Ah, the white angel. Yes.
 [02:28:10] Robert Morning Sky:  
 Okay. That. Again, with respect for the tradition and the people that are there, I don't speak for them, and I would not pretend to do that. So, I am not trying to duck the question. It would be appropriate to ask someone who could speak on their behalf. Old Oraibi is the oldest village in the entire United States, there was trading and existence going on in Old Oraibi when the Spanish were landing on the eastern seaboard, and out of respect for them and their tradition, and again my refusal to speak for the Hopi, I apologize. I'm not able to answer that question.
 
-[02:28:46] Caller 18:  
+[02:28:46] Caller 17:  
 So, are you saying that none of your prophecies? Because I'm sorry, but we do not get Art Bell until midnight. So you've already been on for two hours. We'll hear it after three o'clock, though. The first two hours, are the white angels at all referred to in any of your prophecies?
 
 [02:29:07] Robert Morning Sky:  
@@ -1356,13 +1356,13 @@ Huh.
 [02:29:13] Robert Morning Sky:  
 But again, My feeling for the and I know what you're talking about. It is not appropriate, out of respect for their position, for me to talk about it.
 
-[02:29:23] Caller 18:  
+[02:29:23] Caller 17:  
 Art, he's 100% right. By the way, old Arabia, old Arabia, the Smithsonian Institute has proven beyond a shadow of doubt has been in constant, in the same spot existence for the last five thousand years.
 
 [02:29:37] Art Bell:  
 All right, you've got another
 
-[02:29:38] Caller 18:  
+[02:29:38] Caller 17:  
 Question. Yes, the second part of the question is, could you please tell me what your prophecies are for here in Alaska? And one last thing, please, Art, would you ask your wife to give an old to to have an old Baba wish give you a great big hug? You're as sweet as pie.
 
 [02:29:59] Art Bell:  
@@ -1374,19 +1374,19 @@ No, generally they're not. They generally are a pan-global phenomena. The closes
 [02:30:47] Art Bell:  
 All right, let me just take one quick break to say this before we continue. Back now to the lines, first time caller line. You're on the air with Robert Morning Sky. Hi, how
 
-[02:32:02] Caller 19:  
+[02:32:02] Caller 18:  
 You doing, Art?
 
 [02:32:03] Art Bell:  
 Okay, where are you?
 
-[02:32:03] Caller 19:  
+[02:32:03] Caller 18:  
 Right down in Phoenix.
 
 [02:32:05] Art Bell:  
 Yes, sir.
 
-[02:32:05] Caller 19:  
+[02:32:05] Caller 18:  
 Okay, I I saw something a year ago in the Arizona newspaper, the Arizona Republic, in the state section, it was a from taken from South Mountain. It was a flash of lightning, and it was the caption overhead was the beginning of the monsoon storms. And in that flash of lightning, at the very top of it, you could see the face of a person in that picture. And I'm wondering if David Morning Sky, because he's he's here in Arizona, if he happened to catch that same picture.
 
 [02:32:41] Art Bell:  
@@ -1395,7 +1395,7 @@ Okay.
 [02:32:41] Robert Morning Sky:  
 No, but you know what's interesting is that number one, I have a little girl. She's four years old. Her name is Stormlight. She is named after a figure in the old Anasazi legends about a woman who walks and is only visible in the storm. She effectively is lightning. She is passion. I do have a photograph mounted prominently on my wall of one of the monsoon storms here in Arizona, where I you can see this woman walking in the clouds. So I I don't know if it's unique to the area, but the legends about Stormlight, the woman who walks in in the storms, is well known. And I do have a photograph, though likely not the same one you have.
 
-[02:33:26] Caller 19:  
+[02:33:26] Caller 18:  
 Right, right. I also have at my wedding a photograph that was taken of my wife and a couple of our friends, and standing directly next to my wife is a anomaly of faces. It is in the foreground. There's a good reference that that it's not a light, it's not overexposure or something of light, because you can see the video the videographer videotaping the wedding cake behind it, so you can actually see through this thing. But it is a makeup of many faces. It's red, orange, and white in the center. It's reddest on the outside, orange as you get toward the middle, and it's a number of faces. I wonder if you've ever seen anything like that.
 
 [02:34:08] Robert Morning Sky:  
@@ -1446,139 +1446,139 @@ Call Art Bell toll free. West of the Rockies at 1-800-618-8255. 1-800-618-8255. 
 [02:39:49] Art Bell:  
 You bet it is. Open lines coming up. Anything you want to talk about? Fair game. Good to be here. West of the Rockies, you're on the air. Hi.
 
-[02:40:00] Caller 20:  
+[02:40:00] Caller 19:  
 Yes, is this Art Bell?
 
 [02:40:02] Art Bell:  
 I know it's Howard Stern.
 
-[02:40:05] Caller 20:  
+[02:40:05] Caller 19:  
 What?
 
 [02:40:05] Art Bell:  
 This is Howard Stern.
 
-[02:40:07] Caller 20:  
+[02:40:07] Caller 19:  
 Howard Stern.
 
 [02:40:08] Art Bell:  
 Yes. Oh, there's there's a girl over here taking her clothes off right now.
 
-[02:40:12] Caller 20:  
+[02:40:12] Caller 19:  
 Yeah.
 
 [02:40:13] Art Bell:  
 Do you have a question for her? No. Yes, it's Art Bell. What can I do for you?
 
-[02:40:18] Caller 20:  
+[02:40:18] Caller 19:  
 I want to ask you about that radio you've been advertising, the one with the that's supposed to be better than the Sony.
 
 [02:40:24] Art Bell:  
 Ah, yes, it's the ATS-909.
 
-[02:40:27] Caller 20:  
+[02:40:27] Caller 19:  
 Yeah. Have you seen? Have you used one? seen one?
 
 [02:40:30] Art Bell:  
 I wouldn't say it otherwise, of course.
 
-[02:40:32] Caller 20:  
+[02:40:32] Caller 19:  
 I mean, is it that much better? Yes,
 
 [02:40:34] Art Bell:  
 It is. I'll tell you what the difference is. Do you have a Sony?
 
-[02:40:38] Caller 20:  
+[02:40:38] Caller 19:  
 Yes.
 
 [02:40:39] Art Bell:  
 You got a twenty ten?
 
-[02:40:40] Caller 20:  
+[02:40:40] Caller 19:  
 Yes.
 
 [02:40:40] Art Bell:  
 Okay, I've got one here, and it's a damn good radio. Okay. The only problem with it is, and I'm sure you've noticed this.
 
-[02:40:48] Caller 20:  
+[02:40:48] Caller 19:  
 Overload?
 
 [02:40:49] Art Bell:  
 Yeah.
 
-[02:40:50] Caller 20:  
+[02:40:50] Caller 19:  
 Mhm.
 
 [02:40:51] Art Bell:  
 Yeah. But not on short wave. I don't
 
-[02:40:52] Caller 20:  
+[02:40:52] Caller 19:  
 Get overload.
 
 [02:40:53] Art Bell:  
 Well, yes, you do. I do as well on short wave. Uh huh. And you'll notice when there is a strong station nearby and you've got a lot of antenna on the Sony, it'll it'll bleed. Okay. Is the word that doesn't happen with the nine oh nine? And what they've got is sharper filtering inside to prevent that.
 
-[02:41:14] Caller 20:  
+[02:41:14] Caller 19:  
 Does that also that also the one that has that button where you can log in all the stations?
 
 [02:41:19] Art Bell:  
 Correct. Yeah, it's look the the 2010 is a grand radio, but you know it's now older technology.
 
-[02:41:26] Caller 20:  
+[02:41:26] Caller 19:  
 Uh huh.
 
 [02:41:26] Art Bell:  
 And the 909 has everything it has plus everything you would want in a newer version of the 2010. Well,
 
-[02:41:34] Caller 20:  
+[02:41:34] Caller 19:  
 Does the FM play stereo?
 
 [02:41:36] Art Bell:  
 Of course. And it's got RDS, you know, so the.
 
-[02:41:40] Caller 20:  
+[02:41:40] Caller 19:  
 Well, see, I'm blind, so I couldn't use that. That's a
 
 [02:41:42] Art Bell:  
 Digital. You wouldn't care about that, right? But
 
-[02:41:43] Caller 20:  
+[02:41:43] Caller 19:  
 Anyway, how does the FM overload?
 
 [02:41:46] Art Bell:  
 No.
 
-[02:41:47] Caller 20:  
+[02:41:47] Caller 19:  
 I mean, it picks.
 
 [02:41:48] Art Bell:  
 No, that's what I'm trying to tell you. It picks up
 
-[02:41:50] Caller 20:  
+[02:41:50] Caller 19:  
 Real good, like faraway stuff.
 
 [02:41:51] Art Bell:  
 Yes.
 
-[02:41:52] Caller 20:  
+[02:41:52] Caller 19:  
 Oh well, great. That that sounds great.
 
 [02:41:55] Art Bell:  
 All right, sir. Glad I was able to answer. You know, look, I don't open my mouth about something unless I've tried it, I just don't do it. You know, I don't accept advertising without trying the product, unless it is a product that I don't have a need for, and then I advertise it usually only with a guarantee. In other words, if it doesn't do what it claims it does, you get your money back. I can't use everything, but when you hear me say, I endorse this, I'm telling you I've tried it. Then I'm telling you the truth. I don't BS about that kind of thing. First time caller line, you're on the air. Hi. Hello.
 
-[02:42:38] Caller 21:  
+[02:42:38] Caller 20:  
 Howard.
 
 [02:42:38] Art Bell:  
 Yes. Hello. I'm going to have to hang up if you don't speak. goodbye, Wildcard Line. You're on the air. Good morning.
 
-[02:42:50] Caller 22 (Machine Gun John):  
+[02:42:50] Caller 21 (Machine Gun John):  
 Yeah, this is Machine Gun John from Bonneville, Washington.
 
 [02:42:53] Art Bell:  
 Machine Gun John.
 
-[02:42:55] Caller 22 (Machine Gun John):  
+[02:42:55] Caller 21 (Machine Gun John):  
 Well, you labeled me as such last night because I tried to tell you about a three-hour vision that I had concerning UFOs, and I just wanted to let you know that if you're a fair man.
 
 [02:43:07] Art Bell:  
@@ -1587,295 +1587,295 @@ I thought you were a postal worker for a minute.
 [02:43:09] Unknown Speaker 8:  
 No,
 
-[02:43:10] Caller 22 (Machine Gun John):  
+[02:43:10] Caller 21 (Machine Gun John):  
 But if you're a fair man, like you say you are, I
 
 [02:43:14] Art Bell:  
 Never said I was fair.
 
-[02:43:15] Caller 22 (Machine Gun John):  
+[02:43:15] Caller 21 (Machine Gun John):  
 Well, when a person has a biblical vision, maybe it's worthy to take note of it because you know you're letting people that do tend to go New Age, you're letting Indians or whatever have their say. Did
 
 [02:43:31] Art Bell:  
 You listen Sunday? I had a minister on a Pentecostal min. Yeah,
 
-[02:43:35] Caller 22 (Machine Gun John):  
+[02:43:35] Caller 21 (Machine Gun John):  
 I did, but I don't agree with. I
 
 [02:43:37] Art Bell:  
 See. So in other words, it's only fair if we have your version of religion. No,
 
-[02:43:41] Caller 22 (Machine Gun John):  
+[02:43:41] Caller 21 (Machine Gun John):  
 No, no, no. That's not. That's not fair at all. But I would just say that, just like the man that you just had on,
 
 [02:43:49] Art Bell:  
 He
 
-[02:43:49] Caller 22 (Machine Gun John):  
+[02:43:49] Caller 21 (Machine Gun John):  
 Even said that there are beings that have come down to this planet or coming that are not necessarily what they appear to be. And in this vision that I had, I was shown exactly that, and I was shown that we're that there's a great deception that is going on on this planet. But there are also, if you want to call them good aliens, which I believe that they are angelic, there is that also going on.
 
 [02:44:16] Art Bell:  
 Well, sir, there's. Look, you're welcome to believe whatever you want to believe,
 
-[02:44:20] Caller 22 (Machine Gun John):  
+[02:44:20] Caller 21 (Machine Gun John):  
 And I have no
 
 [02:44:21] Art Bell:  
 Corner on
 
-[02:44:21] Caller 22 (Machine Gun John):  
+[02:44:21] Caller 21 (Machine Gun John):  
 The
 
 [02:44:22] Art Bell:  
 Absolute truth about it. So, if you want to believe that all of it is religion, one way or the other, you know, UFOs, good or bad, angels or whatever you want to believe, I have no problem with that.
 
-[02:44:32] Caller 22 (Machine Gun John):  
+[02:44:32] Caller 21 (Machine Gun John):  
 Well, I'd like to also say that in the Bible, God says that He left an ensign in Gaza for the nations to see, and I would suggest that this ensign would be the pyramids. I mean, it says in Gaza, and I would also like to say that as far as prophecy goes, that thousands of years ago there were prophets in the Bible as well as Christ that predicted the very things that are being talked about by people today. But I would also like to say that according to those prophecies, that the enemy of our own well-being would also prophesy to us in accordance with those things, and then he would also slip in some things there that would not really be entirely correct. And as far as the vision that I had goes, I mean, I saw horrendous things happening on this planet, also.
 
 [02:45:23] Art Bell:  
 Well, look, I only referred to you as Machine Gun John, wasn't? Because, because certainly you would view, in all likelihood, little green guys going back to the conversation yesterday as probably devils or demonic spirits.
 
-[02:45:42] Caller 22 (Machine Gun John):  
+[02:45:42] Caller 21 (Machine Gun John):  
 Well, sir, if a man, if God says to a man in his spirit, in his psyche, whatever you want to call it, that I put you on a tower to be watchful of an enemy that may be approaching,
 
 [02:45:54] Art Bell:  
 See,
 
-[02:45:54] Caller 22 (Machine Gun John):  
+[02:45:54] Caller 21 (Machine Gun John):  
 Then should the alarm be sounded or not?
 
 [02:45:58] Art Bell:  
 Okay, look, I appreciate your call. I don't argue with what you believe, but it's obvious that if the little green guys came down and began to come down the the ramp, you definitely go postal on them, and you know it. So, you know, I wasn't putting you down. I was just observing. East of the Rockies, you're on the air.
 
-[02:46:16] Caller 23:  
+[02:46:16] Caller 22:  
 Yes. Is this Mister Bell?
 
 [02:46:19] Art Bell:  
 No, it's Howard Stern.
 
-[02:46:21] Caller 23:  
+[02:46:21] Caller 22:  
 Ah, no, your art.
 
 [02:46:24] Art Bell:  
 Thank you.
 
-[02:46:25] Caller 23:  
+[02:46:25] Caller 22:  
 Yes, I wanted to ask you, if regarding these prophecies and things, There was something that kind of struck me a few nights ago. They were talking about the planet Jupiter, and they one of the moons was called Europa.
 
 [02:46:40] Art Bell:  
 Europa, that's correct.
 
-[02:46:41] Caller 23:  
+[02:46:41] Caller 22:  
 And they think that there may be some life, perhaps.
 
 [02:46:45] Art Bell:  
 Indeed, we've just had a spacecraft go by Europa, as well as the other moons, and the photographs have not repeat have not been released for for whatever reason.
 
-[02:46:59] Caller 23:  
+[02:46:59] Caller 22:  
 Well, when you were talking about the time, something just struck me. I remember, isn't it, Arthur C. Clarke? Did he not have one of his movies, two thousand and ten, in which this the planet which they were to leave alone was Europa? That's correct. Have access to all. That's all right. You may
 
 [02:47:17] Art Bell:  
 Go anywhere else, but do not touch Europa.
 
-[02:47:20] Caller 23:  
+[02:47:20] Caller 22:  
 Isn't that beautiful? Isn't that amazing?
 
 [02:47:23] Art Bell:  
 Well, I don't know if it is or not. We'll find out. I suppose we'll land something on on Europa and we'll get vaporized. Something about Arthur. I, you know, there is somebody I'd like to interview from Sri Lanka, and I would too, all the way from Sri Lanka. I'd spend lots of network money interviewing Arthur C. Clarke. I'd love to. Maybe I will. First time caller line, you're on the air. Hi.
 
-[02:47:48] Caller 24:  
+[02:47:48] Caller 23:  
 Hi, Art.
 
 [02:47:49] Art Bell:  
 Hi.
 
-[02:47:50] Caller 24:  
+[02:47:50] Caller 23:  
 I had a couple questions. First of all, I'm in Sacramento, California. I was wondering why I can't see the comet.
 
 [02:47:58] Art Bell:  
 Probably because of the city lights, when have you been looking?
 
-[02:48:03] Caller 24:  
+[02:48:03] Caller 23:  
 Oh, right about now, which is about two or actually it's about three a.m. now, and I look about five o'clock and I don't see it.
 
 [02:48:12] Art Bell:  
 Ah, well, I can only suggest too much light in the city. Can you can you can you get in a car and drive east till you get out of the city lights?
 
-[02:48:23] Caller 24:  
+[02:48:23] Caller 23:  
 East.
 
 [02:48:23] Art Bell:  
 Yep. Well, if you drive west, you're going to mostly be in the ocean pretty soon. So I would drive east, right? How
 
-[02:48:28] Caller 24:  
+[02:48:28] Caller 23:  
 Far east?
 
 [02:48:30] Art Bell:  
 Well, until the city lights fade away.
 
-[02:48:32] Caller 24:  
+[02:48:32] Caller 23:  
 Oh, hadn't thought of that.
 
 [02:48:34] Art Bell:  
 It's a good idea.
 
-[02:48:36] Caller 24:  
+[02:48:36] Caller 23:  
 Yeah. My second question was how would I go about getting your show by satellite?
 
 [02:48:42] Art Bell:  
 Ah, do you have a C-band satellite.
 
-[02:48:46] Caller 24:  
+[02:48:46] Caller 23:  
 No.
 
 [02:48:47] Art Bell:  
 Well then, the question is meaningless.
 
-[02:48:51] Caller 24:  
+[02:48:51] Caller 23:  
 Well, I could get one now.
 
 [02:48:52] Art Bell:  
 Okay, we're on satellite F one, transponder five.
 
-[02:48:58] Caller 24:  
+[02:48:58] Caller 23:  
 Yeah.
 
 [02:48:58] Art Bell:  
 A five point eight wideband audio.
 
-[02:49:02] Caller 24:  
+[02:49:02] Caller 23:  
 Okay.
 
 [02:49:03] Art Bell:  
 All right.
 
-[02:49:03] Caller 24:  
+[02:49:03] Caller 23:  
 All right. Thanks.
 
 [02:49:04] Art Bell:  
 Take care. East of the Rockies, you're on the air. Good morning.
 
-[02:49:08] Caller 25 (Steve):  
+[02:49:08] Caller 24 (Steve):  
 Hi, Art Bell. How's it going?
 
 [02:49:09] Art Bell:  
 It's going.
 
-[02:49:11] Caller 25 (Steve):  
+[02:49:11] Caller 24 (Steve):  
 This is Steve in Duluth.
 
 [02:49:12] Art Bell:  
 Hi, Steve.
 
-[02:49:13] Caller 25 (Steve):  
+[02:49:13] Caller 24 (Steve):  
 I was wondering if you had gotten my fax. I did it about an
 
 [02:49:16] Art Bell:  
 Hour ago. What was it about?
 
-[02:49:20] Caller 25 (Steve):  
+[02:49:20] Caller 24 (Steve):  
 It was. I was asking if if you're familiar with Stephen King's book The Stand.
 
 [02:49:27] Art Bell:  
 Oh, of course.
 
-[02:49:28] Caller 25 (Steve):  
+[02:49:28] Caller 24 (Steve):  
 I
 
 [02:49:28] Art Bell:  
 Read The Stand several times.
 
-[02:49:31] Caller 25 (Steve):  
+[02:49:31] Caller 24 (Steve):  
 Okay. I
 
 [02:49:32] Art Bell:  
 Love that book.
 
-[02:49:33] Caller 25 (Steve):  
+[02:49:33] Caller 24 (Steve):  
 I was wondering about the, like the comparisons between Randall Flagg, you know, the bad guy. Yeah. And
 
 [02:49:40] Art Bell:  
 Walking dude.
 
-[02:49:41] Caller 25 (Steve):  
+[02:49:41] Caller 24 (Steve):  
 Yeah, and the guy that was going to be coming out of the west.
 
 [02:49:46] Art Bell:  
 Black hair.
 
-[02:49:46] Caller 25 (Steve):  
+[02:49:46] Caller 24 (Steve):  
 Yes.
 
 [02:49:47] Art Bell:  
 Well, I can only assume you asked that question because you heard me come back at Morning Sky with the walking dude answer.
 
-[02:49:55] Caller 25 (Steve):  
+[02:49:55] Caller 24 (Steve):  
 I think so. Yes.
 
 [02:49:57] Art Bell:  
 So sure. The Antichrist? Maybe. Sure. I yeah. I mean, what he look what Morning Sky described sounded to me kind of like the walking dude. So, I was being a little flippant, but not really. It fits. And
 
-[02:50:19] Caller 25 (Steve):  
+[02:50:19] Caller 24 (Steve):  
 I was also asking if, if the man from the west would come off like like a prop that maybe like in the The Omen movies, you know, like Damien.
 
 [02:50:28] Art Bell:  
 Yes.
 
-[02:50:29] Caller 25 (Steve):  
+[02:50:29] Caller 24 (Steve):  
 That. Kind of sounded like it would fit. Sort of. I
 
 [02:50:34] Art Bell:  
 Can't disagree.
 
-[02:50:37] Caller 25 (Steve):  
+[02:50:37] Caller 24 (Steve):  
 Pretty
 
 [02:50:37] Art Bell:  
 Strange stuff, huh?
 
-[02:50:38] Caller 25 (Steve):  
+[02:50:38] Caller 24 (Steve):  
 Absolutely.
 
 [02:50:39] Art Bell:  
 Yeah, we are in strange times, very strange times. And for many, many, many, many months, I have quietly, secretly, been working on a book called The Quickening. I am told. not for you necessarily, but I'm going to get my first copies of the book on the 4th, on April 4th. Shortly thereafter, you're maybe even that day. I'm not sure. Got to talk to my publisher. You're going to be able to get copies of it. But between now and then, please do not call my publisher. Do not call my network. Do not fax me. I will let you know on the radio when it becomes available. And I think you will find it a very, very good read, well documented, and in it I lay out very specifically what the quickening is. It is chilling. It is true. It is controversial. It's hard hitting, and I think it's going to blow a lot of people away. And maybe it's going to begin to open some eyes. I don't know, but that's why I wrote it. First time caller line, you're on the air. Hi. Hello there. No, I guess we missed you east of the Rockies. You're on the air.
 
-[02:52:20] Caller 26 (JJ):  
+[02:52:20] Caller 25 (JJ):  
 Hey, Art. This is JJ from Austin. Hi. How you doing? I was hoping I would have been able to get through with Robert on the air. I was wanting to ask him. I guess now I'll just ask you, what do you think of Carlos Castaneda, and the writings that he? From what point of view? Well, for one thing, as I understand it, the guy that introduced me to these books has recently told me that Carlos Castaneda has fallen in with some really dark forces, and no longer can anything that he says be taken seriously. But as I read these first three books, I kind of took them to.
 
 [02:53:10] Art Bell:  
 Well, that might be also thought of as author envy.
 
-[02:53:15] Caller 26 (JJ):  
+[02:53:15] Caller 25 (JJ):  
 Could be. I also wanted to ask you. I asked you last week when I called in if you would travel time, and you responded yes.
 
 [02:53:26] Art Bell:  
 Yes.
 
-[02:53:27] Caller 26 (JJ):  
+[02:53:27] Caller 25 (JJ):  
 I suspected that would be the case. Where would you go? And would you go somewhere to hang out and live?
 
 [02:53:33] Art Bell:  
 I'll tell you. I'll give you my answer. I first would go back to the 1950s. I think the 50s, maybe the 40s, maybe the immediate post-war years, as an experimental little jump. My second jump, once I was assured that I could, you know, go back and come back. My second jump would be to the time of Christ. I've thought about that very carefully, and I cannot think of any more life-altering event than going back to the time of Christ. So, if time travel was possible, that's my answer. Jump one would be a little jump, comparatively. Jump two would be the big one, and I can't think of any event more worth documenting personally than that. Can you? Change your life. First time caller line. You're on the air. Hi.
 
-[02:54:45] Caller 27:  
+[02:54:45] Caller 26:  
 Hello, Art.
 
 [02:54:46] Art Bell:  
 Hello.
 
-[02:54:47] Caller 27:  
+[02:54:47] Caller 26:  
 Yeah, you were wondering about how the in Finland when they levitated the the spider and everything.
 
 [02:54:54] Art Bell:  
 As a matter of fact, we've got a link on showing that on our website. Frogs, various plants, and all the rest of it levitated by large magnetic fields. Yes, sir.
 
-[02:55:08] Caller 27:  
+[02:55:08] Caller 26:  
 Yeah. Well, I was I was looking in an old chemistry book, and it says that a sodium chloride or salt is it's diamagnetic. Any magnetic field makes it repel, no matter which pole it is. But it's real weak. You need a strong magnetic field. And animals, spiders, and plants fell out of salt in them.
 
 [02:55:29] Art Bell:  
 I'm sure, but I mean the the content is so infinitesimal that it's honestly hard for me to imagine that it could be. But I guess you know anything could be. But but try this out for size. The scientist said, we don't know why we would do it, but we could do it with a human being. In other words, they could levitate you.
 
-[02:55:53] Caller 27:  
+[02:55:53] Caller 26:  
 Yeah, but in blood plasma, I'm sure there's a rather large content of sodium chloride and people.
 
 [02:56:02] Art Bell:  
@@ -1887,61 +1887,61 @@ Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1
 [02:57:46] Art Bell:  
 Well, every now and then somebody in one of these chat rooms comes up with a gem. I've got to explain this so that it'll come out right. But the way it works is they have these chat rooms on America Online. The one we're using is called the Grassy Knoll chat room. And when they get enough people in there, or when the room reaches its maximum, which I think is 46 people in this case, something like that, it automatically clones itself. In other words, it creates a second chat room. The room clones itself. Somebody a few minutes ago said something that I thought was a riot. They said, " When the room clones, you know, they ought to call it Dolly." Dolly the clone chat room. I think it's great. AOL ought to take it under consideration. Dolly one, Dolly two, Dolly three. You know, does it not? Does it not affect you as it does me? Now I realize not all of you can catch all of the programs, but as we interview various people, Ed Dames, Robert, I'm not even going to go through them all. Morning Sky, Father Malachi Martin. By the way, he'll be on this week, oh, I ought to tell you what's coming up, shouldn't I? Coming up, March 28th, or in other words, this Friday, is Sarah McClendon. She is the Duchess of the White House News Corps. Call her the Dean of the White House News Corps, but Duchess would be more appropriate. I'll ask her about that. Sarah McClendon. Coming up tonight is Lyn Buchanan. Now he was very much involved in Project Stargate, and he is a remote viewer that we have never talked to. So I thought you'd be interested in hearing from him. I certainly am. And then April 10th, Elizabeth Claire Prophet, and between now and then, who knows what, whatever it is that we set up, and I'm going to fit in several nights of just open lines, so that you can talk about anything you want, as we are doing now. Wildcard line, you're on the air. Hello,
 
-[03:00:18] Caller 28:  
+[03:00:18] Caller 27:  
 KQMS, Southern California.
 
 [03:00:20] Art Bell:  
 There she is.
 
-[03:00:21] Caller 28:  
+[03:00:21] Caller 27:  
 There I am.
 
 [03:00:22] Art Bell:  
 Hi.
 
-[03:00:23] Caller 28:  
+[03:00:23] Caller 27:  
 You know, I was thinking about time travel because that person asked, and I was thinking, where would I go? And you know, for a woman to travel back in time, it's kind of a step down.
 
 [03:00:32] Art Bell:  
 Well, it would depend on the on the country. There are a few places where it would have been okay.
 
-[03:00:38] Caller 28:  
+[03:00:38] Caller 27:  
 Well, I mean, like where?
 
 [03:00:41] Art Bell:  
 Don't ask hard questions.
 
-[03:00:43] Caller 28:  
+[03:00:43] Caller 27:  
 Hey, Hey, I noticed that you were having a little difficulty visualizing the creative force as a female.
 
 [03:00:53] Art Bell:  
 No,
 
-[03:00:54] Caller 28:  
+[03:00:54] Caller 27:  
 No, no.
 
 [03:00:54] Art Bell:  
 Actually, I really don't. Not the
 
-[03:00:56] Caller 28:  
+[03:00:56] Caller 27:  
 Impression you gave during the interview.
 
 [03:00:58] Art Bell:  
 No, you're wrong.
 
-[03:01:01] Caller 28:  
+[03:01:01] Caller 27:  
 Well, then correct me.
 
 [03:01:02] Art Bell:  
 I just did. You're wrong.
 
-[03:01:04] Caller 28:  
+[03:01:04] Caller 27:  
 Expand on it. I want to.
 
 [03:01:05] Art Bell:  
 No, I think that the creative force, as you consider it, would contain, if in fact I led him in that direction, compassion, nurturing, a lot of things that people would attribute to a feminine characteristic. No, I have no problem with that at all.
 
-[03:01:30] Caller 28:  
+[03:01:30] Caller 27:  
 That's all I wanted to say. Was good. I think a lot of people do have trouble, though, viewing God in different, you know, other than a patriarchal, stern policeman type manner.
 
 [03:01:43] Art Bell:  
@@ -1950,85 +1950,85 @@ Well, I I think it just has to do with the the images that we have created. God 
 [03:01:50] Unknown Speaker 9:  
 Well,
 
-[03:01:50] Caller 28:  
+[03:01:50] Caller 27:  
 I think we've created some very unhealthy images that have damaged us.
 
 [03:01:55] Art Bell:  
 Perhaps so.
 
-[03:01:56] Caller 28:  
+[03:01:56] Caller 27:  
 Well, I think that.
 
 [03:01:57] Art Bell:  
 And it may be that for that reason, society has treated women like dog poop.
 
-[03:02:04] Caller 28:  
+[03:02:04] Caller 27:  
 That's right. That's why I don't want to travel back in time. I kind
 
 [03:02:07] Art Bell:  
 Of well, what makes you what what what what make what makes you think it's going to be better in the future? I mean, suppose you were to go 50 years into the future and women couldn't vote anymore.
 
-[03:02:16] Caller 28:  
+[03:02:16] Caller 27:  
 I know. I don't know. I think not. I think that I would fight for my right to vote. But you know, think about that. Only in 1920 we got the right to vote.
 
 [03:02:28] Art Bell:  
 Yeah.
 
-[03:02:28] Caller 28:  
+[03:02:28] Caller 27:  
 I think about that all the time. It's just that's not very long ago.
 
 [03:02:31] Art Bell:  
 Right.
 
-[03:02:32] Caller 28:  
+[03:02:32] Caller 27:  
 You know, men need to wake up.
 
 [03:02:36] Art Bell:  
 Well, one might make a case, though, that ever since women have had the right to vote,
 
-[03:02:43] Caller 28:  
+[03:02:43] Caller 27:  
 Yeah,
 
 [03:02:43] Art Bell:  
 Things have been more or less going to hell. Now, how would you defend that?
 
-[03:02:48] Caller 28:  
+[03:02:48] Caller 27:  
 I'd try to blame it on the men somehow.
 
 [03:02:50] Art Bell:  
 Yeah, I'm sure you would. Thank you, dear. That's our ten. Oh boy, west of the Rockies, you're on the air. Hello.
 
-[03:03:02] Caller 29 (Francis):  
+[03:03:02] Caller 28 (Francis):  
 Yes, Art.
 
 [03:03:03] Art Bell:  
 Yes,
 
-[03:03:04] Caller 29 (Francis):  
+[03:03:04] Caller 28 (Francis):  
 Francis from Carmichael. I'm tired.
 
 [03:03:06] Art Bell:  
 You sound tired, Francis.
 
-[03:03:11] Caller 29 (Francis):  
+[03:03:11] Caller 28 (Francis):  
 I wanted to know your book that's coming out.
 
 [03:03:14] Art Bell:  
 Yes.
 
-[03:03:15] Caller 29 (Francis):  
+[03:03:15] Caller 28 (Francis):  
 Is it going to be on tape?
 
 [03:03:18] Art Bell:  
 Eventually. In other words, it. Well, I'll tell you. I. I will. Well, eventually means exactly what it says. I. I don't have a date to give you. eventually it will be. I'm giving you a hard time. It's like my other book, you know. It came out first as a hardcover book, and eventually we got it out on audio tape. So that's your answer. Okay. Thanks a lot. You're welcome. for quite a while, it's going to be out as a hardcover only. Then we will see. East of the Rockies, you're on the air. Hello.
 
-[03:03:52] Caller 30 (Ronnie):  
+[03:03:52] Caller 29 (Ronnie):  
 Hello, Mr. Bill. Yes. Hi. My name is Ronnie from Florissant. Florissant,
 
 [03:03:58] Art Bell:  
 Florissant, Missouri. Okay.
 
-[03:03:59] Caller 30 (Ronnie):  
+[03:03:59] Caller 29 (Ronnie):  
 Okay. I think I could confirm what Sean David Morton was saying about the alien that's being pink and gray colored.
 
 [03:04:11] Art Bell:  
@@ -2040,91 +2040,91 @@ Huh.
 [03:04:26] Art Bell:  
 Linda Moulton Howe said, "You know, I once had an alien described to me that was like a gray, except it had kind of pinkish skin." She said, "I was afraid to say anything about it publicly," and we'll get her to talk about it this Sunday. But a lot of people have apparently seen something like that, but haven't talked about it because the conventional wisdom, if there is such a thing, is that they're grays.
 
-[03:04:53] Caller 30 (Ronnie):  
+[03:04:53] Caller 29 (Ronnie):  
 Right. Well, I mean, I was at work and me and some friends of mine were just looking through a magazine and the guy comes says, " Hey, look at this!" And we were like, " What the hell is it?" And then we, I mean, it was, it looked like a creature, but it looked humanoid. But but it's crazy, and we were just freaked out by it that they were putting in a basically a magazine.
 
 [03:05:19] Art Bell:  
 Oh, yeah. All right. Thank you very much. He raises a very good point. If you want to see a photograph, a world exclusive photograph, nobody else has it, of an alien that was being interrogated. It's from a videotape, and it's a snappy, you know, a still photograph taken from that videotape. So the quality is not what we would have it be, but it's not bad. It's on the website right now. Go take a look. It's worth seeing. Believe me. East of the Rockies, you're on the air. Hi. Hi,
 
-[03:05:55] Caller 31:  
+[03:05:55] Caller 30:  
 Art. I like your show.
 
 [03:05:56] Art Bell:  
 Thank you.
 
-[03:05:58] Caller 31:  
+[03:05:58] Caller 30:  
 You seem very familiar with science fiction writing, so I kind of had something I was thinking about. Are you familiar with Niven and Pournelle's collaborations?
 
 [03:06:08] Art Bell:  
 Ah, of course.
 
-[03:06:09] Caller 31:  
+[03:06:09] Caller 30:  
 Okay, in Footfall, one of the things they did was they used a bunch of science fiction writers to assemble a threat team as to what the aliens would do if they weren't benevolent. Have you ever thought of having that kind of show?
 
 [03:06:23] Art Bell:  
 I should have Mr. Pournelle back on again. As a matter of fact, he wants to come back on, so I'm going to try and fit him in. How's that? Oh, that sounds excellent. Okay. All right. Thank you. You bet. Bye. First time calling the line, you're on the air. Hi. Hello. Going once. Going twice. gone like the wind. East of the Rockies, you're on the air. Hi.
 
-[03:06:50] Caller 32:  
+[03:06:50] Caller 31:  
 How you doing? I remember a couple hours back, you had some guy from New Jersey.
 
 [03:06:54] Art Bell:  
 Yes.
 
-[03:06:54] Caller 32:  
+[03:06:54] Caller 31:  
 About the comet.
 
 [03:06:55] Art Bell:  
 Yes.
 
-[03:06:56] Caller 32:  
+[03:06:56] Caller 31:  
 We said it broke off into like a little piece.
 
 [03:06:59] Art Bell:  
 He said he saw a piece break off.
 
-[03:07:01] Caller 32:  
+[03:07:01] Caller 31:  
 Right. Well, I got news for you. At my vantage point, I'm about 200 miles west of where he is in New Jersey, in the middle of New York State.
 
 [03:07:10] Art Bell:  
 Yes, sir.
 
-[03:07:10] Caller 32:  
+[03:07:10] Caller 31:  
 And Hale-Bopp was twice the size of Jupiter.
 
 [03:07:15] Art Bell:  
 What? Well,
 
-[03:07:16] Caller 32:  
+[03:07:16] Caller 31:  
 Yes. Wait a minute. That's just from the eyes. When I looked in the scope, there was this little, tiny, little line. Well, not little. It was five times the length of Hale-Bopp. Right down, about maybe. a tenth of an inch down from Hale-Bopp. It was just a long line, real thin, but it was about five times as long as the Hale-Bopp comet.
 
 [03:07:42] Art Bell:  
 The pod?
 
-[03:07:44] Caller 32:  
+[03:07:44] Caller 31:  
 Huh? I don't know what that thing was. No,
 
 [03:07:46] Art Bell:  
 I I don't either. I will go take a look at Hale-Bopp after. Now
 
-[03:07:50] Caller 32:  
+[03:07:50] Caller 31:  
 Wait a minute.
 
 [03:07:50] Art Bell:  
 At four. This was at
 
-[03:07:52] Caller 32:  
+[03:07:52] Caller 31:  
 Four o'clock, right?
 
 [03:07:52] Art Bell:  
 I understand.
 
-[03:07:53] Caller 32:  
+[03:07:53] Caller 31:  
 Now at five fifteen, I went to go make a sandwich. When I came back at five thirty, it was gone. And I've never seen that before. I've looked at Hale-Bopp for the last two months, and I've never seen that there.
 
 [03:08:07] Art Bell:  
 Well, then I missed it.
 
-[03:08:09] Caller 32:  
+[03:08:09] Caller 31:  
 Well, I guess so.
 
 [03:08:11] Unknown Speaker 11:  
@@ -2133,61 +2133,61 @@ But I wonder what that
 [03:08:11] Art Bell:  
 Thing was. Well, let's see if we can get some other reports. All right. Okay. Because a lot of people are watching Hale-Bopp right now. So, if anybody can confirm what that man said or the other man, come ahead. West of the Rockies, you're on the air. Hi. Hello.
 
-[03:08:28] Caller 33:  
+[03:08:28] Caller 32:  
 Hello, Art Bell. Yes. Well, Mr. Bell, glad to be on the show. Yeah, I was listening to your show Sunday night. I believe it was a replay.
 
 [03:08:38] Art Bell:  
 No, it wasn't.
 
-[03:08:39] Caller 33:  
+[03:08:39] Caller 32:  
 No, it wasn't.
 
 [03:08:39] Art Bell:  
 Well, wait a minute. Dreamland was not a replay. Then we did a replay of Al Bielek and Sean Morton.
 
-[03:08:47] Caller 33:  
+[03:08:47] Caller 32:  
 That was the one.
 
 [03:08:47] Art Bell:  
 Okay. Yes.
 
-[03:08:49] Caller 33:  
+[03:08:49] Caller 32:  
 And I was talking it over with a bunch of friends, and I believe that was the show he was talking about past civilizations on Earth.
 
 [03:08:57] Art Bell:  
 Yes.
 
-[03:08:57] Caller 33:  
+[03:08:57] Caller 32:  
 Was that the one? Yeah. And how the destruction that came, we got to thinking about them, you know, a couple friends, and the question kind of came up. You know, we weren't really quite sure. The Bible didn't quite say that we could figure out how advanced things had been at the time, right before the flood. And we were wondering, you know, if that possibly, you know, you'd think Noah might have had to be pretty advanced to build a boat like that. Am I making sense here?
 
 [03:09:41] Art Bell:  
 I'm. I'm. I'm trying to understand you. Why would it have to be so advanced to build a wooden ark?
 
-[03:09:48] Caller 33:  
+[03:09:48] Caller 32:  
 Well, it's not so much the wooden ark, but the size.
 
 [03:09:53] Art Bell:  
 Well, that just takes a lot of work.
 
-[03:09:55] Caller 33:  
+[03:09:55] Caller 32:  
 Yeah, the whole undertaking-you know-that he would have had to go through-it's just kind of an idea.
 
 [03:10:03] Art Bell:  
 Think about. All right. Well, I appreciate it. Thank you. I I think an ark could have been built. They had craftsmen capable of that even then. I guess. First time caller line, you're on the air. Hi. Hi. Hello. Turn your radio off, please.
 
-[03:10:22] Caller 34 (Wayne):  
+[03:10:22] Caller 33 (Wayne):  
 This is Wayne from Smith River.
 
 [03:10:24] Art Bell:  
 Smith River, what?
 
-[03:10:26] Caller 34 (Wayne):  
+[03:10:26] Caller 33 (Wayne):  
 California.
 
 [03:10:27] Art Bell:  
 Okay.
 
-[03:10:27] Caller 34 (Wayne):  
+[03:10:27] Caller 33 (Wayne):  
 We like the show a lot down here. Thank you. I just wanted to make a comment about Mel's Hole.
 
 [03:10:36] Art Bell:  
@@ -2196,205 +2196,205 @@ Mel's Hole?
 [03:10:38] Art Bell:  
 What station do you listen to?
 
-[03:10:40] Caller 34 (Wayne):  
+[03:10:40] Caller 33 (Wayne):  
 Art Bell.
 
 [03:10:41] Art Bell:  
 No, that's the program. What station do you listen to?
 
-[03:10:44] Caller 34 (Wayne):  
+[03:10:44] Caller 33 (Wayne):  
 It's something like KABC. K O K O H K O G.
 
 [03:10:58] Art Bell:  
 KKOH?
 
-[03:11:00] Caller 34 (Wayne):  
+[03:11:00] Caller 33 (Wayne):  
 Yeah.
 
 [03:11:01] Art Bell:  
 That's Reno.
 
-[03:11:02] Caller 34 (Wayne):  
+[03:11:02] Caller 33 (Wayne):  
 Yeah, it's Reno, right. Okay.
 
 [03:11:05] Art Bell:  
 See, you could do it. But anyway, what about Mel's Hole?
 
-[03:11:10] Caller 34 (Wayne):  
+[03:11:10] Caller 33 (Wayne):  
 You know what? I think they should send some McDonald's hamburgers down there, and some of that Kentucky Fried Chicken.
 
 [03:11:18] Art Bell:  
 Well, they did. They did. They sent a whole cow down.
 
-[03:11:22] Caller 34 (Wayne):  
+[03:11:22] Caller 33 (Wayne):  
 Oh well, I'm glad because I think that whatever it is down there is probably getting tired of getting stoves and refrigerators down there all the time.
 
 [03:11:28] Art Bell:  
 Yeah, it's got to count. Yeah. You know, so I assume that it constructed what burgers or whatever it wanted. Maybe, maybe like tossing virgins into volcanoes. Anyway, east of the Rockies, you're on the air. Hi.
 
-[03:11:41] Caller 35 (Mike):  
+[03:11:41] Caller 34 (Mike):  
 Hi, Art, Mike, and Blair, Nebraska.
 
 [03:11:43] Art Bell:  
 Hello, Mike.
 
-[03:11:44] Caller 35 (Mike):  
+[03:11:44] Caller 34 (Mike):  
 Couple things real quick here. First of all, have you seen the incredible programming going on on the Learning Channel this week?
 
 [03:11:52] Art Bell:  
 No.
 
-[03:11:53] Caller 35 (Mike):  
+[03:11:53] Caller 34 (Mike):  
 Oh, they're having Alien Invasion Week. Cool. And they've been talking about Area 51. They've had Stanton Friedman. Well, just a whole bunch of people that are talked about on your show all the time. Good, I've had him. Stanton on many
 
 [03:12:09] Art Bell:  
 Times.
 
-[03:12:10] Caller 35 (Mike):  
+[03:12:10] Caller 34 (Mike):  
 Yes, and it's their approach to it has been very serious and quite interesting. And the other thing was, I have an answer to a question you've brought up and some of your guests have brought up several times.
 
 [03:12:25] Art Bell:  
 Okay,
 
-[03:12:25] Caller 35 (Mike):  
+[03:12:25] Caller 34 (Mike):  
 And that's about the speed of light. And if you were moving in a vehicle moving near the speed of light and turned on the headlights, what would happen? Yeah. Well, according to Einstein in his theory of relativity, relative to you being in the vehicle, light moves away from you at the same speed it would anywhere else. So you would see the light moving away at the speed of light, even though you're moving at the speed of light.
 
 [03:12:57] Art Bell:  
 Yes, yeah. But Einstein's theory also suggests that when you attain the speed of light, you become finite.
 
-[03:13:05] Caller 35 (Mike):  
+[03:13:05] Caller 34 (Mike):  
 Well, yeah.
 
 [03:13:06] Art Bell:  
 Okay. So, so you'd only see the light going a little ways, and then it would be infinite, and you wouldn't see it.
 
-[03:13:11] Caller 35 (Mike):  
+[03:13:11] Caller 34 (Mike):  
 Well, let's say you were at ninety-nine point nine nine percent of the speed of light.
 
 [03:13:16] Art Bell:  
 That is what we're saying.
 
-[03:13:17] Caller 35 (Mike):  
+[03:13:17] Caller 34 (Mike):  
 So you turn
 
 [03:13:17] Art Bell:  
 On your headlights, they wouldn't go very far.
 
-[03:13:20] Caller 35 (Mike):  
+[03:13:20] Caller 34 (Mike):  
 Well,
 
 [03:13:21] Art Bell:  
 Before they became finite and invisible.
 
-[03:13:23] Caller 35 (Mike):  
+[03:13:23] Caller 34 (Mike):  
 Yeah, but to you, they it would appear to to move just like light. It would still move at at that speed away from you. That's one of the interesting properties of light, though.
 
 [03:13:33] Unknown Speaker 12:  
 All
 
-[03:13:33] Caller 35 (Mike):  
+[03:13:33] Caller 34 (Mike):  
 Right. And and that's from my my college physics books. And as a matter of fact, they use that exact example.
 
 [03:13:39] Art Bell:  
 Mm-hmm.
 
-[03:13:40] Caller 35 (Mike):  
+[03:13:40] Caller 34 (Mike):  
 So, anyway, check out the learning channel all week. All right. It's been great stuff.
 
 [03:13:46] Art Bell:  
 I'll give it a shot. All right. Thanks. Thank you very much for the call. Yeah, I guess it would depend on how close you were to the speed of light. I mean, if you were very close, then your headlight would only shine for a very short amount of distance, and the moment it exceeded the speed of light, it would become infinite, and you would lose track of it. West of the Rockies, you're on the air.
 
-[03:14:11] Caller 36 (Brother Bob):  
+[03:14:11] Caller 35 (Brother Bob):  
 Hi. Hi. This is Brother Bob. All right. Very good show tonight.
 
 [03:14:15] Art Bell:  
 Thank you.
 
-[03:14:16] Caller 36 (Brother Bob):  
+[03:14:16] Caller 35 (Brother Bob):  
 Yeah, I'm glad I got to finally. Sorry I don't get to hear you anymore on the weekends at our station here in San Bernardino. Aww. They cut you out.
 
 [03:14:27] Art Bell:  
 Well.
 
-[03:14:27] Caller 36 (Brother Bob):  
+[03:14:27] Caller 35 (Brother Bob):  
 No, no more even the other show. Dreamland. No, Dreamland, nothing. Aww. But I want to know if I would like you talking to Robert Morning Sky about correlation between Hale-Bopp and our lunar eclipse last night,
 
 [03:14:50] Art Bell:  
 Which was very well. The correlation was obvious. When when the eclipse occurred, the sky darkened and Hale-Bopp was all the more visible.
 
-[03:14:59] Caller 36 (Brother Bob):  
+[03:14:59] Caller 35 (Brother Bob):  
 Right, but it was beautiful.
 
 [03:15:01] Art Bell:  
 Yes, and if you'll just wait a couple of weeks, as Hale-Bopp approaches the closest point to the sun, it is definitely possible that Hale-Bopp will begin to brighten. Even though it's a little further away from Earth, it is closer to the source of that which is causing the outgassing, the sun's energy. It may brighten. Wildcard line, you're on the air.
 
-[03:15:27] Caller 37:  
+[03:15:27] Caller 36:  
 Hi. Oh, good morning, Mr. Bell.
 
 [03:15:29] Art Bell:  
 Good morning.
 
-[03:15:30] Caller 37:  
+[03:15:30] Caller 36:  
 Just wanted to tell a little story about yesterday and and the eclipse and the Hale-Bopp.
 
 [03:15:35] Art Bell:  
 Yes.
 
-[03:15:36] Caller 37:  
+[03:15:36] Caller 36:  
 I went out to view to see them both simultaneously. I'm here in San Diego.
 
 [03:15:40] Art Bell:  
 Right.
 
-[03:15:41] Caller 37:  
+[03:15:41] Caller 36:  
 And everything went according to plan except that I didn't see Hale-Bopp because of the clouds, and today I had a dream that was exactly like the events that occurred last night when I went to check it out originally, except for one thing. And in the course of doing it, I had a daydream, and in the daydream it was suggested to me that something was going to strike the moon. And there it is.
 
 [03:16:08] Art Bell:  
 Well,
 
-[03:16:09] Caller 37:  
+[03:16:09] Caller 36:  
 Disturbing, but we'll see.
 
 [03:16:11] Art Bell:  
 Well, that would be very disturbing, and maybe like a a corner shot in a game of eight ball. The moon, of course, what a horrible thought. West of the Rockies, you're on the air. Hello.
 
-[03:16:26] Caller 38:  
+[03:16:26] Caller 37:  
 Yes, this is Art Bell speaking? Is
 
 [03:16:28] Art Bell:  
 No, this is Howard Stern.
 
-[03:16:31] Caller 38:  
+[03:16:31] Caller 37:  
 No, I don't know. Gotta be. Yeah, I was calling you guys to I heard last summer I read in the Life magazine about this underground volcano.
 
 [03:16:46] Art Bell:  
 Underground, all all volcanoes until they erupt here are underground. Wildcard line, you're on the air.
 
-[03:16:54] Caller 39 (Ed):  
+[03:16:54] Caller 38 (Ed):  
 Good morning, Ed. This is Ed in San Diego.
 
 [03:16:56] Art Bell:  
 Well, you're going to get the honors, Ed, because we're about done with this program.
 
-[03:17:00] Caller 39 (Ed):  
+[03:17:00] Caller 38 (Ed):  
 I understand that. Well, this is an honor.
 
 [03:17:02] Art Bell:  
 Okay, it's all your.
 
-[03:17:03] Caller 39 (Ed):  
+[03:17:03] Caller 38 (Ed):  
 From the coast of San Diego to around the world.
 
 [03:17:06] Art Bell:  
 Wait, wait a minute. Include your radio station from.
 
-[03:17:09] Caller 39 (Ed):  
+[03:17:09] Caller 38 (Ed):  
 KFMB San Diego Talk Radio with personality.
 
 [03:17:12] Art Bell:  
 Man, that's how to do it.
 
-[03:17:14] Caller 39 (Ed):  
+[03:17:14] Caller 38 (Ed):  
 Yeah, around the world. Good night, America. Good night, Canada.
 
 [03:17:18] Art Bell:  
