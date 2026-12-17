@@ -1156,7 +1156,7 @@ Hello.
 [01:31:43] Art Bell:  
 Hello.
 
-[01:31:44] Ross Mitchell:  
+[01:31:44] Ross Mitchell (recording):  
 West of the Rockies, call toll free 1-800-618-8255.
 
 [01:31:50] Caller 5 (Steve):  
