@@ -839,7 +839,7 @@ Of course, more is gone than is to go. I mean, that's clear. So, do you have any
 [01:47:13] Raymond Moody:  
 Well, one thing I want to say is a sad thing is that it's kind of like when it's the eleventh hour and it's a race against time. Well, that's not the ideal circumstance for logical thinking. Plus, and especially as we both know, in that sort of circumstance, people get very vulnerable to charlatans. I mean, you and I both know that there are plenty of people around who will give people the answers, right? I mean -
 
-[01:47:44] Unknown Speaker 1:  
+[01:47:44] Art Bell:  
 Oh sure.
 
 [01:47:45] Raymond Moody:  
