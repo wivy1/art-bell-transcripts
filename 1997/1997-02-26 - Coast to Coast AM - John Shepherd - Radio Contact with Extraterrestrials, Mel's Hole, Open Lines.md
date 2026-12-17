@@ -973,7 +973,7 @@ Take care, my friend. That is John Shepherd. And if you want to see Project S.T.
 [01:24:41] Ross Mitchell:  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
-[01:26:01] Ross Mitchell:  
+[01:26:01] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:26:24] Art Bell:  
@@ -1159,7 +1159,7 @@ Okay, I can tell where we're headed. I've got news for you on cloning and a gues
 [01:43:56] Ross Mitchell:  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
-[01:44:29] Ross Mitchell:  
+[01:44:29] Ross Mitchell (recording):  
 Call Art Bell, toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [01:44:52] Art Bell:  
@@ -1390,7 +1390,7 @@ At any rate, this is going to be the Alaska cruise, I guarantee, folks, of a lif
 [02:05:16] Ross Mitchell:  
 You are listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
-[02:06:45] Ross Mitchell:  
+[02:06:45] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:07:10] Art Bell:  
@@ -1665,7 +1665,7 @@ Well, I would say no. Mel, antennas generally are very efficient when they're op
 [02:25:34] Ross Mitchell:  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
-[02:25:52] Ross Mitchell:  
+[02:25:52] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [02:26:14] Art Bell:  
