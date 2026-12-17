@@ -1673,4 +1673,5 @@ Okay, thanks a lot, Art.
 [01:59:03] Art Bell:  
 Professor, thank you. And with regard to the the person who asked about his speech patterns, I think that's more of a revelation about the ignorance of the caller. Thank you all, and we'll be back next Sunday with another Dreamland. Thank you all, and from the high desert, good night.
 
+[01:59:30] Art Bell (recording):  
 This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe, but don't see. Please join us again next week at this time for Dreamland.
