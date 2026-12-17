@@ -833,10 +833,16 @@ So you're taking your children to the boonies?
 I think I would take them to a safe spot, as far as I could discern. I'd be looking for something.
 
 [01:08:59] Art Bell:  
-All right. Well, thank you very much. All right. Well, who knows? Oh, you see, there would be no way of knowing. Well, you know what? I'm wrong. If this scenario really played out, of course, now there's no way of knowing. As this planetary body or burned out sun or whatever the hell it might be is approached, then they would know what side of Earth would face the passage, and I imagine scientists could make a pretty good, educated guess at where the worst effects might be. So that that might be the best you'd get, but you might go running off to the boonies only to find out that you know New York City came through with flying colors, and you know the countryside's completely decimated. Who knows? Wild card line, you're on the air. Hi.
+All right. Well, thank you very much. All right. Well, who knows? Oh, you see, there would be no way of knowing. Well, you know what? I'm wrong. If this scenario really played out, of course, now there's no way of knowing. As this planetary body or burned out sun or whatever the hell it might be is approached, then they would know what side of Earth would face the passage, and I imagine scientists could make a pretty good, educated guess at where the worst effects might be. So that that might be the best you'd get, but you might go running off to the boonies only to find out that you know New York City came through with flying colors, and you know the countryside's completely decimated. Who knows? Wild card line, you're on the air.
+
+[01:09:46] Caller 13 (John):  
+Hi.
+
+[01:09:48] Art Bell:  
+Hello?
 
 [01:09:48] Caller 13 (John):  
-Hello. Yes, sir.
+Yes, sir.
 
 [01:09:49] Art Bell:  
 Yes, you're on the air.
