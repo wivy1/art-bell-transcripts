@@ -2011,10 +2011,10 @@ Actually, I wasn't.
 [02:15:05] Art Bell:  
 Now,
 
-[02:15:08] Unknown Speaker 1:  
+[02:15:08] Seth Shostak:  
 Some people
 
-[02:15:08] Art Bell:  
+[02:15:08] Seth Shostak:  
 Were.
 
 [02:15:09] Seth Shostak:  
