@@ -8,13 +8,13 @@
 Nostradamus: The Complete Prophecies, the first examination of all fourteen hundred and seventy-seven prophecies and prophetic letters of Nostradamus, and now, due to be released in May and June of ninety-seven, I already have my copy right here. The Millennium Book of Prophecy, and it examines not just Nostradamus, though it does that in detail, but Edgar Cayce and so many others-a sort of compilation of all of those who have seen. Here is John Hogue. John, welcome to the program.
 
 [00:00:46] John Hogue:  
-Great to be on, Art.
+It's great to be on, Art.
 
 [00:00:48] Art Bell:  
 A good time of year to have you, John, as we're all beginning to think about next year.
 
 [00:00:54] John Hogue:  
-A busy time for prophet scholars.
+It's a busy time for prophet scholars.
 
 [00:00:56] Art Bell:  
 Is it?
@@ -26,7 +26,7 @@ Yes. Usually, many many shows happen this time.
 What got you interested in researching people who saw?
 
 [00:01:07] John Hogue:  
-Well, I started off my adult life as an opera singer, and in those moments of ecstatic singing with the orchestra raging and all of that, I would have moments of almost a spiritual experience while singing, and it became, after a time, more interesting to me to study what was the nature of that inside myself. and so I left opera and began a search that took me about three times around the world, and continually takes me traveling around the world to examine religious movements, prophetic, and paranormal traditions in an attempt to seek the truth about myself and the mystery of the universe.
+Well, I started off in my adult life as an opera singer, and in those moments of ecstatic singing with the orchestra raging and all of that, I would have moments of almost a spiritual experience while singing, and it became, after a time, more interesting to me to study what was the nature of that inside myself. and so I left opera and began a search that took me about three times around the world, and continually takes me traveling around the world to examine religious movements, prophetic, and paranormal traditions in an attempt to seek the truth about myself and the mystery of the universe.
 
 [00:01:56] Art Bell:  
 That that's interesting by itself. What do you think it was, John, about singing that would cause you to, in effect, go into an altered state?
@@ -146,7 +146,7 @@ Yeah. You know, the the initial the initial problem that I see it potentially in
 Then there's one other thing, and I'd like to run this by you, John. I'm reading a book presently by Michael Crichton, his latest, and in it, he has a very, very interesting scenario, and it is as follows: the internet, which is growing now, as you know, by leaps and bounds, is going to turn not just our society, but all societies, into a great mediocrity. suggests that you take a few birds and you put them on an island, and they will very quickly evolve. Of necessity, you take many, many birds and put them on a large landmass, and they will evolve very, very slowly. You put three people on a committee, you get something done. Thirty barely get anything done. Three hundred and nothing happens. And his he's suggesting that the internet will cause the same top ten books to be read, the same top ideas to be thought about worldwide, and that the interconnection of the world will result in its demise.
 
 [00:21:42] John Hogue:  
-Well, Nostradamus was really concerned several prophecies about the great loss in learning that he saw around the turn of our century and onward, and the Pacific Ocean. He talks about how when the day comes when you have implants to plug in the internet through your mind, many of the disciplines that require memory and thinking things out, when we can take a when it's all done for us, and become quite stupid in a third way. Sure, innovation slows or stops, but you know another thing can happen. This very moment is always the moment future is born. Here we are talking to millions of people. We are this this media this medium can also inspire people and prompt people to do this. One thing that I keep seeing in prophecies in the next century is that the religions as we know them will fade away and be replaced by what seems to be a science of self observation, which will be the wing that's missing in the bird of science, if you will. The wing of objective science, the measuring of matter and phenomenon, and then we'll have a new wing that will fill the void left by religions and dogmas, and that is the science of meditation or self observation. And I thought, well, how you know? It's one thing to hear or read about prophets saying the end result, but I'm always intrigued with the bridge that gets us to there, either bridges to utopia or doomsday.
+Well, Nostradamus was really concerned several prophecies about the great loss in learning that he saw around the turn of our century and onward, and the Pacific Ocean. He talks about how when the day comes when you have implants to plug in the internet through your mind, many of the disciplines that require memory and thinking things out, when we can take a when it's all done for us, and become quite stupid in a third way. Sure, innovation slows or stops, but you know another thing can happen. This very moment is always the moment future is born. Here we are talking to millions of people. We are this this media this medium can also inspire people and prompt people to do this. One thing that I keep seeing in prophecies in the next century is that the religions as we know them will fade away and be replaced by what seems to be a science of self observation, which will be the wing that's missing in the bird of science, if you will. We have the wing of objective science, the measuring of matter and phenomenon, and then we'll have a new wing that will fill the void left by religions and dogmas, and that is the science of meditation or self observation. And I thought, well, how you know? It's one thing to hear or read about prophets saying the end result, but I'm always intrigued with the bridge that gets us to there, either bridges to utopia or doomsday.
 
 [00:23:30] Art Bell:  
 Well, you said before the top of the hour, we are now, you believe, in the seven final plagues. What are what are the seven final plagues?
@@ -194,7 +194,7 @@ Believe me, I know. I live in India. From off the A. C. Yes.
 In Bangkok, for example, half the police who direct traffic have lung disease, serious, fatal lung disease. I mean, it's horrible, absolutely horrible. And these third world nations are all moving and walking toward what we have. That's not going to be possible, and the world will collapse onto itself long before they achieve it.
 
 [00:32:06] John Hogue:  
-And this and this is why what we're doing right now tonight and the internet can do for the world is so for. Make the alchemy to make this with our awareness and creativity a system that warns people in the third world that warns and also offers alternatives to the status quo ideas and gets people more in a position to make their own responsible choices.
+And this and this is why what we're doing right now tonight and the internet can do for the world is so important. We make the alchemy to make this with our awareness and creativity a system that warns people in the third world that warns and also offers alternatives to the status quo ideas and gets people more in a position to make their own responsible choices.
 
 [00:32:38] Art Bell:  
 Oh, you're quite right. As a matter of fact, I've read to you that business related to. I don't necessarily agree with that. He doesn't have to be a professor at a university as well as a scholar. He does not have to.
@@ -447,7 +447,7 @@ All right, the new it is www dot laura lee dot com slash h o g u e dot h t m. An
 All right, your new book, the Millennium Book of Prophecy, it suggested, was not due out in a massive way until spring. People can get it now.
 
 [00:56:19] John Hogue:  
-Yes, in fact, it's the it is the special cyber fully illustrated version. I created the first special edition, which looks like it came from the middle of the next century. It has a lot of cutting edge computer graphics and unique layouts to kind of subliminally catch you as much as the worst. And there's only a few thousand copies left of that. And there's going to be a print only version that's coming out in May.
+Yes, in fact, it's the it is the special cyber fully illustrated version. I created the first special edition, which looks like it came from the middle of the next century. It has a lot of cutting edge computer graphics and unique layouts to kind of subliminally catch you as much as the words. And there's only a few thousand copies left of that. And there's going to be a print only version that's coming out in May.
 
 [00:56:51] Art Bell:  
 All right.
@@ -461,7 +461,7 @@ Two days ago. All right.
 Is time going to end, John?
 
 [00:57:08] John Hogue:  
-Time. Time ends every moment. It is time is a. Sometimes I think time is a projection that we try to clothe the eternal present in. Nostradamus talked about that in his letters and confessions about his occult work. He he talked about getting his stealing his mind and his body and his emotions so that he could reach a state where he could embrace the eternity of the present. He called it almost like what we might call the continuum of now. And it's so time's a really funny thing. Our concepts of time are almost like many of the other projections we put on things. They change according to our perceptions.
+Time. Time ends every moment. It is time is a. Sometimes I think time is a projection that we try to clothe the eternal present in. Nostradamus talked about that in his letters and confessions about his occult work. He he talked about getting his, stilling his mind and his body and his emotions so that he could reach a state where he could embrace the eternity of the present. He called it almost like what we might call the continuum of now. And it's so time's a really funny thing. Our concepts of time are almost like many of the other projections we put on things. They change according to our perceptions.
 
 [00:57:54] Art Bell:  
 I've thought of time mostly as our invention. Something that we really had to create so that we would know when to do this or to do that or to be able to observe the passage of time and events. But it seems to me to be really our invention. At any rate, what about? And I see you write in here about the four horsemen of the apocalypse.
