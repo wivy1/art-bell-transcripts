@@ -4,7 +4,7 @@
 **Guests:** John Kirby, Mark Cuban, Lia Marie Danks  
 **Topics:** Streaming Video, Y2K Preparedness, Food and Water Storage  
 
-[00:01:09] Ross Mitchell:  
+[00:01:09] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. If you're a first time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. Call Art at 1-800-618-8255, or call Art on the Wildcard Line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [00:01:52] Art Bell:  
@@ -624,7 +624,7 @@ Well, you know, I'm addicted to my electronics. I love my VCRs and my God knows 
 [00:38:01] Art Bell:  
 All right, we'll talk more about that when we come back. Lia Danks is my guest. I expect you would want to see her website. Well, we've got a link to it. Just go to my website `www.artbell.com`. Go on down the web page until you see the name Lia Danks and click on her website. Her book is Building Your Ark, Your Personal Survival Guide to the Year 2000 Crisis, and you're going to hear a lot of valuable tips tonight. By the way, to get a copy of this program, which might keep you afloat, you can call 1-800-917-4278. But most of all, when you go to my site tonight, get G2 and watch our video. We'll be right back.
 
-[00:39:35] Ross Mitchell:  
+[00:39:35] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from East of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the Wild Card line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [00:40:19] Art Bell:  
@@ -978,7 +978,7 @@ Exactly.
 [00:57:51] Art Bell:  
 So we'll talk a little bit about what you might do if you do get sick. And there's a lot out there with special problems. In fact, I've a report I'm going to read here in a moment on the pharmaceutical companies. I'm Art Bell. Lia Danks is my guest. We'll be right back.
 
-[00:58:54] Ross Mitchell:  
+[00:58:54] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. Call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [00:59:39] Art Bell:  
@@ -1818,7 +1818,7 @@ Well, the computer chip problem, the embedded chip problem, concerns me more tha
 [01:34:04] Art Bell:  
 Me too, Lia. Stay right there. We'll be right back. Lia Danks is here, and she's giving practical advice to people who are concerned about Y2K and want to prepare for it. Want to do at least the basics. Nobody's going wild. Nobody's going out buying fatigues and boots and all the rest of it. But if you want to do a few basic things to get ready, then Lia Danks is the guest for you. I'm Art Bell from the High Desert. This is Coast to Coast AM.
 
-[01:35:27] Ross Mitchell:  
+[01:35:27] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard Line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the USA, then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [01:36:11] Art Bell:  
@@ -2285,7 +2285,7 @@ You bet.
 [01:56:14] Art Bell:  
 Stay right where you are. Lia Danks is my guest. Her book is available at 1-888-240-9074. If you want a copy of this program, it's 1-800-917-4278. We'll be right back.
 
-[01:56:57] Ross Mitchell:  
+[01:56:57] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from outside the U.S. First dial your access number to the U.S.A. Then 800-893-0903. If you're a first time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255.
 
 [01:57:47] Art Bell:  
