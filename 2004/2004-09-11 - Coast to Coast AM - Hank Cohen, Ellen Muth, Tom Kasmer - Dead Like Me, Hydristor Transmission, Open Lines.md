@@ -1097,7 +1097,7 @@ Yeah.
 [01:13:19] Art Bell:  
 Why did I get into radio? All right. If your radio's on in the background, turn it off. That's a hard question. I thought you were going to say how did you get in? Why did I get into radio? Oh God. I don't know. It's like my whole life was radio, sir. From the moment I was old enough to start ripping stuff apart, you know, electronics and stuff. It's like my whole life was radio, and my whole life has been radio. So I don't know how to answer that. I it's like I couldn't have done anything else.
 
-[01:13:56] Unknown Speaker 3:  
+[01:13:56] Caller 2 (Dustin):  
 Okay.
 
 [01:13:58] Art Bell:  
