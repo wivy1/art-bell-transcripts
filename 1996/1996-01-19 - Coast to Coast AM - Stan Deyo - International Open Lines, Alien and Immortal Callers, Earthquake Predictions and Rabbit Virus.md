@@ -1006,7 +1006,7 @@ It is,
 [01:15:02] Art Bell:  
 Eh? Well, sure. There's been a lot of advance since the day of the Zenith, sir.
 
-[01:15:06] Unknown Speaker 2:  
+[01:15:06] Art Bell:  
 Yeah.
 
 [01:15:06] Art Bell:  
@@ -3109,7 +3109,7 @@ Thank you, my dear.
 [02:31:54] Caller 29 (Gabriella):  
 All right.
 
-[02:31:54] Unknown Speaker 12:  
+[02:31:54] Caller 29 (Gabriella):  
 Bye bye. Bye.
 
 [02:31:57] Art Bell:  
@@ -3247,7 +3247,7 @@ Asking. No, no, no,
 [02:36:32] Caller 31 (Mike):  
 No,
 
-[02:36:32] Unknown Speaker 13:  
+[02:36:32] Unknown Speaker 12:  
 No,
 
 [02:36:32] Art Bell:  
