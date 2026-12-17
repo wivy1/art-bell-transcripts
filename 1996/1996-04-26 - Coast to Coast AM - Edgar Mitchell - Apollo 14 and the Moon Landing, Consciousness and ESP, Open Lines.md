@@ -404,7 +404,7 @@ Yeah, yeah, that's hit me.
 [00:22:22] Art Bell:  
 I'd love to hear the answer to that one. Thank you very much. Thirty years. We did it. We did it again and again and again. Then we just flat stopped. How come? There ought to be a good answer for that one, shouldn't there? We'll be right back.
 
-[00:22:39] Ross Mitchell:  
+[00:22:39] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:23:35] Art Bell:  
@@ -1114,8 +1114,8 @@ Well, I will refer the kindest thing that can be said is what the Washington Pos
 [01:08:50] Art Bell:  
 All right, Doctor, stay right there. Take a break. It'll be about four or five minutes. We'll be back with more. Apollo 14 astronaut Dr. Edgar Mitchell is our guest, and he's written a book. Get a pencil, get a paper, because he's going to offer you an opportunity to get an autographed copy of his book, dedicated autographed copy. You'll never get that chance again. We'll be right back.
 
-[01:09:54] Ross Mitchell:  
-On the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
+[01:09:54] Ross Mitchell (recording):  
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [01:10:16] Art Bell:  
 Once again, here I am. Good morning, everybody. Back to Apollo fourteen astronaut Doctor Edgar Mitchell in a moment.  All right, back now to Florida and my guest, Doctor Edgar Mitchell, Apollo 14 astronaut. Doctor, this question does not relate to you because of the nature of your crew on Apollo 14, so don't take it that way. But one day, if America is to ever, or any nation on this globe, I guess, is ever to launch a spacecraft to elsewhere, truly to elsewhere, beyond our system, in what will be a very long spaceflight, there may have to be generations, literally, of people to accomplish that fact, unless we can start moving a lot faster than light. Toward that end, I would think that NASA would have, but wouldn't talk about, a great interest in whether it would be possible to procreate in space, or the nature of procreation, and that leads to whether there's ever been sex in space, and we talked about that one night. And you seem like person to ask. Do you think there has been?
