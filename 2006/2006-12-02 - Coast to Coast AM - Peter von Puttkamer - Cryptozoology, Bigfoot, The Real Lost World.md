@@ -242,7 +242,7 @@ And it was really my love of Native American mythology and my belief in their, y
 Well, some of it may be. It's you know, it's separating the wheat and the chaff. Yeah, usually really strong myths that survive generation after generation after generation have some basis in fact. They didn't just start from nothing. There's a reason for them. So I guess I guess that you operate on that principle, right?
 
 [00:45:58] Peter von Puttkamer:  
-Well, it's what got me into this, and then as I got into it, like with the Bigfoot, you know, research that we did, and we you know we actually got to work with the greats, you know, Peter Byrne and John Green and René Dahinden and Doctor Grover Krantz. So we we feature the four, you know, the horsemen of the
+Well, it's what got me into this, and then as I got into it, like with the Bigfoot, you know, research that we did, and we you know we actually got to work with the greats, you know, Peter Byrne and John Green and René Dahinden and Doctor Grover Krantz. So we we feature the four, you know, the Horsemen of Sasquatchery.
 
 [00:46:18] Art Bell:  
 Yeah yeah they're they're the greats, all right.
@@ -820,7 +820,7 @@ Goes back with her. You know, it takes a while to get. You mount an expedition, 
 I know.
 
 [01:50:10] Peter von Puttkamer:  
-So Hazel has to work with universities. She has to work with government you can imagine the bureaucracy in Venezuela to get through.
+So Hazel has to work with universities. She has to work with government agencies, and you can imagine the bureaucracy in Venezuela to get through.
 
 [01:50:18] Art Bell:  
 I can do better than imagine.
@@ -844,10 +844,10 @@ We're looking for things that are like planet Earth. But the fascinating thing i
 No, no, no. This is really a big discovery. Yeah. So, so she's. When when will the next expedition possibly occur?
 
 [01:51:44] Peter von Puttkamer:  
-Well, she's. I'm hoping that it's going to be within the next six months. I
+Well, she's. I'm hoping that it's going to be within the next six months. I mean, I know.
 
 [01:51:51] Art Bell:  
-Mean, I know. Do we get a good? Do we get a good look during this two-hour special at what you're talking about right now?
+Do we get a good? Do we get a good look during this two-hour special at what you're talking about right now?
 
 [01:51:57] Peter von Puttkamer:  
 Absolutely, yeah.
@@ -922,7 +922,7 @@ Oh my God!
 So we got to be careful, not just with the animals, but be very careful about when you meet people down there and stay. Well,
 
 [01:58:02] Art Bell:  
-Peter, I look. I've been telling Americans now for many years, before I left America on my latest adventure here, that Americans have just got to somehow or another get out and see some of the rest of the world. It it gives you such a different perspective on where you live and what you have to see some of the rest of the world. Don't you agree with that?
+Well, Peter, I - look. I've been telling Americans now for many years, before I left America on my latest adventure here, that Americans have just got to somehow or another get out and see some of the rest of the world. It it gives you such a different perspective on where you live and what you have to see some of the rest of the world. Don't you agree with that?
 
 [01:58:27] Peter von Puttkamer:  
 Yes, absolutely. And you know, Venezuela is a fabulous country. It it really is, and and as you know, Caracas is is got its problems. But when you get outside, you're going to see some of the most incredible scenery and beautiful places on the planet that you'll ever see. And of course, it helps to have a good person taking you there. We had previously worked with a guy named Juan Carlos Ramirez, this Akanan Tours, and they they help keep things organized, and they helped us find animals when we needed to film animals, and they were safety people, and they took care of us when we were rappelling down into caves and so on. So you you've got to have good local people.
@@ -1095,7 +1095,7 @@ Well, there's an interesting angle to that human version of the tale that it cou
 All right, but Peter, there's something I want you to hear. I don't have a lot of time before the break, but I'm told that we have that sound. So go ahead, folks, and play it. Let's hear. Now there you go. You ever hear anything like that, Peter?
 
 [02:18:12] Peter von Puttkamer:  
-I actually have heard a similar kind of sound in the in the the ones that Rick was using, and they're said to be, you know, come closer, closer by. You know, I just want to mention that we did pursue the D D tales and legends further. The same creatures that ended up bigfoot-like creatures that ended up in the book, The Lost World, and you know, told to the explorers, and and the follow-up really is this de Loys' ape. de Loys' ape was creature. The story is that there were two five foot tall ape like creatures that appeared at night at a camp very close on the border of Venezuela and Colombia. And this François de Loys shot one of them, and and there's a very famous photograph of it, and it appears much much bigger than any known ape in South America. And speaking of caves, I was able to track down some photographs of a prehistoric spider monkey like creature that is twice the size of de Loys' ape found in Brazil. And maybe Deloys shot one of these apes in the 1920s, a holdover, a prehistoric holdover.
+I actually have heard a similar kind of sound in the in the the ones that Rick was using, and they're said to be, you know, come closer, closer by. You know, I just want to mention that we did pursue the Didi tales and legends further. The same creatures that ended up bigfoot-like creatures that ended up in the book, The Lost World, and you know, told to the explorers, and and the follow-up really is this de Loys' ape. de Loys' ape was creature. The story is that there were two five foot tall ape like creatures that appeared at night at a camp very close on the border of Venezuela and Colombia. And this François de Loys shot one of them, and and there's a very famous photograph of it, and it appears much much bigger than any known ape in South America. And speaking of caves, I was able to track down some photographs of a prehistoric spider monkey like creature that is twice the size of de Loys' ape found in Brazil. And maybe Deloys shot one of these apes in the 1920s, a holdover, a prehistoric holdover.
 
 [02:19:34] Art Bell:  
 All right, hold it right there, Peter. Peter von Puttkamer is my guest. He's an adventurer. He's about to have some video on the Animal Planet 8 p.m. local time, December 10th. You don't want to miss it. From Manila in the Philippines, I'm Art Bell. Gville in Pompano Beach, Florida, says, " Hey, Art, I went to Google Earth, and I looked at it. Would you believe the mountain is completely hidden by clouds? What are the odds?" Peter von Puttkamer is my guest. He's the guy who did the show that'll be on December 10th, Animal Planet 8 o'clock. You don't want to miss it. It's a two-hour special, among other things, they found an organism that apparently eats silica. Eats silica. Now, if that's true, they've they've made a monstrous breakthrough. I mean, we just there are not that just can't be. So NASA is going to fund another expedition. Tomorrow night, Sean Carroll, senior research associate in physics at the California Institute of Technology, time travel, physics, astrophysics, cosmology, field theory, gravitation, that sort of thing. Tomorrow night, absolutely fascinating stuff. Art Bell, back to Peter in a moment.
