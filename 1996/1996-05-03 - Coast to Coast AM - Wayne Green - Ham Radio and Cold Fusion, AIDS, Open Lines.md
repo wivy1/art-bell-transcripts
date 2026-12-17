@@ -2389,7 +2389,7 @@ For example, copper. For example, silver, beryllium, boron, antimony, and so for
 All right, good Wayne. Stay right there. We'll be back to you after the break. Wayne Green is my guest, the editor of Seventy Three Magazine. If you have anything you want to ask or contribute, we are here. You're listening to the American CBZ Radio Network.
 
 [02:02:18] Ross Mitchell:  
-Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First-time callers can recharge Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
+Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [02:03:12] Art Bell:  
 Cold fusion at home? Anybody? We're going to roll over it again here in a minute. I'm getting all kinds of faxes. People want to know how to do it. We're about to tell you. Wayne Green.
