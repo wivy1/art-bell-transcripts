@@ -46,11 +46,8 @@ Right. Well, we're sure glad to have you and that voice-it never changes. We don
 [00:36:05] Art Bell:  
 Well, I am liable to miss a few buttons, actually.
 
-[00:36:08] Caller 1 (Sunshine):  
-I don't. I don't
-
-[00:36:10] Art Bell:  
-Even remember where they all are, frankly.
+[00:36:08] Art Bell:  
+I don't. I don't even remember where they all are, frankly.
 
 [00:36:13] Caller 1 (Sunshine):  
 Well, you'll have fun learning.
