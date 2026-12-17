@@ -5,13 +5,13 @@
 **Topics:** Witchcraft, Natural Magic, Open Lines  
 
 [00:00:12] Art Bell:  
-From the high desert and the great American Southwest, happy to all good evening and or good morning wherever you may be across this great land of ours, from the island of Guam out across the international date line, way out there, eastward to the Caribbean and the U.S. Virgin Islands, soon Puerto Rico as well, south into South America, north all the way to the pole, and worldwide on the internet. This is Coast to Coast AM. Good morning, I'm Art Bell, and I should like to welcome yet another affiliate. Let's see who have we got here. WAJR in Morgantown, West Virginia, 1440 on the dial in Morgantown, West Virginia. Hello to Dale Miller, the GM there, and Jim Stallings, the PD. Thank you for getting us on. As we continue our drive to five hundred, that's five zero zero affiliates. We're well on the way. Now, I should like to announce to radio stations while I'm thinking and remembering it. We began doing something about two weeks ago. I think it was about two weeks ago that all of you should know about. We began doing pre-feeds of the program so that radio stations can actually begin picking the program up at seven o'clock Pacific time, or ten o'clock Eastern time, or adjust for time zones in between, or way out there. In other words, we're beginning the show three hours earlier, which actually is the show from the night before. So that so many radio stations have asked for it, we've already got I don't know how many taking it, but a bunch already taking it. So we officially began doing prefeeds a couple weeks ago. It's been kind of a industry secret for a while. That's one way to hear more of the show a little bit earlier. So every day we prefeed the previous day's program for three hours, which means that if a radio station out there has a hole they want to fill, and some listeners have a show they want to hear. You can get it. You know we're on the same satellite channel, same everything except three hours earlier. So prefeeds, folks, listeners, program directors, board ops, notes to PDs, that kind of thing. Prefeeds are available now. Popular demand and all that stuff. All right. Well, do you remember I told you that this was actually some time ago now that when I was coming back from the Radio and Records Talk Convention that something really incredible happened. We were in between Baker, California, and Pahrump, and believe me, folks, when I tell you, that is, well, it's the desert of the sea, is what it is. It's the most amazing desert that you've ever seen in your life. You know, you pass a sign that says, "No services for 56 miles" or whatever, and they mean that. I mean, there is nothing. There is not a human being. There is nothing. There you are just driving in desert. Period. You don't see. There's no homes. There are no businesses. There is nothing. It's a serious Western American desert. Now, we came back from Los Angeles, drove back from Los Angeles this kind of back way, coming through this incredible country, and my wife and I were driving about. I think we were coming through this area, which is oh, I don't know, maybe 40 or 50 miles from home, maybe a little less. At about 5:30 in the morning, it was an incredible morning last Sunday. Oh my God, what a morning! The moon was up above the horizon, and when we were coming through this part of the desert, we've been getting a lot of rain, too damn much rain in the desert. Not supposed to get this much rain in the desert, but when that occurs, great areas of dry lake beds fill up with water, albeit two or three inches of water. But when I say a lot of water, I mean miles and miles and miles of water. It's awesome to see in the desert. It's just absolutely awesome. And here we are winging it along at more miles per hour than I should have been doing, no doubt, at that time of the morning. Actually, let's see. They can't get me for what I say, right? About 95 miles an hour. We're clipping along, and I'm in the Firebird Trans Am, and I look out my window to the left, and I see the most awesome thing that I've ever seen in my whole life. This moonlit desertscape with the mountains in the background and this sea of water-it's a magical scene. I'm telling you, it's an absolutely magical scene. Now, photographs never do this kind of thing justice because the you know a photographer just can't take in as much as the eye can take in. But I thought, you know, I've got a camera with me, 35 millimeter. I've got to give it a try. So I stopped the car, pulled over the side of the road, stopped the car, and obviously it's dark, just only moonlight. And I thought, I wonder if I can open the shutter on this camera and get this shot, and you know it's so incredible. I mean, it's just absolutely. It stopped me whether I was going to take a photograph or not. It was so awesome, I just stopped and went, "Oh my God, look at that!" That it was that kind of a shot, and so I did. I stopped the car, turned off the engine, put the camera on the hood of my car, so that it would be held steady. Gingerly reached over and punched the shutter, and I did that many times, trying different angles, just hoping upon hope that maybe, maybe I'd get a usable shot. Well, today I got the photographs back. Ramona went and developed photographs, and by God, I got a real doozy. So it's on my website right now. I'm really proud of this photograph. In the foreground, you'll see a reflection of the Trans Am's hood, and you'll actually see the clouds, and then you'll see the moon up there, and you'll see everything lit, and you'll see this desert of the sea picture. So you're seeing the front part of the bottom part of the picture is a reflection of my hood. Then you see the highway, because I was pulled over. Then you see miles of desert. Then you see miles of water, and then you see the mountains. All of this lit by the only by the moon. It is, I think, an astounding photograph. I got it back today, and I went, yay! You know, rolls and rolls of film, and you get one big money picture. Well, this was the one big money picture, and I've got it up there right now. So if you go to my website, you can see it's pretty awesome. It's called the Desert of the Sea. And we all know where the Desert of the Sea came from, right? It came out of the mouth of a babe, Maggie. The Desert of the Sea.
+From the high desert and the great American Southwest, I bid you all good evening and/or good morning wherever you may be across this great land of ours, from the island of Guam out across the International Date Line, way out there, eastward to the Caribbean and the U.S. Virgin Islands, soon Puerto Rico as well, south into South America, north all the way to the pole, and worldwide on the internet. This is Coast to Coast AM. Good morning, I'm Art Bell, and I should like to welcome yet another affiliate. Let's see who have we got here. WAJR in Morgantown, West Virginia, 1440 on the dial in Morgantown, West Virginia. Hello to Dale Miller, the GM there, and Jim Stallings, the PD. Thank you for getting us on. As we continue our drive to 500, that's five zero zero affiliates. We're well on the way. Now, I should like to announce to radio stations while I'm thinking and remembering it. We began doing something about two weeks ago. I think it was about two weeks ago that all of you should know about. We began doing pre-feeds of the program so that radio stations can actually begin picking the program up at 7 o'clock Pacific time, or 10 o'clock Eastern time, or adjust for time zones in between, or way out there. In other words, we're beginning the show three hours earlier, which actually is the show from the night before. So that- so many radio stations have asked for it, we've already got I don't know how many taking it, but a bunch already taking it. So we officially began doing prefeeds a couple weeks ago. It's been kind of a industry secret for a while. That's one way to hear more of the show a little bit earlier. So every day we prefeed the previous day's program for three hours, which means that if a radio station out there has a hole they want to fill, and some listeners have a show they want to hear. You can get it. You know we're on the same satellite channel, same everything except three hours earlier. So prefeeds, folks, listeners, program directors, board ops, notes to PDs, that kind of thing. Prefeeds are available now. Popular demand and all that stuff. All right. Well, do you remember I told you that this was actually some time ago now that when I was coming back from the Radio and Records Talk Convention that something really incredible happened. We were in between Baker, California, and Pahrump, and believe me, folks, when I tell you, that is, well, it's the desert of the sea, is what it is. It's the most amazing desert that you've ever seen in your life. You know, you pass a sign that says, "No services for 56 miles" or whatever, and they mean that. I mean, there is nothing. There is not a human being. There is nothing. There you are just driving in desert. Period. You don't see. There's no homes. There are no businesses. There is nothing. It's a serious Western American desert. Now, we came back from Los Angeles, drove back from Los Angeles this kind of back way, coming through this incredible country, and my wife and I were driving about. I think we were coming through this area, which is oh, I don't know, maybe 40 or 50 miles from home, maybe a little less. At about 5:30 in the morning, it was an incredible morning last Sunday. Oh my God, what a morning! The moon was up above the horizon, and when we were coming through this part of the desert, we've been getting a lot of rain, too damn much rain in the desert. We're not supposed to get this much rain in the desert, but when that occurs, great areas of dry lake beds fill up with water, albeit two or three inches of water. But when I say a lot of water, I mean miles and miles and miles of water. It's awesome to see in the desert. It's just absolutely awesome. And here we are winging it along at more miles per hour than I should have been doing, no doubt, at that time of the morning. Actually, let's see. They can't get me for what I say, right? About 95 miles an hour. We're clipping along, and I'm in the Firebird Trans Am, and I look out my window to the left, and I see the most awesome thing that I've ever seen in my whole life. This moonlit desertscape with the mountains in the background and this sea of water-it's a magical scene. I'm telling you, it's an absolutely magical scene. Now, photographs never do this kind of thing justice because the you know a photographer just can't take in as much as the eye can take in. But I thought, you know, I've got a camera with me, 35 millimeter. I've got to give it a try. So I stopped the car, pulled over the side of the road, stopped the car, and obviously it's dark, just only moonlight. And I thought, I wonder if I can open the shutter on this camera and get this shot, and you know it's so incredible. I mean, it's just absolutely. It stopped me whether I was going to take a photograph or not. It was so awesome, I just stopped and went, "Oh my God, look at that!" That it was that kind of a shot, and so I did. I stopped the car, turned off the engine, put the camera on the hood of my car, so that it would be held steady. Gingerly reached over and punched the shutter, and I did that many times, trying different angles, just hoping upon hope that maybe, maybe I'd get a usable shot. Well, today I got the photographs back. Ramona went and developed photographs, and by God, I got a real doozy. So it's on my website right now. I'm really proud of this photograph. In the foreground, you'll see a reflection of the Trans Am's hood, and you'll actually see the clouds, and then you'll see the moon up there, and you'll see everything lit, and you'll see this desert of the sea picture. So you're seeing the front part of the bottom part of the picture is a reflection of my hood. Then you see the highway, because I was pulled over. Then you see miles of desert. Then you see miles of water, and then you see the mountains. All of this lit by the only by the moon. It is, I think, an astounding photograph. I got it back today, and I went, yay! You know, rolls and rolls of film, and you get one big money picture. Well, this was the one big money picture, and I've got it up there right now. So if you go to my website, you can see it's pretty awesome. It's called the Desert of the Sea. And we all know where the Desert of the Sea came from, right? It came out of the mouth of a babe, Maggie. The Desert of the Sea.
 
-[00:07:49] Maggie:  
+[00:07:49] Maggie (recording):  
 Hello, everybody. From the Desert of the Sea, this is Maggie. You want to take a ride?
 
 [00:07:57] Art Bell:  
-The Desert of the Sea. And so I've got a picture of the Desert of the Sea on my website right now. Pretty awesome stuff, I think. Take a look and let me know what you think. All right. So anyway, I've got that out of my system. It was a magical moment. You know, it was one of those moments that in life where you just stop, and I understand the photograph doesn't do it justice, but you just look out there and you go, "Oh my God, I love where I live. I love the desert. It's a strange place." But if you, no matter where you are in the nation, if you take a look at this, it will at least give you some insight into this rugged, incredible country that I live in out here. Let's see, Vermont votes to ban gay marriages. Less than a year after they had approved civil unions for same-sex couples, the state house today voted to explicitly outlaw gay marriage. Earthquake in El Salvador. Two powerful earthquakes, then two smaller ones rattled quake-stricken El Salvador today, causing people to flee out into the streets. They've about had it with earthquakes. There were no immediate reports of injuries or damage. Oh, CNN tonight, by the way, reporting our spring is going to be a very violent spring weather-wise, very violent. Daw. Anyway, they had a meteorologist on there, and they had a big story just prior to airtime, last hour before airtime, and they went through how it's going to be such a violent spring. Well, what is Mark been doing? Somebody sent me this, and I thought right on. Dow average one point on the Dow. Know this as I point out to you what I'm about to point out. One point on the Dow equals $400 million. One point on the Dow equals $400 million. So, on Monday we lost 450 points. On Tuesday we gained 90 points. On Wednesday we lost 320 points. On Thursday we gained 55 points. Some recovery, huh? $400 million per point. I thought tonight in what remains of this first hour, you know we've got Evelyn Paglini coming on next hour, and she is-believe me when I tell you-that Evelyn Paglini is the real McCoy. She is a witch, and we will examine not just the dark side, although, as you well know, I lean toward an interest in the dark side of witchcraft. Yeah, we're going to talk a lot about the dark side, actually, but we're going to ask a lot about witchcraft in general. President Bush has made some statements about Wicca that would certainly lead one to believe that he'd like to see it done away with as a religion, and as you know, I'm probably an agnostic, kind of an agnostic. I don't know. However, it seems to me that the Wiccans have every bit as much right to have their religion, their belief system, as the Catholics do, or the Mormons do, or anybody else does. Just because you don't like somebody's religion, is no reason to sort of declare it a non-religion. You know, like they want to take away Pluto's status as a planet, right? And they want to take away Wicca's status as a religion. I don't think I'm going for that one. But I thought maybe this hour, I got this really cool email from somebody who concocted headlines from the year 2051. Headlines from the year 2051. And so I thought I would ask all of you to come up with a headline that you think would be in the year 2051. That's an interesting year, 2051. I probably won't be here. Pretty safe bet I won't be here. Some of you will be here. Some of you will get close, and some of you can just imagine. What kind of headline could you imagine for the year 2051? Well, this the person who sent me this sent a number that I kind of like. Here's one for example. Imagine this headline: Texas executes last remaining citizen. Or another headline for the year 2051. It's kind of a good year to choose because in the year 2051, I think you can imagine what might be. It's not so far ahead that it escapes your projection from current trends. You know, you can project from current trends and look at here, look ahead. Even if you're not going to be here at the year 2051, and imagine what might be. Suppose by then we've made alien contact. This person says, "Here's the headline: Great and benevolent galactic ruler reveals that anal probes were quote just for fun end quote." Or how about Baltimore Rams defeat St. Louis Ravens? Pope Phil the Second settles custody battle with ex-wife. DC Zoo to receive rare cow. Ooh, that's an ominous headline when you think about it. DC Zoo to accept rare cow. Receive rare cow. Yeah, maybe by then it'd be like the pandas trying to mate them to keep them alive. Hoof and mouth disease, mad cow disease, decimated all the cows of the world sometime after 2006, and by 2051 they'll be in zoos and we'll be trying to artificially impregnate cows so we get more cows. Anyway, I thought if you had a headline for 2051, that might be fun this morning. Otherwise, open lines right until Evelyn Paglini in the next hour. First-time caller line, you're on the air. Good morning.
+The Desert of the Sea. And so I've got a picture of the Desert of the Sea on my website right now. Pretty awesome stuff, I think. Take a look and let me know what you think. All right. So anyway, I've got that out of my system. It was a magical moment. You know, it was one of those moments that in life where you just stop, and I understand the photograph doesn't do it justice, but you just look out there and you go, "Oh my God, I love where I live. I love the desert. It's a strange place." But if you, no matter where you are in the nation, if you take a look at this, it will at least give you some insight into this rugged, incredible country that I live in out here. Let's see, Vermont votes to ban gay marriages. Less than a year after they had approved civil unions for same-sex couples, the state house today voted to explicitly outlaw gay marriage. Earthquake in El Salvador. Two powerful earthquakes, then two smaller ones rattled quake-stricken El Salvador today, causing people to flee out into the streets. They've about had it with earthquakes. There were no immediate reports of injuries or damage. Oh, CNN tonight, by the way, reporting our spring is going to be a very violent spring weather-wise, very violent. Daw. Anyway, they had a meteorologist on there, and they had a big story just prior to airtime, last half hour before airtime, and they went through how it's going to be such a violent spring. Well, what has the market been doing? Somebody sent me this, and I thought right on. Dow average one point on the Dow. Know this as I point out to you what I'm about to point out. One point on the Dow equals $400 million. One point on the Dow equals $400 million. So, on Monday we lost 450 points. On Tuesday we gained 90 points. On Wednesday we lost 320 points. On Thursday we gained 55 points. Some recovery, huh? $400 million per point. I thought tonight in what remains of this first hour, you know we've got Evelyn Paglini coming on next hour, and she is-believe me when I tell you-that Evelyn Paglini is the real McCoy. She is a witch, and we will examine not just the dark side, although, as you well know, I lean toward an interest in the dark side of witchcraft. Yeah, we're going to talk a lot about the dark side, actually, but we're going to ask a lot about witchcraft in general. President Bush has made some statements about Wicca that would certainly lead one to believe that he'd like to see it done away with as a religion, and as you know, I'm probably an agnostic, kind of an agnostic. I don't know. However, it seems to me that the Wiccans have every bit as much right to have their religion, their belief system, as the Catholics do, or the Mormons do, or anybody else does. Just because you don't like somebody's religion, is no reason to sort of declare it a non-religion. You know, like they want to take away Pluto's status as a planet, right? And they want to take away Wicca's status as a religion. I don't think I'm going for that one. But I thought maybe this hour, I got this really cool email from somebody who concocted headlines from the year 2051. Headlines from the year 2051. And so I thought I would ask all of you to come up with a headline that you think would be in the year 2051. That's an interesting year, 2051. I probably won't be here. Pretty safe bet I won't be here. Some of you will be here. Some of you will get close, and some of you can just imagine. What kind of headline could you imagine for the year 2051? Well, this the person who sent me this sent a number that I kind of like. Here's one for example. Imagine this headline: Texas executes last remaining citizen. Or another headline for the year 2051. It's kind of a good year to choose because in the year 2051, I think you can imagine what might be. It's not so far ahead that it escapes your projection from current trends. You know, you can project from current trends and look at here, look ahead. Even if you're not going to be here at the year 2051, and imagine what might be. Suppose by then we've made alien contact. This person says, "Here's the headline: Great and benevolent galactic ruler reveals that anal probes were quote just for fun end quote." Or how about Baltimore Rams defeat St. Louis Ravens? Pope Phil II settles custody battle with ex-wife. DC Zoo to receive rare cow. Ooh, that's an ominous headline when you think about it. DC Zoo to accept rare cow. Receive rare cow. Yeah, maybe by then it'd be like the pandas trying to mate them to keep them alive. Hoof and mouth disease, mad cow disease, decimated all the cows of the world sometime after 2006, and by 2051 they'll be in zoos and we'll be trying to artificially impregnate cows so we get more cows. Anyway, I thought if you had a headline for 2051, that might be fun this morning. Otherwise, open lines right until Evelyn Paglini in the next hour. First-time caller line, you're on the air. Good morning.
 
 [00:15:10] Caller 1 (Chris):  
 Hello, Art.
@@ -35,13 +35,13 @@ All right.
 Who made the statement, or who has the theory that they may be aluminum particles?
 
 [00:15:27] Art Bell:  
-Well, of course, William Thomas, but from the chemists that he talked to. My understanding that fluoride is an aluminum. Actually, you see, it's not exactly a theory. They tested some material, and that's what that statement is. Seven times the amount of aluminum that should have been there. That was from rainwater. Rain water, sir.
+Well, of course, William Thomas, but from the chemists that he talked to. My understanding that fluoride is an aluminum. Actually, you see, it's not exactly a theory. They tested some material, and that's what that statement is. Seven times the amount of aluminum that should have been there. That was from rainwater. Rainwater, sir.
 
 [00:15:51] Caller 1 (Chris):  
 Are the particles small enough that they could be ingested?
 
 [00:15:55] Art Bell:  
-Oh, quite. I mean, obviously, if it's in rainwater, of course you could ingest them. In areas without municipal water supplies, they're thriving with fluoride. I don't know. I mean, the rain would fall. The rain would fall into the municipal water supplies, right? Yes, it would. But perhaps they're spraying in areas more that don't have municipal water supplies. Ah, actually, sir, if you listen carefully last night, they're spraying in all areas. I don't think we know of any area where they have not seen chemtrails. What I thought really was different last night, and which I'm willing to consider, is that we know we're in trouble with the weather. I'm looking at the CNN story, right last night. We know we're in trouble, so that our government would be doing something about it or trying to do something about it, I think, is rather logical. I mean, here we have a president who is not going to control emissions, decided to bring his prompts on that, and yet he knows that we've got to do something about the weather, not publicly, perhaps, because then there'd be a demand to stop the use of fossil fuels, and he doesn't want to do that. He's an oil guy. I understand that. So, we were talking about this last night, kind of throwing it around. If the president had one choice of a billion-dollar program to try and modify the weather, take it down a couple of degrees, and hundreds billions of dollars of economic damage on the other, what would he likely do? Wildcard line, you're on the air. Hello.
+Oh, quite. I mean, obviously, if it's in rainwater, of course you could ingest them. In areas without municipal water supplies, they're thriving with fluoride. I don't know. I mean, the rain would fall. The rain would fall into the municipal water supplies, right? Yes, it would. But perhaps they're spraying in areas more that don't have municipal water supplies. Ah, actually, sir, if you listen carefully last night, they're spraying in all areas. I don't think we know of any area where they have not seen chemtrails. What I thought really was different last night, and which I'm willing to consider, is that we know we're in trouble with the weather. I'm looking at the CNN story, right last night. We know we're in trouble, so that our government would be doing something about it or trying to do something about it, I think, is rather logical. I mean, here we have a president who is not going to control emissions, decided to break his promise on that, and yet he knows that we've got to do something about the weather, not publicly, perhaps, because then there'd be a demand to stop the use of fossil fuels, and he doesn't want to do that. He's an oil guy. I understand that. So, we were talking about this last night, kind of throwing it around. If the president had one choice of a billion-dollar program to try and modify the weather, take it down a couple of degrees, and hundreds of billions of dollars of economic damage on the other, what would he likely do? Wildcard line, you're on the air. Hello.
 
 [00:17:37] Caller 2 (John):  
 Yeah. Good evening, Art. It's John, Scottsdale. How are you?
@@ -68,7 +68,7 @@ Well, I'll be out of a job.
 Really?
 
 [00:18:50] Caller 2 (John):  
-But until then, that that invitation stands, buddy.
+But until then, that invitation stands, buddy.
 
 [00:18:54] Art Bell:  
 Invitation?
@@ -140,7 +140,7 @@ Well, you know, I know you're doing open lines. I was on a flight from Florida u
 Really? On the way up. Did the pilot see it?
 
 [00:20:08] Caller 3:  
-Well, I don't know. I asked the flight attendant. Students, look at this! Oh my God, it's on the wing. Well, it wasn't on the wing. I'm not going to exaggerate, but it was very close to the aircraft.
+Well, I don't know. I asked the flight attendant, "Stewardess, look at this! Oh my God, it's on the wing." Well, it wasn't on the wing. I'm not going to exaggerate, but it was very close to the aircraft.
 
 [00:20:23] Art Bell:  
 Pounding on the window!
@@ -173,7 +173,7 @@ What did it look like?
 It was triangular.
 
 [00:20:46] Art Bell:  
-If it was triangular, of course it didn't look like an airplane. I mean, what's the matter with that stewardess? Sheesh. Let me see. Do I have any more? Let's see. How about this? It was the ashtrays.
+If it was triangular, of course it didn't look like an airplane. I mean, what's the matter with that stewardess? Sheesh. Let me see. Do I have any more? Let's see. How about this? It wasn't the cigarettes. It was the ashtrays.
 
 [00:21:33] Art Bell:  
 Good morning. We're doing headlines from the year 2051. There's another one suggested. Court clears AOL, Time Warner, GE, Disney, Cisco, Ford, RJR, Nabisco, Exxon, Mobil, Clear Channel Radio of Monopoly charges. Ah, let's see. Wildcard line, you're on the air. Hello,
@@ -191,7 +191,7 @@ Yeah. First of all, I had a funny little headline, kind of involving cows.
 Cows, yes.
 
 [00:22:19] Caller 4 (Eric):  
-Last cow put down. Whoppers no longer offered at $19.99. 19.
+Last cow put down. Whoppers no longer offered at $19.99.
 
 [00:22:27] Art Bell:  
 I suppose by then they might be. Huh. I would think so.
@@ -212,7 +212,7 @@ You can't even imagine. It was an unusual opportunity.
 How you even got there with that government?
 
 [00:23:01] Art Bell:  
-Well, doctors, Doctor Zahi Hawass, who runs Giza with an iron fist, and baby, I mean an iron fist. Nobody gets in the way of that guy.
+Well, doctors- Doctor Zahi Hawass, who runs Giza with an iron fist, and baby, I mean an iron fist. Nobody gets in the way of that guy.
 
 [00:23:10] Caller 4 (Eric):  
 He actually pulled up some of the recent photos as well, with Ramona standing out when you were taking a second trip down.
@@ -299,13 +299,13 @@ Now this.
 But I mean that still is a future though.
 
 [00:26:43] Caller 5:  
-The third secret. How close? The third secret was revealed by a gentleman by the name of Bill Gertz of the Washington Times and Charles Smith of `Softwar.net`, who have been following what the Russians have been doing for the last four or five years. Oh yes. And they have been building large underground.
+The third secret. How close? The third secret was revealed by a gentleman by the name of Bill Gertz of the Washington Times and Charles Smith of `softwar.net`, who have been following what the Russians have been doing for the last four or five years. Oh yes. And they have been building large underground.
 
 [00:27:05] Art Bell:  
 Yeah, they've been doing that for a long time.
 
 [00:27:06] Caller 5:  
-Yes, for two hundred, two hundred and fifty thousand people.
+Yes, for 200,000, 250,000 people.
 
 [00:27:09] Art Bell:  
 All right. Let's jump to the fourth one.
@@ -341,13 +341,13 @@ Exactly.
 Whereas they could carry us live and carry sports the rest of the time. So the appeal would be to have people call up and say, "Hey, we don't want it 24 hours a day. Sports are fine. Give us something else at night."
 
 [00:29:02] Caller 6 (Dan):  
-Exactly. I called the station and I complained, and I got a voicemail, and I didn't get a call back. So I wanted to ask if there's any other listeners out there from the Greater Halifax Metro area, and I know there's a few that called because the receptionist told me there's been a few, but more should call in because we hate to lose you. It's like a bastion of freedom we're going to lose here. So
+Exactly. I called the station and I complained, and I got a voicemail, and I didn't get a call back. So I wanted to ask if there's any other listeners out there from the Greater Halifax Metro area, and I know there's a few that called because the receptionist told me there's been a few, but more should call in because we hate to lose you. It's like a bastion of freedom we're going to lose here. So-
 
 [00:29:23] Art Bell:  
 Flood the radio station.
 
 [00:29:25] Caller 6 (Dan):  
-That's what I'm hoping
+That's what I'm hoping.
 
 [00:29:26] Art Bell:  
 With calls. Yeah, calls. I take things literally sometimes. With calls. I mean, really, it does just make common sense. What I'm saying really does make common sense. Sports.
@@ -362,7 +362,7 @@ Really?
 Yep.
 
 [00:29:40] Art Bell:  
-All right. Well, call now, folks in Nova Scotia. Save us. Save the. All right.
+All right. Well, call now, folks in Nova Scotia. Save us. Save the program. All right.
 
 [00:29:46] Caller 6 (Dan):  
 Thank you.
@@ -407,13 +407,13 @@ Yeah. Oh, okay. Sometimes tried to get you last night, but I didn't hear you in 
 Well, I wasn't there last night, and even on the best of nights on seventy five, that's going to be a pretty long haul.
 
 [00:31:00] Caller 7:  
-Yeah, it should be. But we could do it. Anyway, I have two two things. First of all, you were talking about chemtrails last night.
+Yeah, it should be. But we could do it. Anyway, I have two things. First of all, you were talking about chemtrails last night.
 
 [00:31:09] Art Bell:  
 Yes.
 
 [00:31:10] Caller 7:  
-And considering that I'm a pre baby boomer, I can remember from when I was a child. I don't remember how young I was at the time, but you came from a baby deficit time then. Yeah. Okay. Anyway. I can remember the contrails in the air and maintaining their shape for very very long periods of time. Mmm. Maybe twenty minutes.
+And considering that I'm a pre baby boomer, I can remember from when I was a child. I don't remember how young I was at the time, but you came from a baby deficit time then. Yeah. Okay. Anyway. I can remember the contrails in the air and maintaining their shape for very very long periods of time. Mmm. Maybe 20 minutes.
 
 [00:31:45] Art Bell:  
 Oh yeah, well, depending on the atmosphere, that can certainly occur. It can still occur today, but chemtrails are a very different story from a white puffy little contrail. Very different. I mean, the sky can turn dirty, oily. You can get rainbow effects in the sky, that sort of thing, indicating there's a lot more in it than just you know, water mist.
@@ -431,7 +431,7 @@ And I couldn't determine from those pictures, anything different than what I'd s
 Now, I am a baby boomer. I was born in '45. But contrast.
 
 [00:32:24] Caller 7:  
-No no no no no. Your if you were born in '45. I'm pre baby boom. Yeah, unless you were.
+No no no no no. You're- if you were born in '45. I'm pre baby boom. Yeah, unless you were.
 
 [00:32:31] Art Bell:  
 Well, I'm kind of on the cusp of the baby boomers. I mean, my mom was in the Marine Corps, and my dad fought the Second World War, and I ended my mom's Marine career when I was born on Camp Lejeune, North Carolina. So, I was kind of like it's kind of like on the cusp of baby boomer.
@@ -530,7 +530,7 @@ Well, they claimed that they scanned every single person who went into the Super
 But they have a heck of a database of anybody that they did spray, if they did.
 
 [00:35:25] Art Bell:  
-Well, they claim, you know, they destroyed that database and the photographs. Do you believe them? No. Yeah, me either. Okay, I appreciate it, sir. First time caller line, you're on the air. Hello.
+Well, they claim, you know, they destroyed that database and the photographs. Do you believe them? No. Yeah, me either. Okay, I appreciate it, sir. First-time caller line, you're on the air. Hello.
 
 [00:35:36] Caller 10:  
 Hey, how you doing?
@@ -554,7 +554,7 @@ Probably.
 Hello.
 
 [00:36:09] Art Bell:  
-Doesn't that echo? Hello. Well, wildcard line, you're on the air. Hello.
+Doesn't that echo in the air? Hello. Well, wildcard line, you're on the air. Hello.
 
 [00:36:13] Caller 11:  
 Hello.
@@ -599,7 +599,7 @@ Now I was not aware that Hughes had a patent. Apparently they do. Evidently they
 Well, I'm not sure. Listen, I'm not sure that they're doing it. Nobody's sure that they're doing it. It's suggested because they found rainwater. You know, unless you actually go up there into what's called a chemtrail, the only other way you can do it is the way he said he did it. That's what he said. If you recall last night, that they analyzed rainwater that came through these chemtrails, and they found what seven times the amount of aluminum they should have.
 
 [00:38:23] Caller 11:  
-Correct. But let's assume that that they were using aluminum, atomized aluminum, just as Morton Thiokol called it, to stabilize the flame front on the compressors of jet engines. Might be. This would increase the output of the jet engine and make it more efficient.
+Correct. But let's assume that they were using aluminum, atomized aluminum, just as Morton Thiokol called it, to stabilize the flame front on the compressors of jet engines. Might be. This would increase the output of the jet engine and make it more efficient.
 
 [00:38:46] Art Bell:  
 It might.
@@ -662,7 +662,7 @@ It's an entire. Listen, I am out of time. I'm sorry. It's an entire burial area 
 Good morning. We're going to talk about witchcraft. So listen to me carefully. I mean real witchcraft. Some of it black witchcraft. If this kind of thing bothers you, turn the radio off. Go listen to a 24-hour sports station or something, 'cause this will offend you.
 
 [00:41:33] Art Bell:  
-I really want to take just one more moment for those stations that are joining us at this hour to go take a look at a photograph I'm really proud of. Here's what I wrote on the website by the photograph. It says, "This is the one in a million picture taken early Sunday morning, March 11th, 2001, as Ramona and myself returned from the Radio and Records Talk Seminar in L.A. Yes, we'll get those photographs up. By the way, folks, eventually. It was taken between Baker, California, and Pahrump, Nevada, at about 5:30 a.m. in the morning. In the distance, you can see about two or three inches of water covering the desert, lit by the moon. And I'm telling you, the hundreds or thousands of acres covered with two or three inches of water in the desert. The reflection of the clouds at the bottom of the picture that you see is my Trans Am, where I had the camera resting for a long exposure. I stopped. It took my breath away. I looked at this. I said, "Gotta get a picture of it. It's unbelievable." It's out in the middle of nowhere, and I got the. My God, I got the picture. It came out unbelievably. You can see the moon. You can see the clouds, all lit by the moon. You can see this incredible sea in the middle of the desert. It's an amazing photograph. So, if you go to my website, you just get there. You go to what's new, and you go to photo arts desert of the sea. Tell me if that isn't a pretty cool picture. It was absolutely magical. That's what we're going to talk about here shortly. Is magic. Somebody sent me this. Actually, Grace sent this. Grace says, "Boy, is she right? If you have cats, you'll understand exactly what I mean." It says, "Art, I don't know if anyone has ever mentioned this, but I was petting my cat the other day. She likes to have her head fully covered by your hand. A lot of cats like that, I know. And when I smooth down her face and ears toward the back of her head, I notice the general face shape and structure is very similar to many depictions of gray aliens. Has anyone ever commented on this? Try this with one of your cats. One, take one hand on either side of their face, smoothing the fur and the ears back. Voila! You've got something that looks exactly like an alien. Could this be why the ancients, the Egyptians, revered and worshipped cats? Were they given to us as a reminder, or perhaps as watchers for?" One more time, I'm going to warn you. If you're offended by discussions about witchcraft, go away. Here comes Dr. Evelyn Paglini, a practitioner in the occult and the supernatural, with over 30 years' experience. She was tested at Duke University, FRNM Foundation for the Research on the Nature of Man, by Dr. J. B. Rhine, Dr. Helmut Schmidt, Dr. J. Levy. She is a parapsychologist, psychic, Doctor of Divinity, founded the International Psychic Center in 1972. Teacher, lecturer, consultant, spiritual warrior. Called upon as an authority on the occult and the supernatural, set precedent in Texas. In fact, in the court system there, on a child abuse case with ritual overdoses. Worked as a law enforcement, worked with law enforcement rather on missing persons and murder cases. Many of her legendary cases were written in the country's leading news media, through the pages of the New York Post, the Chicago Tribune, Fate Magazine, has appeared on ABC, CBS, NBC. Born and raised in a family of century-old occultists and practitioners of natural magic, trained in natural magic by her grandfather from the age of four. She is Dr. Evelyn Paglini. Hi there, Evelyn.
+I really want to take just one more moment for those stations that are joining us at this hour to go take a look at a photograph I'm really proud of. Here's what I wrote on the website by the photograph. It says, "This is the one in a million picture taken early Sunday morning, March 11th, 2001, as Ramona and myself returned from the Radio and Records Talk Seminar in L.A." Yes, we'll get those photographs up, by the way, folks, eventually. "It was taken between Baker, California, and Pahrump, Nevada, at about 5:30 a.m. in the morning. In the distance, you can see about two or three inches of water covering the desert, lit by the moon." And I'm telling you, there were hundreds or thousands of acres covered with two or three inches of water in the desert. The reflection of the clouds at the bottom of the picture that you see is my Trans Am, where I had the camera resting for a long exposure. I stopped. It took my breath away. I looked at this. I said, "Gotta get a picture of it. It's unbelievable." It's out in the middle of nowhere, and I got the- my God, I got the picture. It came out unbelievably. You can see the moon. You can see the clouds, all lit by the moon. You can see this incredible sea in the middle of the desert. It's an amazing photograph. So, if you go to my website, you just get there. You go to what's new, and you go to photo arts desert of the sea. Tell me if that isn't a pretty cool picture. It was absolutely magical. That's what we're going to talk about here shortly. Is magic. Somebody sent me this. Actually, Grace sent this. Grace says, "Boy, is she right? If you have cats, you'll understand exactly what I mean." It says, "Art, I don't know if anyone has ever mentioned this, but I was petting my cat the other day. She likes to have her head fully covered by your hand. A lot of cats like that, I know. And when I smooth down her face and ears toward the back of her head, I notice the general face shape and structure is very similar to many depictions of gray aliens. Has anyone ever commented on this? Try this with one of your cats. One, take one hand on either side of their face, smoothing the fur and the ears back. Voila! You've got something that looks exactly like an alien. Could this be why the ancients, the Egyptians, revered and worshipped cats? Were they given to us as a reminder, or perhaps as watchers for?" One more time, I'm going to warn you. If you're offended by discussions about witchcraft, go away. Here comes Dr. Evelyn Paglini, a practitioner in the occult and the supernatural, with over 30 years' experience. She was tested at Duke University, FRNM Foundation for the Research on the Nature of Man, by Dr. J. B. Rhine, Dr. Helmut Schmidt, Dr. J. Levy. She is a parapsychologist, psychic, Doctor of Divinity, founded the International Psychic Center in 1972. Teacher, lecturer, consultant, spiritual warrior. Called upon as an authority on the occult and the supernatural, set precedent in Texas. In fact, in the court system there, on a child abuse case with ritual overtones. Worked as a law enforcement, worked with law enforcement rather on missing persons and murder cases. Many of her legendary cases were written in the country's leading news media, through the pages of the New York Post, the Chicago Tribune, Fate Magazine, has appeared on ABC, CBS, NBC. Born and raised in a family of century-old occultists and practitioners of natural magic, trained in natural magic by her grandfather from the age of four. She is Dr. Evelyn Paglini. Hi there, Evelyn.
 
 [00:46:09] Evelyn Paglini:  
 Hi. How are you, Art?
@@ -734,7 +734,7 @@ You said tens of thousands of years. How far back do you really think it goes?
 I have been told by my grandfather that he had text that dated back 576,000 years.
 
 [00:50:11] Art Bell:  
-Holy mackerel! There are a lot of Christians who think that the world not been around, but for about twenty thousand years.
+Holy mackerel! There are a lot of Christians who think that the world's not been around, but for about 20,000 years.
 
 [00:50:19] Evelyn Paglini:  
 Well, that's their world. They're not talking about continents and civilizations that have submerged, that have unfortunately leased weapons upon each other and destroyed themselves.
@@ -806,7 +806,7 @@ Makes sense. What can be done to a person? Let's just say you've got an enemy, s
 Well, the first thing to do is a cleansing and a shield of protection on yourself. In other words, you want to remove the negativity that has been sent. After removing it, you want to reverse it back to the sender. Then you want to put a shield of protection around you as well as any other member of your family, if they too happen to be receiving anything.
 
 [00:54:34] Art Bell:  
-All right, now let me stop you and ask you: this shield that you're putting up as you begin the process is this to protect against the person somehow acquiring knowledge of what you're doing and coming back at you, or is this to protect yourself from what's said to be natural about witchcraft, and that is that which you send out will come back times several.
+All right, now let me stop you and ask you: this shield that you're putting up as you begin the process, is this to protect against the person somehow acquiring knowledge of what you're doing and coming back at you, or is this to protect yourself from what's said to be natural about witchcraft, and that is that which you send out will come back times several times?
 
 [00:54:56] Evelyn Paglini:  
 No, no. If you have justification, if someone has been attacking you, if you are under psychic attack, then what you are doing is a cleansing, a reversal, and putting up a shield of protection so that you cannot be penetrated again. Therefore, that which has been blocking and stopping you or causing you harm or difficulty will not be able to penetrate the shield that you have built up.
@@ -863,7 +863,7 @@ Yes. Well, okay. What you can use is an herb like an holy herb or an archangel. 
 So then, if I were to tell you that I have, for years now, found little balloons full of black salt around my house in corners, you wouldn't be surprised about that.
 
 [01:00:01] Evelyn Paglini:  
-Not at all. It's supposed to be there, along with maybe a little bit of five finger grass, or maybe some boldo leaves, or even some rosemary. And you know what's so good about rosemary, Art? Not only can you use it as an herb to sprinkle in the corners of your home for protection, but you can grow rosemary.
+Not at all. It's supposed to be there, along with maybe a little bit of five finger grass, or maybe some boldo leaves, or even some rosemary. And you know what's so good about rosemary, Art? Not only can you use it as an herb to sprinkle in the corners of your home for protection, but you can grow rosemary outside of the home.
 
 [01:00:22] Art Bell:  
 Oh, yes, absolutely. Evelyn, hold on. We're already at the bottom of the hour. Little balloons full of black salt, others full of herbs. What is this? Never mind. Just leave it there. This is Coast to Coast AM.
@@ -950,7 +950,7 @@ Voodoo is real. Every magical practice is real. The intent of the practitioner, 
 Gotcha. All right. So then, the kind of magic that you practice probably wouldn't be pursued by too many people because they would suggest that the power itself, used in the way you say it can be used. I'm not suggesting you use dark magic all the time because I know you don't, but I know you can and have. So, not too many people would pursue it because they would consider it to be from the power derived from the dark side, as opposed to the Christian God.
 
 [01:07:16] Evelyn Paglini:  
-I can understand that, Art, because again, that is a fear of the unknown. They don't have the knowledge. They haven't taken the time to study. It's a discipline, and it takes years to understand and to master, and so they would stay away from it. And the more they stay away from it, the only people who gain that power are
+I can understand that, Art, because again, that is a fear of the unknown. They don't have the knowledge. They haven't taken the time to study. It's a discipline, and it takes years to understand and to master, and so they would stay away from it. And the more they stay away from it, the only people who gain that power are-
 
 [01:07:37] Art Bell:  
 The people who use it,
@@ -971,7 +971,7 @@ Same source of power,
 Same source of power. So in other words, power is neutral. The power is neutral. It is my intent. If I call upon the forces or the elements, and I can use, let's say they take the element of earth. All right, you can use it for prosperity. You can use it for strength. You can use it for so many positive things, and yet you can also destroy a person using Earth power and the force of it. So what you're doing is tapping into a vibration and an energy and a force, and you, as the practitioner, are doing the directing. Now you did some experiments, Art. Remember?
 
 [01:08:40] Art Bell:  
-I've done many experiments. You refer to
+I've done many experiments. You refer to-
 
 [01:08:43] Evelyn Paglini:  
 The experiments with your audience.
@@ -980,7 +980,7 @@ The experiments with your audience.
 Oh, those experiments, yes.
 
 [01:08:48] Evelyn Paglini:  
-And you watched them come to fruition
+And you watched them come to fruition-
 
 [01:08:51] Art Bell:  
 To the point where it scared the hell out of me. Yes.
@@ -1109,7 +1109,7 @@ You do,
 Yes I do.
 
 [01:18:06] Art Bell:  
-Are you convinced that all of the power that that that you derive with the actions that you take comes from God and not the devil, or does it not matter? Is it just power, not God's power, not the devil's power, but power?
+Are you convinced that all of the power that you derive with the actions that you take comes from God and not the devil, or does it not matter? Is it just power, not God's power, not the devil's power, but power?
 
 [01:18:26] Evelyn Paglini:  
 Depending on the realm you're in, I believe that all power comes from God, but I also believe that there is a power that evil has, and sometimes or most times God allows this evil to manifest, and so therefore, yes, there is forces of nature that you can tap into. There is the divine force or the God force that you can tap into, but there are those who choose the left hand path and would rather go into demonology, ceremonial ritualistic magic, where they are doing evocations and summations of demons and deities of the dark side.
@@ -1151,7 +1151,7 @@ Once again, back to Dr. Evelyn Paglini. Welcome back, Evelyn.
 Thank you.
 
 [01:22:27] Art Bell:  
-Evelyn, I know what you are. I have no questions in my mind about that. But I do know that when I was soliciting years ago for a witch, the Wiccans called me in force and emailed me in force and said you're out of your mind. There is no such thing. There are just Wiccans, and we will inevitably tonight get Wiccans who will call and take that that line that tact. They will say we are the only true witches. There's no witch as you describe. The I think I got cute. I used broom riding cauldron stirrer witch, but the kind of witch that you are, they claim you're a fraud. You don't exist.
+Evelyn, I know what you are. I have no questions in my mind about that. But I do know that when I was soliciting years ago for a witch, the Wiccans called me in force and emailed me in force and said you're out of your mind. There is no such thing. There are just Wiccans, and we will inevitably tonight get Wiccans who will call and take that line, that tact. They will say we are the only true witches. There's no witch as you describe. The- I think I got cute. I used broom riding cauldron stirrer witch, but the kind of witch that you are, they claim you're a fraud. You don't exist.
 
 [01:23:16] Evelyn Paglini:  
 Well, those people I would really like to hear on air only because I'd like to know their background and their history and their discipline. Because any true practitioner of any religion out there knows that you are dealing with a power and that power can be used positively or negatively. Period.
@@ -1199,7 +1199,7 @@ Do you think? I mean, we see a lot of people in this lifetime that are having te
 Yes, there's a very good possibility that karmically they are paying back for what they have done. Sometimes they will take on a malfunction or a disorder of the body, in order for them to gain the ground of the soul. Not only how do they handle the disease that has been placed upon them, or the malfunction or the disorder, but how are they treating other people around them? Are they making them pay? So, in other words, it is a growth cycle, and it can also be a karmic cycle.
 
 [01:26:42] Art Bell:  
-Paul in Iowa asks Evelyn, "How can one who whom is not a witch know whether or not they're under psychic attack from someone else? In other words, whether you're paying karmically for something that that occurred long ago, or whether you're on under a present psychic attack. How can you know?"
+Paul in Iowa asks Evelyn, "How can one who whom is not a witch know whether or not they're under psychic attack from someone else? In other words, whether you're paying karmically for something that occurred long ago, or whether you're on under a present psychic attack. How can you know?"
 
 [01:27:03] Evelyn Paglini:  
 Usually, a psychic attack will come out of the blue. It will last for a specific length of time.
@@ -1271,7 +1271,7 @@ In today's world, we do. It's prolific. It's happening more and more and more. A
 Yes, you have a oh, how do I put this? There are certain societies, organizations, lodges, etc., whose ultimate goal is the manipulation and control of the masses, the population. They are doing mind control and ritual to affect children as well as adults.
 
 [01:30:35] Art Bell:  
-It's apparently working
+It's apparently working.
 
 [01:30:36] Evelyn Paglini:  
 Very well, and on other scales, they are using it in order to control and manipulate the populace in big government, big organizations, big business, and they usually are doing it ritualistically and, unfortunately, at times sacrificially.
@@ -1283,13 +1283,13 @@ Well, you would imagine an opposite force. I don't know what that would be-the c
 Unfortunately, this is the times that evil is-I would say-running rampant. Certainly, personification of evil is rampant. It's showing its ugly head in more arenas than one.
 
 [01:31:34] Art Bell:  
-Ah, and there's no way to know what the future holds, is there? As a general question, is evil going to continue to triumph? Is it going to go on for years, or scores of years, or hundreds or thousands of years? Or
+Ah, and there's no way to know what the future holds, is there? As a general question, is evil going to continue to triumph? Is it going to go on for years, or scores of years, or hundreds or thousands of years? Or-
 
 [01:31:50] Evelyn Paglini:  
 Well, they certainly plan in the decades and the centuries. They are very heinous. They're not looking for the result of today. They are always looking to second, third, fourth generation. So I would have to say there is an increase of evil. There is an increase of manipulation.
 
 [01:32:12] Art Bell:  
-So then you really think that this very much this very real evil these sort of blank eyed children that are doing these horrible things that that we've never seen in society before that's a that's being done ritualistically by secret groups.
+So then you really think that this very much this very real evil these sort of blank eyed children that are doing these horrible things that we've never seen in society before that's a that's being done ritualistically by secret groups.
 
 [01:32:34] Evelyn Paglini:  
 That is correct. But what we also have going on is children of the light coming in. They have the sensitivities and the talents of old. They have precognition. They are able to foresee the future. They have sensitivities. They are able to speak with the dearly departed. In other words, there are children coming in with phenomenal talents.
@@ -1346,7 +1346,7 @@ It's the practitioner. If they're good enough, he's been had.
 If somebody wants to begin to practice in the realms that we're talking about this morning, how long will it take before if they begin a you know a systematic study pattern of study, how long will it take before they can reasonably begin exercising power?
 
 [01:36:54] Evelyn Paglini:  
-Quite honestly, Art, at level one immediately, with a little bit of knowledge, immediate results can be done. When you're getting into something that is greater, naturally, the discipline and the knowledge of other forces, entities, and beings should be done. The opportunity of knowing how to create a familiar or a thought form, where to infuse it, how to send it, how to have it on a time release that that's all discipline. But the average person out there, like I'm teaching, I'm giving them the edge on the ability to change their lives as well as to protect their family and their loved ones. Yes, that can be done immediately.
+Quite honestly, Art, at level one immediately, with a little bit of knowledge, immediate results can be done. When you're getting into something that is greater, naturally, the discipline and the knowledge of other forces, entities, and beings should be done. The opportunity of knowing how to create a familiar or a thought form, where to infuse it, how to send it, how to have it on a time release- that's all discipline. But the average person out there, like I'm teaching, I'm giving them the edge on the ability to change their lives as well as to protect their family and their loved ones. Yes, that can be done immediately.
 
 [01:37:35] Art Bell:  
 You mentioned familiar, and I know you were on the line before I brought you up in the first hour of the program. You heard me read something about cats, and remember they said put the cat's ears back, hold them back, and look at that cat. That cat looks exactly like an alien gray. I mean, they do look exactly like alien grays when you put their ears back. Now, cats are familiars. What's special about a cat? Why is a cat an interesting or powerful familiar?
@@ -1409,7 +1409,7 @@ Are you really?
 Yes, I am. I've been around a long time.
 
 [01:40:21] Art Bell:  
-I'm fifty. I'm fifty. I'm fifty-five. So you're pretty close, huh?
+I'm 50- I'm 55. So you're pretty close, huh?
 
 [01:40:26] Evelyn Paglini:  
 Yes, I am. I founded the International Psychic Center in 1972, so that gives you some idea.
@@ -1427,7 +1427,7 @@ Yes.
 And the question from Media, Pennsylvania-that's interesting. I went to school there. I lived in Media. Is the people that we're talking about here are trying their best to stamp out goodness? You could put it that way. He does. Well, because they hate goodness, because it reminds them, he says, of what they once were and had and lost, or should be innocent. In other words, they basically hate themselves. Is that fair? Do you think that's what the motivation is?
 
 [01:42:51] Evelyn Paglini:  
-I would say that maybe thirty or forty percent of those people would fall in that category, but when you are talking about ceremonial, ritualistic magic, blood sacrifices, that is not their intent. Their intent is to manipulate and to control the masses, and they will call upon any deity, any being that will give them that kind of power and knowledge. But
+I would say that maybe 30% or 40% of those people would fall in that category, but when you are talking about ceremonial, ritualistic magic, blood sacrifices, that is not their intent. Their intent is to manipulate and to control the masses, and they will call upon any deity, any being that will give them that kind of power and knowledge. But-
 
 [01:43:17] Art Bell:  
 I guess you know he's saying that in effect they're doing this because they have lost any goodness they once had.
@@ -1535,7 +1535,7 @@ That is correct. I have taken on Satanists. I have taken on voodoo priests, Hait
 How many of your students, Evelyn, progress into the kind of areas of knowledge that would be required to do these kind of battles. How many of your students, percentage-wise, progress that far or even want to?
 
 [01:51:10] Evelyn Paglini:  
-I would have to say a good twenty-five percent. Sometimes more. It depends.
+I would have to say a good 25%. Sometimes more. It depends.
 
 [01:51:15] Art Bell:  
 Really?
@@ -1598,7 +1598,7 @@ And I talk a lot about ghosts. And Evelyn, somebody brought something up to me t
 Yes, their spirit, their essence has remained. That is why I've always suggested people, when they move into a new home or a new apartment, that they cleanse it. There's the old saying, "Walls have ears." Well, if you've had a lot of sickness in a home, if you've had an awful lot of anger and fighting and arguing, what happens is that residue stays within the walls. The next people who move in, especially those who are highly sensitive, are going to be affected by it. And so, a cleansing is always necessary when you move into any place that is new.
 
 [01:56:43] Art Bell:  
-Well, that's really interesting. So then, you shouldn't just consider whether some old fellow hung himself from the rafters in the house you're about to buy. You ought to consider whether the couple who lived there was ripping and tearing at each other and fighting and throwing things and cursing each other the whole time they lived there. That would be
+Well, that's really interesting. So then, you shouldn't just consider whether some old fellow hung himself from the rafters in the house you're about to buy. You ought to consider whether the couple who lived there was ripping and tearing at each other and fighting and throwing things and cursing each other the whole time they lived there. That would be-
 
 [01:57:01] Evelyn Paglini:  
 Ooh, a tremendous energy field that is negative, and it will cause you to have arguments, sleepless nights, uneasiness, uncomfortability.
@@ -1616,7 +1616,7 @@ I never thought of any of that until you just now said it. But it does. If a liv
 It's the vibration and the energies that are left behind. Yes.
 
 [01:57:31] Art Bell:  
-That's why I like new houses. I think I love moving into homes where nobody has lived before. That's what I did in the case of this house, and it's worked out very well. It's just our vibrations are here, and they've been ninety-nine percent great ones, so I think there really is there is something to that. But what about the ground upon which the house sits?
+That's why I like new houses. I think I love moving into homes where nobody has lived before. That's what I did in the case of this house, and it's worked out very well. It's just our vibrations are here, and they've been 99% great ones, so I think there really is there is something to that. But what about the ground upon which the house sits?
 
 [01:57:53] Evelyn Paglini:  
 Oh, again, if you happen to have built a structure or a home on, let's say, a battlefield or an Indian burial ground or where an awful lot of people that had died from a plague, you're going to get that essence, that energy, back into that home. It makes no difference how much cleansing you do on the home; you have to appease the land, otherwise, it's going to continue manifestation.
@@ -1637,7 +1637,7 @@ Yes, because there is a reality to it, and there have been many lawsuits that ha
 I know it seems incredible that a court could rule based on something like that, and yet they have, and yet there are actual laws on the books about all of this today,
 
 [01:59:20] Evelyn Paglini:  
-And it shows you it exists, and
+And it shows you it exists, and-
 
 [01:59:22] Art Bell:  
 They're enforced. Well, I know all of this exists, and I wonder how the audience is going to react. Those who have been listening probably by now, Evelyn, are beginning to think, well, gosh, it does seem real. Magic is practical, magic is powerful, magic is real, and once you realize that, I guess it, it's gonna tug at a lot of what you believe, isn't it? Challenge a lot of what you believe.
@@ -1703,10 +1703,10 @@ Gotcha. All right. If people want to really know these things, if they really wa
 Well, first of all, the number is 818-783-2995.
 
 [02:04:37] Art Bell:  
-2995\.
+2995\. Now we have a link to your website, so they can also go up to `www.mysticalblend.com`, one word. All right.
 
 [02:04:39] Evelyn Paglini:  
-Now we have a link to your website, so they can also go up to `www.mysticalblend.com`, one word. All right. And also they can write to me at Paglini.
+And also they can write to me at Paglini.
 
 [02:04:55] Art Bell:  
 Oh, let me get this down. Paglini. That's P-A-G-L-I-N-I.
@@ -1751,7 +1751,7 @@ Okay, brown plain brown wrapper.
 If they instruct me to do so, absolutely, and several have.
 
 [02:06:47] Art Bell:  
-All right, all right. Here we go. First time caller line. You're on the air with Evelyn Paglini. Hello.
+All right, all right. Here we go. First-time caller line. You're on the air with Evelyn Paglini. Hello.
 
 [02:06:52] Caller 13:  
 Hello. I'm from Northern Illinois, and let me kind of explain what I've been doing lately. Sure. Pardon me. I've been kind of researching local satanic cult. I am not satanic, or I've not practiced satanic or anything. I do have a couple of friends that were into it and such, which is how I was able to.
@@ -1991,7 +1991,7 @@ Of course, you don't want them to be prosperous.
 No, you want yourself to be. So yeah, absolutely. Any business transaction, any contract, absolutely partnerships. If you want to bind partners to you, I mean, some of the clients that I have are. I mean, I have got celebrities matched up with the directors. I've got writers going with producers and distributors. So yes, it can be done.
 
 [02:24:03] Art Bell:  
-Okay, here we go back to the phones again. First time caller line, you're on the air with Dr. Paglini. Good morning.
+Okay, here we go back to the phones again. First-time caller line, you're on the air with Dr. Paglini. Good morning.
 
 [02:24:09] Caller 16:  
 Good morning, Mister.
@@ -2021,7 +2021,7 @@ I don't know what you were showing her, so I don't know how she did not gain.
 Yeah.
 
 [02:25:26] Evelyn Paglini:  
-In other words, maybe what you were exposing her to
+In other words, maybe what you were exposing her to-
 
 [02:25:29] Art Bell:  
 Scared her instead of informed her.
@@ -2111,7 +2111,7 @@ Well, I think he may have been associating with some people that were involved i
 Boy, is this one over the top! Holy mackerel! I have never heard of a person discovering a feral person in their basement. Just out of curiosity, we only have so much time. What's happened to this person?
 
 [02:29:16] Caller 17:  
-Well, that's what I still haven't found out. I don't know if he's passed on and there's still part of his ghost remaining, or if it's something
+Well, that's what I still haven't found out. I don't know if he's passed on and there's still part of his ghost remaining, or if it's something-
 
 [02:29:23] Art Bell:  
 In your basement.
@@ -2186,7 +2186,7 @@ Correct.
 Okay, thank you very much. Thank you.
 
 [02:34:01] Art Bell:  
-All right, thank you. In other words, knowledge in this area is power, absolute power, or absolutely power. I guess would be a better way to put it. And you're just going to have to find out what you can do. What if, Evelyn? What if it's not a specific curse? What if it's a it's really heavy karma? Because that that is going to be true sometimes, right?
+All right, thank you. In other words, knowledge in this area is power, absolute power, or absolutely power. I guess would be a better way to put it. And you're just going to have to find out what you can do. What if, Evelyn? What if it's not a specific curse? What if it's a- it's really heavy karma? Because that is going to be true sometimes, right?
 
 [02:34:25] Evelyn Paglini:  
 Yes, it is. And you can lessen karma. All right, and you can transfer it to another incarnation. I don't always suggest that, but it can be done.
@@ -2444,7 +2444,7 @@ When my clients make an appointment with me and I do a consultation, yes, becaus
 I see. Thank you very much.
 
 [02:52:31] Art Bell:  
-All right. Thank you very much for the call and take care. First time caller line, you're on the air with Doctor Paglini. Hello.
+All right. Thank you very much for the call and take care. First-time caller line, you're on the air with Doctor Paglini. Hello.
 
 [02:52:36] Caller 24:  
 Hello. Hello. Yeah, Houston, Texas. Yes, sir. I wanted to ask a question for Doctor Paglini. First question is kind of comical. What about the cat stealing the breath? I've got a cat that I heard earlier that you know certain animals, of course, can be manipulated to do whatever. But just a strict black cat.
@@ -2618,10 +2618,10 @@ Thank you.
 And here is this young lady with this incredible story, and we didn't have time to finish up. I and I don't know how you finish up with this kind of a story.
 
 [03:01:35] Caller 25 (Elaine):  
-Well, like I was telling you, my son just-he within ten hours he was dead, and the doctor said it was Waterhouse-Friderichsen syndrome. Now I've never heard of that since, or I never heard of it before. And then my next daughter, her boyfriend hung her.
+Well, like I was telling you, my son just- he- within ten hours he was dead, and the doctor said it was Waterhouse-Friderichsen syndrome. Now I've never heard of that since, or I never heard of it before. And then my next daughter, her boyfriend hung her.
 
 [03:01:54] Art Bell:  
-Good God! I imagine then that you attribute all this to
+Good God! I imagine then that you attribute all this to-
 
 [03:01:59] Caller 25 (Elaine):  
 Yes, I do.
@@ -2630,7 +2630,7 @@ Yes, I do.
 That which you didn't quite escape fully.
 
 [03:02:02] Caller 25 (Elaine):  
-Yes, yes I do. I've had other problems too because I've tried to call you several times, like when you were talking about the ghost, but I don't believe it's a ghost that's bothering me. I believe it's a demon. I don't know if it's the fear that I have in me. I've done trying to try to do some cleansing. I've used the sage. I don't. I'm just sitting here shaking like a leaf because it's not something I really like to talk about.
+Yes, yes I do. I've had other problems too because I've tried to call you several times, like when you were talking about the ghost, but I don't believe it's a ghost that's bothering me. I believe it's a demon. I don't know if it's the fear that I have in me. I've tried to do some cleansing. I've used the sage. I don't. I'm just sitting here shaking like a leaf because it's not something I really like to talk about.
 
 [03:02:30] Art Bell:  
 Evelyn, what does she do?
@@ -2645,7 +2645,7 @@ I can't remember anything.
 I would just to give me a call. I would like to talk to you personally, question you, and again, I will design something for you that will put a stop to it. Okay.
 
 [03:03:01] Art Bell:  
-First time caller line, you're on the air with Dr. Paglini. Good morning.
+First-time caller line, you're on the air with Dr. Paglini. Good morning.
 
 [03:03:07] Caller 26 (Wizard):  
 Hello. Hello. Yes. Oh, hi. Sorry about that. Yeah, it's Wizard here from Winnipeg.
@@ -2654,25 +2654,25 @@ Hello. Hello. Yes. Oh, hi. Sorry about that. Yeah, it's Wizard here from Winnipe
 Yes.
 
 [03:03:12] Caller 26 (Wizard):  
-I just want to throw in a couple words. I had some contention to the definition made regarding blood sacrifice being some sort somehow a benefit to a god. There's really nothing to be gained as a god from the sacrifice of the innocent. It's only through
+I just want to throw in a couple words. I had some contention to the definition made regarding blood sacrifice being some sort somehow a benefit to a god. There's really nothing to be gained as a god from the sacrifice of the innocent. It's only through-
 
 [03:03:30] Art Bell:  
 Not God, sir. Nobody said anything about God.
 
 [03:03:33] Caller 26 (Wizard):  
-Oh, I thought that she had said earlier that that there were these sacrifices were made to the gods. I'm sorry. Okay,
+Oh, I thought that she had said earlier that there were these sacrifices were made to the gods. I'm sorry. Okay,
 
 [03:03:42] Art Bell:  
 The belief. Let's talk about big, you know, God with big G versus gods, plural.
 
 [03:03:49] Caller 26 (Wizard):  
-Okay. Well, difference. Okay. Well, the idea that that some would have hold the idea that to sacrifice someone innocent would somehow be an appeasement to their God.
+Okay. Well, difference. Okay. Well, the idea that some would have hold the idea that to sacrifice someone innocent would somehow be an appeasement to their God.
 
 [03:04:00] Art Bell:  
 It brings power. That's what you said.
 
 [03:04:02] Caller 26 (Wizard):  
-Yeah. Right. Right. Exactly. And that that idea is only made through man's, which is a big. It's a big God argument, really. The God, the blood sacrifice thing, and it's done through man's inability to face elements of truth through our fears as ego, and I could give you a quick example of a sacrifice, but I don't. At the same time, I don't want to offend you, and that's part of the problem. It's real world situations like I'll give you a real-world example, and by all means, don't mean to offend anybody. And it's certainly nothing that, nothing like the fear that's already been presented. But an example would be, let's say in Iraq, a million, over a million people are denied medical treatment, and they die, and their children. And it's through our fears to face our mistakes as mere mortals, as man, as men who make mistakes, like particularly politically, because as a god, you recognize the ignorance that we all suffer from at one level or another. But as I say, it's through our fears to recognize that maybe we made a mistake denying medical treatment to people we claim are being repressed. Like if they're being repressed, why would you attack them, right? Or make them suffer any more hardships than they already go through? So it's being able to reason those and using reason and being of God or being of one of the universe has them as us. Like you say, us. Well, you're really including them. There's not really a them and us. It's everyone's included. So so those are the things and those are the ego. That's when the ego gets away because you think, well, am I telling Madeleine Albright she's not a nice person? Well, you know she is. She's a nice person.
+Yeah. Right. Right. Exactly. And that idea is only made through man's, which is a big. It's a big God argument, really. The God, the blood sacrifice thing, and it's done through man's inability to face elements of truth through our fears as ego, and I could give you a quick example of a sacrifice, but I don't. At the same time, I don't want to offend you, and that's part of the problem. It's real world situations like I'll give you a real-world example, and by all means, don't mean to offend anybody. And it's certainly nothing that, nothing like the fear that's already been presented. But an example would be, let's say in Iraq, a million, over a million people are denied medical treatment, and they die, and their children. And it's through our fears to face our mistakes as mere mortals, as man, as men who make mistakes, like particularly politically, because as a god, you recognize the ignorance that we all suffer from at one level or another. But as I say, it's through our fears to recognize that maybe we made a mistake denying medical treatment to people we claim are being repressed. Like if they're being repressed, why would you attack them, right? Or make them suffer any more hardships than they already go through? So it's being able to reason those and using reason and being of God or being of one of the universe has them as us. Like you say, us. Well, you're really including them. There's not really a them and us. It's everyone's included. So so those are the things and those are the ego. That's when the ego gets away because you think, well, am I telling Madeleine Albright she's not a nice person? Well, you know she is. She's a nice person.
 
 [03:05:46] Art Bell:  
 All right, sir. Hold it there. I'm not exactly sure where you were running. It got from the personal to the political to the world situation. Evelyn, I suppose to some degree there is that. I mean, there have been evil blood sacrifices made on national levels, haven't there?
@@ -2738,7 +2738,7 @@ Yes, this is Tristan. I'm calling from Houston.
 Yes, sir.
 
 [03:09:12] Caller 28 (Tristan):  
-Yes. I am a Wiccan of the Universal Wiccan variety. I had two things to mention. Actually, I'm glad that Mr. Ms. Paglini differentiated between her particular branch and generic Wiccans out there, in that hers is slightly different. I wouldn't want to cause too much confusion. There were basically pretty normal people. A lot of things can ritualistically be misunderstood if you were to say go into a Catholic mass or something like that and had no concept of what was going on, you know, a man in strange robes, blood in a chalice, eats flesh, you know, blood, you know, it's very macabre. I grew up Catholic. I understand the doctor Paglini grew up Catholic too, and understands that you know this is symbolic and it's not bad or evil. Of course, most of my family still is Catholic, and I've you know no problems with that.
+Yes. I am a Wiccan of the Universal Wiccan variety. I had two things to mention. Actually, I'm glad that Mr.- Ms. Paglini differentiated between her particular branch and generic Wiccans out there, in that hers is slightly different. I wouldn't want to cause too much confusion. There were basically pretty normal people. A lot of things can ritualistically be misunderstood if you were to say go into a Catholic Mass or something like that and had no concept of what was going on, you know, a man in strange robes, blood in a chalice, eats his flesh, you know, blood, you know, it's very macabre. I grew up Catholic. I understand Dr. Paglini grew up Catholic too, and understands that you know this is symbolic and it's not bad or evil. Of course, most of my family still is Catholic, and I've you know no problems with that.
 
 [03:10:17] Evelyn Paglini:  
 But the symbology still represents the body and the blood of a sacrificial lamb.
@@ -2747,19 +2747,19 @@ But the symbology still represents the body and the blood of a sacrificial lamb.
 True, true, and if and to actually to say that it's symbolic would get you excommunicated a while back, but the point is, is that if somebody went into that and completely didn't know what was going on, they would be extremely persecuted. But you know, it's just it's perspective.
 
 [03:10:41] Evelyn Paglini:  
-Well, that's different, honey, than taking a child's life, right? Draining the child's body of blood and then dismembering it, needing it,
+Well, that's different, honey, than taking a child's life, right? Draining the child's body of blood and then dismembering it and eating it.
 
 [03:10:50] Caller 28 (Tristan):  
-Right? Okay. The as far as that goes, that's the second point I wanted to address. The there was a book called Satanic Panic, and I forget the author's name, but you could probably do a search on it and find it. It's extremely good. It talks about how rumors get started, how they evolve psychologically, the want to believe in something malevolent or evil, it's the better safe than sorry psychological mechanism. There has been absolutely no factual, provable evidence of any of this at all, and people have done exhaustive studies on it. People continually shows like Geraldo and things like that originally broke a lot of these satanic kids are doing the satanic thing. Our government has infiltrated the cocaine or cocaine cartels and organized crime, but can't seem to crack into a bunch of teenagers in the woods doing satanic rituals and breeding farms, which nobody has ever been able to factually document. I understand it's it it's very sensational and it's you know it's a very interesting.
+Right? Okay. The- as far as that goes, that's the second point I wanted to address. The- there was a book called Satanic Panic, and I forget the author's name, but you could probably do a search on it and find it. It's extremely good. It talks about how rumors get started, how they evolve psychologically, the want to believe in something malevolent or evil, it's the better safe than sorry psychological mechanism. There has been absolutely no factual, provable evidence of any of this at all, and people have done exhaustive studies on it. People continually shows like Geraldo and things like that originally broke a lot of these satanic kids are doing the satanic thing. Our government has infiltrated the cocaine or cocaine cartels and organized crime, but can't seem to crack into a bunch of teenagers in the woods doing satanic rituals and breeding farms, which nobody has ever been able to factually document. I understand it's very sensational and it's you know it's a very interesting.
 
 [03:11:56] Art Bell:  
 All right, so in other words, you're saying it's you think it's a bunch of baloney that there is no such thing as satanic breeding farms and so on.
 
 [03:12:02] Caller 28 (Tristan):  
-If there was a woman who
+If there was a woman who-
 
 [03:12:04] Art Bell:  
-Is very is that correct? Is that the bottom line? Okay. Bottom line, no. Evelyn, you saying it's baloney?
+Is very is that correct? Is that the bottom line? Okay. Bottom line, no. Evelyn, he's saying it's baloney.
 
 [03:12:08] Evelyn Paglini:  
 Well, that's why I ask the people in your audience, who certainly were the witnesses, and those who have escaped from it and lived through it, to call. It's not just me saying it.
@@ -2774,7 +2774,7 @@ Thank God he hasn't. I've witnessed it. I have counseled people and tried to put
 All right, east of the Rockies, you're on the air with Dr. Paglini. Good morning.
 
 [03:12:41] Caller 29:  
-Hello. Hello. Hey. I tell my story now?
+Hello. Hello. Hey. Should I tell my story now?
 
 [03:12:46] Art Bell:  
 I don't know. What's your story? Where are you?
@@ -2825,7 +2825,7 @@ Well, what is happening to you?
 What's been going on my whole life, or what was the latest thing, or well, in general, I guess.
 
 [03:16:18] Art Bell:  
-Just we don't have a lot of time, so
+Just- we don't have a lot of time, so-
 
 [03:16:19] Caller 30:  
 Okay. Well, I think the thing that I don't like the biggest problem of all is I don't like the possession. I don't like when they show up, and usually they present themselves in some form and take over. And it's very hard to fight them out.
