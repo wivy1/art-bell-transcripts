@@ -275,16 +275,16 @@ All right, read me a definition of a free man.
 Okay, this comes. You can go to Black's Law Dictionary or Bouvier's Law Dictionary, and it says, "What is a free man? One who enjoys liberty, or who is not subject to the will of another." That's first one. Second, one who enjoys or is entitled to a franchise or peculiar privilege. That's from Noah's. the Webster's Dictionary, 1828.
 
 [00:32:18] Art Bell:  
-Which which definition do you subscribe to?
+Which definition do you subscribe to?
 
 [00:32:21] Caller 1:  
-Well, these are all part of the the same thing. Those those two team out of Webster's, I guess.
+Well, these are all part of the same thing. Those two came out of Webster's, I guess.
 
 [00:32:27] Art Bell:  
 Okay, one who enjoys a peculiar privilege. That's an interesting definition.
 
 [00:32:31] Caller 1:  
-Then in peculiar, it said God's peculiar treasure, Holy Scriptures. I don't know what that is, but anyway, okay. Let's go to Black's Law Dictionary. A person in the possession and enjoyment of all civil and political rights accorded to the people under a free government. Does that word "free government" ring a bell?
+Then in peculiar, it said God's peculiar treasure, Holy Scriptures. I don't know what that is, but anyway, okay. Let's go to Black's Law Dictionary. "A person in the possession and enjoyment of all civil and political rights accorded to the people under a free government." Does that word "free government" ring a bell?
 
 [00:32:58] Art Bell:  
 Yes, oh, it does, and I believe that ours is a free government, as close to the definition that is of one as exists in the world. And I've seen a lot of them.
@@ -302,37 +302,37 @@ Okay.
 Have you been to other countries? Have you seen other governments?
 
 [00:33:20] Caller 1:  
-Oh
+Oh, yeah.
 
 [00:33:21] Art Bell:  
-Yeah, you have. Which one have you seen that you regard as freer than ours?
+You have. Which one have you seen that you regard as freer than ours?
 
 [00:33:28] Caller 1:  
-Well, you know, you hear that kind of argument all the time. Well, no, do I answer the question?
+Well, you know, you hear that kind of argument all the time.
 
 [00:33:32] Art Bell:  
-Well, I'm. I mean, it's a good question, sir.
+Well, no, no, answer the question. Well, I'm. I mean, it's a good question, sir.
 
 [00:33:35] Caller 1:  
 Yes, it is, and I'm going to try to explain that.
 
 [00:33:37] Art Bell:  
-It's a relative term. There's no such thing as total, absolute freedom. There are rules and regulations wherever you go and whatever you do. So my question is, which government have you have you seen that would be freer?
+It's a relative term. There's no such thing as total, absolute freedom. There are rules and regulations wherever you go and whatever you do. So my question is, which government have you seen that would be freer?
 
 [00:33:49] Caller 1:  
-Well, I guess I could say this. I haven't been to China, but I just had a good friend who returned from there, and and he considered. I mean, you know, they're free. No, they're not. They're free to go where they want to, to do what
+Well, I guess I could say this. I haven't been to China, but I just had a good friend who returned from there, and he considered. I mean, you know, they're free. No, they're not. They're free to go where they want to, to do what they want to do.
 
 [00:34:04] Art Bell:  
-They want to do. No, they're not.
+No, they're not.
 
 [00:34:06] Caller 1:  
-They cannot own property. They cannot. Oh,
+They cannot own property. They cannot.
 
 [00:34:11] Art Bell:  
-Jeez. You know. You know. You better take. All right, listen. I want to thank. I can't take any more time. Now wait a minute.
+Oh, jeez. You know. You know. You better take. All right, listen. I want to thank. I can't take any more time.
 
 [00:34:16] Caller 1:  
-I have something that's very important that I'd like to get out to the public.
+Now wait a minute. I have something that's very important that I'd like to get out to the public.
 
 [00:34:19] Art Bell:  
 All right, get it out.
@@ -344,28 +344,22 @@ This is what's going on with LeRoy Schweitzer. He is currently in the Yellowston
 Yes.
 
 [00:34:27] Caller 1:  
-They are trying to book him
-
-[00:34:30] Art Bell:  
-And
-
-[00:34:30] Caller 1:  
-He is, I guess, exerting his constitutional rights not to be booked in. Right now, they
+They are trying to book him in, and he is, I guess, exerting his constitutional rights not to be booked in. Right now, they have.
 
 [00:34:41] Art Bell:  
-Have. What have they? What have they charged him with?
+What have they charged him with?
 
 [00:34:44] Caller 1:  
-Well, I guess though he was one of the two that was arrested at the at the.
+Well, I guess though he was one of the two that was arrested at the-
 
 [00:34:50] Art Bell:  
 I'm aware of that. Yes.
 
 [00:34:53] Caller 1:  
-Okay. They, I guess, writing bogus checks or whatever. That's
+Okay. They, I guess, writing bogus checks or whatever. That's the charge.
 
 [00:34:58] Art Bell:  
-The charge. I see. Well, indeed, you can be booked on such a charge. I mean, that's. Well,
+I see. Well, indeed, you can be booked on such a charge. I mean, that's. Well,
 
 [00:35:05] Caller 1:  
 That you can be booked if you allow yourself, but you don't have to be
@@ -373,21 +367,36 @@ That you can be booked if you allow yourself, but you don't have to be
 [00:35:09] Art Bell:  
 That. Another thing you got to volunteer for. All right, thank you very much for the call. What a bunch of tripe!
 
-So there is, I think, a fair and good example, and I'm glad we got it right here at the beginning of the program of exactly what we're dealing with, with the mentality we're dealing with. You've got to volunteer to be booked. And which which country is it that you see is freer than the U.S.? China. China. Of all the countries that he might have tried to pick as an example of something that's freer than the United States, China. You are out of your free man mind, sir. I've been to communist China. I know what China is, and there really is no other China, much as Taiwan would like to think otherwise. Having just talked to Bob, there's Hong Kong that's going back, and believe me, I've been to China, and if that's just absolutely beyond the pale, you don't have freedom of movement in China, you don't have freedom of political expression in China. They never heard of anything called the First Amendment in China. If they want to come search your house, brother, they don't need pieces of paper or court orders. They just come and do it. This man is mixed up, really mixed up. Don't try to feed me that one. China is about as free as as my cat Comet right now, locked in the bathroom.
+So there is, I think, a fair and good example, and I'm glad we got it right here at the beginning of the program of exactly what we're dealing with, with the mentality we're dealing with. You've got to volunteer to be booked. And which country is it that you see as freer than the U.S.? China. China. Of all the countries that he might have tried to pick as an example of something that's freer than the United States, China. You are out of your free man mind, sir. I've been to communist China. I know what China is, and there really is no other China, much as Taiwan would like to think otherwise. Having just talked to Bob, there's Hong Kong that's going back, and believe me, I've been to China, and if that's just absolutely beyond the pale, you don't have freedom of movement in China, you don't have freedom of political expression in China. They never heard of anything called the First Amendment in China. If they want to come search your house, brother, they don't need pieces of paper or court orders. They just come and do it. This man is mixed up, really mixed up. Don't try to feed me that one. China is about as free as my cat Comet right now, locked in the bathroom.
 
-Boy, where do people? Holy mackerel! Where do people come up with that kind of thing? China, China! Good Lord! Take a break from this for a second, then we'll go back to the phone lines. I'm holding my West of the Rockies line. That was really a good phone phone call, and don't get me wrong, sir. I appreciate you're having called, but I don't agree with one word of what you said, except maybe with respect to some of the definitions of what a free man is. But freedom is a relative thing, and I can assure you that relatively, we have a hell of a lot more of it here than there is in China. Geez.
+Boy, where do people? Holy mackerel! Where do people come up with that kind of thing? China, China! Good Lord! Take a break from this for a second, then we'll go back to the phone lines. I'm holding my West of the Rockies line. That was really a good phone call, and don't get me wrong, sir. I appreciate you're having called, but I don't agree with one word of what you said, except maybe with respect to some of the definitions of what a free man is. But freedom is a relative thing, and I can assure you that relatively, we have a hell of a lot more of it here than there is in China. Geez.
 
 [00:38:24] Art Bell:  
-Want to remind everybody that Richard Hoagland's photographs, in a repaired condition, in other words, properly posted, are now on the website. Be sure and see the Zond Russian photographs. They're quite impressive. I've had another communication from Mr. Hoagland. We'll get to that due time. Lots and lots and lots going on this morning. First time caller line. You're on the air.
+Want to remind everybody that Richard Hoagland's photographs, in a repaired condition, in other words, properly posted, are now on the website. Be sure and see the Zond Russian photographs. They're quite impressive. I've had another communication from Mr. Hoagland. We'll get to that in due time. Lots and lots and lots going on this morning. First-time caller line. You're on the air.
 
-[00:38:51] Caller 2:  
-Hi. Hi. All right. How you doing? Fine. Oh wow. Great. Hey. You know, it's been interesting. Your your show the last couple days about all this militia stuff.
+[00:38:51] Art Bell:  
+Hi.
+
+[00:38:52] Caller 2:  
+Hi. All right. How you doing?
+
+[00:38:53] Art Bell:  
+Fine.
+
+[00:38:54] Caller 2:  
+Oh wow. Great. Hey. You know, it's been interesting. Your show the last couple days about all this militia stuff.
 
 [00:39:01] Art Bell:  
-Well, there was a free man on the phone here a few minutes ago. Uh huh. What did you What did you get out of that?
+Well, there was a free man on the phone here a few minutes ago.
+
+[00:39:06] Caller 2:  
+Uh huh.
+
+[00:39:07] Art Bell:  
+What did you get out of that?
 
 [00:39:09] Caller 2:  
-Well, you know, I think that hopefully in this country we're still allowed to be able to express opinion and and go beyond what some people consider to be the norm.
+Well, you know, I think that hopefully in this country we're still allowed to be able to express opinion and go beyond what some people consider to be the norm.
 
 [00:39:20] Art Bell:  
 Well, I let him do that.
@@ -402,55 +411,49 @@ Wow. Well, how does that? You think that has to do with the free man?
 Well, kind of. I think that a lot of people in the country are really scared that there's a force out there that is trying to destroy the American government and destroy us as a nation, in order to implement a one-world government.
 
 [00:39:52] Art Bell:  
-Well, you you honestly think the the attention being given to Freemen by the FBI and so forth is part of this one-world government drive? You really believe that?
+Well, you honestly think the attention being given to Freemen by the FBI and so forth is part of this one-world government drive? You really believe that?
 
 [00:40:02] Caller 2:  
-Yeah, as in general, I really do.
-
-[00:40:05] Art Bell:  
-I
-
-[00:40:05] Caller 2:  
-Think that you know, if you like, read the the Communist Manifesto and the.
+Yeah, as in general, I really do. I think that you know, if you like, read the Communist Manifesto and the-
 
 [00:40:09] Art Bell:  
 How about just U.S. sovereignty? In other words, we're a nation made up of states, right? And I don't know what the hell this has to do with the world. To me, it has to do with the fact that people cannot set up little sovereign fiefdoms, kingdoms within that which was united long ago, called the United States of America, and it's not Boutros Boutros-Ghali going after the Freemen. It's the federal law enforcement people, sir.
 
 [00:40:40] Caller 2:  
-Well, one thing that that you and I cannot do, and that's confirm this racist stuff that we hear about this militia and and several other points. We really can't do that. You know, I'm
+Well, one thing that you and I cannot do, and that's confirm this racist stuff that we hear about this militia and several other points. We really can't do that. You know.
 
 [00:40:51] Art Bell:  
-Not even prepared to call them a militia, nor am I prepared to call the farmhouse a compound. That's what the media is doing.
+I'm not even prepared to call them a militia, nor am I prepared to call the farmhouse a compound. That's what the media is doing.
 
 [00:40:57] Caller 2:  
-I know. Yeah, it's interesting how they like to use the word compound. The reason why I wanted to ask you about that, this one world order thing, is because I have a something that's called a constitution for the Federation of Earth. Have you heard of that?
+I know. Yeah, it's interesting how they like to use the word compound. The reason why I wanted to ask you about that, this one world order thing, is because I have a something that's called a Constitution for the Federation of Earth. Have you heard of that?
 
 [00:41:10] Art Bell:  
-Yeah,
+Yeah.
 
 [00:41:11] Caller 2:  
 Yeah, it's a it's pretty interesting. It seems that these people I talk to the people that are organizing this and putting this out, and if anybody gets a chance, they really need to read this and understand that there is indeed a push to try.
 
 [00:41:24] Art Bell:  
-Why? I mean, it's absolute baloney. Why should anybody have to read it? Well, because there's not a constitution for the world. Hell, we can barely hold on to our own constitution in this country.
+Why? I mean, it's absolute baloney. Why should anybody have to read it? Well, because there's not a constitution for the world. Hell, we can barely hold on to our own Constitution in this country.
 
 [00:41:33] Caller 2:  
-Exactly. When you hear people talking about rewriting the constitution in this country after having taken an oath under God to protect that constitution, it would make you wonder, wouldn't
+Exactly. When you hear people talking about rewriting the Constitution in this country after having taken an oath under God to protect that Constitution, it would make you wonder, wouldn't it?
 
 [00:41:42] Art Bell:  
-It? Well, it would make me imagine that not too many of us are going to take oaths to protect a constitution of the world. That's baloney.
+Well, it would make me imagine that not too many of us are going to take oaths to protect a constitution of the world. That's baloney.
 
 [00:41:51] Caller 2:  
-Well, you know, Michael New fought that too, and he got court-martialed for.
+Well, you know, Michael New fought that too, and he got court-martialed for it.
 
 [00:41:55] Art Bell:  
-Michael New deserved to get court-martialed
+Michael New deserved to get court-martialed.
 
 [00:41:58] Caller 2:  
-For for not surrendering his sovereignty to the United Nations?
+For not surrendering his sovereignty to the United Nations?
 
 [00:42:01] Art Bell:  
-No, for not for not following orders.
+No, for not following orders.
 
 [00:42:04] Caller 2:  
 Well, when
@@ -462,13 +465,13 @@ Look, I was in the military. I know about that.
 As I did to uphold the Constitution. That's right.
 
 [00:42:11] Art Bell:  
-Excuse me. That's right. And PDD-25 made constitutional the order Michael New got. That
+Excuse me. That's right. And PDD-25 made constitutional the order Michael New got.
 
 [00:42:16] Caller 2:  
-Has made constitutional. What now? What Constitution are we talking about here?
+That has made constitutional. What now? What Constitution are we talking about here?
 
 [00:42:20] Art Bell:  
-The U.S. Constitution, sir. I've got to run. Under that Constitution, the president has the right, an executive authority, to do exactly what he did, and it is not. You know, a lot of us don't like what the UN is doing there, but it is not for the individual soldier to refuse orders. We'll be back. You
+The U.S. Constitution, sir. I've got to run. Under that Constitution, the president has the right, an executive authority, to do exactly what he did, and it is not. You know, a lot of us don't like what the UN is doing there, but it is not for the individual soldier to refuse orders. We'll be back.
 
 [00:44:08] Art Bell:  
 Good morning, everybody. It's good to be here. I'm Art Bell. Again, we're talking about the Freemen, and we'll get back to it in a moment. It's now the number one national story. Reuters, NBC did the first ten minutes of their newscast on it last night. It's now big story. 
