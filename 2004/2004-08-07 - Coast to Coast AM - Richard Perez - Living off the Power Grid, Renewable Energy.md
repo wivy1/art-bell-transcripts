@@ -625,7 +625,7 @@ That would be me. Yes.
 How are you, sir?
 
 [00:40:06] Art Bell:  
-Just biffy.
+Just spiffy.
 
 [00:40:08] Caller 11 (Dave):  
 This is Dave, Kenai.
@@ -867,7 +867,7 @@ Yes, large storage cell batteries. I can store about 65 kilowatt hours of energy
 That's excellent.
 
 [00:55:22] Richard Perez:  
-Right, and when you know, second third day of no sun and no wind, we start conserving, and then we start. You know, oh no, it's not time to back in the house. Oh no, it's not time to do the wash. It can wait till later, and you know, eventually, if the sun doesn't come out, we'll light up that gas generator. We'll burn it for two or three hours, and then everything goes on.
+Right, and when you know, second third day of no sun and no wind, we start conserving, and then we start. You know, oh no, it's not time to vacuum the house. Oh no, it's not time to do the wash. It can wait till later, and you know, eventually, if the sun doesn't come out, we'll light up that gas generator. We'll burn it for two or three hours, and then everything goes on.
 
 [00:55:47] Art Bell:  
 All right. Let me further ask: Do you take the output of the battery bank that you have, and then convert it into 110 volts or 240 or something like that? Do you have inverters? In other words,
@@ -897,7 +897,7 @@ And we have two refrigerator freezers. We have a home theater system. We have fi
 All right for you.
 
 [00:57:16] Richard Perez:  
-I mean, it's the house is cycling. Well, when we're getting the sun, and we don't really particularly have to pay attention to how much we're using, we can cycle 12 to 17 kilowatt hours of renewable energy every day, which is enough to power a downtown home. You know, with the possible exception of things like an electric stove. Our stove is run by propane. Our cook for heat. We use solar heat in the winter, and we use passive solar cooling in the summer.
+I mean, it's the house is cycling. Well, when we're getting the sun, and we don't really particularly have to pay attention to how much we're using, we can cycle 12 to 17 kilowatt hours of renewable energy every day, which is enough to power a downtown home. You know, with the possible exception of things like an electric stove. Our stove is run by propane, our cook stove. For heat, we use solar heat in the winter, and we use passive solar cooling in the summer.
 
 [00:57:54] Art Bell:  
 When you say you use solar heat, what?
@@ -1455,7 +1455,7 @@ Well, as far as the energy policy of George Bush, it was a total disaster. I mea
 You really believe that's true? Yeah. They talk a little vaguely about maybe energy prices coming down, perhaps after the summer, but by and large, you don't think that's going to happen, do you? You believe that the energy prices have gone up and they're going to keep going up and they're not going down again?
 
 [01:37:56] Richard Perez:  
-That's right. That's right. We have a worldwide natural gas shortage. We have a worldwide petroleum shortage. We're demanding more of it all the time. We've passed the peak of easy to get at stuff, to mine, easy to pump, easy to transport. It's going to get much, much more expensive, and in transportation particularly. Now, in electricity, well, here in America, we got a lot of coal, and we can keep mining it and we can keep burning it for a while. But the environmental effects of doing this are becoming increasingly obvious. The price of electricity has been going up. The new power plants that utilities have been installing are, by and large, gas-fired, and gas is going up.
+That's right. That's right. We have a worldwide natural gas shortage. We have a worldwide petroleum shortage. We're demanding more of it all the time. We've passed the peak of easy to get at stuff, easy to mine, easy to pump, easy to transport. It's going to get much, much more expensive, and in transportation particularly. Now, in electricity, well, here in America, we got a lot of coal, and we can keep mining it and we can keep burning it for a while. But the environmental effects of doing this are becoming increasingly obvious. The price of electricity has been going up. The new power plants that utilities have been installing are, by and large, gas-fired, and gas is going up.
 
 [01:38:50] Art Bell:  
 Richard, what's happening to oil is obvious. How closely linked to the price of oil is the price of electricity?
@@ -1581,7 +1581,7 @@ And it took some training on jackrabbit starts and jackrabbit stops. We don't do
 So it's giving you feedback all the time about how many miles per gallon you're. Yes. Oh, that's pretty cool.
 
 [01:45:01] Richard Perez:  
-That is extremely cool, and it's telling you when the electric motor is working, when the gas motor is working, yes. When the gas motor is charging the batteries, when regenerative braking, when you stop, if you hit the brakes a little bit, then the electric motor that's in there recharges the battery. In other words, you recoup some of the energy you expended on accelerating the vehicle when you decelerate. Now, if you stop the brakes real hard,
+That is extremely cool, and it's telling you when the electric motor is working, when the gas motor is working, yes. When the gas motor is charging the batteries, when regenerative braking, when you stop, if you hit the brakes a little bit, then the electric motor that's in there recharges the battery. In other words, you recoup some of the energy you expended on accelerating the vehicle when you decelerate. Now, if you stomp the brakes real hard,
 
 [01:45:29] Art Bell:  
 So wait a minute, let me get this straight. They capture the energy, and there would be energy in a stop,
@@ -1833,7 +1833,7 @@ Oh, a matter of weeks.
 A matter of weeks. Yeah. And I, what I mean, grounding to a halt. I mean, the eighteen-wheelers that haul stuff from point A to point B get to the point where there's no more diesel for them, or diesel at such price that it's not worth it. That's what I mean by grind to a halt.
 
 [02:05:46] Richard Perez:  
-Yes. Matter of weeks. And you know, we're getting a lot of our oil from South America, from Venezuela, from Colombia, and but this is not enough to keep you know every gas station pumping. We're at the cusp here. We're at the at a point of decision, if you will. We cannot long continue doing as we are doing now, and you know the consequences economically are immense. I mean, currently, you know, the U.S. government. I mean, we're not paying a set price at the gas pump. You know, it's like we're not paying a set price at our electric meter in our home. You know, currently the U.S. government is subsidizing the oil industry to the tune of $1.8 billion a year. Approximately half of the cost of your electric bill is concealed in your taxes. So you know we've been lulled into thinking that energy is a very cheap commodity. If you go to Germany or to Great Britain, you're going to find that gas is twice as expensive, electricity is twice as expensive. Why? Because you're paying for the actual cost of the energy. You're not subsidizing it through your taxes. Right. We've been lulled into thinking that this stuff is cheap and plentiful, when in fact it's not.
+Yes. Matter of weeks. And you know, we're getting a lot of our oil from South America, from Venezuela, from Colombia, and but this is not enough to keep you know every gas station pumping. We're at the cusp here. We're at a point of decision, if you will. We cannot long continue doing as we are doing now, and you know the consequences economically are immense. I mean, currently, you know, the U.S. government. I mean, we're not paying a set price at the gas pump. You know, it's like we're not paying a set price at our electric meter in our home. You know, currently the U.S. government is subsidizing the oil industry to the tune of $1.8 billion a year. Approximately half of the cost of your electric bill is concealed in your taxes. So you know we've been lulled into thinking that energy is a very cheap commodity. If you go to Germany or to Great Britain, you're going to find that gas is twice as expensive, electricity is twice as expensive. Why? Because you're paying for the actual cost of the energy. You're not subsidizing it through your taxes. Right. We've been lulled into thinking that this stuff is cheap and plentiful, when in fact it's not.
 
 [02:07:19] Art Bell:  
 And what would be the motivation of lulling us in this manner? Why?
@@ -2061,7 +2061,7 @@ That's right.
 All right, and a subscription, how much?
 
 [02:26:14] Richard Perez:  
-Twenty fifty a year, and that'll buy you six issues. We come out bi-monthly, and we're now in our sixteenth year of publication.
+$22.50 a year, and that'll buy you six issues. We come out bi-monthly, and we're now in our sixteenth year of publication.
 
 [02:26:21] Art Bell:  
 All right. Why, Richard, is the RV world so far ahead of the housing world in terms of alternative power and so forth? Well, I mean, they're miles ahead of them.
