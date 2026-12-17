@@ -1923,13 +1923,10 @@ No, it's it should be. But the the the wonderful goddess who works magical intri
 All right, west of the Rockies, you're on the air with Robert Ghost Wolf. Hi.
 
 [04:07:25] Caller 13 (Daniel):  
-Hello. This is Daniel calling from Sacramento, California.
-
-[04:07:28] Art Bell:  
-It's a talk Hoagland;
+Hello. This is Daniel calling from Sacramento, California. It's a Talk 650 KSTE.
 
 [04:07:31] Art Bell:  
-Robert Ghost Wolf. That's the way to do a promo.
+That's the way to do a promo.
 
 [04:07:33] Caller 13 (Daniel):  
 All right. First of all, I just wanted to say thank you to you. You're an inspiration to everyone out here who's listening.
@@ -1998,7 +1995,7 @@ I don't think hemp is going to save our civilization. I think that what's going 
 Let me ask you about something fairly recent. There was a recent court decision that said that members of the U.S. military service may use peyote as part of a religious ceremony if it is if that's in fact what it is, and they declared it to be so. And I just thought I'd get your reaction to that. Surprised were you surprised when you heard that?
 
 [04:13:52] Robert Ghost Wolf:  
-I wasn't really surprised. I feel it had to go that way because they had to support their own laws about the Native American Religious Freedom Act, which is kind of funny because number one, if I'm a Native American, why do I have to have religious freedom? And and what is a Native American? I mean, am I a Lakota or am I am I a Ojibwa or am I a Chochenyo or am I a Shoshone? I think that the paradox in that is, what does that have to do with the armed forces? And I think that we should look at the fact that, in my experience, from my experience, peyote is only one form of expression within many, many hundreds of expressions. Most of the Native American ways that I know don't have anything to do with the taking of the substance. So I would just like to say that we should use a lot of clarity with that. If peyote is part of their religious right, then they have a right to do that. I would just hope that the gunner wasn't using it when Hoagland; Robert Ghost Wolf.
+I wasn't really surprised. I feel it had to go that way because they had to support their own laws about the Native American Religious Freedom Act, which is kind of funny because number one, if I'm a Native American, why do I have to have religious freedom? And and what is a Native American? I mean, am I a Lakota or am I am I a Ojibwa or am I a Chochenyo or am I a Shoshone? I think that the paradox in that is, what does that have to do with the armed forces? And I think that we should look at the fact that, in my experience, from my experience, peyote is only one form of expression within many, many hundreds of expressions. Most of the Native American ways that I know don't have anything to do with the taking of the substance. So I would just like to say that we should use a lot of clarity with that. If peyote is part of their religious right, then they have a right to do that. I would just hope that the gunner wasn't using it when he was on duty.
 
 [04:15:01] Art Bell:  
 I hear that. Wildcard Line, you're on the air with Robert Ghost Wolf. Hi.
