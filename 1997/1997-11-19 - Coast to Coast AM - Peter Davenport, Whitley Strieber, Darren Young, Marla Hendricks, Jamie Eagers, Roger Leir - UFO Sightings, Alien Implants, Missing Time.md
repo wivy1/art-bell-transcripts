@@ -1432,7 +1432,7 @@ Doctor, we're way out of time.
 [02:53:33] Dr. Roger Leir:  
 Okay, Art. Thank you, and good night.
 
-[02:53:59] Ross Mitchell:  
+[02:53:59] Ross Mitchell (recording):  
 Art Bell is taking your calls on the Wild Card Line at area code 702-727-1295. That's 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [02:54:16] Art Bell:  
