@@ -560,7 +560,7 @@ Okay. Should be interesting to say the least, and I expect all of you out there 
 [01:12:10] Art Bell:  
 Obviously not. That was a man ahead of his time, too. John Lennon. And, you know, if you listen to the words, it really is the Matthew Alper song.
 
-[01:12:24] Ross Mitchell:  
+[01:12:24] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The Wild Card line is on the Premiere Radio Networks.
 
 [01:12:46] Art Bell:  
