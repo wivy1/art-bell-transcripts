@@ -2021,7 +2021,13 @@ No.
 West of the Rockies, you're on the air with Alex Collier. Hello.
 
 [02:45:22] Caller 15 (Rich):  
-Hi, Art. Hi. Rich in Alaska. I was an amoeba. I must have been an amoeba in a prior life because I don't remember it. Yeah.
+Hi, Art.
+
+[02:45:23] Art Bell:  
+Hi.
+
+[02:45:24] Caller 15 (Rich):  
+Rich in Alaska. I was an amoeba. I must have been an amoeba in a prior life because I don't remember it. Yeah.
 
 [02:45:29] Art Bell:  
 But where are you in Alaska?
