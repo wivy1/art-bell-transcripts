@@ -128,7 +128,7 @@ Yeah, this is Phil from Florida.
 Hi, Phil.
 
 [00:15:47] Caller 3 (Phil):  
-Hey, Art. First of all, buddy, you are the best man. We miss you. Rand Paul, he's too liberal for Fox. He's anti-war, so they don't want to give him any. Yeah,
+Hey, Art. First of all, buddy, you are the best man. We miss you. Ron Paul, he's too liberal for Fox. He's anti-war, so they don't want to give him any airtime. Yeah,
 
 [00:15:59] Art Bell:  
 But it's not
@@ -164,7 +164,7 @@ Hey, I got a question. Actually, two questions. If it's okay, sure. Okay, my fir
 No, I don't think I did that. But people want to boycott. You know, they want to boycott. I don't care what people do. I mean, if they're angry, you know, whatever.
 
 [00:17:33] Caller 4 (Tim):  
-Okay, okay. I was just wondering because if Coast listeners boycott Fox will panic. Honestly, you know, I'm
+Okay, okay. I was just wondering because if Coast listeners boycott Fox, Fox will panic. Honestly, you know, I'm
 
 [00:17:43] Art Bell:  
 Not. I've never been big on boycotts. You know, I just write them an email and say, "You guys suck."
@@ -188,7 +188,7 @@ Kimchi cure, yes.
 I'll ask him, but I don't think there's anything to that.
 
 [00:18:14] Caller 4 (Tim):  
-I don't know, but it was an AP, and you brought it up, and was on coast, and it seemed really interesting.
+I don't know, but it was an AP, and you brought it up, and it was on coast, and it seemed really interesting.
 
 [00:18:21] Art Bell:  
 I, I'll try to remember to ask. Yes, sir.
@@ -263,7 +263,7 @@ A little bit different, nevertheless, very, very important. Thank you very much 
 Hey, Art. How you doing?
 
 [00:23:17] Art Bell:  
-I'm doing okay. You're on a cell phone in a car, truck, or something.
+I'm doing okay. You're on a cell phone in a car, a truck, or something.
 
 [00:23:21] Caller 7:  
 Yes, is correct.
@@ -380,7 +380,7 @@ Hello, Art. This is Tommy from Seattle, KVI five seventy.
 Yes, sir.
 
 [00:32:03] Caller 11 (Tommy):  
-I want to wish you and yours long life and all the happiness you can stand.
+I want to wish you and yours a long life and all the happiness you can stand.
 
 [00:32:08] Art Bell:  
 Thank you.
