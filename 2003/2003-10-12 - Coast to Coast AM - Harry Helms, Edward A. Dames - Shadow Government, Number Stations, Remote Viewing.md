@@ -426,7 +426,7 @@ One of the engineers relayed eventually told me that the FCC said we're aware of
 Oh.
 
 [00:28:17] Harry Helms:  
-And the other one who knows some people who work up at the Nevada test site said, " It's actually some project they're working on out at S4."
+And the other one who knows some people who work up at the Nevada test site said, "It's actually some project they're working on out at S4."
 
 [00:28:27] Art Bell:  
 S4.
@@ -1164,7 +1164,7 @@ Remember a few years ago when Dean Kamen was coming out with this secret project
 You sure did. Yeah, you really did. That's right.
 
 [01:30:42] Edward A. Dames:  
-Okay. Well, I bring that up to show you how unlike the the children's sketches that you see in the Mind Devil Kids Kit over there and and that site, what we can do is is far more as adults who are trained is far more sophisticated. If you look in last month's Collector's Edition U.S. News & World Report of on spy stories, it was out all all month. On page 58, there's a two-page article on the former remote viewing unit. It's entitled " Clear Targets in the Mind's Eye," and you'll see a trained remote viewer sketching a piece of equipment at a top-secret former U.S.S.R. base. Well, that's that's what I'm talking about here. Let's use that and turn it on instead of let's say Microsoft's most secret new project or whatever, let's take a look at the People's Republic of China's most secret military weapon. Now, why do we know we're on that? Because many 20 years of using these, we know that these particular ways that we set up a problem, a cue, we call it.
+Okay. Well, I bring that up to show you how unlike the the children's sketches that you see in the Mind Devil Kids Kit over there and and that site, what we can do is is far more as adults who are trained is far more sophisticated. If you look in last month's Collector's Edition U.S. News & World Report of on spy stories, it was out all all month. On page 58, there's a two-page article on the former remote viewing unit. It's entitled "Clear Targets in the Mind's Eye," and you'll see a trained remote viewer sketching a piece of equipment at a top-secret former U.S.S.R. base. Well, that's that's what I'm talking about here. Let's use that and turn it on instead of let's say Microsoft's most secret new project or whatever, let's take a look at the People's Republic of China's most secret military weapon. Now, why do we know we're on that? Because many 20 years of using these, we know that these particular ways that we set up a problem, a cue, we call it.
 
 [01:31:50] Art Bell:  
 Yes.

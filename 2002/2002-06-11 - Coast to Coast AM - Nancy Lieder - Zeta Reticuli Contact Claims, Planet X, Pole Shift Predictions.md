@@ -1694,7 +1694,7 @@ Yep, yes, indeed, and they do mean to move inland away from the coast and have w
 Well, you know, I don't have my invitation yet. Do you?
 
 [02:17:36] Nancy Lieder:  
-The problem with this is that they're going to emerge from their bunkers and say, " Thank goodness, we, your government, have survived to help you." And what are the taxes going to be? Give me that bag of rice and beans that you have, and that's your taxes. Thank you very much. People are going to say, " Well, where were you? You let us know at the very last minute, if at all, right? And yet you stocked up for yourself." There are rumors that the military is stashing meals ready to eat in caves and trucks and
+The problem with this is that they're going to emerge from their bunkers and say, "Thank goodness, we, your government, have survived to help you." And what are the taxes going to be? Give me that bag of rice and beans that you have, and that's your taxes. Thank you very much. People are going to say, "Well, where were you? You let us know at the very last minute, if at all, right? And yet you stocked up for yourself." There are rumors that the military is stashing meals ready to eat in caves and trucks and
 
 [02:18:09] Art Bell:  
 Yeah.

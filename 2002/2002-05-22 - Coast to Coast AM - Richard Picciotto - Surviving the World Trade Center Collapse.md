@@ -1367,13 +1367,13 @@ Yeah, that's what I thought. It was hopeless. I mean, it was you know we explore
 Right.
 
 [01:52:00] Richard Picciotto:  
-So I was in contact with Mark, and I had this bullhorn that had a siren on it. It was a pretty loud siren. So every once in a while, I would tell him to just listen for the siren. I would have the siren sounding in the you know where we were, and it was loud. It was almost as loud as a siren on a fire engine. Oh. And they couldn't hear it. So I said, well, you know, you can't, you know, even though they could hear me on the radio on the handy talkie, they couldn't hear me. They couldn't hear the loud sirens, so I said, " You just have to move, and you know, wait 15 minutes, and I'll do it again."
+So I was in contact with Mark, and I had this bullhorn that had a siren on it. It was a pretty loud siren. So every once in a while, I would tell him to just listen for the siren. I would have the siren sounding in the you know where we were, and it was loud. It was almost as loud as a siren on a fire engine. Oh. And they couldn't hear it. So I said, well, you know, you can't, you know, even though they could hear me on the radio on the handy talkie, they couldn't hear me. They couldn't hear the loud sirens, so I said, "You just have to move, and you know, wait 15 minutes, and I'll do it again."
 
 [01:52:38] Art Bell:  
 Oh my God, what were you saying to the others at this point?
 
 [01:52:43] Richard Picciotto:  
-I was telling them that you know we made contact with someone, and then I was telling them that you know, and then I said, " Shut everything off." So you know, I'll be the main, you know, main communication to the outside world, basically.
+I was telling them that you know we made contact with someone, and then I was telling them that you know, and then I said, "Shut everything off." So you know, I'll be the main, you know, main communication to the outside world, basically.
 
 [01:53:00] Art Bell:  
 Yeah, but you were you know you were dealing with mostly other firemen, right? And this one civilian, so they pretty much knew what was up, too, didn't they?

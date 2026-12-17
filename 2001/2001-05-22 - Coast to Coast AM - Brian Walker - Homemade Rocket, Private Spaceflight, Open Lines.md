@@ -845,7 +845,7 @@ Well, I'd be aware of it from a number of different things. The onboard gyroscop
 Right.
 
 [00:52:54] Brian Walker:  
-That would be an indicator. Secondly, the ground control, which I'll be completely in touch with the ground crew the whole time. They would be able to say, " Hey, there's a problem."
+That would be an indicator. Secondly, the ground control, which I'll be completely in touch with the ground crew the whole time. They would be able to say, "Hey, there's a problem."
 
 [00:53:04] Art Bell:  
 Yeah.
@@ -3098,7 +3098,7 @@ Ah, you don't have to play.
 I didn't have. I don't have to play a flute. So.
 
 [02:49:09] Caller 17 (Margaret):  
-Yeah. Number three, another song that is perhaps not totally appropriate, but you might enjoy, Diana Gallagher, " A Reconsideration of Anatomical Docking Maneuvers in a Zero Gravity Environment."
+Yeah. Number three, another song that is perhaps not totally appropriate, but you might enjoy, Diana Gallagher, "A Reconsideration of Anatomical Docking Maneuvers in a Zero Gravity Environment."
 
 [02:49:26] Art Bell:  
 Well,

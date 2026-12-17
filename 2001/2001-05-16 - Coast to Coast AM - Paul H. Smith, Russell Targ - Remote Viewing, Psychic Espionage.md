@@ -194,7 +194,7 @@ I certainly don't think you can change the past. But all the modern data for spi
 If somebody were to find a way to manipulate an event in the past, we'd never know it, would we? In other words, I could pick anything. We've actually been investigating this on the program lately, thinking about it a little bit. That is to say, if something was changed in the past, it would change the whole timeline. Would suddenly move and become parallel, and everybody simply would not remember what did happen. They'd remember what the history books now say happened from the point of manipulation on.
 
 [00:22:37] Paul H. Smith:  
-There's an old philosophy thought experiment in which they say, " Well, what would happen if every distance in the universe was doubled overnight while everybody was asleep? If you woke up in the morning, would you be able to tell?" And of course, you know, philosophers have argued over that for years. The basic bottom line is, no, you wouldn't be able to tell because there's no point of reference.
+There's an old philosophy thought experiment in which they say, "Well, what would happen if every distance in the universe was doubled overnight while everybody was asleep? If you woke up in the morning, would you be able to tell?" And of course, you know, philosophers have argued over that for years. The basic bottom line is, no, you wouldn't be able to tell because there's no point of reference.
 
 [00:22:57] Art Bell:  
 That's correct.
@@ -761,7 +761,7 @@ Yep. Because it's an ability you already have. We don't make you more psychic. W
 Yes. But then you have to learn how to interpret the signal you're getting, as well.
 
 [01:13:36] Russell Targ:  
-Yeah, you certainly have to do that. But by showing people tricks to separate out the psychic signal from the mental noise, people can learn to do this surprisingly well. That I spent a decade sitting in the dark, paid for by the CIA, telling people, " Don't name the target. Just tell me what you're experiencing. What is the form? What is the shape? How do you feel about it? What's the color? Stop guessing." And to the extent that I could get a person to tell me about their experiences and not about what they think it is, that's the extent to which the person can do very well. So the surprise is, the secret is that there really isn't any secret.
+Yeah, you certainly have to do that. But by showing people tricks to separate out the psychic signal from the mental noise, people can learn to do this surprisingly well. That I spent a decade sitting in the dark, paid for by the CIA, telling people, "Don't name the target. Just tell me what you're experiencing. What is the form? What is the shape? How do you feel about it? What's the color? Stop guessing." And to the extent that I could get a person to tell me about their experiences and not about what they think it is, that's the extent to which the person can do very well. So the surprise is, the secret is that there really isn't any secret.
 
 [01:14:26] Art Bell:  
 Yeah. If a massive number of people began to do this worldwide, how would it change the world?

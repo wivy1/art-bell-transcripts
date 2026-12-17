@@ -302,7 +302,7 @@ Well,
 Of a personal nature.
 
 [00:23:04] Art Bell:  
-Maybe the government yesterday, somebody made an inquiry of somebody high up. Are they sure this is not a foreign terrorist action, and they said, " Well, no, we're not sure. Are you?"
+Maybe the government yesterday, somebody made an inquiry of somebody high up. Are they sure this is not a foreign terrorist action, and they said, "Well, no, we're not sure. Are you?"
 
 [00:23:20] Candice DeLong:  
 Well, I'm not sure, but that would surprise me. And if it is, I think it would turn out to be some lone wolf kind of renegade guy doing it. Let me tell you why I say that.
@@ -1474,7 +1474,7 @@ I think that we saw already some demonstration of stealthy capabilities, obvious
 We have a link right there, of course, as always.
 
 [01:50:53] Ray Alden:  
-So there's a very detailed plan, but the short answer is we would basically get investors. We're looking for $3 million in cash. Get investors, and we have a one-year development effort that would give something that we could put on the Navy's desk or put on the DARPA's desk, and say, " Here you go. Let's get busy with it."
+So there's a very detailed plan, but the short answer is we would basically get investors. We're looking for $3 million in cash. Get investors, and we have a one-year development effort that would give something that we could put on the Navy's desk or put on the DARPA's desk, and say, "Here you go. Let's get busy with it."
 
 [01:51:17] Art Bell:  
 Here you go. And you're telling me you could get there for $3 million? That's nothing.

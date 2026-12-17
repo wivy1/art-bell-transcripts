@@ -65,7 +65,7 @@ They just deciphered the genome. Yeah, that's been
 That's been weeks ago.
 
 [00:07:12] Art Bell:  
-I did. They did it way ahead of time. They said, " Wow, we really got done fast, much faster."
+I did. They did it way ahead of time. They said, "Wow, we really got done fast, much faster."
 
 [00:07:16] Zecharia Sitchin:  
 Well, we welcome that, of course. And they said that the human genome has about 30,000 genes, has about three billion letters of the DNA alphabet, but they are lumped into effective genes only about 30,000.
@@ -122,7 +122,7 @@ And I said, and I called it the case of Adam's alien genes. Now, if you ask thos
 In other words, they don't know.
 
 [00:11:53] Zecharia Sitchin:  
-Well, the Bible says that at some point the group the entity divine beings that the Bible calls Elohim, which is a plural word in Hebrew, should be translated gods, but usually translated God, with a capital G. That they talked to each other and said, " Let us fashion the Adam in our image and after our likeness."
+Well, the Bible says that at some point the group the entity divine beings that the Bible calls Elohim, which is a plural word in Hebrew, should be translated gods, but usually translated God, with a capital G. That they talked to each other and said, "Let us fashion the Adam in our image and after our likeness."
 
 [00:12:23] Art Bell:  
 That's right.
