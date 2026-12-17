@@ -2826,7 +2826,7 @@ All right then, stay right there. Austin, Texas. Once again, boy, we're lighting
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [02:36:48] Ross Mitchell:  
-Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
+Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [02:37:12] Art Bell:  
 Once again, here I am. Top of the morning, everybody. Back now to Austin, Texas, and I just got another fax from Austin. It's from Ken and Susan in Austin. Today, go home. And it says, Dear Art, fire ants, killer bees, and now chupacabras. What's next? Have you had fire ants and killer bees down there?
