@@ -19,7 +19,7 @@ About to go to war, huh? A lot of things obscuring the fact that we are about to
 
 Turning for a moment to the Abby Normal. What an incredible story today! I sat straight up when I saw this. Straight up because I knew exactly what it was. Some thought a terrorist missile, others thought an off-course alien spacecraft, perhaps, or I don't know. Some might say mosquito, but it's not that. The image caught on a videotape by a Fox 23 cameraman shooting background for weather stories on Sunday resembles, when it slowed, enlarged, and then paused, a fine rod with a small set of wings near each end. "The cameraman didn't notice it at the time," said Fox assignment editor Jeb Rowledge, I believe it is. But the tiny dark spot streaking across the frame, apparently above the clouds, caught his eye while editing the video of a plane taking off at Albany International Airport. The station showed the video to airport and Albany County sheriff's officials on Sunday night, and on Monday, local authorities asked the FBI to please take a look as well. "There's something on that videotape that is interesting, to say the least, but we don't have any idea what it is," said airport spokesperson Doug Myers. Well, I know what it is, and I would bet that a gazillion of you watching CNN today because they ran the story just about every hour on CNN headline news. I bet you know what it is too. There was no question. The second I saw it, I stopped the frame of video and looked, and I said, "Oh my God, that's a rod." Well, what's a rod? Those of you who have been with the program for a while know what a rod is. Jose Escamilla has been talking about them for a long time, and he's brought us pictures of exactly what you see in this frame of video. Jose maintains this is a living entity. This is a living thing that shares the planet with us, and that we generally cannot see these things, but Jose has caught them on tape. He's taken photographs and video of rods, incredibly good video, video every bit as good as that which aired on CNN all day long today. And we've done several shows on it in the past. I'm going to tap the shoulder of Jose Escamilla because obviously the second I saw this, I called the network, said get me Jose, called him and said Jose, was that a rod or what? And he said yeah, yeah that's a rod. So for those of you who are not familiar with rods, for those of you who simply would like to hear the reaction of Jose Escamilla to what was on CNN all day long today. We will on the half hour here go to Jose and find out, find out what he thinks. But I'm sure it was just like it was for me. I'm telling you, when I saw this thing, it did not take one second for my brain to register rod for the visual image going across the screen. The very second I saw it, my brain said rod, and I spoke to my wife, held the video, showed it to her, and she said, Oh, it's a rod. So, for those of you who have been following the story, Jose Escamilla's incredible story, you'll sort of get his reaction. For everybody else, prepare yourself. It's going to be a very, very interesting night. And regarding tomorrows and what he'll sing about in a moment, believe it, because they come real soon. Take it from one who knows.
 
-[00:22:26] Ross Mitchell:  
+[00:22:26] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255, east of the Rockies. 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [00:22:55] Art Bell:  
@@ -422,7 +422,7 @@ Exactly, it bears some relationship to the original thing. And this was what hau
 [00:59:04] Art Bell:  
 All right, hold that thought, Graham. We're here at the bottom of the hour, and so we'll take a break. And the story about Japan is equally fascinating because it probably leads right into the story about Cuba. My guest is Graham Hancock. We're talking about what's beneath our oceans, something perhaps long forgotten, but not entirely forgotten, because the words are still told by those charged with remembering them. I'm Art Bell.
 
-[01:01:07] Ross Mitchell:  
+[01:01:07] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line. Call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:01:43] Art Bell:  
@@ -596,7 +596,7 @@ Indeed, yeah, yeah. There's something about the circle. There's something about 
 [01:20:02] Art Bell:  
 Maybe that's because life is a circle. Graham Hancock, stand by. We're at the top of the hour. Under our oceans, all around us, evidence of those who came before. I wonder if we'll leave evidence like that. From the high desert, I'm Art Bell. This is Coast to Coast AM.
 
-[01:21:42] Ross Mitchell:  
+[01:21:42] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222 or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line. Call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:22:16] Art Bell:  
@@ -788,7 +788,7 @@ Right.
 [01:40:15] Art Bell:  
 We're going to break here at the bottom of the hour. We'll be right back from the High Desert. This, of course, is Coast to Coast AM. I'm Art Bell.
 
-[01:41:57] Ross Mitchell:  
+[01:41:57] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:42:31] Art Bell:  
