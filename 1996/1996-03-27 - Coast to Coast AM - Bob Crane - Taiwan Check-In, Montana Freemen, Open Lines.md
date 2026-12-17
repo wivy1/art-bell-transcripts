@@ -1517,7 +1517,7 @@ Wow.
 And this particular statute was repealed in Montana 25 years ago.
 
 [02:03:33] Art Bell:  
-All right. Well, I appreciate you. Go ahead. You give me that fax number, and I'll follow up and I'll contact her. However, the crimes that I've heard that are charged are very common crimes. You cannot go around writing bad checks. You cannot go around being your own law. In other words, going and saying there is hereby a lien of a hundred million dollars against federal government for doing the following, and now we're going to begin writing checks on the bank that we have created, the bank of the free men, and then start to write checks that bounce. You ought not go out and hold shotguns on network television camera crews and steal their cameras. That's a real crime. That's an actual, real, chargeable offense, criminal activity. So maybe I'm being criminally cynical here, but that is the way I read it. That there is actual criminal activity going on.
+All right. Well, I appreciate you. Go ahead. You give me that fax number, and I'll follow up and I'll contact her. However, the crimes that I've heard that are charged are very common crimes. You cannot go around writing bad checks. You cannot go around being your own law. In other words, going and saying there is hereby a lien of $100 million against the federal government for doing the following, and now we're going to begin writing checks on the bank that we have created, the bank of the Freemen, and then start to write checks that bounce. You ought not go out and hold shotguns on network television camera crews and steal their cameras. That's a real crime. That's an actual, real, chargeable offense, criminal activity. So maybe I'm being criminally cynical here, but that is the way I read it. That there is actual criminal activity going on.
 
 [02:07:12] Art Bell:  
 East of the Rockies, you're on the air. Hello.
@@ -1526,10 +1526,10 @@ East of the Rockies, you're on the air. Hello.
 Well, hi, yeah, Kentucky.
 
 [02:07:15] Art Bell:  
-Hello there. East of the Rockies, here,
+Hello there.
 
 [02:07:17] Caller 14:  
-Oklahoma.
+East of the Rockies, here, Oklahoma.
 
 [02:07:18] Art Bell:  
 Yes, sir.
@@ -1541,40 +1541,46 @@ One of your callers last night gave you a little bit of incorrect information on
 I know it's going to be visible mainly in the eastern portion of the U.S. as a full eclipse, right, and in the west to a lesser degree as you move west.
 
 [02:07:33] Caller 14:  
-Yeah, it's going to it's going to rise in totality. Oh, now you guys out on the west coast aren't going to get to see it.
+Yeah, it's going to rise in totality. Oh, now you guys out on the West Coast aren't going to get to see it.
 
 [02:07:40] Art Bell:  
 I know we're always cheated out of everything: elections, comets.
 
 [02:07:45] Caller 14:  
-Oh, I don't know. It's been raining for three days here, so we haven't seen any comets. But it ought to be pretty good that day. Something about that day that's neat. If if you're in a position to see it, is to stand where you can view each horizon because the sun will rise or the sun will set and the moon will rise exactly the same time on April third. And the moon, of course, will be rising in totality.
+Oh, I don't know. It's been raining for three days here, so we haven't seen any comets. But it ought to be pretty good that day. Something about that day that's neat, if you're in a position to see it, is to stand where you can view each horizon because the sun will rise or the sun will set and the moon will rise at exactly the same time on April 3. And the moon, of course, will be rising in totality.
 
 [02:08:12] Art Bell:  
-Well, that ought to be that ought to be something to see.
+Well, that ought to be something to see.
 
 [02:08:14] Caller 14:  
-Yeah, and those those guys up in Montana ought to get out and look at the night skies and calm down. Rest of the country ought to do it too.
+Yeah, and those guys up in Montana ought to get out and look at the night skies and calm down. Rest of the country ought to do it too.
 
 [02:08:22] Art Bell:  
-Well, they've got big skies out there. They've got good clear skies, but boy, there's nothing calm about what's going on. Certainly not. Just a mess.
+Well, they've got big skies out there. They've got good clear skies, but boy, there's nothing calm about what's going on.
+
+[02:08:28] Caller 14:  
+Certainly not.
+
+[02:08:29] Art Bell:  
+Just a mess.
 
 [02:08:30] Caller 14:  
-It
+It is.
 
 [02:08:30] Art Bell:  
-Is. And I hope that everybody listened carefully to that tri-state militia leader in New Mexico because this is, you know, I I can see what's going to happen here. This is building coming to a head. Number one national story now, and there are militias around the country, and a lot of them are on the edge, as I described, and they're going to start moving toward Montana. And the FBI is trying their damnedest to wait. One of the factors that made a move in congressional hearings, we know it's true, in Waco was the fact they heard people were headed their way with guns.
+And I hope that everybody listened carefully to that Tri-State Militia leader in New Mexico because this is, you know, I can see what's going to happen here. This is building, coming to a head. Number one national story now, and there are militias around the country, and a lot of them are on the edge, as I described, and they're going to start moving toward Montana. And the FBI is trying their damnedest to wait. One of the factors that made a move in congressional hearings, we know it's true, in Waco was the fact they heard people were headed their way with guns.
 
 [02:09:07] Caller 14:  
-Well, all we can hope for is that we don't get a repeat of a couple of hundred years ago. You know that little shot heard around the world that nobody knows where it came from. That's right.
+Well, all we can hope for is that we don't get a repeat of a couple of hundred years ago. You know that little shot heard around the world that nobody knows where it came from.
 
 [02:09:16] Art Bell:  
-No, that's right. That's
+That's right. No, that's right.
 
 [02:09:17] Caller 14:  
-All it'll
+That's all it'll take.
 
 [02:09:17] Art Bell:  
-Take. That's all it'll take. And even if it's something like this, which does not deserve a shot heard around the world, the shot might be made, and it would. So that's what I'm trying to do this morning. I guess is to educate everybody. Listen carefully the shots you hear. You know.
+That's all it'll take. And even if it's something like this, which does not deserve a shot heard around the world, the shot might be made, and it would. So that's what I'm trying to do this morning. I guess is to educate everybody. Listen carefully the shots you hear. You know.
 
 [02:09:36] Caller 14:  
 That's true.
@@ -1583,7 +1589,7 @@ That's true.
 Listen, act carefully. Understand the banner that you're raising before you raise it with your gun and go off marching.
 
 [02:09:45] Caller 14:  
-That's that's very true.
+That's very true.
 
 [02:09:46] Art Bell:  
 Does that make sense to you?
@@ -1601,13 +1607,7 @@ Well, I would think so.
 Thank you, my friend.
 
 [02:09:56] Caller 14:  
-You
-
-[02:09:56] Art Bell:  
-Have
-
-[02:09:56] Caller 14:  
-A good night.
+You have a good night.
 
 [02:09:57] Art Bell:  
 Take care, Oklahoma, center of the country, kind of like Peoria. Maybe I'd invite Peoria. If it makes sense in Peoria, or plays, excuse me, that's playing that you do in Peoria, right? Then it ought to play just about anywhere. Anyhow, that's what we're talking about. There are other stories I'm following, and I'll try and update those for you after the news.
@@ -1625,7 +1625,7 @@ Yes, sir.
 Doesn't it just make sense that the people who would find it hardest to see a conspiracy are those who are a part of it?
 
 [02:12:32] Art Bell:  
-Oh, I I suppose you would say that those are part of it wouldn't would not acknowledge it. They
+Oh, I suppose you would say that those who are part of it wouldn't - would not acknowledge it. They -
 
 [02:12:40] Caller 15:  
 They would probably ridicule others that who saw a conspiracy, wouldn't you think?
@@ -1637,52 +1637,58 @@ Well, there are those who see a conspiracy at every turn.
 You know, we're a nation of corporate politicians.
 
 [02:12:55] Art Bell:  
-Well, we're a nation of business, yes, and so corporations have a corporate politicians very prominent. Yes, yes, corporate politicians, politicians, politicians who pay attention and give more weight to corporations and to business interests in general, and rightfully pay a lot of attention-not exclusive attention-but a lot of attention to those with power and money. We are a nation moved by those with power and money, and yet a nation that still allows more individual freedom than any other that I know of.
+Well, we're a nation of business, yes, and so corporations have a corporate politicians very prominent. Yes, yes, corporate politicians, politicians, politicians who pay attention and give more weight to corporations and to business interests in general, and rightfully pay a lot of attention - not exclusive attention - but a lot of attention to those with power and money. We are a nation moved by those with power and money, and yet a nation that still allows more individual freedom than any other that I know of.
 
 [02:13:29] Caller 15:  
-You know, there's there's one thing that bothers all these corporate politicians when you start talking about the subject of honest elections and and counting the ballots at the precincts instead of putting them in a machine so the computer counts them. They get real nervous. Every one of them
+You know, there's one thing that bothers all these corporate politicians when you start talking about the subject of honest elections and counting the ballots at the precincts instead of putting them in a machine so the computer counts them. They get real nervous. Every one of them does.
 
 [02:13:51] Art Bell:  
-Does. Really?
+Really?
 
 [02:13:53] Caller 15:  
-That's it's just it's just not a completely
+That's - it's just not a completely correct thing to talk about.
 
 [02:13:55] Art Bell:  
-Correct thing to talk about. Tell me something. No, we'll talk about it. Come on, we'll talk about anything. You think this last series of Republican primaries across the country was vote fraud?
+Tell me something. No, we'll talk about it. Come on, we'll talk about anything. You think this last series of Republican primaries across the country was vote fraud?
 
 [02:14:10] Caller 15:  
 I think that that's a nation of corporate politicians that
 
 [02:14:14] Art Bell:  
-Sir, that that is a straight question. It deserves a straight answer.
+Sir, that is a straight question. It deserves a straight answer.
 
 [02:14:19] Caller 15:  
-I'm saying that the people, if the if the politicians are sold out, then the whole system is sold out.
+I'm saying that the people, if the politicians are sold out, then the whole system is sold out.
 
 [02:14:25] Art Bell:  
 I'll try it again. Do you think this last series of Republican primaries was vote fraud?
 
 [02:14:31] Caller 15:  
-Well, it could well have been. Could have been. I can't say that it was, but do you? But one thing we'd know for sure: we know it wasn't fraud if if we counted the ballots at the precincts. Uh huh. And
+Well, it could well have been.
+
+[02:14:33] Art Bell:  
+Could have been?
+
+[02:14:34] Caller 15:  
+I can't say that it was, but do you? But one thing we'd know for sure: we know it wasn't fraud if we counted the ballots at the precincts. Uh huh. And -
 
 [02:14:44] Art Bell:  
 Well, in a lot of states, sir, and localities, they were so counted.
 
 [02:14:47] Caller 15:  
-Pardon
+Pardon me?
 
 [02:14:48] Art Bell:  
-Me. In a lot of states and localities, they were so counted. They
+In a lot of states and localities, they were so counted.
 
 [02:14:52] Caller 15:  
-Should be counted everywhere. That
+They should be counted everywhere that way.
 
 [02:14:54] Art Bell:  
 Well, but if the allegations, and I know exactly where you're coming from, and you know I know, if your allegations were had any substance to them, then in many many areas where they were in fact hand counted, there should have been at least a very significantly different outcome, or an outcome that would have shown more votes for how many places for Patrick Buchanan for Patrick Buchanan many many well what percentage I couldn't give you a percentage no I know that but they should be a hundred percent
 
 [02:15:30] Caller 15:  
-Well they should be you don't put them in a machine and say the machine that our our our our corporate politicians will make sure everything comes out right
+Well they should be you don't put them in a machine and say the machine that our corporate politicians will make sure everything comes out right
 
 [02:15:41] Art Bell:  
 Tell me something you think Pat Buchanan was cheated out of the nomination by vote fraud, sir. I think Patrick Buchanan is as phony as the rest of them. Oh, you do? Yeah. Okay. Then, if they're all phony, what difference does it make?
@@ -1691,7 +1697,7 @@ Tell me something you think Pat Buchanan was cheated out of the nomination by vo
 If the election is phony, what difference does it make whether I vote or not?
 
 [02:16:02] Art Bell:  
-Goodbye. You know. So, not only then is the electoral process itself, the election process itself, a fraud, but as far as you're concerned, all of the there were a lot of Buchanan supporters who thought vote fraud. So that's that's why I was taking that angle. So I threw that name out. He said, "Oh, he's a fraud too." So, as far as he's concerned, all the candidates are frauds, and the election is a fraud. I'm sorry. No, I I don't see a conspiracy around every political corner that you obviously see one behind. That's true. I I certainly don't. Boy. Ah, let's see. I've got a couple things I've got to get done, so I better get to doing them. I'm very familiar with that argument, and if you really got right down to it, he is the one he was talking about. He sees conspiracy behind every single corner. Wildcard line, you're on the air. Hello.
+Goodbye. You know. So, not only then is the electoral process itself, the election process itself, a fraud, but as far as you're concerned, all of the there were a lot of Buchanan supporters who thought vote fraud. So that's why I was taking that angle. So I threw that name out. He said, "Oh, he's a fraud too." So, as far as he's concerned, all the candidates are frauds, and the election is a fraud. I'm sorry. No, I don't see a conspiracy around every political corner that you obviously see one behind. That's true. I certainly don't. Boy. Ah, let's see. I've got a couple things I've got to get done, so I better get to doing them. I'm very familiar with that argument, and if you really got right down to it, he is the one he was talking about. He sees conspiracy behind every single corner. Wildcard line, you're on the air. Hello.
 
 [02:17:02] Caller 16:  
 KQMS, Southern California.
@@ -1706,13 +1712,13 @@ You know, Arthur, I thought that our government was based on a system of checks 
 So it is supposed to be. Yes.
 
 [02:17:11] Caller 16:  
-Well, that guy needs to go back to like eighth grade history. I mean, he claims to be so educated, but that's something I learned in the eighth grade. You know, and it's beautiful the way our government keeps its balance and meets out justice with the most equity possible. You know what I mean?
+Well, that guy needs to go back to like eighth grade history. I mean, he claims to be so educated, but that's something I learned in the eighth grade. You know, and it's beautiful the way our government keeps its balance and metes out justice with the most equity possible. You know what I mean?
 
 [02:17:24] Art Bell:  
-Nothing's perfect. Our system of justice and courts and constitutional law is not perfect. Everybody knows that. Everybody knows you've got to keep a carefully cocked eye-not a cocked gun, cocked eye-on the U.S. government and what they do, state government, local governments. But somehow, that has been perverted lately to mean it's time to go to
+Nothing's perfect. Our system of justice and courts and constitutional law is not perfect. Everybody knows that. Everybody knows you've got to keep a carefully cocked eye - not a cocked gun, cocked eye - on the U.S. government and what they do, state government, local governments. But somehow, that has been perverted lately to mean it's time to go to war.
 
 [02:17:56] Caller 16:  
-War. Well, yeah, it's like they've fallen prey to this like demon of paranoia that's making its way through our country. They're weak-minded.
+Well, yeah, it's like they've fallen prey to this like demon of paranoia that's snaking its way through our country. They're weak-minded.
 
 [02:18:02] Art Bell:  
 Demon of paranoia snaking its way through the country. You've got that right.
@@ -1729,10 +1735,10 @@ Yeah. Well, don't shoot. Vote.
 [02:18:33] Art Bell:  
 Yeah, that's exactly right. Thank you very much. Look, listen to this. The following paragraphs are excerpts from an AP article that showed up on my service.
 
-Jordan, Montana, AP. Montana neighbors want militants out, or if you're up near the Canadian border, out. Residents who had dismissed the Freemen as kooks or freeloaders began to get angry in 1994 when the group refused to pay taxes and bank loans, refused to move off foreclosed property, threatening to arrest or shoot neighboring ranchers who graze their sheep and cattle on the land. Before the FBI arrived, many people thought the ranchers would have to take matters into their own hands. The Freemen's cause has attracted right-wing militia members from outside the area, worrying and angering townspeople. So when the FBI finally, and finally is the word everybody used, moved against them Monday, the overwhelming reaction here was relief. At a community hall meeting Wednesday, about three dozen ranchers, some still wearing muddy coveralls smeared with blood from calving barns, delivered a blunt message to outside militia groups that want to join the standoff: "You are not wanted. You are not welcome." Seem clear to you?
+Jordan, Montana, AP. Montana neighbors want militants out, or if you're up near the Canadian border, oot. Residents who had dismissed the Freemen as kooks or freeloaders began to get angry in 1994 when the group refused to pay taxes and bank loans, refused to move off foreclosed property, threatening to arrest or shoot neighboring ranchers who grazed their sheep and cattle on the land. Before the FBI arrived, many people thought the ranchers would have to take matters into their own hands. The Freemen's cause has attracted right-wing militia members from outside the area, worrying and angering townspeople. So when the FBI finally, and finally is the word everybody used, moved against them Monday, the overwhelming reaction here was relief. At a community hall meeting Wednesday, about three dozen ranchers, some still wearing muddy coveralls smeared with blood from calving barns, delivered a blunt message to outside militia groups that want to join the standoff: "You are not wanted. You are not welcome." Seem clear to you?
 
 [02:20:07] Caller 17:  
-Well, it seems like government propaganda to me. Art
+Well, it seems like government propaganda to me, Art.
 
 [02:20:12] Art Bell:  
 Wildcard line, you're on the air.
