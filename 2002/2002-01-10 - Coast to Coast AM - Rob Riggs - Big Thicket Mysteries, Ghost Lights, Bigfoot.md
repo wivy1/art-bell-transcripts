@@ -947,7 +947,7 @@ Oh sure.
 Yeah. The Celtic culture and the American Indians and so on.
 
 [01:01:10] Art Bell:  
-Well, a lot of people thought so straight that people thought they were runways.
+Well, a lot of people thought it was so straight that people thought they were runways.
 
 [01:01:15] Rob Riggs:  
 Right.
@@ -986,7 +986,7 @@ Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. Eas
 Sorry, I couldn't resist. I wonder if there's any stories about these things getting interested in our women. What? We'll be right back.
 
 [01:04:39] Art Bell:  
-All right, it's back into the thicket with Rob Riggs, who's written a book, by the way, and you're certainly going to want, you're definitely going to want to see his website. We've got a link up, and I understand the traffic has lessened a little now, and you've got a chance of getting in, so you might give it another try. Just go to tonight's guest info, and you will see his website listed. I hope I don't kaddash it again. I don't mean to do that. It's just that when something this fascinating comes along, what are you going to do? You've got to show everybody. I mean, the website is absolutely awesome. So, `benaribill.com`. Go to program tonight's guest info, and you're going to want to go down and click on the second. Actually, the book. His book is the first link, which will take you to the book, *In the Big Thicket: On the Trail of the Wild Man*, and then below it the website. Click on the website, and let's see if I can get in. Yes, and then when you do get in, don't click on the intro at the top. Go to the bottom of the page. Click there on intro, and oh my, you are on your way, and you will see exactly what he's talking about. We were talking about straight lines. That's the first thing you're going to see is this incredibly straight, eerie, strange, very strange road, and then you're going to be taken on a little trip from there. Then, of course, you can scroll down the page and see the formation of this fog that then becomes one of these lights or plasma balls or whatever the hell they are. All right, we're back on the air again.
+All right, it's back into the thicket with Rob Riggs, who's written a book, by the way, and you're certainly going to want, you're definitely going to want to see his website. We've got a link up, and I understand the traffic has lessened a little now, and you've got a chance of getting in, so you might give it another try. Just go to tonight's guest info, and you will see his website listed. I hope I don't kaddash it again. I don't mean to do that. It's just that when something this fascinating comes along, what are you going to do? You've got to show everybody. I mean, the website is absolutely awesome. So, go to `artbell.com`. Go to program, tonight's guest info, and you're going to want to go down and click on the second. Actually, the book. His book is the first link, which will take you to the book, *In the Big Thicket: On the Trail of the Wild Man*, and then below it the website. Click on the website, and let's see if I can get in. Yes, and then when you do get in, don't click on the intro at the top. Go to the bottom of the page. Click there on intro, and oh my, you are on your way, and you will see exactly what he's talking about. We were talking about straight lines. That's the first thing you're going to see is this incredibly straight, eerie, strange, very strange road, and then you're going to be taken on a little trip from there. Then, of course, you can scroll down the page and see the formation of this fog that then becomes one of these lights or plasma balls or whatever the hell they are. All right, we're back on the air again.
 
 [01:06:20] Rob Riggs:  
 Okay.
@@ -1738,7 +1738,7 @@ Your book is available, I take it, on `amazon.com` and such.
 Yes, it is.
 
 [01:47:47] Art Bell:  
-How long has been out?
+How long has it been out?
 
 [01:47:49] Rob Riggs:  
 It came out this spring.
@@ -1843,7 +1843,7 @@ This is Larry in Tennessee.
 Yeah, Larry. Hi.
 
 [01:50:49] Caller 7 (Larry):  
-I'm about two and a half miles west of a place called Wartburg, Tennessee, and about two and a half miles east of the Wildlife Game Reserve area, and in '99 I was doing night watching job at a place called Nemo. It's about a mile and a half from here, and I saw six at one time. I saw six Bigfoots, I guess you would call them. Wow! They crossed in what we call an EPA fence, a silt fence. You know, it stops water from flowing off into the river or something.
+I'm about two and a half miles west of a place called Wartburg, Tennessee, and about two and a half miles east of the Catoosa Wildlife Game Reserve area, and in '99 I was doing a night watching job at a place called Nemo. It's about a mile and a half from here, and I saw six at one time. I saw six Bigfoots, I guess you would call them. Wow! They crossed in what we call an EPA fence, a silt fence. You know, it stops water from flowing off into the river or something.
 
 [01:51:27] Rob Riggs:  
 Right.
@@ -1942,7 +1942,7 @@ Yep.
 But there are some sites that have photographs of supposed roadkill. Some of it looks fairly interesting. There's one on a website called CryptoKeeper that was forwarded to me by Lou Farish, who has a UFO organization in Arkansas. Mm-hmm. And there is a body of a roadkill alleged in DeRidder, Louisiana. DeRidder, Louisiana is right across the Sabine River from the Big Thicket.
 
 [01:56:20] Art Bell:  
-Oh, now you see, the internet is a two-edged sword. While everything is suspect, it's also the venue where things will be seen that otherwise you would never have. Would be suppressed, right? You never would see it. That's right. Exactly.
+Oh, now you see, the internet is a two-edged sword. While everything is suspect, it's also the venue where things will be seen that otherwise you would never have seen. It would be suppressed, right? You never would see it. That's right. Exactly.
 
 [01:56:34] Rob Riggs:  
 Now you know there is an there is a story that you know frequently there are stories that come up about people finding bodies of what are assumed to be chimpanzees or baboons or apes. There was a story that came up in the 1950s. There was an old Big Thicket guide named Lance Rosier, and supposedly somebody took him the body of what they thought was a gorilla that they found alongside the road in Hardin County.
