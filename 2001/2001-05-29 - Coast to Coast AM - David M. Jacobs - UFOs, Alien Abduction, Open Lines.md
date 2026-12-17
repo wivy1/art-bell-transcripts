@@ -1823,7 +1823,13 @@ Hello.
 Hello.
 
 [02:35:16] Caller 12 (Mark):  
-Hello, Art. Yes. Hi, this is Mark in Indianapolis.
+Hello, Art.
+
+[02:35:16] Art Bell:  
+Yes.
+
+[02:35:17] Caller 12 (Mark):  
+Hi, this is Mark in Indianapolis.
 
 [02:35:18] Art Bell:  
 Hey there.
