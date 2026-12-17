@@ -315,22 +315,22 @@ Oh, I see. I see.
 And but this is a much larger thing. I mean, if it's if there's global warming going on on Mars, obviously it's not all our fault.
 
 [00:29:04] Art Bell:  
-No, no, and I actually whether the hand of man plays much of a percentage part in it at all is a totally open question.
+No, no, and I- actually, whether the hand of man plays much of a percentage part in it at all is a totally open question.
 
 [00:29:15] Whitley Strieber:  
 Well, we can probably slow it down and speed it up, but we can't ultimately change it.
 
 [00:29:24] Art Bell:  
-Only effect the only at the margins do we have any effect at all. If we would even notice that, in my opinion, but right.
+Only effect the- only at the margins do we have any effect at all, if we were to even notice that, in my opinion, but right.
 
 [00:29:31] Whitley Strieber:  
-Well, no one can be sure, but we would have we probably could have some effect on it. We could probably, if the process is indeed is oriented towards human activity as they claim, then presumably we could have some effect on it if we were to reduce our emissions. But the last time it happened, what occurred was, as I was saying earlier, the permafrost melted, and that melt was triggered, not triggered by people setting with building campfires, because you know there was weren't all that many people around at that time.
+Well, no one can be sure, but we would have- we probably could have some effect on it. We could probably, if the process is indeed as oriented towards human activity as they claim, then presumably we could have some effect on it if we were to reduce our emissions. But the last time it happened, what occurred was, as I was saying earlier, the permafrost melted, and that melt was triggered, not triggered by people setting with building campfires, because, you know, there was- weren't all that many people around at that time.
 
 [00:30:11] Art Bell:  
 Right.
 
 [00:30:12] Whitley Strieber:  
-It was triggered. It had to have been triggered by the sun. There's no other heat source that could have done it. And whatever the sun did then, it appears to be doing again. And will it do it enough to cause this whole process to occur or not? We don't know. But one thing we should do is we should certainly keep watch on it, and we and science should try to understand it instead of holding their head in the sand. So this National Science Foundation thing is a good. It's a good step forward because they are finally saying that yes, there is a problem. Of course, nobody bothered to say that we were right, but that-that
+It was triggered. It had to have been triggered by the sun. There's no other heat source that could have done it. And whatever the sun did then, it appears to be doing again. And will it do it enough to cause this whole process to occur or not? We don't know. But one thing we should do is we should certainly keep watch on it, and we and science should try to understand it instead of holding their head in the sand. So this National Science Foundation thing is a good- it's a good step forward because they are finally saying that yes, there is a problem. Of course, nobody bothered to say that we were right, but that-that
 
 [00:30:51] Art Bell:  
 Would not be expected.
@@ -342,7 +342,7 @@ No,
 You know. Now I'll get-I'll get out on a limb a little bit, Whitley. Other than the scientific evidence, and now what-what these organizations are saying, all fine and well. But back when we wrote the book, I knew instinctually, emotionally-I don't know, maybe even psychically-as we're all psychic to some degree, not to any special degree in my case, thank you. But I just knew-I felt in my gut that we were on the verge of a gigantic weather change, and that's all emotional stuff, but it's important to me. I'm rarely wrong about these things, and I felt it so, so strongly, and I still do.
 
 [00:31:40] Whitley Strieber:  
-Well, I have felt the sense of there being a change of some kind in the wind for a while. I have I guess when we were starting to go on the tour, and I was beginning to see this horrible weather in Europe, I wasn't really surprised.
+Well, I have felt the sense of there being a change of some kind in the wind for a while. I have, I guess, when we were starting to go on the tour, and I was beginning to see this horrible weather in Europe, I wasn't really surprised.
 
 [00:31:59] Art Bell:  
 Right.
