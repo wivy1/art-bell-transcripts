@@ -827,34 +827,31 @@ All right.
 Number one, three nights ago, when you were talking about the midnight paralysis or the paralysis the middle of the night,
 
 [00:59:44] Art Bell:  
-Talking about the yes, well, we had a big guest on that last night. Yes. It
+Talking about the yes, well, we had a big guest on that last night. Yes.
 
 [00:59:47] Caller 2 (Jason):  
-Almost gave me a heart attack because that also happened to me, and I know you don't want any more reports, but it is a real phenomenon.
+It almost gave me a heart attack because that also happened to me, and I know you don't want any more reports, but it is a real phenomenon.
 
 [00:59:53] Art Bell:  
 Oh, I know.
 
 [00:59:54] Caller 2 (Jason):  
-And number two, the caller that had just called in and talked about the man in Florida, you need to look that up. I'm sure there's going to be other callers that know his name, but it's something like like Ralph Buten or Ralph Sumlight. In Searcha did a an expose on him.
+And number two, the caller that had just called in and talked about the man in Florida, you need to look that up. I'm sure there's going to be other callers that know his name, but it's something like like Ralph Buten or Ralph Sumlight. In Search Of did a an expose on him.
 
 [01:00:11] Art Bell:  
 And so, how did they determine he moved the stones?
 
 [01:00:15] Caller 2 (Jason):  
-They cannot be moved at at this day. They're so heavy; no mechanical device can lift them at this
-
-[01:00:23] Art Bell:  
-Day.
+They cannot be moved at at this day. They're so heavy; no mechanical device can lift them at this day.
 
 [01:00:23] Caller 2 (Jason):  
 Yet they are in really nice, coordinated, like clockwork positions where people that are only like 20 or 40 pounds, little kids can push them and they'll turn. You have to see it for yourself. It's called something Garden in Florida.
 
 [01:00:43] Art Bell:  
-All
+All right.
 
 [01:00:43] Caller 2 (Jason):  
-Right. I'm sure a lot of callers are going to call in and tell you all about it.
+I'm sure a lot of callers are going to call in and tell you all about it.
 
 [01:00:46] Art Bell:  
 I'm sure they are. All right. All right. Thank you very much. So apparently, some structure built in a way that nobody is able to understand. I wonder what the best speculation is about how he did it, and he wouldn't show anybody. Maybe he had the same secrets the Egyptians had, huh? What do you think? What do you think they're going to find inside the Sphinx? Are you disturbed, upset that they're going to be opening this in December? I have mixed feelings about it, and I'm going to be interested to speak with. Mr. Bauval and Mr. Hancock tomorrow night, they are adamantly opposed at this point to the opening of this chamber in the manner in which it's going to be opened. There are others who are very much interested in its being opened, and I'm going to have to shut my mouth or I'm going to get in trouble here. East of the Rockies, you're on the air. Hi. Hello.
