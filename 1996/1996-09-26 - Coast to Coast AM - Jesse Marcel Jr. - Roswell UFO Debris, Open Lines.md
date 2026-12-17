@@ -3110,13 +3110,13 @@ All right, my friend. Thank you.
 Okay.
 
 [02:44:44] Art Bell:  
-Thank you so much. And I would love to interview that man. That sounds like he he's really been put through it. Perhaps he would like an opportunity to tell his story without scorn, and I would certainly provide that. Something definitely happened there, east of the Rockies. You're on the air.
+Thank you so much. And I would love to interview that man. That sounds like he he's really been put through it. Perhaps he would like an opportunity to tell his story without scorn, and I would certainly provide that. Something definitely happened there, east of the Rockies. You're on the air. Hi.
 
 [02:45:03] Caller 32:  
-Hi. Hi, Art. Good morning. Good morning
+Hi, Art. Good morning.
 
 [02:45:06] Art Bell:  
-To you.
+Good morning to you.
 
 [02:45:07] Caller 32:  
 A couple of things. Number one, the fellow that killed the little girl, I think he should not. I think he they shouldn't put him to death right away. I think they should make him suffer for a while.
