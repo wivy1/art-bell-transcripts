@@ -2930,7 +2930,7 @@ Yes. Well, next hour we do it. Okay. It's going to be listening. Yeah. All right
 From the kingdom of Nye, this is coast to coast AM with Art Bell on the CBC Radio Network.
 
 [02:43:54] Art Bell:  
-That ought to get us started. Yes, we're going to open the alien line. Only if you are an alien should you call our alien line. Everybody else, lay off. Exclusively and aliens only. On the off chance that somebody has has come down on a on the back of a green fireball, the number to call is area code seven zero two, seven two seven, one two two two. If you are but a mere earthling, don't bother calling that number. So this hour, aliens only at that number. It should be interesting. Here we go. The first attempt. On our alien line, you're on the air. Good morning.
+That ought to get us started. Yes, we're going to open the alien line. Only if you are an alien should you call our alien line. Everybody else, lay off. Exclusively and aliens only. On the off chance that somebody has has come down on a on the back of a green fireball, the number to call is area code 702-727-1222. If you are but a mere earthling, don't bother calling that number. So this hour, aliens only at that number. It should be interesting. Here we go. The first attempt. On our alien line, you're on the air. Good morning.
 
 [02:44:39] Caller 36 (Sasha):  
 Good afternoon.
