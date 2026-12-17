@@ -1022,7 +1022,7 @@ Yeah, that's about the size of it. So this is early days to say that.
 Yeah, it really is. It really is. And and how long have you been? In in in in in the more modern terms, since you've had good computers to look at multiple frequencies, how how long have we been looking? How many years?
 
 [01:14:16] Seth Shostak:  
-Well, the first modern experiment was done almost exactly 40 years ago by by Frank Drake in in West Virginia. But you know, the experiments keep getting better because they're largely based on developments in computer technology. It's kind of like you know that that that PC you've got on your desktop there is probably more powerful than all the previous PCs that have ever sat on that desktop, right?
+Well, the first modern experiment was done almost exactly 40 years ago by by Frank Drake in in West Virginia. But you know, the experiments keep getting better because they're largely based on developments in computer technology. It's kind of like you know that PC you've got on your desktop there is probably more powerful than all the previous PCs that have ever sat on that desktop, right?
 
 [01:14:42] Art Bell:  
 Oh sure.
@@ -1097,7 +1097,7 @@ Well, it's a it's a long and fairly tedious story, so I'll just give you the thr
 Very.
 
 [01:23:07] Seth Shostak:  
-Well, then in 1980, I think it was either 80 or 81. This this woman who was sitting behind me, Jill Tarter, happened to come the university I was working at in in in Europe. 81, she says. Okay, just for a couple of months, and you know that's what she did for a living, listening, trying to eavesdrop on the aliens. And so we put together an experiment there in Holland to to do a very simple SETI experiment where we looked at the the center of our galaxy, and that's what got me started in this. And something like 10 years later, when I moved to California, I got a phone call from the SETI Institute, and they said, " Are you interested in a job here?" So that's more or less the way it went.
+Well, then in 1980, I think it was either 80 or 81. This this woman who was sitting behind me, Jill Tarter, happened to come the university I was working at in Europe. 81, she says. Okay, just for a couple of months, and you know that's what she did for a living, listening, trying to eavesdrop on the aliens. And so we put together an experiment there in Holland to to do a very simple SETI experiment where we looked at the the center of our galaxy, and that's what got me started in this. And something like 10 years later, when I moved to California, I got a phone call from the SETI Institute, and they said, " Are you interested in a job here?" So that's more or less the way it went.
 
 [01:23:48] Art Bell:  
 So you began working for SETI, not at the top, but no doubt, I don't know, rebooting computers or something.
@@ -1109,7 +1109,7 @@ Well, no, it wasn't quite that low on the, on the food chain.
 True. Your educational background is roughly what? What did you graduate from?
 
 [01:24:11] Seth Shostak:  
-Well, I have a I have a I have a physics degree, an undergraduate physics degree from Princeton, and a Ph.D. in astronomy from Caltech. Okay,
+Well, I have a physics degree, an undergraduate physics degree from Princeton, and a Ph.D. in astronomy from Caltech. Okay,
 
 [01:24:19] Art Bell:  
 So you're Doctor Shostak.
@@ -1661,7 +1661,7 @@ If you could marshal that kind of energy, yes, I think you could. And so the que
 Oh, not necessarily, not yet. You never know when that signal might arrive. In other words, if they could send the signal, and there's still lots of targets out there, and it doesn't mean they've gotten around all the targets yet.
 
 [01:54:56] Seth Shostak:  
-Well, that's true. That that that that may be. But the thing is to see that the problem is only that if you say, " Look, I'm looking for a civilization that may have, as it were, organized all the energy in a galaxy somehow," then you would expect that if you took a picture of that galaxy, would look a little different-that they somehow herded up all the stars, or or did something, or put a big shell around a lot of stars.
+Well, that's true. That may be. But the thing is to see that the problem is only that if you say, " Look, I'm looking for a civilization that may have, as it were, organized all the energy in a galaxy somehow," then you would expect that if you took a picture of that galaxy, would look a little different-that they somehow herded up all the stars, or or did something, or put a big shell around a lot of stars.
 
 [01:55:18] Art Bell:  
 Yes.
@@ -1757,7 +1757,7 @@ Well, if they know where to look, I mean, you've been looking for a long time. U
 There is never going to be another ABBA, never. You know they recently turned down $1 billion. That's right, with a B, $1 billion to go on a world tour, and I think, frankly, wisely so, because they wouldn't sound like this, they wouldn't look the way they did, they wouldn't be ABBA, except in name. What an incredible group! Anyway, my guest is the Honorable Professor Seth Shostak, and he's actually down at Arecibo, and we've got webcams up right now. Well, that's kind of interesting. I can see Seth taking a break. Scott looks like cup of coffee in his hand and walking away from one of the computer consoles, and in the other photograph, I can see actually two people, Seth and I guess Jodie. Actually, Jill Tarter. Now we're talking about politics of reception, and I'll clarify that in a moment. We'll talk more about it coming right up. Don't touch that. All right, back now to Puerto Rico, all the way to Puerto Rico, and Professor Shostak, Seth. I want to take a moment to compliment. You know, you see an awful lot of webcams out there across the world now, and 99% of them look awful, and they don't have the right lighting, and they're not sharp, and or and or they're you know just unsatisfactory. But I must say, yours is spectacular. Somebody really went to a lot of trouble to get that that webcam set up just right.
 
 [02:03:20] Seth Shostak:  
-Well, I hope they're listening, Art. The couple engineers connected with the project who indeed set everything up with with the the framing and you know well all the technical things that have to be done. And actually, if you were here in the control room where you could look up at the ceiling, you would see that I've put up pieces of paper sort of taped to the the lighting fixtures here in order to improve the lighting somewhat to make the photography look a little bit better. So we've tried.
+Well, I hope they're listening, Art. There are a couple of engineers connected with the project who indeed set everything up with with the the framing and you know well all the technical things that have to be done. And actually, if you were here in the control room where you could look up at the ceiling, you would see that I've put up pieces of paper sort of taped to the the lighting fixtures here in order to improve the lighting somewhat to make the photography look a little bit better. So we've tried.
 
 [02:03:48] Art Bell:  
 Now there is a little creature extending from the top of a computer directly above your head in one of the photographs. What is that?
@@ -1859,7 +1859,7 @@ Well, it's an interesting idea, Art, but you know the thing is we've got to conv
 Well, let me give you an example of how it could be done. Washington decides it doesn't want this story to have legs, so it calls the British government and the Australian government, which make a few quick calls to the astronomers in question, and threaten all their funding. You will keep this quiet for a while, and all your funding is at stake.
 
 [02:09:12] Seth Shostak:  
-Well, it wouldn't worry us, of course, we're privately funded. But I don't think that I honestly don't think that would work. I think that if I were, say, at the observatory down in Australia, and I've been there, of course, and you know, there there there are like a hundred people at the observatory. Now they're all getting excited. They've all been you know emailing their their friends and relatives, and now somebody comes in from from Canberra and says, " Sorry guys, we got to put the lid on this. It's either that or your job."
+Well, it wouldn't worry us, of course, we're privately funded. But I don't think that I honestly don't think that would work. I think that if I were, say, at the observatory down in Australia, and I've been there, of course, and you know, there are like a hundred people at the observatory. Now they're all getting excited. They've all been you know emailing their their friends and relatives, and now somebody comes in from from Canberra and says, " Sorry guys, we got to put the lid on this. It's either that or your job."
 
 [02:09:42] Art Bell:  
 Mm-hmm.
