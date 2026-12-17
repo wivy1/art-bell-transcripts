@@ -835,7 +835,7 @@ No, not at all. It fits in perfectly well because it's part of why I'm suggestin
 All right, hold that thought. It does make a difference. Indeed, I believe it does. I don't know if all this adds up to God, but it adds up to mass consciousness and prayer, absolutely making a difference. I just I don't think that ruins Matthew's theories at all. We'll be right back.
 
 [01:26:21] Ross Mitchell:  
-Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:26:56] Art Bell:  
 Who loves you, pretty baby? I guess that's what we're talking tonight about, in a way, with Matthew Alper, his book, "The God Part of the Brain." Stand by for more. Surely, some areas of the paranormal would challenge Matthew Alper pretty seriously. Catherine, I don't want to give her last name. I guess of Morgantown, West Virginia, says, "Art, you know, I'd be tempted to believe your guest, if not for the fact that I grew up in a very haunted house. I know there is a spiritual reality. I'm talking about beds that move all the way across the room with three people in them, witnesses to the fact. Are there aspects? Certainly, there are of the paranormal, Matthew, that would trouble you greatly if proven, yes?
@@ -1021,7 +1021,7 @@ Well, the whole world would be my slave race, and I would live in a very big man
 Yeah, well, I didn't ask you about your fantasies. Yeah, wake up here. And so there'd be a new set of rules. With what to make up these rules? I mean, and how would they be?
 
 [01:41:42] Matthew Alper:  
-I personally, I could never take on the responsibility. I will represent all of the social sciences, and therefore this is it would have to be based on such a broad-reaching span of tests and controls and research and statistics, which would show us what is the best way, and we have such a thing. I know it's science in our country because there is separation of church and state. We already have such a thing. It's called the Constitution.
+I personally, I could never take on the responsibility of saying, "I will represent all of the social sciences," and therefore this is it would have to be based on such a broad-reaching span of tests and controls and research and statistics, which would show us what is the best way, and we have such a thing. I know it's science in our country because there is separation of church and state. We already have such a thing. It's called the Constitution.
 
 [01:42:09] Art Bell:  
 Okay, so then
@@ -1549,7 +1549,7 @@ First, I would like to say concerning remote viewing, and first I have to say Go
 Okay, let's stop here and go to the question for Matthew. All right,
 
 [02:25:48] Caller 10:  
-The question I have is: Have Matthew, have you absolutely tested with your mind the reality of God? Not let it enter from your mouth, but keep it in your mind and in your heart, and ask Him to reveal Himself to you.
+The question I have is: Matthew, have you absolutely tested with your mind the reality of God? Not let it enter from your mouth, but keep it in your mind and in your heart, and ask Him to reveal Himself to you.
 
 [02:26:05] Art Bell:  
 All right, Matthew, there it is. I learned a lot of lessons. I know I was going to get some of this, but did you really? I mean, God, come to me, God, I need you, God.
@@ -1591,7 +1591,7 @@ Coming home from where?
 From work.
 
 [02:32:49] Matthew Alper:  
-Feet away from work.
+Feet away?
 
 [02:32:50] Art Bell:  
 No, from work. From work. In other words, they conducted a study in which they just suddenly sent somebody home to work while they were filming their dog, and they did it at a totally random time, and every time Matthew the dog reacted, it knew.
