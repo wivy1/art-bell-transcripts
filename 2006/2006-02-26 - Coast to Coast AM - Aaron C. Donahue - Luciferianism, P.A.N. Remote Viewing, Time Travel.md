@@ -1676,22 +1676,16 @@ Yes, and the one thing I want to say, by the way, that's odd. You would say that
 No, because he's already gone. So dinosaurs out of the blue.
 
 [02:04:29] Aaron C. Donahue:  
-I was just thinking the same thing. They connected with me. How odd that! It's very odd. Really? Well, now the thing about the dinosaur is this: I really wanted to tell people, and I forgot to say that during the show. So, thank you, sir. Which was, look, when you're looking at all this extinction that happened at the end of the Crustation Period and so on, there are species that survived immense, immense changes on the Earth through the end of the Crustation Period. Through all, it survived. Those same species are dying today. So, if you want to put things into perspectives, how different the planet is today in terms of echo death and destruction because of man-made conditions. It could be nothing else. You have species that survived amazing calamity at the end of the Crustation Period that are now going extinct. Okay,
+I was just thinking the same thing. They connected with me. How odd that! It's very odd. Really? Well, now the thing about the dinosaur is this: I really wanted to tell people, and I forgot to say that during the show. So, thank you, sir. Which was, look, when you're looking at all this extinction that happened at the end of the Crustation Period and so on, there are species that survived immense, immense changes on the Earth through the end of the Crustation Period. Through all, it survived. Those same species are dying today. So, if you want to put things into perspectives, how different the planet is today in terms of echo death and destruction because of man-made conditions. It could be nothing else. You have species that survived amazing calamity at the end of the Crustation Period that are now going extinct.
 
 [02:05:17] Art Bell:  
-International line, you're on the air with Aaron Donahue. Good morning.
+Okay, international line, you're on the air with Aaron Donahue. Good morning.
 
 [02:05:20] Caller 13:  
 Hey, it's Cretaceous period, not Crustation period.
 
 [02:05:24] Aaron C. Donahue:  
-I thought
-
-[02:05:25] Caller 13:  
-He
-
-[02:05:25] Aaron C. Donahue:  
-Said Crustation period. Did I not say that?
+I thought I said Crustation period. Did I not say that?
 
 [02:05:27] Caller 13:  
 You said Crustation, but it's Cretaceous.
@@ -1703,7 +1697,7 @@ Oh, I stand corrected. Thank you. You're correct.
 No problem. Okay. About this whole demonic angelic possession thing, it's you haven't really supplied all that much proof on it, though. It's like I'd like to hear a bit more proof to get me convinced that you know angels are really working against us, or whatever you're saying.
 
 [02:05:55] Art Bell:  
-That's worthy question.
+That's a worthy question.
 
 [02:05:56] Aaron C. Donahue:  
 Yes, it is a wonderful question. By the way, it takes years of personal experience to gain confidence in what you're seeing. You must question everything, especially as a magician. Now, what I'm talking about is years of experience. The only way you, sir, can learn, or understand, or believe what I know, is based upon experience alone. That's why you need to learn what I know. My door is wide open for you to investigate this personally. That's why we teach online. We teach you to look at this objectively. And by the way, I want to thank you for correcting me. And
@@ -1868,10 +1862,10 @@ Dot C C. Okay. and and so for ten bucks or whatever it is,
 Ten bucks a month. So we're keeping it low, so people all over the world can learn this, and we're doing this through a video conference, so you can connect up through your Skype or any other way, and actually get a video teaching course from Jennifer Sharp, who is a world expert. No one knows more than she does about remote viewing. So she's teaching all the basics, and we're screening people, and for the lucky seven, you get to join me personally for PAN training, and we're hitting the world lottery. We're going there next.
 
 [02:13:23] Art Bell:  
-How is the one of the? I mean, how do you become one of the lucky seven? What what's the criterion for
+How is the one of the? I mean, how do you become one of the lucky seven? What's the criterion for
 
 [02:13:29] Aaron C. Donahue:  
-Talent, attitude. Such as the poor fellow that that I I still think I said crustacean, didn't I? Anyway, the talent. I I think he was just being the wrong end of a human being. The the part where we eliminate certain toxins. That's what he was.
+Talent, attitude. Such as the poor fellow that I still think I said crustacean, didn't I? Anyway, the talent. I think he was just being the wrong end of a human being. The part where we eliminate certain toxins. That's what he was.
 
 [02:13:46] Art Bell:  
 I see.
@@ -1883,10 +1877,10 @@ Typically, I find a lot of people like that very antagonistic. If that attitude 
 Actually, I think they've been kind of easy on you all told.
 
 [02:13:56] Aaron C. Donahue:  
-I I know. I appreciate that, everyone. Thank you.
+I know. I appreciate that, everyone. Thank you.
 
 [02:13:58] Art Bell:  
-One one never knows.
+One never knows.
 
 [02:13:59] Aaron C. Donahue:  
 First time. This is very popular, by the way. I have thousands of people from all over who are just dying to meet me. They there I had. This is very very popular, and this is a movement that will take over the four great religions, guaranteed. We're on the very ground floor of this thing. I'm just beginning to explain it now.
