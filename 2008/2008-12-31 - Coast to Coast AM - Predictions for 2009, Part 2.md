@@ -16,7 +16,7 @@ Hello,
 Chris. This is Chris from Detroit, and I have a prediction.
 
 [00:06:55] Art Bell:  
-Okay, number forty-six is where we begin tonight. By the way.
+Okay, number 46 is where we begin tonight. By the way.
 
 [00:06:59] Caller 1 (Chris):  
 Okay. Listening. All right, I predict the auto production is going to cut in half because, regardless what they do, nobody has money to buy these vehicles.
@@ -154,7 +154,7 @@ I wonder if the expectations, and you know, I voted for Obama, but and I think h
 Well, it's going to be really hard for him to do what he said that he wants to do, mainly because there obviously is the government to deal with. But you know, what really makes the country though is not the leadership; it's the people themselves. And if we hold that positive attitude within our hearts and our spirits, then we will bring things around.
 
 [00:13:14] Art Bell:  
-You're absolutely right. And if you know the one thing a president can do is to rally and unite the people, the American people. And if he can unite the American people and keep us glued together even through the very worst of times, then you're correct; It'll all work. So Obama brings peace to the Middle East. That's a pretty tall order. First time caller line. You are on the air. Good morning.
+You're absolutely right. And if you know the one thing a president can do is to rally and unite the people, the American people. And if he can unite the American people and keep us glued together even through the very worst of times, then you're correct; It'll all work. So Obama brings peace to the Middle East. That's a pretty tall order. First-time caller line. You are on the air. Good morning.
 
 [00:13:39] Caller 4 (Julie):  
 Hello, Art.
@@ -202,7 +202,7 @@ Wow, I wouldn't think that would be a good start for the Obama administration.
 No, sir. But I think that there's so many people protesting it, and I've been having nightmares about it, and I just think that they're going to decide not to stand with them this time.
 
 [00:14:39] Art Bell:  
-Wow. Well, that's quite a prediction, and it is number forty-nine.
+Wow. Well, that's quite a prediction, and it is number 49.
 
 [00:14:43] Caller 4 (Julie):  
 Okay, thank you, sir.
@@ -280,7 +280,7 @@ Oh well, they'd need it.
 Oh yeah, because then they'd have to secure all the food and fuel supplies, and because there'd be people trying to loot it, then they'd have well the dispersion of the military coming in and securing everything. They'd have people being well, they'd have like an instant enlistment people who would be most prone to going into that type of activity.
 
 [00:17:17] Art Bell:  
-Yeah, but I mean, all currency losing value. You look, there's always going to be something that we use to trade. You know, maybe it would be gold, or maybe you know you're a fan of Warren Buffett, so that be the Buffett instead of the dollar. You trading Buffets or you trading bells? I mean, I could come up with a currency. I wouldn't take much stock in it, but
+Yeah, but I mean, all currency losing value. You look, there's always going to be something that we use to trade. You know, maybe it would be gold, or maybe you know you're a fan of Warren Buffett, so that be the Buffett instead of the dollar. You trading Buffetts or you trading Bells? I mean, I could come up with a currency. I wouldn't take much stock in it, but
 
 [00:17:37] Caller 5:  
 I'm looking at stuff. You know, it's like what happened to all the gold. You ever wonder where all the gold went to?
@@ -394,7 +394,7 @@ Right.
 The consumer price index is going to have to follow, or we'll have all these goods on the shelf, and nobody but nobody will be able to buy anything.
 
 [00:24:05] Art Bell:  
-Okay, well, Stu, thank you very much for the prediction, which is number fifty-two. I hope that you are wrong. If I were to see, I'm no economist, but if I were to see a long period of serious, seemingly unstoppable deflation, I would worry that we were indeed, you know, entering a period of real depression-the big D. And there's a lot of things we might want in this world, but that certainly is not one of them. First-time caller line, you're on the air. Good morning.
+Okay, well, Stu, thank you very much for the prediction, which is number 52. I hope that you are wrong. If I were to see, I'm no economist, but if I were to see a long period of serious, seemingly unstoppable deflation, I would worry that we were indeed, you know, entering a period of real depression-the big D. And there's a lot of things we might want in this world, but that certainly is not one of them. First-time caller line, you're on the air. Good morning.
 
 [00:24:42] Caller 8 (Tommy):  
 Hello.
@@ -424,7 +424,7 @@ That's a very unusual, specific prediction, if I might ask. How did you come by 
 Well, I'm just into astronomy and space and all that. It's just a feeling that I've had for a while. I was almost going to say that the Earth would shake; the whole Earth would shake. But I went with the meteorites instead.
 
 [00:25:39] Art Bell:  
-Okay, done deal. Number fifty-three and a very unusual one at that.
+Okay, done deal. Number 53 and a very unusual one at that.
 
 [00:25:45] Caller 8 (Tommy):  
 All right, all right. It's been a pleasure talking with you.
@@ -460,7 +460,7 @@ God, that's quite a prediction. The U.S. breaks up into regional countries, and 
 Absolutely, and the reason I say this is this is the only region of the country that has any history of being well, with the exception of Texas, which is a republic. But I think that also that we will have to prevent people from trying to get in, and Southerners have a very homogeneous morality, which the rest of the country does not seem to have. You could tell by the populist person that we voted for in the primary being.
 
 [00:27:32] Art Bell:  
-You guys are going to put up like a big fence?
+You guys are going to have to put up like a big fence?
 
 [00:27:35] Caller 9 (Jim):  
 I would like to see that. Absolutely,
@@ -478,13 +478,13 @@ Yikes! That's some prediction. What about California? I mean, California is what
 Well, California can't manage its books. I see California eventually, as has been talked about on the show, becoming part of Mexico again. That's why you have the exodus of Caucasian people, which you know about in Nevada.
 
 [00:28:12] Art Bell:  
-See. Yep. Okay, that's a hell of a pick. It's number fifty four.
+See. Yep. Okay, that's a hell of a pick. It's number 54.
 
 [00:28:18] Caller 9 (Jim):  
-Number fifty four. Thank you.
+Number 54. Thank you.
 
 [00:28:19] Art Bell:  
-You're very welcome. That's pretty freaky stuff. Atlanta would be the center of this new place, huh? That's a new one. That's really a new one, folks. First time caller line, you're on the air. Good morning. Yeah. Turn your radio off, please.
+You're very welcome. That's pretty freaky stuff. Atlanta would be the center of this new place, huh? That's a new one. That's really a new one, folks. First-time caller line, you're on the air. Good morning. Yeah. Turn your radio off, please.
 
 [00:28:42] Caller 10 (Jim):  
 I turn it up, Rondo. I'm on.
@@ -598,7 +598,7 @@ My God, here we go again. The call. We had a caller a little while ago. Thought 
 Well, I believe that is true too, because our government is not following the Constitution. The people are hard pressed, and they can't take any more of the banks running the country, threatening to call martial
 
 [00:33:22] Art Bell:  
-Martial law. All right, listen, I've recorded your prediction as number fifty-seven: armed rebellion in the United States. I want to ask you a couple of questions. If armed rebellion began, I take it from what you've said that you would willingly be part of it, huh?
+Martial law. All right, listen, I've recorded your prediction as number 57: armed rebellion in the United States. I want to ask you a couple of questions. If armed rebellion began, I take it from what you've said that you would willingly be part of it, huh?
 
 [00:33:38] Caller 12:  
 Yeah, yeah, because I can't take it. Because look at Obama; he won't even prove if he's a citizen or not, by showing his birth certificate, and what about the banks threatening martial law against Congress if they didn't pass the seven hundred dollar
@@ -664,7 +664,7 @@ But a power over what? A nation of paupers? If things yeah,
 Yeah, that's what we're becoming. Are we're a nation of paupers right now?
 
 [00:36:59] Art Bell:  
-That's who they'd be ruling over. So, I my point, sir, was okay. I've got you down here for an armed rebellion, but my point was, I think that if there really is this cabal of rich, powerful leaders who are manipulating this crisis and other messes that we're into and destroying the economic system, I guess my point was that at the end of the day, if they really destroy it all, what are they going to have left to rule over? All they're doing is destroying wealth. They're destroying wealth, and so I just-I've never been able to buy into that argument that it's some giant conspiracy. To do what, you know? They-they're much better off for them if they rule over wealthier people. That way, if more people are wealthy, they're less likely to be in rebellion, less likely to take up arms and be dissatisfied because they've got more. At least that's always the way I've thought about it. But anyway, there it is, number fifty-seven. Hope it doesn't come true. Wildcard line, you're on the air. Hello.
+That's who they'd be ruling over. So, I my point, sir, was okay. I've got you down here for an armed rebellion, but my point was, I think that if there really is this cabal of rich, powerful leaders who are manipulating this crisis and other messes that we're into and destroying the economic system, I guess my point was that at the end of the day, if they really destroy it all, what are they going to have left to rule over? All they're doing is destroying wealth. They're destroying wealth, and so I just-I've never been able to buy into that argument that it's some giant conspiracy. To do what, you know? They-they're much better off for them if they rule over wealthier people. That way, if more people are wealthy, they're less likely to be in rebellion, less likely to take up arms and be dissatisfied because they've got more. At least that's always the way I've thought about it. But anyway, there it is, number 57. Hope it doesn't come true. Wildcard line, you're on the air. Hello.
 
 [00:38:11] Caller 13 (Todd):  
 Yeah, I want to say that I want to hear you interview Robert Young Pelton, please. And also, my prediction is: this is Todd in Tempe, by the way. My prediction is that the ineptitude of Barack Obama will create a hyper meltdown of the world economy, and
@@ -796,7 +796,7 @@ So they'll probably get everything like the reindeer and everything short of Sai
 Maybe the mistletoe. That's the minimum, but I think they'll try. Happy New Year to you, Art.
 
 [00:45:06] Art Bell:  
-Well, Happy New Year to you too, sir. Number sixty is your prediction number, and I don't know. Disney buying Christmas. I don't think, but what do I know? What do I know? Wildcard line, you are on the air. Good morning. Hello. Hello.
+Well, Happy New Year to you too, sir. Number 60 is your prediction number, and I don't know. Disney buying Christmas. I don't think, but what do I know? What do I know? Wildcard line, you are on the air. Good morning. Hello. Hello.
 
 [00:45:30] Caller 16:  
 I'm on the air now.
@@ -844,7 +844,7 @@ It was. But did you have a prediction of your own?
 Oh, yeah. No, I do, but it's. I think it's just a little bit too racy for the radio, though. But thanks, anyways, though.
 
 [00:46:35] Art Bell:  
-You know, hey, I'm going to take your word on that one. You know, I'm tempted to say what is it anyway, but I've learned better. If you say it's too racy for the radio, I'm out of here. Okay, first time caller line, you are on the air. Good morning.
+You know, hey, I'm going to take your word on that one. You know, I'm tempted to say what is it anyway, but I've learned better. If you say it's too racy for the radio, I'm out of here. Okay, first-time caller line, you are on the air. Good morning.
 
 [00:46:48] Caller 17:  
 How are you doing?
@@ -946,7 +946,7 @@ Well, I can't because he hasn't started yet. That's what I'm saying. We got to g
 Yeah. Well, you know, I hope everything turns out the best, but I'm just not looking forward to it. So,
 
 [00:49:56] Art Bell:  
-Okay. I got it. Obama is not savior. Number sixty-one.
+Okay. I got it. Obama is not savior. Number 61.
 
 [00:50:01] Caller 17:  
 All righty.
@@ -988,7 +988,7 @@ Do you want to speculate on what it might be?
 Well, I think it's a mixture of most everything we've been hearing. Basically, UFOs could probably be the Illuminati or somebody that's probably been in control of this world through a bunch of natural, you know, like the big flood and everything. I bet they've been they've either that or they've been developing it so that they don't get you know like the people from Atlantis where they all just kind of disappeared and their technology. I bet this is some sort of some of the super rich or somebody got this technology and then and have been developing it without us knowing about you know other than thinking that it's aliens or something. But then again, they're probably doing biological stuff to change people, change humanoids into looking like aliens too. Who knows? All the
 
 [00:53:37] Art Bell:  
-Okay, all right. I think I've got it. Your prediction is number sixty-two, and you think that you know, frankly, as bad as things are right now, I think UFOs and aliens would be a welcome diversion, and maybe that'll help. Maybe there will be some sort of revelation of the existence of others, and maybe that'll divert our attention for a while, or something. Wildcard line, you are on the air. Good morning.
+Okay, all right. I think I've got it. Your prediction is number 62, and you think that you know, frankly, as bad as things are right now, I think UFOs and aliens would be a welcome diversion, and maybe that'll help. Maybe there will be some sort of revelation of the existence of others, and maybe that'll divert our attention for a while, or something. Wildcard line, you are on the air. Good morning.
 
 [00:54:07] Caller 19:  
 Happy New Year, Art.
@@ -1159,7 +1159,7 @@ Hi. Hi. I have a prediction for you.
 Good.
 
 [01:03:17] Caller 22:  
-Okay. What I predict is in Northeast Ohio, they will have a huge earthquake before October. And I've been dreaming about it, waking up thinking about it, imagining the house cracking and everything else is absolutely incredible.
+Okay. What I predict is in Northeast Ohio, they will have a huge earthquake before October. And I've been dreaming about it, waking up thinking about it, imagining the house cracking and everything else. It's absolutely incredible.
 
 [01:03:33] Art Bell:  
 That's northeast. I want to be sure. Northeast Ohio.
@@ -1177,7 +1177,7 @@ I don't know what fault line it falls on.
 Right, but it'll be north east. So you dream about that, huh?
 
 [01:03:54] Caller 22:  
-I dream about it. I woke up the other night in a cold sweat thinking about it, and I live in a house that was built 1924, and I actually woke up thinking the thing it was happening. Honest to God, and I believe this is going to happen before October. Honest to God,
+I dream about it. I woke up the other night in a cold sweat thinking about it, and I live in a house that was built in 1924, and I actually woke up thinking the thing it was happening. Honest to God, and I believe this is going to happen before October. Honest to God,
 
 [01:04:13] Art Bell:  
 Do you believe it strongly enough to move?
@@ -1186,7 +1186,7 @@ Do you believe it strongly enough to move?
 Yes. Honest to God, I've been thinking about that. In fact, I talked to my mother out in California. Honest to God, you know, and she said, "Well, you know, all you can do is go with it." That's what she told me.
 
 [01:04:29] Art Bell:  
-Well, she's absolutely correct. I'm not sure that moving to California from Ohio would be a really, really good bet. But he's wrong. All right, I've got it, and your prediction is number sixty-six. Thank you very much for taking the time and trouble to make it. First-time caller line, you're on the air. Hello.
+Well, she's absolutely correct. I'm not sure that moving to California from Ohio would be a really, really good bet. But he's wrong. All right, I've got it, and your prediction is number 66. Thank you very much for taking the time and trouble to make it. First-time caller line, you're on the air. Hello.
 
 [01:04:49] Caller 23:  
 Well, hello. How you doing?
@@ -1375,22 +1375,22 @@ Happy New Year.
 And to you as well.
 
 [01:11:06] Caller 25 (Donald):  
-I've been listening to you since '96, but this is the first time I've talked to you on the air. I've talked to you in on the telephone about your Heil mic.
+I've been listening to you since '96, but this is the first time I've talked to you on the air. I've talked to you in on the telephone. I bought your Heil mic.
 
 [01:11:21] Art Bell:  
 About what?
 
 [01:11:22] Caller 25 (Donald):  
-I bought your Heil mic, the PR 40.
+I bought your Heil mic, the PR-40.
 
 [01:11:27] Art Bell:  
-Oh, the Heil mic, yeah, Heil, sure, PR 40.
+Oh, the Heil mic, yeah, Heil, sure, PR-40.
 
 [01:11:30] Caller 25 (Donald):  
 Okay, my prediction is, and I'm absolutely not a racist, and I'm not a Republican either, but I think there will be a scandal with Barack Obama this year.
 
 [01:11:45] Art Bell:  
-What kind of scandal? You have an idea?
+What kind of scandal? Do you have an idea?
 
 [01:11:47] Caller 25 (Donald):  
 I have no idea. I just feel there will be some sort of scandal.
@@ -1399,7 +1399,7 @@ I have no idea. I just feel there will be some sort of scandal.
 Well, there usually is. You know, when it comes to a president, they find something to have a scandal.
 
 [01:11:58] Caller 25 (Donald):  
-And may I say one more I know it won't count, but the Titans will win the Super Bowl.
+And may I say one more thing? I know it won't count, but the Titans will win the Super Bowl.
 
 [01:12:06] Art Bell:  
 The Titans are going to win the Super Bowl.
@@ -1447,7 +1447,7 @@ Yes, I do. I.
 The last person who said that, it didn't turn out to be good at all.
 
 [01:12:52] Caller 26 (Tom):  
-Well, what I have is I'm actually, I have a psychic personality, and this is not coming from a practical point of view. This is coming from something that is a psychic touch I have for what we're going to hear, and that's that we're going to hear about something that's going to cost a trillion dollars, and what it is is we're going to hear an announcement about trains, and this is going to come from the executive branch, the White House.
+Well, what I have is I'm actually, I have a psychic personality, and this is not coming from a practical point of view. This is coming from something that is a psychic touch I have for what we're going to hear, and that's that we're going to hear about something that's going to cost $1 trillion, and what it is is we're going to hear an announcement about trains, and this is going to come from the executive branch, the White House.
 
 [01:13:28] Art Bell:  
 That makes sense. Actually,
@@ -1456,10 +1456,10 @@ That makes sense. Actually,
 Trains are going to turn everything around, and this is going to be good news for the country for once.
 
 [01:13:36] Art Bell:  
-You know what you have just said makes an awful lot of sense when you listen to Obama's plans about infrastructure, and we know we have to do something about transportation-cheaper transportation. Trains fit the bill. It is absolutely astounding how far the equivalent of one gallon of gas will carry. Well, a ton of whatever you know-it's just amazing. So, trains could be the answer. Very good prediction, sir. So, you think a trillion dollars?
+You know what you have just said makes an awful lot of sense when you listen to Obama's plans about infrastructure, and we know we have to do something about transportation-cheaper transportation. Trains fit the bill. It is absolutely astounding how far the equivalent of one gallon of gas will carry. Well, a ton of whatever you know-it's just amazing. So, trains could be the answer. Very good prediction, sir. So, you think $1 trillion?
 
 [01:14:05] Caller 26 (Tom):  
-It's going to cost a trillion dollars, and it's going to actually go over budget by about a hundred percent. And but the return is going to be about ten times more than the outgo on the deal.
+It's going to cost $1 trillion, and it's going to actually go over budget by about 100%. And but the return is going to be about 10 times more than the outgo on the deal.
 
 [01:14:18] Art Bell:  
 Wow, that could be quite an interesting prediction. I really thank you. That's very interesting, sir, and it could come true.
@@ -1474,7 +1474,7 @@ I'm not sure we want to call it the New Deal, but hey,
 Maybe not.
 
 [01:14:51] Art Bell:  
-All right, thank you very much. A trillion dollars worth of train infrastructure. That is actually quite a quite an interesting prediction and a fairly realistic one as well. Trains are an excellent way to move things, people, and things. Fascinating. Wildcard line, you're on the air. Hello,
+All right, thank you very much. $1 trillion worth of train infrastructure. That is actually quite a quite an interesting prediction and a fairly realistic one as well. Trains are an excellent way to move things, people, and things. Fascinating. Wildcard line, you're on the air. Hello,
 
 [01:15:16] Caller 27:  
 Mister Bell.
@@ -1507,7 +1507,7 @@ Okay. Here's my prediction. We're going to have a major seismic event in Yellows
 Okay. At Yellowstone, that's a big one.
 
 [01:15:50] Caller 27:  
-It could be a big one. It's very active there, so very possible.
+It could be a big one. It's very active there, so it's very possible.
 
 [01:15:55] Art Bell:  
 It could actually be gigantic. It could be catastrophic.
@@ -1522,10 +1522,10 @@ It could affect me here.
 It could affect us all.
 
 [01:16:05] Art Bell:  
-Oh yeah, it actually could. A major earthquake or major seismic event at Yellowstone. That it's going to be prediction number seventy-one.
+Oh yeah, it actually could. A major earthquake or major seismic event at Yellowstone. That it's going to be prediction number 71.
 
 [01:16:13] Caller 27:  
-Volcanic seventy-one.
+Volcanic 71.
 
 [01:16:15] Art Bell:  
 Yeah.
@@ -1555,7 +1555,7 @@ But I'm listening on 1190 KEX, the big one on my CC radio
 In Portland. Right.
 
 [01:16:40] Caller 28 (Michelle):  
-Yes, longtime listener, first time caller. So I hope I have a cute one. Now I haven't heard your voice in a long time, but I did used to keep track of you before you retired, retired, and came back retired.
+Yes, longtime listener, first-time caller. So I hope I have a cute one. Now I haven't heard your voice in a long time, but I did used to keep track of you before you retired and retired and came back and retired.
 
 [01:16:53] Art Bell:  
 Oh
@@ -1564,7 +1564,7 @@ Oh
 Yes. So I'm going to predict a new member to your family. Now it might be a friend for Dolly, or it could be a friend for Asia. Does that work for you?
 
 [01:17:09] Art Bell:  
-Well, as long as you indicate that could also be a friend for Dolly.
+Well, as long as you indicate that it could also be a friend for Dolly.
 
 [01:17:14] Caller 28 (Michelle):  
 Okay. Yeah, Dolly the cat, right?
@@ -1669,10 +1669,10 @@ And this will bring unity to the citizens of the United States.
 It will. How many do you think are here? Do you have any idea?
 
 [01:21:18] Caller 29:  
-Rough estimate, probably three to eight million.
+Rough estimate, probably 3 to 8 million.
 
 [01:21:21] Art Bell:  
-Three to eight million.
+3 to 8 million.
 
 [01:21:23] Caller 29:  
 Yeah.
@@ -1708,7 +1708,7 @@ Uh huh.
 Take the country back.
 
 [01:22:32] Art Bell:  
-Okay. All right. Well, I've got it down, sir. It's prediction number seventy-three.
+Okay. All right. Well, I've got it down, sir. It's prediction number 73.
 
 [01:22:38] Caller 29:  
 Thank you very much. It was a great honor to talk to you.
@@ -1822,13 +1822,13 @@ But tennis is you know is really fun. I mean, you'll learn that you can make fas
 But you know, it leaves me feeling a bit empty.
 
 [01:26:18] Art Bell:  
-Really,
+Oh, really?
 
 [01:26:19] Caller 31:  
 Because it's not real.
 
 [01:26:22] Art Bell:  
-No,
+No.
 
 [01:26:23] Caller 31:  
 It's simulated, and so maybe it's a prediction. Maybe it's wishful thinking. I keep thinking about like Erector sets and things that do cool things that you actually manipulate with your hands.
@@ -1858,7 +1858,7 @@ Right. You could do all kinds of well, possibly things that would you know chall
 That's right. Blow up the kitchen.
 
 [01:27:03] Art Bell:  
-All right. Good prediction, actually. Number seventy-five.
+All right. Good prediction, actually. Number 75.
 
 [01:27:06] Caller 31:  
 Thanks.
@@ -1894,7 +1894,7 @@ Something has to.
 Yeah.
 
 [01:29:23] Art Bell:  
-I appreciate the call, sir. Thank you very much. Seventy six is your number. Something has got to stop this, and I'll I said it earlier. I'm going to say it again. I, you know, maybe it's not going to even be within his power to do anything, but he's going to come along and try and create three million jobs. God knows we need those. Even if it's for just a period of time, he's certainly going to spend a lot of money. And that's something that he was sort of going to do. In other words, he was going to spend money anyway. But now he's got the opportunity. In fact, the obligation spend a great deal of money to try and get us out of the fix we're in, the immediate fix we're in. That's why I said it was, in a sense, opportunity knocking for him. But if we don't get out of this, the alternative is not at all pretty. East of the Rockies, you're on the air. Good morning.
+I appreciate the call, sir. Thank you very much. 76 is your number. Something has got to stop this, and I'll I said it earlier. I'm going to say it again. I, you know, maybe it's not going to even be within his power to do anything, but he's going to come along and try and create 3 million jobs. God knows we need those. Even if it's for just a period of time, he's certainly going to spend a lot of money. And that's something that he was sort of going to do. In other words, he was going to spend money anyway. But now he's got the opportunity. In fact, the obligation to spend a great deal of money to try and get us out of the fix we're in, the immediate fix we're in. That's why I said it was, in a sense, opportunity knocking for him. But if we don't get out of this, the alternative is not at all pretty. East of the Rockies, you're on the air. Good morning.
 
 [01:30:19] Caller 33 (Daniel):  
 Hello, Art. This is Daniel. I'm calling in from Queens, New York.
@@ -2029,7 +2029,7 @@ Well, not until I have the apparatus to change it over.
 Very wise indeed.
 
 [01:35:28] Caller 35 (Susan):  
-Coming, yes, that's.
+That's coming, yes, that's-
 
 [01:35:29] Art Bell:  
 I was just testing how really truly optimistic you were. So
@@ -2182,7 +2182,7 @@ All right. Good luck to you, and I want to know how you do.
 Okay. Thank you.
 
 [01:41:59] Art Bell:  
-Take care. And that would be prediction number eighty-one. Can you picture her out there in the backyard? Wildcard line, you're on the air. Hello, hello, hello, hello. Going once, going twice, on to another wildcard line. You're on the air. Good morning.
+Take care. And that would be prediction number 81. Can you picture her out there in the backyard? Wildcard line, you're on the air. Hello, hello, hello, hello. Going once, going twice, on to another wildcard line. You're on the air. Good morning.
 
 [01:42:18] Caller 38 (Blair):  
 Happy New Year, Art. This is Blair in Sedona.
@@ -2212,10 +2212,10 @@ Blair, you're in one of the greatly affected areas, as am I, near Las Vegas. Cer
 Yeah, that sounds good to me, Art.
 
 [01:43:23] Art Bell:  
-So, you're predicting housing values and housing sales and all that begin to improve midyear.
+So, you're predicting housing values and housing sales and all that begin to improve midyear?
 
 [01:43:31] Caller 38 (Blair):  
-I might be a little bit later in my ballpark, but look for some changes happening. Yeah, in 2009, you know, I can't be as definite as other people, but I have a feeling. You know, 2009. Well, we'll see. You know, Edward R. Murrow said, you know, we weren't founded by fearful men. You know,
+It might be a little bit later in my ballpark, but look for some changes happening. Yeah, in 2009, you know, I can't be as definite as other people, but I have a feeling. You know, 2009. Well, we'll see. You know, Edward R. Murrow said, you know, we weren't founded by fearful men. You know,
 
 [01:43:47] Art Bell:  
 That's true.
@@ -2230,7 +2230,7 @@ All right, I'll sort of go back and review that. They talked about many crop cir
 Well, this was yeah, this was one that was interesting because she says part the indigenous grass did not bend down, but the cultivated grass, the man-made cultivation, bent down in the circle. So that was sort of interesting.
 
 [01:44:21] Art Bell:  
-Oh, that's fascinating! Yes. All right, listen, Blair. Thank you very much. Prediction number eighty-two. It is.
+Oh, that's fascinating! Yes. All right, listen, Blair. Thank you very much. Prediction number 82. It is.
 
 [01:44:27] Caller 38 (Blair):  
 Thank you, sir.
@@ -2266,7 +2266,7 @@ Very well, and happy to see a new year here.
 Wow.
 
 [01:44:49] Art Bell:  
-I have no idea. 2008 just was not a good year.
+You have no idea. 2008 just was not a good year.
 
 [01:44:53] Caller 39 (Alexandra):  
 I know, I know, I know. I'm just glad, very glad that it's gone, finished, Done. Bye. Bye. Bye.
@@ -2386,7 +2386,7 @@ You're okay too, Deb Deb. Thanks very much for the call.
 Thanks. Bye bye.
 
 [01:49:35] Art Bell:  
-It's prediction number eighty-four, and so we'll watch that one carefully. I suppose there are enough people who dislike Obama. They might try and set him up, but according to Deb Deb, they get caught. There's another sort of a Watergate thing, and the American press rises to the occasion. And that would be something, wouldn't it, if she hit that prediction number eighty-four? And west of the Rockies, you're on the air. Good morning.
+It's prediction number 84, and so we'll watch that one carefully. I suppose there are enough people who dislike Obama. They might try and set him up, but according to Deb Deb, they get caught. There's another sort of a Watergate thing, and the American press rises to the occasion. And that would be something, wouldn't it, if she hit that prediction number 84? And west of the Rockies, you're on the air. Good morning.
 
 [01:50:00] Caller 41 (Renegade):  
 Yes, Art. How do you do? Merry- Happy New Year to you.
@@ -2434,7 +2434,7 @@ Okay, Black Panthers. Black Panther. I did see some Black Panthers who were sort
 Yes, and they have never. You have never heard a word from them or anything, and all of a sudden now that we got Obama in, I think they're starting to make their move again. Got that old deep funny feeling.
 
 [01:51:20] Art Bell:  
-It's prediction number eighty-five.
+It's prediction number 85.
 
 [01:51:22] Caller 41 (Renegade):  
 And I wish you and your wife and the rest and I really my condolences on your mama.
@@ -2446,7 +2446,7 @@ Thank you.
 I did lose my dad, so yes, we're both in the same boat.
 
 [01:51:30] Art Bell:  
-All right. Take care. Yeah, I'm. Actually, I've lost a sister too, which I didn't mention on the air some time ago. My sister who lived in Berkeley passed, and so in our family, myself, and my sister in North Carolina, Jesse or Barbara, are the only ones left. So there's two of us, and that's it. It's kind of a strange, not kind of. It's a very strange feeling indeed. And I'm really going to miss my mom. I'm just really going to miss my mom. But I guess it's the course of events, and she had a very, very productive, very active, long life, and so that's sort of what I hold on to. First time caller line, you're on the air. Hello.
+All right. Take care. Yeah, I'm. Actually, I've lost a sister too, which I didn't mention on the air some time ago. My sister who lived in Berkeley passed, and so in our family, myself, and my sister in North Carolina, Jesse or Barbara, are the only ones left. So there's two of us, and that's it. It's kind of a strange, not kind of. It's a very strange feeling indeed. And I'm really going to miss my mom. I'm just really going to miss my mom. But I guess it's the course of events, and she had a very, very productive, very active, long life, and so that's sort of what I hold on to. First-time caller line, you're on the air. Hello.
 
 [01:52:22] Caller 42 (John):  
 Hello, Bill.
@@ -2491,7 +2491,7 @@ Absolutely.
 Okay. I wonder how serious it's going to get. I understand they're about to issue IOUs.
 
 [01:53:17] Caller 42 (John):  
-Yes, I've heard about that. It's I think it's 41 billion and counting.
+Yes, I've heard about that. It's I think it's $41 billion and counting.
 
 [01:53:23] Art Bell:  
 Let me ask you a question: if you were working for you know the state of California, how many IOUs could you take? Let's assume that you were paid what twice a month.
@@ -2512,7 +2512,7 @@ So you could take about three months of IOUs.
 Yes. And then I would have to find another job,
 
 [01:54:06] Art Bell:  
-And possibly another state. I really appreciate your call. It's prediction number eighty-six.
+And possibly another state. I really appreciate your call. It's prediction number 86.
 
 [01:54:14] Caller 42 (John):  
 Thank you, sir.
@@ -2548,7 +2548,7 @@ In other words, do I still think we're experiencing peak oil. Is that the questi
 Ah, yes.
 
 [01:54:52] Art Bell:  
-Yes, I think that the people who have said that we're producing as much as we're ever likely to produce, which I guess delineates the peak, are correct, and that we are producing as much as we're ever going to produce. Now, there's a little dip, obviously, because of supply and demand. Demand is slacked off at the moment significantly because of the financial crisis. But I still think we're at or near peak oil. Yes.
+Yes, I think that the people who have said that we're producing as much as we're ever likely to produce, which I guess delineates the peak, are correct, and that we are producing as much as we're ever going to produce. Now, there's a little dip, obviously, because of supply and demand. Demand has slacked off at the moment significantly because of the financial crisis. But I still think we're at or near peak oil. Yes.
 
 [01:55:21] Caller 43:  
 Well, here's my prediction. I predict that the mainstream media will admit that peak oil is a reality.
@@ -2560,7 +2560,7 @@ Do you think they've been in denial?
 Yeah, I mean they don't really talk about it. I mean anybody can go out like on Wikipedia and look it up. Yeah, they can compare the discovery of oil to production of oil and realize we're at we're halfway through the global amount.
 
 [01:55:59] Art Bell:  
-I'd say that's right. What do you think will happen to oil prices now? It's very interesting what has occurred. You know, the oil's down what sixty, seventy percent, something like that. Currently at about $42 a barrel.
+I'd say that's right. What do you think will happen to oil prices now? It's very interesting what has occurred. You know, the oil's down what, 60, 70%, something like that. Currently at about $42 a barrel.
 
 [01:56:16] Caller 43:  
 Well, I mean, with all the economy, you know, yeah, yeah, spiraling downward. I mean, you know, there might be parts of the world that export a lot of oil that'll go into some sort of financial shock, maybe riots.
@@ -2582,7 +2582,7 @@ You're absolutely right. All right, nothing has changed. Your prediction is numb
 
 All right, made last year for 2008. I think these are going to astound you. They are so wrong, with the exception of the economic predictions. Boy, you guys had it down. I'm telling you. Here we go. 88. China calls in markers. Well, so far not. Bonk. 89. Lightning becomes sentient. It's a good thing it hasn't, or it certainly would have struck me by now. 90. Bush shows us a new aircraft. Not that I'm aware of. Bonk. 91. Hillary becomes the next president, bonk. Ninety-two. The first woman president. In fact, it's Nancy Pelosi. Wrong. That's a big bonk. Ninety three, George, and a female author become romantic. Now, I think they were trying to say Linda Moulton Howe. And as far as I know, though, it's the world is rife with rumors about that. It's a bonk. Ninety four, Bush administration. Of course, what do I know? Bush administration uses UFO disclosure to stay in office. Bonk. Ninety five, Canada gets socialist government. Meaning they didn't have one already. Well, anyway, we'll bonk that. Ninety-six. We find life outside the solar system. Oh how I wish, bonk. Ninety-seven. J.C. Our J.C. Exposed as government agent, bonk. Ninety-eight. Antichrist shows himself, bonk. Ninety-nine. By July, listen to this. By July, Dow dropped to eight to nine thousand. You know that was actually made earlier. Well, maybe it's the second person who made it. So they missed by the month, but the economic prediction was right on the money. You have to give that sort of a close enough to be a ding. Tom Cruise denies Scientology and becomes Christian. No, I think that's Big Bonk. One hundred and one, we will learn what chemtrails really are. Bonk. One hundred and two, Mad Man Marcum comes back to be on Coast to Coast. Bonk. He's still gone, still missing. One hundred and three, illegal aliens-the biggest issue of the year. Well, it could have been until other things intervened. One hundred and four, something from rocks in the northeast. What is this? Something from rocks in the northeast. Something emerging from the rocks in the northeast. Bonk. One hundred and five, bees attack a sewage plant. Bonk. One hundred and six, economic turmoil for the year. Oh my God! Right on. Of course, gigantic economic turmoil. Ding ding ding ding. One oh seven, a meteor to hit California. Bonk. One oh eight, fire in Madagascar. That would be a bonk as well, I believe. One oh nine, and correct me on any of these. U.S. reveals new energy battery. There are some new batteries out there. I believe there is an intent to use them in electric automobiles. I'm going to ding that. One ten after the oh. Look at this. After Olympics, global banking crisis. Who made this prediction? One ten is after the Olympics. There will be a global banking crisis. Ding ding ding ding. The ding ding, ding ding. One eleven. Record number of people injured on stairs. I don't know about that one. We're going to bonk that. One twelve. Crash of something in California. Well, something always crashes in California. I don't know how to rate that. I'm going to bonk it. One thirteen. American schools short of pencils because of a plane crash. Haven't heard about it, so I'm going to tentative bonk. One fourteen. U.S. possession declares independence. Didn't happen. Bonk. One fifteen, Atlanta runs out of water. Well, of course, Atlanta was just about out of water at the end of the last year, and as I'm going to bonk that, though they didn't actually run out of water. So that completes the review of last year's predictions. And again, I would like to say that they were just woefully wrong, with the exception of what I consider to be after the president-elect. You know, he'd be the biggest story of the year, certainly the election of Obama. But after that, the biggest story of the year clearly was the economic distress, the global economic meltdown, and this audience had it nailed all the way through, through and through, the predictions-the only ones that really were right were the economic ones, and they were dead right. I mean, stuff like a global banking crisis. Now, who could have predicted that way back then? We were flying high. Remember, 13,000 on the Dow. Everything was just spiffy. No way in the world that could have been predicted, and yet this audience nailed it. So, the one thing-the one thing-that you guys nailed, without question, was the economic crisis. Very impressive. Back to predictions for this year in a moment.
 
-Okay, let's see. Tony in Monterey, California, Fast Blast asks me, " Obama is a fake and a phony. Art, you've lost touch with your base. No matter what you think, Obama's Mister Prison Nightmare. I thought you were a fellow libertarian. Very disappointing that you have gone socialist on us." Well, lost touch with my base. I didn't really have a base. I've been all over the place all my life. I was a gigantic Reagan fan. Those who listen to this show back in the days when I did politics, you know, there probably wasn't a bigger Reagan fan on the face of the planet. God, what a great president! Jimmy Carter, I was kind of, I guess I was kind of a Carter fan in the sense that he did no harm where the economy was concerned, those were pretty good years economically, and he really didn't tamper with the economy, which was a good thing. I certainly have not been a Bush fan. To some degrees, what the first President Bush did was okay. The second President Bush, as you know, I was not a fan at all. From you know before he even took office, all the way through, just not a fan. And now I'm a fan of Obama. So I don't know what that makes me. It makes me all over the place, and I don't think I have a base. You know, I don't really have a base. I am a registered Libertarian, but I'm all over the place, and I kind of go with what I think the nation needs. And I've said this before, and I'm going to say it again. I think we're so damn much trouble right now that what we really need is a smart man, and I think President Obama is a smart man. And you know what? The best the rest of you had better hope the same thing that he's a smart because we're going to need a smart guy to get us out of this jam. It may not matter who's president. It may be so serious and so bad that it simply won't matter. It's just it's irredeemable. I hope that's not true, but it could be true. In any case, if we have any hope at all, it's going to take a smart guy to get us out of it, and no single man can do it all by himself. So, you know, I guess he's if he has the ability to get the American people together and rally them, then maybe there's a hope, and certainly I think he has more of an opportunity to do that than would have John McCain. Now, John McCain eight years ago would have been a different story, but right now I think Obama is the guy who is going to get us out of it if anybody can. Enough. Wild card line. You're on the air. Good morning.
+Okay, let's see. Tony in Monterey, California, Fast Blast asks me, "Obama is a fake and a phony. Art, you've lost touch with your base. No matter what you think, Obama's Mister Prison Nightmare. I thought you were a fellow libertarian. Very disappointing that you have gone socialist on us." Well, lost touch with my base. I didn't really have a base. I've been all over the place all my life. I was a gigantic Reagan fan. Those who listen to this show back in the days when I did politics, you know, there probably wasn't a bigger Reagan fan on the face of the planet. God, what a great president! Jimmy Carter, I was kind of, I guess I was kind of a Carter fan in the sense that he did no harm where the economy was concerned, those were pretty good years economically, and he really didn't tamper with the economy, which was a good thing. I certainly have not been a Bush fan. To some degrees, what the first President Bush did was okay. The second President Bush, as you know, I was not a fan at all. From you know before he even took office, all the way through, just not a fan. And now I'm a fan of Obama. So I don't know what that makes me. It makes me all over the place, and I don't think I have a base. You know, I don't really have a base. I am a registered Libertarian, but I'm all over the place, and I kind of go with what I think the nation needs. And I've said this before, and I'm going to say it again. I think we're so damn much trouble right now that what we really need is a smart man, and I think President Obama is a smart man. And you know what? The best the rest of you had better hope the same thing that he's a smart because we're going to need a smart guy to get us out of this jam. It may not matter who's president. It may be so serious and so bad that it simply won't matter. It's just it's irredeemable. I hope that's not true, but it could be true. In any case, if we have any hope at all, it's going to take a smart guy to get us out of it, and no single man can do it all by himself. So, you know, I guess he's if he has the ability to get the American people together and rally them, then maybe there's a hope, and certainly I think he has more of an opportunity to do that than would have John McCain. Now, John McCain eight years ago would have been a different story, but right now I think Obama is the guy who is going to get us out of it if anybody can. Enough. Wild card line. You're on the air. Good morning.
 
 [02:07:09] Caller 44:  
 Hello, Art.
@@ -2606,13 +2606,13 @@ Houses falling off hills.
 Yes.
 
 [02:07:34] Art Bell:  
-My goodness, that's green indeed. It's already wet in the desert. I think that we're having a very wet year, and I agree with you that we will continue to now whether it'll get that wet or not. Housing houses falling off hills. We'll see. Number eighty eight, and I appreciate you're making it.
+My goodness, that's green indeed. It's already wet in the desert. I think that we're having a very wet year, and I agree with you that we will continue to now whether it'll get that wet or not. Housing houses falling off hills. We'll see. Number 88, and I appreciate your making it.
 
 [02:07:52] Caller 44:  
 Thank you.
 
 [02:07:53] Art Bell:  
-You're very welcome. Take care. That would be wet indeed. Now we've had in the years that I've been here a few years where things did really get green and seeds that were in the ground in the desert probably hundreds or thousands of years old suddenly bloomed. It was amazing. First time caller line, you're on the- Going once.
+You're very welcome. Take care. That would be wet indeed. Now we've had in the years that I've been here a few years where things did really get green and seeds that were in the ground in the desert probably hundreds or thousands of years old suddenly bloomed. It was amazing. First-time caller line, you're on the air. Going once.
 
 [02:08:18] Caller 45:  
 Hello, George.
@@ -2690,7 +2690,7 @@ Good point.
 Okay.
 
 [02:10:57] Art Bell:  
-I appreciate it very much. Thank you. Okay, number ninety that our junk- That's entirely possible. I just I think we call it junk because we just haven't figured it out yet. That's all. It also might be instructive in some way, in other words, a message from the Creator. West of the Rockies, you're on the air. Hello.
+I appreciate it very much. Thank you. Okay, number 90 that our junk- That's entirely possible. I just I think we call it junk because we just haven't figured it out yet. That's all. It also might be instructive in some way, in other words, a message from the Creator. West of the Rockies, you're on the air. Hello.
 
 [02:11:20] Caller 47 (Randy):  
 Hey, that's great. This is Randy in Aberdeen, Washington.
@@ -2747,7 +2747,7 @@ Well, my prediction is The Poseidon Adventure. I think we're going to have a rog
 You know, I do a lot of cruising, and I always worried about rogue waves. You really think one'll hit a cruise ship, huh?
 
 [02:13:39] Caller 48 (Craig Bond):  
-I think it's due. I think it's due. Been watching a lot of that Deadliest Catch type show, and you see what they go through. And a hundred foot wave would tip over an ocean liner, wouldn't it?
+I think it's due. I think it's due. Been watching a lot of that Deadliest Catch type show, and you see what they go through. And a 100-foot wave would tip over an ocean liner, wouldn't it?
 
 [02:13:52] Art Bell:  
 Oh, it absolutely would. Yes, hundred foot wave. My God! I actually the satellites that we have have been reporting that there are more rogue waves than anybody thought. They actually see them on satellites, and so I kind of also wonder, like you, why one of them hasn't hit a big ship and caused a disaster yet.
@@ -2822,7 +2822,7 @@ All right, buddy.
 My second prediction was going to be that Miley Cyrus was going to get pregnant.
 
 [02:16:01] Art Bell:  
-Oh, oh, well, that'd have been bonked too. She sure is a cutie, though, isn't she, Miley Cyrus? From the High Desert? Good morning. I'm Art Bell. It's 2009 all across the continental United States, and rapidly approaching, you know, just about most of Alaska and, I guess, Hawaii shortly. So by the time we wake up in the morning, it'll be 2009 everywhere, and we can all hope that it's going to be a pretty good year. We're doing predictions for 2009 now for this year, and we this is kind of the stretch run. About another 25 minutes or so of predictions. We'll be right back to do it. All right, back to it, and the stretch run it is. First time caller line, you're on the air. Good morning.
+Oh, oh, well, that'd have been bonked too. She sure is a cutie, though, isn't she, Miley Cyrus? From the High Desert? Good morning. I'm Art Bell. It's 2009 all across the continental United States, and rapidly approaching, you know, just about most of Alaska and, I guess, Hawaii shortly. So by the time we wake up in the morning, it'll be 2009 everywhere, and we can all hope that it's going to be a pretty good year. We're doing predictions for 2009 now for this year, and we this is kind of the stretch run. About another 25 minutes or so of predictions. We'll be right back to do it. All right, back to it, and the stretch run it is. First-time caller line, you're on the air. Good morning.
 
 [02:16:50] Caller 49 (Missy):  
 Hi, Art.
@@ -2864,7 +2864,7 @@ Right. Okay. And you think that'll happen starting this year?
 Huh.
 
 [02:18:14] Art Bell:  
-Okay. I've got you down. It is prediction number ninety-three.
+Okay. I've got you down. It is prediction number 93.
 
 [02:18:18] Caller 49 (Missy):  
 Thank you.
@@ -2873,7 +2873,7 @@ Thank you.
 You're very welcome. Thank you. There have been a number of people making similar predictions. On the international line, you're on the air. Hello. Hello. Going, going, and gone. East of the Rockies. You're on the air.
 
 [02:18:37] Caller 50 (David):  
-How you doing?
+Hi, how you doing?
 
 [02:18:38] Art Bell:  
 Ah, pretty well, sir. Where are you?
@@ -2930,7 +2930,7 @@ Right.
 Said and just it just I keep getting visions of it.
 
 [02:19:39] Art Bell:  
-Okay, well that's a reason enough for a prediction. So we'll put it down as number ninety-four. Thank you very much. And wildcard line, you're on the air.
+Okay, well that's a reason enough for a prediction. So we'll put it down as number 94. Thank you very much. And wildcard line, you're on the air.
 
 [02:19:48] Caller 51:  
 Hi.
@@ -2948,7 +2948,7 @@ Well, you made it.
 Yes. Happy New Year, by the way.
 
 [02:20:00] Art Bell:  
-And you? Where are you?
+And to you. Where are you?
 
 [02:20:02] Caller 51:  
 In Kansas City.
@@ -2984,7 +2984,7 @@ Well, we can certainly use some more of that. No question about it. All right, a
 Thank you.
 
 [02:21:50] Art Bell:  
-And take care of that prediction number ninety five, and number ninety six is coming right up. Wildcard line, you're on the air.
+And take care of that prediction number 95, and number 96 is coming right up. Wildcard line, you're on the air.
 
 [02:21:57] Caller 52 (Don):  
 Yes. Happy New Year. Yeah. Don from Trail, British Columbia, Canada.
@@ -3032,7 +3032,7 @@ I will do exactly that.
 Okay. Good night, sir.
 
 [02:22:41] Art Bell:  
-Thank you, and good night. That's prediction number ninety-six. Let's go east of the Rockies. You're on the air. Good morning. Hello. No, west of the Rockies. You're on the air.
+Thank you, and good night. That's prediction number 96. Let's go east of the Rockies. You're on the air. Good morning. Hello. No, west of the Rockies. You're on the air.
 
 [02:22:58] Caller 53 (Joey):  
 Hey, Art. This is Joey listening to you at a great radio station in Pahrump, Nevada, called KNYE.
@@ -3050,7 +3050,7 @@ I have heard of it. Yes, sir.
 It's a great one. Hey, I've got a hot prediction coming in.
 
 [02:23:17] Art Bell:  
-All right, number ninety-seven. Yeah,
+All right, number 97. Yeah,
 
 [02:23:18] Caller 53 (Joey):  
 I think that this is going to be the year that we capture Osama bin Laden.
@@ -3095,7 +3095,7 @@ Oh hi, Art.
 Hi. Good morning.
 
 [02:24:41] Caller 54 (Catherine):  
-Good morning. Let me turn my radio off. Second.
+Good morning. Let me turn my radio off. Just a second.
 
 [02:24:44] Art Bell:  
 Oh yes, people have been excellent about that. By the way, all right, go ahead.
@@ -3116,7 +3116,7 @@ Right.
 And so my prediction is about people in their early teens to their early twenties, and I see them all. Well, my prediction is that a movement is going to start among them in the next year, and they're going to begin joining a secret society that's just among young people that age, and it will start very slowly, and it won't draw the attention of adults until huge numbers have joined the society all across the country, and at that point, a lot of adults will be very concerned about it, and they won't really understand what it is. They'll end up calling it a cult of some kind.
 
 [02:25:46] Art Bell:  
-Well, you know, it's always, it's usually, I mean, like Skull and Bones. It's associated with older, wealthy people that have secret societies, and so you're the first one to suggest a young person secret society.
+Well, you know, it's always, it's usually, I mean, like Skull and Bones. It's associated with older, wealthy people that have secret societies, and so you're the first one to suggest a young person's secret society.
 
 [02:26:01] Caller 54 (Catherine):  
 Well, it, you know, I this, I was trying to think of a prediction for this year, and this came to me, and I thought that it perhaps came out of young people being disenfranchised with all the problems that are going on right now, and where do they turn? They turn to each other, and but I think it's going to be very disconcerting for adults who won't know what to make of it, and they'll end up calling it a cult, and will feel a little bit powerless about it.
@@ -3176,7 +3176,7 @@ I wonder what they could call it. I mean, it's not like skull and crossbones stu
 Well, thank you, Art, and Happy New Year! Happy 2009.
 
 [02:28:35] Art Bell:  
-And to you as well. That's number ninety eight, and here comes number ninety nine. We'll make it first time caller line. You're on the air.
+And to you as well. That's number 98, and here comes number 99. We'll make it first-time caller line. You're on the air.
 
 [02:28:44] Caller 55:  
 Hey, Art! I can't believe I got through.
@@ -3245,7 +3245,7 @@ There's going to be all the ingredients of life is out there.
 Sure, and there's going to be life found on other planets. I may not be alive to see it. You may not, but it'll be found
 
 [02:30:12] Caller 55:  
-Definitely within the next ten years. But I think most probably we'll probably see that coming out the next year.
+Definitely within the next 10 years. But I think most probably we'll probably see that coming out in the next year.
 
 [02:30:17] Art Bell:  
 I'm sure of it, sir. Thank you.
@@ -3254,7 +3254,7 @@ I'm sure of it, sir. Thank you.
 Hey, happy happy New Year again,
 
 [02:30:20] Art Bell:  
-And to you, number ninety nine, and good, we made it. Coming up one hundred, and you're on the air to make that Hello.
+And to you, number 99, and good, we made it. Coming up 100, and you're on the air to make that. Hello.
 
 [02:30:29] Caller 56 (Terry):  
 Hello, Art?
@@ -3290,7 +3290,7 @@ Well, it could, but you've got to remember that we feed a lot of the rest of the
 Yeah,
 
 [02:32:05] Art Bell:  
-I appreciate your call and your prediction is number one hundred. Hope it doesn't come true. Wildcard line, you're on the air. Hello.
+I appreciate your call and your prediction is number 100. Hope it doesn't come true. Wildcard line, you're on the air. Hello.
 
 [02:32:12] Caller 57:  
 Hello.
@@ -3383,7 +3383,7 @@ But it's great to hear you, my friend, back on the radio again.
 Well, as I mentioned earlier, it's great to be heard. Thank you very much.
 
 [02:34:42] Caller 58:  
-And you really struck a chord last night when you told the story about the squirrel. Made me wonder why other people don't feel the same thing that you and I felt when we had that first encounter when we were thirteen years old.
+And you really struck a chord last night when you told the story about the squirrel. Made me wonder why other people don't feel the same thing that you and I felt when we had that first encounter when we were 13 years old.
 
 [02:34:53] Art Bell:  
 There you go. Take care. That's it. We're out of time. It has been my absolute honor and pleasure to be on the radio with you, and it's been quite a year, to be sure. So until we next meet, if we do, I'm Art Bell from the High Desert. Good night, all.
