@@ -194,7 +194,7 @@ It looks pretty awesome, doesn't it?
 It sure does. Mm-hmm.
 
 [00:26:46] Art Bell:  
-Yeah, it's it was extremely exciting. I received, I guess that that broke about a week or a week and a half ago, and I of course saw it right away, and I went, Wow! And I had Ramona come in take a look, and she went, "Wow!" And so we're hoping to go soon to be able to see it.
+Yeah, it's it was extremely exciting. I received, I guess that that broke about a week or a week and a half ago, and I of course saw it right away, and I went, Wow! And I had Ramona come in and take a look, and she went, "Wow!" And so we're hoping to go soon to be able to see it.
 
 [00:27:06] Caller 3 (Rob):  
 Actually, well, your book was very good, and hey, the movie looks very good too. So I appreciate it.
