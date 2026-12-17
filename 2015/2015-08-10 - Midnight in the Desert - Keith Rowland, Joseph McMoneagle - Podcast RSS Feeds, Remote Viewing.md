@@ -1683,7 +1683,7 @@ Okay.
 Over the next five to seven years.
 
 [02:14:04] Art Bell:  
-All right, jumping to California. I think I please turn whatever you've got off, please, or we're not going to be able to hear you.
+All right, jumping to California, I think. Please turn whatever you've got off, please, or we're not going to be able to hear you.
 
 [02:14:13] Caller 9:  
 Yep, it's off. I was disconnected before, Art.
@@ -1722,7 +1722,7 @@ How do I shut off the AOL?
 Okay. AOL. I don't know. You just hit disconnect. You're off AOL like that. I'm not exactly sure what he was talking about beyond that. Are you?
 
 [02:15:26] Joseph McMoneagle:  
-He's talking about analytic overlay. It's when you your ego becomes more involved with the process than the remote viewing, and you start inserting things that you want to hear or want to see. I think it's almost an impossibility. In many cases, you have to know when to let go and put it down and walk away,
+He's talking about analytic overlay. It's when you your ego becomes more involved with the process than the remote viewing, and you start inserting things that you want to hear or want to see. I think it's almost an impossibility in many cases. You have to know when to let go and put it down and walk away,
 
 [02:15:46] Art Bell:  
 Right?
