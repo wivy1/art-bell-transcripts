@@ -1116,7 +1116,7 @@ I'm in Vegas. This is Dina.
 In Las Vegas. All right.
 
 [01:32:39] Caller 2 (Dina):  
-I called you before, and actually, when Linda Moulton Howe said what Art's parts were,
+I called you before, and actually, when Linda Moulton Howe said what Art's Parts were,
 
 [01:32:45] Art Bell:  
 Right.
