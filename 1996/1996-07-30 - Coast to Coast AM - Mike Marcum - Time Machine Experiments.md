@@ -1689,7 +1689,10 @@ So my comparison to Stargate, man, wasn't that far off, was it?
 Yeah, that's actually it. Reminds a lot of people
 
 [01:00:45] Art Bell:  
-Yeah, particularly the way you're building it. You know, it sounds like Stargate. All right, Madman, hold on. We'll be right back to you. This is Madman. Not too far outside Kansas City for the moment. In this time frame. Yes, sir. Folks, we'll get it on videotape. At any rate, we're going to take a break here. If you want to ask Madman a question, come now. You're listening to the CBC Radio Network. All right, back now to Madman Marcum. Madman, last time you were on the air, you gave out your phone number.
+Yeah, particularly the way you're building it. You know, it sounds like Stargate. All right, Madman, hold on. We'll be right back to you. This is Madman. Not too far outside Kansas City for the moment. In this time frame. Yes, sir. Folks, we'll get it on videotape. At any rate, we're going to take a break here. If you want to ask Madman a question, come now. You're listening to the CBC Radio Network.
+
+[01:01:26] Art Bell:  
+All right, back now to Madman Marcum. Madman, last time you were on the air, you gave out your phone number.
 
 [01:01:33] Mike Marcum:  
 Yeah.
