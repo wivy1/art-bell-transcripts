@@ -19,7 +19,7 @@ A business article from the San Francisco Examiner. You know what happened down 
 Bad, bad, bad water. Washington D.C. The water is so bad, EPA says you better boil it before you drink it. The elderly and sick, in fact, must boil it or risk death. Apparently, Washington D.C. now has a higher bacterial count than allowed by the EPA. So there you've got it-bad, bad water in Washington. All right, now this is a holiday, so we are going to just have some fun tonight. Now, what do I mean by that? A lot of you are new to the program and have never heard " Truth or Trash." Truth or Trash is an interesting little game that we play-very entertaining. And what I do is I set aside one phone line, and only one phone line, to tell a Truth or Trash story. Now. by the very nature of its name, you can tell truth or trash means exactly that. You can call up and tell us weave a tale, a story, an absolute, unadulterated lie, if you want, or the the story can be absolutely true. But the object of this little game is to fool our panel. I will let you tell your story, and it should be a good one. By the way, no ghost stories, no UFO stories, no Bigfoot stories, because we have no. It's very subjective, very hard. You know, I saw a UFO. Well, is he telling the truth or trash? Who cares? Who knows? There's no way to know. Now, what kind of story do I want? Well, true life stories. Well, I'd say true life could be baloney, but things that otherwise would be true life. Stories of the weird, the bizarre. Stories that Rod Serling would be proud to turn into a script. Strange and weird and bizarre stories. That's what I want. Generally revolving around real life. So I will allow you to tell your story on the appointed phone line. Then I will take the best three out of four calls, and the panel will either trash your story or affirm your story? Think, in other words, say they will say, " Well, yes, sounds truthful to me." The object of the game is to fool the panel, whether you are telling the truth or it's a lie. The object is to fool the panel, and I must add that more times than not, the panel is rather easily fooled. So we will see. Now here's the way it works. If you want to tell a story, you call area code only this one number: area code seven o two seven two seven one two two two 702-727-1222. That is the only line in which you can call and tell the story. Now, when you call as a panel member rendering judgment on the on the person's story, you're allowed to ask them questions. If you need a point clarified, you're allowed to ask them questions. So you see, I keep them on the line after they've told the story. They will stay on the line, be available for your questions. That's the way it works. And through the night, I guarantee you will hear some weird and bizarre stories. So, if you have a good truth or trash story to tell, the number to call, area code 702-727-1222. I figured tonight would be just a perfect night to do such a thing.
 
 [00:16:41] Art Bell:  
-Now, as a panel member, after we've heard the story, you can call any line and render your judgment. Now, that would include the wild card lines at 702-727-1295, the toll free west of the Rockies line at 1-800-618-8255, or east of the Rockies at 1-800-825-5033. Now, if a story told is not a good story, I will not even turn it over to the panel. So it's got to be a good story. And here we go. Comes Marv from the state of Washington. Hello, Marv.
+Now, as a panel member, after we've heard the story, you can call any line and render your judgment. Now, that would include the wild card lines at 702-727-1295, the toll free west of the Rockies line at 1-800-618-8255, or east of the Rockies at 1-800-825-5033. Now, if a story as told is not a good story, I will not even turn it over to the panel. So it's got to be a good story. And here we go. Comes Marv from the state of Washington. Hello, Marv.
 
 [00:17:30] Caller 1 (Marv):  
 Hello, Art. How you doing?
@@ -454,7 +454,7 @@ Maybe I don't know. Maybe a million or two.
 Oh, unbelievable!
 
 [00:31:03] Art Bell:  
-Unbelievable is right. All right, Vinny. Thank you. You have fooled the panel. That's two down now for the panel. Panel doesn't get very many right. You people are very easily fooled. Remember now, this story can be absolute truth or total garbage, total trash. You can weave it, make it up. Thing is, though, if you do that, you've got to think about it fairly carefully, and you've got to make up a good line. You've got to tell it well. You can't sort of sputter the story out. On my truth or trash line, you're on the air. Hello.
+Unbelievable is right. All right, Vinny. Thank you. You have fooled the panel. That's two down now for the panel. The panel doesn't get very many right. You people are very easily fooled. Remember now, this story can be absolute truth or total garbage, total trash. You can weave it and make it up. Thing is, though, if you do that, you've got to think about it fairly carefully, and you've got to make up a good line. You've got to tell it well. You can't sort of sputter the story out. On my truth or trash line, you're on the air. Hello.
 
 [00:31:37] Caller 12 (Beth):  
 Hello.
@@ -745,7 +745,7 @@ Her father come stay with us for a while. About the first to the third of every 
 Yes.
 
 [00:39:45] Caller 19 (Greg):  
-So we had no idea where he was. Well, she got work one morning and she left, and I got up, took a shower, and in the back of the house was this bedroom. And every time I walked past this bedroom, I had a feeling there was a presence. So I opened the door.
+So we had no idea where he was. Well, she got to work one morning and she left, and I got up, took a shower, and in the back of the house was this bedroom. And every time I walked past this bedroom, I had a feeling there was a presence. So I opened the door.
 
 [00:40:01] Art Bell:  
 Now wait a minute. This is not a ghost story, is it?
@@ -1004,7 +1004,7 @@ You didn't take the money out of your wallet.
 It was full of travel checks and the like, and they were and cash, and they were hanging out of the wallet.
 
 [00:49:35] Art Bell:  
-And you just said it there, and that number came up
+And you just set it there, and that number came up?
 
 [00:49:38] Caller 24 (Eugene):  
 Each time the number came up. Everyone they go, oh rupees, boxes, you know, meant like big money. Well,
@@ -1049,7 +1049,7 @@ No,
 I'm disqualifying you, Eugene. I can't believe that myself. No, no. There's that that story has more holes in it than Swiss cheese. That's just impossible. That's absolutely impossible, Eugene. I'm not submitting that to a panel. Nobody in the right. First of all, nobody would lay the money down like that. Secondly, if they did win, they sure as hell would take the money. So I'm not. That's not a good story. On my truth or trash line, you're on the air.
 
 [00:51:29] Caller 25 (Roger):  
-Hi, Arthur. Roger.
+Hi, Art. This is Roger.
 
 [00:51:30] Art Bell:  
 Hi, Roger.
@@ -1268,7 +1268,7 @@ And the car went all into the ditch, and we thought, my God, we must have hit so
 Right.
 
 [00:58:17] Caller 29:  
-So we got out of the car, and we seen the shadow. We figured it looked like a wolf. Yeah. And only thing is, it was standing on two legs, and it took off down the field, and we took out some flashlights. We had in the back seat there.
+So we got out of the car, and we seen this shadowy figure. It looked like a wolf. Yeah. And only thing is, it was standing on two legs, and it took off down the field, and we took out some flashlights. We had in the back seat there.
 
 [00:58:32] Art Bell:  
 And.
@@ -1298,7 +1298,7 @@ Okay. I got a story for you.
 All right. Go ahead.
 
 [00:59:09] Caller 30 (RC):  
-You have to hold on here a second. I'm driving a truck. Getting off the freeway now. At rate, I was in Maui with my girlfriend. This is about nine years ago.
+You have to hold on here a second. I'm driving a truck. Getting off the freeway now. At any rate, I was in Maui with my girlfriend. This is about nine years ago.
 
 [00:59:20] Art Bell:  
 Yes.
@@ -1355,13 +1355,13 @@ Trash.
 Trash. All right, one for truth, one for trash. Wildcard line, you're on the air. Truth or trash?
 
 [01:01:22] Caller 33:  
-I've heard it before. Art's an urban legend. It's trash.
+I've heard it before. It's an urban legend. It's trash.
 
 [01:01:24] Art Bell:  
 It's trash. All right, that's two for trash. East of the Rockies, you're on the air. Ice cream story: truth or trash? Hello.
 
 [01:01:33] Caller 34:  
-Did you order pizza?
+Did you order a pizza?
 
 [01:01:35] Art Bell:  
 Yes, we did, and we're wanting it now. Wildcard line, you're on the air. Truth or trash.
