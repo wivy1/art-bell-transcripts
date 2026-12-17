@@ -151,11 +151,11 @@ I'll get my shovel ready.
 [00:21:03] Art Bell:  
 All right. You have a good night, sir. Good night. Yeah. Yeah. BPL broadband over the power lines. The death knell for shortwave listening and information from outside the USA.
 
-[00:21:21] Ross Mitchell:  
+[00:21:21] Ross Mitchell (recording):  
 Want to time travel? Go back to past shows on Streamlink. Sign up online at `coasttocoastam.com`. You don't have to shout or leap about. You can even play them easy.
 
-[00:22:56] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at 775-727-1295. The first time caller line is 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+[00:22:56] Ross Mitchell (recording):  
+To talk with Art Bell, call the Wildcard Line at 775-727-1295. The first time caller line is 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:37] Art Bell:  
 And those are the phone numbers. You know, I'm going to rely very heavily tonight on fast blasting. It's going to be so much fun having a skeptic here. I mean, what is a skeptic really? Is it somebody who disbelieves everything? I mean, these are things we'll ask about. Do you disbelieve everything automatically? Are you just automatically, absolutely skeptical of everything until somehow it's it happens right in front of your nose or to your nose. I don't know, but it's going to be fun to have a skeptic here. I think, and we'll pummel him with questions, and we'll see what he's all about. And so I'll rely, you know, on the computer. So if you get a chance, go to the website `coasttocoastam.com`, go to Fast Blast, and should something occur to you that just has to be asked, why in the course of the conversation, I'll try and monitor the screen fairly closely and see if you come up with any zingers. For now, it's back into the unexpected darkness of the night. With the first time caller line, you are on the air. Hello.
@@ -556,11 +556,11 @@ Thank you.
 [00:42:30] Art Bell:  
 All right, take care. We've got a skeptic coming up next on the program. That should be a lot of fun. His name is Dr. Michael Shermer. In the nighttime, I'm Art Bell.
 
-[00:42:45] Ross Mitchell:  
+[00:42:45] Ross Mitchell (recording):  
 Subscribe to After Dark. Call toll free 1-888-727-5505.
 
-[00:44:25] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at 775-727-1295. The first time caller line is 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+[00:44:25] Ross Mitchell (recording):  
+To talk with Art Bell, call the Wildcard Line at 775-727-1295. The first time caller line is 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:06] Art Bell:  
 Blowing it sky high is the job of my guest coming up, Dr. Michael Shermer. He is a skeptic. In fact, Dr. Michael Shermer is the founding publisher of Skeptic magazine, so he's got to be like the 800-pound gorilla of skeptics. He's director of the Skeptics Society. There you go. Monthly columnist for Scientific American. The host of the Skeptics Distinguished Science Lecture Series at the California Institute of Technology, and the co-host and producer of a Fox Family series entitled "Exploring the Unknown. Wow. Dr. Shermer received his B.A. in psychology from Pepperdine, his M.A. in experimental psychology from California State University, Fullerton, and his Ph.D. in the history of science from Claremont Graduate University. He's author of several books, including *The Science of Good and Evil: Why People Cheat, Gossip, Share, Care, and Follow the Golden Rule*, On the Evolutionary Origins of Morality and How to Be Good Without God. Can you be good without God? In addition, he has appeared on many national television programs as a skeptic of weird and extraordinary claims tonight. He is here. And now here is Dr. Michael Shermer. Hey, welcome to the program, Doctor.
@@ -1446,8 +1446,8 @@ For a while.
 [01:48:00] Art Bell:  
 Yeah, yeah. All right, hold on.
 
-[01:49:31] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at 775-727-1295. The first time caller line is 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+[01:49:31] Ross Mitchell (recording):  
+To talk with Art Bell, call the Wildcard Line at 775-727-1295. The first time caller line is 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:50:12] Art Bell:  
 Indeed, so raging through the night. This night with Dr. Michael Shermer, who is a skeptic. He's a real skeptic. We'll tell you more in a moment. Stay right there. Alrighty then. Updating you in case you just joined the show on the radio with me is Dr. Michael Shermer, and he is the founding publisher of Skeptic Magazine. He's director of the Skeptics Society, a monthly columnist for Scientific American, host of the Skeptics Distinguished Science Lecture Series at the California Institute of Technology, co-host and producer of a Fox Family Television series called Exploring the Unknown, has a B.A. in psychology from Pepperdine, M.A. in experimental psychology from California State University, Fullerton, and Ph.D. in the history of science from Claremont Graduate University. He's a smart guy, but he's skeptical-very, very, very, very skeptical. And I wonder, Doctor, are you at all skeptical of why we went to war with Iraq?
@@ -1722,7 +1722,7 @@ Clinical depression, headaches, things like that, are more subjective, and there
 [02:09:32] Art Bell:  
 Listen, I okay, I've got to take a break here. We are indeed at the top of the hour. And when we come back, Doctor Michael Shermer is going to be all yours. He's a pretty bright guy, so you better come well armed, I would suggest. From the high desert in the middle of the night, I'm Art Bell.
 
-[02:11:22] Ross Mitchell:  
+[02:11:22] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at 775-727-1295. The first time caller line is 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is coast to coast AM with Art Bell.
 
 [02:12:04] Art Bell:  
@@ -2064,8 +2064,8 @@ Yeah, lying and fraudulently deceiving people out of their money is wrong. I don
 [02:30:49] Art Bell:  
 Technically and legally, you're correct. I'm not sure that you're morally correct. I'm not sure you're morally correct. I mean, if you are the other two, I'm not sure you're morally straight on there at all. To comfort somebody who has lost a loved one may be a life continuing act. Maybe. I'm Art Bell. Good morning. You're listening to Coast to Coast AM.
 
-[02:33:08] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at 775-727-1295. The first time caller line is 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+[02:33:08] Ross Mitchell (recording):  
+To talk with Art Bell, call the Wildcard Line at 775-727-1295. The first time caller line is 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:33:49] Art Bell:  
 Man, to believe in nothing, or to be in doubt about everything in life, even the existence of our immortal soul and God and everything-that's a strange place to be. But it is the one that my guest is in, Dr. Michael Shermer, and he's all yours. More in a moment. Once again, Dr. Michael Shermer. You know, I said it during the break, Doctor. You know, to believe in nothing, literally, to be in doubt about virtually everything, must be a very bleak, cold existence, isn't it?
