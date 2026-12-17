@@ -1329,7 +1329,7 @@ That is strange, but I've heard of it, even experienced it. Yes.
 [02:39:37] Caller 11:  
 Yeah. Well, I've even found like an earring in a silverware drawer and strange stuff like.
 
-[02:39:41] Unknown Speaker 6:  
+[02:39:41] Art Bell:  
 Okay.
 
 [02:39:43] Caller 11:  
