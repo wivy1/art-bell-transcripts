@@ -8,7 +8,7 @@ This night is special, of course, because it's your night. No guests. We hold Fr
 
 all right. Let's actually look at the real news now. President Obama has said no to the Keystone XL pipeline, declaring it would undercut U.S. efforts to clinch a global climate change deal at the center of his environmental legacy. His legacy, huh? So, no pipeline. I don't know how I feel about that. On the one hand, you know, we probably should build it. I think. I think the president's wrong. In a very abrupt turnaround, after well a brief, secret, ultra-secret consultation with the U.S. in London, England, Russia on Friday suspended all passenger flights to Egypt after days of resistance. Apparently, what we told them convinced them. They looked at the black boxes in plane, and they found absolutely nothing but what they say is the sound of an explosion. So, and plus ISIS cut a new video again claiming responsibility for it all. So now, what's going to happen? Is Russia going to begin to bomb ISIS as well as the rebels trying to overthrow Assad? I don't know. We'll have to wait and see. Knowing the Russians, though. Well, let's put it this way. In my opinion, frequently when we hit back at somebody, we do it by slapping their wrist. The Russians have a different mentality about hitting back. So, if you suddenly see, you know, some significant geography in the Sinai missing soon, you'll know they reacted.
 
-This is kind of an interesting story. Fred Dunham, a former employee of EG&G Special Projects, who worked as a security guard at Area 51, just over the hill from me here, has been successful in claiming compensation for serious health issues which have affected him as a result of his time there. His case has now been taken up by Donna Hand, a workers' advocate of Tampa, who contests the Department of Energy's stance that EG&G is not listed as contractors approved for the compensation program. Hand, of course, disputes that and has documents to support it. So we'll have to see what happens there. In political news, Trump is up a little, Carson down a little, trying to answer questions about his past, and that's kind of it. There's some people who got booted out of the next debate. Well, booted out is an unfair, violent-sounding term, they weren't burned, booted out. They were just demoted, and even Chris Christie didn't like that word " demoted." He said " transferred." So it's like when they come to you in school and saying, " Listen, I know you're in the fifth grade, but we're transferring you to the fourth."
+This is kind of an interesting story. Fred Dunham, a former employee of EG&G Special Projects, who worked as a security guard at Area 51, just over the hill from me here, has been successful in claiming compensation for serious health issues which have affected him as a result of his time there. His case has now been taken up by Donna Hand, a workers' advocate of Tampa, who contests the Department of Energy's stance that EG&G is not listed as contractors approved for the compensation program. Hand, of course, disputes that and has documents to support it. So we'll have to see what happens there. In political news, Trump is up a little, Carson down a little, trying to answer questions about his past, and that's kind of it. There's some people who got booted out of the next debate. Well, booted out is an unfair, violent-sounding term, they weren't burned, booted out. They were just demoted, and even Chris Christie didn't like that word " demoted." He said " transferred." So it's like when they come to you in school and saying, "Listen, I know you're in the fifth grade, but we're transferring you to the fourth."
 
 All right, open lines. Anything you want to talk about is fair game. I am going to open up a special line, sort of in dedication to the quality of last night's show. My God, it was a good show. We talked about past lives, and it really, really, really was interesting. God, what a show! If you if you're not a time traveler, Oh, you should be! You have access to all our past shows. You can listen to them on your iPhone or your Android device or whatever. You know, we've got an RSS feed, and these are good shows. Last night was just over the top good. We talked about past lives, and so that prompts me tonight to open one line at least for people who think they know what their past life was. Now, you know, the reason another reason I'm doing it is because he told this story last night about skiing. Remember putting on the skis and going rocketing down the slope, and he knew what he was doing, and he had learned that in a past life, right? For me, I think that I was Asian. I really, really do think that, folks. I was Asian. I like Asian culture. I love Asian food. I eat Asian rice virtually every night. I spent a lot of time in Asia. My daughter is named Asia. I could go on. Asian women, of course. So all the way around, I think that in a past life I probably was Asian. I've told my wife that a million times. She's Catholic. I don't know how she is on prior lives. We'll have to talk about that.
 
@@ -212,7 +212,7 @@ I am listening through Dark Matter on the TuneIn Radio app.
 Okay.
 
 [00:19:28] Caller 3 (Eric):  
-And I wanted to say hi to my buddies out there at the Midnight Fans Forum. I'm sure they're all like, " Oh, that's him! That's him!"
+And I wanted to say hi to my buddies out there at the Midnight Fans Forum. I'm sure they're all like, "Oh, that's him! That's him!"
 
 [00:19:36] Art Bell:  
 Yeah, guys, that's him.
@@ -296,7 +296,7 @@ I've-
 Yes,
 
 [00:23:16] Caller 4 (Julie):  
-I saw it. I saw it because I called my husband, and this was about 3:30 in the morning. And I said, " I'm looking at a UFO." I and I.
+I saw it. I saw it because I called my husband, and this was about 3:30 in the morning. And I said, "I'm looking at a UFO." I and I.
 
 [00:23:28] Art Bell:  
 So you didn't like shout, honey, honey, a megastructure, come quick.
@@ -350,7 +350,7 @@ Yes, yes. And I didn't know how to describe it until the last couple weeks when 
 Gotcha.
 
 [00:28:18] Caller 4 (Julie):  
-And I said to my husband, I said, " That's it. That's what I saw because I could draw a picture of it, but I could never explain it to anyone."
+And I said to my husband, I said, "That's it. That's what I saw because I could draw a picture of it, but I could never explain it to anyone."
 
 [00:28:27] Art Bell:  
 Okay, then I have an assignment for you.
@@ -419,7 +419,7 @@ Well, no, wait, no wait but don't just leave it at that. Hold it, hold it, hold 
 Oh well, well, this is after he was justifying that the Earth produces oil abiotically. I mean, the guy's out of his mind. He's not, but anyhow, he was saying that you know some people exaggerate what they find or they exaggerate the finds of scientists, which I don't think you were doing at all. I mean, you know, take it for what it's worth. But the reason I call is, I wonder, I listened to you twenty years ago. Do you ever feel like you were set up by Richard Hoagland? And I'll just go off the phone. Thank you so much, Art.
 
 [00:30:55] Art Bell:  
-Set up? No, not really. I don't think I was set up at all. The only the you know, I looked at rocks with Richard for years. The one he got me with was the thing that a lot of other people, by the way, have found and said, " Look, this is artificial. There's no question about it. Maybe it came from our space program. Maybe not." But there was a pipe sticking out of it. What he called number nine, I believe, right? So. And you know, as far as my making a big deal out of this story, it is a big deal. Now, nobody's saying that it's aliens. Well, actually, Jason Wright mentioned that. I've not said that. I've said it could be. And I don't know why bash me actually for saying that because it would be the biggest story of our lifetimes. Absolutely, no question about it. If it turned out to be anything at all, all the indications are, and I've had leaks from NASA, as you know, leaks from scientists trying to puzzle it out. Nobody has knocked it down yet? So it remains an item of intense interest. And so, if he must bash me for that, who cares? That's just you know. Well, there's a word I won't use it. Hello, Undead! I believe it's Undead Quake Guy. That's your name, right?
+Set up? No, not really. I don't think I was set up at all. The only the you know, I looked at rocks with Richard for years. The one he got me with was the thing that a lot of other people, by the way, have found and said, "Look, this is artificial. There's no question about it. Maybe it came from our space program. Maybe not." But there was a pipe sticking out of it. What he called number nine, I believe, right? So. And you know, as far as my making a big deal out of this story, it is a big deal. Now, nobody's saying that it's aliens. Well, actually, Jason Wright mentioned that. I've not said that. I've said it could be. And I don't know why bash me actually for saying that because it would be the biggest story of our lifetimes. Absolutely, no question about it. If it turned out to be anything at all, all the indications are, and I've had leaks from NASA, as you know, leaks from scientists trying to puzzle it out. Nobody has knocked it down yet? So it remains an item of intense interest. And so, if he must bash me for that, who cares? That's just you know. Well, there's a word I won't use it. Hello, Undead! I believe it's Undead Quake Guy. That's your name, right?
 
 [00:32:35] Caller 6 (Undead Quake Guy):  
 Ah, hello there, Art.
@@ -788,7 +788,7 @@ Anyway, we'd go into these little towns. I'd know exactly what was going to be t
 Deja vu constantly
 
 [00:47:51] Caller 11:  
-In several towns, and I thought about that a long time, and it was all-it wasn't, you know, terribly long ago. It was mostly '20s and '30s, pre-Depression. I said, " Now, what would get me all over the South and moving like that all the time, and being real familiar with all this?" And I, well, a traveling salesman.
+In several towns, and I thought about that a long time, and it was all-it wasn't, you know, terribly long ago. It was mostly '20s and '30s, pre-Depression. I said, "Now, what would get me all over the South and moving like that all the time, and being real familiar with all this?" And I, well, a traveling salesman.
 
 [00:48:27] Art Bell:  
 So you think you were a traveling salesman in the South?
@@ -1169,7 +1169,7 @@ I'm really serious. It's wild. It's fast. It's hurried. It's constantly redone. 
 Well, I'm glad you're back on the air, and that's really all I wanted to bring up. And I'm glad to hear what the secret that you just divulged.
 
 [01:04:06] Art Bell:  
-You mean the one you yanked out of me? Okay. Well, I'm probably going to get in trouble for that. But how could I not admit it when he brought it up? I can hear my producer now going, " Oh." Up to Canada, I believe. Hello.
+You mean the one you yanked out of me? Okay. Well, I'm probably going to get in trouble for that. But how could I not admit it when he brought it up? I can hear my producer now going, "Oh." Up to Canada, I believe. Hello.
 
 [01:04:25] Caller 18 (David):  
 Hello.
@@ -1226,7 +1226,7 @@ He had a do not resuscitate order.
 Okay. Okay. That answers it. Thank you.
 
 [01:07:12] Caller 18 (David):  
-Yeah. So, anyways, it was about a month after that he had another lucid moment with my mom, and my mom said, " John, look at you. You're all slumped over all the time. You're never able to communicate. How the heck are you able to do this? I mean, a month ago you passed away, John, and now you're back to me." And he looked at my mom and he said, " I know I was sent back for you." And
+Yeah. So, anyways, it was about a month after that he had another lucid moment with my mom, and my mom said, "John, look at you. You're all slumped over all the time. You're never able to communicate. How the heck are you able to do this? I mean, a month ago you passed away, John, and now you're back to me." And he looked at my mom and he said, "I know I was sent back for you." And
 
 [01:07:34] Art Bell:  
 Wow!
@@ -1686,7 +1686,7 @@ That's a good question, and it's really significant because that was the first t
 Okay.
 
 [01:30:19] Caller 24 (Sheila):  
-There was a man walking next to me. It was windy. It was nippy and cold. And I remember thinking, " This feels weird." It's I, Sheila, was in this body, but it didn't feel right. And I leaned back. We were walking down a street, and there was shops to the right with glass. And I leaned back and consciously looked in the glass, and I saw a woman with black hair, looking kind of like the '40s. You know the '40s look. My hair was rolled up in the back, and the '40s. You know, look.
+There was a man walking next to me. It was windy. It was nippy and cold. And I remember thinking, "This feels weird." It's I, Sheila, was in this body, but it didn't feel right. And I leaned back. We were walking down a street, and there was shops to the right with glass. And I leaned back and consciously looked in the glass, and I saw a woman with black hair, looking kind of like the '40s. You know the '40s look. My hair was rolled up in the back, and the '40s. You know, look.
 
 [01:31:03] Art Bell:  
 Sure.
@@ -1728,7 +1728,7 @@ Correct. And we were there was a respect in his greeting, okay? And I knew that 
 Okay.
 
 [01:33:22] Caller 24 (Sheila):  
-Yeah, and so she was familiar with those kind of things. She'd gone to parties with Ricky and Desi, or Desi and rather Desi and Lucille Ball, and all that, and in that crowd. So I called her up and I asked her. I said, " Polly, is there really a big band circuit?" And she says, " Oh yeah, there was a circuit."
+Yeah, and so she was familiar with those kind of things. She'd gone to parties with Ricky and Desi, or Desi and rather Desi and Lucille Ball, and all that, and in that crowd. So I called her up and I asked her. I said, "Polly, is there really a big band circuit?" And she says, "Oh yeah, there was a circuit."
 
 [01:33:44] Art Bell:  
 Of course.
@@ -1818,7 +1818,7 @@ And we used to play in this old barn. And on the wall of this old barn was a Tom
 Mm-hmm.
 
 [01:36:32] Caller 25:  
-Okay, and which I thought was pretty unusual. You know, why wouldn't it be a local paper? But it was a Tombstone Epitaph. So I took it down. And in those days, I used to hang out at a gun shop in San Jose, a fellow by the name of Dutra. He was a real good gunsmith, and I showed it to a man that was in there, and he said, " Can I borrow it?" And I said, " Sure." Of course, I never got it back. Right? I'm 13 years old. I was gullible. I gave it to this guy, and I never got the paper back. Okay, so here about six months ago, my wife and I are both into old Western guns from Italy, Uberti, and we go out in the desert. We dress up like cowboys once a month and go out. So anyhow, I got back into studying about Wyatt Earp. Like you say, Google.
+Okay, and which I thought was pretty unusual. You know, why wouldn't it be a local paper? But it was a Tombstone Epitaph. So I took it down. And in those days, I used to hang out at a gun shop in San Jose, a fellow by the name of Dutra. He was a real good gunsmith, and I showed it to a man that was in there, and he said, "Can I borrow it?" And I said, "Sure." Of course, I never got it back. Right? I'm 13 years old. I was gullible. I gave it to this guy, and I never got the paper back. Okay, so here about six months ago, my wife and I are both into old Western guns from Italy, Uberti, and we go out in the desert. We dress up like cowboys once a month and go out. So anyhow, I got back into studying about Wyatt Earp. Like you say, Google.
 
 [01:37:31] Art Bell:  
 Mm-hmm.
@@ -1896,7 +1896,7 @@ So so yeah. So sometimes I have trouble, but that day I had no problem. I'm I OB
 It's beginning to sound like a Star Wars bar.
 
 [01:41:42] Caller 27 (Millie):  
-Almost like yeah. There was straw stirring around on the floor, and the strangest thing when they all see me, they started singing, " Hail, hail, the gang's all here," and I just, Now in my mind, you know, they kind of told me. You know, I wanted to know what it was. I went around and was kind of like, I don't remember. It was a long time ago, and I was kind of talking to some of them, and they said that they're me. And I just kind of at one point.
+Almost like yeah. There was straw stirring around on the floor, and the strangest thing when they all see me, they started singing, "Hail, hail, the gang's all here," and I just, Now in my mind, you know, they kind of told me. You know, I wanted to know what it was. I went around and was kind of like, I don't remember. It was a long time ago, and I was kind of talking to some of them, and they said that they're me. And I just kind of at one point.
 
 [01:42:18] Art Bell:  
 In other words, this was like an entire group of people. Wait, wait a minute! People who have actually been you in prior lives greeting you.
@@ -2028,7 +2028,7 @@ Yeah, yeah. Well, it hasn't been until recently, like within the past week, that
 Okay.
 
 [01:46:52] Caller 29:  
-I came out the convenience store, went to get into the car, and some guy flagged me down, and he just started a conversation with me. He said, " Hey, hey, how you doing?" And he said, " Man, it's been so long." And I was like, " You know, it's been like a year since I talked to you." I've never seen the guy before. I remember faces, and so I was, he was so excited to see me. I just acted like I knew him and talked to him for about twenty minutes, and then I get in the car with my girlfriend,
+I came out the convenience store, went to get into the car, and some guy flagged me down, and he just started a conversation with me. He said, "Hey, hey, how you doing?" And he said, "Man, it's been so long." And I was like, "You know, it's been like a year since I talked to you." I've never seen the guy before. I remember faces, and so I was, he was so excited to see me. I just acted like I knew him and talked to him for about twenty minutes, and then I get in the car with my girlfriend,
 
 [01:47:15] Art Bell:  
 Interesting.
@@ -2037,7 +2037,7 @@ Interesting.
 And she's like, "Who's that?" I have no idea, but he knew me.
 
 [01:47:19] Art Bell:  
-So, rather than going through the " No, sorry, I don't know you" bit, you just went along, and I guess he just thinks he had another conversation with the great guy that he once met, right?
+So, rather than going through the "No, sorry, I don't know you" bit, you just went along, and I guess he just thinks he had another conversation with the great guy that he once met, right?
 
 [01:47:30] Caller 29:  
 Yeah, and he was so excited to see me that I didn't want to disappoint him.
@@ -2076,7 +2076,7 @@ And there's another radio show on the Dark Matter Radio Network called Epic Voya
 No. I'm sorry.
 
 [01:48:45] Caller 31 (Sharon):  
-Well, well, this particular show had a guest, Richard House, MD, and he had talked about many things. I guess he's he had a book out called " Between Now and When: How My Death Made My Life Worth Living," and he had touched on reincarnation and what you've discussed tonight with some people made me think of this particular interview, and I think that and you can tell me what you think, or maybe other people will call in about the purpose of reincarnation or past lives, and what drew me into this particular man's story was that I guess when we are, if we do come back as different people in different circumstances, whether it's returning as a as someone who's extremely poor or returning as someone who's extremely rich, makes me think that we're supposed to grow or learn from each experience to become more. I don't know, more enlightened or more aware or closer somehow.
+Well, well, this particular show had a guest, Richard House, MD, and he had talked about many things. I guess he's he had a book out called "Between Now and When: How My Death Made My Life Worth Living," and he had touched on reincarnation and what you've discussed tonight with some people made me think of this particular interview, and I think that and you can tell me what you think, or maybe other people will call in about the purpose of reincarnation or past lives, and what drew me into this particular man's story was that I guess when we are, if we do come back as different people in different circumstances, whether it's returning as a as someone who's extremely poor or returning as someone who's extremely rich, makes me think that we're supposed to grow or learn from each experience to become more. I don't know, more enlightened or more aware or closer somehow.
 
 [01:50:03] Art Bell:  
 Well, that's kind of the story that always has gone along with reincarnation that you are constantly improving yourself in each incarnation. You're a little better, striving eventually to get to perfection and then move on.
@@ -2208,7 +2208,7 @@ They all love you. They all love you.
 Very kind.
 
 [01:57:08] Caller 33 (Bernadette):  
-It's a it's an honor for me to talk to you. I have a quick story. My fiance unfortunately passed away, and I dreamt of him. And I dreamt he and I had a long conversation. And at the end of the conversation, I gave him a hug, and I said, " Well, I love you, and I guess I'll see you in the next lifetime." Like I knew what I was talking about, and I woke up and I said, " Oh my God, what do you mean next lifetime? Do I have to redo this again? Is it a different life?" I didn't know, but the end result is, I'm not going to the light.
+It's a it's an honor for me to talk to you. I have a quick story. My fiance unfortunately passed away, and I dreamt of him. And I dreamt he and I had a long conversation. And at the end of the conversation, I gave him a hug, and I said, "Well, I love you, and I guess I'll see you in the next lifetime." Like I knew what I was talking about, and I woke up and I said, "Oh my God, what do you mean next lifetime? Do I have to redo this again? Is it a different life?" I didn't know, but the end result is, I'm not going to the light.
 
 [01:57:47] Art Bell:  
 Oh, really?
@@ -2325,7 +2325,7 @@ Yes. Yes. Utterly.
 Okay. It's a pretty crazy story. I don't know, but yeah.
 
 [02:01:50] Art Bell:  
-Yeah, it is. And I'm sorry, I don't recall it. I have had many, many people on the show telling you know somewhat tall tales, some of which could be absolutely true, or others. But that sounded like sort of a compilation of many people that we've had on the show. And I'm not exactly sure what he was talking about. Somebody else will call and say, " Well, I knew." Hello, you're on the air.
+Yeah, it is. And I'm sorry, I don't recall it. I have had many, many people on the show telling you know somewhat tall tales, some of which could be absolutely true, or others. But that sounded like sort of a compilation of many people that we've had on the show. And I'm not exactly sure what he was talking about. Somebody else will call and say, "Well, I knew." Hello, you're on the air.
 
 [02:02:19] Caller 35 (Jackie):  
 Hello.
@@ -2445,7 +2445,7 @@ Yeah, you are. Something about a triangle.
 Yeah, you said that the Dresden sphere was shaped as a triangle.
 
 [02:11:42] Art Bell:  
-Okay, no. I'm. Please listen on the air. We can't continue with that. What I said was, there are some scientists. This was a legit story the other day. Not what I did earlier today. There were some are some scientists who believe that if it turns out to be a triangular shape, you know. There's in essence a perfect triangle. That that would be the sign that it's an alien civilization and they wish to communicate. You would not find perfect triangles in nature. That was the sort of the angle of the discussion. So, if it does turn out to be essentially a perfect triangle, that's an alien civilization trying to say hello, trying to say, " Hey, we're out here," and so forth. We'll see. The big dishes are pointed that way. Let's go to Royal Oaks, Michigan. Royal Oak, Michigan, I guess. Hello.
+Okay, no. I'm. Please listen on the air. We can't continue with that. What I said was, there are some scientists. This was a legit story the other day. Not what I did earlier today. There were some are some scientists who believe that if it turns out to be a triangular shape, you know. There's in essence a perfect triangle. That that would be the sign that it's an alien civilization and they wish to communicate. You would not find perfect triangles in nature. That was the sort of the angle of the discussion. So, if it does turn out to be essentially a perfect triangle, that's an alien civilization trying to say hello, trying to say, "Hey, we're out here," and so forth. We'll see. The big dishes are pointed that way. Let's go to Royal Oaks, Michigan. Royal Oak, Michigan, I guess. Hello.
 
 [02:12:43] Caller 38:  
 Yes, can you hear me, Art?
@@ -2532,10 +2532,10 @@ I never thought.
 Come on.
 
 [02:17:19] Caller 39 (Joe):  
-And secondly, your guest the other night with regression. I'm a very cynical person, and I'm very skeptical about a lot of things. And of course, I love your radio program because it really puts those antennas up. But that gentleman was so credible and so believable because is that he would admit things that he would simply say, " I don't know," and that's a refreshing thing to hear.
+And secondly, your guest the other night with regression. I'm a very cynical person, and I'm very skeptical about a lot of things. And of course, I love your radio program because it really puts those antennas up. But that gentleman was so credible and so believable because is that he would admit things that he would simply say, "I don't know," and that's a refreshing thing to hear.
 
 [02:17:47] Art Bell:  
-Yeah, I love that. Actually, I love it when people don't know and actually just say, " I don't know." I love it because too many guests. I'm sorry to say, are in the category of whatever you ask them, if they don't know, they'll make it up.
+Yeah, I love that. Actually, I love it when people don't know and actually just say, "I don't know." I love it because too many guests. I'm sorry to say, are in the category of whatever you ask them, if they don't know, they'll make it up.
 
 [02:18:03] Caller 39 (Joe):  
 Yeah, they bloviate. You know, they're authorities on everything, and you know they pinpoint it. But this guy,
