@@ -1403,7 +1403,13 @@ It was a sixfold snowflake-like formation, which was actually yeah. The guy was 
 This whole thing is too strange. All right, wild card line, you're on the air with Professor Haselhoff in the Netherlands. Hello.
 
 [02:40:24] Caller 12:  
-Yes. Hello, Art. Good morning. Good morning. I'm calling from Long Island, New York, and I have two quick questions for Professor Haselhoff. The first one being: Has any infrared photography been used to probe the crop circles? Second being: Has any detection equipment been used to look at subatomic particles?
+Yes. Hello, Art. Good morning.
+
+[02:40:26] Art Bell:  
+Good morning.
+
+[02:40:26] Caller 12:  
+I'm calling from Long Island, New York, and I have two quick questions for Professor Haselhoff. The first one being: Has any infrared photography been used to probe the crop circles? Second being: Has any detection equipment been used to look at subatomic particles?
 
 [02:40:46] Art Bell:  
 All right, Professor.
