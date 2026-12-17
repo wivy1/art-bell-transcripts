@@ -400,7 +400,7 @@ Oh, it's very beautiful here, very, very beautiful.
 [00:37:36] Art Bell:  
 Indeed. All right, Dr. O'Leary, thank you, and good night. That's Dr. Brian O'Leary from Haiku, Hawaii, astronaut scientist. All right, when we come back, we are going to do open lines. Anything anybody out there wants to do, is going to be fair game. Open lines, traditional, old fashioned, you name it, we'll talk about it. Open lines coming up next. From the high desert, I'm Art Bell, and this is Coast to Coast AM.
 
-[00:38:27] Ross Mitchell:  
+[00:38:27] Ross Mitchell (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring and Art will answer your call in order on the air. This is the CBC Radio Network. Taking your calls on the wildcard line at area code 702-727-1295. That's 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [00:40:51] Art Bell:  
@@ -658,7 +658,7 @@ Well, they call this one a shooting star.
 [00:57:24] Art Bell:  
 Uh huh. No, it wouldn't have been a shooting star. Believe me, my friend. Shooting stars do not last in the sky for an hour, and then there's one thing that shooting stars never do: falling stars, meteorites, whatever you want to call them. They never sit still. You see, these are objects re-entering the atmosphere at tremendous speeds, generally burning up with various minerals and chemicals, so that you can observe a specific color as they re-enter. They do all of that, but one thing they don't do is sit still. So whatever it was you saw, definitely was not a meteorite. But I certainly heard about it. Linda Moulton Howe reported on it. This is Coast to Coast AM.
 
-[00:58:53] Ross Mitchell:  
+[00:58:53] Ross Mitchell (recording):  
 To fax Art Bell in the Kingdom of Nye, dial area code 702-727-8499. That's area code 702-727-8499. Please limit faxes to one or two pages. This is Coast to Coast AM with Art Bell.
 
 [00:59:12] Art Bell:  
@@ -886,7 +886,7 @@ Yes, there has, sir. There has been a rash of sightings here, and that is one of
 [01:16:45] Art Bell:  
 Well, I did the same thing when I had my sighting. Thank you. I called Nellis too and got no help. As a matter of fact, I called some California bases trying to get radar confirmation and all the rest of it, and they wouldn't even admit the military jet that preceded this object that I saw. So, I'm not sure what to tell you. Sightings appear to be very much on the increase right now, and I can only tell you I wish I knew what they are. I don't. I have no idea. All I know is there's a lot going on in our skies that is inexplicable. Things that should not be there should not do what they apparently seem capable of doing, and the number of sightings is increasing. Now, what does that mean? Does that mean we have something radically new that we're testing, or does it mean there is an increasing number of visits from people who are operating craft that are from elsewhere or some other time, and that the reason for the increase in sightings has meaning that something is about to occur? I don't know. I'm curious, like all the rest of you. I just know it is occurring. I'm Art Bell from the High Desert. This is Coast to Coast AM.
 
-[01:18:45] Ross Mitchell:  
+[01:18:45] Ross Mitchell (recording):  
 Art Bell is taking your calls on the Wildcard Line at area code 702-727-1295. That's area code 702-727-1295. First time callers may reach Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell.
 
 [01:19:10] Art Bell:  
@@ -1183,7 +1183,7 @@ All right, fine. I would like to talk about this a little bit. Fascinating topic
 [01:39:57] Art Bell:  
 Me, Art Bell, and you can hear my show, Coast to Coast. Join me as we explore the world and the universe around us, from the terrestrial to the extraterrestrial. Coast to Coast is the only show you don't want to miss. Delve into some intriguing subjects with me, Art Bell. Dreamland is an area in Nevada. Dreamland is also a radio show which comes from Nevada. I know because I'm our guest host of Dreamland, the radio show, not the place. On Dreamland, we talk about strange, unusual things. Some might even call them weird. Join me right here for Dreamland.
 
-[01:41:14] Ross Mitchell:  
+[01:41:14] Ross Mitchell (recording):  
 Art Bell is taking your calls in the Kingdom of Nye, from east of the Rockies at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222. That's 702-727-1222. This is Coast to Coast AM with Art Bell. Now here again is Art.
 
 [01:42:13] Art Bell:  
@@ -1525,8 +1525,8 @@ And we're right now. We that we have, you know, it bears the seeds of its own de
 [02:18:19] Art Bell:  
 Well, they do because generally, magic. Thank you. If it's real, and I think there is probably something to it. When you, according to most people that I've talked to, when you use what we'll loosely call magic, and you cast a spell or you do evil to others, it will return to you times three, times ten, whatever it is. I think the Wiccans, for example, believe that karma, vibes, whatever you want to call it, that it comes back to you times many. And I think that's probably true. And also, what she said with regard to our spiritual development versus our scientific development is particularly true. As I just finished saying, we have scientific advancements that we simply are not prepared to make because we don't understand what we're doing. We don't understand enough about the spirit and about the soul, for example, to produce beings that we would comfortably sit here and say, well, there's no problem with that. We're just making parts. These beings have no feelings, they have no soul, they have no spirit. Are we really sure about that? I'm not, but I am sure this is Coast to Coast AM.
 
-[02:20:53] Ross Mitchell:  
-Talk with Art Bell on Coast to Coast AM from outside the U.S., first dial your access numbers USA, then dial 1-800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
+[02:20:53] Ross Mitchell (recording):  
+To talk with Art Bell on Coast to Coast AM from outside the U.S., first dial your access numbers to the USA, then dial 1-800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [02:21:30] Art Bell:  
 You know who that is, don't you? That's Crystal Gayle, and a lot of people since I played it a few weeks ago have been asking me to lay it down one more time. It's Crystal Gayle. Something about that voice, isn't there? One of my favorite people, Crystal Gayle. Anyway, good morning everybody. Open lines. Anything you want to talk about is fair game. All right, back to the lines. First time caller line, you are on the air. Good morning.
@@ -1825,8 +1825,8 @@ I we tried to call Tinker Air Force Base in Oklahoma City. This I was living in 
 [02:40:41] Art Bell:  
 All right, well that my friend is typical a typical sighting. Believe me, you see something, you call an air force base, and they generally say no, we didn't see anything, or yes, there have been some reports, but we don't investigate those things anymore. And I've always thought, you know, if things are violating our airspace that are seen by all kinds of people, why don't they investigate those things anymore? Wouldn't that be a violation of our airspace and national security?
 
-[02:41:52] Ross Mitchell:  
-With Art Bell from East of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. Now, here again is Art Bell.
+[02:41:52] Ross Mitchell (recording):  
+To talk with Art Bell from East of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. Now, here again is Art Bell.
 
 [02:42:06] Art Bell:  
 Once again, here I am. Good morning, everybody. It's great to be here. It really is great to be here. Here's an interesting fact. Hello, Art. I would, I'd say I'm number five. I call myself number five because I was in Escondido. I was the fifth person in line, and stayed there all night outside the Barnes and Noble bookstore waiting for you and Ramona to appear for the book signing. It's the first time I had ever done anything like that, and I might add, it was well worth it, and quite a bit of fun actually. A couple of questions and a request. Say hello, please, to number one through number eight. From number five. So he was there all night long, and he asks about my hand. Well, my hand was swollen up. I have never signed for so long, so intently in my entire life, and my hand was a massive swelling, and that remained for. It's just now kind of getting back down to its natural size. It was an amazing, amazing experience, and I'm glad to have done it. But I must also say I'm glad that it is now over. And whether I ever will do another one or not is in question. But it was fun. I really enjoyed meeting people, including you, number five. And I'm honored that anybody would take the trouble, as so many did, to actually camp out there all night long to be early in the line. Thank you. West of the Rockies, you're on the air. Hello.
@@ -2131,8 +2131,8 @@ Okay. Well, I guess I missed a lot. I don't know. Maybe I missed that.
 [02:57:30] Art Bell:  
 All right. Well, listen. Thanks very much for the call. And one time I actually put J.C. on as a guest, and I let callers ask him questions. But tonight he really outdid himself. I didn't realize that he had so much hatred in his heart, for so many different groups of people, homosexuals, blacks, really anybody of any other color, people any different in any way, he was ready to burn, purge in God's name. Well, I tell you, there's a lot done in God's name, isn't there? Maybe too much done in God's name. So I waver between thinking J.C. is an act, which he may be. He may be a big act. Who knows? But the guy has been consistent over a very long period of time. This one's for you, J.C.
 
-[03:00:15] Ross Mitchell:  
-Talk with Art Bell from west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, dial 1-800-618-8255. That's 1-800-618-8255. Now again, here's Art.
+[03:00:15] Ross Mitchell (recording):  
+To talk with Art Bell from west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, dial 1-800-618-8255. That's 1-800-618-8255. Now again, here's Art.
 
 [03:00:32] Art Bell:  
 Here I am. This is so nice and calming for me. Crystal is after JC. Anyway, good to be here this morning. See, JC, I'm already over you. Sort of. All right. Again, reflecting, I guess I can't get away from it. On JC, a little bit wanting to kill all the Jews and the blacks and the homosexuals and the and me and several other groups that I've forgotten about already. Burn them at the stake. The things done in the name of God. Going to drop that great big bomb over there. Going to drop that hydrogen bomb. It's all being done in God's name. Wars fought in God's name. Swords plunged through bellies in God's name. There's been a lot of stuff done in God's name, huh? JC just took it a step or two further. West of the Rockies, you're on the air. Hello.
