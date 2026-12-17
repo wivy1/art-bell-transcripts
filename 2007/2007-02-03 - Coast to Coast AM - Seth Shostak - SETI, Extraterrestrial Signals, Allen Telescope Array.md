@@ -353,13 +353,13 @@ I need a little help with an unruly ham operator that's blowing away the signal 
 Thanks, Art. It's good to be here.
 
 [00:40:19] Art Bell:  
-Yeah, it's good to have you back. It really is. I, you know, I looked Seth over the, I don't know what it is, twelve questions that you submitted. I guess you submitted for tonight's program,
+Yeah, it's good to have you back. It really is. I, you know, I looked, Seth, over the, I don't know what it is, twelve questions that you submitted. I guess you submitted for tonight's program,
 
 [00:40:31] Seth Shostak:  
 Well -
 
 [00:40:31] Art Bell:  
-And about I almost fell over.
+I almost fell over.
 
 [00:40:33] Seth Shostak:  
 Well, well, I think I'm about to fall over myself because they must be historical. But lay them on me.
@@ -530,7 +530,7 @@ Yeah, well, that's a recommendation of some of the review panels about where to 
 Right.
 
 [00:54:44] Seth Shostak:  
-If you're you know you got a finite number of dollars, and where you're going to spend them. And one serious suggestion is to shut down Arecibo because it costs a few million dollars, and those are tax dollars, by the way. SETI is not tax dollars, but Arecibo really is. To put those tax dollars elsewhere and just shut it down, and I don't know what to do with it. Maybe bronze it or something, put in the museum. But it's a bigger, so it's more sensitive, but it's rather slow because you can only point it at one star system at a time, at least the way it is now. So that's why it's taken 10 years to look at fewer than a thousand star systems. The whole point of building a new antenna, such as the Allen Telescope Array, is to speed up the search because, frankly, the people that are doing it are not interested in doing an experiment that might pay off five hundred years from now. I mean, let's find those guys. And so, this thing will be hundreds of times faster, even thousands of times faster. And for me, that means that there's really a good chance we'll succeed in the next two dozen years. In fact, I bet everybody a cup of coffee we'll do that.
+If you're you know you got a finite number of dollars, and where you're going to spend them. And one serious suggestion is to shut down Arecibo because it costs a few million dollars, and those are tax dollars, by the way. SETI is not tax dollars, but Arecibo really is. To put those tax dollars elsewhere and just shut it down, and I don't know what to do with it. Maybe bronze it or something, put it in the museum. But it's a bigger, so it's more sensitive, but it's rather slow because you can only point it at one star system at a time, at least the way it is now. So that's why it's taken 10 years to look at fewer than a thousand star systems. The whole point of building a new antenna, such as the Allen Telescope Array, is to speed up the search because, frankly, the people that are doing it are not interested in doing an experiment that might pay off five hundred years from now. I mean, let's find those guys. And so, this thing will be hundreds of times faster, even thousands of times faster. And for me, that means that there's really a good chance we'll succeed in the next two dozen years. In fact, I bet everybody a cup of coffee we'll do that.
 
 [00:55:48] Art Bell:  
 Really, Seth? I'm curious. Are you looking at light now only, or are we still looking at radio?
@@ -566,7 +566,7 @@ Yeah, well, that's certainly possible. I mean, let's you know not be disingenuou
 Right.
 
 [00:59:55] Seth Shostak:  
-Big tape drives in the corner and people changing the tapes. Well, you actually had those things, and you would just cart them all back to wherever it was he came from, and then play them, and then look for signals, and you know you'd find signals. I mean, you always find signals. This is something that you have to keep in mind that you've got these giant antennas and receivers that are listening to many many channels today. You know, tens of millions of channels at once. So of course you're going to pick up signals, and but the problem is now you're sitting in your office far removed from the telescope. So what are you going to do now that you find a signal? What you want to do immediately is go right back and see if it's still there. Well, these days you don't do it that way because the electronics are fast enough that you can actually check out the signal. You find the signals right away and you check them out right away. But even so, it might be ten minutes or an hour, or in some cases, in the case of the SETI@home experiment, for example, it might be months or even years before you get to check out a signal.
+Big tape drives in the corner and people changing the tapes. Well, you actually had those things, and you would just cart them all back to wherever it was you came from, and then play them, and then look for signals, and you know you'd find signals. I mean, you always find signals. This is something that you have to keep in mind that you've got these giant antennas and receivers that are listening to many many channels today. You know, tens of millions of channels at once. So of course you're going to pick up signals, and but the problem is now you're sitting in your office far removed from the telescope. So what are you going to do now that you find a signal? What you want to do immediately is go right back and see if it's still there. Well, these days you don't do it that way because the electronics are fast enough that you can actually check out the signal. You find the signals right away and you check them out right away. But even so, it might be ten minutes or an hour, or in some cases, in the case of the SETI@home experiment, for example, it might be months or even years before you get to check out a signal.
 
 [01:00:55] Art Bell:  
 Right.
