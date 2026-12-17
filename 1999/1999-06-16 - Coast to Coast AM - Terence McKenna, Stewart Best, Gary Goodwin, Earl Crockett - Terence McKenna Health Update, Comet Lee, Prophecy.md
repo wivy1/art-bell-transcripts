@@ -513,7 +513,7 @@ Drag will slow down the comet.
 All right, hold that thought. Yes, you've got to understand what they believe a comet is, and by the way, there are several people with doctorates who happen to agree with them with respect to what a comet is, so we'll get back to them and Stewart Best will talk to us about what Nostradamus had to say about all of this. All of this as we continue through the night time on Coast to Coast AM.
 
 [01:00:33] Ross Mitchell:  
-To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222 or use the wildcard line at 1-775-727-1295 To reach us on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222 or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:01:06] Art Bell:  
 And once again, Stewart Best, who I hope is going to be patient with us while we get some of the orbital stuff out of the way and some of the technical stuff about what we know or don't know about this comet from the Millennium Group. Stewart, I hope you'll just hang in there with us.
