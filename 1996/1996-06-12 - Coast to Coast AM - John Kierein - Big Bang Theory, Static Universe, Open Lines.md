@@ -1600,7 +1600,7 @@ Great.
 All right, thank you, Andy. Take care. Yeah, the Chupacabra song. I've got it somewhere. I don't know where. Somewhere. Then I've got the song about the Greys too. I really like that one, the Dana Ray Band. It's a riot. West of the Rockies, you're on the air. Hello. Going once. Going twice, gone. Wild card line, you're on the air.
 
 [02:02:07] Caller 26:  
-KCMZ, Southern California.
+KQMS, Redding, California.
 
 [02:02:09] Art Bell:  
 Top of the morning.
