@@ -5,7 +5,7 @@
 **Topics:** NASA Claims, Exploded Planet Hypothesis, Origins of the Universe  
 
 [00:00:00] Art Bell:  
-Geography scholars, Minnesota is east of the Rockies, and you're listening to AM fifteen hundred KSTP.
+Geography scholars, Minnesota is east of the Rockies, and you're listening to AM 1500 KSTP.
 
 [00:00:24] Art Bell:  
 From the high desert and the Great American Southwest, I bid you all good evening, and or good morning on a Saturday morning, or would this be Monday morning in replays? Hard to tell, huh? Anyway, good morning from the Tahitian and Hawaiian island chains in the west to the Caribbean and the U.S. Virgin Islands eastward, south into South America, north well to the pole, and of course worldwide on the internet. This is Coast to Coast AM. I'm Art Bell. Great to be here tonight. Richard C. Hoagland and Dr. Tom Van Flandern, and we'll be discussing no less than an argument that really, of course, in some respects, it's a response to last night's show with NASA. But it is an argument no less than that which regards our origins, the origins of the human race, the origins of our Earth, the origins of that is. So it is a very non-trivial difference that we discuss, and we're going to do all that in a very few moments. 
@@ -208,10 +208,10 @@ Need to know.
 Oh yes. Oh I agree. All right. Stand by, Richard. Richard C. Hoagland and Dr. Tom Van Flandern are my guests. So I think the answer was that both in nature and unnaturally planets can blow up. I think I just got that. We'll be right back.
 
 [00:19:08] Ross Mitchell:  
-Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [00:19:29] Art Bell:  
-As our e back now to Richard C. Hoagland and Dr. Tom Van Flandern, gentlemen. Okay, so in other words, Richard, bottom line, you believe that planets can actually blow up either on natural or with the help of somebody who knows how to do it.
+Back now to Richard C. Hoagland and Dr. Tom Van Flandern, gentlemen. Okay, so in other words, Richard, bottom line, you believe that planets can actually blow up either on natural or with the help of somebody who knows how to do it.
 
 [00:19:47] Richard C. Hoagland:  
 Well, this is what we'd like to find out. I mean, remember, this is the cutting edge of the known and the unknown. We don't know this. Tom and I are not saying this, in fact, is what happens.
@@ -511,7 +511,7 @@ Right?
 Watching pictures come in live from Mathilde. This is the identical technology CCD cameras and downlinks and X band transmission and all that that is being used on Pathfinder and is being used on Galileo and is being used on Global Surveyor. In other words, it's the state of the art. If they could admit they're going to give us live pictures of Mathilde, why can't they give us live pictures of everything else? Answer: Because they don't expect anybody to be waving from Mathilde.
 
 [00:55:57] Art Bell:  
-All right, all right, gentlemen, hold on. When we come back, we are going to delve into this a little further. Since STS 48 and some of the absolutely incredible photographs that came back, that people are still arguing about, and now some latter ones. I asked them about STS 80 or 82. I can't recall which it was, and they said, "Well, we didn't know anything about that." But we got into quite a discussion about whether or not shuttle video, either inside or outside, is delayed. And so we're going to talk about that when we come back because I think we have a yet another area of disagreement. From the high desert, this is the seat. Coming for the strange and unusual, it's Dreamland with Art Bell. What do we discuss on Dreamland? Two fascinating areas: is there life after death, and are we alone in the universe? Two ultimate questions mankind's been trying to answer for thousands of
+All right, all right, gentlemen, hold on. When we come back, we are going to delve into this a little further. Since STS 48 and some of the absolutely incredible photographs that came back, that people are still arguing about, and now some latter ones. I asked them about STS 80 or 82. I can't recall which it was, and they said, "Well, we didn't know anything about that." But we got into quite a discussion about whether or not shuttle video, either inside or outside, is delayed. And so we're going to talk about that when we come back because I think we have a yet another area of disagreement. From the high desert, this is CBC. CBC, Chancellor Broadcasting Company. For the strange and unusual, it's Dreamland with Art Bell. What do we discuss on Dreamland? Two fascinating areas: is there life after death, and are we alone in the universe? Two ultimate questions mankind's been trying to answer for thousands of years. Right here on Dreamland.
 
 [00:57:26] Ross Mitchell:  
 Art Bell. Or two.
@@ -1326,7 +1326,7 @@ Yes, and I can spend a whole program discussing what kind of life I really think
 All right, hold it there, Richard. We're at a break point. We'll be right back. This is CBC.
 
 [01:53:59] Ross Mitchell:  
-Art Bell Is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:54:36] Art Bell:  
 Straight ahead, Cydonia seven four six two seven. All right, back now to my guest, Dr. Tom Van Flandern, he is an astronomer, PhD. His PhD from Yale in 1969 in celestial mechanics, and he specializes in origins of things like comets and meteors and man. And of course, Richard C. Hoagland from Manhattan, and they're both back. And what I would like to talk about now is, I guess, what got you started, Richard? Isn't isn't doesn't this really trace the beginnings of of of what you've done, the face on Mars, the artifacts in the Cydonia region? Is that fair to say?
@@ -1884,7 +1884,7 @@ My pleasure.
 And we will definitely do it again. Take care, sir. Okay. Good night. All right. And when Richard C. Hoagland comes back, we're going to open up the lines, and he's going to attempt to answer some questions from the public. So that little announcement saying the phone lines are open finally is about to be true. But I thought what we just did with these gentlemen was very very important. I suspect. I'm sure NASA was listening. We'll see what comes of it. From the High Desert, I'm Art Bell, and this is the CBC Radio Network.
 
 [02:32:59] Art Bell:  
-I'm Art Bell, live on AM fifteen hundred KSTP.
+I'm Art Bell, live on AM 1500 KSTP.
 
 [02:33:12] Ross Mitchell:  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
