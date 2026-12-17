@@ -200,7 +200,7 @@ You know, it's one of the most amazing videos to date, and I don't think there's
 Well, there you are. See, that's what happens to me, Bob. These things are like the one I've got up there tonight. They're dropped in my lap, you know, and no providence. Here it is, Bud.
 
 [00:25:32] Robert Kiviat:  
-Well, those are the cases that, unfortunately, most TV producers and journalists alike, and being both, I have to tell you that we tend to shy away from anonymousness, but or anonymity, if you were. But I will say this: that that does not mean you throw it out. You have to look at it. You have to say why would someone send in? In this case, the one I guess on their website, what is twenty seconds?
+Well, those are the cases that, unfortunately, most TV producers and journalists alike, and being both, I have to tell you that we tend to shy away from anonymousness, but- or anonymity, if you were. But I will say this: that that does not mean you throw it out. You have to look at it. You have to say why would someone send in? In this case, the one I guess on their website, what is twenty seconds?
 
 [00:25:53] Art Bell:  
 About twenty seconds.
@@ -212,7 +212,7 @@ If only the people at home knew what you could do with twenty seconds of video, 
 Yeah, we live. We live in a new world.
 
 [00:26:07] Robert Kiviat:  
-Well, we showed. We think we showed this, and again, we're trying. And if the viewers at home go, well, I watch his shows, and or listeners at home say, well, we were viewers and we saw shows, and it's not 100% proven. But I could say one thing: there are cases that we've shown in our show shows across the board that we cannot explain. They're mysterious as the day we saw it, and there are cases like in our World's Greatest Hoaxes show for Fox that we believe you could stamp them hoax right now.
+Well, we showed- we think we showed this, and again, we're trying. And if the viewers at home go, well, I watch his shows, and or listeners at home say, well, we were viewers and we saw shows, and it's not 100% proven. But I could say one thing: there are cases that we've shown in our show shows across the board that we cannot explain. They're as mysterious as the day we saw it. And there are cases like in our World's Greatest Hoaxes show for Fox that we believe you could stamp them hoax right now.
 
 [00:26:35] Art Bell:  
 Let me ask you this, Bob: Alien autopsy, the famous alien autopsy. Did it show up on the World's Greatest Hoaxes?
@@ -224,19 +224,19 @@ Absolutely, it did. That's the last time. All right, I'm sure you're jesting. No
 That's right.
 
 [00:26:51] Robert Kiviat:  
-And we were revealing for the first time evidentiary. I mean, we're talking about courtroom-type evidence that looked like the case, the entire alien autopsy was a hoax. We were the same production, same producer, me, same writer, same guy who said it might be real, was now saying three years later, I don't think it is.
+And we were revealing for the first time evidentiary- I mean, we're talking about courtroom-type evidence that looked like the case, the entire alien autopsy was a hoax. We were the same production, same producer, me, same writer, same guy who said it might be real, and was now saying three years later, "I don't think it is."
 
 [00:27:12] Art Bell:  
 And I bet you did almost as well in the ratings.
 
 [00:27:14] Robert Kiviat:  
-Exactly, we did almost as well on a Monday night against Monday night football.
+Exactly. We did almost as well on a Monday night against *Monday Night Football*.
 
 [00:27:18] Art Bell:  
 Yep.
 
 [00:27:18] Robert Kiviat:  
-I said to the guys at Fox, "Come on, I mean, look at this. We need to get into many more cases. A lot of stuff to clean up, and great stuff to break." And they're like, "Well, we'll think about it." And sure enough, here we are, you know, doing specials for them. But you know, we're trying, and we're talking about doing a new case as well. So again, Could It Be True? is the series that we hope will sort of clean up the phenomenal end of TV and get to what's possibly real and throw out the stuff that's completely ridiculous, and I have to say, there are a few cases that look great at the start, but they fall apart. And you got to be honest and say, you know what, the case is looking a little shaky, and if it looks really shaky, you tell the public, and that's what we're doing. We're moving up the story from a maybe to a possibility to maybe not.
+I said to the guys at Fox, "Come on, I mean, look at this. We need to get into many more cases. A lot of stuff to clean up, and great stuff to break." And they're like, "Well, we'll think about it." And sure enough, here we are, you know, doing specials for them. But you know, we're trying, and we're talking about doing a new case as well. So again, Could It Be True? is the series that we hope will sort of clean up the phenomenal end of TV and get to what's possibly real and throw out the stuff that's completely ridiculous, and I have to say, there are a few cases that look great at the start, but they fall apart. And you got to be honest and say, "You know what? The case is looking a little shaky." And if it looks really shaky, you tell the public, and that's what we're doing. We're moving up the story from a maybe to a possibility to maybe not.
 
 [00:28:05] Art Bell:  
 So then, this particular footage is going to be in a show called?
