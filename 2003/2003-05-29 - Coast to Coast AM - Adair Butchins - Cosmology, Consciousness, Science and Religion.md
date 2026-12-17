@@ -381,7 +381,7 @@ Yes, but not all Christians are offended. The Quakers and the Anabaptists seem t
 [00:48:50] Art Bell:  
 Believe me, Adair, I've interviewed a large number of them. I'm also getting rusty because I've got to do my commercial set. So hold on, Adair. We'll pull you right back. Let me do this lest I forget. We'll be right back. They're very picky about these commercials. You actually have commercial,
 
-[00:49:18] Unknown Speaker 1:  
+[00:49:18] Art Bell:  
 Commercial.
 
 [00:49:19] Art Bell:  
