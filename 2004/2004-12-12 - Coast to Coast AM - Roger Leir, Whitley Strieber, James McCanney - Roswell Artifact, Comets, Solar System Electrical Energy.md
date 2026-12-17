@@ -1656,7 +1656,7 @@ Does this guy, you know, who hired him?
 [02:09:00] Art Bell:  
 Oh, look, Harry, that thing's green. Well, wait, hey, Harry, it's moving. Does it have a face? Oh my God, what do we do with it? I don't know. I'll put it in my coveralls here. Ah, what a world we live in, huh? Good morning, everybody. In the nighttime, which is where we do our very best work. This is Coast to Coast AM, and I'm Art Bell.
 
-[02:11:01] Ross Mitchell:  
+[02:11:01] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:11:41] Art Bell:  
@@ -1986,7 +1986,7 @@ And it's you know, no, I don't know internally what happened, but I would say so
 [02:30:43] Art Bell:  
 Remarkable stuff. I've certainly never heard any of this before. So it wasn't the sun that got Montreal, but it was some experimenters at the equivalent of an Area 51 in Canada. Oh my! Only here, only on Coast to Coast AM. One of these days, something's going to come whizzing down like you see in our skies tonight. And just like magic, we're going to find out. Like magic, it'll be alive, a living thing.
 
-[02:32:56] Ross Mitchell:  
+[02:32:56] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:33:37] Art Bell:  
