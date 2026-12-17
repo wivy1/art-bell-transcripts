@@ -485,7 +485,7 @@ Oh, that's fascinating.
 And in fact, they studied asteroids of many different ages in order to make sure they're not that there's something special about this particular rock when it landed. And all the rocks of all the ages that they studied all were negative.
 
 [00:35:56] Art Bell:  
-If they go back to the Antarctic, would you expect they would be able find many, many more rocks that were from Mars.
+If they go back to the Antarctic, would you expect they would be able to find many, many more rocks that were from Mars?
 
 [00:36:03] Harold Levison:  
 I think that's likely. We haven't, you know, we we there haven't been that many expeditions down there, and so there's undoubtedly more sitting on the surface.
@@ -536,7 +536,7 @@ Right.
 Yes.
 
 [00:40:46] Harold Levison:  
-So and so, while I firmly believe in this, it you know, I mean, after all, there was Descartes who said, "I think, therefore I am," and the argument was that the only thing he really knows is that he exists.
+So and so, while I firmly believe in this, it you know, I mean, after all, it was Descartes who said, "I think, therefore I am," and then the argument was that the only thing he really knows is that he exists.
 
 [00:40:58] Art Bell:  
 Right. Correct. If we are able to repeat, go to the Antarctic, find more rocks that are arguably from Mars that contain fossilized remains of microbial life. Where do we go from there? In other words, once you have established that, and more rocks, no doubt, will establish it. Then what?
@@ -623,7 +623,7 @@ That's unsettling.
 Well, not not fast. I wouldn't worry about it.
 
 [00:53:52] Art Bell:  
-Okay. Here are three questions about the Mars rock from a man in El Hombre That he doesn't think can be answered. Let's try them. How large a mark would be made on the surface of Mars to eject rocks at Martian escape velocity, rocks large enough to survive the upward journey through a Martian atmosphere, space travel for many years, then a fiery re-entry into the Earth's atmosphere, and why do we not see such a huge impact area on barren Mars? Well, I guess we answered that one already. Apparently, we do. What evidence of scorching from re-entry through Earth's atmosphere would be found on the outer surface of the rocks, and what kind of microbes could survive such a scorching?
+Okay. Here are three questions about the Mars rock from a man in Alhambra that he doesn't think can be answered. Let's try them. How large a mark would be made on the surface of Mars to eject rocks at Martian escape velocity, rocks large enough to survive the upward journey through a Martian atmosphere, space travel for many years, then a fiery re-entry into the Earth's atmosphere, and why do we not see such a huge impact area on barren Mars? Well, I guess we answered that one already. Apparently, we do. What evidence of scorching from re-entry through Earth's atmosphere would be found on the outer surface of the rocks, and what kind of microbes could survive such a scorching?
 
 [00:54:35] Harold Levison:  
 Well, indeed, that's how they identified these things as meteorites. Is that the outer surface has a crust that's been burned, and matter of fact, one of the interesting facts about this rock is when they found the organic material on it. One of the questions that they asked is whether that could be contamination, and what they found is that the burned surface of the rock didn't have any of these materials on it because it was probably they were probably destroyed during the entry process into the Earth. Okay, it was only when they got deep inside that they saw the organic material.
@@ -851,7 +851,7 @@ That's exactly what the argument is, and no one knows how hot that fire is. What
 Right,
 
 [01:19:10] Harold Levison:  
-That are several feet in some places, even more, where the moon, the gravitational tug of the moon lifts the water sort of away from the Earth, and there's a bulge. Well, everybody's familiar with that with the water. They may be less familiar with that with the land. It turns out this was land tide that the shape of the Earth itself, the rock, is deformed by the moon. It's about nine inches, I think, is the number that comes to mind. All right, and as the Earth turns, the rocks are moving around because of this tide, and that's actually slowing the Earth down. So the day is getting slightly longer as time goes on. And what it's also doing, and that energy from the rotation of the Earth is being turned into heat in the interior of the Earth. Now it turns out that's not very important for the Earth, but it turns out to be very important for Europa.
+That are several feet in some places, even more, where the moon, the gravitational tug of the moon lifts the water sort of away from the Earth, and there's a bulge. Well, everybody's familiar with that with the water. They may be less familiar with that with the land. It turns out there's a land tide, that the shape of the Earth itself, the rock, is deformed by the moon. It's about nine inches, I think, is the number that comes to mind. All right, and as the Earth turns, the rocks are moving around because of this tide, and that's actually slowing the Earth down. So the day is getting slightly longer as time goes on. And what it's also doing, and that energy from the rotation of the Earth is being turned into heat in the interior of the Earth. Now it turns out that's not very important for the Earth, but it turns out to be very important for Europa.
 
 [01:20:07] Art Bell:  
 Oh, okay. So Europa might have a heat source. It's got a big covering of tens of miles of ice,
@@ -929,7 +929,7 @@ Which specific question?
 Well, for example, Europa, whether there is life beyond the microbial stage, might we answer that in our lifetimes, or is that a generation or two or five away?
 
 [01:25:21] Harold Levison:  
-It's hard to extrapolate. I mean, if you would have asked somebody in 1958 whether we were going to go to the moon in the next decade, I think the answer would probably been, I don't believe that, right? The wonderful and exciting thing about science is it goes in directions very quickly that we can't even imagine.
+It's hard to extrapolate. I mean, if you would have asked somebody in 1958 whether we were going to go to the moon in the next decade, I think the answer would probably have been, I don't believe that, right? The wonderful and exciting thing about science is it goes in directions very quickly that we can't even imagine.
 
 [01:25:41] Art Bell:  
 As in the announcement about the meteorite,
@@ -1076,7 +1076,7 @@ Yes.
 Mound configuration and the face is unquestionably a distinctive signature. And my question is, if why isn't the geometry of the mounds that are you know proposed by Dr. Horace Crater and the appearance of the face enough of a distinctive signature of possible intelligent origin to raise NASA's you know priorities for in you know investigating those objects?
 
 [01:38:47] Art Bell:  
-All right, let me add to that a little bit before you respond, Doctor. With this fax, aren't respectively? I think it should be pointed out to the doctor that there are in fact two known NASA Viking photographs showing the face on Mars, frame zero seven A thirteen zero three five A seventy two, taken from differing perspectives and differing sun angles.
+All right, let me add to that a little bit before you respond, Doctor, with this fax: "Art, respectively, I think it should be pointed out to the doctor that there are in fact two known NASA Viking photographs showing the face on Mars, frame zero seven A thirteen zero three five A seventy two, taken from differing perspectives and differing sun angles."
 
 [01:39:12] Harold Levison:  
 I was not aware of that. I've only seen one photograph of the face.
@@ -1706,7 +1706,7 @@ With the manned program?
 Yes, sir.
 
 [02:18:39] Harold Levison:  
-The manned program is not really a scientific endeavor. I mean, there are many reasons do a manned program beyond science, and so the best way, I think, of trying to make the most important scientific discoveries is by unmanned missions.
+The manned program is not really a scientific endeavor. I mean, there are many reasons to do a manned program beyond science, and so the best way, I think, of trying to make the most important scientific discoveries is by unmanned missions.
 
 [02:18:57] Art Bell:  
 Well, again, that's a okay. I guess that is a scientific and an economic judgment.
@@ -2012,7 +2012,7 @@ Hi, Scott.
 I was just going to ask the Doctor if if he if he himself actually had a chance to examine any pieces of the rock.
 
 [02:40:25] Harold Levison:  
-I'm not a meteoritist, so I have seen and I've held Martian meteorites because at at meetings, but I have not seen this particular Martian meteorite, and I have not done any work on it.
+I'm not a meteoriticist, so I have seen and I've held Martian meteorites because at at meetings, but I have not seen this particular Martian meteorite, and I have not done any work on it.
 
 [02:40:41] Caller 17 (Scott):  
 Now, okay, and Art, you do have a picture of it up on your up on your web page, do it.
@@ -2021,10 +2021,10 @@ Now, okay, and Art, you do have a picture of it up on your up on your web page, 
 I do.
 
 [02:40:46] Caller 17 (Scott):  
-Okay, I'll have
+Okay, I'll have to get it.
 
 [02:40:47] Art Bell:  
-To. Well, that was a question. I have you seen it? Have you seen it?
+Well, that was a question. I have you seen it? Have you seen it?
 
 [02:40:51] Caller 17 (Scott):  
 I have not seen it yet. I've seen pictures just flicking through the channels on the news and stuff, but I haven't had a real chance to, you know.
@@ -2195,7 +2195,7 @@ I'm from Fresno, man. Jim.
 Okay, Jim.
 
 [02:49:09] Caller 21 (Jim):  
-About a year ago, I think it was NASA revealed that they found some pyramids that were on Mars. And I have a rock here called molybdate. It was supposed to be a meteor that was. Came here millions of years ago. Is that a piece of the Mars that meteorite from Mars that broke off.
+About a year ago, I think it was NASA revealed that they found some pyramids that were on Mars. And I have a rock here called moldavite. It was supposed to be a meteor that was. Came here millions of years ago. Is that a piece of the Mars that meteorite from Mars that broke off.
 
 [02:49:31] Harold Levison:  
 Well, there are quite a few meteors from Mars around, and like I said, the one that they're talking about in all the press releases with the life is a very special one. It's a particular rock that is very different from the other rocks that we think we've found from Mars. And you could have a Martian meteorite. I don't know.
