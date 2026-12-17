@@ -1555,10 +1555,10 @@ Suspect Zero, the the feature film, but that was the first time the the the term
 Okay, what is the people like toll-free numbers? What is it?
 
 [02:15:19] Edward A. Dames:  
-One eight six six six zero seven eight four three nine.
+1-866-607-8439.
 
 [02:15:26] Art Bell:  
-Okay, I've got eight six six six zero seven eight four three nine, and there they can order what?
+Okay, I've got 866-607-8439, and there they can order what?
 
 [02:15:34] Edward A. Dames:  
 They can order the the Learn RV DVD set. It's the one of a kind, the best the best RV instruction in the industry. I started the industry twenty years ago. So these are a set of DVDs that teach you all the fundamentals from the ground up, and then all of your questions are answered in my classroom online. All that training is is free, and including the advanced training, it's one-on-one instruction, and it's near real time. I have seven professionals in there as well as myself.
@@ -2136,7 +2136,7 @@ Well, already you've given us too much. Let's take up Ouija boards for a second,
 Oh yes, oh yes, they're very special. They replicate a pattern, and they and they and they imply an intent. And mind is very powerful. And that particular pattern is something that is very interesting. Allegorically speaking, it's like shining a bright searchlight up into a very very dark world where entities reside, and those entities you do not want coming down into your house.
 
 [02:53:52] Art Bell:  
-All right, good enough. Totally negative. Listen, we're out of time. Show's over. I do want to give out your 800 number again for materials that you can buy at LearnRV. It's `LearnRV.com` or toll free number eight six six six zero seven eight four three nine. Correct?
+All right, good enough. Totally negative. Listen, we're out of time. Show's over. I do want to give out your 800 number again for materials that you can buy at LearnRV. It's `LearnRV.com` or toll free number 866-607-8439. Correct?
 
 [02:54:09] Edward A. Dames:  
 Correct.
