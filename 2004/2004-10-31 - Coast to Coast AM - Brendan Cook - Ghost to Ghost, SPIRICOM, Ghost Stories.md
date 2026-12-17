@@ -26,10 +26,10 @@ No, I actually I found out he did pass away in the winter of 1999. He did.
 All right. Well, I found his website and I know. Well, I did make it on. I'll be doggone. So we've got a link up to the website and on the website, you know, I'm kind of a technical guy, so I went. They've got a listing of all the equipment they used. Very sophisticated equipment for the time, as a matter of fact, in order to achieve the communications that they achieved. Which I mean, this is a startling tape. I sat down to watch it, thinking, ah. And by the time I was done, I was going, oh my god. Now, there's a section of the website. It's kind of a, I don't know, I guess an archive of that website. I'm not really sure. It looks like an archive of it, but they go to great lengths in here to say none of this material is copyrighted in any way, nor may anybody screw with it or whatever it is they say in here. But at any rate, they wanted it out for the entire world to hear, and why the whole world hasn't heard it until now? I don't know, but, ladies and gentlemen, what you're about to hear are a group of experimenters, led by, well, was it led by George?
 
 [00:05:30] Brendan Cook:  
-It was led by George Meek and a man named William O'Neill, and actually, this was this research was done from 1980 to 1982. Actually, some
+It was led by George Meek and a man named William O'Neil, and actually, this was this research was done from 1980 to 1982.
 
 [00:05:41] Art Bell:  
-Of it back in the 70s, I think, if I.
+Actually, some of it back in the 70s, I think, if I remember.
 
 [00:05:42] Brendan Cook:  
 It started in the 70s, but the actual machine was pretty much built and fully functioning in the 80s.
@@ -127,13 +127,13 @@ What's that again? Was amazing. Sure, I'm sure it is amazing. Yeah. And they wer
 [00:53:02] George Meek (recording):  
 You perhaps noted that Dr. Mueller turned aside from the microphone to talk with another spirit person standing in the lab. William was unable to see him visually, or clairvoyantly, or to hear him clairaudiently. The spirit who told Dr. Mueller his name was Nathaniel, seemingly, could not talk through Spiricom. With Dr. Mueller as intermediary, William and Nathaniel discussed boyhood activities, including pranks in which they had both participated more than half a century ago. The contacts with Dr. Mueller were sporadic. Days and even weeks would pass with no contact, even though William left the electronic equipment turned on. Then Dr. Mueller would pay an unexpected visit, like this one.
 
-[00:54:02] William O'Neill (recording):  
+[00:54:02] William O'Neil (recording):  
 Coffee. I'm sorry, doctor.
 
 [00:54:15] George Meek (recording):  
 Then, equally frustrating, there would be a totally unexplained termination of contact in the midst of a very useful conversation. Here is an example.
 
-[00:54:35] William O'Neill (recording):  
+[00:54:35] William O'Neil (recording):  
 I understand. Well, a lot of things I don't understand. Without the suggestion, doctor. boy.
 
 [00:54:47] George Meek (recording):  
