@@ -125,7 +125,7 @@ That's another a possibility.
 Even when you talk to Dr. Zahi Hawass, director of antiquities over there, and him how the pyramids were built, he goes, I don't know. You know, I don't know. That's part of the mystery.
 
 [00:12:51] Boris Said:  
-Well, if I can jump in for a second, I'd like to point something out. When we interviewed, when we did the experiments in the first show, we interviewed a guy with a giant crane. He had some humongous, great crane, the largest land-based movable crane in the world, or something. And he flat said, I don't see any way you could lift these stones, even using two cranes. Yeah. Now, what I think Tom's experiment suggests is that in theory it could have been done. And yes, we don't know how it's done today, but 50 years ago we didn't know how to float an object the size of a pea without touching it. So the point is that if the principle works in a tiny object. Why then couldn't a combination of these principles? Why it wasn't just logical to assume that we will ultimately figure out how to lift bigger and better objects?
+Well, if I can jump in for a second, I'd like to point something out. When we interviewed, when we did the experiments in the first show, we interviewed a guy with a giant crane. He had some humongous, great crane, the largest land-based movable crane in the world, or something. And he flat said, I don't see any way you could lift these stones, even using two cranes. Yeah. Now, what I think Tom's experiments suggest is that in theory it could have been done. And yes, we don't know how it's done today, but 50 years ago we didn't know how to float an object the size of a pea without touching it. So the point is that if the principle works in a tiny object. Why then couldn't a combination of these principles? Why it wasn't just logical to assume that we will ultimately figure out how to lift bigger and better objects?
 
 [00:13:41] Tom Danley:  
 Well, it's true. The principles are don't prohibit it from happening. And if they did have a way of producing the intensity and frequency that was desired, it would be possible to do.
@@ -161,7 +161,7 @@ Oh, excellent.
 And hummed and talked and was astounded. I guess astounding is the only word I can think of. By the and I still have yet to put together all the right words to even describe it in words what I felt. I haven't been able to quite do that yet. But what I got in return was it a total body feeling of some sort. In other words, the resonance produced in there affected my entire body. And I'm not sure. One of these days I'm going to come up with the right words for it. Now obviously you have just made a very long climb. It's hot and you're almost in an altered state already by the time you get up there. That did not change what I felt when I got in that sarcophagus. So, what did you find sonically up there?
 
 [00:15:53] Tom Danley:  
-Well, there's a couple layers to that, to the answer. All right. And yes, I certainly have to agree. The acoustic effect laying in there is absolutely phenomenal. What really got me interested was when Boris called and said, "You know, when you're laying in there, you won't believe what it sounds like." And acoustically, yeah, okay, but no, it is very remarkable and unlike anything I've ever heard myself. We found was a couple things. The there are resonances in any room due to the dimensions of the room, and that would also be true of the sarcophagus. And what we found was that when you're for a person that was laying in the sarcophagus, several of the resonances of the sarcophagus and the room happened to coincide at the same frequency. So for
+Well, there's a couple layers to that, to the answer. All right. And yes, I certainly have to agree. The acoustic effect laying in there is absolutely phenomenal. What really got me interested was when Boris called and said, "You know, when you're laying in there, you won't believe what it sounds like." And acoustically, yeah, okay, but no, it is very remarkable and unlike anything I've ever heard myself. What we found was a couple things. The there are resonances in any room due to the dimensions of the room, and that would also be true of the sarcophagus. And what we found was that when you're for a person that was laying in the sarcophagus, several of the resonances of the sarcophagus and the room happened to coincide at the same frequency. So for
 
 [00:17:05] Art Bell:  
 All right, let me stop you. How is that possible? In other words, the sarcophagus being of the size it is, and when you lie in it, of course, you have four walls about you and an open area above you to the rest of the king's chamber. Now, wouldn't the frequency, resonant frequency, be dependent on the size of the enclosure?
@@ -266,7 +266,7 @@ Okay.
 Thank you.
 
 [00:29:45] Art Bell:  
-Ah, you're welcome. And by the way, you know, I just thought of something. I gave the exact time and I said mark, but I have a six second delay. Ha ha ha ha. And then I have about another second delay by satellite, so you shouldn't have made me do that. People are going to sit out there and say, "Hey, man, that clock is wrong." Sorry about that. Anyway, let us go back now to the king's chamber. And Tom, you said there was a relationship harmonically between the actual sarcophagus and the king's chamber itself. And you began to tell me about all of you running out of there. Now, was this at night?
+Ah, you're welcome. And by the way, you know, I just thought of something. I gave the exact time and I said mark, but I have a six second delay. Ha ha ha ha. And then I have about another second delay or so by satellite, so you shouldn't have made me do that. People are going to sit out there and say, "Hey, man, that clock is wrong." Sorry about that. Anyway, let us go back now to the king's chamber. And Tom, you said there was a relationship harmonically between the actual sarcophagus and the king's chamber itself. And you began to tell me about all of you running out of there. Now, was this at night?
 
 [00:30:31] Tom Danley:  
 Yes, this was. Yeah, sure. I think it was about. We usually started around eight o'clock or nine o'clock in the evening.
@@ -635,7 +635,7 @@ Yeah.
 And I know it's late where you are as well. So, is there anything else that you want to tell everybody you're going to do when you go back?
 
 [01:14:00] Tom Danley:  
-Well, the things that I'd like to do going back would be mostly improving certain aspects of the measurements. There were a couple things I thought of after we got back that that would have made sense to do, but I didn't think of beforehand. So there's that kind of stuff. The basically, I would just repeat a couple of the measurements and take more excuse me time with the digital tape recording the ambient sound. And I all I can really say was that it was a fascinating trip, and I can't help but be very impressed with the pyramids and the people that built them. It's absolutely remarkable.
+Well, the things that I'd like to do going back would be mostly improving certain aspects of the measurements. There were a couple things I thought of after we got back that that would have made sense to do, but I didn't think of beforehand. So there's that kind of stuff. The basically, I would just repeat a couple of the measurements and take, take more time with the digital tape recording the ambient sound. And I all I can really say was that it was a fascinating trip, and I can't help but be very impressed with the pyramids and the people that built them. It's absolutely remarkable.
 
 [01:14:52] Art Bell:  
 If people built them, all right,
@@ -644,7 +644,7 @@ If people built them, all right,
 Yeah.
 
 [01:14:55] Art Bell:  
-All right, Tom, my friend. Then at that this point, then I think I'm going to thank you, and I'm with Boris, and I'm going to look forward to hearing from you when you come back after this next trip. Okay, Tom. Thank you.
+All right, Tom, my friend. Then at that this point, then I think I'm going to thank you, and I'm going to continue with Boris, and I'm going to look forward to hearing from you when you come back after this next trip. Okay, Tom. Thank you.
 
 [01:15:07] Tom Danley:  
 Good night. All thanks.
