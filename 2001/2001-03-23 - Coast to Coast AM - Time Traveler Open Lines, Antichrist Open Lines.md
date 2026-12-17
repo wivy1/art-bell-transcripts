@@ -4947,7 +4947,7 @@ I'm going to try.
 [03:24:36] Art Bell:  
 All right. Thank you very much. Listen to this voicemail.
 
-[03:24:39] Unknown Speaker 1:  
+[03:24:39] Unknown Speaker 1 (recording):  
 Thank you for calling Heaven. For English, press one. For Italian, press two. For all other languages, press zero. Please select one of the following options: press one for requests, two for Thanksgiving, and three for complaints. Press four for all other inquiries. I'm sorry, all of our angels and saints are busy helping other sinners right now. However, your prayer is important to us, and we will answer it in the order it was received. Please stay on the line. If you would like to speak to God, press one. Jesus, press two. Holy Spirit, press three. And if you would like to hear King David sing a psalm while you're on hold, please press four. To find a loved one that has been assigned to heaven, press five. Then enter his or her social security number followed by the pound sign. If you receive a negative response, please hang up and try area code 666. For reservations at Heaven, please enter J-O-H-N, followed by the numbers 3-1-6. For answers to nagging questions about dinosaurs, the age of the Earth, life on other planets, or where Noah's Ark is, please wait until you arrive. Our computers show that you have already prayed today. Please hang up and try again tomorrow. The office is closed now for the weekend to observe a religious holiday. Please pray again on Monday after 9:30 a.m. If you are calling after hours and need emergency assistance, please contact your local pastor. Thank you and have a heavenly day.
 
 [03:26:21] Art Bell:  
