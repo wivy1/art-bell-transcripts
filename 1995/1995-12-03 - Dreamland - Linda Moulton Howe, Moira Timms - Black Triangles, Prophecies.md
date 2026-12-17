@@ -338,7 +338,7 @@ Hello, Art. Hi. Yes, I was just finishing up telling you something about persona
 I remember when I was young, Moira. I'm 50 now, so I grew up through the Cold War. My little sister used to cry at night. She was convinced there was going to be a nuclear holocaust and that she would never grow up. So she was one of them.
 
 [00:41:13] Moira Timms:  
-Yes, and so I think a lot of children feel that way. It's a very insecure place and very confusing for children these days with so much stimulation, you see. So this is all part of what I do at this time in history. And so I do think we have to form groups of good, close, loving friends, so that we have a buffer for when those feelings come up for us, because they're a natural part of living, but they're just exaggerated right now with the state of the world. So in my book, I do end the whole thing with these twelve steps, so it's a place for people to start, so that they can do what they feel they can, and know that it's not going to change the world taking one action or one step. But when you have everybody thinking that way, then you know you create a whole ground cell that does become a very potent force in the world for change and for good and for transformation. So you get what I'm saying.
+Yes, and so I think a lot of children feel that way. It's a very insecure place and very confusing for children these days with so much stimulation, you see. So this is all part of what I do at this time in history. And so I do think we have to form groups of good, close, loving friends, so that we have a buffer for when those feelings come up for us, because they're a natural part of living, but they're just exaggerated right now with the state of the world. So in my book, I do end the whole thing with these twelve steps, so it's a place for people to start, so that they can do what they feel they can, and know that it's not going to change the world taking one action or one step. But when you have everybody thinking that way, then you know you create a whole groundswell that does become a very potent force in the world for change and for good and for transformation. So you get what I'm saying.
 
 [00:42:09] Art Bell:  
 I get what you're saying, but your conclusions seem to be contrary to that sort of little bit of light at the end of the tunnel. In other words, your conclusions, as you've studied the various prophecy, seems to all point in the same direction. I don't. I hate to use the word irreversibly, but irreversibly.
@@ -506,10 +506,10 @@ The golden age. Hold it right there, Moira. We're at the bottom of the hour. Res
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255 one eight hundred six one eight T A L K. First time callers, area code 702-727-1222 702-727-1222 or the wildcard line at area code 702-727-1295 seven two seven one two nine five in the seven zero two area code. Now again, here's Art Bell.
 
 [00:56:39] Art Bell:  
-Once again, here I am. My guest is Moira Timms. She has written a book called Beyond Prophecies and Predictions, Everyone's Guide to the Coming Changes, indicating there will be changes. And I've got some updates for you, Art. This is from Rick in Reno. And by the way, everybody, you can stop sending me USGS reports. I've got about a million of them, confirming there have been in the last two days a total of fifteen quakes in the Kuril Islands, and that's I said fifteen, culminating in an 8.0 earthquake, but with earthquakes, earthquake in the chain, but it is a 7.2, not 8.2. So there you have it, a total of sixteen earthquakes. 7.2 would be the largest quake since the 8.0 quake. Also, I would like to read to you a fax that I got from Stan Deyo, and I know a lot of you follow Stan very closely. Artichoke, his little pet name for me. I am hesitant to announce the following. I feel I must, though, in the light of the unofficial reports of magnetic field anomalies in California two days ago. The official report which I sent you says no no anomalies occurred yet. I continue to get pilots' reports, etc., saying it did occur. For four days, I've been watching three tremendous thermal changes grow in size, off the coasts of Nicaragua, the Guatemala-Mexican border, and Baja California, up to San Francisco. I have not posted these on my webpage, as I'm not sure yet what to say. Florida, the Bahamas, Chile, Argentina, North Australia, Southern Coast Australia, Adelaide, North Island New Zealand, Romania, Bulgaria, Turkey, Japan, and Kamchatka Peninsula should all be on alert for action as well. Still trying to assess the changes here. Storms may be confusing the mantle's thermal effects along the east coast of the U.S. So there you are. He said, "I'm not sure of this call, but I think we've got a problem brewing." Regards, Stan Deyo. In a moment, back to Moira Timms. Be back now to Moira Timms. Are you there?
+Once again, here I am. My guest is Moira Timms. She has written a book called Beyond Prophecies and Predictions, Everyone's Guide to the Coming Changes, indicating there will be changes. And I've got some updates for you. Art, this is from Rick in Reno. And by the way, everybody, you can stop sending me USGS reports. I've got about a million of them, confirming there have been in the last two days a total of fifteen quakes in the Kuril Islands, and that's I said fifteen, culminating in an 8.0 earthquake, but with earthquakes, earthquake in the chain, but it is a 7.2, not 8.2. So there you have it, a total of sixteen earthquakes. 7.2 would be the largest quake since the 8.0 quake. Also, I would like to read to you a fax that I got from Stan Deyo, and I know a lot of you follow Stan very closely. Artichoke, his little pet name for me. I am hesitant to announce the following. I feel I must, though, in the light of the unofficial reports of magnetic field anomalies in California two days ago. The official report which I sent you says no no anomalies occurred yet. I continue to get pilots' reports, etc., saying it did occur. For four days, I've been watching three tremendous thermal changes grow in size, off the coasts of Nicaragua, the Guatemala-Mexican border, and Baja California, up to San Francisco. I have not posted these on my webpage, as I'm not sure yet what to say. Florida, the Bahamas, Chile, Argentina, North Australia, Southern Coast Australia, Adelaide, North Island New Zealand, Romania, Bulgaria, Turkey, Japan, and Kamchatka Peninsula should all be on alert for action as well. Still trying to assess the changes here. Storms may be confusing the mantle's thermal effects along the east coast of the U.S. So there you are. He said, "I'm not sure of this call, but I think we've got a problem brewing." Regards, Stan Deyo. In a moment, back to Moira Timms. Be back now to Moira Timms. Are you there?
 
 [00:59:12] Moira Timms:  
-Yes, boss.
+Yes, Art.
 
 [00:59:12] Art Bell:  
 Good. Do you feel up to taking some phone calls?
@@ -680,10 +680,10 @@ Well, I take issue with a wrathful God who does some of the things the Bible rep
 Well, then to be honest, be honest, Moira, you then take issue with many Christians, don't you?
 
 [01:09:59] Moira Timms:  
-I do,
+I do, yes.
 
 [01:10:00] Art Bell:  
-Yes. Okay, caller.
+Okay, caller.
 
 [01:10:02] Moira Timms:  
 Lord Jesus, with Christian interpretation, and we could never stop this conversation. It would go on forever.
@@ -836,7 +836,13 @@ Oh yeah. What is the geological record saying? So I feel he's about as responsib
 As responsible as you can get. Yes. When he says something like, "Watch Etna, and watch Vesuvius, and if you see either one of them heating up, that will be the beginning of the the severe cycle of the major earth changes that are coming." Have you heard him say that?
 
 [01:24:38] Moira Timms:  
-I haven't heard him say that. Oh well, he said that. I don't. I don't know everything he said. I see. But I know Edgar Cayce also say that, and I can tell you what that is based on.
+I haven't heard him say that.
+
+[01:24:40] Art Bell:  
+Oh well, he said that.
+
+[01:24:41] Moira Timms:  
+I don't. I don't know everything he said. I see. But I know Edgar Cayce also say that, and I can tell you what that is based on.
 
 [01:24:49] Art Bell:  
 Oh no! I was just wondering if you would ask Gordon Michael or Edgar Cayce, were he alive, why they would give out this information.
