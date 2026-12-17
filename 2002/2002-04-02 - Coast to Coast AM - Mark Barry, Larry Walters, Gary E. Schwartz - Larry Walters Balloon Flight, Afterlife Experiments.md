@@ -543,7 +543,7 @@ Yes.
 I'm going to stop it right there, and I'll let listeners listen to the rest of it. I'm afraid it's getting hard to listen because he's going out of range there with the CB. But if they want to listen to it, they're welcome to go to my website. There's about three or four more minutes there as he's talking with those agencies, but it's getting out of range.
 
 [00:34:59] Art Bell (recording):  
-Yeah, they just couldn't get it through their heads, could they? No, that he didn't take off from any airport, and he's sitting up there in his lounge chair trying to figure out the closest airport he could name that would make them happy.
+Yeah, they just couldn't get it through their heads, could they? No, that he didn't take off from any airport, and he's sitting up there in his lawn chair trying to figure out the closest airport he could name that would make them happy.
 
 [00:35:12] Mark Barry (recording):  
 Right, and they're going okay. What kind of avionics do you have? You know? Do you have this type of frequency? And he's like, No, you don't understand. I've got a CB in my hand. And he goes, Well, what's the color of your balloon? He goes, It's not a balloon, sir. It's multiple balloons. He goes, Are you telling me? And he goes on and on and on. And so it's just hilarious.
@@ -915,7 +915,7 @@ Well, that's an interesting theory, or perhaps better than theory.
 So it's a basic assumption of astrophysics.
 
 [00:56:18] Art Bell:  
-The organization of the matter that flows from us, which really is us, no matter how it's formed, you're saying, continues unabated. Oh, that's so interesting.
+The organization of the matter that flows from us, which really is us, no matter how it's formed, you're saying, continues unabated forever. Oh, that's so interesting.
 
 [00:56:31] Gary E. Schwartz:  
 And so that's the beginning basis, which says that if we just accept the basic tenets of astrophysics, and we combine it with neuroscience,
@@ -1211,7 +1211,7 @@ What I'm saying is though that to me it is impressive that he allowed himself to
 Right.
 
 [01:16:21] Art Bell:  
-And that's true, of course, of most of the media. So that they would even allow themselves ultimately to be tested, I think, is really important and adds a great deal to what they claim they can do. Yes, exactly. Incredibility-wise, in my eyes.
+And that's true, of course, of most of the mediums. So that they would even allow themselves ultimately to be tested, I think, is really important and adds a great deal to what they claim they can do. Yes, exactly. Credibility-wise, in my eyes.
 
 [01:16:38] Gary E. Schwartz:  
 I completely agree with you. In fact, we have a slogan which says, "If mediums are willing to stand up and be counted, scientists should be willing to stand up and count them." And-
@@ -1508,7 +1508,7 @@ Now the numbers are going off the chart.
 And you're telling me the sitter. Oh, what did the sitter do during these responses? Are you telling me that? Are you telling me the sitter in this case, the subject, was on the other side of the screen and silent during all of this particular time that we're now talking about?
 
 [01:36:35] Gary E. Schwartz:  
-Yes, this is all during.
+Yes, this is all during this time.
 
 [01:36:36] Art Bell:  
 Good Lord.
@@ -1622,7 +1622,7 @@ If you make it stringent. In other words, if you make it to the point where they
 Still, when you're dealing with this-
 
 [01:42:57] Gary E. Schwartz:  
-No, a chance would be.
+Do you know what chance would be?
 
 [01:42:58] Art Bell:  
 Yeah, when you're dealing with the things of the names and initials and everything.
@@ -1801,7 +1801,7 @@ Gotcha.
 So they're blind to the sitter.
 
 [01:56:09] Art Bell:  
-All reading the same.
+All reading the same sitter.
 
 [01:56:10] Gary E. Schwartz:  
 They're all reading the same sitter.
