@@ -20,7 +20,7 @@ In the meantime, a federal mediator is working with U.S. West and Union negotiat
 The recall is for all 1995, 96, 97, and some 98 Sentra and 200SX vehicles. Nissan says the recall is designed to prevent windshield wiper failure. The automaker says on the affected Sentras and 200SXs, water may enter a windshield wiper arm linkage ball joint, and could result in gradual wear over a period of time inside that joint.
 
 [00:02:45] Art Bell:  
-Okay, confirming, we are indeed on `broadcast.com`. I'm getting calls. Thank you all. Stand by. Linda Moulton Howe up first from Philadelphia, as usual, and then Dr. Barry Taff, who is probably the world's expert on ghosts. If there can be such a thing, expert on ghosts, he's the one. Coming up on broadcast.
+Okay, confirming, we are indeed on `broadcast.com`. I'm getting calls. Thank you all. Stand by. Linda Moulton Howe up first from Philadelphia, as usual, and then Dr. Barry Taff, who is probably the world's expert on ghosts. If there can be such a thing, an expert on ghosts, he's the one. Coming up on broadcast.
 
 [00:03:06] Heather Scott:  
 Other accidents, homicide and suicide. Heather Scott with news on the USA Radio Network.
@@ -143,7 +143,7 @@ And the orange object winks out, and the next thing I know, it's probably twenty
 Well, from your sky watches the last couple of years, what was the other most astonishing thing you've seen?
 
 [00:22:13] Nona (recording):  
-Same area, okay. You just have to see the area to know it's very remote. It was one of these orange globes that we see. Only it was to me it was not round. These orange globes that we see so near prominent around here. This was more oval shaped, and it wasn't this orange; it was just a light, and it had no nothing. I mean, it there was no things on it, you know, no no lights. I think it was just a glow. But the thing that when it looked like these little twinkling lights just flew out of it was coming out, and they were going in direction, if I remember correctly. Okay, they came out the south door. Okay, we'll call it like the thing had a door on it. Came out of the south door, circled around, and went to the north. All these little lights, and I don't know how many. I didn't count them.
+Same area, okay. You just have to see the area to know it's very remote. It was one of these orange globes that we see. Only it was to me it was not round. These orange globes that we see so near prominent around here. This was more oval shaped, and it wasn't as orangey; it was just a light, and it had no nothing. I mean, it there was no things on it, you know, no no lights. I think it was just a glow. But the thing that when it looked like these little twinkling lights just flew out of it was coming out, and they were going in this direction, if I remember correctly. Okay, they came out the south door. Okay, we'll call it like the thing had a door on it. Came out of the south door, circled around, and went to the north. All these little lights, and I don't know how many. I didn't count them.
 
 [00:23:01] Linda Moulton Howe (recording):  
 But more than half a dozen.
@@ -170,7 +170,7 @@ Implying that there have been some.
 There had been along the Arkansas Valley or Arkansas River here in the valley, somewhere between here and Fowler, and the area. But he wouldn't elaborate on it. He just said, "Well, he said, you know, they just don't want to talk about it." Because I'll just tell you that I have heard it.
 
 [00:24:02] Linda Moulton Howe:  
-And in Trinidad, Colorado, in the 1970s, a little further south west of there, the chief investigator for the district attorney's office and a deputy, both sat in a car and watched an orange light the size of the full moon split into each sphere racing off in opposite directions, then coming back together into one orange glowing sphere that moved down toward the ground and disappeared. At the same time, they were investigating dozens of animal mutilation cases. And if anyone listening has recently seen such orange spheres or knows about new animal mutilations. Please fax me Linda Moulton Howe at area code 215-491-9842. That's area code 215-491-9842, or write to me at post office box 300 in Jamison, J-A-M-I-S-O-N, Pennsylvania, zip code 18929. That's post office box 300, Jamison, PA 18929.
+And in Trinidad, Colorado, in the 1970s, a little further south west of there, the chief investigator for the district attorney's office and a deputy, both sat in a car and watched an orange light the size of the full moon split in two, each sphere racing off in opposite directions, then coming back together into one orange glowing sphere that moved down toward the ground and disappeared. At the same time, they were investigating dozens of animal mutilation cases. And if anyone listening has recently seen such orange spheres or knows about new animal mutilations. Please fax me Linda Moulton Howe at area code 215-491-9842. That's area code 215-491-9842, or write to me at post office box 300 in Jamison, J-A-M-I-S-O-N, Pennsylvania, zip code 18929. That's post office box 300, Jamison, PA 18929.
 
 [00:25:22] Art Bell:  
 All right, Linda. We've only got a few seconds, and I know this is utterly unfair, but I mean these are incredible, incredible developments regarding these sightings and animal mutilations.
@@ -497,10 +497,10 @@ The team had asked Steve to climb to 28,000 feet to once again, for the third ti
 Blount says the flight is now back on track. The Immigration and Naturalization Service is offering a $5,000 reward for information about the person they believe led eight aliens across the border and abandoned without food or water. The aliens were found dead. Heather Scott with News on the USA Radio Network.
 
 [00:59:29] Art Bell:  
-Those of you who are wanting to call, I anticipate oh at the bottom of the hour or a little past that we'll begin taking calls. So good afternoon, everybody on `broadcast.com`. I'm Art Bell.
+Those of you who are wanting to call, I anticipate oh at the bottom of the hour or a little past that we'll begin taking calls. So good afternoon to everybody on `broadcast.com`. I'm Art Bell.
 
 [01:00:19] Ross Mitchell:  
-Talk with Art Bell on Dreamland from the Kingdom of Nye, from east of the Rockies dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. If you're a first time caller to Dreamland, reach Art at area code 702-727-1222. Is Dreamland with Art Bell.
+Talk with Art Bell on Dreamland from the Kingdom of Nye, from east of the Rockies dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. If you're a first time caller to Dreamland, reach Art at area code 702-727-1222. This is Dreamland with Art Bell.
 
 [01:00:48] Art Bell:  
 It is really an amazing thing that you can interview somebody as I have Dr. Taff. This being the fourth time, because he's such a fascinating person, and in the fourth interview find out so much you didn't know about the man. Absolutely remarkable, nothing short of remarkable. Dr. Taff, we'll be right back. Well, all right. Once again, from Los Angeles, California, here is Dr. Barry Taff. Doctor, welcome back.
@@ -860,7 +860,7 @@ The evidence wouldn't, if you took it to trial. For example, the entity case and
 Okay, lights. What about actual temperature reduction recordings? What about audio recordings? What about magnetometer readings and microwave readings? And what do we know? In other words,
 
 [01:41:42] Barry Taff:  
-These types of various types of physical parameters, like you said, the background, like the dielectric constant or thermal imaging or microwave or temperature, they're all inclusive in terms of this type of investigation. However, we don't know enough about what why the ambiance changes under these conditions really understand what it is, the phenomena represents. In other words, is the phenomena alter in the environment, or does the alter environment make the phenomena occur?
+These types of various types of physical parameters, like you said, the background, like the dielectric constant or thermal imaging or microwave or temperature, they're all inclusive in terms of this type of investigation. However, we don't know enough about what why the ambiance changes under these conditions to really understand what it is, the phenomena represents. In other words, is the phenomena altering the environment, or does the altering environment make the phenomena occur?
 
 [01:42:08] Art Bell:  
 Yeah.
@@ -1061,7 +1061,7 @@ All right, and I don't want the audience to take that the wrong way. You're list
 Right. It's the same thing as sort of like people long ago would say if man was meant to fly, he'd have wings. So don't develop aircraft and don't develop spacecraft.
 
 [02:06:00] Art Bell:  
-All right. Well, look. Let me go back. I've got a fax here from Kevin who asks about the pennies. I'm curious too. We didn't really finish that. I mean, you said you were ankle deep in pennies that fell from the ceiling. He asks, what do they look like? Were they new? Were they dated? Did they all have the same date? Were they in circulation? Old, dirty? What?
+All right. Well, look. Let me go back. I've got a fax here from Kevin who asks about the pennies. I'm curious too. We didn't really finish that. I mean, you said you were ankle deep in pennies that fell from the ceiling. He asks, what did they look like? Were they new? Were they dated? Did they all have the same date? Were they in circulation? Old, dirty? What?
 
 [02:06:21] Barry Taff:  
 Pretty much a potpourri. Old, new, dirty, clean. They weren't out of circulation. They were pennies. We never could determine a source, but it didn't end with that. We had fire spontaneously break out in the house. We had a news crew from KTTV, which was is now Fox. They were chased out of the house. The Hollymont case in chapter one of my book. They were chased out of the house by flying objects.
@@ -1502,7 +1502,7 @@ Uh-huh. I'll try that. It should be interesting. All right. If I get anything, w
 All right. Thank you very much, and take care. Boy, oh boy, oh boy! Again, being a cat person, I lost one cat, and I've never had a cat jump on me or knead on me that was a ghost of a cat, and I don't know that I want that. But I've had very strong feelings that my cat, whose name was Yaesu, has been present or around me or near me. Now that could be a manifestation of my own wishful thinking in my mind, because I love that cat so much. I don't know.
 
 [02:46:48] Barry Taff:  
-Well, see, it's very common, Art, for people who lose someone close to them, whether that be a pet or be a loved one, you know, husband, wife, father, mother, sister, brother, to really feel they're around, whether they be or not, simply because it's normal to have those feelings. In fact, it's abnormal not to have those feelings. So the question is, are those feelings just because we're human and we want that bond to be maintained, or is because something is present, and that's you know that's the million dollar question, as we said.
+Well, see, it's very common, Art, for people who lose someone close to them, whether that be a pet or be a loved one, you know, husband, wife, father, mother, sister, brother, to really feel they're around, whether they be or not, simply because it's normal to have those feelings. In fact, it's abnormal not to have those feelings. So the question is, are those feelings just because we're human and we want that bond to be maintained, or is it because something is present, and that's you know that's the million dollar question, as we said.
 
 [02:47:18] Art Bell:  
 Do you have you communicated with or had a dialogue with any atheists?
