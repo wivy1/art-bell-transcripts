@@ -328,7 +328,7 @@ A lot of reports coming out of Mexico, and a lot of those have been logged by UF
 All right. Since we're on that subject, are there any good videos or even fair videos of what we're talking about right now? Something that it would be a flying cryptid. Has anybody caught it on camera or on video?
 
 [00:55:22] Ken Gerhard:  
-You know, in terms of the flying humanoids, there are several videos that can be found on online, and these were made by Mexican UFO researchers, and these are referred to as unidentified flying humanoids (UFHs). Now, the videotape quality is not that great. Essentially, what you are going to see in these videotapes are you are going to see a manlike figure. I mean, you can definitely make out two legs hanging down, two arms hanging down. But these are very different from the Mothman. They don't have any wings or any visible means of propulsion. But these figures, whatever they are, essentially hovering around or flying around high up in the atmosphere, and they have been videotaped in many locations around Mexico, going back to the year 2000, and again in areas where UFOs have been reported as well. So, I do cover these in the book because they do seem to be related in many ways to the Mothman type figure. Although they do not have wings or any visible way to fly, they're just merely up there, very high in the air, flying around.
+You know, in terms of the flying humanoids, there are several videos that can be found on online, and these were made by Mexican UFO researchers, and these are referred to as unidentified flying humanoids (UFHs). Now, the videotape quality is not that great. Essentially, what you are going to see in these videotapes are, you are going to see a manlike figure. I mean, you can definitely make out two legs hanging down, two arms hanging down. But these are very different from the Mothman. They don't have any wings or any visible means of propulsion. But these figures, whatever they are, essentially hovering around or flying around high up in the atmosphere, and they have been videotaped in many locations around Mexico, going back to the year 2000, and again in areas where UFOs have been reported as well. So, I do cover these in the book because they do seem to be related in many ways to the Mothman type figure. Although they do not have wings or any visible way to fly, they're just merely up there, very high in the air, flying around.
 
 [00:56:26] Art Bell:  
 Okay, since you're in San Antone, please comment for me on the chupacabra because when I was on the air, you know, a decade or two ago, the chupacabra thing was actually going on at the time. I saw some pretty awful pictures of what the chupacabra did, and pictures that were represented to be a chupacabra. What do you know about that thing?
@@ -456,7 +456,7 @@ Yeah, that thing is huge.
 Yeah, it's huge.
 
 [01:19:19] Ken Gerhard:  
-You know what this all potentially reminds me of, Art? One thing that I've investigated besides the flying humanoid forms are the quote unquote Thunderbirds. And Thunderbirds are cryptids. They are the name Thunderbird is derived from different Native American traditions of these enormous bird-like creatures. Very different from the flying humanoids because they do appear to be either enormous birds with wingspans that are comparable to small airplanes, or some people have described them as actually looking very prehistoric, like the you know pterosaurs, the pterodactyls.
+You know what this all potentially reminds me of, Art? One thing that I've investigated besides the flying humanoid forms are the quote unquote Thunderbirds. And Thunderbirds are cryptids. They are- the name Thunderbird is derived from different Native American traditions of these enormous bird-like creatures. Very different from the flying humanoids because they do appear to be either enormous birds with wingspans that are comparable to small airplanes, or some people have described them as actually looking very prehistoric, like the you know pterosaurs, the pterodactyls.
 
 [01:19:56] Art Bell:  
 Yep. I wish we had the zoomed in picture of this
@@ -702,7 +702,7 @@ Peru. Okay.
 Yes.
 
 [01:39:38] Art Bell:  
-Interesting. And the question of shapeshifter is also very interesting, Ken.
+Interesting. And the question of shapeshifters, also very interesting, Ken.
 
 [01:39:45] Ken Gerhard:  
 Yeah, shapeshifters very, very scary in terms of you know different interpretations of shapeshifting type creatures. The Aswang, you know, we kind of started off at the beginning of the show, a bit of a shapeshifter. In Alaska, there is a creature known as the Kushtaka, the otter- land otter man, greatly feared. We did an episode on that, and people were very, very terrified. The native people were very terrified of that. And then, of course, the Navajo traditions in the United States of the skinwalkers,
@@ -1011,7 +1011,7 @@ Pretty creepy indeed. And if it had been a Twilight Zone, you know, it would hav
 Well, it's real, and thanks for taking my call, Art. I've been listening to you for almost twenty years now, and I'm glad you're back.
 
 [02:01:52] Art Bell:  
-Okay, thank you very much, and take care. We've only got we have very short time here to the bottom of the hour on Skype. You're on the air. Hello.
+Okay, thank you very much, and take care. We've only got we have very short time here to the bottom of the hour. On Skype, you're on the air. Hello.
 
 [02:02:01] Caller 11:  
 Hello, am I on?
@@ -1125,7 +1125,7 @@ And yeah, we hiked out of there and they let us go. But that was just one. And i
 That's what he believes. Yes,
 
 [02:12:51] Caller 12 (Kelly):  
-I believe telling the truth. I really, I felt like a couple other encounters I had when I came close to Sasquatch. I've never saw him, but one other time I heard him speak to me, and I just got the sense to leave him alone. That they actually, I didn't even, I didn't have a light on me at the time. I just heard him speak, and
+I believe telling the truth. I really, I felt like a couple other encounters I had when I came close to Sasquatch. I never saw him, but one other time I heard him speak to me, and I just got the sense to leave him alone. That they actually, I didn't even, I didn't have a light on me at the time. I just heard him speak, and
 
 [02:13:12] Art Bell:  
 That'd be enough.
