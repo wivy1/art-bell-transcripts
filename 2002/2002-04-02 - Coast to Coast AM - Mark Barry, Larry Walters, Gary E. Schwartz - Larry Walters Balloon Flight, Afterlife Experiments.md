@@ -840,7 +840,7 @@ In what scientific method do we understand that that is in fact what we are obse
 By the way, well, there's a lot of inference in order to do that. You have to make certain assumptions about the nature of light, the frequencies that are observed, and the prevalence. And you know, so there's a lot of storytelling there.
 
 [00:53:31] Art Bell:  
-I see. So put another way, we think it's the stuff of the Big Bang, but we don't know. We cannot prove it.
+I see. So put it another way, we think it's the stuff of the Big Bang, but we don't know. We cannot prove it.
 
 [00:53:40] Gary E. Schwartz:  
 No.
@@ -1646,7 +1646,7 @@ I bet, I bet. So, oh my.
 So you know, once you've done enough of these studies, you know what happens is I ended up surrendering to the data. I finally said, I give up. I give up. Yeah. Something's going on.
 
 [01:43:29] Art Bell:  
-All right, hold it right there. That's a good place to hold it. Actually, I've got to gather my thoughts together. The odds of that, of course, as he said, millions or trillions for individual data under either one of the conditions described. All of this would seem to support, with absolute proof, the existence of consciousness following death. That is no that's no trivial matter to be sure. I'm Art Bell. This is Coast to Coast AM.
+All right, hold it right there. That's a good place to hold it. Actually, I'm going to gather my thoughts together. The odds of that, of course, as he said, millions or trillions for individual data under either one of the conditions described. All of this would seem to support, with absolute proof, the existence of consciousness following death. That is no that's no trivial matter to be sure. I'm Art Bell. This is Coast to Coast AM.
 
 [01:45:28] Ross Mitchell:  
 Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
@@ -1735,7 +1735,7 @@ Yes. It was part of the reason.
 But you ended up with unintended consequences.
 
 [01:51:17] Gary E. Schwartz:  
-Yes, and again, it's just a surprise. Everybody told you great discoveries are accidents observed by prepared minds.
+Yes, and again, it's just a surprise. Remember I told you, great discoveries are accidents observed by prepared minds.
 
 [01:51:22] Art Bell:  
 Yes, yes, indeed.
