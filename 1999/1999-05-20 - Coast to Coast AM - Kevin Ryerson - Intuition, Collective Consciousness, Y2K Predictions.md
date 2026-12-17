@@ -686,10 +686,10 @@ Yes, I am.
 I hail from Sandusky, Ohio, originally.
 
 [01:10:09] Caller 3 (Paul):  
-Okay.
+Okay. Go Buckeyes.
 
 [01:10:10] Kevin Ryerson:  
-Go Buckeyes. Basically, my belief is that we are spiritual beings who are here to experience being physical, rather than that we are physical beings trying to become spiritual.
+Basically, my belief is that we are spiritual beings who are here to experience being physical, rather than that we are physical beings trying to become spiritual.
 
 [01:10:23] Caller 3 (Paul):  
 I agree.
@@ -1061,13 +1061,13 @@ What validity do you give to his works?
 Well, you know, Don Juan's concept of the predatory universe, I think, is going a little overboard in the idea that death is what the universe is all about. He would have to, in my opinion, push past it and see himself reborn in another universe, because the universe dies and recreates itself, as the gentleman was implying before, because it says Brahma wakes and Brahma sleeps, so there's just infinite potential available to each and every one of us. So I do like his models of dreaming. I think that probably Castaneda's most comprehensive book was The Art of Dreaming, and the idea that you know that there are non-organic beings, et cetera, et cetera. I have certainly encountered some of those psychic states in my own adventures per se. But I don't agree with the conclusion that the universe is a predatory universe. I think it's a place of infinite potential.
 
 [01:37:17] Caller 7:  
-Yeah, there's differing views among the different seers or in the party. If you've read all the books, there's a lot of duality, different seers.
+Yeah, there's differing views among the different seers that are in the party. If you've read all the books, there's a lot of duality, different seers.
 
 [01:37:30] Kevin Ryerson:  
 I think his two most comprehensive books are his first work, you know, The Teachings of Don Juan. The Eagle's Gift has a lot of clarity, and The Art of Dreaming.
 
 [01:37:40] Caller 7:  
-Dannion Brinkley spoke of having a panoramic life review several times during his near-death experiences, and several of Castaneda's books, he talks about doing exactly that while we're still alive, and calls it the recapitulation, trying to do a panoramic life review by doing so, regaining our power and our energy, and by doing that, that will help us become seers and see the real world as it really is, and ourselves as we really are.
+Dannion Brinkley spoke of having a panoramic life review several times during his near-death experiences, and several of Castaneda's books, he talks about doing exactly that while we're still alive, and he calls it the recapitulation, trying to do a panoramic life review by doing so, regaining our power and our energy, and by doing that, that will help us become seers and see the real world as it really is, and ourselves as we really are.
 
 [01:38:16] Kevin Ryerson:  
 Right. The whole concept behind Zen Buddhism is that you know one of the powerful points to contemplate are the events of one's life, and as they come into context, it's like there's a self-forgiveness that occurs. So you're no longer dominated by emotions like guilt or gee, could I have done something different, et cetera, et cetera. And just in fundamental psychology, you're reclaiming you know a basic sense of yourself that empowers you to then move on to other more extraordinary creations in life.
@@ -1100,7 +1100,7 @@ Good, good. I think I'm a member of the original Cafe Society, sitting around di
 Are you? Are you kind of a night person?
 
 [01:43:07] Kevin Ryerson:  
-I can be. I like getting up both early in the morning and staying up pretty late at night. Edgar Cayce said that the most psychic hours are between midnight and up into sunrise.
+I can be. I like getting up both early in the morning and staying up pretty late at night. Edgar Cayce said that the most psychic hours are between midnight and up until sunrise.
 
 [01:43:21] Art Bell:  
 Oh, I'm sure of it. I'm sure of it. And all my life, whether I'm working or not, particularly when I'm not, I always drift towards staying awake in the nighttime hours. You know, unless tied to a nine-to-five daytime job, and it's been a lot of years since I've done that. So, I just naturally drift to those hours for some reason. East of the Rockies, you're on the air with Art Bell and Kevin Ryerson. Hi.
@@ -1121,7 +1121,7 @@ You betcha.
 Mr. Ryerson, this is one of the greatest honors of my life getting to speak to you.
 
 [01:44:00] Kevin Ryerson:  
-Oh, thank you.
+Oh, wow, well, thank you.
 
 [01:44:01] Caller 8 (Marsha):  
 I didn't run across Out on a Limb until just over a year ago.
@@ -1877,7 +1877,7 @@ Exactly what it is.
 It's a matter of whether or not the Lords of Karma see their shadow or not. Whether or not we'll have six more weeks of winter. But in that, he then began to ask Situ, you know. He says, "You know, do you feel this is relevant to UFOs?" And the teacher himself, he goes, "I sometimes wonder." He goes, "That's a good question." So the ancient myths and the ancient story keepers, this knowledge, they are very, very keenly aware that it has- that there is a holistic linkage between these times extraterrestrials, and that knowledge indeed is becoming more forthcoming.
 
 [02:29:59] Caller 16 (Karen):  
-All right, and Cayce mentioned too that if America does not wake up and become more like what you're talking about to bring forward a golden age, that as always, as it's been shown in history, civilization will die out and move westward. So if we want to maintain what we have and improve on it, then we just need to wake up, don't we?
+All right, and Cayce mentioned too that if America does not wake up and become more like what you're talking about to bring forward a golden age, so to speak, that as always, as it's been shown in history, civilization will die out and move westward. So if we want to maintain what we have and improve on it, then we just need to wake up, don't we?
 
 [02:30:25] Kevin Ryerson:  
 I think so. My private joke to you would be is that with China supposedly raiding all of our scientific secrets and everything, they appear to want what we have to move westward, being that China's the you know the first thing we sort of get when we get there. But on a slightly more serious note, I would have to say that I'm hoping that 45 million cultural creatives-that is, citizens here in the U.S. who are beginning to wake up-that if we, one of the most materialistic of societies, have the ability of creating the ability to destroy civilization, perhaps it's as Barbara Marx Hubbard said: we have an equal capacity to create an entire new civilization.
