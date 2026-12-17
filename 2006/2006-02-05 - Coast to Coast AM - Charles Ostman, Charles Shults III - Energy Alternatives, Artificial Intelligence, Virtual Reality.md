@@ -5,7 +5,7 @@
 **Topics:** Energy Alternatives, Artificial Intelligence, Virtual Reality  
 
 [00:00:01] Art Bell:  
-He's an active participant with the Millennium Project for Global Future Studies and Research of the American Council for the United Nations University. Charles has twenty-five plus years experience in the field of electronics, materials sciences, computing, artificial intelligence. That'll be the focus tonight. I love that subject, actually, including eight years at Lawrence Berkeley Laboratory at the University of California, Berkeley, and Los Alamos National Lab. So we should know what he's talking about. Nanotechnology coming right up. Charles Ostman, welcome back to the program.
+He's an active participant with the Millennium Project for Global Future Studies and Research of the American Council for the United Nations University. Charles has 25-plus years' experience in the field of electronics, materials sciences, computing, artificial intelligence. That'll be the focus tonight. I love that subject, actually, including eight years at Lawrence Berkeley Laboratory at the University of California, Berkeley, and Los Alamos National Lab. So we should know what he's talking about. Nanotechnology coming right up. Charles Ostman, welcome back to the program.
 
 [00:00:55] Charles Ostman:  
 Thank you so very much. Good to be back in the air. I'm glad that you're on the air.
@@ -38,7 +38,7 @@ Well, not to be Clinton-esque, but define intelligence. I'm not being cute, but 
 No, not at all. Yeah, not at all.
 
 [00:02:06] Charles Ostman:  
-Okay, now let's fast forward to the intersection of nanotechnology and AI. And by the way, Charles, sure, Charles Shults, great, very good guy. I've actually heard him speak a number of times. I hope you ask him about his Mars stuff because that's actually his most interesting thing. But
+Okay, now let's fast forward to the intersection of nanotechnology and AI. And by the way, Charles, sure, Charles Shults, great, very good guy. I've actually heard him speak a number of times. I hope you ask him about his Mars stuff because that's actually his most interesting thing. But -
 
 [00:02:22] Art Bell:  
 Ask him what?
@@ -68,7 +68,7 @@ I'll tell you. I happen to have a handful of friends here in Northern California
 Yes.
 
 [00:03:09] Charles Ostman:  
-And oh heavens, I've talked to these folks a number of times. Jonathan Trent, I've known for quite some time. It's actually
+And oh heavens, I've talked to these folks a number of times. Jonathan Trent, I've known for quite some time. It's actually -
 
 [00:03:15] Art Bell:  
 Okay. And the answer to the question.
@@ -80,7 +80,7 @@ Okay, okay. So here we go. When I was in Southern California at a conference, me
 Yes.
 
 [00:03:33] Charles Ostman:  
-So we're at the table, and I happened to say to the president of JPL, " I said, hey, you know, I've been looking at some photographs of fossils on Mars. I didn't mention Schultz's name. I said I've seen a lot of other evidence, and I've, you know, what do you think about this? How do you think? How close are we to building a say publicly that we've actually found some kind of ancient life on Mars?
+So we're at the table, and I happened to say to the president of JPL, I said, "Hey, you know, I've been looking at some photographs of fossils on Mars." I didn't mention Shults' name. I said, "I've seen a lot of other evidence, and I've, you know, what do you think about this? How do you think? How close are we to building a say publicly that we've actually found some kind of ancient life on Mars?"
 
 [00:03:51] Art Bell:  
 Yes.
@@ -110,10 +110,10 @@ Not dinosaur juice at all, as us folks call it. A lot of folks used to joke abou
 Yes.
 
 [00:05:46] Charles Ostman:  
-The point being, though, that well, a couple of things quickly. If you drill down five thousand feet, seven thousand feet, ten thousand feet, even at the fifteen thousand feet, there have been some drills that deep, and you're still finding oil. I defy any geologist or somebody who specializes in that particular kind of geology to show me the model of how organic material gets that far down, and you still keep finding more of the stuff.
+The point being, though, that well, a couple of things quickly. If you drill down 5,000 feet, 7,000 feet, 10,000 feet, even at the 15,000 feet, there have been some drills that deep, and you're still finding oil. I defy any geologist or somebody who specializes in that particular kind of geology to show me the model of how organic material gets that far down, and you still keep finding more of the stuff.
 
 [00:06:13] Art Bell:  
-Yeah, I don't know, but I do know this: we are going to run out of cheap oil, and I-that's all relative stuff. But we are obviously, if you look at prices, we are running out of cheap oil. It's going to go nowhere but up, and when it gets high enough, it really won't matter whether there's a whole lot of it ten miles down. We're going to be in big economic trouble.
+Yeah, I don't know, but I do know this: we are going to run out of cheap oil, and I - that's all relative stuff. But we are obviously, if you look at prices, we are running out of cheap oil. It's going to go nowhere but up, and when it gets high enough, it really won't matter whether there's a whole lot of it 10 miles down. We're going to be in big economic trouble.
 
 [00:06:36] Charles Ostman:  
 Oh, I thoroughly agree. I am not in any way suggesting that we should ignore the reality of that. Even if the oil is there in some huge number we can't even fathom, if it costs so much to get to it, or it takes such complicated geopolitical enterprises to get to where the oil could be, et cetera. Clearly, we have to have a variety of options to work with, and that's kind of why I find this whole realm so peculiar. Because if you start reading the fine print about who publishes what numbers, about how much oil there is, could be, should be, or was claimed to be at some past point, you find that very little of this has to do with the actual amount of oil found, or even what the geologists think it really is, and it has an awful lot more to do with, especially in a number of nation states, Middle East and so on. Their vision of oil reserves and so forth is much more tied to the projected value or power of their economy, their credit worthiness, and a kind of a global economic interface, and for many other countries, it's the sort of epitome of their sort of political presence in the world marketplace, et cetera.
@@ -182,7 +182,7 @@ It's worth starting the process, and this is the very message that Richard Small
 Well, not unless what you're going to bring on is backwards compatible.
 
 [00:13:52] Charles Ostman:  
-Well, let me try this one. For instance, a car can actually burn hydrogen directly in the engine. You can take any combustion engine, and with a few hundred dollars worth of parts, basically run on hydrogen. In fact, the British were doing this.
+Well, let me try this one. For instance, a car can actually burn hydrogen directly in the engine. You can take any combustion engine, and with a few hundred dollars' worth of parts, basically run on hydrogen. In fact, the British were doing this.
 
 [00:14:06] Art Bell:  
 Well, I guess that's what I'm asking: whether it's automobiles, a big factor, or whatever else is powered, whatever you eventually come up with would have to be backwards compatible if you're going to build any kind of infrastructure around it.
@@ -230,7 +230,7 @@ You try to expand this up to a mountain or a range of mountains. Here's what you
 All right, it sounds like we're talking highly concentrated, not worth talking about technology.
 
 [00:18:18] Charles Ostman:  
-Well, well, the thing is, you'll get oil. You know, you'll get lots of oil. Yeah, I hear that. The stuff you left behind is is very. I mean, this is like a toxic waste dump on a scale that nobody can even imagine. In shale,
+Well, well, the thing is, you'll get oil. You know, you'll get lots of oil. Yeah, I hear that. The stuff you left behind is very - I mean, this is like a toxic waste dump on a scale that nobody can even imagine. In shale,
 
 [00:18:29] Art Bell:  
 Oh, I can imagine. I mean, look what we're putting up at Yucca here.
@@ -263,10 +263,10 @@ Yeah, all right, hold on, Charles, hold on, hold on, hold on. He just absolutely
 That's okay. That's quite all right.
 
 [00:20:38] Art Bell:  
-Steve from Mount Holly Springs, Pennsylvania says, "Sorry, Art, but I think tonight's guest is a moron. That was uncalled for. Certainly, his analogy about oil not possibly originating from dinosaurs and plant matter because of the depths it's being found at is asinine." Mister Know It All clearly doesn't, and he and his childish noises are annoying. Now, this is followed up by Matt in Santa Rosa, who says, "Art, this guy's another guy selling happy, feel-good visions. The fact is, we're blanked, and it's going to be every man, every woman for himself. Solar cells, seeds, silver rounds, shotguns-they're the future, not some guy's experimental biohydrogen scheme. So, you know, they're not accepting this well, it would seem."
+Steve from Mount Holly Springs, Pennsylvania says, "Sorry, Art, but I think tonight's guest is a moron. That was uncalled for. Certainly, his analogy about oil not possibly originating from dinosaurs and plant matter because of the depths it's being found at is asinine." Mister Know It All clearly doesn't, and he and his childish noises are annoying. Now, this is followed up by Matt in Santa Rosa, who says, "Art, this guy's another guy selling happy, feel-good visions. The fact is, we're blanked, and it's going to be every man, every woman for himself. Solar cells, seeds, silver rounds, shotguns-they're the future, not some guy's experimental biohydrogen scheme." So, you know, they're not accepting this well, it would seem.
 
 [00:21:27] Charles Ostman:  
-Oh my heavens! Well, you know that that that latter call-I'm so sorry because there are some people, and I sort of get this. Look, I can relate to this.
+Oh my heavens! Well, you know, that latter call - I'm so sorry because there are some people, and I sort of get this. Look, I can relate to this.
 
 [00:21:36] Art Bell:  
 And stay close to the phone. They're drifting away.
@@ -281,13 +281,13 @@ Well, based on the first half hour you just delivered to me, I'm sorry, I've got
 That's a quasi political and very complicated economic sort of a choice. But let me try to address the first question because I really, when people get that frothing with rage, it's the perfect segue to kind of go into a larger view so that maybe a better, more balanced approach can be taken.
 
 [00:22:31] Art Bell:  
-All right,
+All right.
 
 [00:22:32] Charles Ostman:  
 I wasn't just harping on the idea that there's some debate about whether petroleum comes from biological sources or not. Believe me, there is a debate going on, and let me tell you why that debate is happening as we speak. Not too long ago, we started discovering methane coming from all sorts of places, not just the surface of Mars, but even comets.
 
 [00:22:51] Art Bell:  
-Right,
+Right.
 
 [00:22:52] Charles Ostman:  
 And you're thinking, well, wait a second, hold the fort here. We were taught since our earliest days of high school chemistry that any hydrocarbon, even something as simple as methane, has to come from biological sources. That was just the way it was taught. Well, not so fast. You know, you have to understand. You get to a certain critical mass threshold where it's drummed into people's heads. This is how it is. This is the science. No debate. This is how it's going to be. This is the policy. You know, et cetera. Science is replete with myriad examples where what we thought was the absolute unarguable. You know, this is a chisel and stone for all eternity. Answer.
@@ -323,7 +323,7 @@ Well, good.
 Because even if the abiotic oil theory works, the rate at which it percolates up into the upper crust where we can get to it is much slower.
 
 [00:25:28] Art Bell:  
-Right. So then
+Right. So then -
 
 [00:25:29] Charles Ostman:  
 The rate we're sucking it out of the crust, so it doesn't really matter. You're right. That's where I was going to go. Thank you.
@@ -332,10 +332,10 @@ The rate we're sucking it out of the crust, so it doesn't really matter. You're 
 All right, all right. Then let's move from it doesn't really matter to what we're going to do when we do run out of cheap oil, relatively cheap.
 
 [00:25:40] Charles Ostman:  
-What we have to do, and to address your second caller or computer person's voice, we have to start now. We're not going to have it all at once. We're not going to just flip a giant switch and go, okay, we're all doing hydrogen. We're going to have to look at a composite, a sort of a puzzle or a quilt. It may be ethanol in some cases. It may be hydrogen in some cases. It may be traditional oil in some cases, and it may be other sources. Another area to look at, by the way. The last time you had me on the air, I was talking about batteries, and you kind of when I said nano and batteries, you really went to like tiny batteries in a watch, and I said, " Well, no, that's not where I was going. I'm going to batteries in cars and in trucks.
+What we have to do, and to address your second caller or computer person's voice, we have to start now. We're not going to have it all at once. We're not going to just flip a giant switch and go, okay, we're all doing hydrogen. We're going to have to look at a composite, a sort of a puzzle or a quilt. It may be ethanol in some cases. It may be hydrogen in some cases. It may be traditional oil in some cases, and it may be other sources. Another area to look at, by the way. The last time you had me on the air, I was talking about batteries, and you kind of when I said nano and batteries, you really went to like tiny batteries in a watch, and I said, "Well, no, that's not where I was going. I'm going to batteries in cars and in trucks."
 
 [00:26:19] Art Bell:  
-Right
+Right.
 
 [00:26:20] Charles Ostman:  
 Now, why do I say this? Here's the reason: because if you look at traditional lead acid batteries, which have been around for well over a century, you know they work, but are they really practical to make an electric vehicle really you know function in today's world? No, no, they'll never get there. However, if you were to go to a nanomaterial solution, now all of a sudden you can create a battery that's made of a solid state material. And I won't go into all the chemistry, but trust me, there's a lot of folks actually working this as we speak. Now all of a sudden you can have many times more power in the same physical size and much less weight, by the way.
@@ -446,7 +446,7 @@ Well, that could be a very delicate question, but let me toss an answer to you, 
 Yes.
 
 [00:34:37] Charles Ostman:  
-Antenna design is kind of a black art. I mean, it's a combination of physics and electrical engineering, and you know, some voodoo that has to be converted to mathematics to get the thing to work perfectly. So they had this really difficult problem. They said, " Okay, I'll tell you what. We're going to bring some evolutionary computing guys, and we'll park them over here on one corner. Call them the EC, if you will. And we're going to have our design team, our top notch guys, they're going to do their version. Okay. About a month or so later, the humans had their version, a very beautiful little Christmas tree type thing with perfect little orthogonal branches. Look very nicely like a professional antenna.
+Antenna design is kind of a black art. I mean, it's a combination of physics and electrical engineering, and you know, some voodoo that has to be converted to mathematics to get the thing to work perfectly. So they had this really difficult problem. They said, "Okay, I'll tell you what. We're going to bring some evolutionary computing guys, and we'll park them over here on one corner. Call them the EC, if you will. And we're going to have our design team, our top notch guys, they're going to do their version." Okay. About a month or so later, the humans had their version, a very beautiful little Christmas tree type thing with perfect little orthogonal branches. Look very nicely like a professional antenna.
 
 [00:35:09] Art Bell:  
 Okay. The show is going to be over soon. We only have an hour. Okay.
@@ -512,7 +512,7 @@ Yes, and I mean that not facetiously. I would say, ask for things in very small 
 All right, if you have a website, plug it real quick because we're out of time.
 
 [00:37:54] Charles Ostman:  
-That's okay. `HistorianOfTheFuture.com`. That's my website, and a project that I'm really fond of because I'm on their board. I think it's a great project. It's called `GreenSavvy.net`. Those are the two websites, and then the third would be `FourthVenture.com`.
+That's okay. `historianofthefuture.com`. That's my website, and a project that I'm really fond of because I'm on their board. I think it's a great project. It's called `greensavvy.net`. Those are the two websites, and then the third would be `fourthventure.com`.
 
 [00:38:10] Art Bell:  
 For ten years on weapons systems, of course, and computer-based automated test equipment. He wrote the nuclear EMP test software for the Pershing II missile system. He worked on the Patriot, the Copperhead tank killer, the advanced attack helicopter systems. I told you, heavyweight. Charles has performed research under grant on nuclear fusion. Was knighted. That's so cool, and received a long-term grant for his present research in robotics and artificial intelligence. So we're going to be able to go right back there. He's written many technical publications and magazine articles on space astronomy, the atmosphere, and space resource development. In addition, Charles has also appeared on now very many radio programs certainly, and television as well. Sir Charles, in a moment. Well, Sir Charles, it's so good to have you on the program. Welcome back.
@@ -563,10 +563,10 @@ Wow!
 Out of curiosity, they hooked this biological brain that has a computer interface to a flight simulator for the F-22 jet, and it learned to fly the jet.
 
 [00:42:31] Art Bell:  
-Wow! That's absolutely a wow. Now back up a little bit. You say the neurons arranged themselves. That was at
+Wow! That's absolutely a wow. Now back up a little bit. You say the neurons arranged themselves. That was at?
 
 [00:42:41] Charles Shults III:  
-Yes, they arranged themselves. I'm sorry, that was the University of Florida,
+Yes, they arranged themselves. I'm sorry, that was the University of Florida.
 
 [00:42:44] Art Bell:  
 But arrange them. I don't care where they arrange themselves. Now, how did they do that?
@@ -581,7 +581,7 @@ Oh, isn't that interesting?
 Think about it like this: Anytime you get a cut on your hand, how does the scar know when to stop growing? The wait. The reason is the cells encounter each other, recognize their surfaces, and they stop growth. When the wound is healed, that's the end of the process, and a similar thing happens with neurons.
 
 [00:43:32] Art Bell:  
-So, there is a level of-I guess we'd be wrong to call it intelligence, or would we?
+So, there is a level of - I guess we'd be wrong to call it intelligence, or would we?
 
 [00:43:40] Charles Shults III:  
 Well, it's self-organization. But what emerges in the end is definitely intelligence when you consider how well brains perform in nature.
@@ -599,7 +599,7 @@ Do we understand how these cells communicate with each other?
 We do to a degree. There's a great deal more to be learned, but there is some understanding of how the cells communicate. The proteins on the surfaces of the cells are called pili, and they stick out like little fingers, and they can touch each other and exchange chemical messages. Our immune systems recognize these pili, and that's how they know not to attack our cells.
 
 [00:44:29] Art Bell:  
-Wow! And that's how they know to stop continuing to produce-I don't know-a scar or whatever.
+Wow! And that's how they know to stop continuing to produce - I don't know - a scar or whatever.
 
 [00:44:38] Charles Shults III:  
 That's correct.
@@ -635,13 +635,13 @@ Oh, that's amazing. What does this concoction look like?
 I don't know what it looks like, but I do know that in most cases they use a petri dish, which is a glass laboratory dish, with an array of electrodes in the bottom of it, gold-plated electrodes.
 
 [00:46:32] Art Bell:  
-Right,
+Right.
 
 [00:46:33] Charles Shults III:  
 And the neurons line themselves up and grow over the electrodes, and at those points you can inject or receive electrical signals from the neurons. Now, the difference between neuron circuitry and biological circuitry is actually quite significant in some ways and insignificant in others. Neurons only fire usually around a few pulses per second. Computer circuits run many billions of times per second in many cases.
 
 [00:46:56] Art Bell:  
-Right,
+Right.
 
 [00:46:57] Charles Shults III:  
 Neurons fire at about fifty thousandths of a volt, fifty millivolts when they fire. Computer circuits run generally two, three, four volts, somewhere around there or more. An interesting thing, though, is they're very easy to interface with standard amplifier electronics.
@@ -656,7 +656,7 @@ Oh, it's amazing. Yes, and it all hinges on the process of feedback. When neuron
 That's such a big wow! I mean, if you extend what you just talked about into a larger model, then you, you're honest. I guess, honest to God, you're talking about artificial, real artificial intelligence.
 
 [00:48:21] Charles Shults III:  
-Well, that's correct. Now consider the following: if we build an electronic or digital model of those neurons, we can then create software that does the same task
+Well, that's correct. Now consider the following: if we build an electronic or digital model of those neurons, we can then create software that does the same task -
 
 [00:48:32] Art Bell:  
 Faster.
@@ -728,10 +728,10 @@ Well, yes, and indeed it is. In fact, there's something very interesting that wa
 Well, isn't that the model? I mean, we do that with everything, right?
 
 [00:52:57] Charles Shults III:  
-It seems to be the case. Yes,
+It seems to be the case. Yes.
 
 [00:52:58] Art Bell:  
-I mean, any very powerful technology we seem to use it for, well, the negative first,
+I mean, any very powerful technology we seem to use it for, well, the negative first.
 
 [00:53:06] Charles Shults III:  
 And that often does happen. Yes.
@@ -785,10 +785,10 @@ You're telling me this is real?
 This is real. Yes.
 
 [00:55:58] Art Bell:  
-So, yeah, folks, the story: she bought an RV. Apparently, she thought it would absolutely drive itself. It must have been some sales pitch or God knows what they told her. And as just mentioned, she got up and went to make what was it, coffee,
+So, yeah, folks, the story: she bought an RV. Apparently, she thought it would absolutely drive itself. It must have been some sales pitch or God knows what they told her. And as just mentioned, she got up and went to make - what was it, coffee?
 
 [00:56:15] Charles Shults III:  
-Sandwich,
+Sandwich.
 
 [00:56:15] Art Bell:  
 Or a sandwich? Whatever, and of course, with predictable results. That's a true story. I can't believe it. I so I was sure it was the internet baloney, but that's real. And you're telling, but you're telling me this is going to be possible.
@@ -800,7 +800,7 @@ Oh yes, within a couple of years, we will see vehicles capable of operating them
 Yeah, I was going to say, oh, the lawyers are going to have a field day with this. Were you making coffee when you collided with so and so? Call, yeah, call the number at the bottom of the screen.
 
 [00:56:59] Charles Shults III:  
-Right,
+Right.
 
 [00:57:00] Art Bell:  
 It's your car's fault, and you're saying this really is coming, and we really can expect it.
@@ -881,7 +881,7 @@ No, I didn't.
 Machines use the internet almost as much as human beings, and very shortly, they will be the largest user of the internet. And that was something I just found out the other day; it was rather surprising.
 
 [01:01:54] Art Bell:  
-Let's think about that one. Machines will be numerically. Are we talking? How are we measuring this? The amount of data moved, or the amount
+Let's think about that one. Machines will be numerically - are we talking - How are we measuring this? The amount of data moved, or the amount -
 
 [01:02:04] Charles Shults III:  
 Of connections and the amount of data being moved by machinery as opposed to human beings?
@@ -977,7 +977,7 @@ So it would seem. In America, we develop many things because we're bright people
 Well, we tend to be great idea people, and then due to finance or litigation or whatever reason, somebody else ends up producing the hardware. Now, there's another interesting piece of robotics that just showed up, and I think that you'll be fascinated by this because it falls right into line, and it's a little more positive. They often have camel races in Kuwait, and you know this is near Iraq. The races are often done by very lightweight jockeys, so they can get the best speed out of the animals.
 
 [01:07:22] Art Bell:  
-Right,
+Right.
 
 [01:07:22] Charles Shults III:  
 Because they often have children, and they get injured. Children have been banned from being the jockeys in these camel races, so have developed a robotic camel jockey, and they were successful. We used in a race just recently,
@@ -989,7 +989,7 @@ And that fits in with the rules.
 Yes, well, there was no rule against using a robot. You just have to have a jockey.
 
 [01:07:44] Art Bell:  
-Oh my! So that's you're telling me that's happening now.
+Oh my! So that's - you're telling me that's happening now.
 
 [01:07:50] Charles Shults III:  
 It's already been done.
@@ -1013,7 +1013,7 @@ To what degree did you really feel that? I'm quite fascinated. In other words,
 Well, it was greatly influenced by how well the robot moved when you controlled it. But imagine how it would be when you look at people playing video games and dodging right and left.
 
 [01:09:17] Art Bell:  
-Oh yes,
+Oh yes.
 
 [01:09:18] Charles Shults III:  
 In accordance to what's happening on the screen, and that brings up another point. This you will find fascinating. There is a new interface device for video games. It consists of a pair of electrodes that are mounted behind your ears, and they affect your vestibular or balance system. Now, what it will do is produce the sensation of movement.
@@ -1085,10 +1085,10 @@ Proceed.
 We know that neurons are simply devices that are like computer circuits, and they fire at a known rate with a known voltage. We can record those signals, and we can even play them back into the neurons, so it feels like the original sensation. What happens if we have ten or a thousand or ten thousand channels, and we plug into neurons? We can synthesize the sensations of an entire body.
 
 [01:12:32] Art Bell:  
-Think about when Hollywood gets hold of that that technology.
+Think about when Hollywood gets hold of that technology.
 
 [01:12:38] Charles Shults III:  
-Exactly,
+Exactly.
 
 [01:12:38] Art Bell:  
 They will deliver to you an entirely different world than the one you're in, an entirely different, a virtual new world,
@@ -1118,7 +1118,7 @@ Well, there really isn't anything to stop it at this point, and I'm sure there w
 Do you know? Do you know one of the main reasons why there are laws against drugs, certain drugs?
 
 [01:14:12] Charles Shults III:  
-Well,
+Well -
 
 [01:14:12] Art Bell:  
 It's because ultimately, buddy, because it murders productivity.
@@ -1175,7 +1175,7 @@ That's true.
 And so it would be one of the things that might help precipitate a divorce at this point. But what we're really looking at is a virtual character being so engaging and interesting that the spouse would be very jealous about the time spent chatting or you know spending time with that virtual character, and it could happen very shortly.
 
 [01:17:15] Art Bell:  
-I mean-that's just even-it's hard to imagine what kind of interface to achieve the level of a virtual world that we're talking about here right now.
+I mean - that's just even - it's hard to imagine what kind of interface to achieve the level of a virtual world that we're talking about here right now.
 
 [01:17:28] Charles Shults III:  
 Ah, you know, you get into a very, very interesting subject and one that a lot of people will not touch, but I think it's an interesting and very essential part of the equation.
@@ -1199,7 +1199,7 @@ Oh boy.
 They're used for sex, and they are artificial. They're like silicone bodies, and they're adding animation to these things at this point. That's part of their research.
 
 [01:18:07] Art Bell:  
-Wow,
+Wow.
 
 [01:18:08] Charles Shults III:  
 They're quite popular. They sell these things.
@@ -1217,7 +1217,7 @@ Wow.
 So you can only imagine if you could plug something like that into the internet.
 
 [01:18:31] Art Bell:  
-Yes,
+Yes.
 
 [01:18:32] Charles Shults III:  
 The sort of interface you would achieve.
@@ -1295,7 +1295,7 @@ No, go right ahead. I want to understand how you know anything to do with abduct
 Okay. They were studying people who had reported cases of abduction, and they found that in some cases, people had been exposed to high voltage discharges nearby, such as a lightning strike or power line falling.
 
 [01:25:42] Art Bell:  
-Right,
+Right.
 
 [01:25:43] Charles Shults III:  
 And the sorts of symptoms that they reported were able to be reproduced by powerful electromagnetic pulses. So that it's possible that what had happened is the electromagnetic field, the pulse of that field, had induced something similar to an epileptic episode, and they had hallucinated these things based on this induced neural electrical activity in the brain. From it, they derived technology where they take a solenoid, basically an electrical coil, and they pulse a high voltage capacitor through it, and they can induce a magnetic field deep into the brain that literally induces a current in the neurons. It stimulates them directly. Right. The outgrowth of this was a replacement for electroconvulsive therapy, where they pulse your brain with magnetic fields and do some psychotherapy or electrical therapy.
@@ -1343,7 +1343,7 @@ Well, then we're doomed.
 Well, on that cheery note, you know, there are many things that are driven strictly by finance.
 
 [01:29:23] Art Bell:  
-Of course,
+Of course.
 
 [01:29:24] Charles Shults III:  
 Fortunately, you know, in research, many of it, many of the things are driven by the ability, you know, the desire to learn. People want to understand things, and so that tends to be the leavening factor to some degree. And I know that we had spoken about there is no judgmental committee that sits down and decides what you will or won't devise. And in fact, to have such a thing might be fatal to our development. We need the ability to devise things freely, but we also need to have our ethics in place so we make the right decisions about how it will be used.
@@ -1376,7 +1376,7 @@ The real experience,
 The real thing.
 
 [01:31:39] Charles Shults III:  
-Yeah,
+Yeah.
 
 [01:31:39] Art Bell:  
 Will it be?
@@ -1412,10 +1412,10 @@ What happens if you place cartridges in that have, let's say, semiconductor mate
 Well, so that's sort of a road toward immortality or the beginning of it, anyway.
 
 [01:33:39] Charles Shults III:  
-Well, the beginning of it, and then and that brings us to another very interesting point of the virtual world, and that's mind uploading.
+Well, the beginning of it, and then - and that brings us to another very interesting point of the virtual world, and that's mind uploading.
 
 [01:33:47] Art Bell:  
-Oh, brother! You guys are going to love this one. You're absolutely going to love it. Hold it right there, Sir Charles. Or Kendrick from Bell Canyon, who says, " Haptic Interface Research Lab is at Purdue University. Indeed, a brave new world, but not for me. And I wonder how many will go that way and just say, ' Not for me. I don't want her. That virtual babe. I don't need her. I don't want her. I refuse to participate. I mean, a lot of people don't watch TV. Well, a few. Well, not too many, actually. Anyway, Sir Charles, welcome back. We were about to tackle mind uploading.
+Oh, brother! You guys are going to love this one. You're absolutely going to love it. Hold it right there, Sir Charles. Or Kendrick from Bell Canyon, who says, "Haptic Interface Research Lab is at Purdue University. Indeed, a brave new world, but not for me." And I wonder how many will go that way and just say, "Not for me. I don't want her. That virtual babe. I don't need her. I don't want her. I refuse to participate." I mean, a lot of people don't watch TV. Well, a few. Well, not too many, actually. Anyway, Sir Charles, welcome back. We were about to tackle mind uploading.
 
 [01:34:43] Charles Shults III:  
 Absolutely. Well, one of the things that is really an interesting part of artificial intelligence is what happens if you copy the human mind or upload a mind into a computer. Does it actually have human rights, for instance? Would it perform the same as a human, and what sort of an existence would it have?
@@ -1427,13 +1427,13 @@ And would it have consciousness?
 And that is one of the big questions. One of the big debates between weak and strong AI claims. If a computer had an absolute duplicate of your mind in it,
 
 [01:35:13] Art Bell:  
-Yes,
+Yes.
 
 [01:35:14] Charles Shults III:  
 And it functions exactly the same as your mind does.
 
 [01:35:17] Art Bell:  
-Yes,
+Yes.
 
 [01:35:18] Charles Shults III:  
 Then we'd have to conclude it's doing the same thing, and it should feel and act as you do. It, after all, have all of your memories and experiences in it. Now,
@@ -1445,7 +1445,7 @@ Well, that's going to be the line, isn't it, Sir Charles?
 That's going to be the line right there. And there's an interesting story that I was told, and it illustrates very clearly the dividing line, or how fuzzy the line is, I should say. And it's called the boat analogy. You know, if you loan a man a boat, let's say, and he has your boat, and let's say he replaces a board in the boat, and he's got it oh, a couple of years, and over the time he's replaced away the old parts, the bad parts, until in the end he discovers the whole boat has been replaced.
 
 [01:35:57] Art Bell:  
-Right,
+Right.
 
 [01:35:57] Charles Shults III:  
 And then you call him and say, "Hey, I want my boat back," and he brings it to you. Well, has he actually returned your boat or not?
@@ -1475,7 +1475,7 @@ Yikes!
 And for the experience itself, the person who had himself, let's say, scanned,
 
 [01:37:20] Art Bell:  
-Yes,
+Yes.
 
 [01:37:21] Charles Shults III:  
 Would either get up from the scanner and walk away, or he would discover that he was no longer sitting in the scanner; he was somewhere else. And in that case, he'd know he wasn't the original. He was somewhere in a virtual world, and his experiences would begin from there.
@@ -1517,7 +1517,7 @@ Right,
 And its neurons totaled only a little over 300. And they carefully modeled the entire neural system of this little nematode and got a copy of it in the computer, so that the computer model would act as the nematode does. In other words, from the computer's model standpoint, it was the nematode. Now that's a very humble beginning. It is model the nervous system of a tiny worm-like organism, but you know that it only gets better, higher resolution, and more complexity all the time.
 
 [01:39:36] Art Bell:  
-Let me ask a practical question: Do we have any idea at all how much storage capacity we would have to have to store a human mind.
+Let me ask a practical question: Do we have any idea at all how much storage capacity we would have to have to store a human mind?
 
 [01:39:49] Charles Shults III:  
 Well, estimates say there are only about 600 megabytes of data in the human mind.
@@ -1529,7 +1529,7 @@ What?
 There's only about 600 megabytes of data stored, and that sounds paradoxical. But I can explain why we don't have a huge amount of storage in our heads. We store things in a manner that can often be described as symbolic. When you look at a person's face and then turn away,
 
 [01:40:13] Art Bell:  
-Yes,
+Yes.
 
 [01:40:13] Charles Shults III:  
 You remember how well they look, well enough to sketch their whole face. Typically, no. We generally work on an approximation. We don't store the exact snapshot usually, and if we do, over time it tends to fade away. Only people with very interesting types of memory have the ability to photographically memorize objects or items or situations, and in most cases, people have very lousy memory. They only take a rough approximation and run with it, and over time, it even gets even it gets worse. So the total sum experience of your life is reduced to representations, symbolics.
@@ -1541,7 +1541,7 @@ Man, I'm still stuck on 600 megabytes. That's pretty slim stuff for a human brai
 Well, it seems that way, and consider how many billions you know, hundreds of billions of neurons there are. You and the interconnections are the most important thing, not the number of neurons, but the way they're interconnected.
 
 [01:41:09] Art Bell:  
-Yes,
+Yes.
 
 [01:41:10] Charles Shults III:  
 The connections themselves act as your storage medium. And the interesting thing is, most of the brain is not storage; it's processing hardware. It's the units that perform the processing on your senses to convert it to a form you understand.
@@ -1589,7 +1589,7 @@ Well, I'm wondering if we did upload a human mind, would we end up with just a s
 Okay, you can look at it from both standpoints. If you take just the information and it is simply stored, then you have a snapshot. But if you've also modeled the processing sections of the brain and they are active and capable of operating, and you apply the information you stored, now you have a working mind. So a working mind is much more than simply the memories; it's the processing as well.
 
 [01:43:22] Art Bell:  
-I suppose the snapshot will come first by a long shot,
+I suppose the snapshot will come first by a long shot.
 
 [01:43:27] Charles Shults III:  
 And that's the best, you know, and safest bet because we are studying how the memories are stored and how to get them into a computer and some of the work has been done but nobody's really talking a great deal about it.
@@ -1742,7 +1742,7 @@ Absolutely. Let's shoot for it.
 Okay. I do want to make sure you get to plug your website. Of course, we've got a link, but I mean, go ahead.
 
 [01:53:35] Charles Shults III:  
-Okay. I also wanted to point out there's some other things on the site besides what we've been talking about. `Xenotechresearch.com`. X-E-N-O-T-E-C-H-R-E S-E A-R C-H dot com. My book will be out within a couple of weeks or so, and also I'd like to thank Dave Dunning, one of my lab assistants, for the work he did. Ed Munchal, the engineer who's doing my space research work with me, and Andy Don, my webmaster, for the support on the wonderful website he's designed for me.
+Okay. I also wanted to point out there's some other things on the site besides what we've been talking about. `xenotechresearch.com`. X-E-N-O-T-E-C-H-R-E-S-E-A-R-C-H dot com. My book will be out within a couple of weeks or so, and also I'd like to thank Dave Dunning, one of my lab assistants, for the work he did. Ed Munchal, the engineer who's doing my space research work with me, and Andy Don, my webmaster, for the support on the wonderful website he's designed for me.
 
 [01:54:02] Art Bell:  
 So you've got kind of a team.
@@ -1751,7 +1751,7 @@ So you've got kind of a team.
 Oh, quite a few people do quite a number of contributions in the work. Yes.
 
 [01:54:08] Art Bell:  
-Okay. First time caller line. You're on the air with Sir Charles. Hi.
+Okay. First-time caller line. You're on the air with Sir Charles. Hi.
 
 [01:54:13] Caller 1:  
 Hello.
@@ -1793,10 +1793,10 @@ You're talking about a transporter.
 In a sense, yes, and because it didn't have any functions-neurological functions or memories-experimentation was being done to fuse engrams or neurons to a computer chip, and literally before the disintegration process, in other words, from that life form to the computer chip, and all of the functions were then downloaded into that computer chip with those engrams or whatever they are on the computer.
 
 [01:57:22] Art Bell:  
-Well, I certainly was not aware that we were that we had a transporter for life forms, and what you what you're saying is we do, or somebody's done it, and then.
+Well, I certainly was not aware that we were - that we had a transporter for life forms, and what you're saying is we do, or somebody's done it, and then -
 
 [01:57:31] Caller 2 (Edward):  
-Well, this was this came up in a conversation, and I trust the person that that was talking about it.
+Well, this was - this came up in a conversation, and I trust the person that was talking about it.
 
 [01:57:39] Art Bell:  
 Okay, well that it seems a little out of the realm of possibility, but let's ask Sir Charles: have you
@@ -1817,7 +1817,7 @@ Do you think that it's enough of a real possibility that you would have yourself
 I think that it is believable enough that yes, if given the opportunity, I think that would be a safe bet. Absolutely.
 
 [01:59:00] Art Bell:  
-East of the Rockies, you're on the air with Sir Charles. Hi,
+East of the Rockies, you're on the air with Sir Charles. Hi.
 
 [01:59:03] Caller 3 (Russell):  
 Hi, Art and Sir Charles from Toronto, Ontario, Canada. Russell here. Well, where to begin? I'd like to start though with the work of Mark DeMucha. That's D as in David, E-M-U-C-H-A, who was on George Noory's show a little while back, who revealed on his work involving Tesla, the Tesla conspiracy, that a radiant energy tapping device was retrofitted in a Pierce Arrow car in 1931, ran the car for about three days at speeds of up to 90 miles an hour, and there was no battery. I would very much like to suggest that Sir Charles take a look at that, because I think that's an important area of concern. And the patent was put on the `coasttocoastam.com` site as a request brought in.
@@ -1895,7 +1895,7 @@ Well, that's a very good question. Right now, regarding the internet and all of 
 Yeah.
 
 [02:03:42] Art Bell:  
-Yeah. There you go. All right. Kind of scary. First time caller line, your turn with Sir Charles.
+Yeah. There you go. All right. Kind of scary. First-time caller line, your turn with Sir Charles.
 
 [02:03:48] Caller 6 (Buddy):  
 Hey, this is Buddy from Mississippi.
@@ -1904,10 +1904,10 @@ Hey, this is Buddy from Mississippi.
 Yes, sir.
 
 [02:03:51] Caller 6 (Buddy):  
-First time caller. I'm very interested in what y'all talking about. I'm a light worker. I woke up to a greater consciousness of the universe that says that we're all one mind. That mind that thinks as the union of our minds, being collectively known as the awakening. What you speak of, as far as the technology, all that comes from the source of all being, which is God, and that is happening right now as we speak.
+First-time caller. I'm very interested in what y'all talking about. I'm a light worker. I woke up to a greater consciousness of the universe that says that we're all one mind. That mind that thinks as the union of our minds, being collectively known as the awakening. What you speak of, as far as the technology, all that comes from the source of all being, which is God, and that is happening right now as we speak.
 
 [02:04:22] Art Bell:  
-All right, let's ask Sir Charles about that. Is that's a tough question? Well, as we
+All right, let's ask Sir Charles about that. Is - that's a tough question? Well, as we -
 
 [02:04:28] Charles Shults III:  
 There may be a very good answer for that, because of the way that we're progressing. We expect that pretty soon we may see direct mind-to-machine interface. And you have to ask yourself the question: What happens when a hundred or a thousand or a billion people link their minds together in a network? Is it something that will allow them to think together as one, or is it something that will give everyone an induced epileptic seizure? It's difficult to say. I think that we can only wait and hold our breath and see what happens.
@@ -1994,10 +1994,10 @@ In microgravity, you can mix them successfully, and they'll stay mixed pretty we
 All right, west of the Rockies, your turn with Sir Charles.
 
 [02:08:09] Caller 9 (John):  
-West of the Rockies.
+West of the Rockies?
 
 [02:08:10] Art Bell:  
-Yep,
+Yep.
 
 [02:08:11] Caller 9 (John):  
 That's me, John from Oregon. My question is: When do you think that there will be indisputable evidence that, to the more scientifically naive, that there's no free will?
@@ -2033,7 +2033,7 @@ You are just amazingly optimistic. Most people like yourself, Sir Charles, that 
 Well, I am because I see a number of people and the things that they're doing in the field, and understand that much of what gets done these days is accelerating because they have a better access to information, and there is a great deal of funding for this sort of research because people are concerned about their well-being.
 
 [02:10:30] Art Bell:  
-Indeed,
+Indeed.
 
 [02:10:31] Charles Shults III:  
 And believe it or not, a lot of it comes from insurance agencies because if they can lower their premiums by keeping people healthier, then they're happy.
@@ -2045,7 +2045,7 @@ Well, that's true, but on the other hand, it's going to be very expensive, and t
 Well, mass production drives the cost of everything down.
 
 [02:10:54] Art Bell:  
-Yes, lower prices every day. First time caller line, you're on the air with Sir Charles.
+Yes, lower prices every day. First-time caller line, you're on the air with Sir Charles.
 
 [02:11:00] Caller 11:  
 Hello, hello, Sir Charles. How are you both tonight?
@@ -2066,7 +2066,7 @@ Would it behave organically as a nematode within the computer medium?
 Yes, it did. As far as I know, they were successful in simulating all the neural signals that it fired. In order to make a complete success of it, you'd have to simulate its body in software as well, and then create a synthetic world for it to act in. Now, this is a very interesting part of artificial intelligence research. You don't want to build a robot that could turn on you and smash everything in the lab. And so, what you do instead is you create an artificial environment in a computer.
 
 [02:12:01] Art Bell:  
-Once again, Sir Charles Shults III. Welcome back, and it's kind of fun just to go through a whole bunch of calls, and you seem to have the answers right there. You're doing very well. First time caller line, your turn. Hi.
+Once again, Sir Charles Shults III. Welcome back, and it's kind of fun just to go through a whole bunch of calls, and you seem to have the answers right there. You're doing very well. First-time caller line, your turn. Hi.
 
 [02:12:15] Caller 12:  
 Yes, Sir Charles, I had a question concerning safety protocols with the new VR AI world that we're on the verge of. In a sci-fi book printed by Tad Williams, the main plot line is is that through the virtual interface that our bodies will be exchanged with to be uploaded and to interact with the new VR world. There is a possibility of, how shall I say, neural kidnapping, to where those code lines of our imprinting from ourselves could be kidnapped in VR, to where our bodies would remain comatose. And I was wondering if you had any input on that. Tad Williams' book is called Otherland. It's a very well-brought series, and it'd be readily available to where you might be able to get some information from it. And
@@ -2111,7 +2111,7 @@ Can't believe I actually got in.
 It looks like you have.
 
 [02:14:35] Caller 13:  
-I imagine so. Anyhow, a few years ago there was a movie out, Brainstorm. And earlier in the show, I was just thinking why was somebody mentioning it? And I was wondering how long before we'll get that that kind of total body experience.
+I imagine so. Anyhow, a few years ago there was a movie out, Brainstorm. And earlier in the show, I was just thinking why was somebody mentioning it? And I was wondering how long before we'll get that kind of total body experience.
 
 [02:14:54] Art Bell:  
 We've been talking all around it, sir. Really, we without saying Brainstorm. That's exactly what we're talking about, isn't it, Sir Charles?
@@ -2120,7 +2120,7 @@ We've been talking all around it, sir. Really, we without saying Brainstorm. Tha
 Yes, it is. The only thing they had in the movie that we don't have here and now is that interface that plugs into your head,
 
 [02:15:08] Art Bell:  
-Right,
+Right.
 
 [02:15:08] Charles Shults III:  
 Unobtrusively, without actually being wired into your brain, and allows you to send and receive the sensory impressions and the data. That's the only thing we don't have.
@@ -2147,13 +2147,13 @@ I have a question for Doctor Shults: whether or not we could hook up an electroe
 Now, you know the reason an electroencephalogram works is because it's detecting the sum total of the electrical activity in your brain and it's being picked up at the skin level, for instance. But there is no actual neuron involved. If you have a copy of a mind or an artificial intelligence, it's all a simulation. So there really wouldn't be a place to hook it up. Would the electrical rhythms exist? Perhaps so. It depends on how faithfully the copy is made. It may be that they don't copy neurons at all. Simply the operating rules, in which case an electroencephalogram wouldn't work anyway.
 
 [02:16:30] Art Bell:  
-All right, west of the Rockies, you're on the air with Sir Charles. Hi,
+All right, west of the Rockies, you're on the air with Sir Charles. Hi.
 
 [02:16:34] Caller 15 (Gypsy):  
 Hi, Sir Charles. This is a great honor to be speaking with you. Thank you. This is Gypsy. I'm a truck driver. I drive between Utah and Idaho every night. Got it. And I enjoy your program. Thank you. My question tonight is: How secure, Sir Charles, is my job? If we're coming onto the technology where the vehicles will drive themselves, how long is it before we see 18-wheelers driving themselves? And I'll take my answer off the air, and I thank you very much.
 
 [02:17:04] Art Bell:  
-In other words, she-I heard that she's wondering when she's going to get a pink slip.
+In other words, she - I heard that she's wondering when she's going to get a pink slip.
 
 [02:17:10] Charles Shults III:  
 It is a very good question, and I know many people are concerned about truck drivers who spend many hours on the road and have a very tough time staying awake.
@@ -2165,7 +2165,7 @@ You bet.
 I suspect what we're going to see is a supervisory system in three to five years, and after that, depending on how well they perform and how well they're accepted legally, it may very well be that trucks will automatically drive their routes and just have a human standing by just in case.
 
 [02:17:37] Art Bell:  
-Riding along. That's right, shotgun. Wow. Well, already they track trucks. A lot of trucks have GPS info that's constantly transmitted back to the home office, and so you're saying the next
+Riding along. That's right, shotgun. Wow. Well, already they track trucks. A lot of trucks have GPS info that's constantly transmitted back to the home office, and so you're saying the next -
 
 [02:17:54] Charles Shults III:  
 Basis of the system is there.
@@ -2189,7 +2189,7 @@ All right. What kind of interface hardware exists now, if any?
 Some of the interface hardware is pretty crude. It's measuring voltages and magnetic fields. As far as being able to inject signals back in, right now, direct wiring is the only way to do it. I suspect what will happen is they'll work out some sort of an implant or chip that can be injected into your head that will wire itself into your sensory system, and it may very well be that that isn't practical right now, but we'll begin to see that in the near future. I know there are already chips that can be implanted in the brain and act as a go-between.
 
 [02:18:52] Art Bell:  
-Well, I interviewed a scientist, Sir Charles, who was having something implanted into his arm, and he rather thought that the other neuron path from some place in his arm-I can't recall-to his brain would work. What do you think?
+Well, I interviewed a scientist, Sir Charles, who was having something implanted into his arm, and he rather thought that the other neuron path from some place in his arm - I can't recall - to his brain would work. What do you think?
 
 [02:19:11] Charles Shults III:  
 Well, there's no reason to think that it wouldn't. But you wouldn't want to use a direct electrical connection. You'd probably use a capacitive connection, and then there'd be nothing to prevent you from sending or receiving information to and from neurons. I know we can play back the signals and record them right now.
@@ -2210,7 +2210,7 @@ Vince, calling from Buffalo, New York. You were talking earlier about the robo r
 Actually, you know that's a little more difficult than it appears. The reason is the what happens in the back of the eye isn't simply photo cells like we have in let's say a television chip. The reason is there's wiring, like three layers of neural wiring in your retina that figures out from the primitive signals what the higher, more symbolic symbols are that that go to your brain. So when you're tapping into the optic nerve, you're getting pre-digested information that has a lot going on in it. It's more like corners, vertices, and illumination. That's a little tougher than it sounds. For a present, it'd be much easier to just put a television camera chip in there.
 
 [02:20:33] Art Bell:  
-Mm-hmm. Okay. Good. First time caller line. You're on the air with Sir Charles. Hi.
+Mm-hmm. Okay. Good. First-time caller line. You're on the air with Sir Charles. Hi.
 
 [02:20:38] Caller 18 (Chris):  
 Good evening, Art.
@@ -2273,13 +2273,13 @@ I was just wondering what kind of problems and things like that you could see co
 Yeah, you know, it's sort of like having to call the phone company for service when your phone doesn't work. You're kind of at a Catch-22. I do imagine that there will have to be some sort of a support early on, some sort of system that will allow you to have a fallback. I don't know what that would be right now. The complexity of the system is daunting at this point, and it's going to take years before we really work out all the implications and where it's going to go.
 
 [02:23:10] Art Bell:  
-All right,
+All right.
 
 [02:23:10] Charles Shults III:  
 But certainly there will be a whole technology developed just to handle those exceptions.
 
 [02:23:14] Art Bell:  
-East of the Rockies, and he'll be at the desk. East of the Rockies, you're on the air with Sir Charles. Hi,
+East of the Rockies, and he'll be at the desk. East of the Rockies, you're on the air with Sir Charles. Hi.
 
 [02:23:20] Caller 20:  
 Thank you. It's an honor. I was just wondering if there's been any thought or any type of progress or put into the idea of say someone's physical body being damaged and trying to can the brain live by itself to where it could be put into a man-made machine and then sort of let the brain interact with the machine itself instead of a scan.
@@ -2375,7 +2375,7 @@ Yes, I would.
 I think that'd be a wonderful plan, and I'd still like to cover more on the AI and the virtual world at some point.
 
 [02:27:43] Art Bell:  
-All right, let's do it one more in first time caller line. You're on the air with Sir Charles. Hello,
+All right, let's do it one more in first-time caller line. You're on the air with Sir Charles. Hello.
 
 [02:27:49] Caller 22 (Kevin):  
 Good morning, sir.
@@ -2453,7 +2453,7 @@ In the end, that's correct.
 What gets me about the whole show we've done tonight is how close all of this is right now, Sir Charles.
 
 [02:29:59] Charles Shults III:  
-Oh, almost everything within five years. Yes,
+Oh, almost everything within five years. Yes.
 
 [02:30:03] Art Bell:  
 God, that's incredible. All right, my friend. What can I say? Thank you for being here, and what a ride, buddy.
