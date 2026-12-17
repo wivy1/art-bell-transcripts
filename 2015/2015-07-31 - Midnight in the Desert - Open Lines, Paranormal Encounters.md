@@ -8,7 +8,7 @@ From the high desert in the great American Southwest, I bid you all good evening
 
 And tonight, baby, it's all you, all of you. That's right. Anybody who wants to get in tonight can get in, and I'm about to tell you how. Only two rules to our show: no bad language, don't need it, and only one call per show.
 
-Well, okay. Let us thank everybody, Telos, for the great sound, and oh, it is great too. Let me tell you, Telos and Joe Talbot here in Pahrump. What are the odds of the big guy in Telos being right here in Pahrump? Almost zero, right? But he was here, and here we are. Keith Rowland, my everlasting webmaster, Dr. J, producer, all of you, the BellGab website, people who love Art Bell, the Midnight in the Desert group, a whole bunch of other groups that are springing up. StreamGuys, getting it to you. LV.net, getting it to me. And of course, sales and Peter Eberhardt. He's like the guy who gets the money.
+Well, okay. Let us thank everybody, Telos, for the great sound, and oh, it is great too. Let me tell you, Telos and Joe Talbot here in Pahrump. What are the odds of the big guy in Telos being right here in Pahrump? Almost zero, right? But he was here, and here we are. Keith Rowland, my everlasting webmaster, Dr. J, producer, all of you, the BellGab website, people who love Art Bell, the Midnight in the Desert group, a whole bunch of other groups that are springing up. StreamGuys, getting it to you. lv.net, getting it to me. And of course, sales and Peter Eberhardt. He's like the guy who gets the money.
 
 So that's all out of the way. As I said, open lines. Anything goes tonight. Now I have asked for your best paranormal experience, whatever that would be. I've had, you know, a few in my life, and so that leads me to believe that a lot of you have had them too. So I'm sure you have one that you would like to tell us about, perhaps the scariest or weirdest one, whatever that may be. We're open to it.
 
@@ -18,13 +18,13 @@ And this news, despite all the bombs we have dropped, actually billions of dolla
 
 In Marana, Arizona, the police department there is reporting what they consider to be a ghost in their radio. Now this is no normal thing. This officer is saying, somebody is saying, some woman, "Stop talking to me, stop talking to me," like the screaming woman. No technical explanation from those who know about that stuff. They checked it out. So you know they think it's a possibly a ghost in the radio. There are ghosts in the radio, folks.
 
-And by the way, on the subject of ghosts, I've got one I want you to see. It's a Ghost Hunters catch, and we put it up on ArtBell.com. Now you're going to have to look very carefully. Look near the cannons. That's what I'll tell you. Look near and behind the cannons. And you'll get to see it. It's pretty freaky. I'm pretty big on paranormal, as you know.
+And by the way, on the subject of ghosts, I've got one I want you to see. It's a Ghost Hunters catch, and we put it up on artbell.com. Now you're going to have to look very carefully. Look near the cannons. That's what I'll tell you. Look near and behind the cannons. And you'll get to see it. It's pretty freaky. I'm pretty big on paranormal, as you know.
 
 And there's a couple of items here that I think you might want to know about real history, stuff verified over the years, really paranormal stuff. Science cannot explain at all, but science admits it happened. Events actually that changed history. How about the blessing of the Roman Catholic Church itself, with some encouragement? The miracle of the sun, as it's called, was finally recognized as an actual biblical miracle on 13 October 1930. That's about 20 years after the event itself, and it was a doozy.
 
 At about lunchtime on Sunday, October 13th of 1917, the little town of Fatima, Portugal, thousands gathered beneath storm clouds, which were interrupted by an opaque, spinning disc in the sky, which then blasted a dazzling ray of light down upon the onlookers, many of whom claimed to have seen the apparition of the Blessed Virgin Mary in it. Well, it really happened, folks. It was viewed by somewhere between 30,000 and 100,000 people of varying ages, and has since been confirmed as a miracle by the Roman Catholic Church. Despite some theories about space dust, probably swamp gas, tricks of light, you know, things people say, nobody has explained what all those people saw.
 
-And then there's one more I thought I'd lay on you. To most time travel fantasies that involve changing history, the catalyst for a butterfly effect throughout history is more often than not somebody dying. You kill Hitler, maybe stop Abe Lincoln from dying or something, and of course history changes, right? When somebody dies, you're removing a person's decisions, interactions, all from the world, which is why the poltergeist curse. Remember the movie Poltergeist, right? The girl sort of clawing at the television set. You remember that movie, a lot of you. That's why that movie had such a ineffable effect on history. For most poltergeist curses, simply that people keep making unnecessary sequels, and now a remake of Hooper's classic haunted house movie, or else maybe it's being damned to hear your know-it-all friend endlessly tell you how Spielberg really directed it.
+And then there's one more I thought I'd lay on you. To most time travel fantasies that involve changing history, the catalyst for a butterfly effect throughout history is more often than not somebody dying. You kill Hitler, maybe stop Abe Lincoln from dying or something, and of course history changes, right? When somebody dies, you're removing a person's decisions, interactions, all from the world, which is why the poltergeist curse. Remember the movie Poltergeist, right? The girl sort of clawing at the television set. You remember that movie, a lot of you. That's why that movie had such an ineffable effect on history. For most poltergeist curses, simply that people keep making unnecessary sequels, and now a remake of Hooper's classic haunted house movie, or else maybe it's being damned to hear your know-it-all friend endlessly tell you how Spielberg really directed it.
 
 Spielberg is- he may definitely feel responsible for the untimely deaths of dozens of people. This is a true story involved in that film. He okayed the use of real human skeletons. You know that, not props, in the very first movie, and since then, an unexplained curse has claimed the lives of most of the main cast in violent and tragic circumstances, and even the novelization writer was killed in a car crash. A few things to think about.
 
@@ -36,9 +36,9 @@ Now, beyond that, we have, and of course, we have a public number. Let me give i
 
 Now, number two, Skype. In the digital age, boy, can you sound good on Skype? If you've got a headset mic on a computer and you've actually hooked it up with Skype and set it, it's going to sound like a million dollars. It's going to sound like you're sitting in the studio with me.
 
-But if you don't have a computer, no problem. If you have a smartphone, boy, are you in biz. You know, if it's an iPhone or an Android, got to have that talk some night. It's like Ford and Chevy, right? Everybody argues about what's better. Doesn't matter. They're both actually good.
+But if you don't have a computer, no problem. If you have a smartphone, boy, are you in biz. You know, if it's an iPhone or an Android, got to have that talk some night. It's like Ford and Chevy, right? Everybody argues about what's better. It doesn't matter. They're both actually good.
 
-And what you can do is put Skype on it. Just download Skype. It's a free download. Once you've done that, become familiar with it. It'll work just fine with your phone. All you've got to do is put in what I'm about to tell you. MITD51. If you're in America or Canada, you put in MITD51. And even though I don't connect with you as a friend, doesn't matter. It'll be then in your list of contacts, and you can just punch it and dial me. It's that simple.
+And what you can do is put Skype on it. Just download Skype. It's a free download. Once you've done that, become familiar with it. It'll work just fine with your phone. All you've got to do is put in what I'm about to tell you. MITD51. If you're in America or Canada, you put in MITD51. And even though I don't connect with you as a friend, it doesn't matter. It'll be then in your list of contacts, and you can just punch it and dial me. It's that simple.
 
 And if you're overseas, if you're outside the country, anywhere else in the world, actually, same thing. You've got a smartphone, computer, put in MITD55, MITD55, and then it'll be in your contact list. You can punch it, and it will dial us up. And boy, will you ever sound good. Just don't leave it on the speakerphone. So these are the tips for sounding really spiffy in the digital age.
 
@@ -50,12 +50,12 @@ Take a walk on the wild side of midnight. From the Kingdom of Nye, this is Midni
 [00:13:54] Art Bell:  
 That's right. A couple of other things, just very quickly. Number one, if you haven't done it yet, and you're listening on, I don't know, a phone or a computer, for goodness sakes, put on headphones. We're in stereo. That's right, living stereo. So sounds pretty darn good. You'll be really shocked if you put some earbuds. I'm going to tell you about how to get good earbuds from Bob Crane, and you need to get them because I'm telling you the stereo is knock you dead good.
 
-Oh, and I might go on Periscope later, so if you're not connected to me yet on Twitter, I'm ArtBell51. That's me on Twitter, ArtBell51. Then it will notify you when I turn Periscope on, and you'll be able to look at the back of my head. The only place to really mount this camera, actually my iPhone, only place to really mount it. So you know if you're interested in watching the back of the head of a talk show host, go join Twitter at ArtBell51. But a lot of people asked for it.
+Oh, and I might go on Periscope later, so if you're not connected to me yet on Twitter, I'm ArtBell51. That's me on Twitter, ArtBell51. Then it will notify you when I turn Periscope on, and you'll be able to look at the back of my head. The only place to really mount this camera, actually my iPhone, only place to really mount it. So you know if you're interested in watching the back of the head of a talk show host, go join me on Twitter at ArtBell51. But a lot of people asked for it.
 
 All of that in mind, let us go. I think to our overseas line and say hello, Robert. You're on the air.
 
 [00:15:07] Caller 1 (Robert):  
-Hi there, Art. How you doing?
+Hi there, Art. How are you doing?
 
 [00:15:08] Art Bell:  
 I'm doing fine. Where are you?
@@ -97,13 +97,13 @@ Okay. Hi.
 Okay, so what's up?
 
 [00:15:42] Caller 1 (Robert):  
-I just sent you an email a couple of days ago about Gap, wonder whether you read that.
+I just sent you an email a couple of days ago about Gap, wonder whether you've read that.
 
 [00:15:47] Art Bell:  
 I don't think I have, so tell me.
 
 [00:15:50] Caller 1 (Robert):  
-Okay. Well, basically I was up there in 1967, and I'd hired a Mini Moke. I don't know if you know them; they're tiny little jeep-like cars. And I was out in the desert. We were going to a place called Eagle Gap, and all of a sudden the car conked out. And I thought, oh, feels like the battery's gone, but couldn't find the battery. I've opened up the front, not there.
+Okay. Well, basically I was up there in 1967, and I'd hired a Mini Moke. I don't know if you know them; they're tiny little jeep-like cars. And I was out in the desert. We were going to a place called Eagle Gap, and all of a sudden the car conked out. And I thought, oh, it feels like the battery's gone, but couldn't find the battery. I've opened up the front, not there.
 
 [00:16:13] Art Bell:  
 So you couldn't find the battery.
@@ -115,13 +115,13 @@ Well, no, I'll continue, and you'll find out why.
 Okay.
 
 [00:16:19] Caller 1 (Robert):  
-I've been there looking and looking and looking around, and car pulls up behind me, and a big guy about six foot three, quite wide, gets out. Says, "What's the trouble?" I said, "I can't find the batteries." "Oh, and these things - they're behind the left-hand rear wheel in the frame." Sure enough, it was.
+I've been there looking and looking and looking around, and car pulls up behind me, and a big guy about six foot three, quite wide, gets out. He says, "What's the trouble?" I said, "Oh, I can't find the battery." He says, "Oh, and these things - they're behind the left-hand rear wheel in the frame." Sure enough, it was.
 
 [00:16:37] Art Bell:  
 Really?
 
 [00:16:38] Caller 1 (Robert):  
-Yeah, yeah. So anyway, put the wires on. He said, "Oh, there's a pub just up the road, as there is everywhere in Australia." He said, "Let's go and have a drink." So we did, and we got chatting. And this is 1967; they were hippy days. We got into some pretty esoteric type stuff, you know. And he says to me, "Well, I work at Pine Gap." I'm going, "Wow, you know." But tell me, tell me, tell me. So anyway, he was telling me that he was-I don't know what they call him. He's the sort of guy that hires people.
+Yeah, yeah. So anyway, I put the wires on. He said, "Oh, there's a pub just up the road, as there is everywhere in Australia." He said, "Let's go and have a drink." So we did, and we got chatting. And this is 1967; they were hippy days. We got into some pretty esoteric type stuff, you know. And he says to me, "Well, I work at Pine Gap." I'm going, "Wow, you know." But tell me, tell me, tell me. So anyway, he was telling me that he was-I don't know what they call him. He's the sort of guy that hires people.
 
 [00:17:10] Art Bell:  
 What is Pine Gap?
@@ -133,7 +133,7 @@ Pine Gap is an American base in Central Australia near Alice Springs.
 Yes, okay.
 
 [00:17:19] Caller 1 (Robert):  
-They started building, I think, in the '50s. One of the first things they built there was a Tesla coil, so maybe that some clue. Anyway, he told me that he worked at Pine Gap, but because he was Australian, he could only get down as far as a level eight. He said it was went right down. And he told me that they were messing about with antigravity.
+They started building, I think, in the '50s. One of the first things they built there was a Tesla coil, so maybe that's some clue. Anyway, he told me that he worked at Pine Gap, but because he was Australian, he could only get down as far as a level eight. He said it was went right down. And he told me that they were messing about with antigravity.
 
 [00:17:41] Art Bell:  
 This is level eight below ground.
@@ -207,7 +207,7 @@ Gotcha. All right, I really appreciate that story. Thank you. What do you think,
 Actually, well, okay, let us go to regular old Skype here in the North American sector. Somebody named Disconnected Seventy Six. I hope that doesn't mean mentally.
 
 [00:21:16] Caller 2 (Disconnected Seventy Six):  
-No, not at all. That's me. Howdy. How you doing, Art?
+No, not at all. That's me. Howdy. How are you doing, Art?
 
 [00:21:21] Art Bell:  
 Very well. Oh, it's great to be back.
@@ -327,7 +327,7 @@ Good. You know this story happened to me in December of 1997, and I have to tell
 Well, here you are.
 
 [00:25:43] Caller 3:  
-Well, like I said, this happened about sometime in December of 1997. I was back on Christmas break from college, and my girl, at my girlfriend's house, she lived about I don't know ten miles from me in a very wooded rural area, and I would go hang out with her until pretty late in the evening, and then I would go home. But because it's an Iowa winter, it was so cold that I would go out and start my car about 15 minutes before I would leave.
+Well, like I said, this happened about sometime in December of 1997. I was back on Christmas break from college, and my girl, at my girlfriend's house, she lived about I don't know 10 miles from me in a very wooded rural area, and I would go hang out with her until pretty late in the evening, and then I would go home. But because it's an Iowa winter, it was so cold that I would go out and start my car about 15 minutes before I would leave.
 
 [00:26:19] Art Bell:  
 I did that in Alaska. I understand.
@@ -366,7 +366,7 @@ Listen to me. Hold on.
 Sure.
 
 [00:27:26] Art Bell:  
-We got the barefoot lady, and we're going to take a break. Come right back to you. Find out what happened next. From the high desert, Great American Southwest, Midnight in the Desert.
+We've got the barefoot lady, and we're going to take a break. Come right back to you. Find out what happened next. From the high desert, Great American Southwest, Midnight in the Desert.
 
 [00:28:08] Leo Ashcraft:  
 For Dark Matter News, I'm Leo Ashcraft. A jail inmate in Arizona is hospitalized after authorities say he pulled one of his eyeballs out of his socket. Officials say detention officers making routine checks Thursday night saw blood on the window of Corkhill's cell door and found that he had pulled his right eyeball out of his socket with his fingers. Doctors were unable to save the man's eye.
@@ -448,13 +448,13 @@ Well, let's just say that if this woman was trying to warn me from my girlfriend
 Oh, gee.
 
 [00:35:22] Caller 3:  
-But she refused to call anybody, and I started questioning my own sanity. There, that I must have been seeing things. So I went home, and like I said, it's about a ten minute drive on a very dark gravel road.
+But she refused to call anybody, and I started questioning my own sanity. There, that I must have been seeing things. So I went home, and like I said, it's about a 10-minute drive on a very dark gravel road.
 
 [00:35:36] Art Bell:  
 Right.
 
 [00:35:36] Caller 3:  
-And I used to listen to you because it was early in the morning, and so I'd stay freaked out on that road all the time. Your show always freaks me out.
+And I used to listen to you because it was early in the morning, and so I'd stay freaked out on that road all the time because your show always freaks me out.
 
 [00:35:44] Art Bell:  
 My show freaks me out half the time.
@@ -510,7 +510,7 @@ Yeah, I was so scared. And I so time is a little confusing to me now. But then a
 Right.
 
 [00:37:38] Caller 3:  
-And so that's where I was going from my house to my girlfriend's house. So I pull into my mom and dad's house and I get out and I start heading for the front door. And my mom and dad lived in town, their very small town. And the woman walked from around my mom and dad's house towards the front door right for me. She was maybe ten feet from me. Same thing, stumbling, looking mostly at the ground, wringing her hands.
+And so that's where I was going from my house to my girlfriend's house. So I pull into my mom and dad's house and I get out and I start heading for the front door. And my mom and dad lived in town, but a very small town. And the woman walked from around my mom and dad's house towards the front door right for me. She was maybe 10 feet from me. Same thing, stumbling, looking mostly at the ground, wringing her hands.
 
 [00:38:08] Art Bell:  
 Okay.
@@ -525,7 +525,7 @@ And that's the end of the story.
 It's not.
 
 [00:38:15] Art Bell:  
-Okay, well we have to get there because we do have some time limit.
+Okay, well we have to get there because we do have some time limits.
 
 [00:38:19] Caller 3:  
 I definitely definitely will get there.
@@ -684,7 +684,7 @@ I don't necessarily know, and I'm not going to get theological or being in theol
 Right.
 
 [00:44:10] Caller 6 (Jack):  
-2009, they had. And there's a method to my madness here. So follow me. I'm going to be try. I'm trying to be fast because I know you're looking at the clock like I am. The situation is is that your name has come up many times in a prophetic sense with regards to Mr. Bell. The fact that a conference was held in 2009 at the Vatican with both atheist and religious representatives of the various different scientific disciplines regarding the possibility of what possibly could be an influence or a change on Earth from something that may come from shall we say possibly out there maybe. So that conference was held, and your conversation with him was of prophetic, we say, relevance to that.
+2009, they had. And there's a method to my madness here. So follow me. I'm going to be try. I'm trying to be fast because I know you're looking at the clock like I am. The situation is is that your name has come up many times in a prophetic sense with regards to Mr. Bell. The fact that a conference was held in 2009 at the Vatican with both atheists and religious representatives of the various different scientific disciplines regarding the possibility of what possibly could be an influence or a change on Earth from something that may come from shall we say possibly out there maybe. So that conference was held, and your conversation with him was of prophetic, shall we say, relevance to that.
 
 [00:45:02] Art Bell:  
 Well, did you hear Leo Ashcraft's newscast a little while ago?
@@ -708,7 +708,7 @@ Ah, I vaguely heard some of that as I was trying to see if I could catch, catch 
 Yes. Well, doomsday. Yeah, doomsday and asteroids would be something that the Vatican would be definitely on the lookout for.
 
 [00:45:28] Caller 6 (Jack):  
-Well, I wanted you to know that your name has been mentioned many times in relate in relationship to that particular. I'm trying to find the words because I'm looking at the clock myself, as you probably are. That your point and that particular question that you asked her was extremely relevant to the fact that that conference was held in 2009.
+Well, I wanted you to know that your name has been mentioned many times in relate in relationship to that particular. I'm trying to find the words because I'm looking at the clock myself, as you probably are. That your point and that particular question that you asked, sir, was extremely relevant to the fact that that conference was held in 2009.
 
 [00:45:52] Art Bell:  
 Well, there's one thing, there's one thing, sir. I don't want to be part of, and that's prophecy.
@@ -836,7 +836,7 @@ Oh well, it started on the text frequencies. He also has a Digimend program that
 Wow! So you're here to testify, Linda, that it really works.
 
 [00:51:54] Caller 8 (Linda):  
-Oh, it really works. It beyond works.
+Oh, it really works. It's beyond works.
 
 [00:51:58] Caller 7:  
 There's about 1,800.
@@ -956,10 +956,10 @@ Mmm. Wrong line, Scott.
 Huh?
 
 [00:58:21] Art Bell:  
-Wrong line. Oh, you-
+Wrong line.
 
 [00:58:23] Caller 10 (Scott):  
-Know, people waiting.
+Oh, you know, people waiting.
 
 [00:58:24] Art Bell:  
 Well, I do, but you know, you see, you're supposed to call MITD51 if you're in North America, and you definitely are.
@@ -1085,7 +1085,7 @@ So that's the only reason I called.
 Oh, that's plenty. That's plenty of reason to call, my friend.
 
 [01:02:48] Caller 11 (James):  
-I listen to you, since my son's now 17, on 610 AM in Columbus, Ohio, is where I listen to you from back in the day.
+I listen to you, since my son's now 17, on 610 AM in Columbus, Ohio, is where I listened to you from back in the day.
 
 [01:03:00] Art Bell:  
 Okay, well, thank you very, very much for the call. And yes.
@@ -1193,13 +1193,13 @@ Oh yes, exactly. And it just stood there. It was looking at me. I was looking at
 Yeah, I bet.
 
 [01:07:25] Caller 12 (Tony):  
-And it was had to be about forty five seconds. And for the longest time, I kept thinking that, Matt, why why was he standing there so long? And I thought, well, I maybe he's the one I know.
+And it was had to be about 45 seconds. And for the longest time, I kept thinking that, Matt, why why was he standing there so long? And I thought, well, I maybe he's the one I know.
 
 [01:07:45] Art Bell:  
 What do you mean the one? What do you mean the one you know?
 
 [01:07:48] Caller 12 (Tony):  
-I have had abduction or-
+I have had abduction or experiences.
 
 [01:07:51] Art Bell:  
 Ah okay all right.
@@ -1223,10 +1223,10 @@ I didn't see any bounce, as if it was running.
 Wow.
 
 [01:08:47] Caller 12 (Tony):  
-But it was moving extremely fast. I've never seen anything move this fast. And in the distance, after it went behind the house, I thought I saw jump the fence, and it had to be about thirty feet. If what I saw was that, and I'm pretty sure that's what it was. So I turned around, I went into the house, and everybody was watching TV. There was about ten or twelve people there. And
+But it was moving extremely fast. I've never seen anything move this fast. And in the distance, after it went behind the house, I thought I saw jump the fence, and it had to be about 30 feet. If what I saw was that, and I'm pretty sure that's what it was. So I turned around, I went into the house, and everybody was watching TV. There was about 10 or 12 people there. And
 
 [01:09:20] Art Bell:  
-Yeah, what do you do? Interrupt ten or twelve people watching TV? Guess what I just saw.
+Yeah, what do you do? Interrupt 10 or 12 people watching TV? Guess what I just saw.
 
 [01:09:25] Caller 12 (Tony):  
 I stood in front of the coffee table, and my brother and his wife were sitting on the couch beyond that.
@@ -1505,7 +1505,7 @@ I can't remember like a year ago maybe.
 Gotcha.
 
 [01:19:01] Caller 13 (Steve):  
-And yeah, and it was a like it was green. It was big and it was green and it was like a welding torch, a light, real bright. And nobody else seen it because I've even asked one of my neighbors, which lives two houses up from me, who I know, and he didn't see it. But I told him about it too. But anyway, I just want to tell you, I didn't want to really. Well, you do know where I am, so the man in black may be coming, right?
+And yeah, and it was a like it was green. It was big and it was green and it was like a welding torch, a light, real bright. And nobody else seen it because I've even asked one of my neighbors, which lives two houses up from me, who I know, and he didn't see it. But I told him about it too. But anyway, I just want to tell you, I didn't want to really. Well, you do know where I am, so the men in black may be coming, right?
 
 [01:19:26] Art Bell:  
 That's right. All right, thank you very much.
@@ -1521,7 +1521,7 @@ For Dark Matter News, I'm Leo Ashcraft. A Texas man was wounded after he fired a
 
 The professional wrestling legend known as Rowdy Roddy Piper has died at his Hollywood, California home. He was 61. Piper was inducted into the WWE Hall of Fame in 2005. He was also named one of WWE's top 50 villains.
 
-A new video shoot at the site of the Battle of Gettysburg in Pennsylvania has gone viral for telling the story of the haunted site. Over 150 years ago, the battle took place in the middle of the Civil War, lasting for days and taking the lives of many Americans. Ultimately, the battle is known for tilting the war in the favor of the North and shaping the fate of America. Even to this day, the town is said to be haunted by the soldiers who brutally lost their lives in the battle. Take a look at the video yourself at ArtBell.com.
+A new video shoot at the site of the Battle of Gettysburg in Pennsylvania has gone viral for telling the story of the haunted site. Over 150 years ago, the battle took place in the middle of the Civil War, lasting for days and taking the lives of many Americans. Ultimately, the battle is known for tilting the war in the favor of the North and shaping the fate of America. Even to this day, the town is said to be haunted by the soldiers who brutally lost their lives in the battle. Take a look at the video yourself at artbell.com.
 
 A massive fireball soared through the sky over Argentina, triggering a wave of social media posts. The mesmerizing show, which lasted just a few seconds, colored the sky green. The bright object could be clearly seen from Argentina's capital of Buenos Aires. Other reports of the dazzling display came in from Brazil's southern state of Rio Grande do Sul, as well as neighboring Uruguay. Most of the observers said the spectacle lasted for some 10 seconds, as the massive fireball burnt up in the atmosphere. Witnesses reported that no sound was heard.
 
@@ -1742,7 +1742,7 @@ No idea. I have no idea, but I do not remember anything from my childhood at all
 How about the rest of the people in the room?
 
 [01:33:37] Caller 15:  
-I've lost contact with all of them, and I've never really you know it didn't dawn on me until I came. That was in Korea. I came back to United States, you know, and I'm with my wife. My wife's like, "Well, you know, this happened in your childhood." I said, "No, it didn't."
+I've lost contact with all of them, and I've never really you know it didn't dawn on me until I came. That was in Korea. I came back to the United States, you know, and I'm with my wife. My wife's like, "Well, you know, this happened in your childhood." I said, "No, it didn't."
 
 [01:33:50] Art Bell:  
 Actually, you know, that's a hell of a story. That really is a hell of a story. I would want to, I think, reach out if I could find some of the other people in the room and see if that happened to them. That's a serious matter. Your entire earlier life gone.
@@ -1778,7 +1778,7 @@ I guess somebody stole my thunder about the Ouija board, huh?
 Well, no, because I'm not going to answer it.
 
 [01:35:17] Caller 16:  
-Well, no, but so I got to come up with another question.
+Well, no, but so I've got to come up with another question.
 
 [01:35:20] Art Bell:  
 So you mean you were going to say the same thing about it being sent and?
@@ -1884,7 +1884,7 @@ Okay. Yeah. Hey. Hey. One more thing.
 Yes.
 
 [01:40:26] Caller 17 (John):  
-So once again, I worked in command and control, and a buddy mine who was also a radio guy, or background in radio, we used to try to turn our HF station into UVB-76. Are you familiar with that one?
+So once again, I worked in command and control, and a buddy of mine who was also a radio guy, or background in radio, we used to try to turn our HF station into UVB-76. Are you familiar with that one?
 
 [01:40:43] Art Bell:  
 I've heard of it.
@@ -1913,83 +1913,83 @@ See, here's the thing: is Edward Snowden can't come back to this country ever ag
 [01:41:40] Art Bell:  
 Thank you for calling, and next time, spill your guts. Let's see. North Carolina. I think you're on the air. Hello.
 
-[01:41:49] Caller 18:  
-Hello, Art. Yes. How are you doing tonight, sir?
+[01:41:49] Caller 18 (James):  
+Hello, Art. Hi, this is James. How are you doing tonight, sir?
 
 [01:41:53] Art Bell:  
 Very well, thank you.
 
-[01:41:55] Caller 18:  
+[01:41:55] Caller 18 (James):  
 Oh, Art, I've been waiting to talk to you for quite some time.
 
 [01:42:01] Art Bell:  
 Oh. Oh, you are there.
 
-[01:42:04] Caller 18:  
+[01:42:04] Caller 18 (James):  
 Yes, sir.
 
 [01:42:04] Art Bell:  
 You cut out for a moment.
 
-[01:42:06] Caller 18:  
+[01:42:06] Caller 18 (James):  
 Oh, I'm sorry. I apologize.
 
 [01:42:07] Art Bell:  
 That's quite all right. Go ahead.
 
-[01:42:10] Caller 18:  
+[01:42:10] Caller 18 (James):  
 Like I said, I've had this story sitting on me for about 15 years.
 
 [01:42:16] Art Bell:  
 All right, get it out because we don't have a lot of time to the top of the hour. So let her rip.
 
-[01:42:20] Caller 18:  
+[01:42:20] Caller 18 (James):  
 All right. It started in a dream. I kept seeing this young girl with long dark hair and extremely dark eyes telling me that I was coming down this specific road, and I took this road to a dance I used to travel to when I was younger. Well, there's this church here that's on this road, it's been broken down. There's been rumors about it being used as a place where cults meet. Yeah, it was. It had quite a reputation. Anyway, story goes. My car ended up breaking down in front of that church. Bad things happened in front of that church.
 
 [01:43:11] Art Bell:  
 All right, you've got your radio on in the background, or your whatever. Gotta have that off.
 
-[01:43:16] Caller 18:  
+[01:43:16] Caller 18 (James):  
 I apologize. Anyway, me and my friend were coming home one night from this dance place that we used to frequent, and we were getting ready to pass by this church. Now we used to take the side road right before we get to the church, and yeah, this is going to sound really weird, but it was about two o'clock in the morning, and there's this extremely large African American man on a unicycle going down the road.
 
-After that, we got to the church, and my friend who's sitting next to me asked me if what we were seeing at the church was really there. And what happened to be there was a young girl standing on the front porch of the steps at about two o'clock in the morning. And there's no houses around this place. The place is completely empty.
+After that, we got to the church, and my friend who was sitting next to me asked me if what we were seeing at the church was really there. And what happened to be there was a young girl standing on the front porch of the steps at about two o'clock in the morning. And there's no houses around this place. The place is completely empty.
 
 [01:44:15] Art Bell:  
 Okay.
 
-[01:44:17] Caller 18:  
+[01:44:17] Caller 18 (James):  
 I mean this. There's a. That's the girl from my nightmare.
 
 [01:44:23] Art Bell:  
 Your dream. Now you're calling it a nightmare.
 
-[01:44:26] Caller 18:  
+[01:44:26] Caller 18 (James):  
 Oh, it was a nightmare, and I'm rushed because I know there's a time frame and all that.
 
 [01:44:34] Art Bell:  
 There is a time frame. Hold on, I'll come back if there's really an end to this story. This is Midnight.
 
-[01:45:08] Caller 18:  
+[01:45:08] Caller 18 (James):  
 I was just rambling on there, and you kind of caught me off guard. Okay. Okay.
 
 [01:45:13] Art Bell:  
 But now here you are, so you've got to finish up your story.
 
-[01:45:17] Caller 18:  
-Okay. Well, this girl, she seemed to try to warn me to stay off this road, to stay away from the church. And now that we're actually seeing this little girl that was from my nightmares standing on the porch of this abandoned church, slaying around at two or three o'clock in the morning when there are no houses in the area. There's no houses on this road. It's just a little side road that this church happens to reside on now. What is a five or six year old girl who just- It's just unnatural.
+[01:45:17] Caller 18 (James):  
+Okay. Well, this girl, she seemed to try to warn me to stay off this road, to stay away from the church. And now that we're actually seeing this little girl that was from my nightmares standing on the porch of this abandoned church, flailing around at two or three o'clock in the morning when there are no houses in the area. There's no houses on this road. It's just a little side road that this church happens to reside on now. What is a five or six year old girl who just- It's just unnatural.
 
 And as we're going down the road, my friend asked me if I'm seeing the same thing that he's seeing. I said I don't know. I'm too terrified to look over in that direction. So I, as we're going down the road, a huge owl swoops down at our car, almost smashing our windshield. Needless to say, we never went down that road ever again. But my friends who did happen to travel down that road said that it's always an eerie feeling whenever they stopped at the church, you know the church would just happen to be a stopping point to get a spooky feeling.
 
 [01:46:36] Art Bell:  
 Yeah, I'm more concerned about the girl. Anything more on her?
 
-[01:46:41] Caller 18:  
+[01:46:41] Caller 18 (James):  
 Well, actually, yeah. My friend, his real name wasn't Fred; his name was Zach, but we called him Fred. I'm not exactly sure why, but-
 
 [01:46:48] Art Bell:  
 I don't even care why. The end of the story is-
 
-[01:46:52] Caller 18:  
+[01:46:52] Caller 18 (James):  
 The end of the story is my friend Fred went to the cemetery one night and accidentally knocked over a tombstone. He said that the girl, a girl apparition, followed him around school until we went back and righted the tombstone.
 
 [01:47:08] Art Bell:  
@@ -2056,7 +2056,7 @@ Mhm.
 Even while you're in the dream, I hear you. Yes. Yeah.
 
 [01:49:46] Caller 19:  
-Well, I was in the dream. So, but then I realize he's walking towards the payphone, which is facing me, and he's got his back to me, and I suddenly realize, "Wait a minute! If I pay attention right now, real close, I can probably tell."
+Well, I was in the dream. So, but then I realized he's walking towards the payphone, which is facing me, and he's got his back to me, and I suddenly realize, "Wait a minute! If I pay attention right now, real close, I can probably tell."
 
 [01:50:00] Art Bell:  
 Oh, you're kidding! Kidding! You're going to get his number.
@@ -2080,7 +2080,7 @@ So I watched him, and I could see just I couldn't see the numbers, but I could s
 Oh sure.
 
 [01:50:22] Caller 19:  
-And I knew I figured out which numbers he pushed, and I kind of forced myself to wake up, and I'm repeating the number over and over and over, force myself somehow to wake up. I turn on the light. I told my friend, "Oh my God, get me a pen. I got to write this number down." And I wrote it down, but it was like two o'clock in the morning.
+And I knew I figured out which numbers he pushed, and I kind of forced myself to wake up, and I'm repeating the number over and over and over, force myself somehow to wake up. I turn on the light. I told my friend, "Oh my God, get me a pen. I've got to write this number down." And I wrote it down, but it was like two o'clock in the morning.
 
 [01:50:41] Art Bell:  
 Huh.
@@ -2116,7 +2116,7 @@ Okay, quick story for you. I want to tell you the story of the most scary event 
 Okay.
 
 [01:52:26] Caller 20 (James):  
-It was probably about two o'clock in the morning. All the lights were off in the house, and I came out to get a glass of water. And in the hallway, I saw something, a figure, a silhouette, probably about four and a half feet tall. And oh dear God, I was completely freaking out from this silhouette. Looked like it had mass to it. I couldn't make out a head or anything, but I just had to fight the urge to reach out and touch it. And after about thirty seconds, I just finally had to reach out. Looked at what I thought was an arm. I touched it. It felt dark and scaly. It felt like a snakeskin.
+It was probably about two o'clock in the morning. All the lights were off in the house, and I came out to get a glass of water. And in the hallway, I saw something, a figure, a silhouette, probably about four and a half feet tall. And oh dear God, I was completely freaking out from this silhouette. Looked like it had mass to it. I couldn't make out a head or anything, but I just had to fight the urge to reach out and touch it. And after about 30 seconds, I just finally had to reach out. Looked at what I thought was an arm. I touched it. It felt dark and scaly. It felt like a snakeskin.
 
 [01:53:00] Art Bell:  
 Oh, brother!
@@ -2212,13 +2212,13 @@ Beautiful venue. It was approaching. It was twilight, but getting darker. And-
 Try it again.
 
 [01:56:53] Caller 21 (Joy):  
-Walking. Hello.
+And I was walking. Hello?
 
 [01:56:55] Art Bell:  
 Somebody said something about trying it again. I have no idea what that was. Anyway, continue.
 
 [01:57:00] Caller 21 (Joy):  
-Okay, I was walking outside after dinner, just walking along the poolside, and was looking out over the bay, and all of a sudden I saw this huge green light coming up from out of the bay.
+Okay, I was walking outside after dinner, just walking along the poolside, and I was looking out over the bay, and all of a sudden I saw this huge green light coming up from out of the bay.
 
 [01:57:14] Art Bell:  
 Out of the bay, out of the water.
@@ -2230,7 +2230,7 @@ Out of the water, and it was this really large, green yellowish light, and I was
 Oh yes, was this like a metallic object? How big was it?
 
 [01:57:42] Caller 21 (Joy):  
-All I could see was light at that point.
+All I could see was the light at that point.
 
 [01:57:44] Art Bell:  
 Okay.
@@ -2272,7 +2272,7 @@ Right, but this was opposite smokestacks. No, those really tall stacks.
 Yes.
 
 [01:58:59] Caller 21 (Joy):  
-And it stood. It stayed there for about thirty minutes. That's all. Yeah. And we were watching it. At this point, my husband and the people we were having dinner with, we were all looking at it, and we not only were looking at it just off the deck, we were looking at it through one of those spyglass telescopes.
+And it stood. It stayed there for about 30 minutes. That's all. Yeah. And we were watching it. At this point, my husband and the people we were having dinner with, we were all looking at it, and we not only were looking at it just off the deck, we were looking at it through one of those spyglass telescopes.
 
 [01:59:24] Art Bell:  
 But by now, people should have been grabbing cameras and video cameras and all kinds of things.
@@ -2296,31 +2296,31 @@ It was one that was carrying your station, your show, which astounded me. But so
 Wow.
 
 [02:00:11] Caller 21 (Joy):  
-And my friend and I, one of the people who was looking at it with me, people we were having dinner with, looked at it through the spyglass and we could see, you know, the spyglasses that you can look at over the-
+And my friend and I, one of the people who was looking at it with me, the people we were having dinner with, looked at it through the spyglass and we could see, you know, the spyglasses that you can look at over the-
 
 [02:00:24] Art Bell:  
 Sure, sure, sure.
 
 [02:00:25] Caller 21 (Joy):  
-Long copper the long brass ones that-
+Long copper ones, the long brass ones that-
 
 [02:00:28] Art Bell:  
 Right.
 
 [02:00:29] Caller 21 (Joy):  
-Well, we were looking at it, and we and both of us saw this thing that looked like this long arm that was going out from one side out towards the actual smokestacks, and looked like it was taking something from them.
+Well, we were looking at it, and we and both of us saw this thing that looked like this long arm that was going out from one side out towards the actual smokestacks, and it looked like it was taking something from them.
 
 [02:00:47] Art Bell:  
 Holy moly!
 
 [02:00:48] Caller 21 (Joy):  
-It was very, very bizarre, and we watched this for another fifteen minutes. It was just hovering there in the air, and finally, it winked out.
+It was very, very bizarre, and we watched this for another 15 minutes. It was just hovering there in the air, and finally, it winked out.
 
 [02:01:03] Art Bell:  
-Just wink out.
+Just winked out?
 
 [02:01:04] Caller 21 (Joy):  
-Wink, like an eyeball. Close.
+Winked, like an eyeball. Close.
 
 [02:01:07] Art Bell:  
 Got it. Winked out. And that's incredible. Why? I have no idea what you saw. Something really big, something that came up out of the water, and that's something that I really want to talk with the audience a little bit about. We're always talking about UFOs. There's really-
@@ -2341,7 +2341,7 @@ Yes.
 Deep, deep, deep, and who knows where it goes to? You know, could be anything.
 
 [02:01:48] Art Bell:  
-Could be anything. All right, thank you very much. We got to kind of pause right here. You're listening to, of course, Midnight in the Desert. I'm Art Bell.
+Could be anything. All right, thank you very much. We've got to kind of pause right here. You're listening to, of course, Midnight in the Desert. I'm Art Bell.
 
 [02:03:41] Art Bell:  
 The shores of Tripoli. Let me say-
@@ -2491,7 +2491,7 @@ This was like 2013. We'll say 2013.
 Okay.
 
 [02:07:56] Caller 22 (Scott):  
-I'm just looking outside. I'm not. To be, I didn't have a camera or anything, but I'm just looking outside. You know, and just out of nowhere, it's a blue ball within a blue ball. And it's in the middle of the night. It's no, it's not middle of the night, but it's late.
+I'm just looking outside. I'm not. Too bad I didn't have a camera or anything, but I'm just looking outside. You know, and just out of nowhere, it's a blue ball within a blue ball. And it's in the middle of the night. It's no, it's not middle of the night, but it's late.
 
 [02:08:12] Art Bell:  
 So it's not like a wheel within a wheel, but a ball within a-
@@ -2503,13 +2503,13 @@ It's a blue ball with a blue ball and it had kind and it's going straight down. 
 So you had two blue balls.
 
 [02:08:22] Caller 22 (Scott):  
-Yeah, they were all in this. It was one thing, but it was look. You saw the outer and there had like an inner center.
+Yeah, they were all in this. It was one thing, but it was look. You saw the outer and it had like an inner center.
 
 [02:08:29] Art Bell:  
 Yes. Okay. Yes.
 
 [02:08:30] Caller 22 (Scott):  
-And it had kind of like a flame. It's going vertical, straight down. There's no sound and there's kind of a flame coming off the end of it. A little kind like a triangle.
+And it had kind of like a flame. It's going vertical, straight down. There's no sound and there's kind of a flame coming off the end of it. A little kind of like a triangle.
 
 [02:08:38] Art Bell:  
 Okay.
@@ -2569,7 +2569,7 @@ But you could feel this sort of like malicious thing. I don't know how to descri
 Okay.
 
 [02:10:13] Caller 23 (Trey):  
-Horrible.
+It's horrible.
 
 [02:10:14] Art Bell:  
 Actually, it is true. You, if something is malicious near you, you definitely can feel it.
@@ -2694,7 +2694,7 @@ I'm calling from Newcastle in England.
 Newcastle, England. All right. Excellent. Have you had your coffee yet?
 
 [02:18:59] Caller 24 (Michael):  
-No. Funny enough, I just finished some beer.
+No. Funny enough, I've just finished some beer.
 
 [02:19:03] Art Bell:  
 Beer.
@@ -2738,7 +2738,7 @@ Granted, but the thing was, we were sat underneath this huge statue, and it must
 Right, a lot of statues.
 
 [02:22:19] Caller 24 (Michael):  
-So we had a great night. This thing wasn't weird at all. It didn't do any, didn't say anything. Following morning, one of the girls I reckon she'd left her handbag in the graveyard. And as we were off duty that day, we went back up to the graveyard to find a handbag. And it was still early, you know, seven o'clock in the morning. And we searched for it. We couldn't find the handbag. We're even weirder. We couldn't find the statue. It wasn't there.
+So we had a great night. This thing wasn't weird at all. It didn't do any, didn't say anything. Following morning, one of the girls I reckon she'd left her handbag in the graveyard. And as we were off duty that day, we went back up to the graveyard to find a handbag. And it was still early, you know, seven o'clock in the morning. And we searched for it. We couldn't find the handbag. But even weirder, we couldn't find this statue. It wasn't there.
 
 [02:22:57] Art Bell:  
 The whole statue was gone.
@@ -2786,7 +2786,7 @@ That was back in this. We're talking about the early 2000s.
 Okay, so they weren't blocking at that point.
 
 [02:25:14] Caller 25 (Dave Carr):  
-Not at that point, because they used to be able to listen to Leo Laporte on there. So you used to be on before him, if I remember correctly. So yeah, that's going back a fair few years.
+Not at that point, because I used to be able to listen to Leo Laporte on there. So you used to be on before him, if I remember correctly. So yeah, that's going back a fair few years.
 
 [02:25:26] Art Bell:  
 Yes, sir. Do you have a paranormal anything for us?
@@ -2870,7 +2870,7 @@ Yeah, I know, right? Yeah. But I remember exactly what she looked like. I know t
 Sure.
 
 [02:29:10] Caller 26:  
-So I what you know I just didn't say anything about it, and the next day one of my roommates went into the kitchen to go make something, and all of a sudden I hear her scream in the kitchen. She is just freaking out, and I go in there, and she and I said, "What happened?" She says, "You know, I just went in here, and there was a woman standing by the sink, and she described what the woman looked like and everything." And she says, "You know, looked like she was washing dishes in the sink, and then I turned around and she was gone." And I said, "Oh my God, that's the same woman that I saw that was like standing over me in you know in my bedroom like a week ago."
+So I what you know I just didn't say anything about it, and the next day one of my roommates went into the kitchen to go make something, and all of a sudden I hear her scream in the kitchen. She is just freaking out, and I go in there, and she and I said, "What happened?" She says, "You know, I just went in here, and there was a woman standing by the sink, and she described what the woman looked like and everything." And she says, "You know, it looked like she was washing dishes in the sink, and then I turned around and she was gone." And I said, "Oh my God, that's the same woman that I saw that was like standing over me in you know in my bedroom like a week ago."
 
 [02:29:50] Art Bell:  
 Right.
