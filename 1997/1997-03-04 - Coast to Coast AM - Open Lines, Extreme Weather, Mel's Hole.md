@@ -3807,8 +3807,11 @@ So it's not worth. It's not a knowledge worth your having. So anyway, go ahead. 
 [02:44:58] Caller 57:  
 Well, I just want to tell you that it, you know, for a dead guy, you actually sound pretty good, and I I still enjoy your show.
 
-[02:45:07] Art Bell:  
-Thank you. Thank you.
+[02:45:07] Caller 57:  
+Thank you.
+
+[02:45:09] Art Bell:  
+Thank you.
 
 [02:45:10] Caller 57:  
 Yes.
