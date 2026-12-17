@@ -1304,7 +1304,7 @@ And George, I don't know if you still live here. I know you did in the past, and
 
 George, have you been on? I think it's Highway 93 on the way towards Searchlight from Vegas, and they've got this. I believe it's called an ELF, extremely low-frequency transmitter, set up antenna system that communicates with submarines.
 
-[01:44:12] Unknown Speaker 4:  
+[01:44:12] George Knapp:  
 Right. Yeah.
 
 [01:44:13] Caller 17:  
@@ -1361,7 +1361,7 @@ All right. Right, George. Thank you, George Knapp, our guest. That's it. Area 20
 
 Remember, if you have something that you want investigated, you have comments on the show. You're welcome to make them to the Bigelow Foundation. Angela Thompson is your contact. Angela Thompson. Area code 702-456-1606. Back next Sunday at about same time. Good morning, everybody. Make that good evening. Take care. See you next week.
 
-[01:47:13] Unknown Speaker 5:  
+[01:47:13] Unknown Speaker 4:  
 The preceding program was made possible by a grant from the Bigelow Foundation. This has been Area 2000, a program that introduces our listeners to the scientific approach for discussion of two particular subjects: UFOs and near-death and after-death experiences.
 
 To contact Bigelow Foundation, call area code 702-456-1606. Ask for Angela Thompson. That's area code 702-456-1606. And be with us next Sunday evening at eight for another edition of Area 2000.
