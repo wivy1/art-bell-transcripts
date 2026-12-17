@@ -223,7 +223,7 @@ What
 [00:20:59] Unknown Speaker 2:  
 There's
 
-[00:22:13] Ross Mitchell:  
+[00:22:13] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222 and the wild card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:22:48] Art Bell:  
@@ -526,7 +526,7 @@ Good night, Doctor Leir. It is a very odd world we live in, isn't it? All right.
 [00:43:02] Music:  
 All your love, all your love. All your
 
-[00:43:44] Ross Mitchell:  
+[00:43:44] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295 to talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [00:44:19] Art Bell:  
@@ -988,7 +988,7 @@ Miss part of the show? Listen online with Streamlink. Log on to `coasttocoastam.
 [01:03:42] Art Bell:  
 Wonder what it would be like for man I wonder what it would be like for a man to blast off in a rocket and actually head there. We'll be right back.  no trouble in my life No foolish dream to make me cry.
 
-[01:05:25] Ross Mitchell:  
+[01:05:25] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:05:59] Art Bell:  
@@ -1498,7 +1498,7 @@ If some of it is related to us, what does it mean for all of us, and when do we 
 [01:24:32] Art Bell:  
 Remember earlier on the telephone, we were talking about. You said you enjoyed last night's show with Dr. Klatz, and one of the things was that a lot of people actually expressed total disdain for the concept of not dying, total disdain. I mean, they're just happy to pass on. They're happy to die, and seemed impossible. And yet, that's what they want. That's what they believe. That's what they think is true. And there's a relationship here, a parallel. And we're going to find out all about that. So, Richard, hold on. We'll scratch up. Mike Heiser, and we'll have this discussion about man. Well, no, let's put God first. God, man, and ET, and what it all means. Coming right up in the night time from the high desert. This is Coast to Coast AM.
 
-[01:26:47] Ross Mitchell:  
+[01:26:47] Ross Mitchell (recording):  
 Want to take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:27:23] Art Bell:  
@@ -1819,7 +1819,7 @@ See, Art, Art, the purpose of the conference is to do just what Richard describe
 [01:46:20] Art Bell:  
 I tell you what, Mike, I'm going to have to ask you. I'm going to have to ask you to hold on. We're here at the bottom there. We'll come back and we'll resume with God, Man, and ET. From the high desert in the middle of the night, this is Coast to Coast AM.
 
-[01:46:38] Ross Mitchell:  
+[01:46:38] Ross Mitchell (recording):  
 Miss part of the show? Listen online with Streamlink. Log on to `coasttocoastam.com`.
 
 [01:47:14] Unknown Speaker 4:  
@@ -1828,7 +1828,7 @@ Remember
 [01:47:54] Unknown Speaker 4:  
 Skies
 
-[01:47:59] Ross Mitchell:  
+[01:47:59] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:48:54] Art Bell:  
@@ -2185,7 +2185,7 @@ Yes.
 [02:07:40] Art Bell:  
 Now that that alone will generate a reason for people to come back in the next hour. You two hold on. I don't even know about this one myself. That there was more opposition from Buddhists than there was the Christians. I'm really going to have to try and understand that one. Anyway, we've got a good group together to do that. Mike Heiser and of course Richard C. Hoagland. We're talking about God, man, and ET, which is also going to be the subject of their big get together, which they'll tell you more about from the high desert in the middle of the night. This is Coast to Coast AM.
 
-[02:09:34] Ross Mitchell:  
+[02:09:34] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:10:10] Art Bell:  
