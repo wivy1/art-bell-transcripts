@@ -23,13 +23,13 @@ What an uproar!
 Oh, it's been crazy. I think the price on my head went up exponentially after Monday night.
 
 [00:02:42] Art Bell:  
-Well, anyway, whether it's some outside influence or your website unable to handle the traffic, I wouldn't have any idea. But I think it's a
+Well, anyway, whether it's some outside influence or your website unable to handle the traffic, I wouldn't have any idea.
 
 [00:02:52] Kathleen A. Keating:  
-Little bit of both.
+But I think it's a little bit of both.
 
 [00:02:53] Art Bell:  
-It may be a little bit of both. The fact of the matter is, if people are persistent, they will eventually get through
+It may be a little bit of both. The fact of the matter is, if people are persistent, they will eventually get through.
 
 [00:03:00] Kathleen A. Keating:  
 Right, and we also have a link on the front page. As you just go into the site, it'll take you right to that article.
@@ -41,7 +41,7 @@ All right, that's very helpful. I want to read something that I've received. In 
 There will.
 
 [00:03:41] Art Bell:  
-All right, I've got an email that I want to read you that I thought was creepy, so I'm going to read it to you, and then I'm going to get your reaction. A "Dear Mr. Bell, I've just heard much of your interview with Kathleen Keating on streaming audio, and write to take the pressure off that poor goof from the UN, who she is quite incorrectly identified as the Antichrist. And writing you isn't the only thing I'm doing. You'll notice that her website is still inoperable. You see, the fact is, I am the Antichrist. I'd like to call into one of your programs, but frankly, I'm just too busy. It's always like this when I'm on this side of the Atlantic. There is an invisible cocoon blocking rational thought that is stretched around this part of the world, and arguably Texas Christian University in particular. And thank God for that. Facts just do not penetrate this far into what I like to call my personal territory. In Europe and other places closer to ground zero, the Mount Wailing Wall, Jerusalem, whatever you want to call it, scholarship is more. How should I say it? Exacting. Thus, many people over there know a few things that I'd like to take the time to bring you up to speed on. Please feel free to check my facts. Just because I am the Antichrist doesn't mean that I'm infallible. After all, I'm stuck in this really clumsy older body, and sometimes life is a struggle. I don't recall things as well as I used to. So, when the Jews were looking for a Messiah, they really didn't believe one would ever arrive. A phrase current at the time was, "When the Messiah comes," by which was not meant that the Messiah would be engaging in a sexual act, but rather he might arrive. The oddsmakers throughout the whole proposition find the whole proposition rather sketchy. Your equivalent today is the second coming of Christ Almighty, which means the same thing, and nobody is too mussed up about it. And this time, the Messiah might very well be a woman. Last time, this honor went to Issa Maria, but I digress. The Messiah was to have four qualities. The person so honored was to be the perfect embodiment of the qualities, male and female, and also completely spiritual and physical as well. The glyph by which one speaks of this, then though over here not so much now, was a cross. So we have four quadrants defined by this cross, and each of the quadrants we write a Hebrew letter, which stood for one of the four qualities. It traditionally rendered Yahshua, I believe, or Greek Jesus. It is a title, not a name. It is to be earned, not bestowed at birth. So, in Luke, the instructions for naming this lad read that you will call his name Emmanuel. When the kid gets here, because he's got a hell of a shot at this whole Messiah thing. So the child who arrives not by virgin birth, as any Christian in Lebanon, among other places, will tell you, is first destined to be a man. And he is given the name Isa, which is a diminutive of Isaiah, which means God is salvation. In Greek, of course, the name is Emmanuel. Now I regret to say that Kathleen Keating sounds a bit like cheating, doesn't it? Did not demonstrate too much of her research skills in your program. Indeed, one thought that her best efforts were to consult some Christian in Oklahoma with an address to an institute that's really the back of a privy door. I know the place because I provide the funding, and there's more. Oh yes, really. Keating says the Antichrist drives up in a Beamer. I don't like Beemers. Tommell's right. They're like most European cars, designed and built by people who would rather hike. Here's where Miss Keating, oops, Keating really gets caught out in this business of discrimination. So a multi-level marketer shows up driving a Beamer, and I'd have thought this was a blatant attempt to impress her. And he says something like, "How'd you like your life to go a lot better, or could you use another hundred dollars a day or whatever? And she's so paranoid about the antichrist, she doesn't even make eye contact. I categorically deny, for your information, and by the way, that I have been stalking her. Well, any salesman will tell you, and I've trained a few of them. How about that bilagram? That if the mark won't even look at you, you're wasting your time. So by the time the salesman gets in his car, quiet doors with beamers, and slides off down the block, she thinks he's disappeared. Oh, my back. Anyway, I don't know, Miss Keating, and will read her even less now that I've heard her. As I say, I'm pretty busy up here in North Vancouver, Canada. I help out now and again because the Christians don't see that you have to spout back what they believe based on not much before they do help. I know a woman whose children were both abused by her husband. When this was discovered, the woman took the kids and ran. Members of the church conducted an exorcism of her as she was possessed by George. I love this country. And did you hear what kind of abuse I got just for lightening the weather load on New York City last week? Nothing but libation. I guess they were just desperate to close the airports. Oh well, what's an antichrist to do? I enjoy your show. The one with Ms. Keating reminds me that I've got to get to. I've got to get a TV again. There are all those evangelists on Sunday, and I could use a good laugh as well as the next guy." Warmest, the antichrist. What do you think, Kathleen?
+All right, I've got an email that I want to read you that I thought was creepy, so I'm going to read it to you, and then I'm going to get your reaction. A "Dear Mr. Bell, I've just heard much of your interview with Kathleen Keating on streaming audio, and write to take the pressure off that poor goof from the UN, who she has quite incorrectly identified as the Antichrist. And writing you isn't the only thing I'm doing. You'll notice that her website is still inoperable. You see, the fact is, I am the Antichrist. I'd like to call into one of your programs, but frankly, I'm just too busy. It's always like this when I'm on this side of the Atlantic. There is an invisible cocoon blocking rational thought that is stretched around this part of the world, and arguably Texas Christian University in particular. And thank God for that. Facts just do not penetrate this far into what I like to call my personal territory. In Europe and other places closer to ground zero, the Mount Wailing Wall, Jerusalem, whatever you want to call it, scholarship is more. How should I say it? Exacting. Thus, many people over there know a few things that I'd like to take the time to bring you up to speed on. Please feel free to check my facts. Just because I am the Antichrist doesn't mean that I'm infallible. After all, I'm stuck in this really clumsy older body, and sometimes life is a struggle. I don't recall things as well as I used to. So, when the Jews were looking for a Messiah, they really didn't believe one would ever arrive. A phrase current at the time was, 'When the Messiah comes,' by which was not meant that the Messiah would be engaging in a sexual act, but rather he might arrive. The oddsmakers throughout the whole proposition find the whole proposition rather sketchy. Your equivalent today is the second coming of Christ Almighty, which means the same thing, and nobody is too mussed up about it. And this time, the Messiah might very well be a woman. Last time, this honor went to Issa Maria, but I digress. The Messiah was to have four qualities. The person so honored was to be the perfect embodiment of the qualities, male and female, and also completely spiritual and physical as well. The glyph by which one speaks of this, then though over here not so much now, was a cross. So we have four quadrants defined by this cross, and each of the quadrants we write a Hebrew letter, which stood for one of the four qualities. It traditionally rendered Yahshua, I believe, or Greek Jesus. It is a title, not a name. It is to be earned, not bestowed at birth. So, in Luke, the instructions for naming this lad read that you will call his name Emmanuel. When the kid gets here, because he's got a hell of a shot at this whole Messiah thing. So the child who arrives not by virgin birth, as any Christian in Lebanon, among other places, will tell you, is first destined to be a man. And he is given the name Isa, which is a diminutive of Isaiah, which means God is salvation. In Greek, of course, the name is Emmanuel. Now I regret to say that Kathleen Keating sounds a bit like cheating, doesn't it? Did not demonstrate too much of her research skills in your program. Indeed, one thought that her best efforts were to consult some Christian in Oklahoma with an address to an institute that's really the back of a privy door. I know the place because I provide the funding, and there's more. Oh yes, really. Keating says the Antichrist drives up in a Beamer. I don't like Beemers. Tommell's right. They're like most European cars, designed and built by people who would rather hike. Here's where Miss Keating, oops, Keating really gets caught out in this business of discrimination. So a multi-level marketer shows up driving a Beamer, and I'd have thought this was a blatant attempt to impress her. And he says something like, 'How'd you like your life to go a lot better, or could you use another $100 a day or whatever?' And she's so paranoid about the antichrist, she doesn't even make eye contact. I categorically deny, for your information, and by the way, that I have been stalking her. Well, any salesman will tell you, and I've trained a few of them. How about that Billy Graham? That if the mark won't even look at you, you're wasting your time. So by the time the salesman gets in his car, quiet doors with beamers, and slides off down the block, she thinks he's disappeared. Oh, my back. Anyway, I don't know, Miss Keating, and will read her even less now that I've heard her. As I say, I'm pretty busy up here in North Vancouver, Canada. I help out now and again because the Christians don't see that you have to spout back what they believe based on not much before they do help. I know a woman whose children were both abused by her husband. When this was discovered, the woman took the kids and ran. Members of the church conducted an exorcism of her as she was possessed by George. I love this country. And did you hear what kind of abuse I got just for lightening the weather load on New York City last week? Nothing but vituperation. I guess they were just desperate to close the airports. Oh well, what's an antichrist to do? I enjoy your show. The one with Ms. Keating reminds me that I've got to get to. I've got to get a TV again. There are all those evangelists on Sunday, and I could use a good laugh as well as the next guy. Warmest, the Antichrist." What do you think, Kathleen?
 
 [00:10:05] Kathleen A. Keating:  
 He didn't even have the courage to put his name on that diatribe. That wonderful piece of fiction and blasphemy all rolled into one.
@@ -77,7 +77,7 @@ Barely. Okay. Well, listen. I hope it's going well with the book.
 Well, hopefully it is. We're still taking calls, and we'll continue to do so until the orders stop.
 
 [00:10:58] Art Bell:  
-And when the pictures begin talking, and the babies within days of birth begin talking to us, you'll have me, believe me, wrapped around your little finger, Kathleen. I just wanted to I just wanted to get some comments from you on that, and update everybody on the fact that we've got a cleaner way to get to your website. That doesn't mean they're going to get there, because either not too many people can get on at once. I made it myself tonight, so I know it's possible. I just want to let everybody know that you know, instead of people sitting out there cursing me, cursing you, because they can't get in, they're just going to have to keep trying. That information is available. We have a direct route now, folks. So Kathleen, we're going to have you on the program again, I'm sure soon.
+And when the pictures begin talking, and the babies within days of birth begin talking to us, you'll have me, believe me, wrapped around your little finger, Kathleen. I just wanted to get some comments from you on that, and update everybody on the fact that we've got a cleaner way to get to your website. That doesn't mean they're going to get there, because either not too many people can get on at once. I made it myself tonight, so I know it's possible. I just want to let everybody know that you know, instead of people sitting out there cursing me, cursing you, because they can't get in, they're just going to have to keep trying. That information is available. We have a direct route now, folks. So Kathleen, we're going to have you on the program again, I'm sure soon.
 
 [00:11:42] Kathleen A. Keating:  
 Well, thanks, Art, and if you could send me that little letter, that would be wonderful.
@@ -113,10 +113,10 @@ Kathleen, thank you.
 Thank you, Art.
 
 [00:12:13] Art Bell:  
-Take care and good night. All right, that's Kathleen Keating, and that information is available now. Why am I not giving it out? Because I know, in my heart of hearts, that some Christian would take that name, and it is an individual alive on earth now, and go dispatch him quickly, saying, no doubt, as he did it, that he heard it on the Art Bell program. So I choose not to do that for reasons that I hope you understand. I hope you understand. We were talking about the shooting at Santana High in California yesterday, and whether or not it was evil, and one caller in the I think it was the first hour, wasn't it? Called and pointed out that it's never a girl, that the shooter is never a girl, and I said I agreed. I said, you know, you're right. Well, maybe we should not have said that because today breaks the following from the Associated Press: an eighth grade girl shot a 13 year old female classmate during lunch at a Roman Catholic school Wednesday, before being subdued by a school administrator. According to officials, the victim, also in the eighth grade, was shot in the right shoulder, and was listed in stable condition. Let's see, students at Bishop Neumann Junior High School, senior, junior, senior high, were taken to a nearby school where police were interviewing witnesses. Details about the shooting not immediately available, so they have no idea why she did it. But for all of that, and it was it just ding ding ding, it went on like a light bulb above my head. This caller is right. It's never a girl, and the very next day after we talk about that, it's a girl. Now, you know, again, I'm not saying that this represents a ding, ding, ding by Major Ed Dames, but when you listen to it, you've got to wonder. The story says is from the Washington Times, by the way. Forget the fact that some 1,500 assorted nuts, bolts, and chunks may rain down upon the Earth when Russia's vintage space station Mir plummets home again in about ten days. It's the mutant space fungus we should fret about. After 15 years of festering away in various air ducts and control panels aboard the old orbiter, some mystery mold is also along for the ride. Yuri Karash said, " I cannot overstate this. A realistic problem exists. This is now at a press conference in Moscow. Now, how much are you hearing about this in the American press? Not too much, right? A former cosmonaut and now a journalist, he became unnerved after reviewing Mir documents at the city's 38-year-old Institute of Medical and Biological Problems, which once designed a life support system for a heavy interplanetary ship, among other things. Washington residents can spot Mir in one of its final appearances, passing low in the northeastern skies at about 6:43 p.m. tomorrow for two minutes. It'll be 10 degrees above the horizon. That's not very far. Meanwhile, Russian officials have become weary of assuring the governments of Japan and Australia, and more recently now Germany, that most of the spacecraft will incinerate upon entering Earth's atmosphere sometime between March 17th and 20th. So, in other words, we've got legit people in Russia saying, "Don't worry about the nuts and bolts; worry about this horrid fungus that has been growing in it for some time." Because guess what? It's coming back down with Mir. And I thought I would read this for this poor gentleman in Tennessee, Lenoir City, L-E-N-O-I-R City, Tennessee. Art, I feel horrible, but I had to do it. I told my girlfriend of five years that essentially, she wasn't smart enough to enjoy your program. Well, sir, this is not off to a good start. He goes on. It's mean, I know, and I've tried for months to get her to turn off the Cartoon Network and listen to your program, but she refused. In insulting her, I hope to challenge her. Boy, do you have a lot to learn, sir. She's much smarter than she gives herself credit for, so I challenged her intelligence in order to expand her interests. So she's listening tonight. And I know what I have done is wrong. I'm sorry, but the intellectual stimulation she gains from this compelling program will quickly staunch the wounds. I hope. In the end, she will be a passionate listener, and I'm sure he hopes lover as well. And of that, I'm sure. And he finishes. I'm sleeping on the couch tonight, Art. So please, should you get this message, just tell her I love her, and I'm sorry I insulted her. Greg, Lenoir City, Tennessee. Oh, oh. Good luck, Greg. You really have a lot to learn. From Sydney, Australia, a former Australian Army commando, get this, folks, plans to jump off the edge of outer space and plummet 25 miles to Earth in the highest skydive ever. His name is Rodd Millner, 37 years of age. He's going to make the 40,000 meter jump by riding in a hot air balloon right to the very edge of space, and then he will wear an astronaut suit to protect his body from extreme pressures and jump. The plan calls for Millner to fall at least 1,100 miles per hour during a seven minute fall before opening a parachute. The fall would make Millner the first human being to ever break the sound barrier unaided. It's basically extreme science to see how far we can push it. This is going to be this is going to change the face of a lot of things, including emergency procedures for people exploring space. He was quoted as saying by the A P. Millner claims that scientists have helped him on the project, but it is not known if the human body is capable of enduring such a descent. The jump may be a relaxing change for Millner, who teaches explosives and mine warfare to Australian Army recruits. So this guy just can't get enough, and he's going to jump virtually from where the atmosphere goes away and the blackness of space begins. One has to wonder if this is going from an Associated Press story, which, by the way, it is right now, to a Darwin nomination notation. Anyway, I guess let's see. Project Space Jump will be launched from Alice Springs in March of 2002. So he's yet a year away from it. Maybe somebody out there can talk him out of it. Who knows? Hey, by the way, remember Friday night, Saturday morning. This Friday night, Saturday morning, I am not going to be here. In fact, Ian Punnett will be here with a guest that I know not who just yet. I'm going to the Radio and Records Convention, Talk Radio Convention, in California. Should be very interesting. It's the first one I've ever been to. As a matter of fact, I'll be there with Matt Drudge, and Matt and I are going to have a bit of a conversation upon the stage for the enjoyment of all those attending. Stay right where you are.
+Take care and good night. All right, that's Kathleen Keating, and that information is available now. Why am I not giving it out? Because I know, in my heart of hearts, that some Christian would take that name, and it is an individual alive on earth now, and go dispatch him quickly, saying, no doubt, as he did it, that he heard it on the Art Bell program. So I choose not to do that for reasons that I hope you understand. I hope you understand. We were talking about the shooting at Santana High in California yesterday, and whether or not it was evil, and one caller in the I think it was the first hour, wasn't it? Called and pointed out that it's never a girl, that the shooter is never a girl, and I said I agreed. I said, you know, you're right. Well, maybe we should not have said that because today breaks the following from the Associated Press: an eighth grade girl shot a 13 year old female classmate during lunch at a Roman Catholic school Wednesday, before being subdued by a school administrator. According to officials, the victim, also in the eighth grade, was shot in the right shoulder, and was listed in stable condition. Let's see, students at Bishop Neumann Junior High School, senior, junior, senior high, were taken to a nearby school where police were interviewing witnesses. Details about the shooting not immediately available, so they have no idea why she did it. But for all of that, and it was it just ding ding ding, it went on like a light bulb above my head. This caller is right. It's never a girl, and the very next day after we talk about that, it's a girl. Now, you know, again, I'm not saying that this represents a ding, ding, ding by Major Ed Dames, but when you listen to it, you've got to wonder. The story says is from the Washington Times, by the way. Forget the fact that some 1,500 assorted nuts, bolts, and chunks may rain down upon the Earth when Russia's vintage space station Mir plummets home again in about ten days. It's the mutant space fungus we should fret about. After 15 years of festering away in various air ducts and control panels aboard the old orbiter, some mystery mold is also along for the ride. Yuri Karash said, "I cannot overstate this. A realistic problem exists." This is now at a press conference in Moscow. Now, how much are you hearing about this in the American press? Not too much, right? A former cosmonaut and now a journalist, he became unnerved after reviewing Mir documents at the city's 38-year-old Institute of Medical and Biological Problems, which once designed a life support system for a heavy interplanetary ship, among other things. Washington residents can spot Mir in one of its final appearances, passing low in the northeastern skies at about 6:43 p.m. tomorrow for two minutes. It'll be 10 degrees above the horizon. That's not very far. Meanwhile, Russian officials have become weary of assuring the governments of Japan and Australia, and more recently now Germany, that most of the spacecraft will incinerate upon entering Earth's atmosphere sometime between March 17th and 20th. So, in other words, we've got legit people in Russia saying, "Don't worry about the nuts and bolts; worry about this horrid fungus that has been growing in it for some time." Because guess what? It's coming back down with Mir. And I thought I would read this for this poor gentleman in Tennessee, Lenoir City, L-E-N-O-I-R City, Tennessee. Art, I feel horrible, but I had to do it. I told my girlfriend of five years that essentially, she wasn't smart enough to enjoy your program. Well, sir, this is not off to a good start. He goes on. It's mean, I know, and I've tried for months to get her to turn off the Cartoon Network and listen to your program, but she refused. In insulting her, I hope to challenge her. Boy, do you have a lot to learn, sir. She's much smarter than she gives herself credit for, so I challenged her intelligence in order to expand her interests. So she's listening tonight. And I know what I have done is wrong. I'm sorry, but the intellectual stimulation she gains from this compelling program will quickly staunch the wounds. I hope. In the end, she will be a passionate listener, and I'm sure he hopes lover as well. And of that, I'm sure. And he finishes. I'm sleeping on the couch tonight, Art. So please, should you get this message, just tell her I love her, and I'm sorry I insulted her. Greg, Lenoir City, Tennessee. Oh, oh. Good luck, Greg. You really have a lot to learn. From Sydney, Australia, a former Australian Army commando, get this, folks, plans to jump off the edge of outer space and plummet 25 miles to Earth in the highest skydive ever. His name is Rodd Millner, 37 years of age. He's going to make the 40,000 meter jump by riding in a hot air balloon right to the very edge of space, and then he will wear an astronaut suit to protect his body from extreme pressures and jump. The plan calls for Millner to fall at least 1,100 miles per hour during a seven minute fall before opening a parachute. The fall would make Millner the first human being to ever break the sound barrier unaided. It's basically extreme science to see how far we can push it. This is going to be this is going to change the face of a lot of things, including emergency procedures for people exploring space. He was quoted as saying by the AP. Millner claims that scientists have helped him on the project, but it is not known if the human body is capable of enduring such a descent. The jump may be a relaxing change for Millner, who teaches explosives and mine warfare to Australian Army recruits. So this guy just can't get enough, and he's going to jump virtually from where the atmosphere goes away and the blackness of space begins. One has to wonder if this is going from an Associated Press story, which, by the way, it is right now, to a Darwin nomination notation. Anyway, I guess let's see. Project Space Jump will be launched from Alice Springs in March of 2002. So he's yet a year away from it. Maybe somebody out there can talk him out of it. Who knows? Hey, by the way, remember Friday night, Saturday morning. This Friday night, Saturday morning, I am not going to be here. In fact, Ian Punnett will be here with a guest that I know not who just yet. I'm going to the Radio and Records Convention, Talk Radio Convention, in California. Should be very interesting. It's the first one I've ever been to. As a matter of fact, I'll be there with Matt Drudge, and Matt and I are going to have a bit of a conversation upon the stage for the enjoyment of all those attending. Stay right where you are.
 
 [00:23:02] Art Bell:  
-Katie, bar the door, here we go. Here's what Keith has done. Keith Rowland, my webmaster, he went to the appropriate place on Kathleen Keating's site and lifted the entire page, the one in which she reveals the Antichrist. So, here we go. This is something signed by Kathleen Keating, and all we're doing is allowing some bandwidth so that we can put it up and you can definitely see it. If you go to my website now at `www.artbell.com` and click on What's New, there are two things that you can see. The first, Keating announces the Antichrist. You will get it. I can assure you will get it unless he decides you won't. We'll have to see about that. You can give it a shot anyway. Item two under What's New is the actual written statement of John Glenn, as collected by Keith Rowland. From what I read last night, which was word for word from the Frasier show, and for all of you writing me email and saying things like "God, don't you know it was just a comedy?" Yes, yes, yes, yes. I do know it was just a comedy, and every time I read it, I prefaced what I was reading by telling you it was just a comedy, right? Do you remember that? Do any of you remember that I put that preface in there? So please, folks, listen to what I say. It's very important that you listen precisely to what I say. Yes, indeed, it was a comedy program. I acknowledge that every time I read it last night. I acknowledge it again tonight. It's just that we thought it was a little strange that John Glenn would say those words that they would come from his mouth. And you've got to know if he didn't want to say them, he would not have. You can be sure of that. Do they mean exactly what they say? Well, it was a comedy. Do they perhaps have meaning just a little bit below the comical surface? That is for you to decide. Ah, back into the night we go. Open lines directly ahead. Let's see what awaits, shall we? On the wild card line, you are on the air. Good morning. Hello.
+Katie, bar the door, here we go. Here's what Keith has done. Keith Rowland, my webmaster, he went to the appropriate place on Kathleen Keating's site and lifted the entire page, the one in which she reveals the Antichrist. So, here we go. This is something signed by Kathleen Keating, and all we're doing is allowing some bandwidth so that we can put it up and you can definitely see it. If you go to my website now at `www.artbell.com` and click on What's New, there are two things that you can see. The first, Keating announces the Antichrist. You will get it. I can assure you will get it unless he decides you won't. We'll have to see about that. You can give it a shot anyway. Item two under What's New is the actual written statement of John Glenn, as collected by Keith Rowland. From what I read last night, which was word for word from the Frasier show, and for all of you writing me email and saying things like "God, don't you know it was just a comedy?" Yes, yes, yes, yes. I do know it was just a comedy, and every time I read it, I prefaced what I was reading by telling you it was just a comedy, right? Do you remember that? Do any of you remember that I put that preface in there? So please, folks, listen to what I say. It's very important that you listen precisely to what I say. Yes, indeed, it was a comedy program. I acknowledge that every time I read it last night. I acknowledge it again tonight. It's just that we thought it was a little strange that John Glenn would say those words that they would come from his mouth. And you've got to know if he didn't want to say them, he would not have. You can be sure of that. Do they mean exactly what they say? Well, it was a comedy. Do they perhaps have meaning just a little bit below the comical surface? That is for you to decide. Ah, back into the night we go. Open lines directly ahead. Let's see what awaits, shall we? On the wildcard line, you are on the air. Good morning. Hello.
 
 [00:25:25] Caller 1 (Benjamin):  
 Hello.
@@ -206,7 +206,7 @@ Oh, the Mir project. Yes, with the fungus.
 Yeah. Well, what's the big deal with the fungus?
 
 [00:28:01] Art Bell:  
-Well, the big deal. Look, haven't you ever? Haven't have you never watched a science fiction horror movie, sir?
+Well, the big deal. Look, haven't you ever? Haven't- have you never watched a science fiction horror movie, sir?
 
 [00:28:08] Caller 2:  
 Oh yeah yeah yeah.
@@ -227,7 +227,7 @@ It burns up as it's coming through.
 Oh yeah, right. Well, that's of course what they will tell you. But here's a Russian cosmonaut, very concerned that it's not going to burn up. And as I said, if you've seen one science fiction movie, you know that it's not going to burn up. That a little bit's going to get through, and it's going to start eating people first thing straight away.
 
 [00:28:37] Caller 2:  
-Yes, that's the next thing to happen. I guess I never thought about it that way, but I just figured they're saying nothing. You have to worry about nuts and bolts. So
+Yes, that's the next thing to happen. I guess I never thought about it that way, but I just figured they're saying nothing. You have to worry about nuts and bolts. So-
 
 [00:28:46] Art Bell:  
 And one more thing.
@@ -257,7 +257,7 @@ Kent.
 Yes, sir. Yes, Kent.
 
 [00:29:05] Caller 3 (Kent):  
-Ah, first I want to say how much I appreciate the educational value of your show, and your talent is so amazing for helping me, and I'm sure others to appreciate the amazing. And
+Ah, first I want to say how much I appreciate the educational value of your show, and your talent is so amazing for helping me, and I'm sure others to appreciate the amazing. And-
 
 [00:29:22] Art Bell:  
 Well, the amazing is there. It's there every day if you look for it, and of course I do. It's my job, but the amazing is there. It's all around us. It's just that how many venues report on it? Hardly any.
@@ -302,7 +302,7 @@ I suppose then, Dean Kamen is visualizing all of us as a two-wheeled scooter, ri
 But the Henry Ford cause is greater than the Model T. In other words, the cause itself, Henry was much more than the maker of cars. He was brilliant in many ways. Created the idea of the assembly line, etc. We being the effect, we being the consciousness, being the effect. It's very simple logical suspicion in the mind. The mind learns through four ways: pattern recognition, cause and effect, instinct and intuition, and all four of those point us naturally to be suspicious of accidental perfection and to realize this amazing effect that we are.
 
 [00:31:56] Art Bell:  
-Well, all right, or put another way, I think that Arthur C. Clarke was the one who said that anything, any technology sufficiently advanced would appear to us, I'm paraphrasing, as magic or perfection or you know however you want to put- That's something we were kind of kicking around a couple of nights ago. That's very interesting. First time caller line, you're on the air. Morning.
+Well, all right, or put another way, I think that Arthur C. Clarke was the one who said that anything, any technology sufficiently advanced would appear to us, I'm paraphrasing, as magic or perfection or you know however you want to put- That's something we were kind of kicking around a couple of nights ago. That's very interesting. First-time caller line, you're on the air. Morning.
 
 [00:32:22] Caller 4 (Dan):  
 You've got another better tasting Canadian on the line. It's Dan calling from Dartmouth in Nova Scotia, up in Canada.
@@ -326,7 +326,7 @@ I have one quick comment for you. Okay. Now, with respect to Mir, it was Canada,
 That's right, a little bit west. Yeah,
 
 [00:32:51] Art Bell:  
-Yeah. It was. It so. You know, they say lightning doesn't strike twice, but
+Yeah. It was. It so. You know, they say lightning doesn't strike twice, but-
 
 [00:32:57] Caller 4 (Dan):  
 It's a lottery.
@@ -341,16 +341,16 @@ Yeah, yes, I just discovered your show a few days ago. I've been glued to it eve
 I can see that.
 
 [00:33:14] Caller 4 (Dan):  
-And unfortunately, we're losing you. CJCH is becoming an all sports channel. So what I'm going to do after that?
+And unfortunately, we're losing you. CJCH is becoming an all-sports channel. So what I'm going to do after that?
 
 [00:33:20] Art Bell:  
 Oh no!
 
 [00:33:21] Caller 4 (Dan):  
-Yeah, yeah. I've been protesting, but anyway, becoming an
+Yeah, yeah. I've been protesting, but anyway-
 
 [00:33:24] Art Bell:  
-All sports channel.
+It's becoming an all-sports channel.
 
 [00:33:26] Caller 4 (Dan):  
 Yes.
@@ -467,7 +467,7 @@ Portland.
 Portland. Yes, sir. And you got through on the international line somehow. Yes.
 
 [00:36:36] Caller 6:  
-Well, I actually thought I called the wild card line.
+Well, I actually thought I called the wildcard line.
 
 [00:36:39] Art Bell:  
 Really?
@@ -476,7 +476,7 @@ Really?
 It's one eight five seven five two seven.
 
 [00:36:42] Art Bell:  
-Yeah. Somehow that wild card line is rolling to the international line, we're going to have to talk to the phone company about that. Anyway, you got on, so go right ahead.
+Yeah. Somehow that wildcard line is rolling to the international line, we're going to have to talk to the phone company about that. Anyway, you got on, so go right ahead.
 
 [00:36:49] Caller 6:  
 Thank you.
@@ -554,7 +554,7 @@ Fair enough. I thought that too regarding runoff, but not the other part. If you
 Maybe it's some kind of some water condensation. Another question, though. I went through about I guess 800 of these images, and a good portion of them were in color, and I was wondering, do you know if it's false color or if the satellite?
 
 [00:39:45] Art Bell:  
-No, no, no, no, no! It's real color. They get the color values, and they're very careful to correct them properly so that you get the real color. No, it's
+No, no, no, no, no! It's real color. They get the color values, and they're very careful to correct them properly so that you get the real color. No, it's not.
 
 [00:39:53] Caller 8:  
 Why don't they take all of them in color then?
@@ -563,16 +563,16 @@ Why don't they take all of them in color then?
 I don't know. A lot of the early missions had black and white cameras.
 
 [00:39:59] Caller 8:  
-Right. Okay. And because now that you've posted the quote unquote Antichrist's identity, that
+Right. Okay. And because now that you've posted the quote unquote Antichrist's identity-
 
 [00:40:07] Art Bell:  
-Does that does not mean that you can say it on the air. All we did was post reposted the opinion of Miss Keating. That's right. Thank you.
+That does not mean that you can say it on the air. All we did was post reposted the opinion of Miss Keating. That's right. Thank you.
 
 [00:40:15] Caller 8:  
-Have you
+Have you-
 
 [00:40:16] Art Bell:  
-East of the Rockies called toll free 1-800-825-5033? Now you just tried to give his name, and I had to bleep that out. Why did you do that?
+East of the Rockies, call toll-free 1-800-825-5033. Now you just tried to give his name, and I had to bleep that out. Why did you do that?
 
 [00:40:26] Caller 8:  
 I wasn't aware that I wasn't supposed to. I apologize.
@@ -647,13 +647,13 @@ Oh my! All right. How long did you work on the article on cloning?
 Well, from start to finish, from the time it was assigned until it came out, it was about six months, and I spent about four of those months fairly heavy duty reporting.
 
 [00:46:20] Art Bell:  
-Yeah, that's a lot of research, no question about it. So then, tell us everything you know about cloning. I don't know how else to ask. I'm fascinated by the whole concept of cloning. I interviewed representative of the Raelian religion, and they claim that they're about to clone. Some are claiming they've actually already got a woman pregnant. So I don't know where they sit right now. Since the interview I did, that was oh I don't know two three weeks ago, and I'm sure you ran into them as you did your research. But in the whole cloning world right now, what's do you think we've already cloned?
+Yeah, that's a lot of research, no question about it. So then, tell us everything you know about cloning. I don't know how else to ask. I'm fascinated by the whole concept of cloning. I interviewed representative of the Raelian religion, and they claim that they're about to clone. Some are claiming they've actually already got a woman pregnant. So I don't know where they sit right now. Since the interview I did, that was oh I don't know two three weeks ago, and I'm sure you ran into them as you did your research. But in the whole cloning world right now, what's- do you think we've already cloned?
 
 [00:47:00] Brian Alexander:  
 Well, it's possible that we've cloned by accident.
 
 [00:47:03] Art Bell:  
-By accident.
+By accident?
 
 [00:47:04] Brian Alexander:  
 By accident. Let me just take a second and explain that there's an IVF procedure that's known as ICSI, and it stands for intracytoplasmic sperm injection. And what ICSI does is helps men who would otherwise be infertile helps them have babies by directly injecting sperm into the egg rather than relying on the sperm to get in there on their own. Now, when they do ICSI, they have a sort of a plate full of sperm. But there's also a cell type that hangs around sperm and in women it hangs around eggs. The cell type is called a cumulus cell. It's a little round cell.
@@ -710,7 +710,7 @@ In fact, there's no such thing as making a copy of a person.
 Well, then, what the heck are they talking about? I always understood it to be a precise replica that the DNA would be exactly the same. You say no.
 
 [00:49:24] Brian Alexander:  
-That's right. About one percent, one and a half percent of the DNA would be mitochondrial DNA, and all you need is one slight difference, and suddenly you've got.
+That's right. About 1%, 1.5% of the DNA would be mitochondrial DNA, and all you need is one slight difference, and suddenly you've got.
 
 [00:49:34] Art Bell:  
 Oh well, that's listen. That percentage is almost as big as the difference between humans and apes.
@@ -728,19 +728,19 @@ That's right. You would get a baby who shared an awful lot of traits with mom or
 Oh, you know it.
 
 [00:50:25] Brian Alexander:  
-Yeah, no kidding. So you would have definitely a different person, but that there's no doubt that a clone would share appearances and certain
+Yeah, no kidding. So you would have definitely a different person, but that there's no doubt that a clone would share appearances and certain-
 
 [00:50:35] Art Bell:  
 Traits. Yes, but the people who are laying down the money, and they are doing that now, aren't they?
 
 [00:50:39] Brian Alexander:  
-That's right, they are
+That's right, they are.
 
 [00:50:40] Art Bell:  
 To have clones of themselves for whatever their reason. They think they're getting an exact duplicate, and are they getting? Are they being sold that bill of goods, or are they being told the truth?
 
 [00:50:53] Brian Alexander:  
-In some cases, they are being sold that bill of goods, and other cases, people are saying, "Look, you're not going to get an exact duplicate, and they say, you know, we don't care. This is close enough for us. We understand this will be a unique individual, but at least the blueprint of the person that we loved that died tragically, for example, in many cases, will be the blueprint will be back with us, and we treasure those traits. That's some of what people are thinking. I did interview a couple of people who thought they were going to get their dead child back, literally, and they were resistant to the idea that that wouldn't happen for them. Now, in the case of infertile couples who just want to have a baby, they don't care if they have an exact duplicate. They just want to have a genetically related child. And for some infertile couples, cloning is the only way to do that.
+In some cases, they are being sold that bill of goods, and other cases, people are saying, "Look, you're not going to get an exact duplicate," and they say, you know, "We don't care. This is close enough for us. We understand this will be a unique individual, but at least the blueprint of the person that we loved that died tragically, for example, in many cases, will be the blueprint will be back with us, and we treasure those traits." That's some of what people are thinking. I did interview a couple of people who thought they were going to get their dead child back, literally, and they were resistant to the idea that that wouldn't happen for them. Now, in the case of infertile couples who just want to have a baby, they don't care if they have an exact duplicate. They just want to have a genetically related child. And for some infertile couples, cloning is the only way to do that.
 
 [00:51:48] Art Bell:  
 All right, there are of course many ethical and moral questions attendant to the whole concept of cloning, and I've got an article here by Rick Weiss, the Washington Post Service. I wonder if you've seen that.
@@ -761,7 +761,7 @@ Well, if it's a good guess, I mean that really is a moral ethical dilemma.
 Oh yeah, the safety issue of cloning is really the primary, the most I should say the most cogent argument against cloning, as far as I can tell. The fact is, this is risky.
 
 [00:52:50] Art Bell:  
-In fact, he says, let me just read this, and then I'll let you go on. Other leading animal cloners know, and we're talking about animals now. That behind the stunning stories of cloning successes in cows, sheep, goats, pigs, and mice, 95 to 97 percent of efforts still end in his word disaster.
+In fact, he says, let me just read this, and then I'll let you go on. Other leading animal cloners know, and we're talking about animals now. That behind the stunning stories of cloning successes in cows, sheep, goats, pigs, and mice, 95% to 97% of efforts still end in his word disaster.
 
 [00:53:09] Brian Alexander:  
 Well, that's right. I wouldn't necessarily use the word disaster. Let me explain a little bit about failure rates and so on.
@@ -782,7 +782,7 @@ Scientists and people who clone animals have a reasonable expectation of getting
 Mm-hmm.
 
 [00:53:39] Brian Alexander:  
-So you get a five. That's what's called a five percent efficiency rate or a five percent success rate. Now, most of those 100 eggs either won't divide, or will fail soon after dividing a couple of times. So they will never be implanted. They implant maybe 10 percent, maybe 10 out of 100 get implanted, and about five of those scientists would expect to be born alive. So when you sort of narrow down what the risks are and what the success rates are, you have to kind of be careful where you start. You know, you could say that if you implant 10, you get five, you have a 50 percent success rate, or you could say if you start with 100 eggs and you get five, you've got a 5 percent success rate. So you got to be a little bit careful about that. Now, as far as disasters are concerned, cows especially seem to have a problem with what's called the large cow syndrome or large calf syndrome. There's a problem of communication. At least the theory is there's a problem of communication between the embryo and then the developing fetus and the mother.
+So you get a five. That's what's called a 5% efficiency rate or a 5% success rate. Now, most of those 100 eggs either won't divide, or will fail soon after dividing a couple of times. So they will never be implanted. They implant maybe 10%, maybe 10 out of 100 get implanted, and about five of those scientists would expect to be born alive. So when you sort of narrow down what the risks are and what the success rates are, you have to kind of be careful where you start. You know, you could say that if you implant 10, you get five, you have a 50% success rate, or you could say if you start with 100 eggs and you get five, you've got a 5% success rate. So you got to be a little bit careful about that. Now, as far as disasters are concerned, cows especially seem to have a problem with what's called the large cow syndrome or large calf syndrome. There's a problem of communication. At least the theory is there's a problem of communication between the embryo and then the developing fetus and the mother.
 
 [00:54:54] Art Bell:  
 They're born too big.
@@ -809,7 +809,7 @@ All right, I tried desperately to get one of the first people who became vocal a
 I have spoken with Dr. Seed. Yes.
 
 [00:56:28] Art Bell:  
-Ah. Yes. Yes, and
+Ah. Yes. Yes, and-
 
 [00:56:30] Brian Alexander:  
 Well, I think Dr. Seed is largely out of the picture now. He made a stab at this a couple years ago and made a lot of headlines, and then apparently had some possible financing and that fell through. And as far as I know now, Dr. Seed's not working on cloning at all. He's actually turned his attention towards clinics for human rejuvenation, which he hopes to start a chain of clinics to do that rejuvenation.
@@ -821,16 +821,16 @@ In other words, making people younger,
 Making them younger, making them live longer.
 
 [00:57:07] Art Bell:  
-Boy, he lives right out there on the edge.
+Boy, he lives right out there on the edge, doesn't he?
 
 [00:57:10] Brian Alexander:  
 Yeah, he does.
 
 [00:57:13] Art Bell:  
-Who is who? Do you think will be the first to publicly clone?
+Who is- who do you think will be the first to publicly clone?
 
 [00:57:18] Brian Alexander:  
-To publicly,
+To publicly clone.
 
 [00:57:20] Art Bell:  
 Yeah. In other words, who's the closest right now? Do you suppose?
@@ -857,7 +857,7 @@ It is,
 Yeah,
 
 [00:58:47] Art Bell:  
-$5,000 per egg or per
+$5,000 per egg or per-
 
 [00:58:49] Brian Alexander:  
 Per donation cycle.
@@ -896,7 +896,7 @@ Yeah, well, it's been a science fiction notion, but it's also been sort of a the
 Well, if we're toying around with these ideas here in public, I mean, after all, you've interviewed these people who are all gangbusters to go and clone. If that's what's happening in public, then kind of like I live near Area 51 here, and you have to wonder with what we've got flying in the sky now. I don't know if you've ever seen a B-2. They're pretty exotic. Imagine what they've got, you know, up at the secret test site. So, if we imagine all of this publicly that you and I are openly talking about right now, what might be going on in secret labs behind closed doors?
 
 [01:02:35] Brian Alexander:  
-Well, you know, one of the things I say in the Wired story is that this could very easily have already been done in any of three hundred in vitro fertilization clinics around the world. I quote scientists saying that you need a good molecular biologist or a good cell biologist and an IVF doctor, and you could do it in a small closet. And in fact, you could do it, and nobody would really even know about it because it looks so much like other IVF procedures.
+Well, you know, one of the things I say in the Wired story is that this could very easily have already been done in any of 300 in vitro fertilization clinics around the world. I quote scientists saying that you need a good molecular biologist or a good cell biologist and an IVF doctor, and you could do it in a small closet. And in fact, you could do it, and nobody would really even know about it because it looks so much like other IVF procedures.
 
 [01:03:05] Art Bell:  
 So somebody with enough ego and enough money might have commissioned a lab, which might have already indeed done this.
@@ -917,13 +917,13 @@ All right, hold on. We're at the bottom of the hour. You could clone. You may ev
 At least that's where it used to be. We used to watch them grow, right? What a wonderful world! Welcome to the world of cloning. My guest is Brian Alexander, who writes for many magazines actually, but wrote an extensive article on cloning for Wired. He'll be right back. All right, more now on cloning for the remainder of this half hour. Brian Alexander is here with us. He wrote the article for Wired magazine. If you have questions for him, we will open the lines in this half hour and ask some questions. Brian, you're back on the air again. What was the most surprising thing to you when you took this job and then when you finally finished this job up and it went to press? What surprised you the most about the whole cloning thing?
 
 [01:06:41] Brian Alexander:  
-How many people, average everyday folks, were very interested in pursuing cloning. That's really what surprised me. I expected to find a few oddball characters and so on, but a lot of the people I talked to, or you know, your next door neighbors.
+How many people, average everyday folks, were very interested in pursuing cloning. That's really what surprised me. I expected to find a few oddball characters and so on, but a lot of the people I talked to are, you know, your next-door neighbors.
 
 [01:06:58] Art Bell:  
 Did you interview some of them, and what did they say?
 
 [01:07:01] Brian Alexander:  
-I interviewed as many people as I could find, and they told me stories about losing children to accidents. They told me stories about being married, being infertile, wanting to have children, having gone through three or four rounds of IVF, hope, and then having that dashed. They would like to try to use cloning then to do that. And
+I interviewed as many people as I could find, and they told me stories about losing children to accidents. They told me stories about being married, being infertile, wanting to have children, having gone through three or four rounds of IVF, hope, and then having that dashed. They would like to try to use cloning then to do that. And-
 
 [01:07:25] Art Bell:  
 Of that number of people, Brian, how many of them were under the misconception that cloning would produce an exact duplicate,
@@ -944,7 +944,7 @@ Yes, but there's nobody on the edge of that now.
 No, no.
 
 [01:08:12] Art Bell:  
-All right, I would like to let the audience ask a few questions as well, if you don't mind. First time caller, line. Where are you, please?
+All right, I would like to let the audience ask a few questions as well, if you don't mind. First-time caller line. Where are you, please?
 
 [01:08:18] Caller 10 (John):  
 Yes, sir. I'm here in Flagstaff, Arizona. My name is John.
@@ -986,16 +986,16 @@ So that if they had saved cellular material from Hitler, yeah, everybody always 
 Right.
 
 [01:09:27] Art Bell:  
-They could have. They could, in fact, create another within one, one and a half percent Hitler.
+They could have. They could, in fact, create another within 1%, 1.5% Hitler.
 
 [01:09:34] Brian Alexander:  
 Yeah, but you got to remember that the new baby Hitler may grow up and want to be a pacifist artist. I mean, you never know. I mean,
 
 [01:09:44] Art Bell:  
-What a crushing-
+What a crushing disappointment that would be.
 
 [01:09:45] Brian Alexander:  
-That would be. People would be very disappointed. People always use Michael Jordan. I've been asked the question about Michael Jordan in the past. There's a good chance that a clone of Michael Jordan wouldn't especially like basketball or even be very good at it.
+People would be very disappointed. People always use Michael Jordan. I've been asked the question about Michael Jordan in the past. There's a good chance that a clone of Michael Jordan wouldn't especially like basketball or even be very good at it.
 
 [01:09:57] Art Bell:  
 But the clone of Michael Jordan would be a real big tall guy.
@@ -1004,7 +1004,7 @@ But the clone of Michael Jordan would be a real big tall guy.
 Yeah, look a lot like Michael Jordan. Yeah, certainly.
 
 [01:10:03] Art Bell:  
-So I suppose that you could go for fifty Michael Jordans, and cultivate the one that seems to go for basketball.
+So I suppose that you could go for 50 Michael Jordans, and cultivate the one that seems to go for basketball.
 
 [01:10:11] Brian Alexander:  
 Well, if you could manage to get Michael Jordan to give up his cells, you could do it.
@@ -1049,10 +1049,10 @@ A correlation between the search for immortality with mankind and the want to re
 Okay. Well, the answer is simple. Right, Brian? It doesn't fit in. This is not, at least yet, immortality.
 
 [01:11:34] Brian Alexander:  
-Well, right, but he's on to something here because there is a new branch of biotechnology called rejuvenative medicine, and that involves the cloning of organs. In other words, they'll use one of my cells and they'll use the same procedure they would use to make a clone of a person, and they would eventually try to direct those cells to make new liver tissue
+Well, right, but he's on to something here because there is a new branch of biotechnology called rejuvenative medicine, and that involves the cloning of organs. In other words, they'll use one of my cells and they'll use the same procedure they would use to make a clone of a person, and they would eventually try to direct those cells to make new liver tissue-
 
 [01:11:57] Art Bell:  
-Or a new heart or a new
+Or a new heart or a new-
 
 [01:11:59] Brian Alexander:  
 Heart so on. There's been some speculation. I wrote another story for Wired, that came out about a year ago, called "Don't Die, Stay Pretty," and it. Part of that story revolved around this concept of being able to essentially check yourself in to have replacement organs made and extend lifespan that way.
@@ -1091,7 +1091,7 @@ I am in the tiny town of Prairie View, Kansas.
 All right.
 
 [01:12:51] Caller 12:  
-My question kind of revolved around your last suggestion on cloning organs. Contrary to what Dr. Day thinks, I think organ transplantation is about the best thing we've got at the moment, and you know, it's definitely not a disaster. I being a lucky recipient of one, and I'm curious as to who is working on transplanting cloned organs and who's using the lattice work to create, you know, structure for organs to grow on. The last I heard, it was coming along well with bladders and ears and things with cartilage and was learning how it was going with kidneys.
+My question kind of revolved around your last suggestion on cloning organs. Contrary to what Dr. Day thinks, I think organ transplantation is about the best thing we've got at the moment, and you know, it's definitely not a disaster. I being a lucky recipient of one, and I'm curious as to who is working on transplanting cloned organs and who's using the lattice work to create, you know, structure for organs to grow on. The last I heard, it was coming along well with bladders and ears and things with cartilage and was wondering how it was going with kidneys.
 
 [01:13:33] Brian Alexander:  
 Kidneys are slightly more complex organ,
@@ -1130,7 +1130,7 @@ You want to. You need. You need to create stem cells and then try to direct thos
 Do you think, Brian, the Bush administration is going to put the clamps on this? What's going on with our government? We have not passed laws against it. Will we?
 
 [01:15:22] Brian Alexander:  
-Well, you know that's a that's the sixty million dollar question at the moment, Art.
+Well, you know that's a that's the $60 million question at the moment, Art.
 
 [01:15:26] Art Bell:  
 At least that much.
@@ -1166,7 +1166,7 @@ That turns out to not be a problem. Dolly has lived a perfectly normal life. She
 Really.
 
 [01:17:20] Brian Alexander:  
-Yep, and the cloned mice have lived up to thirty percent longer than the normal mouse lifespan.
+Yep, and the cloned mice have lived up to 30% longer than the normal mouse lifespan.
 
 [01:17:26] Art Bell:  
 All right. I think what I heard you talk about were some people pronounce telomeres are.
@@ -1178,7 +1178,7 @@ That's right.
 All right. These were supposedly a virtually kind of like a fuse on a firecracker. Only instead of the firecracker going off when you run out of length of these telomeres, you die.
 
 [01:17:45] Brian Alexander:  
-Well, that's you know that's the idea. What happens is cells die. They have cells have a certain number of divisions they can go through, and with every division you sort of.
+Well, that's you know that's the idea. What happens is cells die. They have- cells have a certain number of divisions they can go through, and with every division you sort of.
 
 [01:17:56] Art Bell:  
 The telomeres measure how many divisions, basically.
@@ -1199,7 +1199,7 @@ If I were to seat you in front of a congressional committee, trying to decide wh
 I'd say, well, I mean, should we be able to clone people?
 
 [01:18:37] Art Bell:  
-How should we proceed? In other words, should this be carefully controlled by the government experimentally? Should all the should be as it is now, where virtually anybody can do anything they want, or something in between?
+How should we proceed? In other words, should this be carefully controlled by the government experimentally? Should it be as it is now, where virtually anybody can do anything they want, or something in between?
 
 [01:18:51] Brian Alexander:  
 I think it ought to be about the way it is now, because currently the FDA has a ruling that says that if you want to try to clone a human being, you have to file what's called an investigational new drug application. Now that is of dubious legal standing, and if anybody were to challenge it may very well fall. But do we really want the government to be involved directly in the practice of medicine? Currently, the government does not regulate, to a large degree anyway, the practice of medicine. You're free to go to your doctor, and he's free to try things on you if you agree to it and you have informed consent, and so on. If you regard cloning as a potential IVF procedure, for example, for infertile couples, suddenly you know the government is giving approval to that or not approval to that. That is what they do in Great Britain. There is an authority, a board, that decides what kind of IVF procedures are legal and what kind aren't. And that's the kind of thing that we want to.
@@ -1229,7 +1229,7 @@ And it's a probable, a fairly probable nightmare as well.
 Well, I would consider it a possible nightmare. I would not necessarily consider it a probable nightmare.
 
 [01:21:34] Art Bell:  
-We might have time for one more wild card line. You're on the air with Brian Alexander. Hi, first time callers, area code 775-727-1222. Merle, hold on. I'm going to have to take that out. We don't use all of your name.
+We might have time for one more wildcard line. You're on the air with Brian Alexander. Hi, first-time callers, area code 775-727-1222. Merle, hold on. I'm going to have to take that out. We don't use all of your name.
 
 [01:21:50] Caller 14 (Merle):  
 I will.
@@ -1250,7 +1250,7 @@ I got two questions. One, I just want to refer to in 1990, a news report about n
 Sir, we're talking about cloning. Yes, yes, yes. We're talking about cloning. So, do you have a question about cloning?
 
 [01:22:21] Caller 14 (Merle):  
-Yes, the resident pup, I should say, in Area 51. You had a news article or a letter that you wrote
+Yes, the resident pup, I should say, in Area 51. You had a news article or a letter that you wrote-
 
 [01:22:30] Art Bell:  
 Oh, about cloning.
@@ -1262,7 +1262,7 @@ Yes, yes, yes.
 Yes.
 
 [01:22:33] Caller 14 (Merle):  
-That the character R. D. Bean was transferred through cloning.
+That the character or the being was transferred through cloning.
 
 [01:22:37] Art Bell:  
 Yeah. All right. Actually, he's right. I read a letter that indicated that at the infamous Area 51, that's fairly near me, there had been. You know, we were talking about our government a moment ago. It's almost hard to believe that our own government could resist the temptation to experiment in this area for all kinds of reasons, Brian. One of them would be, of course, the perfect soldier. Somebody with a very strong physical traits. Somebody psychologically predisposed to being kind of violent. You know, somebody who would go out there and kill and break things.
@@ -1292,7 +1292,7 @@ Thank you, Art.
 Take care, my friend. Bye. Guess what? We're going to open lines, folks.
 
 [01:26:52] Art Bell:  
-Are you ready? We're going to do it. We're going to open lines, everybody, and that means that you can talk about anything you want. But I'm going to tell you right up front what I'm looking for is the weird. I'm looking for those who claim to be the Antichrist. Then you ought to see my email right now. Art, you've got to interview him. It'll be the coup of the century. Art, don't you dare interview him. He'll take your soul. He'll suck your soul away from you. I'm getting lots of email like that. And by the way, Kathleen Keating's web page is part of it's up on ours right now, so you can check it out and see what Kathleen Keating said about the Antichrist on my website right now under What's New. All right, prepare thyself for here comes open lines, and I can't guarantee what's going to happen. I never can. But I am looking for those who claim to be the Antichrist. I am looking for time travelers. I am looking for the truly bizarre. We'll see what we get. You've got the numbers. We'll get underway in a moment. Yesterday, a lady called, and I boy did I agree with her. All of these school shootings have been boys, not girls. Well, not even 24 hours later, the Associated Press reports an eighth-grade girl shot a 13-year-old female classmate during lunch at a Roman Catholic school Wednesday before being subdued by the school administrator. She's alive, and I guess she's okay. But she's been shot, and by a female, by a girl at that. And then the one other thing that I wanted to get out to you tonight, because I thought it was quite striking, and I note the mainstream press doesn't seem to be exactly jumping on this, is the following. Forget the fact that some fifteen hundred assorted nuts, bolts, and chunks may rain down upon the earth when Russia's vintage space station Mir plummets home again in about ten days. It's the mutant space fungus that we should first fret about. After fifteen years of festering away in various air ducts, control panels aboard the old orbiter, some mystery mold is also along for the ride. Yuri Karash said yesterday at a press conference in Moscow, "Quote: I cannot overstate this. A realistic problem exists. End quote. A former cosmonaut, now journalist, former cosmonaut, mind you, he became unnerved after reviewing Mir documents at the city's 38-year-old Institute of Medical and Biological Problems, which once designed a life support system for heavy interplanetary ships. In other words, this is no lightweight. This is a former cosmonaut who ought to know what he's talking about. Saying, forget about the hardware. Worry about what's growing on Mir because it's coming down with Mir. All right. Let's see what awaits out there in the vast unknown. East of the Rockies, you are on the air. Hello. On the air. Yes, on the air. Turn your radio off.
+Are you ready? We're going to do it. We're going to open lines, everybody, and that means that you can talk about anything you want. But I'm going to tell you right up front what I'm looking for is the weird. I'm looking for those who claim to be the Antichrist. Then you ought to see my email right now. Art, you've got to interview him. It'll be the coup of the century. Art, don't you dare interview him. He'll take your soul. He'll suck your soul away from you. I'm getting lots of email like that. And by the way, Kathleen Keating's web page is part of it's up on ours right now, so you can check it out and see what Kathleen Keating said about the Antichrist on my website right now under What's New. All right, prepare thyself for here comes open lines, and I can't guarantee what's going to happen. I never can. But I am looking for those who claim to be the Antichrist. I am looking for time travelers. I am looking for the truly bizarre. We'll see what we get. You've got the numbers. We'll get underway in a moment. Yesterday, a lady called, and I boy did I agree with her. All of these school shootings have been boys, not girls. Well, not even 24 hours later, the Associated Press reports an eighth-grade girl shot a 13-year-old female classmate during lunch at a Roman Catholic school Wednesday before being subdued by the school administrator. She's alive, and I guess she's okay. But she's been shot, and by a female, by a girl at that. And then the one other thing that I wanted to get out to you tonight, because I thought it was quite striking, and I note the mainstream press doesn't seem to be exactly jumping on this, is the following. Forget the fact that some 1,500 assorted nuts, bolts, and chunks may rain down upon the earth when Russia's vintage space station Mir plummets home again in about ten days. It's the mutant space fungus that we should first fret about. After fifteen years of festering away in various air ducts, control panels aboard the old orbiter, some mystery mold is also along for the ride. Yuri Karash said yesterday at a press conference in Moscow, quote: "I cannot overstate this. A realistic problem exists." End quote. A former cosmonaut, now journalist, former cosmonaut, mind you, he became unnerved after reviewing Mir documents at the city's 38-year-old Institute of Medical and Biological Problems, which once designed a life support system for heavy interplanetary ships. In other words, this is no lightweight. This is a former cosmonaut who ought to know what he's talking about. Saying, forget about the hardware. Worry about what's growing on Mir because it's coming down with Mir. All right. Let's see what awaits out there in the vast unknown. East of the Rockies, you are on the air. Hello. On the air. Yes, on the air. Turn your radio off.
 
 [01:30:00] Caller 15 (Christie):  
 Oh yeah, I was just getting ready to do that. Actually, I'm trying to find the volume button here.
@@ -1361,7 +1361,7 @@ Yeah, she never knew the person who told me. She's gone now, so I can't have her
 But when you say cataclysmic events, what kind of magnitude are we talking about here?
 
 [01:31:17] Caller 15 (Christie):  
-We're talking about a world change. I do believe. It's said that I was to be fighting in this. This person did
+We're talking about a world change. I do believe. It's said that I was to be fighting in this. This person did-
 
 [01:31:25] Art Bell:  
 Fighting.
@@ -1460,7 +1460,7 @@ Horrible. All right. Well, you know, the apple doesn't fall that far from the tr
 God, do you think that I'm? I'm not. Well,
 
 [01:34:16] Art Bell:  
-I'm. All right. I'll tell you what. Here's what I want you to do for me.
+I'm telling you. All right. I'll tell you what. Here's what I want you to do for me.
 
 [01:34:19] Caller 15 (Christie):  
 Okay, please.
@@ -1535,13 +1535,13 @@ Well, I get free coffees a lot. That's one of the perks.
 I'm sure you do.
 
 [01:35:32] Caller 16 (Judge):  
-Yeah, but
+Yeah, but-
 
 [01:35:34] Art Bell:  
 They probably take you away from gas pumps and stuff.
 
 [01:35:39] Caller 16 (Judge):  
-Yeah. Well, it's I'm sort of like the opposite of the antichrist. You know, and Kathleen put out a lot of stuff the other night that well, there was a
+Yeah. Well, it's I'm sort of like the opposite of the antichrist. You know, and Kathleen put out a lot of stuff the other night that well, there was a-
 
 [01:35:48] Art Bell:  
 Good person, Kathleen.
@@ -1631,7 +1631,7 @@ A lot of your callers. For instance, most Christians in this country believe tha
 I think that's mostly the born again group, isn't it?
 
 [01:38:26] Caller 17 (Dennis):  
-Mostly, but there's a lot of those in this country. And
+Mostly, but there's a lot of those in this country. And-
 
 [01:38:30] Art Bell:  
 Well, yes, there are sucked up like a vacuum cleaner. Go on.
@@ -1667,7 +1667,7 @@ Let me turn my radio down.
 Oh, right away. Do that right away. Everybody, have your radios next to you so you can turn them down right away. I'm doing fine.
 
 [01:39:40] Caller 18:  
-Yeah, I'm. I'm called to explain.
+Yeah, I'm calling to explain.
 
 [01:39:44] Art Bell:  
 Turn your radio off.
@@ -1757,7 +1757,7 @@ Yes, I am.
 Oh, you are.
 
 [01:41:53] Caller 18:  
-I was an experiment that was conducted and
+I was an experiment that was conducted and-
 
 [01:41:57] Art Bell:  
 Which was a failure or a success.
@@ -1793,7 +1793,7 @@ I was supposed to be a new hybrid that looks like a human, has all the attribute
 So, in what way are you screwed up?
 
 [01:42:56] Caller 18:  
-It didn't. It. I don't. I'm not sure. It just didn't turn out right. But I am. I am constantly bombarded by sightings of UFOs that I can't. I can't readily explain why they keep. Keep in check on me, even though I'm a failed experiment. But maybe they're trying.
+It didn't. It- I don't know. I'm not sure. It just didn't turn out right. But I am. I am constantly bombarded by sightings of UFOs that I can't. I can't readily explain why they keep. Keep in check on me, even though I'm a failed experiment. But maybe they're trying.
 
 [01:43:16] Art Bell:  
 Maybe they're trying to destroy you.
@@ -1817,7 +1817,7 @@ It's possible. You never know. But as far as the chupacabra goes, it's the same 
 Name one lovable pet-like quality of a chupacabra.
 
 [01:43:50] Caller 18:  
-Uh huh. And
+Uh huh. And-
 
 [01:43:51] Art Bell:  
 No, I said name one lovable pet-like quality of a chupacabra.
@@ -1862,7 +1862,7 @@ Oh, I know. You're talking about Dean Kamen's thing. There's, they show a pictur
 Right.
 
 [01:44:47] Art Bell:  
-Well, you know, great if it's hydrogen powered, but first of all, the thing doesn't look stable at all to me. That's number one. Does it look stable to you?
+Well, you know, great if it's hydrogen powered, but first of all, the thing doesn't look stable at all to me. That's number one. Does it look stable at all to you?
 
 [01:44:55] Caller 19 (Al):  
 Gyro stabilized.
@@ -1925,7 +1925,7 @@ Okay. What in those areas? What's the like the volcano activity like there? I wa
 All right, sir. I don't know. It's a secret. Richard would have to tell you. I really I don't know the answer to it. I'm sorry. I don't think there are active volcanoes on Mars. But then again, I didn't think there was water either.
 
 [01:49:03] Art Bell:  
-Indeed, I do, and listen tonight as they come out one after another. We're into open lines. Anything you want to talk about is fair game, but I am looking for the odd. Those claiming to be the Antichrist, time travelers, Area 51 employees, the usual crop of strangeness, all of that. We're open for all of it, and of course anything else you want to talk about right here. Now back into the unknown we go. First time caller line, you're on the air. Hi.
+Indeed, I do, and listen tonight as they come out one after another. We're into open lines. Anything you want to talk about is fair game, but I am looking for the odd. Those claiming to be the Antichrist, time travelers, Area 51 employees, the usual crop of strangeness, all of that. We're open for all of it, and of course anything else you want to talk about right here. Now back into the unknown we go. First-time caller line, you're on the air. Hi.
 
 [01:49:39] Caller 21 (Linda):  
 Hi, this is Linda.
@@ -2021,7 +2021,7 @@ So suppose something happened and you were suddenly in charge. You had to take c
 I don't know what I do. That's see, that's what I'm really worried about is hearing about things. Who knows what's going to happen? Is are there going to be missing things when he gets into his teens? You know, are we going to? We've joked about this, thinking that we'd hear about animal mutilations happening, and maybe you know. But now that I'm hearing more about this, that there's you know, there's maybe others out there. I would want to know what I'd have to do if I found absolute proof that that you really have.
 
 [01:52:30] Art Bell:  
-Well, you know, I mean, most five-year-olds are just sort of pulling stuff off coffee tables and you know, causing that and little Damien's gouging out eyes and taking care of cats
+Well, you know, I mean, most five-year-olds are just sort of pulling stuff off coffee tables and you know, causing that and little Damien's gouging out eyes and taking care of cats-
 
 [01:52:41] Caller 21 (Linda):  
 And doesn't really seem to have a soul. You kind of look at him, you know, compared to because there's my niece is the same exact age.
@@ -2042,7 +2042,7 @@ Let me write that down. Wow, this is really. Anyway, I really consider this a pr
 Well, it's very much talking to you. I'm a little worried for you.
 
 [01:53:12] Caller 21 (Linda):  
-I also wanted to you if Kathleen Keating had any type of advice, you know how you'd handle this if I did find maybe something in his hairline when I babysat him or you know
+I also wanted to ask you if Kathleen Keating had any type of advice, you know how you'd handle this if I did find maybe something in his hairline when I babysat him or you know-
 
 [01:53:25] Art Bell:  
 Sound like numbers.
@@ -2099,7 +2099,7 @@ So you can still see it all. All right.
 All right.
 
 [01:54:14] Art Bell:  
-And maybe that'll help out a lot of other people at the same time. Want to remind you, by the way, I'm not going to be here this Friday night, Saturday morning. I want to say this again. I'm going to be down in California at the Radio and Records Talk Radio Convention, where I understand that I will be mano a mano with a certain reporter back east named Matt Drudge. Should be interesting. Matt's had a lot to report about me and many others, and I'm kind of looking forward to line, you're on the air. Hello.
+And maybe that'll help out a lot of other people at the same time. Want to remind you, by the way, I'm not going to be here this Friday night, Saturday morning. I want to say this again. I'm going to be down in California at the Radio and Records Talk Radio Convention, where I understand that I will be mano a mano with a certain reporter back east named Matt Drudge. Should be interesting. Matt's had a lot to report about me and many others, and I'm kind of looking forward to it. Wildcard line, you're on the air. Hello.
 
 [01:54:48] Caller 22 (Marilyn):  
 Hi, Art. Hi. This is Marilyn outside of Memphis in Byhalia, Mississippi.
@@ -2162,10 +2162,10 @@ Davis, South Carolina. Well, it's not too controversial. Maybe it is. Maybe it's
 Yeah. Well, the HAARP system, sir, is designed to not go into outer space. It's designed to actually either burn a hole in the ionosphere, or reflect from the ionosphere, coming back to Earth to look for tunnels and bunkers and that sort of thing, or to cause the ionosphere to change in some way, but not to go into space. Now, of course, once Mir crosses that line, I suppose HAARP could take a shot at it.
 
 [01:58:08] Caller 23:  
-Yeah, it's possible. Just one other thing, I was coming across some stuff that I seen the other day. I reminisced back about Carl Sagan. It's been 20 years since Carl Sagan came out with Cosmos, and for me, 20 years really gave me he just explained things the universe so eloquently
+Yeah, it's possible. Just one other thing, I was coming across some stuff that I seen the other day. I reminisced back about Carl Sagan. It's been 20 years since Carl Sagan came out with Cosmos, and for me, 20 years really gave me he just explained things the universe so eloquently.
 
 [01:58:30] Art Bell:  
-Was the magic, of course, of Carl Sagan, that he could take hard science and he could explain it so that everybody understood it. The person closest to that now, I think, and there probably are several, but Dr. Michio Kaku is probably the closest. Now, if we could find another astronomer like Carl Sagan with the abilities, the vocal abilities Carl Sagan had, that would really be something, wouldn't it? West of the Rockies, you're on the air. Hi. All right.
+Well, that was the magic, of course, of Carl Sagan, that he could take hard science and he could explain it so that everybody understood it. The person closest to that now, I think, and there probably are several, but Dr. Michio Kaku is probably the closest. Now, if we could find another astronomer like Carl Sagan with the abilities, the vocal abilities Carl Sagan had, that would really be something, wouldn't it? West of the Rockies, you're on the air. Hi. All right.
 
 [01:59:00] Caller 24 (Noon):  
 How you doing?
@@ -2174,7 +2174,7 @@ How you doing?
 I'm all right. Where are you?
 
 [01:59:02] Caller 24 (Noon):  
-This is Noon. I'm calling from Central California, listening to you on KSRO.
+This is Noon. I'm calling from Santa Rosa, California, listening to you on KSRO.
 
 [01:59:06] Art Bell:  
 Yes, sir.
@@ -2270,7 +2270,7 @@ Well, in 1986, I was working at a sawmill, and I was working swing shift, and I 
 Yeah.
 
 [02:02:46] Caller 24 (Noon):  
-And as I was heading home, and I was just passing the cemetery, there's a long kind of upslope to the road, you know, heading like uphill, and it's a straightaway, so you can see a good hundred and as I was driving up that hill, I managed to look up because I had my high beams on because it's very dark out there, dark and pretty damn spooky. And I noticed what, for the life of me, looked like a big earthworm. It was kind of a whitish gray.
+And as I was heading home, and I was just passing the cemetery, there's a long kind of upslope to the road, you know, heading like uphill, and it's a straightaway, so you can see a good 100, 200 yards. And as I was driving up that hill, I managed to look up because I had my high beams on because it's very dark out there, dark and pretty damn spooky. And I noticed what, for the life of me, looked like a big earthworm. It was kind of a whitish gray.
 
 [02:03:20] Art Bell:  
 When you say big, how big?
@@ -2291,7 +2291,7 @@ Now, yeah, I just had a stupid bug land on my coffee a little while ago, and it 
 I was driving rather, you know, rather slow because I was tired, and I was pulling green chain, which hard work, and I was heading home. And when I saw that, I punched it to the accelerator, the floor. And the funny thing is, is that the next day I read in the newspaper down there in Santa Rosa they had the county fair going on at the time, and there was a couple dozen people that saw two or three of these things, the same thing.
 
 [02:04:05] Art Bell:  
-I'm surprised
+I'm surprised-
 
 [02:04:05] Caller 24 (Noon):  
 They looked like earthworms. They were moving like earthworms.
@@ -2303,7 +2303,7 @@ I'm surprised. I'm surprised you even thought you could get away from a skyworm.
 Well, thankfully it was heading from left to right as I was driving past, and thankfully it didn't follow me. Scared the bejeebers out of me. That's for sure.
 
 [02:04:21] Art Bell:  
-All right, sir, I really appreciate the call. Thank you. Any other skyworm sightings out there? That's something the size of a two-lane highway, flying in the sky, a worm. You look up through your windshield, and here comes a worm, a giant skyworm. Anybody else out there? First time caller line, you're on the air. Hi.
+All right, sir, I really appreciate the call. Thank you. Any other skyworm sightings out there? That's something the size of a two-lane highway, flying in the sky, a worm. You look up through your windshield, and here comes a worm, a giant skyworm. Anybody else out there? First-time caller line, you're on the air. Hi.
 
 [02:04:45] Caller 25 (Jeff):  
 Hi, Art. How are you doing?
@@ -2432,7 +2432,7 @@ Okay, thank you.
 All right, you're welcome. They're probably not going to be able to help you out because it's a very very old song. I'll play it for you a little later this morning, and maybe that'll help you hum it for the guy. I'm Art Bell. This is Coast to Coast AM.
 
 [02:09:47] Art Bell:  
-You know that reminds me. This song, by the way, will get into your head and you'll be dreaming about it before you know it. I want to test the international line. We're in current discussions with the telephone company, trying to get all this straightened out. Now, if you're somewhere else in the world, I don't care where you are, try the international line for us. Would you please? All you do is call the AT&T operator and have her call 800-893-0903. So if people in all parts of the world right now would please try this for me, I'd be deeply, deeply appreciative. Again, call the AT&T operator and have her call 800-893-0903 and let's see what we get on the international line. Okay. All right, we're about to go back to open lines. However, just one more time, I want to say this because I think the international line is dysfunctional. We have done a very interesting thing. We have taken the tasty Canadians and moved them from the international line to respectively the east and west of the Rockies line, along with Americans. So then now all we have is the international line, supposedly international for the rest of the world. But I have my doubts. The phone company is working very hard on this. They have software that is supposed to allow this to occur, but I have serious doubts. So tonight I'm going to test the international line, and I have a feeling it's dysfunctional. One more time, I don't care where you are in the world. What I want you to do is call the AT&T operator free call. It's absolutely free. Call the AT&T operator, Korea, Japan, Europe, South America. It doesn't matter, and have her call 800-893-0903. Once again, 800-893-0903. Now, if you find that you're unable to get through on the international line, what I would like you to do is email me and tell me you couldn't get through, and in that way we will go to the phone company and say, "See, it's not working." So the way you would email me to let me know is to send fire me off some email. Let me know what country you're in. My email address is `artbell@mindspring.com`. That's A-R-T-B-E-L-L at `mindspring.com`. We'll use that address only for this. `artbell@mindspring.com`, and let me know what country you're in and the fact that you could not get through on the international line. Or give it a shot and get through. Either way, before the night is out, we will know. And in the morning, we will talk to the telephone company, who you would think would treat somebody with a last name like Bell a little better. East of the Rockies, you're on the air. Hello.
+You know that reminds me. This song, by the way, will get into your head and you'll be dreaming about it before you know it. I want to test the international line. We're in current discussions with the telephone company, trying to get all this straightened out. Now, if you're somewhere else in the world, I don't care where you are, try the international line for us. Would you please? All you do is call the AT&T operator and have her call 800-893-0903. So if people in all parts of the world right now would please try this for me, I'd be deeply, deeply appreciative. Again, call the AT&T operator and have her call 800-893-0903 and let's see what we get on the international line. Okay. All right, we're about to go back to open lines. However, just one more time, I want to say this because I think the international line is dysfunctional. We have done a very interesting thing. We have taken the tasty Canadians and moved them from the international line to respectively the east and west of the Rockies line, along with Americans. So then now all we have is the international line, supposedly international for the rest of the world. But I have my doubts. The phone company is working very hard on this. They have software that is supposed to allow this to occur, but I have serious doubts. So tonight I'm going to test the international line, and I have a feeling it's dysfunctional. One more time, I don't care where you are in the world. What I want you to do is call the AT&T operator. It's a free call. It's absolutely free. Call the AT&T operator, Korea, Japan, Europe, South America. It doesn't matter, and have her call 800-893-0903. Once again, 800-893-0903. Now, if you find that you're unable to get through on the international line, what I would like you to do is email me and tell me you couldn't get through, and in that way we will go to the phone company and say, "See, it's not working." So the way you would email me to let me know is to send fire me off some email. Let me know what country you're in. My email address is `artbell@mindspring.com`. That's A-R-T-B-E-L-L at `mindspring.com`. We'll use that address only for this. `artbell@mindspring.com`, and let me know what country you're in and the fact that you could not get through on the international line. Or give it a shot and get through. Either way, before the night is out, we will know. And in the morning, we will talk to the telephone company, who you would think would treat somebody with a last name like Bell a little better. East of the Rockies, you're on the air. Hello.
 
 [02:12:44] Caller 27:  
 Hey, how you doing, Art?
@@ -2495,10 +2495,10 @@ And has been since about age four or five.
 Do all of you remember this abduction?
 
 [02:13:45] Caller 27:  
-You know what? I don't remember all the details. I've woke up with the sleep paralysis kind of thing. Yeah. I'm positive somebody's there, but paralyzed so much that I'm blinded. I can't even open my eyes. And
+You know what? I don't remember all the details. I've woke up with the sleep paralysis kind of thing. Yeah. I'm positive somebody's there, but paralyzed so much that I'm blinded. I can't even open my eyes. And-
 
 [02:13:59] Art Bell:  
-Well, why do do you think that she was abducted as well?
+Well, why do you think that she was abducted as well?
 
 [02:14:04] Caller 27:  
 Well, because I've well, I was watching a TV program and they had an artist depiction of a gray on the program.
@@ -2525,10 +2525,10 @@ What do they need?
 Yes, what do they need? You said you saw a gray on TV. So I've seen lots of grays. What do they need?
 
 [02:14:54] Caller 27:  
-I don't know
+I don't know what you mean.
 
 [02:14:56] Art Bell:  
-What you mean. What do they need? When you look at a gray and you consider a gray and you sit there, Oh, they got no hair. There you go.
+What do they need? When you look at a gray and you consider a gray and you sit there, Oh, they got no hair. There you go.
 
 [02:15:01] Caller 27:  
 They need hair. Yeah. So.
@@ -2675,7 +2675,7 @@ I couldn't even begin to fathom that.
 Probably about that much fiber.
 
 [02:19:26] Caller 28 (Anthony):  
-I do know though that that was probably that was the most fiber cable optic interface system, the biggest one I've ever seen before, and I've been doing this for about fifteen twenty years. So.
+I do know though that that was probably that was the most fiber cable optic interface system, the biggest one I've ever seen before, and I've been doing this for about 15, 20 years. So.
 
 [02:19:42] Art Bell:  
 All right. Well, listen. I really appreciate your call all the way from Germany and also the Area 51 info. We put it together. You know, a little piece at a time.
@@ -2684,7 +2684,7 @@ All right. Well, listen. I really appreciate your call all the way from Germany 
 No problem, Art. You guys have a good day. Keep up the good work.
 
 [02:19:53] Art Bell:  
-Thank you, and take care. All right, there you have it, Germany. And he was at Area 51, where there's more fiber than he's ever seen in his whole life. And this guy works for Sprint or worked for Sprint. Ha ha ha ha. Yes. First time caller line. You're on the air. Hello.
+Thank you, and take care. All right, there you have it, Germany. And he was at Area 51, where there's more fiber than he's ever seen in his whole life. And this guy works for Sprint or worked for Sprint. Ha ha ha ha. Yes. First-time caller line. You're on the air. Hello.
 
 [02:20:09] Caller 29 (Sarah):  
 Hi, Art. Great to have you back.
@@ -2741,7 +2741,7 @@ How everything was the end of the world. If people hated you, then you were neve
 No, no, it wasn't that way for me. I was wrapped up in radio and girls, and I spent a disproportionate amount of my day every day thinking about girls. Well, that's what I remember as a teenager.
 
 [02:21:47] Caller 29 (Sarah):  
-Oh yeah, especially for young boys. But
+Oh yeah, especially for young boys. But-
 
 [02:21:49] Art Bell:  
 Yeah, absolutely.
@@ -2750,13 +2750,13 @@ Yeah, absolutely.
 I don't know. The more I think, if you look at all these, they're so stereotypical. Most of these kids, if they weren't from a broken home and they were isolated from their family, the kids picked on them. They just had so many things they should have been in psychological treatment.
 
 [02:22:05] Art Bell:  
-I know, but there's about ten million miles of difference from somebody who is disturbed or emotionally distraught or even depressed, and somebody who walks around with a smile on their face, killing.
+I know, but there's about 10 million miles of difference from somebody who is disturbed or emotionally distraught or even depressed, and somebody who walks around with a smile on their face, killing.
 
 [02:22:18] Caller 29 (Sarah):  
 Well, there is, but when you get to that young, I don't know that the line is that distinct for them.
 
 [02:22:24] Art Bell:  
-I remember
+I remember-
 
 [02:22:24] Caller 29 (Sarah):  
 They don't know the difference.
@@ -2783,7 +2783,7 @@ Yeah, but it's never in a loving context. No. In general, I mean, there's a lot 
 Oh, I hated a lot of places.
 
 [02:23:22] Caller 29 (Sarah):  
-And so we're all, you know, most all of these kids were. And
+And so we're all, you know, most all of these kids were. And-
 
 [02:23:26] Art Bell:  
 I know, but you're talking about most of the teenage population of America. I hate my parents. I hate my school. I hate this stupid little town. I want to go someplace real. I mean, that's every teenager.
@@ -2876,10 +2876,10 @@ Because you're afraid of dying.
 Drive off the road, basically. That's right. No other cars on the road, and I was actually driving along slowly, kind of enjoying myself with the serenity of the whole atmosphere. And I had my window open. It wasn't terribly cold. And on the other side of the median, on the other side of the road where traffic should be heading in the opposite direction, right. All of a sudden, what appeared pacing me on the other side of the road were what seemed to be very bright white headlights that were pacing me at the exact same speed.
 
 [02:27:56] Art Bell:  
-You mean to say, going in the same direction, same on the wrong side of the road.
+You mean to say, going in the same direction, same speed?
 
 [02:28:00] Caller 30:  
-Oh man, same direction.
+On the wrong side of the road. Oh man, same direction.
 
 [02:28:01] Art Bell:  
 All right.
@@ -2891,7 +2891,7 @@ And I was looking across at this, and I slowed way down, and this, what I though
 Well, at least you have that together. I might have thought for a moment, oh my god, I'm on the wrong side of the road.
 
 [02:28:18] Caller 30:  
-Well. Anyway, yes, you have the talent for putting people at ease. By the way, thank you. Anyway, this what I thought was a car was just pacing me, and I sped up and slowed down at certain points. This is going on for, you know, about five to seven minutes or so, and then I realized that these lights were pretty high off the road, not quite treetop height, but I'd probably guesstimate it maybe fifteen twenty feet high. Even oh, like higher than a car. I thought you know trucks can't fit on this road. It's just not made for it. It's cars only, no trucks. And as I was slowing down, I was watching this car, thinking, oh my God, we're going to have a head-on collision. It disappeared. It just suddenly stopped.
+Well. Anyway, yes, you have the talent for putting people at ease. By the way, thank you. Anyway, this what I thought was a car was just pacing me, and I sped up and slowed down at certain points. This is going on for, you know, about five to seven minutes or so, and then I realized that these lights were pretty high off the road, not quite treetop height, but I'd probably guesstimate it maybe 15, 20 feet high. Even oh, like higher than a car. I thought you know trucks can't fit on this road. It's just not made for it. It's cars only, no trucks. And as I was slowing down, I was watching this car, thinking, oh my God, we're going to have a head-on collision. It disappeared. It just suddenly stopped.
 
 [02:29:03] Art Bell:  
 Poof.
@@ -2903,7 +2903,7 @@ Poof. Gone. And I slowed down, looked back. It was gone, and I also realized on 
 So it was a ghost car, or a ghost. But that's not it. All right. Well, then hold on, and we'll get to it, along with Dean Kamen's IT, I guess, shortly. Dean Kamen next year. This caller right after the break. I'm Art Bell, and this is Coast to Coast AM.
 
 [02:31:19] Art Bell:  
-Yeah, and I'm very serious about this international line thing. Let me try one more time. I don't care where you are in the world. We've confirmed Germany so far. We know Germany can get through, but I haven't heard from Australia, and they're pretty frequent customers on the international line. So I don't care where you are in the world, call your operator and get the AT&T operator on the phone. The AT&T operator, that's the one you want, and tell her you want to call 800-893-0903. We are testing tonight to see if this line is truly international. So far, we seem to have a pipeline to Germany, and that's about it. So again, on the phone. And also, the second part of this is, if you cannot get through out there, send me email and let me know where you are and the fact that you could not get through. Send that email to `artbell@mindspring.com`. That's `artbell@mindspring.com`. Right, let us experimentally, very quickly, go to the international line. Hello there, where are you calling from, pray tell?
+Yeah, and I'm very serious about this international line thing. Let me try one more time. I don't care where you are in the world. We've confirmed Germany so far. We know Germany can get through, but I haven't heard from Australia, and they're pretty frequent customers on the international line. So I don't care where you are in the world, call your operator and get the AT&T operator on the phone. The AT&T operator, that's the one you want, and tell her you want to call 800-893-0903. We are testing tonight to see if this line is truly international. So far, we seem to have a pipeline to Germany, and that's about it. So again, on the phone. And also, the second part of this is, if you cannot get through out there, send me email and let me know where you are and the fact that you could not get through. Send that email to `artbell@mindspring.com`. That's `artbell@mindspring.com`. All right, let us experimentally, very quickly, go to the international line. Hello there, where are you calling from, pray tell?
 
 [02:32:28] Caller 31:  
 Yes, I'm calling from Hong Kong.
@@ -2936,19 +2936,19 @@ Okay. So anyway, this light disappeared, and I drove all the way home thinking, 
 Yes.
 
 [02:33:20] Caller 30:  
-And like I said, I left at about two thirty in the morning.
+And like I said, I left at about 2:30 in the morning.
 
 [02:33:23] Art Bell:  
 Yes.
 
 [02:33:23] Caller 30:  
-It's a fifteen twenty minute ride normally.
+It's a 15, 20-minute ride normally.
 
 [02:33:26] Art Bell:  
 Yes.
 
 [02:33:26] Caller 30:  
-I got home. It was about twenty five after four, and I was baffled by why it took me two hours to get home when I was going, you know, thirty five miles an hour.
+I got home. It was about 25 after four, and I was baffled by why it took me two hours to get home when I was going, you know, 35 miles an hour.
 
 [02:33:37] Art Bell:  
 Oh, there's an obvious answer for that. They had your butt.
@@ -3020,7 +3020,7 @@ And when I woke up that morning, and I never thought about it until I read his b
 Do you really?
 
 [02:36:38] Caller 30:  
-Almost like a horseshoe kind of a shape thing.
+It's almost like a horseshoe kind of a shape thing.
 
 [02:36:40] Art Bell:  
 Like a hoof?
@@ -3086,16 +3086,16 @@ They asked me to recite the number I needed. I did. They confirmed it with a voi
 That's absolutely remarkable. What time of day? In fact, what day is it over there?
 
 [02:39:17] Caller 31:  
-Today is Wednesday after. Correct. It's Thursday afternoon.
+Today is Wednesday afternoon. Correct. It's Thursday afternoon.
 
 [02:39:24] Art Bell:  
 Thursday afternoon.
 
 [02:39:25] Caller 31:  
-And right now, it is about seven forty-five in the evening.
+And right now, it is about 7:45 in the evening.
 
 [02:39:29] Art Bell:  
-In the evening, seven forty-five evening. All right. Well, I really appreciate you're taking the trouble to see if it would work, and now I can add Germany and Hong Kong together.
+In the evening, 7:45 in the evening. All right. Well, I really appreciate your taking the trouble to see if it would work, and now I can add Germany and Hong Kong together.
 
 [02:39:39] Caller 31:  
 Correct. Okay. Very good.
@@ -3209,7 +3209,7 @@ Are you?
 But you know,
 
 [02:43:12] Art Bell:  
-Just don't cross you, huh? Or
+Just don't cross you, huh? Or-
 
 [02:43:13] Caller 32:  
 Well, yeah, but it comes down to you know, you get into you have a group of friends, and then your group of friends expands, and then someone else's group of friends decides that they have a problem with that, you know, and that's basically how it develops, at least in areas like that that don't have long time like Bloods and Crips and we didn't have all that. It just you know we were part of like the first ones that happened there, and we actually have an FBI file where they investigated us for gun running.
@@ -3236,7 +3236,7 @@ Yeah, a little bit.
 A little bit,
 
 [02:43:53] Caller 32:  
-Not big enough that the FBI really needed to hunt us down, but
+Not big enough that the FBI really needed to hunt us down, but-
 
 [02:43:56] Art Bell:  
 Just little guns.
@@ -3281,7 +3281,7 @@ Right.
 But all of that was corrected. All my therapy was done before I hit high school. So now I'm not saying that that has the part to do with it. My whole point, actually, I'll quit wandering around here, is that my mother always said that manners are the essence of survival in today's society, and she's being proven correct by the fact that most of the kids that have decided, okay, I have to murder half my school, are the targets. Like the media really caught on to that whole trench coat mafia, which was the mocking term that school used to refer to those kids by. You know, I mean, they all and I'm like, I don't believe it's a justification, and I would love to know at what point. I don't know when we crossed the line where it was okay. I'm going to beat that kid into the ground. To okay, I'm going to shoot that kid. I don't know when that happened.
 
 [02:45:34] Art Bell:  
-Well, I
+Well, I-
 
 [02:45:36] Caller 32:  
 We were still beating people up when I was in school.
@@ -3371,7 +3371,7 @@ When England plays Germany, too many times people get trampled, beaten up, and s
 I don't know. Do you think it's down to World War Two for any possibility about that? Maybe. I think a lot of it's down to World War Two because I know the England fans at these games chant songs from certain films, like the Dambusters. Whistle the tune.
 
 [02:47:52] Art Bell:  
-Yeah, and
+Yeah, and-
 
 [02:47:53] Caller 33 (Gary):  
 That must annoy the Germans, obviously.
@@ -3392,7 +3392,7 @@ Yeah. Well, I mean, it's turned the other way now. It used to be England. They h
 See there you are.
 
 [02:48:26] Caller 33 (Gary):  
-And none of you know none of those obviously were hurt
+And none of you know none of those obviously were hurt-
 
 [02:48:29] Art Bell:  
 By Italians, huh?
@@ -3404,10 +3404,10 @@ My call, though, Arthur, is about your newsletter, the After Dark newsletter.
 Do you get it there?
 
 [02:48:34] Caller 33 (Gary):  
-No, I'll try to order it off the website, and it's only for Canadians and U.S. citizens.
+No, I've tried to order it off the website, and it's only for Canadians and U.S. citizens, isn't it?
 
 [02:48:41] Art Bell:  
-They won't send it to England.
+They won't send it to England?
 
 [02:48:43] Caller 33 (Gary):  
 Well, it doesn't give you the option.
@@ -3416,7 +3416,7 @@ Well, it doesn't give you the option.
 I'm personally outraged. I'll check into it for you.
 
 [02:48:47] Caller 33 (Gary):  
-You know when
+You know when-
 
 [02:48:48] Art Bell:  
 You there is one. Listen, I'll check into that for you. But you've got to answer one more question for me. Here in America, we're hearing an awful lot about mad cow disease. There, and how big a deal is it in England right now? I mean, how scared are people of eating beef now?
@@ -3473,4 +3473,4 @@ Okay.
 Sign up for the newsletter, please.
 
 [02:50:37] Art Bell:  
-All right, I'll see what I can do. You watch the website, okay? Okay. See you later. Cheers. It seems very discriminatory not to allow people in Europe to order my newsletter. So we'll see what we can find out. Okay, Germany, Hong Kong, and now Liverpool, England. Not bad. That's it, folks. Out of time. I'm Art Bell from the High Desert.
+All right, I'll see what I can do. You watch the website, okay? Okay. See you later. Cheers. It seems very discriminatory not to allow people in Europe to order my newsletter. So we'll see what we can find out. Okay, Germany, Hong Kong, and now Liverpool, England. Not bad. That's it, folks. We're out of time. I'm Art Bell from the High Desert.
