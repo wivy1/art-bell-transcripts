@@ -28,7 +28,7 @@ No, but the thought is the thought has run across my mind that it could flood he
 Snow followed snow followed by flooding.
 
 [00:08:05] Caller 1 (Nancy):  
-Yeah, and then and then it's going to flood, and the satellites will come down. I mean, the satellites will be able to pick it up, and it'll be shown around the world. It looks like the the whole mid mid part of the United States looks like one big lake.
+Yeah, and then and then it's going to flood, and the satellites will come down. I mean, the satellites will be able to pick it up, and then it'll be shown around the world. It looks like the the whole mid mid part of the United States looks like one big lake.
 
 [00:08:17] Art Bell:  
 How did this come to you?
@@ -239,7 +239,7 @@ I I think I'm not a constitutional expert, but I don't think there's a prohibiti
 Happy New Year, Art.
 
 [00:24:16] Art Bell:  
-And you as well.
+And to you as well.
 
 [00:24:17] Caller 6 (Mark):  
 Always great to ring in the New Year with Coast to Coast.
@@ -1041,7 +1041,7 @@ But if the police in Mexico can't secure their own states, that's why I'm saying
 Thank you.
 
 [01:11:14] Art Bell:  
-Happy New Year to you as well, sir. Thank you very, very much for the call. By the way, coming up after midnight, I am going to let my new wife, Airyn, say a few words to you. I have no idea what she'll say, but I'm going to let her say a few words of greeting in the new year. This is what her third day in the United States. She comes from a rather remote area of Mindanao, and so she went from that all her life. She's a schoolteacher, you know, and she went from that to six months in Manila, which was courtesy of me. You know, in the condominium, I took her from Manila to Manila, and I did that for a number of reasons. One of them, of course, that I could get a broadcast line there, and that kind of helped her out a little bit in making the jump to what she has now done in coming to the United States. But my goodness, from where she was to where she is now is a remarkable change, and that that's an understatement, believe me. So she's three days in the USA, and I'll be kind of interested myself to see what she has to say. Totally unplanned. We'll see what she says. She promised she would say a few words. First time caller line, Bosco in South Texas. you're on the air.
+Happy New Year to you as well, sir. Thank you very, very much for the call. By the way, coming up after midnight, I am going to let my new wife, Airyn, say a few words to you. I have no idea what she'll say, but I'm going to let her say a few words of greeting in the new year. This is what her third day in the United States. She comes from a rather remote area of Mindanao, and so she went from that all her life. She's a schoolteacher, you know, and she went from that to six months in Manila, which was courtesy of me. You know, in the condominium, I took her from Manila to Manila, and I did that for a number of reasons. One of them, of course, is that I could get a broadcast line there, and that kind of helped her out a little bit in making the jump to what she has now done in coming to the United States. But my goodness, from where she was to where she is now is a remarkable change, and that that's an understatement, believe me. So she's three days in the USA, and I'll be kind of interested myself to see what she has to say. Totally unplanned. We'll see what she says. She promised she would say a few words. First time caller line, Bosco in South Texas. you're on the air.
 
 [01:12:46] Caller 25 (Bosco):  
 Hey Art, happy new year.
@@ -1230,7 +1230,7 @@ Oh, Art, welcome back to the U.S.
 Thank you.
 
 [01:30:19] Caller 31 (Joe):  
-Your Airyn misses her hometown. I know what it's like to live in the tropics, but it must be rough. I have a prediction, and I have a question for you.
+Your Airyn misses her hometown. I don't know what it's like to live in the tropics, but it must be rough. I have a prediction, and I have a question for you.
 
 [01:30:28] Art Bell:  
 Okay.
@@ -1819,7 +1819,7 @@ Good, good. Let's see if I can get my losing streak here. I'm 0 for 1 now.
 Okay.
 
 [02:04:00] Caller 46 (Jason):  
-Didn't get my last year's right, so try something new this year. That was 67 last year.
+Didn't get my last year's right, so we'll try something new this year. That was 67 last year.
 
 [02:04:06] Art Bell:  
 Well, you'll be 98 this year.
@@ -1879,7 +1879,7 @@ Satellite photos, that’s floating around out there that may hit ships.
 Right.
 
 [02:06:46] Caller 47 (Larry):  
-And here in Fort Lauderdale, I'm, what, a mile and a half from the Atlantic Ocean near Commercial Boulevard. All it takes is a few feet, and hotels are underwater. And takes just one little thing like that, combined with several others around the country, to where people say, "You know what? We do have a problem here."
+And here in Fort Lauderdale, I'm, what, a mile and a half from the Atlantic Ocean near Commercial Boulevard. All it takes is a few feet, and hotels are underwater. And it takes just one little thing like that, combined with several others around the country, to where people say, "You know what? We do have a problem here."
 
 [02:07:04] Art Bell:  
 I think that there is the light bulb is going on for more and more people. As you know, I've been involved in this now for years. I've known for years what was happening, and I really I can, I can feel the change. The scientists in the last couple of years have started to collectively get together and say, " Well, sorry, but it's true. It's really happening, and so they're pretty much in agreement now. There's very little dissension on the whole subject of global warming, but I think it's beginning to spread to the people. So you never know.
@@ -2100,7 +2100,7 @@ Davy Crockett's sister, Sarah.
 We just can't have a relative of Davy Crockett falling in a giant crack in the ground. So, you know, run, sir, run.
 
 [02:16:02] Caller 50 (Neil):  
-Okay. Well, listen. You know, I bet I bet I bet I've been waiting on here an hour and a half to get on the show. You know, it's a delight to talk to you, sir.
+Okay. Well, listen. You know, I bet I bet I bet I've been waiting on here an hour and a half to get on the show. And, you know, it's a delight to talk to you, sir.
 
 [02:16:12] Art Bell:  
 I appreciate the call. Thank you very much. And your prediction is recorded as number one hundred and two. That's what we're doing. We'll in a moment review the last of the main failures made last year and make a few more predictions. I'm Art Bell. Yes, indeed. Here I am. Well, this is probably a fair moment for reflection, just before the break. Man, you heard from Airyn shortly after midnight, and how did all this happen? A lot of people are asking. Very briefly, it happened this way. As you all know, I lost the love of my life, Ramona, and I was in a very bad place, a very extremely dark place. And I began getting emails from this young Filipino gal in my private email, and of course they were condolences, but they were coming in my private email. Now I had thousands and thousands of condolences that came in my public emails, but how in the world could I be getting these private emails from a young Filipino gal on the other side of the world? I couldn't figure it out, and for a long time, I was in too much shock to even ask. Anyway, it developed into one of those things that went on for months, and finally, we ended up doing video conferences. And I don't know; it's just it's one of those things. Months went by, and I decided the only I just fell for this gal, and she fell for me. The way it happened, anyway, to cut all this short, is a very good friend of mine, Carl Richardson, who is was engaged at that point to Airyn's sister. Is now married. Airyn's sister, and she's back in the U.S. knew knew how in what a dark place I was, and so he asked Sharon, Airyn's sister, to ask Airyn to write to me. That's how it all began. And at that point, Airyn was about to graduate from college, and in fact, I attended her graduation from college. I was actually there when she graduated. I decided the only real way to know was to go to the Philippines, and so, as you well know, I did. I went to the Philippines, and I met her. And everything that I thought was true turned out to be completely true, and I knew she was a young gal, way too young, and but nevertheless, at this point, we're in love, and so we married. And I stayed in the Philippines. Well, I was there for what, about eight months, something like that. And as I mentioned to that caller, it certainly is a May December thirty first relationship, but love, love has a way of just bridging the gap ever so neatly, and so we kind of never think about it. I guess I thought about it very heavily, and I counseled her heavily against the whole idea, but she pressed and pressed and pressed, and here we are. So it was a tragic and then a very happy year, and it may be a very blessed year ahead. She's quite a gal. I wish I could tell you more, and I really could tell you more, but I just, I guess that's it. Let's look at the remaining, probably bonks. Let's take a good look. One nineteen, Robert from Massachusetts. Government will announce that in the event of calamity, it is not responsible for its citizens. That would be a bad move, bonk. One twenty, Charlie in Florida says proof of the creator revealed. Well, not positive proof, bonk. One twenty one, Margaret from Massachusetts. Virgin Mary will appear in person in Bayside, New York, people believe it. I I'm going to bonk that with a question mark. I I hadn't heard it. One twenty two Wade from Oregon, Blu-ray disc beats HD DVD in the new format war. I'm not sure that's occurred, but I'm going to give that a tentative ding. Certainly, I think Blu-ray has the has the edge, and I wish it would hurry up and get out. One twenty three race war between Mexican Americans and African Americans. It creates media frenzy. Thank God that's a bonk. One twenty four Steve from California, Jetstream changes course and wreaks havoc with Southern California.
@@ -2166,7 +2166,7 @@ I have a prediction related to the upcoming Super Bowl.
 Ah.
 
 [02:25:08] Caller 52 (Tony):  
-I believe that an AFC team will win the Super Bowl, and I'll go as far-I'll go as far to say that I believe it's the Baltimore Ravens.
+I believe that an AFC team will win the Super Bowl, and I'll go as far-I'll go as far as to say that I believe it's the Baltimore Ravens.
 
 [02:25:19] Art Bell:  
 Okay. Okay.
@@ -2399,7 +2399,7 @@ Very interesting, very interesting prediction. Thank you.
 You're welcome, and take care, and a big hi and welcome to North America to Airyn.
 
 [02:32:36] Art Bell:  
-Yes, indeed. Thank you very much. Well, can you imagine coming from near the equator, from where she just come from, which is basically way out in the sticks, to suddenly coming to North Boy? I'll tell you, she had a little bit of decompression going to Manila, but then ending up in America. four days in America. What must it feel like? I can only begin to guess from my. Of course, I'm a world traveler, but having spent the time that I did in the Philippines, I can imagine what she's going through, and should be interesting. Rusty in Milperra, California. You're on the air, and perhaps the last.
+Yes, indeed. Thank you very much. Well, can you imagine coming from near the equator, from where she just come from, which is basically way out in the sticks, to suddenly coming to North America. Boy, I'll tell you, she had a little bit of decompression going to Manila, but then ending up in America. four days in America. What must it feel like? I can only begin to guess from my. Of course, I'm a world traveler, but having spent the time that I did in the Philippines, I can imagine what she's going through, and it should be interesting. Rusty in Milperra, California. You're on the air, and perhaps the last.
 
 [02:33:23] Caller 57 (Rusty):  
 Well, I wish you a very happy and prosperous new year.
