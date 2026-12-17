@@ -287,7 +287,7 @@ All right. All right. I'd be more than glad to do that for you, and I'm sure we'
 Call Art Bell in the Kingdom of Nye from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:43:16] Art Bell:  
-Coming up in a moment, my main guest Whitley Strieber, along with him tonight, Dr. Roger Leir, Bill Hamilton, Linda Moulton Howe, and this is going to be one of the wildest nights you've ever moved through. This can be quite wild tonight. Believe me, one of the most amazing UFO stories ever told is about to be told. So it's going to be a real crasher. It's going to be one of those nights. Stay right where you are. Whitley Strieber hosts Dreamland on Saturdays. He is the number one best-selling author of the landmark horror novel, The Wolfen, and the million-copy bestseller Communion, Transformation, Confirmation. He's co-author of the New York Times bestseller The Coming Global Superstorm with me. We wrote that one. The Last Vampire, his sequel to The Hunger, has been sold to Sony Pictures for a major motion picture. His latest book, *Lilith's Dream: A Tale of the Vampire Life*, is to be released this month, October, by Pocket Books. Whitley, one of America's leading investigators of the unexplained phenomena, will share with us tonight some truly wild news stuff. A couple of things to cover with Whitley, and then we'll-I'm telling you-it's going to be a wild one tonight. Whitley, welcome.
+Coming up in a moment, my main guest Whitley Strieber, along with him tonight, Dr. Roger Leir, Bill Hamilton, Linda Moulton Howe, and this is going to be one of the wildest nights you've ever moved through. This can be quite wild tonight. Believe me, one of the most amazing UFO stories ever told is about to be told. So it's going to be a real crasher. It's going to be one of those nights. Stay right where you are. Whitley Strieber hosts Dreamland on Saturdays. He is the number one best-selling author of the landmark horror novel, The Wolfen, and the million-copy bestseller Communion, Transformation, Confirmation. He's co-author of the New York Times bestseller The Coming Global Superstorm with me. We wrote that one. The Last Vampire, his sequel to The Hunger, has been sold to Sony Pictures for a major motion picture. His latest book, *Lilith's Dream: A Tale of the Vampire Life*, is to be released this month, October, by Pocket Books. Whitley, one of America's leading investigators of the unexplained phenomena, will share with us tonight some truly wild new stuff. A couple of things to cover with Whitley, and then we'll-I'm telling you-it's going to be a wild one tonight. Whitley, welcome.
 
 [00:44:40] Whitley Strieber:  
 Well, it's great to be here, and it's been too long since I've been on Coast, and I'm really glad to be here.
@@ -368,7 +368,7 @@ Right now, the very kind of salinity changes that caused this to happen. 15%.
 They're also measuring a slowing of the currents. I mean, I like they're collapsing. All of this is incredible. And that being said, we have a movie coming out.
 
 [00:47:30] Whitley Strieber:  
-We have a huge movie coming.
+We have a huge movie coming out.
 
 [00:47:31] Art Bell:  
 A huge movie coming out based on our book.
@@ -377,7 +377,7 @@ A huge movie coming out based on our book.
 Right. It is inspired by The Coming Global Superstorm. It's called The Day After Tomorrow. It's being made by Roland Emmerich, who made Independence Day and The Patriots.
 
 [00:47:45] Art Bell:  
-And so it tells you what kind of class film it's going to be, folks.
+And so that tells you what kind of class film it's going to be, folks.
 
 [00:47:48] Whitley Strieber:  
 Very very big film. It's the talk of Hollywood right now. Actually, it's a.
@@ -659,7 +659,7 @@ All right, straight to Roger. Roger, welcome.
 Yeah, hi Art. Good to be back with you again.
 
 [01:04:11] Art Bell:  
-Been a long time.
+It's been a long time.
 
 [01:04:12] Roger Leir:  
 Yes, it certainly has.
@@ -1592,7 +1592,7 @@ More and more these days.
 Yes, that's increasing. And but then there's this whole population of people who have reported experiences that seem to indicate glitches in time.
 
 [02:23:32] Art Bell:  
-Yeah. Bill, we've got to run. We're out of time. What a. I really, really appreciate you coming on tonight, telling us this.
+Yeah. Bill, we've got to run. We're out of time. What a. I really, really appreciate your coming on tonight, telling us this.
 
 [02:23:40] Bill Hamilton:  
 All right.
@@ -1721,7 +1721,7 @@ Well, you know, if I may add one footnote, kind of circling back right at the be
 Yes, Linda, your comments on that, please.
 
 [02:42:20] Linda Moulton Howe:  
-Yeah, Whitley knows because I did the first Dreamland report. I was in the air flying back from England on the day of the 15th and getting back late early in the morning of the 16th, and this was reported publicly for the very first time on the 16th. And I got calls from Lucy Pringle and Charles Mallett and people when I got home, and I immediately started interviewing people with Lucy's help, with Charles' help, and talk with the farmer and talk with his tractor driver to find out that in fact part of that formation was there in the field at 8:00 a.m. on Wednesday, August 14th. It was then apparently completed by the 15th when it was first reported, and then on the morning of the 16th, a woman on a horse was riding up in this very high hilltop field. There were many different reports about who had first called it into a radio station and which radio station, but it turns out that it was a woman on a horse, and that's how it started going public. And there had also been emails that had gone to the Crop Circle Connector and to Lucy Pringle, saying on Thursday afternoon that there was a formation which everybody agrees cannot be seen in terms of what it is from any place but the air. And because this is a formation in which the tractor driver confirms that part of it was there on Wednesday morning, it means it had to have been made somewhere between Tuesday night to Wednesday morning. Was not reported till Thursday afternoon, and this is not typical of what we call the classically mysterious formations. It suggests that somehow this was constructed over a timeline, but everybody, right from the beginning, from Charles Mallett and the people who have gone into so many formations, they said this is something about this is so unusual. It is not the fluidity of the truly mysterious ones. It doesn't have the cumbersome, very amateur look of so many of the so-called manmade. Is it possible that somebody, an agency on this planet, human perhaps working with nonhumans, decided to put this in this field eight miles from where Chilbolton, the face and the other binary code came down one year before on August 14th, 2001, and that is a question mark that I think you need to put out there because-
+Yeah, Whitley knows because I did the first Dreamland report. I was in the air flying back from England on the day of the 15th and getting back late early in the morning of the 16th, and this was reported publicly for the very first time on the 16th. And I got calls from Lucy Pringle and Charles Mallett and people when I got home, and I immediately started interviewing people with Lucy's help, with Charles' help, and talked with the farmer and talked with his tractor driver to find out that in fact part of that formation was there in the field at 8:00 a.m. on Wednesday, August 14th. It was then apparently completed by the 15th when it was first reported, and then on the morning of the 16th, a woman on a horse was riding up in this very high hilltop field. There were many different reports about who had first called it into a radio station and which radio station, but it turns out that it was a woman on a horse, and that's how it started going public. And there had also been emails that had gone to the Crop Circle Connector and to Lucy Pringle, saying on Thursday afternoon that there was a formation which everybody agrees cannot be seen in terms of what it is from any place but the air. And because this is a formation in which the tractor driver confirms that part of it was there on Wednesday morning, it means it had to have been made somewhere between Tuesday night to Wednesday morning. Was not reported till Thursday afternoon, and this is not typical of what we call the classically mysterious formations. It suggests that somehow this was constructed over a timeline, but everybody, right from the beginning, from Charles Mallett and the people who have gone into so many formations, they said this is something about this is so unusual. It is not the fluidity of the truly mysterious ones. It doesn't have the cumbersome, very amateur look of so many of the so-called manmade. Is it possible that somebody, an agency on this planet, human perhaps working with nonhumans, decided to put this in this field eight miles from where Chilbolton, the face and the other binary code came down one year before on August 14th, 2001, and that is a question mark that I think you need to put out there because-
 
 [02:45:03] Art Bell:  
 Linda, I saw it earlier tonight and almost blew a gasket. I mean, it was the first time that I'd seen it. I just about blew a gasket. Everybody should take a look on the website.
