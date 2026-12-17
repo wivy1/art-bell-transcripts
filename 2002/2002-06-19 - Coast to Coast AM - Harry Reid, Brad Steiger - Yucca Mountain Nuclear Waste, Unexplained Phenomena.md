@@ -341,7 +341,7 @@ Yeah, it was obviously an experience I shall never forget.
 So let's have it in detail.
 
 [00:37:44] Brad Steiger:  
-Well, to start in detail, and this is a two-part story. Now I'll move it quickly. The first night I'm awakened. Now remember, at this time, Art, I'm probably 34 years old. I got four babies sleeping in the house, and my wife and I, my late wife, and I are in bed sleeping, and I wake up, and here is this tall, hooded being, moving his hands in a circular motion over the two of us. It's as if you know, and so I did what I think most men would do. You know, you're protecting your family.
+Well, to start in detail, and this is a two-part story. Now I'll move it quickly. The first night I'm awakened. Now remember, at this time, Art, I'm probably 34 years old. I've got four babies sleeping in the house, and my wife and I, my late wife, and I are in bed sleeping, and I wake up, and here is this tall, hooded being, moving his hands in a circular motion over the two of us. It's as if you know, and so I did what I think most men would do. You know, you're protecting your family.
 
 [00:38:25] Art Bell:  
 Protected, yeah. You reacted.
@@ -689,10 +689,10 @@ They deny it now. So many things put up on the shelf have just sort of registere
 Out it goes. It never existed. Well, again, with the giants, I started collecting this material in the 60s, and I'm sitting here now. I have at least 10 pages, single spaced, of where gigantic skeletons, skeletons of giants, have been found. Which, of course, would not make good radio to sit and read it. But again, I'm just continually, and and I know you raised it before. Why don't we know more about these?
 
 [01:04:19] Art Bell:  
-Well, yeah, wouldn't there, for example, no matter how it came down, wouldn't not there, for example, have been probably some period of time where giants met what is now, or was relative of modern man. In other words, where both existed at same time.
+Well, yeah, wouldn't there, for example, no matter how it came down, wouldn't not there, for example, have been probably some period of time where giants met what is now, or was relative of modern man. In other words, where both existed at the same time.
 
 [01:04:39] Brad Steiger:  
-Well, again, the Bible has many such stories, and again, there are on the special. Pardon me, I'm not trying to be horribly gratuitously gratuitous with the plug.
+Well, again, the Bible has many such stories, and again, there are on the special. Pardon me, I'm not trying to be horribly gratuitous. Horribly gratuitous with the plug.
 
 [01:04:52] Art Bell:  
 You can plug plug it all you want,
@@ -962,7 +962,7 @@ Yes.
 Now, lately, scientists have been talking a great deal about this non-locality business. I don't know if you've been keeping up with that or not, but that everything everything literally is connected at some level that we don't feel and interact with and understand for the most part, except occasionally.
 
 [01:18:35] Brad Steiger:  
-Well, and again, I feel shame tonight. All the gratuitous plugs I'm making, but many people have written to me in regard to *The Source*, saying that the exciting throughout, but the last chapter is worth the price alone, where we tie it all together and say exactly that, sure, it is all connected.
+Well, and again, I feel ashamed tonight. All the gratuitous plugs I'm making, but many people have written to me in regard to *The Source*, saying that the exciting throughout, but the last chapter is worth the price alone, where we tie it all together and say exactly that, sure, it is all connected.
 
 [01:18:56] Art Bell:  
 Yeah, that's right. But it's all connected. All connected. And now
@@ -1267,7 +1267,7 @@ Yeah, it. Here again, you know, I started to tell about the musician.
 Yes.
 
 [01:32:51] Brad Steiger:  
-Okay, so I called mine *Revelation: The Divine Fire*. Let's see, he called his something very similar to that, but then I begin with a quote from the prophet Jeremiah that says there is a burning fire within my heart. That's how I opened the book. He opened it with original poem that said within my heart a fire burns forever. I mean that's how close the seed. I call it the great seed cloud. That's how close it was between this musician and myself.
+Okay, so I called mine *Revelation: The Divine Fire*. Let's see, he called his something very similar to that, but then I begin with a quote from the prophet Jeremiah that says there is a burning fire within my heart. That's how I opened the book. He opened it with the original poem that said within my heart a fire burns forever. I mean that's how close the seed. I call it the great seed cloud. That's how close it was between this musician and myself.
 
 [01:33:24] Art Bell:  
 He mentioned the hooded masters.
@@ -1498,7 +1498,7 @@ Yeah,
 At the same time.
 
 [01:46:28] Brad Steiger:  
-Yeah, but I mean, this is before Swamp, you know, you thought of those things, but it could have been will-o'-the-wisp, you know, Firefox or whatever. So I thought, well, that's a good story. So one night I'm driving home after dark, and there it is in front of my car. Again, just as this gentleman is describing, in the headlights. But this thing came right at me, and went right through my windshield and right out the rear window.
+Yeah, but I mean, this is before Swamp, you know, you thought of those things, but it could have been will-o'-the-wisp or, you know, Firefox or whatever. So I thought, well, that's a good story. So one night I'm driving home after dark, and there it is in front of my car. And again, just as this gentleman is describing, in the headlights. But this thing came right at me, and went right through my windshield and right out the rear window.
 
 [01:46:59] Art Bell:  
 Oh my! Brad, hold it right there, right through the car, just like that. You guys think we're dealing with anyway? I'm Art Bell. We'll be right back.
@@ -1918,7 +1918,7 @@ Oh, you do. So, as interview style, or yes,
 Yes.
 
 [02:05:00] Art Bell:  
-Oh, well, that makes it even more more interesting.
+Oh, well, that makes it even more and more interesting.
 
 [02:05:02] Brad Steiger:  
 Yeah, Alex Hamilton-Brown is the really wonderful man who put this together, and Graham Wiffler, who has done a number of specials for NBC, and David McCallum is the narrator. He was a friend, boyhood chum of Alex's dad back in Scotland. And this grew out of Alex Hamilton-Brown reading my *Worlds Before Our Own* in the British edition, and cherishing the idea. The chapter Giant Men and Giant Reptiles.
