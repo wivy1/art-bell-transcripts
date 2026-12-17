@@ -193,7 +193,7 @@ Do you know how long it might take? Could you just give an estimated guess of ho
 It would probably take, and I'm making kind of a guess here. Probably with the very best equipment available, you might be able to lay out each point in about two to three minutes, and with some of the less expensive equipment. It would probably be about 45 minutes per point.
 
 [00:30:05] Linda Moulton Howe:  
-And you can do the math yourself. Take three, 409 circles times 45 minutes for the most common, and you're talking about way more time than seven hours between sunset and sunrise between the eleventh and the twelfth of August.
+And you can do the math yourself. Take 409 circles times 45 minutes for the most common, and you're talking about way more time than seven hours between sunset and sunrise between the eleventh and the twelfth of August.
 
 [00:30:24] Art Bell:  
 Besides that, Linda, I've look. Anybody who looks at this knows that humans did not do this. They simply could not have maintained this kind of accuracy and complexity, the preciseness with which they did it, without an incredible team. And even then, I don't believe no.
@@ -501,7 +501,7 @@ They could come back to the time when the machine was built, but they couldn't g
 Any further?
 
 [01:12:00] John Gribbin:  
-Any further? Yeah, and of course, one of the interesting things about this is it means it would be almost impossible to keep something like that secret because if you had a huge secret government project and you built the first time machine in some dark and secret place and didn't tell anybody, what that does is it opens up the future. So people in the future who've got better technology than us can then come back to the moment that time machine was built. So your dark and secret time experiment is successful. You know, in some underground laboratory in the middle of the Rockies, and immediately time travellers can come and anywhere. You know, and come up to you in the street in New York and say hi. So you're not going to keep this project secret if it's a success. So that's a twist that I guess the government researchers ought to be aware of.
+Any further? Yeah, and of course, one of the interesting things about this is it means it would be almost impossible to keep something like that secret because if you had a huge secret government project and you built the first time machine in some dark and secret place and didn't tell anybody, what that does is it opens up the future. So people in the future who've got better technology than us can then come back to the moment that time machine was built. So your dark and secret time experiment is successful, you know, in some underground laboratory in the middle of the Rockies, and immediately time travellers can come anywhere. You know, and come up to you in the street in New York and say hi. So you're not going to keep this project secret if it's a success. So that's a twist that I guess the government researchers ought to be aware of.
 
 [01:12:44] Art Bell:  
 So in other words, he and certainly the government, as always, would have an intense interest in such a machine. What would be the practical applications you could imagine of being able to go to the future? And wouldn't it mess things up, kind of?
