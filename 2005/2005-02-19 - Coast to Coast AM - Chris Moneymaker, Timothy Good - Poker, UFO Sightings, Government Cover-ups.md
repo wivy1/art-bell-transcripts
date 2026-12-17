@@ -19,7 +19,7 @@ Thanks, Art. I appreciate you having me on.
 Well, maybe you can tell me, Chris. I mean, poker has been it's been there forever. Texas Hold'em for a long time, years and years, and but in the last couple of years, with the Travel Channel and ESPN, you know, showing the hole cards and showing all of this, all of us. There's been this explosion, this incredible explosion of poker. How come?
 
 [00:05:33] Chris Moneymaker:  
-Well, I think it's two things. One, the hole cards are the biggest thing. I mean, when you can really get into the mind of the player and see what they're doing on TV and sort of play along with them, I mean, that's probably the main thing that's driving this poker phenomenon. Then also, when you look at, I think if you look on TV now, all the reality TV shows that you see on poker is probably the purest form of reality TV you'll see out there. I mean, it's nothing scripted. It's all real life, and it's people going up for more money than what you would see at any other game show. I mean, we're playing for millions of dollars, where they're giving away $50,000 in some of these game shows.
+Well, I think it's two things. One, the hole cards are the biggest thing. I mean, when you can really get into the mind of the player and see what they're doing on TV and sort of play along with them, I mean, that's probably the main thing that's driving this poker phenomenon. Then also, when you look at it, I think if you look on TV now, all the reality TV shows that you see on poker is probably the purest form of reality TV you'll see out there. I mean, it's nothing scripted. It's all real life, and it's people going up for more money than what you would see at any other game show. I mean, we're playing for millions of dollars, where they're giving away $50,000 in some of these game shows.
 
 [00:06:09] Art Bell:  
 Well, the ratings for it are absolutely through the roof.
@@ -151,7 +151,7 @@ Yeah, when you're playing really aggressive, that's I mean, it's called changing
 Okay, you're going to have to remind me of which tournament this was because I've seen so many. But I watched you in a tournament fairly recently. It may have been some time ago. They delay these things, but you started off with a whole lot of money, and they just beat the hell out of you. I mean, they just really took you to the cleaners. Which one was that? It was televised.
 
 [00:14:53] Chris Moneymaker:  
-I don't remember getting taken to cleaners much recently. The only one that we sat down to lost in recently that's been on TV. I've really done poorly and was called the Battle of the Sexes. And-
+I don't remember getting taken to cleaners much recently. The only one that we sat down to lost in recently that's been on TV that I've really done poorly in was called the Battle of the Sexes. And-
 
 [00:15:06] Art Bell:  
 I think that was it.
@@ -436,7 +436,7 @@ Huh. It must be. Well, let me ask: Is it just a way to make a living, or is it l
 Oh, there's definitely a adrenaline flow, a high when you win. I mean, even today, when you win a big tournament or you win even a small tournament, there's definitely a big high, just a sense of accomplishment. But then again, it's a job now, so you know the high is not what it was when I won the World Series. You know, my adrenaline was running so hard I didn't even know what I did. But you know, now it's more controlled.
 
 [00:37:07] Art Bell:  
-Yeah, but man, of all people, I mean, you were an accountant, and an accountant works with numbers. It's kind of a I guess wasn't boring for you, but you're working with numbers all the time, so you sort of understand numbers, right? That's your business. You're into numbers. You're an accountant, and I don't know how in the hell you get from an accountant to wagering hundreds of thousands at a poker table, it just that somehow that doesn't translate. Or if it does, how does it translate?
+Yeah, but man, of all people, I mean, you were an accountant, and an accountant works with numbers. It's kind of a, I guess it wasn't boring for you, but you're working with numbers all the time, so you sort of understand numbers, right? That's your business. You're into numbers. You're an accountant, and I don't know how in the hell you get from an accountant to wagering hundreds of thousands at a poker table, it just that somehow that doesn't translate. Or if it does, how does it translate?
 
 [00:37:37] Chris Moneymaker:  
 Oh, you're right in the first part. My accounting job was pretty boring. Most accountants don't have a propensity or a desire to gamble.
@@ -733,7 +733,7 @@ I think it's likely.
 Wow, that's pretty interesting. I know that President Reagan, of course, made several statements alluding to the possibility that there could be others. There could even be a mutual threat. I recall his saying that, and the shock it brought on when he did.
 
 [01:02:16] Timothy Good:  
-Yes, well, of course, his interest goes back to 1974, if not earlier, when he was governor of California, because he there was a UFO sighting while he was flying in the governor's plane, and he ordered the pilot to chase it. Of course, they you know they couldn't get anywhere near it, but create a lot of excitement. And there was actually a Wall Street journalist on board the plane, and Reagan was all excited because I think he'd had a previous sighting, and he talked about his great interest in the subject and so forth. And I think in that very important speech before the United Nations General Assembly in 1987, I think it was September 1987, he says, you know, I occasionally think how quickly our differences worldwide would vanish if we were facing an alien threat, and yet I ask, is not an alien force among us? And then he went on quickly to add, "You know what could be more alien, you know, than war and the threat of nuclear war and so on." But I think he was trying to tell us something. I'm absolutely convinced of it.
+Yes, well, of course, his interest goes back to 1974, if not earlier, when he was governor of California, because he there was a UFO sighting while he was flying in the governor's plane, and he ordered the pilot to chase it. Of course, they you know they couldn't get anywhere near it, but it created a lot of excitement. And there was actually a Wall Street journalist on board the plane, and Reagan was all excited because I think he'd had a previous sighting, and he talked about his great interest in the subject and so forth. And I think in that very important speech before the United Nations General Assembly in 1987, I think it was September 1987, he says, you know, I occasionally think how quickly our differences worldwide would vanish if we were facing an alien threat, and yet I ask, is not an alien force among us? And then he went on quickly to add, "You know what could be more alien, you know, than war and the threat of nuclear war and so on." But I think he was trying to tell us something. I'm absolutely convinced of it.
 
 [01:03:12] Art Bell:  
 Do you believe that a U.S. president or even a British prime minister can take office and on their first day tell their aide, "Look, here I am. I want everything on my desk that we know about UFOs, and I want it there in the morning." Can they do?
@@ -1026,7 +1026,7 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 Oh yes, when it comes to the details of a two-hour meeting with an alien being, then I have time. We all have time for some of the good details of that coming right up.
 
 [01:29:58] Art Bell:  
-Tomorrow night in the psychic world, the real McCoy is here. Russell Targ is here, and believe me when I tell you, he's the real McCoy. It's going to be an interesting, very interesting Sunday, and certainly is a fascinating Saturday night. Timothy, welcome back. A two-hour meeting. If there was a two-hour meeting, I would like to know the details of that meeting. I would like to know as much as I could what was said and what was answered, and whatever you can tell me.
+Tomorrow night, in the world of, in the psychic world, the real McCoy is here. Russell Targ is here, and believe me when I tell you, he's the real McCoy. It's going to be an interesting, very interesting Sunday, and certainly is a fascinating Saturday night. Timothy, welcome back. A two-hour meeting. If there was a two-hour meeting, I would like to know the details of that meeting. I would like to know as much as I could what was said and what was answered, and whatever you can tell me.
 
 [01:30:27] Timothy Good:  
 Well, the first thing that Sir Peter noticed during this meeting was that this guy, whoever he was, was able to read his mind. And later on, Sir Peter told me he didn't write about this in his book, but he told me that what disturbed him more than anything else was the fact that this guy knew all Britain's top secret nuclear secrets. And well, he began by explaining that man was now striving to sort of break his earthly bonds and travel to the moon and planets beyond. We were developing, but there was a dark age on Earth. We were prepared to sacrifice almost anything: the natural environment, animals, and humans. And there was a dreadful spectre of blowing up our world. So they were concerned, it seems, about that. He went on to the origins of life in the universe. Stated that most of the UFOs we see are robot controlled. Some are manned in order to oversee the whole program, and to ensure that the probes do not land or crash by accident. And they spoke that there have been, since time immemorial, observers of our planet, vessels out of the sky bringing strange visitors, and that contact has been established on a very selective basis, where they judge that such contact could not harm either party. And apparently, they say they've studied Earth for a very long time. They have extraordinary technological abilities, very highly developed mental powers, including extrasensory, thought reading, hypnosis, and this I find particularly interesting: the ability to use different dimensions.
@@ -1326,7 +1326,7 @@ Well, have they apparently been?
 I don't know. I have no evidence of that whatsoever. I think it's peculiar that someone hasn't come forward, but I don't doubt my sources, and I don't doubt that such events take place. And I'd like to mention these triangles briefly. I think some of the listeners will be aware. Those of us who sort of surf the internet of this extraordinary case of a flying triangle seen by a witness, a musician in Bristol, Tennessee, on October two of last year. Very good case and a very good illustration of the craft as well. And he was nearing an intersection near his home and exited his car to see if there was a fire because it looked like a fire coming from between the trees in some distance away. And slowly emerged this enormous triangular shaped craft. He started to run but realized there was nowhere to run to, so he just stood in awe and watched. And it slowly came into full view, estimated 300 feet at each end sides of the triangle, and only 100 feet or so high, in altitude. In other words, blocking out the entire sky. And there were large domes. As often these are seen. Comparing each dome, he said, to twice the size of a car, illuminating the entire bottom. Three of those domes at the apex of each corner of the triangles. And rib-like structures. And this has been reported before. I've spoken to several witnesses, including one in the Midlands in the 1990s, who saw a very, very similar craft with these rib-like structures underneath.
 
 [01:58:20] Art Bell:  
-Well, Timothy, let me stop you just for a moment. You're speaking to a witness. This happened to me. In other words, Timothy, I was coming home with my wife many years ago now, and my wife yelled, "What the hell's that?" or something to that effect. She was in the passenger seat, and I stopped the car and we got out, and a black triangle, not flying but floating, Timothy, passed not more than 150 feet above our head. The moon and the stars all went away. It was as classic as you can possibly imagine. It didn't make a sound. You could hear crickets a quarter mile away. It floated over our head and then continued floating toward what we call Area 51 that we're not far from here. But Timothy, this happened to me. I've done paintings and drawings of exactly what it was like, where our car was, what the geography was like, the whole schmear, and what it looked like to us. I could have thrown a rock at the thing, except Timothy, that I was in shock. So you see, I've seen this myself.
+Well, Timothy, let me stop you just for a moment. You're speaking to a witness. This happened to me. In other words, Timothy, I was coming home with my wife many years ago now, and my wife yelled, "What the hell's that?" or something to that effect. She was in the passenger seat, and I stopped the car and we got out, and a black triangle, not flying but floating, Timothy, passed not more than 150 feet above our head. The moon and the stars all went away. It was as classic as you can possibly imagine. It didn't make a sound. You could hear crickets at a quarter mile away. It floated over our head and then continued floating toward what we call Area 51 that we're not far from here. But Timothy, this happened to me. I've done paintings and drawings of exactly what it was like, where our car was, what the geography was like, the whole schmear, and what it looked like to us. I could have thrown a rock at the thing, except Timothy, that I was in shock. So you see, I've seen this myself.
 
 [01:59:30] Timothy Good:  
 I'd love to see the- have a sketch of that.
@@ -1368,7 +1368,7 @@ And of course, we have endless tales of back engineering of alien craft at that 
 Absolutely, no question about that.
 
 [02:01:41] Art Bell:  
-Do you have any witnesses, people? I don't know people who claim to have worked on craft like this.
+Do you have any witnesses of people, I don't know, people who claim to have worked on craft like this?
 
 [02:01:50] Timothy Good:  
 Oh yes, well, I mean, you know, in my book Alien Contact, I've got quite a number of chapters on the claims of Bob Lazar and others. And whereas I think there was something to that story, the problem is that Bob Lazar is not the nuclear physicist he claims to be. That's number one.
@@ -1437,7 +1437,7 @@ Yes, I hope so.
 Then you're likely to get to experience the great disclosure.
 
 [02:09:03] Timothy Good:  
-Yes, I think what is happening, what I've noticed, and I'm not alone in this, is that there has been an improvement in, to a certain extent, in the media, the national and international media, with regard to reporting on this subject more seriously. I mean, certainly in terms of our recent Freedom of Information Act, a lot of reports. And I've got here from 19th of December, last year, a huge, huge article in a broadsheet, the Independent on Sunday, an article by a regular columnist, Andy Martin, reporting that in Cambridge, in England, you know where the university is.
+Yes, I think what is happening, what I've noticed, and I'm not alone in this, is that there has been an improvement in, to a certain extent, in the media, in the national and international media, with regard to reporting on this subject more seriously. I mean, certainly in terms of our recent Freedom of Information Act, a lot of reports. And I've got here from 19th of December, last year, a huge, huge article in a broadsheet, the Independent on Sunday, an article by a regular columnist, Andy Martin, reporting that in Cambridge, in England, you know where the university is.
 
 [02:09:43] Art Bell:  
 Yes.
@@ -1476,7 +1476,7 @@ Listen.
 Former President Bush knows a great deal about the subject. That I can tell you.
 
 [02:17:44] Art Bell:  
-Okay. If you have an opportunity to get to the Coast to Coast AM website, I just took a picture of the picture and put it on my webcam up there. Now, unfortunately, the proportions are not quite right, but they're close. I had to squish it to get it in there because it only allows a certain size photograph, 320 by 240, and those are not the appropriate. It got squished, but it'll be up there in the next five or ten minutes. So I would love you to see that, Timothy. It's exactly what we saw. It'd be up there very shortly. In the meantime, here are some people want to talk to you. First-time caller line, you're on the air with Timothy Good. Hi.
+Okay. If you have an opportunity to get to the Coast to Coast AM website, I just took a picture of the picture and put it on my webcam up there. Now, unfortunately, the proportions are not quite right, but they're close. I had to squish it to get it in there because it only allows a certain size photograph, 320 by 240, and those are not the appropriate. It got squished, but it'll be up there in the next five or ten minutes. So I would love you to see that, Timothy. It's exactly what we saw. It'd be up there very shortly. In the meantime, here are some people who want to talk to you. First-time caller line, you're on the air with Timothy Good. Hi.
 
 [02:18:28] Caller 1 (Bob):  
 How you doing?
@@ -1511,7 +1511,7 @@ I don't know. Probably the latter.
 Fair answer. Wildcard line. You're on the air with Timothy Good. Good morning.
 
 [02:22:39] Caller 2 (Robin):  
-Good morning to you both, and it's always an honor, Art. This is Robin in Boulder, Colorado, and I'll be brief. I wonder if the gentleman would know of a way for a human to initiate contact, should one desire it, and would he care to comment on? Hope I've got the name right, Billy Meier.
+Good morning to you both, and it's always an honor, Art. This is Robin in Boulder, Colorado, and I'll be brief. I wonder if the gentleman would know of a way for a human to initiate contact, should one desire it, and would he care to comment on, I hope I've got the name right, Billy Meier?
 
 [02:23:00] Art Bell:  
 Okay, very good. Actually, both good questions. One -
@@ -1553,7 +1553,7 @@ Yes.
 It's not tough enough. We have to destroy ourselves. Do you have comments on that?
 
 [02:25:55] Timothy Good:  
-Yes. Well, I'm afraid there's always going to be rivalry and politics in any sphere, in any subject, and ufology is no exception. I think it's not just people, you know, sort of knocking each other that's the problem. There's also, I think, the people with wild claims, really wild, unproven claims, who come forward and get an awful lot of attention. I'm not going to go into any names, but I think that does a great deal more harm to the subject, and it plays into the government's and the media's hands when people make these wild claims. I don't know what you think about that, Art.
+Yes. Well, I'm afraid there's always going to be rivalry and politics in any sphere of, in any subject, and ufology is no exception. I think it's not just people, you know, sort of knocking each other that's the problem. There's also, I think, the people with wild claims, really wild, unproven claims, who come forward and get an awful lot of attention. I'm not going to go into any names, but I think that does a great deal more harm to the subject, and it plays into the government's and the media's hands when people make these wild claims. I don't know what you think about that, Art.
 
 [02:26:43] Art Bell:  
 What percentage of UFO stories and contact stories and all the rest of it would you say is legitimate? And how? And what percentage would you think are outright frauds?
