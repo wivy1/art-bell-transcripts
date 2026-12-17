@@ -1497,10 +1497,16 @@ Okay, ladies and gentlemen, here we are in Times Square, and the ball is droppin
 Eight
 
 [02:53:15] Ross Mitchell:  
-Attention in... Turn the beat around Love to hear percussion Turn it upside down Love to hear percussion I'll tell you what, it's a big party going on out there, a really big party. Want to take a ride? Well, call Art Bell from West of the Rockies at 1-800- hundred. Well, call Art Bell from west to the Rockies at 1-800-618-8255, east to the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This This is Coast to Coast AM with Art Bell on the Premiere Radio Network. That would
+Attention in... Turn the beat around Love to hear percussion Turn it upside down Love to hear percussion.
+
+[02:53:49] Art Bell:  
+I'll tell you what, it's a big party going on out there, a really big party.
+
+[02:53:56] Ross Mitchell:  
+Want to take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:54:32] Art Bell:  
-Be us. Good morning, everybody. It's about an hour and what twenty five minutes until it's new millennium here on the West Coast. However, coming up in about twenty-five minutes, now less the the Mountain Time Zone is going to greet the new millennium. Are you all ready there in Denver and elsewhere? I guess parts of Utah. I guess I'd have to look at a map. But the Mountain Time Zone coming up in about now twenty-four minutes as the millennium is racing across the U.S. I'm Art Bell, and this is an extended version of Coast to Coast AM.
+That would be us. Good morning, everybody. It's about an hour and what twenty five minutes until it's new millennium here on the West Coast. However, coming up in about twenty-five minutes, now less the the Mountain Time Zone is going to greet the new millennium. Are you all ready there in Denver and elsewhere? I guess parts of Utah. I guess I'd have to look at a map. But the Mountain Time Zone coming up in about now twenty-four minutes as the millennium is racing across the U.S. I'm Art Bell, and this is an extended version of Coast to Coast AM.
 
 [02:55:15] Art Bell:  
 The C. Crane Company is open right now, and they're going to be open for the next hour and twenty-four minutes. They actually are there, staffing, ready, taking orders on specials. and boy, do we have specials! The Zeith Atomic Clock, the Beijing Classic Radio, all of these at special prices or with special deals. The Sonje ATS nine zero nine AM/FM shortwave radio, the CC Expedition Light, the CC Radio itself, the best AM radio in the world, and now the CC Recorder. And we haven't advertised this in a while because we can't keep it in stock. Now it's expensive, but man, listen to what you get! This incredible digital recorder, a standalone recorder, will record high-quality audio. cassette speed type audio, only on a hard disk drive in a standalone unit for 115 hours. 115 hours of digital audio recording. Yeah. Now it's got a lot more than that. It's got, it's got, it's got a set up where you can just push a few buttons and record your favorite talk show for three weeks solid. Three weeks. Now you think about that. It has split second programming that allows you to cut out all the commercials. Can we really sell that? It has a real time display that allows you to go directly to the segment you want to listen to. You can scroll through an hour in about five seconds. It'll record while listening to the show with a built-in speaker, or it will mute as it records. It will also record cassette-quality stereo music. It comes with a power cord, built-in microphone, radio patch cord, and one-year warranty. And you've never seen anything like it in your whole life. And yes, it is expensive, but all good things are. And this is a really good thing. Four forty-nine ninety-five. But hey, times are pretty good out there, and I suspect some of you can afford it. Four forty-nine ninety-five-the ultimate in recording ability-and. and a wonderful addition to any high-end stereo system. Order tonight only and get a free CC Trek Lite, a thirty-four dollar ninety-five cent value. Call them at one about any of the things I've talked about right now because they're open at one eight hundred five two two eight eight six three. That's one eight hundred five two two eight eight six three. They are there right now.
@@ -1808,7 +1814,7 @@ There's a storm on it though.
 All right, folks. We'll be right back. From the high desert to the world, this is Coast to Coast AM, and you know it don't come easy.
 
 [03:15:23] Unknown Speaker 26:  
-A M A forty K X N T.
+AM 840 KXNT.
 
 [03:15:28] Ross Mitchell:  
 Your local goodwill needs to be North Las Vegas, where we not only bring you the best local news, we bring you the world.
@@ -1853,10 +1859,16 @@ Goes up must come down. That's been the real fear here in several neighborhoods 
 Don't bother wishing San Francisco artist and writer Dwayne Neutron a happy new millennium. He and about a dozen other folks took to the streets of San Francisco to protest what he says is millennium hype. Neutron says the millennium doesn't really begin until next year. Besides, the whole calendar thing is entirely arbitrary. He says this Y two K hoopla just makes people spend and drink too much. I'm Sam Litzinger, CBS News. To make this commercial.
 
 [03:20:12] Ross Mitchell:  
-It's full of pride, in a world made of steel, made of stone. When I hear the music, close my eyes, feel the rhythm. Good morning, everybody. Less than one hour now, and the millennium passes right over my head. There is a feeling out there, isn't there? Worldwide, across this country and across the whole world. It's going to be a wild one. 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at one seven seven five seven two seven twelve twenty two. The wild card line is open at one seven seven five seven two seven twelve ninety five. And to call Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Costa Cosia with Art Bell from the Kingdom of Nye. We
+It's full of pride, in a world made of steel, made of stone. When I hear the music, close my eyes, feel the rhythm.
+
+[03:20:34] Art Bell:  
+Good morning, everybody. Less than one hour now, and the millennium passes right over my head. There is a feeling out there, isn't there? Worldwide, across this country and across the whole world. It's going to be a wild one.
+
+[03:21:05] Ross Mitchell:  
+Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [03:21:44] Art Bell:  
-Are taking predictions for 2000. If you want to make one, come on ahead and listen. If you're outside the country, way far away somewhere, we've got a special. What's this? Pentagon reports temporary communications problem. CNN's area. Now what's this? Pentagon reporting a temporary communications problem with what? With who? Now they're not smiling as much on CNN. What's going on?
+We are taking predictions for 2000. If you want to make one, come on ahead and listen. If you're outside the country, way far away somewhere, we've got a special. What's this? Pentagon reports temporary communications problem. CNN's area. Now what's this? Pentagon reporting a temporary communications problem with what? With who? Now they're not smiling as much on CNN. What's going on?
 
 [03:22:16] Art Bell:  
 The Pentagon is reporting some sort of communication problem, and I don't know what that means, but they're looking fairly serious about it. There, whatever it is. Well, here we are anyway. Whatever it is that is happening, we'll get word to you shortly. If you're outside the country and you would like to report how it's going out there, we have a special number for you, and we are asking tonight Canadians to come in on the east or the west of the Rockies line, which you can use, leaving the international line open for great distance. And that number, you call the AT and T operator and have her call eight hundred eight nine zero nine zero three. Now what's this? I see they're clapping. That's good, I guess. Eight hundred eight nine three zero nine zero three. West of the Rockies, you're on the air. Hello.
@@ -2262,28 +2274,37 @@ Yeah, and they actually were hinting that it might be necessary to, well, to fac
 Ah, well, that's really sick. That's the kind of stuff the FBI is looking at. I don't believe that's mainstream Christianity at all. That's these. These were just callers. Yeah, they didn't all. Oh well, see, these are whack whack jobs, absolute whack jobs. Yeah, and we've done enough that might go wrong by itself without some calls out.
 
 [03:39:04] Art Bell:  
-Personally,
-
-[03:39:06] Art Bell:  
-Appreciate the call,
+Personally, appreciate the call, sir.
 
 [03:39:06] Unknown Speaker 24:  
-Sir. Me too And when I tried it I could see you fall From my high desert, this is Coast to Coast AM Happy New Year in about 31 minutes It's gonna be our turn out here on the West Coast You taught it to me too Exactly what you do And now you love me too AM 840 KXNT.
+Me too And when I tried it I could see you fall.
 
-[03:40:19] Unknown Speaker 26:  
-Look back on your childhood. Do
+[03:39:57] Art Bell:  
+From the high desert, this is Coast to Coast AM. Happy New Year in about 31 minutes. It's gonna be our turn out here on the West Coast.
+
+[03:40:09] Unknown Speaker 24:  
+You taught it to me too Exactly what you do And now you love me too.
+
+[03:40:17] Unknown Speaker 26:  
+AM 840 KXNT. Look back on your childhood.
 
 [03:40:25] Unknown Speaker 37:  
-I want? Will I want?
+Do I want? Will I want?
 
 [03:40:28] Art Bell:  
 Oh baby, you
 
 [03:40:30] Ross Mitchell:  
-Know what I like Chantilly lace and a pretty face And a pony's tail hanging down And a wiggle in the wall And a giggle in the tall Make the world go round Boy, think about it Our oldies are now really getting old Wanna take a ride? Call Art Bell from West of the Rockies East of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach our data area codes. three three. First-time callers may reach Art at area code seven seven five seven two seven twelve twenty two, or call the Wild Card Line at seven seven five seven two seven twelve ninety five to talk with Call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. Good morning,
+Know what I like Chantilly lace and a pretty face And a pony's tail hanging down And a wiggle in the wall And a giggle in the tall Make the world go round.
+
+[03:40:44] Art Bell:  
+Boy, think about it. Our oldies are now really getting old.
+
+[03:40:49] Ross Mitchell:  
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wild Card Line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [03:41:22] Art Bell:  
-Everybody. We are greeting the new year, the new millennium, and we're doing it all together. And it's kind of neat. So stick with us. Are we out of the woods entirely yet? No, not entirely. But things are going pretty well. The Sangean DT two hundred V is really, really, really cool radio. It's about the size of a pack of cigarettes. It's a black in color, beautiful. It's got a white digital display. It operates on two double A batteries and goes and goes and goes and goes until the Energizer Bunny's on his back with all fours in the air. I mean, this sucker really goes. It has. It has the most amazing AM sensitivity for something this size that you've ever seen in your whole life. It rivals big radios. It has FM. With FM stereo, it has television audio channels two through thirteen. It has nineteen memory presets. You know, it's a shirt pocket kind of radio, but it is mwah normally it's sixty four dollars and ninety five cents. But for the next twenty three minutes, you can get it for fifty four ninety five. In fact, you've got to call the C. Crane Company. They're going to close at midnight tonight, Pacific time. That's twenty three minutes from now, so you can call and get the Sangean DT two hundred V right now. You can get the CC recorder, all at bargain prices. You can get the CC radio, the CC Expedition Lite, the ATS nine oh nine, the Beijing Classic radio, and of course the Zeit atomic clock. All of these things you can get for the next twenty three minutes at a bargain price. When I say a bargain price, I really mean either that or a bargain deal. They've got something going with everything. The number to call is one eight hundred five two two eight eight six three. That's one eight hundred five two two eight eight six three. The C. Crane Company. They're still there. They're up right now, and they await your call.
+Good morning, everybody. We are greeting the new year, the new millennium, and we're doing it all together. And it's kind of neat. So stick with us. Are we out of the woods entirely yet? No, not entirely. But things are going pretty well. The Sangean DT two hundred V is really, really, really cool radio. It's about the size of a pack of cigarettes. It's a black in color, beautiful. It's got a white digital display. It operates on two double A batteries and goes and goes and goes and goes until the Energizer Bunny's on his back with all fours in the air. I mean, this sucker really goes. It has. It has the most amazing AM sensitivity for something this size that you've ever seen in your whole life. It rivals big radios. It has FM. With FM stereo, it has television audio channels two through thirteen. It has nineteen memory presets. You know, it's a shirt pocket kind of radio, but it is mwah normally it's sixty four dollars and ninety five cents. But for the next twenty three minutes, you can get it for fifty four ninety five. In fact, you've got to call the C. Crane Company. They're going to close at midnight tonight, Pacific time. That's twenty three minutes from now, so you can call and get the Sangean DT two hundred V right now. You can get the CC recorder, all at bargain prices. You can get the CC radio, the CC Expedition Lite, the ATS nine oh nine, the Beijing Classic radio, and of course the Zeit atomic clock. All of these things you can get for the next twenty three minutes at a bargain price. When I say a bargain price, I really mean either that or a bargain deal. They've got something going with everything. The number to call is one eight hundred five two two eight eight six three. That's one eight hundred five two two eight eight six three. The C. Crane Company. They're still there. They're up right now, and they await your call.
 
 [03:44:12] Art Bell:  
 Now, what would the new millennium be without hearing from the pagan side of things, I know a real witch. You heard her before. Her name is Evelyn Paglini, and here she is, Evelyn. Hi.
@@ -4580,17 +4601,14 @@ Okay, streetlights don't work. light went out for twenty minutes, and all the co
 [05:09:19] Art Bell:  
 Eighty. All the home computers. but otherwise none of that is Y two K related. They're saying, right? Yeah. You have a good morning, sir. You too. All right, take care. We'll be right back. It's the bottom of the hour. I'm Art Bell, and this is Coast to Coast AM. And even through two thousands and two thousand and one, don't break that chain.
 
-[05:09:44] Unknown Speaker 26:  
-AMA
-
-[05:10:12] Art Bell:  
-Forty, AXMT.
+[05:10:11] Unknown Speaker 26:  
+AM 840 KXNT.
 
 [05:10:30] Ross Mitchell:  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach out at 1-777 three three. For sign callers, may recharge at one seven seven five seven two seven twelve twenty two, or use the wildcard line at one seven seven five seven two seven twelve ninety five. To recharge on the toll free international line, call your AT eight hundred eight nine three zero nine zero three. This is coast to coast AM with Art Bell on the Premier Radio Networks.
 
 [05:11:25] Art Bell:  
-You know what this is? This song. I've played it for years. I think I've been playing this song now for, I don't know, ten years. It's a very special piece. It's called Little Ballerina Blue. It's by George Fishoff. And a couple of years ago, George Fishoff contacted me, and I was desperate. I had an old tape, you know, and it was it was from something very scratchy. But I would play it anyway because I love the piano so much. And somehow George Fishhoff in New York got hold of me and thanked me for playing the record and said, " I said send me, gotta send me a copy." And so he said, " Well, there aren't any. Well, maybe a couple of forty-five." So he found a new forty-five of it and sent it to me, and I got it and I realized I don't I don't have a record player. I don't I don't have anything that would play a record, a vinyl record. But my network did, so I sent it to my network, and they of course preserved it for me on a better medium. And that that's what this is, George Fishhoff and Little Ballerina Blue. I'm Art Bell, and it's a new millennium, and it looks like it's going pretty well out there, folks. these years, I like that. All right. Let us now examine some of the somewhat pathetically incorrect predictions made for 1999 in 1998. Number 63, China marches into North Korea. Bonk. Number 64, Denver wins the Super Bowl by three. Now I'm not sure about this one, but as I remember, it was more of a knockout than that. So I'm going to give it a bonk if I'm wrong. Somebody correct me. Number 65, the 49ers by 14. Well, bonk. Number 66. sixty-six, a device to stop interrupting yourself will be devised.
+You know what this is? This song. I've played it for years. I think I've been playing this song now for, I don't know, ten years. It's a very special piece. It's called Little Ballerina Blue. It's by George Fischoff. And a couple of years ago, George Fischoff contacted me, and I was desperate. I had an old tape, you know, and it was from something very scratchy. But I would play it anyway because I love the piano so much. And somehow George Fischoff in New York got hold of me and thanked me for playing the record and said, "I said send me, gotta send me a copy." And so he said, "Well, there aren't any. Well, maybe a couple of forty-five." So he found a new forty-five of it and sent it to me, and I got it and I realized I don't have a record player. I don't have anything that would play a record, a vinyl record. But my network did, so I sent it to my network, and they of course preserved it for me on a better medium. And that's what this is, George Fischoff and Little Ballerina Blue. I'm Art Bell, and it's a new millennium, and it looks like it's going pretty well out there, folks. these years, I like that. All right. Let us now examine some of the somewhat pathetically incorrect predictions made for 1999 in 1998. Number 63, China marches into North Korea. Bonk. Number 64, Denver wins the Super Bowl by three. Now I'm not sure about this one, but as I remember, it was more of a knockout than that. So I'm going to give it a bonk if I'm wrong. Somebody correct me. Number 65, the 49ers by 14. Well, bonk. Number 66. sixty-six, a device to stop interrupting yourself will be devised.
 
 [05:13:37] Art Bell:  
 Ding, ding, ding, ding. You know what? As horrid as it is, this stupid little sound actually has prevented me from interrupting myself. See, I can stop it like that. But it has done that, so you've got to give that a ding. Number sixty-seven, Matt Drudge to go to work for the Inquirer. Bonk. Number sixty-eight, Ken Starr indicted for abuse of power. Bonk. He was, I believe, investigated but not indicted. Number sixty-nine major drug bust in Menlo Park, and I believe there was ding, ding, ding. I'm going to call that a ding. Number seventy, Prince Charles dies in ninety-nine. Monk. Number seventy-one, big UFO sting at Area fifty. Oh, sighting. I'm sorry, at Area fifty-one.
