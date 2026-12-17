@@ -223,7 +223,7 @@ No kidding!
 [00:18:55] Art Bell:  
 Yeah, yeah, I did. But it's worth the wait. All right, Linda, hold it right there. Holy mackerel! `earthfiles.com`. You've got to see these photographs. Looks like something's coming off that bed and right through the ceiling. It is odd. And rocks falling from the heavens. I'm Art Bell.
 
-[00:20:14] Ross Mitchell:  
+[00:20:14] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:21:10] Art Bell:  
@@ -415,7 +415,7 @@ Thank you. Merry Christmas.
 [00:40:55] Art Bell:  
 Merry Christmas to you. There you have it. `earthfiles.com` has got photographs, and if you don't want to sleep as well tonight as you otherwise might have slept, you can take a look. That's `earthfiles.com`. Coming up in a moment, we're going to look ahead, way ahead, with one of the best psychics in the world, Sylvia Browne.
 
-[00:42:39] Ross Mitchell:  
+[00:42:39] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies. 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:43:18] Art Bell:  
@@ -955,7 +955,7 @@ Yes, I do. I don't see. I hate that word ego because the word ego, taken from th
 [01:23:22] Art Bell:  
 All right, hold it right there, Sylvia. We'll be right back. Sylvia Browne is my guest. This, of course, is Coast to Coast AM. Definitely in the nighttime. I'm Art Bell.
 
-[01:25:41] Ross Mitchell:  
+[01:25:41] Ross Mitchell (recording):  
 West of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:26:15] Art Bell:  
@@ -1213,7 +1213,7 @@ Yeah, but I think that we're coming to a time when people. I have never, except 
 [01:44:05] Art Bell:  
 Hold tight, Sylvia. Hold tight. We'll be right back.
 
-[01:46:13] Ross Mitchell:  
+[01:46:13] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:46:47] Art Bell:  
@@ -1861,7 +1861,7 @@ Exactly. It's cleansing.
 [02:23:10] Art Bell:  
 Hold on, Sylvia. We'll be right back. It is bottom of the hour. I'm Art Bell.
 
-[02:24:42] Ross Mitchell:  
+[02:24:42] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:25:37] Art Bell:  
