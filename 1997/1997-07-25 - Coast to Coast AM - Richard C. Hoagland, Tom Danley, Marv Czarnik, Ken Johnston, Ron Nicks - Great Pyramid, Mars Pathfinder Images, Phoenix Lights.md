@@ -1628,10 +1628,10 @@ Well, unless they just hate you so much, Richard, that they said let's pull this
 This isn't the devil that made them do it. It's Hoagland.
 
 [02:24:17] Art Bell:  
-Yeah, do you want to hold on, Ron? All right, hang tight. It really is a good question. The one great high resolution photograph that we've got up there, you can go take a look, and is on Mir Sight was pulled from the main site. Why in the world would they do that? And if you look carefully at it, it is rather anomalous. I'm Art Bell and this
+Yeah, do you want to hold on, Ron? All right, hang tight. It really is a good question. The one great high resolution photograph that we've got up there, you can go take a look, and is on Mir Sight was pulled from the main site. Why in the world would they do that? And if you look carefully at it, it is rather anomalous. I'm Art Bell and this is CBC.
 
 [02:25:18] Ross Mitchell:  
-Is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First can reach Art Bell at 702-727-1222 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:25:41] Art Bell:  
 Once again, here I am, not being in Phoenix. I cannot tell you whether it is a grand opening of a bar or something else. What I can tell you is at 7:56, the weather report from Phoenix Sky Harbor. That's 7:56 Universal. There was a layer of broken clouds at 16,000 feet above Phoenix, which is about five eighths to seven eighths coverage of the sky. There was a reported ten mile visibility. Thank you, Doug, we will continue to track. Of course, Phoenix, as you might imagine, on this night is kind of on a hair trigger. It being the 26th and the final day of predicted possible occurrence. And again, if nothing untoward occurs, Richard will clarify again that he did not indicate that something would happen in Phoenix. Only that something would happen that is connected with Phoenix, Giza, and of course what we are discussing on Mars. And we'll get back to that in a moment. All right. Now what I want to do is summarize very quickly what we have covered so far. Number one, we have covered why we landed, where we have now landed, which Richard acknowledges on Mars at a very, very interesting location. Richard contends it is a dual mission, one providing pictures we are seeing, and the other investigating an area of intense interest, which Richard contends contains artificial, artificial artifacts, I suppose.
@@ -2279,7 +2279,7 @@ And there will be others. I guarantee you, when people of Ron's caliber look at 
 Okay, Richard, if we get more geologists backing up Mr. Nicks, then I would be happy to begin laying the pressure on the media to ask the right questions. No problem with that at all. We're at the bottom of the hour. We're going to take a break and we'll be right back.
 
 [03:03:57] Ross Mitchell:  
-Is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [03:04:21] Art Bell:  
 Top of the morning, Richard C. Hoagland is here. If you have questions, that's what we have phone lines for. I called you to call 1-800-444-1050. All right, back to Richard C. Hoagland near Albuquerque. Richard?
