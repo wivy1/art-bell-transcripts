@@ -589,7 +589,7 @@ Well, I think it is certainly one of the forms that survival after death may tak
 [01:28:50] Art Bell:  
 All right. Brad Steiger, bottom of the hour. He's my guest. We will soon begin to take phone calls. We'll look for
 
-[01:29:34] Ross Mitchell:  
+[01:29:34] Ross Mitchell (recording):  
 East of the Rockies, five five zero three. That's 1-800-825-5033. Now here again is Art Bell.
 
 [01:29:44] Art Bell:  
