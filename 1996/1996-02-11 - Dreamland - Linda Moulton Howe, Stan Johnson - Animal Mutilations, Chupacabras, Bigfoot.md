@@ -880,10 +880,10 @@ No, they're from. It was Santa Terra, I believe, was the name of their planet. T
 And where, where, where is that? I haven't
 
 [00:40:38] Stan Johnson:  
-Any idea, sir. No idea. I have been and seen seven other, or five other planets. And I was knew that I was put out. There was guy in Dallas, Texas, radio station there that I was on. It got mad because the science said they couldn't figure out why that comet hit didn't hit Jupiter. I told him six months before that it wouldn't hit Jupiter because I was told that they would blow it up the same way they're blowing up them things that the lady of how that Howe;
+Any idea, sir. No idea. I have been and seen seven other, or five other planets. And I was knew that I was put out. There was guy in Dallas, Texas, radio station there that I was on. It got mad because the science said they couldn't figure out why that comet hit didn't hit Jupiter. I told him six months before that it wouldn't hit Jupiter because I was told that they would blow it up the same way they're blowing up them things that the lady of Howe that was just on?
 
 [00:41:16] Art Bell:  
-Stan Johnson. Linda Moulton Howe.
+Linda Moulton Howe.
 
 [00:41:17] Stan Johnson:  
 Linda Moulton Howe.
