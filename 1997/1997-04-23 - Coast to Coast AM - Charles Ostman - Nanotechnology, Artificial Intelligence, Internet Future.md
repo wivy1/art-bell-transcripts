@@ -2173,7 +2173,7 @@ All right, we're now going back to Charles Ostman on the part of that lady. Agai
 I think it should be both, and that's I think where that woman's failure point was. She was so completely overwhelmed and just absolutely everything was this horrible thing. That's nothing's an absolute. Things are always taken in balance, and I think that if you try to go down one path to the extreme exclusion of another, that in itself is a flaw, that's like a design flaw, if you will, and that's the failure point they were going to.
 
 [02:40:14] Art Bell:  
-Here's a kind of an interesting question for you, and then we're back to the phones. Okay. Dear Art, could you please ask Charles how soon, if ever, he could envision time travel through the use of nanotechnology?
+Here's a kind of an interesting question for you, and then we're back to the phones. Okay. "Dear Art, could you please ask Charles how soon, if ever, he could envision time travel through the use of nanotechnology?"
 
 [02:40:30] Charles Ostman:  
 Well, that's a very obtuse question, but I appreciate what the person is going after. I think I said back in the first hour that one of the real attributes of nanotechnology is the idea that you can build the materials you can't build now.
