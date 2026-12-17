@@ -99,7 +99,7 @@ Well, when you look at out at say Neptune, and there is a planet there that is T
 Okay, we're coming up on break pretty quickly, so the energy is what?
 
 [00:25:54] Linda Moulton Howe:  
-The black belt. They think are these tholins, and the question about the whole topography is what could possibly be at the center of Pluto, providing the energy for all this?
+The black belt, they think, are these tholins, and the question about the whole topography is what could possibly be at the center of Pluto, providing the energy for all this?
 
 [00:26:09] Art Bell:  
 All right, hold tight, Linda. We'll be right back. Yes, where would the energy come from out that far, in that kind of temperature, minus 300 Fahrenheit. There's nothing that could do that, right? Or is there?
