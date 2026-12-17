@@ -415,7 +415,7 @@ I hope that that some of the great parts in the Bible and Revelations are true. 
 [00:39:51] Art Bell:  
 Without trouble. Be nice, wouldn't it? That'd be something. But I have this terrible feeling that before it gets better, yeah, it's going to probably get worse. All right, Merle, hang tight. We're at the top of the hour, and we'll be right back. My guest is Merle Haggard. He's in Nashville right now. And yes, we will get to telephones. But right now, we're just sort of chatting. The lightning strikes are all around. The hail is falling. The winds are blowing. I wonder if this is the beginning. Anyway, that's what's happening here. We'll be back. This is coast to coast.
 
-[00:41:32] Ross Mitchell:  
+[00:41:32] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line. Now, here again, Art Bell.
 
 [00:41:38] Art Bell:  
@@ -538,7 +538,7 @@ Act like they're doing a survey, and she described it that way to me. And she sa
 [00:59:16] Art Bell:  
 And I have a real estate lady that lives in Phoenix, and was one of the people that, I think, got a VCR of that thing that hung over the city there for a while whatever it was. I got a call earlier today from Unsolved Mysteries about the Phoenix lights. They're going to do a big story on that. Hold on, Merle. We'll be right back, and we'll talk UFOs a little bit. I'm Art Bell. This is Coast to Coast AM.
 
-[01:00:20] Ross Mitchell:  
+[01:00:20] Ross Mitchell (recording):  
 From the Kingdom of Nye, Coast to Coast AM continues with Art Bell.
 
 [01:00:51] Art Bell:  
@@ -724,7 +724,7 @@ I'm hanging in there, enjoying every minute.
 [01:18:33] Art Bell:  
 All right, stay right there.
 
-[01:19:29] Ross Mitchell:  
+[01:19:29] Ross Mitchell (recording):  
 From the Kingdom of Nye, Coast to Coast AM continues with Art Bell.
 
 [01:19:33] Art Bell:  
@@ -1096,7 +1096,7 @@ That'd be fine.
 [01:55:03] Art Bell:  
 All right, stay right there, and we will be right back. And we'll let this one take us to the top of the hour.
 
-[01:57:00] Ross Mitchell:  
+[01:57:00] Ross Mitchell (recording):  
 From the Kingdom of Nye, across the country, around the world, and throughout the universe, this is Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [01:57:28] Art Bell:  
