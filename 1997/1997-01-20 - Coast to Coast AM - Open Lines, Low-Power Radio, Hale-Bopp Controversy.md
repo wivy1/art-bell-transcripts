@@ -1642,7 +1642,7 @@ Well, I called to tell you that on the morning of the ninth of January, about fi
 Really?
 
 [01:41:26] Caller 22:  
-Big as day. I was so shocked. I couldn't believe my eyes. I thought it was a satellite arc, and I couldn't wait until the observatory opened. I called to ask what satellite, you know, and they said, " Hey, it's Hale-Bopp."
+Big as day. I was so shocked. I couldn't believe my eyes. I thought it was a satellite arc, and I couldn't wait until the observatory opened. I called to ask what satellite, you know, and they said, "Hey, it's Hale-Bopp."
 
 [01:41:42] Art Bell:  
 Really?

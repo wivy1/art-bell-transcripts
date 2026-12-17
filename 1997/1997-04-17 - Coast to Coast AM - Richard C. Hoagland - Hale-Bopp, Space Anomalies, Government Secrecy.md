@@ -1505,7 +1505,7 @@ Well, not by anybody who really
 Knew. Well, it became less and less viable as a theory. Remember, Oppenheimer
 
 [02:20:34] Richard C. Hoagland:  
-Himself, when he built the damn thing, when he saw it go off, he said, " I have become death, the destroyer of worlds."
+Himself, when he built the damn thing, when he saw it go off, he said, "I have become death, the destroyer of worlds."
 
 [02:20:40] Art Bell:  
 Yes,

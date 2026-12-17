@@ -286,7 +286,7 @@ I envy you. I said I envy you in more ways than you know.
 Well, yeah, I imagine a lot of people have a kind of a romantic idea of how life like this is, but thirty below, and you got to go out and feed the dogs and split wood and milk the goat. It's not too romantic.
 
 [00:23:26] Art Bell:  
-What I like is watching movies about your lifestyle, and I watch every one I can on TV about the Great White North, about BC, about the Yukon. As a matter of fact, I went into the Yukon this last summer. It was a real chicken win in the summer, but I watch movies on TV, and they're really cool on TV because you can see all the snow and ice, and you go, " Oh my God, that's can you imagine that?" But when you watch it on TV, no sweat.
+What I like is watching movies about your lifestyle, and I watch every one I can on TV about the Great White North, about BC, about the Yukon. As a matter of fact, I went into the Yukon this last summer. It was a real chicken win in the summer, but I watch movies on TV, and they're really cool on TV because you can see all the snow and ice, and you go, "Oh my God, that's can you imagine that?" But when you watch it on TV, no sweat.
 
 [00:23:57] Caller 2 (Jessie):  
 Actually, you know what? We don't even have any snow here. Thanks very much, El Nino and HAARP and all the rest of that junk.

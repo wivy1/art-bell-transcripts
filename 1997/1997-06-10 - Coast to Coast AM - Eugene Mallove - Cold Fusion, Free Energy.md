@@ -1161,7 +1161,7 @@ And the way the Department of Energy acts and the way regulations might be emplo
 Well, now that would be an interesting admission in itself, wouldn't it?
 
 [02:03:48] Eugene Mallove:  
-Right. If they, if in fact it would be, I would actually love it if they would say, " Well, I must regulate this now because that would-"
+Right. If they, if in fact it would be, I would actually love it if they would say, "Well, I must regulate this now because that would-"
 
 [02:03:55] Art Bell:  
 Would say a nuclear reaction is underway.

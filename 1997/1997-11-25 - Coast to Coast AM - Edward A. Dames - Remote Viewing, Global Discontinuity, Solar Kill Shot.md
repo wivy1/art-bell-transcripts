@@ -587,7 +587,7 @@ Yes.
 You select the target yourself, and then you're not communicating. Your unconscious mind is not communicating with anybody.
 
 [00:54:54] Art Bell:  
-I take it, Ed. I know that when you have taken up a project, a specific project, it takes a lot of time. People think that you're a psychic, and they can say, " What color is my couch?" Well, that isn't the way it works, and you don't get a direct answer like that. Some of the work takes days, weeks, or even months to accomplish for a project. People need to understand that. So you're not a psychic in the classic sense that people, I think, tend to think of psychics, right?
+I take it, Ed. I know that when you have taken up a project, a specific project, it takes a lot of time. People think that you're a psychic, and they can say, "What color is my couch?" Well, that isn't the way it works, and you don't get a direct answer like that. Some of the work takes days, weeks, or even months to accomplish for a project. People need to understand that. So you're not a psychic in the classic sense that people, I think, tend to think of psychics, right?
 
 [00:55:23] Edward A. Dames:  
 No, I could not. I'm about as naturally psychic as a rock. A natural psychic can walk into a room and have pick up certain sensations and know if this is a loving household or a murderous community, that kind of thing. I can't do that, but I can run rings around natural psychics when it comes to detailing exactly what happened at a murder scene, where the murderer is present time, where the victim is, whether the victim is dead or alive, those kinds of things. Because of these breakthrough techniques that we used in life or death situations or where deadly force was authorized, the Libyan invasion.

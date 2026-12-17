@@ -2228,7 +2228,7 @@ Okay, we're going to go to Neil Armstrong, and this remains probably one of the 
 Sure.
 
 [02:24:46] David John Oates:  
-If for no other reason, as it was the very first reversal I ever found in human speech, and the way it is, I actually found the reversal first. I was running the tape straight backwards. Was it was a compilation of radio broadcast, and I had no idea what was on the forward, and I heard this very clear phrase: " Man will spacewalk," and reverse it to hear this.
+If for no other reason, as it was the very first reversal I ever found in human speech, and the way it is, I actually found the reversal first. I was running the tape straight backwards. Was it was a compilation of radio broadcast, and I had no idea what was on the forward, and I heard this very clear phrase: "Man will spacewalk," and reverse it to hear this.
 
 [02:25:10] Neil Armstrong (recording):  
 It's one small step for man. One giant leap for mankind.

@@ -1857,7 +1857,7 @@ I understand. What do you think? Well,
 Well, I think that they. I think that they have to serve multi-level purposes, such as we have multi-dimensional purposes. You know, and I think that even people's individual abilities can serve them either in a you know fully expanded way, so they've got full sight, or in a very limited way. I think these monuments are monuments. I think they're reminders. I think we can put a lot of different meanings to them. I think that they have important latitudal, longitudinal messages in them. I think they were used for technical reasons, and I think alongside of that, there is a spiritual access to them, and maybe that's what we we can aspire to when we get a grasp on this about what balance is. You know, we've had an industrial time where we haven't, or we've been losing the balance of, you know, a positive spiritual life. And you know, maybe that's one of the things we can garner from these areas. I mean, certainly when I'm going around and photographing ancient sites, you know, some people say, "Why are you photographing these old stones?" And I'm just hoping that when I get my bodies of works together and people are viewing them, that in some way they can be touched by something beautiful.
 
 [01:48:32] Art Bell:  
-What would you say to somebody who would say, " Oh man, all this is too touchy-feely for me. What a bunch of baloney! This is rock. It's just rock. You go over there and have a spiritual experience. It's all in your own head."
+What would you say to somebody who would say, "Oh man, all this is too touchy-feely for me. What a bunch of baloney! This is rock. It's just rock. You go over there and have a spiritual experience. It's all in your own head."
 
 [01:48:45] Caroline Davies:  
 Uh huh.

@@ -1085,7 +1085,7 @@ It was a very very adventurous time. I was totally enamored by the whole thing a
 Yeah, or maybe their nightmare too, though. Well, because first of all, the morality of it they've kidnapped your mother, genetically altered her, and directed your life to be in the military.
 
 [01:36:20] Art Bell:  
-I'd be well. They didn't genetically alter her. That you know, that's a good point. He said, " I'd be angry." They did abduct your own mother. They genetically altered you, and now they're using you. And I would think that would, as a caller, Joe said, I think that would produce.
+I'd be well. They didn't genetically alter her. That you know, that's a good point. He said, "I'd be angry." They did abduct your own mother. They genetically altered you, and now they're using you. And I would think that would, as a caller, Joe said, I think that would produce.
 
 [01:36:36] Dan Sherman:  
 Well, that's not that wasn't my immediate thought. My immediate thoughts were, "Wow, this is pretty cool."
