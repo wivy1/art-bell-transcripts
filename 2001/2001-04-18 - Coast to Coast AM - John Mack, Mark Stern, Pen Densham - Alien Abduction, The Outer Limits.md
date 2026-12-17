@@ -4,7 +4,7 @@
 **Guests:** John Mack, Mark Stern, Pen Densham  
 **Topics:** Alien Abduction, The Outer Limits  
 
-[00:01:01] Ross Mitchell:  
+[00:01:01] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [00:01:30] Art Bell:  
@@ -112,7 +112,7 @@ It's like, you know, it's like a bleed-through of the barriers that have been se
 [00:19:31] Art Bell:  
 Do you have any idea why it's happening? As you point out, the indigenous peoples aren't surprised at all. Yes, I've spoken with them, but why would the barrier be breaking down to people who are, oh, I don't know, busy in the office every day, leading everyday lives, not Native Americans but modern Americans? Hold that one. We're at the bottom of the hour, Doctor. My guest is Professor John Mack, Harvard's John Mack, and we're talking about something I think incredibly important right now, and that is why whatever it is that's going on right now is going on. Why exponentially are we seeing more things suddenly? I don't know that there's an answer to that at all. At least not one we haven't understand yet. But it is happening. I'm Art Bell.
 
-[00:20:59] Ross Mitchell:  
+[00:20:59] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator, and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:21:55] Art Bell:  
@@ -247,7 +247,7 @@ Oh, I have no idea. I mean, I think it would be enlightening. I mean, I think it
 [00:44:05] Art Bell:  
 Too dangerous for the people. Well, we'll pick up on that when we get back. It's the top of the hour right now. Professor John Mack is here. I'm Art Bell. What do you think? A big trial. Open to everybody.
 
-[00:45:16] Ross Mitchell:  
+[00:45:16] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:45:51] Art Bell:  
@@ -439,7 +439,7 @@ And Pamela, Pam, Diva, likes to be called, she's had encounters with these repti
 [01:05:31] Art Bell:  
 Very important. That's why I put her on the air, doctor. Hold on, we're at the bottom of the hour. We've got a break here. We'll be right back from the High Desert. This is Coast to Coast AM.
 
-[01:05:59] Ross Mitchell:  
+[01:05:59] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295, and to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:07:04] Art Bell:  
