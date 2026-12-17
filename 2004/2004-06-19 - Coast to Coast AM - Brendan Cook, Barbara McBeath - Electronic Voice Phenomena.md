@@ -1176,19 +1176,19 @@ Right.
 He was talking about me. They didn't know where I was, and it sounds like a child that responds and says, "I can't see."
 
 [01:32:08] Art Bell:  
-Can't see. All right, here we go.
+"Can't see." All right, here we go.
 
 [01:32:09] Brendan Cook (recording):  
-All right, let's see if Brendan
+All right, let's see if Barb's upstairs.
 
 [01:32:25] Art Bell:  
-Oh, that's not good. That the tone of the voice. Oh, that's not good at all. It's a pleading child voice, isn't it?
+Oh, that's not good. That the tone of the voice. Oh, that's not good at all. It's a pleading child's voice, isn't it?
 
 [01:32:40] Barbara McBeath:  
 Yes, it sounds distraught.
 
 [01:32:42] Art Bell:  
-It's not just a I can't see. It's an I can't see kind of. That's right. One more time. Oh, almost crying, actually. I,
+It's not just an "I can't see." It's an "I can't see" kind of. That's right. One more time. Oh, almost crying, actually. I,
 
 [01:33:08] Barbara McBeath:  
 You know, we were discussing on the break, the members of the GIS, when you had mentioned about what is it like on the other side?
@@ -1197,13 +1197,13 @@ You know, we were discussing on the break, the members of the GIS, when you had 
 Sure.
 
 [01:33:19] Barbara McBeath:  
-And my husband brought up a good point, which we all believe the members in the GIS believe this that the other side is what you carry over mentally.
+And my husband brought up a good point, which we all believe the members in the GIS believe this, that the other side is what you carry over mentally.
 
 [01:33:37] Art Bell:  
 Maybe.
 
 [01:33:40] Barbara McBeath:  
-I think. Almost like that show that Robin Williams is it's kind of an older show. What Dreams May Come.
+I think. Almost like that show that Robin Williams is in, it's kind of an older show. What Dreams May Come.
 
 [01:33:48] Art Bell:  
 Yes, yes, yes. Of course. Something that I just noticed: a great majority of the cuts that you're that we're playing tonight are interwoven with something that one of you all is saying. Now, I would think that most times you would take a recorder and just sort of leave it in a place, as you mentioned, you did for one of these cuts earlier. But most of them are right around something that one of you is saying.
@@ -2291,7 +2291,7 @@ Right.
 And you're going to hear my husband Roger telling Brendan and Jenny about this, and he's you'll hear him say, "And their daughter died about two, three weeks ago," and a woman says, "I see a wealthy girl." This family was is a prominent family here in town, and they are quite wealthy.
 
 [02:39:09] Art Bell:  
-And the voice says, "I see a wealthy girl."
+And the voice says, "I see a wealthy girl"?
 
 [02:39:12] Barbara McBeath:  
 Yes.
@@ -2300,13 +2300,13 @@ Yes.
 Let's listen.
 
 [02:39:14] Roger (recording):  
-The daughter died about two three weeks ago.
+The daughter died about two, three weeks ago.
 
 [02:39:23] Art Bell:  
 Yep. You know, you would think that would be I don't know perhaps the last thing you would think about would be the relative wealth of anybody when you don't have a body anymore, but.
 
 [02:39:42] Roger (recording):  
-The daughter died about two
+The daughter died about two, three weeks ago.
 
 [02:39:57] Art Bell:  
 Anything on meaning there, folks?
