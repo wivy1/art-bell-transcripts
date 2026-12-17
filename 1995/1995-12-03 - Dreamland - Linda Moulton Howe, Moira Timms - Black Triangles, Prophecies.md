@@ -374,10 +374,10 @@ Well, are you talking hard evidence or soft evidence?
 Well, I'm talking the best you've got.
 
 [00:46:14] Moira Timms:  
-Well, I'm here to plug my book. But in all fairness, for instance, take Graham Hancock's book, Fingerprints of the
+Well, I'm here to plug my book. But in all fairness, for instance, take Graham Hancock's book, Fingerprints of the Gods.
 
 [00:46:24] Art Bell:  
-Gods. Gods, yes.
+Gods, yes.
 
 [00:46:25] Moira Timms:  
 He's a prize-winning journalist. He's written a 600-page book. He took five years to travel the sacred sites of the entire world. He doesn't, you know, wag his finger in your face. He says, "Look at this and look at that." And what do you think? And he talks about things that are these megalithic monuments, 500-ton blocks that have been transported hundreds of miles by so-called primitive people at the dawn of history, with a technology that would be required, that we don't even have today.
@@ -518,10 +518,10 @@ Good. Do you feel up to taking some phone calls?
 Oh, you bet, you bet. I just wanted to say that why are you making such a big deal out of the earthquakes? Why are you giving all this minute detail about it? I mean, what do you want to accomplish with that?
 
 [00:59:30] Art Bell:  
-Oh, I don't. I'm not in the position of accomplishing anything. simply presenting the
+Oh, I don't. I'm not in the position of accomplishing anything, simply presenting the news.
 
 [00:59:37] Moira Timms:  
-News. Well, you see, they're going on all over the place all the time, and if it's not an earthquake, it's something else. And so this is grist for the mill, and it's something. Watch every car that goes by. You miss the big picture. You know what I'm saying?
+Well, you see, they're going on all over the place all the time, and if it's not an earthquake, it's something else. And so this is grist for the mill, and it's something. Watch every car that goes by. You miss the big picture. You know what I'm saying?
 
 [00:59:50] Art Bell:  
 Ah, you were telling me earlier before the show, I think, how many 8.0 earthquakes we have on average per year?
@@ -788,10 +788,10 @@ Or I might see them. I'm just sort of would see that we're gearing up for someth
 Gee, you scared me for a moment. I thought I heard your positive karma slipping.
 
 [01:21:33] Moira Timms:  
-What did I
+What did I say?
 
 [01:21:34] Art Bell:  
-Say? You said you might. Well, you said that the grey or the any colored alien might look at us as a as a plague. I think you said, or.
+You said you might. Well, you said that the grey or the any colored alien might look at us as a as a plague. I think you said, or.
 
 [01:21:45] Moira Timms:  
 Not the only one to have said that because we have, you know, destroyed the biosphere pretty much, you know, and we've depleted the resources and we kill each other, you know. There's a better way to do a planet.
@@ -818,10 +818,10 @@ I'd like to add a little something to that. Thank you, caller.
 Sure.
 
 [01:23:20] Moira Timms:  
-I would just add, it is very clear that what was being prophesied, because they said it would happen within the lifetime of disciples, was the destruction of Jerusalem in seventy A.D. But because this is an archetypal prophecy, it is good for all times, for all people, and it repeats itself in different ways. So it wouldn't invalidate it in any way. The fact that something that was a fulfillment of that prophecy happened in seventy A.D. The same prophecy is still valid now, just on a larger scale. You
+I would just add, it is very clear that what was being prophesied, because they said it would happen within the lifetime of disciples, was the destruction of Jerusalem in seventy A.D. But because this is an archetypal prophecy, it is good for all times, for all people, and it repeats itself in different ways. So it wouldn't invalidate it in any way. The fact that something that was a fulfillment of that prophecy happened in seventy A.D. The same prophecy is still valid now, just on a larger scale, you see?
 
 [01:23:51] Art Bell:  
-See. Okay, Moira, what is your view, your personal take on Gordon Michael Scallion?
+Okay, Moira, what is your view, your personal take on Gordon Michael Scallion?
 
 [01:23:57] Moira Timms:  
 I think Gordon is extremely sincere. I believe he really does it. Home. He's very honest about his track record and how he arrived at his visions. He has batteries of people working for him to ground the information with the scientific record. You know, like he had a vision about crust slippage somewhere or tectonic upheaval.
@@ -1175,10 +1175,10 @@ Five three nine two
 Five three nine two. Let me give that again. You tell me if I'm wrong. It's area code five four one three four three five three nine two. Is that correct?
 
 [01:48:38] Moira Timms:  
-Yes. All
+Yes.
 
 [01:48:39] Art Bell:  
-Right, and you're on the way to Egypt, and would not mind taking people of a like mind with you.
+All right, and you're on the way to Egypt, and would not mind taking people of a like mind with you.
 
 [01:48:43] Moira Timms:  
 Kindred spirits, light workers, people who want to do planetary healing and have a wonderful time.
