@@ -2516,7 +2516,13 @@ I was able to, you know, at least in my perception, manipulate objects. I was ab
 Oh, it certainly would be. Anybody else out there able to stop time, to freeze time? There were a whole lot of really cool Twilight Zone episodes about that. I don't know if you ever saw any of them, but it was really cool. People found or suddenly came upon the ability to freeze everything and everybody, and they could literally move around a town, move around a city, move around the world, a world in which everybody but themselves was virtually frozen, stopped. And of course, when they would reanimate, they wouldn't even know they had been stopped. But in the meantime, you could move around among everybody else who's stopped because you had stopped time. Anybody else out there? Wildcard line, you're on the air. Good morning.
 
 [01:59:42] Caller 22 (James):  
-Good morning. Hi. Hi. This is James from Grand Rapids, Michigan.
+Good morning.
+
+[01:59:43] Art Bell:  
+Hi.
+
+[01:59:44] Caller 22 (James):  
+Hi, this is James from Grand Rapids, Michigan.
 
 [01:59:47] Art Bell:  
 Yes, James, extinguish your radio, please.
