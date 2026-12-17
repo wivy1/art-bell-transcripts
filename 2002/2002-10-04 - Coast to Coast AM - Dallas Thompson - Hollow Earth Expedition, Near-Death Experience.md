@@ -10,7 +10,7 @@ From the high desert and the great American Southwest, I bid you good evening, g
 [00:21:11] Art Bell:  
 All right, everybody, we're about to rock with open lines. Here are the numbers:
 
-[00:21:15] Ross Mitchell:  
+[00:21:15] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:21:50] Art Bell:  
@@ -2932,7 +2932,7 @@ Yeah, exactly.
 [02:04:29] Art Bell:  
 All right, Dallas. Hold on. Dallas Thompson is my guest, and he's going where no man hath gone before, no living man anyway, into a hole in the North Pole, and he's got people who put up money for this. I'm Art Bell from the High Desert. This is Coast to Coast AM, only in the middle of the night. Only in the middle of the night would we dare.
 
-[02:06:18] Ross Mitchell:  
+[02:06:18] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:06:54] Art Bell:  
