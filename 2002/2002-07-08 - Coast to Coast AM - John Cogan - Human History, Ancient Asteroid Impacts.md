@@ -1048,10 +1048,10 @@ I see.
 That makes does that make sense?
 
 [01:41:43] John Cogan:  
-Fair answer, yeah. I believe that.
+That's a fair answer, yeah.
 
 [01:41:46] Art Bell:  
-So it's the first thing that you would see. Now, we're obviously continuing to warm right now. Where have any thoughts on where it's headed?
+I believe that. So it's the first thing that you would see. Now, we're obviously continuing to warm right now. Do you have any thoughts on where it's headed?
 
 [01:41:57] John Cogan:  
 No, I think we're going to get quite a bit warmer. That great Serbian mathematician Milutin Milankovitch-he is the one that says three things really have to do with ice ages, and that's the tilt of the Earth, which varies over a certain period of time, the wobble as the Earth goes around-it wobbles around the axis, and the other one is the orbit of the Earth around the Sun.
@@ -1171,7 +1171,7 @@ Hello.
 Yes, sir.
 
 [01:52:51] Caller 7 (Melvin):  
-Hear me?
+Can you hear me?
 
 [01:52:52] Art Bell:  
 I hear you, indeed. Where are you?
