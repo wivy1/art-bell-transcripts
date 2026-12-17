@@ -1690,18 +1690,13 @@ This is Arnie in the beautiful downtown Fairbanks.
 Fairbanks, Alaska. Yes.
 
 [02:38:11] Caller 21 (Arnie):  
-Oh,
-
-We can't wait till your cruise hits town.
+Oh, we can't wait till your cruise hits town.
 
 [02:38:14] Art Bell:  
 Yes, indeed.
 
 [02:38:14] Caller 21 (Arnie):  
-I hope
-
-[02:38:15] Caller 21 (Arnie):  
-You have some time to do a book signing or HBO remote broadcast or whatever.
+I hope you have some time to do a book signing or maybe a remote broadcast or whatever.
 
 [02:38:19] Art Bell:  
 Well, my new book will be out by then, you know.
@@ -1719,19 +1714,16 @@ Oh my God! Yeah, that's the.
 So you've got to think about that. I mean, what if you began tossing politicians in, and you know, multiples of them came back out, or they came back out more powerful than ever. You, I mean, it's no wonder the government may have confiscated the damn thing.
 
 [02:39:07] Caller 21 (Arnie):  
-Yeah, that's the thought. One more thing, you know what? The controversial guest you get there from time to time, or basically all the time. Have you ever considered getting that gentleman that invented the psychological stress evaluator, the voice stress analyzer?
+Yeah, that's the thought, Art. One more thing, you know what? The controversial guest you get there from time to time, or basically all the time. Have you ever considered getting that gentleman that invented the psychological stress evaluator, the voice stress analyzer?
 
 [02:39:24] Art Bell:  
 I think it'd be fun.
 
 [02:39:27] Caller 21 (Arnie):  
-I think it would be to take some of your past excerpts from tapes and stuff, and put them to the test. Find out if some of these guys are really for real, or they really believe what they they're expounding, or
+I think it would be to take some of your past excerpts from tapes and stuff, and put them to the test. Find out if some of these guys are really for real, or if they really believe what they're expounding, or...
 
 [02:39:39] Art Bell:  
-Maybe if we had a little beeping sound that would come on when when they started lying, right?
-
-[02:39:44] Caller 21 (Arnie):  
-Teeth off.
+Maybe if we had a little beeping sound that would come on when they started lying their teeth off.
 
 [02:39:45] Art Bell:  
 Yeah, that's a thought.
@@ -1752,7 +1744,7 @@ Suppose we had a world where you could not tell a lie.
 Take a lot of the fun out of it, wouldn't it?
 
 [02:40:03] Art Bell:  
-It would. It would take so much fun out of it because there would be no more guessing, no more imagination. Everything would be hard, cold facts, and and I wouldn't even have a show.
+It would. It would take so much fun out of it because there would be no more guessing, no more imagination. Everything would be hard, cold facts, and I wouldn't even have a show.
 
 [02:40:15] Caller 21 (Arnie):  
 See, I got one suggestion. Your next airline flight. Why don't you take your Alpine Living Air Machine with you and lock yourself in the lavatory for the duration of the flight?
@@ -1761,7 +1753,7 @@ See, I got one suggestion. Your next airline flight. Why don't you take your Alp
 Oh, I'm sure that'd be a winner.
 
 [02:40:25] Caller 21 (Arnie):  
-Yeah,
+Yeah.
 
 [02:40:25] Art Bell:  
 I appreciate the call, sir. Thank you. I'm thinking of wearing my ABC mask. You know, I bet they wouldn't. You know, she said, "Oh, we wouldn't think anything." My airline stewardess the other night, we wouldn't think anything about it. But if you went in there with an ABC mask, I guarantee they pin your butt up against the wall, and they'd figure you had something horrible with you that you were all set to set loose on an airplane. I know they would, and you know they would too. Or I suppose you could try and make your case through the mask. Well, I don't want to get sick. I don't want to get sick. I want to wait up against the wall. You know I'm right. Wildcard line, you're on the air. Hello.
@@ -1776,25 +1768,25 @@ All right, turn that sucker off.
 Okay. Okay.
 
 [02:41:10] Caller 22:  
-I talked to you earlier this evening about Stephen Gibbs. The reason why I this was before your show.
+I talked to you earlier this evening about Steven Gibbs. The reason why I... This was before your show.
 
 [02:41:18] Art Bell:  
 Yes, sir.
 
 [02:41:18] Caller 22:  
-The reason why I I called you was I had an interesting dream about him that I thought I'd share with you. Basically, I got a phone call from somebody that asked me if I had heard what had happened to Stephen Gibbs. And at first, the name didn't even ring a bell.
+The reason why I called you was I had an interesting dream about him that I thought I'd share with you. Basically, I got a phone call from somebody that asked me if I had heard what had happened to Steven Gibbs. And at first, the name didn't even ring a bell.
 
 [02:41:39] Art Bell:  
-Stephen Gibbs, of course, is the man who claims he has a time machine.
+Steven Gibbs, of course, is the man who claims he has a time machine.
 
 [02:41:43] Caller 22:  
-Correct, absolutely. For all of the Art Bell listeners who had missed the Stephen Gibbs show.
+Correct, absolutely. For all of the Art Bell listeners who had missed the Steven Gibbs show.
 
 [02:41:48] Art Bell:  
 Yep, yep, yep, yep.
 
 [02:41:51] Caller 22:  
-Basically, this conversation with this guy, he said that something had happened to it, and so he and I began investigating what had happened to him, and oddly enough, we found out what the government was doing at Mel's Hole. They had tossed Stephen Gibbs into the hole. That was the outcome of the dream.
+Basically, this conversation with this guy, he said that something had happened to it, and so he and I began investigating what had happened to him, and oddly enough, we found out what the government was doing at Mel's Hole. They had tossed Steven Gibbs into the hole. That was the outcome of the dream.
 
 [02:42:13] Art Bell:  
 Now that is some dream.
@@ -1806,7 +1798,7 @@ It's quite a dream.
 Ah, it may be that you've been listening to my program too long and too much.
 
 [02:42:20] Caller 22:  
-I think this fun. I don't doubt that at all.
+I think it's fine. I don't doubt that at all.
 
 [02:42:23] Art Bell:  
 All right, I appreciate the call. You know, I've been having a lot of dreams lately, in which I, which I've been remembering, and I don't know if that's good or bad. I've had a lot of dream analysts on here, and you know, they all want to analyze your dreams. And I've said to a lot of them that I don't necessarily like to dream, even though the dreams I've been having lately have not been bad. They've been pretty good ones, actually, not nightmares, but fairly enjoyable dreams. It still seems to me like it's work to dream. Do you do you follow me? It's work. In other words, when I go to sleep, I want it to be the little slice of death that it's advertised to be. I want to just go away and come back later refreshed. And if you have a dream, it's like work. I mean, you've got to you're going through it's like life. You're going through step by step every day. Not that I don't enjoy life because I do, but when I go to sleep, you know, I want my little advertised slice of death. First time caller line, you are upon the air. Good morning.
@@ -1821,7 +1813,7 @@ Yeah, you know, big deal, sir. It's like you, you know, you're thinking of somet
 Good morning, Art.
 
 [02:43:57] Art Bell:  
-Good morning,
+Good morning.
 
 [02:43:58] Caller 24 (Tim):  
 Tim in Denver.
@@ -1854,7 +1846,7 @@ I wanted to tell you we've made arrangements to have our meeting taped to this S
 Now that would be cool.
 
 [02:44:39] Caller 24 (Tim):  
-That's with going to be with Jose and Karen F. Camilla.
+That's what's going to be with Jose and Karen Escamilla.
 
 [02:44:42] Art Bell:  
 Really?
@@ -1863,19 +1855,19 @@ Really?
 Yeah.
 
 [02:44:43] Art Bell:  
-That's right. We'll say hi to Jose for me.
+That's right. Well, say hi to Jose for me.
 
 [02:44:46] Caller 24 (Tim):  
-I sure will, and we'll get a copy off as soon as we get our meeting off the ground, and I'm sure it'll be something that'll be.
+I sure will, and we'll get a copy off as soon as we get our meeting off the ground, and I'm sure it'll be something that'll be useful.
 
 [02:44:55] Art Bell:  
-All right. How do people? How do people in Denver? Oh, contact you about the meeting in the.
+All right. How do people in Denver contact you about the meeting?
 
 [02:45:02] Caller 24 (Tim):  
-Okay, the meeting is this coming Saturday evening, and it's from six to nine o'clock.
+Okay, the meeting is this coming Saturday evening, and it's from 6 to 9 o'clock.
 
 [02:45:08] Art Bell:  
-All right, Tim, Have fun answering the phone.
+All right, Tim. Have fun answering the phone.
 
 [02:45:10] Caller 24 (Tim):  
 Okay, Art. Thanks a million.
@@ -1896,7 +1888,7 @@ This is Pat from Burbank, California, and I am a twin.
 Burbank, huh?
 
 [02:45:25] Caller 25 (Pat):  
-Yeah. And my my twin's name is Rick, and my name is Pat, and together we're Patrick.
+Yeah. And my twin's name is Rick, and my name is Pat, and together we're Patrick.
 
 [02:45:31] Art Bell:  
 Really?
@@ -1908,19 +1900,19 @@ Yes.
 Or are you yanking our chains?
 
 [02:45:34] Caller 25 (Pat):  
-No, no. And I wouldn't mind having another twin around, and we would treat them we would treat them just like anything else. I'm sure it's just like anybody being able to have a twin in their life, except maybe twenty, thirty years behind.
+No, no. And I wouldn't mind having another twin around, and we would treat them just like anything else. I'm sure it's just like anybody being able to have a twin in their life, except maybe 20, 30 years behind.
 
 [02:45:50] Art Bell:  
-That's pretty odd. Would Would such a creature have a soul?
+That's pretty odd. Would such a creature have a soul?
 
 [02:45:53] Caller 25 (Pat):  
-Ah, yeah. I'm sure that souls, if they do come into our bodies, like they like they talk about, I'm sure they would, you know, get any kind of an empty shell that they could.
+Ah, yeah. I'm sure that souls, if they do come into our bodies, like they talk about, I'm sure they would, you know, get any kind of an empty shell that they could.
 
 [02:46:03] Art Bell:  
 Yeah, but you know, other than in the case of an absolute twin like you,
 
 [02:46:07] Caller 25 (Pat):  
-Yeah,
+Yeah.
 
 [02:46:08] Art Bell:  
 DNA is as specific as a snowflake. Yes.
@@ -1932,19 +1924,19 @@ Ah, yes.
 And so it may be that cosmically only one soul is allocated per DNA strand.
 
 [02:46:19] Caller 25 (Pat):  
-Well, that's for somebody else to decide. Hey, listen, I got a Levitron story for you-a great one.
+Well, that's for somebody else to decide. Hey, listen, I got a Levitron story for you, a great one.
 
 [02:46:23] Art Bell:  
 All right.
 
 [02:46:24] Caller 25 (Pat):  
-I I've been telling my friends that I've been getting all these mystical powers from a lot of concentration and lot of time off for work because I'm not working right now. I'm on disability, and I've been spooking him about a few things, like you know, one of those bulbs that's in a vacuum and has a black and a white side fins in it and spins when you put light on it.
+I've been telling my friends that I've been getting all these mystical powers from a lot of concentration and lot of time off for work because I'm not working right now. I'm on disability, and I've been spooking him about a few things, like you know, one of those bulbs that's in a vacuum and has a black and a white side fins in it and spins when you put light on it.
 
 [02:46:45] Art Bell:  
 Yeah.
 
 [02:46:45] Caller 25 (Pat):  
-Okay, so I've been telling him that I've been able to get that moving a little bit and everything. I've really been pumping him up. One day, with the help of his wife, I brought over my Levitron to the dining room table. I took off the the cover and opened up the leaf. I shoved the Levitron magnet, the base, in between, covered up the dining room table with the cloth.
+Okay, so I've been telling him that I've been able to get that moving a little bit and everything. I've really been pumping him up. One day, with the help of his wife, I brought over my Levitron to the dining room table. I took off the cover and opened up the leaf. I shoved the Levitron magnet, the base, in between, covered up the dining room table with the cloth.
 
 [02:47:11] Art Bell:  
 Yeah.
@@ -1956,25 +1948,22 @@ And as he was coming home,
 You shouldn't mess with people like that.
 
 [02:47:15] Caller 25 (Pat):  
-Well, what I did is I cuffed my hands under it, and I and he when he walked in the door, I was going, ohm, ohm, ohm, and he saw this thing levitating in my in my hands. It was great. Yeah,
+Well, what I did is I cuffed my hands under it, and I and he when he walked in the door, I was going, "Om, om, om," and he saw this thing levitating in my hands. It was great.
 
 [02:47:31] Art Bell:  
-I'll tell you, you have power over people doing something like that.
+Yeah, I'll tell you, you have power over people doing something like that.
 
 [02:47:35] Caller 25 (Pat):  
-Oh, it was. I couldn't have done it without her help. Otherwise, I wouldn't been able to set it up and everything. But and I don't have a leaf, you know, dining room table. But it was great.
+Oh, it was. I couldn't have done it without her help. Otherwise, I wouldn't have been able to set it up and everything. But and I don't have a leaf, you know, dining room table. But it was great.
 
 [02:47:43] Art Bell:  
-I appreciate your call. Thank you. That's pretty dirty trick because they're going to think you're doing magic. Another way to make people think that you have power is when they hurt themselves, like stub their toe or something, you immediately without hesitation tell them that you did that, and if they keep screwing around with you, it's going to happen again. I mean, it'll put it on their mind. Wildcard line, you're on the air. Hello.
+I appreciate your call. Thank you. That's a pretty dirty trick because they're going to think you're doing magic. Another way to make people think that you have power is when they hurt themselves, like stub their toe or something, you immediately without hesitation tell them that you did that, and if they keep screwing around with you, it's going to happen again. I mean, it'll put it on their mind. Wildcard line, you're on the air. Hello.
 
 [02:48:14] Caller 26 (Beverly):  
 Hello.
 
 [02:48:14] Art Bell:  
-Now
-
-[02:48:15] Art Bell:  
-Turn your radio off, please.
+Now turn your radio off, please.
 
 [02:48:16] Caller 26 (Beverly):  
 It's off.
@@ -1989,16 +1978,22 @@ I was wondering if you could tell me. I'm from Oroville, California.
 Oroville, all right.
 
 [02:48:23] Caller 26 (Beverly):  
-Uh huh. My name is Beverly, and I get you on KPAY. Right. And I was wondering if you could tell me the best time in the early morning to see. Hale-Bopp.
+Uh huh. My name is Beverly, and I get you on KPAY. Right. And I was wondering if you could tell me the best time in the early morning to see Hale-Bopp.
 
 [02:48:37] Art Bell:  
 About right now.
 
 [02:48:38] Caller 26 (Beverly):  
-About right now. Yep. Oh, good. I'll go out and see it.
+About right now?
+
+[02:48:39] Art Bell:  
+Yep.
+
+[02:48:40] Caller 26 (Beverly):  
+Oh, good. I'll go out and see it.
 
 [02:48:41] Art Bell:  
-Go, go look, go look, go look a little bit north of east and about thirty degrees above the horizon, and if you see a fuzzy star, then go get a pair of binoculars or something and take a good look see and see if you can see the tail.
+Go look a little bit north of east and about 30 degrees above the horizon, and if you see a fuzzy star, then go get a pair of binoculars or something and take a good look-see and see if you can see the tail.
 
 [02:48:56] Caller 26 (Beverly):  
 Oh, okay.
@@ -2007,31 +2002,31 @@ Oh, okay.
 All right.
 
 [02:48:57] Caller 26 (Beverly):  
-Thanks a lot, and I'm glad you're feeling better?
+Thanks a lot, and I'm glad you're feeling better.
 
 [02:48:59] Art Bell:  
-Oh, thank you. Me too. Guess who's getting sick though? It was inevitable. I thought my wife was escaping, and now it looks like she's coming down with what I have had. First time caller line, you're on the air.
+Oh, thank you. Me too. Guess who's getting sick though? It was inevitable. I thought my wife was escaping, and now it looks like she's coming down with what I have had. First-time caller line, you're on the air. Hi.
 
 [02:49:14] Caller 27:  
-Hi. Hi. All right. I got a a comment about Mel's hole.
+Hi, Art. I got a comment about Mel's hole.
 
 [02:49:21] Art Bell:  
 All right.
 
 [02:49:22] Caller 27:  
-Anybody who understands the Pacific Northwest knows knows it's a geographical, um, maze. And I-
+Anybody who understands the Pacific Northwest knows it's a geographical, um, maze. And I-
 
 [02:49:30] Art Bell:  
 Maze?
 
 [02:49:31] Caller 27:  
-Yeah, absolutely. I mean, the the the Snoqualmie Hills, the the Snoqualmie Mountain there. I think it's got a height of about seven hundred feet. The Cascades. I mean, it's full of crevices and and holes. And I don't know why this is such a mystery.
+Yeah, absolutely. I mean, the Snoqualmie Hills, the Snoqualmie Mountain there. I think it's got a height of about 700 feet. The Cascades. I mean, it's full of crevices and holes. And I don't know why this is such a mystery.
 
 [02:49:47] Art Bell:  
 Well, I don't either.
 
 [02:49:48] Caller 27:  
-Well, I I think somebody should.
+Well, I think somebody should.
 
 [02:49:50] Art Bell:  
 I mean, but when you're talking about a hole that has no apparent bottom, you're talking about something fairly unusual. You drop a refrigerator into it. That's big. And if you can't hear that hit bottom, you got a serious hole on your hands.
@@ -2043,16 +2038,16 @@ Well, I think somebody should call the UW Seismology Lab. They'll come out and i
 I'm sure they would.
 
 [02:50:07] Caller 27:  
-And and my last time I called you.
+And my last time I called you.
 
 [02:50:10] Art Bell:  
 But how are they going to do that if the military has taken Mel's hole?
 
 [02:50:13] Caller 27:  
-Come on, Art. but listen. Two things. The last time I called you two years ago.
+Come on, Art. But listen. Two things. The last time I called you two years ago.
 
 [02:50:20] Art Bell:  
-You haven't called in two years.
+You haven't called in two years?
 
 [02:50:22] Caller 27:  
 No, I have periods of insomnia, and this is the second one.
@@ -2067,19 +2062,19 @@ But anyway, I told you there was going to be an earthquake up in Seattle area.
 Yes.
 
 [02:50:31] Caller 27:  
-You made you made the headlines in the paper up there.
+You made the headlines in the paper up there.
 
 [02:50:34] Art Bell:  
 I remember that.
 
 [02:50:35] Caller 27:  
-But you thought the you thought the government could hold that kind of information, and I called the UW Seismology Lab, and there's no way anybody can predict.
+But you thought the government could hold that kind of information, and I called the UW Seismology Lab, and there's no way anybody can predict...
 
 [02:50:45] Art Bell:  
 Well.
 
 [02:50:45] Caller 27:  
-An earthquake. Second second point too. The last time I tuned into you, it was Alien Lovers.
+...an earthquake. Second point, too. The last time I tuned into you, it was Alien Lovers.
 
 [02:50:54] Art Bell:  
 Oh, you mean Pamela?
@@ -2091,13 +2086,13 @@ I don't know. I turned it on.
 That was the Pamela the lizard who had the lizard lover.
 
 [02:51:01] Caller 27:  
-Yeah, I mean, I I I could not believe that that that was entertaining, the midnight folk. But more importantly, Art, if you have nightmares and you want to slow down your brain, stop that kind of.
+Yeah, I mean, I could not believe that that was entertaining the midnight folk. But more importantly, Art, if you have nightmares and you want to slow down your brain, stop that kind of.
 
 [02:51:13] Art Bell:  
 I didn't say I had nightmares. I said I've been dreaming a lot lately, and that it's like work.
 
 [02:51:19] Caller 27:  
-Well, well, I just I I I think that I think of alien lizard lovers. I must have talked about that for three days because it blew me away.
+Well, well, I just, I think that I think of alien lizard lovers. I must have talked about that for three days because it blew me away.
 
 [02:51:27] Art Bell:  
 Well, so did a lot of other people. I mean, they just couldn't believe that I did it. But people can't believe that I do a lot of things. I'll do anything. I keep telling people I'll do anything. They don't believe me.
@@ -2106,22 +2101,22 @@ Well, so did a lot of other people. I mean, they just couldn't believe that I di
 Well,
 
 [02:51:38] Art Bell:  
-And then when I demonstrate it, they they go nuts.
+And then when I demonstrate it, they go nuts.
 
 [02:51:40] Caller 27:  
-Well, I I am enjoying listening to you again, and I hope when you do your last cruise, because I did I did do a cruise but I was up in Denali in early September.
+Well, I am enjoying listening to you again, and I hope when you do your last cruise, because I did do a cruise but I was up in Denali in early September.
 
 [02:51:48] Art Bell:  
 How was it?
 
 [02:51:50] Caller 27:  
-Fabulous! It was a pristine day. I mean, the the day we toured the park, but more importantly, if people can can arrive at two and three in the morning, they might see the aurora.
+Fabulous! It was a pristine day. I mean, the day we toured the park, but more importantly, if people can arise at 2 and 3 in the morning, they might see the aurora.
 
 [02:52:02] Art Bell:  
-Oh, I know! Oh, I know! And oh, god, is the aurora incredible! I I saw it for years, and it's just, it's the most unbelievable thing you will ever see. Shimmering, firing across the sky, it's just it's amazing.
+Oh, I know! Oh, I know! And oh, God, is the aurora incredible! I saw it for years, and it's just, it's the most unbelievable thing you will ever see. Shimmering, firing across the sky, it's just, it's amazing.
 
 [02:52:21] Caller 27:  
-Well, and I think if you if you know I don't know I'm not going to be taking your cruise, but but I know that the the Alaska is a huge destination now for the Japanese because they believe that if they conceive their child under the Aurora Borealis, it will bring good luck to the child.
+Well, and I think if you, if, you know, I don't know, I'm not going to be taking your cruise, but I know that the Alaska is a huge destination now for the Japanese because they believe that if they conceive their child under the Aurora Borealis, it will bring good luck to the child.
 
 [02:52:36] Art Bell:  
 Huh, interesting. Well, listen. Thank you. I'm Art Bell. Good night, cosmos.
