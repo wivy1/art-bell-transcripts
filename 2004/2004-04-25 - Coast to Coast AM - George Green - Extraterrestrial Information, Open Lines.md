@@ -395,10 +395,10 @@ No.
 Okay. Well,
 
 [00:35:18] Art Bell:  
-I mean, I've seen the Mona Lisa painting, of course. Okay,
+Well, I mean, I've seen the Mona Lisa painting, of course.
 
 [00:35:21] Caller 7 (Beth):  
-The movie with Julia Roberts.
+Okay, the movie with Julia Roberts.
 
 [00:35:24] Art Bell:  
 No.
