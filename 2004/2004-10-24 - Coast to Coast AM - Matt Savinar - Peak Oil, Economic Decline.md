@@ -65,7 +65,7 @@ All right. Well, look. Here's the question. You know, there's children running a
 No.
 
 [00:19:57] Art Bell:  
-You don't. You don't cower in your bedroom, going, " Oh God, they're going to offend us again this year." No.
+You don't. You don't cower in your bedroom, going, "Oh God, they're going to offend us again this year." No.
 
 [00:20:04] Caller 1:  
 You know, true. Yeah, I don't. I wish they would, along with the traditional mean old witch look, also do a more normal witch
@@ -344,7 +344,7 @@ No, scoff at it. You make fun of it. You dress up in costumes. You have a good s
 Yes, sir. But are you aware that there may be thousands, maybe even tens of thousands or hundreds of thousands of witchy women who are cringing and crying in the corner of their homes because these little children are running around making fun of them?
 
 [00:37:15] Caller 6 (Blair):  
-Oh, I just look at the witches that got burned at the stake about four hundred years ago, and they're thinking, " My God, we've evolved to get away from that." Hey, you know, Art, talking about good scares, October surprise before the election and peak oil, I sort of see them sort of blended together. Oh, this is Blair in Sedona.
+Oh, I just look at the witches that got burned at the stake about four hundred years ago, and they're thinking, "My God, we've evolved to get away from that." Hey, you know, Art, talking about good scares, October surprise before the election and peak oil, I sort of see them sort of blended together. Oh, this is Blair in Sedona.
 
 [00:37:34] Art Bell:  
 Well, Blair, we're getting quite an October surprise at the gas pump, aren't we?
@@ -362,7 +362,7 @@ Attack of a U.S. city, canceling the elections.
 Right.
 
 [00:37:49] Caller 6 (Blair):  
-Which is ironic because Bill O'Reilly had the president on about three weeks ago, and with all the bombs dropping in Iraq, President Bush himself said, " This is the most important time for the Iraqis to vote during this kind of death and destruction." Well, what else can you say? Well, I guess you know, but we should take heart with that, you know. And this peak oil thing, this gentleman you're going to have on.
+Which is ironic because Bill O'Reilly had the president on about three weeks ago, and with all the bombs dropping in Iraq, President Bush himself said, "This is the most important time for the Iraqis to vote during this kind of death and destruction." Well, what else can you say? Well, I guess you know, but we should take heart with that, you know. And this peak oil thing, this gentleman you're going to have on.
 
 [00:38:11] Art Bell:  
 Yes.
@@ -413,7 +413,7 @@ That's right. You see these little children in pointy hats and all the rest of t
 Oh, I dress my girls dressed that way every other year when they were little.
 
 [00:40:05] Art Bell:  
-And do they go to the neighbors and say, " My mommy is a real witch"?
+And do they go to the neighbors and say, "My mommy is a real witch"?
 
 [00:40:08] Caller 7 (Sheila):  
 Actually, no. We're kind of quiet in our hometown.
@@ -443,7 +443,7 @@ You don't
 I don't wear that other times a year, no.
 
 [00:40:31] Art Bell:  
-Uh huh. It is true, though, that as one lady said, " Well, witches are kind of typecast as, well, not real happy women. I mean, they're always, you know, craggy and, you know, downtrodden looking and mean, right?"
+Uh huh. It is true, though, that as one lady said, "Well, witches are kind of typecast as, well, not real happy women. I mean, they're always, you know, craggy and, you know, downtrodden looking and mean, right?"
 
 [00:40:47] Caller 7 (Sheila):  
 Not that I've noticed. A, I feel fairly happy.
@@ -542,7 +542,7 @@ About a year ago, I was doing research on the drug war, and which is a topic tha
 That's right.
 
 [00:47:39] Matt Savinar:  
-And I was reading through the articles about the drug war and related aspects, and I could tell right away that I was like, " Well, this guy clearly knows what he's talking about." And I was actually surprised I had not come across the site before. And everything on there is very fact-based, essentially impenetrable from a factual standpoint. And I noticed all these articles on oil and the economy. And at that time, I didn't really know too much about oil. I mean, I knew that it was important. I knew that the war in Iraq probably had something to do with oil. And the articles were quite terrifying, to say the least.
+And I was reading through the articles about the drug war and related aspects, and I could tell right away that I was like, "Well, this guy clearly knows what he's talking about." And I was actually surprised I had not come across the site before. And everything on there is very fact-based, essentially impenetrable from a factual standpoint. And I noticed all these articles on oil and the economy. And at that time, I didn't really know too much about oil. I mean, I knew that it was important. I knew that the war in Iraq probably had something to do with oil. And the articles were quite terrifying, to say the least.
 
 [00:48:13] Art Bell:  
 All right, can you highlight what terrified you in the articles?

@@ -476,7 +476,7 @@ It's true.
 Like down in Mexico or South Puerto Rico, and then up in Portland. Seems pretty strange that they haven't been sighted between the two areas.
 
 [00:39:15] Art Bell:  
-It's a good. It's a good point. Also, I've got a message here that I want to ask you about Tito from the chat room. It says, " Please ask more about the blood that was studied from the animal carcasses." You mentioned that it was an unknown blood type.
+It's a good. It's a good point. Also, I've got a message here that I want to ask you about Tito from the chat room. It says, "Please ask more about the blood that was studied from the animal carcasses." You mentioned that it was an unknown blood type.
 
 [00:39:33] Hector Armstrong:  
 Yeah, there there have been some reports about that. This this blood was analyzed in a lab, and for example, one of the things that that was found is that the iron content of it was there was no correlation between that type of iron content and any other type of blood that that's been found in animals or humans.
@@ -731,7 +731,7 @@ And what I wanted to talk to him about is I spent some time down in Peru.
 Yes.
 
 [01:00:37] Caller 5 (Sean):  
-In a little village called Ushantaida, and the shaman down there, which is really unusual, He had a pipe carved out of this creature, and the first time I saw the creature, I said, I asked him through the translator, I said, " What is that?" And he explained to me through the translator that that was the spirit that protected the village, and that creature that was carved was a winged creature. And what was most amazing about it is they had put these two huge red orange beads in the creature as eyes.
+In a little village called Ushantaida, and the shaman down there, which is really unusual, He had a pipe carved out of this creature, and the first time I saw the creature, I said, I asked him through the translator, I said, "What is that?" And he explained to me through the translator that that was the spirit that protected the village, and that creature that was carved was a winged creature. And what was most amazing about it is they had put these two huge red orange beads in the creature as eyes.
 
 [01:01:18] Art Bell:  
 Yes,
@@ -2348,7 +2348,7 @@ Hello, Gary.
 This is well. Listening to that militia member, it shows exactly how ridiculous their thinking is. Just like your facts just said, if they're so grounded in the Constitution, then why aren't they taking the legal, constitutional means to change the system that they don't like? You know.
 
 [02:14:25] Art Bell:  
-Well, you heard the militia guy say, " Well, I tried that and it didn't work." In other words, the people he voted for didn't get elected, and so, as far as he's concerned, then the system does not work.
+Well, you heard the militia guy say, "Well, I tried that and it didn't work." In other words, the people he voted for didn't get elected, and so, as far as he's concerned, then the system does not work.
 
 [02:14:36] Caller 18 (Gary):  
 Well, if they have so many supporters around the country, it seems like, with all their latest actions, that they should be getting enough support now to get their people in.
@@ -2666,7 +2666,7 @@ And if he can't get them to surrender, then you know.
 Well, actually, if you recall his words when he came out, at one point he just gave up. He said, " It's not going to work. It's going to end badly. These people's ideology is very close in many ways to that of the people in Waco. In other words, it's going to end in fire and death. Yep. And maybe that is the way it's going to end. And if it ends that way, then apparently there's all these people who are ready to step in and start attacking military targets, they say.
 
 [02:38:11] Caller 23 (Kevin):  
-Well, I've read some militia material and all the, from what I understand, and if any militia members are still up and listening and can confirm this or not, any citizen can call a militia. Now, if this is true, then the people in the surrounding town, all they have to do is say, " Hey, we're forming a militia." Now, if these fringe groups want to say, " Well, hey, you know, they formed a militia, went in and took it," then then we're going to declare war on the government. Then, you know, hey, go for it, but you're just going to get your, you know, your tails blown off.
+Well, I've read some militia material and all the, from what I understand, and if any militia members are still up and listening and can confirm this or not, any citizen can call a militia. Now, if this is true, then the people in the surrounding town, all they have to do is say, "Hey, we're forming a militia." Now, if these fringe groups want to say, "Well, hey, you know, they formed a militia, went in and took it," then then we're going to declare war on the government. Then, you know, hey, go for it, but you're just going to get your, you know, your tails blown off.
 
 [02:38:54] Art Bell:  
 All right, sir, I appreciate it. Boy, I'll tell you, this wears you down. I feel worn down after this show this morning. Worn down, discouraged. It's like you see it coming. It's like I used to live in Amarillo, Texas. It's in the Panhandle of Texas, up in the middle of the Panhandle. Amarillo Air Force Base, and we used to have these storms in Amarillo, and you would you would look up and there'd be a blue sky, and then to the horizon there'd be clouds that would build to fifty, sixty thousand feet, and there'd be a storm front headed toward you. And ahead of this storm front, there would be a solid red wall. It was terrifying. Many times they sprouted tornadoes. You know, I used to chase the damn things. But I feel like one of those solid red walls is headed at us right now, and I've got about as much chance to stop it as I did in Amarillo. It's one of those things that you sit back. It's like a spectator sport. You know, you sit back and you watch it, and it will inevitably reach you and come sweeping across you. And you've got about as much chance of stopping what's about to occur as you do one of those red walls. First-time caller line, you're on the air.

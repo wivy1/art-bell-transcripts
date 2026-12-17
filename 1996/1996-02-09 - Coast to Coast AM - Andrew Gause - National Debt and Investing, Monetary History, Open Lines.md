@@ -89,7 +89,7 @@ IOUs.
 Yeah, it's very interesting. All IOUs. Well, I've had it has been suggested there are people out on the fringe who say, look, why don't we mint a five- or six-trillion-dollar coin, and that will cancel the debt. That's silly, isn't it?
 
 [00:09:02] Andrew Gause:  
-Well, it is. It is silly. It's like the million pound banknote and the Mark Twain story. You know, the fact of the matter is, however, that we do have a circulating money supply that is made up of $500 billion of notes, paper notes. Now, that's the thing that we call money. So, if you reach in your pocket and you read it, it says across the top of it, " Federal Reserve Note." Now, we could issue $500 billion worth of United States notes to replace those Federal Reserve notes and save about $45 billion a year in interest. Now, that's a prudent plan that can be taken without affecting any current spending programs. The only thing that
+Well, it is. It is silly. It's like the million pound banknote and the Mark Twain story. You know, the fact of the matter is, however, that we do have a circulating money supply that is made up of $500 billion of notes, paper notes. Now, that's the thing that we call money. So, if you reach in your pocket and you read it, it says across the top of it, "Federal Reserve Note." Now, we could issue $500 billion worth of United States notes to replace those Federal Reserve notes and save about $45 billion a year in interest. Now, that's a prudent plan that can be taken without affecting any current spending programs. The only thing that
 
 [00:09:42] Art Bell:  
 That would circumvent the the Fed, correct?
@@ -110,7 +110,7 @@ And he's he hinted that there could be an overnight disaster one of these days.
 That's right. That's what worries me right now. We're on the brink of disaster in terms of our financial system, and what troubles me is that most Americans that I talk to are have their money tied up in these IOUs. Either that, or they're giving it to a fund to invest in whatever the fund sees fit. The amount of American assets pouring into mutual funds has been breaking records, right along with the debt. Until people get a little afraid, I don't think they're going to take any steps at all to protect themselves. Just about everyone is paper-based, chasing those paper profits.
 
 [00:11:21] Art Bell:  
-Yeah, how far away from that, the realization of that fear collectively, do you think we might be? I always wonder about that. It's like a light bulb goes on, and all of a sudden people say, " Oh," and everybody's worried at once.
+Yeah, how far away from that, the realization of that fear collectively, do you think we might be? I always wonder about that. It's like a light bulb goes on, and all of a sudden people say, "Oh," and everybody's worried at once.
 
 [00:11:37] Andrew Gause:  
 Yes, that's right. Well, this increase in the debt ceiling, okay?
@@ -239,7 +239,7 @@ How are you wasting this money? I'm giving you the same money I've been giving y
 So
 
 [00:17:22] Andrew Gause:  
-This perception, this you know, you don't know who to point your finger at. It harkens back to the Jerry Ford administration when he used to wear that button, " Whip inflation now."
+This perception, this you know, you don't know who to point your finger at. It harkens back to the Jerry Ford administration when he used to wear that button, "Whip inflation now."
 
 [00:17:32] Art Bell:  
 I remember, yes.
@@ -2591,7 +2591,7 @@ What would you? All right, fine. Suppose God was there.
 Huh.
 
 [02:31:41] Art Bell:  
-God was talking to you. God said, " Look, guy, go ahead, ask your questions." What would you ask God?
+God was talking to you. God said, "Look, guy, go ahead, ask your questions." What would you ask God?
 
 [02:31:49] Caller 33 (Steve):  
 What
@@ -2612,7 +2612,7 @@ Well,
 You're the one who brought it up. So, what would you ask him?
 
 [02:31:55] Caller 33 (Steve):  
-I would ask him, " Why are you putting such turmoil on all of us here in the earth?"
+I would ask him, "Why are you putting such turmoil on all of us here in the earth?"
 
 [02:32:05] Art Bell:  
 I am. I am not.

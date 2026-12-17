@@ -620,7 +620,7 @@ Well, the best theory that we have now is that space itself is imbued with an an
 And he took it back.
 
 [01:16:09] Jeanne Cavelos:  
-He took it back, and he put a little factor in his equations to represent this. And then he said, " Oh no, it was a mistake. Ignore that. Ignore that factor." He called it the cosmological constant, and what he intended with that was that it would counteract the effect of gravity because he didn't want the galaxies of the universe to be collapsing again. So he thought maybe there'd be a factor that exactly worked opposite and equal to gravity, so that we wouldn't collapse.
+He took it back, and he put a little factor in his equations to represent this. And then he said, "Oh no, it was a mistake. Ignore that. Ignore that factor." He called it the cosmological constant, and what he intended with that was that it would counteract the effect of gravity because he didn't want the galaxies of the universe to be collapsing again. So he thought maybe there'd be a factor that exactly worked opposite and equal to gravity, so that we wouldn't collapse.
 
 [01:16:41] Art Bell:  
 Is there a way for science to explain to laypeople like myself? I understand the theory of the Big Bang-that something supposedly smaller than a quark suddenly became everything that is. It's a really, really, really difficult concept to grapple with. But is that roughly correct?
@@ -833,7 +833,7 @@ And the numbers say that some of it will have evolved past the lower stages.
 Right. It's most likely that we're going to find tons of planets that have very primitive life forms.
 
 [01:43:01] Art Bell:  
-Well, here's another thing. We make assumptions based on what we are. In other words, we look at a planet and we say, " There's no way life could be there." Well, there might be no way we could be there, but isn't it possible that life, even in intensely the gravity of Jupiter, for example, we can't imagine that anything would survive. Is it Jupiter or Saturn? I'm not sure. The Jupiter's got quite a bit of gravity, doesn't it?
+Well, here's another thing. We make assumptions based on what we are. In other words, we look at a planet and we say, "There's no way life could be there." Well, there might be no way we could be there, but isn't it possible that life, even in intensely the gravity of Jupiter, for example, we can't imagine that anything would survive. Is it Jupiter or Saturn? I'm not sure. The Jupiter's got quite a bit of gravity, doesn't it?
 
 [01:43:36] Jeanne Cavelos:  
 Oh yeah.
@@ -860,7 +860,7 @@ Exactly. So if you think that all these people are our close relatives, aliens a
 So anyway, coming back to my original premise, if there was intelligent life elsewhere, and it had found a way to traverse the light years necessary, and it was around somewhere watching us, you've got to sort of sit back and wonder what it would have concluded as it saw us discover element 92 and saw the bright flashes going off and all the rest of that. That might be a moment that they would notice.
 
 [01:45:29] Jeanne Cavelos:  
-Certainly, I can imagine them noticing it. If I were them, boy, I'd just stay away from us. We're a little bit dangerous. We're a little bit paranoid. Maybe it's better for them to just say, " Okay, these guys are getting dangerous. Maybe we keep an eye on them, but not get too close." I don't know. You raised an interesting point earlier, which is how much intelligent life is out there, and that's you know of course a huge unknown. We're just guessing in these cases. We really have no idea. There's kind of two schools of thought. One is that intelligence doesn't necessarily make us better equipped to survive, so that it wouldn't particularly become greater as we evolve. For example, cockroaches. They've been around a long, long time, far longer than man, and they seem able to survive very well without a lot of intelligence.
+Certainly, I can imagine them noticing it. If I were them, boy, I'd just stay away from us. We're a little bit dangerous. We're a little bit paranoid. Maybe it's better for them to just say, "Okay, these guys are getting dangerous. Maybe we keep an eye on them, but not get too close." I don't know. You raised an interesting point earlier, which is how much intelligent life is out there, and that's you know of course a huge unknown. We're just guessing in these cases. We really have no idea. There's kind of two schools of thought. One is that intelligence doesn't necessarily make us better equipped to survive, so that it wouldn't particularly become greater as we evolve. For example, cockroaches. They've been around a long, long time, far longer than man, and they seem able to survive very well without a lot of intelligence.
 
 [01:46:34] Art Bell:  
 I've heard it said they would survive a nuclear war, perhaps be the only survivors.
@@ -1483,7 +1483,7 @@ Yes,
 It's always puzzled me. You know, everybody's familiar with how that goes: the guy that travels away from his twin and then returns later. It assumes that the stationary, if you call him that, the stationary twin is the reference point. But who's to say what the reference point is? They could as easily be traveling away from each other at equal speeds, couldn't they?
 
 [03:22:11] Jeanne Cavelos:  
-Well, you know, that always bothered me because Einstein said, " Oh, everything's relative. We can't tell who's at rest. One's moving with respect to the other." The paradox is that if you have two twins and you send one off to, say, Alpha Centauri, the next star over, and then he comes back and he's traveling at near the speed of light, as we discussed earlier. He's going to experience time moving more slowly and he's going to age more slowly. So he's going to return. Say they split up when they were 20. He'll return and be 22 years old, and the twin that remained will be like 50 years old.
+Well, you know, that always bothered me because Einstein said, "Oh, everything's relative. We can't tell who's at rest. One's moving with respect to the other." The paradox is that if you have two twins and you send one off to, say, Alpha Centauri, the next star over, and then he comes back and he's traveling at near the speed of light, as we discussed earlier. He's going to experience time moving more slowly and he's going to age more slowly. So he's going to return. Say they split up when they were 20. He'll return and be 22 years old, and the twin that remained will be like 50 years old.
 
 [03:22:48] Art Bell:  
 Wow! Hold it right there. We'll be right back.
@@ -1531,7 +1531,7 @@ Well, it seems clear to me that it would find there's too much human life on thi
 It's hard to talk about, anyway.
 
 [03:35:24] Jeanne Cavelos:  
-It's very hard to talk about. I mean, I don't want our planet to become restrictive, like you know, you can have only one child, and that's it. And if you know, if the child doesn't survive, tough luck. On the other hand, I wish that everyone would be responsible and would say, " Look, we only have this amount of resources. We should only use you know the minimum we need, and we should be responsible about reproducing." What sort of I don't know if I should say this, but it sort of seems like these days, a lot of the more intelligent people are realizing that and are not reproducing, or not so much. Whereas people who are less educated or less intelligent are going great guns,
+It's very hard to talk about. I mean, I don't want our planet to become restrictive, like you know, you can have only one child, and that's it. And if you know, if the child doesn't survive, tough luck. On the other hand, I wish that everyone would be responsible and would say, "Look, we only have this amount of resources. We should only use you know the minimum we need, and we should be responsible about reproducing." What sort of I don't know if I should say this, but it sort of seems like these days, a lot of the more intelligent people are realizing that and are not reproducing, or not so much. Whereas people who are less educated or less intelligent are going great guns,
 
 [03:36:19] Art Bell:  
 Precisely.
@@ -1689,7 +1689,7 @@ And so everything is connected through this force. We could instantaneously sens
 Yes.
 
 [03:48:52] Jeanne Cavelos:  
-And we might find it in position A or in position B. The established theory states that there's no way we can control whether we find it in position A or B, and there's actually no reason to find it in either place. There's just a 50% chance we'll find it in position A and a 50% chance in B, and it's kind of like rolling the dice. Who knows? Half the time it'll come up one, half the time the other. Some scientists are not comfortable with this idea that existence is kind of based on these random events, and they believe that since it's the act of observing or measuring the particle that makes it localize itself in one spot, that actually the conscious mind that is observing the particle is controlling whether it shows up at A or B. And so, if we focus our minds and we say, " Okay, we want it to appear at A," that we can make it appear at A. And if we then use that ability to translate into larger scale effects, that we could potentially be able to communicate telepathically, levitate objects,
+And we might find it in position A or in position B. The established theory states that there's no way we can control whether we find it in position A or B, and there's actually no reason to find it in either place. There's just a 50% chance we'll find it in position A and a 50% chance in B, and it's kind of like rolling the dice. Who knows? Half the time it'll come up one, half the time the other. Some scientists are not comfortable with this idea that existence is kind of based on these random events, and they believe that since it's the act of observing or measuring the particle that makes it localize itself in one spot, that actually the conscious mind that is observing the particle is controlling whether it shows up at A or B. And so, if we focus our minds and we say, "Okay, we want it to appear at A," that we can make it appear at A. And if we then use that ability to translate into larger scale effects, that we could potentially be able to communicate telepathically, levitate objects,
 
 [03:50:08] Art Bell:  
 Affect the weather,

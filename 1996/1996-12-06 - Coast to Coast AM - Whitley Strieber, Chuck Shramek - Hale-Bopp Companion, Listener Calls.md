@@ -169,7 +169,7 @@ And what have. Uh huh. In other words, it's getting pretty low on the horizon.
 Yeah. Well, I can't even see it from now. I'd have to go outside of town and get a good clear western horizon view.
 
 [00:08:16] Art Bell:  
-I see. Well, I I I I think even your photograph is not that easily debunked. But when you're talking to a newspaper, it is easily debunked. They just say, " Oh, it was a star."
+I see. Well, I I I I think even your photograph is not that easily debunked. But when you're talking to a newspaper, it is easily debunked. They just say, "Oh, it was a star."
 
 [00:08:29] Chuck Shramek:  
 Oh,
@@ -337,7 +337,7 @@ Okay.
 Well, first of all, I want to apologize for the oh wow, I had the opportunity to talk to you on the off air, actually. This is the second time I've called you. Unfortunately, Chuck's not here. I can't talk to him now. But Whitley, I have a question. Sure.
 
 [00:16:46] Caller 1 (Justin):  
-Now there are a lot of people out there who say, " Who knows what the hell was thinking?" But do you have anything? Do you do? What do you think this thing is?
+Now there are a lot of people out there who say, "Who knows what the hell was thinking?" But do you have anything? Do you do? What do you think this thing is?
 
 [00:16:59] Art Bell:  
 All right, that's a straight-out question. Whitley, what do you think it is?
@@ -685,7 +685,7 @@ Well, thank you.
 Okay, Mr. Strieber, with your experiences of of abduction and knowledge of ETs, if this comes to first contact, in your opinion, how do you think that we we will be approached?
 
 [00:44:35] Whitley Strieber:  
-It's going to be a very stressful experience, and it will be devised that way because, as I've said earlier, this experience is in in its overall structure, it's evolutionary. I think we should be very cautious about the experience, just in general. I always advise that this is how it appears to me, but evolution-remember-to the to the creatures that are experiencing it-is is a difficulty. Is difficult. It's only afterwards when you look at the results that you think, " Oh, what a wonderful thing has happened!" But while it's happening, it isn't easy. When I saw Independence Day come out last summer, I thought to myself, " It's quite possible that the visitors are getting closer, and that this has something to do with it." The reason being that they come when they come into the individual's life, they come on a tide of fear. The first thing that that happens to you when when when they usually they're in your life when you're a child, and it's wonderful. Then they go away and they come back again when you're an adult, and it's terrible. And you you are then in a position of you have to overcome your fear, and you do that not by convincing yourself that they're not dangerous because they won't let you do that. The more you try to convince yourself of that, as it happened to me and many other people, the more dangerous they seem. You have to just surrender to the situation completely. Okay, I think it's going to be tough, but I can guarantee you one thing: we'll get through it. The individual always gets through this thing. You don't. You just don't find people who are destroyed by the contact experience. A few probably, but the great majority of people who have it get through it. It seems impossible, but they do, and they grow from it. Most of them, I think, as a species and as a and as a society, we certainly will.
+It's going to be a very stressful experience, and it will be devised that way because, as I've said earlier, this experience is in in its overall structure, it's evolutionary. I think we should be very cautious about the experience, just in general. I always advise that this is how it appears to me, but evolution-remember-to the to the creatures that are experiencing it-is is a difficulty. Is difficult. It's only afterwards when you look at the results that you think, "Oh, what a wonderful thing has happened!" But while it's happening, it isn't easy. When I saw Independence Day come out last summer, I thought to myself, "It's quite possible that the visitors are getting closer, and that this has something to do with it." The reason being that they come when they come into the individual's life, they come on a tide of fear. The first thing that that happens to you when when when they usually they're in your life when you're a child, and it's wonderful. Then they go away and they come back again when you're an adult, and it's terrible. And you you are then in a position of you have to overcome your fear, and you do that not by convincing yourself that they're not dangerous because they won't let you do that. The more you try to convince yourself of that, as it happened to me and many other people, the more dangerous they seem. You have to just surrender to the situation completely. Okay, I think it's going to be tough, but I can guarantee you one thing: we'll get through it. The individual always gets through this thing. You don't. You just don't find people who are destroyed by the contact experience. A few probably, but the great majority of people who have it get through it. It seems impossible, but they do, and they grow from it. Most of them, I think, as a species and as a and as a society, we certainly will.
 
 [00:46:41] Caller 7 (Doug):  
 Do you feel positive about this situation?
@@ -808,7 +808,7 @@ Not very accessible, but not beyond accessible either. It's a good question, Whi
 I don't think so. I've never been in contact with Arthur C. Clarke in my life. I sat beside Arthur C. Clarke during the opening of of one of his movies back in the ' 60s, and that's about as close as I've ever been to it.
 
 [00:52:31] Art Bell:  
-I see. All right. What I have sent you on the net, and let me know if it doesn't come through right, but I think it will. Whitley, is something entitled " Leaked Photo," HBS T Nineteen . Jpg. Okay. That's sitting in your mailbox for later. I think it's an astonishing photograph. Astonishing. West of the Rockies. You're on the air with Whitley Strieber and Art Bell.
+I see. All right. What I have sent you on the net, and let me know if it doesn't come through right, but I think it will. Whitley, is something entitled "Leaked Photo," HBS T Nineteen . Jpg. Okay. That's sitting in your mailbox for later. I think it's an astonishing photograph. Astonishing. West of the Rockies. You're on the air with Whitley Strieber and Art Bell.
 
 [00:52:53] Caller 10:  
 Hi, Art. Hello. Let me apologize. I'm on a cell phone, and there's a slight chance I'm in a mountainous area. If I disappear, you'll know what happened.

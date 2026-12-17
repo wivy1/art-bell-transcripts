@@ -1540,7 +1540,7 @@ It's called grand jury forgetfulness. common disease.
 All right, Art.
 
 [01:31:32] Art Bell:  
-All right, take care. Known to affect brain cells nearly instantaneously, as you turn around and face a grand jury, you know, all the information goes out of your head, and you cannot recall. That is the key operative phrase. If you don't want to say something, you just say, " I don't recall." And if you don't recall, well, you really can't be charged for something you don't recall. And if you don't recall it, then you can't describe it, and you later cannot be shown to be having been untruthful, which would of course land you in jail. So, forgetfulness is a common disease in front of any jury. First time caller line, you're on the air. Hello.
+All right, take care. Known to affect brain cells nearly instantaneously, as you turn around and face a grand jury, you know, all the information goes out of your head, and you cannot recall. That is the key operative phrase. If you don't want to say something, you just say, "I don't recall." And if you don't recall, well, you really can't be charged for something you don't recall. And if you don't recall it, then you can't describe it, and you later cannot be shown to be having been untruthful, which would of course land you in jail. So, forgetfulness is a common disease in front of any jury. First time caller line, you're on the air. Hello.
 
 [01:32:14] Caller 29:  
 Hello, It's good to get you on the air.
@@ -1734,7 +1734,7 @@ I had a friend of mine had gone years ago, and we were in China in 1981, and in 
 Yes, I was in China a year ago.
 
 [01:39:08] Caller 31 (Jenny):  
-Oh, okay. Well, anyway, Agi said, " Gosh, you know, we didn't lock our doors." And he said, " I just can't imagine the. I can't believe the difference between this and Russia." And he said, " He was sure that in Russia, his luggage was gone through every single day."
+Oh, okay. Well, anyway, Agi said, "Gosh, you know, we didn't lock our doors." And he said, "I just can't imagine the. I can't believe the difference between this and Russia." And he said, "He was sure that in Russia, his luggage was gone through every single day."
 
 [01:39:24] Art Bell:  
 Oh, I don't doubt it.
@@ -1938,7 +1938,7 @@ Well, when we saw these hovering over our tower, our little building up there on
 But was your it was your job?
 
 [01:45:00] Caller 33 (Gloria):  
-I know, and so my partner says, " Well, you're in charge of the post today. You've you've got to report it." So I finally gave in, and I called the Hamilton Air Force Base.
+I know, and so my partner says, "Well, you're in charge of the post today. You've you've got to report it." So I finally gave in, and I called the Hamilton Air Force Base.
 
 [01:45:14] Art Bell:  
 And.

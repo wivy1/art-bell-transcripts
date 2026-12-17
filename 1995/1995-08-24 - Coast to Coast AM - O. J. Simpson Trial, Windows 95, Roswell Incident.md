@@ -388,7 +388,7 @@ No,
 I'm not a television.
 
 [01:01:07] Art Bell:  
-Have you ever seen the little girl who works for one of the other phone companies, and she peeks out from behind a computer, and she says, " AT and T, you're not going to like this."
+Have you ever seen the little girl who works for one of the other phone companies, and she peeks out from behind a computer, and she says, "AT and T, you're not going to like this."
 
 [01:01:20] Caller 7 (Crystal):  
 Oh, I hate that commercial.
@@ -463,7 +463,7 @@ Oh, I'm a nine and a half. I'm taking off a half a point because my age.
 Goodbye, Crystal. Bye-bye. Anybody else know the girl I'm talking about in that commercial? And then the crowning moment is after she's delivered this message to AT&T, she she has this little smile, and I can only figure the AT and T executives absolutely go bonkers when they see it. It's sort of a gotcha, have a nice day, AT and T kind of smile, and I just I think she's cute as button. We'll be right back.
 
 [01:06:30] Art Bell:  
-You know, here is the fax that I would have read. Actually, it's pretty good fax. It's from Jack of California, but Jack made a big mistake. He wrote at the end of the fax, " You can't deny this truth, and don't dare read this on the air." Jack. I don't rise to that bait anymore. You know what I do with faxes that say you won't dare read this on the air.
+You know, here is the fax that I would have read. Actually, it's pretty good fax. It's from Jack of California, but Jack made a big mistake. He wrote at the end of the fax, "You can't deny this truth, and don't dare read this on the air." Jack. I don't rise to that bait anymore. You know what I do with faxes that say you won't dare read this on the air.
 
 [01:06:54] Art Bell:  
 That's what I do with them. I don't rise to that bait anymore. So those of you who want me to read a fax on the air, don't write down in the end. You won't dare read this on the air because you're right. I won't. Has nothing to do with a dare. It has to do with no longer rising to the bait. Art, good taste. You, me, and a friend were discussing how much we would switch. How we would switch to MCI in a heartbeat. That's it. MCI. That's got the girl. If they just had her call us personally. Smiles. Shidoshia from Omaha, Nebraska.
@@ -1100,7 +1100,7 @@ Well, you know, it's a very good point that you make when you talk about the Won
 I know, I know. I like I say, I big conflict. Asking for some attention or something, but flirting is what I call it rather than harassment. And I think a lot of these cases that that they're being men are being sued and such and are not really harassed.
 
 [01:35:24] Art Bell:  
-I I appreciate your call. Yeah, there was a day when you could flirt. It didn't mean you pawed. It didn't mean that you French kissed. It just meant that you flirted. But you know that, of course, today has become a subject for arbitration and courts and attorneys and just unbelievable. Sad, actually, sad. So so there you are. It's the present state of the world, and I don't care. I think she's cute as a button. The minute you say something like that, somebody calls you up and accuses you of being sexist or something. She is, she is cute as a button. I'm talking about the little girl who peeks out from behind the computer in the MCI commercial and says, " AT and T, are you there? Are you listening?" You know, and then at the very end, she gives him this sort of in your ear smile that must drive AT and T execs absolutely bananas. Wildcard line, you're on the air. Hello.
+I I appreciate your call. Yeah, there was a day when you could flirt. It didn't mean you pawed. It didn't mean that you French kissed. It just meant that you flirted. But you know that, of course, today has become a subject for arbitration and courts and attorneys and just unbelievable. Sad, actually, sad. So so there you are. It's the present state of the world, and I don't care. I think she's cute as a button. The minute you say something like that, somebody calls you up and accuses you of being sexist or something. She is, she is cute as a button. I'm talking about the little girl who peeks out from behind the computer in the MCI commercial and says, "AT and T, are you there? Are you listening?" You know, and then at the very end, she gives him this sort of in your ear smile that must drive AT and T execs absolutely bananas. Wildcard line, you're on the air. Hello.
 
 [01:36:33] Caller 15 (Radio Free Oklahoma):  
 Radio Free Oklahoma.
@@ -2679,7 +2679,7 @@ And I we put installed ninety five.
 Oh, and?
 
 [02:48:58] Caller 38 (Sue):  
-Well, there was like nineteen hours of hideous screaming for my son, and then he sort of staggered to his bed just a little while ago, and I said, " Well, what should I tell Art?" And he said, " No, it's evil. Ninety five is evil, just like what you were saying earlier. You know."
+Well, there was like nineteen hours of hideous screaming for my son, and then he sort of staggered to his bed just a little while ago, and I said, "Well, what should I tell Art?" And he said, "No, it's evil. Ninety five is evil, just like what you were saying earlier. You know."
 
 [02:49:17] Art Bell:  
 Well, I didn't say Windows ninety five is evil.
