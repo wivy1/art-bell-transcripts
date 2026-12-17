@@ -31,7 +31,7 @@ Because I hear the Israelis they might have something to do. They had the techno
 [00:17:20] Art Bell:  
 Well, look, that's out on the edge. We, I saw one test in which the U.S. with a laser destroyed a missile in flight, but it was all planned and it was a close-in shot. Now, lasers degrade in the atmosphere the way anything else would do. So, I'm not sure I'm prepared to believe that we've got something that can destroy a satellite of that sort from the ground, or worse yet, the other way around. If you could imagine something from space zapping Earth, although I have at times wondered if, and you've got to think about it, crop circles could be created by an experimental weapon of that exact kind. You've got to imagine it would be possible. Would they do it? Well, not America. America would never do that kind of thing, would it? Would it? That was the America that fed plutonium to children, right? According to government officials recently revealing secrets. Nevertheless, it's still our America. Good morning, everybody from the high desert. I'm Art Bell, and this is Coast to Coast AM. Guy's name is Neil Diamond.
 
-[00:20:08] Ross Mitchell:  
+[00:20:08] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A., Then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [00:20:50] Art Bell:  
@@ -607,7 +607,7 @@ Hateful and powerful.
 [00:37:39] Art Bell:  
 I will bring Armageddon to the world. I don't feel that way at all about Benjamin Netanyahu. I think he's one of the best they've ever had in Israel, frankly, and I like him a lot. But then again, I'm the one they call the devil's toe jam, right? But maybe we have some in common. We will be right back.
 
-[00:38:14] Ross Mitchell:  
+[00:38:14] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [00:40:05] Art Bell:  
@@ -2234,8 +2234,8 @@ I bet you have in your business. Okay, stay right where you are. We'll be right 
 [01:54:26] Art Bell:  
 Don't touch that dial.
 
-[01:55:48] Ross Mitchell:  
-With Art Bell in the Kingdom of Nye, from East of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard Line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903.
+[01:55:48] Ross Mitchell (recording):  
+To talk with Art Bell in the Kingdom of Nye, from East of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard Line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903.
 
 [01:56:25] Art Bell:  
 Good morning, Ed Pankau is my guest. He's a private investigator. He's got a brand new book out. It's called Hide Your Assets and Disappear. We'll talk more with him in a moment. You have questions? Get in line. A lot of people want to talk to Ed.
@@ -3043,7 +3043,7 @@ Oh sure.
 [02:32:18] Art Bell:  
 All right, good. Hold on through the top of the hour. We will be right back with Edmund Pankau. This is really interesting. His book is really interesting. Hide Your Assets and Disappear. Get that social security card. Rolling.
 
-[02:33:44] Ross Mitchell:  
+[02:33:44] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's
 
 [02:34:30] Art Bell:  
@@ -3486,7 +3486,7 @@ They say that. In fact, many of the credit card companies have been fined becaus
 [02:53:12] Art Bell:  
 Remarkable. All right, hold it right there. We'll be right back from the high desert. I'm Art Bell, and this is Coast to Coast AM.
 
-[02:53:41] Ross Mitchell:  
+[02:53:41] Ross Mitchell (recording):  
 From the Kingdom of Nye, with Art Bell.
 
 [02:53:44] Art Bell:  
