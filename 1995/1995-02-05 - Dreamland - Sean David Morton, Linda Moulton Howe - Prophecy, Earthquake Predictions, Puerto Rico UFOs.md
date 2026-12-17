@@ -145,7 +145,7 @@ They're excellent, as a matter of fact I'll mail you a report if your listeners 
 [00:17:41] Art Bell:  
 All right, we will get the address on. We're here at the bottom of the hour. Sean, stand by, and we'll see what we can do about getting photographs of this creature. Fascinating, Puerto Rico, huh? All right, we're going to pause here at the bottom of the hour. You're listening to Dreamland from the High Desert on a Sunday night, I'm Art Bell.
 
-[00:18:20] Ross Mitchell:  
+[00:18:20] Ross Mitchell (recording):  
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First time callers, area code 702-727-1222, 702-727-1222 or the wildcard line at area code 702-727-1295, 727-1295, in the 702 area code. Now again, here's Art Bell.
 
 [00:18:52] Art Bell:  
@@ -596,7 +596,7 @@ Well, then at the same time, one can say the same about Jonah, about Isaiah, abo
 [00:57:14] Art Bell:  
 All right, on that note, we'll have to hold it right there. I just wanted to get your response, Sean. And we will be back. Sean David Morton is my guest. This is Dreamland.
 
-[00:57:22] Ross Mitchell:  
+[00:57:22] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Dreamland with Art Bell on the CBC Radio Network.
 
 [00:57:44] Art Bell:  
@@ -826,7 +826,7 @@ And if you want to go back, also just very quickly to Nikola Tesla. Nikola Tesla
 [01:15:47] Art Bell:  
 All right, Sean, hold it right there. We're at the top of the hour. I want to remind anybody we've got kind of a temporary number to get a copy of this program or any other we do on Dreamland. Call during business hours. Area code 503-664-8829, 503-664-8829. We'll be right back.
 
-[01:16:37] Ross Mitchell:  
+[01:16:37] Ross Mitchell (recording):  
 We continue now with your calls to Dreamland with Art Bell from the Kingdom of Nye.
 
 [01:16:46] Art Bell:  
@@ -1090,7 +1090,7 @@ Specifically, what happens is that there is a one particular day in which there'
 [01:35:09] Art Bell:  
 All right, on that note, we'll pause, and it is the bottom of the hour. This, of course, is Dreamland, which means it's Sunday. I'm Art Bell.
 
-[01:35:21] Ross Mitchell:  
+[01:35:21] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Dreamland with Art Bell on the CBC Radio Network.
 
 [01:35:28] Art Bell:  
