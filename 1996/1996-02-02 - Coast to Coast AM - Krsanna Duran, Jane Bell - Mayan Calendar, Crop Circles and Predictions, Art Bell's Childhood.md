@@ -1349,10 +1349,10 @@ Right?
 And it's just a way of saying that, I guess.
 
 [01:24:43] Art Bell:  
-In French, it's. French. No, no, I
+In French, it's. French. No?
 
 [01:24:48] Jane Bell:  
-Think it has to do with cards, playing cards,
+No, I think it has to do with cards, playing cards,
 
 [01:24:51] Art Bell:  
 Ace,
@@ -2250,10 +2250,10 @@ But I'm sorry, I didn't. Do
 You think it's the coming of the Lord is growing near with all these things, these things going on?
 
 [01:52:55] Art Bell:  
-I don't know. Good question. In other words, and I can't answer it. We all feel that something is happening. I
+I don't know. Good question. In other words, and I can't answer it. We all feel that something is happening.
 
 [01:53:02] Jane Bell:  
-Agree, and I don't know what it is. It could be what you say.
+I agree, and I don't know what it is. It could be what you say.
 
 [01:53:05] Art Bell:  
 Coming of the Lord?
