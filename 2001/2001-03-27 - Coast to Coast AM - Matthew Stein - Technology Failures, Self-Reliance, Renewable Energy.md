@@ -713,16 +713,16 @@ That's a question a lot of people ask me. I never considered myself a survivalis
 Now, how did that message come to you? You said it was instantaneous regarding the name of the book, I guess, and the mission of the book.
 
 [00:51:04] Matthew Stein:  
-Well, yeah, it basically was kind of like an outline. Only it was more like a picture form and a thought. In other words, it wasn't like the voice of God in the book, the Bible, speaking to Moses.
+Well, yeah, it basically was kind of like an outline, only it was more like a picture form and a thought. In other words, it wasn't like the voice of God in the book, the Bible, speaking to Moses.
 
 [00:51:17] Art Bell:  
 No, no burning books or bushes.
 
 [00:51:20] Matthew Stein:  
-No, no burning books and bushes. No, no, you know, voice of Charlton Heston out in the clouds or anything. It was more like one moment it wasn't there and nothing like it was there in my mind, and the next moment, an entire picture and scope and sort of outline of what a book was supposed to do, kind of like a hologram. Sort of, it had a picture of everything. Though certainly, I had to go through all the effort of doing the research and the writing, but it was kind of like the big picture was there one moment, and the moment before it wasn't there.
+No, no burning books and bushes. No, no, you know, voice of Charlton Heston out in the clouds or anything. It was more like one moment it wasn't there and nothing like it was there in my mind, and the next moment, an entire picture and scope and sort of outline of what a book was supposed to do, kind of like a hologram, sort of. It had a picture of everything. So certainly, I had to go through all the effort of doing the research and the writing, but it was kind of like the big picture was there one moment, and the moment before it wasn't there.
 
 [00:51:54] Art Bell:  
-Would you call this? You wouldn't call it divine intervention, would you?
+Would you call this- you wouldn't call it divine intervention, would you?
 
 [00:51:59] Matthew Stein:  
 Well, put it this way. No, there wasn't a signature that said this is Jesus speaking or this is God speaking, but it clearly felt like a higher power of some sort, a higher inspiration, some kind of divine inspiration came through and said, kind of more like instead of this is my idea, this is my task. Sort of like we on this side on this whatever side that inspiration comes from. Where did Mozart play his music from? You know, I mean, etc. Where does how does one person on one side of the world have a Nobel Prize and share it with someone on the exact opposite side of the world for research that discovered the exact same new, brand new thing was done by totally unrelated people and totally unrelated parts of the world?
@@ -896,7 +896,7 @@ All right. So you were inspired one way or the other, and we don't even have to 
 That's correct.
 
 [01:16:16] Art Bell:  
-Here, here's what you can do. So you've been on the here's the problem and here's the solution side of it, right?
+Here's what you can do. So you've been on the "here's the problem and here's the solution" side of it, right?
 
 [01:16:24] Matthew Stein:  
 Right. The book offers a wide variety of advice and solutions for everything from preparing. There's a good chapter on emergency preparations. Say you want to be prepared in the event that things go down for two or three days or maybe a week. It helps you decide kind of what level of preparation you wish to be at. And it's not just about emergency preparations. It also covers things like green building technologies, how to build buildings which use less raw materials, contribute less to global warming, contribute less to deforestation. Things like rammed earth, straw bale, modern adobe, passive solar design. It also has a chapter on helping you to evaluate it in your own energy independence and plan and design a system to become more energy independent using renewable energy.
@@ -905,7 +905,7 @@ Right. The book offers a wide variety of advice and solutions for everything fro
 Well, you say here, be your own independent power company.
 
 [01:17:25] Matthew Stein:  
-That's correct. That's correct. So you can using the chapter. It gives each chapter is very practical. It gives you practical how-to information and introductory information, and then it also provides you with a resource guide to the best books and sources for information and materials on the topic covered by the chapter. So, for instance, in the energy chapter, it gives you basic tools to evaluate your energy needs to kind of start planning a renewable energy system, a solar system. Perhaps you have decent wind in your area. It helps you evaluate if it's going to be worth investing in wind or not. Perhaps you have a creek, and mini hydro or micro hydro might be the way to go. So the chapter gives you a really good introduction to renewable energy systems and what you might be able to do in your own place.
+That's correct. That's correct. So you can, using the chapter- each chapter is very practical. It gives you practical how-to information and introductory information, and then it also provides you with a resource guide to the best books and sources for information and materials on the topic covered by the chapter. So, for instance, in the energy chapter, it gives you basic tools to evaluate your energy needs to kind of start planning a renewable energy system, a solar system. Perhaps you have decent wind in your area. It helps you evaluate if it's going to be worth investing in wind or not. Perhaps you have a creek, and mini hydro or micro hydro might be the way to go. So the chapter gives you a really good introduction to renewable energy systems and what you might be able to do in your own place.
 
 [01:18:16] Art Bell:  
 Now you said a creek. That's interesting. And you said mini hydro. That's interesting too. If you had a creek running in your backyard or near you,
@@ -1223,7 +1223,7 @@ Correct. When you're quarter based, it's really hard to plan. Now, now people ca
 Impossible. I mean, you're talking about let's plan for 10 or 20 years into the future, or maybe even just five years into the future. Ha ha ha ha ha ha ha ha! Hold it right there. We'll be right back. We're at the bottom of the hour. We are going to begin to take calls for Matthew Stein, who has written a book called "When Technology Fails." But we know, don't we? It never fails. I'm Art Bell, and this is Coast to Coast AM, top of the morning.
 
 [01:50:07] Art Bell:  
-Good morning, Matthew Stein is here. He's an inventor. He's a guy with a book that I think was divine inspiration, he might argue with that a little, but somehow or another it came to him that way, and it basically is telling you how to survive. That's really what it's called. When technology fails, but that's what it's all about. It warns of all kinds of things: bad weather, earthquakes, floods, and I guess inherent in this is that this stuff is going to happen. And I guess we know it's going to happen, don't we? So, 25 earth-friendly things you can do, scattered all about his book. If you have any questions for Matthew Stein, that's what we're going to do coming next.
+Good morning, Matthew Stein is here. He's an inventor. He's a guy with a book that I think was divine inspiration, he might argue with that a little, but somehow or another it came to him that way, and it basically is telling you how to survive. That's really what it's called, "When Technology Fails," but that's what it's all about. It warns of all kinds of things: bad weather, earthquakes, floods, and I guess inherent in this is that this stuff is going to happen. And I guess we know it's going to happen, don't we? So, 25 earth-friendly things you can do, scattered all about his book. If you have any questions for Matthew Stein, that's what we're going to do coming next.
 
 [01:51:11] Art Bell:  
 Matthew Stein is my guest, and his book again is "When Technology Fails," and we all know it darn well can. So, back to Matthew. Here he is. Matthew, are you there?
@@ -1253,7 +1253,7 @@ I do believe there was divine inspiration that inspired me to do the book. I jus
 Something external to your own brain.
 
 [01:51:55] Matthew Stein:  
-That's correct. Something outside of my own brain that felt like a higher source of wisdom and knowledge. Basically, I believe tasked me to write this book, and so it's hard to claim credit for it. Certainly, I put the work into it. I mean, it took a massive amount of work, but I believe that the inspiration was not just Matthew Stein thinking.
+That's correct. Something outside of my own brain that felt like a higher source of wisdom and knowledge basically, I believe, tasked me to write this book, and so it's hard to claim credit for it. Certainly, I put the work into it. I mean, it took a massive amount of work, but I believe that the inspiration was not just Matthew Stein thinking.
 
 [01:52:15] Art Bell:  
 Well, since you didn't get a name, I think it's reasonable to put Matthew Stein on there.
