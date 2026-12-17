@@ -436,7 +436,7 @@ The reversals do not support that.
 [00:37:02] Art Bell:  
 All right, Richard, I want you to hold on, and when we come back, we will do those reversals. All right. When we get back, we will do the reversals that we've been talking about on Kent. Should be very very interesting with David John Oates, and continue with Richard C. Hoagland, and one more time, Kent. If you're out there, you have my private number. Call it, and I'd be glad to put you on the air. We'll be right back.
 
-[00:39:26] Ross Mitchell:  
+[00:39:26] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye on the Wild Card line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
 
 [00:39:48] Art Bell:  
@@ -874,7 +874,7 @@ That's an unusual reversal. Goodbye, you used him. Now I think this is internal 
 [01:00:23] Art Bell:  
 All right, David, hold it right there. At least enough to determine that you felt he wasn't telling the truth. From the High Desert, this is Coast to Coast AM. We'll be right
 
-[01:01:13] Ross Mitchell:  
+[01:01:13] Ross Mitchell (recording):  
 Fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499. 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast with Art Bell. Now here again is Art.
 
 [01:01:33] Art Bell:  
