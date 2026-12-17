@@ -2222,7 +2222,13 @@ Because he advertises, or I think I guess it's him that's advertising in a paper
 All right. Well, hang in there. I'll probably have him back on. Yeah, the conspiracy theory guy, the real life Fletcher. Eyeballs taped open, the whole thing. Mind control. Very interesting. West of the Rockies, you're on the air. Good morning.
 
 [02:17:30] Caller 25 (Ray):  
-Hello. Hello. This is Art Bell?
+Hello.
+
+[02:17:30] Art Bell:  
+Hello.
+
+[02:17:31] Caller 25 (Ray):  
+This is Art Bell?
 
 [02:17:33] Art Bell:  
 Everybody asks that. Turn your radio off, please.
