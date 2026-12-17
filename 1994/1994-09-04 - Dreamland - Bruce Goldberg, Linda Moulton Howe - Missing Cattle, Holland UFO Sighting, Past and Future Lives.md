@@ -777,7 +777,13 @@ Oregon, yes, sir. Go ahead. Turn your radio off.
 Turn my radio off.
 
 [01:22:49] Art Bell:  
-Turn your radio off. It's off. All right, go ahead. You're on the air. No, you're going to go ahead, sir. Should I move on to another call?
+Turn your radio off.
+
+[01:22:51] Caller 2:  
+It's off.
+
+[01:22:52] Art Bell:  
+All right, go ahead. You're on the air. No, you're going to go ahead, sir. Should I move on to another call?
 
 [01:22:58] Caller 2:  
 No, I'm on. All right, go. I want to tell you, I my father died soon after I had an opportunity to go to England, and my father appeared to me. I did not dare open my eyes, but he was there, and he said, "You know, you've already been a nice guy. Just take care of your mother." And I was, like I said, I was afraid to open my eyes, but he was there.
