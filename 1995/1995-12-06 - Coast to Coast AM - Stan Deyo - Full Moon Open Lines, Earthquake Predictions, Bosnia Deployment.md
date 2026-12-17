@@ -1117,9 +1117,7 @@ The Republicans.
 Yeah, Charlie, but that's like saying one person's patriot is another person's terrorist. Come on.
 
 [01:36:36] Caller 21 (Charlie):  
-I don't
-
-Care. I don't care. You know what? I I think the Democrats are wrong. I think they're wrong to attack Newt Gingrich. Newt Gingrich can keep his position. Let him stay the heck where he is. And as far as I'm concerned, it's like it's like the Democrats having Jesse Jackson as Speaker of the House. I mean, that's.
+I don't care. I don't care. You know what? I I think the Democrats are wrong. I think they're wrong to attack Newt Gingrich. Newt Gingrich can keep his position. Let him stay the heck where he is. And as far as I'm concerned, it's like it's like the Democrats having Jesse Jackson as Speaker of the House. I mean, that's.
 
 [01:36:53] Art Bell:  
 In other words, you you you would feel a real loss if they should actually get Gingrich.
@@ -1155,26 +1153,22 @@ Well,
 I think it's because the American the American people understand that they want a balanced budget, but they care about their environment. They care about the elderly people. Whereas the Republicans obviously don't. The difference.
 
 [01:37:57] Caller 21 (Charlie):  
-Let
-
-Me say. Let me say. Lastly, on the quickening thing,
+Let me say. Let me say. Lastly, on the quickening thing,
 
 [01:38:01] Caller 21 (Charlie):  
-You
-
-Know, something. I had one of my friend. One of my friends was listening to your show, and he became. He he was very upset with what you had to say about the quickening. He seems to he tends to think that you believe that the that. correct me if I'm wrong, but you believe that the world or the United States is headed towards some irresistible, perilous doom that they that they cannot stop. Is that correct? Am
+You know something? I had one of my friend. One of my friends was listening to your show, and he became. He he was very upset with what you had to say about the quickening. He seems to he tends to think that you believe that the that. correct me if I'm wrong, but you believe that the world or the United States is headed towards some irresistible, perilous doom that they that they cannot stop. Is that correct? Am I saying that?
 
 [01:38:31] Art Bell:  
-I? I think there is going to be a change. Do not translate that mean to mean I think it's going to be the end of the world. I haven't said that. So you
+I think there is going to be a change. Do not translate that mean to mean I think it's going to be the end of the world. I haven't said that.
 
 [01:38:39] Caller 21 (Charlie):  
-Think it's going? You think
+So you think it's going? You think
 
 [01:38:40] Caller 21 (Charlie):  
-It's
+It's going to be some calamity?
 
 [01:38:40] Art Bell:  
-Going to be some calamity? Yeah, there's going to be a big change. There's a
+Yeah, there's going to be a big change. There's a
 
 [01:38:43] Caller 21 (Charlie):  
 Coming calamity.
@@ -1243,9 +1237,7 @@ If you check the latitude of those earthquakes, and you check the latitude of th
 That is very interesting. I hadn't thought of that. I thought maybe it was just a couple of old mine shafts
 
 [01:40:53] Caller 22:  
-Caved
-
-In.
+Caved in.
 
 [01:40:54] Art Bell:  
 I'll tell you. You get a globe and you plot those earthquakes, and then you look across at the the latitude, about 850 miles north of Tokyo. Take a look, see. You're in for a major surprise. We're here at the bottom of the hour. We're going to break. I'm Art Bell, and this is Coast to Coast AM.
@@ -1489,9 +1481,7 @@ I wasn't able to get to the radio, and
 Well, that's too bad because we did a four-hour interview with him, and you missed it.
 
 [01:50:23] Caller 25:  
-Yeah, well, I got his
-
-Book here anyway. I've been reading it; is fascinating.
+Yeah, well, I got his book here anyway. I've been reading it. It is fascinating.
 
 [01:50:26] Art Bell:  
 Yes, it is.
@@ -1757,28 +1747,22 @@ Just
 Call me the anti-extremist.
 
 [01:59:21] Art Bell:  
-You're an anti-extremist. No,
+You're an anti-extremist.
 
 [01:59:22] Caller 29 (Anti-Extremist):  
-I am
-
-The
-
-anti-extremist. The
+No, I am the anti-extremist. The
 
 [01:59:24] Art Bell:  
-Anti, as like in the the anti-christ. As
+Anti, as like in the the anti-christ.
 
 [01:59:28] Caller 29 (Anti-Extremist):  
-Opposed to
+As opposed to
 
 [01:59:30] Caller 29 (Anti-Extremist):  
 What's
 
 [01:59:31] Caller 29 (Anti-Extremist):  
-His
-
-Name, Doctor Democrat, and what's his name, Liberal, whatever the heck.
+His name, Doctor Democrat, and what's his name, Liberal, whatever the heck.
 
 [01:59:38] Art Bell:  
 Charlie.
