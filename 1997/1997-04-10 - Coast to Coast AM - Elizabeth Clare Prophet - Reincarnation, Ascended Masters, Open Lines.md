@@ -32,7 +32,7 @@ I had a profound changing experience when I was four years old, and this was the
 Egypt.
 
 [00:03:50] Elizabeth Clare Prophet:  
-In Egypt, and there I was, four years old, still. But I was in a different life, and I knew was I was in a different life. And there were people around me. There was a governess or an attendant, and I was flipping the sand through my fingers. And after I was there for a while and got a hold of where I was and what I was doing, I came back, almost on those clouds, back to my play yard, back to my sandbox. And when I collected myself, I ran up to the back door and I called my mother and I said, "This is what has happened to me. Please explain it to me. What did happen to me?" And because I haven't had a wise mother, she did not deny me. She told me, in very simple terms, that I had remembered a past life. So that was the beginning of my understanding that I had a mission. Thirty three hundred years before, I had lived in Egypt. In that life, at the time of Echnaton, and I recalled it, and I also saw very clearly, in Mark Prophet, my late husband, the very same profile of Echnaton.
+In Egypt, and there I was, four years old, still. But I was in a different life, and I knew was I was in a different life. And there were people around me. There was a governess or an attendant, and I was flipping the sand through my fingers. And after I was there for a while and got a hold of where I was and what I was doing, I came back, almost on those clouds, back to my play yard, back to my sandbox. And when I collected myself, I ran up to the back door and I called my mother and I said, "This is what has happened to me. Please explain it to me. What did happen to me?" And because I had a wise mother, she did not deny me. She told me, in very simple terms, that I had remembered a past life. So that was the beginning of my understanding that I had a mission. Thirty three hundred years before, I had lived in Egypt. In that life, at the time of Echnaton, and I recalled it, and I also saw very clearly, in Mark Prophet, my late husband, the very same profile of Echnaton.
 
 [00:05:13] Art Bell:  
 Elizabeth, can you recall when you were in Egypt? Can you recall a physical form? Can you recall, in other words, was was it with the clarity of a conscious experience in the here and now, or was there something different about it?
@@ -1310,13 +1310,13 @@ Hello, Richard.
 Yeah. Good morning. Bless you both. Elizabeth, you mentioned your ranch in Montana. I was just wondering where that might be, and you said it could be visited. That's right.
 
 [01:52:09] Elizabeth Clare Prophet:  
-We're at the northern entrance to Yellowstone Park. The town of Gardner, Montana.
+We're at the northern entrance to Yellowstone Park. The town of Gardiner, Montana.
 
 [01:52:14] Caller 11 (Richard):  
-Gardner. Gardner.
+Gardiner. Gardiner.
 
 [01:52:16] Elizabeth Clare Prophet:  
-Yep. Gardner, Montana, and we have eight miles of river, Yellowstone River, on our property, as well as five miles of continuous border with Yellowstone Park.
+Yep. Gardiner, Montana, and we have eight miles of river, Yellowstone River, on our property, as well as five miles of continuous border with Yellowstone Park.
 
 [01:52:27] Caller 11 (Richard):  
 Oh.
@@ -1331,7 +1331,7 @@ Is there a number, a phone number?
 Yeah, phone number is four zero six eight four eight seven four four one.
 
 [01:52:36] Art Bell:  
-Wait a minute. Wait a minute. Everybody scrambling for pens. That's four zero six.
+Wait a minute. Wait a minute. Everybody's scrambling for pens. That's four zero six.
 
 [01:52:41] Elizabeth Clare Prophet:  
 I can give you my eight hundred number: 1-800-437-3366.
@@ -1475,7 +1475,7 @@ Well, where she comes from, if if she's connected to the original ones, they're 
 Her answer to the guns was, you know, we do have a Second Amendment. We have the right to protect ourselves. That seemed like a pretty mainstream answer to me.
 
 [02:00:53] Caller 14 (Sherman):  
-Yes, exactly. No problem with that. As I said, I was I grew up in the area where the original well, as far as I understood, the original group was started, and so we were familiar with some of their activities. In fact, I talked to some of the oh, Mr. Ballard's daughter, who was the founder of it. But I did want to make one comment though, and then I'll let you go. I just her comment about judge not let you let you be judged is really actually judge not lest you be not judged, and and that's the exact opposite of the intent.
+Yes, exactly. No problem with that. As I said, I was I grew up in the area where the original well, as far as I understood, the original group was started, and so we were familiar with some of their activities. In fact, I talked to some of the oh, Mr. Ballard's daughter, who was the founder of it. But I did want to make one comment though, and then I'll let you go. I just her comment about judge not lest you be judged is really actually judge not lest you be not judged, and and that's the exact opposite of the intent.
 
 [02:01:25] Art Bell:  
 All right.
@@ -1562,7 +1562,7 @@ Right.
 But I, I think reincarnation is certainly a possibility. What about you?
 
 [02:03:25] Caller 16:  
-Well, I mean, I'm, I'm convinced there's reincarnation. I've, I've had some interesting experiences, like with memories and, and especially other countries. You know, I had this vision, a waking vision, laying in bed, of scene in India, and there was a sitar music in my ears. You have to remember, I'm not asleep here; I'm meditating, and I see a scene in a restaurant. And I know nothing about India, but I know where I am, and I've never eaten in an Indian restaurant. That weekend, I made sure to go to one.
+Well, I mean, I'm, I'm convinced there's reincarnation. I've, I've had some interesting experiences, like with memories and, and especially other countries. You know, I had this vision, a waking vision, laying in bed, of a scene in India, and there was sitar music in my ears. You have to remember, I'm not asleep here; I'm meditating, and I see a scene in a restaurant. And I know nothing about India, but I know where I am, and I've never eaten in an Indian restaurant. That weekend, I made sure to go to one.
 
 [02:04:05] Art Bell:  
 That sounds exactly to me like thank you. What Elizabeth Clare Prophet said started her on this whole path in a sandbox when she was very young. I think what did she say? Six, and suddenly she was in Egypt. Suddenly in Egypt, you know, I don't. I wouldn't necessarily tell you that I can agree or embrace everything that she embraces, but on the other hand, what I did want to do was do what the rest of the media does not do, and that's what we do here. And that is, I'll try and really find out what a person is about, what what they really do believe. And and there are several things that came through with crystal clarity, and that is that she believes in life, are not dead, and that she is not leading a group of people to a self-propelled Armageddon, as would seem to be the case with the with the Heaven's Gate group. We'll be right back.
@@ -1694,7 +1694,7 @@ Maybe so.
 And you tell me if I'm wrong. I see it as I grew up Southern Baptist from South Carolina, and I see it as I have questioned it. And I went through a struggle, but being Baptist alone is enough to make you question. And so, as as I went through about six years of heavy debating, even thinking that maybe I was agnostic at some point, I finally have come to the conclusion. I see it as a pie. As we have Christianity, we have Buddhism, we have a number of religions. You add all of them into this piece of the pie, and we've kind of broken our own pieces of the pie into Christianity. And this is what I believe. Well, I think if we're willing to see, just like Miss Prophet has done, she has her pieces of the pie, and and who knows if we'll ever see that whole picture or eat the whole pie, if you will. But if we'll just look beyond those walls, we'll see the connectedness, and that the the it's one big pie. It's not separate from one another. All these pieces come together, and if we look outside of it, we'll see the connectedness of it. But I think it's the the the things that we're taught keeps us limited into that little piece.
 
 [02:19:13] Art Bell:  
-Well, I thought I thought a key thing that she said, and you may have heard me ask her, key thing she said was that there are many possible paths to the same answers, and not not not just hers. She does not hold hers out as the only true path, the only true answer,
+Well, I thought I thought a key thing that she said, and you may have heard me ask her, a key thing she said was that there are many possible paths to the same answers, and not not not just hers. She does not hold hers out as the only true path, the only true answer,
 
 [02:19:32] Caller 19:  
 And what what a stress reliever that is when when you know I find the openness to people when when when you can see that connectedness and they say okay you know let's say they're Buddhist the connectedness I mean there's not a stress that you don't feel withdrawal from them because you know that you're a part of them.
@@ -1748,7 +1748,7 @@ Yeah.
 You know what I'm saying? And it was like, how much of what she was saying sounded like a lie? No, you know that's what really interested me in the church from the beginning.
 
 [02:21:57] Art Bell:  
-Yeah, what I was trying to tell people is, and I know that a lot of people disagree with her philosophy of spiritualism, which is fine. But when you listen to her voice, it should be it should been absolutely obvious over the three hours that she's totally sincere.
+Yeah, what I was trying to tell people is, and I know that a lot of people disagree with her philosophy of spiritualism, which is fine. But when you listen to her voice, it should be it should have been absolutely obvious over the three hours that she's totally sincere.
 
 [02:22:15] Caller 20 (William):  
 Oh, no doubt.
@@ -1985,7 +1985,7 @@ Yeah, just a quick three points. I don't think that. How can anybody criticize E
 They sure do.
 
 [02:43:15] Caller 25 (Mike):  
-And as far as prophecies, my view is this is a conjecture. It's not a prophecy. Is that the world situation is unclear and calls for pragmatism. And finally, the thing I think I talked to during a break about spiritualism.
+And as far as prophecies, my view is this is a conjecture. It's not a prophecy. Is that the world situation is unclear and calls for pragmatism. And finally, the thing I think I talked to you during a break about spiritualism.
 
 [02:43:32] Art Bell:  
 Yes, sir.
