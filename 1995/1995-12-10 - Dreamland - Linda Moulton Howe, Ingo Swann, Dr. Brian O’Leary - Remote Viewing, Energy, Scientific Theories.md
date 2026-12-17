@@ -608,11 +608,11 @@ Okay. And I listen to your program a lot. First of all, you got excellent taste 
 [01:06:39] Art Bell:  
 Huh.
 
-[01:06:40] Unknown Speaker 4:  
-But my thing, what I got from my school was they were pretty upset with me because I went without their permission to write these letters. All
+[01:06:40] Caller 2 (Bob):  
+But my thing, what I got from my school was they were pretty upset with me because I went without their permission to write these letters.
 
 [01:06:52] Art Bell:  
-Right.
+All right.
 
 [01:06:53] Art Bell:  
 I don't know what to make out of all that.
