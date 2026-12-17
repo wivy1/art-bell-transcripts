@@ -141,10 +141,10 @@ Yeah, I've got a ghost story for you.
 All right, that's what we want. Where are you calling from?
 
 [00:17:14] Caller 3:  
-Gainesville.
+Janesville, Wisconsin.
 
 [00:17:16] Art Bell:  
-Wisconsin. Wisconsin. All right, go right ahead.
+Wisconsin. All right, go right ahead.
 
 [00:17:18] Caller 3:  
 Yeah, when it was about 15 years age, I lived over in southwestern Minnesota, near Pipestone.
