@@ -1422,4 +1422,4 @@ I know.
 I'm just not feeling good now. Just wish America a good night, and that's all I got to say tonight.
 
 [02:33:33] Art Bell:  
-All right. Well, you said it. Thank you, and you said good night. So I'll take this opportunity just to save myself to give you the number again. If you want a copy of Gordon-Michael Scallion's rare appearance. He does not come on the air frequently. You can call 1-800-917-4278. That's 1-800-917-4278. Thank you all very much. Tomorrow night, the trustor, you're not going to believe it. What a program that'll be from the high desert. Good night.
+All right. Well, you said it. Thank you, and you said good night. So I'll take this opportunity just to save myself to give you the number again. If you want a copy of Gordon-Michael Scallion's rare appearance. He does not come on the air frequently. You can call 1-800-917-4278. That's 1-800-917-4278. Thank you all very much. Tomorrow night, the trustor, you're not going to believe it. What a program that'll be. From the high desert, good night.
