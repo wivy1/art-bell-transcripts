@@ -382,7 +382,13 @@ Hurry now, I gotta go.
 Okay.
 
 [00:36:09] Art Bell:  
-All right. I appreciate it, sir. Thank you very much. We'll be right back. This is Coast to Coast AM. Linda Moulton Howe up next.
+All right. I appreciate it, sir.
+
+[00:36:11] Caller 3 (John):  
+Thank you very much.
+
+[00:36:12] Art Bell:  
+We'll be right back. This is Coast to Coast AM. Linda Moulton Howe up next.
 
 [00:39:12] Art Bell:  
 Good morning, everybody. As you well know, I'm sure I have a new book out called *The Coming Global Superstorm*, and really the superstorm is about sudden climate change. Whether it would be the worst case scenario as described in the superstorm, and that is worst case scenario, believe me, or it would be something even lesser than that.
