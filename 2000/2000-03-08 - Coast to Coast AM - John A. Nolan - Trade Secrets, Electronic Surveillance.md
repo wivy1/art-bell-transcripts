@@ -2379,16 +2379,16 @@ Well,
 Deaf in that ear for an hour.
 
 [02:13:49] Art Bell:  
-Look, there. Look, all right. A telephone, first of all, is not capable of issuing enough dB to destroy your hearing. That's all there is to it. A telephone has a constricted bandpass of audio that can come through it, and it could be real loud and real annoying, but it would not destroy your hearing, right, John? To my
+Look, there. Look, all right. A telephone, first of all, is not capable of issuing enough dB to destroy your hearing. That's all there is to it. A telephone has a constricted bandpass of audio that can come through it, and it could be real loud and real annoying, but it would not destroy your hearing, right, John?
 
 [02:14:11] John A. Nolan:  
-Understanding, and I'm not a technical guy, but that's roughly my understanding of
+To my understanding, and I'm not a technical guy, but that's roughly my understanding of it.
 
 [02:14:15] Art Bell:  
-It. Yeah, so now on the other hand, if you particularly went after them to annoy them, and continually said things like you were going to bomb some building or you were going to, whatever you were going to do, you know something awful. You had a you had just purchased a brand new shiny backpack nuke, you know from the Russians or something. Now that's going to get you a visit probably, but you know this this this thing of clicks on the telephone that's silly. You're never going to hear a click because you're being monitored. Would you agree,
+Yeah, so now on the other hand, if you particularly went after them to annoy them, and continually said things like you were going to bomb some building or you were going to, whatever you were going to do, you know something awful. You had a you had just purchased a brand new shiny backpack nuke, you know from the Russians or something. Now that's going to get you a visit probably, but you know this this this thing of clicks on the telephone that's silly. You're never going to hear a click because you're being monitored. Would you agree, John?
 
 [02:14:51] John A. Nolan:  
-John? Well, the your your caller is talking about the early part of the 80s, and there were still some some mechanisms that were not as discrete as they are today, still in use at that time. But mostly those were local law enforcement and people like that who were using relatively unsophisticated.
+Well, the your your caller is talking about the early part of the 80s, and there were still some some mechanisms that were not as discreet as they are today, still in use at that time. But mostly those were local law enforcement and people like that who were using relatively unsophisticated.
 
 [02:15:22] Art Bell:  
 Let me put it to you this way,
@@ -2397,16 +2397,16 @@ Let me put it to you this way,
 Direct line and direct line tap.
 
 [02:15:26] Art Bell:  
-Yeah, let me put it to you this way. In the eighties, if I had wanted to tap somebody's line, and with nary a click, nary a decrease in the the apparent volume or any other giveaway, I could have done it. I could have done it. Oh sure,
+Yeah, let me put it to you this way. In the eighties, if I had wanted to tap somebody's line, and with nary a click, nary a decrease in the the apparent volume or any other giveaway, I could have done it. I could have done it.
 
 [02:15:43] John A. Nolan:  
-Sure.
+Oh sure, sure.
 
 [02:15:43] Art Bell:  
 And
 
 [02:15:45] John A. Nolan:  
-And what I'm talking about are the guys who run down to their local spies RS and buy something for 1995.
+And what I'm talking about are the guys who run down to their local Spies R Us and buy something for $19.95.
 
 [02:15:52] Art Bell:  
 Oh, there you'll get clicks,
