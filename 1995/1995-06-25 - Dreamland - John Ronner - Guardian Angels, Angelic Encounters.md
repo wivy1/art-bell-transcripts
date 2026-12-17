@@ -553,7 +553,7 @@ Issues and ideals. Conversation and controversy. You have it all on Talk 102.
 [01:02:41] Talk 102 weather announcer:  
 And the Talk 102 forecast for Central Illinois calls for partly cloudy skies tonight. Look for an overnight low around 60 degrees. Tomorrow there's a 40% chance of thunderstorms, with a high expected around 85 degrees. Tuesday for Independence Day, a 40% chance of thunderstorms again. Look for a high near 88. At 7:30, it's 76 degrees. Keep listening. More of Dreamland is coming up here on Talk 102.
 
-[01:03:11] Talk 102 announcer:  
+[01:03:11] Talk 102 announcer (recording):  
 Don't go changing. You're right where you should be. Talk 102.
 
 [01:03:25] Ross Mitchell (recording):  
