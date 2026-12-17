@@ -274,7 +274,7 @@ Their worldview is entirely alien to what we think of as real. They have contact
 [00:19:40] Art Bell:  
 All right, hold it right there. We're at the bottom of the hour. He's I'm sure he's absolutely right about that capability. I'm Art Bell. Good morning.
 
-[00:21:52] Ross Mitchell:  
+[00:21:52] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:22:28] Art Bell:  
@@ -628,7 +628,7 @@ My friend and Bill Fleming and I, who is my associate, research done a lot of re
 [00:41:37] Art Bell:  
 Hold your story. Hold your no. Hold your story right there. It'll be a cliffhanger during the break. That's how we get people to stick around. Well, his pictures are awesome. You've got to see what he's got. Go to my website. Go to tonight's guest info and click on his website. This is absolutely excellent stuff. Really good photographs. My, my, my! It's the `mysteriousdimension.com` website, and the link is right there on my website. So go take a look. It's well worth the look. I'm Art Bell.
 
-[00:43:57] Ross Mitchell:  
+[00:43:57] Ross Mitchell (recording):  
 Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:44:33] Art Bell:  
@@ -979,7 +979,7 @@ Uh-huh.
 [01:01:51] Art Bell:  
 I think. Listen, you're going to have to hold right at that point. Okay. We're at the bottom of the hour. It's really a good point to break, actually, and this is good bumper music to do it. It's in the woods. It's in the thicket. And it's looking at you. Maybe even many of them, thousands.
 
-[01:03:25] Ross Mitchell:  
+[01:03:25] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [01:04:17] Art Bell:  
@@ -1720,7 +1720,7 @@ Yeah. So there's your ley line, your inadvertent ley line, again, see.
 [01:44:47] Art Bell:  
 That's fascinating. I bet it was during the summer too. All right. Hold on. We're at the bottom of the hour once again, Rob. Rob Riggs, whose book is *In the Big Thicket: On the Trail of the Wild Man*. If you get on the trail of my website, you can get over there and get that book. Fascinating subject, fascinating man. I'm Art Bell. This is Coast to Coast AM.
 
-[01:46:22] Ross Mitchell:  
+[01:46:22] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies dial 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:46:58] Art Bell:  
