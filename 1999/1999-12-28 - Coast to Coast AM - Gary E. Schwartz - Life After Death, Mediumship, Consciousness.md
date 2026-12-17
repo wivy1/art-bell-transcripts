@@ -476,13 +476,13 @@ And by the way, regarding the feedback, watch this. I think I can do it live.
 Oh, that would be great.
 
 [01:06:11] Art Bell:  
-Here we go. Watch this, folks. Hear that? Hear that feedback? That's feedback coming from the speaker near a microphone, my mic, and I can turn it up. And you even get feedback. I don't know how that's coming over the air, but that's feedback. All right. As I say, I had to pull a trick to do that because they have a special mechanism, obviously, to turn the speakers off when the microphone is on, which I just defeated in a way here. So that's feedback, and surely it is endless, and surely it is continues to compile itself in numerically, presumably, infinitely. It would be infinity, wouldn't it?
+Here we go. Watch this, folks. Hear that? Hear that feedback? That's feedback coming from the speaker near a microphone, my mic, and I can turn it up. And you can get feedback. I don't know how that's coming over the air, but that's feedback. All right. As I say, I had to pull a trick to do that because they have a special mechanism, obviously, to turn the speakers off when the microphone is on, which I just defeated in a way here. So that's feedback, and surely it is endless, and surely it is continues to compile itself in numerically, presumably, infinitely. It would be infinity, wouldn't it?
 
 [01:06:54] Gary E. Schwartz:  
 Yes.
 
 [01:06:55] Art Bell:  
-Infinity, which is a tough enough concept to try wrap your head around.
+Infinity, which is a tough enough concept to try to wrap your head around.
 
 [01:07:00] Gary E. Schwartz:  
 That's right. So Linda asked me this question about whether she thought her father was still here, and I ultimately explained her the theory. Now, when I shared it with her, she, of course, being a scientist, tried to figure out if there was a flaw in the logic, and she couldn't find one either. And she said, " You know, Gary, she said this is really important. She said, ' I do you realize its potential significance?'" And I said, " Well, I was aware of some of it, but I said, tell you the truth, I'm very frightened about it." And she said, " Listen, she said this is, it's very important. It could potentially help me discover if my father is here. Would you help me test your theory, and apply it to the question of my father's continued existence?
@@ -896,10 +896,10 @@ By the way, this particular experiment is described in detail in the Living Ener
 What was the title of the experimenter on the other side again, please?
 
 [01:33:32] Gary E. Schwartz:  
-Oh, it was called. Well, you mean of the one that was this the clock study or the other one?
+Oh, it was called. Well, you mean of the one that was the clock study or the other one?
 
 [01:33:37] Art Bell:  
-No, no. What the new one? What you designated the person on the other side?
+No, no. The new one. What you designated the person on the other side?
 
 [01:33:41] Gary E. Schwartz:  
 Oh, the departed hypothesized co-investigator.
@@ -965,7 +965,7 @@ In addition, she was given the task of attempting to contact medium number one, 
 Right
 
 [01:43:13] Gary E. Schwartz:  
-Area. And of course, medium one did not know when medium two was doing this, and then medium two attempted to get information about the picture that was drawn by medium one. Okay, and further that we had this was actually done twice, so we could get information on two separate occasions when Medium Two made these contacts. Then, after this information was attained, summary information from the videotapes about the shapes and the colors for each of the pictures were summarized, and then Medium One and Medium Two were brought together for the first time.
+Area. And of course, medium one did not know when medium two was doing this, and then medium two attempted to get information about the picture that was drawn by medium one. Okay, and further that we had this was actually done twice, so we could get information on two separate occasions when Medium Two made these contacts. Then, after this information was obtained, summary information from the videotapes about the shapes and the colors for each of the pictures were summarized, and then Medium One and Medium Two were brought together for the first time.
 
 [01:43:53] Art Bell:  
 Right.
@@ -1616,4 +1616,4 @@ All right, Doctor, there has not been enough time to do this in nearly the detai
 It would be my pleasure. You have a wonderful audience and you ask remarkable questions.
 
 [02:39:08] Art Bell:  
-Well, thank you. And you take care and get a whatever's left of your night's sleep. Thank you. I hope it'll do. Take care, doctor. Good night. All right, that's Doctor Gary Schwartz, and that's it for tonight, folks. We're out of time now. Tomorrow night, a living legend is going to be here, columnist Jack Anderson, who in a survey commissioned by President Reagan was found to be a more credible or trustworthy than Walter Cronkite. Now Jack Anderson is known to many of you, and for those of you who don't know him, tomorrow night you're going to find out a lot about him. He's got some real stories to tell. Some of them about the wise guys. You know those guys. From the High Desert, I'm Art Bell. Ciao.
+Well, thank you. And you take care and get whatever's left of your night's sleep. Thank you. I hope it'll do. Take care, doctor. Good night. All right, that's Doctor Gary Schwartz, and that's it for tonight, folks. We're out of time now. Tomorrow night, a living legend is going to be here, columnist Jack Anderson, who in a survey commissioned by President Reagan was found to be a more credible or trustworthy than Walter Cronkite. Now Jack Anderson is known to many of you, and for those of you who don't know him, tomorrow night you're going to find out a lot about him. He's got some real stories to tell. Some of them about the wise guys. You know those guys. From the High Desert, I'm Art Bell. Ciao.
