@@ -479,7 +479,7 @@ Huh. You know, I would think that our government, God bless our government, woul
 What do you say? Think psychological violence is more acceptable than physical violence?
 
 [00:31:18] Art Bell:  
-Well, I know I'm not making a falsification. I simply said to glean information without doing physical violence.
+Well, no, I'm not making that qualification. I simply said to glean information without doing physical violence.
 
 [00:31:25] Charles T. Tart:  
 Yeah. Oh, sure, you can do that to some extent, but that means you know you've got somebody under your control and can do all sorts of terrible things to them. You know, when the ordinary person voluntarily gets in an flotation tank because they think it'll help them understand themselves better or something like that, it's a whole different experience than if somebody is forcing you into something like that. And of course, if somebody forces you into an isolation tank, all you have to do is move every few minutes, and your body won't fade away, and you'll be able to keep your ordinary state of consciousness quite easily. POWs found that they were able to stay quite sane by mind exercises and little things that they would do repetitively over the years.
