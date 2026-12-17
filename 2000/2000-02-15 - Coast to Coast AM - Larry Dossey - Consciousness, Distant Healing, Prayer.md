@@ -1733,9 +1733,7 @@ Yeah.
 This is Richard.
 
 [02:23:39] Art Bell:  
-Richard,
-
-Hello. Keep that radio off.
+Richard, hello. Keep that radio off.
 
 [02:23:41] Caller 18 (Richard):  
 Sure. From Reno.
