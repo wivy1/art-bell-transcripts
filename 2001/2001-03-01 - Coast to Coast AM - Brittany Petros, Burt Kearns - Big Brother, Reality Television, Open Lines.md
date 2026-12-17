@@ -333,13 +333,13 @@ And that it was like one camera. We'll get back to that in a moment. We're at th
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:22:22] Art Bell:  
-Well, she is certainly a dancing queen. What a cutie! She's Brittany Petros, and she was a house guest on Big Brother, CBS TV series Big Brother. There is Big Brother 2 coming. That's what we hear anyway. So we'll get back to Brittany and more of what went on in the house. Some of it behind the scenes in a moment. Once again from the Big Brother house, now free is Brittany Petros, who's in California, I think, right, Britt?
+Well, she is certainly a dancing queen. What a cutie! She's Brittany Petros, and she was a house guest on Big Brother, CBS TV series Big Brother. There is a Big Brother 2 coming. That's what we hear anyway. So we'll get back to Brittany and more of what went on in the house. Some of it behind the scenes in a moment. Once again, from the Big Brother house, now free is Brittany Petros, who's in California, I think, right, Britt?
 
 [00:22:52] Brittany Petros:  
 Yeah, I'm in L.A. now.
 
 [00:22:54] Art Bell:  
-All right. Did you know that? I mean, I remember that Jamie and George and several others would go to this one camera and they'd sit in front of it, and George would talk to his family or say whatever he's going to say. Jamie would do this or that, and was it thought in the house that there was one camera for the internet and then sort of one everything else for broadcasts.
+All right. Did you know that? I mean, I remember that Jamie and George and several others would go to this one camera and they'd sit in front of it. And George would talk to his family or say whatever he's going to say. Jamie would do this or that. And was it thought in the house that there was one camera for the internet and then sort of one, everything else for broadcasts?
 
 [00:23:17] Brittany Petros:  
 Yeah, well, we thought that there were certain cameras. Well, we were told that the cameras in the shower and over the toilet would not go anywhere.
@@ -357,7 +357,7 @@ I see.
 Because we figured that they wouldn't be using aerial shots for television.
 
 [00:23:39] Art Bell:  
-No, it was every bit of it was on the net, and they followed you into everywhere. They're not into the bathroom.
+No, it was... every bit of it was on the net, and they followed you everywhere. They're not into the bathroom.
 
 [00:23:46] Brittany Petros:  
 Yeah.
@@ -369,7 +369,7 @@ But everywhere else, and all night long.
 Yeah.
 
 [00:23:51] Art Bell:  
-Do you ever hear guys snore like that?
+Did you ever hear guys snore like that?
 
 [00:23:53] Brittany Petros:  
 They were bad. Burt was horrible. He was the loudest snorer.
