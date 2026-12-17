@@ -173,7 +173,7 @@ Oh, I've also experienced it myself.
 Well, that's what I mean.
 
 [00:18:40] Caller 2 (Richard):  
-Yeah. Oh, I was just curious because I listen to your show all the time, I have been interested for a while. One of my friends, he listens to it, and he showed it to me.
+Yeah. Oh, I was just curious because I listen to your show all the time, and I have been interested for a while. One of my friends, he listens to it, and he showed it to me.
 
 [00:18:51] Art Bell:  
 But he showed what to you?
@@ -269,7 +269,7 @@ I'm sorry. I was told to call your show. I am living in a decimated area from Ka
 Oh, I'm sorry.
 
 [00:23:19] Caller 4:  
-We're slowly rebuilding, but while I'm working at night, out of corners of my eyes, never full on, but out of corners, I see or have been seen
+We're slowly rebuilding, but while I'm working at night, out of the corners of my eyes, never full on, but out of the corners, I see or have been seen
 
 [00:23:32] Art Bell:  
 Shadow
@@ -317,7 +317,7 @@ This is Glenn calling from the Rio Grande Valley.
 Yes, sir.
 
 [00:25:25] Caller 5 (Glenn):  
-I'm calling about the young physicist who was on night estimating the amount of greenhouse gases coming from the our bovine friends?
+I'm calling about the young physicist who was on last night estimating the amount of greenhouse gases coming from the our bovine friends?
 
 [00:25:37] Art Bell:  
 Yes.
@@ -431,7 +431,7 @@ I know that's the thing, you know, and it just started so weird because somethin
 Oh.
 
 [00:35:45] Caller 8:  
-That night, middle of the night, I was alone with my dog, and it happened three weeks in a row. And the third time it happened, it sounded like they were coming through the kitchen ceiling. So I decided to go leave the house and just go out take my dog. My dog didn't bark, didn't make a sound. I took the dog and went, sat out in my car, and was instantly enveloped in in in a fog that was unbelievable. I can't remember anything after that.
+That night, middle of the night, I was alone with my dog, and it happened three weeks in a row. And the third time it happened, it sounded like they were coming through the kitchen ceiling. So I decided to go leave the house and just go out and take my dog. My dog didn't bark, didn't make a sound. I took the dog and went and sat out in my car, and was instantly enveloped in in in a fog that was unbelievable. I can't remember anything after that.
 
 [00:36:10] Art Bell:  
 Well, then you probably were abducted.
@@ -461,7 +461,7 @@ And he came and he saw it. I was I had binoculars, and he said it was like a ref
 I see.
 
 [00:37:13] Caller 8:  
-He left. He said he would go and check it out, and never came back. Three weeks later, I called there, the cops, and of course there was no answer. You know, I mean, so that was that was the first time. But but I have to say that excuse me, that very night after the cop left, I sat in the window and I said I wasn't about to leave the window until I saw it come down. I saw it sit there. I'm looking at it for hours, and I'm not going to leave until I see where it goes and what's going to happen. And I must have blinked because it must have been about four o'clock in the morning by this time.
+He left. He said he would go and check it out, and never came back. Three weeks later, I called there, the cops, and of course there was no answer, you know what I mean? So that was that was the first time. But but I have to say that excuse me, that very night after the cop left, I sat in the window and I said I wasn't about to leave the window until I saw it come down. I saw it sit there. I'm looking at it for hours, and I'm not going to leave until I see where it goes and what's going to happen. And I must have blinked because it must have been about four o'clock in the morning by this time.
 
 [00:37:45] Art Bell:  
 And then it was gone.
@@ -563,7 +563,7 @@ That often presents a problem. When you're reading something, you're really bogg
 Well, I know. In no, we've got a lot of time. This is long-form talk radio. Now, in traditional remote viewing, you want to keep your ego out of the whole mix and your imagination. How how does PAN additionally do this? It's a big problem.
 
 [00:46:59] Aaron C. Donahue:  
-Well, yes, it's always a problem no matter what. And even PAN itself is not is a very low rung on the spiritual ladder. There are higher rungs. We have more work to do. This must be developed. That's what's exciting about this remote viewing. It's the old way. PAN is the new way. There'll be something to replace this. ego is still there. We couldn't survive without ego. However, the new way to survive is going to be right brain functioning. This allows you to leak more into right brain functioning. And by the way, prophecy-you're getting closer into exercising the prophetic area of the human brain. Prophecy is not psychic functioning. Psychics cannot see a future; only prophets can. And these are two distinct areas of the brain. You see, your brain is like a muscle. You exercise this area if you're conscious of it, and you work with it. You can become tuned into it and use it, and become proficient. You can a mental athlete. You can become a psychic athlete and a prophetic athlete if you exercise these areas of the brain. I do this three times a day, on a daily basis, I live, breathe, and eat and sleep psychic functioning and prophecy. So I exercise the prophetic area of my brain, which deals with non-historical systems of information or PAN. PAN incorporates both historical, which is remote viewing, and non-historical. Remote viewers cannot see the future very well because they don't understand there's a difference between the prophetic area of the brain and the psychic functioning areas of the brain. Okay. By the way, often when you enter that global brain field of 42 to 45 hertz, that's when you begin to get into the area of PAN. Now I'm lucky because I have technology that I can use biofeedback and map myself while I'm doing this. But you can do it on your own with proper training. And right now, we have a select group of students who we are training, and we're going to bring them into the arena of numbers. And believe me, once I have my seven people, one for each number, and an extra person in case someone is feeling ill or something, then we're going to be hitting lottery. I'm going to become the first billionaire to crack lottery systems. Already, I'm getting rich. I'm going to become the first billionaire to do this.
+Well, yes, it's always a problem no matter what. And even PAN itself is not is a very low rung on the spiritual ladder. There are higher rungs. We have more work to do. This must be developed. That's what's exciting about this remote viewing. It's the old way. PAN is the new way. There'll be something to replace this. ego is still there. We couldn't survive without ego. However, the new way to survive is going to be right brain functioning. This allows you to leak more into right brain functioning. And by the way, prophecy-you're getting closer into exercising the prophetic area of the human brain. Prophecy is not psychic functioning. Psychics cannot see a future; only prophets can. And these are two distinct areas of the brain. You see, your brain is like a muscle. You exercise this area if you're conscious of it, and you work with it. You can become tuned into it and use it, and become proficient. You can become a mental athlete. You can become a psychic athlete and a prophetic athlete if you exercise these areas of the brain. I do this three times a day, on a daily basis, I live, breathe, and eat and sleep psychic functioning and prophecy. So I exercise the prophetic area of my brain, which deals with non-historical systems of information or PAN. PAN incorporates both historical, which is remote viewing, and non-historical. Remote viewers cannot see the future very well because they don't understand there's a difference between the prophetic area of the brain and the psychic functioning areas of the brain. Okay. By the way, often when you enter that global brain field of 42 to 45 hertz, that's when you begin to get into the area of PAN. Now I'm lucky because I have technology that I can use biofeedback and map myself while I'm doing this. But you can do it on your own with proper training. And right now, we have a select group of students who we are training, and we're going to bring them into the arena of numbers. And believe me, once I have my seven people, one for each number, and an extra person in case someone is feeling ill or something, then we're going to be hitting lottery. I'm going to become the first billionaire to crack lottery systems. Already, I'm getting rich. I'm going to become the first billionaire to do this.
 
 [00:49:13] Art Bell:  
 One, somebody's going to kill you.
@@ -1229,7 +1229,7 @@ Well, the Catholic Church does know some things. Yeah. Oh,
 Yes.
 
 [01:35:16] Aaron C. Donahue:  
-Yes, and and I'll tell you, I have a friend, who is a Catholic priest. I'm not going to say his name for obvious reasons. Wouldn't say it anyway. But I'll tell you that, that and I also have two Catholic priests that are are waiting for the Luciferian order to become public to the degree that we have temples, and they're going to leave.
+Yes, and and I'll tell you, I have a friend, who is a Catholic priest. I'm not going to say his name for obvious reasons. I wouldn't say it anyway. But I'll tell you that, that and I also have two Catholic priests that are are waiting for the Luciferian order to become public to the degree that we have temples, and they're going to leave.
 
 [01:35:37] Art Bell:  
 Oh.
@@ -1295,7 +1295,7 @@ And well, Ed Dames has been talking about these projections actually for some ti
 Yeah, I was the I brought his attention. I brought the attention to it. I was the one who told Ed Dames about this five years ago.
 
 [01:40:36] Art Bell:  
-I'm telling you, you guys are less than six degrees apart. Definitely, you ought to be friends. It seems to me.
+Well, I'm telling you, you guys are less than six degrees apart. Definitely, you ought to be friends. It seems to me.
 
 [01:40:41] Aaron C. Donahue:  
 I I have been asking myself the same question. Why does he not just give up his ego and join me together? Ed and I could do amazing things. I brought him to the silver screen. I don't want to be the guy out front. He is supposed to be the spokesman for Lucifer. Now I'm doing it.
@@ -1520,7 +1520,7 @@ Good morning. My name is Corom. Calling out of Ohio. I was wondering what Aaron 
 All right. He's asking about the Native American population. As all of these things begin to happen, what will become of them, Aaron?
 
 [01:54:53] Aaron C. Donahue:  
-I love that question. In fact, I love the Native Americans. The indigenous people are not just here in the United States. They're in Russia. They're in Africa. They're all over the world, and they are deeply connected culturally and spiritually with the Earth. If you're connected with the Earth, you will survive. The Native American Indian who is connected with the Earth the most will have the highest probability of surviving. For example, those people who were hit by this horrible tsunami, those people who are connected with the Earth, the indigenous people ran up into the mountains. The animals knew instinctively to run up into the mountains. The people who are disconnected from the earth stayed down on the beach and looked at this and let it hit them. This is what. This is a great analogy for what will happen to the Native American Indians who remain faithful and connected to the Red Road, the path of the Earth, the the path of of being connected with our great Mother. In our mythology, as Luciferian, we believe that we are born the primordial soup. That this is our Mother, and our Father is Lucifer. We deeply respect the Earth as the Native Americans do, and we know that if we connect up with the Earth, we will survive.
+I love that question. In fact, I love the Native Americans. The indigenous people are not just here in the United States. They're in Russia. They're in Africa. They're all over the world, and they are deeply connected culturally and spiritually with the Earth. If you're connected with the Earth, you will survive. The Native American Indian who is connected with the Earth the most will have the highest probability of surviving. For example, those people who were hit by this horrible tsunami, those people who are connected with the Earth, the indigenous people ran up into the mountains. The animals knew instinctively to run up into the mountains. The people who are disconnected from the earth stayed down on the beach and looked at this and let it hit them. This is what. This is a great analogy for what will happen to the Native American Indians who remain faithful and connected to the Red Road, the path of the Earth, the the path of of being connected with our great Mother. In our mythology, as a Luciferian, we believe that we are born the primordial soup. That this is our Mother, and our Father is Lucifer. We deeply respect the Earth as the Native Americans do, and we know that if we connect up with the Earth, we will survive.
 
 [01:56:03] Art Bell:  
 And so they will survive.
@@ -1553,7 +1553,7 @@ Hi. Did did did you just hear me before?
 Yes. Yes. You you said you got very excited
 
 [01:56:32] Caller 10 (Fargo):  
-About Ed Dames and the whole possibility of being able to remote view. And as time went on, and it seemed like much of what he was saying wasn't panning out, and you know, being off by a thousand miles and calling it hits. And I, you know, I then heard you interviewing Aaron, and I thought maybe there's something a bit better. So Aaron, now that you've gotten me and probably a bunch of other people excited about this PAN, I go to your website and it's really unclear. Are you actually about teaching it? Is there some way that we can actually learn this from you?
+About Ed Dames and the whole possibility of being able to remote view. And as time went on, and it seemed like much of what he was saying wasn't panning out, and you know, being off by a thousand miles and calling it hits. And I, you know, I then heard you interviewing Aaron, and I thought, hmm, maybe there's something a bit better. So Aaron, now that you've gotten me and probably a bunch of other people excited about this PAN, I go to your website and it's really unclear. Are you actually about teaching it? Is there some way that we can actually learn this from you?
 
 [01:57:10] Aaron C. Donahue:  
 You bet. My sister Jennifer Sharp is actually teaching online, and if you if you go through my website, you'll see where you can sign up to learn lessons. And we give you the base program, remote viewing. There's no one in the world who knows more about remote viewing than my sister. She's a certified remote viewing instructor. She too was trained for by Ed Dames and myself, and she knows PAN.
