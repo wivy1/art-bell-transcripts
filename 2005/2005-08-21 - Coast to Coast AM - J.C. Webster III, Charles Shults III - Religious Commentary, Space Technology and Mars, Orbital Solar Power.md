@@ -3041,4 +3041,4 @@ Well, I think the kind of world that you describe cannot be far off, or put anot
 Well -
 
 [02:28:17] Art Bell:  
-Much like the water on Mars. Okay, my friend. Thank you so very much, and good luck from the high desert this night. Though that's it. I'm Art Bell. Have a great night. Later.
+Much like the water on Mars. Okay, my friend. Thank you so very much, and good luck. From the high desert this night, though, that's it. I'm Art Bell. Have a great night. Later.
