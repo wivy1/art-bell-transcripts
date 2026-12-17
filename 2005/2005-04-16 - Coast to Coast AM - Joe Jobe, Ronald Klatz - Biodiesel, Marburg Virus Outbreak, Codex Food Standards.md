@@ -795,9 +795,7 @@ Yes,
 And you know it wouldn't have to be a terribly sophisticated biological laboratory.
 
 [01:18:47] Art Bell:  
-Was going to be
-
-My next question: How sophisticated would it have to be?
+Was going to be my next question: How sophisticated would it have to be?
 
 [01:18:51] Ronald Klatz:  
 Well, not you know. As the World Health Organization said, they sent out they sent out their samples to four thousand laboratories around the world. So there's at least four thousand laboratories that are capable of handling biological tissue and probably amplifying biological tissues, and that's and that's WHO approved laboratories. So if you assume that this would not be an approved laboratory, there's probably quite a few more. It would not have to be that sophisticated. It would be certainly within the reach of anyone who had access to standard. microbiological technologies, hospitals technologies. You know, you would not need this. Is not Star Wars stuff,
