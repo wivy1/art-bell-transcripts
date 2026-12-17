@@ -836,7 +836,7 @@ All right. Let's get back to levitation.
 Sure. By all means.
 
 [00:49:28] Dean Radin:  
-If we're not going to be able to find somebody who can do levitation in the laboratory or move an object or something big. The next step that researchers took was to say, well, maybe you can't levitate a chair, but perhaps you could levitate a penny or some small object. So this began to move into the direction of very fine scales that can measure thousandths of a gram or below, or the affecting magnetic fields or affecting light beams and so on. And again, it was found that for systems that were still very small, like a penny or below in terms of weight, that effects would be seen, but they would almost always be down in the noise level. You wouldn't get gigantic effects. So this process kept going further and further down into more and more sensitive systems. And at each stage, the main thing that seems to occur in these experiments when you get a significant result, and there have been significant results at that level, what you see is modulation of noise. You see that the noise is somehow being pushed around. So rather than taking the signal, the actual weight of something, what you're seeing is the jitter around it. Because down at these low levels, there's always a certain amount of noise associated with a measurement. At some point, you get down to such sensitive levels that the noise is basically the only thing that's left.
+If we're not going to be able to find somebody who can do levitation in the laboratory or move an object or something big, the next step that researchers took was to say, well, maybe you can't levitate a chair, but perhaps you could levitate a penny or some small object. So this began to move into the direction of very fine scales that can measure thousandths of a gram or below, or affecting magnetic fields or affecting light beams and so on. And again, it was found that for systems that were still very small, like a penny or below in terms of weight, that effects would be seen, but they would almost always be down in the noise level. You wouldn't get gigantic effects. So this process kept going further and further down into more and more sensitive systems. And at each stage, the main thing that seems to occur in these experiments when you get a significant result, and there have been significant results at that level, what you see is modulation of noise. You see that the noise is somehow being pushed around. So rather than taking the signal, the actual weight of something, what you're seeing is the jitter around it. Because down at these low levels, there's always a certain amount of noise associated with a measurement. And at some point, you get down to such sensitive levels that the noise is basically the only thing that's left.
 
 [00:50:58] Art Bell:  
 Right. People should understand noise. When you refer to noise, you're referring to something that might be, for example, white noise, right?
@@ -848,10 +848,10 @@ That's right.
 Which is just kind of like this. Listen, everybody. Wait a minute. Wrong speaker. Let me try it here. White noise. There you go. Yeah. White noise. Just like that.
 
 [00:51:17] Dean Radin:  
-That's it. Yeah. And white noise is a particular type of frequency, but that's a general idea. It's like static.
+That's it. Yeah. And white noise is a particular type of frequency, but that's the general idea. It's like static.
 
 [00:51:23] Art Bell:  
-And so, if or you could think of it this way, as the static you would see on your television with no picture, where there's just a million little moving dots all over the place.
+And so, if you- or you could think of it this way, as the static you would see on your television with no picture, where there's just a million little moving dots all over the place.
 
 [00:51:32] Dean Radin:  
 That's right.
@@ -872,7 +872,7 @@ It becomes extremely easy to detect that an order has occurred. And see, now we'
 So randomness turned into something not so random, some sort of pattern emerging.
 
 [00:52:36] Dean Radin:  
-That's right. In addition, randomness is very interesting because randomness is the flip side of information. As soon as you start going away from
+That's right. In addition, randomness is very interesting because randomness is the flip side of information. As soon as you start going away from-
 
 [00:52:45] Art Bell:  
 That's right.
@@ -887,7 +887,7 @@ Right.
 And the reason why information is interesting is because there's a leading edge in physics, not the mainstream by any means, but a leading edge in physics, which has been dubbed the cute title "It from Bit."
 
 [00:53:04] Art Bell:  
-It from bit.
+"It from Bit"?
 
 [00:53:05] Dean Radin:  
 It from bit. That's the phrase that the physicist John Wheeler invented, which suggests that it, meaning physical matter, things, events, and so on, seems to arise from bits, which is his way of saying that it arises from information. So there's a whole bunch of physicists and in the nether world of physics that are looking at the possibility that a more fundamental way of describing the physical and material systems is through information alone. So here we have a connection now between a mind-matter interconnection where the glue between the two might be information. And again, this is why random systems become a very interesting target to work with.
