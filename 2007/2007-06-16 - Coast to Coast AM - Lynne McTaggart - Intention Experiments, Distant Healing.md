@@ -140,7 +140,7 @@ And the same symbols are on the pyramids.
 But
 
 [00:18:27] Caller 4 (Terry):  
-Already thinking things.
+I'm already thinking things.
 
 [00:18:28] Art Bell:  
 I know, but you believe firmly, don't you, that God created us?
@@ -416,7 +416,7 @@ You have me. Yes, I just wanted to compliment you on your show. It's really fair
 Yes,
 
 [00:32:42] Caller 6 (Phil):  
-Even tolerating that is really wonderful thing.
+Even tolerating that is a really wonderful thing.
 
 [00:32:46] Art Bell:  
 Well, for a long time, thank you. People have thought J.C. was a put on. You know, for all I know, he might be. But I mean, he's not an intentional put on. In other words, there's there's no setup about it. There never has been. I don't. Well, as you can clearly see, and he he just clear that last caller actually proved we don't. At least I don't screen calls, and so you're just boom, you're on the air, and it's kind of like a giant crapshoot. We have actually how many lines? We count them: one, two, three, four, five, six, seven, eight, nine, nine real lines, ten total, but nine nine calling lines. So with millions of people out there, it's a giant crapshoot. And I suppose somebody's got to be on J.C.'s side so so you can get in like that. International line, you are on the air. Good morning.
@@ -545,7 +545,7 @@ Yes, but but but they're at a much higher bit rate. What I what I'm trying to ex
 Yeah, I never like being on the cell phone too much, even though I'm on it every day because it seems so impersonal. I just the amount of information that you can hear alone is just so minimal. It's hard for me to have a real conversation on something unless I hear some kind of body in the actual conversation.
 
 [00:39:53] Art Bell:  
-Thank you, thank you so very much. I couldn't agree more with you. You've got a good point with what you're saying, and of course, I do with the bandwidth. And if they would correct both of those, it'd be like the good old days, which probably are never going to come again. Goodbye, birds, bees, and whatever all else. I'm Art Bell. Yoho, Lynne McTaggart, coming forward, award-winning author of five books, including the recently released best-selling "The Intention Experiment" and "The Field." She is an internationally recognized spokesperson on the science of spirituality, and also co-executive director of Conatus. I guess that's it, which publishes the UK's most well-respected health and spiritual newsletters and online information, including What Doctors Don't Tell You. Recently, Lynne started starred rather in the cult movie What the Bleep? Actually, the full version Down the Rabbit Hole. She also runs worldwide Living the Field masterclasses and groups designed to help people adapt the ideas of the new scientific paradigm into their everyday lives. As co-executive director of Conatus PLC, the UK's most successful publisher of health newsletters, `www.wddty.com`. An editor of What Doctors Don't Tell You, she has become an international spokesperson on alternatives to conventional medicine. So coming up in a moment on one of my favorite subjects, a tempting subject for me, Lynne McTaggart, all the way from Great Britain. Here comes Lynne McTaggart. Welcome, Lynne.
+Thank you, thank you so very much. I couldn't agree more with you. You've got a good point with what you're saying, and of course, I do with the bandwidth. And if they would correct both of those, it'd be like the good old days, which probably are never going to come again. Goodbye, birds, bees, and whatever all else. I'm Art Bell. Yoho, Lynne McTaggart, coming forward, award-winning author of five books, including the recently released best-selling "The Intention Experiment" and "The Field." She is an internationally recognized spokesperson on the science of spirituality, and also co-executive director of Conatus. I guess that's it, which publishes the UK's most well-respected health and spiritual newsletters and online information, including What Doctors Don't Tell You. Recently, Lynne started- starred, rather- in the cult movie What the Bleep? Actually, the full version Down the Rabbit Hole. She also runs worldwide Living the Field masterclasses and groups designed to help people adapt the ideas of the new scientific paradigm into their everyday lives. As co-executive director of Conatus PLC, the UK's most successful publisher of health newsletters, `www.wddty.com`. An editor of What Doctors Don't Tell You, she has become an international spokesperson on alternatives to conventional medicine. So coming up in a moment on one of my favorite subjects, a tempting subject for me, Lynne McTaggart, all the way from Great Britain. Here comes Lynne McTaggart. Welcome, Lynne.
 
 [00:41:41] Lynne McTaggart:  
 Hi, how you doing, Art?
