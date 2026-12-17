@@ -4,7 +4,7 @@
 **Guest:** Lan Lamphere  
 **Topics:** UFO Storm-Chaser Video, Roswell Debris, Open Lines  
 
-[00:00:00] Ross Mitchell:  
+[00:00:00] Ross Mitchell (recording):  
 Call Art Bell, toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [00:00:39] Art Bell:  
@@ -831,7 +831,7 @@ Right. Well, this was probably actually like a thing they put out on a periodica
 [00:56:30] Art Bell:  
 Okay, well that fits right in, of course, with what Richard Hoagland has been saying. Thank you. New Phoenix. Listen, I want to mention this. This is the last week that you're going to be able to get a signed copy, a first edition copy, of my book, The Quickening. I'm going to let slip a little something. Soon it is going to be available in hardcover form. I'm probably not supposed to say that. Ah, but two things are happening. One, the second edition is just about sold out. And number two, as of this Sunday, Dreamland, this Sunday, you will no longer be able to get an autographed edition of my book. So there's good news and bad news. The good news, you'll be able to get it in bookstores nationwide. Of course, you won't get a signed copy. If you want a signed copy, call right now. 1-800-864-7991. That's 1-800-864-7991. Sunday is the end of it all for a while. Take a listen to this. No, wait a minute. That isn't what I wanted you to hear. What am I doing? Ah, doggone it. That is not what I wanted you to hear at all. I'll dig that out and do it after the break. So let me just go ahead and keep enlarging on what I'm saying. I had a significant discussion with my publisher yesterday. The industry people are clamoring to get the book, and it is going to be available shortly, as I just said, nationwide in just about any major bookstore. We are on the edge of doing that. This is the final week. In other words, Sunday I will stop signing copies of the Quickening and will not do it anymore. Until perhaps Christmas, and maybe not even then. So this may be it entirely. If you want a signed first edition copy of the Quickening, call now 1-800-864-7991. That's 1-800-864-7991. For those of you who have wanted to get a copy of the Highwayman, I'll tell what, get out your recorders and get them ready because I've got so many requests. I'm going to play it after the bottom of the hour. It's all about reincarnation. It's one of the prettiest songs that I think I've ever heard. Willie Nelson was one of them. It's called The Highwayman. It's about reincarnation. It's coming up after the break.
 
-[01:00:11] Ross Mitchell:  
+[01:00:11] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [01:00:34] Art Bell:  
