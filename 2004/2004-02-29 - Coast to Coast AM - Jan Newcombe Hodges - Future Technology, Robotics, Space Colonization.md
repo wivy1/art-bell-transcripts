@@ -57,7 +57,7 @@ Yes,
 Well, you know, I mean, this was part of what they knew. This was coming. They wanted the whole house of David dead. They wanted the whole family dead.
 
 [00:13:08] Art Bell:  
-Oh, I believe me. Yes, thank you. I fully understand. Now, I may take the more negative view on things, and I, in fact, I know I do. That's me. But I really don't think the outcome would be really different. Perhaps in manner in which it occurs, but I don't think the outcome would be that different today, frankly. Wildcard line, you're on the air. Hi.
+Oh, I believe me. Yes, thank you. I fully understand. Now, I may take the more negative view on things, and I, in fact, I know I do. That's me. But I really don't think the outcome would be really different. Perhaps in the manner in which it occurs, but I don't think the outcome would be that different today, frankly. Wildcard line, you're on the air. Hi.
 
 [00:13:34] Caller 2 (Michael):  
 Hello, Art.
@@ -120,7 +120,7 @@ I'm... Hello, Art. I just had a gripe about the gay marriage. I just want to kno
 Well, okay, the reason you heard the reactions that you heard, hon, is because they feel that the Lord's Word says it's an abomination or whatever it is, and that's real serious stuff. And for religious people, that's their faith, that's what they believe, and therefore that's what that is, and that's why you hear those reactions, you know.
 
 [00:16:18] Caller 3:  
-Right, but you know, it's like also at the same time. I mean, I am a religious person, but you know, also I believe that God is understanding and forgiving, and you know, don't judge thy neighbor. So while you know, I just-I guess you're right. I'll just let that go. And the other thing that I was just saying-I was listening to the news, and they said the government said that marriage should be defined between one man and one woman. Now, what about all the other religions, as far as Mormons and some Islamic religions?
+Right, but you know, it's like also at the same time. I mean, I am a religious person, but you know, also I believe that God is understanding and forgiving, and you know, don't judge thy neighbor. So while you know, I just- well, I guess you're right. I'll just let that go. And the other thing that I was just saying-I was listening to the news, and they said the government said that marriage should be defined between one man and one woman. Now, what about all the other religions, as far as Mormons and some Islamic religions?
 
 [00:16:46] Art Bell:  
 All right, here. Let, let me lay this on the line. Let's see how people digest this. Everybody's talking about the redefinition of married marriage. Why don't they just make it define it as follows: a union between two humans. I thought about that a little bit. A union between two human beings. You see this? And then, of course, the standard laws with reference to brothers and sisters marrying and all that sort of thing remain in place. So it doesn't open the door to any of that. That's what a lot of people say. Oh, it'll open the door to three people getting married, five maybe, or maybe I want to marry my dog. Well, just define marriage as a union between two humans. That's all. And I just, you know, I maybe it would bring down the walls as Rome fall, you know, fell. Maybe the walls in Washington would collapse if it happened. Maybe the country would go into fiscal implosion or something. But I don't think so. I think that basically the union would survive. I think that marriages that exist now would survive in about the same number as they are now, which isn't that great. I think everybody would survive such a thing. West of the Rockies, you're on the air. Hello.
@@ -674,7 +674,7 @@ Interesting thing happened around the late '80s. If we can think back to the aut
 Right.
 
 [00:51:07] Jan Newcombe Hodges:  
-Each one was like a one-trick pony. It had a special feature. They all had the four wheels, an engine, some seats, but some had maybe better transmission. Some had lighting systems that worked better. Some electrical. They could only sell so many of these things, so the larger companies got together and they started buying up all these little companies and taking their innovations and incorporating them into theirs. Basically, taking two technology sticks and nailing together and getting a third.
+Each one was like a one-trick pony. It had a special feature. They all had the four wheels, an engine, some seats, but some had maybe better transmission. Some had lighting systems that worked better. Some electrical. They could only sell so many of these things, so the larger companies got together and they started buying up all these little companies and taking their innovations and incorporating them into theirs. Basically, taking two technology sticks and nailing them together and getting a third.
 
 [00:51:41] Art Bell:  
 Uh huh.
@@ -811,7 +811,7 @@ Correct?
 That would cause it to lose gravitational attraction.
 
 [00:56:00] Jan Newcombe Hodges:  
-Right. What it would do. The reason the moon sits out where it is is the exact size has to be for the mass.
+Right. What it would do. The reason the moon sits out where it is is the exact size it has to be for the mass.
 
 [00:56:07] Art Bell:  
 Right. Right. But can you demonstrate that scientifically? I mean, can you cause a ping pong ball to rise up off the floor?
@@ -931,7 +931,7 @@ The moon starts attracting us. We turn it back up, slowly descend to it, slingsh
 How did you Jan come upon this idea or a conclusion? How did this come to you?
 
 [00:59:13] Jan Newcombe Hodges:  
-Man, boy, I've been working on this stuff about 25 years.
+Man, boy, I've been working on this stuff for about 25 years.
 
 [00:59:17] Art Bell:  
 Okay.
@@ -1700,7 +1700,7 @@ That's right. It's identical twins separated at birth. They get together 50 year
 Right.
 
 [01:35:55] Jan Newcombe Hodges:  
-Okay. It's a very small version of entanglement, but sort of kind of taps on that a little bit for our limited minds to try to understand this type of thing.
+Okay. It's a very small version of entanglement, but it sort of kind of taps on that a little bit for our limited minds to try to understand this type of thing.
 
 [01:36:09] Jan Newcombe Hodges:  
 Okay. Now the communication link is not a physical one, such as phone lines and touching and line of sight. It's something to
@@ -2376,7 +2376,7 @@ Can some people really find water?
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:11:42] Art Bell:  
-And the internet is a very interesting place. I have a computer next to me, and on that computer, you listeners can send me messages. Fast blast, it's called. It can be done from the `coasttocoastam.com` website, and I must say, the response to Jan Newcombe Hodges so far is very, very interesting, and it ranges from those who buy it, like Mike in Toledo, Ohio, who says, "Logically, Art, he's in the design and maybe even experimental stages of string theory application. He'd have to have to be to go to the next level. Something to consider." On the one hand, on the other hand, we've got Martin from San Rafael, California, who is smelling something fishy. Says he checked out the name on the net, nada, n-a-d-a, nothing except his own website. Nothing in robotics or Chernobyl. No academic history. Is there an actual laboratory? Anyone who worked with him, maybe a complete phony. So, a pretty wide range of opinion there. I would say. In a moment, we'll try and find out more. We're about to go to the phones with Jan Newcombe Hodges, which should be very revealing indeed. And what have we on our hands here, do you think, huh? A mad scientist? Somebody who has sort of gone a an interesting path. While we've been doing the interview, to the of things so that he wouldn't starve to death-practical things-but then to the point where he can't, he can't talk about these things. He can't really even accept investor money to develop these things because they're too dangerous to let out. Some people smell a rat here with you, Jan. Others are supportive and think that you might well be on to something. To those who smell a rat and say, "Phony, phony, phony!" like that guy wrote that thing. What do you say?
+And the internet is a very interesting place. I have a computer next to me, and on that computer, you listeners can send me messages. Fast blast, it's called. It can be done from the `coasttocoastam.com` website, and I must say, the response to Jan Newcombe Hodges so far is very, very interesting, and it ranges from those who buy it, like Mike in Toledo, Ohio, who says, "Logically, Art, he's in the design and maybe even experimental stages of string theory application. He'd have to have to be to go to the next level. Something to consider." On the one hand, on the other hand, we've got Martin from San Rafael, California, who is smelling something fishy. Says he checked out the name on the net, nada, n-a-d-a, nothing except his own website. Nothing in robotics or Chernobyl. No academic history. Is there an actual laboratory? Anyone who worked with him, maybe a complete phony. So, a pretty wide range of opinion there. I would say. In a moment, we'll try and find out more. We're about to go to the phones with Jan Newcombe Hodges, which should be very revealing indeed. And what have we on our hands here, do you think, huh? A mad scientist? Somebody who has sort of gone a an interesting path. While we've been doing the interview, to the development of things so that he wouldn't starve to death-practical things-but then to the point where he can't, he can't talk about these things. He can't really even accept investor money to develop these things because they're too dangerous to let out. Some people smell a rat here with you, Jan. Others are supportive and think that you might well be on to something. To those who smell a rat and say, "Phony, phony, phony!" like that guy wrote that thing. What do you say?
 
 [02:14:05] Jan Newcombe Hodges:  
 Oh, not too much. I'm not phony. I'm right here, and this is what I do. I've been doing it for many, many years, and I do it daily. I do it daily.
@@ -3155,7 +3155,7 @@ Yes.
 I was. I called earlier. I'd like to.
 
 [02:47:52] Art Bell:  
-Well, unfortunately, we have a rule: one call per night, sir. I'm sorry. East of the Rockies. You're on the air with Jan Hodges. Hello.
+Well, unfortunately, we have a rule of one call per night, sir. I'm sorry. East of the Rockies. You're on the air with Jan Hodges. Hello.
 
 [02:48:00] Caller 24:  
 Yes, Mr. Hodges, I'd like to ask you.
@@ -3227,7 +3227,7 @@ Hey, Art. You guys are freaking me out. This is Lady of Knik.
 Yeah. Well, hey.
 
 [02:50:44] Caller 25 (Lady of Knik):  
-You know, we're already in the time where people are eating and drinking and marrying, trying to give in marriage.
+You know, we're already in the time where people are eating and drinking and marrying and trying to give in marriage.
 
 [02:50:49] Art Bell:  
 Oh yeah.
