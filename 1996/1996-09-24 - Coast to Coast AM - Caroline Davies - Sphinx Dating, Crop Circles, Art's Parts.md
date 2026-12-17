@@ -2377,7 +2377,7 @@ Yes. Oh, yeah.
 [02:26:56] Caroline Davies:  
 And we had him restructure the face from what is left now, and it's certainly not the same face that has been attributed to the building of the Sphinx, which is the Pharaoh Chephren.
 
-[02:27:09] Unknown Speaker 4:  
+[02:27:09] Caroline Davies:  
 Right.
 
 [02:27:10] Caroline Davies:  
@@ -3130,7 +3130,7 @@ Mm-hmm. That's what it sounds like to me.
 [02:59:18] Art Bell:  
 Well, at this point, though, it's a simple disciplinary thing. I mean, the school has a policy. A six-year-old kissed a six-year-old on the cheek, and sexual harassment.
 
-[02:59:31] Unknown Speaker 5:  
+[02:59:31] Unknown Speaker 4:  
 God,
 
 [02:59:33] Caller 48 (Keith):  
@@ -3178,7 +3178,7 @@ Yeah.
 [03:03:24] Caller 49:  
 How's this going to affect the nursery rhymes in the future? How about something like this? Oh no. Georgie Porgie, pudding pie, kissed the girls and made them seek legal representation in a class-action sexual harassment lawsuit.
 
-[03:03:40] Unknown Speaker 6:  
+[03:03:40] Unknown Speaker 5:  
 Oh my God.
 
 [03:03:44] Art Bell:  
