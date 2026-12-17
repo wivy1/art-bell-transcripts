@@ -1200,13 +1200,13 @@ That would be great. In fact, I do it now. I just don't do it in a manner that, 
 Well, doesn't that combination of humans and machines almost appear inevitable now? If you do some very simple projections from where we are at this moment,
 
 [01:36:55] Brian Greene:  
-I don't know if I would say that it's inevitable. It's hard to say what's inevitable, but I can't say that I have nothing against it. I mean, sometimes I should say I was once giving a talk down in Manhattan, and a question like this arose, and I noted that I had no problem with one day in the far future interfacing with computers by, say, implanting a chip in the brain.
+I don't know if I would say that it's inevitable. It's hard to say what's inevitable, but I can say that I have nothing against it. I mean, sometimes I should say I was once giving a talk down in Manhattan, and a question like this arose, and I noted that I had no problem with one day in the far future interfacing with computers by, say, implanting a chip in the brain.
 
 [01:37:16] Art Bell:  
 Yes.
 
 [01:37:16] Brian Greene:  
-Somebody in the audience yelled out, "You're discussing hell," and and I responded, "I don't think I'm discussing hell at all." In fact, I think that response merely means that some people are too attached to the particular biological makeup of the of the human body, what's so special about the gray thing in our head that makes it somehow superior to? Well, we would be contaminated by interfacing with something of our own synthetic makeup.
+Somebody in the audience yelled out, "You're discussing hell," and and I responded, "I don't think I'm discussing hell at all." In fact, I think that response merely means that some people are too attached to the particular biological makeup of the of the human body, what's so special about the gray thing in our head that makes it somehow superior to or would be contaminated by interfacing with something of our own synthetic makeup?
 
 [01:37:44] Art Bell:  
 We we don't know yet. I mean, to some people, that is a description of hell. You know, and and of course, you know about six six six and all the rest of that stuff. And hey, a lot of people believe that. And so,
@@ -1311,7 +1311,7 @@ I can't ever talk about green people because I don't know how to build green peo
 Would I find wood wood tables, houses, trees, and earth? I'm trying to get a sense of
 
 [01:43:24] Brian Greene:  
-Yes. There may not be there. There may not be planets, for instance. There may not be stars, for instance. Many people not aware of the fact that the existence of stars relies upon a coincidence of a number of constants. We call them constants of nature, such as the mass of the electron, the strength of the electromagnetic field, and so forth. And if those numbers were a little bit different in our world, stars would never light up.
+Yes. There may not be there. There may not be planets, for instance. There may not be stars, for instance. Many people are not aware of the fact that the existence of stars relies upon a coincidence of a number of constants. We call them constants of nature, such as the mass of the electron, the strength of the electromagnetic field, and so forth. And if those numbers were a little bit different in our world, stars would never light up.
 
 [01:43:50] Art Bell:  
 Then I might even go to a place where the Big Bang had not occurred.
@@ -1543,7 +1543,7 @@ I sense that you do.
 I do because I, you know, if if an object is in two places at one time and doing the same thing, no, you're right. I'm not satisfied.
 
 [02:03:10] Brian Greene:  
-Good. So, so there are many physicists. I should say there's a minority group of physicists who are not satisfied with this explanation, and think that there is still some mystery here to sort out. And to tell you the truth, I don't know if you looked at chapter four in my new book, but I seek to be very balanced in this book.
+Good. So there are many physicists, but I should say there's a minority group of physicists who are not satisfied with this explanation, and think that there is still some mystery here to sort out. And to tell you the truth, I don't know if you looked at chapter four in my new book, but I seek to be very balanced in this book.
 
 [02:03:28] Art Bell:  
 It's a big book, Doctor. I got it.
@@ -2057,11 +2057,8 @@ Because you're going a little bit further. So if you go to quantum entanglement,
 [02:39:39] Art Bell:  
 Well, quantum entanglement would offer the only hope of instantaneous, faster-than-light communication.
 
-[02:39:43] Unknown Speaker 5:  
-Right.
-
 [02:39:43] Brian Greene:  
-But as we described before, I don't think it can ever yield that because the quantum entanglement is not associated with the transmission of any information.
+Right, but as we described before, I don't think it can ever yield that because the quantum entanglement is not associated with the transmission of any information.
 
 [02:39:51] Art Bell:  
 Yet,
@@ -2115,7 +2112,7 @@ Rather than a passive state. Now, I'm also taking that we have the capability of
 Yes.
 
 [02:41:09] Caller 14:  
-So, my question is, what what would the implications be if we developed a technique of measuring these particles without forcing them to change that state?
+So, my question is, what would the implications be if we developed a technique of measuring these particles without forcing them to change that state?
 
 [02:41:23] Brian Greene:  
 Yep. So it's a it's a good question. If I can just jump in and say a few words on it. So one of the strange features of quantum mechanics is indeed the one that you are putting your finger on, which is the theory says that there is a 50% chance of the particle being one way, a 50% chance of it being the other way. But any time we actually look at it and measure it, it's always definitely one way or definitely the other. We never, for instance, see a particle that is literally in both of these states at the same time. So the act of measurement does affect the thing that you are observing, this is unusual because we are unused to a reality that is ambiguous until it is observed or until it is measured. But quantum theory says that that is in fact the way reality works.
@@ -2259,7 +2256,7 @@ Well, but there might, and there might even turn out to be parallels.
 Indeed, there might.
 
 [02:52:23] Art Bell:  
-Listen, we're-you know what? We're out of time. We're out of time. It's not fast. Your your book, your current book, is The Fabric of the Cosmos: Space, Time, and the Texture of Reality. You also wrote The Elegant Universe, right?
+Listen, we're-you know what? We're out of time. We're out of time. It's that fast. Your book, your current book, is The Fabric of the Cosmos: Space, Time, and the Texture of Reality. You also wrote The Elegant Universe, right?
 
 [02:52:39] Brian Greene:  
 That's correct.
