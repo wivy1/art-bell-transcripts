@@ -1399,7 +1399,7 @@ That's right.
 [02:11:53] Caller 12 (AR):  
 I've considered the thought that possibly they're intelligent enough that they don't leave bodies behind to be found. They either bury them
 
-[02:12:00] Unknown Speaker 4:  
+[02:12:00] Linda S. Godfrey:  
 Before,
 
 [02:12:01] Unknown Speaker 5:  
