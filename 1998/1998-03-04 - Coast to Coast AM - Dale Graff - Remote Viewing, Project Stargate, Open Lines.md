@@ -1937,4 +1937,10 @@ A great web mistress. Sure is. Thank you, my friend.
 Hey, I enjoyed it, Art.
 
 [02:54:06] Art Bell:  
-Good night. Good night. All right, that's it, folks. We are out of time. Now tomorrow night and the next night we've got wing dingers for you. You don't want to miss them. I'm Art Bell from the high, thankfully dry desert. This is Coast to Coast, and good night.
+Good night.
+
+[02:54:06] Dale Graff:  
+Good night.
+
+[02:54:07] Art Bell:  
+All right, that's it, folks. We are out of time. Now tomorrow night and the next night we've got wing dingers for you. You don't want to miss them. I'm Art Bell from the high, thankfully dry desert. This is Coast to Coast, and good night.
