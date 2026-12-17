@@ -158,7 +158,7 @@ And it I'll never be the same. And I think it is to some degree driving me towar
 Yes, it did. It got me started down this path of exploring and trying in my best, you know, in my own best efforts with what limited funds I had to go out and try to open some doors to these questions to get some answers to look in deeper, and it was just drive a very strong compulsion.
 
 [00:19:42] Art Bell:  
-All right, hold that thought. We'll be right back to you, and we'll find out what that compulsion led to. And if you want to see what that compulsion led to, and believe me, it's something to see. It's on my website now. If you've got a computer, `www.artbell.com`, go look at the S.T.R.A.T. photographs. If you don't have a computer, it'll be inside an upcoming newsletter. Be right back.
+All right, hold that thought. We'll be right back to you, and we'll find out what that compulsion led to. And if you want to see what that compulsion led to, then believe me, it's something to see. It's on my website now. If you've got a computer, `www.artbell.com`, go look at the S.T.R.A.T. photographs. If you don't have a computer, it'll be inside an upcoming newsletter. Be right back.
 
 [00:20:15] Unknown Speaker 1:  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
@@ -170,7 +170,7 @@ Call Art Bell toll-free west of the Rockies at 1-800-618-8255, 1-800-618-8255. E
 It is, and my guest is John Shepherd. He is an amazing individual, and if you want to see what he's done, go to my website now and take a look at the Project S.T.R.A.T. photographs and what John has done to his home. It's like it really is like the Twilight Zone or any of the other movies we were talking about. It's unbelievable, and we'll begin describing it for you shortly. All right, back now to Michigan and John Shepherd. John, you've been on television with all of this, haven't you?
 
 [00:21:52] John Shepherd:  
-Yes, quite a few different programs over the years, and interviewed by not only local TV but national TV, PM Magazine, Look at Us with Richard Crenna, which really originally was filmed for Real People, but they moved it over to a new series that they started called Look at Us, George Schlatter Productions. And now there's many more things in the works. Things like most recently, Turner Broadcasting will be carrying a segment featuring a lot of my work called Searching for UFOs, and they're talking a tentative date of June 29th.
+Yes, on quite a few different programs over the years, and interviewed by not only local TV but national TV, PM Magazine, Look at Us with Richard Crenna, which really originally was filmed for Real People, but they moved it over to a new series that they started called Look at Us, George Schlatter Productions. And now there's many more things in the works. Things like most recently, Turner Broadcasting will be carrying a segment featuring a lot of my work called Searching for UFOs, and they're talking a tentative date of June 29th.
 
 [00:22:30] Art Bell:  
 Well, I have a lot of friends at Strange Universe and Hard Copy, and I would think they would both be very, very interested. They're such visual mediums, and you have so much to offer visually that I would think they'd be very interested in taking a look at what you've done there, John. That's where we're going to get to. Again, the word compulsion or obsession comes to mind, and so you had a sighting very much like the one I had, and then begins the compulsion. Mine, perhaps expressed here on the radio, yours though, started to take a different direction. You somehow, in your mind, you decided, I guess, that you were going to try and do what? Contact UFOs, or try and actually bring one to you, or what were you trying to do?
@@ -518,7 +518,7 @@ Actually, efficiently between 40 hertz is a good. It's really good on the low en
 I can imagine they do. Was all of this operating when your grandma was alive?
 
 [00:49:34] John Shepherd:  
-She got to see. Yes, she got to see the first. She was here during the filming for "Look at Us" with Richard Crenna for that TV segment. That time the station was just coming together and going on the air full power. So she did get to see this dream realized, and she was very happy. She truly enjoyed it. She felt that it was a worthwhile effort to try to discover what these things were and to look into them deeper.
+She got to see. Yes, she got to see the first. She was here during the filming for "Look at Us" with Richard Crenna for that TV segment. And at that time the station was just coming together and going on the air full power. So she did get to see this dream realized, and she was very happy. She truly enjoyed it. She felt that it was a worthwhile effort to try to discover what these things were and to look into them deeper.
 
 [00:50:02] Art Bell:  
 What about John Shepherd and the FCC? Does the Federal Communications Commission rule in the area in which you transmit?
@@ -1732,7 +1732,7 @@ Very good. I had a question for you.
 All right.
 
 [02:32:06] Caller 23:  
-How do you feel? I mean, I know you guys been talking about possible alien life and everything like that, but I feel honestly, I feel that there is no life out there besides what we have here on planet Earth. How do you feel about that?
+How do you feel? I mean, I know you guys have been talking about possible alien life and everything like that, but I feel honestly, I feel that there is no life out there besides what we have here on planet Earth. How do you feel about that?
 
 [02:32:24] Art Bell:  
 Could be.
@@ -1915,7 +1915,7 @@ I think it's simply less likely. I think it's more likely that there is life tha
 Yeah. Basically, anybody that can think that it's just not possible... that, you know, considering what all we must have gone through to evolve to the point that we're at, you know, I think if you really did look at the big picture of things, philosophically speaking, you would have to be an extremely egotistical person to think that. Because in the big scheme of things, we really don't amount to a hill of beans, if even that. And I don't know. It's just the skeptics like that. I appreciate them though, because it makes the grasp of the information has to be that much more solid.
 
 [02:39:56] Art Bell:  
-Well, look, don't sell us too short here. We're more than a few beans.
+Well, look, don't sell us too short here. We're more than a hill of beans.
 
 [02:40:01] Caller 26 (J.J.):  
 Well, well, yeah.
@@ -2617,7 +2617,7 @@ Good morning, WKXY, Sarasota. Good job, Art, interviewing that man just now with
 Very interesting, huh?
 
 [03:11:24] Caller 35:  
-But that was a good job you did. It. What you have said before that sometimes people who are not really articulate are really people who have a lot to say. And when he first started talking, you stayed with him, and you drew him out. And anyway, I really appreciate you because what you have said that sometimes ordinary people have extraordinary aptitudes or gifts. So thank you.
+But that was a good job you did. But you have said before that sometimes people who are not really articulate are really people who have a lot to say. And when he first started talking, you stayed with him, and you drew him out. And anyway, I really appreciate you because what you have said that sometimes ordinary people have extraordinary aptitudes or gifts. So thank you.
 
 [03:11:55] Art Bell:  
 Well, thank you.
