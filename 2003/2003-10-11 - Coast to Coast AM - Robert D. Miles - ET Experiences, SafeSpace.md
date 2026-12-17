@@ -1323,10 +1323,10 @@ These were I don't I just don't know how to ask it. I mean like middle age human
 Yeah, yeah.
 
 [01:34:33] Art Bell:  
-Men and women. Okay.
+Men and women.
 
 [01:34:34] Robert D. Miles:  
-And conducted into what I would consider to be like, kind of like an auditorium area, and told to to have a seat, and was then introduced to the individuals that would brief me. And what there were also other people there, Art, in in at the briefing, and I would estimate that there were probably another fifty individuals, and I would think that many of those individuals were from planet Earth. and appeared to be other other other individuals like myself. Therefore, the briefing.
+Okay. And conducted into what I would consider to be like, kind of like an auditorium area, and told to to have a seat, and was then introduced to the individuals that would brief me. And what there were also other people there, Art, in in at the briefing, and I would estimate that there were probably another fifty individuals, and I would think that many of those individuals were from planet Earth. and appeared to be other other other individuals like myself. Therefore, the briefing.
 
 [01:35:23] Art Bell:  
 Okay.
