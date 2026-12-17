@@ -1741,7 +1741,7 @@ And and they paint her the same way every time.
 [02:21:27] Caller 20 (William):  
 Well, I'll tell you, I have a a group of friends out here. We're all in the church, and we listen to your show every night. And I think the thing we like about you too, and I think most of your callers could probably agree with this, is the quality of the heart. People can lie, but you know, when you get to a point, you can you can see through it.
 
-[02:21:47] Unknown Speaker 5:  
+[02:21:47] Caller 20 (William):  
 Yeah.
 
 [02:21:48] Caller 20 (William):  
