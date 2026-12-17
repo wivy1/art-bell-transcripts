@@ -2343,7 +2343,7 @@ Yes. Yeah.
 [02:32:26] Caller 30 (Jose):  
 I imagine he's lashing or even caning Stephanopoulos on, on a regular basis for all of this.
 
-[02:32:33] Unknown Speaker 3:  
+[02:32:33] Caller 30 (Jose):  
 Oh, gosh, that's funny.
 
 [02:32:35] Art Bell:  
