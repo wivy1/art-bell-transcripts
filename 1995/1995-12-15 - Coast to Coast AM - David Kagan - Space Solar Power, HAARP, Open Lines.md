@@ -569,10 +569,10 @@ Boy, oh boy!
 And I looked down, and I was standing right in, or actually the lower part of my body was right in front of a a microwave dish. And so obviously I had begun to cook.
 
 [00:48:34] David Kagan:  
-Yes, unfortunately, Mr. Bell, that that was the state of
+Yes, unfortunately, Mr. Bell, that that was the state of affairs.
 
 [00:48:37] Art Bell:  
-Affairs. Yeah, and so that's the same process that would occur, except this would be coming from above.
+Yeah, and so that's the same process that would occur, except this would be coming from above.
 
 [00:48:43] David Kagan:  
 Yes.
@@ -986,10 +986,10 @@ Doom Watch very basically recounts a five-day crisis that begins when a top-secr
 All right.
 
 [01:18:42] David Kagan:  
-As you're well aware of, Atmospheric scientists at UCLA and UC Irvine, they're exploring the idea and proposing a strategy to the government at this time of injecting into the stratosphere two exotic gases. These are chemicals based on the propane, ethane, and pentane molecules, and they're proposing that these exotic gases be released into the atmosphere to combine with the chlorofluorocarbons, which the CFCs, everybody knows, is stripping away the
+As you're well aware of, Atmospheric scientists at UCLA and UC Irvine, they're exploring the idea and proposing a strategy to the government at this time of injecting into the stratosphere two exotic gases. These are chemicals based on the propane, ethane, and pentane molecules, and they're proposing that these exotic gases be released into the atmosphere to combine with the chlorofluorocarbons, which the CFCs, everybody knows, is stripping away the ozone.
 
 [01:19:19] Art Bell:  
-Ozone. Ozone, right?
+Ozone, right?
 
 [01:19:20] David Kagan:  
 Yes, these exotic gases would combine with the CFCs to produce, supposedly, according to their studies, an extremely weak and environmentally safe solution of hydrochloric acid that would destroy the CFCs up there
@@ -1109,10 +1109,10 @@ Where
 Are you, sir? I'm in Ocean View, Hawaii.
 
 [01:30:22] Art Bell:  
-Oh, okay. What is your question, or what was
+Oh, okay. What is your question, or what was it?
 
 [01:30:25] Caller 1:  
-It? Question was, if something is so obviously big, why couldn't it be shot down? And the follow-up question would be, would such solar satellite have any offensive capabilities?
+Question was, if something is so obviously big, why couldn't it be shot down? And the follow-up question would be, would such solar satellite have any offensive capabilities?
 
 [01:30:44] Art Bell:  
 Be shot down? I would presume the answer to that one would be yes. It could probably be shot down, couldn't it, David?
@@ -1337,10 +1337,10 @@ Well, one would presume the pilot would, as the scientists say, be failsafe, and
 Yes, ideally it would be best if we had a, for instance, a televised forum where representatives of the the U.S. government would debate the merits of these black projects with the American public, but no, that's not the case right now, anyway. And we'll just have to put up and bear with these projects as they come.
 
 [01:49:01] Art Bell:  
-Wonderful. Just
+Wonderful.
 
 [01:49:03] David Kagan:  
-One other thing.
+Just one other thing.
 
 [01:49:04] Art Bell:  
 Yes,
@@ -2004,13 +2004,13 @@ Yes, indeed, they did.
 Well, this is. They showed clips of it earlier this evening, and the spaceships are supposedly huge, and there's nine of them that hover over major populated cities throughout the world and take over. So it looks completely fascinating, and I didn't get the release date on it, but looks like something we'll be interested in seeing here in the future.
 
 [02:34:04] Art Bell:  
-Mother ships, I'm sure. I'm
+Mother ships, I'm sure.
 
 [02:34:06] Caller 13:  
-Sure. Have
+I'm sure. Have a good evening, Art.
 
 [02:34:06] Art Bell:  
-A good evening, Art. Yes, thank you very much. There are never father ships. Never father ships. Why not? Why always mother ships? Huh? Never father ships. Seems sexist to me. West of the Rockies, you're on the air, Top of the Morning.
+Yes, thank you very much. There are never father ships. Never father ships. Why not? Why always mother ships? Huh? Never father ships. Seems sexist to me. West of the Rockies, you're on the air, Top of the Morning.
 
 [02:34:27] Caller 14 (Tom):  
 Hey, Art.
