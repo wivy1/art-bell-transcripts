@@ -1436,7 +1436,7 @@ Hi, about the guest you had on earlier.
 Yes.
 
 [02:21:32] Caller 5:  
-Did you explain to me how someone with the ability to remote view would forget that they remote view a flying saucer?
+Did you explain to me how someone with the ability to remote view would forget that they remote viewed a flying saucer?
 
 [02:21:40] Art Bell:  
 Wasn't that remarkable? Well. Well. You know, they do so many projects that, and very interesting projects that. Yes, I guess it could happen. I mean, here's a guy who uncovered stuff in Egypt. Here's a guy who went in a submarine more than 300 feet down to conduct an experiment. I mean, he's been at it for years. So yeah, he could have, you know.
@@ -1565,7 +1565,7 @@ So I would think that there'd be some degree of preservation, actually, as compa
 I see. Yeah, so I'm really excited to see this and see what happens and actually compare the remote viewings to the actual viewings.
 
 [02:27:08] Art Bell:  
-All right. Well, I think we're going to do that. I think we're going to have a great remote viewing experiment. It is ideal. He was certainly correct about that. He was fascinating guest. We're going to have him back July 6th. At any rate, I like the idea of a mass experiment. Would you all like to participate in that? There's only one way I can think that we can do it. I'll tell you what. Let me hold this for tomorrow night earlier in the show, and let me think a little more about it and make an announcement. But I think I know how we can do it. First time caller line, you're on the air.
+All right. Well, I think we're going to do that. I think we're going to have a great remote viewing experiment. It is ideal. He was certainly correct about that. He was a fascinating guest. We're going to have him back July 6th. At any rate, I like the idea of a mass experiment. Would you all like to participate in that? There's only one way I can think that we can do it. I'll tell you what. Let me hold this for tomorrow night earlier in the show, and let me think a little more about it and make an announcement. But I think I know how we can do it. First time caller line, you're on the air.
 
 [02:27:42] Caller 8:  
 Hi. Hi, Mr. Bell.
@@ -1574,7 +1574,7 @@ Hi. Hi, Mr. Bell.
 Yes, sir.
 
 [02:27:44] Caller 8:  
-Have you read the book called The Seer?
+Have you ever read the book called The Seer?
 
 [02:27:48] Art Bell:  
 The Seer. This is another cell phone, isn't it?
@@ -1646,7 +1646,7 @@ Nope.
 Applying? Why not?
 
 [02:30:26] Caller 9:  
-I don't know. I don't know. I don't. I'm not too big a hurry to go into a place like that. To be honest with you.
+I don't know. I don't know. I don't. I'm not in too big a hurry to go into a place like that, to be honest with you.
 
 [02:30:32] Art Bell:  
 I see.
@@ -1673,13 +1673,13 @@ I'm with you. I wouldn't go on.
 I wouldn't either. I'm with you.
 
 [02:31:17] Art Bell:  
-Have you seen the Weakest Link?
+Have you seen The Weakest Link?
 
 [02:31:21] Caller 9:  
 No.
 
 [02:31:21] Art Bell:  
-Oh, you haven't seen. Oh, you should check that out. There's the meanest lady in the world that runs that.
+Oh, you haven't seen it? Oh, you should check that out. There's the meanest lady in the world that runs that.
 
 [02:31:26] Caller 9:  
 Oh, that's why I don't like the show because I think I would if it was up to me, if I could ever meet her, I would probably say, you know, your catchphrase is the same thing that that Stalin and that the U.S. said to Churchill at Tehran, Malta. You are the weak Winston, you are the weakest link. Goodbye.
