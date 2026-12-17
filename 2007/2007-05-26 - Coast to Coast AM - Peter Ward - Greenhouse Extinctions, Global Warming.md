@@ -494,7 +494,7 @@ She kept me away.
 Oh no, no, no! Wait, there was a time. We were in the middle of. Oh, that's right. I remember. No, there was a guest on. Yes. And I was aware that you were on the line waiting, and I had an option to either answer the phone or not, J.C., and I chose not to.
 
 [00:38:40] Caller 13 (J.C.):  
-Not to, because I was going to shout down that disgustinger with my truth, and that's beside the point anyway. Because I want to address you about your fully you've fully ascended into the realm of food pornography, pizza punch pornography, and I told you this was going to happen, people. Oh, that he would be on the forefront of doing this, and you have done it. You have unleashed. How dare you do this to America? Indulging and encouraging the butchery and gluttony among ours.
+Not to, because I was going to shout down that disgustinger with my truth, and that's beside the point anyway. Because I want to address you about your fully you've fully ascended into the realm of food pornography, pizza punch pornography, and I told you this was going to happen, people. Oh, that he would be on the forefront of doing this, and you have done it. You have unleashed. How dare you do this to America? Indulging and encouraging the debauchery and gluttony among ours.
 
 [00:39:13] Art Bell:  
 Gluttony, huh?
@@ -533,7 +533,7 @@ Ah, you betcha. Listen, Peter, I know you're going to be talking a lot about CO2
 Yeah, I got some gas on the mind.
 
 [00:41:08] Art Bell:  
-Gas on the mind. I read a story in the first hour that shocked me, and it's from `cnn.com`. I have a feeling it came-I believe it came from England through Reuters. It says the Southern Ocean around Antarctica is so loaded with carbon dioxide, it can barely absorb any more. So more of the gas will stay in the atmosphere to warm up the planet. Now, the scientist who found this says human activity is the main culprit. Corinne Le Quéré, something like that, saying she didn't expect this phenomena to be apparent for decades, but apparently, Antarctica is simply loaded. It's carbon sink, and it's now loaded with CO2 to the point that it can't hold any more. A quote here is: "A possibility that in a warmer world, the Southern Ocean, the strongest ocean sink for CO2, is weakening, and is certainly a cause for concern." Had you read that?
+Gas on the mind. I read a story in the first hour that shocked me, and it's from `cnn.com`. I have a feeling it came-I believe it came from England through Reuters. It says the Southern Ocean around Antarctica is so loaded with carbon dioxide, it can barely absorb any more. So more of the gas will stay in the atmosphere to warm up the planet. Now, the scientist who found this says human activity is the main culprit. Corinne Le Quéré, something like that, saying she didn't expect this phenomenon to be apparent for decades, but apparently, Antarctica is simply loaded. It's carbon sink, and it's now loaded with CO2 to the point that it can't hold any more. A quote here is: "A possibility that in a warmer world, the Southern Ocean, the strongest ocean sink for CO2, is weakening, and is certainly a cause for concern." Had you read that?
 
 [00:42:12] Peter Ward:  
 No, but I've been following it from another point of view. The Northern Ocean, as you know, cold water takes more CO2 than warm. The Northern Oceans in the Arctic have taken on so much CO2 that their acidity has risen to the point that all the small, tiny little mollusks called pteropods, which are the base of the food chain, their shells are being etched off their back. It's so acid that the marine mollusks can't secrete calcium carbonate shells. That's trouble. I hadn't heard about the Southern Ocean, but it's just more food, more more wood on the fire here.
@@ -659,7 +659,7 @@ Well, again, I go back to this story. Most of these stories have to come through
 I heard about it yesterday from a number of the websites and
 
 [00:54:01] Art Bell:  
-Antarctica,
+Antarctica?
 
 [00:54:02] Peter Ward:  
 I was outraged to hear about it this morning. But it is true. You're absolutely correct. I can confirm that.
