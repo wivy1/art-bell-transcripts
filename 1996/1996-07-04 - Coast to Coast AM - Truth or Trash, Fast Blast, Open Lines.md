@@ -1812,7 +1812,7 @@ Oh, it's too sick of a thought. I'm going to say trash.
 [01:20:50] Art Bell:  
 Trash. All right. It's something you would not hope to be true.
 
-[01:20:53] Unknown Speaker 2:  
+[01:20:53] Caller 49:  
 No.
 
 [01:20:54] Art Bell:  
