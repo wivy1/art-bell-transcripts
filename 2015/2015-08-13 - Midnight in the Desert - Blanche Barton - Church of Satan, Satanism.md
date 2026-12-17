@@ -1389,7 +1389,7 @@ Okay. What is the policy of the Church of Satan regarding the afterlife?
 Okay.
 
 [02:15:37] Blanche Barton:  
-Our policy is that we don't know that there's not, you know, enough evidence to prove that there is an afterlife, and since we can only assume that there is not, it's better to err in the direction that there is not, and get the most out of every breath that you have right now, today, here and now, because you don't know what's afterwards, and you don't know when it'll end.
+Our policy is that we don't know, that there's not, you know, enough evidence to prove that there is an afterlife, and since we can only assume that there is not, it's better to err in the direction that there is not, and get the most out of every breath that you have right now, today, here and now, because you don't know what's afterwards, and you don't know when it'll end.
 
 [02:16:04] Caller 16 (Barbara):  
 I see. So then you don't believe that Anton is anywhere right now? You don't think his life went on?
@@ -1410,7 +1410,7 @@ I am sure.
 I'm open to suggestions, and I'd love that to be true, but I don't have enough evidence to believe that right now.
 
 [02:16:33] Art Bell:  
-All right, we are at the end of the program. I just have no more time. I wish I did. It just flew by, Blanche Barton. Thank you so very much. If you people want to know more, you would recommend they go where?
+All right, we are at the end of the program. I just have no more time. I wish I did. It just flew by, Blanche Barton. Thank you so very much. If people want to know more, you would recommend they go where?
 
 [02:16:46] Blanche Barton:  
 To `churchofsatan.com`. That's a wonderful portal for a lot of information there, and even about 666 and what that means to us.
