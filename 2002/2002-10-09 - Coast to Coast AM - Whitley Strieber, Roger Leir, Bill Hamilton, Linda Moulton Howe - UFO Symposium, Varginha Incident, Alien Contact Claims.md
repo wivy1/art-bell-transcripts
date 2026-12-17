@@ -1055,7 +1055,7 @@ Okay, I have a case.
 Not even by a claw.
 
 [01:31:59] Roger Leir:  
-Have a case which I've been working on, Art, for a couple of years. That's probably got the most physical evidence of any abduction case on record ever written in a book, either by Bud Hopkins or David Jacobs or Carpenter, or John Mack, or anybody else,
+Have a case which I've been working on, Art, for a couple of years. That's probably got the most physical evidence of any abduction case on record ever written in a book, either by Budd Hopkins or David Jacobs or Carpenter, or John Mack, or anybody else,
 
 [01:32:17] Whitley Strieber:  
 Even Whitley Strieber.
