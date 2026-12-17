@@ -165,7 +165,7 @@ Steven Spielberg in this movie. Something very similar close to that place. We t
 Yes.
 
 [00:28:57] Jaime Maussan:  
-And then we will have warmer waters because it's reacting very different than what we know in the past. This El Nino was going to be over in May or June, and now we know it's very strong again, and we know that the whole year ' 98 is going to be bad, and we don't know what is going to happen next year. Then we have something very different than we had in the past. Then we have to analyze this very small possibility, but this is a very disturbing possibility.
+And then we will have warmer waters because it's reacting very different than what we know in the past. This El Nino was going to be over in May or June, and now we know it's very strong again, and we know that the whole year '98 is going to be bad, and we don't know what is going to happen next year. Then we have something very different than we had in the past. Then we have to analyze this very small possibility, but this is a very disturbing possibility.
 
 [00:29:27] Whitley Strieber:  
 You're saying,

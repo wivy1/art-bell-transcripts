@@ -1396,7 +1396,7 @@ Hi there. I'm Terry in San Antonio.
 Yes. Oh, San Antonio. Oh, there's a wonderful ghost story from San Antonio. But go right ahead, sir.
 
 [02:44:42] Caller 16 (Terry):  
-This occurred in 1973. I was 13 years old. Summer of ' 73. A year before that, my father had passed away, and in January of ' 73, my brother had committed suicide. My other two brothers, who were still at home, were out for the night. It was just my mother and myself at home. I was in my bed near midnight and looking out the window at the stars. At the foot of my bed was a chair that my mother had placed some freshly laundered pants in, folded and laundered. And about midnight, I felt like someone had walked into my room and was watching me.
+This occurred in 1973. I was 13 years old. Summer of '73. A year before that, my father had passed away, and in January of '73, my brother had committed suicide. My other two brothers, who were still at home, were out for the night. It was just my mother and myself at home. I was in my bed near midnight and looking out the window at the stars. At the foot of my bed was a chair that my mother had placed some freshly laundered pants in, folded and laundered. And about midnight, I felt like someone had walked into my room and was watching me.
 
 [02:45:22] Art Bell:  
 Sure, I know the feeling.

@@ -374,7 +374,7 @@ It is, and I need to make note of this. Art, it's from Carrie in Arizona. The re
 Well, not quite, but you're close. Let me try to explain this again so people can visualize.
 
 [00:24:19] Art Bell:  
-Well, if I'm correct, a year from now or in ' 99, I think you said we'll be up at 300 miles.
+Well, if I'm correct, a year from now or in '99, I think you said we'll be up at 300 miles.
 
 [00:24:25] Richard C. Hoagland:  
 We will be in a circular orbit of 300 miles, so you're not going to pass as close directly over Cydonia.

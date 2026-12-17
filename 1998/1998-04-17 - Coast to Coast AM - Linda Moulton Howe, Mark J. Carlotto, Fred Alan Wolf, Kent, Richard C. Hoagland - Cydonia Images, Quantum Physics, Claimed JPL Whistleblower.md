@@ -1627,7 +1627,7 @@ Total of six years.
 Six years. All right. And how long ago did you get out, by the way?
 
 [02:17:16] Kent (recording):  
-I got out in April of ' 85.
+I got out in April of '85.
 
 [02:17:19] Art Bell (recording):  
 April of '85. All right. What did you do after you got out?

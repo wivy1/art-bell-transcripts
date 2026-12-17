@@ -1936,7 +1936,7 @@ My brother and I both saw it. I was about four or five. My brother's three and a
 Do you think he knew? Do you think he knew that you could see him?
 
 [03:17:55] Caller 23:  
-No, this is how why it gets good. Exactly. There's more to this. So we see a ghost. We can see he's wearing a suit. He's got you know a loose style, like old style suit, you know, like the ' 40s or whatever.
+No, this is how why it gets good. Exactly. There's more to this. So we see a ghost. We can see he's wearing a suit. He's got you know a loose style, like old style suit, you know, like the '40s or whatever.
 
 [03:18:06] Art Bell:  
 Sure.
