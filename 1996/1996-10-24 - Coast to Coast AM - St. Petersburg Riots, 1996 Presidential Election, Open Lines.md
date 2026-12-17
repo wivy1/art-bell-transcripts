@@ -3626,7 +3626,7 @@ How about Jimir? This is just basically ribbit backwards.
 [02:49:44] Art Bell:  
 Jimir. If I hear frogs sounding like that, I'm gone.
 
-[02:49:49] Unknown Speaker 6:  
+[02:49:49] Caller 50 (Raleigh):  
 Okay.
 
 [02:49:53] Art Bell:  
