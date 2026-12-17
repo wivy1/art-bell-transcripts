@@ -1074,9 +1074,7 @@ This
 Clinton, there hasn't made any sense since
 
 [01:20:12] Caller 16:  
-He's
-
-Been in in office.
+He's been in in office.
 
 [01:20:14] Art Bell:  
 Well, that's a different argument.
@@ -1622,9 +1620,7 @@ Hello.
 Hello.
 
 [01:51:41] Caller 24:  
-I
-
-Can't believe I got through.
+I can't believe I got through.
 
 [01:51:43] Art Bell:  
 Maybe you didn't. Maybe maybe it's maybe it's a lie.
