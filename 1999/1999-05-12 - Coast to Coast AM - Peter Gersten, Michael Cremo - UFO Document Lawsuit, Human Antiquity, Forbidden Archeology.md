@@ -211,7 +211,7 @@ It's like living- we're living in two different realities. It's like Wizard of O
 I know.
 
 [00:18:15] Peter Gersten:  
-It's amazing. I think we have to look at that. So any kind of attention that we bring to that, who knows? If the universe wants certain things to happen, then we will get a favorable judge. Maybe there will be a slip up. Maybe somebody make a mistake. Maybe they'll dismiss my case.
+It's amazing. I think we have to look at that. So any kind of attention that we bring to that, who knows? If the universe wants certain things to happen, then we will get a favorable judge. Maybe there will be a slip up. Maybe somebody will make a mistake. Maybe they'll dismiss my case.
 
 [00:18:29] Art Bell:  
 But again, skeptical old me. Let's say that you get a judge who believes every word of, let's say, the triangle argument, and the judge orders an absolute thorough search or whatever.
@@ -1051,7 +1051,7 @@ Yeah, they were. They appeared in the book that was published by Dr. J.D. Whitne
 I've got you. So we've got them. In other words, we know they exist.
 
 [01:35:04] Michael Cremo:  
-Yeah. Oh yeah, the objects definitely are there, and he said he placed them, and you know, with the University of California at Berkeley back in the last century when it first opened up. So, you know, they- any case, when these scientists learned that this program was going to be aired again, they went to the General Electric Company.
+Yeah. Oh yeah, the objects definitely are there, and he said he placed them, and you know, with the University of California at Berkeley back in the last century when it first opened up. So, you know, they- in any case, when these scientists learned that this program was going to be aired again, they went to the General Electric Company.
 
 [01:35:26] Art Bell:  
 Yes.
@@ -1249,7 +1249,7 @@ But mind-
 Pretty much sacks of water, actually.
 
 [01:46:06] Michael Cremo:  
-Yeah. Now, mind is something else. Now, here you get into another whole hidden area of science. I would call the hidden history of physics. Say, most people don't know this, but say for example, Marie Curie and her husband Pierre Curie got the Nobel Prize for discovering radium.
+Yeah. Now, mind is something else. Now, here you get into another whole hidden area of science that I would call the hidden history of physics. Say, most people don't know this, but say for example, Marie Curie and her husband Pierre Curie got the Nobel Prize for discovering radium.
 
 [01:46:26] Art Bell:  
 Right.
@@ -1501,7 +1501,7 @@ Because they so deeply believe that human beings didn't exist at that time, and 
 Don't bother me with the facts. Just give me the best wild explanation you can come up with, and I'll embrace it.
 
 [02:05:57] Michael Cremo:  
-Right. I thought it was very- well, I don't think it was so strange, but as you can imagine, I think I was the only person there that had enough sense to ask that very obvious question.
+Right. And I thought it was very- well, I don't think it was so strange, but as you can imagine, I think I was the only person there that had enough sense to ask that very obvious question.
 
 [02:06:08] Art Bell:  
 Sure.
@@ -1513,7 +1513,7 @@ Now this came up. Now this is really funny. A couple of weeks later, I was in Jo
 Sure.
 
 [02:07:10] Michael Cremo:  
-And then he said, "Well, scientists- sometimes even scientists say crazy things that aren't true." And I felt like saying, "Yeah, like you too." So we have quite a shouting match there on South African radio. It's a lot of fun.
+And then he said, "Well, scientists- sometimes even scientists say crazy things that aren't true." And I felt like saying, "Oh, yeah, like you too." So we have quite a shouting match there on South African radio. It's a lot of fun.
 
 [02:07:28] Art Bell:  
 Yeah, talk radio is new in South Africa. It's actually been going a little longer in Johannesburg than it has in Cape Town, but it's quite active in Johannesburg, and it's kind of interesting because African people are not used to being able to speak out for- So for a long time, when they began talk radio over there, nobody would call a talk station and say anything controversial because they thought somebody would come and kill them.
@@ -1765,7 +1765,7 @@ To you on KWHN 1320.
 That's the one.
 
 [02:28:26] Caller 2 (Bill):  
-Hey, Michael, I am fascinated by your research. I first came across your work in a Strange Magazine. I'm an artist, and I provide illustrations for Strange. And I've since gotten into illustrating for cryptozoologist Loren Coleman and Karl Shuker. Are you familiar with either of their work?
+Hey, Michael, I am fascinated by your research. I first came across your work in Strange Magazine. I'm an artist, and I provide illustrations for Strange. And I've since gotten into illustrating for cryptozoologist Loren Coleman and Karl Shuker. Are you familiar with either of their work?
 
 [02:28:47] Michael Cremo:  
 Not directly, no, and I've never seen Strange Magazine either.
@@ -2076,7 +2076,7 @@ And their best case didn't stand up. Now, I think what you're saying may indicat
 And it's a point well made. But unfortunately, we are out of time. We have done the program, Michael. Your book, your latest book, is available generally in bookstores across the U.S.?
 
 [02:53:33] Michael Cremo:  
-That's right. It's called The Hidden History of the Human Race. It's in bookstores. I've also got a website that `mcremo.com` M-C-R-E-M-O. And just for some of your listeners who may be members of your chat clubs, you know, I'm going to be in Santa Cruz, San Diego, and Orange County soon to visit at those chat clubs. But the details are on that website if they want to check that out.
+That's right. It's called The Hidden History of the Human Race. It's in bookstores. I've also got a website at `mcremo.com`, M-C-R-E-M-O. And just for some of your listeners who may be members of your chat clubs, you know, I'm going to be in Santa Cruz, San Diego, and Orange County soon to visit at those chat clubs. But the details are on that website if they want to check that out.
 
 [02:53:59] Art Bell:  
 All right. Well, it has been another really, really, really fascinating intellectual evening, and-
