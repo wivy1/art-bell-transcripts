@@ -1157,7 +1157,7 @@ Mhm. Yeah, you're describing the Shapeshifter.
 A Shapeshifter. Thank you. Thank you. Right. Mhm. I'm telling you that I hold up my right hand. As God is my witness, that was the result again and again and again and again. How can that be?
 
 [01:18:01] Dean Radin:  
-Well, you've described a software program where the randomness was not true randomness. It wasn't based on noise; was based on an algorithm in the software.
+Well, you've described a software program where the randomness was not true randomness. It wasn't based on noise. It was based on an algorithm in the software.
 
 [01:18:13] Art Bell:  
 Right.
@@ -2120,10 +2120,10 @@ No, but you wrote the book.
 I wrote the book. Yes, yes. I think the feedback I've gotten since this book has been published has been overwhelmingly positive, and I've been primarily interested in scientific feedback from scientists. And even there, there are a lot of people writing saying, "I had no idea that there is as much evidence and that it is as positive as I've been able to show." So the book is continuing to do well, and I'm currently working on what will either be the second edition or a brand new book.
 
 [02:36:01] Art Bell:  
-Your present book is it available? I don't know in bookstores or on `Amazon.com` or-
+Your present book, is it available, I don't know, in bookstores or on `amazon.com` or...
 
 [02:36:07] Dean Radin:  
-You can get it within a day or two from Amazon or any bookstore can order it.
+You can get it within a day or two from Amazon, or any bookstore can order it.
 
 [02:36:11] Art Bell:  
 Okay, okay. A lot of people are going to want to read what you have written, The Conscious Universe: The Scientific Truth of Psychic Phenomena, and you can get it at `Amazon.com` at a steep discount. No doubt. I don't know how they stay in business doing what they do, but.
@@ -2132,7 +2132,7 @@ Okay, okay. A lot of people are going to want to read what you have written, The
 Well, so you better buy it now.
 
 [02:36:27] Art Bell:  
-You better buy it now. I really, really, really want to thank you for being here tonight, and I hope that you will come back and do this with us again. I have great mixed feelings about what we've talked about tonight, and I suppose that's a healthy. I hope that's a healthy thing, Doctor. Thank you.
+You better buy it now. I really, really, really want to thank you for being here tonight, and I hope that you will come back and do this with us again. I have great mixed feelings about what we've talked about tonight, and I suppose that's a healthy... I hope that's a healthy thing, Doctor. Thank you.
 
 [02:36:48] Dean Radin:  
 You're welcome.
