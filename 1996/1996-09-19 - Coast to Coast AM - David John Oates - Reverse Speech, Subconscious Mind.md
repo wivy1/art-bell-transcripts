@@ -2492,10 +2492,10 @@ The sing-songy portion of it. That's what made me uncomfortable. You can tell th
 You can tell when you're getting a reverse speech message. Message, boy, I'm having trouble myself because it is sing-songy, and yes, I clearly heard that.
 
 [02:26:37] Caller 13:  
-And that made me. It just about had a, I don't know, an evil ring to it. And I and I don't want to. That's only kind of. That's the only words I can come up with. It or an uncomfortable. It it it made the hair on my arms stand up. The sing-songy portion of
+And that made me. It just about had a, I don't know, an evil ring to it. And I and I don't want to. That's only kind of. That's the only words I can come up with. It or an uncomfortable. It made the hair on my arms stand up. The sing-songy portion of it.
 
 [02:26:54] Art Bell:  
-It. Yes, I understand.
+Yes, I understand.
 
 [02:26:56] Caller 13:  
 Very uncomfortable. I wonder if any of the other listeners got that.
