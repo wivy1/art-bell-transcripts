@@ -8,7 +8,7 @@
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:01:23] Art Bell:  
-I wonder which seven horses he's singing about. Seven horses seem to be on the mark. Wonder if they'd be night riders. Good morning, everybody. Coming up in a moment, Stanton Friedman. Actually, Doctor Stanton Friedman, nuclear physicist, born in New Jersey, July 29, 1934, named valedictorian of his 1951 Linden, New Jersey high school class. You know that figures, and spent two years at Rutgers University in New Brunswick, New Jersey, before switching to the University of Chicago in '53. Received his B.S. and M.S. degrees in physics from U.C. in 1955 and '56, where Carl Sagan was a classmate. He worked for 14 years as a nuclear physicist for such companies as GE, General Motors, Westinghouse, TRW, Aerojet General Nucleonics, McDonnell Douglas, on such advanced, highly classified, eventually canceled projects as nuclear aircraft, fission, and fusion rockets, and nuclear power plants for space. Since 1967, he's lectured on the topic, "Flying Saucers Are Real," at more than 600 colleges and over 100 professional groups in 50 states, nine Canadian provinces, England, Italy, Germany, Holland, France, Finland, Brazil, Australia, Korea, Mexico, Turkey, Argentina, and Israel. Published more than 70 papers on UFOs, besides his dozens of conventional articles, has appeared on hundreds of radio and TV shows. They include the TNT Larry King UFO special in October first, out in the middle of nowhere. Remember that one? '94. Nightline, Sally Jessy Raphael, Unsolved Mysteries, Entertainment Tonight, Lisa, Sightings, and you know, just on and on. All of them. Stan is the original civilian investigator of the Roswell incident, who co-authored Crash at Corona, and instigated the Unsolved Mysteries Roswell program. Was heavily involved in both the '79 documentary UFOs Are Real, and the '93 and '96 videos, Flying Saucers Are Real. His new interactive CD-ROM UFOs: The Real Story was published in 1996. Top Secret/MAJIC, Marlowe and Company, New York, 1996, his explosive book about the Majestic 12 group, established in 1947 by President Truman to deal with crash saucers, includes classified documents never before published. It's already in its sixth printing, so that would be the shadow of the shadow government, eh? Stan anchored the affirmative team in October of 1995 debate at Oxford University. This House believes that intelligent alien life has visited planet Earth, garnering 60 percent. That's pretty good, of the member vote. Now I know Stan would really like to debate one of my other guests. That would be Seth Shostak of SETI, and he calls it a "Silly Effort To Investigate". So we're going to talk with Stan about all of this and a new discovery. I've got a breaking news story from Reuters, which we will ask Stan a little bit about, and so much more as the night progresses, which it is about to do. Well, first of all, I would like to welcome Stanton Friedman to the program. Stanton, welcome. Good to hear you again.
+I wonder which seven horses he's singing about. Seven horses seem to be on the mark. Wonder if they'd be night riders. Good morning, everybody. Coming up in a moment, Stanton Friedman. Actually, Doctor Stanton Friedman, nuclear physicist, born in New Jersey, July 29, 1934, named valedictorian of his 1951 Linden, New Jersey high school class. You know that figures, and spent two years at Rutgers University in New Brunswick, New Jersey, before switching to the University of Chicago in '53. Received his B.S. and M.S. degrees in physics from U.C. in 1955 and '56, where Carl Sagan was a classmate. He worked for 14 years as a nuclear physicist for such companies as GE, General Motors, Westinghouse, TRW, Aerojet General Nucleonics, McDonnell Douglas, on such advanced, highly classified, eventually canceled projects as nuclear aircraft, fission, and fusion rockets, and nuclear power plants for space. Since 1967, he's lectured on the topic, "Flying Saucers Are Real," at more than 600 colleges and over 100 professional groups in 50 states, nine Canadian provinces, England, Italy, Germany, Holland, France, Finland, Brazil, Australia, Korea, Mexico, Turkey, Argentina, and Israel. Published more than 70 papers on UFOs, besides his dozens of conventional articles, has appeared on hundreds of radio and TV shows. They include the TNT Larry King UFO special in October first, out in the middle of nowhere. Remember that one? '94. Nightline, Sally Jessy Raphael, Unsolved Mysteries, Entertainment Tonight, Leeza, Sightings, and you know, just on and on. All of them. Stan is the original civilian investigator of the Roswell incident, who co-authored Crash at Corona, and instigated the Unsolved Mysteries Roswell program. Was heavily involved in both the '79 documentary UFOs Are Real, and the '93 and '96 videos, Flying Saucers Are Real. His new interactive CD-ROM UFOs: The Real Story was published in 1996. Top Secret/MAJIC, Marlowe and Company, New York, 1996, his explosive book about the Majestic 12 group, established in 1947 by President Truman to deal with crashed saucers, includes classified documents never before published. It's already in its sixth printing, so that would be the shadow of the shadow government, eh? Stan anchored the affirmative team in October of 1995 debate at Oxford University. This House believes that intelligent alien life has visited planet Earth, garnering 60%. That's pretty good, of the member vote. Now I know Stan would really like to debate one of my other guests. That would be Seth Shostak of SETI, and he calls it a "Silly Effort To Investigate". So we're going to talk with Stan about all of this and a new discovery. I've got a breaking news story from Reuters, which we will ask Stan a little bit about, and so much more as the night progresses, which it is about to do. Well, first of all, I would like to welcome Stanton Friedman to the program. Stanton, welcome. Good to hear you again.
 
 [00:08:46] Stanton T. Friedman:  
 Glad to be back again.
@@ -359,10 +359,10 @@ Yeah.
 Yeah. Well, now all of a sudden it seems Drudge broke it, and it's in Time. And the story is, let's see, ten kiloton warhead possibly in the U.S. developing. Let's see, October bulletin said Al Qaeda terrorists thought to have ten kiloton nuclear weapon to be smuggled into New York City, and it goes on and on and on. That they got it from a Russian arsenal. Blah blah blah blah. Well, I wonder if this was the source of one of the non-specific warnings. This was back in October.
 
 [00:35:50] Stanton T. Friedman:  
-Sounds reasonable to
+Sounds reasonable to me.
 
 [00:35:52] Art Bell:  
-Me. That's what I thought too.
+That's what I thought too.
 
 [00:35:53] Stanton T. Friedman:  
 I've been saying for years the biggest threat to peace on the planet, aside from the idiots, is the huge stockpile of nuclear weapon stuff in the Soviet Union being guarded by people who often aren't being paid?
@@ -896,7 +896,7 @@ All right, hold on. Stan Friedman is my guest. He's a nuclear physicist. We're d
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [01:15:33] Art Bell:  
-Good morning, Stanton Friedman is a nuclear physicist with a very serious pedigree, and he is a supporter of ufology, there is no question about that, and therefore, I, you know, there are so many things that we can become locked into talking about. But I want to bore in on two very important current things before I forget them. One is the recent flap down here in the U.S. in Ohio, and then this incredible forty-two percent increase in UFO sightings up there where Stan is now. Pick your poison. Which one would you like to begin with?
+Good morning, Stanton Friedman is a nuclear physicist with a very serious pedigree, and he is a supporter of ufology, there is no question about that, and therefore, I, you know, there are so many things that we can become locked into talking about. But I want to bore in on two very important current things before I forget them. One is the recent flap down here in the U.S. in Ohio, and then this incredible 42% increase in UFO sightings up there where Stan is now. Pick your poison. Which one would you like to begin with?
 
 [01:16:14] Stanton T. Friedman:  
 Let me give my website out just so people can find me.
@@ -1112,16 +1112,16 @@ The report you cannot get.
 Yeah, I mean, does that make any sense? No, no, it doesn't to me.
 
 [01:23:48] Art Bell:  
-No, it doesn't. No, all right. So that's on your website. Everybody can make it there. We've got a link up for that long address you gave, Stanton. A forty-two percent increase in sightings where you are in Canada, what's going on there?
+No, it doesn't. No, all right. So that's on your website. Everybody can make it there. We've got a link up for that long address you gave, Stanton. A 42% increase in sightings where you are in Canada, what's going on there?
 
 [01:24:02] Stanton T. Friedman:  
-Nothing especial, except we got more investigators and people are more likely to report now. You know, I check all my audiences are all over the world, and typically at the end of my lecture, never at the beginning. Ten percent of the people believe they've seen a flying saucer. I defined it earlier in my lecture. Then I ask, "How many of you reported what you saw?" Ninety percent of the hands go down. Biggest reason they think I was some kind of a nut. Fear of ridicule, in other words.
+Nothing especial, except we got more investigators and people are more likely to report now. You know, I check all my audiences are all over the world, and typically at the end of my lecture, never at the beginning. 10% of the people believe they've seen a flying saucer. I defined it earlier in my lecture. Then I ask, "How many of you reported what you saw?" 90% of the hands go down. Biggest reason they think I was some kind of a nut. Fear of ridicule, in other words.
 
 [01:24:33] Art Bell:  
 So you think that is changing, and that accounts for the increase. But then why in Canada? Why not here?
 
 [01:24:39] Stanton T. Friedman:  
-Because maybe the press is coming around a little bit. Let me give you an example: that right here in beautiful New Brunswick, very heavily forested part of the world, ninety-two percent covered with trees. This is not desert up here.
+Because maybe the press is coming around a little bit. Let me give you an example: that right here in beautiful New Brunswick, very heavily forested part of the world, 92% covered with trees. This is not desert up here.
 
 [01:24:51] Art Bell:  
 I understand.
@@ -1229,7 +1229,7 @@ So what I'm saying is this: that sightings go on all the time, but how do you fi
 You're right.
 
 [01:29:52] Stanton T. Friedman:  
-You know, so it's not. I mean, 42 percent increase is big. You know, admittedly, but it's understandable. I mean, I've been out there, and how many people have told me this is the first time I've ever told anybody.
+You know, so it's not. I mean, 42% increase is big. You know, admittedly, but it's understandable. I mean, I've been out there, and how many people have told me this is the first time I've ever told anybody.
 
 [01:30:07] Art Bell:  
 I know,
@@ -1292,7 +1292,7 @@ Oh, India and Pakistan. Yes. Huh. And so, war, war, war everywhere.
 Yeah.
 
 [01:33:29] Art Bell:  
-What do you think? Do you think that just as long as we kill only ourselves and don't come outward, that'll be all right, and they'll just let it go, even to the point of destruction of the entire planet? Or do you think they do you think they would step in?
+What do you think? Do you think that just as long as we kill only ourselves and don't come outward, that'll be all right, and they'll just let it go, even to the point of destruction of the entire planet? Or do you think they would step in?
 
 [01:33:44] Stanton T. Friedman:  
 I think they might if we're talking about the planet. Because again, I think we might be resources. We could be somebody's colony. Could have been a penal colony. That's why we're all so nasty to each other. You know, dump all the bad boys and girls here. The Devil's Island of this corner of the galaxy.
@@ -1871,7 +1871,7 @@ Joe from Boston. Hi, Stanton.
 Hi.
 
 [02:16:56] Caller 6 (Joe):  
-I haven't talked to you in a long time, Stanton. There's something new out, and Art has touched on this, and he said, "Show me." Well, it's out. Have you heard of this new magnetic generator? It's called Free Power America. Have you heard of it? It's out. They have a number. They're giving away 16, I think 16 million. They're two thousand dollars. Eventually, you pay for them, but they're selling electricity back. They're taking applications and getting literature.
+I haven't talked to you in a long time, Stanton. There's something new out, and Art has touched on this, and he said, "Show me." Well, it's out. Have you heard of this new magnetic generator? It's called Free Power America. Have you heard of it? It's out. They have a number. They're giving away 16, I think 16 million. They're $2,000. Eventually, you pay for them, but they're selling electricity back. They're taking applications and getting literature.
 
 [02:17:18] Art Bell:  
 Yeah, I've seen it, but I've seen the ads for it. I don't know whether Stanton has or not.
@@ -2045,4 +2045,4 @@ Night, Stanton.
 Good night.
 
 [02:22:32] Art Bell:  
-Thank you, Stanton Friedman. And now you're free to call his 800 number. Well, during the day anyway, which it probably almost is there now. That's 1-877-457-0232. From the high desert, I'm Art Bell. Tada.
+Thank you, Stanton Friedman. And now you're free to call his 800 number. Well, during the day anyway, which it probably almost is there now. That's 1-877-457-0232. From the high desert, I'm Art Bell. Ta-ta.
