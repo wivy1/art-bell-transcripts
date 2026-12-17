@@ -730,10 +730,10 @@ Well, literally, I was carrying it because if I say dragging,
 People the thermal blanket would have been torn to shreds, and they're right.
 
 [01:12:04] Art Bell:  
-I see you've been interrogated on the story before,
+I see you've been interrogated on the story before.
 
 [01:12:07] Jonathan Reed:  
-Art. I have lived with it for seventeen years.
+Art, I have lived with it for seventeen years.
 
 [01:12:12] Art Bell:  
 I'm sure,
