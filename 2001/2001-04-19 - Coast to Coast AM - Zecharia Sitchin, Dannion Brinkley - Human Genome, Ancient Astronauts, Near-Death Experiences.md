@@ -1022,7 +1022,7 @@ Yeah.
 Which I guess indicates that when you talk to people about NDEs who have just had very short NDEs, maybe they don't collect near the, you know, the depth of knowledge that somebody who was away as long as you were.
 
 [01:17:12] Dannion Brinkley:  
-Right. I mean, you know, it's become what made Dannion the legend is I have a good memory, and I was trying to figure out what the hang this was, and how to survive it, you know how to survive it even on the other side, Art. It was you know it was always to come back and build centers. You know this has always been the mission. Why I keep coming back? You know it goes. It's not just an event where I come back and I'm lost and I don't know what I'm supposed to do and all that. But it's always been to understand these things.
+Right. I mean, you know, it's become what made Dannion the legend is I have a good memory, and I was trying to figure out what the hang this was, and how to survive it, you know how to survive it even on the other side, Art. It was you know it was always to come back and build centers. You know, this has always been the mission, why I keep coming back. You know it goes. It's not just an event where I come back and I'm lost and I don't know what I'm supposed to do and all that. But it's always been to understand these things.
 
 [01:17:42] Art Bell:  
 Well, take me from this blue-gray sort of foggy place and looking at your hand. I mean, then what?
@@ -1049,16 +1049,16 @@ Yeah.
 Now this is where my mind- then I hear these chimes. I hear these tones, these frequencies, or this tone elevation, and it was like a series of chimes. And then this darkness, it begins to form. It wasn't blue-gray anymore. It was. It's like gold dust or silver dust spread in something like as the light turns, it sparkles or like in the discos we used to have that light at the top where it'd color all the room and the light would shine on it.
 
 [01:20:13] Art Bell:  
-Yeah, this was right after they said, "He's gone," and I take it at that point, you weren't seeing yourself or your consciousness of the ambulance and everything you talked about and cars near it and all the rest of it, that faded. That was gone.
+Yeah, this was right after they said, "He's gone," and I take it at that point, you weren't seeing yourself or your consciousness of the ambulance and everything you talked about and cars near it and all the rest of it. That faded, that was gone?
 
 [01:20:27] Dannion Brinkley:  
 That was gone.
 
 [01:20:28] Art Bell:  
-Gone. All right. Then-
+Gone. All right.
 
 [01:20:28] Dannion Brinkley:  
-I'm in a darker place, but it was moving whether I was moving or not. It had a rotation about it.
+Then I'm in a darker place, but it was moving whether I was moving or not. It had a rotation about it.
 
 [01:20:36] Art Bell:  
 Okay.
@@ -1067,7 +1067,7 @@ Okay.
 And it was moving whether I was moving or not. And when I, when you can take a deep breath, you know, when a lot of times when you go, right. That feeling of letting that breath out and total tranquility, and total calm, and I still didn't understand half the stuff that was going on, but total calm and tranquility, and then I moved down this tunnel, and as I move down this tunnel, and it's hard to put into words, but like an onion peeling away each layer.
 
 [01:21:06] Art Bell:  
-But a tunnel couldn't be black. A color that would have to be a perceived color to see a form of a tunnel, right?
+But a tunnel couldn't be black. A color... there would have to be a perceived color to see a form of a tunnel, right?
 
 [01:21:13] Dannion Brinkley:  
 Well, I perceived it as dark. I mean, I didn't look at the color.
@@ -1097,7 +1097,7 @@ Sure.
 It began to pull me, and as it began to pull me, it pulled me down this tunnel, and it didn't matter where I wanted to go or not. It was, I was now a part of this process of going down this tunnel, but I was comfortable with it. I was not- I mean, I want everybody to know because this is what's going to happen to them.
 
 [01:22:36] Art Bell:  
-Pretty interesting because you know, based on a lot of people's beliefs, if they were, you know, they perceived that they might be dead, and they were getting pulled down a dark tunnel, they might not think that they were necessarily headed in the right direction. But obviously, you were calm and comfortable with what was happening to you. Listen, we're at the top of the hour here already, so hold on, Dan.
+It's pretty interesting because, you know, based on a lot of people's beliefs, if they were, you know, they had perceived that they might be dead, and they were getting pulled down a dark tunnel, they might not think that they were necessarily headed in the right direction. But obviously, you were calm and comfortable with what was happening to you. Listen, we're at the top of the hour here already, so hold on, Dan.
 
 [01:23:03] Dannion Brinkley:  
 I'm here.
@@ -1187,7 +1187,7 @@ Yeah, no, I understand.
 So I enter this place and I'm looking around, and I'm feeling all kinds of different things. People have always tried to, you know, I've looked for years, Art, to find a word to describe what over there is like. And the best English word is "sensual." It's hard when you say it when you go to looking at the context everybody applies to that word when you look it up in an unabridged dictionary. It's the best definition that I know of. It was sensations, and it was a control sensation and a wonderment and-
 
 [01:29:56] Art Bell:  
-Sensual, euphoric. How far? Euphoria, past euphoria.
+Sensual, euphoric. How far? Euphoria, past euphoric.
 
 [01:30:02] Dannion Brinkley:  
 Yeah, ecstasy. You know, and you know, a sustained ecstasy. You know, not something out of context. Everybody, I'm not. Nothing but take it out of context.
@@ -1196,7 +1196,7 @@ Yeah, ecstasy. You know, and you know, a sustained ecstasy. You know, not someth
 Nothing around you but white light?
 
 [01:30:14] Dannion Brinkley:  
-The light had hue to it. It would be silvery. It had a almost a sky-blue hue to it. Like, but it was white. But it was like sky blue, a cloudless sky. But the part of it was living. It wasn't inanimate. It was like a fog or a mist, but you knew it was living, and it was a form of yourself. I knew that all that I saw, I was it, and it was me. And this is when I began to come, what I would say, come into a place of acceptance of whatever this was. And until that time, I would- there was a part of me that was fighting this. I didn't, you know, but it was still comfortable. It was still safe, and it was still wonderment, and it was fighting me, but it was still doing that. When this being appeared, as though it molded itself.
+The light had hue to it. It would be silvery. It had almost a sky-blue hue to it. Like, but it was white. But it was like sky blue, a cloudless sky. But the part of it was living. It wasn't inanimate. It was like a fog or a mist, but you knew it was living, and it was a form of yourself. I knew that all that I saw, I was it, and it was me. And this is when I began to come, what I would say, come into a place of acceptance of whatever this was. And until that time, I would- there was a part of me that was fighting this. I didn't, you know, but it was still comfortable. It was still safe, and it was still wonderment, and it was fighting me, but it was still doing that. When this being appeared, as though it molded itself.
 
 [01:31:06] Art Bell:  
 All right, now let me stop you right there. Brian asks, "Art, I beg you, I really do, please, if Dannion can, please have him describe the physical appearance of the beings that he saw, including the ones that presented the boxes." But this first encounter, Dannion, what did this look like?
