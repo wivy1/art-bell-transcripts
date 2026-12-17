@@ -239,7 +239,7 @@ And the second time was with part of the Schor Expedition.
 So, in other words, through ultrasound, and then now through X-ray as well. There's confirmation in both technologies that there is a chamber indeed under the Sphinx.
 
 [00:39:49] Boris Said:  
-Right. Now, what's in it? That's another story. I, I'm perfectly willing to accept that there's a library down there. But I think that I still believe that the obvious clue to the existence of an advanced technology is 500 feet above the earth and plain sight. I mean, you walk in there for six dollars and have a look at it and measure and test and do your heart's content. There's nothing secret about it. We just don't understand how to figure it out yet, like Rubik's cube or something. You know, if you don't know how to do it, you can't do it.
+Right. Now, what's in it? That's another story. I, I'm perfectly willing to accept that there's a library down there. But I think that I still believe that the obvious clue to the existence of an advanced technology is 500 feet above the earth in plain sight. I mean, you can walk in there for six dollars and have a look at it and measure and test to your heart's content. There's nothing secret about it. We just don't understand how to figure it out yet, like Rubik's cube or something. You know, if you don't know how to do it, you can't do it.
 
 [00:40:21] Art Bell:  
 All right, Boris. That's a good place to hold it. We'll be back after the top of the hour. Take a rest. It's going to be a very interesting night. There's no question about it. I'm Art Bell. This is Coast to Coast.
@@ -1016,7 +1016,7 @@ That's right. That's right.
 Well, you all big time then.
 
 [01:53:32] Boris Said:  
-I don't think that's what he had in mind. It happened, but we've laughed about it. I consider it a happy friend. We started off on the wrong foot, and we patched it up. And I tell you know, with all these stories about conspiracies and things, I have never seen any evidence of it.
+I don't think that's what he had in mind. It happened, but we've laughed about it. I consider Zahi a friend. We started off on the wrong foot, and we patched it up. And I tell you know, with all these stories about conspiracies and things, I have never seen any evidence of it.
 
 [01:53:50] Art Bell:  
 Well, the big rap against Doctor Hawass, and I'll give it to you, unless you comment, and you can dodge it if you want.
@@ -1100,7 +1100,7 @@ Absolutely.
 All right, then that's coming up next. Stand by. Interesting, huh? I'm Art Bell, and this is Coast to Coast AM.
 
 [02:03:02] Art Bell:  
-My guest is Boris Said. If you have questions about the pyramids, this is going to be your night. He'll be up in a moment to answer your questions, and I'll give you the rest of the phone numbers as well. After two years of absolute silence, Boris Said has spoken out. Now we're about to go to the lines, but Boris, I've got this question for you. Now that you've gone public, Doctor Schor is probably going to react in some manner. I'm sure, unknown for sure. But suppose Doctor Schor were to call me up and say, "Look, I want an opportunity speak out publicly." Would you be interested in speaking with Dr. Schor publicly?
+My guest is Boris Said. If you have questions about the pyramids, this is going to be your night. He'll be up in a moment to answer your questions, and I'll give you the rest of the phone numbers as well. After two years of absolute silence, Boris Said has spoken out. Now we're about to go to the lines, but Boris, I've got this question for you. Now that you've gone public, Doctor Schor is probably going to react in some manner. I'm sure, unknown for sure. But suppose Doctor Schor were to call me up and say, "Look, I want an opportunity to speak out publicly." Would you be interested in speaking with Dr. Schor publicly?
 
 [02:03:50] Boris Said:  
 You bet.
@@ -1826,7 +1826,7 @@ It is awesome. Yes, it is. Secret how he did it, but that's all I wanted to say.
 All right, that's good. No, that's a very good point. I'd love to have him on sometime. In the meantime, Coral Castle is an interesting question, Boris. Any idea how he might have built Coral Castle?
 
 [02:37:53] Boris Said:  
-None whatsoever. I know. I once went down there and interviewed a guy in connection. We were doing the Sphinx show, who claimed to have known him. He was a kind of a funny guy. He was blind drunk the whole time for the whole week. I was there. Every time I saw him, he was seemed to be further into it. But he used to say that he'd go over and visit. I guess the guy's name was Dennison, and every time he'd visit him, the guy would stop work, and every time he'd come back, there'd be something else moved into place. But nobody that I know has any idea how he moved the stuff. He couldn't have moved it with the tools that are on display down there. It's just physically impossible.
+None whatsoever. I know. I once went down there and interviewed a guy in connection when we were doing the Sphinx show, who claimed to have known him. He was a kind of a funny guy. He was blind drunk the whole time for the whole week. I was there. Every time I saw him, he was seemed to be further into it. But he used to say that he'd go over and visit. I guess the guy's name was Dennison, and every time he'd visit him, the guy would stop work, and every time he'd come back, there'd be something else moved into place. But nobody that I know has any idea how he moved the stuff. He couldn't have moved it with the tools that are on display down there. It's just physically impossible.
 
 [02:38:27] Art Bell:  
 So he may have had the same secret.
