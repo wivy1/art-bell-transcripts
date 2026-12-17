@@ -166,7 +166,7 @@ Gee, you know, I'm back to where I was back in '94. I don't have the clearest no
 In other words, they can go through things. They can go through.
 
 [00:13:21] Jose Escamilla:  
-They can go through the water, emerge into the ocean, come out of the ocean, and I don't know. They're just an incredible, incredible creature of some kind, other thing on the planet.
+They can go through the water, emerge into the ocean, come out of the ocean, and I don't know. They're just an incredible, incredible creature of some kind, unlike any other thing on the planet.
 
 [00:13:31] Art Bell:  
 And they can also apparently go into the earth and emerge from the earth, and they can apparently go through human beings and do so on a fairly regular basis. In fact, actually, they seem in some cases attracted to human beings. Or do you think that's just an artifact of the fact that when we're taking video, we're frequently taking it of human beings, so we see it near them?
@@ -268,7 +268,7 @@ Well, you know, a lot of the stuff that they've been filming had a mechanical lo
 I know. I've seen the photos. They do look like very high-performance aircraft of a type that we haven't built yet, is what they look like.
 
 [00:20:55] Jose Escamilla:  
-Right, and you know, under the cover of the sun, they've managed to pick up shots of that we would not ordinarily see with a naked eye, or filming in regular modes. There are a lot of things that they're filming that are definitely different than what we would expect to see. I mean,
+Right, and you know, under the cover of the sun, they've managed to pick up shots of things that we would not ordinarily see with a naked eye, or filming in regular modes. There are a lot of things that they're filming that are definitely different than what we would expect to see. I mean,
 
 [00:21:11] Art Bell:  
 But some of them could be rods, couldn't they?
@@ -319,7 +319,7 @@ All right, that's skyfish at `pacbell.net`.
 Exactly.
 
 [00:22:47] Art Bell:  
-All right, they can email you there now. Hopefully, everybody's rushing up and watching the streaming video because I really want to get the comments of some of the people who are seeing all of this. It's one of those things that you've got to see. But again, to describe it for the rest of the audience, these are creatures that are here now, all around us. How many rods would a person, for example, expect to see in any general area? In other words, I'm trying to get a sense or give the audience a sense how many of these creatures are around us and how close?
+All right, they can email you there now. Hopefully, everybody's rushing up and watching the streaming video because I really want to get the comments of some of the people who are seeing all of this. It's one of those things that you've got to see. But again, to describe it for the rest of the audience, these are creatures that are here now, all around us. How many rods would a person, for example, expect to see in any general area? In other words, I'm trying to get a sense or give the audience a sense of how many of these creatures are around us and how close?
 
 [00:23:19] Jose Escamilla:  
 There are hundreds of them. I can estimate right now that there are -
@@ -343,7 +343,7 @@ Yeah. I'm sitting here watching a rod underwater right now.
 Oh God, that is the most awesome shot. It was shot by National Geographic Explorer, and it was shot in the Yucatan Peninsula in an underground cave, underwater cave, and that's the best shot of a rod object that has the undulatory wave fins. As we've always said, this is the way they propel themselves in the skies and underwater. I mean, it's right there. I mean, it's the most incredible thing I've ever seen, and this tells us that there is a specimen out there for us, you know, to finally find or capture. Because you know, I've approached the Los Angeles Museum of Natural History. A lot of scientists, entomologists, have always said, "Well, we need a specimen to work with." Well, that video that you're seeing right now, Art, is proof that there are specimens out there of rods, and it's the most spectacular footage I've ever seen. I mean -
 
 [00:24:39] Art Bell:  
-It is proof. I mean, it is proof. Now, to me, the only question is, for example - appear to be intelligent to any degree? And if so, how do you document that?
+It is proof. I mean, it is proof. Now, to me, the only question is, for example, are they, or do they appear to be intelligent to any degree? And if so, how do you document that?
 
 [00:24:52] Jose Escamilla:  
 Okay.
@@ -382,7 +382,7 @@ Yeah.
 And, you know, I've said this before. There's really - I've got a cute cat thing up on my website right now. We just got up tonight, but I've said this before. How many of you out there who are cat fanciers, as you know I am, have seen your cat chase across the room at seemingly nothing? You know, it's like cat craziness. You know, they're making up things in their mind and chasing after them. Well, maybe they're not making up anything. Maybe they're just chasing something they see, and we don't. Is that?
 
 [00:26:14] Jose Escamilla:  
-I've got to tell you, Art. You know, the last time I was on your show was last July, July 18th last year, 17th or 18th last year. There was a gentleman out of Pennsylvania that videotaped his cat after you said, you know, cats jump at things. And guess what he caught? He caught a rod that his cat was jumping at.
+I've got to tell you something, Art. You know, the last time I was on your show was last July, July 18th last year, 17th or 18th last year. There was a gentleman out of Pennsylvania that videotaped his cat after you said, you know, cats jump at things. And guess what he caught? He caught a rod that his cat was jumping at.
 
 [00:26:32] Art Bell:  
 Oh, you're kidding!
@@ -589,7 +589,7 @@ That's true. We have them yellow, green, orange, red, dark brown, light brown, a
 All right, here's a man who goes on then to ask a couple of pretty interesting questions. If rods are alive, and they sure seem to be, then they must eat something. Is there any indication of what they eat?
 
 [00:43:27] Jose Escamilla:  
-Okay, this is one of the things that one of the entomologists and biologists was looking at says, "Look, in order for these things to burn the amount of energy they burn at such high velocities, they've got -"
+Okay, this is one of the things that one of the entomologists and biologists was looking at. He says, "Look, in order for these things to burn the amount of energy they burn at such high velocities, they've got -"
 
 [00:43:37] Art Bell:  
 To consume energy.
@@ -760,7 +760,7 @@ All right. Yes. Listen. You're exactly right, Jose. What we're going to do now i
 Okay.
 
 [00:53:13] Art Bell:  
-And when we come back from the break, I'm going to now open the lines, all my lines, to anybody who has seen the video. If you've seen the video and you have questions and you have comments, then I want you to call me right now. Everybody else, this is your chance to get a picture of what people who have actually now seen this think. We're continuing to run it on streaming video, so if you've seen it, call me. If you haven't seen it, just lay back and listen to those who have, because they're here. They're all around us, everywhere. I'm Art Bell. This is Coast-
+And when we come back from the break, I'm going to now open the lines, all my lines, to anybody who has seen the video. If you've seen the video and you have questions and you have comments, then I want you to call me right now. Everybody else, this is your chance to get a picture of what people who have actually now seen this think. We're continuing to run it on streaming video, so if you've seen it, call me. If you haven't seen it, just lay back and listen to those who have, because they're here. They're all around us, everywhere. I'm Art Bell. This is Coast to Coast AM.
 
 [00:54:30] Ross Mitchell:  
 To reach Art Bell in the Kingdom of Nye, from West of the Rockies, dial one.
@@ -1675,7 +1675,7 @@ I am going to do that, and this video is going to nail it on the head. I mean, I
 Okay, from a listener: "Hi, Art and Jose. This is Woody in San Diego. Amazing video. The only way that I can describe these things are by imagining a stretched out jellyfish that is then flattened. The undulating wave-like motions that it uses to move through the air are amazing. I'm also astounded at the size of these things. Now, I expected them to be about the size of a bee at most, but these things are big. It's hard to believe that we don't notice them. Yeah, I've studied environmental science at the University of California, and I'm extremely interested in determining the niche that these creatures fill in our environment."
 
 [01:42:02] Jose Escamilla:  
-Thank you. One of the best connotations behind this because that's the same feeling we have. You know, the underwater footage taken by National Geographic Explorer was brought to us by a guy named Edward Lopez out of New York. Who, you know, he can't go out skyfishing, but what he does, he watches a lot of TV. And he said, Jose, you'll never believe this. He says, I've got rods flying around gorillas. You know the Gorillas in the Mist thing.
+Thank you. One of the best connotations behind this because that's the same feeling we have. You know, the underwater footage taken by National Geographic Explorer was brought to us by a guy named Edward Lopez out of New York. Who, you know, he can't go out skyfishing, but what he does is he watches a lot of TV. And he said, Jose, you'll never believe this. He says, I've got rods flying around gorillas. You know the Gorillas in the Mist thing.
 
 [01:42:28] Art Bell:  
 Oh yes.
