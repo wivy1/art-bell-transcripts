@@ -1237,7 +1237,13 @@ The- well, these are the kinds of ideas that my brother and I were playing with 
 Of course, you don't. Wildcard line, you're on the air with Terence McKenna. Hi.
 
 [02:06:52] Caller 9:  
-Wow, this is a very serendipitous meeting. Thank you. I play around a lot of EEG for the last few years, and I find that I do serendipitous things, but unplanned. Hey, thanks, Art. Sure. What do you think? Well, there was one physicist. I can't think of his name. He describes time as nature's way of keeping things from happening all at once.
+Wow, this is a very serendipitous meeting. Thank you. I play around a lot of EEG for the last few years, and I find that I do serendipitous things, but unplanned. Hey, thanks, Art.
+
+[02:07:07] Art Bell:  
+Sure.
+
+[02:07:10] Caller 9:  
+What do you think? Well, there was one physicist. I can't think of his name. He describes time as nature's way of keeping things from happening all at once.
 
 [02:07:19] Art Bell:  
 That's exactly what Terence just said. We're going to come to at the zero point, 2012.
