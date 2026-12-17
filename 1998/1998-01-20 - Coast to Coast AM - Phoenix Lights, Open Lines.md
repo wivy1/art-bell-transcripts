@@ -58,7 +58,7 @@ Yeah, it was. I fly a Canadair regional jet. It's a 50 passenger jet.
 Okay.
 
 [00:05:13] Caller 1 (David Johnson):  
-We were coming in Phoenix. It was our last flight of the day.
+We were coming in to land at Phoenix. It was our last flight of the day.
 
 [00:05:18] Art Bell:  
 Okay, and what did you? What time roughly of the day?
@@ -184,7 +184,7 @@ Like the lights I saw.
 Yes, sir. Never?
 
 [00:12:27] Caller 1 (David Johnson):  
-Never. No. I mean, I've seen lights in the air, and usually it's landing lights or things that. But nothing. And the color is what really struck me is that odd orange glow, and it kind of they pulse. They were they get slightly brighter and
+Never. No. I mean, I've seen lights in the air, and usually it's landing lights or things like that, but nothing. And the color is what really struck me is that odd orange glow, and it kind of they pulse. They were they get slightly brighter and
 
 [00:12:45] Art Bell:  
 An unusual amount of pollution over Phoenix that night?
@@ -347,7 +347,7 @@ Turn your radio off, please.
 Okay, hold on. Let me get under the covers.
 
 [00:24:12] Art Bell:  
-Right, let's first get under the covers. Sorry, you still hear it. Under the covers, turn your radio off.
+Right, let's first get under the covers. Sorry. Can you still hear it? Under the covers, turn your radio off.
 
 [00:24:19] Caller 4:  
 In the bathroom.
@@ -374,7 +374,7 @@ I work for a television station here, not the one that you mentioned, but a diff
 Right.
 
 [00:24:40] Caller 4:  
-And we have a camera on top the tallest building in Arizona.
+And we have a camera on top of the tallest building in Arizona.
 
 [00:24:43] Art Bell:  
 Right.
@@ -464,7 +464,7 @@ And they did a time lapse, and you could see them landing at the Sky Harbor Airp
 And you could see them what?
 
 [00:26:12] Caller 4:  
-You could see the- they would go towards Sky Harbor, and then they turn into an airplane and land. The time lapse thing that they did showed it very clearly.
+You could see the lights would go towards Sky Harbor, and then they turn into an airplane and land. The time lapse thing that they did showed it very clearly.
 
 [00:26:26] Art Bell:  
 Uh huh. Well, that okay. I appreciate the call, but that is not consistent with what the pilot said. He called these lights to be eight to ten miles out, and not at all consistent with landing lights, as he's accounting it. And that may be exactly what it was. However, it occurred in Phoenix back on March 13th, and even now I think are pretty sketchy. The fact remains that Phoenix remains the focal point for a lot of this that is going on now. And now once again, in Phoenix. So I don't know. And every time, the explanation, of course, is it's flares. Now, this caller says his TV station determined that no, it was landing lights. And yet, here I've got a airline captain who said, "No, it's not landing lights." What is a mother to do? West of the Rockies, you are on the air. Hello.
@@ -635,7 +635,7 @@ Yeah, it's possible. Have? Do you have any opinion on that, or do you think it's
 That's it.
 
 [00:31:44] Art Bell:  
-I. What can I say? Of course, it's equally possible. It is possible. There's nobody here. It's possible there are, and it's possible that they are extra dimensionals. Sure, I believe in multi dimensions. I absolutely do, and I don't find that view inconsistent with general religious views either. I just don't have a problem with that. A lot of people have a problem with that. Wildcard line, you're on the air.
+I. What can I say? Of course, it's equally possible. It is possible there's nobody here. It's possible there are people, and it's possible that they are extra dimensionals. Sure, I believe in multi dimensions. I absolutely do, and I don't find that view inconsistent with general religious views either. I just don't have a problem with that. A lot of people have a problem with that. Wildcard line, you're on the air.
 
 [00:32:16] Caller 8:  
 Hi. Hi, is this Art Bell?
@@ -662,7 +662,7 @@ Oh, hold on a second. All right.
 That's always the first thing you got to do is turn your radio off.
 
 [00:32:35] Caller 8:  
-Oh my goodness, I'm not only first time caller, but I'm the first time listener.
+Oh my goodness, I'm not only a first-time caller, but I'm a first-time listener.
 
 [00:32:38] Art Bell:  
 Wow.
@@ -755,7 +755,7 @@ Beats the hell out of me.
 Because I know there's one around Mount Shasta, and I have a sneaking suspicion that these, well, some of them, not all of them, are coming from these magnetic vortex. Just like one of the previous callers said, the extra-dimensional beings. Maybe these vortices have got something to do with that.
 
 [00:35:03] Art Bell:  
-It's something about Phoenix. I don't know what. I've never heard. I mean, there's Sedona, of course, and that's supposedly a vortex. But there was no vortex around Phoenix that knew of.
+It's something about Phoenix. I don't know what. I've never heard. I mean, there's Sedona, of course, and that's supposedly a vortex. But there was no vortex around Phoenix that I knew of.
 
 [00:35:15] Caller 9 (Aileen):  
 Well, one thing that's interesting about Phoenix is that is one of the largest cities in the United States of America, is it not?
@@ -773,13 +773,13 @@ What about right over New York City or Los Angeles or San Francisco?
 Who knows if they haven't come there?
 
 [00:35:41] Art Bell:  
-Well, that's true, and so much fog up in San Francisco, they'd never see it. So much smog in LA, they'd probably never see it. And maybe they've got to choose a place where the air is clear enough that people can see something.
+Well, that's true, and there's so much fog up in San Francisco, they'd never see it. So much smog in LA, they'd probably never see it. And maybe they've got to choose a place where the air is clear enough that people can see something.
 
 [00:35:53] Caller 9 (Aileen):  
 God knows, or perhaps it could be us.
 
 [00:35:57] Art Bell:  
-That's an interesting thing to contemplate, it? Even if they wanted their ship, that's kind of sad to contemplate in a lot of ways. They wanted their ship to be seen-a mile-wide ship. You'd certainly have to pick your day in L.A., wouldn't you? Because half the time you can't even see the stars at night. There is such a heavy level of smog over the city that you wouldn't even see a spaceship if it was up there. San Francisco suffers more frequently fog, so again you wouldn't see it. I'm sure that would be very frustrating for "in quotes" them. Please extinguish your radio. Please.
+That's an interesting thing to contemplate, isn't it? Even if they wanted their ship, that's kind of sad to contemplate in a lot of ways. They wanted their ship to be seen-a mile-wide ship. You'd certainly have to pick your day in L.A., wouldn't you? Because half the time you can't even see the stars at night. There is such a heavy level of smog over the city that you wouldn't even see a spaceship if it was up there. San Francisco suffers more frequently fog, so again you wouldn't see it. I'm sure that would be very frustrating for "in quotes" them. Please extinguish your radio. Please.
 
 [00:36:39] Caller 10 (Lulu):  
 All right. This is Art Bell?
