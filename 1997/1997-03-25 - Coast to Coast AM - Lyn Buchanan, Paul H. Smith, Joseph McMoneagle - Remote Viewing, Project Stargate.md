@@ -695,10 +695,10 @@ Oh, okay. I am firmly convinced that there
 Are. Oh,
 
 [01:19:13] Lyn Buchanan:  
-Do I need to
+Do I need to elucidate? I mean, well, I. I'll pass it on to whoever else.
 
 [01:19:14] Art Bell:  
-Elucidate? I mean, well, I. I'll pass it on to whoever else. Okay, Lyn, you say there are. Anybody else?
+Okay, Lyn, you say there are. Anybody else?
 
 [01:19:22] Paul H. Smith:  
 Well, this is Paul. I, I am convinced there are myself, and based on remote viewing. To the the degree, extent, what their involvement is with the human race, I'm not even going to venture opinions on that. I think there are too many opinions already as far as all that's concerned. But I am convinced that there are what we would call aliens, and that what we call extraterrestrial conveyances, you know, UFOs, so to speak.
