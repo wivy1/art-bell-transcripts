@@ -125,19 +125,25 @@ Well, that's what the faxer said. He said as of March 5th.
 Uh huh. Well, I ordered Steve Gibbs' time machine, which came today.
 
 [00:26:45] Art Bell:  
-You got the time machine? Oh, you know what? I'm going to have Steve Gibbs back on. Really? Oh yeah, yeah. He wants to come back on, and I've got his number, and we're going to have him back on. I don't know, maybe in the next few days. Anyway, you've got your machine, huh?
+You got the time machine? Oh, you know what? I'm going to have Steve Gibbs back on.
+
+[00:26:49] Caller 2 (Terry):  
+Really?
+
+[00:26:50] Art Bell:  
+Oh yeah, yeah. He wants to come back on, and I've got his number, and we're going to have him back on. I don't know, maybe in the next few days. Anyway, you've got your machine, huh?
 
 [00:26:59] Caller 2 (Terry):  
 I just got it. I'm reading the instructions, and I'm getting ready to maybe try it out. Not so much to travel through time.
 
 [00:27:06] Art Bell:  
-People out there, my friend, are not going to know what you're talking about because we had them on so long ago. Steven Gibbs is an entrepreneur, scientist, crazy dude who has actually built he claims a time machine. Now he also has a time machine catalog. Did you get that first?
+People out there, my friend, are not going to know what you're talking about because we had them on so long ago. Steven Gibbs is an entrepreneur, scientist, crazy dude who has actually built, actually built, he claims, a time machine. Now he also has a time machine catalog. Did you get that first?
 
 [00:27:29] Caller 2 (Terry):  
 Yeah, I did. I bought his books, and actually, I had a friend try to build one of his machines, but it didn't work. So I think we I think he made a mistake.
 
 [00:27:38] Art Bell:  
-All right, well, all right, well, that may well be. I mean, Steven's got it down. So we did. I don't know a couple hours Steven at least, and he's fascinating. I mean, he's an average guy, but he really claims and he gives examples of people who have traveled in time with his machine, and you don't run into this very frequently. So, my question to you is, if it works, where are you first going to try to go?
+All right, well, all right, well, that may well be. I mean, Steven's got it down. So we did. I don't know a couple hours with Steven at least, and he's fascinating. I mean, he's an average guy, but he really claims and he gives examples of people who have traveled in time with his machine, and you don't run into this very frequently. So, my question to you is, if it works, where are you first going to try to go?
 
 [00:28:10] Caller 2 (Terry):  
 Well, you know, I actually have thoughts of wanting to travel dimensionally, in other words, travel to a higher dimension versus traveling to another time, because he claims that you can use it for that as well.
@@ -155,7 +161,7 @@ Well, those deep thinkers like Dr. Michio Kaku agree.
 Uh huh.
 
 [00:28:43] Art Bell:  
-So it's certain; it's entirely possible. Now, Michio Kaku would say, "No, we do not yet have enough energy to travel." But of course, Steven Gibbs' machine is a little different, and I don't know. There are several who say it works anyway. So you may make a dimensional hop, huh?
+So it's entirely possible. Now, Michio Kaku would say, "No, we do not yet have enough energy to travel." But of course, Steven Gibbs' machine is a little different, and I don't know. There are several who say it works anyway. So you may make a dimensional hop, huh?
 
 [00:29:04] Caller 2 (Terry):  
 Well, we're going to give it a shot. But before you let me go, I just wanted to say one other thing about the fact that it was 666 days to 2000. Yes. When you said that, my heart about jumps because when I got the machine the UPS number the last three numbers on it were six six six. It's not a big deal about the number. It was more or less the synchronicity.
@@ -182,7 +188,10 @@ No, No, no. I'm going. Well, this is really kind of strange. I'm seeing these 66
 The end is near. 666, come with me to the millennium. Yeah. Well, all right. I appreciate the call of synchronicity.
 
 [00:30:25] Caller 2 (Terry):  
-All right. Well, good good here. Thank you very much.
+All right. Well, good hearing.
+
+[00:30:28] Art Bell:  
+Thank you very much.
 
 [00:30:30] Art Bell:  
 Yeah. 666. It's all over the place, but it's like I'll tell you what it's like. It's like when you buy a car. All of a sudden, you begin noticing all the other cars. For example, if you get a brand new Geo Metro, I like Geos, so I use that comparison. Then you're riding around town. All of a sudden, you see Geo Metros everywhere. It's like Geo Metro City, and I think that's what's going with six six six. I mean, after all, that is a reoccurring number, all over the place, right? I mean, at one point, consider my website would have had 6,666,666. So, and for some people, that's too much. I mean, they're ready to
