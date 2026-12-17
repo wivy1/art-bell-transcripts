@@ -161,7 +161,7 @@ And find the impact mark that eyewitnesses reported, and find any of that leftov
 How surprising were the results of that?
 
 [00:26:05] William H. Doleman:  
-A single distinctive-looking anomaly was discovered, and it's called an anomaly because this is detecting something under the surface.
+A single distinctive-looking anomaly was discovered, and it gets called an anomaly because this is detecting something under the surface.
 
 [00:26:17] Art Bell:  
 If I were to take that same instrument and go marching across a field in Iowa, for example, would I be likely to find many such anomalies in any field?
@@ -536,7 +536,7 @@ And I took more photographs of it, and there was a little hint of it still there
 Right.
 
 [00:48:56] William H. Doleman:  
-Right. Last night, now. And he got back to me and he said, "No, it could not have been my backhoe bucket. I don't dig that way." And furthermore, I felt it with my backhoe. Now, when this guy says he felt something through a backhoe, a lot of people go, "What?"
+Right. Last night, now. And he got back to me and he said, "No, it could not have been my backhoe bucket. I don't dig that way." And furthermore, I felt it with my backhoe. Now, when this guy says he felt something through a backhoe, a lot of people are going to go, "What?"
 
 [00:49:14] Art Bell:  
 Oh no, I understand.
