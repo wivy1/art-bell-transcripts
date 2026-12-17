@@ -1158,22 +1158,22 @@ All right. Look, I'm going to have to ask you, head of the Tri-State Militias or
 Okay, hold on. It's outside, actually.
 
 [01:42:50] Art Bell:  
-I'll wait. Hold on. All right. So this should be worthwhile. This is the the head of the tri-state militias, and we're going to find out which three states constitute the tri-state militias, and then we'll go from there, and we'll try and ask him his view of what's going on up near a place called Justice. All
+I'll wait. Hold on. All right. So this should be worthwhile. This is the head of the Tri-State Militias, and we're going to find out which three states constitute the Tri-State Militias, and then we'll go from there, and we'll try and ask him his view of what's going on up near a place called Justus. All right. Are you back?
 
 [01:43:10] Caller 11:  
-Right. Are you back? Yeah, I'm back, Art. I know you've hit this point all
+Yeah, I'm back, Art. I know you've hit this point all night long.
 
 [01:43:13] Art Bell:  
-Night long. All right. I just want to establish a couple more things, and that is, what constitutes, what what what are the three states that constitute the tri-state militias?
+All right. I just want to establish a couple more things, and that is, what constitutes, what are the three states that constitute the Tri-State Militias?
 
 [01:43:24] Caller 11:  
-It's three states of mind: God, family, and
+It's three states of mind: God, family, and country.
 
 [01:43:27] Art Bell:  
-Country. Well,
+Well,
 
 [01:43:28] Caller 11:  
-That's nationwide organization. networking about a thousand commands together.
+That's a nationwide organization networking about a thousand commands together.
 
 [01:43:33] Art Bell:  
 A thousand militia commands.
@@ -1191,19 +1191,19 @@ Okay. I think what really needs to be hit here tonight, and you have hit it, but
 That's right.
 
 [01:43:52] Caller 11:  
-They are not being charged for their freeman activities. They are being charged for what is clearly criminal activity. Right. And what I think these people and anyone who is emulating them across country need to understand that if it's my wife or my daughter that you wave a gun under their nose and attempt to get them to cash phony check, the FBI is going to be the least of your problems.
+They are not being charged for their Freeman activities. They are being charged for what is clearly criminal activity. Right. And what I think these people and anyone who is emulating them across country need to understand that if it's my wife or my daughter that you wave a gun under their nose and attempt to get them to cash a phony check, the FBI is going to be the least of your problems.
 
 [01:44:19] Art Bell:  
 I hear it.
 
 [01:44:20] Caller 11:  
-Look, folks, we made a promise of being no more Wacos, and the militias in this country stand behind that. But let's look at what what made us angry about Waco. The things that made us angry about Waco were the warrants were sealed until after everything was over. These warrants haven't been sealed. They have released them. We know what they're charged with. Too, we were they were denied access to anybody except the FBI and no way to talk to the press. They have full access to the press. They don't want to talk to the press. The FBI and I think primarily because of the work of the Patriots across this country are handling this thing in the best way that they can. I I really believe that. I know there's going to be some inside my own movement who label me a traitor just for saying that. But guys, we're winning here. The pressure we put on them has changed the way they're doing business. There reports out that there's military on the ground. That's not true. We have a man on site.
+Look, folks, we made a promise there'd be no more Wacos, and the militias in this country stand behind that. But let's look at what made us angry about Waco. The things that made us angry about Waco were the warrants were sealed until after everything was over. These warrants haven't been sealed. They have released them. We know what they're charged with. Two, we were - they were denied access to anybody except the FBI and no way to talk to the press. They have full access to the press. They don't want to talk to the press. The FBI and I think primarily because of the work of the Patriots across this country are handling this thing in the best way that they can. I really believe that. I know there's going to be some inside my own movement who label me a traitor just for saying that. But guys, we're winning here. The pressure we put on them has changed the way they're doing business. There reports out that there's military on the ground. That's not true. We have a man on site.
 
 [01:45:18] Art Bell:  
-Right. Right. Look, what I'm afraid of here is one big terrible tragic mistake. And I I got a fax a little while ago from a militia group down in Texas saying we're packing up, we're on the way, coming to your aid. Why don't you talk to that group and other groups like it that might be thinking of doing that? Okay,
+Right. Right. Look, what I'm afraid of here is one big terrible tragic mistake. And I got a fax a little while ago from a militia group down in Texas saying, "We're packing up, we're on the way, coming to your aid." Why don't you talk to that group and other groups like it that might be thinking of doing that?
 
 [01:45:37] Caller 11:  
-We've been doing that ever since this situation started. We've hit the so-called Patriot Networks radio like that. We're telling them loud and clear, fellas. This is a bunch of crooks. Regardless of their political beliefs, these are a bunch of crooks. The FBI was asked to come in by state officials. These people weren't indicted by Janet Reno, Patriots. These people were indicted by a grand jury made up of citizens of Montana.
+Okay, we've been doing that ever since this situation started. We've hit the so-called Patriot Networks, radio shows, things like that. We're telling them loud and clear, fellas. This is a bunch of crooks. Regardless of their political beliefs, these are a bunch of crooks. The FBI was asked to come in by state officials. These people weren't indicted by Janet Reno, Patriots. These people were indicted by a grand jury made up of citizens of Montana.
 
 [01:46:07] Art Bell:  
 You know, let me ask you about something. Did you ever see a movie called The Bedford Incident?
@@ -1212,13 +1212,13 @@ You know, let me ask you about something. Did you ever see a movie called The Be
 No, I never have.
 
 [01:46:13] Art Bell:  
-Never have. It was about a a crew of a ship and a captain who had his crew so keyed up and was constantly going at him twenty four hours a day, constantly going at him, constantly going at him, and keeping them right on the very ragged edge, peacetime, cold war conditions, and at the very end of the movie, the captain was in a discussion with somebody up on the bridge, and he said something about, "Well, if they do this, then we'll fire one." And the guy over on the on the console, you know, was sweat pouring off his face. He said, "Fire one and hit the button, and off she went." And I worry that some of these patriot groups are so fired up, so fed with paranoid faxes, and I get them, so I know what they are.
+Never have. It was about a crew of a ship and a captain who had his crew so keyed up and was constantly going at him 24 hours a day, constantly going at him, constantly going at him, and keeping them right on the very ragged edge, peacetime, Cold War conditions, and at the very end of the movie, the captain was in a discussion with somebody up on the bridge, and he said something about, "Well, if they do this, then we'll fire one." And the guy over on the console, you know, was sweat pouring off his face. He said, "Fire one," and hit the button, and off she went. And I worry that some of these patriot groups are so fired up, so fed with paranoid faxes, and I get them, so I know what they are.
 
 [01:47:05] Caller 11:  
-Sure,
+Sure.
 
 [01:47:06] Art Bell:  
-Garbage. That somebody's going to reach out there and and go fire one, and some awful is going to happen. That's what I'm trying to stop.
+Garbage. That somebody's going to reach out there and go, "Fire one," and something awful is going to happen. That's what I'm trying to stop.
 
 [01:47:14] Caller 11:  
 Actually, I'm going to be real honest with you. Got we have folks on the fringe of this movement who are hollering "fire one" all the time.
@@ -1227,61 +1227,55 @@ Actually, I'm going to be real honest with you. Got we have folks on the fringe 
 Yeah, I know.
 
 [01:47:23] Caller 11:  
-Now, really and truly, the you know the patriot community is very very responsible. We do have these loud mouths out here, but for the most part, everybody but the press ignores them. Well,
+Now, really and truly, the you know the patriot community is very very responsible. We do have these loudmouths out here, but for the most part, everybody but the press ignores them.
 
 [01:47:34] Art Bell:  
-I had one on the show a little while ago. Well,
+Well, I had one on the show a little while ago.
 
 [01:47:36] Caller 11:  
-Listening to him, I think he's probably a baby Freeman, newly introduced. He does not understand the philosophy.
+Well, listening to him, I think he's probably a baby Freeman, newly introduced. He does not understand the philosophy.
 
 [01:47:44] Art Bell:  
-Did you happen to hear the first hour of the program when the yes, I did. Freeman called in.
+Did you happen to hear the first hour of the program when the Freeman called in?
 
 [01:47:50] Caller 11:  
-Yes, and that's exactly what you run into. You know, how many times did you have to keep bringing him back to subject? It's almost a high priest syndrome where they come down and they sprinkle you with water and they give you a half a dozen Latin legal terms, and you're bulletproof. Son, go out and
+Yes, I did. Yes, and that's exactly what you run into. You know, how many times did you have to keep bringing him back to the subject? It's almost a high priest syndrome where they come down and they sprinkle you with water and they give you a half a dozen Latin legal terms, and you're bulletproof. "Son, go out and sin no more."
 
 [01:48:06] Art Bell:  
-Sin no more. Ah, well, or or you know, there is coming the new world order, and that eclipses. Listen, can you hold on during a break?
+Ah, well, or you know, there is coming the new world order, and that eclipses. Listen, can you hold on during a break?
 
 [01:48:12] Caller 11:  
 Yes, sir.
 
 [01:48:13] Art Bell:  
-All right, thank you. Please hold on. A leader of the tri-state militia group, a great big group, by the way, it sounds. There's something to say to all of you out there, and it's something you ought to hear. The trip back
+All right, thank you. Please hold on. A leader of the Tri-State Militia group, a great big group, by the way, it sounds, has something to say to all of you out there, and it's something you ought to hear.
 
 [01:49:58] Art Bell:  
-I've got the leader of the Tri-State Militia on the phone with me, and here's the fax I got, and I'm going to read it, and we'll talk about what kind of mind this comes from. Art Bell, you were asked if there were Hispanic militias or Black militias, etc. Have you ever heard of Asian gangs, the Jewish Anti-Defamation League, the Nation of Islam, Crips or Bloods? Only difference between them and the freemen is freemen don't have the support and financial backing of the government. It's about time whites started fighting back. Rod in multicultural cesspool, California. Now, what kind of a mind does that come from?
+I've got the leader of the Tri-State Militia on the phone with me, and here's the fax I got, and I'm going to read it, and we'll talk about what kind of mind this comes from. "Art Bell, you were asked if there were Hispanic militias or Black militias, etc. Have you ever heard of Asian gangs, the Jewish Anti-Defamation League, the Nation of Islam, Crips or Bloods? Only difference between them and the Freemen is Freemen don't have the support and financial backing of the government. It's about time whites started fighting back. Rod in multicultural cesspool, California." Now, what kind of a mind does that come from?
 
 [01:50:40] Caller 11:  
-Boy, you got me. We deal with these people all the time. To address that issue, the gentleman who called in says he'd like to have some minority folks call in. I'm not about to call these guys and wake them up,
-
-[01:50:53] Art Bell:  
-But the head of the Ohio
-
-[01:50:56] Caller 11:  
-Militia is nationally famous. He's black. My third brigade commander in my home state is Hispanic. You know, admittedly, there are folks out there who have every. It seems that every losing cause in America has done their best to attach themselves to the militias. And the thing is, that the militias are here for one purpose, one purpose only, and that is to make sure that the Constitution remains the supreme law of the land, both for the citizens and the government.
+Boy, you got me. We deal with these people all the time. To address that issue, the gentleman who called in says he'd like to have some minority folks call in. I'm not about to call these guys and wake them up, but the head of the Ohio militia is nationally famous. He's black. My third brigade commander in my home state is Hispanic. You know, admittedly, there are folks out there who have every. It seems that every losing cause in America has done their best to attach themselves to the militias. And the thing is, that the militias are here for one purpose, one purpose only, and that is to make sure that the Constitution remains the supreme law of the land, both for the citizens and the government.
 
 [01:51:23] Art Bell:  
-But that doesn't include the ability to say, driver's license, I don't need one. A license plate, I make my own. Income taxes, I don't pay them. And then when you question them about it, they say, one world government.
+But that doesn't include the ability to say, "Driver's license? I don't need one. A license plate? I make my own. Income taxes, I don't pay them." And then when you question them about it, they say, "One world government."
 
 [01:51:39] Caller 11:  
-Well, I think you know the one world government thing is something we're going to have to live with as we continue to hear the global this, global that you know with Congress now considering a tax on United States citizens to support the UN things like
+Well, I think you know the one world government thing is something we're going to have to live with as we continue to hear the global this, global that you know with Congress now considering a tax on United States citizens to support the UN, things like that.
 
 [01:51:52] Art Bell:  
-That. Yes, sir. I know it is a problem, and I recognize, but it's not a global BS excuse for every law you want to break.
+Yes, sir. I know it is a problem, and I recognize, but it's not a global BS excuse for every law you want to break.
 
 [01:51:59] Caller 11:  
-Well, this is the terrible part about this whole common law. See, inside the militia movement, we refer the freemen and those types as writ writers. It's a derisive term, writ writers, and oh, writ writers.
+Well, this is the terrible part about this whole common law. See, inside the militia movement, we refer to the Freemen and those types as writ writers. It's a derisive term, writ writers, and oh, writ writers.
 
 [01:52:10] Art Bell:  
 I got you.
 
 [01:52:15] Caller 11:  
-Yeah, and the thing is, is that common the whole thing of the common law court was probably a good idea, but what it has degenerated into is we all meet down at the truck stop. Yeah, we write out warrants on the back of truck stop napkins for militia leaders and county sheriffs, and we get our buddies on who's the judge to appoint twelve or other friends to be jurors to forgive us legal debts which we wilfully entered into, and it's a terrible shame because I think the common law experiment was probably a good
+Yeah, and the thing is, is that common the whole thing of the common law court was probably a good idea, but what it has degenerated into is we all meet down at the truck stop. Yeah, we write out warrants on the back of truck stop napkins for militia leaders and county sheriffs, and we get our buddies on who's the judge to appoint 12 of our other friends to be jurors to forgive us legal debts which we wilfully entered into, and it's a terrible shame because I think the common law experiment was probably a good one.
 
 [01:52:40] Art Bell:  
-One. Well, because it undermines the whole concept, actually.
+Well, because it undermines the whole concept, actually.
 
 [01:52:43] Caller 11:  
 Yes, it does. It becomes a self-serving. One of the other board members of Tri-State attended one of these meetings in Texas and simply asked them, "Have you ever ruled against yourself?"
@@ -1290,30 +1284,30 @@ Yes, it does. It becomes a self-serving. One of the other board members of Tri-S
 Interesting question.
 
 [01:52:57] Caller 11:  
-And but the horrible part is, is that these folks go off doing these things that alienate mainstream America. They do these things that that are absolutely against the law. They issue warrants for militia leaders, but when they get their tail in a crack, like they are now, because of criminal behavior, then they start screaming, "The militia is going to come help us." Well, I'm sorry. This, if if the militias are forced to deploy because of tyrannical government, I can assure everyone out there is not going to be over bad
+And but the horrible part is, is that these folks go off doing these things that alienate mainstream America. They do these things that are absolutely against the law. They issue warrants for militia leaders, but when they get their tail in a crack, like they are now, because of criminal behavior, then they start screaming, "The militia is going to come help us." Well, I'm sorry. This, if the militias are forced to deploy because of tyrannical government, I can assure everyone out there is not going to be over bad checks.
 
 [01:53:28] Art Bell:  
-Checks. I thank you, my friend.
+I thank you, my friend.
 
 [01:53:28] Caller 11:  
-Yes, sir. And I would like, if I could, Art. We have an excellent organization. People are welcome in it, and the only litmus test is you have to have the faith in that constitution. And would it be possible to give out our eight hundred number?
+Yes, sir. And I would like, if I could, Art. We have an excellent organization. People are welcome in it, and the only litmus test is you have to have the faith in that Constitution. And would it be possible to give out our 800 number?
 
 [01:53:44] Art Bell:  
-No, I can't do it. Only because if it should be wrong, and I have no way at this hour of checking it out, we'd be in a libelous condition because. Okay, I
+No, I can't do it. Only because if it should be wrong, and I have no way at this hour of checking it out, we'd be in a libelous condition because -
 
 [01:53:56] Caller 11:  
-Understand. Would it be possible sometime during this next hour to give your fax
+Okay, I understand. Would it be possible sometime during this next hour to give your fax number?
 
 [01:54:00] Art Bell:  
-I'll give my fax number right now. So turn up your radio. All
+I'll give my fax number right now. So turn up your radio. All right?
 
 [01:54:04] Caller 11:  
-Right. Oh, all right, Bard. Thank you for your time, sir.
+Oh, all right, Art. Thank you for your time, sir.
 
 [01:54:06] Art Bell:  
-Thank you for your call. Glad to give my fax number. And while I'm at it, let me tell you: do not send any more than three pages, because my fax machine, intentionally, for my own protection and that of the forests of America, digests everything into memory before it prints. And if it is in receipt of more than three pages, it erases it and never prints it, and I never see it. So you know, people call me up and say, "Oh, didn't you get my fax?" And I'll say, "Well, what was it about?" I'll say, "No." And I'll say, "Well, then, how many pages was it?" "Was 21." Well, my fax machine won't print that. So do not send, including cover, any more than three pages, or it just never prints. But my fax number is area code 702-727-8499, 702-727-8499. 
+Thank you for your call. Glad to give my fax number. And while I'm at it, let me tell you: do not send any more than three pages, because my fax machine, intentionally, for my own protection and that of the forests of America, digests everything into memory before it prints. And if it is in receipt of more than three pages, it erases it and never prints it, and I never see it. So you know, people call me up and say, "Oh, didn't you get my fax?" And I'll say, "Well, what was it about?" I'll say, "No." And I'll say, "Well, then, how many pages was it?" "It was 21." Well, my fax machine won't print that. So do not send, including cover, any more than three pages, or it just never prints. But my fax number is area code 702-727-8499, 702-727-8499. 
 
-Then this, Art. I wonder. I wonder, wonder if the million dollar bounty the Freemen are offering is paid by one of their certified checks, or maybe it's in the form of goods valued at one million. In other words, TV cameras and stuff like that. card line. You're on the air.
+Then this, "Art, I wonder. I wonder, wonder if the million-dollar bounty the Freemen are offering is paid by one of their certified checks, or maybe it's in the form of goods valued at one million. In other words, TV cameras and stuff like that." Wildcard line. You're on the air.
 
 [01:55:34] Caller 12 (Mark):  
 Thank you very much. Hold on, let me turn off my radio.
@@ -1322,7 +1316,7 @@ Thank you very much. Hold on, let me turn off my radio.
 Yes, oh, by all means, get that done.
 
 [01:55:39] Caller 12 (Mark):  
-Okay. Well, is this Arden?
+Okay. Well, is this Art?
 
 [01:55:42] Art Bell:  
 Yes.
