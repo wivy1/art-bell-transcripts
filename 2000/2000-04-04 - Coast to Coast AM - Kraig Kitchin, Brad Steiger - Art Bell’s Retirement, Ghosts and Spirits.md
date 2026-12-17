@@ -119,7 +119,7 @@ Okay.
 And it will happen here, and we'll make sure that it happens exclusively here first before it happens anyplace else. And I think that we can have a very fast introduction and courting period. And I know that you've been involved in this process. And for those listeners who wonder what it is that you and I do, and the hours that you're not talking to your listeners, we obviously all spend hours and hours thinking about what's most appealing. And you've built up quite a legacy and quite a group of experts. And I am hoping that you'll allow us to share in all that research as you.
 
 [00:11:09] Art Bell:  
-You know, I will. Thank you. Part of the program.
+You know, I will. Thank you. It's part of the program.
 
 [00:11:11] Kraig Kitchin:  
 Yeah, that was a very big part.
@@ -341,7 +341,7 @@ Yes, I will tell you. I have one prediction.
 Okay.
 
 [00:28:47] Kraig Kitchin:  
-I think that you are going to come into a long and prosperous and healthy and restful retirement, and I think one day you're going to look up and the clouds over Nevada are going to part and the sun is going to come out, and you and Ramona things will be better. You, I think you have a lot of good things to look forward to, and never forget us, and just tell me that you'll be one of the listeners just like myself in the month of May.
+I think that you are going to come into a long and prosperous and healthy and restful retirement, and I think one day you're going to look up and the clouds over Nevada are going to part and the sun is going to come out, and you and Ramona are going to be able to do that. Things will be better. You, I think you have a lot of good things to look forward to, and never forget us, and just tell me that you'll be one of the listeners just like myself in the month of May.
 
 [00:29:12] Art Bell:  
 Oh, absolutely. Depend on it. Absolutely, I'm stuck on talk radio one way as I am the other. Terrific, Kraig. Thank you.
@@ -533,7 +533,7 @@ I think if you have even one other person, or preferably two that are sensitive 
 They're smiling.
 
 [00:46:15] Brad Steiger:  
-Yeah. Well, they weren't really smiling. And when I saw a picture of them, they were kind of stern and you know, good hearty Scandinavian pioneer stock. So, but I felt they were smiling at me. I felt that there was the evidence, and I guess. I've always tried to maintain that positive attitude. Now, I've told the story on your program a number of times when I, you know, smart-mouthed that entity that knocked the door off and threw us up in the air.
+Yeah. Well, they weren't really smiling. And when I saw a picture of them, they were kind of stern and you know, good hearty Scandinavian pioneer stock. So, but I felt they were smiling at me. I felt that there was benevolence, and I guess. I've always tried to maintain that positive attitude. Now, I've told the story on your program a number of times when I, you know, smart-mouthed that entity that knocked the door off and threw us up in the air.
 
 [00:46:45] Art Bell:  
 Yeah, that was probably the scariest thing I ever heard.
@@ -659,7 +659,7 @@ Very good.
 But at the end, I couldn't speak. I'll tell you, was that serious? I really couldn't speak.
 
 [01:02:25] Brad Steiger:  
-I went through it again then with Sherry and shoulders, see how they didn't do this and they didn't do that, and you know pointed out different things.
+I went through it again then with Sherry and showed her, "See how they didn't do this and they didn't do that," and you know pointed out different things.
 
 [01:02:31] Art Bell:  
 Almost everybody did that. You almost had to go back and say, well, was the movie really true? And it really was, of course.
@@ -1028,7 +1028,7 @@ So this is a ghost. This is a scary story in a crowd. Okay. So we're all sitting
 On his chest.
 
 [01:25:20] Caller 3:  
-It just seemed to come out where his heart was. His hands were on the wheel. Like I said, we're all lucid except for Peggy in the front. So, the thing just rapidly spread. I mean, it just got bigger and bigger, and it obliterated him, and it scared everybody. Of course, Peggy hopped in the car and didn't even so much as put a fingernail out the window, and everybody was saying, " What was that?" You know. And then they thought, " Well, oh, it's a narc. It's a narc." You know, they thought it was a flashbulb. But the point was, it couldn't have been a flashbulb. And we don't know what it was. Never knew. I've mentioned a few people. Never could explain it. The only discrepancy here was I saw it as orange, and my best friend sitting next to me saw it as white. And I couldn't tell you. The guy just had a blank look, looked at us. Why we all looked at him, I don't know. He wouldn't have interested us. He was just kind of a older guy. So I don't know. What do you make of that?
+It just seemed to come out where his heart was. His hands were on the wheel. Like I said, we're all lucid except for Peggy in the front. So, the thing just rapidly spread. I mean, it just got bigger and bigger, and it obliterated him, and it scared everybody. Of course, Peggy hopped in the car and didn't even so much as put a fingernail out the window, and everybody was saying, " What was that?" You know. And then they thought, " Well, oh, it's an arc. It's an arc." You know, they thought it was a flashbulb. But the point was, it couldn't have been a flashbulb. And we don't know what it was. Never knew. I've mentioned a few people. Never could explain it. The only discrepancy here was I saw it as orange, and my best friend sitting next to me saw it as white. And I couldn't tell you. The guy just had a blank look, looked at us. Why we all looked at him, I don't know. He wouldn't have interested us. He was just kind of a older guy. So I don't know. What do you make of that?
 
 [01:26:13] Brad Steiger:  
 Well, that's the spirit mimics I was talking about.
@@ -1520,7 +1520,7 @@ Yeah, yeah. Like, but with him, he liked me, and I liked him. I didn't care if h
 You mean you weren't being judgmental?
 
 [01:52:06] Caller 7:  
-No, she was her real love. Anyway, God bless her, though, you know. But I had a great relation. He took care of me. I was doing some farming, and I had a small hobby farm, and it was a wonderful time I spent there. And for example, when I did all my farm work and I would have a nap in the afternoon. Me in where the bedding would be. The bedding would be, you know, at your foot, and I could just see it rolling over.
+No, she was her real love. Anyway, God bless her, though, you know. But I had a great relation. He took care of me. I was doing some farming, and I had a small hobby farm, and it was a wonderful time I spent there. And for example, when I did all my farm work and I would have a nap in the afternoon, he would tuck me in where the bedding would be. The bedding would be, you know, at your foot, and I could just see it rolling over.
 
 [01:52:39] Brad Steiger:  
 Okay, you're a strong-willed, matter-of-fact person, and that worked for you. But I wouldn't advise people to try this at home.
@@ -1676,7 +1676,7 @@ This is kind of overwhelming for her, and she asked that she not be, you know, b
 That was the proper thing to say.
 
 [02:00:18] Caller 8:  
-In Christ, she said that the other person, which we perceive to be Christ, was said that smiled at her and said, " You know, basically, you're right. My will will be done, but this will be the last time." Well, to follow that up, you know, she perceived, you know, because he said, you know, that would be the last time. She thought, you know, she wouldn't have to worry about ghosts anymore. Well, to drive that point home, a few years ago, she had a friend of hers that she worked with, that she had a she claimed that she had a haunted house. They were filled with friendly ghosts, and she really liked her ghosts.
+In Christ, she said that the other person, which we perceive to be Christ, smiled at her and said, " You know, basically, you're right. My will will be done, but this will be the last time." Well, to follow that up, you know, she perceived, you know, because he said, you know, that would be the last time. She thought, you know, she wouldn't have to worry about ghosts anymore. Well, to drive that point home, a few years ago, she had a friend of hers that she worked with, that she had a she claimed that she had a haunted house. They were filled with friendly ghosts, and she really liked her ghosts.
 
 [02:00:59] Brad Steiger:  
 A lot of people do,
@@ -1910,7 +1910,7 @@ And I tell you what, sir, it's weird. I always have to take a deep breath before
 Yeah, well, a lot of people do. If you pick up a copy of Shadow World, you see several stories very similar to the one you told. In Chicago, there's one called Resurrection Mary, and again, people swear they meet her at a dance. They dance, they take her home, and it ends up, you know, the cemetery. Or this is called the Phantom Hitchhiker in the urban legends. But there are enough people who swear they've actually had these experiences, and they have minute detail the way you've described it. So again, whether these are spirit mimics, whether these are entities that are repeating a same pattern, whether the husband retained this memory and projected it, and you somehow, because of your sensitivity, interacted with it. You know, we could theorize, but these experiences are real, and they do happen to people.
 
 [02:21:54] Caller 11:  
-And I do thank you, Coach Jonas, so much for you know providing a format for this because you know these are things that a lot of people, I think, as you said, we all have it as a child, but we somehow lose it as an adult.
+And I do thank you guys, gentlemen, so much for you know providing a format for this because you know these are things that a lot of people, I think, as you said, we all have it as a child, but we somehow lose it as an adult.
 
 [02:22:02] Brad Steiger:  
 That's right.
