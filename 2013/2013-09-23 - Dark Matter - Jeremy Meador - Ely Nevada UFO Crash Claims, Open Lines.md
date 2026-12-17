@@ -8,40 +8,40 @@
 Wanna take a ride?
 
 [00:01:34] Ross Mitchell:  
-From the high desert and the Great American Southwest exclusively on Sirius XM Radio. This is Dark Matter with your host Art Bell. Now here's Art,
+From the high desert and the Great American Southwest exclusively on Sirius XM Radio. This is Dark Matter with your host Art Bell. Now here's Art.
 
 [00:01:46] Art Bell:  
-And so another week of extra terrestrial radio begins. Good evening, everybody. I am Art Bell, and this is Dark Matter. A few little housekeeping measures, I guess, to begin. About a million requests for a couple of people, and I don't have immediate access to them. One is Mel Waters of Mel's Hole fame, Mel, if you're out there, would love to get an email or a phone call from you or contact my producer, and we'll do it again and get an update. Mel's hole. Well, it was about a man who found a hole in the ground that apparently was endless. Some pretty interesting properties. Also, John Titor. If John is anywhere near the timeline, John, figure out a way to go to `artbell.com`. Actually, either one of you, and email my producer Paul Bowman. He's the way to get on the air over here, and we'll see what we can do. So, two oldies but goodies, John Titor, Mel Waters. By the way, you know who I did talk to? Madman Markham. I've got Madman's tentative phone number. All right, in the housekeeping category, inactivity, a lot of emails. I get lots of emails about you know what's going on with the show art. Geez, at ninety minutes and then it cuts me off and I've got to reconnect. All right, well, there's a reason for it and a way around it. Number one, if you're listening to the program and you're cut off after ninety minutes, that means you didn't touch anything. So what I'm telling you to do is reach out and touch. Turn your volume up or down a little bit sometime during that 90 minute period. Then they begin counting again. You see, it's a sort of man versus machine thing. They know that man can make mistakes, not machines, right? In other words, you might tune into the channel and then forget for three days that you've got your computer downloading and downloading. So they do that, and it will save you money and save them money because of streaming costs. You know, bandwidth is money. Have you heard that before? Bandwidth is money. So all you've got to do to prevent it anyway is reach over and touch the volume or something, turn it up or down a hair, or almost anything you do on the receiver will reset that ninety minutes, so you don't get cut off. Hope that helps. Now, the wormhole. The wormhole has been experiencing unusual gravitational effects. What that means, translation, is that our wormhole at artbell dot com, which is supposed to reliably send a message over here, actually had some sort of software glitch in it, and of course you guys pounded the holy you know what Out of it, and that contributed to its demise. Its premature demise. It crashed about twenty-one times during the last show that I did. So, we now have a new, improved, cannot be crashed wormhole. Keith Rowland went to work and wrote code and made a new wormhole, and it really is sweet. And later on tonight, I'm sure we will test its metal by having you all send a bunch of messages. But I do have faith that this new creation of Keith's, because he's very, very good at what he does, is going to hold up. Anyway, We're going to find out. BlackBerry. You see the news today? Four point seven billion, something like that. People who have Blackberries love them. I know it's. I have an iPhone five. It's hard to understand why people love them so much. They're businessmen mostly, but they love them. Now it's sold, and they're going to cater to exactly those people, the business people. So, even though you heard the news today, if you're one of those guys, I know Bob Crane is he, you'd have to rip his BlackBerry out of his cold dead fingers. So you'll be okay. And then it was really cute. I saw a kid on CNN earlier today, a three-year-old, and this is sort of an illustration of the times we live in now. A three-year-old little boy, cute as heck, but mom and dad had just switched to iOS seven, the new operating system for Apple, and he was crying. I don't like it. I don't want it. Just crying and crying. He doesn't like iOS seven. I'm just getting used to it. I don't know how you all are doing out there. Looking around the world briefly, Kenyan's security forces were in what they said were the final stages of flushing out Islamic extremist terrorists from the shopping mall where so many were killed. There are now, and this is really sad. There are reports that as many as three Americans may have been among those who attacked the mall. What Americans, really? Iran's new foreign minister is going to join talks with six key nations trying to rein in the Islamic Republic's nuclear program. That'll be later this week. The UN. Good luck with that. Thirty large dolphins beached themselves in Brazil. We'll figure that one out someday. And another government shutdown. Seriously, it's one of the reasons that I honest God, I really don't care very much. I mean, you can't avoid politics entirely. But if there's a reason to do it, it's this: another government shutdown. I almost feel like saying, who the hell cares? You know, they'll come right up to the brink, and then they'll either shut it down or refund it. You know, it's all about Obamacare, I guess. Selective DNA high-velocity DNA tagging system may come to a neighborhood near you soon. Can actually see it in action. I think on the web, it's available in both pistol form and rifle form. It is a new tool that would allow government agencies to prevent criminals from running away or disappearing into a crowd before being arrested. Now, what this little baby does-it's a high-velocity tagging system. They shoot you with it, right up to thirty, for say, forty meters away. They hit you with SelectaDNA high-velocity pellet. It contains a unique DNA code to ensure the correct person is apprehended later. DNA pellets used by law enforcement officers tag individuals with the unique SelectaDNA code from a distance. Just wonderful. On contact with the target, the uniquely coded SelectaDNA solution leaves a synthetic DNA trace mark that will enable the relevant authorities to confirm or eliminate that person from their involvement. So, in other words, if you're protesting something, and I guess you're getting out of control or whatever, they hit you with this, and boom, your DNA tagged like that. Incredible. The times we live in, and I can still hear that that poor little three-year-old crying about iOS seven. I don't want it now. The Senta Ally is a nine-inch portable stereo oval cylinder speaker that you can carry anywhere you go. Lightweight, fits in a you know giant pant pocket, backpack, briefcase, whatever. It's not that big, nine inches. The Senta Ally uses Bluetooth technology, and oh my God, folks, all you do is put it together with your iPhone by Bluetooth, and all the tunes in your teeny little sounding phone, now sound like they're in a concert hall, and I'm really not kidding about that. That comparison. It's just unreasonable how incredible this thing sounds. It's well, you demo it for somebody, and they want it. In fact, you're lucky if they don't carry yours away while you're not looking. So trust me on this, as I keep saying, I don't advertise things I don't absolutely believe in. This thing will knock your socks off. Rechargeable, lasts nine or ten hours, up to ten hours. At that volume, it's impossible, but it works. The Senta Ally is great for barbecues, trips to the lake, your kitchen counter, great stereo sound compared to, well, compared to darn near anything. And it's only $69.95. If you were to buy two, you could sell one to a friend at profit. Call C. Crane right now and order one, $69.95. Trust me, 800-522-8863. That's a number, and you can call it right this minute. 800-522-8863. The Senta Ally, awesome stuff. All right, in a moment, we're going to do a couple of things. We're going to talk about Roswell, and we're going to talk about the Nevada Roswell. I'm Art Bell, and this is Dark Matter.
+And so another week of extraterrestrial radio begins. Good evening, everybody. I am Art Bell, and this is Dark Matter. A few little housekeeping measures, I guess, to begin. About a million requests for a couple of people, and I don't have immediate access to them. One is Mel Waters of Mel's Hole fame, Mel, if you're out there, would love to get an email or a phone call from you or contact my producer, and we'll do it again and get an update. Mel's hole. Well, it was about a man who found a hole in the ground that apparently was endless. Some pretty interesting properties. Also, John Titor. If John is anywhere near the timeline, John, figure out a way to go to `artbell.com`. Actually, either one of you, and email my producer Paul Bowman. He's the way to get on the air over here, and we'll see what we can do. So, two oldies but goodies, John Titor, Mel Waters. By the way, you know who I did talk to? Madman Markham. I've got Madman's tentative phone number. All right, in the housekeeping category, inactivity, a lot of emails. I get lots of emails about you know what's going on with the show, Art. Geez, at 90 minutes and then it cuts me off and I've got to reconnect. All right, well, there's a reason for it and a way around it. Number one, if you're listening to the program and you're cut off after 90 minutes, that means you didn't touch anything. So what I'm telling you to do is reach out and touch. Turn your volume up or down a little bit sometime during that 90-minute period. Then they begin counting again. You see, it's a sort of man versus machine thing. They know that man can make mistakes, not machines, right? In other words, you might tune into the channel and then forget for three days that you've got your computer downloading and downloading. So they do that, and it will save you money and save them money because of streaming costs. You know, bandwidth is money. Have you heard that before? Bandwidth is money. So all you've got to do to prevent it anyway is reach over and touch the volume or something, turn it up or down a hair, or almost anything you do on the receiver will reset that 90 minutes, so you don't get cut off. Hope that helps. Now, the wormhole. The wormhole has been experiencing unusual gravitational effects. What that means, translation, is that our wormhole at `artbell.com`, which is supposed to reliably send a message over here, actually had some sort of software glitch in it, and of course you guys pounded the holy you know what Out of it, and that contributed to its demise. Its premature demise. It crashed about 21 times during the last show that I did. So, we now have a new, improved, cannot be crashed wormhole. Keith Rowland went to work and wrote code and made a new wormhole, and it really is sweet. And later on tonight, I'm sure we will test its mettle by having you all send a bunch of messages. But I do have faith that this new creation of Keith's, because he's very, very good at what he does, is going to hold up. Anyway, We're going to find out. BlackBerry. You see the news today? 4.7 billion, something like that. People who have Blackberries love them. I know it's. I have an iPhone 5. It's hard to understand why people love them so much. They're businessmen mostly, but they love them. Now it's sold, and they're going to cater to exactly those people, the business people. So, even though you heard the news today, if you're one of those guys, I know Bob Crane is he, you'd have to rip his BlackBerry out of his cold dead fingers. So you'll be okay. And then it was really cute. I saw a kid on CNN earlier today, a three-year-old, and this is sort of an illustration of the times we live in now. A three-year-old little boy, cute as heck, but mom and dad had just switched to iOS 7, the new operating system for Apple, and he was crying. I don't like it. I don't want it. Just crying and crying. He doesn't like iOS 7. I'm just getting used to it. I don't know how you all are doing out there. Looking around the world briefly, Kenyan's security forces were in what they said were the final stages of flushing out Islamic extremist terrorists from the shopping mall where so many were killed. There are now, and this is really sad. There are reports that as many as three Americans may have been among those who attacked the mall. What Americans, really? Iran's new foreign minister is going to join talks with six key nations trying to rein in the Islamic Republic's nuclear program. That'll be later this week. The UN. Good luck with that. Thirty large dolphins beached themselves in Brazil. We'll figure that one out someday. And another government shutdown. Seriously, it's one of the reasons that I honest God, I really don't care very much. I mean, you can't avoid politics entirely. But if there's a reason to do it, it's this: another government shutdown. I almost feel like saying, who the hell cares? You know, they'll come right up to the brink, and then they'll either shut it down or refund it. You know, it's all about Obamacare, I guess. Selective DNA high-velocity DNA tagging system may come to a neighborhood near you soon. Can actually see it in action. I think on the web, it's available in both pistol form and rifle form. It is a new tool that would allow government agencies to prevent criminals from running away or disappearing into a crowd before being arrested. Now, what this little baby does-it's a high-velocity tagging system. They shoot you with it, right up to thirty, for say, forty meters away. They hit you with SelectaDNA high-velocity pellet. It contains a unique DNA code to ensure the correct person is apprehended later. DNA pellets used by law enforcement officers tag individuals with the unique SelectaDNA code from a distance. Just wonderful. On contact with the target, the uniquely coded SelectaDNA solution leaves a synthetic DNA trace mark that will enable the relevant authorities to confirm or eliminate that person from their involvement. So, in other words, if you're protesting something, and I guess you're getting out of control or whatever, they hit you with this, and boom, your DNA tagged like that. Incredible. The times we live in, and I can still hear that that poor little three-year-old crying about iOS 7. I don't want it now. The Senta Ally is a 9-inch portable stereo oval cylinder speaker that you can carry anywhere you go. Lightweight, fits in a you know giant pant pocket, backpack, briefcase, whatever. It's not that big, 9 inches. The Senta Ally uses Bluetooth technology, and oh my God, folks, all you do is put it together with your iPhone by Bluetooth, and all the tunes in your teeny little sounding phone, now sound like they're in a concert hall, and I'm really not kidding about that. That comparison. It's just unreasonable how incredible this thing sounds. It's well, you demo it for somebody, and they want it. In fact, you're lucky if they don't carry yours away while you're not looking. So trust me on this, as I keep saying, I don't advertise things I don't absolutely believe in. This thing will knock your socks off. Rechargeable, lasts 9 or 10 hours, up to 10 hours. At that volume, it's impossible, but it works. The Senta Ally is great for barbecues, trips to the lake, your kitchen counter, great stereo sound compared to, well, compared to darn near anything. And it's only $69.95. If you were to buy two, you could sell one to a friend at a profit. Call C. Crane right now and order one, $69.95. Trust me, 800-522-8863. That's a number, and you can call it right this minute. 800-522-8863. The Senta Ally, awesome stuff. All right, in a moment, we're going to do a couple of things. We're going to talk about Roswell, and we're going to talk about the Nevada Roswell. I'm Art Bell, and this is Dark Matter.
 
 [00:14:47] Ross Mitchell:  
 It's XM, baby, and we're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [00:15:02] Art Bell:  
-Well, all right. This is dark matter, not some other show. So there's a couple of things I want to note here, and that is that it's kind of a different atmosphere. We have either three or four hours, you know, virtually to do anything we want. It's amazing how much time we have. If you deduct the commercial time, which is extremely minimal, from the totality of the three or four hour show, you'll find out you're getting a lot of content. So it's kind of like we can take our time and do things at a little or a bit of a leisurely pace. There's something I want you to hear, and this is as you know, well, I guess you know, or you may have heard that Jesse Marcel Jr. passed recently. A real loss. But I was able to dig up the voice of Jesse Marcel Senior. You know the guy who actually was there at Roswell, and I thought you'd be interested in a couple of things that he had to say. And it's certainly it's worth pondering as tonight we delve into what could be a Nevada Roswell, or may have been a Nevada Roswell. Listen very carefully. This is Jesse Marcel Sr. It's pretty interesting. Cover up.
+Well, all right. This is Dark Matter, not some other show. So there's a couple of things I want to note here, and that is that it's kind of a different atmosphere. We have either three or four hours, you know, virtually to do anything we want. It's amazing how much time we have. If you deduct the commercial time, which is extremely minimal, from the totality of the three or four hour show, you'll find out you're getting a lot of content. So it's kind of like we can take our time and do things at a little or a bit of a leisurely pace. There's something I want you to hear, and this is as you know, well, I guess you know, or you may have heard that Jesse Marcel Jr. passed recently. A real loss. But I was able to dig up the voice of Jesse Marcel Senior. You know the guy who actually was there at Roswell, and I thought you'd be interested in a couple of things that he had to say. And it's certainly it's worth pondering as tonight we delve into what could be a Nevada Roswell, or may have been a Nevada Roswell. Listen very carefully. This is Jesse Marcel Sr. It's pretty interesting. Cover up.
 
 [00:16:34] Leonard Nimoy (recording):  
 It began in Roswell, New Mexico, near White Sands and Alamogordo. Roswell was home base for many early tests of atom bombs and guided missiles. Here also, the practice of military stonewalling may have been perpetrated. The case began when Roswell businessman Dan Wilmot witnessed an amazing object over the town. His son tells the story.
 
 [00:16:59] Paul Wilmot (recording):  
-This was their home in July of 1947, and it was one summer evening they were sitting out here. Dad looked up in the west and saw an object that came down and had lights blinking, and it was rather frightening to him, but he said all of a sudden it seemed to rock a little bit and sort of counterbalance itself, wiggle a little bit, then seemed to settle down, take off, and rapid rate of speed.
+This was their home in July of 1947, and it was one summer evening they were sitting out here. Dad looked up in the west and saw an object that came down and had lights blinking, and it was rather frightening to him, but he said all of a sudden it seemed to rock a little bit and sort of counterbalance itself, wiggle a little bit, and then seemed to settle down and take off at a rapid rate of speed.
 
 [00:17:26] Leonard Nimoy (recording):  
 The next day, reporters heard that the Air Force had found fragments of the mystery object crashed on a remote ranch northwest of Roswell. Excitement ran high until officials announced it was only a weather balloon. Major Jesse Marcel, in charge of the operation, now tells a far different story.
 
 [00:17:49] Jesse Marcel Sr. (recording):  
-They took pictures, of course. They had a whole flock of microphones there. They wanted me to, they wanted some comments from me, but I wasn't at liberty to do that. So all I could do is keep a mouth shut, and General Ramey was the one who discussed or told the newspapers, I mean the newsman, what it was and to forget about it. It was nothing more than a weather observation balloon. Of course, we both knew differently.
+They took pictures, of course. They had a whole flock of microphones there. They wanted me to, they wanted some comments from me, but I wasn't at liberty to do that. So all I could do is keep my mouth shut, and General Ramey was the one who discussed or told the newspapers, I mean the newsman, what it was and to forget about it. It was nothing more than a weather observation balloon. Of course, we both knew differently.
 
 [00:18:18] Leonard Nimoy (recording):  
 Major Marcel had to keep silent because of his strategic position at that time. He was in charge of all security and intelligence on atomic tests in the United States and the Pacific. Marcel retraced his secret recovery operation across the hot New Mexico desert.
 
 [00:18:37] Jesse Marcel Sr. (recording):  
-We left Roswell perhaps around three thirty or four o'clock in the afternoon. As you can see it's flat. It is very difficult. In fact, with just verbal directions, we never would have found it. We had to follow the rancher out there.
+We left Roswell perhaps around 3:30 or 4 o'clock in the afternoon. As you can see it's flat. It is very difficult. In fact, with just verbal directions, we never would have found it. We had to follow the rancher out there.
 
 [00:18:56] Leonard Nimoy (recording):  
 The crash site was so remote; it took an entire day to drive there.
 
 [00:19:03] Jesse Marcel Sr. (recording):  
-The following morning, we went out to the site where the crash was, and what I saw, I couldn't believe. There was so much of it. It was scattered over such a vast area. So we proceeded to pick up as much of the debris as we could, loaded in a wagon. We filled that up. It took us a good part of the day to do that because there were such small fragments that we had to do a lot of picking. We found a piece of metal About a foot and a half to two feet wide and about two or three feet long. Felt like you had nothing in your hands. It wasn't any thicker than the foil out of a pack of cigarettes. But the thing about that got me is that you couldn't even bend it. You couldn't dent it. Even with a sledgehammer, it would bounce off of it. So I knew that I had never seen anything like that before. And as of now, I don't know what it was.
+The following morning, we went out to the site where the crash was, and what I saw, I couldn't believe. There was so much of it. It was scattered over such a vast area. So we proceeded to pick up as much of the debris as we could, loaded in a wagon. We filled that up. It took us a good part of the day to do that because there were such small fragments that we had to do a lot of picking. We found a piece of metal about a foot and a half to two feet wide and about two or three feet long. Felt like you had nothing in your hands. It wasn't any thicker than the foil out of a pack of cigarettes. But the thing about it that got me is that you couldn't even bend it. You couldn't dent it. Even with a sledgehammer, it would bounce off of it. So I knew that I had never seen anything like that before. And as of now, I don't know what it was.
 
 [00:19:58] Leonard Nimoy (recording):  
 There is new evidence that the FBI then got into the case with a different cover story. Lawyer Peter Gersten, searching through declassified government documents, came across a mention of the Roswell case.
@@ -59,10 +59,10 @@ It was not anything from this earth that I'm quite sure of.
 All right.
 
 [00:20:45] Jesse Marcel Sr. (recording):  
-Because I was being an intelligence officer, I was familiar with just about all materials used in aircraft and in our air travel. This was nothing like that. It could not be. It could not have been.
+Because I was-being an intelligence officer, I was familiar with just about all materials used in aircraft and in our air travel. This was nothing like that. It could not be. It could not have been.
 
 [00:20:58] Art Bell:  
-There you go. That's Major Marcel himself. Interesting to be able to hear his words after all these years, huh? And then one adjoining fact that's pretty interesting: the Roswell incident occurred on July seventh of forty-seven. It was only three months later that, by order of the National Security Act of nineteen forty-seven, that would be September nineteenth, nineteen forty-seven. The CIA was created. What a coincidence, huh? All right, coming up now, Jeremy Meador. Jeremy is a Las Vegas, Nevada resident, so he's just over the hill here, who's been interested in the paranormal and ufology since he was very young? So we can probably ask him about the paranormal too. He's part of a group from Southern Nevada called the Bigfoots Pad Paranormal. What a name! He co-founded that in 2003. Jeremy has appeared on numerous media interviews and TV networks like Sci-Fi, History Channel, International Channel. Speaks frequently about ufology and the supernatural. In the last few years, Jeremy has been working on a case from Northern Nevada involving lots of strange UFO activities. And here is Jeremy Meador. Jeremy, hello.
+There you go. That's Major Marcel himself. Interesting to be able to hear his words after all these years, huh? And then one adjoining fact that's pretty interesting: the Roswell incident occurred on July 7th of '47. It was only three months later that, by order of the National Security Act of 1947, that would be September 19th, 1947, the CIA was created. What a coincidence, huh? All right, coming up now, Jeremy Meador. Jeremy is a Las Vegas, Nevada resident, so he's just over the hill here, who's been interested in the paranormal and ufology since he was very young? So we can probably ask him about the paranormal too. He's part of a group from Southern Nevada called the Bigfoots Pad Paranormal. What a name! He co-founded that in 2003. Jeremy has appeared on numerous media interviews and TV networks like Sci-Fi, History Channel, International Channel. Speaks frequently about ufology and the supernatural. In the last few years, Jeremy has been working on a case from Northern Nevada involving lots of strange UFO activities. And here is Jeremy Meador. Jeremy, hello.
 
 [00:22:29] Jeremy Meador:  
 Yeah, how are you doing today, Art?
@@ -77,7 +77,7 @@ I'm doing good. Just got done eating dinner around here, actually.
 Okay, I didn't interrupt. I hope.
 
 [00:22:41] Jeremy Meador:  
-I know you're good. I actually finished like right before the show began.
+Oh, no, you're good. I actually finished like right before the show began.
 
 [00:22:44] Art Bell:  
 Okay, are you on a cell phone?
@@ -98,10 +98,10 @@ Only that one. What happens if your battery goes dead, Jeremy?
 I'm actually plugged into the wall right now.
 
 [00:23:05] Art Bell:  
-All right, like
+All right.
 
 [00:23:06] Jeremy Meador:  
-Right next to the computer. If I
+Like right next to the computer. If I-
 
 [00:23:08] Art Bell:  
 All right, it's close. Well, we'll hope for the best. I it's hard to know where to begin because I hate to say this, and you know I appear ignorant, but I never heard of the Ely crash.
@@ -113,7 +113,7 @@ Not very many people have actually.
 Oh.
 
 [00:23:33] Jeremy Meador:  
-See where to begin. Well, the Ely UFO crash is kind of a weird sort of event. That I actually when I began researching it I turned from one UFO crash to two UFO crashes and a UFO landing. I guess people actually get the facts all mixed up and they combine it into one big event. So you're in for a pretty interesting story here today, Art. I know most people find this very fascinating. There are stories of men in black. I've actually encountered the men in black in person. There's physical UFO samples that I was given and I picked up from the crash site area. So there, there's plenty to talk about here.
+Let's see where to begin. Well, the Ely UFO crash is kind of a weird sort of event. That I actually when I began researching it I turned from one UFO crash to two UFO crashes and a UFO landing. I guess people actually get the facts all mixed up and they combine it into one big event. So you're in for a pretty interesting story here today, Art. I know most people find this very fascinating. There are stories of men in black. I've actually encountered the men in black in person. There's physical UFO samples that I was given and I picked up from the crash site area. So there, there's plenty to talk about here.
 
 [00:24:17] Art Bell:  
 For those who don't know, how big a town is Ely today?
@@ -125,19 +125,19 @@ It's between 2,500 and 4,000, depending on who you talk to and who you ask exact
 I think Wikipedia says 3,500. I think.
 
 [00:24:32] Art Bell:  
-3,500. And back at the time of the alleged crash, how big?
+3,500. And back at the time of the alleged crash, how big a town?
 
 [00:24:38] Jeremy Meador:  
-I think it was. It was pretty much about the same. There's not really much going on there today, because compared to back then, pretty much stayed exactly how it was for the most
+I think it was. It was pretty much about the same. There's not really much going on there today, because compared to back then, pretty much stayed exactly how it was for the most part.
 
 [00:24:49] Art Bell:  
-Part. Isn't that? Not many towns do. That's very unusual. So it's always been kind of a just a little town.
+Isn't that? Not many towns do. That's very unusual. So it's always been kind of a just a little town.
 
 [00:24:57] Jeremy Meador:  
-Yeah, they pretty much there's three grocery stores, about a handful of gas stations. I don't think there's any really big name brand department stores there. It's kind of just picture small town America. The best way I could the best way I could compare it is think of the town on Stephen King's *It*. I hate to say that, but that's the that's what I compare it
+Yeah, they pretty much there's three grocery stores, about a handful of gas stations. I don't think there's any really big name brand department stores there. It's kind of just picture small town America. The best way I could compare it is think of the town on Stephen King's *It*. I hate to say that, but that's what I compare it to.
 
 [00:25:20] Art Bell:  
-To. Okay. Any history of UFOs in that area, either prior to or after this event?
+Okay. Any history of UFOs in that area, either prior to or after this event?
 
 [00:25:31] Jeremy Meador:  
 Yes, actually, the Ely area has been full of UFOs even before this happened. I guess I think it was in 1844 or 1864. I was told supposedly a UFO had crashed into farmland out there back then, but I haven't really researched that specific incident that much. But there's also an area over. It's called Duck Creek. It's right over the mountain from Ely. It's probably about a 30 minute, 45 minute drive. There's been long since been stories of UFOs being reported back there. There's an area. I guess there's only about 10 or 15 small farms out there. Well, apparently there's UFOs, or they call them strange lights. I just call them UFOs because I'll get into that in a few minutes. But these lights, I guess, they come out of the Duck Creek area where there's no inhabitants, and these glowing red and purple lights, they come through this canyon, and they actually they ride by these people's houses, and I guess they light the houses up, whatever color these are glowing. And they, I guess, there's no sound. They glide, I guess, like six or ten feet off the ground, depending on the specific incident. And there's an area called Kalamazoo Road in specific where they're seen. And I haven't seen these lights myself, but I have plenty of stories involving these lights, and one of the UFO stories involving the actual crash is comes from this general area. That's where the one of the UFOs came from.
@@ -152,16 +152,16 @@ Not at all.
 All right. So then, what in the world? How did you get interested in something that nobody's sort of ever heard of before?
 
 [00:27:34] Jeremy Meador:  
-Funny story. I was actually doing a another radio program back in 2008, and somebody had come on the lines and asked me a story because I was actually a ghost show I was doing, and somebody had called and asked if I'd heard about a UFO crash in northern Nevada, and I had never heard of it. So I went online and I searched it, and I found that basically the only thing you find online is the date and the location, which is Ely. And I got intrigued. I went down to UNLV, which is the big college down here for your listeners that are far away. I went to the microfilm collections down at UNLV, and the more I started researching, I was finding things that were very strange or didn't exactly add up. Like the crash date didn't make any sense because I found basically nothing for the date that they have listed on the internet. Well, I start getting really, really sneaky, and I actually found the original author who posted it in an old magazine called the New Atlantean Journal back in the, I think it was the seventies, nineteen seventy four or so. And they had actually directed me, the author of that magazine, directed me towards the original researcher that had found it. And we got to talking, and based on his facts, I actually went to the town of Ely and found there are tons of first hand witnesses, tons of stories, been to the crash sites and all that. It's interesting. I mean, I don't really know, have any words to describe how weird the whole situation turned out to be
+Funny story. I was actually doing another radio program back in 2008, and somebody had come on the lines and asked me a story because I was actually a ghost show I was doing, and somebody had called and asked if I'd heard about a UFO crash in northern Nevada, and I had never heard of it. So I went online and I searched it, and I found that basically the only thing you find online is the date and the location, which is Ely. And I got intrigued. I went down to UNLV, which is the big college down here for your listeners that are far away. I went to the microfilm collections down at UNLV, and the more I started researching, I was finding things that were very strange or didn't exactly add up. Like the crash date didn't make any sense because I found basically nothing for the date that they have listed on the internet. Well, I start getting really, really sneaky, and I actually found the original author who posted it in an old magazine called the New Atlantean Journal back in the, I think it was the '70s, 1974 or so. And they had actually directed me, the author of that magazine, directed me towards the original researcher that had found it. And we got to talking, and based on his facts, I actually went to the town of Ely and found there are tons of first hand witnesses, tons of stories, been to the crash sites and all that. It's interesting. I mean, I don't really know, have any words to describe how weird the whole situation turned out to be
 
 [00:29:18] Art Bell:  
 With this purported crash. Is there actual? I mean, there's amazing stories to go with it. For example, they say there were sixteen bodies. Is that correct?
 
 [00:29:35] Jeremy Meador:  
-I know of pretty close number. I know of at least six or eight of them. There's probably more, but I only know about six that six or eight. So, I actually. Do
+I know of pretty close number. I know of at least six or eight of them. There's probably more, but I only know about six that six or eight. So, I actually-
 
 [00:29:47] Art Bell:  
-You know anything about those bodies? In other words, any details from anybody who saw? I mean, if there were bodies, then somebody must have seen them. Unless the military got to the site. I'm probably jumping way ahead here and closed everything off, so nobody could see. In other words, how does word come of bodies, whether it be six or sixteen?
+Do you know anything about those bodies? In other words, any details from anybody who saw? I mean, if there were bodies, then somebody must have seen them. Unless the military got to the site. I'm probably jumping way ahead here and closed everything off, so nobody could see. In other words, how does word come of bodies, whether it be six or sixteen?
 
 [00:30:11] Jeremy Meador:  
 Well, this is the this is one of the most amazing parts of the story. I don't know if you want me to tell it all right now or not, but there were stories of civilians. They actually found some of these aliens were living. They were they if they got away from the crash site and were wandering around the flatlands and right outside a town. Actually, people were reporting some of these aliens were alive, walking around. So there was some bodies that some aliens had died at the crash site. Yes, but there was actually some reports of them actually. I would just call it escaping, but they escaped and we're actually wandering right outside a town, probably about two or three miles from people's houses.
@@ -176,10 +176,10 @@ Yes, I actually didn't have any reports of the alien bodies, and then until the 
 Did they describe them?
 
 [00:31:22] Jeremy Meador:  
-Yes. This is another thing that I've never heard before. Besides maybe Flatwoods, the Flatwoods West Virginia case of the same year, but anyways, I don't really know how to describe without giving you a specific eyewitness story, and then I could get more into it. Okay,
+Yes. This is another thing that I've never heard before. Besides maybe Flatwoods, the Flatwoods West Virginia case of the same year, but anyways, I don't really know how to describe without giving you a specific eyewitness story, and then I could get more into it.
 
 [00:31:42] Art Bell:  
-Any description would be very welcome.
+Okay, any description would be very welcome.
 
 [00:31:45] Jeremy Meador:  
 Well, I'm going to give you a story real quick, and then I'll get more into the two different types of beings that they reported.
@@ -194,13 +194,7 @@ Well, the most detailed account of the alien bodies there was four four children
 Okay.
 
 [00:32:30] Jeremy Meador:  
-And people live on the base of this mountain, and there's a big giant boulder in the center of the mountain. And I guess all the townspeople back then and nowadays they go up to this boulder and they, I guess, they hang out. Some people go up there and drink beer, or people go up there and this teenagers hang out and that sort of thing. Well, these kids were up on this mountain. Their house at the base of the mountain. They were deep in this mountain and they were playing. I don't know what they were playing, but I guess they're just playing around. And I guess the sister, if I told three of them were girls and one was a boy, the boy is now deceased. But the sister was the original one that contacted. I was talking to the sister, and she had told me that while in the middle of them playing, her brother was tearing off. He took off running very fast past them. Didn't say. Didn't was. I guess he was like in the hysterics, crying and running away, and they didn't know what he was running from.
-
-[00:33:32] Art Bell:  
-And
-
-[00:33:32] Jeremy Meador:  
-The next thing I know, I guess the woman said that the other, one of the other girls, took off running and passed her from the same direction the boy had been from. And I guess she said that she had turned around toward this big boulder, and on the opposite side of this boulder, she said there was something. It looked. She said that they called it Thumper, the Rubber Man, is what they originally called it. And this was reported.
+And people live on the base of this mountain, and there's a big giant boulder in the center of the mountain. And I guess all the townspeople back then and nowadays they go up to this boulder and they, I guess, they hang out. Some people go up there and drink beer, or people go up there and this teenagers hang out and that sort of thing. Well, these kids were up on this mountain. Their house at the base of the mountain. They were deep in this mountain and they were playing. I don't know what they were playing, but I guess they're just playing around. And I guess the sister, if I told three of them were girls and one was a boy, the boy is now deceased. But the sister was the original one that contacted. I was talking to the sister, and she had told me that while in the middle of them playing, her brother was tearing off. He took off running very fast past them. Didn't say. Didn't was. I guess he was like in the hysterics, crying and running away, and they didn't know what he was running from. And the next thing I know, I guess the woman said that the other, one of the other girls, took off running and passed her from the same direction the boy had been from. And I guess she said that she had turned around toward this big boulder, and on the opposite side of this boulder, she said there was something. It looked. She said that they called it Thumper, the Rubber Man, is what they originally called it. And this was reported.
 
 [00:33:55] Art Bell:  
 I'm sorry again, please. They called it what?
@@ -254,7 +248,7 @@ Well, apparently,
 And so that we're hold on, so that we're clear. What is the exact date again of the crash, please?
 
 [00:36:21] Jeremy Meador:  
-July seventh, nineteen fifty-two, which is five years to the date after Roswell.
+July 7th, 1952, which is five years to the date after Roswell.
 
 [00:36:27] Art Bell:  
 Yeah, isn't that interesting? Same day of the year, huh? July seventh.
@@ -269,10 +263,10 @@ Wow. All right, so no police report. Nevertheless, the police were there. One ch
 I think it's way underlooked, and I think the whole case in general should be talked about more, and more people should know about it than already than that do already personally.
 
 [00:37:06] Art Bell:  
-Well, based on what I've heard so far, I would agree with you. Yes, it sounds like a big incident when you have creatures, when you have alleged aliens, people scared, the police, hospital involved. It's beginning to get to the point where I'm wondering now. I'm sorry to be jumping ahead on you, Jeremy, but I looked all this up on the internet before I had you on because I wanted to see what sort of story I was getting into, and I did find a YouTube piece, which by the way I sent to Keith, and it's up on `ArtBell.com` if you want to see it right now. And indeed, there has been a local investigation, and when they first looked in the newspaper archives, suspiciously, the day in question's newspaper was missing. All the rest of them were there, but the day in question was missing. Now they did go to, I guess, some microwave backup or something, and found a newspaper for that day, but it didn't reference any UFO crash. Am I
+Well, based on what I've heard so far, I would agree with you. Yes, it sounds like a big incident when you have creatures, when you have alleged aliens, people scared, the police, hospital involved. It's beginning to get to the point where I'm wondering now. I'm sorry to be jumping ahead on you, Jeremy, but I looked all this up on the internet before I had you on because I wanted to see what sort of story I was getting into, and I did find a YouTube piece, which by the way I sent to Keith, and it's up on `artbell.com` if you want to see it right now. And indeed, there has been a local investigation, and when they first looked in the newspaper archives, suspiciously, the day in question's newspaper was missing. All the rest of them were there, but the day in question was missing. Now they did go to, I guess, some microwave backup or something, and found a newspaper for that day, but it didn't reference any UFO crash. Am I right?
 
 [00:38:15] Jeremy Meador:  
-Yes, because the actual date is in July, and the internet says that it's I think it's August fourteenth or August twelve. It's actually a month before that, and so that's why the past investigators I've tried to look it up have never found any information because they haven't been looking at the right dates. They've been looking ahead of time.
+Yes, because the actual date is in July, and the internet says that it's I think it's August 14th or August 12th. It's actually a month before that, and so that's why the past investigators I've tried to look it up have never found any information because they haven't been looking at the right dates. They've been looking ahead of time.
 
 [00:38:34] Art Bell:  
 Oh my. Okay.
@@ -347,16 +341,16 @@ Yes.
 I might be able to. Let me look at my notes really quick.
 
 [00:46:32] Art Bell:  
-Okay, I would think through a you know long period of investigation, you might have marked the actual site with GPS coordinates, and I don't think there's any harm in giving it out on this late date. I mean, it's been so long now, right? Nineteen fifty-two. So people want to go and visit, and if people can find something, then hey, why not? It's okay if you if you find them, let me know. It's not something I have to have right now. Okay.
+Okay, I would think through a you know long period of investigation, you might have marked the actual site with GPS coordinates, and I don't think there's any harm in giving it out on this late date. I mean, it's been so long now, right? 1952. So people want to go and visit, and if people can find something, then hey, why not? It's okay if you if you find them, let me know. It's not something I have to have right now. Okay.
 
 [00:47:02] Jeremy Meador:  
 Yeah. So I'm trying. All right. The name of the mountain is called Squaw Peak.
 
 [00:47:07] Art Bell:  
-Squaw
+Squaw Peak.
 
 [00:47:07] Jeremy Meador:  
-Peak. And I'm trying to find the name of the specific area where that boulder is. I know I have it written it right here, but I guess she said the locals just call it Big Rock. This is what my notes say. It's called Big Rock. It's halfway up on Squaw Peak,
+And I'm trying to find the name of the specific area where that boulder is. I know I have it written it right here, but I guess she said the locals just call it Big Rock. This is what my notes say. It's called Big Rock. It's halfway up on Squaw Peak,
 
 [00:47:24] Art Bell:  
 And that's actually where the crash site is.
@@ -392,7 +386,7 @@ Oh, I was going to say, would you want me to talk a little bit about the general
 I do, yes, I do. Go ahead.
 
 [00:48:30] Jeremy Meador:  
-All right. Well, here's I'll give you a generalization of the story, then we'll get deeper into specific parts as it as we go along. Well, around ten thirty in the morning on July seventh, nineteen fifty two, over Ogden, Utah, they had seen some kind of a weird fiery object coming down at a. I guess he said it was a 180 degree angle coming towards the ground.
+All right. Well, here's I'll give you a generalization of the story, then we'll get deeper into specific parts as it as we go along. Well, around 10:30 in the morning on July 7th, 1952, over Ogden, Utah, they had seen some kind of a weird fiery object coming down at a. I guess he said it was a 180-degree angle coming towards the ground.
 
 [00:48:53] Art Bell:  
 Wow.
@@ -425,7 +419,7 @@ Okay,
 Well,
 
 [00:50:11] Art Bell:  
-That's good. That's good to know. My, I had no idea it was documented at all, and here you are coming with all this information. People having cited the descending objects. Wow!
+That's good. That's good to know. My, I had no idea it was documented at all, and here you are coming with all this information. People having sighted the descending objects. Wow!
 
 [00:50:24] Jeremy Meador:  
 Well, here's what happened. So there was a B-17 that's flying around Hill Air Force Base doing maneuvers. I guess training of some sort doesn't really say, but this B-17 was doing training maneuvers, and the tower told them to go chase after this object. Well, they were going 300 miles per hour, and they said they came nowhere near this thing. They flew through that gaseous blue cloud I was telling you about, but they never catch up to it. Well, people over in Montello, Nevada, which is in the top right corner, almost in Idaho and Utah, they reported a giant explosion, and this thing had came down and actually smashed into the ground outside of the town of Montello. It's an area called the Dairy Valley.
@@ -434,7 +428,7 @@ Well, here's what happened. So there was a B-17 that's flying around Hill Air Fo
 Okay.
 
 [00:51:09] Jeremy Meador:  
-And nowadays, the small town that was in the Dairy Valley is gone. Montello is the closest town, and only thirty five people live there nowadays. So, if you plan on ever, I'll talk about the crash site a little bit, but that crash site is actually like a three day drive, basically. And then I guess one of the objects had hit the other one, and one had came down south and was struggling to stay in the air, and it had crashed at the site that's near McGill and Cherry Creek. I was telling you right by Ely. So this is where the story gets confusing, as people report that the two crash sites are actually one crash site, and there's something that happened in the 1970s in the town of Route, which is even closer to Ely than the Cherry Creek crash site. But that was a UFO landing. I'll get into that in a little bit.
+And nowadays, the small town that was in the Dairy Valley is gone. Montello is the closest town, and only 35 people live there nowadays. So, if you plan on ever, I'll talk about the crash site a little bit, but that crash site is actually like a three day drive, basically. And then I guess one of the objects had hit the other one, and one had came down south and was struggling to stay in the air, and it had crashed at the site that's near McGill and Cherry Creek. I was telling you right by Ely. So this is where the story gets confusing, as people report that the two crash sites are actually one crash site, and there's something that happened in the 1970s in the town of Route, which is even closer to Ely than the Cherry Creek crash site. But that was a UFO landing. I'll get into that in a little bit.
 
 [00:52:00] Art Bell:  
 You know, that's not unusual. I mean, even with Roswell, you've got one crash site. No, wait, you've got two, and you've got bodies at another location. So, you know, what you're saying is kind of consistent with the way these things seem to be reported.
@@ -470,7 +464,7 @@ That's the exact words he says. They were bent like pretzels.
 Bent like pretzels. Wow. Imagine what it would take to bend the track, a train track. Imagine what it would take.
 
 [00:56:23] Jeremy Meador:  
-Oh yeah. Well, so they managed to stop this train just in the nick of time, I guess. And I guess he said when they stopped the train, they didn't know what had happened to the rails. But I guess if they look off to your immediate left, off on the base of this mountain, they had seen where the this object. You didn't know what it was at this point in time, but the UFO had come from the sky, crashed into the ground, and skidded into the small brush and small trees at the base of the mountain. And he told me that the thing was still smoking. It had just happened. This was around noon, by the way. He said twelve or twelve thirty, so it had just happened recently.
+Oh yeah. Well, so they managed to stop this train just in the nick of time, I guess. And I guess he said when they stopped the train, they didn't know what had happened to the rails. But I guess if they look off to your immediate left, off on the base of this mountain, they had seen where the this object. You didn't know what it was at this point in time, but the UFO had come from the sky, crashed into the ground, and skidded into the small brush and small trees at the base of the mountain. And he told me that the thing was still smoking. It had just happened. This was around noon, by the way. He said 12 or 12:30, so it had just happened recently.
 
 [00:56:58] Art Bell:  
 Right.
@@ -488,7 +482,7 @@ This is what this is what the man told me, and this is exactly what so some of t
 All right. Well, here's okay. I'm sorry. Again, I'm going back to that YouTube investigation thing. You know, they looked through Ely and talked to the population of Ely as best they could. They couldn't find anybody who could relate the kind of stories you're telling. I mean, my God, if you had climbed on top of a UFO, you, your son, your daughter, your wife, everybody connected with you would have heard that story because you'd be telling it like crazy. So it would be there for generations to come.
 
 [00:58:02] Jeremy Meador:  
-Well, the thing the thing about the because Ed Pearce is from KOLO 8 News over in Reno was one of the back stories that you're talking about.
+Well, the thing the thing about the because Ed Pearce is from KOLO 8 News over in Reno was one that did that story that you're talking about.
 
 [00:58:10] Art Bell:  
 Right.
@@ -548,10 +542,10 @@ Yeah, I have. I have them all on saved on my computer. I put some of them up on 
 Don't email them to me. Email them to Keith Rowland, webmaster at `artbell.com`.
 
 [01:01:49] Jeremy Meador:  
-All right, I'll send
+All right, I'll send those.
 
 [01:01:50] Art Bell:  
-Those. All you've got. All you've got to do. All you've got to do is put webmaster at `artbell.com`. Okay.
+All you've got to do is put webmaster at `artbell.com`. Okay.
 
 [01:01:57] Jeremy Meador:  
 All right.
@@ -563,10 +557,10 @@ We would obviously love to see the photographs. I didn't know you had these. Tha
 I also have pictures of the physical evidence I was given too.
 
 [01:02:08] Art Bell:  
-Oh, oh, do you now? And I
+Oh, oh, do you now?
 
 [01:02:11] Jeremy Meador:  
-Have pictures of magnets, the magnets sticking to it, and I'd like to tell you I brought these strange samples to several between five and seven geologists.
+And I have pictures of magnets, the magnets sticking to it, and I'd like to tell you I brought these strange samples to several between five and seven geologists.
 
 [01:02:23] Art Bell:  
 Yes,
@@ -647,10 +641,10 @@ Sure,
 Something like so, three or four sections of track were damaged,
 
 [01:07:16] Art Bell:  
-Bent like
+Bent like pretzels.
 
 [01:07:17] Jeremy Meador:  
-Pretzels. And it doesn't say what happened. It said it has the same exact word. It says the people were taken off the train by an official. It doesn't say who. It just is an official. They were taken off the train and brought back to Ely. Well, it doesn't say where they were brought back to, and either they weren't brought back to the train station, and it doesn't say what happened to the train because in the arrival part of the log, it doesn't say where it arrived; it just says when it left. So,
+And it doesn't say what happened. It said it has the same exact word. It says the people were taken off the train by an official. It doesn't say who. It just is an official. They were taken off the train and brought back to Ely. Well, it doesn't say where they were brought back to, and either they weren't brought back to the train station, and it doesn't say what happened to the train because in the arrival part of the log, it doesn't say where it arrived; it just says when it left. So,
 
 [01:07:43] Art Bell:  
 I wonder if they were taken back to Ely and put in some sort of auditorium-type atmosphere and instructed that they had just seen nothing.
@@ -668,10 +662,10 @@ So anyways, we found documentation at the Railroad Museum, basically saying word
 Right.
 
 [01:08:43] Jeremy Meador:  
-The other way he said is that you have to take the train apart into several sections and then transport it that way. Well, either
+The other way he said is that you have to take the train apart into several sections and then transport it that way.
 
 [01:08:53] Art Bell:  
-Way, either way, it would have been a really big deal.
+Well, either way, it would have been a really big deal.
 
 [01:08:57] Jeremy Meador:  
 Yeah. So the military they're closing off that road I was telling you about the freeway that runs by there. And anyway, so they closed off this highway, and he said that they had. This was from one of the military men that was on the site. He told me they had brought the biggest crane in the county to pick this thing up. So it's a pretty big object. They got the biggest crane in the country to pick, not the country, the county. And he didn't exactly say what kind of crane it was or how big it was. I'm assuming pretty big. I asked him the question about helicopters. If there was a helicopter involved, I guess the helicopters at that point in time weren't like they are nowadays. They weren't good enough to pick the object up and carry it like you could now.
@@ -686,10 +680,10 @@ But So, anyways, I guess they put it on a giant flatbed truck and they drove it 
 That that would be a logical yeah. That certainly would be a logical place to take it. All right, hold tight. My guest is Jeremy Meador, and he's got an awful lot of information about a crash that didn't happen. Except, of course, it sounds like it really did.
 
 [01:11:53] Ross Mitchell:  
-Of 51. This is Dark Matter with Art Bell. To join the show, please call 1-855-REAL-UFO. That's 1-855-732-5836. And
+From the area of 51, this is Dark Matter with Art Bell. To join the show, please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [01:12:04] Art Bell:  
-This is the area of fifty one. Evening, everybody. Jeremy Meador is my guest now. What you're hearing about is very interesting because it really sounds, for all the world to me, just like a Roswell, only here in Nevada and little known. But obviously, there is some serious amount of evidence to go along with this. And by the way, on that note, it's my understanding Jeremy is emailing a couple of segments of photographs to my webmaster Keith Rowland, and we'll get them up for you. That may identify the location. Jeremy, you're back on the air again.
+And this is the area of 51. Evening, everybody. Jeremy Meador is my guest now. What you're hearing about is very interesting because it really sounds, for all the world to me, just like a Roswell, only here in Nevada and little known. But obviously, there is some serious amount of evidence to go along with this. And by the way, on that note, it's my understanding Jeremy is emailing a couple of segments of photographs to my webmaster Keith Rowland, and we'll get them up for you. That may identify the location. Jeremy, you're back on the air again.
 
 [01:12:51] Jeremy Meador:  
 Yeah, I'm sending you the pictures. About two or three separate emails because they won't let me send them all at once for some reason.
@@ -707,10 +701,10 @@ And number two, of you standing at this. Well, you called it a indentation in th
 Yes, they're actually of the. I call it a crater. It looks like a crater, like a hole in the side of the mountain.
 
 [01:13:29] Art Bell:  
-All right, and
+All right.
 
 [01:13:30] Jeremy Meador:  
-The pictures also are there. Some of them are of the of a, I guess you could call it a base of some sort, a government base that was put in, that was made around the crash site. I'll get into that in a minute.
+And the pictures also are there. Some of them are of the of a, I guess you could call it a base of some sort, a government base that was put in, that was made around the crash site. I'll get into that in a minute.
 
 [01:13:44] Art Bell:  
 A base made around the, okay, go ahead.
@@ -725,10 +719,10 @@ Right,
 And land on a runway like a normal airplane could. Well, once project once the X fifteen spy plane, they stopped doing that. They started using these bases to monitor UFOs and UFO tracking activity, supposedly, because I guess from workers that worked there in the seventies, they were saying that the government, what they saw in the military, was if a UFO had crashed here in the past, maybe they would come back in the future. Was their way of thinking at the time?
 
 [01:14:40] Art Bell:  
-Isn't that interesting? I talked
+Isn't that interesting?
 
 [01:14:44] Jeremy Meador:  
-To Harry Drew on the Kingman UFO crash. He said that there was radar tracking towers built there. That was, I believe, a couple years after this.
+I talked to Harry Drew on the Kingman UFO crash. He said that there was radar tracking towers built there. That was, I believe, a couple years after this.
 
 [01:14:56] Art Bell:  
 Do you have any idea why they would have it set in their minds that if UFO had crashed once, it would likely there be another.
@@ -800,7 +794,7 @@ That was the military. The Men in Black story. The more interesting ones I'm get
 All right.
 
 [01:22:11] Jeremy Meador:  
-Well, on the last time we went to Ely, which was back in May, me and my best friend were we went. This was one of the first times we went to the crash site. We had got these rocks, and we were out cruising around. Well, we were actually filming videos that we were gonna put on a short documentary we're planning on making, and on my best friend's camera, you could see that there's the blacked out vans are in the background with the people sitting, and they didn't get out of the vans, but they showed up at several of our filming locations. And this is this area is very remote. I said, " Like Ely's the biggest town for 200 miles in any direction, so why? What are the chances they would follow us to small towns? And I'd like to tell you, most of these towns are like an hour or two apart, so it's pretty long distance for these people to be showing up. That's that was concerning, but that's not the weirdest one. I guess it was back around 2011. Me and my best friend and my brother were actually gonna get ready to take one of our trips to Ely, and we're going to interview a lady that lived in Ely. I guess she had seen something like the craft being transported through town or something.
+Well, on the last time we went to Ely, which was back in May, me and my best friend were we went. This was one of the first times we went to the crash site. We had got these rocks, and we were out cruising around. Well, we were actually filming videos that we were gonna put on a short documentary we're planning on making, and on my best friend's camera, you could see that there's the blacked out vans are in the background with the people sitting, and they didn't get out of the vans, but they showed up at several of our filming locations. And this is this area is very remote. I said, "Like Ely's the biggest town for 200 miles in any direction, so why? What are the chances they would follow us to small towns?" And I'd like to tell you, most of these towns are like an hour or two apart, so it's pretty long distance for these people to be showing up. That's that was concerning, but that's not the weirdest one. I guess it was back around 2011. Me and my best friend and my brother were actually gonna get ready to take one of our trips to Ely, and we're going to interview a lady that lived in Ely. I guess she had seen something like the craft being transported through town or something.
 
 [01:23:25] Art Bell:  
 Right.
@@ -818,7 +812,7 @@ Yes. There was a man named Claude House. He's actually on that video that you ha
 Right?
 
 [01:24:58] Jeremy Meador:  
-He was talking to the Channel Eight News in Reno. I think that video is from ' 07 or ' 06. He was telling his story about what he had seen or what he thinks he remembered. Well, I was told by a couple of the locals to go call him because I guess him and his brother were young at the time, but they had seen something. I called him. I called Mr. House, and he told me, " Oh, I'll be glad to do an interview with you." And I said, " Okay, it's a paranormal interview," is what I described it as. And he was like, " Okay, let's do the interview." So I called him on the phone to try to get like a pre-screening before I actually drove up to where he lives, and this man, he was like, okay, well, what do you want to ask me? And I told him, okay, well, we're going to be doing a story on UFOs and this and that. And all of a sudden, I told him, okay, well, tell me about the Elu UFO crash and what you know. This man, he did a 360. He went from calm to hysterics. This man starts blubbering and crying. Like I call it crying. It sounded like he was crying. He got very concerned. He told me word for word. He said they told me not to talk about it. They told me that I'm in danger if I tell you this. And he kept saying, They, they, they." I don't know who they is, but he said they came to his house and they are monitoring him and his phone calls, I guess. And he was pretty scared.
+He was talking to the Channel Eight News in Reno. I think that video is from '07 or '06. He was telling his story about what he had seen or what he thinks he remembered. Well, I was told by a couple of the locals to go call him because I guess him and his brother were young at the time, but they had seen something. I called him. I called Mr. House, and he told me, "Oh, I'll be glad to do an interview with you." And I said, "Okay, it's a paranormal interview," is what I described it as. And he was like, "Okay, let's do the interview." So I called him on the phone to try to get like a pre-screening before I actually drove up to where he lives, and this man, he was like, okay, well, what do you want to ask me? And I told him, okay, well, we're going to be doing a story on UFOs and this and that. And all of a sudden, I told him, okay, well, tell me about the Ely UFO crash and what you know. This man, he did a 360. He went from calm to hysterics. This man starts blubbering and crying. Like I call it crying. It sounded like he was crying. He got very concerned. He told me word for word. He said, "They told me not to talk about it. They told me that I'm in danger if I tell you this." And he kept saying, "They, they, they." I don't know who they is, but he said they came to his house and they are monitoring him and his phone calls, I guess. And he was pretty scared.
 
 [01:26:27] Art Bell:  
 That sounds like MIB. All right, so you said you're now in your mid twenties, right?
@@ -830,13 +824,13 @@ Yeah.
 When did you begin investigating this? How long have you been at it?
 
 [01:26:39] Jeremy Meador:  
-Since about ' 07 or ' 08. So that's
+Since about '07 or '08.
 
 [01:26:42] Art Bell:  
-Long time.
+So that's a long time.
 
 [01:26:44] Jeremy Meador:  
-Since I was about eighteen, nineteen.
+Since I was about 18, 19.
 
 [01:26:45] Art Bell:  
 Yeah, that's a long time. So you've been at this a long time, and you've gained the kind of gained the trust of the people there.
@@ -884,7 +878,7 @@ Bright yellow color, but it was hollow in the center. It felt like it was hollow
 Well. Generally, Jeremy, I've found that if you have a sample of something that is really anomalous, I can guarantee you that somebody will come along, Linda Moulton Howe, or somebody at that level who is interested in real science. And if they find that it's anomalous, they will get it to the right labs. I can promise you.
 
 [01:31:10] Jeremy Meador:  
-I know. I think they wanted like three thousand dollars or something like that to look at a similar sample from the Kingman UFO crash. I know he said he paid for it out of pocket. So after hearing that, I didn't even think
+I know. I think they wanted like $3,000 or something like that to look at a similar sample from the Kingman UFO crash. I know he said he paid for it out of pocket. So after hearing that, I didn't even think
 
 [01:31:23] Art Bell:  
 I. Oh, listen! Make no mistake, Jeremy. It's going to cost money to get it tested. What I'm saying, though, is if what you have is really anomalous, trust me. The people who count will find a way to get the money to get it done. No problem.
@@ -908,13 +902,13 @@ I kind of want at least a piece of it to keep for myself.
 That'd be fine. I've received similar material, Jeremy, and I did exactly that. I kind of pieced it out for testing, and you'll hear a future show we'll do with Linda Moulton Howe that will give you some of the results from that testing. At any rate, let me assure you as we go into a break that it can be tested. That the right people will come along and test it for you.
 
 [01:34:05] Ross Mitchell:  
-Dark matter, much like Sirius XM, is all around you. To beam up with us, please dial 1-855-REAL-UFO. That's 1-855-732-5836.
+Dark Matter, much like Sirius XM, is all around you. To beam up with us, please dial 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [01:34:16] Art Bell:  
-All right. Good evening. My guest is Jeremy Meador from Las Vegas, and he has been investigating a alleged crash in Ely, Nevada, back in nineteen 1952, July 7th of 1952. Now, thus far, we're talking about witnesses who have seen what aliens with pincers. There were possibly as many as 16 bodies. He has had a Men in Black sort of experience on the phone. I would say more than in person. He has interviewed people who actually saw other people, and I, you know, some of this is pretty important eyewitness stuff. Actually, crawling on a UFO, crawling on a UFO. It destroyed some train tracks, turned them into virtual pretzels. He said, " It's coming out in sort of starts and stops and spurts, the story that is, but when you consider the totality of the story, and you consider that there is actual physical evidence to be examined, as well as a crash site, it adds up to quite a story. Now it is coming out sort of in somewhat disjointed pieces, and some of that may be my fault for asking early questions, or questions that should be asked later. Early, however, you want to look at it, I don't know. Jeremy, welcome back. Now, the whole the totality of your story is significant, and it seems to me that it's so significant that MUFON or some other very large organization should move in based on just what you found and the witnesses you've talked to, and conduct a real downtown investigation. What do you think?
+All right. Good evening. My guest is Jeremy Meador from Las Vegas, and he has been investigating a alleged crash in Ely, Nevada, back in 1952, July 7th of 1952. Now, thus far, we're talking about witnesses who have seen what aliens with pincers. There were possibly as many as 16 bodies. He has had a Men in Black sort of experience on the phone. I would say more than in person. He has interviewed people who actually saw other people, and I, you know, some of this is pretty important eyewitness stuff. Actually, crawling on a UFO, crawling on a UFO. It destroyed some train tracks, turned them into virtual pretzels, he said. It's coming out in sort of starts and stops and spurts, the story that is, but when you consider the totality of the story, and you consider that there is actual physical evidence to be examined, as well as a crash site, it adds up to quite a story. Now it is coming out sort of in somewhat disjointed pieces, and some of that may be my fault for asking early questions, or questions that should be asked later. Early, however, you want to look at it, I don't know. Jeremy, welcome back. Now, the whole the totality of your story is significant, and it seems to me that it's so significant that MUFON or some other very large organization should move in based on just what you found and the witnesses you've talked to, and conduct a real downtown investigation. What do you think?
 
 [01:36:10] Jeremy Meador:  
-I'm actually contacted Mufon and they weren't interested. I already sent them four or five emails talking about my material, and
+I actually contacted MUFON and they weren't interested. I already sent them four or five emails talking about my material, and
 
 [01:36:17] Art Bell:  
 Really,
@@ -932,10 +926,10 @@ I just don't. I don't really know. I don't know if they don't believe me or what
 Has anybody? I mean, in a real investigation, for example, Jeremy, you would bring an artist or some sort of artist to a witness, and you would say, "Look, what did this creature look like?" And you would attempt to do an artist drawing. You would do you know the normal stuff that investigators do. Has there been any representation to you like that? Anybody who's drawn what they saw?
 
 [01:37:26] Jeremy Meador:  
-Nobody's drawn anything. Nobody. Every time I usually ask if I could have them draw a sketch or if I could have them talk on camera, most of the time I don't have any sketches, by the way. But most of the time, they're afraid that somebody's going to contact them, or I don't know. Most of the time, they don't want to be have their story out to the public. A lot of
+Nobody's drawn anything. Nobody. Every time I usually ask if I could have them draw a sketch or if I could have them talk on camera, most of the time I don't have any sketches, by the way. But most of the time, they're afraid that somebody's going to contact them, or I don't know. Most of the time, they don't want to be have their story out to the public a lot of the time.
 
 [01:37:49] Art Bell:  
-The time, yeah, I do understand that people are very reluctant to talk about this kind of thing, and for probably pretty good reason. But gosh, it just begs to have more investigation. I guess you haven't you've been doggedly pursuing it, right?
+Yeah, I do understand that people are very reluctant to talk about this kind of thing, and for probably pretty good reason. But gosh, it just begs to have more investigation. I guess you haven't you've been doggedly pursuing it, right?
 
 [01:38:08] Jeremy Meador:  
 Oh yeah, I pretty much eat, sleep, and breathe eating for the most part. Yes. Who else am I going to say? I found the story to be really interesting. I'm kind of surprised that nobody else has really found anything. Found anything like nearly what I found? I don't know. I don't know exactly. No, I don't know if very many people haven't tried to find it, or if they just looked for that one specific time frame in August or what the deal is.
@@ -968,13 +962,13 @@ So I don't exactly know how long they kept that story up, but like I said, it wa
 Okay, have you pretty much stuck with the Ely crash, or have you been involved in ufology otherwise.
 
 [01:41:16] Jeremy Meador:  
-Well, funny story, really. There's a place called Mount Potosi. It's right outside Las Vegas. It's in between Pahrump and Las Vegas. I guess it's called Potusy. I can
+Well, funny story, really. There's a place called Mount Potosi. It's right outside Las Vegas. It's in between Pahrump and Las Vegas. I guess it's called Potosi.
 
 [01:41:27] Art Bell:  
-Walk out of my studio and look at Potusy if the sun was up.
+I can walk out of my studio and look at Potosi if the sun was up.
 
 [01:41:31] Jeremy Meador:  
-Oh well, Mount Potusy has. I guess there's a lot of UFO stories coming from Mount Potusy. I actually had a weird experience. What got me involved in ufology was when I was about 11 years old. I was in Scouts, and we went on this night hike in Mount Potusy because it's a Boy Scout camp up there. It's closed to the public, but we were on this night hike in the woods, and we went around this corner, and on this straightaway. I guess off to our left, ironically, like off to our left, there was some kind of an object that was sitting on the ground. It looked like the end of a boat, like a point, but it's coming off of an egg shaped craft. It was sitting on three stilts looking legs.
+Oh well, Mount Potosi has. I guess there's a lot of UFO stories coming from Mount Potosi. I actually had a weird experience. What got me involved in ufology was when I was about 11 years old. I was in Scouts, and we went on this night hike in Mount Potosi because it's a Boy Scout camp up there. It's closed to the public, but we were on this night hike in the woods, and we went around this corner, and on this straightaway. I guess off to our left, ironically, like off to our left, there was some kind of an object that was sitting on the ground. It looked like the end of a boat, like a point, but it's coming off of an egg shaped craft. It was sitting on three stilt-looking legs.
 
 [01:42:17] Art Bell:  
 Right.
@@ -983,10 +977,10 @@ Right.
 And me, my mom, and three other scouts and their moms actually walked past this craft. I didn't think nothing of it at the time, until the next morning when we came back and the thing was gone. You could see three indentations in the ground where the thing was sitting. I firmly believe that it was a UFO. I mean, you could argue that it wasn't, but I think that it was personally. That's what got me interested in ufology.
 
 [01:42:44] Art Bell:  
-All right. Well, anyway, with regard to the crash in Ely, coming back to that for a second, we've covered where it happened, when it happened. Of course, we I guess we can't know what became of the creatures. We can't know what became of the craft itself. Well,
+All right. Well, anyway, with regard to the crash in Ely, coming back to that for a second, we've covered where it happened, when it happened. Of course, we I guess we can't know what became of the creatures. We can't know what became of the craft itself.
 
 [01:43:02] Jeremy Meador:  
-I can tell you a little bit about what happened to the creatures.
+Well, I can tell you a little bit about what happened to the creatures.
 
 [01:43:05] Art Bell:  
 All right, please do.
@@ -1043,28 +1037,28 @@ Yeah, right now I'm putting up right now.
 You're putting them up now.
 
 [01:46:44] Jeremy Meador:  
-I'm pushing it right now.
+I'm publishing it right now.
 
 [01:46:46] Art Bell:  
 And where are they going to be, Jeremy?
 
 [01:46:48] Jeremy Meador:  
-It's elyufocrash.`webs.com`. Eely ufo
+It's `elyufocrash.webs.com`.
 
 [01:46:52] Art Bell:  
-Crash. Yep, and then a
+Ely UFO crash?
 
 [01:46:58] Jeremy Meador:  
-Period, and then w e b s. Dot com.
+Yep, and then a period, and then W-E-B-S dot com.
 
 [01:47:05] Art Bell:  
-Think I've got it. That's eely u. Hold on a second, Jeremy. Eely ufo crash. Period.
+I think I've got it. That's Ely U. Hold on a second, Jeremy. Ely UFO crash. Period.
 
 [01:47:14] Jeremy Meador:  
 Yeah.
 
 [01:47:14] Art Bell:  
-W e b s dot com.
+W-E-B-S dot com.
 
 [01:47:17] Jeremy Meador:  
 Yeah.
@@ -1073,13 +1067,7 @@ Yeah.
 Okay. That means we'll get them eventually.
 
 [01:47:22] Jeremy Meador:  
-Because it says that it was published right like a couple seconds ago, so it should be on there
-
-[01:47:26] Art Bell:  
-Right
-
-[01:47:26] Jeremy Meador:  
-Now.
+Because it says that it was published right like a couple seconds ago, so it should be on there right now.
 
 [01:47:27] Art Bell:  
 All right, Jeremy. Is there anything else about this story, from the Men in Black encounter to the actual material evidence you have to the eyewitness reports that you have not told me about yet? Anything really important that we need to get on the air?
@@ -1106,10 +1094,10 @@ All right, is there anything further to be seen up there? If somebody goes into 
 If you go to the site that's near McGill and Cherry Creek, there are rocks similar to the one that I was given out there. I didn't want to take all of them, but there are similar rocks out there. I don't know.
 
 [01:50:13] Art Bell:  
-Okay, we're kind of having trouble with our connection now. You still there? No, we've lost Jeremy again. So sorry about that, Jeremy. I think we're going to call it at this point, and we're going to go to unscreened open lines. So go ahead and back there in Washington, open up the lines, and we'll give out the number, and we'll just go to unscreened open lines. Now, obviously, we just had a youngster on the air, and a very enthusiastic youngster on the air. He's been looking at this for some time. I think probably he's on to something. I don't know what. I do know that the physical evidence should be examined. There should be people who would go and speak to the witnesses and get some sort of description of what the creatures looked like, there would need to be a very great deal of follow-up to all of this for us to get it right. So I'm going to open up the lines right now, and we're just going to take some open line calls, and you can talk about anything you want to talk about. If you want to comment on what Jeremy said, you're welcome to do it. Now I will specify right at the top here that Jeremy didn't quite have it together in the sense that he kind of, I don't know, jumped around a little bit in the story, which made it difficult to understand on top of the bad line. But there's something here. Obviously, there's something here. So if you'd like to call us, if you'd like to get on the air, remember: if you want to wish me well, wish me back. It's Roswell's, please. The number is 855-REAL-UFO. That's 855-732-5836. And with that in mind, let's do it. Unscreened, open lines. Dark matter, you're on the air.
+Okay, we're kind of having trouble with our connection now. You still there? No, we've lost Jeremy again. So sorry about that, Jeremy. I think we're going to call it at this point, and we're going to go to unscreened open lines. So go ahead and back there in Washington, open up the lines, and we'll give out the number, and we'll just go to unscreened open lines. Now, obviously, we just had a youngster on the air, and a very enthusiastic youngster on the air. He's been looking at this for some time. I think probably he's on to something. I don't know what. I do know that the physical evidence should be examined. There should be people who would go and speak to the witnesses and get some sort of description of what the creatures looked like, there would need to be a very great deal of follow-up to all of this for us to get it right. So I'm going to open up the lines right now, and we're just going to take some open line calls, and you can talk about anything you want to talk about. If you want to comment on what Jeremy said, you're welcome to do it. Now I will specify right at the top here that Jeremy didn't quite have it together in the sense that he kind of, I don't know, jumped around a little bit in the story, which made it difficult to understand on top of the bad line. But there's something here. Obviously, there's something here. So if you'd like to call us, if you'd like to get on the air, remember: if you want to wish me well, wish me back. It's Roswells, please. The number is 855-REAL-UFO. That's 855-732-5836. And with that in mind, let's do it. Unscreened, open lines. Dark matter, you're on the air.
 
 [01:52:06] Caller 1 (Teresa Freilicher):  
-A little bit of story. Hello, my name is Teresa Freilicher.
+I'm a little bit distorted. Hello, my name is Teresa Freilicher.
 
 [01:52:10] Art Bell:  
 All right, Teresa, turn your radio off, please.
@@ -1145,10 +1133,10 @@ No, no, it wasn't. No, I don't think it was. But at any rate, I got out of the c
 So you're saying you're saying it was a craft.
 
 [01:55:37] Caller 1 (Teresa Freilicher):  
-It was a craft. Yes, it was a
+It was a craft. Yes, it was a craft.
 
 [01:55:39] Art Bell:  
-Craft of some sort. Yeah. Okay.
+Of some sort. Yeah. Okay.
 
 [01:55:40] Caller 1 (Teresa Freilicher):  
 Yeah. So, but it was there was not a sound at all, Mister Bell. Not an engine. Not a hum. Not a nothing. Absolutely.
@@ -1196,10 +1184,10 @@ Wait a minute, wait, wait, wait. Human or non-human, or non-human?
 They were too far away, but they appeared to be somewhat human. They had heads, necks, shoulders, arms, and the one thing that Mary said was they don't have five fingers. And see, I wasn't looking at the fingers, and we were waving to them, saying goodbye, and they waved back to us. The thing that's interesting is, ever since that episode, I've been intuitive. I'm an intuitive.
 
 [01:58:40] Art Bell:  
-Well, it obviously then affected you in some manner, and may have set that off. I don't know. That's fascinating. There you have a first-hand account of what I would call close encounter of the third kind. Right? When you're that close, when you can put your hand on a craft, and when you can wave to the whatever they are is in there, I would say that's a close encounter of the third kind or whatever. Wow, dark matter, you're on the air. Hello. Is
+Well, it obviously then affected you in some manner, and may have set that off. I don't know. That's fascinating. There you have a first-hand account of what I would call close encounter of the third kind. Right? When you're that close, when you can put your hand on a craft, and when you can wave to the whatever they are is in there, I would say that's a close encounter of the third kind or whatever. Wow, Dark Matter, you're on the air. Hello.
 
 [01:59:16] Caller 2 (Mike):  
-This Art?
+Is this Art?
 
 [01:59:17] Art Bell:  
 It is.
@@ -1385,10 +1373,10 @@ Oh wow, Art Bell, right?
 Yes.
 
 [02:16:15] Caller 7 (Tony):  
-Oh wow. Okay. I didn't. I never expect I would be on the air ever.
+Oh wow. Okay. I didn't. I never expect I would be on the air ever, actually.
 
 [02:16:18] Art Bell:  
-Actually. Okay. Well, here you are.
+Okay. Well, here you are.
 
 [02:16:21] Caller 7 (Tony):  
 All right. Awesome. Well, my name's Tony from Dallas, Texas.
@@ -1409,10 +1397,10 @@ That's correct.
 And you're at a cemetery.
 
 [02:16:46] Caller 7 (Tony):  
-That's correct. Yeah, so basically me, my girlfriend, and a couple of other friends too. We went out to the cemetery called Ross Cemetery in McKinney, Texas. So the crazy thing about it is, usually I am a skeptic, but at the same time I can be a believer at the same time, but only if proof is right there presented in front of me, something that's undisputable and definitely I can definitely tell you tonight that I actually have definitive proof of an EVP that actually that one of my friends actually captured, and I wasn't really too far. Wait, wait,
+That's correct. Yeah, so basically me, my girlfriend, and a couple of other friends too. We went out to the cemetery called Ross Cemetery in McKinney, Texas. So the crazy thing about it is, usually I am a skeptic, but at the same time I can be a believer at the same time, but only if proof is right there presented in front of me, something that's undisputable and definitely I can definitely tell you tonight that I actually have definitive proof of an EVP that actually that one of my friends actually captured, and I wasn't really too far away from that.
 
 [02:17:22] Art Bell:  
-Wait, wait, wait, wait! Stop, stop, stop! Hold on, hold on. You have definite, hold on, you have definitive proof of an ET that you captured.
+Wait, wait, wait, wait, wait, wait! Stop, stop, stop! Hold on, hold on. You have definite, hold on, you have definitive proof of an ET that you captured.
 
 [02:17:32] Caller 7 (Tony):  
 Of a EVP.
@@ -1427,22 +1415,22 @@ Of a voice.
 Okay. All right. Yeah. So you were in you were in a graveyard and you had a recorder with you.
 
 [02:17:43] Caller 7 (Tony):  
-That's correct. Well, my friend had a recorder. It was actually from his cell phone, but you can actually hear it very well. Actually, I have uploaded it on the website a couple. I want to say sometime last week because I've always been very scared. Honestly, that's the way I felt. I've always been kind of very scared, kind of shy away to see if I could put out paranormal evidence out to my friends. Okay,
+That's correct. Well, my friend had a recorder. It was actually from his cell phone, but you can actually hear it very well. Actually, I have uploaded it on the website a couple. I want to say sometime last week because I've always been very scared. Honestly, that's the way I felt. I've always been kind of very scared, kind of shy away to see if I could put out paranormal evidence out to my friends.
 
 [02:18:08] Art Bell:  
-What you're talking about is okay. You're talking about an electronic voice phenomenon. You were in. Okay. Do actually do you have it with you right now?
+Okay, what you're talking about is-okay. You're talking about an electronic voice phenomenon. You were in. Okay. Do actually do you have it with you right now?
 
 [02:18:18] Caller 7 (Tony):  
-Yes, I do. I can actually email you the link. Whatever email I can send it to, or
+Yes, I do. I can actually email you the link. Whatever email I can send it to, or yeah, I can just play it.
 
 [02:18:23] Art Bell:  
-Yeah, I can just play it. Play it. Let me hear it.
+Play it. Let me hear it.
 
 [02:18:26] Caller 7 (Tony):  
-Okay. All right. Yeah. Sure. Let me just grab it real quick. Yeah.
+Okay. All right. Yeah. Sure. Let me just grab it real quick.
 
 [02:18:29] Art Bell:  
-Go ahead.
+Yeah, go ahead.
 
 [02:18:30] Caller 7 (Tony):  
 Give me.
@@ -1451,7 +1439,7 @@ Give me.
 We're going to do it. Yeah, I'm waiting. I'll wait. We will do a show on EVP, electronic voice phenomena. And this man went. This man went to a graveyard, and apparently somebody had a recorder going on a phone, and captured what you're about to hear.
 
 [02:18:50] Caller 7 (Tony):  
-Right here it is. Right here. Let me just go ahead and skip over to the last minute because it's a three minute and thirty nine second EVP. But let me go and skip over to the last minute of it because you could definitely hear it. Look for something that that says something whispering, "Come out and play." Here it is.
+Right here it is. Right here. Let me just go ahead and skip over to the last minute because it's a 3-minute and 39-second EVP. But let me go and skip over to the last minute of it because you could definitely hear it. Look for something that that says something whispering, "Come out and play." Here it is.
 
 [02:19:11] Art Bell:  
 All right.
@@ -1505,7 +1493,7 @@ Yeah. Hey, Art. How you doing?
 Okay, sir.
 
 [02:22:13] Caller 8:  
-I got a quick story. I was in California, and I was basically babysitting my mom's apartment. She had taken a week vacation to Las Vegas, and I was laying on the couch watching TV. And she had a big mirror on a mantle above the fireplace. And I had the sliding glass door shut. You know there was no wind, and the mirror like flew off about three or four feet, and it shattered with the mirror facing up, and it scared the heck out of me. And I called my mom in Vegas, and I said, "Hey, you know the mirror just fell off," and she had gotten woken up, you know, basically at the same time hearing footsteps walking across, you know, by her bed, you know. So it was a weird, you know, thing at the same time because I called her thirty seconds after the mirror had crashed, you know, and I figure you know if there was any wind the mirror would have just went straight down.
+I got a quick story. I was in California, and I was basically babysitting my mom's apartment. She had taken a week vacation to Las Vegas, and I was laying on the couch watching TV. And she had a big mirror on a mantel above the fireplace. And I had the sliding glass door shut. You know there was no wind, and the mirror like flew off about three or four feet, and it shattered with the mirror facing up, and it scared the heck out of me. And I called my mom in Vegas, and I said, "Hey, you know the mirror just fell off," and she had gotten woken up, you know, basically at the same time hearing footsteps walking across, you know, by her bed, you know. So it was a weird, you know, thing at the same time because I called her 30 seconds after the mirror had crashed, you know, and I figure you know if there was any wind the mirror would have just went straight down off the bottom.
 
 [02:23:18] Art Bell:  
 So what? Yeah, okay. So what do you think it was?
@@ -1604,10 +1592,10 @@ And you were how old then?
 This was when I was like eight and nine years old, and a force was making me come down to the store, making me going down the steps, and I couldn't stop myself. And I turned my back, looking at my cousin, and he's sitting there just looking at me. And I'm going down the step. I got so close to the thing. His eyes was pearly white, was pearly black. I can see my own reflection off the guy. I remember the step always vividly to this very moment because can't nobody had nobody helped me with like what's going on. And anyway, and he.
 
 [02:33:41] Art Bell:  
-And I'm afraid I'm listen I there's no way I'm going to be able to give you closure in a situation like that. I'm sorry that happened to you, but in terms of my giving you closure, not going to happen. That sounds like the sort of thing that you would run by, you know, a hypnotist who would regress you and try and find out what actually happened. I had a sister who sleepwalked, and it was really scary and really eerie, and kind of dangerous. I wonder how many of the rest of you have had family members who sleepwalk. It's eerie. It really, really is eerie to see somebody sort of because they're in I don't know a trance-like state. And you don't know what to do-to wake them up, to not wake them up. Usually, the best thing is try to get them back to bed without waking them, if you're able to do it. But you know, most times you really have to. Hello, dark matter. You're on the air. Hello. Hey,
+And I'm afraid I'm listen I there's no way I'm going to be able to give you closure in a situation like that. I'm sorry that happened to you, but in terms of my giving you closure, not going to happen. That sounds like the sort of thing that you would run by, you know, a hypnotist who would regress you and try and find out what actually happened. I had a sister who sleepwalked, and it was really scary and really eerie, and kind of dangerous. I wonder how many of the rest of you have had family members who sleepwalk. It's eerie. It really, really is eerie to see somebody sort of because they're in I don't know a trance-like state. And you don't know what to do-to wake them up, to not wake them up. Usually, the best thing is try to get them back to bed without waking them, if you're able to do it. But you know, most times you really have to. Hello, dark matter. You're on the air. Hello.
 
 [02:34:47] Caller 11 (Jim):  
-This is Jim.
+Hey, this is Jim.
 
 [02:34:48] Art Bell:  
 Hi, Jim.
@@ -1637,7 +1625,7 @@ How you doing, Art?
 Doing fine, sir.
 
 [02:36:50] Caller 12:  
-First of all, I want to say Roswell's.
+First of all, I want to say Roswells.
 
 [02:36:52] Art Bell:  
 Thank you.
@@ -1646,7 +1634,7 @@ Thank you.
 First time caller, longtime listener, and I just want to say thank you so much for choosing to come back on the air. You made my nights complete now.
 
 [02:37:01] Art Bell:  
-Okay, thank you. That's Roswell's.
+Okay, thank you. That's Roswells.
 
 [02:37:03] Caller 12:  
 I found it fascinating. The guy called about the mirror. I had an incident my wife and I did at the house we bought here, probably about no about a year and a half ago. We was up in the bedroom, and about one o'clock in the morning, we're just laying in bed getting ready to go to sleep, and something sounded like it was wiggling the door on the closet.
@@ -1772,16 +1760,16 @@ Okay, go ahead. That's where I'm from. Anyhow, I know all about Ely, Nevada. I w
 You're telling me that you know all about Ely.
 
 [02:43:00] Caller 14 (Bill):  
-I know all about the town of Ely, the surrounding area of Ely, Cherry Creek. I've
+I know all about the town of Ely, the surrounding area of Ely, Cherry Creek. I've been there.
 
 [02:43:06] Art Bell:  
-Been there. You know about you know about the crash?
+You know about the crash?
 
 [02:43:09] Caller 14 (Bill):  
 No, I don't know about the crash. And I went up there for 25 years, and no one up there could ever tell me about. I've been to the railroad museum. I've gone through it a few dozen times. Have you heard about the crash? Anyone that can tell me about the crash? I'm sorry, but I wanted to let you know there are a lot of miners up there, so if anybody goes there to check things out, be very careful.
 
 [02:43:35] Art Bell:  
-All right, this was in ninth in July of fifty two.
+All right, this was in July of '52.
 
 [02:43:40] Caller 14 (Bill):  
 Yeah, I wasn't there then.
@@ -1838,16 +1826,16 @@ It was a very interesting story. He was a little bit discombobulated, but other 
 Nor had I,
 
 [02:46:39] Caller 14 (Bill):  
-Many times, and talked to all the people in the town. I knew the people in the newspaper. All
+Many times, and talked to all the people in the town. I knew the people in the newspaper.
 
 [02:46:45] Art Bell:  
-Right, I'll tell you what. The next time you go up there, ask about this. All right.
+All right, I'll tell you what. The next time you go up there, ask about this. All right.
 
 [02:46:51] Caller 14 (Bill):  
-I will. I
+I will. I will definitely.
 
 [02:46:51] Art Bell:  
-Will definitely. Yep. All right. Sorry. Thank you very much. Please do that. In other words, if you really do frequent the area and know people up there, then by all means, to say, Hey, listen, I wonder if you know anybody who knows about a crash, a UFO crash that was said to have occurred here back in 1952. In other words, don't come at it, you know, kind of like you're an MIB or something. Just you know, kind of casually say, "What do you know?" Dark matter, you're on the air.
+Yep. All right. Sorry. Thank you very much. Please do that. In other words, if you really do frequent the area and know people up there, then by all means, to say, Hey, listen, I wonder if you know anybody who knows about a crash, a UFO crash that was said to have occurred here back in 1952. In other words, don't come at it, you know, kind of like you're an MIB or something. Just you know, kind of casually say, "What do you know?" Dark matter, you're on the air.
 
 [02:47:22] Caller 15 (Levi):  
 Hi, Art.
@@ -1889,7 +1877,7 @@ The only thing I want to see in a mirror is myself, and I'm not wild about that.
 Yeah, if you're not open to it, or you tell them they're not welcome, usually they don't come to the mirror. But you have to reinforce that they only come when you want them to. Otherwise,
 
 [02:49:14] Art Bell:  
-I'm going to try and remember that. Uh huh. In other words, mirror on the wall, don't show me anybody else at all.
+I'm going to try and remember that. Uh huh. In other words, mirror, mirror on the wall, don't show me anybody else at all.
 
 [02:49:22] Caller 15 (Levi):  
 Well, you could do it that way. Usually, when I'm dealing with them, I just tell them in a firm voice, "Please leave. Not right now." And usually I don't have to worry about them after that.
@@ -1901,10 +1889,10 @@ All right, well I'll certainly keep that in mind. Thank you very much.
 You're welcome. Bye.
 
 [02:49:37] Art Bell:  
-Mirror on the wall. No, thank you. I've seen it all. Don't want any moving figures. No wispy figures. No ghosts. No goblins.
+Mirror, mirror on the wall. No, thank you. I've seen it all. Don't want any moving figures. No wispy figures. No ghosts. No goblins.
 
 [02:51:12] Ross Mitchell:  
-Area of fifty-one, this is Dark Matter with Art Bell. To join the show, please call 1-855-REAL-UFO. That's 1-855-732-5836.
+From the area of 51, this is Dark Matter with Art Bell. To join the show, please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:51:24] Art Bell:  
 I'm not sure what we're talking about right now. Sort of a little bit of everything. It's called open lines. It's called unscreened open lines. So anything that you want to talk about is fair game. That's what it's really all about. That ghost is me. Hi there. You're on Dark Matter.
@@ -1916,13 +1904,7 @@ Hello, Mr. Bell.
 Great to talk to you, sir. Great to talk to you. Sounds like you're moving right along in a truck.
 
 [02:51:57] Caller 16:  
-Oh yes, sir. I am. Yes, sir.
-
-[02:52:00] Art Bell:  
-I'm
-
-[02:52:00] Caller 16:  
-Down here in Texas.
+Oh yes, sir. I am. Yes, sir. I'm down here in Texas.
 
 [02:52:01] Art Bell:  
 Okay.
@@ -1940,13 +1922,19 @@ Well, not necessarily, but I remember it had a terrible effect on me, and I it w
 Right. Are you really sure you want to hear that? In the dark, in the nighttime, in a truck in Texas.
 
 [02:52:45] Caller 16:  
-Well, yes, sir. If there's some kind of explanation to what it is,
+Well, yes, sir. If there's some kind of explanation to what it is, I mean, if that-
 
 [02:52:56] Art Bell:  
-I mean, if that. All right. You wish you receive. In the night to just stay there. Don't hang up. Are you still there? Good. Yes, sir. In the 1980s, Russian scientists in Siberia were performing a series of borehole experiments. These digs were typically performed for purposes of geotechnical investigation and the location of rare mineral deposits. But in this case, the geologists in Russia simply wanted to see how deep they could go. This is a true incident, or at least a reported incident, was in the wire service. Their experiment began without incident, but when their drill reached the nine-mile mark-that would be deeper than anyone had ever drilled before-it's rotation became erratic. They had apparently drilled into a hollow opening underground. Inside the cavern, temperature sensors read upwards of two thousand degrees Fahrenheit. It was then they decided to send a microphone down to gather more data. The microphone only lasted about thirty seconds in the heat of the cavern before malfunctioning. But in those thirty seconds, the scientists caught something incredible on tape.
+All right. You wish, you receive. In the night, just stay there. Don't hang up. Are you still there? Good.
+
+[02:53:04] Caller 16:  
+Yes, sir.
+
+[02:53:05] Art Bell:  
+In the 1980s, Russian scientists in Siberia were performing a series of borehole experiments. These digs were typically performed for purposes of geotechnical investigation and the location of rare mineral deposits. But in this case, the geologists in Russia simply wanted to see how deep they could go. This is a true incident, or at least a reported incident, was in the wire service. Their experiment began without incident, but when their drill reached the nine-mile mark-that would be deeper than anyone had ever drilled before-its rotation became erratic. They had apparently drilled into a hollow opening underground. Inside the cavern, temperature sensors read upwards of 2,000 degrees Fahrenheit. It was then they decided to send a microphone down to gather more data. The microphone only lasted about 30 seconds in the heat of the cavern before malfunctioning. But in those 30 seconds, the scientists caught something incredible on tape.
 
 [02:54:25] Caller 16:  
-Yes, sir. I remember it very
+Yes, sir. I remember it very clearly.
 
 [02:55:04] Art Bell:  
 There you go. That's it. You really sure you wanted to hear that, huh?
@@ -1991,13 +1979,7 @@ Hey, Ward.
 Hey. I wanted to say Uber Roswells and 51s from BellGab.
 
 [02:56:42] Art Bell:  
-Uber Roswells.
-
-[02:56:43] Caller 17 (Ward):  
-I
-
-[02:56:43] Art Bell:  
-Got that. Thank you. That's fine.
+Uber Roswells. I got that. Thank you. That's fine.
 
 [02:56:45] Caller 17 (Ward):  
 And thank you for saving this from 10 years of snoring on the radio. I wanted to actually tell you that you know a lot of us have been living on your old shows in MP3 format, and you've discussed some things in there that you talked about, but you really didn't go into detail. So, could you discuss? I have three questions for you here. Any of your closet experiences? Any of your red eye experiences? Or any?
@@ -2120,10 +2102,10 @@ What do you think they are, Art?
 Something that, given the opportunity, would grab your neck and rip it out.
 
 [03:02:37] Caller 19 (Mike):  
-Oh my God! I got the cat here to save
+Oh my God! I got the cat here to save me.
 
 [03:02:42] Art Bell:  
-Me. Or maybe just a bug going across. Yeah,
+Or maybe just a bug going across. Yeah,
 
 [03:02:44] Caller 19 (Mike):  
 Yeah. I look for insects, but there's none there. I got another question for you. I was looking at the crane advertisement, and I noticed you're standing next to a King Air three hundred and fifty. Are you a pilot? And is that your airplane?
@@ -2138,10 +2120,10 @@ Oh, well, so much for piloting.
 Compound fracture, actually, up in Alaska.
 
 [03:03:17] Caller 19 (Mike):  
-Holy cow! All
+Holy cow!
 
 [03:03:18] Art Bell:  
-Right, well, listen, thank you. Right, thank you very much, and I'll briefly tell you the story. I was working for KENI Radio up in Anchorage, and the radio station folks convinced me that it'd be a cool idea to promote the radio station by having me, who did their morning show, go off into the wilderness in Alaska, kind of into the wilderness, far as I was concerned, anyway, down near Palmer, Alaska, and hang glide. And for that purpose, they had found the owner of a hang gliding company, right? And he came along for my safety. And we were running. We were supposed to run along with this hang glider off a small cliff or hill, I guess would be more like it, and take flight, and then land. And that was going to be the that that was it. They said, " Art, nothing can go wrong. The wind is perfect. No problems. Guarantee you, you'll be fine. So, yes, I was in the air. I thought I had taken flight. The air was under me, the sky above, the ground below, and I think that I was probably airborne for about ten seconds, maybe twelve, and then that which could not happen occurred. As I was lying on the ground with my bones sticking out, the guy said, " You know, I'm really sorry." He said, " I'm sorry, Art. That wind came out of nowhere. That crosswind came out of nowhere." And I looked up at him and I said, " And I was kind of numb." I said, " You said it couldn't happen." I don't remember what was said after that. And on the way to the hospital, everybody donated their drugs to me. And so, by the time I got to the hospital to get the arm set, the doctor looked at me and said, " He's had enough." Dark Matter, you're on the air.
+All right, well, listen, thank you. Right, thank you very much, and I'll briefly tell you the story. I was working for KENI Radio up in Anchorage, and the radio station folks convinced me that it'd be a cool idea to promote the radio station by having me, who did their morning show, go off into the wilderness in Alaska, kind of into the wilderness, far as I was concerned, anyway, down near Palmer, Alaska, and hang glide. And for that purpose, they had found the owner of a hang gliding company, right? And he came along for my safety. And we were running. We were supposed to run along with this hang glider off a small cliff or hill, I guess would be more like it, and take flight, and then land. And that was going to be the that that was it. They said, "Art, nothing can go wrong. The wind is perfect. No problems. Guarantee you, you'll be fine." So, yes, I was in the air. I thought I had taken flight. The air was under me, the sky above, the ground below, and I think that I was probably airborne for about ten seconds, maybe twelve, and then that which could not happen occurred. As I was lying on the ground with my bones sticking out, the guy said, "You know, I'm really sorry." He said, "I'm sorry, Art. That wind came out of nowhere. That crosswind came out of nowhere." And I looked up at him and I said-and I was kind of numb-I said, "You said it couldn't happen." I don't remember what was said after that. And on the way to the hospital, everybody donated their drugs to me. And so, by the time I got to the hospital to get the arm set, the doctor looked at me and said, "He's had enough." Dark Matter, you're on the air.
 
 [03:05:38] Caller 20:  
 Bravo, Zart. How are you tonight?
@@ -2168,7 +2150,7 @@ Okay, okay. Well, I didn't realize he was involved that much with Roswell. When 
 Wait, wait, wait, wait, wait, wait, wait. Matrix. Do you believe that there's any chance, sir, that we are all living in a matrix? That we're all actually science is looking at this right now and getting ready to try and test for it. I mentioned this to Professor...
 
 [03:07:22] Caller 20:  
-We heard that over the air the last couple of days, and I you know I think that the answers are definitely out there. I went down to Sedona for a Indigo Children gathering here on eleven of twenty eleven, and that's when I got to meet Peter. And the whole week that I was down there, I got to see a lot of things around all the different portals and everything else there that would really indicate that something's breaking down. So I there's more than meets the eye here. We're definitely crossing over to a different dimension. That's kind of what I feel that the whole twenty twelve movement was us moving into that new paradigm where we can't see things like that. So
+We heard that over the air the last couple of days, and I you know I think that the answers are definitely out there. I went down to Sedona for a Indigo Children gathering here on 11-11 of 2011, and that's when I got to meet Peter. And the whole week that I was down there, I got to see a lot of things around all the different portals and everything else there that would really indicate that something's breaking down. So I there's more than meets the eye here. We're definitely crossing over to a different dimension. That's kind of what I feel that the whole 2012 movement was us moving into that new paradigm where we can't see things like that. So
 
 [03:08:04] Art Bell:  
 All right, I really appreciate the call. Thank you. How many of the rest of you think that we are living in some sort of matrix? Yeah, sure. I saw the movie like everybody else, but science is seriously considering this matter now. That we're in a matrix-that is to say, I've got quite a bit of material on it here, but I don't have to say much more than I've just said. How many of you have wondered whether we're actually living in a matrix? How many of you have seen some sort of evidence that you would cite that we actually are in a matrix? In other words, we're all puppets walking around in a pre-planned universe, and that if somebody were to throw the right switch, the pre-planned universe would effectively disappear, and we'd be somewhere or someone else. Dark Matter, you're on the air. Hello.
@@ -2258,7 +2240,7 @@ Okay, okay. Here's one for you. It's not a UFO story, but it's an absolutely tru
 Right.
 
 [03:14:51] Caller 22:  
-And then about ten years after that, she died, but I didn't go to the funeral. And then about twenty two years ago, I was visiting my hometown, and I said, " I wonder if I went to the cemetery, if I could find my great aunt's grave." So I had been there as a child, maybe when I was six or seven, and I barely remembered how to get to the place. I ended I drove, and I ended up on a side street, but it was next to the cemetery, so it was a nice day. I got out of the car, walked along the edge of the property where there was a little stone wall, and then I got to a break in the wall, and there was a pathway that I guess the digging equipment and groundskeepers used that for access. So I said, " Well, I'll just go in here because it was very large cemetery, thousands of graves.
+And then about ten years after that, she died, but I didn't go to the funeral. And then about twenty two years ago, I was visiting my hometown, and I said, "I wonder if I went to the cemetery, if I could find my great aunt's grave." So I had been there as a child, maybe when I was six or seven, and I barely remembered how to get to the place. I ended I drove, and I ended up on a side street, but it was next to the cemetery, so it was a nice day. I got out of the car, walked along the edge of the property where there was a little stone wall, and then I got to a break in the wall, and there was a pathway that I guess the digging equipment and groundskeepers used that for access. So I said, "Well, I'll just go in here," because it was very large cemetery, thousands of graves.
 
 [03:15:47] Art Bell:  
 Okay.
@@ -2276,10 +2258,10 @@ Now, I have no explanation for that.
 You mean just being so close to it? The fact that you just went in, boom, there it is.
 
 [03:16:14] Caller 22:  
-Well, when I walked in, I barely knew how to get to the cemetery, so I got there, walked down that little path,
+Well, when I walked in, I barely knew how to get to the cemetery, so I got there, walked down that little path, and then stopped.
 
 [03:16:23] Art Bell:  
-And then stop. Guided, yeah, maybe you were guided.
+Guided, yeah, maybe you were guided.
 
 [03:16:27] Caller 22:  
 Well, and see, that's not the only experience of a psychic, I guess, nature that I've had in the mid ' 80s. I studied with a psychic, and the very first day of class, there were about a dozen people in the class, none of whom I met, I had ever known before. And the first exercise that we did was to hold an object owned by somebody else. Okay, I held this woman's ring. I guess it was or a bracelet, and picked up vibes or impressions of her home.
@@ -2306,10 +2288,10 @@ Hi, this is Mike calling from Central California. I had a quick question. If you
 I might. Sure. Why not?
 
 [03:18:20] Caller 23 (Mike):  
-All right. I sure missed those. Anyways, I'll keep it short. That was it. Great to hear you back on seven. Yeah, I had some other stuff, but I totally forgot. Seven
+All right. I sure missed those. Anyways, I'll keep it short. That was it. Great to hear you back on seven. Yeah, I had some other stuff, but I totally forgot. Seven three.
 
 [03:18:30] Art Bell:  
-Three. Totally blew it out of your mind. Seven three. That's ham radio. Truth or trash. That's kind of fun, and it's very simple. You simply get somebody who's got a story. You know, it wouldn't be as easy for me because I'm not. I would have to actually screen the calls to some degree myself. To get somebody who's got a really outrageous story and let them tell it, and then kind of have a panel of three or four people to judge whether it's truth or trash, and then have the person come back and you know tell the panel if they're right or wrong. It's a lot of fun. Ah, you're on Dark Matter. Hello. Hello. No, I guess you're not. Let's try this one. Dark Matter, you're on the air. Hi.
+Totally blew it out of your mind. Seven three. That's ham radio. Truth or trash. That's kind of fun, and it's very simple. You simply get somebody who's got a story. You know, it wouldn't be as easy for me because I'm not. I would have to actually screen the calls to some degree myself. To get somebody who's got a really outrageous story and let them tell it, and then kind of have a panel of three or four people to judge whether it's truth or trash, and then have the person come back and you know tell the panel if they're right or wrong. It's a lot of fun. Ah, you're on Dark Matter. Hello. Hello. No, I guess you're not. Let's try this one. Dark Matter, you're on the air. Hi.
 
 [03:19:24] Caller 24:  
 Hi, Art Ross. How do you, my friends?
@@ -2345,16 +2327,10 @@ Take care, and do take care. This is Dark Matter. I'm Art Bell.
 From the area of 51, this is Dark Matter with Art Bell. To join the show, please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [03:23:02] Art Bell:  
-This is really cool. Somebody has wormhole me. That doesn't sound right, does it? Somebody has sent me a message through the wormhole, which says, "Is it because of the entanglement theory, that holding objects can tell you things?" What a really cool thought! Is it because of entanglement? Now remember, what do we know about entanglement? We know it's quantum theory. We know that if two objects are made familiar to each other-particles, electrons-which flip and flop, they can then be separated. First, they have to be together, but then they can be separated. Well, by as much distance as you would care to put between them, and they will flip and flop in unison that point forward and forever more. So this person is saying, is it because of that entanglement theory, if you project it, that holding objects can tell you things? Is that fascinating or what? Dark matter, you're on the air. Hello. Hi. Hi.
+This is really cool. Somebody has wormholed me. That doesn't sound right, does it? Somebody has sent me a message through the wormhole, which says, "Is it because of the entanglement theory, that holding objects can tell you things?" What a really cool thought! Is it because of entanglement? Now remember, what do we know about entanglement? We know it's quantum theory. We know that if two objects are made familiar to each other-particles, electrons-which flip and flop, they can then be separated. First, they have to be together, but then they can be separated. Well, by as much distance as you would care to put between them, and they will flip and flop in unison that point forward and forever more. So this person is saying, is it because of that entanglement theory, if you project it, that holding objects can tell you things? Is that fascinating or what? Dark matter, you're on the air. Hello. Hi. Hi.
 
 [03:24:21] Caller 25:  
-Yes. Yes.
-
-[03:24:22] Art Bell:  
-Oh my
-
-[03:24:22] Caller 25:  
-Heavens! I have been waiting to talk to you for probably ten years about this story.
+Yes. Yes. Oh my heavens! I have been waiting to talk to you for probably 10 years about this story.
 
 [03:24:27] Art Bell:  
 All right, turn your radio off and let's.
@@ -2390,7 +2366,7 @@ Oh,
 Half million volt!
 
 [03:26:09] Caller 25:  
-Fantastic strawberries there, but we had a spyglass, and so we started looking at it through the spyglass. Yes, it raised up. It went across the bay over to Moss Landing because we're in Capitola at that point. So you know, there's a few miles between those, and it hovered in front of the Moss Landing plant for about thirty minutes, and we were looking at it through the spyglass, all three of us. I called the cops. They said you're seeing a fishing boat. Like fishing boats don't float in the air, and they're not green
+Fantastic strawberries there, but we had a spyglass, and so we started looking at it through the spyglass. Yes, it raised up. It went across the bay over to Moss Landing because we're in Capitola at that point. So you know, there's a few miles between those, and it hovered in front of the Moss Landing plant for about 30 minutes, and we were looking at it through the spyglass, all three of us. I called the cops. They said you're seeing a fishing boat. Like fishing boats don't float in the air, and they're not green
 
 [03:26:47] Art Bell:  
 Covered. No, they're not.
