@@ -8,7 +8,7 @@
 This is a special holiday rebroadcast of Coast to Coast AM with Art Bell. From January 29th and December 20th of this year, it's Art and his guest Mel Waters talking about Mel's hole. And now the best of Coast to Coast AM.
 
 [00:00:49] Ross Mitchell:  
-Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:01:23] Art Bell:  
 Mel Waters has appeared on Coast to Coast AM several times over the years. Now many may remember his accounts of the mysterious hole on his property in Central Washington, which appeared to have no bottom. The hole was, by Mel's account, measured to a depth of 80,000 feet, utilizing fishing line and a weight. Since Mel's first appearance on the show, many strange, fascinating, and rather unfortunate things have happened to Mel and the people somehow related to the hole. In a moment, it's back to Mel's hole and more. And now, here he is. From you know, I don't know where he is right now. Mel Waters. Mel, welcome to the program.
@@ -428,7 +428,7 @@ Well, I was there from yeah, I haven't tallied it up there, but I was basically 
 Okay, all right. No, no, hold on. We're at the bottom of the hour. I'm Art Bell. Mel Waters is my guest. Much more ahead.
 
 [00:19:26] Ross Mitchell:  
-Art Bell in the Kingdom of Nye from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:20:36] Art Bell:  
 My guest is Mel Waters of Mel's Hole fame, and he'll be right back. Now the keepers of the network vault of time information inform me that Mel Waters was originally on the program February 21st of 1997. Then again, February 24th, three days later. Then he wasn't on until April of 2000, that would have been what I guess when he came back to the U.S. So that's the timeline we've got. That sounds about right, Mel. So, you know, they paid you, Mel, a lot of money. I mean, there were several payments of a quarter million dollars, right?
