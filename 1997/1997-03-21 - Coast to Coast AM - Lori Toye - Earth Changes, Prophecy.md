@@ -569,7 +569,7 @@ California goes. I mean, it's. I think they've been hearing that for for a long 
 They've been hearing it so long; it's almost a joke. Well,
 
 [01:01:53] Lori Toye:  
-I'm sure it is. I can imagine it's kind of like you know, penny, penny, the sky is falling.
+I'm sure it is. I can imagine it's kind of like, you know, Henny Penny, the sky is falling.
 
 [01:01:57] Art Bell:  
 Yeah.
@@ -902,13 +902,13 @@ Get your umbrella out. If they'd like to read the prophecies, I've downloaded al
 Oh, you have?
 
 [01:33:52] Lori Toye:  
-Yes, they're all in there. There's a whole table of prophecies in there, and and that's at I'`mAmerica.com`. Okay,
+Yes, they're all in there. There's a whole table of prophecies in there, and and that's at `iamamerica.com`.
 
 [01:33:58] Art Bell:  
-And we've got a link on our website right now. But her website, I don't know if you've talked to your web person, Lori, but it's internally hemorrhaging at the moment. So if you cannot get on, wait a day or so. Yeah,
+Okay, and we've got a link on our website right now. But her website, I don't know if you've talked to your web person, Lori, but it's internally hemorrhaging at the moment. So if you cannot get on, wait a day or so.
 
 [01:34:12] Lori Toye:  
-If they wait a couple of days, we'll be able to get on there. But the Canadian prophecies are on there, the United States prophecies, the Mexican, South American prophecies are on there, the Japanese and Australian prophecies are on there, and and last but not least, the African and European prophecies.
+Yeah, if they wait a couple of days, they'll be able to get on there. But the Canadian prophecies are on there, the United States prophecies, the Mexican, South American prophecies are on there, the Japanese and Australian prophecies are on there, and and last but not least, the African and European prophecies.
 
 [01:34:29] Art Bell:  
 All right, Lori. Here come a couple of calls. Let's let people ask questions. Wildcard line, you're on the air with Lori Toye. Hello. Hello there.
@@ -1082,7 +1082,7 @@ All the time, in fact, that's what kept this office open is people calling and w
 All right, question from Rancho Mirage by fax, Lori. Is the term " masters" as in ascended masters, a title that you have chosen, or is it one the masters have offered to describe themselves?
 
 [01:40:38] Lori Toye:  
-They never call themselves that. That's a that's an excellent question because they never do. I think it's something that we've always called them. It's nothing I am better believing it, and it's existed far beyond my body of knowledge with this. I think it's something that we have probably given them that title, you know. But no, they never they never call themselves those names. In fact, they're quite humble. It's sweet to see that.
+They never call themselves that. That's a that's an excellent question because they never do. I think it's something that we've always called them. It's nothing I invented, believe me. It's existed far beyond my body of knowledge with this. I think it's something that we have probably given them that title, you know. But no, they never they never call themselves those names. In fact, they're quite humble. It's sweet to see that.
 
 [01:41:04] Art Bell:  
 That is interesting to note. Very very interesting.
@@ -1286,7 +1286,7 @@ It's a beautiful map. I think people will not be disappointed. I I agree. People
 Actually, a good friend of mine who passed away who introduced me to you through that map brought it over, and that's when I contacted you. It was awesome.
 
 [01:55:19] Lori Toye:  
-Well, you know, I was so fortunate at the time that you know that I I published the I AM America Map. I was affiliated with just such a beautiful group of designers and technical support. That we've always tried to keep quality in our work. We feel that we have a duty to present it in a beautiful way. As to the world map is a much larger map.
+Well, you know, I was so fortunate at the time that you know that I I published the I AM America Map. I was affiliated with just such a beautiful group of designers and technical support. That we've always tried to keep quality in our work. We feel that we have a duty to present it in a beautiful way too. The world map is a much larger map.
 
 [01:55:43] Art Bell:  
 Oh.
@@ -1661,7 +1661,7 @@ New Zealand. Let me pull up my map.
 Right.
 
 [02:17:48] Lori Toye:  
-Sometimes it's really hard to remember all the prophecies. I know the United States prophecies fairly well, but the foreign prophecies, I I need to always source back to the original material. enough, a lot of new land comes up over New Zealand.
+Sometimes it's really hard to remember all the prophecies. I know the United States prophecies fairly well, but the foreign prophecies, I I need to always source back to the original material. Interesting enough, a lot of new land comes up over New Zealand.
 
 [02:18:05] Art Bell:  
 New land over New Zealand.
@@ -1964,7 +1964,13 @@ Fairbanks, Alaska.
 Fairbanks, way up there.
 
 [02:44:00] Caller 20:  
-Yep. Okay. You're going to take a cruise up here pretty quick. That's a fact. Sounds like a nice trip. Art, I got a question for you.
+Yep. Okay. You're going to take a cruise up here pretty quick.
+
+[02:44:04] Art Bell:  
+That's a fact.
+
+[02:44:06] Caller 20:  
+Sounds like a nice trip. Art, I got a question for you.
 
 [02:44:10] Art Bell:  
 All right.
@@ -2069,7 +2075,7 @@ I'm in. Excuse me. I'm in the Greater Cleveland area, right on Lake Erie.
 Uh huh.
 
 [02:47:13] Caller 22:  
-And I have lived in El Paso, and I have family down there. And I have to say, about 20 years ago, 25 years ago, a woman who is somewhat of a prophetess in this area, had said to me that she saw me in New Mexico, and I thought, oh, you're you know out of your tree. But I have great strength within me drawing me towards New Mexico or back to El Paso, Texas. So, could you give me a little information on this?
+And I have lived in El Paso, Texas, and I have family down there. And I have to say, about 20 years ago, 25 years ago, a woman who is somewhat of a prophetess in this area, had said to me that she saw me in New Mexico, and I thought, oh, you're you know out of your tree. But I have great strength within me drawing me towards New Mexico or back to El Paso, Texas. So, could you give me a little information on this?
 
 [02:47:39] Art Bell:  
 Well, why don't we try it this way? Is she better off in Cleveland or New Mexico?
