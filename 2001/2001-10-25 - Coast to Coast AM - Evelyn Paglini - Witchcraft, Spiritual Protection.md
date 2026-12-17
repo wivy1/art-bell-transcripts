@@ -374,7 +374,7 @@ Hey, Art.
 Yes.
 
 [00:31:58] Caller 9:  
-Yeah, I've got a something for you to consider for your Quickening.
+Yeah, I've got something for you to consider for your Quickening.
 
 [00:32:03] Art Bell:  
 Ah, yes.
@@ -386,13 +386,13 @@ I'll send you the link to our newspaper here in town.
 Oh, where?
 
 [00:32:10] Caller 9:  
-The tornado here, and I'm in. I'm sorry, I'm in Urbana, Illinois.
+There's a tornado here. And I'm in... I'm sorry, I'm in Urbana, Illinois.
 
 [00:32:14] Art Bell:  
 Okay.
 
 [00:32:15] Caller 9:  
-And there was a tornado in Monticello, Illinois, which is
+And there was a tornado in Monticello, Illinois, which is...
 
 [00:32:20] Art Bell:  
 I heard about that. Yes.
@@ -1286,13 +1286,13 @@ But you do acknowledge, though, that those who call on the other guy can get pow
 Absolutely. That's why I fight fire with fire. I was trained as a spiritual warrior to fight the dark forces, so I have been taught their game. I use what they use against them.
 
 [01:25:11] Art Bell:  
-How in your life, Evelyn? How often do you use? Are you using the craft? I mean, is it a constant thing with you?
+How... In your life, Evelyn, how often do you use... are you using the craft? I mean, is it a constant thing with you?
 
 [01:25:20] Evelyn Paglini:  
 Constant. It's constant.
 
 [01:25:21] Art Bell:  
-It is.
+It is?
 
 [01:25:22] Evelyn Paglini:  
 Yeah, there's some form of the craft being used every moment of the day.
@@ -1301,13 +1301,13 @@ Yeah, there's some form of the craft being used every moment of the day.
 Really?
 
 [01:25:27] Evelyn Paglini:  
-Yes. Yeah, I live and I breathe it. I mean, it is. It's a way of life.
+Yes. Yeah, I live and I breathe it. I mean, it is... it's a way of life.
 
 [01:25:35] Art Bell:  
 Has it ever failed you?
 
 [01:25:37] Evelyn Paglini:  
-No, I have failed it.
+No. I have failed it.
 
 [01:25:41] Art Bell:  
 Ah, so any failure to have something occur, you would blame on yourself, not the craft.
