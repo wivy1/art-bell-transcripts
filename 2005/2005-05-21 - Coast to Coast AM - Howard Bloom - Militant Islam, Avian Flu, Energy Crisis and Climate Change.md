@@ -130,7 +130,7 @@ Yes. I'd like to discuss socialized automation.
 Socialized automation?
 
 [00:19:29] Caller 3:  
-And the necessity for this thing,
+And the necessity for this thing.
 
 [00:19:32] Art Bell:  
 Socialized automation. What do you mean by that?
@@ -142,7 +142,7 @@ Well, the chapter "Towards a Healthy Society" in the book Warp Speed A Plus expl
 Well, I think you're probably right. Ultimately, libertarianism probably is doomed, but it won't go easily into that gentle night, sir. I can assure you.
 
 [00:20:00] Caller 3:  
-All right. Do we really want robber barons armed with anything goes automation?
+All right. Do we really want robber barons armed with anything-goes automation?
 
 [00:20:07] Art Bell:  
 You're thinking we should have socialized automation. Is that right?
@@ -151,16 +151,16 @@ You're thinking we should have socialized automation. Is that right?
 That is correct.
 
 [00:20:12] Art Bell:  
-Give an example of socialized automation.
+Give me an example of socialized automation.
 
 [00:20:18] Caller 3:  
 We assign the industrial robots a hypothetical hourly wage, and then tax those hypothetical hourly wages.
 
 [00:20:26] Art Bell:  
-We- Wait a minute. We assign a hypothetical world hourly wage for everybody in the world, whether-
+We - wait a minute. We assign a hypothetical world hourly wage for everybody in the world, whether-
 
 [00:20:33] Caller 3:  
-Oh robots, industrial robots.
+Oh, robots, industrial robots.
 
 [00:20:35] Art Bell:  
 Oh, just robots.
@@ -190,10 +190,10 @@ To raise taxes for our government.
 See. All right. Well, that might be your future, sir, but it's certainly not the one that I'm looking forward to. Yeah, I think the robots actually would eventually get smart, form a union, don't you? All right, we're going to be in open lines from now until the top of the hour. So if you have something startling, interesting, compelling, pick up that phone and dial the number that we're going to provide for you shortly. From the hideout in the middle of the darkness, with the moon creeping through, and actually quite beautiful up there in the desert night. I'm Art Bell, and this is Coast to Coast AM. Don't touch that dial.
 
 [00:23:13] Ross Mitchell:  
-To talk with Art Bell, call the Wild Card Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint Access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:53] Art Bell:  
-Ah, indeed, to fly to the sun without burning a wing. Due to increased solar activity the thinning of the ozone layer. The deadly skin cancer melanoma is being seen more frequently in children now, despite the availability of sunscreens. Skin cancer in general is now on the rise. A group of chemists have made a discovery. They've discovered that adding a mixture of antioxidants to sunscreen enhances its protection from UV radiation. In animal studies, they found that a mixture of various topical antioxidants was more effective than any single antioxidant. What are some of these? They're the same things we've been told that we should ingest regularly in order to prevent the free radicals inside our bodies from causing cancer. Black and green tea, grape seed ointment, grape juice, like all colors, fruits and vegetables, powerful antioxidant, cranberry extracts. These all help prevent sunburn when applied to the skin. A little hint in this new world we live in. Charles in Phoenix, Arizona, agrees. He says, "Hey, Art, I'm a libertarian, and I agree with your last caller. Let's tax the robots and leave me the hell alone." Right on, Charles. First time caller line, you're on the air. Hello.
+Ah, indeed, to fly to the sun without burning a wing. Due to increased solar activity the thinning of the ozone layer. The deadly skin cancer melanoma is being seen more frequently in children now, despite the availability of sunscreens. Skin cancer in general is now on the rise. A group of chemists have made a discovery. They've discovered that adding a mixture of antioxidants to sunscreen enhances its protection from UV radiation. In animal studies, they found that a mixture of various topical antioxidants was more effective than any single antioxidant. What are some of these? They're the same things we've been told that we should ingest regularly in order to prevent the free radicals inside our bodies from causing cancer. Black and green tea, grape seed ointment, grape juice, like all colors, fruits and vegetables, powerful antioxidant, cranberry extracts. These all help prevent sunburn when applied to the skin. A little hint in this new world we live in. Charles in Phoenix, Arizona, agrees. He says, "Hey, Art, I'm a libertarian, and I agree with your last caller. Let's tax the robots and leave me the hell alone." Right on, Charles. First-time caller line, you're on the air. Hello.
 
 [00:25:34] Caller 4:  
 Hi.
@@ -253,7 +253,7 @@ Well, we're in one world. Our children are going to come up in another, and as U
 Exactly, exactly. And matter of fact, it would help you to get Doctor Williams from the Wellness Clinic up there in L.A.
 
 [00:27:08] Art Bell:  
-Yes,
+Yes.
 
 [00:27:08] Caller 4:  
 And get him on your program because he can tell you all about this. And these sunscreens cause cancer because they block what your skin needs to protect it from. But beta-carotenes will help.
@@ -331,10 +331,10 @@ Yes, seriously. I consider it the strongest proof that I've ever heard.
 It's irrefutable.
 
 [00:31:25] Art Bell:  
-Ah, it's- Well. I'm not so sure it's irrefutable. That might be pushing it a bit far.
+Ah, it's - well, I'm not so sure it's irrefutable. That might be pushing it a bit far.
 
 [00:31:29] Caller 6 (Jason):  
-Okay, unless you guys are just bold-faced liars, but-
+Okay, unless these guys are just bold-faced liars, but-
 
 [00:31:31] Art Bell:  
 Exactly right. Yes, and they're not.
@@ -370,10 +370,10 @@ Yeah. Yeah. I just want to tell you about a story that happened. Something that 
 Oh yeah.
 
 [00:33:06] Caller 7:  
-Now, right before I got into that little town, about three lights got on the top of my truck. I say it was about a hundred feet up, and all I could see was the lights, and they was about a hundred feet across in diameter, and they were going around, and just as I got into the town, they disappeared. Now, I guess the place I'm going to is kind of out in the boonies, and it was on the other side of the town. Now, when I got out there, I saw the light on the road and on the side of me again. I looked up, and there it was again. And by then, my heart is just thumping, thumping, real hard. So I'm pulling into the place. There's nothing out there.
+Now, right before I got into that little town, about three lights got on the top of my truck. I say it was about 100 feet up, and all I could see was the lights, and they was about 100 feet across in diameter, and they were going around, and just as I got into the town, they disappeared. Now, I guess the place I'm going to is kind of out in the boonies, and it was on the other side of the town. Now, when I got out there, I saw the light on the road and on the side of me again. I looked up, and there it was again. And by then, my heart is just thumping, thumping, real hard. So I'm pulling into the place. There's nothing out there.
 
 [00:33:45] Art Bell:  
-You by yourself, or did you have a partner?
+Were you by yourself, or did you have a partner?
 
 [00:33:47] Caller 7:  
 By myself.
@@ -394,7 +394,7 @@ And it's nothing out there, but the place I was going to, which is a door compan
 Right.
 
 [00:34:01] Caller 7:  
-And nobody around, so I gets out of my truck, and the lights are. I'm supposed to drop one trailer, pick up another. The lights were right as I pulled in front of that trailer. The lights came back over top me again. By that time, I mean I was so nervous and shaky. I listen to your show all the time, and I'm always thinking about these abduction type of things.
+And nobody around, so I gets out of my truck, and the lights are - I'm supposed to drop one trailer, pick up another one. The lights were right as I pulled in front of that trailer. The lights came back over top of me again. By that time, I mean I was so nervous and shaky. I listen to your show all the time, and I'm always thinking about these abduction type of things.
 
 [00:34:26] Art Bell:  
 You thought you were going to get abducted?
@@ -403,7 +403,7 @@ You thought you were going to get abducted?
 Well, you know, I wasn't taking no chances. All right, let me tell you what happened.
 
 [00:34:31] Art Bell:  
-Yeah,
+Yeah.
 
 [00:34:32] Caller 7:  
 I got so scared, I jumped back up in my truck. I pulled my forty-five out, jumped back out, reached up in the sky, and popped off four rounds. Pow, pow, pow, and the thing just disappeared automatically.
@@ -424,7 +424,7 @@ Check this out. I was so scared.
 Yes.
 
 [00:34:49] Caller 7:  
-I hurry up and hooked the trailer up, and I shot down. Pull out of the parking lot, shot down the street, and I saw a guy. The FedEx gates was closed, but I saw a guy backing in the a truck up to the dock. So I jumps out of the truck and I goes over there. I said, Hey, guy, did you see that? Did you see that? He said, No, I didn't see nothing. I say, Did you hear anything? He said, I didn't hear a thing.
+I hurry up and hooked the trailer up, and I shot down. Pull out of the parking lot, shot down the street, and I saw a guy. The FedEx gates was closed, but I saw a guy backing in a truck up to the dock. So I jumps out of the truck and I goes over there. I said, "Hey, guy, did you see that? Did you see that?" He said, "No, I didn't see nothing." I say, "Did you hear anything?" He said, "I didn't hear a thing."
 
 [00:35:11] Art Bell:  
 He didn't hear the gunshots.
@@ -475,7 +475,7 @@ Well, maybe there was never any consideration of your actually dying and moving 
 Well, yeah, definitely. I've seen things in my life that make me think that there is an afterlife. The experience that I experienced, I just saw nothing, but maybe for that time, maybe I was just unconscious and I wasn't dead.
 
 [00:37:35] Art Bell:  
-Maybe,
+Maybe.
 
 [00:37:36] Caller 8 (Justin):  
 Maybe. Also, I have a ghost story for you, actually.
@@ -484,7 +484,7 @@ Maybe. Also, I have a ghost story for you, actually.
 Okay.
 
 [00:37:43] Caller 8 (Justin):  
-Actually, about this is about four years ago, and this experience has really frightened me for my whole life. Me and three other people were on the bike trail, and the time was about 3 AM in the morning, and all three of us decided to get out of our tent and walk down the bike trail. And all of us walked down there, and it was the most frightening experience of my life. All of us looked up at the same time, and we saw it was almost like an older lady, and she was almost hovering right in front of us. And the reason that we looked up because it was so dark is that we heard footsteps coming towards us, and all of us seen this spirit form all at the same time. So I know I wasn't just seeing things myself. So all of us.
+Actually, about - this is about four years ago, and this experience has really frightened me for my whole life. Me and three other people were on the bike trail, and the time was about 3 a.m. in the morning, and all three of us decided to get out of our tent and walk down the bike trail. And all of us walked down there, and it was the most frightening experience of my life. All of us looked up at the same time, and we saw it was almost like an older lady, and she was almost hovering right in front of us. And the reason that we looked up because it was so dark is that we heard footsteps coming towards us, and all of us seen this spirit form all at the same time. So I know I wasn't just seeing things myself. So all of us.
 
 [00:38:32] Art Bell:  
 Well, in that case, then you should have a revival in your belief of life after death.
@@ -502,10 +502,10 @@ Wow. What was that, Art?
 I said, "What was she?"
 
 [00:38:43] Caller 8 (Justin):  
-Yeah, I don't know. She's someone trying to contact me, or who she was. But I am one hundred percent sure of what I saw, and two other people were there with me. I'm one hundred percent on that.
+Yeah, I don't know if she's someone trying to contact me, or who she was. But I am 100% sure of what I saw, and two other people were there with me. I'm 100% on that.
 
 [00:38:54] Art Bell:  
-Well, there you are. Then you should be a hundred percent in that case, with regard to life after death, the fact that you didn't have an NDE is one thing that I could see would be on the side of some doubt. However, having seen something that is in fact dead should bolster your belief in it without question. First time caller line, you're on the air. Hi. Hello. Yes.
+Well, there you are. Then you should be 100% in that case with regard to life after death. The fact that you didn't have an NDE is one thing that I could see would be on the side of some doubt. However, having seen something that is in fact dead should bolster your belief in it without question. First-time caller line, you're on the air. Hi. Hello. Yes.
 
 [00:39:20] Caller 9 (Alan):  
 This is Alan from Las Vegas.
@@ -550,7 +550,7 @@ Yeah, the Long Emergency. You know, and I was looking at nuclear power and every
 Well, I think, sir, that we have to look to nuclear power because there is very little else right now on the horizon. There are promises and wishes and talk of zero point and free energy devices of all sorts and descriptions, none of which have yet panned out as a source of energy that we can use that'll even have a hint, and this even goes to biodiesel. By the way, biodiesel, as wonderful as it is, at the very best is going to offset just a very tiny percentage of the totality of the needs of America and the world for energy. So, if we are running out of oil reserves in the world, and there's every indication we are, every indication the world is not the soft-centered nugget of endless oil that some believe it is. I've read these stories and do discount them, and I do think that our oil is a finite, finite material, and we are going to eventually run out of all the easy-to-get oil. In fact, we've just about done that right now, and that means the second half of the oil that remains out there, and that's still a whole lot of oil, is not going to be cheap, nor easy to get. And as the prices go up, so will go the prices of virtually everything. Everything we have is oil or petroleum based. So the only viable alternative energy source that I even see right now is indeed nuclear. It comes with its own set of problems. If instead of trying to dig into mountains and then be shepherds of something for a hundred thousand years, we could figure out some way to efficiently recycle nuclear waste and use it for energy until it's all used up, we could just do that. We might have more of a future than we seem to have right now.
 
 [00:44:59] Ross Mitchell:  
-To talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:41] Art Bell:  
 It is Kendrick of Bell Canyon, California. Thinks tonight's show is a repeat because he said you were talking about not shooting at UFOs. Kendrick, I always dispense advice about not shooting at UFOs. No, this is not a repeat, and it remains excellent advice. Do not shoot at UFOs. Coming up in a moment, Howard Bloom. Howard Bloom has almost single-handedly carved out two new fields, paleopsychology and mass behavior. His next goal is to establish a field he calls omnology. Bloom's cross-disciplinary theories trace crowd patterns from the precipitation of the first protons in the Big Bang to future trends in the life of humankind. Testing his theories of mass emotion in the brutal lab reality, Bloom helped shape the careers of Prince, John Cougar Mellencamp, Bette Midler, Billy Joel, and many others. Howard is a visiting scholar graduate in the psychology department at New York University and a core faculty member at the Graduate Institute. He is also founder of the International Paleopsychology Project and the Big Bang Tango Media Lab, and in addition, is a founding board member of the Epic of Evolution Society and the Darwin Project. He is also a member of the New York Academy of Sciences, the American Association for the Advancement of Science, the American Psychological Society, the Academy of Political Science, Human Behavior and Evolution Society, and the International Society for Human Ethology. So, very, very well credentialed. In a moment, Howard Bloom. Howard Bloom, welcome back to the program. It's great to have you.
@@ -778,7 +778,7 @@ And the engines are mounted on the equivalent of the cushiest sort of shock abso
 All right, hold it right there. Two submarines, each with sixteen nuclear-tipped missiles. Submarines at any time virtually could come under the influence and control of Islamic terrorists. Now that's something to think about, isn't it? From the high desert in the middle of the night with Howard Bloom, where scary stories like this are told. I'm Art Bell.
 
 [01:07:02] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:07:43] Art Bell:  
 It is. Good morning, everybody. Howard Bloom is a student of human nature and what nations do and why. I wonder if one of those two nuclear submarines were to let loose some of those nuclear tipped cruise missiles, and we lost a couple of densely packed American cities. I wonder what he thinks would happen in America, what Americans would do, what the American government would do, what would happen to the whole world. We'll ask in a moment. Let's say the very worst happened, Howard, and a couple of cities, American cities, two or three cities, were lost in an attack of the type you just talked about. How would America react as a nation? What would happen? I mean, look what occurred with 9/11.
@@ -964,7 +964,7 @@ Exactly, because you have influence. You're one of the most influential people t
 Well, perhaps you're right about that, Howard. Hold on, we're at the top of the hour. But as far as my having influence is concerned, I don't want to have influence. I'm a talk show host. I shouldn't have influence. Nobody in Hollywood should have influence, from my point of view. I'm not in this job for influence, and it's wrong for me to have it. Anyway, that's the way I view it. In the middle of the night, where we do our best work, and that is talk with this night, Howard Bloom. I'm Art Bell.
 
 [01:28:29] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:29:32] Art Bell:  
 It is this night with Howard Bloom, and I have a feeling it's going to be quite a night when we get to the callers. Very, very interesting program from so many points of view. I certainly was unaware of the nuclear-tipped missiles on what could easily be Islamic submarines. That one's a new on me. New one on me. The rest of it, and particularly now this question of influence. I want to talk a little bit about that with Howard. We will in a moment. Once again, Howard Bloom. I think we were talking about influence. Howard, you were talking about influence, and I-
@@ -1170,7 +1170,7 @@ Now going to be the Virgin Galactic, and the same thing happened with NASA's sup
 All right, I'll hold it right there. When we get back, I want to talk to you about the Long Emergency. I interviewed a guest recently about an article in Rolling Stone based on his book, The Long Emergency, which basically says we have extracted all of the cheap oil that we're going to get from the ground-basically, we have already extracted that. We're at the top of the curve. Everything from here onward is downhill and price-wise, uphill. We'll talk about that in a moment.
 
 [01:50:44] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033, from west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:51:24] Art Bell:  
 And this night, Howard Bloom. Good morning, everybody. In a moment, we'll find out what Howard thinks about oil and energy, where we're headed with all of that. Actually, I've done interviews with quite a number of people recently, who suggest that the world's oil is just about half gone. That is to say, we have taken from the earth about half of the oil that would be available to be taken. Now, the second half of the oil to be taken, and granted, that still means a lot of oil is left, is going to be very expensive, very difficult to get, and with increasing demand for what is left, is going to be damned expensive. And Howard, I wonder how you come out on all of this. You know, this whole oil curve and where we're headed with energy, all the rest of that.
@@ -1392,7 +1392,7 @@ Indeed,
 All right. Now, when we get back, we're about to take break here at the top of the hour. When we get back, I want to open up the phone lines, and I have this feeling it's going to be a very interesting ride over the next hour. All right. So gear up, grab a cup of coffee because you're going to need it. Stay right there, Howard. I'm Art Bell.
 
 [02:12:13] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:13:07] Art Bell:  
 It is, and my guest is Howard Bloom. A number of you out there, some number of you anyway, disagree with Howard Bloom, and it's been just blasting across my computer screen the Fast Blast stuff. All right, fine. Let's see you convert that into a one on one confrontation. Let's see if you all have phones. Pick up the phone and convert that into the spoken word. Because here he is for all of you for the next one hour. Let's hear from you. Certainly, we have covered a great deal of ground with Howard Bloom this evening. It'll be very interesting to see what the audience has to say. Howard, are you ready for them?
@@ -1659,7 +1659,7 @@ Yep.
 Very good. All right, Howard Bloom is my guest in the nighttime, which is where we do our very best work. This is Coast to Coast AM. I'm Art Bell.
 
 [02:33:58] Ross Mitchell:  
-To talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903, from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:34:39] Art Bell:  
 It is, and my guest is Howard Bloom, and he's all yours for this next segment. By the way, if you want to get hold of me, it's `artbell@aol.com` or Art Bell, that's A-R-T-B-E-L-L, at `mindspring.com`. Either one of those will get directly to me, and a lot of the material that you send, I use on the air. That's `artbell@aol.com` or `artbell@mindspring.com`. Incidentally, tomorrow night, one of the most dynamic speakers on the kind of subjects we generally cover here on Coast to Coast AM, Dr. Roger Leir, is going to be my guest. That's one you don't want to miss, Dr. Roger Leir, tomorrow night. Now, Howard Bloom has a couple of books: The Lucifer Principle and The Global Brain, or Global Brain, actually, The Evolution of the Mass Mind from the Big Bang to the 21st Century, and The Lucifer Principle: A Scientific Expedition into the Forces of History. How are your books doing, Howard?
@@ -2055,4 +2055,4 @@ Have a great night.
 Have a good night too.
 
 [02:54:00] Art Bell:  
-Take care. Tomorrow night, everybody. Doctor Roger Leir is here from the High Desert. This night, though, that's it. I'm Art Bell. Have a great night. Later.
+Take care. Tomorrow night, everybody, Doctor Roger Leir is here. From the High Desert this night, though, that's it. I'm Art Bell. Have a great night. Later.
