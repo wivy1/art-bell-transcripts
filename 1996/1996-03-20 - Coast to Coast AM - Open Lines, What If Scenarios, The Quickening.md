@@ -1234,7 +1234,7 @@ You know, I hadn't thought about that. Probably part of it. You're right.
 Great. Well, you'll be hearing from me later then.
 
 [01:40:37] Art Bell:  
-All right, my friend. Thank you. the Art Bell show. Yeah. Sure. But I'm not sure. You could either conclude that calling attention to these things either causes them to accelerate, or possibly knowledge of them causes a slowing. I don't know. I really don't know. What's your best guess? Do you think that calling attention to the quickening actually accelerates it, adds fuel, throws fuel on the fire, or do you think knowledge of it is the only potential thing to slow it up. Maybe like a backfire. Now they set backfires, right? I'm not sure. I don't know the answer, but I admit it could be, and I have put it down. West of the Rockies, you're on the air. Hi.
+All right, my friend. Thank you. The Art Bell Show. Yeah. Sure. But I'm not sure. You could either conclude that calling attention to these things either causes them to accelerate, or possibly knowledge of them causes a slowing. I don't know. I really don't know. What's your best guess? Do you think that calling attention to the quickening actually accelerates it, adds fuel, throws fuel on the fire, or do you think knowledge of it is the only potential thing to slow it up? Maybe like a backfire. Now they set backfires, right? I'm not sure. I don't know the answer, but I admit it could be, and I have put it down. West of the Rockies, you're on the air. Hi.
 
 [01:41:34] Caller 20:  
 Aloha from Hawaii.
