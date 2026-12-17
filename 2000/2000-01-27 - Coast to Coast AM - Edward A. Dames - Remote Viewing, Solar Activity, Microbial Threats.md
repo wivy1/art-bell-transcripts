@@ -749,13 +749,13 @@ The the the entity that is connected with Satan when you when you remote view th
 Yes.
 
 [01:05:01] Edward A. Dames:  
-And the lieutenant that is by that entity's side. I'll call the lieutenant for lack of a better word. This other entity, having used having been in the spy spy unit, and looked at Soviets and Chinese and all kinds of other operations, military operations, and know what it feels like to turn one's mind to a military operation. When one turns one's mind to, let's say, the war room, for lack of a better word, of Satan, it's as if allegorically that entity has arms crossed and is looking at you, inviting you to take a look at the battle plan, at the operational plan, because there's nothing you can do to stop it at all, as if it was destined.
+And the lieutenant that is by that entity's side. I'll call the lieutenant for lack of a better word. This other entity, having used having been in the psi-spy unit, and looked at Soviets and Chinese and all kinds of other operations, military operations, and know what it feels like to turn one's mind to a military operation. When one turns one's mind to, let's say, the war room, for lack of a better word, of Satan, it's as if allegorically that entity has arms crossed and is looking at you, inviting you to take a look at the battle plan, at the operational plan, because there's nothing you can do to stop it at all, as if it was destined.
 
 [01:05:51] Art Bell:  
 Come on in and check out my map.
 
 [01:05:54] Edward A. Dames:  
-That's right. So feel free, because there's nothing you can do to stop stop this from happening, and that's the way. That's the way it feels when you're in Satan's war room, so to speak. Now I've been inside inside Hussein's real war room as a remote viewer in the CIA spy unit, and as a contractor for for other companies years ago, who worked as a subcontractor, and it felt nothing like that. It's just cut and dry. Here's the plans. Here are the baselines and boundaries of the of the battle, and here's what we expect to do. Here's our hidden logistics points. Totally different feeling when you're looking at a human.
+That's right. So feel free, because there's nothing you can do to stop stop this from happening, and that's the way. That's the way it feels when you're in Satan's war room, so to speak. Now I've been inside of Saddam Hussein's real war room as a remote viewer in the psi-spy unit, and as a contractor for for other companies years ago, who worked as a subcontractor, and it felt nothing like that. It's just cut and dry. Here's the plans. Here are the baselines and boundaries of the of the battle, and here's what we expect to do. Here's our hidden logistics points. Totally different feeling when you're looking at a human.
 
 [01:06:37] Art Bell:  
 Do you think what we are experiencing now on Earth with all of the changes and and they're real, and all of the bad weather, and it's as real as can be, and the worsening storms. Is that is that coming from that war room, Ed?
