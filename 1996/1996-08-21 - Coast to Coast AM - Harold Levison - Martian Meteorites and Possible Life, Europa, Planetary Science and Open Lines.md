@@ -1504,7 +1504,7 @@ So they are not rare. Mars and Mars meteorites are a small fraction of those, ri
 [02:05:34] Art Bell:  
 So Mars meteorites, at least, are fairly rare. Mm-hmm.
 
-[02:05:38] Unknown Speaker 4:  
+[02:05:38] Harold Levison:  
 Okay.
 
 [02:05:39] Harold Levison:  
@@ -1918,13 +1918,13 @@ Yeah, you could talk. You could say that,
 [02:32:27] Art Bell:  
 Doctor. Thank you, and hold on a moment. We'll be right back to you.
 
-[02:33:17] Unknown Speaker 5:  
+[02:33:17] Unknown Speaker 4:  
 Harold Levison.
 
 [02:34:13] Art Bell:  
 Well, if this kind of stuff doesn't fascinate you, you better check yourself for a pulse. Doctor Harold Levison is my guest from Boulder, Colorado, and he's staying up really late. We'll get back to him in just a moment.
 
-[02:34:36] Unknown Speaker 6:  
+[02:34:36] Unknown Speaker 5:  
 Wait.
 
 [02:34:54] Art Bell:  
