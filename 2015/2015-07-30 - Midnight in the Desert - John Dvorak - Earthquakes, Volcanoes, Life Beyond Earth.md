@@ -390,7 +390,7 @@ Oh, you would. You would. Okay. Well, that's an endorsement, Doctor. Hold on. We
 [00:28:07] Leo Ashcraft:  
 For Dark Matter News, I'm Leo Ashcraft. Witnesses say three people were performing an exorcism in a Texas public park on Thursday morning.
 
-[00:28:15] Unknown Speaker 1:  
+[00:28:15] Unknown Speaker 1 (recording):  
 It started getting louder and louder and louder. I think she was on the ground and they were standing over her with hands on her, screaming, "Satan, I demand that you depart. You've been-" you know, and it just went on and on and on.
 
 [00:28:29] Leo Ashcraft:  
@@ -1922,7 +1922,7 @@ That's a fair way, Doctor. Hold tight. We're at a break point. We'll be right ba
 [02:13:19] Leo Ashcraft:  
 For Dark Matter News, I'm Leo Ashcraft.
 
-[02:13:25] Unknown Speaker 2:  
+[02:13:25] Unknown Speaker 2 (recording):  
 Oh, come on now. Be good boys. Be good boys. Be good boys.
 
 [02:13:32] Leo Ashcraft:  
