@@ -5,15 +5,15 @@
 **Topics:** Predictions, Natural Magic, Open Lines  
 
 [00:00:01] Art Bell:  
-From the high-rise condo in the Southeast Asian capital city of the Philippines, Manila. Good morning, good evening, good afternoon, whatever it may be, wherever you are, and all the time zones of the world covered ever so well by this program, Coast to Coast AM. I'm Art Bell, filling in for George Noory, who's taking the night off. I have no idea what he's doing, but I hope he's having fun. It's wonderful to be with you, and I'm sure it's wonderful for George to have a night off, do this show five, six nights a week. It's a lot of work, so it's great to be here. All the ABs are well. That means the skinned and furred ones as well. We're all well. In fact, if you go to `coasttocoastam.com` right now, you will see a picture of Miss Asia Bell in her ballerina outfit. In fact, she's going to- she goes to school. They start school very very early here in the Philippines, and she's been going to school now for I don't know about a half a year. I guess five days a week she goes to school, and then on Saturdays she goes to ballerina school. She loves that. In fact, she came to me earlier tonight and said, " Daddy, why do you have to work?" And I used to tell her for diapers, but you know she's out of diapers now, so instead, we told her shoes. That she understood. So she's beginning to become quite a young lady. Shoes. Oh, shoes. Okay, work. That's fine.
+From the high-rise condo in the Southeast Asian capital city of the Philippines, Manila. Good morning, good evening, good afternoon, whatever it may be, wherever you are, and all the time zones of the world covered ever so well by this program, Coast to Coast AM. I'm Art Bell, filling in for George Noory, who's taking the night off. I have no idea what he's doing, but I hope he's having fun. It's wonderful to be with you, and I'm sure it's wonderful for George to have a night off, do this show five, six nights a week. It's a lot of work, so it's great to be here. All the ABs are well. That means the skinned and furred ones as well. We're all well. In fact, if you go to `coasttocoastam.com` right now, you will see a picture of Miss Asia Bell in her ballerina outfit. In fact, she's going to- she goes to school. They start school very very early here in the Philippines, and she's been going to school now for I don't know about a half a year. I guess five days a week she goes to school, and then on Saturdays she goes to ballerina school. She loves that. In fact, she came to me earlier tonight and said, "Daddy, why do you have to work?" And I used to tell her for diapers, but you know she's out of diapers now, so instead, we told her shoes. That she understood. So she's beginning to become quite a young lady. Shoes. Oh, shoes. Okay, work. That's fine.
 
 I am proud to announce, and I am pretty proud of this, that I have my Philippine. I took the Philippine Class A test, ham radio test, and I know to many of you. You say about ham radio. Come on, it's been my lifelong hobby. So I now have a new set of call letters. I am. Are you ready for this? 4F1AB. I love that call. 4F1AB. 4F1AB. It's so much easier than I used to have to say DU1/W6OBB, which of course is my U.S. call. But now I have a real honest-to-God Philippine license 4F1AB, as in Art Bell. Think I knew somebody? And Airyn has a call. That's right, she passed her test and she is now DW1SPA. So there you have it. Both of us have local, real Philippine ham licenses. 4F1AB. Boy, I love that call. I just love it.
 
-Okay, let's look at the world. Never pleasant. Citigroup, I guess, afraid to give a big you know bonus to its people, since the government, meaning you, me, all of us that pay taxes, own a piece. Afraid to give a big bonus, instead, is going to give stock worth millions of dollars. So what's the diff? The CEO Vikram Pandit, drawing a salary of only $1 for the second year in a row, didn't get a raise. But there are hints now there'll be a big, big payout for him next year, when people may have forgotten everything a little bit. Secretary of State Hillary Rodham Clinton spent about half hour Friday meeting with the Palestinian president, as the Obama administration tried to prevent Israeli-Palestinian peace talks from collapsing again, you know, in my lifetime, the Israelis and the Palestinians have never ever really gotten it together, and you know, I kind of think they never will. Nancy Pelosi says tax cuts. Well, yeah, maybe. You know, they're coming up on an election, and so I'm sure this wouldn't be something she would say in normal times. But now she said, " Well, yeah, maybe." You know, we have people out there need to get elected. Bank robbers pulled off a rather dramatic heist Friday. They- sounds like a movie. They strapped a bomb to a teller, Ordered him to steal as much money as he could grab out of the vault. All the while, his father was being held hostage. That really sounds like a movie I've seen. All began when the three masked men, gun-toting thieves, burst into the teller's apartment shortly after midnight. That really is a movie. I'm almost sure of it.
+Okay, let's look at the world. Never pleasant. Citigroup, I guess, afraid to give a big you know bonus to its people, since the government, meaning you, me, all of us that pay taxes, own a piece. Afraid to give a big bonus, instead, is going to give stock worth millions of dollars. So what's the diff? The CEO Vikram Pandit, drawing a salary of only $1 for the second year in a row, didn't get a raise. But there are hints now there'll be a big, big payout for him next year, when people may have forgotten everything a little bit. Secretary of State Hillary Rodham Clinton spent about half hour Friday meeting with the Palestinian president, as the Obama administration tried to prevent Israeli-Palestinian peace talks from collapsing again, you know, in my lifetime, the Israelis and the Palestinians have never ever really gotten it together, and you know, I kind of think they never will. Nancy Pelosi says tax cuts. Well, yeah, maybe. You know, they're coming up on an election, and so I'm sure this wouldn't be something she would say in normal times. But now she said, "Well, yeah, maybe." You know, we have people out there need to get elected. Bank robbers pulled off a rather dramatic heist Friday. They- sounds like a movie. They strapped a bomb to a teller, Ordered him to steal as much money as he could grab out of the vault. All the while, his father was being held hostage. That really sounds like a movie I've seen. All began when the three masked men, gun-toting thieves, burst into the teller's apartment shortly after midnight. That really is a movie. I'm almost sure of it.
 
 A federal judge ruled Friday that a decorated flight nurse, discharged from the Air Force for being gay, has got to be put right back in her job again. The decision by U.S. District Judge Ronald Leighton came in a very closely watched case, as a tense debate has been playing out over the policy. You know, don't ask, don't tell. They're deeming it to be unconstitutional. I guess there's free speech involved, right? You don't ask. Well, I don't know about that, but don't tell-that would be free speech. Honduras, Nicaragua, getting ready for a big storm: Tropical Storm Matthew on Friday, drenching disaster-prone areas. Strangely, this year, here over on this side of the world, we-I am on the other side of the world, right? Kind of cozying up to the middle of the world here. We haven't had very many typhoons this year. Last year, it was a typhoon of the week. This year, we've had one. Lindsay Lohan back home again in jail. It might be a short one this time. The actress's attorney apparently has won a ruling clearing her release from jail if she posts a $300- $300,000 bail, and I'm sure she'll come up with that. Roughly nine hours after another judge ordered the troubled starlet jailed for just a month. So, in the news, there's a little picture of Lindsay in her decorator orange jail outfit. There is I know you've heard this, and I don't care. This just blew me away. It just blew me away.
 
-Modern medicine often works wonders, but an Australian mom knows firsthand the real miracle that can come from a mother's touch. This is just an astounding story. Her name was Kate Ogg. Is Kate Ogg? She told her newborn son Jamie was told rather that he died. He was dead. They had heroic efforts to resuscitate the premature infant. All failed after his birth. But Kate was then given a chance to say goodbye to the apparently lifeless baby. She and her husband David found that they were instead saying hello to the newest member of their family. Now, here is how it went. She gave birth just 27 weeks into the pregnancy. Daughter Emily survived the premature birth, but son Jamie languished. Then, after 20 minutes, 20 minutes of trying to get him to breathe-that's 20 minutes, no air, no oxygen to the brain. Doctors pronounced him dead. After Kate was told that Jamie didn't make it, nurses placed the baby across Kate's bare chest so that Kate and David could reconcile themselves to the death. She said, " I wanted to meet him, hold him, and get for get him to know us," She said. If he was on the way out of the world, well, you know, we wanted to have him know who his parents were, and to know that we loved him before he died. But a kind of a strange thing happened on the way to the farewell. After five minutes, Jamie began displaying these strange, short, startled movements. As Kate and David looked on, his movements became more pronounced. Still, the baby's doctor told the parents any movements were just pure reflex, and their son was dead, not alive. Kate and David, nevertheless, reveled in their son's movements. Even though they believed he was dead, we'd resigned ourselves to the fact that we were going to lose him. We just were trying to make the most out of those last moments. David Ogg told Curry, the couple had hoped for an extra minute or two, perhaps, with their son. But eventually, it extended to more than two hours. But no one was more surprised than Kate and David, when their seemingly dead baby opened his eyes. Opened his eyes. And again, you know, they were told nothing but reflex. But the eyes stayed open. At one point, the couple began to think their baby might not be dead after all. I think half of us. Then, what if he actually makes it? What if he does? It'd be a miracle. The other half was saying no. He's been declared dead. This is purely instinct. It's called kangaroo care. You know, putting the baby on mama's chest. Well, Jamie continued to come around as he lay across Kate's chest. He began grabbing at his mother's finger, and then his dad's. Remember, this baby was dead. No heartbeat. No, no, no oxygen, or no breathing, for twenty minutes. Anyway, Kate put a dab of breast milk on her finger. Jamie took it. Kate finally began to believe her baby was actually alive. We thought he's getting stronger. He's not dead. But the family wasn't getting any encouragement from the doctor. While the Oggs urged hospital personnel to please summon the doctor, they were repeatedly told what they were seeing was just reflexes from a baby already declared dead. Kate told Curry they actually had to fib, lie, to get the doctor to return to her bedside. We kept saying he's doing things dead babies just don't do. You might really want to come and see this. But the skeptical doctor decided not to come back. So David said, "Go and tell him we've come to terms with our baby's death. Can he just come and explain it to us?" That made him come back. Kate Ogg told the London Daily Mail the doctor was simply in disbelief when he arrived back at the bedside. He got out the stethoscope, listened to Jamie's chest, and just kept shaking his head. He said, " I don't believe it. I don't believe it."
+Modern medicine often works wonders, but an Australian mom knows firsthand the real miracle that can come from a mother's touch. This is just an astounding story. Her name was Kate Ogg. Is Kate Ogg? She told her newborn son Jamie was told rather that he died. He was dead. They had heroic efforts to resuscitate the premature infant. All failed after his birth. But Kate was then given a chance to say goodbye to the apparently lifeless baby. She and her husband David found that they were instead saying hello to the newest member of their family. Now, here is how it went. She gave birth just 27 weeks into the pregnancy. Daughter Emily survived the premature birth, but son Jamie languished. Then, after 20 minutes, 20 minutes of trying to get him to breathe-that's 20 minutes, no air, no oxygen to the brain. Doctors pronounced him dead. After Kate was told that Jamie didn't make it, nurses placed the baby across Kate's bare chest so that Kate and David could reconcile themselves to the death. She said, "I wanted to meet him, hold him, and get for get him to know us," She said. If he was on the way out of the world, well, you know, we wanted to have him know who his parents were, and to know that we loved him before he died. But a kind of a strange thing happened on the way to the farewell. After five minutes, Jamie began displaying these strange, short, startled movements. As Kate and David looked on, his movements became more pronounced. Still, the baby's doctor told the parents any movements were just pure reflex, and their son was dead, not alive. Kate and David, nevertheless, reveled in their son's movements. Even though they believed he was dead, we'd resigned ourselves to the fact that we were going to lose him. We just were trying to make the most out of those last moments. David Ogg told Curry, the couple had hoped for an extra minute or two, perhaps, with their son. But eventually, it extended to more than two hours. But no one was more surprised than Kate and David, when their seemingly dead baby opened his eyes. Opened his eyes. And again, you know, they were told nothing but reflex. But the eyes stayed open. At one point, the couple began to think their baby might not be dead after all. I think half of us. Then, what if he actually makes it? What if he does? It'd be a miracle. The other half was saying no. He's been declared dead. This is purely instinct. It's called kangaroo care. You know, putting the baby on mama's chest. Well, Jamie continued to come around as he lay across Kate's chest. He began grabbing at his mother's finger, and then his dad's. Remember, this baby was dead. No heartbeat. No, no, no oxygen, or no breathing, for twenty minutes. Anyway, Kate put a dab of breast milk on her finger. Jamie took it. Kate finally began to believe her baby was actually alive. We thought he's getting stronger. He's not dead. But the family wasn't getting any encouragement from the doctor. While the Oggs urged hospital personnel to please summon the doctor, they were repeatedly told what they were seeing was just reflexes from a baby already declared dead. Kate told Curry they actually had to fib, lie, to get the doctor to return to her bedside. We kept saying he's doing things dead babies just don't do. You might really want to come and see this. But the skeptical doctor decided not to come back. So David said, "Go and tell him we've come to terms with our baby's death. Can he just come and explain it to us?" That made him come back. Kate Ogg told the London Daily Mail the doctor was simply in disbelief when he arrived back at the bedside. He got out the stethoscope, listened to Jamie's chest, and just kept shaking his head. He said, "I don't believe it. I don't believe it."
 
 So I would like somebody, anybody, to explain that to me. No heartbeat, no oxygen to the brain for twenty minutes. Not a situation where you were cooled down so that your bodily functions would sort of go dormant. None of that stuff. Dead baby. Twenty minutes. Dead baby. Now alive. Where was that baby? Where was that baby's soul? If we have a soul, where was it? Had it not yet entered? You know, I'm not a really religious person, but where was that baby? That story just absolutely grabbed me and stuck with me, and it still does. And so, though I'm sure you heard it when it occurred because it was kind of worldwide news For twenty minutes. Where was that child? There's more to come. We'll be back in a moment.
 
@@ -25,7 +25,7 @@ Now, if the Vatican's astronomer is going to assert that an alien, intelligent a
 
 Oh, listen, open lines are coming up. I really ought to say that, huh? Or they won't ring. When we take the break here at the half hour, following the break, I'm going to take at least thirty minutes of calls, and then we're going to talk with Evelyn Paglini. That's hot stuff. Because of all the predictors, the soothsayers, the various psychics that I've had on this program, nobody, nobody, and longtime listeners will vouch for this. Nobody has even come close to the accuracy of Evelyn Paglini. I mean, this woman has called big ones, and they've been dead on the money each and every time. Now that, of course, demands my attention, and it should demand your attention. When somebody gets that many big things right ahead of time-not easily called things-and I and we'll, you know, when we talk to her, we'll kind of document them. Evelyn, you might, if you're listening, search back and recall all the hits you've had. But my God, it just went on and on and on and on. Everything she said has come true, and she's not really a seer, nor does she do predictions. As a matter of course, she just she's a witch. I once asked for a broom riding, cauldron stirring witch, and went on a long hunt for such, and I found her, and that was Evelyn Paglini. And then she just got into this prediction thing, and my gosh, she hit one after another after another after another. Really freaky stuff, folks. She's right on the money, and she'll be here tonight after about thirty minutes of open lines. So, my suggestion is turn the radio volume up, get comfortable, because it's coming.
 
-Yes, other side of the world, fairly adjacent to the equator. Really, is a very different world here, and I know I keep saying this, but one of these times, I'm going to come on the air, and we're going to talk about what it's like here in the Philippines. It's an amazing, amazing place, and it's such a different world that when you step off the airplane, it's like going- I don't know into a different dimension or something. Glenn Warner in Snohomish, Washington says, " Hey Art, the reason your cat chewed the buttons off your Windows 7 laptop computer is obvious. She's a Mac user. Smart kitty." Smart Alec Glenn. That was a bad moment. Very bad moment. You look over and there were two keys missing. One of them irreparably damaged. I had to come up with a weird little scheme to get it back on. We'll see if it stays. All right, we'll break here. Come back and do some open lines.
+Yes, other side of the world, fairly adjacent to the equator. Really, is a very different world here, and I know I keep saying this, but one of these times, I'm going to come on the air, and we're going to talk about what it's like here in the Philippines. It's an amazing, amazing place, and it's such a different world that when you step off the airplane, it's like going- I don't know into a different dimension or something. Glenn Warner in Snohomish, Washington says, "Hey Art, the reason your cat chewed the buttons off your Windows 7 laptop computer is obvious. She's a Mac user. Smart kitty." Smart Alec Glenn. That was a bad moment. Very bad moment. You look over and there were two keys missing. One of them irreparably damaged. I had to come up with a weird little scheme to get it back on. We'll see if it stays. All right, we'll break here. Come back and do some open lines.
 
 Well, all right, as promised, let's do it. Let's go to the state of Virginia. That brings Phil. Hi, Phil.
 
@@ -57,7 +57,7 @@ Right.
 But just the horseshoe was hanging up on the mantel, and then it came off the wall and swung around the entire room and put itself back on the wall upside down.
 
 [00:23:36] Art Bell:  
-It's good thing it didn't bean somebody. Look, I'm telling you, and this is not a joke. Don't mess around with Ouija boards. It's that simple. Again, I'm not sure it's the board itself, but I-you know-it's a matter of intent. When you sit down in front of a Ouija board, you and others, your intent is to speak with the other side in one fashion or another, or you know, to see something funny or cute or scary. Not smart, not wise. I mean, just think of it this way: just on the off chance that all of it's true, and you really can invite spirits from the other side. Why would you intentionally wish to do that and inflict upon yourself and your family and others and friends what might walk through that door? Bakersfield, California has Brian. Hi, Brian.
+It's a good thing it didn't bean somebody. Look, I'm telling you, and this is not a joke. Don't mess around with Ouija boards. It's that simple. Again, I'm not sure it's the board itself, but I-you know-it's a matter of intent. When you sit down in front of a Ouija board, you and others, your intent is to speak with the other side in one fashion or another, or you know, to see something funny or cute or scary. Not smart, not wise. I mean, just think of it this way: just on the off chance that all of it's true, and you really can invite spirits from the other side. Why would you intentionally wish to do that and inflict upon yourself and your family and others and friends what might walk through that door? Bakersfield, California has Brian. Hi, Brian.
 
 [00:24:26] Caller 2 (Brian):  
 Good evening, Art. Good to talk with you again, Brian from Bakersfield. Spoke with you years ago. You mentioned the story about the stillborn baby who was resuscitated at long last, and you asked the question, where was- I believe it was a girl? Where was she during that interim? And I cannot pretend, nor would I venture to pontificate as to where she was. But I do recall that I believe it's Ecclesiastes 12:7 that says the soul returns to God upon death, or something to that effect. And I do believe, whatever else might be said about this incident, that there's no question in my mind whatsoever that this was and a divine intervention. And if we can call it a miracle, is as close to a miracle as anything, any anecdote I've heard.
@@ -72,7 +72,7 @@ Art Bell, my friend. What an honor to finally speak with you.
 Oh well, thank you.
 
 [00:26:57] Caller 3 (Bonnie):  
-I have been a long, long time listener, and I would like to tell you my story. As a young army wife, when my husband returned from Vietnam to Fort Hood, my first child was stillborn, and it was a little boy. And of course, thirty years ago, they didn't have all the medical advances they have now.
+I have been a long, long time listener, and I would like to tell you my story. As a young army wife, when my husband returned from Vietnam to Fort Hood, my first child was stillborn, and it was a little boy. And of course, 30 years ago, they didn't have all the medical advances they have now.
 
 [00:27:25] Art Bell:  
 Right.
@@ -84,13 +84,13 @@ But I had carried that child, and it had lived within me, and I knew the child w
 Right.
 
 [00:27:45] Caller 3 (Bonnie):  
-I was blessed to have a physician who was kind enough to give my husband and I some time with the baby. And I had the experience that the doctors were trying to describe to this mother, you know, where there's certain movement and what have you. In our case, my son did not. But about ten or fifteen minutes, as we were holding him, and I looked at my husband and said, "Would you like to hold him?" And he shook his head. He was in such pain as we both were. And for one moment, that little baby opened his eyes and he looked at me.
+I was blessed to have a physician who was kind enough to give my husband and I some time with the baby. And I had the experience that the doctors were trying to describe to this mother, you know, where there's certain movement and what have you. In our case, my son did not. But about 10 or 15 minutes, as we were holding him, and I looked at my husband and said, "Would you like to hold him?" And he shook his head. He was in such pain as we both were. And for one moment, that little baby opened his eyes and he looked at me.
 
 [00:28:33] Art Bell:  
 Oh my God!
 
 [00:28:34] Caller 3 (Bonnie):  
-And he looked towards my husband, and I said, "Look, he's opened his eyes." And just at that moment, the doctor came in, and I believe I'm a Christian, and I don't consider myself a overly religious person, but I am a Christian, and I'm a spiritual person, and I believe that God gave me that moment of recognition that the child I had carried had lived, was alive, and was going on to a better place. That's how I choose to think of it, and when I heard the story a few days ago about this lady and the mother and this and the father, I cannot tell you how happy. You can just imagine the joy that I felt for her, having had a different result myself.
+And he looked towards my husband, and I said, "Look, he's opened his eyes." And just at that moment, the doctor came in, and I believe I'm a Christian, and I don't consider myself an overly religious person, but I am a Christian, and I'm a spiritual person, and I believe that God gave me that moment of recognition that the child I had carried had lived, was alive, and was going on to a better place. That's how I choose to think of it, and when I heard the story a few days ago about this lady and the mother and this and the father, I cannot tell you how happy. You can just imagine the joy that I felt for her, having had a different result myself.
 
 [00:29:36] Art Bell:  
 And of course, you know the doctors would tell you, no, it was a even the opening of the eyes was a reflex, but inside of you, you know.
@@ -129,16 +129,16 @@ Maybe, but this was a neonatal unit in Australia, you know, in you know, with th
 Exactly, maybe it's not appropriate for newborns. Maybe what they what MDs think. I'm sorry for cutting you off, but maybe what MDs think of as being, you know, high tech and you know, blah blah blah, is not appropriate for on newborns. In new natural childbirth, they generally do immediately put the baby right on the mother's breast, so that the baby, who's heard her heartbeat for nine months, can hear the mother's heartbeat immediately as soon as they're born, and that stimulates it. And it's not uncommon in natural childbirth for a baby that's you know somewhat unresponsive as soon as it comes out, when it's put on the mother's chest, it immediately kicks in, or soon you know warms up and kicks in, and you know comes to what we term as to life. Maybe we need to apply different, or MDs need to apply different standards to infants. How about that theory? You know.
 
 [00:34:37] Art Bell:  
-Well, maybe physicians, which tend not to believe in God. By the way, you know, they generally don't. Physicians, doctors, scientists, people like that, as a general rule, general, say that again, tend just not to believe in God. However, I'm not buying the "Oh, you know, they just missed the heartbeat or they missed the breathing" nonsense. This was a modern Australian hospital NICU unit, and they had all the latest of everything, and they didn't declare and wouldn't declare a infant like this stillborn dead, unless it really was. Simple as that, they wouldn't, and they would go to every extraordinary measure you can imagine to revive it. So, you know, people toss the word around miracle pretty easily, but this comes as close to what I would call a real, honest-to-God miracle as you can imagine. In Roslyn, New York, here is Richard. Morning, Richard.
+Well, maybe physicians, which tend not to believe in God. By the way, you know, they generally don't. Physicians, doctors, scientists, people like that, as a general rule, general, say that again, tend just not to believe in God. However, I'm not buying the "Oh, you know, they just missed the heartbeat or they missed the breathing" nonsense. This was a modern Australian hospital NICU unit, and they had all the latest of everything, and they didn't declare and wouldn't declare an infant like this stillborn dead, unless it really was. Simple as that, they wouldn't, and they would go to every extraordinary measure you can imagine to revive it. So, you know, people toss the word around miracle pretty easily, but this comes as close to what I would call a real, honest-to-God miracle as you can imagine. In Roslyn, New York, here is Richard. Morning, Richard.
 
 [00:35:52] Caller 5 (Richard):  
-Good morning, Art. How are you doing? Good to hear your voice again. There.
+Good morning, Art. How are you doing? Good to hear your voice again, sir.
 
 [00:35:54] Art Bell:  
 Great to be here.
 
 [00:35:55] Caller 5 (Richard):  
-Yeah, no, I had spoken to you a couple of months ago, and you had a fascinating conversation about consciousness. I forget who it was. It was on, and I made a suggestion about a book called Consciousness Speaks. And I was wondering if you remember that, or whether you ever have a chance to pick that book up and take a look at it. Because I
+Yeah, no, I had spoken to you a couple of months ago, and you had a fascinating conversation about consciousness. I forget who it was who was on, and I made a suggestion about a book called "Consciousness Speaks." And I was wondering if you remember that, or whether you had a chance to pick that book up and take a look at it. Because I
 
 [00:36:13] Art Bell:  
 Well, I haven't seen it over here. I comb bookstores like crazy over here, and I haven't seen it yet.
@@ -150,7 +150,7 @@ Yeah, because I thought for you personally, it might open the door if it's in th
 And what is the general tone of the book? I mean, what?
 
 [00:36:44] Caller 5 (Richard):  
-Well, he was a he's a very successful retired banker in India, and had a realization, and it's more or less people who have curious questions about consciousness, and he gives them answers. He works off three premises, which I can't remember off the top. I think one of them is consciousness is all there is. Nothing happens except by the will of God, including that child that opened its eyes for a moment with the mother and gave her that you know reassuring thing of the previous caller. She was right on, by the way. And there was something else. There are three premises that it works on, but it much more involved than that, and it gets your mind to open up and view consciousness as something other than the way it's looked at in a traditional textbook.
+Well, he was a he's a very successful retired banker in India, and had a realization, and it's more or less people who have curious questions about consciousness, and he gives them answers. He works off three premises, which I can't remember off the top. I think one of them is consciousness is all there is. Nothing happens except by the will of God, including that child that opened its eyes for a moment with the mother and gave her that you know reassuring thing of the previous caller. She was right on, by the way. And there was something else. There are three premises that it works on, but it's much more involved than that, and it gets your mind to open up and view consciousness as something other than the way it's looked at in a traditional textbook.
 
 [00:37:41] Art Bell:  
 Well, I am of the opinion that eventually scientists are going to discover that consciousness is the strongest force in the universe. Now, that's an awfully wild statement to make, and right now, you know, we can't concentrate and move a feather from one side of the table to the other. But I'm telling you, having done the experiments I did, I don't know if you recall those.
@@ -195,7 +195,7 @@ No, you're absolutely correct, but again, dealing with no oxygen for twenty minu
 Well, thank you so much for having me. It's a pleasure to be with you and your audience.
 
 [00:41:38] Art Bell:  
-Well, it's a pleasure to have you, big time. And it has been so long, but what sticks in my mind, Evelyn, is the remarkable, incredible record you've had of predictions. And I wonder if you can recall for the audience some you made. I mean, these were all on air, so there's no fudging any of it. I mean, you know, they were all recorded well before they occurred here on the air. So it's not like you know some psychics. I'll tell you this: oh, I predicted this and I predicted that. But boy, when it's on the air, that's that.
+Well, it's a pleasure to have you, big time. And it has been so long, but what sticks in my mind, Evelyn, is the remarkable, incredible record you've had of predictions. And I wonder if you can recall for the audience some you made. I mean, these were all on air, so there's no fudging any of it. I mean, you know, they were all recorded well before they occurred here on the air. So it's not like you know some psychics. They'll tell you this: "Oh, I predicted this and I predicted that." But boy, when it's on the air, that's that.
 
 [00:42:16] Evelyn Paglini:  
 Well, I remember a couple right off the bat. I would have to say the hurricane season of 2005, which was Katrina and Rita.
@@ -213,7 +213,7 @@ But you went well beyond just predicting hurricanes.
 Yeah,
 
 [00:42:43] Art Bell:  
-You went well beyond that. You said massive numbers of people will be evacuated and so on and so on. It was really.
+You went well beyond that. You said massive numbers of people will be evacuated and so on and so on. It was really interesting.
 
 [00:42:50] Evelyn Paglini:  
 I just saw thousands of people being evacuated. I saw tens of billions of dollars worth of damage, and I just couldn't believe it. It was like one after another after another.
@@ -234,7 +234,7 @@ That 32 people that were killed by that crazed person, and certainly the fires t
 Remember the economy?
 
 [00:43:27] Evelyn Paglini:  
-I did about 2006. I remember the telling people about the stock market going down to 700. They didn't want to believe me, and I told them to stop using their homes as an ATM machine.
+I did about 2006. I remember telling people about the stock market going down to 700. They didn't want to believe me, and I told them to stop using their homes as an ATM machine.
 
 [00:43:40] Art Bell:  
 Yeah,
@@ -279,10 +279,10 @@ And you say some portions of the earth. Do you have any specific areas that you'
 Well, I'll tell you. When I get more into the weather, I was looking at an awful lot of flooding and an awful lot of again earthquakes. It seems, and I called in the beginning of the year on a show called the Joe Who Show. I called it the Year of the Earthquake, and when I was on the show with Coast to Coast, I had mentioned that I had felt an awful lot of crying, in an awful lot of desperation, and fear from earthquakes. And when Haiti hit, and then Chile, it was like this is just the beginning. And so I'm feeling that there's going to be more earthquakes, and they are going to take devastating tolls. And I'm also feeling a lot of flooding. It seems like the elements are in full force, Art, and they don't want to quit. And so you're going to have flooding, especially what I'm worried about is the East Coast. I keep seeing the East Coast being flooded dramatically, the coastal towns being flooded. I see superstorms with high winds that want to come in, and they seem to come up from Florida, and then just track way up the East Coast. Now, I already called that there was going to be flooding in the Midwest, and you see what's happening in Wisconsin and in Ohio. That's just the beginning. There's more, and that I already called in the beginning of the year. Well, I see more of the Midwest flooding. I see more of the Upper Midwest flooding beside the East Coast. I also see it down toward Texas. And so-
 
 [00:50:12] Art Bell:  
-Well, I guess that that would come with big storms. All right.
+Well, I guess that would come with big storms. All right.
 
 [00:50:14] Evelyn Paglini:  
-Yes, I'm getting super. In fact, it reminded me of your Coming Global Superstorm book.
+Yes, I'm getting superstorms. In fact, it reminded me of your "Coming Global Superstorm" book.
 
 [00:50:20] Art Bell:  
 Mm-hmm.
@@ -372,7 +372,7 @@ Yes, it is. It has increased tenfold, and it's not only within the church, which
 Right. That's exactly what Father Malachi Martin said. He actually said you can walk down the street. You can look into somebody's eyes, and you can see they're dead. You can see that they've made a perfect deal with the devil,
 
 [00:57:10] Evelyn Paglini:  
-And they are soulless. In fact, you once had a personal woman call on air, who had offered her child to Satan.
+And they are soulless. In fact, you once had a person, a woman, call on air, who had offered her child to Satan.
 
 [00:57:20] Art Bell:  
 That's right.
@@ -394,7 +394,7 @@ I had said that there was a thousand days before the economic engine would reall
 Wow.
 
 [01:01:23] Evelyn Paglini:  
-That's when some confidence will begin to return. You have seven million people unemployed. It's going to take years to get that many people back to work, and you have over six million and counting foreclosures, homes that are empty. It will take two to three years just to get those off the books.
+That's when some confidence will begin to return. You have 7 million people unemployed. It's going to take years to get that many people back to work, and you have over 6 million and counting foreclosures, homes that are empty. It will take two to three years just to get those off the books.
 
 [01:01:48] Art Bell:  
 But do we have enough hamburger joints to employ that many people?
@@ -418,7 +418,7 @@ That's right. The jobs are not coming back.
 So
 
 [01:02:30] Evelyn Paglini:  
-So we have to reinvent. We have to diversify. You're going to see so many people that will be starting home businesses out of their kitchen, their basement, in their garage. They will be reinventing themselves because they have to. These jobs are not coming back.
+So we have to reinvent. We have to diversify. You're going to see so many people that will be starting home businesses out of their kitchen, their basement, and their garage. They will be reinventing themselves because they have to. These jobs are not coming back.
 
 [01:02:48] Art Bell:  
 No, I don't think they are. And but you're saying that people will be able to do that. They'll reinvent themselves.
@@ -445,13 +445,13 @@ There is that, but even the people with the cash are afraid to make the move bec
 Another year, year and a half. They have excellent opportunities at a buyer's market. Excellent opportunities for the next year.
 
 [01:04:15] Art Bell:  
-So if you had a lot of money, cash sitting on sidelines, would you begin to buy homes now?
+So if you had a lot of money, cash sitting on the sidelines, would you begin to buy homes now?
 
 [01:04:21] Evelyn Paglini:  
-Yes, I would. Slowly, very slowly, and I would make an extremely good deals. Yes, there are excellent opportunities out there, not just in home real estate, but in commercial.
+Yes, I would. Slowly, very slowly, and I would make an extremely good deal. Yes, there are excellent opportunities out there, not just in home real estate, but in commercial.
 
 [01:04:34] Art Bell:  
-Yes. No. It's true. I know it's true. So it's going to get better. In your opinion, the economy anyway.
+Yes. No. It's true. I know it's true. So it's going to get better. In your opinion, in the economy anyway.
 
 [01:04:42] Evelyn Paglini:  
 Spring of 2012. Between now and then, you've got to tighten your belt. You've got to hold on. They're not going to call this a double dip recession because, according to the official statement, the recession ended June of '09, and so they will have to call this maybe another recession. But I feel that we've got another punch coming. That's why I'm saying not until late spring of 2012 will there be breathing room where Main Street starts to feel confident again, but between now and then, you're going to have to tighten your belt. And also, there will be the opportunities in construction and in healthcare because I feel that. Well, one, I'm very afraid of this flu season.
@@ -508,7 +508,7 @@ And that bothers me too. It's like again this underhandedness going on.
 Well, we have borrowed so much to stimulate that I don't know how we're going to pay it back. I have no idea, and that's going to affect the dollar. You're absolutely right. Can you feel where the dollar is headed?
 
 [01:07:54] Evelyn Paglini:  
-I feel that we are in trouble with the dollar. That's why there's this mass exit. I feel that there will be something that will come in to try to prop it up and stabilize it, but for how long I don't know. That's why I still like the commodities. I still like gold and silver and palladium because I still feel that they're. Well, I feel that silver is so undervalued. That's the poor man's gold; it always has been. And so, very definitely, I would tell people to put more than ten or fifteen percent.
+I feel that we are in trouble with the dollar. That's why there's this mass exit. I feel that there will be something that will come in to try to prop it up and stabilize it, but for how long I don't know. That's why I still like the commodities. I still like gold and silver and palladium because I still feel that they're. Well, I feel that silver is so undervalued. That's the poor man's gold; it always has been. And so, very definitely, I would tell people to put more than 10% or 15%.
 
 [01:08:28] Art Bell:  
 Well, when you're in another country, as I am, Evelyn, you watch the exchange rates. You know, between local currency and the U.S. dollar, and we can see it changing, and it's scary. It really is scary. And there are countries now talking about instead of using the dollar, coming up with a basket of currencies for safety. You know, the Chinese currency and some others instead of the dollar. And even though it has not massively occurred yet, there are moves in that direction.
@@ -562,7 +562,7 @@ Oh yeah, no, this is intentional.
 All intentional.
 
 [01:12:29] Evelyn Paglini:  
-Yeah, that's why I said if we want to talk about war, this is where the war is really going to be, and those are going to be the wars: Mexico, Iran, and then China. And China's the biggest one, the longest one, because it's more- the other two will be almost, you know, be able to see it. The other, this one is very serious.
+Yeah, that's why I said if we want to talk about war, this is where the war is really going to be, and those are going to be the wars: Mexico, Iran, and then China. And China's the biggest one, the longest one, because it's more manipulative. The other two will be almost, you know, be able to see it. The other, this one is very serious.
 
 [01:12:55] Art Bell:  
 And you maintain, you still maintain, this kind of evil can be combated.
@@ -643,7 +643,7 @@ Let me give it out. Area code 818-700-9345, 9345. Cool number.
 Thank you. And they can also get me at `mysticalblend.com`.
 
 [01:20:08] Art Bell:  
-`Mysticalblend.com`. Okay, and I know that you sell some of the accoutrements of witchcraft as well, right?
+`mysticalblend.com`. Okay, and I know that you sell some of the accoutrements of witchcraft as well, right?
 
 [01:20:18] Evelyn Paglini:  
 Yes. May I give out my snail mail? I have a lot of people who do not have computers.
@@ -685,7 +685,7 @@ So, in other words, don't call now.
 No.
 
 [01:21:36] Art Bell:  
-Right. Okay. All right. Love. Love Potion Number Nine. Is it possible put a spell on somebody and to cause them to fall in love with you?
+Right. Okay. All right. Love. Love Potion Number Nine. Is it possible to put a spell on somebody and to cause them to fall in love with you?
 
 [01:21:50] Evelyn Paglini:  
 Yes.
@@ -694,7 +694,7 @@ Yes.
 Is it a good idea?
 
 [01:21:54] Evelyn Paglini:  
-No. I would.
+No. I would say.
 
 [01:21:58] Art Bell:  
 So, in other words, it can all go wrong.
@@ -754,13 +754,7 @@ Oh, well before.
 Well before. All right, I have a lot of emails and messages, Evelyn, and you're going to hear it because we always do when we open the lines from people who have just had nothing but the most atrocious bad luck in their lives. I mean, like one thing, one disaster, personal disaster after another, and it gets to the point where they think that they've been attacked or are being attacked. So a lot of times that can be absolutely true?
 
 [01:29:57] Evelyn Paglini:  
-Yes,
-
-[01:29:57] Art Bell:  
-Real?
-
-[01:29:58] Evelyn Paglini:  
-Can. Very much so. You can be under psychic attack. There are people out there that have the ability to place a curse or a spell upon you, and they can stop business, destroy your health, relationships.
+Yes, it really can. Very much so. You can be under psychic attack. There are people out there that have the ability to place a curse or a spell upon you, and they can stop business, destroy your health, relationships.
 
 [01:30:22] Art Bell:  
 Wow!
@@ -913,7 +907,7 @@ Three days, my God, Evelyn. Somebody called early in the show and talked about a
 You just hit the nail right on the head. It's not the board. What you're doing is you're putting out a call. You are asking for a spirit or an entity to make its presence known, like you do in a séance. And once you open that door-
 
 [01:42:46] Art Bell:  
-So in other words, seance or Ouija board doesn't make any difference. Don't do it.
+So in other words, a séance or Ouija board doesn't make any difference. Don't do it.
 
 [01:42:50] Evelyn Paglini:  
 Don't do it. I'm not saying that there are not people out there who have not had very positive outcomes using the Ouija board, but there are also many, many stories of people who have used the Ouija board, and a spirit has come through that they have not been able to get rid of.
@@ -1030,7 +1024,7 @@ It would certainly help the economy.
 It certainly, certainly would. All right, let's go to the middle, upper middle, Bismarck, North Dakota, and Patrick. You're on the air.
 
 [01:47:58] Caller 8 (Patrick):  
-Hi. Hi. I've seen a little bird when I was sitting outside of a bar at around six five in the morning, and it's called the Airen, but I know it's a it's you know a sacred being, and I wanted to know if she had seen it, and there's a few other things that I'd like to mention, like the satanic symbol of Baphomet, and you have the right hand path and the left hand path, or kind of like a yin and yang thing, and I think most times that you would see an image of Baphomet, it's evil, but I think I've actually seen a benevolent form, but the idea of a neutral energy or a gray energy, you know, like you got your yin and yang, and then a druid trinity symbol, which would be like a gray kind of you know ominous force that that kind of controls the yin and the yang. And I am dealing with psychic attack by people every day. I'm hearing people say " da god" to me, and that's from the Necronomicon. And I've delved into the Necronomicon, and it has helped me. But I'm suffering with a lot of demons, and I'd like to be a stronger, superior person than I am now. And I've talked to an exorcist in town here, and you know he's pondering whether you would do it. And usually when I talk to him, I sound like an idiot. But he says I would have to give up all my spiritual beliefs that weren't Christian, and you know that doesn't sound like a good compromise for me because I see so much virtue in like Hindu mystical and Buddhism, and you know. But the thing that occurred to me, which it would be a blessing there, is I don't know if you've ever heard of animism, but animism is a belief of spirits everywhere. You know, even outer space and animate objects, people, animals, trees, whatever, streams and rivers, and the sun. You know, but you know I think the virtue of animism would be there if I were to turn over to the mystic Christian. And I want to know if she thinks that I should be exorcised the demons by the Catholic priesthood here.
+Hi. Hi. I've seen a little bird when I was sitting outside of a bar at around six five in the morning, and it's called the Airen, but I know it's a it's you know a sacred being, and I wanted to know if she had seen it, and there's a few other things that I'd like to mention, like the satanic symbol of Baphomet, and you have the right hand path and the left hand path, or kind of like a yin and yang thing, and I think most times that you would see an image of Baphomet, it's evil, but I think I've actually seen a benevolent form, but the idea of a neutral energy or a gray energy, you know, like you got your yin and yang, and then a druid trinity symbol, which would be like a gray kind of you know ominous force that that kind of controls the yin and the yang. And I am dealing with psychic attack by people every day. I'm hearing people say "da god" to me, and that's from the Necronomicon. And I've delved into the Necronomicon, and it has helped me. But I'm suffering with a lot of demons, and I'd like to be a stronger, superior person than I am now. And I've talked to an exorcist in town here, and you know he's pondering whether you would do it. And usually when I talk to him, I sound like an idiot. But he says I would have to give up all my spiritual beliefs that weren't Christian, and you know that doesn't sound like a good compromise for me because I see so much virtue in like Hindu mystical and Buddhism, and you know. But the thing that occurred to me, which it would be a blessing there, is I don't know if you've ever heard of animism, but animism is a belief of spirits everywhere. You know, even outer space and animate objects, people, animals, trees, whatever, streams and rivers, and the sun. You know, but you know I think the virtue of animism would be there if I were to turn over to the mystic Christian. And I want to know if she thinks that I should be exorcised the demons by the Catholic priesthood here.
 
 [01:50:17] Art Bell:  
 Okay, all right, hold it right there. You know, I wonder sometimes, Evelyn. You know, people with psychological difficulties frequently think that they are possessed, or you know, they hear voices or what have you. And how you separate? I don't know whether that managed to come across the radio or not, but we're having a gigantic thunderstorm out here right now. We just had a big crash of thunder. How do you separate the two?
@@ -1087,7 +1081,7 @@ But whispering it in my ear.
 Shadow people can sometimes be seen, and they don't understand. They think they're seeing an interdimensional being, and yes, it can be. But at other times, it is a familiar that which has been cast, that which has been created by a practitioner, in order to do you harm, or to come upon you and investigate.
 
 [01:55:39] Art Bell:  
-I've seen shadow beings or shadow, whatever they are. I've seen them, and I said this a long time ago when we started this whole shadow people thing. You see them, not directly so much. That's very rare. You see them sort of as flitting, sort of images, you know, in your peripheral vision. It's really weird, but you do see them.
+I've seen shadow beings or shadows, whatever they are. I've seen them, and I said this a long time ago when we started this whole shadow people thing. You see them, not directly so much. That's very rare. You see them sort of as flitting, sort of images, you know, in your peripheral vision. It's really weird, but you do see them.
 
 [01:56:03] Evelyn Paglini:  
 Yeah, out of the corner of your eye. But a practitioner will create a shadow, or will use an object and cast a shadow on a target, like a subject, like a person. Let's say I'm going to create a shadow of a wolf.
@@ -1160,7 +1154,7 @@ Well, that well, whether or not you know your own biological mother could have s
 I agree with you. Okay, pause it there. That's a lot to deal with. But stay on the line. Just stop for a second. And Evelyn, what do you make of that?
 
 [02:03:59] Evelyn Paglini:  
-Right, Tina. One thing: you have more than one thing that's going on. I feel that yes, an energy has been sent to you and has been accumulating on you, and that is why you have had a series of things that have been devastating to you. As far as these animals are concerned, I got the distinct feeling that one, if not two, gave up their life to save you. And I felt another was a warning, but I know I feel it in my soul that you were stopped for a reason, and they gave their life for you. And I think if you had continued, you would have had an accident, and not have walked away from it.
+All right, Tina. For one thing, you have more than one thing that's going on. I feel that yes, an energy has been sent to you and has been accumulating on you, and that is why you have had a series of things that have been devastating to you. As far as these animals are concerned, I got the distinct feeling that one, if not two, gave up their life to save you. And I felt another was a warning, but I know I feel it in my soul that you were stopped for a reason, and they gave their life for you. And I think if you had continued, you would have had an accident, and not have walked away from it.
 
 [02:04:52] Art Bell:  
 How about that, Tina?
@@ -1190,7 +1184,7 @@ And your recommendation to her, Evelyn?
 A hell of a cleansing.
 
 [02:05:58] Art Bell:  
-Okay, `mysticalblend.com`. Go to the wildcard line without knowing the name and the city. You're on the air, so give them to us.
+Okay, `mysticalblend.com`. Let's go to the wildcard line without knowing the name and the city. You're on the air, so give them to us.
 
 [02:06:06] Caller 10 (Cornelius):  
 Art Bell, Miss Doctor Paglini, God bless you. This is Cornelius from Alexandria, Louisiana. I love you, Art, and George, and your call screener, Gina. Y'all are all great. Look, Art, I was the one that predicted if the Saints win the Super Bowl, it'd be the end of the world. So, what I wanted to ask Doctor Paglini, if the Saints go undefeated this year and win the Super Bowl, will it be the end of the world? And one more question: Will Iran and Israel go to war? And I'll take my answer off the air. God bless you all.
@@ -1241,7 +1235,7 @@ Well, to some degree, I don't agree with the fact that there was no there is coi
 No, and the woman was very specific to her.
 
 [02:09:18] Art Bell:  
-Yeah, yeah. So let's go to the whatever it is. I guess West the Rockies, perhaps, or no, first time caller line. How about that? You're on the air.
+Yeah, yeah. So let's go to the whatever it is. I guess West of the Rockies, perhaps, or no, first time caller line. How about that? You're on the air.
 
 [02:09:32] Caller 12 (Brittany):  
 Hi, this is Brittany. I'm 20 years old, and I have really bad panic attacks, and I have anxiety attacks. I have a job, and it's hard for me to make friends. The only people that I'm friends with are 30 years older than me, and I've never had a boyfriend. And I just want to know if I'm going to be okay. I'm always scared, and I worry constantly. You know, if I'm ever going to be okay.
@@ -1277,7 +1271,7 @@ Hello.
 Yes.
 
 [02:12:11] Caller 13 (Shaochun):  
-Oh, okay, great. My name is Shaochun, and it was very nice to speak with.
+Oh, okay, great. My name is Shaochun, and it was very nice to speak to you.
 
 [02:12:18] Evelyn Paglini:  
 I didn't hear your first name.
@@ -1304,25 +1298,25 @@ I'm Chinese. It's a Chinese name.
 Chinese. I was going to say Chinese.
 
 [02:12:33] Caller 13 (Shaochun):  
-Yes. This is like a prayer because I am a very in the despair because coincidentally, I just my friend told me about this show, so I've been listening to almost every night, and I was hoping that something like this will be on air, and then just happened today. So it's wonderful. Well, just make the story short. I have a son, and I have a boyfriend. We live together, and just two years ago, everything falls apart. Just one bad event after another, and before the summer, I had a dream that he's with his ex girlfriend, and of course, he showed up, and then they had affair. So that's the end of that. So now my family is apart, and I haven't seen my son for four months because he took him over the sea because it's just a mess. And I also found out that this woman has a connection with Egypt. She goes to Egypt quite a lot, so it's very strange. And also, over just before that happened, I saw a lot of crows. Everywhere I go, I see just mass amount of crows flying over my head, just driving down road. It would be crows everywhere at my work. Crows will be near the lawn. So I don't know. I'm suspecting something is wrong, and I feel very deep connection with him, and I'm just heartbroken. And recently, I just have a lot of strange dreams, just dreams after dreams, and I can't explain. Some violent dreams and something else. Also, there's another dream, but he's with another woman. And I found out that in his country, over the summer, he went to France and he had an affair with another old girlfriend of his. So,
+Yes. This is like a prayer because I am a very in the despair because coincidentally, I just my friend told me about this show, so I've been listening to almost every night, and I was hoping that something like this will be on air, and then just happened today. So it's wonderful. Well, just to make the story short. I have a son, and I have a boyfriend. We live together, and just two years ago, everything falls apart. Just one bad event after another, and before the summer, I had a dream that he's with his ex girlfriend, and of course, he showed up, and then they had affair. So that's the end of that. So now my family is apart, and I haven't seen my son for four months because he took him over the sea because it's just a mess. And I also found out that this woman has a connection with Egypt. She goes to Egypt quite a lot, so it's very strange. And also, over just before that happened, I saw a lot of crows. Everywhere I go, I see just a mass amount of crows flying over my head, just driving down the road. It would be crows everywhere at my work. Crows will be near the lawn. So I don't know. I'm suspecting something is wrong, and I feel very deep connection with him, and I'm just heartbroken. And recently, I just have a lot of strange dreams, just dreams after dreams, and I can't explain. Some violent dreams and something else. Also, there's another dream, but he's with another woman. And I found out that in his country, over the summer, he went to France and he had an affair with another old girlfriend of his. So,
 
 [02:14:34] Art Bell:  
-Okay, Shaochun, you're gonna have to hold it there because we're at a break point. But it sounds like again, it comes under the category of personal. But the constant crow sightings-how might that fit in, Evelyn? Very quickly,
+Okay, Shaochun, you're gonna have to hold it there because we're at a break point. But it sounds like again, it comes under the category of personal. But the constant crow sightings - how might that fit in, Evelyn? Very quickly,
 
 [02:14:48] Evelyn Paglini:  
 The crows are the messengers giving her the warning, and her own psychic ability is giving her the dreams that are coming true, and that she's finding out later about him. Best thing to do is to forget him and move on.
 
 [02:15:02] Art Bell:  
-Better off without, right? Got it. Okay. This is an intense program, no doubt about that. From the flip side of the world, I'm Art Bell. This is Coast to Coast AM. Intense, definitely an intense program. Good morning. I'm Art Bell, filling in for George Noory, who has the evening off, or the morning off? I guess. And my guest is Dr. Evelyn Paglini. And now we go to one one zero. You know what? Let's not do that right now. We have to take these commercial breaks, or we get in big trouble. So, commercial break. Go ahead, and we'll be right back. Well, all right. Let us correct a injustice, and let's actually go to Baton Rouge, Louisiana. And Tara, you're on the air.
+Better off without, right? Got it. Okay. This is an intense program, no doubt about that. From the flip side of the world, I'm Art Bell. This is Coast to Coast AM. Intense, definitely an intense program. Good morning. I'm Art Bell, filling in for George Noory, who has the evening off, or the morning off? I guess. And my guest is Dr. Evelyn Paglini. And now we go to one one zero. You know what? Let's not do that right now. We have to take these commercial breaks, or we get in big trouble. So, commercial break. Go ahead, and we'll be right back. Well, all right. Let us correct an injustice, and let's actually go to Baton Rouge, Louisiana. And Tara, you're on the air.
 
 [02:15:55] Caller 14 (Tara):  
 Hi. Hi. Yes, I was calling to ask Evelyn about the house I live in. It feels that it has something in it that is attacking me specifically. My husband and I moved in about nine years ago, and there's sounds, there's things in the attic, and there's bumps like in the on the front door and things. And physically, I have just gone downhill. I have aches, pains, and we've cleansed the house. We, my husband's planted crystals at each corner of the property, and you know what can we do?
 
 [02:16:32] Evelyn Paglini:  
-Honey, when you said you cleanse the house, what did you do?
+Honey, when you said you cleansed the house, what did you do?
 
 [02:16:36] Caller 14 (Tara):  
-Well, we said a large prayer, and we go around and we, you know, in each room, we, as we're saying large prayer, we'll sprinkle salt in the corners, and that's all that we.
+Well, we said the Lord's Prayer, and we go around and we, you know, in each room, we, as we're saying Lord's Prayer, we'll sprinkle salt in the corners, and that's all that we do.
 
 [02:16:47] Evelyn Paglini:  
 No, no, that's not a cleansing. On my website, under Mystical Blend, go to Magic 101, and I have got the complete free instructions how to cleanse and protect the environment. Please do that first, and you will probably notice within 24 hours a lifting, and an energy release, and you will notice that your vitality will start to come back, and you can also email me after you have completed that cleansing and protection. And if you still are having sounds, then we will use bigger guns. But I believe that's what you need first, honey. You did not do a cleansing on that home.
@@ -1403,7 +1397,7 @@ Hi. This is Jeff in Caspar, California, and it's always great to hear you two in
 Well, thank you.
 
 [02:21:47] Caller 15 (Jeff):  
-Well, thank you, and thank you, Art, for having Dr. Paglini on. The question I have is: earlier you mentioned about earthquakes and some friends you were working with on diminishing the intensity of those quakes. I've always been curious when earthquakes, fires, floods are presented to the Coast audience, if there isn't an instantaneous spike of mass consciousness in the form of " Oh, wow! I sure hope that doesn't happen." That may tend to diminish that, and then, of course, on the repeat once again.
+Well, thank you, and thank you, Art, for having Dr. Paglini on. The question I have is: earlier you mentioned about earthquakes and some friends you were working with on diminishing the intensity of those quakes. I've always been curious when earthquakes, fires, floods are presented to the Coast audience, if there isn't an instantaneous spike of mass consciousness in the form of "Oh, wow! I sure hope that doesn't happen." That may tend to diminish that, and then, of course, on the repeat once again.
 
 [02:22:18] Evelyn Paglini:  
 You're right on target, honey.
@@ -1478,7 +1472,7 @@ Oh, oh, hello. Yeah, this is my name's Joe. I'm calling from Pittsburgh. So grea
 Thank you.
 
 [02:26:26] Caller 17 (Joe):  
-Dr. Paglini. You have a great, great program tonight. My question has to do with astral projection. A couple years ago, I started having out of body experiences. I had like five or six, like in a one year's time period, and they were very powerful. And I'm done some amazing things while I was out of body. But I haven't had a full blown out of body experience in almost a year, and I'm just wondering, Dr. Paglini, if you have any tips or suggestions for so I can,
+Dr. Paglini. You have a great, great program tonight. My question has to do with astral projection. A couple years ago, I started having out-of-body experiences. I had like five or six, like in a one year's time period, and they were very powerful. And I've done some amazing things while I was out of body. But I haven't had a full-blown out-of-body experience in almost a year, and I'm just wondering, Dr. Paglini, if you have any tips or suggestions for so I can,
 
 [02:26:55] Evelyn Paglini:  
 Yeah, what have you? What techniques have you been using of late?
