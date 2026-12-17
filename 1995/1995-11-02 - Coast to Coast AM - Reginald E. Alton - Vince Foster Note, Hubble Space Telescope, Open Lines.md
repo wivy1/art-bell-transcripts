@@ -49,16 +49,10 @@ Hi, George.
 Yeah. Hey, we just got the word out here on KRAM that you're no longer out here. What's up?
 
 [00:27:30] Art Bell:  
-It is true, and I'm going to blow a secret out here.
+It is true, and I'm going to blow a secret out here, all right?
 
 [00:27:36] Caller 1 (George):  
-All
-
-[00:27:36] Art Bell:  
-Right. All
-
-[00:27:36] Caller 1 (George):  
-Right.
+All right.
 
 [00:27:40] Art Bell:  
 Let me, let me, before I blow any secrets here, let me ask you what, what word you got and how you got it.
