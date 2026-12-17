@@ -2192,7 +2192,7 @@ Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. Eas
 Well, our trip into the world of nanotechnology is not a voluntary ride. So perhaps we should rephrase the opening there. "This is a ride you're on, like it or not."
 
 [02:41:31] Art Bell:  
-As promised, now back to Mark Pesce. And Mark, anytime I ever bring a guest on here, I just want to give them an opportunity to plug a book or plug whatever they've got going. In your case, I know you've got a website. Anything else?
+As promised, now back to Mark Pesce. And Mark, anytime I ever bring a guest on here, I just want to give them the opportunity to plug a book or plug whatever they've got going. In your case, I know you've got a website. Anything else?
 
 [02:41:46] Mark Pesce:  
 Well, the book, *The Playful World*, which has been out for six months, it's in cover.
@@ -2231,7 +2231,7 @@ Although more of this information is starting to migrate now to voice systems on
 Isn't it rather likely with broadband that when that arrives for most Americans, let's say, that your telephone won't even be going over a phone line anymore?
 
 [02:42:58] Mark Pesce:  
-That's absolutely right. More and more, the phone network is looking like the internet.
+That's absolutely right. More and more of the phone network is looking like the internet.
 
 [02:43:02] Art Bell:  
 Yeah, it sure is. All right, here we go. On the international line, you're on the air with Mark Pesce. Where are you, please?
@@ -2243,7 +2243,7 @@ I'm from Australia. I'm in Melbourne. Andy here.
 Melbourne, Australia. All right. Well, welcome to the show. You have a question?
 
 [02:43:15] Caller 5 (Andy):  
-Yeah. Well, as you were saying a minute ago, computer people do- in a way, we do have advantages, but we already have problems with bots in IRC kicking us and all sorts of dramas going on left, right, and center with those mobs. So what I was wanting to know also-
+Yeah. Well, as you were saying a minute ago, computer people do- in a way, we do have advantages, but we already have problems with bots in IRC kicking us and all sorts of dramas going on left, right, and center with those bots. So what I was wanting to know also-
 
 [02:43:29] Art Bell:  
 Can we stop for just a second with bots in IRC? All right, IRC is Internet Chat Relay, or Internet Relay Chat, or whatever it is. Anyway, it's a place where people gather on the Internet, and they have what are called bots, and these bots keep control of things when humans aren't around. You know about those, right, Mark?
@@ -2306,13 +2306,13 @@ Basically, isn't a part of life the struggles we face in order to reach our want
 Ah, a social question. In other words, without the wants and needs that we struggle for today, if these wants and needs are all delivered to us so easily in the future, then what happens to human struggle? A good question.
 
 [02:46:26] Mark Pesce:  
-Aaron's making a very good point, Art. There's no question that the way we visualize or philosophize about what human ends are, what our purpose is in the world, is going to be radically redefined by a pervasive nanotechnology. That you're essentially saying that part of what constitutes human need is just there. It's there like the air that you breathe. We also think that if you take a look at the pyramid of needs, as was constructed by Maslow back in the 1930s, breathing is at the very bottom. We don't really normally worry about breathing, and so in the same way, the other material needs for housing, for food, are going to be in a sense subsumed down to that level, and so we will focus on the higher end of that, which is creativity, expression, the more artistic pursuits.
+Aaron's making a very good point, Art. There's no question that the way we visualize or philosophize about what human ends are, what our purpose is in the world, is going to be radically redefined by a pervasive nanotechnology. That you're essentially saying that part of what constitutes human need is just there. It's there like the air that you breathe. But we also think that if you take a look at the pyramid of needs, as was constructed by Maslow back in the 1930s, breathing is at the very bottom. We don't really normally worry about breathing, and so in the same way, the other material needs for housing, for food, are going to be in a sense subsumed down to that level, and so we will focus on the higher end of that, which is creativity, expression, the more artistic pursuits.
 
 [02:47:19] Art Bell:  
 Doesn't sound like a big world for the blue-collar worker.
 
 [02:47:23] Mark Pesce:  
-Well, if you take a look at the whole sort of progression of American culture over the last 50 years has progressively reduced the role of the blue-collar worker.
+Well, if you take a look at the whole sort of progression of American culture, American culture over the last 50 years has progressively reduced the role of the blue-collar worker.
 
 [02:47:32] Art Bell:  
 I know, but that would eliminate it.
