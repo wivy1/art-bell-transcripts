@@ -1011,10 +1011,10 @@ Have to know that. If when the case is over, yeah, If somebody wants to write it
 Does the police generally, rarely, at the end of a case when it's successfully solved, credit the sensitive? Ah, Beverly, hold on. We'll get right back to you. Bottom of the hour coming up, real quick. I'm Art Bell. This is Coast to Coast AM. PSI ability. Being a sensitive, you all have it to one degree or another. Do you want more?
 
 [00:57:47] Ross Mitchell:  
-Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. Good morning,
+Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295.
 
 [00:58:21] Art Bell:  
-Everybody. I'm Art Bell. Beverly Jaegers is here. She's a sensitive, and she is the real McCoy. And I wanted to take the first part of the program tonight to give you some idea of how much of the real McCoy she really is, and now I've got some questions for her that relate, I guess, to the periphery of what she does, but very, very important questions to me, and I know as well to many of you. So she doesn't know what's coming, by the way. She has no idea. We'll get to that in a moment. Once again, Beverly Jaegers, and hi, Bev.
+Good morning, everybody. I'm Art Bell. Beverly Jaegers is here. She's a sensitive, and she is the real McCoy. And I wanted to take the first part of the program tonight to give you some idea of how much of the real McCoy she really is, and now I've got some questions for her that relate, I guess, to the periphery of what she does, but very, very important questions to me, and I know as well to many of you. So she doesn't know what's coming, by the way. She has no idea. We'll get to that in a moment. Once again, Beverly Jaegers, and hi, Bev.
 
 [00:59:05] Beverly Jaegers:  
 Hi.
@@ -3049,9 +3049,7 @@ Really good, we'll put it up.
 Oh, it's really good.
 
 [02:33:46] Art Bell:  
-All
-
-Right, thank you. Really. All right. I will take a look as soon as I get off the air, which is in minutes. Demonic image at the Democrats' debate. East of the Rockies. You're on the air. Hello.
+All right, thank you. Really. All right. I will take a look as soon as I get off the air, which is in minutes. Demonic image at the Democrats' debate. East of the Rockies. You're on the air. Hello.
 
 [02:34:06] Caller 22 (Marcus):  
 Hello.
@@ -3081,11 +3079,9 @@ WPHT, the monster.
 Yeah, it just keeps broadcasting.
 
 [02:34:22] Art Bell:  
-Yes, it
+Yes, it does.
 
-Does.
-
-[02:34:22] Unknown Speaker 10:  
+[02:34:22] Caller 22 (Marcus):  
 Places you wouldn't think.
 
 [02:34:24] Art Bell:  
