@@ -84,7 +84,7 @@ Yeah, I heard that and sort of chuckled.
 I'm not really impressed.
 
 [00:14:27] Caller 1:  
-And also, I wanted to let you and Linda Howe know. Here at the University of Wyoming in June, the university reserves a whole week, sometimes two, on the study of UFOs and brings experts in.
+And also, I wanted to let you and Linda Howe know. I'm here at the University of Wyoming. In June, the university reserves a whole week, sometimes two, on the study of UFOs and brings experts in.
 
 [00:14:42] Art Bell:  
 Well, that's interesting to hear about it at that kind of level.
@@ -714,7 +714,7 @@ Supreme Commandant.
 That's English. That's the closest English translation.
 
 [00:49:08] Art Bell:  
-Oh, I understand. You're trying to put this out a way that we can all grasp.
+Oh, I understand. You're trying to put this out in a way that we can all grasp.
 
 [00:49:14] Caller 5:  
 Yeah, maybe Supreme Commander, but Commander has other connotations. Like lower rank people can be called commanders, or even a captain would be above them.
@@ -789,7 +789,7 @@ Yeah, this is Dave from Gary, Indiana.
 Hi, Dave.
 
 [00:51:09] Caller 6 (Dave):  
-How you doing? Well, I'm all right. Yeah, kind of shocked tonight. The question I have is, what does the Phoenix incident have to do with all this, or does it have anything to do with all this?
+How you doing? Well, I'm all right. Yeah, we're kind of shocked tonight. The question I have is, what does the Phoenix incident have to do with all this, or does it have anything to do with all this?
 
 [00:51:22] Art Bell:  
 I'm glad you asked, man in black. Man in black, where'd he go? Oh, we lost our man in black. He dropped off, huh? Oh no, I did it when I came to you. Damn, he was good.
@@ -1203,7 +1203,7 @@ Yeah. Can I use my chat room handle?
 Well, yeah, sure.
 
 [01:05:27] Caller 7 (Jemai):  
-Yeah, this is Jemai here in Houston. All right. I always want to say hi to everybody in the chat room. One thing, but like, I was wondering if you're guessing anything about what was going to happen in the year 2000 on May the 5th.
+Yeah, this is Jemai here in Houston. All right. I always want to say hi to everybody in the chat room. One thing, but like, I was wondering if your guest knew anything about what was going to happen in the year 2000 on May the 5th.
 
 [01:05:39] Art Bell:  
 Well, that would be the planetary alignment.
@@ -1506,7 +1506,7 @@ All right, that clears it up for me. I appreciate your call, and I'm going to no
 Good morning, everybody. We are back. Might have time. We're doing more or less nothing. It's Friday night, Saturday morning, and I'm sort of laying back. Now, look, we've got one special line open for weirdness. Well, heightened weirdness. How about that? It's normally our first time caller line, but tonight it is reserved for people in the following categories: men in black. We've already had several time travelers, or those in possession of a time travel machine. Otherwise, anything you want to talk about is fair game, and we will get back to all of this wherever it is we're going in a moment.
 
 [01:23:15] Art Bell:  
-All right, there are new photographs on my website, including one of Dannion Brinkley when he was here, Richard Hoagland when he was here, Mr. 19.5. Photographs of mundane things like our garden, our very proud garden here at the house. But most of all, there is a photograph. My wife took it. I give her full credit. I merely scanned it. Probably the most unusual photograph that I've ever seen. In fact, we may even submit it to National Geographic or something. It occurred when the storms were here, and there was a large double rainbow. It was beautiful. And suddenly, there was a gigantic bolt of lightning, and my wife was using ASA 400 film. And no time, what do they call it? A time exposure. She just went out there and clicked the camera, and she happened to catch this incredible double rainbow with a bolt of lightning going right through it. It is one of the most remarkable photographs I've ever seen. You'll see a little portion of my property there, and it is simply a one. It's like hitting the lottery or something. God, what a beautiful photograph that is! Take a look. I would very much like to know what you think of it. That's up there. All kinds of new stuff on the website, including the PEAR Inc. software that we talked about last night, we've got that up on our website now.
+All right, there are new photographs on my website, including one of Dannion Brinkley when he was here, Richard Hoagland when he was here, Mr. 19.5. Photographs of mundane things like our garden, our very proud garden here at the house. But most of all, there is a photograph. My wife took it. I give her full credit. I merely scanned it. Probably the most unusual photograph that I've ever seen. In fact, we may even submit it to National Geographic or something. It occurred when the storms were here, and there was a large double rainbow. It was beautiful. Beautiful. And suddenly, there was a gigantic bolt of lightning, and my wife was using ASA 400 film. And no time, what do they call it? A time exposure. She just went out there and clicked the camera, and she happened to catch this incredible double rainbow with a bolt of lightning going right through it. It is one of the most remarkable photographs I've ever seen. You'll see a little portion of my property there, and it is simply a one. It's like hitting the lottery or something. God, what a beautiful photograph that is! Take a look. I would very much like to know what you think of it. That's up there. All kinds of new stuff on the website, including the PEAR Inc. software that we talked about last night, we've got that up on our website now.
 
 Anyway, one other item, and then it's back to the phones, and that is I'm going to be on TV this Sunday at seven o'clock Pacific time. WTBS or TBS, the Super Station. It's a program called Topics, and they were here filming for hours. Generally, I found that CNN was here, and I found that they filmed for hours, and then they use only minutes. It's going to be a one-hour program on conspiracies in America, old and new. And I would suspect some of you might be actually heard because they were recording call-ins when we did a show on this very topic, why people distrust the government, and so I have look. I have no idea what they've done. I just know, in all likelihood, you will see my shiny face, and you may even hear yourself. So I don't know. Seven o'clock Pacific, obviously would be ten o'clock Eastern on WTBS, and I understand it's going to be repeated at 11:50 p.m. Pacific on Sunday, or about what two-fifty in the morning. That'd be actually Monday morning Eastern time. That's WTBS, so you might want to take a look. First-time caller line. Actually, man, YMIB line. Young man in black line. You're on the air.
 
@@ -2006,7 +2006,7 @@ That claimed to have a fidget. I didn't know what it was. He didn't tell. He did
 You've got to be kidding. He actually used the word fidget.
 
 [01:45:37] Caller 17:  
-Ah, yes, sir. He just said it helped him get away from things. But you know, I he didn't say you know go into a lot of detail about it. But just made me start thinking where I met this guy. You remember a couple of weeks ago he was talking about a little town in West Virginia, Point Pleasant, where the bridge fell.
+Ah, yes, sir. He just said it helped him get away from things. But you know, I he didn't say you know go into a lot of detail about it. But it just made me start thinking, well, I met this guy. You remember a couple of weeks ago he was talking about a little town in West Virginia, Point Pleasant, where the bridge fell.
 
 [01:45:54] Art Bell:  
 I do, sir.
@@ -2018,7 +2018,7 @@ That's the town I'm from, and you know the talking about the man in black crawli
 You're kind of giving me the heebie-jeebies because frankly I didn't believe him.
 
 [01:46:24] Caller 17:  
-Well, you know it didn't really click until just you know probably a half hour ago or so, right after he got talked about, he said fidget, and I was thinking, what if I heard that term before?
+Well, you know it didn't really click until just you know probably a half hour ago or so, right after he got talked about, he said fidget, and I was thinking, where have I heard that term before?
 
 [01:46:36] Art Bell:  
 Well, have you been out here near Las Vegas?
@@ -2618,7 +2618,7 @@ Yeah, yeah. It's probably the best way to do it.
 Well, it's a way. It's my way. Thank you.
 
 [02:10:28] Caller 20:  
-Hey, hey, no problem. Your show rules, man. That's the only word for it. Rules.
+Hey, hey, no problem. Your show rules, man. That's the only word for it. It rules.
 
 [02:10:33] Art Bell:  
 Thank you. Take care. All right. Bye bye. It is different, as you may have noticed. I try and do different stuff all the time, and tonight I just felt like I don't know. I just felt like doing something a little lighter. It's been a pretty heavy week, to say the least. West of the Rockies, you're on the air. Hello.
@@ -2669,7 +2669,7 @@ Yeah.
 Oops, didn't mean to mention the competition. No, that's cool.
 
 [02:12:15] Art Bell:  
-I mean, it's all right. KALL is very powerful, and they will, you know, thing to do is give them a call and just be very nice and tell them you would like to hear the Friday night, Saturday morning show. And I'm sure they would, you know, rather than have you listen to something from hundreds of miles away.
+I mean, it's all right. KALL is very powerful, and they will, you know, the thing to do is give them a call and just be very nice and tell them you would like to hear the Friday night, Saturday morning show. And I'm sure they would, you know, rather than have you listen to something from hundreds of miles away.
 
 [02:12:34] Caller 21 (Michael):  
 Yeah.
@@ -3056,7 +3056,7 @@ Good morning. How are you this morning?
 I'm all right.
 
 [02:33:48] Caller 28 (Tony):  
-Yeah, it's the first time I've got through to you. This is Tony in Columbus Falls.
+Yeah, it's the first time I've got through to you. This is Tony in Klamath Falls.
 
 [02:33:51] Art Bell:  
 Hi, Tony.
