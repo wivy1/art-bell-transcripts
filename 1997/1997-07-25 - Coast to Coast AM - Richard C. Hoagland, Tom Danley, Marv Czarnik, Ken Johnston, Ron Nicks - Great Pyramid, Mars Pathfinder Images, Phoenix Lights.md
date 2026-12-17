@@ -598,7 +598,7 @@ It's not accurate, and there are areas where the photographs are being literally
 [01:00:47] Art Bell:  
 Cloned. All right, gentlemen, hold on. We're at the bottom of the hour, and we will be right back. Now we're talking about Mars, the Pathfinder mission, or is it missions? I'm Art Bell, and this is CBC.
 
-[01:01:01] KSTP Station ID:  
+[01:01:01] KSTP Station ID (recording):  
 The talk station, AM 1500 KSTP.
 
 [01:01:28] Ross Mitchell:  
@@ -823,7 +823,7 @@ Zero five, seven seven one, zero eight two zero.
 [01:21:51] Art Bell:  
 All right, Richard, I would think at this time those with computers ought to be headed toward my website and then yours, to take a look. And we will be back with all three of these gentlemen as we continue to discuss what's going on on Mars. I'm Art Bell and this is CBC.
 
-[01:22:13] KSTP Station ID:  
+[01:22:13] KSTP Station ID (recording):  
 The talk station, AM 1500 KSTP.
 
 [01:22:43] Ross Mitchell:  
@@ -1357,7 +1357,7 @@ Very much like what you'd have if it came down, smashed into the left side of th
 [02:03:15] Art Bell:  
 All right, gentlemen, that's where we're going to have to hold it for a moment. I've got some investigation to do. So fascinating stuff, and he's absolutely right. If you're able to follow this in the photographs. All right, Ron Nicks, who is a geologist, and Richard C. Hoagland are my guests. We're going to check on Phoenix, and if you're in Phoenix, you better be checking on Phoenix. What's going on? We'll try and give you an update. I'm Art Bell from the High Desert. This is CBC.
 
-[02:03:44] KSTP Station ID:  
+[02:03:44] KSTP Station ID (recording):  
 The talk station, AM 1500 KSTP.
 
 [02:03:48] KSTP Station ID:  
@@ -1945,7 +1945,7 @@ Thank you, I appreciate it.
 [02:44:16] Art Bell:  
 Take care. Thanks, Ron. All right. Now, when we come back, Richard is going to take phone calls. If I have to twist his arm off at its juncture point, he will take phone calls. And I think that what we have presented is of significance. And while I didn't think that at the beginning of the program, I do now. By the way, regarding the rover modem, the RF center frequency is 459.7 megahertz. The RF channel bandwidth is 25 kilohertz. It is FM modulation, half duplex simplex handshaking, and that is the information there. Yeah, we'll be right back.
 
-[02:45:04] KSTP Station ID:  
+[02:45:04] KSTP Station ID (recording):  
 The talk station, AM 1500 KSTP.
 
 [02:45:18] Ross Mitchell:  
