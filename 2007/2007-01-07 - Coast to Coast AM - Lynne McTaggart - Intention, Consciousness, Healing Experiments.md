@@ -218,7 +218,7 @@ Yeah, it's a very small amount of the population.
 And there's others that think the there's others that think the Earth is hollow.
 
 [00:18:20] Caller 2 (Matthew):  
-Well, there's a better chance of being hollow than flat.
+Well, there's a better chance of it being hollow than flat.
 
 [00:18:23] Art Bell:  
 You think?
@@ -346,7 +346,7 @@ Yeah, I'm with you. I just when one of your previous shows, I heard some of your
 No, no. I'm asking how you got rid of the one on your chest.
 
 [00:29:27] Caller 5 (John):  
-They just she just appeared and tried to get up and got slammed back down, and then just you know within a minute or two, that that that spirit that thing was gone. But it's very frightening. But it hasn't. I haven't had any experiences for a number of years. But it was a short duration, a couple years that it was happening, and I'm glad that it's finally gone.
+They just she just appeared and tried to get up and got slammed back down, and then just you know within a minute or two, that that that spirit that thing was gone. But it's very frightening. But it hasn't. I haven't had any experiences for a number of years. But it was a short duration, a couple of years that it was happening, and I'm glad that it's finally gone.
 
 [00:29:49] Art Bell:  
 Well, I'm glad you're hagless now too. I've never had anything of that sort happen to me, and I I don't really want it to. That's really weird. Can you imagine waking up with some sort of anything on you, some sort of entity that doesn't appear human. Oh my God! On the no, let's go here. On the first wild card line, it's the cat lady. She calling herself from Modesto, California. Hi.
@@ -412,10 +412,10 @@ Oh, great! You remember. I do.
 Well, sir, as of recently, a couple months ago, I received another amazing letter from Army Times in Fort Meade, and this has to do with a website that has everything about UFOs. There are about nine hundred, nine no nine million eight hundred thousand reports on UFOs, and some are old, some are new, and some are classified. And the old ones date back to the forties and the fifties.
 
 [00:35:42] Art Bell:  
-All right, John. Well, here's what I would say. I would say sit down, fire the address off to me, and for the rest of you, anybody who would like to send me email, you're welcome to. I am Art Bell at mindspring dot com. That's the main address. A R T B E L L at mindspring dot com. M I N D S P R I N G dot com, or ArtBell at AOL dot com. The MindSpring address holds a little more, so I'd sort of recommend that one. Let's see. Let's go to Richard in Houston, Texas. You're on the air.
+All right, John. Well, here's what I would say. I would say sit down, fire the address off to me, and for the rest of you, anybody who would like to send me an email, you're welcome to. I am Art Bell at mindspring dot com. That's the main address. A R T B E L L at mindspring dot com. M I N D S P R I N G dot com, or ArtBell at AOL dot com. The MindSpring address holds a little more, so I'd sort of recommend that one. Let's see. Let's go to Richard in Houston, Texas. You're on the air.
 
 [00:36:16] Caller 8 (Richard):  
-Yeah, Art, I have a copy of National Geographic, April 1972.
+Yeah, Art, I have a copy of the National Geographic, April 1972.
 
 [00:36:21] Art Bell:  
 Yes, sir.
@@ -762,13 +762,13 @@ What are you going to try to do? You're going to get many minds to focus, right?
 Yeah, we're going to send, tell them to. Let's say our first target is going to be we're creating a little mini Gaia, you know, like a little mini world, and we want to artificially raise the temperature. And we're going to ask all of our readers at that point, and I think that's. I think we've got our first one targeted for March 24th, and we're going to have people all send their intention at the same time-a very specific intention that I'm going to have on our website that basically says, you know, we're going to try to lower this temperature by a certain number of degrees, and we'll see. We're going to have the scientists on board. We'll have our webcam, and we're going to see, you know, whether or not we can do that. We've got a lot of plans for a number of. They're all philanthropic targets. We're not trying to win the lottery here. We're not trying to make anybody a million dollars or whatever. We're just trying to see, you know, what can we do with our thoughts? Can they be a big force for good?
 
 [01:32:48] Art Bell:  
-Yes, they can. They can be a big force. I'm not sure that's the part that got me. You know, we created Rainland. You know about my experiments?
+Yes, they can. They can be a big force. I'm not sure that that's the part that got me. You know, we created Rainland. You know about my experiments?
 
 [01:33:00] Lynne McTaggart:  
 Oh, I do.
 
 [01:33:02] Art Bell:  
-What worries me is, will it always be as you intend? In other words, if I enjoin millions of people to try and create rain over a specific area that's been in drought, and there's no rain in the forecast, and it happens, for example, in Texas, Lynne, we created rain in an area that had been just drought-ridden, and they got damn much rain. It flooded. It was it was awful. Now,
+What worries me is, will it always be as you intend? In other words, if I enjoin millions of people to try and create rain over a specific area that's been in drought, and there's no rain in the forecast, and it happens, for example, in Texas, Lynne, we created rain in an area that had been just drought-ridden, and they got so damn much rain. It flooded. It was it was awful. Now,
 
 [01:33:33] Lynne McTaggart:  
 Yes,
@@ -917,7 +917,7 @@ And that is available.
 It's available as of today. It's just launched, basically today, and it's available from Simon and Schuster. It's Amazon and all good bookshops, or our website, which is theintentionexperiment dot com.
 
 [01:59:42] Art Bell:  
-Okay, theintentionexperiment dot com. Just watch it go. All right. Is there anything that we haven't covered before I get phones that we should absolutely cover in this interview?
+Okay, theintentionexperiment dot com. Just watch it go. All right. Is there anything that we haven't covered before I get to phones that we should absolutely cover in this interview?
 
 [01:59:53] Lynne McTaggart:  
 Well, I guess that it's. I really think that that we talked a lot about the past and the influence in the past. I think it's really important to understand that it's not like we can just, you know, we can just go back and change the past. But there's certainly evidence that those kinds of things that are, as scientists call them, labile things that haven't been set in stone yet, we might well be able to influence. And I think that's pretty mind-boggling. The whole idea that, you know, there's time and space are all kind of one big, ever-present here and now. Maybe it means that we can send intentions to to go back at the moment, say we we haven't really got cancer yet, but maybe we have a little niggling something, some bad cells or whatever. Maybe we can go back to the point where we had perhaps some conflict, some bad moments of our lives, and change our thoughts about that, and maybe that will then ripple through the timeline and affect the disease before it really takes hold. I think those are the kinds of things that are you know mind warping for us with our ideas about separateness and our ideas of the old-fashioned ideas about the way the world works. I think we really have to get into thinking of our lives in a very very different way.
@@ -980,7 +980,7 @@ It's a pleasure to be on your show. I'm a longtime listener. I'm a holistic heal
 Well, okay, there you go. That's it's very similar to what you said, and I've had a lot of Fast Blasts. One young lady, okay, let me read it to you. Donna In Laguna Beach, said, " This summer, I gave a former lover another chance to make good. That was in quotes, for involving me in a love triangle. He reverted right back to his old deceptive ways again, ignoring my rage in capital letters. This time, within two weeks, he suffered a mini stroke.
 
 [02:10:52] Lynne McTaggart:  
-Yeah, I mean, this is you know, this is we can't prove this. You know, we don't have any proof of this, but we certainly have. Just as I was talking about having those bad thoughts about my cleaner and having her fall off the bus and break her leg, you have to wonder whether or not you are having this kind of effect. If I don't know about anybody out there, but I'm a terrible gremlin when it comes to computers. When I'm in a bad mood, I break every piece of equipment in my office. I seem to have this very intense force field, and I've just-I freeze photocopyers, all of that. And there have been evidence of, you know, Cowley, the great scientist, was like that. He even set things alight. And there's been some evidence there that we're having effect on even inanimate objects all the time. So it must be the case that we're also affecting people with our negative thoughts.
+Yeah, I mean, this is you know, this is we can't prove this. You know, we don't have any proof of this, but we certainly have. Just as I was talking about having those bad thoughts about my cleaner and having her fall off the bus and break her leg, you have to wonder whether or not you are having this kind of effect. If I don't know about anybody out there, but I'm a terrible gremlin when it comes to computers. When I'm in a bad mood, I break every piece of equipment in my office. I seem to have this very intense force field, and I've just-I freeze photocopiers, all of that. And there have been evidence of, you know, Pauli, the great scientist, was like that. He even set things alight. And there's been some evidence there that we're having effect on even inanimate objects all the time. So it must be the case that we're also affecting people with our negative thoughts.
 
 [02:11:49] Art Bell:  
 That'd be my bet. Wildcard line, Diana from California. You're on with Lynne.
@@ -1072,7 +1072,7 @@ Okay, well, George Noory mentions it from time to time because one night when it
 Okay, ma'am. Well, here's the thing: the polar bears are dying because they don't have ice to climb onto. that's their normal habitat. Their normal habitat is going away because of global warming. There's no doubt about it. I mean, the North Pole is virtually melting, and so the the problem it's a symptom of the big problem, which is we've got a melting ice cap now. If we're going to direct intent, I suppose it would have to be toward that. But I'm not going to instruct people. That's my problem, Lynne. I understand this works, and I don't want to toy with it until I do understand it.
 
 [02:29:05] Lynne McTaggart:  
-I think that's what we're trying to do with the intention experiment is to push, as I say, to find out about it. We all need to learn here. There's so much to learn, and it can be scary in the wrong hands. So, as you say, probably not a good idea to just send our ideas willy-nilly out there on the planet. But we can start in small ways, personally, and that's why you know I have a program to try to. I've tried to find from the science what are the ways that make intention work best, so I can help people try it in their lives. I mean, one of the things I suggest for people to do is to try little experiments. For instance, if your husband never brings you flowers, you know, never brings you flowers, then start sending an intention to do that. I had a reader who actually did that. She was at a workshop with me, and she her husband never brought her flowers. She sent an intention. She got home, opened up the door, and there was a big bouquet of flowers for you. For he was holding as he opened the door. So try those little things. Your kids never make their bed, you know. Send, start sending intentions. See what happens on that little front.
+I think that's what we're trying to do with the intention experiment is to push, as I say, to find out about it. We all need to learn here. There's so much to learn, and it can be scary in the wrong hands. So, as you say, it's probably not a good idea to just send our ideas willy-nilly out there on the planet. But we can start in small ways, personally, and that's why you know I have a program to try to. I've tried to find from the science what are the ways that make intention work best, so I can help people try it in their lives. I mean, one of the things I suggest for people to do is to try little experiments. For instance, if your husband never brings you flowers, you know, never brings you flowers, then start sending an intention to do that. I had a reader who actually did that. She was at a workshop with me, and she her husband never brought her flowers. She sent an intention. She got home, opened up the door, and there was a big bouquet of flowers for you. For he was holding as he opened the door. So try those little things. Your kids never make their bed, you know. Send, start sending intentions. See what happens on that little front.
 
 [02:30:14] Art Bell:  
 Instead of yelling.
