@@ -3955,4 +3955,7 @@ All right. Having said that, there's only now time for you to say you know.
 Good night, America.
 
 [03:06:43] Art Bell:  
-That's how it's done. All right, Canada and the world, Cosmos. Good night, all. I'm Art Bell. This is the American CBC Radio Network. Good night.
+That's how it's done. All right, Canada and the world, Cosmos. Good night, all. I'm Art Bell.
+
+[03:06:49] Art Bell:  
+This is the American CBC Radio Network. Good night.
