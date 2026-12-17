@@ -17,7 +17,7 @@ Well, it's interesting because there is even controversy within the remote viewe
 And yet, if we have outside here, and there's so many other eyewitnesses that come into this issue of another intelligence interacting with the planet, if the government of the United States and Army intelligence and the Central Intelligence Agency have used remote viewing to access things both past and current armaments, perhaps even looking for Saddam Hussein during the Iran-Iraq War, what have remote viewers seen or ascertained about what's in these objects that we call UFOs?
 
 [00:01:23] Jim Marrs:  
-Well, the first thing to understand is that we're not talking about little green men from Mars. We're talking about many bases and many different species of beings that they see out there in the universe, most of which have little or nothing to do with the Earth. There's only a handful of races who who come to the Earth, and apparently with different motives.
+Well, the first thing to understand is that we're not talking about little green men from Mars. We're talking about many races and many different species of beings that they see out there in the universe, most of which have little or nothing to do with the Earth. There's only a handful of races who who come to the Earth, and apparently with different motives.
 
 [00:01:46] Art Bell:  
 All right, I'd like to interrupt for a second, Jim. I want to ask you two things about remote viewing. It was never my understanding that remote viewing could look through time as well as across space. I always thought it was a sort of I can see what's going on, for example, in Moscow through the eyes of somebody else or through my own ability. But I'd never heard before that remote viewing could occur across time.
@@ -967,13 +967,13 @@ If I work with you, if I was in the same room with you, if I was like, if I was 
 Now that I might be able to do.
 
 [01:18:47] Bruce Goldberg:  
-Seriously, you could do it by yourself, and and then you could have your own experience. With anybody watching you, there's no performance pressure. You can do it, and whatever you consider to be quiet, and and you can do it. In fact, the the the magical the the number of the universe is one eight hundred karma for you.
+Seriously, you could do it by yourself, and and then you could have your own experience. With anybody watching you, there's no performance pressure. You can do it, and whatever you consider to be quiet, and and you can do it. In fact, the the the magical the the number of the universe is 1-800-KARMA-4-U.
 
 [01:19:02] Art Bell:  
 Okay, well that's your plug. What do people get your tapes and stuff at that number?
 
 [01:19:05] Bruce Goldberg:  
-So what they'll do is if they if they call one eight hundred karma for you or 1-800-527-6248, I'll be happy to send them an information which will describe all the tapes. Plus, your listeners, I will send a free self hypnosis exercise, a little pamphlet which will train them to guide them into their own hypnotic experience, and they can have their own level of relaxation that we talked about earlier. And of course, I'll send them information about the tapes, the past lives, future Lives, the original book, and the Search for the Great New Book about.
+So what they'll do is if they if they call 1-800-KARMA-4-U or 1-800-527-6248, I'll be happy to send them an information which will describe all the tapes. Plus, your listeners, I will send a free self hypnosis exercise, a little pamphlet which will train them to guide them into their own hypnotic experience, and they can have their own level of relaxation that we talked about earlier. And of course, I'll send them information about the tapes, the past lives, future Lives, the original book, and the Search for the Great New Book about.
 
 [01:19:32] Art Bell:  
 All right, I've got some karma for you.
@@ -1301,7 +1301,7 @@ We
 Are. And
 
 [01:46:38] Art Bell:  
-Another number for you is Doctor Goldberg's. His tapes, his information, all the rest of it. One eight hundred Karma for you. That's an easy number to remember, right, doctor? One eight hundred.
+Another number for you is Doctor Goldberg's. His tapes, his information, all the rest of it. 1-800-KARMA-4-U. That's an easy number to remember, right, doctor? One eight hundred.
 
 [01:46:48] Bruce Goldberg:  
 You can also write to me at 4300 Natoma, N as Nancy, A-T-O-M-A Avenue in Woodland Hills, California 91364.
@@ -1313,10 +1313,10 @@ Okay,
 But
 
 [01:46:59] Art Bell:  
-The number is what everybody's going to remember. Okay. It's one eight hundred Karma for you, right?
+The number is what everybody's going to remember. Okay. It's 1-800-KARMA-4-U, right?
 
 [01:47:04] Bruce Goldberg:  
-1-800-527-6248, which is 1-800-KARMA for you.
+1-800-527-6248, which is 1-800-KARMA-4-U.
 
 [01:47:08] Art Bell:  
 All right, East of the Rockies. You're on the air with Doctor Goldberg. Where are you calling from, please? Huh? Huh? Where are you calling sir? Wichita.
