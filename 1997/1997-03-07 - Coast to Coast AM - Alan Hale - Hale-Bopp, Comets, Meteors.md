@@ -2984,8 +2984,8 @@ Hi.
 [02:51:56] Caller 25 (Sam):  
 Hi. Well. Hi.
 
-[02:51:58] Art Bell:  
-Do the wild thing. It's seven o two seven two seven one two nine five.
+[02:51:58] Art Bell (recording):  
+Do the wild thing. It's 702-727-1295.
 
 [02:52:04] Art Bell:  
 You're not allowed to use your last name here.
