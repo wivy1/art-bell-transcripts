@@ -53,7 +53,7 @@ That's dependent on volcanic action. Right.
 A lot of our atmosphere is replenished by volcanic activity.
 
 [00:08:28] Art Bell:  
-Fascinating. There are those who discuss, and I don't know how I'm going off, drifting in this direction. Don't worry, we'll get back where we ought to be. But a lot of people discuss the possibility of someday in the far future terraforming Mars. Does it have enough atmosphere? Excuse me, enough gravity to support something that we would artificially generate there? Do you think?
+Fascinating. There are those who discuss, and I don't know how I'm going off, drifting in this direction. Don't worry, we'll get back where we ought to be. But a lot of people discuss the possibility of someday in the far future terraforming Mars. Does it have enough atmosphere, or excuse me, enough gravity to support something that we would artificially generate there, do you think?
 
 [00:08:49] Charles Shults III:  
 Well, calculations done by a number of people interested in astronomy, in particular driven by science fiction writers, believe it or not, has shown that if we were to put a breathable atmosphere on Mars, it may last as long as 50,000 years. On a planetary scale, that's not very long, but on our human lifetime scale, that would be quite significant.
@@ -182,7 +182,7 @@ I'd like to think that we were a little more sophisticated than that. Maybe I'm 
 I hope we are. But there has been a lot of revisionism in the past. I mean, that is history. The winners write it, pretty much, you know. I mean, you found life, for God's sakes. I that's how jumping up and down I'd get about it. You found life. If this isn't life, what is? Short of something crawling around.
 
 [00:20:08] Charles Shults III:  
-Well, and I did. I did jump up and down. I went in the back room and yes, and jumped up and down a few times. But it's all sunk in pretty well now. And yes, there is life on other worlds, and we've got fossils on Mars. Now, this is something that does concern me. However,
+Well, and I did. I did jump up and down. I went in the back room and did, yes, and jumped up and down a few times. But it's all sunk in pretty well now. And yes, there is life on other worlds, and we've got fossils on Mars. Now, this is something that does concern me. However,
 
 [00:20:22] Art Bell:  
 How long have you been working on this? How long now?
@@ -830,7 +830,7 @@ I absolutely believe that it is. If you even stop and think for a moment, we're 
 How are we going to know when we reach that point? Give me a sort of a scenario where we'd say, "Ooh, there it is."
 
 [01:17:50] Charles Shults III:  
-Okay, I think that the best way of looking at this point is a human being or any thinking system is a very complex system. As a matter of fact, it's many systems working together to create what we call intelligence. And when we start looking at systems, we have to decide based on how they respond. I mean, that's how we decide with human beings. We may never be able to determine fully whether a system is truly thinking and feeling the way we are, but it certainly acts like it is. And so we have to decide whether that's good enough for us. We might not find a means of determining whether it's truly alive or not, or thinking or not. But think of it like the Turing test, and that's basically if it looks like a duck and it quacks like a duck, it's a duck. And that's not a very rigorous test. But if you have a system that acts in every way like a human being, then people, whether it's thinking or not, are going to accept it as a thinking machine.
+Okay, I think that the best way of looking at it at this point is a human being or any thinking system is a very complex system. As a matter of fact, it's many systems working together to create what we call intelligence. And when we start looking at systems, we have to decide based on how they respond. I mean, that's how we decide with human beings. We may never be able to determine fully whether a system is truly thinking and feeling the way we are, but that it certainly acts like it is. And so we have to decide whether that's good enough for us. We might not find a means of determining whether it's truly alive or not, or thinking or not. But think of it like the Turing test, and that's basically if it looks like a duck and it quacks like a duck, it's a duck. And that's not a very rigorous test. But if you have a system that acts in every way like a human being, then people, whether it's thinking or not, are going to accept it as a thinking machine.
 
 [01:18:44] Art Bell:  
 Well, sort of muddies the water, but it's a thought. I don't know what the test would be. I'm thinking of something simple. I mean, if it comes back and makes an inquiry about the nature of its own origin or something that would indicate-
@@ -848,13 +848,13 @@ But there's a danger line there, and that is, what if somebody programmed it to 
 Well, my computer's never suggested anything to me yet, but we are moving fast now. Where do you suppose, projecting ahead, Sir Charles, that we might see indications that we've passed some kind of threshold?
 
 [01:19:44] Charles Shults III:  
-Well, okay. First, we have to consider how fast computers are becoming and how rapidly it's happening. There's an old thing, it's a rule of thumb called Moore's law, that says that processing power doubles roughly every 18 months, and so far it's held. At this point, in the scale of making smaller and smaller devices in integrated circuitry, we've just about reached a barrier, and manufacturing these things is getting tougher all the time. And so we may run into a wall with how fast and dense we can make traditional microchips. And so alternatives are being explored, which, you know, I'm not going to go into a great deal of detail about. But the fact is, we have extremely powerful machines right now.
+Well, okay. First, we have to consider how fast computers are becoming and how rapidly it's happening. There's an old thing, it's a rule of thumb called Moore's law, and that says that processing power doubles roughly every 18 months, and so far it's held. At this point, in the scale of making smaller and smaller devices in integrated circuitry, we've just about reached a barrier, and manufacturing these things is getting tougher all the time. And so we may run into a wall with how fast and dense we can make traditional microchips. And so alternatives are being explored, which, you know, I'm not going to go into a great deal of detail about. But the fact is, we have extremely powerful machines right now.
 
 [01:20:26] Art Bell:  
 Would that detail be classified?
 
 [01:20:28] Charles Shults III:  
-No, not necessarily. It's just really a matter of economics and physics, and, you know, who's willing to pay more money to make denser chips and still make a buck off of it. That's the real limiting factor here, physics and economics. But when you start looking at how a system is meant to function, we're slaves to the software still, and there's, let me tell you, some pretty pitiful software out there. I think the real solution is not going to be faster and better hardware. It's going to be in our software, the sorts of methods we use to determine things, how we store information.
+No, not necessarily. It's just really a matter of economics and physics, and, you know, who's willing to pay more money to make denser chips and still make a buck off of it. That's the real limiting factor here, physics and economics. But when you start looking at how a system is meant to function, we're slaves to the software still, and let me tell you, there's some pretty pitiful software out there. I think the real solution is not going to be faster and better hardware. It's going to be in our software, the sorts of methods we use to determine things, how we store information.
 
 [01:21:03] Art Bell:  
 So you're saying it's not, okay, it's not just a matter then of speed and storage, but of software.
@@ -1022,7 +1022,7 @@ That's correct.
 And they became so frustrated at some level here in the United States, they felt compelled to take their work to Europe. What process do you think frustrated them that much?
 
 [01:35:43] Charles Shults III:  
-There was a lot better funding over there, and there is an atmosphere here that certain processes are not possible, and there it isn't even worth investigating. And you know whether that's true or not, it isn't up to an established older fellow with gray hair to say no, you can't do that. It's up to the people who have the willingness to actually set up and try the experiment to see whether it's true or not. I mean, you don't believe everything you're told, you don't believe everything you read, and certainly along the way some mistakes are made, or some omissions are made, or some questions haven't been asked. And so the whole concept is, we as independent thinking people have the opportunity to invest our time and our effort into pursuing the facts. That's what, that's science, right there.
+There was a lot better funding over there, and there is an atmosphere here that certain processes are not possible, and there it isn't even worth investigating. And you know whether that's true or not, it isn't up to an established older fellow with gray hair to say no, you can't do that. It's up to the people who have the willingness to actually set up and try the experiment to see whether it's true or not. I mean, you don't believe everything you're told, and you don't believe everything you read, and certainly along the way some mistakes are made, or some omissions are made, or some questions haven't been asked. And so the whole concept is, we as independent thinking people have the opportunity to invest our time and our effort into pursuing the facts. That's what, that's science, right there.
 
 [01:36:26] Art Bell:  
 Do you think that it's headed somewhere?
@@ -1100,7 +1100,7 @@ They're snubbed technologies, things that never materialize.
 Yes, but I, but this world in its present condition, and I could really go on about that, isn't in a position to be snubbing its nose at these things.
 
 [01:41:31] Charles Shults III:  
-Well, and I think a lot of it comes from the fact that there's a great deal of fear associated with things. You have to admit that many people today don't have even half the understanding their parents or their grandparents had of how things work.
+Well, and I think a lot of it comes from the fact that there's a great deal of fear associated with things. You have to admit that many people today don't have even half the understanding that their parents or their grandparents had of how things work.
 
 [01:41:43] Art Bell:  
 Well, I'll tell you.
@@ -1382,7 +1382,7 @@ Here.
 Hey.
 
 [01:59:38] Caller 4:  
-Oh, awesome. Okay. I haven't talked to you since I talked to Dr. Paul Moller, and just wondered about several things. I got about 12 questions, but
+Oh, awesome. Okay. I haven't talked to you since I talked to Dr. Paul Moller, and I've just wondered about several things. I got about 12 questions, but
 
 [01:59:48] Art Bell:  
 12 questions.
@@ -1892,7 +1892,7 @@ Yeah. And one thing I wanted to say was about the Bible code, kind of like what 
 I don't know. I don't have the answer to that, and I haven't made up my mind yet about whether I have confidence in the Bible codes' absolute authenticity. I but I know the numbers are staggering and all the rest of it, but I don't understand it well enough to have full confidence in it.
 
 [02:23:24] Caller 10:  
-Well, I don't. I don't go with it. Period. I mean, I just. I mean, it's interesting, but it just doesn't hold water with me. But something else too. Maybe some of your other listeners have experienced this, or maybe it's just me, but it seems like several celebrities over the past few years, I would it would seem like I had heard on a newscast that a particular individual had passed away. Well, then all of a sudden, like maybe a year later, thereabouts, all of a sudden I either see this person on TV, I know, or I hear about this person. So I'm thinking I could have swore I know that person died. Like, give an example. Peter Falk was one. I could have swore it was on a newscast. They passed away in 1999, and then they said new series of something about Columbo, and I thought no. Anyway, I started doing some checking. He was still around.
+Well, I don't. I don't go with it. Period. I mean, I just. I mean, it's interesting, but it just doesn't hold water with me. But something else too. Maybe some of your other listeners have experienced this, or maybe it's just me, but it seems like several celebrities over the past few years, I would it would seem like I had heard on a newscast that a particular individual had passed away. Well, then all of a sudden, like maybe a year later or thereabouts, all of a sudden I either see this person on TV, I know, or I hear about this person. So I'm thinking I could have swore I know that person died. Like, give an example. Peter Falk was one. I could have swore it was on a newscast. They passed away in 1999, and then they said new series of something about Columbo, and I thought no. Anyway, I started doing some checking. He was still around.
 
 [02:24:14] Art Bell:  
 Well, there was plenty of news about Peter Falk. But anyway, I know exactly what you're talking about. I've had many, many emails from people who have had the same experience, and I'll tell you, there are many who believe that, and I know this is just wild stuff, but timelines have been changed, and some somebody has either tampered with time or timelines, or some manner of anomaly has occurred, and what you remember did happen in an alternate timeline. And crazy as that sounds, there you go.
@@ -2144,7 +2144,7 @@ Mhm. Well, I'm not a big movie fan anyway, so I don't like most movies. But well
 Well, then there are coincidences.
 
 [02:42:55] Caller 14:  
-Mhm. And the other thing is I want to thank you because a couple weeks ago I called you up and I asked you what your opinion was on storing nuclear waste at Yucca Mountain, as unit for a science report.
+Mhm. And the other thing is I want to thank you because a couple of weeks ago I called you up and I asked you what your opinion was on storing nuclear waste at Yucca Mountain, as unit for a science report.
 
 [02:43:07] Art Bell:  
 Uh-huh.
