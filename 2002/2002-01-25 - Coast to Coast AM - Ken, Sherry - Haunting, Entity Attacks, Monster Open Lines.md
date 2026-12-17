@@ -1033,7 +1033,7 @@ Oh, I know, but if you'd been through all that, you would have probably done the
 [00:56:29] Art Bell:  
 All right, I agree. Thanks for talking to me, Sherry, and put Ken one on one last time.
 
-[00:56:35] Unknown Speaker 6:  
+[00:56:35] Sherry:  
 Okay.
 
 [00:56:36] Ken:  
@@ -1051,7 +1051,7 @@ So, at what point did you two say, "That's it"? That must have been the point.
 [00:56:53] Ken:  
 Well, this this is anyway. So I, that was later. Well, actually, the next day or later that night. That that was it, because I look out out there and there was no nothing there. And I turn around and she's back pedaling towards the windows,
 
-[00:57:10] Unknown Speaker 7:  
+[00:57:10] Unknown Speaker 6:  
 Right?
 
 [00:57:11] Ken:  
@@ -1060,7 +1060,7 @@ Trying to find some security, get her back up against something. And I, you know
 [00:57:30] Art Bell:  
 Yeah,
 
-[00:57:30] Unknown Speaker 8:  
+[00:57:30] Unknown Speaker 7:  
 Yep.
 
 [00:57:31] Ken:  
@@ -1134,7 +1134,7 @@ Right,
 [00:59:53] Ken:  
 And we went to bed that night, and the activity moved from downstairs up to our room, Sherry went to sleep at like 11:30, and I laid there till 3:30 watching this stuff. And I go, I got to go to sleep, and I'm looking. It's like almost four o'clock, and because I got to get up and go to work. So I lay in there on my side, and I close my eyes. And the next thing I know, the comforter is just sucked around me, and I'm rolled over flat on my back like I'm in a mummy bag. You know, one of them zip-up sleeping bags that you can hardly move in.
 
-[01:00:23] Unknown Speaker 9:  
+[01:00:23] Unknown Speaker 8:  
 Right.
 
 [01:00:24] Ken:  
@@ -1366,7 +1366,7 @@ Well, evidently, there's this is this has hasn't come out yet. And you mentioned
 [01:15:45] Art Bell:  
 Ah, human stem cells that would appear to be able to reproduce every single organ in your body. That's
 
-[01:15:53] Unknown Speaker 10:  
+[01:15:53] Unknown Speaker 9:  
 That's.
 
 [01:15:53] Caller 2 (Chuck):  
@@ -1438,7 +1438,7 @@ Can you can you tell me where this lab was?
 [01:19:56] Caller 2 (Chuck):  
 It's in Massachusetts.
 
-[01:19:57] Unknown Speaker 11:  
+[01:19:57] Unknown Speaker 10:  
 Massachusetts,
 
 [01:19:58] Art Bell:  
@@ -1453,7 +1453,7 @@ I knew this kind of stuff was going on in labs privately around the world. I kne
 [01:20:04] Caller 2 (Chuck):  
 And this this guy, you know, I I talked to his secretary, and he's a professor, and and really what he's involved in his-he's a real bigwig professor, and he-it doesn't sound like this is something he's doing on the side. Like you say, it's-it's not a-he's not a full-time researcher. It evidently this guy and his brother involved in
 
-[01:20:27] Unknown Speaker 12:  
+[01:20:27] Unknown Speaker 11:  
 It. So
 
 [01:20:28] Art Bell:  
@@ -1525,7 +1525,7 @@ Wrong? Well, it could. It very well could. And you know, I believe that the reas
 [01:24:10] Art Bell:  
 Up. Still, doesn't it slightly give you the heebie-jeebies?
 
-[01:24:13] Unknown Speaker 13:  
+[01:24:13] Unknown Speaker 12:  
 It
 
 [01:24:14] Caller 2 (Chuck):  
@@ -1719,7 +1719,7 @@ Planetary lightning bolts and a tremendous electrical storm. Don't you got a hun
 [01:33:55] Art Bell:  
 Yes, there I do. Yes. Ooh, ooh, smoking. I will say great, just great. Planetary lightning bolts.
 
-[01:34:04] Unknown Speaker 14:  
+[01:34:04] Caller 4 (Dan):  
 Yeah,
 
 [01:34:04] Caller 4 (Dan):  
@@ -1800,7 +1800,7 @@ I went to college there for a whole semester there. I see. In in Mesa, and we ha
 [01:37:13] Art Bell:  
 Oh yes,
 
-[01:37:13] Unknown Speaker 15:  
+[01:37:13] Caller 5 (Jason):  
 Really cool,
 
 [01:37:14] Caller 5 (Jason):  
@@ -1896,7 +1896,7 @@ John, you've got a psychic vampire. You've got a witch, and that's a pretty smal
 [01:40:52] Caller 6 (Cat):  
 San Francisco area, you've got a lot of people.
 
-[01:40:54] Unknown Speaker 16:  
+[01:40:54] Unknown Speaker 13:  
 Well,
 
 [01:40:55] Art Bell:  
@@ -2506,7 +2506,7 @@ Oh, that song has knocked me out since I've heard it again. Yes. By the way, be 
 [02:15:01] Caller 12 (Dave):  
 It's about thirty feet away. Is it?
 
-[02:15:03] Unknown Speaker 17:  
+[02:15:03] Unknown Speaker 14:  
 I
 
 [02:15:04] Art Bell:  
@@ -2518,7 +2518,7 @@ This better?
 [02:15:05] Art Bell:  
 No, don't do that.
 
-[02:15:07] Unknown Speaker 18:  
+[02:15:07] Caller 12 (Dave):  
 Okay,
 
 [02:15:07] Caller 12 (Dave):  
@@ -2793,7 +2793,7 @@ Of belief. Yeah, no, I
 [02:28:27] Art Bell:  
 Understand.
 
-[02:28:27] Unknown Speaker 19:  
+[02:28:27] Unknown Speaker 15:  
 You know,
 
 [02:28:28] Caller 13 (Shane):  
@@ -3178,7 +3178,7 @@ Well, my father's Native American, and we had polk fish every year until I was l
 [02:49:29] Art Bell:  
 Fish that
 
-[02:49:30] Unknown Speaker 20:  
+[02:49:30] Unknown Speaker 16:  
 Has
 
 [02:49:34] Caller 19:  
