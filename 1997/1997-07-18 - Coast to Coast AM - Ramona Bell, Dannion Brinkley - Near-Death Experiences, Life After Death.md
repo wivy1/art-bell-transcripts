@@ -197,10 +197,10 @@ Well, each generation reflects in its own understanding. When I listen to the mu
 Yeah, the street children. They're still doing that.
 
 [00:18:20] Dannion Brinkley:  
-Yeah, and so when you start thinking, that won't hold up. There is a part of us that I learned about having two near death experiences. You know, like where we started out. I've never dealt with the things that I deal with now because once you go through a near death experience, talking on the telephone, struck by lightning. I'm 25 years old. I don't care anything about spirituality. I'm not interested in it. I'm interested in the 7.62 millimeter gas-operated shotgun shoulder weapon, and how fast I could move with it, what ground I could cover with it, and how I could get away with it and get home and try to be as cool as I could possibly be with no one knowing it was me that done it. What
+Yeah, and so when you start thinking, that won't hold up. There is a part of us that I learned about having two near death experiences. You know, like where we started out. I've never dealt with the things that I deal with now because once you go through a near death experience, talking on the telephone, struck by lightning. I'm 25 years old. I don't care anything about spirituality. I'm not interested in it. I'm interested in the 7.62 millimeter gas-operated shotgun shoulder weapon, and how fast I could move with it, what ground I could cover with it, and how I could get away with it and get home and try to be as cool as I could possibly be with no one knowing it was me that done it.
 
 [00:18:59] Art Bell:  
-Were you doing in ' 25? What you were out of the service then?
+What were you doing in 25? What, you were out of the service then?
 
 [00:19:03] Dannion Brinkley:  
 Oh yeah.
@@ -263,7 +263,7 @@ Absolutely wonderful place to be.
 All right, Dannion, let's talk about it. You were on the phone one day, just to chat with a friend or something.
 
 [00:33:43] Dannion Brinkley:  
-I'd like to say one other thing, Art. I think that the era that began in the in ' 75 and all the things that were going on, I think that in the near future there'll be a lot of amazing revelations that'll come from those early days of where covert activities. And I think when people start really taking a good look at the NSA and the things that came out under the Reagan administration and the early forerunners of what they call Archer teams and all of that kind of stuff will help better explain what was really going on in that time.
+I'd like to say one other thing, Art. I think that the era that began in the in '75 and all the things that were going on, I think that in the near future there'll be a lot of amazing revelations that'll come from those early days of where covert activities. And I think when people start really taking a good look at the NSA and the things that came out under the Reagan administration and the early forerunners of what they call Archer teams and all of that kind of stuff will help better explain what was really going on in that time.
 
 [00:34:19] Art Bell:  
 I frankly though kind of wonder if it's really any different today than it was then.
