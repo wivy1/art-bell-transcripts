@@ -2584,28 +2584,28 @@ That sounds good.
 Okay, you got it.
 
 [02:41:14] Caller 29 (Jenny):  
-Should they call you back or give you an email
+Should they call you back or give you an email?
 
 [02:41:15] Art Bell:  
-Or my email address is artbell at mindspring dot com
+Or my email address is `artbell@mindspring.com`.
 
 [02:41:19] Caller 29 (Jenny):  
-Okay
+Okay.
 
 [02:41:20] Art Bell:  
-Or aol dot com either one all
+Or `aol.com`, either one.
 
 [02:41:22] Caller 29 (Jenny):  
-Right great
+All right, great.
 
 [02:41:22] Art Bell:  
-Okay thanks bye
+Okay, thanks. Bye.
 
 [02:41:23] Caller 29 (Jenny):  
-Bye
+Bye.
 
 [02:41:23] Art Bell:  
-Take care ooh somebody willing to actually go frame by frame all right then we're going to need a little bit of help is there anybody out there who knows offhand in the stock footage which she can get hold of of the inaugural where and about when in in all of that that occurred and I suppose for her in her investigation it would be perhaps worthwhile if you can go to or get an archive of say crossfire that did a program on that and had the man then you'd have his face which you would need for a reference, right? Invisibility. Wildcard line, you're on the air. Hello.
+Take care. Ooh, somebody willing to actually go frame by frame. All right, then we're going to need a little bit of help. Is there anybody out there who knows offhand in the stock footage, which she can get hold of, of the inaugural, where and about when in in all of that that occurred? And I suppose for her in her investigation, it would be perhaps worthwhile if you can go to or get an archive of, say, Crossfire that did a program on that and had the man, then you'd have his face, which you would need for a reference, right? Invisibility. Wildcard line, you're on the air. Hello.
 
 [02:42:07] Caller 30:  
 Hi. Hi, Art. Hi. I'm talking about invisibility.
