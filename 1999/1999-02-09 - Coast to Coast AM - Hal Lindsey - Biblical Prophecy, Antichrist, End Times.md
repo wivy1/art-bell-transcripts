@@ -541,7 +541,7 @@ And I'm not the only one, by the way. If I were the only one that sees the scena
 [00:40:26] Art Bell:  
 Everybody always wants to know about timelines, how close we're getting, and we're going to take a break here. And when we come back, Hal, I'd like to ask you, press you, and see if you can talk to us about what's coming, and then also when, or approximately when. No man shall know, but we all guess a lot. We'll be right back.
 
-[00:41:23] Ross Mitchell:  
+[00:41:23] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard Line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [00:42:06] Art Bell:  
@@ -1546,7 +1546,7 @@ You can't miss with the news that's out there, right?
 [01:38:13] Art Bell:  
 I know. I know, believe me, I know. All right, Hal, hold on, we'll be right back. We're at the bottom of the hour. Hal Lindsey is my guest. He's really right about that. You can't miss with the news that's out there right now. It's hard to listen to, but he's right. You can't miss. Stay right where you are. The old expression goes. Do you agree?
 
-[01:39:23] Ross Mitchell:  
+[01:39:23] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295 . To reach Art from outside the U.S. First dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [01:40:06] Art Bell:  
