@@ -982,7 +982,7 @@ Other people must have had pieces as well, especially from the Corona site where
 [01:47:22] Art Bell:  
 All right. So it is reasonable to assume that people could have slipped them into pockets. People could have in
 
-[01:47:29] Unknown Speaker 1:  
+[01:47:29] Stanton Friedman:  
 Their
 
 [01:47:29] Stanton Friedman:  
@@ -1491,7 +1491,7 @@ All right. All right. West of the Rockies, you're on the air with Stanton Friedm
 [02:31:05] Caller 6 (Carol):  
 Hi, Art. Hi, Stanton. Hi. Hi. This is Carol from Los Angeles. I spoke to you about 26 years ago when I saw a flying.
 
-[02:31:15] Unknown Speaker 2:  
+[02:31:15] Unknown Speaker 1:  
 Yeah.
 
 [02:31:16] Caller 6 (Carol):  
@@ -1529,7 +1529,7 @@ I remember because I had your home phone number. You had mine. We used to corres
 
 But the question I have for you, Art, also is what color when when you Stanton asked me what it looked like that I saw how big it was and so forth because it was going around but it was standing still and it was as high as a two story building. It was high up. I mean, not big that way.
 
-[02:32:34] Unknown Speaker 2:  
+[02:32:34] Unknown Speaker 1:  
 Yes. Yes.
 
 [02:32:35] Caller 6 (Carol):  
