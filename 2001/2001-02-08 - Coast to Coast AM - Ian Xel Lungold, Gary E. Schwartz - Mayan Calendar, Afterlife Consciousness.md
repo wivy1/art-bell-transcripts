@@ -512,7 +512,7 @@ Now these were all in the fifth night. We have a fifth night that we're approach
 Oh, seven. Good, thank you.
 
 [00:34:22] Ian Xel Lungold:  
-2007, and this fifth night will last for 360 days. Now, what we can expect in that is anything. If you think of creation as a semi truck with a nine-speed gearbox, and the thing is loaded, maybe overloaded, it's absolutely dead still. You begin to take off in the first gear, and you go very slowly. You wind up your acceleration until you reach the maximum speed in that gear.
+2007, and this fifth night will last for 360 days. Now, what we can expect in that is anything. If you think of creation as a semi truck with a nine-speed gearbox, and the thing is loaded, maybe overloaded. It's absolutely dead still. You begin to take off in the first gear, and you go very slowly. You wind up your acceleration until you reach the maximum speed in that gear.
 
 [00:34:57] Art Bell:  
 Right.
@@ -524,7 +524,7 @@ That would be the fifth day. That is the highlight of this cycle. Then what do y
 Sure.
 
 [00:35:06] Ian Xel Lungold:  
-And what happens then is the momentum, the mass of that whole weight is rolling free. Anything can happen,
+And what happens then is the momentum, the mass of that whole weight is rolling free. Anything can happen.
 
 [00:35:17] Art Bell:  
 And it would be at this point just conjecture on your part to say what that anything would be.
@@ -557,7 +557,7 @@ Can we change it?
 We certainly can.
 
 [00:36:23] Art Bell:  
-I mean, actually change it completely. Take night and turn it into day.
+I mean, actually change it completely, take night and turn it into day?
 
 [00:36:28] Ian Xel Lungold:  
 Well, remember that a night is a period of application.
@@ -581,7 +581,7 @@ All right. Well, just take a little piece of what's going on right now. I discus
 Yes.
 
 [00:37:42] Art Bell:  
-Things are really rapidly, exponentially going downhill in so many ways with the environment at the moment. I could talk about a dozen different areas of melting ice and mammals that are beginning to eat each other and things that are changing and the ozone holes and the greenhouse effect and the warming climate and the I could go on and on. Where is this headed? When we get to the fifth day, does it get better, or does it exponentially keep getting worse, or what?
+Things are really rapidly, exponentially going downhill in so many ways with the environment at the moment. I could talk about a dozen different areas of melting ice and mammals that are beginning to eat each other and things that are changing and the ozone holes and the greenhouse effect and the warming climate and the... I could go on and on and on and on. Where is this headed? When we get to the fifth day, does it get better, or does it exponentially keep getting worse, or what?
 
 [00:38:19] Ian Xel Lungold:  
 It really depends on where your attention is. But in general, what we're looking at is more and more is happening in every given moment. That means that more and more is possible in any given moment. What has always been the case is where you put your attention and intention is what you end up with.
@@ -596,7 +596,7 @@ It's always your decisions that put you in the place you are.
 Right. Gotcha. So it depends on us.
 
 [00:38:48] Ian Xel Lungold:  
-But depends totally on us and on our understanding of our situation.
+It depends totally on us and on our understanding of our situation.
 
 [00:38:53] Art Bell:  
 So you have really underlined the quickening in so many ways. It's just everything's getting faster. It could go either way. It could become better. It could become much worse. But whichever way it goes, it's going to get there faster.
