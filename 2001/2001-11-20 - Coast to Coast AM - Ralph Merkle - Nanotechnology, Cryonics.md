@@ -1159,7 +1159,7 @@ Well, with a powerful technology, you have a lot of possibilities. You have to b
 Yeah, I'm just looking at the present state of the world and saying not a whole lot is probably going to change. There will be bad people in the world as it goes forth, and if they have the ability to eliminate or to conduct genocide with that kind of technology, they do. Doctor, hold on, we're at the top of the hour. My guest is Dr. Merkle, and Dr. Ralph Merkle, and we're talking about very little things, very, very, very little things.
 
 [01:21:00] Ross Mitchell:  
-Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:21:35] Art Bell:  
 My guest is Dr. Ralph Merkle. We're talking about nanotechnology, little bitty things that'll change our world and turn it totally upside down. That will happen. We'll get right back to him. Once again, Dr. Ralph Merkle. Doctor, welcome back.
