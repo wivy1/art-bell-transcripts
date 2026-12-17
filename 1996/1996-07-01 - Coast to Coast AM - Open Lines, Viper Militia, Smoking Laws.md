@@ -534,7 +534,7 @@ Morning,
 Art. Hi. Where are you?
 
 [00:52:41] Caller 9:  
-I'm in Fort Wayne, Indiana. Good. I would like to talk a little bit about Art's parts.
+I'm in Fort Wayne, Indiana. Good. I would like to talk a little bit about Art's Parts.
 
 [00:52:48] Art Bell:  
 All right. Good.
