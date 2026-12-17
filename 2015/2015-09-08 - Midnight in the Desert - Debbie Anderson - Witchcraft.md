@@ -298,7 +298,7 @@ And that is that over the period of time we've been on now, what is it, seven we
 [00:22:37] Debbie Anderson:  
 I'm here.
 
-[00:22:38] Unknown Speaker 2:  
+[00:22:38] Debbie Anderson:  
 Yes.
 
 [00:22:38] Art Bell:  
@@ -610,7 +610,7 @@ A sweet bunch. Gosh, not not with some of the witches I know. We are we are a go
 [00:44:06] Art Bell:  
 Who love your mother.
 
-[00:44:07] Unknown Speaker 3:  
+[00:44:07] Unknown Speaker 2:  
 Right?
 
 [00:44:08] Debbie Anderson:  
@@ -1222,7 +1222,7 @@ Problem if you knew the person had had taken a life.
 [01:25:45] Art Bell:  
 This is always a terrible question for an attorney. Let me ask you, Debbie. Would you say that you have more ethics as a witch than you do as an attorney?
 
-[01:25:58] Unknown Speaker 4:  
+[01:25:58] Unknown Speaker 3:  
 Wow.
 
 [01:25:59] Debbie Anderson:  
