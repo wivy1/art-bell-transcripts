@@ -5,7 +5,7 @@
 **Topic:** Biotechnology  
 
 [00:00:26] Art Bell:  
-From the high desert in the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be in the world's prolific time zones, covering them all. This program, which is called Coast to Coast AM Weekend Version, taking off right now. I'm Art Bell. Glad to be here. Actually, an honor to be here with you. Going to be actually a lot of open lines throughout the weekend, beginning with this hour, and then tomorrow night, possibly for as many as three hours. We'll see. We do have a man tomorrow night who has discovered, I think, some legitimate Martian artifacts that bear real examination. And I don't want to give away the farm on that one, but we'll get to that tomorrow night. Tonight, in the first hour, open lines followed by Michael Fumento, who's going to be talking to us about, I guess, the technological revolution going on in biotechnology and how it's changing our world. Now I have no idea whether it was real or not, but earlier tonight somebody sent me a picture of a what amounted to a sniper rifle that was designed to fire chips that would be implanted into a human being. Now they would, upon being hit with this at a great distance, one presumes, they would then begin to irradiate and they would be tracked by GPS. This is something you would imagine perhaps our government might have. You know, it actually showed a picture of the rifle and a description. Maybe it's hogwash and maybe not. These days, you have to be careful about washing anything away as hogwash, because the next thing, you know, you turn around, and as a matter of fact, that's happened to me over the years on this program more times than I can count. Something that initially sounds like utter hogwash, and then kaboom, the next thing you know, it's all across the front pages. So you have to be very careful. Looking at what's going on in the world, as usual, nothing good. It looks like Israel has assassinated yet another Hamas leader in a missile strike, which hit his car Saturday, part of a declared campaign to wipe out the Islamic militant group's leadership ahead of a planned Israeli withdrawal from the Gaza Strip. U.S. basically, you know, talking to the rest of the world, said, "Talk to the hand." Israel has a right to defend itself from terrorism, as every nation does. Baghdad, the news there, not very good. The U.S. military closed down two major highways going into the capital city, Baghdad, Saturday, in the latest disruption caused by intensified attacks by anti-U.S. insurgents. U.S. and Iraqi negotiators reported progress in talks aimed at easing the fighting in Fallujah, while the besieged city saw its actual quietest day yet. Elsewhere, U.S. Marines fought pitched battles against about 150 gunmen near the Syrian border, five Marines and scores of insurgents were killed in the 14-hour battle. So, things are not getting better in Iraq now. You know, I've got something I want to say about Iraq, and to a lot of people, it seems as though I have changed positions or done a flip flop. Or, you know, if you listen casually, you might, in fact, come to that conclusion. But, in fact, I thought the incursion into Iraq prior to its occurrence was a very poor idea. I still don't think it was a good idea. However, and I spoke out quite, quite plainly and loudly, I think, about it prior to its occurrence. However, we're there. That's an indisputable fact. We are now there. So there's no point in screeching against it, but rather trying to figure out how to win it, and win it we must. It's a kind of a double-edged sword. On the one hand, you know they're just pouring in across every border they can come across to get to us, try and kill Americans. But the other edge of the sword is we're keeping them all in one place. Now, how we ultimately end this, leaving Iraq in some semblance of governable state, a governable state, I don't know. And then, of course, our exit-probably not for years and years. It would appear. Vice President Dick Cheney portrayed President Bush and himself as champions of the Second Amendment, and the Democratic candidate John Kerry as a potential threat to any gun owner, saying Kerry's approach to the Second Amendment has been to regulate, regulate, and then regulate some more. Adult movie actors-this one's kind of strange. Adult movie actors said they would keep working in the multi-billion-dollar porn industry despite an HIV scare, as more producers joined a voluntary moratorium that shut down many sets. About a dozen porn production companies halted shooting until at least June 8th after two performers tested positive for the virus that causes AIDS. Hustler Video and VCA Pictures said Friday they are going to halt work, and they will do so indefinitely. In a moment, we'll look at some of the other news. The following is from- oh, before I get into that, a number of people said, "Nah, you know that rifle has been reported to be a hoax." Well, maybe, but the if it's hoax now, it won't be for long. They already have the chips that enable tracking of a human being or whatever by satellite and GPS. So if it's a hoax today and science fiction today, if that is true, then I'll bet you by tomorrow or the next day, the real thing will be there. Anyway, this from the Goddard Space Flight Center in Greenbelt, Maryland. Headline is: This was just released. Satellites record weakening North Atlantic current. A North Atlantic Ocean circulation system weakened considerably in the late '90s compared to, say, the '70s and the '80s, according to a NASA study. The lead author and researcher at NASA's Goddard Space Flight Center, Greenbelt, Maryland, and the co-author, an oceanographer at the University of Washington, Seattle, began. I believe that slowing of this ocean current is an indication of dramatic changes in the North Atlantic Ocean climate. The study's results about the system that moves water in a counterclockwise pattern from Ireland to Labrador were published on the internet by the journal Science on the Science Express website, and then it gives the URL. The current known as the subpolar gyre, I believe it is, has weakened in the past in connection with certain phases of a large-scale atmospheric pressure system known as the North Atlantic Oscillation, or NAO. But the NAO has switched phases now, twice in the 1990s. While the subpolar gyre current has continued to weaken, whether the trend is part of a natural cycle or the result of other factors related to perhaps global warming simply isn't known. It is, quote, "It's a signal of large climate variability in the high latitudes. If the trend should continue, it would indicate reorganization of the ocean climate system, perhaps with changes in the whole climate system. But we need another good five to ten years to say something like that is happening now." The subpolar zone of the Earth is a key site for studying the climate. It's like Grand Central Station. There, as many of the major ocean water masses pass through the Arctic from the warmer latitudes, they are modified in this basin. Computer models have shown the slowing and the speeding of the subpolar gyre can influence the entire ocean circulation system. And this from Reuters. I always try and quote where I get these things. This is Reuters, and from Anchorage. Anyone who doubts the gravity of global warming should perhaps ask Alaska's Eskimos, Indians, and elders about the dramatic changes to their land and the animals on which they depend. Native leaders say that salmon are now, listen to this, increasingly susceptible to warm water parasites, and suffer from lesions and strange behavior. Salmon and moose meat have developed odd tastes, and the marrow in moose bones is weirdly runny. They say the Arctic pack ice is disappearing, making food scarce for sea animals and causing difficulties for the natives who hunt them. It is feared that polar bears, to name one species, may virtually disappear from the northern hemisphere by mid-century. As trees and bushes march north over what was once tundra, so do beavers and they're damming new rivers and lakes to the detriment of water quality and possibly salmon eggs. Still, to the frustration of Alaskan natives, many politicians down here in what they call the Lower 48 in Alaska deny, absolutely deny, that global warming is occurring, or that a warmer climate could cause problems. Patricia Cochran said, "They obviously don't live in the Arctic." Executive director of the National Native Science Commission, the Anchorage-based commission funded by the National Science Foundation, has been gathering information for years on Alaska's thawing. The climate changes are disrupting traditional food gathering and cultures. According to one leader from the islands there in the Bering Sea, indigenous residents of the far north are finding it increasingly difficult to explain the natural world to younger generations. As species go down, the level of connection between older and younger go down along with it. Climate and weather changes even affect human safety, said Orville Huntington, vice chairman of the Alaska Native Science Commission. It looks like winter out there, but if you've really been around for a long time like me, it's not winter, he said. Indians from the interior Alaska village of Huslia. "If you travel that ice, it's not same ice we traveled 40 years ago." River ice, long used for travel in interior Alaska's, you might imagine, is thinner now and less dependable than it used to be. Global warming is believed to result from pollutants emitted into the atmosphere, which trap the Earth's radiant heat and create a greenhouse effect. Now, many people, of course, for various political reasons, deny that any sort of global warming whatsoever is going on. I believe these people are simply well, they just simply have their head in the sand. It obviously is going on. It's dramatic. The ice at the north and the south part of the world are disappearing before our very eyes, and it you know it doesn't matter to me. I'm tired, bone weary of the argument which vacillates back and forth between it is man's hand that is doing it, and it's a natural climactic thing. It's I don't care which it is natural, or aided by man's hand, or having nothing to do with man's hand. It doesn't matter. What does matter is that we begin to recognize that it is occurring. It will change radically. Agricultural. What's right word for this? In other words, where we ought to plant things to have them grow, so that the ground will feed us. I mean, the areas where the things that we're used to growing-they're just not going to grow anymore in these areas. They're probably going to end up moving north. Who knows? But the trend now is obvious and clear enough. And of course, the threat to Europe-we know all about that. As a matter of fact, there was an article in the new New Scientist, I believe it was, blasting the upcoming hundred-million-dollar-plus movie The Day After Tomorrow that depicts the freezing of Manhattan and so forth, blasting away at it. And who knows? It may be science fiction. I don't think it's being forwarded as science fact or something that's absolutely going to happen, but my taste in science fiction certainly does run to that kind of movie, and by that I mean not something that is necessarily absolutely going to happen, but something that, based on current science, or what a lot of very good people in science believe, you know, from Woods Hole and all the rest, that a sudden climate change is now not only possible, but perhaps even slipping into the probable category, and we certainly we understand very clearly that it's happened many times before in Earth's history. The cores they bring up and examine are very clear with regard to all of that, so we should be preparing. That's my take on all of this. Let's go to the line, shall we, and see who's there early tonight. First-time caller line, you're on the air. Good evening.
+From the High Desert in the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be in the world's prolific time zones, covering them all. This program, which is called Coast to Coast AM Weekend Version, taking off right now. I'm Art Bell. Glad to be here. Actually, an honor to be here with you. Going to be actually a lot of open lines throughout the weekend, beginning with this hour, and then tomorrow night, possibly for as many as three hours. We'll see. We do have a man tomorrow night who has discovered, I think, some legitimate Martian artifacts that bear real examination. And I don't want to give away the farm on that one, but we'll get to that tomorrow night. Tonight, in the first hour, open lines followed by Michael Fumento, who's going to be talking to us about, I guess, the technological revolution going on in biotechnology and how it's changing our world. Now I have no idea whether it was real or not, but earlier tonight somebody sent me a picture of a what amounted to a sniper rifle that was designed to fire chips that would be implanted into a human being. Now they would, upon being hit with this at a great distance, one presumes, they would then begin to irradiate and they would be tracked by GPS. This is something you would imagine perhaps our government might have. You know, it actually showed a picture of the rifle and a description. Maybe it's hogwash and maybe not. These days, you have to be careful about washing anything away as hogwash, because the next thing, you know, you turn around, and as a matter of fact, that's happened to me over the years on this program more times than I can count. Something that initially sounds like utter hogwash, and then kaboom, the next thing you know, it's all across the front pages. So you have to be very careful. Looking at what's going on in the world, as usual, nothing good. It looks like Israel has assassinated yet another Hamas leader in a missile strike, which hit his car Saturday, part of a declared campaign to wipe out the Islamic militant group's leadership ahead of a planned Israeli withdrawal from the Gaza Strip. U.S. basically, you know, talking to the rest of the world, said, "Talk to the hand." Israel has a right to defend itself from terrorism, as every nation does. Baghdad, the news there, not very good. The U.S. military closed down two major highways going into the capital city, Baghdad, Saturday, in the latest disruption caused by intensified attacks by anti-U.S. insurgents. U.S. and Iraqi negotiators reported progress in talks aimed at easing the fighting in Fallujah, while the besieged city saw its actual quietest day yet. Elsewhere, U.S. Marines fought pitched battles against about 150 gunmen near the Syrian border, five Marines and scores of insurgents were killed in the 14-hour battle. So, things are not getting better in Iraq now. You know, I've got something I want to say about Iraq, and to a lot of people, it seems as though I have changed positions or done a flip flop. Or, you know, if you listen casually, you might, in fact, come to that conclusion. But, in fact, I thought the incursion into Iraq prior to its occurrence was a very poor idea. I still don't think it was a good idea. However, and I spoke out quite, quite plainly and loudly, I think, about it prior to its occurrence. However, we're there. That's an indisputable fact. We are now there. So there's no point in screeching against it, but rather trying to figure out how to win it, and win it we must. It's a kind of a double-edged sword. On the one hand, you know they're just pouring in across every border they can come across to get to us, try and kill Americans. But the other edge of the sword is we're keeping them all in one place. Now, how we ultimately end this, leaving Iraq in some semblance of governable state, a governable state, I don't know. And then, of course, our exit-probably not for years and years. It would appear. Vice President Dick Cheney portrayed President Bush and himself as champions of the Second Amendment, and the Democratic candidate John Kerry as a potential threat to any gun owner, saying Kerry's approach to the Second Amendment has been to regulate, regulate, and then regulate some more. Adult movie actors-this one's kind of strange. Adult movie actors said they would keep working in the multi-billion-dollar porn industry despite an HIV scare, as more producers joined a voluntary moratorium that shut down many sets. About a dozen porn production companies halted shooting until at least June 8th after two performers tested positive for the virus that causes AIDS. Hustler Video and VCA Pictures said Friday they are going to halt work, and they will do so indefinitely. In a moment, we'll look at some of the other news. The following is from- oh, before I get into that, a number of people said, "Nah, you know that rifle has been reported to be a hoax." Well, maybe, but the if it's hoax now, it won't be for long. They already have the chips that enable tracking of a human being or whatever by satellite and GPS. So if it's a hoax today and science fiction today, if that is true, then I'll bet you by tomorrow or the next day, the real thing will be there. Anyway, this from the Goddard Space Flight Center in Greenbelt, Maryland. Headline is: This was just released. Satellites record weakening North Atlantic current. A North Atlantic Ocean circulation system weakened considerably in the late '90s compared to, say, the '70s and the '80s, according to a NASA study. The lead author and researcher at NASA's Goddard Space Flight Center, Greenbelt, Maryland, and the co-author, an oceanographer at the University of Washington, Seattle, began. I believe that slowing of this ocean current is an indication of dramatic changes in the North Atlantic Ocean climate. The study's results about the system that moves water in a counterclockwise pattern from Ireland to Labrador were published on the internet by the journal Science on the Science Express website, and then it gives the URL. The current known as the subpolar gyre, I believe it is, has weakened in the past in connection with certain phases of a large-scale atmospheric pressure system known as the North Atlantic Oscillation, or NAO. But the NAO has switched phases now, twice in the 1990s. While the subpolar gyre current has continued to weaken, whether the trend is part of a natural cycle or the result of other factors related to perhaps global warming simply isn't known. It is, quote, "It's a signal of large climate variability in the high latitudes. If the trend should continue, it would indicate reorganization of the ocean climate system, perhaps with changes in the whole climate system. But we need another good five to ten years to say something like that is happening now." The subpolar zone of the Earth is a key site for studying the climate. It's like Grand Central Station. There, as many of the major ocean water masses pass through the Arctic from the warmer latitudes, they are modified in this basin. Computer models have shown the slowing and the speeding of the subpolar gyre can influence the entire ocean circulation system. And this from Reuters. I always try and quote where I get these things. This is Reuters, and from Anchorage. Anyone who doubts the gravity of global warming should perhaps ask Alaska's Eskimos, Indians, and elders about the dramatic changes to their land and the animals on which they depend. Native leaders say that salmon are now, listen to this, increasingly susceptible to warm water parasites, and suffer from lesions and strange behavior. Salmon and moose meat have developed odd tastes, and the marrow in moose bones is weirdly runny. They say the Arctic pack ice is disappearing, making food scarce for sea animals and causing difficulties for the natives who hunt them. It is feared that polar bears, to name one species, may virtually disappear from the northern hemisphere by mid-century. As trees and bushes march north over what was once tundra, so do beavers and they're damming new rivers and lakes to the detriment of water quality and possibly salmon eggs. Still, to the frustration of Alaskan natives, many politicians down here in what they call the Lower 48 in Alaska deny, absolutely deny, that global warming is occurring, or that a warmer climate could cause problems. Patricia Cochran said, "They obviously don't live in the Arctic." Executive director of the National Native Science Commission, the Anchorage-based commission funded by the National Science Foundation, has been gathering information for years on Alaska's thawing. The climate changes are disrupting traditional food gathering and cultures. According to one leader from the islands there in the Bering Sea, indigenous residents of the far north are finding it increasingly difficult to explain the natural world to younger generations. As species go down, the level of connection between older and younger go down along with it. Climate and weather changes even affect human safety, said Orville Huntington, vice chairman of the Alaska Native Science Commission. It looks like winter out there, but if you've really been around for a long time like me, it's not winter, he said. Indians from the interior Alaska village of Huslia. "If you travel that ice, it's not same ice we traveled 40 years ago." River ice, long used for travel in interior Alaska's, you might imagine, is thinner now and less dependable than it used to be. Global warming is believed to result from pollutants emitted into the atmosphere, which trap the Earth's radiant heat and create a greenhouse effect. Now, many people, of course, for various political reasons, deny that any sort of global warming whatsoever is going on. I believe these people are simply well, they just simply have their head in the sand. It obviously is going on. It's dramatic. The ice at the north and the south part of the world are disappearing before our very eyes, and it you know it doesn't matter to me. I'm tired, bone weary of the argument which vacillates back and forth between it is man's hand that is doing it, and it's a natural climactic thing. It's I don't care which it is natural, or aided by man's hand, or having nothing to do with man's hand. It doesn't matter. What does matter is that we begin to recognize that it is occurring. It will change radically. Agricultural. What's right word for this? In other words, where we ought to plant things to have them grow, so that the ground will feed us. I mean, the areas where the things that we're used to growing-they're just not going to grow anymore in these areas. They're probably going to end up moving north. Who knows? But the trend now is obvious and clear enough. And of course, the threat to Europe-we know all about that. As a matter of fact, there was an article in the new New Scientist, I believe it was, blasting the upcoming hundred-million-dollar-plus movie The Day After Tomorrow that depicts the freezing of Manhattan and so forth, blasting away at it. And who knows? It may be science fiction. I don't think it's being forwarded as science fact or something that's absolutely going to happen, but my taste in science fiction certainly does run to that kind of movie, and by that I mean not something that is necessarily absolutely going to happen, but something that, based on current science, or what a lot of very good people in science believe, you know, from Woods Hole and all the rest, that a sudden climate change is now not only possible, but perhaps even slipping into the probable category, and we certainly we understand very clearly that it's happened many times before in Earth's history. The cores they bring up and examine are very clear with regard to all of that, so we should be preparing. That's my take on all of this. Let's go to the line, shall we, and see who's there early tonight. First-time caller line, you're on the air. Good evening.
 
 [00:15:18] Caller 1:  
 Mr. Bell, how you doing, sir?
@@ -107,7 +107,7 @@ Welcome, Steve.
 Thanks.
 
 [00:18:56] Art Bell:  
-Proceed. You're on the air. See, I don't have a screener. You're just you go right on the air here.
+Proceed. You're on the air. See, I don't have a screener. You're just- you go right on the air here.
 
 [00:19:00] Caller 2 (Steve):  
 Okay.
@@ -125,7 +125,7 @@ Yes. When I say you're on the air, that has actual meaning. Yes.
 Okay. I thought it was a screener.
 
 [00:19:12] Art Bell:  
-No, I just I don't have a screener.
+No, I just- I don't have a screener.
 
 [00:19:14] Caller 2 (Steve):  
 Yeah. Okay. Anyway, hopefully George is listening because I've been trying to get a hold of George for a long time to continue this. I want to talk to you about near death experiences.
@@ -143,10 +143,10 @@ You intentionally have near death experiences. Intentionally. And in what manner
 I don't think I should say that over the air.
 
 [00:19:38] Art Bell:  
-Maybe not. But you actually, there was a movie about people like you, of course. Oh,
+Maybe not. But you actually- there was a movie about people like you, of course.
 
 [00:19:44] Caller 2 (Steve):  
-Really?
+Oh, really?
 
 [00:19:44] Art Bell:  
 What that? Oh, you don't remember? What was that? In the Flatliners. Oh, I believe it. I believe it. Flatliners. Yeah.
@@ -176,10 +176,10 @@ The official website of Coast to Coast AM is `www.coasttocoastam.com`. Log on no
 No, no, no. Would you do it if you could? Go to the edge of death. Just to see what it's like. I don't think so.
 
 [00:23:03] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:44] Art Bell:  
-Once again, by the way, that is our precious little Yeti on the webcam, and he was perched on the front porch of our home when I took that picture. Orange cats are so much easier to take photographs of. You ever notice that we have four cats? Black cats are very hard to take good pictures of. Very hard. We'll get back to open lines right after this. By the way, I can't resist. This is Sean Hogan from Canada, and I've got a special surprise for you tonight. You can download a streaming version of this up on the website Coast to Coast AM. It's all about this program. It's excellent stuff. The more I hear this, the more I like it. "Conspiracy Radio." That's the name of it. And thanks to Lex and company, we've got a copy that you can stream on the website right now. So there it is. Anyway, I'm going to keep using that as bumper music without question. I mean, it's hot stuff. And Sean Hogan, a professional Canadian recording artist. That, by the way, is not the absolute final version that I'm playing for you right now. Sean was kind enough to send it to me to premiere for all of you, and I liked it so much that I did. And now, lo and behold, he's actually made a streaming copy of it available on the website. So, if you want it, this weekend would be the time to get it. First time caller line, you're on the air. Hi.
+Once again, by the way, that is our precious little Yeti on the webcam, and he was perched on the front porch of our home when I took that picture. Orange cats are so much easier to take photographs of. You ever notice that we have four cats? Black cats are very hard to take good pictures of. Very hard. We'll get back to open lines right after this. By the way, I can't resist. This is Sean Hogan from Canada, and I've got a special surprise for you tonight. You can download a streaming version of this up on the website Coast to Coast AM. It's all about this program. It's excellent stuff. The more I hear this, the more I like it. "Conspiracy Radio." That's the name of it. And thanks to Lex and company, we've got a copy that you can stream on the website right now. So there it is. Anyway, I'm going to keep using that as bumper music without question. I mean, it's hot stuff. And Sean Hogan, a professional Canadian recording artist. That, by the way, is not the absolute final version that I'm playing for you right now. Sean was kind enough to send it to me to premiere for all of you, and I liked it so much that I did. And now, lo and behold, he's actually made a streaming copy of it available on the website. So, if you want it, this weekend would be the time to get it. First-time caller line, you're on the air. Hi.
 
 [00:26:14] Caller 3 (Jeremiah):  
 Hi. This is Jeremiah.
@@ -188,10 +188,10 @@ Hi. This is Jeremiah.
 Hello, Jeremiah. You're going to have to kind of yell at me. You're not too loud.
 
 [00:26:19] Caller 3 (Jeremiah):  
-Oh, okay. Sorry. I'm
+Oh, okay. Sorry. I'm using my earpiece. I'm on my phone.
 
 [00:26:21] Art Bell:  
-You're get off your earpiece and onto the real thing here. Okay. Okay.
+Okay, well, get off your earpiece and onto the real thing here. Okay. Okay.
 
 [00:26:28] Caller 3 (Jeremiah):  
 Here we go.
@@ -209,16 +209,16 @@ Well.
 How can they not know?
 
 [00:26:55] Art Bell:  
-Well, because they don't want to know. If global warming is a reality, and it doesn't matter whether it's by our hand or not, If we're even so much as assisting it, then to do something about it would require some economic sacrifice that would be really, really unpopular. And that's hard for a politician because they're elected people, and when they do unpopular things, then they get you know they lose their job. That's the way it works. Yeah,
+Well, because they don't want to know. If global warming is a reality, and it doesn't matter whether it's by our hand or not, If we're even so much as assisting it, then to do something about it would require some economic sacrifice that would be really, really unpopular. And that's hard for a politician because they're elected people, and when they do unpopular things, then they get- you know, they lose their job. That's the way it works. Yeah.
 
 [00:27:29] Caller 3 (Jeremiah):  
-But I mean, like, it's hard to understand. We elect these people, and then we expect these people to change us and you know change our ways and stuff like that. But in way, they're only making us worse.
+But I mean, like, it's hard to understand. We elect these people, and then we expect these people to change us and, you know, change our ways and stuff like that. But in a way, they're only making us worse.
 
 [00:27:44] Art Bell:  
-Yes, I mean you've hit it on the head. That's exactly what the problem is. They really don't want to know, and they don't want to tackle the problem, and they don't want it to be true because it would mean it might mean their jobs.
+Yes, I mean, you've hit it on the head. That's exactly what the problem is. They really don't want to know, and they don't want to tackle the problem, and they don't want it to be true because it would mean- it might mean their jobs.
 
 [00:27:58] Caller 3 (Jeremiah):  
-Yeah, so that means that like if that's the case, they're only representing us, and they're making us look bad.
+Yeah, so that means that, like, if that's the case, they're only representing us, and they're making us look bad.
 
 [00:28:08] Art Bell:  
 Well, rarely do they need our aid for that, but we've got to remember politicians are nothing but a slice of what you know society is out there in general, right? They're like the rest of us. I know nobody wants to really hear that, but they are. They are nothing but some particularly ambitious people who have been plucked from the flock to lead us, and they want to keep their jobs and if they were to begin doing things that were economically seen to be lowering perhaps the quality of your life. Let's say you couldn't drive your car the way you used to. Say you were forced into carpooling. Say you were forced to getting rid of SUVs, or you know who knows what it could be. I'm not really bearing in on any one thing, but suppose your lifestyle were radically changed by a decision some politician made. Odds are you would not like that, and therefore not like the politician, and end of job. Wildcard line, you're on the air. Hello.
@@ -236,7 +236,13 @@ An honor to speak with you once again, oh, great Art Bell.
 Thank you. Welcome.
 
 [00:29:24] Caller 4 (Matt):  
-Yes, this is Matt the security guard from Tampa. Yes, sir. And I've written a book, and I'm in the process of doing some revisions to the manuscript. And you are going to be a prominent character.
+Yes, this is Matt the security guard from Tampa.
+
+[00:29:26] Art Bell:  
+Yes, sir.
+
+[00:29:27] Caller 4 (Matt):  
+And I've written a book, and I'm in the process of doing some revisions to the manuscript. And you are going to be a prominent character.
 
 [00:29:36] Art Bell:  
 Really?
@@ -263,7 +269,7 @@ Uh-huh.
 And I would just like to thank you for inspiring me.
 
 [00:30:09] Art Bell:  
-Oh, you're very welcome. What is the title? The working title of your book,
+Oh, you're very welcome. What is the title? The working title of your book?
 
 [00:30:14] Caller 4 (Matt):  
 Sina, which is a mythical kingdom.
@@ -272,10 +278,10 @@ Sina, which is a mythical kingdom.
 Well, you've got to do something that'll make people grab it off that shelf. So think about that.
 
 [00:30:23] Caller 4 (Matt):  
-Okay, I appreciate that. And one more thing: remember, the science fiction of fifty years ago is the science fact of today.
+Okay, I appreciate that. And one more thing: remember, the science fiction of 50 years ago is the science fact of today.
 
 [00:30:31] Art Bell:  
-Oh well, that's certainly true, isn't it? And that's what I was saying a little while ago, actually at the beginning of the program. That so many times, I have guffawed at something or another that somebody brings up that just seems absolutely, you know, way over the top. And then I don't know, a few months, a couple of years later, it's front page headline, so I've learned to be very careful. East of the Rockies, you're on the air.
+Oh, well, that's certainly true, isn't it? And that's what I was saying a little while ago, actually at the beginning of the program. That so many times, I have guffawed at something or another that somebody brings up that just seems absolutely, you know, way over the top. And then I don't know, a few months, a couple of years later, it's front-page headlines, so I've learned to be very careful. East of the Rockies, you're on the air.
 
 [00:30:55] Caller 5 (Andy):  
 Hello, Mr. Bell. What a pleasure to speak with you.
@@ -290,7 +296,7 @@ Thank you. Am I on?
 Yes.
 
 [00:31:03] Caller 5 (Andy):  
-Oh, I'm sorry. I'm sorry. Anyway, I'm in Tulsa, Oklahoma, on KFAQ 1170. It's a clear channel station, just taking over the airwaves all the way to the West Coast. So pleasure to be on. If I may take just a moment to preface what I'm about to say, I have not had a near death experience. However, I have a very almost an abstract idea I wanted to throw out to you, and it's this. And here's the preface to the story. I actually had a hip replacement several years ago, and during the healing time, I was-I had the misfortune of it popped out of the socket, and so I dislocated the hip. Very, very painful. Went to the emergency room. There is a drug that the anesthesiologists gave to me intravenously, and it's an amnesia drug. And the reason being is, of course, they had me on some painkillers, but as they relocated or actually fixed the problem with the hip, I don't remember them doing so. And they say, "Well, because you don't remember, it's like it never happened." Okay, so that's the preface. Now, as I apply this to life itself, you know, I don't disrespect anybody for their views if they're Christian or other religions or atheist. But as far as I'm concerned, if when we die, there is nothing, we go no place or whatever, and it's just black and we're not aware of it, then would we ever have any memory of this life on Earth? And if there's no memory because we don't exist after we die, then perhaps it never happened. Now, I know that sounds very abstract, but
+Oh, I'm sorry. I'm sorry. Anyway, I'm in Tulsa, Oklahoma, on KFAQ 1170. It's a clear channel station, just taking over the airwaves all the way to the West Coast. So pleasure to be on. If I may take just a moment to preface what I'm about to say, I have not had a near death experience. However, I have a very almost an abstract idea I wanted to throw out to you, and it's this. And here's the preface to the story. I actually had a hip replacement several years ago, and during the healing time, I was-I had the misfortune of it popped out of the socket, and so I dislocated the hip. Very, very painful. Went to the emergency room. There is a drug that the anesthesiologists gave to me intravenously, and it's an amnesia drug. And the reason being is, of course, they had me on some painkillers, but as they relocated or actually fixed the problem with the hip, I don't remember them doing so. And they say, "Well, because you don't remember, it's like it never happened." Okay, so that's the preface. Now, as I apply this to life itself, you know, I don't disrespect anybody for their views if they're Christian or other religions or atheist. But as far as I'm concerned, if when we die, there is nothing, we go no place or whatever, and it's just black and we're not aware of it, then would we ever have any memory of this life on Earth? And if there's no memory because we don't exist after we die, then perhaps it never happened. Now, I know that sounds very abstract, but-
 
 [00:33:04] Art Bell:  
 It is abstract. But I do understand what you're saying, and it's the great thing to ponder, isn't it? I vacillate in my own beliefs, and you've got to imagine one possibility. Despite all we've done here on the airwaves and all the people we've interviewed with regard to near-death experiences, there's one thing you've got to remember, and that's that that's all we've done. We've interviewed people who have been near death or have experienced what the doctors determined to be clinical death. I've interviewed a lot of people like that, but I haven't yet short of EVPs, interviewed anybody after death, and so one possibility hanging out there that nobody wants to consider, but really you have to, is that there is nothing, that as prior to our birth, so it is following our death, that there is absolutely nothing, no awareness, no existence, no continuing soul, and all the rest of it. I don't consider that as a high probability, but I do consider it as a probability, with no proof otherwise. West of the Rockies, you're on the air. Hello.
@@ -332,7 +338,7 @@ I ever since I was a child, I've talked in gibberish, as most people would say. 
 Well, we all did that, didn't we? We were very young, goo, goo, goo, goo, gog, gog.
 
 [00:36:24] Caller 6 (Travis):  
-Well, it's that's baby talk, true.
+Well, it's- that's baby talk, true.
 
 [00:36:27] Art Bell:  
 Yeah.
@@ -356,7 +362,7 @@ Well, yes, because that's what it sounds like.
 But can you give me a sample of it?
 
 [00:36:51] Art Bell:  
-Sounds like gibberish to me, but on the other hand, it sounds like somewhat coherent gibberish. That phrase doesn't even work, but I-I mean, it does sound like something.
+Sounds like gibberish to me, but on the other hand, it sounds like somewhat coherent gibberish. That phrase doesn't even work, but I- I mean, it does sound like something.
 
 [00:37:08] Caller 6 (Travis):  
 And the reason I was asking is because I, with this, I've gone into in like out of body experiences, and I've seen myself move and talk in this language and do things throughout my normal day.
@@ -395,7 +401,7 @@ Like I said, this has happened to me ever since I was a child.
 Yeah. Have you been to a professional?
 
 [00:37:57] Caller 6 (Travis):  
-Psychologist, psychiatrist.
+Psychologist, psychiatrist?
 
 [00:37:58] Art Bell:  
 Sure.
@@ -407,7 +413,7 @@ Yes, I've actually seen both.
 And what do they say, pray tell? I'm sure they scribble notes like crazy when you're doing that.
 
 [00:38:07] Caller 6 (Travis):  
-Oh well, I don't speak it in front of them.
+Oh, well, I don't speak it in front of them.
 
 [00:38:10] Art Bell:  
 Good idea.
@@ -416,7 +422,7 @@ Good idea.
 Because of that.
 
 [00:38:13] Art Bell:  
-Very good. I mean, but you ask them about the phenomena, right?
+Very good idea. I mean, but you asked them about the phenomena, right?
 
 [00:38:17] Caller 6 (Travis):  
 Yes, I have, and they said it's just child's play. It's just an act of imagination.
@@ -464,13 +470,13 @@ Well, well, I don't know about futility. He said there would be survivors. There
 Sure, but possibly that isn't the- you know, the possible future might be something else.
 
 [00:41:59] Art Bell:  
-It might be, but it also might be the Mad Max world. I believe those. That's the exact phrase that Ed used, wasn't it? That for a period of time there'd be a Mad Max world, and I have mixed feelings about whether or not I'd want to survive in that atmosphere. How about the rest of you? Have you ever thought of that? About that? That if civilization, such as we know it, and law and order, as such as we know it, crumbled, and it was sort of a man-eat-man kind of deal, and the strongest shall survive, would that be an atmosphere in which you would want to live, or would you rather be consumed by that which would cause the Mad Max scenario? I don't know. All of that's worth a little thought, isn't it? From the high desert in the middle of the night, this is Coast to Coast AM. I'm Art Bell.
+It might be, but it also might be the Mad Max world. I believe those. That's the exact phrase that Ed used, wasn't it? That for a period of time there'd be a Mad Max world, and I have mixed feelings about whether or not I'd want to survive in that atmosphere. How about the rest of you? Have you ever thought of that? About that? That if civilization, such as we know it, and law and order, as such as we know it, crumbled, and it was sort of a man-eat-man kind of deal, and the strongest shall survive, would that be an atmosphere in which you would want to live, or would you rather be consumed by that which would cause the Mad Max scenario? I don't know. All of that's worth a little thought, isn't it? From the High Desert in the middle of the night, this is Coast to Coast AM. I'm Art Bell.
 
 [00:42:51] Ross Mitchell:  
 Get it in writing with the After Dark newsletter. Subscribe by calling 1-888-727-5505.
 
 [00:44:40] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:22] Art Bell:  
 Good morning, everybody. Ahead of our guest, I've got something I want to read you. This is from Yahoo News, and it was it just broke. The headline is FDA approves human brain implant devices. Boston. For years, futurists have dreamed of machines that can read minds and then act on instructions as they are thought. Now, human trials are set to begin on a brain-computer interface involving implants. Cyberkinetics Inc. of Foxborough, Mass., has received Food and Drug Administration approval to begin a clinical trial in which four square millimeter chips are going to be placed beneath the skulls of paralyzed patients. If successful, the chips could allow patients to command a computer to act merely by thinking about the instructions they wish to send. So, in other words, a paralyzed person could move a mouse around and command a computer to do as he wishes. He would merely have to think about it. Now, that's incredible, and so I thought it might be interesting to have somebody like Michael Fumento on, and so here he comes. Michael Fumento is an author, journalist, and attorney. That's interesting, specializing in science and health issues. He is a science columnist for Scripps Howard. He is a senior fellow at the Hudson Institute in Washington D.C. Received his undergraduate degree while serving in the army, and in 1985 graduated from the University of Illinois College of Law. As a matter of fact, this is going to be very interesting because there's so much ethical ground to cover here. He's been a legal writer for the Washington Times, editorial writer for the Rocky Mountain News in Denver, was the first national issues reporter for Investor's Business Daily. Mr. Fumento has lectured on science and health issues throughout the nation and the world. He's authored five books now, and many of his articles have appeared in several national publications around the world. I wonder what he will have to say about the chip. In a moment, we'll find out. Michael, welcome to the program.
@@ -503,7 +509,7 @@ Creepy, yes, creepy.
 Yes, but you have to understand that all of these things are they're tools, and a tool, you know, the same knife that you used to cut bread with, you could use to stab somebody to death with.
 
 [00:49:55] Art Bell:  
-Yes,
+Yes.
 
 [00:49:56] Michael Fumento:  
 A knife is a tool. Well, so far these tools have all been for the good. No, nobody has ever done evil yet with a pacemaker, and I don't think they're going to. These chips that you're talking about are actually just the latest brain chips. The FDA has already approved brain chips for controlling seizures in epileptics and for controlling tremors in people with Parkinson's disease.
@@ -545,7 +551,7 @@ All right. I guess it's obvious to ask you how you think biotechnology is going 
 To me, the most important word in the title probably is changing our world, because so many of these things that sound utterly miraculous are happening even as we speak now,
 
 [00:53:54] Art Bell:  
-Yes,
+Yes.
 
 [00:53:54] Michael Fumento:  
 And have been happening. For example, a lot of people don't know all the insulin in this country is in fact biotech; it's recombinant. In other words, they took a gene from one organism, and they are now growing it into another. Well, that was FDA approved in 1985, almost two decades ago. But the pace is improving at an incredible rate. More and more biotech drugs are being approved by the FDA every year. And whereas they started off with basically replacement products, a better form of insulin, a better form of human growth factor that no longer had to be removed from cadavers, right? And therefore doesn't cause Jakob-Creutzfeldt disease. The new drugs are not simply better. They're not substitutes. They are drugs for which before there was nothing. One, for example, one whole class are rheumatoid arthritis drugs, such as Enbrel, made by Amgen. Now, before Enbrel came along, if you had rheumatoid arthritis, which is not it's not the kind of wasting arthritis that people get from when they're old or anything like that. It's an autoimmune disease. Your immune system turns on you.
@@ -656,7 +662,7 @@ But some of these are actually broad, very broad, so that they're for say prosta
 Remarkable stuff. Michael Fumento is my guest, and we're talking about the bio evolution that's underway right now. This isn't science fiction, although it was science fiction. This is stuff you thought perhaps might be in our future, but actually a lot of it, a great deal of it, is here, right now. This is Coast to Coast AM.
 
 [01:06:08] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:07:16] Art Bell:  
 What was it about science so advanced as to be indistinguishable from magic? I know it seems that way, but we really are on the edge of all of that. And Michael Fumento is the guy to tell us all about it. Biotechnology is going to change. It's going to change everything. We'll be right back. I had a guest. Gee, when was it? It was a couple of weeks ago. But basically, my guest at that time, Michael, suggested that we're on our way to becoming gods. That that is what he believes our evolution eventually will be. That we will extend our lives. Perhaps we will even become, at some point, immortal. That science will discover, you know, how to not only keep us alive longer, not only perhaps conquer cancer, but if necessary, move us into machines. I know this starts to get pretty far out, but maybe it's not as far out as we think. We're taking some pretty large steps right now, and if you look at the anti-aging revolution going on, there's some pretty wild stuff happening, Michael.
@@ -755,7 +761,7 @@ Remember now, somewhere on the show here, we're going to be opening the lines fo
 Well, I'm one too. What can I say? I wish I could tell you, but I knew for a fact that that would not happen.
 
 [01:13:58] Art Bell:  
-Yes,
+Yes.
 
 [01:13:58] Michael Fumento:  
 There are very intelligent, computer-oriented people, like, as you know, Bill Joy is one. Raymond Kurzweil is another, who think that this is probably what's going to happen, that essentially computers will either rule or else, to some extent, we will combine with computers in a sort of seamless combination, where you kind of really won't be able to tell where the human leaves off and the computer begins.
@@ -887,7 +893,7 @@ Yes.
 But for example, most of the boy in the bubble cures, almost all of them, have come out of France. So other countries are doing these things as well, and then you do hear these reports of things coming out of China, which is very big on biotech,
 
 [01:25:45] Art Bell:  
-Yes,
+Yes.
 
 [01:25:46] Michael Fumento:  
 And places like that.
@@ -905,10 +911,10 @@ The Chinese lie? Do you actually talk to the Chinese?
 Yes.
 
 [01:26:11] Art Bell:  
-Michael, hold on a moment. We'll be right back. We're going to take a break. Michael Fumento is my guest. We're talking about biotechnology from the high desert in the middle of the very dark night. This is Coast to Coast AM.
+Michael, hold on a moment. We'll be right back. We're going to take a break. Michael Fumento is my guest. We're talking about biotechnology from the High Desert in the middle of the very dark night. This is Coast to Coast AM.
 
 [01:27:50] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:28:32] Art Bell:  
 My eternal thanks to a past blaster, indeed. It's Yoda we were talking about. Remember that mouse? Not three or four hundred times, but nevertheless, 136 years in human years. That's Yoda. The world's oldest mouse is named Yoda, and in human years, Yoda is 136 years of age. And looking for a mouse, I would say pretty good. Once again, Michael Fumento, who is a author, journalist, and attorney, specializing in science and health issues, and we're talking generally about biotechnology and the state of it right now, and what it may be like, say, in the next 25 years or so, and actually, we were talking about the Chinese, and you said you had actually talked to them, and they had lied to you, is what you said.
@@ -977,7 +983,7 @@ Probably not.
 No, it'd be very difficult. Now, sometimes we do take a gene from something that could mate with something else. We're using the broad sense of mate, of course, when we talk about plants and stuff like that, or bacteria, or you know that sort of thing. But no, in other situations, for example, the most successful biotech crops we have right now, and that's a lot of my book, is the wonders of biotech crops.
 
 [01:33:13] Art Bell:  
-Right,
+Right.
 
 [01:33:14] Michael Fumento:  
 Comes from taking a gene from a bacterium that was discovered a hundred years ago and found to be very lethal to moths and to specifically, but to those that attack plants. They took that a single gene from that bacterium and put it into corn, and they put it into cotton, and now they're putting into other plants as well. And the result is that you need far less insecticide for those plants. Instead, you get a very the insecticide is built into the plant. Many advantages of that. One is, as I said, a lot less spraying, so you get less insecticide spray runoff into sewers and into rivers and what have.
@@ -995,7 +1001,7 @@ Am I?
 This is a letter of all things. A letter to the editor of Nature magazine came out about four years ago, and it just basically kind of speculated. They did one experiment, and they speculated that this exactly what I am talking about. This new type of corn,
 
 [01:34:52] Art Bell:  
-Yes,
+Yes.
 
 [01:34:53] Michael Fumento:  
 With the bacterial gene in it, might be killing, might kill a large number of monarch butterflies.
@@ -1013,7 +1019,7 @@ Right. Well, while all of this it sounds wonderful to the consumer, you know, I 
 Oh, absolutely. And again, that's another advantage of biotechnology. The old crossbreeding was generally unintended consequences. Every once in a while, you got exactly what you wanted, and usually you didn't. At the very least, you had to do something called backbreeding, whereby you got the what the good things you wanted, but then you had to start. You had to keep breeding in order to eliminate the things that you did not want. Well, with biotech, you can be very, very specific. There's no need for backbreeding. You very often get exactly what you want the very first time out. Now that gives us a certain ability to deal with problems that could, in fact, come up. And one example that you'll often hear is super weeds. What that means is you develop a new plant with biotechnology with some wonderful new trait. Let's say that it grows in very salty soil that would normally kill a plant.
 
 [01:37:38] Art Bell:  
-Sure,
+Sure.
 
 [01:37:39] Michael Fumento:  
 And this plant pollinates the weeds around it, so the weeds also become resistant to soil. We now have super weeds. Well, we know that this can happen because it's been happening for thousands of years with non-biotech plants.
@@ -1151,10 +1157,10 @@ Right.
 Biotech is also being used to develop all sorts of wonderful new drugs, or, and alternatively, disease detectors.
 
 [01:47:54] Art Bell:  
-All right, hold it right there, Michael. Michael Fumento on biotechnology is my guest. From the high desert in the middle of the dark night, this is Coast to Coast AM, raging through it all like a hot knife through butter.
+All right, hold it right there, Michael. Michael Fumento on biotechnology is my guest. From the High Desert in the middle of the dark night, this is Coast to Coast AM, raging through it all like a hot knife through butter.
 
 [01:49:16] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903.
 
 [01:49:50] Art Bell:  
 Well, all right. Michael Fumento is my guest. Along with biotechnology, which he's deeply involved in, he is an attorney, so he will understand what I mean when I say he opened the door with regard to a question about bioterrorism. I mean, if anybody would understand the negative side, perhaps the terrifying side of what biotechnology could do, it would be Michael Fumento, and he opened the door. So in a moment, we'll walk through.
@@ -1535,10 +1541,10 @@ Much less before the bad guys can start to do it. So we need that layer. We need
 Yeah, it's a real scary world, and biotechnology is right in the middle of a lot of that scare. Michael, hold on, all right? We're- It's 2 a.m. out there somewhere, just about 2 a.m., coming up on-
 
 [02:09:35] Art Bell:  
-From the high desert, this is Coast to Coast AM.
+From the High Desert, this is Coast to Coast AM.
 
 [02:11:25] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:12:06] Art Bell:  
 Yeah, it's one of those things you have to kind of think about every now and then, and so I'm glad we've got Michael on. I understand he's very pro this technology and probably doesn't much like talking about this aspect of it, but you know, there's absolutely no question about it. If somebody had something like this, if it got into the wrong hands, the hands of people who would drive airplanes into buildings, then they would use it. So we're sort of off in this area of bio terror, and we'll be right back. I know full well that I've taken Michael Fumento, my guest, whose books, by the way, always plug your guests' books. BioEvolution: How Biotechnology Is Changing Our World, and Science Under Siege. Those would be the, I guess, two latest books that you'd want to tend to. Now, Michael is, by my judgment, unabashedly a big booster of this kind of technology, and I am by nature suspicious and ask really hard questions. So that's probably taken us in a direction you. I know you wanted to come on and sort of tell us about all the miracles that are happening right now, and I've kind of pushed you in a different direction, Michael. But here, by one of your own questions, this concerns. It's just my nature to ask these kinds of questions, but as this biotechnological miracle continues to evolve in front of us, there are going to be perhaps advantages. There may even be the possibility of an in vitro intervention that would make a child, oh, I don't know, 100 smarter than it would have been otherwise. Miracles of that kind are pending, and when they get here, number one, like everything else, cures for diseases and stuff that drug companies and biotech companies produce is going to be expensive. Definitely going to be expensive, right?
@@ -1643,7 +1649,7 @@ Yes, sir. What is your first name?
 First name is Chris.
 
 [02:20:56] Art Bell:  
-Chris, you're going to have to yell. I can. Okay, Chris,
+Chris, you're going to have to yell. I can't hear you. Okay, Chris.
 
 [02:20:58] Caller 9 (Chris):  
 Is that better?
@@ -1694,7 +1700,7 @@ No, my salary comes entirely through Hudson Institute, which does get corporate 
 Okay, but they're so they're a biotech company. Okay, let's understand then. They're a think tank, Michael.
 
 [02:24:04] Michael Fumento:  
-Yeah,
+Yeah.
 
 [02:24:05] Art Bell:  
 They're a think tank, and are they and who are they? You know, kind of commissioned by mostly is it by these large companies?
@@ -1814,7 +1820,7 @@ Hi.
 What I was wondering about was with the killer bacteria. Well, by the way, I do agree with the technology. I believe in general, but something that kills every bacteria, if somehow, either by way of a demonic force or an evil force that did it on purpose, or even by accident,
 
 [02:29:24] Art Bell:  
-Yes,
+Yes.
 
 [02:29:24] Caller 11:  
 If it was introduced into the environment, would that pose some kind of a problem with regard to natural decomposition processes that occur not only in nature but with our own bodies? There's good bacteria.
@@ -1844,10 +1850,10 @@ We're going to trust in the Lord and the phone system. Put you both on hold duri
 All right, sure.
 
 [02:30:54] Art Bell:  
-Stay right there. Fascinating stuff, actually. Michael Fumento is my guest, and his area of expertise is a fascinating one. We're all going to be learning a whole lot more about biotechnology in the very near future. From the high desert in the middle of the night, this is Coast to Coast AM in the air.
+Stay right there. Fascinating stuff, actually. Michael Fumento is my guest, and his area of expertise is a fascinating one. We're all going to be learning a whole lot more about biotechnology in the very near future. From the High Desert in the middle of the night, this is Coast to Coast AM in the air.
 
 [02:32:22] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:33:03] Art Bell:  
 Good morning, Michael Fumento is my guest, and I have sort of a suspicion that there's going to be a huge reaction to this program, huge indeed. His books, and you might want to read more: BioEvolution: How Biotechnology Is Changing Our World. That's current one he's written. Before that, Science Under Siege, and he says he's all about science, no politics, nothing else, just science. And we'll be right back. Good morning, Michael Fumento is here, and rarely, you know, that's I guess what's wonderful about talk radio-you never really know what you're going to get. I mean, you just never really know until you do it. It's one of those ongoing; it's going to last for several hours. Things, and with you, Michael, a lot has become apparent during the course of the interview. It's been absolutely fascinating in a lot of ways. I mean, it's been sort of like a road of discovery for me, and so fascinating.
@@ -1856,7 +1862,7 @@ Good morning, Michael Fumento is my guest, and I have sort of a suspicion that t
 Thanks. That's why I wrote the book.
 
 [02:34:13] Art Bell:  
-Oh yes,
+Oh, yes.
 
 [02:34:14] Michael Fumento:  
 Decision was quite simple. Write about the most fascinating area in science today.
@@ -1889,7 +1895,7 @@ Broader spectrum.
 Exactly right.
 
 [02:35:54] Caller 11:  
-Yeah,
+Yeah.
 
 [02:35:55] Art Bell:  
 Yeah. And that's good because I had heard through the overuse of antibiotics that they we were getting down to the sort of the bottom of the bin in terms of our last ditch resource kind of antibiotic, right?
@@ -1931,7 +1937,7 @@ Sure, but a mutated entity might you know override that.
 Right, you're right about that.
 
 [02:37:55] Caller 11:  
-Right,
+Right.
 
 [02:37:55] Art Bell:  
 So that's the scenario, Michael. That's the scenario we're talking about here. That caller is asking you if a shield could be distributed quickly enough, or a cure, do we have the ability to get it to everybody in the nation?
@@ -1964,7 +1970,7 @@ At this point, I would guess not. No, it's you know you yourself.
 Can we challenge the people that are listening, you know, that might have some influence to try to bring that topic up and spread it and push it so that people could maybe have some awareness.
 
 [02:38:49] Art Bell:  
-Yes,
+Yes.
 
 [02:38:50] Caller 11:  
 You know, that's one thing. Not to make excuses, but to move forward with the solution. Yeah, that way.
@@ -1997,7 +2003,7 @@ Were busy getting a million dollars to renovate a train depot.
 Because we're constantly operating by, I don't know, crisis. We don't move. We do real well once it happens, but before it happens, we just don't do much at all, Michael. Anyway, Wildcard line, you're on the air with Michael Fumento. Hello.
 
 [02:40:48] Caller 12:  
-Oh hi. How are you guys?
+Oh, hi. How are you guys?
 
 [02:40:49] Art Bell:  
 Okay.
@@ -2039,7 +2045,7 @@ Yeah.
 I hate to tell you this, but having worked you know with people on the Hill and having worked down the Hill for over the past that too many years,
 
 [02:42:19] Caller 12:  
-Yeah,
+Yeah.
 
 [02:42:19] Michael Fumento:  
 20 years, congressmen never read the bills they vote on.
@@ -2051,7 +2057,7 @@ Oh, that's not good, you know.
 I hope I reassured you. Oh, but there's actually a game going on. I've watched it develop. They make these bills longer and longer and longer. The Clean Air Act amendments of 1990 that I wrote against literally stacked up about a foot and a half tall. And you know, call me a conspiracyist or what have you. I'm convinced that part of the reason they made it so thick was in order to make sure that lots of things would get hidden that nobody would ever find.
 
 [02:43:01] Caller 12:  
-Right,
+Right.
 
 [02:43:01] Michael Fumento:  
 And so I'm sorry, but that if that is true, it is business as usual.
@@ -2102,7 +2108,7 @@ I think it is. Well, here we go. It's `www.clinicaltrials`, all one word, .gov. 
 Thanks so much. Big fan of the show, Art.
 
 [02:45:01] Art Bell:  
-All right. Well, thank you very much for calling and take care. `ClinicalTrials.gov`. Okay, that's easy. West of the Rockies, you're on the air with Michael Fumento. Hello.
+All right. Well, thank you very much for calling and take care. `clinicaltrials.gov`. Okay, that's easy. West of the Rockies, you're on the air with Michael Fumento. Hello.
 
 [02:45:11] Caller 9 (Chris):  
 Hello.
