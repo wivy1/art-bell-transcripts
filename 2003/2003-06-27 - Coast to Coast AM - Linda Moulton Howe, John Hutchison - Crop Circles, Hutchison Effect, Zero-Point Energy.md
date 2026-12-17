@@ -133,7 +133,7 @@ And as we move past the bottom of the half hour into the next segment, we will h
 [00:21:01] Art Bell:  
 All right, all right, Linda, hold tight, and we'll be right back to you. You know, it seems to me that Linda, more than anybody that we interview, has investigated crop circles. I mean, really poured into it scientifically, and she should have an opinion, wouldn't you think, on what they mean, or maybe even just a good educated guess. But that's the question I'd like to ask. Overall, after all these years and all these formations, what the hell do they mean? Maybe, as Ed Dames said, it's obvious what they mean. Means goodbye crops from the high desert. I'm Art Bell.
 
-[00:22:29] Ross Mitchell:  
+[00:22:29] Ross Mitchell (recording):  
 Premiere Radio Networks presents Coast to Coast AM with George Noory, and now filling in for George here's special guest host Art Bell.
 
 [00:22:47] Art Bell:  
@@ -298,7 +298,7 @@ Good night. All right. Well, there you have it. I wonder how many of you are wil
 [00:44:12] Unknown Speaker 1:  
 Anybody got a minute?
 
-[00:44:22] Ross Mitchell:  
+[00:44:22] Ross Mitchell (recording):  
 From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [00:45:08] Art Bell:  
@@ -689,7 +689,7 @@ Pretty well, Art, and it made front-page news on *The Vancouver Sun* because the
 [01:03:29] Art Bell:  
 All right, John. Hold on. Actually, the entire lab seized. John Kenneth Hutchison is my guest, and I think. Well, I think we're talking about zero-point energy. That's a very good question. Actually, we're certainly talking about the same mixture applied in the Philadelphia experiment, and that's really something to think about because there could be implications for time and time travel and all kinds of good stuff. We'll be right back.
 
-[01:05:18] Ross Mitchell:  
+[01:05:18] Ross Mitchell (recording):  
 From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [01:06:03] Art Bell:  
@@ -1136,7 +1136,7 @@ Again. That's right, Art.
 [01:25:10] Art Bell:  
 All right, John Hutchison is my guest, and we're talking about energy virtually from we really don't know. Maybe the minds of many. I'm Art Bell.
 
-[01:26:55] Ross Mitchell:  
+[01:26:55] Ross Mitchell (recording):  
 Premiere Radio Networks presents Coast to Coast AM with George Noory, and now filling in for George, here's special guest host Art Bell.
 
 [01:27:04] Art Bell:  
@@ -1613,7 +1613,7 @@ That's right. That was the Max Planck's findings. I think it was the Hathaway's 
 [01:46:20] Art Bell:  
 That's going to be very important indeed. All right, listen, hold on, we're at a break point here. John Hutchison is my guest. I'm Art Bell. This really is incredible stuff. Now you can either cast it aside and say it's B.S. or listen carefully and see if you might just imagine something's really here. Something the Canadian government now knows about, I guess.
 
-[01:47:59] Ross Mitchell:  
+[01:47:59] Ross Mitchell (recording):  
 From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [01:48:51] Art Bell:  
@@ -2054,7 +2054,7 @@ Good.
 [02:07:59] Art Bell:  
 Stay right where you are. So, you've got the numbers. If you'd like to question John about anything at all, you're welcome to. In the middle of the night, this is Coast to Coast AM.
 
-[02:09:21] Ross Mitchell:  
+[02:09:21] Ross Mitchell (recording):  
 From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [02:10:04] Art Bell:  
@@ -2578,7 +2578,7 @@ Is this about time travel?
 [02:28:15] Art Bell:  
 Oh yeah. Well, I really don't know the answer to that, John. It's about perhaps it's about time travel. It may simply be about the death of a a crazy kid. I I don't know. But yeah, I'll tell you the story because it's beginning to sound eerily, very much like what you're describing on the show tonight. Items disappearing, appearing older, that kind of thing. So I think we will dig into that briefly when we get back after the bottom of the hour. My guest is John Hutchison, and I'm sure that in your mind you're going to either classify him as a way out, nut that you just can't listen to, or could he be somebody who's unearthed something very old and still effective? I don't know. You make that call. We'll be right back.
 
-[02:30:24] Ross Mitchell:  
+[02:30:24] Ross Mitchell (recording):  
 Premiere Radio Networks presents Coast to Coast AM with George Noory, and now filling in for George, here's special guest host Art Bell.
 
 [02:30:33] Art Bell:  
