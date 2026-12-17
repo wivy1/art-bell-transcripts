@@ -520,8 +520,11 @@ Yes, sir.
 [01:11:26] Caller 2 (Tim):  
 A couple questions. First of all to Budd and John, have both of you seen the show in its entirety as it's going to be shown on PBS?
 
-[01:11:34] Unknown Speaker 4:  
-Good question. Yes. Well, you have.
+[01:11:34] Art Bell:  
+Good question.
+
+[01:11:35] Unknown Speaker 4:  
+Yes. Well, you have.
 
 [01:11:37] John:  
 We thought well over a week ago. Not because they sent us any, but copies. We have a friend in the media who secured a copy and was concerned enough to get us an advance copy because I don't know if Budd did, but I requested an advance copy on a couple of occasions and they told me that none was available.
