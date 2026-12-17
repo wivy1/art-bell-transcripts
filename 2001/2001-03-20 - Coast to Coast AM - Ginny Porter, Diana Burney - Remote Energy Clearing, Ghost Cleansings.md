@@ -650,16 +650,16 @@ It certainly is. Good morning, everybody. It's great to be here. Coming up in a 
 Hi, Art. This is Ginny Porter, and we're very, very happy to be here.
 
 [00:45:17] Art Bell:  
-Okay, we'll see if we can identify your two voices. That's Ginny and Diana. You're there.
+Okay, we'll see if we can identify your two voices. That's Ginny and Diana. You're there?
 
 [00:45:21] Diana Burney:  
 Yes, this is me.
 
 [00:45:23] Art Bell:  
-Okay, you caught my attention with this, you know, with this fax you sent me about Gordon Michael's prediction that things, as we progressed in what I call the quickening, would begin to get pretty frantic with entities or I, you know, ghosts. I don't know what we're going to call them, and we'll discuss all that. But all of this would begin to increase exponentially, and you're saying it's true; it has done so in the last 18 months.
+Okay, you caught my attention with this, you know, with this fax you sent me about Gordon Michael's prediction that things, as we progressed in what I call the quickening, would begin to get pretty frantic with entities or I, you know, ghosts. I don't know what we're going to call them, and we'll discuss all that. But all of this would begin to increase exponentially, and you're saying it's true? It has done so in the last 18 months?
 
 [00:45:53] Diana Burney:  
-Well, yes, I've been following Gordon Michael since his newsletters first came out. I think '91, '92. I'm not sure exactly when I started taking them, and I also have been doing this process of remote clearing since 1992. So I've been tracking it for you know almost well nine years or more, and I've noticed now in the last 18 months that we're finding more people that are becoming more aware of unseen energies, and more people are becoming aware of where they're finding it, and more people are seeking to have these energies removed.
+Well, yes, I've been following Gordon Michael since his newsletters first came out. I think '91, '92. I'm not sure exactly when I started taking them, and I also have been doing this process of remote clearing since 1992. So I've been tracking it for, you know, almost, well, nine years or more. And I've noticed now in the last 18 months that we're finding more people that are becoming more aware of unseen energies, and more people are becoming aware of where they're finding it, and more people are seeking to have these energies removed.
 
 [00:46:32] Art Bell:  
 What are they?
@@ -674,7 +674,7 @@ What are they? Yes, what are the energies? Are we talking about ghosts, things t
 Yes, we're talking about that. We're talking about demonic energies. We're talking about vibrational influences, voodoo energies, fragmented souls, members of the dark brotherhood, the evil energies.
 
 [00:46:59] Art Bell:  
-Well, wait a minute, slow up! You're getting ahead of me. What are fragmented souls? That's first time I heard that one.
+Well, wait a minute, slow up! You're getting ahead of me. What are fragmented souls? That's the first time I heard that one.
 
 [00:47:04] Diana Burney:  
 Oh, well, fragmented souls are when part of an entity leaves, but the other part is attached to someone they love, to possess, to a revenge, to an ideal, and so it doesn't all completely leave.
@@ -824,7 +824,7 @@ Well, the earth changes. You know, the earth is so turbulent right now with the 
 Well, then some would make the argument there aren't really more entities out there or bothering people or stuck on Earth or however you want to put it. They're just being talked about more. Is there something to that?
 
 [00:57:09] Diana Burney:  
-Well, I think people. I think both. I think people are becoming more aware in energies, and I do think that it's stepped up because of me doing this for almost ten years.
+Well, I think people—I think both. I think people are becoming more aware of energies, and I do think that it's stepped up because of me doing this for almost ten years.
 
 [00:57:21] Art Bell:  
 If somebody were to call you and say, "Look, my life is a disaster. My love life, my personal life, my business life, every aspect of my life is a disaster."
@@ -860,7 +860,7 @@ Well, you know, people really don't know, but they have a sense when so many you
 All right. Well, how many times after you all work your magic does the curse does the person call back and say, "Oh God, thank you, I got a job, life is better, I feel better, things are going better for me." The moment you release that curse, there we go. How many times is that?
 
 [00:58:51] Diana Burney:  
-Well, I would see when we release the curse, we release all the other blockages that are keeping that person stuck. So it's a package deal.
+Well, I would say, see, when we release the curse, we release all the other blockages that are keeping that person stuck. So it's a package deal.
 
 [00:58:59] Art Bell:  
 Huh.
