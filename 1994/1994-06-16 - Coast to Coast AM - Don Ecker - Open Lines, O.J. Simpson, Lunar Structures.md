@@ -155,7 +155,7 @@ Well, okay, then the bigger question is: if we don't reform it the way the presi
 [00:25:56] Caller 2:  
 I say two years and you're off. I mean, that's plenty of time. I went, I went to a vocational school. I'm now a dental assistant. I feel great. I don't, you know. But what my point is, is if they're not forced to get off, the people who don't want to get off aren't going to get off. I mean, why should they? They have free money coming.
 
-[00:26:12] Unknown Speaker 1:  
+[00:26:12] Art Bell:  
 Yeah.
 
 [00:26:13] Art Bell:  
@@ -2878,7 +2878,7 @@ Where is the illegitimate son?
 [02:16:17] Caller 32 (Dan):  
 In Arkansas.
 
-[02:16:17] Unknown Speaker 2:  
+[02:16:17] Unknown Speaker 1:  
 Arkansas.
 
 [02:16:18] Caller 32 (Dan):  
@@ -3352,7 +3352,7 @@ Yeah.
 [02:39:10] Art Bell:  
 Imagine-
 
-[02:39:10] Unknown Speaker 3:  
+[02:39:10] Unknown Speaker 2:  
 It's-
 
 [02:39:11] Caller 41 (Tad):  
