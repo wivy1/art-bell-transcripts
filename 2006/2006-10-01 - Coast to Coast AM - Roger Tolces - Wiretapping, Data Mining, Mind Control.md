@@ -21,7 +21,7 @@ Because free water should not be found at those depths, scientists theorize that
 
 China has fired high-power lasers at U.S. spy satellites flying over its territory in what experts see as a test of Chinese ability to blind the spacecraft, according to sources. Doesn't say what sources. It remains unclear how many times the ground-based laser was tested against U.S. spacecraft or whether it was successful. We would never say, I'm sure. But the combination of China's efforts and advances in Russian satellite jamming capabilities illustrate vulnerabilities to the U.S. space network, and are at the core of U.S. Air Force plans to develop new space architectures and highly classified systems. Again, according to unnamed sources, according to experts, lasers, depending on their power level, could blind electro-optical satellites like the giant Keyhole spacecraft, or even interfere with radar satellites like the LaCrosse. Blinding, one source said, is different than disabling, given the enormous power required to shoot a laser through the dense lower atmosphere and reach a fast-moving satellite in space-I don't see what the difference is. If you can blind it, you can stop it from doing what it ought to be doing, which is a reconnaissance of whatever you want to see on the ground.
 
-Now, I guess we're getting ready to make a black hole. The world's most powerful atomic particle accelerator is indeed going to begin functioning around six months from right now. It's capable of creating a black hole every second. That's a black hole every second. Since black holes suck up things like planets, is it dangerous? Scientists reassure us it's not. But then, of course, they've recently steered us wrong about other dangers as well. This comes, by the way, from Whitley Strieber's Unknown Country. The Large Hadron Collider is now under construction in an underground circular tunnel that is 17 miles long. In the world's largest physics lab, CERN near Geneva, Switzerland, black holes can't be seen, but astronomers can tell they do exist because of what they do. Things like, well, they have gravity so strong they suck in everything about them. Not even light can escape, which is how they got their name, black holes. They form in nature when a dead star collapses. In `LiveScience.com`, Charles Choi quotes physicist Greg Landsberg as saying that the danger is quoting here totally minuscule. Since the danger is not zero, why take the risk? Landsberg says if the Large Hadron Collider does create black holes, it will prove that extra dimensions of the universe exist. That's not trivial. The radiation that decaying black holes emit could yield clues that help finally unite all the current ideas about the forces of nature under the theory of everything, which is something that quantum physicists have been searching for a very long, long time. So, if it was you, if you were in charge of this project at CERN, and you were on the verge of pushing a button that would create the very first black hole, with the albeit very tiny possibility that our entire planet would just blink out like that. It's very small possibility, of course, very small, but nevertheless, it is a possibility. Would you order the button to be pushed, or would you? Well, what would you do? I've thought this one over. Now, it's not a trivial answer they're searching for. It's the theory of everything: whether other universes actually exist, whether we could get a glimpse into another universe, whether we could even prove another universe exists. We might get that answer. We might get the question, the equation that I think we've been told might not be any larger than your thumb that would reveal the theory of everything. There it is, a little red button sitting right in front of you. Well, I suppose in this case it should be a little black button, right? It would create the first black hole, and your finger has the ability to press that button and make the first black hole. Now, remember, the planet could go poof, or we could get great new knowledge. What would your finger do? From Manila in the Philippines, I'm Art Bell.
+Now, I guess we're getting ready to make a black hole. The world's most powerful atomic particle accelerator is indeed going to begin functioning around six months from right now. It's capable of creating a black hole every second. That's a black hole every second. Since black holes suck up things like planets, is it dangerous? Scientists reassure us it's not. But then, of course, they've recently steered us wrong about other dangers as well. This comes, by the way, from Whitley Strieber's Unknown Country. The Large Hadron Collider is now under construction in an underground circular tunnel that is 17 miles long. In the world's largest physics lab, CERN near Geneva, Switzerland, black holes can't be seen, but astronomers can tell they do exist because of what they do. Things like, well, they have gravity so strong they suck in everything about them. Not even light can escape, which is how they got their name, black holes. They form in nature when a dead star collapses. In `livescience.com`, Charles Choi quotes physicist Greg Landsberg as saying that the danger is quoting here totally minuscule. Since the danger is not zero, why take the risk? Landsberg says if the Large Hadron Collider does create black holes, it will prove that extra dimensions of the universe exist. That's not trivial. The radiation that decaying black holes emit could yield clues that help finally unite all the current ideas about the forces of nature under the theory of everything, which is something that quantum physicists have been searching for a very long, long time. So, if it was you, if you were in charge of this project at CERN, and you were on the verge of pushing a button that would create the very first black hole, with the albeit very tiny possibility that our entire planet would just blink out like that. It's very small possibility, of course, very small, but nevertheless, it is a possibility. Would you order the button to be pushed, or would you? Well, what would you do? I've thought this one over. Now, it's not a trivial answer they're searching for. It's the theory of everything: whether other universes actually exist, whether we could get a glimpse into another universe, whether we could even prove another universe exists. We might get that answer. We might get the question, the equation that I think we've been told might not be any larger than your thumb that would reveal the theory of everything. There it is, a little red button sitting right in front of you. Well, I suppose in this case it should be a little black button, right? It would create the first black hole, and your finger has the ability to press that button and make the first black hole. Now, remember, the planet could go poof, or we could get great new knowledge. What would your finger do? From Manila in the Philippines, I'm Art Bell.
 
 [00:20:57] Art Bell:  
 Ann in North Hollywood, California, says, "Hey, Art, the FAA claims there was a meteor seen over Yakima, Washington." So maybe that was it-a meteor. Several people reported seeing a meteor streak through the sky Sunday night over Yakima. Federal Aviation Administration spokesman Mike O'Connor said he received about eight calls about the thing. So I've always wondered about this, and I wonder now about it too. It's not that I doubt what FAA spokesperson Mike O'Connor said, but I mean, really, how does he know it was a meteor? Yeah, it came streaking across the sky, but unless you found the sizzling rock on the ground, you would have no way of knowing it was a meteor, right? Could be anything. Could be a spaceship entering the atmosphere, streaking to Earth with its horrible contents of some sort. But no, they say it's a meteor. Well, all right, as advertised, let us do some open lines. First-time caller line, you are on the air. Hello.
@@ -105,10 +105,10 @@ Right, and there's a little public restroom there. Okay. And basically, what hap
 Out of here? Well, hey, I'd have no problem obeying that command instantly.
 
 [00:27:19] Caller 2:  
-Yeah,
+Yeah.
 
 [00:27:20] Art Bell:  
-I would be so out of there. Oh, absolutely. Corregidor, as you well know, sir, is a terribly haunted place. I was there, and I could-
+I would be so out of there. Oh, absolutely. Corregidor, as you well know, sir, is a terribly haunted place. I was there, and I could -
 
 [00:27:29] Caller 2:  
 Devastation there.
@@ -132,10 +132,10 @@ Oh yes.
 Yes, I want you to know that from time to time, I do honestly believe that I see those things. You know, they're not really doing much of anything. They're just kind of darting past. I mean, they. It doesn't matter. They can either go up or sideways or you know, in any of the three dimensions of space. But there's just no real pattern. I mean, sometimes they'll move kind of slowly, and I might catch them out of the corner of my eye or something like that. And then at other times they move rather quickly, and I don't know how I would even begin to explain it to anybody that I know. But I honestly believe that they do exist.
 
 [00:29:25] Art Bell:  
-All right, I do too, Jim, and I think they're in the same category with what we call shadow people-things that you kind of see in your peripheral vision, things that may
+All right, I do too, Jim, and I think they're in the same category with what we call shadow people - things that you kind of see in your peripheral vision, things that may -
 
 [00:29:36] Caller 3 (Jim):  
-Translucent type things. You know,
+Translucent type things. You know -
 
 [00:29:37] Art Bell:  
 That's right.
@@ -165,7 +165,7 @@ Mr. Bell.
 Yes, sir.
 
 [00:31:05] Caller 4 (Mike):  
-Yes. This is a really great opportunity to speak with you. I
+Yes. This is a really great opportunity to speak with you. I -
 
 [00:31:10] Art Bell:  
 Glad to have you. What's up?
@@ -204,7 +204,7 @@ Well, I'll tell you what. While a lot of the things that we say at the time we s
 Exactly, and this is helping people to become more awake.
 
 [00:32:35] Art Bell:  
-Yeah,
+Yeah.
 
 [00:32:35] Caller 4 (Mike):  
 And most of mainstream is not awake to the degree that it would be nice, but it almost seems like it's taking too long.
@@ -261,16 +261,16 @@ Hi, Art. Hi.
 Yes.
 
 [00:35:27] Caller 6 (Chris):  
-My name is Chris, and I'm calling from Orange, California. And I have listened to you ever-I mean, for years. Back when my husband had hair, okay.
+My name is Chris, and I'm calling from Orange, California. And I have listened to you ever - I mean, for years. Back when my husband had hair, okay.
 
 [00:35:36] Art Bell:  
 I've never heard it put that way.
 
 [00:35:40] Caller 6 (Chris):  
-Okay. And back when I was lean, many times, more than once, I've had to turn off the radio because you had somebody on talking about witchcraft or demonology, or and I mean, I was frightened to the point where I just didn't even want to coming on the radio, so I turned it off. I was wondering, was there anybody that ever scared you to the point where you said, "I got to end this interview," or you said a prayer, or you just said, "You know, wow, you were really truly frightened?" I can listen forever about UFOs and about shadow government, but
+Okay. And back when I was lean, many times, more than once, I've had to turn off the radio because you had somebody on talking about witchcraft or demonology, or and I mean, I was frightened to the point where I just didn't even want to coming on the radio, so I turned it off. I was wondering, was there anybody that ever scared you to the point where you said, "I got to end this interview," or you said a prayer, or you just said, "You know, wow, you were really truly frightened?" I can listen forever about UFOs and about shadow government, but -
 
 [00:36:13] Art Bell:  
-Yes, there is. The answer is yes, and the answer is that there was a young lady who called in. I don't know whether you happen to hear that program or not, but she was a Luciferian. She believed in the devil, and she believed that she was going to take her son to hell with her. And she described exactly what she intended to do, and that one scared me past the point of wanting to continue with it. But I nevertheless did continue with it. So, you know, I don't know if we have a copy of that. We should replay that someday. Since you asked the question, that would be my answer. There were a lot of shows that have scared me because of the material that we've done, but that one-that one went way over the edge for even me. Back to the first-time caller line and Pam in Alaska. Hey, Pam.
+Yes, there is. The answer is yes, and the answer is that there was a young lady who called in. I don't know whether you happen to hear that program or not, but she was a Luciferian. She believed in the devil, and she believed that she was going to take her son to hell with her. And she described exactly what she intended to do, and that one scared me past the point of wanting to continue with it. But I nevertheless did continue with it. So, you know, I don't know if we have a copy of that. We should replay that someday. Since you asked the question, that would be my answer. There were a lot of shows that have scared me because of the material that we've done, but that one - that one went way over the edge for even me. Back to the first-time caller line and Pam in Alaska. Hey, Pam.
 
 [00:37:02] Caller 7 (Pam):  
 Hi there.
@@ -291,19 +291,19 @@ A crocodile hunter, and somebody had mentioned that he always felt he would die 
 Mm-hmm.
 
 [00:37:15] Caller 7 (Pam):  
-And so I was just thinking about that, and wasn't the Corvette also called the Stingray at one time-the Corvette automobile because it was low to the ground?
+And so I was just thinking about that, and wasn't the Corvette also called the Stingray at one time - the Corvette automobile because it was low to the ground?
 
 [00:37:27] Art Bell:  
 I think that might be correct.
 
 [00:37:29] Caller 7 (Pam):  
-Because they kind of look.
+Because they kind of look -
 
 [00:37:30] Art Bell:  
 That's kind of an interesting metaphor. I'm, you know, I don't know, maybe.
 
 [00:37:34] Caller 7 (Pam):  
-Yeah, I decided that because sometimes you get messages from the unconscious, but it's not always the literal sense of something, you know. So I thought that was kind of interesting to talk about.
+Yeah, I decided that because sometimes you get messages from the unconscious, but it's not always the literal sense of something, you know? So I thought that was kind of interesting to talk about.
 
 [00:37:43] Art Bell:  
 It is interesting. Thank you very much. It's fascinating. I don't know. Was it called the Stingray? I think there is a possibility that is so. Was the Corvette called a Stingray? He thought he would die early in an automobile accident. Somebody will confirm that for us. That is an interesting observation. East of the Rockies, you're on the air. Hi.
@@ -315,7 +315,7 @@ Hello. This is Charlie in Austin, Texas, listening on FM.
 Yes, Charlie.
 
 [00:38:09] Caller 8 (Charlie):  
-You were posing the scenario where we would create an artificial black hole. Believe it was a CERN lab.
+You were posing the scenario where we would create an artificial black hole at, I believe it was a CERN lab.
 
 [00:38:17] Art Bell:  
 That's right.
@@ -333,7 +333,7 @@ The potential reward, the knowledge you suggested that the human species might g
 That's right.
 
 [00:38:35] Caller 8 (Charlie):  
-Think it might be worth it because they would justify our existence if the.
+Think it might be worth it because they would justify our existence if the -
 
 [00:38:40] Art Bell:  
 Well, one good thing about making that decision, Charlie, would be that if you were wrong, you wouldn't have to apologize.
@@ -382,19 +382,19 @@ Now, it is indeed timely that Roger Tolces, who is a Los Angeles private investi
 All right, I would like to welcome Roger Tolces to the program, and I might have his last name. I might be mispronouncing it. Roger, welcome to the show. Am I slaughtering your last name?
 
 [00:45:42] Roger Tolces:  
-No, Art. As a matter of fact, last time we did a show together. You had it right that time as well.
+No, Art. As a matter of fact, last time we did a show together, you had it right that time as well.
 
 [00:45:47] Art Bell:  
 Okay, good.
 
 [00:45:48] Roger Tolces:  
-So you're in the Philippines now.
+So you're in the Philippines now?
 
 [00:45:50] Art Bell:  
 Oh, that's where I am, Manila.
 
 [00:45:52] Roger Tolces:  
-Wow, you go. He went from high desert over to the tropics. That must been a change, huh?
+Wow, you go - you went from high desert over to the tropics. That must have been a change, huh?
 
 [00:45:57] Art Bell:  
 A bit of a change, yes. From hot, very dry weather to hot, very wet weather. Okay. Well, at any rate, listen. You heard me read the story at the top of the hour, so here we are. And where indeed are we, Roger? Is it 1984? George Orwell? Is all this coming now to fruition?
@@ -1685,10 +1685,10 @@ Oh, yeah, I'm familiar with that. Okay, I certainly know about that. Yeah,
 So that is the authority for them to go forward and do experiments on whoever they want for almost any reason.
 
 [02:38:45] Art Bell:  
-Okay, Roger, your website once again is
+Okay, Roger, your website once again is?
 
 [02:38:48] Roger Tolces:  
-`Bugsweeps.com`.
+`bugsweeps.com`.
 
 [02:38:49] Art Bell:  
 All right. Well, thank you for being here, and you take care, my friend.
