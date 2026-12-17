@@ -23,10 +23,10 @@ Yeah, about 11:40.
 About 11:40. And we were getting ready to go out and get some sun. And so I said, "Hon, why don't you go close the gate?"
 
 [00:07:54] Ramona Bell:  
-Yes. And-
+Yes.
 
 [00:07:55] Art Bell:  
-You said, "Why don't you come with me?"
+And you said, "Why don't you come with me?"
 
 [00:07:56] Ramona Bell:  
 Yeah. Yeah.
@@ -986,10 +986,10 @@ Yes.
 And so.
 
 [01:08:52] Art Bell:  
-So they tried to say that you had cut shows off or had technical troubles. Right.
+So they tried to say that you had cut shows off or had technical troubles.
 
 [01:08:58] John McKinnon:  
-Right.
+Right. Right.
 
 [01:08:58] Art Bell:  
 And that's why you got fired.
