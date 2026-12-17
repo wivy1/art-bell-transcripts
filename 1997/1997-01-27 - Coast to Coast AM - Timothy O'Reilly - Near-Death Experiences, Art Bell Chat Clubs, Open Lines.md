@@ -371,7 +371,7 @@ Right.
 Five three eight five eight five six.
 
 [00:38:35] Art Bell:  
-One eight hundred five three eight five eight five six.
+1-800-538-5856.
 
 [00:38:40] Timothy O'Reilly:  
 Right, and it's Wellspring Media.
