@@ -5,7 +5,7 @@
 **Topics:** Mars Odyssey Imagery, Cydonia Anomalies  
 
 [00:00:24] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, whatever time zone you may be residing in at the moment. I'm Art Bell, and this is Coast to Coast AM, live talk radio throughout the nighttime. This night's program, this morning's program, whatever, is so important, and there's so much information to get to you that we are going to begin in the first hour with it. It is, of course, Richard C. Hoagland, who is a former museum space science curator, a former NASA consultant, and during the historic Apollo missions to the moon was science advisor to Walter Cronkite and CBS News. For the past 19 years, Richard has been leading an outside scientific team in a critically acclaimed independent analysis of possible, listen very closely, possible intelligently designed artifacts on NASA and other data sets, beginning with the unmanned NASA Viking mission to Mars back in 1976 and its provocative images of a region called Cydonia, and of course the face. In 1993, Hoagland was awarded the International Angstrom Medal for Excellence in Science by the Angstrom Foundation in Stockholm, Sweden, for that continuing research. The past four years, he and his team's investigations have been quietly extended to include over 30 years of previously hidden data from NASA, Soviet, and Pentagon missions to the Moon, with startling results. And startling is certainly the word that would be appropriate for what he is going to say tonight. It lies directly ahead. Well, this is going to be one of the perhaps most startling programs we've ever done, with some pretty serious information in it about Mars. And I'm not sure how else to begin other than to say that's reason we're starting in the first hour because of the gravity of the show. Here from the mountains of New Mexico is Richard C. Hoagland. Richard, welcome.
+From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, whatever time zone you may be residing in at the moment. I'm Art Bell, and this is Coast to Coast AM, live talk radio throughout the nighttime. This night's program, this morning's program, whatever, is so important, and there's so much information to get to you that we are going to begin in the first hour with it. It is, of course, Richard C. Hoagland, who is a former museum space science curator, a former NASA consultant, and during the historic Apollo missions to the moon was science advisor to Walter Cronkite and CBS News. For the past 19 years, Richard has been leading an outside scientific team in a critically acclaimed independent analysis of possible, listen very closely, possible intelligently designed artifacts on NASA and other data sets, beginning with the unmanned NASA Viking mission to Mars back in 1976 and its provocative images of a region called Cydonia, and of course the face. In 1993, Hoagland was awarded the International Angstrom Medal for Excellence in Science by the Angstrom Foundation in Stockholm, Sweden, for that continuing research. The past four years, he and his team's investigations have been quietly extended to include over 30 years of previously hidden data from NASA, Soviet, and Pentagon missions to the Moon, with startling results. And startling is certainly the word that would be appropriate for what he is going to say tonight. It lies directly ahead. Well, this is going to be one of the perhaps most startling programs we've ever done, with some pretty serious information in it about Mars. And I'm not sure how else to begin other than to say that's the reason we're starting in the first hour because of the gravity of the show. Here from the mountains of New Mexico is Richard C. Hoagland. Richard, welcome.
 
 [00:02:37] Richard C. Hoagland:  
 Good evening, Art.
@@ -32,7 +32,7 @@ That's the bottom line, and in fact, it's very eerie. You should bring up the Cu
 That's 2,200 feet.
 
 [00:04:04] Richard C. Hoagland:  
-Roughly half a mile down. Now, the reason that I'm on the show tonight, and the reason we're publishing, we over at Enterprise have a, we have the press release. We sent out the press release to 4,000 members of the mainstream press all over the world today.
+Roughly half a mile down. Now, the reason that I'm on the show tonight, and the reason we're publishing, we over at Enterprise have a, we have the press release. We sent out a press release to 4,000 members of the mainstream press all over the world today.
 
 [00:04:20] Art Bell:  
 I've got a copy of the press release here. It's like seven pages long. Well, five pages long.
@@ -431,7 +431,7 @@ Yes, because of the laser. I had a long discussion this afternoon with Ron Nicks
 Of course.
 
 [00:25:17] Richard C. Hoagland:  
-And he's preparing a paper, technical paper on this, we'll publish later in the week or maybe early next week. Every time we give an estimate as to how long it's going to take us to do something on this, it's just so extraordinary, and we have to check so many things.
+And he's preparing a paper, a technical paper on this, we'll publish later in the week or maybe early next week. Every time we give an estimate as to how long it's going to take us to do something on this, it's just so extraordinary, and we have to check so many things.
 
 [00:25:31] Art Bell:  
 Yeah,
@@ -725,7 +725,7 @@ The last picture.
 Seven.
 
 [00:31:24] Richard C. Hoagland:  
-Number seven. Right.
+Number seven. All right.
 
 [00:31:26] Art Bell:  
 I am there.
@@ -956,10 +956,10 @@ Several. Oh my God. All right, Richard. Ah, I'll be damned. Oh my God. You know 
 Not on Earth. But this is Mars.
 
 [00:38:25] Art Bell:  
-Oh my God. Well, I'm seeing this for the first time, so please bear with me. The very first time.
+Oh my God. Well, I'm seeing this for the first time, so please bear with me, everyone. The very first time.
 
 [00:38:32] Richard C. Hoagland:  
-Now on our website and in the papers we publish tonight, there are detailed close-ups and comparisons. There's also an entire link to the a full image page that we've created, where we have probably a couple of dozen of these images, close-ups of these buildings, comparisons, 3D.
+Now on our website and in the papers we published tonight, there are detailed close-ups and comparisons. There's also an entire link to the a full image page that we've created, where we have probably a couple of dozen of these images, close-ups of these buildings, comparisons, 3D.
 
 [00:38:51] Art Bell:  
 Oh, but this one's a real knockout.
@@ -989,7 +989,7 @@ Nope. They have been incredibly silent, haven't they? And everyone who's looked 
 Yes.
 
 [00:39:44] Richard C. Hoagland:  
-Wrong, paleface. Wrong. The MOLA data itself at 10.6 microns is going down 3,000 feet and coming back up through this stuff. Now, our operative model, and this where things get really interesting, Art, is that it's not just dust.
+Wrong, paleface. Wrong. The MOLA data itself at 10.6 microns is going down 3,000 feet and coming back up through this stuff. Now, our operative model, and this is where things get really interesting, Art, is that it's not just dust.
 
 [00:39:59] Art Bell:  
 Wow! This is a real wow. Everybody out there needs to go to my website, and after you peruse the initial data, which to you and me won't mean much, go to photograph or picture number two and just look at it, and it's going to jump right out at you.
@@ -1025,7 +1025,7 @@ Let me tell you how we produced it. All right.
 Okay.
 
 [00:44:56] Richard C. Hoagland:  
-And again, this was done in a very unusual way for us. It was done arm's length, literally 2,000 miles between here in North Carolina, and the primary hero here tonight is Keith Laney.
+And again, this was done in a very unusual way for us. It was done arm's length, literally 2,000 miles between here and North Carolina, and the primary hero here tonight is Keith Laney.
 
 [00:45:07] Art Bell:  
 By the way, just before we get to Keith, indulge me for one second, Richard. On the international line from I don't know someplace in Great Britain, right?
@@ -1055,7 +1055,7 @@ Well, because we have tilted the image. This is not the raw image. This has been
 Okay.
 
 [00:45:57] Richard C. Hoagland:  
-Because the actual images were released in a tilted format, nine band side by side, and if you look at the image number one,
+Because the actual images were released in a tilted format, nine bands side by side, and if you look at the image number one,
 
 [00:46:07] Art Bell:  
 Yeah.
@@ -1289,7 +1289,7 @@ And that's what real architecture would do. And with that, here is Keith Laney.
 All right, here is Keith Laney. Keith, welcome to the program.
 
 [00:52:31] Keith Laney:  
-Hey, how you doing, Art?
+Hey, how are you doing, Art?
 
 [00:52:33] Art Bell:  
 Well, I'm actually blown away.
@@ -1343,7 +1343,7 @@ I mean, and I volunteer it readily because I love this. I love this subject.
 All right. How did you get this image?
 
 [00:54:04] Keith Laney:  
-How did I get this image? Well, I'm starting to understand. Well, I was listening to Richard the night that this image came out, and you know we all went over and looked at it, the THEMIS site, and I looked at it and I thought, oh my God, you know, see, I didn't know what it was. I said, oh my God, this thing sucks, you know, it's really terrible. Okay, well, you know, unbeknownst to us, we had some ASU guys hanging out on our bulletin board.
+How did I get this image? Well, I'm starting to understand. Well, I was listening to Richard the night that this image came out, and you know we all went over and looked at it, the THEMIS site, and I looked at it and I thought, oh my God, you know, see, I didn't know what it was. I thought, oh my God, this thing sucks, you know, it's really terrible. Okay, well, you know, unbeknownst to us, we had some ASU guys hanging out on our bulletin board.
 
 [00:54:32] Richard C. Hoagland:  
 ASU is Arizona State University, right? Yes. They're the prime contractor for the Themis camera on the Odyssey mission.
