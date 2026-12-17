@@ -10,10 +10,10 @@ Let us first review the news, such as it is, this evening. U.S. intelligence age
 
 This one should raise your hackles a little. Thai boy dies as bird flu hits Indonesia. Hundreds of soldiers wearing safety masks, rubber gloves, and protective caps fanned out across a central Thai province Sunday on a mission to bury chickens believed to be carrying the bird flu. A six-year-old Thai boy died of the disease late Sunday, becoming the country's first confirmed human fatality. As the World Health Organization warned, the virus could be resistant to basic human influenza- Scary stuff. Barbara Walters stepping down from 20/20 said she'll step down this fall as host of that news magazine program. Walters, 74, will do about six interview specials a year for ABC, including her pre-Oscar show, but away from 20/20 she goes. So that's a sort of a brief world. It's bad enough in the world right now, isn't it? Recap of the world's news.
 
-I wrote a book with Whitley Strieber. It's called *The Coming Global Superstorm*. And when Whitley and I wrote this, we envisioned by looking ahead. So yes, of course, it's part science and part science fiction. And it's of course the book used in part. Based in the movie is based in part. The coming movie, *The Day After Tomorrow*, it's called. You can see the trailer if you haven't seen it yet. It's based in part on this book, which many, of course, dismissed as science fiction, environmental scare stuff. Anyway, in the premise, if you those of you who have the book, just turn to the inside cover, and in *The Coming Global Superstorm*, we have this paragraph right there on the inside cover. What will trigger it? Meaning the coming global superstorm. What will trigger it? Let me read from that one paragraph. Global warming is about to cause the North Atlantic Current, which pumps warm water into the Arctic, to suddenly drop to a more southerly route. This will cause an explosive change in climate, spawning a massive storm, as cold Arctic air is freed to pour south, clashing with overheated air in temperate zones. That's what it says in the science fiction book. Now I want to read you a story. I'm sorry we don't have it up. I did just before showtime. Phone Lex Lonehood to try and get a link up to this. But if you want to check out what I'm about to read you, you can go to the Independent.co.uk and read it because that's where the story has come from. Breaking tonight with today's date, January 25th. The Independent.co.uk. And as soon as Lex gets it, we'll get a link up there. Well, I'll tell you what, it's a pretty long story, so let's quickly take a break, bearing in mind what I just read to you from our book, *The Coming Global Superstorm*. Keeping that in mind, we'll be right back.
+I wrote a book with Whitley Strieber. It's called *The Coming Global Superstorm*. And when Whitley and I wrote this, we envisioned by looking ahead. So yes, of course, it's part science and part science fiction. And it's of course the book used in part. Based in the movie is based in part. The coming movie, *The Day After Tomorrow*, it's called. You can see the trailer if you haven't seen it yet. It's based in part on this book, which many, of course, dismissed as science fiction, environmental scare stuff. Anyway, in the premise, if you those of you who have the book, just turn to the inside cover, and in *The Coming Global Superstorm*, we have this paragraph right there on the inside cover. What will trigger it? Meaning the coming global superstorm. What will trigger it? Let me read from that one paragraph. Global warming is about to cause the North Atlantic Current, which pumps warm water into the Arctic, to suddenly drop to a more southerly route. This will cause an explosive change in climate, spawning a massive storm, as cold Arctic air is freed to pour south, clashing with overheated air in temperate zones. That's what it says in the science fiction book. Now I want to read you a story. I'm sorry we don't have it up. I did, just before showtime, phone Lex Lonehood to try and get a link up to this. But if you want to check out what I'm about to read you, you can go to the `independent.co.uk` and read it because that's where the story has come from. Breaking tonight with today's date, January 25th. The `independent.co.uk`. And as soon as Lex gets it, we'll get a link up there. Well, I'll tell you what, it's a pretty long story, so let's quickly take a break, bearing in mind what I just read to you from our book, *The Coming Global Superstorm*. Keeping that in mind, we'll be right back.
 
 [00:08:01] Art Bell:  
-Once again, this story that I'm about to read you, breaking in the last couple of hours from the Independent.co.uk. Headline is, "Global warming will plunge Britain into new ice age within decades." Listen to this: Britain is likely to be plunged into an ice age within our lifetime by global warming, new research suggests. It always begins that way, new research suggests. A study which is being taken seriously by top government scientists has uncovered a change of, quote, "remarkable amplitude," end quote, in the circulation of the waters of the North Atlantic. Now, this, you're just hearing about this, a remarkable, let's see, use their words, "a change of remarkable amplitude." Similar events in prehistory are known to have caused sudden flips of the climate, bringing ice ages to northern Europe within a few decades. The development described as, quote, "the largest and most dramatic oceanic change ever measured in the era of modern instruments," end quote, by the U.S. Woods Hole Oceanographic Institute, very well respected, which led the research, threatens to turn off the Gulf Stream, which keeps Europe's weather mild. Turn it off, folks. If that happens, Britain and northern Europe are expected to switch abruptly to the climate of Labrador, which is on the same latitude, bringing a nightmare scenario where farmland turns to tundra and winter temperatures drop below minus 20 degrees centigrade. Much heralded cold snap predicted for the coming weeks would seem balmy by comparison. A report by the International Geosphere-Biosphere Program in Sweden, launched by Nobel Prize winner Professor Paul Crutzen and other top scientists, warned last week that pollution threatened to trigger quote trigger changes with catastrophic consequences end quote like these.
+Once again, this story that I'm about to read you, breaking in the last couple of hours from the `independent.co.uk`. Headline is, "Global warming will plunge Britain into new ice age within decades." Listen to this: Britain is likely to be plunged into an ice age within our lifetime by global warming, new research suggests. It always begins that way, new research suggests. A study which is being taken seriously by top government scientists has uncovered a change of, quote, "remarkable amplitude," end quote, in the circulation of the waters of the North Atlantic. Now, this, you're just hearing about this, a remarkable, let's see, use their words, "a change of remarkable amplitude." Similar events in prehistory are known to have caused sudden flips of the climate, bringing ice ages to northern Europe within a few decades. The development described as, quote, "the largest and most dramatic oceanic change ever measured in the era of modern instruments," end quote, by the U.S. Woods Hole Oceanographic Institute, very well respected, which led the research, threatens to turn off the Gulf Stream, which keeps Europe's weather mild. Turn it off, folks. If that happens, Britain and northern Europe are expected to switch abruptly to the climate of Labrador, which is on the same latitude, bringing a nightmare scenario where farmland turns to tundra and winter temperatures drop below minus 20 degrees centigrade. Much heralded cold snap predicted for the coming weeks would seem balmy by comparison. A report by the International Geosphere-Biosphere Program in Sweden, launched by Nobel Prize winner Professor Paul Crutzen and other top scientists, warned last week that pollution threatened to trigger quote trigger changes with catastrophic consequences end quote like these.
 
 Scientists have long expected that global warming could, paradoxically (and it does seem that way, I know), cause a devastating cooling in Europe by disrupting the Gulf Stream, which brings as much heat to Britain in winter as the sun, as does our sun. The U.S. National Academy of Sciences has even described such abrupt, dramatic changes as "likely." But until now, it has been thought this would be at least a century away. The new research by scientists at the Center for Environmental Fisheries and Agricultural Science at Lowestoft and Canada's Bedford Institute of Oceanography, as well as Woods Hole, indicate that this may already be beginning to happen, Dr. Ruth Curry, the study's lead scientist, says, quote, "This has the potential to change the circulation of the oceans significantly in our lifetime. Northern Europe will likely experience a significant cooling." Robert Gagosian, the director of Woods Hole, considered one of the world's leading oceanographic institutes, said, quote, "We may be approaching a threshold that would shut down the Gulf Stream and cause abrupt climate changes. Even as the Earth as a whole continues to warm gradually, large regions may experience a precipitous and disruptive shift into colder climates."
 
@@ -172,7 +172,7 @@ Of course, yeah. Anyways, we got out there and we were attempting to follow the 
 Now I'm sure this will all ends well. That ends well, and I'm hoping this does end well. But right now is beginning to sound like a Darwin Award story. Continue, please.
 
 [00:31:15] Caller 2:  
-Right. Anyways, we tried to flank them, so we spaced out and crouched down. They appeared to be going right between us, from what I saw. It was it's hard explain. It looked like the shat a shadow, like when you see people's shadows walking on the ground.
+Right. Anyways, we tried to flank them, so we spaced out and crouched down. They appeared to be going right between us, from what I saw. It was it's hard explain. It looked like a shadow, like when you see people's shadows walking on the ground.
 
 [00:31:36] Art Bell:  
 Yes,
@@ -184,16 +184,16 @@ It appeared like their shadows on the ground were standing straight up and they 
 So that's all there was of them. So what did you do?
 
 [00:31:45] Caller 2:  
-I stayed where I was. We were going to jump out, put our lights on them, but I stayed where I was. I was pretty scared, and my brother was too. He didn't jump out, and we just walked watched it watched them walk through. I say it or them. I don't. My-
+I stayed where I was. We were going to jump out, put our lights on them, but I stayed where I was. I was pretty scared, and my brother was too. He didn't jump out, and we just walked watched it watched them walk through. I say it or them. I don't know.
 
 [00:32:00] Art Bell:  
-Sure that a troop of shadow people.
+It's a troop of shadow people.
 
 [00:32:03] Caller 2:  
-Sorry, it looked like a group of. Anyways, we stayed exactly where we were. I heard my brother with one. We have a call to each other, so I went over to him, and he was scared so bad he just didn't know what to do, but we wound up standing there and talking about it, you know, trying to say we had too many beers or what's going on here. And another group came through, and
+Sorry, it looked like a group of them. Anyways, we stayed exactly where we were. I heard my brother whistling. We have a call to each other, so I went over to him, and he was scared so bad he just didn't know what to do, but we wound up standing there and talking about it, you know, trying to say we had too many beers or what's going on here. And another group came through, and
 
 [00:32:26] Art Bell:  
-Another group, another group of shadow people.
+Another group, another group of shadow people?
 
 [00:32:28] Caller 2:  
 Yeah, and it was a much, much larger group this time. It was like standing in the brush, it was like almost like a wave of water. You could like feel and see.
@@ -399,7 +399,7 @@ I'm okay, sir. Where? What's your first name?
 Dan.
 
 [00:46:16] Art Bell:  
-All right, Dan. What's
+All right, Dan. What's up?
 
 [00:46:17] Caller 5 (Dan):  
 Phoenix. Going back to, say, 1960, I've been concerned about what we're talking about now, and it's always been kind of on my mind, and just to that has to do, and later on, I'm reading Cayce's predictions about Earth changes. And one of the end, he without getting into the Earth changes, one of at the very end, he says that the northern part of Europe will change within a twinkling of an eye, which is fast.
@@ -483,7 +483,7 @@ Okay, the U.S. yes, U.S. Woods Hole Oceanographic Institute, you know, very well
 Okay.
 
 [00:52:23] Art Bell:  
-So, what do you think our government and your government in Canada would do to aid a Europe suddenly unable to sustain human life.
+So, what do you think our government and your government in Canada would do to aid a Europe suddenly unable to sustain human life?
 
 [00:52:35] Caller 6 (Sally):  
 Well, when you say freeze over,
@@ -498,10 +498,10 @@ And there'd be sort of ice all over the place, or something.
 Sort of, yes.
 
 [00:52:45] Caller 6 (Sally):  
-Well, I mean, I don't know about this country here because we're. Our government seems to be so broke all the time. And so
+Well, I mean, I don't know about this country here because we're. Our government seems to be so broke all the time.
 
 [00:52:55] Art Bell:  
-You're saying Canada couldn't really chip in big time.
+And so you're saying Canada couldn't really chip in big time?
 
 [00:52:57] Caller 6 (Sally):  
 Well, what, for instance, what could they do? Could they to?
@@ -510,10 +510,10 @@ Well, what, for instance, what could they do? Could they to?
 Well, you could open your borders, and you could allow
 
 [00:53:06] Caller 6 (Sally):  
-People to come
+People to come in.
 
 [00:53:06] Art Bell:  
-In millions of Europeans who won't have a place to live to come in.
+Millions of Europeans who won't have a place to live to come in.
 
 [00:53:11] Caller 6 (Sally):  
 But would they come over the Atlantic by boat, or how would they come over? Because
@@ -762,13 +762,7 @@ Well,
 I have a phobia. I know I do about that. I don't like shots. I used to give them in the military and the Air Force.
 
 [01:03:24] Caller 10 (Barry):  
-You'd be surprised how many people have a fear of needles. Try acupuncture because their pain is so bad.
-
-[01:03:29] Art Bell:  
-But
-
-[01:03:31] Caller 10 (Barry):  
-What I wanted to do is relate two stories to you about Chinese medicine and how they think.
+You'd be surprised how many people have a fear of needles, try acupuncture because their pain is so bad. But what I wanted to do is relate two stories to you about Chinese medicine and how they think.
 
 [01:03:35] Art Bell:  
 Okay, very quickly because we're about out of time here.
@@ -1065,7 +1059,7 @@ Yes.
 About global warming, it's not happening. It's cold up here.
 
 [01:15:13] Art Bell:  
-Yeah. Yeah. Yeah. When the weather warms up, so you're the kind of guy who thinks that because it it's cold, which how cold is it in Cleveland, by the way?
+Yeah. Yeah. Yeah. When the weather warms up, so you're the kind of guy who thinks that because it's cold, which how cold is it in Cleveland, by the way?
 
 [01:15:25] Caller 14 (Mike):  
 About 17 degrees in the teens.
@@ -1373,7 +1367,7 @@ It did sound like, by comparison, the rest of the United States would suffer vir
 Right, right, and that's a presumption, you know, because they didn't say anything about it. Doesn't really mean that they're, you know,
 
 [01:30:55] Art Bell:  
-For example, sir, California is what twenty percent of the U.S. economy.
+For example, sir, California is what, 20% of the U.S. economy?
 
 [01:31:00] Caller 19:  
 True.
@@ -1484,10 +1478,10 @@ Ah, the third thing is we should send underground places where people can live b
 Well, at least they're ideas.
 
 [01:35:43] Caller 20 (Esther):  
-Yeah. And
+Yeah.
 
 [01:35:43] Art Bell:  
-A lot more people are going to have to start thinking of things. I'm not sure you could stir the current enough with ships, so I'm not sure about that one. The underground facilities. Well, maybe in some parts of the world, if they were to begin now, that might be some kind of option. But I mean, what kind of life could it be under there?
+And a lot more people are going to have to start thinking of things. I'm not sure you could stir the current enough with ships, so I'm not sure about that one. The underground facilities. Well, maybe in some parts of the world, if they were to begin now, that might be some kind of option. But I mean, what kind of life could it be under there?
 
 [01:36:05] Caller 20 (Esther):  
 Well, better than no life.
@@ -1604,13 +1598,19 @@ That's what I'm thinking. Another thing that's happened where we just moved out 
 Well, then you were probably abducted.
 
 [01:40:30] Caller 21 (Morris):  
-Yep, and I got one other thing to talk about. We call it the luchero.
+Yep, and I got one other thing to talk about. We call it the loup-garou.
 
 [01:40:37] Art Bell:  
 The what?
 
 [01:40:37] Caller 21 (Morris):  
-The luchero. What's that? Teachers have seen it. Kids all over us see it. They say it lived under a bridge when I was living in Green. Okay, now I moved. Oh, a hundred miles north, and yet there's still some there.
+The loup-garou.
+
+[01:40:40] Art Bell:  
+What's that?
+
+[01:40:41] Caller 21 (Morris):  
+Teachers have seen it. Kids all over have seen it. They say it lived under a bridge when I was living in Greene. Okay, now I moved. Oh, a hundred miles north, and yet there's still some there.
 
 [01:40:56] Art Bell:  
 What? What? What is it?
@@ -1865,7 +1865,7 @@ Yeah. The idea of sitting down and watching TV and seeing a sports game may be o
 Yes, our entire understanding of life as it is right now, in ten years, it's hard to think of it. You know, it's hard to think of it. But in ten years or less, it could all be gone, and these would be what would be taught in the history books as good old days, you know, before it happened.
 
 [01:52:37] Caller 24 (Daniel):  
-Yeah. Well, I remember some of the good old days of the past, and they weren't so good old. And so, I don't know. Like I said, it's going to be it's going to be the lucky few, and a lot of adaptation all at the same time. Basically, we're going to learn to help ourselves.
+Yeah. Well, I remember some of the good old days of the past, and they weren't so good old. And so, I don't know. Like I said, it's going to be the lucky few, and a lot of adaptation all at the same time. Basically, we're going to learn to help ourselves.
 
 [01:52:54] Art Bell:  
 Well, then a lot of people are in a lot of trouble.
@@ -1895,7 +1895,7 @@ Right on the hill, up over Edwards Air Force Base.
 Yes, sir.
 
 [01:53:34] Caller 25 (John):  
-Actually, before I get into that, real quick, I just wanted to say, you know, I can't remember if it was you or George who said who reported about 25 percent of the world's species being gone.
+Actually, before I get into that, real quick, I just wanted to say, you know, I can't remember if it was you or George who said who reported about 25% of the world's species being gone.
 
 [01:53:44] Art Bell:  
 That would have been me.
@@ -1958,10 +1958,10 @@ Yep, I don't know.
 Symptom or something.
 
 [01:56:40] Art Bell:  
-I do not know. Although
+I do not know.
 
 [01:56:42] Caller 26 (Mitzi):  
-I have an incubus story. Oh. Yeah. It. It's true, and I know it's true because my friend had the same experience the day after I did. I woke up with this Max Schreck thing on my back. I didn't actually see it, but I knew it was there.
+Also, I have an incubus story. Oh. Yeah. It. It's true, and I know it's true because my friend had the same experience the day after I did. I woke up with this Max Schreck thing on my back. I didn't actually see it, but I knew it was there.
 
 [01:56:59] Art Bell:  
 This what thing?
@@ -1979,10 +1979,10 @@ But I couldn't actually see it. But I knew it was there, and it squeaked my eye.
 And what is it you think was on your back?
 
 [01:57:42] Caller 26 (Mitzi):  
-I think it was a malicious spirit
+I think it was a malicious spirit of some kind.
 
 [01:57:44] Art Bell:  
-You think would have happened to you had you not been alert?
+And what do you think would have happened to you had you not been alert?
 
 [01:57:51] Caller 26 (Mitzi):  
 It probably would have come back, or if I hadn't become conscious, it was like a deep-down instinct to get it off, you know, to make it leave. And I just kind of.
@@ -2168,16 +2168,16 @@ Oh, many will.
 Well, I just wanted to say I remember a rather infamous radio show host a few weeks ago, saying he would rather stick his head in the sand and die twitching than give up beef.
 
 [02:06:06] Art Bell:  
-Ah, yes, that would have been that would have been me.
+Ah, yes, that would have been me.
 
 [02:06:10] Caller 28 (Sheila):  
-Yeah, that
+Yeah.
 
 [02:06:10] Art Bell:  
-Would have been me. Oh, that's quite true.
+That would have been me. Oh, that's quite true.
 
 [02:06:13] Caller 28 (Sheila):  
-You can understand how people would rather just sort of. I don't want to know. I I'm just going to carry on.
+You can understand how people would rather just sort of. I don't want to know. I'm just going to carry on.
 
 [02:06:20] Art Bell:  
 Oh, you mean my eating continual eating of burgers? Yes. Oh, yes, yes, yes. It's true.
@@ -2216,10 +2216,10 @@ It's soy.
 Yeah.
 
 [02:07:11] Art Bell:  
-It's soy. It's and your mouth is ready for chocolate, and you got soy and
+It's soy. It's and your mouth is ready for chocolate, and you got soy.
 
 [02:07:16] Caller 28 (Sheila):  
-Yuck. I also love chocolate.
+And yuck! I also love chocolate.
 
 [02:07:20] Art Bell:  
 Well, try and imagine having your mouth and your taste buds and your tongue ready for chocolate, and you bite down and it's soy.
@@ -2288,10 +2288,10 @@ Of course,
 That's where we are. What I think is happening, and I think I read somewhere, either Scientific American or I saw it on PBS, that the Earth's magnetic field is reversing itself slowly, and we're in the process of that transition. And it's happened, you know, time after time. But we this is the first time we're probably going to be able to experience it.
 
 [02:12:36] Art Bell:  
-Well, the magnetic pole is wandering, but there's no sign yet that it's going to flip. That would be that be very unsettling, and would bring with it a lot of undesirable things.
+Well, the magnetic pole is wandering, but there's no sign yet that it's going to flip. That would be very unsettling, and would bring with it a lot of undesirable things.
 
 [02:12:49] Caller 29 (Doug):  
-Because some scientists have said that the because it's slowing down the whole magnetic sphere is slowing down that things are happening you know like with the poles the ozone layers and I think you know the solar activity the increased solar activity we're seeing more of it I guess bombard Earth because the magnetosphere can't protect us like it used to.
+Because some scientists have said that the because it's slowing down the whole magnetosphere is slowing down that things are happening you know like with the poles the ozone layers and I think you know the solar activity the increased solar activity we're seeing more of it I guess bombard Earth because the magnetosphere can't protect us like it used to.
 
 [02:13:18] Art Bell:  
 Well,
@@ -2456,10 +2456,10 @@ It was good dessert.
 This is Randall up in Reno.
 
 [02:19:26] Art Bell:  
-Yes.
+Yes, sir.
 
 [02:19:26] Caller 32 (Randall):  
-Thinking instead of everybody worrying about what's going to happen if it does turn out very badly for us. Why don't we think of now doing some hydroponic farming, vacuum-sealing food supplies and that.
+I'm thinking, instead of everybody worrying about what's going to happen if it does turn out very badly for us. Why don't we think of now doing some hydroponic farming, vacuum-sealing food supplies and that.
 
 [02:19:39] Art Bell:  
 Now, those are some good ideas,
@@ -2720,7 +2720,7 @@ This is Vince calling you from snowy, frozen Denver. Listening to you on KHOW.
 Welcome.
 
 [02:37:34] Caller 38 (Vince):  
-Thank you. Before I get to my subject, I just want to say, as far as your pink continent freezing over, if that happens,
+Thank you. Before I get to my subject, I just want to say, as far as European continent freezing over, if that happens,
 
 [02:37:41] Art Bell:  
 Yes,
@@ -2792,7 +2792,7 @@ In the midst of all this, and the last caller brought up a really interesting po
 Yes.
 
 [02:40:23] Caller 39:  
-And the last thing we need to consider is whether or not we're going to take other populations because there could be corporate collapses and goal standards going up and other things going on.
+And the last thing we need to consider is whether or not we're going to take other populations because there could be corporate collapses and gold standards going up and other things going on.
 
 [02:40:38] Art Bell:  
 All of that is correct, and more.
@@ -2846,7 +2846,7 @@ And it reminded me of an American author whose name I apologize, I can't remembe
 What were some of the suggestions for, in some way, lessening the problem?
 
 [02:43:21] Caller 40:  
-One of the things he suggested was geothermals, using geothermal as an energy source. Another was sort of plexiglass micro environments domes.
+One of the things he suggested was geothermals, using geothermal as an energy source. Another was sort of plexiglass micro-environments under domes.
 
 [02:43:38] Art Bell:  
 Yes, domes.
@@ -2894,10 +2894,10 @@ Right. The reason I ask it that way was I know that it takes quite a while for j
 Well, again, Woods Hole, yeah, Woods Hole said the development described as, quote, their words, "the largest and most dramatic oceanic change ever measured in the era of modern instruments."
 
 [02:46:08] Caller 40:  
-Exactly. Yeah. Well, I'm just thinking that yes, if this were known to the government prior to the announcement, then surely we might be able to back engineer what's been going on in terms of actions taken by our
+Exactly. Yeah. Well, I'm just thinking that yes, if this were known to the government prior to the announcement, then surely we might be able to back engineer what's been going on in terms of actions taken by our government.
 
 [02:46:30] Art Bell:  
-I have no way of knowing, for example, how long they've known these new figures, and I just I have no way of knowing. You're right about that. I mean, there could have been consideration going on for some time now. How do you think? I'll ask you too because it's really a cool question. Now, now that this is out, how do you think the mass media will or won't deal with it?
+Yes, I have no way of knowing, for example, how long they've known these new figures, and I just I have no way of knowing. You're right about that. I mean, there could have been consideration going on for some time now. How do you think? I'll ask you too because it's really a cool question. Now, now that this is out, how do you think the mass media will or won't deal with it?
 
 [02:46:59] Caller 40:  
 I come up short there. I apologize. I used to think I understood that the media was there to make sure that the public were informed, and I beginning to wonder that's or informed with the truth. I mean, we can make intelligent decisions about ourselves and our lives in the world.
