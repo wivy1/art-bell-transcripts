@@ -869,7 +869,7 @@ And in that case, you know, we're kind of barking up the wrong tree, looking for
 Okay, fairly said. Hold on, we're at the bottom of the hour. We'll be right back. I'm Art Bell, and this, of course, is Coast to Coast AM. SETI is the topic.
 
 [01:05:12] Ross Mitchell:  
-From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, caller at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [01:06:39] Art Bell:  
 Once again, here I am. We've got the real thing with us tonight, Seth Shostak, actually Doctor Seth Shostak from the SETI Institute in Mountain View, California. And just so you know, though we're not using the formal a manner of address, he does indeed have a doctorate in astronomy from the California Institute of Technology. So as I said, you're listening to the real thing. The parallels so far to the movie Contact are absolutely remarkable. And I've got some news for Seth in a moment. All right, back now to our guest, Seth. I've got some rather remarkable news for you. Even though you got that very mean fax, I've got a million faxes sitting here that are supportive. Moreover, we do a guest credibility poll website, and you're scoring the highest of any guest we've ever had so far who's taken this test with like an 88. So I mean, they really, really like you a lot.
@@ -1487,7 +1487,7 @@ Yeah, you would be in the best of all worlds, right? You would move all these an
 But that'd take a hell of a budget. All right, we'll be right back. Seth, stay where you are. This is Coast to Coast AM.
 
 [01:45:49] Ross Mitchell:  
-To talk with Art Bell in the Kingdom of Nye. From outside the U.S., first dial your access USA, then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard Line at area codes 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
+To talk with Art Bell in the Kingdom of Nye. From outside the U.S., first dial your access number to the USA, then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard Line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [01:47:05] Art Bell:  
 It is, and we have a real SETI astronomer as a guest, Seth Shostak, and he is questions for you, so if you have one, come now.   All right, back now to Seth. And Seth, I know you have a book. You have written a book called Sharing the Universe.
@@ -1976,7 +1976,7 @@ Yeah, yeah, QRM from satellites. That's right. Interference. Well, actually, I'm
 All right, we'll be right back.
 
 [02:26:15] Ross Mitchell:  
-To talk with Art Bell in the Kingdom of Nye, from East of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First line callers may reach Art at area code 702-727-1222, and you may call Art on the Wild Card Line at area code seven zero two seven two seven ninety five. To reach Art from outside the U.S., first dial your access number to the U.S.A., then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
+To talk with Art Bell in the Kingdom of Nye, from East of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the Wild Card Line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A., then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [02:29:31] Art Bell:  
 The magic bullet. You got the signal. No doubt about it. You've got it. You've confirmed it. You said the protocols would suggest that you would first confirm, which I'm assuming you now have already done. Then you would contact the government. You would contact the public.
