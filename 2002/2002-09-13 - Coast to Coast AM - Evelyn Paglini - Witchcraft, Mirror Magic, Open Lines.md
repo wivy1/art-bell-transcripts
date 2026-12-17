@@ -542,10 +542,10 @@ I would design a ritual that would attract to you the opportunities, colleagues,
 Well, okay, so then here we are. In achieving that goal, I would have to walk over quite a number of bodies. In other words, well, for my good fortune, somebody else who is expecting or hoping for that same good fortune would not have it.
 
 [00:53:58] Evelyn Paglini:  
-Correct. Is correct. It gives you the edge.
+Correct. That is correct. It gives you the edge. It certainly does.
 
 [00:54:04] Art Bell:  
-It certainly does. So, you know, arguably, then I, you know, I'm not sure that fits in with the pure godly way because you're going to go tromping over some people to get where you want to go, and there's going to be some negative effects.
+So, you know, arguably, then I, you know, I'm not sure that fits in with the pure godly way because you're going to go tromping over some people to get where you want to go, and there's going to be some negative effects.
 
 [00:54:22] Evelyn Paglini:  
 But you can see, you don't have to tromp over a person. What you can do is open a door for them to find something that is going to be very satisfying, very rewarding, helping them achieve their goals.
@@ -1685,7 +1685,13 @@ Yes, and we're going to go through it for years. So I would suggest people reall
 Yeah, that's what the government's been telling us too. East of the Rockies, you're on the air with Evelyn Paglini. Good morning.
 
 [02:18:32] Caller 10 (Sam):  
-Good morning. Hi, Evelyn. Yes. My name is Sam.
+Good morning. Hi, Evelyn?
+
+[02:18:34] Evelyn Paglini:  
+Yes.
+
+[02:18:35] Caller 10 (Sam):  
+My name is Sam.
 
 [02:18:37] Art Bell:  
 Hello, Sam.
