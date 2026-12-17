@@ -397,10 +397,10 @@ It would be a mess because you forget it's not just our government. There's enou
 [00:41:12] Art Bell:  
 And it would leak actually pretty soon. I mean, if 2003 is the real date, then it would begin leaking. Which, you know, we have sort of pre-leaks right now, right? But then you'd get big leaks, and then they'd get so big that they'd have to say, Yeah, it's true.
 
-[00:42:08] Ross Mitchell:  
+[00:42:08] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast on WPRO.
 
-[00:42:13] WPRO Announcer:  
+[00:42:13] WPRO Announcer (recording):  
 Weekday mornings at five, the WPRO Morning News has everything you need to start the day on AM 630 WPRO.
 
 [00:42:19] Art Bell:  
