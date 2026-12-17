@@ -463,10 +463,10 @@ Them. Yeah, indeed, God bless them. Listen, country music in general. What's hap
 Oh, it's growing. It's there. I have never yet met anybody who became a country music fan and then left it. So anybody who was one fifty years ago is still one today. He may not be able to turn on the radio and hear his kind of country music, but he's still a fan. And then there's the new fans who have picked up their heroes along the way. You know, from Alan Jackson, Garth Brooks, all these guys. There's millions and millions of new fans out there. So I see the country music is healthy as ever been, or healthier.
 
 [00:35:11] Art Bell:  
-So that means there's a lot of new blood coming in. In other words, there's there's another Willie Nelson out out there.
+So that means there's a lot of new blood coming in. In other words, there's there's another Willie Nelson out out there somewhere.
 
 [00:35:18] Willie Nelson:  
-Someone? Oh, not. Well, there's the you know somewhere out there. There's you know a whole lot of guys headed toward Nashville. You know, with a pickup truck full of songs. Some of them will be great.
+I hope not. Well, there's the you know somewhere out there. There's you know a whole lot of guys headed toward Nashville. You know, with a pickup truck full of songs. Some of them will be great.
 
 [00:35:33] Art Bell:  
 What do you say to those people? You know, I I encounter people wanting to be in my business all the time, and I'm always kind of at a loss to tell them or to advise them. And I'm sure you get a million people ask you that question, so maybe you can answer a million questions at once. Now, somebody who wants to be a Willie Nelson someday, at least from a career point of view, what do you tell them?
