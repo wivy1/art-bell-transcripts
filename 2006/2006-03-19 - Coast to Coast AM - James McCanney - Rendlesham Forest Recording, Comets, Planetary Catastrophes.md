@@ -2313,13 +2313,13 @@ Yes.
 My question is this: What? How long did it take nature to create oil?
 
 [02:26:24] Art Bell:  
-Huh? And is it from old dinosaur carcasses? Well, I
+Huh? And is it from old dinosaur carcasses?
 
 [02:26:28] Caller 22 (Hal):  
-Don't care about
+Well, I don't care about that.
 
 [02:26:29] Art Bell:  
-That. Well, I do. I do. So how long?
+Well, I do. I do. So how long?
 
 [02:26:32] James McCanney:  
 The the oil, literally, comes from the tail of comets. When we pass through these comet tails, it might take up to a month, where we actually are passing through. The ancients talk about the hail of brimstone and naphtha, the burning naphtha coming in from outer space, and that occurred at the time of the great flood, which also came in from the water came from outside the planet. But to answer your question, the hydrocarbons form relatively quickly in outer space, and this is a whole branch of chemistry. The water in the comet tail forms when hydrogen and oxygen molecules form the water molecule in outer space. And this is a whole branch of chemistry, forming these, for example, hydrocarbon chains up to crude oil. In the chemistry of oil, in general, you just have hydrocarbon chains. So methane and propane and all of these different things we break out of oil are smaller hydrocarbon chains. But the big ones, the crude oil, the black oil, is built up in outer space, and it doesn't
