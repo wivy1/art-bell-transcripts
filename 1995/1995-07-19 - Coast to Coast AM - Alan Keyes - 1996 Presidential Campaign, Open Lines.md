@@ -5,7 +5,7 @@
 **Topics:** 1996 Presidential Campaign, Open Lines  
 
 [00:00:25] Art Bell:  
-From the High Desert and the Great American Southwest, and great it is in a beautiful night. I bid you welcome from Tahiti in the Hawaiian Islands, east to the Caribbean and the U.S. Virgin Islands, north to we believe the North Pole, and south down into northern South America. This is Coast to Coast AM. I calculated, even though the borders have extended, we still were in and out of overcoasts. So I guess it works.
+From the High Desert and the Great American Southwest, and great it is, and a beautiful night. I bid you welcome from Tahiti and the Hawaiian Islands, east to the Caribbean and the U.S. Virgin Islands, north to we believe the North Pole, and south down into northern South America. This is Coast to Coast AM. I calculated, even though the borders have extended, we still were in and out of overcoasts. So I guess it works.
 
 Hi, everybody, welcome to the program. Five hours of uninterrupted live, unscreened talk radio - the most dangerous type and the most fun. We're going to start with something a little bit different this morning.
 
