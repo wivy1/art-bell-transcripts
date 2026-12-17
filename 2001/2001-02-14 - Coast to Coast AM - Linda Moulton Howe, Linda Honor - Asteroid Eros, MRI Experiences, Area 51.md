@@ -175,7 +175,7 @@ Thank you.
 [00:21:15] Art Bell:  
 Take care, Linda. That's Linda Moulton Howe, a reporter on this program and Dreamland for a long, long time. All right. Coming up in a moment, I've got some news for you, and we're going to open the lines. Then in the next half hour, I've got another guest for a short while on the subject of MRI, and then I have no idea what the hell is going to happen. That's about how it's going to go. I'm Art Bell. This is Coast to Coast AM.
 
-[00:27:01] Ross Mitchell:  
+[00:27:01] Ross Mitchell (recording):  
 Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [00:27:33] Art Bell:  
@@ -361,8 +361,8 @@ My privilege. Thank you so much for inviting me.
 [01:16:18] Art Bell:  
 Take care, and good night. All right. Well, she certainly went out on a limb for us, didn't she? Said about as much as she could under the circumstances. I've got a couple of faxes that I want to read from people who work around MRIs and have heard stories, and then we're going to open the phone lines. And who knows what comes this night? From the high desert, in the dark, this is Coast to Coast AM.
 
-[01:21:53] Ross Mitchell:  
-Eight eight two five five. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+[01:21:53] Ross Mitchell (recording):  
+Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:22:24] Art Bell:  
 Hey, listen to me very carefully. Thursday night on Fox, there's going to be special about whether we really went to the moon or not, whether the whole thing was fake. That's Thursday on Fox. I think it's about nine o'clock at night. I don't know. Check your local TV guide. That's something we might talk about, so you might want to take a look at that special Thursday night, Fox. Did we really go to the moon? All right, coming up in a moment. We're going to open it up, and it's a who knows what's going to happen kind of night. Looking for people with MRI experience, technicians, people who've had them and seen things, people around large electromagnetic fields in general, strange encounters of the time kind, close encounters of the fourth time. Dimensional encounters and Area 51 employees. So we're really throwing it open here for just about anything. We can open the lines, and that's what's coming directly ahead. So stay right where you are.
@@ -1201,8 +1201,8 @@ Yeah.
 [02:11:14] Art Bell:  
 All right. Hold on. One of those machines where you sit there and you know you go around real fast and your lips begin to get plastered backwards and your eyes and your whole face begins to get pushed back and then you pass out and vomit. Otherwise, you have a great time. This is Coast to Coast AM. Back in a few.
 
-[02:17:10] Ross Mitchell:  
-Nye from west of the Rockies at 1-800-618-8255. East of the Rockies. 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+[02:17:10] Ross Mitchell (recording):  
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies. 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:17:43] Art Bell:  
 I'm still thinking about 2.4 megawatts at 180 cycles. You know, you could melt anything in that, including probably souls. We're talking about all manners of entities tonight. MRIs, strange encounters of the time kind, dimensional encounters, those encounters of the fourth kind, and people who have been around, worked around, Area 51 here in Nevada. Ah, there's something about sax. It kind of strokes my soul, you know. Anyway, that's what we're taking tonight. So if you have a story for us, an interesting story, hop on the lines and let's have at it.
@@ -1825,7 +1825,7 @@ I will do.
 [03:06:21] Art Bell:  
 Take care. Don't touch that dial. We'll be right back.
 
-[03:11:49] Ross Mitchell:  
+[03:11:49] Ross Mitchell (recording):  
 Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [03:12:23] Art Bell:  
