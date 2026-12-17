@@ -5,7 +5,7 @@
 **Topics:** Remote Viewing, Solar Killshot  
 
 [00:00:29] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever the time zone. All twenty five of them covered like a blanket by this program, Coast to Coast AM. I'm Art Bell. My honor to be with you through this weekend as we explore some fascinating avenues tonight. The Honorable Doctor Doom will be here. It is never boring. Maybe many things, but boring it never is when Major Ed Dames is on the radio. Remarkable man. He's the world's foremost remote viewing teacher, and I've got a full copy. I've said this so many times of his military record. He did exactly what he says he did for the secret CIA-funded remote viewing program that went on for twenty years in this country. And if you listen tonight, you will see why they call him Doctor Doom. Let's look around the world very briefly. We'll have open lines this hour shortly. The commission investigating the September 11 attacks will recommend, get this folks, a new cabinet-level post to oversee the nation's 15 intelligence agencies and control their budgets. Say two people familiar with the panel's final report. Oh man, the report to be released Thursday makes the case for a director of national intelligence by detailing intelligence failures by the CIA, FBI, and others that enabled the September 11 terrorist attacks to occur. They say the two would only speak on condition of anonymity. Yeah, I bet, because the report has not been made public yet. This is going to be one big fight, and I mean really a big fight. Now the reason I say that is because our nation's intelligence agencies are nothing if not competitive, jealous, and in constant combat with each other. So for one entity to oversee and control all of them, including their budgets, there's going to be a big fight. A suicide car bomber hit the Iraqi justice minister's convoy as he left home Saturday, killing five bodyguards but leaving Al Hassan unharmed, three people, including a police chief, died in the attacks throughout the country. So, Iraq still is not a very safe place at all for anybody. Here in Nevada, fire managers began releasing engines and air power from a fire Saturday. It was a scary one. It destroyed at least 15 homes as crews secured containment lines near the homes and made some progress to keep flames out of the Lake Tahoe Basin area. It was close, though. It was very close. Images of an American hostage being decapitated have shown up on the internet tonight. It was a site that they chose, of course, known for carrying statements of Islamic militants. The gruesome videotape appeared three days after U.S. authorities announced the search for the body of Paul M. Johnson Jr. had been called off. So they may have had a preview. A balloon ride turned into a very scary ordeal indeed for 20 people Saturday when the aircraft got stuck high above the city and then was tossed around by high wind like a pinata. It says here for about an hour and a half before rescuers finally brought it down. That must have been pretty scary. You're hanging up there in a balloon tethered and a really big storm comes along and starts to push you all around. The Danbury Federal Correctional Institute is about 20 miles from Martha Stewart's home in Connecticut, and that's where she's a going. But it will seem like a world away from her normal lifestyle if Stewart loses her appeal. She will, in all likelihood, end up in the low-security prison that is home to 13 other female inmates. Now, I'm certain because George is on the ball that there's no way you could not have heard the following during the week. But the headline from the New York Times is "Collapse of the Earth's Magnetic field accelerates. Yeah, that's right. Collapse of the Earth's magnetic field accelerates. The collapse of the Earth's magnetic field. New York Times stuff, folks, which both guards the planet and guides many of its creatures, appears to have started in earnest about 150 years ago. The New York Times is planning to report on page one. That's front page news Tuesday. Science reporter Bill Broad has filed a report, according to newsroom sources, which explains how the field strength has waned 10 percent to perhaps 15 percent so far, and this deterioration has accelerated of late, increasing debate over whether it portends a reversal of the lines of magnetic force that normally envelop our Earth. Broad explains during a reversal the main field weakens, almost vanishes, and then reappears with opposite polarity. Afterward, compass needles that normally point north will point south, and during the thousands of years of transition, much in the heavens and Earth would go askew. Broad claims quote, a reversal could knock out power grids, hurt astronauts and satellites, widen atmospheric ozone holes, send polar auroras flashing to the equator, confuse birds, fish, and migratory animals that rely on the steadiness of the magnetic field, as a navigational aid. Now that came sailing off the Drudge Report, but New York Times stuff. How about that? And then you know they didn't mention human beings in that list of mammals and birds and such that will all of a sudden have some difficulty and will not be able to function as normal. I'm sure that Homo sapiens probably will be affected in one way or the other. And in fact, as you look around you, are you can you really be sure that it has not yet begun? Now there's some big news. The sun is having its way with us right now. It began several days ago. I don't know how many of you are up on all of this. I would imagine George certainly would have covered it during the week, but huh? We're being bombarded. There began a few days ago, sort of like warning shots across the bow. Several class M flares. Those would be medium-sized flares. They were then followed by about four or five, and we're in it right now. Four or five really big X-class flares. Boom, boom, boom, boom, boom, like a machine gun. We're way on the downside of the 11-year sun cycle, where some scientists say, in a sort of contrary manner, you are liable to get, according to the last couple of cycles, bigger sunspots. Well, we're sure getting them, baby. Just like a shotgun firing at the Earth, they keep coming. It's underway right now. And then this: imagine you're in California. It's July, the middle of summer. The sun comes up early. Bright rays warm the ground. It's a great day to be outside. And then suddenly it begins to snow. Not just a little flurry, but a swirling blizzard that doesn't stop for two weeks. That's what the forecasters call unseasonable weather. It sounds incredible, but something like that just happened on our sun, and they refer to the last spate of sun flares like the ones I just described, we had. They were perhaps historical. One of them certainly was historical, being perhaps an X 28 to 48. They don't even know for sure now, but it was the monster of all times. In fact, so big that satellites had to recalibrate their instruments because it pegged them all out, boom, just like that. And I got a very very interesting email from somebody right here in Pahrump, Nevada, another ham operator, who says, "Hey, Art, just for your info, we had an extreme X-ray event this morning, July 16, at or about 6:55 a.m. Pacific time. My radiation monitor went nuts, allow me to explain. I've got a monitoring ready. I've been monitoring them since 1999. Radiation levels in this area, meaning here in Pahrump, for my own peace of mind, our normal background radiation is about 10 to 15 counts per minute, or about 0.01 millirems or rads per hour. My monitor's level of event measurement is about 3,000 counts per minute, or about 5 rads or rads an hour. The solar flare event this morning, pegged my needle far beyond the 3,000 count per minute or 5 rads per hour scale. Now I thought my meter had broken. I have two meters, both calibrated by labs. One measures alpha, beta, and gamma particles. The other, alpha, beta, and gamma particles as well as gamma rays and X rays. And I'm telling you, this event was by far the largest I've seen in five years of monitoring. Not to be an alarmist, but there is something I think we're not being told. Four rads an hour is deemed fairly unsafe for life. This event was far above that, and no one's saying a word. Perhaps you could look into it further. We are to expect another event tomorrow of the same or greater magnitude, and we certainly got it. By the way, now these stories may be related or not to what's going on on our sun. Headline: Europe plagued by snow and heat waves. Romanian death toll climbs. A lot of times we don't look outside our own borders for news. We get so little news of Europe. Extreme temperatures, which have killed at least 22 people in Romania in the space of a week now, continued to plague Europe. With Greece sweltering to a heat wave, and an open-air performance, ah, cancelled in Italy. Now you may have seen something of the story on Greece, and the reason they ran the story is because we're going to have the Olympics there, and there was a power failure in Greece, and they were sweltering. It said at the time, in over 100 degree temperatures. Four people, two of them teenage shepherds, were struck by lightning in Romania over the weekend when a heat wave that had killed at least 18 during the week gave way to hailstorms and gale force winds, according to the Interior Ministry. Fierce winds damaged 400 homes, mainly in the north, ripped up trees, cut power lines to 300 areas, while hailstorm storms destroyed 4,600 hectares, that's 11,300 acres of crops. Storms that had provoked floods and power cuts in Britain and Germany during the week turned to snow in the Bavarian mountains on Sunday. Germany's highest mountain was covered by two meters seven inches six feet seven inches of snow. After ten centimeters fell since Saturday, and the mercury dipped to an unseasonably cold minus six degrees Celsius. That's 21 degrees Fahrenheit. In Italy, the opening night of a new production there at an amphitheater was interrupted after just seven minutes because of stormy weather, leaving 12,000 people very angry. So the weather in Europe is changing faster than anywhere else. But even here in the U.S., listen to this. Mark in Bordentown, New Jersey. Art here in New Jersey, our local TV station reported that we're stuck in a typical winter weather pattern. The jet stream is shooting straight down the east, just like it normally does in the winter. This weekend, we're scheduled for a northeastern storm in the area. It'll be rain, but still, it's a winter pattern, not summer. This is weird. Even the weather person on TV was simply lost for words. I think The Day After Tomorrow is today, and I'm sure you saw this. Stephen Hawking is now backtracking a little bit after nearly 30 years of arguing that a black hole, any black hole, destroys anything and everything that falls into it, including information. Stephen Hawking is now saying, "I was wrong." And what he's suggesting now is that, in fact, a black hole would not destroy information. Information can apparently flow out of a black hole. Now, what this means to anything, I don't know. It's the kind of question that, of course, we will ask Dr. Michio Kaku when he returns. But information would not be destroyed, but rather available. So again, what does that mean? I don't know. We'll have to ask. And then I've just got a cute little thing here. I've got more, but I'll put that aside. And this is, I don't know, somebody's idea of what would be a time machine ad. If there were time machines for sale, it might go like this. Of course, the Acme Time Machine Company. You would call it Acme. Every cartoon in the world uses the Acme name, doesn't it? The Acme Time Machine Company. This is to introduce you to the Acme Time Machine. On March 3rd of 2020, we will start producing our machine, and will do so until June 23rd of 2041. We will sell these machines in units of two for safety reasons. In the rare case one should give trouble, these machines are fully guaranteed, and we will repair them free if they are shipped to us during the time we are in business. Of course, the fact that you travel with a spare-they're each only the size of a medium suitcase and weigh about 20 pounds each-means that many reasons for repair will be eliminated with common sense. For instance, if one is left where it is trampled by a dinosaur, one has only to use a spare to go back when it was left, you know, in the same spot and move it before the dinosaur steps on it. If an improvement should be made in our machine while we are building them, we will simply go back before we ship them and incorporate the improvement before we ship them the first time. Now, in the unlikely event that you have problems with one of our time machines, simply ship it to us while we're in business and we'll repair it before we sent it to you in the first place. Thus, the problem will not have happened. This policy makes our machines virtually trouble-free. Our sales terms are simple: just send us $146,386 to arrive at our location at, and I'll take that out during the time we're in business, and we will ship your machines to arrive where and when you want them. However, due to the fact that these machines can be dangerous if improperly operated, we will only ship them to you after your twenty-first birthday and not before. As you can see, our terms allow you to have our machines shipped to you long before you pay for them. Also, another protection for you is that if you travel back in time and something happens so that you are not born, you will not have paid for and received our machines, and thus it will not have happened, and you will indeed be born. The Acme Time Machine Company will in no way be responsible for anything caused by time travel. However, if you cause a serious problem that does not stop our business, we will return your money and refuse to ship the machines in the first place. This will save both you and the company problems. That's how there might be an advertisement for a time machine. Wildcard line, you are on the air. Good evening.
+From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever the time zone. All twenty five of them covered like a blanket by this program, Coast to Coast AM. I'm Art Bell. My honor to be with you through this weekend as we explore some fascinating avenues tonight. The Honorable Doctor Doom will be here. It is never boring. Maybe many things, but boring it never is when Major Ed Dames is on the radio. Remarkable man. He's the world's foremost remote viewing teacher, and I've got a full copy. I've said this so many times of his military record. He did exactly what he says he did for the secret CIA-funded remote viewing program that went on for twenty years in this country. And if you listen tonight, you will see why they call him Doctor Doom. Let's look around the world very briefly. We'll have open lines this hour shortly. The commission investigating the September 11 attacks will recommend, get this folks, a new cabinet-level post to oversee the nation's 15 intelligence agencies and control their budgets. Say two people familiar with the panel's final report. Oh man, the report to be released Thursday makes the case for a director of national intelligence by detailing intelligence failures by the CIA, FBI, and others that enabled the September 11 terrorist attacks to occur. They say the two would only speak on condition of anonymity. Yeah, I bet, because the report has not been made public yet. This is going to be one big fight, and I mean really a big fight. Now the reason I say that is because our nation's intelligence agencies are nothing if not competitive, jealous, and in constant combat with each other. So for one entity to oversee and control all of them, including their budgets, there's going to be a big fight. A suicide car bomber hit the Iraqi justice minister's convoy as he left home Saturday, killing five bodyguards but leaving Al Hassan unharmed, three people, including a police chief, died in the attacks throughout the country. So, Iraq still is not a very safe place at all for anybody. Here in Nevada, fire managers began releasing engines and air power from a fire Saturday. It was a scary one. It destroyed at least 15 homes as crews secured containment lines near the homes and made some progress to keep flames out of the Lake Tahoe Basin area. It was close, though. It was very close. Images of an American hostage being decapitated have shown up on the internet tonight. It was a site that they chose, of course, known for carrying statements of Islamic militants. The gruesome videotape appeared three days after U.S. authorities announced the search for the body of Paul M. Johnson Jr. had been called off. So they may have had a preview. A balloon ride turned into a very scary ordeal indeed for 20 people Saturday when the aircraft got stuck high above the city and then was tossed around by high wind like a pinata. It says here for about an hour and a half before rescuers finally brought it down. That must have been pretty scary. You're hanging up there in a balloon tethered and a really big storm comes along and starts to push you all around. The Danbury Federal Correctional Institute is about 20 miles from Martha Stewart's home in Connecticut, and that's where she's a going. But it will seem like a world away from her normal lifestyle if Stewart loses her appeal. She will, in all likelihood, end up in the low-security prison that is home to 13 other female inmates. Now, I'm certain because George is on the ball that there's no way you could not have heard the following during the week. But the headline from the New York Times is "Collapse of the Earth's Magnetic field accelerates. Yeah, that's right. Collapse of the Earth's magnetic field accelerates. The collapse of the Earth's magnetic field. New York Times stuff, folks, which both guards the planet and guides many of its creatures, appears to have started in earnest about 150 years ago. The New York Times is planning to report on page one. That's front page news Tuesday. Science reporter Bill Broad has filed a report, according to newsroom sources, which explains how the field strength has waned 10% to perhaps 15% so far, and this deterioration has accelerated of late, increasing debate over whether it portends a reversal of the lines of magnetic force that normally envelop our Earth. Broad explains during a reversal the main field weakens, almost vanishes, and then reappears with opposite polarity. Afterward, compass needles that normally point north will point south, and during the thousands of years of transition, much in the heavens and Earth would go askew. Broad claims quote, a reversal could knock out power grids, hurt astronauts and satellites, widen atmospheric ozone holes, send polar auroras flashing to the equator, confuse birds, fish, and migratory animals that rely on the steadiness of the magnetic field, as a navigational aid. Now that came sailing off the Drudge Report, but New York Times stuff. How about that? And then you know they didn't mention human beings in that list of mammals and birds and such that will all of a sudden have some difficulty and will not be able to function as normal. I'm sure that Homo sapiens probably will be affected in one way or the other. And in fact, as you look around you, are you can you really be sure that it has not yet begun? Now there's some big news. The sun is having its way with us right now. It began several days ago. I don't know how many of you are up on all of this. I would imagine George certainly would have covered it during the week, but huh? We're being bombarded. There began a few days ago, sort of like warning shots across the bow. Several class M flares. Those would be medium-sized flares. They were then followed by about four or five, and we're in it right now. Four or five really big X-class flares. Boom, boom, boom, boom, boom, like a machine gun. We're way on the downside of the 11-year sun cycle, where some scientists say, in a sort of contrary manner, you are liable to get, according to the last couple of cycles, bigger sunspots. Well, we're sure getting them, baby. Just like a shotgun firing at the Earth, they keep coming. It's underway right now. And then this: imagine you're in California. It's July, the middle of summer. The sun comes up early. Bright rays warm the ground. It's a great day to be outside. And then suddenly it begins to snow. Not just a little flurry, but a swirling blizzard that doesn't stop for two weeks. That's what the forecasters call unseasonable weather. It sounds incredible, but something like that just happened on our sun, and they refer to the last spate of sun flares like the ones I just described, we had. They were perhaps historical. One of them certainly was historical, being perhaps an X28 to 48. They don't even know for sure now, but it was the monster of all times. In fact, so big that satellites had to recalibrate their instruments because it pegged them all out, boom, just like that. And I got a very very interesting email from somebody right here in Pahrump, Nevada, another ham operator, who says, "Hey, Art, just for your info, we had an extreme X-ray event this morning, July 16, at or about 6:55 a.m. Pacific time. My radiation monitor went nuts, allow me to explain. I've got a monitoring ready. I've been monitoring them since 1999. Radiation levels in this area, meaning here in Pahrump, for my own peace of mind, our normal background radiation is about 10 to 15 counts per minute, or about 0.01 millirems or rads per hour. My monitor's level of event measurement is about 3,000 counts per minute, or about 5 rads or rads an hour. The solar flare event this morning, pegged my needle far beyond the 3,000 count per minute or 5 rads per hour scale. Now I thought my meter had broken. I have two meters, both calibrated by labs. One measures alpha, beta, and gamma particles. The other, alpha, beta, and gamma particles as well as gamma rays and X rays. And I'm telling you, this event was by far the largest I've seen in five years of monitoring. Not to be an alarmist, but there is something I think we're not being told. Four rads an hour is deemed fairly unsafe for life. This event was far above that, and no one's saying a word. Perhaps you could look into it further. We are to expect another event tomorrow of the same or greater magnitude, and we certainly got it. By the way, now these stories may be related or not to what's going on on our sun. Headline: Europe plagued by snow and heat waves. Romanian death toll climbs. A lot of times we don't look outside our own borders for news. We get so little news of Europe. Extreme temperatures, which have killed at least 22 people in Romania in the space of a week now, continued to plague Europe. With Greece sweltering to a heat wave, and an open-air performance, ah, cancelled in Italy. Now you may have seen something of the story on Greece, and the reason they ran the story is because we're going to have the Olympics there, and there was a power failure in Greece, and they were sweltering. It said at the time, in over 100 degree temperatures. Four people, two of them teenage shepherds, were struck by lightning in Romania over the weekend when a heat wave that had killed at least 18 during the week gave way to hailstorms and gale force winds, according to the Interior Ministry. Fierce winds damaged 400 homes, mainly in the north, ripped up trees, cut power lines to 300 areas, while hail storms destroyed 4,600 hectares, that's 11,300 acres of crops. Storms that had provoked floods and power cuts in Britain and Germany during the week turned to snow in the Bavarian mountains on Sunday. Germany's highest mountain was covered by 2 meters, 7 inches, 6 feet 7 inches of snow after 10 centimeters fell since Saturday, and the mercury dipped to an unseasonably cold minus 6 degrees Celsius. That's 21 degrees Fahrenheit. In Italy, the opening night of a new production there at an amphitheater was interrupted after just 7 minutes because of stormy weather, leaving 12,000 people very angry. So the weather in Europe is changing faster than anywhere else. But even here in the U.S., listen to this. Mark in Bordentown, New Jersey. Art here in New Jersey, our local TV station reported that we're stuck in a typical winter weather pattern. The jet stream is shooting straight down the east, just like it normally does in the winter. This weekend, we're scheduled for a northeastern storm in the area. It'll be rain, but still, it's a winter pattern, not summer. This is weird. Even the weather person on TV was simply lost for words. I think The Day After Tomorrow is today, and I'm sure you saw this. Stephen Hawking is now backtracking a little bit after nearly 30 years of arguing that a black hole, any black hole, destroys anything and everything that falls into it, including information. Stephen Hawking is now saying, "I was wrong." And what he's suggesting now is that, in fact, a black hole would not destroy information. Information can apparently flow out of a black hole. Now, what this means to anything, I don't know. It's the kind of question that, of course, we will ask Dr. Michio Kaku when he returns. But information would not be destroyed, but rather available. So again, what does that mean? I don't know. We'll have to ask. And then I've just got a cute little thing here. I've got more, but I'll put that aside. And this is, I don't know, somebody's idea of what would be a time machine ad. If there were time machines for sale, it might go like this. Of course, the Acme Time Machine Company. You would call it Acme. Every cartoon in the world uses the Acme name, doesn't it? The Acme Time Machine Company. This is to introduce you to the Acme Time Machine. On March 3rd of 2020, we will start producing our machine, and will do so until June 23rd of 2041. We will sell these machines in units of two for safety reasons. In the rare case one should give trouble, these machines are fully guaranteed, and we will repair them free if they are shipped to us during the time we are in business. Of course, the fact that you travel with a spare-they're each only the size of a medium suitcase and weigh about 20 pounds each-means that many reasons for repair will be eliminated with common sense. For instance, if one is left where it is trampled by a dinosaur, one has only to use a spare to go back when it was left, you know, in the same spot and move it before the dinosaur steps on it. If an improvement should be made in our machine while we are building them, we will simply go back before we ship them and incorporate the improvement before we ship them the first time. Now, in the unlikely event that you have problems with one of our time machines, simply ship it to us while we're in business and we'll repair it before we sent it to you in the first place. Thus, the problem will not have happened. This policy makes our machines virtually trouble-free. Our sales terms are simple: just send us $146,386 to arrive at our location at, and I'll take that out during the time we're in business, and we will ship your machines to arrive where and when you want them. However, due to the fact that these machines can be dangerous if improperly operated, we will only ship them to you after your twenty-first birthday and not before. As you can see, our terms allow you to have our machines shipped to you long before you pay for them. Also, another protection for you is that if you travel back in time and something happens so that you are not born, you will not have paid for and received our machines, and thus it will not have happened, and you will indeed be born. The Acme Time Machine Company will in no way be responsible for anything caused by time travel. However, if you cause a serious problem that does not stop our business, we will return your money and refuse to ship the machines in the first place. This will save both you and the company problems. That's how there might be an advertisement for a time machine. Wildcard line, you are on the air. Good evening.
 
 [00:18:30] Caller 1 (Michael):  
 Hello.
@@ -53,7 +53,7 @@ No, I don't know about that.
 Sure, you heard of Landers, California? Well, the Integratron.
 
 [00:19:40] Art Bell:  
-Yes, but then there have been the Integ. Yes, of course I have. But there have been UFO sightings virtually all over the world in areas where anomalies exist and where they don't. I'm not sure they're related.
+Yes, but then there have been the Integratron. Yes, of course I have. But there have been UFO sightings virtually all over the world in areas where anomalies exist and where they don't. I'm not sure they're related.
 
 [00:19:51] Caller 1 (Michael):  
 Yeah, that's what George Van Tassel talked about when he built his Integratron back in the 1950s. That Landers sits on a magnetic center.
@@ -62,13 +62,13 @@ Yeah, that's what George Van Tassel talked about when he built his Integratron b
 No, I know. I've heard it all my life.
 
 [00:20:02] Caller 1 (Michael):  
-Like the North Magnetic Pole, and it's said that within the next hundred years or so, it's going to change like 20 degrees. The North Magnetic Pole. I don't know where, like north or south or wherever, like that.
+Like the North Magnetic Pole, and it's said that within the next 100 years or so, it's going to change like 20 degrees. The North Magnetic Pole. I don't know where, like north or south or wherever, like that.
 
 [00:20:15] Art Bell:  
-Well, actually, sir, what they're saying is that the entire field is about to reverse. The whole magnetic field of the Earth is going to reverse. Now they talk in terms of thousands of years, but they also say that what ten or twenty percent, no ten fifteen percent of the reversal has already occurred. So thousands of years and ten or fifteen percent which have already happened, it just doesn't add up to me. Boom ba indeed. Welcome to the program. This is Coast to Coast AM.
+Well, actually, sir, what they're saying is that the entire field is about to reverse. The whole magnetic field of the Earth is going to reverse. Now they talk in terms of thousands of years, but they also say that what, 10 or 20%, no, 10 to 15% of the reversal has already occurred. So thousands of years and 10 or 15%, which have already happened, it just doesn't add up to me. Boom ba indeed. Welcome to the program. This is Coast to Coast AM.
 
 [00:22:39] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:20] Art Bell:  
 It is, and oh, I forgot to mention on the website tonight, `coasttocoastam.com`. Well, last week during one of my breaks, I snuck in with a camera and took a photograph of all four of our cats together. Now I've cropped that so you can see them quite well, and there's a higher res picture of it up on the website right now. I've never obtained a shot of all four of our cats together-not the feral one, not Comet-and so that you might know which of these furry things is which, we actually a friend of mine labeled them: Abby, Comet, Shadow, and Yeti, and they're labeled, and so now you'll know exactly which is which. And I thank Ben Gardner, friend of mine, for labeling them. And it's entitled the Bell Board of Directors. And I'll tell you, that is not far from a true statement because when you have cats in the house, well, from a cat's point of view, those that were worshipped by the Egyptians, they run you. You don't run them. It is their house, not yours. And so, perhaps then aptly titled the Bell Board, the Board of Directors. And yes, I caught them by surprise. You can see it in their little shiny eyes. And so, where shall we begin? How about here tonight, east of the Rockies? You are on the air. Hello.
@@ -101,7 +101,7 @@ But I'm pointing out that this thing is migrating, so the magnetite being fixed 
 Okay, well then that's a different argument. The field of the field that the Earth generates, if you know anything about it, shaped. If you do a cross section of the Earth, it's shaped like two circles coming out from the core of the Earth, and if the actual field is flipping, then that's a different story.
 
 [00:26:23] Art Bell:  
-Well, that's what they're talking about, sir. Yes, and
+Well, that's what they're talking about, sir. Yes, and-
 
 [00:26:26] Caller 2:  
 That's what I had heard too, and I was kind of wondering. I mean, from what you heard and what I heard, if it was the actual field or if it was the magnetite.
@@ -152,7 +152,7 @@ You know, I mean, he did a lot of good research on the JFK assassination. I mean
 You are somebody. You are obviously somebody who believes it was an inside job. Yes.
 
 [00:30:20] Caller 3:  
-Well, you know, I think that our history goes back to that. If you take a look at like 1898,
+Well, you know, I think that our history goes back to that. If you take a look at like 1898-
 
 [00:30:24] Art Bell:  
 And is that a yes?
@@ -206,7 +206,7 @@ Well, I don't think it's a matter of talking people into doing that.
 Well, you had to talk people into doing it because they did it, sir. They took their own lives.
 
 [00:32:24] Caller 3:  
-Well, you know, I think that if you take a look at the MK Ultra program, or especially right now, we're
+Well, you know, I think that if you take a look at the MK Ultra program, or especially right now, we're-
 
 [00:32:28] Art Bell:  
 So we did it by mind control.
@@ -239,7 +239,7 @@ Well, because sir, these were unidentified airplanes. They were not unidentified
 Well, no, they turned off their transponders, right? I mean,
 
 [00:33:21] Art Bell:  
-Yeah, that's right. But that doesn't mean they're unidentified. It's not like you're seeking a possible enemy. The controllers in this case, sir, knew that they were airliners. They knew, in fact, exactly what airliners they were. Now they tried to notify the military. They made some attempts to notify the military, but basically the whole thing was a mess. They thought they had notified the right people. They may not have. There was a response, but it was too little, too late. I believe that there were a lot of inadequacies on that day. But I think it's one hell of a ride that that man wants us to take to believe that we did it to ourselves. And I think that you know when asked for proof, going back to MK Ultra and mind control is not sufficiently close to proof for me to believe that we did this to ourselves. First time caller line, you're on the air. Hello.
+Yeah, that's right. But that doesn't mean they're unidentified. It's not like you're seeking a possible enemy. The controllers in this case, sir, knew that they were airliners. They knew, in fact, exactly what airliners they were. Now they tried to notify the military. They made some attempts to notify the military, but basically the whole thing was a mess. They thought they had notified the right people. They may not have. There was a response, but it was too little, too late. I believe that there were a lot of inadequacies on that day. But I think it's one hell of a ride that that man wants us to take to believe that we did it to ourselves. And I think that you know when asked for proof, going back to MK Ultra and mind control is not sufficiently close to proof for me to believe that we did this to ourselves. First-time caller line, you're on the air. Hello.
 
 [00:34:27] Caller 4:  
 Hello. How are you?
@@ -275,22 +275,22 @@ Yes, sir.
 And what she said was, she walked down a path. She was in the in a field, and she was walking down a path, and she saw this very beautiful, very serene place that she wanted to go to. So she started. She was drawn towards that place, and she was headed towards that place.
 
 [00:36:00] Art Bell:  
-Yes,
+Yes.
 
 [00:36:01] Caller 4:  
-And as she was going there, she became she came across a man on a rock, sitting on a rock, and this man she described him as a dark-complexeded man with dark hair and but the bluest eyes. She said the piercing, most piercing blue eyes you've ever seen.
+And as she was going there, she became- she came across a man on a rock, sitting on a rock, and this man she described him as a dark-complexed man with dark hair and but the bluest eyes. She said the piercing, most piercing blue eyes you've ever seen.
 
 [00:36:18] Art Bell:  
-Yeah,
+Yeah.
 
 [00:36:18] Caller 4:  
-And she said this man told her you can go no further, and that is when she woke up in the recovery room.
+And she said this man told her, "You can go no further." And that is when she woke up in the recovery room.
 
 [00:36:26] Art Bell:  
-Oh man, what a story! Well, isn't that
+Oh man, what a story! Well, isn't that-
 
 [00:36:28] Caller 4:  
-I know? Hey, after she told me that, I mean, that's my mother. I believe her.
+I know. Hey, after she told me that, I mean, that's my mother. I believe her.
 
 [00:36:31] Art Bell:  
 Yeah, oh, I believe her too. I absolutely believe her too. The thing is, though, what are we to believe about these experiences? Are we to believe that? Well, what do the scientists tell us? They tell us that in the death experience, our brain begins to release, for its own protection and yours, some sort of endorphins, some sort of natural dope, as it were, to shelter you against the dying experience. So the scientists would tell you that that chemical response, and other scientists will say, well, you know, the brain dying from the outside in is going to be centered on the light in the middle, and all the rest of that. That's one side, and then there is the kind of story this man just told about what happens to thousands and thousands and thousands of people who get right on death's door-they have a story to tell, and it's very similar. So, which is it? East of the Rockies, you're on the air. Hello. Hello. Yes. My gosh. What are you calling from?
@@ -347,7 +347,7 @@ Oh, many, many, sir, over the years.
 Do you believe that it was the CIA?
 
 [00:39:21] Art Bell:  
-Oh hell, I don't know. Does anybody really know? I've heard it's like everything else. It could have been, I suppose, the CIA. It could have been an inside job. It could have been one of many things. It could have been one man all by himself, like the Warren Commission said. I generally, you know, Occam's razor, I mean, what seems most likely? It's not always going to be the answer, but it's the most likely. First time caller line, you're on the air.
+Oh hell, I don't know. Does anybody really know? I've heard it's like everything else. It could have been, I suppose, the CIA. It could have been an inside job. It could have been one of many things. It could have been one man all by himself, like the Warren Commission said. I generally, you know, Occam's razor, I mean, what seems most likely? It's not always going to be the answer, but it's the most likely. First-time caller line, you're on the air.
 
 [00:39:54] Caller 7:  
 Hi. Hi, I'm on the air.
@@ -368,7 +368,7 @@ I have a question.
 Sure.
 
 [00:40:03] Caller 7:  
-Was it not the Church Committee that put the walls between the FBI and the CIA after
+Was it not the Church Committee that put the walls between the FBI and the CIA after-
 
 [00:40:16] Art Bell:  
 Watergate?
@@ -377,7 +377,7 @@ Watergate?
 Watergate. Right. The committee under Frank Church.
 
 [00:40:21] Art Bell:  
-Well, there has been
+Well, there has been-
 
 [00:40:22] Caller 7:  
 From Idaho.
@@ -416,7 +416,7 @@ And how that you know can be used? I mean, how we can use that potentially as an
 Maybe someday, but right now, I would say the magnetic field is much more in control of us than we are of it for energy purposes or anything else. I think that we are to some degree like the migratory birds, aren't we? I mean, think about it. How could we not be affected by something as elemental as the Earth's magnetic field, that which surrounds us all? Oh no, we're like the birds. We may not fly north or south for the winter, but otherwise, we're like the birds. If you'll stay right there, in a moment, we've got Major Ed Dames, Doctor Doom.
 
 [00:43:27] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:44:56] Art Bell:  
 Well, some love them, some absolutely hate them, but hate him, but nobody is never forever not entertained by Major Ed Dames, and I use that in the loosest sense of the word. Entertained, it is somehow entertaining to hear dire predictions, and he doesn't get the name, the nickname, Doctor Doom, for nothing. Believe me, and therefore I issue my standard warning: children, women, people faint of heart, not wanting to hear dire information. Well, you should turn the radio off and go away. Send the kids to bed so they won't have nightmares. Because coming up, Doctor Doom, actually Major Ed Dames, the world's foremost remote viewing teacher, Major Edward A. Dames, Major U.S. Army retired, is a decorated military intelligence officer and an original member of the U.S. Army prototype remote viewing training program. He served as the training and operations officer for the Defense Intelligence Agency's psychic intelligence collection unit. Currently serves as executive director for the Matrix Intelligence Agency, a private consulting group. And get this, Ed is a technical consultant for the feature film Suspect Zero, and in fact plays the role of an FBI remote viewing instructor in the movie as well, we're going to ask him about his movie and a whole lot more tonight. But do be warned, what we're going to discuss is not for the faint of heart, and probably not for children. That in mind, we'll be right back with it, minus those of you well, the faint of heart. It's not very frequently that Harry, you know, Harry who works at CIA, picks up the telephone, calls John over at the FBI, and says, "Hey, John, man, you wouldn't believe what we just found out." Huh? It doesn't happen. There's this intense inter-agency rivalry that goes on, and Ed Dames worked with the Spooks for a long time, right, Ed?
@@ -452,7 +452,7 @@ I trained. I gave Sir Ben Kingsley a crash course for the movie, Art.
 Really?
 
 [00:48:33] Edward A. Dames:  
-Yeah, and that was great fun. And I coached Aaron Eckhart, and this will be his first starring role, his real first starring role. The Core was kind of a starring role, but this one puts them toe to toe with Sir Ben.
+Yeah, and that was great fun. And I coached Aaron Eckhart, and this will be his first starring role, his real first starring role. The Core was kind of a starring role, but this one puts him toe-to-toe with Sir Ben.
 
 [00:48:48] Art Bell:  
 I like The Core, by the way. That was a good movie.
@@ -506,7 +506,7 @@ You know that that term was actually lifted by Hollywood line producers from our
 Is that so? They admitted that to you in the process, I presume, of the movie making.
 
 [00:49:41] Edward A. Dames:  
-I was hinted at, yeah, and she was a few of other books. Major books were actually line producers and authors actually took ideas from our.
+I was hinted at, yeah, and she was a few of other books. Major books were actually line producers and authors actually took ideas from our radio interviews.
 
 [00:49:50] Art Bell:  
 Oh, there's been much literature, Ed, and many in other media have taken cues from this program and things that have been born here. Yes,
@@ -602,7 +602,7 @@ I have one close by. How's this?
 Well, you know, it's kind of so-so. I mean, it's not just not the best phone. Okay.
 
 [00:58:13] Edward A. Dames:  
-After the break, we'll.
+After the break, we'll explain.
 
 [00:58:14] Art Bell:  
 Yeah. Okay. Good. All right.
@@ -626,7 +626,7 @@ We didn't have a success rate that was amazing. We do now on the Matrix Intellig
 What was it then?
 
 [01:00:25] Edward A. Dames:  
-It was it. It was anywhere from forty to sixty percent.
+It was it. It was anywhere from 40% to 60%.
 
 [01:00:29] Art Bell:  
 That's still very good. When you're talking about random events, describing a gas canister on the other side of the world, that's damn good.
@@ -662,10 +662,10 @@ Yeah.
 Afraid of and this fear born of what Ed?
 
 [01:02:13] Edward A. Dames:  
-Because this was outside the box, way outside the box. In fact,
+Because this was outside the box, way outside the box.
 
 [01:02:17] Art Bell:  
-Were they afraid that their own minds were being read? I mean, fear this deep and primal has to come from something like that. I mean, it was
+In fact, Ed, were they afraid that their own minds were being read? I mean, fear this deep and primal has to come from something like that. I mean, it was
 
 [01:02:27] Edward A. Dames:  
 No, no, what? Not on the part of the military. It was for Congress, though. The members of the Senate Intelligence Committee who were briefed, and I won't mention names, who were briefed on this the unit, they were afraid that some of their secrets and many of them had a lot to hide.
@@ -674,7 +674,7 @@ No, no, what? Not on the part of the military. It was for Congress, though. The 
 Now that makes sense.
 
 [01:02:44] Edward A. Dames:  
-Yeah,
+Yeah.
 
 [01:02:45] Art Bell:  
 You're dealing with men who whose living and careers are secrets. So of course they would be afraid. They, you know, you might get to looking at the wrong side and come up with a few things that well might even be more than embarrassing.
@@ -689,7 +689,7 @@ Well, did let's see, how can I ask this? Did they have good cause to be afraid, 
 Negative.
 
 [01:03:18] Art Bell:  
-There was never a moment, Ed, where you and your team decided to target some of your own bosses or their interests
+There was never a moment, Ed, where you and your team decided to target some of your own bosses or their interests?
 
 [01:03:26] Edward A. Dames:  
 Against the law, Art.
@@ -704,7 +704,7 @@ I, you know, we were professional military officers, and there's you know there'
 Just ethics, pure and simple. All right, Ed. Hold on, hold it right there. We're at the bottom of the hour. No, they would never, ever do anything like that because it's against the law. I'm Art Bell, and this, in the middle of the night, is that strange program known as Coast to Coast AM. Keep your seats, but keep those belts on.
 
 [01:05:26] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call Art at 1-800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call Art at 1-800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:06:07] Art Bell:  
 So why was the remote viewing program ended by the powers that be? A little bit of embarrassment, maybe, but mostly fear. That's really interesting. Mostly fear of those who were administering the program when they saw what could be done, what was being done. They became afraid. Fear is what ended it. We've got Major Ed Dames here. He's now on a different telephone. We'll take a second to adjust here and see how this one works out. So fear, Ed.
@@ -749,7 +749,7 @@ Well, they weren't ordered to be looked at.
 Are you talking about the military program, Art?
 
 [01:09:28] Art Bell:  
-Well, when you began to spread your wings a little bit in terms of the targets you assigned,
+Well, when you began to spread your wings a little bit in terms of the targets you assigned-
 
 [01:09:39] Edward A. Dames:  
 Look at two things. I had my team take a look at UFO enigma, which I was very fond of as a personal pursuit.
@@ -776,13 +776,13 @@ Or they learn via my training programs.
 Yes.
 
 [01:10:20] Edward A. Dames:  
-Their unconscious is being trained to do all the work, and so there is a cutout. A student is when they're first train, particularly when they first learn, the student is not allowed to know exactly what the target is. We use a random number assigned to that particular target as a cutout, and I assign some of these very enigmatic, problematic, possible targets to students. I slip them in once in a while in training missions.
+Their unconscious is being trained to do all the work, and so there is a cutout. A student is when they're first trained, particularly when they first learn, the student is not allowed to know exactly what the target is. We use a random number assigned to that particular target as a cutout, and I assign some of these very enigmatic, problematic, possible targets to students. I slip them in once in a while in training missions.
 
 [01:10:49] Art Bell:  
 Every now and then, Ed, how many of your students would you say have turned out in the end to have more talent for remote viewing itself than even you?
 
 [01:11:00] Edward A. Dames:  
-You know that's hard to answer because the training techniques over the years have improved them so much, Art, that I don't know how I would have performed had I had availed myself of those self same techniques twenty years earlier. I've been teaching and doing this for 20 years, but my gut feeling is that at least I now have an eye and an ear for the best for who I recruit and hire. The team that I just got back with last night, the eight-member team, they're my best, and I hired them.
+You know that's hard to answer because the training techniques over the years have improved them so much, Art, that I don't know how I would have performed had I had availed myself of those self-same techniques 20 years earlier. I've been teaching and doing this for 20 years, but my gut feeling is that at least I now have an eye and an ear for the best for who I recruit and hire. The team that I just got back with last night, the eight-member team, they're my best, and I hired them.
 
 [01:11:34] Art Bell:  
 Understood.
@@ -800,7 +800,7 @@ It does to some extent. In my case, I would call myself my psychic IQ, my psychi
 Whereas, how would you rate Ingo Swann?
 
 [01:12:26] Edward A. Dames:  
-Ingo Swann, who discovered the very, I call him, to his chagrin, the Wright brothers of remote viewing. He's the father of remote viewing. He is the one that discovered the fundamental principles of flight, if you will, the fundamental principles of remote viewing. He is one of the greatest living natural psychics in the West, if not on the planet that we know of, and I would rate him right up there, about ninety-five percent. But he doesn't know what we know now, and so we can run rings around even him, ring a lot of rings really fast. His head would spin, but we would not be here were it not for him and his discovery, because of these systematic, rigorous techniques and in applying them to military problems and the kinds of problems that we deal with day to day now. As my professional team, we've learned a whole lot that Ingo was never aware of, as the Wright brothers of remote viewing.
+Ingo Swann, who discovered the very, I call him, to his chagrin, the Wright brothers of remote viewing. He's the father of remote viewing. He is the one that discovered the fundamental principles of flight, if you will, the fundamental principles of remote viewing. He is one of the greatest living natural psychics in the West, if not on the planet that we know of, and I would rate him right up there, about 95%. But he doesn't know what we know now, and so we can run rings around even him, ring a lot of rings really fast. His head would spin, but we would not be here were it not for him and his discovery, because of these systematic, rigorous techniques and in applying them to military problems and the kinds of problems that we deal with day to day now. As my professional team, we've learned a whole lot that Ingo was never aware of, as the Wright brothers of remote viewing.
 
 [01:13:27] Art Bell:  
 All right. So even then, and certainly now, you've picked exotic targets. You, as opposed to the other remote viewers, you've decided to look at things like our sun. Witness the kill shot prediction, and we'll talk about all of that. You've looked at, my gosh, you've looked at Lucifer. You've looked at some pretty odd things in your remote viewing career-really odd things-and that, of course, makes you a very interesting guest for talk radio. Most of the other remote viewers have rather held their public pronouncements. Public pronouncements.
@@ -815,7 +815,7 @@ And collectively, with regard to the UFO enigma, what would you say?
 I think this is just too much to say. I wouldn't know where to start. You'd have to. I really would not know where to start. There's a system out there. I'll talk a little bit more about that later. I think when we talk about crop circles, I finally managed to bust the enigma of what crop circles are, and that took probably 15 years to do.
 
 [01:15:04] Art Bell:  
-I know that's on the list here. No, but
+I know that's on the list here. No, but-
 
 [01:15:06] Edward A. Dames:  
 But what I would like to do is to establish contact with the agency that is creating those crop circles, and I don't mean George or whatever his name is.
@@ -854,7 +854,7 @@ I, with, beyond doubt, beyond any doubt that I or my colleagues have,
 Yes. Okay. The crop circles are the crop circles. The doings of those same beings are they the doings of UFOs? How do? What are crop circles?
 
 [01:16:06] Edward A. Dames:  
-That they are produced by an alien agency for all intensive purposes. Ones that we've talked about on your show for the last seven and a half years. They are produced by an other than human agency.
+That they are produced by an alien agency for all intents and purposes. Ones that we've talked about on your show for the last seven and a half years. They are produced by an other than human agency.
 
 [01:16:22] Art Bell:  
 All right.
@@ -890,7 +890,7 @@ Well, the cycle is an interpolation and now an attempted extrapolation of past d
 Yeah, like a wall you couldn't see through. That's how I remember.
 
 [01:19:15] Edward A. Dames:  
-Yeah,
+Yeah.
 
 [01:19:16] Art Bell:  
 Sort of eclipsing time and everything, just like a brick wall out there that you can't look past.
@@ -920,7 +920,7 @@ That's what's going to happen.
 It actually, you know, when we get hit with the results of a flare, it actually depresses the magnetic field. It just pushes it down and depresses it a little bit each one that hits it. So it, boom, boom, boom, boom, boom, and it would be very depressed, and then you could have that one last big corner ball shot.
 
 [01:20:51] Edward A. Dames:  
-That's what I think is going to happen. In fact, NASA is also reporting that these kinds of bursts from the sun over a long period of time could have possibly strip the water that once covered Mars, after first bringing down its magnetosphere. Once that comes down, and that plasma from the sun comes down to the deck, it's literally blowing off atmosphere and water, right? Yep. And so NASA is suggesting that that may be
+That's what I think is going to happen. In fact, NASA is also reporting that these kinds of bursts from the sun over a long period of time could have possibly stripped the water that once covered Mars, after first bringing down its magnetosphere. Once that comes down, and that plasma from the sun comes down to the deck, it's literally blowing off atmosphere and water, right? Yep. And so NASA is suggesting that that may be
 
 [01:21:18] Art Bell:  
 What happened to Mars.
@@ -938,7 +938,7 @@ Yeah, I finished producing it. It's being shipped now. I put all the details, ev
 All right. How much time between the shot over the bow and the kill shot? An obvious question.
 
 [01:22:00] Edward A. Dames:  
-I'm afraid that the shot across the bow, which occurred on November 3rd of last year, is pretty darn close to a kill shot. A kill shot, which is a series of very large solar flares, probably at the beginning of 2005. On your last show and in the Killshot DVD, I mentioned that the chief signal, big red flag, the real harbinger of disaster and catastrophe on the Earth, where many, many, many, many things go wrong, where overcome by events and people die, is when a space shuttle is forced down to the deck by a meteor shower.
+I'm afraid that the shot across the bow, which occurred on November 3rd of last year, is pretty darn close to a kill shot. A kill shot, which is a series of very large solar flares, probably at the beginning of 2005. On your last show and in the Killshot DVD, I mentioned that the chief signal, big red flag, the real harbinger of disaster and catastrophe on the Earth, where many, many, many, many things go wrong, we're overcome by events and people die, is when a space shuttle is forced down to the deck by a meteor shower.
 
 [01:22:46] Art Bell:  
 Oh, I remember that. Yeah. Yeah.
@@ -1004,10 +1004,10 @@ All of a sudden, the moon will be look real bright and flash, right? Flash real 
 All right, Ed, stay right there. We'll be right back.
 
 [01:27:35] Ross Mitchell:  
-To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:28:14] Art Bell:  
-There was once a motion picture that used this music as its opening theme. I wonder how many of you remember it. A scientist dropped a vial inside a biological military research facility, and they started running, and the guards at the gate started running, and the end of the world began. And I rather always thought that it might happen that way, but not according to Ed. It's going to be the kill shot. We'll be right back. We have gone yet to a third telephone with Major Dames. Eddie, there.
+There was once a motion picture that used this music as its opening theme. I wonder how many of you remember it. A scientist dropped a vial inside a biological military research facility, and they started running, and the guards at the gate started running, and the end of the world began. And I rather always thought that it might happen that way, but not according to Ed. It's going to be the kill shot. We'll be right back. We have gone yet to a third telephone with Major Dames. Ed, are you there?
 
 [01:29:02] Edward A. Dames:  
 I am.
@@ -1031,13 +1031,13 @@ Yeah. And is it a situation where people literally? I mean, are they killed from
 It appears to be a series of very large solar flares that very rapidly take out Earth's magnetosphere, the magnetic shield around the planet, and then the last ones, just like again, a good example would be an example from the TV show Star Trek, where finally there's no shields left, and the Klingon warship fires its missiles, and there's nothing to protect the Enterprise from damage, right? And it becomes hit. So that kind of thing. But this, there's other things too that we don't quite understand. Why, for instance, does this event, Why is it concomitant with the passage of a large celestial body, which happens just about the same time?
 
 [01:30:52] Art Bell:  
-The infamous Planet X,
+The infamous Planet X-
 
 [01:30:54] Edward A. Dames:  
 Or whatever. We're not sure what the darn thing is, but it's large enough to have a gravitational effect on the Earth. Is it? One of my colleagues was suggesting that it's a mini black hole, and but it's big and has a large gravitational effect on the planet. So, what may be happening is this: that particular passing space body may itself take out the magnetosphere and allow what is normally an M-class flare or a non-effective, non-geo-effective X-class X-class flare to come down to the deck. It's just too much, too fast here. We're being overcome by events as early as 2005.
 
 [01:31:38] Art Bell:  
-Well, one has but to read the New York Times to see they're talking about the magnetic field reversing, about it weakening up to 15% so far. Front page, New York Times. Then the sun. Oh my goodness! The articles, and there has been a recent article about what the scientists calling the most active period in a thousand years for the sun. Is that correct?
+Well, one has but to read the New York Times to see they're talking about the magnetic field reversing, about it weakening up to 15% so far. Front page, New York Times. Then the sun. Oh my goodness! The articles, and there has been a recent article about what the scientists calling the most active period in 1,000 years for the sun. Is that correct?
 
 [01:32:01] Edward A. Dames:  
 That's correct. Yeah, that's certainly correct. And I talk about that in this product that we just finished. I want people to know, and I don't care if they call me Dr. Doom or not. You know, there's a possibility that some people act on this information. I'm going up to Edmonton, Canada, to teach a workshop next month, and after the workshop, I'm going to be looking around because our data, our remote viewing data, is indicating that that happens to be one of the most eminently survivable areas. Not to say that it's going to be any walk in the rose garden.
@@ -1064,7 +1064,7 @@ I think that yeah, I think that that had to be called a mistake. Those were mili
 Yeah, I think I'm getting some email about that particular case. So yes, we're dealing with a lot of headlines lately. That well, our weather too. Now, is our current really, really weird weather connected to the activity on the sun?
 
 [01:34:36] Edward A. Dames:  
-Six years ago on your show, I said that scientists do not realize the link. Did not understand the linkage between our star and the weather here, and it's very complex. Albeit very complex, and it's hard to pick out a pattern. Hard to describe and objectify the parameters and the dynamics and the mechanics of that linkage. But nevertheless, remote viewers can detect it.
+Six years ago on your show, I said that scientists do not realize the linkage, do not understand the linkage between our star and the weather here, and it's very complex. Albeit very complex, and it's hard to pick out a pattern. Hard to describe and objectify the parameters and the dynamics and the mechanics of that linkage. But nevertheless, remote viewers can detect it.
 
 [01:35:02] Art Bell:  
 I don't know how can there not be a linkage, Ed? It's the most powerful force.
@@ -1097,7 +1097,7 @@ What actually would do you think would be the effect on the Earth, on the weathe
 If the flip is fast, all I can say, and we've done a little bit of work on this, humans would become disoriented momentarily. In fact, I think there's reason to believe that the Christian idea of the rapture is connected with that event. The biblical idea, apocryphal or otherwise, the idea itself that others have picked up historically may be connected with an event like that-a snap in a magnetic field. I'm not sure about that because we require much more research. But there's indications that we have as remote viewers that suggest that that might be the case.
 
 [01:37:56] Art Bell:  
-All right. So it's pretty worrisome stuff to even consider, but
+All right. So it's pretty worrisome stuff to even consider, but-
 
 [01:38:03] Edward A. Dames:  
 But the thing in terms of survival, Art, we're we really are approaching some very a very interesting era where we've got the North Koreans ready to do something very interesting that will probably set the stage for a war, and war and warfare will accelerate. But as I've mentioned before in the past, something happens where all the warring parties, just as we're about ready to do the darn dums to each other, everybody looks up and says, "Oh, you know what?" and goes home because their priorities shift, and that is concomitant with that's right around the corner.
@@ -1127,7 +1127,7 @@ We'll say that's enough. In other words, we'll lay down the gauntlet to them and
 That's correct, and that will actually light the fuse for a war on the peninsula. While we're doing that with whatever bullets we can scrounge because we don't have many left, the People's Republic of China will just walk in a matter of probably 72 hours and take over Taiwan.
 
 [01:40:14] Art Bell:  
-Well,
+Well-
 
 [01:40:15] Edward A. Dames:  
 And the United States will let them.
@@ -1163,7 +1163,7 @@ Independence Day.
 Independence Day. That's what. That's what our former president was referring to. Yes, but what I'm saying.
 
 [01:42:27] Art Bell:  
-But it wouldn't matter, would it? I guess it would. Well,
+But it wouldn't matter, would it? I guess it would. Well-
 
 [01:42:29] Edward A. Dames:  
 I'm talking about a Mad Max scenario where it's every man for himself and it's back to the raw, pure nature of you know the worst of the worst. Mad Max scenario because there isn't a common enemy. It's just survival. Look around, and everybody's in the same boat, and there is no enemy. There's just disaster. It's a very different scenario.
@@ -1172,7 +1172,7 @@ I'm talking about a Mad Max scenario where it's every man for himself and it's b
 Well, a common fear, a common disaster, a common whatever. Yeah, you're right, though. I'm sure he was referring to the Independence Day scenario. I'm certain of that. You're saying though, this would be such a natural event that it would virtually eclipse everything, and all that would be left would be Mad Max days of survival.
 
 [01:43:12] Edward A. Dames:  
-Yes, for a while until homeostasis or some degree of control is there, and it's just it's very big. It's huge. We don't know what things are going to look like afterwards, except for one thing. We know that when the dust clears, and I don't know how long that'll take-ten, fifteen, twenty years. There is another race here on the planet to help us rebuild. This we briefed Laurance Rockefeller on as a contract long ago, and I stand by that. The first time that another race will be here is after the dust clears to help the human race rebuild, and they will stay.
+Yes, for a while until homeostasis or some degree of control is there, and it's just it's very big. It's huge. We don't know what things are going to look like afterwards, except for one thing. We know that when the dust clears, and I don't know how long that'll take, 10, 15, 20 years. There is another race here on the planet to help us rebuild. This we briefed Laurance Rockefeller on as a contract long ago, and I stand by that. The first time that another race will be here is after the dust clears to help the human race rebuild, and they will stay.
 
 [01:43:56] Art Bell:  
 When Mr. Rockefeller commissioned you to do this study, and you gave him this answer, this report-how did he react? Do you know?
@@ -1199,10 +1199,10 @@ Ah, ah, well, of the remote, yes, of those you have remote viewed, Ed. What perc
 You know, we can sense as a team for which ones are real or not. We just we're not going to waste remote viewing is such hard work.
 
 [01:45:22] Art Bell:  
-Yes,
+Yes.
 
 [01:45:22] Edward A. Dames:  
-We're not going to waste our time on anything that we even suspect was laid out by
+We're not going to waste our time on anything that we even suspect was laid out by-
 
 [01:45:26] Art Bell:  
 Sure.
@@ -1211,7 +1211,7 @@ Sure.
 By anybody.
 
 [01:45:27] Art Bell:  
-And so,
+And so-
 
 [01:45:28] Edward A. Dames:  
 But having done that, I only remember two where we put the pen down after 15 minutes of work and said ah ah because we can tell I won't go into technical details but we can tell very quickly that there's nothing in the sky or nothing coming down from above, or nothing strange. All we have are human beings in a field. That's it, and we back out at that point, because it's a very different signature.
@@ -1229,7 +1229,7 @@ Yes.
 And those are the people that should be saved.
 
 [01:46:28] Art Bell:  
-Yeah,
+Yeah.
 
 [01:46:28] Edward A. Dames:  
 I'm guessing. Well, my surmise.
@@ -1238,10 +1238,10 @@ I'm guessing. Well, my surmise.
 Okay, hold that thought, Ed. We'll be right back. We're at the half hour point. My guest is Doctor Doom, Major Ed Dames from the High Desert. I'm Art Bell.
 
 [01:47:58] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call Art at 1-800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call Art at 1-800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:48:55] Art Bell:  
-I was just reminded by a friend of what the late Father Malachi Martin said once of the third secret of Padma. Do you remember that? He said, " Imagine." Paraphrasing here, of course. Imagine the very worst you can imagine-the the worst terror, the biggest horror your mind can conjure. As bad as that is, he said, it's worse. And then he said one more thing. He said, " Look to the sky for it." Do you remember that? Look to the sky for it. I have this mental image of looking up some night, just being out looking up some night at the moon, and seeing the moon suddenly flare bright, and then imagining what that means for the people on the sun side of the Earth. It's kind of a, you know, a lot of times in radio you've got to draw pictures with words. In the movie Core, they took a, I think it was a peach, you know, and the scientist put the peach on a fork and took some hairspray and pointed it at the peach and then lit up the hairspray and you got a blowtorch. Then, of course, he said, " This is what's going to happen to the Earth when the magnetic field collapses, and we get hit." And of course, it turned it into nothing more than a burnt peach pit. So that is really, in essence, what you're talking about. I mean, people are going to get fried alive. What does it mean, Ed, for the people that are on the dark side of the globe when this happens? What, in other words, are they saved from this, or given a reprieve, or what?
+I was just reminded by a friend of what the late Father Malachi Martin said once of the third secret of Fatima. Do you remember that? He said, " Imagine." Paraphrasing here, of course. Imagine the very worst you can imagine-the the worst terror, the biggest horror your mind can conjure. As bad as that is, he said, it's worse. And then he said one more thing. He said, " Look to the sky for it." Do you remember that? Look to the sky for it. I have this mental image of looking up some night, just being out looking up some night at the moon, and seeing the moon suddenly flare bright, and then imagining what that means for the people on the sun side of the Earth. It's kind of a, you know, a lot of times in radio you've got to draw pictures with words. In the movie Core, they took a, I think it was a peach, you know, and the scientist put the peach on a fork and took some hairspray and pointed it at the peach and then lit up the hairspray and you got a blowtorch. Then, of course, he said, " This is what's going to happen to the Earth when the magnetic field collapses, and we get hit." And of course, it turned it into nothing more than a burnt peach pit. So that is really, in essence, what you're talking about. I mean, people are going to get fried alive. What does it mean, Ed, for the people that are on the dark side of the globe when this happens? What, in other words, are they saved from this, or given a reprieve, or what?
 
 [01:50:45] Edward A. Dames:  
 I think what happens is that the Earth actually undergoes the way we've outlined it, as we, my team, has outlined, is the Earth actually undergoes a wobble and a tilt, and that happens just prior or with this particular solar event. In fact, the event seems to be concomitant with this passing space body, this large gravitational body. So when the Earth, when there's an axis shift that may happen just prior to these series of kill shots, the Earth becomes sort of like a rotisserie. You don't want to be in the direct line of this of these protons coming down to the deck. That's why I think these areas are marked out by crop circles. They generally appear to be in the northern latitudes, a few in the south, Australia, but most on a line, I've got a detailed in our DVD on a line that goes through Russia, Poland, all the way up to southern Finland, and then through the UK, and right through Lower Alberta.
@@ -1262,7 +1262,7 @@ Understand them, so what the heck?
 How much? What is your confidence level in the meaning of these crop circles now?
 
 [01:53:31] Edward A. Dames:  
-One hundred percent. One hundred percent.
+100%. 100%.
 
 [01:53:34] Art Bell:  
 Well, you've never been one to downplay your accuracy.
@@ -1274,10 +1274,10 @@ You asked me personally.
 Yeah, that's right.
 
 [01:53:40] Edward A. Dames:  
-No, you asked me personally as an individual. I and you know I take my life on it. So that's what I would do. I might die because I'm wrong, but that's the choice I make. When you know, as a military officer, as a G-2 and S-2 intel officer, when the boss comes to you, the general says, "Okay, Dames, which way are they coming?"
+No, you asked me personally as an individual. I- and, you know, I'd stake my life on it. So that's what I would do. I might die because I'm wrong, but that's the choice I make. When you know, as a military officer, as a G-2 and S-2 intel officer, when the boss comes to you, the general says, "Okay, Dames, which way are they coming?"
 
 [01:54:01] Art Bell:  
-Yeah,
+Yeah.
 
 [01:54:02] Edward A. Dames:  
 You don't say. Well, sir, you know they may. It looks like they may be flanking us to the north, and then on the other hand, they may be cutting off a logistics tail, and then a head on. He already knows all that. You don't do that. You have to put it on. You have to put your bars on the line and say they're coming this way. So that's the environment in which I grew and developed, and so I'd like to make really sure I'm right, but sometimes we're wrong. This time, it's so complex. All I can say is the kill shot's coming. These are the areas we think are safe, but this is what's going to happen, and the dynamics and the mechanics are unprecedented. So if I would be the first one to tell you I'm not gonna I don't understand the geophysics behind what's coming.
@@ -1310,7 +1310,7 @@ I mean, when you remote view that term, that top, we call this a topical search 
 Yes.
 
 [01:57:24] Edward A. Dames:  
-And you look at all the associative, tangible, intangible ideas. They're all remote viewers producing in these of that particular English search term, the false prophet, a television.
+And you look at all the associative, tangible, intangible ideas. They're all remote viewers producing vis-à-vis that particular English search term, the false prophet, a television.
 
 [01:57:36] Art Bell:  
 I watched a cleaning lady the other day, with a big smile on her face, holding up a check for a hundred and something million dollars after taxes, that she had just won this incredible mega lottery, and I was happy for her. But you know, at that moment I thought, how come nobody ever stands there and says, "Hi, I'm Ed Dames, and I just won $140 million after taxes because I remote viewed the number."
@@ -1337,16 +1337,16 @@ A treasure.
 A treasure. A treasure. That's what these guys want to do. I mean, they need a break.
 
 [01:59:10] Art Bell:  
-Okay. I need a break. We all need a break from the kill shot stuff. So we're going to prove remote viewing by finding a treasure. Now this is truly practical-a treasure. God, that's great. What kind of treasure, Ed?
+Okay. I need a break. We all need a break from the kill shot stuff. So we're going to prove remote viewing by finding a treasure. Now this is truly practical. A treasure. God, that's great. What kind of treasure, Ed?
 
 [01:59:26] Edward A. Dames:  
-It's some gold bars that a man who died stashed away, and nobody knows where they. It's kind of like the Lost Dutchman mine idea.
+It's some gold bars that a man who died stashed away, and nobody knows where they are. It's kind of like the Lost Dutchman mine idea.
 
 [01:59:33] Art Bell:  
-Sounds
+Sounds like-
 
 [01:59:33] Edward A. Dames:  
-Like an older man hid some gold bars and then died, and nobody knows where they are. So they're going to be ours.
+An older man hid some gold bars and then died, and nobody knows where they are. So they're going to be ours.
 
 [01:59:39] Art Bell:  
 This sounds almost like a letter from Nigeria. That's a joke, Ed.
@@ -1421,7 +1421,7 @@ So, so I mean, the pressures. I've heard you get pretty emotional about this stu
 Listen, this is a noble tool, and I think hunting serial killers and child killers is a noble use for a noble tool. I think the kill shot, you know, looking at that and preparing people psychologically, they can do what they want afterwards. But your show, on your show, gets there's a big audience there, and it gets the word out. So even psychologically, truth people have a truth button, and they can smell a snake oil salesman, and they can choose for themselves what's real and what's not, what's true and what's not, and yeah, the work, but the work, you know, the work is more interesting than it is backbreaking, Art. I have a fascinating job. I think you would agree with me.
 
 [02:05:29] Art Bell:  
-I do, and we're catching you on a very up day. But I do remember times, Ed, when you were really, I guess, almost depressed by what you were doing, and you were
+I do, and we're catching you on a very up day. But I do remember times, Ed, when you were really, I guess, almost depressed by what you were doing, and you were-
 
 [02:05:40] Edward A. Dames:  
 Morose, morose, and lugubrious.
@@ -1433,13 +1433,13 @@ Morose, morose. That's a good word. You were morose about it. I'm sick of this s
 Well, we all said that up there in Washington on this case, and we decided to you know to take on to take a break to do something that's fun with remote viewing, as long as we have some time left, and we decided to do that. So it just I wasn't taking a break. Now we're going to take a break, have some fun with it.
 
 [02:06:11] Art Bell:  
-Okay,
+Okay.
 
 [02:06:11] Edward A. Dames:  
 Make some money, and then go back to the grind.
 
 [02:06:14] Art Bell:  
-Well, that'll be a headline grabber for sure, and
+Well, that'll be a headline grabber for sure, and-
 
 [02:06:18] Edward A. Dames:  
 People like that.
@@ -1484,7 +1484,7 @@ So it's possible, but it has to be done in highly controlled, very controlled, t
 All right, hold it right there. We will get phoned in this next hour. One of the time zones out there is just about 2 a.m. I believe.
 
 [02:09:34] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:10:16] Art Bell:  
 When it's Major Ed Dames, it's our job to bring you down. That's the job description, and we're not done yet either. If the sun isn't enough, there's going to be some other little problems to deal with, like disease, for example, we'll get to that in a moment. I want to at least cover in brief the major points we wanted to get to tonight with Major Dames, and one of them is disease, and you've got something to say about that tonight, right?
@@ -1511,7 +1511,7 @@ Okay, how much is the DVD?
 $24.95.
 
 [02:12:01] Art Bell:  
-$24.95, and
+$24.95, and-
 
 [02:12:02] Edward A. Dames:  
 We kept the price really low. It's expertly produced. It's got all the details that I've been talking about. Well, I couldn't talk about the details, but it covers in detail everything we've been talking about here. That same number of people in Edmonton, Canada, basic workshop on August 14th and 15th. They can call the same number for that workshop. Edmonton's just cleaning up after what they're calling a 200-year freak storm. By the way.
@@ -1520,7 +1520,7 @@ We kept the price really low. It's expertly produced. It's got all the details t
 Oh yes, yes. In fact, Ed, there's not a week that goes by that I'm not commenting now on some total freak weather occurrence. I mean, it's all around us. We're like frogs in boiling water. What about those who say, "Look, he's just out to make a buck," and that's the usual criticism, you know, that gets heaped on somebody like you. Turns out a DVD for $24.95 on.
 
 [02:12:59] Edward A. Dames:  
-Oh, I make my living through my products. We our public service work, it comes out of our own pockets. It's all volunteer, and we refuse to take a reward. Period. We take no rewards, and public service work is gratis. I make a living out as a as an educator. My workshops and my `learnrv.com` training site and
+Oh, I make my living through my products. We our public service work, it comes out of our own pockets. It's all volunteer, and we refuse to take a reward. Period. We take no rewards, and public service work is gratis. I make a living out as a as an educator. My workshops and my `learnrv.com` training site and-
 
 [02:13:26] Art Bell:  
 Selling DVDs and videotapes and stuff like this, and the remote viewing courses that you've sold-that is your business. So it is.
@@ -1595,7 +1595,7 @@ Sure.
 Big spikes ahead, a bridge out ahead, type of thing, and those two biggest things for us as both a trained military team and a very advanced civilian team now, advanced because the training techniques and the have been improved, and all the bugs have been worked out. What we're seeing is no cows and no beef, and no milk, and dying babies because of that. That we were looking at clearly in 1986.
 
 [02:18:56] Art Bell:  
-All right, here we go, Ed. First time caller line. You're on the air with Major Ed Dames and Art Bell. Howdy.
+All right, here we go, Ed. First-time caller line. You're on the air with Major Ed Dames and Art Bell. Howdy.
 
 [02:19:03] Caller 9 (Mike):  
 Good evening, gentlemen.
@@ -1748,10 +1748,10 @@ I'm thinking. What I've been getting is it's more than likely to be Australopith
 No, I wouldn't because I've never looked at and investigated using our specialized methods and techniques. What those things mean, the Nords or I don't know. Okay. What we do is look what look at what's there. We describe what's there. We don't give a name to them. They look. They're human looking. They're a little bit sturdier and have more rugged features than we are. Nevertheless, yeah.
 
 [02:24:34] Caller 12 (Randy):  
-Right, like they have been through a lot and have had a tough time themselves. I
+Right, like they have been through a lot and have had a tough time themselves. I-
 
 [02:24:39] Edward A. Dames:  
-I have no idea. We haven't. We haven't. Pursuit. We've been too focused on this time right here, rather than go forward and do a study on them. Having said that, however, I am very interested in contact. Okay, that would be nice to be. That's one of the reasons why I'd like to hang around. I sure like to be able to be part of contact with those folks.
+I have no idea. We haven't. We haven't pursued. We've been too focused on this time right here, rather than go forward and do a study on them. Having said that, however, I am very interested in contact. Okay, that would be nice to be. That's one of the reasons why I'd like to hang around. I sure like to be able to be part of contact with those folks.
 
 [02:25:02] Art Bell:  
 You know, be part of contact. Yes, caller.
@@ -1787,7 +1787,7 @@ But if they can't cool themselves and the cooling systems break, and the major c
 Absolutely, and so there would be a pockmarked situation across the U.S.
 
 [02:27:11] Edward A. Dames:  
-Well, it wouldn't be pockmarked necessarily. It'd be hot, though, really, really hot. And
+Well, it wouldn't be pockmarked necessarily. It'd be hot, though, really, really hot. And-
 
 [02:27:16] Art Bell:  
 Hot zones, we call them then, whatever.
@@ -1802,7 +1802,7 @@ So there could be what-hundreds of miles, thousands, hundreds of miles at least,
 You're going to see in certain areas, for instance, Tokyo, north and south of Tokyo, and in places like Three Mile Island, those kinds of things, where once cooling can't be, can no longer be obtained, and they can't shut the reactors down. They're gonna start leaking gas. Start.
 
 [02:27:51] Art Bell:  
-I guess after what kind of sphere it would depends I suppose on winds and a lot of things. But so
+I guess after what kind of sphere it would depends I suppose on winds and a lot of things. But so-
 
 [02:27:57] Edward A. Dames:  
 I think the permutations are so great that we would as remote viewers we wouldn't even try to calculate, you know, any of the permutations. But what we can do and what we have been doing is looking at those safe zones, which might not necessarily be exodus points, but we know that there are certain safe zones, and they appear to be generally north of as we put down in the Killshot DVD, north of about fifty forty eight forty six degrees something like
@@ -1841,10 +1841,10 @@ To believe is a personal choice.
 Well, yes, but the caller raises an awfully good point. Both of you hold on for a second. I mean, he really does raise a good point. If you have two remote viewers, both of good repute, as it were, but they're saying very different things about something so gigantic, well, that is conceivably a problem, isn't it? We'll ask and we'll explore when we get back from the high desert in the middle of the night. You're listening to Coast to Coast AM. I'm Art Bell.
 
 [02:30:44] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call Art at 1-800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call Art at 1-800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:31:43] Art Bell:  
-Love you, baby. We do, but we don't hold much back. Major Ed Dames is my guest, and he's all yours this upcoming half hour. Well, all right. Once again, Major Ed Dames, and he's got a new DVD that's coming out, and it's a biggie. It's all about the kill shot. Is it called the Kill-
+Love you, baby. We do, but we don't hold much back. Major Ed Dames is my guest, and he's all yours this upcoming half hour. Well, all right. Once again, Major Ed Dames, and he's got a new DVD that's coming out, and it's a biggie. It's all about the kill shot. Is it called the Killshot?
 
 [02:32:15] Edward A. Dames:  
 It is indeed. There's a website that's called `thekillshot.com`, and the DVD is called the Killshot. It's shipping now, Art.
@@ -1889,7 +1889,7 @@ Yeah. Okay. Well, I guess my question extends even past that in a way. Okay. The
 Of course, yes.
 
 [02:34:03] Caller 13:  
-And she's mentioned nothing. Nothing of this. She says something similar in a way that in a hundred years she cannot see past that. Meaning.
+And she's mentioned nothing. Nothing of this. She says something similar in a way that in 100 years she cannot see past that. Meaning.
 
 [02:34:13] Art Bell:  
 That's interesting.
@@ -1901,16 +1901,16 @@ Meaning nothing will be. And actually, she's writing a book on.
 So she sees her own discontinuity, is what you're saying.
 
 [02:34:21] Caller 13:  
-Right. And I'm just like, I guess, average person. I mean, I have an open mind, but you know, I'm not a flake. But I have an open mind, and you know, I'm trying to move
+Right. And I'm just like, I guess, average person. I mean, I have an open mind, but you know, I'm not a flake. But I have an open mind, and you know, I'm trying to see what's going on.
 
 [02:34:29] Edward A. Dames:  
-Me kind of take over here. What we're talking about the difference between psychics and remote viewers is one of rigor. Remote viewing is a way of bypassing its direct knowledge. It bypasses. It's a way of knowing without thinking. There's no overlay of personal biases or conditioned thought patterns allowed. There's no imagineering, no artistic license, just hard, cold, objective facts. Psychics can't do this. That's why information produced by psychics can't be used in life or death situations or where the use of deadly force is sanctioned. Psychics gravitate toward an experience which turns their information into crap. Remote viewers specialize in the production of very high value data, which disallows technical reasons, I won't elaborate on, a virtual experience of the target. So the remote viewing student is taught how to conduct an end run around the thinking process and creative imagination, and to distinguish and separate out those things from actual target-related data. Psychics can't do this; they have to be taught to do it. They don't know when, they don't know at what point, where their imagination crosses over and overlays the target-related data. There's no rigor, no structure. It's like them playing a piano without ever having learned music. It might sound good, but think of how much better it would sound if they learned the structure, and that's what we have.
+Let me kind of take over here. What we're talking about the difference between psychics and remote viewers is one of rigor. Remote viewing is a way of bypassing its direct knowledge. It bypasses. It's a way of knowing without thinking. There's no overlay of personal biases or conditioned thought patterns allowed. There's no imagineering, no artistic license, just hard, cold, objective facts. Psychics can't do this. That's why information produced by psychics can't be used in life or death situations or where the use of deadly force is sanctioned. Psychics gravitate toward an experience which turns their information into crap. Remote viewers specialize in the production of very high value data, which disallows technical reasons, I won't elaborate on, a virtual experience of the target. So the remote viewing student is taught how to conduct an end run around the thinking process and creative imagination, and to distinguish and separate out those things from actual target-related data. Psychics can't do this; they have to be taught to do it. They don't know when, they don't know at what point, where their imagination crosses over and overlays the target-related data. There's no rigor, no structure. It's like them playing a piano without ever having learned music. It might sound good, but think of how much better it would sound if they learned the structure, and that's what we have.
 
 [02:35:57] Art Bell:  
-How many people with psychic ability, have intentionally sought you out to apply that discipline to it and improve what they do.
+How many people with psychic ability, have intentionally sought you out to apply that discipline to it and improve what they do?
 
 [02:36:07] Edward A. Dames:  
-Hundreds, hundreds, but I've only accepted into professional programs less than say thirty, because many psychics have really big egos that they cannot set aside. I have a big ego, but I know how to set it aside. When my pen hits the paper and I go into this very alert remote viewing state, I can strap the ego back on when I'm done. But psychics sometimes they've been told how good they are so much they sometimes can't get shucked off that ego when they start the session, and no matter how many times you bang them about the head and shoulders, they still think they're right, and what-that's the problem. They're thinking, and we are not allowed to think during a session in remote viewing.
+Hundreds, hundreds, but I've only accepted into professional programs less than, say, 30, because many psychics have really big egos that they cannot set aside. I have a big ego, but I know how to set it aside. When my pen hits the paper and I go into this very alert remote viewing state, I can strap the ego back on when I'm done. But psychics sometimes they've been told how good they are so much they sometimes can't get shucked off that ego when they start the session, and no matter how many times you bang them about the head and shoulders, they still think they're right, and what-that's the problem. They're thinking, and we are not allowed to think during a session in remote viewing.
 
 [02:36:53] Art Bell:  
 I don't-I don't get a lot of emails saying, "You know, Ed ought to get some self-assurance, a little ego." You know, I don't get a lot of those.
@@ -1922,7 +1922,7 @@ Right. It's-it's both arrogance and confidence, but all of that is still ego, an
 All right. First-time caller line, you're on the air with Ed Dames.
 
 [02:37:13] Caller 14:  
-Yes, Greetings, Art and Ed, and it's another great show.
+Yes, greetings, Art and Ed, and it's another great show.
 
 [02:37:18] Art Bell:  
 Thank you.
@@ -1931,7 +1931,7 @@ Thank you.
 Yes, Mr. Dames, you mentioned a term earlier, rapture, and I was wondering if you knew that Jesus Christ stated prophetically that the sun would be darkened and that the stars would fall from heaven. Do you believe, sir, that you're seeing the same thing?
 
 [02:37:43] Art Bell:  
-All right,
+All right-
 
 [02:37:44] Caller 14:  
 Fairness. And that Jesus was perhaps a remote viewer.
@@ -2069,7 +2069,7 @@ Okay, under those circumstances, caller. Since it's a case going on right now, I
 How old was how old is the young lady, Art?
 
 [02:45:59] Caller 17 (William):  
-Nineteen.
+19.
 
 [02:46:00] Edward A. Dames:  
 Yeah, I limit my searches to children.
@@ -2105,10 +2105,10 @@ Yeah, your resources are very limited too. I know,
 Really limited in our work. It took us two months just to find the location of this child that we just won the ground with.
 
 [02:47:05] Art Bell:  
-Now, what kind of alternative is it for someone like that Ed to himself try to acquire the skill of remote viewing, or is a project of that magnitude finding somebody like that only should only be put in the hands of an entire team of remote viewers so that you go to a hundred percent assurance which you tell me a team can achieve, right?
+Now, what kind of alternative is it for someone like that Ed to himself try to acquire the skill of remote viewing, or is a project of that magnitude finding somebody like that only should only be put in the hands of an entire team of remote viewers so that you go to 100% assurance which you tell me a team can achieve, right?
 
 [02:47:31] Edward A. Dames:  
-Right. Yeah, it takes, for something like that, you need a team of viewers that has been trained in the classroom about 120 hours plus a year of experience. Somebody like that can do the project themselves as a team. They can do it very much. The whole is greater than the sum of its parts, so it goes very fast. If they learn it through my DVD series, `learnrv.com`, for instance, it still is not enough for them. The search problem is our most difficult problem. It is the most difficult, and even working together after `LearnRV.com`, the DVD, the four-set DVD, it's still difficult without the experience in the field.
+Right. Yeah, it takes, for something like that, you need a team of viewers that has been trained in the classroom about 120 hours plus a year of experience. Somebody like that can do the project themselves as a team. They can do it very much. The whole is greater than the sum of its parts, so it goes very fast. If they learn it through my DVD series, `learnrv.com`, for instance, it still is not enough for them. The search problem is our most difficult problem. It is the most difficult, and even working together after `learnrv.com`, the DVD, the four-set DVD, it's still difficult without the experience in the field.
 
 [02:48:16] Art Bell:  
 Well, how are you doing this anyway? I mean, you look at, you find an individual, and then you what? Attempt to describe that individual's surroundings, identifiable things.
@@ -2132,13 +2132,13 @@ Correct. We're looking at the most significant feature. So, for instance, we fou
 Right.
 
 [02:49:37] Edward A. Dames:  
-On and on and on. We actually had seventeen points, seventeen different targets.
+On and on and on. We actually had 17 points, 17 different targets.
 
 [02:49:41] Art Bell:  
 And this is hours and hours of man hours and I guess woman hours.
 
 [02:49:47] Edward A. Dames:  
-Yeah, we have one. We have one woman on my primary team, Don Stultz from Virginia Beach. So it's yeah, it's hundreds and hundreds of hours. Yes. And that's why we can't respond effectively to an Amber Alert. We can't get there in time.
+Yeah, we have one. We have one woman on my primary team, Dawn Stultz from Virginia Beach. So it's yeah, it's hundreds and hundreds of hours. Yes. And that's why we can't respond effectively to an Amber Alert. We can't get there in time.
 
 [02:50:06] Art Bell:  
 Huh. Well, thank goodness for Amber Alert. It was a good idea. Ah,
@@ -2147,7 +2147,7 @@ Huh. Well, thank goodness for Amber Alert. It was a good idea. Ah,
 I couldn't agree more.
 
 [02:50:13] Art Bell:  
-To tag on and all radio stations are now, by law, part of it, Ed. So I'm
+To tag on and all radio stations are now, by law, part of it, Ed. So I'm-
 
 [02:50:19] Edward A. Dames:  
 I'm perfectly aware of that.
