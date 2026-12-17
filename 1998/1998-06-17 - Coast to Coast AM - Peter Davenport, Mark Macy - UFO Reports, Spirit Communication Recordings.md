@@ -1063,7 +1063,7 @@ Wow. All right. Go right ahead.
 [01:29:52] Mark Macy:  
 He spoke some English while he was still alive, and he speaks English here. Okay, here it goes.
 
-[01:30:00] Unknown Speaker 7:  
+[01:30:00] Unknown Speaker 7 (recording):  
 I would like to make it clear this time. It's a ZLF receiving converter. Okay. ZLF receiving converter. It's a received radio communication. And yes, that's right, please, you're being out of the broadcast. Yes, hopefully, 1750 meter license repent, and so on. And you can have a converter. You simply connect the VRS converter to your ATF radius antenna input, and you have a suitable VRS antenna. Can ATF radio antenna input. Have a suitable U.S. antenna. Then you convert the entire U.S. band.
 
 [01:31:11] Art Bell:  
@@ -1156,7 +1156,7 @@ I'd love to hear that.
 [01:34:25] Mark Macy:  
 All right. This is a higher being who tells us he's never been in a physical body, has no gender, and when some people listen to it, they think it sounds like a woman. Some people think it sounds like a fellow, and but it's a really beautiful voice as far as I'm concerned. It's just a very ethereal kind of voice. Okay, I'll play the first part of the message. Came on a telephone answering machine. All right.
 
-[01:34:52] Unknown Speaker 8:  
+[01:34:52] Unknown Speaker 8 (recording):  
 Decades of thousands of earthly years, beings interested in human species meet to decide on the continuation of the.
 
 [01:34:59] Mark Macy:  
@@ -1192,7 +1192,7 @@ Yeah, sure, go ahead.
 [01:36:06] Mark Macy:  
 Okay. Wow.
 
-[01:36:09] Unknown Speaker 8:  
+[01:36:09] Unknown Speaker 8 (recording):  
 We're problems. The course of bygone decades, of thousands of earthly years, beings interested in the human species meet to decide on the continuation of the project.
 
 [01:36:45] Art Bell:  
@@ -1483,7 +1483,7 @@ Okay,
 [02:05:44] Mark Macy:  
 For the benefit of the planet. So I'm all queued up now. If you want me to fire away, okay. This is a conversation between myself and Konstantin Raudive about a year ago on the telephone.
 
-[02:06:00] Unknown Speaker 10:  
+[02:06:00] Unknown Speaker 10 (recording):  
 The Progress here in Colorado is my group. How soon will people be able to expand into television contacts and computer contacts while we've been stuck with voice for quite a while? I'm thinking of incorporating several energy technologies into the system on my system. See you next time. Thank you, Bob. I got 40 years, and you both have to wait for the uh, thought you, um, you will have to wait for the, uh, thank you that, uh, you can tell me. Okay. Um, can you tell me about the equipment that you use to produce such a perfect, almost perfect, voice. I must take a lot of work on your side. Well, it depends on your... perception. Or, mainly, on your psyche perception. We intend to give plants power systems And to that, too, we also wanted to give a word from that as our work several important things were.
 
 [02:07:48] Mark Macy:  
@@ -1549,7 +1549,7 @@ Absolutely.
 [02:22:05] Mark Macy:  
 So you can see, you can, you won't be able to understand the conversation on the telephone with the gal, but they're speaking in Luxembourgish, I believe. But you can get the feel for the good feelings between them. All right, okay. But first of all, we'll play this section. I'm going to play now. I'll read it first so you know what he's saying. He says, "This is the seventh time that we accompany and guide you on your progress toward a free, wealthy, and sane future, a future in which humanity would have stripped off the chains of intolerance and cruelty, a future in which it will be able to establish fruitful, durable relationships with the light, ethereal realms of existence. So what he's saying is, the whole intent of this is to enrich humanity with very high levels of spirit, where love and light exist. All right, I'll play that now.
 
-[02:22:58] Unknown Speaker 8:  
+[02:22:58] Unknown Speaker 8 (recording):  
 This is the seventh time that we accompany and guide you in your progress toward the free, wealthy, and sane future, in which humanity would have stripped off the chains of intolerance and cruelty, a future in which it will be able to
 
 [02:23:14] Art Bell:  
@@ -1838,10 +1838,10 @@ Well, well, that's the other one I've got here. I've got another headline that s
 Yeah, yeah. They concluded basically that it's an objective form of spirits trying to communicate with us, and they can't deny that. There's no point trying to deny that. It's just a fact of life. That's what the Vatican concluded, I think.
 
 [02:55:17] Art Bell:  
-Wow. Do you have any other really
+Wow. Do you have any other really good ones that you would like to play?
 
 [02:55:21] Mark Macy:  
-Good ones that you would like to play? Yeah, I'd like to play one now that I'm not the only person in this country who's been receiving phone calls from Konstantin Raudive. George Meek has received some Sarah Estep. Now Sarah is the president of the American Association for Electronic Voice Phenomenon, or AA-EVP. And EVP voices are the same as Raudive voices, which you mentioned earlier. So she's been doing this for over ten years from Maryland. She's got a network of people around the country who study these voices, right? Well, she received her first phone call from Konstantin Raudive about three years ago. She was kind of unprepared for it mentally, although technologically she's been prepared. She keeps a tape recorder near the telephone so that whenever she wants to record a voice, she just pushes the record button.
+Yeah, I'd like to play one now that I'm not the only person in this country who's been receiving phone calls from Konstantin Raudive. George Meek has received some Sarah Estep. Now Sarah is the president of the American Association for Electronic Voice Phenomenon, or AA-EVP. And EVP voices are the same as Raudive voices, which you mentioned earlier. So she's been doing this for over ten years from Maryland. She's got a network of people around the country who study these voices, right? Well, she received her first phone call from Konstantin Raudive about three years ago. She was kind of unprepared for it mentally, although technologically she's been prepared. She keeps a tape recorder near the telephone so that whenever she wants to record a voice, she just pushes the record button.
 
 [02:56:14] Art Bell:  
 Sure.
@@ -2227,7 +2227,7 @@ All right. You said you had one more to play.
 [03:29:04] Mark Macy:  
 Yeah. This is as I mentioned earlier. It's very difficult for our spirit colleagues to contact us, especially if they've been away from the Earth for a while. They have to revert to old patterns of thinking and acting that were that they were used to on Earth that they've long forgotten. And with this is a contact from Scott Joplin. He was a ragtime composer. He composed the music for a movie that came out a few years ago called The Sting. And he's been in contact with us a little bit off and on for the past ten years. And this was his very first contact with Earth after he had died. It came in 1987. He called Maggy Harsch-Fischbach in Luxembourg, and you can tell the difficulty he had trying to just say the word hello at the beginning of the conversation. It took about four efforts before he could finally say hello. Okay, so you'll hear that now.
 
-[03:30:08] Unknown Speaker 15:  
+[03:30:08] Unknown Speaker 15 (recording):  
 Hello? Hello? Hello? Hello? Hello? Hello? I'm Mr. Chaplin. Tell me if you want to speak. Chaplin. Chaplin Scott. Hello? Chaplin. Yes, I can hear you. Okay. I'm Mr. Chaplin. I'm here with me. Hello, Mr. Chaplin. I'm here with me. Hello. Mr. Chaplin. Yes? We see...
 
 [03:30:32] Mark Macy:  
