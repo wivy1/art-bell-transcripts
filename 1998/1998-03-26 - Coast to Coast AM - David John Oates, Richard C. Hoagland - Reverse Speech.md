@@ -1863,13 +1863,13 @@ Anyway, let's see how many we can squeeze in on Ed Dames.
 [01:59:51] David John Oates:  
 Okay, let's go.
 
-[01:59:53] Ed Dames:  
+[01:59:53] Ed Dames (recording):  
 Martian invaders. National defense does not include that kind of thing, and it is an answer that they did not want to hear. It was at that juncture, 1985, that I became intensely interested in following up on this.
 
 [02:00:07] David John Oates:  
 What he's talking about? UFOs. National Defense did not want us to did not want to get involved in this. And reversal says they make you doubt it, referring to the UFO phenomenon.
 
-[02:00:20] Ed Dames (recording):  
+[02:00:20] Ed Dames (reversed recording):  
 You doubt it. You doubt it.
 
 [02:00:23] David John Oates:  
@@ -1914,7 +1914,7 @@ Okay, I hear it.
 [02:01:45] David John Oates:  
 Let's do it one more time.
 
-[02:01:48] Ed Dames (recording):  
+[02:01:48] Ed Dames (reversed recording):  
 Rosie is the big fund making it up.
 
 [02:01:51] David John Oates:  
@@ -1956,13 +1956,13 @@ All right.
 [02:03:20] David John Oates:  
 Okay. Now this one here, he's talking about if aliens. I think it was aliens, and I just don't have the full context. This, if they were to go to the United Nations, you know, they would wear a suit and tie, at least learn how to use the devices. It's some conspiratorial statement, I believe.
 
-[02:03:35] Ed Dames:  
+[02:03:35] Ed Dames (recording):  
 And my nation was admitted to the United Nations. I would wear a suit and a tie, or at least learn how to use the devices that were present in the UN, the microphones and other things.
 
 [02:03:48] David John Oates:  
 Okay, and backwards he says, " Offer gunmen, are we in it?
 
-[02:03:54] Ed Dames:  
+[02:03:54] Ed Dames (reversed recording):  
 Offer gunmen, are we in it? Offer gunmen, are we in it? Offer gunmen, are we in it?
 
 [02:04:01] Art Bell:  
@@ -1971,7 +1971,7 @@ Now, is it all four?
 [02:04:03] David John Oates:  
 I well, I heard offer. Let's listen for all four.
 
-[02:04:07] Ed Dames:  
+[02:04:07] Ed Dames (reversed recording):  
 Offer gunmen, are we in it?
 
 [02:04:10] Art Bell:  
@@ -2004,7 +2004,7 @@ Correct.
 [02:06:16] David John Oates:  
 He's talking about the event in 1999. Here he says, "Navy will seal the river." Navy will seal the river at night. Navy will seal the river at night. And there it is.
 
-[02:06:29] Ed Dames:  
+[02:06:29] Ed Dames (reversed recording):  
 Navy will seal the river at night.
 
 [02:06:31] David John Oates:  
@@ -2016,7 +2016,7 @@ Okay,
 [02:06:49] David John Oates:  
 Here we go.
 
-[02:06:50] Ed Dames:  
+[02:06:50] Ed Dames (reversed recording):  
 A message sailor or a message dealer. Send it by hand. Or message dealer. Send it by hand. Or message dealer. Send it by hand. Or message dealer. Send it by hand.
 
 [02:07:01] David John Oates:  
