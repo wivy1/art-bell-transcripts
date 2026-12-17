@@ -17,7 +17,7 @@ Oh, let's see. Oh, here's something else NASA's up to. Maybe. In the First World
 
 Florida, it's Manalapan or something like that. Florida Associated Press: One of the nation's wealthiest towns is soon going to have cameras and computers running background checks on every single car and driver that passes through. The police chief there, a fellow named Clay Walker, said cameras are going to take infrared photos, recording a car's tag number. Then software will automatically run the numbers through law enforcement databases. A 911 dispatcher is alerted should car be stolen or is the subject of a be on the lookout for kind of warning. Next to the tag number, police will have a picture of the driver, taken with another set of cameras. Upgraded versions of the standard surveillance cameras already in place, but this baby will nail your face. And if there's a robbery, police will be able to comb records to determine who drove through town on any given afternoon or evening. In other words, "the courts have ruled that in a public area you have no expectation of privacy," said Walker, one of eleven sworn officers who protects that town's 321 residents. Still, Walker says their data will be destroyed every three months. The town council authorized $60,000 in security upgrades last week after three burglaries this winter robbed residents of $400,000 in jewelry. Oh, it is a rich town. The town averages two or three burglaries per year, and residents demanded something happen fast, and this is what they're doing. So there's going to be cameras, literally everywhere. You would not be able to go through this town without them having a picture of your car, your license plate, and your face. And I remember, you know, just a couple years ago, going to the Super Bowl, and I was the unwitting guinea pig, along with everybody else who went to that Super Bowl, of the nation's first large mass attempt at taking everybody's picture. And they had computers there, and they were looking for felons. Now, nobody, as far as I know, was arrested. You know, nobody got arrested actually because of that. Even if the alarm bells went off and all the rest of it was merely an experiment to see if they could reasonably do it. And I think that what we're seeing here in this story is the perfection or the near perfection of this system. So I guess Big Brother is just about here. It's just about Orwell time, folks. When they can point a camera at you in your car and they can know everything about you in a couple of seconds flat, there's nowhere to run. Even though this would be a very large country. I suppose there was a day in America where, by golly, if you had to be on the lam, you could take off. But I think that day is ending, and I think now we can look forward to the probability, the certainty, the vast certainty that that George is out there winking at us right now, and that privacy, such as we knew it, is no more. That's right. They're everywhere, and nobody's going to go on the lam, not if somebody wants to find you. Very, very different America, isn't it? From the High Desert in the middle of the night, which is where we do our work and our play. This is Coast to Coast AM. I'm Art Bell.
 
-[00:22:41] Ross Mitchell:  
+[00:22:41] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [00:23:23] Art Bell:  
@@ -377,7 +377,7 @@ Well, the problem here is that we're being deindustrialized by a fascist dictato
 [00:41:32] Art Bell:  
 Yeah, it's you're right. It's going to be it's going to be a rough ride. We have a tough economic ride ahead of us, and if you listen carefully, again, you know, messengers are shot, at least metaphorically. I mean, last night's guest kind of painted a fairly dismal picture of our current economic situation with regard to our place in the world right now and what's going on around us, fairly dismal. And speaking of dismal pictures, I just wait till you hear what's coming up next. Dr. Bryan Sykes, who's one of the world, and I really mean this, the world's foremost geneticist, is going to be with us, and he contends that it's well, it's later than you think, guys. Well, actually, it's later than you think, for guys. In other words, eventually there will be no more men. That's it. We're done. The Y chromosome is crumbling, and that's what makes men. From the High Desert, stay right where you are, because we'll be right back.
 
-[00:43:55] Ross Mitchell:  
+[00:43:55] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [00:44:36] Art Bell:  
@@ -593,7 +593,7 @@ Now Genghis Khan lived in the 12th century, and work in Central Asia has shown t
 [01:03:49] Art Bell:  
 And a great big bold capital Y, right? Absolutely. Yeah. Okay, professor. Hold on. We're already at the bottom of the hour, and so we'll take a bit of a break here. Genghis Khan, I suppose, huh? And then, and even the bad guys, the Hitlers of the world, the ruthless dictators of the world, great big capital Ys. You're going to learn a lot tonight, so am I, I'm sure. Professor Bryan Sykes, author of a brand new book that you're going to want to check out. It's called Adam's Curse. From the High Desert, middle of the night, I'm Art Bell.
 
-[01:05:38] Ross Mitchell:  
+[01:05:38] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:06:19] Art Bell:  
@@ -743,7 +743,7 @@ Yeah, we can carry on with that.
 [01:25:46] Art Bell:  
 Good, stay right there, and we'll be right back. We have one of the world's greatest geneticists with us tonight, Professor Bryan Sykes, who's written a brand new book. You're going to want to read this one. It's called "Adam's Curse."
 
-[01:26:59] Ross Mitchell:  
+[01:26:59] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:27:57] Art Bell:  
@@ -879,7 +879,7 @@ Well, in the case of homosexuality, as I said, I don't know the I don't know the
 [01:46:53] Art Bell:  
 I certainly caught what you're suggesting, Professor. Hold on a moment. We'll get right back to you. Within the women's body, there's a war going on. It's a war against males, actually, and the war is being won by the females. And the result of that, in one particular case, might be homosexuality. I'm Art Bell.
 
-[01:48:36] Ross Mitchell:  
+[01:48:36] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:49:17] Art Bell:  
@@ -1125,7 +1125,7 @@ Yeah, yeah. But that's the danger of cloning. So any species that relies on repr
 [02:07:46] Art Bell:  
 Right. Since you're a geneticist, I have got a, I've really got a, what I think is a good question for you. Many times on this program, we talk about aliens, as in from another, you know, world, another planet, another whatever. Yeah. Okay. And they're lovingly called grays. And I, you know, I've always wondered with all the interracial breeding that's going on, and boy, there's a lot of it going on in the world right now. Eventually, and it would be you that I'd have to ask, and I will after the break. Won't we all be grays? Aren't we on the way to becoming the grays ourselves? Think about that. Aren't we well underway right now? Aren't we headed toward becoming what we talk about, the grays?
 
-[02:10:26] Ross Mitchell:  
+[02:10:26] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903.
 
 [02:10:59] Art Bell:  
@@ -1350,7 +1350,7 @@ I will, after the break.
 [02:29:48] Art Bell:  
 All right, there you go. Boy, he's getting good. See, you're on radio for a little while. You learn about these breaks very quickly. The lady from San Antonio. She said it all, huh? I wonder if Juliet and Juliet would rest as easily.
 
-[02:31:56] Ross Mitchell:  
+[02:31:56] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:32:38] Art Bell:  
