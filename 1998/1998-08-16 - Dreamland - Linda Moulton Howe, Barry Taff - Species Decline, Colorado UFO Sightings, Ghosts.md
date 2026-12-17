@@ -1561,5 +1561,5 @@ My pleasure, Art.
 [02:50:54] Art Bell:  
 All right, take care, Doctor Barry Taff. That's it, folks. Out of time. Thank you. From an area near Dreamland. Good night.
 
-[02:51:05] Art Bell:  
+[02:51:05] Art Bell (recording):  
 This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe but don't see. Please join us again next week at this time for Dreamland.
