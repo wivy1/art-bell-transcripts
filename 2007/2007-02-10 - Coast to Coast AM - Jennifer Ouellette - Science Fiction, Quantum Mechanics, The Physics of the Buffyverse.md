@@ -838,7 +838,7 @@ I call myself an agnostic. I'm a little unusual in that I had a very religious u
 Oh, not at all, not at all. But with respect to the actual question, the answer is no.
 
 [01:07:27] Jennifer Ouellette:  
-No. Is no proof of it, and I don't have the kind of faith that can go without, you know, at least some shred of evidence. Everything I think that that is there can be explained scientifically. You know that there's an actual natural mechanism. There's really no need for a god. Doesn't mean there isn't one. You know, and we could all be surprised and find that there is one. But in general, I'm not a fan of organized religion or theology. Even though I might, you know, acknowledge that there might be a god.
+No. There is no proof of it, and I don't have the kind of faith that can go without, you know, at least some shred of evidence. Everything I think that that is there can be explained scientifically. You know that there's an actual natural mechanism. There's really no need for a god. Doesn't mean there isn't one. You know, and we could all be surprised and find that there is one. But in general, I'm not a fan of organized religion or theology. Even though I might, you know, acknowledge that there might be a god.
 
 [01:08:02] Art Bell:  
 Well, I'm in the same camp as you. I kind of I don't know. I kind of think there might be a god because somehow or another it makes sense to me. But that there could be a much larger intelligence than ourselves. That there could be intelligent design. However, a lot collides with it in science, and so I guess I'm kind of an agnostic. But I guess I wish I believed, and I sort of envy the comfort that's given to those who do absolutely have faith. There's a lot of comfort there.
@@ -1534,7 +1534,7 @@ Well, I have one book called Black Bodies and Quantum Cats. That's essentially a
 Are you going to ever sit down and just write a pure science fiction book?
 
 [02:00:23] Jennifer Ouellette:  
-I don't know. That might be kind of fun.
+I don't know. That might be kind of fun, I think.
 
 [02:00:25] Art Bell:  
 I think it would be fun. It'd be good too. It's people like you that turn out the good ones.
@@ -1789,7 +1789,7 @@ Would be. I mean, people are constantly rewriting history. Of course, the old sa
 Right?
 
 [02:15:46] Art Bell:  
-And so, if we could actually visualize things that occurred in the past, and time was not a factor, sure would be fun to go back to the time of Christ, wouldn't it?
+And so, if we could actually visualize things that occurred in the past, and time was not a factor, sure, it would be fun to go back to the time of Christ, wouldn't it?
 
 [02:15:56] Jennifer Ouellette:  
 Yeah, but I'm not sure we could change anything. I mean, basically, even if we could do what the caller's describing, we would just be seeing the light. I mean, we can't. You know, we may see light from a distant supernova, and that tells us that a star has exploded, but we can't actually change the outcome of that event.
