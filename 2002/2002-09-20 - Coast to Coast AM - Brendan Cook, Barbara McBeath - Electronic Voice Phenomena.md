@@ -1955,7 +1955,13 @@ It sounds like
 It sounds like she's singing, and she says so long.
 
 [01:58:48] Art Bell:  
-This I've got to hear. Well, I don't know if I heard the singing part. I clearly heard the so long. That wasn't hard to hear. Let me one more time. Right, so the so long is very clear. I don't know if I heard the singing part, but so long definitely was what that lady said, and that was a lady's voice, right? Yes.
+This I've got to hear.
+
+[01:59:01] Art Bell:  
+Well, I don't know if I heard the singing part. I clearly heard the so long. That wasn't hard to hear. Let me one more time.
+
+[01:59:19] Art Bell:  
+Right, so the so long is very clear. I don't know if I heard the singing part, but so long definitely was what that lady said, and that was a lady's voice, right? Yes.
 
 [01:59:29] Brendan Cook:  
 Yes.
