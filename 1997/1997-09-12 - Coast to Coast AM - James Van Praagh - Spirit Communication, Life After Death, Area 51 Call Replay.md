@@ -31,7 +31,7 @@ Area 51.
 Yeah, that's right. Were you an employee or are you now?
 
 [00:04:07] Caller 1 (recording):  
-I, a former employee. Former employee. I was let go on a medical discharge about a week ago, and I've kind of been running across the country. Oh man, I don't know where to start. They're going to they'll triangulate on this position really really soon.
+I'm a former employee. Former employee. I was let go on a medical discharge about a week ago, and I've kind of been running across the country. Oh man, I don't know where to start. They're going to they'll triangulate on this position really really soon.
 
 [00:04:30] Art Bell (recording):  
 So you can't spend a lot of time on the phone. So give us something quick.
@@ -45,18 +45,18 @@ But they're not doing. They're not doing anything.
 [00:05:32] Caller 1 (recording):  
 They are not. They want the major population centers wiped out, so that the few that are left will be more easily controllable.
 
-[00:05:48] Art Bell:  
+[00:05:48] Art Bell (recording):  
 Discharge.
 
-[00:05:48] Caller 1:  
-I started
+[00:05:48] Caller 1 (recording):  
+I started getting-
 
 [00:06:11] Art Bell:  
 Weird, weird stuff. In all my life, I mean, I went in the other room, and I looked at the uplink transmitter, and it was like it was dead as a doornail. I mean, everything was uns. There was no sync light. There was no anything. It lost everything. My transmitter lost everything, and the network using the same satellite to transfer it to New Jersey did not lose it. But it wasn't because of anything that happened here. It was because the satellite itself, they say, lost the link to Earth, didn't know where Earth was anymore, or at least a portion of it, and took about a quarter of the totality of the channels, 250, off the air. Now, is that weird or what? Okay, that's it. That's what happened last night, and I can only assure you that GE Americom told us exactly as I just reported to you that the satellite lost Earth track, totally unheard of, totally weird, and that it should occur during a call of that sort, beyond all reason. I believe in coincidences, but it's beginning to get a little brutal out there.
 
 I would say, listen, one item before we bring on James Van Praagh, and that is Hurricane Linda. Now you know I've talked to you about weather changes, right? There is a massive Category Five hurricane, and when I say massive, I mean really massive. They were reporting 180 to 90 mile per hour sustained winds. They're reporting over 200 mile per hour gusts. Well, here let me read you a fact. One of zillions, Art. Here's an El Nino quickening update. ABC News reported tonight that the strongest Pacific hurricane on record has formed off the tip of Baja, with sustained winds in excess of 185, actually 200 miles an hour. The storm is moving north, northwest, parallel with the coast. They claim it may weaken somewhat. If it stays on its present course, it could easily move east and slam into Southern California, anywhere between San Diego and Los Angeles. If this happens, it will be the first hurricane or tropical storm to hit California since 1939. Now, I've got to tell you this: they are depending on this storm getting weaker as it moves north, and of course the waters north would normally be quite a bit cooler. What they may not be calculating is the 10 to 12 degree hike in the water, which would be fully capable of sustaining this storm, if not at present levels, at very, very serious levels. And so, everybody in Southern California, I would say, be prepared is what I would say. Be prepared. The prevailing weather patterns, once it gets up that far, are west to east, and it might move that storm right into California. These, ladies and gentlemen, are strange times we live in.
 
-James Van Praagh, I am told by Dannion Brinkley, who continues to get better, is the real McCoy. I know that Dannion Brinkley is the real McCoy, and so I trust his word regarding James Van Praagh. He has received James has over 10,000 letters after appearances on NBC's The Other Side. He's been featured on Unsolved Mysteries, Strange Universe, Paranormal Borderline, and countless others. His book, his upcoming book, is titled " Talking to Heaven," and we will talk with James Van Praagh about that beginning right now. James, Welcome to the program.
+James Van Praagh, I am told by Dannion Brinkley, who continues to get better, is the real McCoy. I know that Dannion Brinkley is the real McCoy, and so I trust his word regarding James Van Praagh. He has received James has over 10,000 letters after appearances on NBC's The Other Side. He's been featured on Unsolved Mysteries, Strange Universe, Paranormal Borderline, and countless others. His book, his upcoming book, is titled "Talking to Heaven," and we will talk with James Van Praagh about that beginning right now. James, welcome to the program.
 
 [00:10:30] James Van Praagh:  
 Thank you, Art, very much.
