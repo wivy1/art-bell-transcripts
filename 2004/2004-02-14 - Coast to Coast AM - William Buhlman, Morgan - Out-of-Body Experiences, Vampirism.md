@@ -5,7 +5,7 @@
 **Topics:** Out-of-Body Experiences, Vampirism  
 
 [00:00:29] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be in the cosmos. I'm Art Bell, and this is that program covering all those time zones called Coast to Coast AM Weekend Version. It's great to be here, an honor to be here, actually. And in a moment, we're going to do something that I've never done before. Yeah, I I just can't resist these things. So I have no idea what we're about to get into. I mean, but I get an email like this, and it's irresistible for me. Morgan sends me an email which says, "Yo, Art, I'm a blood-drinking, casket-sleeping vampire. It's more fun than you'd imagine. Vampirism has a deadly side as well. Want to talk about it?" Well, yes. I just love this kind of email, but you never really know what you're going to be getting into. You just never know. But I have never interviewed a vampire. I know Annie has, but not for this would be a first for me. I think. Anyway, so we'll do that here in a minute. I think.
+From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be in the cosmos. I'm Art Bell, and this is that program covering all those time zones called Coast to Coast AM Weekend Version. It's great to be here, an honor to be here, actually. And in a moment, we're going to do something that I've never done before. Yeah, I I just can't resist these things. So I have no idea what we're about to get into. I mean, but I get an email like this, and it's irresistible for me. Morgan sends me an email which says, "Yo, Art, I'm a blood-drinking, casket-sleeping vampire. It's more fun than you'd imagine. Vampirism has a deadly side as well. Want to talk about it?" Well, yes. I just love this kind of email, but you never really know what you're going to be getting into. You just never know. But I have never interviewed a vampire. I know Annie has, but not for me. This would be a first for me. I think. Anyway, so we'll do that here in a minute. I think.
 
 Looking around the world, it doesn't look too good as usual. Guerrillas overwhelmed an Iraqi police station west of Baghdad, meeting little resistance, and they went room to room, shooting police. In a bold, very well-organized assault, it killed 23 and freed dozens of prisoners. Moreover, you know the the poor police in Baghdad. They're trying to keep them employed. They're paying a good wage for police, but they're getting mowed down. And even at the good wage, you'd have to think twice, I'm sure. Democratic presidential frontrunner John Kerry does it here in Nevada and the District of Columbia, and he would appear well on his way to the nomination. President Bush is sagging in the poll numbers, and the Democrats are pounding away, unrelenting, and things are beginning to get pretty hot in the presidential race. So he's made some about faces: the the Iraq War intelligence, his own military service record in question, cooperation with the panel investigating the 9/11 attacks-I mean, just backwards on everything. So politics getting hot. Let's see. A Carnival Cruise Line ship returned from a five-day cruise to Mexico on Saturday with more than 300 people sick. There's been an awful lot of that going on with cruise lines. Have you noticed? Looks like this may be the norovirus they call it, spread through contaminated food, contact with infected people, poor hygiene, and the whole thing they say can be prevented by washing one's hands.
 
@@ -39,13 +39,13 @@ In Kentucky?
 Yes.
 
 [00:05:07] Art Bell:  
-Ah, good. That's
+Ah, good.
 
 [00:05:08] Morgan:  
-Where I live.
+That's where I live.
 
 [00:05:09] Art Bell:  
-Ways away. All righty. I just, I've got a million questions. So, I, where to begin? Let's see. You said, " Well, okay." You said vampirism has its fun side, and why don't we begin there? What What's fun about being a vampire?
+Ways away. All righty. I just, I've got a million questions. So, I, where to begin? Let's see. You said, "Well, okay." You said vampirism has its fun side, and why don't we begin there? What's fun about being a vampire?
 
 [00:05:27] Morgan:  
 Well, there's a playful side to vampirism.
@@ -117,7 +117,7 @@ Do you know how many people may have driven in stakes over the years and forgott
 Well, pretty much so. But I was born with the bloodlust, and when you have the bloodlust, the first time you taste human blood, it unlocks the higher senses.
 
 [00:08:05] Art Bell:  
-Can you can you remember the very first taste you had?
+Can you remember the very first taste you had?
 
 [00:08:12] Morgan:  
 I can almost remember when I could not.
@@ -147,7 +147,7 @@ Three, four.
 Yes, a very strange child.
 
 [00:08:35] Art Bell:  
-God, you barely barely given up the bottle.
+God, you've barely given up the bottle.
 
 [00:08:37] Morgan:  
 Mm-hmm.
@@ -219,7 +219,7 @@ Mm-hmm.
 How is it possible to ask how big your circle or coven is?
 
 [00:10:18] Morgan:  
-At this time, we have over over 50 vampires.
+At this time, we have over 50 vampires.
 
 [00:10:21] Art Bell:  
 Holy mack! Holy smokes!
@@ -246,13 +246,13 @@ Do vampire? Are they able? Vampires able to recognize each other? I mean, could 
 And for the most part, yes.
 
 [00:11:15] Art Bell:  
-Really, is it is it a look? Is it a what? I mean, I'd like to know how to recognize vampire.
+Really, is it a look? Is it a what? I mean, I'd like to know how to recognize vampire.
 
 [00:11:21] Morgan:  
 It's more of a spiritual vibe that someone gives off, and when you sense that, you can then draw into that and get to know the person better. And as time goes on, you find out if they would be interested
 
 [00:11:39] Art Bell:  
-In joining, making a donation, all of the above. You know, it's hard for. Do you understand? It's hard for most, probably Americans sitting here listening, to believe that there really are vampires. I mean, it really will come as a shock to to a lot of people. I mean, it's just sort of the thing of myth and movie. But it's real.
+In joining, making a donation, all of the above. You know, it's hard for. Do you understand? It's hard for most, probably Americans sitting here listening, to believe that there really are vampires. I mean, it really will come as a shock to a lot of people. I mean, it's just sort of the thing of myth and movie. But it's real.
 
 [00:12:01] Morgan:  
 Oh yes, and this is a worldwide phenomenon. I've so learned. In New York City, there's thousands. In Atlanta, there's several thousand.
@@ -327,7 +327,7 @@ Well, that's it. Happens around puberty for most people, and it's a lust for blo
 Yeah, you're making that very clear.
 
 [00:14:06] Morgan:  
-I mean, there's no way way around that. You desire blood.
+I mean, there's no way around that. You desire blood.
 
 [00:14:11] Art Bell:  
 No, it just literally stands the hairs on the back of my neck up. I mean, thinking of you with your canine teeth and your look, I just.
@@ -354,13 +354,13 @@ So that's the modern vampire world, huh? Mm-hmm. From a willing donor.
 I would be very leery of someone walking in an alley who would want to bite you on the neck.
 
 [00:14:46] Art Bell:  
-Well, see, I I know I shouldn't be, but I'm even a little leery when the Red Cross would like my blood. But but I mean, to get a solicitation from you, for example, I I just I can't imagine how people, how you could talk people, even leaning sort of in your direction, to you know, time to give for the cause.
+Well, see, I know I shouldn't be, but I'm even a little leery when the Red Cross would like my blood. But I mean, to get a solicitation from you, for example, I just I can't imagine how people, how you could talk people, even leaning sort of in your direction, to you know, time to give for the cause.
 
 [00:15:08] Morgan:  
 Well, this is not for everyone. We know that people who are born to this are the people we invite to our group.
 
 [00:15:18] Art Bell:  
-It, I think, concerns me that there really are as many as you're claiming there. I mean, thousands of you in some some cities. Do Do you think most are as devoted to the lifestyle as you are? I mean, is it a very serious thing once you're in it? That's in it. You're in it. Yes.
+It, I think, concerns me that there really are as many as you're claiming there. I mean, thousands of you in some cities. Do you think most are as devoted to the lifestyle as you are? I mean, is it a very serious thing once you're in it? That's in it. You're in it. Yes.
 
 [00:15:39] Morgan:  
 Yes. And especially in Las Vegas near you.
@@ -390,7 +390,7 @@ Yes,
 It's a wonderful city to be in during the night.
 
 [00:16:00] Art Bell:  
-Well, the nice thing here is, you know, out in the desert, we have a long way to see you coming. But but I suppose you do. Do vampires still prowl the night?
+Well, the nice thing here is, you know, out in the desert, we have a long way to see you coming. But I suppose you do. Do vampires still prowl the night?
 
 [00:16:12] Morgan:  
 Yes.
@@ -402,16 +402,16 @@ And you like cemeteries.
 Mm-hmm. And we have nightclubs that we go to.
 
 [00:16:18] Art Bell:  
-Now, do you ever run into situations where you know, like when fifty people gather at night in a cemetery, for example, or or even a ten, you know, a fifth of that, it would tend to draw attention to things, and occasionally, I'm sure you would have brushes with terrestrial law enforcement.
+Now, do you ever run into situations where you know, like when 50 people gather at night in a cemetery, for example, or or even a ten, you know, a fifth of that, it would tend to draw attention to things, and occasionally, I'm sure you would have brushes with terrestrial law enforcement.
 
 [00:16:37] Morgan:  
-It's really no problem. We know where to go, and we know where not to go, and we're we're breaking no laws.
+It's really no problem. We know where to go, and we know where not to go, and we're breaking no laws.
 
 [00:16:47] Art Bell:  
 Well,
 
 [00:16:47] Morgan:  
-We're very careful. If a policeman does show up, then we then we stop.
+We're very careful. If a policeman does show up, then we stop.
 
 [00:16:52] Art Bell:  
 I guess it's true. I mean, there's no law against sleeping in a casket. I suppose there's no law against drawing blood in the manner that you've described. I'm not sure about that. There could be some health code things, but basically, yeah, it doesn't seem like you're breaking the law. But still, when a bunch of people professing to be vampires gather in a cemetery at night, I would think occasionally there would be I don't know a brush with authorities, and have you had any?
@@ -435,7 +435,7 @@ Yes.
 Yes.
 
 [00:17:34] Morgan:  
-Yes. I I've married my vampire wife.
+Yes. I've married my vampire wife.
 
 [00:17:38] Art Bell:  
 Your wife is a vampire.
@@ -444,7 +444,7 @@ Your wife is a vampire.
 Yes.
 
 [00:17:42] Art Bell:  
-Well, that makes it convenient, I guess. Did Did you meet at a vampire gathering of some sort, or?
+Well, that makes it convenient, I guess. Did you meet at a vampire gathering of some sort, or?
 
 [00:17:51] Morgan:  
 Oh, no! I met her at a club, and I knew from the moment I saw her that I had known her before, and that was in fact, the case. We had incarnated into this life to meet each other.
@@ -456,7 +456,7 @@ So you saw and saw red.
 Yes.
 
 [00:18:11] Art Bell:  
-Yes. Do you think that? So, so you then do think that we are mortal beings? That even your your vampire lusting body will pass away in the normal human lifespan, or do you think is there some reason to believe that the ingestion of blood and and whatever all will bring some kind of immortality to you? That that you will live a longer natural lifespan?
+Yes. Do you think that? So, so you then do think that we are mortal beings? That even your vampire lusting body will pass away in the normal human lifespan, or do you think is there some reason to believe that the ingestion of blood and whatever all will bring some kind of immortality to you? That that you will live a longer natural lifespan?
 
 [00:18:37] Morgan:  
 I would like to think so. I know that my human body will die, but while I'm here now...
@@ -516,7 +516,7 @@ Huh?
 And human invisibility, I would like to master that.
 
 [00:19:45] Art Bell:  
-You would like to be invisible. I can see how vampire would certainly consider that that would have its its advantages.
+You would like to be invisible. I can see how vampire would certainly consider that that would have its advantages.
 
 [00:19:54] Morgan:  
 And it is believed that to be in the earth,
@@ -558,7 +558,7 @@ Oh, that would be one for you and
 One for my wife.
 
 [00:20:37] Art Bell:  
-One for my wife. So, once again, your wife is also a vampire.
+One for your wife. So, once again, your wife is also a vampire.
 
 [00:20:44] Morgan:  
 Yes.
@@ -570,7 +570,7 @@ Uh huh. All right. Well, Morgan, hold on. I'm sure they'll have questions for yo
 This part of the show, listen online with Streamlink. Log on to `coasttocoastam.com`.
 
 [00:22:49] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll-free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [00:23:30] Art Bell:  
 Even though I've been having a little fun with Morgan, Morgan is a to read from his email again a blood-drinking, casket-sleeping vampire. And you know, in the first half hour of calling Morgan, I began to get the idea that no, Morgan isn't kidding. He really is this. He's got plans to be buried five feet down with a little straw going up to take air, so he can really get the feel of the dirt. Anyway, Morgan's vampire, and we'll be right back with him. Once again, Morgan. All right, Morgan.
@@ -603,7 +603,7 @@ Well, right. But why do you say that? I mean,
 There are a lot of psychotic people in the world that will take advantage of you.
 
 [00:24:49] Art Bell:  
-And that that that that wouldn't be you.
+And that wouldn't be you.
 
 [00:24:51] Morgan:  
 No.
@@ -615,7 +615,7 @@ So so there's some troubled portion of the vampire world.
 Yes, a small segment of teens, mostly, mostly teens.
 
 [00:25:03] Art Bell:  
-Always a few bad apples, huh? But you know, are you the one thing? I guess I want to know, and and really everybody else listening would want to know. You really are claiming that there are thousands of
+Always a few bad apples, huh? But you know, are you the one thing? I guess I want to know, and really everybody else listening would want to know. You really are claiming that there are thousands of
 
 [00:25:15] Morgan:  
 Yes
@@ -639,7 +639,7 @@ You know, I never thought of that. Go to like Google, Google, and Google vampire
 Yes, there are churches in New York City, temples, and there's one in Seattle. We have them; they're growing.
 
 [00:25:43] Art Bell:  
-You know, I actually, I think I believe you. I really do. I think that that it may be so, and and that's going to concern a lot of people. All right, a few questions from the audience. First-time caller line. You're on the air with Morgan the Vampire.
+You know, I actually, I think I believe you. I really do. I think that that it may be so, and that's going to concern a lot of people. All right, a few questions from the audience. First-time caller line. You're on the air with Morgan the Vampire.
 
 [00:26:00] Caller 1 (David):  
 Yes. Hi, my name's David. I'm calling from New Jersey.
@@ -711,7 +711,7 @@ Thank you.
 Take care. Yeah. I began to realize. I mean, you never know. See, when you get an email like this, whether you're going to get the real McCoy or whether you're going to get, you know, somebody yanking on your leg, but you-you really do seem.
 
 [00:27:03] Morgan:  
-Yes, there's some people who who question the whole thing, but to me, it's a lifestyle. It's a way of life. I've become this, and I enjoy it. We all do.
+Yes, there's some people who question the whole thing, but to me, it's a lifestyle. It's a way of life. I've become this, and I enjoy it. We all do.
 
 [00:27:13] Art Bell:  
 Well, we all-not all of us do.
@@ -834,7 +834,7 @@ Mm-hmm. And we worship our undead gods.
 Undead gods.
 
 [00:29:17] Morgan:  
-The the people, the vampires that have been here before, that have passed on.
+The people, the vampires that have been here before, that have passed on.
 
 [00:29:22] Art Bell:  
 Yes.
@@ -849,7 +849,7 @@ Channeling.
 We worship them.
 
 [00:29:28] Art Bell:  
-I'm kind of down on channeling. I I I don't know why. It seems to me that channeling. Well, I don't know. Just so would be so easy to fake it. I was never much of a channel person.
+I'm kind of down on channeling. I don't know why. It seems to me that channeling. Well, I don't know. Just so would be so easy to fake it. I was never much of a channel person.
 
 [00:29:40] Art Bell:  
 East of the Rockies, you're on the air with Morgan.
@@ -885,7 +885,7 @@ Yes, that's correct.
 Yeah,
 
 [00:30:09] Morgan:  
-I will need oxygen to to breathe. I will be slowing my body down while I'm in the in the ground.
+I will need oxygen to breathe. I will be slowing my body down while I'm in the ground.
 
 [00:30:16] Art Bell:  
 Yes.
@@ -912,7 +912,7 @@ That's amazing. It's really amazing that so there's like this whole world out th
 Well, you're learning now.
 
 [00:30:55] Art Bell:  
-I I guess I am. West of the Rockies, you're on the air with Morgan the Vampire.
+I guess I am. West of the Rockies, you're on the air with Morgan the Vampire.
 
 [00:31:01] Caller 4 (Kurt):  
 Hey, this is Kurt in Phoenix.
@@ -935,11 +935,8 @@ Or when he said all that, did you just drop the phone?
 [00:31:24] Caller 4 (Kurt):  
 I'm sorry.
 
-[00:31:24] Unknown Speaker 2:  
-No,
-
 [00:31:24] Art Bell:  
-I'm talking to Morgan here.
+No, I'm talking to Morgan here.
 
 [00:31:26] Morgan:  
 I believe in God.
@@ -957,7 +954,7 @@ And the devil
 Thinks about you drinking blood and stuff. All this
 
 [00:31:34] Art Bell:  
-He couldn't be that. He couldn't be that. Well, I don't know. You you wouldn't think he'd be that happy about it, though.
+He couldn't be that. He couldn't be that. Well, I don't know. You wouldn't think he'd be that happy about it, though.
 
 [00:31:40] Caller 4 (Kurt):  
 Yeah, you worry about going to hell.
@@ -1074,10 +1071,10 @@ Mm-hmm.
 Is blood at times? I mean, does it, you know, sort of dry up? I mean, your connections for blood not be available at the right time, or what?
 
 [00:33:36] Morgan:  
-Yeah, that can't happen. And there have been times when vampires have gone and hurt people who didn't want to be involved in this.
+Yeah, that can happen. And there have been times when vampires have gone and hurt people who didn't want to be involved in this.
 
 [00:33:44] Art Bell:  
-That would that be? Is this the dark side, the deadly side that you also included when when you sent me the email? You talked about a deadly serious side. What is the deadly serious side?
+That would that be? Is this the dark side, the deadly side that you also included when you sent me the email? You talked about a deadly serious side. What is the deadly serious side?
 
 [00:33:57] Morgan:  
 For us, it would be the law.
@@ -1103,7 +1100,7 @@ We've we've read about those in the newspaper.
 They give us all a bad name.
 
 [00:34:14] Art Bell:  
-There's always a few bad apples. I I guess even with vampirism, huh? All right. Well, it's interesting to see what the reaction of the audience is like. The first time caller line, you're on on the air. Hello.
+There's always a few bad apples. I guess even with vampirism, huh? All right. Well, it's interesting to see what the reaction of the audience is like. The first time caller line, you're on the air. Hello.
 
 [00:34:29] Caller 6 (Jason):  
 Yeah, I'm a friends with Morgan, the vampire.
@@ -1115,13 +1112,13 @@ Oh,
 I actually know him, and
 
 [00:34:34] Art Bell:  
-Yeah, your accent sounds somewhat similar, actually. So you you really know him? What is your name?
+Yeah, your accent sounds somewhat similar, actually. So you really know him? What is your name?
 
 [00:34:40] Caller 6 (Jason):  
 Jason. I'm friends with Nathan and Adam, your sons.
 
 [00:34:45] Art Bell:  
-Hello. Okay. One thing is, turn your radio off. Turn that radio off, Kevin. Turn Kevin. Yes. So you you know Morgan, huh?
+Hello. Okay. One thing is, turn your radio off. Turn that radio off, Kevin. Turn Kevin. Yes. So you know Morgan, huh?
 
 [00:34:55] Caller 6 (Jason):  
 Yes, I'm. I know both of his sons, and I can verify he is a vampire. I have seen the coffins, I have seen the fangs, and all that stuff.
@@ -1145,13 +1142,13 @@ Okay, so you know Morgan. You know Morgan. Do you recognize this person?
 Yes.
 
 [00:35:13] Art Bell:  
-Yeah. So you're verifying he's he's a vampire.
+Yeah. So you're verifying he's a vampire.
 
 [00:35:16] Caller 6 (Jason):  
 Yes.
 
 [00:35:18] Art Bell:  
-Did he, like, tell you this, or did did you just realize, holy smokes, Morgan's a vampire?
+Did he, like, tell you this, or did you just realize, holy smokes, Morgan's a vampire?
 
 [00:35:27] Caller 6 (Jason):  
 Well, you know he's he's disgusted with him, and I've seen his fangs, and I've seen the coffins by going and visiting my friends, and I've asked him stuff about it. It's kind of interesting, cool.
@@ -1175,7 +1172,7 @@ When you're around him?
 No, never felt threatened. Never, you know, felt any kind of you know threat from Morgan. He's cool dude, and you know I don't think he would, you know, do anything without asking, or you know, like you said, the blood circle and all that stuff. You know.
 
 [00:36:07] Art Bell:  
-I I appreciate your call, and I'm sure Morgan appreciates the the support.
+I appreciate your call, and I'm sure Morgan appreciates the support.
 
 [00:36:12] Morgan:  
 Thank you, Dave.
@@ -1202,7 +1199,7 @@ What is that? Some kind of plug? That's a plug, huh?
 No.
 
 [00:36:50] Art Bell:  
-Do you have a serious question? Come on, we got a vampire here. You don't get a chance to ask a vampire question every every day. Okay.
+Do you have a serious question? Come on, we got a vampire here. You don't get a chance to ask a vampire question every day. Okay.
 
 [00:36:56] Caller 7 (Jazz Cat):  
 No,
@@ -1275,14 +1272,8 @@ We're very careful, and we screen our donors so to make sure that that is not a 
 [00:38:11] Art Bell:  
 They practice safe vampirism. He wants that known. All right.
 
-[00:38:16] Unknown Speaker 1:  
-All
-
-[00:38:16] Unknown Speaker 3:  
-Right,
-
 [00:38:16] Art Bell:  
-There you are. First time caller line. You are on the air with Morgan.
+All right, there you are. First time caller line. You are on the air with Morgan.
 
 [00:38:20] Caller 9:  
 Hey, Art. How you doing?
@@ -1306,7 +1297,7 @@ Yes, we do, and I worry very much about that. And I'm very careful, as I told yo
 How do you test the blood?
 
 [00:38:58] Morgan:  
-We have we have a nurse in our circle.
+We have a nurse in our circle.
 
 [00:39:01] Caller 9:  
 Okay.
@@ -1345,7 +1336,7 @@ I believe it because the guy knows a mathematician. I won't mention his name.
 No, thank you, don't.
 
 [00:40:13] Caller 9:  
-But he he he is a very intelligent guy, and you know I I've never seen him transform, but I really believe it because he believes it. So you know that's the best I can tell you.
+But he is a very intelligent guy, and you know I've never seen him transform, but I really believe it because he believes it. So you know that's the best I can tell you.
 
 [00:40:25] Art Bell:  
 So he claims that kind of in the middle of the night he transforms into a wolf.
@@ -1357,7 +1348,7 @@ Absolutely, there's a whole culture. They they have rules. I mean, they have lik
 Yes, and if we can help those people who have that werewolf feeling by donating blood to them to stop them from hurting someone, we'll be more than happy to do that.
 
 [00:40:47] Art Bell:  
-Okay, are you saying that werewolves, from the public's point of view, might be more of a danger than than vampires?
+Okay, are you saying that werewolves, from the public's point of view, might be more of a danger than vampires?
 
 [00:40:56] Morgan:  
 I would think so. Yes.
@@ -1404,7 +1395,7 @@ Morgan, we're out of time, brother.
 [00:42:12] Art Bell:  
 It has been unusual, and I really appreciate you coming on the air. Thank you.
 
-[00:42:17] Unknown Speaker 4:  
+[00:42:17] Unknown Speaker 2:  
 Right.
 
 [00:42:18] Art Bell:  
@@ -1419,7 +1410,7 @@ Yeah. Good morning. Truly. Only in America.
 [00:42:27] Art Bell:  
 Roll up and get the lost. In
 
-[00:42:28] Unknown Speaker 5:  
+[00:42:28] Unknown Speaker 3:  
 America,
 
 [00:42:36] Art Bell:  
@@ -1428,17 +1419,17 @@ We'll be back and we'll talk about out-of-body experiences from the high desert 
 [00:42:46] Ross Mitchell:  
 The official website of Coast to Coast AM is `www.coasttocoastam.com`. In America. I don't know
 
-[00:42:54] Unknown Speaker 6:  
+[00:42:54] Unknown Speaker 4:  
 Why. I don't know
 
-[00:42:55] Unknown Speaker 5:  
+[00:42:55] Unknown Speaker 3:  
 Why.
 
 [00:44:06] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222 to talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:44:47] Art Bell:  
-It is indeed, and it is the weekend, a Saturday night at that. I hope everybody is well. This is going to be extremely interesting. Vampires, wow! Coming up, William Buhlman, who happens to be America's leading expert on out-of-body experiences. That's right. The author's thirty years of extensive personal out-of-body explorations give him a unique and thought-provoking insight into this subject. This is real stuff, folks. I had one. I know. During the last eight years, he's conducted an international out-of-body experience survey that includes over sixteen thousand participants from thirty-two countries. The provocative results of this survey are presented in his latest book, "The Secret of the Soul." The Secret of the Soul. That's a good title. As a certified hypnotherapist, William incorporates various methods, including hypnosis, visualization, meditation techniques, in his workshops to explore the profound nature of out-of-body experiences and the benefits of accelerated personal development. Through lectures, workshops, and in his books, the author teaches the preparation and techniques of of authentic spiritual exploration.
+It is indeed, and it is the weekend, a Saturday night at that. I hope everybody is well. This is going to be extremely interesting. Vampires, wow! Coming up, William Buhlman, who happens to be America's leading expert on out-of-body experiences. That's right. The author's 30 years of extensive personal out-of-body explorations give him a unique and thought-provoking insight into this subject. This is real stuff, folks. I had one. I know. During the last eight years, he's conducted an international out-of-body experience survey that includes over 16,000 participants from 32 countries. The provocative results of this survey are presented in his latest book, "The Secret of the Soul." The Secret of the Soul. That's a good title. As a certified hypnotherapist, William incorporates various methods, including hypnosis, visualization, meditation techniques, in his workshops to explore the profound nature of out-of-body experiences and the benefits of accelerated personal development. Through lectures, workshops, and in his books, the author teaches the preparation and techniques of authentic spiritual exploration.
 
 It is possible to leave your body. Let me say that again. It is possible to leave your body. I did it once, uninvited, unexpected, maybe even unwelcome. Although certain aspects of it were very pleasurable and wonderful, but I, you know, I wouldn't. I don't think I'd. I don't think I would want to repeat it. And I have certainly never attempted to repeat it. If you're curious what this is, and I imagine a lot of you are, I know that a lot of you know a lot about this particular subject, and a lot of you don't know a darn thing about it. So we'll of course cover some of the basics, and then I guess some of the more exotic stuff involving out-of-body experiences coming up. This will seem positively tame compared to interviewing a vampire. William, welcome to the show.
 
@@ -1446,10 +1437,10 @@ It is possible to leave your body. Let me say that again. It is possible to leav
 Hello, Art. It's a pleasure to talk to you again.
 
 [00:47:19] Art Bell:  
-It's nice to have you back. Did you? Can you imagine in your wildest dreams that across the country there are thousands and thousands of vampires and werewolves and the things that we think are, you know, myth and movie, right? But really, these people who think they're vampires and and all the rest of it, all across America, do you think that could be true?
+It's nice to have you back. Did you? Can you imagine in your wildest dreams that across the country there are thousands and thousands of vampires and werewolves and the things that we think are, you know, myth and movie, right? But really, these people who think they're vampires and all the rest of it, all across America, do you think that could be true?
 
 [00:47:44] William Buhlman:  
-I I don't doubt anything.
+I don't doubt anything.
 
 [00:47:47] Art Bell:  
 Yeah, I've come to the same point. Yeah, I've come to the same point where like nothing shocks me anymore.
@@ -1497,7 +1488,7 @@ Generally not. That's one of the biggest misconceptions because we live under a 
 When there's certain there's a certain relationship between OBEs or out-of-body experiences and near-death experiences, right?
 
 [00:49:44] William Buhlman:  
-Oh yeah, there is a direct and OBE is part of the elements involved in a near-death experience.
+Oh yeah, there is a direct, an OBE is part of the elements involved in a near-death experience.
 
 [00:49:51] Art Bell:  
 It is,
@@ -1518,7 +1509,7 @@ I know I'm asking you terribly hard questions. That it's hard to get answers for
 Well, I think this. So I think it's the real separation is really the astral body, the emotional body has separated, and most people identify with that as being their self. So they, they just assume that the soul has left the body. But the bottom line is there's a big difference between a near-death experience and an out-of-body experience. Out-of-body experiences are much more prevalent because they occur spontaneously during sleep, and you know, of course, you don't have to die.
 
 [00:50:56] Art Bell:  
-Right, right. That's a good point. Of course, you don't have to die, but still, you know, I I'm going to do what I I'm forced to do because I've got to I have to relate to my own experience. This has happened to me, as you know.
+Right, right. That's a good point. Of course, you don't have to die, but still, you know, I'm going to do what I'm forced to do because I've got to I have to relate to my own experience. This has happened to me, as you know.
 
 [00:51:10] William Buhlman:  
 Yeah,
@@ -1545,7 +1536,7 @@ It happens to millions of people every day. I get incredible feedback from peopl
 Well, that's why this is such a hot topic because this does happen to people. It really does happen to people, and I would imagine what percentage of people, William, do you think that this happens to? Don't have the slightest doggone idea what an OBE is. Don't listen to Coast to Coast AM or any other show like it. They just they have no idea what just happened to them.
 
 [00:52:17] William Buhlman:  
-Oh, that's the problem, Art. Most people that have these experiences don't have a clue, and they can't. They don't have any accurate information, so they they just slough it off.
+Oh, that's the problem, Art. Most people that have these experiences don't have a clue, and they can't. They don't have any accurate information, so they just slough it off.
 
 [00:52:28] Art Bell:  
 I mean, a lot of people would think, "What, did I just have a heart attack or a stroke or something like that?" Or because it's pretty dramatic when it happens.
@@ -1560,7 +1551,7 @@ Yeah,
 Because that's their frame of reference on this topic. Some people, I've had letters from people that think that the devil is taking them away, and it all depends on your frame of reference. And unfortunately, our society is not well educated on this universal topic. It isn't really into the just this last ten years that people really started to talk about this subject openly.
 
 [00:53:17] Art Bell:  
-Well, you're right about one thing. It's it is universal. It's just so all of us. When did the awareness of OBEs break from the sort of individual observation to people writing books, people beginning to realize, holy smokes, this really can happen. You really can leave your body. When did it? You know, it's still not mainstream, so I can't say when did it go mainstream. But I mean, when did it it it sort of congeal into the world talking about it?
+Well, you're right about one thing. It's it is universal. It's just so all of us. When did the awareness of OBEs break from the sort of individual observation to people writing books, people beginning to realize, holy smokes, this really can happen. You really can leave your body. When did it? You know, it's still not mainstream, so I can't say when did it go mainstream. But I mean, when did it sort of congeal into the world talking about it?
 
 [00:53:51] William Buhlman:  
 I think that began with Moody's work that come out, Life After Life, with his near death work, where he talks about he actually coined the word out of body in that book, which was published, I believe, in 1972.
@@ -1575,13 +1566,13 @@ Yes, who's a wonderful man, and he did a great service to humanity by breaking t
 Okay, so this is a still though it's a relatively new recognized phenomena. Is that fair to say?
 
 [00:54:45] William Buhlman:  
-Is. It's really about twenty years or twenty to thirty years old that it's in. Really, in the last ten, though, I would say it's really become mainstream, where you see bumper stickers and T-shirts and stuff like that out there. And
+Is. It's really about 20 years or 20 to 30 years old that it's in. Really, in the last ten, though, I would say it's really become mainstream, where you see bumper stickers and T-shirts and stuff like that out there. And
 
 [00:55:00] Art Bell:  
 Do you really?
 
 [00:55:01] William Buhlman:  
-Oh yeah, they're out there. It's kind of surprising. I was in Vegas doing doing a workshop, and somebody had a you know, don't bother me. They were sitting at the casino playing cards. I couldn't believe it. At the on the T-shirt on the back, it said, "Don't don't bug me. I'm having an OBE. I'll be back in a few minutes."
+Oh yeah, they're out there. It's kind of surprising. I was in Vegas doing a workshop, and somebody had a you know, don't bother me. They were sitting at the casino playing cards. I couldn't believe it. At the on the T-shirt on the back, it said, "Don't don't bug me. I'm having an OBE. I'll be back in a few minutes."
 
 [00:55:26] Art Bell:  
 Yeah. Well, a lot of people leave the bodies temporarily in Las Vegas.
@@ -1599,22 +1590,22 @@ Well, that's one of the things I did my survey on. I was fascinated with the wha
 Oh, all right. Well, tell them about your survey. I guess how many people did you? May I ask?
 
 [00:56:06] William Buhlman:  
-Sure. Yeah, the survey I I started it. It was first published in my first book, and then I put it on my website, which is linked to yours.
+Sure. Yeah, the survey I started it. It was first published in my first book, and then I put it on my website, which is linked to yours.
 
 [00:56:14] Art Bell:  
 Yes.
 
 [00:56:15] William Buhlman:  
-And I thought maybe a couple hundred people would respond, and lo and behold, I had over sixteen thousand people responded in in the last few years.
+And I thought maybe a couple hundred people would respond, and lo and behold, I had over 16,000 people responded in the last few years.
 
 [00:56:26] Art Bell:  
 So this is on your website. The survey can be taken on your website?
 
 [00:56:30] William Buhlman:  
-Yes, I invite all the listeners out there to come to come to my web website and participate in the survey. It only takes a minute.
+Yes, I invite all the listeners out there to come to my website and participate in the survey. It only takes a minute.
 
 [00:56:37] Art Bell:  
-Listen, folks, and what you're about to hear, and there's a lot of information you're going to get tonight based on this survey, is from sixteen thousand one hundred and eighty-five people. Right?
+Listen, folks, and what you're about to hear, and there's a lot of information you're going to get tonight based on this survey, is from 16,185 people. Right?
 
 [00:56:49] William Buhlman:  
 Oh, absolutely, and actually the number is much greater than that now, but that's what the survey results was based on.
@@ -1668,7 +1659,7 @@ And think about that. That's and this this impacts all the listeners out there.
 How much scientific? I know there's been some sleep research, right?
 
 [00:58:29] William Buhlman:  
-Oh, absolutely. We know there's REM states. We know that there's there's changes that occur, but the the point is nobody has a video of what occurs to consciousness when we go into this strange altered state because that's what sleep is an altered state of consciousness.
+Oh, absolutely. We know there's REM states. We know that there's changes that occur, but the point is nobody has a video of what occurs to consciousness when we go into this strange altered state because that's what sleep is an altered state of consciousness.
 
 [00:58:47] Art Bell:  
 It is yes.
@@ -1677,10 +1668,7 @@ It is yes.
 What happens? What is a dream? Is a dream? Are we touching some form of reality?
 
 [00:58:54] Art Bell:  
-Actually, just
-
-[00:58:55] William Buhlman:  
-Made up.
+Or is it just made up?
 
 [00:58:55] Art Bell:  
 Is it is when you're asleep? Is it the absence of consciousness? Could it be described as an absence of consciousness?
@@ -1713,7 +1701,7 @@ Right,
 And it's quite shocking to people. It's one of the scariest sensations that people can have.
 
 [01:00:36] Art Bell:  
-Actually, it is. If if you become conscious enough to be aware of the fact that you are frozen, it's frightening, of course,
+Actually, it is. If you become conscious enough to be aware of the fact that you are frozen, it's frightening, of course,
 
 [01:00:44] William Buhlman:  
 And that is one that especially scares children, but everyone. Now you you can't control it, and that's one thing that everyone fears: is that sense of being having no control, but yet you're fully aware. The other of the other one that's very prevalent: 85% of people reported buzzing, humming, and roaring sounds. In other words, an unusual sound while you're asleep.
@@ -1728,7 +1716,7 @@ And it can be very metallic sounding. And again, I like to connect this to the a
 Do you believe they actually are connected in more than just the ways you're describing? I mean, people hit you with that question.
 
 [01:01:31] William Buhlman:  
-Oh, I I get hit with that all the time. I've spoken at jeez, I think ten UFO conferences. Doing a I I do an hour and a half lecture just on that connection. So yes, it's I think it's a serious connection because it's a multi-dimensional continuum that we live in, and I think alien experiences and OBEs are multi-dimensional experiences. So the two tie together. I mean, they're just they're so much in sync with one another. Anyway, getting to the list, the next one that many people experience is a is a feeling of being lifted or floating or sinking.
+Oh, I get hit with that all the time. I've spoken at jeez, I think ten UFO conferences. Doing a I I do an hour and a half lecture just on that connection. So yes, it's I think it's a serious connection because it's a multi-dimensional continuum that we live in, and I think alien experiences and OBEs are multi-dimensional experiences. So the two tie together. I mean, they're just they're so much in sync with one another. Anyway, getting to the list, the next one that many people experience is a feeling of being lifted or floating or sinking.
 
 [01:02:11] Art Bell:  
 Yes,
@@ -1740,7 +1728,7 @@ Very common.
 Yep, so far I mean I've had all these,
 
 [01:02:16] William Buhlman:  
-And of course, any sensation of being touched or a feeling that someone is in the bed. And I know I get so many letters about this from people. It feels like you swear someone is. Let's say you're in bed by yourself, but you you feel the presence of someone.
+And of course, any sensation of being touched or a feeling that someone is in the bed. And I know I get so many letters about this from people. It feels like you swear someone is. Let's say you're in bed by yourself, but you feel the presence of someone.
 
 [01:02:35] Art Bell:  
 Yes,
@@ -1767,7 +1755,7 @@ But the great majority of the time, these things, even though a lot of us have e
 No, because of fear, people start to freak out.
 
 [01:03:34] Art Bell:  
-Yeah, it's the onset of it beginning to happen, and what and what stops this is you.
+Yeah, it's the onset of it beginning to happen, and what stops this is you.
 
 [01:03:40] William Buhlman:  
 Oh, absolutely, people begin. Oh, geez, I can relate because these experiences have scared me on more than one occasion, especially when you don't know what's happening.
@@ -1779,31 +1767,31 @@ Yes.
 I mean it's terrifying when you know you have no knowledge about this and suddenly you feel like you're totally out of control.
 
 [01:03:59] Art Bell:  
-Exactly. And if you think that's something, when a when a real OBE grabs you and takes hold and you leave your body, you actually leave your body. Well then, then it's not bad. That's good part actually, but but that stuff that comes just before it, it's like it's like a warning. You would not feel good. You'd not feel comfortable. You'd not like it. You'd say, Hey, I want this to stop.
+Exactly. And if you think that's something, when a real OBE grabs you and takes hold and you leave your body, you actually leave your body. Well then, then it's not bad. That's good part actually, but that stuff that comes just before it, it's like it's like a warning. You would not feel good. You'd not feel comfortable. You'd not like it. You'd say, Hey, I want this to stop.
 
 [01:04:29] Ross Mitchell:  
 Find out more about tonight's guest. Log on to `coasttocoastam.com`.
 
 [01:05:53] Ross Mitchell:  
-Wanna take a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell. And
+Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:06:35] Art Bell:  
-This is one ride you can take. This is for real, folks. You really can do this. It takes an awful lot of will and it takes actually courage that I've never developed. I've been right up to the edge, and I had one real one, but I have no control over that one in terms of allowing it to go and really taking that ride. I have never, ever volunteered. Not yet. I may. I may. I may give it a try, but I never have. If you listen tonight, you you'll find out how you can do it. And then when the time comes, if you can muster up the correct body parts, you can do it. You can really take a ride. You can go outside your body. Where? Oh, we'll talk about where you can go. It's absolutely remarkable. I have, of course, a computer at my side, and people can Fast Blast me questions from the website `coasttocoastam.com`. And man, that thing is filling up with hundreds already. Just literally hundreds of people reporting the things that we're talking about right now. That's how common it is. Every phone line is lit up and singing a song. We'll get to that later, folks. So you know, mellow out there. But what I'm trying to tell you is that this is so common, so underreported, so universal that it, when you talk about it, everything starts going berserk if you do a radio program like this with William Buhlman, so that's how common it is, William. It's incredible, but but these first things that you talked about these vibrations, these this paralysis, all the rest of it, the the noise that you might experience, all of this is highly unpleasant most of the time. I mean, it's something you you don't want anything to do with, and you you force yourself awake a lot of times just to to stop it, right?
+And this is one ride you can take. This is for real, folks. You really can do this. It takes an awful lot of will and it takes actually courage that I've never developed. I've been right up to the edge, and I had one real one, but I have no control over that one in terms of allowing it to go and really taking that ride. I have never, ever volunteered. Not yet. I may. I may. I may give it a try, but I never have. If you listen tonight, you'll find out how you can do it. And then when the time comes, if you can muster up the correct body parts, you can do it. You can really take a ride. You can go outside your body. Where? Oh, we'll talk about where you can go. It's absolutely remarkable. I have, of course, a computer at my side, and people can Fast Blast me questions from the website `coasttocoastam.com`. And man, that thing is filling up with hundreds already. Just literally hundreds of people reporting the things that we're talking about right now. That's how common it is. Every phone line is lit up and singing a song. We'll get to that later, folks. So you know, mellow out there. But what I'm trying to tell you is that this is so common, so underreported, so universal that it, when you talk about it, everything starts going berserk if you do a radio program like this with William Buhlman, so that's how common it is, William. It's incredible, but these first things that you talked about these vibrations, these this paralysis, all the rest of it, the noise that you might experience, all of this is highly unpleasant most of the time. I mean, it's something you don't want anything to do with, and you force yourself awake a lot of times just to stop it, right?
 
 [01:08:44] William Buhlman:  
-Well, yeah, to a point, and until you get used to it, that's one of the things I I train people to do in my workshops is to condition themselves to adapt to it, so that they can use the precursor, the sounds, as almost like a launching pad.
+Well, yeah, to a point, and until you get used to it, that's one of the things I train people to do in my workshops is to condition themselves to adapt to it, so that they can use the precursor, the sounds, as almost like a launching pad.
 
 [01:09:01] Art Bell:  
 Yes.
 
 [01:09:01] William Buhlman:  
-In other words, they're not really, they're actually very neutral. They're they're wonderful experiences once you know what they are and you surrender to them. The key is to surrender instead of freaking out.
+In other words, they're not really, they're actually very neutral. They're wonderful experiences once you know what they are and you surrender to them. The key is to surrender instead of freaking out.
 
 [01:09:14] Art Bell:  
 Well, that's the key, and that's the stumbling block.
 
 [01:09:18] William Buhlman:  
-It sure is, and that's the block that many people have in in this topic. But the bottom line is, everybody listening in your audience is going to have an OBE. There's no escaping. We all will leave our bodies, so it's about time that we start to learn about.
+It sure is, and that's the block that many people have in this topic. But the bottom line is, everybody listening in your audience is going to have an OBE. There's no escaping. We all will leave our bodies, so it's about time that we start to learn about.
 
 [01:09:34] Art Bell:  
 Well, now wait a minute. Are you including death?
@@ -1830,10 +1818,10 @@ Really?
 Absolutely. I have seen it enough during out-of-body experiences. Matter of fact, many people when they sleep, they'll separate and they hover. In other words, it's what many people call their astral body is floating, just out of sync with their physical body. I'm not mean up at the ceiling or anything, but maybe three or four inches, just floating.
 
 [01:10:14] Art Bell:  
-Well, then, how do you figure what happened? I hate people who tell old stories, and I've told this before, but there's a big audience that's never heard it. I was in Paris, lying in bed. We were on vacation. I was with my wife. Everything was great, spiffy. I was trying to fall asleep or asleep. I don't know which. I can't even remember now. And I, it happened in a flash, William, in in in an unmeasurable amount of time, or nobody could measure the time. And I was I was suddenly up out of my body, over the city of Paris, out of my I was, and I was in this instant world of the most pleasurable, ecstatic, all comprehending, wonderful place that I'd ever been in my whole life. It was words just can't describe what I felt. And then, bang! It ended, and I was back in my body, and shocked, and waking my wife up, and driving, not saying, "You wouldn't believe what just happened to me." And that's the only time it's ever happened.
+Well, then, how do you figure what happened? I hate people who tell old stories, and I've told this before, but there's a big audience that's never heard it. I was in Paris, lying in bed. We were on vacation. I was with my wife. Everything was great, spiffy. I was trying to fall asleep or asleep. I don't know which. I can't even remember now. And I, it happened in a flash, William, in an unmeasurable amount of time, or nobody could measure the time. And I was suddenly up out of my body, over the city of Paris, out of my I was, and I was in this instant world of the most pleasurable, ecstatic, all comprehending, wonderful place that I'd ever been in my whole life. It was words just can't describe what I felt. And then, bang! It ended, and I was back in my body, and shocked, and waking my wife up, and driving her nuts, saying, "You wouldn't believe what just happened to me." And that's the only time it's ever happened.
 
 [01:11:12] William Buhlman:  
-And and you know that you just described what has happened to millions of people around the world, because it's often it's just a totally spontaneous event, and bang, you're floating up into the sky or at your at your ceiling or just floating out of your body somewhere. And most of the people that, according to the survey, most of the people found it to be an incredibly enjoyable experience. Now, not all, but just like you, you had it's a remarkable experience, and it and it it changes people's lives because I've received many a letter from an atheist that that has told me that they are no longer an atheist after an OBE. It's like the old foxhole story.
+And and you know that you just described what has happened to millions of people around the world, because it's often it's just a totally spontaneous event, and bang, you're floating up into the sky or at your ceiling or just floating out of your body somewhere. And most of the people that, according to the survey, most of the people found it to be an incredibly enjoyable experience. Now, not all, but just like you, you had it's a remarkable experience, and it and it it changes people's lives because I've received many a letter from an atheist that that has told me that they are no longer an atheist after an OBE. It's like the old foxhole story.
 
 [01:11:58] Art Bell:  
 I you know guess people would have different reactions, right? But that I didn't. I don't think I came away with some great new understanding of God.
@@ -1854,7 +1842,7 @@ It provides anecdotal evidence for me. If you're asking me, and I'll tell you wh
 Well, many people feel that that gives them a verification, including myself. I've had hundreds of OBEs, and it's always a constant verification to me of my immortality, but more importantly, provides answers.
 
 [01:13:36] Art Bell:  
-What is it about that that that gives you absolute verification of immortality? I mean, that's a really strong.
+What is it about that that gives you absolute verification of immortality? I mean, that's a really strong.
 
 [01:13:44] William Buhlman:  
 Oh, I know it's strong because I know that I can consciously direct. Now, I'm talking specifically about self-initiated experiences. Now, the very nature of a spontaneous, because I've had many spontaneous. But as you know, my books and my workshops are devoted to self-initiating the experience. And when you self-initiate the experience, you have much more control because you're expecting it. You're trained. In other words, you don't flip out, and because of that mindset, you can really, for lack of a better word, take advantage of it and really gain knowledge. You can, you can actually, let's just say, prolong the experience.
@@ -1899,16 +1887,16 @@ When you have an OBE, you're going inward into the universe and experiencing hig
 Slow up, William. What if I were to ask you to answer? I mean, you're telling me that you can answer those questions. You've obviously asked. I don't know the answer to those questions. Would you like to actually try to answer a few of them based on knowledge gained with OBEs?
 
 [01:16:43] William Buhlman:  
-Well, number one, I know for fact that I am pure consciousness without a body. I know from prolonging. Let me share a little story. As I prolong my OBEs, my humanoid form dissolves away, and I've done this many, many times. In other words, even our most of our self concepts are totally incorrect because we're we're programmed to believe that we're physical beings.
+Well, number one, I know for fact that I am pure consciousness without a body. I know from prolonging. Let me share a little story. As I prolong my OBEs, my humanoid form dissolves away, and I've done this many, many times. In other words, even our most of our self concepts are totally incorrect because we're programmed to believe that we're physical beings.
 
 [01:17:12] Art Bell:  
 Do you have? This has always been of interest to me. One can do actual travel while out of the body. You can actually pick your destinations, and right?
 
 [01:17:22] William Buhlman:  
-Absolutely. If you if you wish, you can you can absolutely pick a destination, or you can visit people.
+Absolutely. If you wish, you can absolutely pick a destination, or you can visit people.
 
 [01:17:30] Art Bell:  
-Once out of the body, do you feel any physical identity at all, or is is that just all gone?
+Once out of the body, do you feel any physical identity at all, or is that just all gone?
 
 [01:17:41] William Buhlman:  
 It depends on your state of consciousness. I don't, and I'm not trying to sidestep the question. We are multidimensional beings. The universe. One of the things I know from out-of-body exploration is that the universe is multidimensional continuum, and that the physical world is like the epidermis layer. When you leave your body, you're actually going inward into the subtle substructure of matter. And of course, this is where everyone goes when they die. Heaven, this whole term of heaven is nothing more than just a crude biblical phrase denoting this multidimensional continuum. And when every no one really dies, they just shed the outer body and move to the inner world or worlds. Actually, there's many, many, countless worlds.
@@ -1959,22 +1947,22 @@ Absolutely.
 But in another dimension, there may not be time as we understand it-the present, the past, the future-linear time, the way we. So, we're Zovana measuring it here. That may not even exist, and so I can't relate then to what that means in terms of what kind of consciousness could be in that environment.
 
 [01:21:28] William Buhlman:  
-Well, it actually is not as radical for most people. It's not as radical as it changes you may think, because most people will, let's just say, when they make the transition of death, they will find themselves on-and I hate the word astral-but that becomes such Such a common phrase.
+Well, it actually is not as radical for most people. It's not as radical as it changes you may think, because most people will, let's just say, when they make the transition of death, they will find themselves on-and I hate the word astral-but that becomes such a common phrase.
 
 [01:21:46] Art Bell:  
 Got to use a word.
 
 [01:21:47] William Buhlman:  
-It's the astral. What people perceive or the astral plane, which is the the the next major dimension parallel to the physical. Now there's also there's what I call the parallel world, which is a small realm. But most people will end up in the astral dimension, living lives in many respects like they've done in the physical. They will still have form. They will still have a body. It will just be made of a different kind of matter, different kinds of vibrations. But it will still, to them, feel. Remember, reality is relative to the observer.
+It's the astral. What people perceive or the astral plane, which is the next major dimension parallel to the physical. Now there's also there's what I call the parallel world, which is a small realm. But most people will end up in the astral dimension, living lives in many respects like they've done in the physical. They will still have form. They will still have a body. It will just be made of a different kind of matter, different kinds of vibrations. But it will still, to them, feel. Remember, reality is relative to the observer.
 
 [01:22:24] Art Bell:  
 If
 
 [01:22:25] William Buhlman:  
-If all if you and I were vibrating a hundred times faster, and we couldn't tell the difference from you know just like two jet planes going Mach three next to one another or standing still. The same applies here. Everybody continues, and the vast majority, because of their evolution, will continue on different aspects of the astral plane.
+If all if you and I were vibrating 100 times faster, and we couldn't tell the difference from you know just like two jet planes going Mach three next to one another or standing still. The same applies here. Everybody continues, and the vast majority, because of their evolution, will continue on different aspects of the astral plane.
 
 [01:22:50] Art Bell:  
-But still, I'm sorry to keep coming back to this question. I I only have this frame of reference. I I can see things about me. I know I am. I I know how I trot through linear measured time, and I can't even reference a self-awareness. A continuance would have to include some continuation of identity, if not ego, certain identity, the self-awareness, right?
+But still, I'm sorry to keep coming back to this question. I only have this frame of reference. I can see things about me. I know I am. I know how I trot through linear measured time, and I can't even reference a self-awareness. A continuance would have to include some continuation of identity, if not ego, certain identity, the self-awareness, right?
 
 [01:23:19] William Buhlman:  
 Oh, absolutely.
@@ -1983,7 +1971,7 @@ Oh, absolutely.
 So
 
 [01:23:21] William Buhlman:  
-You would you would continue to be Art Bell into your next incarnation. That's the only way I can put it. You would be Art Bell in the in the on the astral plane.
+You would continue to be Art Bell into your next incarnation. That's the only way I can put it. You would be Art Bell in the on the astral plane.
 
 [01:23:33] Art Bell:  
 Huh?
@@ -2025,13 +2013,13 @@ Oh, they are. Everything is here and now. Everything. We just can't perceive it 
 Well, that's certainly something to think about. And if that veil was ever removed, then there would be perhaps something as described in the Bible when the dead would rise or something. I I don't know, William. Hold on, we're at the we're at the top of the hour here. This certainly is fascinating stuff, isn't it? William Buhlman is my guest. We're talking about OBEs or out-of-body experiences, and obviously, it's sort of it's leading into some other areas here. Fascinating though. We'll be right back.
 
 [01:25:57] Ross Mitchell:  
-Get it in writing with the After Dark newsletter. Subscribe by calling one eight eight eight seven two seven fifty five zero five.
+Get it in writing with the After Dark newsletter. Subscribe by calling 1-888-727-5505.
 
-[01:26:49] Unknown Speaker 5:  
+[01:26:49] Unknown Speaker 3:  
 Across the long black road to the darkened sky in its
 
 [01:27:28] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033, from west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033, from west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:28:09] Art Bell:  
 If I've been listening to William correctly, and I think I have, he's telling us we really need to redefine everything we think we know about life, death, especially, and that we're simply talking about different vibrational rates, different dimensions, if you if you prefer, and all of this, all the dead, all of everything that's ever been or ever will be, is all around us in a different state. Something to really think about. We'll be right back. I don't think I overdramatize that, did I? In other words, you have to sort of there there is no heaven, there is no hell as we think of them most traditionally, but then there is everything, and it's all around us. That includes the dead, and that includes what was, is, and will be, and in some way that we can't. Well, I guess you might understand. Is that fair?
@@ -2043,7 +2031,7 @@ I think that's a good analogy. I think the most important point that I really li
 That's right.
 
 [01:29:35] William Buhlman:  
-But when it comes down to it, a lot of these subjects are about belief. This one is not. This is about people having their own experiences. I I really tell everyone in in workshops and lectures, don't believe what I say or write.
+But when it comes down to it, a lot of these subjects are about belief. This one is not. This is about people having their own experiences. I really tell everyone in workshops and lectures, don't believe what I say or write.
 
 [01:29:52] Art Bell:  
 Yeah.
@@ -2055,7 +2043,7 @@ Explore this for yourself and have the experience yourself. Self-initiate the ex
 Here. Try this one out, William. During this break, my wife and I were talking, and I remember I don't know who was months and a year ago maybe. My wife was driving. We were on the way home, last leg on the way home, and she said, "I've got to stop." She put her head down. She said, "We got to stop the car for a minute." And she said, "Did you know that was an OBE?" And I, I said, "No." They can occasionally occur at truly inopportune moments when you know when you're in a car or driving or whatever. That that's a really bad moment for one of these, but they do happen, don't they?
 
 [01:30:39] William Buhlman:  
-Absolutely. Yeah, I I write about that in one of my books where a woman actually, she found herself. She was watching herself driving the car as she was floating above her car.
+Absolutely. Yeah, I write about that in one of my books where a woman actually, she found herself. She was watching herself driving the car as she was floating above her car.
 
 [01:30:51] Art Bell:  
 Oh my goodness!
@@ -2076,7 +2064,7 @@ Well,
 I think the whole thing with the driving thing is because it's almost like a road hypnosis.
 
 [01:31:36] Art Bell:  
-Well, you know what happens with a computer screen, and this is one byproduct of the modern computer age. Well, no doubt about it, you are being subjected to a vibrational flicker rate when you look at a computer screen. You know, when you set up your computer, it'll it'll tell you what the flicker rate is, or give you the opportunity to change it. But baby, you're looking at a flicker rate, and that can do something to your brain, can't it?
+Well, you know what happens with a computer screen, and this is one byproduct of the modern computer age. Well, no doubt about it, you are being subjected to a vibrational flicker rate when you look at a computer screen. You know, when you set up your computer, it'll tell you what the flicker rate is, or give you the opportunity to change it. But baby, you're looking at a flicker rate, and that can do something to your brain, can't it?
 
 [01:32:02] William Buhlman:  
 Oh, absolutely, because you're not looking at matter; you're looking at electronic impulses, and you're staring at them for hours on end.
@@ -2097,13 +2085,13 @@ It's absolutely directly related. Except in this case, these companies are makin
 So Doctor Monroe recognized one of the keys to inducing this.
 
 [01:33:04] William Buhlman:  
-Oh, app sound is a very powerful method. I have an entire product line that I've developed with Mach One Audio that we we've been marketing for years, and we're always trying to tweak it and work on it.
+Oh, app sound is a very powerful method. I have an entire product line that I've developed with Mach One Audio that we've been marketing for years, and we're always trying to tweak it and work on it.
 
 [01:33:19] Art Bell:  
 What is it? What does it sound like?
 
 [01:33:21] William Buhlman:  
-It's it sounds like a kind of like a thumping hum because it's two sounds. There's a there's a approximately a 3.9 hertz difference between the left and right hemispheres of the brain, and you you induce a different let's just say a different tone in one ear than the other.
+It's it sounds like a kind of like a thumping hum because it's two sounds. There's a there's a approximately a 3.9 hertz difference between the left and right hemispheres of the brain, and you induce a different let's just say a different tone in one ear than the other.
 
 [01:33:42] Art Bell:  
 Right.
@@ -2163,7 +2151,7 @@ Oh, absolutely. It's that's one of the big questions, and I think my very presen
 Really?
 
 [01:35:34] William Buhlman:  
-And I've I've had them ever since.
+And I've had them ever since.
 
 [01:35:36] Art Bell:  
 How many do you estimate you've done?
@@ -2178,16 +2166,16 @@ Wow!
 I and I'm not exaggerating because a lot of times, you know what happens, and this goes for everyone. When you open the door to the experience, it may take you 30, 60 days to have your first experience. But once you open the door, it's almost like something internally happens that no one can explain, but at that point you are just open and receptive to have the experiences at any time, unless you shut down psychologically because of fear. You will just have the experiences. Well, a lot of times they're brief. I mean, you know, there could be a few seconds here and there, but the point is, once you're conditioned and open, they just happen.
 
 [01:36:27] Art Bell:  
-Do you have any idea, by the way, the actual linear length of an OBE? Has there been any research to date that can identify when an actual OBE has begun with a person ear entering the sleep state and has actually measured linear time, how long it went on. Is there any way to do that?
+Do you have any idea, by the way, the actual linear length of an OBE? Has there been any research to date that can identify when an actual OBE has begun with a person in or near the sleep state and has actually measured linear time, how long it went on. Is there any way to do that?
 
 [01:36:49] William Buhlman:  
-There's been Stanford University did some research on on this subject, and of course, as you know, about the Monroe Institute has done work on this. The problem here is that number one, when you leave your body, time doesn't exist. It just doesn't exist. Time is just a reference point for the decay of matter, and once you leave your body, there's no decaying of matter, so there's time is irrelevant, and so it's a difficult thing to the experience. I'm speaking as an experiencer. It's it sounds strange, but you can live an entire life in five minutes of Earth time, and I know that it's hard to wrap our minds around.
+There's been Stanford University did some research on this subject, and of course, as you know, about the Monroe Institute has done work on this. The problem here is that number one, when you leave your body, time doesn't exist. It just doesn't exist. Time is just a reference point for the decay of matter, and once you leave your body, there's no decaying of matter, so there's time is irrelevant, and so it's a difficult thing to the experience. I'm speaking as an experiencer. It's it sounds strange, but you can live an entire life in five minutes of Earth time, and I know that it's hard to wrap our minds around.
 
 [01:37:35] Art Bell:  
 Yeah, absolutely is. It absolutely is.
 
 [01:37:37] William Buhlman:  
-That's the that's the reality of it because things happen that are beyond our linear mindset. So, but yes, there has been research. Unfortunately, there's very little money allocated to this kind of research.
+That's the reality of it because things happen that are beyond our linear mindset. So, but yes, there has been research. Unfortunately, there's very little money allocated to this kind of research.
 
 [01:37:52] Art Bell:  
 Okay, let me hit you with a doctor. I've got you know a million computer messages here, but I've got one from a physician in New Orleans, Louisiana. This should be challenging for you, William. "He's explaining away the whole meaning of life through the natural or self-induced dissociative states that are part of human neurochemistry. Though dissociative states are odd experiences, it's absurd to dismiss God and the meaning of life because of this."
@@ -2223,10 +2211,10 @@ You know it was something more than that. You may not be able to explain it, but
 All right.
 
 [01:39:21] William Buhlman:  
-The key is to have the experience. Every year, seven million people in America have near death experiences, based on the last research I've seen. It's over seven million. And out of these seven million people that are having near death experiences, they're they're incredible. You could not, in any way, shape, or form, convince these people that they're having hallucinations and disassociative issues.
+The key is to have the experience. Every year, 7 million people in America have near death experiences, based on the last research I've seen. It's over 7 million. And out of these 7 million people that are having near death experiences, they're incredible. You could not, in any way, shape, or form, convince these people that they're having hallucinations and disassociative issues.
 
 [01:39:45] Art Bell:  
-Can I tell you a little story? Maybe maybe you can make some sense out of this. Long, long ago, William, when I was young and pretty stupid, I worked for a rock and roll radio station on the island of Okinawa. I broke a couple of world records there. One of them was I went continuous DJing for a hundred and fifteen hour, hundred thirteen hours and fifteen minutes. At the time, a record, no sleep during that. That was from like I forget Monday. I think it was Monday afternoon through Saturday morning or something like that. It was incredible. I wasn't allowed to use drugs. I had doctors, Japanese doctors, all around me. I kept myself awake by holding frozen cans of orange juice up against my carotid artery and all over my face. You know, I they were checking me all the time. No drugs, no coffee. Past a certain point, they made me stop because of my heart rate.
+Can I tell you a little story? Maybe maybe you can make some sense out of this. Long, long ago, William, when I was young and pretty stupid, I worked for a rock and roll radio station on the island of Okinawa. I broke a couple of world records there. One of them was I went continuous DJing for a hundred and fifteen hour, 113 hours and 15 minutes. At the time, a record, no sleep during that. That was from like I forget Monday. I think it was Monday afternoon through Saturday morning or something like that. It was incredible. I wasn't allowed to use drugs. I had doctors, Japanese doctors, all around me. I kept myself awake by holding frozen cans of orange juice up against my carotid artery and all over my face. You know, I they were checking me all the time. No drugs, no coffee. Past a certain point, they made me stop because of my heart rate.
 
 But I can't recall. It was the third day or maybe into the fourth day. William, I was for a long period of time. I went from the world that I was in to some other world that was every bit as real with drawers and walls, and I was in a house in a situation, and it was as real as the reality in front of me right now. And finally, somebody shook me hard enough that I came out of this apparent dissociative state. But I must tell you, William, that for the time I was in it, and it was like a long period of time. God, I was in an alternate world, William, with alternate people in an alternate situation that was every bit as real to touch and smell and be part of as what I'm doing right now. Now, that that was.
 
@@ -2240,13 +2228,13 @@ Well, see, I guess that's what our big argument about here is about here, right?
 Art, I think that leave that up for the for all the listeners to explore it themselves.
 
 [01:42:25] William Buhlman:  
-What I say, I I can't prove this. No more than the doctor can prove his viewpoint. What I ask people to do is just logically explore it for yourself. If if you see techniques, and if you feel inclined to try these techniques, which have been proven over many many decades to work. Try them for yourself. Believe me, back in '72 when I had my first experience, I I didn't believe this was true. I was a I was an agnostic that wouldn't have. Somebody told me about this, I would said they were crazy or smoking pot or something. But I had at least the open mind to try it, and for 30 days I tried one of the techniques, and that's when I had my first experience, and it tell you changed my entire self conception.
+What I say, I can't prove this. No more than the doctor can prove his viewpoint. What I ask people to do is just logically explore it for yourself. If if you see techniques, and if you feel inclined to try these techniques, which have been proven over many many decades to work. Try them for yourself. Believe me, back in '72 when I had my first experience, I didn't believe this was true. I was a I was an agnostic that wouldn't have. Somebody told me about this, I would said they were crazy or smoking pot or something. But I had at least the open mind to try it, and for 30 days I tried one of the techniques, and that's when I had my first experience, and it tell you changed my entire self conception.
 
 [01:43:15] Art Bell:  
-I'm also getting getting quite a few messages, William. Let's back up to the pot comment for a second about ketamine, about some other drugs that are said to assist either OBEs or NDEs or this kind of experience. What's your whole take on the drug angle?
+I'm also getting quite a few messages, William. Let's back up to the pot comment for a second about ketamine, about some other drugs that are said to assist either OBEs or NDEs or this kind of experience. What's your whole take on the drug angle?
 
 [01:43:34] William Buhlman:  
-Well, I think it should be naturally induced, and the reason being, and I I have experienced. I've been around a while. I've been to Peru. I've I've studied with shamans.
+Well, I think it should be naturally induced, and the reason being, and I have experienced. I've been around a while. I've been to Peru. I've studied with shamans.
 
 [01:43:47] Art Bell:  
 You've done the drug route, right?
@@ -2258,7 +2246,7 @@ I have. They're called plant medicines.
 What? Whatever. So I've
 
 [01:43:52] William Buhlman:  
-I've done with with shamans. I've done plant medicines that induce altered states.
+I've done with shamans. I've done plant medicines that induce altered states.
 
 [01:43:57] Art Bell:  
 Well, all right then.
@@ -2276,7 +2264,7 @@ Well, I can say this: Shamans have been taking ayahuasca and other plant medicin
 But the whole thing is a distortion of reality, as we feel it now.
 
 [01:44:43] William Buhlman:  
-Anyway, you have to be sharp. You have to be on the ball when you when you start to have these experiences, so you can distinguish. Let's just say thought created realities from objective realities.
+Anyway, you have to be sharp. You have to be on the ball when you start to have these experiences, so you can distinguish. Let's just say thought created realities from objective realities.
 
 [01:44:59] Art Bell:  
 All right,
@@ -2288,7 +2276,7 @@ There, there's it's. It takes some training. That's why, of course, I've written
 Yes,
 
 [01:45:07] William Buhlman:  
-This is this is something though that takes the individual to explore and to do the techniques, and then let the let the listener decide for themselves if it's real. But I can tell, if you take 30 to 60 days and you do an OBE technique that I write about, or techniques that I I have available, and I most people can have an experience in that time, and then you judge for yourself.
+This is this is something though that takes the individual to explore and to do the techniques, and then let the listener decide for themselves if it's real. But I can tell, if you take 30 to 60 days and you do an OBE technique that I write about, or techniques that I have available, and I most people can have an experience in that time, and then you judge for yourself.
 
 [01:45:33] Art Bell:  
 Well, let's tell. I mean, let's maybe after the break, it's coming up pretty soon. Let's tell them how to do it. You want to do that? I mean, no, I would do it.
@@ -2309,7 +2297,7 @@ Is that that's yes? They're more likely to.
 Yes, there's many different causes for out-of-body experiences. Childbirth being one, but combat certainly, any kind of trauma can induce it. Now that doesn't mean it's not valid just because it's been induced that way. The same applies to a near-death experience in a way. I mean, they're also induced by all kinds of trauma, typically, or heart attacks, or some kind of trauma to the body. Let's say so. Yes, OBEs are induced by all kinds of methods. What reason I wrote about it is because I was intrigued with the letters that I had received, especially from combat soldiers soldiers that were in combat.
 
 [01:46:47] Art Bell:  
-You know, I'd like to hear about that. Actually, I really would. If you got letters, I've also had emails, William, from from people who've been in intense firefights, and man, it reads like the Twilight Zone. I'm telling you, it reads like the Twilight Zone. It's incredible.
+You know, I'd like to hear about that. Actually, I really would. If you got letters, I've also had emails, William, from people who've been in intense firefights, and man, it reads like the Twilight Zone. I'm telling you, it reads like the Twilight Zone. It's incredible.
 
 [01:47:05] William Buhlman:  
 Oh yeah, it is. It's wild stuff.
@@ -2318,7 +2306,7 @@ Oh yeah, it is. It's wild stuff.
 All right, we're going to touch on that when we get back. William Buhlman is my guest. We're talking about OBEs, out-of-body experiences, and by the way, see, is it his book "Adventures Beyond the Body"? And I might add, "The Secret of the Soul." They're both available if you want to go take a look. I'm Art Bell.
 
 [01:48:43] Ross Mitchell:  
-Talk with Art Bell, call the wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:49:25] Art Bell:  
 Firefights, really scary firefights. They happen in wars, and we have unfortunately a lot of young people in wars right now. And they write letters about what happens to them. In a moment, we'll ask William what kind of letters he gets. Combat, yeah, it's like the Twilight Zone. It really is. You've had some letters. What kind of things have you been told by people in combat?
@@ -2351,16 +2339,16 @@ So
 Many things. That was just kind of an example of the kind of things. Generally, that a lot of times they would observe the physical events that were happening around them.
 
 [01:52:09] Art Bell:  
-All right, let's pull back from that. Although recognizing recognizing it does occur, and if you were to give somebody right now a quick little 101, if you want to have, if you want to have an OBE, and you want it to be successful, how do I do it?
+All right, let's pull back from that. Although recognizing it does occur, and if you were to give somebody right now a quick little 101, if you want to have, if you want to have an OBE, and you want it to be successful, how do I do it?
 
 [01:52:29] William Buhlman:  
-Okay. The there is a lot of course, as you know, I I disclose about fifty different ways. One of the most effective ways is to awaken in the middle of the night. In other words, set your alarm for about four hours.
+Okay. The there is a lot of course, as you know, I disclose about 50 different ways. One of the most effective ways is to awaken in the middle of the night. In other words, set your alarm for about four hours.
 
 [01:52:45] Art Bell:  
 Okay.
 
 [01:52:45] William Buhlman:  
-Then awaken, and then pick up a book and start or whatever. But get up, move to another location. For instance, if you're in bed, move to the couch. Start maybe read for a few minutes. You know, don't read Stephen King or something. Read about this topic, and then begin a technique. And I'm just going to give you one of many. As you're you're already you you just woke up, but you're a little bit groggy. You're not wide awake. You move to another location. This is really important. You go to the couch, for instance. You get comfortable. You lay down again, and then you, for instance, you could imagine yourself in a whirlpool. And again, I'm doing this very briefly.
+Then awaken, and then pick up a book and start or whatever. But get up, move to another location. For instance, if you're in bed, move to the couch. Start maybe read for a few minutes. You know, don't read Stephen King or something. Read about this topic, and then begin a technique. And I'm just going to give you one of many. As you're already you just woke up, but you're a little bit groggy. You're not wide awake. You move to another location. This is really important. You go to the couch, for instance. You get comfortable. You lay down again, and then you, for instance, you could imagine yourself in a whirlpool. And again, I'm doing this very briefly.
 
 [01:53:35] Art Bell:  
 That's right.
@@ -2381,13 +2369,13 @@ That now I my desire is to have an out-of-body experience.
 Will it?
 
 [01:54:12] William Buhlman:  
-Will it as much as you can as you're doing a technique. And again, there's there's 50 different techniques that I write about.
+Will it as much as you can as you're doing a technique. And again, there's 50 different techniques that I write about.
 
 [01:54:21] Art Bell:  
 All right. With respect to the one you just described, I'm curious why it is important to move.
 
 [01:54:26] William Buhlman:  
-Oh, in other words, because we are conditioned to sleep unconscious in our beds. We've programmed ourselves through our lifetime. You know, what do what do people consider a good night's sleep? Unconsciousness.
+Oh, in other words, because we are conditioned to sleep unconscious in our beds. We've programmed ourselves through our lifetime. You know, what do people consider a good night's sleep? Unconsciousness.
 
 [01:54:39] Art Bell:  
 Yes.
@@ -2396,7 +2384,7 @@ Yes.
 And that's of course not the result we want. Now it's important to move change the environment, so the result is different. The ideal is to create a meditation area devoted to this practice. I use my sofa. Most of my experiences, or at least the vast majority of them, have been not in my bed but on my sofa.
 
 [01:55:04] William Buhlman:  
-And this is a very effective technique. Now, it takes some discipline because you're you're interrupting your REM period. This is also called the interrupted sleep or the sleep deprivation technique. But it's basically you're interfering with your REM cycle.
+And this is a very effective technique. Now, it takes some discipline because you're interrupting your REM period. This is also called the interrupted sleep or the sleep deprivation technique. But it's basically you're interfering with your REM cycle.
 
 [01:55:19] Art Bell:  
 Okay.
@@ -2447,7 +2435,7 @@ Sure.
 And you direct your consciousness away from your body. In other words, you don't even think about your body. That's the number one rule. Actually, the only rule is
 
 [01:57:29] Art Bell:  
-Actually you're you're saying, if I'm hearing this right, that you you you roll. You said as though you're rolling out of your body. You're separating.
+Actually you're saying, if I'm hearing this right, that you roll. You said as though you're rolling out of your body. You're separating.
 
 [01:57:36] William Buhlman:  
 That's exactly it, and that's what many people experience. It sounds silly almost, but it works.
@@ -2468,7 +2456,7 @@ Probably the floating is the most commonly reported one.
 Yep.
 
 [01:58:01] William Buhlman:  
-But again, and there's also sinking. A lot of people. I've had an experience on many occasions where I have a multiple story home, and I've I sink right through the the first floor down into the basement.
+But again, and there's also sinking. A lot of people. I've had an experience on many occasions where I have a multiple story home, and I've I sink right through the first floor down into the basement.
 
 [01:58:14] Art Bell:  
 I don't think I'd like that as much as floating.
@@ -2489,13 +2477,13 @@ That's good.
 It's very, it's pleasurable, and it's much more. Let's just say liberating. It's incredibly liberating, and that's the first thing that really attracts. That's the first thing that hooked me. I felt like for the first time I was free.
 
 [01:58:52] Art Bell:  
-That one gets me too. I I absolutely love flying dreams. I have a lot of those and floating, a lot of that. But when it gets to the noise, the vibration, the paralysis, I pull back like.
+That one gets me too. I absolutely love flying dreams. I have a lot of those and floating, a lot of that. But when it gets to the noise, the vibration, the paralysis, I pull back like.
 
 [01:59:06] William Buhlman:  
 Right.
 
 [01:59:07] Art Bell:  
-Well, you know, I'm a chicken. I I swear I I can't let go.
+Well, you know, I'm a chicken. I swear I can't let go.
 
 [01:59:12] William Buhlman:  
 Well, you know all the vibrations and all. You know what that's from? That's from a slow separation. Once you fully separate, all the harshness of the process disappears.
@@ -2512,13 +2500,13 @@ You know what's funny is that of the biblical text, many of the religions were c
 Yeah,
 
 [02:00:09] William Buhlman:  
-I mean, people forget the the most rapidly growing religion in the world is Islam. That's based on the out-of-body experience of Muhammad when he travels through what he terms the seven heavens, and people forget that. Yeah, it's a shame that people still live in fear of the unknown. You know, it's only 600 years ago people were afraid to cross the Atlantic Ocean.
+I mean, people forget the most rapidly growing religion in the world is Islam. That's based on the out-of-body experience of Muhammad when he travels through what he terms the seven heavens, and people forget that. Yeah, it's a shame that people still live in fear of the unknown. You know, it's only 600 years ago people were afraid to cross the Atlantic Ocean.
 
 [02:00:35] Art Bell:  
-Well, I mean, you know, but see, but a Christian might say, probably would say, "Well, yeah, that's how Islam got started. It's not the real thing. Our Christianity-that's the our Christianity-is the real thing. Therefore, anything of a spiritual, detached spiritual nature is is something other than than what I read in the Bible."
+Well, I mean, you know, but see, but a Christian might say, probably would say, "Well, yeah, that's how Islam got started. It's not the real thing. Our Christianity-that's the our Christianity-is the real thing. Therefore, anything of a spiritual, detached spiritual nature is is something other than what I read in the Bible."
 
 [02:01:02] William Buhlman:  
-Well, then you should read the Bible a little closer, because in First Corinthians, Saint Paul talks about. He states, "I know someone in Christ who, fourteen years ago, whether in the body or out of the body, was called up to the third heaven." I mean, and this goes on and on about different different comments about so-called Christian saints having out-of-body experiences.
+Well, then you should read the Bible a little closer, because in First Corinthians, Saint Paul talks about. He states, "I know someone in Christ who, fourteen years ago, whether in the body or out of the body, was called up to the third heaven." I mean, and this goes on and on about different comments about so-called Christian saints having out-of-body experiences.
 
 [02:01:28] Art Bell:  
 But gee, know it's a matter of interpretation.
@@ -2539,19 +2527,19 @@ I teach people spiritual protection in my workshops, and I write about it in my 
 Oh, you do?
 
 [02:02:21] William Buhlman:  
-Absolutely. I don't. I don't just tell people here. Let's all everybody gets go out of body and see what what may come.
+Absolutely. I don't. I don't just tell people here. Let's all everybody gets go out of body and see what may come.
 
 [02:02:29] Art Bell:  
-Well, most OBE people who who write about it, who write books about it, will deny there's any even possible negative aspect to it. They deny that.
+Well, most OBE people who write about it, who write books about it, will deny there's any even possible negative aspect to it. They deny that.
 
 [02:02:39] William Buhlman:  
-I have, but I have never said that. I think there's an there there can be. I certainly think there can be issues that would come up, just like there's issues in the physical world. There's no there's no separation of the two, but I also believe that we're immortal, and we are protected. But I but you know it's up to the person's fear level and their personal mindset. If you are afraid of the devil stalking you, then certainly you shouldn't go out and try to have an OBE because if anything, you will create a negative experience for yourself.
+I have, but I have never said that. I think there's an there there can be. I certainly think there can be issues that would come up, just like there's issues in the physical world. There's no separation of the two, but I also believe that we're immortal, and we are protected. But I but you know it's up to the person's fear level and their personal mindset. If you are afraid of the devil stalking you, then certainly you shouldn't go out and try to have an OBE because if anything, you will create a negative experience for yourself.
 
 [02:03:17] Art Bell:  
 Really,
 
 [02:03:18] William Buhlman:  
-Because of your let's just say thoughts. Remember, and I think all the audience. This is so important. We create reality. Thoughts are things, and and I've seen this in. That's one of the powerful things about OBEs. You go out of body. You can see. I'll give you a brief example. I I had an out-of-body experience a few years ago where I saw a cruise ship, and I didn't understand it. It took me a long time to understand. You know, we're seeing the substructure of the physical world. We're seeing the formation of matter.
+Because of your let's just say thoughts. Remember, and I think all the audience. This is so important. We create reality. Thoughts are things, and I've seen this in. That's one of the powerful things about OBEs. You go out of body. You can see. I'll give you a brief example. I had an out-of-body experience a few years ago where I saw a cruise ship, and I didn't understand it. It took me a long time to understand. You know, we're seeing the substructure of the physical world. We're seeing the formation of matter.
 
 [02:03:50] Art Bell:  
 And so then what?
@@ -2575,7 +2563,7 @@ What does a psychic do? People, you know, no one ever talks about this. Psychics
 Right.
 
 [02:04:59] William Buhlman:  
-They're they're actually feeling, sensing, or seeing because different psychics have different abilities, different let's just say senses that they've developed. They actually can see and feel the thought forms around the person, and that's how they can tell the future, because they are sensing the thoughts, the future that's already being constructed on the astral plane.
+They're actually feeling, sensing, or seeing because different psychics have different abilities, different let's just say senses that they've developed. They actually can see and feel the thought forms around the person, and that's how they can tell the future, because they are sensing the thoughts, the future that's already being constructed on the astral plane.
 
 [02:05:24] Art Bell:  
 Yeah,
@@ -2584,7 +2572,7 @@ Yeah,
 That is what psychic is.
 
 [02:05:27] Art Bell:  
-I can't deny that any of this may well be so. I just can't. Something that we've talked about here on the air, I note that you have written down here, and I'm glad because it fits right in. We were talking a little while ago about computers, vibration, the flicker rate of a computer, and altered states, and you know, we've had all these reports of what we call shadow people, and these are, I don't know, beings or something that is on the edge of reality and at the edge of your vision, peripheral vision, vision, and you just see them flitting across. But you definitely saw something, and some people have begun to even see these creatures or whatever they are, full on. And I'm wondering, and wondered when we got deep into that discussion about shadow beings, if it may, if it could be true. So many reports from people who use computers a lot. If perhaps using that computer, it just shifts our vibrational rate enough that we we get a glimpse of something we wouldn't otherwise see.
+I can't deny that any of this may well be so. I just can't. Something that we've talked about here on the air, I note that you have written down here, and I'm glad because it fits right in. We were talking a little while ago about computers, vibration, the flicker rate of a computer, and altered states, and you know, we've had all these reports of what we call shadow people, and these are, I don't know, beings or something that is on the edge of reality and at the edge of your vision, peripheral vision, vision, and you just see them flitting across. But you definitely saw something, and some people have begun to even see these creatures or whatever they are, full on. And I'm wondering, and wondered when we got deep into that discussion about shadow beings, if it may, if it could be true. So many reports from people who use computers a lot. If perhaps using that computer, it just shifts our vibrational rate enough that we get a glimpse of something we wouldn't otherwise see.
 
 [02:06:36] William Buhlman:  
 I think that's possible because when you stare at a computer long enough, you're entering an altered state.
@@ -2605,7 +2593,7 @@ The same way as you do when you watch TV.
 Yes,
 
 [02:06:51] William Buhlman:  
-It's these are different states of consciousness. You're no longer in beta. Some people go as deep as theta, while they're while they're at the computer. I know I do on occasions. I go really deep. I find myself zoning out completely, and a lot of people do that. But we and I think once you enter in that altered state of consciousness, then we're back. Remember what we were talking about with the ghost.
+It's these are different states of consciousness. You're no longer in beta. Some people go as deep as theta, while they're at the computer. I know I do on occasions. I go really deep. I find myself zoning out completely, and a lot of people do that. But we and I think once you enter in that altered state of consciousness, then we're back. Remember what we were talking about with the ghost.
 
 [02:07:15] Art Bell:  
 Yes,
@@ -2626,7 +2614,7 @@ As I listen to you and I hear you talk about children, I I, I reflect on the EVP
 Oh yeah,
 
 [02:08:20] Art Bell:  
-They're remarkable, absolutely remarkable, and it it would seem like those voices may come from exactly what you're talking about.
+They're remarkable, absolutely remarkable, and it would seem like those voices may come from exactly what you're talking about.
 
 [02:08:32] William Buhlman:  
 Oh, absolutely, this is all interconnected.
@@ -2638,10 +2626,10 @@ I thought so. Listen, we've got to get phones when we get back. Stay right there
 Sign up for Streamlink at `www.coasttocoastam.com`, and you can hear tonight's show over and over and over.
 
 [02:10:52] Ross Mitchell:  
-With Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:11:33] Art Bell:  
-A simple physical dissociative experience, do you think, folks? Or do you think it's as real as everything else that's around us? I guess that's what it really comes down to. My guest is William Buhlman, and we're going to be discussing OBEs, and we're going to start taking your calls. And of course, they're stacked up like cordwood because so many of you have had these. It is common. It's everywhere. Everybody's having them, or almost having them. We'll be right back. This should be interesting. From William's survey. Now, bear in mind, this is a survey of sixteen thousand one hundred eighty-five people. A 98% of those responding experienced a jolt or jerk awake. 85% experienced sounds like buzzing, humming, roaring. 56% experienced vibrations or high energy sensations, 82%. Wow, experience floating, sinking, or spinning sensations, 72%. Sleep paralysis, 81%. Flying in a dream, my personal favorite, 33%. Being touched or lifted, never had that one. 46%, a panic attack. I've had that one. Overwhelming urge or fear created by strange vibrations or sounds, 46%. Hearing voices or footsteps, 37%. Seeing through closed eyelids, 49%. Wow, lucid dreaming, 79%. Seeing or feeling the presence of an unknown non-physical being, 22%, and seeing, hearing, or speaking to a deceased loved one, 24%, and the phone lines are just blazing. As is my computer screen. So obviously, this is serious stuff. This is, this is, I guess, universal, almost universal.
+A simple physical dissociative experience, do you think, folks? Or do you think it's as real as everything else that's around us? I guess that's what it really comes down to. My guest is William Buhlman, and we're going to be discussing OBEs, and we're going to start taking your calls. And of course, they're stacked up like cordwood because so many of you have had these. It is common. It's everywhere. Everybody's having them, or almost having them. We'll be right back. This should be interesting. From William's survey. Now, bear in mind, this is a survey of 16,185 people. A 98% of those responding experienced a jolt or jerk awake. 85% experienced sounds like buzzing, humming, roaring. 56% experienced vibrations or high energy sensations, 82%. Wow, experience floating, sinking, or spinning sensations, 72%. Sleep paralysis, 81%. Flying in a dream, my personal favorite, 33%. Being touched or lifted, never had that one. 46%, a panic attack. I've had that one. Overwhelming urge or fear created by strange vibrations or sounds, 46%. Hearing voices or footsteps, 37%. Seeing through closed eyelids, 49%. Wow, lucid dreaming, 79%. Seeing or feeling the presence of an unknown non-physical being, 22%, and seeing, hearing, or speaking to a deceased loved one, 24%, and the phone lines are just blazing. As is my computer screen. So obviously, this is serious stuff. This is, this is, I guess, universal, almost universal.
 
 [02:13:45] William Buhlman:  
 Oh, absolutely. And you know what I found really interesting is that there seems to be almost an evolutionary shift. People are becoming, let's just say, more open.
@@ -2662,7 +2650,7 @@ Yes, I think that's the way we're. This is a training ground of soul. This is a 
 Do you think, William? Just sort of a do you think kind of question. Do you think that science will ever begin to meet up with what science scoffs at now? A lot of the things you're talking about tonight. Do you think these two will ever that one will prove the other, and that there'll be that kind of shift?
 
 [02:15:18] William Buhlman:  
-Yes, I think it's just a matter of time. It's I think it's coming. Now it's it may take another twenty thirty years, but I really believe that will happen.
+Yes, I think it's just a matter of time. It's I think it's coming. Now it's it may take another 20, 30 years, but I really believe that will happen.
 
 [02:15:28] Art Bell:  
 All right, let's get into the phone lines. I'm telling you, they're really humming. Here we go. First time caller line. You're on the air with William Buhlman. Hi.
@@ -2707,10 +2695,10 @@ But you're calling it a dream.
 Well, I was asleep.
 
 [02:16:48] Art Bell:  
-Okay. All right. All right. Right. Good, William. What about that? In other words, how? How does I? I don't know what that man had. I mean, how do you delineate between a dream, which we know we have, and OBEs, or do you not delineate? Are they all the same thing? I I wonder.
+Okay. All right. All right. Right. Good, William. What about that? In other words, how? How does I? I don't know what that man had. I mean, how do you delineate between a dream, which we know we have, and OBEs, or do you not delineate? Are they all the same thing? I wonder.
 
 [02:17:07] William Buhlman:  
-No, I do delineate, but I think that that's the biggest. Let's just say that's the biggest question out there. How How does everyone determine the difference between the two? For me, I have a pretty harsh standard. I have to be consciously present in my when I when I train people to have OBEs, I train them to feel that they have to be as present as they are in their physical body. But I also know that there's there's a continuum of consciousness, so that there are various states of consciousness that people experience. And I tell you that dream, especially that that whole separation.
+No, I do delineate, but I think that that's the biggest. Let's just say that's the biggest question out there. How does everyone determine the difference between the two? For me, I have a pretty harsh standard. I have to be consciously present in my when I train people to have OBEs, I train them to feel that they have to be as present as they are in their physical body. But I also know that there's a continuum of consciousness, so that there are various states of consciousness that people experience. And I tell you that dream, especially that that whole separation.
 
 [02:17:47] Art Bell:  
 Yes,
@@ -2742,14 +2730,14 @@ Yep, yep.
 [02:20:03] William Buhlman:  
 It's like, oh my God, what was that?
 
-[02:20:05] Unknown Speaker 5:  
+[02:20:05] Unknown Speaker 3:  
 Huh.
 
 [02:20:06] William Buhlman:  
 Many people, including myself, feel strongly that that was the rapid reintegration of the astral body with the physical body, and it's because as you fall asleep, there's a natural separation that occurs, and it's not like I'm not saying that the you were floating up at the ceiling. You may have been on out of sync, maybe two, three inches from your physical body.
 
 [02:20:29] Art Bell:  
-Yes, and I've also had the others. That is the dropping thing, and I'm sure a whole lot of people in the audience have had that. But but you you go like that, and you wake you wake yourself up, and and you were dropping.
+Yes, and I've also had the others. That is the dropping thing, and I'm sure a whole lot of people in the audience have had that. But you go like that, and you wake yourself up, and you were dropping.
 
 [02:20:42] William Buhlman:  
 But that's a classic case of their mind interpretation of a non-physical event.
@@ -2758,7 +2746,7 @@ But that's a classic case of their mind interpretation of a non-physical event.
 Yeah, but see, here's the problem. How do you get past that? In other words, how do you say to yourself in that panicked, horrid little moment, instant when you're dropping, "Well, wait a minute. This is cool. Let's drop"? Oh no, it doesn't work that way. No, it doesn't.
 
 [02:21:05] William Buhlman:  
-That's why you have to become educated about the topic, and it's really just the way it is. It's like any other topic. You have to you have to learn about it. You can't control every aspect of this, and I'm certainly not inferring you can.
+That's why you have to become educated about the topic, and it's really just the way it is. It's like any other topic. You have to learn about it. You can't control every aspect of this, and I'm certainly not inferring you can.
 
 [02:21:22] Art Bell:  
 Okay, wildcard line. You're on the air with William Buhlman. Hello.
@@ -2824,13 +2812,13 @@ Yeah.
 Well, here's a question that I like to ask your guests. My mother, five months before she passed away, my father told us that they had separate bedrooms, and her bedroom was next to his, and he heard a noise like in the kitchen, and he thought, "What's Mom doing up?"
 
 [02:22:29] Art Bell:  
-Speak up, good lad. loud.
+Speak up good and loud.
 
 [02:22:30] Caller 11:  
-Oh, he went to look, and he thought he said to her, "What are you doing up?" You know, and it was early in the morning, and he said, "She floated." He said he didn't walk; she just floated into another room, and he thought, "Where's she going?" And he and he and he went to look, and here she was in her bedroom, in her bed, lying on her back, and she was sound asleep. And my dad told her that the next day, and she said, "I don't know why my soul wanders."
+Oh, he went to look, and he thought he said to her, "What are you doing up?" You know, and it was early in the morning, and he said, "She floated." He said he didn't walk; she just floated into another room, and he thought, "Where's she going?" And he went to look, and here she was in her bedroom, in her bed, lying on her back, and she was sound asleep. And my dad told her that the next day, and she said, "I don't know why my soul wanders."
 
 [02:22:57] Art Bell:  
-In other words, actually, a physical sighting of of somebody outside their body. Okay, that's a good one, indeed, William. What about that? How many reports, since you're taking stats on this, have you ever had of people observing other people in an out-of-body state, is that?
+In other words, actually, a physical sighting of somebody outside their body. Okay, that's a good one, indeed, William. What about that? How many reports, since you're taking stats on this, have you ever had of people observing other people in an out-of-body state, is that?
 
 [02:23:16] William Buhlman:  
 Oh, it's very common. It's very common.
@@ -2845,7 +2833,7 @@ Oh, yeah, yeah.
 So,
 
 [02:23:23] William Buhlman:  
-As you as you know, the entire Stargate program is kind of built around that potential.
+As you know, the entire Stargate program is kind of built around that potential.
 
 [02:23:28] Art Bell:  
 Yes.
@@ -2860,22 +2848,22 @@ Remote viewer on tomorrow night.
 Yeah, I mean that's another whole topic, but it's related to this topic.
 
 [02:23:48] Art Bell:  
-I've I've always known it was.
+I've always known it was.
 
 [02:23:51] William Buhlman:  
 I mean, the two are like peas in a pod, but it's just a. You know, that's of course for the audience. Information we're speaking of remote viewing.
 
 [02:24:00] Art Bell:  
-I you know I wrote a book. We're connected, William. I wrote a book called The Source because I've always had the feeling that a whole lot of what I talk about on this program is all tied together. It it all relates that there's some commonality,
+I you know I wrote a book. We're connected, William. I wrote a book called The Source because I've always had the feeling that a whole lot of what I talk about on this program is all tied together. It all relates that there's some commonality,
 
 [02:24:16] William Buhlman:  
 Yeah,
 
 [02:24:16] Art Bell:  
-And there's some source for all of this. And that's just a word, the source, right? But it it it it served to kind of describe the collective everything that we're talking about, whether we're talking about remote viewing or the phenomena of OBEs or near death or you know ghosts or shadow people. I mean, you can just go on and on and on that it's all it all somehow relates.
+And there's some source for all of this. And that's just a word, the source, right? But it served to kind of describe the collective everything that we're talking about, whether we're talking about remote viewing or the phenomena of OBEs or near death or you know ghosts or shadow people. I mean, you can just go on and on and on that it's all it all somehow relates.
 
 [02:24:43] William Buhlman:  
-Oh, absolutely! You know what the core element here is is the multi-dimensional universe,
+Oh, absolutely! You know what the core element here is the multi-dimensional universe,
 
 [02:24:48] Art Bell:  
 Right?
@@ -2896,10 +2884,10 @@ It does.
 It's and it's and it and it directly correlates with all modern physics theories.
 
 [02:25:03] Art Bell:  
-It it does, including
+It does, including
 
 [02:25:05] William Buhlman:  
-The superstring theory that you I'm sure you know all about. You know this stuff is is not just theoretical. I mean, this is some there are some of the greatest minds in the world today would would be the would come on your show right now and tell you yes the multi the universe is multi-dimensional
+The superstring theory that you I'm sure you know all about. You know this stuff is not just theoretical. I mean, this is some there are some of the greatest minds in the world today would would be the would come on your show right now and tell you yes the multi the universe is multi-dimensional
 
 [02:25:22] Art Bell:  
 Absolutely.
@@ -2926,7 +2914,7 @@ This is Anthony in Columbia, Missouri.
 Yes, sir.
 
 [02:25:35] Caller 12 (Anthony):  
-I was paralyzed in a car accident about 16 years ago. Since then, I've experienced lucid dreams and flying dreams and " quote unquote" anti gravity dreams. And I was wanting to know what suggestions you may have for an aspiring astral traveler, for and others who might have a disability, especially some or a lot of paralysis, like myself. I'm paralyzed about the mid chest down. And as I've said before, I've had experiences where I know that I'm dreaming while I'm dreaming, and so I'm controlling the flying. And sometimes I control it better than other times. And other times I lose the ability, and then I know I'm going to wake up. And so I've had very, very little experience. I was wanting to know what type of techniques you would be able to give someone such as myself. Also, I was wanting to know what you thought about Robert Bruce's comprehensive book, Astral Dynamics, and what you thought about.
+I was paralyzed in a car accident about 16 years ago. Since then, I've experienced lucid dreams and flying dreams and "quote unquote" anti gravity dreams. And I was wanting to know what suggestions you may have for an aspiring astral traveler, for and others who might have a disability, especially some or a lot of paralysis, like myself. I'm paralyzed about the mid chest down. And as I've said before, I've had experiences where I know that I'm dreaming while I'm dreaming, and so I'm controlling the flying. And sometimes I control it better than other times. And other times I lose the ability, and then I know I'm going to wake up. And so I've had very, very little experience. I was wanting to know what type of techniques you would be able to give someone such as myself. Also, I was wanting to know what you thought about Robert Bruce's comprehensive book, Astral Dynamics, and what you thought about.
 
 [02:26:42] Art Bell:  
 All right, well, that's an awful lot to serve up. So okay,
@@ -2941,7 +2929,7 @@ Just say that to myself aloud.
 Well, if you're in an altered state, you'll be thinking it. You never want to activate your physical body during an altered state. You always are using. And when I say say, I'm meaning think, focusing your thoughts awareness now. I use it and I train people to use that so they can prolong their OBEs because that's a big problem for a lot of people is let's just say getting the most out of their experience when it begins.
 
 [02:28:03] Caller 12 (Anthony):  
-My problem is I I feel that I'll have difficulty in raising my energy.
+My problem is I feel that I'll have difficulty in raising my energy.
 
 [02:28:10] William Buhlman:  
 Well, that whatever quality you need, demand that quality.
@@ -2956,19 +2944,19 @@ Always remember that you have the ability to call the energy you need within you
 Do I imagine hands raising energy up?
 
 [02:28:27] William Buhlman:  
-No, just think think energy up if that's how you don't have you don't have to think hands. You don't want to think form. I think this is my take on this, based on my experience. You don't want to be any form-based thought will limit you.
+No, just think think energy up if that's how you don't have to think hands. You don't want to think form. I think this is my take on this, based on my experience. You don't want to be any form-based thought will limit you.
 
 [02:28:41] Caller 12 (Anthony):  
 Oh.
 
 [02:28:42] William Buhlman:  
-Because then you're you're connecting back with form.
+Because then you're connecting back with form.
 
 [02:28:46] Caller 12 (Anthony):  
 With physical.
 
 [02:28:47] William Buhlman:  
-Which of course your mind will equate to being physical. So it's very important to get your mind off of all form and think energy. Think lighter. Think whatever it takes to get you moving. If you want to want to have more separation, then think I am lighter. Think of yourself as a balloon, floating up.
+Which of course your mind will equate to being physical. So it's very important to get your mind off of all form and think energy. Think lighter. Think whatever it takes to get you moving. If you want to have more separation, then think I am lighter. Think of yourself as a balloon, floating up.
 
 [02:29:10] Caller 12 (Anthony):  
 Oh, okay.
@@ -3016,7 +3004,7 @@ Yes, and I remember the first ones were when my mother playpenized me, and she w
 I've got you. All right, listen. Hold on. We're at a break point. I'll bring you back after the break. This is Crystal. Crystal Gayle, actually. Good morning. We're talking about going out of your body.
 
 [02:31:47] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:32:28] Art Bell:  
 You're going home, maybe not maybe, but eventually we're all going home, and maybe that's what that experience is kind of like, kind of like going home. We're talking about out of body, the ability of you, everybody, if you want to, to go out of your body. Yes, it can be done. Once again, William Buhlman, who again, folks, has written two books. So if you want to know more, it's the obvious way: the Secret of the Soul and his latest, I guess, Adventures Beyond the Body. Is that correct?
@@ -3031,10 +3019,10 @@ Is the latest,
 Most recent.
 
 [02:33:14] Art Bell:  
-Okay, that's it. Boy, what a what a great title, the Secret of the Soul. I mean, is that is that? Do you think that's descriptive of what's in that book, The Secret of the Soul?
+Okay, that's it. Boy, what a great title, the Secret of the Soul. I mean, is that is that? Do you think that's descriptive of what's in that book, The Secret of the Soul?
 
 [02:33:26] William Buhlman:  
-I think it is. It's that's exactly what it's about. I I think OBEs is a direct path to the soul.
+I think it is. It's that's exactly what it's about. I think OBEs is a direct path to the soul.
 
 [02:33:33] Art Bell:  
 All right, here's that young lady once again. You're back on, dear.
@@ -3058,16 +3046,16 @@ And it helped me make a decision that I needed to make, which was take my busine
 Right, listen. You're breaking up on your cell phone, but I've got I've got the idea. I've got the idea, and let's try this question. Tom in El Paso, Texas, says straight out, "Where can you go? How can it be useful?" Really practical questions. Where can you go? How can it be useful?
 
 [02:34:53] William Buhlman:  
-Well, the bottom line is anywhere, and you can obtain the answers to whatever question you want to ask. And I'm not being and I'm not being facetious at all. If you want to know your purpose, then just ask your purpose during an OBE and be be open to receive the answer.
+Well, the bottom line is anywhere, and you can obtain the answers to whatever question you want to ask. And I'm not being facetious at all. If you want to know your purpose, then just ask your purpose during an OBE and be open to receive the answer.
 
-[02:35:11] Unknown Speaker 7:  
+[02:35:11] Unknown Speaker 5:  
 If
 
 [02:35:12] Art Bell:  
 And
 
 [02:35:12] William Buhlman:  
-I mean the deep questions of life. If you want to meet your your your mother who has passed on, then then just call her name, and if she's open to it, you will you will be drawn together to meet. I know because I've done it, and hundreds and hundreds of other people have done the same.
+I mean the deep questions of life. If you want to meet your mother who has passed on, then just call her name, and if she's open to it, you will be drawn together to meet. I know because I've done it, and hundreds and hundreds of other people have done the same.
 
 [02:35:29] Art Bell:  
 Is there any information that you can glean by doing this that would be material in a material sense useful to you on Earth?
@@ -3076,10 +3064,10 @@ Is there any information that you can glean by doing this that would be material
 I think there's a lot of different things that you remember. What we were talking about it being thoughts being the creative force that molds matter. You know the the very core of the old what is considered the magical arts is really about manipulating the energy that you can't see to mold it into physical reality.
 
 [02:36:00] Art Bell:  
-The the guest I'm going to have tomorrow night. It's a pretty rough guy. He's Luciferian, but he's a remote viewer, and he claims he claims that he can win lotteries and has won lotteries, William, using remote viewing, and and so that's about as practical and.
+The guest I'm going to have tomorrow night. It's a pretty rough guy. He's Luciferian, but he's a remote viewer, and he claims that he can win lotteries and has won lotteries, William, using remote viewing, and so that's about as practical and.
 
 [02:36:18] William Buhlman:  
-Yeah, and I've yeah I I tried doing that once. I asked for the winning lottery numbers.
+Yeah, and I've yeah I tried doing that once. I asked for the winning lottery numbers.
 
 [02:36:24] Art Bell:  
 Oh, you did.
@@ -3175,7 +3163,7 @@ Yeah, and that's the one that's linked to your site, Art, and I also have `outof
 Oh, you have `outofbody.com`.
 
 [02:40:52] William Buhlman:  
-Yeah, I've had that since ninety six.
+Yeah, I've had that since '96.
 
 [02:40:55] Art Bell:  
 Remarkable.
@@ -3193,10 +3181,10 @@ Yeah, or astral projection. I you'll you'll see one of my sites come up.
 Well, gee, that's what
 
 [02:41:11] William Buhlman:  
-I like to mention that to all the listeners that they they please go and they've had an experience or think they have go and participate in the survey. It only takes a minute.
+I like to mention that to all the listeners that they please go and they've had an experience or think they have go and participate in the survey. It only takes a minute.
 
 [02:41:22] Art Bell:  
-You live another twenty years, William, and those URLs will be worth millions. First-time caller line, you're on the air with William Buhlman. Hello.
+You live another 20 years, William, and those URLs will be worth millions. First-time caller line, you're on the air with William Buhlman. Hello.
 
 [02:41:32] Caller 15:  
 Hey. Good evening, Art.
@@ -3217,13 +3205,13 @@ It's a great show tonight, by the way.
 Thank you.
 
 [02:41:38] Caller 15:  
-I do have a question for William, and to me, the last sounds like the last hours. Who I've been listening, a lot of this is from a theosophical point of view, and I was wondering if William has ever attended a theosophical meeting, and what does he know about the works of Madame Blavatsky? This is what I've been studying for about fifteen years now, and I've been really into it.
+I do have a question for William, and to me, the last sounds like the last hour or two I've been listening, a lot of this is from a theosophical point of view, and I was wondering if William has ever attended a theosophical meeting, and what does he know about the works of Madame Blavatsky? This is what I've been studying for about 15 years now, and I've been really into it.
 
 [02:42:02] Art Bell:  
 All right, then take a listen. Go ahead, William.
 
 [02:42:04] William Buhlman:  
-I've never attended a meeting, but I'm familiar with Madame Blavatsky's work and Leadbeater and Besant. I I have quite an extensive library on all all subjects related to this, so I'm quite familiar with their work, and I respect what they've done. They really, back when they really opened the door to a lot of this. Now, my my goal, of course, is to demystify this topic.
+I've never attended a meeting, but I'm familiar with Madame Blavatsky's work and Leadbeater and Besant. I have quite an extensive library on all subjects related to this, so I'm quite familiar with their work, and I respect what they've done. They really, back when they really opened the door to a lot of this. Now, my goal, of course, is to demystify this topic.
 
 [02:42:32] Art Bell:  
 Yeah, yeah, and you're doing a very, very good job of it. I would like to ask this: Where, I mean, we've had William Monroe, a great man, many others who have done the research in this field. Now, William, where is the leading research and where is it going from here?
@@ -3277,10 +3265,10 @@ It's weird because there is a very narrow-minded take on this whole subject. You
 Yeah,
 
 [02:45:07] William Buhlman:  
-We don't want to deal with it. And it's a shame because this is, you know, this is so important to everybody because this is this is where we're all going. We're all going to become non-physical beings very shortly. I mean, in the big picture, what's thirty years or twenty years or whatever? And this is important stuff that impacts everybody's life.
+We don't want to deal with it. And it's a shame because this is, you know, this is so important to everybody because this is this is where we're all going. We're all going to become non-physical beings very shortly. I mean, in the big picture, what's 30 years or 20 years or whatever? And this is important stuff that impacts everybody's life.
 
 [02:45:31] Art Bell:  
-That I recognize, and that's the reason this program is here on such a large national scale. Yes, there's there's not very many others like it, but it's here because we're telling people things that they can't hear anywhere else. That's all there is to it. They can't hear them anywhere else. It doesn't make everything we say true, but we explore areas that are not explored elsewhere in great detail, and there's just not much of that going on out there right now. Wildcard line, you're on the air with William Buhlman. Hi.
+That I recognize, and that's the reason this program is here on such a large national scale. Yes, there's not very many others like it, but it's here because we're telling people things that they can't hear anywhere else. That's all there is to it. They can't hear them anywhere else. It doesn't make everything we say true, but we explore areas that are not explored elsewhere in great detail, and there's just not much of that going on out there right now. Wildcard line, you're on the air with William Buhlman. Hi.
 
 [02:46:03] Caller 16 (Larry):  
 Hello. This is Larry in Fort Lauderdale.
@@ -3292,7 +3280,7 @@ Hi, Larry.
 I had a question. I had a dream, and I've had a few times in my life where I'm like flying, like other callers have said, and I'm like flying over water. But the thing that surprises me the most while it's happening is it's not the fact that I'm flying, but that the method and ability I was using to fly seems so familiar, and that I always had this ability, this feeling, and it seems so natural and so normal. And I was more amazed at that feeling that I always had the ability in me to fly than flying itself, which was you know a beautiful scene over the ocean. Is something like this common?
 
 [02:46:44] William Buhlman:  
-Yes, it is. Boy, that's one of the things that always blew me away. I that's that's one of my favorite things to do during an OBE. I'll be fully conscious. I I call it upgrading. I say awareness now. My saying I mean thinking, focused thought, awareness now, and and then you can take off like a bird. If you think you have that ability, you have the ability. And I was amazed the first time I flew. Is not only did I do it, but I did it extremely well, and that's what caught my my attention. Was that God? I'm good at this. First time out of the chute because we've all done this before.
+Yes, it is. Boy, that's one of the things that always blew me away. I that's that's one of my favorite things to do during an OBE. I'll be fully conscious. I call it upgrading. I say awareness now. My saying I mean thinking, focused thought, awareness now, and then you can take off like a bird. If you think you have that ability, you have the ability. And I was amazed the first time I flew. Is not only did I do it, but I did it extremely well, and that's what caught my attention. Was that God? I'm good at this. First time out of the chute because we've all done this before.
 
 [02:47:27] Caller 16 (Larry):  
 That's the feeling that I had.
@@ -3307,7 +3295,7 @@ I see. And Art, I had a quick comment. Have you noticed that your out-of-body ex
 Yes. Yes, I have noticed that, and thank you. And you know what I attributed to was that number one, I was on vacation; routine was broken. Number two, I wasn't home, as you point out. I was in a very different place. I mean, good lord, I had just come over, you know, at twice the speed of sound on the Concorde, and there I was in Paris, France, in bed. In you don't get any more unfamiliar than that, and that's when it happened. So
 
 [02:48:09] William Buhlman:  
-Absolutely, that's why in that technique I shared earlier, I I ask people to move away from their bed. Same same principle applies.
+Absolutely, that's why in that technique I shared earlier, I ask people to move away from their bed. Same principle applies.
 
 [02:48:18] Art Bell:  
 You
@@ -3331,7 +3319,7 @@ I know, isn't it funny? I just-I just look around and laugh.
 No, it is.
 
 [02:49:01] William Buhlman:  
-It's incredible. The answers are inward. You know, Buddha said that. All you go back through history, the great minds of of humanity, and they all said the same thing-that the answers lie within. And yet, we focus completely on the external.
+It's incredible. The answers are inward. You know, Buddha said that. All you go back through history, the great minds of humanity, and they all said the same thing-that the answers lie within. And yet, we focus completely on the external.
 
 [02:49:20] Art Bell:  
 Well,
@@ -3343,7 +3331,7 @@ It's no wonder there's still wars and killing, mass mass murders occurring on a 
 Yes, but I mean, as somebody familiar with hypnosis and psychology to some degree, I mean, you must have some theory on why this is. It's so.
 
 [02:49:36] William Buhlman:  
-It's part of our evolution. There's there's individuals are evolving beyond matter. Let's face the physical world is like the matrix, like the movie The Matrix.
+It's part of our evolution. There's individuals are evolving beyond matter. Let's face the physical world is like the matrix, like the movie The Matrix.
 
 [02:49:46] Art Bell:  
 Yes.
