@@ -35,10 +35,10 @@ Every night.
 Right.
 
 [00:03:29] Art Bell:  
-That's dedication, all right. And so this occurred. What we've got on tape here, or has been recorded. I want to know how you recorded. First of all, everybody should know that what you're getting on the website right now is pretty good. It's not, you know, it had to be. We had to shrink it down a little bit from the original. The original is sparkling clear, and this is pretty good. What we've got here is pretty good. So this was taken on the night of the twelfth.
+That's dedication, all right. And so this occurred. What we've got on tape here, or has been recorded. I want to know how you record it. First of all, everybody should know that what you're getting on the website right now is pretty good. It's not, you know, it had to be. We had to shrink it down a little bit from the original. The original is sparkling clear, and this is pretty good. What we've got here is pretty good. So this was taken on the night of the 12th?
 
 [00:03:55] Jeff Willes:  
-Yeah, this was on the twelfth at about 7:30, and we were up there. Well, I better start from the beginning.
+Yeah, this was on the 12th at about 7:30, and we were up there. Well, I better start from the beginning.
 
 [00:04:03] Art Bell:  
 Sure.
@@ -143,7 +143,7 @@ What would you? Yes, thank God for the video camera. What would you say to those
 Well, that's very laughable because anybody that can see the you know the video, like you know how you've seen it when I sent it, the quality of it,
 
 [00:09:29] Art Bell:  
-Yes,
+Yes.
 
 [00:09:30] Jeff Willes:  
 Without it being all compressed, and even though it's still remarkable on the website, it still looks good. You can just tell by the way that the object moves, that it's moving at such an incredible speed that if we have this and this is a secret airplane of the United States, then I think everybody can rest easy from now on because we have something out there that can totally annihilate anybody. I think.
@@ -280,10 +280,10 @@ The Yellowstone caldera has been classified now as a high threat for volcanic er
 Here's a very interesting story called "The Dark Side of the Band," and I wish I had time to read it all. But basically, it talks about those weird shortwave numbers stations. You know, stations where a young lady will be heard going five, twenty-seven, sixty-four, thirty-three, twelve, and then she will just endlessly go on like that. Well, interestingly, in England, where they have sort of oh, sort of admitted that yes, these kind of stations are there and they're there for a very good reason. The agency making that exclamation put an ad in a newspaper looking for. And I remember this coming from a British intelligence agency. It says, part-time cleaner, domestic support, £16,903 pro rata. Some of the work we do makes front page news. Some of it remains strictly behind the scenes. But whether you read all about it or not, we play a vital role in helping protect the UK from threats like crime, drugs, and terrorism. We want you to go under the covers in our London office and ensure it's clean and tidy. Duties aren't set in stone though, so you should be flexible and willing to lend a hand whenever we need it. Ah, that's a job for a cleaner. A cleaner for MI12 or whatever, part time, cleaner slash domestic support. Don't forget, duties are flexible and you should be willing to lend a hand whenever we might need it. In other words, even as a duster and a cleaner, be ready to lay down your life for the mother country. From the high desert in the middle of the night, this is Coast to Coast AM. Open lines coming right up.
 
 [00:23:14] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:24:01] Art Bell:  
-John in Buford, Georgia offers up the obvious. Hey Art, a cleaner is usually spoken of in these circles as a hitman. Be careful who you ask to do your cleaning. Well, right, right, John, I know. I knew that as I read this cute little paragraph published in a London paper. Would you respond to an ad like that from a well the equivalent of our CIA? Would you be intrigued enough to want to be perhaps a cleaner? Just before going to the lines, once again, I want to thank Jeff Willes for capturing for us what is clearly a second case of Phoenix Lights, not as widely seen, but no less mysterious at all, and captured in very high resolution video. And once again, I want to warn those of you that are going to the site that you're seeing a somewhat compressed version of it. The original is just sparkling clear. I mean, some of the you know it looks like commercial grade video, and my feeling is that any good video studio could probably dig down quite a bit without losing original resolution, and perhaps even get form from this object or objects that Jeff Willes filmed, hot stuff. Believe me, hot stuff. First time caller line, you're on the air. Hi.
+John in Buford, Georgia offers up the obvious. Hey Art, a cleaner is usually spoken of in these circles as a hitman. Be careful who you ask to do your cleaning. Well, right, right, John, I know. I knew that as I read this cute little paragraph published in a London paper. Would you respond to an ad like that from a well the equivalent of our CIA? Would you be intrigued enough to want to be perhaps a cleaner? Just before going to the lines, once again, I want to thank Jeff Willes for capturing for us what is clearly a second case of Phoenix Lights, not as widely seen, but no less mysterious at all, and captured in very high resolution video. And once again, I want to warn those of you that are going to the site that you're seeing a somewhat compressed version of it. The original is just sparkling clear. I mean, some of the you know it looks like commercial grade video, and my feeling is that any good video studio could probably dig down quite a bit without losing original resolution, and perhaps even get form from this object or objects that Jeff Willes filmed, hot stuff. Believe me, hot stuff. First-time caller line, you're on the air. Hi.
 
 [00:25:37] Caller 1:  
 How you doing, Art?
@@ -295,7 +295,7 @@ Ah, very well, thank you.
 I've been listening to your show for years, you and George. And actually, this first time I've called, and I've got right in.
 
 [00:25:45] Art Bell:  
-Well, there you go. That's why we have a first time caller line.
+Well, there you go. That's why we have a first-time caller line.
 
 [00:25:48] Caller 1:  
 I know this is a little bit off the subject. I wanted to mention Father Malachi Martin, who I guess you had interviewed several times over the years before he died. I just I was curious, how many interviews did you do with him?
@@ -331,7 +331,7 @@ Really?
 Said that I did not know. What year did he die?
 
 [00:27:00] Art Bell:  
-Oh gee, what's it been now? I don't know. I'd have to look it up. It's been it's what three or four years ago now.
+Oh gee, what's it been now? I don't know. I'd have to look it up. It's been - it's what, three or four years ago now?
 
 [00:27:09] Caller 1:  
 Yeah, very, very intriguing man. I saw The Exorcist as a child and scared the hell out of me. And you know, you just go on and you think it's all hocus pocus. But there's something in that man in his interview, very believable.
@@ -367,10 +367,10 @@ You're aware that Nick Cook, who wrote "Hunt for Zero Point," is going to be our
 Really?
 
 [00:29:01] Art Bell:  
-You did not just-you didn't know that? My goodness, man! Right on point.
+You did not just - you didn't know that? My goodness, man! Right on point.
 
 [00:29:05] Caller 2 (Dave):  
-The symmetry won't quit because there was a moment from last night and tonight, which was the field that you're talking about-the atmosphere-that brought to mind a connection between three shows last year, and this would be two triple crowns. And I'm just going to shoo away my customers so I can give you my full attention tonight. Well, from last year, when you first had Lynne McTaggart on, I was like I said, I was enthralled, and I had to call. I didn't have much to say. Matter of fact, the first time you ever answered the phone, these drunken revelers stumbled into the street in front of me. You answered the phone. I went, I'm flustered, and you said, "Okay," which was about all you could say. Two weeks later, you had on Sheve. I believe the last name's Becker, who was the holographic, not holographic, the lie detector tracings. And about five minutes into the interview, I'm going, "Well, this is the field at work." Later in the show,
+The symmetry won't quit because there was a moment from last night and tonight, which was the field that you're talking about - the atmosphere - that brought to mind a connection between three shows last year, and this would be two triple crowns. And I'm just going to shoo away my customers so I can give you my full attention tonight. Well, from last year, when you first had Lynne McTaggart on, I was like I said, I was enthralled, and I had to call. I didn't have much to say. Matter of fact, the first time you ever answered the phone, these drunken revelers stumbled into the street in front of me. You answered the phone. I went, I'm flustered, and you said, "Okay," which was about all you could say. Two weeks later, you had on Sheve. I believe the last name's Becker, who was the holographic, not holographic, the lie detector tracings. And about five minutes into the interview, I'm going, "Well, this is the field at work." Later in the show -
 
 [00:29:57] Art Bell:  
 Well, maybe it is, maybe it isn't. I don't know, but I do know that the subject we're going to tackle tonight with Nick Cook, Hunt for Zero Point. You know, our planet's in trouble. Energy-wise, we're in really big trouble, and there is going to have to be something like this, if not zero point, then something like it. And maybe there is no replacement for it. Maybe that's what we must find, an energy source that is all around us. I've had some hint with the experiments that I've done here that it's every- it's very real. I don't know. I've just got hints of it. You know, I've got as you know, five acres of antenna up here, a very, very large antenna, on thirteen towers, and there is an unaccountably large amount of voltage that is always present on this antenna. On clear, calm, sunny days, you can measure that voltage as well as you can on stormy days. Measuring it on stormy days carries a significant risk with it, so I don't really do that. But even on the clean, clear, windless, cloudless days, that energy is always present, and so there's something to it all. It's Tesla-like. It's zero point. It's something. But there is definitely an energy that perhaps we can tap. Well, hopefully we can tap. East of the Rockies, you're on the air. Hi.
@@ -412,7 +412,7 @@ In reference to Phoenix Lights.
 Yes, sir.
 
 [00:33:05] Caller 4 (Scott):  
-You, the other gentleman, feels it's not of this origin, yet you feel that it is some form of domestic. And my question.
+You, the other gentleman, feels it's not of this origin, yet you feel that it is some form of domestic. And my question -
 
 [00:33:11] Art Bell:  
 No, no, no, no, no, no. Let's be very careful. I think there's about a fifty-fifty, maybe sixty-forty probability in favor of it being U.S. experimental aircraft. But when I say sixty-forty, the sixty is in favor of extraterrestrial because these things do things that, sir, we just don't have yet.
@@ -430,7 +430,7 @@ And then, if it is a United States in coalition with an outside source is runnin
 I can't either, but I can tell you this much. Quite obviously, what have you seen the video yet?
 
 [00:34:07] Caller 4 (Scott):  
-I've seen not the one you're talking about,
+I've seen not the one you're talking about.
 
 [00:34:09] Art Bell:  
 But you've seen the original one, huh? Well, I don't have the answer as to why Phoenix, but there's nothing hooked up about it. Clearly, it's the real McCoy, such as a UFO is a real McCoy. I mean, it's really beyond easy explanation.
@@ -448,10 +448,10 @@ That could be extracted.
 Yes.
 
 [00:34:43] Caller 4 (Scott):  
-Now he bases on the theory that he must have saw something such as the Phoenix Lights. Again, that's a theory of compound theory. But I appreciate your time, Mister Bell. Thank you.
+Now he based this on the theory that he must have saw something such as the Phoenix Lights. Again, that's a theory of compound theory. But I appreciate your time, Mister Bell. Thank you.
 
 [00:34:52] Art Bell:  
-All right. Take care. I'm not sure that any sightings Tesla had relates to the theory of energy in virtually in the atmosphere all around us. First time caller line. You're on the air. Hi.
+All right. Take care. I'm not sure that any sightings Tesla had relates to the theory of energy in virtually in the atmosphere all around us. First-time caller line. You're on the air. Hi.
 
 [00:35:08] Caller 5:  
 Hello, Art.
@@ -520,7 +520,7 @@ Got it.
 Good. What's up?
 
 [00:37:08] Caller 6:  
-I'm over the road, truck driver, over here, just south of Washington, D.C. Tonight. I got a question for you. Refresh my memory. When exactly did you have that UFO sighting over Mount?
+I'm an over-the-road truck driver over here, just south of Washington, D.C. tonight. I got a question for you. Refresh my memory. When exactly did you have that UFO sighting over Mount?
 
 [00:37:23] Art Bell:  
 The one of the triangle?
@@ -541,7 +541,7 @@ By that you mean extraterrestrial craft?
 Correct. Yes, extraterrestrial craft. And with that thought in mind, you know, as long as the government, I don't doubt that they do have experimental aircraft. But as long as people have been reporting seeing these triangular shaped craft,
 
 [00:38:04] Art Bell:  
-Yes,
+Yes.
 
 [00:38:05] Caller 6:  
 If they were U.S. government, I mean, I would think that we would have used them somewhere, tested them somewhere.
@@ -568,7 +568,7 @@ Is this Art?
 Good guess.
 
 [00:38:55] Caller 7 (Jacy):  
-Okay. Yes, I'm calling from Central Texas. My name's Jacy. Listening on KLIF in Dallas.
+Okay. Yes, I'm calling from Central Texas. My name's Jacy. I'm listening on KLIF in Dallas.
 
 [00:39:06] Art Bell:  
 Right.
@@ -598,7 +598,7 @@ Hey, whatever happened to William Cooper? And did you ever interview him on your
 No, William Cooper was shot.
 
 [00:42:04] Caller 8 (Tim):  
-Okay,
+Okay.
 
 [00:42:04] Art Bell:  
 You're not aware of what happened to William Cooper?
@@ -646,7 +646,7 @@ Okay, we got some information. Have you ever heard of NewsWatch Magazine? We got
 By the British.
 
 [00:42:44] Caller 9:  
-Yeah, and they said William Trotsky, which is Leo Trotsky's son, and the British-they're communist neoconservatives.
+Yeah, and they said William Trotsky, which is Leo Trotsky's son, and the British - they're communist neoconservatives.
 
 [00:42:51] Art Bell:  
 Oh, the British.
@@ -658,7 +658,7 @@ And they all planned this decades ago.
 Think so? All right, well, listen, I've got to run. However, I did have an article here on the British having released a document that virtually says the war in Iraq had nothing to do with WMDs, and before the war ever broke out, we pretty much knew that. From the high desert in the middle of the night, Nick Cook's coming up with The Hunt for Zero Point. I'm Art Bell.
 
 [00:44:24] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:24] Art Bell:  
 It is. Good morning, everybody. I think everybody would agree the world is in trouble with respect to energy. We all know we're in trouble, big trouble, actually. And one of the very first things usually mentioned as something that might come along and save us is this so-called zero-point energy. My guest tonight, Nick Cook, wrote a book called "The Hunt for Zero Point." Nick Cook is an award-winning defense and aerospace journalist who, for the past fifteen years, has been aviation editor and aerospace consultant of the world-renowned trade publication Jane's Defence Weekly. Nick is a regular contributor to the Financial Times and has written for numerous newspapers in the United Kingdom. His analysis was sought by UK, US, and other world news media during the 1991 Gulf War and the 1999 Kosovo conflict. In his eighteen-year career, Nick has visited the world's leading defense establishments and has gained access to numerous top-secret military facilities and bases in the U.S. and former Soviet Union. In addition, Cook's two-hour documentary for the Discovery Channel, "Billion Dollar Secret," detailed for the first time the inner workings of America's classified weapons establishment. In a moment, Nick Cook will begin reading totally classified documents to us. Now, naturally, I was kidding about the classified documents. However, if he wants to read us a few, that'd be fine. Well, Nick, welcome to the program.
@@ -796,7 +796,7 @@ Oh no!
 Oh no! I didn't think so. Hold on, we're at the bottom of the. I didn't think so. Coming to us from Great Britain, The Hunt for Zero Point, his book. Nick Cook. I'm Art Bell. Good morning from the high desert.
 
 [01:06:40] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:07:20] Art Bell:  
 From Great Britain. My guest is Nick Cook, and his book is The Hunt for Zero Point. Indeed, should we be able to find and then harness zero point, as Ronald Reagan said, it certainly would be morning in America again. You know, it seems to me that anybody writes for you know the Financial Times, Jane's Defence Weekly, these kinds of very conservative, well-respected publications, and then ends up writing something like "Hunt for Zero Point." I mean, you've got to wonder how that's going to come out with, I don't know, your friends, your colleagues, the judgmental part of the world. How's it gone, having written such a book, Nick?
@@ -976,7 +976,7 @@ But this pulse is generated by an intense burst of electrical energy, which is t
 All right, hold it right there. Nick Cook is my guest. Writes for Jane's Defence Weekly, Financial Times, and lots of highbrow-type publications in Great Britain. He's here, telling us what he knows, and sometimes with this kind of guest you've got to read a little bit in between the lines.
 
 [01:28:42] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:29:24] Art Bell:  
 It is. In a moment. I think we'll ask Nick an interesting question. I wonder. He got a document, a secret document, so secret, confirming everything that he thought was true. But they asked him not to release it. I wonder what Nick would do. He's- After all, writing for the kind of publications that Nick does, one could imagine that somebody deep in a black project somewhere, for the good of the world, suddenly might-well, you never know-feel that they've got to release some sort of very secret document that probably ought not be released. So let's imagine they slip it to our friend Nick here, and this document is the classified smoking force field of the world. I mean, it just you know lays it all out, exposes the fact that we've investigated and found the source of zero point and have utilized it in anti-gravity devices in some way. I mean, we've got some mature technology that's absolutely secret, and they come to you and knock on your door, Nick, and they say, "For Queen and Country, son, you've got to keep this to yourself." What would you do?
@@ -1138,7 +1138,7 @@ They are legion. They are legion, and I'm not saying that in some cases they are
 All right, hold it right there, Nick. We're at the bottom of the hour. My guest is Nick Cook, who wrote a book that just refuses to go away. That's an interesting topic, all unto itself. You write a book, many of them come and go. This one came and has just stuck around. Maybe it's just that idea that won't go away. From the high desert, in the darkness, where we do our best work. This is Coast to Coast AM. I'm Art Bell.
 
 [01:50:43] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:51:23] Art Bell:  
 And Nick Cook, all the way from Great Britain. He writes for Jane's Defence Weekly, The Financial Times, lots of very conservative, interesting publications. So he runs into a lot of interesting technology or the hints of it. One Chinese scientist that he's been following that is working for us, of course. Working on something that might add up to anti gravity is suddenly, well, missing. Well, all right. We're going to be shortly taking questions for Nick Cook, who is my guest, and of course he wrote Hunt for Zero Point. I was saying it's a book that just doesn't seem, Nick, like it goes away. It's here and here and here and here, and it just sort of stays alive. How do you account for that?
@@ -1270,7 +1270,7 @@ I'm working on it, and in fact, research for a Hunt for Zero Point Two is very w
 Oh, it is.
 
 [02:09:30] Nick Cook:  
-Oh yeah, yeah. I as I said a moment ago, this a couple of years ago was a subject that I thought that I would leave behind and move on into new areas. I just thought I would just continue off into some new realm of research, but it's pulled me back to such an extent that I've even actually had to take on support staff here to respond to the overwhelmingly amazing kind of responses that I've had about the book. And one of the kind of drivers behind that is now to get Hunt for Zero Point Two out. And the book is about 95 percent researched.
+Oh yeah, yeah. I - as I said a moment or two ago, this a couple of years ago was a subject that I thought that I would leave behind and move on into new areas. I just thought I would just continue off into some new realm of research, but it's pulled me back to such an extent that I've even actually had to take on support staff here to respond to the overwhelmingly amazing kind of responses that I've had about the book. And one of the kind of drivers behind that is now to get Hunt for Zero Point Two out. And the book is about 95% researched.
 
 [02:10:10] Art Bell:  
 Is there a great deal of new material since the first book?
@@ -1282,7 +1282,7 @@ There is, and obviously I can't go into it in any great detail because I wouldn'
 All right. On that note, here we're going to pause at the top of the hour and continue to take questions for Nick Cook. I didn't know the next book was about out 95 percent done, but he can't talk about it. We'll make him talk about it. We'll be back shortly from the High Desert. I'm Art Bell.
 
 [02:12:06] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:12:48] Art Bell:  
 Quite obviously, Nick Cook's search for zero point has led him in many, many esoteric areas. So, your range of questions could go just about anywhere. That's what we're doing. You and Nick Cook coming right up. Stay right there. Once again, all the way from Great Britain. Here is Nick Cook. Nick, welcome back. Sure. Surely there are some things you can tell us about your new book. Some give us an idea of direction where you would go from the hunt.
@@ -1351,7 +1351,7 @@ Okay, I've had for years now, Dr. Steven Greer on my program. He's been on an in
 I know that we've run into some of the same people. I haven't run into Steven Greer personally. I'm of course I'm more than familiar with his work and in both this field and in the UFO field, the disclosure field. But no, I haven't come across. We haven't bumped into each other personally. But you know, I'm hopeful that will happen one of these days.
 
 [02:17:16] Art Bell:  
-All right, let's go back to the lines. First time caller line, you're on the air with Nick Cook. Good morning.
+All right, let's go back to the lines. First-time caller line, you're on the air with Nick Cook. Good morning.
 
 [02:17:23] Caller 12:  
 Good morning, Art. I want to tell you, I think you have one of the most significant radio shows ever.
@@ -1489,7 +1489,7 @@ Chameleon-like, actually. Hold tight. We'll be right back.
 That's the way it's going to happen with zero point. It's just going to happen. If it hasn't already, trust me, one of these days it will. That's what our guest is talking about. The Hunt for Zero Point. His name is Nick Cook. If you'd like a word with him, here's how you do it.
 
 [02:34:19] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:35:00] Art Bell:  
 It is and Nick Cook. Good morning, everybody. Final segment coming up, so if you've got a question, now's the time. Once again, my guest from Great Britain, Nick Cook. Nick, I get these wonderful little computer messages as we go zooming along in the program. And Glenn in Seattle, Washington, asks, "Art, ask Nick if he's heard any rumblings on advances in the field of teleportation? I'm sure he's had his ear to the ground in search of antigravity and may have stumbled across something interesting in the field of teleportation." What about it, Nick?
@@ -1528,7 +1528,7 @@ Thank you for calling.
 Okay.
 
 [02:39:59] Art Bell:  
-Wild Card Line. You're on the air with Nick Cook. Good morning.
+Wildcard line, you're on the air with Nick Cook. Good morning.
 
 [02:40:02] Caller 16:  
 Hello.
@@ -1576,7 +1576,7 @@ Hello.
 Yes.
 
 [02:41:15] Caller 17:  
-Oh, I got beeped there just last second. Good morning, gentlemen. Great show.
+Oh, I got beeped there just at the last second. Good morning, gentlemen. Great show.
 
 [02:41:22] Art Bell:  
 Ah, thank you.
@@ -1690,7 +1690,7 @@ Oh, that's not mine.
 That's not yours.
 
 [02:47:56] Nick Cook:  
-That's somebody else's, but they do very generously give me quite a quite and the book, The Hunt for Zero Point, quite a big plug. So I'm very grateful to American Antigravity.
+That's somebody else's, but they do very generously give me and the book, The Hunt for Zero Point, quite a big plug. So I'm very grateful to American Antigravity.
 
 [02:48:05] Caller 21:  
 Oh, I see. Okay.
@@ -1774,7 +1774,7 @@ All right, good, Nick. Meanwhile, your first book is still available, isn't it?
 Very much so, and I'm delighted to say doing brisk business, which is very gratifying.
 
 [02:53:46] Art Bell:  
-So there you are, folks. If you want to know more about what you've heard, `Amazon.com` or whatever. In The Hunt for Zero Point, and coming out soon. About how soon, Nick?
+So there you are, folks. If you want to know more about what you've heard, `amazon.com` or whatever. In The Hunt for Zero Point, and coming out soon. About how soon, Nick?
 
 [02:53:55] Nick Cook:  
 I hope to have it out next year.
@@ -1783,7 +1783,7 @@ I hope to have it out next year.
 Next year.
 
 [02:53:58] Nick Cook:  
-Yep, it'll be. I mean, the research is, as I said, about 95 percent done. But we hope that the book will be available next year.
+Yep, it'll be. I mean, the research is, as I said, about 95% done. But we hope that the book will be available next year.
 
 [02:54:04] Art Bell:  
 You don't really have a title, do you?
