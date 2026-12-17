@@ -1292,7 +1292,7 @@ Well, I interview a man named Seth Shostak, Dr. Shostak, who heads SETI, and Dr.
 Yes, we don't want to advertise our existence to peoples who are much more advanced than us and whose intentions we cannot fathom at the present time.
 
 [01:39:51] Art Bell:  
-All right. Let's move on to dark matter. You began to mention that and nobody has explained to me. You have I know in the past, but I've never quite fully comprehended, and it's very difficult to comprehend what in the world dark matter is. It's a phrase thrown around a lot now, and I don't think people really understand what it is.
+All right. Let's move on to dark matter. You began to mention that, and nobody has explained to me- you have, I know, in the past, but I've never quite fully comprehended, and it's very difficult to comprehend, what in the world dark matter is. It's a phrase thrown around a lot now, and I don't think people really understand what it is.
 
 [01:40:12] Michio Kaku:  
 Okay. Well, when we took high school chemistry, it was so simple. The universe is made out of a hundred different kinds of atoms, starting with hydrogen, going to helium, all the way up to uranium and a few elements beyond that.
@@ -1301,31 +1301,31 @@ Okay. Well, when we took high school chemistry, it was so simple. The universe i
 Right.
 
 [01:40:25] Michio Kaku:  
-And everywhere we looked in the heavens with our instruments, we just picked up radiation from those hundred elements, but there was a problem, and the problem is that if you look at our Milky Way galaxy, it spins too fast for its own good. If you look at Newton's laws of motion and you have a spinning galaxy, it should fly apart. Now we've looked at hundreds of galaxies; they all spin too fast for their own good. They should fly apart. Therefore, something has to hold them together, and that's what dark matter is. And dark matter makes up, as we now know, about 95% of the mass of the universe. The universe is mainly dark.
+And everywhere we looked in the heavens with our instruments, we just picked up radiation from those hundred elements. But there was a problem, and the problem is that if you look at our Milky Way galaxy, it spins too fast for its own good. If you look at Newton's laws of motion and you have a spinning galaxy, it should fly apart. Now we've looked at hundreds of galaxies; they all spin too fast for their own good. They should fly apart. Therefore, something has to hold them together, and that's what dark matter is. And dark matter makes up, as we now know, about 95% of the mass of the universe. The universe is mainly dark.
 
 [01:41:04] Art Bell:  
 Okay, professor. Didn't people traditionally think that gravitational attraction kept things together?
 
 [01:41:12] Michio Kaku:  
-It does. So the gravitational attraction of dark matter surrounding the Milky Way galaxy is what keeps the Milky Way galaxy from flying apart, and that's why we still have this beautiful Milky Way galaxy at night. And we now realize there's something in addition to this invisible matter. This matter is invisible, but has weight. By the way, if you looked at it would be invisible in your hand. If you dropped it on your foot, you'd probably feel it and say, "Ouch."
+It does. So the gravitational attraction of dark matter surrounding the Milky Way galaxy is what keeps the Milky Way galaxy from flying apart, and that's why we still have this beautiful Milky Way galaxy at night. And we now realize there's something in addition to this invisible matter. This matter is invisible but has weight, by the way. If you looked at it, it would be invisible in your hand. If you dropped it on your foot, you'd probably feel it and say, "Ouch."
 
 [01:41:38] Art Bell:  
 Really?
 
 [01:41:39] Michio Kaku:  
-Yeah, it has weight. You drop it would be like an anvil hitting your foot, but it's invisible. You can't see it. It's invisible matter.
+Yeah, it has weight. You drop it, it would be like an anvil hitting your foot, but it's invisible. You can't see it. It's invisible matter.
 
 [01:41:48] Art Bell:  
 All right.
 
 [01:41:49] Michio Kaku:  
-And we now believe that 95% of the universe is dark. And just in the last year and a half, what's rocked the foundations of physics? Everyone's talking about this in physics circles, Is dark energy. Not only do we have dark matter, but we also have dark energy. Now, remember Nikola Tesla, the great genius who was the rival of Thomas Edison.
+And we now believe that 95% of the universe is dark. And just in the last year and a half, what's rocked the foundations of physics, everyone's talking about this in physics circles, is dark energy. Not only do we have dark matter, but we also have dark energy. Now, remember Nikola Tesla, the great genius who was the rival of Thomas Edison?
 
 [01:42:11] Art Bell:  
 Of course,
 
 [01:42:11] Michio Kaku:  
-Nikola Tesla not only gave us AC. Not only did he gave us most of the dynamics radio, but he also talked about energy from nothing.
+Nikola Tesla not only gave us AC, not only did he give us most of the dynamics of radio, but he also talked about energy from nothing.
 
 [01:42:22] Art Bell:  
 Yes.
