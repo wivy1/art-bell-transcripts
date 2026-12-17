@@ -1069,7 +1069,13 @@ No, yeah, that's what I'm running into in terms of that. I'm not so sure I want 
 Yep, I believe me, I understand. West of the Rockies, you're on the air with Major Ed Dames. Good morning.
 
 [02:19:09] Caller 5:  
-Good morning. Hi. Hi, I'm calling from KFAR, Fairbanks, Alaska.
+Good morning.
+
+[02:19:10] Art Bell:  
+Hi.
+
+[02:19:11] Caller 5:  
+Hi, I'm calling from KFAR, Fairbanks, Alaska.
 
 [02:19:15] Art Bell:  
 Far away, indeed.
