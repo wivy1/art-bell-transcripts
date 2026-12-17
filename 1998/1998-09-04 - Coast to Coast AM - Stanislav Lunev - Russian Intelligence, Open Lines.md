@@ -1763,7 +1763,13 @@ Thank you for this opportunity. First of all, I would like to ask American peopl
 All right, Stan. It has been a wonderful interview. Thank you for staying up so late. I know you're on the East Coast. It's almost five o'clock. So, my friend, thank you.
 
 [02:52:55] Stanislav Lunev:  
-Thank you very much. Good night. Good night, and looking forward to see you once more.
+Thank you very much, sir.
+
+[02:52:57] Art Bell:  
+Good night.
+
+[02:52:58] Stanislav Lunev:  
+Good night, and looking forward to see you once more.
 
 [02:53:01] Art Bell:  
 You bet. Okay, that's it. We're done for this week. Listen, all of you have a good holiday weekend, and don't forget Sunday. It's all about the Mayan calendar. For now, from the high desert, where it's kind of damp, night all.
