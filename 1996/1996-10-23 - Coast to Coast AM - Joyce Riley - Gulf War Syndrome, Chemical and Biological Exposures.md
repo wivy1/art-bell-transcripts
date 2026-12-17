@@ -616,13 +616,13 @@ Sheila.
 [01:02:23] Art Bell:  
 Sheila, you're and you're calling from Reno.
 
-[01:02:25] Joyce Riley:  
+[01:02:25] Caller 1 (Sheila):  
 Yes.
 
 [01:02:25] Art Bell:  
 All right.
 
-[01:02:28] Joyce Riley:  
+[01:02:28] Caller 1 (Sheila):  
 And I have had this longer than the Gulf War, and I have gone to the pet store and gotten tetracycline, and I've had all the symptoms, and something's got to be done.
 
 [01:02:40] Art Bell:  
