@@ -1337,6 +1337,7 @@ Doctor, thank you very much.
 Thank you and good night.
 
 [01:49:39] Art Bell:  
-I would say, one of the better evidences of creation that I have seen, are the two photographs taken courtesy of Hubble. Paid for Hubble all the way, as far as I'm concerned. We do have them available for download. It's free, absolutely free. Call our bulletin board service if you like it. Area code 702-727-1709. See what you say. See what you see is what I meant to say. It's kind of like a galaxy-wide from the high desert, ladies and gentlemen. Good night.
+I would say, one of the better evidences of creation that I have seen, are the two photographs taken courtesy of Hubble. Paid for Hubble all the way, as far as I'm concerned. We do have them available for download. It's free, absolutely free. Call our bulletin board service if you like it. Area code 702-727-1709. See what you say. See what you see is what I meant to say. It's kind of like a galaxy-wide Rorschach test. From the high desert, ladies and gentlemen. Good night.
 
+[01:50:20] Art Bell:  
 This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe but don't see. Please join us again next week at this time for Dreamland.
