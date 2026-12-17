@@ -292,7 +292,7 @@ Four.
 I don't know that for sure. I think four o'clock.
 
 [00:12:37] Caller 5:  
-Yeah, five hours. Hey, that's good. The beer baron did something good for once. We lost two really okay talk show hosts just because. Well, this is my own head. I don't believe in coincidence. We lost two really good talk show hosts supporting Linda Thompson and what she's doing. I would like to see everyone call into Thompson and tell her, " I stand behind you if you'll give up the gun part."
+Yeah, five hours. Hey, that's good. The beer baron did something good for once. We lost two really okay talk show hosts just because. Well, this is my own head. I don't believe in coincidence. We lost two really good talk show hosts supporting Linda Thompson and what she's doing. I would like to see everyone call into Thompson and tell her, "I stand behind you if you'll give up the gun part."
 
 [00:13:00] Art Bell:  
 What happened to these talk show hosts?
@@ -639,7 +639,7 @@ I think it's interesting. Art, have you noticed? It seems to be women that are m
 An interesting observation. Yes.
 
 [00:30:56] Caller 9 (Denise):  
-Yeah. Well, I have noticed that, and I don't know. I mean, the New World Order is in our front yard, and at what point do we say, " Okay, it's time to take up arms"?
+Yeah. Well, I have noticed that, and I don't know. I mean, the New World Order is in our front yard, and at what point do we say, "Okay, it's time to take up arms"?
 
 [00:31:08] Art Bell:  
 Well, I don't know, but I know this: if I were the president, or I were the FBI, or I was in control in any way in Washington, and I knew a bunch of people were coming with guns to begin hanging Congress people, I would stop them with force.
@@ -1402,7 +1402,7 @@ No, of course.
 So anyway, Clinton has got us in a jam. I think he hates to admit that he'd have to arm the people to get themselves out of their own jam.
 
 [01:04:00] Art Bell:  
-What do you think he will do? I think that is the best idea I heard. Somebody called the program the other morning and said, " Let us arm the Haitians," and I couldn't agree more. As an alternative to sending our own flesh and blood or whatever else we might try, let us arm the Haitians.
+What do you think he will do? I think that is the best idea I heard. Somebody called the program the other morning and said, "Let us arm the Haitians," and I couldn't agree more. As an alternative to sending our own flesh and blood or whatever else we might try, let us arm the Haitians.
 
 [01:04:18] Caller 19:  
 Well, that was me, and the only point I forgot to make in that call was that we've destroyed their economy, and now he's talking about doing the same to the Dominican Republic, which is fairly well stabilized.
@@ -1429,7 +1429,7 @@ Yeah, I think that's the best plan at this point. I don't know how else you can 
 Well, I haven't even heard the Clinton administration whisper about arming the Haitians. And again, I think they consider to be a bad precedent. They don't want to arm anybody.
 
 [01:04:57] Caller 19:  
-There's one third alternative which they may do. They may do a dog and pony show where they say, " Well, we've run them out of town. All the military leaders are leaving." When in fact, what you've done is you've bribed them to leave the country and given them some money under the table to go live someplace else. I've seen that happen.
+There's one third alternative which they may do. They may do a dog and pony show where they say, "Well, we've run them out of town. All the military leaders are leaving." When in fact, what you've done is you've bribed them to leave the country and given them some money under the table to go live someplace else. I've seen that happen.
 
 [01:05:15] Art Bell:  
 Well, then, just some more people would take over, and we'd have to bribe them. There'd be no end to it.
@@ -1461,7 +1461,7 @@ Yeah, Art. Earlier, the guy was reading the Declaration of Independence.
 Yes.
 
 [01:07:10] Caller 20:  
-About the absolute government, and you said, " What absolute government?"
+About the absolute government, and you said, "What absolute government?"
 
 [01:07:14] Art Bell:  
 No, I didn't say what absolute government. What did you say? I think he was reading some line that had to do with absolute tyranny or something.
@@ -3444,7 +3444,7 @@ Okay. What news do you run there in Missoula?
 I'm trying to think. I don't know what the network is. It's one of the network newses.
 
 [02:12:56] Art Bell:  
-News. Okay. Well, it is not a surprising story. Our own CDC has been telling us, " Look out, because things like this are a coming." Scary. It is scary. And if you saw The Stand, did you?
+News. Okay. Well, it is not a surprising story. Our own CDC has been telling us, "Look out, because things like this are a coming." Scary. It is scary. And if you saw The Stand, did you?
 
 [02:13:09] Caller 44:  
 No, I did not.
@@ -3495,7 +3495,7 @@ Good morning. This is Mike.
 Hi, Mike. You're going to have to speak up.
 
 [02:15:40] Caller 45 (Mike):  
-Okay. What I was calling about was to say that I think that when they do come to take the guns, people will turn them over. This country has basically been raised to respect law and order, and it's difficult to go against the government and it's difficult to go against the laws. What are people going to do? Fight police officers if they come to take the guns? I don't think many of them will. They're going to look at their kids and their job and their financial situation, and they're going to say, " Well, we've got no choice."
+Okay. What I was calling about was to say that I think that when they do come to take the guns, people will turn them over. This country has basically been raised to respect law and order, and it's difficult to go against the government and it's difficult to go against the laws. What are people going to do? Fight police officers if they come to take the guns? I don't think many of them will. They're going to look at their kids and their job and their financial situation, and they're going to say, "Well, we've got no choice."
 
 [02:16:08] Art Bell:  
 You are mostly correct, but if they ever actually get to confiscating the guns, there are enough people that will fight, so that I believe that it will not happen. I do not believe that will happen.

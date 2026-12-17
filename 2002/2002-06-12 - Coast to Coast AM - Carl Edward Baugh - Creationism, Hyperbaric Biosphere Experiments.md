@@ -476,7 +476,7 @@ Oh yes, yes, quite frequently. In fact, people listen to you in the mountains. I
 Yes.
 
 [00:48:23] Carl Edward Baugh:  
-And the data that I that my office sent to you is a bit old. It's now 11 different dinosaurs that my team has excavated, and I find people in remote areas, especially enjoying your program. It adds some variety to their life. And then in urban areas, I people often come up and say, " Have you been on the Art Bell Show?" Yes, but it's been a while, and they say, " Well, we listen regularly."
+And the data that I that my office sent to you is a bit old. It's now 11 different dinosaurs that my team has excavated, and I find people in remote areas, especially enjoying your program. It adds some variety to their life. And then in urban areas, I people often come up and say, "Have you been on the Art Bell Show?" Yes, but it's been a while, and they say, "Well, we listen regularly."
 
 [00:48:49] Art Bell:  
 Do you? Well, what I was really curious about: if you speak in front of groups, do you ever get people who listen to this program asking you about the possibility of alien intervention? I mean, it's obviously a question we deal with here from time to time, and I was just wondering if you ever get, you know, an Art Bell personality audience raising their hand. Isn't it possible, Doctor?
@@ -575,7 +575,7 @@ Small lungs. And in today's atmospheric context, they couldn't get enough oxygen
 Ah ha ha! So with the with the with double the density or or double the pressure, double the pressure, then then they could have smaller lungs and get enough oxygen. But in today, a dinosaur would get dizzy and fall over and die.
 
 [00:55:31] Carl Edward Baugh:  
-Oh, be very lethargic to say the least. So when we double the atmospheric pressure and slightly enrich the oxygen-only slightly-most people say, " Oh, well, it's double the atmospheric pressure." You can't do that because you build up oxygen toxicity, especially if you're simultaneously doubling the atmospheric pressure.
+Oh, be very lethargic to say the least. So when we double the atmospheric pressure and slightly enrich the oxygen-only slightly-most people say, "Oh, well, it's double the atmospheric pressure." You can't do that because you build up oxygen toxicity, especially if you're simultaneously doubling the atmospheric pressure.
 
 [00:55:53] Art Bell:  
 But in Jurassic Park, they were running fast.
@@ -668,10 +668,10 @@ I can just see you coming through customs trying to explain that one.
 Well, if you have the permit in advance, it shouldn't be a real problem. But a greater problem is dealing with the microbes in these ecological contexts. You know, we're dealing with a lot of bugs, and by bugs I mean microbes. Yes. That can be rather harmful and lethal. So we have to be very very careful. This project may never be realized, but at least it's underway.
 
 [01:01:27] Art Bell:  
-Again, you know, even with a permit these days, we live in pretty strange times. And if you talk about eggs of something prehistoric and little bugs and things that might be very dangerous for humans, you wouldn't want to say all that as you came through. You just want to hand them the permit and say, " Listen, try not to drop that egg, huh?"
+Again, you know, even with a permit these days, we live in pretty strange times. And if you talk about eggs of something prehistoric and little bugs and things that might be very dangerous for humans, you wouldn't want to say all that as you came through. You just want to hand them the permit and say, "Listen, try not to drop that egg, huh?"
 
 [01:01:49] Carl Edward Baugh:  
-You're right. When I was obtaining the permit through the U.S. Department of Agriculture, the supervisor said, " Well, these are not on the endangered species list," so I did acquire the permit. But whether or not it'll ever be realized is another question.
+You're right. When I was obtaining the permit through the U.S. Department of Agriculture, the supervisor said, "Well, these are not on the endangered species list," so I did acquire the permit. But whether or not it'll ever be realized is another question.
 
 [01:02:05] Art Bell:  
 At least you've got the permit. Hold on, Doctor. We're at the bottom of the hour. Doctor Carl Baugh is my guest. His website is `creationevidence.org`, and and we've got a link up on my website right now under program tonight's guest info. If you want to read more about all of this, I'm Art Bell, and you're listening to Coast to Coast AM.
@@ -794,7 +794,7 @@ Oh, yeah.
 I once had a caller who called the show said something I I'll never forget. He said, " I believe that the Creator, God, in effect, blew himself up, and that that created all that is, and that's sort of stuck with me, and I I don't know why.
 
 [01:12:09] Carl Edward Baugh:  
-Okay, let me give a variation of that. If he blew himself up, he would not be here, would not be currently existing to maintain the universe, and would not have been here to orchestrate the living systems which require an incredible futuristic knowledge of all the capacities and all the adaptable potential of the living systems. I think we can better state it like this: It was not a big bang; it was a big word. God said, " Let there be light." Astrophysicists now recognize.
+Okay, let me give a variation of that. If he blew himself up, he would not be here, would not be currently existing to maintain the universe, and would not have been here to orchestrate the living systems which require an incredible futuristic knowledge of all the capacities and all the adaptable potential of the living systems. I think we can better state it like this: It was not a big bang; it was a big word. God said, "Let there be light." Astrophysicists now recognize.
 
 [01:12:46] Art Bell:  
 It was actually a sentence.
@@ -1371,7 +1371,7 @@ An inference of planets, a slight wobble. Yep. And of course, we could discuss t
 Yes,
 
 [01:57:48] Carl Edward Baugh:  
-And I said, " Well, let's get down serious and consider this." And we're talking about an original context prior to the flood, which generated tremendous growth. For instance, in the today, the lycopod club moss gets only about sixteen to eighteen inches tall, but, Art, in the fossil record that very same plant got up to one hundred twenty feet in stature. So, I hold a patent on the world's first hyperbaric biosphere. After now, it's forty years of research. I need to update some of the data. It's not just thirty years; it's forty years of research, and this technology. holds tremendous potential in deep space exploration. So, I commend deep space exploration, but I think we should guard that exploration with truth, embracement, and data.
+And I said, "Well, let's get down serious and consider this." And we're talking about an original context prior to the flood, which generated tremendous growth. For instance, in the today, the lycopod club moss gets only about sixteen to eighteen inches tall, but, Art, in the fossil record that very same plant got up to one hundred twenty feet in stature. So, I hold a patent on the world's first hyperbaric biosphere. After now, it's forty years of research. I need to update some of the data. It's not just thirty years; it's forty years of research, and this technology. holds tremendous potential in deep space exploration. So, I commend deep space exploration, but I think we should guard that exploration with truth, embracement, and data.
 
 [01:58:46] Art Bell:  
 So then, from your point of view, then, Doctor, if there are reports of abductions and aliens and craft seen here on Earth, your explanation for them would have to be that they are they are probably demons of some sort.
@@ -1904,7 +1904,7 @@ Good morning.
 Where are you?
 
 [02:45:35] Caller 16:  
-I'm in Clear Lake, Florida. Okay. Dr. Baugh, good to meet you. You certainly have confused me and gave me an education. First of all, I think you just are addressing in a roundabout way, and I think that this is the problem with theology, physiology, mythology, science, and technology. We're all merging. People have got to sit down and just say, " Hey, you know what? Maybe we don't know because you know what? We could ask the question, ' What did God do before He did all this?' And we'd come up with a whole another set of answers." So I agree with what you're doing, but I think that your biosphere is hiding just behind circadian rhythms that explain why we are, who we are, what we do. The bees, the birds, the the golden rabbit and Goldilocks zone are all circadian rhythms. That's a bamboo type of a just why we are, what we are. Secondly, I would like to say, and I'm not disputing, I just don't have a lot of time. You talked about finding an object that had art on it and a vase and lace type of drawings on it on a on an object, correct?
+I'm in Clear Lake, Florida. Okay. Dr. Baugh, good to meet you. You certainly have confused me and gave me an education. First of all, I think you just are addressing in a roundabout way, and I think that this is the problem with theology, physiology, mythology, science, and technology. We're all merging. People have got to sit down and just say, "Hey, you know what? Maybe we don't know because you know what? We could ask the question, ' What did God do before He did all this?' And we'd come up with a whole another set of answers." So I agree with what you're doing, but I think that your biosphere is hiding just behind circadian rhythms that explain why we are, who we are, what we do. The bees, the birds, the the golden rabbit and Goldilocks zone are all circadian rhythms. That's a bamboo type of a just why we are, what we are. Secondly, I would like to say, and I'm not disputing, I just don't have a lot of time. You talked about finding an object that had art on it and a vase and lace type of drawings on it on a on an object, correct?
 
 [02:46:38] Carl Edward Baugh:  
 Yes, on a dinosaur. Yes, on a rock.

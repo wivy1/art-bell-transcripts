@@ -48,7 +48,7 @@ It's great. I've been asking for a day in court for at least 20 years, and now I
 Incredible, just incredible. I wonder, did you happen to catch the reaction of the other other side, or were they not physically there when the judge ruled that he wanted to hear the arguments?
 
 [00:04:38] Peter Gersten:  
-No, they submitted their request in written papers, stating as as the as the same U.S. attorney did in the Army lawsuit, which was dismissed summarily without argument. They said, " Listen, there's no basis for argument. The facts are clear on its face. Read the papers and dismiss it. Do not give them the opportunity to argue this in court."
+No, they submitted their request in written papers, stating as as the as the same U.S. attorney did in the Army lawsuit, which was dismissed summarily without argument. They said, "Listen, there's no basis for argument. The facts are clear on its face. Read the papers and dismiss it. Do not give them the opportunity to argue this in court."
 
 [00:04:57] Art Bell:  
 So they're going to have to have somebody to argue in court come Monday, aren't they?
@@ -312,7 +312,7 @@ Yeah,
 Sounds just like what I saw.
 
 [00:21:09] Peter Davenport:  
-Yeah, I've seen one too. I probably haven't ever mentioned that on this program, but August of '92, I was sitting on a deck up in Seattle, looking at a relatively clear sky with puffy clouds, and I said I was looking to the northeast. I saw an object coming through the clouds. I am an inveterate airplane watcher. I've been addicted to aviation since conception. I think with fighter pilots on one side of my family and airline executives on the other, I was condemned at conception. But this thing was coming at me. I said, " Oh, an aircraft coming out of the clouds." It wasn't an aircraft. Art, it was a triangle, and it had-I can't honestly say lights because they-I don't recall that they were lights. It was a daytime sighting in the early evening of August of '92.
+Yeah, I've seen one too. I probably haven't ever mentioned that on this program, but August of '92, I was sitting on a deck up in Seattle, looking at a relatively clear sky with puffy clouds, and I said I was looking to the northeast. I saw an object coming through the clouds. I am an inveterate airplane watcher. I've been addicted to aviation since conception. I think with fighter pilots on one side of my family and airline executives on the other, I was condemned at conception. But this thing was coming at me. I said, "Oh, an aircraft coming out of the clouds." It wasn't an aircraft. Art, it was a triangle, and it had-I can't honestly say lights because they-I don't recall that they were lights. It was a daytime sighting in the early evening of August of '92.
 
 [00:22:03] Art Bell:  
 Color?
@@ -591,7 +591,7 @@ So heavy. It's it's. He didn't like to alarm people, and some of that those thin
 I was I guess I can say this much. I was approached with some information that I took to Father Martin,
 
 [00:42:49] Art Bell:  
-And his answer to me was, " You fool that art, and you're going to get killed, and you're going to get me killed too."
+And his answer to me was, "You fool that art, and you're going to get killed, and you're going to get me killed too."
 
 [00:42:57] Kathleen A. Keating:  
 Right.
@@ -982,7 +982,7 @@ And I stepped back behind the inside door because I was embarrassed to be in my 
 Right.
 
 [01:02:52] Kathleen A. Keating:  
-And the guy said, " Hi," you know, and he kept walking back and forth with his hands behind his back.
+And the guy said, "Hi," you know, and he kept walking back and forth with his hands behind his back.
 
 [01:03:00] Art Bell:  
 Yes.
@@ -1105,7 +1105,7 @@ Well, he he he didn't disagree.
 Nothing more than a high.
 
 [01:05:52] Kathleen A. Keating:  
-No. And the reason that he didn't say anything else, I found out later from this woman who was referring to a writer in England who was writing on the same serious subject matter as I was, and at this particular venture, the man knocked on her door, and he was accompanied by a guy dressed in army fatigues. They both gotten out of a beamer that was parked at her curb. I think she was in London, and she opened the door, and she was startled by the guy. And the army, the guy dressed in the fatigues, turned to this man who was dressed again in in terrific clothing. Go ahead, the door is open, and the suave gentleman looked at the army guy and said, " I can't get in," and the guy said. course you can get in. The door is open. He said, No, I can't. And and then he turned to the woman and said, How would you like a better life? I would like to give you a much better life than you're used to.
+No. And the reason that he didn't say anything else, I found out later from this woman who was referring to a writer in England who was writing on the same serious subject matter as I was, and at this particular venture, the man knocked on her door, and he was accompanied by a guy dressed in army fatigues. They both gotten out of a beamer that was parked at her curb. I think she was in London, and she opened the door, and she was startled by the guy. And the army, the guy dressed in the fatigues, turned to this man who was dressed again in in terrific clothing. Go ahead, the door is open, and the suave gentleman looked at the army guy and said, "I can't get in," and the guy said. course you can get in. The door is open. He said, No, I can't. And and then he turned to the woman and said, How would you like a better life? I would like to give you a much better life than you're used to.
 
 [01:07:01] Art Bell:  
 Yes.
@@ -1885,7 +1885,7 @@ Well, here's somebody who says, " Art, maybe it'd be a good idea to have Kathlee
 Well, that's a really good question. The the Antichrist is can be a group of people. We're talking about one specific person though, who denies the deity of Jesus. He is therefore an Antichrist. He puts himself above Jesus. The number six six six was taken by Lucifer because God's number is three three three for the Blessed Trinity. He puts himself above God, so he doubles it, six six six.
 
 [01:55:29] Art Bell:  
-Here's another one that says, " Art, it is not that God is vengeful; it is that He is the face of truth, and we are confronted with that truth." Does that sound right?
+Here's another one that says, "Art, it is not that God is vengeful; it is that He is the face of truth, and we are confronted with that truth." Does that sound right?
 
 [01:55:40] Kathleen A. Keating:  
 It does. I don't think I think you know. People say that God sends people to hell. He doesn't. We send ourselves at that realization of that perfect being, that that the truth and the light. It's all right there. His life is there for us to see, and we are exposed, and we we become so ashamed at our lies and whatever we do on Earth that we run towards hell because we've just messed up with God. We can't stand it. Our souls flee to hell.
@@ -2505,7 +2505,7 @@ Right.
 And I totally respect him. I think there are people around him that are absolutely evil, and those are the people that are going to take over, and I think that's that's going to be a terrible thing because most Catholics are going to be just.
 
 [02:28:36] Art Bell:  
-And those are the people that Father Malachi Martin worried were going to kill him. No, no, those may be the people that Father Malachi Martin was talking about if he really said, " I was pushed."
+And those are the people that Father Malachi Martin worried were going to kill him. No, no, those may be the people that Father Malachi Martin was talking about if he really said, "I was pushed."
 
 [02:28:50] Kathleen A. Keating:  
 That could be. That could be. I don't know. Again, I don't know if that's true, but it certainly makes sense because it wasn't the first time. But those people are very, very strong. Their their group is is so entrenched that they've got a lot of connections and a lot of things they can do to people.
@@ -3363,7 +3363,7 @@ I got a question for you, Miss Keating. That every time I ask somebody of any re
 Okay, I can't see you, so maybe you can win on this one.
 
 [03:05:10] Caller 19:  
-I'm hoping I can. Okay. I'm sure you've heard the phrase " History is written by the victors." how do we know God was the good guy in the war between Lucifer and God? All we have is his side of the story.
+I'm hoping I can. Okay. I'm sure you've heard the phrase "History is written by the victors." how do we know God was the good guy in the war between Lucifer and God? All we have is his side of the story.
 
 [03:05:21] Kathleen A. Keating:  
 You have Lucifer's side of the story. You've got you've got Lucifer's side here on Earth. You can see the way it's going.

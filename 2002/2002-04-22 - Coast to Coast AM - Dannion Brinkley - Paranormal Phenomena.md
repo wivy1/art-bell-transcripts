@@ -420,7 +420,7 @@ Yes, that's correct. We trace our lineage back to Eve. We believe that Eve was t
 Yeah.
 
 [00:25:20] Caller 2 (Deborah) (recording):  
-Along comes the friendly garden snake who enlightens her. And when the omnipotent God of Adam asked, " Who gave him the fruit of the tree of knowledge?" Adam did not hesitate to rat Eve out. Well, it was obvious that it was her. He could have said that the snake gave him the fruit of the tree of knowledge. He didn't have to immediately rat Eve out.
+Along comes the friendly garden snake who enlightens her. And when the omnipotent God of Adam asked, "Who gave him the fruit of the tree of knowledge?" Adam did not hesitate to rat Eve out. Well, it was obvious that it was her. He could have said that the snake gave him the fruit of the tree of knowledge. He didn't have to immediately rat Eve out.
 
 [00:25:41] Art Bell (recording):  
 You're saying this for real, huh?
@@ -435,7 +435,7 @@ Because you're satanic.
 That's right.
 
 [00:25:48] Art Bell (recording):  
-Hello. The satanic feminist. You know, there's a lot of people say, " Well, they're all satanic."
+Hello. The satanic feminist. You know, there's a lot of people say, "Well, they're all satanic."
 
 [00:26:00] Unknown Speaker 2 (recording):  
 Coast to coast AM with Art Bell. Anyone
@@ -662,7 +662,7 @@ Yeah,
 Driving. So you you stayed with your body.
 
 [00:47:32] Dannion Brinkley:  
-Yeah, I stayed with my body all the way till it had to be. I don't know how long, but I can remember him saying, " He's gone. He's gone." And you know, I it caught my mind. It made me stop because you know, from the place I look at it now, the stiff was there, the guy that was working on me was there, and I was there, and I couldn't figure out who had gone where. The three of us were still here.
+Yeah, I stayed with my body all the way till it had to be. I don't know how long, but I can remember him saying, "He's gone. He's gone." And you know, I it caught my mind. It made me stop because you know, from the place I look at it now, the stiff was there, the guy that was working on me was there, and I was there, and I couldn't figure out who had gone where. The three of us were still here.
 
 [00:47:58] Art Bell:  
 Yeah.
@@ -1426,7 +1426,7 @@ But it you were shown the future, weren't you? Absolutely.
 And
 
 [01:39:47] Art Bell:  
-This is important because he, Dannion, chronicled all this. You see, in his book, " Saved Saved by the Light," right?
+This is important because he, Dannion, chronicled all this. You see, in his book, "Saved Saved by the Light," right?
 
 [01:39:57] Dannion Brinkley:  
 Yeah, I've been talking about it for twenty-five years.
@@ -1474,7 +1474,7 @@ Right.
 So, if I had made it up in 1992, it would still be the most wondrous stuff in the world about the peace accords, the Oslo peace accord, and then the Wye River peace accord. I talk about two peace accords that would be signed. What would be happening in Israel right now? The Palestinian issue. That now they will come and there'll be a after this big deal over Jerusalem that there would be a place where it would come that that as this Jerusalem issue is to be settled, what will happen? And it's about a police force that'll come and see what people can look at right now. Is buy that book and look at page, look at box four and five. And remember, I've been saying this for 25 years, and I say the time frames and the places when it'll be. And the accuracy of it is is that they know where we are over there. After twelve of these boxes and watching them, it's. I've always thought, to me personally, Art, it was me being trapped. I predicted Chernobyl. I predicted. Yeah, all of those
 
 [01:42:14] Art Bell:  
-For all of those that are out there saying, " Oh, come on, it's in the book." Sorry, go ahead, Dan.
+For all of those that are out there saying, "Oh, come on, it's in the book." Sorry, go ahead, Dan.
 
 [01:42:19] Dannion Brinkley:  
 Next twenty-five years.
@@ -1714,7 +1714,7 @@ Starry
 Eight eight two five five. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wild card line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:01:49] Art Bell:  
-Dannion Brinkley has had three, either death or near death experiences. I was with him for the third. I got a call from Georgia and we'll tell you all about it. They said that Dannion's dying and was going to die. Doctor said he was going to die. Dannion himself talked to me and said, " Well, I guess you better come see me because I think this is it." And I did. I went to went to see him, South Carolina, and that's a whole story into itself, which we won't tell in detail. But believe it, I saw it, and I've seen a lot more. I know about Dannion Brinkley. Dannion
+Dannion Brinkley has had three, either death or near death experiences. I was with him for the third. I got a call from Georgia and we'll tell you all about it. They said that Dannion's dying and was going to die. Doctor said he was going to die. Dannion himself talked to me and said, "Well, I guess you better come see me because I think this is it." And I did. I went to went to see him, South Carolina, and that's a whole story into itself, which we won't tell in detail. But believe it, I saw it, and I've seen a lot more. I know about Dannion Brinkley. Dannion
 
 [02:05:08] Art Bell:  
 Tell you a couple things I know about Dannion Brinkley. All right. In the years that I've known Dan, and that's quite a few now, all he's been doing is hospice work. In other words, Dan has been spending all his time with people who are dying. That's what he's done ever since I've known him. Now, I guess there may have been an interim period. I don't know. We'll find out in a minute. But that's that's what he's done. He spent all his time with the dying. He goes to veterans who are dying. He goes to people who are dying from all walks of life, particularly veterans. But that's what he's done with all of his time. He's ignored a lot of worldly things, like the IRS. Right, Dan.
@@ -1846,7 +1846,7 @@ Are you done? done? Have you finished the book? Let me tell you something really
 Yes.
 
 [02:14:28] Dannion Brinkley:  
-And I made him really mad because I was yelling or something, and he said, " I know what we're going to put on your tombstone. Here lies Dannion Brinkley. Finally, finally."
+And I made him really mad because I was yelling or something, and he said, "I know what we're going to put on your tombstone. Here lies Dannion Brinkley. Finally, finally."
 
 [02:14:42] Art Bell:  
 You know that's not all that bad, actually.
@@ -3202,7 +3202,7 @@ East Germany to talk to the other side. Is this true?
 Oh, absolutely. No question.
 
 [03:40:44] Caller 24 (Dave):  
-Okay, and if and what would what would stop? What would really stop people from enjoying this corporeal existence that we have here and not just saying, " Whoops, well it looks like it's better over there and I'm having a bad day. Let's go."
+Okay, and if and what would what would stop? What would really stop people from enjoying this corporeal existence that we have here and not just saying, "Whoops, well it looks like it's better over there and I'm having a bad day. Let's go."
 
 [03:40:57] Art Bell:  
 Yeah.

@@ -408,7 +408,7 @@ Well, illegal immigration, it does hurt the country.
 Yes,
 
 [00:34:43] Caller 4:  
-But that is not a reason to start risking the rights of Americans. As Abraham Lincoln said, " Those who trade rights for security, neither ask nor deserve either of them."
+But that is not a reason to start risking the rights of Americans. As Abraham Lincoln said, "Those who trade rights for security, neither ask nor deserve either of them."
 
 [00:35:01] Art Bell:  
 Right, exactly right. All right, sir. Well, I take your comment and I thank you. And it is yet another comment dimension to the card business. I don't know. There's a lot of ills that would be controllable with such a card. A lot of crime would be eliminated. A lot of welfare cheating would be eliminated. A lot of cheating the government period would be eliminated. Illegal immigration could be taken care of. At least we'd have the right to ask who's an American citizen and who is not. But there would be a trade-off, wouldn't there? There might be more comfort. There might be more security for the average citizen, even economic security. I mean, you look at California, and they're spending about $3 billion a year on illegal immigrants. That amounts to about a tenth of the total state budget. They're going broke. They are going broke. They cannot continue to do it. So something's got to be done. Here is a proposal to do it. What do you think about it? So far, kind of a mixed reaction. On the toll-free line, you're on the air. Good morning.
@@ -718,7 +718,7 @@ The card.
 Yeah. I don't know if it's specifically necessary to have a card now. I mean, like here in Kansas, they're issuing license drivers' licenses that have your social security number on them.
 
 [00:55:39] Art Bell:  
-Well, here it's even a little stranger than that. Everybody objected to social security numbers being on driver's licenses in Nevada. So you know what they did? They came up with this formula, and they said, " All right, here's your new number. It is not your social security number, but there is a mathematical formula, a little addition and subtraction you can do, and when you do it, you get the person's social security number."
+Well, here it's even a little stranger than that. Everybody objected to social security numbers being on driver's licenses in Nevada. So you know what they did? They came up with this formula, and they said, "All right, here's your new number. It is not your social security number, but there is a mathematical formula, a little addition and subtraction you can do, and when you do it, you get the person's social security number."
 
 [00:56:07] Caller 8:  
 So either way, you get the number.
@@ -796,7 +796,7 @@ Right. $160 worth of food stamps for $25.
 I see.
 
 [00:59:03] Caller 9:  
-I said I don't do that. That's illegal, and for all I know, it's a federal offense. But and then she says, " Well, I got some stuff I want to sell, some movies." Okay, so I said, " Fine, I'll buy you movies." I got to go. okay? So I said, you know, put them. In other words, to make a long story short, she ripped me off, okay? Now I found out that she's the one for sure with proof that she ripped me off.
+I said I don't do that. That's illegal, and for all I know, it's a federal offense. But and then she says, "Well, I got some stuff I want to sell, some movies." Okay, so I said, "Fine, I'll buy you movies." I got to go. okay? So I said, you know, put them. In other words, to make a long story short, she ripped me off, okay? Now I found out that she's the one for sure with proof that she ripped me off.
 
 [00:59:26] Art Bell:  
 Well, let me let me say this to you: Why would you buy anything from anybody who had first?
@@ -1568,7 +1568,7 @@ Well, why is it not reasonable? In other words, if your son, your thirteen-year-
 Well, because you know, why why should it make a difference if it's a child or an adult? They'd still seem to me need to get a go to the judge and get a search warrant. Because you know, I believe the law is that if if your phone with a weapon or something like that, they can only do a reasonable search of the general area that you're in. They want to go to your house, they need to get a search warrant. So why should we deviate from that?
 
 [01:42:19] Art Bell:  
-Well, not if you allow them in. In other words, it seems reasonable to me. The police would go to the home and say, " Look, right, you know, your son had a gun. Is would you mind if we search?" And I suppose.
+Well, not if you allow them in. In other words, it seems reasonable to me. The police would go to the home and say, "Look, right, you know, your son had a gun. Is would you mind if we search?" And I suppose.
 
 [01:42:30] Caller 20 (Craig):  
 Well, in that yes, in that case, I can see that is reasonable. But
@@ -1595,7 +1595,7 @@ Well, yes, yes.
 And I said clearly on the air last hour, some of you would not have heard it, that to me that would have been way over the line, way over the line. But this is not.
 
 [01:43:17] Caller 20 (Craig):  
-Well, I agree. You know, that when I first heard the the second follow up fact, I said, " Wow, that sounds reasonable." Now, as I think to myself,
+Well, I agree. You know, that when I first heard the the second follow up fact, I said, "Wow, that sounds reasonable." Now, as I think to myself,
 
 [01:43:26] Art Bell:  
 Right, sir, I've got to go. We're out of time. We'll be back.
@@ -2192,7 +2192,7 @@ I called up and I said, Larry, I don't know whether you're aware of it, but ther
 Yes.
 
 [02:06:52] Caller 26:  
-And then along about that time, Art Bell mentions, " But you understand that if Mister Nichols appears on my program, I'm going to ask him the hard questions."
+And then along about that time, Art Bell mentions, "But you understand that if Mister Nichols appears on my program, I'm going to ask him the hard questions."
 
 [02:07:03] Art Bell:  
 Yes.
