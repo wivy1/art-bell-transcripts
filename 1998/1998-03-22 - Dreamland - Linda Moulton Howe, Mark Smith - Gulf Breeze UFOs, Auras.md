@@ -4,7 +4,7 @@
 **Guests:** Linda Moulton Howe, Mark Smith  
 **Topics:** Gulf Breeze UFOs, Auras  
 
-[00:00:24] Art Bell:  
+[00:00:24] Art Bell (recording):  
 Welcome to Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe but don't see. This is Dreamland.
 
 [00:00:45] Art Bell:  
@@ -1174,5 +1174,5 @@ My pleasure, Art.
 [01:57:44] Art Bell:  
 Take care, my friend. All right, that's it, folks. For Dreamland, I'm sorry there's not more time. Obviously, we could have developed this and just kept going for hour upon hour. So I promise you, we will have Mark Smith back. In the meantime, it has always, as always, has been a pleasure. We'll be here Monday night, Tuesday morning with Coast to Coast AM. I'm Art Bell. Till next we meet. Let us now return your radio to the mundane. Good night.
 
-[01:58:14] Art Bell:  
+[01:58:14] Art Bell (recording):  
 This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe, but don't see. Please join us again next week at this time for Dreamland.
