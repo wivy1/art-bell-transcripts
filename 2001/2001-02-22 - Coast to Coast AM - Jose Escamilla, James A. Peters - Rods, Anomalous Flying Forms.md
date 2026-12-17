@@ -1796,7 +1796,7 @@ There's a lot of luck involved. There really is. Now that's one reason why this 
 There's rods.
 
 [01:59:01] James A. Peters:  
-Yeah, that's one reason. It's not the cave. Obviously, is a very unique and special environment, and we're really curious about what it is specifically that might be so attractive.
+Yeah, that's one reason. It's not... the cave obviously is a very unique and special environment, and we're really curious about what it is specifically that might be so attractive to them.
 
 [01:59:10] Art Bell:  
 Was going to be my next question. Any thoughts on what it might be that attracts them particularly to a cave environment?
@@ -2060,7 +2060,7 @@ Which one should I be going to?
 That's the one that's the extreme closeup, that the cave jumper is jumping straight down. He's out of focus.
 
 [02:17:28] Art Bell:  
-Is that closeup image of cave rod?
+Is that close-up image of cave rod?
 
 [02:17:31] Jose Escamilla:  
 Yeah, it's the closeup. Yeah.
@@ -2201,7 +2201,7 @@ Hey, that's as good a shot as any. Yeah.
 Well, there's been a lot of people, like I said, that have described rod-like phenomena, okay, and attributed spiritual qualities to it. Now, you know, it would just be supposition to say were they seeing real rods. What we're talking about when we mention rods-a physical creature of some kind-and attributing it to being something special, miraculous, or supernatural because they're so unique and hard to see. But when Sir Arthur Conan Doyle, I know that on the website `roswellrods.com`, he's got a story that's attributed being fiction, but he describes these serpents in the air. And when you read his account of what this is supposedly what a pilot was observing while he was flying in the atmosphere, it is so good, it is so close to being a description of what a rod looks like. You have to wonder how much of that was his imagination and how much it might have been personal experience.
 
 [02:24:35] Art Bell:  
-Well, here's one for you, guys. Most things in our environment, living things, have a reason for being in our environment. They're part of a chain somewhere. Part of the ecosystem, yeah. Yeah, they're part of the ecosystem, part of the food chain, whatever. Any idea where rods would might fit in there?
+Well, here's one for you, guys. Most things in our environment, living things, have a reason for being in our environment. They're part of a chain somewhere. Part of the ecosystem, yeah. Yeah, they're part of the ecosystem, part of the food chain, whatever. Any idea where rods would... might fit in there?
 
 [02:24:56] James A. Peters:  
 With me right now, maybe going back to the cave for one thing is that there's what is their food? You know, things need certain things to survive. They need food, they need shelter, they need sex. You know, are there three main big things?
@@ -2276,7 +2276,7 @@ Have we ever seen a baby rod?
 Well, they come in various sizes, so maybe we have. You know, there's a lot of things out there that when they're born, whether they hatch or given birth, they're just miniature copies of the adult. So when we see small rods, and we may very well be looking at baby rods.
 
 [02:26:19] Art Bell:  
-Do you ever see what appear to be baby rods flying in formation with, dare I say it, adult rods? Yeah, is like some kind of parenting going on or something.
+Do you ever see what appear to be baby rods flying in formation with, dare I say it, adult rods? Yeah, is there, like, some kind of parenting going on or something?
 
 [02:26:31] James A. Peters:  
 Yeah, I haven't seen that I can think of off the top of my head. We have seen rods of similar size interacting with each other. I heard Jose mention earlier, like watching dolphins playfully swim, you know, and interacting with each other.
@@ -2405,10 +2405,10 @@ You're talking about a kid in a candy store.
 Yeah. What's at the top of your list?
 
 [02:35:51] James A. Peters:  
-The very first thing on my list, and I think Jose would agree with me on this is a motion analysis camera, a camera that's capable of filming at very high frame rates and very high resolution at the same time, and also be able to do it more than you know eight seconds at a time or something like that. We've found a couple of cameras would fit the bill and would have to be portable and something we can use in the field. We know they're out there, but we're talking about 50 grand and up.
+The very first thing on my list, and I think Jose would agree with me on this is a motion analysis camera, a camera that's capable of filming at very high frame rates and very high resolution at the same time, and also be able to do it more than you know eight seconds at a time or something like that. We've found a couple of cameras would fit the bill and would have to be portable and something we can use in the field. We know they're out there, but we're talking about 50 grand and up just to show up.
 
 [02:36:22] Jose Escamilla:  
-And I'm just to show up. I'm already off of the visual stuff. I'm ready to go catch one. I know at this cave, if we had the right traps and the right system, we could definitely catch a rod.
+And I'm... I'm already off of the visual stuff. I'm ready to go catch one. I know at this cave, if we had the right traps and the right system, we could definitely catch a rod.
 
 [02:36:33] Art Bell:  
 How would you endeavor to catch a rod? I know you talked about a couple being slow enough.
