@@ -313,7 +313,7 @@ Anyway, so yes, you and Whit are onto something. Not only is the global warming 
 [00:20:20] Art Bell:  
 All right, hold it right there, Richard. We're at the bottom of the hour. So the angular momentum of something sort of almost unseen out there is doing all of this, and it's getting warmer everywhere, from the high desert, I'm Art Bell.
 
-[00:22:14] Ross Mitchell:  
+[00:22:14] Ross Mitchell (recording):  
 Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [00:22:49] Art Bell:  
@@ -685,7 +685,7 @@ Good night.
 [00:41:59] Art Bell:  
 All right. Coming up in a moment. Somebody that I've wanted to interview. I've really wanted this interview my entire career. Father Malachi Martin said that the Amityville house from The Amityville Horror was one of the most haunted places in America. He said that on my program. In a moment, we're going to talk to the man who suffered through all of this with his family, George Lutz. From the high desert, this is Coast to Coast AM. I'm Art Bell.
 
-[00:44:05] Ross Mitchell:  
+[00:44:05] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:44:39] Art Bell:  
@@ -1258,7 +1258,7 @@ Okay, and tell Lee I'm on and listening.
 [01:24:19] Art Bell:  
 All right, Mary. Mary Pascarella, George Lutz is my guest. She walks time. That was some stroll she took in that house. I'm Art Bell.
 
-[01:26:03] Ross Mitchell:  
+[01:26:03] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:26:35] Art Bell:  
@@ -1606,7 +1606,7 @@ You get five questions; they have to be yes or no, and that you know you get one
 [01:44:58] Art Bell:  
 Well, George, you know people who are lying usually don't agree to a polygraph. That's for damn sure. George, hold on, we're at the bottom of the hour. George Lutz, who with his family lived the Amityville Horror, is my guest, and tonight you're hearing the real story of what happened in that home. From the high desert, I'm Art Bell.
 
-[01:46:56] Ross Mitchell:  
+[01:46:56] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the Wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:47:29] Art Bell:  
@@ -1894,7 +1894,7 @@ Yes, he did.
 [02:06:41] Art Bell:  
 Hold on, George. George Lutz is my guest. He, along with his family, lived the Amityville horror. Tonight you're hearing what really went on in that house. From the high desert, I'm Art-
 
-[02:07:29] Ross Mitchell:  
+[02:07:29] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:08:34] Art Bell:  
@@ -2128,7 +2128,7 @@ Well, my attitude about it has always been one that not necessarily everyone und
 [02:26:33] Art Bell:  
 No, there's always those, George. I've had them all the time I've been doing this program. Stay right where you are. We'll be right back. When we get back, we'll try and pick up a few questions from all of you out there. You've got the numbers. We're here.
 
-[02:28:55] Ross Mitchell:  
+[02:28:55] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:29:31] Art Bell:  
