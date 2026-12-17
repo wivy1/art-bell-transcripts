@@ -73,13 +73,13 @@ Oh, I said that's right. I went really good after we talked last. I believe it w
 Well, sir, and look your book, *The Art of Talk*, still available?
 
 [00:15:03] Art Bell:  
-The Art of Talk is now almost impossible to get. The hardcore, the hard, hardcore, hard- Well, yeah, it was hardcore, and hardcover version of that is really a collectible now.
+The Art of Talk is now almost impossible to get. The hardcore, the hard, hardcore, hard - well, yeah, it was hardcore, and a hardcover version of that is really a collectible now.
 
 [00:15:18] Caller 1 (Stephen):  
-Well, last time I've seen it available was at your buddy C. C. Crane.
+Well, the last time I've seen it available was at your buddy at C. Crane.
 
 [00:15:24] Art Bell:  
-It actually was pretty hardcore in a way. I really-I guess I told everything about myself in that thing.
+It actually was pretty hardcore in a way. I really - I guess I told everything about myself in that thing.
 
 [00:15:32] Caller 1 (Stephen):  
 I would really like to get a couple of copies to give away as gifts.
@@ -190,7 +190,7 @@ Well, that would be appreciated. At least somebody could honor me for something 
 Oh well, all right, sir. You send me that email, and good luck with your computer. I mean, yeah. Think about it. Bad enough if you're in the path of an airport and you have a dream that your house you know smashed by an airplane, but then your wife has the same very same dream. If you're not packing, then baby you're not listening. From the high desert in the middle of the night under a full moon, a very full moon. This is Coast to Coast, and don't forget top of the hour comes Dr. Roger Leir on the night of breaking news about Brazil ending all of the secrecy. That's it, baby. They're done.
 
 [00:20:43] Ross Mitchell:  
-To talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033, from west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:21:24] Art Bell:  
 That kind of music’ll get your blood moving. Good morning, everybody. If your blood isn't moving, just go out and look at the night sky. That's one big full moon. It's just about guaranteed entertainment. We'll get right back here. I wonder if any of you saw the Google map, the satellite map of Magnolia Park, Florida. It showed what looked like a mothership hovering above 39th Street in the town. I mean, it was quite remarkable, and it went around the internet. I know some of you have seen it. Nobody in that area reported anything, but the experts say it could have been perhaps no higher than 20,000 feet, and this thing was gigantic, absolutely gigantic. So, was there something really there? Was there something that the camera saw and the people didn't, or what? Whatever it was, it certainly was weird. West of the Rockies, you're on the air. Hello.
@@ -223,7 +223,7 @@ All right.
 Thank you.
 
 [00:23:14] Art Bell:  
-All right, for me it worked very well. I suppose everybody's body is different. Of course, that's something you've got to get a, you know, got to go to a doctor and he's got to approve it for you. But it did help my back. A lot of people have asked me about that, and that's a member of the COX-2 inhibitor group. And there's some controversy about it right now. But I'll tell you without giving them a free ad. I guess it is in a way. What's not controversial is that it works. First time caller line, you're on the air. Hi.
+All right, for me it worked very well. I suppose everybody's body is different. Of course, that's something you've got to get a, you know, got to go to a doctor and he's got to approve it for you. But it did help my back. A lot of people have asked me about that, and that's a member of the COX-2 inhibitor group. And there's some controversy about it right now. But I'll tell you without giving them a free ad. I guess it is in a way. What's not controversial is that it works. First-time caller line, you're on the air. Hi.
 
 [00:23:44] Caller 4:  
 Hi, Art.
@@ -322,7 +322,7 @@ This is Bill. I'm in Sacramento, California, listening to you on XM.
 Yes, sir.
 
 [00:26:55] Caller 5 (Bill):  
-Well, you I know you're a busy man, but Thursday's show with George was a pretty interesting one. He had an inventor on the first for the first thirty minutes or whatever it was.
+Well, you - I know you're a busy man, but Thursday's show with George was a pretty interesting one. He had an inventor on the first - for the first 30 minutes or whatever it was.
 
 [00:27:06] Art Bell:  
 And what had he invented?
@@ -361,7 +361,7 @@ All by themselves, they've got photographs of the rock trail. I mean, it's not l
 Yeah, and it's very strange. I mean, I've heard people say things like it could be a magnetic field, but I don't even really know what that means, to be honest with you. Or how to find out what why this happens because it's happened. I've done this twice before. Once as a teenager when I was living in Kansas, and then I had forgotten about it until a few weeks ago when I did this out here where I live in San Bernardino as well. And so it's just a very strange phenomenon to me.
 
 [00:30:23] Art Bell:  
-Well, I've often wondered why somebody doesn't go camp out, you know, putting a video camera right on the rocks in Death Valley as an example, and catching them moving. They move in the middle of the night, and the next morning there's this big trail there. Well, let's catch one of these babies rolling along. First time caller line, you're on the air.
+Well, I've often wondered why somebody doesn't go camp out, you know, putting a video camera right on the rocks in Death Valley as an example, and catching them moving. They move in the middle of the night, and the next morning there's this big trail there. Well, let's catch one of these babies rolling along. First-time caller line, you're on the air.
 
 [00:30:44] Caller 7 (Bill):  
 Oh, hi. This is Bill. I'm calling from the Imperial Valley, not too far from you.
@@ -394,10 +394,10 @@ Yeah. Well, well, don't get me wrong. I mean, I grew up on the other side of the
 I can hear you crunching across the desert.
 
 [00:32:11] Caller 7 (Bill):  
-Yeah. Well, the moon's out. It's beautiful here. You know.
+Yeah. Well, the moon's out. It's beautiful here. You know, it's quiet.
 
 [00:32:15] Art Bell:  
-It's just a you know the pin drop thing. I mean I can hear the little things crunching under your feet as you walk.
+It's just a, you know, the pin-drop thing. I mean, I can hear the little things crunching under your feet as you walk.
 
 [00:32:21] Caller 7 (Bill):  
 Yeah, isn't that nice? I'm from New England originally. I'm on an old ranch out here, and there's no phone lines or anything, so I have to use the cell phone.
@@ -505,7 +505,7 @@ Yes, of course.
 And I was just wondering, did they ever get a statement from her? Official statement that she actually saw the belly of this?
 
 [00:37:34] Art Bell:  
-Oh, sir, they took official statements from all kinds of people in Phoenix. It's not like a, and it wasn't just Phoenix either. People keep calling Phoenix Lights. Actually, they traversed quite a bit of territory, and there were good zillions of witnesses.
+Oh, sir, they took official statements from all kinds of people in Phoenix. It's not like a, and it wasn't just Phoenix either. People keep calling Phoenix Lights. Actually, they traversed quite a bit of territory, and there were gazillions of witnesses.
 
 [00:37:49] Caller 9 (Jerry):  
 I certainly remember the interview, but she said it was two or three, maybe three football fields wide. Is that a correct statement?
@@ -523,7 +523,7 @@ Well, not exactly. We're going to talk about what has happened in Brazil, and th
 Well, I'm looking forward to the show, sir.
 
 [00:38:21] Art Bell:  
-All right, take care, and you know it's worthwhile because an awful lot has happened in South America, and the South Americans are not nearly so quiescent on the subject of UFOs as are we. First time caller line, you're on the air.
+All right, take care, and you know it's worthwhile because an awful lot has happened in South America, and the South Americans are not nearly so quiescent on the subject of UFOs as are we. First-time caller line, you're on the air.
 
 [00:38:38] Caller 10 (Melvin):  
 Ah-
@@ -610,7 +610,7 @@ I know, but-
 You've got to demonstrate kilowatts and kilowatts of power. However, I must say, even listen to me, even a small amount of demonstrably, essentially free power, is a qualifying demonstration. So, as usual, I will say to you what I say to everybody else who makes a claim like you do: show me the toy. Show me the small anything that's using, producing more power than it's using. Forget absolute free energy, forget that. I'll take a device that simply has more output than input and keeps on trucking. Anybody? Remember a toy, it would be all right.
 
 [00:42:34] Ross Mitchell:  
-Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:43:15] Art Bell:  
 When I think of UFOs in Brazil, I automatically think of Dr. Roger Leir. Matter of fact, he just finished a book called UFO Crash in Brazil, and so obvious. And we've been told a lot here. So obviously, I think of Dr. Leir when the subject of Brazil comes up, and like the biggest news you could imagine breaking over the UFO community this night, we've got a story entitled "Major UFO Breakthrough in Brazil." That's it. The Brazilians are going to open their UFO files to the world, and that's a pretty big story. I mean, imagine if it were the U.S. opening our files to the world, but Brazil, nevertheless, where there's been a hell of a lot of UFO activity, is just going to throw its files open. They have chosen people in ufology in Brazil to make these documents available to, and these people have been allowed into some of the most secret government installations in Brazil to receive this information, it is a pretty exciting story to be sure. So, who better to have on tonight, on the very day the story breaks? I called him up about it earlier, and Dr. Roger Leir, Dr. Leir, author of *Aliens and the Scalpel*, has been said to be one of the world's most important leaders in physical evidence research involving the field of ufology. He and his surgical team have performed nine surgeries on alleged alien abductees. This resulted in the removal of ten separate and distinct objects suspected of being alien implants. These objects have been scientifically investigated by some of the most prestigious labs in the world. Their findings have been baffling, and some comparisons have been made to meteorite-like samples. Dr. Leir anticipates performing more surgeries in the future, and will investigate the physiological and biological aspects of the abduction phenomenon. He has also formed a non-profit organization for this purpose called A & S Research Inc. Here is Dr. Roger Leir. Dr. Leir.
@@ -685,7 +685,7 @@ Yeah, I've heard about the hundred pictures. Let me stop you there. Do you have 
 Well, from what I've been able to understand as of late, they are wonderful. You know, Air Force photos taken of objects at varying distances, at varying speeds. There's documents indicating you know the radar sightings. There are evidently also photos taken from jets, with numerous jets were scrambled to chase these things.
 
 [00:53:24] Art Bell:  
-You think they're clear, unambiguous photographs?
+Do you think they're clear, unambiguous photographs, though?
 
 [00:53:27] Roger Leir:  
 Well, I haven't seen them, but from what I heard, you don't have to be a scholar to recognize these as discs.
@@ -724,7 +724,7 @@ I think it's big. I always thought that there was a possibility that some releas
 Oh, really?
 
 [00:56:19] Roger Leir:  
-Oh, yeah. Very, very strange stuff. And then they wanted to know if I would appear at sort of a small secret meeting, and I did. And there was about fifteen scientists there. Interestingly enough, including one member of the French Space Administration and one member of the Department of the Interior.
+Oh, yeah. Very, very strange stuff. And then they wanted to know if I would appear at sort of a small secret meeting, and I did. And there was about 15 scientists there. Interestingly enough, including one member of the French Space Administration and one member of the Department of the Interior.
 
 [00:56:40] Art Bell:  
 Gee whiz, Doctor! I'm recalling that not too many years ago the French had this big committee of scientists who shocked the world by saying they believed that the evidence for UFOs justified a large government investigation, an official investigation, right?
@@ -790,7 +790,7 @@ Oh yes, absolutely. It was a cylindrical craft, and as I said, you couldn't tell
 All right, hold it right there, and I pulled around the corner and watched. All right, so an incident as bigger, perhaps even bigger than Roswell, unfolding in Brazil, and already you're hearing the Brazilian military is stepping in. Tonight, We're hearing the Brazilian military is ready to tell all, my guest will tell us all about it, Dr. Roger Leir.
 
 [01:04:22] Ross Mitchell:  
-To talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:05:02] Art Bell:  
 Good morning. Doctor Roger Leir is here, just describing a disc that was on its way toward crashing with an obvious piece missing out of it. Farmer sees, military shows up, tells farmer to go away. Farmer decides not to go away and watches. And we'll pick it up at that point in a moment. Doctor, last night I interviewed a truck driver who had some lights following him disagreeably over his truck for quite a period of time. He finally got fed up with it, pulled his truck over at a stop, pulled out his forty-five, and pumped several slugs into these damn things that were just above his truck. I advised him against shooting at UFOs. However, you describe something coming down, smoke trailing it, with an apparent piece missing. You don't suppose it was shot at, do you?
@@ -1012,7 +1012,7 @@ I believe so, because the net result was he had a compromised immune system, and
 Doctor, hold it, hold it, right, nice hook location, actually. So he had an alien on his lap, and then a previously healthy person begins to lose, or instantly loses, his immune system. Okay, the rest of the story coming up. My guest is Dr. Roger Leir. We're talking about a case in Brazil.
 
 [01:26:34] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:27:15] Art Bell:  
 In the world of ufology, I very seriously doubt it gets any better than this. On a night when Brazil is announcing it's going to throw its files open to the world, nearly the first country to have done so, and a big country where lots of action has gone on, we have Dr. Roger Leir, who's in the middle of telling us one of ufology's absolute best stories, in my opinion, and we've got this craft obviously damaged with a piece missing, to me indicating it probably was shot down by somebody, and I don't think Brazil would have been that somebody notified by NORAD. And then we've got creatures eyewitnessed by any number of people, and even more than that, actually held on a military man's lap. And then all of a sudden, he, of course, gets mortally sick and dies of what we well we just well something to do with the immune system. We don't know just yet. So the wife of this military man knows nothing she's willing to share, and the doctor does. The doctor, apparently on the case from the very beginning, Doctor Leir, and right through it, or what?
@@ -1120,10 +1120,10 @@ Well, it was supposedly buried, and they're trying to get the body interned. But
 Yes, I would say it would be a very good reason because that would mean any contact, perhaps with one of these aliens or any alien, could result in what you just described. And all of this came down on an apparent very healthy man who was how old?
 
 [01:36:20] Roger Leir:  
-Twenty-three years old.
+23 years old.
 
 [01:36:21] Art Bell:  
-In how many days? Twenty?
+In how many days? 20 days?
 
 [01:36:23] Roger Leir:  
 Well, yeah, roughly 20-some-odd days, less than three weeks.
@@ -1222,7 +1222,7 @@ Yeah, we'll hang there for the weekend. I hear they kill themselves. They not on
 Maybe, Doctor. Hold it right there. I'm Art Bell.
 
 [01:48:21] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:49:02] Art Bell:  
 Morning, everybody. Doctor Roger Leir is here. His book UFO Crash in Brazil coming out at a most auspicious moment. I mean, here we have the announcement by Brazil that it's going to make all its UFO information public. That's gathering headlines actually round ufology tonight, and here is Doctor Leir right on time. Dr. Leir, Don in New York, New York, obviously listening to the mighty station I grew up with, WABC 77 in New York, says, "Obvious question, Art: Why would somebody, anybody, put a creepy-looking alien on their lap?" It is a good question.
@@ -1246,7 +1246,7 @@ Well, even the girls that I interviewed, one was very adamant about this being a
 Yeah, but it scared the hell out of her.
 
 [01:51:17] Roger Leir:  
-It scared the hell out of her because she associated it with the devil. Each one of the three girls had different impressions of what they saw, and I was able to do interviews with two of them. Now there are other individuals that have gone there. Like Dr. John Mack was there. He interviewed.
+It scared the hell out of her because she associated it with the devil. Each one of the three girls had different impressions of what they saw, and I was able to do interviews with two of them. Now there are other individuals that have gone there. Like Dr. John Mack was there. He interviewed the girls.
 
 [01:51:36] Art Bell:  
 I recall his trip there. Yes.
@@ -1285,7 +1285,7 @@ Well, in some countries, in some countries, yes, you're allowed. In fact, they d
 Well, these were people who were greeting an arriving plane.
 
 [01:55:21] Art Bell:  
-Yeah, yeah,
+Yeah, yeah.
 
 [01:55:22] Roger Leir:  
 You just don't do that. So, yeah, I was kind of shook up. Who knows what was going on? Maybe I was going to be arrested when I walked down the stairs, but the first thing that happened was that you know someone stuck out their hand and started shaking hands with me, and another fellow popped up as the interpreter and told me that the gentleman that I had just shook hands with was the mayor. You know, me who in the heck am I to receive a reception from a mayor of a city?
@@ -1300,7 +1300,7 @@ I don't know. Still till this day, I mean, the word obviously got out that I was
 All right, but this could be a motive though for staging an entire event, and maybe you, as great American ufologist, coming to investigate this and validate it, make it a very important place that people would want to visit. I don't know. I can see you'd be very welcome. That's what I guess I meant by a setup.
 
 [01:56:51] Roger Leir:  
-Yeah, well, it's possible, but again, I don't know today. All I do know is what happened after I got there, and the people started coming forth that volunteer to talk to me. That wouldn't talk to anybody before. And one of them was this physician that was in Hospital Regional, and he didn't want to talk to me as a UFO researcher. I think he just wanted to talk to me because I was a colleague, and there was no else, nobody else for him to talk to for six years.
+Yeah, well, it's possible, but again, I don't know today. All I do know is what happened after I got there, and the people started coming forth that would volunteer to talk to me that wouldn't talk to anybody before. And one of them was this physician that was in Hospital Regional, and he didn't want to talk to me as a UFO researcher. I think he just wanted to talk to me because I was a colleague, and there was no else, nobody else for him to talk to for six years.
 
 [01:57:22] Art Bell:  
 Right.
@@ -1426,7 +1426,7 @@ No, I asked him that specifically, and after we saw the face and neck, no doubt,
 Huh.
 
 [02:07:26] Roger Leir:  
-And on the end of this appendage was a three quarter of an inch claw.
+And on the end of this appendage was about a three-quarter-of-an-inch claw.
 
 [02:07:32] Art Bell:  
 A claw?
@@ -1444,13 +1444,13 @@ No, none whatsoever. But there was something else that happened. Ubirajara, who 
 All right, hold it right there. That explains it. Good place for a- From the high desert in the middle of the night with Dr. Roger Leir. I'm Art Bell.
 
 [02:09:58] Ross Mitchell:  
-To talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:10:39] Art Bell:  
 And you certainly are hearing classic Coast this night, aren't you? Good morning from the high deserts. I'm Art Bell. In a moment, we'll get back to Dr. Roger Leir, the claw appendage and the exclamation. Well, that explains it. You know, I've been trying to think myself an appendage on the side of a foot that amounts to a claw. What would be the purpose of that? Well, little extra balance. Yeah, I guess it would provide that. The appendage of a predator. That might explain it. I wonder what did explain it, Doctor?
 
 [02:11:38] Roger Leir:  
-Well, I don't know if we really have an explanation, but as I said, Ubirajara jumped up and said that explains it. And I said, "What is it that it explains?" And he said, well, he went to investigate the area where the three girls saw the creature kneeling, he said he could see the impression in the ground. But just about where the foot was, there was a round hole in the ground, and he couldn't figure out what.
+Well, I don't know if we really have an explanation, but as I said, Ubirajara jumped up and said that explains it. And I said, "What is it that it explains?" And he said, well, he went to investigate the area where the three girls saw the creature kneeling, he said he could see the impression in the ground. But just about where the foot was, there was a round hole in the ground, and he couldn't figure out what caused that.
 
 [02:12:15] Art Bell:  
 Oh, that explains the footprint.
@@ -1459,7 +1459,7 @@ Oh, that explains the footprint.
 Right.
 
 [02:12:20] Art Bell:  
-Oh. My guess is as good as any-a predator's foot. I don't know.
+Oh. My guess is as good as any - a predator's foot. I don't know.
 
 [02:12:25] Roger Leir:  
 Well, you know, monkeys have what's called a monkey grooming claw, and when I went through all that research that we did on the Gary Lowrey case with the so-called claw, we found that certain animals have claws for grooming.
@@ -1486,13 +1486,13 @@ No. He said there were no military personnel in the room. They were all outside.
 God, you would think something of this magnitude, working on an alien creature, would want you know they would want to memorialize every second of it, if from the military point of view.
 
 [02:13:34] Roger Leir:  
-Well, I bet your bottom dollar that if it occurred here, there would have been a camera in each corner of the room, and it would have been a
+Well, I bet your bottom dollar that if it occurred here, there would have been a camera in each corner of the room, and it would have been a -
 
 [02:13:43] Art Bell:  
 You're damn right.
 
 [02:13:44] Roger Leir:  
-A sterile environment, and they wouldn't been just wearing a scrub suit and a mask.
+A sterile environment, and they wouldn't have been just wearing a scrub suit and a mask.
 
 [02:13:48] Art Bell:  
 Right.
@@ -1558,7 +1558,7 @@ Well, how long ago was that?
 I was all in my 20s, and I it was the crashing part of hang gliding.
 
 [02:16:01] Roger Leir:  
-Well, since that was just yesterday, you know, we wouldn't expect to find any different today. Today, you would go in and they would tell you everything that was going to happen to you, even having a general anesthesia. That you possibility you might die. They would discuss embolisms.
+Well, since that was just yesterday, you know, we wouldn't expect to find any difference. But today, today, you would go in and they would tell you everything that was going to happen to you, even having a general anesthesia, the possibility you might die. They would discuss embolisms.
 
 [02:16:18] Art Bell:  
 They really would talk about all of that today.
@@ -1696,7 +1696,7 @@ The Brazilian Army, the military base there at Sergeant's Camp is a five day a w
 Sure.
 
 [02:26:32] Roger Leir:  
-So the weekend went by. The husbands didn't come home. So Monday and Tuesday,
+So the weekend went by. The husbands didn't come home. So Monday and Tuesday -
 
 [02:26:40] Art Bell:  
 Back away a little from your phone. You're crackling on me.
@@ -1717,7 +1717,7 @@ That's what they told their wives, huh?
 That's- told the wives.
 
 [02:27:21] Art Bell:  
-Yeah, that's oh, isn't that fascinating? And then all the bodies you said were delivered to one place.
+Yeah, that's - oh, isn't that fascinating? And then all the bodies you said were delivered to one place?
 
 [02:27:30] Roger Leir:  
 Yes, everything was eventually wound up at the University of Campinas, which is a large university about forty, fifty miles, I think, from Varginha, and it was at this university that the American military presence was seen.
@@ -1759,7 +1759,7 @@ All right, hold it right there, and I'm sure that many of you are going to have 
 Good morning. If you have any questions for Dr. Leir, Dr. Roger Leir, who just told you one of the most incredible stories ever told on this program, then here are the numbers.
 
 [02:32:23] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:33:04] Art Bell:  
 It is. Doctor Leir has written The Aliens and the Scalpel, very popular book. The Scientific Study of Alien Implants, and now, of course, UFO Crash in Brazil. You've heard a great deal tonight. In the book, obviously, you're going to get all the details. You know, with the quality of eyewitness testimony in this case that we've heard about, for example, tonight so far with Dr. Leir, I think it's clear that, in the sense that this is contemporary, there is as much, if not more, evidence of alien life in this case than there was in Roswell. At least as much as, and it's so contemporary. I mean, it virtually just happened, as the doctor pointed out. The people are young. Brazilians are given to talk about these subjects, as evidenced by their government's announcement, just to release all the information they have on ufology. Hopefully, it would include something of this magnitude. But in that way, it is bigger than Roswell, right, Doctor?
@@ -1834,7 +1834,7 @@ Portland, and you have a question?
 Yeah, I didn't catch the very beginning of this. When did this happen?
 
 [02:39:53] Art Bell:  
-When did the incident occur? You're right. You didn't catch the beginning. You might want to catch the replay. It was a very intense story, and I trust they'll replay it at the end of the program tonight. Hopefully, in your market. All right, doctor.
+When did the incident occur? You're right. You didn't catch the beginning. You might want to catch the replay. It was a very intense story, and I trust they'll replay it at the end of the program tonight, hopefully in your market. All right, doctor?
 
 [02:40:08] Roger Leir:  
 January the 20th of 1996.
@@ -1933,7 +1933,7 @@ We did cover that, but nevertheless, Doctor.
 What Ubirajara Rodrigues, the chief investigator in the case, was so shocked about, had to do with the fact that when he examined the area where the creature was kneeling by the wall, he found a little round hole in the ground at the area where the foot was, and that was the explanation because there was probably this appendage that made the little round hole.
 
 [02:43:36] Art Bell:  
-Okay, well that should do it. Let's go to first time caller line. You're on the air with Dr. Roger Leir. Good morning.
+Okay, well that should do it. Let's go to first-time caller line. You're on the air with Dr. Roger Leir. Good morning.
 
 [02:43:43] Caller 14 (Amanda):  
 Hello.
@@ -1972,7 +1972,7 @@ I have a question I'd like to ask Dr. Leir to give some more information on the 
 Well, I'll tell you what-that's a whole other show. And we've done shows on the implants, but briefly, doctor, if you want to, it is something you do. You remove these implants. I think perhaps publicly, at least, you've removed more, and probably even in private, than any other doctor in the world of these sorts of suspected things. Right?
 
 [02:44:31] Roger Leir:  
-That's correct, Art, and I've been in practice for 41 years. And before I ever got involved with the abduction phenomena or UFOs and this nature, I've extracted hundreds of things from the human foot, from paper to glass to hair to nails to whatever. And all in all cases, I can honestly say I was only interested in two things. One was whether came out satisfactory, and it was all gone, or if there was any lesions in the area, to know that they were benign and healed. I never gave any thought to what these objects might be, but in answer to the lady's question, we've now done 11 cases, which produced 12 objects, and 11 of these have had scientific interest, very most unusual findings. I can still refer you to my first book, The Aliens and the Scalpel, which I think you can still get on `Amazon.com` or a casebook, Alien Implants. I think is still available on the bookstores. I'm coming out with a new second edition of the first book. So-
+That's correct, Art, and I've been in practice for 41 years. And before I ever got involved with the abduction phenomena or UFOs and this nature, I've extracted hundreds of things from the human foot, from paper to glass to hair to nails to whatever. And all in all cases, I can honestly say I was only interested in two things. One was whether came out satisfactory, and it was all gone, or if there was any lesions in the area, to know that they were benign and healed. I never gave any thought to what these objects might be, but in answer to the lady's question, we've now done 11 cases, which produced 12 objects, and 11 of these have had scientific interest, very most unusual findings. I can still refer you to my first book, The Aliens and the Scalpel, which I think you can still get on `amazon.com` or a casebook, Alien Implants. I think is still available on the bookstores. I'm coming out with a new second edition of the first book. So-
 
 [02:45:51] Art Bell:  
 Have you come to any conclusions, Doctor, about the implants themselves, whether they're active, essentially, and controlling in some way, or simple listening and monitoring devices, or what?
@@ -1984,7 +1984,7 @@ I think they're, first of all, a form of advanced nanotechnology, and the purpos
 All right, you sure have with everything you've told us tonight earned a book plug. UFO Crash in Brazil, and we've been talking about it all night tonight. The UFO Crash in Brazil, this one, is available in this country now, it's on Amazon. Could I go cruising Amazon and get it?
 
 [02:47:23] Roger Leir:  
-You should be able to, or you can get it by calling an eight hundred number.
+You should be able to, or you can get it by calling an 800 number.
 
 [02:47:28] Art Bell:  
 Oh, oh, oh, okay.
@@ -2035,7 +2035,7 @@ $14.95. Well, my guess is it's going to sell like hotcakes. With what's going on
 Couldn't believe it, and just as I said, another synchronicity-the way my life has been going.
 
 [02:48:57] Art Bell:  
-I'm willing to bet you that the nightly news will probably pick this up. East of the Rockies. Not a lot of time, but a question-if you have it for Doctor Leir.
+I'm willing to bet you that the nightly news will probably pick this up. East of the Rockies. Not a lot of time, but a question - if you have it for Doctor Leir.
 
 [02:49:07] Caller 15:  
 Yes, good morning. I was wondering if anyone knew the approximate weight of the creature.
@@ -2047,7 +2047,7 @@ The approximate weight? Okay. Well, it was small. We know that, Doctor. Weight?
 Don't have an answer. I don't even remember if I asked that question because I don't know if there would have been time enough for any medical personnel to have weighed the creature.
 
 [02:49:34] Art Bell:  
-Would be interesting, though. It would. It would tell something about density, I suppose.
+Would be interesting, though. It would. It would tell us something about density, I suppose, huh?
 
 [02:49:38] Roger Leir:  
 That it would. I would be very, very much. That was an excellent question.
