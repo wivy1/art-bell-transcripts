@@ -32,7 +32,7 @@ Yeah.
 Welcome, Patrick. What's up?
 
 [00:23:32] Caller 1 (Patrick):  
-Pleasure to talk to you. I can't believe I got through in the first try. I've been listening to you since '95.
+Pleasure to talk to you. I can't believe I got through on the first try. I've been listening to you since '95.
 
 [00:23:36] Art Bell:  
 Well, yeah, I've been around for actually since the mid-'80s doing this kind of show. Believe it or not.
@@ -41,7 +41,7 @@ Well, yeah, I've been around for actually since the mid-'80s doing this kind of 
 It's a pleasure to talk with you.
 
 [00:23:44] Art Bell:  
-And you, what's up?
+And to you. What's up?
 
 [00:23:45] Caller 1 (Patrick):  
 Well, I was at the movies last week and I saw the preview for a movie, The Day After Tomorrow.
