@@ -551,7 +551,7 @@ Oh yeah, absolutely awful close.
 Well, I guess you guys are pretty excited at what you've got, huh?
 
 [00:38:48] Whitley Strieber:  
-Oh yeah. You know, I'm. I'm still. We're still not finished with Art's parts, by the way.
+Oh yeah. You know, I'm. I'm still. We're still not finished with Art's Parts, by the way.
 
 [00:38:54] Art Bell:  
 Oh, those are the ones sent to me years ago.
