@@ -1767,7 +1767,7 @@ He, I kind of stopped. I wasn't afraid. I stopped and I looked at him. I said, "
 [03:24:11] Art Bell:  
 Incredible! All right, well, thank you very much. Story after story after story after story. Can you really ignore them collectively? I don't think so. Is there life after death? Well, keep listening. I'm Art Bell from the High Desert. This is Ghost to Ghost AM.
 
-[03:31:29] Ross Mitchell:  
+[03:31:29] Ross Mitchell (recording):  
 Bell in the Kingdom of Nye from east of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. From west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255. That's 1-800-618-8255. First-time callers, dial Art at area code 702-727-1222, 702-727-1222. This is Ghost to Ghost AM with Art Bell. Now again, here's Art.
 
 [03:32:27] Art Bell:  
@@ -2019,8 +2019,8 @@ At least 30 people have been killed in the capsizing of a boat in southern China
 [04:00:48] Network Announcer:  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is eight hundred eight two five five zero three three. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
-[04:02:24] Ross Mitchell:  
-Taking your calls on the wildcard line at area code 702-727-1295. That's area code 702-727-1295. First time callers may reach Art at area code 702-727-1222. 702-727-1222. This is Ghost to Ghost AM with Art Bell.
+[04:02:24] Ross Mitchell (recording):  
+Art Bell is taking your calls on the wildcard line at area code 702-727-1295. That's area code 702-727-1295. First time callers may reach Art at area code 702-727-1222. 702-727-1222. This is Ghost to Ghost AM with Art Bell.
 
 [04:02:48] Art Bell:  
 Actually, actually it's Ghost to Ghost AM tonight and then at least a portion of tomorrow night as well. So don't despair if you've not been able to get in. Lines are going nuts. We're taking ghost stories-the scarier, the better-but only those that are true. There's a reason for all this because if you listen to the program collectively, it begins to get to the point where you cannot ignore the obvious, and that is that we are more than our physical presence in the short cosmic blink of a mortal life. Anyway, we'll get back to it in a moment. We are electrical beings. Our human body is a machine with a very complicated electrical system, and that's one of the reasons, by the way, that I'm sure, I'm certain, we do not die. We remain as some form of energy. All right, back now to our caller who's going to finish a story for us. Go ahead.
@@ -2247,7 +2247,7 @@ Yes, I'm trying. So what happened was, he, my father, bought him a bike. He rode
 [04:22:54] Art Bell:  
 Well, that sounds exactly right. Thank you very much for the call. The Catholic Church does not like to admit that these things occur. But any of you who have ever heard Father Malachi Martin, who freely talks of these things, he is a an exorcist and has been for a long time, many years. Father Martin will tell you without equivocation that they absolutely do occur. Now, I think that priests who are not used to dealing with these sorts of things are perhaps frightened of them, and perhaps with good cause. But soon you will hear Father Martin on the program again. He is presently writing three books simultaneously, so he's pretty busy. But you will hear Father Martin again, and when you hear him, there will be no doubt in your mind, none whatsoever, that evil exists and inhabits the bodies of those who live on this earth until somebody like Father Martin comes along.
 
-[04:29:59] Ross Mitchell:  
+[04:29:59] Ross Mitchell (recording):  
 Art Bell is taking your calls in the Kingdom of Nye, from east of the Rockies at 1-800-825-5033, west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222. That's 702-727-1222. This is Coast to Coast AM with Art Bell. Now here again is Art.
 
 [04:30:45] Art Bell:  
