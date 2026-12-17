@@ -4,7 +4,7 @@
 **Guest:** Edgar Mitchell  
 **Topics:** Apollo 14 and the Moon Landing, Consciousness and ESP, Open Lines  
 
-[00:00:25] Ross Mitchell:  
+[00:00:25] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [00:00:47] Art Bell:  
@@ -827,7 +827,7 @@ I think that's definitely possible, but I, I think. Well, there'd be a lot of wa
 [00:46:22] Art Bell:  
 Okay, sir. That is definitely the worry. Now we've got to break it off there. Heading toward the top of the hour, Dr. Edgar Mitchell next, maybe.
 
-[00:46:56] Ross Mitchell:  
+[00:46:56] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [00:47:18] Art Bell:  
@@ -1336,7 +1336,7 @@ Well, we're in an evolutionary universe. This is a major point I make in the boo
 [01:32:52] Art Bell:  
 All right, Doctor. Hold it right there. That's a good place to hold it. We'll be back following the news at the top of the hour. My guest is Apollo 14 astronaut Doctor Edgar Mitchell. Yes, we will get phone lines open. Stay right there.
 
-[01:33:39] Ross Mitchell:  
+[01:33:39] Ross Mitchell (recording):  
 Call Art Bell, toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [01:34:01] Art Bell:  
@@ -1565,7 +1565,7 @@ A lot of my writing right now is on sustainability.
 [01:54:43] Art Bell:  
 Good, doctor. Hold on. His writing is entitled "The Way of the Explorer," and he's making you an offer this morning that I'm sure you can't refuse. I'm going to send off my 35. That's the name of Doctor Mitchell's book, "The Way of the Explorer," and he's willing to send you an autographed, dedicated copy. An autographed copy. I would grab this up, and the way you get it is send 35 dollars, check, money order, cash, whatever. Really, you shouldn't send cash. To P.O. Box 6728. That's Post Office Box 6728, Lake Worth. That's two words: Lake Worth, Florida. 33461. And I'll do that one more time. The way of the explorer, thirty-five dollars, to Post Office Box six seven two eight, Lake Worth, Florida, three three four six one. When we come back, we'll begin to take a few calls. And by the way, to to my very very good friend at Gateway, the answer is absolutely yes. Private message. We'll be right back.
 
-[01:56:21] Ross Mitchell:  
+[01:56:21] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [01:56:46] Art Bell:  
@@ -1783,7 +1783,7 @@ All right. Very good.
 [02:16:15] Art Bell:  
 So go get some tea, and we'll hold you another hour. My guest is Apollo 14 astronaut Doctor. Edgar Mitchell. This is a priceless opportunity, and we will lay more heavily on the phones in this final hour. He has written a book. It's called The Way of the Explorer. That's a good title, isn't it? The Way of the Explorer, or otherwise to go where no man has gone before. Anyway, if you would like an autographed copy of his book, it really is a rare opportunity-an autographed copy of his book, dedicated. I guess supply the verbiage you would like. He's willing to do that. He's going to be signing a lot of books. To get it, you send thirty-five dollars to Post Office Box six seven two eight sixty seven twenty eight Lake Worth, that's two words. Lake, as in that which holds all that water, and Worth, as in Fort Worth, Texas, but not Texas. So Lake Worth, Florida. Zip code three three four six one. Let me get that to you again. I know a lot of you are rushing for pens. This will be a priceless opportunity and probably a one one one time chance to get an autographed copy like this. The Way of the Explorer. It is thirty five dollars. It will be less in the stores, but of course you will not have a personally autographed version, and that's something to have as a keepsake. Post office box six seven two eight, Lake Worth, Florida, three three four, six, one, and I would like to thank you all for participating. If you would like to either speak with Dr. Mitchell or you're welcome to send a fax with a question. Let me give you my fax number. Here in Nevada, it is area code seven zero two seven two seven eight four nine nine. Now I ask that you hold it to three pages, please. No more than that. I prefer one page if you can do that. A faxed question at area code seven zero two seven two seven eight four nine nine. And so there you have it. An evening with somebody who's been to the moon, it's always been a dream of mine to be able to ask these kinds of questions to somebody who's done something that I, Dr. Mitchell said I may, but I suspect I may not ever get to the moon. In fact, that is a good question, I suppose, when we come back here in a moment, to ask whether any of us may have an opportunity to go. You never know. I I never thought that I would get to fly at Mach two plus, but I did. I got to go to Paris in the Concorde, so who knows? Maybe an opportunity will present itself and I will get to go to the moon yet. Just that I'm not betting on it. So when we've got somebody here who's actually been, it is indeed a priceless opportunity. More of it coming up in a moment from the high desert. You're listening to the American CBC Radio Network. I'm Art Bell. Don't move.
 
-[02:20:09] Ross Mitchell:  
+[02:20:09] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [02:20:31] Art Bell:  
@@ -2078,7 +2078,7 @@ Well, I think there's no doubt that something did crash. All right, I have to sa
 [02:42:18] Art Bell:  
 All right, Doctor, hold on. Doctor Edgar Mitchell, Apollo 14 astronaut, back in a moment. You're listening to the American CBC Radio Network.
 
-[02:42:44] Ross Mitchell:  
+[02:42:44] Ross Mitchell (recording):  
 On the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:43:26] Art Bell:  
