@@ -72,7 +72,7 @@ Yes, Blu-ray versus HD.
 Yes, sir. I have a HD DVD coming from a friend of mine in Japan. He works for Aflac there.
 
 [00:21:35] Art Bell:  
-Well, listen, I-
+Well, listen, I -
 
 [00:21:36] Caller 2:  
 Bringing it over.
@@ -111,16 +111,16 @@ Well, I don't know if they did or not, sir. You know, this guy also went to the 
 CES show, yeah.
 
 [00:22:43] Caller 2:  
-But I tell you, I can't wait. But
+But I tell you, I can't wait. But -
 
 [00:22:46] Art Bell:  
-Well, that makes two of us. I went out.
+Well, that makes two of us. I went out -
 
 [00:22:48] Caller 2:  
 A lot of folks don't realize though that the DVDs we've been buying for years are nowhere near high definition quality.
 
 [00:22:54] Art Bell:  
-I know. I listen. I went out recently and bought a Sony HD camera.
+I know. I - listen. I went out recently and bought a Sony HD camera.
 
 [00:23:00] Caller 2:  
 Mm-hmm.
@@ -387,7 +387,7 @@ I saw the Taken series myself and taped it. And as an abductee, I can say that a
 Yeah. Again, was that an awesome performance or what?
 
 [00:32:08] Caller 7 (George):  
-She's wonderful. I mean,
+She's wonderful. I mean -
 
 [00:32:09] Art Bell:  
 She absolutely knocked me down. I mean it. It was just. It was beyond the pale.
@@ -465,7 +465,7 @@ Oh, yeah, yeah. I'll tell you. I wanted to talk to you about a guest you had on 
 Ah, yes.
 
 [00:36:52] Caller 9 (John):  
-I was wondering if you might get him back on the air, because to be honest, that's got to be the best interview I've ever.
+I was wondering if you might get him back on the air, because to be honest, that's got to be the best interview I've ever -
 
 [00:36:57] Art Bell:  
 Well, how in the world can I get him back on the air, sir? He's gone.
@@ -477,13 +477,13 @@ Oh, he's gone.
 Well, yeah, duh. He's gone. Let me quickly mention this. That young man is, to the best of my knowledge, I've not been able to locate him. Doctor David Anderson, who was an expert on time travel, is also gone. We have made numerous attempts to contact him, and he is gone. So, over the years, a number of people that I've interviewed on the subject of time travel are just gone. Now, isn't that interesting? When do you suppose they could be?
 
 [00:37:45] Art Bell:  
-Testing his theories of mass emotion in the brutal lab of reality? Bloom helped shape the careers of Prince, John Cougar Mellencamp, Bette Midler, Billy Joel, and many others. Wow, he is a visiting scholar graduate in the psychology department at New York University and a core faculty member at the Graduate Institute. He's also co-founder of the International Paleopsychology Project and the Big Bang Tango Media Lab, and in addition is a founding board member of the Epic Evolution Society and the Darwin Project. Oh, he is also a member of the New York Academy of Sciences, the American Association for the Advancement of Science, the American Psychological Society, the Academy of Political Science, Human Behavior and Evolution Society, and the International for Societies, or rather Society for Human Ethology. So he's pretty wrapped up in a lot of things. In a moment, Howard Bloom.
+Testing his theories of mass emotion in the brutal lab of reality, Bloom helped shape the careers of Prince, John Cougar Mellencamp, Bette Midler, Billy Joel, and many others. Wow, he is a visiting scholar graduate in the psychology department at New York University and a core faculty member at the Graduate Institute. He's also co-founder of the International Paleopsychology Project and the Big Bang Tango Media Lab, and in addition is a founding board member of the Epic Evolution Society and the Darwin Project. Oh, he is also a member of the New York Academy of Sciences, the American Association for the Advancement of Science, the American Psychological Society, the Academy of Political Science, Human Behavior and Evolution Society, and the International for Societies, or rather Society for Human Ethology. So he's pretty wrapped up in a lot of things. In a moment, Howard Bloom.
 
 [00:39:08] Art Bell:  
 Howard has written a couple of books: "The Lucifer Principle: A Scientific Expedition into the Forces of History," and "Global Brain: The Evolution of Mass Mind from the Big Bang to the 21st Century." Howard, welcome back to the program.
 
 [00:39:24] Howard Bloom:  
-Art, it's really good to- I was going to say see you, but it's great to see you again.
+Art, it's really good to - I was going to say see you, but it's great to see you again.
 
 [00:39:30] Art Bell:  
 Yeah, good to have you. All right, you know, that's quite some bio that I had to read there. The Big Bang part, I would like to ask you about that. What is your view? I mean, the Big Bang is next to the question about God, probably, and they may be intermixed. Probably the biggest question for mankind right now. Any thoughts on it yourself?
@@ -519,10 +519,10 @@ You get something. You get a singularity. Well, you've heard of a singularity.
 Oh yes, yes.
 
 [00:40:54] Howard Bloom:  
-It's something infinitely small, and from that infinitely small thing, suddenly comes rushing the biggest burst of speed you have ever seen in your life. Now, what is speed? Speed is a measure of time and space. So time, space, and speed, which we call energy, come bursting from this nothing, at a speed that utterly defies belief, you go from nothing in size to humongous sizes, literally within seconds. From then, and also in the first, this is the first 10 to the minus 30 second of the cosmos. In other words, a sliver of a second so small that it doesn't even constitute a sliver of a sliver. And in that sliver of a second, from this giant unfurling sheet that has come from nowhere, there is a precipitation like the precipitation of hailstones in a storm of quarks. Now, Art, quarks are things. There have never been things before in this cosmos. Things of no sort. That initial time-space manifold that I was talking about unfurling like a sheet, that didn't have things in it. All of a sudden, there are things, and these quarks have sociality. They need to get together in groups of three. They have this inanimate longing. It's like inanimate love or inanimate pining away for each other, and they come together in these groups of threes. And those groups of threes make protons and neutrons. Now, Art, how in the world, implicit in nothing-is there a something of such amazing capacities? This is one of the biggest subjects in front of science.
+It's something infinitely small, and from that infinitely small thing, suddenly comes rushing the biggest burst of speed you have ever seen in your life. Now, what is speed? Speed is a measure of time and space. So time, space, and speed, which we call energy, come bursting from this nothing, at a speed that utterly defies belief, you go from nothing in size to humongous sizes, literally within seconds. From then, and also in the first, this is the first 10 to the minus 30 second of the cosmos. In other words, a sliver of a second so small that it doesn't even constitute a sliver of a sliver. And in that sliver of a second, from this giant unfurling sheet that has come from nowhere, there is a precipitation like the precipitation of hailstones in a storm of quarks. Now, Art, quarks are things. There have never been things before in this cosmos. Things of no sort. That initial time-space manifold that I was talking about unfurling like a sheet, that didn't have things in it. All of a sudden, there are things, and these quarks have sociality. They need to get together in groups of three. They have this inanimate longing. It's like inanimate love or inanimate pining away for each other, and they come together in these groups of threes. And those groups of threes make protons and neutrons. Now, Art, how in the world, implicit in nothing - is there a something of such amazing capacities? This is one of the biggest subjects in front of science.
 
 [00:42:30] Art Bell:  
-Oh, it sure is. And my answer would be that which you frown on-intelligent design. I don't. I don't see any other answers that fit. Now,
+Oh, it sure is. And my answer would be that which you frown on - intelligent design. I don't. I don't see any other answers that fit. Now,
 
 [00:42:39] Howard Bloom:  
 Well, let me give you an answer that's not really an answer.
@@ -537,13 +537,13 @@ No, no. But the reason that intelligent design is so spookily close to the thing
 Oh, please!
 
 [00:43:14] Howard Bloom:  
-But at least between the two of us and the other six billion people on this planet, we have consciousness and intelligence. Well, that consciousness and intelligence was implicit in that first nothing of the Big Bang, just like that unfurling space-time sheet was, just like those first quarks were, just like those first protons and neutrons were. Now, how the hell did that happen? What you've got is an advance of this cosmos toward intelligence, and we hope toward higher degrees of intelligence. This is just the start for this universe. This is a very young universe.
+But at least between the two of us and the other 6 billion people on this planet, we have consciousness and intelligence. Well, that consciousness and intelligence was implicit in that first nothing of the Big Bang, just like that unfurling space-time sheet was, just like those first quarks were, just like those first protons and neutrons were. Now, how the hell did that happen? What you've got is an advance of this cosmos toward intelligence, and we hope toward higher degrees of intelligence. This is just the start for this universe. This is a very young universe.
 
 [00:43:46] Art Bell:  
-Well, there's a theory out there that universes, you know, and civilizations get going and they come and go,
+Well, there's a theory out there that universes, you know, and civilizations get going and they come and go -
 
 [00:43:55] Howard Bloom:  
-And they collapse. And I came up with one of those theories. You know, I got into science at the age of ten. By the time I was sixteen, and working in a cancer research lab, I spent a whole summer coming up with a theory of the universe. And that theory of the universe-I know this sounds nuts-that theory of the universe is played out. It predicted that at a certain point, we would go over a kind of a hump, and the universe would begin to accelerate away from itself.
+And they collapse. And I came up with one of those theories. You know, I got into science at the age of ten. By the time I was sixteen, and working in a cancer research lab, I spent a whole summer coming up with a theory of the universe. And that theory of the universe - I know this sounds nuts - that theory of the universe is played out. It predicted that at a certain point, we would go over a kind of a hump, and the universe would begin to accelerate away from itself.
 
 [00:44:19] Art Bell:  
 Yes.
@@ -561,7 +561,7 @@ The universe is accelerating away from itself.
 I know, and one day, if we live long enough as a species, we will be all alone with nothing in the night sky.
 
 [00:44:33] Howard Bloom:  
-No, I don't think that's going to happen because the Bloom theory is called the Big Bagel. It's the toroidal theory of the cosmos, and it says
+No, I don't think that's going to happen because the Bloom theory is called the Big Bagel. It's the toroidal theory of the cosmos, and it says -
 
 [00:44:40] Art Bell:  
 Big Bagel?
@@ -579,7 +579,7 @@ And it's a bagel. And if you start from this little pinprick of nothing, and a u
 Let me understand: Are you suggesting there is a contraction?
 
 [00:45:31] Howard Bloom:  
-I'm suggesting that the positive universe-that's our universe-and the negative energy universe, the universe down below us, that the two of them come together in the end and annihilate each other, which is what happens when you get an antiparticle together with a normal particle, and in the process of annihilating each other, produce another singularity, another little infinitesimal point from which a new universe can spring.
+I'm suggesting that the positive universe - that's our universe - and the negative energy universe, the universe down below us, that the two of them come together in the end and annihilate each other, which is what happens when you get an antiparticle together with a normal particle, and in the process of annihilating each other, produce another singularity, another little infinitesimal point from which a new universe can spring.
 
 [00:45:59] Art Bell:  
 Well, that's as good a theory as any, I guess.
@@ -624,13 +624,13 @@ Very very nice guy.
 Right.
 
 [00:47:12] Art Bell:  
-And he said to me, "Art, look all around you. Look at everything you want to look at: the blades of grass, the oxygen content in our air, the just virtually everything around you. It is so perfect,
+And he said to me, "Art, look all around you. Look at everything you want to look at: the blades of grass, the oxygen content in our air, the just virtually everything around you. It is so perfect."
 
 [00:47:29] Howard Bloom:  
 Right?
 
 [00:47:30] Art Bell:  
-It means there has to be intelligent design behind it all." To which I responded, "Well, Father, that would be our perception, even if it's not creation but evolution. It certainly would be our perception because, sure enough, we wouldn't be here unless everything was perfect."
+"It means there has to be intelligent design behind it all." To which I responded, "Well, Father, that would be our perception, even if it's not creation but evolution. It certainly would be our perception because, sure enough, we wouldn't be here unless everything was perfect."
 
 [00:47:55] Howard Bloom:  
 Right? Now here's the difficulty, and this is a big one, and this is why the Lucifer Principle, my first book, is called The Lucifer Principle. Things are not perfect. You and I have both, and I hate to get into personal things, but you and I have both been through things so hideous,
@@ -977,7 +977,7 @@ Which means I can afford to let you take Pakistan. To you, it's a nightmare. To 
 All right, Howard. How do we fight that?
 
 [01:08:38] Howard Bloom:  
-It is very difficult, Art, and I can't. First of all, we fight it with knowledge. Secondly, we fight it by knowing that multi-generational strategies count. Third, we fight it. I'm writing a book. You probably know about this. It's available online at `HowardBloom.net` in draft form, called "Reinventing Capitalism: Putting Soul in the Machine: A Radical Reperception of Western Civilization." We understand why the civilization we live in is worthy of more idealistic commitment than any civilization that has ever existed on the face of the earth. Why this is the only civilization that's done what every major idealistic system promises, which is to raise the poor and the oppressed. We have done it in ways that are absolutely astonishing. A poor person in the United States has a television set, for God's sakes, has a radio.
+It is very difficult, Art, and I can't. First of all, we fight it with knowledge. Secondly, we fight it by knowing that multi-generational strategies count. Third, we fight it. I'm writing a book. You probably know about this. It's available online at `howardbloom.net` in draft form, called "Reinventing Capitalism: Putting Soul in the Machine: A Radical Reperception of Western Civilization." We understand why the civilization we live in is worthy of more idealistic commitment than any civilization that has ever existed on the face of the earth. Why this is the only civilization that's done what every major idealistic system promises, which is to raise the poor and the oppressed. We have done it in ways that are absolutely astonishing. A poor person in the United States has a television set, for God's sakes, has a radio.
 
 [01:09:26] Art Bell:  
 Howard, we're winning. Democracy, capitalism, is winning. The only way the tables get turned is by something incredible, like the use of perhaps multiple nuclear weapons. I don't know. Otherwise, if you look around the world right now, really, we're winning by default.
@@ -1576,10 +1576,10 @@ Oh, you don't remember Sunstroke?
 No, tell me.
 
 [01:45:48] Art Bell:  
-Okay, good. I'll lay the scenario on you. Well, of course, what you're talking about is putting up collection units in space, and then essentially microwaving the power back to
+Okay, good. I'll lay the scenario on you. Well, of course, what you're talking about is putting up collection units in space, and then essentially microwaving the power back to -
 
 [01:45:58] Howard Bloom:  
-Right or a light-to-light laser is the other-
+Right, or a light-to-light laser is the other -
 
 [01:46:00] Art Bell:  
 The ground. But probably microwave. It would probably be the most efficient right now.
@@ -1603,7 +1603,7 @@ Well, I have been tremendously concerned about this ever since Paul educated me 
 What if the satellite drifts?
 
 [01:46:41] Howard Bloom:  
-Yeah, any of-
+Yeah, any of -
 
 [01:46:42] Art Bell:  
 That was Sunstroke. It drifted and began frying everything in its path.
@@ -1633,7 +1633,7 @@ But the major thing is that the biofuel thing is upon us. It's a tidal wave. It'
 Well, all of these things that you're talking about are certainly things that we can move forward on if and when we get the political backbone to do it. Now,
 
 [01:48:07] Howard Bloom:  
-Well, there is a bill making its way through Congress. It's at the very early stage. It's only- It was introduced in November. I can never remember its name. It's something like the Energy Technologies and Freedom and Self Defense Bill, or something like that. Yeah, I'll get the name for you in a minute.
+Well, there is a bill making its way through Congress. It's at the very early stage. It's only - It was introduced in November. I can never remember its name. It's something like the Energy Technologies and Freedom and Self Defense Bill, or something like that. Yeah, I'll get the name for you in a minute.
 
 [01:48:25] Art Bell:  
 These things are frequently strangled right in their cribs.
@@ -1669,7 +1669,7 @@ Ah, well, see. Now you're implying, and you may well be right, that the guys fro
 Well, yes, you do.
 
 [01:50:09] Howard Bloom:  
-Well, well, here's the name of the bill. It's Fuel Choices for American Security Act, and all I would suggest is emailing as many senators and congressmen as you possibly can, because it's in front of both the Senate and the Congress right now, and it has 35 sponsors. It was introduced by a Republican, Jack Kingston. It is among other people co-sponsored by Joseph Lieberman, who's a Democrat, and let us hope that. And if you want to raise a stink, then by all means send an email to the White House and tell them you want this bill, and tell them that you agree with George Bush that we are addicted to oil, and it's going to be a problem because, among other things, the biofuels-they're cheaper. They'll increase your horsepower. If you've got a car that's 300 horsepower right now, Art,
+Well, well, here's the name of the bill. It's Fuel Choices for American Security Act, and all I would suggest is emailing as many senators and congressmen as you possibly can, because it's in front of both the Senate and the Congress right now, and it has 35 sponsors. It was introduced by a Republican, Jack Kingston. It is among other people co-sponsored by Joseph Lieberman, who's a Democrat, and let us hope that. And if you want to raise a stink, then by all means send an email to the White House and tell them you want this bill, and tell them that you agree with George Bush that we are addicted to oil, and it's going to be a problem because, among other things, the biofuels - they're cheaper. They'll increase your horsepower. If you've got a car that's 300 horsepower right now, Art,
 
 [01:51:04] Art Bell:  
 Yes, yes.
@@ -1684,7 +1684,7 @@ Yes.
 You now have a 360 horsepower car.
 
 [01:51:09] Art Bell:  
-Now you're doing some selling,
+Now you're doing some selling.
 
 [01:51:10] Howard Bloom:  
 Right? For as long as you keep those biofuels in there, plus you want your engine cleaned. The biofuels clean your engine. Plus, you want to reduce emissions, poisonous emissions into the atmosphere, so that your wife and kids can breathe tomorrow.
@@ -1693,7 +1693,7 @@ Right? For as long as you keep those biofuels in there, plus you want your engin
 Yes.
 
 [01:51:26] Howard Bloom:  
-So that your kids don't grow up coughing their heads off and dying of an early death because of what they breathed. These things reduce carbon emissions by 80 percent, according to Feng Hsu, who is the head of risk analysis for NASA, and who's one of my major mentors in this. Bless him; he is really pushing me ahead on this. They reduce carbon monoxide by 40 percent, smog-forming pollutants by 15 percent, greenhouse gases of other kinds by 30 percent, ozone pollution by 20 percent, et cetera. Plus, they're biodegradable.
+So that your kids don't grow up coughing their heads off and dying of an early death because of what they breathed. These things reduce carbon emissions by 80%, according to Feng Hsu, who is the head of risk analysis for NASA, and who's one of my major mentors in this. Bless him; he is really pushing me ahead on this. They reduce carbon monoxide by 40%, smog-forming pollutants by 15%, greenhouse gases of other kinds by 30%, ozone pollution by 20%, et cetera. Plus, they're biodegradable.
 
 [01:51:58] Art Bell:  
 Well, you know, you're preaching to the choir. I love this stuff. I absolutely love it. But I'm afraid that I'm an awful political cynic. And I, you know, I honestly, I know the realities in Washington right now.
@@ -1714,13 +1714,13 @@ Well, you flip the lid for the gas tank,
 Right?
 
 [01:52:42] Howard Bloom:  
-And there should be a decal under there. If you've got a flex fuel vehicle,
+And there should be a decal under there. If you've got a flex-fuel vehicle,
 
 [01:52:47] Art Bell:  
 Mm-hmm.
 
 [01:52:47] Howard Bloom:  
-That indicates the fuels you can use. Or you go to `HowardBloom.net`. You go to the very bottom of the navigation bar on the left hand side, and it will show you a complete chart that will tell you whether your car is one of the 34 existing models. There are 34 models out there, Art.
+That indicates the fuels you can use. Or you go to `howardbloom.net`. You go to the very bottom of the navigation bar on the left-hand side, and it will show you a complete chart that will tell you whether your car is one of the 34 existing models. There are 34 models out there, Art.
 
 [01:53:07] Art Bell:  
 All right.
@@ -1729,10 +1729,10 @@ All right.
 Flex-fuel vehicles.
 
 [01:53:09] Art Bell:  
-Kim from where? Okada, USA, whatever that is, says biofuel and a horsepower increase is just false. It actually is about two percent less power. Now you can absolutely refute that.
+Kim from where? Okada, USA, whatever that is, says biofuel and a horsepower increase is just false. It actually is about 2% less power. Now you can absolutely refute that.
 
 [01:53:26] Howard Bloom:  
-According to all of the research that I've done, not only is it a twenty percent horsepower increase, but I think what he's referring to is this: it takes more. If you fill your tank with gasoline,
+According to all of the research that I've done, not only is it a 20% horsepower increase, but I think what he's referring to is this: it takes more. If you fill your tank with gasoline,
 
 [01:53:40] Art Bell:  
 Yes.
@@ -1747,7 +1747,7 @@ Right?
 On biofuel, you'll get 200 miles.
 
 [01:53:47] Art Bell:  
-Well, that's-
+Well, that's -
 
 [01:53:48] Howard Bloom:  
 Now it'll cost you less. I mean, it'll cost you less absolutely in terms of the miles that you've traveled. It'll cost you less. It'll do all the things we talked about in terms of an increase in horsepower, octane has to do with the oxygen concentration, and biofuels are the highest oxygen concentration fuels of any fuel available. So that's where your power comes from. That's why you've got a boost in horsepower.
@@ -1765,7 +1765,7 @@ All right. Well, that will appeal to the testosterone filled out there, no doubt
 Right.
 
 [01:54:52] Art Bell:  
-All right. First time caller line. You're on the air with Howard Bloom. Good morning.
+All right. First-time caller line. You're on the air with Howard Bloom. Good morning.
 
 [01:54:57] Caller 10 (Fred):  
 Hey, how you doing? Hi, this is Fred. I'm in Festus, Missouri.
@@ -1927,7 +1927,7 @@ Well, for one thing, I think that the whole consumerist idea is dead wrong. I di
 All right.
 
 [02:04:14] Howard Bloom:  
-We talked about the implicit parts of the cosmos that in that initial unfurling sheet of space time,
+We talked about the implicit parts of the cosmos that in that initial unfurling sheet of space-time,
 
 [02:04:20] Art Bell:  
 Right?
@@ -2050,7 +2050,7 @@ Yes.
 Oh, you do.
 
 [02:09:14] Howard Bloom:  
-Yes, because he again his speechwriters are very very very good, and they write things that are so on target sometimes that it's scary. And I think that George, I think he let them rearrange that sentence so it said what he said. But again, remember, very often George Bush does the opposite in his budgeting and his funding.
+Yes, because he - again, his speechwriters are very very very good, and they write things that are so on target sometimes that it's scary. And I think that George, I think he let them rearrange that sentence so it said what he said. But again, remember, very often George Bush does the opposite in his budgeting and his funding.
 
 [02:09:43] Art Bell:  
 So, what do you think the rest of the sentence originally said?
@@ -2092,7 +2092,7 @@ You know, I've read figures that are very similar to that.
 My God!
 
 [02:11:33] Howard Bloom:  
-And it's there is a good probability that if you couldn't do it with one solar farm, I mean, you point it to Nevada as a giant solar farm.
+And it's - there is a good probability that if you couldn't do it with one solar farm, I mean, you pointed to Nevada as a giant solar farm.
 
 [02:11:41] Art Bell:  
 We certainly have the space. Most of it belongs to the government anyway.
@@ -2122,16 +2122,16 @@ I think it's a valid comment. We need to check it out. It might take five of the
 Big one, too.
 
 [02:12:31] Howard Bloom:  
-Yeah, and you know, I've been thinking in terms of some of the questions we've been asked. What in the world do you do to make this biofuels revolution happen? One thing that you can do is walk down or drive down to your local gas station and tell them that you want a biofuels pump. Tell them that you want an E85 pump. That's 85 percent ethanol and 15 percent gasoline. When you go to buy a car,
+Yeah, and you know, I've been thinking in terms of some of the questions we've been asked. What in the world do you do to make this biofuels revolution happen? One thing that you can do is walk down or drive down to your local gas station and tell them that you want a biofuels pump. Tell them that you want an E85 pump. That's 85% ethanol and 15% gasoline. When you go to buy a car,
 
 [02:12:56] Art Bell:  
 They're probably going to say, "Okay, why do you want that? What kind of car are you driving?"
 
 [02:12:59] Howard Bloom:  
-Well, because that's the next time you buy a car. Realize you do not buy a car all that often. But when you buy a car next time, even if it's a used car, ask for a flex fuel vehicle because these cars have been on the road in America for ten years. You can find a 10-year-old flex fuel vehicle, or you can go down and get one of the 37 models. I mean, Chevy Chevrolet Silverado-
+Well, because that's the next time you buy a car. Realize you do not buy a car all that often. But when you buy a car next time, even if it's a used car, ask for a flex-fuel vehicle because these cars have been on the road in America for ten years. You can find a 10-year-old flex-fuel vehicle, or you can go down and get one of the 37 models. I mean, Chevy Chevrolet Silverado-
 
 [02:13:20] Art Bell:  
-Out of curiosity, of these five million flexies out there on the road, how many do you think are actually flexing and using one of the two new fuels?
+Out of curiosity, of these 5 million flexies out there on the road, how many do you think are actually flexing and using one of the two new fuels?
 
 [02:13:31] Howard Bloom:  
 Oh, I doubt that it's more than a tenth of a percentage.
@@ -2140,13 +2140,13 @@ Oh, I doubt that it's more than a tenth of a percentage.
 My God.
 
 [02:13:36] Howard Bloom:  
-99.9 percent of drivers don't even know they have them.
+99.9% of drivers don't even know they have them.
 
 [02:13:38] Art Bell:  
 My God!
 
 [02:13:39] Howard Bloom:  
-Now, General Motors put an ad on the Super Bowl, advertising its flex fuel vehicles, and its new campaign is called "Live Green, Go Yellow," and they're offering a yellow gas cap to anybody who's got a flex fuel vehicle.
+Now, General Motors put an ad on the Super Bowl, advertising its flex-fuel vehicles, and its new campaign is called "Live Green, Go Yellow," and they're offering a yellow gas cap to anybody who's got a flex-fuel vehicle.
 
 [02:13:53] Art Bell:  
 All right, listen, I've got a board full of people who want to talk to you, and I could just absorb your time, but I shouldn't. First time caller line, you're on the air with Howard Bloom. Hello.
@@ -2377,7 +2377,7 @@ I really would be hard pressed to argue with that. I really do agree with that, 
 Well, the last time that people tried sticking their heads in the sand in a big way was about 600 A.D. And you know what happened as a result? Something called the Dark Ages, and it was horrible. Half of the population of Europe died because everybody decided to be enclosed and safe.
 
 [02:23:50] Art Bell:  
-Well, remember the bird flu. First time caller line, you're on the air with Howard Bloom. Hello.
+Well, remember the bird flu. First-time caller line, you're on the air with Howard Bloom. Hello.
 
 [02:23:55] Caller 17:  
 Hello, Howard and Art. I have a problem with Mr. Bloom's assertion that ethanol and methanol are such great things after watching Ralph Nader testify against these fuels.
@@ -2386,10 +2386,10 @@ Hello, Howard and Art. I have a problem with Mr. Bloom's assertion that ethanol 
 All right, what did it? What did he say that made you buy into it?
 
 [02:24:14] Caller 17:  
-Well, Mr. Green Party himself came out and pointed out that the Office of Congressional Research had shown that ethanol and methanol is very harsh fuel on vehicles. You definitely have to have a vehicle-
+Well, Mr. Green Party himself came out and pointed out that the Office of Congressional Research had shown that ethanol and methanol is very harsh fuel on vehicles. You definitely have to have a vehicle -
 
 [02:24:28] Howard Bloom:  
-It is. It's very harsh on vehicles, and that's why the invention of the flex fuel engine has been such a remarkable thing. Because whereas these fuels will corrode a normal vehicle, they'll just eat through it. They will not eat through a flex fuel vehicle. These are vehicles that have been specially made so they can handle either ethanol, methanol, or gasoline.
+It is. It's very harsh on vehicles, and that's why the invention of the flex-fuel engine has been such a remarkable thing. Because whereas these fuels will corrode a normal vehicle, they'll just eat through it. They will not eat through a flex-fuel vehicle. These are vehicles that have been specially made so they can handle either ethanol, methanol, or gasoline.
 
 [02:24:50] Caller 17:  
 Regardless of that, Nader pointed out that the Office of Congressional Research has shown that the ethanol and methanol vehicles increased, in some cases, hydrocarbons, definitely increased ozone pollution, and were known to produce the carcinogen formaldehyde when you burn any type of alcohol.
@@ -2398,13 +2398,13 @@ Regardless of that, Nader pointed out that the Office of Congressional Research 
 Okay, let me step in, Howard. Make it easy on you. You're not really suggesting these as permanent replacements for oil.
 
 [02:25:17] Howard Bloom:  
-No, they're-
+No, they're -
 
 [02:25:18] Art Bell:  
 Anyway, right?
 
 [02:25:19] Howard Bloom:  
-They're a temporary
+They're a temporary -
 
 [02:25:20] Art Bell:  
 Yeah.
@@ -2422,10 +2422,10 @@ Yeah.
 Headed toward?
 
 [02:25:24] Howard Bloom:  
-Headed toward. First of all, the plug-ins, which only become practical as you know, Art, once the source of energy for producing the alternatives-the gasoline or the hydrogen-once those become sustainable,
+Headed toward. First of all, the plug-ins, which only become practical as you know, Art, once the source of energy for producing the alternatives - the gasoline or the hydrogen - once those become sustainable,
 
 [02:25:39] Art Bell:  
-Like with the power gathering group of satellites in orbit,
+Like with the power-gathering group of satellites in orbit,
 
 [02:25:43] Howard Bloom:  
 The power grouping satellites in orbit, turning Nevada into one of the biggest energy centers in the world,
@@ -2446,15 +2446,18 @@ Good morning, Art. Good morning, Howard. How are you, gentlemen, today?
 Hi.
 
 [02:26:00] Caller 18:  
-I'm in South Dakota. We are, and you were talking about the ethanol. We currently have like five ethanol, six ethanol plants here in Sioux Falls or in South Dakota. They got like another seventeen on the books. So this is something-
+I'm in South Dakota. We are, and you were talking about the ethanol. We currently have like five ethanol, six ethanol plants here in Sioux Falls or in South Dakota. They got like another 17 on the books. So this is something -
 
 [02:26:11] Howard Bloom:  
 Right, one of them produces 120 million gallons a year.
 
 [02:26:15] Caller 18:  
-Yeah, they're huge. Like I said, they've got 17 more on the books that they want to have completed in the next two to three years. So I mean, this is something that's not going to go away. It's here to stay for a while, anyway.
+Yeah, they're huge. Like I said, they've got 17 more on the books that they want to have completed in the next two to three years. So I mean, this is something that's not going to go away.
 
-[02:26:25] Howard Bloom:  
+[02:26:23] Howard Bloom:  
+It's here to stay for a while, anyway.
+
+[02:26:25] Caller 18:  
 Right.
 
 [02:26:27] Caller 18:  
@@ -2485,13 +2488,13 @@ Well, that's true. That's true. In New York City, you can indeed get away with t
 Walking the walk. Yes, I'm definitely walking the walk.
 
 [02:28:37] Art Bell:  
-All right, west of the Rockies, you're on the air with Howard Bloom, and not a lot of time. So,
+All right, west of the Rockies, you're on the air with Howard Bloom, and not a lot of time. So -
 
 [02:28:41] Caller 19:  
-Okay, good morning, Art, and Howard. Good to talk to you. I'm actually really happy to get through because I'm in a business program here in Northern California in Santa Rosa, and we're studying sustainable business practices. And my focus is actually to start a business that has an alternative fuel station.
+Okay, good morning, Art, and Howard. Good to talk to you. I'm actually really happy to get through because I'm in a business program here in Northern California in Santa Rosa, and we're studying sustainable business practices. And my focus is actually to start a business that has an alternative fuel station -
 
 [02:28:58] Howard Bloom:  
-That would be great
+That would be great.
 
 [02:28:59] Caller 19:  
 As its core business model. So I've got a lot of connections already established in that field. My question to you is, what role do you see yourself having in this developing business?
@@ -2506,7 +2509,7 @@ Yeah, we're almost out of time.
 Yeah, in so many different directions, it's pulling people together and pulling together a coalition of all of these hundreds of companies that are involved, so we can push this through like crazy.
 
 [02:29:41] Art Bell:  
-All right, caller, a yes or no answer. Your business model that you wrote up.
+All right, caller, a yes or no answer. Your business model that you wrote up -
 
 [02:29:47] Caller 19:  
 What about it?
@@ -2527,7 +2530,7 @@ Art, you're a joy. You're a joy, and you've gotten me to say things that I have 
 Oh, I doubt that. You want to plug your website or something?
 
 [02:30:08] Howard Bloom:  
-Yeah, `HowardBloom.net`. And again, to find out whether you've got a flex fuel vehicle, go down the left hand side of the page to the bottom. And the other website is `BigBangTango.net`.
+Yeah, `howardbloom.net`. And again, to find out whether you've got a flex-fuel vehicle, go down the left-hand side of the page to the bottom. And the other website is `bigbangtango.net`.
 
 [02:30:18] Art Bell:  
 All right, you've done it. Good night, Howard.
