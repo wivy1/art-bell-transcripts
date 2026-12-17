@@ -10,7 +10,7 @@ Geography scholars, Minnesota is east of the Rockies, and you're listening to AM
 [00:00:36] Art Bell:  
 From the high desert and the great American Southwest, I bid you all good evening or good morning, as the case may be, across all these many time zones, spanning an area from the Tahitian and Hawaiian island chains all the way east to the Caribbean and the Virgin Islands. We're going to talk about Virgin Islands a little bit. South into South America and north to the pole. This is Coast to Coast AM, top of the morning, everybody. In about an hour, we are going to. I've been getting a million messages. Art, what happened to Dark Skies? Well, there's nothing like getting it from the guy who produced Dark Skies, Bryce Zabel. So at midnight we will call Bryce Zabel, and we'll talk to him about what's going on with Dark Skies, whether it's gone in a hiatus, moving. What's going on? So the rest of the story, as Paul would say, at midnight tonight, with regard to Dark Skies. Otherwise, it's going to be an open line session tonight.
 
-[00:01:45] Ross Mitchell:  
+[00:01:45] Ross Mitchell (recording):  
 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [00:02:00] Art Bell:  
@@ -219,8 +219,8 @@ You know, it's very interesting. You know, it is, I think, one of our largest, i
 [00:20:44] Art Bell:  
 All right, my guest is Bryce Zabel, the producer of the freshly canceled Dark Skies. But folks, it may not be all over. So if you have a question for Bryce, come now. I'm Art Bell, and this is the American Independent Network.
 
-[00:21:56] Ross Mitchell:  
-…wildcard line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
+[00:21:56] Ross Mitchell (recording):  
+Art Bell is taking calls on the wildcard line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [00:22:18] Art Bell:  
 Once again, here I am. Good morning. A little late, but better late than never. We were trying desperately in those last seconds to get this letter up there, and we may have succeeded. We'll know shortly. on the website. So when Bryce is talking about by the year two thousand two seven, that's 1-800-557-4627. You've got nothing to lose but the fact. Well, all right. I think that we may have Bryce. Are you there?
