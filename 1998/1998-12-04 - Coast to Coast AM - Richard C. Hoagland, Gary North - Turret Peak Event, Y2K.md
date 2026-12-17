@@ -296,10 +296,10 @@ Stay tuned.
 [00:18:23] Art Bell:  
 Stay tuned is right. All right. There you have it. We all should stay tuned. Everybody's been talking about the sixth or seventh of December in Arizona. So now you know what we know, which isn't much, but it's going to be interesting to see what happens. As Richard said, you are adults. Take the information I've just given you and do with it what you will. But be cautious. This is Coast to Coast AM.
 
-[00:18:56] KSTP Station ID:  
+[00:18:56] KSTP Station ID (recording):  
 The Talk Station, AM 1500 KSTP.
 
-[00:19:11] Ross Mitchell:  
+[00:19:11] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the wild card line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [00:19:54] Art Bell:  
@@ -2343,7 +2343,7 @@ Most people, that's going to be a big chunk of their income right there.
 [02:35:01] Art Bell:  
 All right. Very good. Hold on. Hold on. Listen, everybody. Do you hear that? The lists are up there. Go take a look. Get to a computer. Go to my site `www.artbell.com`. Scroll down to Gary North's name and start reading. Begin reading. Read the lists. Read about the problem. Decide for yourself. Do something. Do nothing. That's up to you.
 
-[02:40:49] Ross Mitchell:  
+[02:40:49] Ross Mitchell (recording):  
 This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [02:41:00] Art Bell:  
