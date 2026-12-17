@@ -65,7 +65,13 @@ Yes.
 I missed that program.
 
 [00:30:41] Art Bell:  
-Oh, you missed. No, it's very disappointing. Yes. Well, you should be disappointed. It was really good show.
+Oh, you missed that program.
+
+[00:30:42] Caller 1:  
+I was very disappointed.
+
+[00:30:43] Art Bell:  
+Yes. Well, you should be disappointed. It was a really good show.
 
 [00:30:47] Caller 1:  
 Yeah, I heard him a few years ago when he was on the before that.
@@ -320,7 +326,7 @@ Oh yeah, yeah. He invented the whole concept of window areas, and you know I thi
 Have you are you two friends?
 
 [00:42:44] Loren Coleman:  
-Oh yeah, we're great friends. I just talked to him today, and you know, went to his birthday party a few years ago. Yeah, John, great. We've been great friends since the '60s.
+Oh yeah, we're great friends. I just talked to him today, and you know, went to his birthday party a few years ago. Yeah, John and I are great. We've been great friends since the '60s.
 
 [00:42:53] Art Bell:  
 Well, it's my understanding he's a young 80 years old. Is that right?
@@ -1253,10 +1259,10 @@ Oh yes.
 And with modern phones you need special tools I think to do that. That that little incident is in the movie, and many of the other things that I encountered in those days are in the movie.
 
 [01:55:56] Art Bell:  
-It's pretty well represented then. Obviously, of course, Hollywood always takes liberties here or there and will change something here or there. But as a general rule, it follows pretty much what you wrote. Or there's enough of what you wrote in the movie to make yeah
+It's pretty well represented then. Obviously, of course, Hollywood always takes liberties here or there and will change something here or there. But as a general rule, it follows pretty much what you wrote. Or there's enough of what you wrote in the movie to make it a little bit more.
 
 [01:56:10] John A. Keel:  
-Enough to keep me from having the usual author's fit. You know, most authors scream and tear their hair when they see the movie of their book.
+Yeah, enough to keep me from having the usual author's fit. You know, most authors scream and tear their hair when they see the movie of their book.
 
 [01:56:18] Art Bell:  
 So I hear, yes.
@@ -1676,7 +1682,7 @@ And there's nothing much I can do about that.
 Do they know this is? Do they suspect there that?
 
 [02:20:07] John A. Keel:  
-Well, I've tried to tell them that now is the time to build hamburger stands and souvenir their economy is not very good there.
+Well, I've tried to tell them that now is the time to build hamburger stands and souvenir stores. And, you know, their economy is not very good there.
 
 [02:20:18] Art Bell:  
 Uh-huh.
@@ -2138,7 +2144,7 @@ When I was about 13 years old, I was going to sleep in my bedroom, and I think I
 You're sure you weren't having a nightmare?
 
 [02:51:52] Caller 8:  
-Well, I don't really know. I mean I was standing in the middle of the room and it was very real and I couldn't sleep for about a week. I mean it was really still freaks me out to this day. And about a year later, my sister was murdered. And it's like the day she died, actually my mother was working and she's working in her office and like the front window of her office, like a dove just flew right into it and died. And it's like I don't know if those things could possibly be connected, but because of those incidents, I spent many many nights in cemeteries and places like that. So I thought I would call. I never really knew anything about the Mothman prophecies until like this week when I saw some movie stuff on TV. I really didn't know what it was about till I started listening to your show, so I was just kind of curious.
+Well, I don't really know. I mean I was standing in the middle of the room and it was very real and I couldn't sleep for about a week. I mean it was really still freaks me out to this day. And about a year later, my sister was murdered. And it's like the day she died, actually my mother was working and she's working in her office and like the front window of her office, like a dove just flew right into it and died. And it's like I don't know if those things could possibly be connected, but because of those incidents, I spent many many nights in cemeteries and places like that. So I thought I would call. I never really knew anything about the Mothman prophecies until like this week when I saw some movie stuff on TV. I really didn't know what it was about till I started listening to your show, so I was just kind of curious what you're doing.
 
 [02:52:33] Art Bell:  
 Well, we live in a really strange world, sir. Thank you very much. On the day my father died, a bat landed on our porch and just stayed there. I mean, this is a sunny, summer, desert, hot day, and the day my father died, which was not long ago, a bat landed and just stayed. We finally removed him by hand and put him in a shaded place, and he flew off at night. But such thing has never happened before. He just landed on our porch and stayed. We live in a strange world, don't we, John?
