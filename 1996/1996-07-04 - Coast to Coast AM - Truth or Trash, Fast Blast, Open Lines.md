@@ -1985,10 +1985,10 @@ And at that time, they were drafting celebrities from Hollywood, you know, and t
 Sure.
 
 [01:30:54] Caller 56 (David):  
-And this happened to Mickey Rooney. Okay. He found himself in basic training, and he ran afoul of this officer, young lieutenant or whatever, that had a dislike for celebrities. He thought they were smart, whatnots, you know, and all that. So, gave a pretty bad time. So, they went through basic training and all this, and this officer put Mickey Rooney in charge of the latrines. So, come the day of the big inspection, you know, and the general and their whatever colonels and the lieutenant and all that. Mickey Rooney had cleaned up the bathroom, and the last one, the one that he stood by, he got himself a jar of peanut butter and took some and smeared it on the inside of the pot. You
+And this happened to Mickey Rooney. Okay. He found himself in basic training, and he ran afoul of this officer, young lieutenant or whatever, that had a dislike for celebrities. He thought they were smart, whatnots, you know, and all that. So, gave a pretty bad time. So, they went through basic training and all this, and this officer put Mickey Rooney in charge of the latrines. So, come the day of the big inspection, you know, and the general and their whatever colonels and the lieutenant and all that. Mickey Rooney had cleaned up the bathroom, and the last one, the one that he stood by, he got himself a jar of peanut butter and took some and smeared it on the inside of the pot, you know.
 
 [01:31:42] Art Bell:  
-Know. Oh, jeez.
+Oh, jeez.
 
 [01:31:45] Caller 56 (David):  
 So here comes the lieutenant and everybody, and he lifted the lid up, and the lieutenant looked down and said, "Private Rooney, what is this?" Mickey Rooney leaned down, stuck his finger in it, licked his lips. I think it's bleep, sir.
