@@ -2225,7 +2225,7 @@ Oh yes, as a matter of fact, that's exactly right. It is an experiment, and we'l
 A number of people have done this successfully, but what I highly recommend is that they get a sample copy of my journal, which has the patents in there printed in their entirety, showing the construction of the cells and so forth.
 
 [01:51:23] Art Bell:  
-All right, but basically, here's the facts that I've got. It says Wayne says you can use two nickels, one glass of H2O water, baking soda, a two to nine volt battery, and this. The faxer says DJ in LA, listening to KBC. This will eventually heat up to thousands of degrees. True or false?
+All right, but basically, here's the facts that I've got. It says Wayne says you can use two nickels, one glass of H2O water, baking soda, a two to nine volt battery, and this. The faxer says DJ in LA, listening to KABC. This will eventually heat up to thousands of degrees. True or false?
 
 [01:51:44] Wayne Green:  
 Will heat up more than the in other words, you'll get more heat out of it than the current that's going in. But with nickels, they are so large, and it takes oh probably two or three weeks before you will get the effect. What they find is that if they use powdered nickel or thin sheets of nickel, that they get the effect much faster.
