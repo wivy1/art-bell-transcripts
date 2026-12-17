@@ -318,7 +318,7 @@ Absolutely, or you got to have some sponsors.
 And then, even if you win, you're barely covering your entrance fee or something, right?
 
 [00:19:47] Jennifer LaVoie:  
-Yeah, I mean, the winning team probably walked away with maybe $5,000, which is you know nothing. You know, plus you got to talk. Plus you got to think of all the time that you're spending training that you're not working. So I mean, you're not making any money. But you know, it's just for the love of the sport.
+Yeah, I mean, the winning team probably walked away with maybe $5,000, which is you know nothing. You know, plus you got to talk- plus you got to think of all the time that you're spending training that you're not working. So I mean, you're not making any money. But you know, it's just for the love of the sport.
 
 [00:20:07] Art Bell:  
 Love of the sport.
@@ -339,25 +339,25 @@ It is, and we are talking with Eco-Challenge team, or at least a part of the tea
 Hello.
 
 [00:23:55] Art Bell:  
-Oh, good, you're both still there. Hallelujah. We lost Danelle Folta, unfortunately, to cell phone hell, I just disconnected. All right, you know, when every all the teams were gathering, I think I have a pretty good question. These were a lot of them. Some were amateurs, but most were world class athletes, and even the amateurs were really built up, ready. Amateurs been working for a long time. They must have like looked over at you getting your boat ready and gone. Cool, playmates. That's really nice. But in this race, give me a break. You know, there must have been a lot of that, right?
+Oh, good, you're both still there. Hallelujah. We lost Danelle Folta, unfortunately, to cell phone hell, I just disconnected. All right, you know, when every- all the teams were gathering, I think I have a pretty good question. These were a lot of them. Some were amateurs, but most were world-class athletes, and even the amateurs were really built up, ready. Amateurs been working for a long time. They must have like looked over at you getting your boat ready and gone, "Cool, playmates. That's really nice. But in this race, give me a break." You know, there must have been a lot of that, right?
 
 [00:24:34] Jennifer LaVoie:  
-Yeah, that started way before that we were in our boats.
+Yeah, that started way before we were in our boats.
 
 [00:24:37] Kalin Olson:  
 Yeah, people knew we were coming before the race even. Before we even got to Borneo, so they were all over the website.
 
 [00:24:43] Art Bell:  
-So another, they were laughing for long before they actually saw you.
+So they were laughing for long before they actually saw you.
 
 [00:24:47] Jennifer LaVoie:  
-Yeah. Oh yeah. And it was kind of it kind of made us mad though. We were like you know hey, you know we're here racing just like you are, and I think a lot of teams were you know chuckling and laughing. I mean like right to our faces.
+Yeah. Oh yeah. And it was kind of it kind of made us mad though. We were like you know hey, you know we're here racing just like you are, and I think a lot of teams were you know chuckling and laughing. I mean, it was like right to our faces.
 
 [00:25:03] Art Bell:  
 Well, they would probably say with you, but we both know it. We both know. We both know it was at you. We all know.
 
 [00:25:12] Jennifer LaVoie:  
-You know what's funny though? Those same people that were laughing when we crossed the finish line, they were like, "We're so proud of you."
+You know what's funny though? Those same people that were laughing, when we crossed the finish line, they were like, "We're so proud of you."
 
 [00:25:19] Art Bell:  
 Aha.
