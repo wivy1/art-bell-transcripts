@@ -40,13 +40,13 @@ Oh, and this-just in, as they say. Some New Mexicans say it's the weirdest thing
 As you can see, in the first half hour, I didn't have to touch the national news; didn't even have to touch it. And I have, I've still not made my way through all you should know. At any rate, we're going to break at the half hour, and we're going to begin taking calls. So if you have something urgent, important to get on the air, we're going to recite the numbers in a moment. You're going to want to listen carefully because they're a little different on the weekend. From the high desert, the soggy, rain-ridden high desert. This is Coast to Coast AM. I'm Art Bell.
 
 [00:22:42] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903, from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [00:23:23] Art Bell:  
 It is good morning, everybody. Listen, we just got this from Charles. I mentioned it to you, and here it is, Art. Just in time for Coast to Coast AM returns to KFI, Los Angeles. The Los Angeles Times reported Sunday a very large creature weighing 400 to 600 pounds had entered the Simi Valley area and crossed the freeway near a pasture to California 23. The terrestrial creature was leaving saucer-sized paw prints, saucer-sized between Simi Valley and Moorpark, northwest of Los Angeles, consisting of four toes, six inches long. An animal resembling a lion had been seen by numerous residents there. So, something going on in Southern California. Creatures everywhere. Whatever in the hell it is in the Simi Valley area, it's been ruled out as being, for example, a quote freakishly overgrown mountain lion. End quote. They don't know what it is, but it's something big. It's disrupting people's evening walk in the Simi Valley area. So, I mean, who'd be out walking in the rain like we're having right now, right? But maybe. And can you imagine being out there and hearing this giant squish, squish, squish, whatever the hell it is, walking toward you, and there you are, nothing but a Simi Valley potato chip. First-time caller line, you're on the air. Hello.
 
 [00:25:13] Caller 1:  
-Hi, Art, I'm told y'all had these funny feelings that something major's going to happen.
+Hi, Art. I'll tell you, I have these funny feelings that something major's going to happen.
 
 [00:25:19] Art Bell:  
 You have a feeling something major bad or what?
@@ -130,7 +130,7 @@ Whether he did it, whether they did or not, nobody knows. But any rate, he got o
 And?
 
 [00:28:52] Caller 2 (Stephen):  
-And back in Atlanta, she decided to get back in her car, and this is the amazing part: she decided to get back in her car with her granddaughter, and they went and they tried to find the small animal that had this orange reflective collar on it. Art, they found this little eight-week-old kitty in the median, stuck in between two little poles, and that cat. Now this is really gonna knock you out. They got they held the number on the tag, a telephone number on the tag, and as evidently the guy's pager. This guy finally called him back and said, "Why are you paging my number?" And asked, and they asked, "Sir, do you own a small six- to eight-week-old kitten?"
+And back in Atlanta, she decided to get back in her car, and this is the amazing part: she decided to get back in her car with her granddaughter, and they went and they tried to find the small animal that had this orange reflective collar on it. Art, they found this little eight-week-old kitty in the median, stuck in between two little poles, and that cat. Now this is really gonna knock you out. They got they held the number on the tag, a telephone number on the tag, and it was evidently the guy's pager. This guy finally called him back and said, "Why are you paging my number?" And asked, and they asked, "Sir, do you own a small six- to eight-week-old kitten?"
 
 [00:29:42] Art Bell:  
 Was it his?
@@ -184,7 +184,7 @@ Or how about on the critics of your movie? You could have said, "Well, Charlton 
 All right, thanks. Oh no, well, international line, you're on the air. Good morning.
 
 [00:31:49] Caller 4:  
-Hey, Art, I was calling about the satellite I want to report it a couple months back.
+Hey, Art, I was calling about the satellite, the one I reported a couple months back.
 
 [00:31:54] Art Bell:  
 What satellite?
@@ -376,7 +376,7 @@ Yeah, I hope they look into it and they find out what really happened. Reason I 
 Well -
 
 [00:38:50] Caller 8 (Jeff):  
-Special effects on that were quite effective, and
+Special effects on that were quite effective, and -
 
 [00:38:52] Art Bell:  
 They were quite good, and it won, I believe, in Great Britain recently for special effects, and we'll have to see what happens.
@@ -454,7 +454,7 @@ Okay, thank you. I don't think so either. I just but I did like The Day After To
 Well, it was. I hope it was a warning to a lot of people. It was obviously perhaps a bit extreme, and the time because it was a movie. It was just two hours, so you had to pack everything into two hours. So yes, the time frame obviously was, you know, squished, but it should have served as a warning. And if that didn't serve as warning, then the headlines that we're getting every single day, many like the ones I just read tonight, that ought to be a warning to you all. There's a change underway. If there's anything constant, it's change, and baby, it's moving right now. All right, coming up at the top of the hour, just very few moments, we're gonna have Russell Targ. He was in the official U.S. government remote viewing program, a pioneer in many applications, and he knows a lot about stuff psychic.
 
 [00:44:54] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:35] Art Bell:  
 There is so much wisdom in that song. Good morning, everybody. Coming up, Russell Targ is a physicist and author who was a pioneer in the development of the laser and laser applications-that's hardware stuff, serious hardware stuff. He was also co-founder of the previously secret Stanford Research Institute's investigation into psychic abilities back in the 1970s and '80s. His work in this new area called remote viewing was published in Nature, the magazine Nature, the Proceedings of the Institute of Electrical and Electronics Engineers, IEEE, and the Proceedings of the American Association for the Advancement of Science. Russell did graduate work in physics at Columbia University, and is co-author of six books dealing with the scientific investigation of psychic abilities. In 1997, he retired from Lockheed Martin Missile and Space Company as a senior staff scientist. He now pursues ESP research in Palo Alto, California, and is also publishing special editions of classic books into psychic research. Now, it's going to be very interesting to ask him about the story we read a little while ago about what's going on at Princeton. Now, in this consciousness experiment, we now know that once again, the needle just went off the chart just before the earthquake that produced the tragic tsunami. So we're beginning to get a lot of history under our belt with this. It's beginning to get to be very impressive. Russell Targ. Russell Targ, welcome back to the program.
@@ -532,7 +532,7 @@ The criticism that's been made by a number of parapsychologists, and Dick Bierma
 All right. Well, those who do remote viewing claim a more disciplined science, very much more disciplined science. And so, where were the remote viewers on 9/11?
 
 [00:53:53] Russell Targ:  
-Well, it's hard for a remote viewer to be continually
+Well, it's hard for a remote viewer to be continually -
 
 [00:53:59] Art Bell:  
 Scanning.
@@ -556,7 +556,7 @@ When the government said, "You guys have been doing good work for 25 years since
 You think that statement's still valid today?
 
 [00:54:43] Russell Targ:  
-No, I think that
+No, I think that -
 
 [00:54:44] Art Bell:  
 Not having any enemies?
@@ -613,7 +613,7 @@ My God, that's a hit, all right.
 And we wound up standing in the well of the House of Representatives defending our program because the House Intelligence Committee, House Committee on Intelligence Oversight, felt that there was no way some psychics in California could have that intelligence, unless there was some kind of security leak.
 
 [00:59:19] Art Bell:  
-All right. Well,
+All right. Well -
 
 [00:59:20] Russell Targ:  
 In fact, no leak was found, of course.
@@ -670,7 +670,7 @@ But I certainly agree that the whole country is picking up on the importance and
 Sure.
 
 [01:03:30] Russell Targ:  
-And then the following year, so last year, I looked again before I was on your show, and there were 160,000, and I thought that was astonishing. So I looked again today, and there's 365,000
+And then the following year, so last year, I looked again before I was on your show, and there were 160,000, and I thought that was astonishing. So I looked again today, and there's 365,000 -
 
 [01:03:44] Art Bell:  
 Yes.
@@ -688,7 +688,7 @@ So you have a doubling time of a year. So if you find a way to invest money in p
 All right, hold it right there. We'll be right back. Russell Targ is my guest. From the High Desert, which is turning green with all the rain. I'm Art Bell.
 
 [01:06:30] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:07:11] Art Bell:  
 You know, not everybody wants to know about the future. I, for example, don't really want to know. I mean, in a way, I do, and I have feelings about it, and I even have concerns, even worries about it. But I'm not sure that I want to know for sure. How about you?
@@ -706,7 +706,7 @@ Wow.
 We've now brought it back through a brand new issue of Mind-Reach, talking about the classified stuff that we had done for the CIA for the first time, and it describes the classified applications that you and I were just talking about.
 
 [01:08:57] Art Bell:  
-But while out of print, that thing went for a hundred and a half?
+But while out of print, that thing went for $150?
 
 [01:09:00] Russell Targ:  
 Yes.
@@ -766,19 +766,19 @@ All right, as I understand remote viewing, it really time is not really a factor
 That's why we say it's a non-local ability.
 
 [01:13:55] Art Bell:  
-Okay,
+Okay.
 
 [01:13:55] Russell Targ:  
 Non-locality says that space and time simply don't matter. And the most important thing I can tell you about psychic ability is that it's no harder to describe an object across the planet than it is across the street. Similarly, there is no greater difficulty in describing what you will see in the paper tomorrow than there is in describing the object I'm holding in my hand.
 
 [01:14:24] Art Bell:  
-All right,
+All right.
 
 [01:14:25] Russell Targ:  
 And I have a description of how that works. So I'd like to give my website, which is `espresearch.com`.
 
 [01:14:32] Art Bell:  
-All right,
+All right.
 
 [01:14:34] Russell Targ:  
 I have a number of papers on my website to talk about how ESP works together with other things that I'm doing. So you can find Russell Targ at my website, `espresearch.com`.
@@ -832,7 +832,7 @@ Well, that certainly raises the worth of the ability to do this. Then, because t
 Well, I think that we have life saving opportunities. In the book, I was talking about Mind-Reach. I talk about an early experience where I was riding my motorcycle on a parkway in Palo Alto, where I live, and I began to worry as I would buzz along this high speed street. What would happen if there was a branch or board in the road? If I would hit a board at 40 miles an hour, I might crash. And I sort of began to worry about that. This is a nice open, clear road with nothing in it. But I began to slow down and slow down as I worried about this mythical board. And as I came around the corner, there was a board in front of me. But I was then going slowly enough so I could just bump over it instead of crashing.
 
 [01:19:32] Art Bell:  
-Yes,
+Yes.
 
 [01:19:33] Russell Targ:  
 So it's a way of making use of psychic abilities in your life, seeing within your future or in the distance, which is often the same thing, to actually enhance the quality of your life or avoid an accident. So the answer to your question, I believe, is yes-that you can use psychic abilities, you can use your precognitive abilities, to change an outcome that appears to you psychically. It's as though you move off the ordinary materialistic plane where we live, the ordinary real space-time plane, and get information and see the future. And if you're able to do that, if you can quiet your mind and look into the future, then you can make use of that information. If you don't quiet your mind, if you just bump along in the freeway and in the subway with the psychic noise and the physical noise, then you're going to be subject to ordinary causality, and whatever is going to happen will happen, and you don't have a lot of control. That's why all the disciplines that teach meditation say it's critical to take charge of your chattering mind and find out a way to quiet it, so that you can expand your awareness and take advantage of the opportunities that are right at hand.
@@ -862,13 +862,13 @@ Easier said than done, actually.
 Well, you're busy in the studio. There must be a half an hour during the day.
 
 [01:22:44] Art Bell:  
-Oh yes,
+Oh yes.
 
 [01:22:45] Russell Targ:  
 Where you can sit. Not to be disrespectful, but everybody has a half an hour where they can sit down and discover who they are.
 
 [01:22:54] Art Bell:  
-Absolutely,
+Absolutely.
 
 [01:22:55] Russell Targ:  
 And that's what's been asked for for millennia.
@@ -892,7 +892,7 @@ Yeah, and I'm sure theirs is too.
 I described that whole event with the NSA in Mind-Reach. It was the only place that's ever been described how Price was able to read the file folders. We wound up having a whole NSA investigation because they were furious.
 
 [01:25:36] Art Bell:  
-I'm sure
+I'm sure.
 
 [01:25:37] Russell Targ:  
 With the idea that the CIA would target psychics on a super secret code breaking facility in Virginia.
@@ -925,7 +925,7 @@ Let's talk about code breaking after the hour.
 All right, good. That's the way to do a tease. Code breaking after the hour. The NSA, the no such agency, folks. I just, I don't know. Humor doesn't seem like the right word. Alerted, horrified, and many other words that I probably ought not use. All right, everybody. We'll take a break from the high desert, the high green desert. This is Coast to Coast AM, raging through the night this night with Russell Targ.
 
 [01:28:17] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:28:58] Art Bell:  
 It is. Whoever's in charge of the server that serves up the Fast Blast questions. Let me inform you that it's blown up. It's not working. Too many questions, I suspect, for Russell Targ. I'm sure we'll get that repaired and back online shortly. But we have a lot of notches in our "let's take down a server" quest here on Coast to Coast AM. Russell Targ is my guest, and he's a real McCoy. He goes way back. The original program, the whole remote viewing thing, it's as real as a heart attack. We're going to talk about code breaking and the NSA in a moment. Once again, Russell Targ, and I think the subject was code breaking.
@@ -964,7 +964,7 @@ I see.
 It'll be actually easier through the website than through my. You understand.
 
 [01:30:42] Art Bell:  
-So there's a submission place on the website, they can click on and just send off email
+So there's a submission place on the website, they can click on and just send off email.
 
 [01:30:47] Russell Targ:  
 And send me a whole letter.
@@ -1006,7 +1006,7 @@ Uh-huh.
 But that idea trickled up, and we gave many briefings. Trickled up the line at NSA, and they were worried about having us actually look at their code because their code is so secret.
 
 [01:32:13] Art Bell:  
-Yes,
+Yes.
 
 [01:32:14] Russell Targ:  
 They didn't want some psychics in California to see it. Obviously, what could be sillier than that? So I had a good proposal for them. I said, "Why don't you put your, give us a paragraph of coded message, put it in a sealed envelope inside of a top secret envelope, and send it into the SRI security system for us to hold but not open." And we, because of our remote viewing, all had top secret clearances. So this is a appropriate thing to do. Just write out a paragraph in your best cipher, send it into the security people at SRI, and we will tell you what's in the envelope, and we don't even have to open your silly envelope.
@@ -1042,7 +1042,7 @@ But to be right two thirds of the time about specific events is so astronomicall
 No, sir. We're not talking about chance at all.
 
 [01:36:34] Art Bell:  
-Oh, obviously,
+Oh, obviously.
 
 [01:36:35] Russell Targ:  
 Because people give remarkably accurate descriptions of places, events.
@@ -1087,7 +1087,7 @@ You would hope so. That people don't, that researchers don't believe in ESP. The
 Yes.
 
 [01:43:23] Russell Targ:  
-So if I can just get the person to suspend their disbelief,
+So if I can just get the person to suspend their disbelief -
 
 [01:43:27] Art Bell:  
 Right.
@@ -1117,7 +1117,7 @@ So it's a kind of head in the sand ostrich posture that prevents people from inv
 All right, let's try it from this angle. Let's try it from the pure science angle. Russell, do you think there's a time when physics, hard physics, when hard science will stumble into the realm of remote viewing or into the area? Perhaps as we approach this new age of quantum everything, there's going to be a point where science and the metaphysical are going to meet. What do you think, Russell?
 
 [01:46:19] Russell Targ:  
-I think that there will be. I think that psychic abilities. Well, a number of years ago, working, I had a theory for psychic functioning together with physicist Elizabeth Rauscher, that we published, and that's on my website `espresearch.com`, where we talk about a physical model for how psychic ability works and how it can be made compatible, how it is compatible with the rest of relativity theory and quantum physics, without breaking any laws. That a psychic functioning, the mathematic. I so took a breath to figure out where the mathematician Minkowski described a space-time that allows psychic functioning, and on my website `espresearch.com`, I talk about this complex spacetime in which there is non-local connection of awareness, where you have direct apprehension of the future and of the distance without violating any physics. So I think that there will be. This may not be the right answer, but it's a. The answer will look something like the one that we describe, because we don't violate any physical laws, and the very simple mathematical construction allows you to expand your awareness into the distance and into the future, in a way that would be expected if we live in a complex spacetime.
+I think that there will be. I think that psychic abilities - Well, a number of years ago, working, I had a theory for psychic functioning together with physicist Elizabeth Rauscher, that we published, and that's on my website `espresearch.com`, where we talk about a physical model for how psychic ability works and how it can be made compatible, how it is compatible with the rest of relativity theory and quantum physics, without breaking any laws. That a psychic functioning, the mathematic. I sort of took a breath to figure out where the mathematician Minkowski described a space-time that allows psychic functioning, and on my website `espresearch.com`, I talk about this complex spacetime in which there is non-local connection of awareness, where you have direct apprehension of the future and of the distance without violating any physics. So I think that there will be. This may not be the right answer, but it's a. The answer will look something like the one that we describe, because we don't violate any physical laws, and the very simple mathematical construction allows you to expand your awareness into the distance and into the future, in a way that would be expected if we live in a complex spacetime.
 
 [01:47:56] Art Bell:  
 I guess what I'm talking about is something so physical a meter, for example, measuring energy in some realm that we have not yet measured, that would begin to register when somebody like yourself or some other remote viewer were doing their thing. Some, let me think about this, and the break's coming up. Let's go ahead and take the break. We'll be right back.
@@ -1129,10 +1129,10 @@ Subscribe to the After Dark newsletter online at `www.coasttocoastam.com`. Just 
 From the high desert, you're listening to Coast to Coast AM. I'm Art Bell.
 
 [01:50:24] Ross Mitchell:  
-To talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:51:06] Art Bell:  
-Remote viewers use the term "non-local mind." You know, I do predictions at the end and beginning of every new year as this program progresses, and " non-local mind" and the work going on at Princeton. If I'm marking that, I'll tell you what it'd be a big ding, ding, ding. I'm told remote viewing can do practical things, you know. That's always one of the challenges that the American public brings up instantly. If my little messenger service here were working, I'd be getting a million of them right now. You know why? Okay, well, why not hit the lottery? Well, they have. Why not predict the stock market and make a gazillion dollars? Well, they have. The truth is, they have done all of that, and so I've always wondered. Apparently, then there is no sort of cosmic ethical barrier against doing those kinds of, you know, personal profit things, Russell.
+Remote viewers use the term "non-local mind." You know, I do predictions at the end and beginning of every new year as this program progresses, and "non-local mind" and the work going on at Princeton. If I'm marking that, I'll tell you what it'd be a big ding, ding, ding. I'm told remote viewing can do practical things, you know. That's always one of the challenges that the American public brings up instantly. If my little messenger service here were working, I'd be getting a million of them right now. You know why? Okay, well, why not hit the lottery? Well, they have. Why not predict the stock market and make a gazillion dollars? Well, they have. The truth is, they have done all of that, and so I've always wondered. Apparently, then there is no sort of cosmic ethical barrier against doing those kinds of, you know, personal profit things, Russell.
 
 [01:52:28] Russell Targ:  
 I had several inquiries about that, also about stocks and personal gain. We have done that. That can be done. In fact, my interest, I mentioned you before, is to change the paradigm. And publishing books isn't going to do that, in my opinion. But if we make gazillion dollars, that will definitely get people attention in 21st century America.
@@ -1159,7 +1159,7 @@ I want to just very briefly invite experienced, trained remote viewers to send m
 By all means, I'm sure you'll get plenty of response. But my question was about a cosmic ethical barrier. In other words, is there any? Is there no limit to what can be done, both on the positive end, the negative side? What some people might consider the negative side-personal gain-some people might consider that sort of a beyond some sort of ethical line for all of this. But apparently, there is no such line. Is that right?
 
 [01:54:40] Russell Targ:  
-It's the same line that limits your ethical behavior in any other way, that is there ethics that limit whether you go out and beat somebody up and rob them. That I'm six and a half feet tall, I could go up out down the street and beat somebody up and rob her. I don't do that because
+It's the same line that limits your ethical behavior in any other way, that is there ethics that limit whether you go out and beat somebody up and rob them. That I'm six and a half feet tall, I could go up out down the street and beat somebody up and rob her. I don't do that because -
 
 [01:55:00] Art Bell:  
 But there's no such -
@@ -1180,7 +1180,7 @@ Yes, but in the process itself, there is no such limit. The only limit is your o
 People are able to look into the future. For example, one of the questions that I had on my email is, "Can you use? Can I use this to see my girlfriend undressed?" The typical remote viewing. Pat Price was asked that question frequently because he was such a prodigious remote viewer.
 
 [01:55:32] Art Bell:  
-Yes,
+Yes.
 
 [01:55:32] Russell Targ:  
 He said, if I can focus my attention anywhere on the universe, why would I want to look into your bedroom? I can have any experience visually that I want to have. Why would I want to see you undressed? And I think that that's an appropriate answer.
@@ -1192,7 +1192,7 @@ Well, for some, but on the other hand, there might be some that would go. I mean
 I think the thing becomes self-limiting in that as people discover that they are non-local awareness. They discover that they're able to focus their attention into the distance and into the future, and are not limited by ordinary space-time, then it breeds a kind of ethical use. It's not that they won't do remote viewing anymore; it's that they are aware that they live in a different kind of world than they had been before.
 
 [01:56:38] Art Bell:  
-That said, Russell,
+That said, Russell -
 
 [01:56:39] Russell Targ:  
 And they will tend not to misuse the ability.
@@ -1228,13 +1228,13 @@ Not when she's behind the wheel. No.
 So there's a whole literature of people talking about sex on the astral plane, and that's not what we did at SRI, because we were always concerned that we didn't want someone to have a bad experience. But there is no doubt that as you move your awareness into space time, that you can have a strong interaction with a distant person.
 
 [01:59:12] Art Bell:  
-Well,
+Well -
 
 [01:59:12] Russell Targ:  
 And there's a significant literature about that.
 
 [01:59:16] Art Bell:  
-As you quiet your mind to do remote viewing,
+As you quiet your mind to do remote viewing -
 
 [01:59:19] Russell Targ:  
 Generally that works better with consenting adults.
@@ -1246,7 +1246,7 @@ I'm with you. As you quiet your mind for remote viewing, is an OBE sort of right
 Yes, if you are comfortable with that experience, if you are comfortable with the remote viewing practice, you can then bring. In fact, that's what remote viewers do. That's what the various trainers have you do as you bring more and more of your sensory apparatus into the fore: your sense of smell, your sense of taste, your sense of touch-you get more and more involved at the distant location, and then eventually you can begin to interact with a person at the distant location.
 
 [02:00:13] Art Bell:  
-All right, this is a question that I once asked Ed Dames, but I think it's absolutely relevant to ask you this too. As I mean, you were at the top of the pyramid of the training of remote viewers in America, but as the pyramid now expands, and when it finally gets to the point where perhaps even millions and millions of people are remote viewing, Russell, then
+All right, this is a question that I once asked Ed Dames, but I think it's absolutely relevant to ask you this too. As I mean, you were at the top of the pyramid of the training of remote viewers in America, but as the pyramid now expands, and when it finally gets to the point where perhaps even millions and millions of people are remote viewing, Russell, then -
 
 [02:00:37] Russell Targ:  
 Finally Michio Kaku will catch on. The scientists will be the last ones, but when their kids come home from school, you see, you know, I've learned to be a remote viewer. Then the scientists will begin to listen.
@@ -1273,7 +1273,7 @@ Well, the transcendental meditators have claimed for a long time that there is d
 I'm aware of it. Yeah.
 
 [02:03:47] Russell Targ:  
-So what indicates is that a large number of coherent experience meditators can affect the violent nature of the community.
+So what it indicates is that a large number of coherent, experienced meditators can affect the violent nature of the community.
 
 [02:03:57] Art Bell:  
 We're talking about remote influencing now. To be fair, right?
@@ -1291,13 +1291,13 @@ I don't know the experiment that you've done.
 You don't. Oh, no kidding. Years ago, just for the fun of it, because I was fairly young then and stupider than I am now, I asked millions of people on a number of occasions to try and make rain, for example, in areas where there was no rain and no forecast of rain, and they were dry and they were desperate, and by God, we made rain within hours.
 
 [02:04:41] Russell Targ:  
-You've just done it. Just started rain like hell right here in California, where I'm sitting in California.
+You've just done it. It just started to rain like hell right here in California, where I'm sitting in California.
 
 [02:04:46] Art Bell:  
 Anyway, we did this about nine different times with a scary amount of success. So much so that I slowed up and stopped, and I said, "You know what? This seems like to me it's real." And I don't know what we're doing. I don't know what we're tampering with. I don't know what the possibilities are for a mistake. We're going to think long and hard before we do this again. I'm still thinking long and really hard about it.
 
 [02:05:10] Russell Targ:  
-I think that that's wise. I have not been involved with the just mental influence, except on the healing side. But I think trying to change the universe with your thought is a risky thing to do. Except the very first experiment that Hal Puthoff did at the SRI program, one that we describe in detail in Mind-Reach, a very strong experiment that Ingo Swann did was to change the behavior of a magnetometer buried in a vault at Stanford Research at Stanford University.
+I think that that's wise. I have not been involved with the distant mental influence, except on the healing side. But I think trying to change the universe with your thought is a risky thing to do. Except the very first experiment that Hal Puthoff did at the SRI program, one that we describe in detail in Mind-Reach, a very strong experiment that Ingo Swann did was to change the behavior of a magnetometer buried in a vault at Stanford Research at Stanford University.
 
 [02:05:47] Art Bell:  
 That would be very impressive. Did he?
@@ -1327,7 +1327,7 @@ And if we create another significant stock market adventure, people will get the
 All right, dumb question. If you were able to instruct enough people to predict what was going to happen in the stock market, and it got out of control. Russell, it would bring down Wall Street. You couldn't have that many people.
 
 [02:08:23] Russell Targ:  
-Well, there's a danger that it would pull the market. When we were doing this in
+Well, there's a danger that it would pull the market. When we were doing this in -
 
 [02:08:28] Art Bell:  
 Yeah.
@@ -1357,7 +1357,7 @@ And doing it twice as frequently meant that our remote viewer did not get the fe
 All right, hold it right there, Russell. Well, maybe it was what you just described, and maybe it was that cosmic ethical barrier that I suggested might be there, but it would seem not, which would mean that remote viewing could be used for virtually anything. But I think if you listen carefully to what Russell said, he said pretty much to get there, to quiet your mind sufficiently to be able to do it, you would have to become, in essence, a better person. So the likelihood for evil doings is low. I'm Art Bell.
 
 [02:12:14] Ross Mitchell:  
-Wanna take a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:12:55] Art Bell:  
 It is, and certainly we are very different than what you hear in the rest of the talk radio national media. I mean, when you think about it, there's really nothing like Coast to Coast AM, is there? Or even close. This is sort of the only one dealing with what it deals with at this sort of national scale. That's all there is to it. That's what you're listening to. Want to touch on the subject of UFOs for just a moment, in two ways. One to remind you, all of you, that there's going to be something very unusual that occurs on the ABC television network this Thursday. It's going to be a two-hour special by Peter Jennings on the subject of UFOs. It promises to be, it's advertised to be, a serious look at the subject by a major network. And if it turns out to be that, then it's you know the first time that that's happened in all of my memory, and it's a very very serious event. So it's between what 8 and 10 o'clock? That's prime time, by a major network, ABC. This coming Thursday, you don't want to miss that. Definitely, don't want to miss that. Russell, welcome back. That you know, in the ufology field, boy, that's a big step. Do you think anything like that might occur for remote viewers, or in fact, the whole psychic world? Some investigation at that level, you know, two hours of prime time network stuff would be big.
@@ -1477,7 +1477,7 @@ Well, to find a remote viewing teacher, I would go to the website for the Intern
 But you've looked over what they do, and you would recommend it.
 
 [02:26:21] Russell Targ:  
-That's right. Paul Smith is a very is one of them is very experienced remote viewing teacher. Lyn Buchanan is another one. They're both out of the army,
+That's right. Paul Smith is one of them, is a very experienced remote viewing teacher. Lyn Buchanan is another one. They're both out of the army,
 
 [02:26:31] Art Bell:  
 Sure.
@@ -1522,7 +1522,7 @@ Sure, I'm with you there, but it does seem awfully convincing when you listen to
 Well, I think that Ian Stevenson's work is the very best with young children who give very detailed descriptions of previous lives and how they died, and sometimes even the murderer can be found in the contemporary time. They describe where the money is hidden of their previous lives. They can play an instrument that they played in the previous life.
 
 [02:30:37] Art Bell:  
-Yes,
+Yes.
 
 [02:30:38] Russell Targ:  
 The great body of Stevenson's work is quite convincing that some aspect does persevere.
@@ -1549,25 +1549,25 @@ Can't help but be a better world because we will understand more about it. Perha
 Understanding is power. All right, Russell, hold on. Bottom of the hour from the High Desert, the Green High Desert in the middle of the night. This is Coast to Coast AM.
 
 [02:34:08] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies. Call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:35:01] Art Bell:  
-It is. Russell Targ - a very good way to describe him is as you know, right up there at the very top. Ingo perhaps up at the top, and then there's Russell of remote viewers in the nation, actually, in the world, and we've got them here on the line. So, if you have a question, come on ahead. It's very interesting, actually. Russell Targ describes remote viewing exactly as I would imagine it to be. Not connected with God, not "not" connected with God. Something that we've always had. Something that doesn't have a real line or an ethical barrier, as so many people suggest, except that the process of quieting your mind perhaps makes you a more introspective person, but other than that, it's just an ability. Could be used for good, could be used for bad. Isn't under the control of God or the devil or anybody else, but just is. And that'll probably be the best way, you know, to sell it to the other scientists. Russell, welcome back.
+It is. Russell Targ - a very good way to describe him is as you know, right up there at the very top. Ingo perhaps up at the top, and then there's Russell of remote viewers in the nation, actually, in the world, and we've got him here on the line. So, if you have a question, come on ahead. It's very interesting, actually. Russell Targ describes remote viewing exactly as I would imagine it to be. Not connected with God, not "not" connected with God. Something that we've always had. Something that doesn't have a real line or an ethical barrier, as so many people suggest, except that the process of quieting your mind perhaps makes you a more introspective person, but other than that, it's just an ability. Could be used for good, could be used for bad. Isn't under the control of God or the devil or anybody else, but just is. And that'll probably be the best way, you know, to sell it to the other scientists. Russell, welcome back.
 
 [02:36:25] Russell Targ:  
 I'm happy to be here. Margaret Mead described psychic ability as something that every society knows exists, except in the Western world. She wrote the introduction to *Mind-Reach*, which was a very nice introduction for the field. And in the introduction, she said that in her investigations all over the world, psychic abilities play a part in every culture except the industrialized West, and it's obvious that it should be investigated. And she was very helpful in getting the Parapsychological Association into the American Association for the Advancement of Science. So Margaret Mead was a great ally, and we discuss the importance of psychic abilities and how to do it in our book Mind-Reach, which we've brought back. Mind-Reach was the very first book ever published on remote viewing.
 
 [02:37:21] Art Bell:  
-So anyway,
+So anyway -
 
 [02:37:22] Russell Targ:  
 We republished it.
 
 [02:37:22] Art Bell:  
-Yeah, it's back on `Amazon.com`, where it was 150 bucks. You said people were paying for it, and now all of a sudden it's out again.
+Yeah, it's back on `amazon.com`, where it was 150 bucks. You said people were paying for it, and now all of a sudden it's out again.
 
 [02:37:31] Russell Targ:  
-It had been a collector's item
+It had been a collector's item.
 
 [02:37:32] Art Bell:  
 Available now at a much what? What is the price?
@@ -1588,7 +1588,7 @@ Yes, yes, definitely a bargain. So tell people the title one more time. They're 
 Because Mind-Reach: Scientists Look at Psychic Abilities, and it's available on Amazon for the first time now in many years. It was the first - Hal Puthoff and I wrote the book Mind-Reach in the middle of the classified programs. We had all kinds of trouble getting it through CIA, Defense Intelligence Agency, but this was our view of what was going on. How you can use psychic abilities to look into the distance, look into the future, heal the sick, and diagnose illnesses. And it's worth saying before we go on that probably the easiest of all psychic abilities is diagnosing illnesses of distant people. The intuitive diagnosis is a place that many people get started in psychic research.
 
 [02:38:36] Art Bell:  
-All right. Do you often run into people like me? And when I say that, I'm saying
+All right. Do you often run into people like me? And when I say that, I'm saying -
 
 [02:38:42] Russell Targ:  
 No. You're one of a kind. I never run into people like you.
@@ -1600,7 +1600,7 @@ What I'm saying is, I don't know if I want to know the future. I don't know. I r
 Well, when we first-
 
 [02:39:01] Art Bell:  
-I'm not helping your effort here. I'm sorry, but
+I'm not helping your effort here. I'm sorry, but -
 
 [02:39:03] Russell Targ:  
 That's all right. When we were first doing research, Hal and I are both physicists, and we were not brought up to be psychic spies. But what we felt is that we're basically in favor of intelligence rather than ignorance, which is how we got working for the CIA. We thought that the information we could bring forward would be helpful, and although the CIA was not our favorite customer, we felt it was worthwhile and helpful to the country to provide information that could prevent the Cold War becoming a hot war. So, with regard to knowing the future or remaining ignorant, in general, I'm a unreconstructed scientist. If there's something to know, I would rather know it.
@@ -1633,7 +1633,7 @@ Well, transcendental meditation is a meditation has been taught for thousands of
 Is there any way on the radio you can instruct people quickly on how to remote view? It's not that easy, is it?
 
 [02:41:31] Russell Targ:  
-Well, it's a hard thing to do. It's requires again quieting your mind and becoming in touch with the first images that appear. Now, I'd again encourage people to buy Mind-Reach, where we talk about how to do remote viewing. We show what Pat Price and Hella Hammid did. Mind-Reach is a good place to start doing remote viewing, and my last-that's my first book, of course. The last one, Limitless Mind, gives step-by-step instructions on how to do remote viewing. So I'm shamelessly giving a plug for both books. But the answer to your caller's question is: you have to find a friend, have the friend put an object in a bag for you, and then look for surprising elements that come into your awareness.
+Well, it's a hard thing to do. It requires, again, quieting your mind and becoming in touch with the first images that appear. Now, I'd again encourage people to buy Mind-Reach, where we talk about how to do remote viewing. We show what Pat Price and Hella Hammid did. Mind-Reach is a good place to start doing remote viewing, and my last-that's my first book, of course. The last one, Limitless Mind, gives step-by-step instructions on how to do remote viewing. So I'm shamelessly giving a plug for both books. But the answer to your caller's question is: you have to find a friend, have the friend put an object in a bag for you, and then look for surprising elements that come into your awareness.
 
 [02:42:29] Art Bell:  
 Well, that's a pretty simple experiment, isn't it?
@@ -1669,7 +1669,7 @@ Well, I'm sure you'll figure.
 We'll look into it.
 
 [02:43:08] Caller 13:  
-Engineer,
+Engineer -
 
 [02:43:08] Art Bell:  
 I promise you, we'll look into it. All right.
@@ -1699,7 +1699,7 @@ Well, after five days, that'll be pretty much of a downer.
 Ha ha!
 
 [02:45:30] Russell Targ:  
-When you get your feedback,
+When you get your feedback.
 
 [02:45:32] Art Bell:  
 That's right. All right, west of the Rockies, you're on the air with Russell Targ. Hello.
@@ -1759,13 +1759,13 @@ That's my understanding. It's certainly the problem, but I think that competent 
 Well, speaking of people who forecast future calamities, we've got Ed Dames. Now he seems centered on forecasting future calamities. Any comments?
 
 [02:48:44] Russell Targ:  
-Well, Ed is a very experienced teacher. I take some exception. He has been saying for many years that his forecasting is 100 percent correct.
+Well, Ed is a very experienced teacher. I take some exception. He has been saying for many years that his forecasting is 100% correct.
 
 [02:48:55] Art Bell:  
-Well, qualifier, he said that when he's got a team together, a certain team, then it can approach 100 percent. It can be 100 percent correct. He said that, but only with respect to a team.
+Well, qualifier, he said that when he's got a team together, a certain team, then it can approach 100%. It can be 100% correct. He said that, but only with respect to a team.
 
 [02:49:09] Russell Targ:  
-But I don't know of he's on his show. No, I beg your pardon. On your show, he's made numerous forecasts which have not come correct again and again. He's forecast all kinds of calamities
+But I don't know of he's on his show. No, I beg your pardon. On your show, he's made numerous forecasts which have not come correct. Again and again, he's forecast all kinds of calamities -
 
 [02:49:23] Art Bell:  
 That haven't happened.
@@ -1795,7 +1795,7 @@ Come to mind.
 Yeah, well, I don't know about this North Korean thing. That's a little worrisome. I mean, his forecast was that there would be a detonation of a nuclear weapon on the Korean Peninsula, and I don't know. It's looking well. I, it's looking pretty probable.
 
 [02:50:56] Russell Targ:  
-Yeah,
+Yeah.
 
 [02:50:57] Art Bell:  
 I would say.
@@ -1813,7 +1813,7 @@ Anyway, let's -
 International line.
 
 [02:51:15] Russell Targ:  
-Yes,
+Yes.
 
 [02:51:16] Art Bell:  
 You're on the air with Russell Targ.
@@ -1825,7 +1825,7 @@ Hi there. I also can't hear the show on the radio.
 I'll take care of that. I'll bash this thing until it works.
 
 [02:51:24] Caller 15:  
-Okay. Yeah. Another viewer guest of yours a while back stated the reason why they canceled the program was that some people in government were worried about being psychically spied on and having some of their secrets revealed. So they kind of put a squash on it.
+Okay. Yeah. Another remote viewer guest of yours a while back stated the reason why they canceled the program was that some people in government were worried about being psychically spied on and having some of their secrets revealed. So they kind of put a squash on it.
 
 [02:51:45] Russell Targ:  
 I think the program was canceled '95 simply because the CIA got tired of taking heat and having people tease them about supporting psychics. That we were providing good information. That the best evidence for psychic functioning, in a certain sense, is that we had more than $20 million worth of financial support. The program went on for more than 20 years, simply doing remote viewing for the intelligence community. If we were not doing good work, we wouldn't get 20 years of funding. In my experience as a laser physicist, it's extremely unusual to get funding for three years, let alone 23 years. The fact that we had continuous funding from the same group of agencies for 23 years is extremely strong evidence that we were providing worthwhile information. Since they were all the agencies were taking heat from Congress and from other agencies for supporting us, and they supported us anyway, we obviously must have been providing them with some reason to do that.
