@@ -1360,7 +1360,7 @@ The other reason is political, and for people who've been listening to this enti
 All right, Richard, we will. I know where you're going, and we'll go there right after the break. We're up against clock here. Stay right there, Richard C. Hoagland is my guest. This is Coast to Coast AM.
 
 [03:08:15] Ross Mitchell:  
-Art Bell is taking your calls in the Kingdom of Nye, from east of the Rockies at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach our area code seven zero two seven two seven twelve twenty two. That's seven zero two seven two seven twelve twenty two. This is Coast to Coast AM with Art Bell. Now here again is Art.
+Art Bell is taking your calls in the Kingdom of Nye, from east of the Rockies at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222. That's 702-727-1222. This is Coast to Coast AM with Art Bell. Now here again is Art.
 
 [03:08:56] Art Bell:  
 Once again, here I am. Richard C. Hoagland is my guest remaining for this final half hour, and we're going to go to the phone shortly. Alaska, Hawaii, or Canada? Call area code 918-687-0404. Well, all right. Back now to Richard C. Hoagland, and obviously a series of difficulties and troubles going on, and it sounds as though you could use some help, Richard, and I think that's where you were going.
