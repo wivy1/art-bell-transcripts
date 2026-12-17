@@ -20,10 +20,10 @@ Hey, I'm also a ham operator. Talked to you. Let's see. Back in May, just want t
 You talked to me on ham radio.
 
 [00:08:58] Caller 1 (Michael):  
-Yeah, back in
+Yeah, back in May.
 
 [00:08:59] Art Bell:  
-May. In May, no kidding. Yeah. You know, I kind of remember.
+In May, no kidding. Yeah. You know, I kind of remember.
 
 [00:09:03] Caller 1 (Michael):  
 Yeah, there was a Dutch station on. We were sequencing. You came in there. It was it was kind of cool.
