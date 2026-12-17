@@ -372,7 +372,7 @@ Good night. All right. That's Stephanie from New York. Yeah, you know, after hea
 [00:18:44] Unknown Speaker 1:  
 Had to give, why did it have
 
-[00:19:55] Ross Mitchell:  
+[00:19:55] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from West of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:20:31] Art Bell:  
@@ -858,7 +858,7 @@ Up
 [00:41:12] Unknown Speaker 2:  
 From falling
 
-[00:41:44] Ross Mitchell:  
+[00:41:44] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:42:18] Art Bell:  
