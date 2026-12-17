@@ -1317,10 +1317,10 @@ Oh, they're out there.
 A lot of places. Yeah, they're.
 
 [01:27:20] Art Bell:  
-Oh, they're. Listen, it's figuring out how to call this doggone toll-free 800 line. That is the problem. I get email from all over the world every night. Again, folks, give it a try. Maybe you'll have to fool around with some numbers. Look on our website. Combine it all. Call the operator. Beg. It's a free call. The number is 800 from anywhere in the world. 800-893-0903.
+Oh, they're- listen, it's figuring out how to call this doggone toll-free 800 line that is the problem. I get email from all over the world every night. Again, folks, give it a try. Maybe you'll have to fool around with some numbers. Look on our website. Combine it all. Call the operator. Beg. It's a free call. The number is 800 from anywhere in the world. 800-893-0903.
 
 [01:27:46] Albert Taylor:  
-It would be great to get some calls from overseas because on the tour of the new book, I'm going to be going to England and Germany. As a matter of fact,
+It would be great to get some calls from overseas because on the tour of the new book, I'm going to be going to England and Germany, as a matter of fact.
 
 [01:27:53] Art Bell:  
 Are you really promoting it?
@@ -1329,10 +1329,10 @@ Are you really promoting it?
 Yes.
 
 [01:27:56] Art Bell:  
-Well, that's wonderful. So, is your new book technically then is not quite available?
+Well, that's wonderful. So, is your new book- technically, then, is not quite available?
 
 [01:28:02] Albert Taylor:  
-It's not available yet, and I'm working on it diligently. But I'm hoping by the definitely by the fall it will.
+It's not available yet, and I'm working on it diligently. But I'm hoping by the- definitely by the fall it will.
 
 [01:28:09] Art Bell:  
 You know, it doesn't matter. Your new book is going to be great, but the one they should be going after is Soul Traveler because-
@@ -1341,7 +1341,7 @@ You know, it doesn't matter. Your new book is going to be great, but the one the
 Definitely available now.
 
 [01:28:16] Art Bell:  
-Yeah, most of the people out there want to know how to do it, and that book lays it out.
+Yeah, most of the people out there want to know how to do it, and that book lays it out, doesn't it?
 
 [01:28:20] Albert Taylor:  
 Yes, it does. And it- what I did is in chapter 10 is dedicated solely on how to do it, what it means, what to look for, everything, road signs, everything, and it gives you several different techniques. And I get- I- after all this time, I have heard at least every one of the techniques has worked for somebody.
