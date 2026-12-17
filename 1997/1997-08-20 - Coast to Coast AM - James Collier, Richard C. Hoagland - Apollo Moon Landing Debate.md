@@ -1255,7 +1255,7 @@ All right, the phone number is far more important. Okay, 212-809-9090.
 Right, there's an eight hundred number for credit cards, which is 1-800. Really easy to remember: 888-9999.
 
 [01:29:03] Art Bell:  
-One eight hundred eight eight eight nine nine nine nine. That is easy,
+1-800-888-9999. That is easy,
 
 [01:29:06] James Collier:  
 And it costs twenty three bucks.
