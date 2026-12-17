@@ -2480,10 +2480,10 @@ Can you go to WebCrawler and just enter the keyword NASA and that'll take you th
 [02:25:00] Caller 27 (Nick):  
 Exactly.
 
-That's how I did it. All
+That's how I did it.
 
 [02:25:01] Art Bell:  
-Right. There you go. These long. These. I'm telling you, I let people give out web addresses, and it's, it's just almost impossible. I mean, it goes on and on and on and on. They've got to figure out an easier way to get addresses on the web.
+All right. There you go. These long. These. I'm telling you, I let people give out web addresses, and it's, it's just almost impossible. I mean, it goes on and on and on and on. They've got to figure out an easier way to get addresses on the web.
 
 [02:25:19] Caller 27 (Nick):  
 Oh yeah, definitely. They, they're just getting too long now. They got I mean almost thirty characters at least now. I know. And then they get longer and longer. You get files and stuff like that. I know. They'll shorten up eventually. Hey, what about that picture, though? I
