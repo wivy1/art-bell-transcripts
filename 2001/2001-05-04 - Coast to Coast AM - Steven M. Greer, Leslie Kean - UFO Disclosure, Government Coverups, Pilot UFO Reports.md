@@ -1289,13 +1289,13 @@ Well, I'm not sure what interview you're talking about. Tito?
 Tito.
 
 [02:26:50] Art Bell:  
-I'd- what interview with Tito?
+I'd... what interview with Tito?
 
 [02:26:52] Caller 13 (Joe):  
-They're having interviews with him over the Russian station, and that's what BBC said.
+They're having interviews with him over the Russian station. And that's what BBC said.
 
 [02:26:58] Art Bell:  
-Yes, I'm very well aware of that. But through the Russian station only, not through- My complaint is that we're not able to do it through NASA.
+Yes, I'm very well aware of that. But through the Russian station only, not through... my complaint is that we're not able to do it through NASA.
 
 [02:27:06] Caller 13 (Joe):  
 No, but I mean, can you get on with your satellite dish and hear the interviews and play them for the people?
@@ -1517,7 +1517,7 @@ Okay, give me as much as you can give me to help contact this person.
 Yeah, not a problem. The other thing I was suggesting, what personally I would really like to hear, is- it'd have to be a taped interview, but from Stephen Hawking. Some of his concepts on black holes, the ability to time travel, and things along those lines, I think would really fit in well.
 
 [02:38:09] Art Bell:  
-I would love to do that. As you might imagine, I would love to. There are certain problems, as you can imagine, with Stephen Hawking and doing interviews and so forth, but I would love to do that in whatever form it could be managed. If you follow me, first-time caller line, you're on the air. Cheerio.
+I would love to do that. As you might imagine, I would love to. There are certain problems, as you can imagine, with Stephen Hawking and doing interviews and so forth, but I would love to do that in whatever form it could be managed. If you follow me. First-time caller line, you're on the air. Cheerio.
 
 [02:38:28] Caller 17 (Amy):  
 Hi, Art, this is Amy up in Bellingham.
