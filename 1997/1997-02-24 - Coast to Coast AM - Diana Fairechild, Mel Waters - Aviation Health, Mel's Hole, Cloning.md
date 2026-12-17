@@ -5,16 +5,16 @@
 **Topics:** Aviation Health, Mel's Hole, Cloning  
 
 [00:00:31] Art Bell:  
-From the high desert in the Great American Southwest, I bid you all good evening, good morning, as the case may be, across all these many, many time zones from the Hawaiian and Tahitian island chains, all the way eastward across Flyover Country to the Caribbean and the U.S. Virgin Islands, south into South America, north to the pole, and worldwide on the internet. This is Coast to Coast AM. I'm Art Bell. Good morning. Cloning, cloning, cloning, cloning, cloning. We're going to be cloning. I've been listening to the news reports now since the news broke about cloning, and one thing is absolutely obvious to me of all the interviews of all the scientists I've seen in Scotland and elsewhere. All of them say yes, humans could be cloned. Yes, this is the technology. Yes, it's real. But they all say, but why would we want to do it? Oh my! So we will get to cloning tonight. As a matter of fact, here is our quick facts on the subject. Art. Here's a question to ask the listeners: If the mood strikes, if cloning of humans was a foregone conclusion, and a national vote was taken to determine who would be cloned, who would you most like to see cloned? Now, see, now we're getting down to business. And who would you least want to see cloned? I'm interested in hearing answers. For the record, here's my list and why. Art Bell first. That way, we could have an all-art network with a new Art Bell taking over every five hours. When one art got sick from airplane air, a substitute art could fill in for him. Ramona Bell. All those extra arts would have to have some companionship. Ronald Reagan. obvious reasons here. Thomas Jefferson, we could use the wisdom to fix the mess the country is in. Kathy Ireland, this one also self-explanatory. From Chris listening to the mighty WWTN in Nashville. Chris is on the right track. I suppose everybody's going to run around wringing their hands and asking, should we do it? Should we do it? Is it right? Is it wrong? Well, too late. Cat's out of the bag. You know they can try and pass laws. Anyway, we'll get into all of this, and I am not going to take the track everybody else is going to take. I'm going to go in a different direction with it because I think it's foregone conclusion. Hey hey hey! Welcome to WTVN AM in Columbus, Ohio, 610 on the dial, 5,000 regional watts, all around Columbus. Great to have you along, and welcome to the network as we continue to grow, grow, grow, grow. Now, happy birthday-the diamond anniversary for WOAI 1200 AM in San Antonio, Texas. The diamond anniversary. OAI, you know, is one of the nation's oldest, most venerable, and certainly most powerful radio stations, along with another many of the same sort that we're fortunate to have on the network, but the diamond anniversary. So happy birthday, W O A I. I got this fax, and I don't know what to make of it. Art today on the island of Hawaii in the Hilo area, freakish 80 mile an hour winds blew tops off about 200 homes. Say what? Meteorologists have never seen this kind of wind activity in Hawaii in absence of a hurricane. Repeat, absence of a hurricane. The island of Oahu is set to receive some of the wind in about two hours. Could all this be a harbinger of Ed Dames' remote viewing regarding the jet stream lowering? I don't know. what would cause 80 mile per hour winds in Hawaii, short of a hurricane. I I I have no idea what sort of dynamics could be at play there to cause this. All right, I'm still sick. You know, I'm still sick, and I really got sick. I mean, I really got sick beginning last Monday. went down and tried to relax a little bit. Mazatlan. Took a 757 airline unnamed because of what I'm about to do. 757 coming back too, and then a 757. to Las Vegas from Los Angeles, and precisely seven days later, I got really, really sick. Now I went to China. I got sick. I went to Paris. I got sick. I went to Scandinavia. I got sick. I am sick of getting sick on airplanes, and I'm really sick of it. I was so out of it Friday night, having a good time here. You'll recall. By the way, we're going to have an update on the Mel Waters Infinite Hole. Mel's going to be back on the air around one o'clock or so Pacific time, Because there have been developments, let me put it that way. Anyway, I was so out of it Friday night that I tried to superglue something over here, and I got superglue all over my hands, and and I it just flowed like water and like an idiot, you know how you go to chew it off, right? You know, it's a normal reaction is to you know pick it off with your teeth. So I put it up there too soon to start picking, figuring it was already dry while it wasn't, it was still watered, the water condition, and I glued my lip shut. Well, I glued my lip shut. Well, not fully. It was like a ball like that, so I could talk ball like that, you know, and I went into a break and I ripped my lip apart, and a little chunk of lip was in my ashtray, and that's how sick I was, so out of it that I completely screwed up there, lost part of my lip. I don't know how long it takes for a lip to heal, but I guess I can hope mine will. Now, I have contacted somebody who knows about airplanes because I want to know about airplanes. I want the real scoop on airplanes. Her name is Diana Fairechild, and she is in Hawaii, and she ought to know because she's had 20 years plus as an airline stew for Pan Am and United Airlines, and so we're going to ask about that here in a few moments. Ask about why it is that you get sick on an airplane and how you can prevent it. My my latest scheme. I was thinking I was going to wear an ABC mask. You know, one of those things like the Gulf War vets wore. Next time I'm on an airplane, but that caused a riot because they. Well, everybody knows what they'd probably figure. Yet vials of something with you. But I mean, it's almost to that point. Hack and cough and sneeze and I've never been so sick, and and you you might be able to tell. I'm a little bit angry about it. So, anyway, we'll talk to Diana Fairechild in Hawaii here in a couple of moments.
+From the high desert in the Great American Southwest, I bid you all good evening, good morning, as the case may be, across all these many, many time zones from the Hawaiian and Tahitian island chains, all the way eastward across Flyover Country to the Caribbean and the U.S. Virgin Islands, south into South America, north to the pole, and worldwide on the internet. This is Coast to Coast AM. I'm Art Bell. Good morning. Cloning, cloning, cloning, cloning, cloning. We're going to be cloning. I've been listening to the news reports now since the news broke about cloning, and one thing is absolutely obvious to me of all the interviews of all the scientists I've seen in Scotland and elsewhere. All of them say yes, humans could be cloned. Yes, this is the technology. Yes, it's real. But they all say, but why would we want to do it? Oh my! So we will get to cloning tonight. As a matter of fact, here is our quick facts on the subject. Art. Here's a question to ask the listeners: If the mood strikes, if cloning of humans was a foregone conclusion, and a national vote was taken to determine who would be cloned, who would you most like to see cloned? Now, see, now we're getting down to business. And who would you least want to see cloned? I'm interested in hearing answers. For the record, here's my list and why. Art Bell first. That way, we could have an all-art network with a new Art Bell taking over every five hours. When one art got sick from airplane air, a substitute art could fill in for him. Ramona Bell. All those extra arts would have to have some companionship. Ronald Reagan. obvious reasons here. Thomas Jefferson, we could use the wisdom to fix the mess the country is in. Kathy Ireland, this one also self-explanatory. From Chris listening to the mighty WWTN in Nashville. Chris is on the right track. I suppose everybody's going to run around wringing their hands and asking, should we do it? Should we do it? Is it right? Is it wrong? Well, too late. Cat's out of the bag. You know they can try and pass laws. Anyway, we'll get into all of this, and I am not going to take the track everybody else is going to take. I'm going to go in a different direction with it because I think it's foregone conclusion. Hey hey hey! Welcome to WTVN AM in Columbus, Ohio, 610 on the dial, 5,000 regional watts, all around Columbus. Great to have you along, and welcome to the network as we continue to grow, grow, grow, grow. Now, happy birthday-the diamond anniversary for WOAI 1200 AM in San Antonio, Texas. The diamond anniversary. OAI, you know, is one of the nation's oldest, most venerable, and certainly most powerful radio stations, along with another many of the same sort that we're fortunate to have on the network, but the diamond anniversary. So happy birthday, W O A I. I got this fax, and I don't know what to make of it. Art, today on the island of Hawaii in the Hilo area, freakish 80-mile-an-hour winds blew tops off about 200 homes. Say what? Meteorologists have never seen this kind of wind activity in Hawaii in absence of a hurricane. Repeat, absence of a hurricane. The island of Oahu is set to receive some of the wind in about two hours. Could all this be a harbinger of Ed Dames' remote viewing regarding the jet stream lowering? I don't know. What would cause 80-mile-per-hour winds in Hawaii, short of a hurricane? I have no idea what sort of dynamics could be at play there to cause this. All right, I'm still sick. You know, I'm still sick, and I really got sick. I mean, I really got sick beginning last Monday. Went down and tried to relax a little bit. Mazatlán. Took a 757, airline unnamed because of what I'm about to do. And a 757 coming back too, and then a 757 to Las Vegas from Los Angeles, and precisely seven days later, I got really, really sick. Now I went to China. I got sick. I went to Paris. I got sick. I went to Scandinavia. I got sick. I am sick of getting sick on airplanes, and I'm really sick of it. I was so out of it Friday night, having a good time here. You'll recall. By the way, we're going to have an update on the Mel Waters Infinite Hole. Mel's going to be back on the air around one o'clock or so Pacific time, Because there have been developments, let me put it that way. Anyway, I was so out of it Friday night that I tried to superglue something over here, and I got superglue all over my hands, and I- it just flowed like water and like an idiot, you know how you go to chew it off, right? You know, it's a normal reaction is to you know pick it off with your teeth. So I put it up there too soon to start picking, figuring it was already dry while it wasn't, it was still watered, the water condition, and I glued my lip shut. Well, I glued my lip shut. Well, not fully. It was like a ball like that, so I could talk ball like that, you know, and I went into a break and I ripped my lip apart, and a little chunk of lip was in my ashtray, and that's how sick I was, so out of it that I completely screwed up there, lost part of my lip. I don't know how long it takes for a lip to heal, but I guess I can hope mine will. Now, I have contacted somebody who knows about airplanes because I want to know about airplanes. I want the real scoop on airplanes. Her name is Diana Fairechild, and she is in Hawaii, and she ought to know because she's had 20 years plus as an airline stew for Pan Am and United Airlines, and so we're going to ask about that here in a few moments. Ask about why it is that you get sick on an airplane and how you can prevent it. My latest scheme. I was thinking I was going to wear an ABC mask. You know, one of those things like the Gulf War vets wore. Next time I'm on an airplane, but that caused a riot because they. Well, everybody knows what they'd probably figure. Yet vials of something with you. But I mean, it's almost to that point. Hack and cough and sneeze and I've never been so sick, and and you you might be able to tell. I'm a little bit angry about it. So, anyway, we'll talk to Diana Fairechild in Hawaii here in a couple of moments.
 
 [00:08:39] Art Bell:  
-Diana Fairechild has been an airline stewardess for a very long time. She is now retired. You know, I'm sure she couldn't even talk to us if she wasn't retired. Otherwise, she'd be fearing for her job. She has a website, and that website is on our website as a link right now. So if you want to know more about what you're about to hear about. Go on up there and link over to Diana's website. It's healthy flying. Well, actually, it's not healthy flying. Let's see what is the actual name of her website. Well, we'll get to that. Anyway, look, get up there. The Washington Post wrote an article about the whole Courtney Brown affair. It was in Sunday's Washington Post. You can link over to that and read the article in the Washington Post. It is healthy flying. I was right about that. So be sure you check out the Washington Post article on Courtney Brown. That's on the on the web page right now. Emily Lau, who's coming on tomorrow night from Hong Kong, her website, all the way from Hong Kong, is available. And John Shepherd, be sure you look at the STRAP photos. He's coming up Wednesday night, Thursday morning. Now to Hawaii and Diana Fairechild. Hi, Diana.
+Diana Fairechild has been an airline stewardess for a very long time. She is now retired. You know, I'm sure she couldn't even talk to us if she wasn't retired. Otherwise, she'd be fearing for her job. She has a website, and that website is on our website as a link right now. So if you want to know more about what you're about to hear about, go on up there and link over to Diana's website. It's Healthy Flying. Well, actually, it's not Healthy Flying. Let's see what is the actual name of her website. Well, we'll get to that. Anyway, look, get up there. The Washington Post wrote an article about the whole Courtney Brown affair. It was in Sunday's Washington Post. You can link over to that and read the article in the Washington Post. It is Healthy Flying. I was right about that. So be sure you check out the Washington Post article on Courtney Brown. That's on the web page right now. Emily Lau, who's coming on tomorrow night from Hong Kong, her website, all the way from Hong Kong, is available. And John Shepherd, be sure you look at the STRAT photos. He's coming up Wednesday night, Thursday morning. Now to Hawaii and Diana Fairechild. Hi, Diana.
 
 [00:09:59] Diana Fairechild:  
 Hi, Art. Thank you for calling.
 
 [00:10:01] Art Bell:  
-Oh, thank you for coming on the program. I'm still sick, Diana. I I have been. I'm a healthy person, Diana. I don't get colds. I don't get the flu. I go a year at a time without getting sick. But then I fly, and when I fly, I absolutely, without fail, every single time, get sick. Now you work for Pan Am.
+Oh, thank you for coming on the program. I'm still sick, Diana. I have been. I'm a healthy person, Diana. I don't get colds. I don't get the flu. I go a year at a time without getting sick. But then I fly, and when I fly, I absolutely, without fail, every single time, get sick. Now you work for Pan Am.
 
 [00:10:28] Diana Fairechild:  
 Yeah, Pan Am and United, 21 years total.
@@ -23,10 +23,10 @@ Yeah, Pan Am and United, 21 years total.
 21 years. It's a long time in an airplane.
 
 [00:10:34] Diana Fairechild:  
-Ten million miles.
+10 million miles.
 
 [00:10:36] Art Bell:  
-Ten million miles. What routes did you generally fly on, as a matter of curiosity?
+10 million miles. What routes did you generally fly on, as a matter of curiosity?
 
 [00:10:41] Diana Fairechild:  
 I started flying South America. Actually, my very first trip was to Rio, at Carnival, and I thought this is a great life.
@@ -53,13 +53,13 @@ Yeah. Every eight days.
 Every eight days. A few idle questions of curiosity before we get to the meat of the matter here. One of them is, how long did it take? I mean, I've flown to a lot of those capitals myself, but when I do it, it's very exotic for a passenger who, you know, rarely gets to Europe or Asia. It's very exotic, but you did it all the time. How long does it take for the thrill to wear off?
 
 [00:11:36] Diana Fairechild:  
-Oh, never. I think
+Oh, never. I think-
 
 [00:11:38] Art Bell:  
-Never. That's that's kind of good to hear. In other words, you never get. Oh no, another trip to London. You never get to that point.
+Never? That's kind of good to hear. In other words, you never get, "Oh no, another trip to London." You never get to that point.
 
 [00:11:49] Diana Fairechild:  
-The last two years I was flying, I was sick most of the time. So from that point of view, I, I just didn't have a lot of energy and I didn't feel well. So I could say the last two years.
+The last two years I was flying, I was sick most of the time. So from that point of view, I just didn't have a lot of energy and I didn't feel well. So I could say the last two years.
 
 [00:11:59] Art Bell:  
 Well, that brings us to the meat of the matter, Diana. Number one, why are we getting so damn sick on airliners these days? What's going on?
@@ -68,10 +68,10 @@ Well, that brings us to the meat of the matter, Diana. Number one, why are we ge
 It's a very complex situation, and it involves a number of biological and environmental factors. To start with, of course, is the traditional issue of time zone changes. When we when we shift time zones, our inner clock is out of sync with the outer clock. So all our hormonal and and chemical rhythms have to change, and that that takes a couple of days to a couple of weeks, and even in my research, I found that even though hormones may start secreting, that they don't even reach their amplitude for six months. So it takes a while just for that. But the main thing that I started focusing on and pointing attention to it's the environmental stress in the plane itself, which is a place low in air pressure, humidity, and oxygen, and high in radiation, pesticides, and germs. It's low in air pressure. In other words, it's actually has the air pressure of a mountain resort. It's eight thousand feet in the plane.
 
 [00:13:26] Art Bell:  
-Ah ha ha! Yes, indeed. Everybody knows your ears pop as you rise to cruise altitude. Whatever it is, it takes a while for you to adjust. So there is a different pressure, and you're saying it's like being at eight thousand feet.
+Ah ha ha! Yes, indeed. Everybody knows your ears pop as you rise to cruise altitude. Whatever it is, it takes a while for you to adjust. So there is a different pressure, and you're saying it's like being at 8,000 feet.
 
 [00:13:39] Diana Fairechild:  
-Well, people suffer from mountain sickness when they go quickly to eight thousand feet.
+Well, people suffer from mountain sickness when they go quickly to 8,000 feet.
 
 [00:13:44] Art Bell:  
 Oh yeah.
@@ -83,7 +83,7 @@ We're dealing with that as well.
 Well, why can they not keep the cabin pressure at, you know, ground level norm?
 
 [00:13:54] Diana Fairechild:  
-The best they can do, the way the planes are designed, is a plane at twenty five to say forty thousand feet. The best they can do is to pressurize it to eight thousand seven or eight thousand feet. Actually, it's illegal to pressurize it over eight thousand feet. But they they can't fly at sea level for one reason. the air is heavier at sea level, so they want it lighter, as light as possible.
+The best they can do, the way the planes are designed, is a plane at 25 to, say, 40,000 feet. The best they can do is to pressurize it to 8,000, 7,000 or 8,000 feet. Actually, it's illegal to pressurize it over 8,000 feet. But they can't fly at sea level for one reason. The air is heavier at sea level, so they want it lighter, as light as possible.
 
 [00:14:21] Art Bell:  
 I see.
@@ -92,19 +92,19 @@ I see.
 So they always fly at the highest interior ambient altitude that they can.
 
 [00:14:27] Art Bell:  
-So they take us to eight thousand feet, right?
+So they take us to 8,000 feet, right?
 
 [00:14:31] Diana Fairechild:  
 And so I said, the air inside is low in air pressure, humidity, and oxygen. So humidity-the only humidity in an airplane-there's none introduced by the cabin air conditioning. The only humidity is from the takeoff location and the sweat and breath of everybody on the plane. So on a long-range flight, like you were mentioning, I guess to Hong Kong and
 
 [00:14:52] Art Bell:  
-Sure,
+Sure.
 
 [00:14:53] Diana Fairechild:  
 Those flights, the humidity actually goes down to zero after a couple of hours, and that's way drier than even the Sahara Desert.
 
 [00:15:03] Art Bell:  
-Oh, listen! I I live here in the desert, and when I have relatives who come and visit, they complain of their nose being very dry. You know, we have generally double digit or even single digit during the summer humidity, and we're used to being very dry. But you're right. When I fly on a long distance flight, I get totally dried out, and I live in the desert.
+Oh, listen! I live here in the desert, and when I have relatives who come and visit, they complain of their nose being very dry. You know, we have generally double digit or even single digit during the summer humidity, and we're used to being very dry. But you're right. When I fly on a long-distance flight, I get totally dried out, and I live in the desert.
 
 [00:15:23] Diana Fairechild:  
 It's drier than the desert, and and like you, you are acclimated, but your friends and relatives come and they're not acclimated, so it's very shocking, even more shocking to them. So, that's another environmental factor that passengers need to consider, and then it's low in oxygen, for example, I believe the statistic came out that there's twice as much oxygen mandated in U.S. prisons than they found on U.S. airplanes.
@@ -137,10 +137,10 @@ First class gets three times more air than economy.
 Oh, they do.
 
 [00:16:30] Diana Fairechild:  
-But but the reason is because there's fewer people breathing the same cubic square feet. That's why.
+But the reason is because there's fewer people breathing the same cubic square feet. That's why.
 
 [00:16:40] Art Bell:  
-Is it is it part of the same circulation system?
+Is it part of the same circulation system?
 
 [00:16:44] Diana Fairechild:  
 As economy, yes, and for the most part, it's pumped in toward the front of the plane, and the outflow valves are toward the back. So I always find the air is fresher the closer I get to the front, and it's fresher when there's less people around.
@@ -149,7 +149,7 @@ As economy, yes, and for the most part, it's pumped in toward the front of the p
 Well, yeah. Unfortunately, most of the flights overseas flights are generally booked. I guess they like to run them that way. So there is a good tip. Number one, you're saying the air is better toward the front of the plane.
 
 [00:17:18] Diana Fairechild:  
-I find it better. I notice that I feel like I can breathe better, and of course, if you're lucky enough to get the upper deck on a seven forty seven, it's even better there.
+I find it better. I notice that I feel like I can breathe better, and of course, if you're lucky enough to get the upper deck on a 747, it's even better there.
 
 [00:17:28] Art Bell:  
 Well, I've never had that.
@@ -170,7 +170,7 @@ How do? Ah, really? How do you? Let's hear it.
 Well, I'm not recommending it, but.
 
 [00:17:51] Art Bell:  
-Of course not. Don't try this at home, folks. But.
+Of course not. Don't try this at home, folks. But-
 
 [00:17:57] Diana Fairechild:  
 Well.
@@ -182,10 +182,10 @@ How do you do it?
 It just depends on certain flights. I mean, if you board late, and then you know which seats are available, you know.
 
 [00:18:07] Art Bell:  
-In other words, if you're one of the last persons on, but but the airplane seems to fill from the front toward the rear. So you're gambling. If you can't sneak into first class, then you you you've lost out, and you're probably going to sit back. Where is the worst place to sit on an airplane? The absolute rear.
+In other words, if you're one of the last persons on, but the airplane seems to fill from the front toward the rear. So you're gambling. If you can't sneak into first class, then you've lost out, and you're probably going to sit back. Where is the worst place to sit on an airplane? The absolute rear?
 
 [00:18:29] Diana Fairechild:  
-Worst from what point of view? From a crash, from air quality, from you know noise, from smell of lavatories. You know each area. I mean, in a crash, you just never know. You know, they used to say the best place is over the wing, but it's not so. You know, in that United decompression out of Honolulu, where the fuselage peeled up over the cargo area, it was the people over the wing that died. So you just-it's really not. Ah, there. I know that Bottom Line has an article, the very best place to sit, but it's not true. We can't necessarily figure it out that there's only one best place. Some people like the aisles because they say there's more legroom, but the aisles are so narrow that they're constantly getting bumped by carts and people walking by. You know, again, people like to sit in the front row, but on a lot of aircraft, They park carts there during the flight.
+Worst from what point of view? From a crash, from air quality, from you know noise, from smell of lavatories. You know each area. I mean, in a crash, you just never know. You know, they used to say the best place is over the wing, but it's not so. You know, in that United decompression out of Honolulu, where the fuselage peeled up over the cargo area, it was the people over the wing that died. So you just-it's really not. Ah, there. I know that Bottom Line has an article, the very best place to sit, but it's not true. We can't necessarily figure it out that there's only one best place. Some people like the aisles because they say there's more legroom, but the aisles are so narrow that they're constantly getting bumped by carts and people walking by. You know, again, people like to sit in the front row, but on a lot of aircraft, they park carts there during the flight.
 
 [00:19:32] Art Bell:  
 Well, that's not altogether bad. Usually, there's little tiny bottles of booze that you can lift when you know when people like you aren't looking.
@@ -203,7 +203,7 @@ And they get more radiation than nuclear power plant workers.
 And radiation because of the high, the constant high altitude.
 
 [00:20:09] Diana Fairechild:  
-Yes, it's from the sun. Radiation doubles, I think, every three thousand feet. The exact statistic is in my book and on my website, but at high altitudes, radiation is very significant.
+Yes, it's from the sun. Radiation doubles, I think, every 3,000 feet. The exact statistic is in my book and on my website, but at high altitudes, radiation is very significant.
 
 [00:20:24] Art Bell:  
 Has the air on airliners always been bad, or is it been worse recently?
@@ -215,22 +215,22 @@ It's worse recently.
 Why?
 
 [00:20:35] Diana Fairechild:  
-Well, the news purports that it's because the newer planes, like the seven fifty seven that you flew,
+Well, the news purports that it's because the newer planes, like the 757 that you flew,
 
 [00:20:43] Art Bell:  
-Yes,
+Yes.
 
 [00:20:43] Diana Fairechild:  
-Have less fresh air capacity than the older seven forty seven s, for example. All right, and that's only part of the truth.
+Have less fresh air capacity than the older 747s, for example. All right, and that's only part of the truth.
 
 [00:20:52] Art Bell:  
-All right, we'll get to the rest of the truth in a moment. Diana Fairechild is my guest, and we're talking about air travel. I guess generally, and why you get sick so frequently on an airplane, and we're going to find out how to avoid it too. That one I'm really interested in.
+All right, we'll get to the rest of the truth in a moment. Diana Fairechild is my guest, and we're talking about air travel, I guess generally, and why you get sick so frequently on an airplane, and we're going to find out how to avoid it too. That one I'm really interested in.
 
 [00:22:42] Art Bell:  
-Well, you've got to know that anybody will tell you how you can sneak into first class is going to give you the straight stuff. That's Diana Fairechild, and she's in Hawaii, on Hawaii, the island of Hawaii, was a airline stew for 20 plus years for Pan Am and United. We'll get back to her in a moment.
+Well, you've got to know that anybody who'll tell you how you can sneak into first class is going to give you the straight stuff. That's Diana Fairechild, and she's in Kauai, on Kauai, the island of- in Hawaii, was an airline stew for 20-plus years for Pan Am and United. We'll get back to her in a moment.
 
 [00:23:28] Art Bell:  
-All right, back now to Diana Fairechild. Diana, just before we return to where we were, I was thinking about sneaking into first class. Now, if you're back in the in in the the economy section, and the airplane gets underway and actually gets into the air, can you casually sort of just wander forward into? You know, they draw a curtain in the first class. It's what I remember is a curtain is drawn. Can you go through that curtain and sort of just sort of casually look around, find an empty seat, and plop down?
+All right, back now to Diana Fairechild. Diana, just before we return to where we were, I was thinking about sneaking into first class. Now, if you're back in the economy section, and the airplane gets underway and actually gets into the air, can you casually sort of just wander forward into- You know, they draw a curtain in the first class. It's what I remember is a curtain is drawn. Can you go through that curtain and just sort of casually look around, find an empty seat, and plop down?
 
 [00:24:04] Diana Fairechild:  
 It's possible on some of those very very long flights where the crew gets breaks.
@@ -239,7 +239,7 @@ It's possible on some of those very very long flights where the crew gets breaks
 Oh.
 
 [00:24:11] Diana Fairechild:  
-But you know, and then a lot of people are sleeping too. Depends on the time of departure. Like if you're on that, for example, L.A. Sydney flight that leaves at midnight, everybody pretty much goes to sleep right away.
+But you know, and then a lot of people are sleeping too. Depends on the time of departure. Like if you're on that, for example, L.A.-Sydney flight that leaves at midnight, everybody pretty much goes to sleep right away.
 
 [00:24:24] Art Bell:  
 Right.
@@ -257,7 +257,7 @@ The flight is this better?
 Oh, that's better. Yes, thank you.
 
 [00:24:41] Diana Fairechild:  
-Thank you. The flight attendants have a list of names of first class passengers, which they usually try to use when taking orders for breakfast and things, you know, for the meal.
+Thank you. The flight attendants have a list of names of first-class passengers, which they usually try to use when taking orders for breakfast and things, you know, for the meal.
 
 [00:24:52] Art Bell:  
 Huh.
@@ -266,7 +266,7 @@ Huh.
 So that's the time when you could get caught.
 
 [00:24:55] Art Bell:  
-And if you got busted, what what what could they do other than send you back with the masses?
+And if you got busted, what could they do other than send you back with the masses?
 
 [00:25:02] Diana Fairechild:  
 Well, it's best not to argue, but you know, because there's that FAA rule about interfering with the duties of a flight attendant. I think the best thing is to cop an insanity plea.
@@ -278,7 +278,7 @@ I'm sorry, I didn't know where I was. It's a lack of oxygen.
 That would be perfect.
 
 [00:25:18] Art Bell:  
-All right, somebody just sent me a fax, and it says the air recirculation is a fuel saving measure. The air conditioning system bleeds energy from the engines. Turn it down, and the company makes more dollars. It's that simple, is it?
+All right, somebody just sent me a fax, and it says the air recirculation is a fuel-saving measure. The air conditioning system bleeds energy from the engines. Turn it down, and the company makes more dollars. It's that simple, is it?
 
 [00:25:33] Diana Fairechild:  
 Yes, it is.
@@ -287,55 +287,55 @@ Yes, it is.
 You mean to say? You mean to say this is done to save fuel money?
 
 [00:25:43] Diana Fairechild:  
-It saves about eighty dollars an hour on a jumbo jet.
+It saves about $80 an hour on a jumbo jet.
 
 [00:25:47] Art Bell:  
-Eighty dollars an hour.
+$80 an hour.
 
 [00:25:49] Diana Fairechild:  
-So on your seven fifty seven, they probably save. Well, I think the the the total load of a seven fifty seven is the hundred and eighty eight passengers.
+So on your 757, they probably save- Well, I think the total load of a 757 is the 188 passengers.
 
 [00:26:00] Art Bell:  
 Yes.
 
 [00:26:00] Diana Fairechild:  
-And the total total load of a seven forty seven is about five hundred. So.
+And the total load of a 747 is about 500. So-
 
 [00:26:05] Art Bell:  
 Right.
 
 [00:26:05] Diana Fairechild:  
-Whatever the math would be, thirty dollars or something.
+Whatever the math would be, $30 or something.
 
 [00:26:09] Art Bell:  
-That's outrageous. If how much? How much are they turning off generally? Typically, in other words, how much of the filtration system or the air conditioning system is is off?
+That's outrageous. If- How much? How much are they turning off generally? Typically, in other words, how much of the filtration system or the air conditioning system is off?
 
 [00:26:30] Diana Fairechild:  
-Each plane has a different type of system. It's not uniform in all the fleets. Even the Boeings, for example, have different systems than the other types of aircraft. But on the Boeing seven forty seven, there's three air packs, and so these are connected to to three of the engines. So the way it works is the engines have two functions. One is to fly the plane, and the other is to take outside, unbreathable air, which is too thin, and pack it. That's why it's called air pack. Pack it, compress it, and pump it into the cabin as fresh air. So, basically, what they do is they turn off one right after takeoff. I think they need all three for takeoff because it's part of the engine, and then they turn off one when they get to a certain altitude. But, but I was talking to a flight attendant friend this evening, and a lot of times, there I remember too, they're just not working. They're not required for takeoff clearance. You know, certain things you can't take off unless they're working, and this is not something that is required to work.
+Each plane has a different type of system. It's not uniform in all the fleets. Even the Boeings, for example, have different systems than the other types of aircraft. But on the Boeing 747, there's three air packs, and so these are connected to three of the engines. So the way it works is the engines have two functions. One is to fly the plane, and the other is to take outside, unbreathable air, which is too thin, and pack it. That's why it's called air pack. Pack it, compress it, and pump it into the cabin as fresh air. So, basically, what they do is they turn off one right after takeoff. I think they need all three for takeoff because it's part of the engine, and then they turn off one when they get to a certain altitude. But I was talking to a flight attendant friend this evening, and a lot of times, there I remember too, they're just not working. They're not required for takeoff clearance. You know, certain things you can't take off unless they're working, and this is not something that is required to work.
 
 [00:27:43] Art Bell:  
-All right. can we force them, or can we force them? I mean, things have certainly changed with the airlines. I I remember when we flew back in the days of your early job. Why we got decent meals, we got all kinds of extras, all the peanuts you wanted, blah blah blah. And now you're lucky to get an indigestible slab of turkey, which I hate anyway, or or something else. In other words, cost-cutting measures have really come into play in the last few years. And I and so how do we force them to do something about the air? And I really mean that. I'm angry about this.
+All right. Can we force them, or can we force them? I mean, things have certainly changed with the airlines. I remember when we flew back in the days of your early job. Why we got decent meals, we got all kinds of extras, all the peanuts you wanted, blah blah blah. And now you're lucky to get an indigestible slab of turkey, which I hate anyway, or something else. In other words, cost-cutting measures have really come into play in the last few years. And I- and so how do we force them to do something about the air? And I really mean that. I'm angry about this.
 
 [00:28:28] Diana Fairechild:  
 Well, I have two things that I'm suggesting to people in my book, Jet Smart. And the first one is because all of the airplanes have different ways of providing air. Like I just described the 747 to you, totally different to the 757. They have recirculation fans that are on that need to be turned off. So it's you know you can't say turn it on or turn it off. What you can ask for is full utilization of air. That's what we used to ask for. That is the airline term that means that whatever fresh air capacity that plane has, they're going to use that capacity.
 
 [00:29:09] Art Bell:  
-All right. Suppose I'm on an airplane and and I buzz you and you you come over and smile at me and ask how you can help and I say I would like full utilization of this aircraft's air system. Right. What do you do then? Do you go and call the pilot?
+All right. Suppose I'm on an airplane and I buzz you and you come over and smile at me and ask how you can help and I say, "I would like full utilization of this aircraft's air system." Right. What do you do then? Do you go and call the pilot?
 
 [00:29:26] Diana Fairechild:  
 Well, the first thing is not to ring the call button for that because the flight attendants are totally overworked and and exhausted themselves because they're breathing that same air. So the best would be if she happens to be passing your seat or if you get up and you know go back where she's setting up or doing something and say, could you ask the pilot for full utilization of air, please? You know, have understanding when you ask and realize the flight attendants are suffering even more than the passengers because they're working, you know, so aerobically. So then the flight attendant will probably call the pilot, or tell the purser, the chief flight attendant. The purser may be wanting the only one to be to be the only one to talk to the pilot. But in any case, most probably the pilots will know pretty quickly that somebody asked for full utilization of air, and then you can notice if the air conditioning gets louder, and you start feeling better. One of the symptoms of hypoxia, which is lack of oxygen to the brain, is that you can't think clearly. Like you mentioned the other night with the glue, you know, and you really can't think clearly when you don't have enough oxygen in your brain. So you'll notice that you're hypoxic if if you're reading that same paragraph, you know, for 20 minutes or something. But you just don't get beyond it in that magazine, or can't figure out something in your crossword puzzle.
 
 [00:31:03] Art Bell:  
-Well, you're probably in that condition if you're even really enjoying the airline magazine that's there at all. No, anyway, I I don't really. I'm just angry. I'm very angry.
+Well, you're probably in that condition if you're even really enjoying the airline magazine that's there at all. No, anyway, I don't really- I'm just angry. I'm very angry.
 
 [00:31:15] Diana Fairechild:  
 I understand. I am too.
 
 [00:31:17] Diana Fairechild:  
-I I got sick. I got very very sick, and it changed my whole life. You know, I've never been the same.
+I got sick. I got very very sick, and it changed my whole life. You know, I've never been the same.
 
 [00:31:24] Art Bell:  
-We'll certainly get to that in a moment. I was so angry that I swore for a while I was going to wear. You remember Desert Desert Storm? You remember the ABC masks they had? Those chemical masks. I'm serious. I'm serious. I was going to get one. I was going to go on my next long trip in one of those. Now, if I got on an aircraft in a mask like that, what would happen?
+We'll certainly get to that in a moment. I was so angry that I swore for a while I was going to wear. You remember Desert Storm? You remember the ABC masks they had? Those chemical masks. I'm serious. I'm serious. I was going to get one. I was going to go on my next long trip in one of those. Now, if I got on an aircraft in a mask like that, what would happen?
 
 [00:31:47] Diana Fairechild:  
 Nothing. You could actually ask for an oxygen bottle, and that's my second strategy. If you notice that the air conditioning hasn't changed, that you don't start feeling better, and that the air conditioning isn't louder, then the next time you see the flight attendant, you just say, you know, I'm feeling very sick, and I would like some oxygen. And they have portable bottles. For example, on a seven forty-seven. They've got seventeen bottles.
@@ -344,7 +344,7 @@ Nothing. You could actually ask for an oxygen bottle, and that's my second strat
 Really.
 
 [00:32:18] Diana Fairechild:  
-And on a seven fifty-seven. Let me see. I got that figure for you yesterday and wrote it down. Oh, they've got four on a seven fifty-seven.
+And on a 757. Let me see. I got that figure for you yesterday and wrote it down. Oh, they've got four on a 757.
 
 [00:32:26] Art Bell:  
 No kidding. I've never seen anybody ask or get one.
@@ -362,7 +362,7 @@ Yes, if you don't feel well in the plane, it's free.
 Ah.
 
 [00:33:09] Diana Fairechild:  
-If you ask for it before takeoff in anticipation of not feeling well, then you need a note from your doctor and you pay between fifty dollars and eighty dollars a bottle.
+If you ask for it before takeoff in anticipation of not feeling well, then you need a note from your doctor and you pay between $50 and $80 a bottle.
 
 [00:33:18] Art Bell:  
 Ah, but if you do it once you're airborne, too late, and they've got to just do it.
@@ -386,16 +386,16 @@ Mm-hmm.
 What would you be suddenly out of work?
 
 [00:33:50] Diana Fairechild:  
-I don't know. Seems
+I don't know. Seems like it, huh?
 
 [00:33:54] Art Bell:  
-Like it, huh? Seems like it. I can imagine you would be. Yes. Do you now that you are retired? Do you still fly?
+Seems like it. I can imagine you would be. Yes. Do you, now that you are retired, do you still fly?
 
 [00:34:03] Diana Fairechild:  
 Yes, a little bit. And one of the tips I'm giving, you know, regard the contagious disease issue in the plane. It's a big problem: tuberculosis and
 
 [00:34:16] Art Bell:  
-Oh yes,
+Oh yes.
 
 [00:34:17] Diana Fairechild:  
 Flu and things that you're suffering from. It's always frightening. I think when somebody right behind you is coughing.
@@ -404,22 +404,25 @@ Flu and things that you're suffering from. It's always frightening. I think when
 Well, that's just where I was going. Inevitably, I'm on a plane, and either behind me, usually behind me, or even in front of me, somebody is coughing, sneezing, snorting, absolutely, totally sick. It's obvious. Why is it, Diana, that airlines don't station somebody at some point screening passengers who are obviously sick?
 
 [00:34:51] Diana Fairechild:  
-Because they're not thinking about healthy flying. They're thinking about getting us, you know, getting takeoff slot and all the other profitable, profitable flying.
+Because they're not thinking about healthy flying. They're thinking about getting us, you know, getting a takeoff slot and all that stuff.
+
+[00:35:01] Art Bell:  
+Profitable flying.
 
 [00:35:02] Diana Fairechild:  
 Yeah, right. Exactly.
 
 [00:35:07] Art Bell:  
-But but I mean, doesn't it doesn't it make some sense that if somebody is obviously sick, that the airline could say? Sir or ma'am, we're going to require that you you see a physician or something before boarding, or you know something like that."
+But I mean, doesn't it make some sense that if somebody is obviously sick, that the airline could say, "Sir or ma'am, we're going to require that you see a physician or something before boarding," or, you know, something like that?
 
 [00:35:24] Diana Fairechild:  
 Even the Centers for Disease Control requested that people with tuberculosis TB not take long flights, but nobody's monitoring it, and nobody even said what a long flight is.
 
 [00:35:38] Art Bell:  
-Well, I was even thinking of the flu. I mean, flu
+Well, I was even thinking of the flu. I mean-
 
 [00:35:41] Diana Fairechild:  
-Is even worse.
+Flu is even worse.
 
 [00:35:42] Art Bell:  
 Yeah.
@@ -428,22 +431,22 @@ Yeah.
 So what I'm suggesting, I found out from a doctor that covering your nose and mouth cuts down the transmission of viruses and germs over ninety percent. So what I like to do when I travel is wear a handkerchief over my nose and mouth. You can wear a Western outfit, art, and wear a scarf and just pull it up during the flight. Or you can get that charcoal mask and just put it on in flight. And then the other thing I'm suggesting, a daring optional suggestion, is that you have in your bag a couple of little painters' masks, and if someone is coughing, you present it to them, possibly saying, " Gee, I'm sure you would like to not, you know, get everybody else on the plane sick. Why don't you wear this? If you've ever been to Tokyo, you know you've you've seen how people are so considerate that way.
 
 [00:36:41] Art Bell:  
-Absolutely true. I I don't know how much of it is consideration and how much of it is fear. A lot of Japanese, I think, who are not sick, wear those masks, and you see them all over Tokyo, in order not to get sick.
+Absolutely true. I don't know how much of it is consideration and how much of it is fear. A lot of Japanese, I think, who are not sick, wear those masks, and you see them all over Tokyo, in order not to get sick.
 
 [00:36:55] Diana Fairechild:  
 Oh, I never thought of that. That's probably true.
 
 [00:36:57] Art Bell:  
-Oh, it it is, and you see them all over Japan. The Japanese are very, very aware of that, and we are not.
+Oh, it is, and you see them all over Japan. The Japanese are very, very aware of that, and we are not.
 
 [00:37:06] Diana Fairechild:  
 So, basically, my whole philosophy in Jet Smart, which has 200 tips of this kind, is that the airlines are thinking a different way, and we need to take care of ourselves. We need to take charge. So, what I like to do is present all the environmental stressors to the reader, and they can see all the different things that are going on. The the pesticides, the ozone, the diesel fumes, the viruses, electromagnetic pulses, radiation, toxic chemicals, tobacco smoke is still. I went to Hong Kong recently, all the way to Tokyo and all the way to Hong Kong with smoking flights. And
 
 [00:37:51] Art Bell:  
-Really,
+Really?
 
 [00:37:52] Diana Fairechild:  
-Yeah,
+Yeah.
 
 [00:37:52] Art Bell:  
 I'm now see I'm a smoker, and I've been looking for smoking flights, and I can't find any more of them. They still exist. Then, is that true?
@@ -458,7 +461,7 @@ United has smoking flights.
 Yeah, that was on United to Tokyo and to Hong Kong, and
 
 [00:38:11] Art Bell:  
-Oh,
+Oh.
 
 [00:38:11] Diana Fairechild:  
 I believe a lot of the South American sectors are still smoking, and some places in Europe, I think.
@@ -497,7 +500,7 @@ No, I'm not. I'm just asking.
 Even some of the airlines pay
 
 [00:40:10] Art Bell:  
-Bonuses.
+Bonuses?
 
 [00:40:14] Diana Fairechild:  
 Bonuses.
@@ -505,13 +508,13 @@ Bonuses.
 Mm-hmm.
 
 [00:40:14] Art Bell:  
-Bonuses.
+Bonuses?
 
 [00:40:15] Diana Fairechild:  
 Financial bonuses to save fuel.
 
 [00:40:19] Art Bell:  
-Why don't
+Why don't-
 
 [00:40:22] Diana Fairechild:  
 The captain?
@@ -519,10 +522,10 @@ The captain?
 Only the captain.
 
 [00:40:23] Art Bell:  
-Why don't we only the captain? Huh? Why Why don't we have an advocate? I mean, you're obviously that, but a high-level advocate who represents passengers' rights. We gotta have rights when we fly. Some rights to healthy air for beginners.
+Why don't we- Only the captain? Huh? Why don't we have an advocate? I mean, you're obviously that, but a high-level advocate who represents passengers' rights. We gotta have rights when we fly. Some rights to healthy air for beginners.
 
 [00:40:44] Diana Fairechild:  
-Right. Well, that's what I'm trying to do because no one else is doing it, and it's a very, very complex situation. And I don't think anyone who has not been an insider for the length of time that I was, and also I was just happened to be personally very curious. I'm kind of a health nut, you know, since a long time. Vegetarian since the '60s, and interested in. in spirituality and subtle energy and all of these kinds of things, so I was just somehow wanting to learn all about this while I was flying.
+Right. Well, that's what I'm trying to do because no one else is doing it, and it's a very, very complex situation. And I don't think anyone who has not been an insider for the length of time that I was, and also I was just happened to be personally very curious. I'm kind of a health nut, you know, since a long time. Vegetarian since the '60s, and interested in spirituality and subtle energy and all of these kinds of things, so I was just somehow wanting to learn all about this while I was flying.
 
 [00:41:28] Art Bell:  
 You mentioned that you got sick, and that sounds. It sounds like you said you were during the last couple of years very sick.
@@ -546,19 +549,19 @@ And in my opinion, what happened to me is the same disease as Gulf War syndrome.
 Environmentally induced.
 
 [00:42:05] Diana Fairechild:  
-Right, environmental illness. And and the direct cause of it was pesticide in New Zealand and Australia. I don't know if you know this, but in a number of countries in the world, they actually spray pesticide on passengers.
+Right, environmental illness. And the direct cause of it was pesticide in New Zealand and Australia. I don't know if you know this, but in a number of countries in the world, they actually spray pesticide on passengers.
 
 [00:42:25] Art Bell:  
 What? No, I didn't know that. When? When do they do that?
 
 [00:42:32] Diana Fairechild:  
-They have all different ways. Like sometimes the flight attendant has to spray it about thirty minutes before touchdown at top of descent, and sometimes
+They have all different ways. Like sometimes the flight attendant has to spray it about 30 minutes before touchdown at top of descent, and sometimes-
 
 [00:42:44] Art Bell:  
-You mean it comes it comes through the air? No,
+You mean it comes through the air?
 
 [00:42:47] Diana Fairechild:  
-They walk down the aisle with these canisters of pesticide.
+No, they walk down the aisle with these canisters of pesticide.
 
 [00:42:52] Art Bell:  
 Ah.
@@ -576,31 +579,31 @@ Okay, great.
 All right, Diana, hold tight. Diana Fairechild, Jet Smart is her book. I'm Art Bell.
 
 [00:44:35] Art Bell:  
-From the island of Hawaii, my guest is Diana Fairechild. She was a steward for stewardess for United Airlines and Pan Am for over twenty years. We're talking about flying and getting sick on airplanes and airplanes in general. And I've got a captain here who has written an angry little facts about Diana, and we'll get to that in a moment, and bring her back on, and get your questions about flying and sickness, and why the airlines are saving money at the expense of our health, and what we should do about it, says a still recovering Art Bell.
+From the island of Kauai, my guest is Diana Fairechild. She was a stew for- stewardess for United Airlines and Pan Am for over 20 years. We're talking about flying and getting sick on airplanes and airplanes in general. And I've got a captain here who has written an angry little fax about Diana, and we'll get to that in a moment, and bring her back on, and get your questions about flying and sickness, and why the airlines are saving money at the expense of our health, and what we should do about it, says a still-recovering Art Bell.
 
 [00:45:41] Art Bell:  
-Back to the island of Kauai, and and Diana Fairechild, a Diana. I'm going to read you a fax here, and let's see how you respond to it. All right.
+Back to the island of Kauai, and Diana Fairechild. Uh, Diana, I'm going to read you a fax here, and let's see how you respond to it. All right.
 
 [00:45:52] Diana Fairechild:  
 Okay.
 
 [00:45:53] Art Bell:  
-All right. It says, " Art, this lady is full of, well, crap. Crap. A pack is pressurized air conditioning kit. The fans reference take outside air from the right pack, and does not save money. Air is required to completely change in an airline cabin every seven minutes. The reason the air is thinner at jet altitudes of 33,000 feet, the cabin is at 8,000 feet, just like a sea level drive to Denver. The filter is air going out the outflow valve. Pilots have no way to filter air. Diana has problems with reality. Signed, Jim, and he gives a last name. Captain, twenty-six years. What do you say to that?
+All right. It says, "Art, this lady is full of, well, crap. Crap. A pack is pressurized air conditioning kit. The fans reference take outside air from the right pack, and does not save money. Air is required to completely change in an airline cabin every seven minutes. The reason the air is thinner at jet altitudes of 33,000 feet, the cabin is at 8,000 feet, just like a sea-level drive to Denver. The filter is air going out the outflow valve. Pilots have no way to filter air. Diana has problems with reality." Signed, Jim, and he gives a last name. Captain, 26 years. What do you say to that?
 
 [00:46:39] Diana Fairechild:  
-Well, people should look on the internet at my page called "Full Utilization of Air" because the number of captains have written in and said there's no such switch, there's no such thing, and I've answered them. You know, from the Boeing manual and the National Academy of Science press, and this kind of thing is going on all the time. And even what I found on the internet was a report from a aero medical physician in England who who works for a number of airlines, and it was a report, and I link it on my site on this page.
+Well, people should look on the internet at my page called "Full Utilization of Air" because a number of captains have written in and said there's no such switch, there's no such thing, and I've answered them. You know, from the Boeing manual and the National Academy of Science Press, and this kind of thing is going on all the time. And even what I found on the internet was a report from an aeromedical physician in England who works for a number of airlines, and it was a report, and I link it on my site on this page.
 
 [00:47:22] Art Bell:  
 All right.
 
 [00:47:23] Diana Fairechild:  
-Where it was about hearing hearing loss among pilots, and it it just said in an offhand way that the pilots find the air conditioning so noisy that just for that reason they're turning it off.
+Where it was about hearing loss among pilots, and it just said in an offhand way that the pilots find the air conditioning so noisy that just for that reason they're turning it off.
 
 [00:47:38] Art Bell:  
-One more one more little thing, Diana. I have a friend who works for United, who because he is not yet retired has to remain nameless, but he's a good friend of mine. I talked to him a few minutes ago. He said, ask her about humidity. Now you already said the passengers suffer at some point on long flights zero humidity levels," he said. " Ask her what the pilots have humidity wise. They have
+One more little thing, Diana. I have a friend who works for United, who because he is not yet retired has to remain nameless, but he's a good friend of mine. I talked to him a few minutes ago. He said, "Ask her about humidity." Now you already said the passengers suffer at some point on long flights zero humidity levels. He said, "Ask her what the pilots have humidity-wise."
 
 [00:48:06] Diana Fairechild:  
-The same.
+They have the same.
 
 [00:48:07] Art Bell:  
 They have the same.
@@ -612,7 +615,7 @@ Yeah.
 He indicated he thought they had a humidifier up there.
 
 [00:48:14] Diana Fairechild:  
-Well, actually, you know, on some aircraft, they may have certain humidifiers, humidifiers, particularly the newer ones. When it finally came out where the airlines were admitting that the pilots had different air than the passengers, because when I discovered that actually when the no smoking went into effect on on U.S. flights, in a little aside in a report, it said pilots who smoke are still allowed to smoke, but passengers shouldn't worry because they have separate air.
+Well, actually, you know, on some aircraft, they may have certain humidifiers, particularly the newer ones. When it finally came out where the airlines were admitting that the pilots had different air than the passengers, because when I discovered that actually when the no smoking went into effect on U.S. flights, in a little aside in a report, it said pilots who smoke are still allowed to smoke, but passengers shouldn't worry because they have separate air.
 
 [00:48:49] Art Bell:  
 Wait a minute! Wait! Wait! Wait! Wait! Wait! Wait! Wait a minute! Wait! Just a moment. Did you just say that pilots who smoke on non-smoking flights are allowed to smoke? Is that what I heard you say?
@@ -633,22 +636,25 @@ That's an outrage.
 That they had separate air. I always suspected it because it felt so different in the cockpit. When I was really sick those last two years, I was so sensitive that if I did find myself in the cockpit, it was so much easier to breathe. So.
 
 [00:49:25] Art Bell:  
-So you mean? Wait a minute! You mean to tell me that while I'm sitting back there in economy, with my hand twitching, going through nicotine withdrawal on a seven-hour flight to Europe, that the pilot up there is smoking away.
+So you mean- Wait a minute! You mean to tell me that while I'm sitting back there in economy, with my hand twitching, going through nicotine withdrawal on a seven-hour flight to Europe, that the pilot up there is smoking away?
 
 [00:49:41] Diana Fairechild:  
-If he's if he's a smoker,
+If he's a smoker.
 
 [00:49:42] Art Bell:  
 Unbelievable, unbelievable.
 
 [00:49:46] Diana Fairechild:  
-But anyway, when finally the airlines admitted that the pilots had separate air because they were really denying it at first, and even pilots would come up to me and say, "No, no, it's not true." I say, "I know it's true." But anyway, when they finally admitted it, they said, "Oh, the pilot air is different because of the instruments in the cockpit, not because of the pilot, because the delicate instruments, the delicate instruments."
+But anyway, when finally the airlines admitted that the pilots had separate air because they were really denying it at first, and even pilots would come up to me and say, "No, no, it's not true." I say, "I know it's true." But anyway, when they finally admitted it, they said, "Oh, the pilot air is different because of the instruments in the cockpit, not because of the pilot, because the delicate instruments."
+
+[00:50:12] Art Bell:  
+The delicate instruments.
 
 [00:50:14] Diana Fairechild:  
-So there may some of the newer aircraft may be having some humidity in there for the instruments.
+So there may- some of the newer aircraft may be having some humidity in there for the instruments.
 
 [00:50:22] Art Bell:  
-I see. All right, a lot of people want to talk to you, so let's get some of them on the air. First-time caller line, you're on the air with Diana Fairechild on the island of Hawaii. Hello.
+I see. All right, a lot of people want to talk to you, so let's get some of them on the air. First-time caller line, you're on the air with Diana Fairechild on the island of Kauai. Hello.
 
 [00:50:32] Caller 1 (Chris):  
 Good evening, Art. My name is Chris from Carmichael, California.
