@@ -1153,9 +1153,7 @@ I would doubt that they could focus specifically an idea into somebody's head, b
 With HAARP as it stands, yes. But let's talk about a technology that was developed as far back as 1958.
 
 [02:00:56] Art Bell:  
-All
-
-Right, let's do that right after the break. We've got 30 more minutes with Dr. Begich from Alaska. Angels Don't Play This HAARP is the book he co-authored. Pretty strange stuff, I'm glad, but that's what we do. We'll be right. Angels Don't Play This HAARP. Advances in Tesla technology, co-authored by Dr. Nick Begich, who is my guest. And we've got just blazing phone lines here, so we're going to try to concentrate this last half hour on those. Now, Doctor, we've got a lot of people on the line, so let's try in the last bit here to run through a bunch of calls. How about it?
+All right, let's do that right after the break. We've got 30 more minutes with Dr. Begich from Alaska. Angels Don't Play This HAARP is the book he co-authored. Pretty strange stuff, I'm glad, but that's what we do. We'll be right. Angels Don't Play This HAARP. Advances in Tesla technology, co-authored by Dr. Nick Begich, who is my guest. And we've got just blazing phone lines here, so we're going to try to concentrate this last half hour on those. Now, Doctor, we've got a lot of people on the line, so let's try in the last bit here to run through a bunch of calls. How about it?
 
 [02:01:33] Nicholas J. Begich:  
 That sounds great.
