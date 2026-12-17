@@ -647,7 +647,7 @@ Yeah.
 And they do, in fact, allow her to come in with her winnings. And when she wins the money that she needs for that particular month or months for the community, then she leaves. She isn't greedy. She doesn't win the money for her own personal needs.
 
 [00:56:49] Art Bell:  
-All right. All right. All right. We're at the bottom of the hour. This is incredible. I want you to hold on. Neil Slade is my guest, and we're going to take a break here and be right back. This is Coast to Coast AM with Art Bell.
+All right. All right. All right. We're at the bottom of the hour. This is incredible. I want you to hold on. Neil Slade is my guest, and we're going to take a break here and be right back. This is Coast to Coast AM. I'm Art Bell.
 
 [00:57:04] Ross Mitchell:  
 This is Coast to Coast AM with Art Bell.
