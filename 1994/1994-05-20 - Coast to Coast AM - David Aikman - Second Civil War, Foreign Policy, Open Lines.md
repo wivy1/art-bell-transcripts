@@ -539,7 +539,7 @@ Well, thanks for asking, Art. First of all, most Christian bookstores will stock
 You may give me that.
 
 [00:46:33] David Aikman:  
-It's 1-800-933-9673. I'll do that again. One eight hundred nine three three nine six seven three, and then you have to you get one of these voicemail things. You have to press 2037 extension 2037, and somebody will take your order during business hours.
+It's 1-800-933-9673. I'll do that again. 1-800-933-9673, and then you have to you get one of these voicemail things. You have to press 2037 extension 2037, and somebody will take your order during business hours.
 
 [00:47:00] Art Bell:  
 All right, very good. I think your book ought to be up at the top of the bestseller list, David. Why do you think it is not yet? I mean, it has every quality that would make it a mainstream big time seller.
