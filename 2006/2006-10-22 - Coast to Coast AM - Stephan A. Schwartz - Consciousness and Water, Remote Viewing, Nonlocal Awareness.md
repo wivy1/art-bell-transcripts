@@ -32,7 +32,7 @@ Oh man, I got a ghost story for you. I waited thirty years to tell this.
 Thirty years?
 
 [00:16:21] Caller 1:  
-Yes, sir. Okay. In 1970s, I worked with a seismograph company out of Oklahoma, and we worked all over the eastern side of the States, and we were in Pennsylvania for quite a while. And my hometown is in Columbia, Mississippi. And we got a break to go home, so we were we come in, and I got into town about two o'clock in the morning. And there's this guy. He was him and his brother were kind of mental, you know. Everybody said, but they, you know, this guy sit on a courthouse square and he'd yell at everybody when they come by, and he'd wave, you know, and yell at them.
+Yes, sir. Okay. In 1970s, I worked with a seismograph company out of Oklahoma, and we worked all over the eastern side of the United States, and we were in Pennsylvania for quite a while. And my hometown is in Columbia, Mississippi. And we got a break to go home, so we were we come in, and I got into town about two o'clock in the morning. And there's this guy. He was him and his brother were kind of mental, you know. Everybody said, but they, you know, this guy sit on a courthouse square and he'd yell at everybody when they come by, and he'd wave, you know, and yell at them.
 
 [00:17:01] Art Bell:  
 Somewhat mentally challenged, is that what you're saying?
@@ -56,7 +56,7 @@ Not at all. And I appreciate it, Art, for you taking my call. I love your show e
 You take care, bud.
 
 [00:18:10] Caller 1:  
-Thank you.
+Thank you, sir.
 
 [00:18:10] Art Bell:  
 There you have it. That is a very typical ghost story. And speaking of ghost stories, I will be here for the annual tradition of Ghost to Ghost AM. Now, I suppose I might as well make my little plea right now. When we do Ghost to Ghost AM, it's not a joke. It's not funny, and the whole subject of ghosts and life after death is not funny. And so we don't mess around. I mean, when we say we want ghost stories, we want good ones. And particularly scary ones are most welcome. I guess they're all scary. I mean, if you see a ghost, it's going to just scare the hell out of you, generally. But I want the very best stories. So, when I say take a moment or two between now and Ghost to Ghost and rehearse what you're going to say, I'm not suggesting that you make it up. Indeed, not. I am simply suggesting that you rehearse how you're going to tell the story, because a lot of times, you know, when you get on the air, if you're not used to being on the air, you sort of lock up and get nervous and forget half of what you're going to say. So, a good way to get your points across is to write them down. Just make a brief outline, sort of a word or two of each part of the story that you want to tell, and write that on a piece of paper. And then when you get on the air, I think you'll find it's very easy to progress, and just let the story unwind. And if you get nervous, you look down, and there it is. West of the Rockies, you have achieved airtime. Hello.
@@ -156,7 +156,7 @@ Hey, you know you're a pretty good talk show host that has a fairly good listeni
 That's right.
 
 [00:30:27] Caller 5 (Blair):  
-And I wanted to talk about David Sereda's prediction that NASA already knows about the ozone situation, and that there's two scientists. If I may.
+And I wanted to talk about David Sereda's prediction that NASA already knows about the ozone situation, and that there's two scientists, if I may say.
 
 [00:30:37] Art Bell:  
 Oh, hey. I'm glad you brought up ozone. Have you been to the website tonight yet?
