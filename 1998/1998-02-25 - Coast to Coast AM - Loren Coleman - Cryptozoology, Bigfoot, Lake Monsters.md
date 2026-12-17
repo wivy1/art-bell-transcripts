@@ -101,7 +101,7 @@ Yeah,
 I mean, he was scared to death, and he thought he'd be charged with murder. And frankly, I couldn't tell him he wouldn't.
 
 [00:13:27] Loren Coleman:  
-Right. Well, you know the famous case of the Minnesota Ice Man, where Frank Hansen had this in 1968, you know, a carnival or a shopping center exhibit of a man frozen in ice, you know, like a Bigfoot type creature.
+Right. Well, you know the famous case of the Minnesota Iceman, where Frank Hansen had this in 1968, you know, a carnival or a shopping center exhibit of a man frozen in ice, you know, like a Bigfoot type creature.
 
 [00:13:42] Art Bell:  
 Oh yes.
@@ -329,13 +329,13 @@ Oh, I know. I have friends in Brazil. They don't laugh.
 No.
 
 [00:28:19] Loren Coleman:  
-Chupacabra is taken very seriously, and I think that you know because it's been in the Hispanic Latino community, people have only now beginning to you know realize that it's a very very widespread phenomena and it's been there quite a few years and it's only recently what I in my book Curious Encounters, I talked about things that I called Creatures of the Black Lagoon, which witnesses said look like the Gill-man, look like reptilian creatures with spikes in its head
+Chupacabra is taken very seriously, and I think that you know because it's been in the Hispanic Latino community, people have only now beginning to you know realize that it's a very very widespread phenomena and it's been there quite a few years and it's only recently. In my book Curious Encounters, I talked about things that I called Creatures of the Black Lagoon, which witnesses said look like the Gill-man, look like reptilian creatures with spikes in its head
 
 [00:28:53] Art Bell:  
 Yes.
 
 [00:28:54] Loren Coleman:  
-And very chupacabra-like and we've had these reports for you know decades and it's just when a you know some great newspaper journalist in Puerto Rico started putting it all together that I think you've got now what a phenomena.
+And very chupacabra-like and we've had these reports for you know decades and it's just when a you know some great newspaper journalists in Puerto Rico started putting it all together that I think you've got now what a phenomena.
 
 [00:29:12] Art Bell:  
 Well we don't have a I you know nothing that I trust as being real as a photograph of the chupacabra. Though there are some pretty strange ones, I've got a couple really strange ones on my web site.
@@ -1355,7 +1355,7 @@ Yeah,
 It's almost comical watching them try to get into the air. They finally do, but it's. I've hit a couple with a car. They're so slow.
 
 [01:31:02] Loren Coleman:  
-Yeah, the turkey vultures and black vultures along the east coast have been going more and more in their distribution. So a lot of people who are not familiar with their local bird lore and you know bird distribution are missing these. And so it sounds like one of those. I think that there a friend of mine, Mark Hall in Minnesota, who wrote a book, Thunderbirds. I think there are definitely some large, bigger-than-condor-like birds through, you know, Alton, Illinois, for instance. That woman that talked about the kangaroos. I grew up in Decatur, Illinois, and lots of reports through the Midwest, the Ozarks, into the Black Forest of Pennsylvania. You have these thunderbird-like creatures, and of course, being out west, there's a whole lore of them out there.
+Yeah, the turkey vultures and black vultures along the east coast have been going more and more in their distribution. So a lot of people who are not familiar with their local bird lore and you know bird distribution are missing these. And so it sounds like one of those. I think that a friend of mine, Mark Hall in Minnesota, who wrote a book, Thunderbirds. I think there are definitely some large, bigger-than-condor-like birds through, you know, Alton, Illinois, for instance. That woman that talked about the kangaroos. I grew up in Decatur, Illinois, and lots of reports through the Midwest, the Ozarks, into the Black Forest of Pennsylvania. You have these thunderbird-like creatures, and of course, being out west, there's a whole lore of them out there.
 
 [01:31:50] Art Bell:  
 Of course, of course. All right, back to the phones we go. First-time caller line, you're on the air with Loren Coleman. Hello.
