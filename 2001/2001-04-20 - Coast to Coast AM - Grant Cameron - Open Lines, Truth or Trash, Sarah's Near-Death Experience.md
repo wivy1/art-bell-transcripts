@@ -473,13 +473,13 @@ I just did.
 Okay, thanks.
 
 [00:38:36] Caller 4 (Kevin):  
-This is Kevin, and I'm calling from little town of Mayfield in the state of New York.
+This is Kevin, and I'm calling from the little town of Mayfield in the state of New York.
 
 [00:38:41] Art Bell:  
 All right, welcome.
 
 [00:38:43] Caller 4 (Kevin):  
-Welcome. The man that called you from Canada with the UFO question?
+Welcome. The man that called you from Canada with the UFO questions?
 
 [00:38:48] Art Bell:  
 Yes.
@@ -506,7 +506,7 @@ Well, he's an interesting guy. I've got his phone number. I thought the exchange
 But you might find more interesting stuff.
 
 [00:40:02] Art Bell:  
-I might. That's called fishing, and I fish. All right. Yeah. Thank you very much, and take care. Yeah, Sarah's NDE. It's one of those moments in radio history in years. Maybe I don't know. Maybe it won't affect you the same way that it did me. But I think it will. I really think it will. It was astounding. So, get hold of your friends. Tell them it's coming up. West of the Rockies, you're on the air. Hi.
+I might. That's called fishing, and I fish. All right. Yeah. Thank you very much, and take care. Yeah, Sarah's NDE. It's one of those moments in radio history in years. Maybe, I don't know, maybe it won't affect you the same way that it did me. But I think it will. I really think it will. It was astounding. So, get hold of your friends. Tell them it's coming up. West of the Rockies, you're on the air. Hi.
 
 [00:40:34] Caller 5 (Gemini):  
 Hi, Art. This is Gemini from Oakland, California.
@@ -515,7 +515,7 @@ Hi, Art. This is Gemini from Oakland, California.
 Hi, Gemini.
 
 [00:40:38] Caller 5 (Gemini):  
-Hi. One quick question, then I wanted to relate something. The Father Malachi thing in California. Will it be start at 10 o'clock? Our time?
+Hi. One quick question, then I wanted to relate something. The Father Malachi thing in California, will it be- start at 10 o'clock, our time?
 
 [00:40:49] Art Bell:  
 The program will begin, yes.
@@ -563,7 +563,7 @@ No, no, no. So anyway I don't know. Anyway I called them and I arranged for a pe
 Yes.
 
 [00:41:44] Caller 5 (Gemini):  
-And you know they call you afterwards and everything and they said and I didn't tell them a thing about myself.
+And, you know, they call you afterwards and everything. And they said- and I didn't tell them a thing about myself.
 
 [00:41:51] Art Bell:  
 And?
