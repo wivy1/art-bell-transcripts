@@ -277,7 +277,7 @@ My way, but I will tell you why it's my way. When they, when the Florida State U
 [00:19:47] Art Bell:  
 All right, Doctor, hold on. We are at the bottom of the hour. Take a break, and we'll be right back. My guest is the very powerful Doctor Zahi Hawass. I'm Art Bell from the High Desert. You're listening to Coast to Coast AM. Keep it right where you've got-
 
-[00:20:54] Ross Mitchell:  
+[00:20:54] Ross Mitchell (recording):  
 Now, once again, here's Art Bell.
 
 [00:20:56] Art Bell:  
@@ -511,7 +511,7 @@ Yes, of course. This really is a very important discovery.
 [00:41:22] Art Bell:  
 Yes, it is. I agree with you, Doctor. Hold on, you've got a good break here. We'll get back to you in a moment. Doctor Zahi Hawass, the director of antiquities at Giza in Egypt, is my guest. A rare opportunity. We'll tell you about the cruise and how you can be part of that if you want. Gosh, I hope we don't throw anybody in the water.
 
-[00:41:46] Ross Mitchell:  
+[00:41:46] Ross Mitchell (recording):  
 This is Coast to Coast AM. From east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295 to reach Art from outside the U.S. First dial your access number to the U.S.A. then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [00:43:07] Art Bell:  
@@ -766,7 +766,7 @@ I would like to say about this shaft that we are going. I hope before May we are
 [01:02:51] Art Bell:  
 Oh yes, I know, doctor. Hold on, we're at the bottom of the hour. We'll be right back. Doctor Zahi Hawass is my guest. This is Coast to
 
-[01:03:41] Ross Mitchell:  
+[01:03:41] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye From east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. 1-800-618-8255. Now again, here's Art Bell.
 
 [01:04:23] Art Bell:  
