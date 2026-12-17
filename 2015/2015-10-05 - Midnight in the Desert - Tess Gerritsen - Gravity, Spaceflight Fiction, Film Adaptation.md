@@ -5,15 +5,15 @@
 **Topics:** Gravity, Spaceflight Fiction, Film Adaptation  
 
 [00:00:00] Art Bell:  
-Two rules for this program. I have only two rules. One is only one call per show, and the other is no bad language. No bad language. One damn call per show. That's it. Oh, I just looked over at the wormhole very quickly, and somebody just typed, " Art, my wife is a shadow person." Where did that come from? Hangover from last week. My wife is a shadow person. Good lord, we did "I'm Married to an Alien" last Friday for fun. He writes his wife. I need to interview you, sir. All right. So let's see where to go. Lots of news to talk about. CNN did a story, actually continuing coverage of the shootings in Oregon. Horrible, right? Horrible. But they did something tonight that I have never seen on CNN before. May never see again. So I'm going to note it. Of course, what they do is, you know, they talk about the shooter. You know how it goes. We have so many shootings now. You know how it goes, right? They find out all they can about the shooter, and you're told that, and you're told then about the victims, but you know, not any personal information on the victims because it's too early, and then a few days later, you begin hearing from the victims' families, and they had one of those interviews on, and I don't think they expected it to go the way that it did. But they were interviewing the relative of one of the victims, and they asked him about guns, expecting the usual anti-gun answer. And this guy stood there and said, " We don't have a gun problem in America. We have a mental health problem." And I swear to God, if I had you know if I didn't know that it was a hard screen, I would have jumped into the TV and kissed the guy on the cheek. I can't believe somebody finally said it. I'm sure CNN had no idea what to do with it, but he said it. He said the truth, and that is the truth. We have a mental health problem. Guns rarely jump up and do damage on their own, but we did damage when we emptied out the mental asylums. And yes, they can lay their hands on guns and do bad things with them if they're mentally ill. Which, as a general rule, in these incidents, they are. Healthy-minded people don't go out and just sort of, you know, shoot strangers. They just don't do it.
+Two rules for this program. I have only two rules. One is only one call per show, and the other is no bad language. No bad language. One damn call per show. That's it. Oh, I just looked over at the wormhole very quickly, and somebody just typed, "Art, my wife is a shadow person." Where did that come from? Hangover from last week. My wife is a shadow person. Good lord, we did "I'm Married to an Alien" last Friday for fun. He writes his wife. I need to interview you, sir. All right. So let's see where to go. Lots of news to talk about. CNN did a story, actually continuing coverage of the shootings in Oregon. Horrible, right? Horrible. But they did something tonight that I have never seen on CNN before. May never see again. So I'm going to note it. Of course, what they do is, you know, they talk about the shooter. You know how it goes. We have so many shootings now. You know how it goes, right? They find out all they can about the shooter, and you're told that, and you're told then about the victims, but you know, not any personal information on the victims because it's too early, and then a few days later, you begin hearing from the victims' families, and they had one of those interviews on, and I don't think they expected it to go the way that it did. But they were interviewing the relative of one of the victims, and they asked him about guns, expecting the usual anti-gun answer. And this guy stood there and said, "We don't have a gun problem in America. We have a mental health problem." And I swear to God, if I had you know if I didn't know that it was a hard screen, I would have jumped into the TV and kissed the guy on the cheek. I can't believe somebody finally said it. I'm sure CNN had no idea what to do with it, but he said it. He said the truth, and that is the truth. We have a mental health problem. Guns rarely jump up and do damage on their own, but we did damage when we emptied out the mental asylums. And yes, they can lay their hands on guns and do bad things with them if they're mentally ill. Which, as a general rule, in these incidents, they are. Healthy-minded people don't go out and just sort of, you know, shoot strangers. They just don't do it.
 
 In South Carolina, big, big, big trouble. They're calling this a thousand-year storm with global warming probably it'll become a 500-year storm and then a 250-year storm and so forth. But it is awful. Thousands of people with no running water. Try it. Try living with no running water. What do they say about all the water around and not a drop to drink? Not even close. You can't, shouldn't even really walk in it. A lot of sewage in there, and it's awful. And it's going to get worse. The, you know, the rain is occurring upstate and it's coming down the tributaries to the rivers, to the dams. Overcreek Dam just breached a few hours ago. And it's going to get worse before it gets better. They're calling it a billion-dollar disaster. That used to be a lot of money. I guess a billion dollars is not what it once was. Millions, certainly not at all, what it once was. Right. I feel so sorry for the people in that area. And if we had open lines, I would be asking for somebody in that area to call and see how it's going. It's not going well. That's for sure. So that's awful.
 
-The captain of a 790-foot El Faro-that's the big ship that went down. They were trying to get away from Hurricane Joaquin, but they had some kind of mechanical failure. It was a container ship, and it was loaded with cars and containers. And according to the Coast Guard, it's probably all hands lost. It's down in 15,000 feet of water. So, I'm afraid we're not going to hear any more about that. Let's see from The Anomalist dot com. Oh no! Before I even get to that, I have something I want you to see. This is on my website now. You never know about these kinds of things, but this comes from Thailand. It's a brand new photograph, and I'm telling you, you've never seen anything like this in your life. This creature that we have a very, very clear photograph of was born of a buffalo. Born of a buffalo, but it's not a buffalo, or it's only half a buffalo, or maybe I don't know, a third buffalo. It has the features of a crocodile. Not kidding you. You can clearly see the croc head, and it's got the body of a buffalo, kind of. No, it does have it. This is just in breaking bad news. I guess you could call it. I really think that you should. This is one of those where you go, Honey, come here. You got to see this. And when Honey comes there and looks at it, she goes, " Oh my God, what's that?" And that was my reaction. Oh my God, what's that? When I called Honey over, kind of horrid. I mean, there's no way that a buffalo and a crocodile, right? There's no way. At least I don't even want to picture it in my mind. But it appears to be, it's right there for you to see a very clear photograph. None of this fuzzy photograph stuff. This is almost too clear, so I'll take your comments on that. I'm really curious.
+The captain of a 790-foot El Faro-that's the big ship that went down. They were trying to get away from Hurricane Joaquin, but they had some kind of mechanical failure. It was a container ship, and it was loaded with cars and containers. And according to the Coast Guard, it's probably all hands lost. It's down in 15,000 feet of water. So, I'm afraid we're not going to hear any more about that. Let's see from The Anomalist dot com. Oh no! Before I even get to that, I have something I want you to see. This is on my website now. You never know about these kinds of things, but this comes from Thailand. It's a brand new photograph, and I'm telling you, you've never seen anything like this in your life. This creature that we have a very, very clear photograph of was born of a buffalo. Born of a buffalo, but it's not a buffalo, or it's only half a buffalo, or maybe I don't know, a third buffalo. It has the features of a crocodile. Not kidding you. You can clearly see the croc head, and it's got the body of a buffalo, kind of. No, it does have it. This is just in breaking bad news. I guess you could call it. I really think that you should. This is one of those where you go, Honey, come here. You got to see this. And when Honey comes there and looks at it, she goes, "Oh my God, what's that?" And that was my reaction. Oh my God, what's that? When I called Honey over, kind of horrid. I mean, there's no way that a buffalo and a crocodile, right? There's no way. At least I don't even want to picture it in my mind. But it appears to be, it's right there for you to see a very clear photograph. None of this fuzzy photograph stuff. This is almost too clear, so I'll take your comments on that. I'm really curious.
 
 Anyway, from where was I? The Anomalist, yes, a former U.S. Navy pilot, says that a huge fireball maneuvered above the Hanford Atomic Plant during World War II. First attempted intercept of a UFO by a military fighter. Question mark. The UFO Chronicles. Robert Hastings digs up one of the earliest reported sightings of a UFO over our nuclear facilities. The Hanford Plutonium Production Plant in Washington State happened on three different nights in January of '45, before Hiroshima and Nagasaki, according to a former U.S. Naval Lieutenant Junior Grade Clarence R. "Bud" Clem, the report is backed up, in fact, by an official document from the headquarters of the Fourth Air Force.
 
-All right, what else? Football. I don't know how many of you know I'm a big football fan. New Miami Dolphins coach Dan Campbell believes that his underachieving team needs to be more aggressive. In fact, he says aggressiveness that stops just short of dirty play. So, in other words, he's picking up the Raiders playbook, right? And he looks forward to breaking up a few fights in practice. Joe Philbin, he's not. I guess Joe was the one let go, right? So, what was the problem? They were being too meek. Don't tackle so hard. What was going on with Miami? I don't really follow Miami, but it was a hell of a boy. I'll tell you what, this weekend was one heck of a football weekend. I don't know if any of you recall. I don't like the Chiefs, so I enjoyed their getting trounced. And I do like Green Bay, as you know, and I like Denver, and Green Bay is 4-0, and Denver is 4-0. All in all, it was a really really satisfying football weekend. I mean, it was really good. Watching some of that will lift your spirits, especially when it's a team you really want to see trounced. All right, coming up in a moment, Tess Gerritsen. Well, all right. Clearly, one of the best books that I've ever read in my life, and that's a lot. I'm a big reader. I read a lot of books. One of the best books I've ever read is Gravity, and back when I read it a long time ago, I said, " Oh, I've got to get this lady on." Whoever wrote this, I've got to get him on, and it turned out to be Tess Gerritsen. And here she comes, internationally best-selling author Tess Gerritsen. Took a rather unusual route to a writing career. She's a graduate of Stanford University. Tex- Stanford University. There, she then went on to medical school. Get this, medical school at the University of California, San Francisco, where she was awarded her MD. So she's Dr. Gerritsen, actually, now retired from medicine. So we can call her Tess, I think. She writes full time. Her books have been published in 40 countries, and more than 30 million copies have been sold all around the world. Tess, welcome to Midnight in the Desert.
+All right, what else? Football. I don't know how many of you know I'm a big football fan. New Miami Dolphins coach Dan Campbell believes that his underachieving team needs to be more aggressive. In fact, he says aggressiveness that stops just short of dirty play. So, in other words, he's picking up the Raiders playbook, right? And he looks forward to breaking up a few fights in practice. Joe Philbin, he's not. I guess Joe was the one let go, right? So, what was the problem? They were being too meek. Don't tackle so hard. What was going on with Miami? I don't really follow Miami, but it was a hell of a boy. I'll tell you what, this weekend was one heck of a football weekend. I don't know if any of you recall. I don't like the Chiefs, so I enjoyed their getting trounced. And I do like Green Bay, as you know, and I like Denver, and Green Bay is 4-0, and Denver is 4-0. All in all, it was a really really satisfying football weekend. I mean, it was really good. Watching some of that will lift your spirits, especially when it's a team you really want to see trounced. All right, coming up in a moment, Tess Gerritsen. Well, all right. Clearly, one of the best books that I've ever read in my life, and that's a lot. I'm a big reader. I read a lot of books. One of the best books I've ever read is Gravity, and back when I read it a long time ago, I said, "Oh, I've got to get this lady on." Whoever wrote this, I've got to get him on, and it turned out to be Tess Gerritsen. And here she comes, internationally best-selling author Tess Gerritsen. Took a rather unusual route to a writing career. She's a graduate of Stanford University. Tex- Stanford University. There, she then went on to medical school. Get this, medical school at the University of California, San Francisco, where she was awarded her MD. So she's Dr. Gerritsen, actually, now retired from medicine. So we can call her Tess, I think. She writes full time. Her books have been published in 40 countries, and more than 30 million copies have been sold all around the world. Tess, welcome to Midnight in the Desert.
 
 [00:10:44] Tess Gerritsen:  
 It is good to be talking to you again, Art.
@@ -82,7 +82,7 @@ Yeah, well, it started off with this idea of a disaster aboard the International
 Yes.
 
 [00:14:53] Tess Gerritsen:  
-So I picked up the phone and I called up the public affairs officer at NASA, at Johnson Space Center, and the conversation went something like this: "I'm writing. I'm going to write a thriller about the International Space Station. Can you help me?" And he said, "Tell me what your book is about." And I said, " Well, it there's a disaster in space and it kills everybody but my heroine." And he said, " Do you know what the purpose of my office is here? It's to make my organization look good. What else happens in your story?" And I said, " A shuttle crashes on landing, killing everybody aboard." And he said, " I don't think we want to cooperate." And I said, " Wait, wait, wait! Everything that goes wrong in my book is not your fault. NASA does everything right." And he said, " Whose fault is it?" And I said, " It's the military's." And he said, " When would you like to come?"
+So I picked up the phone and I called up the public affairs officer at NASA, at Johnson Space Center, and the conversation went something like this: "I'm writing. I'm going to write a thriller about the International Space Station. Can you help me?" And he said, "Tell me what your book is about." And I said, "Well, it there's a disaster in space and it kills everybody but my heroine." And he said, "Do you know what the purpose of my office is here? It's to make my organization look good. What else happens in your story?" And I said, "A shuttle crashes on landing, killing everybody aboard." And he said, "I don't think we want to cooperate." And I said, "Wait, wait, wait! Everything that goes wrong in my book is not your fault. NASA does everything right." And he said, "Whose fault is it?" And I said, "It's the military's." And he said, "When would you like to come?"
 
 [00:15:51] Art Bell:  
 That's great.
@@ -100,7 +100,7 @@ Military space and civilian space.
 Well, of course. In fact, the shuttle, you know, did missions for both. As you
 
 [00:16:05] Tess Gerritsen:  
-Right, they did. Yes, they did. But there is, you know, there's this competition for dollars between military and civilian. There's also a different philosophy. I think the people who go into civilian space exploration, they come from Star Trek, just like I do. You know, you drive into the NASA parking lot and you see the bumper stickers that say, " Beam me up, Scotty," and you know, these are people who grew up with the idea that space is all for all mankind.
+Right, they did. Yes, they did. But there is, you know, there's this competition for dollars between military and civilian. There's also a different philosophy. I think the people who go into civilian space exploration, they come from Star Trek, just like I do. You know, you drive into the NASA parking lot and you see the bumper stickers that say, "Beam me up, Scotty," and you know, these are people who grew up with the idea that space is all for all mankind.
 
 [00:16:32] Art Bell:  
 Of course, yes.
@@ -202,7 +202,7 @@ So that was my what was promised to me, and they had a script written by a wonde
 Oh man!
 
 [00:21:33] Tess Gerritsen:  
-Yeah, that was a good movie. So the script came back, and there was a little concern because the third he followed the book very very closely, and that was part of the problem was the third act in the book, as maybe you remember, is really medical. A procedure is done on the heroine and saves her life, and that's not really cinematic. So I said, " Hey, I can fix your third act," and I wrote, rewrote the third act. And in my third act, a satellite is shot down. The debris destroys the International Space Station, and the heroine is left drifting in her spacesuit.
+Yeah, that was a good movie. So the script came back, and there was a little concern because the third he followed the book very very closely, and that was part of the problem was the third act in the book, as maybe you remember, is really medical. A procedure is done on the heroine and saves her life, and that's not really cinematic. So I said, "Hey, I can fix your third act," and I wrote, rewrote the third act. And in my third act, a satellite is shot down. The debris destroys the International Space Station, and the heroine is left drifting in her spacesuit.
 
 [00:22:09] Art Bell:  
 Wow!
@@ -254,7 +254,7 @@ Dark Matter Network News. I'm Amy Martin. Russia stepped up airstrikes in Syria 
 
 A van owner has reportedly snapped photos of a ghost that tried to vandalize his vehicle around 12 months ago. Paul Friday began to notice strange things going on in his Ford Transit. The 50-year-old who had bought a new generator for his van said it constantly needed repairing. Then things got a little strange. Paul told the Irish Daily Star after getting it fixed, it happened again, and the repairman said it must be a ghost. The article claims that a local exorcist banished the evil spirits to the light and believes that the ghosts had left. Then weird things continued to happen. Other spiritualists were invited in and said that they came out feeling physically drained. One spiritualist said that the spirit was very powerful and the best advice that she had was to probably just get rid of the vehicle. Since scrapping the van, he says that he believes he's now being haunted for these actions. "I just need someone to help me with it. It's becoming dangerous, and I honestly think they're trying to kill me," he says.
 
-Is the 44th president of the United States really a time traveler? A photo has emerged on a post in the Facebook group Art Bell's Midnight in the Desert fans from the blog Adopted by Aliens depicting the profile of a man bearing striking resemblance to the visage of Barack Obama, the photograph said to be from around 1900 shows the man in a Lincoln-style top hat and long coat, facing away from aristocrats as he passes by. One man in the left-hand corner of the photograph appears to also be saluting him. Who was this man, and what was his charge? You can check it out on the website adoptedbyaliens.`blogspot.com`. This has been Amy Martin for Dark Matter Network News.
+Is the 44th president of the United States really a time traveler? A photo has emerged on a post in the Facebook group Art Bell's Midnight in the Desert fans from the blog Adopted by Aliens depicting the profile of a man bearing striking resemblance to the visage of Barack Obama, the photograph said to be from around 1900 shows the man in a Lincoln-style top hat and long coat, facing away from aristocrats as he passes by. One man in the left-hand corner of the photograph appears to also be saluting him. Who was this man, and what was his charge? You can check it out on the website `adoptedbyaliens.blogspot.com`. This has been Amy Martin for Dark Matter Network News.
 
 [00:27:31] Art Bell:  
 How are you all doing, huh? Tonight is Tess Gerritsen, and what a story we're getting! It's just amazing the way things sometimes work out and sometimes don't. Anyway, so New Line originally scarfed this up, bought, paid you something, I presume, and I hope it was a fair amount.
@@ -290,7 +290,7 @@ Right. They always change things.
 Yeah, they always change things, and as you mentioned, when you get a piece of something, supposedly, you know, you're never going to get that. I mean, you just that has to be written off. It's never going to happen. I mentioned Hollywood can figure out a way. I get these statements all the time, and they're always zeros.
 
 [00:28:47] Tess Gerritsen:  
-Right. I mean, all you can hope for is a credit, "based upon" credit, and that you sell more books. That's really
+Right. I mean, all you can hope for is a credit, "based upon" credit, and that you sell more books. That's really what I'm saying.
 
 [00:28:54] Art Bell:  
 Well. That's right. Yeah. That's right. But if you do get paid up front, that's good. And so you got something from New Line. At least that's something. But ten years later.
@@ -326,7 +326,7 @@ So that was the first thing that tipped me off that there's something really rea
 Oh, it was.
 
 [00:31:34] Tess Gerritsen:  
-Yeah, but I got that queasy, queasy feeling. You know, you're sitting there and you think, " Oh my gosh!" I mean, he threw out the first three quarters of my book, and he just used he used my crisis point. That's what. That's there wasn't much of a plot to the movie. It was pretty much bam, the crisis starts, and that's this is how she survives. And I thought, wow, satellite debris hitting the space station, and she's drifting, and it's you know, there are my page. My book was 500 manuscript pages long, so there's a lot of plot. There's a lot of stuff going on, but it's as if he threw out the first part and just used the crisis from then on as his entire movie.
+Yeah, but I got that queasy, queasy feeling. You know, you're sitting there and you think, "Oh my gosh!" I mean, he threw out the first three quarters of my book, and he just used he used my crisis point. That's what. That's there wasn't much of a plot to the movie. It was pretty much bam, the crisis starts, and that's this is how she survives. And I thought, wow, satellite debris hitting the space station, and she's drifting, and it's you know, there are my page. My book was 500 manuscript pages long, so there's a lot of plot. There's a lot of stuff going on, but it's as if he threw out the first part and just used the crisis from then on as his entire movie.
 
 [00:32:11] Art Bell:  
 Yeah, I went to the opening day of the movie.
@@ -398,7 +398,7 @@ So now we have a.
 Oh my.
 
 [00:34:25] Tess Gerritsen:  
-We have now we have a connection, and my agent said, " What do you want to do about this? Do you want the name of an attorney?" And that's what started the whole big mess. I so I got a terrific attorney. I got a couple of attorneys who worked for me. And we started preliminarily, of course, with the investigation. You know who knew what and when did they know it? And then finally we filed a suit. It was in April of 2014.
+We have now we have a connection, and my agent said, "What do you want to do about this? Do you want the name of an attorney?" And that's what started the whole big mess. I so I got a terrific attorney. I got a couple of attorneys who worked for me. And we started preliminarily, of course, with the investigation. You know who knew what and when did they know it? And then finally we filed a suit. It was in April of 2014.
 
 [00:34:55] Art Bell:  
 Well, let me ask this: Did you ever get hold of Deep Throat?
@@ -488,7 +488,7 @@ Yeah, but their feeling is that the obligations did not transfer, even though th
 I see.
 
 [00:38:48] Tess Gerritsen:  
-So my understanding is that this is done often. This is what corporations do. This is why they have shell companies. So papers were flying back and forth. There was a lot of press. I was demonized, of course. I was the, you know, the greedy, lying writer. And a little over a year later, the judge agreed with the Warner Brothers side and dismissed it. Now, at that point, I had a choice. I could go on to appeal, which is what my lawyer wanted to do. My lawyer's actually won a case before the U.S. Supreme Court, and he was anxious to. He said, " I think we can go ahead and do this." But what I foresaw was that even when you win an appeal, you still have to go back to the original court. You still end up with the original judge. So we'd end up with her again. Number one, and number two, if we got to the point where they realized they were going to lose, we'd go to settlement, and I would be required to sign that nondisclosure agreement, which I did not want to do. So I decided to pull out, and you know, preserve my right to talk about it, and also, you know, the idea of going for years and years and years, which is what these lawsuits run.
+So my understanding is that this is done often. This is what corporations do. This is why they have shell companies. So papers were flying back and forth. There was a lot of press. I was demonized, of course. I was the, you know, the greedy, lying writer. And a little over a year later, the judge agreed with the Warner Brothers side and dismissed it. Now, at that point, I had a choice. I could go on to appeal, which is what my lawyer wanted to do. My lawyer's actually won a case before the U.S. Supreme Court, and he was anxious to. He said, "I think we can go ahead and do this." But what I foresaw was that even when you win an appeal, you still have to go back to the original court. You still end up with the original judge. So we'd end up with her again. Number one, and number two, if we got to the point where they realized they were going to lose, we'd go to settlement, and I would be required to sign that nondisclosure agreement, which I did not want to do. So I decided to pull out, and you know, preserve my right to talk about it, and also, you know, the idea of going for years and years and years, which is what these lawsuits run.
 
 [00:40:02] Art Bell:  
 Oh yes,
@@ -512,10 +512,10 @@ Yeah, the legal system is well. It's not just the lawyers; the legal system is s
 Yeah.
 
 [00:40:53] Tess Gerritsen:  
-Over the last two decades, 50 lawsuits, not a single writer won. The studios won everything, consistently, and this these lawyers are saying there's something very strange going on in the Ninth Circuit. You know, I'm sure some of these writers are probably crackpots, but they some of them were very well-respected screenwriters with credits who went up against studios, including the writers who wrote the screenplay for The Last Samurai. You know, they submitted it, and were told, " No, we're not interested." And a couple years later, the studio came out with The Last Samurai, about an American soldier who goes to fight in you know, in Civil War era Japan. That's pretty obscure.
+Over the last two decades, 50 lawsuits, not a single writer won. The studios won everything, consistently, and this these lawyers are saying there's something very strange going on in the Ninth Circuit. You know, I'm sure some of these writers are probably crackpots, but they some of them were very well-respected screenwriters with credits who went up against studios, including the writers who wrote the screenplay for The Last Samurai. You know, they submitted it, and were told, "No, we're not interested." And a couple years later, the studio came out with The Last Samurai, about an American soldier who goes to fight in you know, in Civil War era Japan. That's pretty obscure.
 
 [00:41:40] Art Bell:  
-It is, but I mean, as you're well aware, you've said it. When a big movie comes out and a lot of money's on the line, there are always people coming forward saying, " I have been ripped off."
+It is, but I mean, as you're well aware, you've said it. When a big movie comes out and a lot of money's on the line, there are always people coming forward saying, "I have been ripped off."
 
 [00:41:53] Tess Gerritsen:  
 Right, always crackpots.
@@ -548,7 +548,7 @@ So the attorney is doing his job.
 When can you do- Since when can you do that?
 
 [00:42:49] Tess Gerritsen:  
-Well, this has never been done before, and all. Let me tell you, this has thrown a shudder through all entertainment lawyers in Los Angeles. That now the lawyer is personally liable for taking on a case, and this is their way of just saying, " Don't you dare sue us." So 20 years, 50 writers have lost. Not a single writer has won.
+Well, this has never been done before, and all. Let me tell you, this has thrown a shudder through all entertainment lawyers in Los Angeles. That now the lawyer is personally liable for taking on a case, and this is their way of just saying, "Don't you dare sue us." So 20 years, 50 writers have lost. Not a single writer has won.
 
 [00:43:11] Art Bell:  
 And it sounds like attorneys are about to lose.
@@ -557,7 +557,7 @@ And it sounds like attorneys are about to lose.
 Attorneys are about to lose big as well. So this, there's something.
 
 [00:43:18] Art Bell:  
-So that's kind of like a shot across the bow to the attorney, saying, " Hey, don't take these cases."
+So that's kind of like a shot across the bow to the attorney, saying, "Hey, don't take these cases."
 
 [00:43:22] Tess Gerritsen:  
 That's right.
@@ -611,7 +611,7 @@ Yes.
 Yes, and so you know.
 
 [00:46:08] Art Bell:  
-So I know. I know. Yes, that's right. You have to be ready to pay a really big price, Tess. And any attorney worth his salt before he takes you on had better sit you down and tell you about the emotional toll because it's gigantic. Listen, hold tight. We're up top the hour here, so anyway, my guest is Tess Gerritsen, and the subject we're about to delve into is evil. I guess we're going to talk a little bit about evil. Now, you're a doctor, Tess, and I would say I'm just going to ballpark it here. I don't know, 75, 80 percent of the doctors I have dealt with all say that they don't believe in God.
+So I know. I know. Yes, that's right. You have to be ready to pay a really big price, Tess. And any attorney worth his salt before he takes you on had better sit you down and tell you about the emotional toll because it's gigantic. Listen, hold tight. We're up top of the hour here, so anyway, my guest is Tess Gerritsen, and the subject we're about to delve into is evil. I guess we're going to talk a little bit about evil. Now, you're a doctor, Tess, and I would say I'm just going to ballpark it here. I don't know, 75, 80 percent of the doctors I have dealt with all say that they don't believe in God.
 
 [00:47:00] Tess Gerritsen:  
 Well, that's interesting because I'm in that group. I am. I'm an agnostic.
@@ -632,10 +632,10 @@ Yeah, I'm afraid. You know what? I have to say, I agree with Carl Sagan. I'm afr
 Okay, but not a supernatural form.
 
 [00:48:11] Tess Gerritsen:  
-No, but there are still things that give me.
+No, but there are still things that give me chills.
 
 [00:48:14] Art Bell:  
-There's plenty evil from man. That's for sure.
+There's plenty of evil from man. That's for sure.
 
 [00:48:17] Tess Gerritsen:  
 Yeah, but there are things that give me chills because I always wonder. You know, I don't know if you know this about me, but I grew up with a mother who was a parapsychologist.
@@ -680,7 +680,7 @@ Yes, I you know I took my mother's ashes back to China after she died, and so we
 Right.
 
 [00:50:41] Tess Gerritsen:  
-So we lined up at the cemetery gates, and as we were leaving, we'd all turn around and say, " I'm leaving now to tell the spirits. You know, stay where you are. I've got to go home."
+So we lined up at the cemetery gates, and as we were leaving, we'd all turn around and say, "I'm leaving now to tell the spirits. You know, stay where you are. I've got to go home."
 
 [00:50:51] Art Bell:  
 Right. So you went through all that, and I don't know what to tell you. I just know that what you say is correct, pretty much across Asia, with you know, with some little variations, but it's true, and they believe all of that, and a lot of people here believe it too, Tess. But not many doctors, and I guess it's kind of drilled out of you from the beginning of medical school, right?
@@ -704,7 +704,7 @@ Yeah, I know.
 They know, and I'm envious. They're very lucky indeed. They don't have questions, and they don't want to entertain questions. They simply know. And so I guess if it turns out they're wrong, it won't matter, will it?
 
 [00:52:14] Tess Gerritsen:  
-No. And but if you know if they're right, you know, good. That's great. But right now, I think you know when you don't have faith, it's the future is it looks gloomy, and what you are reminded of is that this is what we have every day. Enjoy every single day, or as Warren Zevon once said, " Enjoy every sandwich."
+No. And but if you know if they're right, you know, good. That's great. But right now, I think you know when you don't have faith, it's the future is it looks gloomy, and what you are reminded of is that this is what we have every day. Enjoy every single day, or as Warren Zevon once said, "Enjoy every sandwich."
 
 [00:52:36] Art Bell:  
 Yes.
@@ -830,7 +830,7 @@ He tortured her and he drowned her in the toilet, and he went to prison. There's
 Have you ever come with any answers? I mean, any at all?
 
 [01:01:01] Tess Gerritsen:  
-No, I have. I have a couple of theories, but they tend to be very boringly scientific. I believe that there's a certain percentage of people who are simply sociopaths, and you know when you look, there's a wonderful book called " The Better Angels of Our Nature." I don't know if you've heard about that.
+No, I have. I have a couple of theories, but they tend to be very boringly scientific. I believe that there's a certain percentage of people who are simply sociopaths, and you know when you look, there's a wonderful book called "The Better Angels of Our Nature." I don't know if you've heard about that.
 
 [01:01:18] Art Bell:  
 No,
@@ -875,7 +875,7 @@ Seemingly,
 Yes. And in of course in Malacca, they would go around with machetes and they would just kill everybody they could get their hands on on the street. So the only thing he could come up with was they tended to be single males and they had anger issues and they had a weapon in their hand and they would do mass murder. So it you know the a number of murders just happens to correlate with how you know how deadly your weapon is. But this kind of behavior is seen in every single culture around the world. It's happened for centuries. And yes, it does. It is a mental health issue. It does- it seems to be these disaffected, unattached males who just don't have anything solid in their lives, and they go nuts.
 
 [01:04:36] Art Bell:  
-There was a social media quote of this guy saying, " It's the only way I'll ever get in the news."
+There was a social media quote of this guy saying, "It's the only way I'll ever get in the news."
 
 [01:04:41] Tess Gerritsen:  
 Yep, yep. I think they need to be noticed. So that's this is it's not that it's happening more often now; it's always happened, and that's what gives me some of the innate pessimism about humanity. If we ever if society ever collapses, there was this interesting lecture I saw by an FBI agent during the Kosovo mess. You know, when we were when there was all that ethnic cleansing.
@@ -890,7 +890,7 @@ And he said that a certain percentage of the murders there during in Kosovo were
 And none of this you would ascribe to evil?
 
 [01:05:50] Tess Gerritsen:  
-No, no, I think I you know now this is the theory. You know, I was trying to understand who these people are because those of us who are not like that, we don't understand the motive to kill somebody who you don't even know. We try to explain it. Is it mental illness? Well, okay, maybe some of them are mental illness, but then there's a certain subsegment of people who are perfectly sane by all standards. You know, they're sociopaths. They simply are opportunists. They will kill without any you know sense of sympathy. Those are the ones I'm more terrified of, actually, and they are always among us. And I don't know what the percentage.
+No, no, I think I you know now this is the theory. You know, I was trying to understand who these people are because those of us who are not like that, we don't understand the motive to kill somebody who you don't even know. We try to explain it. Is it mental illness? Well, okay, maybe some of them are mental illness, but then there's a certain subsegment of people who are perfectly sane by all standards. You know, they're sociopaths. They simply are opportunists. They will kill without any you know sense of sympathy. Those are the ones I'm more terrified of, actually, and they are always among us. And I don't know what the percentage is.
 
 [01:06:33] Art Bell:  
 Well, one explanation for the kind of person you just talked about, sociopath, yes, but evil, pure evil, can also be ascribed, and it's as good a guess as anything else.
@@ -956,7 +956,7 @@ Yeah, it's it is a it's a religious text which was not accepted as part of the r
 Ah, we're all right.
 
 [01:09:41] Tess Gerritsen:  
-Okay, so I come across this interesting quote: the Book of Enoch. Enoch, by the way, is a really holy, wonderful man who was said to have walked with God. He is in the line from Adam. I think he's like six or seven generations away from Adam, and he talks about these things called fallen angels. And the quote is like this: " And it came to pass when the children of men had multiplied that in those days were born unto them beautiful and comely daughters, and the angels, the children of the heavens, saw and lusted after them, and said to one another, ' Come, let us choose us wives from among the children of men and beget children.'"
+Okay, so I come across this interesting quote: the Book of Enoch. Enoch, by the way, is a really holy, wonderful man who was said to have walked with God. He is in the line from Adam. I think he's like six or seven generations away from Adam, and he talks about these things called fallen angels. And the quote is like this: "And it came to pass when the children of men had multiplied that in those days were born unto them beautiful and comely daughters, and the angels, the children of the heavens, saw and lusted after them, and said to one another, ' Come, let us choose us wives from among the children of men and beget children.'"
 
 [01:10:21] Art Bell:  
 That's right.
@@ -986,7 +986,7 @@ I don't, I don't, and yet, and yet, I get, and we're going to talk about this la
 I'm sure you do.
 
 [01:14:07] Tess Gerritsen:  
-From people, and among them are people who say, " You wrote your book. I read your book. You have- You're saying bad things about us."
+From people, and among them are people who say, "You wrote your book. I read your book. You have- You're saying bad things about us."
 
 [01:14:20] Art Bell:  
 Hold on, Tess. Tess Gerritsen is my guest.
@@ -994,9 +994,9 @@ Hold on, Tess. Tess Gerritsen is my guest.
 [01:14:23] Amy Martin:  
 Dark Matter Network News. I'm Amy Martin. Facebook will be bringing free internet services to residents in sub-Saharan Africa by middle of next year. The social media giant is partnering up with Eutelsat to launch a satellite leased from the Israeli company Spacecom through its `Internet.org` initiative. It has already brought internet access to over 20 countries through use of other satellites, lasers, and drones. As it looks to connect with its next billion users, General Mills, the same company under fire this year for utilizing the psychic television personality Miss Cleo, has reportedly issued a recall for nearly two million boxes of its gluten-free Cheerios. Company spokesperson Jim Murphy says that the recall comes as a contamination of wheat and oat products were found at a California manufacturing facility. He says that it is believed to be an isolated incident, accounting for around only one percent of annual cereal production.
 
-A video of an alleged skunk ape sighting has emerged from Plant City, Florida. A researcher by the name of Mitch Davis said that he was out in Alderman's Ford Nature Preserve when he spotted the creature at a distance. The shaky video depicts a dark bipedal humanoid figure striding at an impressive pace. You can see this video and more on bigfootresearch.`blogspot.com`. The first privately funded moon landing is scheduled for 2017. California-based company Moon Express plans to take regular trips to the moon to seek Luna's natural resources. They're also seeking to win the $20 million competition for Google's Lunar X project. Moon Express's MX-1 lunar lander hopes to fit aboard Rocket Lab's 52.5-foot-tall Electron rocket. Check more out online at `Space.com`.
+A video of an alleged skunk ape sighting has emerged from Plant City, Florida. A researcher by the name of Mitch Davis said that he was out in Alderman's Ford Nature Preserve when he spotted the creature at a distance. The shaky video depicts a dark bipedal humanoid figure striding at an impressive pace. You can see this video and more on `bigfootresearch.blogspot.com`. The first privately funded moon landing is scheduled for 2017. California-based company Moon Express plans to take regular trips to the moon to seek Luna's natural resources. They're also seeking to win the $20 million competition for Google's Lunar X project. Moon Express's MX-1 lunar lander hopes to fit aboard Rocket Lab's 52.5-foot-tall Electron rocket. Check more out online at `space.com`.
 
-As rains and floodwaters subside in South Carolina, residents and emergency management officials have reported that coffins are now rising up from grave sites. Residents suffering the consequences of Hurricane Joaquin notice that the coffins began to surface around Orangeburg, South Carolina. Is the 44th president of the United States really a time traveler? A photo has emerged on a post in the Facebook group Art Bell's Midnight in the Desert fans from the blog Adopted by Aliens, depicting the profile of a man bearing striking resemblance to the visage of Barack Obama. The photograph, said to be from around 1900, shows the man in a Lincoln style top hat and long coat, facing away from aristocrats as he passes by. One man in the left hand corner of the photograph appears to also be saluting him. You can check it out on the website adoptedbyaliens.`blogspot.com`. This has been Amy Martin for Dark Matter Network News.
+As rains and floodwaters subside in South Carolina, residents and emergency management officials have reported that coffins are now rising up from grave sites. Residents suffering the consequences of Hurricane Joaquin notice that the coffins began to surface around Orangeburg, South Carolina. Is the 44th president of the United States really a time traveler? A photo has emerged on a post in the Facebook group Art Bell's Midnight in the Desert fans from the blog Adopted by Aliens, depicting the profile of a man bearing striking resemblance to the visage of Barack Obama. The photograph, said to be from around 1900, shows the man in a Lincoln style top hat and long coat, facing away from aristocrats as he passes by. One man in the left hand corner of the photograph appears to also be saluting him. You can check it out on the website `adoptedbyaliens.blogspot.com`. This has been Amy Martin for Dark Matter Network News.
 
 [01:17:22] Art Bell:  
 She's really quite something, as I'm sure you've gathered by now, and like something else, he sang. She's walking the line, that's for sure. You really are. You're walking the line.
@@ -1020,13 +1020,13 @@ Yeah, the Nephilim. So here I wrote this book about the Mephisto Club and the Ne
 What, you did?
 
 [01:18:14] Tess Gerritsen:  
-Yes, of course I did. And the general, well, some of them were, I have seen evil. I can recognize them. I know them by their eyes. That's one line of. I got a lot of those, and we'll talk about some of those stories. But the ones that really kind of freaked me out were the ones that said, " You didn't say good things about us, and we're not happy." And let me-
+Yes, of course I did. And the general, well, some of them were, I have seen evil. I can recognize them. I know them by their eyes. That's one line of. I got a lot of those, and we'll talk about some of those stories. But the ones that really kind of freaked me out were the ones that said, "You didn't say good things about us, and we're not happy." And let me just say-
 
 [01:18:39] Art Bell:  
 Was that the worst of it, actually, or?
 
 [01:18:41] Tess Gerritsen:  
-Well, they were. They tried to educate me, and one of them, somebody who says, I think this person is trying to say that she's part Nephilim. She says, " Trust me, you really don't want to annoy them or make any of them feel really threatened by masses of stupid humans. Not a good idea."
+Well, they were. They tried to educate me, and one of them, somebody who says, I think this person is trying to say that she's part Nephilim. She says, "Trust me, you really don't want to annoy them or make any of them feel really threatened by masses of stupid humans. Not a good idea."
 
 [01:19:00] Art Bell:  
 Right?
@@ -1044,7 +1044,7 @@ Right. Okay. Well, in fact, there was an eruption 70,000 years ago that caused v
 Okay, right, I am familiar with that. They've got sampling and cores they've drilled that prove that.
 
 [01:20:50] Tess Gerritsen:  
-Right. So the human population, or what was essentially the human population, dropped to drastically to maybe just a few thousand individuals, and when you look at human genetics, you do find that a lot of the you know Y chromosomes all originated with one individual somewhere around 70,000 years ago. So we were on the edge of extinction, according to not just this woman but biologists. So this person said that's when the Nephilim stepped in and said, " Well, should we help the human race survive? Let's mate with them." And that's where she sees the legends coming through. Was that they decided to mix their genes with us, and we were able to bounce back after that 70,000-year disaster? So by introducing their stronger genetics, they helped human race survive. But now they are facing the aftermath, which is oh, humans are not as good as we thought they would be. They caused disaster. They caused wars. They're horrifying things. Maybe every so often we should have a cull. And she says that diseases have been introduced by the Nephilim, like plagues. They introduce strife into areas that need culling or are considered morally bankrupt.
+Right. So the human population, or what was essentially the human population, dropped to drastically to maybe just a few thousand individuals, and when you look at human genetics, you do find that a lot of the you know Y chromosomes all originated with one individual somewhere around 70,000 years ago. So we were on the edge of extinction, according to not just this woman but biologists. So this person said that's when the Nephilim stepped in and said, "Well, should we help the human race survive? Let's mate with them." And that's where she sees the legends coming through. Was that they decided to mix their genes with us, and we were able to bounce back after that 70,000-year disaster? So by introducing their stronger genetics, they helped human race survive. But now they are facing the aftermath, which is oh, humans are not as good as we thought they would be. They caused disaster. They caused wars. They're horrifying things. Maybe every so often we should have a cull. And she says that diseases have been introduced by the Nephilim, like plagues. They introduce strife into areas that need culling or are considered morally bankrupt.
 
 [01:22:08] Art Bell:  
 Have you run into the infamous Planet X yet?
@@ -1198,7 +1198,7 @@ Oh yeah, I remember that. That
 Yeah, do you remember that?
 
 [01:34:23] Caller 2 (Eric):  
-And my wife and I, she said, it's the most bizarre thing. Know, I was sitting there reading one day, and just out of nowhere, I just became terribly sad. And I called my wife. I'm like, " Are you okay?" She said, " Yeah, my patient's son was yelling at her, so we were both sad."
+And my wife and I, she said, it's the most bizarre thing. Know, I was sitting there reading one day, and just out of nowhere, I just became terribly sad. And I called my wife. I'm like, "Are you okay?" She said, "Yeah, my patient's son was yelling at her, so we were both sad."
 
 [01:34:42] Art Bell:  
 Really?
@@ -1252,7 +1252,7 @@ Well, I don't know how to explain that. That's you know, as they say, it's a mys
 It is, and there have been a couple of articles in. I read something called Science Digest, and there have been articles about the scent of somebody who's going to do evil. So the science is actually beginning to take a bite out of this. Just a very early, tentative bite, but they are.
 
 [01:38:30] Tess Gerritsen:  
-And you know, I think people now, when we sense evil, and this is a story that was told to me by a colleague, that she had a workman coming in to do something at the house, and her five-year-old girl saw the man and pulled her mother aside and says, " Mommy, that's a bad man."
+And you know, I think people now, when we sense evil, and this is a story that was told to me by a colleague, that she had a workman coming in to do something at the house, and her five-year-old girl saw the man and pulled her mother aside and says, "Mommy, that's a bad man."
 
 [01:38:48] Art Bell:  
 Yes,
@@ -1330,7 +1330,7 @@ And it's in something you just cannot describe. It's just it's a you said it you
 Oh yeah, yeah. Sometimes it's just either psychic or chemical or whatever, but yeah, you just know.
 
 [01:42:47] Tess Gerritsen:  
-You know, I don't know. I would say psychic, but I think that humans have an amazing ability, like you said, to read micro expressions that we detect so much more than we're conscious of, and that's really what instinct is.
+You know, I don't know if I would say psychic, but I think that humans have an amazing ability, like you said, to read micro expressions that we detect so much more than we're conscious of, and that's really what instinct is.
 
 [01:43:02] Art Bell:  
 All right. Well, all right. Instinct. You want to call it instinct, Eric? Thank you for the call. How about this example, Tess? You're out in the woods, right? And you're a hunter, and you've got a high-powered rifle, 30 out six, and you've got it trained on a buck out there.
@@ -1372,13 +1372,13 @@ Yeah, let's do it.
 All right. Good. Colorado Springs. Hello there. You're on the air with Tess.
 
 [01:44:39] Caller 3 (Kevin):  
-Hi, Art, this is Kevin, and just follow up what you're saying. I'm blind. I felt that expression of someone staring at me. Before I became blind. I felt it when I'm blind, and also, talk to any victim of child abuse. They have a term called hypervigilance.
+Hi, Art, this is Kevin, and just to follow up what you're saying. I'm blind. I felt that expression of someone staring at me. Before I became blind. I felt it when I'm blind, and also, talk to any victim of child abuse. They have a term called hypervigilance.
 
 [01:45:08] Tess Gerritsen:  
 Yeah.
 
 [01:45:09] Caller 3 (Kevin):  
-And children that sometimes goes into adulthood. And I've gotten the same sense over people. I worked as a medic. I'll follow up one other thing by saying, " That's exactly right about the full moon effect."
+And children that sometimes goes into adulthood. And I've gotten the same sense over people. I worked as a medic. I'll follow up one other thing by saying, "That's exactly right about the full moon effect."
 
 [01:45:27] Art Bell:  
 Yeah,
@@ -1456,7 +1456,7 @@ You know, I would say it would be the same effect, basically. That like Art was 
 Right?
 
 [01:48:52] Caller 4 (Stephen):  
-Yeah, that we all had, and it's all there. It's always there. It's just we've forgotten how to use. Everybody's gotten more you know commonplace now, and they just I think that's why people you know get into accidents and they say that they weren't paying attention or didn't see it came out of nowhere. And I think honestly it's one of those because they're just not aware of their surroundings anymore. They can't feel the energies or the vibes that people are putting out around them. Kind of like if you walk too close to a TV, you can feel the static and the energy actually coming off of a TV. I think it's the same way with people.
+Yeah, that we all had, and it's all there. It's always there. It's just we've forgotten how to use it. Everybody's gotten more you know commonplace now, and they just I think that's why people you know get into accidents and they say that they weren't paying attention or didn't see it came out of nowhere. And I think honestly it's one of those because they're just not aware of their surroundings anymore. They can't feel the energies or the vibes that people are putting out around them. Kind of like if you walk too close to a TV, you can feel the static and the energy actually coming off of a TV. I think it's the same way with people.
 
 [01:49:19] Tess Gerritsen:  
 Yeah, yeah. Oh, we need to do this study. We need to get some veterans together and see if they can tell when they're being stared at.
@@ -1465,7 +1465,7 @@ Yeah, yeah. Oh, we need to do this study. We need to get some veterans together 
 Oh yeah, definitely go down to your local VA. I mean, just sit there. I mean, you can actually sit in a VA hospital and just feel it and watch it. You'll see all the veterans. They'll be able to tell you who walked in a door that you may not even notice that was there, and they'll be able to tell you what color shirt they're wearing, how tall they are, with how they are acting, their mannerisms, the whole nine yards, just sitting there.
 
 [01:49:44] Art Bell:  
-Okay. Yeah. Thank you very much for the call. You know, people will say, " Oh, it's anecdotal," but it's more than that. There's something real about it. I say Tess, something real about it. So.
+Okay. Yeah. Thank you very much for the call. You know, people will say, "Oh, it's anecdotal," but it's more than that. There's something real about it. I say Tess, something real about it. So.
 
 [01:49:57] Tess Gerritsen:  
 Well, I'm open to numbers. I would love to see some numbers on that.
@@ -1480,13 +1480,13 @@ I'm open to alternative thought. That's all. I think that you know, I dive into 
 They say that these people who commit these crimes we were talking about earlier have an absolute absence of empathy, absolute absence of empathy. Hard for me to understand, but I guess I can grasp it a little bit. Let's go to Gardnerville, California, or Nevada, rather, on the phones. Hi,
 
 [01:51:19] Caller 5:  
-Hi. I had something happen to me that was so unbelievable. I was at work and I stepped outside just for a few minutes. And as I stepped outside, I thought I saw three people walk inside. So I turned around and went right back in. As I was standing there, it was like all my hair just stood up, and I froze. And I was looking at the three people, and I thought, " Oh my God, I'm thinking death." And I looked at them, and they were looking down. They didn't look up at all, and they weren't really looking at anything. There was no, they had really no reason to be in there, but their presence was so scary. So I was waiting for a ride to come pick me up, and it was closing time, and so I could barely talk because I just froze. You could feel it. So anyway, I said, " Well, I have to close," and I was scared to even say that. And they go, and they didn't say a word, and they just slowly walked out. And the person that came to pick me up in the car, I got in the car, and he goes, he had just, I had sliding windows, you could look into where my counter was, and when the three left, the person that picked me up said, " I have their license plate." I go, " You felt them from inside." He goes, " Yes." So he took the license plate. Listen to this. So I go, " Oh my God, this is telling us something. This is." I go, " We got to call the police." I go, " But nothing happened." You know, I said, " But it was so strong."
+Hi. I had something happen to me that was so unbelievable. I was at work and I stepped outside just for a few minutes. And as I stepped outside, I thought I saw three people walk inside. So I turned around and went right back in. As I was standing there, it was like all my hair just stood up, and I froze. And I was looking at the three people, and I thought, "Oh my God, I'm thinking death." And I looked at them, and they were looking down. They didn't look up at all, and they weren't really looking at anything. There was no, they had really no reason to be in there, but their presence was so scary. So I was waiting for a ride to come pick me up, and it was closing time, and so I could barely talk because I just froze. You could feel it. So anyway, I said, "Well, I have to close," and I was scared to even say that. And they go, and they didn't say a word, and they just slowly walked out. And the person that came to pick me up in the car, I got in the car, and he goes, he had just, I had sliding windows, you could look into where my counter was, and when the three left, the person that picked me up said, "I have their license plate." I go, "You felt them from inside." He goes, "Yes." So he took the license plate. Listen to this. So I go, "Oh my God, this is telling us something. This is." I go, "We got to call the police." I go, "But nothing happened." You know, I said, "But it was so strong."
 
 [01:52:54] Art Bell:  
 So did you? So did you run the plate?
 
 [01:52:56] Caller 5:  
-I called the police and I told the police. I said, " Listen, I know this is crazy, but I have to tell you what happened because it was too strong."
+I called the police and I told the police. I said, "Listen, I know this is crazy, but I have to tell you what happened because it was too strong."
 
 [01:53:03] Art Bell:  
 And the person in the car. Okay, so how did
@@ -1498,7 +1498,7 @@ The police said?
 Yes,
 
 [01:53:07] Caller 5:  
-The police said, " I know." They said, " You know, it's okay. You did the right thing." He goes, " What's the license plate?" We told him the license plate, and he goes, "Listen, we were looking for three people in the same description of the car," he goes, "for kidnapping."
+The police said, "I know." They said, "You know, it's okay. You did the right thing." He goes, "What's the license plate?" We told him the license plate, and he goes, "Listen, we were looking for three people in the same description of the car," he goes, "for kidnapping."
 
 [01:53:26] Tess Gerritsen:  
 Ooh,
@@ -1534,7 +1534,7 @@ No, no, no, no, no. I'm going to tell a story that I know my audience has heard,
 Okay. Go ahead.
 
 [01:54:10] Art Bell:  
-I lived, Tess, in Santa Barbara, California, at one point, and I had a beautiful little. I lived by myself. I had a little garden apartment, and I had some sliding doors in my apartment, and through those doors you could look out across the grass at the street, and I would park my car, and you were allowed to on the street, right? And literally in front of those sliding glass doors, and then I had the curtains closed, so I wasn't always looking out and allowing people to look in, I had curtains closed, and I came home one day. Tess, this is-I swear to God, the truth-or I swear to anybody you think is important-that it's the truth. I sat down to watch TV. I was watching the evening news. I even say the newscaster; it was so long ago, and it would date me. And something came washing over me, Tess, like waves hitting me. Somebody saying, " Your car's going to get hit. You're going-something's going to happen to your car. It's going to get hit." So I went. Oh, I said a bad word. Walked over, opened the curtains, looked out at my car, and it was fine. I said another bad word. Went back and sat down to watch the news. Here it comes again, washing over me. Get up, get up! Something's going to happen to your car. Another bad word. Go over and I look at my car; it's fine. Third time, Tess. This is truth. Third time. I mean, it was so overwhelming that you could not ignore it. Finally, I went over, opened my curtains, slid the door open, watched as a guy walked down the path in next to my apartment, which went down to the street. He got in the car in front of mine, started the engine, put it in reverse, and hit my car. I it so shocked me, Tess, that I sank to my knees. And but not so much that I wasn't smart enough to get up and say, " Hey, I saw that." And he said, " I'm stopping. I'm stopping."
+I lived, Tess, in Santa Barbara, California, at one point, and I had a beautiful little. I lived by myself. I had a little garden apartment, and I had some sliding doors in my apartment, and through those doors you could look out across the grass at the street, and I would park my car, and you were allowed to on the street, right? And literally in front of those sliding glass doors, and then I had the curtains closed, so I wasn't always looking out and allowing people to look in, I had curtains closed, and I came home one day. Tess, this is-I swear to God, the truth-or I swear to anybody you think is important-that it's the truth. I sat down to watch TV. I was watching the evening news. I even say the newscaster; it was so long ago, and it would date me. And something came washing over me, Tess, like waves hitting me. Somebody saying, "Your car's going to get hit. You're going-something's going to happen to your car. It's going to get hit." So I went. Oh, I said a bad word. Walked over, opened the curtains, looked out at my car, and it was fine. I said another bad word. Went back and sat down to watch the news. Here it comes again, washing over me. Get up, get up! Something's going to happen to your car. Another bad word. Go over and I look at my car; it's fine. Third time, Tess. This is truth. Third time. I mean, it was so overwhelming that you could not ignore it. Finally, I went over, opened my curtains, slid the door open, watched as a guy walked down the path in next to my apartment, which went down to the street. He got in the car in front of mine, started the engine, put it in reverse, and hit my car. I it so shocked me, Tess, that I sank to my knees. And but not so much that I wasn't smart enough to get up and say, "Hey, I saw that." And he said, "I'm stopping. I'm stopping."
 
 [01:56:18] Tess Gerritsen:  
 Yeah.
@@ -1567,7 +1567,7 @@ And he suddenly collapsed and died in his room. And his family, which was out sh
 Well,
 
 [01:57:51] Tess Gerritsen:  
-You know, they came running back in, and I remember all of us thinking, " Oh my, you know how did this? How did this work?" So I, you know, I have seen that. Certainly, I was practicing in Honolulu at the time, where there's people believe in ghosts there.
+You know, they came running back in, and I remember all of us thinking, "Oh my, you know how did this? How did this work?" So I, you know, I have seen that. Certainly, I was practicing in Honolulu at the time, where there's people believe in ghosts there.
 
 [01:58:06] Art Bell:  
 Yes, I know,
@@ -1645,7 +1645,7 @@ Yeah,
 They will do everything to protect themselves.
 
 [02:00:36] Caller 6 (Scott):  
-Yeah, and one of the speeches that Al Pacino gives as head of this international law firm, you know, somebody asked why the law? As this evil character, he said, " Well, the law reaches into everything: business, finance, entertainment,
+Yeah, and one of the speeches that Al Pacino gives as head of this international law firm, you know, somebody asked why the law? As this evil character, he said, "Well, the law reaches into everything: business, finance, entertainment,
 
 [02:00:54] Art Bell:  
 Everywhere,
@@ -1778,7 +1778,7 @@ Hey, yeah, I was just wanted to share a little experience I had because I'm got 
 Well, I'm not sure exactly what you mean, but I guess you can sense when somebody's coming for you, whether it's with evil intent or just joking around. I don't know, but I do believe that we have these senses. And again, Tess, you've said that they've done testing that shows that people really don't know when they're being stared at. Can you actually quote that study? Do you know?
 
 [02:09:44] Tess Gerritsen:  
-I can't remember where I saw that. I remember. I remember seeing that and thinking, " Well, that's surprising because I always felt that I could sense when people are staring at me." I'll I will find I will hunt that down and email it to you if I can.
+I can't remember where I saw that. I remember. I remember seeing that and thinking, "Well, that's surprising because I always felt that I could sense when people are staring at me." I'll I will find I will hunt that down and email it to you if I can.
 
 [02:09:58] Art Bell:  
 I would love that. Yeah, because it's just it's so hard to buy. Ray, hello, Ray on Skype.
@@ -1793,7 +1793,7 @@ Doing fine.
 So I have a little something for Tess. I just want to say thank you for being one of the few scientists out there that's willing to say I don't know.
 
 [02:10:19] Tess Gerritsen:  
-That's probably the best thing that a scientist could learn to say. I mean, because there's so many things we don't know, and to be honest about it, instead of saying, " Well, I have a theory."
+That's probably the best thing that a scientist could learn to say. I mean, because there's so many things we don't know, and to be honest about it, instead of saying, "Well, I have a theory."
 
 [02:10:29] Art Bell:  
 Is that it, caller? Okay, well, that was enough. Thank you. Thank you. That's right. Saying I don't know sometimes is so the right thing to do, the right thing to say. If you don't know, just say it.
@@ -2036,7 +2036,7 @@ I'll hop off and let you answer another call.
 Take care. One thing that I think would be very difficult, Tess, would be writing a book, having it purchased by a motion picture company, and then being an advisor on the movie, and watch your book get decimated.
 
 [02:19:01] Tess Gerritsen:  
-It happens all the time. You know, authors always complain. They say, " Oh, they ruined my book." But the truth is, yeah, your book is still there on the shelves. The book has not been ruined. Hollywood may have just made a shoddy reproduction of it. Once it gets into the hands of Hollywood producers, they want to be in control, and unless you're J.K. Rowling who can exert that control, you've really lost it.
+It happens all the time. You know, authors always complain. They say, "Oh, they ruined my book." But the truth is, yeah, your book is still there on the shelves. The book has not been ruined. Hollywood may have just made a shoddy reproduction of it. Once it gets into the hands of Hollywood producers, they want to be in control, and unless you're J.K. Rowling who can exert that control, you've really lost it.
 
 [02:19:27] Art Bell:  
 So, are you going to continue to write, Tess? Is that where your career now is firmly planted?
@@ -2066,7 +2066,7 @@ She was 98, and at that point she could barely talk.
 Right.
 
 [02:20:25] Caller 14 (Heather):  
-The nurse came in and she looked at me and she said, " It's you know, it's visiting hours are over." And I said, " Well, I don't want to leave her." I said, " She's you know, she's not going to make it through the night." And the nurse says, " Honey, she's fine. Her vitals are fine. She's good. She's going to be okay." And at that point, I walked over to my grandmother and I looked at her, and she looked at me and she says, " Honey, I'm going to be okay." So I'm listening to your stories tonight, and I'm listening to you know how people the stories, and I was thinking about that, and I was thinking that. I
+The nurse came in and she looked at me and she said, "It's you know, it's visiting hours are over." And I said, "Well, I don't want to leave her." I said, "She's you know, she's not going to make it through the night." And the nurse says, "Honey, she's fine. Her vitals are fine. She's good. She's going to be okay." And at that point, I walked over to my grandmother and I looked at her, and she looked at me and she says, "Honey, I'm going to be okay." So I'm listening to your stories tonight, and I'm listening to you know how people the stories, and I was thinking about that, and I was thinking that. I
 
 [02:21:01] Art Bell:  
 Well finish your story. What happened?
