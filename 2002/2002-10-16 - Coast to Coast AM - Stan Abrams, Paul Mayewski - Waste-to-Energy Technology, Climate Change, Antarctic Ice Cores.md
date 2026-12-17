@@ -686,7 +686,7 @@ Right, but then you've calibrated essentially anyway.
 Yes, but to answer your question about 50,000 years, by the time you get back that far, there are fewer ways to calibrate, so there would be error on 50,000 years of perhaps one to two thousand years, perhaps a little bit more, perhaps not. However, if you looked at a chunk of ice that was five hundred years long, you could actually say that it was absolutely five hundred years long because we can count each one of the years in there. It may tend to float a little bit in time. If you go to the younger part of the record, the errors would be significantly smaller. Ten thousand years ago, the error might only be in very very good ice cores, a hundred or two hundred years.
 
 [00:54:56] Art Bell:  
-How do you go to some of these places that you? It says you go to here. I mean, the Tibetan Plateau, the Himalayas. I mean, are you out there climbing mountains, or how? What do you do? Or does somebody else climb for you, or what?
+How do you go to some of these places that it says you go to here? I mean, the Tibetan Plateau, the Himalayas. I mean, are you out there climbing mountains, or how? What do you do? Or does somebody else climb for you, or what?
 
 [00:55:12] Paul Mayewski:  
 That's a great part of the job. We do get to travel to all of these remote places.
@@ -767,7 +767,7 @@ But what we're of course also trying to do is to look at the whether or not ther
 Hold on for a sec, doctor. I'm Art Bell. This is Coast to Coast AM. Doctor Paul Mayewski is my guest, and we're talking about what's happened to us and may yet occur to us. In a moment, we're going to ask about that, you know, that troublesome woolly mammoth question. Green little things in their mouths of woolly mammoths, right? How does that happen over thousands of years? Answer is it doesn't. Happens well almost instantaneously. Right?
 
 [01:07:04] Art Bell:  
-Part of the show tonight, Dr. Mayewski and myself both got a similar, in fact, exact copy of an email from somebody who asks a very provocative question about those woolly mammoths. Those troublesome woolly mammoths we'll ask in a moment.
+Prior to the show tonight, Dr. Mayewski and myself both got a similar, in fact, exact copy of an email from somebody who asks a very provocative question about those woolly mammoths. Those troublesome woolly mammoths we'll ask in a moment.
 
 [01:07:53] Art Bell:  
 Once again, the very highly credentialed Dr. Paul Mayewski. Doctor, I got an email that says, "Please, Art, ask that good doctor to explain the shortest time frame for an ice age compared to the instantaneous freezing of mammoths with fresh, undigested tropical vegetation in their mouths and stomachs in Siberia. These animals were frozen so quickly; they were totally unaware that it was even happening to them. No expression of fear, none of them fleeing. It occurred in the blink of an eye." Doctor, where does that fit into the thousands of years, or even shorter, cycle? Where does that fit in?
@@ -881,7 +881,7 @@ Other parts of the century, and along with that goes dramatic changes in precipi
 Well, yeah, I keep seeing these. I saw it all summer long. Records here, records there. High temperatures here, highest hottest summer. Blah blah blah. How does this? How does that? Records falling all over the place. Gee whiz! You'd think that's the kind of thing you would see as you neared a threshold event, wouldn't you?
 
 [01:21:12] Paul Mayewski:  
-It's very likely. We this period of intensified El Niños of the 1990s. This certainly not something we've experienced in the last hundred years, or necessarily the last few hundred years.
+It's very likely. This period of intensified El Niños of the 1990s is certainly not something we've experienced in the last hundred years, or necessarily the last few hundred years.
 
 [01:21:27] Art Bell:  
 Really? Because you know people tend to say, well, you know, it's just the media. I mean, the media suddenly is swinging around, wielding words like El Niño, and it was always there. You know, big deal. Now we just talk more about it. But you're saying really that's not so. That El Niño is in fact more frequent, so it's not just the media wielding the word more frequently.
@@ -1016,7 +1016,7 @@ Okay, in ice cores, this is a question from Robert, Alabama. In these ice cores,
 That's a very good question, and that's exactly what people look at in the marine sediments, which go back hundreds of thousands of years. But our records are really not old enough to necessarily see those reversals, and there isn't necessarily enough iron or magnetic material in our ice cores to use that technique. But it's one that's used in the marine community.
 
 [01:36:58] Art Bell:  
-Okay, are there parallels between the issues surrounding acid rain? I remember incredible stories about acid rain, and they would show forests beginning to disintegrate, trees beginning to disintegrate, and all the acid rain stories. Is acid rain gone? Have we cleaned up our act so we don't get any more acid rain, or is simply not being reported on, or what?
+Okay, are there parallels between the issues surrounding acid rain? I remember incredible stories about acid rain, and they would show forests beginning to disintegrate, trees beginning to disintegrate, and all the acid rain stories. Is acid rain gone? Have we cleaned up our act so we don't get any more acid rain, or is it simply not being reported on, or what?
 
 [01:37:24] Paul Mayewski:  
 Except there's still acid rain in the atmosphere, particularly around and downwind from large industrial areas. The Clean Air Act, which was started in the late 1970s, was very effective in cleaning up the amount of sulfur in the atmosphere and its sulfur sulfuric acid and nitric acid, which are the two primary forms. Most of the acid rain, the increased acid rain levels of the last few decades, have been a consequence of humans. But at the same time, our energy uses are going up. So while we have a Clean Air Act that protects us and has kept those levels from going higher than the 1980 levels, they're still there. And if you live downwind from large industrial sources, you do experience acid rain.
