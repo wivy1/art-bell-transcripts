@@ -1397,7 +1397,7 @@ Well, good evening, Art. It is going to be an intriguing evening, I think.
 Already, huh?
 
 [00:58:48] Richard C. Hoagland:  
-The last guest was kind of an interesting segue to this because it's now turned into hold on your hats, guys, a possible UFO story. Remember the story I told you that's on NPR on the NPR website from Richard Harris, who was a science correspondent for NPR. He was at McMurdo in December of 2000, which was a couple of three months ago, right? And there was this big rumor going around the base that they were going to have a major UFO landing sometime imminent, and he even found a poster. Well, while he was there, apparently.
+The last guest was kind of an interesting segue to this because it's now turned into- hold on to your hats, guys- a possible UFO story. Remember the story I told you that's on NPR on the NPR website from Richard Harris, who was a science correspondent for NPR? He was at McMurdo in December of 2000, which was a couple, three months ago, right? And there was this big rumor going around the base that they were going to have a major UFO landing sometime imminent, and he even found a poster. Well, while he was there, apparently-
 
 [00:59:25] Art Bell:  
 I'm sorry, Richard. What year was this?
@@ -1409,25 +1409,31 @@ December of 2000.
 2000\. All right.
 
 [00:59:30] Richard C. Hoagland:  
-Just before the turn of 2001. Right. Gotcha. So it's a couple of three months ago. Okay. Which is kind of the windup of summer down there. You know, the summer fall season ends in February, so this was you know coming to a close of the of another season.
+Just before the turn of 2001.
+
+[00:59:31] Art Bell:  
+Right. Gotcha.
+
+[00:59:32] Richard C. Hoagland:  
+So it's a couple, three months ago. Okay. Which is kind of the wind-up of summer down there. You know, the summer-fall season ends in February, so this was, you know, coming to a close of another season.
 
 [00:59:42] Art Bell:  
-How does a rumor? I mean, I guess it's silly to ask this question because you never know how rumors get started. But I mean, this is a big one of a of UFO that's going to land right here in the Antarctic.
+How does a rumor- I mean, I guess it's silly to ask this question because you never know how rumors get started. But I mean, this is a big one of a- of UFO that's going to land right here in the Antarctic.
 
 [00:59:52] Richard C. Hoagland:  
-Well, you know what is curious is that Harris report says that the news itself on base is controlled. There is no free press. It is government. It is the U.S. government running the place. This is a town with 1,200 people during the summer, 85 buildings, you know, hangars and of you know astrophysical observatories and cam labs and you know people looking at penguins and things like that.
+Well, you know what is curious is that Harris' report says that the news itself on base is controlled. There is no free press. It is government. It is the U.S. government running the place. This is a town with 1,200 people during the summer, 85 buildings, you know, hangars and, you know, astrophysical observatories and chem labs and, you know, people looking at penguins and things like that.
 
 [01:00:22] Art Bell:  
 Right.
 
 [01:00:23] Richard C. Hoagland:  
-So it's a major small town, but it's run by the National Science Foundation through Raytheon Polar Services. And Harris made a point to say that the official news, you know, what they see on their local TV, what they see on their webcast, what they see in their little handprinted newspaper is all government controlled. So he said that the major source of news for people is the rumor mill, which is not controlled. And then he goes out of his way to point up this story of a major UFO landing over the biggest base in Antarctica sometime in December. And then he said he found this poster, which I wish he'd send me a copy because I like to see what it looked like. And then when they found the culprit, when the authorities, you know, found the culprit, what do they do? They deported the guy back to New Zealand. They kicked him off the continent.
+So it's a major small town, but it's run by the National Science Foundation through Raytheon Polar Services. And Harris made a point to say that the official news, you know, what they see on their local TV, what they see on their webcast, what they see in their little hand-printed newspaper, is all government-controlled. So he said that the major source of news for people is the rumor mill, which is not controlled. And then he goes out of his way to point up this story of a major UFO landing over the biggest base in Antarctica sometime in December. And then he said he found this poster, which I wish he'd send me a copy because I'd like to see what it looked like. And then when they found the culprit, when the authorities, you know, found the culprit, what do they do? They deported the guy back to New Zealand. They kicked him off the continent.
 
 [01:01:15] Art Bell:  
-Yeah, he actually they deported him. Yeah.
+Yeah, he actually- they deported him. Yeah.
 
 [01:01:20] Richard C. Hoagland:  
-And this is on the official NPR website. I mean, I used to do things for National Public Radio. I have friends that are in high places at NPR, and NPR doesn't kind of kid around. So why was this rumor going around? That was kind of in the back of my mind. Well, last night we talked about that the eleven Americans have been flown by the Hercules, the Royal New Zealand Air Force Hercules, successfully on a seven and a half hour flight back from McMurdo to Christchurch, and the four, you know, very ill, injured, whatever you want to call it, Americans have been put into hospital in Christchurch, and we had our source, one of our three sources now that we have in New Zealand, reporting to us on a almost hourly basis. One of the problems are is that it's you know it's the other side of the world.
+And this is on the official NPR website. I mean, I used to do things for National Public Radio. I have friends that are in high places at NPR, and NPR doesn't kind of kid around. So why was this rumor going around? That was kind of in the back of my mind. Well, last night we talked about that the 11 Americans have been flown by the Hercules, the Royal New Zealand Air Force Hercules, successfully on a seven-and-a-half-hour flight back from McMurdo to Christchurch, and the four, you know, very ill, injured, whatever you want to call it, Americans have been put into hospital in Christchurch, and we had our source, one of our three sources now that we have in New Zealand, reporting to us on an almost hourly basis. One of the problems are is that it's, you know, it's the other side of the world.
 
 [01:02:04] Art Bell:  
 I know.
@@ -1442,46 +1448,46 @@ Did they actually report that?
 That is a direct quote. In fact, let me go back in my emails here and pull up the proper email from one of our key sources.
 
 [01:02:28] Art Bell:  
-These were two of the personnel. These were two of the personnel you reported last night that were critically but stable. Critically ill but stable.
+These were two of the personnel you reported last night that were critically but stable- critically ill but stable.
 
 [01:02:36] Richard C. Hoagland:  
-Yeah, according to Raytheon's John Shreve, who is the he was kind of the personnel commander of the mission.
+Yeah, according to Raytheon's John Sherve, who is the- he was kind of the personnel commander of the mission.
 
 [01:02:44] Art Bell:  
-Yes,
+Yes.
 
 [01:02:44] Richard C. Hoagland:  
-He confirmed that two of the personnel were in Christchurch Hospital in quote critical but stable condition, and added that they were expected to pull through.
+He confirmed that two of the personnel were in Christchurch Hospital in, quote, "critical but stable condition," and added that they were expected to pull through.
 
 [01:02:55] Art Bell:  
 And so,
 
 [01:02:57] Richard C. Hoagland:  
-But down further in my sources' email, he says there is currently some confusion within the hospital about exactly where the critical but stable patients are. Now, how the hell do you lose, you know, critical ill patients who are in the focus of worldwide attention?
+But down further in my source's email, he says, "There is currently some confusion within the hospital about exactly where the critical but stable patients are." Now, how the hell do you lose, you know, critical ill patients who are in the focus of worldwide attention?
 
 [01:03:15] Art Bell:  
 Don't you normally have critically ill patients in critical care wards?
 
 [01:03:19] Richard C. Hoagland:  
-Probably in the what? What do they call that? The no, the critical care facility.
+Probably in the what? What do they call that? The- no, the critical care facility.
 
 [01:03:24] Art Bell:  
-Or I was in one of those. If they yes, you were. Or when you're very closely watched, monitored because
+Or I was in one of those. If they yes, you were. Or when you're very closely watched, monitored because-
 
 [01:03:29] Richard C. Hoagland:  
-Oh, absolutely, you can't take a wink when people coming in and out, taking your blood, taking your temperatures, tubes and monitors
+Oh, absolutely, you can't take a wink when people coming in and out, taking your blood, taking your temperatures, tubes and monitors-
 
 [01:03:37] Art Bell:  
 And all kinds of stuff like that.
 
 [01:03:38] Richard C. Hoagland:  
-And they and apparently they quote could not find where these people were in the hospital
+And they- and apparently they, quote, "could not find where these people were in the hospital."
 
 [01:03:44] Art Bell:  
 Or, Richard, or they were taken to a place of isolation.
 
 [01:03:48] Richard C. Hoagland:  
-Exactly. So now we fast forward the film, as we used to say. And when I, you know, logged on this evening to get my daily dose of what's going on from our sources down there, let me read for you almost word for word what came in this evening from one of my key sources, because this now this tale is going from abnormal and anomalistic to bizarre.
+Exactly. So now we fast forward the film, as we used to say. And when I, you know, logged on this evening to get my daily dose of what's going on from our sources down there, let me read for you almost word for word what came in this evening from one of my key sources, because this- now this tale is going from abnormal and anomalistic to bizarre.
 
 [01:04:11] Art Bell:  
 All right. We're not going to have time before the break. Okay.
@@ -1496,10 +1502,10 @@ I guess they've got the doctor out, right?
 The doctor was extracted.
 
 [01:04:22] Art Bell:  
-I love that term. Extracted. Yes. And yeah. You think that the doctor's removal was more or less a cover for what else is going on?
+I love that term. Extracted. Yes. And yeah. You think that the doctor's removal was more or less a cover for what else is going on, don't you?
 
 [01:04:30] Richard C. Hoagland:  
-That's exactly what this email is going to be telling us when we come back from the other side of the break. And the important thing is that it's being reported in New Zealand that the doctor don't want to go. I mean, here's a guy supposedly desperately ill with pancreatitis. He's passed gallstones. My grandmother, when we were, you know, all you know, as kids growing up, she had gallstones, and believe me, everybody who's ever had a relative with them, it is it's a nightmare.
+That's exactly what this email is going to be telling us when we come back from the other side of the break. And the important thing is that it's being reported in New Zealand that the doctor don't want to go. I mean, here's a guy supposedly desperately ill with pancreatitis. He's passed gallstones. My grandmother, when we were, you know, all you know, as kids growing up, she had gallstones, and believe me, everybody who's ever had a relative with them, it is- it's a nightmare.
 
 [01:04:53] Art Bell:  
 It's a real serious thing.
@@ -1511,10 +1517,10 @@ Awful.
 All right, understood. Richard, hold it right there. We'll be right back. And sorry for the guests that are getting pushed, but this is all very important stuff. I'm Art Bell. This is Coast to Coast AM, and it just keeps rolling through the night. Stay with us.
 
 [01:06:42] Art Bell:  
-Richard C. Hoagland is here. We're talking about the remarkable events going on in Antarctica, and they are remarkable, and they're about to get more remarkable. Harkening back for just one second Deek Richards' story, which we unwound in the first hour and a quarter or so, Neil in Cave Creek, Arizona, writes, "Hey Art, remember David Adair's description of the alien engine he was allowed to examine at Area 51? You know, I recall him describing a series of tubes that comprised part of that engine. Sounds a lot like what Deek was describing, doesn't it? Maybe you ought to get David Adair back on your show. And then the other part of it was the touch of the craft itself. Remember what David Adair said about that?" We'll be right back.
+Richard C. Hoagland is here. We're talking about the remarkable events going on in Antarctica, and they are remarkable, and they're about to get more remarkable. Harkening back for just one second to Deek Richards' story, which we unwound in the first hour and a quarter or so, Neil in Cave Creek, Arizona, writes, "Hey, Art, remember David Adair's description of the alien engine he was allowed to examine at Area 51? You know, I recall him describing a series of tubes that comprised part of that engine. Sounds a lot like what Deek was describing, doesn't it? Maybe you ought to get David Adair back on your show. And then the other part of it was the touch of the craft itself. Remember what David Adair said about that?" We'll be right back.
 
 [01:08:28] Art Bell:  
-I'm going to give you a story. I don't have confirmation of it all. Repeat, no confirmation of it. But somebody named Sentry in Kansas City flashes me, fast blasts me, that BBC Radio USA just reported that the International Space Station's main computers are down, some sort of software problem. That's an unconfirmed report, fast blasted to me just now. Once again, Richard C. Hoagland. Richard.
+I'm going to give you a story I don't have confirmation of at all. Repeat, no confirmation of it. But somebody named Sentry in Kansas City flashes me, fast blasts me, that BBC Radio USA just reported that the International Space Station's main computers are down, some sort of software problem. That's an unconfirmed report, fast blasted to me just now. Once again, Richard C. Hoagland. Richard.
 
 [01:09:00] Richard C. Hoagland:  
 Yeah, I heard this morning that they were having problems with a computer manipulating the new Canadarm that was taken up by the current shuttle mission to be attached to the station.
@@ -1535,7 +1541,7 @@ One never knows. Anyway, back to New Zealand. This just gets squirrelier and squ
 Okay.
 
 [01:09:29] Richard C. Hoagland:  
-They say, yesterday I had a friend in U.S. Intel tell me a few things. I didn't let on what I knew, as I wanted them to tell me what they knew. What came back is interesting, to say the least. At first, I thought they were talking about the flight that had just taken place. That's the Hercules with the eleven Americans, the first airlift. But now I know they were talking about the second flight. That's the rescue of the doctor that took place today. Right. I was told that on board the plane, remember it was a De Havilland Otter which seats eight people, were four to six boxes of Arctic climbing, surveillance and communications gear, and that this had something to do with the lake area. Something I hadn't mentioned to them, so they weren't replying to any questions I asked about the lake. They said that the sick doctor was just a cover, and that a four-man team was going in with the equipment and will stay the winter in Antarctica. Apparently, one of the team is an Arctic intel specialist from Nova Scotia, brought in special for Arctic surveillance duty. The inference is that they found something in the lake. As they mentioned that a government UFO specialist of long standing was being transferred as part of the team.
+They say, "Yesterday I had a friend in U.S. intel tell me a few things. I didn't let on what I knew, as I wanted them to tell me what they knew. What came back is interesting, to say the least. At first, I thought they were talking about the flight that had just taken place." That's the Hercules with the 11 Americans, the first airlift. "But now I know they were talking about the second flight." That's the rescue of the doctor that took place today. Right. "I was told that on board the plane"- remember, it was a de Havilland Otter which seats eight people- "were four to six boxes of Arctic climbing, surveillance and communications gear, and that this had something to do with the lake area. Something I hadn't mentioned to them, so they weren't replying to any questions I asked about the lake. They said that the sick doctor was just a cover, and that a four-man team was going in with the equipment and will stay the winter in Antarctica. Apparently, one of the team is an Arctic intel specialist from Nova Scotia, brought in special for Arctic surveillance duty. The inference is that they found something in the lake, as they mentioned that a government UFO specialist of long standing was being transferred as part of the team."
 
 [01:10:58] Art Bell:  
 God, this is beginning to sound like The Thing, Richard.
@@ -1547,31 +1553,31 @@ Doesn't it?
 Yes, it sounds like The Thing.
 
 [01:11:04] Richard C. Hoagland:  
-A combination of The Thing, 2001, and how many? Well, of course, The X-Files movie. Okay, now let me go to her second because this is important. This now puts a few you know dots on some i's and some crosses on some t's.
+A combination of The Thing, 2001, and how many? Well, of course, The X-Files movie. Okay, now let me go to her second email because this is important. This now puts a few, you know, dots on some i's and some crosses on some t's.
 
 [01:11:25] Art Bell:  
 Has anybody found the critically ill patients yet?
 
 [01:11:30] Richard C. Hoagland:  
-Okay, there has been. This is from the email. Haven't heard a word where the other seven are. Only the four that are in hospital. The news bulletin that I saw tonight showed the flight path of the second plane, and they had reached the stopover point before going on to Chile. I did find it really odd that the second mercy mission wasn't mentioned here whatsoever until after it was all over. The only thing that I had heard before was the doctor now didn't want to be airlifted, so that gives some kind of impression that there might not even be a second flight. It's almost as if they want people to focus on the other one, meaning the one that brought out the eleven Americans yesterday,
+Okay, there has been- this is from the email. "Haven't heard a word where the other seven are, only the four that are in hospital. The news bulletin that I saw tonight showed the flight path of the second plane, and they had reached the stopover point before going on to Chile. I did find it really odd that the second mercy mission wasn't mentioned here whatsoever until after it was all over. The only thing that I had heard before was the doctor now didn't want to be airlifted, so that gives some kind of impression that there might not even be a second flight. It's almost as if they want people to focus on the other one," meaning the one that brought out the 11 Americans yesterday,
 
 [01:12:15] Art Bell:  
-Yes,
+Yes.
 
 [01:12:15] Richard C. Hoagland:  
 And not this second one, which, of course, as we know now, did take place. It was as if that one and not the other one that carried all the surveillance equipment and the four specialist crew. They probably didn't want much attention on that particular flight.
 
 [01:12:30] Art Bell:  
-All right, but I go back to these patients. We still actually don't know where these critical patients are.
+All right, but I go back to these patients. We still actually don't know where these critical patients are?
 
 [01:12:36] Richard C. Hoagland:  
-Nope, there has been no further word on if the hospital has told on them.
+Nope, there has been no further word on if the hospital has found them.
 
 [01:12:41] Art Bell:  
 How in God's name can they just disappear?
 
 [01:12:44] Richard C. Hoagland:  
-Well, what I'm going to I'm waiting for is a is an email from our second source who is an investigative reporter, who has connections with all the mainstream media,
+Well, what I'm going to- I'm waiting for is an email from our second source who is an investigative reporter, who has connections with all the mainstream media,
 
 [01:12:53] Art Bell:  
 Right?
@@ -1583,7 +1589,7 @@ And government officials.
 I mean, all of this was reported even though it was all mixed up. It was reported relentlessly about these critically ill people. You just don't lose critically ill people.
 
 [01:13:06] Richard C. Hoagland:  
-Exactly. You don't lose critically ill people, unless they are as this source says a cover to lead people off the trail of the real story, which is the doctor who doesn't want to come home, even though he's quote desperately ill. Now let me read on. I didn't fill you in on this info yesterday about the drop off or the UFOs. I wanted to see if I could corroborate it from other sources. I never ever tell them what I want to hear. I let them tell me. Yesterday I was waiting on the two other contacts to see if the stories matched, and they do. I've also just heard back from two of the same sources, and both have independently told me that the UFO was slash is a dragon snake type. Now, do you know what the hell that means?
+Exactly. You don't lose critically ill people, unless they are, as this source says, a cover to lead people off the trail of the real story, which is the doctor who doesn't want to come home, even though he's, quote, "desperately ill." Now let me read on. "I didn't fill you in on this info yesterday about the drop-off or the UFO, as I wanted to see if I could corroborate it from other sources. I never ever tell them what I want to hear. I let them tell me. Yesterday I was waiting on the two other contacts to see if the stories matched, and they do. I've also just heard back from two of the same sources, and both have independently told me that the UFO was/is a Dragon Snake type. Now, do you know what the hell that means?"
 
 [01:13:58] Art Bell:  
 No, Richard. I don't have any idea.
@@ -1595,13 +1601,13 @@ No, no, that's what this person is asking me.
 I see.
 
 [01:14:03] Richard C. Hoagland:  
-I'm sure I've heard that name somewhere before, but I have to do a search to see if I can find a reference, as I can't recall anything specific. They said it drives on the ice and slides right through it. Does that make any sense? That's all I know for now. One of the sources, sure as heck, didn't want to mention Dragon Snake, but I went on and on, and finally he told me. That also matches what the other one told me. So either they're both lying, or they're both right. So we have escalated now to where we're dealing with a possible circular artifact. Now the question, of course, I have is: it is it present? Is it current? Or is it ancient?
+"I'm sure I've heard that name somewhere before, but I have to do a search to see if I can find a reference, as I can't recall anything specific. They said it drives on the ice and slides right through it. Does that make any sense? That's all I know for now. One of the sources, sure as heck, didn't want to mention Dragon Snake, but I went on and on, and finally he told me. That also matches what the other one told me. So either they're both lying, or they're both right." So we have escalated now to where we're dealing with a possible circular artifact. Now the question, of course, I have is: is it present? Is it current? Or is it ancient?
 
 [01:14:45] Art Bell:  
 Ah,
 
 [01:14:46] Richard C. Hoagland:  
-You understand where I'm going?
+Do you understand where I'm going with this?
 
 [01:14:47] Art Bell:  
 Well, of course. Who would know?
@@ -1613,31 +1619,31 @@ In other words, we are seeing things in our skies now. You just had a man on des
 Yes.
 
 [01:14:55] Richard C. Hoagland:  
-If we're dealing with a very long-term, how should I say surveillance program?
+If we're dealing with a very long-term, how should I say, surveillance program-
 
 [01:15:02] Art Bell:  
 That would do.
 
 [01:15:02] Richard C. Hoagland:  
-And they're not changing models like '57 Chevys. Then it's conceivable that if you find something buried in the ice in Antarctica, it may be of the same class because it's produced by a civilization that has a totally different timescale, and things do not change. Once you get the physics down and the technology down, you don't change them to put on new tail fins.
+And they're not changing models like '57 Chevys, then it's conceivable that if you find something buried in the ice in Antarctica, it may be of the same class because it's produced by a civilization that has a totally different timescale, and things do not change. Once you get the physics down and the technology down, you don't change them to put on new tail fins.
 
 [01:15:24] Art Bell:  
 How reliable do you consider this information to be?
 
 [01:15:28] Richard C. Hoagland:  
-Well, let me give you now the second, you know, as Paul Harvey used to say, the rest of the story.
+Well, let me give you now the second, you know, as Paul Harvey used to say, "the rest of the story."
 
 [01:15:32] Art Bell:  
 Sure.
 
 [01:15:33] Richard C. Hoagland:  
-Remember the other night I talked to you about a source that had just sent me an email from here in the states that's based in the San Diego area.
+Remember the other night I talked to you about a source that had just sent me an email from here in the States that's based in the San Diego area?
 
 [01:15:43] Art Bell:  
 Yes.
 
 [01:15:43] Richard C. Hoagland:  
-And said that he had a neighbor who was involved in the shipment of twenty-foot crates to Miramar for the Antarctic.
+And said that he had a neighbor who was involved in the shipment of 20-foot crates to Miramar for the Antarctic.
 
 [01:15:50] Art Bell:  
 Right.
@@ -1649,19 +1655,19 @@ We've got new news on that front.
 Go.
 
 [01:15:53] Richard C. Hoagland:  
-Okay. And this source is a little more volatile, so bear with us. It's he says, "Hi, Richard. Oh my God! Sounds like what's his name on the guy from Hawaii. Just talk to my neighbor. This could be bigger than you think. Are you ready for this? He is taking equipment, a lot of equipment, 138 truckloads of equipment. Let me repeat that: 138 truckloads of equipment from Miramar to a place north by Oxnard to a place called Port Hueneme, spelled H-U-E.
+Okay. And this source is a little more volatile, so bear with us. It's- he says, "Hi, Richard. Oh my God!" Sounds like what's-his-name on- the guy from Hawaii. "Just talk to my neighbor. This could be bigger than you think. Are you ready for this? He is taking equipment, a lot of equipment, 138 truckloads of equipment." Let me repeat that: "138 truckloads of equipment from Miramar to a place north by Oxnard to a place called Port Hueneme," spelled H-U-E.
 
 [01:16:34] Art Bell:  
 That would be Port Hueneme.
 
 [01:16:35] Richard C. Hoagland:  
-Hueneme. Thank you, Art. They are being loaded onto a container ship that is to ship out at midnight, 4/26/2001, to Antarctica. He said the pressure is on because they have to finish the loads to the ship by this afternoon. Richard, what are they moving a city of supplies over there for? Thought you'd like to know. Then he followed up a few minutes later with this one. All right.
+Hueneme. Thank you, Art. "They are being loaded onto a container ship that is to ship out at midnight, 4/26/2001, to Antarctica. He said the pressure is on because they have to finish the loads to the ship by this afternoon. Richard, what are they moving a city of supplies over there for? Thought you'd like to know." Then he followed up a few minutes later with this one. All right.
 
 [01:17:06] Art Bell:  
 All right.
 
 [01:17:06] Richard C. Hoagland:  
-And this one I tried to verify. Well, you'll see how I tried to verify it, and we can't verify it yet. But we are we're ongoing in that process. I was in such a hurry, I almost forgot the most important thing. The First Lady was there today, in a White House chopper, to do some kind of send-off. I'm thinking better not to mention where this came from, my friend, the neighbor, as I do not want to get him in trouble. Thanks again.
+And this one I tried to verify. Well, you'll see how I tried to verify it, and we can't verify it yet. But we are- we're ongoing in that process. "I was in such a hurry, I almost forgot the most important thing. The First Lady was there today, in a White House chopper, to do some kind of send-off. I'm thinking better not to mention where this came from, my friend, the neighbor, as I do not want to get him in trouble. Thanks again."
 
 [01:17:36] Art Bell:  
 The First Lady was there?
@@ -1673,28 +1679,28 @@ The First Lady. So I called Steve Bassett, and I got him out of bed, and I said,
 Yeah, I bet he loved that.
 
 [01:17:51] Richard C. Hoagland:  
-Oh, he did love that. So he calls me back in about 20 minutes, and he says, "You know, they don't publish for security reasons her itinerary. Plus, it's 12:30 at night, and there's nobody in the damn White House to talk to, so we can't verify that she was in California this afternoon. But my friend, who I've also known for like 10 years, and who is not a flighty guy, and who is just awed by what he's tripped over because of the serendipity. I mean, he had no idea that I was onto this, and we were going to be doing some of these updates.
+Oh, he did love that. So he calls me back in about 20 minutes, and he says, "You know, they don't publish, for security reasons, her itinerary. Plus, it's 12:30 at night, and there's nobody in the damn White House to talk to." So we can't verify that she was in California this afternoon. But my friend, who I've also known for like 10 years, and who is not a flighty guy, and who is just awed by what he's tripped over because of the serendipity. I mean, he had no idea that I was onto this, and we were going to be doing some of these updates.
 
 [01:18:17] Art Bell:  
-Yes,
+Yes.
 
 [01:18:18] Richard C. Hoagland:  
 And he just happens to be next to a guy who's heavily involved. I mean, that's what Jung used to call synchronicities, and which we call hyperdimensional resonance.
 
 [01:18:27] Art Bell:  
-Okay, Richard, let's go over the things we do know. They told the second doctor to bring down salt. Fill your pockets.
+Okay, Richard, let's go over the things we do know. They told the second doctor to bring down salt. "Fill your pockets with salt."
 
 [01:18:34] Richard C. Hoagland:  
 Betty Carlisle is a replacement doctor for Doctor Shemenski.
 
 [01:18:37] Art Bell:  
-Fill your pockets with salt on the way down, please. Now, you interpret that now to mean probably radiation.
+"Fill your pockets with salt on the way down, please." Now, you interpret that now to mean probably radiation?
 
 [01:18:46] Richard C. Hoagland:  
 Well, one of your emailers said that salt, iodized salt, is a good substitute for iodine tablets if you are involved in a radiation scenario.
 
 [01:18:55] Art Bell:  
-You know who else called me today? Linda Moulton Howe called me, and she said, "You know, fill your pockets with salt would definitely be a code phrase for a radiation problem."
+Do you know who else called me today? Linda Moulton Howe called me, and she said, "You know, 'fill your pockets with salt' would definitely be a code phrase for a radiation problem."
 
 [01:19:05] Richard C. Hoagland:  
 Fascinating.
@@ -1703,10 +1709,10 @@ Fascinating.
 Linda said that.
 
 [01:19:06] Richard C. Hoagland:  
-We were told that
+We were told that-
 
 [01:19:07] Art Bell:  
-The in that she said, quoting in the nuclear industry, Linda.
+She said, quoting, "in the nuclear industry," Linda.
 
 [01:19:10] Richard C. Hoagland:  
 Exactly. Wonderful, Linda. Okay, because we have a post up tonight with an update with some of this material in it.
@@ -1715,7 +1721,7 @@ Exactly. Wonderful, Linda. Okay, because we have a post up tonight with an updat
 Yes.
 
 [01:19:16] Richard C. Hoagland:  
-And from our sources, we were told the same thing that it's a code phrase in the industry for basically pop your iodine tablets. So that means they had a radiation problem. Now, where would the radiation come from?
+And from our sources, we were told the same thing that it's a code phrase in the industry for basically "pop your iodine tablets." So that means they had a radiation problem. Now, where would the radiation come from?
 
 [01:19:27] Art Bell:  
 Yeah.
@@ -1745,16 +1751,22 @@ Because.
 But I'm trying here to stick with what we know.
 
 [01:20:46] Richard C. Hoagland:  
-Well, no, this SNAP reactor would be small enough and portable enough to put in a Hercules aircraft and fly to the Antarctic to basically put together as a nuclear subterrene to melt through the ice to get at something underneath. You put all these dots together. We've got the NPR story on the UFO rumor in December. We've now got my sources, you know, information that intel people are telling her that we've got guys going in under the cover of the take out the doctor story to look at a UFO. Basically, we've got radiation, possible poison, people being airlifted in an emergency evac situation to Christchurch, where they have been lost in a hospital, which is not that big.
+Well, no, this SNAP reactor would be small enough and portable enough to put in a Hercules aircraft and fly to the Antarctic to basically put together as a nuclear subterrene to melt through the ice to get at something underneath. You put all these dots together. We've got the NPR story on the UFO rumor in December. We've now got my sources, you know, information that intel people are telling her that we've got guys going in under the cover of the "take out the doctor" story to look at a UFO. Basically, we've got radiation, possible poison, people being airlifted in an emergency evac situation to Christchurch, where they have been lost in a hospital, which is not that big.
 
 [01:21:33] Art Bell:  
 No, impossible.
 
 [01:21:34] Richard C. Hoagland:  
-And blindly,
+And finally,
 
 [01:21:35] Art Bell:  
-And no statement on their conditions. Not so much as one word. I assume from either our government, any a branch or part of our government or Raytheon, right?
+And no statement on their conditions.
+
+[01:21:37] Richard C. Hoagland:  
+And no statement on where they are.
+
+[01:21:39] Art Bell:  
+Not so much as one word. I assume from either our government, any branch or part of our government or Raytheon, right?
 
 [01:21:45] Richard C. Hoagland:  
 Nope, nothing.
@@ -1763,13 +1775,13 @@ Nope, nothing.
 When they're asked, what do they say?
 
 [01:21:50] Richard C. Hoagland:  
-Apparently, they're saying no comment. They are hiding behind the New Zealand privacy laws, even though these are not New Zealand citizens. They are American citizens. They work for a company which is being paid by U.S. tax dollar money, and a National Science Foundation project at the bottom of the world. Now let me give you this one. This is the one that kind of puts the icing on the cake for me. As you know, there were two separate airlifts. There was the New Zealand airlift of the eleven Americans out yesterday.
+Apparently, they're saying, "No comment." They are hiding behind the New Zealand privacy laws, even though these are not New Zealand citizens. They are American citizens. They work for a company which is being paid by U.S. tax dollar money, and a National Science Foundation project at the bottom of the world. Now let me give you this one. This is the one that kind of puts the icing on the cake for me. As you know, there were two separate airlifts. There was the New Zealand airlift of the 11 Americans out yesterday.
 
 [01:22:17] Art Bell:  
 Correct.
 
 [01:22:17] Richard C. Hoagland:  
-And then there was the Canadian airlift with the Otters. There's a de Havilland Otter, which is a light aircraft, twin engine aircraft. Today, of the doctor supposedly back to Chile, that was managed by a company called Kenn Borek Air, out of Canada. Yesterday, MSNBC ran a story. In fact, it's on the MSNBC website. All right, with a quote from the general manager about what they were involved in, and I mean this just is going to blow you away, Art. He said, quote, "We might as well be on Mars."
+And then there was the Canadian airlift with the Otters. There's a de Havilland Otter, which is a light aircraft, twin-engine aircraft, today, of the doctor supposedly back to Chile, that was managed by a company called Kenn Borek Air, out of Canada. Yesterday, MSNBC ran a story. In fact, it's on the MSNBC website. All right, with a quote from the general manager about what they were involved in, and I mean this just is going to blow you away, Art. He said, quote, "We might as well be on Mars."
 
 [01:22:56] Art Bell:  
 Well, right.
@@ -1778,7 +1790,7 @@ Well, right.
 Now, if we're dealing with people finding high technology and a crash program to send, you know, people in to nail down reconnaissance and communications during the dead of winter down there,
 
 [01:23:10] Art Bell:  
-Yes,
+Yes.
 
 [01:23:10] Richard C. Hoagland:  
 And a major container ship following with 138 truckloads of gear, which has to leave tomorrow night at midnight, which is by the way one day after my birthday, which was tonight.
@@ -1793,25 +1805,31 @@ Thank you, Art.
 Sorry, there's so much going on.
 
 [01:23:24] Richard C. Hoagland:  
-There is a fifth going on.
+There is a bit going on.
 
 [01:23:28] Art Bell:  
-My my, and so based on what we know versus some of your dots are lighter than other dots, right? Some of them are very heavy dots, and the heavy dots are what we know. The trouble is connecting them doesn't bring us anywhere. In other words, about the number of people who got sick, then the stories of people coming out for personal reasons too, and that one doesn't make any sense to me, frankly.
+My, my. And so based on what we know versus- some of your dots are lighter than other dots, right? Some of them are very heavy dots, and the heavy dots are what we know. The trouble is connecting them doesn't bring us anywhere. In other words, about the number of people who got sick, then the stories of people coming out for personal reasons too, and that one doesn't make any sense to me, frankly.
 
 [01:23:59] Richard C. Hoagland:  
-CNN was reporting two days ago when some reporter asked why the other seven came out in addition to the four that were ill.
+CNN was reporting two days ago when some reporter asked why the other seven came out in addition to the four that were ill-
 
 [01:24:05] Art Bell:  
 Right.
 
 [01:24:05] Richard C. Hoagland:  
-The spokesperson, this Shreve guy, says, "Oh, they were homesick." Huh?
+The spokesperson, this Sherve guy, says, "Oh, they were homesick." Huh?
 
 [01:24:10] Art Bell:  
-Oh, please. No, no, no. They had just. They had just begun their winter down there. This.
+Oh, please.
+
+[01:24:11] Richard C. Hoagland:  
+No, no, no.
+
+[01:24:12] Art Bell:  
+Are you serious? They had just begun their winter down there. This-
 
 [01:24:16] Richard C. Hoagland:  
-These are highly paid contract workers. They the U.S. government pays a fortune to screen them.
+These are highly paid contract workers. They- the U.S. government pays a fortune to screen them.
 
 [01:24:22] Art Bell:  
 Excuse me, but these dots don't connect.
@@ -1829,7 +1847,7 @@ To employ them.
 They were homesick.
 
 [01:24:29] Richard C. Hoagland:  
-No, no, that's what he said. It is on the CNN website from two days ago. My source in one of my sources in New Zealand said that when asked by a New Zealand reporter what was wrong with one of the four, he was told he had a broken leg.
+No, no, that's what he said. It is on the CNN website from two days ago. My source in- one of my sources in New Zealand said that when asked by a New Zealand reporter what was wrong with one of the four, he was told he had a broken leg.
 
 [01:24:44] Art Bell:  
 He had a broken leg?
@@ -1859,7 +1877,7 @@ He was a fireman, supposedly.
 Yes.
 
 [01:25:04] Richard C. Hoagland:  
-He supposedly had very massive head trauma, except on camera.
+He supposedly had very massive head trauma, except on camera-
 
 [01:25:10] Art Bell:  
 Head trauma.
@@ -1874,10 +1892,10 @@ Right, of course.
 Since 1993.
 
 [01:25:43] Art Bell:  
-Yeah, it's international. So
+Yeah, it's international. So-
 
 [01:25:44] Richard C. Hoagland:  
-Yeah,
+Yeah.
 
 [01:25:45] Art Bell:  
 International territory.
@@ -1928,16 +1946,16 @@ Okay, 505-286-6130.
 Yep.
 
 [01:26:47] Art Bell:  
-All right. By the way, your Pax TV special. When's that coming up?
+All right. By the way, your PAX TV special. When's that coming up?
 
 [01:26:51] Richard C. Hoagland:  
-It's Friday evening, eight o'clock Eastern and Pacific, seven Central, six o'clock Mountain Time, and it's going to be Mars a la Cydonia a la artifacts as you have never seen it on network television.
+It's Friday evening, 8 o'clock Eastern and Pacific, 7 Central, 6 o'clock Mountain Time, and it's going to be Mars à la Cydonia à la artifacts as you have never seen it on network television.
 
 [01:27:06] Art Bell:  
 All right, listen, we're out of time. The rest of the story coming up as it happens. We'll just stay in touch, Richard. Thank you.
 
 [01:27:11] Richard C. Hoagland:  
-Thank you, Lawrence.
+Thank you, Art.
 
 [01:27:12] Art Bell:  
 Good night.
