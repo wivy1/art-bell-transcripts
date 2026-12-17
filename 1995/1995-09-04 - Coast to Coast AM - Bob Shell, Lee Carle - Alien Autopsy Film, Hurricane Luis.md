@@ -1704,10 +1704,10 @@ Well, so far they haven't come to me. All I've had- all the European media comin
 I know, I know. But after this, but
 
 [01:40:43] Bob Shell:  
-If, if, if these guys come to me and want me to talk, of course I'll talk to
+If, if, if these guys come to me and want me to talk, of course I'll talk to them.
 
 [01:40:47] Art Bell:  
-You. Will talk. All right. East of the Rockies. You're on the air with Bob Shell in Washington, D.C.
+You will talk. All right. East of the Rockies. You're on the air with Bob Shell in Washington, D.C.
 
 [01:40:53] Caller 10:  
 Yes, Art. Let me just lower my radio.
