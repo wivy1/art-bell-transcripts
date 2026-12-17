@@ -15,7 +15,7 @@ Don Imus is going to appear with Al Sharpton. Going to actually go on Al Sharpto
 
 All right, in a moment we will look at the rest of the news. By the way, folks, I've been keeping track. You know, I've got, of course, a very public email. Incidentally, if you want to email me, I'm Art Bell at `mindspring.com`. A R T B E L L at `mindspring.com` or `artbell@aol.com`, and I've been keeping track now for about a year of the amount of money that I've been offered due to well, any number of things, winning lotteries. Sometimes my email, apparently for some reason, just wins large amounts of money, and of course the ever-present passing of some Nigerian government official. Anyway, I've been keeping a running total, and thus far I have passed up in about the last year $113,457,909,427. That's a lot of money. One hundred thirteen billion four hundred and seventy-five million nine nine thousand four hundred and twenty-seven dollars. Just passed it right up. I'll keep a running total.
 
-All right, bees. I guess I have been receiving more email of late about the bee disappearance than any other single subject we talk about on the air. Einstein said if honey bees should disappear from the earth, so would plant, animal, and human life disappear within four years. An additional observation stated that we humans owe every third bite of food to honey bees. That may be underdone. There is a problem here in the U.S. that's been reported in around half the states now, and has now spread to Canada as well. The U.K. and eight other European countries also are reporting the same problem. They're gone. The bees: Spain, Poland, Greece, Croatia, Switzerland, Italy, Portugal, Germany. This is getting really scary. One British Telegraph newspaper said that in London, over 4,000 hives in London alone-that would be two-thirds of the bees-are simply now gone. Sometimes the dead bees are found, but often the bees seem to have simply been raptured. One of the strangest parts of the whole story, the mystery, is that in London, at least, no robber bees have invaded the empty hives to make off with the stored honey, which is usually what happens when hives are left empty. Chopping quotes John Chapple, head of the London Beekeepers Association, as saying, " It's frightening. The mortality rate is the highest in living memory. No one seems to know what's behind it. Nobody. The guesses range right across the board."
+All right, bees. I guess I have been receiving more email of late about the bee disappearance than any other single subject we talk about on the air. Einstein said if honey bees should disappear from the earth, so would plant, animal, and human life disappear within four years. An additional observation stated that we humans owe every third bite of food to honey bees. That may be underdone. There is a problem here in the U.S. that's been reported in around half the states now, and has now spread to Canada as well. The U.K. and eight other European countries also are reporting the same problem. They're gone. The bees: Spain, Poland, Greece, Croatia, Switzerland, Italy, Portugal, Germany. This is getting really scary. One British Telegraph newspaper said that in London, over 4,000 hives in London alone-that would be two-thirds of the bees-are simply now gone. Sometimes the dead bees are found, but often the bees seem to have simply been raptured. One of the strangest parts of the whole story, the mystery, is that in London, at least, no robber bees have invaded the empty hives to make off with the stored honey, which is usually what happens when hives are left empty. Chopping quotes John Chapple, head of the London Beekeepers Association, as saying, "It's frightening. The mortality rate is the highest in living memory. No one seems to know what's behind it. Nobody. The guesses range right across the board."
 
 On a recent conference call on the subject, Dr. Carlo thinks that the sudden demise might have something to do with EMF electromagnetic radiation. He cites the startling stats that at present there are about two and a half billion cell phone users around the world. While this plus the explosive growth of cell phone towers used to be the major concern, the problem has now been significantly exacerbated by the recent introduction of satellite radio. Now I don't really buy into this, folks, but here's one person blaming the whole thing on electromagnetic radiation. So I have no idea what's causing the disappearance of the bees, but of all the stories we're following right now, this would seem to have the most immediate consequences for humankind: no food, no bees, no pollination, no food. So, with all the things going wrong, this one would seem to be catching us the most quickly. Would you agree with that? I mean, we've got global warming, but that's out around 2040, 2050, when the really serious consequences manifest, if they're right. We've got the coming sun cycle, looking toward 2011, 2012. But if two thirds of the bees are gone now. Well, my goodness, that would seem to have rather immediate consequences.
 
@@ -205,7 +205,7 @@ Okay, well we'll find out.
 We'll find out.
 
 [00:23:34] Art Bell:  
-All right, thank you very much. We will certainly ask. Let's see, Todd Standing is a documentarian. Yeah, he is a documentarian, responsible for the website Chronicles and mini documentary entitled Sylvanic. Past three years, he and his team have been struggling to prove one of the most controversial anthropological issues in the history of North America: the discovery of Bigfoot. Well, he's done very serious research, so I don't know what he's done to promote his work, but we'll find out. We'll ask him. West of the Rockies, you're on the air. Hello.
+All right, thank you very much. We will certainly ask. Let's see, Todd Standing is a documentarian. Yeah, he is a documentarian, responsible for the website Chronicles and mini documentary entitled Sylvanic. The past three years, he and his team have been struggling to prove one of the most controversial anthropological issues in the history of North America: the discovery of Bigfoot. Well, he's done very serious research, so I don't know what he's done to promote his work, but we'll find out. We'll ask him. West of the Rockies, you're on the air. Hello.
 
 [00:24:14] Caller 4:  
 Okay.
@@ -250,7 +250,7 @@ No, they don't sting.
 Well, they do
 
 [00:25:11] Caller 5 (Donna):  
-Because they know they can sense. I think just like if you approach a dog that you love, he can sense what you what you're about. You know.
+Because they know they can sense. I think just like if you approach a dog that you love, he can sense what you're about. You know.
 
 [00:25:19] Art Bell:  
 Well, that's true. In other words, you're claiming the bees know that you're a loving you. You love bees, and so they treat you accordingly.
@@ -352,7 +352,7 @@ Yeah. Okay. Well, I found it in something, and then went to the good old Wikiped
 Wow.
 
 [00:29:05] Caller 6:  
-Yeah. And one of the great examples they give: a hundred femtoseconds, for instance, if you're traveling at the speed of the light, a speed of light, a hundred femtoseconds is the time it takes you to cross a human hair. I thought you'd like that.
+Yeah. And one of the great examples they give: 100 femtoseconds, for instance, if you're traveling at the speed of the light, a speed of light, 100 femtoseconds is the time it takes you to cross a human hair. I thought you'd like that.
 
 [00:29:21] Art Bell:  
 That is pretty cool. I don't know why, but it is.
@@ -511,13 +511,13 @@ I can't. I can't let you promote a book here on the radio. I'm afraid.
 Oh, I'm sorry.
 
 [00:35:09] Art Bell:  
-Well, listen. Unless you're a guest now, if you really got a good message from God, you might be able to get on as a guest, and then you.
+Well, listen. Unless you're a guest now, if you really got a good message from God, you might be able to get on as a guest, and then you can.
 
 [00:35:16] Caller 8 (Arnold):  
 Oh, okay. Well, I would love that. Hey, listen, I just sent you two emails, and they are basically the same email, but they have excuse me, they have two different subject lines.
 
 [00:35:32] Art Bell:  
-Okay, well, let me ask again. Other than giving me a response of " it's in my book," what are you supposed to watch for?
+Okay, well, let me ask again. Other than giving me a response of "it's in my book," what are you supposed to watch for?
 
 [00:35:39] Caller 8 (Arnold):  
 I'm supposed to warn. Are you familiar with the Bible at all? Any.
@@ -778,7 +778,7 @@ When you actually, when all the evidence comes out about my video three, which I
 All right. Video three is not public yet, right?
 
 [00:54:16] Todd Standing:  
-No, and the reason I've kept that to myself is because my website has generated virtually no petition signatures, maybe a hundred. When I go and have a showing, people come out to watch video three, and when they come out, they sign my petition, and I've got thousands of signatures to that effect. And even still, beyond that, I'm also able to generate revenue for local humane societies, local animal rights activists, and I give all the proceeds to them. So I really, if anybody's going to profit from the Bigfoot video, in my opinion, I want it to be the species themselves, and that's why I've kept the video for that reason. So,
+No, and the reason I've kept that to myself is because my website has generated virtually no petition signatures, maybe 100. When I go and have a showing, people come out to watch video three, and when they come out, they sign my petition, and I've got thousands of signatures to that effect. And even still, beyond that, I'm also able to generate revenue for local humane societies, local animal rights activists, and I give all the proceeds to them. So I really, if anybody's going to profit from the Bigfoot video, in my opinion, I want it to be the species themselves, and that's why I've kept the video for that reason. So,
 
 [00:54:52] Art Bell:  
 So you say when people do see video three, and in what venue do you make that possible?
@@ -982,7 +982,7 @@ S y l v a n I c underscore com at hotmail dot com.
 Okay. All right. Good enough.
 
 [01:23:41] Todd Standing:  
-There's now. I know my website's really just totally getting over. I knew this was going to happen, but my videos are also available on `Revver.com`, r e v v e r dot com.
+There's now. I know my website's really just totally getting over. I knew this was going to happen, but my videos are also available on `revver.com`, r e v v e r dot com.
 
 [01:23:52] Art Bell:  
 Oh.
@@ -1030,10 +1030,10 @@ Well, I've heard them, and I not I've heard them online and in TV shows. I've ne
 That was going to be my question. You were close, and you-you've not heard a thing.
 
 [01:30:33] Todd Standing:  
-No, even actually the profound odor, which is very significant evidence, even across the First Nations people, and I never really had a profound odor. There was one of my team said he smelled something at one point, but I mean, I was within 50 yards of one of these animals, and I never smelled anything. But that could be attributed to the fact that they're in the mountains, brilliantly crystal clear water. You know that they can survive in. They fish in that, and it's probably just you know in that particular like if you if you're going to see a Sasquatch in the swamps, I bet you he's going to smell awful because he's you know he's lurking around in murky swamp water. But Rocky Mountain Bigfoot, nothing significant for odor that I've ever discussed or ever taken note of to point.
+No, even actually the profound odor, which is very significant evidence, even across the First Nations people, and I never really had a profound odor. There was one of my team said he smelled something at one point, but I mean, I was within 50 yards of one of these animals, and I never smelled anything. But that could be attributed to the fact that they're in the mountains, brilliantly crystal clear water. You know that they can survive in. They fish in that, and it's probably just you know in that particular like if you're going to see a Sasquatch in the swamps, I bet you he's going to smell awful because he's you know he's lurking around in murky, nasty swamp water. But Rocky Mountain Bigfoot, nothing significant for odor that I've ever discussed or ever taken note of to point to.
 
 [01:31:17] Art Bell:  
-When will you next? When will you next go out, Todd?
+When will you next go out, Todd?
 
 [01:31:21] Todd Standing:  
 Well, my team, my other two members, I have a paramedic and a biologist from paramedic from Calgary and a biologist from Great Falls, Montana. They are going out on expedition next weekend, and they're going to continue to search. They're really looking for a needle in the haystack. When you're looking for a Bigfoot domicile, the difference with us is we know what the needle looks like. Everybody else is just looking through a haystack, and they have no idea what they're looking for. So we are very, very, and it's an exciting time for us because I really, I think we have some really good leads. I have some very, I guess you'd call them hotspots. And I think you know, as soon as we're able to recognize the domicile, I want to get that team together and make that highly. The expedition will be highly publicized when we come back. I'm going to be very secretive about it as much as I can. But when I come back and I have the video evidence, you know, I'll make it public because I want to get protection for the species and I want to have this taken out of the realm of paranormal and make it a reality.
@@ -1153,7 +1153,7 @@ Oh, and thank you very much. And I don't intend to at all.
 All right, good.
 
 [01:45:26] Todd Standing:  
-I believe that this is going to be a reality. I'm going to work very hard to make this happen. So please, if you have the opportunity, sign some of my petition to help us.
+I believe that this is going to be a reality. I'm going to work very hard to make this happen. So please, if you have the opportunity, sign some of my petition to help us get this.
 
 [01:45:33] Caller 13 (Carol):  
 I certainly will. I'm attempting to do that.
@@ -1183,10 +1183,10 @@ Good, good question. I do a lot of animal rescue work. Have my own nonprofit, an
 Not necessarily protection. I just want to find a way to, because once we've recognized the species exists, we can leave them alone in their domiciles. We can conduct our studies and just it's never going to be.
 
 [01:46:52] Caller 14 (Steve):  
-But you're ducking the question. The question is, why do you need legislation for a being? And I'm not going to call them an animal. They're a being. I think they're more intelligent than we are because we can't find them and we've tried. So you know you begin to wonder which side of the sword the intelligence levels at. Why do you think they need our protection? It seems to me like they're doing very well all on their own. And if you just leave them alone, they would continue to do well on their - the only reason I can see you wanting to do this and capture one of these is to get some notoriety for yourself, just like
+But you're ducking the question. The question is, why do you need legislation for a being? And I'm not going to call them an animal. They're a being. I think they're more intelligent than we are because we can't find them and we've tried. So you know you begin to wonder which side of the sword the intelligence levels at. Why do you think they need our protection? It seems to me like they're doing very well all on their own. And if you just leave them alone, they would continue to do well on their own. The only reason I can see you wanting to do this and capture one of these is to get some notoriety for yourself, just like all of you.
 
 [01:47:20] Art Bell:  
-All. Wait a minute now. He didn't say he wanted to capture one.
+Wait a minute now. He didn't say he wanted to capture one.
 
 [01:47:22] Todd Standing:  
 I would never. I would never do that.
@@ -1784,7 +1784,7 @@ Greetings and salutations, gentlemen.
 Hi.
 
 [02:33:45] Caller 22 (John):  
-I'm a first-time caller, and I've had three experiences with these critters over the years. Once in 1959, my dad and I were hunting, and we ran across these tracks. And he says, "Oh my God, I can't believe that I'm seeing what I'm seeing." And he was manager of a very large tree farm, almost 100,000 acres. So he was covering a lot of ground all the time. But this is about like the third time he's seen something like this. And he had told us about, well, yeah, you know, you heard stories about the Yetis and stuff, but he says this is something like they've got here in the Northwest. And so we were walking along, and we weren't more than 300 feet away from this-I don't know-human-looking thing, but it had reddish-brown hair, like a orangutan, and but the hair was different. It was like with that color, and it just kind of looked at us, and then walked off into the brush. And Dad says, "Well, we're not following." He says, " says I don't want to be in this area." He says, "We could get into some serious trouble." He says, "It was huge. It was probably like eight and a half feet tall." The next time I saw one, I was up in the Okanagan by myself, and I was sitting in a bowl, and this is a pretty good sized bowl, probably oh a good
+I'm a first-time caller, and I've had three experiences with these critters over the years. Once in 1959, my dad and I were hunting, and we ran across these tracks. And he says, "Oh my God, I can't believe that I'm seeing what I'm seeing." And he was manager of a very large tree farm, almost 100,000 acres. So he was covering a lot of ground all the time. But this is about like the third time he's seen something like this. And he had told us about, well, yeah, you know, you heard stories about the Yetis and stuff, but he says this is something like they've got here in the Northwest. And so we were walking along, and we weren't more than 300 feet away from this-I don't know-human-looking thing, but it had reddish-brown hair, like a orangutan, and but the hair was different. It was like with that color, and it just kind of looked at us, and then walked off into the brush. And Dad says, "Well, we're not following." He says, "says I don't want to be in this area." He says, "We could get into some serious trouble." He says, "It was huge. It was probably like eight and a half feet tall." The next time I saw one, I was up in the Okanagan by myself, and I was sitting in a bowl, and this is a pretty good sized bowl, probably oh a good
 
 [02:35:27] Art Bell:  
 Caller. Listen, we're out of time. We're out of time. Can you do me a favor?
