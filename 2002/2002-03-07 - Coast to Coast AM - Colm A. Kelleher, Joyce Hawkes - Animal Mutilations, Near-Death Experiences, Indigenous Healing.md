@@ -338,7 +338,7 @@ Not in these three cases. Not in these three cases. These three cases are the re
 I have no answers.
 
 [00:33:39] Colm A. Kelleher:  
-Well, we know that the three cases that I've just been talking about are so different and they're so bizarre. It is quite obvious that sharp instruments have been used. It's quite obvious that hostile intent has been used because they're all similar in the fact that they're either newborn or they're just born cubs.
+Well, we know that the three cases that I've just been talking about are so different and they're so bizarre. It is quite obvious that sharp instruments have been used. It's quite obvious that hostile intent has been used because they're all similar in the fact that they're either newborn or they're just born calves.
 
 [00:34:04] Art Bell:  
 Colm, this sounds all sounds more like some kind of horrible ritualistic just killing. I mean, I think a lot of people can wrap their heads around the possibility of whoever, even aliens, doing you know some kind of research, some kind of environmental sampling, whatever. I mean, there's a reason for it then. But wrapping your head around just a horrible horrible killing, ritualistic at that.
@@ -473,7 +473,7 @@ A great pleasure. Good night. And just not done frequently enough, so we're goin
 West of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach us at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach us on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:44:19] Art Bell:  
-Well, as you heard last hour, we live in a world of very strange occurrences, and this hour is going to be no different. Try and imagine, if you will, the will, the studying, the money, the time involved in getting a doctorate. Imagine getting a doctorate in biophysics. Now, this is from Pennsylvania State University by my guest, Dr. Joyce Hawkes. Try and imagine getting a doctorate and working at the top of the heap in your field, in biophysics, and then suddenly having an NDE, a near-death experience, and then dropping everything you were doing. I'm not saying there's no relation to what she does now and what she did do, but it's a kind of a casual one, in a way. After her NDE, and we'll find out why and get the NDE described, but for some reason, she just sort of changed direction completely. She traveled, went to the Philippines, Bali, India, in search of indigenous healing wisdom. This is after an NDE. This is after a PhD. Anyway, it's a very interesting story, and it's coming right- This should be very interesting. Scientist by training, Dr. Joyce Hawkes actually received her doctorate in biophysics from the Pennsylvania State University in 1971. As an electron microscopist and cell biologist, she came to the West Coast on a National Institutes, that's NIH, postdoctoral fellowship at the Primate Center in Beaverton, Oregon. Later, after being recruited by the National Marine Fisheries Service in Seattle, Dr. Hawkes set up and supervised an electron microscopy- Microscopy, I can never say that. Microscopy, I believe it is, research laboratory, and was recognized with a national special achievement award by the Department of Commerce. While working for NMFS from '76 through '84, the doctor published 50 scientific papers, was elected a fellow in the American Association for the Advancement of Science for her publications on the effects of, get this now, high-speed lasers, Q-switched lasers, nanosecond pulsed on pigment cells. She was also an adjunct professor at the University of Washington. Now that's a very heavy academic, a well-credentialed background. You must admit, somebody in that field is going to make a lot of money. Then she had an NDE, and that changed her life direction completely. And we'll talk to her about that. But let's begin with the work that she was doing. Doctor, how long? How much educational? How many educational years went into your doctorate and your work until you had your NDE?
+Well, as you heard last hour, we live in a world of very strange occurrences, and this hour is going to be no different. Try and imagine, if you will, the will, the studying, the money, the time involved in getting a doctorate. Imagine getting a doctorate in biophysics. Now, this is from Pennsylvania State University by my guest, Dr. Joyce Hawkes. Try and imagine getting a doctorate and working at the top of the heap in your field, in biophysics, and then suddenly having an NDE, a near-death experience, and then dropping everything you were doing. I'm not saying there's no relation to what she does now and what she did do, but it's a kind of a casual one, in a way. After her NDE, and we'll find out why and get the NDE described, but for some reason, she just sort of changed direction completely. She traveled, went to the Philippines, Bali, India, in search of indigenous healing wisdom. This is after an NDE. This is after a PhD. Anyway, it's a very interesting story, and it's coming right up. This should be very interesting. Scientist by training, Dr. Joyce Hawkes actually received her doctorate in biophysics from the Pennsylvania State University in 1971. As an electron microscopist and cell biologist, she came to the West Coast on a National Institutes, that's NIH, postdoctoral fellowship at the Primate Center in Beaverton, Oregon. Later, after being recruited by the National Marine Fisheries Service in Seattle, Dr. Hawkes set up and supervised an electron microscopy- Microscopy, I can never say that. Microscopy, I believe it is, research laboratory, and was recognized with a national special achievement award by the Department of Commerce. While working for NMFS from '76 through '84, the doctor published 50 scientific papers, was elected a fellow in the American Association for the Advancement of Science for her publications on the effects of, get this now, high-speed lasers, Q-switched lasers, nanosecond pulsed on pigment cells. She was also an adjunct professor at the University of Washington. Now that's a very heavy academic, a well-credentialed background. You must admit, somebody in that field is going to make a lot of money. Then she had an NDE, and that changed her life direction completely. And we'll talk to her about that. But let's begin with the work that she was doing. Doctor, how long? How much educational? How many educational years went into your doctorate and your work until you had your NDE?
 
 [00:47:53] Joyce Hawkes:  
 Oh, good question. So four years of bachelor's, two of master's, five for the PhD. On the postdoc, and then I was a professional scientist for 15 years before all the rest of it happened.
@@ -944,7 +944,7 @@ Yeah.
 Rewired.
 
 [01:15:35] Joyce Hawkes:  
-Yeah, because it, what developed out of it, which happens to, as I understand, about a third of the people who have near death experiences is I truly came back with a gift for healing. I had no knowledge of it at the time when I was laying there, going, "Oh my goodness, my head hurts." But understanding that unfolded and developed over.
+Yeah, because it, what developed out of it, which happens to, as I understand, about a third of the people who have near death experiences is I truly came back with a gift for healing. I had no knowledge of it at the time when I was laying there, going, "Oh my goodness, my head hurts." But understanding that unfolded and developed over a number of years.
 
 [01:15:59] Art Bell:  
 All right. Well, skipping ahead then to past recovery and all of that. Right. When what was the first indication you had? How did you begin to realize that you were now different?
@@ -1112,7 +1112,7 @@ Let me read you just a very short few sentences from a book that was published a
 Oh, Melvin Morse, all right.
 
 [01:27:39] Joyce Hawkes:  
-This is book Where God Lives.
+It's his book, Where God Lives.
 
 [01:27:41] Art Bell:  
 Yes.
@@ -1301,7 +1301,7 @@ Eventually. But right now we just have those mallets. So yes, I was just wonderi
 Yes, reported someone was diagnosed in between the time of diagnosis and a biopsy, for example, we did a lot of work, and tumors either reduced hugely or went away. I've also worked with some people who, on their own, absolutely chose not to do chemotherapy, and I'm very uncomfortable with that. I.
 
 [01:40:39] Art Bell:  
-You are very uncomfortable.
+You are very uncomfortable with that.
 
 [01:40:40] Joyce Hawkes:  
 Yeah, I very seldom do that. But if that's their choice, I will work with them. I just don't want people to have unrealistic
@@ -1412,7 +1412,7 @@ Oh yeah.
 Yeah, The Green Mile. Oh God, what a movie! In that case, a condemned prisoner who had the power to heal, and there just doesn't seem to be any sense. In his case, it was interesting because his brain was probably wired a little differently from the get go. And you mentioned that's how you acquired that power. You think something essentially got rewired in your brain. So I make that analogy. In other words, his brain was already wired. He'd had that power apparently all his life, as many healers have.
 
 [01:50:53] Joyce Hawkes:  
-Right, come right in.
+Right, come right in with it.
 
 [01:50:54] Art Bell:  
 And you just acquired yours late life, and as a scientist, how did you personally begin to reconcile this? I guess the NDE helped you a lot, but still, as a scientist, you must know that there's no rational explanation for what you're able to do.
@@ -1442,7 +1442,7 @@ Yeah, and Dean Radin has done some of that.
 Oh, you know Dean Radin, doing?
 
 [01:52:57] Joyce Hawkes:  
-Yeah, we're co-presenters at a meeting in Albuquerque. Uh-huh. Really interested in listening to his work.
+Yeah, we're co-presenters at a meeting in Albuquerque. Uh-huh. Really interested in listening to his work yesterday.
 
 [01:53:02] Art Bell:  
 Yes, yes. Dean Radin helped conduct a very interesting experiment for this program some months ago, in which we were able. This audience was able massively to affect some graphs that Dean Radin provided.
@@ -1484,7 +1484,7 @@ I think part of my job, Art, is making the bridge. Now, at this point in my life
 Right.
 
 [01:55:18] Joyce Hawkes:  
-But for some reason, I stand between these two worlds still. And I hope my contribution can be some kind of support or rationality or ideas that people can test, so that this kind of healing becomes available to people who need it.
+But for some reason, I stand between these two worlds still. And I hope my contribution can be to give some kind of support or rationality or ideas that people can test, so that this kind of healing becomes available to people who need it.
 
 [01:55:44] Art Bell:  
 Okay.
@@ -1562,7 +1562,7 @@ Yeah.
 Very impressive.
 
 [02:00:37] Joyce Hawkes:  
-Yeah, and other people have done that with smaller groups or only one, say one religious point of view, and not gotten as significant a data points. So that indicated to me there's some evidence that larger groups of people sending healing are more effective. I've also been in the presence of some other really incredibly connected gifted healers, and I mean they knock you over practically. They're like you're. I was listening to the Tate Vuran from Red Elk.
+Yeah, and other people have done that with smaller groups or only one, say one religious point of view, and not gotten as significant a data points. So that indicated to me there's some evidence that larger groups of people sending healing are more effective. I've also been in the presence of some other really incredibly connected gifted healers, and I mean they knock you over practically. They're like you're. I was listening to the tape you ran from Red Elk.
 
 [02:01:18] Art Bell:  
 Yes.
