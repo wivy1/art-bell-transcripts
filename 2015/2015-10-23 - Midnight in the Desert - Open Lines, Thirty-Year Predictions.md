@@ -297,7 +297,7 @@ Okay, take care, buddy.
 See you.
 
 [00:30:06] Art Bell:  
-See you later. Minecraft. Yep, Minecraft has got to be the probably premier game that somebody at eight goes for. My daughter spends enormous amount of time, just an enormous amount of time playing Minecraft. It's a very interesting game that allows you to assemble things, castles, and you name it. You can make it airplanes. It doesn't matter. Okay, onward. Let's go back to the phones, and I probably thank Oakland. Oakland. There you are. Hello,
+See you later. Minecraft. Yep, Minecraft has got to be the probably premier game that somebody at eight goes for. My daughter spends enormous amount of time, just an enormous amount of time playing Minecraft. It's a very interesting game that allows you to assemble things, castles, and you name it. You can make it. Airplanes, it doesn't matter. Okay, onward. Let's go back to the phones, and I probably thank Oakland. Oakland. There you are. Hello,
 
 [00:30:44] Caller 4 (Dave):  
 Dave in Indianapolis. Can you hear me?
@@ -312,7 +312,7 @@ Yes, I'm not sure where you got Oakland, but I'm Dave.
 It just goes to show you that caller ID is far from perfect.
 
 [00:30:57] Caller 4 (Dave):  
-Oh, okay. I did. I kind of wondered how you knew everybody's name and location, but anyway, I called about a couple of things. First of all, I wanted to just maybe guess that the 500 years ago thing had to be the discovery of the New World by the Europeans. So you know, it would be about 500 years ago.
+Oh, okay. I kind of wondered how you knew everybody's name and location, but anyway, I called about a couple of things. First of all, I wanted to just maybe guess that the 500 years ago thing had to be the discovery of the New World by the Europeans. So you know, it would be about 500 years ago.
 
 [00:31:20] Art Bell:  
 Yeah, but you know, I don't know if that really competes with finding aliens.
@@ -1795,7 +1795,7 @@ It would have been December of 2000 when I heard the show with Bob Lazar.
 Yeah, Bob Lazar. People are always asking to have Bob Lazar on again, but you know he always tells exactly the same story, which is to his credit, and he doesn't add to it. He doesn't embellish it. It's always exactly the same, and I believe every word of it.
 
 [01:38:32] Caller 21 (Dave):  
-Well, I do, and you know, often times I hear some of the episodes that or some of the shit you had out there, and some of the guys you had on there weren't credible. In fact, there was one that reminds through West Virginia. I was listening to on the radio, and there's a guy that decided he was going to take a helicopter and go down in the middle of the earth, and it just got out. In fact, you get pretty angry when I think with producer put that guy on in place. Although I remember that show, and that was pretty funny.
+Well, I do, and you know, often times I hear some of the episodes that or some of the shit you had out there, and some of the guys you had on there weren't credible. In fact, there was one that reminds me through West Virginia. I was listening to on the radio, and there's a guy that decided he was going to take a helicopter and go down in the middle of the earth, and it just got out. In fact, you get pretty angry when I think with producer put that guy on in place. Although I remember that show, and that was pretty funny.
 
 [01:39:01] Art Bell:  
 Dave, you are breaking up pretty badly, probably in view of the internet service where you are. So I'm going to have to scoot. But thank you very, very much. You definitely go down as the first Anbar province call, and as you all you know, we have a lot of people over there. Once again, in fact, earlier today, breaking away from the great mood of Friday night, I heard that Americans are actually back in combat. I'm sorry to say, and that's how it begins. Always, that's how it began in Vietnam. Just a few advisors, and look where we went. Okay, let's go to Skype and Phil, hi Phil.
