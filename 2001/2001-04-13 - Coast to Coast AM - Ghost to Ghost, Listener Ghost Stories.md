@@ -586,10 +586,10 @@ Listen, I have a story that took place in 1980. I was a sophomore in high school
 I do indeed. Oh yes.
 
 [00:40:59] Caller 9 (Andrew):  
-Well, I went to high school in Auburn. There, the high school was previously a university that my father attended. Just about a half a mile away, there was the Auburn courthouse, very famous building, huge, and it had been abandoned for at least 40 years. Right after the war, they stopped using it and moved the courthouses to a more modern building. And I was an aspiring filmmaker in those days in high school, and so I managed to get permission from the county clerk to go in and do an amateur film in there. And I got the keys and I went into the place with two or three friends of mine.
+Well, I went to high school in Auburn there. The high school was previously a university that my father attended. Just about a half a mile away, there was the Auburn Courthouse. Very famous building, huge, and it had been abandoned for at least 40 years. Right after the war, they stopped using it and moved the courthouses to a more modern building. And I was an aspiring filmmaker in those days in high school, and so I managed to get permission from the county clerk to go in and do an amateur film in there. And I got the keys and I went into the place with two or three friends of mine.
 
 [00:41:38] Art Bell:  
-This was going to be what? Just some historical film?
+This was going to be, what, just some historical film?
 
 [00:41:42] Caller 9 (Andrew):  
 No, no. This was just going to be kind of a romp, you know, kind of a fantasy little thing. I didn't quite have it worked out. We were kind of winging it as far as the film goes.
@@ -598,7 +598,7 @@ No, no. This was just going to be kind of a romp, you know, kind of a fantasy li
 Yeah.
 
 [00:41:52] Caller 9 (Andrew):  
-But it was just an interesting background. Once I got in there, I had no idea what I was in for, as far as the story goes and the architecture too was pretty amazing. We got inside the place. If you can imagine, just a huge box, basically made of stone, three stories high, and then on top of that was a giant rotunda, much like a Capitol building rotunda.
+But it was just an interesting background once I got in there. I had no idea what I was in for, as far as the story goes. And the architecture, too, was pretty amazing. We got inside the place. If you can imagine, just a huge box, basically made of stone, three stories high, and then on top of that was a giant rotunda, much like a Capitol building rotunda.
 
 [00:42:17] Art Bell:  
 Oh yes.
@@ -619,7 +619,7 @@ No, I can picture it. I've seen the buildings. Okay.
 Well, we got in there, and the whole downstairs was all marble. I think it had been redone in the '20s and kind of Art Deco style, and there was dust and cobwebs everywhere. And we started setting up our equipment and looking around, and mostly, we were using the film as an excuse to goof off because it was just such a tremendously interesting playground, you know. And to have the keys to this place, I felt like I was getting away with something. But we started hearing banging noises coming from the upper floors, and we hadn't been up there yet, so we didn't know if anyone was in the building or not. And so we went up and checked it out. Two of us did, and we had our girlfriends there. They stayed downstairs. They didn't want to go up, and there was no one there. So we came back down. We looked in all the courtrooms, and believe me, the courtrooms were lavish. You know, dark varnished wood.
 
 [00:43:28] Art Bell:  
-Oh, even yeah, even modern courtrooms are that way, and all through the South they stay that way. I mean, they're really old, as you point out, heavy wood, carved wood. You really have the feeling of old, sure.
+Oh, even- yeah, even modern courtrooms are that way, and all through the South they stay that way. I mean, they're really old, as you point out, heavy wood, carved wood. You really have the feeling of old, sure.
 
 [00:43:40] Caller 9 (Andrew):  
 Oh yeah, it was beautiful, and in the downstairs there were safes. There were these enormous safes with brass and steel and iron, and they were just open, several of them. And so we filmed some footage down there, and this banging continued, and so then we, after having found out that no one was in the building, the banging persisted, and we started really getting nervous, and yet at the same time we were intrigued. We wanted to see something, almost you know, we wanted to go up and have some experience, I guess, at that age, and so we kind of sneaked up there and looked around, and there was again no one there, nothing there. The electricity was on, so we could work the lights, and we came back downstairs, and I noticed that all my papers, my script in my little folder, was not on the bench where I left it, and I was looking around for it. Maybe I left it over where the safes are or somewhere else, and so I searched for it, couldn't find it, and then went back upstairs carrying all the equipment with us, and I noticed that of all things, my camera strap was gone. Someone had actually taken the camera strap, unsnapped it off the camera, the movie camera, and it was missing.
@@ -628,7 +628,7 @@ Oh yeah, it was beautiful, and in the downstairs there were safes. There were th
 Yes.
 
 [00:45:02] Caller 9 (Andrew):  
-So we carried everything up into this gigantic courtroom, and lo and behold, on top of the bench, on top of the judge's table or desk, there was my book and the camera strap neatly folded across it. And you know, there was only four of us. The girls were really reluctant to come upstairs at all, and so there was me and my friend. And I would have noticed if either of us had been carrying the book or the camera strap. And I went back down and asked the girls, you know, how did the camera strap get off of the camera? And they said, Oh, we don't know. We've just been sitting here the whole time. They were down there, you know, having sodas and eating food or whatever. And so I'm like, okay. So we went back upstairs, and we had turned off all the lights because we wanted to see if we could do filming in the dark, you know, with the present light coming in through the windows.
+So we carried everything up into this gigantic courtroom, and lo and behold, on top of the bench, on top of the judge's table or desk, there was my book and the camera strap neatly folded across it. And you know, there was only four of us. The girls were really reluctant to come upstairs at all, and so there was me and my friend. And I would have noticed if either of us had been carrying the book or the camera strap. And I went back down and asked the girls, you know, "How did the camera strap get off of the camera?" And they said, "Oh, we don't know. We've just been sitting here the whole time." They were down there, you know, having sodas and eating food or whatever. And so I'm like, okay. So we went back upstairs, and we had turned off all the lights because we wanted to see if we could do filming in the dark, you know, with the present light coming in through the windows.
 
 [00:46:04] Art Bell:  
 Only the young and stupid.
@@ -640,7 +640,7 @@ Well, you know.
 I mean, after all this, you're turning off the lights. All right, all right, go ahead.
 
 [00:46:12] Caller 9 (Andrew):  
-Okay, so we go back upstairs, and the light in the one courtroom is on. Now I didn't think anything of it because who knows my friend could have gone back up there turned it on whatever.
+Okay, so we go back upstairs, and the light in the one courtroom is on. Now I didn't think anything of it because who knows? My friend could have gone back up there, turned it on, whatever.
 
 [00:46:24] Art Bell:  
 Sure.
