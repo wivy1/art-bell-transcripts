@@ -1481,7 +1481,7 @@ Wow, this is amazing. Let's come back to reality, today's reality for a moment. 
 Yep.
 
 [01:41:56] Art Bell:  
-And I guess Microsoft's Xbox.
+And I guess Microsoft's Xbox?
 
 [01:41:59] Mark Pesce:  
 Yes, that's what it's called. It's going to be released in October.
@@ -1526,7 +1526,7 @@ There really won't be any strict difference between live video and a computer-ge
 Well, how far of a leap is it from PlayStation 3 or 4 to the holodeck on Star Trek?
 
 [01:44:36] Mark Pesce:  
-The holodeck is really just a matter of how do we project it? Right now, that's been a big problem. We have television sets, we have monitors, we have flat-panel displays, but we don't have an environment we can stand up and walk around in yet. Yes, we had the head-mounted display, which everyone was looking at ten years ago as being the way we'd get into the holodeck. Well, it turns out the head-mounted display is really bad for your eyes, which is why we're not all wearing them now, and so-
+The holodeck is really just a matter of, how do we project it? Right now, that's been a big problem. We have television sets, we have monitors, we have flat-panel displays, but we don't have an environment we can stand up and walk around in yet. Yes, we had the head-mounted display, which everyone was looking at ten years ago as being the way we'd get into the holodeck. Well, it turns out the head-mounted display is really bad for your eyes, which is why we're not all wearing them now, and so-
 
 [01:45:02] Art Bell:  
 Yeah, I've seen them advertised, and I've been tempted, and I don't know why I haven't gone for one. But it's not so good for your eyes, huh?
@@ -2081,7 +2081,7 @@ When you sign up for the game, you go onto the web and you give it all your cont
 And annoy you.
 
 [02:30:37] Mark Pesce:  
-And involve you in the game and call you and tell you that there's a character that's in jeopardy and you have to go do this thing right now. You have to solve this mystery. You have to find the pieces of the vast conspiracy that are swirling around you. So already, without the projection technology, we're finding that the next generation of games- this isn't really even a PlayStation game. This is almost a game that starts to confuse the real world with the world of the game. So this is now becoming a trend. It's expected that this game is going to be wildly popular because it really involves you in a world that's right next door and yet completely in your living room.
+And involve you in the game and call you and tell you that there's a character that's in jeopardy and you have to go do this thing right now. You have to solve this mystery. You have to find the pieces of the vast conspiracy that are swirling around you. So already, without the projection technology, we're finding that the next generation of games- this isn't really even a PlayStation game. This is almost a game that starts to confuse the real world with the world of the game. So this is now becoming a trend. It's expected that this game is going to be wildly popular because it really involves you in a world that's right next door and yet it's completely in your living room.
 
 [02:31:13] Art Bell:  
 Isn't this like the next logical step to fantasy football or baseball or whatever it is that people get so involved in?
@@ -2090,7 +2090,7 @@ Isn't this like the next logical step to fantasy football or baseball or whateve
 Absolutely, and it will appeal to the people who really love The X-Files or Millennium or shows like this, or people who listen to Art Bell.
 
 [02:31:28] Art Bell:  
-Yeah, my audience. Actually, I heard from the people who were constructing this whatever you call it game, Majestic, and they are using my name somewhere in it and I guess I was honored. I guess I'm honored.
+Yeah, my audience. Actually, I heard from the people who were constructing this, whatever you call it, game, Majestic, and they are using my name somewhere in it. And I guess I was honored. I guess I'm honored.
 
 [02:31:40] Mark Pesce:  
 I think you should be. I think it's going to be very interesting, and this is again the future of entertainment. It's not just something that you sit and watch passively, although I think that'll still exist. People will still make movies as we think of them, or TV as we think of it, where you sit and watch a drama or a performance or a comedy. But there will also be these other more subtle forms of games where you are literally taken in, and you use the best virtual reality machine we have, which is between your ears.
@@ -2111,7 +2111,7 @@ The novel.
 The-
 
 [02:32:37] Mark Pesce:  
-I mean, you take a look at Don Quixote. Don Quixote. The plot of Don Quixote is that Don Quixote has read so many romance novels he's gone mad, and he starts to act out on all of these novels that he's read. And it was a popular theory in the day that reading all these books was going to drive you crazy. So, I think that we see over and over that these new ways of telling stories coming into our lives, and we make room for them the same way we don't think twice when someone says, "Oh, I was up all night because I was reading a really good book." Yet at the same time, you'd have to say, "Wow, that person is addicted to reading this book." That's how good this book was. It was a narcotic, and I think that's how we'll think about Majestic.
+I mean, you take a look at Don Quixote. Don Quixote. The plot of Don Quixote is that Don Quixote has read so many romance novels, he's gone mad, and he starts to act out on all of these novels that he's read. And it was a popular theory in the day that reading all of these books was going to drive you crazy. So, I think that we see over and over that these new ways of telling stories coming into our lives, and we make room for them the same way we don't think twice when someone says, "Oh, I was up all night because I was reading a really good book." Yet at the same time, you'd have to say, "Wow, that person is addicted to reading this book." That's how good this book was. It was a narcotic, and I think that's how we'll think about Majestic.
 
 [02:33:16] Art Bell:  
 But taking leaps ahead, not to Majestic, but farther ahead, why wouldn't a government which is concerned with productivity, and I'm convinced that's one of the main reasons that we have drug laws right now, Mark, that we do and the drug war and all the rest of it, is because they consider drugs to be a war on productivity, so- or a threat to productivity, and so that we have the war on drugs. Why wouldn't we have the war on nanotechnological entertainment for exactly the same reason? Classed a dangerous narcotic.
