@@ -402,7 +402,7 @@ Ah, just before you came after Christmas. Last year.
 Just before I came back to the U.S.?
 
 [00:34:17] Caller 9 (Amos):  
-Yeah, yeah. I never knew.
+Yeah, yeah. I never knew that.
 
 [00:34:18] Art Bell:  
 Bad timing, Amos.
@@ -453,7 +453,7 @@ Oh well, I might. All right, Amos. Well, listen, thank you very much for the eff
 Hey, Art, man, great to talk to you. I got this great invisibility story to tell you, but at a later date. I was watching the football game today, and I saw the symbols on the football helmets, and the Indianapolis Colts had a horseshoe shaped, a U shaped, and the Chicago Bears had the a C shaped, and I just wanted to know if you or any of your listeners had any kind of inference that this was a very peculiar shape.
 
 [00:36:08] Art Bell:  
-Hello. Yes, yes, I'm listening. I'm just. I'm wondering what it is you're really asking. In other words, the U shape is to I think represent a horseshoe, since they're called the Colts, and in the case of Chicago, why, a C would be you know obviously for -
+Hello. Yes, yes, I'm listening. I'm just. I'm wondering what it is you're really asking. In other words, the U shape is to I think represent a horseshoe, since they're called the Colts, and in the case of Chicago, why, a C would be you know obviously for Chicago.
 
 [00:36:26] Caller 10 (Tom):  
 Yes, that's correct. I was.
@@ -689,7 +689,7 @@ Father Martin said something interesting to me that I will never forget. He said
 Yeah, it's. I believe that is true. There is this inner thought process that goes on where you almost become schizophrenic, where you're talking to somebody, and this is why you'll see, you know, on television when they're doing you know Court TV or something where they're talking about someone who's done these violent murders, and they'll say, or a mother you know kills her children, and you know we're all in shock and say, "How could that be possible?" And she says, you know, she says, "Well, God told me to do it." You know, and that God told me to do it is another example of this energy. Now, you know, possession typically is an outside influence coming in, but there's also another type of possession, and that's when the actual soul that's in a body has had previous incarnations of what we might call just pure evil, pure negativity, and as that person grows up and becomes older, it that just pours out of that person's own consciousness, and then in turn it draws more from the borderland or the astral realm into themselves. So you know, there's two things that are going on. People who have souls that are kind of pure, you know, who try to do the right thing, they may not be religious even. They're kind of like self-protected, and this is why you'll see, you know, some of the most incredible healers that I've ever seen happen to be people of faith. They could be rabbis or priests or anybody who has a strong faith belief. And if that belief is strong enough, then they have the ability to rid possessions, such as Father Malachi, probably.
 
 [01:04:20] Art Bell:  
-Yes. How are you? You said that 99 were not, but you have run into a few that were the real McCoy. How do you make that determination? How do you know?
+Yes. How are you? You said that 99% were not, but you have run into a few that were the real McCoy. How do you make that determination? How do you know?
 
 [01:04:31] Gordon-Michael Scallion:  
 I can usually tell immediately. There, you know, people who you know work in the metaphysical field tend to develop the ability to see auras, and so when someone comes in, you can see in the aura, you can see this the etheric, and you can see what's going on with it. You can see patterns and colors. Sometimes you can even see forms and shapes. So you know, it's the ones that are in between where you can't quite tell. It looks like something's building, but it's not there yet. When it's when someone is full on possessed, it's very easy to see it, and then from that perspective, you can then begin to, you know, to deal with it.
@@ -956,7 +956,7 @@ Most people that have tried this say that you know. I've given them a list of th
 Well, we've got enough people out there right now that I'm sure enough of them will give this a try. It's 15 degrees east of magnetic north.
 
 [01:42:52] Gordon-Michael Scallion:  
-In the hemisphere, yeah.
+In this hemisphere, yeah.
 
 [01:42:53] Art Bell:  
 Yeah. So you've got a compass, folks. You can actually, if you're able to position your bed, give it a try for a couple of weeks or a month and report back to me. And I'd be very very curious myself. I think we're connected to the earth, and I the Native Americans think that I just my intuition tells me it is true. So this really is worth a try. And you think in addition there's some protection from some of the more negative influences.
