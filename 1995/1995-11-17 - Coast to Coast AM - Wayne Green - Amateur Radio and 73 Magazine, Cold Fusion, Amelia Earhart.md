@@ -169,13 +169,10 @@ That that reflects on my last two hours.
 Mm-hmm.
 
 [00:07:53] Art Bell:  
-I rest my case now. Back
-
-[00:07:55] Unknown Speaker 1:  
-To back
+I rest my case. Now, back to, back to...
 
 [00:07:56] Wayne Green:  
-To you know the other side of that coin is that we had the the Nuremberg trials of a bunch of people who said they were following orders.
+You know the other side of that coin is that we had the the Nuremberg trials of a bunch of people who said they were following orders.
 
 [00:08:05] Art Bell:  
 Yes, sir. I get a lot of faxes just like that. But you see, going to Macedonia and donning blue and just acting as a trigger, a peacekeeping trigger, is not the same as being ordered to put people in gas chambers.
@@ -279,7 +276,7 @@ Nor am I.
 [00:13:41] Wayne Green:  
 As being a requirement for getting a license, I think Morse code is just dandy for people that enjoy it and want to have fun with it. And it is a lot of fun to sit there with a key or an automatic key and talk in this new language. And it's just it is what it is. No, it
 
-[00:14:00] Unknown Speaker 2:  
+[00:14:00] Unknown Speaker 1:  
 Is.
 
 [00:14:01] Art Bell:  
@@ -351,14 +348,8 @@ Well, I respond to that and say, well, when these people come on the air, it's h
 [00:18:35] Art Bell:  
 It is true. Wayne, hold that thought for a moment. We've got a break here at the bottom of the air, and we'll be right back. Relax, get a cup of tea or coffee or something, and we'll be right back to you, Wayne Green, publisher of 73 magazine, non-trivial guy. We'll be right back.
 
-[00:19:53] Unknown Speaker 3:  
-Get
-
-[00:19:59] Unknown Speaker 4:  
-It Art
-
 [00:20:44] Ross Mitchell:  
-Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at seven zero two 702-727-1222 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222 702-727-1222. Now here again, Art Bell.
 
 [00:21:08] Art Bell:  
 Wayne Green, publisher of 73 magazine, not QST. Boy, that was mean. Is my guest, and he's kind of a wild man. We'll get back to him in just moment. In just a moment, you'll understand how truly cruel I was to Wayne with that open that I gave him, that introduction I gave him, because I want to ask him, Wayne, what are the current classes of ham licenses that you can get?
@@ -1169,11 +1160,8 @@ Obviously, you see, unfortunately, this is self-sustaining because the school sy
 [01:18:13] Art Bell:  
 All right, hold right there. Where's the top of the hour? We'll be right back. Relax.
 
-[01:18:17] Ross Mitchell:  
-Call
-
 [01:18:44] Ross Mitchell:  
-Art Bell, toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell, toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [01:19:06] Art Bell:  
 It is that. I'm Art Bell. My guest is Wayne Green, editor in chief of 73 magazine and a lot more magazines and periodicals and general entrepreneur, an out front guy, years ahead of his time. The kind of guy I like to have as a guest. Yeah, he's a rebel. I, I want to devote this hour to moving through as many questions as we can, and I've got some faxes here for you. Are you there? oh. Ooh, Wayne's not there. Ah well, the phone company. I didn't do it. The phone company did it to me. Well, let's see. How can we cure this? There is where there's a will, there's a way. Wayne Green, are you there? Hello. No, wait a minute. Hold on. Let me put you over here. Wayne, are you there?
@@ -1388,7 +1376,7 @@ And also the specification for this anti-AIDS apparatus that he mentioned.
 [01:27:21] Art Bell:  
 Mm-hmm. Well, I don't know if it's anti-anti-AIDS. I don't know if you'd call it that, or or maybe
 
-[01:27:27] Unknown Speaker 5:  
+[01:27:27] Unknown Speaker 2:  
 anti-AIDS
 
 [01:27:28] Wayne Green:  
@@ -1587,7 +1575,7 @@ You you have a whole networks of thousands of hams up there doing just that.
 All right, so if a CB'er wants to get religion, he might even have the equipment he needs right now. We'll be back with Wayne Green in just a moment of 73 magazine.
 
 [01:35:34] Ross Mitchell:  
-On the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222.
 
 [01:35:54] Ross Mitchell:  
 Now here again, Art Bell.
@@ -1607,7 +1595,7 @@ Well, I'm into an awful lot of different things.
 [01:36:17] Art Bell:  
 That must be it. West of the Rockies, you're on the air with Wayne Green.
 
-[01:36:20] Unknown Speaker 6:  
+[01:36:20] Wayne Green:  
 Hi.
 
 [01:36:21] Caller 8 (Jake):  
@@ -1703,7 +1691,7 @@ That's me.
 [01:41:02] Caller 10 (Dave):  
 Why do Why do you think some hams don't want to reveal their addresses for QSL reports? That's that's
 
-[01:41:09] Unknown Speaker 7:  
+[01:41:09] Unknown Speaker 3:  
 Arisphone address.
 
 [01:41:11] Wayne Green:  
@@ -1733,11 +1721,11 @@ Can be done. The sunspot cycle has not been friendly of late.
 [01:42:03] Wayne Green:  
 Oh no, it's improving. The first sunspots of the new cycle have started, and then radio conditions are going to be improving.
 
-[01:42:11] Unknown Speaker 4:  
-I
+[01:42:11] Art Bell:  
+I can't wait.
 
 [01:42:11] Wayne Green:  
-Can't wait. By the way, one thing I wanted to mention: you had a caller from Fresno, and I forgot to break in and say that they have a fabulous ragtime festival every November in in Fresno, and it'll it's something that anybody near there ought to go hear. My star performer, Scott Kirby, who is the top ragtime pianist in the world, is performing there.
+By the way, one thing I wanted to mention: you had a caller from Fresno, and I forgot to break in and say that they have a fabulous ragtime festival every November in in Fresno, and it'll it's something that anybody near there ought to go hear. My star performer, Scott Kirby, who is the top ragtime pianist in the world, is performing there.
 
 [01:42:38] Art Bell:  
 All right, good plug. East of the Rockies, you're on the air with Wayne Green. Hello.
@@ -2007,13 +1995,16 @@ Well, the the modern meaning of 73s is goodbye and best wishes.
 Right. Well, that's what they signed at the end of the messages out west in the landlines.
 
 [01:52:08] Art Bell:  
-Maybe that's and that comes from the gun, huh? That's right. As in goodbye, see you later.
+Maybe that's and that comes from the gun, huh?
 
-[01:52:13] Unknown Speaker 8:  
-No,
+[01:52:11] Wayne Green:  
+That's right.
 
-[01:52:14] Wayne Green:  
-As well as what they said is, "I will you my 73 Winchester rifle."
+[01:52:12] Art Bell:  
+As in goodbye, see you later?
+
+[01:52:13] Wayne Green:  
+No, well, what they said is, "I will you my 73 Winchester rifle."
 
 [01:52:19] Art Bell:  
 I've got you.
