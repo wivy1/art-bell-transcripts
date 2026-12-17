@@ -1154,7 +1154,7 @@ Right. I think the way to see that is to refer to the humans as a biomachine, an
 Well, we'll get to those inevitably, but what a jump from what we're discussing right now to a day, how far away? When you might actually be able to, in effect, and when you talk about digital immortality, I'm assuming that you're contemplating the possibility of downloading the contents of a human brain, either into a machine or another human being.
 
 [00:58:07] Bart Kosko:  
-That's right. First off, I would use, to get the preposition, I'd use "uploading", but we would upload from a brain, which is a computer made of three pounds of meat, to a different kind of brain made of a more durable material. Think of it as your brain playing musical tunes right now on a very classical and sloppy instrument, and shooting it over to a synthesizer, something that can play far more, play the same music, play it in different ways, and it doesn't need sleep or blood sugar.
+That's right. First off, I would use- to get the preposition- I'd use "uploading." But we would upload from a brain, which is a computer made of three pounds of meat, to a different kind of brain made of a more durable material. Think of it as your brain playing musical tunes right now on a very classical and sloppy instrument, and shooting that over to a synthesizer, something that can play far more, play the same music, play it in different ways, and it doesn't need sleep or blood sugar.
 
 [00:58:33] Art Bell:  
 Right.
@@ -1163,7 +1163,7 @@ Right.
 So that's the basic idea. But long before that, Art, is what you're starting to see now, and that is the gradual parts replacement. Initially, with people who need it the most, people who are blind, we have cochlear implants now, and ultimately to help Alzheimer's patients and others. But several of the claims of religion and others to give sight to those who are blinded and to raise the poor, we're achieving now through science.
 
 [00:58:58] Art Bell:  
-Doctor, sticking with it for a second because it fascinates me so. How much storage would you imagine that it would take to contain the contents of a human brain?
+Doctor, sticking with it for a second because it fascinates me so, how much storage would you imagine that it would take to contain the contents of a human brain?
 
 [00:59:10] Bart Kosko:  
 Good question. There've been a lot of estimates of that. I give over this in detail in the back of Heaven in a Chip. And by the way, there's like a hundred pages of tiny footnotes in the back with mathematics and references to the primary scientific literature.
@@ -1172,7 +1172,7 @@ Good question. There've been a lot of estimates of that. I give over this in det
 Right.
 
 [00:59:21] Bart Kosko:  
-But the usual answer is about a billion billion bits or something to that effect. And the way to think about that is it would take a computer chip today the size of a good large building to replicate the sheer processing power of your brain. We simply can't do it. But every 18 months you cut that in two, so that by the year now maybe 2015, 2020 somewhere thereabouts a computer the size of a sugar cube equals your brain, and forever thereafter greatly outstrips it. And that doesn't mean you can just plug it in, of course. That's the tough job of working out the porting technology.
+But the usual answer is about a billion billion bits or something to that effect. And the way to think about that is it would take a computer chip today the size of a good large building to replicate the sheer processing power of your brain. We simply can't do it. But every 18 months, you cut that in two, so that by the year now, maybe 2015, 2020, somewhere thereabouts, a computer the size of a sugar cube equals your brain, and forever thereafter greatly outstrips it. And that doesn't mean you can just plug it in, of course. That's the tough job of working out the porting technology.
 
 [00:59:53] Art Bell:  
 Right.
@@ -1181,10 +1181,10 @@ Right.
 But it does mean, in effect, a wink of a technological eye to just you know, it'll be unlimited computation, and that's at hand. That's without going to quantum chips and other things like that.
 
 [01:00:05] Art Bell:  
-But, Doctor, the entire contents of a human brain-if that were-and I understand that we're doubling speeds and the amount of storage exponentially increasing and getting cheaper-and it's incredible what's going on out there. So, one could imagine that one day it would be possible if you transferred the contents of a human brain to a machine. And it was stored, would it continue to contain the emotions, the feelings, the memories, the everything of the person that had been uploaded?
+But, Doctor, the entire contents of a human brain-if that were-and I understand that we're doubling speeds and the amount of storage exponentially increasing and getting cheaper-and it's incredible what's going on out there. So, one could imagine that one day it would be possible. If you transferred the contents of a human brain to a machine and it was stored, would it continue to contain the emotions, the feelings, the memories, the everything of the person that had been uploaded?
 
 [01:00:40] Bart Kosko:  
-The answer is yes, and there's several reasons why. But there's a mathematical one. Of course, I'm not going to prove theorems on the air, but it's a theorem, it's a fact, mathematics, that both neural systems and fuzzy systems are what we call universal approximators. That is, any curve you could draw that wiggles in any imaginable way, in ways that human beings cannot imagine, these systems can, in theory, always approximate if they have enough neurons or rules. So, in principle, your brain is like a surface with trillions of bumps in it, a real complicated mathematical surface, and we can do a real good job of approximating it. Maybe not getting all the bumps in there at first, but eventually we can. So we know in theory we can do that, and we're creeping up on it. First, we do simple surfaces with just a few bumps, but we're getting more bumps all the time as the computer power gets cheaper and cheaper. That's the first question.
+The answer is yes, and there's several reasons why. But there's a mathematical one. Of course, I'm not going to prove theorems on the air, but it's a theorem, it's a fact in mathematics, that both neural systems and fuzzy systems are what we call universal approximators. That is, any curve you could draw that wiggles in any imaginable way, in ways that human beings cannot imagine, these systems can, in theory, always approximate if they have enough neurons or rules. So, in principle, your brain is like a surface with trillions of bumps in it. It's a real complicated mathematical surface. And we can do a real good job of approximating it. Maybe not getting all the bumps in there at first, but eventually we can. So we know in theory we can do that, and we're creeping up on it. First, we do simple surfaces with just a few bumps, but we're getting more bumps all the time as the computer power gets cheaper and cheaper. That's the first question.
 
 [01:01:27] Art Bell:  
 Well, now if you did the all right,
