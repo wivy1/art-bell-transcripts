@@ -620,16 +620,16 @@ Once again, Sylvia Browne. I'm Art Bell on Coast to Coast AM. Sylvia, welcome ba
 Oh, it's good to be back.
 
 [01:06:12] Art Bell:  
-Sylvia, do you? This is hard to put into words. Do you receive this just in the normal process of thinking? I mean, we all have imaginations, and we can let our minds wander, and various things will occur to us. Is does it occur to you in that manner?
+Sylvia, do you... This is hard to put into words. Do you receive this just in the normal process of thinking? I mean, we all have imaginations, and we can let our minds wander, and various things will occur to us. Is... does it occur to you in that manner?
 
 [01:06:33] Sylvia Browne:  
 Yeah, but it's almost instantaneous. And over the years, I've learned how to discern, you know, what is Sylvia's thoughts aside from what's going on with Art. You see what I mean?
 
 [01:06:44] Art Bell:  
-I see exactly what you're saying.
+I see exactly what you're saying, yes.
 
 [01:06:46] Sylvia Browne:  
-Yes, I know how to differentiate. I've gone into the reading room or done lectures or been writing my books or whatever, and I can be having a temperature or what, and that seems to operate independently of me.
+I know how to differentiate. I've gone into the reading room or done lectures or been writing my books or whatever, and I can be having a temperature or what, and that seems to operate independently of me.
 
 [01:07:04] Art Bell:  
 Independently of you. So, in other words, it doesn't really matter your physical or emotional.
@@ -1512,13 +1512,13 @@ No, no, no, no. If you don't think it's good, then hey.
 I'm listening.
 
 [02:22:24] Caller 1:  
-Okay. The lady that was just on Sylvia.
+Okay. The lady that was just on, Sylvia.
 
 [02:22:26] Art Bell:  
 Yes. Right. Yes.
 
 [02:22:30] Caller 1:  
-Thing she, the reason I'm calling is the thing she said about the past life thing.
+Thing she... the reason I'm calling is the thing she said about the past life thing.
 
 [02:22:35] Art Bell:  
 Yes.
