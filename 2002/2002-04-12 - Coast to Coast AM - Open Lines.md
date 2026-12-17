@@ -26,7 +26,7 @@ This story, I am going to have to follow up by getting the man on the air. I wou
 
 So anyway, at the beginning I'll touch on all the gasoline police. I'll touch on all of these again, but any of those subjects I think are going to be fair game throughout the night. It's one night that's just for the two of us, huh? So if any of those things get your brain cooking, begin your heart sizzling and your mouth wanting to move, you know my numbers, and if you don't, they'll be recited for you coming up very shortly. Open lines all night long. This is Coast to Coast AM.
 
-[00:21:03] Ross Mitchell:  
+[00:21:03] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:21:39] Art Bell:  
@@ -658,7 +658,7 @@ That you know that is Jerusalem is central to all.
 [00:41:04] Art Bell:  
 Yeah, I got that. I got that. I mean, everybody thinks Jerusalem is theirs. Do you notice the hesitation there when I asked him that? So that's not really the implant speaking, right? That was you, and this giant. In fact, I thought he almost hung up there. All right, you just don't know what's coming this night, nor do I. This is Coast to Coast AM Friday night, Saturday morning.
 
-[00:42:43] Ross Mitchell:  
+[00:42:43] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:43:18] Art Bell:  
@@ -2221,7 +2221,7 @@ No, not the it's a booster, but you know.
 [01:42:53] Art Bell:  
 All right, listen, hold on. I've got a break here. I've got to do coming right up, and we'll bring you back after the break. Stay right there. I'm Art Bell.
 
-[01:44:51] Ross Mitchell:  
+[01:44:51] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:45:26] Art Bell:  
@@ -2575,7 +2575,7 @@ You know that that's great, and I would like to believe it. My mother was a very
 [02:03:12] Art Bell:  
 I would be more inclined, sir, to say consider it to be a sign from your newly departed mother, and leave it at that. You know, people see all kinds of things in the skies, and you could spend the rest of your life trying to verify what you saw, and you never probably will. But millions of people have seen and received signs from just newly departed family members. You know, I know I've told the story before, but on the day morning following my father's death, same day actually. Something really odd happened. A little bat landed. A bat landed on our front porch, and there was nothing wrong with the bat. He just laid there. And you know, it was a warm day, and my wife and I felt sorry for the bat. We couldn't believe it. Just decided to sit down on the porch. You know, they usually hang from stuff, right, in dark places. Well, this bat came down, sat down on my porch, wouldn't leave. He was perfectly all right. So we took him and put him in our causeway, breezeway, where it was the sun. You know, he was out of the direct sun. And the little guy just stayed there all day long, happy as a clam. Nighttime came, and he flew away. I considered that to be a sign, a definite sign. Nothing like that ever happened before? Millions of people have had those signs. It's not unusual.
 
-[02:06:11] Ross Mitchell:  
+[02:06:11] Ross Mitchell (recording):  
 Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:06:47] Art Bell:  
@@ -2905,7 +2905,7 @@ Yeah, and well, a couple years ago, they had a UFO thing around here.
 [02:24:10] Art Bell:  
 Okay, well, we're gonna have to hold it to your one story. I very much appreciate it, but we're right at the bottom of the hour. Yes, balls of light, lots of them out there, and who knows what comes from them, and what they want, and or what they would like, or what they seek. This song says it well.
 
-[02:26:15] Ross Mitchell:  
+[02:26:15] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:26:51] Art Bell:  
