@@ -74,7 +74,7 @@ And you know the Chinese. I mean, they do a lot of trade with the U.S. and they'
 Like him or not, he's our president, not just mine.
 
 [00:14:49] Caller 3 (Bruce):  
-Well, I want to say your. I mean, as in the United States, I'm calling Canada, so he's not my president.
+Well, I want to say your. I mean, as in the United States, I'm calling from Canada, so he's not my president.
 
 [00:14:57] Art Bell:  
 Oh, oh. Well, then, quite correct. Sorry about that. I forgot.
@@ -281,7 +281,7 @@ Hello, it's Kathy from Woodbridge, New Jersey.
 Kathy, how are you doing?
 
 [00:28:28] Caller 7 (Kathy):  
-I'm okay, Art. Good. Art, I tell you something. Ninety-nine point ninety percent of the time, and since I've been listening to you, and Lynn Samuels can testify this, she lets you off on a lot of stuff because she's so totally in love with you.
+I'm okay, Art. Good. Art, I tell you something. Ninety-nine point ninety percent of the time, and since I've been listening to you, and Lynn Samuels can testify to this, she lets you off on a lot of stuff because she's so totally in love with you.
 
 [00:28:42] Art Bell:  
 Lynn?
@@ -800,7 +800,7 @@ Well, if it's viruses that represent the aliens, let me assure you, James, they'
 The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:06:16] Art Bell:  
-Mother and child reunion. Ever wonder what that was all about? I've heard rumors, but you could probably take it all kinds of ways. Perhaps were the children? I guess question is, whose mom? My guest is James Gardner. His book is Biocosm: The New Scientific Theory of Evolution. That's the new scientific theory of evolution. Intelligent life is the architect of the universe. So, James, do you believe that we were seeded? That some intelligence long past came through and seeded us.
+Mother and child reunion. Ever wonder what that was all about? I've heard rumors, but you could probably take it all kinds of ways. Perhaps were the children? I guess the question is, whose mom? My guest is James Gardner. His book is Biocosm: The New Scientific Theory of Evolution. That's the new scientific theory of evolution. Intelligent life is the architect of the universe. So, James, do you believe that we were seeded? That some intelligence long past came through and seeded us.
 
 [01:07:07] James Gardner:  
 Even more basic than that, I believe that our universe. It's very the physical constants of nature, the gravitational constant, the laws of physics were essentially tailor made to speed the cosmos on a pathway toward the emergence of life and intelligence. And that that was done in a prior cosmic cycle, that essentially terminated with a what's known in astrophysics as a big crunch, and which began again in a renewed cycle with the Big Bang. So yes, the answer is basically yes. We were seeded.
@@ -866,7 +866,7 @@ And in that sense, meet our makers.
 Well, or meet- maybe the next stage.
 
 [01:11:50] Art Bell:  
-Okay, so then the testing of your theory would occur when we created an intellect perhaps greater than our own, whether it would be machine, computer, biological, or a combination thereof, whatever that would be the proof of your.
+Okay, so then the testing of your theory would occur when we created an intellect perhaps greater than our own, whether it would be machine, computer, biological, or a combination thereof, whatever that would be the proof of your intellect.
 
 [01:12:07] James Gardner:  
 That would be one testable implication of it.
@@ -1256,7 +1256,7 @@ That's a way of putting it. Yeah, we are the precursors to a capacity that will 
 If you were giving Las Vegas odds on our making it to that prior to self-destruction, you know, when we're dealing with money here, you gotta be realistic as opposed to optimistic or hopeful. So, how would you set the odds of our making it?
 
 [01:42:07] James Gardner:  
-Honestly, again, I think I try to be an optimist, but if you look at the record, let's take a look at the record of evolution.
+Honestly, again, I think I try to be an optimist, but if you look at the record, let's take a look at the record of evolution on Earth.
 
 [01:42:14] Art Bell:  
 I'm asking you to be an odds setter. Yeah,
@@ -1295,7 +1295,7 @@ Can you do that? Can you imagine how on what a new religion might be based? Just
 It might be based on a sense that we're responsible for our future.
 
 [01:44:06] Art Bell:  
-And how do you think? What do you think would happen? All the old concepts of an afterlife or heaven and hell and all of the rest of that,
+And how do you think? What do you think would happen to all the old concepts of an afterlife or heaven and hell and all of the rest of that?
 
 [01:44:15] James Gardner:  
 Based on you know, kind of the way that, at least under, for my limited study of the subject, I think those concepts tend to get reinterpreted and reincorporated one way or another in a kind of new version of a religion. They tend to get recycled. For instance, we were talking about the Ten Commandments earlier.
@@ -1424,7 +1424,7 @@ Okay. In judging this thing, evolutionary process or evolution? I have a questio
 Actually, very good. Why are monkeys still monkeys? If what you're saying is true, James, and then surely we, at some level, must be observing monkeys turning into something else or some of that sort of in process kind of stuff. What do you have to say?
 
 [01:53:05] James Gardner:  
-We might be. And monkeys are still monkeys for the same reason that you know that whales are still whales and sharks are still sharks because there is a, there tends to be once a species is established, it tends to kind of stick in the pattern that's been established. I'm an adherent of a viewpoint called punctuated equilibrium in evolution, which is that evolution proceeds essentially by bursts, and then once it's a species is established, it tends to be pretty stable. But that doesn't mean that we might see other bursts in the future. But there's an element of stability in a species once it gets established. That's why we still have you know we still have as I said whales, other mammals, you know, not just monkeys, but tons and tons relatively stable species.
+We might be. And monkeys are still monkeys for the same reason that you know that whales are still whales and sharks are still sharks because there is a, there tends to be once a species is established, it tends to kind of stick in the pattern that's been established. I'm an adherent of a viewpoint called punctuated equilibrium in evolution, which is that evolution proceeds essentially by bursts, and then once it's a species is established, it tends to be pretty stable. But that doesn't mean that we might see other bursts in the future. But there's an element of stability in a species once it gets established. That's why we still have you know we still have as I said whales, other mammals, you know, not just monkeys, but tons and tons of relatively stable species.
 
 [01:54:02] Art Bell:  
 Okay, but even all that said, there should be a scientific clue somewhere of, you know, of the process underway, even at a macro level.
@@ -1616,7 +1616,7 @@ We only have a short time here, so.
 Oh, sorry, and just with respect to like you know the beginning of God, like Saint Anselm's definition that anything that you can conceive of more than is ultimately goes back to what God is. So I was wondering if, in keeping with the Pope, connecting the Big Bang with Genesis, if perhaps your guest's information connects with what's prophesied in Revelation. James.
 
 [02:05:31] James Gardner:  
-Oh boy, I don't know the answer to that question because I'm. I guess I'm not as familiar with the specific author that made the connections that he was describing. But I think that you see a lot of the themes of creation and destruction echoed in science and religion, and the connection often accidental or fortuitous, but in some cases, as I said at the very beginning, the very irrational faith in the rationality of nature-that connection is what made science possible, and it was religion that made science possible.
+Oh boy, I don't know the answer to that question because I'm. I guess I'm not as familiar with the specific author that made the connections that he was describing. But I think that you see a lot of the themes of creation and destruction echoed in science and religion, and the connection is often accidental or fortuitous, but in some cases, as I said at the very beginning, the very irrational faith in the rationality of nature-that connection is what made science possible, and it was religion that made science possible.
 
 [02:06:19] Art Bell:  
 And that's as much of a tip of the hat to religion as you're really going to be making, right?
@@ -1655,7 +1655,7 @@ I guess I'm just a really, really tough customer because so far, you know, I don
 Well, that's the nature of scientific conjecture and speculative science. Is it? It gives you a new perspective that may turn out to be completely wrong.
 
 [02:12:09] Art Bell:  
-All right, let's run this by you. We already ran by you the various sightings and the craft that have been so replete through our history, things people have seen in the skies and on the ground, and all the stories and all the. Okay, so let's shift over to another category that probably goes in the same gray bin. That'd be ghosts, demons, angels, all these metaphysical experiences that people have had. You examined that.
+All right, let's run this by you. We already ran by you the various sightings and the craft that have been so replete through our history, things people have seen in the skies and on the ground, and all the stories and all the rest. Okay, so let's shift over to another category that probably goes in the same gray bin. That'd be ghosts, demons, angels, all these metaphysical experiences that people have had. You examined that.
 
 [02:12:35] James Gardner:  
 I have not.
@@ -1793,7 +1793,7 @@ And I would ask of Dr. Kaku and yourself because you're really sort of in the sa
 Same ballpark.
 
 [02:21:53] Art Bell:  
-Yeah, you really are. And why are you so dismissive so quickly of you know these other things? They're so seems like they're so important. Whether it's religion and the Bible, the real Bible, or it's the possible visits we've had, or it's people's abilities that would suggest that there can be communication with those who have passed on. I mean, any of these things would very impactful on your theory.
+Yeah, you really are. And why are you so dismissive so quickly of you know these other things? They're so seems like they're so important. Whether it's religion and the Bible, the real Bible, or it's the possible visits we've had, or it's people's abilities that would suggest that there can be communication with those who have passed on. I mean, any of these things would be very impactful on your theory.
 
 [02:22:22] James Gardner:  
 Yeah, yeah, and I'm I guess I want to make sure I'm not dismissive of them. I simply you know I'm not a personal expert on these topics,
