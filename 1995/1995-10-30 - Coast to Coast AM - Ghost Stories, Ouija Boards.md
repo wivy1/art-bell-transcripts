@@ -2551,8 +2551,8 @@ And I really do. I'm giving you good advice here when I tell you. Don't don't pl
 
 You're listening to a collection of real, now you can hear the voices, real stories of the supernatural, ghost stories, stories of other dimensions, other realities, other times. I'm not really sure what it is. I'm just sure that it is. We'll be right back.
 
-[02:36:39] Ross Mitchell:  
-Taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+[02:36:39] Ross Mitchell (recording):  
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:37:03] Art Bell:  
 I can sure tell you how to send good spirits. Send flowers. You never mistake those for evil. You never mistake flowers for a bad message. It's always warmth, love, caring, feeling, and believe me, it works. East of the Rockies, you're on Ghost to Ghost AM.
