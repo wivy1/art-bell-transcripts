@@ -323,7 +323,7 @@ Yes, it is.
 And you'd expect if he had a chance to get it by just saying, " Well, yeah, I wasn't involved," or it didn't really take place the way Travis said it did.
 
 [00:32:50] Art Bell:  
-No, I mean that's quite an accusation you're making that Klass offered ten grand to elicit essentially a lie is what you're saying.
+No, I mean that's quite an accusation you're making that Klass offered $10,000 to elicit essentially a lie is what you're saying.
 
 [00:33:02] Kevin D. Randle:  
 That is what Steve Pierce had suggested to me that Klass had been manipulating the data. But I've seen Klass do that any number of times in the past. I mean, you look at that. What he's done? He went after James McDonald because he didn't like his UFO research and got him a number of his Navy contracts for atmospheric research canceled because the Navy didn't want to get involved in UFO research. He went after a fellow at a private university for claiming that he had been involved in a UFO sighting, and the university's attitude was, " Screw you, Philip Klass. We don't care." The Navy because Aviation Week and Space Technology did an awful lot of investigative reporting on that, didn't want to get caught up in something like that. So, I mean, Klass manipulated the data frequently like that, and from what I understand from Pierce, Pierce thought Klass was offering him $10,000 to tell the truth, and it just never came out that way.
@@ -468,7 +468,7 @@ I saw The Martian.
 The Martian. The Martian. Okay, good. That's fine. That's a good example. CGI has come so far, Kevin, that you know it. What we see on the screen can be made to look more real than real. So the end of you know it's over. I mean, anything can be faked, and it can be faked to look really, really good. My experience is that if you have a blurry UFO photograph, everybody goes ah, another blurry photograph. If it's too clear, they go ah, it's too clear.
 
 [00:52:19] Kevin D. Randle:  
-Yes, I've run into that too. No matter what you do in the way the UFO spectrum, they're going to complain about it for some reason. But that was my point: is that the computer generated graphics, images that you can do on your home computer can look so real.
+Yes, I've run into that too. No matter what you do in the way of the UFO spectrum, they're going to complain about it for some reason. But that was my point: is that the computer generated graphics, images that you can do on your home computer can look so real.
 
 [00:52:36] Art Bell:  
 Oh yeah.
@@ -612,9 +612,9 @@ Well, that's true too. That's absolutely true. But what I'm but I understand wha
 Kevin, if this if the UFO phenomenon, whatever it is or isn't, is true, how is it the U.S. and we are the main people that do this have been able to keep the lid on it for so long now?
 
 [01:08:15] Kevin D. Randle:  
-Well, interesting. You brought that because in the UFO Dossier, I was looking at the Australian investigation of UFOs, and the guy that wrote the original report in Australia had quoted some stuff from Don Keyhoe about you know his opinions on UFO and UFOs and the government conspiracy to hide the information. The Australian Air Force got the report and they called and asked the U.S. Air Force what's going on with this Keyhoe guy, and the Air Force mocked Keyhoe and said, " Well, he's a liar. He's just out making trying to make money. You know, he's just drawing all these conclusions based on things that he's made up. The documents he's saying existed don't exist, and all that sort of thing." So the Air Force, the Australian Air Force, believing the United States Air Force on this wasn't very interested in UFOs. Turned out that we can now sit here in 2015 and look at what Keyhoe was saying and say, yeah, Keyhoe was basically right. Keyhoe had it on the money. He was talking about documents that existed. He had talked to people on the inside. He was telling them what was going on. But the U.S. Air Force, and I probably should make it clear that the guys, the U.S. Air Force guys, talking to the Australian Air Force guys, may not have been keyed into what was going on. They were just responding to what their superiors had told them. But the U.S. Air Force kind of drove the Australian investigation and set it into the same tumbling atmosphere that our UFO investigation was, so that the people don't know what they're seeing, they're making mistakes, and all of this sort of thing. And it turns out that there's some very good cases that came out of Australia, but that's kind of how they do it.
+Well, interesting. You brought that up because in the UFO Dossier, I was looking at the Australian investigation of UFOs, and the guy that wrote the original report in Australia had quoted some stuff from Don Keyhoe about you know his opinions on UFO and UFOs and the government conspiracy to hide the information. The Australian Air Force got the report and they called and asked the U.S. Air Force what's going on with this Keyhoe guy, and the Air Force mocked Keyhoe and said, " Well, he's a liar. He's just out making trying to make money. You know, he's just drawing all these conclusions based on things that he's made up. The documents he's saying existed don't exist, and all that sort of thing." So the Air Force, the Australian Air Force, believing the United States Air Force on this wasn't very interested in UFOs. Turned out that we can now sit here in 2015 and look at what Keyhoe was saying and say, yeah, Keyhoe was basically right. Keyhoe had it on the money. He was talking about documents that existed. He had talked to people on the inside. He was telling them what was going on. But the U.S. Air Force, and I probably should make it clear that the guys, the U.S. Air Force guys, talking to the Australian Air Force guys, may not have been keyed into what was going on. They were just responding to what their superiors had told them. But the U.S. Air Force kind of drove the Australian investigation and set it into the same tumbling atmosphere that our UFO investigation was, so that the people don't know what they're seeing, they're making mistakes, and all of this sort of thing. And it turns out that there's some very good cases that came out of Australia, but that's kind of how they do it.
 
-And if you look at the Rendlesham Forest case, which is the Air Force guy seeing the object in the woods in Rendlesham Forest in Great Britain, and I think it was Nick Pope, who was in the Ministry of Defense at one point, pointed out that the documentation that was exchanged between the United States and Great Britain at the time was the Americans saying, " Well, this happened on British soil. It's yours. It's your baby. It's your hot potato. You need to deal with it." And the Great and the British were saying, " No, no, it was American airman stationed at American base that made the sightings. You guys need to deal with it." And so they're arguing about who's going to deal with this thing, and nothing's getting done. And our airmen, Burrows and Penniston specifically, were apparently injured by their close approach to the UFO. And I think Burrows just recently got full disability from the Air Force, admitting that he was injured in the line of duty, not admitting that there was a UFO involved.
+And if you look at the Rendlesham Forest case, which is the Air Force guy seeing the object in the woods in Rendlesham Forest in Great Britain, and I think it was Nick Pope, who was in the Ministry of Defense at one point, pointed out that the documentation that was exchanged between the United States and Great Britain at the time was the Americans saying, " Well, this happened on British soil. It's yours. It's your baby. It's your hot potato. You need to deal with it." And the Great and the British were saying, " No, no, it was American airman stationed at American base that made the sightings. You guys need to deal with it." And so they're arguing about who's going to deal with this thing, and nothing's getting done. And our airmen, Burroughs and Penniston specifically, were apparently injured by their close approach to the UFO. And I think Burroughs just recently got full disability from the Air Force, admitting that he was injured in the line of duty, not admitting that there was a UFO involved.
 
 [01:10:52] Art Bell:  
 No, that is true. I interviewed him oh just a month ago.
@@ -943,7 +943,7 @@ Years-
 Ma'am. I'm sorry. No, no, they don't. The examiner who gave the test came up with one inconclusive from the group. Walton and everybody else, other than the inconclusive, and that's not a negative. Passed. I mean, that's a fact.
 
 [01:42:57] Caller 2:  
-Not what he said on television. I did four years of public corruption investigation. I come from a big time newspaper family, and you always take the first story that's told because after that, everybody has time to cover their ass and come up with a different story.
+That's not what he said on television. I did four years of public corruption investigation. I come from a big time newspaper family, and you always take the first story that's told because after that, everybody has time to cover their ass and come up with a different story.
 
 [01:43:14] Art Bell:  
 All right.
@@ -1409,7 +1409,7 @@ Hey, Art. Can you hear me okay?
 I hear you.
 
 [02:16:01] Caller 13:  
-Great. First of all, I want to compliment Art. I used to call you King of Late Night Talk Radio. I'm going to call you Timeless.
+Great. First of all, I want to compliment you, Art. I used to call you King of Late Night Talk Radio. I'm going to call you Timeless.
 
 [02:16:07] Art Bell:  
 Okay. Thank you.
@@ -1484,7 +1484,7 @@ All right, now it sounds better, but you don't have us on speakerphone. Take us 
 Speakerphone. Now you're on my radio.
 
 [02:19:44] Art Bell:  
-Okay, so you've got us off.
+Okay, so you've got us off speakerphone.
 
 [02:19:48] Caller 14 (Anthony):  
 Is that better?
@@ -1595,7 +1595,7 @@ Okay, well I certainly thank you for your opinion.
 Right, thank you very much for your call. We're very very short on time. Jeb on Skype, real quick if you have something.
 
 [02:24:28] Caller 16 (Jeb):  
-Yeah, I can do real quick. I'll drop out my second point. You know the one thing I wanted to say is that for a long time I was a proponent of disclosure and that whatever's going on, you know we deserve to know about it. And the more I thought about it, you know what if the situation is something like you know, yeah, they're here and they're abducting us. We can't do anything about it. You know, yeah, they could take your children in the middle of the night and you might not ever see them again. You know, sorry about that. We can't do anything. If that was a situation, I don't know if a lot of people would really want to know that. You might be better off as-
+Yeah, I can do it real quick. I'll drop out my second point. You know the one thing I wanted to say is that for a long time I was a proponent of disclosure and that whatever's going on, you know we deserve to know about it. And the more I thought about it, you know what if the situation is something like you know, yeah, they're here and they're abducting us. We can't do anything about it. You know, yeah, they could take your children in the middle of the night and you might not ever see them again. You know, sorry about that. We can't do anything. If that was a situation, I don't know if a lot of people would really want to know that. You might be better off as-
 
 [02:25:09] Art Bell:  
 Not knowing.
