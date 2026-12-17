@@ -1798,7 +1798,7 @@ To the chairman and to his colleagues, our admiration of the courage that they h
 [02:13:24] Dorothy McIntyre:  
 U.S. investigators say they don't think the Al Qaeda terror group was capable of making chemical, biological, or radiological weapons, officials have been testing some suspicious-looking canisters that were found at Al Qaeda sites in Afghanistan. But they say they appear to be harmless. On this, the 11th anniversary of the Gulf War, Iraqi President Saddam Hussein says his country is prepared for and would foil any U.S. military attack on Iraq as part of the war against terrorism. Dorothy McIntyre, ABC News.
 
-[02:17:14] Ross Mitchell:  
+[02:17:14] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:17:52] Art Bell:  
