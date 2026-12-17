@@ -61,7 +61,7 @@ See what I mean? For one thing, you've probably noticed that the voices are abou
 [00:20:59] Art Bell:  
 We're going to hold it right there for now, and you ain't heard nothing yet. Then they invented the way to actually talk to dead people. One dead person in particular. This is all scientifically documented on the website, the Spiritcom website, which we've got a link to, and it's rapidly going to collapse as more and more people head up there because the next segment you're going to hear. Well, you're going to have to decide for yourself. The documentation is unimpeachable, absolutely. I'm Art Bell from the High Desert in the middle of the night. You're listening to Coast to Coast AM.
 
-[00:22:44] Ross Mitchell:  
+[00:22:44] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [00:23:25] Art Bell:  
@@ -106,8 +106,8 @@ The following examples of Dr. Mueller's voice are taken from many hours of two-w
 [00:42:23] Art Bell:  
 All right, I'm going to hold it right there for the moment, and there's just a little more to go. What you're hearing is real. What you're hearing is absolutely real. The documentation for the equipment used to produce what you're hearing is available on the web page that has a link on coasttocoastam.com right now. In the middle of the night on Halloween, an appropriate night for something of this magnitude, never, I believe, heard before, ever, on commercial radio or perhaps any other. You're hearing actual ongoing communication with the dead. In this case, a German engineer from the high desert in the darkness. This is coast to coast AM.
 
-[00:44:24] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+[00:44:24] Ross Mitchell (recording):  
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [00:45:05] Art Bell:  
 It is good morning, everybody. Actually, Coast to Coast AM, and we're going to be taking open line calls on entity attacks shortly. Just a little more to go. George W. Meek was a scientist, a engineer, and he did decades of work along with others on direct communication with the dead, and they achieved it. I've got just a little more to play for you in a moment, and then we're going to begin taking calls. And again, I understand that some of this is very difficult to understand. However, what you're hearing is real on real life ongoing two-way communication with those who have passed away. It's decades of work. It deserves to be heard. What you're hearing is historical. Everything is vibrational. It's thought now there are many universes. None other than Dr. Michio Kaku and other very reputable men have alluded to that fact. That may well be the communication you're hearing tonight. So once again, here is George W. Meek, and we'll finish this up quite quickly. But listen very carefully.
@@ -580,7 +580,7 @@ Thank you.
 [01:25:40] Art Bell:  
 Thank you. There's the second case of not one but two people being paralyzed, held down. In one case, his head being slammed repeatedly against the pillow. Pretty weird stuff. But I'll tell you again, after hearing that tape in the first hour plus, well, let me put it to you this way: When I first heard the tape, and that was a little bit earlier tonight, little beads of sweat. Now I'm into electronics, and I did all the reading about the research they did, the instruments they used, and how they did it. Little beads of sweat began to break out on my forehead. I'm serious, and I understand that for many of you, it just sounded like so much noise you couldn't understand. For some of the rest of you, who hear audio well, what you heard should have caused little beads of sweat to form on your forehead. In the darkness on Halloween, I'm Art Bell.
 
-[01:28:12] Ross Mitchell:  
+[01:28:12] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:28:53] Art Bell:  
@@ -976,7 +976,7 @@ Yeah, but there's an imprint left behind, especially if you use computers. There
 [01:47:14] Art Bell:  
 Well, I have absolute faith that if somebody were to review the work that produced what we heard in the first hour and twenty minutes or so of the show, and use modern technology, which is what you're talking about, computers and so forth, to enhance it, what we would get would be clear, two-way, real-time communication with the dead. That that that would be awesome. From the high desert in the middle of the night, I'm Art Bell.
 
-[01:47:47] Ross Mitchell:  
+[01:47:47] Ross Mitchell (recording):  
 Would you pay fifteen cents to hear this show in its entirety? That's the daily charge for StreamLink. Sign up at www.coasttocoastam.com. To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:50:32] Art Bell:  
@@ -1264,13 +1264,13 @@ Very well.
 [02:09:20] Art Bell:  
 All right, stay right there. That's Sandy on the West of the Rockies line. So this is what we're doing tonight. It's called Ghost to Ghost AM. It's one night I really don't fool with. I just sort of let people lay it out the way it was, the way it really happened, and it's up to you to listen and decide what it all means. From the High Desert, I'm Art Bell.
 
-[02:09:46] Ross Mitchell:  
+[02:09:46] Ross Mitchell (recording):  
 Subscribe to After Dark. Call toll free 1-888-727-5505.
 
 [02:10:15] Art Bell:  
 Yeah, it's only gonna take about a minute or so
 
-[02:11:04] Ross Mitchell:  
+[02:11:04] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222 to talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:11:45] Art Bell:  
