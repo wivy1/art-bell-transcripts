@@ -29,7 +29,7 @@ Oh gosh, this must have been about. I'm going to say '97.
 I know it. I know it. I heard many things,
 
 [00:01:32] Art Bell:  
-And so I must begin by asking you before I go forward any further with you tonight at all, Mel. Is Mel's Hole, the story of Mel's Hole, another Blair Witch Project?
+And so I must begin by asking you before I go forward any further with you tonight at all, Mel, is this, is Mel's Hole, the story of Mel's Hole, another Blair Witch Project?
 
 [00:01:45] Mel Waters:  
 I will not drop any bombshells on you in regards to this being the Blair Witch Project. This is not the Blair Witch Project. Real as a hard life. This is my property. I may end up telling you things that will maybe I haven't seen. I haven't seen the Blair Witch Project. I so I don't know anything about that. But I will say that I can tell you some pretty scary things.
@@ -266,7 +266,7 @@ You know, so I mean, that you know, was a town. You know.
 So that hole was probably there long before that.
 
 [00:10:56] Mel Waters:  
-Way before that. And other people held the property, and you know, I don't know what point did you know the rockery get built around it, but it's kind of nice. You know, it looks nice.
+Way before that. And other people held the property, and you know, I don't know at what point did, you know, the rockery get built around it, but it's kind of nice. You know, it looks nice.
 
 [00:11:07] Art Bell:  
 So you're telling me like thousands of tires, refrigerators, oh, even dead cows,
@@ -887,7 +887,7 @@ Well, as a matter of fact, you told- Oh no, did you tell me you were going to Au
 Yes.
 
 [00:37:28] Art Bell:  
-Yeah, you told me that they had made you an offer for the land, essentially, which was going to be, if I recall correctly, leasing it in perpetuity. Perpetuity, in other words, forever or for your life, anyway.
+Yeah, you told me that they had made you an offer for the land, essentially, which was going to be, if I recall correctly, leasing it in perpetuity. In perpetuity, in other words, forever or for your life, anyway.
 
 [00:37:40] Mel Waters:  
 That's exactly.
@@ -1274,7 +1274,7 @@ And bent it. I used to bend metal and do all kinds of things with it, and made a
 And that was gone.
 
 [00:51:42] Mel Waters:  
-And I used to tumble stones and stuff too, and I just had a nice looking rock that I had on there too that you know I picked up and put on there, and it was like you know I had my pants, I had my shoes, I had my socks, and you know why take my belt buckle? But that's my even that might be getting ahead of myself here. But anyway, get back and find out that there was some legal action taken against me here, and it was initiated by my former wife.
+And I used to tumble stones and stuff too, and I just had a nice looking rock that I had on there too that you know I picked up and put on there, and it was like you know I had my pants, I had my shoes, I had my socks, and you know why take my belt buckle? But that's my even that might be getting ahead of myself here. But anyway, I get back and find out that there was some legal action taken against me here, and it was initiated by my former wife.
 
 [00:52:10] Art Bell:  
 I see.
