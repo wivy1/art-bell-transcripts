@@ -1276,7 +1276,7 @@ Okay.
 No one's going to get it. The 800 number is the best shot. Repeat the 800 number.
 
 [01:24:43] Michelle LaVigne:  
-Okay. The 800 number is one eight hundred three six six zero two six four.
+Okay. The 800 number is 1-800-366-0264.
 
 [01:24:50] Art Bell:  
 All right, good. A lot of, or if not most of the photo or the drawings that you have put in your book that depict human beings depict naked human beings, naked women. And I can't
@@ -1498,7 +1498,7 @@ It isn't real. Meaning our physical lives here on Earth aren't really part of re
 Gee, that was complicated enough for me. Hold on one second, Michelle. We'll be right back to you. My guest is Michelle LaVigne, and all mannequins should now listen carefully. Betty Andreasson Luca said the alien abduction survival guide may be an aid to help one through the journey and psychological maze created by a UFO experience. I heartily recommend reading this book. That's pretty good, pretty good testimonial, I should say. And it's from Wild Flower Press. And I'm going to let you give the number one more time. What what is the number, Michelle?
 
 [01:33:20] Michelle LaVigne:  
-It's one eight hundred three six six zero two six four.
+It's 1-800-366-0264.
 
 [01:33:26] Art Bell:  
 Okay, back to the phones. West of the Rockies, you're on the air with Michelle LaVigne. Hi.
