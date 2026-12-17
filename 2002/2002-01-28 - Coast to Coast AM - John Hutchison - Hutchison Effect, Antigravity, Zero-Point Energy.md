@@ -312,7 +312,7 @@ You. All right, hold on, John, hold it right there. You've got to see this, folk
 
 Back now to John Hutchison, and John, it says here that your effect has been very well documented and seen many times by credentialed scientists and engineers. Now, if a credentialed scientist or engineer were to actually witness what I'm seeing on videotape,
 
-[00:18:26] Unknown Speaker 1:  
+[00:18:26] Art Bell:  
 I'd be
 
 [00:18:30] Art Bell:  
@@ -818,7 +818,7 @@ She came in and told us that we should be outside digging the ditch around the h
 [00:45:51] Art Bell:  
 Yeah.
 
-[00:45:51] Unknown Speaker 2:  
+[00:45:51] Art Bell:  
 So,
 
 [00:45:55] Art Bell:  
