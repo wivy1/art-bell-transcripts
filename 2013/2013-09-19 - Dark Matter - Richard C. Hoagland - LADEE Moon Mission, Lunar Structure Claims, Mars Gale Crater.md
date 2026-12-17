@@ -1851,7 +1851,7 @@ Yeah. Well, good luck with that. And hold on for a moment.
 Well, George is an honorable man.
 
 [02:02:15] Art Bell:  
-We can take a break here, and then you know I do want to go to the next photograph. The next photograph is the launch with the frog, and I actually don't know the whole story. I've seen the picture, but it's awesome. So we'll do that when we come back from the high desert. This is Dark Matter.
+We can take a break here, and then you know I do want to go to the next photograph. The next photograph is the launch with the frog, and I actually don't know the whole story. I've seen the picture, but it's awesome. So we'll do that when we come back. From the high desert, this is Dark Matter.
 
 [02:04:17] Ross Mitchell:  
 To be part of Dark Matter this night, please direct your finger digits to dial 1-855-REAL-UFO. That's 1-855-732-5836.
