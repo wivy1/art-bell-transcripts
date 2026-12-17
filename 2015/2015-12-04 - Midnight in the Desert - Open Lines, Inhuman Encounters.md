@@ -1318,7 +1318,7 @@ Well, that's not wholly fair. I mean, yes, it's getting all the press. When it b
 You're talking to me?
 
 [01:23:10] Art Bell:  
-Who else is going to be called My Info?
+Who else is going to be called MyInfo?
 
 [01:23:13] Caller 15:  
 I didn't know that was my Skype name.
