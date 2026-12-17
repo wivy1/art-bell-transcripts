@@ -587,7 +587,7 @@ All right. Well, okay. The word is that Kreskin. Just so you know, apparently, a
 Well, it ain't over for me, honey. I'm staying till midnight.
 
 [00:36:07] Art Bell:  
-You hang in there. You hang in there. I'll see you later. All right, good. She's going to stay till midnight. Fine. And there's a there is a plane crawling across right now. Bright plane. I'm watching the skies above Las Vegas, and there's a pretty bright plane that's crossing right now. That's a night vision camera I've got on, and again, you're seeing on the left two telephone poles. Then you're seeing a little glow in the sky. That's Las Vegas, and then a tree on the right. Those are closer. Oh, I'd say it was about a half mile away, and then you're seeing a big piece of the sky of Las Vegas on my webcam. Now, Ramona did see the apparent airplanes. That's what more people not are calling what was seen. That's what it was. This is going to be in bust territory, I think. First time caller line, you're on the air. Hello. Hello.
+You hang in there. You hang in there. I'll see you later. All right, good. She's going to stay till midnight. Fine. And there's a there is a plane crawling across right now. Bright plane. I'm watching the skies above Las Vegas, and there's a pretty bright plane that's crossing right now. That's a night vision camera I've got on, and again, you're seeing on the left two telephone poles. Then you're seeing a little glow in the sky. That's Las Vegas, and then a tree on the right. Those are closer. Oh, I'd say it was about a half mile away, and then you're seeing a big piece of the sky of Las Vegas on my webcam. Now, Ramona did see the apparent airplanes. That's what more people than not are calling what was seen. That's what it was. This is going to be in bust territory, I think. First time caller line, you're on the air. Hello. Hello.
 
 [00:37:03] Caller 9 (Kate):  
 Hi, Art. It's Kate from Out There TV.
@@ -608,13 +608,22 @@ Would you like me to play it for you? I have it on tape. You should be able to h
 Yeah, go ahead.
 
 [00:37:19] Caller 9 (Kate):  
-Okay. For KPVM Channel 41 in Tulum, Cuba, the rock mark out. Yes, many, many, many, and I'm afraid I didn't see one, and I'm a believer. Did you get that?
+Okay.
+
+[00:37:20] Caller 9 (Kate) (recording):  
+For KPVM Channel 41 in Tulum, Cuba, the rock mark out. Yes, many, many, many, and I'm afraid I didn't see one, and I'm a believer.
+
+[00:37:29] Caller 9 (Kate):  
+Did you get that?
 
 [00:37:31] Art Bell:  
 Yeah, I heard that.
 
 [00:37:32] Caller 9 (Kate):  
-I'll continue. So, did you really see something?
+I'll continue.
+
+[00:37:34] Caller 9 (Kate) (recording):  
+So, did you really see something?
 
 [00:37:36] Kreskin (recording):  
 It's all in your mind. No. And actually, what we were doing-were you at the?
@@ -626,19 +635,22 @@ I was there.
 When I said that we were, I was showing a technique that could be used by enemies. Enemies. It had nothing to do with physical. It had to do with.
 
 [00:37:52] Caller 9 (Kate) (recording):  
-Doesn't make you feel bad at all that a lady just spent $600 to come down here from Seattle, Washington, on her own money.
+Does it make you feel bad at all that a lady just spent $600 to come down here from Seattle, Washington, on her own money?
 
 [00:37:58] Kreskin (recording):  
-Why did they want to do that?
+I didn't tell her to do that.
 
 [00:38:00] Caller 9 (Kate) (recording):  
-No, no. But you made the people believe that it would be able to be seen anywhere
+No, no. But you made the people believe that it would be able to be seen anywhere.
 
 [00:38:04] Kreskin (recording):  
-Inside the tunnel.
+No, I did not.
 
 [00:38:05] Caller 9 (Kate) (recording):  
-Yes, you did. I heard you say that, sir. I was there Monday, May. How's that?
+Yes, you did. I heard you say that, sir. I was there Monday night.
+
+[00:38:08] Caller 9 (Kate):  
+How's that?
 
 [00:38:09] Art Bell:  
 Okay, I heard all that. So, so listen. I've taken a whole bunch of calls, and so far, some people said they saw airplanes. My own wife saw airplanes from this side of the hill. That was it, though.
@@ -683,10 +695,10 @@ Yes. In what city?
 Oh, Las Vegas. Nevada.
 
 [00:39:23] Art Bell:  
-Okay. Okay. We're
+Okay. Okay.
 
 [00:39:24] Caller 10:  
-Out here right now. We're sitting out here in the middle of the desert. We taken our horses, and we were going up to Potosi so that we could see this phenomenon.
+We're out here right now. We're sitting out here in the middle of the desert. We taken our horses, and we were going up to Potosi so that we could see this phenomenon.
 
 [00:39:33] Art Bell:  
 Right.
