@@ -29,7 +29,13 @@ Hi. No, no, no. I just had to bleep that out. We don't allow the one thing we do
 Oh, I'm sorry.
 
 [00:30:35] Art Bell:  
-So you're just Jeremy, okay? All right. All right, Jeremy.
+So you're just Jeremy, okay?
+
+[00:30:37] Caller 1 (Jeremy):  
+All right.
+
+[00:30:38] Art Bell:  
+All right, Jeremy.
 
 [00:30:39] Caller 1 (Jeremy):  
 The reason I'm calling is because to tell you the honest truth, I think that our new president is the new Antichrist for the new world order? I've been thinking about this for a long time.
@@ -59,7 +65,7 @@ Well, I'm telling you again, the Antichrist will dabble in things that will affe
 Don't know.
 
 [00:31:30] Art Bell:  
-Oh yeah, no, it's not. All right, thanks. It's not. Yeah, you bet. No, I don't think he's Santa Claus. Not President Bush. East of the Rockies, you're on the air. Hello. Hello.
+Oh yeah, no, it's not. All right, thanks. It's not. Yeah, you bet. No, I don't think he's the Antichrist. Not President Bush. East of the Rockies, you're on the air. Hello. Hello.
 
 [00:31:45] Caller 2 (Teresa):  
 This Teresa.
@@ -272,10 +278,13 @@ Know why I think I like this song so much? Because it's a good comment on the ge
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:43:08] Art Bell:  
-Well, I hope Neil's all right. All I get when I call his the number that we arranged for air is a message. I've got two numbers, both answer, but Neil's not there. So you never know what we're going to do. As a matter of fact, let me try again so you can actually hear yourself.
+Well, I hope Neil's all right. All I get when I call his the number that we arranged for air is a message. I've got two numbers, both answer, but Neil's not there. So you never know what we're going to do. As a matter of fact, let me try again so you can actually hear it yourself.
 
-[00:43:29] Neil Slade:  
-Tell you what I'm Slade. Please leave a message. Thanks.
+[00:43:29] Art Bell:  
+See what I'm getting. It's very strange, especially for a brain guy.
+
+[00:43:44] Neil Slade (recording):  
+Hi, this is Neil Slade. Please leave a message. Thanks.
 
 [00:43:47] Art Bell:  
 Hey Neil, the message is we're on the air and you're not. Where are you? Are you okay? We're concerned. People don't miss broadcast times like that. Now wait a minute. Now I'm getting some kind of strange message. Wire? He's got a disconnected wire. He's fixed. He's home. He's ready. Right. We'll try it again here in a second. We'll get Neil Slade. I'm confident. A wire in the wrong place, huh? Likely story. You probably came out with the eleven, didn't you? All right. So anyway, here's the deal. There is the most amazing video that you've ever seen in your whole life on my website right now, and we have it up there because I fear that Neil's would not handle the traffic. In fact, I know so. We also have his website up there, and just all kinds of interactive discussion areas and all kinds of things. If you'll go to my website right now, the one you want to see, just go to `artbell.com`. Go to program. Go to tonight's guest info. There you will see the name Neil Slade. Scroll down. First thing you'll see will be real video. Fire Brain-Man, high speed and low speed versions. I recommend the high speed if you can do it. It'll blow your mind. This guy, it shows a guy with an electrode hooked up to is a. You see, I'm never going to be able to say that word unless I see it. If I see it, and it's somewhere here in the paperwork, I can pronounce it. Amygdala, amygdala. Why am I blocking that word? Amigla, he's got a wire hooked up, and then you will you'll see the doctor actually shock the cameraman. There's video and sound here. I mean, you can see the whole thing. He'll shock the cameraman, then the sound man. Actually, give him a shock, and then toward the end, the most amazing thing you've ever seen of all, a man will set a newspaper on fire with his hands. He's not even touching the paper when it occurs. It is absolutely amazing. That's on the website right now, and it should be a precursor, or should certainly, if you have a computer, to go with listening to what you're about to hear tonight. Because it's amazing, nothing short of amazing. It is there right now. We'll be right back. I should tell you a little bit about Neil Slade, shouldn't I? Now that we have him here, Neil Slade is a teacher, musical composer, concert performer, author, and for eleven years was primary assistant to brain and behavior researcher T.D.A. Lingo at the Dormant Brain Research Development Laboratories situated high in the Colorado Rocky Wilderness. He's been heard on radio stations around the world, explaining to Londoners and Russians alike how ordinary citizens can turn on fantastic, unprecedented levels of new intelligence, creativity, and pleasure, as well as obviously paranormal abilities such as telepathy, precognition, clairvoyance, clairaudience, whatever that is, and telekinesis, as easily as clicking on a light switch. Slade has even been employed by the Denver Public Schools to teach an entire elementary school student body and the teachers how to circuit past reptile brain attack behaviors and into fun, cooperative trust intelligence by merely learning a few brain basics. His five books on brain self-control are all recommended by the prestigious Mensa International Journal. That's not bad, huh? As well as the respected Bloom, Bloomsbury Review, National Book Review Magazine, and the National Alternative Press. He maintains a very extensive worldwide website, The Amazing Brain Music Adventure, at `www.neilslade.com`. We've got a link up to that right now on the website. But you must see this video, and by now I trust that many of you have. So that when we do get the call part of this show, calling part of this show, you will have seen it, and you'll be able to comment. You've either got to believe the man is doing it as you see it done on video here, or it's some kind of magic trick. Or, as I said earlier, magic may apply simply to those things that our brain can't comprehend as possible. It's magic. Here's Neil Slade, and now Neil, you were telling me something about your dog did this, right? Your dog?
