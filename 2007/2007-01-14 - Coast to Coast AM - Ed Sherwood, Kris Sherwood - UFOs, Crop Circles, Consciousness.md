@@ -325,10 +325,13 @@ That's I think that's my plan for whatever's coming. I'll get ready.
 All right, Tiff. I've got a guest coming, so I've got to get ready myself. That's what it says. That's that's about the totality of `ready.gov`. I've got to do more investigation. All right. Coming up, investigation we shall do with Ed and Kris Sherwood. It's all about crop circles. I'm Art Bell. Here I am. Ed and Kris Sherwood are internationally known crop circle researchers with more than 30 years together studying, experiencing the worldwide crop circle phenomena. Ed began crop circle research in 1984 and on-site field work back in 1990. Kris, on the other hand, began crop circle research in 1991. Ed and Kris co-founded Millennium Research in January of 1996, a multimedia project created to document and share their combined research concerning crop circles and related phenomena. So, in a moment, Ed and Kris Sherwood. Ed and Kris Sherwood, welcome to the program.
 
 [00:38:18] Ed Sherwood:  
-Good evening, Art. How are you tonight? Hello,
+Good evening, Art. How are you tonight?
+
+[00:38:20] Kris Sherwood:  
+Hello, Art.
 
 [00:38:20] Art Bell:  
-Art. Hi there.
+Hi there.
 
 [00:38:22] Ed Sherwood:  
 Very good to be with you.
@@ -433,7 +436,7 @@ Yeah, these are just cropped images that we've thrown up there to show the objec
 There are MPEGs on our website. We have MPEGs. People go to the reports on our site. Many of these are on there in the form of MPEGs where they
 
 [00:53:07] Ed Sherwood:  
-Can see moving. If you go to the the news page on our website, `CropCircleAnswers.com`, or go Ed and Kris Sherwood UFO Sightings page and click on some of the images. Instead of seeing the one thumbnail that you you will see on the page that you have linked, you you may see the whole report and you'll see more images. And also, as Kris has mentioned, there are we have posted some MPEGs so you can get more of an idea. But we are very unfunded here, and we are also you know we we could do better with better equipment. But I ask the the the audience that's looking at the pictures to have an open mind, to follow the links, to to look at the pages on our website where we give more information. And you know, if they're interested, digest that because yes, these images aren't crystal clear. They these objects were very close, but not close enough to give you that much detail. But if you watch the footage, some of the pieces we've got are very, very compelling. At least as compelling as some of the best out there.
+Can see moving. If you go to the the news page on our website, `CropCircleAnswers.com`, or go to the Ed and Kris Sherwood UFO Sightings page and click on some of the images. Instead of seeing the one thumbnail that you you will see on the page that you have linked, you you may see the whole report and you'll see more images. And also, as Kris has mentioned, there are we have posted some MPEGs so you can get more of an idea. But we are very unfunded here, and we are also you know we we could do better with better equipment. But I ask the the the audience that's looking at the pictures to have an open mind, to follow the links, to to look at the pages on our website where we give more information. And you know, if they're interested, digest that because yes, these images aren't crystal clear. They these objects were very close, but not close enough to give you that much detail. But if you watch the footage, some of the pieces we've got are very, very compelling. At least as compelling as some of the best out there.
 
 [00:54:18] Kris Sherwood:  
 And many of them, we want to say, we don't believe necessarily have beings aboard. Some of these things appear to be probes and smaller objects, devices of some sort. So that we don't.
@@ -1108,10 +1111,10 @@ I would never renounce the United States. Communists, communists,
 Communists in in China, Philippines. We all know is run by China.
 
 [02:08:03] Art Bell:  
-Philippines is run by China. That's right, JC. You need some sort of geologic and political education as well. I'm. Excuse
+Philippines is run by China. That's right, JC. You need some sort of geologic and political education as well. I'm -
 
 [02:08:11] Caller 13 (J.C.):  
-Me, sir. I'm sorry for you,
+Excuse me, sir. I'm sorry for you,
 
 [02:08:12] Art Bell:  
 Buddy.
@@ -1135,7 +1138,7 @@ Hi there, Art. How are you? Hi.
 I'm well. I'm all right, sir.
 
 [02:09:16] Caller 14 (Mark):  
-Yeah, you got me following JC there. He knows " insulted" is not a word, right?
+Yeah, you got me following JC there. He knows "insultated" is not a word, right?
 
 [02:09:25] Art Bell:  
 I'm not. I'm not certain of that.
