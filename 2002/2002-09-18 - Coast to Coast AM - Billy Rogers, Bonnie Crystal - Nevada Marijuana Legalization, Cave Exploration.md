@@ -927,7 +927,7 @@ Yes, and it was a lost art, and so we've had to recreate that here, and we broug
 [01:22:28] Art Bell:  
 That's incredible. Hold on, Bonnie. We're at the top of the hour. Take a breather. We're going to talk a lot about the underground, the deepest caves in the world, and that sort of thing, with one of the most interesting women you're ever going to meet. Her name is Bonnie Crystal, and she's a genius. So's Jessica, by the way. I have to have Jessica on sometime. I can tell you stories, only I'd have to kill you. From the high desert, I'm Art Bell.
 
-[01:24:02] Ross Mitchell:  
+[01:24:02] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:24:49] Art Bell:  
@@ -1861,7 +1861,7 @@ Yeah.
 [02:24:02] Art Bell:  
 Bonnie, hold on. We're going to take calls. I should have done it this afternoon. We'll get it get to it directly. Coming up from the high desert with Bonnie Crystal. I'm Art Bell.
 
-[02:25:25] Ross Mitchell:  
+[02:25:25] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:26:02] Art Bell:  
