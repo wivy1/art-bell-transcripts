@@ -7,7 +7,7 @@
 [00:00:00] Art Bell:  
 But I want to serve up a very quick warning, and I really mean warning. Tonight is not a joke. Some of the material in this broadcast may be very disturbing to some people, so be warned. This is a not happy night. Maybe some of it will be, who knows? But some of this material is scary stuff, indeed. And the only headline that I'm going to even put in here actually qualifies as Halloween scary to me. The United States has decided to send combat troops, special forces, actually 50 of them, Syria. Now, I'm a Vietnam vet. I know about mission creep. Trust me, I know about mission creep. Lots of the rest of you vets out there know about mission creep too. So, this is the beginning of the war with ISIS, and that's Halloween scary, in my opinion. By any measure you can talk about, we're going to do some things you're probably not ready for tonight. There will be some stories from all of you, some that have been phoned in, some that will no doubt leak in through Skype and other means, and of course our national number. We'll get to all that. I've got a couple of stories I want to read you first.
 
-This comes from a young lady. "When I was eighteen, and I moved in my first place, my friends decided to show me the local cemetery at night after a hard day of hauling boxes. It was a large cemetery with old graves on one side, decorated with statues. On the other side, a lawn with headstones of veterans in the area laid flat in the grass. The six of us walked down a path that separated these two sections of the cemetery, admiring the statues and pillars to our right. We arrived at a low stone wall around a family plot and decided to get a closer look, wondering aloud if it was really a good idea to visit a cemetery in such a creepy, in fact, a creepy old cemetery at night. As one of my friends began reading the name and the dates on the headstones, another friend said, " I think there's someone over there." So we all turned to look, thinking we were about to be ushered out for trespassing. Well, I looked where my friend was pointing, and beyond the graves of the hundreds of veterans who were buried there, we saw a dim light about hundred yards away. In hushed silence, we watched as it moved closer, soon we realized this was not the authorities with a dim flashlight. As it moved diagonally across the veteran graves, we could see it was a gray, human-shaped figure. We began asking each other, " Do you see that?" About fifty yards out, now I could see a solid gray figure of a monk, hood drawn over his head, rope tied around his waist, hands folded into his sleeves, as he floated on his course toward us. The closer this figure came to us, the more details it could be made out in the dark. As the monk appeared to give off a light of his own, I could see the shadow of a face under the hood. His knees bending under his robe with each step he took across the grass. Even the ends of the rope around his waist were swaying as he walked. I stared in disbelief, wondering what my eyes were truly seeing. I asked my friends to each point to it, to track its movement, to prove we were all seeing it. They did, but they were growing more frightened by the moment. The monk, now about twenty feet away only, full bodied, seven foot tall apparition, was going to cross in front of where we stood. As he did not appear to be changing the direction he was going, my friends all ran back to the car, screaming for me to join them, I stood amazed, breath held, blood cold, and watched him slowly walk past me. He must have been five feet away, close enough to just walk up and touch. The details of his appearance I will never forget. He looked exactly like a Franciscan monk, but light gray and dimly glowing. My friends screaming for me in the distance. I watched him disappear into the rear wall of the brick caretaker house. This happened at the Greenley Road Cemetery in Sonora, California, in the summer of 1994." That's from Heather.
+This comes from a young lady. "When I was eighteen, and I moved in my first place, my friends decided to show me the local cemetery at night after a hard day of hauling boxes. It was a large cemetery with old graves on one side, decorated with statues. On the other side, a lawn with headstones of veterans in the area laid flat in the grass. The six of us walked down a path that separated these two sections of the cemetery, admiring the statues and pillars to our right. We arrived at a low stone wall around a family plot and decided to get a closer look, wondering aloud if it was really a good idea to visit a cemetery in such a creepy, in fact, a creepy old cemetery at night. As one of my friends began reading the name and the dates on the headstones, another friend said, "I think there's someone over there." So we all turned to look, thinking we were about to be ushered out for trespassing. Well, I looked where my friend was pointing, and beyond the graves of the hundreds of veterans who were buried there, we saw a dim light about hundred yards away. In hushed silence, we watched as it moved closer, soon we realized this was not the authorities with a dim flashlight. As it moved diagonally across the veteran graves, we could see it was a gray, human-shaped figure. We began asking each other, "Do you see that?" About fifty yards out, now I could see a solid gray figure of a monk, hood drawn over his head, rope tied around his waist, hands folded into his sleeves, as he floated on his course toward us. The closer this figure came to us, the more details it could be made out in the dark. As the monk appeared to give off a light of his own, I could see the shadow of a face under the hood. His knees bending under his robe with each step he took across the grass. Even the ends of the rope around his waist were swaying as he walked. I stared in disbelief, wondering what my eyes were truly seeing. I asked my friends to each point to it, to track its movement, to prove we were all seeing it. They did, but they were growing more frightened by the moment. The monk, now about twenty feet away only, full bodied, seven foot tall apparition, was going to cross in front of where we stood. As he did not appear to be changing the direction he was going, my friends all ran back to the car, screaming for me to join them, I stood amazed, breath held, blood cold, and watched him slowly walk past me. He must have been five feet away, close enough to just walk up and touch. The details of his appearance I will never forget. He looked exactly like a Franciscan monk, but light gray and dimly glowing. My friends screaming for me in the distance. I watched him disappear into the rear wall of the brick caretaker house. This happened at the Greenley Road Cemetery in Sonora, California, in the summer of 1994." That's from Heather.
 
 And then I got this one, and you should prepare yourself for this. "When I was a young girl and I was wild and crazy, up to things I never should have been, with little driving experience, not much sense, a little alcohol. A few of my friends set off for a joy ride with me behind the wheel. Well, as the morning came, I dropped them off, and I was headed toward home, planning on dropping off the car somewhere close to it. I somehow ended up on a very busy street during a morning rush hour. My adrenaline, the alcohol, and a car I could barely drive. I hit an old woman who came out in front of a bus. So I stopped the car. The world spun as I saw her on the ground. I rushed over, and crying, I held her. I had no idea what to do. I kept telling her to breathe, and that I was sorry. I could see people calling for help. I draped my jacket around her, and she died right before me, looking into my eyes. To this day, I've never forgiven myself for this. It's why I must write this to you. I cannot speak because I might break down. It was the most traumatic event of my life. I was charged, sentenced, and did my time. Many years later, I found myself living alone with a large black dog in an old house. I vowed I'd never do anything, any of those irresponsible things I had done. So I kept to myself. I had often felt very alone, very afraid of the outside world. Would sit and work on music or listen to you" (meaning me) "on the radio. I would often have breakdowns of sadness and grief in my heart for what I had done, and I often felt like I didn't deserve to be living.
 
@@ -48,7 +48,7 @@ Everything.
 Okay. What I want to do is try one very quickly and see if we're in business and it's everything's working as it should. So, tell me quickly about number one.
 
 [00:13:49] Barbara McBeath:  
-This first one was recorded in Deer Lodge Prison in Montana. It was recorded by Barry. You'll hear a steel door creaking, and the EVP will say, " Help! I'm in here." And you'll hear Barry ask, " Anybody in here?"
+This first one was recorded in Deer Lodge Prison in Montana. It was recorded by Barry. You'll hear a steel door creaking, and the EVP will say, "Help! I'm in here." And you'll hear Barry ask, "Anybody in here?"
 
 [00:14:10] Art Bell:  
 Okay, let's give it a try.
@@ -114,13 +114,13 @@ I can't imagine prison being a very happy place in the first place. So, it seems
 All right. Well, we have a richness. Many of these not played ever on the air before from the GIS. So let's quickly move on to the next one. You do the setup.
 
 [00:16:33] Barbara McBeath:  
-This one was pretty interesting. We had been told at the Deer Lodge that there had been a riot, prison riot in the prison. It was approximately about 1959, and the warden had been killed. And there was two of the prisoners that was up in this prison tower, and the police, sheriffs, and people that were trying to get this riot under control fired a grenade up into this tower where these two prisoners were that were hiding out, that were holding out. And while we were investigating this prison, you're going to hear Barry and Brendan. They were underneath one of these massive towers of the prison, and you'll hear Brendan remark, " You got to think right here is where they brought those two bodies down from up there."
+This one was pretty interesting. We had been told at the Deer Lodge that there had been a riot, prison riot in the prison. It was approximately about 1959, and the warden had been killed. And there was two of the prisoners that was up in this prison tower, and the police, sheriffs, and people that were trying to get this riot under control fired a grenade up into this tower where these two prisoners were that were hiding out, that were holding out. And while we were investigating this prison, you're going to hear Barry and Brendan. They were underneath one of these massive towers of the prison, and you'll hear Brendan remark, "You got to think right here is where they brought those two bodies down from up there."
 
 [00:17:32] Art Bell:  
 Right.
 
 [00:17:33] Barbara McBeath:  
-You know, he pointed up at the tower, and directly after that, you'll hear this EVP say, " My eleventh year."
+You know, he pointed up at the tower, and directly after that, you'll hear this EVP say, "My eleventh year."
 
 [00:17:41] Art Bell:  
 My eleventh year, really? Okay.
@@ -147,7 +147,7 @@ Yeah, I believe so. Most of these have not been heard.
 Okay, let's go one more very quickly.
 
 [00:18:42] Barbara McBeath:  
-This was also done in the prison and this was recorded by Brendan. Him and Barry had entered into this main room of the maximum security building, and in this clip, you're going to hear Brendan say, " I'm going to go see if the cell door is open, and go see if the cell door is open." He, you know, he repeated himself, and as Brendan is walking to the cell, this EVP says, " Let me out of here," and there we argue on what it says. It either says, " Get me out of here," or " Let me out of here."
+This was also done in the prison and this was recorded by Brendan. Him and Barry had entered into this main room of the maximum security building, and in this clip, you're going to hear Brendan say, "I'm going to go see if the cell door is open, and go see if the cell door is open." He, you know, he repeated himself, and as Brendan is walking to the cell, this EVP says, "Let me out of here," and there we argue on what it says. It either says, "Get me out of here," or "Let me out of here."
 
 [00:19:18] Art Bell:  
 Let's let everybody decide. Here we go.
@@ -278,13 +278,13 @@ Yes, yeah, for 15 years.
 All right. So tell me what happened.
 
 [00:27:31] Caller 1:  
-So at the time, this is a few years back. I was working for a team as a saturation team, and we're two man units. Usually, Metro is a single man, and we were down on the Strip working on a Friday and it was busy, and we, me and my partner, were tired, and we just kind of wanted to go chill out. So we jumped in the car and we took off towards Lake Mead. And as we're going down, we didn't get all the way down to there. We got to about Boulder Highway and Lake Mead, and we pulled off. And there's a road called Pabco Road, and that road actually goes all the way around out to the desert. So we pull off into the desert, and we kind of just pulled around and turned the lights off, and just turned on the parking lights, and just sat there and started chilling out. Now my partner's sitting. I'm driving. My partner's sitting there, and he's on his phone. And as I'm looking, just illuminated to our right, I see somebody walking towards us, and I said, " Oh man, we just didn't want to get bothered." So this person's probably about 25 yards away, and they're walking from my right to left.
+So at the time, this is a few years back. I was working for a team as a saturation team, and we're two man units. Usually, Metro is a single man, and we were down on the Strip working on a Friday and it was busy, and we, me and my partner, were tired, and we just kind of wanted to go chill out. So we jumped in the car and we took off towards Lake Mead. And as we're going down, we didn't get all the way down to there. We got to about Boulder Highway and Lake Mead, and we pulled off. And there's a road called Pabco Road, and that road actually goes all the way around out to the desert. So we pull off into the desert, and we kind of just pulled around and turned the lights off, and just turned on the parking lights, and just sat there and started chilling out. Now my partner's sitting. I'm driving. My partner's sitting there, and he's on his phone. And as I'm looking, just illuminated to our right, I see somebody walking towards us, and I said, "Oh man, we just didn't want to get bothered." So this person's probably about 25 yards away, and they're walking from my right to left.
 
 [00:28:34] Art Bell:  
 Yes.
 
 [00:28:35] Caller 1:  
-So I tell my partner, " I'm like, hey, heads up, there's somebody coming." So he looks up, and we see as he's getting closer, we see a female, probably about 15, 12 to 15 years old, short brown hair, and she's dressed in like 1950s. It almost looked like a poodle skirt or something. It was kind of light brown. And so she now she's walking in front of us, and she's right in front of our car, and she's not looking at us. And then as she gets to about past my window, I look down, and she doesn't have any feet, and she's just walking by, but I can see her skirt moving.
+So I tell my partner, "I'm like, hey, heads up, there's somebody coming." So he looks up, and we see as he's getting closer, we see a female, probably about 15, 12 to 15 years old, short brown hair, and she's dressed in like 1950s. It almost looked like a poodle skirt or something. It was kind of light brown. And so she now she's walking in front of us, and she's right in front of our car, and she's not looking at us. And then as she gets to about past my window, I look down, and she doesn't have any feet, and she's just walking by, but I can see her skirt moving.
 
 [00:29:08] Art Bell:  
 With no feet.
@@ -302,7 +302,7 @@ Didn't even pay attention to her.
 What is it? When a law enforcement officer sees something like this, what do you do?
 
 [00:29:21] Caller 1:  
-Well, my partner goes, " Is that real?" I said, " I don't know." Well, by the time I turned a spotlight on, she was gone. There was nothing there. We're in the middle of the desert. There's, they're not even scrub or anything. It was like a construction area.
+Well, my partner goes, "Is that real?" I said, "I don't know." Well, by the time I turned a spotlight on, she was gone. There was nothing there. We're in the middle of the desert. There's, they're not even scrub or anything. It was like a construction area.
 
 [00:29:34] Art Bell:  
 I take it though she was close enough, you got a good look.
@@ -320,7 +320,7 @@ Well, so we go on about our day, and I actually kind of forgot about it because 
 Right.
 
 [00:30:18] Caller 1:  
-So they're coming up. Okay, this week's this. This week's that. This week's that. And I'm, you know, no one's really, man, we're kind of paying attention. And they pop this one up, and as soon as I saw the picture, I was like, " That is, that's the girl we saw."
+So they're coming up. Okay, this week's this. This week's that. This week's that. And I'm, you know, no one's really, man, we're kind of paying attention. And they pop this one up, and as soon as I saw the picture, I was like, "That is, that's the girl we saw."
 
 [00:30:33] Art Bell:  
 Oh my god!
@@ -458,7 +458,7 @@ Yes, and the police officer, they when they see something, I mean, they're train
 I - that would have been a good, very, very good question. I guess it could still be a cold case today. All right, let's move on. Number four.
 
 [00:35:50] Barbara McBeath:  
-All right, this next one, we were investigating Gold Hill Hotel up around Virginia City, Nevada, and you're going to hear me say, like I usually do. I began asking if anyone was present, and you'll hear me say, " Is there some, is there someone here? Will you make your presence known to us?" And you'll hear a young child. I think it sounds like a young boy saying, " Help me!"
+All right, this next one, we were investigating Gold Hill Hotel up around Virginia City, Nevada, and you're going to hear me say, like I usually do. I began asking if anyone was present, and you'll hear me say, "Is there some, is there someone here? Will you make your presence known to us?" And you'll hear a young child. I think it sounds like a young boy saying, "Help me!"
 
 [00:36:24] Art Bell:  
 Help me! All right, here comes.
@@ -491,7 +491,7 @@ And it just makes me question why there are why we get so many children's voices
 Of course, of course. All right, all right. Let's do another one. We've got so many. So -
 
 [00:37:40] Barbara McBeath:  
-This one, you will hear Barry talking to Roger, and Barry is kind of harassing Roger, and they're talking about some movie. We can't even remember what movie he was talking about, but he says, " I think you've seen that movie at the LDS Temple." That he said to Roger, and you'll hear Roger say, " They do have some good shows, though." And then a man's voice says, " Kill them both."
+This one, you will hear Barry talking to Roger, and Barry is kind of harassing Roger, and they're talking about some movie. We can't even remember what movie he was talking about, but he says, "I think you've seen that movie at the LDS Temple." That he said to Roger, and you'll hear Roger say, "They do have some good shows, though." And then a man's voice says, "Kill them both."
 
 [00:38:07] Art Bell:  
 Kill them both. Okay, here we go.
@@ -545,7 +545,7 @@ Okay, and it could just be the Gold Hill Motel Hotel. Who knows?
 Yeah, that could be.
 
 [00:39:59] Barbara McBeath:  
-We were in the living room area of this Gold Hill Lodge, and I-you can hear me say, " If you can speak, will you speak so I can hear you?" And it's a child saying, " Mother."
+We were in the living room area of this Gold Hill Lodge, and I-you can hear me say, "If you can speak, will you speak so I can hear you?" And it's a child saying, "Mother."
 
 [00:40:14] Art Bell:  
 Oh, all right. Here we go.
@@ -596,7 +596,7 @@ She's never told a lie to me ever in my life, so I have to believe her on this, 
 Right.
 
 [00:41:41] Caller 3 (Israel):  
-And she was traveling around with some friends, and some of the friends they worked at a resort, a hotel resort. This hotel resort was under renovation, so they go there. They say, " Let's stay the night here." And the ones that worked there, they went ahead and stayed in their quarters in the employee quarters, that was downstairs on the first floor in the kitchen area, next to a jukebox. This jukebox was unplugged for the renovations. It was also next to a dining area with many chairs and tables.
+And she was traveling around with some friends, and some of the friends they worked at a resort, a hotel resort. This hotel resort was under renovation, so they go there. They say, "Let's stay the night here." And the ones that worked there, they went ahead and stayed in their quarters in the employee quarters, that was downstairs on the first floor in the kitchen area, next to a jukebox. This jukebox was unplugged for the renovations. It was also next to a dining area with many chairs and tables.
 
 [00:42:17] Art Bell:  
 Right.
@@ -632,7 +632,7 @@ So they're there. They're of course they're freaked out, and then all of a sudde
 Yikes!
 
 [00:44:34] Caller 3 (Israel):  
-Yeah, and when they tell the mother, the mother said, " No, the baby was in the crib. I locked this door." And of course, everybody is very freaked out.
+Yeah, and when they tell the mother, the mother said, "No, the baby was in the crib. I locked this door." And of course, everybody is very freaked out.
 
 [00:44:43] Art Bell:  
 Of course.
@@ -680,7 +680,7 @@ Welcome to Dead Air. Worldwide on the internet, this is Midnight in the Desert w
 Indeed, all right, ladies and gentlemen, we're going back to Barbara McBeath now and more voices of the dead, and that really is what you're hearing. You're hearing voices of the dead, and it really becomes very, very disturbing for some people to hear this. And I checked, Barbara; it looks like we're out of the bad audio territory. That those just yeah, those just had it on it. So number seven coming up. Tell us about number seven.
 
 [00:47:09] Barbara McBeath:  
-We this was at a mortician's home that he was having activity, and I've always felt like something had followed him home from work. And you're going to hear him. We were up in his son's bedroom, where a lot of activity was taking place. And you're going to hear the mortician say, " Can you see him while he's here? Can you see the lights?" And you will hear a voice. And there's a we have a dispute on what it says. Some of us think that it says, I don't know if I want to live, and the other one says I don't know how I'm going to live.
+We this was at a mortician's home that he was having activity, and I've always felt like something had followed him home from work. And you're going to hear him. We were up in his son's bedroom, where a lot of activity was taking place. And you're going to hear the mortician say, "Can you see him while he's here? Can you see the lights?" And you will hear a voice. And there's a we have a dispute on what it says. Some of us think that it says, I don't know if I want to live, and the other one says I don't know how I'm going to live.
 
 [00:47:53] Art Bell:  
 Okay. So, I guess first choice would be I don't know if I want to live. Here we go.
@@ -716,7 +716,7 @@ I don't know if I want to live. I don't know if I want to live. I don't know if 
 Totally creepy, Barbara. I don't know if I want to live. I don't know if I want to hear that one again. I want to emphasize to everybody that your organization is pristine, as are you, Barbara, ethically in every way you can imagine, this is the real McCoy you're hearing. These people have done a fabulous job with thousands upon thousands of hours of work. Think what you will of what you're hearing, but there's nobody around making these sounds. There's no fakery about what you hear going on. Number eight.
 
 [00:49:50] Barbara McBeath:  
-On this one, this was recorded at an Indian school where they would take children, Indian children, American Indian children, off the reservations and bring them to this school, and this is where they would live also. And we were there at this location. There is no other voice that you'll hear. It's just the EVP, and it sounds like it says, " I don't want to come. I don't want to come back."
+On this one, this was recorded at an Indian school where they would take children, Indian children, American Indian children, off the reservations and bring them to this school, and this is where they would live also. And we were there at this location. There is no other voice that you'll hear. It's just the EVP, and it sounds like it says, "I don't want to come. I don't want to come back."
 
 [00:50:18] Art Bell:  
 Okay, I don't want to come, or I don't want to come back. Listen carefully, everybody.
@@ -746,7 +746,7 @@ Well, it's something that I have never been afraid of this. Just my upbringing. 
 Sure. Okay, let's go on. Let's go on. Number nine.
 
 [00:52:48] Barbara McBeath:  
-This one is Brendan. You'll. This was at the mausoleum. At a mausoleum, and you'll hear Brendan say, " Hello, is anyone here?" And this EVP was recorded. It's cold. It's cold.
+This one is Brendan. You'll. This was at the mausoleum. At a mausoleum, and you'll hear Brendan say, "Hello, is anyone here?" And this EVP was recorded. It's cold. It's cold.
 
 [00:53:02] Art Bell:  
 Yeah, cold. Here we go.
@@ -821,7 +821,7 @@ I was about seven or eight, and I was sent to bed early. I was being a bad kid, 
 Wonderful.
 
 [00:55:25] Caller 4:  
-It was not my mother. My grandmother had passed away at the time. And she was screaming at me and saying, " Come out here!" And I, the foolish child, I decided to go out into the hallway. And in the hallway, sitting on a rocking chair that was not there before, I saw an old black woman.
+It was not my mother. My grandmother had passed away at the time. And she was screaming at me and saying, "Come out here!" And I, the foolish child, I decided to go out into the hallway. And in the hallway, sitting on a rocking chair that was not there before, I saw an old black woman.
 
 [00:55:52] Art Bell:  
 Good Lord!
@@ -935,7 +935,7 @@ After all these years, anyway. So he finally, the landlord does, you know, okay 
 Oh Lord!
 
 [01:02:12] Caller 5 (Wendy):  
-And it's had they probably not gone up there. The house probably would have burned down, but that's not the end of the story. So David goes, " Wow, could you believe that? You know, saved the house from being burned down."
+And it's had they probably not gone up there. The house probably would have burned down, but that's not the end of the story. So David goes, "Wow, could you believe that? You know, saved the house from being burned down."
 
 [01:02:24] Art Bell:  
 Right?
@@ -959,7 +959,7 @@ And had maybe didn't have much close, you know, personal relationship with the m
 Got it.
 
 [01:03:37] Caller 5 (Wendy):  
-And so she kind of reached, you know, just reached out, you know, emotionally to reassure this child, you know. But then she told my brother, " Geez, Dave, you know." Anyway, so we all believed him. There's no reason not to believe him. There was a treasure. They were trying to drive him through the Ouija board. But the last part of the story, I think my brother's kind of maybe a little off. Maybe he's doing spending too much time alone, etc. So I'm spending a lot of time with him, and I'm sitting up on his in his since he's moved from one apartment in the place to another one upstairs.
+And so she kind of reached, you know, just reached out, you know, emotionally to reassure this child, you know. But then she told my brother, "Geez, Dave, you know." Anyway, so we all believed him. There's no reason not to believe him. There was a treasure. They were trying to drive him through the Ouija board. But the last part of the story, I think my brother's kind of maybe a little off. Maybe he's doing spending too much time alone, etc. So I'm spending a lot of time with him, and I'm sitting up on his in his since he's moved from one apartment in the place to another one upstairs.
 
 [01:04:09] Art Bell:  
 Yes.
@@ -1055,7 +1055,7 @@ Yeah, there was actually four. There was three recorders and my video recorder.
 Okay,
 
 [01:07:33] Barbara McBeath:  
-You'll hear this voice say, " I appear."
+You'll hear this voice say, "I appear."
 
 [01:07:38] Art Bell:  
 I appear. Okay, here we go.
@@ -1121,7 +1121,7 @@ I don't.
 All right. All right. Number eleven.
 
 [01:09:11] Barbara McBeath:  
-You're going to hear Barry and Brendan. This is still at the Rawlins prison. They were walking into the solitary confinement area, and they hear Roger talking in another section of the building. And Brendan asks Roger - you're going to hear Brendan ask Barry, "Who's Roger talking with? You know who's he with?" And Barry responds sarcastically, ' He could be talking to somebody and have nobody with him.' The voice that recorded, it sounds it's upset and it says, " You lose again, coward."
+You're going to hear Barry and Brendan. This is still at the Rawlins prison. They were walking into the solitary confinement area, and they hear Roger talking in another section of the building. And Brendan asks Roger - you're going to hear Brendan ask Barry, "Who's Roger talking with? You know who's he with?" And Barry responds sarcastically, ' He could be talking to somebody and have nobody with him.' The voice that recorded, it sounds it's upset and it says, "You lose again, coward."
 
 [01:09:54] Art Bell:  
 Really? Okay, here we go.
@@ -1240,7 +1240,7 @@ You're right.
 Okay, good, good for once.
 
 [01:19:24] Barbara McBeath:  
-This was a private residence, and you'll hear Brendan say, " I tell you what, it is hot in this house," and he recorded this voice, and I don't know what it was referring to, but it says she didn't put it down.
+This was a private residence, and you'll hear Brendan say, "I tell you what, it is hot in this house," and he recorded this voice, and I don't know what it was referring to, but it says she didn't put it down.
 
 [01:19:47] Art Bell:  
 She didn't put it down. All right, here we go.
@@ -1306,7 +1306,7 @@ Yes, and she's very fortunate to have experienced that because there are so many
 I guess that would be true of ghost investigators, but it would not be true of me. That tells you why I'm not a ghost investigator. Just hearing these voices puts a chill down my spine, and I guess we might as well do the next one, though I'm almost hesitant. Tell me about it.
 
 [01:22:56] Barbara McBeath:  
-This was in the same. In fact, it was the same day, and Brendan recorded this in the same house. He says, " Is anyone here? Does anyone want to talk to me?" And this voice was recorded. There was blood.
+This was in the same. In fact, it was the same day, and Brendan recorded this in the same house. He says, "Is anyone here? Does anyone want to talk to me?" And this voice was recorded. There was blood.
 
 [01:23:13] Art Bell:  
 There was blood. Uh huh. Okay, here we go.
@@ -1375,13 +1375,13 @@ Yes, it started out as a dream.
 Oh.
 
 [01:24:54] Caller 6 (Katie):  
-And I woke up, and I sat up, and I was like, " Oh goodness!" And I felt something on my feet, and I was like, " I happened to look down there, and it was actually really there, grabbing my feet, and I felt it trying to pull me, and I started kicking." And I was just like, " Leave in the name of Jesus! Leave in the name of Jesus!" Because that's what my mama told me to always do if I ever encountered anything.
+And I woke up, and I sat up, and I was like, "Oh goodness!" And I felt something on my feet, and I was like, "I happened to look down there, and it was actually really there, grabbing my feet, and I felt it trying to pull me, and I started kicking." And I was just like, "Leave in the name of Jesus! Leave in the name of Jesus!" Because that's what my mama told me to always do if I ever encountered anything.
 
 [01:25:17] Art Bell:  
 Sure.
 
 [01:25:19] Caller 6 (Katie):  
-It left. I was like, " Ooh, Jesus,
+It left. I was like, "Ooh, Jesus,
 
 [01:25:21] Art Bell:  
 Okay, when -
@@ -1503,7 +1503,7 @@ I think the mental state of the person continues.
 Okay. All right. Let's do number fifteen.
 
 [01:33:15] Barbara McBeath:  
-All right. This was at an old Western military fort that was established back in the 1800s, and it's still in use today. Barry was in the museum, and which used to be one of the barracks, and he recorded this child's voice. It says, " It's dark in here."
+All right. This was at an old Western military fort that was established back in the 1800s, and it's still in use today. Barry was in the museum, and which used to be one of the barracks, and he recorded this child's voice. It says, "It's dark in here."
 
 [01:33:40] Art Bell:  
 Yeah.
@@ -1551,7 +1551,7 @@ Yeah.
 But this is the creepiest of the creepy of the creepy. It really is. Tell us about it.
 
 [01:35:45] Barbara McBeath:  
-This is in a cemetery, and it's one of our favorite places to go. We get great EVP out of this cemetery, and we were discussing some ghost pictures that had been developed, and we were looking at them and talking about them, and we recorded this voice. That I think that she came to self-realization of her situation, and she says, " I'm completely dead."
+This is in a cemetery, and it's one of our favorite places to go. We get great EVP out of this cemetery, and we were discussing some ghost pictures that had been developed, and we were looking at them and talking about them, and we recorded this voice. That I think that she came to self-realization of her situation, and she says, "I'm completely dead."
 
 [01:36:14] Art Bell:  
 The moment of realization, huh? Okay, here we go.
@@ -1566,7 +1566,7 @@ Okay, so we don't have that one repeated unless I repeat it, and I shall indeed 
 I'm completely dead.
 
 [01:36:33] Art Bell:  
-Okay, what's being said is, " I'm completely dead," and there's absolutely no mistake about it. One more time.
+Okay, what's being said is, "I'm completely dead," and there's absolutely no mistake about it. One more time.
 
 [01:36:40] EVP recording:  
 I'm completely dead.
@@ -1635,7 +1635,7 @@ Yes, back in this is a railroad town.
 Uh huh.
 
 [01:40:06] Barbara McBeath:  
-And so Barry recorded this voice. He was upstairs, what they called the cribs where the girls would work, little small rooms. And he was winding up and getting. We were getting ready to leave, and we have the impression that this female ghost kind of liked him. She hears this voice. She says, " Gonna miss you, and I mean it."
+And so Barry recorded this voice. He was upstairs, what they called the cribs where the girls would work, little small rooms. And he was winding up and getting. We were getting ready to leave, and we have the impression that this female ghost kind of liked him. She hears this voice. She says, "Gonna miss you, and I mean it."
 
 [01:40:35] Art Bell:  
 So I guess let me just play it. I guess there's humor on the other side.
@@ -1707,7 +1707,7 @@ Oh, and it's not just footsteps; they are running. They are heavy boots, and the
 I got you.
 
 [01:44:39] Caller 8 (Daniel):  
-And the real punchline to it is that this is maybe January. I graduated months later, so right before I graduated, I talked to the head of the theater department. We're sitting in her office just chatting, and I happened to bring up Jesse because I never truly believed the legend behind him. I'd experienced him. I knew he was there. I totally felt that, but I didn't believe in the legend. And she goes, " Oh no, no, no!" She said he wasn't a janitor. And I said, " Excuse me, I'm floored." She said, " Oh, I knew Jesse. He wasn't a janitor. He was a cook. He loved the theater. He absolutely adored it." And she goes, " Actually," and she reaches around and she grabs a picture, and she hands me the picture, and there was Jesse. And she absolutely confirmed that not only was Jesse a real man, not only did he love that theater, but that she believed that he was there too. I mean, it sent chills down me.
+And the real punchline to it is that this is maybe January. I graduated months later, so right before I graduated, I talked to the head of the theater department. We're sitting in her office just chatting, and I happened to bring up Jesse because I never truly believed the legend behind him. I'd experienced him. I knew he was there. I totally felt that, but I didn't believe in the legend. And she goes, "Oh no, no, no!" She said he wasn't a janitor. And I said, "Excuse me, I'm floored." She said, "Oh, I knew Jesse. He wasn't a janitor. He was a cook. He loved the theater. He absolutely adored it." And she goes, "Actually," and she reaches around and she grabs a picture, and she hands me the picture, and there was Jesse. And she absolutely confirmed that not only was Jesse a real man, not only did he love that theater, but that she believed that he was there too. I mean, it sent chills down me.
 
 [01:45:34] Art Bell:  
 All right, thank you so very, very much for the call. And let's go to Santa Rosa, I think, California, on the phone. You're on the air.
@@ -1719,25 +1719,25 @@ Hi, my name is Kathy.
 Hi, Kathy.
 
 [01:45:47] Caller 9 (Kathy):  
-This took place in Marin. I occasionally am called to help people if they have a disruptive spirit or weird energy in their house. And some people down there had built an add-on to their home in Marin. They added a guest room on the back, and every time somebody stayed in it, they always wound up on the couch in the morning, saying that it was freezing in there, that they were, they didn't feel good. It was too cold. There was something wrong with their air conditioning, and sometimes it looked cloudy in there. So they would always wind up kind of afraid sleeping on the couch, and they didn't deal with it too much because they didn't use it to sleep in themselves. But then one day they decided they were redoing their house, and they varnished a mantel over the fireplace. And when they woke up in the morning, there was a little child's footprints in the varnish going across the top of the mantel, and they didn't have any kids, so they got a little freaked out about that, and they decided they were going to. They knew someone who knew me, and they just said, " Would you just come over and take a look at this? What's going on in our house?" Kind of an energy feng shui, I suppose.
+This took place in Marin. I occasionally am called to help people if they have a disruptive spirit or weird energy in their house. And some people down there had built an add-on to their home in Marin. They added a guest room on the back, and every time somebody stayed in it, they always wound up on the couch in the morning, saying that it was freezing in there, that they were, they didn't feel good. It was too cold. There was something wrong with their air conditioning, and sometimes it looked cloudy in there. So they would always wind up kind of afraid sleeping on the couch, and they didn't deal with it too much because they didn't use it to sleep in themselves. But then one day they decided they were redoing their house, and they varnished a mantel over the fireplace. And when they woke up in the morning, there was a little child's footprints in the varnish going across the top of the mantel, and they didn't have any kids, so they got a little freaked out about that, and they decided they were going to. They knew someone who knew me, and they just said, "Would you just come over and take a look at this? What's going on in our house?" Kind of an energy feng shui, I suppose.
 
 [01:46:43] Art Bell:  
 Sure.
 
 [01:46:44] Caller 9 (Kathy):  
-And I went there with a couple of friends, and I have some abilities to do this. So we walked into the room, we opened the door, and it was like walking into a refrigerator. It was really, really cold. I mean, they said it's never been this bad, and we could see kind of a hazy, almost just a lightly milky cloud right in the middle of the room, and it happened to be just right where the bed was. And I went in. I said, " Well, let's just stop for a moment and take a breath." And I said, " Hello, who are? Is there someone there?"
+And I went there with a couple of friends, and I have some abilities to do this. So we walked into the room, we opened the door, and it was like walking into a refrigerator. It was really, really cold. I mean, they said it's never been this bad, and we could see kind of a hazy, almost just a lightly milky cloud right in the middle of the room, and it happened to be just right where the bed was. And I went in. I said, "Well, let's just stop for a moment and take a breath." And I said, "Hello, who are? Is there someone there?"
 
 [01:47:16] Art Bell:  
 Yes.
 
 [01:47:16] Caller 9 (Kathy):  
-"Who are you?" And it moved toward me, and no one else could hear this, but I heard it right next to my ear. It said, " Mother, I'm looking for my mother."
+"Who are you?" And it moved toward me, and no one else could hear this, but I heard it right next to my ear. It said, "Mother, I'm looking for my mother."
 
 [01:47:27] Art Bell:  
 Oh.
 
 [01:47:28] Caller 9 (Kathy):  
-I kind of got a little. Well, okay, this is intense. So I said, " What happened to you?" And I saw a picture of a swimming pool. And they also had mentioned to me that occasionally they found piles of little bits of water in the floor.
+I kind of got a little. Well, okay, this is intense. So I said, "What happened to you?" And I saw a picture of a swimming pool. And they also had mentioned to me that occasionally they found piles of little bits of water in the floor.
 
 [01:47:41] Art Bell:  
 Really.
@@ -1767,13 +1767,13 @@ They had actually had the plumber come and check, they had the air conditioning 
 Right?
 
 [01:48:07] Caller 9 (Kathy):  
-So I sat down and I asked them, " Have you ever had a swimming pool in the backyard?" And they said, " No, there's never been a pool there." And I said, " You sure?" They said, " Well, let's we can call our next door neighbor." They had somebody who lived there for 50 years. They gave her a call while I was there, and she said, " Well, yeah, some 10 years ago there was a swimming pool there, and they the people who lived there, their three year old daughter had drowned in the pool."
+So I sat down and I asked them, "Have you ever had a swimming pool in the backyard?" And they said, "No, there's never been a pool there." And I said, "You sure?" They said, "Well, let's we can call our next door neighbor." They had somebody who lived there for 50 years. They gave her a call while I was there, and she said, "Well, yeah, some 10 years ago there was a swimming pool there, and they the people who lived there, their three year old daughter had drowned in the pool."
 
 [01:48:28] Art Bell:  
 My God, I knew it. Yeah.
 
 [01:48:30] Caller 9 (Kathy):  
-And what had happened is that the father was he blamed the mother, and he was so livid he literally showed up with bulldozers, I guess, and bulldozed the pool and filled it with earth. And they moved out. And two years later, the mother, evidently who had never gotten over it, died in a car accident. It was a single car accident. There was some speculation that she had killed herself, and the little girl was. So as I talked, they told me this. I said to the little girl spiritually, just telepathically, " Can I help you?" And she said, " Again, I need to find my mother." And I did a few things that I know how to do in terms of assisting spirits to move on and reconnected her to let her know she didn't have to stay there. And I did manage to reconnect her with her mother and help them both move on.
+And what had happened is that the father was he blamed the mother, and he was so livid he literally showed up with bulldozers, I guess, and bulldozed the pool and filled it with earth. And they moved out. And two years later, the mother, evidently who had never gotten over it, died in a car accident. It was a single car accident. There was some speculation that she had killed herself, and the little girl was. So as I talked, they told me this. I said to the little girl spiritually, just telepathically, "Can I help you?" And she said, "Again, I need to find my mother." And I did a few things that I know how to do in terms of assisting spirits to move on and reconnected her to let her know she didn't have to stay there. And I did manage to reconnect her with her mother and help them both move on.
 
 [01:49:21] Art Bell:  
 That poor little girl. Do you have any? I mean, we hear, you know, with these EVPs, we hear so many children. Do you have any clue? You know, I'm going to go back and ask Barbara again, but I mean, we think we adults we somehow think that if a child like that drowns in a pool, they're not going to some nether region where there is nothing or darkness or cold or whatever. They're going directly to heaven without passing Go. But it doesn't seem that way. Where is was that? Where was that child trapped?
@@ -1815,7 +1815,7 @@ You know, I just believe that we continue on. I believe that it's a learning pro
 Number eighteen.
 
 [01:52:18] Barbara McBeath:  
-All right, you're going to hear Brendan and Barry. We were investigating a mortuary, and Barry recorded this, and you'll hear Barry say to Brendan, " I hope there's no bodies down there."
+All right, you're going to hear Brendan and Barry. We were investigating a mortuary, and Barry recorded this, and you'll hear Barry say to Brendan, "I hope there's no bodies down there."
 
 [01:52:35] Art Bell:  
 Mm-hmm.
@@ -1965,7 +1965,7 @@ Gosh, no thanks. That's horrible. All right, Barb, hold on. I'm going to I'll pu
 Art, thank you for replaying the baby because I'm sitting here and I had chill bumps.
 
 [01:58:53] Art Bell:  
-Do you kind of agree? I mean, when you first hear it, you go, " God, a baby," but then when you listen closely, she's right. I think it's laughing.
+Do you kind of agree? I mean, when you first hear it, you go, "God, a baby," but then when you listen closely, she's right. I think it's laughing.
 
 [01:59:01] Caller 11 (Michael):  
 It got better. I want to think it was laughing.
@@ -1986,7 +1986,7 @@ I was living in Seward, and had was invited to come and speak at a church in Fai
 Right.
 
 [02:01:07] Caller 11 (Michael):  
-And we came to a town called Trapper Creek. I don't know if you're familiar. And I was not going to get gas there. It was one of the places I was told they will the prices will kill you there. And he said you'll want to stop here because the weather is too bad. Denali is the park where I was planning to stop - they're going to be closed - and so I said, " Okay." And he'd been in the car for two and a half hours. We talked extensively about Everest and his plan to see the top of Mount McKinley. Well, we stopped. I got out, started fueling the car. He grabbed his small backpack that he had, walked into - I saw him walk into the gas station, a little junction station had a little cafe in it. He walked through the doors. When I finished filling up, I went in to use the restroom and pay and grab a bite. And I asked the clerk, I said, " Where's the man that just walked in?" And she looked at me and said, " You're the only one who's been here for hours."
+And we came to a town called Trapper Creek. I don't know if you're familiar. And I was not going to get gas there. It was one of the places I was told they will the prices will kill you there. And he said you'll want to stop here because the weather is too bad. Denali is the park where I was planning to stop - they're going to be closed - and so I said, "Okay." And he'd been in the car for two and a half hours. We talked extensively about Everest and his plan to see the top of Mount McKinley. Well, we stopped. I got out, started fueling the car. He grabbed his small backpack that he had, walked into - I saw him walk into the gas station, a little junction station had a little cafe in it. He walked through the doors. When I finished filling up, I went in to use the restroom and pay and grab a bite. And I asked the clerk, I said, "Where's the man that just walked in?" And she looked at me and said, "You're the only one who's been here for hours."
 
 [02:02:16] Art Bell:  
 Mm-hmm.
@@ -2016,7 +2016,7 @@ But you, Roger, had said talking about our video camera infrared lights. He had 
 Mm-hmm.
 
 [02:04:27] Barbara McBeath:  
-And he recorded this voice saying, " Our death gate," and you can hear this voice kind of echoey. You know, it was-it's all marble walls and floors and ceilings.
+And he recorded this voice saying, "Our death gate," and you can hear this voice kind of echoey. You know, it was-it's all marble walls and floors and ceilings.
 
 [02:04:39] Art Bell:  
 Okay, all right, our death gate - not one I like. And hold on, we're going to get to it here. I'm going to have to play this, I think, several times for you. Death gate - that would mean where you go to die.
@@ -2048,7 +2048,7 @@ Well, if that were true, you'd think they'd almost have to shout. But that that 
 [02:06:16] Amy Martin:  
 Dark Matter Network News. This is Amy Martin. China is set to amend the infamous one-child per household policy. Chinese residents are now permitted to have two children after more than three decades of single-child households. The law was introduced between 1978 and 1980 to control and reduce the overpopulation of the country. The policy was enforced through fines based on the family's income. Sociologists have noted that the policy has caused a great decline in the female population and damaged local adoption possibilities for many orphaned children. Huge cracks in the earth have opened up in Wyoming, just 150 miles east of Yellowstone's caldera. Some concerns on the internet have noted fears of a Yellowstone supervolcano. Though geologists say that the newly formed gash in Wyoming's countryside has likely occurred due to instabilities from underground water sources, leading to subsurface weaknesses. The state experienced unseasonable rains and flooding during spring and summer months. These were thought to be consistent with the potential for landslides. Landslides can move at catastrophic speeds, such as what has been observed recently in Washington State, while others can move much slower. Still, a representative from Wyoming's Geological Survey states that they have only seen pictures of the site. The area is located on private lands. This is something government agencies would need permission from private landowners to access. Locals are being urged to stay well away from these areas due to risk of further collapse and report other geologic changes to the local survey offices.
 
-The most modern Salem witch trial in history has ended. A judge granted a protective order against a warlock on Wednesday, spelling relief for a Salem witch who accused him of harassment. The two squared off in court before a Salem district judge who granted the protective order to the witch priestess Lori Sforza. She had accused self-proclaimed warlock Christian Day of harassing her over the phone and on social media over the past three years. During testimony that at times became heated, Sforza accused Day of making incessant phone calls at night and humiliating her on Facebook. Day's lawyer countered that the dispute stems from a one-time business partnership that fell apart years ago. Before 2012, Day reportedly let Sforza perform psychic readings rent-free at one of his occult shops in Salem. Their relationship reportedly fell apart when Sforza revealed plans to start her own witchcraft shop nearby. Day told the Associated Press, " This is a business dispute gone wrong. That's all it was. They don't want me to make snide remarks on Facebook. I won't make snide remarks on Facebook." Happy Halloween. This has been Amy Martin for Dark Matter Network News.
+The most modern Salem witch trial in history has ended. A judge granted a protective order against a warlock on Wednesday, spelling relief for a Salem witch who accused him of harassment. The two squared off in court before a Salem district judge who granted the protective order to the witch priestess Lori Sforza. She had accused self-proclaimed warlock Christian Day of harassing her over the phone and on social media over the past three years. During testimony that at times became heated, Sforza accused Day of making incessant phone calls at night and humiliating her on Facebook. Day's lawyer countered that the dispute stems from a one-time business partnership that fell apart years ago. Before 2012, Day reportedly let Sforza perform psychic readings rent-free at one of his occult shops in Salem. Their relationship reportedly fell apart when Sforza revealed plans to start her own witchcraft shop nearby. Day told the Associated Press, "This is a business dispute gone wrong. That's all it was. They don't want me to make snide remarks on Facebook. I won't make snide remarks on Facebook." Happy Halloween. This has been Amy Martin for Dark Matter Network News.
 
 [02:09:14] Ross Mitchell:  
 Welcome to Dead Air. Midnight in the Desert doesn't screen calls. We trust you, but remember the NSA. Well, you know, to call the show, please dial 1-952-225-5278. That's 1-952-CALL-ART.
@@ -2105,13 +2105,13 @@ So you knew he was in trouble. So what ended up happening was this guy got into 
 Oh my!
 
 [02:12:15] Caller 13:  
-And he said, " You know what? Well, it's like two o'clock in the morning. You know, there's no cops around, so let me just go ahead and just you know,
+And he said, "You know what? Well, it's like two o'clock in the morning. You know, there's no cops around, so let me just go ahead and just you know,
 
 [02:12:23] Art Bell:  
 Open her up.
 
 [02:12:23] Caller 13:  
-Go real quick, and you know, try to get back home because my wife is gonna like lay the hammer on me." So, what ended up happening was all of a sudden he saw a couple of signal lights from a cop. So he was all like, " Oh man, you know, like I'm gonna get home late, and I'm going 90 miles per hour on the 60-mile-per-hour road."
+Go real quick, and you know, try to get back home because my wife is gonna like lay the hammer on me." So, what ended up happening was all of a sudden he saw a couple of signal lights from a cop. So he was all like, "Oh man, you know, like I'm gonna get home late, and I'm going 90 miles per hour on the 60-mile-per-hour road."
 
 [02:12:47] Art Bell:  
 Might not get home at all, and that's yeah, okay,
@@ -2123,13 +2123,13 @@ Yeah. So what ended up happening was the cop ended up shining like this big brig
 Yeah.
 
 [02:12:58] Caller 13:  
-But he said that for some reason, when he the cop asked him to put on the window, he felt a cold shiver. So what ended up happening was the cop, you know, told him, " Hey, why were you going so fast?" He said, " Well, I just got out of a gig and I'm supposed to be home at 10 o'clock, but it's two o'clock in the morning, and I want to get back to my house."
+But he said that for some reason, when he the cop asked him to put on the window, he felt a cold shiver. So what ended up happening was the cop, you know, told him, "Hey, why were you going so fast?" He said, "Well, I just got out of a gig and I'm supposed to be home at 10 o'clock, but it's two o'clock in the morning, and I want to get back to my house."
 
 [02:13:20] Art Bell:  
 Right.
 
 [02:13:21] Caller 13:  
-So the cop ended up telling him, " You know what? Well, you were going 90 on the 60, so I'm gonna have to give you a ticket. I mean, there's no other way. You could have killed someone."
+So the cop ended up telling him, "You know what? Well, you were going 90 on the 60, so I'm gonna have to give you a ticket. I mean, there's no other way. You could have killed someone."
 
 [02:13:30] Art Bell:  
 Right?
@@ -2141,7 +2141,7 @@ So he's like, okay, just go ahead and give me the ticket, you know. Like, I just
 Huh.
 
 [02:13:51] Caller 13:  
-So he ended up going, you know, back home. Next day, he said, you know what, I'm going to go ahead and pay the ticket. So he went down to the, you know, to go pay the ticket, and the lady up front said, Well, what are you here for? Well, I'm going to pay a ticket because I was going this much over the speed limit. So she checked the ticket and she said, "Okay, well, let me go ahead and just verify something real quick." So, for some reason, he said that they're taking a long time, and he said, " Is everything okay?" And they're like, " Yeah, yeah, but we're wondering who gave you this ticket." So he said, " Well, there was this cop last night that gave me a ticket."
+So he ended up going, you know, back home. Next day, he said, you know what, I'm going to go ahead and pay the ticket. So he went down to the, you know, to go pay the ticket, and the lady up front said, Well, what are you here for? Well, I'm going to pay a ticket because I was going this much over the speed limit. So she checked the ticket and she said, "Okay, well, let me go ahead and just verify something real quick." So, for some reason, he said that they're taking a long time, and he said, "Is everything okay?" And they're like, "Yeah, yeah, but we're wondering who gave you this ticket." So he said, "Well, there was this cop last night that gave me a ticket."
 
 [02:14:33] Art Bell:  
 Right?
@@ -2153,7 +2153,7 @@ And you know, it was like three o'clock in the morning or two o'clock.
 Yes.
 
 [02:14:38] Caller 13:  
-So she's like, " Okay, well," she got really upset and she said, " Sir, are you joking with me? Because you could get arrested for giving a fake ticket." So he's like, " No, no, actually, I mean, a cop actually wrote a ticket up for me for going thirty miles over."
+So she's like, "Okay, well," she got really upset and she said, "Sir, are you joking with me? Because you could get arrested for giving a fake ticket." So he's like, "No, no, actually, I mean, a cop actually wrote a ticket up for me for going thirty miles over."
 
 [02:14:57] Art Bell:  
 Let me guess, that's a cop that had died, perhaps even on that road.
@@ -2195,7 +2195,7 @@ All right. You remember the Stock Exchange Building where the drowning episode t
 Right.
 
 [02:16:24] Barbara McBeath:  
-And you are going to hear. I think it's Brendan. He says, " Okay, this is our second recording from the building. We are now getting ready to leave," and an EVP is recorded here, and it says, ' It's dead.'
+And you are going to hear. I think it's Brendan. He says, "Okay, this is our second recording from the building. We are now getting ready to leave," and an EVP is recorded here, and it says, ' It's dead.'
 
 [02:16:44] Art Bell:  
 It's dead. Okay.
@@ -2330,7 +2330,7 @@ And the screw was not bent. He put it back in, and it was fine. That table laste
 Usually, it's a nose growing, not a table bowing.
 
 [02:22:08] Caller 14 (Millie):  
-I think the lady that died in there was telling us, " Don't do it."
+I think the lady that died in there was telling us, "Don't do it."
 
 [02:22:15] Art Bell:  
 At least I got a laugh tonight. Thank you so very much for that story. My goodness, folks! All right, let's go back over here and say, Barbara, you're back on the air again. That was quite a story, wasn't it?
