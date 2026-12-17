@@ -2070,19 +2070,19 @@ All right. Hi, Art Albert. There are many different types of out of body experie
 Well, astral projection is just that-projection to the astral plane. Like I said, I've left the astral body and achieved the higher level of consciousness, so I don't consider that astral projection. A lot of people think astral projection is just being out of the body. No, out of the body is is astral projection and more. So yes, you can. I have projected to the astral plane, which is the lowest level right above the physical plane. But to achieve the higher ones, you have to leave the astral form behind.
 
 [02:40:39] Art Bell:  
-All right. If you would like a copy of Soul Traveler, you can get it in any bookstore, just about. Or have me order it, or you can call 1-800-220-2289. That's 1-800-220-2289, right?
+All right. If you would like a copy of *Soul Traveler*, you can get it in any bookstore, just about. Or have me order it, or you can call 1-800-220-2289. That's 1-800-220-2289, right?
 
 [02:40:55] Albert Taylor:  
-Right. All right. I wonder if I could give the P.O. box number in case someone would like an autograph copy. Oh. I'd be inundated. Or they can write me at P.O. Box thirty one, Covina, California nine one seven two three. And he mentioned art, and I'd be glad to sign a book for you.
+Right. All right. I wonder if I could give the P.O. box number in case someone would like an autograph copy. Oh. I'd be inundated. Or they can write me at P.O. Box 31, Covina, California 91723. And he mentioned art, and I'd be glad to sign a book for you.
 
 [02:41:13] Art Bell:  
 Better give the address again.
 
 [02:41:14] Albert Taylor:  
-It's P. O. Box 31, Covina, California 91723, and the book is 16.95 plus shipping and handling. So about 1832 or so.
+It's P.O. Box 31, Covina, California 91723, and the book is $16.95 plus shipping and handling. So about $18.32 or so.
 
 [02:41:25] Art Bell:  
-1832\. Mm-hmm. You can't be about. It's got 1832. 1832. If they order by mail, and they'll in your autographed copy.
+$18.32. Mm-hmm. You can't be about. It's got $18.32. $18.32. If they order by mail, and they'll in your autographed copy.
 
 [02:41:32] Albert Taylor:  
 I sure will. I'd love to.
