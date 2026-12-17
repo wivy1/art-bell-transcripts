@@ -1658,7 +1658,7 @@ Oh, well, there's a lot of stuff there in terms of the Institute of Noetic Scien
 Really?
 
 [01:16:01] Marilyn Schlitz:  
-We've had millions of trials. By the end of this month, the experiment will be a year old, and we expect to have collected more than four million trials. And the results are showing some very interesting patterns about the role of belief. For example, people who believe more in psi or psychic abilities or telepathy or remote viewing do better in these kind of experiments than people who don't. Know that makes sense, but it's really nice to see it empirically established, not only in laboratory studies, but now these online experiments.
+We've had millions of trials. By the end of this month, the experiment will be a year old, and we expect to have collected more than four million trials. And the results are showing some very interesting patterns about the role of belief. For example, people who believe more in psi or psychic abilities or telepathy or remote viewing do better in these kind of experiments than people who don't. So, you know, that makes sense, but it's really nice to see it empirically established, not only in laboratory studies, but now these online experiments.
 
 [01:16:38] Art Bell:  
 I have a program which I've had for some time called Shape Changer.
@@ -1676,7 +1676,7 @@ Yeah, a little bit.
 Have you ever put it on your computer and played a bit with it?
 
 [01:16:50] Marilyn Schlitz:  
-No, I haven't. But we were just talking about it yesterday. It's something that we're building a lab at the Institute of Noetic Sciences that we'll have done in about three months, and we also will be debuting a whole series of new experiments that will be online, probably about September first. And these are it's called the Field of Dreams, and it's a beautiful set of experiments that are fairly contemplative. It gives you an opportunity to relax and engage in some beautiful imagery and some beautiful sounds, and at the same time, to see if you can use your consciousness to engage the physical world in ways that we can measure and we can actually helps us in collecting data.
+No, I haven't. But we were just talking about it yesterday. It's something that we're building a lab at the Institute of Noetic Sciences that we'll have done in about three months, and we also will be debuting a whole series of new experiments that will be online, probably about September first. And these are- it's called the *Field of Dreams*, and it's a beautiful set of experiments that are fairly contemplative. It gives you an opportunity to relax and engage in some beautiful imagery and some beautiful sounds, and at the same time, to see if you can use your consciousness to engage the physical world in ways that we can measure, and we can actually- helps us in collecting data.
 
 [01:17:27] Art Bell:  
 Let's say one goes to your website and scores incredibly well on the tests. How should such a person proceed?
@@ -1688,7 +1688,7 @@ Well, if that happened, we would proceed with that person.
 Okay. Oh, so in other words, you monitor the results.
 
 [01:17:43] Marilyn Schlitz:  
-Sure, and we have a hall of fame where the people who do best in terms of the overall.
+Sure, and we have a hall of fame where the people who do best in terms of the overall-
 
 [01:17:50] Art Bell:  
 Like a video game, you have a hall of fame.
@@ -1700,13 +1700,13 @@ Sorta, yeah. I mean, it's an attempt to really try and engage people in a way th
 So in other words, it's a way of finding that diamond in the rough out there.
 
 [01:18:10] Marilyn Schlitz:  
-Yeah, exactly. You know, and we've found a number of people that stand out. And so now with our lab at the IONS campus, we have this beautiful 200-acre campus in northern California that is also an educational retreat center, and so we're interested in really looking at what are those capacities in our culture that we think are important to develop, but which are not being developed by the educational system, for example, and how can we begin to cultivate them? So things like intuition, extended perception; these are very important things that may help us to expand who we are, and so we're interested not only in studying these but learning from what we gain in our research in ways that we can develop some training.
+Yeah, exactly. You know, and we've found a number of people that stand out. And so now with our lab at the IONS campus, we have this beautiful 200-acre campus in northern California that is also an educational retreat center, and so we're interested in really looking at: what are those capacities in our culture that we think are important to develop, but which are not being developed by the educational system, for example? And how can we begin to cultivate them? So things like intuition, extended perception; these are very important things that may help us to expand who we are, And so we're interested not only in studying these, but learning from what we gain in our research in ways that we can develop some training for that.
 
 [01:18:58] Art Bell:  
-Doctor, would it be your view that, with regard to human ability in this area, it is increasing presently, simply being more explored more presently, or perhaps even decreasing? In other words, is it a developing thing in human beings, or a thing slowly being forgotten?
+Doctor, would it be your view that, with regard to human ability in this area, it is increasing presently, simply being more- explored more presently, or perhaps even decreasing? In other words, is it a developing thing in human beings, or a thing slowly being forgotten?
 
 [01:19:20] Marilyn Schlitz:  
-You know, we could argue it either way. I mean, the science fiction of for the last twenty years really is has been about our evolving capacities towards something. As we rely more and more on technology, we have more opportunity for us to expand our psyche. I actually think we could make the opposite argument that in the past we've had to rely on these abilities. Today we have mass communication. We don't really need it. On the other hand, our consciousness is changing. Our brains are changing, and if we cultivate these abilities, just like if we would learn to cultivate love instead of hate, and you know, wisdom instead of simply just knowledge, you know, we might become better people.
+You know, we could argue it either way. I mean, the science fiction of- for the last twenty years really is- has been about our evolving capacities towards something. As we rely more and more on technology, we have more opportunity for us to expand our psyche. I actually think we could make the opposite argument that in the past we've had to rely on these abilities. Today we have mass communication. We don't really need it. On the other hand, our consciousness is changing. Our brains are changing, and if we cultivate these abilities, just like if we would learn to cultivate love instead of hate, and you know, wisdom instead of simply just knowledge, you know, we might become better people.
 
 [01:20:05] Art Bell:  
 So, if you feel that way, then you're going to hate my next question. Sorry. If I can be in a room opposite of yours, and my heartbeat can be monitored, yeah. And you can change or speed up, let's say, my heartbeat. Then, who's to say that if you wanted to do it, and you were good enough at what you did, you couldn't increase my heartbeat to the point that it became dangerous and even eventually fatal for me?
