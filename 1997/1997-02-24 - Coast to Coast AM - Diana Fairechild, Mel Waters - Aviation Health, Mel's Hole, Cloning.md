@@ -2410,22 +2410,22 @@ Good morning, everybody. Mel is my guest. He's got a hole. Mel's hole, we call i
 I'm here.
 
 [02:26:13] Art Bell:  
-All right, I've got a couple of faxes here that are not kind, Mel. They say this man is lying. His voice is shaking so much, he's stuttering. He's searching for words. He's in a bind because you're paying attention to his fable, you know, his made-up story. They're saying, and you have to come up with something that would keep you from finding out about his lie. So here's another one. Says Mel's hoax. Aren't you fallen for another one? Well, I am a little naive, and I I like stories like yours, Mel, and so I do tend to go for them. Is it? I mean, do you swear that this is absolutely the truth? Mel,
+All right, I've got a couple of faxes here that are not kind, Mel. They say this man is lying. His voice is shaking so much, he's stuttering. He's searching for words. He's in a bind because you're paying attention to his fable, you know, his made-up story. They're saying, and you have to come up with something that would keep you from finding out about his lie. So here's another one. Says, "Mel's hoax. Aren't you falling for another one?" Well, I am a little naive, and I like stories like yours, Mel, and so I do tend to go for them. Is it? I mean, do you swear that this is absolutely the truth?
 
 [02:26:49] Mel Waters:  
-Look, I would rather not have talked or called or faxed or anything in regards to this subject at all.
+Well, look, I would rather not have talked or called or faxed or anything in regards to this subject at all.
 
 [02:26:56] Art Bell:  
 Yeah, the people need to understand. You faxed me, but I'm the one who called you.
 
 [02:27:01] Mel Waters:  
-I would I would have preferred to be honest with you, to to be there, tomorrow morning, letting a little more line down into the hole, and and just going along my merry way.
+I would have preferred, to be honest with you, to be there tomorrow morning, letting a little more line down into the hole, and just going along my merry way.
 
 [02:27:13] Art Bell:  
-And and getting you on the air stopped all that, and plus put the idiots there that are there, taking hold of your.
+And then getting you on the air stopped all that, and plus put the idiots there that are there, taking hold of your-
 
 [02:27:21] Mel Waters:  
-Yeah, you know, when you have a situation about belief and what what do you believe in and what you don't believe in.
+Yeah, you know, when you have a situation about belief and what do you believe in and what you don't believe in.
 
 [02:27:29] Art Bell:  
 Yeah.
@@ -2455,7 +2455,7 @@ You know, and and and that that's that's how I view beliefs. You know, is should
 All right. Look, let me ask you this. You have neighbors.
 
 [02:28:12] Mel Waters:  
-Mm
+Mm.
 
 [02:28:12] Art Bell:  
 They know about the hole.
@@ -2467,43 +2467,43 @@ They've been there. They put their trash in it.
 They put their trash in it. Would any of your neighbors talk, or do you think they're scared now too?
 
 [02:28:22] Mel Waters:  
-I I'd be happy to talk to them and see if they want to talk to you.
+I'd be happy to talk to them and see if they want to talk to you.
 
 [02:28:26] Art Bell:  
 All right.
 
 [02:28:27] Mel Waters:  
-And you know, I I'd be they want to talk, I'll fax you a phone number.
+And you know, I'd be- if they want to talk, I'll fax you a phone number.
 
 [02:28:33] Art Bell:  
-That's that's great, Mel. Work on that one. That's at least one other angle to to approach this. With East of the Rockies, you're on the air with Mel. Where are you, please?
+That's great, Mel. Work on that one. That's at least one other angle to approach this with. East of the Rockies, you're on the air with Mel. Where are you, please?
 
 [02:28:42] Caller 17:  
 I'm in Cameron, Texas.
 
 [02:28:44] Art Bell:  
-All right,
+All right.
 
 [02:28:45] Caller 17:  
-Gentlemen. How wide is that hole?
+Gentlemen, how wide is that hole?
 
 [02:28:48] Mel Waters:  
-It's nine and three quarters feet.
+It's 9 3/4 feet.
 
 [02:28:52] Caller 17:  
-Nine and three quarters feet.
+9 3/4 feet.
 
 [02:28:53] Art Bell:  
-Nine nine feet nine. Diameter nine feet nine inches in diameter. He said.
+9 feet 9 in diameter. 9 feet 9 inches in diameter, he said.
 
 [02:28:57] Caller 17:  
-Okay, Mel. Through the through the library, why don't you go tomorrow and they can network books all over the United States. And there's one called The Phantom of the Poles by William Reed. And there's one called The Hollow Earth by Dr. Raymond Bernard. Okay. And I'll guarantee you that'll open your eyes because the Earth is hollow. They've never proved the Earth is solid, and at the poles, it's totally a hole, and it's about fourteen hundred miles wide, and people can't see across it, and they don't realize they're going into the into the Earth. But Admiral Byrd flew seventeen hundred miles inside the Earth, and they shut it up. So the government's up to something here.
+Okay, Mel. Through the library, why don't you go tomorrow and they can network books all over the United States. And there's one called The Phantom of the Poles by William Reed. And there's one called The Hollow Earth by Dr. Raymond Bernard. Okay. And I'll guarantee you that'll open your eyes because the Earth is hollow. They've never proved the Earth is solid, and at the poles, it's totally a hole, and it's about 1,400 miles wide, and people can't see across it, and they don't realize they're going into the Earth. But Admiral Byrd flew 1,700 miles inside the Earth, and they shut it up. So the government's up to something here.
 
 [02:29:35] Art Bell:  
-All right. As a matter of fact, here's a fax, Mel, saying, regarding the hole, it sounds to me like the government's going to take the hole and give Mel the shaft.
+All right. As a matter of fact, here's a fax, Mel, saying, "Regarding the hole, it sounds to me like the government's going to take the hole and give Mel the shaft."
 
 [02:29:43] Mel Waters:  
-That that that is what it sounds like.
+That is what it sounds like.
 
 [02:29:45] Art Bell:  
 West of the Rockies, you're on the air with Mel. Hello.
@@ -2533,16 +2533,16 @@ I have a friend of mine who also believes in the hollow Earth story, and I've re
 That's right.
 
 [02:30:06] Caller 18:  
-But there's one. It's talks about making graven images of things.
+But there's one that talks about making graven images of things.
 
 [02:30:12] Art Bell:  
 Yeah.
 
 [02:30:12] Caller 18:  
-And that would be even things that are under the earth. And then there's a.
+And that would be even things that are under the earth. And then there's a-
 
 [02:30:16] Art Bell:  
-Well, what what are you driving at, though?
+Well, what are you driving at, though?
 
 [02:30:18] Caller 18:  
 Well, there are scriptures in the Bible that also allude to a hollow earth.
@@ -2551,37 +2551,37 @@ Well, there are scriptures in the Bible that also allude to a hollow earth.
 Oh, oh, oh!
 
 [02:30:25] Caller 18:  
-And and so there's one in Revelation that talks about there's they were looking all around to try and find somebody who was worthy to open the scrolls or the seals or something, and even under the earth, no one was found.
+And so there's one in Revelation that talks about there's- they were looking all around to try and find somebody who was worthy to open the scrolls or the seals or something, and even under the earth, no one was found.
 
 [02:30:38] Art Bell:  
 All right, Mel, are you a religious person?
 
 [02:30:42] Mel Waters:  
-I wouldn't I wouldn't categorize myself as a religious person, you know.
+I wouldn't categorize myself as a religious person, you know.
 
 [02:30:47] Art Bell:  
-So then, you don't necessarily feel there's any religious significance to the hole.
+So then, you don't necessarily feel there's any religious significance to the hole?
 
 [02:30:53] Mel Waters:  
-I'm starting to believe that there's some supernatural significance at all. But well,
+I'm starting to believe that there's some supernatural significance to the hole. But, well-
 
 [02:30:59] Art Bell:  
-Well, yeah, the dog part and the and the other thing about the the beam of the blackness that certainly would lead in that direction. But on the other hand, things that we don't understand, they'll seem as magic.
+Well, yeah, the dog part and the other thing about the beam of the blackness that certainly would lead in that direction. But on the other hand, things that we don't understand, may seem as magic.
 
 [02:31:12] Mel Waters:  
-Yeah, yeah, they do, and that that's so. You know, those are things that I cannot understand. You know, and so I have to say, I don't understand it.
+Yeah, yeah, they do, and that's so. You know, those are things that I cannot understand. You know, and so I have to say, I don't understand it.
 
 [02:31:22] Art Bell:  
-All right, look here. Do you want any help from your representative? In other words, it may be that you're a state senator or or your local representative, congressional representative, would help you out, and we could help you out with that too. In other words, fight power with power. That's an idea from John in Redding, California, and it's not a bad one necessarily.
+All right, look here. Do you want any help from your representative? In other words, it may be that your state senator or your local representative, congressional representative, would help you out, and we could help you out with that too. In other words, fight power with power. That's an idea from John in Redding, California, and it's not a bad one necessarily.
 
 [02:31:42] Mel Waters:  
-Well, my local congressperson is Doc Hastings out here, and you know he is one of those guys that you know believes in property rights and so forth, and so that would would be an avenue. Again, you know this is this is an opportunity for me to gain as much information as you know I'm also disseminating, and you know I'm going to have to make a decision. You know when I go in one direction or go in another direction, that will be it. You know there's not going to be a point where I could take it back.
+Well, my local congressperson is Doc Hastings out here, and you know he is one of those guys that you know believes in property rights and so forth, and so that would be an avenue. Again, you know this is an opportunity for me to gain as much information as you know I'm also disseminating, and you know I'm going to have to make a decision. You know when I go in one direction or go in another direction, that will be it. You know there's not going to be a point where I could take it back.
 
 [02:32:13] Art Bell:  
 All right. Well, here's another one for you to consider. I've got connections at Strange Universe, Hard Copy, all those kinds of shows. I could have those people in contact with you in two seconds flat, Mel. Once you decide which way you want to go, believe me, I can have either media power or a government power representation to help you out here.
 
 [02:32:39] Mel Waters:  
-Yeah. Again, I'm going to have to. The main thing I have to do is decide: is this tantalizing enough for me to move forward and, you know, say, well, I want to claim this as my own. I want to deal with on my own basis.
+Yeah. Again, I'm going to have to. The main thing I have to do is decide: is this tantalizing enough for me to move forward and, you know, say, well, I want to claim this as my own. I want to deal with it on my own basis.
 
 [02:32:55] Art Bell:  
 Yeah.
@@ -2593,19 +2593,19 @@ Do I want to get out of it? You know. Do I want to get in trouble? I mean, you k
 All right. Here's somebody saying, "What about your local sheriff?" Now, that is an idea. They're usually pretty friendly guys. Do you have a good local sheriff?
 
 [02:33:09] Mel Waters:  
-We we have a local police department here, and then we have a sheriff's department. But and and they're all great. They're all wonderful people. I mean, every every last one of them's a great guy. But I don't know. I don't even know how I would approach this here. You know, my property is being illegally used. You know, I.
+We have a local police department here, and then we have a sheriff's department. But- and they're all great. They're all wonderful people. I mean, every last one of them's a great guy. But I don't know. I don't even know how I would approach this here. You know, my property is being illegally used. You know, I-
 
 [02:33:27] Art Bell:  
 No question about it. No question about it. And you have the deed, right? You can prove this.
 
 [02:33:31] Mel Waters:  
-Oh, I can. I can prove it's my property. I. I. What I. What I don't know is, you know, how can the government use your property? At what point do they develop an authority to use your property? You know, let's say a plane crashed there, which is what I was told. Well, then they'd have a right to, you know, salvage the plane, do whatever they're going to do.
+Oh, I can. I can prove it's my property. I- what I don't know is, you know, how can the government use your property? At what point do they develop an authority to use your property? You know, let's say a plane crashed there, which is what I was told. Well, then they'd have a right to, you know, salvage the plane, do whatever they're going to do.
 
 [02:33:51] Art Bell:  
 All right, let me read.
 
 [02:33:52] Mel Waters:  
-They establish a right to it.
+They would establish a right to it.
 
 [02:33:53] Art Bell:  
 All right, here's Daryl in Rancho Mirage who says, " Kidding aside, Mel's hole. If in fact he is sitting on top of an access point to an extraordinary depth, he's also right on top of a whole bunch of trouble. The potential military scientific significance can go as deep as one's imagination allows. One thing is for sure, the government doesn't have this kind of response to retrieve an old refrigerator. I think Mel better get an attorney, Presto, if he doesn't have one already. Remember, if they accuse him of a drug-related violation, they can recoup that property in a flash.
@@ -2623,25 +2623,25 @@ Hello, I'm calling from Reno, Nevada.
 Reno. Okay, speak up, good and loud for us, huh?
 
 [02:35:07] Caller 19:  
-Okay. Art, I'm sorry, but I just feel like you've got somebody there that's Got quite an imagination.
+Okay. Art, I'm sorry, but I just feel like you've got somebody there that's got quite an imagination.
 
 [02:35:17] Art Bell:  
 Well, you're talking to him, so I mean, I've just said the same thing to him. Some of the faxes that I've been receiving are saying that obviously people don't believe.
 
 [02:35:26] Caller 19:  
-I I I just hope that you don't get all wound up in this like you did the Courtney Brown thing.
+I just hope that you don't get all wound up in this like you did the Courtney Brown thing.
 
 [02:35:31] Art Bell:  
-Well, I look, I get wound up in all kinds of things, dear. I'm not going to stop. That's what I do. Don't worry about me.
+Well, I- look, I get wound up in all kinds of things, dear. I'm not going to stop. That's what I do. Don't worry about me.
 
 [02:35:38] Caller 19:  
-Oh, okay. Well, I was just.
+Oh, okay. Well, I was just-
 
 [02:35:41] Art Bell:  
-But I mean, if you if you doubt some part of Mel's story, go ahead and say so to Mel. He's here.
+But I mean, if you doubt some part of Mel's story, go ahead and say so to Mel. He's here.
 
 [02:35:46] Caller 19:  
-Mel, I I think that you're looking for some kind of notoriety for some reason, and I think that you think everybody is pretty gullible that is listening to Art Bell's program. and that you're taking unfair advantage of him.
+Mel, I think that you're looking for some kind of notoriety for some reason, and I think that you think everybody is pretty gullible that is listening to Art Bell's program, and that you're taking unfair advantage of him.
 
 [02:36:04] Art Bell:  
 All right, you've got to remember, dear. I called him.
@@ -2650,10 +2650,10 @@ All right, you've got to remember, dear. I called him.
 But didn't he originally fax me?
 
 [02:36:10] Art Bell:  
-Yes, he did. Well, he faxed me with information. I read, as a matter of fact, I read the fax at the beginning of the program with Mel tonight, and I read it over the air. So he didn't anticipate that I would call him. Didn't ask me to call him, and I had to look up at the top of the fax to get the fax ID to call him. So that's the truth of the matter. I have no way of knowing, of course, whether Mel's weaving us a story or not, except his word, and I can't imagine why why he'd lie.
+Yes, he did. Well, he faxed me with information. I read, as a matter of fact, I read the fax at the beginning of the program with Mel tonight, and I read it over the air. So he didn't anticipate that I would call him. Didn't ask me to call him, and I had to look up at the top of the fax to get the fax ID to call him. So that's the truth of the matter. I have no way of knowing, of course, whether Mel's weaving us a story or not, except his word, and I can't imagine why he'd lie.
 
 [02:36:45] Mel Waters:  
-I, to be honest with you, and you know, since you're from Reno, and the main, if I wanted to be on the air talking about something, I much rather talk about my work with Indian herbal remedies. That would be the thing that I would be preferred to be talking about. It just so happens that the materials I'm working from are from Northern Nevada, from your local Indians out there, and they're the ones that have provided me with the line of research that I'm doing. I have, you know, this whole thing is secondary, you know. But if if I had a topic I really wanted to speak about, it would be that.
+I, to be honest with you, and you know, since you're from Reno, and the main, if I wanted to be on the air talking about something, I'd much rather talk about my work with Indian herbal remedies. That would be the thing that I would be preferred to be talking about. It just so happens that the materials I'm working from are from Northern Nevada, from your local Indians out there, and they're the ones that have provided me with the line of research that I'm doing. I have, you know, this whole thing is secondary, you know. But if I had a topic I really wanted to speak about, it would be that.
 
 [02:37:22] Art Bell:  
 All right, I understand.
@@ -2668,13 +2668,13 @@ Yes, sir. This is Skip in Sacramento, KSTE.
 Yes.
 
 [02:37:56] Caller 20 (Skip):  
-Couple things for you, sir. The hole that he is talking about, his eighty thousand feet, comes up to fifteen point one five miles deep.
+Couple things for you, sir. The hole that he is talking about, his 80,000 feet, comes up to 15.15 miles deep.
 
 [02:38:05] Mel Waters:  
 Sounds right.
 
 [02:38:06] Caller 20 (Skip):  
-The Mohorovičić discontinuity he's talking about came in the International Geophysical Year. I believe that was back in the early ' 80s, in the ' 50s, I'm getting so old I don't remember. Now it's called IGY, the International Geophysical Year, where all the world population took part, checking the depth of the the the shelf underneath the oceans and the molten mass down to the core and so on. How deep it was? There was a discontinuity. It wasn't even, and that's why it's called the discontinuity. Was named after this fellow Mohorovičić.
+The Mohorovičić discontinuity he's talking about came in the International Geophysical Year. I believe that was back in the early '80s, maybe even the '50s. I'm getting so old I don't remember now. It's called IGY, the International Geophysical Year, where all the world population took part, checking the depth of the shelf underneath the oceans and the molten mass down to the core and so on. How deep it was? There was a discontinuity. It wasn't even, and that's why it's called the discontinuity. Was named after this fellow Mohorovičić.
 
 [02:38:38] Mel Waters:  
 Exactly.
@@ -2683,22 +2683,22 @@ Exactly.
 Your glue stuff, you know, was developed for surgery for smashed spleens and kidneys. It made to glue skin better than anything else.
 
 [02:38:49] Art Bell:  
-Yeah, well, trust me, it works real well, sir. Thank you very much. It even glues carts into racks. I don't want to talk about it. First time caller line, you're on the air with Mel. Hello. I think we just missed a wild card line. You're on the air with Mel. Good morning.
+Yeah, well, trust me, it works real well, sir. Thank you very much. It even glues carts into racks. I don't want to talk about it. First time caller line, you're on the air with Mel. Hello. Oh, I think we just missed him. Wildcard line, you're on the air with Mel. Good morning.
 
-[02:39:04] Caller 21:  
+[02:39:04] Caller 21 (Aaron):  
 Hi, Art and Mel.
 
 [02:39:05] Art Bell:  
-Hi. Hello,
+Hi. Hello.
 
-[02:39:05] Caller 21:  
-And calling from Reno.
+[02:39:05] Caller 21 (Aaron):  
+Aaron, calling from Reno.
 
 [02:39:07] Art Bell:  
 Yes, sir.
 
-[02:39:07] Caller 21:  
-Good. I have a couple of questions and a comment, Mel. Just I don't know if anybody's asked you yet, but have you ever seen a UFO out around in that area on your property?
+[02:39:07] Caller 21 (Aaron):  
+Good. I have a couple of questions and a comment, Mel. Just, I don't know if anybody's asked you yet, but have you ever seen a UFO out around in that area on your property?
 
 [02:39:17] Mel Waters:  
 No.
@@ -2707,16 +2707,16 @@ No.
 Good question.
 
 [02:39:19] Mel Waters:  
-You know, out here, your your eyeballs see all sorts of things, and I myself have not seen anything personally. I mean, this is this is one of those areas that can get pretty remote in a hurry. You know, Ellensburg is like 30 miles away on either side from the nearest town.
+You know, out here, you're liable to see all sorts of things, and I myself have not seen anything personally. I mean, this is one of those areas that can get pretty remote in a hurry. You know, Ellensburg is like 30 miles away on either side from the nearest town.
 
 [02:39:39] Art Bell:  
-Matter of matter of fact, matter of fact, Mel, I've got a lot of confirmation of that: faxes and phone calls, people saying it is a very weird area.
+Matter of fact, Mel, I've got a lot of confirmation of that: faxes and phone calls, people saying it is a very weird area.
 
 [02:39:47] Mel Waters:  
-Yeah,
+Yeah.
 
 [02:39:47] Art Bell:  
-And they've heard stories there about holes. So, you know, this is not that far out. A lot of people are saying yes. There's a lot of weird stuff going on in that area west of the Rockies. You're on the air with Mel.
+And they've heard stories there about holes. So, you know, this is not that far out. A lot of people are saying yes. There's a lot of weird stuff going on in that area. West of the Rockies, you're on the air with Mel.
 
 [02:39:58] Caller 22 (Fred):  
 Hi, it's Fred from Sitka.
@@ -2725,31 +2725,31 @@ Hi, it's Fred from Sitka.
 Sitka, Alaska. Alaska. All right.
 
 [02:40:04] Caller 22 (Fred):  
-Yeah, and just like say that, geez, I thought the the days of you'll just disappear ended with the Reagan administration, and are very disappointed that you will not be coming to Sitka on your on your Alaska cruise.
+Yeah, and just like to say that, geez, I thought the days of "you'll just disappear" ended with the Reagan administration, and Art, I'm very disappointed that you will not be coming to Sitka on your Alaska cruise.
 
 [02:40:23] Art Bell:  
-Well,
+Well-
 
 [02:40:23] Caller 22 (Fred):  
-You're going to be missing out. There,
+You're going to be missing out there.
 
 [02:40:25] Art Bell:  
 We're hitting quite a few cities, sir, but Sitka is not one of them. Sorry about that. East of the Rockies, you're on the air with Mel.
 
 [02:40:32] Caller 23 (Paul):  
-This is Paul in Kansas City, and I want to tell Mel that I believe him entirely, and and I think that Gerry Spence's idea is a great idea, and it's probably a good story for Linda Moulton Howe to go check out.
+This is Paul in Kansas City, and I want to tell Mel that I believe him entirely, and I think that Gerry Spence's idea is a great idea, and it's probably a good story for Linda Moulton Howe to go check out.
 
 [02:40:46] Art Bell:  
 I've already given it to Linda, as a matter of fact.
 
 [02:40:48] Caller 23 (Paul):  
-Oh, that's great, and I I think if he's told over 10 million people on the air that he's been threatened that they're going to falsely accuse him of having a drug farm out there or something, and he got a really good lawyer like Gerry Spence, they would never be able to follow through on that, especially if he had a bunch of media attention like Strange Universe and stuff out there.
+Oh, that's great, and I think if he's told over 10 million people on the air that he's been threatened that they're going to falsely accuse him of having a drug farm out there or something, and he got a really good lawyer like Gerry Spence, they would never be able to follow through on that, especially if he had a bunch of media attention like Strange Universe and stuff out there.
 
 [02:41:10] Art Bell:  
 Well, that was another idea. There's a whole bunch of ideas here on the table.
 
 [02:41:13] Caller 23 (Paul):  
-Yeah, I think that I really think he should go for it, and I totally disagree with that lady who thinks he just wants attention.
+Yeah, I think that- I really think he should go for it, and I totally disagree with that lady who thinks he just wants attention.
 
 [02:41:20] Art Bell:  
 All right, well I appreciate the call, thank you. I did call Mel, folks. That's the truth. Yeah, he faxed me, but I'm the guy who dug out the number and called him. He didn't really want to go on the air. For the record, wildcard line, you're on the air.
@@ -2776,55 +2776,49 @@ Yeah, these are all good ideas. Although I think the plane crash story is an obv
 And I guess you don't know. I'm going to think about it. I'm going to, you know, I'm going to think about it. I'm going to call the realtor tomorrow for one and ask him. I would prefer not to talk to him, but talk to someone. You know.
 
 [02:44:07] Art Bell:  
-I would ask him too. Who is making the offer? You have you. They have to tell you who's making the offer.
+I would ask him too. Who is making the offer? You have- you- they have to tell you who's making the offer.
 
 [02:44:11] Mel Waters:  
-Sure. Well, you see, this this property is not for sale. I mean, I don't have a listing out there.
+Sure. Well, you see, this property is not for sale. I mean, I don't have a listing out there.
 
 [02:44:17] Art Bell:  
-Well, yeah,
-
-[02:44:18] Mel Waters:  
-But
-
-[02:44:18] Art Bell:  
-You you can make an offer on anything, though.
+Well, yeah, but you can make an offer on anything, though.
 
 [02:44:20] Mel Waters:  
 I suppose you could.
 
 [02:44:22] Art Bell:  
-Yeah, you can get a realtor and make an offer, and and they will come and give you that offer. So, look, I don't know what else to say or do, Mel. If there's any way I can help you, if there's any media contacts or political contacts I can supply you with that will help when you decide what you're going to do, come to me. If there are any significant further developments that you want, or you get some neighbors who want to come on the air, yep, I'll put them on. If you get any drawings, I'll put them up on the website. I'll do whatever I can do to help you, and I I feel a little guilty about having solicited you on the air in the first place, and causing all this.
+Yeah, you can get a realtor and make an offer, and they will come and give you that offer. So, look, I don't know what else to say or do, Mel. If there's any way I can help you, if there's any media contacts or political contacts I can supply you with that will help when you decide what you're going to do, come to me. If there are any significant further developments that you want, or you get some neighbors who want to come on the air, yep, I'll put them on. If you get any drawings, I'll put them up on the website. I'll do whatever I can do to help you, and I feel a little guilty about having solicited you on the air in the first place, and causing all this.
 
 [02:45:02] Mel Waters:  
-Well, look, I'm you know I'm pretty rattled about this. I have to say, and I'm usually a bit more articulate than I have been, and you know I apologize for that. This look, people really stressful.
+Well, look, I'm, you know, I'm pretty rattled about this. I have to say, and I'm usually a bit more articulate than I have been, and you know I apologize for that. This is a really stressful-
 
 [02:45:16] Art Bell:  
-Yeah,
+Yeah.
 
 [02:45:17] Mel Waters:  
-Situation.
+situation.
 
 [02:45:18] Art Bell:  
-No, I understand. People are just nasty, Mel. That's
+No, I understand. People are just nasty, Mel. That's all.
 
 [02:45:20] Mel Waters:  
-All. No, that that that's that's fine, and and I generally find that usually the people that are most well spoken are generally the ones that you really have to watch out for. You know, and
+No, that's fine, and I generally find that usually the people that are most well spoken are generally the ones that you really have to watch out for. You know, and-
 
 [02:45:31] Art Bell:  
 I know.
 
 [02:45:31] Mel Waters:  
-I think you know that's always good thing to bear in mind, and so you know I got some thinking to do about this art, and I you know I appreciate everything that everyone has said. I I think overall, I think I've moved forward in this in terms of you know actually being able to resolve this within my mind, and I think for that it was good. Quite honestly, your involvement with this may not, you know, it may be happening now because of your involvement, but it may be happen could be happening a year from now without your involvement.
+I think you know that's always a good thing to bear in mind, and so you know I got some thinking to do about this, Art, and I, you know, I appreciate everything that everyone has said. I think overall, I think I've moved forward in this in terms of you know actually being able to resolve this within my mind, and I think for that it was good. Quite honestly, your involvement with this may not, you know, it may be happening now because of your involvement, but it may be happening- could be happening a year from now without your involvement.
 
 [02:46:06] Art Bell:  
-Yeah, and everybody out there ought to ought to consider, you know, something like this could happen to anybody.
+Yeah, and everybody out there ought to consider, you know, something like this could happen to anybody.
 
 [02:46:10] Mel Waters:  
-Ten million people, or how many? How many are out there? They know about this.
+10 million people, or how many? How many are out there? They know about this.
 
 [02:46:16] Art Bell:  
-Mel, we're out of time. Stay in touch, my friend. I'll
+Mel, we're out of time. Stay in touch, my friend.
 
 [02:46:19] Mel Waters:  
 I'll keep in touch.
