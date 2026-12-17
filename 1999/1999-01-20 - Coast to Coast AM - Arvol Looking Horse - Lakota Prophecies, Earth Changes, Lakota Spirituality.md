@@ -336,7 +336,7 @@ Yeah, it is, and that you know it's so powerful to like when you start to when y
 [00:39:29] Art Bell:  
 All right, Chief, hold on. Chief Arvol Looking Horse is my guest. What you're listening to is a group named Cusco. That's C U S C O, by the way, for those who want to know, and a good friend of mine literally is this group, and this particular CD, the same one with Ghost Dance, has this title, and this is called Pahrump, which happens to be the town I live in. And John, this one's for you. I'm Art Bell, and this is Coast to Coast AM.
 
-[00:41:03] Ross Mitchell:  
+[00:41:03] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [00:41:45] Art Bell:  
@@ -1728,7 +1728,7 @@ I know.
 [02:22:07] Art Bell:  
 We'll be right back.
 
-[02:23:06] Ross Mitchell:  
+[02:23:06] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [02:24:12] Art Bell:  
