@@ -514,13 +514,13 @@ Well, we just-I don't know whether you had an opportunity to listen last hour. Y
 Whoa!
 
 [00:53:52] Art Bell:  
-Yeah, that's what I'm saying. It was whoa. Anyway, listen. This record this tune might be part of an album you have coming up.
+Yeah, that's what I'm saying. It was whoa. Anyway, listen. This record, this tune, might be part of an album you have coming up?
 
 [00:54:05] Crystal Gayle:  
-We are working on. I want to do a Native American album. I'm part Cherokee, so very proud of my heritage, and I've been wanting to do an album like that. And I think this particular song would fit on that as well, as just you know, an album with songs in that type of flavor too. So definitely, I want to put it on something. But I, you know, this is yours.
+We are working on- I want to do a Native American album. I'm part Cherokee, so I'm very proud of my heritage, and I've been wanting to do an album like that. And I think this particular song would fit on that as well, as just you know, an album with songs in that type of flavor too. So definitely, I want to put it on something. But I, you know, this is yours.
 
 [00:54:30] Art Bell:  
-Oh, thank you. This is really, really, really unusual stuff. And maybe I can get you to comment. I also tried to figure out as I listened and listened again today, what am I hearing? This isn't country. It's not rock. It's not a ballad. It may perhaps has new age content sound to it. It's really a departure from anything else that I've heard you do.
+Oh, thank you. This is really, really, really unusual stuff. And maybe I can get you to comment. I also tried to figure out as I listened and listened again today, what am I hearing? This isn't country. It's not rock. It's not a ballad. It may perhaps have some new age content sound to it. It's really a departure from anything else that I've heard you do.
 
 [00:54:55] Crystal Gayle:  
 It is a little different from what I've recorded in the past. And you know, I just love to sing. I love all different styles.
@@ -529,13 +529,13 @@ It is a little different from what I've recorded in the past. And you know, I ju
 Is there any category you could put this in?
 
 [00:55:06] Crystal Gayle:  
-I think we hit on it with a little new age, a little Celtic, maybe a little. It's got that feel of.
+I think you hit on it with a little new age, a little Celtic, maybe a little- it's got that feel of-
 
 [00:55:17] Art Bell:  
-Yeah, it's got that feel. That's not a song, yeah. Feel. Anyway, it was a really big deal for Ramona and myself to have you out here today. I it was wonderful.
+Yeah, it's got that feel. That's not a song, yeah. Feel. Anyway, it was a really big deal for Ramona and myself to have you out here today. I-
 
 [00:55:32] Crystal Gayle:  
-Well, it was such a delight for us, and the winery, the Pahrump Valley Winery, is very great.
+It was wonderful. Well, it was such a delight for us, and the winery, the Pahrump Valley Winery, is very great.
 
 [00:55:40] Art Bell:  
 Oh, it's a super place, isn't it? Yeah, we love it. All right, well, listen, Crystal. When you have more time, I would like to come and see you in Nashville.
@@ -544,7 +544,7 @@ Oh, it's a super place, isn't it? Yeah, we love it. All right, well, listen, Cry
 Okay, great.
 
 [00:55:50] Art Bell:  
-And when you have more time, you can come back and see me. But forever, you have immortalized for me this program in the song.
+And when you have more time, you can come back and see me. But forever, you have immortalized for me this program in this song.
 
 [00:56:00] Crystal Gayle:  
 Oh, that's real sweet for you to say that.
@@ -556,7 +556,7 @@ Thank you, and I'm going to play it again right now.
 Okay.
 
 [00:56:08] Art Bell:  
-Here it comes, Crystal. Thanks and good night.
+Here it comes. Crystal, thanks and good night.
 
 [00:56:11] Crystal Gayle:  
 Oh, and you have a good night.
