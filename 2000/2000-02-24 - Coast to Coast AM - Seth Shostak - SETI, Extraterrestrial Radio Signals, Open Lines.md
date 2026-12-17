@@ -92,7 +92,7 @@ Right, I'll hold on.
 All right, stay right there. I'm Art Bell.
 
 [00:19:29] Art Bell:  
-It certainly is top of the morning, everybody. Glad to be here. And if we're lucky, at the top of the hour, we're going to do something we've never done before. Assuming we can connect with Seth Shostak, who runs the SETI program, who's at Arecibo right now in Puerto Rico. They've got webcams up, and we might even finagle something where we could get my webcam up and his webcam up and get him on camera, have both on at the same time. That would be a first in that'd be an actual broadcast first to have both up side by side, or maybe a second. I think we did do that once before. I don't know. Memory it fades. Anyway, we'll get back to open lines. All right, back to my caller, and I think we made it through about three or five. How you doing?
+It certainly is top of the morning, everybody. Glad to be here. And if we're lucky, at the top of the hour, we're going to do something we've never done before. Assuming we can connect with Seth Shostak, who runs the SETI program, who's at Arecibo right now in Puerto Rico. They've got webcams up, and we might even finagle something where we could get my webcam up and his webcam up and get him on camera, have us both on at the same time. That would be a first in that'd be an actual broadcast first to have both up side by side, or maybe a second. I think we did do that once before. I don't know. Memory it fades. Anyway, we'll get back to open lines. All right, back to my caller, and I think we made it through about three or five. How you doing?
 
 [00:20:23] Caller 1:  
 I'm doing well, Art. One of the things I wanted to say was that I give you credit for taking unscreened calls.
@@ -572,7 +572,7 @@ Well, okay, you're right. We we ought to give her credit for perseverance there.
 Well, listen here now. You know, I understand how that makes it sound, but remember that people come here close to where I am in Las Vegas, and they hit megabucks and they walk away. It does happen with millions and millions and millions of dollars, maybe $50 million. Who knows? Tremendous amounts of money doesn't happen very often, but it does happen.
 
 [00:46:43] Seth Shostak:  
-Well, okay, fair enough. She might have been able to do it with one channel, but you know, we figured that's a bit of a long shot. So that's why we try and monitor as many channels as we can. Twenty-eight millions, not a magic number or anything. It just happens to be the number that this equipment can handle. But the consequence of that is we don't sit around with earphones because there's no way you could do that to keep tabs on that many channels. So that's why you see all the computers here. They're actually doing the listening.
+Well, okay, fair enough. She might have been able to do it with one channel, but you know, we figured that's a bit of a long shot. So that's why we try and monitor as many channels as we can. Twenty-eight million's not a magic number or anything. It just happens to be the number that this equipment can handle. But the consequence of that is we don't sit around with earphones because there's no way you could do that to keep tabs on that many channels. So that's why you see all the computers here. They're actually doing the listening.
 
 [00:47:14] Art Bell:  
 Well, you're not going to believe this, and you never know what has happened. But guess what's come up on the SETI Cam.
@@ -662,7 +662,7 @@ Yeah, it's a small island. This island's maybe 100 by 60 miles or something, and
 Right, right, but but still, the jungle, where the houses are not, you are in that country. It's tropical.
 
 [00:50:59] Seth Shostak:  
-We are. We're in a part of the country that sort of, it's sort of a puckmarked topography. A bunch of hills here. See, Puerto Rico is just a bit of limestone, some of some ocean bottom that's been tilted up because of you know tectonic activity, and so you got this sea bottom topography, if you will, that gets washed away. It's just limestone gets washed away by rain. So you got all these hills here, and you know about 40 years ago, somebody was flying over these hills in a private airplane. They looked down and they said, you know, there's one valley down there that's pretty much a perfect bowl, and if we just cover that bowl with chicken wire, we'd have one heck of an antenna.
+We are. We're in a part of the country that sort of, it's sort of a pockmarked topography. A bunch of hills here. See, Puerto Rico is just a bit of limestone, some of some ocean bottom that's been tilted up because of you know tectonic activity, and so you got this sea bottom topography, if you will, that gets washed away. It's just limestone gets washed away by rain. So you got all these hills here, and you know about 40 years ago, somebody was flying over these hills in a private airplane. They looked down and they said, you know, there's one valley down there that's pretty much a perfect bowl, and if we just cover that bowl with chicken wire, we'd have one heck of an antenna.
 
 [00:51:42] Art Bell:  
 Covering covering the bowl with chicken wire. is that in fact because when you look at the Arecibo dish, it looks like more than chicken wire. It looks like it has. It looks solid.
@@ -1079,10 +1079,10 @@ And just blast out near hydrogen and see what happens. What is the argument? Act
 All right. All right.
 
 [01:17:22] Art Bell:  
-Stay right there. Seth Shostak is my guest, and again, I'll have him go over his background for you. But he heads SETI, that program that you saw in the movie Contact, and he's down in Arecibo right now, sitting inside the control room. You can actually see his picture live, if not too many of you go see it at once on my website. To scroll down into the guest area, you'll see Seth Shostak's name and you'll see the webcam link listed. So use it sparingly, but do by all means go take a look. From the High Desert, I'm Art Bell, and this is Coast to Coast AM.
+Stay right there. Seth Shostak is my guest, and again, I'll have him go over his background for you. But he heads SETI, that program that you saw in the movie Contact, and he's down in Arecibo right now, sitting inside the control room. You can actually see his picture live, if not too many of you go see it at once on my website. Just scroll down into the guest area. You'll see Seth Shostak's name and you'll see the webcam link listed. So use it sparingly, but do by all means go take a look. From the High Desert, I'm Art Bell, and this is Coast to Coast AM.
 
 [01:20:00] Art Bell:  
-We've got the real McCoy with us this morning. Seth Shostak is at Arecibo. You can see him there on a webcam if you want to. Up on my webpage right now, you can actually see him live in Arecibo. talk a little bit in a moment why we're not marshaling billions of watts on this giant, giant dish, this dish on steroids, and calling others. All right. Actually, before we ask the big billion watt question here, we've got Seth Shostak from Arecibo in Puerto Rico on the line with us, and we've got video pictures refreshing now every two minutes. thank goodness, it's working again on the website. It's amazing. It's really kind of cool to be able to sit here and watch Seth. But a couple of things I want to get to first before the billion watt question. It's this. Somebody just sent this, and he says, "I, you know, I saw this in a cartoon some years ago. It was simply two Native Americans standing on a beach. One says, ' We have watched the horizon for many moons and seen no smoke signals. We are alone in the universe.' And the camera, I guess, pans back. Barely visible on the horizon is the mast of an approaching ship." I thought that was kind of cute.
+We've got the real McCoy with us this morning. Seth Shostak is at Arecibo. You can see him there on a webcam if you want to. Up on my webpage right now, you can actually see him live in Arecibo. We're going to talk a little bit in a moment why we're not marshaling billions of watts on this giant, giant dish, this dish on steroids, and calling others. All right. Actually, before we ask the big billion watt question here, we've got Seth Shostak from Arecibo in Puerto Rico on the line with us, and we've got video pictures refreshing now every two minutes. thank goodness, it's working again on the website. It's amazing. It's really kind of cool to be able to sit here and watch Seth. But a couple of things I want to get to first before the billion watt question. It's this. Somebody just sent this, and he says, "I, you know, I saw this in a cartoon some years ago. It was simply two Native Americans standing on a beach. One says, ' We have watched the horizon for many moons and seen no smoke signals. We are alone in the universe.' And the camera, I guess, pans back. Barely visible on the horizon is the mast of an approaching ship." I thought that was kind of cute.
 
 [01:21:45] Seth Shostak:  
 Well, we're hoping to see those masts pretty soon.
@@ -1097,7 +1097,7 @@ Well, it's a it's a long and fairly tedious story, so I'll just give you the thr
 Very.
 
 [01:23:07] Seth Shostak:  
-Well, then in 1980, I think it was either 80 or 81. This this woman who was sitting behind me, Jill Tarter, happened to come the university I was working at in Europe. 81, she says. Okay, just for a couple of months, and you know that's what she did for a living, listening, trying to eavesdrop on the aliens. And so we put together an experiment there in Holland to to do a very simple SETI experiment where we looked at the the center of our galaxy, and that's what got me started in this. And something like 10 years later, when I moved to California, I got a phone call from the SETI Institute, and they said, "Are you interested in a job here?" So that's more or less the way it went.
+Well, then in 1980, I think it was either 80 or 81. This this woman who was sitting behind me, Jill Tarter, happened to come to the university I was working at in Europe. 81, she says. Okay, just for a couple of months, and you know that's what she did for a living, listening, trying to eavesdrop on the aliens. And so we put together an experiment there in Holland to to do a very simple SETI experiment where we looked at the the center of our galaxy, and that's what got me started in this. And something like 10 years later, when I moved to California, I got a phone call from the SETI Institute, and they said, "Are you interested in a job here?" So that's more or less the way it went.
 
 [01:23:48] Art Bell:  
 So you began working for SETI, not at the top, but no doubt, I don't know, rebooting computers or something.
@@ -1295,7 +1295,7 @@ Even.
 All right,
 
 [01:32:58] Seth Shostak:  
-All right. So that's you know not such a small number. Now, the thing is that they're going to be, you know, astronomers on some of those planets who are going to be interested in studying the center of our Milky Way galaxy because it's a very interesting place.
+All right. So that's you know not such a small number. Now, the thing is that there are going to be, you know, astronomers on some of those planets who are going to be interested in studying the center of our Milky Way galaxy because it's a very interesting place.
 
 [01:33:11] Art Bell:  
 Oh, oh!
@@ -2018,7 +2018,7 @@ Some people
 Were.
 
 [02:15:09] Seth Shostak:  
-But the interesting thing was, about six or eight hours into this, I got a call from one of the science writers at the New York Times, and he said, "Hi, Seth. Understand you guys are following an interesting signal. You want to tell me about it?" Now, I think that's interesting because, although the feds never showed any interest in this, the New York Times sure did.
+But the interesting thing was, about six or eight hours into this, I got a call from one of the science writers at the New York Times, and he said, "Hi, Seth. I understand you guys are following an interesting signal. You want to tell me about it?" Now, I think that's interesting because, although the feds never showed any interest in this, the New York Times sure did.
 
 [02:15:30] Seth Shostak:  
 And what we told them was, "Well, look, you know, everything we found so far has been interference. So, you know, we'll call you back in a couple of hours." And as it turned out, within a couple of hours, we began to get suspicious that this was the SOHO satellite, which it turned out to be. But the bottom line are two two lessons came out of this. One, you can be sure that the media will know about this before anybody else. And two, when you find a signal, it isn't like in Contact or any of the other movies where suddenly from one moment to the next, it's an aha, we got it.
