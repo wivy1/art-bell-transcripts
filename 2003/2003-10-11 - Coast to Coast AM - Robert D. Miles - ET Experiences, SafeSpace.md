@@ -596,7 +596,7 @@ And she was the most, I would have to say, the most real thing that I had ever. 
 [00:57:20] Art Bell:  
 Yes,
 
-[00:57:20] Unknown Speaker 1:  
+[00:57:20] Art Bell:  
 I am.
 
 [00:57:21] Robert D. Miles:  
@@ -1805,7 +1805,7 @@ The worst, but they can also prepare for the better. I mean, what people out the
 [02:07:26] Art Bell:  
 Well, maybe, Maybe you have not you have not yet convinced me that you have the answers. You you you sort of like a politician, Robert, who I don't know has it's like you know the promises, a chicken in every basket, and it sounds so good. The world will get together and we'll all live together and make you know food that is grown in just the right way and eat right and do all the rest of this sort of stuff. But I don't know. I just don't know. We'll be back.
 
-[02:08:14] Unknown Speaker 2:  
+[02:08:14] Unknown Speaker 1:  
 Find
 
 [02:09:07] Ross Mitchell:  
