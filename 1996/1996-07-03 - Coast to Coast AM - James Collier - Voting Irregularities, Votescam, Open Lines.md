@@ -233,10 +233,10 @@ Well, now wait a minute. They're all forgeries.
 I mean, we went back to the the handwriting analyst to throw us off.
 
 [00:18:11] Art Bell:  
-Yeah. How how was it determined? Just because there were no messy marks, that determines it to be a forgery. How do
+Yeah. How how was it determined? Just because there were no messy marks, that determines it to be a forgery. How do you?
 
 [00:18:19] James Collier:  
-You? Yeah, because no, not a fiber was broken on the paper with the pointed lead pencil, and
+Yeah, because no, not a fiber was broken on the paper with the pointed lead pencil, and
 
 [00:18:27] Art Bell:  
 Okay. Then how was the the the lead? It was a lead pencil. How was it transferred to the paper?
@@ -245,10 +245,10 @@ Okay. Then how was the the the lead? It was a lead pencil. How was it transferre
 Ah, well, wait. All right.
 
 [00:18:36] Art Bell:  
-All
+All right.
 
 [00:18:37] James Collier:  
-Right. I really hate to give all this away, but we're going to do it here. We go back to the handwriting analyst about a year or so has passed now to get to this point because you know it was a real struggle because we didn't know where to go. I mean, you don't know what to do. You know, you got the tiger by the tail, but you don't know what to do with it.
+I really hate to give all this away, but we're going to do it here. We go back to the handwriting analyst about a year or so has passed now to get to this point because you know it was a real struggle because we didn't know where to go. I mean, you don't know what to do. You know, you got the tiger by the tail, but you don't know what to do with it.
 
 [00:18:56] Art Bell:  
 So you've got a cop saying, " Yeah, they're forgeries." You've got a handwriting expert saying, " No, they're not."
@@ -1915,16 +1915,16 @@ Yeah, have a good morning.
 I want to tell you a story about New Orleans.
 
 [01:35:49] Art Bell:  
-All
+All right.
 
 [01:35:49] James Collier:  
-Right, and on December third, this last primary, the primary is the twenty first, three weeks before the election. Supervisor was found in the alley with a bullet in his head behind a dumpster. A woman named Sue Bernecker was running against the election supervisor's uncle. His name was Nick Giambelluca, seventy years old councilman in in Jefferson Parish. He would fall asleep at council meetings. Sue was real popular. Polls showed she couldn't lose. Forty one years old, and and so on election night she loses, and she goes down after the election, and she videotapes the computers in the warehouse, and she pushes a button, and and it votes for her. She can tell because there's a liquid crystal display about thigh high that no one would ever look at, and she didn't either until she scanned the machine with the camera, and then she pushed it four times. It voted for her. The fifth, sixth, seventh, and eighth, it voted for Nick Giambelluca. His his nephew Anthony Giambelluca was found with a bullet in his head.
+And on December third, this last primary, the primary is the twenty first, three weeks before the election. Supervisor was found in the alley with a bullet in his head behind a dumpster. A woman named Sue Bernecker was running against the election supervisor's uncle. His name was Nick Giambelluca, seventy years old councilman in in Jefferson Parish. He would fall asleep at council meetings. Sue was real popular. Polls showed she couldn't lose. Forty one years old, and and so on election night she loses, and she goes down after the election, and she videotapes the computers in the warehouse, and she pushes a button, and and it votes for her. She can tell because there's a liquid crystal display about thigh high that no one would ever look at, and she didn't either until she scanned the machine with the camera, and then she pushed it four times. It voted for her. The fifth, sixth, seventh, and eighth, it voted for Nick Giambelluca. His his nephew Anthony Giambelluca was found with a bullet in his head.
 
 [01:36:52] Art Bell:  
-Well, you
+Well, you know,
 
 [01:36:53] James Collier:  
-Know, and then wait. So she goes twenty machines, same thing. She takes it to the TV stations. They play it. The newspaper, The Times-Picayune, wouldn't write a word. Nor would they write that Anthony Giambelluca was found dead with a bullet in his head, and no investigation. And she sues, and the judge she gets in normal rotation is taken off the case. A fixing judge is put in. He dismisses the case in five minutes.
+And then wait. So she goes twenty machines, same thing. She takes it to the TV stations. They play it. The newspaper, The Times-Picayune, wouldn't write a word. Nor would they write that Anthony Giambelluca was found dead with a bullet in his head, and no investigation. And she sues, and the judge she gets in normal rotation is taken off the case. A fixing judge is put in. He dismisses the case in five minutes.
 
 [01:37:19] Art Bell:  
 If all you're saying is true, or even a healthy portion of it, aren't you worried you're going to be found with a bullet in back of your head?
