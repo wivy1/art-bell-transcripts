@@ -1563,37 +1563,37 @@ It has to do with the fact that you're working for the Antichrist. It's in your 
 [01:55:12] Art Bell:  
 All right. Well, I appreciate that clarification. Thank you. So, wildcard line, you're on the air. Hello. Hold a second. Hello.
 
-[01:55:22] Caller 29 (Charlie):  
+[01:55:22] Caller 29 (Charlie Liberal):  
 Yeah, Charlie, liberal in California.
 
 [01:55:25] Art Bell:  
 Mm.
 
-[01:55:25] Caller 29 (Charlie):  
+[01:55:25] Caller 29 (Charlie Liberal):  
 You know something? I am honestly sick and tired of listening to these extremist people calling in, defending the Montana types. You know something, Mike. One of my heroes was a guy named William Tecumseh Sherman. I don't know if you're familiar with that, but he was an individual in time of the Civil War who understood the fact that when when the government is threatened with violence, that you have to react violently. I do not believe that any government can stand that allows people to snub their nose at it for two months.
 
 [01:56:04] Art Bell:  
 I don't
 
-[01:56:05] Caller 29 (Charlie):  
+[01:56:05] Caller 29 (Charlie Liberal):  
 Believe that.
 
 [01:56:06] Art Bell:  
 It is a legitimate problem. I agree.
 
-[01:56:10] Caller 29 (Charlie):  
+[01:56:10] Caller 29 (Charlie Liberal):  
 Well, I think you know, as far as if a person wants to carry signs and whatever and complain about the government-that's fine. But when individuals start saying, you know, something, we're going to take up, we're going to take up arms and we're going to start doing violent things against the government, I don't think there's any government that can stand that. In China, you start doing something like that, these guys in China, what would happen is that they'd all have a bullet in their head and their families would be charged for the price of the bullet.
 
 [01:56:36] Art Bell:  
 Yes.
 
-[01:56:36] Caller 29 (Charlie):  
+[01:56:36] Caller 29 (Charlie Liberal):  
 And that's what some people who sit out here and say this country compare it to Adolf Hitler's Germany and say we're losing all our freedom. They don't understand that there's not a country on this planet that would put up with that kind of crap for two months.
 
 [01:56:50] Art Bell:  
 On the other hand, we are not China, Charlie, and they have not committed. You know, this is not Waco. There have not been federal officials or anybody else killed as of yet, so there's not a capital offense involved.
 
-[01:57:02] Caller 29 (Charlie):  
+[01:57:02] Caller 29 (Charlie Liberal):  
 Well, don't get me wrong when I say this, but I honestly think that there are some societies that are that people think of freedom as being the ultimate good, and I think of you know certainly we don't want to be a totalitarian society. I don't believe that, and certainly it comes to the Fourth Amendment, I back that. But I honestly believe that that there are some areas that when you allow too much quote unquote freedom, that it that it hurts society rather than helping it, and I think this is one particular area where where a society needs to tighten up on that. I think we had done that in the 18 in the 1840s and 1850s, there would not have been a civil war, and I think we need to understand that when when people start suggesting violence against the government, that that's when any type of government needs to to lay down the law. And I know a lot of people out there go who who will resent that, but that's the honest to goodness truth. And it's playing out right now. The government's sitting back, saying, "Well, you know, we don't want to do anything because we don't want to get these people upset." I don't give a damn if they're upset or not, to tell you the truth.
 
 [01:58:07] Art Bell:  
