@@ -355,7 +355,7 @@ That's true.
 [00:37:39] Bruce Goldberg:  
 And so that doesn't cause the space-time continuum to go into some sort of like a reverse zit here. I mean, people still people still go on. But let me show you one of the things that I think both you may relate to this as well as I'm sure your listeners will, is the idea of a lot of these events like progressions and regressions and out-of-body experiences, etc., are preceded by dreams.
 
-In in the case that was made into the movie The Search for Grace, my new book, this was a woman who was murdered by the same man 20 times in 46 lives. And when she came to see me, she was getting these nightmares, these these literally post-traumatic stress disorders type of nightmares of being murdered by a man looking differently, but she realized or felt it was the same person. When she went through all these exotic experiences and went and was able to remove this this this karmic bond, if you will, this negative karmic trade and karmic debt, if you will, and she was able to break off this relationship.
+In in the case that was made into the movie The Search for Grace, my new book, this was a woman who was murdered by the same man 20 times in 46 lives. And when she came to see me, she was getting these nightmares, these these literally post-traumatic stress disorders type of nightmares of being murdered by a man looking differently, but she realized or felt it was the same person. When she went through all these exotic experiences and went and was able to remove this karmic bond, if you will, this negative karmic trade and karmic debt, if you will, and she was able to break off this relationship.
 
 Just before doing that, she had dreams of herself being murdered by him in her current life. Had she not have ended that relationship, and literally had she not have done this, I don't take credit for this case. It's really hers. I only train patients to do their thing. You know, but she had literally had she not had done that, she probably would have been murdered. He tried to murder her on three different occasions. It was a very, very exotic case. But my point here was that she was able to change her future by having some sneak previews by dreams, but also by being able to literally raise the quality of her own soul's energy by using the very simple techniques that we use.
 
@@ -417,7 +417,7 @@ Right. What that is is basically it's a conscious remnant of an out-of-body expe
 But wait a minute, you're changing the story on me midway here. You're saying now, first you said all dreams are basically random synapses firing. Now you're saying all dreams are out-of-body experiences.
 
 [00:42:50] Bruce Goldberg:  
-Oh yes, well they both. One is not necessarily a problem with the other. I mean, out-of-body experience it simply means that when you're dreaming, the soul, the subconscious mind, the spirit is leaving the physical body, and when it enters into it, the synapses that you're referring to, the firing of synapses and the the the hypothalamus and all the the storage of memories, etc., are simply just retrieving what you did when you took your little trip out of the body. I mean, that that's part of the system.
+Oh yes, well they both. One is not necessarily a problem with the other. I mean, out-of-body experience it simply means that when you're dreaming, the soul, the subconscious mind, the spirit is leaving the physical body, and when it enters into it, the synapses that you're referring to, the firing of synapses and the hypothalamus and all the the storage of memories, etc., are simply just retrieving what you did when you took your little trip out of the body. I mean, that that's part of the system.
 
 [00:43:15] Art Bell:  
 Wow.
@@ -749,7 +749,7 @@ Right now, most people will grow out of it.
 
 However, some people have other remnants of that. For example, I used to date this young lady who would call me at three o'clock in the morning. Sometimes I was actually up, and she wouldn't have any idea what the call was about. She had no. She would talk and very intelligent. She was very bright. She very articulate, and she would say, "Listen, I'll see you tomorrow." And then I would say, "See, how come you called me three o'clock?" And she goes, "I didn't call you three o'clock. I swear I didn't." She would swear in a Bible that she didn't call me, and in fact she did. 
 
-So this is a form of an adult form of of of somnambulism, as they would call it. 
+So this is a form of an adult form of somnambulism, as they would call it. 
 
 But basically, these deeper dreams. Is there something else you're trying to make out? Obviously, you're having very deep dreams. I don't doubt that. But is there anything else going on that? I mean, you would know if you slept walk because you would have like your feet would be dirty or you'd be cold.
 
@@ -917,7 +917,7 @@ A light people regression is actually a very almost like a sensor type of regres
 All right, what, what - I'm sorry, we're very short on time, about twenty seconds. What are the - who are the light people? What are you talking about?
 
 [01:14:35] Bruce Goldberg:  
-The light people basically are extraterrestrials, if you will, who actually came to the Earth, who actually created the karmic cycle. What they did was they they they inhabited the physical body of of man before there was Homo sapiens, and actually did a lot of nasty things which caused them to be trapped in the physical body, namely their energy, and that's why we have a karmic cycle. Well, that's that's credible among others is considered to be one of the sources.
+The light people basically are extraterrestrials, if you will, who actually came to the Earth, who actually created the karmic cycle. What they did was they inhabited the physical body of of man before there was Homo sapiens, and actually did a lot of nasty things which caused them to be trapped in the physical body, namely their energy, and that's why we have a karmic cycle. Well, that's that's credible among others is considered to be one of the sources.
 
 [01:14:58] Art Bell:  
 All right, that's it. We're out of time for this hour. We'll be back with Dr. Bruce Goldberg. Boy, I'm glad I'm I've asked. We'll we'll come back and talk more about the light people in a moment. This is CBC. Five
@@ -1191,7 +1191,7 @@ The ones that may not agree with me or don't have my experience and deal with mo
 There is, however, a lot more building respect for people now in your field than there used to be, isn't there?
 
 [01:36:04] Bruce Goldberg:  
-Oh sure. Well, you have like you have people like Ray Moody and John Mack, with physicians. You have myself. You have Kenneth Ring, a psychologist, University of Connecticut. You have people, the Elisabeth Kübler-Rosses, and you have many people with real degrees and and and and a lot to lose. See, we have a lot to lose if we're doing something strange. With all due respect to people like the Shirley MacLaines or other actresses who write books, they don't really have a tremendous amount to lose when it comes to licenses and the practices and things like that. Whereas we as professionals do.
+Oh sure. Well, you have like you have people like Ray Moody and John Mack, with physicians. You have myself. You have Kenneth Ring, a psychologist, University of Connecticut. You have people, the Elisabeth Kübler-Rosses, and you have many people with real degrees and a lot to lose. See, we have a lot to lose if we're doing something strange. With all due respect to people like the Shirley MacLaines or other actresses who write books, they don't really have a tremendous amount to lose when it comes to licenses and the practices and things like that. Whereas we as professionals do.
 
 More importantly, what's really important on my level here, I feel, is not just my own credibility and my colleagues, which is which is very high, thank goodness. But more importantly, the scientific backup of what we're dealing with is very important.
 
@@ -1259,7 +1259,7 @@ Why do we need it? You mean?
 No. Why do we leave them to begin?
 
 [01:39:37] Bruce Goldberg:  
-Well, you know, I mean, the reason is very simply I described before about the extraterrestrial concept about the idea of these light people playing around with human bodies. Unfortunately, human nature, being what it is, has a tendency to kind of like do things that it's not supposed to do. And if you look around with with with with pollution of the environment and and all kinds of medical things and using drugs, abusing drugs, we simply have a tendency to kind of like go astray.
+Well, you know, I mean, the reason is very simply I described before about the extraterrestrial concept about the idea of these light people playing around with human bodies. Unfortunately, human nature, being what it is, has a tendency to kind of like do things that it's not supposed to do. And if you look around with pollution of the environment and and all kinds of medical things and using drugs, abusing drugs, we simply have a tendency to kind of like go astray.
 
 [01:40:03] Art Bell:  
 All right. Put another way, a short way, free will.
@@ -1338,7 +1338,7 @@ Yeah, he gave his explanation of God. What does explanation of the devil?
 All right.
 
 [01:42:34] Bruce Goldberg:  
-Well, the devil really, you know, we don't really have any evidence of a devil other than certain reports and things of theological nature. Basically, what the devil could represent is the negative thoughts people have when they read too many newspaper articles that are negative, or when they watch the eleven o'clock news too many times, or just listen to the naysayers that say the world's going to end and the sky is going to fall and all that kind of stuff. The devil really doesn't exist. The the the God concept does exist as perfect energy, but I'm not a believer in the demonic aspects or the devil. I've never seen it.
+Well, the devil really, you know, we don't really have any evidence of a devil other than certain reports and things of theological nature. Basically, what the devil could represent is the negative thoughts people have when they read too many newspaper articles that are negative, or when they watch the eleven o'clock news too many times, or just listen to the naysayers that say the world's going to end and the sky is going to fall and all that kind of stuff. The devil really doesn't exist. The God concept does exist as perfect energy, but I'm not a believer in the demonic aspects or the devil. I've never seen it.
 
 Even the attached entities that I work with with my patients, who've you know not been very nice to them, but they haven't made them spit up split pea soup and they haven't taken their soul away and they haven't put them into some dungeon of of hell for eternity. I have not seen any evidence of that. So to me, the devil is is just in in your mind if you allow it to be, or if you happen to watch old Flip Wilson Flip Wilson TV shows, you know.
 
