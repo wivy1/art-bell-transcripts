@@ -131,7 +131,7 @@ I'm in Seattle.
 Oh, you're in Seattle. I'm hearing stories about snow piled up as it never has been.
 
 [00:18:17] John Hogue:  
-I've never seen this way. People who live their lifetimes heard. First, yesterday we're talking about the 50 years ago, now people are saying we've never reported it. I mean, we had like two feet of snow. It's there the the freeways are rivers because we also had about an inch and a half to two inches that has nowhere to go, so it's floating on top of the snow.
+I've never seen it this way. People who live their lifetimes heard. First, yesterday we're talking about the 50 years ago, now people are saying we've never reported it. I mean, we had like two feet of snow. It's there the the freeways are rivers because we also had about an inch and a half to two inches that has nowhere to go, so it's floating on top of the snow.
 
 [00:18:34] Art Bell:  
 And I guess a new one's coming in, so it's just it's ridiculous. All right, John, hold on. We're at the top of the hour, and we will talk about the seven final deadly.
@@ -409,7 +409,7 @@ While we don't have a cold war to worry about, we sure do have terrorism to worr
 Well, I expect that where we had in the 70s and 80s the politics of oil, we're going to have a new political world by the 2020s, where China will fill the void left by the Soviet Union. We'll have two superpowers again, and China will use its alliances with the Middle Eastern OPEC nations to counterbalance America's use of wheat as a political weapon when there's no more food. So, if there is a global situation by 2010 or 20s, you will see this. This this will be the the weapons that are used to wage in a world balance of power.
 
 [00:53:15] Art Bell:  
-I surely believe that, John. I took a trip to China, to Hong Kong, and then up into the economic areas, and then finally up into Canton. And John, what I saw in China will haunt me for the rest of my life. I saw economic activity that would remind one of the old industrial United States, only on a scale that boggles your mind. The people in this country and the world have no idea what's coming with China, no idea at all. And the only way to know is to go and see it for yourself. John, hold on. We'll be back with you in a moment. John Hogue, Edgar Cayce, and combines it with as many as eighty-nine. more, and we'll get back to John Hogue in a moment.
+I surely believe that, John. I took a trip to China, to Hong Kong, and then up into the economic areas, and then finally up into Canton. And John, what I saw in China will haunt me for the rest of my life. I saw economic activity that would remind one of the old industrial United States, only on a scale that boggles your mind. The people in this country and the world have no idea what's coming with China, no idea at all. And the only way to know is to go and see it for yourself. John, hold on. We'll be back with you in a moment. John Hogue, Edgar Cayce, and combines it with as many as 89 more, and we'll get back to John Hogue in a moment.
 
 In Snow Country, Seattle, John, I could read you many, many, many thankful and good faxes, but instead I will challenge you with one that I received that is not complimentary.
 
