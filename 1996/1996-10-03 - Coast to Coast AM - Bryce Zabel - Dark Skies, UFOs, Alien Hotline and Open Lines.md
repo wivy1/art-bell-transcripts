@@ -2120,7 +2120,7 @@ This is Terry from Memphis.
 Yes, sir.
 
 [02:12:31] Caller 22 (Terry):  
-Yes, I called to talk to you for what you can talk about the your arts parts.
+Yes, I called to talk to you for what you can talk about the your Art's Parts.
 
 [02:12:37] Art Bell:  
 Yes.
