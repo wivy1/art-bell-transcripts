@@ -205,7 +205,7 @@ More global warming. That's the plan. All right, all right. Take care.
 [00:20:01] Art Bell:  
 Yeah, we all better take care. There is a great plan for you. More oil, and I forget the percentage of that we are now dependent on the Middle East for oil, but it's way, way up there. If you think we were dependent in the '60s, man, you ought to take a look at what the percentage- 60%, maybe a little bit better than that, something like that. We're really dependent. And if they get angry, they can cut us off, and we'll be sleeping in another bed.
 
-[00:21:48] Ross Mitchell:  
+[00:21:48] Ross Mitchell (recording):  
 Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:22:22] Art Bell:  
@@ -967,7 +967,7 @@ Per kit. That's really good. All right, hold on. We'll be right back. My guests 
 [01:02:58] Maggie (recording):  
 Wanna take a ride?
 
-[01:03:07] Ross Mitchell:  
+[01:03:07] Ross Mitchell (recording):  
 Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:03:41] Art Bell:  
@@ -1642,7 +1642,7 @@ I wish I could figure out what it is about this song that haunts me so. It's rea
 [01:45:20] Maggie (recording):  
 Wanna take a ride?
 
-[01:45:24] Ross Mitchell:  
+[01:45:24] Ross Mitchell (recording):  
 Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295, and to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:46:00] Art Bell:  
@@ -2446,7 +2446,7 @@ All right, I'll tell you what. I will consider having them back on. I still have
 [02:26:20] Maggie (recording):  
 Wanna take a ride?
 
-[02:26:32] Ross Mitchell:  
+[02:26:32] Ross Mitchell (recording):  
 Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:27:16] Art Bell:  
