@@ -939,10 +939,10 @@ We appreciate giving us the opportunity.
 [02:04:29] Art Bell:  
 All right, to both of you, thank you, and we will look forward to doing it again.
 
-[02:04:32] Unknown Speaker 5:  
+[02:04:32] Don Savage:  
 Thank you, sir.
 
-[02:04:35] Unknown Speaker 6:  
+[02:04:35] Unknown Speaker 5:  
 Okay, thank you, Art. Take care.
 
 [02:04:35] Art Bell:  
@@ -1443,7 +1443,7 @@ Right.
 [02:39:44] Caller 13:  
 Some of the stellar and currently the plans for it to land are somewhere in a deserted area in southern Nevada.
 
-[02:39:52] Unknown Speaker 7:  
+[02:39:52] Unknown Speaker 6:  
 Figures.
 
 [02:39:53] Caller 13:  
