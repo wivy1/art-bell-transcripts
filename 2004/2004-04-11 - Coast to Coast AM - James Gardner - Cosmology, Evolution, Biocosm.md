@@ -686,10 +686,10 @@ And you mentioned SETI, I guess, right?
 Oh yes, yes, and one of the implications of the theory is that the origin, the arising of life, should be a relatively robust phenomenon in our cosmos. That it is a life-friendly cosmos, and it should yield life and eventually intelligence in a fairly routine way, which we will eventually be able to discover.
 
 [00:55:16] Art Bell:  
-SETI has been at work many years now, and of course, I've interviewed those who do all that many times. And
+SETI has been at work many years now, and of course, I've interviewed those who do all that many times.
 
 [00:55:24] James Gardner:  
-Seth wrote the foreword to my book.
+And Seth wrote the foreword to my book.
 
 [00:55:25] Art Bell:  
 Yes, well, we have not yet connected, not so much as one verifiable signal from anybody, anywhere, or anything. How do you digest that information?
