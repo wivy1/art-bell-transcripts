@@ -3103,7 +3103,13 @@ Well, thank you. We're a little different than what you hear on a lot of Canadia
 I'll tell you, we get a lot of boring conservative stuff up here in Canada, and the odd time I like to throw your name at some of these talk show hosts out here, it just rattles them up when they start squawking about it.
 
 [02:22:07] Art Bell:  
-I know. I know. Who cares? I appreciate it. Thank you.
+I know.
+
+[02:22:08] Caller 46 (Tim):  
+I know.
+
+[02:22:08] Art Bell:  
+Who cares? I appreciate it. Thank you.
 
 [02:22:10] Caller 46 (Tim):  
 All right.
