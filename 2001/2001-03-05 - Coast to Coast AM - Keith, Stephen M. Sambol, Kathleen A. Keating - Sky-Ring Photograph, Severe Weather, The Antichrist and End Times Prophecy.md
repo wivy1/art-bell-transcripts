@@ -494,7 +494,7 @@ Yeah.
 All right. Hold on a moment. We'll be right back to you. I'm Art Bell. This is Coast to Coast AM. Good morning. We're going to talk a little more about the weather. The weather happening right now. If you're in New England, I don't have to tell you about it, do I?
 
 [00:21:43] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295 to talk with Art on the toll free international line. Call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [00:22:25] Art Bell:  
 Good morning, everybody. This is one ride we're all on together once again. Stephen M. Sambol. He is a certified consulting meteorologist, certified by the American Meteorological Society in 1987. Stephen, welcome back.
@@ -2963,7 +2963,7 @@ Absolutely, and through nine o'clock tomorrow night, the study taking phone call
 All right, good enough, Kathleen. Hold on, stay right there. We're going to do one more hour, and there's certainly no shortage of calls. It's absolutely going berserk in here, and you might try to make it to her website too through hours. Keep checking. It will eventually get back up on her website. The name of the Antichrist, and who he works for. I'm Art Bell.
 
 [02:48:44] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295 to talk with Art on the toll free international line. Call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:49:57] Art Bell:  
 I wonder if we woke up in the morning and we found New York under, say, I don't know, six feet of snow. If that would be the same thing? No, probably not. She said New York would actually disappear. Back now to Kathleen Keating. That that noise seems appropriate for so many programs, and this one especially. Kathleen, if you're ready, we'll take some more calls.
