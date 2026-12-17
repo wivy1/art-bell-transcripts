@@ -347,7 +347,7 @@ But that's only the beginning of the pictographic story because that image has m
 
 Now that star, Venus, in the texts, in the mythological traditions, has a story to it. Let me just tell you what that story is, and we have to sort of fumble our way into this first because it is such a big subject, and it involves appearances or forms in the sky that we do not see today, and we have to sort of remember each step that we're reinterpreting ideas, we're reinterpreting language in terms of the literal meanings that these words had for the ancients. But that star in the center of the ancient sun god, pictographically, it has in the mythical traditions a story. That sun god dies, the golden age ends. This is true in ancient Mesopotamia and Egypt and throughout Mesoamerica.
 
-[00:44:26] Unknown Speaker 1:  
+[00:44:26] Dave Talbott:  
 He dies.
 
 [00:44:28] Dave Talbott:  
@@ -1247,7 +1247,7 @@ I didn't get it all. I got P.O. Box 538, Huntingdon, and I just need the rest.
 [01:52:51] Art Bell:  
 I think it's Huntingdon. Let me see. Pennsylvania.
 
-[01:52:56] Unknown Speaker 2:  
+[01:52:56] Unknown Speaker 1:  
 Pennsylvania.
 
 [01:52:57] Art Bell:  
