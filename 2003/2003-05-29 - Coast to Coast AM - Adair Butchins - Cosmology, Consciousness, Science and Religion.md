@@ -345,7 +345,7 @@ Thank you, sir.
 [00:41:35] Art Bell:  
 Take care. You send it to me. I'll look sure. And he's right. You know me and aviation. I had so much fun. I mean, that aerial photograph you see of the antennas one that I took in a helicopter and was so cool. They took the door off the helicopter. I said, "Come on, let's rock," and I'm leaning out the door with my digital camera and just having a blast. I do absolutely. He said the helicopter pilot, Captain Vic said, "Aren't you afraid? Aren't you afraid of doing that?" I said, "No, not at all. Why should I be afraid? I've you know, hung out of helicopters before." He's over there shaking his head. No big deal. I do. I love. If I could fly, if God had given us wings, I don't think I'd ever be on the ground. Yes, indeed. The history of aviation. I'm Art Bell. Stand right where you are.
 
-[00:43:56] Ross Mitchell:  
+[00:43:56] Ross Mitchell (recording):  
 From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [00:44:41] Art Bell:  
@@ -567,7 +567,7 @@ And then there are the initial conditions.
 [01:02:39] Art Bell:  
 But but again, but but going back to where you said that it's so common, at least numerically, it's going to be common as to be mediocre. I'm getting lost a little bit, so we'll take a break here and we'll come back. And I get lost easily. We'll try and make some sense out of this. We're a great mediocrity, but then there's a God. It does seem like who made us? He made us mediocre. He wouldn't have done that to us, would he? Or maybe his creation of life is just sort of a thing he does, you know, every other day or so. Another Earth, boom, over there. Another planet, boom, life. We'll be right back.
 
-[01:04:02] Ross Mitchell:  
+[01:04:02] Ross Mitchell (recording):  
 From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [01:05:36] Art Bell:  
@@ -1013,7 +1013,7 @@ No, because the whole of evolution depends upon cruelty and agony, really, doesn
 [01:44:47] Art Bell:  
 Oh, they're you know they're going to think you're a real heretic, you know, and they really are. Listen, hold on, we're at break point here. That's all right. They can think that of you. They thought that of many of my guests. That's all right. Good morning. I'm Art Bell, here for George, who's taken a couple of days off. He can use them. We'll be right back.
 
-[01:46:35] Ross Mitchell:  
+[01:46:35] Ross Mitchell (recording):  
 From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033. And west of the Rockies, call eight hundred. Ring the AT and T international operator and dialing toll free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [01:47:16] Art Bell:  
@@ -1422,7 +1422,7 @@ We're not expanding towards anything. We're just expanding, and it's rather diff
 [02:24:01] Art Bell:  
 Well, it's not obscure. It's very hard to grasp. Yes, it's very hard to grasp. But I don't know about obscure. All right, hold on, hold it right there, please. And I do. I'm trying my hardest too to grasp all of this. Always expanding and infinite, fascinating. I'm Art Bell. And assuming the sun lets us do it, we'll finish this program up tonight. We're really getting bombarded out there. That's the way things work sometimes. I'm Art Bell.
 
-[02:25:51] Ross Mitchell:  
+[02:25:51] Ross Mitchell (recording):  
 Premiere Radio Networks presents Coast to Coast AM with George Noory, and now filling in for George here's special guest host Art Bell.
 
 [02:26:00] Art Bell:  
