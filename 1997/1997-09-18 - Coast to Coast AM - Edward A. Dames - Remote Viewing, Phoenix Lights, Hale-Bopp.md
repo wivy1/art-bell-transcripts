@@ -1811,7 +1811,7 @@ Depend on it. I will do it.
 So our track record is good with regard to as you look on the website with regard to high visibility projects like the like murders and disasters, but we don't have much of a track record yet on future stuff.
 
 [02:41:15] Art Bell:  
-All right, hi Art. Ask Major Dames if he sees the government in Washington relocating elsewhere during this two to four year problem, Mad Max problem time.
+All right. "Hi, Art. Ask Major Dames if he sees the government in Washington relocating elsewhere during this two to four year problem, Mad Max problem time."
 
 [02:41:28] Edward A. Dames:  
 Don't have any information on that. That's not something we've targeted. Although we have looked at the death of a U.S. leader, and we really have concentrated on that. And that's as a result of let's say let's call it an act of God, natural causes.
