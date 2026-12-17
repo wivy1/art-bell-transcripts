@@ -1603,7 +1603,7 @@ Well, yeah, that could be. And like I say, you know, I'm sure they, you know, ba
 I appreciate your comments, sir. Thank you. How about the rest of you? Who do you think is more likely to get there first? The Terence McKennas or the NASA people? That that's like, well, I don't think I need to explain that question. Wildcard line, you're on the air. Good morning.
 
 [02:32:18] Caller 16:  
-KQMS, Southern California.
+KQMS, Redding, California.
 
 [02:32:19] Art Bell:  
 There she is.
@@ -1618,7 +1618,7 @@ I don't know.
 Just.
 
 [02:32:24] Art Bell:  
-I guess it's a. It's like a knee jerk reaction.
+I guess it's a. It's like a knee-jerk reaction.
 
 [02:32:26] Caller 16:  
 Okay. A pagan. Aren't? Didn't you tell me that you were Irish?
