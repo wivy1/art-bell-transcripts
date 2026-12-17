@@ -821,7 +821,7 @@ And two is keeping the questions open about what was happening to me and what th
 Interesting chronology. All right, stand by, Whitley. We're at the bottom of the hour again. My guest is Whitley Strieber. Boy, what an interview! If you want a copy of this, it's 1-800-917-4278. We'll be right back.
 
 [01:14:12] Ross Mitchell:  
-From the Kingdom of Nye, you're hearing [unclear: new member].
+From the Kingdom of Nye, you're hearing Dreamland.
 
 [01:14:12] Art Bell:  
 Back now to Whitley Strieber. What an interview! It has been a good one, Whitley. You're an easy interview. Whitley, the bigger picture for a second. You said eventually humans will, in effect, evolve past, perhaps even their physical bodies. How far are we from this kind of change?
