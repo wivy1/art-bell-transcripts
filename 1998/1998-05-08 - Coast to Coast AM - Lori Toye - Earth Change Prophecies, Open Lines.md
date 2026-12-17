@@ -1931,7 +1931,7 @@ There you go. Anyhow, this is the wheat capital of planet Earth. Kansas is habit
 Oh, I listen. I've driven through your state, and it's like it's the most incredible thing to drive through Kansas, and just for hundreds of miles and hundreds of miles, it's nothing but highway through wheat.
 
 [02:40:50] Caller 16:  
-You got it. Yeah. Well, Sumner County is the number one producing wheat county in the state of Kansas. Okay. So that gives you a clue. Okay. We consider forty-five bushels to the acre to be a really good crop. Last year, we didn't think we'd have a crop at all because we got a really late, hard freeze.
+You got it. Yeah. Well, Sumner County is the number one producing wheat county in the state of Kansas. Okay. So that gives you a clue. Okay. We consider 45 bushels to the acre to be a really good crop. Last year, we didn't think we'd have a crop at all because we got a really late, hard freeze.
 
 [02:41:06] Art Bell:  
 I remember the news stories.
