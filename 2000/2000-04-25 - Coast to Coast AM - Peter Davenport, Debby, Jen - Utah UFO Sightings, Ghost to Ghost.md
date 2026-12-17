@@ -1057,7 +1057,7 @@ Yeah, and you have a good day.
 [00:55:14] Art Bell:  
 You take care. I've got a little story about a little boy here too that I want you to hear in a minute. This is Ghost to Ghost, nothing but ghost stories all night long. I'm Art Bell. Stay right where you are.
 
-[00:57:00] Ross Mitchell:  
+[00:57:00] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Ghost to Ghost AM with Art Bell from the Kingdom of Nye.
 
 [00:57:36] Art Bell:  
@@ -1324,7 +1324,7 @@ I've got you. Thanks for the call, sir.
 [01:17:37] Caller 8:  
 Hey, you're welcome. Bye.
 
-[01:17:57] Ross Mitchell:  
+[01:17:57] Ross Mitchell (recording):  
 Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wildcard Line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:18:59] Art Bell:  
@@ -2017,7 +2017,7 @@ You too.
 [01:54:18] Art Bell:  
 You take care. That was a little much. A giant arm following you about, glowing eyes, a face, and all of that in a church. And that followed the story about the nuns, spirits trapped. All of this. I'm Art Bell, and this is Coast to Coast AM, or more likely, Ghost to Ghost AM. Ghost stories all night long. That's what we're doing. So if you have a really good one up in the class you've been hearing tonight, we're all ears.
 
-[01:55:29] Ross Mitchell:  
+[01:55:29] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:56:33] Art Bell:  
