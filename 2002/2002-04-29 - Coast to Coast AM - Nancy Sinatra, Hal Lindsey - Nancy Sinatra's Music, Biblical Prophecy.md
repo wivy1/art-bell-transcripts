@@ -44,7 +44,7 @@ I'm certain he is. Yes.
 Great.
 
 [00:08:45] Art Bell:  
-Anyway, he is named. I forget whether it was a granddaughter, a niece, or something was named.
+Anyway, he is named. I forget whether it was a granddaughter or a niece, or something was named.
 
 [00:08:53] Nancy Sinatra:  
 Granddaughter.
@@ -119,7 +119,7 @@ Thank you. You know what? Part of it is that the arrangements were classic. They
 That's right.
 
 [00:11:10] Nancy Sinatra:  
-Beautiful, lush arrangements. Billy Strange did most of them, some of them in the second collection, Nancy and Lee's second album, were written by a guy named Larry Muhoberac. Great name, huh?
+Beautiful, lush arrangements. Billy Strange did most of them, and some of them in the second collection, Nancy and Lee's second album, were written by a guy named Larry Muhoberac. Great name, huh?
 
 [00:11:25] Art Bell:  
 Yeah, great name.
@@ -230,7 +230,7 @@ Yeah.
 How many we lost and how many they lost, and it was just horrible.
 
 [00:17:04] Art Bell:  
-Well, anyway, you were mighty bright spot in the middle of all of that, and then all these years, and then boom, here's another CD. I mean, here we are. The night before the CD is going to get released.
+Well, anyway, you were a mighty bright spot in the middle of all of that, and then all these years, and then boom, here's another CD. I mean, here we are. The night before the CD is going to get released.
 
 [00:17:18] Nancy Sinatra:  
 That's well, it's called survival, Art. Listen, you're doing it too, you know.
@@ -278,7 +278,7 @@ Well, that's okay. I can see you could do that easily.
 Country is great. It's very cool stuff. You know, you get to express yourself a lot better, and you get to sing more. Rock, you don't sing as much. You kind of talk sing a little.
 
 [00:21:03] Art Bell:  
-How many with most of these records? How many takes does it usually get a take to get it done? Does it ever just pop out the first time and everybody said, "Okay, let's go"?
+How many with most of these records? How many takes does it usually take to get it done? Does it ever just pop out the first time and everybody said, "Okay, let's go"?
 
 [00:21:13] Nancy Sinatra:  
 That happened on this album, on "California Man" and "Cuando Calienta El Sol." Both of them, we did them live. I was in the booth with the engineer. And the band was in the studio. And that's not a good way to record a vocal because you hear you pick up all of the sounds in the booth.
