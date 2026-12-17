@@ -1999,4 +1999,10 @@ And it's my job to provide a forum, and I hope I've done that, Doctor. We are ou
 Well, I really enjoyed, as I always have, being on your show, and again, it is an honor to be with you, Art.
 
 [03:12:29] Art Bell:  
-Doctor, thank you. Good night. That's Professor Courtney Brown from Emory University, and as I just said, I guess my job is to provide a forum, and I hope we did that. Take what you've heard, advisedly, think it over, and make of it what you will. And I'm going to think very hard about it tomorrow night, Dr. Malachi Martin. Don't forget if you want a copy of this program, you can get it by calling 1-800-917-4278 from the High Desert. Good night.
+Doctor, thank you. Good night.
+
+[03:12:31] Courtney Brown:  
+Thank you.
+
+[03:12:31] Art Bell:  
+That's Professor Courtney Brown from Emory University, and as I just said, I guess my job is to provide a forum, and I hope we did that. Take what you've heard, advisedly, think it over, and make of it what you will. And I'm going to think very hard about it. Tomorrow night, Dr. Malachi Martin. Don't forget, if you want a copy of this program, you can get it by calling 1-800-917-4278. From the High Desert, good night.
