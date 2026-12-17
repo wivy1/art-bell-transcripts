@@ -797,7 +797,7 @@ Absolutely.
 All right, hold on, John. We're at the bottom of the hour. My guest is John Lear, and this is some pretty rough stuff tonight. But then again, that's what we do here, Coast to Coast AM. Good morning.
 
 [01:47:36] Ross Mitchell:  
-Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:48:11] Art Bell:  
 John Lear is here, and he'll be right back. Never fear, you will get an opportunity in the final hour tonight to speak with John Lear. Apala in Kansas City, Missouri writes, "Hey Art, John's hypothetical briefing was a trial balloon of the real briefing. Your answer should be yes. It's about time we all face the truth together. People will still believe in an overall God as the creator of the universe. Religions will adapt." What do you think about that, John? Religions will adapt.
