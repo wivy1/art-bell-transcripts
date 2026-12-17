@@ -1151,7 +1151,7 @@ I hope not too. I hope that some of our people in government, whoever the hell t
 Okay, let's say they didn't, just for the sake of the conversation, then that means that they're snapping up people for nefarious reasons, and we ought to damn well be shooting at them.
 
 [01:27:52] Robert O. Dean:  
-Well, I'll tell you, my own view is that this genetic monitoring system or program, whatever you wish to call it, has been going on for a hell of a long time. We've only begun just recently to start paying attention to it, and I have a great admiration for both Bud Hopkins and John Mack because those guys are right on top of what I know this story is all about, but it's a worldwide phenomenon. It's been going on for a very long time, and people are only now beginning to pay attention. Yes, it appears that some of these little gray dudes are going around up and taking samples of one thing or another,
+Well, I'll tell you, my own view is that this genetic monitoring system or program, whatever you wish to call it, has been going on for a hell of a long time. We've only begun just recently to start paying attention to it, and I have a great admiration for both Budd Hopkins and John Mack because those guys are right on top of what I know this story is all about, but it's a worldwide phenomenon. It's been going on for a very long time, and people are only now beginning to pay attention. Yes, it appears that some of these little gray dudes are going around up and taking samples of one thing or another,
 
 [01:28:33] Art Bell:  
 Impregnating women.
