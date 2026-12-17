@@ -187,7 +187,7 @@ These objects went over the Boston Globe, probably the building in Boston. They 
 [00:20:29] Art Bell:  
 Yeah. Well, this whole aspect of it, Peter, is a particularly interesting aspect, and that's why the Lear test, which I'm going to apply a little bit later in the program, I just couldn't resist. I mean, Peter Davenport, absolutely a voice for openness and release of information. He goes out and gathers witnesses like the ones you're hearing tonight. Why, my gracious! Somebody like that is just made for the John. What I'm going to call the Lear test. That ten minutes of test. From the high desert, I'm Art Bell and this is Coast to Coast AM, roaring through the night like a freight train. Stay right there.
 
-[00:22:26] Ross Mitchell:  
+[00:22:26] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:23:02] Art Bell:  
@@ -307,7 +307,7 @@ All right. I look forward to it. Yeah.
 [00:42:15] Art Bell:  
 Oh, good. He did not originally hear this, so this will be coming to him out of the cold, and it's my little surprise for Peter. But I thought that the test, the questions, the information John Lear had to give-it's only about ten minutes long-are so profound that Peter should put himself in the position of an elected leader. That's it, Peter. You've been elected, votes been cast, you're in office, and you're about to be told the truth, and it'll be your decision about whether to tell the American people or not.
 
-[00:43:33] Ross Mitchell:  
+[00:43:33] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell,
 
 [00:44:08] Art Bell:  
@@ -580,7 +580,7 @@ I think a lot of folks would. They're taking a gamble right now. Many people thi
 [01:24:54] Art Bell:  
 All right, all right, hold on, Professor. Professor Bart Kosko is my guest, and we're going to talk about all kinds of things, like heaven in a chip, like fuzzy logic, fuzzy engineering, and all of that. All of these things inherently are just about here. Live another ten or fifteen years and jump into a Pentium, maybe.
 
-[01:26:14] Ross Mitchell:  
+[01:26:14] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:27:17] Art Bell:  
@@ -838,7 +838,7 @@ That seems to be our comparative advantage.
 [01:46:24] Art Bell:  
 It does, Professor Kosko. Hold on, we'll be right back to you. We're talking about little bitty things, talking about nanotubes-they're coming fast, folks. I had no idea they were that close. Did you? Maybe I should have waited for the latest nano sets. From the high desert, this is Coast to Coast AM.
 
-[01:48:07] Ross Mitchell:  
+[01:48:07] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. And the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:48:41] Art Bell:  
@@ -1054,10 +1054,10 @@ And if you just look at the odds of the alternative. I said, it's really the onl
 [02:07:41] Art Bell:  
 Boy, all right. Hold it right there. We've got a rock an hour to do ahead. We'll get the audience involved. This is fascinating stuff.
 
-[02:07:52] Ross Mitchell:  
+[02:07:52] Ross Mitchell (recording):  
 Subscribe to After Dark. Call toll free 1-888-727-5505.
 
-[02:09:32] Ross Mitchell:  
+[02:09:32] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:10:08] Art Bell:  
@@ -1183,7 +1183,7 @@ And a narrow five to four court, surprisingly led by Justice Scalia, said no. Th
 [02:29:16] Art Bell:  
 All right, Professor, hold it right there. Actually, that's an interesting promo for tonight, tomorrow night's program, which is going to deal with bugs, secret ways to spy on you, and technology in that general area. And you're going to hear some amazing things tomorrow night. So that's good promo for that. In a moment, we'll begin to take calls for Professor, for the good professor. So, stay right where you are. I'm Art Bell. This is Coast to Coast AM.
 
-[02:30:59] Ross Mitchell:  
+[02:30:59] Ross Mitchell (recording):  
 Reach Art Bell in the Kingdom of Nye from West of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the Wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:31:35] Art Bell:  
