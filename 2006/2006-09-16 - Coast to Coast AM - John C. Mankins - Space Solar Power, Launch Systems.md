@@ -1487,4 +1487,7 @@ All right. Well, it has been an absolute pleasure having you here, John. We will
 It's my pleasure.
 
 [02:38:15] Art Bell:  
-Take care. That's John Mankins, 25 years with NASA and JPL. It has been a wonderful night, and I will look forward to seeing all of you tomorrow night, same time, same station. Is the way I think the expression goes. So even from the other side of the world, that's the way it works. I'm Art Bell. This is Coast to Coast AM. Night all.
+Take care. That's John Mankins, 25 years with NASA and JPL. It has been a wonderful night, and I will look forward to seeing all of you tomorrow night. "Same time, same station" is the way I think the expression goes. So even from the other side of the world, that's the way it works. I'm Art Bell.
+
+[02:38:32] Art Bell:  
+This is Coast to Coast AM. Night all.
