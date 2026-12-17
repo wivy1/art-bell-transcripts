@@ -843,7 +843,7 @@ Can I say something about the ghost video?
 Oh, the ghost video. Yes, go right ahead.
 
 [01:56:26] Caller 2:  
-You know, I definitely believe in ghosts and this sort of thing, but you know, I'm sorry to say, I think this one is definitely a fake. You'll notice that the ghost figure, as it comes like into focus and out of focus.
+You know, I definitely believe in ghosts and this sort of thing, but you know, I'm sorry to say, I think this one is definitely a fake. You'll notice that the ghost figure, as it comes, like, into focus and out of focus...
 
 [01:56:39] Art Bell:  
 Yes.
@@ -882,7 +882,7 @@ So it might be a human-like smudge on a windshield.
 That's what I think it is.
 
 [01:57:31] Art Bell:  
-All right, thank you very much. There's going to be a raging argument about that one. Believe me. It does appear to be a human figure, and it does appear to move from, you know, let me put it this way: if you were sitting in the car, it appears this thing comes out of the foliage on the right and crosses the road. It appears to float across the road and then come to the edge of and or disappear into foliage on the other side. But the thing that got me is it appears to change density as well. He explains that as a matter of focus of the camera. You never know. East of the Rockies, you are on the air. Good morning.
+All right, thank you very much. There's going to be a raging argument about that one, believe me. It does appear to be a human figure, and it does appear to move from... you know, let me put it this way: if you were sitting in the car, it appears this thing comes out of the foliage on the right and crosses the road. It appears to float across the road and then come to the edge of and or disappear into foliage on the other side. But the thing that got me is it appears to change density as well. He explains that as a matter of focus of the camera. You never know. East of the Rockies, you are on the air. Good morning.
 
 [01:58:21] Caller 3 (Judge Cal):  
 Hey, Art, how you doing? Ah, this is Judge Cal calling from New York City, listening to you on WABC.
@@ -897,13 +897,13 @@ Yes, sir. And I got a couple comments on the ghost as well as the face. And you 
 Okay.
 
 [01:58:36] Caller 3 (Judge Cal):  
-With the ghost video, the gentleman before is spot on. I am a freelance photographer as well as videographer, and I also do digital video editing. And if you'll notice in this clip, the clip duration is 10 seconds, 24 frames long.
+With the ghost video, the gentleman before is spot on. I am a freelance photographer as well as videographer. And I also do digital video editing. And if you'll notice in this clip, the clip's duration is 10 seconds, 24 frames long.
 
 [01:58:51] Art Bell:  
 Right.
 
 [01:58:51] Caller 3 (Judge Cal):  
-And if you have a pen, you can jot this down. At frame 26 is when the smudge on the window, which looks like just a bug spatter, if you ask me, comes into direct, clear focus, and it stays focused until one second and nine frames, and then goes back out of focus until eight seconds, three frames, stays in focus eight second eight seconds, fifteen frames, and it does this a couple times. Actually, it does it four times. And if you get yourself the QuickTime player or some other MPEG player and view still frames, you can see this.
+And if you have a pen, you can jot this down. At frame 26 is when the smudge on the window, which looks like just a bug spatter, if you ask me, comes into direct, clear focus, and it stays focused until 1 second and 9 frames, and then goes back out of focus until 8 seconds, 3 frames. Stays in focus 8 second... 8 seconds, 15 frames, and it does this a couple times. Actually, it does it four times. And if you get yourself the QuickTime player or some other MPEG player and view still frames, you can see this.
 
 [01:59:24] Art Bell:  
 And you're what we call a pixel person, by the way. But that's all right.
@@ -918,7 +918,7 @@ Yes. Might I pose a question?
 Certainly.
 
 [01:59:48] Art Bell:  
-Since you thought that it looks like a bug spatter, I believe you said. Mm-hmm. How were you to able? How were you able to understand what it was that we're all talking about?
+Since you thought that it looks like a bug spatter, I believe you said... Mm-hmm. How were you to able... how were you able to understand what it was that we're all talking about?
 
 [02:00:02] Caller 3 (Judge Cal):  
 What do you mean?
@@ -930,7 +930,7 @@ Well, I mean, if it didn't look like anything more than a bug spot.
 Well, because the way that cameras use the auto focus is they use sort of either sonar or infrared.
 
 [02:00:13] Art Bell:  
-No, no, no, no, sir. No, sir. But no, what I'm saying is, if you didn't recognize it when you saw this video yourself as the object of interest versus the other ones, your mind must have said to you, "Gee, that looks.
+No, no, no, no, sir. No, sir. But no, what I'm saying is, if you didn't recognize it when you saw this video yourself as the object of interest versus the other ones, your mind must have said to you, "Gee, that looks..."
 
 [02:00:26] Caller 3 (Judge Cal):  
 Oh, absolutely, yeah.
