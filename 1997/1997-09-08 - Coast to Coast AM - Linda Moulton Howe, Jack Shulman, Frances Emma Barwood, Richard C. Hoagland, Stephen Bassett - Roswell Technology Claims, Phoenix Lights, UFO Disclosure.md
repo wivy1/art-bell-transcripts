@@ -1073,16 +1073,34 @@ With the full media regalia, this petition was very carefully written to create 
 Yeah, you may, and we can get a link up if you'll give us a- oh yeah, good website.
 
 [02:39:32] Stephen Bassett:  
-Be happy to. Let me tell you the ways that you can get this petition. There's one really easy way, and that is that you can simply email one of these two addresses, and it'll be emailed back to you as an attachment. You can email Stargate International's email, which is `stargate@rtd.com`, and one of Bob and Cecilia's tireless volunteers will email you back a Word 6.0 attachment so that you can then take that document, print it, copy it, distribute it further, or even pass it out by email to other people. Or you can email me at paradigmrg, P-A-R-A-D-I-G-M-R-G, @`aol.com`, and I will be happy to send out an attachment. But it's turning up elsewhere. Microsoft Network, the Internet wing of the growing Microsoft media empire, which is non-trivial, believe me, and I think this is a very significant thing. I believe you has a UFO reality now. It has a presence, and they're putting a lot of money into it. They have some fine people producing it, and they have showed a great deal of interest. Guess what? In the political side, this presence on the MSN and part of it you only have to be an MSN to get to, and part of it is open to the outside. Is can be reached this way. The MSN people cannot not only learn about this petition, but they can also download it or print it directly off the site by going to forums, F-O-R-U-M-S, dot M-S-N dot com forward slash U-F-O. Wait a minute, Forums plural. Dot msn. Dot com forward slash UFO. There's no WWW there. That's the URL. I understand. And there is a lot of political content on that. And then the flip side of that is the Watchfire site, Project Watchfire, which is is very interesting. A lot of technology into that site, and I think it has a wonderful future. That URL is Watchfire, W-A-T-C-H-F-I-R-E, Watchfire. Dot msn. Dot com forward slash Watchfire, and that petition is eventually going to be there. Then there is the Stargate URL.
+Be happy to. Let me tell you the ways that you can get this petition. There's one really easy way, and that is that you can simply email one of these two addresses, and it'll be emailed back to you as an attachment. You can email Stargate International's email, which is `stargate@rtd.com`, and one of Bob and Cecilia's tireless volunteers will email you back a Word 6.0 attachment so that you can then take that document, print it, copy it, distribute it further, or even pass it out by email to other people. Or you can email me at paradigmrg, P-A-R-A-D-I-G-M-R-G, @`aol.com`, and I will be happy to send out an attachment. But it's turning up elsewhere. Microsoft Network, the Internet wing of the growing Microsoft media empire, which is non-trivial, believe me, and I think this is a very significant thing.
+
+[02:40:32] Art Bell:  
+I believe you.
+
+[02:40:32] Stephen Bassett:  
+It has a UFO reality now. It has a presence, and they're putting a lot of money into it. They have some fine people producing it, and they have showed a great deal of interest, guess what, in the political side. This presence on the MSN and part of it you only have to be an MSN to get to, and part of it is open to the outside, can be reached this way. The MSN people can not only learn about this petition, but they can also download it or print it directly off the site by going to forums, F-O-R-U-M-S, dot M-S-N dot com forward slash U-F-O.
+
+[02:41:14] Art Bell:  
+Wait a minute. Forums?
+
+[02:41:16] Stephen Bassett:  
+Forums, plural. Dot MSN dot com forward slash UFO. There's no WWW there. That's the URL.
+
+[02:41:24] Art Bell:  
+I understand.
+
+[02:41:25] Stephen Bassett:  
+And there is a lot of political content on that. And then the flip side of that is the Watchfire site, Project Watchfire, which is very interesting. A lot of technology into that site, and I think it has a wonderful future. That URL is Watchfire, W-A-T-C-H-F-I-R-E, Watchfire. Dot msn. Dot com forward slash Watchfire, and that petition is eventually going to be there. Then there is the Stargate URL.
 
 [02:41:56] Art Bell:  
-All right, but you're saying the petition. Just so I'm sure of what we're saying, the petition is available at forums.`msn.com` forward slash UFO.
+All right, but you're saying the petition. Just so I'm sure of what we're saying, the petition is available at `forums.msn.com` forward slash UFO.
 
 [02:42:04] Stephen Bassett:  
 Right, you can.
 
 [02:42:05] Art Bell:  
-So if I put, I've got a big website that has about five million hits since the first few years, so we can get it out to a lot of people. If I put a link to that site, people can go get the forum.
+So if I put, I've got a big website that has about five million hits since the first of the year, so we can get it out to a lot of people. If I put a link to that site, people can go get the forum.
 
 [02:42:15] Stephen Bassett:  
 Absolutely, or we can actually put the petition on your site so they don't even have to link.
@@ -1091,7 +1109,7 @@ Absolutely, or we can actually put the petition on your site so they don't even 
 Oh, all right. Talk to you about that.
 
 [02:42:21] Stephen Bassett:  
-All right, good. Now the other place they can go is the Stargate URL. Soon the petition's not there now, but it will be soon. And the Stargate's website is www dot RTD, as in David. RTD dot com forward slash today. Stargate.
+All right, good. Now the other place they can go is the Stargate URL. Soon the petition's not there now, but it will be soon. And the Stargate's website is www dot RTD, as in David. RTD dot com forward slash tilde Stargate.
 
 [02:42:41] Art Bell:  
 All right. These are a lot of addresses. Here's what I recommend.
@@ -1100,13 +1118,13 @@ All right. These are a lot of addresses. Here's what I recommend.
 Okay.
 
 [02:42:45] Art Bell:  
-You send the form as an attachment to Keith? That's K-E-I-T-H. Rowland. Keith R.
+Why don't you send the form as an attachment to Keith? That's K-E-I-T-H. Rowland. Keith R.
 
 [02:42:55] Stephen Bassett:  
 Yes.
 
 [02:42:56] Art Bell:  
-At `prime.net`.com.
+At `primenet.com`.
 
 [02:42:58] Stephen Bassett:  
 I will do that.
