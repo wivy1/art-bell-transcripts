@@ -2185,7 +2185,7 @@ $10.95. That's better discount than `Amazon.com`.
 They love you, Art.
 
 [02:11:39] Art Bell:  
-Yeah. The number to call is one eight seven seven six two zero two six six five. That's one eight seven seven six two zero two six six five. Is that a twenty-four hour number, Dino?
+Yeah. The number to call is 1-877-620-2665. That's 1-877-620-2665. Is that a twenty-four hour number, Dino?
 
 [02:11:57] Kathleen A. Keating:  
 Yes, it is. Yes, it is, Art.
@@ -3447,7 +3447,7 @@ More than 50%.
 Is what is the number again?
 
 [03:09:59] Kathleen A. Keating:  
-One eight seven seven six two zero two six six five.
+1-877-620-2665.
 
 [03:10:05] Art Bell:  
 All right, Kathleen. Thank you, and I'm sure we'll do this again.
