@@ -100,7 +100,7 @@ Okay.
 I'm going to say that Mitt Romney and Rudolph Giuliani will be in office, and I'm not sure who will be president or who will be vice president.
 
 [00:12:42] Art Bell:  
-So Mitt Romney and Giuliani, would think probably as you gave it to me, if it were to happen, it'd be Mitt Romney and Giuliani as vice president. But that'd just be my guess. Okay. You really see that as a strong possibility, sir? That anybody on the right is going to get elected? Any Republican at all is going to get elected?
+So Mitt Romney and Giuliani, I would think probably as you gave it to me, if it were to happen, it'd be Mitt Romney and Giuliani as vice president. But that'd just be my guess. Okay. You really see that as a strong possibility, sir? That anybody on the right is going to get elected? Any Republican at all is going to get elected?
 
 [00:13:04] Caller 2 (Bob):  
 I think so. Yes.
@@ -617,7 +617,7 @@ Yes. Well, I didn't see that. All I saw was a newspaper image in my dream, looki
 Do you think these are real earthquakes, or do you think they're volcanic?
 
 [00:38:31] Caller 11 (Darren):  
-I don't know. All I know is that I had the dream. I woke up and told my wife, so that I had somebody that you know witnessed it. I've had other things that have came true. So when I do have things like that that are very real, I wake up and make a point of telling somebody.
+I don't know. All I know is that I had the dream. I woke up and I told my wife, so that I had somebody that you know witnessed it. I've had other things that have came true. So when I do have things like that that are very real, I wake up and make a point of telling somebody.
 
 [00:38:49] Art Bell:  
 Oh, you have to. Otherwise, you know, you forget it.
@@ -635,7 +635,7 @@ Well. You know what Reiki is, right?
 Sure.
 
 [00:39:04] Caller 11 (Darren):  
-Okay. We were taking a Reiki class, and the Reiki master was showing the points of you know touching on when I was laying down, so she could use me as a demonstration. And I went into a dream state, and I had fish and kelp around me, and I had a sea turtle swim over my head just before I came out of this vision. Well, that night we went to my wife and I went to a restaurant never been to before, ever. We sit down. It's a small restaurant, and lo and behold, all the walls around us all painted like the ocean floor.
+Okay. We were taking a Reiki class, and the Reiki master was showing the points of you know touching on when I was laying down, so she could use me as a demonstration. And I went into a dream state, and I had fish and kelp around me, and I had a sea turtle swim over my head just before I came out of this vision. Well, that night we went to a, my wife and I went to a restaurant never been to before, ever. We sit down. It's a small restaurant, and lo and behold, all the walls around us all painted like the ocean floor.
 
 [00:39:36] Art Bell:  
 Wow!
@@ -880,7 +880,7 @@ That you think it'll come pretty early in the year?
 Yeah. Mm-hmm.
 
 [00:53:09] Art Bell:  
-And you think it'll be one of the final? Well, let's see. Would that come really early in the year? Do you think it would come before the president leaves office?
+And you think it'll be one of the final? Well, let's see. Would that come really early in the year, or do you think it would come before the president leaves office?
 
 [00:53:19] Caller 16 (Manny):  
 Yeah, before he leaves office, I think.
@@ -1062,7 +1062,7 @@ Let me ask you this: Is this really a psychic prediction, or is it a political h
 It's a hope.
 
 [01:05:07] Art Bell:  
-Okay. You know what I'm going to do? I'm going to, as I said, I was. I'm going to cancel that one. Taking that out. Why? Because what I want are psychic predictions. In fact, maybe it's time to roll over this a little bit. The rules for the predictions. All right. Number one. Each prediction will be given a number. No pros. In other words, no remote viewers, professionals, psychics. Just all of you out there. Only one prediction per customer. No predictions of domestic assassination because they always get me in trouble. And I do ask that you pull from your psychic center. Now, these are predictions, not wishes, not hopes, or political statements. And last came under that category. And I'll add that every year somebody predicts California is going to fall into the sea, the pope will die, you know, all the normal stuff, war, nuclear, Armageddon, that sort of thing. And while one day it may occur, so far they have not. So I would ask that you try and keep your predictions to the. You know, I'm not going to turn you down if you've got one of those. But if you admit to me that it's a political hope or a political statement when you call and not a prediction, I'm going to do what I just did and not admit it. Wildcard line, you're on the air. Hello.
+Okay. You know what I'm going to do? I'm going to, as I said, I was. I'm going to cancel that one by taking that out. Why? Because what I want are psychic predictions. In fact, maybe it's time to roll over this a little bit. The rules for the predictions. All right. Number one. Each prediction will be given a number. No pros. In other words, no remote viewers, professionals, psychics. Just all of you out there. Only one prediction per customer. No predictions of domestic assassination because they always get me in trouble. And I do ask that you pull from your psychic center. Now, these are predictions, not wishes, not hopes, or political statements. And last came under that category. And I'll add that every year somebody predicts California is going to fall into the sea, the pope will die, you know, all the normal stuff, war, nuclear, Armageddon, that sort of thing. And while one day it may occur, so far they have not. So I would ask that you try and keep your predictions to the. You know, I'm not going to turn you down if you've got one of those. But if you admit to me that it's a political hope or a political statement when you call and not a prediction, I'm going to do what I just did and not admit it. Wildcard line, you're on the air. Hello.
 
 [01:06:40] Caller 21:  
 Hello, Art.
@@ -1137,7 +1137,7 @@ To put it this way, my grandmother lived through the Great Depression, and she a
 Well, you can say if you want, but I can't record it as an official prediction.
 
 [01:11:34] Caller 22 (Jeff):  
-Okay, okay, and I don't want to have it recorded as an official prediction. You know, being a political moderate, I really do think that this is something that Hillary Clinton can point to and say, hey, you know, this is what I've been running for, you know, and this is finally what's happened. And I really do think that a cause of recession is if she gets the nomination, what will give her the presidency.
+Okay, okay, and I don't want to have it recorded as an official prediction. You know, being a political moderate, I really do think that this is something that Hillary Clinton can point to and say, hey, you know, this is what I've been running for, you know, and this is finally what's happened. And I really do think that a cause of a recession is if she gets the nomination, what will give her the presidency.
 
 [01:12:02] Art Bell:  
 Well, the one thing, okay, the one thing that I would say on Bill Clinton's behalf when he was president, I'm not. There's no way to say that a Hillary Clinton presidency would be a repeat, in essence, of the Bill Clinton presidency. But one thing you've got to say about Bill Clinton, and there's plenty of criticism you could level at him, but he left the economy alone. He kind of did what doctors are supposed to do and did no harm. And as a result, our economy kind of cooked when he was president. I wonder if a Hillary presidency would be the same. Perhaps not. In other words. Right now I kind of agree with the last caller in prediction 21 that the U.S. economy has got a rough year ahead. I don't know that it's going to be as rough as he predicts, and I pray not. But it does look like we're getting set up for a rough year ahead, and that means for the dollar, energy costs, all the rest of it, the housing bubble. All of this seems to be coming to you know. I think I heard George mention the perfect economic storm. It does kind of look that way. A bit of a quickening, if you will. Wildcard line, you're on the air. Good morning.
@@ -1930,7 +1930,7 @@ Oh.
 Not necessarily a good thing, and other than that, for some reason, I foresee Madonna, the singer, as being having something to do with it, like being the spokesperson or leading the craze, or
 
 [01:49:34] Art Bell:  
-So. In other words, people begin turning to the Catholic Church.
+So, in other words, when people begin turning to the Catholic Church.
 
 [01:49:39] Caller 37 (Vicky):  
 Not necessarily to the church, but just looking to the Pope as like somewhat of a savior.
@@ -2137,7 +2137,7 @@ That's fair enough. I think that greed, politics, and religion is going to be th
 I'm not sure that qualifies as a specific prediction, Joe. So, do you want to make a specific prediction?
 
 [01:56:32] Caller 41 (Joe):  
-I just think that that's you know what's going to happen. It's greed is ruining the world, and religion ain't too far behind it. And I think everything's just turning to you know the party.
+I just think that that's, you know, it's what's going to happen. It's greed is ruining the world, and religion ain't too far behind it. And I think everything's just turning to you know the party.
 
 [01:56:46] Art Bell:  
 Uh huh. Okay. Well, it's not that I disagree with you, Joe, but I'm not going to record that as a specific prediction, even though I may agree. We'll be right back. It really is my pleasure to be here. I guess this stuff really is in my blood. Good morning. We're doing predictions, an annual event on this program, for 2008. Reviewing those for 2007. We'll get to some of those at the bottom of the hour. But again, I'd like you to recall: you can only make one prediction, and it really does have to be a prediction. Recalling the last call we had, which I really couldn't record as a prediction, sort of a what was that? I guess a general comment on the state of mankind, but not a prediction. So it's got to be a prediction for something in the year ahead, and it needs to come, if possible, from your psychic center, not your political center, not something you'd like to see happen, you wish would happen, or you feel if you suggest on the radio it might happen, but something from your psychic center. All right. In a moment, we'll get back to your predictions. Well, all right. Back to all of you and your predictions for the year coming very quickly now. West of the Rockies. Good morning. You're on the air. Hello. Going once, going twice, gone like the wind. First time caller line. You're on the air. Good morning.
@@ -2149,7 +2149,7 @@ Art Bell. It's a pleasure to talk to you. My name is Ben. Right now, I'm driving
 Hi, Ben.
 
 [01:58:22] Caller 42 (Ben):  
-The prediction I have is actually a positive one. I want you to mark this one down, although I do have a warning, and this is going to regard to weather.
+The prediction I have is actually a positive one, and I want you to mark this one down, although I do have a warning, and this is going to regard the weather.
 
 [01:58:30] Art Bell:  
 Okay.
@@ -2691,7 +2691,7 @@ Hi. This is about the thousandth time I've tried to call you. First time in. Tha
 Thanks for trying so hard.
 
 [02:22:26] Caller 55 (Jeff):  
-Thank you. My prediction for 2008 is that there is going to be a real serious effort by the United States and Canada to put forth a currency for all of the Americas, and it's not a dream that I had or anything like that. I do follow politics. I'm not a I don't have a PhD or political science degree or anything. But right after the I'll make this quick. Right after the conservative government was elected in Canada almost two years ago, they did say something. I heard it one day. It was mentioned once that maybe we should get rid of the monarchy, meaning taking Queen Elizabeth II off of the Canadian currency. And that is, and when that was said, I said, you know, when the Canadian dollar is at par with the USA dollar, that's going to be the first step going towards a currency for all of the Americas.
+Thank you. My prediction for 2008 is that there is going to be a real serious effort by the United States and Canada to put forth a currency for all of the Americas, and it's not a dream that I had or anything like that. I do follow politics. I'm not a I don't have a PhD or any political science degree or anything. But right after the I'll make this quick. Right after the conservative government was elected in Canada almost two years ago, they did say something. I heard it one day. It was mentioned once that maybe we should get rid of the monarchy, meaning taking Queen Elizabeth II off of the Canadian currency. And that is, and when that was said, I said, you know, when the Canadian dollar is at par with the USA dollar, that's going to be the first step to going towards a currency for all of the Americas.
 
 [02:23:29] Art Bell:  
 Just as a matter of interest, what is the difference between the U.S. dollar and your dollar in Canada right now? Do you know?
@@ -2715,7 +2715,7 @@ And I can tell you in one second here. I'm just looking at my. It is. Let's see.
 Good Lord!
 
 [02:24:07] Caller 55 (Jeff):  
-And so for, but you know what? It's going to stay like that. It's going the Canadian dollar is going to be one or two cents more or one or two cents less. So basically, you know, it's on par with each other. I believe that was by design. That was not by accident. This is so that we can go towards a currency for all of the Americas.
+And so for, but you know what? It's going to stay like that. It's going the Canadian dollar is going to be one or two cents more or one or two cents less. So basically, you know, it's on par with each other. I believe that that was by design. That was not by accident. This is so that we can go towards a currency for all of the Americas.
 
 [02:24:28] Art Bell:  
 Right.
