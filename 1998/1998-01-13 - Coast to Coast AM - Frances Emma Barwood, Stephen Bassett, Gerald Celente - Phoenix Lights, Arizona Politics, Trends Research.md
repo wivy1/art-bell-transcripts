@@ -32,7 +32,7 @@ Yeah. You got to really just yell into that phone. Frances, when did you decide 
 Well, actually, last January, when I said I was not going to run for a third term on City Council, and I said at that time that I would probably run for Secretary of State. And then, as you know, over this last year, it's been real interesting. I didn't realize there was going to be so much turmoil, both with asking that question and the recall election. So it's been kind of interesting, and it really opened my eyes to an awful lot of things. And I was told that I should just quietly, you know, find some place and go away. And I decided that's the problem with an awful lot of things these days. And so I decided that I would still go on with my plans.
 
 [00:11:01] Art Bell:  
-Okay, you told me some things earlier tonight. We are not going to repeat. However, I think it's fair to say there is a lot of pressure for you not to run. Yes. Is that fair?
+Okay, you told me some things earlier tonight. We are not going to repeat. However, I think it's fair to say there is a lot of pressure for you not to run. Is that fair?
 
 [00:11:13] Frances Emma Barwood:  
 That is pretty fair.
@@ -59,7 +59,7 @@ Secretary of State could have you know much more influence on asking for investi
 What would you do as Secretary of State? Could you literally order an investigation?
 
 [00:12:41] Frances Emma Barwood:  
-No, I couldn't order. But what I could do was work with the governor, and hopefully whoever ends up being governor would also, you know, be amenable to doing this. But you know, I've been one where if the governor wouldn't be, I'd still, you know, I'd go to the news media and say, you know, this is something that needs to be looked into.
+No, I couldn't order. But what I could do was to both work with the governor, and hopefully whoever ends up being governor would also, you know, be amenable to doing this. But you know, I've been one where if the governor wouldn't be, I'd still, you know, I'd go to the news media and say, you know, this is something that needs to be looked into.
 
 [00:13:02] Art Bell:  
 Oh, I know you. I'm sure you would.
@@ -239,7 +239,7 @@ Yes, I did.
 I really the phone company does not come and offer to simply check your lines. That just doesn't happen, Stephen.
 
 [00:27:44] Stephen Bassett:  
-I suppose it's always best to be prudent. You just never know about those things. I think that anyone that gets in this deal for any length of time, from time to time, thinks about that. But I'll be honest with you that if anybody truly wants to know your business and they have the resources, they're gonna know. They're gonna do it. And so I just pretty much conduct my affairs as straight as possible. I advise the people I work with to do the same.
+I suppose it's always best to be prudent. You just never know about those things. I think that anyone that gets in this field for any length of time, from time to time, thinks about that. But I'll be honest with you that if anybody truly wants to know your business and they have the resources, they're gonna know. They're gonna do it. And so I just pretty much conduct my affairs as straight as possible. I advise the people I work with to do the same.
 
 [00:28:13] Art Bell:  
 They can bounce a laser off a window pane now and listen.
@@ -371,7 +371,7 @@ Thank you, Art. Look forward to keeping you updated on this, and I know you'll l
 You can depend on it. Thank you, Stephen. All righty. Good good night, and we will be back. I think. Director of the Trends Research Institute is the world leader in trend forecasting, he is publisher of the Trends Journal newsletter, author of the highly acclaimed new book Trends 2000, and Trend Tracking, Warner, a Warner book, which Time says is far better than Megatrends. Gerald Celente and the Trends Research Institute, Rhinebeck, New York, accurately forecast the 1997 Asian currency crisis, the '87 world stock market crash, the advent of environmental marketing, the emergence of clean foods, gourmet coffees, micro brews, corporate downsizing, and consumer down spending, the demise of the Soviet Union, the length and depth of the recession, and other major social, political, business, and consumer trends. The Institute provides businesses with commissioned research studies in over 300 trend categories. For additional information, you can order the Trends Journal newsletter, and we'll tell you how to get that as the program progresses. Flu. I have a high interest in it right now because here I am again, down, pretty far down with it, and pretty sick. And my wife, who is an asthmatic, came down with it. I think two days ago, and has been in an extremely serious asthmatic attack as a result of it. So for her, it's even more serious than it is for me. So now, we're both sick as dogs. Gerald, welcome to the program.
 
 [00:45:14] Gerald Celente:  
-Well, thank you, I wanted to be on your show.
+Well, thank you, Art. I'm honored to be on your show.
 
 [00:45:17] Art Bell:  
 Where are you in New York?
@@ -545,7 +545,7 @@ Well, we're an aging population. The median age in 1970 was 28 years old. It's a
 So the new social centers are going to be the malls.
 
 [01:07:14] Gerald Celente:  
-Just these surrogate. Yeah, unfortunately, you know, of course the downtown communities are also going to be in the areas where the downtowns haven't been destroyed, and they're building up. But for most of the country, we have to understand that the suburban sprawl has created these malls, this kind of surrogate downtowns. So they're going to be redesigned to meet the needs of this population. Yes.
+Just these surrogate. Yeah, unfortunately, you know, of course the downtown communities are also going to be in the areas where the downtowns haven't been destroyed, and they're building up. But for most of the country, we have to understand that the suburban sprawl has created these malls as kind of surrogate downtowns. So they're going to be redesigned to meet the needs of this population. Yes.
 
 [01:07:42] Art Bell:  
 All right. The current meltdown in Asia, very very serious. There's much argument about how it's going to affect U.S. markets over the next year or so, and I wonder how you look at it. Where is it going? How much effect is there going to be?
