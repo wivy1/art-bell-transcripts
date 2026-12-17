@@ -1609,10 +1609,10 @@ Yeah, I guess.
 Thanks. Thanks. Anything more to it?
 
 [02:24:18] Caller 36 (Robert):  
-No, that was
+No, that was it.
 
 [02:24:18] Art Bell:  
-It. That was it.
+That was it.
 
 [02:24:19] Caller 36 (Robert):  
 Kind of weird.
