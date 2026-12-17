@@ -606,7 +606,7 @@ Oh my God!
 I have toxins.
 
 [00:36:01] Brittany Petros:  
-Have to not have that good of a memory.
+You don't have to not have that good of a memory.
 
 [00:36:04] Art Bell:  
 I have a really good memory.
@@ -1020,7 +1020,7 @@ Thanks, sir.
 Okay, we were talking about the rules being virtually thrown out, and that, in fact, is just about. If you look at the timeline, that's just about when it really did happen, isn't it?
 
 [01:05:38] Burt Kearns:  
-Yes. When tabloid television really took over the national news agenda in the early 1990s, things began to change. You know, there was a time when there was a real separation between the you know the church of network news and the state of America, and there was a real a separation between news and entertainment, and those lines began to blur when tabloid TV came on the scene. Back in the late 1980s, you would get your local news at six o'clock. You'd get your network news around seven, and then at seven thirty, you tune in to A Current Affair to get the dessert, to get the fun stories.
+Yes. When tabloid television really took over the national news agenda in the early 1990s, things began to change. You know, there was a time when there was a real separation between the you know the church of network news and the state of America, and there was a real separation between news and entertainment, and those lines began to blur when tabloid TV came on the scene. Back in the late 1980s, you would get your local news at six o'clock. You'd get your network news around seven, and then at seven thirty, you tune in to A Current Affair to get the dessert, to get the fun stories.
 
 [01:06:18] Art Bell:  
 Right.
@@ -1689,7 +1689,7 @@ But anyway, my question, actually, my question is, what does he think of Extra a
 Yeah, very good point. And he should be qualified to answer that, Burt.
 
 [01:50:25] Burt Kearns:  
-Yeah, I think that the shows today that are sort of the leftovers of the tabloid era, really don't have the same appeal that that that they did in the heyday. I think if you want to get your good tabloid television, you've got to look now toward to Dateline, and to 20/20, and 60 Minutes II. Those are the kind of stories. Shows like Extra, Inside Edition, Entertainment Tonight, Access Hollywood, they are doing what local news shows do. They look to the daybook, they find the stories. Oh, look, there's a Michael Jackson story today, and let's do something on Pamela Anderson Lee. They are just following each other.
+Yeah, I think that the shows today that are sort of the leftovers of the tabloid era, really don't have the same appeal that they did in the heyday. I think if you want to get your good tabloid television, you've got to look now toward to Dateline, and to 20/20, and 60 Minutes II. Those are the kind of stories. Shows like Extra, Inside Edition, Entertainment Tonight, Access Hollywood, they are doing what local news shows do. They look to the daybook, they find the stories. Oh, look, there's a Michael Jackson story today, and let's do something on Pamela Anderson Lee. They are just following each other.
 
 [01:51:06] Art Bell:  
 So whatever is hot is hot.
