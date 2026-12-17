@@ -1527,7 +1527,10 @@ All right, Al, hold tight. We'll be right back to you. time travel, and the deta
 What a wonderful world. Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [01:42:51] Art Bell:  
-Good morning, everybody. I'm Art Bell. My guest is Al Bielek, a survivor of the Philadelphia Experiment, and he'll be back in a moment. All right, back now to Al Bielek in Atlanta, Georgia. Al, are you there?
+Good morning, everybody. I'm Art Bell. My guest is Al Bielek, a survivor of the Philadelphia Experiment, and he'll be back in a moment.
+
+[01:43:08] Art Bell:  
+All right, back now to Al Bielek in Atlanta, Georgia. Al, are you there?
 
 [01:43:15] Al Bielek:  
 I'm still here.
