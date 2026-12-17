@@ -4608,10 +4608,10 @@ Well, all of that would make sense.
 That's true, but I don't think asteroid strike was in the last one. I always have to kind of wonder: is this more of that preparatory stuff?
 
 [03:03:45] Art Bell:  
-I think that it is, and I, I, there's something obviously going on with asteroids, movies, fictional literature, real life reports of asteroids beginning to get closer and closer, more likely to strike. They're telling us you're more likely to be killed in your lifetime by an asteroid than you are a car. Did you know that? I
+I think that it is, and I, I, there's something obviously going on with asteroids, movies, fictional literature, real life reports of asteroids beginning to get closer and closer, more likely to strike. They're telling us you're more likely to be killed in your lifetime by an asteroid than you are a car. Did you know that?
 
 [03:04:06] Caller 72 (Chuck):  
-Hadn't heard that.
+I hadn't heard that.
 
 [03:04:06] Art Bell:  
 It's true.
