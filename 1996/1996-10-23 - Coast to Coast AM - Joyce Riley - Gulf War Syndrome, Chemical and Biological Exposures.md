@@ -1106,10 +1106,10 @@ Will hold it. One thing at a time. Okay,
 Joyce.
 
 [01:39:03] Joyce Riley:  
-Yes, I have, and probably, and you know, we have to to realize that people have different immune systems, and we're different, and we're exposed to probably different types of things at different times. Also, if you ever received any course of antibiotics for for the flu or whatever from ' 91 on, that may have helped you. So, I really can't answer, and I don't know. Just thank God, not everybody is ill with this disease, but unfortunately. And by the way, which unit were you attached
+Yes, I have, and probably, and you know, we have to to realize that people have different immune systems, and we're different, and we're exposed to probably different types of things at different times. Also, if you ever received any course of antibiotics for for the flu or whatever from ' 91 on, that may have helped you. So, I really can't answer, and I don't know. Just thank God, not everybody is ill with this disease, but unfortunately. And by the way, which unit were you attached to?
 
 [01:39:29] Caller 8 (Peter):  
-To? I was part of Special Ops.
+I was part of Special Ops.
 
 [01:39:31] Joyce Riley:  
 Okay, the sickest units. Let me just tell you right now: are the 82nd Airborne, the 101st Airborne, the Big Red One, the Third AD, and the First Marine Division.
@@ -1121,10 +1121,10 @@ Boy, you've got that down.
 Those are the sickest units.
 
 [01:39:43] Art Bell:  
-All
+All right.
 
 [01:39:44] Joyce Riley:  
-Right. just for information.
+Just for information.
 
 [01:39:45] Ross Mitchell:  
 This is the end of side one. This is the CBC Radio Network.
