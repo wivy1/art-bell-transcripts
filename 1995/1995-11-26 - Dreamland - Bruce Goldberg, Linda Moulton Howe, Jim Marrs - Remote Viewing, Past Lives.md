@@ -789,7 +789,7 @@ Different.
 [01:08:51] Caller 6:  
 I can't get all that.
 
-[01:08:52] Unknown Speaker 5:  
+[01:08:52] Caller 6:  
 Is that that prophetic, Diana?
 
 [01:08:53] Art Bell:  
@@ -855,7 +855,7 @@ Yeah, but you're taking the voice of some patients.
 [01:10:15] Bruce Goldberg:  
 I'm taking the voice. I'm taking the corroboration of thousands of patients.
 
-[01:10:17] Unknown Speaker 6:  
+[01:10:17] Unknown Speaker 5:  
 Man
 
 [01:10:18] Caller 7 (Bonnie):  
@@ -924,7 +924,7 @@ This is a physical science. Quantum physics is a proven hard science. Yes, just 
 [01:13:44] Art Bell:  
 Yes, but I was relating the possibility false memory syndrome into it or the injection. We're going to have to hold this until we get back. It's very interesting path to follow, as a matter of fact. Doctor Bruce Goldberg is my guest, and I presume most of you, except the ladies, call attention. You don't like him. We'll be back in a moment with Dreamland. I'm Art Bell. Stay right there.
 
-[01:14:05] Unknown Speaker 7:  
+[01:14:05] Unknown Speaker 6:  
 Radio that
 
 [01:14:09] Ross Mitchell:  
@@ -1163,7 +1163,7 @@ I've heard a great deal about it. All right, thank you very much. Yes, I have he
 [01:34:15] Unknown Speaker 3:  
 The coast a with our step
 
-[01:34:17] Unknown Speaker 8:  
+[01:34:17] Unknown Speaker 7:  
 And our bed.
 
 [01:34:19] Art Bell:  
@@ -1294,10 +1294,10 @@ Well. Also, don't forget, social sciences as in behavioral sciences are really n
 [01:46:33] Art Bell:  
 All right, doctor. Hold on, we'll be right back to you. Doctor Bruce Goldberg is my guest.
 
-[01:46:38] Unknown Speaker 9:  
+[01:46:38] Unknown Speaker 8:  
 We
 
-[01:46:38] Unknown Speaker 10:  
+[01:46:38] Unknown Speaker 9:  
 Are. And
 
 [01:46:38] Art Bell:  
