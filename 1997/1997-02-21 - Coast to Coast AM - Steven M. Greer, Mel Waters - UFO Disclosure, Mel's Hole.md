@@ -2404,7 +2404,7 @@ Hello. Oh, you got a you got a guest now.
 Well, I mean, sorta.
 
 [02:25:53] Caller 29:  
-Oh well, I was I was calling about something else.
+Oh well, I was calling about something else.
 
 [02:25:56] Art Bell:  
 All right. Well, thank you. First time caller line. You're on the air with Mel. Hello.
@@ -2422,22 +2422,22 @@ Oh oh, Mel Mel Mel. I wanted to talk to Art. I'm on the wrong line.
 Yeah, you are.
 
 [02:26:06] Caller 30:  
-I'm sorry. That's the two two two line.
+I'm sorry. That's the 222 line.
 
 [02:26:09] Art Bell:  
-One two two two is first time caller line.
+1222 is first time caller line.
 
 [02:26:12] Caller 30:  
 That's what I thought I was calling.
 
 [02:26:14] Art Bell:  
-Well, that's what you got. But I'm-I mean, we're talking with Mel right now. I'm trying to-he's a guy with the the hole in East Eastern Washington.
+Well, that's what you got. But I'm-I mean, we're talking with Mel right now. I'm trying to-he's a guy with the hole in East Eastern Washington.
 
 [02:26:20] Caller 30:  
 Okay, okay. I just have something for Art.
 
 [02:26:23] Art Bell:  
-All right, Mel. Call me back when we're into open lines. Wildcard line, you're on the air with Mel. Hello.
+All right. Well, call me back when we're into open lines. Wildcard line, you're on the air with Mel. Hello.
 
 [02:26:27] Caller 31 (Dave):  
 Hi, Art. This is Dave in Milwaukee.
@@ -2470,16 +2470,16 @@ Right. And it also says under mining that with current technology we can only go
 Wow! Wow! That's great. That is great.
 
 [02:27:02] Art Bell:  
-So you you got something here that already qualifies for Guinness.
+So you got something here that already qualifies for Guinness.
 
 [02:27:06] Mel Waters:  
 That is wonderful. Oh gosh, I like that. That's great.
 
-[02:27:12] Art Bell:  
-You said sixteen hundred feet.
+[02:27:12] Mel Waters:  
+You said 1,600 feet?
 
 [02:27:14] Caller 31 (Dave):  
-That's what they said. Yeah, sixteen hundred forty feet. It says with current technology is about
+That's what they said. Yeah, 1,640 feet. It says with current technology is about
 
 [02:27:17] Mel Waters:  
 Wow.
@@ -2491,10 +2491,10 @@ All right, all right. Thank you very much for that information. So already, we n
 Gee.
 
 [02:27:28] Art Bell:  
-But I want to know. I inquiring minds want to know. I would think even if we just had somebody lowered past the sixteen hundred foot mark to see what's down there.
+But I want to know. I inquiring minds want to know. I would think even if we just had somebody lowered past the 1,600-foot mark to see what's down there.
 
 [02:27:40] Mel Waters:  
-That that would be cool, but it wouldn't be me.
+That would be cool, but it wouldn't be me.
 
 [02:27:43] Art Bell:  
 You wouldn't do it.
@@ -2503,18 +2503,13 @@ You wouldn't do it.
 I wouldn't go down in the.
 
 [02:27:46] Art Bell:  
-Please
-
-[02:27:47] Art Bell:  
-Not while you're still alive.
+At least not while you're still alive.
 
 [02:27:48] Mel Waters:  
 No, no, yeah, then I will. You know, but I mean, you know, for the time being, no.
 
 [02:27:52] Art Bell:  
-I
-
-Understand. All right, east of the Rockies, you're on the air with Mel.
+I understand. All right, east of the Rockies, you're on the air with Mel.
 
 [02:27:54] Mel Waters:  
 What if the rope broke?
