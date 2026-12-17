@@ -230,7 +230,7 @@ Whitley, we had something a planet killer, a killer asteroid, something a mile i
 Oh, we don't. Well, yeah, that could happen.
 
 [00:18:27] Art Bell:  
-Yeah, I'm saying if we had noticed that such an asteroid was headed to Earth, probably as they're going to depict in this NBC movie coming up, would you think that we would be better off knowing that it was coming, having some warning, or would mankind subjectively be better off not knowing, just having it happen?
+Yeah, I'm saying if, if we had noticed that such an asteroid was headed to Earth, probably as they're going to depict in this NBC movie coming up, would you think that we would be better off knowing that it was coming, having some warning, or would mankind subjectively be better off not knowing, just having it happen?
 
 [00:18:52] Whitley Strieber:  
 You mean if it was literally was the end of the world?
@@ -320,7 +320,7 @@ That's what they say.
 According to the religious, there's absolutely no question about it. Yeah, and if the asteroid were coming, there'd be a lot of fun and a lot of sin going on.
 
 [00:28:45] Whitley Strieber:  
-Yeah, I might try to do some things in Las Vegas that I would not never otherwise attempt if I knew there was an asteroid coming. It's true. Well, I mean, I might take some pretty heavy odds. Why not?
+Yeah, I might try to do some things in Las Vegas that I would never otherwise attempt if I knew there was an asteroid coming. It's true. Well, I mean, I might take some pretty heavy odds. Why not?
 
 [00:29:00] Art Bell:  
 Ah, now there's another interesting question, and that is how the Las Vegas oddsmakers would approach this entire thing. I'm sure they'd take bets on it, Whitley. I'm sure they would. And with regard to large bets made on sporting events, I suppose their attitude would be much like the credit companies. What the hell?
@@ -338,7 +338,7 @@ Yeah, absolutely. I don't think you'd see that. I don't think those institutions
 Well, you know, it's funny you say that, Whitley. But as a matter of fact, Las Vegas casinos with floods and earthquakes, and even civil disruption. When there was a giant crowd after the big riots in L.A., there were riots going on as well in Las Vegas. And as the crowds approached downtown Las Vegas, the rioting crowds-trust me, Whitley-people were in there pulling the pulling the the handles on the machines, and everything went on roughly as normal. It's the one thing that seems to not be disturbed at all. It's strange. It's a strange psychology. At any rate, Whitley, I think it is important to understand. have you personally come to the conclusion that we are coming into an area of space that is littered, if that's the right word, with more of these giant objects?
 
 [00:30:59] Whitley Strieber:  
-Well, there's a possibility that that's the case, and I come at this from a totally different perspective. In the sense that the one of the things that I look at is the following: approximately 12,000 years ago, about halfway, exactly halfway around the zodiac from now, there something happened to this planet. I don't say that there was an impact because I can't say that for certain. But something happened to this planet, something that changed things fundamentally, and they've stayed changed. I'll tell you what I mean. The northern Arctic, from Siberia through Alaska, for example, is full of the frozen remains of mammoths and other large animals, not particularly fast-moving animals, that got caught in some kind of very, very sudden change. These animals are found routinely with food still in their mouths, with grasses and things in their stomachs that have not grown in that area since the day they died. They find frozen trees. Like they found once in Alaska, in the North Slope of Alaska, an apple tree frozen in bloom.
+Well, there's a possibility that that's the case, and I come at this from a totally different perspective. In the sense that the one of the things that I look at is the following: approximately 12,000 years ago, about halfway, exactly halfway around the zodiac from now, something happened to this planet. I don't say that there was an impact because I can't say that for certain. But something happened to this planet, something that changed things fundamentally, and they've stayed changed. I'll tell you what I mean. The northern Arctic, from Siberia through Alaska, for example, is full of the frozen remains of mammoths and other large animals, not particularly fast-moving animals, that got caught in some kind of very, very sudden change. These animals are found routinely with food still in their mouths, with grasses and things in their stomachs that have not grown in that area since the day they died. They find frozen trees. Like they found once in Alaska, in the North Slope of Alaska, an apple tree frozen in bloom.
 
 [00:32:27] Art Bell:  
 Frozen in bloom.
@@ -1090,7 +1090,7 @@ He's got a very great deal to say about the environment, and if you listen close
 Okay. And now to Whitley, is it possible that I know you already mentioned kind of a little bit about this earlier, but is it possible that this is just the start and it's going to be like a chain reaction type thing where more ice will break off?
 
 [01:47:31] Whitley Strieber:  
-Oh yes, I think that's not possible, but it's probable. It's very likely because you're talking- what's happening is that the average temperature on the surface of the ice is rising, and that's it's not just rising on the Larsen Ice Shelf. It's rising on the whole Antarctic continent. And the problem is that we can sustain the loss of this relatively small 4,600-square-mile ice shelf with unknown but probably not disastrous environmental consequences.
+Oh yes, I think that's not possible, but it's probable. It's very likely because you're talking- what's happening is that the average temperature on the surface of the ice is rising, and it's not just rising on the Larsen Ice Shelf. It's rising on the whole Antarctic continent. And the problem is that we can sustain the loss of this relatively small 4,600-square-mile ice shelf with unknown but probably not disastrous environmental consequences.
 
 [01:48:10] Art Bell:  
 Small, but bearing in mind it's quite a bit bigger than, say, Rhode Island.
@@ -1243,7 +1243,7 @@ I did 24 lectures in 27 days. I think it was. It was interesting.
 Yeah, I don't actually. How do you do that?
 
 [02:08:06] Whitley Strieber:  
-I don't know. I just did it, but I couldn't tell you how you do it. There were so many people out there. It was wonderful. I would- sometimes I would be traveling, you know, overnight, and it would mean that I slept very little in a- in like a 48-hour period. But sure, when I would get to the bookstore and see it filled with hundreds of people, it was. I had enough energy to go on easily. It was really wonderful.
+I don't know. I just did it, but I couldn't tell you how you do it. There were so many people out there. It was wonderful. I would- sometimes I would be traveling, you know, overnight, and it would mean that I slept very little in a- in like a 48-hour period. But when I would get to the bookstore and see it filled with hundreds of people, it was. I had enough energy to go on easily. It was really wonderful.
 
 [02:08:37] Art Bell:  
 That's an interesting point. There is a transference of energy.
