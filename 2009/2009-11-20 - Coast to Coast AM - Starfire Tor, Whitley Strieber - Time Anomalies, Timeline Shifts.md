@@ -1117,4 +1117,4 @@ Maybe it is a good example of a time shift. I'm not sure. Anyway, listen. It has
 Thank you.
 
 [02:35:34] Art Bell:  
-And have a very good night. I'm sure we'll do this again one day. And again, yes, very, very interesting. You know, people react in interesting ways to somebody's presentation. They like, they don't like, but the actual substance, the material that she's talking about, resonates with so much of what we've been doing over the years. And I guess that's it for this night. We're out of time, so given another opportunity, one of these days, you'll hear me back here again from Manila, Philippines. I'm Art Bell. Night, all.
+And have a very good night. I'm sure we'll do this again one day. And again, yes, very, very interesting. You know, people react in interesting ways to somebody's presentation. They like, they don't like, but the actual substance, the material that she's talking about, resonates with so much of what we've been doing over the years. And I guess that's it for this night. We're out of time, so given another opportunity, one of these days, you'll hear me back here again. From Manila, Philippines, I'm Art Bell. Night, all.
