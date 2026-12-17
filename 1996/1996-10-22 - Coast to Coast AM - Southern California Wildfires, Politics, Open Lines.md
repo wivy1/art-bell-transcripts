@@ -2565,7 +2565,7 @@ When is that going to be?
 Next spring.
 
 [01:48:39] Art Bell:  
-Next spring. All right. Well, let's see. That would be just about the right time. That would be the spring of ' 97, right? So there'll be an earthquake and then a stock market crash. Gee, would think the market crash would follow the earthquake a little bit closer than that, even. You know, like next day. East of the Rockies, you're on the air. Hello. Going once, going twice, gone. West of the Rockies, you're on the air.
+Next spring. All right. Well, let's see. That would be just about the right time. That would be the spring of '97, right? So there'll be an earthquake and then a stock market crash. Gee, would think the market crash would follow the earthquake a little bit closer than that, even. You know, like next day. East of the Rockies, you're on the air. Hello. Going once, going twice, gone. West of the Rockies, you're on the air.
 
 [01:49:09] Caller 36 (Charlie Liberal):  
 Charlie, liberal in California.

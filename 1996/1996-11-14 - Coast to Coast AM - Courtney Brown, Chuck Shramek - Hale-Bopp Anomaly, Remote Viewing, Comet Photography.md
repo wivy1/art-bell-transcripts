@@ -356,13 +356,13 @@ That's big. Yeah, a big comet.
 Yeah. All right. In this newest photograph you've taken, Hale-Bopp is going to come round the horn and be most visible April, May, something like that next year, right?
 
 [00:43:53] Chuck Shramek:  
-March, April ' 97.
+March, April '97.
 
 [00:43:55] Art Bell:  
 All right. All right. And I guess we all knew that, but a lot of people have felt something's going on with Hale-Bopp.
 
 [00:44:01] Chuck Shramek:  
-Well, I have too. There's been a real lack of pictures from the Hubble Space Telescope or any big observatories. And Art, I can tell you when they cut them off. It was about May, end of May ' 96. and so that got me all the more curious. I can smell when they're.
+Well, I have too. There's been a real lack of pictures from the Hubble Space Telescope or any big observatories. And Art, I can tell you when they cut them off. It was about May, end of May '96. and so that got me all the more curious. I can smell when they're.
 
 [00:44:19] Art Bell:  
 Why would why would they do that?
@@ -983,7 +983,7 @@ That exactly correct. And this machine, device, object, humongous object, actual
 Doctor, doctor, doctor, hold it right there. We'll be right back to you. Somehow, I always felt I would be on hand for this. You're listening to the CBC Radio Network.
 
 [01:37:49] Art Bell:  
-For those just tuning in, called by friends probably in the middle of the night, saying something like, "My God, quick tune in, you've got to hear this." You're listening now to Dr. Courtney Brown, Professor Brown, an associate professor of political science at Emory University in Atlanta, Georgia, also president of the Farsight Institute of Scientific Remote Viewing, also in Atlanta. At Emory, he specializes in nonlinear mathematical modeling of social phenomena, environmental politics, and elections, he has held the Charles Grove Haines Professorship at UCLA, and was a Hewlett Fellow at the Carter Presidential Center at Emory University. Dr. Brown recently published the book Cosmic Voyage, a scientific discovery of extraterrestrials visiting Earth, in which he presents research that was conducted using the U.S. military-derived remote viewing espionage protocols to study the ET phenomena. Here once again is Dr. Brown. Dr. Without hesitation, I'm going to have you in a second continue moving through the report that you got just tonight on this object. All right. I did have Father Malachi Martin on. He's going to be on again tomorrow night. Somebody is reminding me by fax. The good Father said last time he was on, keep your eyes on the sky between the winter of ' 96 and the spring of ' 97. I wonder if this is what he meant.
+For those just tuning in, called by friends probably in the middle of the night, saying something like, "My God, quick tune in, you've got to hear this." You're listening now to Dr. Courtney Brown, Professor Brown, an associate professor of political science at Emory University in Atlanta, Georgia, also president of the Farsight Institute of Scientific Remote Viewing, also in Atlanta. At Emory, he specializes in nonlinear mathematical modeling of social phenomena, environmental politics, and elections, he has held the Charles Grove Haines Professorship at UCLA, and was a Hewlett Fellow at the Carter Presidential Center at Emory University. Dr. Brown recently published the book Cosmic Voyage, a scientific discovery of extraterrestrials visiting Earth, in which he presents research that was conducted using the U.S. military-derived remote viewing espionage protocols to study the ET phenomena. Here once again is Dr. Brown. Dr. Without hesitation, I'm going to have you in a second continue moving through the report that you got just tonight on this object. All right. I did have Father Malachi Martin on. He's going to be on again tomorrow night. Somebody is reminding me by fax. The good Father said last time he was on, keep your eyes on the sky between the winter of '96 and the spring of '97. I wonder if this is what he meant.
 
 [01:39:21] Courtney Brown:  
 Well, you know, on our this could be, but the idea is that on our website at `www.farsight.org`, we have had two announcements about upcoming and very soon to happen ET events and extraterrestrial events and with regard to humans that are really big wake-up calls. One has to deal with a rescue operation that's going to take place with a group of ETs that are actually on on Earth at the time, and there'll be lots of ships involved. And the other has to deal with a huge flyover of ships. I mean, potentially hundreds of thousands of ships that are going to be flying over every place just to wake everybody up, just to get everybody to see it.

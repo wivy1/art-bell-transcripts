@@ -1971,7 +1971,7 @@ But I thought it was imperative I talk to you tonight.
 Okay. You
 
 [02:04:30] Caller 26 (Terry):  
-Made a comment there when you came out at two o'clock that you thought it almost appeared that they were throwing the election. Yeah, they are. The reason why I've stayed up this late to call you is, it's funny. I was going to get a hold of you within the next couple months. I got a book coming out. I hope it'll be out by the spring, but I might be a little ahead of myself on that. I've been working on it since ' 83, and I'll show you exactly how they've been blowing them all along. In other words, Bush blew his.
+Made a comment there when you came out at two o'clock that you thought it almost appeared that they were throwing the election. Yeah, they are. The reason why I've stayed up this late to call you is, it's funny. I was going to get a hold of you within the next couple months. I got a book coming out. I hope it'll be out by the spring, but I might be a little ahead of myself on that. I've been working on it since '83, and I'll show you exactly how they've been blowing them all along. In other words, Bush blew his.
 
 [02:05:06] Art Bell:  
 What is the name? Yeah, I always thought that myself. What is the name of your book going to be?

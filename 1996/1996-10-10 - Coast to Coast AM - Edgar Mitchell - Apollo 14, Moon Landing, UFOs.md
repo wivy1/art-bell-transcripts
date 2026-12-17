@@ -1154,7 +1154,7 @@ Yes, I need the spelling. I was diving for my pen. I couldn't find it. I finally
 Puthoff, oh, Doctor Puthoff, P-U-T-H-O-W-F. Okay, all right. And
 
 [01:33:09] Caller 3:  
-Also want to know, are you familiar with a man's paper back in ' 78? It was in a rag, a UFO rag called UFOs Are Real, I think was the name of the magazine, and he wrote a book called Magnetic Starrise.
+Also want to know, are you familiar with a man's paper back in '78? It was in a rag, a UFO rag called UFOs Are Real, I think was the name of the magazine, and he wrote a book called Magnetic Starrise.
 
 [01:33:29] Edgar Mitchell:  
 Not familiar with that? I don't believe.
@@ -2705,7 +2705,7 @@ That's right. And also during the president vice presidential debate, what's the
 Ah, yes.
 
 [03:09:44] Caller 27 (Andrew):  
-And back in ' 62, if Dole was senator, they claimed that we temporarily were on the gold standard. Then Kennedy was assassinated; we quietly went off the gold standard again. There
+And back in '62, if Dole was senator, they claimed that we temporarily were on the gold standard. Then Kennedy was assassinated; we quietly went off the gold standard again. There
 
 [03:09:55] Art Bell:  
 Are there are a lot of people who thought that that was the reason for the assassination that he was preparing to take us back to it.

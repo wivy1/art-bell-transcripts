@@ -740,7 +740,7 @@ Thank you very much.
 And second of all, I like the JFK movie feel, the the faction type of feel that the show has. And third of all, try not to get out of the '60s too fast. I enjoy the '60s area, and also when you get into the '70s, I hope you can work in the UFO influence on disco music.
 
 [00:56:48] Bryce Zabel:  
-You know, you are not the first person, my friend, to to to bring up the disco connection. So we could hardly miss that out. Well, you know, you're right about the ' 60s. We are not going. We're moving on a collision course with New Year's Eve, nineteen ninety nine, for what will amount to, let's see, if this is we're coming up on New Year's of ninety six. So, and three years from now, we'll be arriving there. So that's that's our time frame. We plan to spend this season in sixty four, sixty five, and potentially getting into sixty six, and then next season we we plan to do basically the late sixties through the end of Watergate.
+You know, you are not the first person, my friend, to to to bring up the disco connection. So we could hardly miss that out. Well, you know, you're right about the '60s. We are not going. We're moving on a collision course with New Year's Eve, nineteen ninety nine, for what will amount to, let's see, if this is we're coming up on New Year's of ninety six. So, and three years from now, we'll be arriving there. So that's that's our time frame. We plan to spend this season in sixty four, sixty five, and potentially getting into sixty six, and then next season we we plan to do basically the late sixties through the end of Watergate.
 
 [00:57:29] Caller 5 (Tim):  
 Terrific. Well, and I know unfortunately ratings has a great deal to do with the success. So I hope that everyone that's listening who hasn't tuned in will take advantage and watch the show, and if they like it, make some kind of public comment about it, so the thing stays on the air.
@@ -1559,7 +1559,7 @@ Yes, I've heard of remote viewing, and I've even I've even seen that book. I thi
 Yes, but Wade Bryce
 
 [01:45:22] Bryce Zabel:  
-In the '60s, oh yes, you know, necessarily coming to the forefront in the ' 90s.
+In the '60s, oh yes, you know, necessarily coming to the forefront in the '90s.
 
 [01:45:27] Art Bell:  
 Yes, but when you get to the '70s, Bryce, they did a Ted Koppel did a Nightline show, and had remote viewers on, and released the news on that show that the U.S. government had secretly been doing remote viewing, had spent twenty million dollars over the last twenty years, so

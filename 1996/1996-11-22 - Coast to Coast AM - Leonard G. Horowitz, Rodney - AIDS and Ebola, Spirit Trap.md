@@ -65,7 +65,7 @@ That was ruled out. That what they showed is that it's true that sterilization o
 Right. How do we know that Dr. Acker had the attitude you described-that he felt that the government had done this and he was going to get back at them by killing others? How do we know he had that attitude?
 
 [00:06:17] Leonard G. Horowitz:  
-Because I did something that you didn't hear about, nor did any of the American people. I cross-matched Dr. Acker's personality profile with those of 36 serial killers studied by the FBI. I used the FBI's methods and materials to evaluate and investigate the case, and Dr. Acker maintained a classic organized serial killer personality profile, crime scene profile, and developmental history. That's how come I can say with a great deal of confidence, and I published this in December ' 94 issue of the British Dental Journal, initially in a article called "Murder and Cover Up" could explain the Florida Dental Aids mystery, and then that subsequently led to the publication of my last book called "Deadly Innocence: The Kimberly Bergalis Case." Now, the American news media blacked it out. I was interviewed on the BBC. British dentists and the British people know more about this issue than the American people.
+Because I did something that you didn't hear about, nor did any of the American people. I cross-matched Dr. Acker's personality profile with those of 36 serial killers studied by the FBI. I used the FBI's methods and materials to evaluate and investigate the case, and Dr. Acker maintained a classic organized serial killer personality profile, crime scene profile, and developmental history. That's how come I can say with a great deal of confidence, and I published this in December '94 issue of the British Dental Journal, initially in a article called "Murder and Cover Up" could explain the Florida Dental Aids mystery, and then that subsequently led to the publication of my last book called "Deadly Innocence: The Kimberly Bergalis Case." Now, the American news media blacked it out. I was interviewed on the BBC. British dentists and the British people know more about this issue than the American people.
 
 [00:07:13] Art Bell:  
 Well, that's frequently true of BBC reporting. It's very thorough. so how many people did he infect?
@@ -668,7 +668,7 @@ Now I found that extremely horrifying, based on the mass amount of evidence. I m
 All right. Well, let's talk a little bit about the vaccines. That's that's horrible. You're saying that our children's vaccines are contaminated With monkey viruses?
 
 [00:48:46] Leonard G. Horowitz:  
-Yes, and you know, praise the Lord. This past week, if your listeners simply go out, they don't believe me. That's fine. Just go out to your newsstand right now and get Money Magazine, December ' 96 issue, if they're not already sold out. Because that has the first good article exposing the scam. To this very day, the FDA has to turn a blind eye to as many as 100 simian monkey viruses per dose of the oral polio vaccine that we are by law by required to give our children.
+Yes, and you know, praise the Lord. This past week, if your listeners simply go out, they don't believe me. That's fine. Just go out to your newsstand right now and get Money Magazine, December '96 issue, if they're not already sold out. Because that has the first good article exposing the scam. To this very day, the FDA has to turn a blind eye to as many as 100 simian monkey viruses per dose of the oral polio vaccine that we are by law by required to give our children.
 
 [00:49:22] Art Bell:  
 How does it get in there?
@@ -680,7 +680,7 @@ Because the manufacturer, the vaccine is manufactured as it was in the 50s in mo
 Good Lord, and and we're injecting this into our children.
 
 [00:49:43] Leonard G. Horowitz:  
-Yes, indeed. And what's worse than that is that the FDA and the authorities have known this, and they've known since the ' 60s that this was a potential cancer risk.
+Yes, indeed. And what's worse than that is that the FDA and the authorities have known this, and they've known since the '60s that this was a potential cancer risk.
 
 [00:49:54] Art Bell:  
 So then, what do you do with your children? What do you tell the authorities? I mean, you're supposed to have your children vaccinated by law,
@@ -1520,7 +1520,7 @@ It sure is. Good morning, everybody. I'm Art Bell. For those of you who would li
 Art,
 
 [01:55:27] Art Bell:  
-I have. I have finally done it. After months of communicating with spirits from another realm, I've channeled a spirit, or some say a ghost, into a room which I have prepared for it. The spirit calls itself Everett, and Everett communicates both in our English language and telepathically. The room that I have Everett trapped in is sealed off by a series of electromagnetic devices, which he cannot stand to be within three inches of. Or I suppose he'd be. I'm adding this zapped like a bug. I don't know. I've worked this, worked on this since around July of ' 96, and tonight at seven oh six Central Time, I captured it. The spirit is a nonviolent one, and does seem to be somewhat scared. I have asked him a few questions that you may find of interest. Everett says we're being prepared for the great visit of our cousins from beyond. So I could not resist, and I asked Rodney, that's his name, to please send me a phone number. He did. I've got Rodney on the line. From where in Arkansas, Rodney?
+I have. I have finally done it. After months of communicating with spirits from another realm, I've channeled a spirit, or some say a ghost, into a room which I have prepared for it. The spirit calls itself Everett, and Everett communicates both in our English language and telepathically. The room that I have Everett trapped in is sealed off by a series of electromagnetic devices, which he cannot stand to be within three inches of. Or I suppose he'd be. I'm adding this zapped like a bug. I don't know. I've worked this, worked on this since around July of '96, and tonight at seven oh six Central Time, I captured it. The spirit is a nonviolent one, and does seem to be somewhat scared. I have asked him a few questions that you may find of interest. Everett says we're being prepared for the great visit of our cousins from beyond. So I could not resist, and I asked Rodney, that's his name, to please send me a phone number. He did. I've got Rodney on the line. From where in Arkansas, Rodney?
 
 [01:56:52] Rodney:  
 I'm calling from Fort Smith, Ark.
@@ -2725,7 +2725,7 @@ Sure on that. No, I'm not sure.
 Oh well, that would tell us whether more than one would be affected by it.
 
 [02:33:40] Rodney:  
-Right, because that was back in December of ' 95.
+Right, because that was back in December of '95.
 
 [02:33:44] Caller 17 (Penny):  
 So it could be a different one.

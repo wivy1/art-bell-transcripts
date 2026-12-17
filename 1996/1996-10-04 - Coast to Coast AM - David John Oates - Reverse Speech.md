@@ -29,7 +29,7 @@ That was disgusting. That really ruined me. And it's been a long battle ever sin
 All right. Well, how in the world? I'm curious. How in the world did you get an interest or even discover the concept of reverse speech?
 
 [00:06:43] David John Oates:  
-Well, it quite a simple story, really. I was running a halfway house for street kids in Australia in the outback, and this was back in ' 83. And we had an evangelist from the United States travelling through, and he was preaching that rock and roll is the devil's music, and if you play records backwards, you could hear satanic messages.
+Well, it quite a simple story, really. I was running a halfway house for street kids in Australia in the outback, and this was back in '83. And we had an evangelist from the United States travelling through, and he was preaching that rock and roll is the devil's music, and if you play records backwards, you could hear satanic messages.
 
 [00:07:05] Art Bell:  
 Backmasking.

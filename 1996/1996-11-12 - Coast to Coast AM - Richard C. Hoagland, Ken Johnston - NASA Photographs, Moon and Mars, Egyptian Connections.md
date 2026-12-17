@@ -1194,7 +1194,7 @@ Mr. Hoagland, Eric, and because I had an uncle who was a mason before he long be
 And he didn't go along with all the stuff they do did, and it's a lot of secrecy involved in it. And I agree with Mr. Hoagland on
 
 [01:57:09] Caller 9 (Scott):  
-Everything he's saying. Plus, I have been to the pyramid and the Sphinx and all that back in ' 85, and I got to go inside the chambers himself.
+Everything he's saying. Plus, I have been to the pyramid and the Sphinx and all that back in '85, and I got to go inside the chambers himself.
 
 [01:57:20] Art Bell:  
 All right. Well, I don't think anybody here is trying to actually bash Masons, and I don't think that's Richard's intent at all. And so, don't sort of join in in a sort of a agreement with bashing because that's not what's going on. And

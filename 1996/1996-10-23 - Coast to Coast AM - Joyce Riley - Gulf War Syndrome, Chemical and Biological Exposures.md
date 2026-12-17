@@ -686,7 +686,7 @@ Certainly did. And the problem with the Gulf War illness is the very same thing.
 Well, I want to talk about that. I definitely want to talk about that. But tell me something: How would a child acquire that disease? You're talking about a child born since the Gulf War, for example.
 
 [01:09:16] Joyce Riley:  
-Well, it is both because the proximity to the person is really what the factor is. Yes. Now, well, let's separate it. A lot of the babies, in fact, Nation Magazine gave a statistic, January of ' 95, that 67% of the babies born to affected Desert Shield, Desert Storm veterans have deformities.
+Well, it is both because the proximity to the person is really what the factor is. Yes. Now, well, let's separate it. A lot of the babies, in fact, Nation Magazine gave a statistic, January of '95, that 67% of the babies born to affected Desert Shield, Desert Storm veterans have deformities.
 
 [01:09:38] Art Bell:  
 67%. Yes.
@@ -1106,7 +1106,7 @@ Will hold it. One thing at a time. Okay,
 Joyce.
 
 [01:39:03] Joyce Riley:  
-Yes, I have, and probably, and you know, we have to to realize that people have different immune systems, and we're different, and we're exposed to probably different types of things at different times. Also, if you ever received any course of antibiotics for for the flu or whatever from ' 91 on, that may have helped you. So, I really can't answer, and I don't know. Just thank God, not everybody is ill with this disease, but unfortunately. And by the way, which unit were you attached to?
+Yes, I have, and probably, and you know, we have to to realize that people have different immune systems, and we're different, and we're exposed to probably different types of things at different times. Also, if you ever received any course of antibiotics for for the flu or whatever from '91 on, that may have helped you. So, I really can't answer, and I don't know. Just thank God, not everybody is ill with this disease, but unfortunately. And by the way, which unit were you attached to?
 
 [01:39:29] Caller 8 (Peter):  
 I was part of Special Ops.

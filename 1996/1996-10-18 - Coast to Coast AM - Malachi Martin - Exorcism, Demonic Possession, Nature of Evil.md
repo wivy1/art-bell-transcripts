@@ -1207,7 +1207,7 @@ The the the the time seems to be foreshortened as regards the what they call the
 A great change. A great change, however.
 
 [02:32:31] Malachi Martin:  
-A great, a very great change, and you know the old song, "Keep your eyes on the skies." I will keep my eyes on the skies from the beginning of this winter until the end of spring ' 97, because depending on what happens in that time, we will more or less have a prognosis for what's going to happen between now and 2000.
+A great, a very great change, and you know the old song, "Keep your eyes on the skies." I will keep my eyes on the skies from the beginning of this winter until the end of spring '97, because depending on what happens in that time, we will more or less have a prognosis for what's going to happen between now and 2000.
 
 [02:32:56] Art Bell:  
 How many human beings do you think will make it through this change?
