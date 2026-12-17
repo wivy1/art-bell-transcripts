@@ -191,7 +191,7 @@ I do, but feel free to send it on.
 Okay, well, thank you.
 
 [00:31:02] Art Bell:  
-All right, thank you. Take care. Well, who knows? I mean, if there are time travelers, and oh, by the way, tonight's guest is going to talk about exactly that question, along with a lot of other things. We've got a real heavyweight for you tonight. Professor Lawrence M. Krauss is Ambrose Swasey Professor of Physics, Professor of Astronomy, and Chair of the Physics Department at Case Western Reserve University. This is a heavyweight, somebody like Michio Kaku, really, a professor of physics. And one of the first questions we'll ask is about time travel. It's really pretty interesting. The physicists are beginning to feel more comfortable asking, answering questions about something like time travel. These theoretical physicists are getting to the point where they're beginning to talk openly about it. Even the very best of them. So, so let's think for a second. If time travel is theoretically possible, as the best minds would seem to agree that it may be, then where are the time travelers? Well, maybe that was one. Maybe that man just heard from one who would be in some way stranded or passing through this time, and like a '57 Chevy, you know, having carburetor troubles or something here in 2002. West of the Rockies, you're on the air.
+All right, thank you. Take care. Well, who knows? I mean, if there are time travelers, and oh, by the way, tonight's guest is going to talk about exactly that question, along with a lot of other things. We've got a real heavyweight for you tonight. Professor Lawrence M. Krauss is Ambrose Swasey Professor of Physics, Professor of Astronomy, and Chair of the Physics Department at Case Western Reserve University. This is a heavyweight, somebody like Michio Kaku, really, a professor of physics. And one of the first questions we'll ask is about time travel. It's really pretty interesting. The physicists are beginning to feel more comfortable asking, answering questions about something like time travel. These theoretical physicists are really getting to the point where they're beginning to talk openly about it. Even the very best of them. So, so let's think for a second. If time travel is theoretically possible, as the best minds would seem to agree that it may be, then where are the time travelers? Well, maybe that was one. Maybe that man just heard from one who would be in some way stranded or passing through this time, and like a '57 Chevy, you know, having carburetor troubles or something here in 2002. West of the Rockies, you're on the air.
 
 [00:32:34] Caller 4:  
 Hello. Hello. How you doing?
@@ -338,7 +338,7 @@ Right.
 So you could have a pretty good point. You might have some way, if you knew what you were doing, to avoid becoming a ghost. That's pretty interesting.
 
 [00:37:00] Caller 5 (Ross):  
-Yeah, I think it also has something to do with your interpretation of your dreams. So, like, you know, there's a fine line between when you fall asleep and when you're awake. And the Tibetan Book of the Dead refers to these as like, is to when you breathe your final breath, you go into a bardo state, and they describe each state, and so they kind of give you like an idea what to look for.
+Yeah, I think it also has something to do with your interpretation of your dreams. So, like, you know, there's a fine line between when you fall asleep and when you're awake. And the Tibetan Book of the Dead refers to these as like, is to when you breathe your final breath, you go into a bardo state, and they describe each state, and so they kind of give you like an idea of what to look for.
 
 [00:37:24] Art Bell:  
 Okay, but what about the children, sir? There are so many children, and surely you could not expect a child of two or three or four or five years old, for example, to be sufficiently advanced spiritually to avoid ghostdom. And as a matter of fact, when I have these EVP people on, which I will at the end of the week, you will hear more times than not the voice of a child.
@@ -536,7 +536,7 @@ Well, actually, he even said something more that maybe resonates with your liste
 Where are the time travelers? Exactly.
 
 [00:52:20] Lawrence M. Krauss:  
-Of course, I countered him by saying they all went back to the 1960s and no one noticed. But in any case, there are many questions, and so if you're going to allow for universal time travel, you have to try and address those things. But the law, general relativity, as a theory, allows in principle for time travel. It, however, we know that in order for time travel to occur, then there must be very exotic types of energy that you have to be able to create, totally different than anything we know of normally on Earth or in stars. Because in fact, relativity tells us that space and time, in fact, respond to the presence of matter and energy. That's the aspect that space curves in the presence of matter, and clocks change the rate at which they tick in the presence of matter. In fact, a clock on the first floor of a building actually ticks at a slightly different rate than a clock at the top floor. That was one of the predictions of general relativity. It's a very, very small difference, but in fact, it was measured in the 1940s and '50s for the first time with atomic clocks.
+Of course, I countered him by saying they all went back to the 1960s and no one noticed. But in any case, there are many questions, and so if you're going to allow for universal time travel, you have to try and address those things. But the law of general relativity, as a theory, allows in principle for time travel. It, however, we know that in order for time travel to occur, then there must be very exotic types of energy that you have to be able to create, totally different than anything we know of normally on Earth or in stars. Because in fact, relativity tells us that space and time, in fact, respond to the presence of matter and energy. That's the aspect that space curves in the presence of matter, and clocks change the rate at which they tick in the presence of matter. In fact, a clock on the first floor of a building actually ticks at a slightly different rate than a clock at the top floor. That was one of the predictions of general relativity. It's a very, very small difference, but in fact, it was measured in the 1940s and '50s for the first time with atomic clocks.
 
 [00:53:36] Art Bell:  
 What about with respect to motion? I mean, those are two clocks that are not in relative motion. However, they I understand they've taken two clocks and put them on jet planes going in opposite directions and measured a pretty significant difference.
@@ -806,7 +806,7 @@ Well, you know, unfortunately, a lot of that is hype in the sense that we use th
 You do understand, don't you? The average person really has a hard time with this.
 
 [01:15:24] Lawrence M. Krauss:  
-Of course, and not just the average person, but everyone does. It's hard. It's impossible to imagine how you could compress everything we see into such a small region. And it amazes me when I think about it. In fact, my book, Atom, in a sense, was a way to try and personalize that because it's a history of an individual oxygen atom in a glass of water that you're drinking tonight, history of that atom from the beginning of the universe to the end. And I tried just to personalize it and make that atom the hero because it's very hard in an abstract sense to try and imagine those configurations.
+Of course, and not just the average person, but everyone does. It's hard. It's impossible to imagine how you could compress everything we see into such a small region. And it amazes me when I think about it. In fact, my book, Atom, in a sense, was a way to try and personalize that because it's a history of an individual oxygen atom in a glass of water that you're drinking tonight, a history of that atom from the beginning of the universe to the end. And I tried just to personalize it and make that atom the hero because it's very hard in an abstract sense to try and imagine those configurations.
 
 [01:15:57] Art Bell:  
 Are there words you could give us that would attempt to describe how something the size of a baseball becomes all that is and can be seen?
@@ -818,7 +818,7 @@ Well, I can. We can try and follow it back step by step and see what happens. I 
 Right.
 
 [01:16:55] Lawrence M. Krauss:  
-We see it. The inside of the star collapses to form something called a neutron star, which is so dense that all of the atomic nuclei in all of the atoms in that star are actually touching, and the whole star collapses from the size of larger than the Earth to the size of Manhattan in a second. And the amazing is we can see it happen.
+We see it. The inside of the star collapses to form something called a neutron star, which is so dense that all of the atomic nuclei in all of the atoms in that star are actually touching, and the whole star collapses from the size of larger than the Earth to the size of Manhattan in a second. And the amazing thing is we can see it happen.
 
 [01:17:17] Art Bell:  
 All right, but you've still got a long way to go.
@@ -854,7 +854,7 @@ And every single prediction we can make on the basis of that idea is in agreemen
 Well,
 
 [01:19:20] Lawrence M. Krauss:  
-I mean, and you could say, well, maybe it's not. And the point is, one of the biggest misconceptions about science is that people think science can prove something to be- It can't. It can only prove something to be false, and it's false if it disagrees with experiments. There could all, even if a theory agrees with every observation you can make, there could always be a new observation down the line that would require you to revise your theory somewhat. It wouldn't make it wrong. Newton's laws are not wrong. They still apply today, just like they were when Newton developed them. But at the extremes of scale, and extremes of speed, we've had to revise them a little. Einstein had to revise them at one scale and quantum mechanics at another.
+I mean, and you could say, well, maybe it's not. And the point is, one of the biggest misconceptions about science is that people think science can prove something to be- It can't. It can only prove something to be false, and it's false if it disagrees with experiments. There could all, even if a theory agrees with every observation you can make, there could always be a new observation down the line that would require you to revise your theory somewhat. It wouldn't make it wrong. Newton's laws are not wrong. They still apply today, just like they were when Newton developed them. But at the extremes of scale and the extremes of speed, we've had to revise them a little bit. Einstein had to revise them at one scale and quantum mechanics at another.
 
 [01:20:00] Art Bell:  
 But let's say that you physicists, theoretical physicists, can get us back to a baseball and to one second after the bang. You know about the temperatures and everything. But then just leaping across that one second, be you know, then you get like the God second, don't you?
@@ -914,7 +914,7 @@ Exactly. Motion. Motion is the way we measure it. Exactly. But motion requires m
 Yes.
 
 [01:22:24] Lawrence M. Krauss:  
-But it could be at very, very earliest instance when all of the mass of the universe was in a region smaller than the size of the atom. That space itself, the concept of space itself, breaks down. It's not a good quantity. We don't know. We know that if we take the classical notions of space and time and try and apply them back then, then you get nonsensical predictions. And so it could just be that a better theory of space and time would give us better predictions, or it could be that space and time themselves actually grew out of the Big Bang, and therefore the classical notions that we use to describe the reality we experience don't apply back then. Just like at quantum mechanical levels, just like at the level of individual atoms, many of the classical notions that are associated with notions of a baseball and when a batter hits it, don't apply anymore. When you're talking about electrons and atoms, we've had to learn that you know our myopia, our cosmic myopia, is rivat. It's one of the greatest things about science. It forces us to realize that the way we view the world and what we think is sensible need not always be right.
+But it could be at very, very earliest instance when all of the mass of the universe was in a region smaller than the size of the atom. That space itself, the concept of space itself, breaks down. It's not a good quantity. We don't know. We know that if we take the classical notions of space and time and try and apply them back then, then you get nonsensical predictions. And so it could just be that a better theory of space and time would give us better predictions, or it could be that space and time themselves actually grew out of the Big Bang, and therefore the classical notions that we use to describe the reality we experience don't apply back then. Just like at quantum mechanical levels, just like at the level of individual atoms, many of the classical notions that are associated with motions of a baseball when a batter hits it, don't apply anymore. When you're talking about electrons and atoms, we've had to learn that you know our myopia, our cosmic myopia, is rivat. It's one of the greatest things about science. It forces us to realize that the way we view the world and what we think is sensible need not always be right.
 
 [01:23:32] Art Bell:  
 Well, professor, do you contemplate the probability of a giant nothingness prior to that instant, a giant waiting theater for the paints to be applied?
@@ -956,7 +956,7 @@ Before he, you know, did all his things. Well, you go back in a wormhole, you do
 All right, professor, hold on, hold it right there. We'll be right. You're doomed to just keep repeating it, time after time after time after time. Isn't it something? The world we live in.
 
 [01:28:50] Art Bell:  
-Professor Lawrence M. Krauss is my guest. Very distinguished, lots of credentials, a theoretical physicist, and much more. He's also professor of astronomy, and so we've got a million miles to travel here. Not enough time to do it. We're going to get right on.
+Professor Lawrence M. Krauss is my guest. Very distinguished, lots of credentials, a theoretical physicist, and much more. He's also a professor of astronomy, and so we've got a million miles to travel here. Not enough time to do it. We're going to get right on.
 
 [01:30:32] Art Bell:  
 Back to it we go, Professor Lawrence M. Krauss once again. Professor, you were saying there might be another way to avoid the grandmother problem. I threw up the multiverse idea, or the new universe idea, I guess, instantly when you pervert what was supposed to happen. What other way might there be?
@@ -1004,7 +1004,7 @@ At least, yeah. Well, at least the world of that person's experience.
 Oh my!
 
 [01:32:19] Lawrence M. Krauss:  
-It would mean that nature itself, because remember, space and time are both dynamical in general relativity, and so you go through a circle in space, and in principle, you might imagine you go through a circle in time. But if space time is circular, then it's a property of space time, and so you know it allows time travel, but it doesn't. But it's very specific about how it allows it. So -
+It would mean that nature itself, because remember, space and time are both dynamical in general relativity, and so you can go through a circle in space, and in principle, you might imagine you go through a circle in time. But if space time is circular, then it's a property of space time, and so you know it allows time travel, but it doesn't. But it's very specific about how it allows it. So -
 
 [01:32:40] Art Bell:  
 Well, they do say history repeats itself, right? So maybe somebody already blew it for us.
@@ -1175,7 +1175,7 @@ When you look at our present civilization and the direction we're moving right n
 Well, of course, the great thing about the future is one doesn't know what's going to happen. But I think that actually I think it's reasonable to assume that we will continue to broadcast and use electromagnetic radiation to communicate. It's the most efficient way to do that. But what we'll find probably is we have the power outputs we need to generate are smaller because we'll find more. You know, we'll be able to develop more efficient receivers. But I mean, radiation. We can detect electromagnetic radiation very efficiently. We if with the Arecibo radio telescope, if we wanted, if there was a light bulb on Jupiter emitting radiation with the 100-watt light bulb, we could easily detect it with the Arecibo radio telescope. It's not. I mean, electromagnetic radiation is incredibly easy to detect. And so.
 
 [01:47:49] Art Bell:  
-Yes, but what I'm saying is the human race may not stick with it for that long. Relatively, I mean, a few hundred years maybe.
+Yes, but what I'm saying is the human race may not stick with it for that long. Relatively, I mean, it's only a few hundred years, maybe.
 
 [01:47:56] Lawrence M. Krauss:  
 Maybe, and if that were the case, then of course it makes the situation even harder.
@@ -1187,7 +1187,7 @@ Well, unless we learn to look at some other frequency or something. Now, hold on
 Still stuck on the concept of Lucy with scales. The I Love Lucy show. Now, if a dinosaur did live, perhaps it would have been. You get it right. Professor Lawrence M. Krauss is my guest. He's a theoretical physicist and he is a professor of astronomy as well. An absolutely fascinating interview, which will continue right after the sax. You gotta have reverence for that sax. We'll be right back.
 
 [01:52:11] Art Bell:  
-Professor Krauss, welcome back. Since you're an astronomer and theoretical physicist as well, it seems to me appropriate to ask you about this. Lately, the new theory is that not only is the Big Bang - did the Big Bang occur, but everything is now beginning to actually accelerate away from everything else, so that in the end, it's going to be kind of a thing where I actually read a story where the light from distant stars will begin to blink out. The night sky will begin to - save that which is really close to us - the night sky will begin to be devoid of stars. Everything will move away from everything else until we finally freeze to death in the darkness.
+Professor Krauss, welcome back. Since you're an astronomer and a theoretical physicist as well, it seems to me appropriate to ask you about this. Lately, the new theory is that not only is the Big Bang - did the Big Bang occur, but everything is now beginning to actually accelerate away from everything else, so that in the end, it's going to be kind of a thing where I actually read a story where the light from distant stars will begin to blink out. The night sky will begin to - save that which is really close to us - the night sky will begin to be devoid of stars. Everything will move away from everything else until we finally freeze to death in the darkness.
 
 [01:53:01] Lawrence M. Krauss:  
 Yeah, I think I wrote that.
@@ -1430,7 +1430,7 @@ Well, yes.
 They did.
 
 [02:19:58] Lawrence M. Krauss:  
-Yes, they did. I mean, they picked a good word, right? Because you know when you talk about a transporter or teleportation, everyone gets excited. And what they did is an interesting application of the laws of quantum mechanics to destroy a single elementary particle in this case a photon, a piece of light, in one place, and instantaneously produce the exact same configuration somewhere else.
+Yes, they did. I mean, they picked a good word, right? Because you know when you talk about a transporter or a teleportation, everyone gets excited. And what they did is an interesting application of the laws of quantum mechanics to destroy a single elementary particle in this case a photon, a piece of light, in one place, and instantaneously produce the exact same configuration somewhere else.
 
 [02:20:24] Art Bell:  
 Boy, that sounds just like Star Trek.
@@ -1574,13 +1574,13 @@ Well, I never dressed up, but I certainly watched it.
 Quintessence: The Mystery of the Missing Mass, The Fifth Essence: The Search for Dark Matter in the Universe, and Fear of Physics: A Guide for the Perplexed. Star Trek was more than just another television show, wasn't it? I mean, somebody obviously had an awful lot of insight into. They must have had a theoretical physicist on staff someplace or another.
 
 [02:30:24] Lawrence M. Krauss:  
-You'd think so, but they really didn't. I mean, they, you know, Gene Roddenberry used to know a little bit, and he, and but, and they used to go talk to people at JPL every now and then, but and some of the people I've talked to, some of the writers and the art directors, like to read Scientific American. It's kind of amazing how often. Kind of their intuition was very close to the real world, even when I think they really didn't know what they were doing. It's kind of amazing. One of my favorite examples is an early episode of Star Trek. They one of I think the third episode. They go too close to the gravitational field of something they call a black star, and they get sent back in time.
+You'd think so, but they really didn't. I mean, they, you know, Gene Roddenberry used to know a little bit, and he, and but, and they used to go talk to people at JPL every now and then, but and some of the people I've talked to, some of the writers and the art directors, like to read Scientific American. It's kind of amazing how often. Kind of their intuition was very close to the real world, even when I think they really didn't know what they were doing. It's kind of amazing. One of my favorite examples is an early episode of Star Trek. They one of I think the third episode. They go too close to the gravitational field of something that they call a black star, and they get sent back in time.
 
 [02:31:08] Art Bell:  
 Yes. Oh yeah.
 
 [02:31:08] Lawrence M. Krauss:  
-And I remember looking at saying, well, that's okay. The writers didn't know the word is black hole, but they came pretty close. Then I checked the air date of the episode, and it was that it aired about six months before the physicist John Wheeler invented the term black hole.
+And I remember looking at that and saying, well, that's okay. The writers didn't know the word is black hole, but they came pretty close. Then I checked the air date of the episode, and it was that it aired about six months before the physicist John Wheeler invented the term black hole.
 
 [02:31:23] Art Bell:  
 Isn't that interesting?
