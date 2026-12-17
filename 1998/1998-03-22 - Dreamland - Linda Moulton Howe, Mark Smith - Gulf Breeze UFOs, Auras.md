@@ -214,7 +214,7 @@ Thank you, Art, very much. And for people listening, if you have any information
 [00:19:20] Art Bell:  
 That's it. Thank you, Linda, and good luck with the brand new book. That's Linda Moulton Howe and Company in Florida, where an awful lot of action is going on. I'm Art Bell from the High desert near Dreamland. This is Dreamland.
 
-[00:20:05] Ross Mitchell:  
+[00:20:05] Ross Mitchell (recording):  
 First-time callers to Dreamland may reach Art Bell at area code 702-727-1222. That's area code 702-727-1222. Now here again is Art Bell.
 
 [00:20:19] Art Bell:  
