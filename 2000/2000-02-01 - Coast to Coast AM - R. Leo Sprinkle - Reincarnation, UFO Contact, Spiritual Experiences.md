@@ -1103,10 +1103,10 @@ Yes.
 And it really has to do with with with making an analogy with children. If children understood why, as you put it, if you don't get math in first grade, you're gonna get it in third grade. You're gonna get it in seventh grade. these are life experiences, and if you already knew all the things that you have to in a lifetime, then it would really do you no good to live that life. What does Dr. Sprinkle think about that?
 
 [01:48:54] R. Leo Sprinkle:  
-Yeah, I can hear the breathlessness. I
+Yeah, I can hear the breathlessness.
 
 [01:48:56] Caller 5:  
-Ran down to get a portable phone.
+I ran down to get a portable phone.
 
 [01:48:59] R. Leo Sprinkle:  
 Oh, I see. I didn't know how much of it was physical and how much it was emotional.
@@ -1243,10 +1243,10 @@ But yes,
 Recommendation by others. Okay, doctor, our time is up. What what a pleasure having you on the air.
 
 [01:58:34] R. Leo Sprinkle:  
-It's been a pleasure for me. Thank you so much. I
+It's been a pleasure for me. Thank you so much.
 
 [01:58:36] Art Bell:  
-Hope everybody runs out and grabs soul samples.
+I hope everybody runs out and grabs soul samples.
 
 [01:58:39] R. Leo Sprinkle:  
 And also a book, King of Travelers, by Ed Martin, about Jesus' last years in India, and maybe someday Michael Robertson will get his work on lunar and solar eclipses and UFO sightings to the forefront. There are some people. Thank you. Ed,
