@@ -630,25 +630,22 @@ But eventually they're going to be fooling with very, very low frequencies, and 
 Right. It is interesting though that I I have felt some unusual. In one case, I will say there is one case where.
 
 [01:01:26] Art Bell:  
-All right, hold the case. We're at the bottom of the hour. We'll come back and discuss that in a moment. one case where something happened, we'll find out.
+All right, hold the case. We're at the bottom of the hour. We'll come back and discuss that in a moment. One case where something happened. We'll find out.
 
 [01:01:43] Ross Mitchell:  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [01:01:53] Art Bell:  
-Hi, I'm Art Bell. Survey says people love it, and I think you will too. We don't do your cookie cutter style talk radio. We don't sit here and bash for hours on end. Instead, we explore interesting, intriguing, strange, even bizarre topics. I'll tell you what, it's a lot of fun. It's different, and it's right here in the middle of the night, Art Bell
+Hi, I'm Art Bell. Survey says people love it, and I think you will too. We don't do your cookie cutter style talk radio. We don't sit here and bash for hours on end. Instead, we explore interesting, intriguing, strange, even bizarre topics. I'll tell you what, it's a lot of fun. It's different, and it's right here in the middle of the night.
 
 [01:02:24] Ross Mitchell:  
-Interviews Dr. John Haaland, president of PEAR Incorporated, on psychokinesis. That's this weekend on Dreamland.
+Art Bell interviews Dr. John Haaland, president of PEAR Incorporated, on psychokinesis. That's this weekend on Dreamland.
 
-[01:02:32] Ross Mitchell:  
-This is Art Bell.
-
-[01:02:33] Art Bell:  
-If human beings only use a small portion of our brains, what makes us think we know it all? Just because we can't prove it yet does not mean it may not be so.
+[01:02:32] Art Bell:  
+This is Art Bell. If human beings only use a small portion of our brains, what makes us think we know it all? Just because we can't prove it yet does not mean it may not be so. Dreamland.
 
 [01:03:22] Ross Mitchell:  
-Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255, east of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network
+Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255, east of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [01:03:44] Art Bell:  
 And story we're doing is that of a very, very, very interesting man named John Shepherd. And I'm not sure we should be doing it on radio. This probably is a story for television, because of the visual aspect of it. I know that not all of you, by a long shot, have computers and can see the photographs that we've got up on the website. I've intentionally had them there for several days, so that you could see the magnitude of what it is we're talking about. As a matter of fact, a faxer here says it quite well. Art, the photographs on your web page are a must. The visual provided brings his efforts alive. This is more than obsession. It's dedication, genius at work. That's Daryl in Rancho Mirage, and I absolutely agree with that. John has converted his entire house to a ultra low frequency transmitter in the 40 hertz range, running about a thousand watts, which is a lot of power at that frequency, extremely high voltage, and it looks like the wildest lab that you've ever seen in your whole life. John looks a little eccentric, perhaps, but sounds and otherwise looks quite normal, and he's trying to attract UFOs with these ultra low frequencies. And again, I would ask that only those of you that have seen the photographs call, so the audience can get a sense of what it is we're talking about. Because without this visual, it's really it's hard to imagine, frankly. Incidentally, Christie Brinkley was just a guest, I guess, tonight on the Jay Leno show, and it seems Christie Brinkley just had a UFO encounter of some sort, with which the FBI became involved. Yes, the FBI. All right, back now to John Shepherd. John,
