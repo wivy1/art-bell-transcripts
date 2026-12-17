@@ -232,7 +232,7 @@ Okay, I think there's two things going on here. One of which is that the Governm
 By the way, Doctor, where does it go from here? Does it now close down because of their explanation? Oh-
 
 [00:25:04] Richard Boylan:  
-Oh, no, no, no. Let me pursue this. So now we've got two, and and I understand there's a third congressperson going to join this. The GAO, I have gotten- Senator Feinstein was kind enough to send a report from the national- and an international security expert for the the Government Accounting Office saying that he is now getting full cooperation from the agencies involved, and I understand from a usually well-informed source that they've gotten nine feet of documents from a Department of Defense documents cache in the Midwest related to this, and are now poring through those. So there's there's pressure because the the the truth is going to come out on Roswell.
+Oh, no, no, no. Let me pursue this. So now we've got two, and and I understand there's a third congressperson going to join this. The GAO, I have gotten- Senator Feinstein was kind enough to send a report from the national- and an international security expert for the the Government Accounting Office saying that he is now getting full cooperation from the agencies involved, and I understand from a usually well-informed source that they've gotten nine feet of documents from a Department of Defense documents cache in the Midwest related to this, and are now poring through those. So there's there's pressure because the truth is going to come out on Roswell.
 
 If anybody still needs to be convinced, the second thing is that I think what is going on here is an extremely sophisticated disinformation psychological warfare project, and here's what I mean by that. If if you were in the shoes of the cover-up folks in in the government on the UFO matter, and if you knew that forces were at work as they are with the GAO and so forth, and all these witnesses to Roswell whose depositions have been taken by this Washington, D.C., law firm and all ready to go the minute congressional hearings- that people are working on having congressional hearings, if you knew that all this excrement was in the pan, so to speak, and it's all going to come tumbling out, then how how do you do damage control?
 
@@ -817,7 +817,7 @@ We know because another part of that same '92 tripart that we talked about, my A
 
 So it's very clear that this is a technology that elements within the aerospace industry and and military intelligence have acquired and mastered to some degree.
 
-Now, whether this is being used to deceive us, I think the agenda appears to be in the overt world to rapidly advance our military advantage over the rest of the world by by by stealth and anti-gravitational and propulsion technologies that jump well ahead of where we would have been just by by guess and by gosh.
+Now, whether this is being used to deceive us, I think the agenda appears to be in the overt world to rapidly advance our military advantage over the rest of the world by stealth and anti-gravitational and propulsion technologies that jump well ahead of where we would have been just by by guess and by gosh.
 
 [01:31:50] Art Bell:  
 Okay, well, that would certainly do it. The establishment, in other words, you don't lean toward the new world order?
