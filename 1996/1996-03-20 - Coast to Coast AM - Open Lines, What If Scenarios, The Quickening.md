@@ -231,13 +231,10 @@ You know, so you burn a log in the fireplace, you're taking all that mass, or a 
 Log mass. Well, let's talk larger scale. When you burn down significant portions of the rainforest, yes, you're converting quite a bit of mass. That's correct. So the two either might balance out, or on balance, we might even be shrinking.
 
 [00:35:19] Caller 3 (Ken):  
-Well, I doubt that because don't forget that most of the vegetation on Earth is in the ocean. It's a little hard to burn
-
-[00:35:28] Unknown Speaker 1:  
-That
+Well, I doubt that because don't forget that most of the vegetation on Earth is in the ocean. It's a little hard to burn that off.
 
 [00:35:29] Art Bell:  
-Off. That is true, actually. Well, both of them very good. What if, sir? And I thank you for the call. That is a well thought out call. It is certainly true. You can convert energy to mass, or mass to energy, or in a gaseous form, or whatever.
+That is true, actually. Well, both of them very good what ifs, sir, and I thank you for the call. That is a well thought out call. It is certainly true. You can convert energy to mass, or mass to energy, or in a gaseous form, or whatever.
 
 [00:35:54] Art Bell:  
 So what if we're getting bigger? So what if we are? Would that have an effect, a geologic effect? I'm sure that it would. Certainly, we know the Ring of Fire is more alive than I've ever seen it in my life. I've never seen anything like the number of volcanoes and earthquakes and things that are going on. At any rate, we'll be right back. And the caller was correct. The news today is not good. It's all about murder, rape, convictions for murder, fights about the death penalty, and crime. As we continue to literally eat ourselves up alive as a society, it was depressing even having to read it all to you. First time caller line, you're on the air. Hi. Hello there. Going once. Going twice. That's all you get. West of the Rockies, you're on the air. Hi.
@@ -840,11 +837,8 @@ Well, I was just wondering, what if every time we kill somebody, that they go to
 [01:18:47] Art Bell:  
 Well, all right. Thank you. If every if every killing engendered a haunting, well, we don't know that it does not. And people have long toyed with the concept of karma. You do something bad, and maybe not today, maybe not tomorrow, but eventually it comes back and bites you in the butt. So it may be that that's not such a wild theory. Who knows? I generally agree with that, and I generally kind of believe in karma. Things come back to you, good things or bad things. They eventually come back to you. Anyway, we're going to pause here, and We'll be right back. What ifs? The quickening list. We're going to build it over the next couple of days. Dear Art, here are a couple of what ifs for you. What if Einstein was wrong about the energy, the theory of general relativity? Instead of things appearing smaller as they travel away from you, they actually do get smaller. What if our perception of size or mass is skewed by distance, so so much so that 90% of the universe appears to be missing?
 
-[01:20:09] Unknown Speaker 2:  
-Mmm.
-
-[01:20:10] Art Bell:  
-What if the what if death is simply a disease that everyone has. What happens when they find the death gene? What if we are traveling in time in the opposite direction of our creator? Wouldn't that explain a lot? Tim in St. Paul, Minnesota. Tim, he says, P.S. Sorry I disclosed your nerdiness at 18, but you demonstrated it yourself when you played some of your old airchecks. Well, Tim, I suppose you were a master of Chinese ancient knowledge at 18, huh? I mean, I was 18, Tim. Give me a break. You know, I was just barely into the world of radio and not into the world of commercial radio at all, and I was just having fun. I was not a nerd, Tim. Yes, I was. West of the Rockies, you're on the air. Hello. Oh,
+[01:20:09] Art Bell:  
+Mmm. What if the what if death is simply a disease that everyone has? What happens when they find the death gene? What if we are traveling in time in the opposite direction of our creator? Wouldn't that explain a lot? Tim in St. Paul, Minnesota. Tim, he says, P.S. Sorry I disclosed your nerdiness at 18, but you demonstrated it yourself when you played some of your old airchecks. Well, Tim, I suppose you were a master of Chinese ancient knowledge at 18, huh? I mean, I was 18, Tim. Give me a break. You know, I was just barely into the world of radio and not into the world of commercial radio at all, and I was just having fun. I was not a nerd, Tim. Yes, I was. West of the Rockies, you're on the air. Hello. Oh,
 
 [01:21:11] Caller 14:  
 Hello, Art Bell, my one.
@@ -1261,13 +1255,10 @@ Well, I need something profound, like how to get on your web page on a computer.
 Do you have a computer?
 
 [01:41:58] Caller 20:  
-No, my friend has one, and I and I and I told her that `www.artbell.com`.
+No, my friend has one, and I told her that `www.artbell.com`.
 
-[01:42:01] Unknown Speaker 3:  
-No, no, no. `www.dot.artbell.com`.
-
-[01:42:04] Art Bell:  
-Dot. Got to have the dots in the right place, or it doesn't work.
+[01:42:01] Art Bell:  
+No, no, no. `www.artbell.com`. Dot. Got to have the dots in the right place, or it doesn't work.
 
 [01:42:11] Caller 20:  
 Okay, and that's all it takes. Just punch that in with that HTTP or whatever.
@@ -1505,7 +1496,7 @@ And then I went to the market, and amazingly, the checker knew nothing about it.
 [01:54:10] Art Bell:  
 Well, I guess that's the way I felt about it when I saw it too. All of us felt that, you know, this business of we were what was it? What was the abuse excuse?
 
-[01:54:23] Unknown Speaker 4:  
+[01:54:23] Unknown Speaker 1:  
 Incest,
 
 [01:54:23] Art Bell:  
@@ -2608,7 +2599,7 @@ How do you get the commercials in there?
 [02:33:27] Art Bell:  
 Magic.
 
-[02:33:29] Unknown Speaker 5:  
+[02:33:29] Caller 38:  
 Huh.
 
 [02:33:30] Art Bell:  
@@ -2848,13 +2839,10 @@ I wouldn't doubt it.
 You know, people were complaining because they shut the doors at four o'clock. If they hadn't, I knew I wouldn't have been out of there at all. As it was, I stayed until eight thirty, and I was ready to drop.
 
 [02:41:16] Caller 41 (Sandman):  
-I don't doubt it. I don't see I could sign that many autographs.
+I don't doubt it. I don't see how you could sign that many autographs.
 
-[02:41:20] Unknown Speaker 6:  
-Yeah,
-
-[02:41:21] Art Bell:  
-Yeah, I know. I I still don't know how I did it. I just kept going.
+[02:41:20] Art Bell:  
+Yeah, yeah, I know. I I still don't know how I did it. I just kept going.
 
 [02:41:27] Caller 41 (Sandman):  
 One of the things I had for your quickening list: the fundamental breakdown of family values. I think is a big one. Just
