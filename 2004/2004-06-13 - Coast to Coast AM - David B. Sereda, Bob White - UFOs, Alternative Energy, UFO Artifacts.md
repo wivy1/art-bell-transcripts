@@ -523,8 +523,8 @@ No, I didn't know what to do with it.
 [00:20:48] Art Bell:  
 All right, I tell you, hold on, Bob, stay right there. Remember, this could happen to you. This man had an encounter with a, actually, two ships, which then virtually spit something or ejected something at him, and we've got a picture of that something on the website right now, `coasttocoastam.com`. And then he's well, that kind of changed his life in more ways than one, and we'll find out more about that in a moment. From the high deserts, where indeed you can gaze out over a 40 mile vista. Can you imagine that? In the middle of the night, I'm Art Bell.
 
-[00:22:36] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+[00:22:36] Ross Mitchell (recording):  
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:17] Art Bell:  
 So my guest Bob and a young lady named Jan are on their way to Vegas one day, middle of the night, about two a.m. Out in a remote part of Colorado, suddenly there's a light. It's near some tracks. First they think it has to do with railroad. It doesn't. This is a craft of some kind, and they stop and they watch the craft. And then pretty soon one craft disappears inside of another craft. And then suddenly, putrocky, this thing excretes or spits or dumps or fires this piece of whatever in the world it is that we're looking at right here. It's on the website. You need to take a look at this. It's obviously, it's been in a very high temperature situation. It's metallic. It's pretty good size. It's been tested at several locations, and you have not yet heard the whole story. Man, I'll tell you what. You know you're talking to a trusting guy when halfway through a conversation on a radio program being aired on 500 affiliates nationwide, he starts giving his phone number out. Oh, Bob. Welcome back. Okay, so Bob, there's a number of things I want to finish up with this. I mean, so far that wouldn't have turned you from U.S. military to ET, not getting a rejection slip in essence from NIDS saying it's terrestrial in origin or something. That wouldn't have done it. So what did?
@@ -1069,8 +1069,8 @@ Thank you so.
 [00:42:13] Art Bell:  
 Right, I do affirm this for you. Once you've seen something, or make that twice in my case, you're never quite exactly the same person ever again.
 
-[00:43:29] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+[00:43:29] Ross Mitchell (recording):  
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:44:57] Art Bell:  
 Well, you just heard an hour long account by Bob White of an experience he had and an apparent artifact from that experience, and where it's and what it's done to his life, really, in a lot of ways. I told you tonight was UFO-related, and so it shall be. David Sereda's first aspiration in life-he's our guest coming up-was to become an astronaut. That's what he wanted. In 1968, though, David and a friend witnessed a UFO, along with hundreds of other witnesses. And once again, after this experience, David grew up. You might have imagined as a UFO enthusiast, never living in doubt of the phenomena that has swept the world since the Roswell incident in 1947. His interest in space, religion, philosophy, astronomy, science has led him on his career in related fields. He's worked deeply in high technology on environmental and humanitarian issues, and as a professional photographer, for over 20 years. He studied world religion, science, physics, and paranormal psychology for over 25 years. In a moment, David Sereda. It would be kind of, I guess, in keeping with what we've been discussing tonight. First of all, David, welcome to the program.
@@ -1561,7 +1561,7 @@ You might. You never know. But Maglich is, you know, is focused on bomb detectio
 [01:25:16] Art Bell:  
 All right, hold it right there, David. So there you have it. The whole thing once again. There's a viable solution for our energy if it's all true and helium-3 really is relatively stable, and we're not going to touch- at least not till about 2024, or just before we absolutely use up the last drop of oil. My guest is David Sereda, and we're about to delve into other areas, ufology, for example. So don't touch that dial.
 
-[01:27:44] Ross Mitchell:  
+[01:27:44] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:28:24] Art Bell:  
@@ -1735,7 +1735,7 @@ I know. I'm very aware. At Berkeley, they finally duplicated it. And what's real
 [01:47:00] Art Bell:  
 Yes, I- I know. Hold on, David. We're here at the bottom of the hour. That's all true. Lazar told that story so many years ago about element 115, and yet here come the stories about element 115. What do you think? They're here. We can't see them, but perhaps in other spectrums and other vibration states, you can.
 
-[01:48:45] Ross Mitchell:  
+[01:48:45] Ross Mitchell (recording):  
 To talk with Art Bell, call the wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:49:41] Art Bell:  
@@ -2011,8 +2011,8 @@ Well, for myself, and you know, I've practiced meditation for you know 25 years 
 [02:08:42] Art Bell:  
 All right, hold it right there, David. We're at the top of the hour. We are going to open the phone lines for David Sereda. Allow you to ask anything you want. He's a multifaceted man. I'm Art Bell.
 
-[02:10:41] Ross Mitchell:  
-Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+[02:10:41] Ross Mitchell (recording):  
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:11:23] Art Bell:  
 A new religion that will bring you to your knees. I saw a fascinating CNN story earlier today. CNN was running this story that they're beginning. Some people are beginning to take the Bible and print it word for word in magazine format, so that people will read it. So few people are willing to open the Bible and read it that they're actually going to print it now in magazine form for modern people. We can barely get people to worship as it is these days, a great, great, great many of them. And here's David Sereda talking about aliens landing, revealing themselves to be our creators. In which case, indeed, you would have a new religion that would well bring you to your knees. Wonder if you ever thought of that, David? That if they were to actually reveal themselves, and then reveal themselves to be our creators, we'd indeed we would have one whale of a new religion that bring you right to your knees.
@@ -2308,11 +2308,11 @@ Oh, I think there is a blueprint in the crop circles. I think if you run those, 
 [02:30:07] Art Bell:  
 All right, hold tight. We're at the bottom of the hour, and we'll be right back from the high desert in the middle of the night. This is Coast to Coast AM.
 
-[02:30:17] Ross Mitchell:  
+[02:30:17] Ross Mitchell (recording):  
 Find out more about tonight's guest. Log on to `coasttocoastam.com`.
 
-[02:30:47] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+[02:30:47] Ross Mitchell (recording):  
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:32:35] Art Bell:  
 Whether it's energy or propulsion systems or even motives of those who utilize them, we've got the right guy, David Sereda. He's been a ufologist all his life, the technical side and the other side, and we'll get right back to- The subject of our present abduction is David Sereda, and you're invited to call up and probe. He has a book, folks. It's called Evidence: The Case for NASA UFOs. So if you're tantalized by what you hear today and want to know more, that would seem a logical place to go. And when you say NASA UFOs, in what context do you mean that, David?
