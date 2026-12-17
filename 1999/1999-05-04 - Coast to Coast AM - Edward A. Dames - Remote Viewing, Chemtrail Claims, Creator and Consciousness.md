@@ -2271,4 +2271,10 @@ Thank you, Ed.
 We're all glad you're here.
 
 [02:49:26] Art Bell:  
-Take care. Okay. All right. That's it. That's Major Ed Dames. PSI TECH's Major Ed Dames. And yes, I'm back. No question about that. And it's great to be here. It's kind of like I never skipped a beat. Anyway, if you would like a copy of this night's show, a four-hour program with Major Ed Dames, you can get it by calling 1-800-917-4278. That's 1-800-917-4278. It really is awfully nice to be back in this chair, everybody. Thank you for your patience, and again, Hilly Rose, thank you for filling in, and if you hear various people from time to time filling in, you will know that I am doing what I must do, and I hope you understand. You are an understanding group. From the High Desert, I'm Art Bell. See you tomorrow night, and we're going to be talking about going 10,000 feet underground. We're going to talk to a gal who does that. Good night.
+Take care.
+
+[02:49:27] Edward A. Dames:  
+Okay.
+
+[02:49:27] Art Bell:  
+All right. That's it. That's Major Ed Dames. PSI TECH's Major Ed Dames. And yes, I'm back. No question about that. And it's great to be here. It's kind of like I never skipped a beat. Anyway, if you would like a copy of this night's show, a four-hour program with Major Ed Dames, you can get it by calling 1-800-917-4278. That's 1-800-917-4278. It really is awfully nice to be back in this chair, everybody. Thank you for your patience, and again, Hilly Rose, thank you for filling in, and if you hear various people from time to time filling in, you will know that I am doing what I must do, and I hope you understand. You are an understanding group. From the High Desert, I'm Art Bell. See you tomorrow night, and we're going to be talking about going 10,000 feet underground. We're going to talk to a gal who does that. Good night.
