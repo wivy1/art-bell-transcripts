@@ -1322,21 +1322,21 @@ Yes,
 And that the dark matter. So and these might be reasonably near to each other, but in some different dimension, and that dark matter is not actually dark matter at all; it's just ordinary matter on this different universe, and that gravity travels between this between these two universes, and we see sort of a shadow or an echo of this ordinary matter, which we interpret as we see it gravitationally effects because the gravity travels through the between the universes, but we don't see any dark and we don't see any matter there, and that's yeah, it's a really interesting idea about what the dark matter might be, but again, we haven't really got up to the point of proving any of that yet, so it's still speculation at this stage, but really interesting stuff.
 
 [02:11:11] Art Bell:  
-Okay, somebody calling himself Rat Man in Hoagie Land. You're on with Professor Massey.
+Okay, somebody calling himself Ratman in Hoagie Land. You're on with Professor Massey.
 
-[02:11:19] Caller 11 (Rat Man):  
+[02:11:19] Caller 11 (Ratman):  
 Good morning, guys. Yes, Hoagie Land is in South Philadelphia.
 
 [02:11:23] Art Bell:  
 Okay.
 
-[02:11:24] Caller 11 (Rat Man):  
+[02:11:24] Caller 11 (Ratman):  
 And it's famous for its sandwiches, not for being Richard C. Hoagland's cousin.
 
 [02:11:30] Art Bell:  
 That's right.
 
-[02:11:31] Caller 11 (Rat Man):  
+[02:11:31] Caller 11 (Ratman):  
 But I'm fascinated by all this crossover between dark matter and black holes. And earlier, fortunately, someone had asked a question where tiny black holes had been brought up, and I was wondering if either Professor Hawking or someone else, Dr. Massey, has decided how small a sustainable black hole might be, and would we be able to detect it the way you're inferring dark matter currently?
 
 [02:12:02] Richard Massey:  
@@ -1366,7 +1366,7 @@ Well, that would be an important cutoff point, wouldn't it? In other words, if y
 [02:14:11] Richard Massey:  
 You would, yes. But these, these, I mean, if you're worried back about the particle accelerator, then the energies that we are going to reach in this particle accelerator are still below those that those the energies of those particles that are slamming into the Earth's atmosphere all the time. So it really is not a worry that we're going to create anything big enough to start running away. You would need.
 
-[02:14:34] Caller 11 (Rat Man):  
+[02:14:34] Caller 11 (Ratman):  
 May I ask? May I ask about a tie-in? Would a black hole eat dark matter?
 
 [02:14:40] Art Bell:  
@@ -1375,7 +1375,7 @@ Huh?
 [02:14:41] Richard Massey:  
 Yes, it would. Yeah, completely. That the black hole pulls things in through its gravity, and dark matter does interact through the gravitational force. Things fall to it, and it falls to other things. So yeah, dark matter will go into a black hole and increase its mass, just like any ordinary matter.
 
-[02:14:59] Caller 11 (Rat Man):  
+[02:14:59] Caller 11 (Ratman):  
 So we can create black holes eventually, which could go out and eat dark matter and scoop new parts of the universe for the kind of matter. One day, if we ever expand that far.
 
 [02:15:11] Richard Massey:  
