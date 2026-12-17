@@ -631,7 +631,7 @@ No, I'm sure that it is a real consciousness in there. That is the basically the
 [00:49:56] Art Bell:  
 All right, Sergeant. Hold on, we're at the bottom of the hour. We'll be right back. Sergeant Ralph Sarchie, New York City Police Department, is my guest. He's been on the force there for 16 years. We've got a lot to talk about tonight with somebody who knows an awful lot. I'm Art Bell from the High Desert. This is Coast to Coast AM.
 
-[00:51:11] Ross Mitchell:  
+[00:51:11] Ross Mitchell (recording):  
 Want to take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:51:47] Art Bell:  
@@ -1107,7 +1107,7 @@ Well, that's what it is. That secondary evil, because, like I said before, the d
 [01:29:13] Art Bell:  
 Yep. All right. By the way, your compatriots, Brooklyn South 67th Precinct, are all listening to you right now, and they say hi. So I guess that's going on across the city this morning, New York City. I'm Art Bell from the High Desert. This is Coast to Coast AM with Sergeant Ralph Sarchie from the New York Police Department, New York City Police Department, and we'll do another half hour. Then we'll do some open lines if the sergeant can stay with us, and I think he probably can. So you stay there too.
 
-[01:30:44] Ross Mitchell:  
+[01:30:44] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye, from west of the Rockies at 1-800-618-8255, east of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:31:19] Art Bell:  
