@@ -5,7 +5,7 @@
 **Topics:** UFOs in Chile, Face on Mars, Cydonia  
 
 [00:00:27] Art Bell:  
-From the high desert in the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever in the world you may be. All 24 time zones we cover every single one of them. Actually, there's a time zone where it's like a half an hour or something. It's actually on a half hour instead of the hour. Wouldn't you hate to live there? They probably have daylight savings time too. Anyway, good morning. I'm Art Bell, and this, of course, is Coast to Coast AM. And I just noticed something before I did the show. Once I put on the headphones, you know, with my microphone, I've got I always wear a headset with a microphone. It's the only way I operate. That leaves you hands free to sort of turn around, look around without going off mic, because I move all around this room to computers and stuff. And I noticed that before the show actually started, I talked to myself. It just, you know, I'm giving time cues and stuff like that, and I'm sitting here doing it in mic and realizing, not really realizing, that absolutely nobody is listening, even talking about the music, you know, that's weird. Well, we had, as you know, a gigantic windstorm here in the Pahrump Valley. Told you about it yesterday morning. It was devastating to parts of the valley. Parts of the valley look like they've been hit by a hurricane or a tornado. You know, houses turned upside down. Oh my God! It's I took a bunch of photographs, but in view of the fact that it's private residences here, I'm not going to I'm not going to put them up. The devastation here is awful. Now now look at this. What is God trying to tell us anyway? Tonight I'm going to read you the forecast for our area. Tonight, mostly clear and breezy. That's what they call it in the desert when it's not real windy. Low's near 43. South wind 15 to 25 miles an hour with local gusts to 35 miles an hour, but then tomorrow, they actually use the word windy, and with it they associate gusting to 45 miles per hour. So here it comes again. The man who wrote the book with me, my co-author, is Whitley Strieber, and let me tell you folks, there's something going on in South America that you don't know about, but in a minute you're going to. Whitley's got the lowdown as much as one can have it at this hour, but there is action in South America now. Also, I want to drop in. Dr. Stephen Greer is going to be on tomorrow night. We've rescheduled him for tomorrow night. And then coming up in the second hour, Richard C. Hoagland. We've got the new Mars photographs of the face, as many of you know. And so, oh, we have so much to talk about with Richard. That's kind of the. There's going to be a lot happening tonight. Just you stay right where you are.
+From the high desert in the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever in the world you may be. All 24 time zones we cover every single one of them. Actually, there's a time zone where it's like a half an hour or something. It's actually on a half hour instead of the hour. Wouldn't you hate to live there? They probably have daylight savings time too. Anyway, good morning. I'm Art Bell, and this, of course, is Coast to Coast AM. And I just noticed something before I did the show. Once I put on the headphones, you know, with my microphone, I've got I always wear a headset with a microphone. It's the only way I operate. That leaves you hands free to sort of turn around, look around without going off mic, because I move all around this room to computers and stuff. And I noticed that before the show actually started, I talked to myself. It just, you know, I'm giving time cues and stuff like that, and I'm sitting here doing it in mic and realizing, not really realizing, that absolutely nobody is listening, even talking about the music, you know, that's weird. Well, we had, as you know, a gigantic windstorm here in the Pahrump Valley. Told you about it yesterday morning. It was devastating to parts of the valley. Parts of the valley look like they've been hit by a hurricane or a tornado. You know, houses turned upside down. Oh my God! It's I took a bunch of photographs, but in view of the fact that it's private residences here, I'm not going to I'm not going to put them up. The devastation here is awful. Now now look at this. What is God trying to tell us anyway? Tonight I'm going to read you the forecast for our area. Tonight, mostly clear and breezy. That's what they call it in the desert when it's not real windy. Low's near 43. South wind 15 to 25 miles an hour with local gusts to 35 miles an hour, but then tomorrow, they actually use the word windy, and with it they associate gusting to 45 miles per hour. So here it comes again. The man who wrote the book with me, my co-author, is Whitley Strieber, and let me tell you folks, there's something going on in South America that you don't know about, but in a minute you're going to. Whitley's got the lowdown as much as one can have it at this hour, but there is action in South America now. Also, I want to drop in. Dr. Stephen Greer is going to be on tomorrow night. We've rescheduled him for tomorrow night. And then coming up in the second hour, Richard C. Hoagland. We've got the new Mars photographs of the face, as many of you know. And so, oh, we have so much to talk about with Richard. That's kind of the. There's going to be a lot happening tonight. I suggest you stay right where you are.
 
 [00:06:38] Art Bell:  
 Proving at times that half a thunderclap is better than nothing. All right. Now down to Texas where they had some tornadoes today. I was looking at that on the weather. Oh my God, the weather. But that's not the reason he's here tonight. Although I would say we probably ought to spend a few minutes going. We told you so, or something like that. Here is author of one of my favorite books of all time. No, not Communion. It was great. I love that, and I know it's a big book, but Warday. Warday. God, I loved Warday. Whitley, welcome to the program.
@@ -257,7 +257,7 @@ Well, apparently, yeah. Yeah. Now, what's interesting is I want to talk to some 
 I'll tell you what I'd be working on, Whitley. And if you don't want it, work on you know if you're not going to do it on Dreamland, then bring them on, and I'll do it. In other words, get a translator on one line, and get me an actual participant on the other line, and let's rock.
 
 [00:17:33] Whitley Strieber:  
-Well, let's do it. I mean, I'm going to get as soon as I get a hold of Sixto. As soon as he comes down or wherever he went, we'll find out more.
+Well, let's do it. I mean, I'm going to get as soon as I get a hold of Sixto. As soon as he comes down out of wherever he went, we'll find out more.
 
 [00:17:41] Art Bell:  
 So wait a minute. This is sort of a heads up. So then, your source? Are you telling me your source is one of those who?
@@ -662,7 +662,7 @@ Oh, that's really comforting, Whit.
 And not the slightest.
 
 [00:48:37] Art Bell:  
-Yeah, that's really comforting. Great. I had no idea you felt that way. You would, I mean, it would affect economies if nothing more serious than the farm belt moving out of the U.S. and on up into Canada, that would be a major national event of unbelievable proportions.
+Yeah, that's really comforting. Great. I had no idea you felt that way. You would, I mean, it would affect economies if it was nothing more serious than the farm belt moving out of the U.S. and on up into Canada, that would be a major national event of unbelievable proportions.
 
 [00:48:55] Whitley Strieber:  
 Yes, it certainly would. We are again in a situation where we're going to be blindsided. I think just as it's possible in the UFO thing, we will too, because we're just not able to keep up with these changes on an institutional level. We just can't do it. We're not. We're not. We don't have the. We don't have the imagination. We don't have the insight. We don't have the instruments to tell us. And the present time, in terms of environmental reporting, we're we are in the process of shutting down as much as we can in order that people will not know these changes are taking place.
@@ -1070,7 +1070,7 @@ I began finding this exquisite geometric context of the face on Mars.
 You're saying you see parallels between the face and what's at Giza in Egypt.
 
 [01:18:03] Richard C. Hoagland:  
-Absolutely, and there were specific numerical parallels. There were specific morphological. Where you had pyramids in a complex that was arranged geometrically, you know, not too far away from a thing that looked like a sphinx.
+Absolutely, and there were specific numerical parallels. There were specific morphological parallels. In other words, you had pyramids in a complex that was arranged geometrically, you know, not too far away from a thing that looked like a sphinx.
 
 [01:18:16] Art Bell:  
 And before anybody dismisses this, remember, nobody knows how the hell those pyramids were built. Not even the man who presides over them, Hawass, will tell you. In the no, he'll tell you in the end. There are mysteries he can't answer. Period. There's no way.
@@ -1127,7 +1127,7 @@ Yes,
 Was a double tetrahedron, looking, you know, in plane like the Jewish star, which is what the Jewish star is. It's a double tetrahedron in two dimensions.
 
 [01:20:35] Art Bell:  
-In the Coral Castle in Florida, tons and tons of stones were moved by this man in secret. No one knows how he did it.
+The Coral Castle is in Florida. The Coral Castle is not far from Miami. Tons and tons of stones were moved by this man in secret. No one knows how he did it.
 
 [01:20:45] Richard C. Hoagland:  
 He was like a 90-pound weakling.
@@ -1172,7 +1172,7 @@ They did not move the stones. All they did was drive the truck. And there's the 
 Yes,
 
 [01:22:00] Richard C. Hoagland:  
-To get his lunch, and instead of finding him in 20 minutes while he'd been gone, Leedskalnin had loaded the whole damn truck with these stones by himself. Now there's no physical way that one man could have done that with any conventional technology,
+To get his lunch, and instead of finding it. And in 20 minutes while he'd been gone, Leedskalnin had loaded the whole damn truck with these stones by himself. Now there's no physical way that one man could have done that with any conventional technology,
 
 [01:22:21] Art Bell:  
 Unless he had the secret.
