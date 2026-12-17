@@ -1429,7 +1429,13 @@ Right.
 And we ran downstairs into her room. She thought we were nuts. Then we were all in her room downstairs. They opened the door, peeked out into the living room, and we all saw it again. And when my parents got home, they didn't believe any of us. Of course not. TV or the shadow man look with the hat that looked like Lincoln.
 
 [02:07:05] Art Bell:  
-The story about the TVs is very interesting. Now, in the in this modern day, you can observe such a difference in transmissions. For example, from a C band signal, some of you will know what I'm talking about C band satellite signal, and then one that comes in on Ku band, you can notice a five to eight second delay. But with respect to what he's talking about-that would indicate some sort of time distortion, if you will-that that could be real. On the international line, you're on the air. Hello. Hello. Going once, going twice, gone. East of the Rockies, you're on the air. Hello. Good morning.
+The story about the TVs is very interesting. Now, in the in this modern day, you can observe such a difference in transmissions. For example, from a C band signal, some of you will know what I'm talking about C band satellite signal, and then one that comes in on Ku band, you can notice a five to eight second delay. But with respect to what he's talking about-that would indicate some sort of time distortion, if you will-that that could be real. On the international line, you're on the air. Hello. Hello. Going once, going twice, gone. East of the Rockies, you're on the air.
+
+[02:07:50] Caller 31:  
+Hello.
+
+[02:07:50] Art Bell:  
+Good morning.
 
 [02:07:52] Caller 31:  
 Good morning. Is this Art?
