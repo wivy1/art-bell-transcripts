@@ -237,7 +237,7 @@ And here's the Talk 102 forecast for Central Illinois. Look for partly cloudy sk
 [00:24:21] Talk 102 announcer:  
 This is Talk 102. Think of us as food for the mind.
 
-[00:24:42] Ross Mitchell:  
+[00:24:42] Ross Mitchell (recording):  
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll-free at 1-800-618-8255 1-800-618-TALK. First time callers, area code 702-727-1222 702-727-1222, or the wildcard line at area code 702-727-1295 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [00:25:13] Art Bell:  
@@ -556,7 +556,7 @@ And the Talk 102 forecast for Central Illinois calls for partly cloudy skies ton
 [01:03:11] Talk 102 announcer:  
 Don't go changing. You're right where you should be. Talk 102.
 
-[01:03:25] Ross Mitchell:  
+[01:03:25] Ross Mitchell (recording):  
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255 1-800-618-TALK. First time callers, area code 702-727-1222 702-727-1222, or the wildcard line at area code 702-727-1295 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [01:03:56] Art Bell:  
@@ -877,7 +877,7 @@ Mm-hmm.
 [01:22:21] Caller 5 (Nancy):  
 But it seems to me like since my father died about four years ago, at first I started seeing him in a lot of dreams, and he would lead me to people that I would think of as teachers. And I never could remember what they said when I woke up. And now it seems like it's gotten, you know, much more and to the point of where I'm asking specific questions and testing things out during the day, and it seems to be working.
 
-[01:23:03] Ross Mitchell:  
+[01:23:03] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll-free 1-800-618-8255 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [01:23:27] Art Bell:  
