@@ -860,7 +860,7 @@ Yeah, well, exactly.
 Or do you? In other words, is there a point where you say, "Sorry, this doesn't have explanation"?
 
 [01:20:28] Lawrence M. Krauss:  
-Absolutely. I mean, that's what makes science interesting. We don't understand everything, and so we know, we fully know that the laws of physics, as we now understand them, cannot be applied beyond before a certain time.
+Absolutely. I mean, that's what makes science interesting. We don't understand everything, and so we know, we fully know that the laws of physics, as we now understand them, cannot be applied before a certain time.
 
 [01:20:42] Art Bell:  
 They began at that instant. The present laws of physics began at that instant, but
@@ -1763,13 +1763,19 @@ I mean, but you know, actually, but on the other hand, there are a lot of people
 All right, west of the Rockies, you're on the air with Professor Lawrence M. Krauss. Hello.
 
 [02:46:29] Caller 10:  
-Hi, Art. Hi, Dr. Krauss. Hi. Hi. I have a question about another one of Einstein's theories. It's called frame dragging. That has to do that. Frank Tipler, who I think was a mathematician.
+Hi, Art. Hi, Dr. Krauss.
+
+[02:46:30] Lawrence M. Krauss:  
+Hi.
+
+[02:46:31] Caller 10:  
+Hi. I have a question about another one of Einstein's theories. It's called frame dragging. That has to do that. Frank Tipler, who I think was a mathematician.
 
 [02:46:44] Lawrence M. Krauss:  
 Yeah, mathematical physicist.
 
 [02:46:46] Caller 10:  
-Yeah. Yeah. He had a solution to Einstein's frame dragging that if you were to travel around supposedly three lined up neutron stars that were traveling spinning extremely fast, that you'd instead have a time machine. But my yeah, I know that you said that it would be really hard to go out and build wormholes and these sorts of devices because the energy involved, right? So, what about instead of a an actual machine traveling in these four-dimensional spirals, instead of sending radio signals, suppose like bouncing it around the event horizon of a nearby black hole? Does that make any sense?
+Yeah. Yeah. He had a solution to Einstein's frame dragging that if you were to travel around supposedly three lined up neutron stars that were traveling spinning extremely fast, that you'd, in a sense, have a time machine. But my yeah, I know that you said that it would be really hard to go out and build wormholes and these sorts of devices because the energy involved, right? So, what about instead of a an actual machine traveling in these four-dimensional spirals, instead of sending radio signals, suppose like bouncing it around the event horizon of a nearby black hole? Does that make any sense?
 
 [02:47:43] Lawrence M. Krauss:  
 Well, yeah, no. In the sense that I mean, a black hole alone is not exotic enough to allow. I mean, it's a very exotic object, but a black hole alone is certainly not exotic enough within the context of general relativity to allow time travel. Not certainly not outside the black hole. What happens when you get inside the black hole? Eventually, all bets are off because near the singularity, the center again, the laws of physics break down. So I can't say what happens. But you don't want to fall into a black hole if you if you're you know if you care about the future, you probably want to stay outside of it. And there we can solve the equations. And a single black hole, nothing you do around it will around a single black hole will allow time travel. You need really exotic configurations, and you know people have thought of them and imagined the possibilities, and maybe those possibilities do exist in the universe. We don't know.
