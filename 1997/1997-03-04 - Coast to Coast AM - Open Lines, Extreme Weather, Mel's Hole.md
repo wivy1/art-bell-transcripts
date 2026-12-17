@@ -5414,9 +5414,7 @@ Listen. I'm going to give you the honors. You know what they are, right?
 Yes, I do.
 
 [03:30:05] Art Bell:  
-Do
-
-It.
+Do it.
 
 [03:30:05] Caller 75:  
 Look skyward, America, and stay safe.
