@@ -792,7 +792,13 @@ No.
 No. No?
 
 [00:45:06] Caller 7:  
-No. I have no explanation. But I still can't believe that you know another entity was responsible for it. Although you know you would have to be ignorant to believe that there was not something else out there. So.
+No. I have no explanation.
+
+[00:45:07] Art Bell:  
+No explanation.
+
+[00:45:08] Caller 7:  
+But I still can't believe that you know another entity was responsible for it. Although you know you would have to be ignorant to believe that there was not something else out there. So.
 
 [00:45:22] Art Bell:  
 Precisely, sir. I appreciate the call. Indeed, indeed, you would have to be ignorant to imagine that it's all over. There's nothing out there. Well, there is something out there. And if you listen, as you listen during the night, you will become convinced yourself, if you have not by personal experience. Of course, all the questions are: What is it that's out there? And if it is us, where are we? Heaven, hell, somewhere in between? Why have we not gone elsewhere? Why do we remain? Wildcard line, you're on the air.
@@ -816,7 +822,7 @@ And I'm a long-time Civil War collector of relics, and have walked the battlegro
 Right.
 
 [00:46:57] Caller 8 (Frank):  
-And of course, they had Civil War reenactors everywhere, but he said he was getting late, and he wanted to go to sleep. And he said he didn't want to be disturbed. He told the rest of the reenactors to stay out. And all at once, this ragged Confederate came in with straggly hair and beard, and said, "It's your turn to take guard duty." It irritated him real bad, and he said, "I got to command the battle tomorrow. You go do the guard duty." He says, "No, I'm tired. It's your turn." And that he laid down where onto the cot where his daughter was laying asleep, and he dissolved where into the cot where his daughter was, and it shook him up pretty bad.
+And of course, they had Civil War reenactors everywhere, but he said it was getting late, and he wanted to go to sleep. And he said he didn't want to be disturbed. He told the rest of the reenactors to stay out. And all at once, this ragged Confederate came in with straggly hair and beard, and said, "It's your turn to take guard duty." It irritated him real bad, and he said, "I got to command the battle tomorrow. You go do the guard duty." He says, "No, I'm tired. It's your turn." And that he laid down where onto the cot where his daughter was laying asleep, and he dissolved where into the cot where his daughter was, and it shook him up pretty bad.
 
 [00:47:42] Art Bell:  
 Yeah, that would do it. That would definitely do it. Now, battlefields.
@@ -1086,7 +1092,7 @@ Yeah, well, I understand that, and I felt for him. So we would talk to him. I'd 
 Oh my God!
 
 [01:04:16] Caller 10 (Mike):  
-Every chair was upside down. The property was being sold, so they, I think, were upset that they were losing their- because this was a hub of our family.
+Every chair was upside down. The property was being sold, so they, I think, were upset that they were losing their house because this was a hub of our family.
 
 [01:04:24] Art Bell:  
 That's right. No, that's right. No, oh no.
@@ -1314,7 +1320,7 @@ A station that played a very instrumental role in getting you on.
 Well, a gold star for you.
 
 [01:13:05] Caller 12 (Steve):  
-You just give me a million out of that $60 million you're going to get from them bozos.
+You can just give me a million out of that $60 million you're going to get from them bozos.
 
 [01:13:11] Art Bell:  
 In my dreams, that's not going to happen. We're doing that for reasons other than money. That money's never going to be there. But-
@@ -1545,10 +1551,10 @@ Well, I'll tell you what. Why don't we do this? You communicate with me privatel
 Art, I'd be happy to do that.
 
 [01:28:59] Art Bell:  
-All right, I'll look forward to that. Thank you so much for your call, sir.
+All right, I'll look forward to that. Thank you so much for your visit.
 
 [01:29:02] Caller 14 (Jesse):  
-And I'm a great fan of your show.
+Thank you, sir, and I'm a great fan of your show.
 
 [01:29:04] Art Bell:  
 Thank you, and take care. All the way from Japan. Anybody else around the world want to chime in this morning? Our international line, and who knows how really far this line could go, huh? What barriers this line may actually break through? That's the international line. So if you're anywhere outside the country, you really can get through to us toll-free. Did you know that? You can get through to us toll-free. All you do is call your AT&T operator and have her call for you. 800-893-0903. That's 800-893-0903. Already, Keith has put the first photographs up, and you're gonna love this one. Clearly taken in a cemetery, with a freshly dug grave, and above it, you will see, without question, an apparition. This is a copyrighted photograph entitled " Sweet Chariot," and I don't know whether that's a sweet chariot or not, but it's one scary photograph taken in a graveyard. We've got that one up now. We've got another up, and we've got additional photographs going up as you send them in. So, if you would like to, by all means. Oh, and here's another one, taken from the USS Arizona, and if you look very carefully into the water, you will see clearly, without question, an apparition in the water. How's that for different? On my website right now, at `www.artbell.com`. And if you have a good ghost photograph, send it now to webmaster. That's Keith Rowland, actually. `webmaster@artbell.com`. That's `webmaster@artbell.com`, and Keith will get it up for you. Keith keeps the same kind of hours that I do, and so it makes this kind of thing easy to do. Very interactive. West of the Rockies, you're on the air.
@@ -2148,7 +2154,7 @@ Art, this was all the time. This was way into the summertime. You could see him.
 Do I know the smell?
 
 [02:00:52] Caller 21 (Kathy):  
-Yeah, just the little smell, that good smell before you- We don't smoke, but I know what it smells like. I miss that smell.
+Yeah, just the little smell, that good smell before you light. We don't smoke, but I know what it smells like. I miss that smell.
 
 [02:00:58] Art Bell:  
 Right.
