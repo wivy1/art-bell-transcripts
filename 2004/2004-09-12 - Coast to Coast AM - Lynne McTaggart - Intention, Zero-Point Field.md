@@ -249,8 +249,8 @@ No, but like I said, yours, yours do have
 [00:20:35] Art Bell:  
 Pretty well. I just, I think I just pretty well, exactly described what it is that we've got, and I'm in favor of that. I appreciate your call, but I don't, you know, I guess in a way it's propaganda, huh? But it's probably good propaganda. I mean, think about it. A lot of people, a lot of you have lived through the '60s, '70s, '80s. Probably smoked pot, but well, it's probably a good idea to remain a hypocrite if that's what it requires, and advise your children not to do that. This song so well describes what we've got coming up the pike toward us, and we are all riders on this storm.
 
-[00:22:30] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+[00:22:30] Ross Mitchell (recording):  
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:11] Art Bell:  
 It is indeed. It's so easy to get engrossed in what one is doing here and totally blow by break. So I'm not going to let this one blow by. We're going to do this one right now, and then we will proceed with open lines and all of you. And away we go. Open lines until we get to Lynne McTaggart at the top of the hour. This coming hour should be very interesting. Should be talking about. Well, actually, she wrote a book called Living Field or The Field. Actually, The Field. That's kind of like the Force, isn't it? The Quest for the Secret Force of the Universe. and I think you're going to find that all of this bumps right into what we've been talking about so much lately. Wildcard line, you're on the air. Hi.
@@ -720,7 +720,7 @@ All right. He calls Peter the Rock upon which the world stands. Revelation. He i
 [00:42:13] Art Bell:  
 I think that he's gone. Well, there you are. We'll be back with Lynne McTaggart in just a moment from the High Desert. I'm Art Bell. This is Coast to Coast AM.
 
-[00:44:16] Ross Mitchell:  
+[00:44:16] Ross Mitchell (recording):  
 Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:44:57] Art Bell:  
@@ -864,8 +864,8 @@ You know, that's what they do.
 [01:04:05] Art Bell:  
 All right, we're at a break point here, Lynne. Hold on, and when we come back, I'm going to ask you what I've asked so many others: if remote viewing works, and obviously you believe it does, then why would the government have terminated the program with prejudice? Just about right. And is it going on now? A very good question. And any government who could really spy on their enemy or our enemies, we have many around the world right now, and do it accurately. Would they give that up and say, Oh, it's nothing? I don't think so.
 
-[01:06:30] Ross Mitchell:  
-With Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+[01:06:30] Ross Mitchell (recording):  
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:07:11] Art Bell:  
 It is. Lynne McTaggart from London is my guest. Good evening or morning, everybody. This is going to be fascinating stuff all night long. Stay right where you are. I think through the years, I've probably talked to every remote viewer that was in the secret government program. Just about every one of them, I believe. And Lynne, they all say roughly the same thing when you talk to them about why the program was discontinued. They say, on the one hand, well, it was very successful with very high percentages of hits. And then when you ask them why it was discontinued, they say, well, they were scared of it, or it was an embarrassment to them, or something like that. And I've never been able to buy that. You know, if it really did work, especially in this current day and age of people trying to sneak in bombs and what have you, perfect targets for remote viewers. How could they possibly have discontinued the program?
@@ -978,8 +978,8 @@ That would be the Caribbean.
 [01:26:14] Art Bell:  
 This is Coast to Coast AM.
 
-[01:28:02] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+[01:28:02] Ross Mitchell (recording):  
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:28:44] Art Bell:  
 The field, the force. I have a feeling that we're talking about the driving force of the universe. That's really what we're trying to talk about, but since we don't understand it yet fully, we can talk just about what you know, what we know so far, and it's so little in a field so big. Nevertheless, one of the experts in it, Lynne McTaggart, back in a moment. Stay right where you are. You're listening to Coast to Coast AM. Back now to London, England, and Lynne McTaggart. Lynne, Lynne McTaggart. I'm sorry, Lynne. We were talking about actual measurements that are being taken, people in states of meditation, that sort of thing. So I assume that we can measure activity in the brain as these things are going on. But have we yet measured any actual external influence at all? In other words, we don't have the slightest idea if there is radiation external to the brain. On what frequency or where it's occurring, we don't know, do we?
@@ -1086,8 +1086,8 @@ Absolutely. I mean, I think the real interesting evidence too, beside Sheldrake'
 [01:47:37] Art Bell:  
 How can that be? Hold on, Lynne. We'll be right back. I'm Art Bell in the middle of the night, which is where we do this kind of work.
 
-[01:49:35] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell
+[01:49:35] Ross Mitchell (recording):  
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell
 
 [01:50:17] Art Bell:  
 And Lynne McTaggart. This night, fascinating stuff. You know, I'm a meat eater, so this is not easy for me to suggest. But I have had a nagging feeling, just one of those things in the back of my head for a long time that I've been thinking about. If plants and animals are much more than we think they are, and perhaps closer to us in many ways than we've imagined, then at some point, science, if it does go down this road and discover there's so much more, is going to have to redefine, or we're going to have to redefine our relationship with both of them. We'll ask more about this in a moment. Seems to me we were talking about lie detectors and plants and such, Lynne. So, but I really mean that. I've had this nagging sort of nagging feeling for a long time now that plants and animals are more than we imagine them to be, and there's more to them than we imagine, you know. And grab a hamburger and love it, and a nice salad and all the rest of it. But is it possible that we're going to come to some point where we redefine our relationship with these entities?
@@ -1437,7 +1437,7 @@ And so it's not antithetical to it. It's just providing the nuts and bolts of wh
 [02:30:47] Art Bell:  
 Bingo, exactly. Bingo. That's exactly what I was trying to say all along. Now the music. So, yes. Perhaps, perhaps it used to be in abundance, and it's always been, and it's just sort of gone away, and now we're beginning to discover it in a different and strange way. That's what we're talking about: this field, this power, this all that is. Maybe it was pretty big in biblical times, and we lost it. I'm Art Bell in the middle of the night, which is where Coast to Coast AM and these kind of topics reside.
 
-[02:32:38] Ross Mitchell:  
+[02:32:38] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:33:18] Art Bell:  
