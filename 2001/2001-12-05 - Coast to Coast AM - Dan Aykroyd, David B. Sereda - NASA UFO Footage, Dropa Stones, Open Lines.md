@@ -1555,10 +1555,10 @@ Oh yes, absolutely. All one has to do is read the tremendous books that were out
 You bet.
 
 [02:30:30] Dan Aykroyd:  
-That is a compelling ghost story, and that's one I frequently tell around the fire here in Canada. There are many, many books out. I have photos that were taken. We took a bike ride up through Louisiana and into Mississippi. We went to the Myrtles Plantation there, and with our Harleys, we pulled up in our leathers. We were walking around, and I have Polaroids of things in behind my friends' heads, shapes, shrouds, shrouded figures, right there on camera. And people purport that the Myrtles is one of the most haunted places in America. I've spoken to United States Park Rangers who work at Mount at Ellis Island, and they say that walking those parapets at night, they have seen gray apparitions. They've they felt cold spots. They've heard voices. You know, Hans Holzer was a great researcher of all of this stuff, and he's got audio tapes of otherworldly voices that just are again, you know, compelling, compelling evidence.
+That is a compelling ghost story, and that's one I frequently tell around the fire here in Canada. There are many, many books out. I have photos that were taken. We took a bike ride up through Louisiana and into Mississippi. We went to the Myrtles Plantation there, and with our Harleys, we pulled up in our leathers. We were walking around, and I have Polaroids of things in behind my friends' heads, shapes, shrouds, shrouded figures, right there on camera. And people purport that the Myrtles is one of the most haunted places in America. I've spoken to United States Park Rangers who work at Ellis Island, and they say that walking those parapets at night, they have seen gray apparitions. They've they felt cold spots. They've heard voices. You know, Hans Holzer was a great researcher of all of this stuff, and he's got audio tapes of otherworldly voices that just are again, you know, compelling, compelling evidence.
 
 [02:31:40] Art Bell:  
-Okay, I agree with you. I too believe in ghosts. I've heard the stories for years, years and years, so compelling, and I've seen a lot of very compelling photographs. So I believe what I what I'm interested in though is the possibility that these ghosts or these entities are hard to separate from some of what we're talking about with David. We don't really know that they're from necessarily Sirius or who they are, what dimension they're from, or anything else about them. In quotes, and I'm not so sure that all of this is not connected.
+Okay, I agree with you. I too believe in ghosts. I've heard the stories for years, years and years, so compelling, and I've seen a lot of very compelling photographs. So I believe. What I- what I'm interested in, though, is the possibility that these ghosts or these entities are hard to separate from some of what we're talking about with David. We don't really know that they're from necessarily Sirius or who they are, what dimension they're from, or anything else about them. In quotes, and I'm not so sure that all of this is not connected.
 
 [02:32:18] David B. Sereda:  
 Well, remember, Art, I mentioned how these higher spectrum of light, which are essentially higher energy.
@@ -1621,7 +1621,7 @@ It was beautiful. It was just vivid and wonderful. And you know, it's that type.
 Oh yes, the Marfa.
 
 [02:38:02] Dan Aykroyd:  
-Go to Alpine and go thirty miles west of Alpine and park your car at the state certified paranormal mystery parking lot because the state of Texas has right there Marfa mystery lights, and gives you a little table and a chair and place to pull your RV over and watch those lights. And they appear every night between dusk and dawn, and they hop around, they change colors. I've sighted them with an infrared viewer. I've seen them with the naked eye. I've had people with me. The thing is, there's nothing out there to produce them. There's no gas. There's no. It's not a car. It's not a generator. But
+Go to Alpine and go thirty miles west of Alpine and park your car at the state certified paranormal mystery parking lot because the state of Texas has right there Marfa Mystery Lights, and gives you a little table and a chair and a place to pull your RV over and watch those lights. And they appear every night between dusk and dawn, and they hop around, they change colors. I've sighted them with an infrared viewer. I've seen them with the naked eye. I've had people with me. The thing is, there's nothing out there to produce them. There's no gas. There's no. It's not a car. It's not a generator. But
 
 [02:38:40] Art Bell:  
 They're there.
@@ -1642,19 +1642,19 @@ That's right.
 Yeah, we almost hit a cow there a couple years ago on a motorcycle, going up to the Little A'Le'Inn.
 
 [02:39:04] Art Bell:  
-Oh yes. Oh, you've been there.
+Oh yes. Oh, you've been there?
 
 [02:39:05] Dan Aykroyd:  
-I've been to yeah, been to Rachel, seen the mailbox. And what is great about the Little A'Le'Inn is you go into the corner, as you're eating your burger and having your milkshake, and with all the fine people there, Pat and everybody, on the wall is just the most vivid and spectacular collection of home assembled photos of UFOs. You know, people just they tack these photos up, and they've been coming from all over the world for years. And there's a great, great display there that kind of rivals the one in at the Roswell Museum.
+I've been to yeah, been to Rachel, seen the mailbox. And what is great about the Little A'Le'Inn is you go into the corner, as you're eating your burger and having your milkshake, and with all the fine people there, Pat and everybody, on the wall is just the most vivid and spectacular collection of home-assembled photos of UFOs. You know, people just they tack these photos up, and they've been coming from all over the world for years. And there's a great, great display there that kind of rivals the one at the Roswell Museum.
 
 [02:39:40] Art Bell:  
-Well, I think personally that this is all very obvious to my listeners, to the two of you, to myself, and I think that you're right. I think that the Brookings Institution study is still in force, and I believe that at the highest levels in this country, they've determined that this information cannot get out, simply cannot get out. And I don't know with shows like mine, with shows like the one you've got coming, Dan, and the information you've got, David. If it's really this serious, they're not going to really let this get out. Not to the point where there's a public epiphany, you know, and everybody suddenly realizes that it really is true. They're just not going. They can't let it happen.
+Well, I think personally that this is all very obvious to my listeners, to the two of you, to myself, and I think that you're right. I think that the Brookings Institution study is still in force, and I believe that at the highest levels in this country, they've determined that this information cannot get out, simply cannot get out. And I don't know with shows like mine, with shows like the one you've got coming, Dan, and the information you've got, David. If it's really this serious, they're not going to really let this get out. Not to the point where there's a public epiphany, you know, and everybody suddenly realizes that it really is true. They're just not going to- They can't let it happen.
 
 [02:40:30] David B. Sereda:  
 Well, thanks to people like you and Dan that you guys have had the courage to open these doors and let people know, and that's why so many people stay up so late at night just to hear this because they want to know the truth.
 
 [02:40:41] Art Bell:  
-Well, Dan, how do there are stars in Hollywood that lend themselves to political points of view or whatever? You've done something else entirely here. You're lending your voice, your celebrity, to this cause. So you must feel awfully strongly about it.
+Well, Dan, how do you- There are stars in Hollywood that lend themselves to political points of view or whatever? You've done something else entirely here. You're lending your voice, your celebrity, to this cause. So you must feel awfully strongly about it.
 
 [02:41:00] Dan Aykroyd:  
 Well, I do. I like truth to be told, and you know there's thou there are thousands and thousands of people out there who around the world who've been taken, and we haven't even gotten into that phenomenon, to the work of Budd Hopkins and John Mack, and you know you can't, and these are people from all walks of life, and you know Herb Schirmer, the highway patrolman in Nebraska, who went aboard a ship.
