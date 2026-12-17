@@ -1909,7 +1909,7 @@ So there's there's more in the news, but what we've had on in the last three hou
 Wildcard line, you're on the air. Good morning.
 
 [02:16:12] Caller 18:  
-Yeah, good morning, Art. I'm calling from KFX, Portland.
+Yeah, good morning, Art. I'm calling from KEX, Portland.
 
 [02:16:14] Art Bell:  
 Yes, sir.
