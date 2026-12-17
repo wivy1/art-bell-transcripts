@@ -58,7 +58,7 @@ Correct.
 For example, you cannot order EVPs to happen. However, they are a repeatable phenomena. In other words, I've had others on that do EVPs. Now I have you on. We're going to be doing EVPs tonight. And while they can't be ordered to appear, it is a repeatable phenomena. And so it is one of the things that I think comes closer to being scientifically verifiable than anything else.
 
 [00:12:08] Patrick Burns:  
-I completely agree with you. And as I'm not sure if you knew this from my bio, my current position down here in Savannah is I do lead a walking tour as a tour guide here, and I take folks on a historic ghost tour throughout the historic district of Savannah. I tell people the local lore, the ghost stories, and then I add an extra dimension, an element, a twist on my tour that most of the other tour companies aren't doing. And I pull out the recorders. We try to actually document activity. And even though
+I completely agree with you. And as I'm not sure if you knew this from my bio, my current position down here in Savannah is I do lead a walking tour as a tour guide here, and I take folks on a historic ghost tour throughout the historic district of Savannah. And I tell people the local lore, the ghost stories, and then I add an extra dimension, an element, a twist on my tour that most of the other tour companies aren't doing. And I pull out the recorders. We try to actually document activity. And even though
 
 [00:12:42] Art Bell:  
 Why is the American South, Patrick, seemingly more haunted than other parts of the country? The American South, I don't know, Charleston, Savannah, you guys down there, just seem to have a lot of paranormal stuff going for you.
@@ -70,7 +70,7 @@ Absolutely, Charleston, Savannah, St. Augustine, Key West, New Orleans. It's lik
 City built on its dead?
 
 [00:14:05] Patrick Burns:  
-City built on its dead. And people ask me, what do they what do we mean by that? Well, throughout the historic district, there are always
+City built on its dead. And people ask me, "What do you mean by that?" Well, throughout the historic district, there are always
 
 [00:14:13] Art Bell:  
 Kind of like you know what happens in Vegas stays in Vegas.
@@ -79,7 +79,7 @@ Kind of like you know what happens in Vegas stays in Vegas.
 Sort of like that, I guess. Yeah, Savannah is, for all intents and purposes, one great big cemetery. When the city started out, when it was founded in 1733, they would bury their dead out in the forest beyond the boundaries of the city on its south side. They would, you know, the first cemetery was reserved for white Protestants. So if you weren't a white Protestant, your coffin was carried out into the woods. They found a clearing in the trees, they dug a grave for you, and then eventually, of course, Savannah's population began to swell. More settlers began to arrive, and the settlers would push further and further into the forest. And when they ca- came across these uncl- these, uh, these grave sites, if they couldn't find a family to claim them, they just paved over them. They built on top of these graves. So when Savannah's referred to as a city built on its dead, we mean it in the very literal sense of that word. And I think that's probably the biggest catalyst for Savannah's haunted reputation is the fact that it is, for all intents and purposes, one great big unexhumed cemetery.
 
 [00:15:20] Art Bell:  
-Okay. The problem that I have with this is that that would seem to imply that the spirit or whatever is left after we die remains in or near the body, and I just don't want to even contemplate that possibility at all.
+Yeah, okay. The problem that I have with this is that that would seem to imply that the spirit or whatever is left after we die remains in or near the body, and I just don't want to even contemplate that possibility at all.
 
 [00:15:45] Patrick Burns:  
 No, we want to. We want to think that when we die, we do not pass go. We go directly to heaven, right? We don't. We don't linger around.
@@ -132,9 +132,9 @@ Yes. Okay. So you've been at this for a long time.
 [00:18:51] Patrick Burns:  
 Quite a while. Quite a while. In different capacities. You know, my journey, my brushing with the paranormal 30 years ago, did not mean I started off investigating. I started. You know. I started studying up on this sort of thing. I started reading about topics more and more. And my first real brush with the paranormal happened about 1989. And my brothers had a tavern down in Chicago that I helped them manage and run. And it was an old building. The building dated back, I believe, to at least the 1880s. And it was one of the few buildings in that area that was not claimed by the Great Chicago Fire, and I would help them out. I wasn't old enough to tend bar at that time, but I would help them out by cleaning the bar after it closed. So I would be alone in the bar. We lived in the apartment upstairs from it. I lived downstairs, or I would be downstairs in the bar by myself for several hours cleaning up. And I always felt like somebody was watching me. I always had this weird feeling that somebody was watching me. And one night I was sitting at the bar. I was having a Coke, taking a break, and I was turned sideways, facing down the bar. And of course we had mirrors behind the bar where the top shelf liquor was kept. And in the mirror, in my peripheral vision, I saw very clearly the apparition of a man looking back at me, a reflection. And he looked to be Latino, Latino male, long dark, kind of greasy black hair. He had a very thin mustache and a goatee. And I saw, and of course I turned to look, and there was nothing there. And I thought, boy, I'm really losing my mind tonight, right? And so I kind of gave it no real thought.
 
-And a couple of weeks later, I had a friend of mine, Gene, was in the bar with me one evening. He was helping me clean up. We I was in a band at the time, and I think we had some recording studio time. So he was helping me get done with my job early, so we could get out of there. He was sitting in the exact same chair that I had been that night. Now I haven't told anybody about this encounter. And as we're sitting there talking, all of a sudden he stops. He starts looking behind the bar, back and forth. And I said, "What?" He said, "I could have sworn I saw somebody in the mirror there, a reflection of somebody looking at me." And I said, "Describe them." He said, it looked like a Mexican male. I said, wow, thank you. Okay, I'm not losing my mind, right?
+And a couple of weeks later, I had a friend of mine, Gene, was in the bar with me one evening. He was helping me clean up. We I was in a band at the time, and I think we had some recording studio time. So he was helping me get done with my job early, so we could get out of there. He was sitting in the exact same chair that I had been that night. Now I haven't told anybody about this encounter. And as we're sitting there talking, all of a sudden he stops. He starts looking behind the bar, back and forth. And I said, "What?" And he said, "I could have sworn I saw somebody in the mirror there, a reflection of somebody looking at me." And I said, "Describe them." He said, it looked like a Mexican male. I said, wow, thank you. Okay, I'm not losing my mind, right?
 
-Now it gets even more interesting. Is I dated a girl for a short period of time who claimed to be a psychic medium, and this was before I really knew anything about that. You know, I don't know if I really believed her or if I thought she was a little loopy, maybe a little bit of both. But we stepped down to the property one night. She was coming over to visit me, and I we went in the back gate on the back of the property. And the second she crossed the threshold of the property, the second she stepped through the gate, she shrieked. And I said, what? She said, somebody was murdered here. I said, what? She said, I see this clear as day in my eye, I can see it. At least one person, maybe even two. At least one person. She said it was horrible. I thought, okay, hadn't heard anything about this before, and I kind of dismissed it. And then finally, this is where everything, all the dots connect. We lived next door, two doors down from a convenience store, and I was in there early in the morning one night, and the sales clerk was an older gentleman named Charles, and he and I were chatting one night, and he said, "Boy, you and your brothers, you know, you've really done a number with that bar. You've really turned it into something really nice and classy and special." He said, "I remember this neighborhood when it was you know was predominantly Latino." He said it was a rough neighborhood back in the '70s, and he said I'll never forget the night that those two guys shot each other in the bar.
+Now it gets even more interesting. Is I dated a girl for a short period of time who claimed to be a psychic medium, and this was before I really knew anything about that. You know, I don't know if I really believed her or if I thought she was a little loopy, maybe a little bit of both. But we stepped onto the property one night. She was coming over to visit me, and I we went in the back gate on the back of the property. And the second she crossed the threshold of the property, the second she stepped through the gate, she shrieked. And I said, what? She said, somebody was murdered here. I said, what? She said, I see this clear as day in my eye, I can see it. At least one person, maybe even two. At least one person. She said it was horrible. I thought, okay, hadn't heard anything about this before, and I kind of dismissed it. And then finally, this is where everything, all the dots connect. We lived next door, two doors down from a convenience store, and I was in there early in the morning one night, and the sales clerk was an older gentleman named Charles, and he and I were chatting one night, and he said, "Boy, you and your brothers, you know, you've really done a number with that bar. You've really turned it into something really nice and classy and special." He said, "I remember this neighborhood when it was you know was predominantly Latino." He said it was a rough neighborhood back in the '70s, and he said I'll never forget the night that those two guys shot each other in the bar.
 
 [00:22:29] Art Bell:  
 Wow.
@@ -590,7 +590,7 @@ All right. Welcome back. Did you hit the wrong button or did you?
 No, I think it's just a ghost in the machine.
 
 [00:57:17] Art Bell:  
-Cheap line. All right, let's hear that laugh again. Let's try it again. Maybe laugh did it. I know. I know.
+Cheap line. All right, let's hear that laugh again. Let's try it again. Maybe the laugh did it. Oh, I know. I know.
 
 [00:57:23] Patrick Burns:  
 Maybe.
@@ -602,13 +602,13 @@ Okay. It almost sounds to me like a false laugh.
 False laugh.
 
 [00:57:35] Art Bell:  
-Yeah, false laugh. I don't know. If I heard somebody laugh like that, I'd question their sanity. It's kind of
+Yeah, a false laugh. I don't know. If I heard somebody laugh like that, I'd question their sanity. It's kind of
 
 [00:57:42] Patrick Burns:  
 Right. Indeed. Weird. Yeah. It sounds like it's forced laughter like you know some they're not playing with a full deck.
 
 [00:57:53] Art Bell:  
-The first thing I'm going to note right now is that your EVPs have a distinctly different. Do you have that pot still up, Patrick?
+The first thing I'm going to note right now is that your EVPs have a distinctly different... Do you have that pot still up, Patrick?
 
 [00:58:06] Patrick Burns:  
 I do not.
@@ -623,7 +623,7 @@ Are you still getting an echo?
 I am.
 
 [00:58:13] Patrick Burns:  
-Oh. Let's see. Is that any better?
+Uh-oh. Let's see. Is that any better?
 
 [00:58:15] Art Bell:  
 Yes. So far so good.
@@ -635,7 +635,7 @@ Okay.
 That's better. All right. So I'm not sure what that was all about. I was going to note that your EVPs have a very distinctly different quality than the EVPs recorded by the other group that I have on the show, they're just different. That's all there is. Not bad, not wrong, just different. And they all have a sort of a I can't quite put my finger on it. Somebody will as we hear them. I don't know if they're all the same or if we'll hear a different quality of stuff as we go on. But that laugh was weird. Let's move on and tell me where you got this one.
 
 [00:58:58] Patrick Burns:  
-Okay, this next one that I'm going to bring up here. This one was recorded in a cemetery. It was actually recorded in a cemetery. This one dates back a few years. I'm dipping into my old catalog here, as it were, for this one came back. This was probably recorded a good 10 years ago in a cemetery in Gwinnett County, Georgia. And in this, walking through the cemetery, was about eleven o'clock in the morning, not at night. Eleven o'clock in the morning, and in this, we were constantly we were battling fire ants. There were fire ant mounds everywhere throughout the cemetery, and you hear me in this recording. I say, "Oh, look, there's more fire ant mounds," and you'll hear a female voice say, "Be nice." Nice, right?
+Okay, this next one that I'm going to bring up here. This one was recorded in a cemetery. It was actually recorded in a cemetery. This one dates back a few years. I'm dipping into my old catalog here, as it were, for this one. This one came back. This was probably recorded a good 10 years ago in a cemetery in Gwinnett County, Georgia. And in this, walking through the cemetery, was about eleven o'clock in the morning, not at night. Eleven o'clock in the morning, and in this, we were constantly we were battling fire ants. There were fire ant mounds everywhere throughout the cemetery, and you hear me in this recording. I say, "Oh, look, there's more fire ant mounds," and you'll hear a female voice say, "Be nice." Nice, right?
 
 [00:59:54] Patrick Burns (recording):  
 Oh, more fire ant mounds.
@@ -713,7 +713,7 @@ All right. Okay.
 Try it again. Two, two. Yep. Okay. No problem hearing that at all. I hope Elizabeth heard it. Some people are saying they're having difficulty, and I don't know why, because at my point, it's very, very clear. Even though it's sort of a hushed version of "Oh my God," it nevertheless is very clear to me.
 
 [01:03:45] Patrick Burns:  
-I think you're also right. If people are listening on a, it has to do with their playback hardware.
+Well, I think you're also right. If people are listening on a, it has to do with their playback hardware.
 
 [01:03:52] Art Bell:  
 Yeah, I'm telling people constantly for I mean we come to them in extreme fidelity in stereo. In fact, if it's what we're sending in stereo, they'll get it that way. It's really really really good fidelity. But if it's coming out of a little teeny speaker, not so good. That's why I keep urging everybody put get some earbuds and plug them into your whatever, and it'll be very clear, particularly for this kind of thing. So you know there is a lot in the hardware. I'm sure you know that Patrick, having worked with it all the time.
@@ -728,7 +728,7 @@ Maybe it's just your damn BlackBerry.
 Maybe so. I tell people, you know, I say when they come on my tour, I say, you know, if you want copies of these files, email me. I'll send them to you and listen to them with headphones on. A lot of times, when you put headphones on, you'll hear other stuff in there that we couldn't make out.
 
 [01:04:49] Art Bell:  
-I know, I know. All right, let's keep going, or we'll have no time for calls. And I.
+I know, I know. All right, let's keep going, or we'll have no time for calls. All right.
 
 [01:04:55] Patrick Burns:  
 All right. This one was also recorded at that same restaurant in Atlanta, Anthony's Fine Dining. We caught a series of EVPs of what sounded like cats, cats inside the restaurant. Obviously, it's a restaurant. There shouldn't be any animals running around inside the restaurant. There's no crawl space. There's no basement where cats could have slipped in underneath and we accidentally recorded them. This one sounds like cats getting into a fight. Right? So go ahead and listen to this one.
@@ -755,7 +755,7 @@ Also, there's an EVP. There's an actual voice just before the cat. It says go.
 I'm sorry. It says go.
 
 [01:06:43] Patrick Burns:  
-Says go.
+It says go.
 
 [01:06:45] Art Bell:  
 Try it again then.
@@ -986,7 +986,7 @@ Yeah.
 Really lucky. All right. Would you tell people to? They can do this. When people hear this, they think, "Oh, come on, made up." No, it's not.
 
 [01:19:05] Patrick Burns:  
-No, isn't.
+No, it isn't.
 
 [01:19:07] Art Bell:  
 It isn't.
@@ -1019,7 +1019,7 @@ I understand, and I understand that this is a real phenomenon. And if you want t
 Yeah. Well, on that note, I just wanted to tell people there are, of course, there's a plethora of voice note applications for doing audio recordings on your device. I tell people you might have to experiment with several apps until you find one that works. You absolutely do not want anything that has noise reduction. A lot of these apps will zero out if there's no spoken word going on.
 
 [01:21:25] Art Bell:  
-Okay. Let me ask you for a recommendation. A lot of people want to know. You know of a good app?
+Okay. Let me ask you for a recommendation. A lot of people want to know. Do you know of a good app?
 
 [01:21:31] Patrick Burns:  
 BlackBerry Curve from 2009, actually. I haven't really worked as much on my Android or my phone, my current phone, as the BlackBerry because the BlackBerry just works for me, man.
@@ -1028,7 +1028,7 @@ BlackBerry Curve from 2009, actually. I haven't really worked as much on my Andr
 Okay, I hear you. I hear you. I'm gonna lay off the BlackBerry. All right, somebody out there, give me the name of a really good app and what are the qualities you say?
 
 [01:21:56] Patrick Burns:  
-I say you don't want anything that has noise reduction or attenuates or zeroes out when there's no spoken word going because EVP, as we've demonstrated, is very very often at a lower fidelity, lower amplitude.
+I say you don't want anything that has noise reduction or attenuates or zeroes out when there's no spoken word going because EVP, as we've just demonstrated, is very very often at a lower fidelity, lower amplitude.
 
 [01:22:08] Art Bell:  
 Right.
@@ -1112,7 +1112,7 @@ There is a voice. A name comes through constantly for me in this location. A spi
 That's true. Very true. We somebody was mentioning how many people have died in the modern history of the world, and it's billions and billions and billions of people. So not everybody obviously remains round, or all you'd get is a crowd of voices, even with EVPs. I wonder what qualifies somebody to remain. Many people believe that violent death does that. Many believe that unrequited love does that. I'm sure those are the same things you run into, right?
 
 [01:28:14] Patrick Burns:  
-Absolutely, absolutely. You know, and then there are also the ideas that you know maybe somebody sticks around. They don't even realize that they're dead. They've you know that their death may have happened so suddenly that they just believe that they're injured. They got hit really bad, and they're kind of walking around in this ethereal daze, and they don't realize that they've passed on. You know, it's there. Of course, many many different ideas, different you know philosophies and schools of thought where that's concerned. And of course, I'm I believe you know all of them are a possibility.
+Absolutely, absolutely. You know, and then there are also the ideas that you know maybe somebody sticks around. They don't even realize that they're dead. They've you know that their death may have happened so suddenly that they just believe that they're injured. They got hit really bad, and they're kind of walking around in this ethereal daze, and they don't realize that they've passed on. You know, there are, of course, many, many different ideas, different you know philosophies and schools of thought where that's concerned. And of course, I'm I believe you know all of them are a possibility.
 
 [01:28:51] Art Bell:  
 All right, we have time for another. Let us do.
@@ -1220,7 +1220,7 @@ Yeah. Let's see. Does that help?
 I don't know. I'm not hearing it here.
 
 [01:33:48] Patrick Burns:  
-Okay, weird. Maybe it's on my end. It seems to be better now. Yeah, I've seen the Ghost Radar for many years, and it does have a spirit box function in it where it will randomly say words much like an Ovilus or a PX device will. It also has a radar sweep. Looks like a traditional radar screen, and every couple of minutes a little blip will appear on the radar. And of course, I tell people, you know, there's no radar sweep going on on this device. I don't think there's any capability that it could know where any sort of a magnetic disturbance or anomaly is occurring. Certainly, it wouldn't be able to range how far away that is.
+Okay, weird. Maybe it's on my end. It seems to be better now. Yeah, I've seen the Ghost Radar for many years, and it does have a spirit box function in it where it will randomly say words much like an Ovilus or a PX device will. It also has a radar sweep. It looks like a traditional radar screen, and every couple of minutes a little blip will appear on the radar. And of course, I tell people, you know, there's no radar sweep going on on this device. I don't think there's any capability that it could know where any sort of a magnetic disturbance or anomaly is occurring. Certainly, it wouldn't be able to range how far away that is.
 
 [01:34:33] Art Bell:  
 Okay. Well, here on Apple, it's got four and a half stars. It looks pretty good to me. So, Ghost Radar Connect, and yeah, I'm hearing a little bit of echo too. Do you still have that turned up? Turned.
@@ -1232,7 +1232,7 @@ Didn't change my settings here, so I don't know what's going on.
 All right.
 
 [01:34:50] Patrick Burns:  
-Me try pulling this pot down. Yeah.
+I'm pulling this pot down a little bit.
 
 [01:34:52] Art Bell:  
 Anyway, let us proceed with the next one.
@@ -1253,7 +1253,7 @@ Okay. All right. Go ahead.
 Yeah, it's an interesting device. So I'll go ahead and play this for you here.
 
 [01:37:10] Patrick Burns (recording):  
-All right. Our first recording outside the Mercer House at 10:14 p.m. March 28, 2015. Tommy. Have a message for us?
+All right. Our first recording outside the Mercer House at 10:14 p.m. March 28, 2015. Tommy, do you have a message for us?
 
 [01:37:41] Art Bell:  
 Yeah, I hear it. It's not easy to hear. It comes at the very end of all that. When you ask about the message, whether there is a message for us, it says don't drink. It's hard. It's not easy to hear.
@@ -1391,7 +1391,7 @@ Let's pause here. We're going to open the phone lines. So if you have questions 
 Remember, when calling Midnight in the Desert, let the phone ring until answered. These calls are unscreened for your listening pleasure. Call 1-952-CALL-ART. That's 1-952-225-5278.
 
 [01:45:25] Art Bell:  
-Well, okay, my guest is Patrick Burns. He is a ghost hunter, paranormal investigator, and I did get that app by the way. Went and got that app, so I now have on my phone GR Connect, Ghost Radar. I presume it records audio as well as video. Is that correct, Patrick?
+Well, okay, my guest is Patrick Burns. He is a ghost hunter, paranormal investigator, and I did get that app, by the way. I went and got that app, so I now have on my phone GR Connect, Ghost Radar. I presume it records audio as well as video. Is that correct, Patrick?
 
 [01:45:51] Patrick Burns:  
 I have not worked with the new version of that app, so I'm gonna plead ignorance on that.
@@ -1412,7 +1412,7 @@ I'm in Colorado.
 Okay, cool. I never ask people anymore where they are, and I'm always curious. Go ahead.
 
 [01:46:19] Caller 1 (Marcy):  
-And I'd like to give a shout out to BellGab. Hi, guys. I was going to tell a ghost story, but I think you would rather me do that Friday. Pretty good.
+And I'd like to give a shout out to BellGab. Hi, guys. I was going to tell a ghost story, but I think you would rather me do that Friday. It's pretty good.
 
 [01:46:31] Art Bell:  
 Is it?
@@ -1607,10 +1607,10 @@ And I wanted to say, some of them remind me of my parakeets when they talked. Th
 Well, it is interesting, isn't it, that some people seem to be having a hard time, but others like you, not a hard time at all.
 
 [01:52:21] Caller 2:  
-I wonder if the hearing range people have, you know, the hearing frequency range
+I wonder if the hearing range people have, you know, the hearing frequency range...
 
 [01:52:28] Art Bell:  
-Has a lot to do with it. Yeah.
+It has a lot to do with it. Yeah.
 
 [01:52:30] Caller 2:  
 Yeah, so some people are tuned into different. That's kind of high and kind of like you say, mixed in with white noise. But I'm blind and I have to listen to everything.
@@ -1727,7 +1727,7 @@ My goodness.
 I don't understand it.
 
 [01:55:04] Art Bell:  
-Well, maybe you need to re-examine what you really believe, Susie.
+Well, maybe you need to re-examine what you really believe, Sassy.
 
 [01:55:09] Caller 3 (Abby):  
 Yeah. But I don't believe in ghosts. I don't think it doesn't make any sense to me. Why would there be ghosts?
@@ -1757,7 +1757,7 @@ No.
 You don't. So you. No, I mean, you think it's like a light bulb just getting turned off?
 
 [01:56:09] Caller 3 (Abby):  
-Yeah. It just shuts off. I mean, we don't remember before we're born because we weren't here, and I think it's the same. You die, and it's like before you were born. So why do these voices scare me like that?
+Yeah. It just shuts off. I mean, we don't remember before we're born because we weren't here, and I think it's the same. You die, and it's just like before you were born. So why do these voices scare me like that?
 
 [01:56:24] Art Bell:  
 Why do they scare you? Because you know, somewhere deep down, Abby, that you could be wrong. Yep.
@@ -1865,7 +1865,7 @@ And you sound fine.
 Get back on. I had. I literally had goosebumps.
 
 [02:01:11] Art Bell:  
-Oh, Mark. I'm gonna tell you, Mark. First of all, thank you for calling and using Skype. I've been training the audience, and they all groan when I try and teach them how to do this. But the fact of the matter is, once they've done it sounds so good that. Yeah. Thank you.
+Oh, Mark. I'm gonna tell you, Mark. First of all, thank you for calling and using Skype. I've been training the audience, and they all groan when I try and teach them how to do this. But the fact of the matter is, once they've done it, it sounds so good that. Yeah. Thank you.
 
 [02:01:27] Caller 5 (Mark):  
 I'm trucking southbound, talking on a cell phone through Skype, so there you go.
@@ -2027,7 +2027,7 @@ Thank you, sir.
 Billy, Billy, it's your turn. Hello. Hello, Billy. Going once. Going twice. And oh, Billy. No, he's not there. He's not ready. On the phone, you're on the air. Hi.
 
 [02:10:13] Caller 9:  
-Hello. How you doing?
+Hello. How are you doing?
 
 [02:10:14] Art Bell:  
 I'm doing fine.
