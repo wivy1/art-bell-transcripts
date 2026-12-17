@@ -622,7 +622,7 @@ Well, they call it in some cases the Akashic Records. I remember when I had a ne
 [01:11:05] Art Bell:  
 Well, this begins to sound a little New Agey, but what I'm saying is, what if something awful happens and it turns out that maybe millions of people were having similar dreams, and somehow, because we never compared, never collected, we missed it. The message was there. We were all being warned. But we missed it, John. All right, hold on. We're at the bottom of the hour, and we'll be right back. My guest is John Hogue. He's a Nostradamus scholar, and there will be more. From the High Desert, an area near Dreamland, this is Dreamland.
 
-[01:11:41] Ross Mitchell:  
+[01:11:41] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [01:12:07] Art Bell:  
