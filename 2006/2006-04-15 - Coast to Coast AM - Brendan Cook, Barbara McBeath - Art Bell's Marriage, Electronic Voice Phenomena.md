@@ -2353,28 +2353,34 @@ All right, then do. All right, I'll. I'll be in touch with you. Yeah, it sounds 
 Well, we certainly haven't used it before. I have heard about it, and and it really could go towards the fact of you know you've heard of using white noise to amplify these voices, and you know it could be related to that.
 
 [02:11:58] Art Bell:  
-Well, it could be. I mean, Meek was using a sort of a a soup of tones right yeah that allowed the voices to more easily modulate and that's
+Well, it could be. I mean, Meek was using a sort of a a soup of tones, right?
+
+[02:12:04] Brendan Cook:  
+Yeah.
+
+[02:12:05] Art Bell:  
+That allowed the voices to more easily modulate.
 
 [02:12:08] Brendan Cook:  
-It and we've never really gone to that point I guess really because we've got such great results not doing it
+And that's it. And we've never really gone to that point, I guess really because we've got such great results not doing it.
 
 [02:12:16] Unknown Speaker 10:  
-Yeah
+Yeah.
 
 [02:12:17] Art Bell:  
-All right wildcard line you're on the air with GIS good morning
+All right, wildcard line, you're on the air with GIS. Good morning.
 
 [02:12:20] Caller 13:  
-Good morning how you doing Art
+Good morning. How you doing, Art?
 
 [02:12:22] Art Bell:  
-Okay sir
+Okay, sir.
 
 [02:12:23] Caller 13:  
-Hey I wanted to ask them have they ever like thought about putting you know taking the voices and interpreting them really interesting like to the concept of the information that was gathered about a certain place like the children voices that was all in one spot right
+Hey, I wanted to ask them, have they ever, like, thought about putting, you know, taking the voices and interpreting them really interesting, like, to the concept of the information that was gathered about a certain place, like the children's voices? That was all in one spot, right?
 
 [02:12:41] Unknown Speaker 11:  
-Yeah
+Yeah.
 
 [02:12:42] Caller 13:  
 I mean that was all concepted to the prostitution, and that was one. That was my question. And for a comment, the one about love, I kind of heard about the sound that sounded like that. My husband's the best lover, something that effect. No,
