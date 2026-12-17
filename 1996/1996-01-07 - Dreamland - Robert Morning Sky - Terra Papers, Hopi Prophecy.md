@@ -843,7 +843,7 @@ Well, what about a common governing body?
 [01:31:10] Robert Morning Sky:  
 I have a problem with the word "governing." I would prefer to use the word "sharing," where you and I share, where Todd shares an equal responsibility in deciding the direction of of the masses.
 
-[01:31:25] Unknown Speaker 3:  
+[01:31:25] Robert Morning Sky:  
 I guess.
 
 [01:31:26] Art Bell:  
