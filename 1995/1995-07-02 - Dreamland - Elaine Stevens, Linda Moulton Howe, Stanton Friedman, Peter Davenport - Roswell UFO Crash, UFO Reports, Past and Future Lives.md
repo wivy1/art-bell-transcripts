@@ -1866,7 +1866,7 @@ Oklahoma.
 [01:59:22] Art Bell:  
 Oklahoma. Okay. What's your question,
 
-[01:59:24] Unknown Speaker 8:  
+[01:59:24] Art Bell:  
 Huh?
 
 [01:59:24] Caller 9:  
