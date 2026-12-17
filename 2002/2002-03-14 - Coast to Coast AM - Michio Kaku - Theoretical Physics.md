@@ -14,7 +14,7 @@ Glad to be on, Art.
 Great to hear your voice again. All right, well, gee, where to begin? I read a story the other day that I want to ask you about straight out of the chute here. It was, and I don't have it in front of me, but basically it said there was a tabletop experiment recently, you know, virtually could be done on a coffee table, in which nail polish remover or acetone or something like that was bombarded with some sort of a sound, cavitation, something or another. Anyway, little bubbles formed of energy, which indicated to the experimenters that there was some sort of reaction going on, some sort of a chain reaction, or reaction, or production of energy. Have you heard about this? And and what what what is it?
 
 [00:00:55] Michio Kaku:  
-Yes, this is creating quite a bit of a stir in the physics world. The result was done at the Oak Ridge National Laboratory in Tennessee, where the uranium for the atomic bomb was processed. And this effect is called sono luminescence. That is the creation of light from bubbles. Okay. Now this effect was first noticed by the Nazis during World War II. They were trying to perfect submarine blades that could that could go into the oceans to knock out Allied ships. They noticed that as the blades were spinning, bubbles began to form, and when these bubbles collapse, these bubbles collapse very uniformly and evenly. And when they collapse, they created temperatures comparable to the surface of the sun. Now, this is rather incredible. Bubbles collapsed and creating temperatures of about 10,000 degrees Fahrenheit, comparable to the surface of the sun, which was sufficient to make these bubbles glow. Now, the Nazi scientists thought this was an odd effect. That is, submarine blades create bubbles that could sparkle when you looked at them.
+Yes, this is creating quite a bit of a stir in the physics world. The result was done at the Oak Ridge National Laboratory in Tennessee, where the uranium for the atomic bomb was processed. And this effect is called sonoluminescence. That is the creation of light from bubbles. Okay. Now this effect was first noticed by the Nazis during World War II. They were trying to perfect submarine blades that could that could go into the oceans to knock out Allied ships. They noticed that as the blades were spinning, bubbles began to form, and when these bubbles collapse, these bubbles collapse very uniformly and evenly. And when they collapse, they created temperatures comparable to the surface of the sun. Now, this is rather incredible. Bubbles collapsed and creating temperatures of about 10,000 degrees Fahrenheit, comparable to the surface of the sun, which was sufficient to make these bubbles glow. Now, the Nazi scientists thought this was an odd effect. That is, submarine blades create bubbles that could sparkle when you looked at them.
 
 [00:02:00] Art Bell:  
 Right,
@@ -409,7 +409,7 @@ When that hits five atoms, five atoms.
 That's about it, huh?
 
 [00:27:33] Michio Kaku:  
-That's about it. At that point, the electron obeys the Heisenberg uncertainty principle. You don't know where the electron is anymore. It jumps out of the wire, and the whole thing short circuits, and your computers don't work, and your toys at Christmas or
+That's about it. At that point, the electron obeys the Heisenberg uncertainty principle. You don't know where the electron is anymore. It jumps out of the wire, and the whole thing short circuits, and your computers don't work, and your toys at Christmas are a big bust.
 
 [00:27:45] Art Bell:  
 So we know this for sure. We're going to run into this wall.
@@ -736,10 +736,10 @@ You're kidding.
 This has been done already. It was done in Germany at the Max Planck Institute. We can actually take messages out of the neuron of a squid and then process it and send Windows back in the in the in the neuron of a squid, which are quite visible.
 
 [00:48:55] Art Bell:  
-Yeah yeah, that's incredible, Doctor. We're at the bottom of the hour. Hold on, Doctor Michio Kaku, one of the world's greatest theoretical physicists, is my guest, and we'll be right back. Very interesting. E Mu, somebody calling himself E Mu in Philadelphia says, " Squid can run Windows." is it Windows 98, NT or XP? And what happens when it crashes? No, by the way, does the Justice Department know about all of this? Doctor, I want to ask you about and see if this fits into what we've been talking about. Princeton has been doing this really interesting experiment in which they have placed all kinds of computers at different locations around the world. They call them eggs, and these computers are spitting out random numbers. They are random number generators, or at least I guess as close as you can get, random number generators. Now, these eggs, as they call them, feed all the information back to a mainframe computer at Princeton. They're not talking a lot about this, but Doctor, I've seen some graphs of what happened in New York on September 11th, and an interesting phenomena occurred. They sort of they have they have a graph that shows these eggs reporting the you know the the randomness as sort of a a line on a graph, and then about four hours prior to the 9/11 event, the graph began to take up off out of the noise level, and the the randomness began to become non-random to the point where when the event occurred, it went right off the chart, and then slowly went back down again, and they have been charting world events and looking at the the results of these eggs, they call them, reporting, and they've had many many instances of correlating world events with the sudden non the stopping of the the the normal randomness that the eggs would be reporting. What do you think they might be seeing?
+Yeah yeah, that's incredible, Doctor. We're at the bottom of the hour. Hold on, Doctor Michio Kaku, one of the world's greatest theoretical physicists, is my guest, and we'll be right back. Very interesting. E Mu, somebody calling himself E Mu in Philadelphia says, "Squid can run Windows." Is it Windows 98, NT or XP? And what happens when it crashes? No, by the way, does the Justice Department know about all of this? Doctor, I want to ask you about and see if this fits into what we've been talking about. Princeton has been doing this really interesting experiment in which they have placed all kinds of computers at different locations around the world. They call them eggs, and these computers are spitting out random numbers. They are random number generators, or at least I guess as close as you can get, random number generators. Now, these eggs, as they call them, feed all the information back to a mainframe computer at Princeton. They're not talking a lot about this, but Doctor, I've seen some graphs of what happened in New York on September 11th, and an interesting phenomena occurred. They sort of they have they have a graph that shows these eggs reporting the you know the the randomness as sort of a a line on a graph, and then about four hours prior to the 9/11 event, the graph began to take up off out of the noise level, and the the randomness began to become non-random to the point where when the event occurred, it went right off the chart, and then slowly went back down again, and they have been charting world events and looking at the the results of these eggs, they call them, reporting, and they've had many many instances of correlating world events with the sudden non the stopping of the the the normal randomness that the eggs would be reporting. What do you think they might be seeing?
 
 [00:51:26] Michio Kaku:  
-Well, I haven't heard about this experiment. However, there have been some experiments done at the Princeton Mechanical Engineering Department where they've tried to see whether or not human consciousness or people thinking
+Well, I haven't heard about this experiment. However, there have been some experiments done at the Princeton Mechanical Engineering Department where they've tried to see whether or not human consciousness or people's thinking
 
 [00:51:41] Art Bell:  
 Yes
@@ -784,7 +784,7 @@ Well, the interesting aspect of that graph, and it would really knock your socks
 I see. You have like a web page for this? I'd be more than happy to look at it.
 
 [00:53:38] Art Bell:  
-If my webmaster was at home, he's in route right now.
+If my webmaster was at home, he's en route right now.
 
 [00:53:42] Michio Kaku:  
 Oh, send me email then, and just...
@@ -904,7 +904,7 @@ That's right. In fact, on a stroke victim, this was done in Atlanta, Georgia, la
 Oh, I just read that.
 
 [01:01:40] Michio Kaku:  
-That was at Emory University, Atlanta, Georgia, last year. So it is possible for a direct brain-laptop connection.
+That was done at Emory University, Atlanta, Georgia, last year. So it is possible for a direct brain-laptop connection.
 
 [01:01:48] Art Bell:  
 Yikes!
@@ -1006,7 +1006,7 @@ Yes, we're sort of doing the opposite. Instead of lobotomizing, we're essentiall
 You wouldn't feel yourself slipping, slipping, and slipping away.
 
 [01:05:33] Michio Kaku:  
-No, you don't feel a thing, and your consciousness is just as sharp as ever. Your thinking process is identical to your normal thinking process because neuron for neuron, every neuron that is deleted from your brain is then transferred into silicon on the table.
+No, you don't feel a thing, and your consciousness is just as sharp as ever. Your thinking process is identical to your normal thinking process because neuron for neuron, every neuron that is deleted from your brain is then transferred into silicon on the other table.
 
 [01:05:46] Art Bell:  
 Wouldn't every neuron then, once transferred, be be saying you still have a physical body? Wouldn't you feel every part of that physical body?
@@ -1328,7 +1328,7 @@ Well, we have to take some of his crazy ideas more seriously. You know, people l
 Yes.
 
 [01:29:17] Michio Kaku:  
-And now we find out that it is the dominant form of energy in the universe. You can go to any physics journal, any physics journal on the earth now, and read about dark energy, and there it is. It's perhaps the dominant form of energy in the universe. It's perhaps a hundred times more energetic than the amount of matter that you see around you. So when you look at the the hundred chemicals that make up the universe, the elements, realize that that is only a fraction-about one percent-of the actual energy of the universe, which is dwarfed by something called dark matter, and which in turn is dwarfed by dark energy, which is the energy of nothing.
+And now we find out that it is the dominant form of energy in the universe. You can go to any physics journal, any physics journal on the earth now, and read about dark energy, and there it is. It's perhaps the dominant form of energy in the universe. It's perhaps a hundred times more energetic than the amount of matter that you see around you. So when you look at the the hundred chemicals that make up the universe, the elements, realize that that is only a fraction, about 1%, of the actual energy of the universe, which is dwarfed by something called dark matter, and which in turn is dwarfed by dark energy, which is the energy of nothing.
 
 [01:29:53] Art Bell:  
 Well, of course, we all know that Tesla's documents were seized. I mean, the government came rushing in and took all he had and took it away someplace or another.
