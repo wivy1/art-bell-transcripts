@@ -1550,10 +1550,10 @@ I know what you mean. However, the gravity of what we're about to tell people of
 On the village worker, of which Hawass in his efforts have tried to starve this village, keep these people from working, and if you really got down in it and we had the time, I would give you a cute little story of the economics involved with the plateau and amounts of money that tourists are charged, and how the people are trying to survive. And in all amongst this, where we hear the latest stories of the camel people costing so much to clean the plateau, about $35,000 a year for 50 people to clean up the stool of the horses and the camels.
 
 [02:08:36] Art Bell:  
-All right, but no
+All right, but...
 
 [02:08:36] Larry Hunter:  
-Toilets, Richard, are available to you when you go there on the plateau. Therefore, I want to warn you.
+No toilets, Richard, are available to you when you go there on the plateau. Therefore, I want to warn you.
 
 [02:08:41] Art Bell:  
 I understand they're banning camels in the area now, too.
@@ -1583,10 +1583,10 @@ And his brother now is some high minister. The Undersecretary for Foreign Affair
 Yes.
 
 [02:11:03] Richard C. Hoagland:  
-And we laid out a projection of when maybe someone would go beyond Gantenbrink's door and attempt to enter that so-called secret chamber, the ISIS chamber that I am projecting, is behind the door, and that
+And we laid out a projection of when maybe someone would go beyond Gantenbrink's door and attempt to enter that so-called secret chamber, the ISIS chamber that I am projecting, is behind the door.
 
 [02:11:20] Larry Hunter:  
-Room is two meters by a meter and a half.
+And that room is two meters by a meter and a half.
 
 [02:11:23] Richard C. Hoagland:  
 Larry, well, that's according to information that you developed independently, and we will get to that in a second.
@@ -1649,10 +1649,10 @@ Richard, a piece that that intrigues me is is that they already know what's on t
 All right, let me have you pause there. When Larry came back and reported this to me, my first question, as it would have been yours, Art, is, well, did you get the guard on tape? And Larry said, no.
 
 [02:17:06] Larry Hunter:  
-Or the policeman either. Yes, but I got their stories and I cross referenced it with other people that are following this from the Egyptian side. So I had what I felt was enough information to give to Richard because he couldn't get the video of the little room. I used the modern village pyramid workers' eyes to tell me what was in there, and I think Richard, on one of your broadcasts there on the Art Bell show, referred to the little black statue with the Ankh looking up through the hole out into the to the universe. And then we both discovered about the same time that Edwards had described the same thing, unbeknownst to me, and I found that ironic. And since then, I have keyed backwards to the approximate time that even before when I discovered this room, that the Egyptian authorities were already
+Or the policeman either. Yes, but I got their stories and I cross referenced it with other people that are following this from the Egyptian side. So I had what I felt was enough information to give to Richard because he couldn't get the video of the little room. I used the modern village pyramid workers' eyes to tell me what was in there, and I think Richard, on one of your broadcasts there on the Art Bell show, referred to the little black statue with the Ankh looking up through the hole out into the to the universe. And then we both discovered about the same time that Edwards had described the same thing, unbeknownst to me, and I found that ironic. And since then, I have keyed backwards to the approximate time that even before when I discovered this room, that the Egyptian authorities were already aware of it.
 
 [02:17:50] Art Bell:  
-Aware of it. All right, gentlemen, we've got a pause right there. When we come back, the big news. This has been leading up to what we're about to tell you is going on inside the pyramid, with nobody's knowledge, has secretly been going on for some time. So brace yourself. I promise you that coming up in this next half hour, because I realize we'll lose many of you at the end of this half hour. So it's all coming together. Stay right where you are. This is CBC.
+All right, gentlemen, we've got a pause right there. When we come back, the big news. This has been leading up to what we're about to tell you is going on inside the pyramid, with nobody's knowledge, has secretly been going on for some time. So brace yourself. I promise you that coming up in this next half hour, because I realize we'll lose many of you at the end of this half hour. So it's all coming together. Stay right where you are. This is CBC.
 
 [02:18:56] Ross Mitchell:  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
