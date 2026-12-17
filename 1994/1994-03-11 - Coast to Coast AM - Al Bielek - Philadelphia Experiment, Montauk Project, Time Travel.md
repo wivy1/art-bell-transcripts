@@ -1783,13 +1783,13 @@ Okay.
 [02:18:28] Art Bell:  
 All right. On the wildcard line, you're on the air with Al Bielek. Good morning. Where are you calling from, please?
 
-[02:18:34] Caller 7 (Charlie):  
+[02:18:34] Caller 7 (Charlie Liberal):  
 This is Charlie Liberal in California.
 
 [02:18:37] Art Bell:  
 All right.
 
-[02:18:38] Caller 7 (Charlie):  
+[02:18:38] Caller 7 (Charlie Liberal):  
 Let me just say that you've had some very extreme guests. The guy who thought there were pyramids on Mars and a guy who wanted to build an island and name it after his own, make his own country up. But this guy really takes the cake. First of all, isn't it a fact that the reason that you've made up all these outlandish stories about eight people being brought back in age to age twelve, or and time travel, isn't it a fact that you've made up these stories simply to make fast money for yourself?
 
 [02:19:14] Art Bell:  
