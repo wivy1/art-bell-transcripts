@@ -380,10 +380,10 @@ Apparently, the crews thought this was a significant event. So he used the word 
 Well, I was working the sector, and this Learjet asked if I had any traffic out ahead for him, and I said no. So I've got something about thousand feet below coming right at me, you know. And I said there's no traffic in the area, and he said looked like a missile coming at him. And I asked if anybody else in the area there's another aircraft in the area. I didn't see anything, and he also said that he thought he saw something too, but he thought it was a little bit lower than that. And it all happened kind of fast, and that was about it. There was no traffic in the area other than those two aircraft, and at 39 and 37 thousand feet, and that was about it.
 
 [00:34:24] Peter Davenport (recording):  
-And the
+And the object was just below him, huh?
 
-[00:34:24] Recorded Kansas City Center Controller:  
-Object was just below on that. Well, the aircraft 39 thousand feet said it was about thousand feet below him, and you know he didn't know what it was. He said he kept looking for it on TCAS, you know, they had that onboard radar, and he said it never would pick it up. That's what he asked me, and that was about it.
+[00:34:26] Recorded Kansas City Center Controller:  
+Well, the aircraft 39 thousand feet said it was about thousand feet below him, and you know he didn't know what it was. He said he kept looking for it on TCAS, you know, they had that onboard radar, and he said it never would pick it up. That's what he asked me, and that was about it.
 
 [00:34:41] Peter Davenport (recording):  
 So they couldn't pick it up on TCAS.
@@ -392,16 +392,16 @@ So they couldn't pick it up on TCAS.
 No, huh?
 
 [00:34:43] Peter Davenport (recording):  
-That suggests either the object didn't have a transponder or it was turned off. I gather is that the case? Well, I would guess so. I would, yeah, that's what I would presume. I presume he checked radar. Was any?
+That suggests either the object didn't have a transponder or it was turned off, I gather. Is that the case?
 
-[00:34:52] Recorded Kansas City Center Controller:  
-Is
+[00:34:48] Recorded Kansas City Center Controller:  
+Well, I would guess so. I would, yeah, that's what I would presume.
 
-[00:34:53] Peter Davenport (recording):  
-There
+[00:34:51] Peter Davenport (recording):  
+I presume he checked radar. Was any? Is there anything?
 
-[00:34:53] Recorded Kansas City Center Controller:  
-Anything? Yeah, I did. No, I. In fact, we have a where we can pick up targets without transponders, and I couldn't pick anything up in the area. I put. Yeah, said that you know one guy that first talked to me, you know, he's he's pretty excited about it, he's kind of shook up about it.
+[00:34:54] Recorded Kansas City Center Controller:  
+Yeah, I did. No, I. In fact, we have a where we can pick up targets without transponders, and I couldn't pick anything up in the area. I put. Yeah, said that you know one guy that first talked to me, you know, he's he's pretty excited about it, he's kind of shook up about it.
 
 [00:35:07] Peter Davenport (recording):  
 Yeah,
