@@ -521,28 +521,28 @@ Yeah, I think this is. I think I think you're raising a very good point. My my i
 Graham, what does one experience when one stands within the pyramid?
 
 [01:12:14] Graham Hancock:  
-Well, for for me, it's above all else a a profound sense of mystery and of the sacred and of an invitation and and the invitation the invitation says, know me, work work work me out, work out work out what I am. Don't don't just stand there awed, but but figure figure me out. This is to me this is what the pyramid says more than anything else it's it it it it invites me to use my mind and to try and work out what it is and this is why I feel the Egyptologists have done us such a horrible disfavor over the last 150 years by telling us that they have all the answers and that we need not think about this monument it was meant to make us think and and through thinking through stimulating the intellect it was it was meant to heighten the immaterial the spiritual part of ourselves
+Well, for for me, it's above all else a a profound sense of mystery and of the sacred and of an invitation. And and the invitation, the invitation says, "Know me, work work work me out, work out work out what I am. Don't don't just stand there awed, but but figure figure me out." This is, to me, this is what the pyramid says more than anything else. It invites me to use my mind and to try and work out what it is. And this is why I feel the Egyptologists have done us such a horrible disfavor over the last 150 years by telling us that they have all the answers and that we need not think about this monument. It was meant to make us think. And and through thinking, through stimulating the intellect, it was it was meant to heighten the immaterial, the spiritual part of ourselves.
 
 [01:13:15] Art Bell:  
-All right first time caller line you're on the air with Graham Hancock hi
+All right, first-time caller line, you're on the air with Graham Hancock. Hi.
 
 [01:13:20] Caller 5:  
-Hello Art Bell
+Hello, Art Bell.
 
 [01:13:21] Art Bell:  
-Hello where are you
+Hello. Where are you?
 
 [01:13:22] Caller 5:  
-I am in Topanga California
+I am in Topanga, California.
 
 [01:13:24] Art Bell:  
-All right
+All right.
 
 [01:13:25] Caller 5:  
-I've had a very strange experience with *Fingerprints of the Gods* hello Graham Hancock
+I've had a very strange experience with *Fingerprints of the Gods*. Hello, Graham Hancock.
 
 [01:13:29] Graham Hancock:  
-Hi hello nice to hear you.
+Hi. Hello, nice to hear you.
 
 [01:13:30] Caller 5:  
 Thanks. My cousin attempted to get *Fingerprints of the Gods* for me at Christmas time. She lives in Louisiana. She went into the bookstore and ordered it. She waited four months. At the end of the four months, the manager looked her in the eye and said, " This book is banned in the United States. You have to go to Canada to get it."
@@ -1247,16 +1247,16 @@ And I believe every word he said and any thing you want to know in the minutest 
 Oh yes. Oh yes. Oh yes. Thank you. That's why I have the article. Did you fax that article to me?
 
 [02:17:11] Caller 18 (Dora):  
-No, I didn't. But millions of other people want to know all these things that you keep talking about on the air the answers to them like who built the pyramids
+No, I didn't. But millions of other people want to know all these things that you keep talking about on the air, the answers to them, like who built the pyramids?
 
 [02:17:18] Art Bell:  
-And I have a long article thank you on Gordon Michael Scallion and what he has seen with regard to the the Sphinx and the chambers and the pyramids I have a long article and I I appreciate your commenting on that and it might be a good reason to bring Gordon back I need to contact Gordon again first time caller line you're on the air hello
+And I have a long article, thank you, on Gordon Michael Scallion and what he has seen with regard to the the Sphinx and the chambers and the pyramids. I have a long article, and I I appreciate your commenting on that. And it might be a good reason to bring Gordon back. I need to contact Gordon again. First-time caller line, you're on the air. Hello.
 
 [02:17:47] Caller 19 (Chris):  
-Hello
+Hello.
 
 [02:17:47] Art Bell:  
-Hello
+Hello.
 
 [02:17:48] Caller 19 (Chris):  
 Yes, is this Art?
