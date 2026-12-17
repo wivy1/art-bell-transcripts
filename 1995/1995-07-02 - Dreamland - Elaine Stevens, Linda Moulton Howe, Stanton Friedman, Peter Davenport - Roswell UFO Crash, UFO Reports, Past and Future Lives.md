@@ -1062,7 +1062,7 @@ All right, Elaine, are you there?
 I'm here.
 
 [01:21:49] Art Bell:  
-Good. From St. Thomas in the U.S. Virgin's. Ah, dear Art Bell, has your noble guest read the Spy magazine August 1995 article about mind control?
+Good. From St. Thomas in the U.S. Virgins. Ah, “Dear Art Bell, has your noble guest read the Spy magazine August 1995 article about mind control?”
 
 [01:22:00] Elaine Stevens:  
 Gee, no. I'm sorry, I haven't.
@@ -1074,13 +1074,13 @@ Okay, I've not either. So I guess we can't do much with that. From Joe in Suther
 That's - yes. There, there probably are, there. I don't believe that there is anyone on this planet at this time who's never been here before, is a brand new soul. I think the vibration that we live in is too intense, and I don't think that someone who hadn't practiced being in this vibration could handle it.
 
 [01:22:39] Art Bell:  
-So there are no, there are no new souls.
+So there are no, there are no new souls?
 
 [01:22:42] Elaine Stevens:  
 I don't think so. Not right now.
 
 [01:22:45] Art Bell:  
-Not right now. Are our lives always linear, or when we die, could we come back in the past as well as the future?
+Not right now. “Are our lives always linear, or when we die, could we come back in the past as well as the future?”
 
 [01:22:56] Elaine Stevens:  
 Oh, good question. I'm not sure I know the answer to that one. Back to Einstein.
