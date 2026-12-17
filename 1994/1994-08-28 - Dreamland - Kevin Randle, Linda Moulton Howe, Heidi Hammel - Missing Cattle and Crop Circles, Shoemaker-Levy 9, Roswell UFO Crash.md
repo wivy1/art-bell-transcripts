@@ -744,7 +744,7 @@ Oh, that it would be so. I hope so, Kevin. Hold on, we're at the bottom of the h
 [01:00:01] Unknown Speaker 5:  
 The unknown. This is Dreamland on Talk Radio 102 FM.
 
-[01:00:20] Ross Mitchell:  
+[01:00:20] Ross Mitchell (recording):  
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255. 1-800-618-TALK. First time callers, area code 702-727-1222. 702-727-1222. Or the Wildcard Line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [01:00:52] Art Bell:  
@@ -1369,7 +1369,7 @@ All right, hold it there, hold it there, Kevin. We'll be back. This is Dreamland
 [01:41:02] Station identification:  
 Station for Central Illinois. This is Talk Radio 102 FM.
 
-[01:41:18] Ross Mitchell:  
+[01:41:18] Ross Mitchell (recording):  
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll-free at 1-800-618-8255. 1-800-618-TALK. First time callers, area code 702-727-1222. 702-727-1222, or the wildcard line at area code 702-727-1295. 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [01:41:51] Art Bell:  
