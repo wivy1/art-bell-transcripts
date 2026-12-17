@@ -704,7 +704,7 @@ I'm not dead yet. Well, you know what's interesting is if something curious happ
 You know, it's a good point. Yeah, I've got to absolutely agree with that. It's one or the other. All right, you three, hang tight. We'll be back after the bottom of the hour. Frances Barwood, Richard Hoagland, Steve Bassett are my guests. I'm Art Bell, and this is Coast to Coast.
 
 [01:46:17] Ross Mitchell:  
-Bell from west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, dial 1-800-618-8255. That's one eight six one eight eight two five five. Now again, here's Art.
+To talk with Art Bell from west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, dial 1-800-618-8255. That's 1-800-618-8255. Now again, here's Art.
 
 [01:46:33] Art Bell:  
 Once again, here I am, and in a moment we'll get back to our guests. Indeed, and back now to my guests, and we've got quite an array of guests here. I think that we want to let Richard get a word or two in quickly about what's coming up Thursday, Richard.
