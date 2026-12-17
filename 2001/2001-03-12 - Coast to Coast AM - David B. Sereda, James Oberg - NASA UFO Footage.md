@@ -983,19 +983,19 @@ Which, to some degree, was what the tether experiment was all about. I'm curious
 Well, they did. In 1996, NASA opened up the Breakthrough Propulsion Physics Program in Ohio, with a with the whole goal of literally finding beyond light speed propulsion systems, zero point energy research, all headed by a 39-year-old physicist named Marc Millis. And was that a coincidence? Franklin Chang-Diaz, a physicist who was aboard STS-75, he became. This was in Popular Science, nineteen November 1989, 1999. Franklin Chang-Diaz, who is a physicist, Costa Rican born American physicist, suddenly develops a new pulsed plasma magnetic rocket called VASIMR for NASA. He becomes the head of the Advanced Space Propulsion Laboratory in Houston.
 
 [01:39:02] Art Bell:  
-All right, but David, NASA is supposed to be an open organization, a scientific organization funded by our government, which means funded by us, and the results of NASA's experiments or knowledge gained is supposed to be a shared, available thing. Really, to certainly to the U.S. citizens and really the world. So why would they suddenly take something like this and want to take it all in house and you know not have an external discussion of it and shy away completely when they hear it's going on NBC? Just shut everything down.
+All right, but David, NASA is supposed to be an open organization, a scientific organization funded by our government, which means funded by us, and the results of NASA's experiments or knowledge gained is supposed to be a shared, available thing, really, to- certainly to the U.S. citizens and really the world. So why would they suddenly take something like this and want to take it all in house and you know not have an external discussion of it and shy away completely when they hear it's going on NBC? Just shut everything down.
 
 [01:39:44] David B. Sereda:  
 Well, the press isn't that good at running the stories, but if you look inside, for instance, the Breakthrough Propulsion Physics Program in Ohio is well advertised on the internet. They're extremely open minded over there and looking into zero point energy. Again, Doctor Louis A. Frank took photos of the Earth in 1997.
 
 [01:40:04] Art Bell:  
-Well, if they're so open, then why did they shut down? You know, when you went to Doctor Nuth.
+Well, if they're so open, then why did they shut down, you know, when you went to Doctor Nuth?
 
 [01:40:11] David B. Sereda:  
-Oh, when I went to Doctor, when I well, he continued to have conversations with me. But again, if you consider the Brookings Report in 1958.
+Oh, when I went to Doctor- when I- well, he continued to have conversations with me. But again, if you consider the Brookings Report in 1958.
 
 [01:40:19] Art Bell:  
-Okay, well then wait. How did you? We'll get to Brookings. The word from NASA was obviously not to talk to me any more about this. So now, how did you derive that?
+Okay, well then wait. How did you- We'll get to Brookings. "The word from NASA was obviously not to talk to me any more about this." So now, how did you derive that?
 
 [01:40:28] David B. Sereda:  
 But they did.
@@ -1004,10 +1004,10 @@ But they did.
 But okay, but fine. How did you know that the word was out not to talk to you?
 
 [01:40:33] David B. Sereda:  
-Well, as soon as confirmation aired on NBC, there was an immediate shutdown. But yet, Nuth kept talking to me. He kept giving me more information. He taught me how to think, and I don't know if he was inadvertently doing that or if he was intentionally teaching me how to think like an astrophysicist so I could make my own conclusions. Gotcha. And he couldn't come out and say them publicly because I've never seen anyone at NASA, and I haven't seen a UFO researcher. If you looked at the collection of letters that I have and the detail, phenomenal detail in these letters in my book, you'll see that he's teaching me. He's teaching me so much that I could make my own conclusions.
+Well, as soon as "Confirmation" aired on NBC, there was an immediate shutdown. But yet, Nuth kept talking to me. He kept giving me more information. He taught me how to think, and I don't know if he was inadvertently doing that or if he was intentionally teaching me how to think like an astrophysicist so I could make my own conclusions. Gotcha. And he couldn't come out and say them publicly because I've never seen anyone at NASA, and I haven't seen a UFO researcher. If you looked at the collection of letters that I have and the detail, phenomenal detail in these letters in my book, you'll see that he's teaching me. He's teaching me so much that I could make my own conclusions.
 
 [01:41:11] Art Bell:  
-When is your book going to be out? By the way.
+When is your book going to be out, by the way?
 
 [01:41:13] David B. Sereda:  
 Well, I'm looking for a publisher now, and believe me, it's quite difficult when you know considering the circumstances. I ended up showing it to Dan Aykroyd, and he was blown away by the book. He wrote an awesome foreword to it, which I think you've read.
@@ -1022,7 +1022,7 @@ So once you've had a sighting, and I had my first in 1968 when I was a little ki
 I know.
 
 [01:41:40] David B. Sereda:  
-I was seven years old, coming home from school, and there was a disc in the Bay Area in Berkeley, and every person on the street was running out looking at it. So for me, from day one, this whole thing is real. For James Oberg, it may not be because he may not have seen.
+I was seven years old, coming home from school, and there was a disc in the Bay Area in Berkeley, and every person on the street was running out looking at it. So for me, from day one, this whole thing is real. For James Oberg, it may not be because he may not have seen it.
 
 [01:41:54] Art Bell:  
 Oh, it is real. No, it is real. I have seen one myself, a large triangle. I'm sure you've heard of it.
@@ -1031,7 +1031,7 @@ Oh, it is real. No, it is real. I have seen one myself, a large triangle. I'm su
 Yeah, I know about that. You know the because I've been listening to your show.
 
 [01:42:01] Art Bell:  
-I, you're right. From that day forward, you know they are there. There is only a question about where they are from and what they are. Not that they are there. I know they're there.
+I- you're right. From that day forward, you know they are there. There is only a question about where they are from and what they are. Not that they are there. I know they're there.
 
 [01:42:11] David B. Sereda:  
 Yeah.
