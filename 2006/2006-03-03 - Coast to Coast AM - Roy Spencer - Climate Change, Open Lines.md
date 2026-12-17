@@ -1611,7 +1611,7 @@ Well, that makes sense to me because the Bible states that the direction of hell
 [02:00:24] Art Bell:  
 Ha ha! Being air vents of hell, huh?
 
-[02:00:26] Unknown Speaker 1:  
+[02:00:26] Caller 14:  
 Well,
 
 [02:00:26] Caller 14:  
