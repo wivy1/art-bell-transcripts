@@ -1473,10 +1473,10 @@ No, I that's a very cogent description, and it's interesting you talk about the 
 Oh well, then the name of your book and even its subtitle really are misleading.
 
 [02:22:51] Peter Ward:  
-No, the Earth. Well,
+No, the Earth.
 
 [02:22:53] Art Bell:  
-I mean, according to you, they are. Yes, you're saying that that that. Well, maybe it is pretty common.
+Well, I mean, according to you, they are. Yes, you're saying that that that. Well, maybe it is pretty common.
 
 [02:22:58] Peter Ward:  
 It doesn't take an Earth to have life. It takes an Earth to have complex life that can last a very long time.
