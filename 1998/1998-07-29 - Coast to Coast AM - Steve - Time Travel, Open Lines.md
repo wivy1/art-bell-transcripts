@@ -293,10 +293,10 @@ Well, let's not drift away. One point.
 Well, this is a bonus. A bonus. Everyone that's ever met me in my life knows that I have. I'm different than every other human you'll ever meet.
 
 [00:33:54] Art Bell:  
-You are abnormally.
+You are Abby-normal.
 
 [00:33:56] Caller 5:  
-Yeah, very abnormal.
+Yeah, very Abby-normal.
 
 [00:33:57] Art Bell:  
 Okay.
@@ -392,13 +392,13 @@ In the year 2035 as we're now. Yes, sir.
 Oh, that's excellent.
 
 [00:41:18] Caller 6 (Jameson):  
-Listen, I am a research student at the University of Minnesota in the year 2035, and your, I listened to your broadcast with Dr. Bruce in my classroom. They have that on the archives.
+Listen, I am a research student at the University of Minnesota in the year 2035, and I listened to your broadcast with Dr. Bruce in my classroom. They have that on the archives.
 
 [00:41:32] Art Bell:  
 The archives.
 
 [00:41:34] Caller 6 (Jameson):  
-It's the most amazing thing, and much of what he says is true. It's true about the Men in Black. It's true about the visitors. The government, it's all there. And the scary thing is, there's so few people know about it. That my phone call to you right now could be such a dangerous contact. Discovering the phoneme or open the time travelers was the greatest breakthrough I've ever had in my life.
+It's the most amazing thing, and much of what he says is true. It's true about the Men in Black. It's true about the visitors. The government, it's all there. And the scary thing is, there's so few people know about it. That my phone call to you right now could be such a dangerous contact. Discovering this phone number open to time travelers was the greatest breakthrough I've ever had in my life.
 
 [00:41:54] Art Bell:  
 All right, all right, slow down. Tell me what you can about the year 2035. What is it like?
@@ -614,7 +614,13 @@ Yes, sir. Yes, you can count on it,
 And that will be within the next few weeks.
 
 [00:55:17] Caller 7 (Nightcloud):  
-I would say within. I would say by the end of August. Now, again, you know, I don't want to be. I don't want to pinpoint it because, well, I think you kind of know the answer to that paradox. Yes, you discuss that with Goldberg, and he has a good finger on it. Yes. Hey, listen. Also, beyond von Däniken, pay attention to Whitley. Whitley is also not who he would appear to be. Be very careful of. Be very careful of Doctor Hoagland. Hoagland has secrets. He knows things, and he hasn't even begun to indulge his treasure of secrets.
+I would say within. I would say by the end of August. Now, again, you know, I don't want to be. I don't want to pinpoint it because, well, I think you kind of know the answer to that.
+
+[00:55:28] Art Bell:  
+Paradox?
+
+[00:55:29] Caller 7 (Nightcloud):  
+Yes. You discussed that with Goldberg, and he has a good finger on it. Yes. Hey, listen. Also, beyond von Däniken, pay attention to Whitley. Whitley is also not who he would appear to be. Be very careful of. Be very careful of Doctor Hoagland. Hoagland has secrets. He knows things, and he hasn't even begun to indulge his treasure of secrets.
 
 [00:56:00] Art Bell:  
 All right. I appreciate the call. Doctor Goldberg is not who he says he is. Whitley is not who he says he is, and watch out for Richard Hoagland. Earth changes, tsunamis for the northwest sometime, no later than August. Okay, time traveler line at area code 702-727-1295.
@@ -1421,7 +1427,19 @@ All right, caller.
 Thank you very much.
 
 [01:43:48] Art Bell:  
-All right, take care. And Steve, I think we're going to end it here. But it very well. Thank you. Been a productive session. Thank you. And back to the future. Okay. All right. I have. So we'll leave the timeline open. The timeline is area code 702-727-1295. All right. Back now to our time traveler line, and yet another time traveler. Hello.
+All right, take care. And Steve, I think we're going to end it here.
+
+[01:43:52] Caller 11 (Steve):  
+Very well. Thank you.
+
+[01:43:52] Art Bell:  
+It's been a productive session. Thank you. And back to the future.
+
+[01:43:56] Caller 11 (Steve):  
+Okay.
+
+[01:43:56] Art Bell:  
+All right. All right. So we'll leave the timeline open. The timeline is area code 702-727-1295. All right. Back now to our time traveler line, and yet another time traveler. Hello.
 
 [01:44:22] Caller 15:  
 Hi, Art.
