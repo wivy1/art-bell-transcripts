@@ -7,16 +7,16 @@
 [00:00:20] Art Bell:  
 From the high desert and the Great American Southwest, I bid you all good evening, and or good morning, wherever you may be across this great land of ours. From the island of Guam in the West, which now, by the way, has decided to take all five hours of the program. Thank you very much, Guam. Eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north all the way to the pole, and worldwide on the old internet, this is Coast to Coast AM, and I'm Art Bell. And boy, have we got a program for you this morning! First of all, let me welcome WRAY in Princeton, Indiana, 1450 on the dial in Princeton, Indiana. Welcome to the program. As the affiliates continue to accumulate, headed rapidly now, of course, toward 500 affiliates on the way. Now, in the next hour, we're going to have David Sereda here, who has written a book called Evidence 2001: The Case for NASA's UFOs, and this may be really, really interesting because James Oberg, who is a mission specialist and self-described debunker may want to join the show as we proceed along in the morning. Now, of course, we've got new photographs for you. David brings new photographs, which he will explain, which are on the website, and all of that comes up in the next hour. I want to thank, as you know, Friday night, Saturday morning, I was gone, summoned down to Marina del Rey, California, Los Angeles, and the Radio and Records Talk Convention, and anybody who was anybody was there. At least it certainly seemed that way. I mean, all the giants of the industry were there. It was pretty awesome, actually, and a lot happened at Marina del Rey that I want to tell you about. But you know me; normally I will go down with a camera, and I did take one. Unfortunately, everybody else was taking photographs of me and of a lot of people around me, and so I never got to take photographs. Usually, I'm the guy with a camera to go back and give you a record of what went on, and I will give you a record. But I need to appeal to those who were at the R&R convention and took pictures to send them to me so I can put them on the website. I know a million of you. I mean, I was seeing orbs, you know, floating all over the place. My eyes were just emasculated by flash bulbs. So I know there is a lot of photographs out there, and if some of you who took them would be kind enough to email them to me at `artbell@mindspring.com`, I will turn around JPEGs, preferable. I will turn around and put them on the website for all to see. And there was something very special that occurred that I think you're all going to get a big kick out of at that talk convention. Really special. You're going to just laugh and laugh when you see it. But I don't want to talk about it until I get the photographs to back it up. So anybody who was at the convention, thank you for being there. Thank you for the wonderful reception that I had. It was really an amazing. The whole session was amazing. But I want to get some of the. I've got to get some of the photographs.
 
-Now, before I do anything else, I must inform you I have received the best ghost photographs in all my years of collecting ghost photographs, and we've got probably one of the best collections. I think anywhere on the web of ghost photographs. This one is on top. Listen carefully: "Dear Mister Bell. I have attached a picture that absolutely chilled me to the bone. Last summer, I went on a trip to Montreal with my fiance. We shot a lot of photos, but I recently found a roll of film that was not developed." You know that happens to me all the time on vacations. I'll develop them all, but there's one that you know you just about shoot up and you leave in the camera and you don't develop it, or you pull it out and put it in one of those little containers and develop it later. Anyway, he goes on: "After getting the pictures from the developer, I nearly passed out from horror when I viewed this photo. In it, you can see the outline in the middle ground of what appears to be a glowing adult male standing in the middle of the sidewalk. What makes this picture so creepy is that we had been warned by a cab driver about strange sightings in the area. We probed him for information, but he immediately changed the subject and refused to say any more about it. Having done a little research on my own, in other words, asking around a local tavern, I learned that a 31-year-old man had recently hanged himself in one of the adjacent apartment buildings. I never believed in the supernatural before this. It has changed my belief system forever. By sharing this with others, perhaps some good may come of this, although I do not know." Thank you for your time, Bill Doyle of Boston, Massachusetts. Bill, there are two things we would love to have from you. One is a quick email with your phone number because I'll call you if you will send it to me. Number two, we would like to have a copy. From in other words, if you would be so kind as to take your negative and go get another copy, do not send me the original. That's how things get lost. But I would like to have another copy so I could do a very high res scan of this photograph. Ladies and gentlemen, this is the damnedest photograph you've ever seen. Now you can download it. It's quite good. It is fairly high resolution as is, and you can zoom in on it. And as you do, well, all I can tell you is I have never before had a photograph that was quite so clearly a human. Well, what might have been previously a human form, and it's sort of halfway between invisible and visible. I have looked at this from every angle. Now I know I'm casting this forth into the sea of pixel people, which is fine. Go take a look. Do your best or worst. But folks, this is a half-formed. How would I put it? Entity. I guess, half, obviously on its way toward forming into a solid shape, or perhaps how would I know? Maybe it was solid and it was dematerializing. That's the way to put it, I guess. It's halfway in between. You can actually see. You can see very clearly. See an arm, part of the upper body, in a semi-solid form. The entire form is there, but obviously it's either disappearing or appearing. He caught it exactly in the middle. It's the damnedest picture I've ever seen in my whole life. And of course, it falls right into the category of I don't know how we usually seem to get these ghost photographs. Somebody in this case who hanged himself. But if this one doesn't do it for you, nothing ever will. It's on my website right now, and this is why I go through my email. I get on average about 1,500. I say again, 1,500 emails a day. But I go through all of them. I read all of them. Obviously, they don't all get answered. But I've got to do that. It's the only way you can do this program and understand what's important when what's not. I, there's just no way to have somebody else doing it for me, so it takes up the better part of my day, actually. But this is the benefit that you reap from it. Go to my website now, `www.artbell.com`. Just hold your cursor over " What's New," and there, right at the top, will be new Montreal ghost photo. And I'm telling you, folks, you have never ever seen anything like this. This is the best ghost photograph ever taken. Now, for some people, with regard to proof of the afterlife, there will never be enough proof until that moment arrives for them, but boy, this comes pretty close. This really is something. This really is something. Best ghost photograph I've ever seen. I bet we've got, I don't know how many we've got up there. I bet we've got a hundred up there, and I would say that in email I reject probably 99 out of 100. So of the ones that I send forth to Keith to put on the website, maybe one out of a hundred, and this one is the best of them all. Have a look, tear it apart, do your best. I have, I think it's absolutely legit. And Mr. Doyle, if you would like to email me quickly with a phone number, I could have you on before the hour is out? He may or may not be listening this night.
+Now, before I do anything else, I must inform you I have received the best ghost photographs in all my years of collecting ghost photographs, and we've got probably one of the best collections. I think anywhere on the web of ghost photographs. This one is on top. Listen carefully: "Dear Mister Bell. I have attached a picture that absolutely chilled me to the bone. Last summer, I went on a trip to Montreal with my fiance. We shot a lot of photos, but I recently found a roll of film that was not developed." You know that happens to me all the time on vacations. I'll develop them all, but there's one that you know you just about shoot up and you leave in the camera and you don't develop it, or you pull it out and put it in one of those little containers and develop it later. Anyway, he goes on: "After getting the pictures from the developer, I nearly passed out from horror when I viewed this photo. In it, you can see the outline in the middle ground of what appears to be a glowing adult male standing in the middle of the sidewalk. What makes this picture so creepy is that we had been warned by a cab driver about strange sightings in the area. We probed him for information, but he immediately changed the subject and refused to say any more about it. Having done a little research on my own, in other words, asking around a local tavern, I learned that a 31-year-old man had recently hanged himself in one of the adjacent apartment buildings. I never believed in the supernatural before this. It has changed my belief system forever. By sharing this with others, perhaps some good may come of this, although I do not know." Thank you for your time, Bill Doyle of Boston, Massachusetts. Bill, there are two things we would love to have from you. One is a quick email with your phone number because I'll call you if you will send it to me. Number two, we would like to have a copy. From in other words, if you would be so kind as to take your negative and go get another copy, do not send me the original. That's how things get lost. But I would like to have another copy so I could do a very high res scan of this photograph. Ladies and gentlemen, this is the damnedest photograph you've ever seen. Now you can download it. It's quite good. It is fairly high resolution as is, and you can zoom in on it. And as you do, well, all I can tell you is I have never before had a photograph that was quite so clearly a human. Well, what might have been previously a human form, and it's sort of halfway between invisible and visible. I have looked at this from every angle. Now I know I'm casting this forth into the sea of pixel people, which is fine. Go take a look. Do your best or worst. But folks, this is a half-formed. How would I put it? Entity. I guess, half, obviously on its way toward forming into a solid shape, or perhaps how would I know? Maybe it was solid and it was dematerializing. That's the way to put it, I guess. It's halfway in between. You can actually see. You can see very clearly. See an arm, part of the upper body, in a semi-solid form. The entire form is there, but obviously it's either disappearing or appearing. He caught it exactly in the middle. It's the damnedest picture I've ever seen in my whole life. And of course, it falls right into the category of I don't know how we usually seem to get these ghost photographs. Somebody in this case who hanged himself. But if this one doesn't do it for you, nothing ever will. It's on my website right now, and this is why I go through my email. I get on average about 1,500. I say again, 1,500 emails a day. But I go through all of them. I read all of them. Obviously, they don't all get answered. But I've got to do that. It's the only way you can do this program and understand what's important and what's not. I, there's just no way to have somebody else doing it for me, so it takes up the better part of my day, actually. But this is the benefit that you reap from it. Go to my website now, `www.artbell.com`. Just hold your cursor over "What's New," and there, right at the top, will be new Montreal ghost photo. And I'm telling you, folks, you have never ever seen anything like this. This is the best ghost photograph ever taken. Now, for some people, with regard to proof of the afterlife, there will never be enough proof until that moment arrives for them, but boy, this comes pretty close. This really is something. This really is something. Best ghost photograph I've ever seen. I bet we've got, I don't know how many we've got up there. I bet we've got 100 up there, and I would say that in email I reject probably 99 out of 100. So of the ones that I send forth to Keith to put on the website, maybe one out of 100, and this one is the best of them all. Have a look, tear it apart, do your best. I have, I think it's absolutely legit. And Mr. Doyle, if you would like to email me quickly with a phone number, I could have you on before the hour is out? He may or may not be listening this night.
 
-Let's quickly look at the headlines. You see the stock market today? Oh my God! The world markets are following, but the Nasdaq dropped another 129.4, down below 2,000 to 1,923. The index is now off nearly 62 percent from the all-time high of 5,048. The Dow fell precipitously, particularly in the last hour of trading, 436.37 points, and now is at 10,208.25, 10,208 and a quarter. It's getting a little scary, huh? Now speaking of scary, North Korea has abruptly called off cabinet level talks with South Korea that were scheduled to begin on Tuesday. South Korean government said North Korea Korean chief delegate Jon Kum Jin did not give any reason for the cancellation of the talks. That's kind of ominous. We've had our eye on Korea for a long time. You heard, I'm sure. U.S. Navy warplane mistakenly bombed soldiers during a training flight Monday in Kuwait, dropped a 500-pound bomb. Was an F/A-18, dropped a 500-pound bomb by mistake, and I don't know what you say about that. God, this ghost photograph is good. This really, really is an incredible ghost photograph. You've got to go see that. Crawl, walk, run to your computer and go check this out. The Montreal ghost photograph. Explain this one to me.
+Let's quickly look at the headlines. Do you see the stock market today? Oh my God! The world markets are following, but the Nasdaq dropped another 129.4, down below 2,000 to 1,923. The index is now off nearly 62% from the all-time high of 5,048. The Dow fell precipitously, particularly in the last hour of trading, 436.37 points, and now is at 10,208.25, 10,208 and a quarter. It's getting a little scary, huh? Now speaking of scary, North Korea has abruptly called off cabinet level talks with South Korea that were scheduled to begin on Tuesday. South Korean government said North Korea Korean chief delegate Jon Kum Jin did not give any reason for the cancellation of the talks. That's kind of ominous. We've had our eye on Korea for a long time. You heard, I'm sure. U.S. Navy warplane mistakenly bombed soldiers during a training flight Monday in Kuwait, dropped a 500-pound bomb. Was an F/A-18, dropped a 500-pound bomb by mistake, and I don't know what you say about that. God, this ghost photograph is good. This really, really is an incredible ghost photograph. You've got to go see that. Crawl, walk, run to your computer and go check this out. The Montreal ghost photograph. Explain this one to me.
 
-Now, continuing with something that is simply not being covered in the mainstream media. Here is yet another report. This one, March issued March 8th. UK news. Why can't I get reports on this from American media? It's about the space fungus on board. Again, this is really being heavily covered in the rest of the world. I'm not saying the U.S. press doesn't cover it, but boy, there has sure has not been much. They talk about Mir coming back, but they don't talk about this. In the latest twist to the long saga of the Mir space station, biologists are worried about a new strain of fungus which Mir is going to bring back or may bring back to Earth when it splashes down this month. Russian NTV television interviewed Yuri Karash, a space expert who thinks the microorganisms, which have now spent 15 years quietly mutating in their own isolated environment on Mir, could be a real problem. Quote: "I don't want to be a pessimist, but the problem is there, and it is a serious one. The mutant fungi do exist, and in the future they could do serious damage to humanity. We can only draw the final conclusions after we have completed our research," he said. Over the years, visitors to Mir have consistently said the biggest impression on reaching the space station was smell. And they have found various types of fungus growing behind panels and in air conditioning units. Some of them corrode metal work or give off toxic fumes. But it is how they will develop when they reach Earth that is worrying the experts. That's right, when they get back down here, Mir is likely to splash down in waters, which are New Zealand's responsibility. Prime Minister Helen Clark has reassured the nation there was no radiation or biological hazard on board, but that was before the latest developments about the mutant fungi. In effect, an unknown form of life whose likely impact is simply unknown. Have been worried about contamination from space before quarantine was a routine precaution for early astronauts. Neil Armstrong, first man on the moon, had to fill in an agriculture, customs, immigration, and public health declaration on his return to the U.S. Did he really? I didn't know that. Anyway, the bottom line here is something is growing and has been growing for a long time now on the Mir space station, and it's on its way back now. It may well be that the space station will come down and nothing untoward will occur right away. You see, nothing is going to happen right away with whatever reaches the ground and plunges into the ocean. They hope, but a fungus, particularly a mutant fungus, as we all know, having seen all the movies, right, does not develop right away. So it's not one of those instant things. But and it's a big but. If you've got a fungus that can develop and thrive in space and eat metal and glass and stuff like that, surviving on nothing more than the nutrition given off, they say, by the human body. You know, little flakes of skin or little whatever's that are enough protein for it to survive. Imagine what such a fungus would do when it reaches a nutrient-rich environment like good old Earth. So, if something crawls ashore and begins eating New Zealanders, Aussies, or even Canadians, tasty Canadians, these things never happen in America, right? We'll just have to wait and see. But actually, you know, much as I'm joking about this is very serious, potentially very serious, and the news is hardly saying a word about it. Certainly not the U.S. news. The History Channel aired the supposed true story of the Philadelphia Experiment. I've got it on tape. I have not yet seen it, so I will reserve comment until I see it. But it is my understanding that it probably tries to debunk most of what is said by many about it. Now, a lot of people have said, you know, if these crop circles that Linda Moulton Howe and others have reported on are really anything at all, I guess I'd better hold that. We've got a little bit of business we've got to do right now before I get so worked up about things that I forget. So if I don't do it, I'll have two breaks next half hour. Let's do our break right now, and I'll tell you about some ice rings. All right. Well, I just barely got that in, didn't I?
+Now, continuing with something that is simply not being covered in the mainstream media. Here is yet another report. This one, March- issued March 8th. UK news. Why can't I get reports on this from American media? It's about the space fungus on board. Again, this is really being heavily covered in the rest of the world. I'm not saying the U.S. press doesn't cover it, but boy, there has sure has not been much. They talk about Mir coming back, but they don't talk about this. In the latest twist to the long saga of the Mir space station, biologists are worried about a new strain of fungus which Mir is going to bring back or may bring back to Earth when it splashes down this month. Russian NTV television interviewed Yuri Karash, a space expert who thinks the microorganisms, which have now spent 15 years quietly mutating in their own isolated environment on Mir, could be a real problem. Quote: "I don't want to be a pessimist, but the problem is there, and it is a serious one. The mutant fungi do exist, and in the future they could do serious damage to humanity. We can only draw the final conclusions after we have completed our research," he said. Over the years, visitors to Mir have consistently said the biggest impression on reaching the space station was smell. And they have found various types of fungus growing behind panels and in air conditioning units. Some of them corrode metal work or give off toxic fumes. But it is how they will develop when they reach Earth that is worrying the experts. That's right, when they get back down here, Mir is likely to splash down in waters, which are New Zealand's responsibility. Prime Minister Helen Clark has reassured the nation there was no radiation or biological hazard on board, but that was before the latest developments about the mutant fungi. In effect, an unknown form of life whose likely impact is simply unknown. Scientists have been worried about contamination from space before quarantine was a routine precaution for early astronauts. Neil Armstrong, first man on the moon, had to fill in an agriculture, customs, immigration, and public health declaration on his return to the U.S. Did he really? I didn't know that. Anyway, the bottom line here is something is growing and has been growing for a long time now on the Mir space station, and it's on its way back now. It may well be that the space station will come down and nothing untoward will occur right away. You see, nothing is going to happen right away with whatever reaches the ground and plunges into the ocean. They hope, but a fungus, particularly a mutant fungus, as we all know, having seen all the movies, right, does not develop right away. So it's not one of those instant things. But and it's a big but. If you've got a fungus that can develop and thrive in space and eat metal and glass and stuff like that, surviving on nothing more than the nutrition given off, they say, by the human body. You know, little flakes of skin or little whatever's that are enough protein for it to survive. Imagine what such a fungus would do when it reaches a nutrient-rich environment like good old Earth. So, if something crawls ashore and begins eating New Zealanders, Aussies, or even Canadians, tasty Canadians, these things never happen in America, right? We'll just have to wait and see. But actually, you know, much as I'm joking about this is very serious, potentially very serious, and the news is hardly saying a word about it. Certainly not the U.S. news. The History Channel aired the supposed true story of the Philadelphia Experiment. I've got it on tape. I have not yet seen it, so I will reserve comment until I see it. But it is my understanding that it probably tries to debunk most of what is said by many about it. Now, a lot of people have said, you know, if these crop circles that Linda Moulton Howe and others have reported on are really anything at all, I guess I'd better hold that. We've got a little bit of business we've got to do right now before I get so worked up about things that I forget. So if I don't do it, I'll have two breaks next half hour. Let's do our break right now, and I'll tell you about some ice rings. All right. Well, I just barely got that in, didn't I?
 
-Ottawa, Canada. Mysterious ice rings in Ontario and Quebec are baffling investigators tracking the appearance of strange circles in ponds and fields all across Canada. Cold hard facts about the frozen phenomena are scarce indeed, making it too early to tell if the rings are related to their better known cousins, the crop circles that continue to turn up in farmers' fields worldwide. Two rural ice ring cases are among 11 sightings now described in the Canadian Crop Circle Research Network's annual summary report for 2000. The round ice formations have been documented only rarely in Canada, the U.S., Germany, and Russia. According to Paul Anderson, the network's Vancouver-based director, we're lucky if we hear of one. Well, early last December, a woman in the eastern Ontario town of Delta awoke to find an ice ring, almost five meters in diameter, on the pond behind the family barn. She swore up and down that it wasn't there the night before. Said the ice was too thin to walk on, making a hoax unlikely. Oh, now that's interesting. So it was too thin to walk on. So if somebody had been out there hoaxing it, they have gone through the ice, plunged into the icy water, and probably would have been a Darwin Award nominee. But it could not have been a hoax because the ice was too thin. And for years, I have said, along with a lot of others, if crop circles are real, then we should find snow circles, ice circles, dirt circles, and by God, we've been getting dirt circles and ice circles. We had I had a photograph of a circle in a sort of a, in Southern California in a sort of a, slightly grassy but mostly dirt area. It was no question about what it was. And now all across Canada, with increasing frequency, increasing frequency. Remember how they began in Europe as simple circles, and then slowly increased in complexity as though they were trying to send some kind of a message, right? Well, now we've got the simple ones in ice all across Canada. They're trying to send a message. I wonder what it might be. Whatever else you do, check out that ghost photo on my website right now. It is the best.
+Ottawa, Canada. Mysterious ice rings in Ontario and Quebec are baffling investigators tracking the appearance of strange circles in ponds and fields all across Canada. Cold hard facts about the frozen phenomena are scarce indeed, making it too early to tell if the rings are related to their better known cousins, the crop circles that continue to turn up in farmers' fields worldwide. Two rural ice ring cases are among 11 sightings now described in the Canadian Crop Circle Research Network's annual summary report for 2000. The round ice formations have been documented only rarely in Canada, the U.S., Germany, and Russia. According to Paul Anderson, the network's Vancouver-based director, we're lucky if we hear of one. Well, early last December, a woman in the eastern Ontario town of Delta awoke to find an ice ring, almost five meters in diameter, on the pond behind the family barn. She swore up and down that it wasn't there the night before. Said the ice was too thin to walk on, making a hoax unlikely. Oh, now that's interesting. So it was too thin to walk on. So if somebody had been out there hoaxing it, they would have gone through the ice, plunged into the icy water, and probably would have been a Darwin Award nominee. But it could not have been a hoax because the ice was too thin. And for years, I have said, along with a lot of others, if crop circles are real, then we should find snow circles, ice circles, dirt circles, and by God, we've been getting dirt circles and ice circles. We had I had a photograph of a circle in a sort of a, in Southern California in a sort of a, slightly grassy but mostly dirt area. It was no question about what it was. And now all across Canada, with increasing frequency, increasing frequency. Remember how they began in Europe as simple circles, and then slowly increased in complexity as though they were trying to send some kind of a message, right? Well, now we've got the simple ones in ice all across Canada. They're trying to send a message. I wonder what it might be. Whatever else you do, check out that ghost photo on my website right now. It is the best.
 
 [00:22:02] Ross Mitchell:  
-Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222. Wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222. Wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [00:22:48] Art Bell:  
 We actually have a photograph of a being caught in mid-materialization or dematerialization. I'd have no way of knowing, of course, but this being is half there and half not there. Tonya, this is the best ghost photograph ever sent to me by anybody. It takes its place at the top of all of them. You go to my website `www.artbell.com` you click on What's New. You'll see Montreal ghost photograph. Check it out. Have fun with it, pixel people, because it's really, really a freaky good one. All right, we're going to take care of business right away, so I don't forget it, and then we'll get underway with open lines coming up next. All right, I want. I've got so much more, but I want to get some calls in. Oh, by the way, new words for the 2001 dictionary. How about this one? I've got a bunch of them. Assmosis. Assmosis, the process by which some people seem to absorb success and advancement by kissing up to the boss. Assmosis. Assmosis. Wildcard line, you're on the air. Good morning. Hello. Going once. Going twice. Go on. East of the Rockies, you're on the air. Good morning.
@@ -34,7 +34,7 @@ Yes, turning it off.
 Good for you.
 
 [00:24:23] Caller 1 (Buddy):  
-I can't believe I got through. This is Buddy. Listening to you in St. Louis on 97.1 FM. Glad to have you back on. Glad to have Coast to Coast back on.
+I can't believe I got through. This is Buddy. Listening to you in St. Louis on 97.1 FM. Glad to have you back, Art. Glad to have Coast to Coast back on.
 
 [00:24:32] Art Bell:  
 Isn't it? It's kind of fun to listen on FM, isn't it? The quality is.
@@ -43,7 +43,7 @@ Isn't it? It's kind of fun to listen on FM, isn't it? The quality is.
 Yes, it is. But it's kind of a weak station here. But I'm sure it's better than not having you on at all. I certainly didn't think that the previous station here that carried you did you justice.
 
 [00:24:45] Art Bell:  
-Hey, listen. That station is a hundred thousand watts, so I don't know about weak. Put up an antenna.
+Hey, listen. That station is 100,000 watts, so I don't know about weak. Put up an antenna.
 
 [00:24:50] Caller 1 (Buddy):  
 Yeah, well, listen to it on the CC. Well, it's mostly good for AM anyway, though, isn't it? CC, isn't it? Oh, I see. Your oh,
@@ -76,7 +76,7 @@ I don't know, Art. It's a great show. It was redone. It was by it's done by Hamm
 What was the concept?
 
 [00:25:57] Caller 1 (Buddy):  
-It's about a group of men who discover they're digging a subway in London, and they run across something that they think is a down is a unexploded bomb from World War II. But as the movie progresses, oh, they find human there, or I should say.
+It's about a group of men who discover they're digging a subway in London, and they run across something that they think is a down is a unexploded bomb from World War II. But as the movie progresses, oh, they find human fossils there, or I should say.
 
 [00:26:17] Art Bell:  
 Wait a minute, that's beginning to sound familiar.
@@ -109,7 +109,7 @@ Well, we'll get it in the newsletter if you happen to get that. But this is incr
 I'd love to. One of these days, the computer will be in my future.
 
 [00:27:13] Art Bell:  
-All right. Well, I will consider of showing movies
+All right. Well, I will consider a show on movies.
 
 [00:27:16] Caller 1 (Buddy):  
 And music. Do one on music too. That would be pretty nice as well.
@@ -166,13 +166,13 @@ Well, there's a lot of material on the web. Do you have a computer?
 No, I don't.
 
 [00:28:13] Art Bell:  
-You don't have another person without a computer. Right. I thought America was connected. Sheesh. Well, go to the library and go to the computer at the library. They've got one there, right? Right. And do a search on that name, or do a search on the. Look, I'm not saying that person is the Antichrist.
+You don't have another person without a computer. Right. I thought America was connected. Sheesh. Well, go to the library and go to the computer at the library. They've got one there, right? Right. And do a search on that name, or do a search on the Antichrist. Look, I'm not saying that person is the Antichrist.
 
 [00:28:30] Caller 3 (Rima):  
 Oh, I know.
 
 [00:28:31] Art Bell:  
-As you know, that's Kathleen Keating that's saying that. So I'm not. I'm not saying that person the Antichrist. And for all I know, I could be the Antichrist.
+As you know, that's Kathleen Keating that's saying that. So I'm not. I'm not saying that person is the Antichrist. And for all I know, I could be the Antichrist.
 
 [00:28:39] Caller 3 (Rima):  
 Huh.
@@ -184,7 +184,7 @@ And a lot of people think I am.
 Uh-huh. And are you? I thought you said you might be planning to have him as a guest. I think that would be great. I mean, that would.
 
 [00:28:49] Art Bell:  
-Do you really? A lot of viewers. Oh well, all right, listeners. I have listeners, not viewers. Viewers. Right. TV listeners. Radios. Radios listeners. All right. You've got it. I'll see what I can do. I've been tossing the thought around in my mind and receiving warnings. Oh, I know I'm the Antichrist. Don't. Don't do that. And then others who've been saying, Oh, yes, it would be very interesting. Well. As I just told that young lady, I have no idea whether Kathleen Keating is right about who the Antichrist is. The Antichrist may not be here yet, may not be coming, or may already be here and all revved up to do his thing. I have no idea, or it may be one of us. Maybe the Antichrist has no idea who the Antichrist is. Don't know. First time caller line, you're on the air. Good morning.
+Do you really? A lot of viewers. Oh well, all right, listeners. I have listeners, not viewers. Viewers. Right. TV listeners. Radios. Radios listeners. All right. You've got it. I'll see what I can do. I've been tossing the thought around in my mind and receiving warnings. Oh, I know I'm the Antichrist. Don't. Don't do that. And then others who've been saying, Oh, yes, it would be very interesting. Well. As I just told that young lady, I have no idea whether Kathleen Keating is right about who the Antichrist is. The Antichrist may not be here yet, may not be coming, or may already be here and all revved up to do his thing. I have no idea, or it may be one of us. Maybe the Antichrist has no idea who the Antichrist is. Don't know. First-time caller line, you're on the air. Good morning.
 
 [00:29:41] Caller 4 (Steve):  
 Hello, Art.
@@ -325,7 +325,7 @@ Before he died.
 Yes. And where do you see this?
 
 [00:34:36] Caller 5 (Jason):  
-He died one hour before we landed in New Zealand, which was pretty horrific for my mother and all. Yeah, of course. And they pulled us off the plane, blah blah blah. And
+He died one hour before we landed in New Zealand, which was pretty horrific for my mother and all. Yeah, of course. And they pulled us off the plane, blah blah blah. And-
 
 [00:34:49] Art Bell:  
 I tell you, he went because he was critically ill.
@@ -343,7 +343,7 @@ Yes, we.
 Yes, you did. Okay, I thought so. All right, so you got there and what?
 
 [00:35:14] Caller 5 (Jason):  
-Yeah, we got there and my brother and I and my cousin were staying in a trailer that my aunt had rented. My mom's sister had rented the trailer for a solid stay in. And this is before the funeral and everything. Two days before the funeral, and I wake up and I'm feeling all kind of weird and stuff. And I wake up and I sit up, and I look down the trailer to where my brother is sleeping in a bunk at the end of the trailer.
+Yeah, we got there and my brother and I and my cousin were staying in a trailer that my aunt had rented. My mom's sister had rented the trailer for us all to stay in. And this is before the funeral and everything. Two days before the funeral, and I wake up and I'm feeling all kind of weird and stuff. And I wake up and I sit up, and I look down the trailer to where my brother is sleeping in a bunk at the end of the trailer.
 
 [00:35:49] Art Bell:  
 All right, we don't have much time.
@@ -355,7 +355,7 @@ Yes, and there's my grandfather in the same kind of form. It looks like almost l
 All right. I so in other words, about halfway there and halfway.
 
 [00:36:04] Caller 5 (Jason):  
-Well, no, he was fully there, but still staticky.
+Well, no, he was fully there, but he was still staticky.
 
 [00:36:08] Art Bell:  
 Did you see him when he finally dematerialized? Did you see it? Did he just blink out, or did he fade away, or what?
@@ -364,7 +364,7 @@ Did you see him when he finally dematerialized? Did you see it? Did he just blin
 He looked at my brother, and he looked down at him, and came over to me, and he saw that I was awake, and he smiled at me, and he saw my cousin, and he smiled at my cousin, and he smiled at us, and then he just kind of dematerialized. He just went away.
 
 [00:36:33] Art Bell:  
-Dematerialized. All right. Well, that's the kind of story that you hear all the time. What you don't get is apparent proof of something coming or going. Again, I would have no way of knowing from this photograph, but obviously halfway there, and halfway there. If you follow me. First time caller line, you're on the air. Hello.
+Dematerialized. All right. Well, that's the kind of story that you hear all the time. What you don't get is apparent proof of something either coming or going. Again, I would have no way of knowing from this photograph, but obviously halfway there, and halfway there. If you follow me. First-time caller line, you're on the air. Hello.
 
 [00:36:58] Caller 6 (Jeff):  
 Hi, Art. This is Jeff from Terrell, Texas, listening to you on 570 KLIF out of Dallas.
@@ -379,7 +379,7 @@ Yes, and I want to tell you I did go to your website. That is a remarkable ghost
 You saw it. Thank you.
 
 [00:37:16] Caller 6 (Jeff):  
-Yeah. My question is, you know, when you're going to have Major Ed Dames on again?
+Yeah. My question is, do you know when you're going to have Major Ed Dames on again?
 
 [00:37:21] Art Bell:  
 Yes, in the first week of April. I talked to Ed Dames earlier today. In fact.
@@ -400,7 +400,7 @@ Yes.
 I'm really trying to get this pushed as a credible tool for law enforcement in Texas, and I know that it works because before your hiatus, Ed Dames said one night on your show, "Oh, he just came to him. There's going to be a tornado that strikes down in the Houston area." Sure enough, two days later, Art, one hit right at the edge of Houston killed a guy in a mobile home.
 
 [00:38:19] Art Bell:  
-I'm sure. Sorry to hear they packed today. They had tornadoes all across the south. It was horrible.
+I'm sure sorry to hear that. Back today, they had tornadoes all across the South. It was horrible.
 
 [00:38:24] Caller 6 (Jeff):  
 But I thought of that, and it really confirmed to me that this Ed Dames is incredible. Well, thanks a lot, Art. Just want to make that comment to you. Enjoy.
@@ -412,15 +412,15 @@ All right, thank you. You may have a tough time getting departments. I wouldn't 
 I'm going to try to go through our equivalent to California POST officers' standards and trainings and try to do this. I think it's a really good tool for cold cases.
 
 [00:39:01] Art Bell:  
-I think Ed believes that as well. Thank you very much for the call and good luck. I saw a funny joke about Texas and Survivor. Anybody hear that one? I can't remember it properly to tell it to you, but it had something to do with a bumper sticker that you would have to put on your car. Be a new Survivor series, you know, after the Outback, and you'd have to put this bumper sticker on your car. Something about "Hi, I'm here to take your guns," and there was more to it. I don't think I can repeat it on the air, but you get the idea. And the challenge was to make it all the way from West Texas to East Texas and survive with that bumper sticker on your car. So I don't Texans are not exactly the first to rush in on something that's sort of on the edge here, but I don't know, maybe parts of Texas. All right, well one more time. Plus good music for a ghost, huh? This ghost photograph is the best in my opinion ever taken, and it's on my website right now. Just go to the What's New section. You'll see Montreal ghost. Oh my, half here and half there. Absolutely incredible. `www.artbell.com`. That's A-R-T-B-E-L-L dot com.
+I think Ed believes that as well. Thank you very much for the call and good luck. I saw a funny joke about Texas and Survivor. Anybody hear that one? I can't remember it properly to tell it to you, but it had something to do with a bumper sticker that you would have to put on your car. Be a new Survivor series, you know, after the Outback, and you'd have to put this bumper sticker on your car. Something about "Hi, I'm here to take your guns," and there was more to it. I don't think I can repeat it on the air, but you get the idea. And the challenge was to make it all the way from West Texas to East Texas and survive with that bumper sticker on your car. So I don't know. Texans are not exactly the first to rush in on something that's sort of on the edge here, but I don't know, maybe parts of Texas. All right, well one more time. Plus good music for a ghost, huh? This ghost photograph is the best in my opinion ever taken, and it's on my website right now. Just go to the What's New section. You'll see Montreal ghost. Oh my, half here and half there. Absolutely incredible. `www.artbell.com`. That's A-R-T-B-E-L-L dot com.
 
 [00:40:51] Ross Mitchell:  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the Wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:41:28] Art Bell:  
-Well, good morning, everybody on the East Coast. Good evening, those of you in the far West, and I suppose good afternoon on Guam. Now carrying all five hours of the program. Thank you very much. Listen, we're about to dive into the case for NASA's UFOs. I bet they hate book titles like this. Evidence 2001: The Case for NASA's UFOs by David Sereda. They just hate stuff like this. And as the program progresses, talk to David, we may get James Oberg on here, who's a mission controller for NASA, and kind of a self-described debunker, skeptic, buff on space age mythology. His words, all his words, David thinks there's nothing mythological about it. It's all real, and we're about to get into that. Just a couple of real quick things for those stations joining at this hour. One, Friday night, Saturday, I went to the R&R Talk Convention down in Marina del Rey, California, L.A. And I want to get some photographs. I want to talk to you about it because some amazing things happened there. Some really cool things happened there, and I took a camera, but everybody was taking photographs of me, along with many others that were there. And so, before I get into any detail about it, I want to beg those of you who took the photographs to email them to me so I can get them up on the site. Send me the most interesting ones. I mean, a million people were taking photographs, but because I seem to be the subject of so many, I didn't take any. I took very few. So, if you would be so kind, email them to me at `artbell@mindspring.com`, and then we'll tell the story of what happened at Marina del Rey. How's that? Need those photographs? There is a photograph I've got right now on the website that is a total, total mind blower. This one comes from Montreal, Canada. It is the best ghost photograph I've ever seen in my entire life. The best ghost photograph. Either it's a being caught on the streets of Montreal, half materialized. I mean, half you know the typical mist, but formed mist and half human. And it was either coming or going. But this one's a keeper, folks. It's the best ghost photograph we've ever received. Go to my website at `www.artbell.com`. Take a look at this. Download it. Blow it up if you want. Take a good close look at it. Have a pixel people party with it if you want. And let me know what you think. Inevitably, some are going to say fake, but I've looked very closely at this one, and I can't even a hint of that. I think we've got the real McCoy right now on my website at `www.artbell.com`. Have a blast!
+Well, good morning, everybody on the East Coast. Good evening, those of you in the far West, and I suppose good afternoon on Guam. Now carrying all five hours of the program. Thank you very much. Listen, we're about to dive into the case for NASA's UFOs. I bet they hate book titles like this. Evidence 2001: The Case for NASA's UFOs by David Sereda. They just hate stuff like this. And as the program progresses, as we talk to David, we may get James Oberg on here, who's a mission controller for NASA, and kind of a self-described debunker, skeptic, buff on space age mythology. His words, all his words, David thinks there's nothing mythological about it. It's all real, and we're about to get into that. Just a couple of real quick things for those stations joining at this hour. One, Friday night, Saturday, I went to the R&R Talk Convention down in Marina del Rey, California, L.A. And I want to get some photographs. I want to talk to you about it because some amazing things happened there. Some really cool things happened there, and I took a camera, but everybody was taking photographs of me, along with many others that were there. And so, before I get into any detail about it, I want to beg those of you who took the photographs to email them to me so I can get them up on the site. Send me the most interesting ones. I mean, a million people were taking photographs, but because I seem to be the subject of so many, I didn't take any. I took very few. So, if you would be so kind, email them to me at `artbell@mindspring.com`, and then we'll tell the story of what happened at Marina del Rey. How's that? Need those photographs? There is a photograph I've got right now on the website that is a total, total mind blower. This one comes from Montreal, Canada. It is the best ghost photograph I've ever seen in my entire life. The best ghost photograph. Either it's a being caught on the streets of Montreal, half materialized. I mean, half you know the typical mist, but formed mist and half human. And it was either coming or going. But this one's a keeper, folks. It's the best ghost photograph we've ever received. Go to my website at `www.artbell.com`. Take a look at this. Download it. Blow it up if you want. Take a good close look at it. Have a pixel people party with it if you want. And let me know what you think. Inevitably, some are going to say fake, but I've looked very closely at this one, and I can't even see a hint of that. I think we've got the real McCoy right now on my website at `www.artbell.com`. Have a blast!
 
-All right, now comes David Sereda. Now, David Sereda is author of an upcoming book called "Evidence 2001: The Case for NASA UFOs." This discovery and investigation of UFOs filmed by astronauts on space shuttle missions, presenting, for example, the STS-75 tether incident, was featured with David Sereda as speaker on Twentieth Century Fox TV special "UFOs: The Best Evidence Caught on Tape 2." That was April 27th of 2000. So you've probably seen David on TV. David's business experience includes 1996 through eight as being vice president, then president of High Energy Micro Devices, an R and D company, working as a U.S. Department of Defense contractor building leading edge national security detection systems for buried landmines, future airport, and U.S. Customs detection systems for explosives, narcotics, and chemical weapons. He was also in charge of government and military communications and assisting in global marketing for High Energy Micro Devices. In 1992 through four, he was president of L.A. based Green and Blue Corporation, raising eco venture capital for modern technological solutions for a better environment. From through 1992, director of the LA-based Tesla Foundation, promoting scientific discoveries for a better environment. Under which he spoke in Congress in a debate on nuclear fusion in 1992. 1980 through 2000, David has marketed various environmental products, helped with oil spill cleanups over the course of 20 years. Get this, he has personally planted over one million trees in the forests of the Pacific Northwest. One million trees. David Sereda, Johnny Appleseed, I guess.
+All right, now comes David Sereda. Now, David Sereda is author of an upcoming book called "Evidence 2001: The Case for NASA UFOs." This discovery and investigation of UFOs filmed by astronauts on space shuttle missions, presenting, for example, the STS-75 tether incident, was featured with David Sereda as speaker on Twentieth Century Fox TV special "UFOs: The Best Evidence Caught on Tape 2." That was April 27th of 2000. So you've probably seen David on TV. David's business experience includes 1996 through '98 as being vice president, then president of High Energy Micro Devices, an R and D company, working as a U.S. Department of Defense contractor building leading edge national security detection systems for buried landmines, future airport, and U.S. Customs detection systems for explosives, narcotics, and chemical weapons. He was also in charge of government and military communications and assisting in global marketing for High Energy Micro Devices. In 1992 through '94, he was president of L.A. based Green and Blue Corporation, raising eco venture capital for modern technological solutions for a better environment. From 1990 through 1992, director of the LA-based Tesla Foundation, promoting scientific discoveries for a better environment. Under which he spoke in Congress in a debate on nuclear fusion in 1992. From 1980 through 2000, David has marketed various environmental products, helped with oil spill cleanups over the course of 20 years. Get this, he has personally planted over 1 million trees in the forests of the Pacific Northwest. One million trees. David Sereda, Johnny Appleseed, I guess.
 
 [00:46:20] David B. Sereda:  
 Of a sort, yes.
@@ -447,13 +447,13 @@ Well, with my experience in working with many of the top nuclear scientists in t
 Right,
 
 [00:48:54] David B. Sereda:  
-And that was my job. So after tracking down the man, Martin Stubbs, who started all this stuff, and
+And that was my job. So after tracking down the man, Martin Stubbs, who started all this stuff, and-
 
 [00:49:02] Art Bell:  
 Who was Martin Stubbs?
 
 [00:49:03] David B. Sereda:  
-Martin Stubbs is a program manager of a cable TV station in Vancouver, Canada, who was recording over four hundred hours of live broadcasts of NASA space shuttle missions.
+Martin Stubbs is a program manager of a cable TV station in Vancouver, Canada, who was recording over 400 hours of live broadcasts of NASA space shuttle missions.
 
 [00:49:14] Art Bell:  
 Oh, and the NASA Select Channel, probably.
@@ -465,7 +465,7 @@ Yeah.
 Yeah. Okay.
 
 [00:49:17] David B. Sereda:  
-And he had access to a huge you know a huge
+And he had access to a huge you know a huge-
 
 [00:49:23] Art Bell:  
 Library, I guess. Yeah,
@@ -513,7 +513,7 @@ Exactly.
 You can't.
 
 [00:53:37] David B. Sereda:  
-Good point, and that's one of the big arguments that Dr. Nuth on the other side of NASA is saying reasons believing that they couldn't be water balls. But it gets more and more interesting.
+That's a good point, and that's one of the big arguments that Dr. Nuth on the other side of NASA is saying reasons believing that they couldn't be water balls. But it gets more and more interesting.
 
 [00:53:48] Art Bell:  
 First of all, but they couldn't be water balls, David.
@@ -543,7 +543,7 @@ Only on the dark side of the Earth, you could where the space shuttle was, where
 Oh yeah, but we have comets.
 
 [00:55:28] David B. Sereda:  
-Comets are enormous balls of ice that that travel at huge elliptical orbits around the sun. As they near the sun, they start to melt under the intense radiation, and that's why you see the vapor trail and the dust particles. And then when they return to their deep orbit into the far reaches of the solar, they refreeze.
+Comets are enormous balls of ice that travel at huge elliptical orbits around the sun. As they near the sun, they start to melt under the intense radiation, and that's why you see the vapor trail and the dust particles. And then when they return to their deep orbit into the far reaches of the solar, they refreeze.
 
 [00:55:45] Art Bell:  
 They refreeze. That's right.
@@ -603,7 +603,7 @@ Right?
 It's because the space shuttle has a very special video camera, which I've researched, that has sensors developed by a company called Advanced Photonix in Camarillo, California, that allows the shuttle's cameras to see into the near ultraviolet, and also with the addition of something called some sort of scintillant multiplier, they're able to detect gamma and X rays, but not actually see gamma and X rays, but detect in that range in the form of noise. If something was coming in a very high energy object, they might see something.
 
 [00:58:42] Art Bell:  
-No, I agree with you. They're extremely sensitive cameras. All right. So
+No, I agree with you. They're extremely sensitive cameras. All right. So-
 
 [00:58:45] David B. Sereda:  
 Now NASA has never seen anything, an object that only shows up in the high spectrum before. When you take a picture with a telescope of a star or a planet, it can it will show up in the radio spectrum, the infrared spectrum, right, the visible spectrum, the ultraviolet, near, far, and extreme X rays and gamma rays. Now the fact that these objects only showed up, according to Dr. Nuth, in the ultraviolet spectrum was very disturbing to them. Such an for such an object to only show up in the ultraviolet spectrum suggests it is a very high energy quantum phenomenon. If an interpretation like that is considered correct, however, while Lou Frank's supposed alleged water balls are showing up in that spectrum, there is reason to believe that a lot of the UFOs that we're seeing are also showing up in the same spectrum. Now remember, the human eye can't see that high up. Our brain, unless we have a very advanced brain, we can't see things in that spectrum. And there's even some speculation today that if cameras were equipped in the ultraviolet, you might even see ghosts and other paranormal phenomena.
@@ -612,13 +612,13 @@ Now NASA has never seen anything, an object that only shows up in the high spect
 That I'm with you there. Yeah, believe me, you ought to see the new ghost photograph.
 
 [01:00:00] David B. Sereda:  
-Yeah, in fact, or actually, one night you had a woman on. I was dying to try to call in. She had taken pictures of UFOs around the Los Angeles area, and she said only the ultraviolet part of the image remained on the camera. When she said that, I was so excited because I felt that that I understood why that was happening. A long time ago, when I was working on non-radioactive nuclear fusion with a scientist named Dr. Bogdan Maglich from MIT, I had a conversation with Earl Van Landingham, who was director of propulsion, power, and energy at NASA. And I candidly asked him, after a very long conversation about fusion, about UFOs, and he said that no, NASA hasn't seen any evidence of an extraterrestrial craft because if there was such a craft that was to travel to our planet, it would be radiating with such tremendously high energy, indicative that it could conquer the vast distances of space.
+Yeah, in fact, or actually, one night you had a woman on. I was dying to try to call in. She had taken pictures of UFOs around the Los Angeles area, and she said only the ultraviolet part of the image remained on the camera. When she said that, I was so excited because I felt that I understood why that was happening. A long time ago, when I was working on non-radioactive nuclear fusion with a scientist named Dr. Bogdan Maglich from MIT, I had a conversation with Earl Van Landingham, who was director of propulsion, power, and energy at NASA. And I candidly asked him, after a very long conversation about fusion, about UFOs, and he said that no, NASA hasn't seen any evidence of an extraterrestrial craft because if there was such a craft that was to travel to our planet, it would be radiating with such tremendously high energy, indicative that it could conquer the vast distances of space.
 
 [01:00:56] Art Bell:  
-All right. Listen, David, you've got to hold it right there. We'll be right
+All right. Listen, David, you've got to hold it right there. We'll be right back.
 
 [01:02:15] Ross Mitchell:  
-Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:02:51] Art Bell:  
 David Sereda is here talking about NASA's UFOs. They don't like talking about UFOs. Their black and white space shuttle cameras are equipped to see into the near ultraviolet light spectrum, and David Sereda thinks we're seeing craft. I'm telling you right now, this saxophone does the soul good, soul medicine. Anyway, we'll get right back to David Sereda, and we will establish that that is in fact what he's talking about. Stay right there. Back now to David Sereda and his presentation about NASA's UFOs. David, I want to rush ahead a little bit, I guess, so that we can discuss some of the photographs that we've got on the website. Now, again, these black and white cameras, obviously, I think you've established, capture things the human eye cannot see, and you're talking about energy of the kind that it would take to propel a craft across, I guess, interstellar space, right?
@@ -636,7 +636,7 @@ Exactly. Well, after reviewing all the evidence, and again, this is a case I loo
 All right, I'm on my website right now, and we've got a link to the BBC in Nottingham, and an article entitled "The Truth Is Out There." It shows a UFO in space, question mark underneath. Is it a jellyfish, just a blob, or could it be a UFO? It sounds like a story straight out of the X-Files. A videotape, which has had to be locked in a Nottingham bank because it contains footage of extraterrestrials. Now, they show this, I don't know, blob, for lack of a better word, ball of water, blob, whatever in the hell it is. It is a very clear shot. They've got this footage locked in a bank vault. They're so concerned about it. And then I looked at the pictures that you provided, and I'll be damned. You show the first picture just above the tether, and everybody will remember the tether experiment. We'll get more into that. But just above the tether is what looks to be the same damn thing, a blob, for lack of a better word. What is that? Describe that photograph to me.
 
 [01:05:42] David B. Sereda:  
-Well, the blob that you're talking about, that was videotaped in England in October of 2000, looks identical in three major characteristics to the UFO, alleged UFOs at this point, of the giant disc that were passing behind the 12-mile-long tether on 75 in 1996, the UFO filmed in England is round, mostly light. It has a black hole in the center.
+Well, the blob that you're talking about, that was videotaped in England in October of 2000, looks identical in three major characteristics to the UFO, alleged UFOs at this point, of the giant disc that were passing behind the 12-mile-long tether on STS-75 in 1996, the UFO filmed in England is round, mostly light. It has a black hole in the center.
 
 [01:06:08] Art Bell:  
 That's right.
@@ -660,7 +660,7 @@ In fact, if you look at the video, freeze framing video frames and taking pictur
 Yeah, it's a very poor way to do it.
 
 [01:07:35] David B. Sereda:  
-It's a very poor way to do it. But when you watch the video, as you've seen, the tether UFOs are perfectly round. They're very crisp edges. They have
+It's a very poor way to do it. But when you watch the video, as you've seen, the tether UFOs are perfectly round. They're very crisp edges. They have-
 
 [01:07:43] Art Bell:  
 Okay, but I'm right. Number one, I've seen the tether footage. I have never seen this craft that you've got with it. But apparently, it occurs. It occurs very quickly. Have you talked to NASA about this photograph?
@@ -696,7 +696,7 @@ It was 12 miles.
 12 miles long, really long.
 
 [01:08:44] David B. Sereda:  
-A long tether, which was to conduct electricity along the tether in the form of charged particles that are basically flying everywhere in space. Lou Frank took a picture with the POEMERIS satellite in 1997 of the Earth in the ultraviolet spectrum, and found that space was supercharged with electrons, ranging from 1.7 million electron volt charges all the way to 14 million electron volt charges.
+A long tether, which was to conduct electricity along the tether in the form of charged particles that are basically flying everywhere in space. Lou Frank took a picture with the Polaris satellite in 1997 of the Earth in the ultraviolet spectrum, and found that space was supercharged with electrons, ranging from 1.7 million electron volt charges all the way to 14 million electron volt charges.
 
 [01:09:11] Art Bell:  
 Okay, hold on, David. Let me tell you a little story, all right, very quickly. Okay. I'm a ham operator, and I've got a big antenna up about 100 feet at the center and 50 feet on the ends, and this sucker's like 175 feet on each side of center. So it's a lot of wire up there, David.
@@ -723,7 +723,7 @@ Very similar. Except the tether really never did go into the atmosphere, did it?
 The tether was up in the ionosphere, where which is the charged part of our upper atmosphere.
 
 [01:10:07] Art Bell:  
-So as it raced by the tether, it was charging the tether, and they got this incredible so so much voltage. Exactly. That it snapped the tether, correct?
+So as it raced by the tether, it was charging the tether, and they got this incredible so much voltage. Exactly. That it snapped the tether, correct?
 
 [01:10:17] David B. Sereda:  
 Exactly. And they say it snapped in such a precise location that if it had snapped anywhere else, the shuttle could have been in danger of being severely damaged.
@@ -765,10 +765,10 @@ All right, well, when you go to NASA, for example, Oberg, he's not here yet to b
 Okay, well, I'll tell you first of all, asking Oberg was the first answers he gave me were illogical to the real facts. But he first of all said that the tether was out of focus, and that's why it appeared so wide, which was the first mistake he made. Because I'll explain why they found out it appeared so wide because the tether is basically a tenth of an inch strand of Nomex and Kevlar, which you shouldn't even see from 100 miles away. Well,
 
 [01:13:36] Art Bell:  
-Whether it was out of focus or not, how does he account for the presence of what you've got? He
+Whether it was out of focus or not, how does he account for the presence of what you've got?
 
 [01:13:41] David B. Sereda:  
-Tries to say that they are floating debris going near the lens of the video camera, and that they're out of focus because they're so close to the lens. And an out of focus object produces something called what astronomers call an Airy disk, which basically is an extremely fuzzy orb around the piece of debris, as such as it's called, and that was producing the effect. But even as I've tested and I've used cameras professionally for 20 years, there is the likelihood of first of all of anything being near the camera lens when the camera is focused on infinity, the possibility of even seeing anything, even an Airy disk, is almost nil. In fact, most things, including paper clips, if you put them in front of a camera lens, focus the lens on infinity, you can't even see the paper clip.
+He tries to say that they are floating debris going near the lens of the video camera, and that they're out of focus because they're so close to the lens. And an out of focus object produces something called what astronomers call an Airy disk, which basically is an extremely fuzzy orb around the piece of debris, as such as it's called, and that was producing the effect. But even as I've tested and I've used cameras professionally for 20 years, there is the likelihood of first of all of anything being near the camera lens when the camera is focused on infinity, the possibility of even seeing anything, even an Airy disk, is almost nil. In fact, most things, including paper clips, if you put them in front of a camera lens, focus the lens on infinity, you can't even see the paper clip.
 
 [01:14:31] Art Bell:  
 That's absolutely correct. I've done enough camera work to know that.
@@ -786,7 +786,7 @@ Well, the answers get so incredibly interesting. It's an enigma that slowly unra
 Yes.
 
 [01:15:51] David B. Sereda:  
-Okay. Now that's a little auspicious in the beginning, but it gets more auspicious when we go further. In 19 sorry, last year 2000, when I was working with Robert Kiviat, the producer of Evidence 2000, sorry, "UFOs: The Best Evidence Caught on Tape 2," a researcher named David Ballard came to me and he said, "Mr. Sereda, have you ever seen a Dropa stone?" And
+Okay. Now that's a little auspicious in the beginning, but it gets more auspicious when we go further. In 19 sorry, last year 2000, when I was working with Robert Kiviat, the producer of Evidence 2000, sorry, "UFOs: The Best Evidence Caught on Tape 2," a researcher named David Ballard came to me and he said, "Mr. Sereda, have you ever seen a Dropa stone?" And-
 
 [01:16:16] Art Bell:  
 Ah, what?
@@ -846,7 +846,7 @@ I'll go into that when we get there.
 Stay right there.
 
 [01:22:29] Ross Mitchell:  
-Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. Or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:23:35] Art Bell:  
 Number one, a reminder, everybody, I've got the best ghost photograph ever submitted to Coast to Coast AM, ever sent to me on the website right now from Montreal, Canada. It's all at `www.artbell.com`, and I've got David B. Sereda, who's written a book that is yet to come out, all about NASA's UFOs. Now, he's established that NASA uses black and white space shuttle cameras that are equipped to see into the near ultraviolet light spectrum. He's established that something is coming into our atmosphere occasionally at 35,000 miles an hour. He's established that these things could not possibly have missed the shuttle or our geosynchronous satellites, or for that matter, those of polar orbiters that are up there. That they should have been destroyed by these things unless they're intelligent. He's also saying that their size is that of well, remember Independence Day, a mile or two, you know, over the city type size, and that apparently they just don't want to get seen. Now, if you want to see a picture of one of these, you can just go to my website, program tonight's guest info under the name David B. Sereda. You'll see NASA UFOs, and sure enough, there is one right by the tether, or actually behind, according to David, the tether. So, large alien, intelligently controlled craft, and we've got photographs of them matching the film in England that's locked in a bank vault right now. You can also read about that on my website. All of that's up there, and David will be right back. Back into the night. All right, again, if you look below David Sereda's name on my website, you'll see from the BBC Nottingham online story called "The Truth Is Out There," and there you will see a photograph of obviously, obviously the same craft, the same phenomena, whatever you want to call it. They say is it a jellyfish, just a blob, or could it be a UFO? And it is identical to the photograph that David Sereda has. Not a very good photograph that David Sereda has on the website because he took a picture of the screen, but that's okay. It's good enough to identify it as precisely the same thing as the BBC Nottingham has online. Compare them for yourself. Large Independence Day sized craft.
@@ -857,10 +857,10 @@ Now, listen to this. Reading from some points that David Sereda sent me, I had j
 Exactly. At that point, Dr. Nuth, and again in my dialogues with him, I was very scientific. We went through meteors, shooting stars, and space debris, and we eliminated just about everything in regard to Lou Frank's discovery, and he was being very open with me, and he still is. He's a wonderful man. He doesn't in the end share my views, but he's incredibly open for a physicist to look at actually both sides. Previously, Doctor Nuth actually told me he used to work for NASA and actually handle a lot of public relations for people who believe the Earth was hollow and that there were UFOs. All kinds of theories.
 
 [01:27:29] Art Bell:  
-Yes, but
+Yes, but-
 
 [01:27:30] David B. Sereda:  
-Answer a lot of that.
+He used to answer a lot of that stuff.
 
 [01:27:31] Art Bell:  
 But all of a sudden, when this was going to be aired on NBC, he was told to shut up, even though he still communicates at some level with you.
@@ -977,7 +977,7 @@ Unbelievable what we're doing. All right, well,
 I think these extraterrestrials are showing many benevolent signs, including what I believe is a signal pointing towards zero point energy.
 
 [01:37:44] Art Bell:  
-Which, to some degree, was what the tether experiment was all about. I'm here, as David, with the incredible results they had of that tether experiment. The unusual results. They should have been so puzzled that we would have by now done some another experiment, done something else. Why did that not propel NASA into almost immediately trying something else?
+Which, to some degree, was what the tether experiment was all about. I'm curious, David, with the incredible results they had of that tether experiment. The unusual results. They should have been so puzzled that we would have by now done some another experiment, done something else. Why did that not propel NASA into almost immediately trying something else?
 
 [01:38:08] David B. Sereda:  
 Well, they did. In 1996, NASA opened up the Breakthrough Propulsion Physics Program in Ohio, with a with the whole goal of literally finding beyond light speed propulsion systems, zero point energy research, all headed by a 39-year-old physicist named Marc Millis. And was that a coincidence? Franklin Chang-Diaz, a physicist who was aboard STS-75, he became. This was in Popular Science, nineteen November 1989, 1999. Franklin Chang-Diaz, who is a physicist, Costa Rican born American physicist, suddenly develops a new pulsed plasma magnetic rocket called VASIMR for NASA. He becomes the head of the Advanced Space Propulsion Laboratory in Houston.
@@ -1004,7 +1004,7 @@ But they did.
 But okay, but fine. How did you know that the word was out not to talk to you?
 
 [01:40:33] David B. Sereda:  
-Well, as soon as confirmation aired on NBC, there was an immediate shutdown. But yet, Nuth kept talking to me. He kept giving me more information. He taught me how to think, and I don't know if he was inadvertently doing that or if he was intentionally teaching me how to think like an astrophysicist so I could make my own conclusions. Gotcha. And he couldn't come out and say them publicly because I've never seen anyone at NASA, and I haven't seen a UFO researcher. If you looked at the collection of letters that I have and the detail, phenomenal detail in these letters in my book, you'll see that he's teaching me. He's teaching me so much that I could make my own.
+Well, as soon as confirmation aired on NBC, there was an immediate shutdown. But yet, Nuth kept talking to me. He kept giving me more information. He taught me how to think, and I don't know if he was inadvertently doing that or if he was intentionally teaching me how to think like an astrophysicist so I could make my own conclusions. Gotcha. And he couldn't come out and say them publicly because I've never seen anyone at NASA, and I haven't seen a UFO researcher. If you looked at the collection of letters that I have and the detail, phenomenal detail in these letters in my book, you'll see that he's teaching me. He's teaching me so much that I could make my own conclusions.
 
 [01:41:11] Art Bell:  
 When is your book going to be out? By the way.
@@ -1025,7 +1025,7 @@ I know.
 I was seven years old, coming home from school, and there was a disc in the Bay Area in Berkeley, and every person on the street was running out looking at it. So for me, from day one, this whole thing is real. For James Oberg, it may not be because he may not have seen.
 
 [01:41:54] Art Bell:  
-Oh, it is real. No, it is real. I have seen one myself, a large triangle. I'm sure you've
+Oh, it is real. No, it is real. I have seen one myself, a large triangle. I'm sure you've heard of it.
 
 [01:41:58] David B. Sereda:  
 Yeah, I know about that. You know the because I've been listening to your show.
@@ -1064,7 +1064,7 @@ Exactly.
 I've got you. All right, hold on, David. We're at the bottom of the hour. I'm going to see if I'm going to able to get James Oberg on the telephone, and we'll have a little conversation between the two of these gentlemen. NASA mission control veteran is what Mr. Oberg is, as well as a buff on space age mythology and a self-described debunker. We'll be right back.
 
 [01:44:38] Ross Mitchell:  
-Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
+Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [01:45:11] Art Bell:  
 That would be me. Good morning, everybody. I'm Art Bell. All kinds of things going on on the website right now. A photograph of a ghost that defies explanation, best I've ever seen from Montreal. You take a look. It's called Montreal Ghost. Be interested in hearing from you. We have, of course, with us David Sereda right now talking about NASA UFOs. In it, in a moment, coming up is a NASA Mission Control veteran. They don't frequently speak out at all. A named James Oberg, Jim Oberg, and he's also a buff on space age mythology, and his own word, his word, a debunker. Stay right there. David Sereda has drawn quite a picture for you, folks. He's got evidence in the form of photographs on my website, NASA photographs, I might add, of something that matches up perfectly with something seen in England. So secret it's locked in a bank vault right now. We've talked about the whys and the wherefores of it all, and now what I'm going to do. Let's be sure David is still there. Are you there, David?
@@ -1106,7 +1106,7 @@ He wants to kill me.
 Well, he is a NASA mission control veteran, a buff on space age mythology. Don't you like that, David? And a debunker. So here he is from Texas, where it's pretty late in the morning. Are all those descriptions are fair? You gave those to me earlier for you, didn't you, James?
 
 [01:47:13] James Oberg:  
-I sure did. And there's more data on my homepage, `JamesOberg.com`. Hi, David, and I sure appreciate some of the research you've mentioned because, for example, Franklin Chang's propulsion system is a real cool idea, and I'm sure glad he's. I hope he gets keeps getting support even with his cutbacks.
+I sure did. And there's more data on my homepage, `jamesoberg.com`. Hi, David, and I sure appreciate some of the research you've mentioned because, for example, Franklin Chang's propulsion system is a real cool idea, and I'm sure glad he's. I hope he gets keeps getting support even with his cutbacks.
 
 [01:47:31] Art Bell:  
 All right, even just before we get into that, you were a NASA Mission Control veteran. Right. You were for NASA. How long?
@@ -1154,13 +1154,13 @@ You better send that to me, David, because I don't believe it.
 Well,
 
 [01:50:28] James Oberg:  
-I'll send. I watched the tether. I was. None of what you're saying about that mission is anything remotely similar to reality, and anybody can verify that by checking on all the open data. I have the data. You just throw words around like zero point energy on the tether or charged ions causing electric sparks. That's just gobbledygook. You mean you just throw words around because I guess you want to impress people, but those kind of words don't apply to the. No, you know. Tether had a spark. The tether had a spark, David, because it was a wire moving magnetic field, the Earth's magnetic field, that created the charge on it. Nothing to do with zero point energy. You made that up.
+I'll send. I watched the tether. I was. None of what you're saying about that mission is anything remotely similar to reality, and anybody can verify that by checking on all the open data. I have the data. You just throw words around like zero point energy on the tether or charged ions causing electric sparks. That's just gobbledygook. You mean you just throw words around because I guess you want to impress people, but those kind of words don't apply to the. No, you know. Tether had a spark. The tether had a spark, David, because it was a wire moving through a magnetic field, the Earth's magnetic field, that created the charge on it. Nothing to do with zero point energy. You made that up.
 
 [01:51:06] David B. Sereda:  
-No, I didn't make it up, James. It's on the company called Tethers Unlimited that makes tethers. I've researched the data on why they made the tether. There's different reasons they make tethers, but the idea was to produce energy for the space station, potentially for the space station. James, James, I
+No, I didn't make it up, James. It's on the company called Tethers Unlimited that makes tethers. I've researched the data on why they made the tether. There's different reasons they make tethers, but the idea was to produce energy for the space station, potentially for the space station. James, James, I-
 
 [01:51:23] James Oberg:  
-Took energy from the magnetic field of the Earth. Zero point energy. There's nothing to do with it,
+Took energy from the magnetic field of the Earth. Zero point energy has nothing to do with it.
 
 [01:51:29] David B. Sereda:  
 James. You misunderstood. I understand.
@@ -1175,7 +1175,7 @@ It had energy. That's right, and then the energy is created by a wire moving thr
 Yeah, but there still was more energy, according to NASA, than they expected, than they calculated.
 
 [01:52:16] James Oberg:  
-That's right. They just didn't know how much energy was going to be calculated. They reeled it out to find out. That's why you do these experiments to find out how close your expectations are. But the energy was coming from electrodynamic energy, nothing to do with ions in the atmosphere, or nothing to do with zero point energy. It was a purely matter of electromagnetic energy, and it was it wasn't glowing. It was sunlit, and I've seen it.
+That's right. They just didn't know how much energy was going to be calculated. They reeled it out to find out. That's why you do these experiments to find out how close your expectations are. But the energy was coming from electrodynamic energy, nothing to do with ions in the atmosphere, or nothing to do with zero point energy. It was purely a matter of electrodynamic energy, and it was it wasn't glowing. It was sunlit, and I've seen it.
 
 [01:52:39] David B. Sereda:  
 I have the data on it being charged gas, and it's from NASA's website. I'm very very certain of it. I have.
@@ -1211,13 +1211,13 @@ Joe Nuth confirmed with me that the black and white cameras on the shuttle look 
 They're off-the-shelf closed-circuit TVs. They stick them in there to watch the operations of the payload bay, watch the payloads, and they turn them on at night sometimes to look for thunderstorms.
 
 [01:54:03] Art Bell:  
-These are off-the-shelf cameras.
+These are off-the-shelf cameras?
 
 [01:54:05] James Oberg:  
 Sure, they're old.
 
 [01:54:06] David B. Sereda:  
-No, no, this is. I've got all the data on this from NASA. I've got Joe Nuth even helped me with it. He confirmed with me. So whatever you're saying, I'm just going to have to send you emails of all this data that I got directly from NASA and.
+No, no, this isn't. I've got all the data on this from NASA. I've got Joe Nuth even helped me with it. He confirmed with me. So whatever you're saying, I'm just going to have to send you emails of all this data that I got directly from NASA and.
 
 [01:54:19] James Oberg:  
 Well, put it on your put it on your website because that's where people are going to look for it. Yeah, next to the pictures there.
@@ -1229,13 +1229,13 @@ I mean, it's all in my book. I mean, the details, the finest details from. I've 
 Zero point energy, zero point energy on the tether. Was that told to you by someone at NASA?
 
 [01:54:37] David B. Sereda:  
-Quantum. I'm not going to go go into you know with you arguing what zero point energy is because it's something that NASA is spending money and research on right now. It's something they very much believe in.
+Quantum. I'm not going to go into you know with you arguing what zero point energy is because it's something that NASA is spending money and research on right now. It's something they very much believe in.
 
 [01:54:50] James Oberg:  
 You're dodging, David. You're dodging. I don't care about the research. I know it's doing research. I'm talking about the tether experiment. You attributed that energy on the tether that caused the line to snap in '96 to zero point energy.
 
 [01:55:02] Art Bell:  
-But why? Why is it not possible, James? That
+But why? Why is it not possible, James? That-
 
 [01:55:05] James Oberg:  
 You're confused,
@@ -1349,7 +1349,7 @@ With that,
 We saw it on television. We saw the images.
 
 [01:59:14] David B. Sereda:  
-Yeah, we saw image and then we saw the swarm. What is that? What is now called the swarm that maybe, you know, you're debunking, and you have that right. The one God's
+Yeah, we saw image and then we saw the swarm. What is that? What is now called the swarm that maybe, you know, you're debunking, and you have that right. The one God's-
 
 [01:59:24] James Oberg:  
 Mysterious.
@@ -1370,16 +1370,16 @@ I never heard the Brookings report.
 Well, we won't go there if you haven't heard of it.
 
 [01:59:37] Art Bell:  
-James, you've never heard of the Brookings?
+James, you've never heard of the Brookings report?
 
 [01:59:38] James Oberg:  
-I have not worked. I have it. I have in my space age mythology interest, but that's nothing.
+I have, not at work. I have it. I have in my space age mythology interest, but that's nothing.
 
 [01:59:44] Art Bell:  
 Do you think that Brookings is mythological?
 
 [01:59:47] James Oberg:  
-I think it's a real report. Someone it's one of ten or twenty thousand reports the government's paid for the past forty years.
+I think it's a real report. Someone it's one of 10,000 or 20,000 reports the government's paid for the past 40 years.
 
 [01:59:52] Art Bell:  
 And did you are you aware of the conclusions reached in that report?
@@ -1394,7 +1394,7 @@ Exactly. There's the point that I wanted to make. Now, considering,
 How about all the other reports that says we should tell them?
 
 [02:00:06] David B. Sereda:  
-Well, considering
+Well, considering-
 
 [02:00:07] James Oberg:  
 You can, there's so many reports out there, David. You can pick any report you want and tie you tie this all together to the Dogon and to the water gods of Sirius and to the ice. The poor, the ice. The asteroids are coming in that these poor scientists are looking for, like Lou Frank and you put it all at this great big picture, but you do it by just cutting off corners that don't fit,
@@ -1481,21 +1481,21 @@ No, I've got the.
 Gentlemen, time, time, time. Everybody, hold on. We'll be right back. From the high desert, this is Coast to Coast AM. Ex-NASA guy, David Sereda, the objects we're looking at on the website, and a bit of a discussion underway. We'll be right back.
 
 [02:04:28] Ross Mitchell:  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:05:09] Art Bell:  
 That would be me. Good morning, everybody. I'm curious. Somebody's got a dictionary handy out there? Look up the word debunker for me. Debunker. What does debunker mean? How does the dictionary define debunker? Fast Blast it to me, and we'll get it on the air here. I'm very curious. Debunker. Tell me which dictionary you got it from, and just type out the explanation and send it to me in a Fast Blast. I want to ask James about the same thing. We've got James Oberg here. He's a NASA mission control veteran, a buff on space mythology, and a debunker. I'm not so sure about debunker. David B. Sereda has been my guest. Oh, I don't know, for over a couple of hours now, and we're talking about some incredible photographs that David shot up there. Photographs that seem to show a large craft near the tether.
 
-Now wait a minute, we might have it here. Debunker. To show up a claim or theory as false. To show up a claim or theory as false. So it doesn't say in there necessarily with facts. It just says to do that to make it appear false. We'll ask James how he describes it here in a moment. Get some more from Fast Blast. Stay right where you are. All right. Well, let's see. Debunker to disprove, to expose or ridicule the falseness, sham, or exaggerated claims to debunk a supposed miracle drug, for example. Generally, though, to expose a sham or falseness of is that a dictionary explanation that you would definition you would be happy with, James? Wait a minute, push that now. There you are, James. Is would you
+Now wait a minute, we might have it here. Debunker. To show up a claim or theory as false. To show up a claim or theory as false. So it doesn't say in there necessarily with facts. It just says to do that to make it appear false. We'll ask James how he describes it here in a moment. Get some more from Fast Blast. Stay right where you are. All right. Well, let's see. Debunker to disprove, to expose or ridicule the falseness, sham, or exaggerated claims to debunk a supposed miracle drug, for example. Generally, though, to expose a sham or falseness of. Is that a dictionary explanation that you would- definition you would be happy with, James? Wait a minute, push that now. There you are, James. Is would you-
 
 [02:07:07] James Oberg:  
-Real charter goes back to the Robertson Panel? Oh, I shouldn't have said that. Oops, my mistake. Well, you want to clear away what there are signals behind this, and it's just as you know, just difficult to get to the signals. And if there's any distractions, it tends people get lost in the distractions. If I didn't think there could be useful things found in these kind of examinations, I wouldn't spend time on it. And the problem is with a sincere young man like David here is that everything he says about physics is contrary to what I know about physics. And water in space is an example. We had a report from the current shuttle mission. A pilot reported on the way up into space. He says, "Well, we saw it about Mach 23 out the corner of our eyes. Some ice particles whizzing by, pretty spectacular." And David somehow couldn't believe this. I like to him explain why he doesn't believe they saw ice particles. David,
+The real charter goes back to the Robertson Panel. Oh, I shouldn't have said that. Oops, my mistake. Well, you want to clear away what there are signals behind this, and it's just as you know, just difficult to get to the signals. And if there's any distractions, it tends people get lost in the distractions. If I didn't think there could be useful things found in these kind of examinations, I wouldn't spend time on it. And the problem is with a sincere young man like David here is that everything he says about physics is contrary to what I know about physics. And water in space is an example. We had a report from the current shuttle mission. A pilot reported on the way up into space. He says, "Well, we saw it about Mach 23 out the corner of our eyes. Some ice particles whizzing by, pretty spectacular." And David somehow couldn't believe this. I'd like to hear him explain why he doesn't believe they saw ice particles. David,
 
 [02:08:05] David B. Sereda:  
-I like to read a letter from Lou Frank to me, who is a National Space Act award winning astrophysicist who has seen the tether and has seen the videos.
+I'd like to read a letter from Lou Frank to me, who is a National Space Act award winning astrophysicist who has seen the tether and has seen the videos.
 
 [02:08:16] Art Bell:  
-Okay, good. Go go ahead.
+Okay, good. Go ahead.
 
 [02:08:18] David B. Sereda:  
 It's a very short letter, but all right, I'll read it to you.
@@ -1558,7 +1558,7 @@ They're not scientific instruments.
 They are not off-the-shelf cameras. I've got that confirmed from Joe Nuth. I actually know the company who makes the sensors. So you're just going you're just trying to steer the audience in a direction that is not true.
 
 [02:12:00] James Oberg:  
-Cameras been flying in the shuttle for twenty years, and I've been in mission control watching the video from them for that long. And we've seen what happens with bright objects in this particular kind of vidicon because it's got the image intensifier, and especially in low light levels, it can get over bright in the middle of a bright white field. And just for prevent burnout, the vidicon the central.
+The camera's been flying in the shuttle for 20 years, and I've been in mission control watching the video from them for that long. And we've seen what happens with bright objects in this particular kind of vidicon because it's got the image intensifier, and especially in low light levels, it can get over bright in the middle of a bright white field. And just for- to prevent burnout, the vidicon, the center-
 
 [02:13:30] Michio Kaku (recording):  
 Our universe may have simply popped into existence out of nothing, because it doesn't take much energy to create a universe.
@@ -1660,7 +1660,7 @@ Well, people don't believe Lou Frank because they can't find.
 They didn't believe Tesla. They didn't believe a lot of great scientists when they first came up with new discoveries. That doesn't mean anything to me. That you think they're laughing at a National Space Act award-winning astrophysicist because even Joe Nuth admits to me that they are seeing these things in the ultraviolet. He says that most scientists agree that Frank is observing something in capital letters, but they just don't know what it is yet. Now, now, I don't think that's laughing at him. I think that's acknowledging that he's seeing something. They just disagree about what he's actually seeing.
 
 [02:20:59] James Oberg:  
-Those are it's worth taking a look because if we only see what we expect, there's no use in going to look. So I agree that Frank and others should be looking for strange things, and so we have no argument there. People should go look up this stuff and see how the real scientific debate goes, where actual instrumentation is is measured, where people look at observations, try and explain them, and like you said, also look for other things. Like, what would happen if these objects really were there? Wouldn't they be hitting artificial satellites?
+Those are it's worth taking a look because if we only see what we expect, there's no use in going to look. So I agree that Frank and others should be looking for strange things, and so we have no argument there. People should go look up this stuff and see how the real scientific debate goes, where actual instrumentation is measured, where people look at observations, try and explain them, and like you said, also look for other things. Like, what would happen if these objects really were there? Wouldn't they be hitting artificial satellites?
 
 [02:21:27] David B. Sereda:  
 Not if they're intelligently directed,
@@ -1687,7 +1687,7 @@ In the dark side of space, yes, but on the sunny side, the radiations would be t
 And do what to the ice? You said it would melt.
 
 [02:22:18] David B. Sereda:  
-In a it should melt in a matter in this in the sun in the presence of the sun. The ultraviolet light is is a great measurement. Hotter than the light that we get down here on the earth, and we know how hot it can be in Death Valley in August. The ultraviolet light temperature is extremely high. It would melt the ice extremely fast, and water balls traveling from distant portions.
+In a it should melt in a matter in this in the sun in the presence of the sun. The ultraviolet light is a great measurement. Hotter than the light that we get down here on the earth, and we know how hot it can be in Death Valley in August. The ultraviolet light temperature is extremely high. It would melt the ice extremely fast, and water balls traveling from distant portions.
 
 [02:22:43] Art Bell:  
 As a comet burns as it approaches our sun, same theory, James.
@@ -1708,10 +1708,10 @@ We didn't think of that. That's right.
 I mean, you. I'm not. I'm not going to go into that conversation. I'm only going to go into the hypothesis. And again, I've had many scientist scientists teachers that I've run the same question by about ice surviving in space. So, so the satellite,
 
 [02:23:46] Art Bell:  
-Gentlemen, gentlemen, we're at hold it, hold it. We're at the bottom of the hour. Hold on, both of you. Stand by. We have lost our satellite, and this is only the second time that's ever happened in years and years and it always occurs during an absolutely brilliant conversation. Now I'm not saying that somebody took our satellite away, but it does occur at critical times. Really weird stuff, folks. I'm Art Bell. This is Coast to Coast
+Gentlemen, gentlemen, we're at hold it, hold it. We're at the bottom of the hour. Hold on, both of you. Stand by. We have lost our satellite, and this is only the second time that's ever happened in years and years and it always occurs during an absolutely brilliant conversation. Now I'm not saying that somebody took our satellite away, but it does occur at critical times. Really weird stuff, folks. I'm Art Bell. This is Coast to Coast AM.
 
 [02:25:40] Ross Mitchell:  
-Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
+Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [02:26:09] Art Bell:  
 I'm telling you, something really strange is going on. Really strange. Only two times in all the years that I've broadcast this program have we apparently lost satellite. The bit sync rate, all the information on the uplink in the other room from me indicates to me that there's no satellite there. The people at the satellite uplink location say of the Ku-band signals, ours is the only one that dropped. We're still coming to you on what's called ISDN, which is a landline connection. As I don't know, it's kind of like we're either being interfered with, or somebody actually is tampering with the transponder, or the transponder we're on is having trouble. It's very hard to determine what's going on right now, but the middle of a pretty critical conversation, it went down like a lead balloon. That's all I can tell you. We're looking into it. All right. Once again, back to my two guests, and they're both doing very well, I think. David Sereda, who has described and shows us photographs of apparent craft that have been photographed by NASA, and somebody who worked for NASA, was a NASA mission control veteran, a buff on space age mythology, and a debunker. And we're getting some pretty interesting dictionary definitions of debunker, for example, arrogance: a feeling or an impression of superiority, manifested in an overbearing manner or presumptuous claims.
@@ -1744,7 +1744,7 @@ Yeah, but isn't is it not also possible that the camera vidicons that you spoke 
 It wouldn't because you'd see something that would be big. You'd see something that would be more than either more than just a dot or a circle. This the circular stuff, and the reason I suspect that's a camera artifact is twofold. First, we've seen it in other scenes, including from that flight, in which the camera focus varies, and turns out that we're looking at a star field and goes out of focus and shows a bunch of circles with that those funny little notches in them. And the second thing, reason I think those notches are camera artifacts and not real physical objects is that as the objects move across the screen, when the screen is full of these dots and the tether is in view, the notch moves around the circle. It turns takes different positions as the object moves, but it takes the same clock position for the same screen position, and as each object moves from one corner to another and followed by another one, the notches go through the same pattern. And David can try that too.
 
 [02:30:13] David B. Sereda:  
-And either tried that, and I didn't find that to be true. Yeah.
+I've actually tried that, and I didn't find that to be true. Yeah.
 
 [02:30:17] James Oberg:  
 So,
@@ -1753,7 +1753,7 @@ So,
 But I think you just made a great point, there, James. I wanted to highlight that as far as detecting an extraterrestrial craft. Going back to what Earl Van Landingham, who I don't know if you know Earl. Do you know him?
 
 [02:30:33] James Oberg:  
-I've heard the name, but
+I've heard the name, but-
 
 [02:30:35] David B. Sereda:  
 He's now the head of Office of Space Access and Technology, and he was involved with the fusion project way back when I was working on it with Doctor Bogdan Maglich from MIT, now he said to me, if a UFO was coming from another star system, it would be radiating with such tremendous energy. Now, when we consider the electromagnetic spectrum, and that SETI is looking way down in the radio spectrum, which is the low end of the electromagnetic spectrum, and NASA is building all of these new cameras, including ORFEUS-SPAS II, which you may have heard of, are now able to see into extreme ultraviolet, high energy phenomenon appear in the higher spectrum of the electromagnetic spectrum. Now our cameras are able to see.
@@ -1768,7 +1768,7 @@ ORFEUS.
 Yeah.
 
 [02:31:25] David B. Sereda:  
-Yeah, ninety-seven is when. Yeah, they're building more and more of far ultraviolet explorer cameras. Now, Max Planck, the godfather of quantum physics, is the one who said that the higher you went in the electromagnetic spectrum, the more energy was present. Now, when you consider the energy it takes to travel great distances in space, it would seem to me the most likely place to be looking for extraterrestrial contact, and based on what Earl Van Landingham said, would be in the upper spectrum of light, rather way down in radio, where SETI is looking. I think that that there's no coincidence that in understanding quantum physics, that NASA is building cameras that can see into these upper spectrum, and that is where we should hopefully detect a signal of extremely high energy.
+Yeah, ninety-seven is when. Yeah, they're building more and more of these far ultraviolet explorer cameras. Now, Max Planck, the godfather of quantum physics, is the one who said that the higher you went in the electromagnetic spectrum, the more energy was present. Now, when you consider the energy it takes to travel great distances in space, it would seem to me the most likely place to be looking for extraterrestrial contact, and based on what Earl Van Landingham said, would be in the upper spectrum of light, rather way down in radio, where SETI is looking. I think that there's no coincidence that in understanding quantum physics, that NASA is building cameras that can see into these upper spectrum, and that is where we should hopefully detect a signal of extremely high energy.
 
 [02:32:12] James Oberg:  
 Well, you're looking at two separate phenomena here. We're talking about signals from possibly other star systems that are sent across interstellar distances, and in that case, radio is where they've been looking, and mostly because that's where they could search.
@@ -1777,7 +1777,7 @@ Well, you're looking at two separate phenomena here. We're talking about signals
 But you know, James,
 
 [02:32:27] James Oberg:  
-They're looking for traces of vehicles within the solar system. And the second question is, what kind of energies would they be radiating? And that's
+They're looking for traces of vehicles within the solar system. And the second question is, what kind of energies would they be radiating? And that's-
 
 [02:32:35] Art Bell:  
 James. There is news now that SETI is setting their sights away from the radio spectrum, and they're beginning to look in other spectrums, light and above.
@@ -1849,7 +1849,7 @@ Well, yeah. Well, then you'll be the last to know.
 James, why is it not reasonable to believe that the object photographed near the tether that we've got on the website, the one that we can look at and all talk about, and the one seen in England? Did you get an opportunity to see that, James?
 
 [02:35:56] James Oberg:  
-Sure did. Sure did. I can get those pictures with my own video camera. Just put the focus back down to you know at a range. The reason it can look the same is it could is if this is either camera artifacts, cameras have similar malfunctions and are similar operating ranges in space
+Sure did. Sure did. I can get those pictures with my own video camera. Just put the focus back down to you know at a range. The reason it can look the same is it could is if this is either camera artifacts, cameras have similar malfunctions and are similar operating ranges in space-
 
 [02:36:16] Art Bell:  
 And on Earth.
@@ -1882,10 +1882,16 @@ It's been on the BBC website and the BBC News and Channel Five.
 I'm sorry, I'm sorry, you know better than that. You know, you read BBC reports. You read the report of that Russian airfield that got shut down by UFOs back in January. The kind of stuff comes out over the news media.
 
 [02:37:20] David B. Sereda:  
-You're a bunker. You know, you work for you. You're an associate of NASA. I worked for the Hawkins Report. You're going to debunk all this stuff, so I don't really think. You know, personally,
+You're a debunker. You know, you work for- You're an associate of NASA.
+
+[02:37:23] James Oberg:  
+I work for who?
+
+[02:37:24] David B. Sereda:  
+And considering the Brookings Report, you're going to debunk all this stuff, so I don't really think. You know, personally,
 
 [02:37:29] James Oberg:  
-I have an honest opinion about it?
+Don't you think I have an honest opinion about it?
 
 [02:37:31] David B. Sereda:  
 Well, you may have an honest opinion, but I don't know. You know, you're trying to debunk a lot of UFO stuff, and you're a heavyweight on that side. I don't know.
@@ -1906,7 +1912,7 @@ Well, you're the man.
 But is that what you're actively seeking to do, James? Under any circumstances, or do you actually have an open mind?
 
 [02:37:57] James Oberg:  
-If you look at the stuff I've written and that international essay contest I won back in '79 on science of ufology, you can see where I say quite clearly that if there's a signal out there to be detected, people need to be a lot more stringent about their judgment of evidence, so that they can create a persuasive case, and that right now the UFO field is is drowning in bunk, and couldn't tell a real genuine UFO if it showed up and zapped them.
+If you look at the stuff I've written and that international essay contest I won back in '79 on science of ufology, you can see where I say quite clearly that if there's a signal out there to be detected, people need to be a lot more stringent about their judgment of evidence, so that they can create a persuasive case, and that right now the UFO field is drowning in bunk, and couldn't tell a real genuine UFO if it showed up and zapped them.
 
 [02:38:29] Art Bell:  
 Yes, but if you're debunking everything, don't you run the same risk?
@@ -1939,13 +1945,13 @@ No, and what?
 Edgar Mitchell said he did not see anything unusual on his space flights.
 
 [02:39:20] David B. Sereda:  
-What do you think of John Glenn's fireflies and also John Glenn appearing on fireflies?
+What do you think of John Glenn's fireflies and also John Glenn appearing on Frasier?
 
 [02:39:25] James Oberg:  
 The great great great scene.
 
 [02:39:27] David B. Sereda:  
-You think that that was urine?
+Do you think that that was urine?
 
 [02:39:29] James Oberg:  
 No, who said it was urine?
@@ -1963,10 +1969,10 @@ Because I think in one of your emails to me, I mentioned a urine dump. I do thin
 David, you just David, you can't get anything straight.
 
 [02:39:44] David B. Sereda:  
-I got emails from you, James. I got about probably twenty or thirty emails from you, somewhere around there. Maybe, maybe two. That's right.
+I got emails from you, James. I got about probably 20 or 30 emails from you, somewhere around there. Maybe, maybe two.
 
 [02:39:50] James Oberg:  
-So you've an excuse to make things up and misunderstand things.
+That's right. So you have an excuse to make things up and misunderstand things.
 
 [02:39:54] David B. Sereda:  
 Well, I'll look for the email where you.
@@ -1990,7 +1996,7 @@ I think Glenn was making the script that he was given to read was making fun of 
 Why would a senator appear on a Hollywood TV sitcom?
 
 [02:40:56] James Oberg:  
-I don't arrange his social schedules, and now you're talking different. But that the words he used, obviously he was reading a script, and the stuff he described about the space flight was stuff that some of the scripted didn't know about space.
+I don't arrange his social schedules, and now you're talking different. But that the words he used, obviously he was reading a script, and the stuff he described about the space flight was stuff that someone that scripted didn't know about space flight.
 
 [02:41:07] Art Bell:  
 Well, obviously it was a script. I agree with you. Everything on television is very scripted, but he certainly would not have read words that he didn't want to read. Would he?
@@ -2026,13 +2032,13 @@ Ed Mitchell's already a strikeout because you said there are astronauts who repo
 Yeah, I mean,
 
 [02:42:29] James Oberg:  
-And I asked you for some examples. You gave me
+And I asked you for some examples. You gave me-
 
 [02:42:31] Art Bell:  
 Well, there certainly are examples of astronauts who have said things that are obviously intended to have people thinking about what it might. Neil Armstrong, for example, at the White House. I'm sure you're familiar with what he said, James, and you know they're intended to get people thinking that there might be that they should be reading between the lines.
 
 [02:42:52] James Oberg:  
-Well, I'm not that telepathic, Art, but maybe you're a little better at that. But I'm asking David that David stated that astronauts have said they've seen strange things in space. I've asked them for some examples. So far, we got
+Well, I'm not that telepathic, Art, but maybe you're a little better at that. But I'm asking David that David stated that astronauts have said they've seen strange things in space. I've asked him for some examples. So far, we got-
 
 [02:43:04] David B. Sereda:  
 Strange things in space doesn't necessarily mean they come out and said they've seen an alien craft and said hello.
@@ -2041,22 +2047,22 @@ Strange things in space doesn't necessarily mean they come out and said they've 
 Is this called a backpedal, David?
 
 [02:43:12] David B. Sereda:  
-No, no, no, no, isn't now. I have written a book that shows both sides fairly, shows arguments for and against it.
+No, no, no, no, listen. Now, I have written a book that shows both sides fairly, shows arguments for and against it.
 
 [02:43:21] James Oberg:  
-You haven't, you haven't, you didn't describe my feelings fairly when you
+You haven't, you haven't, you didn't describe my feelings fairly when you were on the first hour.
 
 [02:43:24] David B. Sereda:  
 Yes, they are. I've quoted you verbatim. Now everybody gets their say.
 
 [02:43:27] James Oberg:  
-A urine dump on the
+A urine dump on the Glenn flight?
 
 [02:43:31] David B. Sereda:  
-You emailed me, James, I just pasted. I don't edit it. It's there. I didn't say it. So whatever you said, now it's a fair. Well, James, James, you wrote it.
+Whatever you emailed me, James, I just paste it. I don't edit it. It's there. I didn't say it. So whatever you said, now it's a fair-
 
-[02:43:39] James Oberg:  
-What did you say?
+[02:43:39] Art Bell:  
+Well, James, James, you wrote it. What did you say?
 
 [02:43:40] David B. Sereda:  
 It's a fair investigation.
