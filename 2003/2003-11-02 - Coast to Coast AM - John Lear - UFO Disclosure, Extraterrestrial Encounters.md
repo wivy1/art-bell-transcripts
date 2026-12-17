@@ -299,7 +299,7 @@ They didn't want anymore, so publicity. So the next morning, Bob gets a call fro
 All right, hold it right there, John. A good evening, everybody. You're listening to a very rare interview, indeed. My guest is John Lear, son of Bill Lear, inventor of the Learjet, and a man who knows an awful lot about what's going on inside. Actually, so much inside information that I doubt we'll hear it all tonight. But we'll see how much we can get to from the high desert. This is Coast to Coast AM.
 
 [00:43:58] Ross Mitchell:  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the Wildcard line is open at 1-775-727-1295. To reach us on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the Wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:44:32] Art Bell:  
 My guest is the now 60-year-old. I'm 58 now, and he's 60. Sixty-year-old retired airline pilot, commercial airline pilot, John Lear. He'll be right back. It's been so long since I interviewed John that the last time we did it, we almost didn't have commercials. Okay, John, we kind of left off where Bob essentially said he didn't think he'd go back to work there.
