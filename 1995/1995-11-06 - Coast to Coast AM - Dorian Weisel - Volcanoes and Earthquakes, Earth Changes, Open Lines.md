@@ -1626,10 +1626,10 @@ Yeah, I know.
 Around this volcano,
 
 [02:05:02] Art Bell:  
-I know. I
+I know.
 
 [02:05:03] Caller 15:  
-Don't want to add that. And one more thing.
+I don't want to add that. And one more thing.
 
 [02:05:05] Art Bell:  
 Yes.
