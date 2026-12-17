@@ -5,7 +5,7 @@
 **Topics:** Fuzzy Logic, Future Computing, Chemtrails  
 
 [00:00:29] Art Bell:  
-From the High Desert and the Great American Southwest. I bid you all good evening and/or good morning, wherever you may be across this great land of ours. From the Island of Guam in the West, sort of West. I mean, it's cross state line. Maybe it's East. I don't know. Eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north all the way to the pole. This is Coast to Coast AM, and I'm Art Bell. Cheerio! Lots to talk about tonight. Lots and lots to talk about tonight. But first, I guess I better do what I'm supposed to do first, right? Welcome KXYL in Brownwood, Texas. There at 1240 on the dial. Glad to be on the air in Brownwood as we continue to screech now toward 500 affiliates nationwide on the network. Glad to have you on board. We're gonna break some news for you in this first hour. It has sort of begun to leak out in some other news media earlier in the day, but not a one of them have got the complete story tonight. Here in the first hour you will get the complete story. It has to do with chemtrails, and boy, we got some big news for you in that category. So stay tuned for that coming up here in a few moments. Last night I mentioned Eco-Challenge. I don't know if any of you have seen that. As you know, I'm a fan of Survivor on TV, and Eco-Challenge is Survivor times ten thousand, easily times ten thousand. I mean, it's this is really rough stuff. It also took place the one I'm referring to in Borneo, and holy, I mean these people were picking leeches out of places where you didn't even think leeches would want to go, they were going over terrain that no human being should ever have to go over. They were suffering injury that no human being, short of supermen and women, which these were, could sustain and keep going. If you want to see Eco-Challenge, it's going to be on the USA Radio Network, the USA Network on TV. These are Eastern times. Check your own TV guide to see when it's on locally. Sunday, you can catch the whole thing. It'll be on at one, two, three, four, and five o'clock in the afternoon Eastern times. That'd be the preferred time to catch it. Then next Tuesday, I think they're going to do a recap, two-hour recap. But if you want to catch the whole thing and it's worth catching, why any human being would ever go through this escapes me totally. I'm in the middle of. I haven't watched the whole thing yet. I'll see the last couple of episodes. I think tonight, when I finish my air shift. So mark that down. USA Television, Eastern Times on Sunday, April eighth, one, two, three, four, and five o'clock in the afternoon. It's a real mind blower. It's something past reality TV. And one of the, by the way, one of the teams that that went in the Eco-Challenge, and I know you're not going to believe this, was a team of three Playboy centerfold bunnies, and so you say, oh yeah, right. Well, right. This is really extreme sports. I mean, really, really extreme. And I had a listener who happened to know one of these bunnies, and so I got in contact with one of the bunnies, and now I think I'm in contact with three of the bunnies, and we might have them on. They did remarkably well in the Eco-Challenge. You cannot imagine how difficult this thing is until you see it. That's why I'm urging you to see it. We'll probably book these gals on the show to talk about what they did. My God, it was incredible. In my opinion, anybody who would do that has to be completely has to have lost their mind. In fact, you've got to pay to get into it. It's put on by Burnett, the same guy who does Survivor. But this one, they had to call it Borneo Death on a Stick. Incredible. So we'll see. Maybe we'll get somebody booked on the show, or several somebodies. So there is that. Let me see. Is there anything else that I must get on before we get deep? Remember, during the Nixon years. Remember Deep Throat. Well, we've got Deep Sky. That's right, Deep Sky, as it relates to chemtrails, and as I said, little wisps of this have made it out on other media. But only here will you hear, and for the first time, the complete story from Deep Sky. That's coming up here shortly. The airplane still on the island in China. Actually, Drudge was running a story earlier saying China is hinting it might put the crew of an American spy plane on trial as tension over the grounding and seizure of the aircraft grew. They put them on trial, and then we do have a problem. So, I would imagine they would avoid doing that. The Clinton administration offering a chorus of regrets, but no apology for what happened, and it's all still at a stalemate. All right, there you have at least the open. I've got so much more. I've got to get to you, but what I'm about to give you from a reporter in New Hampshire and from Will Thomas takes precedence over the rest of what I'm going to do right now. It's breaking news. It has to do with chemtrails, and trust me, you don't want to miss it. Coming up immediately next. Well, we're going to call this report Operation Deep Sky, I guess. First of all, you know him very well, Will Thomas. Are you there?
+From the High Desert and the Great American Southwest. I bid you all good evening and/or good morning, wherever you may be across this great land of ours. From the Island of Guam in the West, sort of West. I mean, it's across the date line. Maybe it's East. I don't know. Eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north all the way to the pole. This is Coast to Coast AM, and I'm Art Bell. Cheerio! Lots to talk about tonight. Lots and lots to talk about tonight. But first, I guess I better do what I'm supposed to do first, right? Welcome KXYL in Brownwood, Texas. They're at 1240 on the dial. Glad to be on the air in Brownwood as we continue to screech now toward 500 affiliates nationwide on the network. Glad to have you on board. We're gonna break some news for you in this first hour. It has sort of begun to leak out in some other news media earlier in the day, but not a one of them have got the complete story tonight. Here in the first hour you will get the complete story. It has to do with chemtrails, and boy, we got some big news for you in that category. So stay tuned for that coming up here in a few moments. Last night I mentioned Eco-Challenge. I don't know if any of you have seen that. As you know, I'm a fan of Survivor on TV, and Eco-Challenge is Survivor times 10,000, easily times 10,000. I mean, it's- this is really rough stuff. It also took place, the one I'm referring to, in Borneo, and holy man, I mean these people were picking leeches out of places where you didn't even think leeches would want to go, they were going over terrain that no human being should ever have to go over. They were suffering injury that no human being, short of supermen and women, which these were, could sustain and keep going. If you want to see Eco-Challenge, it's going to be on the USA Radio Network, the USA Network on TV. These are Eastern times. Check your own TV guide to see when it's on locally. Sunday, you can catch the whole thing. It'll be on at 1, 2, 3, 4, and 5 o'clock in the afternoon Eastern times. That'd be the preferred time to catch it. Then next Tuesday, I think they're going to do a recap, two-hour recap. But if you want to catch the whole thing and it's worth catching, why any human being would ever go through this escapes me totally. I'm in the middle of- I haven't watched the whole thing yet. I'll see the last couple of episodes. I think tonight, when I finish my air shift. So mark that down. USA Television, Eastern Times on Sunday, April 8th, 1, 2, 3, 4, and 5 o'clock in the afternoon. It's a real mind blower. It's something past reality TV. And one of the, by the way, one of the teams that went in the Eco-Challenge, and I know you're not going to believe this, was a team of three Playboy centerfold bunnies, and so you say, oh yeah, right. Well, right. This is really extreme sports. I mean, really, really extreme. And I had a listener who happened to know one of these bunnies, and so I got in contact with one of the bunnies, and now I think I'm in contact with three of the bunnies, and we might have them on. They did remarkably well in the Eco-Challenge. You cannot imagine how difficult this thing is until you see it. That's why I'm urging you to see it. We'll probably book these gals on the show to talk about what they did. My God, it was incredible. In my opinion, anybody who would do that has to be completely- has to have lost their mind. In fact, you've got to pay to get into it. It's put on by Burnett, the same guy who does Survivor. But this one, they ought to call it "Borneo Death on a Stick." Incredible. So we'll see. Maybe we'll get somebody booked on the show, or several somebodies. So there is that. Let me see. Is there anything else that I must get on before we get Deep Sky? Remember, during the Nixon years? Remember Deep Throat? Well, we've got Deep Sky. That's right, Deep Sky, as it relates to chemtrails, and as I said, little wisps of this have made it out on other media. But only here will you hear, and for the first time, the complete story from Deep Sky. That's coming up here shortly. The airplane still on the island in China. Actually, Drudge was running a story earlier saying China is hinting it might put the crew of an American spy plane on trial as tension over the grounding and seizure of the aircraft grew. They put them on trial, and then we do have a problem. So, I would imagine they would avoid doing that. The Clinton administration offering a chorus of regrets, but no apology for what happened, and it's all still at a stalemate. All right, there you have at least the open. I've got so much more. I've got to get to you, but what I'm about to give you from a reporter in New Hampshire and from Will Thomas takes precedence over the rest of what I'm going to do right now. It's breaking news. It has to do with chemtrails, and trust me, you don't want to miss it. Coming up immediately next. Well, we're going to call this report Operation Deep Sky, I guess. First of all, you know him very well, Will Thomas. Are you there?
 
 [00:06:47] William Thomas:  
 I'm here.
@@ -32,7 +32,7 @@ Thank you, Art.
 You are a reporter, news person, radio person. You work for what station back there?
 
 [00:07:26] Tiffany Brendt:  
-I work for WLKZ, Oldies 105, as disc jockey, and I also do news, weather, and sports. Isn't that fun?
+I work for WLKZ, Oldies 105, as a disc jockey, and I also do news, weather, and sports. Isn't that fun?
 
 [00:07:35] Art Bell:  
 Huh? Yes, actually, it's all right. So, you've been in the media for how long, Tiffany?
@@ -80,25 +80,25 @@ Exactly.
 Had you heard about chemtrails on this program, or did you just sort of fall into wondering what it was all on your own?
 
 [00:09:05] Tiffany Brendt:  
-No, I had heard about it on your program from my partner Lou Abishant and from someone else that I know named Phil Marie Jr.
+No, I had heard about it on your program from my partner Lou Aubuchont and from someone else that I know named Phil Marie Jr.
 
 [00:09:15] Art Bell:  
-So you knew what you were looking at
+So you knew what you were looking at?
 
 [00:09:17] Tiffany Brendt:  
-When I saw it on March 12th. I sure did.
+When I saw it on March 12th, I sure did.
 
 [00:09:19] Art Bell:  
 Yeah. All right. So what did you do? Here are these, no doubt, horrid little chemtrails crossing X's, crossing your sky, whatever. What did you do?
 
 [00:09:29] Tiffany Brendt:  
-Well, I had just literally gotten off the air just a few hours before that, and I wasn't even sure what I was looking at. I had made a comment in fun, saying contrail or chemtrail, and Lou happened to look out the window, and he said, "I'm not sure." And we both went outside, and we couldn't believe it. We were seeing at that point we had seen thirty jets, not just lines, but thirty jets in forty-five minutes. We counted them.
+Well, I had just literally gotten off the air just a few hours before that, and I wasn't even sure what I was looking at. I had made a comment in fun, saying, "Contrail or chemtrail?" And Lou happened to look out the window, and he said, "I'm not sure." And we both went outside, and we couldn't believe it. We were seeing- at that point we had seen 30 jets, not just lines, but 30 jets in 45 minutes. We counted them.
 
 [00:09:57] Art Bell:  
-Thirty jets
+30 jets?
 
 [00:09:58] Tiffany Brendt:  
-In forty-five minutes from 12:10 p.m. to 12:55 p.m. Thirty jets.
+In 45 minutes from 12:10 p.m. to 12:55 p.m. 30 jets.
 
 [00:10:05] Art Bell:  
 What jets? You're not really-I wouldn't think-in New Hampshire, you'd be over any major air traffic lanes. If you were in New Jersey, New York, somewhere there, I could imagine it. But where you are, I wouldn't think that many jets ought to be flying.
@@ -191,10 +191,10 @@ More than that.
 Yes.
 
 [00:13:37] Art Bell:  
-As in the health of himself and or his family, that kind of thing.
+As in the health of himself and/or his family, that kind of thing.
 
 [00:13:42] Tiffany Brendt:  
-Yes, that was one of the first things that came out right after the interview. I had asked him at that time; it was off the record, but since I've had permission to say this, if he had experienced or his family had experienced any unusual health concerns or symptoms that they had not had in the past, and he said, "Well, by unusual, do you mean something that the doctors wouldn't know anything about?" And I said, "No, just something that, say, happens suddenly that that you never had happen to you in the past." And he told me that his wife had what he termed as sudden adult onset asthma when she had not even had as much of it as an allergy in the past, and all three of his children suffered from either asthmatic or allergic reactions and very sudden and gushing nosebleeds to the point where his infant, his son who's under two years old, who I happened to see that day, had to go to the emergency room.
+Yes, that was one of the first things that came out right after the interview. I had asked him at that time; it was off the record, but since I've had permission to say this, if he had experienced or his family had experienced any unusual health concerns or symptoms that they had not had in the past, and he said, "Well, by unusual, do you mean something that the doctors wouldn't know anything about?" And I said, "No, just something that, say, happens suddenly that you never had happen to you in the past." And he told me that his wife had what he termed as sudden adult-onset asthma when she had not even had as much of it as an allergy in the past, and all three of his children suffered from either asthmatic or allergic reactions and very sudden and gushing nosebleeds to the point where his infant, his son who's under two years old, who I happened to see that day, had to go to the emergency room.
 
 [00:14:44] Art Bell:  
 Do you think there is a relationship between these health problems and what he knows? I mean, that would imply they're already not only on to him but actively disciplining him.
@@ -209,10 +209,10 @@ Which one of the two of you decided to call this fellow Deep Sky?
 I believe that was Will.
 
 [00:15:57] Art Bell:  
-Yeah, how was you, Will?
+Yeah, that was you, Will?
 
 [00:15:58] William Thomas:  
-I couldn't resist after Woodward and Bernstein. I guess the journalist in me has always wanted a coup as big as Watergate. And Art, we have that thanks to St. Tonight.
+I couldn't resist after Woodward and Bernstein. I guess the journalist in me has always wanted a coup as big as Watergate. And Art, we have that thanks to S.T. tonight.
 
 [00:16:09] Art Bell:  
 Uh huh. Well, did Tiffany call you once she had the first tape? I mean, how did this happen?
@@ -227,7 +227,7 @@ Okay. Basically, I think we had been in touch by email first.
 That's right.
 
 [00:16:26] Tiffany Brendt:  
-We do listen to you, Art, both Lou and I, and actually Lou's been listening for longer than I have because I didn't even know who you were for a while. But since we'd been listening, we listened to your show on March fourteenth because we had heard it was going to be about chemtrails and that Will was going to be on. And obviously that was just a couple of days after we had seen the largest operation we'd ever seen. So we did listen, and we contacted Will via email about the chemtrails.
+We do listen to you, Art, both Lou and I, and actually Lou's been listening for longer than I have because I didn't even know who you were for a while. But since we'd been listening, we listened to your show on March 14th because we had heard it was going to be about chemtrails and that Will was going to be on. And obviously that was just a couple of days after we had seen the largest operation we'd ever seen. So we did listen, and we contacted Will via email about the chemtrails.
 
 [00:16:57] Art Bell:  
 Yes,
@@ -287,7 +287,7 @@ Yes.
 Do you believe this man?
 
 [00:19:37] Tiffany Brendt:  
-I believe that he believes that this is what it is because I believe that he was told this, and he does say that this is what he was told. And actually, he was not told it on the twelfth.
+I believe that he believes that this is what it is because I believe that he was told this, and he does say that this is what he was told. And actually, he was not told it on the 12th.
 
 [00:19:49] Art Bell:  
 Did he seem credible to you?
@@ -296,7 +296,7 @@ Did he seem credible to you?
 Yes, very credible.
 
 [00:19:52] Art Bell:  
-Yes. All right, an air traffic control manager is about to tell us what these chemtrails are all about. You're going to hear a lot of " I'd rather not comment on that" kind of deal, and I can't blame him. But that's what's coming up. So both of you hold on. All right.
+Yes. All right, an air traffic control manager is about to tell us what these chemtrails are all about. You're going to hear a lot of "I'd rather not comment on that" kind of deal, and I can't blame him. But that's what's coming up. So both of you hold on. All right.
 
 [00:20:06] Tiffany Brendt:  
 All right. I will.
@@ -332,7 +332,7 @@ For the record, you work at a metropolitan area airport in air traffic control. 
 Yes.
 
 [00:24:19] Tiffany Brendt (recording):  
-And I am the journalist and radio personality that spoke with you via phone on Monday, March 12th, 2001.
+And I am the journalist and radio personality that spoke with you via phone on Monday, March 12th, 2001?
 
 [00:24:24] Deep Sky (recording):  
 Yes.
@@ -350,7 +350,7 @@ At approximately 12:55 p.m. on Monday, March 12th, 2001, I called your airport's
 Yes.
 
 [00:24:49] Tiffany Brendt (recording):  
-I gave you my exact location, which you recognized, and informed you of what seemed to me to be an unusual amount of air traffic visible in our area. In fact, I told you that we were witnessing over thirty jets in less than an hour, mostly flying northeast to southwest, over 30,000 feet. Did I not?
+I gave you my exact location, which you recognized, and informed you of what seemed to me to be an unusual amount of air traffic visible in our area. In fact, I told you that we were witnessing over 30 jets in less than an hour, mostly flying northeast to southwest, over 30,000 feet. Did I not?
 
 [00:25:05] Deep Sky (recording):  
 Yes.
@@ -410,7 +410,7 @@ Didn't I ask how it was that we could see so many jets, and whose air traffic wa
 Yes, and I told you that Boston Center is in Nashua, New Hampshire, also Kennebunk VOR.
 
 [00:26:29] Tiffany Brendt (recording):  
-Boston Center being another air traffic control center in the Northeast.
+Boston Center being another air traffic control center in the Northeast?
 
 [00:26:33] Deep Sky (recording):  
 Yes, the one that handles a good deal of traffic, including international flights.
@@ -446,13 +446,13 @@ And why was that?
 We had to bring in a couple in lower. That is, we had two from the northeast that had to come in under their usual altitude. They had to come in at 10,000 feet or under. We had Boston Center take one.
 
 [00:27:13] Tiffany Brendt (recording):  
-So, if I'm hearing this correctly, on March 12th, 2001, you had a reason not to filter out everything over 30,000 feet.
+So, if I'm hearing this correctly, on March 12th, 2001, you had a reason not to filter out everything over 30,000 feet?
 
 [00:27:20] Deep Sky (recording):  
 Yes.
 
 [00:27:21] Tiffany Brendt (recording):  
-So you did see some, and I quote, " step up activity" yourself.
+So you did see some, and I quote, "stepped-up activity" yourself?
 
 [00:27:25] Deep Sky (recording):  
 Yes.
@@ -488,7 +488,7 @@ You mean reroute air traffic?
 Yes.
 
 [00:27:40] Tiffany Brendt (recording):  
-You can't tell me who.
+You can't tell me who?
 
 [00:27:41] Deep Sky (recording):  
 No.
@@ -497,7 +497,7 @@ No.
 Will you tell me why?
 
 [00:27:44] Deep Sky (recording):  
-You are sure you'll keep my name and where I work out of it.
+You are sure you'll keep my name and where I work out of it?
 
 [00:27:47] Tiffany Brendt (recording):  
 Well, you work at a major metropolitan airport in the Northeast in air traffic control. You did agree to allow me to say that.
@@ -518,13 +518,13 @@ So, will you tell me why you were told to reroute your air traffic?
 I was told that there was a military exercise in the area.
 
 [00:28:04] Tiffany Brendt (recording):  
-And did you tell me the military exercise combined with your traffic and international traffic is probably why I was seeing stepped up activity?
+And did you tell me the military exercise combined with your traffic and international traffic is probably why I was seeing stepped-up activity?
 
 [00:28:12] Deep Sky (recording):  
 Yes.
 
 [00:28:12] Tiffany Brendt (recording):  
-And you used the phrase " stepped up."
+And you used the phrase "stepped up"?
 
 [00:28:14] Deep Sky (recording):  
 Yes, I probably did.
@@ -536,7 +536,7 @@ Did you say, of course, they wouldn't give you any of the particulars, and that 
 Yes, something like that.
 
 [00:28:21] Tiffany Brendt (recording):  
-Well, since Monday the twelfth, have we spoken?
+Well, since Monday the 12th, have we spoken?
 
 [00:28:24] Deep Sky (recording):  
 Yes, a couple of times.
@@ -548,13 +548,13 @@ To set up this interview?
 Yes.
 
 [00:28:27] Tiffany Brendt (recording):  
-Did I ask if you happen to notice an increase in air traffic on the twelfth.
+Did I ask if you happened to notice an increase in air traffic on the 12th?
 
 [00:28:31] Deep Sky (recording):  
 Yes.
 
 [00:28:32] Tiffany Brendt (recording):  
-And you said
+And you said?
 
 [00:28:33] Deep Sky (recording):  
 I did notice a little more than usual. Yes.
@@ -572,13 +572,13 @@ Were you asked to reroute air traffic yesterday or today?
 Yes.
 
 [00:28:47] Tiffany Brendt (recording):  
-Both days.
+Both days?
 
 [00:28:48] Deep Sky (recording):  
 Well, I'd rather not say both days, but yes, I was.
 
 [00:28:51] Tiffany Brendt (recording):  
-For the same reason as Monday.
+For the same reason as Monday?
 
 [00:28:53] Deep Sky (recording):  
 I have to be careful of my job. I have a family to support.
@@ -590,7 +590,7 @@ I understand. You have helped me tremendously, and I won't do anything or add an
 About?
 
 [00:29:10] Tiffany Brendt (recording):  
-Were you asked to reroute air traffic Tuesday and today for the same reason as Monday, the twelfth of March.
+Were you asked to reroute air traffic Tuesday and today for the same reason as Monday, the 12th of March?
 
 [00:29:17] Deep Sky (recording):  
 Yes.
@@ -617,7 +617,7 @@ By the way, Tiffany, you'd be real good in depositions.
 So I've been told. Thank you.
 
 [00:29:57] Art Bell:  
-All right. Let's without delay. I tell you can hold the phone a little closer or turn up the volume a little bit.
+All right. Let's, without delay- I'll tell you, you can hold the phone a little closer or turn up the volume a little bit.
 
 [00:30:03] Tiffany Brendt:  
 Okay, we'll go.
@@ -626,13 +626,13 @@ Okay, we'll go.
 Go to the second critical tape. Same man. Second interview, folks. Here we go. Go ahead, Tiffany. Go ahead and put it on.
 
 [00:30:13] Tiffany Brendt (recording):  
-Once again, it's April third, and this is a follow up to the interview of March 21st, 2001, with my Deep Sky source. We've spoken with each other via phone, and we've met before, correct?
+Once again, it's April 3rd, and this is a follow-up to the interview of March 21st, 2001, with my Deep Sky source. We've spoken with each other via phone, and we've met before, correct?
 
 [00:30:23] Deep Sky (recording):  
 Yes.
 
 [00:30:24] Tiffany Brendt (recording):  
-When I called you to set up this follow up interview, did you tell me about a trip you made on March 26th, 2001, to my area?
+When I called you to set up this follow-up interview, did you tell me about a trip you made on March 26th, 2001, to my area?
 
 [00:30:31] Deep Sky (recording):  
 Yes.
@@ -641,7 +641,7 @@ Yes.
 Would you tell me about that trip? Why you made it and what you observed?
 
 [00:30:35] Deep Sky (recording):  
-I wanted to see for myself what air traffic would be visible to you on any given Monday from noon to one p.m.
+I wanted to see for myself what air traffic would be visible to you on any given Monday from noon to 1 p.m.
 
 [00:30:42] Tiffany Brendt (recording):  
 And what did you observe?
@@ -656,7 +656,7 @@ Did you mention something about traffic that might be visible to me from our loc
 Yes.
 
 [00:30:58] Tiffany Brendt (recording):  
-And how much traffic would be visible to me of the nine jets in or out of that jetport on March twelfth?
+And how much traffic would be visible to me of the nine jets in or out of that jetport on March 12th?
 
 [00:31:03] Deep Sky (recording):  
 Possibly one or two of those jets.
@@ -680,7 +680,7 @@ Which you told me were probably a combination of the military exercise and inter
 Yes.
 
 [00:31:18] Tiffany Brendt (recording):  
-And that was thirty plus jets in forty-five minutes from 12:10 p.m. to 12:55 p.m.
+And that was 30-plus jets in 45 minutes from 12:10 p.m. to 12:55 p.m.?
 
 [00:31:23] Deep Sky (recording):  
 That is what you reported to me. Yes.
@@ -692,19 +692,19 @@ But you've since proven to yourself that I wouldn't see much international traff
 Yes.
 
 [00:31:30] Tiffany Brendt (recording):  
-You also saw a lot of activity on your screen on the twelfth. You told me you witnessed stepped up activity on the twelfth, the twentieth, and the twenty first of March.
+You also saw a lot of activity on your screen on the 12th. You told me you witnessed stepped-up activity on the 12th, the 20th, and the 21st of March.
 
 [00:31:38] Deep Sky (recording):  
 Yes.
 
 [00:31:39] Tiffany Brendt (recording):  
-And this was due to military exercises.
+And this was due to military exercises?
 
 [00:31:41] Deep Sky (recording):  
 Yes.
 
 [00:31:42] Tiffany Brendt (recording):  
-Was there considerably more traffic on the twelfth than there was on the twentieth or the twenty first?
+Was there considerably more traffic on the 12th than there was on the 20th or the 21st?
 
 [00:31:47] Deep Sky (recording):  
 Yes.
@@ -722,7 +722,7 @@ Is it customary to reroute air traffic for military exercises from your tower? T
 No, not really, not from my airspace. No.
 
 [00:32:02] Tiffany Brendt (recording):  
-But it might be from other areas.
+But it might be from other areas?
 
 [00:32:04] Deep Sky (recording):  
 That is possible. Yes.
@@ -746,7 +746,7 @@ You mean this might compromise your identity?
 It could.
 
 [00:32:18] Tiffany Brendt (recording):  
-Oh, I'll let that one go. Did you witness any radar anomalies due to the exercise? That is, was it degraded or maybe enhanced during the operation on March 12?
+Oh, I'll let that one go. Did you witness any radar anomalies due to the exercise? That is, was it degraded or maybe enhanced during the operation on March 12th?
 
 [00:32:30] Deep Sky (recording):  
 Somewhat degraded, yes.
@@ -788,19 +788,19 @@ Are you aware of this happening in any other air traffic regions?
 Yes.
 
 [00:33:05] Tiffany Brendt (recording):  
-On the same dates.
+On the same dates?
 
 [00:33:07] Deep Sky (recording):  
 Yes, and other dates as well.
 
 [00:33:08] Tiffany Brendt (recording):  
-Many regions.
+Many regions?
 
 [00:33:09] Deep Sky (recording):  
 I wouldn't say many. No.
 
 [00:33:11] Tiffany Brendt (recording):  
-Some regions.
+Some regions?
 
 [00:33:12] Deep Sky (recording):  
 Yes.
@@ -824,7 +824,7 @@ Were you told the type of aircraft that was involved in the military exercise?
 Yes.
 
 [00:33:24] Tiffany Brendt (recording):  
-Were they tanker type aircraft?
+Were they tanker-type aircraft?
 
 [00:33:26] Deep Sky (recording):  
 Yes.
@@ -842,7 +842,7 @@ Okay. To your knowledge, did any aircraft cross into Canadian airspace?
 That was what was indicated on my equipment. Yes.
 
 [00:33:39] Tiffany Brendt (recording):  
-On March twelfth.
+On March 12th?
 
 [00:33:41] Deep Sky (recording):  
 Yes.
@@ -857,10 +857,10 @@ Only after the fact.
 When?
 
 [00:33:47] Deep Sky (recording):  
-On the 22nd
+On the 22nd.
 
 [00:33:47] Tiffany Brendt (recording):  
-Of March.
+Of March?
 
 [00:33:48] Deep Sky (recording):  
 Yes.
@@ -914,13 +914,13 @@ Yes, I did.
 Did he know ahead of time what you were going to ask?
 
 [00:34:42] Tiffany Brendt:  
-I told him I wouldn't blindside him. That we would discuss in the first interview that we would discuss what we had already discussed on the phone when I contacted him at work. In the second interview, I said we're probably.
+I told him I wouldn't blindside him. That we would discuss in the first interview that we would discuss what we had already discussed on the phone when I contacted him at work. In the second interview, I said we're probably-
 
 [00:34:54] Art Bell:  
-Wait, wait a minute. That's critical. You contacted him at work. The first time, not
+Wait, wait a minute. That's critical. You contacted him at work?
 
 [00:35:00] Tiffany Brendt:  
-In the first interview.
+The first time, not in the first interview.
 
 [00:35:01] Art Bell:  
 I understand, but you, without question, Tiffany, you spoke to him. You know what you called. You called whatever air traffic control center it is that you called. That we're not exposing here.
@@ -938,19 +938,19 @@ He's a real employee, absolutely.
 Okay, that was very important. Will comments. What do you make of all this?
 
 [00:35:28] William Thomas:  
-I help prepare those questions, and these are key questions. And let's take a second, Art. Look a little bit closer. One of the key questions was the radar return. There's been speculation that this was a radar experiment using barium to enhance radar, and we have been able to disprove that with his answer that it actually degraded performance with a hazy type clutter on the radar in weather that was a clear blue, cloudless sky. That indicates to me very very fine particulates of aluminum, talcum powder type clouds of aluminum would give you that hazy return. So I think we're really on the right track with our aluminum hypothesis here, and also the fact they've crossed into Canadian airspace makes me particularly angry.
+I helped prepare those questions, and these are key questions. And let's take a second, Art. Look a little bit closer. One of the key questions was the radar return. There's been speculation that this was a radar experiment using barium to enhance radar, and we have been able to disprove that with his answer that it actually degraded performance with a hazy-type clutter on the radar in weather that was a clear blue, cloudless sky. That indicates to me very, very fine particulates of aluminum, talcum powder-type clouds of aluminum would give you that hazy return. So I think we're really on the right track with our aluminum hypothesis here, and also the fact they've crossed into Canadian airspace makes me particularly angry.
 
 [00:36:17] Art Bell:  
 Briefly explain to the audience why aluminum, just in case they didn't hear you the other night. Sure. How aluminum, so powdery, is virtual powder, and it actually polishes the engines of aircraft. That's what we were talking about last time. But why the aluminum? What do they think that will do to our weather? What is the theory?
 
 [00:36:37] William Thomas:  
-It is the theory put forward by Dr. Edward Teller in the Lawrence Livermore Lab, which actually ran computer models and the International Panel on Climate Change, which verified these models, says that if you put up 10 million tons, 10 million tons of aluminum particulates, very fine particulates, it will reflect up to one percent of incoming sunlight and chill out global warming that is now almost in a runaway condition. Now, the military, of course, have been using aluminum chaff, big tinfoil-sized pieces of aluminum, to jam radars for many years. That's why fine particulates will give a hazy return without interfering to the point where it would degrade.
+It is the theory put forward by Dr. Edward Teller in the Lawrence Livermore Lab, which actually ran computer models and the International Panel on Climate Change, which verified these models, says that if you put up 10 million tons, 10 million tons of aluminum particulates, very fine particulates, it will reflect up to 1% of incoming sunlight and chill out global warming that is now almost in a runaway condition. Now, the military, of course, have been using aluminum chaff, big tinfoil-sized pieces of aluminum, to jam radars for many years. That's why fine particulates will give a hazy return without interfering to the point where it would degrade.
 
 [00:37:23] Art Bell:  
 All right. So I now see where your preparation of these questions came into play for Tiffany's interview. You wanted to see if there was any degradation of the radar that you believe would be produced, and probably would by a powder type substance, aluminum, and so that's exactly. So he gave the exact answer that would support that theory.
 
 [00:37:48] William Thomas:  
-Yes, he really confirmed that theory. He nailed that down. And here's something that's very important for our listeners tonight. When an agency wants to modify weather, according to NASA, they introduce very very fine particulates into the atmosphere. These particulates act as nuclei. Water vapor condenses around them. It forms clouds. It forms precipitation. I'd like to go back to Tiffany in just a second and talk about what happened to their weather on and after the 12th, and we're talking fatalities here.
+Yes, he really confirmed that theory. He nailed that down. And here's something that's very important for our listeners tonight. When an agency wants to modify weather, according to NASA, they introduce very, very fine particulates into the atmosphere. These particulates act as nuclei. Water vapor condenses around them. It forms clouds. It forms precipitation. I'd like to go back to Tiffany in just a second and talk about what happened to their weather on and after the 12th, and we're talking fatalities here.
 
 [00:38:22] Art Bell:  
 All right, we're very well, very short on time. Tiffany, what did happen to the weather?
@@ -998,7 +998,7 @@ I stopped at that point because I knew that he was getting into an area where he
 Okay, Will Thomas. Other media are going to be interested in this. I think best we give out one set of contact information, Will. And why don't you go ahead and give that out so other media can contact you?
 
 [00:40:06] William Thomas:  
-Okay, my website with full documentation and an updated press release, LifeboatNews dot com. Media can reach me by email: Will Thomas. One word: Will Thomas at Telus, T-E-L-U-S dot net. Art. I've sent out over 100 press releases to major newspapers, radio, magazines throughout the U.S. and Canada. I have gotten one response. I am urging all listeners tonight: go to your local media, local and national media, and insist that they cover this story.
+Okay, my website with full documentation and an updated press release, `lifeboatnews.com`. Media can reach me by email: WillThomas. One word: WillThomas at Telus, T-E-L-U-S dot net. Art, I've sent out over 100 press releases to major newspapers, radio, magazines throughout the U.S. and Canada. I have gotten one response. I am urging all listeners tonight: go to your local media, local and national media, and insist that they cover this story.
 
 [00:40:42] Art Bell:  
 All right. Well, now you've got a little something to cover, at least. Yes. Will Thomas? That's W-I-L-L-T-H-O-M-A-S, right?
@@ -1013,7 +1013,7 @@ At Telus, T-E-L-U-S dot net.
 Correct.
 
 [00:40:54] Art Bell:  
-Tiffany, are you going to pursue this with this deep sky? We'll call him.
+Tiffany, are you going to pursue this with this Deep Sky? We'll call him.
 
 [00:40:58] Tiffany Brendt:  
 I will be speaking with him tomorrow morning for a thing.
@@ -1040,10 +1040,10 @@ Art, we're talking the mother of all class action lawsuits, and I'm not kidding.
 Well, then you're probably also in the middle of the mother of all dangerous situations, from my point of view.
 
 [00:41:30] William Thomas:  
-No, we've gone public, and that's the safety. I talked with St. earlier today. We were going to sit on this, and I said it's too hot. We're going to go public, and that really is our safety here. I feel under no physical threat whatsoever.
+No, we've gone public, and that's the safety. I talked with S.T. earlier today. We were going to sit on this, and I said it's too hot. We're going to go public, and that really is our safety here. I feel under no physical threat whatsoever.
 
 [00:41:44] Art Bell:  
-All right. All right. Then I want to thank both of you, Will and Tiffany, and we'll look forward to any further follow up on this. But it's the first person that's ever said anything like that.
+All right. All right. Then I want to thank both of you, Will and Tiffany, and we'll look forward to any further follow-up on this. But it's the first person that's ever said anything like that.
 
 [00:41:55] Tiffany Brendt:  
 Yeah, I've gathered because I could not get any information from anyone else.
@@ -1061,7 +1061,7 @@ Thank you, S.C.
 Thank you.
 
 [00:44:17] Art Bell:  
-In the first hour of this program, you just heard something for the first time. You heard an air traffic control manager at a northeastern facility in the U.S. Courtesy of Tiffany Brendt and William Thomas admit for the first time publicly that what they're doing up there with those chemtrails, it's weather control. That's what he said, folks. In a few moments, we're really going to have an interview. We're really going to. Dr. Bart Kosko, Professor Kosko, is here, and he has written a book called Heaven in a Chip. Heaven in a Chip. Now, what do you suppose that means? Says fuzzy visions of society and science in the digital age. Imagine a world where you could achieve digital immortality in a computer chip. Tell the government how you want it to spend your tax dollars. We'll have to talk about that one. Have a digital intelligent agent as your best friend and your protector from the prying eyes of government and corporations. Design a child, perhaps that is 40 percent yours, 40 percent your spouse's, and 20 percent someone else's. Yes, sir. Millions are lining up, I'm sure, to do that right now. Create new music from Mozart and new art from Michelangelo. View a fetus as only 36 percent alive, while viewing an aging person as only 90 percent dead. Backup your thoughts, your entire brain, on a chip the size of a sugar cube. That's what we're going to be talking about with Professor Kosko in just one moment. If you'll be patient and stay right where you are. Heaven in a chip. Bart Kosko is a professor of electrical engineering at the University of Southern California, where he teaches courses on information science, neural networks, fuzzy logic, digital processing, and where he serves as an elected faculty senator and former director of USC's Signal and Image Processing Institute. Dr. Kosko holds degrees in philosophy, economics, mathematics, electrical engineering, and is an award-winning composer. He is an elected governor of the International Neural Network Society and has chaired and co-chaired several international conferences on neural and fuzzy systems conferences, and is on the editorial board of several scientific and mathematical journals. Dr. Kosko has published over 100 scientific papers. Has published several popular essays in venues from Scientific American to the New York Times. Dr. Kosko is author of the new book Heaven in a Chip, Random House, the international best-selling Fuzzy Thinking, and a novel called Nanotime, a fact-based cyber thriller about what World War III would look like in 2030. Oh yes, we'll ask about that. Dr. Kosko has authored the scientific textbooks Fuzzy Engineering, Neural Networks and Fuzzy Systems, and Neural Networks for Signal Processing, all from Prentice Hall, and the brand new text Intelligent Signal Processing. The latter text reflects the new field of advanced technology that Dr. Kosko has helped found, ISP or intelligent signal processing. Dr. Kosko is also one of the fewer than 1,000 people in the world who wears a cryonics bracelet. Get this, folks, and who holds a cryosuspension contract to take effect upon his death or deanimation, if you will. Hence, he is in the experimental group, while about six billion other people are in the burn or bury control group. Oh my God, of this multi-decade social experiment, Doctor. Oh my! There's a lot of material here. Dr. Kosko is on the scientific advisory board of the Alcor Cryonics Foundation, along with MIT artificial intelligence pioneers, Professor Marvin Minsky, and nanotechnology founders, doctors Eric Drexler and Ralph Merkle. I could talk to you for probably ten shows, Professor. Welcome.
+In the first hour of this program, you just heard something for the first time. You heard an air traffic control manager at a northeastern facility in the U.S., courtesy of Tiffany Brendt and William Thomas, admit for the first time publicly that what they're doing up there with those chemtrails, it's weather control. That's what he said, folks. In a few moments, we're really going to have an interview. We're really going to. Dr. Bart Kosko, Professor Kosko, is here, and he has written a book called Heaven in a Chip. Heaven in a Chip. Now, what do you suppose that means? It says, "Fuzzy Visions of Society and Science in the Digital Age." Imagine a world where you could achieve digital immortality in a computer chip. Tell the government how you want it to spend your tax dollars. We'll have to talk about that one. Have a digital intelligent agent as your best friend and your protector from the prying eyes of government and corporations. Design a child, perhaps that is 40% yours, 40% your spouse's, and 20% someone else's. Yes, sir. Millions are lining up, I'm sure, to do that right now. Create new music from Mozart and new art from Michelangelo. View a fetus as only 36% alive, while viewing an aging person as only 90% dead. Back up your thoughts, your entire brain, on a chip the size of a sugar cube. That's what we're going to be talking about with Professor Kosko in just one moment. If you'll be patient and stay right where you are. Heaven in a Chip. Bart Kosko is a professor of electrical engineering at the University of Southern California, where he teaches courses on information science, neural networks, fuzzy logic, digital processing, and where he serves as an elected faculty senator and former director of USC's Signal and Image Processing Institute. Dr. Kosko holds degrees in philosophy, economics, mathematics, electrical engineering, and is an award-winning composer. He is an elected governor of the International Neural Network Society and has chaired and co-chaired several international conferences on neural and fuzzy systems conferences, and is on the editorial board of several scientific and mathematical journals. Dr. Kosko has published over 100 scientific papers. Has published several popular essays in venues from Scientific American to the New York Times. Dr. Kosko is author of the new book Heaven in a Chip, Random House, the international best-selling Fuzzy Thinking, and a novel called Nanotime, a fact-based cyber thriller about what World War III would look like in 2030. Oh yes, we'll ask about that. Dr. Kosko has authored the scientific textbooks Fuzzy Engineering, Neural Networks and Fuzzy Systems, and Neural Networks for Signal Processing, all from Prentice Hall, and the brand new text Intelligent Signal Processing. The latter text reflects the new field of advanced technology that Dr. Kosko has helped found, ISP or intelligent signal processing. Dr. Kosko is also one of the fewer than 1,000 people in the world who wears a cryonics bracelet. Get this, folks, and who holds a cryosuspension contract to take effect upon his death or deanimation, if you will. Hence, he is in the experimental group, while about six billion other people are in the burn or bury control group. Oh my God, of this multi-decade social experiment, Doctor. Oh my! There's a lot of material here. Dr. Kosko is on the scientific advisory board of the Alcor Cryonics Foundation, along with MIT artificial intelligence pioneers, Professor Marvin Minsky, and nanotechnology founders, doctors Eric Drexler and Ralph Merkle. I could talk to you for probably ten shows, Professor. Welcome.
 
 [00:49:09] Bart Kosko:  
 Welcome. Good to be here.
@@ -1073,7 +1073,7 @@ We have a little bit of a hum on this phone line. It sounds like. Are you? Do yo
 I can't locate it.
 
 [00:49:25] Art Bell:  
-All right. Okay. Well, we can live with it. It's very low level. I don't even know where to start with you. There is so much here. I guess, heaven in a chip. There are a lot of things I want to talk to you about, but heaven in a chip. And well, no, let's start here. Would you explain to the audience so that they can understand it? Is it possible? What is fuzzy logic?
+All right. Okay. Well, we can live with it. It's very low level. I don't even know where to start with you. There is so much here. I guess, Heaven in a Chip. There are a lot of things I want to talk to you about, but Heaven in a Chip. And well, no, let's start here. Would you explain to the audience so that they can understand it? Is it possible? What is fuzzy logic?
 
 [00:49:50] Bart Kosko:  
 Fuzzy logic is reasoning with shades of gray. So, for example, you were talking earlier about the airspace. Just where does the sky end and space begin? That's not at all clear. Where does life begin and end? And a non-fuzzy example, something that's artificially black and white, is when you suddenly become an adult at the first second of your 18th birthday. And what you find is the minute you get outside of mathematics or politics, where people, in effect, artificially draw lines, everything's fuzzy. All air is cool and not cool to some degree. It's everything is gray to that extent. And what we've tried to do is to endow computers with that same property. A lot of what makes us intelligent is our ability to work with constant uncertainty and imperfect situations and understandings. And we've been packing that bit by bit into computer chips and putting those chips initially into gadgets. And most people listening are using fuzzy logic in their car. A typical car has over 100 computer chips. It's very easy, or to program some of those chips to an automatic transmission to help with the process, especially shifting while going downhill, changing gears, or the control of the carburetor, or if you have a camcorder, there's a fuzzy, smart little device in there that's taken a lot of experts from experts' expertise from experts in Japan and packed that into the chip so that it adjusts the autofocus for you, or your microwave oven, or hundreds of other gadgets from washing machines.
@@ -1082,7 +1082,7 @@ Fuzzy logic is reasoning with shades of gray. So, for example, you were talking 
 Doctor, in a digital sense, everything's a zero or a one. Correct. In what way does fuzzy logic? In what way does it function in any different way than that?
 
 [00:51:33] Bart Kosko:  
-Well, you raise the fundamental tension. It does capture the idea of something analog between zero and one, and yet the math of fuzzy logic is black and white. And because of that, that was sort of the breakthrough. Once we figured out the math using black and white tools, then we could upload it into chips and build all kind of systems. Let me just continue from it. This ranges not just to every electronics gadget almost that comes out of Japan or Korea, and a few of them from here. The GM Saturn has it in the transmission. The new VW Bug has its transmission. They don't advertise in this country the word fuzzy. It's still seen as a pejorative term.
+Well, you raise the fundamental tension. It does capture the idea of something analog between zero and one, and yet the math of fuzzy logic is black and white. And because of that, that was sort of the breakthrough. Once we figured out the math using black and white tools, then we could upload it into chips and build all kinds of systems. And let me just continue for a minute. This ranges not just to every electronics gadget almost that comes out of Japan or Korea, and a few of them from here. The GM Saturn has it in the transmission. The new VW Bug has it in the transmission. They don't advertise in this country the word fuzzy. It's still seen as a pejorative term.
 
 [00:52:08] Art Bell:  
 Sure.
@@ -1094,7 +1094,7 @@ But in Germany, for example, this is used in very large scale signal and systems
 All right. So in other words, instead of a zero or a one, two absolutely defined states, you're talking about sometimes a 0.5, a 0.4, a 0.7, even gradients in between those.
 
 [00:52:36] Bart Kosko:  
-Right. For example, if we had an air conditioner that had a rule under the form if the air is cool, then set the motor speed to slow. Well, anytime you take an air measurement, it's cool to some degree, and that's always changing. Every measurement is an exception to some degree of the rule, and so this is smoothly mapping those partially cool measurements into smoothly changing control outputs. Instead of something being all or none, black or white, exactly cool within the range, say, of 65 degrees Fahrenheit to 70 degrees Fahrenheit, it smooths out the rough edges. And by then, combining lots of knowledge like that, it's very easy to represent mathematically and in a computer. And by the way, these computers are digital computers. That's what's neat about this. We use binary logic to capture gray reasoning. We can boost the machine IQ of gadgets, and now you know. Ultimately, we talked about what we mentioned World War III, all the way up to smart weapons and so forth.
+Right. For example, if we had an air conditioner that had a rule in it of the form, "If the air is cool, then set the motor speed to slow." Well, anytime you take an air measurement, it's cool to some degree, and that's always changing. Every measurement is an exception to some degree of the rule, and so this is smoothly mapping those partially cool measurements into smoothly changing control outputs. Instead of something being all or none, black or white, exactly cool within the range, say, of 65 degrees Fahrenheit to 70 degrees Fahrenheit, it smooths out the rough edges. And by then, combining lots of knowledge like that, it's very easy to represent mathematically and in a computer. And by the way, these computers are digital computers. That's what's neat about this. We use binary logic to capture gray reasoning. We can boost the machine IQ of gadgets, and now you know. Ultimately, we talked about what we mentioned World War III, all the way up to smart weapons and so forth.
 
 [00:53:27] Art Bell:  
 You know, I read an article from the BBC the other day that stated it may be a bit premature, but it said the first biological computer was born the other day, and they claimed to be using leeches, you know, the leeches, lousy little leeches, to compute. And they showed this jar full of leeches. It's a disgusting thing to think about, but are they on to something with that direction of development with biological?
@@ -1106,25 +1106,25 @@ They certainly are. That's touching on the sister technology of fuzzy systems, a
 Interesting coincidence.
 
 [00:54:43] Bart Kosko:  
-Yeah, and I think it's just that, but nevertheless, it's a big number. And by the way, each of those neurons-and I think we want to talk about this later-each of those neurons in your brain emits ones and zeros, in effect, but is connected on average to ten thousand others. And just imagine what's going on your head right now. You've got a hundred billion neurons emitting almost random ones and zeros, and sending that to ten thousand other neurons. You're talking quadrillions of signals propagating around there, without any central clock, without any kind of government, in effect, running everything. Somehow, this wonderful device has figured out how to self-organize.
+Yeah, and I think it's just that, but nevertheless, it's a big number. And by the way, each of those neurons-and I think we want to talk about this later-each of those neurons in your brain emits ones and zeros, in effect, but is connected on average to 10,000 others. And just imagine what's going on your head right now. You've got a hundred billion neurons emitting almost random ones and zeros, and sending that to 10,000 other neurons. You're talking quadrillions of signals propagating around there, without any central clock, without any kind of government, in effect, running everything. Somehow, this wonderful device has figured out how to self-organize.
 
 [00:55:16] Art Bell:  
 Professor, what's my clock speed?
 
 [00:55:19] Bart Kosko:  
-That's a good question. And actually, no, I had mine measured recently. I had a problem with my hand, and there's experiments, and what they do is they shock the heck out of you, poking various nerve fibers, and then major looking at the waveform that pops out, and as you know, most people propagate signals at about 40 or 50 meters per second, and that's the classic explanation why if you're at ground zero at a nuclear burst, you'll never know it because the wires will melt before it gets to your brain.
+That's a good question. And actually, no, I had mine measured recently. I had a problem with my hand, and there's experiments, and what they do is they shock the heck out of you, poking various nerve fibers, and then measure it, looking at the waveform that pops out, and as you know, most people propagate signals at about 40 or 50 meters per second, and that's the classic explanation why if you're at ground zero at a nuclear burst, you'll never know it because the wires will melt before it gets to your brain.
 
 [00:55:43] Art Bell:  
 Yeah, that's pretty slow, huh?
 
 [00:55:44] Bart Kosko:  
-Pretty slow, actually. I mean, it's good enough for biological work. But it's nowhere near
+Pretty slow, actually. I mean, it's good enough for biological work.
 
 [00:55:49] Art Bell:  
-A Pentium.
+But it's nowhere near a Pentium.
 
 [00:55:50] Bart Kosko:  
-Nowhere near the Pentium would be sleeping constantly, waiting for new signals to come in at that rate.
+Nowhere near it. The Pentium would be sleeping constantly, waiting for new signals to come in at that rate.
 
 [00:55:57] Art Bell:  
 Ha! So how is it going to be profitable for scientists to be using organic material to compute if the neurons communicate so slowly?
@@ -1142,25 +1142,25 @@ Correct.
 Absolutely amazing.
 
 [00:56:42] Bart Kosko:  
-Now that's the tough job, though, Art, of grafting chips to flesh and vice versa. And as of course the flesh is fixed, and we're figuring it out every day. But the chips, every 18 months, thanks to Moore's law, doubling in capacity and basically falling in price. And so a lot of these schemes, mathematically and otherwise, that we've worked out in the last 20 years that were not feasible before, thanks to Moore's law, either are feasible now or soon will be, and in effect, computer processing is becoming free.
+Now that's the tough job, though, Art, of grafting chips to flesh and vice versa. And as of course the flesh is fixed, and we're figuring it out every day. But the chips, every 18 months, thanks to Moore's law, are doubling in capacity and basically falling in price. And so a lot of these schemes, mathematically and otherwise, that we've worked out in the last 20 years that were not feasible before, thanks to Moore's law, either are feasible now or soon will be, and in effect, computer processing is becoming free.
 
 [00:57:11] Art Bell:  
-So then, excuse me, for no other reason then that eventually the machines and the humans are going to cojoin, you're going to want to begin working with the neurons very quickly.
+So then, excuse me, for no other reason than that eventually the machines and the humans are going to cojoin, you're going to want to begin working with the neurons very quickly.
 
 [00:57:23] Bart Kosko:  
-Right. I think the way to see that is to refer to the humans as a bio machine, and a bio processor, and that's what we are. Extremely sophisticated, but we're starting to figure it out, and with that comes a change to many concepts, from legal ones right down to religious ones.
+Right. I think the way to see that is to refer to the humans as a biomachine, and a bioprocessor, and that's what we are. Extremely sophisticated, but we're starting to figure it out, and with that comes a change to many concepts, from legal ones right down to religious ones.
 
 [00:57:39] Art Bell:  
 Well, we'll get to those inevitably, but what a jump from what we're discussing right now to a day, how far away? When you might actually be able to, in effect, and when you talk about digital immortality, I'm assuming that you're contemplating the possibility of downloading the contents of a human brain, either into a machine or another human being.
 
 [00:58:07] Bart Kosko:  
-That's right. First off, I would use get the preposition. I'd use uploading, but we would upload from a brain, which is a computer made of three pounds of meat, to a different kind of brain made of a more durable material. Think of it as your brain playing musical tunes right now on a very classical and sloppy instrument, and shooting it over to a synthesizer, something that can play far more, play the same music, play it in different ways, and it doesn't need sleep or blood sugar.
+That's right. First off, I would use, to get the preposition, I'd use "uploading", but we would upload from a brain, which is a computer made of three pounds of meat, to a different kind of brain made of a more durable material. Think of it as your brain playing musical tunes right now on a very classical and sloppy instrument, and shooting it over to a synthesizer, something that can play far more, play the same music, play it in different ways, and it doesn't need sleep or blood sugar.
 
 [00:58:33] Art Bell:  
 Right.
 
 [00:58:35] Bart Kosko:  
-So that's the basic idea. But long before that, Art, is what you're starting to see now, and that is the gradual parts replacement. Initially, with people who needed the most, people who are blind, we have cochlear implants now, and ultimately to help Alzheimer's patients and others. But several of the claims of religion and others to give sight to those who are blinded and to raise the poor, we're achieving now through science.
+So that's the basic idea. But long before that, Art, is what you're starting to see now, and that is the gradual parts replacement. Initially, with people who need it the most, people who are blind, we have cochlear implants now, and ultimately to help Alzheimer's patients and others. But several of the claims of religion and others to give sight to those who are blinded and to raise the poor, we're achieving now through science.
 
 [00:58:58] Art Bell:  
 Doctor, sticking with it for a second because it fascinates me so. How much storage would you imagine that it would take to contain the contents of a human brain?
@@ -1172,7 +1172,7 @@ Good question. There've been a lot of estimates of that. I give over this in det
 Right.
 
 [00:59:21] Bart Kosko:  
-But the usual answer is about a billion billion bits or something that effect. And the way to think about that is it would take a computer chip today the size of a good large building to replicate the sheer processing power of your brain. We simply can't do it. But every 18 months you cut that in two, so that by the year now maybe 2015, 2020 somewhere thereabouts a computer the size of a sugar cube equals your brain, and forever thereafter greatly outstrips it. And that doesn't mean you can just plug it in, of course. That's the tough job of working out the porting technology.
+But the usual answer is about a billion billion bits or something to that effect. And the way to think about that is it would take a computer chip today the size of a good large building to replicate the sheer processing power of your brain. We simply can't do it. But every 18 months you cut that in two, so that by the year now maybe 2015, 2020 somewhere thereabouts a computer the size of a sugar cube equals your brain, and forever thereafter greatly outstrips it. And that doesn't mean you can just plug it in, of course. That's the tough job of working out the porting technology.
 
 [00:59:53] Art Bell:  
 Right.
@@ -1184,7 +1184,7 @@ But it does mean, in effect, a wink of a technological eye to just you know, it'
 But, Doctor, the entire contents of a human brain-if that were-and I understand that we're doubling speeds and the amount of storage exponentially increasing and getting cheaper-and it's incredible what's going on out there. So, one could imagine that one day it would be possible if you transferred the contents of a human brain to a machine. And it was stored, would it continue to contain the emotions, the feelings, the memories, the everything of the person that had been uploaded?
 
 [01:00:40] Bart Kosko:  
-The answer is yes, and there's several reasons why. But there's a mathematical one. Of course, I'm not going to prove theorems on the air, but it's a theorem, it's a fact, mathematics, that both neural systems and fuzzy systems are what we call universal approximators. That is, any curve you could draw that wiggles in any imaginable way, in ways that human beings cannot imagine, these systems can, in theory, always approximate if they have enough neurons or rules. So, in principle, your brain is like a surface with trillions of bumps in it, a real complicated mathematical surface, and we can do a real good job of approximating. Maybe not getting all the bumps in there at first, but eventually we can. So we know in theory we can do that, and we're creeping up on it. First, we do simple surfaces with just a few bumps, but we're getting more bumps all the time as the computer power gets cheaper and cheaper. That's the first question.
+The answer is yes, and there's several reasons why. But there's a mathematical one. Of course, I'm not going to prove theorems on the air, but it's a theorem, it's a fact, mathematics, that both neural systems and fuzzy systems are what we call universal approximators. That is, any curve you could draw that wiggles in any imaginable way, in ways that human beings cannot imagine, these systems can, in theory, always approximate if they have enough neurons or rules. So, in principle, your brain is like a surface with trillions of bumps in it, a real complicated mathematical surface, and we can do a real good job of approximating it. Maybe not getting all the bumps in there at first, but eventually we can. So we know in theory we can do that, and we're creeping up on it. First, we do simple surfaces with just a few bumps, but we're getting more bumps all the time as the computer power gets cheaper and cheaper. That's the first question.
 
 [01:01:27] Art Bell:  
 Well, now if you did the all right,
@@ -1214,7 +1214,7 @@ So then, a lot of people now living will live to experience this.
 No question about that. But that doesn't mean that you could just open the brain and shove it in like the Frankenstein monster.
 
 [01:05:33] Art Bell:  
-Well, I know we're going to need a big connector. But correct. But one would presume that the technologies would proceed along, and probably we would be able to. Let's say we did upload my brain into a machine. Would I? Would I be conscious inside that machine in the same sense that I'm conscious right now? Theoretically. And
+Well, I know we're going to need a big connector. But correct. But one would presume that the technologies would proceed along, and probably we would be able to. Let's say we did upload my brain into a machine. Would I? Would I be conscious inside that machine in the same sense that I'm conscious right now? Theoretically. And-
 
 [01:05:56] Bart Kosko:  
 I think the answer is yes. As I said before the break, the real reason is your notion of self is really a kind of delicately sustained illusion, and we can continue that illusion. But you're touching on something else, so a little trickier. What if I am living now in a brain, and I want to get to the chip? Does the me in the brain die and then wake up in a chip? And how do I know it's the same person in the chip?
@@ -1259,7 +1259,7 @@ The cheapest computer has a backup, and so as you back up, would you like just t
 I don't know. I probably wouldn't go for the last year or two, but there would be segments. Yes, I pick out segments and I'd say let's have a look at it.
 
 [01:08:17] Bart Kosko:  
-Wouldn't it be fun just to relive the best moments and the worst moments of your life in very vivid will?
+Wouldn't it be fun just to relive the best moments and the worst moments of your life and vary that at will?
 
 [01:08:22] Art Bell:  
 Oh yes.
@@ -1271,7 +1271,7 @@ And relive it, Art, not just like watching on a screen, which is sort of a poor 
 You are there.
 
 [01:08:34] Bart Kosko:  
-You are there. Let me tell you what we're really getting at here. We're trying to exorcise a little demon, a little thing called the homunculus, the little man who sits behind the screen in the brain pulling the levers, just like in the movie, by the way, Men in Black, which parodied that idea very well. And here's the way to think about that. If you eat an apple, I ask you, why did you eat that apple? And you say, I wanted to. Fine. Why did you want to? Because my will wanted to. Okay. Here's where it gets difficult. Okay. Why did your will want to? There's really no good answer at that point, and this reveals the fiction. There's no little Art sitting inside the brain pulling the levers. It's much more complicated. What there is is something like the United Nations, or something like a whole bunch of warring, competing neural circuits that are fighting for control. For example, if you look at an image, and in the image is an apple. I say, all right, look at the apple. You can focus your attention somehow that you can't explain on that apple. Now we can explain that now mathematically. We have tools that show how that selective attention works. There's some neurons in the thalamus that seem to line up and create a false sense of searchlight for the illusion. We can replicate those kinds of things.
+You are there. Let me tell you what we're really getting at here. We're trying to exorcise a little demon, a little thing called the homunculus, the little man who sits behind the screen in the brain pulling the levers, just like in the movie, by the way, Men in Black, which parodied that idea very well. And here's the way to think about that. If you eat an apple, I ask you, "Why did you eat that apple?" And you say, "I wanted to." Fine. "Why did you want to?" "Because my will wanted to." Okay. Here's where it gets difficult. Okay. Why did your will want to? There's really no good answer at that point, and this reveals the fiction. There's no little Art sitting inside the brain pulling the levers. It's much more complicated. What there is is something like the United Nations, or something like a whole bunch of warring, competing neural circuits that are fighting for control. For example, if you look at an image, and in the image is an apple. I say, "All right, look at the apple." You can focus your attention somehow that you can't explain on that apple. Now we can explain that now mathematically. We have tools that show how that selective attention works. There's some neurons in the thalamus that seem to line up and create a false sense of searchlight for the illusion. We can replicate those kinds of things.
 
 [01:09:39] Art Bell:  
 Oh my.
@@ -1289,7 +1289,7 @@ We cannot have it both ways. We cannot enjoy the wonderful advances in science a
 How do you really know that that will end up being true? How do you really know that if you download bit by bit or collectively, my entire brain that you really have the emotional me, the real me, all of me?
 
 [01:10:21] Bart Kosko:  
-Well, again, I can work out the math of why glass breaks when I shatter it, but technically, I have to break the glass each time to test that hypothesis. We don't know until you actually do it, of course. But you can make some very good, reasoned guesses. But I want to stress the neural systems we work with, the fuzzy systems we work with, both obey the wonderful property of universal approximation. They, in theory, could do anything. That's presumably why nature stumbled upon these devices, and is developing ways we're still trying to figure out. We work with the simplest; just four or five neurons can often recognize very complex arrays of patterns. And again, you have over a hundred billion working in your brain that have been tuned for millions of years through your ancestors. So we have a much better sense that with that kind of computational power, the distributed parallel neural power that everybody has in their brain, and not just in the brain, just what you have in your big toe is pretty impressive, and your spine is very impressive, that you're able to approximate a lot of things. By the way, a lot of things that we can't right now imagine the true capabilities of human mind. If you look at it mathematically, are beyond comprehension.
+Well, again, I can work out the math of why glass breaks when I shatter it, but technically, I have to break the glass each time to test that hypothesis. We don't know until you actually do it, of course. But you can make some very good, reasoned guesses. But I want to stress the neural systems we work with, the fuzzy systems we work with, both obey the wonderful property of universal approximation. They, in theory, could do anything. That's presumably why nature stumbled upon these devices, and is developing ways we're still trying to figure out. We work with the simplest; just four or five neurons can often recognize very complex arrays of patterns. And again, you have over a hundred billion working in your brain that have been tuned for millions of years through your ancestors. So we have a much better sense that with that kind of computational power, the distributed parallel neural power that everybody has in their brain, and not just in the brain, just what you have in your big toe is pretty impressive, and your spine is very impressive, that you're able to approximate a lot of things. By the way, a lot of things that we can't right now imagine. The true capabilities of the human mind, if you look at it mathematically, are beyond comprehension.
 
 [01:11:28] Art Bell:  
 It brings up another really interesting possibility. If I can be uploaded to a machine or even another human brain, then why would it not be possible to virtually record or upload the experiences of another person? Let's say somebody who does the idiotic, crazy, insane Eco-Challenge. I don't know if you've seen any of that stuff. These people torture themselves to death. And have me experience every minute of that Eco-Challenge.
@@ -1301,13 +1301,13 @@ You're touching on something a lot of us expect that someday we won't live to se
 Oh, it's much more than that. It's so much more than that. Why wouldn't? Why shouldn't we be afraid, scared to death of that? Because that kind of available reality. I mean, they talk about reality TV. This would be actually being there, doing it, feeling every cut, every bruise, every bit of pain, every everything that person experienced. That would be so overwhelming and so encompassing that it would be tempting to forego life for one extreme experience after another.
 
 [01:12:52] Bart Kosko:  
-Well, again, if you jump there first, in the same way, can you imagine, Art, a hundred years ago telling someone we're going to have two hundred people flying through the sky in metal boats? I mean, they'd say, "Are you kidding? I'd be terrified to do that." And we couldn't imagine society now without it. But if you get their degrees, I think you'll find it'll be a popular form of entertainment. There's something else going on here too, and it has.
+Well, again, if you jump there first, in the same way, can you imagine, Art, a hundred years ago telling someone we're going to have 200 people flying through the sky in metal boats? I mean, they'd say, "Are you kidding? I'd be terrified to do that." And we couldn't imagine society now without it. But if you get there by degrees, I think you'll find it'll be a popular form of entertainment. There's something else going on here too, and it has.
 
 [01:13:11] Art Bell:  
 We've got a problem now, doctor, with people watching five hours of television a day. If you offered them this, you would be offering them something that would be better than life.
 
 [01:13:22] Bart Kosko:  
-Well, I think in the end, Art, that life is going to turn out to be grist for our imaginative mill. We take the sensations of us and others in the past, and random number generators to create more. But if we look at the real set of mathematical possibilities that even our humble brains could experience, we haven't sampled a fraction of a fraction percent of it. There's a lot of sensations and patterns out there to think about and do that we haven't imagined. But no doubt, entire sense modalities. In fact, if you just took the human genome and looked at the mathematical possibilities, what we know of the genome now about 30,000 genes, and the ways built up out of amino acids, you could construct creatures consistent with that that what you would think are bug eyed monsters from out of space, but still compatible with the human genome. There's so much potential combinatorially when you're playing with this many elements.
+Well, I think in the end, Art, that life is going to turn out to be grist for our imaginative mill. We take the sensations of us and others in the past, and random number generators to create more. But if we look at the real set of mathematical possibilities that even our humble brains could experience, we haven't sampled a fraction of a fraction percent of it. There's a lot of sensations and patterns out there to think about and do that we haven't imagined. But no doubt, entire sense modalities. In fact, if you just took the human genome and looked at the mathematical possibilities, what we know of the genome now about 30,000 genes, and the way it's built up out of amino acids, you could construct creatures consistent with that that you would think are bug-eyed monsters from out of space, but still compatible with the human genome. There's so much potential combinatorially when you're playing with this many elements.
 
 [01:14:11] Art Bell:  
 If you create something of that sort, why would it not imagine us as simply a bunch of pests, intellectual dullards that would be better? I don't know, serving them in their needs, whether it be electricity or whatever it might be.
@@ -1331,7 +1331,7 @@ A small subset of them, but yes.
 Yes. So, how does that not, in effect, destroy society as we have always known it and loved it and hated it? Or would you say it will do that and it'll be a better place?
 
 [01:15:39] Bart Kosko:  
-Again, the word " destroy" is pretty strong, aren't I? Think if you were to take a snapshot of a hundred years from now, I think we would all say, "My God, people want to live in that," and that's probably been true for the last hundred years, the last five hundred years. Any given hundred-year snapshot is going to be much more intense in the next, given these rapid rates of change. But getting there by degrees, I think we'll not only get there, I think people will be standing in line to get there. I think it'll be such a rich experience. Just the idea of conquering death and disease itself should be enough. It may make us all into couch potatoes of the worst kind. I mean, one of the classic problems in philosophy is called the brain in a vat problem. How can you prove that you right now aren't a brain sitting in a vat of fluid somewhere, very much like brought out in the movie Matrix? And technically, you can't.
+Again, the word "destroy" is pretty strong, right? I think if you were to take a snapshot of a hundred years from now, I think we would all say, "My God, people want to live in that," and that's probably been true for the last hundred years, the last 500 years. Any given hundred-year snapshot is going to be much more intense in the next, given these rapid rates of change. But getting there by degrees, I think we'll not only get there, I think people will be standing in line to get there. I think it'll be such a rich experience. Just the idea of conquering death and disease itself should be enough. It may make us all into couch potatoes of the worst kind. I mean, one of the classic problems in philosophy is called the brain in a vat problem. How can you prove that you right now aren't a brain sitting in a vat of fluid somewhere, very much like brought out in the movie Matrix? And technically, you can't.
 
 [01:16:24] Art Bell:  
 Technically, I can't. You're right.
@@ -1364,7 +1364,7 @@ Professor, are you going to have your entire body frozen or just?
 I happen to be one of those, Art. I'm an all body kind of guy.
 
 [01:18:41] Art Bell:  
-I know there's a choice. Either the head or the body
+I know there's a choice. Either the head or the body-
 
 [01:18:43] Bart Kosko:  
 And the neural suspension of the head is much better, and I recommend it to the interested listener. For a relatively small sum, Art, each month, you can set that money aside that you would otherwise spend on the movies, and it goes to an insurance policy that upon your death pays Alcor, the cryonics outfit, to suspend you. It's not a big deal. The liquid nitrogen is cheap, and you do time in a bottle at minus 320 degrees Fahrenheit, where there's no change. If you have to wait 50 years or 500, it really makes no difference.
@@ -1385,7 +1385,7 @@ Exactly, rolling black, and earthquakes are a big issue. That's why if you're al
 Aha. Oh, good move. So you will- your entire body is going to be preserved cryogenically. Right.
 
 [01:19:32] Bart Kosko:  
-First, you're pumped with antifreeze, of glycerin, and
+First, you're pumped with antifreeze, of glycerin, and-
 
 [01:19:35] Art Bell:  
 Antifreeze.
@@ -1406,10 +1406,10 @@ Hi, yeah, yeah, doctor. I guess I ought to ask. You don't have to answer about y
 But why is that, Art? They go to sleep.
 
 [01:20:25] Art Bell:  
-Well, because in their opinion, when they die, they have something called a soul, which goes then through a natural transition to possibly another dimension to somewhere else where consciousness continues. To which
+Well, because in their opinion, when they die, they have something called a soul, which goes then through a natural transition to possibly another dimension to somewhere else where consciousness continues. To which-
 
 [01:20:41] Bart Kosko:  
-Art, when they go to
+Art, when they go to-
 
 [01:20:41] Art Bell:  
 Which you say what?
@@ -1427,7 +1427,13 @@ Another thing: many surgeries now are such that the body is emptied of blood and
 I saw the 60 Minutes.
 
 [01:20:56] Bart Kosko:  
-Exactly, this is a good example. And you're according the old definitions, you're dead. But of course, we can bring that back to life. Where'd the soul go? In that case, where'd the soul go? The era of the soul arguments go back to our ancient natural language. And a good way to, I think, put this notion in perspective is someone's looking at your watch, looking at a time handle. Suddenly it stops, and I say, "Oh, where'd the motion go?" No, no, no. It's just a matter of energy and gears. In fact, there are very religious people in cryonic suspension now, and are signed up for it. I mean, it's in theory compatible with. But you're right; on its face, it does seem to fly in the face of these earlier supernatural notions about ghosts and machines.
+Exactly, this is a good example. And you're- according to the old definitions, you're dead. But of course, we can bring that back to life. Where'd the soul go in that case?
+
+[01:21:02] Art Bell:  
+Where'd the soul go?
+
+[01:21:03] Bart Kosko:  
+The era of the soul arguments go back to our ancient natural language. And a good way to, I think, put this notion in perspective is someone's looking at your watch, looking at a time handle. Suddenly it stops, and I say, "Oh, where'd the motion go?" No, no, no. It's just a matter of energy and gears. In fact, there are very religious people in cryonic suspension now, and are signed up for it. I mean, it's in theory compatible with it. But you're right; on its face, it does seem to fly in the face of these earlier supernatural notions about ghosts and machines.
 
 [01:21:32] Art Bell:  
 Out of curiosity, Professor, when these people agree to be frozen as very religious people, Christians, whatever, where did they think their soul would be while they were cryogenically frozen? And when they were are retrieved, if that ever becomes possible, where do they think their soul will be then?
@@ -1445,7 +1451,7 @@ These are faith issues.
 Those, yes, yes. Those people of great faith who are frozen right now, aren't they sort of hypocritical in a way?
 
 [01:22:04] Bart Kosko:  
-I'm not convinced of that. I mean, if we think about those sci-fi movies we used to like from the '60s and '70s, be it Planet of the Apes, when Charlton Heston wakes up from cryonic, a form of cryonic suspension, or those unlucky scientists frozen and killed by HAL the computer in 2001, now there didn't seem any major problems about their soul. It was a form of sleep, and so is this. We simply stop the motion. Here's a little way to think about it. We have different scales of time, of course. And right now, you and I are thinking in very slow neural time. You mentioned this before the break. If you're on a chip time, 30 seconds of our slow neural time can be many, many hundreds or even thousands of years. So time's an issue. But if you're on quantum time, we're talking issues at 10 to the minus 43. In a quantum episode, where'd your soul go? You and I are suspended robots during that period of time. I don't think the old supernatural notion of soul has been sufficiently well worked out to handle that. Nor can it address the problem of how can something that has no senses enjoy the claimed senses of heaven, like eating grapes. We can deal with all those problems in the digital domain.
+I'm not convinced of that. I mean, if we think about those sci-fi movies we used to like from the '60s and '70s, be it Planet of the Apes, when Charlton Heston wakes up from cryonic suspension, a form of cryonic suspension, or those unlucky scientists frozen and killed by HAL the computer in 2001, now there didn't seem any major problems about their soul. It was a form of sleep, and so is this. We simply stop the motion. Here's a little way to think about it. We have different scales of time, of course. And right now, you and I are thinking in very slow neural time. You mentioned this before the break. If you're on a chip time, 30 seconds of our slow neural time can be many, many hundreds or even thousands of years. So time's an issue. But if you're on quantum time, we're talking issues at 10 to the minus 43. In a quantum episode, where'd your soul go? You and I are suspended robots during that period of time. I don't think the old supernatural notion of soul has been sufficiently well worked out to handle that. Nor can it address the problem of how can something that has no senses enjoy the claimed senses of heaven, like eating grapes. We can deal with all those problems in the digital domain.
 
 [01:23:08] Art Bell:  
 You could even convince a machine that here have a grape, enjoy it.
@@ -1454,7 +1460,7 @@ You could even convince a machine that here have a grape, enjoy it.
 Again, I'd stress, Art, that if aliens came now and looked at us, they would say, "What are these two machines talking about to each other?" They are machines. Ultimately, they're energy and gears.
 
 [01:23:22] Art Bell:  
-That's very interesting. We've got a break here at the top of the hour, Doctor. Hold on. Remember, I think it was Doctor Kosko I asked. Wouldn't they? No, no, no. It was. I know who it was. It was Seth Shostak of SETI, and I said, Doctor Shostak, isn't it likely that the first beings we will encounter, the first extraterrestrials, are going to be machines? Asked him for the first time ever that question last time he was on, and he said, "Absolutely. The odds are very high indeed. They will be machines."
+That's very interesting. We've got a break here at the top of the hour, Doctor. Hold on. Remember, I think it was Doctor Kosko I asked. Wouldn't they? No, no, no. It was. I know who it was. It was Seth Shostak of SETI, and I said, "Doctor Shostak, isn't it likely that the first beings we will encounter, the first extraterrestrials, are going to be machines?" Asked him for the first time ever that question last time he was on, and he said, "Absolutely. The odds are very high indeed. They will be machines."
 
 [01:25:56] Art Bell:  
 A prophetic song, I imagine so. We'll ask in a moment. My guest is Professor Bart Kosko. All kinds of education, all kinds of experience in the areas that we're talking about, fuzzy logic. What's coming? Very well credentialed, and he'll be right back. Once again, Professor Bart Kosko, Professor, does that song sound perhaps a little prophetic to you?
@@ -1481,7 +1487,7 @@ This obviously would have application for, let's say, when the when all of this 
 Absolutely.
 
 [01:28:21] Art Bell:  
-So the people who are going to be able to afford this sort of thing are going to be the very well off in our country. How would you imagine them doing it? In other words, somehow we picture an old guy on his deathbed, the last throes, and you're going to upload his brain. Well, what you're going to get is is what there is, and that's kind of a degraded brain at that point, isn't it?
+So the people who are going to be able to afford this sort of thing are going to be the very well off in our country. How would you imagine them doing it? In other words, somehow we picture an old guy on his deathbed, the last throes, and you're going to upload his brain. Well, what you're going to get is what there is, and that's kind of a degraded brain at that point, isn't it?
 
 [01:28:43] Bart Kosko:  
 It raises a real question about when is it an optimal time to die or upload. But the nature on this score of cryonics is what we call computer science a push down stack. Remember those trays? You put one on top, and it pushes down the whole stack.
@@ -1502,10 +1508,10 @@ You know the case.
 I know the case very well. It made national headlines.
 
 [01:29:11] Bart Kosko:  
-Right, and even inspired an episode of L.A. Law that turned out far more favorably than it worked out in real L.A. Law. But his case-he's a mathematician-was he? He said, "Look, I don't want to wait till I'm dead and possibly autopsy, which would destroy the whole thing. I want to be frozen now." And the government wouldn't allow that. And fortunately for him, his tumor was-and I understand still is-in remission, but could come back at any point.
+Right, and even inspired an episode of L.A. Law that turned out far more favorably than it worked out in real L.A. Law. But his case - he's a mathematician - was, he said, "Look, I don't want to wait till I'm dead and possibly autopsy, which would destroy the whole thing. I want to be frozen now." And the government wouldn't allow that. And fortunately for him, his tumor was - and I understand still is - in remission, but could come back at any point.
 
 [01:29:34] Art Bell:  
-You-you know him personally?
+You know him personally?
 
 [01:29:36] Bart Kosko:  
 Professionally, through our.
@@ -1526,7 +1532,7 @@ Absolutely, like a shot. You are your synapses.
 Do you honestly have that much faith in the tech in the cryogenic technology?
 
 [01:29:57] Bart Kosko:  
-Well, it's cryonic technology, by the way. Not so much that I have it in that suspension mechanism. I have faith in science. Now, again, whether it's 50 years or 500, even 5,000, it makes no difference. At minus 320 degrees Fahrenheit, there is no change. Quantum changes barely occur. Time is frozen. This is forward only time travel.
+Well, it's cryonic technology, by the way. Not so much that I have it in that. That's just a suspension mechanism. I have faith in science. Now, again, whether it's 50 years or 500, even 5,000, it makes no difference. At minus 320 degrees Fahrenheit, there is no change. Quantum changes barely occur. Time is frozen. This is forward-only time travel.
 
 [01:30:17] Art Bell:  
 But there is a problem though. I mean, if you keel over with a heart attack in a parking lot somewhere, and it takes them quite a while to get to you, and then transport you to the appointed freezing location, your brain is beginning to turn mush already.
@@ -1562,10 +1568,10 @@ Absolutely. So there's another problem with this. If you want to leave some mone
 Sure,
 
 [01:31:31] Bart Kosko:  
-We don't have that kind of imperpetuity status in this country. The money goes by default to the government after twenty or so years. I believe Liechtenstein and two other countries have that. That's the other issue because part of this is ultimately funded by a pot of money and what are called resurrection bounties to give people incentive to pull you out.
+We don't have that kind of in-perpetuity status in this country. The money goes by default to the government after 20 or so years. I believe Liechtenstein and two other countries have that. That's the other issue because part of this is ultimately funded by a pot of money and what are called resurrection bounties to give people incentive to pull you out.
 
 [01:31:48] Art Bell:  
-Well, I was going to say you could do all this under the table, I suppose, but you really couldn't do these legal things under the table. You'd want some sort of.
+Well, I was going to say you could do all this under the table, I suppose, but you really couldn't do these legal things under the table. You'd want some sort of a title.
 
 [01:31:56] Bart Kosko:  
 We're going to have to readdress all that. Just as now with cloning other things, we have to rethink the nature of conception and offspring. This will happen on the other end of death and resurrection. For example, what if you're a mass murderer and you want to be cryonically suspended? Will they allow that? I don't know.
@@ -1610,7 +1616,7 @@ I've heard that in other issues because it raises a very real question. One issu
 Yes.
 
 [01:34:17] Bart Kosko:  
-And you snip it off, and when it snips off about 50 times or so, that's it. You run out, you die. And the question is, like with Dolly, as I understand it, was does Dolly get a brand new telomerase tape when she's born, when it was born, or is the tape of the mother that was fairly old? And as I understand, the telomerase tape was still in good condition. Of course, it doesn't mean you could overcome these other problems. And there are real issues about creating a creature so quickly in a dish when you might otherwise have nine months in gestation. You know, evolution's had a long time to work out the bugs in that approach. I would think at first you'd have some problems.
+And you snip it off, and when it snips off about 50 times or so, that's it. You run out, you die. And the question is, like with Dolly, as I understand it, was does Dolly get a brand new telomerase tape when she's born, when it was born, or is it the tape of the mother that was fairly old? And as I understand, the telomerase tape was still in good condition. Of course, it doesn't mean you could overcome these other problems. And there are real issues about creating a creature so quickly in a dish when you might otherwise have nine months in gestation. You know, evolution's had a long time to work out the bugs in that approach. I would think at first you'd have some problems.
 
 [01:34:53] Art Bell:  
 How do you feel ethically and morally about pursuing this whole? You obviously, I mean, you're very confident the way you speak. You're very confident. You're very sure. You've taken personal steps. I suppose it's a silly question, but do you have any moral or ethical reservations about this technology proceeding?
@@ -1622,7 +1628,7 @@ Which technology?
 Well, everything we've been discussing, from cloning to eventually down or uploading a human brain, and or those things that'll obviously be in between, many of which arguably will advance and help mankind in many ways. But I mean, as you look down the road in this technology, there are going to be some pretty big moral ethical questions.
 
 [01:35:38] Bart Kosko:  
-There will, and there'll be unforeseen dangers. I don't foresee any major ones at the time, but you never do in advance. But the answer is no. And I think again, a hundred years ago, when life expectancy, you and I, and almost all likely to be dead by now, people would be scared. Are we fiddling with the natural way of things, living to age 70 and 80 on average?
+There will, and there'll be unforeseen dangers. I don't foresee any major ones at the time, but you never do in advance. But the answer is no. And I think again, a hundred years ago, when life expectancy, you and I, in almost all likelihood, would be dead by now, people would be scared. Are we fiddling with the natural way of things, living to age 70 and 80 on average?
 
 [01:35:56] Art Bell:  
 Yes.
@@ -1634,7 +1640,7 @@ I don't think so at all. I don't mind using a toothbrush or driving in a car or 
 If here's a good one then for you. If the there was a process available by which you could upload your brain to some sort of machine until something else was figured out, and you knew you had a brain tumor, we'll make it easy for you here. Would you be prepared to do that today, if you had to?
 
 [01:37:23] Bart Kosko:  
-Use the word reasonable before. And if there were a reasonable expectation that it would work, and if the alternative was the good old, be burned or buried? Then sure. Again, these technologies that have one great thing in their favor that the alternatives are hopeless.
+You used the word "reasonable" before. And if there were a reasonable expectation that it would work, and if the alternative was the good old, be burned or buried? Then sure. Again, these technologies that have one great thing in their favor that the alternatives are hopeless.
 
 [01:37:38] Art Bell:  
 Now, let's get science fictiony, I guess, for a moment. Maybe you can project this. Once the brain was in the machine, would it continue to expand, learn, feel, have emotions?
@@ -1664,13 +1670,13 @@ Brains are remarkably plastic. That's by the way a reason to be careful what you
 How would I find my satisfaction, my emotion? Would I turn from the physical, ultimately, as I was in the machine, to the pure intellectual, finding my happiness, my joy, my satisfaction in the completion of some problem that was put to me? In other words, how would I? How would I?
 
 [01:39:41] Bart Kosko:  
-I think you're envisioning a world of sterile Mr. Spock's walking around. My answer to that is: think about you and I are living in computers right now. Again, they're just sloppy computers made of three pounds of meat. They have the bizarre property of needing sleep. A bump on the head screws them up.
+I think you're envisioning a world of sterile Mr. Spocks walking around. My answer to that is: think about you and I are living in computers right now. Again, they're just sloppy computers made of three pounds of meat. They have the bizarre property of needing sleep. A bump on the head screws them up.
 
 [01:39:55] Art Bell:  
 Yes.
 
 [01:39:55] Bart Kosko:  
-A lot of what you take to be your emotions and changes are simply fluctuations in blood sugar and other things. Of course, strokes can happen. All sorts of strange deteriorations. So I don't think that's fundamentally different. I like to think of it again as the patterns of the mind, like music. And you can, if you want to replay the patterns or the kinds of patterns you have now, you should be able to do that with no problem. You can do vastly more original and more powerful things, beginning with the ability to edit memories at will. First off, having a complete, let's say, another bad property about neurons that we have, all mammals have. Neurons work on a 40-millisecond window. They add up the little pulses flowing in, and that's basically it. And then if nothing comes in, they'll change a synapse. But you really want a 40-millisecond window. That's why we forget everything so quickly. You read a book at night, and you've forgotten 95 percent the next day. This is we call the recency effect, and it's really easy to see mathematically why it happens. It has to with what's called a decay term. But and we know how to deal with that. But you would like, I think, to be able to vary at will. I mean, for example, what we were talking about twenty minutes ago is kind of faded from memory. It's on your tape.
+A lot of what you take to be your emotions and changes are simply fluctuations in blood sugar and other things. Of course, strokes can happen. All sorts of strange deteriorations. So I don't think that's fundamentally different. I like to think of it again as the patterns of the mind, like music. And you can, if you want to replay the patterns or the kinds of patterns you have now, you should be able to do that with no problem. You can do vastly more original and more powerful things, beginning with the ability to edit memories at will. First off, having a complete vivid memory. Let me tell you another bad property about neurons that we have, all mammals have. Neurons work on a 40-millisecond window. They add up the little pulses flowing in, and that's basically it. And then if nothing comes in, they'll change a synapse. But do you really want a 40-millisecond window? That's why we forget everything so quickly. You read a book at night, and you've forgotten 95% the next day. This is what we call the recency effect, and it's really easy to see mathematically why it happens. It has to do with what's called a decay term. But and we know how to deal with that. But you would like, I think, to be able to vary at will. I mean, for example, what we were talking about 20 minutes ago is kind of faded from memory. It's on your tape.
 
 [01:40:57] Art Bell:  
 But so in other words, I might find joy in even heavenly joy in being able to remember everything-
@@ -1703,7 +1709,7 @@ No, no, you never see that.
 And that's really what we're talking about.
 
 [01:42:21] Art Bell:  
-We all know that the jars get mixed up. We've seen it. I'm kidding you. They dropped the brain in a
+We all know that the jars get mixed up. We've seen it. I'm kidding you. They dropped the brain in a-
 
 [01:42:28] Bart Kosko:  
 Slot, I believe.
@@ -1757,7 +1763,7 @@ To, in terms of how we would define God, I think that's absolutely right.
 Yes.
 
 [01:47:36] Bart Kosko:  
-But I think Arthur tried to take that a little further, and the idea that more advanced species will have shed these mortal coils and the constraints that what Arthur is called the tyranny of matter. Sir Arthur, I should say now, the tyranny of matter. And again, if there's a relationship between mass and energy equals m c squared, and a relationship between energy and information, it follows that there's a relationship between information and matter. And here it is. It's something given to us by what's called the Hawking-Bekenstein equation. You can measure the information content of anything, of you, of a book, by throwing it into a black hole and seeing how big the black hole's belly swells. And so the question arises: Can we view the entire world as made of information? And some thoughtful physicists answer that by saying, if we threw the whole universe into a black hole, we would get amount of information that's 10 to the number 120, which roughly is the number of all possible chess games, by the way. And that's what we are worth in this universe, where the bit count is bigger than a googol, which is 10 to the 100. It's 10 to the 120. There is a deep connection between information and matter, and we're exploring it. So one concept that a lot of folks have looked at is what about the idea of the universe as a kind of chip? And now we're turning that around here, seeing the chip can be a kind of universe. And that's ultimately behind the idea.
+But I think Arthur tried to take that a little further, and the idea that more advanced species will have shed these mortal coils and the constraints of what Arthur has called the tyranny of matter. Sir Arthur, I should say now, the tyranny of matter. And again, if there's a relationship between mass and energy equals mc squared, and a relationship between energy and information, it follows that there's a relationship between information and matter. And here it is. It's something given to us by what's called the Hawking-Bekenstein equation. You can measure the information content of anything, of you, of a book, by throwing it into a black hole and seeing how big the black hole's belly swells. And so the question arises: Can we view the entire world as made of information? And some thoughtful physicists answer that by saying, if we threw the whole universe into a black hole, we would get an amount of information that's 10 to the number 120, which roughly is the number of all possible chess games, by the way. And that's what we are worth in this universe, where the bit count is bigger than a googol, which is 10 to the 100. It's 10 to the 120. There is a deep connection between information and matter, and we're exploring it. So one concept that a lot of folks have looked at is what about the idea of the universe as a kind of chip? And now we're turning that around here, seeing the chip can be a kind of universe. And that's ultimately behind the idea.
 
 [01:48:58] Art Bell:  
 All right, let me try a couple of questions. Mike in Las Vegas wants to know if a large number of people are ported into computers, who's going to pay to keep the electricity on for them? Will they be imprisoned in computers as slaves, working for juice forever, imprisoned?
@@ -1793,7 +1799,7 @@ Well, but in the end, economics wins out, and governments, if you think about it
 Fuzzy airspace.
 
 [01:51:15] Bart Kosko:  
-Well, we know the property rights are not well defined. It's like if I blow smoke in your face, you know, we don't have I don't have good control, hundred percent control of that smoke, and it's a fuzzy. Wherever you have fuzzy property rights, you typically have a legal problem. But as time passes, it's just not clear what the function of government would be. Now, you may want to govern yourself and a chip. And in fact, if you think about it, a lot of the classical religions, especially the Middle Eastern religions, kind of view heaven and God as like big government in the sky, and God is a kind of maybe a dictator or something. Well, they may well choose to do that.
+Well, we know the property rights are not well defined. It's like if I blow smoke in your face, you know, we don't have I don't have good control, 100% control of that smoke, and it's a fuzzy. Wherever you have fuzzy property rights, you typically have a legal problem. But as time passes, it's just not clear what the function of government would be. Now, you may want to govern yourself and a chip. And in fact, if you think about it, a lot of the classical religions, especially the Middle Eastern religions, kind of view heaven and God as like big government in the sky, and God is a kind of maybe a dictator or something. Well, they may well choose to do that.
 
 [01:51:48] Art Bell:  
 You know, even our government, which is the best of the worst.
@@ -1802,7 +1808,7 @@ You know, even our government, which is the best of the worst.
 Yes.
 
 [01:51:53] Art Bell:  
-It look at what it's doing with the drug war. Why is it waging the drug war? Mainly, I believe, because it hurts productivity. Because when we are feeling really good or stoned or whatever, we're not productive, and if we're not productive, we're not paying many taxes and we're not supporting the government. Now, what you have envisioned in terms of, for example, uploading a human brain, or no, no, no, let's back off from that. Let's just say being able to experience what somebody else has experienced. Oh my God! Now we can live entirely vicariously. We can do it twenty-four hours a day if we want to. Or no, we still have to sleep. So we could do it most of our waking hours. We could live a wonderful vicarious life. You know damn well it's going to be a war against chips.
+It look at what it's doing with the drug war. Why is it waging the drug war? Mainly, I believe, because it hurts productivity. Because when we are feeling really good or stoned or whatever, we're not productive, and if we're not productive, we're not paying many taxes and we're not supporting the government. Now, what you have envisioned in terms of, for example, uploading a human brain, or no, no, no, let's back off from that. Let's just say being able to experience what somebody else has experienced. Oh my God! Now we can live entirely vicariously. We can do it 24 hours a day if we want to. Or no, we still have to sleep. So we could do it most of our waking hours. We could live a wonderful vicarious life. You know damn well it's going to be a war against chips.
 
 [01:52:46] Bart Kosko:  
 Could be. I think at first there will be that. There'll be the have chips and not have chips kind of arguments. But I think the drug war is a different matter. I think that's like slavery was. People know that the arguments aren't there. They know that a black market in any substance kicks up the price. We have the evidence of alcohol prohibition. They know that's wrong.
@@ -1820,7 +1826,7 @@ But you're not dying off. You're going to freeze yourself.
 I am going to right. But I'm talking about the current power structures. And I want to stress also for the listener, Art, how easy it is to do this, and how only a thousand people have done this. This is not a big deal financially if you amortize it out, paying a little bit each month for an insurance contract. How big a deal is that as a kind of backup?
 
 [01:53:57] Art Bell:  
-Now let's try a little. Let me ask you a question about this. All right, let us say in the next oh thirty or forty years, you're close to death and you're frozen. You manage to get by the barriers and you're frozen pretty instantly, and you've got good prospects of being revived. As you look technologically into the future, one when do you think, professor, that you will likely wake up?
+Now let's try a little. Let me ask you a question about this. All right, let us say in the next oh 30 or 40 years, you're close to death and you're frozen. You manage to get by the barriers and you're frozen pretty instantly, and you've got good prospects of being revived. As you look technologically into the future, one when do you think, professor, that you will likely wake up?
 
 [01:54:21] Bart Kosko:  
 I think our usual window where we can't predict beyond is fifty years. And if we ask what kind of technology would you need to bring someone up today, you know it'd be like trying, as the critics have often said, trying to resurrect a cow from the hamburger. We couldn't do that at all. But if you view the body as a container of information, the DNA is very clear evidence of that. But there's much more beyond it, like for example what's encoded at the synapses at a higher level. If you view that as information, all that is maintained when you're in the tank. Sure, there's incredible ice damage now, despite the efforts to minimize it with glycerin and other antifreeze.
@@ -1829,7 +1835,7 @@ I think our usual window where we can't predict beyond is fifty years. And if we
 Well, we're not that far from the cow from the hamburger.
 
 [01:54:57] Bart Kosko:  
-Okay, but let me make this point. But if you view that as information, then what we really need to restructure. You need little devices doing manufacturing and construction at the cell level, at the nano level, not at the molecular, not sorry, at the microprocessor level. Right now, we're working with big blobs of molecules. You know, so in theory, for example, you could take an orange and unstack the orange molecules and restack them as apple molecules, and you've just turned an orange into an apple. Would look like black magic today. I suspect it will be commonplace to some future generations. So we know that's okay and that's doable. It requires a level of molecular engineering because several trillion cells in the body, and it's a big problem, but it's an engineering problem. It's not a religious problem. It's not a government problem. It's something in theory we can knock out, and with the increasing efficiencies of science and markets, we'll, in all likelihood, do that.
+Okay, but let me make this point. But if you view that as information, then what do we really need to restructure? You need little devices doing manufacturing and construction at the cell level, at the nano level, not at the molecular, not sorry, at the microprocessor level. Right now, we're working with big blobs of molecules. You know, so in theory, for example, you could take an orange and unstack the orange molecules and restack them as apple molecules, and you've just turned an orange into an apple. It would look like black magic today. I suspect it will be commonplace to some future generations. So we know that's okay and that's doable. It requires a level of molecular engineering because several trillion cells in the body, and it's a big problem, but it's an engineering problem. It's not a religious problem. It's not a government problem. It's something in theory we can knock out, and with the increasing efficiencies of science and markets, we'll, in all likelihood, do that.
 
 [01:55:44] Art Bell:  
 May I ask you a personal question? Are you married?
@@ -1850,34 +1856,34 @@ Uh huh. How about the prospect of you? Because after all, you are thinking about
 I think we call this the tears of the Buddha. It'll be so sad that all my friends and non-friends and strangers I would like to have met simply didn't take that simple precautionary step. They were grasshoppers, not ants, and they weren't backed up. That'll be sad, but I suspect, Art, There'll be so many distractions and entertainments of the day. And my question is, will my PhD still be good? I don't know. I'll be happy to get another one. But I think it'll be a lot of fun. Just imagine again, if it were a thousand or hundred years ago, or a thousand years ago, if you were a Viking somehow frozen and revived now, you'd miss the old days to be sure. But I think you'd fit right in and you'd be watching Survivor after a week.
 
 [01:56:52] Art Bell:  
-So in other words, we're
+So in other words, we're-
 
 [01:56:54] Bart Kosko:  
 Adaptable.
 
 [01:56:55] Art Bell:  
-Now we sit at a computer. Oops, there is the blue screen of death. Oh, we try to reboot. Oh, it won't boot. Oh, it says there's not even a hard drive there. You put your head in your hands. That's death. All right, and you're imagining that before that moment we simply copied the hard drive, and so we- the software, yes, we're
+Now we sit at a computer. Oops, there is the blue screen of death. Oh, we try to reboot. Oh, it won't boot. Oh, it says there's not even a hard drive there. You put your head in your hands. That's death. All right, and you're imagining that before that moment we simply copied the hard drive, and so we- the software, yes.
 
 [01:57:19] Bart Kosko:  
-Freezing the hard drive that has the software
+We're freezing the hard drive that has the software.
 
 [01:57:21] Art Bell:  
-Equating the hard drive to the brain
+Equating the hard drive to the brain.
 
 [01:57:22] Bart Kosko:  
-Okay
+Okay.
 
 [01:57:23] Art Bell:  
-And so there you are every you imagine that every bit of you again all the emotions all the feelings all the memories all the everything it would all be there the only thing is that people the people who are running this machine
+And so there you are. Every- you imagine that every bit of you, again, all the emotions, all the feelings, all the memories, all the everything, it would all be there. The only thing is that people- the people who are running this machine-
 
 [01:57:39] Bart Kosko:  
-If they're people yeah
+If they're people, yeah.
 
 [01:57:40] Art Bell:  
-Well if they're people could begin to administer all kinds of changes cause you to forget your wife and your children, and in fact your life. And in fact, they could actually, couldn't they, Professor? Virtually erase everything that was your identity, using you as a machine for their own purposes, whatever those might.
+Well, if they're people, could begin to administer all kinds of changes, cause you to forget your wife and your children, and in fact your life. And in fact, they could actually, couldn't they, Professor, virtually erase everything that was your identity, using you as a machine for their own purposes, whatever those might be?
 
 [01:58:06] Bart Kosko:  
-That could certainly happen. They could implant, you know, politically correct chips to filter out bad thoughts of the day. Especially, might be very afraid of someone coming back who's born in the 20th century in the future. That's certainly possible. Or they might view you as a kind of precious time relic to be cherished. But I just don't think it's a big deal. I think in the end there come a point when death is disease is conquered first. That's inevitable, and death becomes something largely voluntary. People's lifespans will go up to a few hundred years when cells in a factory generate. There's a lot of schemes how that might happen, and there'll be a proportionally a small number of people still floating in a tank, and maybe just for sentimental reasons they'll bring them out and resurrect them.
+That could certainly happen. They could implant, you know, politically correct chips to filter out bad thoughts of the day. Especially, they might be very afraid of someone coming back who's born in the 20th century in the future. That's certainly possible. Or they might view you as a kind of precious time relic to be cherished. But I just don't think it's a big deal. I think in the end there'll come a point when death is- disease is conquered first. That's inevitable, and death becomes something largely voluntary. People's lifespans will go up to a few hundred years when cells in a factory generate. There's a lot of schemes how that might happen, and there'll be a proportionally a small number of people still floating in a tank, and maybe just for sentimental reasons they'll bring them out and resurrect them.
 
 [01:58:47] Art Bell:  
 Do you remember the Star Trek episode where all the little brains in the petri dishes or whatever they were sitting around betting on gladiators?
@@ -1889,13 +1895,13 @@ It's ringing a distant bell.
 A distant bell. Well, anyway,
 
 [01:59:02] Bart Kosko:  
-There's another Star Trek episode that does come to mind. And at the end of this, there's the fellow in the shiny suit, and the big revelatory moment when Bones and Spock say, "We can't figure this out, man in shiny suit." What seems to be here is an authentic manuscript of Johannes Brahms of music, and this seems to be a sculpture done by Michelangelo. There's a reason for that because I am Brahms.
+There's another Star Trek episode that does come to mind. And at the end of this, there's the fellow in the shiny suit, and the big revelatory moment when Bones and Spock say, "We can't figure this out, man in shiny suit. What seems to be here is an authentic manuscript of Johannes Brahms of music, and this seems to be a sculpture done by Michelangelo." He says, "Well, there's a reason for that because I am Brahms."
 
 [01:59:23] Art Bell:  
 That's right.
 
 [01:59:24] Bart Kosko:  
-Because I am Michelangelo. Because back in ancient Babylonia, I happened by random chance to have cells that were regenerating, and I was sort of an average guy. It's just that I learned a lot along the way, and you know, after two, three, four thousand years, I got pretty good at making statues and writing music.
+"Because I am Michelangelo. Because back in ancient Babylonia, I happened by random chance to have cells that were regenerating, and I was sort of an average guy. It's just that I learned a lot along the way, and you know, after two, three, four thousand years, I got pretty good at making statues and writing music."
 
 [01:59:38] Art Bell:  
 So your heaven in a chip could be exactly that heaven in a chip, or it could be hell in a chip.
@@ -1907,7 +1913,7 @@ Could be. Could be a constrained heaven in a chip. Could be a well managed, well
 It is. Do you imagine though a time given digital immortality that an entity would choose itself for any reason you can imagine to be terminated.
 
 [02:00:05] Bart Kosko:  
-Sure. And again, I'll cite the great Sir Arthur Clarke here. He has a famous novella called The City and the Stars. Takes place a billion years from now. We've been to the stars, come back. We're bored with that, and people basically are information patterns. They get tired of it and they go into the blue flames and, in effect, upload and wait for another time. That could happen. But this is what it ought to be. Death should be purely voluntary. No coercion. No duress. And we live under duress now. As you get older, it gets worse by the day.
+Sure. And again, I'll cite the great Sir Arthur Clarke here. He has a famous novella called The City and the Stars. It takes place a billion years from now. We've been to the stars, come back. We're bored with that, and people basically are information patterns. They get tired of it and they go into the blue flames and, in effect, upload and wait for another time. That could happen. But this is what it ought to be. Death should be purely voluntary. No coercion. No duress. And we live under duress now. As you get older, it gets worse by the day.
 
 [02:00:33] Art Bell:  
 But would there not be infinite knowledge to be sought after?
@@ -1919,7 +1925,7 @@ Infinite's a tricky mathematical term, as you know. But practically speaking, hu
 Would a separated intellect miss the physical body? Would we suffer the at first at least, or and for a while, the missing limb syndrome?
 
 [02:01:14] Bart Kosko:  
-Could be. Yeah. Would you miss those toothaches and those pains? And I think you know, you would number one have the ability to continue the illusion, the body. Remember, the brain sits up there, and all these signals come up an imperfect pipe from the spine. Fed in, we can replicate that if you want. Or I would suspect if you want to go the old-fashioned way, maybe again for entertainment's sake, you could go back and I'll slow me time and slog around under gravity as this big lumbering reproducing machine. But that again should be something of pure choice.
+Could be. Yeah. Would you miss those toothaches and those pains? And I think you know, you would number one have the ability to continue the illusion, the illusion of the body. Remember, the brain sits up there, and all these signals come up an imperfect pipe from the spine. Fed in, we can replicate that if you want. Or I would suspect if you want to go the old-fashioned way, maybe again for entertainment's sake, you could go back and I'll slow me time and slog around under gravity as this big lumbering reproducing machine. But that again should be something of pure choice.
 
 [02:01:44] Art Bell:  
 All right. Let me quickly. We're going to go to calls here shortly. I just want to grab one on our international line. Where are you calling from, please?
@@ -2015,13 +2021,13 @@ Well, I teach the technology behind it. For example, tonight I gave a lecture on
 Yes. Do you get the same kinds of questions and that you've been getting from me tonight.
 
 [02:03:48] Bart Kosko:  
-No, I don't, and it's too bad. I thought I don't. Probably because there's just so much to learn. You know, each year we cram more material into a technological advanced degree or undergraduate degree, but and people are just often too busy to raise these issues.
+No, I don't, and it's too bad that I don't. Probably because there's just so much to learn. You know, each year we cram more material into a technological advanced degree or undergraduate degree, but and people are just often too busy to raise these issues.
 
 [02:03:59] Art Bell:  
-How do you design a child that's 40 percent yours, 40 percent your spouse's, and 20 percent who knows somebody else's?
+How do you design a child that's 40% yours, 40% your spouse's, and 20% who knows somebody else's?
 
 [02:04:07] Bart Kosko:  
-You can do it by realizing that what you are is one little point, like on a big sheet of paper, and that's your point. What we call genome space, and your mom and dad are two other points, and you lie right in the line between those two. And if we were to move your point a little bit, we can have any mathematical combination possible. So I think it's quite reasonable to expect that people will want to mix their genes and you know with the pop star or the televangelist of the day, there'll be legal issues of identity here. So a real issue arises, Art. I mean, if somebody says I want to have Art Bell's child, and a man, wife say, Yeah, we've got three kids, let's have the fourth kid, and let's put in something that's 40 percent. We someone released Art's genome on the net. In theory, you can work out the mathematics, not with today's computers, maybe in ten, fifteen, twenty years. And you've got a real question of privacy invasion.
+You can do it by realizing that what you are is one little point, like on a big sheet of paper, and that's your point. What we call genome space, and your mom and dad are two other points, and you lie right in the line between those two. And if we were to move your point a little bit, we can have any mathematical combination possible. So I think it's quite reasonable to expect that people will want to mix their genes and you know with the pop star or the televangelist of the day, there'll be legal issues of identity here. So a real issue arises, Art. I mean, if somebody says, "I want to have Art Bell's child," and a man and wife say, "Yeah, we've got three kids, let's have the fourth kid, and let's put in something that's 40%." We- someone released Art's genome on the net. In theory, you can work out the mathematics of it, not with today's computers, maybe in 10, 15, 20 years. And you've got a real question of privacy invasion.
 
 [02:04:56] Art Bell:  
 What do you mean somebody releases my genome on the net? Is that going to be possible?
@@ -2036,7 +2042,7 @@ What I'd feel so violated.
 Yeah. Well, this is you're touching on the deeper issue of you know we have these ancient laws, some are being adapted like a case of spam email, but we're really not catching up to the digital technology in terms of privacy.
 
 [02:05:26] Art Bell:  
-All right, you good to go for another hour.
+All right, you good to go for another hour?
 
 [02:05:29] Bart Kosko:  
 You bet.
@@ -2060,7 +2066,7 @@ Yes, it would. I think it would create a new kind of extreme sport.
 Well, I mean, I would imagine that you would think that the moment of death would be fade to black, right?
 
 [02:09:26] Bart Kosko:  
-Well, but remember, though, by definition, you have no sensory ability, so it cuts off before that. Have you ever been to the dentist or something? You've been knocked out.
+Well, but remember, though, Art, by definition, you have no sensory ability, so it cuts off before that. Have you ever been to the dentist or something? You've been knocked out.
 
 [02:09:33] Art Bell:  
 Yes.
@@ -2084,10 +2090,10 @@ It would surprise me to no end.
 Would it?
 
 [02:10:27] Bart Kosko:  
-It would literally surprise the bejesus out of
+It would literally surprise the bejesus out of-
 
 [02:10:30] Art Bell:  
-Yes, I'm sure would. Would it cause you to give up pursuing this technology?
+Yes, I'm sure it would. Would it cause you to give up pursuing this technology?
 
 [02:10:36] Bart Kosko:  
 It might. I'm not sure.
@@ -2126,7 +2132,7 @@ Right, we would almost have to have habitats or something because.
 But my point I'm making is you can't. It would take trillions and trillions of people to crowd that space in any interesting way.
 
 [02:13:13] Caller 2:  
-Well, I said I question whether society could make that transition. Let me ask you another.
+Well, I said I question whether our society could make that transition. Let me ask you another.
 
 [02:13:17] Bart Kosko:  
 Oh, we survived the Springer Show. I think we couldn't survive.
@@ -2147,7 +2153,7 @@ Well, I assume if you didn't do the operation right. But again, we are mechanica
 All right, wouldn't? Thank you, caller. Wouldn't a snapshot of our future, that future which you imagine, include traditional reproduction virtually disappearing?
 
 [02:14:49] Bart Kosko:  
-I don't know, Art. I think a lot of people would still want to continue to do it the old-fashioned way. I think there'll be a complication. I do think what will be different, though, is there'll be a lot of people walking around that don't look like people today. They will have still manipulated their genome that they may be merged. They may have multiple organs, sense organs, or others, and that's all within the realm of genomic possibility. Just as we understand the principles of genomes today, so it's not the crucial thing. Is this someone a hundred years ago looking ahead would have imagined very fast horse drawn buggies on freeways? You know, it just didn't work out that way.
+I don't know, Art. I think a lot of people would still want to continue to do it the old-fashioned way. I think there'll be a complication. I do think what will be different, though, is there'll be a lot of people walking around that don't look like people today. They will have so manipulated their genome that they may be merged. They may have multiple organs, sense organs, or others, and that's all within the realm of genomic possibility. Just as we understand the principles of genomes today, so it's not the crucial thing. Is this someone a hundred years ago looking ahead would have imagined very fast horse-drawn buggies on freeways? You know, it just didn't work out that way.
 
 [02:15:23] Art Bell:  
 But professor, maybe we can't draw the analogy because the times will be different. But not much has changed in mankind's reign so far, and we've had wars over differences far smaller than the ones you just described.
@@ -2159,7 +2165,7 @@ Correct.
 So wouldn't traditional human beings fear, loathe, ultimately kill anything that different.
 
 [02:15:48] Bart Kosko:  
-That's a good question. I think the first order they would demand the government's regulated, as we're seeing now with the case of simple cloning and for fertility. At the first blush, Art, I think there'll be great fear and reaction to any of these kinds of technology. But on the other hand, it moves in step by fuzzy step, and so when we see the technology giving sight back to the blinded, boosting grandmother's IQ after she was suffering from Alzheimer's-
+That's a good question. I think the first order they would demand that the governments regulate it, as we're seeing now with the case of simple cloning and for fertility. At the first blush, Art, I think there'll be great fear and reaction to any of these kinds of technology. But on the other hand, it moves in step by fuzzy step, and so when we see the technology giving sight back to the blinded, boosting grandmother's IQ after she was suffering from Alzheimer's-
 
 [02:16:13] Art Bell:  
 Yes.
@@ -2171,7 +2177,7 @@ Letting people with spinal damage walk. There's a lot of work being done on that
 Well, I don't know. We're at kind of a fuzzy junction right now with cloning, for example, cloning is suddenly upon us as a society.
 
 [02:16:34] Bart Kosko:  
-The animal kingdom, we've been in the plant kingdom for a long time.
+In the animal kingdom. We've been in the plant kingdom for a long time.
 
 [02:16:36] Art Bell:  
 Yes, but we're getting close. As a matter of fact, the Raelians that I told you about that are going to clone-they were sitting in front of Congress the other day, trying to explain why government should not make any regulation with regard to cloning. Would you support that?
@@ -2207,7 +2213,7 @@ Absolutely.
 Not such fuzzy moments. When we,
 
 [02:18:02] Bart Kosko:  
-My point is, I think we can take our existing legal system and adapt it. Just think about the legal system a hundred years ago. Adapt it to the computer industry, did it just fine. Yeah, there were a lot of cases and so forth, but it made it just fine. And I don't think it'll be that much different here. There's nothing in principle different about bringing someone into being through sexy old-fashioned way or through in vitro fertilization, a variety of other techniques, and that shades into cloning. The probabilities or possibilities of damage are a different matter, and the law has traditionally dealt with that in terms of expanding the sphere of liability.
+My point is, I think we can take our existing legal system and adapt it. Just think about the legal system of 100 years ago adapted to the computer industry. It did it just fine. Yeah, there were a lot of cases and so forth, but it made it just fine. And I don't think it'll be that much different here. There's nothing in principle different about bringing someone into being through sex the old-fashioned way or through in vitro fertilization, a variety of other techniques, and that shades into cloning. The probabilities or possibilities of damage are a different matter, and the law has traditionally dealt with that in terms of expanding the sphere of liability.
 
 [02:18:35] Art Bell:  
 Yes, but we're not that far away from the ability to improve human beings. The genome is now unraveled, I'm told, and the next step, of course, is the manipulation of the genome, and then you can begin to improve human beings. And then, when you have improved human beings, you have a problem.
@@ -2225,7 +2231,7 @@ They may not. I think the trouble is the unforeseen accident. You know, and tryi
 I've talked to scientists, a professor, about cloning, and they admit there are going to be some monsters. There are going to be some mistakes, and some of them are going to live, and they have deep questions about proceeding with human cloning based on that.
 
 [02:19:33] Bart Kosko:  
-That's a fair point. Just as the ability to keep more fetuses alive have led to another nutrition thing, to the to children being born who might otherwise have died. The issue here, Art, is who assumes the risk. And if somebody's doing and imposing those risks on third parties, then I think there's a legitimate role for the state or whatever the future of that role is that entity is to make sure those who reap the benefits also pay the costs. And liability has been the way. We've come a long way. We've had a reasonably safe nuclear power industry, not here in California, and we have the blackouts to show for it. But France is 70 percent nuclear. Japan, in all its earthquake is 50 percent nuclear. Done pretty well. Those are scary technologies. I think, frankly, far more scary than cloning. They've done intelligently and step at a time. They've been manageable.
+That's a fair point. Just as the ability to keep more fetuses alive have led to another nutrition thing, to the to children being born who might otherwise have died. The issue here, Art, is who assumes the risk. And if somebody's doing it and imposing those risks on third parties, then I think there's a legitimate role for the state or whatever the future of that role is that entity is to make sure those who reap the benefits also pay the costs. And liability has been the way. We've come a long way. We've had a reasonably safe nuclear power industry, not here in California, and we have the blackouts to show for it. But France is 70% nuclear. Japan, in all its earthquake is 50% nuclear. Done pretty well. Those are scary technologies. I think, frankly, far more scary than cloning. They've done intelligently and step at a time. They've been manageable.
 
 [02:20:24] Art Bell:  
 Well, manageable maybe, but if you live here in Nevada, where I am, there's this little problem of all the waste from these nuclear plants that they're going to begin trucking into the side of a mountain where it's going to have to be kept safely for tens of thousands.
@@ -2234,7 +2240,7 @@ Well, manageable maybe, but if you live here in Nevada, where I am, there's this
 Been out there? Yeah, come out yet?
 
 [02:20:44] Art Bell:  
-Yes, yes. Well, so we feel a little disturbed about that out here. A first time caller line. You're on the air with Professor Kosko. Hello.
+Yes, yes. Well, so we feel a little disturbed about that out here. A first-time caller line. You're on the air with Professor Kosko. Hello.
 
 [02:20:52] Caller 3:  
 Hello.
@@ -2243,7 +2249,7 @@ Hello.
 Hello. You're on the air, sir.
 
 [02:20:54] Caller 3:  
-Hi. How you doing? All right. All right. You should be on seven days a week, twenty four hours a day.
+Hi. How you doing? All right. All right. You should be on seven days a week, 24 hours a day.
 
 [02:20:59] Art Bell:  
 Well, they'll get me in a machine if they can, and then anyway, go ahead, sir.
@@ -2264,7 +2270,7 @@ Well, it doesn't have to be a fuzzy logic circuit, but they are in fact neural c
 Well, I mean a fuzzy logic circuit in the way that the most insistent comes to the fore.
 
 [02:22:05] Bart Kosko:  
-As you're saying, there is a competition, and whoever gets the biggest stimulation tends to win the competition, which is by the way exactly how our eyes work and processing retinal data that comes in. These are called lateral inhibition networks. If you just look at just take that case. So if you look at the eye and a signal, whatever you're looking at right now, there are signals are bombarding your retina, light. It's getting transduced into electricity through some neural filters. Right, and then it goes to layer upon layer of neural network filters, and we still don't know what's going on there. We have a rough sense. Goes through the thalamus. It goes all the way back to area seventeen of the brain, where this illusion of the visual object is is reconstructed. You know, it takes about a quarter of your brain to do visual processing. But man, there are an awful lot of not just filters, but feedback loops and back and forth. And it we can capture that now in terms of groups of neurons interacting. It's not that your grandmother's memory, your memory, your grandmother is stored in a particular cell. It's distributed out in these different fields, and they do compete. The it turns out biology just as in neural network biology, just as in economic competition, that the organizing principle is competition. And you're right that whoever tends to get the biggest stimulation wins, and moreover, we think what's going on is the neurons, a group of neurons, trying to predict a reward stimulus, maybe in the form of dopamine, is the current.
+As you're saying, there is a competition, and whoever gets the biggest stimulation tends to win the competition, which is by the way exactly how our eyes work and processing retinal data that comes in. These are called lateral inhibition networks. If you just look at just take that case. So if you look at the eye and a signal, whatever you're looking at right now, there are signals are bombarding your retina, light. It's getting transduced into electricity through some neural filters. Right, and then it goes to layer upon layer of neural network filters, and we still don't know what's going on there. We have a rough sense. It goes through the thalamus. It goes all the way back to area 17 of the brain, where this illusion of the visual object is reconstructed. You know, it takes about a quarter of your brain to do visual processing. But man, there are an awful lot of not just filters, but feedback loops and back and forth. And it we can capture that now in terms of groups of neurons interacting. It's not that your grandmother's memory, your memory of your grandmother is stored in a particular cell. It's distributed out in these different fields, and they do compete. The- it turns out in biology, just as in neural network biology, just as in economic competition, that the organizing principle is competition. And you're right that whoever tends to get the biggest stimulation wins, and moreover, we think what's going on is the neurons, a group of neurons, trying to predict a reward stimulus, maybe in the form of dopamine, is the current.
 
 [02:23:24] Caller 3:  
 Well, one question though: When do machines get awareness, self-awareness?
@@ -2276,13 +2282,13 @@ Well, how about when they get natural language and abuse it like you and I do?
 But I mean, the thing is, if I'm taking your postulation and I'm saying, okay, a machine or a computer, whatever, if the mind can be downloaded or uploaded into a machine, then why not a machine having the ability to attain consciousness because of the fact that we can put the our the human intellect into a machine, or the human awareness.
 
 [02:24:03] Bart Kosko:  
-It would have the same illusion of consciousness that you and I have. Let me, if I can, cite the great Scottish philosopher David Hume, who opened this up for us in the West. Though Buddhists and Hindus were looking at this for thousands of years, a couple hundred years anyway, in the Far East, and that is Hume said, "Whenever I look inward at myself, all I see is a perception, and nothing but a perception. Therefore, I'm nothing but a bundle of perceptions. I'm the central repository of signals flowing in, and evidence today bears Hume out."
+It would have the same illusion of consciousness that you and I have. Let me, if I can, cite the great Scottish philosopher David Hume, who opened this up for us in the West. Though Buddhists and Hindus were looking at this for thousands of years, a couple hundred years anyway, in the Far East, and that is Hume said, "Whenever I look inward at myself, all I see is a perception, and nothing but a perception. Therefore, I'm nothing but a bundle of perceptions." I'm the central repository of signals flowing in, and evidence today bears Hume out.
 
 [02:24:34] Art Bell:  
 Professor, Daniel up in Wisconsin asks, "You know, your guest sounds as though he's studied Buddhism. As a Buddhist myself, he sounds like he's given up on what we can do naturally in favor of technology, our brains just need to be reprogrammed."
 
 [02:24:51] Bart Kosko:  
-Well, he's right. I have studied Buddhism. I have great respect that. And of all the classical religions, I think it is for me the most reasonable. Although I can't subscribe to an organized religion. And don't forget, the Buddha, so far as we know, was an atheist, and he had a very different view. But the Buddha, in the end, had a very simple argument. He said, like the world is full of suffering, as it plainly is. Life is suffering. Dukkha is, I believe, the Sanskrit word for that. And he had a simple solution. That is, it comes from desire. And if you're worried about losing your life or the life of loved one, here's a simple solution: quit worrying. Don't value your life. It's kind of a cop out answer. It's very clever. And what it really is, though, Art, it's Buddhism is not a religion per se in terms of spiritualism. It's a kind of intellectual pain pill, and we have better pain pills now. We're going to have much better ones. But in the end, when you're up on that fuzzy boundary of life and death, and you're looking at the last moments, I think Buddhism is something to consider.
+Well, he's right. I have studied Buddhism. I have great respect for that. And of all the classical religions, I think it is for me the most reasonable. Although I can't subscribe to an organized religion. And don't forget, the Buddha, so far as we know, was an atheist, and he had a very different view. But the Buddha, in the end, had a very simple argument. He said, "Look, the world is full of suffering," as it plainly is. Life is suffering. Dukkha is, I believe, the Sanskrit word for that. And he had a simple solution. That is, it comes from desire. And if you're worried about losing your life or the life of a loved one, here's a simple solution: quit worrying. Don't value your life. It's kind of a cop-out answer. It's very clever. And what it really is, though, Art, it's Buddhism is not a religion per se in terms of spiritualism. It's a kind of intellectual pain pill, and we have better pain pills now. We're going to have much better ones. But in the end, when you're up on that fuzzy boundary of life and death, and you're looking at the last moments, I think Buddhism is something to consider.
 
 [02:25:44] Art Bell:  
 So you think there would be a lot of foxhole Buddhists?
@@ -2297,7 +2303,7 @@ Professor. Hold on. We're at the bottom of the hour, so we'll be right back. My 
 My guest is Professor Bart Kosko, and we're talking about his book Heaven in a Chip. That's right, Heaven in a Chip. Whether or not it's heaven depends, I guess, on your perspective. Though none of us have yet tried it, we know it's coming. We'll be right back.
 
 [02:28:28] Art Bell:  
-Just a couple of station keeping notes here. I'm getting quite a few fast blast messages of the following sort from James in Palestine, Texas. Hey Art, please tell everyone in Texas to get outside and see these things. Now I got a call from Mexico indicating they were having some massive sightings there. Apparently they're seeing these things, whatever they are, in Texas too. So let's get as many eyes on this as we can. It appears to be a contemporary occurrence. In other words, whatever it is, is occurring right now. So I guess if you're in Texas, go take a look outside and see if you see a bunch of things moving in formation, one direction or the other. I would guess to begin by looking south based on the other report, but take a good look around the sky in Texas, maybe New Mexico, border states. Let's see what you see. One other thing, as we get ready to go back to Professor Kosko, if you're outside the U.S., we've got a toll free line for you. Try it, whether you're in Europe or the Orient, South America, wherever you are. Give it a try. There may be a sequence of numbers that you have to dial. You might check my website for those, and then our 800 number, or you may just simply get hold of the AT&T operator and have her do it for you. But it's a free call no matter where in the world you are, the number is 800-893-0903. That's 800-893-0903 from any point in the world. All right, back now to Professor Kosko. Welcome back, Professor. Man, what a show! What a program! What a concept! What a thing to even consider.
+Just a couple of station-keeping notes here. I'm getting quite a few Fast Blast messages of the following sort from James in Palestine, Texas: "Hey Art, please tell everyone in Texas to get outside and see these things." Now I got a call from Mexico indicating they were having some massive sightings there. Apparently they're seeing these things, whatever they are, in Texas too. So let's get as many eyes on this as we can. It appears to be a contemporary occurrence. In other words, whatever it is, is occurring right now. So I guess if you're in Texas, go take a look outside and see if you see a bunch of things moving in formation, one direction or the other. I would guess to begin by looking south based on the other report, but take a good look around the sky in Texas, maybe New Mexico, border states. Let's see what you see. One other thing, as we get ready to go back to Professor Kosko, if you're outside the U.S., we've got a toll-free line for you. Try it, whether you're in Europe or the Orient, South America, wherever you are. Give it a try. There may be a sequence of numbers that you have to dial. You might check my website for those, and then our 800 number, or you may just simply get hold of the AT&T operator and have her do it for you. But it's a free call no matter where in the world you are, the number is 800-893-0903. That's 800-893-0903 from any point in the world. All right, back now to Professor Kosko. Welcome back, Professor. Man, what a show! What a program! What a concept! What a thing to even consider.
 
 [02:30:24] Bart Kosko:  
 It's been fun.
@@ -2312,10 +2318,10 @@ Hello.
 Yes, hello.
 
 [02:30:37] Caller 4:  
-Hi, I had a question for Doctor Kosko. What is your opinion of the concept of the brain as a receiver, as a quantum receiver for mind, and I had a comment after that, if that's okay.
+Hi, I had a question for Doctor Kosko. What is your opinion of the concept of the brain as a receiver, as a quantum receiver for mind? And I had a comment after that, if that's okay.
 
 [02:30:49] Bart Kosko:  
-Brain is a quantum receiver.
+Brain as a quantum receiver?
 
 [02:30:50] Caller 4:  
 Well, as presented by Roger Penrose.
@@ -2330,7 +2336,7 @@ Okay,
 The idea of the brain as a quantum receiver. This reflects my colleague, Professor Stephen Grossberg, one of the great unsung heroes of the mind. He's at Boston University, and he has said the brain is a measurement device operating at the quantum level. A measurement device operating at the quantum level, and the example again is if you're hit with a single photon of light, that's recorded in your brain, and potentially encoded into your neural networks, and possibly downloaded into those synapses. So, in that sense, great things to be said for that. In terms of Professor Penrose's theory, this is theory, kind of trying to stick in the old classical linguistic notion of a free will and what are called microtubules. I don't think it makes sense on its face. I don't think he's worked out the information threading structure. Same kind of problem people have with soul. But what's the information compression mechanism here in the coding, decoding? But worst of all, there's been absolutely no evidence for it and no critical test proposed on how to refute the hypothesis. I think so far, so bad.
 
 [02:31:56] Caller 4:  
-My comment would be that for me, anyway, I know it doesn't hold any water anyway with you, but for me, it's a matter of experience that consciousness precedes materiality, and I suggest that experiences such as out of body experiences, past life remembrances, and direct conscious telepathy work against the claim of meat as creating conscious.
+My comment would be that for me, anyway, I know it doesn't hold any water anyway with you, but for me, it's a matter of experience that consciousness precedes materiality, and I suggest that experiences such as out-of-body experiences, past-life remembrances, and direct conscious telepathy work against the claim of meat as creating consciousness.
 
 [02:32:22] Bart Kosko:  
 Let me rebut that.
@@ -2342,7 +2348,7 @@ Okay.
 I published in my book Fuzzy Thinking a mechanistic theory, a neural network based theory of the sense of seeing the life flash before your eyes right before you have a traumatic accident. Now there's been a tremendous amount of evidence of people reporting this experience, and I don't want to deny that. But let's think about that for a minute. Why would it be the case? And we have a really easy way to explain that with neural networks. The basic idea is when you're in a tight spot, when the adrenal hormones flow, and you're in a fight flight scenario, like seeing a Mack truck coming straight at you, we would expect the following: a massive search through your associative memory for anything that could save your butt. The effect would be in your mind's eye, not of your life playing out in serial like a movie, but rather in a flash in parallel of similar incidents in your past that could have some probative value, some value in helping you find a solution to that problem. And so, a psychological effect that is well documented can be explained in this case with simple neural circuits.
 
 [02:33:22] Caller 4:  
-Well, I think that I have a motto for this sort of thing: is that an infinitesimal amount of direct experience is worth an infinite amount of theory. And I remember about fifty lifetimes. I remember my last lifetime on this planet, which is about ten thousand years from now, and we will have one machine. Of this is just take it at whatever you feel like taking it as, but we'll have one machine on the planet, which will be a machine of loving grace, as they say, and it'll take the form of an old woman.
+Well, I think that I have a motto for this sort of thing: is that an infinitesimal amount of direct experience is worth an infinite amount of theory. And I remember about fifty lifetimes. I remember my last lifetime on this planet, which is about 10,000 years from now, and we will have one machine. Of this is just take it at whatever you feel like taking it as, but we'll have one machine on the planet, which will be a machine of loving grace, as they say, and it'll take the form of an old woman.
 
 [02:33:52] Art Bell:  
 An old woman.
@@ -2360,13 +2366,13 @@ Yes, it is. It is.
 Is it in bookstores?
 
 [02:34:37] Bart Kosko:  
-In bookstores, and I have a lot of bookstores. And `amazon.com` or your website's the easiest way to go to get them. And if you want the hardcore stuff, I have textbooks, you know, with mathematics and problems in it. You can take a shot at it. If you're an instructor, you can even get a solutions manual.
+In bookstores, and I have a lot of books, Art. And `amazon.com` or your website's the easiest way to go to get them. And if you want the hardcore stuff, I have textbooks, you know, with mathematics and problems in it. You can take a shot at it. If you're an instructor, you can even get a solutions manual.
 
 [02:34:50] Art Bell:  
 My guess is though that a lot of the audience is going to want to read Heaven in a Chip. It's designed, is it not? Not as a scientific paper, but it's written about. I guess it's a kind of future shock, right?
 
 [02:35:02] Bart Kosko:  
-To some extent, and the text is straightforward. The footnotes are complicated. Should you choose to explore that, and my website at USC, which people can access, has that as well. Also, again for the for those looking for little homework, you can download some recent technical papers that are there as well. But Heaven in a Chip is by far the simplest way to get this and to see the vast literature on almost all the points that we've talked about. You'd be surprised how many scientists have covered this ground well.
+To some extent, and the text is straightforward. The footnotes are complicated. Should you choose to explore that, and my website at USC, which people can access, has that as well. Also, again for those looking for little homework, you can download some recent technical papers that are there as well. But Heaven in a Chip is by far the simplest way to get this and to see the vast literature on almost all the points that we've talked about. You'd be surprised how many scientists have covered this ground well.
 
 [02:35:28] Art Bell:  
 Okay, well off you go again. It's available on `amazon.com` through my website. We've got a link, obviously. But how about an 800 number? Do you have one of those?
@@ -2378,16 +2384,16 @@ No, I don't.
 You don't have an 800 number. Wow, you really are future.
 
 [02:35:43] Bart Kosko:  
-I'm trusting randomizers.
+I'm trusting Random Housers.
 
 [02:35:44] Art Bell:  
-That would be a great risk. So we point everybody then at `amazon.com` where you get a really cool discount until someday they can't afford it anymore and they go to business. Right now, though, `amazon.com` will sell it to you very inexpensively. How much is it?
+That would be a great risk. So we point everybody then at `amazon.com` where you get a really cool discount until someday they can't afford it anymore and they go out of business. Right now, though, `amazon.com` will sell it to you very inexpensively. How much is it?
 
 [02:35:59] Bart Kosko:  
 I think it's around $14. Quality paperback now.
 
 [02:36:03] Art Bell:  
-Wow, fourteen bucks. All right, `amazon.com` folks, go to my website, go to tonight's guest info, and there'll be a trail to buy the book right there. And I can't imagine you wouldn't. Now, here's something that I want to bring up with you, Professor. I've interviewed another man that a lot of people love to hate, whose name is Matthew Alper, and I want to discuss what he believes with you for a second.
+Wow, 14 bucks. All right, `amazon.com` folks, go to my website, go to tonight's guest info, and there'll be a trail to buy the book right there. And I can't imagine you wouldn't. Now, here's something that I want to bring up with you, Professor. I've interviewed another man that a lot of people love to hate, whose name is Matthew Alper, and I want to discuss what he believes with you for a second.
 
 [02:36:28] Bart Kosko:  
 Sure.
@@ -2399,10 +2405,10 @@ He says that mankind has always worshipped something, a god, the sun. If you go 
 Yes, I do. Several points there. The crucial one is whether there's some genetic basis for the uniform belief in religion. Let's look at the evidence. At the beginning of the 20th century, with men like Bertrand Russell and all the scientists coming and rediscovering mathematics and the results of Einstein and quantum mechanics, there was a feeling among scientists that science would kill religion. And if you look at the evidence, it didn't. In fact, religion is stronger now, more than ever. I mean, it was communism that fell, and the Falun Gong is working its way through China. It is something that, for better or for worse, it's there in a deep way. The question is why. I think you can make a case for genetic basis. No question, the fear of death. But I think that the better answer, the broader answer, is that we have in us evolved genes for obedience to authority, to salute up the chain of command. And this is the kind of way of doing that, saluting up to the chain of command of religion or the state, and usually very closely coupled throughout history. Maybe not so much in this country, but even look at the Taliban blowing up those Buddhas in Afghanistan, and the question you would ask is why, and the usual answer is that even a brutal system can stabilize a hierarchy. And somebody in a hunter-gatherer scenario doesn't want to stop. And if you ask Woody Allen-like existential questions, he's more likely to get eaten by the beast than to eat the beast and not pass on his genes. So I think you can make a case that we have obedience authority. I mean, I give you another example that really disturbs a lot of us who are fans of Thomas Jefferson. People talk about the president running the country and having things like drug czars and now a faith czar. You know, this concept of a king or czar comes from Caesar. People and the media love to personify complex political processes in one person, whether it's Ronald Reagan or Bill Clinton or whoever, there is a sense to have a visible, palpable leader. There is a real will to follow, and it has to have a genetic basis.
 
 [02:39:09] Art Bell:  
-Dave asks, and maybe it's a good moment for it. Why are 99 percent of scientists nihilists with no ethics nor morals?
+Dave asks, and maybe it's a good moment for it, "Why are 99% of scientists nihilists with no ethics nor morals?"
 
 [02:39:17] Bart Kosko:  
-Well, I don't know because that's not true. But what we do know is that a study taken about a hundred years ago found to the shock of polite Victorian society that only 40 percent of scientists profess belief in a god or afterlife. And then the same study taken about five years ago also shocked folks because it's the same number, still about only 40 percent of scientists believe that, and people thought it was much lower. So, but the majority, a good number of scientists to maintain these beliefs, I'm not one of them, but there's a good number who do.
+Well, I don't know because that's not true. But what we do know is that a study taken about a hundred years ago found to the shock of polite Victorian society that only 40% of scientists profess belief in a god or afterlife. And then the same study taken about five years ago also shocked folks because it's the same number, still about only 40% of scientists believe that, and people thought it was much lower. So, but the majority, a good number of scientists maintain these beliefs, I'm not one of them, but there's a good number who do.
 
 [02:39:49] Art Bell:  
 Well, one would imagine that Mr. Alper's scenario's good pretty much across the board, and that would include scientists as well. They all have families, they all have loved ones, they all have hopes for some sort of conscious continuation. And you think the best bet for that is in a chip?
@@ -2411,7 +2417,7 @@ Well, one would imagine that Mr. Alper's scenario's good pretty much across the 
 Chip and as a backup. Let me say one other thing. Looking at the data on this, if you look at the scientists polled about of those who are most skeptical and those who are most believers, the most skeptical are biologists who kind of work with flesh and Darwin, and the least skeptical, the most fanciful in terms of religion, are mathematicians.
 
 [02:40:24] Art Bell:  
-All right, first time caller line, you are on the air with Professor Kosko. Good morning.
+All right, first-time caller line, you are on the air with Professor Kosko. Good morning.
 
 [02:40:28] Caller 5 (Charlie):  
 Hi, this is Charlie in Seattle, and I got a question and a comment for Professor Bart.
@@ -2450,7 +2456,7 @@ Yeah.
 Monotheism has been the trend. That's right. Until the new age movement.
 
 [02:41:42] Art Bell:  
-All right, thank you. Again, I'm getting reports from Janie in Edna, Texas. Aren't there are a bunch of light balls flying near the coast? You can see them even with the street lights. Is there some sort of meteor shower tonight? There's kind of some kind of mass sighting going on in northern Mexico and the southern U.S. You might want to take a look. Wildcard Line. You're on the air with Dr. Bart Kosko. Hi.
+All right, thank you. Again, I'm getting reports from Janie in Edna, Texas: "Art, there are a bunch of light balls flying near the coast. You can see them even with the street lights. Is there some sort of meteor shower tonight?" There's kind of some kind of mass sighting going on in northern Mexico and the southern U.S. You might want to take a look. Wildcard Line. You're on the air with Dr. Bart Kosko. Hi.
 
 [02:42:02] Caller 6:  
 Good morning. Good morning, Art.
@@ -2474,7 +2480,7 @@ All right.
 And, you know, it's a really honor, really amazing topic going on here.
 
 [02:42:19] Art Bell:  
-Well, then contribute. You have a question.
+Well, then contribute. You have a question?
 
 [02:42:21] Caller 6:  
 It reminds me of that movie Demolition Man, and you know, it's kind of the perfect scenario. The guy gets woken up from the cryo freeze, and he's the same guy he was before. You know, he's perfectly intact. He can actually run after he's unfrozen.
@@ -2486,16 +2492,28 @@ Yes.
 Which, you know, is just completely unrealistic and so-
 
 [02:42:46] Art Bell:  
-Well, well, all right. Is it, Doctor, completely unrealistic that you would be cryogenically frozen, revived? I'm sorry, I'm never going to get that right. Cryonically frozen and then a hundred, two hundred years from now, revived and whatever was wrong is now fixed. You're either uploaded or your body is now perpetually healthy. They've managed to do something about immortality. Yeah, several things. Whatever.
+Well, well, all right. Is it, Doctor, completely unrealistic that you would be cryogenically frozen-
+
+[02:42:53] Bart Kosko:  
+Cryonically.
+
+[02:42:54] Art Bell:  
+Revived? I'm sorry, I'm never going to get that right. Cryonically frozen and then 100, 200 years from now, revived and whatever was wrong is now fixed. You're either uploaded or your body is now perpetually healthy. They've managed to do something about immortality.
+
+[02:43:15] Bart Kosko:  
+Yeah, several things.
+
+[02:43:16] Art Bell:  
+Whatever.
 
 [02:43:16] Bart Kosko:  
-In this movie, it's an interesting movie. Wesley Snipes is the bad guy, and he's frozen, and the cop goes after him, so he's left alone. They both come back, but the caller is correct. I mean, it's unrealistic to think you'd pop right out and five minutes later resume where you left off.
+In this movie, it's an interesting movie. Wesley Snipes is the bad guy, and he's frozen, and the cop goes after him, Sylvester Stallone. They both come back, but the caller is correct. I mean, it's unrealistic to think you'd pop right out and five minutes later resume where you left off.
 
 [02:43:28] Art Bell:  
 Right.
 
 [02:43:28] Bart Kosko:  
-But to your point, though, Art, whether you would have your old capabilities. Remember this, though. Most of us think that the way it will work is if you save part of your tissue, like your brain, that will reclone the body from the head stump. If you really want the body, and so it's not so much a keeping the old parts around, because after all, the kind of nanotechnology or molecular engineering you'll need to fix the ice damage and do a lot of other thing at the cell level for the brain, that it trivializes the science involved to grow a body back from the clonal the DNA material.
+But to your point, though, Art, whether you would have your old capabilities. Remember this, though. Most of us think that the way it will work is if you save part of your tissue, like your brain, that will reclone the body from the head stump. If you really want the body, and so it's not so much a keeping the old parts around, because after all, the kind of nanotechnology or molecular engineering you'll need to fix the ice damage and do a lot of other things at the cell level for the brain, that it trivializes the science involved to grow a body back from the clonal- the DNA material.
 
 [02:44:01] Art Bell:  
 Isn't that going to be concurrently possible, or even possible, before the uploading of a brain? That is to say, growing a new arm, leg, liver, heart, individual organs.
@@ -2516,10 +2534,10 @@ By the way, I can say everything about theology in two words: no evidence.
 Yeah. All right. And so, therefore,
 
 [02:45:00] Art Bell:  
-Your second question is
+Your second question is?
 
 [02:45:03] Caller 7:  
-Well. My second question was more of an essay question to let you kind of go off into the wild blue yonder. I was wondering what your thoughts were on the possibility of these. I believe you said sugar cube sized brain repositories or mind repositories, possibly being the start of a true diaspora, where individuals could transfer into this with whatever kind of you know maybe possibly nuclear who knows what power source, small vessels, and spread in all directions from the Earth, and basically explore. Who knows the universe?
+Well. My second question was more of an essay question to let you kind of go off into the wild blue yonder. I was wondering what your thoughts were on the possibility of these. I believe you said sugar-cube-sized brain repositories or mind repositories, possibly being the start of a true diaspora, where individuals could transfer into this with whatever kind of you know maybe possibly nuclear who knows what power source, small vessels, and spread in all directions from the Earth, and basically explore, who knows, the universe.
 
 [02:45:57] Bart Kosko:  
 I think we touched on a wonderful word, the diaspora. Like the diaspora of the Jews, it took many thousand years to come back to Israel. I think that once we're, for example, doing time in a bottle in liquid nitrogen. Whoever of you out there joined me, and the thousands signed up to do that, we sort of are people without a home, without a country, maybe without a society. We are a great diaspora of nothing but suspended minds. And so, once you bring them back in whatever form, information form, and you may very well not want to inhabit a body or bounce around up to Mars or have copies as backup on Mars or somewhere else, and that could over time look like a spread of almost a disease or some kind of new life form throughout the solar system, maybe beyond. You could certainly, for example, take the information, these chips, and just shoot it up in a bit stream into deep space.
@@ -2534,7 +2552,7 @@ Yeah,
 Never thought about it that way. Well, lots of material to do another program. What a pleasure it has been to have you here. You've held up after a three-hour lecture, and then coming on here and doing what a four-hour lecture virtually. You're holding up pretty well at this time of the morning. You must be a late. You must be a night person.
 
 [02:47:13] Bart Kosko:  
-I typically am. Art has been a lot of fun. I appreciate it.
+I typically am. Art, it's been a lot of fun. I appreciate it.
 
 [02:47:17] Art Bell:  
 Thank you very much. Good night, Doctor.
@@ -2543,4 +2561,4 @@ Thank you very much. Good night, Doctor.
 Good night.
 
 [02:47:19] Art Bell:  
-Let me just take one second to mention that we have massive sightings, and I mean massive sightings going on during the program. In fact, right now people are still seeing these things out across the entire Southwest U.S. Now we are hampered here in the desert by, believe it or not, clouds. We have clouds out there. Damn it! So I'm going to depend on a lot of you out there to grab your cameras, grab your video cameras with night shot, grab whatever you've got that will capture the images and send them me, and no doubt tomorrow night we'll have something of a discussion of what's been going on tonight. I'm a little sheltered in here, but I do have access to a lot of information, and I'm telling you, we've been getting hundreds of reports. So something's happening out there. We'll find out no doubt by tomorrow what it was. For tonight, I'm Art Bell. That's it from the High Desert. Ta-ta.
+Let me just take one second to mention that we have massive sightings, and I mean massive sightings going on during the program. In fact, right now people are still seeing these things out across the entire Southwest U.S. Now we are hampered here in the desert by, believe it or not, clouds. We have clouds out there. Damn it! So I'm going to depend on a lot of you out there to grab your cameras, grab your video cameras with NightShot, grab whatever you've got that will capture the images and send them to me, and no doubt tomorrow night we'll have something of a discussion of what's been going on tonight. I'm a little sheltered in here, but I do have access to a lot of information, and I'm telling you, we've been getting hundreds of reports. So something's happening out there. We'll find out no doubt by tomorrow what it was. For tonight, I'm Art Bell. That's it from the High Desert. Ta-ta.
