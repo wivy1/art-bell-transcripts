@@ -524,7 +524,13 @@ But I think it's a long ways off.
 I hope it's a long ways off. Thank you very much. Now they have, and I read this before I got ill. They have transferred a monkey's head from one monkey to another, and the monkeys, aware of their surroundings and movements and reactive to them. So you better think really hard about that one. I mean, think about that for a moment. The head of a monkey taken off and put on another monkey's body successfully. Think about that. East of the Rockies, you're on the air. Hi.
 
 [00:29:40] Caller 6:  
-Hello. Hello. Hello. Yes. Yeah. I was told to ask you a question.
+Hello. Hello.
+
+[00:29:41] Art Bell:  
+Hello.
+
+[00:29:42] Caller 6:  
+Yes. Yeah. I was told to ask you a question.
 
 [00:29:48] Art Bell:  
 You were actually told by somebody else.
