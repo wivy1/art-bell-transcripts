@@ -103,7 +103,7 @@ Well, fortunately or unfortunately, there wasn't any tape of me doing that. It w
 I see.
 
 [00:10:06] Chris Moneymaker:  
-And it was actually brought to my attention by a fellow player that was already busted out the tournament. So he was nice enough to let me know, and then so I started using that to my advantage later on the tournament, flaring my nostrils on purpose.
+And it was actually brought to my attention by a fellow player that was already busted out the tournament. So he was nice enough to let me know, and then so I started using that to my advantage later on in the tournament and started flaring my nostrils on purpose.
 
 [00:10:17] Art Bell:  
 Oh, oh, really? So in other words, when you wanted to send a false, that's pretty cool. And do these tells get sort of rumored around everywhere?
@@ -115,7 +115,7 @@ Yeah, I mean, you know, everybody thinks they have tells on everybody, and it's 
 Do you use them?
 
 [00:10:47] Chris Moneymaker:  
-Oh, that's my main part of my game is using them, but you have to be careful because, like, I was using my nose to throw off fake tells. There's a lot of people throwing off fake tells, so
+Oh, that's my main part of my game is using them, but you have to be careful because, like, I was using my nose to throw off fake tells. There's a lot of people throwing off fake tells, so -
 
 [00:10:56] Art Bell:  
 Yeah, yeah, it'd be psychology and double psychology, and I don't know how you'd get around that. I guess you just have to use your gut. And is that what you finally? I mean, you were at a table with people, Gus Hansen, for example. That guy scares the hell out of me. When I watch Gus play, he just scares me to death. I mean, the guy will bet on anything.
@@ -139,13 +139,13 @@ You're not required. You sign a contract in the beginning of the tournament and 
 If you were to describe your style of play versus other champions, Amarillo, Doyle, others, how would you describe your style of play?
 
 [00:13:22] Chris Moneymaker:  
-In general, it's aggressive, but it really just depends on the table. I play my style exactly to how my table plays. I mean, I don't sit down with a game plan or a way to play. I'm adapt it to whatever best fits the table I'm sitting on.
+In general, it's aggressive, but it really just depends on the table. I play my style exactly to how my table plays. I mean, I don't sit down with a game plan or a way to play. I'm adapted to whatever best fits the table I'm sitting on.
 
 [00:13:37] Art Bell:  
 Another thing that I've seen poker players do is for a certain period of time they'll be extremely aggressive, and then they'll totally switch gears and start throwing away cards. And you gasp when you see what they throw away. They're getting so conservative, it's crazy.
 
 [00:13:53] Chris Moneymaker:  
-Yeah, when you're playing really aggressive, that's I mean, it's called changing gears. And when you get really crazy, you start raising a bunch of hands. People start to believe that you're just doing nothing but stealing the whole time, and they'll start calling you with a bunch of stuff. And you know, you really don't want to be in like you know, Gus. He changes gears. You just don't see it as much. He does change gears and he banks it down. But you know, when people start calling you with anything, it can get sort of scary. So to turn that off, you start playing more solid hands without them sort of knowing. You're still giving off the impression that you're stealing a lot and that you're raising and you're being aggressive, but you're really not.
+Yeah, when you're playing really aggressive, that's I mean, it's called changing gears. And when you get really crazy, you start raising a bunch of hands. People start to believe that you're just doing nothing but stealing the whole time, and they'll start calling you with a bunch of stuff. And you know, you really don't want to be in like you know, Gus. He changes gears. You just don't see it as much. He does change gears and he backs it down. But you know, when people start calling you with anything, it can get sort of scary. So to turn that off, you start playing more solid hands without them sort of knowing. You're still giving off the impression that you're stealing a lot and that you're raising and you're being aggressive, but you're really not.
 
 [00:14:27] Art Bell:  
 Okay, you're going to have to remind me of which tournament this was because I've seen so many. But I watched you in a tournament fairly recently. It may have been some time ago. They delay these things, but you started off with a whole lot of money, and they just beat the hell out of you. I mean, they just really took you to the cleaners. Which one was that? It was televised.
@@ -157,7 +157,7 @@ I don't remember getting taken to cleaners much recently. The only one that we s
 I think that was it.
 
 [00:15:07] Chris Moneymaker:  
-Yeah, we all started with 100,000 in chips, and they start the blinds real high in that. It was a fun type game. It was you know just have a good time. I flopped. I got a straight on the river, and a girl had a full house. And you know I thought she may had the full house, but I called anyways. It's sort of second guessing my first gut instinct, but you know it happens sometimes in poker. So
+Yeah, we all started with 100,000 in chips, and they start the blinds real high in that. It was a fun type game. It was you know just have a good time. I flopped. I got a straight on the river, and a girl had a full house. And you know I thought she may had the full house, but I called anyways. It's sort of second guessing my first gut instinct, but you know it happens sometimes in poker. So -
 
 [00:15:32] Art Bell:  
 Yeah, like they keep saying that's poker.
@@ -205,7 +205,7 @@ If I- I mean, it's not that I admire anybody in the sport. I mean, it's you know
 Fear him?
 
 [00:19:39] Chris Moneymaker:  
-I don't fear. If there's a person I fear, it's probably Johnny Chan. He's probably the scariest guys out there.
+I don't fear. If there's a person I fear, it's probably Johnny Chan. He's probably one of the scariest guys out there.
 
 [00:19:45] Art Bell:  
 Really?
@@ -223,7 +223,7 @@ I played with him several times, and he's just he's a difficult person to get a 
 Are you going to? Well, you won $2.5 million. Everybody always wants to know this. When somebody, when a gambler, wins $2.5 million, does he go out and invest it in stocks and bonds and do all the things that most people would do, or does he gamble it?
 
 [00:20:35] Chris Moneymaker:  
-Well, that's a good question. I gambled some of it, and then I put a lot of it away in stocks and bonds. I was an accountant going into it, and I went back to work. My intention was to not play poker and just be at work, but then the whole poker boom took place, and
+Well, that's a good question. I gambled some of it, and then I put a lot of it away in stocks and bonds. I was an accountant going into it, and I went back to work. My intention was to not play poker and just be at work, but then the whole poker boom took place, and -
 
 [00:20:53] Art Bell:  
 And you started getting invitations and stuff like that, right?
@@ -235,7 +235,7 @@ Exactly. I got some endorsements and some appearance money, and things started t
 All right, playing poker, Chris Moneymaker. Hold it right there, bottom of the hour. We'll be right back.
 
 [00:23:04] Ross Mitchell:  
-With Art Bell, call the Wild Card line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies. Call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:45] Art Bell:  
 My guest is Chris Moneymaker. He started with $40 on the internet, won the 2003 World Series of Poker No Limit Hold'em Championship. It's quite a story. All right, we'll get right back to- If you've never seen the poker tournaments, you're really missing something. You know, the Travel Channel, ESPN, others-they carry them, and they're incredible. I mean, hundreds of thousands of dollars, even sometimes millions of dollars on one hand, and you get to see the hole cards. You know what the other guy's got, and we're thinking that accounts for the popularity of the game on television. Whatever it is, it's dramatic, it's interesting. In fact, it's fascinating. It will rivet you, and the winner of the 2003 World Series of Poker is with us tonight in this hour. Next hour, by the way, Timothy Good and UFOs. But right now, Chris Moneymaker. And Chris, have you played with Fossil Man?
@@ -253,7 +253,7 @@ I wear my Oakley sunglasses basically just to hide my eyes like he does. Other t
 How important are the eyes in the you know in terms of the rest of the face? I mean, tics and all the rest of it, the way you look, or even flaring your nostrils, whatever. How important are the eyes?
 
 [00:25:41] Chris Moneymaker:  
-Well, it's all important. Eyes are definitely a very important part. It's one of the things I look at first, and if I can't find anything there, I go on to other places. But it's definitely a part, and you know, some people hide them, some people don't. It's advantage to hide everything. I mean, you never know what's going to give something away. So,
+Well, it's all important. Eyes are definitely a very important part. It's one of the things I look at first, and if I can't find anything there, I go on to other places. But it's definitely a part, and you know, some people hide them, some people don't. It's advantage to hide everything. I mean, you never know what's going to give something away. So -
 
 [00:26:00] Art Bell:  
 There's a big controversy about showing hole cards. Plenty of people think that you never, ever, ever show your cards at the end of a hand. Some other people do it. It seems like just for, I don't know. What's your view on that? Do you show sometimes or not? Not ever.
@@ -268,7 +268,7 @@ Tilt, tilt. That's such an interesting word, and also the title of a new ESPN. H
 Unfortunately, I'm not around to watch too much TV. I've heard it, a different show.
 
 [00:26:50] Art Bell:  
-Yes,
+Yes.
 
 [00:26:51] Chris Moneymaker:  
 I haven't had a chance to watch it.
@@ -289,7 +289,7 @@ Oh, of course. If you're a poker player, you've been tilted. I mean, you know, I
 And when it happens, are you then placing bets just for revenge, or how does it affect you?
 
 [00:27:37] Chris Moneymaker:  
-Usually, just make bad decisions. I mean, in one hand that you would normally fold, you raise with, and you would call off all your chips when you shouldn't be in the hand. I mean, it takes you a lot of different ways. Usually, if I know I'm going on tilt, I try to walk around for a while and cool off for at least five minutes. It's better to lose a couple blinds and miss a couple hands rather than you know throw all of your chips away because you're mad.
+Usually, just make bad decisions. I mean, in one hand that you would normally fold, you raise with, and you would call off all your chips when you shouldn't be in the hand. I mean, it affects you a lot of different ways. Usually, if I know I'm going on tilt, I try to walk around for a while and cool off for at least five minutes. It's better to lose a couple blinds and miss a couple hands rather than you know throw all of your chips away because you're mad.
 
 [00:28:01] Art Bell:  
 Aha! So you'll sacrifice, and when you do, when you get up and you walk away, you do miss. I mean, you've got to still contribute whatever the blind is, right?
@@ -301,7 +301,7 @@ Oh, definitely. You're sacrificing blinds.
 So in a big game, that you might not have that opportunity.
 
 [00:28:16] Chris Moneymaker:  
-In a big game, you still have the opportunity. Usually, the big games, the blinds are not overly. I mean, some of the bigger games are $25, $50, no limit, where you mean you might lose $75 or $150, which is in that game is not that huge of a game, huge amount to lose. So,
+In a big game, you still have the opportunity. Usually, the big games, the blinds are not overly. I mean, some of the bigger games are $25, $50, no limit, where you mean you might lose $75 or $150, which is in that game is not that huge of a game, huge amount to lose. So -
 
 [00:28:33] Art Bell:  
 So you're that well controlled that you'd miss a couple, just to sort of gather yourself back together again.
@@ -313,7 +313,7 @@ Well, it's not the well controlled. It's I've learned my lesson a couple times, 
 Do you have anybody that's generally watching you and can tell you when you're beginning to tilt?
 
 [00:28:52] Chris Moneymaker:  
-Not really. My fiance and my father both watch me when I play, but they watch me more for just entertainment value than anything else. No one really watches me to watch me. So,
+Not really. My fiance and my father both watch me when I play, but they watch me more for just entertainment value than anything else. No one really watches me to watch me. So -
 
 [00:29:03] Art Bell:  
 All right. How do you feel about at a poker table? Sometimes there will be one person who will just talk your ear off. I mean, you're trying to concentrate and do whatever you do, mentally, and some guy is just rattling away, talking about everything that happens at the table and a lot that doesn't. How do you feel about that?
@@ -325,7 +325,7 @@ It depends on the game. If it's a lower game or not such a serious game, I'll si
 Yeah. Do you ever talk to guys to, you know, ruin their concentration?
 
 [00:29:56] Chris Moneymaker:  
-If I know it's going to help, yeah. I mean,
+If I know it's going to help, yeah. I mean -
 
 [00:29:58] Art Bell:  
 Whatever does it?
@@ -337,10 +337,10 @@ It does help. Yeah, I mean it all depends on the person. So use every little tri
 I've seen. I mean, you've been called by those. You know, I did a little internet search on you, and a number of people have written stories about you, and they all seem impressed with how much of a gentleman you are after the game. Now, of course, I don't get to see that a lot on television. But when you get up from the table, you shake hands with everybody. I might add, not everybody does. There are some pretty poor losers, aren't there?
 
 [00:30:33] Chris Moneymaker:  
-I mean, there are some poor losers, and there's some very good gentlemen in the game. It's a great game because I think more and more now you're seeing a lot more gentlemen in the game.
+I mean, there are some sore losers, and there's some very good gentlemen in the game. It's a great game because I think more and more now you're seeing a lot more gentlemen in the game.
 
 [00:30:42] Art Bell:  
-Well, yes, but there are some, and they throw things around. I've seen things on television. Of course,
+Well, yes, but there are some, and they throw things around. I've seen things on television. Of course -
 
 [00:30:49] Chris Moneymaker:  
 Oh, there are definitely some sore losers.
@@ -424,7 +424,7 @@ Well, you see, you give people like us hope. You know, people like myself. And I
 I thought I was in the top 40%, probably. The term- I think if you're in the top 30, 40%, you have a chance to win. I was sitting across from a guy for two days, Chris Grigorian. He wore a hat that said "Anyone can win," and I just kept using that as my mantra the whole way through.
 
 [00:35:19] Art Bell:  
-Anyone can win. And did you remain as aggressive? And by aggressive, folks, we mean even if you're sitting there with, you know, a seven and a two or something, you still come roaring out with $100,000 or some crazy that makes everybody gulp five times. Did you stay that? Were you that aggressive straight through? Did a lot of switch up?
+Anyone can win. And did you remain as aggressive? And by aggressive, folks, we mean even if you're sitting there with, you know, a seven and a two or something, you still come roaring out with $100,000 or something crazy that makes everybody gulp five times. Did you stay that? Were you that aggressive straight through? Did a lot of switch up?
 
 [00:35:45] Chris Moneymaker:  
 Oh, tons of switch up. The very beginning, the first two days, actually, I was probably the least aggressive anybody in the whole tournament. I just wanted to last as long as I could. That was my sole purpose was to stay in there as long as I could, and I didn't really mix it up very much for the first two days. I, you know, I kept making money because I had good hands. It's not till the third day that I really start being aggressive, and I just I didn't change gears much till the third day. Then I started going real fast, and then real slow, then back fast again.
@@ -445,13 +445,13 @@ Oh, you're right in the first part. My accounting job was pretty boring. Most ac
 Exactly.
 
 [00:37:48] Chris Moneymaker:  
-I just was your unusual accountant. I grew up playing blackjack and hustling pool and playing sports and things like that, and that was something I was always drawn to. So,
+I just was your unusual accountant. I grew up playing blackjack and hustling pool and playing sports and things like that, and that was something I was always drawn to. So -
 
 [00:37:58] Art Bell:  
 Ah.
 
 [00:37:59] Chris Moneymaker:  
-I was sort of, I guess, a different. You know, I didn't want to be an accountant going through school. I changed midway through college and thought it was something that was easy. I could just make some money at. So,
+I was sort of, I guess, a different. You know, I didn't want to be an accountant going through school. I changed midway through college and thought it was something that was easy. I could just make some money at. So -
 
 [00:38:09] Art Bell:  
 Have you had the opportunity to meet Amarillo Slim?
@@ -463,7 +463,7 @@ I have. I've actually met him a couple times.
 The guy is crazy. I, you know, I interviewed him, and this guy over his lifetime, Chris has bet. I mean, he'll bet on how to get a cat to hold on to something. You know, anything in the world, this guy will bet on. Is there much of that in you? I mean, not just poker. Have you been a gambling guy all through your accounting career?
 
 [00:38:35] Chris Moneymaker:  
-Yeah, all the way up until where I won, and probably a year after I won. Now, not much anymore. I mean, I used to bet. You know, what time the sun would come up? It didn't matter. I mean, I could bet on anything, but anymore, I don't do that. It's just you know, I play poker now. So,
+Yeah, all the way up until where I won, and probably a year after I won. Now, not much anymore. I mean, I used to bet. You know, what time the sun would come up? It didn't matter. I mean, I could bet on anything, but anymore, I don't do that. It's just you know, I play poker now. So -
 
 [00:38:51] Art Bell:  
 Uh huh. It sounds like you've sort of, well, in other words, you'd gamble on anything, and now that you've hit the big one, you've retreated into sort of the higher world of the bigger name poker players. Is that right?
@@ -541,7 +541,7 @@ It'll help. I mean, basically, what it is, it just tells my story and it sort of
 So there is a lot of that.
 
 [00:42:30] Chris Moneymaker:  
-Yeah, it's more of an entertainment read than anything else. Everybody that's read it, it's a really quick, quick read and a very fun read. So,
+Yeah, it's more of an entertainment read than anything else. Everybody that's read it, it's a really quick, quick read and a very fun read. So -
 
 [00:42:36] Art Bell:  
 Well, I did read the first few pages and it looks absolutely fascinating. So I wish you well with the book. And are we going to see you at another final table soon?
@@ -559,7 +559,7 @@ Hey, thank you.
 See you later. Chris Moneymaker won the 2003 World Series poker. From the high desert, middle of the night. This is Coast to Coast AM. I'm Art Bell. Coming up in a moment, the world of ufology, and Timothy Good.
 
 [00:44:59] Ross Mitchell:  
-Wanna take a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint Access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint Access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:41] Art Bell:  
 A page in ufology is about to be turned. More ways than one. Coming this Thursday, the ABC television network will do a two-hour special with Peter Jennings. That'll begin at eight o'clock, and all of you out there who have DVRs, you want to enter that very quickly so that you don't miss it. Tapes, set, and all the rest of it. Two hours on UFOs on ABC nationwide prime time. It's about time, don't you think? That is the subject we will engage in now on Coast. Timothy Good has conducted worldwide research on the UFO phenomenon, including interviewing key witnesses and discussing the subject with astronauts, military and intelligence specialists, pilots, politicians, scientists; has lectured at universities, schools, at many organizations, and has even been invited for discussions at the Pentagon in 1998 and at the headquarters of the French Air Force in 2002. He has acted as consultant for several U.S. congressional investigations. He's born in London. In fact, he's in London now. Timothy Good gained a scholarship as a violinist to the Royal Academy of Music, where he won prizes for solo, chamber, and orchestral playing. He played for 14 years with the London Symphony Orchestra. He has also freelanced as a session player for television dramas, commercials, feature films, and recordings with pop musicians, for example, Phil Collins, George Harrison, Elton John, Paul McCartney, and Rod Stewart, and even U2. So, my God, what a background for somebody into ufology! Coming up in a moment, Timothy Good. Radio. The who's who of ufology definitely was visited by ABC Television for this forthcoming documentary, and certainly, the name Timothy Good is smack dab in the middle of all of that. So, I suspect they probably reached out to you, Timothy, one way or the other. Did you speak to ABC?
@@ -568,7 +568,7 @@ A page in ufology is about to be turned. More ways than one. Coming this Thursda
 Yes, I spoke to one of the researchers who just asked my opinion and if I could put them in touch with certain key witnesses and things like that.
 
 [00:48:23] Art Bell:  
-Yes,
+Yes.
 
 [00:48:23] Timothy Good:  
 I think I just helped them with one case actually. So that was the extent of my involvement.
@@ -580,7 +580,7 @@ Well, they spent two days with me, Timothy. Two days here at my home.
 Great.
 
 [00:48:32] Art Bell:  
-It was pretty incredible. It would be about thirty seconds, probably on TV. Anyway, the really important thing here is that it is going to be a two-hour big network ABC primetime documentary on UFOs, and the big question on everybody's mind, Timothy, even my mind. You never know what television is going to do. It's being billed. You heard the ad for it run a minute ago. It's being billed as a serious investigative piece on ufology. Any idea? Do you know how it's going to come out? How they're going to treat it? Do you have any sense?
+It was pretty incredible. It would be about 30 seconds, probably on TV. Anyway, the really important thing here is that it is going to be a two-hour big network ABC primetime documentary on UFOs, and the big question on everybody's mind, Timothy, even my mind. You never know what television is going to do. It's being billed. You heard the ad for it run a minute ago. It's being billed as a serious investigative piece on ufology. Any idea? Do you know how it's going to come out? How they're going to treat it? Do you have any sense?
 
 [00:49:08] Timothy Good:  
 I know nothing other than their press release, Art, I'm afraid. But who knows? If you recall, way back in the late 1980s, do you remember UFO Cover Up Live, which was, I think, a two-hour production airing in Moscow and Washington simultaneously, and there was quite a bit of material forthcoming from some retired military guys, if you recall.
@@ -619,10 +619,10 @@ Well, according to Dr. Dick Haines, Richard Haines, who runs the National, you k
 That's a lot.
 
 [00:51:14] Timothy Good:  
-It's a great deal, and I think there have probably been a great deal more because many pilots do not report their sightings. Civilian pilots don't report them for fear it's a bad career move, particularly if they're in a major airline. We found that out, and there are in fact regulation orders, procedure orders. There were published in America way back in the 1950s for the reporting of these things, and the press was to be avoided. But as far as the military concerned, of course, there are strict regulations, and many, many encounters remain classified at an above top secret level in the interest of national security. And I can understand that because, as General Chidlaw said many years ago, and he was head of Air Defence Command at one time, we've lost many men and planes trying to intercept these objects, and that is a fact. And I think that's quite disturbing. There have also been disturbing near collisions with airliners as well as military aircraft, and this would be disturbing if all the facts were known. But
+It's a great deal, and I think there have probably been a great deal more because many pilots do not report their sightings. Civilian pilots don't report them for fear it's a bad career move, particularly if they're in a major airline. We found that out, and there are in fact regulation orders, procedure orders. There were published in America way back in the 1950s for the reporting of these things, and the press was to be avoided. But as far as the military concerned, of course, there are strict regulations, and many, many encounters remain classified at an above top secret level in the interest of national security. And I can understand that because, as General Chidlaw said many years ago, and he was head of Air Defence Command at one time, we've lost many men and planes trying to intercept these objects, and that is a fact. And I think that's quite disturbing. There have also been disturbing near collisions with airliners as well as military aircraft, and this would be disturbing if all the facts were known. But I think we have to -
 
 [00:52:23] Art Bell:  
-I think technically it's particularly disturbing in view of the fact that the United States government just simply dismisses UFOs, and I think they've said they're not a threat to national security, and so they don't chase them.
+Well, Timothy, it's particularly disturbing in view of the fact that the United States government just simply dismisses UFOs, and I think they've said they're not a threat to national security, and so they don't chase them.
 
 [00:52:37] Timothy Good:  
 Well, they do, and people say to me, "You know, Tim, why if these things are so super technologically advanced, and they've got presumably very adequate means of protecting themselves, why do we continue to send jets up chasing them?" My answer to that is that we require as much data from these craft as possible. We need gun camera film. We need radar signatures. We need communication signatures. We need all sorts of infra, all sorts of things across the spectrum to check and double check against previous experiences, Just how near we can get to these things, what the effects are, and we can learn a great deal more about their technology.
@@ -631,7 +631,7 @@ Well, they do, and people say to me, "You know, Tim, why if these things are so 
 Well, Timothy, you mentioned gun cameras. It seems to me that through all the years, we should have gun camera footage.
 
 [00:53:29] Timothy Good:  
-We do,
+We do.
 
 [00:53:30] Art Bell:  
 And we do have. Yeah. How much?
@@ -640,7 +640,7 @@ And we do have. Yeah. How much?
 We have a lot of it.
 
 [00:53:35] Art Bell:  
-Oh,
+Oh.
 
 [00:53:35] Timothy Good:  
 It's just most of it's being withheld. I spoke to a senior official in the Ministry of Defence. This is before Nick Pope, by the way. One of Nick Pope's predecessors. Nick, headed the UFO desk at the Ministry of Defence from 1991 to 1994. But back, you know, twenty years prior to that, Ralph Noyes headed the same department, and he told me that part of his briefing was to be shown military gun camera clips of UFOs, and he saw them. He said they weren't absolutely sensational by any means, but these are things that you know have either been lost conveniently or destroyed or just completely withheld in the interests of security.
@@ -652,7 +652,7 @@ Well, Timothy, speaking of security, I'm in America where we still have the Firs
 Yes, generally speaking, records are withheld. Certain military records and others are withheld, typically for thirty years, but often to fifty years, sometimes a hundred years, and sometimes some things never get released at all. A classic example is that in the last few years we've had some top secret documents relating to Britain's- the British government's Flying Saucer Working Party, as it was called, which was established in 1950 under Prime Minister Clement Attlee, and those were only released in 2002 because they date back to 19 you know the early 1950s. In fact, they were released I think 2001, and there's still things being withheld, and we do now have a Freedom of Information Act now. You've had one for some what thirty-five years.
 
 [00:55:33] Art Bell:  
-Long time, yes,
+Long time, yes.
 
 [00:55:34] Timothy Good:  
 I guess. Well, this was passed by Act of Parliament, and it's now in place as of January 1, 2005. And the Ministry of Defence, anticipating that the cranky ufologists would be bombarding them with requests for all the UFO data,
@@ -670,7 +670,7 @@ Did it?
 And a lot of stuff has been released. Nick Pope tells me that most of it's innocuous, but it has actually generated a tremendous amount of interest in the press, more than any other aspect of the Freedom of Information Act. And just last month, there were huge articles, you know, in the Times, the Telegraph, the Financial Times, the Independent. Those are, you know, main newspapers, and some of the smaller papers, local papers. But tremendous interest, and there was a huge article by Nick on the release of these things. And interestingly, those who are determined still to debunk everything, such as the Times, they had an editorial. First of all, there was an article in the Times which ignored all the really good reports by you know RAF people, the good reports, impressive reports by pilots and other military officers, which really quite startling cases. It ignored those and concentrated on the lights in the sky, and the balloons and the kites, and said how Britain's X-Files said that UFOs were just a waste of time. That was the headline, and the editorial actually said, "Pie in the sky, flying saucers are close encounters with the human imagination."
 
 [00:57:28] Art Bell:  
-Well,
+Well -
 
 [00:57:29] Timothy Good:  
 I really, you know, that really got me going, and I fired off an email to the Times editorial, but it was never published, of course.
@@ -739,7 +739,7 @@ Yes, well, of course, his interest goes back to 1974, if not earlier, when he wa
 Do you believe that a U.S. president or even a British prime minister can take office and on their first day tell their aide, "Look, here I am. I want everything on my desk that we know about UFOs, and I want it there in the morning." Can they do?
 
 [01:03:32] Timothy Good:  
-They can try. President Clinton tried. He didn't get anywhere fast, that's for sure. So
+They can try. President Clinton tried. He didn't get anywhere fast, that's for sure. So -
 
 [01:03:39] Art Bell:  
 Do you really know that? I mean, maybe he did find out everything, and maybe that everything included, you know, not informing the American people for the following reasons.
@@ -757,13 +757,13 @@ That's absolutely true. I wholeheartedly agree. I don't know all the reasons for
 All right, Timothy, hold on. We're at the bottom of the hour. My guest from London, England, is Timothy Good. On a Saturday night, Sunday morning for some of you, this is Coast to Coast AM, doing what it does best in the darkness.
 
 [01:06:59] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:07:40] Art Bell:  
 Actually, I think seven horses are galloping. Good morning, everybody. But we are, you know, being visited. You don't really question that, do you? They are up there. I know. I had one right above my head. It's kind of hard to deny when that happens to you. Be right back.
 
 [01:08:16] Art Bell:  
-Sure is interesting. Timothy Good just suggested that it's a trickle down sort of slow release policy regarding this information that absolutely couldn't be released in mass. It just couldn't. It would upset the you know the whole world would go on tilt. And so I've wondered a little bit over the years, and I've been doing this for a lot of years now, folks, whether I could actually be part of that process, an unwitting dupe, as it were, trickling out information that the government wants trickled out. Of course, that would make many other people, including the ABC television network, part of that process. Timothy, have you ever wondered if you were part of that process?
+Sure is interesting. Timothy Good just suggested that it's a trickle down sort of slow release policy regarding this information that absolutely couldn't be released en masse. It just couldn't. It would upset the you know the whole world would go on tilt. And so I've wondered a little bit over the years, and I've been doing this for a lot of years now, folks, whether I could actually be part of that process, an unwitting dupe, as it were, trickling out information that the government wants trickled out. Of course, that would make many other people, including the ABC television network, part of that process. Timothy, have you ever wondered if you were part of that process?
 
 [01:09:00] Timothy Good:  
 Oh yes, indeed.
@@ -796,7 +796,7 @@ And this information was given to a friend of mine, an ex Army intelligence guy,
 How much of that?
 
 [01:09:59] Timothy Good:  
-Yes,
+Yes.
 
 [01:10:00] Art Bell:  
 How much of that can you relate here?
@@ -817,7 +817,7 @@ Well, let's be clear on this, Timothy. I asked you the question about the presid
 Absolutely.
 
 [01:11:13] Art Bell:  
-Sort of a Majestic 12, or its equivalent,
+Sort of a Majestic 12, or its equivalent?
 
 [01:11:16] Timothy Good:  
 Or its equivalent. But of course, what I was told that, for example, a hundred, at least a hundred people in OSI, which is the Air Force Intelligence Office of Special Investigations, there are at least a hundred people. I'm going back to again to 1986, 1989, because that's when this information was given. There were at least a hundred people in OSI who had knowledge in varying degrees about the extraterrestrial presence and were actually dealing with it. When I was in the Pentagon in 1998, at the invitation of General Kenneth Israel, who was then director of the Defense Airborne Reconnaissance Office, as it was then called, they at that time handled the unmanned spy planes, the UAVs, unmanned aerial vehicles.
@@ -835,7 +835,7 @@ A policing task.
 That was his opinion.
 
 [01:12:32] Art Bell:  
-As in,
+As in?
 
 [01:12:33] Timothy Good:  
 Make of that what you will.
@@ -871,10 +871,10 @@ Yes, Timothy, but a natural inference from that statement would be that there co
 That could be. There could be. Other, or they might even be messing around with the tectonic plates for their own purposes to protect their bases or to protect the Earth. You know, that's the good news. I mean, there's always good news and bad news. It's like you know, whatever threat is posed by aliens, we have to look at the positive side of things. The fact that they've shown their ability to paralyze our nuclear missile bases.
 
 [01:16:23] Art Bell:  
-Well,
+Well -
 
 [01:16:24] Timothy Good:  
-At the drop of a hat,
+At the drop of a hat.
 
 [01:16:25] Art Bell:  
 They have shown that too, haven't they?
@@ -924,7 +924,7 @@ Now I have seen that device and handled it and photographed it.
 Really?
 
 [01:20:41] Timothy Good:  
-The unfortunate thing is, and it's as I refer to as the fly in the ointment, is that it does look very very conventional. It looks like some kind of bracket with space provisions for fasteners or screws or whatever. It's about eleven inches long. It has been analysed, and it is-it does appear to be conventional aluminium. Aluminum. So that's a problem. But on the other hand, you know, we have the testimony of these two witnesses, and they're absolutely adamant that this thing did event. So there is this contradiction which I'm left with, and it is a stumbling block for me. I have to say.
+The unfortunate thing is, and it's as I refer to as the fly in the ointment, is that it does look very, very conventional. It looks like some kind of bracket with space provisions for fasteners or screws or whatever. It's about 11 inches long. It has been analysed, and it is-it does appear to be conventional aluminium. Aluminum. So that's a problem. But on the other hand, you know, we have the testimony of these two witnesses, and they're absolutely adamant that this thing did event. So there is this contradiction which I'm left with, and it is a stumbling block for me. I have to say.
 
 [01:21:25] Art Bell:  
 What about Roswell itself, Timothy?
@@ -933,7 +933,7 @@ What about Roswell itself, Timothy?
 Roswell happened.
 
 [01:21:31] Art Bell:  
-It happened. I mean,
+It happened. I mean -
 
 [01:21:33] Timothy Good:  
 Roswell happened.
@@ -1020,7 +1020,7 @@ There's so much information attached to that story. I mean, this being appeared 
 All right, tell you what, Timothy, it's top of the hour. Hold tight. When we come back, we'll have a full hour. Good thing about long-form talk radio, you can get into some of these things, and we will.
 
 [01:28:45] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:29:27] Art Bell:  
 Oh yes, when it comes to the details of a two-hour meeting with an alien being, then I have time. We all have time for some of the good details of that coming right up.
@@ -1032,7 +1032,7 @@ Tomorrow night in the psychic world, the real McCoy is here. Russell Targ is her
 Well, the first thing that Sir Peter noticed during this meeting was that this guy, whoever he was, was able to read his mind. And later on, Sir Peter told me he didn't write about this in his book, but he told me that what disturbed him more than anything else was the fact that this guy knew all Britain's top secret nuclear secrets. And well, he began by explaining that man was now striving to sort of break his earthly bonds and travel to the moon and planets beyond. We were developing, but there was a dark age on Earth. We were prepared to sacrifice almost anything: the natural environment, animals, and humans. And there was a dreadful spectre of blowing up our world. So they were concerned, it seems, about that. He went on to the origins of life in the universe. Stated that most of the UFOs we see are robot controlled. Some are manned in order to oversee the whole program, and to ensure that the probes do not land or crash by accident. And they spoke that there have been, since time immemorial, observers of our planet, vessels out of the sky bringing strange visitors, and that contact has been established on a very selective basis, where they judge that such contact could not harm either party. And apparently, they say they've studied Earth for a very long time. They have extraordinary technological abilities, very highly developed mental powers, including extrasensory, thought reading, hypnosis, and this I find particularly interesting: the ability to use different dimensions.
 
 [01:32:21] Art Bell:  
-As a matter of fact, I was going to ask you somewhere down the line that you know beings coming from light years and light years away seems incredible. Maybe it can be done, but it seems incredible. But if we just you know if we had someone come from another dimension, they would appear to us to be as alien as if they had come from another planet. And of course, you know, you just hop, skip, and a jump from another dimension if you know how to do it. So,
+As a matter of fact, I was going to ask you somewhere down the line that you know beings coming from light years and light years away seems incredible. Maybe it can be done, but it seems incredible. But if we just you know if we had someone come from another dimension, they would appear to us to be as alien as if they had come from another planet. And of course, you know, you just hop, skip, and a jump from another dimension if you know how to do it. So -
 
 [01:32:53] Timothy Good:  
 Well, the implication in this case is that these beings are related. Some of them, at any rate, are related to us genetically. What I've heard from other sources is that some of these highly advanced beings are indeed responsible for upgrading humanity, upgrading the development of human beings, going way back tens of thousands of years. As to the dimensional aspect, I don't doubt that there are beings who exist solely in other dimensions. But the implication here is that this guy was quite physical, quite solid, but that their races are so advanced that they can manipulate dimensions, and I think this happens with their spacecraft. There's a number of intriguing accounts by people claiming contact to say that it is a question not just a linear travel. I'm sure you've heard all this before, all you listeners, and you, of course, Art, that they manipulate space time, as Einstein called it, by folding it rather than traveling in a linear mode. So that to manipulate space time is to manipulate a dimension. And I think this would account for their extraordinarily rapid disappearances. Some time, sometimes maybe they're just going so fast in the blink of an eye. But I think at other times they're just translating into another dimension to get where they want to in a you know in maybe split seconds.
@@ -1041,7 +1041,7 @@ Well, the implication in this case is that these beings are related. Some of the
 Let's jump back to something you said. You said that we're some have some relationship to them genetically. Boy, that sure is one sentence that covers a lot of territory, Timothy.
 
 [01:34:34] Timothy Good:  
-Yes, well, of course, this has been mentioned by a number of researchers going way back. And
+Yes, well, of course, this has been mentioned by a number of researchers going way back. And -
 
 [01:34:40] Art Bell:  
 Yes, well, are they our creators?
@@ -1095,13 +1095,13 @@ Yes, Richard Sauder, I believe, has done a great deal of work on that. If I'm co
 So if we have a relation, a genetic relationship to them,
 
 [01:38:58] Timothy Good:  
-To some of them,
+To some of them.
 
 [01:38:58] Art Bell:  
 To some of them, then you know this. This does beg questions about all these religions that man has on Earth, and these concepts of a creator leading you down that path.
 
 [01:39:14] Timothy Good:  
-Well, I think it's undeniable. I mean, you've only got to look at the Bible. I mean, there are reports apparently in the Hindu Vedas and the Brahmin records that the Bible is absolutely chock full of extraordinary incidences of strange beings who mated with
+Well, I think it's undeniable. I mean, you've only got to look at the Bible. I mean, there are reports apparently in the Hindu Vedas and the Brahmin records that the Bible is absolutely chock full of extraordinary incidences of strange beings who mated with -
 
 [01:39:33] Art Bell:  
 Yes, it is.
@@ -1125,7 +1125,7 @@ And then you know the Ezekiel, Elijah, and the flying chariot. All these things,
 Well, it has to be said that so many of the modern sightings and close contact sightings seem to involve reproduction, a study of reproduction, reproductive organs. When you get stories from people who have been abducted, sex- frequent, very frequently. I, you know, I was really surprised, Timothy, at the amount of sexual content in abduction stories. When you really get down to brass tacks with abductees,
 
 [01:41:13] Timothy Good:  
-Yes,
+Yes.
 
 [01:41:14] Art Bell:  
 It's remarkable.
@@ -1146,7 +1146,7 @@ All the time. All the time, Timothy.
 I think it's for their benefit, more likely. I spoke to an abductee in Puerto Rico. Puerto Rico is a country I visited on seven occasions, and I met a contactee there who claims to have been taken to an alien base within Puerto Rico, and he saw many different types of craft in this giant cavern within the mountains, and they said, you know, nothing to be afraid of. You know, this is something we want to help you out, and so forth. And they mentioned, I believe, the hybridisation. And I asked this abductee what he thought the true purpose of this hybridisation process was, and he was convinced it was for their own benefit to help them to adapt to this planet.
 
 [01:42:25] Art Bell:  
-Well, I've interviewed many, many abductees, and the vast majority of them, Timothy, say that these are our friends. These are beneficial beings who want nothing but the very best for us, and their treatment while being abducted was absolutely superb. Not a bad word to say about them, Timothy. But to put it crudely, their minds have been screwed with. So
+Well, I've interviewed many, many abductees, and the vast majority of them, Timothy, say that these are our friends. These are beneficial beings who want nothing but the very best for us, and their treatment while being abducted was absolutely superb. Not a bad word to say about them, Timothy. But to put it crudely, their minds have been screwed with. So -
 
 [01:42:56] Timothy Good:  
 I think so. I think so.
@@ -1242,7 +1242,7 @@ The atomic bomb. The atomic bomb. Now, that must have been a real marker in time
 I would think so. Definitely, absolutely, definitely. It would also explain the concentration of sightings in the New Mexico area, as you know, all the testimony from the military and scientific people who were summoned urgently to meetings in the 1940s, you know, about all these strange objects hovering over our rocket sites and nuclear sites.
 
 [01:46:44] Art Bell:  
-Well,
+Well -
 
 [01:46:45] Timothy Good:  
 They continue to do that, by the way.
@@ -1275,7 +1275,7 @@ Well, exactly. That's another possibility that I've considered.
 Okay. My guest is Timothy Good. Stay right there, Timothy. Bottom of the hour. Timothy Good wrote Above Top Secret and so many other books. So many other books that by now you must have heard of his name. Certainly, if you're into ufology, you know Timothy Good. If not, keep listening, and we'll expand as we go along from the high desert in the middle of the night, this is Coast to Coast AM, rocking the night away with information you just won't get anywhere else.
 
 [01:51:02] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:51:43] Art Bell:  
 It is. You ever wonder about this? I wonder if we were the first. You ever wonder if we were the first? Maybe there were other technological civilizations. I mean, think about it. If our civilization was utterly destroyed today, how many millions or even billions of years would have to pass before there wouldn't be any trace of us left at all? My guest is Timothy Good. All the way, by the way, from Great Britain. So when we do get to the telephone stage of this, I want to remind the audience that even though we've got a superlatively good connection with Great Britain, there is a time differential of a fraction of a second or better, where there's you can sort of talk on top of each other if you're not very careful. So, what I would ask, and I know a lot of you are going to have questions for Timothy, what I would ask is that you formulate your question and sort of get it out, and then allow him to answer, so that we don't get into a situation where we're all interrupting each other. That's a necessity of the transatlantic connection. Timothy, welcome back.
@@ -1284,7 +1284,7 @@ It is. You ever wonder about this? I wonder if we were the first. You ever wonde
 Thank you very much.
 
 [01:53:09] Art Bell:  
-There has been a fairly recent- January 2000- between some airliners, I guess, in Dublin. What is there an update on that?
+There has been a fairly recent - January 2000 - encounter between some airliners, I guess, in Dublin. What is there an update on that?
 
 [01:53:21] Timothy Good:  
 Well, yes. This took place in January the fourth of last year, when pilots of a British Midland Airbus saw a flashing bright triangular object take off from the ground as they were passing 3,000 feet over the Slane area, which is near Dublin, and they saw that this UFO, because they were on the landing pattern, they were about five or six miles behind an aircraft in front. The aircraft in front was approached by this large, flashing bright triangular object, and apparently the crew experienced a power drain. A purple glow was surrounding this. It was a Boeing 737-400 series jet of Aer Lingus. It flew in front of the aircraft, forcing the pilots to change course to avoid a collision. The jet apparently experienced wake turbulence and violent shakes, and the outside temperature rose to 164 degrees centigrade for around fifteen seconds.
@@ -1302,7 +1302,7 @@ Well, I was going to say that there would be a record of such a temperature rise
 Art, I'm indebted to the principal investigators, Dermot Butler and Carl Nally, of Dublin. One of- Carl is a pilot himself, a private pilot. They were the people that got the information in the first place. I went to Dublin in November to try and get more information. I haven't yet met the pilots of the Aer Lingus plane, and I tried to speak to some Aer Lingus pilots on the flight over to Dublin. And absolutely, there was annoyance on the flight deck that I'd actually tried to get information about the case, and they refused to talk to me.
 
 [01:55:24] Art Bell:  
-Well, I don't blame them. John Lear is a good friend of mine. He's lost at least one job because of what he's said. They can't talk about it. I
+Well, I don't blame them. John Lear is a good friend of mine. He's lost at least one job because of what he's said. They can't talk about it. I -
 
 [01:55:31] Timothy Good:  
 Yes, I know John too.
@@ -1323,7 +1323,7 @@ No, that's absolutely correct. And this, you know, it also happened to another a
 Well, have they apparently been?
 
 [01:56:39] Timothy Good:  
-I don't know. I have no evidence of that whatsoever. I think it's peculiar that someone hasn't come forward, but I don't doubt my sources, and I don't doubt that such events take place. And I'd like to mention these triangles briefly. I think some of the listeners will be aware. Those of us who sort of surf the internet of this extraordinary case of a flying triangle seen by a witness, a musician in Bristol, Tennessee, on October two of last year. Very good case and a very good illustration of the craft as well. And he was nearing an intersection near his home and exited his car to see if there was a fire because it looked like a fire coming from between the trees in some distance away. And slowly emerged this enormous triangular shaped craft. He started to run but realized there was nowhere to run to, so he just stood in awe and watched. And it slowly came into full view, estimated three hundred feet at each end sides of the triangle, and only a hundred feet or so high, in altitude. In other words, blocking out the entire sky. And there were large domes. As often these are seen. Comparing each dome, he said, to twice the size of a car, illuminating the entire bottom. Three of those domes at the apex of each corner of the triangles. And rib-like structures. And this has been reported before. I've spoken to several witnesses, including one in the Midlands in the 1990s, who saw a very very similar craft with these rib-like structures underneath.
+I don't know. I have no evidence of that whatsoever. I think it's peculiar that someone hasn't come forward, but I don't doubt my sources, and I don't doubt that such events take place. And I'd like to mention these triangles briefly. I think some of the listeners will be aware. Those of us who sort of surf the internet of this extraordinary case of a flying triangle seen by a witness, a musician in Bristol, Tennessee, on October two of last year. Very good case and a very good illustration of the craft as well. And he was nearing an intersection near his home and exited his car to see if there was a fire because it looked like a fire coming from between the trees in some distance away. And slowly emerged this enormous triangular shaped craft. He started to run but realized there was nowhere to run to, so he just stood in awe and watched. And it slowly came into full view, estimated 300 feet at each end sides of the triangle, and only 100 feet or so high, in altitude. In other words, blocking out the entire sky. And there were large domes. As often these are seen. Comparing each dome, he said, to twice the size of a car, illuminating the entire bottom. Three of those domes at the apex of each corner of the triangles. And rib-like structures. And this has been reported before. I've spoken to several witnesses, including one in the Midlands in the 1990s, who saw a very, very similar craft with these rib-like structures underneath.
 
 [01:58:20] Art Bell:  
 Well, Timothy, let me stop you just for a moment. You're speaking to a witness. This happened to me. In other words, Timothy, I was coming home with my wife many years ago now, and my wife yelled, "What the hell's that?" or something to that effect. She was in the passenger seat, and I stopped the car and we got out, and a black triangle, not flying but floating, Timothy, passed not more than 150 feet above our head. The moon and the stars all went away. It was as classic as you can possibly imagine. It didn't make a sound. You could hear crickets a quarter mile away. It floated over our head and then continued floating toward what we call Area 51 that we're not far from here. But Timothy, this happened to me. I've done paintings and drawings of exactly what it was like, where our car was, what the geography was like, the whole schmear, and what it looked like to us. I could have thrown a rock at the thing, except Timothy, that I was in shock. So you see, I've seen this myself.
@@ -1350,13 +1350,13 @@ It's wild. It's wild.
 One would wonder why. Why you know if they are American devices, why they would want to show themselves over the interstates?
 
 [02:00:39] Art Bell:  
-Yeah,
+Yeah.
 
 [02:00:40] Timothy Good:  
 Overtly as they obviously have done on many occasions.
 
 [02:00:43] Art Bell:  
-Exactly,
+Exactly.
 
 [02:00:45] Timothy Good:  
 But at the same time, I think some a percentage don't ask me to put a number to it, but a percentage of these craft could well be our own, and that applies over here as well, because some of them have been seen near, like British Aerospace, like Warton up in the North Country, for example. So it's possible. On the other hand, it could be that you know these bases where we are developing all sorts of new types of aircraft are just being sort of overflown and checked out by the aliens. Who knows?
@@ -1392,7 +1392,7 @@ In my years of interviewing people, I had occasion to interview somebody named T
 Absolutely, I interviewed Travis Walton. For me, he's absolutely on the level. That's one of the most important contact stories.
 
 [02:04:23] Art Bell:  
-I thought so. You know, just you know, as you listened to the man, it was clear that he really had absolutely zero interest, you know, prior to this event, and it was just a plain man, you know, telling the truth. I mean, it sounded like the absolute truth, and of course, they went through, as you know, lie detector tests, a couple of them. So you also found that to be a pretty
+I thought so. You know, just you know, as you listened to the man, it was clear that he really had absolutely zero interest, you know, prior to this event, and it was just a plain man, you know, telling the truth. I mean, it sounded like the absolute truth, and of course, they went through, as you know, lie detector tests, a couple of them. So you also found that to be a pretty -
 
 [02:04:50] Timothy Good:  
 Absolutely compelling case, and I think one of the most intriguing aspects of it was nothing was ever said at any time while he was onboard the craft, and he had these good-looking men and women show him around, and he would ask questions, and he, I think, prior to all that, he was playing around with controls on his seat, and he rendered the craft invisible, opaque at one stage, so that he could see out into the universe, which was extraordinary. But most important, I think, is this connection between these strange, large-eyed, very pasty-coloured skin beings. Do you remember all that?
@@ -1404,7 +1404,7 @@ Oh, of course.
 Who grabbed hold of him, and he fought them off. And you know, it does appear to me that those were sort of like biological robots, who were subservient to these more human-like types.
 
 [02:05:45] Art Bell:  
-Everybody wants to know why, and I guess that's the one question you're not going to be able to answer for us, really. Why? Why all this is going on? When it's going to come to some sort of? Well, that is a question. Perhaps I can proffer. When do you think that general knowledge of the truth about enough of this will be realized? How close are we getting?
+Everybody wants to know why, and I guess that's the one question you're not going to be able to answer for us, really. Why? Why all this is going on? When it's going to come to some sort of end? Well, that is a question. Perhaps I can proffer. When do you think that general knowledge of the truth about enough of this will be realized? How close are we getting?
 
 [02:06:12] Timothy Good:  
 About five years ago, Art, I asked that question to one of my friends in Washington, and I said, "Look, can you imagine how frustrating this is for me? You know, I'm well at the time I was sort of in my late fifties, and I said, 'Look, you know, I've been interested since 1955. There's this constant ridicule from the media and the government and everything. You know, when is there going to be some official recognition?' And he said two words: 'Stay healthy.'"
@@ -1422,13 +1422,13 @@ Well, Timothy, maybe it's time that you took the test. I mean, if you were given
 I could release it because I'm not an authority. I'm not a politician, so I wouldn't really have that much to lose. And in fact, I have come out with a lot of this stuff, and it's either just disbelieved or ridiculed. But it's you know when somebody in a really prominent position of authority comes out with this stuff, it's much, much more difficult because it's embarrassing above all. You know we're not in control. Nobody likes to look out of control, particularly politicians. They like to tell us, as you know how everything's great with the world and so on and so forth.
 
 [02:08:24] Art Bell:  
-Yes,
+Yes.
 
 [02:08:24] Timothy Good:  
 You know, to admit that there's a there are outside forces against whom we have little or no control whatsoever is political suicide and military suicide as well.
 
 [02:08:36] Art Bell:  
-Ah, quite right. If they can't control it, then they don't even admit it's there, and that certainly is the course they've been following. It's just that it seems like eventually it does have to break. And I guess you were told then that as long as you can remain for another, I don't know, ten, twenty, thirty years, whatever,
+Ah, quite right. If they can't control it, then they don't even admit it's there, and that certainly is the course they've been following. It's just that it seems like eventually it does have to break. And I guess you were told then that as long as you can remain for another, I don't know, 10, 20, 30 years, whatever -
 
 [02:08:56] Timothy Good:  
 Yes, I hope so.
@@ -1443,13 +1443,13 @@ Yes, I think what is happening, what I've noticed, and I'm not alone in this, is
 Yes.
 
 [02:09:44] Timothy Good:  
-He and his family saw this giant craft just hovering and going over him. No more than the height of more than four or five hundred feet. No noise. He said, dark outside outline of a craft. It was nothing like an aircraft. There were no wings poking out the sides. Definitely jumbo sized, and it wasn't going up, and it wasn't coming down. And you know, that's from a you know, a good journalist and another journalist, the editor of a paper in Southern England, the Southern Daily Echo, reported seeing a large triangular craft in the New Forest. That's in Hampshire.
+He and his family saw this giant craft just hovering and going over him. No more than the height of more than 400 or 500 feet. No noise. He said, dark outside outline of a craft. It was nothing like an aircraft. There were no wings poking out the sides. Definitely jumbo sized, and it wasn't going up, and it wasn't coming down. And you know, that's from a you know, a good journalist and another journalist, the editor of a paper in Southern England, the Southern Daily Echo, reported seeing a large triangular craft in the New Forest. That's in Hampshire.
 
 [02:10:23] Art Bell:  
 All right, all right. We are at the top of the hour, and we're going to go to the phones very shortly. Hold on, Timothy. I'll tell you what I told ABC. I told them that after seeing what I saw, whether it's us, our back engineered craft, or even our own craft that now defy gravity, or it's theirs. Either way, either way, disclosure of this, oh, that'd be a really big story, right?
 
 [02:12:03] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:12:45] Art Bell:  
 As I said, with the ABC special coming up on Thursday, the 24th, eight to ten, a major page in ufology gets turned, or the major network finally doing a serious investigative report on ufology. My guest is a ufologist. I guess that's fair. Timothy Good, one of the world's best, available for your questions. If he knows the answer, I'm sure he'll take a stab at it. Your opportunity with Timothy Good coming up. Okay, once again, Timothy Good with us this evening. One of the world's best ufologists, a lot of books under his belt. Alien Update is one, Unearthly Disclosure: Conflicting Interests in the Control of Extraterrestrial Intelligence. Alien Base: Earth's Encounters with Extraterrestrials, Alien Liaison: The Ultimate Secret, Beyond Top Secret: The Worldwide UFO Security Threat, and of course Above Top Secret: The Worldwide UFO Cover-Up. And you know, interestingly, I found a photograph of the painting that was done of what Ramona and I experienced, and it's sideways. It's the wrong aspect ratio to try and put on. But I'm going to try it. It's going to squeeze it weirdly, I think, if I try and put it in my webcam slot. But I'm going to see what I can do about that in the next hour. And if I can, I'll get it up there on my webcam. If it looks too silly when it gets squished, I won't. I won't do it. Once again, here's Timothy Good, and I would like, of course, to get to some calls this hour. But Timothy, is there anything that we didn't cover, you know, in the first couple of hours that we absolutely should?
@@ -1476,7 +1476,7 @@ Listen.
 Former President Bush knows a great deal about the subject. That I can tell you.
 
 [02:17:44] Art Bell:  
-Okay. If you have an opportunity to get to the Coast to Coast AM website, I just took a picture of the picture and put it on my webcam up there. Now, unfortunately, the proportions are not quite right, but they're close. I had to squish it to get it in there because it only allows a certain size photograph, 320 by 240, and those are not the appropriate. It got squished, but it'll be up there in the next five or ten minutes. So I would love you to see that, Timothy. It's exactly what we saw. It'd be up there very shortly. In the meantime, here are some people want to talk to you. First time caller line, you're on the air with Timothy Good. Hi.
+Okay. If you have an opportunity to get to the Coast to Coast AM website, I just took a picture of the picture and put it on my webcam up there. Now, unfortunately, the proportions are not quite right, but they're close. I had to squish it to get it in there because it only allows a certain size photograph, 320 by 240, and those are not the appropriate. It got squished, but it'll be up there in the next five or ten minutes. So I would love you to see that, Timothy. It's exactly what we saw. It'd be up there very shortly. In the meantime, here are some people want to talk to you. First-time caller line, you're on the air with Timothy Good. Hi.
 
 [02:18:28] Caller 1 (Bob):  
 How you doing?
@@ -1508,13 +1508,13 @@ So obviously, they've perhaps suggested to you that what you should be slowing u
 I don't know. Probably the latter.
 
 [02:22:33] Art Bell:  
-Fair answer. Wild card line. You're on the air with Timothy Good. Good morning.
+Fair answer. Wildcard line. You're on the air with Timothy Good. Good morning.
 
 [02:22:39] Caller 2 (Robin):  
 Good morning to you both, and it's always an honor, Art. This is Robin in Boulder, Colorado, and I'll be brief. I wonder if the gentleman would know of a way for a human to initiate contact, should one desire it, and would he care to comment on? Hope I've got the name right, Billy Meier.
 
 [02:23:00] Art Bell:  
-Okay, very good. Actually, both good questions. One,
+Okay, very good. Actually, both good questions. One -
 
 [02:23:04] Timothy Good:  
 I didn't get the lady's first name.
@@ -1541,13 +1541,13 @@ I would actually. My feeling is that one should always ask for protection in the
 That brings to mind another question that I really have to ask. I look at ufology, and I've been looking at ufology and interviewing ufologists and both sides of the question for years and years and years, Timothy. And the one thing that I have learned is that ufology is probably its own worst enemy.
 
 [02:25:33] Timothy Good:  
-Yes,
+Yes.
 
 [02:25:33] Art Bell:  
 And at various times, people come on this program and they virtually shred each other, as if it's not tough enough with the mass media out there and the government and all the institutions laughing and-
 
 [02:25:49] Timothy Good:  
-Yes,
+Yes.
 
 [02:25:50] Art Bell:  
 It's not tough enough. We have to destroy ourselves. Do you have comments on that?
@@ -1658,13 +1658,13 @@ Yes. Also, the late Dr. John Altshuler, a hematologist, and the first to investi
 Yes. All right.
 
 [02:32:18] Timothy Good:  
-I think there could I think there could be something to it. But again, I think a lot of thing. Everyone thinks they've got chips embedded in them. You know.
+I think there could be something to it. But again, I think a lot of thing. Everyone thinks they've got chips embedded in them. You know.
 
 [02:32:25] Art Bell:  
 Ah well, there are a lot of those. Timothy Good is my guest, a ufologist in Great Britain, all the way across the ocean. You have a question for him? That's what we're here for. I'm Art Bell, and this is Coast to Coast AM.
 
 [02:34:23] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:35:04] Art Bell:  
 It is, and there you have it. It's on my website now, or the website on my webcam. It says Art's Webcam. Go to `coasttocoastam.com`. Upper left hand corner, it says Art's webcam. I would swear to you on a stack of Bibles, as would my wife, that that. Now bear in mind the proportions are squished a little bit to get it into that size of a picture. It's actually a much higher resolution picture, so it's squished. But that's exactly what we saw. The proportion actually is pretty close in terms of the vehicle. You can judge by how my Geo Metro is squished a little bit, how the rest of it is squished. But that's it, baby. That's what we saw, and I swear that on a stack of Bibles, we'll be back in just a moment. Stay right where you are. It is true that Britain just got, just literally got, a Freedom of Information Act, and apparently Timothy feels that, well, they were ready for it by the time it came out. You may recall in the Roswell situation when we had a man in Congress who actually went after the information. The only answer he ever got was, "Whoops, it-"
@@ -1676,13 +1676,13 @@ Congressman Schiff.
 Yes, and it looks like these files have been destroyed.
 
 [02:36:38] Timothy Good:  
-Yes,
+Yes.
 
 [02:36:39] Art Bell:  
-Or lost. I think they said, or lost,
+Or lost. I think they said, or lost.
 
 [02:36:42] Timothy Good:  
-Or both, or whatever,
+Or both, or whatever.
 
 [02:36:44] Art Bell:  
 Or both, and you think much the same kind of thing happened there in Britain with your new Freedom of Information Act?
@@ -1703,7 +1703,7 @@ All right. Well, it's a reasonable enough question. If it's a genetic connection
 Well, I think indirectly the maybe you know the whole planet has been affected in some way by genetic manipulation going way, way back.
 
 [02:37:43] Art Bell:  
-So one way or the other,
+So one way or the other -
 
 [02:37:45] Timothy Good:  
 I don't. I you know, one way or the other, I can't say that I know that to be a fact. But you know, it's my belief that there was genetic manipulation of primitive man when we first made our appearance on this planet.
@@ -1724,13 +1724,13 @@ As he also learnt and emphasised, Rubens Villela, certain other alien species ar
 Have there been mentions, Timothy, of not just bombs that we might do ourselves away with, but our current environmental situation, which seems absolutely quite distressing?
 
 [02:40:12] Timothy Good:  
-Absolutely, the contactee, for example, Enrique Castillo Rincón. I've written several chapters about him in my last book, Unearthly Disclosure, and he was given a tremendous amount of information about coming cataclysms on this planet, he says one of the he actually says I do not give an account of the calamities announced by the because they had information covering many years as to how the facts will unwind, and he goes into some detail. I'm just checking through my book here. I can't remember everything. He was taken to several alien bases, one of which was under the Pacific Ocean in the Mariana Trench, which is about eleven and a half thousand meters down. But the base was located in a wall of that that area, and an extraordinary story. And he was given information about coming events on this planet, including enormous geological cataclysms, and the fact that the sun, there would be problems with our sun, which would lead to severe, very severe problems on Earth. And he goes into some detail about that. I can't remember chapter and verse, Art. I'm sorry, right now, but
+Absolutely, the contactee, for example, Enrique Castillo Rincón. I've written several chapters about him in my last book, Unearthly Disclosure, and he was given a tremendous amount of information about coming cataclysms on this planet, he says one of the - he actually says, "I do not give an account of the calamities announced by the instructors because they had information covering many years as to how the facts will unwind," and he goes into some detail. I'm just checking through my book here. I can't remember everything. He was taken to several alien bases, one of which was under the Pacific Ocean in the Mariana Trench, which is about 11,500 meters down. But the base was located in a wall of that area, and an extraordinary story. And he was given information about coming events on this planet, including enormous geological cataclysms, and the fact that the sun, there would be problems with our sun, which would lead to severe, very severe problems on Earth. And he goes into some detail about that. I can't remember chapter and verse, Art. I'm sorry, right now, but -
 
 [02:41:33] Art Bell:  
 That's quite all right, Timothy. Wildcard line, you're on the air with Timothy Good. Good morning.
 
 [02:41:39] Caller 5:  
-Yes, sir. I was wondering, what is the significance of the triangle versus the disc? Are the aliens doing the disc, and maybe man did the triangle because it was better to maneuver electrically? Now,
+Yes, sir. I was wondering, what is the significance of the triangle versus the disc? Are the aliens doing the disc, and maybe man did the triangle because it was better to maneuver electrically? Now -
 
 [02:41:58] Art Bell:  
 Well, I'd like the answer to that one myself, Timothy.
@@ -1760,7 +1760,7 @@ Hello, gentlemen. This is Rick in Pennsylvania.
 Hi, Rick.
 
 [02:42:42] Caller 6 (Rick):  
-First, let me just say this, and I have the most respect for both you gentlemen. I don't believe in any of this UFO stuff. I never have. I am a hardcore Bible-believing Christian. But that being said, I do believe people are seeing things, no doubt about it. But my question, sir, is if in this day and age we live in such a new age, such a all different things, you know, anything goes. Why would the government hide these things? And if these things exist, just tell us. I mean, obviously, I have my own opinion on what these are, just like most Christians. But and I have another quick question: survey true Christians, and if you ever have done that to see exactly what the percentage of their sightings or their abductions would be, I think you'll find that it's almost zero percent.
+First, let me just say this, and I have the most respect for both you gentlemen. I don't believe in any of this UFO stuff. I never have. I am a hardcore Bible-believing Christian. But that being said, I do believe people are seeing things, no doubt about it. But my question, sir, is if in this day and age we live in such a new age, such a all different things, you know, anything goes. Why would the government hide these things? And if these things exist, just tell us. I mean, obviously, I have my own opinion on what these are, just like most Christians. But and I have another quick question: survey true Christians, and if you ever have done that to see exactly what the percentage of their sightings or their abductions would be, I think you'll find that it's almost 0%.
 
 [02:43:31] Art Bell:  
 May I ask you a question, caller?
@@ -1772,7 +1772,7 @@ Yes, sir.
 If it turned out that you were entirely wrong, and this really was various other intelligent races visiting Earth for whatever motivation, and that actually turned out to be the case irrefutably, how disturbed by that fact would you be?
 
 [02:43:50] Caller 6 (Rick):  
-Well,
+Well -
 
 [02:43:51] Art Bell:  
 Honestly?
@@ -1784,19 +1784,25 @@ Let me just say this real quick. When God created the universe, okay, before Sat
 Yes, sir.
 
 [02:44:15] Caller 6 (Rick):  
-As a Christian and a follower of God and Jesus,
+As a Christian and a follower of God and Jesus -
 
 [02:44:18] Art Bell:  
-Yes,
+Yes.
 
 [02:44:19] Caller 6 (Rick):  
-I would accept it. But the point is, though,
+I would accept it. But the point is, though -
 
 [02:44:23] Art Bell:  
 Would you accept it if it included a story that your vision of creation, your belief and faith in the way creation occurred, just wasn't so?
 
 [02:44:38] Caller 6 (Rick):  
-Well, see, that's a hard question to answer because that's my beliefs, and you know what? Let me say this, Art. I believe you're a man that's searching. I really feel that I've listened to you for almost a year, and God, I hope you find the true-
+Well, see, that's a hard question to answer.
+
+[02:44:40] Art Bell:  
+I absolutely agree.
+
+[02:44:41] Caller 6 (Rick):  
+Because that's my beliefs, and you know what? Let me say this, Art. I believe you're a man that's searching. I really feel that. I've listened to you for almost a year, and God, I hope you find the true hope.
 
 [02:44:51] Art Bell:  
 Well, answer my question though. I know it's hard, but answer it anyway. If it turned out irrefutably that they were our creators, not the way it's in the Bible, that would put you in tilt, wouldn't it?
@@ -1808,7 +1814,7 @@ Well, I guess that would. Well, let me just say this. Okay, I understand that. I
 All right. Well, it seemed to me that Timothy seemed to suggest, if you were listening carefully between the lines, that Jesus might have been an alien. Timothy?
 
 [02:45:29] Timothy Good:  
-I did suggest that Jesus said in the Book of John on two occasions, "I am not of this world." Now, I'm sure Rick will say, "Well, of course, that was just
+I did suggest that. Jesus said in the Book of John on two occasions, "I am not of this world." Now, I'm sure Rick will say, "Well, of course, that was just
 
 [02:45:39] Art Bell:  
 Yes.
@@ -1820,7 +1826,7 @@ Metaphorical," which well might have been. I wasn't there, but you have you can'
 All right. Well, would you say that people like Rick, and he sounded like a very nice guy, but he did dance around that question quite a bit, as in not actually answering it. He would go on tilt for sure if that kind of irrefutable proof was presented to him, because it would violate everything he believes and has faith in.
 
 [02:47:11] Timothy Good:  
-Well,
+Well -
 
 [02:47:12] Art Bell:  
 And Brookings Institute, I think, said that, for that very reason, we couldn't disclose this.
@@ -1838,7 +1844,7 @@ Yes. Hello. This is Kerry calling from Tucson.
 Yes.
 
 [02:47:42] Caller 7 (Kerry):  
-Timothy, a while back, last year, when you were in Tucson, Arizona,
+Timothy, a while back, last year, when you were in Tucson, Arizona -
 
 [02:47:47] Timothy Good:  
 Yes.
@@ -1904,7 +1910,7 @@ That's right.
 I mean, people are living and dying and fighting wars for what they believe about God.
 
 [02:51:43] Timothy Good:  
-True, and a lot of Christians went around in their tens of thousands, killing people who didn't believe in Christianity as well. So I mean, it works on. But we've, I think, we've sort of, hopefully, got past that stage now. But
+True, and a lot of Christians went around in their tens of thousands, killing people who didn't believe in Christianity as well. So I mean, it works on. But we've, I think, we've sort of, hopefully, got past that stage now. But -
 
 [02:51:56] Art Bell:  
 Well, maybe. But isn't what you have described, when you really get down to the bare bones of it, almost a new religion?
@@ -1919,13 +1925,13 @@ It is on the one hand, they're linked, and on the other hand, they're at absolut
 Yes, absolutely.
 
 [02:53:01] Art Bell:  
-And so,
+And so -
 
 [02:53:02] Timothy Good:  
-A lot of people have very very peculiar beliefs on all sorts of subjects.
+A lot of people have very, very peculiar beliefs on all sorts of subjects.
 
 [02:53:07] Art Bell:  
-Well,
+Well -
 
 [02:53:08] Timothy Good:  
 Not just ufology.
@@ -1940,7 +1946,7 @@ Well, no. I wouldn't recommend that to start off with. Unearthly Disclosure real
 Beyond Top Secret. And I think probably.
 
 [02:53:33] Timothy Good:  
-But unfortunately, nearly all these books are out of print. I think there may be some copies of Alien Base and Unearthly Disclosure available on Amazon. But Top Secret, Beyond Top Secret, Alien Contact, and so forth, are all out of print. And you can try Amazon, but I wish some of them would be reprinted.
+But unfortunately, nearly all these books are out of print. I think there may be some copies of Alien Base and Unearthly Disclosure available on Amazon. But Above Top Secret, Beyond Top Secret, Alien Contact, and so forth, are all out of print. And you can try Amazon, but I wish some of them would be reprinted.
 
 [02:53:57] Art Bell:  
 Well, maybe they will, Timothy Good. It has been a pleasure, as always, to have you all the way across from Great Britain. Thank you.
