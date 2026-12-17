@@ -11,7 +11,7 @@ Now, let us peruse what's going on in the world. American Taliban. Mister Walker
 
 A colleague of mine is gone at a competitor's station in Phoenix, KTAR. I'm on KFYI. Was once on KTAR, but now KFYI is the home. A talk show host there who did a show similar to mine called Mysteries Around Us, and you know it dealt with the paranormal and things we deal with on this program. Did an odd thing last week. He predicted he would die January 19th, and that's exactly what occurred. He died of congestive heart failure Saturday at the age of 71. So he predicted the exact day of his own death and did so on the air. Sort of a moment to think about him and say goodbye to a colleague.
 
-You know, we've been talking about the second coming of our sun, we have been past the peak now of the solar cycle for some time, but now we're getting interesting quotes from scientists. Jo Ann Joselyn of the University of Colorado at Boulder, who I know, said, quote, "The second peak has really swamped the first in some ways." She said, she is a solar scientist at the University of Colorado at Boulder. In terms of weather near Earth, the resurgence of solar storms has meant more aurora light showing for people at high and mid latitudes in both the northern and southern hemispheres. Now, what's happening with the sun is pretty strange. I guess not unheard of, but I don't recall twin peaks previously. There are certainly peaks and valleys as you go through the 11-year cycle, but what we're having right now, I think, is sort of unprecedented. And the sun has been going totally berserk. Should be getting rather quiet about now, really, but it's not.
+You know, we've been talking about the second coming of our sun, we have been past the peak now of the solar cycle for some time, but now we're getting interesting quotes from scientists. Jo Ann Joselyn of the University of Colorado at Boulder, who ought to know, said, quote, "The second peak has really swamped the first in some ways." She said, she is a solar scientist at the University of Colorado at Boulder. In terms of weather near Earth, the resurgence of solar storms has meant more aurora light showing for people at high and mid latitudes in both the northern and southern hemispheres. Now, what's happening with the sun is pretty strange. I guess not unheard of, but I don't recall twin peaks previously. There are certainly peaks and valleys as you go through the 11-year cycle, but what we're having right now, I think, is sort of unprecedented. And the sun has been going totally berserk. Should be getting rather quiet about now, really, but it's not.
 
 It's a very interesting story from Dublin. Reuters story. It has been a pipe dream of inventors since Leonardo da Vinci, but has the secret of free energy now been found in Ireland? A cold stone house on a wind-swept Irish hillside may seem an unlikely setting for the birthplace of any such epoch-making discovery, but here it is. It's that an Irish inventor has developed a machine that will do no less than change the entire world. Fifty-eight-year-old electrical engineer who lives in the Irish Republic and intends, for security and public avoidance reasons, he says, to keep his identity secret, has spent 23 years perfecting what he calls the Jasker Power System. It is, he says, an electromechanical device that's capable of nothing less than replenishing its own energy source. The Irishman is not alone in making such assertions. The internet is awash with speculation about free or zero-point energy. Many claiming to have cracked the problem using magnets, coils, even crystals. These claims come along every ten years or so, and nothing ever comes of them. They're all cases of voodoo science, said Robert Park, professor of physics at the University of Maryland. Makers of the Jasker, the name derived from family abbreviation, say it can be built to scale using off-the-shelf components and can power anything that requires a motor. The Jasker produces emission-free energy at no cost, apart from the installation. It is quite possible the most significant invention since the wheel. Now they were given a demonstration of this device. Reuters was and apparently rather impressed. In a demonstration for Reuters, a prototype roughly the size of a dishwasher was run for about ten minutes using four 12 volt car batteries as an initial power source, emitting a steady motorized hum. The machine powered three 100-watt light bulbs for the duration. A multimeter reading of the battery's voltage before the device began showed a total of 48.9 volts. When it was switched off, the second reading showed 51.2 volts, indicating that somehow they had been reimbursed. The machine went on to run for about two hours while photographs were taken, with no diminution in the brightness of the bulbs, which remained lit. By the way, during a short power cut, the draw on the batteries was estimated at more than 4.5 kilowatts. With any existing technology, the batteries would have been drained flat in one and one half minutes, according to the inventor. So, there you have it. Yet another claim, which of course we can't really do anything with. But if I can find some way to follow up on this, and I could get some really solid information, I would surely bring it to you. In a moment, I have kind of a local story for you, involving my own area, and I'll tell you exactly the way it developed. In a moment, stay right where you are.
 
@@ -34,7 +34,7 @@ Okay. Listen, the other morning, I guess it was Friday. You were talking to a fe
 Mel's hole. Yes.
 
 [00:21:08] Caller 1:  
-Mel's hole. Okay. And WMAL, our local station, cut away on the hour and had left me in San Francisco or with this guy's teeth knocked out, and he just walked up or something. He'd been in a coma, and I never did find out what happened. I just wonder if he sort of summarized that.
+Mel's hole. Okay. And WMAL, our local station, cut away on the hour and had left me in San Francisco or with this guy's teeth knocked out, and he just walked up or something. He'd been in a coma, and I never did find out what happened. I just wonder if you can sort of summarize that.
 
 [00:21:30] Art Bell:  
 No, but I can do this for you. I can give you and everybody else a piece of bulletin information here. You ready? Ready. This next Tuesday, because of the rebroadcast of Mel's Hole, Mel Waters contacted us, and we're going to have him on this coming Tuesday. He has found a second hole. So if you want to know what happened and what's happening, then Tuesday would be your night, sir.
@@ -347,7 +347,7 @@ Well, I think that part. Here's what I want to say about that. I have no idea wh
 
 It certainly is. And Stan Romanek had an incredible UFO sighting. We have the video from that sighting on my website. Now, what was incredible about that video? It was shaky. You got to see the object. There were stills provided of the object. I'll tell you what was credible and amazing about the video, to me. And that was toward the second of the last part of the second video. Stan had a whole crowd around him. I mean, it was like a scene out of Close Encounters of the Third Kind when they all got together and they were discussing. Oh my God, did you see that? Well, that's what was at the end of the video. Now, because it was under investigation, we gave none of the names of the other witnesses. But to see that on video and to hear what those people were saying during that UFO encounter was astounding. It was astounding.
 
-Well, that case has been investigated by MUFON, and tonight I have George Zeiler here. He is currently deputy international director and field investigator of the Mutual UFO Network or MUFON, which is none other than the world's largest civilian UFO research organization. His background includes experience in various aspects of banking and real estate. He's owner of his own private investigation business. That's interesting. George learned a variety of skills for gleaning information from obscure situations, which has served him very well in his paranormal and UFO investigations. His interest in the UFO phenomena was stirred after serving at Nellis Air Force Base. That's interesting, just over the hill here. Currently, his private investigation experience is being put to good use by MUFON. George has recently wrapped up his investigation of the Stan Romanek sighting. Now, that may not be entirely true; it may not be entirely wrapped up. But I guess the case has proceeded to a point where we can tell you more than we did before, and we'll sort of recap the case and find out what's new. It's interesting to hear from somebody who saw the UFO, who even got video of the UFO. But it's really interesting to hear about somebody with George Zeiler's credentials who has investigated the entire case and more, and that's what's coming up. Now here is the deputy international director and field investigator for MUFON, George Zeiler. George, welcome.
+Well, that case has been investigated by MUFON, and tonight I have George Zeiler here. He is currently deputy international director and field investigator of the Mutual UFO Network or MUFON, which is none other than the world's largest civilian UFO research organization. His background includes experience in various aspects of banking and real estate. He was owner of his own private investigation business. That's interesting. George learned a variety of skills for gleaning information from obscure situations, which has served him very well in his paranormal and UFO investigations. His interest in the UFO phenomena was stirred after serving at Nellis Air Force Base. That's interesting, just over the hill here. Currently, his private investigation experience is being put to good use by MUFON. George has recently wrapped up his investigation of the Stan Romanek sighting. Now, that may not be entirely true; it may not be entirely wrapped up. But I guess the case has proceeded to a point where we can tell you more than we did before, and we'll sort of recap the case and find out what's new. It's interesting to hear from somebody who saw the UFO, who even got video of the UFO. But it's really interesting to hear about somebody with George Zeiler's credentials who has investigated the entire case and more, and that's what's coming up. Now here is the deputy international director and field investigator for MUFON, George Zeiler. George, welcome.
 
 [00:46:59] George Zeiler:  
 Thank you, Art. It's good to be on your show.
@@ -392,7 +392,7 @@ Well, I think that it's not our government projects. None that I know of, and fo
 So you're a private investigator as well.
 
 [00:49:27] George Zeiler:  
-That's correct. I'm retired private investigator, actually.
+That's correct. I'm a retired private investigator, actually.
 
 [00:49:31] Art Bell:  
 Retired, okay. Nevertheless, those skills can be easily applied here, right, as an investigator.
@@ -458,7 +458,7 @@ It's pretty close.
 Okay.
 
 [00:53:51] George Zeiler:  
-I think that there's we haven't got one parts of the video analyst have not finished looking at it as yet, you know, our professionals that really look at the videos,
+I think that there's- we haven't got one of the parts of the video- analyst have not finished looking at it as yet, you know, our professionals that really look at the videos,
 
 [00:54:03] Art Bell:  
 Yes.
@@ -640,7 +640,7 @@ The case with being able to see the ball, and you know the things that we'll ult
 No, I've seen two in my life. One, one really, really close encounter, which I reported to MUFON.
 
 [01:07:04] George Zeiler:  
-When you see, Art, when that happens, okay, we go through a filtering process to sort them out. All of a sudden, we're hit with this one where we got multiple witnesses, multiple videos, but it still centers on Stan. When I first interviewed him, and I find out that he's videoed four or five in the month of September in different locations in the country, one of them being September 20th at Daniels Park, which was talked about by Stan, and also when you had your other guest on the.
+When you see, Art, when that happens, okay, we go through a filtering process to sort them out. All of a sudden, we're hit with this one where we've got multiple witnesses, multiple videos, but it still centers on Stan. When I first interviewed him, and I find out that he's videoed four or five in the month of September in different locations in the country, one of them being September 20th at Daniels Park, which was talked about by Stan, and also when you had your other guest on the.
 
 [01:07:45] Art Bell:  
 So, in other words, at this point, the investigation centers on Stan because these things are obviously, or apparently, interested in Stan. So, obviously, effects that any effects on Stan would be a central question.
@@ -769,7 +769,7 @@ Well, I would think it better be. I mean, they always say exactly the opposite, 
 Well, there are lies, and then there's damn lies, and then there's government lies. And that's probably the biggest lie in the world. It's a secret, and it's a box that they're painted into that they don't know how to get out of.
 
 [01:19:17] Art Bell:  
-In your opinion, George, why is our government keeping their knowledge of this phenomena secret? Why do you think they are?
+In your opinion, George, why is our government keeping their knowledge of this phenomenon a secret? Why do you think they are?
 
 [01:19:29] George Zeiler:  
 Well, you know, I think Art, I can answer that in a couple of different ways. If you go back historically to 1947, 1948 through maybe 1953, '54, we just came out of a world war. We just detonated this explosive device that, you know, destroyed a couple of cities. There was fear of the Russians gaining and having access to the same access to the German scientists that we had, and we didn't know how far along they were with their technology,
@@ -1247,7 +1247,7 @@ This is Old Man Tim.
 Yes, sir.
 
 [01:58:06] Caller 12 (Tim):  
-And I have a couple questions for George, and maybe can help a little bit with a couple answers.
+And I have a couple of questions for George, and maybe can help a little bit with a couple answers.
 
 [01:58:12] Art Bell:  
 Well, we'll certainly try, sir.
@@ -1265,7 +1265,7 @@ Okay. I'd like to speak with George a minute. I've had
 George is right here listening to you now, sir.
 
 [01:58:28] Caller 12 (Tim):  
-Right. My first dealings with the ETs is about 58 years ago. So I've had a leg up on some of this stuff probably by time you fellers were born. And my first sighting was in '47. But I've made quite a study of the cattle mutilations, and I've been in contact with one of the old military fellers that's been deeply involved with all of, even picking up some crashes that's been on your program. I don't know that I should mention his name or not.
+Right. My first dealings with the ETs is about 58 years ago. So I've had a leg up on some of this stuff probably about the time you fellers were born. And my first sighting was in '47. But I've made quite a study of the cattle mutilations, and I've been in contact with one of the old military fellers that's been deeply involved with all of, even picking up some crashes that's been on your program. I don't know that I should mention his name or not.
 
 [01:59:03] Art Bell:  
 I don't mind.
@@ -1606,7 +1606,7 @@ Yes, exactly. And I guess my question for George too would be, how many reports 
 All right, let's ask George. George, my wife and I both saw a triangular object. It came about 150 feet over our heads. It was gigantic. About 11 o'clock at night, totally silent, maybe 30 miles an hour. As I say, triangular, solid, not like a balloon which some people have suggested at all, but very solid, and just totally black. But there was almost a full moon and stars were bright and it was quiet out here and it just floated above our heads and floated on out toward Area 51, and this caller is relating something just like that. A lot of triangle reports, right?
 
 [02:29:23] George Zeiler:  
-I was just looking through the stack of reports that I had laid out, which over the last couple three weeks, and there's probably ten or twelve from around the world, not just in the United States. I mean this phenomenon is not just in the United States. I mean it's all over the world. That were just triangles. Now, just aside to that, aren't the if you take a disc and turn it sideways to you like a dime, if you turn the dime on its side, it's flat, and you only see the side of it.
+I was just looking through the stack of reports that I had laid out, which over the last couple three weeks, and there's probably ten or twelve from around the world, not just in the United States. I mean this phenomenon is not just in the United States. I mean it's all over the world. That were just triangles. Now, just as an aside to that, Art, if you take a disc and turn it sideways to you like a dime, if you turn the dime on its side, it's flat, and you only see the side of it.
 
 [02:30:00] Art Bell:  
 Correct.
@@ -1734,8 +1734,11 @@ And that would be a great service for us. That again, folks, the hotline area co
 [02:40:02] George Zeiler:  
 Well, thank you so much. It's been a pleasure for me and for all your listeners. MUFON again is a 501(c)(3) volunteer organization. We're always looking for people, and you know we're funded only by the donations of people.
 
-[02:40:21] Art Bell:  
-So whatever they can do to help, if somebody would like to make a donation through email or that phone number, they could get more info, right?
+[02:40:21] George Zeiler:  
+So whatever they can do to help us.
+
+[02:40:23] Art Bell:  
+So if somebody would like to make a donation through email or that phone number, they could get more info, right?
 
 [02:40:30] George Zeiler:  
 Absolutely.
