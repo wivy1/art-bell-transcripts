@@ -22,7 +22,7 @@ Now, exactly the same date that the strange barley, we'll call them down plants 
 
 Now, the very next night on June 2, Tom and Kerry Blower of Glen England had traveled over to Knap Hill in Wiltshire, spelled exactly like George Knapp's last name, K N A P P. They were camped out on Knap Hill in Wiltshire, looking toward what is now the famous Woodborough Hill, where many of us have watched in the night for any objects in the sky. Most of us have never seen anything, but on June 2, just a few days ago, Tom and Kerry Blower did see something unusual in the sky that reminded them of a white amber object that they videotaped two years ago, and their tape was also included in the Sightings program. Now I'm going to play for you an excerpt of this eyewitness testimony on June 2 from Tom Blower, and then I'll tell you something more. All right.
 
-[00:06:42] Unknown Speaker 1:  
+[00:06:42] Art Bell:  
 All right.
 
 [00:06:43] Art Bell:  
@@ -388,7 +388,7 @@ You'd have all this media, different kinds of television shows. You see aliens i
 [00:34:04] Art Bell:  
 It's true. It's really true. All right, George, relax a few moments. We'll do some news here at the top of the hour and be right back. George Knapp, a journalist in Las Vegas, is our guest this evening, and there's a lot of interesting territory and your calls ahead. You're listening to Dreamland, which must mean it's Sunday. I'm Art Bell. We'll be right back.
 
-[00:34:35] Unknown Speaker 2:  
+[00:34:35] Unknown Speaker 1:  
 Talk 102.
 
 [00:35:38] Jim Metzner (recording):  
@@ -556,7 +556,7 @@ But it gets absolutely no serious coverage here. It's as if it's not really happ
 [00:54:58] Art Bell:  
 That many people to see it. We'll be right back. George Knapp is my guest. This is Dreamland.
 
-[00:55:13] Unknown Speaker 3:  
+[00:55:13] Unknown Speaker 2:  
 Issues and ideals, conversation and controversy. You have it all on Talk One and Two.
 
 [00:55:20] Art Bell:  
@@ -905,5 +905,5 @@ However, there is nothing officially on the books about any gigantic flying tria
 [01:12:34] Art Bell:  
 All right, good. We'll hold it right there, and we'll be right back.
 
-[01:12:40] Unknown Speaker 4:  
+[01:12:40] Unknown Speaker 3:  
 That I was at, besides the judge and his entourage, to collect nine dollars and twenty-five cents. A two-year trespass case over nine dollars and twenty-five cents over a runaway cow. Now, Mr. Dwyer writes. After this example, people like Dick Bass describe their aches and pains in dealing with the federal government. It's wrong to mash their grievances in with the militia people and their talk of civil war. Those who want smaller government don't have to apologize. It is scandal to suggest otherwise. This is my point.
