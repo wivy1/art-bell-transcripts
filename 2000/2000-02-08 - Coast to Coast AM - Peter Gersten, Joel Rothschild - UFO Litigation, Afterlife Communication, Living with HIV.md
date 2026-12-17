@@ -178,7 +178,7 @@ Right, all right.
 [00:15:49] Art Bell:  
 I know it's exciting, but you
 
-[00:15:50] Unknown Speaker 1:  
+[00:15:50] Art Bell:  
 Guys.
 
 [00:15:50] Peter Gersten:  
