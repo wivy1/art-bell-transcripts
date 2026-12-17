@@ -763,7 +763,7 @@ It's all in the family, right? It's intergenerational, and and that's the one th
 [01:28:39] Art Bell:  
 That may well be.
 
-[01:28:39] Unknown Speaker 7:  
+[01:28:39] Art Bell:  
 Yeah,
 
 [01:28:40] Art Bell:  
@@ -952,7 +952,7 @@ Sure.
 [01:44:35] David Jacobs:  
 And that is that first of all, aliens have no genitals, so having sex with them is is it's a tough one.
 
-[01:44:42] Unknown Speaker 8:  
+[01:44:42] Unknown Speaker 7:  
 Yeah.
 
 [01:44:42] David Jacobs:  
@@ -1375,7 +1375,7 @@ I'll try.
 [02:29:00] Art Bell:  
 Take care, Doctor David Jacobs.
 
-[02:29:59] Unknown Speaker 9:  
+[02:29:59] Unknown Speaker 8:  
 Should
 
 [02:30:55] Ross Mitchell:  
