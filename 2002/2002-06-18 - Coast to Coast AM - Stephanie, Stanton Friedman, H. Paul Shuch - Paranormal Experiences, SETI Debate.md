@@ -1153,7 +1153,7 @@ Stan.
 Sure, but they're not going to share it with us if they're not coming here, and they're not sharing it with us now. I don't think.
 
 [01:14:47] Art Bell:  
-Stan, if Dr. Shuch or his colleagues found something, I mean, really found something, do you think that they would be allowed to just go to the Washington Post or whatever with their a story, or do you think that they would be met by some fellows in suits?
+Stan, if Dr. Shuch or his colleagues found something, I mean, really found something, do you think that they would be allowed to just go to the Washington Post or whatever with their story, or do you think that they would be met by some fellows in suits?
 
 [01:15:07] Stanton Friedman:  
 I think that it depends what they find. If they find a from the all sky survey that some star out there, out there meaning tens, dozens, hundreds of light years away, is sending a signal, I don't think anybody would stop them from communicating that. That's very different than saying if they picked up a saucer in an alien body and they want to go public, you know, on national television, I think that's where the trouble would come in, and that's what the government is concerned about. I mean, you know, you're eating your breakfast and you read about hey they picked up a radio signal that might be from an intelligently produced source, you know, pass the butter. But if it landed next door and abducted the daughter of the people next door, then we get a different kind of problem altogether, one that has enormous impacts on the whole question of government. Who speaks for the planet, for example? Who deals with these guys?
@@ -1718,7 +1718,7 @@ Then, right. This is our intention. This is not the sort of thing we would want 
 And if our government were to come to you before all the emails went out, somehow they found out just before all the emails went out, and they came to you and they said, "Look, doctor, you've you've made a great find. This is something we've known about for years. This is an absolute national security issue. It's an issue for the security of the entire world. In fact, and we're asking you as a patriotic American to hold off."
 
 [01:56:46] H. Paul Shuch:  
-That puts me in a difficult position because I can respect national security needs to a point, but the question is, how long would we hold off? And that's that's a difficult one to answer without having more specifics. I would probably want to know a little bit more about why they're making that request before I would know exactly how to respond. Well, all right, but it's kind of moot because by the time I verify the signal, my colleagues in Eastern Europe and Australia and South Africa, yeah, have already verified the signal.
+That puts me in a difficult position because I can respect national security needs to a point, but the question is, how long would we hold off? And that's that's a difficult one to answer without having more specifics. I would probably want to know a little bit more about why they're making that request before I would know exactly how to respond. Well, all right, but it's kind of moot because by the time I verify the signal, my colleagues in Eastern Europe and Australia and South Africa and Asia have already verified the signal.
 
 [01:57:17] Art Bell:  
 Yeah, sure. If you'd already sent off the emails.
