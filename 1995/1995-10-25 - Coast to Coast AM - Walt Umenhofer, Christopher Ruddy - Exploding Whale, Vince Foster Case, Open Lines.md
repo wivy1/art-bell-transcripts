@@ -2164,14 +2164,11 @@ Well, I don't know yet because I don't know enough about Powell.
 [02:50:58] Caller 25 (Bob):  
 Well, Powell came out of New York University before he went to the point.
 
-[02:51:02] Unknown Speaker 5:  
-All
-
 [02:51:03] Art Bell:  
-Right, but that doesn't necessarily mean anything. Well, it
+All right, but that doesn't necessarily mean anything.
 
 [02:51:05] Caller 25 (Bob):  
-Doesn't. It doesn't. Who came him? Who gave him his appointment? New York University, as you know, is a hot was a hotbed of liberalism.
+Well, it doesn't. It doesn't. Who came him? Who gave him his appointment? New York University, as you know, is a hot was a hotbed of liberalism.
 
 [02:51:12] Art Bell:  
 Yeah, yeah, but I I know. But then he's got a military background. So you could argue it either way. You know, a military background is a damn.
