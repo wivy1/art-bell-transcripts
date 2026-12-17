@@ -75,7 +75,7 @@ It's waste. It's just a waste of. In other words, is energy going up in smoke?
 Right. Yeah. So the question of whether or not it would cost a great deal of money is really an open one. It might not. It might mean that a lot of companies could use this as a means of getting much more efficient, and maybe getting a government subsidy to do it.
 
 [00:09:55] Art Bell:  
-Well, I think what most people want to know, most Americans. I mean, even with Europe, believe it or not, we sit here and we say Europe could turn into Alaska, and they go, " Oh, well, too bad for Europe."
+Well, I think what most people want to know, most Americans. I mean, even with Europe, believe it or not, we sit here and we say Europe could turn into Alaska, and they go, "Oh, well, too bad for Europe."
 
 [00:10:06] Whitley Strieber:  
 Right.
@@ -189,7 +189,7 @@ Well, I think what we think is that because it's never changed in our lifetimes,
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033.  First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network. It is.
 
 [00:21:10] Art Bell:  
-Good morning, everybody. I want to quote just a little bit here from the National Academy of Sciences because we spoke about it, but we didn't tell you what they said. In part, now this is a byline Robert C. Cowen, a special with the Christian Science Monitor, and the headline is interesting. It says, " Be prepared: sudden shifts in climate coming." "If you're concerned about forecasts of long-term global warming, you might be worried about the wrong thing. U.S. National Academy of Sciences warns that sudden, unexpected climate change on a scale that could cause widespread drought or plunge Earth into a deep freeze poses a more immediate danger. The evidence? Embedded in ancient tree rings and ice cores are signs that quick, drastic change is a fundamental characteristic of Earth's climate. These data show that the climate can switch abruptly from one mode, such as an ice age, to another, such as a milder interglacial period, climatologists say." We'll be right back. One more line here from the National Academy of Sciences. This is just out. "In a sense, the report notes, humanity has been living in the meteorological equivalent of a fool's paradise." These are strong words from these people, Whitley. Strong words indeed.
+Good morning, everybody. I want to quote just a little bit here from the National Academy of Sciences because we spoke about it, but we didn't tell you what they said. In part, now this is a byline Robert C. Cowen, a special with the Christian Science Monitor, and the headline is interesting. It says, "Be prepared: sudden shifts in climate coming." "If you're concerned about forecasts of long-term global warming, you might be worried about the wrong thing. U.S. National Academy of Sciences warns that sudden, unexpected climate change on a scale that could cause widespread drought or plunge Earth into a deep freeze poses a more immediate danger. The evidence? Embedded in ancient tree rings and ice cores are signs that quick, drastic change is a fundamental characteristic of Earth's climate. These data show that the climate can switch abruptly from one mode, such as an ice age, to another, such as a milder interglacial period, climatologists say." We'll be right back. One more line here from the National Academy of Sciences. This is just out. "In a sense, the report notes, humanity has been living in the meteorological equivalent of a fool's paradise." These are strong words from these people, Whitley. Strong words indeed.
 
 [00:22:38] Whitley Strieber:  
 Yeah, fool's paradise. Right. Well, you know, I was thinking when you were reading the story about the National Science Foundation that people must be wondering, well, what is the signal? Is there anything that can give us some kind of warning? And actually, there is.
@@ -198,7 +198,7 @@ Yeah, fool's paradise. Right. Well, you know, I was thinking when you were readi
 Well, for one thing, I'd say the first story that I read, you know, it's increasing exponentially at the moment-that's certainly got to happen just prior to some large event of this sort. It's like, you know, the Earth rattling before a volcano goes kapow.
 
 [00:23:13] Whitley Strieber:  
-Well, what worries me about the way this has changed, and it has changed a lot in two years. It's easy enough for them to say, " Oh, well, we always knew this," but boy, when you and I were out there, they surely didn't seem to know it.
+Well, what worries me about the way this has changed, and it has changed a lot in two years. It's easy enough for them to say, "Oh, well, we always knew this," but boy, when you and I were out there, they surely didn't seem to know it.
 
 [00:23:26] Art Bell:  
 No, not then.
@@ -723,7 +723,7 @@ Yeah, our ever since we were scheduled to come on your show, our site's been goi
 Yeah, we've done that. We probably do that to a lot of sites. Hundreds of sites over the years. This and this is no exception. This page must have been abducted by aliens. God. All right, let's go to the EVP. Anyway, here you were in the cemetery.
 
 [01:06:39] Brendan Cook:  
-All right. Well, what had happened? We had just witnessed this ghost light, and it was starting to move away from the group, and Barbara says, " Parker, don't leave." This was our little nickname for this light was Parker because of a.
+All right. Well, what had happened? We had just witnessed this ghost light, and it was starting to move away from the group, and Barbara says, "Parker, don't leave." This was our little nickname for this light was Parker because of a.
 
 [01:06:56] Barbara McBeath:  
 It kept going down into a grave that the headstone said Parker, and it would come up out of there.
@@ -747,7 +747,7 @@ It started out quite large, and as it had come down the road closer to us, it go
 Sounds electromagnetic to me. Okay. Does so. You said Parker, don't leave.
 
 [01:07:55] Brendan Cook:  
-Yeah, on this clip, you're going to hear Barbara say, " Parker, don't leave," and then directly after, you'll hear a voice say, " I'm not far. I'm not far."
+Yeah, on this clip, you're going to hear Barbara say, "Parker, don't leave," and then directly after, you'll hear a voice say, "I'm not far. I'm not far."
 
 [01:08:04] Art Bell:  
 All right, here we go. Take a listen to this, folks.
@@ -834,13 +834,13 @@ So do you notify authorities before you go?
 Yes. Yes, we get permission and so that you don't have to worry about getting busted. You know, it's better to be relaxed and concentrate on what you're doing.
 
 [01:12:04] Art Bell:  
-Still, I wonder how they take these calls. I mean, I was a 911 operator in Monterey County, and I don't know if I picked up the phone and I said 911 emergency, and you said, " Well, I suppose you wouldn't call 911."
+Still, I wonder how they take these calls. I mean, I was a 911 operator in Monterey County, and I don't know if I picked up the phone and I said 911 emergency, and you said, "Well, I suppose you wouldn't call 911."
 
 [01:12:20] Barbara McBeath:  
 Not me, unless there was a thug in there.
 
 [01:12:22] Art Bell:  
-You know, even if I was in a sheriff's department, I picked up the phone. You said, " Say, listen, we're just letting you know we're going to be in a cemetery recording voices of the dead. Wanted to let you know ahead of time." I might dispatch a car just based on you saying that.
+You know, even if I was in a sheriff's department, I picked up the phone. You said, "Say, listen, we're just letting you know we're going to be in a cemetery recording voices of the dead. Wanted to let you know ahead of time." I might dispatch a car just based on you saying that.
 
 [01:12:41] Barbara McBeath:  
 Well, we will. What I have done in the past is, if I like when we were up in Wyoming, we wanted to go to a cemetery in this town where we were staying overnight, and the first policeman I saw out on patrol, I approached him and asked him if there was any kind of ordinance for that city to be in the cemetery after dark.
@@ -900,7 +900,7 @@ This one, we were at a funeral parlor, and you will hear Roger say he was talkin
 Right.
 
 [01:16:05] Barbara McBeath:  
-And he, you'll hear him say, " Time don't mean nothing to them usually," and you'll hear a whispery voice respond, " Yes."
+And he, you'll hear him say, "Time don't mean nothing to them usually," and you'll hear a whispery voice respond, "Yes."
 
 [01:16:17] Art Bell:  
 Okay, here we go.
@@ -954,13 +954,13 @@ All right. Well, this one was recorded at a historic hotel, it's called the Ben 
 Okay.
 
 [01:18:49] Brendan Cook:  
-And a ghost that's supposed to haunt this place. Her name's Mrs. Eccles, and she's supposed to have a scent of strong lilacs that accompanies her whenever she manifests herself. And we were doing this investigation at this hotel, and suddenly one of the members had smelled this lilac smell and had said, " What's that smell?"
+And a ghost that's supposed to haunt this place. Her name's Mrs. Eccles, and she's supposed to have a scent of strong lilacs that accompanies her whenever she manifests herself. And we were doing this investigation at this hotel, and suddenly one of the members had smelled this lilac smell and had said, "What's that smell?"
 
 [01:19:11] Art Bell:  
 Right.
 
 [01:19:12] Brendan Cook:  
-And this voice comes in. It's a clear woman's voice that says, " It's a White Knight." Now, for a long time, this made no sense to us whatsoever.
+And this voice comes in. It's a clear woman's voice that says, "It's a White Knight." Now, for a long time, this made no sense to us whatsoever.
 
 [01:19:21] Art Bell:  
 It's a White Knight.
@@ -1029,7 +1029,7 @@ It is possible, and we've heard of cases that that's happened, and I've suspecte
 Oh.
 
 [01:24:58] Brendan Cook:  
-One of the reasons, one of the things we always ask people to do is, when you're done with an investigation, tell them-I mean, out loud, physically, out loud-say, " I'm leaving now, and you're not welcome to come home with us. Stay here."
+One of the reasons, one of the things we always ask people to do is, when you're done with an investigation, tell them-I mean, out loud, physically, out loud-say, "I'm leaving now, and you're not welcome to come home with us. Stay here."
 
 [01:25:14] Art Bell:  
 Tell me about what you think followed you.
@@ -1071,7 +1071,7 @@ Exactly.
 Ah, that's a well. Some way to think about it. Okay. That one creeped me out sufficiently. What's next?
 
 [01:28:11] Brendan Cook:  
-All right. I think you'll like this one. Oh. This was recorded by GIS member Jenny, and it was recorded in a cemetery. On the tape, you're going to hear Jenny say, " Is anybody here? Will you please talk to us?" Then you're going to hear a child's voice say they talk good, or do they talk good?
+All right. I think you'll like this one. Oh. This was recorded by GIS member Jenny, and it was recorded in a cemetery. On the tape, you're going to hear Jenny say, "Is anybody here? Will you please talk to us?" Then you're going to hear a child's voice say they talk good, or do they talk good?
 
 [01:28:35] Art Bell:  
 Ah, that's interesting. All I have listed is just the first part. Her question. I didn't know there was an answer.
@@ -1143,7 +1143,7 @@ I don't think I will.
 All right, here comes what's number eight here.
 
 [01:31:29] Barbara McBeath:  
-This one, we were with a local Fox crew at a theater that's been kind of revamped. It's a historical theater, and I was showing the cameraman something that I had recorded on my videotape while they were doing a take with an employee at this place. And I have been told this several times at different locations, but this voice says, " Why don't you sit there?" I've been told to sit down a lot at different locations.
+This one, we were with a local Fox crew at a theater that's been kind of revamped. It's a historical theater, and I was showing the cameraman something that I had recorded on my videotape while they were doing a take with an employee at this place. And I have been told this several times at different locations, but this voice says, "Why don't you sit there?" I've been told to sit down a lot at different locations.
 
 [01:32:10] Art Bell:  
 The other side wants you to sit.
@@ -1158,7 +1158,7 @@ Right. Why was Fox there? They were doing a report on a haunted place.
 On this theater, yes.
 
 [01:32:21] Art Bell:  
-I see. All right. Here we go. It supposedly says, " Why don't you sit here?" Or something like it. Listen carefully. I just said it says, " Why don't you sit there?"
+I see. All right. Here we go. It supposedly says, "Why don't you sit here?" Or something like it. Listen carefully. I just said it says, "Why don't you sit there?"
 
 [01:32:35] Barbara McBeath:  
 Yes, right here.
@@ -1218,7 +1218,7 @@ And this one, it's a very gruff voice. Barbara?
 I had just said to GIS member Barry, maybe it should sit on your lap, referring to a ghost.
 
 [01:34:55] Brendan Cook:  
-And this voice comes in, is probably ten seconds after she had said this, and says, " He died up here."
+And this voice comes in, is probably ten seconds after she had said this, and says, "He died up here."
 
 [01:35:02] Art Bell:  
 He died up here.
@@ -1278,7 +1278,7 @@ Yes.
 All right. Let's try playing the tenth cut cold and see what the audience hears.
 
 [01:37:06] Barbara McBeath:  
-This next one, you're going to hear a person that we had with us. She was referring to a camera that was malfunctioning for some reason at this cemetery, and you'll hear her say, " It happened again." She's asking, " It happened again," and this voice will come in
+This next one, you're going to hear a person that we had with us. She was referring to a camera that was malfunctioning for some reason at this cemetery, and you'll hear her say, "It happened again." She's asking, "It happened again," and this voice will come in
 
 [01:37:29] Art Bell:  
 And say something.
@@ -1311,13 +1311,13 @@ Yes, underwater. Actually, it sounds a lot like some modern cell phones. I hear.
 Oh really?
 
 [01:38:44] Art Bell:  
-All right, here come the guesses. Let's see. Sandra from Naperville says, " Who knows?" Robert from Los Angeles says, " Please stay." Phil from Nashville says, " Too late." Joshua from Denver says, " Please don't." Jordan from Evansville, Indiana says, " Please, lady." Burke from Portland, Oregon says, " Who died?" A Lynn from Reading says, " Sounds like, oh no."
+All right, here come the guesses. Let's see. Sandra from Naperville says, "Who knows?" Robert from Los Angeles says, "Please stay." Phil from Nashville says, "Too late." Joshua from Denver says, "Please don't." Jordan from Evansville, Indiana says, "Please, lady." Burke from Portland, Oregon says, "Who died?" A Lynn from Reading says, "Sounds like, oh no."
 
 [01:39:14] Barbara McBeath:  
 Now that's what I thought it said.
 
 [01:39:16] Art Bell:  
-You thought it said, " Oh no."
+You thought it said, "Oh no."
 
 [01:39:17] Barbara McBeath:  
 Yes.
@@ -1350,7 +1350,7 @@ At least a hundred times.
 At least a hundred times. All right, same deal on this one. You want to say where it was recorded?
 
 [01:41:25] Brendan Cook:  
-Yeah, this was actually recorded in that same mental hospital as the voice before the last one. All right. And you're going to hear in this clip Barbara say, " We invite you to come and be with us and talk to us," and then you're going to hear a deep man's voice.
+Yeah, this was actually recorded in that same mental hospital as the voice before the last one. All right. And you're going to hear in this clip Barbara say, "We invite you to come and be with us and talk to us," and then you're going to hear a deep man's voice.
 
 [01:41:38] Art Bell:  
 And it's the audience's job to decide what the deeps, a deep man's voice, is saying. Here we go.
@@ -1371,13 +1371,13 @@ To reach Art Bell in the Kingdom of Nye, from West of the Rockies, dial 1-800-61
 With us tonight, the Ghost Investigators Society, Barbara McBeath, Brendan Cook, and we're listening. That's what we're listening to. Voices from the other side. If you think it's something else, you might want to tell us what that is. And again, we're reviewing one that we heard just before the break, and in a moment, I'll have the results, and they are very, very varied indeed. All right, back to it we go, and this is kind of interesting. Again, what we're trying to do is decipher what was said. They certainly did not give us the easy ones. Here it is one more time. All right, some I thought got close to what I heard. Diane in Washington, the voice sounds like it's saying you got a beer there. Matt, let's see. Matt in Anchorage, Alaska says I heard I'm in the bathroom. Steve in Springfield, Oregon heard. The last one sounded like what's for dinner, and it sound I heard dinner in it myself. Alan in Chicago, I'd be afraid. Rod in La Crosse, Wisconsin. Violets in my bed. So, here's one saying. Second spirit saying, I'll be there. These spirits. He goes on. This is Glenn in Oakland, California. These spirits have an extremely hard time vocalizing, like you have, kind of like you have a sore throat. You do anybody close?
 
 [01:46:16] Barbara McBeath:  
-One of well, Jenny that recorded this says that she thinks that it says, " I'll be there."
+One of well, Jenny that recorded this says that she thinks that it says, "I'll be there."
 
 [01:46:24] Art Bell:  
 I'll be there.
 
 [01:46:24] Barbara McBeath:  
-I heard, " I've been dead." So, this kind of gives people an idea of what we go through when we listen to these.
+I heard, "I've been dead." So, this kind of gives people an idea of what we go through when we listen to these.
 
 [01:46:33] Art Bell:  
 It is kind of interpretive, isn't it?
@@ -1395,10 +1395,10 @@ And there was a reason for that.
 Yeah, I'm sure. Okay, on to number twelve.
 
 [01:47:07] Barbara McBeath:  
-This one was recorded by Jenny also, and it's at a old military fort that was established back in the 1800s and is still semi in use. Right. And we were conducting an investigation, and we believe that it says, " I be fine now."
+This one was recorded by Jenny also, and it's at a old military fort that was established back in the 1800s and is still semi in use. Right. And we were conducting an investigation, and we believe that it says, "I be fine now."
 
 [01:47:30] Art Bell:  
-I be fine now. All right, here we are. Something, yeah, it does kind of sound like " I be fine now." That's pretty close. And actually, I appreciate you telling us what you believe it says. It does make it easier to listen to, though we don't always agree with you.
+I be fine now. All right, here we are. Something, yeah, it does kind of sound like "I be fine now." That's pretty close. And actually, I appreciate you telling us what you believe it says. It does make it easier to listen to, though we don't always agree with you.
 
 [01:47:55] Barbara McBeath:  
 That's correct. I know, and that's fine. You know, this is going between five people trying to determine some of these voices. If other people hear something different, that's okay because we don't proclaim that that's exactly what it's saying. It's just what it sounds like to us.
@@ -1476,7 +1476,7 @@ I wonder if it's the electrical interference. Well, I don't think that it would 
 Well, a cell phone emits electromagnetic energy to do what it does. So anything is possible. I suppose anything is possible. All right, on to the next one, number fourteen.
 
 [01:52:31] Barbara McBeath:  
-This was recorded at that same fort, and this we believe is a voice that says, " Oh my God."
+This was recorded at that same fort, and this we believe is a voice that says, "Oh my God."
 
 [01:52:43] Art Bell:  
 In response to something, or just out of the blue?
@@ -1494,7 +1494,7 @@ And I also hear two voices on that last word.
 Let me listen. Yep, could be, could be, could be two voices. I don't know.
 
 [01:53:17] Barbara McBeath:  
-I hear a whispery, breathy one, and then the voice also that is saying, " Oh my."
+I hear a whispery, breathy one, and then the voice also that is saying, "Oh my."
 
 [01:53:26] Art Bell:  
 Fascinating. Again, these are really open to interpretation, and if you tell us what we're about to hear first, it's a lot easier to hear it. And probably the tendency of the human brain, you know, is to try and match what you're saying.
@@ -1575,7 +1575,7 @@ All right, one last time. What do you hear? It could even be we have an importan
 See, I can hear the word " have" now. I can't hear " we."
 
 [01:57:07] Art Bell:  
-Ah, well. You again. Usually, an audience will, in an attempt to shoot holes in something like this, say, " Oh, come on, you know, play it and don't tell them what's being said." And the audience is correct. I mean, you do come up with a million different interpretations because people's ears are hearing different things. All that is left for them to explain is how these voices get on these tapes.
+Ah, well. You again. Usually, an audience will, in an attempt to shoot holes in something like this, say, "Oh, come on, you know, play it and don't tell them what's being said." And the audience is correct. I mean, you do come up with a million different interpretations because people's ears are hearing different things. All that is left for them to explain is how these voices get on these tapes.
 
 [01:57:37] Brendan Cook:  
 That's correct.
@@ -1590,13 +1590,13 @@ That's true. And you know, we get emails like this all the time, just because of
 How many people write you guys and are angry and don't like what you're doing and think you're tampering, you know, in areas that will bring you misfortune or a haunting or bad will of some sort. In other words, they're very unhappy with your doing this, you know.
 
 [01:58:31] Brendan Cook:  
-Surprisingly, very few. Really, really. I can come to remember probably four emails that were like that. Other than that, everything's been pretty much positive. I mean, we do get the emails of people saying, " Oh, this is bull," and this is you know not true, and you guys are faking this. And we tell them, you know, for one, what reason do we have to fake this? I mean, what do we actually gain by faking anything?
+Surprisingly, very few. Really, really. I can come to remember probably four emails that were like that. Other than that, everything's been pretty much positive. I mean, we do get the emails of people saying, "Oh, this is bull," and this is you know not true, and you guys are faking this. And we tell them, you know, for one, what reason do we have to fake this? I mean, what do we actually gain by faking anything?
 
 [01:59:00] Art Bell:  
 Actually, I don't think you have anything to gain by anything you're doing.
 
 [01:59:03] Brendan Cook:  
-Exactly. And you know, and then again, like I said before, we invite them to go out and try it for themselves. And we have had people write in who say that you know this is all fake, and then go try it, and write back and say, " Oh, I was wrong."
+Exactly. And you know, and then again, like I said before, we invite them to go out and try it for themselves. And we have had people write in who say that you know this is all fake, and then go try it, and write back and say, "Oh, I was wrong."
 
 [01:59:19] Art Bell:  
 Yeah, I've had lots of those. What should people do? Fine, go to a cemetery, for example, and do you attempt? Should they attempt? Take the tape recorder along, and then do you begin talking to the graves, talking to the area, talking to the air?
@@ -1653,7 +1653,7 @@ And a lot of people that play with a Ouija board, there's no kind of activity in
 Thank you. All right, just before the top of the hour, at number sixteen.
 
 [02:01:56] Barbara McBeath:  
-This one was recorded in the same fort by Jenny, and I believe it says, " I demand to differ." Now Brendan hears, " I demand a difference," but I hear, " I demand to differ."
+This one was recorded in the same fort by Jenny, and I believe it says, "I demand to differ." Now Brendan hears, "I demand a difference," but I hear, "I demand to differ."
 
 [02:02:13] Art Bell:  
 All right, let's see what I hear. Think that's quite clear. I think it's saying I demand a difference. So I guess I agree with Brendan one more time. It sounds like I demand a difference. Ha ha ha ha. Brendan, I've got to be on your side on this one. I demand the difference word seems very clear to me.
@@ -1704,7 +1704,7 @@ Well, in the clip, you're going to hear this little short. It sounds like a whis
 Audibly heard it,
 
 [02:08:07] Brendan Cook:  
-Audibly heard it. Because right after it happens, you're going to hear Barbara say, " What was that?" And then her husband, GIS member Roger says I thought it was you, and then you'll hear Barbara again say no.
+Audibly heard it. Because right after it happens, you're going to hear Barbara say, "What was that?" And then her husband, GIS member Roger says I thought it was you, and then you'll hear Barbara again say no.
 
 [02:08:20] Art Bell:  
 Okay.
@@ -1731,7 +1731,7 @@ Yeah, that could easily be. Could easily be. All right, eighteen.
 This one was in the same theater, and Jenny recorded this one, and Brendan has it down that it says "I'm scared," but I think it says "Are you scared?"
 
 [02:09:20] Art Bell:  
-All right, here we go. Oh, now that one is really, really, really, really bizarre. One more time. Well, I clearly hear it saying, " Are you scared?" I'm with you. I think Barbara, are you scared? It could not be more clear to me.
+All right, here we go. Oh, now that one is really, really, really, really bizarre. One more time. Well, I clearly hear it saying, "Are you scared?" I'm with you. I think Barbara, are you scared? It could not be more clear to me.
 
 [02:09:45] Barbara McBeath:  
 Yeah, I think kind of a whispering,
@@ -1740,7 +1740,7 @@ Yeah, I think kind of a whispering,
 And it almost sounds somewhat like a child's voice too.
 
 [02:09:54] Art Bell:  
-Female and child, female or young female or child. It's hard to make out. Let me hear one more time. Hold on. Yeah, clearly a young female or a child asking, " Are you scared?" Now, God, that one's clear. That one's too clear for me. And it also reflects really what you were saying, Brendan. After all, you were scared.
+Female and child, female or young female or child. It's hard to make out. Let me hear one more time. Hold on. Yeah, clearly a young female or a child asking, "Are you scared?" Now, God, that one's clear. That one's too clear for me. And it also reflects really what you were saying, Brendan. After all, you were scared.
 
 [02:10:28] Brendan Cook:  
 Yeah, you know, I wouldn't know if I'd call it scared, but it was definitely uneasy.
@@ -1875,7 +1875,7 @@ Yes.
 One more time. Oh, you save the best for last. That one was really good. I might have to save that clip myself. Oh, jeez. All right. I want to get some. I want to get some questions from the audience in the last segment. So let's try and move on here. Number twenty one.
 
 [02:18:45] Brendan Cook:  
-All right. Well, this was recorded by GIS member Jenny, and in this clip, this was in that same theater, and you'll hear Jenny say it's probably, and she's trying to point out where she had seen an orb on the infrared camera. Okay. She doesn't quite finish her sentence, but right after she says it's probably, you hear a young child say, " Stay with me."
+All right. Well, this was recorded by GIS member Jenny, and in this clip, this was in that same theater, and you'll hear Jenny say it's probably, and she's trying to point out where she had seen an orb on the infrared camera. Okay. She doesn't quite finish her sentence, but right after she says it's probably, you hear a young child say, "Stay with me."
 
 [02:19:07] Art Bell:  
 It's a child again, huh? All right. Here we go. That's so clear. Stay with me is so clear. One more time. Oh, no, question about it. That's a child saying " stay with me."
@@ -1998,7 +1998,7 @@ Well, I'm thinking of an example of where one was recording over a television se
 Yes.
 
 [02:27:22] Caller 1 (James):  
-She asked the question, " Do you pray to God?" And it was in English the question, and all of a sudden the French program-it's almost like it morphed into English, and the French in the background said, " Of course, I pray to God."
+She asked the question, "Do you pray to God?" And it was in English the question, and all of a sudden the French program-it's almost like it morphed into English, and the French in the background said, "Of course, I pray to God."
 
 [02:27:37] Art Bell:  
 That's right. That is odd. That's an interesting question, one that several people ask. Do you get? Of course, you might not recognize it, but do you get voices in other languages?
@@ -2265,7 +2265,7 @@ Hi, Art. This is Ryan calling from North Carolina.
 Yes, sir.
 
 [02:38:52] Caller 6 (Ryan):  
-Last time you guys were on, I think you played one particular sample that was really interesting. It was one of those children's voices, which I know Art hates, she said something to the effect of, " Can you talk with it?"
+Last time you guys were on, I think you played one particular sample that was really interesting. It was one of those children's voices, which I know Art hates, she said something to the effect of, "Can you talk with it?"
 
 [02:39:05] Art Bell:  
 Oh yes.

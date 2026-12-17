@@ -89,7 +89,7 @@ Okay,
 That's kind of the answer. I I know they can't travel too much, so they tend to do it you know in the in the regional area where they live.
 
 [00:28:13] Caller 2 (Greg):  
-Well, that that sounds that sounds interesting to me. I'm still going to listen to them nonetheless, and thank you very much for making me more aware of so many topics. That it quite frankly it amazes some of my friends because I talk about something that I've heard on the show, and then like a couple of months go by, and they say, " Hey, you weren't kidding."
+Well, that that sounds that sounds interesting to me. I'm still going to listen to them nonetheless, and thank you very much for making me more aware of so many topics. That it quite frankly it amazes some of my friends because I talk about something that I've heard on the show, and then like a couple of months go by, and they say, "Hey, you weren't kidding."
 
 [00:28:32] Art Bell:  
 Yes, I know. Thank you very, very much. That's the highest compliment. Not everything that you hear on Coast to Coast AM is true, or comes true, obviously. However, I think one reason for the show's phenomenal success over the years is that a whole lot of what you hear does come true. Things that are heard here, three, six, even twelve months later, come to pass, and so you get to hear them here first. And that's always been part of the beauty of the show, in that we deal with things and people that other shows wouldn't touch with a ten-foot pole. And sometimes that results in silliness or BS, and sometimes it results in magic, absolute magic. East of the Rockies, you're on the air.
@@ -164,7 +164,7 @@ I don't know. I mean, you'll hear on this program, or you'll hear someplace abou
 Wonderful. Okay, two things about sleep. What was that little technique that you talked about when you have trouble going to sleep and it helps get to get you to fall asleep?
 
 [00:31:35] Art Bell:  
-Guaranteed to work every time. Here is what you do: you're tossing, you're turning, you're saying, " Why am I even in bed trying? This is painful." And so here's what you do: you lie in bed, you take two gigantically deep breaths, then you close your eyes and one thing at a time. One, you consciously work on this in your mind. You relax your hand, you relax your arm, you relax your upper body, you relax your leg, your feet, your legs, one at a time. You go through it mentally. One, it's like counting sheep, except you're not. You're you're consciously relaxing each part of your body, and if you're not asleep by then, which you probably will be before you finish off all the body parts, you take a couple of more big deep breaths of oxygen, and baby, you're gone. You're you're asleep.
+Guaranteed to work every time. Here is what you do: you're tossing, you're turning, you're saying, "Why am I even in bed trying? This is painful." And so here's what you do: you lie in bed, you take two gigantically deep breaths, then you close your eyes and one thing at a time. One, you consciously work on this in your mind. You relax your hand, you relax your arm, you relax your upper body, you relax your leg, your feet, your legs, one at a time. You go through it mentally. One, it's like counting sheep, except you're not. You're you're consciously relaxing each part of your body, and if you're not asleep by then, which you probably will be before you finish off all the body parts, you take a couple of more big deep breaths of oxygen, and baby, you're gone. You're you're asleep.
 
 [00:32:28] Caller 3 (Alessandra):  
 Okay. Well, I won't do it until Coast is over. And and here is the other thing that I have been wanting to ask you for a long time. A few years ago, you were telling us about these dreams that you were having, where you actually felt like it was a second existence. something about being a person in Mississippi. Remember this?
@@ -239,7 +239,7 @@ Why?
 Because he George Noory believes that Father Wingate is a Catholic priest and that he met with Pope John Paul II, and all of his predictions have come true. And George says he will he will continue to have him on as a guest, regardless if there's some flaws in his prediction. But I, I believe that the Pope is still alive and in exile.
 
 [00:35:27] Art Bell:  
-I see. All right. Well, thank you very much for the call. I, I, I don't believe that. I think the Pope Pope is indeed passed on. I don't. I can't imagine why there'd be any reason to believe otherwise. I think he has passed, and I think he was a tremendous, tremendous. He really was a tremendous Pope. This was. He was a tremendous man. The world has lost a tremendous man. He really, he really was something. This Pope was something else. A man who. was as straightforward as you can be? The you know normally there's so much secrecy from the Vatican, but he stopped that. He just he just stopped it, and he said, " No, no, no, no." With regard to my suffering, let them see it, and let it all be natural, and let the world see it, and that's exactly what he did. You have to have a lot of respect for that. First time caller line, you're on the air. Hello.
+I see. All right. Well, thank you very much for the call. I, I, I don't believe that. I think the Pope Pope is indeed passed on. I don't. I can't imagine why there'd be any reason to believe otherwise. I think he has passed, and I think he was a tremendous, tremendous. He really was a tremendous Pope. This was. He was a tremendous man. The world has lost a tremendous man. He really, he really was something. This Pope was something else. A man who. was as straightforward as you can be? The you know normally there's so much secrecy from the Vatican, but he stopped that. He just he just stopped it, and he said, "No, no, no, no." With regard to my suffering, let them see it, and let it all be natural, and let the world see it, and that's exactly what he did. You have to have a lot of respect for that. First time caller line, you're on the air. Hello.
 
 [00:36:29] Caller 5:  
 Hi.
@@ -370,7 +370,7 @@ Good morning. I think I've had you two on now. Are you are you keeping count?
 Actually, we just talked about this the other day. I want to say it's close to twenty shows now.
 
 [00:48:39] Art Bell:  
-Twenty shows. a caller called in the first hour and said, " Hey, Art, why do you, why do you believe so much in what these two are doing?" And it's really more than two of you. The GIS is made up of how many? It's pretty small group, right?
+Twenty shows. a caller called in the first hour and said, "Hey, Art, why do you, why do you believe so much in what these two are doing?" And it's really more than two of you. The GIS is made up of how many? It's pretty small group, right?
 
 [00:48:56] Barbara McBeath:  
 Five of us.
@@ -430,7 +430,7 @@ We've got to teach Barbara to project. I don't know, Barbara. Say a few words.
 Is this better?
 
 [00:50:44] Art Bell:  
-Yes, I think it is. All right, all right. So something started this out. I mean, you don't just get together with somebody and say, " Hey, you know, why don't we all get together and see if we can record voices of the dead?" You don't do that, right? so how did that happen?
+Yes, I think it is. All right, all right. So something started this out. I mean, you don't just get together with somebody and say, "Hey, you know, why don't we all get together and see if we can record voices of the dead?" You don't do that, right? so how did that happen?
 
 [00:51:04] Brendan Cook:  
 Well, with me, you know, I I always believed in ghosts, but as far as EVP goes and and recording voices of the dead, I was skeptical of it. I I mean, nothing sounded crazier to me than going out into a cemetery at one o'clock in the morning and you know, basically, in essence, talking to yourself.
@@ -448,7 +448,7 @@ All right, here's something else, folks. You can do it at home. Those who doubt,
 Oh yes.
 
 [00:52:16] Art Bell:  
-I've had so many emails from people said, " What a bunch of trash!" But I thought, you know, I'll go out and I'll give it a try, and they came back, different people, just absolutely amazed. Not everybody gets. It's like fishing, right? You don't always land one when you cast for a while, but eventually, being patient, you're going to get one.
+I've had so many emails from people said, "What a bunch of trash!" But I thought, you know, I'll go out and I'll give it a try, and they came back, different people, just absolutely amazed. Not everybody gets. It's like fishing, right? You don't always land one when you cast for a while, but eventually, being patient, you're going to get one.
 
 [00:52:40] Brendan Cook:  
 Yeah. I mean, you know, it's so so weird. We have had so many people write us, and you know, they're skeptical of what we're doing and what we're presenting. You know, they've said that well, we're writing books for this, and we have to point out that you know, we've never written a book. We I know offered to write books, and we still don't do it.
@@ -715,7 +715,7 @@ It is, and we're about to get into it. That is to say, the the actual recordings
 Good
 
 [01:09:02] Art Bell:  
-Once again, Barbara McBeath and Brendan Cook. We'll try and switch around the first credits here a little bit. All right, guys, a couple of more questions from the audience. Cameron in Richmond, Virginia says, " Hi, Art. Question for your guests: If multiple identical sound recorders were set up in parallel, two or more, do they usually both receive the EVP, or does it inevitably occur on only one?"
+Once again, Barbara McBeath and Brendan Cook. We'll try and switch around the first credits here a little bit. All right, guys, a couple of more questions from the audience. Cameron in Richmond, Virginia says, "Hi, Art. Question for your guests: If multiple identical sound recorders were set up in parallel, two or more, do they usually both receive the EVP, or does it inevitably occur on only one?"
 
 [01:09:31] Brendan Cook:  
 No, there's. I mean, every member of the GIS, the five of us, all record. We all have separate recorders, and varying by proximity to each other, we all record the same thing. There are times when how often? I would say about if we're next to each other,
@@ -814,7 +814,7 @@ Oh, it is. It's definitely subjective.
 All right.
 
 [01:15:08] Brendan Cook:  
-I could say one thing, and then you you will listen to it and go, " Oh, you know what? I hear that." But if somebody else said something completely different, you probably would have heard that also.
+I could say one thing, and then you you will listen to it and go, "Oh, you know what? I hear that." But if somebody else said something completely different, you probably would have heard that also.
 
 [01:15:17] Art Bell:  
 Right. All right. So away we go. Number one. What what have we got?
@@ -955,7 +955,7 @@ All right, this was recorded in our house. We were sitting around our kitchen ta
 In your house.
 
 [01:21:54] Barbara McBeath:  
-Yes, and you're going to hear a a friend of ours say, " You know, that's the one place I have not been to, Northern California. I would not mind that at all." And then we recorded this voice. They're throwing it, and I have no idea what that means, what it's referring
+Yes, and you're going to hear a a friend of ours say, "You know, that's the one place I have not been to, Northern California. I would not mind that at all." And then we recorded this voice. They're throwing it, and I have no idea what that means, what it's referring
 
 [01:22:15] Brendan Cook:  
 To. It's interesting. This lady, you can hear almost an English accent. I mean, it's very. It definitely doesn't sound like any of us.
@@ -1030,7 +1030,7 @@ Okay. Now this one, this was also recorded in Barbara and Roger's house, and it 
 Well, we have a lot to talk about on that subject, indeed. But fine, let's go ahead and play it. What was do the setup here?
 
 [01:25:57] Brendan Cook:  
-All right. Now, what you're going to hear is Barbara saying, " But he was by himself when he got that voice. He wasn't in that room." And she's just referring to a voice that we had recorded earlier. And then you hear me say, " Oh, okay." And then you hear a woman say, " Why can't they shut up?"
+All right. Now, what you're going to hear is Barbara saying, "But he was by himself when he got that voice. He wasn't in that room." And she's just referring to a voice that we had recorded earlier. And then you hear me say, "Oh, okay." And then you hear a woman say, "Why can't they shut up?"
 
 [01:26:13] Art Bell:  
 Ha ha! Alrighty.
@@ -1123,7 +1123,7 @@ All right. This was around our kitchen table, also, and you're going to hear Jen
 Uh huh.
 
 [01:32:21] Barbara McBeath:  
-And Roger answers, " Yep." And then this voice-it sounds to me like it's a kind of a younger voice. He says, " He cut. What he cut?"
+And Roger answers, "Yep." And then this voice-it sounds to me like it's a kind of a younger voice. He says, "He cut. What he cut?"
 
 [01:32:36] Art Bell:  
 Let's take a listen. He cut. What did he cut? All right, here we go.
@@ -1207,7 +1207,7 @@ Yes, it is recording something.
 All right, let's move on. Number five.
 
 [01:36:52] Brendan Cook:  
-All right, now this one. This was the last voice that was recorded in Barbara and Roger's house, and you're going to hear my wife Jenny say, " See, in Ireland, where they had the euros, it was less expensive." And she's talking about this was back in September when we went on our honeymoon over to Ireland.
+All right, now this one. This was the last voice that was recorded in Barbara and Roger's house, and you're going to hear my wife Jenny say, "See, in Ireland, where they had the euros, it was less expensive." And she's talking about this was back in September when we went on our honeymoon over to Ireland.
 
 [01:37:11] Art Bell:  
 Right.
@@ -1240,7 +1240,7 @@ Ooh, I don't know what that is. I I don't know what's being said. Clearly, it's 
 See in in Ireland, where they have the euros, it was less expensive.
 
 [01:38:23] Art Bell:  
-You know, you want my shot at what was being said? What's that? I thought, I thought the voice might have said, " I seek delirium." Now, see, that's the brain going to work. Now, my having said that, would you all listen one more time, please? Hold on, folks. I thought the voice said, " I seek delirium" or something like that. See if you hear that.
+You know, you want my shot at what was being said? What's that? I thought, I thought the voice might have said, "I seek delirium." Now, see, that's the brain going to work. Now, my having said that, would you all listen one more time, please? Hold on, folks. I thought the voice said, "I seek delirium" or something like that. See if you hear that.
 
 [01:38:46] Jenny (recording):  
 See, in Ireland, where they have the euros, it was less expensive.
@@ -1297,7 +1297,7 @@ Others haven't, but some of us have.
 Some of you have. Okay. All right, number six.
 
 [01:41:42] Barbara McBeath:  
-All right. This one was recorded at Brendan and Jenny's house. I was listening to a recording with my headphones on, and I'm referring to this recording. And we had stepped outside during this recording, and I I say, boy, we were out for a long time, and this voice was recorded that says, " Let me go."
+All right. This one was recorded at Brendan and Jenny's house. I was listening to a recording with my headphones on, and I'm referring to this recording. And we had stepped outside during this recording, and I I say, boy, we were out for a long time, and this voice was recorded that says, "Let me go."
 
 [01:42:07] Art Bell:  
 Let me go? Okay, here we go.
@@ -1417,7 +1417,7 @@ I'm sorry. We had a license plate that was told to us on a recording on a vehicl
 No kidding.
 
 [01:53:37] Brendan Cook:  
-And then, actually, I think one of the best ones that I can think of is we were in a cemetery and recorded a woman's voice that we've actually played on your show before. It was a woman saying " Alma Berg." Here, it was just such an odd name to me. I've never even heard a name like that. Alma, I've heard, but Berg just sounded odd.
+And then, actually, I think one of the best ones that I can think of is we were in a cemetery and recorded a woman's voice that we've actually played on your show before. It was a woman saying "Alma Berg." Here, it was just such an odd name to me. I've never even heard a name like that. Alma, I've heard, but Berg just sounded odd.
 
 [01:53:58] Art Bell:  
 Right.
@@ -1477,7 +1477,7 @@ We never have children. Any we we don't allow anyone under the age of eighteen a
 How do you interpret that splashing and thrashing?
 
 [01:56:46] Brendan Cook:  
-To me, listening to this over and over and over again, and and this is what really bothers me. I, Barbara and I, and the rest of the GIS had a big debate on whether this should even be included in the show because I thought it was almost too disturbing to to play. But to me, it sounds like what you're hearing is a kid saying, " Help me! I can't breathe! I couldn't breathe!"
+To me, listening to this over and over and over again, and and this is what really bothers me. I, Barbara and I, and the rest of the GIS had a big debate on whether this should even be included in the show because I thought it was almost too disturbing to to play. But to me, it sounds like what you're hearing is a kid saying, "Help me! I can't breathe! I couldn't breathe!"
 
 [01:57:13] Art Bell:  
 A child drowning is what you think?
@@ -1582,7 +1582,7 @@ Yes, it is. You want to go to the next one?
 Yeah, I think so. I do. Yeah. Yeah, number eight
 
 [02:05:58] Barbara McBeath:  
-Was in the same building. you're going to hear a voice. The voice first, it says, " I will kill you, bastards." And you're going to hear Brendan say, " Okay, I will go see how much time is on the laptop."
+Was in the same building. you're going to hear a voice. The voice first, it says, "I will kill you, bastards." And you're going to hear Brendan say, "Okay, I will go see how much time is on the laptop."
 
 [02:06:12] Art Bell:  
 Completely unaware that that's what was said.
@@ -1642,7 +1642,7 @@ And
 How you are in life-it seems like that's how you are after you die.
 
 [02:09:14] Art Bell:  
-Either one of you believe that somebody on the other side has the power to kill anybody? Ever wonder? I mean, when you hear a statement like " I will kill you, bastards."
+Either one of you believe that somebody on the other side has the power to kill anybody? Ever wonder? I mean, when you hear a statement like "I will kill you, bastards."
 
 [02:09:24] Brendan Cook:  
 No, I really don't think so. I mean, especially a ghost-I don't see that they would have that power. I think, if anything, that was more of a threat to intimidate us. But I mean, certainly we've been doing this for so long and recorded so many voices and and never had anything physically threatening happen.
@@ -1681,13 +1681,13 @@ Yeah,
 No problem. Good, it should work out. Number nine is coming up. I still can't quite shake number seven. I probably. I should tell you all. Brendan called me before the program and said, "Art, you better listen to number seven before we air it," and I said no. Uh huh. I'm not afraid to run anything, as long as it doesn't have you know language I can't run. The disturbing aspect of it wouldn't stop me. So I had not heard it until you all heard it, and I can see why it'll stick with me for a while. All right, number nine.
 
 [02:15:18] Brendan Cook:  
-All right. Well, this one was also obviously recorded in the mental hospital, and you're going to hear me in this clip say, " Okay, what we're going to do is just feed it straight into the sound card." Yeah, I mean, in essence, what you're doing is just cutting out the middleman, so it's going straight in, and we can take it straight back out. And I'm just referring to the microphone that's being hooked up to the laptop, and basically how we're going to extract voices for that night.
+All right. Well, this one was also obviously recorded in the mental hospital, and you're going to hear me in this clip say, "Okay, what we're going to do is just feed it straight into the sound card." Yeah, I mean, in essence, what you're doing is just cutting out the middleman, so it's going straight in, and we can take it straight back out. And I'm just referring to the microphone that's being hooked up to the laptop, and basically how we're going to extract voices for that night.
 
 [02:15:46] Art Bell:  
 Absolutely.
 
 [02:15:47] Brendan Cook:  
-And directly after me saying this, you hear a man. It actually, it almost sounds like two voices put together. It sounds like a man saying, " For the love of God, why won't they die?"
+And directly after me saying this, you hear a man. It actually, it almost sounds like two voices put together. It sounds like a man saying, "For the love of God, why won't they die?"
 
 [02:16:01] Art Bell:  
 Oh, brother. Okay, here we go.
@@ -1717,7 +1717,7 @@ Is.
 Yeah. God, but what does it mean? It's so easy to understand the ones that are contemporary that make reference to what you're doing or something that's currently going on. But the ones that just are out of nowhere, I guess we're I we're all guessing. We're all yeah. right, number ten.
 
 [02:18:02] Barbara McBeath:  
-Right in this one, you're going to hear the lady that owns the building, and and we were talk asking about what the room that we were in, what it was originally used for, and she says, " No, you're in the bank right now. You're in customer service." And then this voice was recorded right after that.
+Right in this one, you're going to hear the lady that owns the building, and and we were talk asking about what the room that we were in, what it was originally used for, and she says, "No, you're in the bank right now. You're in customer service." And then this voice was recorded right after that.
 
 [02:18:22] Art Bell:  
 Okay, you weren't you were in a what had been a bank, but also what had been a mental hospital, right?
@@ -1792,7 +1792,7 @@ Without a doubt, yes.
 All right. Number eleven.
 
 [02:21:02] Brendan Cook:  
-All right. Now, this one, I had set the laptop up again to record, and I was actually walking out of the room at this time and past some people that were in the building with us, and I was telling them, " Yeah, when you go in that room, the laptop's sitting on the shelf, so be careful." I say the mic's kind of sticking out of that little wooden wooden thing, also, and then you hear what sounds like a kid saying he was ugly.
+All right. Now, this one, I had set the laptop up again to record, and I was actually walking out of the room at this time and past some people that were in the building with us, and I was telling them, "Yeah, when you go in that room, the laptop's sitting on the shelf, so be careful." I say the mic's kind of sticking out of that little wooden wooden thing, also, and then you hear what sounds like a kid saying he was ugly.
 
 [02:21:29] Art Bell:  
 Really? Here we go.
@@ -1852,13 +1852,13 @@ Mean, the only thing I can think of ever happening that was physically, you know
 Her. Okay. Number twelve.
 
 [02:23:49] Barbara McBeath:  
-All right. In this one, you're going to hear me say, " Please come and talk with us."
+All right. In this one, you're going to hear me say, "Please come and talk with us."
 
 [02:23:54] Art Bell:  
 Oh.
 
 [02:23:55] Barbara McBeath:  
-This voice was recorded. It says, " Be careful."
+This voice was recorded. It says, "Be careful."
 
 [02:23:59] Brendan Cook:  
 Okay. This another child.
@@ -1912,7 +1912,7 @@ And there are very few occasions. There have been times that we have heard heard
 All right, number thirteen.
 
 [02:25:59] Brendan Cook:  
-Okay, now this one. This was I was sitting in a room by myself, and I thought that a friend of mine was in the room with me. And you'll hear me say, " Hey Lee, Lee," and of course nobody answers me. He's not even in the room with me anymore. and then a child comes in and says, " I'm hungry,"
+Okay, now this one. This was I was sitting in a room by myself, and I thought that a friend of mine was in the room with me. And you'll hear me say, "Hey Lee, Lee," and of course nobody answers me. He's not even in the room with me anymore. and then a child comes in and says, "I'm hungry,"
 
 [02:26:20] Brendan Cook:  
 And to me, this child sounds like the same child in track seven.
@@ -1951,7 +1951,7 @@ That's correct. Yes.
 And hear the the raw recording. Number fourteen.
 
 [02:28:10] Barbara McBeath:  
-All right. This one, you're going to hear Brendan say, " All right, let's go on," and then I say, " You think that'll be all right?" And Brendan says, " Yeah, that'll be fine." And then this voice came in and says, " It will be for us."
+All right. This one, you're going to hear Brendan say, "All right, let's go on," and then I say, "You think that'll be all right?" And Brendan says, "Yeah, that'll be fine." And then this voice came in and says, "It will be for us."
 
 [02:28:24] Art Bell:  
 Meaning, fine for them? Do you think?
@@ -1996,7 +1996,7 @@ All right, let's go.
 Wow, I don't get that. I get just a much shorter. We'll see what the audience has to say. All right, we have one more, number fifteen. Let's go ahead and get to that before the bottom of the hour here.
 
 [02:29:37] Brendan Cook:  
-All right. Now, this one, I was actually testing the sound card and the microphone on the laptop, and you'll hear me say to Roger, " Hey, Rog," and then he says, " Yes," and I say, " Say something. Just talk for a second." Then you hear Roger say, " Hello," and then you'll hear me say, " Do it again," and then Roger says, " Hello again," and then I say, " Okay," and then you hear what sounds like a woman saying, " I was working," and then I finish up saying, " Thank you."
+All right. Now, this one, I was actually testing the sound card and the microphone on the laptop, and you'll hear me say to Roger, "Hey, Rog," and then he says, "Yes," and I say, "Say something. Just talk for a second." Then you hear Roger say, "Hello," and then you'll hear me say, "Do it again," and then Roger says, "Hello again," and then I say, "Okay," and then you hear what sounds like a woman saying, "I was working," and then I finish up saying, "Thank you."
 
 [02:30:07] Art Bell:  
 All right, here we go.
@@ -2124,7 +2124,7 @@ Hello.
 Hi.
 
 [02:36:32] Caller 7:  
-Hi. I wanted to say hi to Art and Brendan and Barbara. Hi. Hello. Hi. I was just going to say it's so weird that you were talking about EVP tonight because I've always believed in that stuff. Every house I've ever lived in has had a ghost, and it's followed me from place to place. And I was talking with a friend last night who told me that a coworker has a disruptive ghost in her house, and she was freaked out, doesn't really understand it. So me and some friends went to her place tonight with a recorder and a digital camera as well as a regular camera, and we went around, took pictures, asked questions. We came home and we got a voice of a child that is saying, " Please, please help." And it's just creepy to hear this. And in some of these pictures, we took pictures in reflective surfaces like mirrors and windows because we heard that you can actually get faces and images in reflective images like that. And we've actually got faces that are looking back out at us, and it's just incredible. And when I heard this tonight, I said, " Why have to call and tell this?" Because I heard someone call and said they didn't think this was real, that it was a hoax. But it's not.
+Hi. I wanted to say hi to Art and Brendan and Barbara. Hi. Hello. Hi. I was just going to say it's so weird that you were talking about EVP tonight because I've always believed in that stuff. Every house I've ever lived in has had a ghost, and it's followed me from place to place. And I was talking with a friend last night who told me that a coworker has a disruptive ghost in her house, and she was freaked out, doesn't really understand it. So me and some friends went to her place tonight with a recorder and a digital camera as well as a regular camera, and we went around, took pictures, asked questions. We came home and we got a voice of a child that is saying, "Please, please help." And it's just creepy to hear this. And in some of these pictures, we took pictures in reflective surfaces like mirrors and windows because we heard that you can actually get faces and images in reflective images like that. And we've actually got faces that are looking back out at us, and it's just incredible. And when I heard this tonight, I said, "Why have to call and tell this?" Because I heard someone call and said they didn't think this was real, that it was a hoax. But it's not.
 
 [02:37:38] Art Bell:  
 No, I know it's not. And the best way for people to assure themselves of that is to go try it yourself. There's nothing. There's nothing like that in the whole world. I mean, if you're intrigued enough, try it yourself. Now we should warn you: you may not get anything. Is there any place? I mean, you guys are always coming to us with prisons, mental hospitals, graveyards. I mean, all the places that most of us wouldn't go. Would you recommend they visit these kinds of places, or not at all?
@@ -2232,7 +2232,7 @@ Okay, that would be wonderful because I've wanted to do it for years.
 Did your friend have a message for you, or was yes?
 
 [02:40:56] Caller 9 (Howard):  
-She did. When she passed away, she was 26, and she was a bartender with me at a large spring break club in South Padre Island. And she was let go one night and got angry, had too much to drink, and was involved in a drunk driving accident that killed herself that night. Very violent. She also ran into another family of four, and they were taken care of by the nightclub. And it was five years afterwards. It just happened to move to Port Aransas, one block away from where she was buried, and went over and got the recording. And it came out, " Woe is my life."
+She did. When she passed away, she was 26, and she was a bartender with me at a large spring break club in South Padre Island. And she was let go one night and got angry, had too much to drink, and was involved in a drunk driving accident that killed herself that night. Very violent. She also ran into another family of four, and they were taken care of by the nightclub. And it was five years afterwards. It just happened to move to Port Aransas, one block away from where she was buried, and went over and got the recording. And it came out, "Woe is my life."
 
 [02:41:33] Art Bell:  
 All right, sir. I very much appreciate the call. Thank you. How about that, you two? Have you had other reports of that? In other words, people going to, for example, specific grave sites and getting the voice of the deceased.
@@ -2304,7 +2304,7 @@ Thank you.
 I mean, right now, I think they are one of the most downloaded things on our website.
 
 [02:44:29] Art Bell:  
-Well, and for good reason. I mean, for those of you who didn't hear it on on Halloween, I played this Spiricom tape, and it was long, involved. If you didn't know what you were hearing, you'd say, " Oh, gee, isn't that boring?" But if you did, it stood the hair on the back of your neck up. I guarantee. Okay. And so, I'm pleading for people with the technical specs that we had on the web to please follow up. This man's work needs to be continued, ongoing, real-time communication with the dead is possible. He proved it. We need to follow up.
+Well, and for good reason. I mean, for those of you who didn't hear it on on Halloween, I played this Spiricom tape, and it was long, involved. If you didn't know what you were hearing, you'd say, "Oh, gee, isn't that boring?" But if you did, it stood the hair on the back of your neck up. I guarantee. Okay. And so, I'm pleading for people with the technical specs that we had on the web to please follow up. This man's work needs to be continued, ongoing, real-time communication with the dead is possible. He proved it. We need to follow up.
 
 [02:45:07] Barbara McBeath:  
 It's not surprising that the ball got dropped.
@@ -2573,7 +2573,7 @@ And I'm kind of a religious person myself, and I agree with you on the fact that
 I do, but I don't know God's mind, so. No,
 
 [02:52:50] Caller 16:  
-I know, but I agree with you, and I think you know what we're hearing is perhaps like I was like there was a theory that when you die, that you relive your sins, and perhaps like what we're hearing is, in somehow we get connected to the other world, and we are hearing someone reliving their sins and seeing what they did in another life, like so. For instance, the woman that that we hear is, " I'm working." Perhaps we're seeing or hearing what we're hearing her telling her husband that she was working, whereas in fact she was doing some like committing a sin or like a sin of adultery or something in her life, and we're actually hearing what like hearing what she's reliving in her next life.
+I know, but I agree with you, and I think you know what we're hearing is perhaps like I was like there was a theory that when you die, that you relive your sins, and perhaps like what we're hearing is, in somehow we get connected to the other world, and we are hearing someone reliving their sins and seeing what they did in another life, like so. For instance, the woman that that we hear is, "I'm working." Perhaps we're seeing or hearing what we're hearing her telling her husband that she was working, whereas in fact she was doing some like committing a sin or like a sin of adultery or something in her life, and we're actually hearing what like hearing what she's reliving in her next life.
 
 [02:53:46] Art Bell:  
 Got it.

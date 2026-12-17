@@ -89,13 +89,13 @@ Okay. Well, the very first one I'll play, the very first one I nearly always pla
 That's one small step for man, one giant leap for mankind.
 
 [00:11:58] David John Oates:  
-And you run that in reverse, and he says backwards, " Man will spacewalk." I'm going to run it at about three different speeds for you. Man will spacewalk. And again, man will spacewalk. And once more, man will spacewalk. And
+And you run that in reverse, and he says backwards, "Man will spacewalk." I'm going to run it at about three different speeds for you. Man will spacewalk. And again, man will spacewalk. And once more, man will spacewalk. And
 
 [00:12:13] Art Bell:  
 Anybody who can't hear " Man will spacewalk" doesn't have ears.
 
 [00:12:16] David John Oates:  
-No, that is so clear, and it was very interesting the way I found that. I was just actually running a whole a compilation of famous radio broadcasts backwards, and something heard this very clear phrase. Actually, the very first two words I heard were " spacewalk." I didn't hear the " man will" till I went over it a few times, and I had no idea what was on the forward dialogue, and suddenly reverse this track to hear Neil Armstrong walking on the moon, and I'm going, " What on earth is that?"
+No, that is so clear, and it was very interesting the way I found that. I was just actually running a whole a compilation of famous radio broadcasts backwards, and something heard this very clear phrase. Actually, the very first two words I heard were " spacewalk." I didn't hear the " man will" till I went over it a few times, and I had no idea what was on the forward dialogue, and suddenly reverse this track to hear Neil Armstrong walking on the moon, and I'm going, "What on earth is that?"
 
 [00:12:43] Art Bell:  
 Yep, let me do this at the beginning too. Anybody out there with a tape recorder or with a computer can take these same sound clips and reverse them at normal speed and hear exactly what's being played for you on the air tonight. End of story. If you don't believe it, try it for yourself. Right?
@@ -179,13 +179,13 @@ Okay. Well, let's just play it. See if people can hear it.
 Okay.
 
 [00:16:52] David John Oates:  
-And for those who missed it says, " What's that?"
+And for those who missed it says, "What's that?"
 
 [00:16:54] Art Bell:  
 Yeah, what's that? Give it to me at regular speed again. Okay.
 
 [00:17:01] David John Oates:  
-And listen, let me do something interesting just to illustrate a point here. I'm going to run it forwards and backwards, and I want you to notice the forward. She says, " Uga," a definite G, but when you reverse it, where's a G gone? When you're looking into a, see, lot of people will sometimes they will try to analyze the letters and the words phonetically and try to reverse that. Right. It doesn't work that way. We're reversing sounds, not words.
+And listen, let me do something interesting just to illustrate a point here. I'm going to run it forwards and backwards, and I want you to notice the forward. She says, "Uga," a definite G, but when you reverse it, where's a G gone? When you're looking into a, see, lot of people will sometimes they will try to analyze the letters and the words phonetically and try to reverse that. Right. It doesn't work that way. We're reversing sounds, not words.
 
 [00:17:25] Art Bell:  
 Exactly.
@@ -197,7 +197,7 @@ And it's a whole different world backwards. Let's run that forwards. Notice the 
 What's that? Clear as can be. What's that?
 
 [00:17:42] David John Oates:  
-Quite amazing actually. And let's look at some other oddities of reverse speech. One of my favourite soundtracks nowadays is a fire tape. We had a house fire back in April of last year, and this actually is a classic illustration of the high emotional aspects of reverse speech, and my I'm in my office. I'm recording a session with a client. My secretary runs in the room and says, " David, the house is on fire." Okay, obviously highly emotional.
+Quite amazing actually. And let's look at some other oddities of reverse speech. One of my favourite soundtracks nowadays is a fire tape. We had a house fire back in April of last year, and this actually is a classic illustration of the high emotional aspects of reverse speech, and my I'm in my office. I'm recording a session with a client. My secretary runs in the room and says, "David, the house is on fire." Okay, obviously highly emotional.
 
 [00:18:21] Art Bell:  
 Yes.
@@ -278,7 +278,7 @@ Oh well, I think that's probably so too. And point of fact, there's a couple rev
 There isn't any fire because think of what we've been through for the last six years, and think of everything we've been accused of. And you know, initially when this first started, and I would be accused of something, or my husband would be accused of something.
 
 [00:23:03] David John Oates:  
-And backwards, she says, " If you wreck, forgive it. In other words, if you mess up, if you cause a problem, you know, I'll forgive this." Yes, you're right, but isn't it? Yes, you're right, but isn't it?
+And backwards, she says, "If you wreck, forgive it. In other words, if you mess up, if you cause a problem, you know, I'll forgive this." Yes, you're right, but isn't it? Yes, you're right, but isn't it?
 
 [00:23:16] Art Bell:  
 If you, it sounds to me like if you wreck, I forgive you or forgive you.
@@ -299,7 +299,7 @@ If he were to be asked today, Mrs. Clinton, do you think he would admit that he 
 No, absolutely not. And he shouldn't, you know. We've been married for 22 years, Matt, and I have learned a long time ago that the only people who count in any marriage are the two that are in it.
 
 [00:24:09] David John Oates:  
-Now she sounds quite confident forward, but in the reversal, you can actually hear some emotional pain there. Backwards, she says, " I am so used," and you can hear the pain in her voice. I am so used.
+Now she sounds quite confident forward, but in the reversal, you can actually hear some emotional pain there. Backwards, she says, "I am so used," and you can hear the pain in her voice. I am so used.
 
 [00:24:21] Art Bell:  
 Wow. I am so used.
@@ -329,13 +329,13 @@ Yeah.
 Yeah. I mean, she's such an innocent. Here she is at college. Man, it must be rough every day at school.
 
 [00:25:06] David John Oates:  
-Yeah. You know, I actually found a reversal, Bill, that I don't have to play tonight about Chelsea and something about gee whiz. I think the reversal was that Chelsea's pain was, but it wasn't clear enough to play on the air, so I didn't. So I didn't. So I didn't dump it. But all right. So there you go. There you have Hillary. Let's move on to well, first of all, let's move on to the. I want to play two reversals on the White House Press Secretary, Mike McCurry, this is him commenting on the whole affair right when the whole thing broke. This is three weeks ago. Now a press conference he gave. He's trying to avoid the issue. He says, " You've all got the statement that speaks for itself."
+Yeah. You know, I actually found a reversal, Bill, that I don't have to play tonight about Chelsea and something about gee whiz. I think the reversal was that Chelsea's pain was, but it wasn't clear enough to play on the air, so I didn't. So I didn't. So I didn't dump it. But all right. So there you go. There you have Hillary. Let's move on to well, first of all, let's move on to the. I want to play two reversals on the White House Press Secretary, Mike McCurry, this is him commenting on the whole affair right when the whole thing broke. This is three weeks ago. Now a press conference he gave. He's trying to avoid the issue. He says, "You've all got the statement that speaks for itself."
 
 [00:25:42] Mike McCurry (recording):  
 I'm not going to parse the statement. You all got the statement I made earlier, and it speaks for itself.
 
 [00:25:46] David John Oates:  
-And backwards, he says, " Damn him! This is ugly and a mess." Damn it's a sad reason. Damn it's. Damn it's a sad reason. Damn it's. And again. Damn it's a sad reason. Damn it's.
+And backwards, he says, "Damn him! This is ugly and a mess." Damn it's a sad reason. Damn it's. Damn it's a sad reason. Damn it's. And again. Damn it's a sad reason. Damn it's.
 
 [00:25:57] Art Bell:  
 The real thoughts of a press secretary.
@@ -347,7 +347,7 @@ Ah, yeah. It's like, oh my gosh, here we go again. Almost, you know. Yeah. So, a
 The president is doing anything in particular behind the scenes, but the lawyers are working to, you know, assemble the material that has to be assembled in response to the Office of Independent Counsel.
 
 [00:26:23] David John Oates:  
-And that's when he says, " We will solve the mess, and they will get it." And notice the emphasis on the word " solve." He's deadly serious.
+And that's when he says, "We will solve the mess, and they will get it." And notice the emphasis on the word " solve." He's deadly serious.
 
 [00:26:32] Art Bell:  
 Well, wait a minute. We will solve the mess, and what?
@@ -425,7 +425,7 @@ Yeah, there's a link from your site. So here we have a reversal with a very appr
 Thank you, Bill White. I'll talk more about your contribution in a moment, but it is truly remarkable. And I thank Rand and Debra Bass for giving us a living, breathing example.
 
 [00:31:02] David John Oates:  
-And this is actually a very denigrating reversal. Quite frankly, I think his whole sex scandal is on his mind. He's thinking about it, and backwards he says here, " The mama in the sheet, blank her." And the blank, well, it's the standard.
+And this is actually a very denigrating reversal. Quite frankly, I think his whole sex scandal is on his mind. He's thinking about it, and backwards he says here, "The mama in the sheet, blank her." And the blank, well, it's the standard.
 
 [00:31:17] Art Bell:  
 We understand.
@@ -551,7 +551,7 @@ Penthouse material, I think. Yep. Okay, the next reversal is Penthouse material.
 It's very difficult, you know. One of the things that that people learn is you can charge people with all kinds of things. It's almost impossible to prove your innocence.
 
 [00:36:29] David John Oates:  
-Okay, now listen carefully to this one. It's a long reversal. I've actually broken the reversal up. I put a gap between a sentence just so it's easier to hear. And then reverse obvious reference to oral sex. He says, " Make her swallow, you trash an easy roll." But you're gonna have to listen carefully, okay?
+Okay, now listen carefully to this one. It's a long reversal. I've actually broken the reversal up. I put a gap between a sentence just so it's easier to hear. And then reverse obvious reference to oral sex. He says, "Make her swallow, you trash an easy roll." But you're gonna have to listen carefully, okay?
 
 [00:36:50] Art Bell:  
 I heard it. Oh, God! Yeah, I heard it.
@@ -623,7 +623,7 @@ Well, but of all the others, a lot of them were about serious matters. They just
 Boy, you can hear the dog wagon all the way there.
 
 [00:40:33] David John Oates:  
-Yeah, really. This reversal says, " Hell with the earth, see desert answers." And see, a lot of people have suggested that that is what this literally means is that he, in order to avert attention from this whole thing, he's going to go into Iraq. And people were saying this on the air,
+Yeah, really. This reversal says, "Hell with the earth, see desert answers." And see, a lot of people have suggested that that is what this literally means is that he, in order to avert attention from this whole thing, he's going to go into Iraq. And people were saying this on the air,
 
 [00:40:52] Art Bell:  
 Absolutely,
@@ -647,7 +647,7 @@ Oh, regular speed! But another back we go, and here we go. It's pretty well spea
 There is more agreement than at first it appears about the necessity to push this thing through to the end.
 
 [00:41:58] David John Oates:  
-Talking about Iraq, and backwards. He says, " Let's shoot for the assassin." The shoot for the assassin.
+Talking about Iraq, and backwards. He says, "Let's shoot for the assassin." The shoot for the assassin.
 
 [00:42:04] Art Bell:  
 Wow.
@@ -947,7 +947,7 @@ I, geez, maybe that's what this reverse was referring to.
 Enlargement, therefore, will make all of Europe more stable. Finally, NATO's growth will erase the artificial line in Europe drawn by Joseph Stalin.
 
 [00:56:39] David John Oates:  
-And backwards he says, " Bury the law, gamble, well-fed."
+And backwards he says, "Bury the law, gamble, well-fed."
 
 [00:56:45] Art Bell:  
 Go ahead.
@@ -1076,13 +1076,13 @@ Probably.
 And backwards.
 
 [01:06:42] David John Oates:  
-Denied the habits, and I said, " Dang you!" You can hear his southern drawl. He's simply saying, " You know, look, I've denied this over and over again. Please just leave me alone."
+Denied the habits, and I said, "Dang you!" You can hear his southern drawl. He's simply saying, "You know, look, I've denied this over and over again. Please just leave me alone."
 
 [01:06:51] Art Bell:  
 All right.
 
 [01:06:53] David John Oates:  
-And then I'd say, " Howdy," and I'd say, " Dang you." And then I'd say, " Howdy," and I'd say, " Dang you." And again. And then I'd say, " Howdy," and I'd say, " Dang you."
+And then I'd say, " Howdy," and I'd say, "Dang you." And then I'd say, " Howdy," and I'd say, "Dang you." And again. And then I'd say, "Howdy," and I'd say, " Dang you."
 
 [01:07:03] Art Bell:  
 I like it best at regular speed.
@@ -1148,7 +1148,7 @@ Exactly correct. Here we go.
 My mind. He has gone to hell. At right. Who can you say that? Why? Based on what? Based on the simple fact that when he was born, I performed a certain ritual.
 
 [01:09:37] David John Oates:  
-You know, this one still gives me the chills just playing it forwards and backwards. She says, " I'll bless him with Satan."
+You know, this one still gives me the chills just playing it forwards and backwards. She says, "I'll bless him with Satan."
 
 [01:09:52] Art Bell:  
 Now you see that one. That one really screws with me. I'll bless him with Satan. You have got to be kidding me!
@@ -1178,7 +1178,7 @@ Yeah. Okay. All right. We'll look at a couple of others. I'm just. I haven't pla
 And it bothered quite a few people That mark began to slowly disappear as I grow older. I still have it, but not in the fulfillment of that it was at birth.
 
 [01:10:51] David John Oates:  
-And this part is in a. The birthmark was in a feminine part of the body, and backwards. She says, " How terrible! I'll get that rapist." How terrible! I'll get that rapist.
+And this part is in a. The birthmark was in a feminine part of the body, and backwards. She says, "How terrible! I'll get that rapist." How terrible! I'll get that rapist.
 
 [01:11:03] Art Bell:  
 My God.
@@ -1223,7 +1223,7 @@ Well, I'm not talking about a church. I'm a practicing Wiccan.
 Oh, oh goodness! Would you please come visit me? Can I give you my address? I would like to see you, sir.
 
 [01:12:13] David John Oates:  
-And oops, okay, backwards. She says, " Begin to serve my grief with defended warlock." Very quick. Yeah. Warlock.
+And oops, okay, backwards. She says, "Begin to serve my grief with defended warlock." Very quick. Yeah. Warlock.
 
 [01:12:28] Art Bell:  
 Warlock is very clear.
@@ -1301,7 +1301,7 @@ Okay, they're talking about research projects to fund, but talking about the Hub
 The selection on who gets to use Hubble is made by committees, peer review committees of other astronomers who come to Baltimore, meet at the institute. They sort through the proposals, make their recommendations to our director.
 
 [01:16:00] David John Oates:  
-And I get a lot of requests for this one. Russell says, " What's locked up with their starship? This needs to be known." Okay, what's locked up with their starship? This needs to be known.
+And I get a lot of requests for this one. Russell says, "What's locked up with their starship? This needs to be known." Okay, what's locked up with their starship? This needs to be known.
 
 [01:16:10] Art Bell:  
 Okay, what's locked up with their starship? This needs to be known. You do not have to be a rocket scientist nor a NASA spokesman to get that one clearly.
@@ -1334,7 +1334,7 @@ David, David, David, hold on a second. I just realized I didn't do my commercial
 David, go ahead.
 
 [01:17:25] David John Oates:  
-Okay, so this is what happened. My kids were outside and they rushed in to the house and said, " Dad, Dad, there's a UFO outside." And I'm going, " Yeah, right." You know, strange lights in the sky is what I was thinking. And so I went outside, and I will never forget this ever. Most incredible thing, right on the horizon, across the top of the mountain ranges, was this massive, massive light. It was glowing. It was well. It wasn't glowing because the edges were very defined. It was a golden color, yellow color. There was planes. I can watch the airplanes flying into the airport on the approach path, and there was I can see the planes flying in, and they were pinpricks of light against this thing. It had to be hundred, two hundred times at least larger than a plane. I've had people come up to the house, and we've tried to determine the distance, and some people are saying it was a couple of miles wide. It was like two saucer shaped, right on top of each other.
+Okay, so this is what happened. My kids were outside and they rushed in to the house and said, "Dad, Dad, there's a UFO outside." And I'm going, "Yeah, right." You know, strange lights in the sky is what I was thinking. And so I went outside, and I will never forget this ever. Most incredible thing, right on the horizon, across the top of the mountain ranges, was this massive, massive light. It was glowing. It was well. It wasn't glowing because the edges were very defined. It was a golden color, yellow color. There was planes. I can watch the airplanes flying into the airport on the approach path, and there was I can see the planes flying in, and they were pinpricks of light against this thing. It had to be hundred, two hundred times at least larger than a plane. I've had people come up to the house, and we've tried to determine the distance, and some people are saying it was a couple of miles wide. It was like two saucer shaped, right on top of each other.
 
 [01:18:37] Art Bell:  
 Talking Phoenix-sized here?
@@ -1475,19 +1475,19 @@ The other thing I found was reversals that appeared to be half and half, using h
 That may make it difficult then. It may make it tough for us.
 
 [01:24:28] David John Oates:  
-I'm prefacing my presentation of Zahi Hawass with that. But nonetheless, there's some interesting information here. All right. Let us begin. The first reversal I will play actually talks about you being sick, and you'll notice you start off as saying, " Well, I'm okay," but no, I'm not. Your voice, you were changed halfway through. Yep. I am fine. Well, if you don't count, no, I'm not fine. I'm sick. I'm very sorry to hear that. Listen. And he says backwards this dilemma, the dilemma. I'm fine. No, I'm not fine. Listen, man. Listen, man. Listen, man. Okay.
+I'm prefacing my presentation of Zahi Hawass with that. But nonetheless, there's some interesting information here. All right. Let us begin. The first reversal I will play actually talks about you being sick, and you'll notice you start off as saying, "Well, I'm okay," but no, I'm not. Your voice, you were changed halfway through. Yep. I am fine. Well, if you don't count, no, I'm not fine. I'm sick. I'm very sorry to hear that. Listen. And he says backwards this dilemma, the dilemma. I'm fine. No, I'm not fine. Listen, man. Listen, man. Listen, man. Okay.
 
 [01:25:11] Art Bell:  
 Yes.
 
 [01:25:11] David John Oates:  
-Yeah. So he's hearing that and commenting on that. Okay. Now he's talking about. He says, " I'm a person with an open mind." Very significant reversal here. A word he uses three or four times throughout this interview.
+Yeah. So he's hearing that and commenting on that. Okay. Now he's talking about. He says, "I'm a person with an open mind." Very significant reversal here. A word he uses three or four times throughout this interview.
 
 [01:25:27] Zahi Hawass (recording):  
 Of course, you know, I am a person really who have an open mind. I always try to investigate anything.
 
 [01:25:34] David John Oates:  
-And backwards he says, " Bigots seem to doubt." Bigots seem to doubt.
+And backwards he says, "Bigots seem to doubt." Bigots seem to doubt.
 
 [01:25:41] Art Bell:  
 Yeah, I heard that.
@@ -1580,7 +1580,7 @@ Don't have anything against you personally, but backwards he says.
 No, wait a minute. Everybody should know. He was speaking of John Anthony West, and he has had words with John Anthony West, to say the least.
 
 [01:30:49] David John Oates:  
-Oh, both forwards and backwards. The backwards he says, " Don't serve with the nigger," a real denigrating term. I'm trying to push the nigger. I'm trying to push the nigger.
+Oh, both forwards and backwards. The backwards he says, "Don't serve with the nigger," a real denigrating term. I'm trying to push the nigger. I'm trying to push the nigger.
 
 [01:31:03] Art Bell:  
 I'm trying to push the nigger. No comment.
@@ -1718,7 +1718,7 @@ Okay.
 You know, Art, I was going to leave all of this for you as a moderator and a judge in this debate.
 
 [01:36:18] David John Oates:  
-He's trying to get you on side. Backwards, he says, " Ooh, you're fast. Ooh, you're fast. Ooh, you're fast. And once more. Ooh, you're fast."
+He's trying to get you on side. Backwards, he says, "Ooh, you're fast. Ooh, you're fast. Ooh, you're fast. And once more. Ooh, you're fast."
 
 [01:36:27] Art Bell:  
 Oh my goodness.
@@ -1751,13 +1751,13 @@ What do you hope to find? You are going to attempt then to breach the door found
 You know, I really do not. I cannot really answer this question until we'll take the photograph to see what's behind this door.
 
 [01:37:31] David John Oates:  
-Okay, often in reverse speech, you well often, occasionally in reverse speech, you would get flashbacks to what he's saying here. He's thinking about something else. Reversal says, " Don't forget, you live down the shock," said the slut.
+Okay, often in reverse speech, you well often, occasionally in reverse speech, you would get flashbacks to what he's saying here. He's thinking about something else. Reversal says, "Don't forget, you live down the shock," said the slut.
 
 [01:37:47] Art Bell:  
 And what?
 
 [01:37:50] David John Oates:  
-I don't know who the slut is, but it's a conversation someone's had to him. It's essentially saying, you know, you like danger, you like shock, you like. He's talking about opening the door. You know, don't forget, you live down the shock, said the slut. Except you, long reversal out in left field. Can you forget loneliness? The shock said, " Listen up!" Can you forget loneliness? The
+I don't know who the slut is, but it's a conversation someone's had to him. It's essentially saying, you know, you like danger, you like shock, you like. He's talking about opening the door. You know, don't forget, you live down the shock, said the slut. Except you, long reversal out in left field. Can you forget loneliness? The shock said, "Listen up!" Can you forget loneliness? The
 
 [01:38:14] Art Bell:  
 See, now I have more trouble with that.
@@ -1790,7 +1790,7 @@ Well, you know that's very revealing, anyway.
 Oh yeah, yeah, oh, exceptionally so. Okay, here's. I think this reversal's fairly clear. Obviously, something else going on in the pyramids. He's not telling us about.
 
 [01:39:15] Zahi Hawass (recording):  
-From Daniel came after that, and says, " Zahi, I want you to meet the people who talk about you. You have to face them." I said, " Daniel, I am not ready."
+From Daniel came after that, and says, "Zahi, I want you to meet the people who talk about you. You have to face them." I said, "Daniel, I am not ready."
 
 [01:39:28] David John Oates:  
 Okay, long reversal. I've separated it. We hide this net. Then a slight pause. Make clear now we're facing the door. And there's another reference to door. I don't know what door he's referring to.
@@ -1916,7 +1916,7 @@ Oh yeah.
 Several police officers are rushing up the hill at this time. Stand by just a moment, please. Something has happened in the motorcade. Stand by, please. Parkland Hospital there has been a shooting. Parkland Hospital has been advised to stand by for a severe gunshot wound.
 
 [01:47:28] David John Oates:  
-And right at the precise point that he realizes the shooting has occurred, he says backwards, " He shot bad. Hold it. Try and look up." Three sentences together, totally relating. Even the sentences run on. I mean, this is stretching the laws of probability to the nth degree.
+And right at the precise point that he realizes the shooting has occurred, he says backwards, "He shot bad. Hold it. Try and look up." Three sentences together, totally relating. Even the sentences run on. I mean, this is stretching the laws of probability to the nth degree.
 
 [01:47:49] Art Bell:  
 Sure.
@@ -1958,7 +1958,7 @@ Yeah, just want to run that section again. The last bit.
 Turn a tape recorder on the next time you have an argument and play it back. You will not believe that was you.
 
 [01:49:31] David John Oates:  
-Very ironic. And backwards he says, " I skinned them all." I skinned them all. I skinned them all.
+Very ironic. And backwards he says, "I skinned them all." I skinned them all. I skinned them all.
 
 [01:49:41] Art Bell:  
 I skinned them all.
@@ -1994,7 +1994,7 @@ Yeah, and I'm a regular on one of Britain's late night radio programs, the James
 I, for one, believe there are lessons to be drawn from her life and from the extraordinary and moving reaction to her death.
 
 [01:51:11] David John Oates:  
-Now notice the British accent backwards here. She says, " Sell her, feel it now." In other words, let's promote Princess Di. I can feel now all the public probably love and whatever for Princess Di. Oops, now that just dropped off the screen.
+Now notice the British accent backwards here. She says, "Sell her, feel it now." In other words, let's promote Princess Di. I can feel now all the public probably love and whatever for Princess Di. Oops, now that just dropped off the screen.
 
 [01:51:30] Art Bell:  
 Sell her, I can feel it now.
@@ -2021,7 +2021,7 @@ How much fun was this film then to do?
 Well, it was a lot of fun, you know, because I got to play with all these guys.
 
 [01:52:24] David John Oates:  
-And back was a long sentence. She says, " See all the wealth that I got. I sucked the money." Okay. And what's that? Suck the money. Uh huh. These are some classic ones that I don't think I've done on your program before.
+And back was a long sentence. She says, "See all the wealth that I got. I sucked the money." Okay. And what's that? Suck the money. Uh huh. These are some classic ones that I don't think I've done on your program before.
 
 [01:52:46] Art Bell:  
 Right.
@@ -2039,7 +2039,7 @@ Right. Yeah. And the one I'm pulling up right now, she's actually talking about 
 He walked into this room, and I swear to God, I saw him, and like everybody else in the room was just washed away in this kind of soft focus filter, kind of like when Maria saw Tony at the dance. Now you have to realize at this time he was talking to a girl who thought that Mount Rushmore was a natural phenomenon.
 
 [01:53:32] David John Oates:  
-Quite amazing. Then she says, " This is also a long sentence too." The wonderful shine was a warm show. I'm with love. The world moved me. In other words, he shone. It was warm and fuzzy. I'm with love. The world moved me. The wonderful shine was a warm show. I'm with love. The world moved me. Yep. The wonderful shine was a warm show. I'm with love. The world moved me. And what for? The love,
+Quite amazing. Then she says, "This is also a long sentence too." The wonderful shine was a warm show. I'm with love. The world moved me. In other words, he shone. It was warm and fuzzy. I'm with love. The world moved me. The wonderful shine was a warm show. I'm with love. The world moved me. Yep. The wonderful shine was a warm show. I'm with love. The world moved me. And what for? The love,
 
 [01:54:05] Art Bell:  
 Caring, compassion, yep, all of it there in both directions.
@@ -2057,7 +2057,7 @@ The argument just doesn't wash. It really doesn't. Here's some from a casual con
 I want to do them better, and they were just friends for him. I do. I was hoping to Kremlin Act. Yeah. Well, I have it there. I'll give it to you.
 
 [01:54:57] David John Oates:  
-And the reversal says, " Please to be your friend." Please to be my friend.
+And the reversal says, "Please to be your friend." Please to be my friend.
 
 [01:55:06] Art Bell:  
 Please to be my friend. Okay. Okay. Go take a look at the photographs of David. By the way, he does not look like he sounds.
@@ -2087,19 +2087,19 @@ Many instances like that in reverse speech. It's the reverse speech is actually 
 It would be deja vu.
 
 [01:56:20] David John Oates:  
-Right. Yeah. Good one. Okay. This is actually from Australian TV program. It's the reporter asking a man about a threatening letter his wife received, and right at the end he says, " Well, you know, he she offers to show him this letter."
+Right. Yeah. Good one. Okay. This is actually from Australian TV program. It's the reporter asking a man about a threatening letter his wife received, and right at the end he says, "Well, you know, he she offers to show him this letter."
 
 [01:56:39] Australian TV Clip (recording):  
 Well, she says it was in your handwriting. Well, then she should produce that letter and let's have a look. Have you seen the letter? Yes, I have. Do you want to see it? Yes.
 
 [01:56:49] David John Oates:  
-Now, where he says she should produce that letter, play that. Let's have a look. Have you seen the letter? Have you seen the letter? Backwards, he says, " I want to see that letter." I want to see all of us.
+Now, where he says she should produce that letter, play that. Let's have a look. Have you seen the letter? Have you seen the letter? Backwards, he says, "I want to see that letter." I want to see all of us.
 
 [01:57:03] Art Bell:  
 Yeah, fine.
 
 [01:57:06] David John Oates:  
-What I've done here is I've actually going to play the track again and I'll splice the track and put the reversal right in where it occurred and you'll hear the reversal occurs and she immediately says, " Do you want to see it?"
+What I've done here is I've actually going to play the track again and I'll splice the track and put the reversal right in where it occurred and you'll hear the reversal occurs and she immediately says, "Do you want to see it?"
 
 [01:57:19] Australian TV Clip (recording):  
 Well, she says it was in your handwriting. Well, then she should produce that letter and let's have a look. Have you seen the letter? Yes, I have. Do you want to see it? Yes.
@@ -2207,7 +2207,7 @@ Okay.
 Yes, okay, perfect. In fact.
 
 [02:00:35] David John Oates:  
-Yeah, and I've got so many examples like this. You know, reverse speech explains all those subtle nuances of speech, those feelings of intuition, that knowingness that we all have, the you know, like you're in an argument with your wife and you swear black and blue. She said something, and she says, " No, I never said that." But I've got instances on tape where she's actually said it backwards. And in intense emotions, we are far more open to hearing the reversals than what we normally are in regular everyday conversation.
+Yeah, and I've got so many examples like this. You know, reverse speech explains all those subtle nuances of speech, those feelings of intuition, that knowingness that we all have, the you know, like you're in an argument with your wife and you swear black and blue. She said something, and she says, "No, I never said that." But I've got instances on tape where she's actually said it backwards. And in intense emotions, we are far more open to hearing the reversals than what we normally are in regular everyday conversation.
 
 [02:01:13] Art Bell:  
 What would you say to a husband and wife who would decide to record themselves throughout a day or two, and then reverse themselves?

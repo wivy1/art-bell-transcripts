@@ -234,7 +234,7 @@ Absolutely, and this the existence of this level of volcanic disturbance is not 
 Well, the only finally there began last week, toward the end of last week, a little bit of coverage on the Weather Channel, and they showed some pictures of Houston, and you couldn't see a damn thing. The skyline, the city, it was gone.
 
 [00:36:03] Whitley Strieber:  
-Friends of mine who live in Houston, who I just talked to shortly before, about an hour before the show, said that it is like nothing they have ever seen before in their lives. And even the local papers are not reporting it in any great degree. It's and people are scared. There's real scared in Houston, and to a lesser extent, San Antonio is not quite as affected, but it's still quite bad there. My brother, who lives north of the city, said, " Never in his all the time he's been there has he gone out and not seen, been able to see the city as he was going into town because of smog and haze." This is not a polluted place, San Antonio.
+Friends of mine who live in Houston, who I just talked to shortly before, about an hour before the show, said that it is like nothing they have ever seen before in their lives. And even the local papers are not reporting it in any great degree. It's and people are scared. There's real scared in Houston, and to a lesser extent, San Antonio is not quite as affected, but it's still quite bad there. My brother, who lives north of the city, said, "Never in his all the time he's been there has he gone out and not seen, been able to see the city as he was going into town because of smog and haze." This is not a polluted place, San Antonio.
 
 [00:36:42] Art Bell:  
 So, in other words, you think that in answer to why there hasn't been much press coverage, it's because the U.S. went to Japan and basically said there is not a problem, so we can't very well report on a problem now.
@@ -357,7 +357,7 @@ It's quite well populated, but there are some barren hillsides that border the f
 Was this object obviously, from what you describe, one might conclude you were looking at a reentering object of some sort?
 
 [00:48:33] Roger Leir:  
-Well, we thought that you know that the first thought that comes to your mind is the most logical one, and we turned around and said to each other, " Is that a meteorite?"
+Well, we thought that you know that the first thought that comes to your mind is the most logical one, and we turned around and said to each other, "Is that a meteorite?"
 
 [00:48:43] Art Bell:  
 Yeah. Okay. Well, Derrel, you're here. You saw it. You're a witness too. Is that an accurate description?
@@ -411,7 +411,7 @@ It was pretty close.
 All right. So night turned into day. This object traversed the atmosphere close to you and then blinked out.
 
 [00:51:51] Roger Leir:  
-Exactly. So we just continued on, and both agree that because the hills were pretty crisp that time of year, there's going to be one heck of a fire. And in that direction, north of the freeway, there's kind of an expensive housing tract in Bell Canyon. And Bell Canyon happens to sit on the southern slope of the hill where the Rocketdyne facility is on top of the ridge. So our only thought was the homes in Bell Canyon. So what we decided to do, because we were quite concerned about Bob Dean's briefcase was just to continue on to Burbank Airport, get the task done, and we figured that by the time we got back, we were going to see a lot of fire trucks and helicopters and things all over the place. So that's what we did. We went. We fortunately picked up the briefcase and I came back, and then I pulled off the road at the exact same spot where we saw this, and to our just utter amazement, there was nothing. There was no activity, no fire, no smoke, no helicopters, no fire engines, the usual amount of traffic, nobody saying anything about anything. So we stayed there for a bit and headed back to my home. And when we got there, I said to my wife, " My gosh, you can't imagine what Derrel and I saw tonight going to the airport." And she says, " Oh, I know what you're talking about." "Oh, that you do. How would you know that?" She says, " Oh, it's been all over the news. It's been all over the news." So I said, " That's interesting. Well, what is it that was all over the news?" And so she says, " Oh, people were seeing this green fireball in the sky." And I said, " Well, what time were they reporting that?" Oh, she says, " It was exactly at nine o'clock." And I said, " Well, that's strange because the one that Derrel and I saw was exactly 8:46."
+Exactly. So we just continued on, and both agree that because the hills were pretty crisp that time of year, there's going to be one heck of a fire. And in that direction, north of the freeway, there's kind of an expensive housing tract in Bell Canyon. And Bell Canyon happens to sit on the southern slope of the hill where the Rocketdyne facility is on top of the ridge. So our only thought was the homes in Bell Canyon. So what we decided to do, because we were quite concerned about Bob Dean's briefcase was just to continue on to Burbank Airport, get the task done, and we figured that by the time we got back, we were going to see a lot of fire trucks and helicopters and things all over the place. So that's what we did. We went. We fortunately picked up the briefcase and I came back, and then I pulled off the road at the exact same spot where we saw this, and to our just utter amazement, there was nothing. There was no activity, no fire, no smoke, no helicopters, no fire engines, the usual amount of traffic, nobody saying anything about anything. So we stayed there for a bit and headed back to my home. And when we got there, I said to my wife, "My gosh, you can't imagine what Derrel and I saw tonight going to the airport." And she says, "Oh, I know what you're talking about." "Oh, that you do. How would you know that?" She says, "Oh, it's been all over the news. It's been all over the news." So I said, "That's interesting. Well, what is it that was all over the news?" And so she says, "Oh, people were seeing this green fireball in the sky." And I said, "Well, what time were they reporting that?" Oh, she says, "It was exactly at nine o'clock." And I said, "Well, that's strange because the one that Derrel and I saw was exactly 8:46."
 
 [00:54:01] Derrel Sims:  
 That is correct.
@@ -423,7 +423,7 @@ So I tried to watch something on the news, and there was a little blurb on Chann
 Yes.
 
 [00:54:27] Roger Leir:  
-And the phone call was from my friend, the general, who happened to be in Lake Encino and was chiding me because he couldn't get a hold of me. And I said, " What you know? What was so important that you needed to get me right away?" And he says, " Well, he I don't know what you guys are doing to me, but since you've gotten involved with this field, which is all of a sudden, I've seen the craziest thing tonight I've ever seen in my life." And what he described, which I'll let him describe in his own words, from this spot in Lake Encino, he would be looking towards the west, and high up on the hill, he would be looking down on this object.
+And the phone call was from my friend, the general, who happened to be in Lake Encino and was chiding me because he couldn't get a hold of me. And I said, "What you know? What was so important that you needed to get me right away?" And he says, "Well, he I don't know what you guys are doing to me, but since you've gotten involved with this field, which is all of a sudden, I've seen the craziest thing tonight I've ever seen in my life." And what he described, which I'll let him describe in his own words, from this spot in Lake Encino, he would be looking towards the west, and high up on the hill, he would be looking down on this object.
 
 [00:55:09] Art Bell:  
 All right, how much can you tell us? I understand the general is to be referred to as General A, and he's going to be anonymous for the A, I suppose. What can you tell us? How much can you tell us if anything about him?
@@ -459,7 +459,7 @@ Well, basically, we should start with Doctor Leir. He's been my doctor for over 
 Uh huh.
 
 [00:56:52] General A:  
-And he spoke of the various things that he was involved in, in particular of recent implants from possible alien implantation. As a fact, he's made many, many tapes. I understand his tapes are just about sold out. Demand has been so huge. I myself have given certain people hundreds of these tapes, and I understand they're coming out more. That was my scratch my head type of meeting, saying, " Dr. Leir, come on, UFOs and all these things, you know, you're just pulling my leg." And I believed it halfway, and then I didn't believe it either. But with something of this nature, and what we're going to speak about tonight, I'm a complete believer in that which Derrel and Dr. Leir have been involved in. I was southeast. It was exactly 8:45 when I first saw it. I was further east than they were. That would be just about right. Another thirty seconds, sixty seconds, with the object would have approached Derrel as well as Dr. Leir.
+And he spoke of the various things that he was involved in, in particular of recent implants from possible alien implantation. As a fact, he's made many, many tapes. I understand his tapes are just about sold out. Demand has been so huge. I myself have given certain people hundreds of these tapes, and I understand they're coming out more. That was my scratch my head type of meeting, saying, "Dr. Leir, come on, UFOs and all these things, you know, you're just pulling my leg." And I believed it halfway, and then I didn't believe it either. But with something of this nature, and what we're going to speak about tonight, I'm a complete believer in that which Derrel and Dr. Leir have been involved in. I was southeast. It was exactly 8:45 when I first saw it. I was further east than they were. That would be just about right. Another thirty seconds, sixty seconds, with the object would have approached Derrel as well as Dr. Leir.
 
 [00:58:05] Art Bell:  
 Yes.
@@ -504,13 +504,13 @@ It's a lot better.
 All right.
 
 [01:03:53] Roger Leir:  
-The very next thing that happened was at that phone call. Doctor General A, I knew, you know, had some ideas of his own. So I said, " Well, you know, what do you think?" And what do you think it went? I said, " There's nothing in that area except perhaps you know Bell Canyon with all the expensive homes." And he says, " Well, the other thing that's up there, of course, is the Rocketdyne facility on the ridge." He says, " I used to go up there once in a while." He says, " Because I like the view and it's a nice place to take a walk and so on." So I said, well, why don't you maybe go up there and see if you see anything? And so he says, you know, that's not a bad idea. I think I'm going to do that. So I said, are you serious? And he says, yes. So we left it at that, and that was it for the Friday night, which went off quite successfully with Bob Dean and the marathon meeting. The following day, in early afternoon, I got a call from the general again, and he said, well, I did what you suggested, and I said, what was that? He said, I went up to Rocketdyne, and now let's put him back on and tell you his first experience.
+The very next thing that happened was at that phone call. Doctor General A, I knew, you know, had some ideas of his own. So I said, "Well, you know, what do you think?" And what do you think it went? I said, "There's nothing in that area except perhaps you know Bell Canyon with all the expensive homes." And he says, "Well, the other thing that's up there, of course, is the Rocketdyne facility on the ridge." He says, "I used to go up there once in a while." He says, "Because I like the view and it's a nice place to take a walk and so on." So I said, well, why don't you maybe go up there and see if you see anything? And so he says, you know, that's not a bad idea. I think I'm going to do that. So I said, are you serious? And he says, yes. So we left it at that, and that was it for the Friday night, which went off quite successfully with Bob Dean and the marathon meeting. The following day, in early afternoon, I got a call from the general again, and he said, well, I did what you suggested, and I said, what was that? He said, I went up to Rocketdyne, and now let's put him back on and tell you his first experience.
 
 [01:05:18] Art Bell:  
 All right, General.
 
 [01:05:20] General A:  
-Basically, I'm a very scientific man. Things have to be in front of me. I have to analyze. I have to have laboratory reports if necessary before I go further with anything that I'm involved in. Now, with Doctor Leir and Derrel with their implant surgery, he actually showed me the implants and he showed me reports showing that these implants were obvious without question extraterrestrial. With that kind of background, I said, " Let me go on up and let me find out if Happy Press might be something additional." I drove up the hill, and as I approached the hill, I was met by a group personnel, military men. Of they surrounded my car and asked me who was where. I said that I'd like to go forward and go on the property. So I was in civilian dress, though obviously I couldn't jump out of car and say who I was. I didn't have any my identification with me. They were dressed. Now this was over a hundred degree temperature on top of a mountain, which is blackened with the heat of the sun as well as that which had occurred there. I was sweating profusely, but I was sitting. These were men, outside, in the hot air, in the sunshine. Not one bead of sweat. They were probably two of the finest looking soldiers I've ever met in my life. Their boots were blacked up like a mirror. Their uniforms were impeccable, with creases where they should be and not one wrinkle whatsoever. They had berets on with kerchiefs around their neck, with long sleeve shirts, battle type fatigue, and here it is over 100 degree temperature. They looked remarkably similar to one another.
+Basically, I'm a very scientific man. Things have to be in front of me. I have to analyze. I have to have laboratory reports if necessary before I go further with anything that I'm involved in. Now, with Doctor Leir and Derrel with their implant surgery, he actually showed me the implants and he showed me reports showing that these implants were obvious without question extraterrestrial. With that kind of background, I said, "Let me go on up and let me find out if Happy Press might be something additional." I drove up the hill, and as I approached the hill, I was met by a group personnel, military men. Of they surrounded my car and asked me who was where. I said that I'd like to go forward and go on the property. So I was in civilian dress, though obviously I couldn't jump out of car and say who I was. I didn't have any my identification with me. They were dressed. Now this was over a hundred degree temperature on top of a mountain, which is blackened with the heat of the sun as well as that which had occurred there. I was sweating profusely, but I was sitting. These were men, outside, in the hot air, in the sunshine. Not one bead of sweat. They were probably two of the finest looking soldiers I've ever met in my life. Their boots were blacked up like a mirror. Their uniforms were impeccable, with creases where they should be and not one wrinkle whatsoever. They had berets on with kerchiefs around their neck, with long sleeve shirts, battle type fatigue, and here it is over 100 degree temperature. They looked remarkably similar to one another.
 
 [01:07:23] Art Bell:  
 Right, if I might, General, where was this again? This was
@@ -558,7 +558,7 @@ That's right.
 Did you?
 
 [01:09:44] General A:  
-Yes. Went back the next day. The same men were there. They stopped me. I immediately gave my ID. They snapped to attention and they said, " Please stay here. Don't move." They went to the communication van and obviously checked out my identification, who I am, what I am. Came back, asked my fingerprint, my thumbprint, I think was, and went through and came back again saying, " Yes, sir." And it was probably one of the finest looks I ever had in my life. These men came to a complete rest. The weapons were down. I recognized some of the insignias. One of them was a lance corporal, and they were quite obviously wondering where I came from, who I came, and whatever. I'm associated with the White House, so they obviously discovered the fact that that was the case, and they allowed me to do that which I wished to do.
+Yes. Went back the next day. The same men were there. They stopped me. I immediately gave my ID. They snapped to attention and they said, "Please stay here. Don't move." They went to the communication van and obviously checked out my identification, who I am, what I am. Came back, asked my fingerprint, my thumbprint, I think was, and went through and came back again saying, "Yes, sir." And it was probably one of the finest looks I ever had in my life. These men came to a complete rest. The weapons were down. I recognized some of the insignias. One of them was a lance corporal, and they were quite obviously wondering where I came from, who I came, and whatever. I'm associated with the White House, so they obviously discovered the fact that that was the case, and they allowed me to do that which I wished to do.
 
 [01:10:41] Art Bell:  
 All right. So you had, I understand, ongoing contacts back to the Johnson administration, but you have contacts in the current White House as well.
@@ -654,7 +654,7 @@ All right, that helps a lot.
 And this was it was crucial for Michael in his discussions concerning this event with him as well. And the general has a very how shall I say, a civilian oriented quality to his a lot of his work, and it doesn't well Well, look, it's a very unique and unusual job title description, and which, of course, he will not get into for various reasons. But there's no question, Mr. General.
 
 [01:19:45] Art Bell:  
-Yeah, I can vouch for Michael Lindemann a thousand percent. He is one of the toughest, most skeptical investigators that I think we've got in the entire field. So, if he has verified the general's validity, then I have no question about it. And of course, Dr. Leir, if you have known the man for thirty years, then again, I have no question about the validity of the general at all. I am simply surprised that he's willing to come forward, and even with his voice modified as it is, there has got to be some danger to this. So, gentlemen, hold on. We will come back after the break and continue with this. How many of you out there have wondered about some apparent flaming object seen crossing our skies with sparks behind it? And of course, everybody always says it's a meteorite. I'm about the only one who's been saying, " How do you know it's a meteorite?" And they never have an answer to that until you find one on the ground and you see, uh huh, a meteorite. You have no way of knowing, do you? And now, with what you have just heard, and what you are yet to hear, you have more of a reason than ever to doubt. I really do wonder how long they're going to let me do this, don't you? This is Coast to Coast AM. Stay right where you are.
+Yeah, I can vouch for Michael Lindemann a thousand percent. He is one of the toughest, most skeptical investigators that I think we've got in the entire field. So, if he has verified the general's validity, then I have no question about it. And of course, Dr. Leir, if you have known the man for thirty years, then again, I have no question about the validity of the general at all. I am simply surprised that he's willing to come forward, and even with his voice modified as it is, there has got to be some danger to this. So, gentlemen, hold on. We will come back after the break and continue with this. How many of you out there have wondered about some apparent flaming object seen crossing our skies with sparks behind it? And of course, everybody always says it's a meteorite. I'm about the only one who's been saying, "How do you know it's a meteorite?" And they never have an answer to that until you find one on the ground and you see, uh huh, a meteorite. You have no way of knowing, do you? And now, with what you have just heard, and what you are yet to hear, you have more of a reason than ever to doubt. I really do wonder how long they're going to let me do this, don't you? This is Coast to Coast AM. Stay right where you are.
 
 [01:23:39] Art Bell:  
 Once again, here I am. We're in the middle of very serious breaking news on all kinds of fronts. What we're doing on the air right now, in itself, serious, very serious breaking news. My guests are Dr. Roger Leir. He's been on the show many times. He has removed any number of implants from people over the years, many many years, as well. Derrel Sims, a ufologist, ex-CIA, and with us a general class officer who is using a voice changer. As a matter of fact, I understand he is due shortly for another star. And what you are hearing is a most remarkable story. For example, this object that was seen near the Rocketdyne facility. Let me read you a fax I just got. Art, I saw the object overhead simultaneously with your guests' sighting. I live near Topanga Canyon Boulevard and Devonshire, several miles from Rocketdyne. I know the area very well, and I believe the story 100%. And we will kind of recap the story for those of you just joining us. I would like to add, though, there are some very serious things going on that also need your attention. On my website right now is a statement by John Anthony West and Graham Hancock regarding the status of Dr. Zahi Hawass. I recommend highly you read that as soon as you can. We will have a reply from the individuals mentioned shortly, also on the website. There is a copy of the recent New York Times article came out this last Sunday on me, a Radio Ink magazine cover, and photos from the recent trip to Canada, including some photographs of the CFUN studios, of the manager of C Funds to Ferguson. Lots of reasons for you to go up to the website at `www.artbell.com`. So in a moment, back to our guests. All right, one more item. There is so much breaking news. Galaxy Four, the Hughes Galaxy Four satellite, is tumbling out of control. There are about forty million pagers that have been affected. TV programs feeds have been affected. We have no idea what has caused this. It could be. It could have been hit. It could have been space junk. It could have been a meteorite. We don't know. The controllers don't know. They still have some level of contact apparently with the satellite, but it has become useless, rendering a lot of businesses temporarily useless. We're following that story. We'll let you know. Galaxy Four out of control right now. Now back to my guests, Dr. Roger Leir, Derrel Sims, and General A. Gentlemen, welcome back. We should recap for the audience that's joining now. Very simply, Doctor Leir, you and Derrel Sims were on your way to retrieve a briefcase for Robert O. Dean after a meeting, and you saw an object, I guess for about twenty or twenty-five seconds, traverse our atmosphere, and suddenly blip out or apparently disappear somewhere near the Rocketdyne facility. Is that correct?
@@ -687,7 +687,7 @@ Yes, I know.
 And I'm sure I've heard so many wonderful things about yourself, and obviously you are aware of what's happening. So they try to discredit people by laughing at people making jest of that which is going on. The things that I have seen are normal to me, and if I just speak to anyone like Whitley or Derrel, they understand. But to the normal public, the so-called international military complex, which controls all of this, as I'm sure you're aware, your listeners are aware of, they say one thing: they cannot handle it, and when you can't handle something, laugh.
 
 [01:30:50] Art Bell:  
-Yes, you're exactly right, General. Here's somebody who's a skeptic and says, " Aren't if General A is truly a general, and is frightened enough that he is coming on anonymously, why would he give enough information about his personal encounter that could easily be traced back to him by others at the scene?"
+Yes, you're exactly right, General. Here's somebody who's a skeptic and says, "Aren't if General A is truly a general, and is frightened enough that he is coming on anonymously, why would he give enough information about his personal encounter that could easily be traced back to him by others at the scene?"
 
 [01:31:14] Roger Leir:  
 I want to jump in and answer that, and then General can make further comments.
@@ -708,7 +708,7 @@ Next, nextly, he is in a position where he is not going to reveal any informatio
 Well, he's. I did ask him if this was in effect ours or theirs, and he seemed to stop at that point and suggest that he couldn't say any more. But
 
 [01:32:09] General A:  
-And I'll continue doing so. Let's say that I have been given clearance to speak about what we have spoken about tonight, without revealing anything, and the old story comes back again. If by accident I were to reveal things that I should not have, they're quite confident that the public will disregard it and say, " Hey, let's discredit again."
+And I'll continue doing so. Let's say that I have been given clearance to speak about what we have spoken about tonight, without revealing anything, and the old story comes back again. If by accident I were to reveal things that I should not have, they're quite confident that the public will disregard it and say, "Hey, let's discredit again."
 
 [01:32:35] Art Bell:  
 You've been given clearance to reveal what you have revealed thus far tonight.
@@ -741,7 +741,7 @@ So is there a program of intentional slow information being leaked out through p
 Answer that with one word? Possibly. You hit it right on the head on it.
 
 [01:33:35] Art Bell:  
-Even with all of this said and your relationship over thirty years with Dr. Leir and your respect for my program, there still has got to be some sort of threat to your career. Otherwise, you could give us your name, and you wouldn't have to use a voice changer, and you could just say what you were going to say. Say, " I'm authorized to say the following."
+Even with all of this said and your relationship over thirty years with Dr. Leir and your respect for my program, there still has got to be some sort of threat to your career. Otherwise, you could give us your name, and you wouldn't have to use a voice changer, and you could just say what you were going to say. Say, "I'm authorized to say the following."
 
 [01:33:56] General A:  
 I'm not afraid of the military. I have complete control of that. I'm afraid of the non-military element, and that's why my voice is distorted.
@@ -750,7 +750,7 @@ I'm not afraid of the military. I have complete control of that. I'm afraid of t
 You're afraid of the non-military element.
 
 [01:34:10] General A:  
-Someone asked me, " I'm not a military man. That's strictly a secondary portion of my life. My primary portion of life is a philanthropist."
+Someone asked me, "I'm not a military man. That's strictly a secondary portion of my life. My primary portion of life is a philanthropist."
 
 [01:34:19] Art Bell:  
 I see. All right. Well, I don't want to dig into the specifics because I don't really
@@ -768,13 +768,13 @@ Oh yes, we haven't completed yet. I want to go on to the following day, which wi
 All right.
 
 [01:34:42] Roger Leir:  
-During the day, I think it was about eleven o'clock in the morning. I received a telephone call from our MUFON astronomer, and he had heard about the sightings over the Rocketdyne area and asked me if I had any further information. And I said I didn't. And he said, " Well, my nephew and myself were coming into Simi Valley from the San Fernando Valley, and this would have been the same day, which would have been Saturday, and he said we saw the strangest thing." And I said, " Well, Bob, what did you see?" And he said there was a whole contingent of military that were on the hill by a street called Cooner Drive, which is the north side of the Simi Valley Freeway. So, if you can kind of picture this, we got the 101 south of this mountainous area, and then north of it, we got the 118 or Simi Valley Freeway. So now, north of the Simi Valley Freeway, he sees a military contingent. Tells me that they pulled off because they were curious as to what was going on. He says they pulled over and parked both he and his nephew, and got out of the car and looked across the street. There was two individuals in the same military garb as the general described that were crossing the street. One of these was a female, and the nephew had made the comment, " Gee, she was one of the most beautiful females I have ever seen." And I said, " Bob, just a minute. Aren't we talking about the military?" I said, " Well, that must be rare to see such you know beautiful girl in the military. Usually don't see that sort of thing." And he said, " Well, she was absolutely perfect in every way, shape, or form." So I said, well, you know, maybe this is a young fellow's description. But then they went on to tell me that there was another one on the other side of the street who looked like it could have been her twin. So I said, what were they doing? And he said, well, they had a number of vehicles there, and it looked like they were looking for something because they appeared to be scouring the hillside. So he shouted across the street, " Hey, what's going on with you guys?" And he says they shouted back, " We're just doing a little cleanup, sir. We'll be out of here later in the afternoon, and it'll be open to the public again."
+During the day, I think it was about eleven o'clock in the morning. I received a telephone call from our MUFON astronomer, and he had heard about the sightings over the Rocketdyne area and asked me if I had any further information. And I said I didn't. And he said, "Well, my nephew and myself were coming into Simi Valley from the San Fernando Valley, and this would have been the same day, which would have been Saturday, and he said we saw the strangest thing." And I said, "Well, Bob, what did you see?" And he said there was a whole contingent of military that were on the hill by a street called Cooner Drive, which is the north side of the Simi Valley Freeway. So, if you can kind of picture this, we got the 101 south of this mountainous area, and then north of it, we got the 118 or Simi Valley Freeway. So now, north of the Simi Valley Freeway, he sees a military contingent. Tells me that they pulled off because they were curious as to what was going on. He says they pulled over and parked both he and his nephew, and got out of the car and looked across the street. There was two individuals in the same military garb as the general described that were crossing the street. One of these was a female, and the nephew had made the comment, "Gee, she was one of the most beautiful females I have ever seen." And I said, "Bob, just a minute. Aren't we talking about the military?" I said, "Well, that must be rare to see such you know beautiful girl in the military. Usually don't see that sort of thing." And he said, "Well, she was absolutely perfect in every way, shape, or form." So I said, well, you know, maybe this is a young fellow's description. But then they went on to tell me that there was another one on the other side of the street who looked like it could have been her twin. So I said, what were they doing? And he said, well, they had a number of vehicles there, and it looked like they were looking for something because they appeared to be scouring the hillside. So he shouted across the street, "Hey, what's going on with you guys?" And he says they shouted back, "We're just doing a little cleanup, sir. We'll be out of here later in the afternoon, and it'll be open to the public again."
 
 [01:37:22] Art Bell:  
 Wow, weird.
 
 [01:37:23] Roger Leir:  
-So he and the nephew got back in the car and went home. I said, boy, that's it. You know. Now my curiosity is just absolutely beyond belief. I said, " How about meeting Derrel and I at that site the following morning?" And he said, " Of course, be happy to." So we went out there. It was about ten o'clock the following morning. Derrel and I went, and we brought along a few small instruments, a Geiger counter, a gaussmeter, several different cameras, and instruments of that nature. And the temperature was extremely hot. And I'm going to let Derrel take it from here and tell you what we saw and what he found.
+So he and the nephew got back in the car and went home. I said, boy, that's it. You know. Now my curiosity is just absolutely beyond belief. I said, "How about meeting Derrel and I at that site the following morning?" And he said, "Of course, be happy to." So we went out there. It was about ten o'clock the following morning. Derrel and I went, and we brought along a few small instruments, a Geiger counter, a gaussmeter, several different cameras, and instruments of that nature. And the temperature was extremely hot. And I'm going to let Derrel take it from here and tell you what we saw and what he found.
 
 [01:38:14] Art Bell:  
 All right, Derrel.
@@ -843,7 +843,7 @@ Yes, Art. I think that we need to go back to Derrel because I don't think that h
 Derrel.
 
 [01:47:01] Derrel Sims:  
-Well, what we saw there that seemed to fascinated me was the mere fact that there was so much military hardware out there that it off the whole entire area on public land without anyone's permission. They just simply went out and posted up a huge sign. It said " Keep out." You know, the federal property. Well, it isn't federal property; it's public land.
+Well, what we saw there that seemed to fascinated me was the mere fact that there was so much military hardware out there that it off the whole entire area on public land without anyone's permission. They just simply went out and posted up a huge sign. It said "Keep out." You know, the federal property. Well, it isn't federal property; it's public land.
 
 [01:47:28] Art Bell:  
 Ah.
@@ -867,7 +867,7 @@ Yes, Art. I'm not exactly in the perfect physical condition to be running around
 No wings.
 
 [01:50:31] Roger Leir:  
-No wings, and I'm telling you this as the sort of a replay of the thoughts that went through my mind. I said, " Oh, gee, there's a plane with no wings. That's strange." And a few seconds later, the sun was still in the east, and the next thing that happened was the sun caught the glint of this extremely metal, and I realized that, lo and behold, what I was looking at was a disc.
+No wings, and I'm telling you this as the sort of a replay of the thoughts that went through my mind. I said, "Oh, gee, there's a plane with no wings. That's strange." And a few seconds later, the sun was still in the east, and the next thing that happened was the sun caught the glint of this extremely metal, and I realized that, lo and behold, what I was looking at was a disc.
 
 [01:51:08] Art Bell:  
 A disc,
@@ -879,7 +879,7 @@ A disc, perfect round disc. And I was looking at it would either be the bottom o
 Good Lord!
 
 [01:51:41] Roger Leir:  
-I didn't have time to yell, " Hey guys, Derrel, come down!" Nothing. It was just it just happened that fast. And the other thing that I noticed was that when I couldn't see the disc anymore, the truck was no longer there either. So I don't know where it went. I don't know what happened to it. But it did go straight down, and it was parallel with the ridge.
+I didn't have time to yell, "Hey guys, Derrel, come down!" Nothing. It was just it just happened that fast. And the other thing that I noticed was that when I couldn't see the disc anymore, the truck was no longer there either. So I don't know where it went. I don't know what happened to it. But it did go straight down, and it was parallel with the ridge.
 
 [01:52:03] Art Bell:  
 All right. Let me try this question on the general. General, would you imagine, or would you say that we should imagine that the work of Doctor Leir in implant removal and the kind of thing that you just went through, the encounter that you just had, General, would be possibly connected?
@@ -915,13 +915,13 @@ What I'm giving you is knowledge on a very very slow basis. If you were to impar
 All right. Well, there we go. Now, about 30 years ago, it's a subject brought up many times on this program. There was a study done for the government called the Brookings Report, which basically suggested that exactly that the public could never, never, never handle it.
 
 [01:53:55] General A:  
-I would say 95 percent of the- I'd say higher, maybe as much as 98 percent of the public would never believe it. First of all, the stealth bomber, that was fifty years ago. When I saw the stealth bomber about thirty, thirty-five years ago, I said, " Oh my God!" And they were still flying. They were still flying the planes, the jets we have. We have nuclear-powered vehicles now.
+I would say 95 percent of the- I'd say higher, maybe as much as 98 percent of the public would never believe it. First of all, the stealth bomber, that was fifty years ago. When I saw the stealth bomber about thirty, thirty-five years ago, I said, "Oh my God!" And they were still flying. They were still flying the planes, the jets we have. We have nuclear-powered vehicles now.
 
 [01:54:20] Art Bell:  
 We do.
 
 [01:54:21] General A:  
-Nuclear-powered vehicles that could go from here to New York, which I have been, and not recently. I'm talking about ten years ago, and I got there in less than one hour. My friend said, " Oh no, no!" I said, " Well, why'd you call me back?" They called me back. I was in Long Island in less than one hour.
+Nuclear-powered vehicles that could go from here to New York, which I have been, and not recently. I'm talking about ten years ago, and I got there in less than one hour. My friend said, "Oh no, no!" I said, "Well, why'd you call me back?" They called me back. I was in Long Island in less than one hour.
 
 [01:54:40] Art Bell:  
 Ten years ago, General.
@@ -954,7 +954,7 @@ They're not earthquake. They were our nuclear weapons being tested beneath the g
 My God, General, that would mean that we are in violation of the very treaty that we are screeching and screaming about right now with regard to India's testing,
 
 [01:57:00] General A:  
-Exactly right, and that's why India is laughing at us. But the press doesn't reveal that. Pakistan saying, " If you're testing them, why can't we test them?" But you don't get you don't hear about that. And the only reason I'm saying is because no one's going to believe me either. And that's the power. That's the power. The public is told India is bad, Pakistan is bad. We're so pure and white. The strange part of it, some of our leaders are not aware of what's going on.
+Exactly right, and that's why India is laughing at us. But the press doesn't reveal that. Pakistan saying, "If you're testing them, why can't we test them?" But you don't get you don't hear about that. And the only reason I'm saying is because no one's going to believe me either. And that's the power. That's the power. The public is told India is bad, Pakistan is bad. We're so pure and white. The strange part of it, some of our leaders are not aware of what's going on.
 
 [01:57:28] Art Bell:  
 Now I'm just a layman. I'm just a talk show host, general. But it would seem to me that if you were authorized to say some things with reference to that craft that came down, okay, I can understand that. But I cannot believe that you would be authorized to say what we thought were earthquakes were actually nuclear tests. I mean that would be so sensitive that I would think that whoever they are, they would come and get you. Are you not worried about that?
@@ -975,7 +975,7 @@ My God!
 It's not whether you're being authorized or otherwise. It's let's say common knowledge among those who should know about it, and that's all. It's important. The public's not going to believe it.
 
 [01:58:38] Art Bell:  
-You know what? You're probably right. I mentioned the Brookings report a little while ago. Yes. I'm talking to somebody who has the resources, the money, to do another Brookings report. It has now been 30 years since the last one. My feeling is, if we did one, it would come out about the way the first one did. A lot of people say, " Look, 30 years have passed. We can take it now. Tell me, I can take it." But the answer is, and you're saying, " No, not much has changed."
+You know what? You're probably right. I mentioned the Brookings report a little while ago. Yes. I'm talking to somebody who has the resources, the money, to do another Brookings report. It has now been 30 years since the last one. My feeling is, if we did one, it would come out about the way the first one did. A lot of people say, "Look, 30 years have passed. We can take it now. Tell me, I can take it." But the answer is, and you're saying, "No, not much has changed."
 
 [01:59:08] General A:  
 I would say you're absolutely right. Art, you hit it right on the head.
@@ -990,7 +990,7 @@ You know, before we had World War Two, we had international cartels. You probabl
 All right, Doctor Leir, Derrel, anything else we need to get in?
 
 [01:59:38] Derrel Sims:  
-Only the only other thing that I'd like to reiterate, if I've missed this at all, is when we first saw the object on that day, coming across the mountainscape. There, it looked like to me. After we begin to discuss this a bit, I said, you know, Roger, this to me, it doesn't look like meteorite because it's not functioning like one. It doesn't make any sense the way this is happening. I've seen plenty of meteorites. I lived in New Mexico and for years. I mean, it was very clear skies there, and I said, " It's." I said, for lack of a better illustration, I said it looks like something re-entering the atmosphere. How a fire would come around it if it were too hot, and I said that's what it looks like to me. And I was just I said either way, you know, it's going to cause a fire when it lands. There's no question about it. There's a lot of grass up there, so apparently this thing, according to the general and the other witnesses, landed in a rocky area where there was not a grass area, in other words, it was a control landing. Whatever it was,
+Only the only other thing that I'd like to reiterate, if I've missed this at all, is when we first saw the object on that day, coming across the mountainscape. There, it looked like to me. After we begin to discuss this a bit, I said, you know, Roger, this to me, it doesn't look like meteorite because it's not functioning like one. It doesn't make any sense the way this is happening. I've seen plenty of meteorites. I lived in New Mexico and for years. I mean, it was very clear skies there, and I said, "It's." I said, for lack of a better illustration, I said it looks like something re-entering the atmosphere. How a fire would come around it if it were too hot, and I said that's what it looks like to me. And I was just I said either way, you know, it's going to cause a fire when it lands. There's no question about it. There's a lot of grass up there, so apparently this thing, according to the general and the other witnesses, landed in a rocky area where there was not a grass area, in other words, it was a control landing. Whatever it was,
 
 [02:00:48] Art Bell:  
 That's right.
@@ -1020,7 +1020,7 @@ It's not myself. I'm definitely not the first. I'm way, way in the back. There a
 All at one shot.
 
 [02:02:22] Roger Leir:  
-You know, Derrel and I get asked quite often. Yeah, how come you guys do these implant surgeries, and you're able to take these objects out and get them analyzed, and so on and so on? And other people have done it, and they come up with nothing. And either jokingly or actually seriously, I've said, " Well, maybe we're supposed to be doing that."
+You know, Derrel and I get asked quite often. Yeah, how come you guys do these implant surgeries, and you're able to take these objects out and get them analyzed, and so on and so on? And other people have done it, and they come up with nothing. And either jokingly or actually seriously, I've said, "Well, maybe we're supposed to be doing that."
 
 [02:02:46] Art Bell:  
 Yep. Well, I have the same attitude, Doctor, about this program. I do it. I'm fascinated by it. It is the subject material I deal with. But I think that I'm well aware that I could be part of a program designed to get this information out in bits and pieces and starts and stops exactly as we have done tonight.
@@ -1131,7 +1131,7 @@ There are several things that he said does not equate to the military.
 Okay.
 
 [02:08:39] Caller 2 (Ken):  
-For example, he said, " Well, there was insignia that I didn't. That there was insignia I recognized. One of which was a lance corporal," saying essentially that he didn't recognize the rest of it. Now, if he was a general, he should be able to recognize most military insignia from nearly any place around the world.
+For example, he said, "Well, there was insignia that I didn't. That there was insignia I recognized. One of which was a lance corporal," saying essentially that he didn't recognize the rest of it. Now, if he was a general, he should be able to recognize most military insignia from nearly any place around the world.
 
 [02:09:01] Art Bell:  
 Okay,
@@ -1290,7 +1290,7 @@ Would you turn your radio off, please?
 Okay.
 
 [02:15:21] Art Bell:  
-All right. Well, yeah. I mean, clearly, what he said. A lot of people said, " Well, why didn't you ask him? I didn't have to ask him." I think clearly that he was suggesting that might be the case.
+All right. Well, yeah. I mean, clearly, what he said. A lot of people said, "Well, why didn't you ask him? I didn't have to ask him." I think clearly that he was suggesting that might be the case.
 
 [02:15:36] Caller 3:  
 Yes, I understand that, but I just thought the connection was very interesting to what Dolores Cannon's interpretation was of Nostradamus's quatrains.
@@ -1581,7 +1581,7 @@ No, you're right, and you're absolutely right. I really don't intend to be. I in
 I mean, it's not how I put it. It's the way I think that is what kind of inoculates you.
 
 [02:31:25] Art Bell:  
-Believe me, caller, I've considered this many times. That is to say, why I am allowed to have this kind of information on the air. Now the general said something that was, I thought, revealing. He said, " 14 years ago, if you'd done this kind of show, what do you think would have happened?" And the answer is obvious. You know, I would have been off the air before you could have said flying disc.
+Believe me, caller, I've considered this many times. That is to say, why I am allowed to have this kind of information on the air. Now the general said something that was, I thought, revealing. He said, "14 years ago, if you'd done this kind of show, what do you think would have happened?" And the answer is obvious. You know, I would have been off the air before you could have said flying disc.
 
 [02:31:47] Caller 7 (Eric):  
 Yeah. Well, now we get into the to the real meat of I guess what I wanted to call and you know my thoughts about General A and such and you know the other thing and you know it as well as anyone is that my you know this is an open forum. If any disinformation wants to get in, somebody just calls up. You've had callers before. I don't know. Maybe you think I'm one of them who are disinformationists.
@@ -1794,7 +1794,7 @@ Right.
 Thank you.
 
 [02:39:46] Art Bell:  
-Thank you. Also, let me read this to you. From São Paulo, Brazil, an underground fire is smoldering and spreading underfoot in southeastern Brazil, and local firefighters are stumped over how to deal with it. Said Sergeant David Francisco de Souza, " It's complicated." He said, " We're talking about a subterranean fire, so you can saturate the land, but there's not much else you can do." It is causing headaches. It's causing nausea. Temperatures four inches below the ash-covered surface are reaching 140 degrees Fahrenheit. West of the Rockies, you're on the air.
+Thank you. Also, let me read this to you. From São Paulo, Brazil, an underground fire is smoldering and spreading underfoot in southeastern Brazil, and local firefighters are stumped over how to deal with it. Said Sergeant David Francisco de Souza, "It's complicated." He said, "We're talking about a subterranean fire, so you can saturate the land, but there's not much else you can do." It is causing headaches. It's causing nausea. Temperatures four inches below the ash-covered surface are reaching 140 degrees Fahrenheit. West of the Rockies, you're on the air.
 
 [02:40:34] Caller 11:  
 Yeah, hi Art. Hello. Say your programs keep getting so much better all the time. It's.
@@ -1857,7 +1857,7 @@ This is from the science fiction book club. It's about a novel that came out. I'
 Okay, go.
 
 [02:43:06] Caller 11:  
-It says, " All the bugs are dead, and we're next." Dust, a novel. When a host of plague organisms, flesh-eating mites, crop-rotting fungi, and poisonous red tides erupt all over the globe, the result is devastation and chaos. As a talk radio madman fans the flames of violence, small group of researchers to find a solution before the world crumbles to dust.
+It says, "All the bugs are dead, and we're next." Dust, a novel. When a host of plague organisms, flesh-eating mites, crop-rotting fungi, and poisonous red tides erupt all over the globe, the result is devastation and chaos. As a talk radio madman fans the flames of violence, small group of researchers to find a solution before the world crumbles to dust.
 
 [02:43:34] Art Bell:  
 No kidding.

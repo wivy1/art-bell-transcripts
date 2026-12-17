@@ -8,7 +8,7 @@
 Art Bell is taking your calls from west of the Rockies at 1-800-618-8255, east of the Rockies at 1-800-825-5033. This is Coast to Coast AM from the Kingdom of Nye.
 
 [00:00:42] Art Bell:  
-You are about to hear from one of the pioneers in ufology, contactee research, a reincarnation research in America. He is Professor Leo Sprinkle, and so I suggest you hold on for that because it's coming up next. He's really something. Well, Professor Leo Sprinkle is a legend. He has written a book with a really intriguing title. It's called " Soul Samples." That is intriguing, isn't it? " Soul Samples." Doctor Sprinkle began his career in psychology with the idea of being a conventional practicing scientist, in quotes, in the traditional sense. However, two close encounters with UFOs-that'll do it-shattered his conventional reality and shifted his direction in life. That's what it'll do for you. And the second incident, experienced with his wife, well, he knew he had to investigate the UFO phenomena, and it would be a lonely task, and I'm sure it proved to be that. Dr. Sprinkle began his investigations from the conventional viewpoint, but found he was unable to make further progress until he became aware of and accepted the physical aspects of the UFO phenomena. He became more and more skeptical, ironically, not of the reality of flying saucers, but of the concept of reality itself as defined and developed by the current scientific community. A pioneer in the UFO field, Dr. Sprinkle was in the limelight early on. Participated, get this, in many regional and national television programs, including ABC TV's " That's Incredible," NBC TV with Tom Snyder, you know, the Tomorrow Show, NBC's " UFOs: Fact or Fantasy." He's appeared on many panels with scientists like J. Allen Hynek, Carl Sagan, Ruth Montgomery. Included a chapter on Sprinkle's activities in her 85 book, " Aliens Among Us." He received his Ph.D. in counseling psychology from the University of Missouri in 1961. Completed his MA and MPS at the University of Colorado, 52 and 56, respectively. Dr. Sprinkle was a professor of counseling services at the University of Wyoming for about 13 years of his career. He served as director of counseling services. Currently, he's professor emeritus of counseling services at the University of Wyoming and a counseling psychologist in Laramie. He's nationally certified and licensed and a registered counselor for the National Register of Health Service Providers. And I could go on and on. You get the idea. He's a heavyweight. Here he is, Dr. Leo Sprinkle. Doctor, welcome to the program.
+You are about to hear from one of the pioneers in ufology, contactee research, a reincarnation research in America. He is Professor Leo Sprinkle, and so I suggest you hold on for that because it's coming up next. He's really something. Well, Professor Leo Sprinkle is a legend. He has written a book with a really intriguing title. It's called "Soul Samples." That is intriguing, isn't it? "Soul Samples." Doctor Sprinkle began his career in psychology with the idea of being a conventional practicing scientist, in quotes, in the traditional sense. However, two close encounters with UFOs-that'll do it-shattered his conventional reality and shifted his direction in life. That's what it'll do for you. And the second incident, experienced with his wife, well, he knew he had to investigate the UFO phenomena, and it would be a lonely task, and I'm sure it proved to be that. Dr. Sprinkle began his investigations from the conventional viewpoint, but found he was unable to make further progress until he became aware of and accepted the physical aspects of the UFO phenomena. He became more and more skeptical, ironically, not of the reality of flying saucers, but of the concept of reality itself as defined and developed by the current scientific community. A pioneer in the UFO field, Dr. Sprinkle was in the limelight early on. Participated, get this, in many regional and national television programs, including ABC TV's " That's Incredible," NBC TV with Tom Snyder, you know, the Tomorrow Show, NBC's " UFOs: Fact or Fantasy." He's appeared on many panels with scientists like J. Allen Hynek, Carl Sagan, Ruth Montgomery. Included a chapter on Sprinkle's activities in her 85 book, "Aliens Among Us." He received his Ph.D. in counseling psychology from the University of Missouri in 1961. Completed his MA and MPS at the University of Colorado, 52 and 56, respectively. Dr. Sprinkle was a professor of counseling services at the University of Wyoming for about 13 years of his career. He served as director of counseling services. Currently, he's professor emeritus of counseling services at the University of Wyoming and a counseling psychologist in Laramie. He's nationally certified and licensed and a registered counselor for the National Register of Health Service Providers. And I could go on and on. You get the idea. He's a heavyweight. Here he is, Dr. Leo Sprinkle. Doctor, welcome to the program.
 
 [00:03:40] R. Leo Sprinkle:  
 Thank you, Art. Pleasure to be here.
@@ -59,7 +59,7 @@ In the 56 sighting, we were returning from Denver, looking over the valley of Bo
 Right?
 
 [00:08:15] R. Leo Sprinkle:  
-But the next day, no mention in the newspapers. So I said, " Oh, it's happening, but there's not much public recognition of what's going on." Still
+But the next day, no mention in the newspapers. So I said, "Oh, it's happening, but there's not much public recognition of what's going on." Still
 
 [00:08:28] Art Bell:  
 Isn't. Yep, you're right. And that's really a good question for you. Do you think that will change?
@@ -89,7 +89,7 @@ I don't know myself, but people I trust, who are closer to the, the compartmenta
 You lean toward that
 
 [00:12:13] R. Leo Sprinkle:  
-Para governmental group. I think so because it seems as if there are many people who are astronauts, who are governmental officials, and who seem to be honest persons, and they say they don't have this kind of information. And yet, obviously, if anybody were to study and talk with people who have had sightings and read the material like Dan Sherman's book or Stone's book or Corso or or Andrews, there are so many ex-military people who seem to have information that they are beginning to release. Michael, Dr. Michael Wolfe, others. There's just a whole batch of information that, if people would sit down and read the government documents themselves or the earlier military documents, they'd say, " Well, of course." Earlier, the 1949 Project Grudge, Project Blue Book, all kinds of information from government sources indicate the cover-up. And so, some people are saying the cover-up and the uncover-up is going on simultaneously.
+Para governmental group. I think so because it seems as if there are many people who are astronauts, who are governmental officials, and who seem to be honest persons, and they say they don't have this kind of information. And yet, obviously, if anybody were to study and talk with people who have had sightings and read the material like Dan Sherman's book or Stone's book or Corso or or Andrews, there are so many ex-military people who seem to have information that they are beginning to release. Michael, Dr. Michael Wolfe, others. There's just a whole batch of information that, if people would sit down and read the government documents themselves or the earlier military documents, they'd say, "Well, of course." Earlier, the 1949 Project Grudge, Project Blue Book, all kinds of information from government sources indicate the cover-up. And so, some people are saying the cover-up and the uncover-up is going on simultaneously.
 
 [00:13:23] Art Bell:  
 I I've been very fortunate in having interviewed several U.S. astronauts, those who went to the moon, some who did not, and I'm here. I want to compare notes with you here for a second. I have talked, and for this reason, I'm not going to name them. I've talked to some of these men off the air and privately, and boy, boy, oh boy, do they have some stories to tell!
@@ -98,7 +98,7 @@ I I've been very fortunate in having interviewed several U.S. astronauts, those 
 Yeah.
 
 [00:13:53] Art Bell:  
-But when you get these same men on the air, and you say, " Did you, while you were, you know, on the moon or circling the earth, did you ever see anything of an unusual sort?" No, I didn't see anything like that.
+But when you get these same men on the air, and you say, "Did you, while you were, you know, on the moon or circling the earth, did you ever see anything of an unusual sort?" No, I didn't see anything like that.
 
 [00:14:09] R. Leo Sprinkle:  
 Yeah, on camera, Major and later General Cooper has talked about his sightings, and Mitchell has talked about not his own personal sightings, but what he's heard from other people. So there are some astronauts who have been open about it, and others who have not.
@@ -107,7 +107,7 @@ Yeah, on camera, Major and later General Cooper has talked about his sightings, 
 But but the stories they'll tell you off the air, oh my, that's different.
 
 [00:14:30] R. Leo Sprinkle:  
-Yes, I remember one time an Air Force officer talked to me about UFO business, and he said, " What would you say if I told you that I was on such and such a plane at such and such an altitude and certain time, and this craft paced me?" I said, " That's fascinating." And I said, " Have you publicized this?" He said, " No, and I never will." And if you say that I told you that that happened to me, I deny it.
+Yes, I remember one time an Air Force officer talked to me about UFO business, and he said, "What would you say if I told you that I was on such and such a plane at such and such an altitude and certain time, and this craft paced me?" I said, "That's fascinating." And I said, "Have you publicized this?" He said, "No, and I never will." And if you say that I told you that that happened to me, I deny it.
 
 [00:14:59] Art Bell:  
 Yeah.
@@ -155,7 +155,7 @@ Want to take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8
 Professor Leo Sprinkle is here. He's been around a long, long time investigating kinds of things that we talk about on this program. He knew Doctor Sagan, and I am going to ask him about Doctor Sagan in a moment. Somebody who was on, I guess, boards with him. So we'll ask about Doctor Sagan because he's a pretty interesting topic. All right, back now to Professor Leo Sprinkle, and welcome back. Here we are again. You served on some committees, I guess, with Doctor Sagan, Carl Sagan.
 
 [00:20:59] R. Leo Sprinkle:  
-I was in a panel discussion, a NBC TV program in 1966, and Dr. Jim McDonald and Carl Sagan and a couple of science writers. We were interviewing Betty and Barney Hill. At one point, Carl Sagan, in his charm, he said he was showing his skepticism toward Betty's description of what happened to her on board the craft, as revealed through hypnotic sessions with Dr. Benjamin Simon, a Boston psychiatrist. And he said, " Now, Mrs. Hill," he says, " we're all amateur psychologists." And he looked over at me. He said, " Oops, sorry about that." And I said, " That's all right. My friends think I'm an amateur psychologist." He was about to tell her what she had experienced, which I find just both charming and arrogant. He was a brilliant man, and he contributed in so many ways. But he was obviously, in my view, like Dr. Menzel and Dr. Condon, people who had information that they weren't, for whatever reason, weren't revealing to the rest of us.
+I was in a panel discussion, a NBC TV program in 1966, and Dr. Jim McDonald and Carl Sagan and a couple of science writers. We were interviewing Betty and Barney Hill. At one point, Carl Sagan, in his charm, he said he was showing his skepticism toward Betty's description of what happened to her on board the craft, as revealed through hypnotic sessions with Dr. Benjamin Simon, a Boston psychiatrist. And he said, "Now, Mrs. Hill," he says, " we're all amateur psychologists." And he looked over at me. He said, "Oops, sorry about that." And I said, "That's all right. My friends think I'm an amateur psychologist." He was about to tell her what she had experienced, which I find just both charming and arrogant. He was a brilliant man, and he contributed in so many ways. But he was obviously, in my view, like Dr. Menzel and Dr. Condon, people who had information that they weren't, for whatever reason, weren't revealing to the rest of us.
 
 [00:22:06] Art Bell:  
 Did you have any private conversations that would confirm that for you with him?
@@ -179,7 +179,7 @@ I don't know personally. I've seen some artifacts of the the National Enquirer U
 Precisely.
 
 [00:24:55] R. Leo Sprinkle:  
-But of course, any skeptic or any debunker could say, " Well, that's just one piece of evidence," and what everybody wants-that is
+But of course, any skeptic or any debunker could say, "Well, that's just one piece of evidence," and what everybody wants-that is
 
 [00:25:04] Art Bell:  
 What they say.
@@ -200,7 +200,7 @@ The physical evidence is overwhelming.
 The psychological evidence is overwhelming. The biological evidence is overwhelming. But to my view, the spiritual evidence is what people fear. The implications of what it will mean to us as humanity, as souls-that's what we fear, and so that's why we continue to play the game of let's just argue about the physical evidence.
 
 [00:26:00] Art Bell:  
-I'm really, I really like the title of your book, " Soul Samples." Why do you decide to call it? Where did that come from? " Soul Samples."
+I'm really, I really like the title of your book, "Soul Samples." Why do you decide to call it? Where did that come from? "Soul Samples."
 
 [00:26:07] R. Leo Sprinkle:  
 It came from an event that was interesting. A guy named Keith Thompson who wrote a book, "Angels and Aliens," or "Aliens and Angels," he was interviewing me about the theme of his book that those entities that we call aliens, those entities that we call angels, are sometimes the same. Yes. Depending upon which history and which culture.
@@ -209,7 +209,7 @@ It came from an event that was interesting. A guy named Keith Thompson who wrote
 Yes.
 
 [00:26:33] R. Leo Sprinkle:  
-And as we were talking, well, he made a nice, generous comment about my work. He said, " Leo, while other people are out chasing lights and gathering soil samples, you are helping people in gathering soul samples." And wow, it just hit me that that's what I was doing. I didn't have that name for it, and so it, I glommed onto it, and I said, " Yes, that's what I've been trying to do," because so many people would describe to me not only encounters, but also the feelings that they had regarding the relationships with these guardian angels, or these mentors, or these tormentors, depending on their attitude.
+And as we were talking, well, he made a nice, generous comment about my work. He said, "Leo, while other people are out chasing lights and gathering soil samples, you are helping people in gathering soul samples." And wow, it just hit me that that's what I was doing. I didn't have that name for it, and so it, I glommed onto it, and I said, "Yes, that's what I've been trying to do," because so many people would describe to me not only encounters, but also the feelings that they had regarding the relationships with these guardian angels, or these mentors, or these tormentors, depending on their attitude.
 
 [00:27:12] Art Bell:  
 On what they are.
@@ -305,7 +305,7 @@ Not at the present time, but I think that.
 Right. That goes by. But
 
 [00:37:47] R. Leo Sprinkle:  
-I think that it's growing. There are more and more people. There's a nice little book by Carol Bowman on children's lives, and Dr. Ian Stevenson, the professor of psychiatry in Virginia, has written a book on children's past lives. And it seems as if more and more teachers and parents are listening to kids when they say, " Well, when I was big, I did this and I did that." And instead of dismissing it, more and more parents are listening to these children, and I think that helps the child deal with concerns as well as help the parents and teachers to deal with their.
+I think that it's growing. There are more and more people. There's a nice little book by Carol Bowman on children's lives, and Dr. Ian Stevenson, the professor of psychiatry in Virginia, has written a book on children's past lives. And it seems as if more and more teachers and parents are listening to kids when they say, "Well, when I was big, I did this and I did that." And instead of dismissing it, more and more parents are listening to these children, and I think that helps the child deal with concerns as well as help the parents and teachers to deal with their.
 
 [00:38:24] Art Bell:  
 So, if we didn't dismiss it as laughable fantasy, we might hear a lot more of it.
@@ -344,7 +344,7 @@ Yes, I've seen the TV announcement. I haven't seen the program.
 Right. Is there a barrier, in your opinion, between the living and between those who have passed away? Is there a period of time between lives, period of time when one might be on what we call the other side, or in some great celestial waiting room of souls, or something like that? In other words, the nature, I guess, of this multiple life thing.
 
 [00:41:39] R. Leo Sprinkle:  
-Yes, there seems to be a lot of evidence to support that. I'm thinking of a book that Canadian psychiatrist wrote. I'm having trouble remembering his name about in between lives. Also, Dr. Let's see, Newton, Michael Newton, I believe it is, written a book called " Journey of Souls," describing what seems to go on between lives, my wife and I have done a couple of hundred workshops in the last 20 years with a couple of thousand people, based upon the work of Helen Wambach. She was a clinical psychologist who did a lot of workshops. Dr. Chet Snow in France did a lot of workshops, and the evidence is interesting. No matter what culture, no matter what group of people, there are similar kinds of evidence that people describe in what they think is a period of waiting in between lives, where lessons go on and people draw up their plans for the next incarnation and how they'll handle themselves and their relationships and amount of information is fascinating. And of course, a person who is skeptical can try it himself or herself see if they get some results. But it does seem as if there's an ongoing aspect of our soul or our higher self that has a much higher view or or perspective than what we have in in our generally day-to-day human life.
+Yes, there seems to be a lot of evidence to support that. I'm thinking of a book that Canadian psychiatrist wrote. I'm having trouble remembering his name about in between lives. Also, Dr. Let's see, Newton, Michael Newton, I believe it is, written a book called "Journey of Souls," describing what seems to go on between lives, my wife and I have done a couple of hundred workshops in the last 20 years with a couple of thousand people, based upon the work of Helen Wambach. She was a clinical psychologist who did a lot of workshops. Dr. Chet Snow in France did a lot of workshops, and the evidence is interesting. No matter what culture, no matter what group of people, there are similar kinds of evidence that people describe in what they think is a period of waiting in between lives, where lessons go on and people draw up their plans for the next incarnation and how they'll handle themselves and their relationships and amount of information is fascinating. And of course, a person who is skeptical can try it himself or herself see if they get some results. But it does seem as if there's an ongoing aspect of our soul or our higher self that has a much higher view or or perspective than what we have in in our generally day-to-day human life.
 
 [00:43:08] Art Bell:  
 There are people who claim that they have some knowledge or contact on the other side. Have you looked into these people?
@@ -374,13 +374,13 @@ Has developed techniques to help people communicate with those who are deceased.
 The psychomanteum.
 
 [00:44:14] R. Leo Sprinkle:  
-Yes. are lots of people who are doing interesting work along this line, and that's another indication that the soul continues on. Some people think that they go on to other lifetimes. Some people think they go on to another level, plane of existence. And George Meeks' book, " Enjoy Your Own Funeral," has.
+Yes. are lots of people who are doing interesting work along this line, and that's another indication that the soul continues on. Some people think that they go on to other lifetimes. Some people think they go on to another level, plane of existence. And George Meeks' book, "Enjoy Your Own Funeral," has.
 
 [00:44:39] Art Bell:  
 Enjoy your own
 
 [00:44:40] R. Leo Sprinkle:  
-Funeral. Yeah, enjoy your own funeral. He he wrote an earlier book called " After What Happens," after after life. Is he after death? What happens or something like that? He has models of the various levels of consciousness and what both religion and science seem to argue for without dogma, in regard to the journey of the soul, and it's the perennial philosophy that is seek the consciousness of God, know oneself, serve others, and step by step we seem to go away and then come back to the original source. So it it seems as if all these lines of evidence not only support the notion of life after death, but also a kind of a progression of the human spirit.
+Funeral. Yeah, enjoy your own funeral. He he wrote an earlier book called "After What Happens," after after life. Is he after death? What happens or something like that? He has models of the various levels of consciousness and what both religion and science seem to argue for without dogma, in regard to the journey of the soul, and it's the perennial philosophy that is seek the consciousness of God, know oneself, serve others, and step by step we seem to go away and then come back to the original source. So it it seems as if all these lines of evidence not only support the notion of life after death, but also a kind of a progression of the human spirit.
 
 [00:45:31] Art Bell:  
 God, I love the title of that book. Enjoy your own funeral. Enjoy your own funeral. Obviously, it's suggesting you can, in effect, attend attend and actually be there, and really find out what people were thinking. Like those who are truly mourning, and those are really secretly going. I always hated
@@ -427,13 +427,13 @@ Mm-hmm.
 Something really serious.
 
 [00:49:09] R. Leo Sprinkle:  
-Well, we get those tantalizing landings. We get soil samples. We get signals, and then people check the signals, and then they don't see them, and they take photographs. So all of the physical evidence is there, but at the same time, it isn't consistent. And some people choose to deny the evidence because of that, and others who I admire say, " Hey, maybe we're supposed to learn something from this about ourselves-that we're physical, we're biological, we're psychological, and we are spiritual." And when we recognize, as a humanity, that we have a spiritual, that we are spirits on a human journey rather than humans on a spiritual journey, then I think that our level of awareness and consciousness will allow us to be welcomed into the cosmic federation.
+Well, we get those tantalizing landings. We get soil samples. We get signals, and then people check the signals, and then they don't see them, and they take photographs. So all of the physical evidence is there, but at the same time, it isn't consistent. And some people choose to deny the evidence because of that, and others who I admire say, "Hey, maybe we're supposed to learn something from this about ourselves-that we're physical, we're biological, we're psychological, and we are spiritual." And when we recognize, as a humanity, that we have a spiritual, that we are spirits on a human journey rather than humans on a spiritual journey, then I think that our level of awareness and consciousness will allow us to be welcomed into the cosmic federation.
 
 [00:50:01] Art Bell:  
 And you believe firmly it's out there.
 
 [00:50:03] R. Leo Sprinkle:  
-Oh yes, there's no doubt in my mind. Even though I don't have the kind of evidence, I admit. When I was 10 years old, I was sitting on top of a shed in Rocky Ford, Colorado, and I looked up in the southwestern sky, and I had a thought. I said, " My family is up there," and then rationality took over, and I said, " Oh, wait a minute, Leo. Rex is your father. Anna's is your mother. Bob and Junior brothers, and Fay is your sister. That's your family." But that that feeling haunted me for a long time, and it still is with me. The feeling that I have a an heavenly family as well as an earthly family.
+Oh yes, there's no doubt in my mind. Even though I don't have the kind of evidence, I admit. When I was 10 years old, I was sitting on top of a shed in Rocky Ford, Colorado, and I looked up in the southwestern sky, and I had a thought. I said, "My family is up there," and then rationality took over, and I said, "Oh, wait a minute, Leo. Rex is your father. Anna's is your mother. Bob and Junior brothers, and Fay is your sister. That's your family." But that that feeling haunted me for a long time, and it still is with me. The feeling that I have a an heavenly family as well as an earthly family.
 
 [00:50:40] Art Bell:  
 I do take it you saw Contact, the movie.
@@ -451,7 +451,7 @@ Was a marvelous that came back only with her experience, and she didn't have any
 That's that's what I pointed out to my audience that she was then forced to ask them to take on faith that which prevented her from from getting a seat on the first trip. That's incredible.
 
 [00:51:18] R. Leo Sprinkle:  
-Absolutely. And this is this is what Carl Sagan would play the game. He would ask people, " Where is your evidence? Where is your physical evidence?" And that that movie, Close Encounters, with Dreyfus playing the character, he said, " We are the evidence. Our lives are the evidence." And to me, that is so powerful that when a person recognizes that he or she can't tell anybody with a flying saucer in hand, but can only say, " I am a person of honesty. I'm a person of strength," I'm telling you, I had the experience, and it's changed my life. And that, to me, is so much more compelling than a photograph, or a soil sample, or an artifact, or an implant. Although all of the evidence taken together is powerful. Mm-hmm.
+Absolutely. And this is this is what Carl Sagan would play the game. He would ask people, "Where is your evidence? Where is your physical evidence?" And that that movie, Close Encounters, with Dreyfus playing the character, he said, "We are the evidence. Our lives are the evidence." And to me, that is so powerful that when a person recognizes that he or she can't tell anybody with a flying saucer in hand, but can only say, "I am a person of honesty. I'm a person of strength," I'm telling you, I had the experience, and it's changed my life. And that, to me, is so much more compelling than a photograph, or a soil sample, or an artifact, or an implant. Although all of the evidence taken together is powerful. Mm-hmm.
 
 [00:52:05] Art Bell:  
 I interviewed probably for more hours than anybody else in the media, Colonel Corso. You know, I sat down on the air for maybe a total of twelve to fifteen hours on the air with him.
@@ -460,13 +460,13 @@ I interviewed probably for more hours than anybody else in the media, Colonel Co
 Interesting.
 
 [00:52:20] Art Bell:  
-And the guy was telling the truth. Yes. I mean, there's simply no question about it. He was telling the truth. Now. I put a period at the end of that. The guy was telling the truth, so so that tells me that this really is going on within our government and has been for some time. But how? I mean, our government is not. On the one hand, I I generally believe, and everybody said, " Oh, come on, couldn't be," because no government could keep that secret for that long. Couldn't happen. How do you respond to that?
+And the guy was telling the truth. Yes. I mean, there's simply no question about it. He was telling the truth. Now. I put a period at the end of that. The guy was telling the truth, so so that tells me that this really is going on within our government and has been for some time. But how? I mean, our government is not. On the one hand, I I generally believe, and everybody said, "Oh, come on, couldn't be," because no government could keep that secret for that long. Couldn't happen. How do you respond to that?
 
 [00:52:58] R. Leo Sprinkle:  
 And I respond in the way professors do: ye and nay. Yes, governments can keep secrets, but no, they can't keep a big secret. And so the way to deal with it is disinformation: to provide some information that's true and some information that isn't true.
 
 [00:53:16] Art Bell:  
-Enough, so people say, " What a bunch of crap."
+Enough, so people say, "What a bunch of crap."
 
 [00:53:17] R. Leo Sprinkle:  
 And then people get discouraged and confused, and rather than sift through it, which takes a lot of time and effort, is the easiest thing to do is just to turn away and check out on something else.
@@ -489,13 +489,13 @@ Of course, credibility can be dealt with that way very easily. But integrity, to
 What kind of testing?
 
 [00:54:36] R. Leo Sprinkle:  
-Muscle testing. Are you familiar with a person holding out an arm, and someone else taking a couple of fingers and pressing down on the wrist, and if you hold, say, a packet of ascorbic acid, vitamin C, next to the person's body, and say, " Is this good for the body?" Well, the arm tests strong. But if you hold a packet of refined sugar next to the body, the arm tests weak.
+Muscle testing. Are you familiar with a person holding out an arm, and someone else taking a couple of fingers and pressing down on the wrist, and if you hold, say, a packet of ascorbic acid, vitamin C, next to the person's body, and say, "Is this good for the body?" Well, the arm tests strong. But if you hold a packet of refined sugar next to the body, the arm tests weak.
 
 [00:54:59] Art Bell:  
 No, no, I've never heard of that.
 
 [00:55:01] R. Leo Sprinkle:  
-Ah, well, sometime if you get interested, you might check with Hawkins. I've seen him on videotape, and he's an interesting fellow. He's done genius work, I think, in regard to levels of consciousness, and he argues that we can seek and find the truth physically, but we can also seek and find the truth psychically-that is, inside. So that you know, the X-Files motto is the truth is out there. Well, the motto could also be the truth is in here. Jesus said to the woman at the well, " The kingdom of heaven is within." And so we can get information from inside as well as outside.
+Ah, well, sometime if you get interested, you might check with Hawkins. I've seen him on videotape, and he's an interesting fellow. He's done genius work, I think, in regard to levels of consciousness, and he argues that we can seek and find the truth physically, but we can also seek and find the truth psychically-that is, inside. So that you know, the X-Files motto is the truth is out there. Well, the motto could also be the truth is in here. Jesus said to the woman at the well, "The kingdom of heaven is within." And so we can get information from inside as well as outside.
 
 [00:55:42] Art Bell:  
 I wonder. This sounds like such an easy test to perform. Now, just earlier today, I had a quarter pounder. I love quarter pounders. Probably the arm isn't supposed to respond to that, but I have a feeling that my arm was out there. There was quarter pounder, and I grabbed that sucker. So, does what does that say? I mean, I
@@ -510,7 +510,7 @@ I love quarter pounders. So, would that be a proper response for me, or would my
 Good question.
 
 [00:56:13] R. Leo Sprinkle:  
-That it seems as if some questions, you know, for example, a person could ask himself or herself, " Is O.J. Simpson guilty?" or " Did President Clinton do such and such?" And a majority, or you could ask yourself, " Do I have a soul? Do I have past lives?" Now, a person might have a personal belief that would be so strong that it might override the answer. But apparently, Hawkins has done studies with groups of people, and you can get a majority of people with information that seems to be reliable. So, just like in a jury, you might have one juror who says, " No, the guy's innocent," but the other jurors say the evidence says the guy's guilty. Then, in our society, I've often had the fantasy: why not have three juries? Of course, that'd be so expensive. But have a jury of judges, have a jury of peers, whoever they are, and a jury of psychics, and then two out of three would provide the answer to the question.
+That it seems as if some questions, you know, for example, a person could ask himself or herself, "Is O.J. Simpson guilty?" or " Did President Clinton do such and such?" And a majority, or you could ask yourself, "Do I have a soul? Do I have past lives?" Now, a person might have a personal belief that would be so strong that it might override the answer. But apparently, Hawkins has done studies with groups of people, and you can get a majority of people with information that seems to be reliable. So, just like in a jury, you might have one juror who says, "No, the guy's innocent," but the other jurors say the evidence says the guy's guilty. Then, in our society, I've often had the fantasy: why not have three juries? Of course, that'd be so expensive. But have a jury of judges, have a jury of peers, whoever they are, and a jury of psychics, and then two out of three would provide the answer to the question.
 
 [00:57:14] Art Bell:  
 That's an interesting idea. Now, now, just during the course of our conversation here, my wife brought in two little plates. One plate has an orange on it, unpeeled, and the other has a chocolate chip cookie. I'm telling you right now that my arm keeps drifting toward the chocolate chip cookie and voluntarily rises over the over the orange. Hold on, out there, we'll be right back. This is true. See him? I'm holding him up to the camera. about you? How do you do with the test? We'll be right back.
@@ -525,7 +525,7 @@ Been around before. That's the that's the premiere tune about reincarnation. Any
 I'm not sure if I understand the question in terms of if people could, people do. It may come in form of dreams. It may become in form of coincidences, visions. There are lots of writers over the years who have described this. But
 
 [01:03:15] Art Bell:  
-He's being he's being very very literal here. He's saying, " Look, if I can't remember it consciously, if I can't remember the mistake I made last time consciously, what the hell good is it?"
+He's being he's being very very literal here. He's saying, "Look, if I can't remember it consciously, if I can't remember the mistake I made last time consciously, what the hell good is it?"
 
 [01:03:26] R. Leo Sprinkle:  
 Yeah, and I'll give give a point of view, and perhaps the listener will learn something from it. Perhaps not. There are many people I've worked with who say they can't recall even even in practices such as past life exploration. After all, if a person wants to explore past lives, well, how are you going to do it without exploring past lives? The memory is the issue, and there are a lot of psychologists and psychiatrists who have a lot of information about the experimental tests of memory and what is good memory and what is false memory and so forth. And so, with all of these controversies, I don't know if my comment will do much. But the the point of view that I would like to express is that people, in my opinion, will go through an experience over and over and over. The educational model says, if I don't like math in the third grade, I may not like math in the sixth grade, I may not like math in the ninth grade, but I'm going to get math over and over and over until I either drop out of school and say to hell with it, or until I say I'm going to deal with mathematics. That's
@@ -609,7 +609,7 @@ Wouldn't that be a kick?
 Yeah, wouldn't that be a kick? I because there were people who said there were certain absolutes that would occur, that there were embedded chips and you know and electric company stuff and certain things were inevitable and yet they didn't happen.
 
 [01:12:08] R. Leo Sprinkle:  
-Right. That's the interesting thing about prediction and prophecy. Some people have pointed out that prediction is an intellectual exercise and prophecy is an emotional exercise. It's meant to change our behavior. You know, the mother who says, " Watch out, kid! If you don't hold onto the handlebars of your bicycle, you'll fall off. You'll hit your head. Your eyeball will roll out. It'll go down in the ocean into the sea, and a fish will eat it." Well, mother, mother isn't prophesying that. She's trying to prevent it, and so she wants the child to change his behavior. In the same way, so many prophecies seem to be horrendous, and yet the attempt is to to change behavior. I recall when I was in the service, the sergeants would yell at us, " Pay attention, man! This may save your life in Korea," and all of the terrible things that we were told might happen. We were supposed to pay attention so they wouldn't happen.
+Right. That's the interesting thing about prediction and prophecy. Some people have pointed out that prediction is an intellectual exercise and prophecy is an emotional exercise. It's meant to change our behavior. You know, the mother who says, "Watch out, kid! If you don't hold onto the handlebars of your bicycle, you'll fall off. You'll hit your head. Your eyeball will roll out. It'll go down in the ocean into the sea, and a fish will eat it." Well, mother, mother isn't prophesying that. She's trying to prevent it, and so she wants the child to change his behavior. In the same way, so many prophecies seem to be horrendous, and yet the attempt is to to change behavior. I recall when I was in the service, the sergeants would yell at us, "Pay attention, man! This may save your life in Korea," and all of the terrible things that we were told might happen. We were supposed to pay attention so they wouldn't happen.
 
 [01:13:02] Art Bell:  
 I was told exactly the same thing. Said it was about Vietnam when I was in Lakeland.
@@ -645,7 +645,7 @@ Yeah, in his earlier book, The Secret Life, and his first book on the UFO contro
 With the accounts of medical, yeah, medical experimentation, yeah, that kind of thing. Pretty widespread.
 
 [01:16:11] R. Leo Sprinkle:  
-Yes, but there are other experiences besides the greys and besides the negative ETs. There's a nice little book by Dr. Bill Baldwin called " CE6 Encounters with Alien Negative Aliens," and his work is releasing people from those kinds of experiences, those kind of relationships.
+Yes, but there are other experiences besides the greys and besides the negative ETs. There's a nice little book by Dr. Bill Baldwin called "CE6 Encounters with Alien Negative Aliens," and his work is releasing people from those kinds of experiences, those kind of relationships.
 
 [01:16:35] Art Bell:  
 So then, you don't disagree that there may be some races that are not necessarily that don't have our best interests in mind.
@@ -681,7 +681,7 @@ Some people do.
 Well, I know they claim they do, but I don't know.
 
 [01:21:17] R. Leo Sprinkle:  
-Well, if there's a book called " Children Remember Birth" by Chamberlain, and there's some good examples of people recalling consciously, and some in meditation or hypnosis recalling events, and then checking back with mother and or family members who confirm the events. So is that psychic or is that what we consider memory? Good. It raises a lot of interesting questions.
+Well, if there's a book called "Children Remember Birth" by Chamberlain, and there's some good examples of people recalling consciously, and some in meditation or hypnosis recalling events, and then checking back with mother and or family members who confirm the events. So is that psychic or is that what we consider memory? Good. It raises a lot of interesting questions.
 
 [01:21:44] Art Bell:  
 I can remember wearing diapers. Now, that's an ugly thought. It is an ugly thought. I hated diapers. I hated diapers, and that's about as early as I can remember. You remember that?
@@ -854,7 +854,7 @@ Oh, he probably doesn't even know about that. I've
 Heard about it. I've heard about it, and I don't have any personal acquaintance with either Doctor Reed or people who know him. So, the only thing I can add is that from what I've read from people, it sounds like some interesting things going on, and I wish that I could read an article or a book or whatever that would give more details. So,
 
 [01:29:17] Art Bell:  
-Thanks. I'll tell you this about it. It's an incredible case with incredibly clear photography. And what I've noticed about evidence, photographic evidence, Doctor, is that people are happy when they can say, " Oh, look at that fuzzy at the edge of your imagination thing." But if it's extremely clear and it's an obviously crystal clear photograph of an alien or a craft or whatever it is, then people get angry and they say, " Oh, what a fraud!" And they really get angry.
+Thanks. I'll tell you this about it. It's an incredible case with incredibly clear photography. And what I've noticed about evidence, photographic evidence, Doctor, is that people are happy when they can say, "Oh, look at that fuzzy at the edge of your imagination thing." But if it's extremely clear and it's an obviously crystal clear photograph of an alien or a craft or whatever it is, then people get angry and they say, "Oh, what a fraud!" And they really get angry.
 
 [01:29:55] R. Leo Sprinkle:  
 Yes,
@@ -1061,7 +1061,7 @@ Well, I was wondering if, if in your meditations you can communicate with that a
 Well, I, I, I read a little book. Some guy I can't remember his name in the 1920s wrote a book about the shadow. But another interesting thing happened where I was asleep in bed.
 
 [01:46:32] Art Bell:  
-Well, I don't understand how you kept your cool during that. If a being like that walked in on me, I'd say, " Okay, your death, I'm ready. Let's go."
+Well, I don't understand how you kept your cool during that. If a being like that walked in on me, I'd say, "Okay, your death, I'm ready. Let's go."
 
 [01:46:39] Caller 4 (Mike):  
 Well, it it it it kind of, which would say, knocked me out.
@@ -1684,10 +1684,10 @@ No, but I I'm just new to the island from London, Ontario.
 Oh, I see.
 
 [02:20:53] Caller 15 (Dave):  
-And I've been here six months, but I've seen UFOs almost every other night. It's just awesome. The first one I seen was in 1978. An experience with my buddy Tim on the beach in Grand Bend. We were practicing our kung fu, blocking punches and kicks, sort of blindfolded. Blindfolded. Well, we had we had sort of like. It's a good way to lose a jaw. We're into meditation, and we had certain abilities. He would think of thought, and I could say, " You're thinking that color or that number." We had certain abilities.
+And I've been here six months, but I've seen UFOs almost every other night. It's just awesome. The first one I seen was in 1978. An experience with my buddy Tim on the beach in Grand Bend. We were practicing our kung fu, blocking punches and kicks, sort of blindfolded. Blindfolded. Well, we had we had sort of like. It's a good way to lose a jaw. We're into meditation, and we had certain abilities. He would think of thought, and I could say, "You're thinking that color or that number." We had certain abilities.
 
 [02:21:32] Art Bell:  
-And how many times did you end up picking yourself up off the ground, saying, " Think harder"?
+And how many times did you end up picking yourself up off the ground, saying, "Think harder"?
 
 [02:21:37] Caller 15 (Dave):  
 Well, I don't know. But
@@ -1779,7 +1779,7 @@ Huh. Yeah, I didn't think much of much of what happened with with that, but I've
 Do you know if there's any truth to that?
 
 [02:25:39] Art Bell:  
-Oh yeah, sure. They had a very serious Y two K problem at the Pentagon, which they actually announced that New Year's Eve. They actually came on CNN and said that they they had had some satellites, very important ones, go down, and yes, oh yes, and computers. They had quite a bit of trouble. The one thing I will notice about Y two K, despite the fact that by and large there was no problem, there have been an awful lot of things that have gone wrong, and every single one of them always times it, no matter what it is, no matter what went down, no matter what computers has developed, they always say, " But it's not Y2K related." I don't care what it is. Even in the radio industry, the ratings are late. Now normally the ratings should have been out like three weeks ago, but something happened to the computers and the diaries they call them, and but it's not Y2K related. That was latest, and I don't know how many of those I've heard. It's a standard disclaimer line, but not Y2K related. International line, you're on the air. Hi.
+Oh yeah, sure. They had a very serious Y two K problem at the Pentagon, which they actually announced that New Year's Eve. They actually came on CNN and said that they they had had some satellites, very important ones, go down, and yes, oh yes, and computers. They had quite a bit of trouble. The one thing I will notice about Y two K, despite the fact that by and large there was no problem, there have been an awful lot of things that have gone wrong, and every single one of them always times it, no matter what it is, no matter what went down, no matter what computers has developed, they always say, "But it's not Y2K related." I don't care what it is. Even in the radio industry, the ratings are late. Now normally the ratings should have been out like three weeks ago, but something happened to the computers and the diaries they call them, and but it's not Y2K related. That was latest, and I don't know how many of those I've heard. It's a standard disclaimer line, but not Y2K related. International line, you're on the air. Hi.
 
 [02:26:58] Caller 18:  
 Hi, Mr. Bell. I was wondering if you could get a guest on. It's you're
@@ -1857,7 +1857,7 @@ Well, there was a lot more than that in that show. Now, come on, be fair. He tal
 Seems like a lot of it's just rehash.
 
 [02:29:30] Art Bell:  
-Well, a lot of it is rehash, which would have to be. In other words, if you've got a man here talking about the future, what he believes is coming shortly, and every time he came on the show, it was something different, then you'd begin to say, " What the hell?" I mean, a certain amount of consistency has to be from show to show. If he's been saying for a long time that the weather is going to very much worsen, that it's going to be a product of the sun, that there's going to be a lot of disease as a result of that, and why would you expect that to change from show to show?
+Well, a lot of it is rehash, which would have to be. In other words, if you've got a man here talking about the future, what he believes is coming shortly, and every time he came on the show, it was something different, then you'd begin to say, "What the hell?" I mean, a certain amount of consistency has to be from show to show. If he's been saying for a long time that the weather is going to very much worsen, that it's going to be a product of the sun, that there's going to be a lot of disease as a result of that, and why would you expect that to change from show to show?
 
 [02:30:09] Caller 20:  
 Well, I remember him saying that a few years ago that he wasn't even interested in writing a book, and you know, as far as teaching, that was going to be out of the question. And Y2K was going to be a non-event because of solar flares that were going to be hitting in the spring of last year.

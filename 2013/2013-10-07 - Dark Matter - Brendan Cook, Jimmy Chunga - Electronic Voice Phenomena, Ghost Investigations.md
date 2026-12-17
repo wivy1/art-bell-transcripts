@@ -323,7 +323,7 @@ And we used this device, and the voice was saying - because we were all kind of 
 Yeah, we had about seven, eight people there.
 
 [00:39:14] Brendan Cook:  
-Yeah, exactly. Which is more than we normally have, and the voice just simply said, " Be quiet." That was it. I mean, on on this device, it just said, " Be quiet." And it's again, it's a contextual thing. You know, if it was random, I could understand that.
+Yeah, exactly. Which is more than we normally have, and the voice just simply said, "Be quiet." That was it. I mean, on on this device, it just said, "Be quiet." And it's again, it's a contextual thing. You know, if it was random, I could understand that.
 
 [00:39:32] Jimmy Chunga:  
 But when it's contextual like that, and it has to do with what you're dealing with, and you know what's happening, that's
@@ -374,7 +374,7 @@ The last time Brendan and I were together in the mausoleum, we were talking to a
 Yeah, where the vault is.
 
 [00:41:17] Jimmy Chunga:  
-And you remember Brendan? I said, I said, Jake, you and your wife are a beautiful couple. And you know, the voice of an old man came through the radio that said, " Yes, I know." Very intelligent responses. And if again, the thing that you want to listen for so carefully with these spirit box sessions is is are the voices coming through as the radio is sweeping underneath? Does the voice change? Does it change? Does it go male to female, for example? Does it change in age from young to old? Now it's been our finding, and Brendan is a bit of a convert to this because he's seen it in action, and it has it's blown us all away because the voices are consistent, as the radio is sweeping underneath.
+And you remember Brendan? I said, I said, Jake, you and your wife are a beautiful couple. And you know, the voice of an old man came through the radio that said, "Yes, I know." Very intelligent responses. And if again, the thing that you want to listen for so carefully with these spirit box sessions is is are the voices coming through as the radio is sweeping underneath? Does the voice change? Does it change? Does it go male to female, for example? Does it change in age from young to old? Now it's been our finding, and Brendan is a bit of a convert to this because he's seen it in action, and it has it's blown us all away because the voices are consistent, as the radio is sweeping underneath.
 
 [00:42:02] Art Bell:  
 Yes, all right. A quick question for you, and you may not be able to answer. But typically, what frequencies do you scan?
@@ -620,7 +620,7 @@ About two weeks ago. and you actually hear the owner of the mausoleum, his wife,
 Okay.
 
 [00:58:04] Brendan Cook:  
-So you hear that woman say that poor girl is going to be terrified, and then an EVP says, " Ben, come over here." And the EVP is almost androgynous.
+So you hear that woman say that poor girl is going to be terrified, and then an EVP says, "Ben, come over here." And the EVP is almost androgynous.
 
 [00:58:18] Jimmy Chunga:  
 It's-it's not male or female. We can't really tell.
@@ -737,7 +737,7 @@ Yeah.
 I mean, all you need is a little transmitter in the right range, and it would be so easy. Oh yeah. So easy. Yeah. But the way these recordings are done, I mean, I understand why go to the spirit box if you're in a legitimate investigation. Of course, you're going to want contemporary responses. But what I like about what we're hearing tonight is that there's no possibility of any of that. Right. Exactly. Yeah, they're hard to get. EVPs are hard to get. You got to go home. You got to listen to hours and hours and hours of stuff to get it.
 
 [01:06:23] Brendan Cook:  
-Jimmy said, " I mean, it's tedious. It is so tedious." And that's
+Jimmy said, "I mean, it's tedious. It is so tedious." And that's
 
 [01:06:28] Art Bell:  
 Yeah, I get it.
@@ -755,7 +755,7 @@ All right, so number two. Now, Brendan, this was the Boston funeral home that we
 Yeah,
 
 [01:07:05] Jimmy Chunga:  
-And you're going to hear Brendan's voice. You're going to hear him, and Brendan's going to say, " Can you guys tell me what you like to do, where you are, something to that effect?" He says, " Can you guys tell me what you like to do, where you are?" asks a question, and again, you're going to go back to the child EVP, which you know stops my heart every time we capture one of these. The child says, " I need you. You need to hide me." Now nobody heard this at the time, obviously. And
+And you're going to hear Brendan's voice. You're going to hear him, and Brendan's going to say, "Can you guys tell me what you like to do, where you are, something to that effect?" He says, "Can you guys tell me what you like to do, where you are?" asks a question, and again, you're going to go back to the child EVP, which you know stops my heart every time we capture one of these. The child says, "I need you. You need to hide me." Now nobody heard this at the time, obviously. And
 
 [01:07:37] Brendan Cook:  
 Again, this is a funeral home, like in the middle of the night. There's no kids.
@@ -773,7 +773,7 @@ Wow.
 Okay,
 
 [01:08:08] Art Bell:  
-That's clearly a child. No question about it, a child. And you're saying that he says, " I need you. You need to hide me."
+That's clearly a child. No question about it, a child. And you're saying that he says, "I need you. You need to hide me."
 
 [01:08:18] Brendan Cook:  
 Well, and we should probably talk about this.
@@ -883,7 +883,7 @@ We're trying to find out what's there, nature of the other side,
 Of course.
 
 [01:15:10] Brendan Cook:  
-So, can you describe what it's like where you're at? And then this child says, " I saw something move. There might be monsters over there," which is sad.
+So, can you describe what it's like where you're at? And then this child says, "I saw something move. There might be monsters over there," which is sad.
 
 [01:15:24] Brendan Cook (recording):  
 Can you describe what it's like where you're at?
@@ -892,10 +892,10 @@ Can you describe what it's like where you're at?
 I saw something move. Something move.
 
 [01:16:00] Art Bell:  
-What did you? What did you? Okay, the first part where the child says, " I saw something move," that's kind of hard to hear.
+What did you? What did you? Okay, the first part where the child says, "I saw something move," that's kind of hard to hear.
 
 [01:16:07] Brendan Cook:  
-Yeah, it's a little tough. That part is. I mean, that's again. This goes back to what we said. It's a consensus between everybody that listens to this, you know, a hundred times and says, " Okay, that's what it says." But the last part
+Yeah, it's a little tough. That part is. I mean, that's again. This goes back to what we said. It's a consensus between everybody that listens to this, you know, a hundred times and says, "Okay, that's what it says." But the last part
 
 [01:16:23] Art Bell:  
 Is very clear, and it also, I'm sorry to say, really does sound like something a child would say. There might be monsters over there.
@@ -970,7 +970,7 @@ Oh, I remember that.
 Yeah, and we looked it up, and that was it. I mean, that was what happened. I mean, that that's exactly what that woman was saying.
 
 [01:21:21] Art Bell:  
-All right, I want here's something else that I want to get out to the audience, and that is that although you are experts at doing this because you've been doing it for so long, there's nothing in the world that says whoever's listening right now, if they don't believe this, is welcome to go get a recorder, go to a site like this if you have the cojones for it, and do some hours of questioning and talking, and see if you get a response yourself. Well, you know what? I've said this in years past. People have said, " Okay, I take the challenge. I'm going out," and they come back with EVPs that they send to me.
+All right, I want here's something else that I want to get out to the audience, and that is that although you are experts at doing this because you've been doing it for so long, there's nothing in the world that says whoever's listening right now, if they don't believe this, is welcome to go get a recorder, go to a site like this if you have the cojones for it, and do some hours of questioning and talking, and see if you get a response yourself. Well, you know what? I've said this in years past. People have said, "Okay, I take the challenge. I'm going out," and they come back with EVPs that they send to me.
 
 [01:22:04] Brendan Cook:  
 Yeah, exactly. And you're right. There is nothing. You know, we're not selling anything again. We're not. We've considered this as show and tell. That's that's what we do. We
@@ -1027,7 +1027,7 @@ Yeah,
 It was.
 
 [01:24:17] Jimmy Chunga:  
-It's very, very old, and the building has been a variety of things in its history. It's been, it's been a an institution for the mentally ill. I'm trying to be as politically correct as I can. It was a it was an insane asylum at one point. It's also been a drug rehab center, and it's been a hospital, and it's been you know a variety of things. We capture this EVP sometimes when we do investigations, particularly the exchange building. We will just set up condenser microphones or digital tape recorders or you know digital recorders of various types, and then we'll leave the building. So there's no contamination. Not even our footsteps can be heard. And in this in this track, you're going to hear a woman with. She sounds like she's got an accent. It's possibly a Hispanic accent. Just out of nowhere. Again, there's no context to this, Art. There's nobody talking. No one is asking a question. It's just you know a lot of silence, and then all of a sudden you'll hear a female voice say, " Put that thing in his eyes." Which is kind of ominous sounding. Yeah, let's take a listen.
+It's very, very old, and the building has been a variety of things in its history. It's been, it's been a an institution for the mentally ill. I'm trying to be as politically correct as I can. It was a it was an insane asylum at one point. It's also been a drug rehab center, and it's been a hospital, and it's been you know a variety of things. We capture this EVP sometimes when we do investigations, particularly the exchange building. We will just set up condenser microphones or digital tape recorders or you know digital recorders of various types, and then we'll leave the building. So there's no contamination. Not even our footsteps can be heard. And in this in this track, you're going to hear a woman with. She sounds like she's got an accent. It's possibly a Hispanic accent. Just out of nowhere. Again, there's no context to this, Art. There's nobody talking. No one is asking a question. It's just you know a lot of silence, and then all of a sudden you'll hear a female voice say, "Put that thing in his eyes." Which is kind of ominous sounding. Yeah, let's take a listen.
 
 [01:25:27] Art Bell:  
 Yeah. All right. Here we go. Number four. Wow. Oh wow, that is
@@ -1068,7 +1068,7 @@ But what you know the context of it, we have no clue. We don't know.
 Also, you would have to. Well, you don't know, but you would you would have to wonder. With that thing in his eyes, on the other side. Well, we don't know what's on the other side. We don't know if we have eyes, do we?
 
 [01:27:00] Brendan Cook:  
-Yeah, well, that's the again more questions. That's one of the voices that we had got. I think honestly, out of all the voices we've recorded, one of the most disturbing that we ever recorded was a voice that said " plastic eyes." In the mausoleum. In the mausoleum, exactly. And it was it was again it was a contemporary information thing. In other words, it was a voice that we had no idea what that meant until we asked somebody and found out. And you know, this voice says " plastic eyes," and then we go to the mortician and ask, you know, does " plastic eyes" mean anything to you? He's like, " Yeah, well, we put plastic eyes in the bodies." I mean, something we would never have known.
+Yeah, well, that's the again more questions. That's one of the voices that we had got. I think honestly, out of all the voices we've recorded, one of the most disturbing that we ever recorded was a voice that said " plastic eyes." In the mausoleum. In the mausoleum, exactly. And it was it was again it was a contemporary information thing. In other words, it was a voice that we had no idea what that meant until we asked somebody and found out. And you know, this voice says " plastic eyes," and then we go to the mortician and ask, you know, does " plastic eyes" mean anything to you? He's like, "Yeah, well, we put plastic eyes in the bodies." I mean, something we would never have known.
 
 [01:27:50] Art Bell:  
 I didn't even know that. Is that standard practice?
@@ -1140,7 +1140,7 @@ How do you know it's attached to her?
 Do you want to explain that?
 
 [01:30:14] Jimmy Chunga:  
-I just. I don't know if I should. You know, I'll be as vague as I can without violating the privacy of the family. The father of the family suffered a violent death. Was found out on the street with a bullet in his head. Police ruled it a suicide. They don't feel it's a suicide. They said he had, you know, no pun intended. He had some personal demons, and shortly after his death, that's when the paranormal problems started happening with the family. They thought it was attached to the house they were in, so they moved, and it kept happening. And now they're in a new location. The kids are, you know, this this the daughter of the man who was killed. She has her own children now, and they're all mortified in this house. I have two hours of interviews of these people just sobbing and begging for help. And you know, Brendan was in the the master bedroom of you know where this woman sleeps, and had objects thrown at him. We have, and this is the the real giveaway here. Brendan, who you've known for years, Art, came to me and said, " I want to get the hell out of here."
+I just. I don't know if I should. You know, I'll be as vague as I can without violating the privacy of the family. The father of the family suffered a violent death. Was found out on the street with a bullet in his head. Police ruled it a suicide. They don't feel it's a suicide. They said he had, you know, no pun intended. He had some personal demons, and shortly after his death, that's when the paranormal problems started happening with the family. They thought it was attached to the house they were in, so they moved, and it kept happening. And now they're in a new location. The kids are, you know, this this the daughter of the man who was killed. She has her own children now, and they're all mortified in this house. I have two hours of interviews of these people just sobbing and begging for help. And you know, Brendan was in the the master bedroom of you know where this woman sleeps, and had objects thrown at him. We have, and this is the the real giveaway here. Brendan, who you've known for years, Art, came to me and said, "I want to get the hell out of here."
 
 [01:31:24] Brendan Cook:  
 I did, and here here's the reason because Art and we've talked about this, and we can talk about later. EVP is not normally heard at the time. I mean, it's not when you record this. It's not normally heard. You go back and you listen. Recorded on
@@ -1173,7 +1173,7 @@ That's Latin
 For " I will not serve," which that absolutely you know I the
 
 [01:32:38] Jimmy Chunga:  
-You talk about you talk about hearing EVP in different languages. We become really terrified when you start hearing EVP in Latin, which is you know a dead language. People don't know it, especially in the United States, and you know unless you're a devout Catholic, you don't really know much of it at all, and you know when we've got this skeptic in our group that comes running to me and says, " Hey, we got to get the hell out of here," because you know. And Brendan, the term for people who don't know, " I will not serve," was said by was said by what? I will not serve in Latin was said. Who our angel? I'm. Well, it was said. It was said by Satan.
+You talk about you talk about hearing EVP in different languages. We become really terrified when you start hearing EVP in Latin, which is you know a dead language. People don't know it, especially in the United States, and you know unless you're a devout Catholic, you don't really know much of it at all, and you know when we've got this skeptic in our group that comes running to me and says, "Hey, we got to get the hell out of here," because you know. And Brendan, the term for people who don't know, "I will not serve," was said by was said by what? I will not serve in Latin was said. Who our angel? I'm. Well, it was said. It was said by Satan.
 
 [01:33:25] Brendan Cook:  
 Well, yeah. Oh, yeah. I'm sorry.
@@ -1305,7 +1305,7 @@ They don't. They don't hear the demon speaking. As the little boy doesn't hear i
 Yeah. When this happened, I mean, it's it goes back to what we were saying about EVP. They're not hearing any of this. And then, can you imagine what a shock that is to go back and hear it?
 
 [01:43:53] Jimmy Chunga:  
-And the little boy says, " You know, I saw something move on the screen, but it's not there anymore." As the EVP is coming. Well,
+And the little boy says, "You know, I saw something move on the screen, but it's not there anymore." As the EVP is coming. Well,
 
 [01:44:04] Art Bell:  
 You know, I don't like anything that says I watch you sleep.
@@ -1371,13 +1371,13 @@ Yeah, I know, right? So, and this is one of the. Aside from a couple of the voic
 Right?
 
 [01:46:33] Brendan Cook:  
-And you're going to hear my wife say, " Did you just pull down the blanket?" And Barbara says, " No." And then you're going to hear this little child say, " I did." And then yeah, my wife says, " Did you just feel like a tug?" And Barbara says, " No."
+And you're going to hear my wife say, "Did you just pull down the blanket?" And Barbara says, "No." And then you're going to hear this little child say, "I did." And then yeah, my wife says, "Did you just feel like a tug?" And Barbara says, "No."
 
 [01:46:54] Art Bell:  
 All right, no children anywhere around, right?
 
 [01:46:57] Brendan Cook:  
-No cemetery in the middle of the night. Well, it's not even the cemetery in the middle of the night. This is a cemetery in the middle of the night in the middle of December. So again, that's why she's saying, " Did you pull down the blanket?" Because we used to go out into cemeteries and have blankets wrapped around us. It was you know. That's that's what he had to do.
+No cemetery in the middle of the night. Well, it's not even the cemetery in the middle of the night. This is a cemetery in the middle of the night in the middle of December. So again, that's why she's saying, "Did you pull down the blanket?" Because we used to go out into cemeteries and have blankets wrapped around us. It was you know. That's that's what he had to do.
 
 [01:47:17] Art Bell:  
 I'd want that too. All right, here it comes.
@@ -1524,7 +1524,7 @@ Got it.
 All right, we have a lot of territory to cover. So number nine.
 
 [01:53:28] Brendan Cook:  
-Okay, so this is another one that was sent to us. If you're ever aware of a book, I can't remember the guy's name who wrote it. It was called " Phone Calls from the Dead," and it was documenting phenomena where relatives would call their, you know, their family after they passed on.
+Okay, so this is another one that was sent to us. If you're ever aware of a book, I can't remember the guy's name who wrote it. It was called "Phone Calls from the Dead," and it was documenting phenomena where relatives would call their, you know, their family after they passed on.
 
 [01:53:52] Art Bell:  
 Right,
@@ -1599,7 +1599,7 @@ It's a it's a little bit different than Buzz and Woody jumping back in the toy b
 A little bit. Little scary. Glad it's late at night. All right, number ten.
 
 [01:56:23] Jimmy Chunga:  
-There's a there's a location that's in that's in Salt Lake City. You know, settled by Mormon pioneers. We have this big, this big. You know, I don't I don't want to call it a. It's a park. It's a state park where historical buildings and you know artifacts of the era are kind of on display. It's called This Is the Place State Park. The reason it's called This Is the Place is because when the leader of the Mormons at the time, a guy by the name of Brigham Young, who the University, you know BYU, he was the prophet of the Mormon Church. He came down through the mountains with hand carts and wagons and looked over the Salt Lake Valley and said, " This is the place." So that's why they call this this area, this park. This is the place, State Park. You're going to hear Brendan in one of the buildings. Which, by the way, the place is just incredibly active and very, very haunted, both by good and bad. There's a lot of really very dark and kind of yicky stuff that we've encountered there, which is strange because it's actually a religious park. But Brendan is having some trouble in this EVP. You'll hear Brendan struggling with his radio, which is a common occurrence there. There's a lot of energy drains there, a lot of drains on batteries and equipment. And you'll hear Brendan say, " You know, does this radio work?" Is this? You'll hear him kind of messing with it. Does radio work?
+There's a there's a location that's in that's in Salt Lake City. You know, settled by Mormon pioneers. We have this big, this big. You know, I don't I don't want to call it a. It's a park. It's a state park where historical buildings and you know artifacts of the era are kind of on display. It's called This Is the Place State Park. The reason it's called This Is the Place is because when the leader of the Mormons at the time, a guy by the name of Brigham Young, who the University, you know BYU, he was the prophet of the Mormon Church. He came down through the mountains with hand carts and wagons and looked over the Salt Lake Valley and said, "This is the place." So that's why they call this this area, this park. This is the place, State Park. You're going to hear Brendan in one of the buildings. Which, by the way, the place is just incredibly active and very, very haunted, both by good and bad. There's a lot of really very dark and kind of yicky stuff that we've encountered there, which is strange because it's actually a religious park. But Brendan is having some trouble in this EVP. You'll hear Brendan struggling with his radio, which is a common occurrence there. There's a lot of energy drains there, a lot of drains on batteries and equipment. And you'll hear Brendan say, "You know, does this radio work?" Is this? You'll hear him kind of messing with it. Does radio work?
 
 [01:57:42] Brendan Cook:  
 To be fair, I mean, this was me because it's such a huge place, we had to have radios. So I was trying to radio people constantly. And there's actually an EVP that precedes this that we didn't bring tonight. That I mean, you hear it's like a two-minute-long clip of me just having trouble with this,
@@ -1611,7 +1611,7 @@ Right?
 And then this one is kind of right after, and it's like it's the rubbing salt in the wound kind of thing where it's just completely mocking me.
 
 [01:58:12] Jimmy Chunga:  
-Yeah, you hear you hear a voice say, " I don't like you." It's messing with Brendan's radio intentionally because the spirit that was inhabiting this area did not like the fact that Brendan was there.
+Yeah, you hear you hear a voice say, "I don't like you." It's messing with Brendan's radio intentionally because the spirit that was inhabiting this area did not like the fact that Brendan was there.
 
 [01:58:23] Art Bell:  
 Here it comes, number ten.
@@ -1689,7 +1689,7 @@ Is this the-is this the one with the little boy? The little boy here. This is th
 Describe it, please.
 
 [02:01:57] Brendan Cook:  
-Well, it was-we're in this house, and you know, morticians, believe it or not, actually make a lot of money, so they afford really nice houses. So this guy's house is like a four-level, you know, magnificent house, and when we went in there, there was only four of us, and we each took one of the levels. So we had somebody in the basement, somebody second floor, somebody third, somebody fourth. I was on the floor with the huge living room and the fireplace, and right over the fireplace in this living room was this gigantic wall mirror. I mean, it covered the entire wall. And I remember walking in there, and this is another analog one. I mean, because this was 2003, I think. I remember walking into this room and just seeing this mirror and being kind of in awe of it. And you're going to hear me say, " Is anyone here?" You know, again, the standard question. and then all of a sudden you're going to hear a boy say, " I'm a good boy," which later we found out most people think he says, " I'm Gabe." And then at that point, I see him like running behind me. There's no kids in this house. There's none. There, we tell everybody on every investigation, you do, you can't have anybody under 18 to be with us.
+Well, it was-we're in this house, and you know, morticians, believe it or not, actually make a lot of money, so they afford really nice houses. So this guy's house is like a four-level, you know, magnificent house, and when we went in there, there was only four of us, and we each took one of the levels. So we had somebody in the basement, somebody second floor, somebody third, somebody fourth. I was on the floor with the huge living room and the fireplace, and right over the fireplace in this living room was this gigantic wall mirror. I mean, it covered the entire wall. And I remember walking in there, and this is another analog one. I mean, because this was 2003, I think. I remember walking into this room and just seeing this mirror and being kind of in awe of it. And you're going to hear me say, "Is anyone here?" You know, again, the standard question. and then all of a sudden you're going to hear a boy say, "I'm a good boy," which later we found out most people think he says, "I'm Gabe." And then at that point, I see him like running behind me. There's no kids in this house. There's none. There, we tell everybody on every investigation, you do, you can't have anybody under 18 to be with us.
 
 [02:03:27] Art Bell:  
 Right. Right.
@@ -1797,7 +1797,7 @@ Have you ever come to the point where you said, "That's it, no more. I'm not doi
 Not yet, but I've been close.
 
 [02:06:03] Jimmy Chunga:  
-It was, you know, when we were at that that private home, when we got, you know, audible EVP of, of, you know, something speaking Latin and throwing things at us. That was the only time in, you know, since 1999 where Brendan has actually come to me and said, " Look, I can't. We got to get out of here. I can't do this."
+It was, you know, when we were at that that private home, when we got, you know, audible EVP of, of, you know, something speaking Latin and throwing things at us. That was the only time in, you know, since 1999 where Brendan has actually come to me and said, "Look, I can't. We got to get out of here. I can't do this."
 
 [02:06:21] Brendan Cook:  
 I did. I mean, I forced everybody to leave. I mean-
@@ -1929,7 +1929,7 @@ See, that's going to discourage people, and maybe it should.
 It should. It should.
 
 [02:12:07] Brendan Cook:  
-Well, look, because I mean, it makes you think: Is this something I want to do? I mean, we again, this is show and tell. We're not proving anything to anybody. We just want to present what we have. If you question it, we say, " Go out and do it." But realize, if you go out and do it, I mean,
+Well, look, because I mean, it makes you think: Is this something I want to do? I mean, we again, this is show and tell. We're not proving anything to anybody. We just want to present what we have. If you question it, we say, "Go out and do it." But realize, if you go out and do it, I mean,
 
 [02:12:24] Art Bell:  
 You're inviting. It's like an. It's like an invitation.
@@ -1950,7 +1950,7 @@ Yeah,
 Exactly.
 
 [02:12:48] Jimmy Chunga:  
-It is. You know, I had a woman ask me just a couple of days ago, " What's the difference between using a Ouija board and using a digital recorder, or what's the difference between using a spirit box and using a Ouija board?" You know, my only answer is that a lot of people will say none. I say that the difference is is that you know, operating a Ouija board, the theory behind it is is that you know, an entity has to inhabit your body in order to move, you know, the the piece around the board.
+It is. You know, I had a woman ask me just a couple of days ago, "What's the difference between using a Ouija board and using a digital recorder, or what's the difference between using a spirit box and using a Ouija board?" You know, my only answer is that a lot of people will say none. I say that the difference is is that you know, operating a Ouija board, the theory behind it is is that you know, an entity has to inhabit your body in order to move, you know, the the piece around the board.
 
 [02:13:15] Art Bell:  
 Good point.
@@ -2028,7 +2028,7 @@ Wanna take a ride? To call Dark Matter with Art Bell and be part of the Sirius X
 Very large signal is certainly correct. Hi everybody across the Americas. Great to be here. You're hearing voices from the other side. This is the GIS, the Ghost Investigators Society. They've been with me for years. Haven't been around for some time. We're just laying it out for you. These are recorded on digital recorders for the most part, with microphones and nobody around, so that there's no mistaking what's being recorded. All right, gentlemen, welcome back. I blew right through a break. I got so interested. Here we are, and we're going Victorian, I guess, huh?
 
 [02:20:26] Brendan Cook:  
-Absolutely. Yeah. Well, when I say Victorian, it's an old, you know, Victorian mansion or like late eighteen hundreds style architecture. And we have done this location, I would say, twenty times at least. This is one of the weirdest voices we've got, and it's simply because, again, the context of What I'm saying and what the voice says, but you're going to hear me say, " Are you by yourself? How big are you?" And then a voice says, " She knows you're alone," which I was at the time.
+Absolutely. Yeah. Well, when I say Victorian, it's an old, you know, Victorian mansion or like late eighteen hundreds style architecture. And we have done this location, I would say, twenty times at least. This is one of the weirdest voices we've got, and it's simply because, again, the context of What I'm saying and what the voice says, but you're going to hear me say, "Are you by yourself? How big are you?" And then a voice says, "She knows you're alone," which I was at the time.
 
 [02:21:17] Art Bell:  
 Any idea or thoughts or guesses about who she might be?
@@ -2106,7 +2106,7 @@ Absolutely.
 Yeah. So this is me tagging this.
 
 [02:26:23] Jimmy Chunga:  
-And again, because you know there there is something very very dark, both Brendan and I have had some pretty malicious and malevolent run-ins at this place, and you'll clearly hear a very dark and deep voice say, " Get out." It's that classic haunted voice, you know.
+And again, because you know there there is something very very dark, both Brendan and I have had some pretty malicious and malevolent run-ins at this place, and you'll clearly hear a very dark and deep voice say, "Get out." It's that classic haunted voice, you know.
 
 [02:26:45] Art Bell:  
 All right, here it comes.
@@ -2292,7 +2292,7 @@ You can hear, you know, you know, random cars passing in the back, and then this
 What is it we're going to hear?
 
 [02:38:56] Jimmy Chunga:  
-It's the boy. There is no tactful way to say this. It is the drowning of a little boy, and the voice sounds eerily similar to the EVP that you just heard. It's if you listen carefully, you can hear two adults, what sounds like a a male and a female to me, and you'll hear a little boy repeating over and over and over again, " I can't breathe, I can't breathe." You'll hear splashing around, banging on the side of the tub, and then you'll hear a woman say, " He can't breathe," and then a man in a very dark, foreboding, very evil voice, you know, say, " He can't breathe," and then you'll hear a very deep thud, and everything goes silent.
+It's the boy. There is no tactful way to say this. It is the drowning of a little boy, and the voice sounds eerily similar to the EVP that you just heard. It's if you listen carefully, you can hear two adults, what sounds like a a male and a female to me, and you'll hear a little boy repeating over and over and over again, "I can't breathe, I can't breathe." You'll hear splashing around, banging on the side of the tub, and then you'll hear a woman say, "He can't breathe," and then a man in a very dark, foreboding, very evil voice, you know, say, "He can't breathe," and then you'll hear a very deep thud, and everything goes silent.
 
 [02:39:44] Art Bell:  
 There it is. I'm not going to play that one again. I, you know, the hearing the voices was very difficult. There was hum in that recording, yeah, which is too bad. Clearly, though, the water that was easy to hear.
@@ -2397,7 +2397,7 @@ Kind of thing. Yeah.
 All right, I want to turn the audience loose on you two, but we've got one more here, and then a quick break, and then we'll go to the phones. So, number twenty-one, the last one we've got tonight.
 
 [02:46:35] Brendan Cook:  
-Okay, so this is a private residence, and we had to say this is a private residence. So I can't even tell you where it's at because, yeah, we were kind of forced to. But it's one of my again standard questions that I ask when I go out. I'm just saying, how old are you? And then this woman says, " He's so little."
+Okay, so this is a private residence, and we had to say this is a private residence. So I can't even tell you where it's at because, yeah, we were kind of forced to. But it's one of my again standard questions that I ask when I go out. I'm just saying, how old are you? And then this woman says, "He's so little."
 
 [02:47:05] Art Bell:  
 Here it is.
@@ -2469,7 +2469,7 @@ That's the point. It's how do you explain it?
 How can you not hear?
 
 [02:52:31] Brendan Cook:  
-Look at like the hundreds of people that have done it, and just say, " Okay, well, I didn't think this existed." And
+Look at like the hundreds of people that have done it, and just say, "Okay, well, I didn't think this existed." And
 
 [02:52:42] Art Bell:  
 I think the best answer, really, for you know, for those who are skeptical, I say, go get yourself a recorder.
@@ -2543,7 +2543,7 @@ The voices are what they are. Caller, thank you. The voices are what they are. A
 Go try it. Yeah.
 
 [02:56:36] Art Bell:  
-Absolutely, go try it for yourself. Now we've done that in times past, and inevitably I get all these people coming back to me in email, sending me EVPs, telling me, " Oh yeah, people don't realize this goes back to the beginning of sound, to Alexander Graham Bell, and on from there."
+Absolutely, go try it for yourself. Now we've done that in times past, and inevitably I get all these people coming back to me in email, sending me EVPs, telling me, "Oh yeah, people don't realize this goes back to the beginning of sound, to Alexander Graham Bell, and on from there."
 
 [02:56:57] Brendan Cook:  
 Kind of like what we said before, where you know people say, " Well, you're skeptical," and hey, you know, we tell them go try it, and then they say, " Well, you guys have some kind of companionship or partnership with Sony, or and that's why you're telling us to go try it because then we're going to go out and buy a Sony recorder, and we're going to, you know, you it's you can't win, and we don't want people to...
@@ -2611,7 +2611,7 @@ Forgot the voice. Hello.
 Yes.
 
 [03:01:14] Caller 3 (Ernesto):  
-Hello. I'm so sorry about, but it's from Bluetooth. Okay. And. Sorry. And so what happened was I had said some remark, and that was very strange because also it was in a way responding to my remark, it was something like we had just moved into that new house, and I had said, " Oh, maybe things will be okay now." And at that moment, I was looking out a window, and a voice, very large whisper that was demonic a bit, said, " What makes you think you're okay?" Like that. And at the beginning, part of that sense happened. I thought it was my sister, so I was turning back toward her, but I thought it was so odd. And as I looked at her, I noticed she was turning toward me in the same way, with the same look on her face. Like, what is that? And it was between us. So we even tested it after that, and she kept replaying the same song five seconds, ten seconds before, but it never had a voice. It was really strange.
+Hello. I'm so sorry about, but it's from Bluetooth. Okay. And. Sorry. And so what happened was I had said some remark, and that was very strange because also it was in a way responding to my remark, it was something like we had just moved into that new house, and I had said, "Oh, maybe things will be okay now." And at that moment, I was looking out a window, and a voice, very large whisper that was demonic a bit, said, "What makes you think you're okay?" Like that. And at the beginning, part of that sense happened. I thought it was my sister, so I was turning back toward her, but I thought it was so odd. And as I looked at her, I noticed she was turning toward me in the same way, with the same look on her face. Like, what is that? And it was between us. So we even tested it after that, and she kept replaying the same song five seconds, ten seconds before, but it never had a voice. It was really strange.
 
 [03:02:20] Art Bell:  
 Boy, do I appreciate that story. That's that's pretty wild. Well, it
@@ -2670,7 +2670,7 @@ How could they? Yeah, that's
 How I that's how I started this. Was
 
 [03:05:12] Jimmy Chunga:  
-You know one thing that I've worked really hard on, Art, is teaching Brendan. You know, it's you know to answer this guy's question. Yes, you can get it back. You can get it back very very easily. And one of the things that that I want to try and just kind of really really impress upon people is that you know if you think that you don't have the ability to do this, first of all, everybody does. Some people have more ability, or they're more in tune and can do it easier. But you know, go back to Marlon Perkins' Wild Kingdom, or watching you know animals in the wild on on National Geographic or something. Have you ever noticed how you'll have a pack of you know impala or antelope and they'll all bolt and dart at the same time? Sure. And and you you know as mammals we're we're on this earth as mammals as animals, just like you know everything else in the in the kingdom, and we're blessed, or we are genetically imbued, whatever you want to call it, with certain sensitivities and certain instincts that we arrogantly devolve as we age. And those sensitivities can very easily come back. And I have found that the more investigating you do, the more in tune you become with the spirit world, and the easier it becomes over time to to feel this stuff. And even Brendan, you know, the guy who I've seen objects thrown at him, I've seen things hit him in the head, lights, and you know, I've seen attacks on this man, and Brendan will dismiss it as though it's nothing. Even he, the eternal skeptic, is starting to come around and come to me and say, " You know what? I'm really feeling uncomfortable. You know, what is this that I'm feeling?"
+You know one thing that I've worked really hard on, Art, is teaching Brendan. You know, it's you know to answer this guy's question. Yes, you can get it back. You can get it back very very easily. And one of the things that that I want to try and just kind of really really impress upon people is that you know if you think that you don't have the ability to do this, first of all, everybody does. Some people have more ability, or they're more in tune and can do it easier. But you know, go back to Marlon Perkins' Wild Kingdom, or watching you know animals in the wild on on National Geographic or something. Have you ever noticed how you'll have a pack of you know impala or antelope and they'll all bolt and dart at the same time? Sure. And and you you know as mammals we're we're on this earth as mammals as animals, just like you know everything else in the in the kingdom, and we're blessed, or we are genetically imbued, whatever you want to call it, with certain sensitivities and certain instincts that we arrogantly devolve as we age. And those sensitivities can very easily come back. And I have found that the more investigating you do, the more in tune you become with the spirit world, and the easier it becomes over time to to feel this stuff. And even Brendan, you know, the guy who I've seen objects thrown at him, I've seen things hit him in the head, lights, and you know, I've seen attacks on this man, and Brendan will dismiss it as though it's nothing. Even he, the eternal skeptic, is starting to come around and come to me and say, "You know what? I'm really feeling uncomfortable. You know, what is this that I'm feeling?"
 
 [03:06:57] Art Bell:  
 We've got people to talk to. Dark matter, you're on the air with the GIS. Hi.
@@ -2876,7 +2876,7 @@ Well, and here's the thing: it's not even so much us. I mean, I wouldn't I would
 We'd actually encourage it. Yeah,
 
 [03:15:01] Brendan Cook:  
-It's. I mean, we got to a point where there was one location that we had done originally. The owner had said, " Okay, you know what? Talk about it. Go ahead, promote it. Whatever it is."
+It's. I mean, we got to a point where there was one location that we had done originally. The owner had said, "Okay, you know what? Talk about it. Go ahead, promote it. Whatever it is."
 
 [03:15:14] Unknown Speaker 12:  
 Right.
