@@ -1474,7 +1474,7 @@ Certainly.
 [01:58:50] Art Bell:  
 Good. That's exactly what we'll do then in the hour coming up. Joshua P. Warren is my guest, and we're talking about the other side, paranormal. I'm Art Bell, and this is Coast to Coast AM. Good morning.
 
-[01:59:40] Ross Mitchell:  
+[01:59:40] Ross Mitchell (recording):  
 825-5033. First-time callers may reach Art at 1-775-727-1222, and the Wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:00:07] Art Bell:  
@@ -1711,7 +1711,7 @@ I've heard of it.
 [02:16:48] Art Bell:  
 Yes. And they've done a lot of infrared research. They have a ranch that they purchased where a lot of paranormal type things were going on. And they witnessed with infrared equipment and night vision, they witnessed a portal opening. Now I'm talking about legitimate scientists who are out doing the kind of research you do, they witnessed a portal opening, and a creature coming through it, and then the portal closing again. And that was just one of the paranormal things they documented at this ranch out here. Actually, we don't identify specifically where the ranch is. I'm Art Bell, and we'll continue with Joshua Warren in just a moment from the High Desert. This is Coast to Coast AM.
 
-[02:18:27] Ross Mitchell:  
+[02:18:27] Ross Mitchell (recording):  
 800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the Wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:19:18] Art Bell:  
