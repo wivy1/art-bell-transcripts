@@ -87,7 +87,7 @@ Right? John Goulette.
 John Goulette, Dwayne Smith, who always gets confused with my brother Duane. It's a different spelling of Dwayne, but and then there was Steve Pierce and Allen Dalis.
 
 [00:11:13] Art Bell:  
-Okay. I'm going to go to the movie for this, and I know the movie probably got an awful lot of stuff wrong, but there's something I want to ask about, and that is, well, you know what? I shouldn't ask about that yet. It tells the story as I suppose Mike might have told it that night. The movie is it close enough for comfort, or is it far away from what actually occurred?
+Okay. I'm going to go to the movie for this, and I know the movie probably got an awful lot of stuff wrong, but there's something I want to ask about, and that is, well, you know what? I shouldn't ask about that yet. Tell the story as I suppose Mike might have told it that night. The movie is it close enough for comfort, or is it far away from what actually occurred?
 
 [00:11:45] Travis Walton:  
 Well, you know, anytime Hollywood tells a real life story, they've got to simplify and abbreviate and sort of symbolize things because you're telling in 90 minutes something that spanned years.
@@ -555,10 +555,10 @@ What do you mean? What star pattern?
 There was a yeah. This room was darkened and had points of light. Now, whether it was a planetarium-like projection or some viewing method of where it was actually at in real time, I don't know. But you know, it was very disorienting to have this pattern move.
 
 [00:50:06] Art Bell:  
-Isn't that interesting? I don't recall hearing this before. As far
+Isn't that interesting? I don't recall hearing this before.
 
 [00:50:10] Travis Walton:  
-Might have been, you know, like a just a map that was moving. But when your sole points of reference are these points of light, it's kind of-I was already unsteady on my feet, so I decided to quit messing with that. And in hindsight, what if it was actually moving where the craft was? You know, turning it upside down or something could crash it or something. I don't know.
+Well, it might have been, you know, like just a map that was moving. But when your sole points of reference are these points of light, it's kind of-I was already unsteady on my feet, so I decided to quit messing with that. And in hindsight, what if it was actually moving where the craft was? You know, turning it upside down or something could crash it or something. I don't know.
 
 [00:50:35] Art Bell:  
 All right. Anyway, one quick question before we go on, and that is, you know, from the moment you woke up, Travis, did you have any sense at all of how much time had passed, or whether a lot of time had passed while you were?
@@ -1292,7 +1292,7 @@ Hi, how you doing?
 Very well.
 
 [01:52:58] Caller 10 (Chris):  
-Hi, good. I was calling up. Thank you for having me on. It's an honor to be on. Don, you described, you know, that on the movie Fire in the Sky that the craft wasn't what it looked like. He said, but I had my own encounter. I don't get into that, but the one we did, we had an encounter with the craft had a huge glass dome on top of it. Did you happen to notice if there was a huge glass dome on top of the craft that you seen? You know, you see so many.
+Hi, good. I was calling up. Thank you for having me on. It's an honor to be on. Don, you described, you know, that on the movie Fire in the Sky that the craft wasn't what it looked like. He said, but I had my own encounter. I won't get into that, but the one we did, we had an encounter with the craft had a huge glass dome on top of it. Did you happen to notice if there was a huge glass dome on top of the craft that you seen? You know, you see so many.
 
 [01:53:33] Travis Walton:  
 There was a dome on top. There was a dome on top, but I did not look out from it from the inside. I never got to that part of the craft, but it did have a dome on top.
@@ -1424,7 +1424,7 @@ You cause us a lot of sleepless nights in a good way, you know.
 Well, thank you. Where are you?
 
 [02:05:59] Caller 14 (Nathan):  
-My question was, like, do you think the ETs that you saw are kind of like, you know, like a like robots or biologically programmed, you know, like you know, like if we see an ant hill, we send cameras down there, or you know what I mean? Do you think they're like a way to communicate, a bridge? Like if they're like fourth dimensional beings, you know, do you think that's a way they communicate with us?
+My question was, like, do you think the ETs that you saw are kind of like, you know, like a like robots or biologically programmed, you know, like you know, like if we see an ant hill, we send cameras down there, or you know what I mean? Do you think they're like a way to communicate, a bridge? Like if they're like fourth dimensional beings, you know, do you think that's a way to communicate with us?
 
 [02:06:33] Travis Walton:  
 Well, you know, using Occam's razor, I see that no necessity for that. I, you know, if an advanced civilization could create a being that could stand in for an organic being to resemble in every way a living, breathing thing. It would be undetectable, so there would have been no way that I could have seen such a creation. But I also don't see the necessity of it. I think with their kind of technology, it's not that big of a leap to come here. It's just that they're being very circumspect out of you know respect for our level of development.
@@ -1669,7 +1669,7 @@ Well, thank you, Art and Travis. It's a great show tonight.
 Thank you.
 
 [02:26:39] Caller 18 (Claude):  
-I can just tell you one thing, Travis, is that people who have never seen a UFO themselves are going to be deniers. But as for myself, the UFO I saw, or should I say, UFOs, two of them were no more than 50 and six or 60 feet away from me in my backyard of my house in Gurley, Alabama. So I pretty much believe what you're telling me.
+I can just tell you one thing, Travis, is that people who have never seen a UFO themselves are going to be deniers. But as for myself, the UFO I saw, or should I say, UFOs, two of them were no more than 50 or 60 feet away from me in my backyard of my house in Gurley, Alabama. So I pretty much believe what you're telling me.
 
 [02:27:02] Art Bell:  
 Yeah, once you've seen it, changes your life. Simple as that.
@@ -1783,7 +1783,7 @@ All right. First, my apologies to the previous caller. That you know, I'm just s
 All right. Several people wanting to confirm you were taken aboard one craft and returned to Earth, or returned to the ground, whatever the case may be, on a second craft. In your opinion, right?
 
 [02:32:01] Travis Walton:  
-Yeah, of a different configuration. The more rounded, more polished one is the one that brought me back, and I did see two, possibly three of those in that big hangar-like. Was a larger craft or a building, he was pulling me along pretty rapidly. I was having a lot of trouble just keeping my footing, and he was in quite a bit of hurry. And it might have been for my own benefit that there was it was kind of a medical emergency, rather than trying to keep me from seeing too much.
+Yeah, of a different configuration. The more rounded, more polished one is the one that brought me back, and I did see two, possibly three of those in that big hangar-like structure, whether it was a larger craft or a building. he was pulling me along pretty rapidly. I was having a lot of trouble just keeping my footing, and he was in quite a bit of hurry. And it might have been for my own benefit that there was it was kind of a medical emergency, rather than trying to keep me from seeing too much.
 
 [02:32:41] Art Bell:  
 Got it. All right, we're coming toward the end. Sushi dog or somebody like that. You're on Skype and on the air. Hi.
