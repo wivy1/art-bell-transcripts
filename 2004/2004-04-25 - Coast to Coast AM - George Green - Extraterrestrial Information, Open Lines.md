@@ -5,7 +5,7 @@
 **Topics:** Extraterrestrial Information, Open Lines  
 
 [00:00:28] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening, good afternoon, good morning, whatever the case may be, in whatever time zone you're in. Very prolific out there, those time zones, and we cover every single one with this program, one way or the other. It's called Coast to Coast AM. 'Tis my honor to be here with you on a Sunday night, Monday morning. Now, my webcam tonight. Yeah, I'm not going to tell you too much about this. I'm going to let you tell me what it is because I don't know. It was sent to me. Here's the only thing I'll say. It came from south of the border. That's your only hint. And actually, that's not much of one. Randy in Los Angeles, California, who looked at the webcam before the show began, and I said, " Holy hell, Art! What the hell is that on your webcam? A chupacabra? A species unknown? My God, it almost looks like my mother-in-law." I don't know, Randy. I really don't know. So out there in the audience will be some expert in and immediately look at this god-forsaken thing. And it was pointed out to me that it had neck drippings the other day on AM radio. And so I said, " Well, I'll put it up for the audience, let them see if they can figure out what in God's name that is." Anyway, `coasttocoastam.com`, and then up the upper left-hand side, you'll see the webcam. Be my guest or not. I mean, it's a little. I'll warn you ahead of time. A little gruesome, perhaps. What the hell is- All right, we'll look briefly at the news and then we'll zoom into open lines. That's what I want to do. Open lines tonight. Not enough, never enough time for open lines. George Green in the next hour. Mr. Green was taken by ETs, and oh, he's it's gonna be a pretty interesting interview, I suspect. The U.S. military has extended a ceasefire in Fallujah for at least two more days, backing down from warnings of an all-out Marine assault and announcing that American and Iraqi forces will begin joint patrols in the city. That's going to be pretty dangerous. The patrols to begin as early as Tuesday. How'd you like to be the first cop? Okay, out you go. Fallujah officials will announce in the city that anyone seen carrying any kind of weapon is going to be considered to be hostile. Abortion rights supporters marched in the hundreds of thousands, a lot of them, galvanized by what they see as an erosion of reproductive freedoms under President Bush and foreign policies that hurt women worldwide. Among the clamor of an election year, the throng of demonstrators flooded the National Mall. Their target: Bush-like-minded officials in federal and state government and religious conservatives in general. China's most powerful legislative committee ruled Monday Hong Kong will not have direct elections for its leader in 2007, crushing any hopes in the Chinese territory for a quick move toward full democracy. Oh, good luck! You just had to know in Hong Kong that it wasn't going to go the way they had hoped. Michael Jackson apparently not going the way he hoped either. He is replacing his high-profile attorneys with more high-profile attorneys. Governor Mitt Romney's top legal counsel told the state justices of the peace Sunday to resign. This is all in Massachusetts. If they're unwilling to preside over same-sex marriages beginning next month, Daniel Winslow said Romney expects the justices to comply with the law, even though the Republican governor opposes gay marriage and has sought to delay its court-ordered legalization beginning on the 17th of May, and if you're driving, U.S. gas prices have gone up an average of another three cents in the past two weeks. This is despite the strength of production. There are high crude oil prices. Indeed, it looks like they're going to keep going up. Boy, oh boy. Oh, and yes, I did run into that New York Times article. This is extremely interesting with reference to the day after tomorrow movie set to open May 28th. In a moment, absolutely remarkable. Here it is. We're right in the middle of talking about this story yesterday when this broke from the New York Times headline: NASA curbs comments on ice age disaster movie. Urgent HQ direction began a message mailed April 1st. Boy, is it that important? It really did say that urgent HQ direction, headquarters direction. April 1st to dozens of scientists and officials at NASA's Goddard Space Flight Center in Greenbelt, Maryland. It was not alert, an alert about an incoming asteroid, a problem with, God help us, the space station, or even a solar storm. It was a warning about a movie. The day after tomorrow, a $125 million disaster film set to open May 28th. Global warming from accumulating smokestack and tailpipe gases disrupts warm ocean currents and sets off an instant ice age. Few climate experts think such prospect is likely, especially in the near future. But the prospect that moviegoers will be alarmed enough to blame the Bush administration for inattention to climate change has stirred alarm at the space agency. Say the scientists. " Quote: No one from NASA is to do interviews or otherwise comment on anything having to do with the film," said the April 1st message, which was sent by Goddard's top press officer. Any news media wanting to discuss science fiction versus science fact about climate change is going to need to seek comment from individuals or organizations not associated with NASA. Copies of the message and the one from NASA headquarters to which it refers were provided to the New York Times by a senior NASA scientist, who said he resented attempts to muzzle climate researchers. The word he used was muzzle. Last week, however, NASA appeared to relax its stand on discussing the movie, though she did not disavow the email. Gretchen Cook-Anderson, a spokeswoman at NASA headquarters, said on Thursday the agency would make scientists available now. Suddenly, to discuss issues raised by the film, we've decided to not proactively speak out on anything related to the movie," said G. But when asked why, we can certainly provide some of our experts to answer questions about the validity of the science. Well, well, okay then. Gretchen, is it? Is that her name? Gretchen, we'll send me an expert the day after tomorrow. A 20th Century Fox film is directed by Roland Emmerich, whose Independence Day in 1996 depicted an alien invasion of Earth and included such memorable special effects as the White House exploding in flames. But that didn't bother them. My God, the White House goes up! I remember it was spectacular. Little teeny weeny pieces of the White House float, just blasted all over the place, and they didn't get the feathers ruffled about that at all. But the new movie script contains a host of politically uncomfortable situations. For example, the president's motorcade is flash frozen. The vice president, who scoffs at warnings even as chaos erupts, resembles Dick Cheney. The humbled United States has to end up pleading with Mexico to allow masses of American refugees fleeing the ice to cross their border. Initial efforts by NASA headquarters to limit comments angered some government researchers. It's just another attempt to play down anything that might lead to the conclusion that something must be done about global warming, said one federal climate scientist. He, like a half dozen government employees interviewed on the subject, said he could speak only on condition of anonymity because of standing orders not to say a word. Along with its direct criticisms of a Bush-like administration, the movie also could draw attention to a proposed Bush budget cut. The lead character played by Dennis Quaid is a paleoclimatologist, an investigator of past climate shifts, right? For the National Oceanic and Atmospheric Administration, President Bush has proposed sharp cuts to that agency's program, which began under the first Bush administration. On Friday, NOAA officials said they saw the move mainly as an opportunity, not a problem. If anybody can focus on this little agency that nobody ever pays attention to and talk about what we do, it's a good thing," said Jordan St. John, the agency's director of public affairs. Well, yeah, you'd think it'd be good, right? Dana Perino, a spokeswoman for the White House Council on Environmental Quality, which handles policy on environmental issues said she was not aware of any White House discussion about this movie with anyone, none at all. The film's creators said they were puzzled by the concerns of environmentalists. If they can get their act together, all they need to be saying is the drama of the movie is fictional, duh. But the fact is that global warming is very real, said Mark Gordon, producer. If environmentalists distance themselves from the movie, they'll be squandering a gift, said Dr. Daniel B. Botkin, an emeritus professor of ecology at the University of California, Santa Barbara. I think it's a good educational opportunity, and that we should treat a disaster movie as entertainment and not get all upset that it is a distortion, Dr. Botkin said. But 125 million on global warming must be a record for publicizing the issue. So I mean, there you have it. So on the one hand, the White House blows up, boom! Little pieces scatter. The aliens invade. The White House is undisturbed. Ah, but a movie comes along about the possibility of climate change. Well, yes, the president does get flash frozen, and yes, the vice president, and so forth. But still, in all, it's a mystery to me why the administration would be so upset with this movie and not another where the White House literally disintegrates. But who am I? Just one of the co-authors of the book that led to this movie. It's called " The Coming Global Superstorm," and of course, " The Day After Tomorrow" is based on that. By the way, I got a beautiful " The Day After Tomorrow" calendar today, and in it there are any number of other scenes from the movie. And I'm telling you, this is going to be something. First-time caller line, you are on the air. Hello.
+From the high desert and the great American Southwest, I bid you all good evening, good afternoon, good morning, whatever the case may be, in whatever time zone you're in. Very prolific out there, those time zones, and we cover every single one of them with this program, one way or the other. It's called Coast to Coast AM. 'Tis my honor to be here with you on a Sunday night, Monday morning. Now, my webcam tonight. Yeah, I'm not going to tell you too much about this. I'm going to let you tell me what it is because I don't know. It was sent to me. Here's the only thing I'll say. It came from south of the border. That's your only hint. And actually, that's not much of one. Randy in Los Angeles, California, who looked at the webcam before the show began tonight, said, "Holy hell, Art! What the hell is that on your webcam? A chupacabra? A species unknown? My God, it almost looks like my mother-in-law." I don't know, Randy. I really don't know. So out there in the audience will be some expert in and immediately look at this god-forsaken thing. And it was pointed out to me that it had neck drippings the other day on AM radio. And so I said, "Well, I'll put it up for the audience, let them see if they can figure out what in God's name that is." Anyway, `coasttocoastam.com`, and then up the upper left-hand side, you'll see the webcam. Be my guest or not. I mean, it's a little. I'll warn you ahead of time. A little gruesome, perhaps. What the hell is- All right, we'll look briefly at the news and then we'll zoom into open lines. That's what I want to do. Open lines tonight. Not enough, never enough time for open lines. George Green in the next hour. Mr. Green was taken by ETs, and oh, he's it's gonna be a pretty interesting interview, I suspect. The U.S. military has extended a ceasefire in Fallujah for at least two more days, backing down from warnings of an all-out Marine assault and announcing that American and Iraqi forces will begin joint patrols in the city. That's going to be pretty dangerous. The patrols to begin as early as Tuesday. How'd you like to be the first cop? Okay, out you go. Fallujah officials will announce in the city that anyone seen carrying any kind of weapon is going to be considered to be hostile. Abortion rights supporters marched in the hundreds of thousands, a lot of them, galvanized by what they see as an erosion of reproductive freedoms under President Bush and foreign policies that hurt women worldwide. Among the clamor of an election year, the throng of demonstrators flooded the National Mall. Their target: Bush-like-minded officials in federal and state government and religious conservatives in general. China's most powerful legislative committee ruled Monday Hong Kong will not have direct elections for its leader in 2007, crushing any hopes in the Chinese territory for a quick move toward full democracy. Oh, good luck! You just had to know in Hong Kong that it wasn't going to go the way they had hoped. Michael Jackson apparently not going the way he hoped either. He is replacing his high-profile attorneys with more high-profile attorneys. Governor Mitt Romney's top legal counsel told the state justices of the peace Sunday to resign. This is all in Massachusetts. If they're unwilling to preside over same-sex marriages beginning next month, Daniel Winslow said Romney expects the justices to comply with the law, even though the Republican governor opposes gay marriage and has sought to delay its court-ordered legalization beginning on the 17th of May, and if you're driving, U.S. gas prices have gone up an average of another 3 cents in the past two weeks. This is despite the strength of production. There are high crude oil prices. Indeed, it looks like they're going to keep going up. Boy, oh boy. Oh, and yes, I did run into that New York Times article. This is extremely interesting with reference to the day after tomorrow movie set to open May 28th. In a moment, absolutely remarkable. Here it is. We're right in the middle of talking about this story yesterday when this broke from the New York Times headline: NASA curbs comments on ice age disaster movie. Urgent HQ direction began a message mailed April 1st. Boy, is it that important? It really did say that urgent HQ direction, headquarters direction. April 1st to dozens of scientists and officials at NASA's Goddard Space Flight Center in Greenbelt, Maryland. It was not alert, an alert about an incoming asteroid, a problem with, God help us, the space station, or even a solar storm. It was a warning about a movie. The day after tomorrow, a $125 million disaster film set to open May 28th. Global warming from accumulating smokestack and tailpipe gases disrupts warm ocean currents and sets off an instant ice age. Few climate experts think such prospect is likely, especially in the near future. But the prospect that moviegoers will be alarmed enough to blame the Bush administration for inattention to climate change has stirred alarm at the space agency, say the scientists. Quote: "No one from NASA is to do interviews or otherwise comment on anything having to do with the film," said the April 1st message, which was sent by Goddard's top press officer. Any news media wanting to discuss science fiction versus science fact about climate change is going to need to seek comment from individuals or organizations not associated with NASA. Copies of the message and the one from NASA headquarters to which it refers were provided to the New York Times by a senior NASA scientist, who said he resented attempts to muzzle climate researchers. The word he used was muzzle. Last week, however, NASA appeared to relax its stand on discussing the movie, though she did not disavow the email. Gretchen Cook-Anderson, a spokeswoman at NASA headquarters, said on Thursday the agency would make scientists available now. Suddenly, to discuss issues raised by the film. "We've decided to not proactively speak out on anything related to the movie," said she. "But when asked, why, we can certainly provide some of our experts to answer questions about the validity of the science." Well, well, okay then. Gretchen, is it? Is that her name? Gretchen? Well, send me an expert. The Day After Tomorrow, a 20th Century Fox film, is directed by Roland Emmerich, whose Independence Day in 1996 depicted an alien invasion of Earth and included such memorable special effects as the White House exploding in flames. But that didn't bother them. My God, the White House goes up! I remember it was spectacular. Little teeny weeny pieces of the White House float, just blasted all over the place, and they didn't get their feathers ruffled about that at all. But the new movie script contains a host of politically uncomfortable situations. For example, the president's motorcade is flash frozen. The vice president, who scoffs at warnings even as chaos erupts, resembles Dick Cheney. The humbled United States has to end up pleading with Mexico to allow masses of American refugees fleeing the ice to cross their border. Initial efforts by NASA headquarters to limit comments angered some government researchers. It's just another attempt to play down anything that might lead to the conclusion that something must be done about global warming, said one federal climate scientist. He, like a half dozen government employees interviewed on the subject, said he could speak only on condition of anonymity because of standing orders not to say a word. Along with its direct criticisms of a Bush-like administration, the movie also could draw attention to a proposed Bush budget cut. The lead character played by Dennis Quaid is a paleoclimatologist, an investigator of past climate shifts, right? For the National Oceanic and Atmospheric Administration, President Bush has proposed sharp cuts to that agency's program, which began under the first Bush administration. On Friday, NOAA officials said they saw the movie mainly as an opportunity, not a problem. "If anybody can focus on this little agency that nobody ever pays attention to and talk about what we do, it's a good thing," said Jordan St. John, the agency's director of public affairs. Well, yeah, you'd think it'd be good, right? Dana Perino, a spokeswoman for the White House Council on Environmental Quality, which handles policy on environmental issues said she was not aware of any White House discussion about this movie with anyone, none at all. The film's creators said they were puzzled by the concerns of environmentalists. If they can get their act together, all they need to be saying is the drama of the movie is fictional, duh. But the fact is that global warming is very real, said Mark Gordon, producer. If environmentalists distance themselves from the movie, they'll be squandering a gift, said Dr. Daniel B. Botkin, an emeritus professor of ecology at the University of California, Santa Barbara. I think it's a good educational opportunity, and that we should treat a disaster movie as entertainment and not get all upset that it is a distortion, Dr. Botkin said. But 125 million on global warming must be a record for publicizing the issue. So I mean, there you have it. So on the one hand, the White House blows up, boom! Little pieces scatter. The aliens invade. The White House is undisturbed. Ah, but a movie comes along about the possibility of climate change. Well, yes, the president does get flash frozen, and yes, the vice president, and so forth. But still, in all, it's a mystery to me why the administration would be so upset with this movie and not another where the White House literally disintegrates. But who am I? Just one of the co-authors of the book that led to this movie. It's called "The Coming Global Superstorm," and of course, "The Day After Tomorrow" is based on that. By the way, I got a beautiful "The Day After Tomorrow" calendar today, and in it there are any number of other scenes from the movie. And I'm telling you, this is going to be something. First-time caller line, you are on the air. Hello.
 
 [00:12:28] Caller 1 (Jen):  
 Hi. Hi. My name is Jen. I have an interesting question, and then a little tiny story to relate if you've got the time.
@@ -56,7 +56,7 @@ Well, you know, it's been weeks and weeks since this person approached me, and I
 Oh, did you recognize yourself in reflection? I mean, now that you think about it, did you? I mean, a person normally seeing themselves, even in years advanced, would well, I don't know if you would actually. Maybe you wouldn't recognize yourself. Who knows? Did it look like you?
 
 [00:14:23] Caller 1 (Jen):  
-It's not. It wasn't recognizable at first, Art. Yeah, I got that. Somebody else's perception, and they said, " Oh, was that your older sister or your mom?" And I said, " Huh?" And she said, " The lady that came to see you. I'm a truck driver, so they came through my yard to see me while I was in the yard." And they had to go through security, and the guy said, " The security guy said after I escorted my visitor out, ' Oh, was that your mom or your older sister?'"
+It's not. It wasn't recognizable at first, Art. Yeah, I got that. Somebody else's perception, and they said, "Oh, was that your older sister or your mom?" And I said, "Huh?" And she said, "The lady that came to see you. I'm a truck driver, so they came through my yard to see me while I was in the yard." And they had to go through security, and the guy said, "The security guy said after I escorted my visitor out, ' Oh, was that your mom or your older sister?'"
 
 [00:15:00] Art Bell:  
 So are you off to the Peach State, or are you going to avoid it?
@@ -170,10 +170,10 @@ Is that very high frequency? Art. That's why we can't. We can't grab it.
 All right. Well, we're going to have to hold it right there. I'm afraid. So there you have it. The insights of one who has traveled beyond the galaxy and been given galactic size insights. Right, that'll be right in line with some of what we're going to be doing tonight. No question about that. George Green, who also has had contact with aliens, is coming up in the next hour. Meantime, it's all you. Wide open, unscreened, no net, open lines coming right up.
 
 [00:22:38] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903.
 
 [00:23:16] Art Bell:  
-Yes, that's Sean Hogan, and he sang that just for us, all of us. It's all about coast to coast, and it's actually quite good. Conspiracy Radio by Sean Hogan. Conspiracy Radio. A couple of station keeping matters here. If your radio station does not carry the full program both Saturday and Sunday of Coast to Coast AM, why you just might want to call up and have a talk with them tomorrow. Generally asking for the program director is a good move, and saying, " Hey, what's up with that? What have you got that's more interesting than Coast for Saturday and Sunday?" There is no answer to that, so you know, just have a nice little talk with them. And item two, if you want to communicate with me in any manner at all, I have two email addresses that you may use: `artbell@mindspring.com`. That's A-R-T-B-E-L-L altogether at `mindspring.com`, or `artbell@aol.com`. East of the Rockies, you are on the air. Hello.
+Yes, that's Sean Hogan, and he sang that just for us, all of us. It's all about coast to coast, and it's actually quite good. Conspiracy Radio by Sean Hogan. Conspiracy Radio. A couple of station keeping matters here. If your radio station does not carry the full program both Saturday and Sunday of Coast to Coast AM, why you just might want to call up and have a talk with them tomorrow. Generally asking for the program director is a good move, and saying, "Hey, what's up with that? What have you got that's more interesting than Coast for Saturday and Sunday?" There is no answer to that, so you know, just have a nice little talk with them. And item two, if you want to communicate with me in any manner at all, I have two email addresses that you may use: `artbell@mindspring.com`. That's A-R-T-B-E-L-L altogether at `mindspring.com`, or `artbell@aol.com`. East of the Rockies, you are on the air. Hello.
 
 [00:24:33] Caller 3 (Michael):  
 Hi, this is Michael in Norfolk, Virginia.
@@ -188,7 +188,7 @@ Listen, tonight's guest is interesting not only from the standpoint that he spea
 That would have been George and his.
 
 [00:25:04] Caller 3 (Michael):  
-I mean George. I'm sorry. And here's the thing: that show Thursday was a number ten on the Richter scale in terms of excitement. You know, just the energy of the program. That doesn't necessarily mean that the content was the best program that was ever done, but
+I mean George. I'm sorry. And here's the thing: that show Thursday was a number 10 on the Richter scale in terms of excitement. You know, just the energy of the program. That doesn't necessarily mean that the content was the best program that was ever done, but-
 
 [00:25:30] Art Bell:  
 Well, what about you? Are you a believer in these massive secret societies?
@@ -206,7 +206,7 @@ Well, I'm telling you, I agree with what she said in putting her finger on it. T
 Hey, I can understand that. Have a couple of beers and divide up the world.
 
 [00:26:48] Caller 3 (Michael):  
-No, no, no, no. He said because look, we are we have been at our throes. This man went through the Cuban Missile Crisis. You understand? He was in the center of it, and he said, " Look, we have got to find a way to talk." Now, I'm not discrediting George's guests from Thursday night, but basically, we have to address the question: Can we have world peace without some kind of global organization?
+No, no, no, no. He said because look, we are we have been at our throes. This man went through the Cuban Missile Crisis. You understand? He was in the center of it, and he said, "Look, we have got to find a way to talk." Now, I'm not discrediting George's guests from Thursday night, but basically, we have to address the question: Can we have world peace without some kind of global organization?
 
 [00:27:19] Art Bell:  
 Well, probably not.
@@ -296,7 +296,7 @@ Great. I know you. You and your wife saw a triangle craft.
 We did. Yes.
 
 [00:29:31] Caller 5:  
-Was it right above you, or
+Was it right above you, or-
 
 [00:29:33] Art Bell:  
 As right above you as it can be? Yes, I could have thrown a rock at it.
@@ -308,19 +308,19 @@ Yeah, mine was the same situation as well. I was filming out, and I'm a teamster
 Oh yes, a lot of that in Canada.
 
 [00:29:46] Caller 5:  
-Yeah, yeah. Well, not right now. It's pretty slow, but about two years ago, we were out and doing filming Andromeda, believe it or not. And they're in inside the trees doing their shots, and I was with my truck by the water right
+Yeah, yeah. Well, not right now. It's pretty slow, but about two years ago, we were out and doing filming Andromeda, believe it or not. And they were inside the trees doing their shots, and I was with my truck by the water, right?
 
 [00:30:03] Art Bell:  
-Right
+Right.
 
 [00:30:03] Caller 5:  
-And I looked up in the sky and I seen this star I thought was kind of early for a star situation and I didn't pay any attention to it and I just went back and then about twenty minutes later they call wrap you know what that's about and so I look up again and it's just almost you know coming down another ten minutes later I look up over the trees where they're shooting
+And I looked up in the sky, and I seen this star. I thought was kind of early for a star situation. And I didn't pay any attention to it, and I just went back. And then about 20 minutes later, they call a wrap. You know what that's about. And so I look up again, and it's just almost, you know, coming down. Another 10 minutes later, I look up over the trees where they're shooting.
 
 [00:30:27] Art Bell:  
-Yes
+Yes.
 
 [00:30:27] Caller 5:  
-And right there boom like is a triangle craft it was twenty feet wide by thirty feet long by about ten feet high and it was just gliding right over the treetops not a sound it was incredible
+And right there, boom, like is a triangle craft. It was 20 feet wide by 30 feet long by about 10 feet high. And it was just gliding right over the treetops. Not a sound. It was incredible.
 
 [00:30:45] Art Bell:  
 What do you think you saw? Something from this world or another?
@@ -500,7 +500,7 @@ I sent.
 No, wait, wait, wait, Carl. What else?
 
 [00:38:26] Caller 8 (Carl):  
-I am out of Bethel, my mother. I five two in the Bible.
+I am out of Bethel, my mother. Micah 5:2 in the Bible.
 
 [00:38:31] Art Bell:  
 Yeah, but I mean, there's got to be a lot for you to know you're the Antichrist. That's quite.
@@ -590,7 +590,7 @@ Yeah.
 And then what?
 
 [00:40:47] Caller 9:  
-And the heater's always getting turned up to ninety, all the way up.
+And the heater's always getting turned up to 90, all the way up.
 
 [00:40:52] Art Bell:  
 Well, that's reprehensible.
@@ -623,10 +623,10 @@ All right. Well, thank you very much, and leave cookies out or something. I don'
 Want to time travel? Go back to past shows on StreamLink. Sign up online at `coasttocoastam.com`.
 
 [00:43:29] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [00:44:27] Art Bell:  
-Good evening from the high desert. Coming up, George Green. He majored in geophysics at Colorado School of Mines and law and business at the University of Illinois. Rather, he's an expert in UFO phenomena investigation and making contacts. He in fact has had contact with ETs and shares their message in a book he claims they authored called " The Handbook for the New Paradigm." Mr. Green has information on how this planet began. That'll be interesting. How the so-called elite have plans for World War III, the reduction of the population, and Plan 2000, which is in motion as part of the political agenda, says Mr. Green today. So there you have it. In a moment, George Green. In Texas. Okay, you're going to have to stay good and close to your phone for me, George.
+Good evening from the high desert. Coming up, George Green. He majored in geophysics at Colorado School of Mines and law and business at the University of Illinois. Rather, he's an expert in UFO phenomena investigation and making contacts. He in fact has had contact with ETs and shares their message in a book he claims they authored called "The Handbook for the New Paradigm." Mr. Green has information on how this planet began. That'll be interesting. How the so-called elite have plans for World War III, the reduction of the population, and Plan 2000, which is in motion as part of the political agenda, says Mr. Green today. So there you have it. In a moment, George Green. In Texas. Okay, you're going to have to stay good and close to your phone for me, George.
 
 [00:45:32] George Green:  
 Is that better?
@@ -662,13 +662,13 @@ Right.
 Anyway, when I finished doing the inspection there on the north end of the, you know, the desert runway, there's a couple of hangars that I was just kind of curious. I wasn't. I hadn't been in them because I'd worked on the main base, but I was cleared for top secret, so I could go anywhere I wanted to. Anyway, I just took the jeep and went up to one of the hangars and walked inside. And I'm looking at this circular disc about 20 feet or so across, and it was silver in color. I didn't see anything unusual except it didn't have any seams, but it was a round craft.
 
 [00:46:55] Art Bell:  
-This is something just sitting where at
+This is something just sitting where at Edwards?
 
 [00:46:58] George Green:  
 Inside the hangar at Edwards Air Force Base.
 
 [00:47:00] Art Bell:  
-Inside the hangar,
+Inside the hangar.
 
 [00:47:01] George Green:  
 Right inside.
@@ -713,19 +713,19 @@ Yeah, I had top secret clearance.
 Top secret. Okay. Right.
 
 [00:48:31] George Green:  
-Anyway, that was the story he gave me, and they basically told me I couldn't work on it because it was still a civilian contractor. So anyway, I went back to my room and I mentioned it to my buddy, who happened to be the base photographer, and I said, " Give me some pictures of the craft." Art. I was getting pictures of everything else from him.
+Anyway, that was the story he gave me, and they basically told me I couldn't work on it because it was still a civilian contractor. So anyway, I went back to my room and I mentioned it to my buddy, who happened to be the base photographer, and I said, "Give me some pictures of the craft." Art. I was getting pictures of everything else from him.
 
 [00:48:48] Art Bell:  
 Right.
 
 [00:48:48] George Green:  
-And he said, " What did they tell you?" And I told him. And he said, " That's not true." And he proceeded to show me pictures of the spacecraft, but he showed me pictures of the two dead aliens.
+And he said, "What did they tell you?" And I told him. And he said, "That's not true." And he proceeded to show me pictures of the spacecraft, but he showed me pictures of the two dead aliens.
 
 [00:48:58] Art Bell:  
 Two dead aliens.
 
 [00:49:00] George Green:  
-That's correct. Now that got my attention because it wasn't the idea that I didn't believe that there's a possibility of life. The question that I had is to myself, and I asked him, " Is why didn't they tell me the truth?" So I went back down and asked my commander about it, and he said, " One first thing he reminded me was my top secret clearance, and that was jail time and a fine." And the second thing he said, when the government is ready to tell the truth about UFOs and ETs, they will. Until then, you stick to your story. And that was a week before Armed Forces Day back in 1958. Just so you know, to get the timing on this.
+That's correct. Now that got my attention because it wasn't the idea that I didn't believe that there's a possibility of life. The question that I had is to myself, and I asked him, "Is why didn't they tell me the truth?" So I went back down and asked my commander about it, and he said, "One first thing he reminded me was my top secret clearance, and that was jail time and a fine." And the second thing he said, when the government is ready to tell the truth about UFOs and ETs, they will. Until then, you stick to your story. And that was a week before Armed Forces Day back in 1958. Just so you know, to get the timing on this.
 
 [00:49:35] Art Bell:  
 Thank you. Okay, so then what?
@@ -782,10 +782,10 @@ Real estate.
 I was-I had a bank. I was a real estate broker. I was a real estate developer. I built shopping centers, office buildings, motels,
 
 [00:52:10] Art Bell:  
-Right,
+Right.
 
 [00:52:11] George Green:  
-Restaurants in twenty-two states. My last big real estate project was a hundred million dollars.
+Restaurants in 22 states. My last big real estate project was $100 million.
 
 [00:52:15] Art Bell:  
 So you've done very well.
@@ -803,19 +803,19 @@ Yeah, let's go to the next step. Okay. In 1984, I built a house in Aspen, and th
 Sure.
 
 [00:53:15] George Green:  
-I'm looking at these pictures. You know, they're almost identical to what I saw at Edwards, and I'm saying, why doesn't the world know the truth about these things? Because I knew those pictures were real. So what I did was I was so curious. I just grabbed my plane. I flew down to Phoenix, and I talked to this couple, who said that they, of course, are investigating the Billy Meier material in Switzerland, and they were telling me the story that the Pleiadians claim to have engineered this planet for 500 million people, and that basically this is a prison planet, and a lot of other information. And I said, look, I don't know anything about that, but I do know those pictures are right. And I said, I'll tell you what I will do, because I think what you're doing, you know, publishing the material and getting the truth out to the world, just like what you're trying to do, are at the same position. I said you need some financial help. What I'll do is I'll loan you the money to publish the second edition of the book with the premise that when you sell the book, I want my money back because I'm going on building my buildings and do you know playing my monopoly game. Anyway, after about 90 days, they had the couple sent me the accounting of the material, but no check or
+I'm looking at these pictures. You know, they're almost identical to what I saw at Edwards, and I'm saying, why doesn't the world know the truth about these things? Because I knew those pictures were real. So what I did was I was so curious. I just grabbed my plane. I flew down to Phoenix, and I talked to this couple, who said that they, of course, are investigating the Billy Meier material in Switzerland, and they were telling me the story that the Pleiadians claim to have engineered this planet for 500 million people, and that basically this is a prison planet, and a lot of other information. And I said, look, I don't know anything about that, but I do know those pictures are right. And I said, I'll tell you what I will do, because I think what you're doing, you know, publishing the material and getting the truth out to the world, just like what you're trying to do, Art, is the same position. I said you need some financial help. What I'll do is I'll loan you the money to publish the second edition of the book with the premise that when you sell the book, I want my money back because I'm going on building my buildings and do you know playing my monopoly game. Anyway, after about 90 days, they had the couple sent me the accounting of the material, but no check or
 
 [00:54:26] Art Bell:  
 No check.
 
 [00:54:27] George Green:  
-No, so I was a little upset about that. I called them on the phone and they said, " Well, you don't need the money." So I flew down to Phoenix and filed a suit against them. And meanwhile, because I had received so much information, I was really curious about this thing. So then I grabbed a plane and flew off to Zurich, Switzerland, rented a car and went the forty-five minute drive outside. Then knocked on the door of Billy Meier's house.
+No, so I was a little upset about that. I called them on the phone and they said, "Well, you don't need the money." So I flew down to Phoenix and filed a suit against them. And meanwhile, because I had received so much information, I was really curious about this thing. So then I grabbed a plane and flew off to Zurich, Switzerland, rented a car and went the 45-minute drive outside. Then knocked on the door of Billy Meier's house.
 
 [00:54:50] Art Bell:  
-Okay,
+Okay.
 
 [00:54:51] George Green:  
-That's exactly what we did. And the young lady named Bruni answered the door, and I said, " I'm George Green. I put the money up for the movie, you know, the book that's being put out right now on you." And I said, " I put money into the movie that's being made about you right now, the Contact movie." And they said, " We never heard of you." And I said, " Well, that can I can understand that." And I says, " I'm really here because the information that has been given to me is so profound. I want to verify it myself, and if it's really true, then I'm going to assist you guys in getting the information out."
+That's exactly what we did. And the young lady named Bruni answered the door, and I said, "I'm George Green. I put the money up for the movie, you know, the book that's being put out right now on you." And I said, "I put money into the movie that's being made about you right now, the Contact movie." And they said, "We never heard of you." And I said, "Well, that can I can understand that." And I says, "I'm really here because the information that has been given to me is so profound. I want to verify it myself, and if it's really true, then I'm going to assist you guys in getting the information out."
 
 [00:55:26] Art Bell:  
 Okay, where did the information that you were talking about come from? I mean, did you get it firsthand?
@@ -827,7 +827,7 @@ No, I got that from you know from Lee and them. Done. It was from Billy Meier's 
 Okay.
 
 [00:55:36] George Green:  
-That was now. Remember, this is a process of opening up how this worked out. Anyway, I she says, " Look, we're not talking to Americans. They're all crooks."
+That was now. Remember, this is a process of opening up how this worked out. Anyway, I she says, "Look, we're not talking to Americans. They're all crooks."
 
 [00:55:47] Art Bell:  
 Well, that wasn't very friendly.
@@ -845,7 +845,7 @@ Well, that's what their answer was.
 No.
 
 [00:56:00] George Green:  
-And I said, " Well, go back and tell Billy who I am and what's going on." She came back ten minutes later, and she says, " I'm sorry, Mr. Green. Shirley MacLaine was here two months prior to this, and she promised to help us, and nothing has happened. We're not going to do anything." And I said, "Well, I'm sorry, imposed upon the time." And I said, " I'm going to head off to Innsbruck, Austria, and make a vacation out of this. Where's the closest hotel?" So it was late in the afternoon. I don't know about four o'clock or so. So we ended up checking in the hotel where she told us to go, and I'm planning on going over to you know Austria on a vacation. And anyway, the next morning at seven o'clock, knocking on my door is Bruni, and she says, " Mr. Green, we found out who you are," and she proceeded to hand me a two-page, you know, typed message signed by Quetzal, or you know, it was put down by Quetzal, who happened to be the Pleiadian commander who was in contact with Billy. That blew me away because the information was personal on it, and we were invited back to the to Billy's compound, and for the next week, that's when we became in contact with the extraterrestrials ourselves. Now the story changes really drastically because everything I thought I knew was a lie, Art.
+And I said, "Well, go back and tell Billy who I am and what's going on." She came back 10 minutes later, and she says, "I'm sorry, Mr. Green. Shirley MacLaine was here two months prior to this, and she promised to help us, and nothing has happened. We're not going to do anything." And I said, "Well, I'm sorry, imposed upon the time." And I said, "I'm going to head off to Innsbruck, Austria, and make a vacation out of this. Where's the closest hotel?" So it was late in the afternoon. I don't know about four o'clock or so. So we ended up checking in the hotel where she told us to go, and I'm planning on going over to you know Austria on a vacation. And anyway, the next morning at seven o'clock, knocking on my door is Bruni, and she says, "Mr. Green, we found out who you are," and she proceeded to hand me a two-page, you know, typed message signed by Quetzal, or you know, it was put down by Quetzal, who happened to be the Pleiadian commander who was in contact with Billy. That blew me away because the information was personal on it, and we were invited back to the to Billy's compound, and for the next week, that's when we became in contact with the extraterrestrials ourselves. Now the story changes really drastically because everything I thought I knew was a lie, Art.
 
 [00:57:18] Art Bell:  
 All right. Well, you became in contact with the extraterrestrials yourself. In what manner?
@@ -863,7 +863,7 @@ Oh, I. Well, let's put it this way: it's just like you and I. Just like being wi
 All right. Well, I want to start. There's a few things I want to get here. If you were in the presence of the extraterrestrials, did they look to be as humans?
 
 [00:58:32] George Green:  
-Otherwise, yes, they are just like humans, just like
+Otherwise, yes, they are just like humans, just like-
 
 [00:58:34] Art Bell:  
 Just like humans. Then how do you know they were ETs?
@@ -908,25 +908,25 @@ Wouldn't you think that would have drawn quite a bit of attention over the highw
 Well, we also I had a little Mercedes convertible, Art, going down on the highway. You know how it is down there.
 
 [01:00:03] Art Bell:  
-I do
+I do.
 
 [01:00:04] George Green:  
-In broad daylight, and this thing was about a hundred yards off. You know, a hundred yards away from us, and we were actually playing with it. I says now, my wife and I were looking out, and I kept pointing. I said, now look at that,
+In broad daylight, and this thing was about 100 yards off. You know, 100 yards away from us, and we were actually playing with it. I says now, my wife and I were looking out, and I kept pointing. I said, "Now look at that."
 
 [01:00:16] Art Bell:  
-George. Wouldn't you think that would create a commotion? I Southern California highways are
+George. Wouldn't you think that would create a commotion? I Southern California highways are-
 
 [01:00:20] George Green:  
-Didn't seem to do anything at all. In fact, my little Mercedes, I ran it up to a hundred miles an hour on the freeway, which is nothing, and then I'd stop the car, and the disc would stop. And you would think all the traffic was around here would look at us like we were nuts, but nobody seemed to pay any attention to it.
+Didn't seem to do anything at all. In fact, my little Mercedes, I ran it up to 100 miles an hour on the freeway, which is nothing, and then I'd stop the car, and the disc would stop. And you would think all the traffic was around here would look at us like we were nuts, but nobody seemed to pay any attention to it.
 
 [01:00:37] Art Bell:  
 Well, that's Southern California for you.
 
 [01:00:38] George Green:  
-I don't know. It's may. I guess it's better than Peru. Let's put it that way.
+I don't know. It's may. I guess it's better than Pahrump. Let's put it that way.
 
 [01:00:44] Art Bell:  
-Well, it's more crowded. And see, that's my point. That's my point. That you know, in Southern California, there should have been many witnesses, perhaps not to your hundred mile an hour dash, but to the spacecraft following you, right?
+Well, it's more crowded. And see, that's my point. That's my point. That you know, in Southern California, there should have been many witnesses, perhaps not to your 100-mile-an-hour dash, but to the spacecraft following you, right?
 
 [01:01:00] George Green:  
 Yeah, it wasn't actually following. It was you know sideways with it. So it was just like it was going along the same speed. But to my wife and I, we said, well, that's just a reminder. What was really happening is real. I mean, because this is a whole different function if you look at it.
@@ -941,13 +941,13 @@ Anyway, at part of the, you remember when I was there with them, I made an agree
 Yes.
 
 [01:01:28] George Green:  
-Well, it turned out by giving you know I'm you're just as incredulous as my attorney you know Dern at Dern Mason and Flanlets at me like I was a nut because I'm telling the same thing and I said well you go ahead and you know get this thing into motion because I made an agreement to do this so anyway after about 30 days Dern call me on the phone and he says come on over to my office we did and he says I've arranged for a judge to have a hearing and you know with Billy over here so you can terminate the contract and I said okay great so from his office we call Billy Meier. Billy Meier says remember I showed you pictures of California being destroyed you know the pictures of San Francisco and I said yes and he says I'm not leaving you know Schmidrüti, basically, because I have three children and I'm safe here, and I don't know when that event's going to occur, but I know it's going to occur.
+Well, it turned out by giving, you know, I'm- you're just as incredulous as my attorney. You know, Dern at Dern, Mason and Floum looks at me like I was a nut because I'm telling the same thing. And I said, "Well, you go ahead and, you know, get this thing into motion because I made an agreement to do this." So anyway, after about 30 days, Dern called me on the phone and he says, "Come on over to my office." We did. And he says, "I've arranged for a judge to have a hearing and, you know, with Billy over here so you can terminate the contract." And I said, "Okay, great." So from his office we call Billy Meier. Billy Meier says, "Remember I showed you pictures of California being destroyed, you know, the pictures of San Francisco?" And I said, "Yes." And he says, "I'm not leaving, you know, Schmidrüti, basically, because I have three children and I'm safe here, and I don't know when that event's going to occur, but I know it's going to occur."
 
 [01:02:22] Art Bell:  
 Yes.
 
 [01:02:23] George Green:  
-So I said, " Well, I can't do anything about that because I don't want to sit here in a legal situation with you giving away the worldwide rights without having some authority to go on from that point." And I says, " There's, you know, you're going to have to do another way." And I said, " No, I guess the extraterrestrials will have to do another way." So what then happened is that everything kind of went calm for a while. To fast forward you up, when we became, when I became in contact, I was out by you. I was doing a building, an office building in Las Vegas, and the extraterrestrials then contacted me at that point by telepathic and reminded me of my agreement I had made previously, and said they wanted to make sure that they got the information out because we are running out of time.
+So I said, "Well, I can't do anything about that because I don't want to sit here in a legal situation with you giving away the worldwide rights without having some authority to go on from that point." And I says, "There's, you know, you're going to have to do another way." And I said, "No, I guess the extraterrestrials will have to do another way." So what then happened is that everything kind of went calm for a while. To fast forward you up, when we became, when I became in contact, I was out by you. I was doing a building, an office building in Las Vegas, and the extraterrestrials then contacted me at that point by telepathic and reminded me of my agreement I had made previously, and said they wanted to make sure that they got the information out because we are running out of time.
 
 [01:03:12] Art Bell:  
 Just you were in Las Vegas, and just suddenly you had a telepathic.
@@ -959,7 +959,7 @@ Exactly.
 How do you know that it just wasn't your own imagination? How do you know it was a telepathic contact?
 
 [01:03:23] George Green:  
-Art, when you're thinking, and you and I are both thinking in the same, any of your listeners are doing stuff. You have a certain thought pattern. This was clear. It was just like
+Art, when you're thinking, and you and I are both thinking in the same way, and your listeners are doing stuff. You have a certain thought pattern. This was clear. It was just like-
 
 [01:03:33] Art Bell:  
 No question about.
@@ -971,7 +971,7 @@ No, there was no question about. I'll give you a real analysis that may happen t
 It's got to be clearer than most cell phones, George. Hold on a moment. We're at the bottom of the hour. We're going to take a break, and we'll be right back. My guest is George Green. This is Coast to Coast AM.
 
 [01:05:34] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in Sprint access number, pressing option five, and dialing toll-free 800-893-0903, from coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:06:15] Art Bell:  
 It is indeed. My guest is George Green, who claims alien contact. We'll get back to him in a moment. Yeah, apparently so. And I guess we're going to get to all of that.
@@ -986,10 +986,10 @@ Okay, well, why not publish your photographs? That would help.
 Well, what'd it do? It's just photographs. And you know, I got thousands of photographs that people send me from all over the world. That's not the point of the issue at this minute. The point is,
 
 [01:07:01] Art Bell:  
-No, but
+No, but-
 
 [01:07:01] George Green:  
-What information are we going to get from the
+What information are we going to get from these issues?
 
 [01:07:04] Art Bell:  
 Right? You of course that's right, and we're going to get to that. But I mean, in order to lay a foundation for that information, you've got to establish your own credibility in a way, right? And photographs don't hurt, or any other you know physical evidence that you have would be good.
@@ -1028,7 +1028,7 @@ No match.
 That's what it says. In other words, it would not match up with the of any known substance that we had.
 
 [01:08:52] Art Bell:  
-Well, if
+Well, if-
 
 [01:08:54] George Green:  
 Now this is published again, Wendelle Stevens has it.
@@ -1061,7 +1061,7 @@ I don't know. That could be. I don't know. It's obvious that all the lights. It'
 So you went to Idaho.
 
 [01:10:37] George Green:  
-I went to Idaho, and that became the beginning of the information that I basically, you know, put out, and that's the basis of the handbook. And the people who go to my website, for instance, NoHoax, and read the special message. That's the first thirty pages of the book.
+I went to Idaho, and that became the beginning of the information that I basically, you know, put out, and that's the basis of the handbook. And the people who go to my website, for instance, NoHoax, and read the special message. That's the first 30 pages of the book.
 
 [01:10:54] Art Bell:  
 Handbook for the New Paradigm. I have a copy right here.
@@ -1094,7 +1094,7 @@ Yeah, that's channeling.
 Exactly. Well, you can do whatever you want to. That's it.
 
 [01:11:40] Art Bell:  
-Okay. So
+Okay. So-
 
 [01:11:41] George Green:  
 And the and because the information is very specific on what's going on, and by reading the material, you actually give permission for the extraterrestrials to contact you.
@@ -1133,7 +1133,7 @@ Well, you can't tell me I'm making money on it. So let's go from that point. You
 Ah, I yes, yes, but we normally get a book of guests, so that doesn't mean that everybody would. You're saying everybody does.
 
 [01:12:36] George Green:  
-Let them go to my website and read the special message. And the time they get to reading it, they have the instructions to put their name and address, and they'll get one.
+Let them go to my website and read the special message. And by the time they get through reading it, they have the instructions to put their name and address, and they'll get one.
 
 [01:12:43] Art Bell:  
 I see. All right. Let's talk a little bit about the information itself, George. You say that you have an understanding of how our world began.
@@ -1157,7 +1157,7 @@ That well within the DNA structure. What they compare this as? They imagine a pl
 So we were originally cast off here as prisoners.
 
 [01:13:53] George Green:  
-Well, we were not. We were originally our ancestors were engineered as warriors to protect this, to protect people. If you were being attacked, you're going to have to figure a way to defend yourself. Because if you don't defend yourself, according to them, that's suicide or self-murder, and that's against the laws as they said within the universe. So their solution was to create by using a lower, less developed humanoids. They reprogram their DNA and gave them limited life. In other words, a limited life instead of the thousand years we have the lifespan we have, but intelligence. And as we have done that, or genetically grown to that point, they turned on the creator, is what they said. This is the story. And what happened is they turned around then said, " Bill, what we created was a monster." And they basically erased the people's mind and then send them all down to planet Earth, which has always been used as a prison planet, kind of like when they sent the prisoners from France and England on down to Australia.
+Well, we were not. We were originally our ancestors were engineered as warriors to protect this, to protect people. If you were being attacked, you're going to have to figure a way to defend yourself. Because if you don't defend yourself, according to them, that's suicide or self-murder, and that's against the laws as they said within the universe. So their solution was to create by using a lower, less developed humanoids. They reprogram their DNA and gave them limited life. In other words, a limited life instead of the thousand years we have the lifespan we have, but intelligence. And as we have done that, or genetically grown to that point, they turned on the creator, is what they said. This is the story. And what happened is they turned around then said, "Bill, what we created was a monster." And they basically erased the people's mind and then send them all down to planet Earth, which has always been used as a prison planet, kind of like when they sent the prisoners from France and England on down to Australia.
 
 [01:14:55] Art Bell:  
 Yes. Yes.
@@ -1178,10 +1178,10 @@ Gosh, George, you know that's really different than Genesis.
 Well, it's a little well, not necessarily. The Book of Genesis says the gods came down and mated with the women, and that they, according to them, it says that that was to reintroduce the DNA to bring back the spiritual nature of man.
 
 [01:15:32] Art Bell:  
-But I'm talking about the actual beginning of the world, you know, the " Let there be light" thing, and
+But I'm talking about the actual beginning of the world, you know, the "Let there be light" thing, and-
 
 [01:15:36] George Green:  
-Well, that's not that's. Let's go to terminology because, according to them, at the very beginning was thought. And thought amplified itself. In order, what you're talking about in John 1, it says, " In the beginning there was a word." That wasn't a correct translation. In the beginning, it was thought.
+Well, that's not that's. Let's go to terminology because, according to them, at the very beginning was thought. And thought amplified itself. In order, what you're talking about in John 1, it says, "In the beginning there was a word." That wasn't a correct translation. In the beginning, it was thought.
 
 [01:15:53] Art Bell:  
 I see.
@@ -1193,13 +1193,13 @@ Because words are thought out loud, aren't they?
 I suppose so.
 
 [01:15:57] George Green:  
-If you pray, aren't you putting out thought? I meditate. You open your eyes. The thought
+If you pray, aren't you putting out thought? If you meditate, you're open to receive thought.
 
 [01:16:01] Art Bell:  
 Clearly.
 
 [01:16:01] George Green:  
-So obviously, from that latitude, if you want to look at it, then everything is a product of the thought of the creation. And if you look at it better, you can look at what Shakespeare has. He said, " All the world's a stage, we're just players," or you know, expansion of the thought of the creation doing things. So that leads onto much more information that you have to find out about, and that a lot of the extraterrestrials have left a lot of different information. Billy Meier has, as you know, I've got two thousand pages of his notes.
+So obviously, from that latitude, if you want to look at it, then everything is a product of the thought of the creation. And if you look at it better, you can look at what Shakespeare has. He said, "All the world's a stage, we're just players," or you know, expansion of the thought of the creation doing things. So that leads onto much more information that you have to find out about, and that a lot of the extraterrestrials have left a lot of different information. Billy Meier has, as you know, I've got 2,000 pages of his notes.
 
 [01:16:32] Art Bell:  
 You know, it's frequently been asked why contact a farmer in rural Switzerland when you could contact the president of the United States or, you know, some world leader.
@@ -1250,7 +1250,7 @@ You just had communication with them.
 No, I had communication with a group. We were discussing this is previous information I had a few months ago.
 
 [01:18:30] Art Bell:  
-I see
+I see.
 
 [01:18:30] George Green:  
 Because I was asking questions like you were, you know, we're talking about right now, and the ETs' contact with a lot of answers that I may or may not have. I don't know.
@@ -1265,7 +1265,7 @@ No, this was back on the when I told you I was playing the game of Monopoly. Yes
 Yes.
 
 [01:19:12] George Green:  
-I was invited. I was invited to a meeting in Aspen, Colorado, and I came up to Aspen with my two daughters. And I walked in the room. They said, " We want you to be the finance chairman for the next president of the United States."
+I was invited. I was invited to a meeting in Aspen, Colorado, and I came up to Aspen with my two daughters. And I walked in the room. They said, "We want you to be the finance chairman for the next president of the United States."
 
 [01:19:26] Art Bell:  
 Oh. That's pretty heavy. And whose campaign were they?
@@ -1289,7 +1289,7 @@ And the other thing I said, who is going to be the next president? Because they 
 Uh-huh.
 
 [01:20:01] George Green:  
-And they told me Jimmy Carter, and my answer was Jimmy who? And they told me he was the Democratic governor of Georgia, and I told them I was been voting Republican. And the ending of the conversation was it didn't make any difference which one we voted for? They controlled them both. And I said, well, I knew that because I'd been running around with them. There's just enormous amounts of money and power that's behind the scenes. So anyway, I said, well, I need to think about this because I just started this hundred million dollar project. And they said, don't worry about it. We'll put that on ice or warehouse it. And I said, with who? And they told me Chemical Bank. And I said, okay, you can do that. And I said, well, what is this job, you know? And so they said, well, sit down and talk to Ted. So I sat with Ted Kennedy. And Ted says, George, you're going to love this job. We're going to send you around all of the state Democratic functions to raise money for the National Democratic Party.
+And they told me Jimmy Carter, and my answer was Jimmy who? And they told me he was the Democratic governor of Georgia, and I told them I was been voting Republican. And the ending of the conversation was it didn't make any difference which one we voted for? They controlled them both. And I said, well, I knew that because I'd been running around with them. There's just enormous amounts of money and power that's behind the scenes. So anyway, I said, well, I need to think about this because I just started this $100 million project. And they said, don't worry about it. We'll put that on ice or warehouse it. And I said, with who? And they told me Chemical Bank. And I said, okay, you can do that. And I said, well, what is this job, you know? And so they said, well, sit down and talk to Ted. So I sat with Ted Kennedy. And Ted says, George, you're going to love this job. We're going to send you around all of the state Democratic functions to raise money for the National Democratic Party.
 
 [01:20:59] Art Bell:  
 Now, all this, and you had told them you're a Republican. You would think that would set off some alarm bells with them.
@@ -1319,7 +1319,7 @@ Well, Senator Kennedy, I guess. What did What? Well, the basis of what he said w
 Yes.
 
 [01:22:23] George Green:  
-Ted looked at her and he says, " Wow, I want to go to bed with that." And I says, " No, you don't.
+Ted looked at her and he says, "Wow, I want to go to bed with that." And I says, "No, you don't."
 
 [01:22:29] Art Bell:  
 Oh no, Ted didn't say that, did he?
@@ -1379,13 +1379,13 @@ And I decided I wasn't going to be part of this group anymore.
 No.
 
 [01:23:30] George Green:  
-However, within the group I had been running with, I was given information from one of our governors that we sit in his Oval Office about the Plan 2000, which call in which Jimmy Carter put in writing, which I put a summary up on my website, which calls for a war to get started in the Middle East, which is to spread to the United States to reduce the world's population back to 500 million. I set in on meetings where they're talking about only having about
+However, within the group I had been running with, I was given information from one of our governors that we sit in his Oval Office about the Plan 2000, which call in which Jimmy Carter put in writing, which I put a summary up on my website, which calls for a war to get started in the Middle East, which is to spread to the United States to reduce the world's population back to 500 million. I sat in on meetings where they're talking about only having about
 
 [01:24:00] Art Bell:  
 Was the original number for which you claimed it was created, or they said it was created.
 
 [01:24:04] George Green:  
-Five hundred million. Yeah, that's correct. Yeah, you know, which if you look at the Georgia Guidestones, does it say five hundred million? It comes up everywhere I turn around. At any rate, this is what they were talking about. I said actually on meetings when they're talking about how they're going to reduce the population. Again, I put it up on my website with names and dates and everything else on it, so you'll have some of that. Just go to the Plan Two Thousand Summary. All about it.
+500 million. Yeah, that's correct. Yeah, you know, which if you look at the Georgia Guidestones, what does it say? 500 million. It comes up everywhere I turn around. At any rate, this is what they were talking about. I said actually on meetings when they're talking about how they're going to reduce the population. Again, I put it up on my website with names and dates and everything else on it, so you'll have some of that. Just go to the Plan 2000 Summary. All about it.
 
 [01:24:31] Art Bell:  
 How do they plan to get the population back down to a half billion?
@@ -1415,7 +1415,7 @@ Reusable containers, whatever. At that time, I mean, we're nothing. There was th
 Okay. Hold on, George. We're going to take a break and we'll be right back. I think.
 
 [01:27:04] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:27:44] Art Bell:  
 It is indeed. This is one of those unusual moments in talk radio that you're about to hear. So, all I can say is turn your radio up a little and stand by. Well, all right. Back now with George Green. George, you there?
@@ -1457,10 +1457,10 @@ Hi. Hi. Well, I just realized that the other guy got kind of kicked off. Is that
 Well, yes, that would be an accurate assessment. I think yes.
 
 [01:29:57] Caller 10:  
-Can I ask you which why open lines.
+Can I ask you which direction the show is taking now?
 
 [01:30:03] Art Bell:  
-Yes, and you're on the air, and so you see, that's the way it works. Open lines.
+Well, that's why open lines. Yes, and you're on the air, and so you see, that's the way it works. Open lines.
 
 [01:30:08] Caller 10:  
 I have an experience I'd like to share with you.
@@ -1541,10 +1541,10 @@ And also, if we go through a major meteor dust storm, all that sweeping through 
 Oh well, I suppose it's possible.
 
 [01:35:15] Caller 11 (Eric):  
-I, you know, just a horrible vision I had. I pretty got them wrong, but I just had that vision. I thought I passed it off for people considering, you know, death by fire and all the other stuff we hear about. So
+I, you know, just a horrible vision I had. I pray I got it wrong, but I just had that vision. I thought I passed it off for people considering, you know, death by fire and all the other stuff we hear about. So
 
 [01:35:24] Art Bell:  
-Great, great vision, sir. I appreciate the call. Thank you. Visions are interesting. I wonder what percentage of people's visions actually come true. What have anybody's done a study of that? Have you ever had a vision, and if so, have you had multiple visions? And if so, how many have come true? East of the Rockies, you're on the air.
+Great, great vision, sir. I appreciate the call. Thank you. Visions are interesting. I wonder what percentage of people's visions actually come true. I wonder if anybody's done a study of that? Have you ever had a vision, and if so, have you had multiple visions? And if so, how many have come true? East of the Rockies, you're on the air.
 
 [01:35:47] Caller 12 (Dave):  
 Good morning, sir.
@@ -1565,7 +1565,7 @@ Okay.
 Anyway, welcome.
 
 [01:35:57] Caller 12 (Dave):  
-Like I say, the FCC forgot a
+Like I say, the FCC forgot a letter.
 
 [01:36:01] Art Bell:  
 Okay, what's up, Dave?
@@ -1574,7 +1574,7 @@ Okay, what's up, Dave?
 You had a caller a while ago that made comment about you or about how to collect energy.
 
 [01:36:12] Art Bell:  
-Yes,
+Yes.
 
 [01:36:13] Caller 12 (Dave):  
 You're doing it. Well, maybe you put up that monster antenna out there.
@@ -1598,7 +1598,7 @@ Yes, well, I'm not trying. I am doing that to protect my equipment.
 Yeah, why not feed it to a capacitor bank and then with an oscillator or not oscillator, but a flip flop.
 
 [01:36:38] Art Bell:  
-Yeah, I mean
+Yeah, I mean-
 
 [01:36:39] Caller 12 (Dave):  
 That's something off of it.
@@ -1688,10 +1688,10 @@ I have no idea, sir. But I appreciate the call. It's a judgment call I can't mak
 Hi, Art.
 
 [01:40:33] Art Bell:  
-Hello,
+Hello.
 
 [01:40:33] Caller 15 (Jeff):  
-Jeff from Texas. I was listening to you about your the craft that you and Mona saw, and the
+Jeff from Texas. I was listening to you about your the craft that you and Mona saw, and the-
 
 [01:40:45] Art Bell:  
 Triangular craft.
@@ -1733,19 +1733,19 @@ Okay. Hi. I'm Tremaine from Powell River. How are you?
 I'm all right.
 
 [01:42:37] Caller 16 (Tremaine):  
-Yeah. Oh. Anyhow, I was thinking about time and how we can escape the bounds of gravity now with our spaceships that go up to by seventeen thousand miles a second.
+Yeah. Oh. Anyhow, I was thinking about time and how we can escape the bounds of gravity now with our spaceships that go up to, what, 17,000 miles a second?
 
 [01:42:49] Art Bell:  
 Well, you need about that or so to escape Earth's atmosphere gravitational pull. Yes.
 
 [01:42:55] Caller 16 (Tremaine):  
-Yeah, and then we would let's say strap on a few modules and get closer to the speed of light. Let's say ten percent. At the speed of light, basically time stands still.
+Yeah, and then we would let's say strap on a few modules and get closer to the speed of light. Let's say 10%. At the speed of light, basically time stands still.
 
 [01:43:05] Art Bell:  
 Yes.
 
 [01:43:06] Caller 16 (Tremaine):  
-If we can go for let's say ten years at ninety percent the speed of light and come back, we would we have gone in the future in essence because only two years have passed by the time.
+If we can go for let's say 10 years at 90% of the speed of light and come back, we would we have gone in the future in essence because only two years have passed by the time.
 
 [01:43:17] Art Bell:  
 That's correct. We would have gone into the future. Yes.
@@ -1781,7 +1781,7 @@ Because I guess he wasn't as cogent about it as that last scientist you had. Was
 Oh, Sir Charles, yeah, he was quite something, wasn't he?
 
 [01:44:27] Caller 16 (Tremaine):  
-What a genius! Yes, but actually, I believe-believe it or not-and he did disagree with you. I kind of believe most of the stuff he was saying.
+What a genius! Yes, but actually, I believe-believe it or not-I hate to disagree with you. I kind of believe most of the stuff he was saying.
 
 [01:44:35] Art Bell:  
 Mm-hmm.
@@ -1805,10 +1805,10 @@ Okay.
 Thank you, West of the Rockies. You're on the air. Hi.
 
 [01:44:59] Caller 17:  
-That would be me.
+Hi.
 
 [01:45:02] Art Bell:  
-And turn your radio off if you would please.
+That would be me. And turn your radio off if you would please.
 
 [01:45:05] Caller 17:  
 Okay, sorry.
@@ -1832,7 +1832,7 @@ Ghost to Ghost. Yes.
 Yes. Every time I hear those stories, I have to turn the radio down really low. So it's just you know noise in the background.
 
 [01:45:37] Art Bell:  
-See, I have had experiences along exactly the same line.  The opposite reaction to it. I turn that up high and listen to it very carefully. Okay, Ghost to Ghost.
+See, I have had experiences along exactly the same line. The opposite reaction to it. I turn that up high and listen to it very carefully. Okay, Ghost to Ghost.
 
 [01:45:44] Caller 17:  
 And the second thing is, there was a time that you, the switch on the radio, was off and you weren't on the air. You couldn't get on the air, and you said that you, in the middle of the night, you jumped up, butt naked.
@@ -1847,7 +1847,7 @@ In the middle of the night, and I was just like that. Thought in my mind was jus
 Well, the mind is a really special thing, and yeah, I'll recall that incident for you, and perhaps we can talk a little bit about that. I'm sure many of the rest of you have man.
 
 [01:47:59] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll-free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:49:00] Art Bell:  
 It is, and we're in open lines for the balance of the night. Anything you want to talk about? Absolutely fair game. Our brains are amazing things, and the caller was referring to a time when the satellite uplink here went down, and indeed it went down and stayed down, and we just couldn't get it going. I mean, there was nothing we could do. We had some experts on the phone, and we tried this and that, and all sorts of things, and it was plaguing me. You know how you get a problem and it plagues you, right? Well, went in, went to bed, and I was thinking about it as I was falling asleep or trying to fall asleep. And then I got into that sort of, you know, that special zone in between wakefulness and consciousness and sleep. And out of the blue, it just out of the blue, it came to me that there was a connector in the back of the uplink setup. It's kind of in a six foot rack type of thing, although it's not six feet high. And I ran in here as she pointed out, buck naked, pulled it out, and sure enough, there was that connector hanging, and that was the problem. But that's something your brain and all brains, I think, are capable of. Perhaps not always in the fully conscious state, but at some point, a little bit of magic happens in between conscious and unconscious condition. Wildcard line. You're on the air. Hello.
@@ -1883,7 +1883,7 @@ If I remember correctly,
 You do.
 
 [01:51:00] Caller 18 (Sean):  
-Now I don't know, you know, instantaneously. I don't know, is that is a hundred percent possible? But what might be possible? I was thinking was since magnetism operates at one tenth light speed. Is that correct?
+Now I don't know, you know, instantaneously. I don't know, is that is 100% possible? But what might be possible? I was thinking was since magnetism operates at one tenth light speed. Is that correct?
 
 [01:51:18] Art Bell:  
 Well, I'm not really sure.
@@ -1892,13 +1892,13 @@ Well, I'm not really sure.
 I believe so. Well, when there's when there are solar flares and such, it takes those particles whatever amount of time it takes them to get to the Earth.
 
 [01:51:31] Art Bell:  
-Well, that's some of the particles make it very quickly, Sean, and others follow oh seventy two hours later, thirty six to seventy two.
+Well, that's some of the particles make it very quickly, Sean, and others follow, oh, 72 hours later, 36 to 72 hours.
 
 [01:51:39] Caller 18 (Sean):  
 Right, it's variable.
 
 [01:51:41] Art Bell:  
-Yes,
+Yes.
 
 [01:51:42] Caller 18 (Sean):  
 To a degree, but I think the maximum speed at which magnetism or the force of magnetism can act is one tenth of light speed.
@@ -1913,7 +1913,7 @@ I think I read that somewhere. It may or may not be correct. I'm sorry if it's n
 Yes.
 
 [01:52:08] Caller 18 (Sean):  
-That the speed at which gravity might act. I'm theorizing here is perhaps ten times light speed, or maybe a hundred times. Who really knows? But it's just a theory. I thought maybe you might.
+That the speed at which gravity might act. I'm theorizing here is perhaps 10 times light speed, or maybe 100 times. Who really knows? But it's just a theory. I thought maybe you might.
 
 [01:52:23] Art Bell:  
 Well, gravity is a an artifact of mass, right? And so without the ability to create instantly mass and then measure the gravitational effect produced by it, you could never measure the speed, it seems to me, of gravity. In other words, it's a function of mass. The gravity that we have on Earth is x. The gravity that we have on Mars is y, being a different figure because the mass of Mars is different than the mass of Earth, right? But everything, unfortunately, already has mass. So the gravity, a portion to it, whatever it is, would be already or would have already had its effect to whatever distance it was having its effect, so therefore the measurement of the speed of gravity, it seems to me, would be impossible without the creation of matter. East of the Rockies, you're on the air.
@@ -1937,10 +1937,10 @@ He sure seems to have a problem with Democrats. But the reason I was calling, as
 You mean your observation of it at ground level, right?
 
 [01:54:16] Caller 19 (Steve):  
-Right, it might have been a hundred yards long, but
+Right, it might have been 100 yards long, but-
 
 [01:54:18] Art Bell:  
-Yeah,
+Yeah.
 
 [01:54:19] Caller 19 (Steve):  
 From ground level, and it would dissipate at the very end. And I don't know when it was. I guess it was like in the late '80s. They leave those big contrails all the way across the sky now.
@@ -1967,16 +1967,16 @@ Hi. You know, the only thing I would say about the previous guest was I do have 
 I also have a copy of it. Yes.
 
 [01:56:10] Caller 20 (Richard):  
-Yeah, and it rambled on just like he did, and I'm a philosophy major. It read like Hegel's " Being and Time" or " Time in Nothingness."
+Yeah, and it rambled on just like he did, and I'm a philosophy major. It read like Hegel's "Being and Time" or "Time in Nothingness."
 
 [01:56:20] Art Bell:  
-Yes,
+Yes.
 
 [01:56:20] Caller 20 (Richard):  
-It made no sense. I'm glad you took them off. I commend you for that.
+It made no sense. I'm glad you took him off. I commend you for that.
 
 [01:56:24] Art Bell:  
-Well, I mean, you've got to give anybody a reasonable amount of time to lay out their case, and we were going from A to Z to W to K to
+Well, I mean, you've got to give anybody a reasonable amount of time to lay out their case, and we were going from A to Z to W to K to-
 
 [01:56:34] Caller 20 (Richard):  
 Yeah, like a ride through Griffith Park. The kind of yeah, but I really wanted to call more. Actually, in terms of that, the caller before the he started, who said that he was a member of the Bohemian community there, that really worries me if that's true. But I call because I've listened to you for quite a long time, and I think one of your great moments in terms of what the other lady was saying was the night when the rollover came of the millennium, and you just like stood there, sat there for a second or two, waiting to see if anything was going to happen.
@@ -1988,7 +1988,7 @@ Well, that's right.
 I remember that vividly.
 
 [01:57:18] Art Bell:  
-A lot of people say, " Oh, the Y2K scare was such a scam." Well, it wasn't actually, and there were hundreds of millions of dollars spent, thankfully, to prevent what otherwise would have been a disaster. And so it's one of those rare times when enough warning was served up that people did things ahead of time, and we didn't have a disaster, but it could have been.
+A lot of people say, "Oh, the Y2K scare was such a scam." Well, it wasn't actually, and there were hundreds of millions of dollars spent, thankfully, to prevent what otherwise would have been a disaster. And so it's one of those rare times when enough warning was served up that people did things ahead of time, and we didn't have a disaster, but it could have been.
 
 [01:57:43] Caller 20 (Richard):  
 Yes, and one of the few people who was on the air at the time, I did call you because I've had, you know, I've paid a little attention to shadow people, but it's gotten stronger and stronger. And just a week or two ago, I actually saw a shadow animal right here in my place.
@@ -2021,7 +2021,7 @@ Yeah, like it was-it was wandering all over the place to the point where you for
 You're welcome.
 
 [01:59:58] Caller 21 (Clinton):  
-Side doesn't really get used that much.
+So it doesn't really get used that much.
 
 [02:00:00] Art Bell:  
 There's a lot of our brain that, according to scientists, is not used.
@@ -2030,10 +2030,10 @@ There's a lot of our brain that, according to scientists, is not used.
 That's great.
 
 [02:00:07] Art Bell:  
-Upwards of what? About ninety percent, they say.
+Upwards of what? About 90%, they say.
 
 [02:00:10] Caller 21 (Clinton):  
-About ninety percent. With that, a couple of years ago, I was toying around with this. I read about it, and I was trying. Well, what's how do you use this ninety percent of your brain? And very interesting things came of it. I found places where there were certain energies, like where I just had to go to feel better, and because of that, I became what I thought was a better person. Just because now, without trying to sound too freakish, I can, I can't see ahead, but I can see far enough to go. Well, that could be a problem. This could be like he's, you know, if someone does that. I've got a name. I'm going all over the place because I don't want to take too much time. First time calling. I have a name. I'm going to get a name of a creative scientist. I don't recall it right now. He's got ten tapes out, and he's willing to come and debate with anybody that wants to sit down and debate with him about how the earth was created, and where we came from, and any scientific about where we came from, he can show that it's wrong.
+About 90%. With that, a couple of years ago, I was toying around with this. I read about it, and I was trying. Well, what's how do you use this 90% of your brain? And very interesting things came of it. I found places where there were certain energies, like where I just had to go to feel better, and because of that, I became what I thought was a better person. Just because now, without trying to sound too freakish, I can, I can't see ahead, but I can see far enough to go. Well, that could be a problem. This could be like he's, you know, if someone does that. I've got a name. I'm going all over the place because I don't want to take too much time. First time calling. I have a name. I'm going to get a name of a creative scientist. I don't recall it right now. He's got 10 tapes out, and he's willing to come and debate with anybody that wants to sit down and debate with him about how the earth was created, and where we came from, and any scientific thesis about where we came from, he can show that it's wrong.
 
 [02:01:34] Art Bell:  
 And any scientific thesis, he can prove wrong.
@@ -2063,7 +2063,7 @@ Dave in Tucson.
 Yes, sir.
 
 [02:03:05] Caller 22 (Dave):  
-You know, all the time we hear about the truckers, bless them. Oh, those night watchmen out there. There's the one unsung hero of the night. We news carriers. You are keeping us company every single night. I even miss things when, you know, sometimes the guests get a little carried away with their comments. I think you did carve Green at the correct point. He babbled.
+You know, all the time we hear about the truckers, bless them. Oh, those night watchmen out there. There's the one unsung hero of the night. We news carriers. You are keeping us company every single night. I even miss things when, you know, sometimes the guests get a little carried away with their comments. I think you did cut off Green at the correct point. He babbled.
 
 [02:03:29] Art Bell:  
 Well, I try, you know, I gave it an hour and I tried to see where it was going and.
@@ -2081,10 +2081,10 @@ I've heard the visions. I have done not only the sweat lodges down here. That th
 I was about to say, how many of your visions actually come true?
 
 [02:03:54] Caller 22 (Dave):  
-Seventy-five percent.
+75%.
 
 [02:03:56] Art Bell:  
-Seventy-five.
+75%.
 
 [02:03:56] Caller 22 (Dave):  
 Yeah, but about three years ago I had two brain aneurysms, and I haven't had a darn one since.
@@ -2129,7 +2129,7 @@ This is the second time I've called you. I've been listening to you for about te
 Actually, you know what? I think I do recall.
 
 [02:05:36] Caller 23 (Marianne):  
-Yeah, well, it's it certainly stuck with us, and we were on the jacuzzi the other night talking about it. And one thing I didn't mention to you was this town. After we saw that thing, we kept driving, and we were going to Reno. We're kind of a long way from Vegas, going taking a tourist route, and we went through this town, and it was like a military town, and it had like all these humps in the ground and tunnels and stuff. And there was a small lake. Is that some kind of special secret place? Have you ever heard of it?
+Yeah, well, it's it certainly stuck with us, and we were out in the jacuzzi the other night talking about it. And one thing I didn't mention to you was this town. After we saw that thing, we kept driving, and we were going to Reno. We're kind of a long way from Vegas, going taking a tourist route, and we went through this town, and it was like a military town, and it had like all these humps in the ground and tunnels and stuff. And there was a small lake. Is that some kind of special secret place? Have you ever heard of it?
 
 [02:06:11] Art Bell:  
 Are you referring to Groom Lake?
@@ -2171,7 +2171,7 @@ You're welcome.
 Bye bye. Have a very good night, and we'll be back with yet another hour in the middle of the night. You're listening to Coast to Coast AM. I'm Art Bell.
 
 [02:09:42] Ross Mitchell:  
-Area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:10:20] Art Bell:  
 It absolutely is, and we're in total open lines. I was saying a little earlier, we haven't been doing enough of those anyway. So whatever you want to talk about, it's absolutely fair game. Back into the night. First time caller line. You're on the air. Hi.
@@ -2303,10 +2303,10 @@ It's environmental, and it also has to do with vitamin D deficiencies of vitamin
 But we're all we've all fallen off the same tree, so to speak.
 
 [02:17:23] Caller 26:  
-Right, and it's a we all originate from you know from Africa, according to you know the research, and we've just spread out through
+Right, and it's a we all originate from you know from Africa, according to you know the research, and we've just spread out through-
 
 [02:17:33] Art Bell:  
-May well be
+May well be.
 
 [02:17:34] Caller 26:  
 Through the rest of the world, and I think that his comment there about different DNAs of different races coming here and this being a jail is oh yeah, prison is ridiculous.
@@ -2393,7 +2393,7 @@ I've been a nurse for many, many years, and of course, we do develop a bit of a 
 Oh, I know.
 
 [02:21:30] Caller 28 (Sheila):  
-It's a
+It's a-
 
 [02:21:31] Art Bell:  
 Defensive thing.
@@ -2495,7 +2495,7 @@ Well, this is a practicing psychiatrist named Bruce, listening to you on KEX.
 Hi, Bruce.
 
 [02:24:48] Caller 30 (Bruce):  
-And I think I've learned more from you in the past twelve years than I did in twelve years of medical school.
+And I think I've learned more from you in the past 12 years than I did in 12 years of medical school.
 
 [02:24:52] Art Bell:  
 Oh my goodness!
@@ -2555,7 +2555,7 @@ It is as the psychologist represented a very effective therapy to get past that 
 I thank you for the call and take care. This is something that I've been curious about all my life. You of course remember recall the Flatliners, don't you? The movie about the Flatliners. I guess there is no greater question for all of mankind, is there, than whether there is some sort of continued consciousness after death. That is the greatest question that we mortals struggle with and worry about and are concerned about, right? And in traveling down and trying to make discoveries along that road, I've interviewed people who have induced near-death experiences, people who have had them because of tragic events. And in listening to all of it gets very close to convincing me. But again, before they go into the state, whatever induces it, there is an active brain operating, and as they come out of it, there's an active brain operating, right? So, how do we know the information didn't come from the active brain on one side or the other, but not the other side? If you follow me. Anyway, we'll break, come back and do more open lines. Stay right there.
 
 [02:31:16] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:31:57] Art Bell:  
 And those are the portals, the way you can enter. From zooming in over the phone lines, more open lines in a moment. And it's back into the night. First time caller line, you're on the air. Hi.
@@ -2573,16 +2573,16 @@ I'm an over-the-road driver. I just started listening to you again on this new X
 XM is pretty cool, huh?
 
 [02:32:25] Caller 31:  
-Yeah, it is. It's great. I had a couple ideas. You know, you brought or somebody mentioned earlier about you know all the weather changes lately in the last ten years.
+Yeah, it is. It's great. I had a couple ideas. You know, you brought or somebody mentioned earlier about you know all the weather changes lately in the last 10 years.
 
 [02:32:34] Art Bell:  
 Sure.
 
 [02:32:35] Caller 31:  
-As we go west now to pick up produce and bring it back east, I don't know if a lot of people have thought of this. In the last ten years, we have seen hundreds of new acres in Southern California,
+As we go west now to pick up produce and bring it back east, I don't know if a lot of people have thought of this. In the last 10 years, we have seen hundreds of new acres in Southern California,
 
 [02:32:46] Art Bell:  
-Oh yeah,
+Oh yeah.
 
 [02:32:47] Caller 31:  
 Arizona, and around Phoenix. It used to be nothing but desert and scrub. That's now irrigated and being farmed constantly.
@@ -2636,7 +2636,7 @@ Do you understand the answer I'm giving you?
 Absolutely. I mean, I used to deal with it all the time, and people that like their categories won't go into other categories.
 
 [02:35:58] Art Bell:  
-That's fact. That's right.
+That's a fact. That's right.
 
 [02:36:00] Caller 32 (Joe):  
 Thank you very much.
@@ -2669,7 +2669,7 @@ He makes some of the theoretical physics a little more understandable to my art 
 Right.
 
 [02:36:44] Caller 33 (Joe):  
-It's a
+It's a-
 
 [02:36:45] Art Bell:  
 Unique talent. Carl Sagan had it. Michio Kaku has it.
@@ -2681,7 +2681,7 @@ What I'm wondering, you know, we've heard him speak about quantum mechanics and 
 Sure.
 
 [02:37:03] Caller 33 (Joe):  
-And I was sort of curious. I don't recall you ever speaking to Major Dames or any of the other remote viewers about whether or not the way they speak of remote viewing, how it has no bearing on time, if they've ever wondered if maybe they're dipping into others of these quantum dimensions or realities or the word is. Sure. Sure. Has anyone ever talked about that? Have you ever thought about asking them about that?
+And I was sort of curious. I don't recall you ever speaking to Major Dames or any of the other remote viewers about whether or not the way they speak of remote viewing, how it has no bearing on time, if they've ever wondered if maybe they're dipping into others of these quantum dimensions or realities or whatever the word is. Sure. Sure. Has anyone ever talked about that? Have you ever thought about asking them about that?
 
 [02:37:30] Art Bell:  
 I don't know if I've directly asked him specifically about that, but I would be happy to do so. It's a logical question.
@@ -2708,10 +2708,10 @@ Well, I'm a big believer in the power of the mind, and particularly when applied
 Well, well, I'm gonna tell them what to say right now. It's very short, but all they have to do is say, Jesus Christ, God the Son, commands you demons possessing the Muslims attacking our troops to be bound.
 
 [02:40:26] Art Bell:  
-All right,
+All right.
 
 [02:40:26] Caller 34:  
-I depart from and depart from our troops and from me, always cover themselves. Always say, " And from me at the end."
+I depart from and depart from our troops and from me, always cover themselves. Always say, "And from me at the end."
 
 [02:40:34] Art Bell:  
 Right, right. This is a Wiccan thing, isn't it?
@@ -2720,7 +2720,7 @@ Right, right. This is a Wiccan thing, isn't it?
 No, no, no, no, no. Well, they have to be Roman Catholic, but certainly firm Catholic.
 
 [02:40:41] Art Bell:  
-Certainly, the word " bound" is used by those who practice the craft.
+Certainly, the word "bound" is used by those who practice the craft.
 
 [02:40:47] Caller 34:  
 Well, if you see a binding, the demon hurts them.
@@ -2768,13 +2768,13 @@ Yeah.
 I'm just wondering about your music history. Seems like you're a classic rock DJ.
 
 [02:42:19] Art Bell:  
-Twenty years.
+20 years.
 
 [02:42:21] Caller 35 (Tim):  
 Wow.
 
 [02:42:21] Art Bell:  
-Twenty years, sure.
+20 years, sure.
 
 [02:42:24] Caller 35 (Tim):  
 Because today I'm listening to disc jockeys today, and they're nothing like you.
@@ -2786,16 +2786,16 @@ Well,
 I'm being honest.
 
 [02:42:30] Art Bell:  
-Yeah, that's. Thank you very much. That's just my background in music is all. That's all. I mean, you know, for twenty years. I mean, I went. I was in radio and went through the Drake format. I went through all the various formats, and so I did a lot of that, and that's the answer to the question. Sure, I'm used to hitting the posts.
+Yeah, that's. Thank you very much. That's just my background in music is all. That's all. I mean, you know, for 20 years. I mean, I went. I was in radio and went through the Drake format. I went through all the various formats, and so I did a lot of that, and that's the answer to the question. Sure, I'm used to hitting the posts.
 
 [02:42:50] Caller 35 (Tim):  
-Wow, that's great. And actually, one quick question.
+Wow, that's great. Can I ask you one quick question?
 
 [02:42:52] Art Bell:  
 Sure.
 
 [02:42:53] Caller 35 (Tim):  
-Anyone you ever interviewed, you know, to guess, have they ever like vanished or died mysteriously?
+Anyone you ever interviewed, you know, as a guest, have they ever like vanished or died mysteriously?
 
 [02:43:02] Art Bell:  
 Oh yes, I yes indeed, sure. Father Malachi Martin would be an example, but I could go back, and Colonel Corso would be an example. I could go back and name many many guests that I have interviewed that are no longer with us. Some who died quite naturally, and some who died with some suspicion hanging over the whole thing. West of the Rockies, you're on the air. Hello. Hello. Yeah. Yes, sir. You're on the air. You're on the air.
@@ -2807,13 +2807,13 @@ Good morning.
 Good morning.
 
 [02:43:34] Caller 36:  
-Hey, small world. I've actually sat and talked to Mister Green.
+Hey, small world. I've actually sat and talked to Mr. Green.
 
 [02:43:41] Art Bell:  
 Small world indeed. Yes.
 
 [02:43:43] Caller 36:  
-And yeah, I always walked away. The call about was well the Grand Crossing, the Galactic Plane Crossing. Yes, sir. Wondering if you opened my email.
+And yeah, I always walked away. The call about was well the Grand Crossing, the Galactic Plane Crossing. I was wondering if you opened my email.
 
 [02:44:00] Art Bell:  
 I don't know. I get thousands, sir.
@@ -2831,13 +2831,13 @@ Yeah. If you get a chance, it's titled In Time One. I've sent it to you.
 Okay. And I'll look for it. But anyway, you actually have had personal conversations with tonight's guest, Mr. Green, and you say you walked away, always sort of shaking your head.
 
 [02:44:25] Caller 36:  
-Ah, the man's mannerisms, everything about him is-he has had some kind of trauma. Anyway, I'm an amateur astronomer, and I was working with a man who was working on zero point energy and just observing, and Mr. Green happened to be there. So
+Ah, the man's mannerisms, everything about him is-he has had some kind of trauma. Anyway, I'm an amateur astronomer, and I was working with a man who was working on zero point energy and just observing, and Mr. Green happened to be there. So-
 
 [02:44:51] Art Bell:  
 I see. All right. Well, thank you very much for the information. East of the Rockies, you're on the air. Hello.
 
 [02:44:57] Caller 37 (Ryan):  
-Yeah. Hi. Ryan at a Delaware.
+Yeah. Hi. Ryan out of Delaware.
 
 [02:44:59] Art Bell:  
 Yes, sir.
@@ -2906,7 +2906,7 @@ Aha! About the importance of Catholics praying rosary. Did you get my email?
 I do recall something like that, and this sounds very much like a caller we had a few minutes ago with regard to Iraq.
 
 [02:46:45] Caller 38:  
-Ah, yeah, but this was different. One day my son had to go to court, and I got up early and started praying the rosary a couple hours before he had to go to court, and God spoke to me. He said, " Your prayers have been answered," and I thought, " Well, I wonder what's going to happen."
+Ah, yeah, but this was different. One day my son had to go to court, and I got up early and started praying the rosary a couple hours before he had to go to court, and God spoke to me. He said, "Your prayers have been answered," and I thought, "Well, I wonder what's going to happen."
 
 [02:47:11] Art Bell:  
 So what did happen?
