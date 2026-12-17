@@ -782,7 +782,7 @@ I ask people to focus on what they can see and feel, so they're describing thing
 Gotcha.
 
 [00:53:37] Gregory Paxson:  
-That's one. The other one is, and this has just always been with me. When people go into regression, I can see everything they see. I check once in a while with a little detailed question, so I'm not intruding. You know, maybe I say, "Look over to the left of that house you're looking at," and they'll say, "Yeah," and I've already seen a goat over there, and I'll ask him if there's anything over there besides grass, and I said, "Oh, yeah. Well, there's a goat."
+That's one. The other one is, and this has just always been with me. When people go into regression, I can see everything they see. I check once in a while with a little detailed question, so I'm not intruding. You know, maybe I say, "Look over to the left of that house you're looking at," and they'll say, "Yeah," and I've already seen a goat over there, and I'll ask them if there's anything over there besides grass, and they'll say, "Oh, yeah. Well, there's a goat."
 
 [00:54:03] Art Bell:  
 Okay,
@@ -815,7 +815,7 @@ If you think of our brains, like you're not an IT kind of guy, I understand that
 You can tell.
 
 [00:56:44] Art Bell:  
-Yeah, I can tell, and I was told by my producer, so maybe it's a bad analogy, but think of it as a you know a hard drive is where all the information is stored, right on a computer, and so there are sometimes sectors that are not used. There's no point my explaining this anyway. Sort of a part of the brain,
+Yeah, I can tell, and I was told by my producer, so maybe it's a bad analogy, but think of it as a you know a hard drive is where all the information is stored, right on a computer, and so there are sometimes sectors that are not used. There's no point in my explaining this anyway. Sort of a part of the brain,
 
 [00:57:07] Gregory Paxson:  
 If I may.
@@ -1435,7 +1435,7 @@ It is. All right, so here,
 It violates the fundamental universal law of free will.
 
 [01:29:00] Art Bell:  
-Right here is a question for you. Did you actually literally set a ship on fire, or did you set the ship on fire, in her mind, ending the problem?
+All right. Here is a question for you. Did you actually literally set a ship on fire, or did you set the ship on fire, in her mind, ending the problem?
 
 [01:29:21] Gregory Paxson:  
 Art. All I can tell you is this: I did not tell her what I was doing. She spontaneously described it.
@@ -1764,7 +1764,7 @@ Yes.
 Wow.
 
 [01:48:45] Gregory Paxson:  
-Okay. The last one I remember was hilarious because it went on for some time, and while in trance, she walked around my flat, which was pretty large, and was marveling. Looked out the window and said, "Those are car. That's what you call cars." Said, "Yeah, really." And walked into my office area, and she was recalling a lifetime in the future of a young man who was a I think a biochemist, who remarked, "You must be rich." And I said, "How come?" "You have a lot of paper?" I mean, this was just you know strange and wonderful stuff.
+Okay. The last one I remember was hilarious because it went on for some time, and while in trance, she walked around my flat, which was pretty large, and was marveling. Looked out the window and said, "Those are cars. That's what you call cars." I said, "Yeah, really." And walked into my office area, and she was recalling a lifetime in the future of a young man who was a I think a biochemist, who remarked, "You must be rich." And I said, "How come?" "You have a lot of paper?" I mean, this was just you know strange and wonderful stuff.
 
 [01:49:23] Art Bell:  
 No, I can easily imagine a future in which paper is rare and just not used and not needed.
@@ -1962,13 +1962,13 @@ Why?
 I don't know what's possessing the man who said that, but I don't think it's a good thing.
 
 [01:58:33] Art Bell:  
-Oh well, I'm actually gratified to hear you say that-not about John, but about the whole concept. Because once you hear that from somebody who says it authoritatively, it-you know-it's always going to put you in doubt. I mean, we all think, "Oh, death, I'm dying. Go to the light, definitely go to the light." And someone comes along says, "It's a trick. Go to the darkness." You know what to do with that, right? All right, now to the phones very quickly. Let's go to the.
+Oh well, I'm actually gratified to hear you say that-not about John, but about the whole concept. Because once you hear that from somebody who says it authoritatively, it-you know-it's always going to put you in doubt. I mean, we all think, "Oh, death, I'm dying. Go to the light, definitely go to the light." And someone comes along says, "It's a trick. Go to the darkness." You know what to do with that, right? All right, now to the phones very quickly. Let's go to the phones.
 
 [01:59:01] Gregory Paxson:  
 Can I come in on that?
 
 [01:59:02] Art Bell:  
-You can. All right, go ahead. Caller, Hold on. Go ahead.
+You can. All right, go ahead. Caller, hold on. Go ahead.
 
 [01:59:07] Gregory Paxson:  
 There is such a thing as the dark realms.
@@ -2055,7 +2055,7 @@ They can, and I can. But I can't like maintain the focus for more than five or t
 Uh huh.
 
 [02:06:43] Gregory Paxson:  
-What I tell my clients is this: I'm driving the car so you can look at the scenery. You know, it's a division of labor. When you're driving the car and looking at the scenery, at the same, you ever driven through the Rocky Mountains? I'm sure you have.
+What I tell my clients is this: I'm driving the car so you can look at the scenery. You know, it's a division of labor. When you're driving the car and looking at the scenery at the same time, have you ever driven through the Rocky Mountains? I'm sure you have.
 
 [02:06:55] Art Bell:  
 I have.
