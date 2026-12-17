@@ -928,7 +928,7 @@ In what in what way would you find out that some person or group is using magic?
 [01:17:05] Evelyn Paglini:  
 Well, first of all, once you have the target, what you're going to do is you are going to send an astral projection. like a shadow person. Hear the wording?
 
-[01:17:19] Unknown Speaker 3:  
+[01:17:19] Art Bell:  
 Yeah.
 
 [01:17:19] Art Bell:  
@@ -1090,7 +1090,7 @@ And that was the question, and we were in the middle of explaining how to do tha
 [01:28:38] Evelyn Paglini:  
 Before I do that, I have to preface something.
 
-[01:28:41] Unknown Speaker 4:  
+[01:28:41] Unknown Speaker 3:  
 Huh.
 
 [01:28:41] Evelyn Paglini:  
@@ -1440,7 +1440,7 @@ Oh, by all means, let's do that. Creatures of the night, indeed. That's what we 
 [01:46:53] Unknown Speaker 1:  
 You're
 
-[01:46:54] Unknown Speaker 5:  
+[01:46:54] Unknown Speaker 4:  
 Walking
 
 [01:46:55] Unknown Speaker 1:  
