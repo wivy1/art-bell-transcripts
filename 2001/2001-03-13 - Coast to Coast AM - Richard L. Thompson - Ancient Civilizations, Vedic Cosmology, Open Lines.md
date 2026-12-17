@@ -841,34 +841,34 @@ There was a very flourishing science fiction literature then about robots.
 Oh, was there really?
 
 [01:20:39] Richard L. Thompson:  
-Yeah. Quite detailed. I mean, at least as imaginative as Isaac Asimov, or and so forth.
+Yeah. Quite detailed. I mean, at least as imaginative as Isaac Asimov and so forth.
 
 [01:20:46] Art Bell:  
-Really.
+Really?
 
 [01:20:48] Richard L. Thompson:  
-So, yeah, there were novels in which robots figured. There was even one novel in which it was postulated that there was a whole city in which all the people were robots. There was no actual live person in the city, but there were all these people going around their going about their business, but they were all machines.
+So, yeah, there were novels in which robots figured. There was even one novel in which it was postulated that there was a whole city in which all the people were robots. There was no actual live person in the city, but there were all these people going about their business, but they were all machines.
 
 [01:21:07] Art Bell:  
-My.
+My, my, my.
 
 [01:21:09] Richard L. Thompson:  
 Well, going further, the literature contains some references to machines that could have been built. You see, just like you have on the one hand science fiction, where the claims tend to get pretty wild, like robots that can actually talk and think and so forth.
 
 [01:21:28] Art Bell:  
-But without the technology, at least the basic technology to imagine such things, how they had no reference point for from which to imagine such things, even in science fiction.
+But without the technology, at least the basic technology to imagine such things, they had no reference point from which to imagine such things, even in science fiction.
 
 [01:21:45] Richard L. Thompson:  
 Yeah, well, that's where you get to this other aspect of the literature. You see, there's a lot of literature about automata in the palaces of kings. Now, just to give you an example, one is a an automatic door opener. It's sort of-
 
 [01:22:03] Art Bell:  
-An automatic door opener.
+An automatic door opener?
 
 [01:22:07] Richard L. Thompson:  
 Pardon me?
 
 [01:22:07] Art Bell:  
-An automatic door opener. I said I repeated what you said. I'm sorry. I couldn't help it.
+An automatic door opener? I said, I repeated what you said. I'm sorry. I just couldn't help it.
 
 [01:22:12] Richard L. Thompson:  
 It's sort of like what you have in supermarkets. Well, the way this one worked, but this is plausible. You could see how someone could build it.
