@@ -693,10 +693,10 @@ Well, I do the show from a hammock, and I have two Tahitian girls who wave palms
 Oh well. Well, one other thing I wanted to comment on: Have you seen Die Hard 3?
 
 [01:01:25] Art Bell:  
-No, not yet. I'm looking forward to it, though. Well,
+No, not yet. I'm looking forward to it, though.
 
 [01:01:28] Caller 10 (Wayne):  
-I saw the first two, and I thought they were, they were great. And the third one, I it was all right, but I didn't really get.
+Well, I saw the first two, and I thought they were, they were great. And the third one, I it was all right, but I didn't really get.
 
 [01:01:36] Art Bell:  
 Oh, you were disappointed.
