@@ -618,7 +618,7 @@ My point was, it's a very important facility. It's a government facility, and yo
 [00:36:05] Art Bell:  
 Okay, well maybe they saw this glyph and they all ran and it's unmanned now. Gentlemen, hold on. We're at the top of the hour and we'll be right back. We'll do another thirty minutes. Too important to leave this quickly.
 
-Seth Shostak from SETI and Richard C. Hoagland, one-time NASA advisor, are my guests. We're discussing the answer to the transmission question mark. I'm Art Bell. I don't know if it was Richard or if it was Seth that said, as we left the final segment, let proceed scientifically. I agree with that. Let us proceed scientifically, although with the caveat that it's from our point of view. Morton from Minneapolis, Minnesota, writes to me on the computer. If Seth understands how aliens think, perhaps he can explain to us how women think.
+Seth Shostak from SETI and Richard C. Hoagland, one-time NASA advisor, are my guests. We're discussing the answer to the transmission question mark. I'm Art Bell. I don't know if it was Richard or if it was Seth that said, as we left the final segment, "Let us proceed scientifically." I agree with that. Let us proceed scientifically, although with the caveat that it's from our point of view. Morton from Minneapolis, Minnesota, writes to me on the computer. If Seth understands how aliens think, perhaps he can explain to us how women think.
 
 [00:37:04] Seth Shostak:  
 Don't ask too much.
@@ -627,16 +627,16 @@ Don't ask too much.
 All right. Anyway, gentlemen, scientifically, eh?
 
 [00:37:12] Seth Shostak:  
-All right. Well, let me just throw out a few things here. I mean, we're into describing the message, but I do think that it is important to look at the context a little bit about this. This whole idea of using crop circles because they can't be covered up. You know, the same is true of graffiti sprayed on the subway cars of New York, it takes them a while to cover that up too.
+All right. Well, let me just throw out a few things here. I mean, we're into describing the message, but I do think that it is important to look at the context a little bit about this, this whole idea of using crop circles because they can't be covered up. You know, the same is true of graffiti sprayed on the subway cars of New York. It takes them a while to cover that up, too.
 
 [00:37:32] Art Bell:  
 That is why they put it there, though.
 
 [00:37:36] Seth Shostak:  
-It may be it saves the city perhaps some paint jobs, but you know if you found the Arecibo message sprayed on the side of a subway car in New York, you probably wouldn't leap to the conclusion that this was a message from extraterrestrials. And but I find that this grain graphics is very similar because to begin with you can only do it six months, if not even that, six months of the year, which who would want a communication mode where you had to wait until it was crop season? They always do it at night. And by the way, kind of an interesting thought. I'd be interested to hear what Richard has to say to this. The crop circles were a little bit late in showing up in Britain this year, the crop circle season, as they call it there, got started very late, and that's maybe not coincidental because the government, being afraid of foot and mouth disease, had levied large fines on anybody who was caught walking into a field because they would spread the contagion. So you know that sounds like something that the aliens were keyed into too. They didn't walk on the field.
+It may be. It saves the city perhaps some paint jobs, but, you know, if you found the Arecibo message sprayed on the side of a subway car in New York, you probably wouldn't leap to the conclusion that this was a message from extraterrestrials. And but I find that this grain graphics is very similar because to begin with you can only do it six months, if not even that, six months of the year, which who would want a communication mode where you had to wait until it was crop season? They always do it at night. And by the way, kind of an interesting thought. I'd be interested to hear what Richard has to say to this. The crop circles were a little bit late in showing up in Britain this year, the crop circle season, as they call it there, got started very late, and that's maybe not coincidental because the government, being afraid of foot and mouth disease, had levied large fines on anybody who was caught walking into a field because they would spread the contagion. So you know that sounds like something that the aliens were keyed into too. They didn't walk on the field.
 
 [00:38:42] Richard C. Hoagland:  
-Let me pick up on that. Seth has made a very interesting point, Arch. In fact, Linda discussed this with O'Reilly on Fox tonight.
+Let me pick up on that. Seth has made a very interesting point, Art. In fact, Linda discussed this with O'Reilly on Fox tonight.
 
 [00:38:50] Art Bell:  
 Okay, did he ask the same question?
@@ -666,7 +666,7 @@ Yeah, well that's what I'm told by the actual systematic data.
 Well, I'll have my friends call your friends.
 
 [00:39:42] Art Bell:  
-All right, Michael Glickman, who has been there all year, is an expert on these and runs into everyone that appears. I think is going to be on next hour or next half hour. Maybe he can explain that.
+All right, Michael Glickman, who has been there all year, is an expert on these and runs into every one that appears, I think, is going to be on next hour or next half hour. Maybe he can explain that.
 
 [00:39:51] Richard C. Hoagland:  
 Well, he has a 20 year database and I think it would be interesting to see what he says about that particular thing. Because what struck me about the graphs is the total number was reduced. Seth is correct. But they didn't start later. They just were reduced in number, which means you basically got a filter that separates the hoaxes from the quote real ones.
