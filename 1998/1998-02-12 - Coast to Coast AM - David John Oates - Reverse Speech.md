@@ -962,7 +962,7 @@ Believe me. I understand your feelings. All right, hold on, David. We're at the 
 Now, from the Kingdom of Nye, more Coast to Coast AM with Art Bell. Here again is Art.
 
 [01:02:29] Art Bell:  
-Well, we're about to go back to David John Oates and the wonderful, revealing world of reverse speech, and I've got a couple of facts here that I think will nail it, or will nail us. Okay, David.
+Well, we're about to go back to David John Oates and the wonderful, revealing world of reverse speech, and I've got a couple of faxes here that I think will nail it, or will nail us. Okay, David.
 
 [01:02:43] David John Oates:  
 Yes, sir.
@@ -977,10 +977,16 @@ Oh, I'd like to hear that.
 One is, "Art, I really think voice reversal is a useful tool, but when used with so much bias, I think you guys lose all your credibility. How come no coverage on the new head of the Gestapo, Ken Starr, Slick Willie detractors? Is this not America? What about equal rights? Tit for tat. John." John, did you really mean tit for tat? I guess he did. So, you know, David, I think I also detect in your voice a bias against Clinton. You don't like Clinton.
 
 [01:03:23] David John Oates:  
-Well, interesting question. You know, I did like Clinton when he first came into office. Sure, I supported him tremendously. I have become to dislike him doing these reversals on him the last month. So, well, all right.
+Well, interesting question. You know, I did like Clinton when he first came into office. Sure, I supported him tremendously. I have become to dislike him doing these reversals on him the last month. So,
 
 [01:03:40] Art Bell:  
-And here's the other side of it. The other side of it. Hi, Art. Listening to David Oates and the Clinton reversals. I am reminded once again of Mark Russell's observation: " If you have to make up things about this president, you're just not paying attention." End quote. In this case, David Oates is not making anything up.
+Well, all right. And here's the other side of it.
+
+[01:03:41] David John Oates:  
+I admit that.
+
+[01:03:42] Art Bell:  
+The other side of it. "Hi, Art. Listening to David Oates and the Clinton reversals, I am reminded once again of Mark Russell's observation: quote, 'If you have to make up things about this president, you're just not paying attention.' End quote. In this case, David Oates is not making anything up."
 
 [01:04:00] David John Oates:  
 Well, okay, I-
