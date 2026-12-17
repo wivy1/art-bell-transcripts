@@ -5,7 +5,7 @@
 **Topics:** Brazilian Abduction Report, Predictions for 2003  
 
 [00:00:26] Art Bell:  
-From the high desert and the great American Southwest, I bid you good evening, good morning, good afternoon, wherever you may be in the world's time zones, covered by all one way or the other. This is Coast to Coast AM, and I'm Art Bell. Great to be here tonight. In the first hour is Linda Moulton Howe. Was there a human abduction case in Brazil? You decide for yourself. She's got the latest. Linda Moulton Howe, a investigative reporter, a science reporter for this program for years and years and years. She does environmental documentaries. Author of several books on the strange and unusual. She'll be here in a moment with a report on what. Well, what happened? I guess what happened in Brazil, and then in the next hour, Sylvia Browne, an internationally recognized psychic. Good time of the year, right at the end of the year, with visions for what's coming in the next year or so. Sylvia Browne, in the next hour, should be quite a night. Stay right where you are. Well, all right. Here from Philadelphia, Pennsylvania, with more of what she does, and that's investigation and reporting. This is the reporting part. Is Linda Moulton Howe? Hi, Linda.
+From the high desert and the great American Southwest, I bid you good evening, good morning, good afternoon, wherever you may be in the world's time zones, covered by all one way or the other. This is Coast to Coast AM, and I'm Art Bell. Great to be here tonight. In the first hour is Linda Moulton Howe. Was there a human abduction case in Brazil? You decide for yourself. She's got the latest. Linda Moulton Howe, an investigative reporter, a science reporter for this program for years and years and years. She does environmental documentaries. Author of several books on the strange and unusual. She'll be here in a moment with a report on what. Well, what happened? I guess what happened in Brazil, and then in the next hour, Sylvia Browne, an internationally recognized psychic. Good time of the year, right at the end of the year, with visions for what's coming in the next year or so. Sylvia Browne, in the next hour, should be quite a night. Stay right where you are. Well, all right. Here from Philadelphia, Pennsylvania, with more of what she does, and that's investigation and reporting. This is the reporting part. Is Linda Moulton Howe? Hi, Linda.
 
 [00:01:40] Linda Moulton Howe:  
 Hi, Art. You know, in the middle of November, just about four weeks ago, a Brazilian businessman named Felipe Castelo Branco emailed to various UFO researchers a brief description of an alleged human abduction in the Campo Grande region, west of Rio de Janeiro. And what made this email unusual were the photographs attached. One shows the imprint of a human body on a bedsheet. Another shows dark scorch marks on the wood ceiling above the bed, also in the pattern of a human body.
@@ -20,7 +20,7 @@ Yep, dark scorches. You can see these photographs right now at my website `www.e
 Oh, brother.
 
 [00:03:43] Linda Moulton Howe:  
-Yeah. Then in October 1998, his second alleged abduction occurred in the Campo Grande region, and then his third abduction was allegedly on Sunday, September 15th, also at the Campo Grande site. The event with the body prints on the bedsheet and the ceiling. And Mr. Oliveira does not speak English, but Felipe Branco does. Mr. Branco, an executive at Castello Bronco Limited, was educated at the University of London, and he runs businesses now for his family's ranches and holding companies in Rio de Janeiro, Italy, and Campo Grande. Mr. Branco was driving to see Mr. Oliveira, who he has befriended since 1996, and this date on September 15th, he was coming along a road, could see the house, and as he neared the house, small round rocks fell from the sky onto Mr. Branco's car, and the surrounding ground. And what happened next, Mr. Branco is going to tell us in his own words. But first, there is now controversy about what happened. In early December, Brazil's Mutual UFO Network director A.J. Gevaerd, who publishes and edits Brazilian UFO magazine, told me on the phone that the alleged Oliveira abduction was a hoax perpetrated for publicity in order to scam money from people and make Mr. Oliveira and his followers rich. On December 13th,
+Yeah. Then in October 1998, his second alleged abduction occurred in the Campo Grande region, and then his third abduction was allegedly on Sunday, September 15th, also at the Campo Grande site. The event with the body prints on the bedsheet and the ceiling. And Mr. Oliveira does not speak English, but Felipe Branco does. Mr. Branco, an executive at Castelo Branco Limited, was educated at the University of London, and he runs businesses now for his family's ranches and holding companies in Rio de Janeiro, Italy, and Campo Grande. Mr. Branco was driving to see Mr. Oliveira, who he has befriended since 1996, and this date on September 15th, he was coming along a road, could see the house, and as he neared the house, small round rocks fell from the sky onto Mr. Branco's car, and the surrounding ground. And what happened next, Mr. Branco is going to tell us in his own words. But first, there is now controversy about what happened. In early December, Brazil's Mutual UFO Network director A.J. Gevaerd, who publishes and edits Brazilian UFO magazine, told me on the phone that the alleged Oliveira abduction was a hoax perpetrated for publicity in order to scam money from people and make Mr. Oliveira and his followers rich. On December 13th,
 
 [00:05:12] Art Bell:  
 May I stop you and ask a question? Yeah. Is there any sign that that in fact has been occurring? That there's been solicitation of funds for any reason surrounding this that we know about?
@@ -32,7 +32,7 @@ No. And when you hear Mr. Branco, I think you will understand this is a very rur
 Before you just before you play that, Linda, it seems to me that for you to even be proceeding past the point of that email, you must have some doubts about that. Otherwise, what are we talking about?
 
 [00:07:21] Linda Moulton Howe:  
-That's right, and one of the things, one of the first things Mr. Branco said was, " How can this man make these accusations, Mr. Gevaerd, if he has never been here to even research the phenomena?" That was his first-
+That's right, and one of the things, one of the first things Mr. Branco said was, "How can this man make these accusations, Mr. Gevaerd, if he has never been here to even research the phenomena?" That was his first-
 
 [00:07:36] Art Bell:  
 Quite a good point.
@@ -44,7 +44,7 @@ And here, in his own voice, is Mr. Branco now with his reaction to the hoax alle
 Here we go.
 
 [00:07:58] Felipe Castelo Branco (recording):  
-Cool. In the place he's never done research there. This area is very, is an area of very difficult access. It's about 100 kilometers from Campo Grande. It's in the middle of nowhere, and a UFO research association with all the people that have been traveling there and doing research there. We're beginning to gather all those people. You know, we're about 1,000 plus members. So we, let's say, we build up facilities there so that we can go there and stay in a house, have running water, and all the minimum facilities to do all the research and all the work there. Because otherwise, it will be impossible. So when Mr. Gevaerd alleges that Urandir charges fortunes for people who come and visit, that's a ridiculous accusation. If you come and see it for yourself, you're going to see that we have a very basic, let's say, we have very basic facilities there, minimum to be able to stay there for a few days and perform the research. We perform it for six years.
+Cool. In the place he's never done research there. This area is very, is an area of very difficult access. It's about 100 kilometers from Campo Grande. It's in the middle of nowhere, and we formed a UFO research association with all the people that have been traveling there and doing research there. We're beginning to gather all those people. You know, we're about 1,000 plus members. So we, let's say, we build up facilities there so that we can go there and stay in a house, have running water, and all the minimum facilities to do all the research and all the work there. Because otherwise, it will be impossible. So when Mr. Gevaerd alleges that Urandir charges fortunes for people who come and visit, that's a ridiculous accusation. If you come and see it for yourself, you're going to see that we have a very basic, let's say, we have very basic facilities there, minimum to be able to stay there for a few days and perform the research. We perform it for six years.
 
 [00:09:08] Linda Moulton Howe (recording):  
 Does Mr. Oliveira speak English?
@@ -98,7 +98,7 @@ Yeah.
 What were you doing that evening, and where were you, and what exactly happened leading up to these dramatic photographs?
 
 [00:12:43] Felipe Castelo Branco (recording):  
-He was in. I was arriving in the compound five minutes before this happened. I was arriving there because I had come to Campo Grande for- I had to do some stuff here. Then I came back again, and then when I was coming back, there was I could see this stones coming down from the sky. Stones. I was amazed. I stopped the car. Look, what's going on? What's going on? All these people were coming, running there, there, there. They were showing. They were pointing upwards, and I could hear my car. I was like, my car. What's going on? When I looked, you could see this stones, you know, falling. It looked as if it was raining stones. I picked up many of them, and all the other people that were coming, the other 27, they were collecting them the stones as well. They could see them falling. There's light there, and they could see them falling on the roofs, you know, and making the noise, crazy noise. They were like, my God, they all screaming. They were like, they were afraid. They were like, my God, what's going on here? The stones fell for like a few seconds, ten seconds maybe, fifteen seconds. But it was prior to his abduction because he was in his house, and I was arriving with my car, and the stones was falling. And then I drove up the driveway of his house, and we arrived there. We tried to open his bedroom. It was locked, and we broke in. And when we came inside, there was this strange ozone smell and a sour type of, you know, very strange.
+He was in. I was arriving in the compound five minutes before this happened. I was arriving there because I had come to Campo Grande for- I had to do some stuff here. Then I came back again, and then when I was coming back, there was I could see this stones coming down from the sky. Stones. I was amazed. I stopped the car. Look, what's going on? What's going on? All these people were coming, running there, there, there. They were showing. They were pointing upwards, and I could hear my car. I was like, my car. What's going on? When I looked, you could see this stones, you know, falling. It looked as if it was raining stones. I picked up many of them, and all the other people that were coming, the other 27, they were collecting them the stones as well. They could see them falling. There's light there, and they could see them falling on the roofs, you know, and making the noise, crazy noise. They were like, my God, they all screaming. They were like, they were afraid. They were like, my God, what's going on here? The stones fell for like a few seconds, ten seconds maybe, fifteen seconds. But it was prior to his abduction because he was in his house, and I was arriving with my car, and the stones was falling. And then I drove up the driveway of his house, and we arrived there. We tried to open his bedroom. It was locked, and we broke in. And when we came inside, there was this strange ozone smell and a sour type of smell, you know, very strange.
 
 [00:14:17] Linda Moulton Howe (recording):  
 And you're saying sour like vinegar?
@@ -110,7 +110,7 @@ Not really. I don't know how to describe. I would say sour is the closest descri
 And what was the first thing you saw inside the room?
 
 [00:14:52] Felipe Castelo Branco (recording):  
-I saw the marks. I looked, and I was like, my! I was shocked. I was totally shocked. None of us expected this. We were like, " My God, what's going on?" We were very people were very like afraid and surprised at the same time because we were like, " My God, did he? Did he? Was he disintegrated? Did he die?" I mean, very.
+I saw the marks. I looked, and I was like, my! I was shocked. I was totally shocked. None of us expected this. We were like, "My God, what's going on?" We were very people were very like afraid and surprised at the same time because we were like, "My God, did he? Did he? Was he disintegrated? Did he die?" I mean, very.
 
 [00:15:14] Linda Moulton Howe (recording):  
 And what you're talking about are the marks on the sheet. Can you talk? Can you talk about those more? Because you were the one there. Describe it more.
@@ -143,13 +143,13 @@ But you can-
 It looked like a stain. More like a stain, not wet.
 
 [00:16:02] Linda Moulton Howe (recording):  
-And you touched it with your fingers.
+And you touched it with your fingers?
 
 [00:16:03] Felipe Castelo Branco (recording):  
 Oh yes, I touched it.
 
 [00:16:04] Linda Moulton Howe (recording):  
-So you did not feel moisture, and you did not feel
+So you did not feel moisture, and you did not feel wet?
 
 [00:16:07] Felipe Castelo Branco (recording):  
 No moisture whatsoever.
@@ -194,16 +194,19 @@ He left on Sunday around 7 p.m. He came back on Tuesday around 9 p.m.
 And when he came back, what was that? Were you there, and what happened?
 
 [00:17:30] Felipe Castelo Branco (recording):  
-No, I was not there. They called me from the from there and said, " Please come because he just arrived." And it was funny because the room was locked with padlocks. No, we all locked the room so to protect, you know, the thing. And he returned to the same room. They dropped him there in the same place, and he was locked there. It was like, my God, what's going on? They locked me inside here, and he had to call and said, " Please come and pick me up." So people could not believe, Ran and said, " My God, he was there!" They opened the door. He was there. Walked inside the bedroom.
+No, I was not there. They called me from there and said, "Please come because he just arrived." And it was funny because the room was locked with padlocks. No, we all locked the room so to protect, you know, the thing. And he returned to the same room. They dropped him there in the same place, and he was locked there. It was like, my God, what's going on? They locked me inside here, and he had to call and said, "Please come and pick me up." So people could not believe him. They ran and said, "My God, he was there!" They opened the door. He was there. Walked inside the bedroom.
 
 [00:18:06] Linda Moulton Howe (recording):  
-And he actually called people on a telephone to say, " Come and open up my bedroom and let me out."
+And he actually called people on a telephone to say, "Come and open up my bedroom and let me out"?
 
 [00:18:12] Felipe Castelo Branco (recording):  
 It's an internal line. It's not a telephone.
 
 [00:18:15] Linda Moulton Howe (recording):  
-And what did he tell everyone that had happened in that Sunday to Monday to Tuesday time? And when we come back in the next half hour, we could get into those details, which are interesting and relate to what a lot of people are talking about.
+And what did he tell everyone that had happened in that Sunday to Monday to Tuesday time?
+
+[00:18:23] Linda Moulton Howe:  
+And when we come back in the next half hour, we could get into those details, which are interesting and relate to what a lot of people are talking about.
 
 [00:18:33] Art Bell:  
 All right.
@@ -254,7 +257,7 @@ He was standing there, just standing there with them, and they were showing him 
 Oh, what did he say that they showed him on the screen and told him?
 
 [00:23:52] Felipe Castelo Branco (recording):  
-They showed him how is supposed to, let's say, give information in the in certain times, you know, about the things that are going to happen, and how supposed to aid in this, and showed him images of this. But what he told me is that between 2003 and 2012, he said there's this not a meteor, but there's a that's coming inside our solar system that's going to affect our electromagnetic field. That's going to affect the polar, like the pole shift type of thing, you know.
+They showed him how is supposed to, let's say, give information in certain times, you know, about the things that are going to happen, and how supposed to aid in this, and showed him images of this. But what he told me is that between 2003 and 2012, he said there's this not a meteor, but there's a that's coming inside our solar system that's going to affect our electromagnetic field. That's going to affect the polar, like the pole shift type of thing, you know.
 
 [00:24:33] Art Bell:  
 Planet X.
@@ -296,7 +299,7 @@ Yes, and he said that later on, these beings they will provide information to ce
 And if the extraterrestrials know all this is coming and know that there is biological warfare now and it will get worse, why don't they stop it?
 
 [00:26:39] Felipe Castelo Branco (recording):  
-I asked that to him many times. He said, " Has to do with direct intervention. You cannot directly intervene. You know, they can help in a certain way, and also the interaction between us and them is difficult. You have to have your energetic fields. You know, your personal vibrational frequency very balanced, you know, in order to sustain a contact and interact with them, it's very difficult interaction.
+I asked that to him many times. He said, "Has to do with direct intervention. You cannot directly intervene. You know, they can help in a certain way, and also the interaction between us and them is difficult. You have to have your energetic fields. You know, your personal vibrational frequency very balanced, you know, in order to sustain a contact and interact with them, it's very difficult interaction.
 
 [00:27:07] Linda Moulton Howe (recording):  
 Does Mr. Oliveira say to you, these blonde and red-haired beings, and the ones that are dark-skinned and short and all that this whole group, they are taking me because? Does he explain why a focus on him?
@@ -304,7 +307,7 @@ Does Mr. Oliveira say to you, these blonde and red-haired beings, and the ones t
 [00:27:28] Felipe Castelo Branco (recording):  
 On him, he said that he said like this. They are doing this to many people, but he did not specifically explain why him. He did not. He did not. He did not say that. I don't know if he knows it.
 
-[00:27:47] Linda Moulton Howe (recording):  
+[00:27:47] Linda Moulton Howe:  
 And in the wake of Spielberg's Taken, twenty hours on television, that was definitely setting the tone of a sort of sweet, an innocent genetic experiment on the earth. The experiment experience here at the Campo Grande area in Brazil makes you wonder about these tall humanoid beings, the blonds and the red hairs that have long been reported in South America and Peru, as almost as if they watch and they monitor and they interact, they interfere in some cases, but it is as if they are not going to change events if humans are in some way moving along on a timeline, and that is always something that has bothered people in the human abduction syndrome. I've heard that so many times. Why don't they stop it if they can see the future?
 
 [00:28:45] Art Bell:  
@@ -389,7 +392,7 @@ And he has repeatedly for five years gotten the impression and says that he thin
 You know, Linda. A lot of times, I think whether they're angels, devils, extraterrestrials, extra dimensionals, that our perception of that is colored by our biases, you know, our own personal biases. When something comes along that you absolutely cannot explain, your going, your brain is going to reach out and try and explain it with what you know.
 
 [00:38:26] Linda Moulton Howe:  
-Yeah, and remember that incredible Milk Hill from 2001, 787 feet across, 409 circles, perfect circular geometry on a slanted field that had six-foot ditches undulating throughout the field, and yet from the air it was perfect circular geometry. And that one formation has stopped everybody in their tracks, including some of the people out of London who have liked to go out in the fields and play around, and it was such an extraordinary formation that made everybody stand back and say, " This is not possible in terms of human understanding." What could possibly have interacted on that kind of scale? And in some ways, what's happened in Brazil, what's happening in other parts of the world, the crop formations-they are all provoking the human to look beyond where we are, that there's something trying to get our attention. Art, something like Mr. Oliveira. Who are these tall blondes and these tall red hairs with green eyes that have been reported in South America for decades, with always the story about something in the future that they have knowledge about, and that they're here monitoring and watching, and that they have limited interaction with the Earth.
+Yeah, and remember that incredible Milk Hill from 2001, 787 feet across, 409 circles, perfect circular geometry on a slanted field that had six-foot ditches undulating throughout the field, and yet from the air it was perfect circular geometry. And that one formation has stopped everybody in their tracks, including some of the people out of London who have liked to go out in the fields and play around, and it was such an extraordinary formation that made everybody stand back and say, "This is not possible in terms of human understanding." What could possibly have interacted on that kind of scale? And in some ways, what's happened in Brazil, what's happening in other parts of the world, the crop formations-they are all provoking the human to look beyond where we are, that there's something trying to get our attention. Art, something like Mr. Oliveira. Who are these tall blondes and these tall red hairs with green eyes that have been reported in South America for decades, with always the story about something in the future that they have knowledge about, and that they're here monitoring and watching, and that they have limited interaction with the Earth.
 
 [00:39:55] Art Bell:  
 And there are almost rules.
@@ -401,7 +404,7 @@ Yeah.
 Almost rules. In other words, only so much intervention is possible. Preventing a catastrophic event is not possible, but perhaps helping once it's underway is. That's hard for a lot of us to understand, but I guess there may be some kind of rules, Linda. As always, listen. We're out of time. Incredible report. As always, absolutely incredible report. Working with you all these years has been, as you know, a gigantic pleasure for me, and I hope you will continue to report for Coast.
 
 [00:40:28] Linda Moulton Howe:  
-Well, I tell you, I am going to miss you so much, and that voice that cracks the night with the thunder. And Art, thank you for the time with you, and I hope that I can keep doing reports on Coast and Dreamland Online
+Well, I tell you, I am going to miss you so much, and that voice that cracks the night with the thunder. And Art, thank you for the time with you, and I hope that I can keep doing reports on Coast and Dreamland Online.
 
 [00:40:46] Art Bell:  
 Well, I'll be back if they invite me. I'll be back from time to time to fill in. All right. So perhaps again we meet on the air. Linda, good night.
@@ -416,7 +419,7 @@ Merry Christmas to you. There you have it. `earthfiles.com` has got photographs,
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies. 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:43:18] Art Bell:  
-Good morning, everybody. Born Sylvia Shoemaker in Kansas City, Sylvia Browne was raised predominantly Catholic, but also absorbed the Jewish, Presbyterian, and Lutheran backgrounds of her extended family. At the age of three, she realized she had a psychic gift, could communicate with spirits from the other side. With the help of her grandmother Ada Coil, also established a respected psychic counselor. Sylvia came to understand her many psychic abilities, learned how to use her gifts to help others. After spending 18 years as a Catholic school teacher, Sylvia Browne decided it was time to dedicate her life to passion for spiritual knowledge. Lectures in her home with 15 to 20 friends soon grew to gatherings of 200 to 300 people in churches and town halls. Before long, she was making television appearances, as well as appearing before standing room only audiences all across the country with an M.S. in English Literature, minors in theology and comparative religion. Browne has also earned the status of master hypnotist. In '74, founded the Nirvana Foundation for Psychic Research, which is now the Sylvia Browne Corporation. In 1986, she established a non profit organization called the Society of Novus Spiritus, which has a membership in now the thousands. In a moment, Sylvia Browne. And here is Sylvia Browne. Sylvia, welcome back to the program.
+Good morning, everybody. Born Sylvia Shoemaker in Kansas City, Sylvia Browne was raised predominantly Catholic, but also absorbed the Jewish, Episcopalian, and Lutheran backgrounds of her extended family. At the age of three, she realized she had a psychic gift, could communicate with spirits from the other side. With the help of her grandmother Ada Coil, also established a respected psychic counselor. Sylvia came to understand her many psychic abilities, learned how to use her gifts to help others. After spending 18 years as a Catholic school teacher, Sylvia Browne decided it was time to dedicate her life to passion for spiritual knowledge. Lectures in her home with 15 to 20 friends soon grew to gatherings of 200 to 300 people in churches and town halls. Before long, she was making television appearances, as well as appearing before standing room only audiences all across the country with an M.S. in English Literature, minors in theology and comparative religion. Browne has also earned the status of master hypnotist. In '74, founded the Nirvana Foundation for Psychic Research, which is now the Sylvia Browne Corporation. In 1986, she established a non profit organization called the Society of Novus Spiritus, which has a membership in now the thousands. In a moment, Sylvia Browne. And here is Sylvia Browne. Sylvia, welcome back to the program.
 
 [00:44:54] Sylvia Browne:  
 Oh, it's nice to be with you, Art.
@@ -434,7 +437,7 @@ All right,
 It just simply.
 
 [00:46:01] Art Bell:  
-All right. Here's what I want to ask. I interview a lot of remote viewers, for example. Right. The interviewing one more night, and a remote viewer will say, " Remote viewing is a disciplined form of a psychic that there's a much more discipline applied, and they say that that screens out the mind's fantastical tendencies.
+All right. Here's what I want to ask. I interview a lot of remote viewers, for example. Right. I'll be interviewing one more night, and a remote viewer will say, "Remote viewing is a disciplined form of a psychic." That there's a much more discipline applied, and they say that that screens out the mind's fantastical tendencies.
 
 [00:46:26] Sylvia Browne:  
 Right.
@@ -599,13 +602,19 @@ Sixty-six.
 Sixty-six. You're right. I'm not as old as you are. But so you're right. I mean, lupus, fibromyalgia, all of that. Not even a word about those things uttered when I was.
 
 [00:56:09] Sylvia Browne:  
-Yeah, we have non-Hodgkin's lymphoma, and we have just the an ALS is on the rise, MS is on the rise. I mean, I talk to twenty people a day. I mean, I have a large, large group of sort of having my finger on the pulse of people, and they have got illnesses that doctors are just throwing up their hands and saying, " We don't know what the hell's wrong with you."
+Yeah, we have non-Hodgkin's lymphoma, and we have just the an ALS is on the rise, MS is on the rise. I mean, I talk to twenty people a day. I mean, I have a large, large group of sort of having my finger on the pulse of people, and they have got illnesses that doctors are just throwing up their hands and saying, "We don't know what the hell's wrong with you."
 
 [00:56:30] Art Bell:  
 Yeah. So the question was, is it possible we're already under biological attack? And
 
 [00:56:40] Sylvia Browne:  
-It's not. I think definitely we are. I think we've been under it for quite a while, and we haven't figured out. You know, we haven't, or else they don't want to tell us. Let's put it that way, that we are under because I talk to people day in and day out that are aching all over. They've got strange rashes. Their glands swell off and on. It's all true, and no one knows what it is.
+It's not. I think definitely we are. I think we've been under it for quite a while, and we haven't figured out. You know, we haven't, or else they don't want to tell us. Let's put it that way, that we are under because I talk to people day in and day out that are aching all over. They've got strange rashes. Their glands swell off and on.
+
+[00:56:59] Art Bell:  
+It's all true.
+
+[00:57:00] Sylvia Browne:  
+And no one knows what it is.
 
 [00:57:01] Art Bell:  
 I'm getting a ton of email on these kind of subjects. I know myself, and I don't know what to do with it. I mean, I'm not a doctor. It's hard to put it all together. But you're right. I'm getting a ton of that.
@@ -614,16 +623,16 @@ I'm getting a ton of email on these kind of subjects. I know myself, and I don't
 Oh, I do too. I get hundreds of thousands of email. I'm answering letter questions, and I'm sending people to doctors, and I'm trying to get specialists. I mean, I'm just running around like a chicken with my head cut off. You know, I when I'm on TV or I'm doing lectures, I got people standing up and saying I've got this weird thing going on, and look at the brain tumors that we're seeing. I mean, I never used to see that like we do now. And here's another thing: look at the infertility problems we're seeing.
 
 [00:57:43] Art Bell:  
-I mean, there have been incredible scary stories about infertility. I mean, across the board, American males, just across the board, becoming more and more infertile. And
+I mean, there have been incredible scary stories about infertility. I mean, across the board, American males, just across the board, becoming more and more infertile.
 
 [00:57:55] Sylvia Browne:  
-Women too. I think it's nature's way of saying we've had it with you. You know, you've torn down our rainforests. You've thrown cigarette butts in the stream and beer cans, and you know, you polluted everything. And so now, I'm not ever convinced that this world will survive. We're just going to be like the dinosaurs. The world's just going to have its way with us, and then we're going to just be eliminated. The world will survive.
+And women too. I think it's nature's way of saying we've had it with you. You know, you've torn down our rainforests. You've thrown cigarette butts in the stream and beer cans, and you know, you polluted everything. And so now, I'm not ever convinced that this world will survive. We're just going to be like the dinosaurs. The world's just going to have its way with us, and then we're going to just be eliminated. The world will survive.
 
 [00:58:25] Art Bell:  
 So otherwise, how are you feeling? So in other words, that's pretty dark stuff.
 
 [00:58:33] Sylvia Browne:  
-Yeah, and you know me well enough that I've never been. In fact, the last time I was on Montel, and I gave just a tiny bit of this, and people wrote me and said, " God Sylvia, you've always been so positive, and you've always."
+Yeah, and you know me well enough that I've never been. In fact, the last time I was on Montel, and I gave just a tiny bit of this, and people wrote me and said, "God Sylvia, you've always been so positive, and you've always."
 
 [00:58:46] Art Bell:  
 But I know you should say what you feel, especially on this program.
@@ -641,13 +650,13 @@ Never, never do it.
 And the people who listen to this program, and I've seen the photographs. One reference by Linda just before you got on, they know it's true. I mean, they know it.
 
 [00:59:28] Sylvia Browne:  
-And they take all their magnetic, and I don't know what it is, but they take their magnetic equipment, and that stuff is radioactive. I mean, what are you talking about? People with, you know, little shoes on or little boards doing that in one night? Come on, how stupid is that?
+And they take all their magnetic equipment, and I don't know what it is, but they take their magnetic equipment, and that stuff is radioactive. I mean, what are you talking about? People with, you know, little shoes on or little boards doing that in one night? Come on, how stupid is that?
 
 [00:59:45] Art Bell:  
-Ah, well, it's it is stupid. It's just plain stupid. It's not that. It's something else. And
+Ah, well, it's it is stupid. It's just plain stupid. It's not that. It's something else.
 
 [00:59:50] Sylvia Browne:  
-I think they're trying to get. I think this is some kind of a language. I think this is some kind of a symbol of where we're coming from. We're here to you know, and let's face it, if they were really here to hurt us, if they could get here, they could wipe us out. I think, and to tell you the truth, and I'll go down as being nuts, I don't care, is that I think we were colonized by them in the first place, and I you can imagine them looking down and saying, what the hell in the world happened to this group?
+And I think they're trying to get. I think this is some kind of a language. I think this is some kind of a symbol of where we're coming from. We're here to you know, and let's face it, if they were really here to hurt us, if they could get here, they could wipe us out. I think, and to tell you the truth, and I'll go down as being nuts, I don't care, is that I think we were colonized by them in the first place, and I you can imagine them looking down and saying, what the hell in the world happened to this group?
 
 [01:00:19] Art Bell:  
 You think we were colonized?
@@ -695,34 +704,34 @@ I don't know if it's fear so much as looking at it as being yes, it is fearsome,
 I tell you what, hon, back away from your phone just a little because now I'm getting a popping sound. This is not the greatest phone.
 
 [01:06:19] Sylvia Browne:  
-No, I don't know.
+No.
 
 [01:06:20] Art Bell:  
-Ever we broke up the phone company, and really, ever since then, Sylvia, it's been downhill.
+I don't know. Ever we broke up the phone company, and really, ever since then, Sylvia, it's been downhill.
 
 [01:06:26] Sylvia Browne:  
-I know. I know, and I've changed phone companies and everything, and I still get kind of rattly and goofy. But no, but I think that it really is. See, what I keep seeing is that, not to be unpleasant, but I see 50 years of just this dissension and all kinds of crazy things going on, biochemical warfare and then retaliation and then for the next fifty years it will be peace. But how this all started was, I had a host on a show ask me what I saw in you know twenty five years. I told him in fifty years, and then I got to a hundred years and it went blank on me. Now, two things could be operating: are it's because I'm sensible and scientific enough that either that's the end of things or I can't see that far. I am more apt to believe that that's the end of times. I just don't believe we have any more.
+I know. I know, and I've changed phone companies and everything, and I still get kind of rattly and goofy. But no, but I think that it really is. See, what I keep seeing is that, not to be unpleasant, but I see 50 years of just this dissension and all kinds of crazy things going on, biochemical warfare and then retaliation and then for the next fifty years it will be peace. But how this all started was, I had a host on a show ask me what I saw in you know twenty five years. I told him in fifty years, and then I got to a hundred years and it went blank on me. Now, two things could be operating, Art, because I'm sensible and scientific enough that either that's the end of things or I can't see that far. I am more apt to believe that that's the end of times. I just don't believe we have any more.
 
 [01:07:21] Art Bell:  
 The end of time. A listener, Johnny in Morongo Valley, California, asks: In the past, Sylvia has said, and maybe you didn't, that the Mayan calendar may actually end in 2003, not 2012. Have you said that in the past?
 
 [01:07:36] Sylvia Browne:  
-No, I was quoting what Edward Casey said. Edward Casey said that. I said that there would be a change in the coastlines at that time.
+No, I was quoting what Edgar Cayce said. Edgar Cayce said that. I said that there would be a change in the coastlines at that time.
 
 [01:07:46] Art Bell:  
-A change in the coastlines. Yeah.
+A change in the coastlines.
 
 [01:07:48] Sylvia Browne:  
-In other words, you know where California is, and then we're going to see some tremendous tidal waves. You know that's going to erode the coastlines, and that's when we're going to see an awful lot of these. Japan is going to be almost wiped out.
+Yeah, in other words, you know where California is, and then we're going to see some tremendous tidal waves. You know that's going to erode the coastlines, and that's when we're going to see an awful lot of these. Japan is going to be almost wiped out.
 
 [01:08:08] Art Bell:  
 An awful lot of people, like yourself, are predicting dire occurrences for the spring to the you know the middle of 2003, and so you're joining those ranks.
 
 [01:08:19] Sylvia Browne:  
-I am, and that's the first time in the history of being in this business six I mean, sixty six years of psychic, but fifty years of predicting. I have never come out with these kind
+I am, and that's the first time in the history of being in this business six I mean, sixty six years of psychic, but fifty years of predicting. I have never come out with these kind of data.
 
 [01:08:32] Art Bell:  
-Of. I understand. Did you? Did this begin? But how recent? How
+I understand. Did you? Did this begin? But how recent? How
 
 [01:08:37] Sylvia Browne:  
 Recently started? Actually, honestly, before nine eleven, I started getting antsy about everything. I really started, and I thought, oh, come on, you know, don't get caught up in all this hubbub. And then when I began to sit down, I was telling you earlier in the program, sit down and start doing the predictions. I couldn't come up with anything that was that positive.
@@ -740,16 +749,16 @@ The end of time. Do you have any concept or idea of how? I mean, would that be f
 Suddenly just goes away. I think that you know it's sort of like you know before we say you know there was a meteorite that dimmed out the sun and the no foliage grew and the dinosaurs, but I think it's more than that at this time. I think it's just man destroying man, and like I said, we're terrorists in our own country. I mean, look at like I said to you earlier, look at what we've done to our own planet.
 
 [01:10:02] Art Bell:  
-Yes, yes. And
+Yes, yes.
 
 [01:10:03] Sylvia Browne:  
-I think here we go back to the crop circles. I think that if anything, these beings from outer space are trying to give us these warnings or some kind of symbols to point to something.
+And I think here we go back to the crop circles. I think that if anything, these beings from outer space are trying to give us these warnings or some kind of symbols to point to something.
 
 [01:10:16] Art Bell:  
-Well, again, this is something we were talking about before you got on, Sylvia. If they're here and if they're so powerful, then why write in crops for us, you know, indecipherable things, beautiful but indecipherable? We can't really, as of yet, detect the meaning, and so we can't act without understanding the meaning. And if they're that powerful, then why are they not assisting us with this catastrophic event immediately ahead? Cosmological, I think
+Well, again, this is something we were talking about before you got on, Sylvia. If they're here and if they're so powerful, then why write in crops for us, you know, indecipherable things, beautiful but indecipherable? We can't really, as of yet, detect the meaning, and so we can't act without understanding the meaning. And if they're that powerful, then why are they not assisting us with this catastrophic event immediately ahead, cosmologically?
 
 [01:10:43] Sylvia Browne:  
-They would too. But I think the way the world is, and I don't mean to be mean, but I think that if they landed on the even in the White House lawn, probably somebody would shoot them. I think.
+I think they would too. But I think the way the world is, and I don't mean to be mean, but I think that if they landed on the even in the White House lawn, probably somebody would shoot them. I think.
 
 [01:10:53] Art Bell:  
 Oh, it'd be the wrong place, definitely.
@@ -779,22 +788,22 @@ I think there will be a time when they're going to make themselves known. I real
 You believe they're here now?
 
 [01:11:51] Sylvia Browne:  
-Oh, I do. I really do, and I don't think they walk around with just great big eyes and skinny bodies and funny looking. You know, I mean, I think they-it's like the Mothman prophecies. If you've ever read that, you know, I mean, they had that show up with Richard Gere that didn't even come close to what the book was. But I think that there is some that are short and tall, and you know, fat and thin, and they have to look like us, otherwise we'd say, " There's one," you know. I mean, come on.
+Oh, I do. I really do, and I don't think they walk around with just great big eyes and skinny bodies and funny looking. You know, I mean, I think they-it's like the Mothman prophecies. If you've ever read that, you know, I mean, they had that show up with Richard Gere that didn't even come close to what the book was. But I think that there is some that are short and tall, and you know, fat and thin, and they have to look like us, otherwise we'd say, "There's one," you know. I mean, come on.
 
 [01:12:23] Art Bell:  
 Do you believe? Do you believe that evil is a that there's really a devil? I mean, instead of asking you whether I think there's God, I guess you obviously do. You mentioned it earlier. Do you think there's really a devil?
 
 [01:12:41] Sylvia Browne:  
-No, I believe that man is has created his own evil. I think that rather than Lucifer and his band of legions, I think we have dark, let's say not color-wise, but inside, dark entities that separated from the very beginning that were just as bad, and we just happen to call them Lucifer and you know the band of. But I think we just have dark entities that are just irretrievable. This shows man's free will choice from the very time that he came from the divine sparkler that he separated from God. That
+No, I believe that man is has created his own evil. I think that rather than Lucifer and his band of legions, I think we have dark, let's say not color-wise, but inside, dark entities that separated from the very beginning that were just as bad, and we just happen to call them Lucifer and you know the band of. But I think we just have dark entities that are just irretrievable. This shows man's free will choice from the very time that he came from the divine sparkler that he separated from God.
 
 [01:13:14] Art Bell:  
-Was an interesting question was posed in a religious newspaper, The Spirit Daily. They called it the question of the week. Can the devil and his evil spirits read our every thought? Now I wonder how many of us in our lifetimes have said, you know, if I can just get this, just do this. I swear I'd make a deal with the devil, and they might not have said it out loud, but they might have thought it. And as perhaps God can hear our silent prayers, who's to say that the other entity, even if it's not an entity, but it's just sort of a
+There's an interesting question. It was posed in a religious newspaper, The Spirit Daily. They called it the question of the week. Can the devil and his evil spirits read our every thought? Now I wonder how many of us in our lifetimes have said, you know, if I can just get this, just do this. I swear I'd make a deal with the devil, and they might not have said it out loud, but they might have thought it. And as perhaps God can hear our silent prayers, who's to say that the other entity, even if it's not an entity, but it's just sort of a
 
 [01:13:48] Sylvia Browne:  
-A force, a
+A force.
 
 [01:13:50] Art Bell:  
-Force. Yes, thank you. That that force can't just as clearly hear your silent pleas and thoughts.
+A force. Yes, thank you. That that force can't just as clearly hear your silent pleas and thoughts.
 
 [01:13:56] Sylvia Browne:  
 Oh, I'm sure that that's true. But then, but a good person, I don't know, would maybe say that maybe in, but not really, because see, we got to. I have to anyway. You don't have to, for God's sake. I've never pushed anything down anybody's throat. I think that's horrible. But I think the chart reads that we wrote our chart before we came in. You can't make a good entity bad. We can get discouraged. We can get despondent. We can get crazy at times. But you're not going to make a good white entity bad. A bad entity is a bad entity, and that's the way it is. You see what I'm saying?
@@ -815,7 +824,7 @@ No, no, no, no, no. And I do believe that thoughts are things. And I, you know, 
 Well, then, how sure are you that that all of what's happening right now, or what you see in the next, say, fifty out fifty to a hundred years, is not being delivered to our doorstep by our own minds.
 
 [01:15:12] Sylvia Browne:  
-Oh, I think everything in this reality is by our own minds. See, I've always said this: this is the world of the unreality. You know, I think Plato said it better than anyone. We're nothing more than the shadows on the wall of the cave. But we can also distort the shadows. We are what we think. People used to say, " Tell me what you eat, and I'll tell you what you are." I always say, " Tell me what you think, and I'll tell you what you are."
+Oh, I think everything in this reality is by our own minds. See, I've always said this: this is the world of the unreality. You know, I think Plato said it better than anyone. We're nothing more than the shadows on the wall of the cave. But we can also distort the shadows. We are what we think. People used to say, "Tell me what you eat, and I'll tell you what you are." I always say, "Tell me what you think, and I'll tell you what you are."
 
 [01:15:39] Art Bell:  
 Huh. How sure of these predictions are you and that's to ask
@@ -830,31 +839,31 @@ I beg your pardon.
 Deadly sure,
 
 [01:15:50] Art Bell:  
-Deadly sure. Yeah. So many times with psychic predictions, there's always a qualifier. You know that well. So and so may happen, or it could be. No, I
+Deadly sure. Yeah. So many times with psychic predictions, there's always a qualifier. You know that well. So and so may happen, or it could be.
 
 [01:16:00] Sylvia Browne:  
-Don't. I don't deal in that. I, you know, if I get on a road and I get on a, let's say a, you know, a streak. I. No one can defer me. I'm just like a bulldog.
+No, I don't. I don't deal in that. I, you know, if I get on a road and I get on a, let's say a, you know, a streak. I. No one can defer me. I'm just like a bulldog.
 
 [01:16:13] Art Bell:  
 Yeah, you're on a four lane highway here. You're racing down the road. This is a big one, and so you're.
 
 [01:16:18] Sylvia Browne:  
-No, I won't be deterred. You know, people can say, " Well, can you modify? Can you?" No, I won't. The same thing if I'm doing a reading for somebody. If I'm convinced that they have a hot gallbladder, I'm not going to back up. I don't care if they say they don't have pain. I'm going to still nag them until I'm half nuts or they are.
+No, I won't be deterred. You know, people can say, "Well, can you modify? Can you?" No, I won't. The same thing if I'm doing a reading for somebody. If I'm convinced that they have a hot gallbladder, I'm not going to back up. I don't care if they say they don't have pain. I'm going to still nag them until I'm half nuts or they are.
 
 [01:16:36] Art Bell:  
-Let's look at that for a second. We're not going to do readings tonight, individual readings. I never do that on the air. But you've done so many of them, and in many cases, you have told people specific medical things that are wrong. They didn't even know they had wrong. How many times has that turned in reality? In other words, somebody finally gets bugged enough to go to the doctor just to say, " Watch me prove her wrong."
+Let's look at that for a second. We're not going to do readings tonight, individual readings. I never do that on the air. But you've done so many of them, and in many cases, you have told people specific medical things that are wrong. They didn't even know they had wrong. How many times has that turned in reality? In other words, somebody finally gets bugged enough to go to the doctor just to say, "Watch me prove her wrong."
 
 [01:17:00] Sylvia Browne:  
-Oh, you know, it sounds conceited. Thousands of times, I've even been able to be with somebody like you and tell you that somebody. In fact, I just did this the other day. This woman came in, and somebody by the name. I said, " Who is Bill? That's related to you." She said, " That's my brother-in-law." And I said, " He's got to go in because he's got an aorta that's ready to burst in his stomach." And she said, " Oh, don't be ridiculous. He just had a physical." But his wife, who believed in me, sent him into the doctor, and he said, " If she hadn't said this, he would have been dead." So,
+Oh, you know, it sounds conceited. Thousands of times, I've even been able to be with somebody like you and tell you that somebody. In fact, I just did this the other day. This woman came in, and somebody by the name. I said, "Who is Bill? That's related to you." She said, "That's my brother-in-law." And I said, "He's got to go in because he's got an aorta that's ready to burst in his stomach." And she said, "Oh, don't be ridiculous. He just had a physical." But his wife, who believed in me, sent him into the doctor, and he said, "If she hadn't said this, he would have been dead." So,
 
 [01:17:37] Art Bell:  
 Wow!
 
 [01:17:37] Sylvia Browne:  
-You see, that's what keeps me going day after day, hour after hour. Is because if you don't get the hits and you don't help people and you don't save, what's the use of doing it? Then why
+You see, that's what keeps me going day after day, hour after hour. Is because if you don't get the hits and you don't help people and you don't save them, then what's the use of doing it?
 
 [01:17:49] Art Bell:  
-Do you think you've been given this power?
+Why do you think you've been given this power?
 
 [01:17:52] Sylvia Browne:  
 Oh, I know why. I know that God gave it to me, and I've always treated it as such. I think Sylvia has her own issues. That we all do, but that part of me I know comes from God. It has nothing to do with Sylvia.
@@ -878,16 +887,16 @@ You don't?
 No.
 
 [01:18:53] Art Bell:  
-I mean, if you're with parents and the child that they have is going to die, and you know that, you tell them. I
+I mean, if you're with parents and the child that they have is going to die, and you know that, you tell them?
 
 [01:18:59] Sylvia Browne:  
-Tell them. But I also search my mind, and pray to God that there is some way that I can, if there's any way that there's a miracle, because I do believe in miracles. If there's a miracle possible, if there's any way that we could get them somewhere, whether it's miles or somewhere that there could be something that could be done.
+I tell them. But I also search my mind, and pray to God that there is some way that I can, if there's any way that there's a miracle, because I do believe in miracles. If there's a miracle possible, if there's any way that we could get them somewhere, whether it's miles or somewhere that there could be something that could be done.
 
 [01:19:22] Art Bell:  
-That's got to be pretty hard stuff. I mean, well,
+That's got to be pretty hard stuff.
 
 [01:19:26] Sylvia Browne:  
-The children have always been my priority, and that's the toughest. But you know what's strange? I've always found that when I tell people, whether it's on television or whatever, that somebody is passed, it's the strangest thing in the world. It's almost like it's a relief. It's I hate that word closure, but at least they know. I don't think there's anything worse than false hope for someone. You know, telling you everything's going to be all right
+I mean, well, the children have always been my priority, and that's the toughest. But you know what's strange? I've always found that when I tell people, whether it's on television or whatever, that somebody is passed, it's the strangest thing in the world. It's almost like it's a relief. It's I hate that word closure, but at least they know. I don't think there's anything worse than false hope for someone. You know, telling you everything's going to be all right
 
 [01:19:54] Art Bell:  
 When it's not.
@@ -899,7 +908,7 @@ When it's not.
 That's still some kind of gigantic burden. And if I were in your position, thank goodness I'm not. I would not want that talent. And I knew a child was going to die. I don't know that I could tell the parents. I don't know that I could do that.
 
 [01:20:14] Sylvia Browne:  
-Well, I think people know me well enough that I've had people say to me on the phone, " I'm calling you because I know that above all you'll tell me the truth." And that's probably the greatest compliment and the greatest sorrow that I do have because I will tell the truth. And Montel always warms up his audience by saying, " Please, in the name of God, literally, don't ask her if you don't want to know, because she'll tell you. So if you don't want to know, just shut up."
+Well, I think people know me well enough that I've had people say to me on the phone, "I'm calling you because I know that above all you'll tell me the truth." And that's probably the greatest compliment and the greatest sorrow that I do have because I will tell the truth. And Montel always warms up his audience by saying, "Please, in the name of God, literally, don't ask her if you don't want to know, because she'll tell you. So if you don't want to know, just shut up."
 
 [01:20:42] Art Bell:  
 So as it applies to our world situation right now, I guess it's better. My point of view is it's better to know than to not know. And if it's that close, I really would rather. Yeah,
@@ -917,10 +926,10 @@ No? I think it'll come like our Lord said, like a thief in the night. I think it
 When you realized all of this fairly recently, how long did you hold on to this before you began to make it public?
 
 [01:22:04] Sylvia Browne:  
-I think as soon as I found out, or as soon as I began to pick it up, prior to September, and I began to pick it up, I think it was around June before nine eleven happened. I put it out that very December. Do
+I think as soon as I found out, or as soon as I began to pick it up, prior to September, and I began to pick it up, I think it was around June before nine eleven happened. I put it out that very December.
 
 [01:22:26] Art Bell:  
-You begin to test it yourself? In other words, do you see that if it keeps coming back to you, is there some way internally that you can test these visions or these understandings?
+Do you begin to test it yourself? In other words, do you see that if it keeps coming back to you, is there some way internally that you can test these visions or these understandings?
 
 [01:22:37] Sylvia Browne:  
 Oh yeah, I'll go over and over again. I'll go over and over them again. You know, is this just because I'm getting older? Was I depressed that day?
@@ -935,7 +944,7 @@ Was it a bad time?
 Yeah, exactly.
 
 [01:22:47] Sylvia Browne:  
-Did I get too? Was I overloaded with too much stuff? You see, I'm saying I have to filter through all that stuff to find out that if it's valid for me. Because after all, art I live in a human body, you know, and I mean, I have my like I said, I have my own issues. So you have to separate that. The oh,
+Did I get too? Was I overloaded with too much stuff? Do you see what I'm saying? I have to filter through all that stuff to find out that if it's valid for me. Because after all, Art, I live in a human body, you know, and I mean, I have my like I said, I have my own issues. So you have to separate that. The oh,
 
 [01:23:08] Art Bell:  
 And you believe that you have successfully done that?
@@ -950,7 +959,7 @@ All right, hold it right there, Sylvia. We'll be right back. Sylvia Browne is my
 West of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:26:15] Art Bell:  
-All right, we've encouraged Sylvia to another telephone, so we might have a bit of an improvement for audio, and that's a good thing because what she's saying is, Sylvia is certainly totally unprecedented. She's joining a group of other psychics, in fact, remote viewers, who are seeing walls beyond which they see nothing, virtually concluding that one possibility is that time is ending. Produces serious conclusion indeed. I'm Art Bell. Stay right there. Once again, here is Sylvia Browne. Sylvia?
+All right, we've encouraged Sylvia to another telephone, so we might have a bit of an improvement for audio, and that's a good thing because what she's saying is, Sylvia is certainly totally unprecedented. She's joining a group of other psychics, in fact, remote viewers, who are seeing walls beyond which they see nothing, virtually concluding that one possibility is that time is ending. Pretty serious conclusion indeed. I'm Art Bell. Stay right there. Once again, here is Sylvia Browne. Sylvia?
 
 [01:26:55] Sylvia Browne:  
 Yes.
@@ -965,10 +974,10 @@ Well, I think that this has always been the training ground. Let's say for us to
 Huh?
 
 [01:27:57] Sylvia Browne:  
-I'm sure we could go other places if we wanted to. You know, I'm sure that that's not the end of it, but at least we get to go to the other side and have a great time.
+I'm sure we could go other places if we wanted to. You know, I'm sure that that's not the end of it, but at least we get to go to the other side and have a great time. That's not the end of us.
 
 [01:28:06] Art Bell:  
-That's not the end of us. What do we know about the other side? What do you since that is the apparent destination? It might be good for people to try and understand.
+What do we know about the other side? What do you since that is the apparent destination? It might be good for people to try and understand.
 
 [01:28:16] Sylvia Browne:  
 You know, for years and years, I listened to people and did you know studied astral projection and death and dying, and also hypnosis therapy, where you take people to the death, and you know it was so amazing to me. I'm a psychic scientist. If you keep getting people from every faith that have gone through death experiences as well as astral experiences, and they all see the same topography, you really have got to start sitting up and taking notice.
@@ -1049,7 +1058,7 @@ Thinning.
 I've been saying that one for a while now. The veil is thinning, and you're saying it will get toward the very end. It'll get so thin.
 
 [01:33:23] Sylvia Browne:  
-Oh yes, it will. Just almost like be able to walk across. Not to put in a commercial, but I think that's why my publisher wanted me to write the spirit guidebook now because people are, you know, maybe it was always so, but people are coming out of the closet and say, " Look, I heard my guide. I saw this person at the foot of my bed." We never used to hear that before. Maybe it was always there, but people were afraid to say. But boy, they're sure coming out with it now.
+Oh yes, it will. Just almost like be able to walk across. Not to put in a commercial, but I think that's why my publisher wanted me to write the spirit guidebook now because people are, you know, maybe it was always so, but people are coming out of the closet and say, "Look, I heard my guide. I saw this person at the foot of my bed." We never used to hear that before. Maybe it was always there, but people were afraid to say. But boy, they're sure coming out with it now.
 
 [01:33:50] Art Bell:  
 Do you think it will become so thin that people will begin to just walk across?
@@ -1073,7 +1082,7 @@ That's right.
 But some of them are real. Oh my God! I've got a whole collection.
 
 [01:34:50] Sylvia Browne:  
-I mean, Art, that sounds really crazy, but I've talked to them. And you know where I found the most is strangely enough, and I've been all over the world. Is the most that I've ever found is strangely enough in the British Isles, and I think I have somewhat of a scientific solution for that. Not only is an old country, but I think the atmosphere is so thick that electrically, because we're all electrical beings, they're able to get in easier. Because when I went back to Dublin this year, I ran into two ghosts, and you talked to them over there. They said, " Oh yeah, that was Marian Wiggins, and she was, you know, a waitress here, and we see her all the time." Ho hum. I mean, they don't pay any attention to it; they just realize it.
+I mean, Art, that sounds really crazy, but I've talked to them. And you know where I found the most is strangely enough, and I've been all over the world. Is the most that I've ever found is strangely enough in the British Isles, and I think I have somewhat of a scientific solution for that. Not only is an old country, but I think the atmosphere is so thick that electrically, because we're all electrical beings, they're able to get in easier. Because when I went back to Dublin this year, I ran into two ghosts, and you talked to them over there. They said, "Oh yeah, that was Marian Wiggins, and she was, you know, a waitress here, and we see her all the time." Ho hum. I mean, they don't pay any attention to it; they just realize it.
 
 [01:35:32] Art Bell:  
 Well, we were talking about the topography of the other side a little while ago. Obviously, some spirits don't make it to that topography, so they instead remain here.
@@ -1085,10 +1094,16 @@ Yeah, and they don't. They're not too thrilled about us occupying their residenc
 Do you have any idea why this occurs, or what process prevents them from going where they should?
 
 [01:36:06] Sylvia Browne:  
-It usually, always is some kind of, and it's so fluky because I've seen people die dramatically and make it, and I've seen other people die dramatically and not. Exactly. And it doesn't seem that if they were religious, non-religious, it just seems to be a fluke. It's something that is unfinished, undone, and what I have found that seems to be a thread that runs through it is that there is an unresolved love affair or a mother with a child. Yes. Always has to do with love somehow.
+It usually, always is some kind of, and it's so fluky because I've seen people die traumatically and make it, and I've seen other people die traumatically and not.
+
+[01:36:16] Art Bell:  
+Exactly.
+
+[01:36:17] Sylvia Browne:  
+And it doesn't seem that if they were religious, non-religious, it just seems to be a fluke. It's something that is unfinished, undone, and what I have found that seems to be a thread that runs through it is that there is an unresolved love affair or a mother with a child. Yes. Always has to do with love somehow.
 
 [01:36:46] Art Bell:  
-Somehow. Time either for a ghost or on the other side? Does it have any relationship to what we think of as time?
+Somehow. Is time either for a ghost or on the other side, does it have any relationship to what we think of as time?
 
 [01:36:54] Sylvia Browne:  
 Nothing, and that's why people constantly ask me if Aunt Martha or their husband misses them. No, and I could say without any doubt. Of course they don't, because you see, to them, even if you're going to live into your eighties, which, by the way, whether you're going to realize it or not, you will, Art. But you, to them, the people that have gone before you, it's like two days. It's like I'll see you next week. I mean, it's no big deal to them.
@@ -1103,10 +1118,10 @@ Yes.
 That's pretty interesting.
 
 [01:37:31] Sylvia Browne:  
-Well, you're tough, hard. You're also stubborn, and that's not negative. Have you ever noticed?
+Well, you're tough, Art. You're also stubborn, and that's not negative. Have you ever noticed?
 
 [01:37:37] Art Bell:  
-Let me read something to you, Sylvia. I recently picked up a. As an email was sent to me, I recently picked up a new primary care physician. After two visits and exhaustive lab tests, my doctor said I was doing fairly well for my age. A little concerned about that comment, I couldn't resist asking him, " Do you think I'll live to be eighty?" He asked, " Well, do you smoke tobacco or drink beer?" No, I said. Never done either. Asked, " Do you eat ribeye steaks and barbecue ribs?" No, I said. Heard the red meat is very unhealthy. Do you spend a lot of time in the sun? You know, like playing golf. He asked. No, I don't. And do you gamble, drive fast cars, fool around with sexy women? No, I said. Never done any of those things. So he looked at me hard and said, " Then what the hell do you want to live to be eighty for?
+Let me read something to you, Sylvia. I recently picked up a. As an email was sent to me, I recently picked up a new primary care physician. After two visits and exhaustive lab tests, my doctor said I was doing fairly well for my age. A little concerned about that comment, I couldn't resist asking him, "Do you think I'll live to be eighty?" He asked, "Well, do you smoke tobacco or drink beer?" No, I said. Never done either. Asked, "Do you eat ribeye steaks and barbecue ribs?" No, I said. Heard the red meat is very unhealthy. Do you spend a lot of time in the sun? You know, like playing golf. He asked. No, I don't. And do you gamble, drive fast cars, fool around with sexy women? No, I said. Never done any of those things. So he looked at me hard and said, "Then what the hell do you want to live to be eighty for?
 
 [01:38:19] Sylvia Browne:  
 I mean, it'll just seem like eight hundred.
@@ -1127,7 +1142,7 @@ Well, because you see, this is hell. It very goes very much along with Genesis. 
 Yeah, bad camping trip. Most of us, except for these few who seem to be trapped. I don't know what other right word there is for it.
 
 [01:40:05] Sylvia Browne:  
-Yeah, they are trapped. You're absolutely right. They're trapped in their own time warp. But if you stop and think about it, from all the billions of people that have lived and died, we make such a big to do about the people that are not, because of course it makes news. Because there you go with the survival research. But think about it: all the billions of people that have gone that have made it, they make a big to do about this small number of people. The majority of people make it, and even those people that don't. There was a famous case, very documented, of the lady in Brown. She was probably the most photographed ghost in history in England. And every day at 2:30, she came down the steps, and everybody photographed her. Well, one day she didn't come down, and everybody called and said, " What the hell happened?" I said, " Somebody got her. Somebody finally grabbed her and said, ' Look, kid, get over here.'"
+Yeah, they are trapped. You're absolutely right. They're trapped in their own time warp. But if you stop and think about it, from all the billions of people that have lived and died, we make such a big to do about the people that are not, because of course it makes news. Because there you go with the survival research. But think about it: all the billions of people that have gone that have made it, they make a big to do about this small number of people. The majority of people make it, and even those people that don't. There was a famous case, very documented, of the lady in Brown. She was probably the most photographed ghost in history in England. And every day at 2:30, she came down the steps, and everybody photographed her. Well, one day she didn't come down, and everybody called and said, "What the hell happened?" I said, "Somebody got her. Somebody finally grabbed her and said, ' Look, kid, get over here.'"
 
 [01:40:58] Art Bell:  
 You believe Atlantis is coming back, don't you?
@@ -1142,7 +1157,13 @@ You are not the first to talk about a polar tilt, so many of my guests lately ha
 I think it was thirty years ago, and everybody said, you know, she's really a nice person, but she's not. In fact, it was validated, I guess, in about 1970 when I was on People Are Talking up here in Northern California, and I said, you know, we're in a polar tilt. I got letters saying, you know, we really like you. We think you're sweet, but you're crazy. But I thought then, look at our climate changes. Like I said, look at our glaciers melting. Of course, we're in a polar tilt.
 
 [01:41:49] Art Bell:  
-And Atlantis, the Atlantis, will begin to show itself. Oh yeah, you're right. You're saying by 2023, and then completely there by 2026.
+And Atlantis, the Atlantis, will begin to show itself.
+
+[01:41:52] Sylvia Browne:  
+Oh yeah, it'll rise.
+
+[01:41:53] Art Bell:  
+You're saying by 2023, and then completely there by 2026.
 
 [01:41:58] Sylvia Browne:  
 Yeah, we watch all the real estate agents over there.
@@ -1169,7 +1190,7 @@ Right.
 Heard about that? Well, yes. That's awfully well documented, and so it would seem that something is 2,200 feet below sea level. Now, the original question would be how anything could get 2,200 feet down. Last ice age would only account for about 300 miles of ocean level, not 2,200 feet. That would be more years than man is known to have.
 
 [01:43:12] Sylvia Browne:  
-Exactly. Well, not only that, but if we know, when I was in Alexandria, we know that Cleopatra's temple is submerged because you see it's been close enough in lifetime, and the archaeologists found it. But let's say we had. Five or six thousand years upon. Beyond that, we'd say, " Oh, come on!" She didn't have a temple there. But now they know it is.
+Exactly. Well, not only that, but if we know, when I was in Alexandria, we know that Cleopatra's temple is submerged because you see it's been close enough in lifetime, and the archaeologists found it. But let's say we had 5,000 or 6,000 years upon, beyond that, we'd say, "Oh, come on!" She didn't have a temple there. But now they know it is.
 
 [01:43:39] Art Bell:  
 Do you? Do you think? I mean, you said that all may come to an end, Sylvia. Do you think that we? You do believe in reincarnation, don't you?
@@ -1196,10 +1217,10 @@ Hold tight, Sylvia. Hold tight. We'll be right back.
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:46:47] Art Bell:  
-You ever wonder if it's all baloney? And I mean all baloney. I'll talk to you about that in a moment. I don't know if I really believe that, but I have dark, wondering thoughts about it. We'll talk with Sylvia Browne about it in a moment. What if it's all? I just played what I consider to be a really beautiful song about reincarnation. And you know, I tend myself to believe in that, and certainly in something more than we are now. I mean, you people will say to you, " Look around you, God is everywhere in every detail, every thing. It's so perfect." But then there's another argument, folks, and that is that it would have to be that way for us to have evolved and be here, for us to consider everything to be God all around us. Maybe just ourselves fooling ourselves. In other words, yes, the leaves are perfect and they are so beautiful, and the changing of the seasons and the snow and the rocks and the magnificence of everything that's on the earth that allows us to be here, but it has to be here for us to have evolved, and there's the Amazing Randi, and then there's Matthew Alper, who I think convinced me that even if you go into the darkest part of the jungle where man has never been before, and you find people have never been touched by man, modern man, they worship something, absolutely, the sun, the earth. They worship something. They do sacrifices to stuff, and all you know, they all have some kind of belief. It's innate within man to always.
+You ever wonder if it's all baloney? And I mean all baloney. I'll talk to you about that in a moment. I don't know if I really believe that, but I have dark, wondering thoughts about it. We'll talk with Sylvia Browne about it in a moment. What if it's all? I just played what I consider to be a really beautiful song about reincarnation. And you know, I tend myself to believe in that, and certainly in something more than we are now. I mean, you people will say to you, "Look around you, God is everywhere in every detail, every thing. It's so perfect." But then there's another argument, folks, and that is that it would have to be that way for us to have evolved and be here, for us to consider everything to be God all around us. Maybe just ourselves fooling ourselves. In other words, yes, the leaves are perfect and they are so beautiful, and the changing of the seasons and the snow and the rocks and the magnificence of everything that's on the earth that allows us to be here, but it has to be here for us to have evolved, and there's the Amazing Randi, and then there's Matthew Alper, who I think convinced me that even if you go into the darkest part of the jungle where man has never been before, and you find people have never been touched by man, modern man, they worship something, absolutely, the sun, the earth. They worship something. They do sacrifices to stuff, and all you know, they all have some kind of belief.
 
 [01:48:26] Sylvia Browne:  
-It seems to be innate within man to love something or be holding to something that's greater than him. Problem is-
+It's innate within man to always- It seems to be innate within man to love something or be holding to something that's greater than him. Problem is-
 
 [01:48:37] Art Bell:  
 Yeah. Problem is, Sylvia, that his contention is that the greatest fear man has, probably an accurate one, is fear of death.
@@ -1262,7 +1283,7 @@ So it's sensible then to believe there are others. You believe they're going to 
 Oh, I do. I believe they walk among us now.
 
 [01:52:42] Art Bell:  
-But to make us in mass realize that they are here.
+But to make us en masse realize that they are here.
 
 [01:52:46] Sylvia Browne:  
 Yeah, see, I do think that with all of the dire predictions, I think there's going to be a marvelous harmonic convergence, which means nothing more than people coming to a great amount of spirituality and understanding of not only just what the other side is, but what life really meant, and that this school is closing. We've run out of funds.
@@ -1286,13 +1307,13 @@ And you believe
 That people fear life more than
 
 [01:53:25] Art Bell:  
-Before all of this ends, before the end of time arrives, or whatever's ending. I guess time that these others will arrive, and they will show us other things that we have imagined, like anti gravity.
+Before all of this ends, before the end of time arrives, or whatever's ending. I guess time that these others will arrive, and they will show us other things that we have imagined, like antigravity.
 
 [01:53:37] Sylvia Browne:  
-Sure, the antigravitational rods, which I'm convinced, and I talked to Dr. Zahi Hawass, and he said to me privately, " Of course, here I am." He said, " I would never say this openly, but I believe you." I said, " Come on, these stones didn't get here by any thousands of people. They were, and I."
+Sure, the antigravitational rods, which I'm convinced, and I talked to Dr. Zahi Hawass, and he said to me privately, "Of course, here I am." He said, "I would never say this openly, but I believe you." I said, "Come on, these stones didn't get here by any thousands of people. They were, and I."
 
 [01:53:58] Art Bell:  
-No, wait a minute. All slowed down. Now, what exactly did Zahi say to you?
+No, wait a minute. Oh, slow down now. What exactly did Zahi say to you?
 
 [01:54:02] Sylvia Browne:  
 He said to me that he didn't, he would never say this openly, but that he believed what I said that there was anti-gravitational rods that actually lifted the stones up from.
@@ -1316,7 +1337,7 @@ Antiquities. Yes.
 Yeah.
 
 [01:54:38] Art Bell:  
-No, that's quite true. I never got that far myself. Was Zahi said it is a great mystery. Aught. That's what he said. But he never went quite that far. Some sort of rods that allowed the manipulation of gravity.
+No, that's quite true. I never got that far myself with Zahi. He said, "It is a great mystery, Art." That's what he said. But he never went quite that far. Some sort of rods that allowed the manipulation of gravity.
 
 [01:54:55] Sylvia Browne:  
 Yeah, but see, he-if you get him pinned down, he'll kind of do a blah blah blah with you. You know, I mean, he won't. If you pin him down, he just won't get into it that much.
@@ -1331,13 +1352,13 @@ Oh yeah.
 Huh. When and you believe there are people from Andromeda? Andromeda, of course, relatively close.
 
 [01:55:25] Sylvia Browne:  
-I think that Andromeda is probably where we've been colonized most. I'm sure we have some Pleiades and all that, but I think that most of the people that I found or did regressions with, and those go into the thousands, keep mentioning Andromeda. So I think that makes sense. Not only, like I said, from the distance factor, but that we did come. And every time I take someone into a past, not only in this life, but let's say to another planet, no planet seems to be as maniacal as this one. In fact, when I was a young girl in Missouri, my guide said to me, my spirit guide said, " This is the insane asylum of the universe." And for a young Catholic Jewish girl, I thought, well, that's a mean thing to say. But after you grow up and you get older, you think, my God, this is there. Everything that you could ever even imagine or not imagine in horror goes on in this world, and that's not being negative. It's just the molestations, the kidnapping, the murders, the serials. I mean, it's just things that man has ever even thought of are going. Cannibalism. I mean, it's just horrifying.
+I think that Andromeda is probably where we've been colonized most. I'm sure we have some Pleiades and all that, but I think that most of the people that I found or did regressions with, and those go into the thousands, keep mentioning Andromeda. So I think that makes sense. Not only, like I said, from the distance factor, but that we did come. And every time I take someone into a past, not only in this life, but let's say to another planet, no planet seems to be as maniacal as this one. In fact, when I was a young girl in Missouri, my guide said to me, my spirit guide said, "This is the insane asylum of the universe." And for a young Catholic Jewish girl, I thought, well, that's a mean thing to say. But after you grow up and you get older, you think, my God, this is there. Everything that you could ever even imagine or not imagine in horror goes on in this world, and that's not being negative. It's just the molestations, the kidnapping, the murders, the serials. I mean, it's just things that man has ever even thought of are going. Cannibalism. I mean, it's just horrifying.
 
 [01:56:36] Art Bell:  
 If there is this other side that I just cast some doubt on a little while ago, what do the entities on that other side look like? Is there a way to put a?
 
 [01:56:52] Sylvia Browne:  
-We look like us. We're in glorified body. I think that goes very much along with Christ saying to Magdalene, " Don't touch me yet. I'm not of this earth, but she's-he certainly looks real. We're glorified. In fact, my when my guide said to me, " I'm more real than you are," I thought, " What the hell is that about?" Because she said to me, " You know, you're actually ghost in our world. We're the real world. You're the world of the unreality." And you know, when you touch yourself, you say, " Well, look, I'm molecularly solid, for God's sake." But apparently, they are more solid and real than we are. And I think more than anything, as I get older, I realize that my molecular structure is not as solid as I would like it to be.
+We look like us. We're in glorified body. I think that goes very much along with Christ saying to Magdalene, "Don't touch me yet. I'm not of this earth, but she's-he certainly looks real. We're glorified. In fact, my when my guide said to me, "I'm more real than you are," I thought, "What the hell is that about?" Because she said to me, "You know, you're actually ghost in our world. We're the real world. You're the world of the unreality." And you know, when you touch yourself, you say, "Well, look, I'm molecularly solid, for God's sake." But apparently, they are more solid and real than we are. And I think more than anything, as I get older, I realize that my molecular structure is not as solid as I would like it to be.
 
 [01:57:36] Art Bell:  
 Have you ever? This comes from a listener, Mark in Tucson, Arizona. Have you ever been concerned because there is the possibility, you know, that you have been deceived in some manner by some negative force, a demon, even.
@@ -1349,16 +1370,16 @@ Oh, yeah, I've heard that before.
 Well, now I've interviewed a lot of exorcists, and they say they are here. And of course, there are warnings in the Bible about those who would prophesize, and so that's something that has to have gone through your mind at least.
 
 [01:58:08] Sylvia Browne:  
-Yeah, but I think that if you really, really are trying to do good and you love God and you're trying to do good for people, I don't choose to give too much attention to the devil. I think, in fact, we've made the devil too important. Why do we just have a great big God and a little bitty devil? We've got so much of this folder all about demonic possession and demons and all that. Let's, you know, and there we go again. What we think? Why don't we just look at God being a loving God who's given us a place to react and learn from, and forget about somebody that's going to always be and how egotistical. I have a friend which I won't mention because she's very fairly famous. Thinks that the devil's always bothering her, and I said to her one day, " What? Who are you anyway that you're so important that the devil would just want to bother you? Is there something else the devil would want to do if there is such a thing? I mean, that's kind of reverse ego, isn't?
+Yeah, but I think that if you really, really are trying to do good and you love God and you're trying to do good for people, I don't choose to give too much attention to the devil. I think, in fact, we've made the devil too important. Why do we just have a great big God and a little bitty devil? We've got so much of this folder all about demonic possession and demons and all that. Let's, you know, and there we go again. What we think? Why don't we just look at God being a loving God who's given us a place to react and learn from, and forget about somebody that's going to always be and how egotistical. I have a friend which I won't mention because she's very fairly famous. Thinks that the devil's always bothering her, and I said to her one day, "What? Who are you anyway that you're so important that the devil would just want to bother you? Is there something else the devil would want to do if there is such a thing? I mean, that's kind of reverse ego, isn't?
 
 [01:59:11] Art Bell:  
 I guess perhaps it is.
 
 [01:59:13] Sylvia Browne:  
-You know, I'm so important that the devil's just going to, and I don't blame people for you know. I see. I've read all 26 versions of the Bible, so I love people to quote Bible to me, whether it's Leviticus or Deuteronomy. Do not consort with seers and sorcerers. But it's funny. Then, as you go down the into the next chapter, it says Joseph, if you interpret dreams, come over here and interpret our dreams for us. It does,
+You know, I'm so important that the devil's just going to, and I don't blame people for you know. I see. I've read all 26 versions of the Bible, so I love people to quote Bible to me, whether it's Leviticus or Deuteronomy. Do not consort with seers and sorcerers. But it's funny. Then, as you go down the into the next chapter, it says Joseph, if you interpret dreams, come over here and interpret our dreams for us.
 
 [01:59:37] Art Bell:  
-Yes, it's true.
+It does, yes. It's true.
 
 [01:59:38] Sylvia Browne:  
 I mean, you get real crazy with that.
@@ -1367,10 +1388,10 @@ I mean, you get real crazy with that.
 So you thought that out and you've rationalized it that way.
 
 [01:59:47] Sylvia Browne:  
-Oh my God! I think that's why I put myself through so much testing. In the beginning, my grandmother used to just rail at me. She said, " What's wrong with you? I mean, you know, I had voices and I had visions, and I said, you know, here I was going to be a Catholic schoolteacher, and I put myself through all this testing. And my grandmother said, " Why don't you leave it alone?" And I said, " But grandmother, you know, grandma said, you know, we could be schizophrenic, and there could be 300 years of it, and nobody figured it out." And I think that's why I was the only one out of the group that ever tested. I was tested by, you know, Doctor Beal, Doctor Blattner, Renick, you name it.
+Oh my God! I think that's why I put myself through so much testing. In the beginning, my grandmother used to just rail at me. She said, "What's wrong with you? I mean, you know, I had voices and I had visions, and I said, you know, here I was going to be a Catholic schoolteacher, and I put myself through all this testing. And my grandmother said, "Why don't you leave it alone?" And I said, "But grandmother, you know, grandma said, you know, we could be schizophrenic, and there could be 300 years of it, and nobody figured it out." And I think that's why I was the only one out of the group that ever tested. I was tested by, you know, Doctor Beal, Doctor Blattner, Renick, you name it.
 
 [02:00:24] Art Bell:  
-Oh, I realized there's been a whole lot of testing of you. I know that
+Oh, I realized there's been a whole lot of testing of you. I know that.
 
 [02:00:27] Sylvia Browne:  
 Exactly. And no one in my family was tested. My uncle wasn't. My grandmother wasn't. Of course, in those days, what did they know about MMPIs or anything? They didn't know. But I wasn't about to put myself in a position of teaching kids if I was a lunatic running around.
@@ -1379,7 +1400,7 @@ Exactly. And no one in my family was tested. My uncle wasn't. My grandmother was
 Have you ever questioned your own sanity through all this? I mean...
 
 [02:00:47] Sylvia Browne:  
-I think that when I was eighteen, I was very concerned about the fact because you see, at that point, I was in Catholic college and I was going to be a teacher. And of course, you know, Catholicism is full of possession and all that stuff. And I thought, Good Lord, I don't want to be teaching these kids and being goofy. So that's when I really went over to a doctor world at University Kansas and really began to get into it. You know, and every report came back and said Sylvia is very normal, in fact, extraordinarily normal. But she's got something very paranormal going on with her. And I've always said that of all the people in the world, Art, I'm probably the most reluctant of, let's say, the medium or psychics, because any of my staff, which is huge, and my people, if I run it up the flagpole and it doesn't weigh, it comes down. I don't believe in this airy fairy goofy stuff, you know.
+I think that when I was eighteen, I was very concerned about the fact because you see, at that point, I was in Catholic college and I was going to be a teacher. And of course, you know, Catholicism is full of possession and all that stuff. And I thought, Good Lord, I don't want to be teaching these kids and being goofy. So that's when I really went over to a doctor world at University Kansas and really began to get into it. You know, and every report came back and said Sylvia is very normal, in fact, extraordinarily normal. But she's got something very paranormal going on with her. And I've always said that of all the people in the world, Art, I'm probably the most reluctant of, let's say, the medium or psychics, because any of my staff, which is huge, and my people, if I run it up the flagpole and it doesn't wave, it comes down. I don't believe in this airy fairy goofy stuff, you know.
 
 [02:01:44] Art Bell:  
 You mentioned a while ago ego. The remote viewers really struggle with that word and with their own ego to separate their own ego and their fantasy from what they perceive. That's the hardest they say to do of all is to excise your own ego from what you see. Would you agree with that?
@@ -1427,16 +1448,16 @@ And what? What's on the CD?
 The CD is meditation to get a hold of your spirit guide.
 
 [02:06:41] Art Bell:  
-Okay. So in other words, in the book you explain it, in the CD
+Okay. So in other words, in the book you explain it. In the CD, you provide it.
 
 [02:06:44] Sylvia Browne:  
-You explain exactly how you get a hold of your spirit guides, what they look like, how you can get a hold of them, and then there is an accompanying DVD with it.
+You explain exactly how you get a hold of your spirit guides, what they look like, how you can get a hold of them, and then there is an accompanying CD with it.
 
 [02:06:56] Art Bell:  
 What will your spirit guide look like?
 
 [02:06:59] Sylvia Browne:  
-They look like we do. I mean, mine is sort of Aztec looking. Yours is a dark-haired male with curly hair. I mean, we all have guides, and the chances of you and I being a guide to someone is about a hundred percent. We do a roundabout. Huh.
+They look like we do. I mean, mine is sort of Aztec looking. Yours is a dark-haired male with curly hair. I mean, we all have guides, and the chances of you and I being a guide to someone is about 100%. We do a roundabout. Huh.
 
 [02:07:17] Art Bell:  
 So they put us to work.
@@ -1454,10 +1475,10 @@ Oh yeah, I think the more we can call on, it's like we talked about earlier. The
 And you think that the meditation exercises in the CD is the
 
 [02:08:24] Sylvia Browne:  
-Oh I know it will
+Oh, I know it will.
 
 [02:08:25] Art Bell:  
-A pathway to doing that
+A pathway to doing that?
 
 [02:08:27] Sylvia Browne:  
 Absolutely know it will because it's like finding a place for them to come. You know, you make a place. It's like the Field of Dreams. You make a place, and they'll come.
@@ -1535,10 +1556,10 @@ Mm.
 Two months ago, I've been just started doing meditations on contacting my spirit guide.
 
 [02:11:19] Sylvia Browne:  
-Yes, and
+Yes.
 
 [02:11:20] Caller 1 (Sean):  
-I've actually felt that I was contacted by my spirit guide.
+And I've actually felt that I was contacted by my spirit guide.
 
 [02:11:23] Sylvia Browne:  
 Sure,
@@ -1586,13 +1607,13 @@ Hello. Yes. Good morning, Art and Sylvia.
 Good morning, sir.
 
 [02:13:06] Caller 2 (Derek Law):  
-I first like to congratulate and wish you well on your upcoming retirement.
+I'd first like to congratulate you and wish you well on your upcoming retirement.
 
 [02:13:11] Art Bell:  
 Thank you.
 
 [02:13:11] Caller 2 (Derek Law):  
-To keep that skull and crossbones handy.
+And tell you to keep that skull and crossbones handy.
 
 [02:13:13] Art Bell:  
 Thank you.
@@ -1622,10 +1643,10 @@ Yeah, they're kind of like little. I don't want to call them Taliban, but they'r
 No, not telephone. Okay. Also, how to contact you? He wanted to know how to contact you.
 
 [02:14:23] Sylvia Browne:  
-Oh, you can just get on `Sylvia.org`. I mean, that's as simple as it is. `Sylvia.org` is my website. You can find out all the information about me.
+Oh, you can just get on `sylvia.org`. I mean, that's as simple as it is. `sylvia.org` is my website. You can find out all the information about me.
 
 [02:14:32] Art Bell:  
-`Sylvia.org`. Okay, well that's easy. East of the Rockies, you're on the air with Sylvia Browne.
+`sylvia.org`. Okay, well that's easy. East of the Rockies, you're on the air with Sylvia Browne.
 
 [02:14:38] Caller 3:  
 Hi.
@@ -1790,7 +1811,19 @@ I'm sorry. I'm sorry. I just wanted to let you know I do really like your show. 
 Fallen angels. Sir, what is the question?
 
 [02:22:08] Caller 5 (Fraser):  
-I just want to know maybe you know how he what you know you might think about that about fallen angels. No, not necessarily that there. This guy that I have received a few newsletters from. You know, I had a subscription to it. Had ten seconds. I'm sorry. I'm
+I just want to know maybe you know how he what you know you might think about that.
+
+[02:22:13] Art Bell:  
+About fallen angels?
+
+[02:22:14] Caller 5 (Fraser):  
+No, not necessarily that there. This guy that I have received a few newsletters from. You know, I had a subscription to it. Had-
+
+[02:22:24] Art Bell:  
+Ten seconds.
+
+[02:22:26] Caller 5 (Fraser):  
+I'm sorry. I'm
 
 [02:22:28] Sylvia Browne:  
 I don't know what the question is.
@@ -1907,13 +1940,13 @@ Hello. Hello. Hello, Sylvia.
 Yes.
 
 [02:28:20] Caller 7:  
-Very nice to talk. Be talking to you right now. I've got two two quick questions for you.
+Very nice to talk- be talking to you right now. I've got two quick questions for you.
 
 [02:28:24] Sylvia Browne:  
 Yes.
 
 [02:28:25] Caller 7:  
-One is: Is it possible to come back, like reincarnate as the same exact physical person.
+One is: Is it possible to come back, like reincarnate as the same exact physical person?
 
 [02:28:33] Sylvia Browne:  
 Well, you're not the exact. I mean, you're all essence. You know what I mean. You always will stay who you are.
@@ -1937,7 +1970,7 @@ All right, I can't believe you just said that.
 Why?
 
 [02:29:23] Caller 7:  
-I'm the hugest Elvis fan. I've been read a lot of book. I knew exactly about that. Actually, he had twin that didn't come in with him.
+I'm the hugest Elvis fan. I've been read a lot of book. I knew exactly about that. Actually, he had a twin that didn't come in with him.
 
 [02:29:34] Sylvia Browne:  
 Yeah, exactly.
@@ -1952,7 +1985,7 @@ That's amazing.
 Anything else, sir?
 
 [02:29:42] Caller 7:  
-Sylvia, I love what you do to people. You're a huge inspiration. I hope you. I don't even notice it. I love what you do.
+Sylvia, I love what you do to people. You're a huge inspiration. I hope you- I don't even know what to say. I love what you do.
 
 [02:29:53] Sylvia Browne:  
 Thank you.
@@ -1967,7 +2000,13 @@ Hi, Art.
 Hi,
 
 [02:30:03] Caller 8:  
-Sylvia. Yes. Hi. Yeah. I just want to say I didn't believe in any of the things that you do until from anyone. I didn't see you. I saw you first time two or three years on a TV show on the Black Gentlemen Show. Yeah, Montel. That's it. Well, I didn't know whether I could mention him or not.
+Sylvia. Yes. Hi. Yeah. I just want to say I didn't believe in any of the things that you do until from anyone. I didn't see you. I saw you first time two or three years on a TV show on the black gentleman's show.
+
+[02:30:16] Sylvia Browne:  
+Yeah, Montel.
+
+[02:30:17] Caller 8:  
+That's it. Well, I didn't know whether I could mention him or not.
 
 [02:30:20] Art Bell:  
 Sure, you can.
@@ -2003,10 +2042,10 @@ Oh, they do. They protect you, and they do. And I think the more we protect ours
 Sylvia, this is a big thrill for me. I mean, I'm telling you because I've been skeptical all my life. You know, I'm somewhat agnostic, and I'd be a complete atheist, but they don't have any holidays.
 
 [02:31:47] Sylvia Browne:  
-No, they don't. They don't.
+No, they don't. They don't. Not much fun.
 
 [02:31:51] Caller 8:  
-Not much fun. But our God loves you too, and you know, Godspeed in your journeys. After the 31st, I've been listening to you when I could find you since 1993.
+But our God loves you too, and you know, Godspeed in your journeys. After the 31st, I've been listening to you when I could find you since 1993.
 
 [02:32:05] Art Bell:  
 For a while, huh?
@@ -2051,13 +2090,7 @@ Absolutely.
 Because I walk these people to the door.
 
 [02:33:34] Sylvia Browne:  
-I know.
-
-[02:33:34] Caller 9:  
-It's
-
-[02:33:34] Sylvia Browne:  
-Wonderful. It's wonderful. People that have never done it don't know what they're missing.
+I know. It's wonderful. It's wonderful. People that have never done it don't know what they're missing.
 
 [02:33:38] Caller 9:  
 Oh, it's just, I'm truly, truly blessed. And I want to-
@@ -2105,16 +2138,16 @@ Is this Wildcard line?
 Yes, it is.
 
 [02:34:56] Caller 10 (Julie):  
-Hi, hi. This is Julie from Santa Fe. What an honor it is to talk to you tonight, Sylvia. I have a quick question for you. I read one of your books on déjà vu and what déjà vu meant, and my question for you is: Why is my déjà vu always negative? It's always forewarns me of bad things to come.
+Hi, hi. This is Julie from Santa Fe. What an honor it is to talk to you tonight, Sylvia. I have a quick question for you. I read one of your books on déjà vu and what déjà vu meant, and my question for you is: Why is my déjà vu always negative? It always forewarns me of bad things to come.
 
 [02:35:16] Sylvia Browne:  
-It can be anything. It means seen before seen, and but pay attention to that because see, I think you're getting this déjà vu that's negative. But then ask God to take you further and see if you can't prevent it or help. If that weren't the case, I wouldn't been able to tell. Can't Herkinrath not to get on the plane out of Chicago so he didn't go down in flames. I mean, sometimes it's a warning that you should open your mouth and tell people.
+It can be anything. It means seen before seen, and but pay attention to that because see, I think you're getting this déjà vu that's negative. But then ask God to take you further and see if you can't prevent it or help. If that weren't the case, I wouldn't have been able to tell Kent Herkenrath not to get on the plane out of Chicago so he didn't go down in flames. I mean, sometimes it's a warning that you should open your mouth and tell people.
 
 [02:35:44] Caller 10 (Julie):  
 Okay. Kind of in the business. Revolves around death of a loved one or friend or somebody that I know.
 
 [02:35:50] Sylvia Browne:  
-Yeah, but see if you can't help because you're given this for a reason, and there's nothing to say that psychics or the psychic insight in déjà vu isn't also protective? I mean, if I saw Art or you or somebody getting on a plane, and I saw a crashing, can you believe that I'm going to tell you to do it? I'm going to say, " Don't you dare get on the plane!"
+Yeah, but see if you can't help because you're given this for a reason, and there's nothing to say that psychics or the psychic insight in déjà vu isn't also protective? I mean, if I saw Art or you or somebody getting on a plane, and I saw a crashing, can you believe that I'm going to tell you to do it? I'm going to say, "Don't you dare get on the plane!"
 
 [02:36:10] Art Bell:  
 I the biggest troubles I've had in my life, Sylvia, have come when I've ignored.
@@ -2216,16 +2249,22 @@ And I had three real quick questions, Sylvia. I feel I've been given a gift, and
 Sure, it's real. But listen to me. One thing you have to do, and this is for all the listeners, is for God's sake, validate it. Don't just go out on a limb with you know with no view. Validated. In other words, what you say, then try to validate it. Every reading I do, I say to people, write me back, talk to me, tell me, email me. You know, anybody can give out anything, but you want to be validated. So validate yourself.
 
 [02:39:59] Art Bell:  
-How do you do that? I mean, you follow through.
+How do you do that? I mean, you follow through. You test yourself. You let others test you.
 
 [02:40:02] Sylvia Browne:  
-You test yourself. You let others test you. When I send a tape with someone, I usually send a form. You know, was she right? Was she wrong? Where was she right? Where was she wrong? You know, in other words, you don't have any perspective then of you know just spewing out anything. Anybody can spew out anything. They can. Then you're Miss Cleo. You know.
+When I send a tape with someone, I usually send a form. You know, was she right? Was she wrong? Where was she right? Where was she wrong? You know, in other words, you don't have any perspective then of you know just spewing out anything. Anybody can spew out anything.
+
+[02:40:21] Art Bell:  
+They can.
+
+[02:40:22] Sylvia Browne:  
+Then you're Miss Cleo. You know.
 
 [02:40:24] Art Bell:  
 Of that which you have kept track of with regard to your own validation, is there any way to quantify how you've done?
 
 [02:40:38] Sylvia Browne:  
-Yeah, I run between about 85 to 90 percent. We run it through the statistical thing. I don't know how they do it, but they do it on the computers, and I run about 85 to 90 percent.
+Yeah, I run between about 85% to 90%. We run it through the statistical thing. I don't know how they do it, but they do it on the computers, and I run about 85% to 90%.
 
 [02:40:48] Art Bell:  
 It's awfully good. Awfully good.
@@ -2315,4 +2354,4 @@ All right. Bye bye.
 Since we mentioned him, why not? What a way to go out.
 
 [02:43:41] Art Bell:  
-Ever listen to the words of this song? Something different about it. Presley did a lot of stuff, but this song is something different about it. Listen, everybody! Don't forget about the big CD offer at `ArtBell.com`. It's well worth the going and the grabbing. It's been a great night. Tomorrow night, he was just mentioned. Tomorrow night, we're going to Major Ed Dames here with his final appearance before I retire. For this night, though, from the High Desert, that's it.
+Ever listen to the words of this song? Something different about it. Presley did a lot of stuff, but this song is something different about it. Listen, everybody! Don't forget about the big CD offer at `artbell.com`. It's well worth the going and the grabbing. It's been a great night. Tomorrow night, he was just mentioned. Tomorrow night, we're going to have Major Ed Dames here with his final appearance before I retire. For this night, though, from the High Desert, that's it.
