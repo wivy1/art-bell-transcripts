@@ -1520,7 +1520,7 @@ Yes, I am in Illinois.
 Okay.
 
 [02:38:58] Caller 12 (Lavern):  
-And my name is-
+And my name is Lavern.
 
 [02:39:00] Art Bell:  
 Okay, Lavern.
