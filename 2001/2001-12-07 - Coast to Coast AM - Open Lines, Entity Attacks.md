@@ -2227,16 +2227,16 @@ So go right ahead.
 But I think you might be interested in this. I fast blasted you about the Atlantean Crystal Ball book.
 
 [01:54:20] Art Bell:  
-I don't Atlantean Crystal Ball book.
+I don't... Atlantean Crystal Ball book?
 
 [01:54:22] Caller 21 (Tina):  
-Right, and why I find this interesting, and I think it'd be good subject matter for future show, is this book was written in 1989, and I just came across it this year. And it has the directions to the city of Atlantis in it, on how it could be found, which seemed to match up exactly with where Atlantis has currently been found.
+Right, and why I find this interesting, and I think it'd be a good subject matter for future show, is this book was written in 1989, and I just came across it this year. And it has the directions to the city of Atlantis in it, on how it could be found, which seemed to match up exactly with where Atlantis has currently been found.
 
 [01:54:48] Art Bell:  
 Well, well, well.
 
 [01:54:50] Caller 21 (Tina):  
-And along with seven other lost temples that are supposedly still lost, the directions to them and how this came about, according to this book, this woman was given a crystal ball by Flip Wilson,
+And along with seven other lost temples that are supposedly still lost, the directions to them. And how this came about, according to this book, this woman was given a crystal ball by Flip Wilson,
 
 [01:55:07] Art Bell:  
 Yes,
@@ -2248,7 +2248,7 @@ The comedian,
 Right.
 
 [01:55:10] Caller 21 (Tina):  
-And this crystal ball, she didn't know anything about crystal balls, but it started emanating a like a mist around it, and she started channeling this information.
+And this crystal ball, she didn't know anything about crystal balls, but it started emanating a... like a mist around it, and she started channeling this information.
 
 [01:55:26] Art Bell:  
 Channeling, huh?
@@ -2263,7 +2263,7 @@ But yeah, you do.
 This is just too strange.
 
 [01:55:31] Art Bell:  
-Well, I, you know, I don't actually. Channeling is a reasonable thing to imagine. Certainly could occur. I just, you know, I've always been sort of hesitant about it because you can't, you know, you can't prove it.
+Well, I, you know, I don't actually. Channeling is a reasonable thing to imagine. Certainly could occur. I just, you know, I've always... I've always been sort of hesitant about it because you can't, you know, you can't prove it.
 
 [01:55:46] Caller 21 (Tina):  
 Well, correct, right. But anyway, this particular crystal ball, this one was also on a radio, several radio channels regarding this crystal ball, and this crystal ball emits so much energy that it caused the radio channel to go dead, which you can imagine would be a scary thing. This
@@ -2272,7 +2272,7 @@ Well, correct, right. But anyway, this particular crystal ball, this one was als
 Crystal, you see, is a very interesting substance. I have a pure crystal ball that Bob Crane bought for me at some really exorbitant price in Indonesia. It's an absolutely pure crystal ball, and they do-they're very interesting to hold in your hand. A true crystal ball is really something.
 
 [01:56:30] Caller 21 (Tina):  
-Well, this particular crystal ball was brought up by the divers Jacques Cousteau.
+Well, this particular crystal ball was brought up by the divers of Jacques Cousteau.
 
 [01:56:36] Art Bell:  
 Wow!
