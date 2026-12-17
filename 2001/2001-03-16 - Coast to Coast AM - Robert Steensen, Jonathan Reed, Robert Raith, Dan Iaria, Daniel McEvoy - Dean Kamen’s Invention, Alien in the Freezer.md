@@ -47,7 +47,7 @@ Steensen, Steensen. I might be able to do that. Steensen.
 Yeah, it's kind of semis arranged if you look at it.
 
 [00:34:13] Art Bell:  
-All right, all right. I'll work. Now you've worked for Hard Copy,
+All right, all right. I'll work. Now you've worked for Hard Copy?
 
 [00:34:17] Robert Steensen:  
 Worked for Hard Copy, investigative reporter for the news media, and investigative reporting. I've worked on O.J. Simpson.
@@ -68,13 +68,13 @@ I did that for Hard Copy.
 Hard Copy. All right. So you've got a big background in breaking these kinds of stories or working on very high profile stories. How did you get onto the IT story?
 
 [00:34:42] Robert Steensen:  
-Well, basically, I found out that there was going to be a secret convention of engineers, and I'm into technology myself. And I found out there was a rumor that some guy was going to release some interesting technological device. And I found out I reviewed a video, actually, of the convention. I looked, and here he comes out on this device. Do you want me to describe what it is?
+Well, basically, I found out that there was going to be a secret convention of engineers, and I'm into technology myself. And I found out there was a rumor that some guy was going to release some interesting technological device. And I found out, I reviewed a video, actually, at the convention. I looked, and here he comes out on this device. Do you want me to describe what it is?
 
 [00:35:04] Art Bell:  
 Not quite yet, because I'm going to have Keith pull the trigger on this on the website. It's not on the website until I say on the air, Keith, pull the trigger. Don't pull the trigger yet, Keith. Okay.
 
 [00:35:13] Robert Steensen:  
-So without getting into too much detail, basically it shows him with the vehicle, and everybody's all gawking at this. And he describes in detail, which I have a soundbite for you a little bit later of-
+So without getting into too much detail, basically it shows him with the vehicle, and everybody's all gawking at this. And he describes it in detail, which I have a sound bite for you a little bit later of-
 
 [00:35:25] Art Bell:  
 You mean of Dean Kamen himself?
@@ -128,7 +128,7 @@ Yep. And actually, you heard him say, "Ginger, this is Ginger," like that, and h
 All right, Keith, pull the trigger. What that just did is, within a minute or two, the photograph or the link to the photograph of Ginger with the President of the United States and Dean Kamen sitting on Ginger is going to be on my website. So I think it might be an appropriate time, Robert, to play the audio and tell us exactly what we're going to be hearing.
 
 [00:37:37] Robert Steensen:  
-Okay, right now, since you can't see what I'm looking at right now, he's coming in through the doors through a the convention.
+Okay, right now, since you can't see what I'm looking at right now, he's coming in through the doors through the convention.
 
 [00:37:44] Art Bell:  
 You're looking at the videotape.
@@ -215,7 +215,7 @@ Uh-huh.
 About the power source, but it's right now it's being tested by the FDA right now, and it will soon be released. It's under testing under FDA, so we'll be seeing this everywhere within a few months on television. And there'll be more information later.
 
 [00:43:19] Art Bell:  
-Now, you're an investigative journalist. How high a percentage of reliability do you personally assign to the fact that we've got it.
+Now, you're an investigative journalist. How high a percentage of reliability do you personally assign to the fact that we've got it?
 
 [00:43:31] Robert Steensen:  
 I'd say, considering he said that this was Ginger, I'd say about 99%.
@@ -233,10 +233,10 @@ Sure.
 Okay. It's called the iBOT Transporter.
 
 [00:43:52] Art Bell:  
-The iBOT Transporter. The iBOT Transporter. Why did you choose Robert? I'm curious why you chose my program to break this to the nation.
+The iBOT Transporter. The iBOT Transporter. Why did you choose, Robert? I'm curious why you chose my program to break this to the nation.
 
 [00:44:07] Robert Steensen:  
-Well, it's funny. I tuned in when Richard Hoagland, you know Richard, and he was- he said, "Well, I found an interesting patent, and it looks like there's somebody who has a patent on something that defies gravity." That got my curiosity, so I looked into this and used some of my, well, voodoo, what I do, to look up things, and I tracked this down, and then it just- we both ran into each other basically, and you know he wasn't too far off. It is somewhat defying gravity by balancing it.
+Well, it's funny. I tuned in when Richard Hoagland, you know Richard, and he was- he said, "Well, I found an interesting patent, and it looks like there's somebody who has a patent on something that defies gravity." That got my curiosity, so I looked into this and used some of my, well, voodoo, what I do, to look up things, and I tracked this down, and then it just- we both ran into each other basically, and you know he wasn't too far off. It is somewhat defying gravity by a balancing act.
 
 [00:44:37] Art Bell:  
 Well, technically, I suppose it's not really. It's sort of defying gravity. It's not really technically defying gravity.
