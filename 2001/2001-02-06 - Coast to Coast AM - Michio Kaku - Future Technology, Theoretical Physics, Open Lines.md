@@ -628,7 +628,7 @@ Bye.
 [00:42:10] Art Bell:  
 You take care. And I thought this has got to be a very good piece of bumper, a very appropriate piece of bumper music on my second day back. I'm Art Bell. This is Coast to Coast AM.
 
-[00:43:45] Ross Mitchell:  
+[00:43:45] Ross Mitchell (recording):  
 Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:44:21] Art Bell:  
@@ -1378,7 +1378,7 @@ That's right.
 [01:45:54] Art Bell:  
 All right, doctor. Hold on. We're at the bottom of the hour. We will open up the Fast Blast coming out of this break. I'm Art Bell.
 
-[01:47:05] Ross Mitchell:  
+[01:47:05] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:48:06] Art Bell:  
