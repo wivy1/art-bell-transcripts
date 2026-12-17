@@ -4,7 +4,7 @@
 **Guest:** David John Oates  
 **Topic:** Reverse Speech  
 
-[00:00:17] Ross Mitchell:  
+[00:00:17] Ross Mitchell (recording):  
 This is the CBC Radio Network.
 
 [00:00:20] Art Bell:  
@@ -495,7 +495,7 @@ Yes.
 [00:38:24] Art Bell:  
 Wait. We are at the top of the hour, so let us hold this one for the audience that joins us after the top of the hour, okay? All right, stay right where you are. Do you see what I mean? Does this stand your hair up or what? Do you understand the implications for the world of what you're hearing right now? If not, stick around, you will. David John Oates is my guest. Reverse speech is the topic. I'm Art Bell.
 
-[00:39:06] Ross Mitchell:  
+[00:39:06] Ross Mitchell (recording):  
 This is the CBC Radio Network.
 
 [00:39:09] Art Bell:  
