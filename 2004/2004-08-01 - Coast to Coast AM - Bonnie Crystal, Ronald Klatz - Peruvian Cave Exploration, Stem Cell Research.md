@@ -7,9 +7,9 @@
 [00:00:28] Art Bell:  
 From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be in the world's 25 time zones. Every single one of them covered like a blanket by this program, Coast to Coast AM. I'm Art Bell, and this is going to be a fascinating night all the way around. In the next hour, Dr. Klatz, who may tell you how to live forever, it's real deal, folks. Not some hokey pokey something. He's a head of the main effort to make human lives longer in America. Dr. Klatz. Now, I'm going to give you all kinds of reasons right here at the beginning of the program to go to our website `coasttocoastam.com`. And the first reason would be my webcam shot taken just a few hours ago as the moisture moves up from Mexico. The desert becomes invaded with thunderstorms and all kinds of strange things, and I took this picture. I don't know a few hours ago, and so there it is, taken in my backyard. That's what I lovingly call my backyard. It's on the Art Bell webcam up there. That's but one reason. Another reason is I want you to see the Art Bell Burn in Hell video. This is produced by some people, as you know. There's a group of people out there who think that President Bush and his administration are the ones who killed the Americans in New York and plowed the airplanes into the building through some giant conspiracy. They think President Bush and company did that to America. And they just cannot believe that I don't go along with them. So this group of what I call wing nuts has produced the Art Bell Burn in Hell video, and I hope you get to see it before their website collapses and itself goes down to meet the horned one.
 
-Now, in a moment, what a treat I've got for you, Bonnie Crystal, friend of mine, fellow ham operator. Bonnie Crystal is a cave explorer and technologist. She travels to remote areas of the globe in search of unknown portals into the underground world. Bonnie is in the forefront of a new generation of wilderness explorers, as comfortable with satellite communications as she is with trekking through dense jungle, climbing the sheer face of a cliff, descending down a thousand-foot rope into the darkness of some sort of unknown abyss, on a two-month-long expedition in the land of the ancient cloud people of Peru, in a distant mountain range near the Amazon jungle, Bonnie has just discovered an area filled with thousands of caves, very, very deep caves, very deep. Bonnie is on a quest to explore these vast, undiscovered chasms inside the earth to seek out a strange world of mysterious life to go boldly where no human has gone before and come back alive. When she's not underground, Miss Crystal is also a best-selling author, a successful electronic inventor, and a businesswoman at home in Silicon Valley, California. A friend of mine in a moment from Lima, Peru. She's on a break. Then she goes back out into the bush for another month. In a moment, Bonnie Crystal.
+Now, in a moment, what a treat I've got for you, Bonnie Crystal, friend of mine, fellow ham operator. Bonnie Crystal is a cave explorer and technologist. She travels to remote areas of the globe in search of unknown portals into the underground world. Bonnie is in the forefront of a new generation of wilderness explorers, as comfortable with satellite communications as she is with trekking through dense jungle, climbing the sheer face of a cliff, descending down a 1,000-foot rope into the darkness of some sort of unknown abyss, on a two-month-long expedition in the land of the ancient cloud people of Peru, in a distant mountain range near the Amazon jungle, Bonnie has just discovered an area filled with thousands of caves, very, very deep caves, very deep. Bonnie is on a quest to explore these vast, undiscovered chasms inside the earth to seek out a strange world of mysterious life to go boldly where no human has gone before and come back alive. When she's not underground, Miss Crystal is also a best-selling author, a successful electronic inventor, and a businesswoman at home in Silicon Valley, California. A friend of mine in a moment from Lima, Peru. She's on a break. Then she goes back out into the bush for another month. In a moment, Bonnie Crystal.
 
-Bonnie Crystal has been a friend of mine now for years, and you know she's much like me in a lot of ways. I mean, we both love electronics and antennas, and she's designed a lot of antennas, and she's just knows a whole lot about electronics. However, she has this other thing she does every now and then, and I think she's out of her mind. But she does it anyway. She goes way deep into the earth here from Lima, Peru. I hope is Bonnie. Bonnie.
+Bonnie Crystal has been a friend of mine now for years, and you know she's much like me in a lot of ways. I mean, we both love electronics and antennas, and she's designed a lot of antennas, and she just knows a whole lot about electronics. However, she has this other thing she does every now and then, and I think she's out of her mind. But she does it anyway. She goes way deep into the earth. Here from Lima, Peru, I hope, is Bonnie. Bonnie?
 
 [00:04:56] Bonnie Crystal:  
 Hi, Art.
@@ -27,16 +27,16 @@ Okay, back off a little bit from your telephone. You're popping Ps, so you can b
 Yeah, I'm sitting in a little hotel. It's like something out of a Humphrey Bogart movie, and it's called Pension Yolanda, and it's a little place on the Pacific coast of Peru here in Lima. We just got back from the jungle and from the high Andes, way up there in northern Peru. We're loading up with supplies and a fresh crew of more cave explorers here to go out for the second phase of the expedition into the cloud people.
 
 [00:06:00] Art Bell:  
-Okay, we should tell the audience at this point that they here's another reason to go to the website. We have tons of photographs that Bonnie sent up just before this interview, and we have them on the website. Thank you so much, Bonnie, for taking the time and trouble at the hotel in Peru on break to send the photographs up. Thank you.
+Okay, we should tell the audience at this point that they- here's another reason to go to the website. We have tons of photographs that Bonnie sent up just before this interview, and we have them on the website. Thank you so much, Bonnie, for taking the time and trouble at the hotel in Peru on break to send the photographs up. Thank you.
 
 [00:06:20] Bonnie Crystal:  
 Sure. Well, I was glad to be able to get them up on your site. I don't think my website can handle the traffic like yours can.
 
 [00:06:27] Art Bell:  
-None of them do. Anyway, listen, Bonnie. You know, I know you seek out the deepest caves in the world, like a mountain climber has been asked so many times. Why? Why do you do this? Why do you go? I'm curious. Everybody's curious about what's in our earth, but I'm not so curious that I would go down into a cave five feet, much less a thousand or fifteen. Not a chance. Why do you do this?
+None of them do. Anyway, listen, Bonnie. You know, I know you seek out the deepest caves in the world, like a mountain climber has been asked so many times. Why? Why do you do this? Why do you go? I'm curious. Everybody's curious about what's in our earth, but I'm not so curious that I would go down into a cave 5 feet, much less 1,000 or 1,500. Not a chance. Why do you do this?
 
 [00:06:56] Bonnie Crystal:  
-Well, for me, it's one of those things that, as a child, I always wanted to go out and do things that the mommy wouldn't let me do. You know, don't go in that cave, Bonnie. You know, don't. But on the other hand, it's more than that. It's really that I grew up with the saying, you know, you go out there and go where no one's gone before, and to make the first steps into a world where no human is has seen before, or at least not seen alive after they did it.
+Well, for me, it's one of those things that, as a child, I always wanted to go out and do things that the mommy wouldn't let me do. You know, "Don't go in that cave, Bonnie." You know, don't. But on the other hand, it's more than that. It's really that I grew up with the saying, you know, you go out there and go where no one's gone before, and to make the first steps into a world where no human is has seen before, or at least not seen alive after they did it.
 
 [00:07:36] Art Bell:  
 Yeah.
@@ -54,7 +54,7 @@ Well, our base camp for the last phase of the expedition was at 14,000 feet elev
 Oh my God, 14,000 feet! That's huffing and puffing country. I mean, in an aircraft above 13,000, you've got to wear, you know, something giving you oxygen.
 
 [00:08:19] Bonnie Crystal:  
-That's right. Well, you get acclimatized after a little while. I live at sea level, so it took me about three or four days to get acclimatized. But still, working at that altitude is still difficult, and you know, climbing up and down thousand foot ropes is even more difficult.
+That's right. Well, you get acclimatized after a little while. I live at sea level, so it took me about three or four days to get acclimatized. But still, working at that altitude is still difficult, and you know, climbing up and down 1,000-foot ropes is even more difficult.
 
 [00:08:38] Art Bell:  
 Yeah.
@@ -63,7 +63,7 @@ Yeah.
 You know, you have to stay in shape to do this kind of thing, and it's one of the things that not a whole lot of people do in the world, and I think part of that's part of the intrigue of it is to get out there and that's one of the reasons why these caves have not been previously explored is because it's just so difficult to get to them.
 
 [00:09:02] Art Bell:  
-How about the fear? How about the fear of death, Bonnie? The fear of death, that would enter into it for me. I mean, when you're crawling through something horizontally that's a thousand feet below the ground and it's like something you can barely get through, don't you ever worry about the ground shifting way down there? And you know, I think that it's prone to earthquakes, isn't it?
+How about the fear? How about the fear of death, Bonnie? The fear of death, that would enter into it for me. I mean, when you're crawling through something horizontally that's 1,000 feet below the ground and it's like something you can barely get through, don't you ever worry about the ground shifting way down there? And you know, I think that it's prone to earthquakes, isn't it?
 
 [00:09:25] Bonnie Crystal:  
 Well, a lot of the earthquakes that have happened in the geologic past, over the millions of years that these caves have been there, have made the caves. Whatever was going to happen to the cave has already happened to them by earthquakes that are much larger, probably, than what we'll experience here. Geologic movement of the earth and that sort of thing. So they actually tend to be fairly stable at this point in geologic time.
@@ -72,7 +72,7 @@ Well, a lot of the earthquakes that have happened in the geologic past, over the
 Okay.
 
 [00:09:57] Bonnie Crystal:  
-And one of the things that we watch out for is movement of rock adjacent to where we're walking through the passage, and you know, rocks anywhere from the size of a basketball up to maybe the size of a car. I've seen move in caves. So.
+And one of the things that we watch out for is movement of rock adjacent to where we're walking through the passage, and you know, rocks anywhere from the size of a basketball up to maybe the size of a car I've seen move in caves. So.
 
 [00:10:17] Art Bell:  
 Ah.
@@ -84,10 +84,10 @@ You know, it you got to watch out for that sort of thing. But otherwise, it's pr
 All right, you have made a potential very serious discovery already, haven't you? And I'm talking now about the writing on the cave walls that you found.
 
 [00:10:42] Bonnie Crystal:  
-Yes, I just discovered a cave area that has a bunch of cave writing and pictographs and pictures on the cave walls, and it's not an area that was previously known to have this. Some of the writing appears to be. I grew up in Japan and know a little bit of the type of writing that is used for Chinese and Japanese, and some of this looks amazingly similar to that type of writing,
+Yes, I just discovered a cave area that has a bunch of cave writing and pictographs and pictures on the cave walls, and it's not an area that was previously known to have this. Some of the writing appears to be- I grew up in Japan and know a little bit of the type of writing that is used for Chinese and Japanese, and some of this looks amazingly similar to that type of writing.
 
 [00:11:22] Art Bell:  
-Like kanji.
+Like kanji?
 
 [00:11:26] Bonnie Crystal:  
 Yes, like kanji, right? Now, so I haven't had it deciphered yet by an archaeologist or by anyone who knows this yet. But you know, it's just a recent discovery. It just came back from the remote jungle area, and there, you know, I'm going to be showing it to an archaeologist in three days from now.
@@ -99,7 +99,7 @@ How far into a cave did you find this?
 This was very near the entrance to the cave, and it was actually all around the entrance, and one of the particular pictographs was as if some shepherd was counting the number of llamas that they had in their flock one year. And then there was another picture of the same flock with more babies in the flock.
 
 [00:12:20] Art Bell:  
-That's pretty incredible. Is there any way is there any way to estimate how old this might be, or even guess?
+That's pretty incredible. Is there any way to estimate how old this might be, or even guess?
 
 [00:12:27] Bonnie Crystal:  
 Yes. So one of the ways that we do it is over a period of time, the limestone that forms the cave walls tends to dissolve somewhat by water flowing on it, and that can form a coating over the painting itself on the cave walls,
@@ -120,16 +120,16 @@ That's one of the implications there, and there is a lot of different theories o
 Yes, isn't that odd? Pyramids in Peru and pyramids in Egypt, and apparently appearing on the Earth, are constructed at about the same time. Any thoughts on how that could be?
 
 [00:14:38] Bonnie Crystal:  
-Well, it seems like they had the same idea at the same time, and I'm not sure exactly how it was possible for them to come up with these same ideas without, other than telepathy or synchronicity or some kind of communication of some sort.
+Well, it seems like they had the same idea at the same time, and I'm not sure exactly how it was possible for them to come up with these same ideas without, other than telepathy or synchronicity or something like that.
 
 [00:14:56] Art Bell:  
-But there obviously was no radio then. There was no anything. In fact, we didn't even imagine that you could go from one of these places to another place. So what accounts for that? Telepathy?
+Some kind of communication of some sort. But there obviously was no radio then. There was no anything. In fact, we didn't even imagine that you could go from one of these places to another place. So what accounts for that? Telepathy?
 
 [00:15:13] Bonnie Crystal:  
 Possibly. You know, a lot of inventions happen around the same time, and through some magical means, or telepathy, or some you know the Zeitgeist. Some people have called it.
 
 [00:15:27] Art Bell:  
-What about the what about possibility of intervention?
+What about the possibility of intervention?
 
 [00:15:32] Bonnie Crystal:  
 Certainly, that's a possibility. One of the interesting things I found, I was just up at Machu Picchu ruins, the famous Machu Picchu, and I thought, well, I'll take a look under Machu Picchu, and so I started looking around the base of it, and I found a cave under Machu Picchu, and right near the entrance to the cave was a rock carving, very vivid rock carving that someone had made next the entrance to the cave, and it looked remarkably like one of those gray alien heads.
@@ -144,10 +144,10 @@ I took a picture of it, and it'll be up on my website here probably tonight some
 And it looks like a gray alien. This is.
 
 [00:16:15] Bonnie Crystal:  
-It was amazing. It you know see for yourself if that's
+It was amazing. It- you know, see for yourself if that's-
 
 [00:16:18] Art Bell:  
-Okay. This is in all right, boy. I wish I had that photograph. This is in a cave that you found under Machu Picchu. Do you think this has not been seen before?
+Okay. This is in- all right, boy. I wish I had that photograph. This is in a cave that you found under Machu Picchu. Do you think this has not been seen before?
 
 [00:16:28] Bonnie Crystal:  
 I think it's been seen, but I don't know how much it's been studied or even photographed. So I figured, well, I'd take a picture of it and put it up on the website. And I think Jessica's trying to get it up there on my website right now.
@@ -156,13 +156,13 @@ I think it's been seen, but I don't know how much it's been studied or even phot
 Okay.
 
 [00:16:46] Bonnie Crystal:  
-`Expeditioncave.com`.
+`expeditioncave.com`.
 
 [00:16:48] Art Bell:  
 Say it again, please.
 
 [00:16:50] Bonnie Crystal:  
-`Expeditioncave.com`. `Expeditioncave.com`.
+`expeditioncave.com`. `expeditioncave.com`.
 
 [00:16:57] Art Bell:  
 All right. A lot of people are going to be up there looking for that. That's incredible, and you know that's at least as viable an explanation, intervention, is what I'm talking about as is some sort of telepathy. I'm willing to bite on one as easily as the other. How about you?
@@ -183,16 +183,16 @@ Uh-huh.
 And so we went down that with a rope, and down at the bottom we found this big mound of bones and prehistoric animals and extinct animal bones, as well as there's human bones and that sort of thing.
 
 [00:19:11] Art Bell:  
-Human bones. I'm happy to hear you didn't add yours to the pile. These are obviously no.
+Human bones. I'm happy to hear you didn't add yours to the pile. These are obviously-
 
 [00:19:16] Bonnie Crystal:  
-I came back out alive.
+No, I came back out alive.
 
 [00:19:18] Art Bell:  
 Yeah. These are obviously people who, what, people and animals who just were unaware and stepped into the pit that was the final step of their lives.
 
 [00:19:30] Bonnie Crystal:  
-That's right, and it was a long step for them because it would take them about ten seconds to reach the bottom. They'd have a little while to think about it. You know, the last unfortunate step that they made. I guess.
+That's right, and it was a long step for them because it would take them about 10 seconds to reach the bottom. They'd have a little while to think about it. You know, the last unfortunate step that they made. I guess.
 
 [00:19:43] Art Bell:  
 Yeah. Well, as you're hanging on a rope that's going down vertically into the unknown, what are you thinking about?
@@ -216,10 +216,10 @@ That's right. Yeah, even though I've got a powerful headlamp, a couple of headla
 All right, listen, we're here at the bottom of the hour, so hold on, Bonnie. She's at a Humphrey Bogart kind of atmospheric hotel there in Lima, Peru, and she's about to head back out toward the cloud people and the deepest caverns in the entire hemisphere, going down into holes that just keep going, and keep going, and keep going, and your light can't see the bottom. From the high desert, in the middle of the night, this is Coast to Coast AM. I'm Art Bell.
 
 [00:22:34] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:16] Art Bell:  
-Indeed, so my guest is a good friend of mine, Bonnie Crystal. She's a spelunker, presently in Peru, in Lima, Peru. She goes down into the earth, really far down into the earth, as far perhaps as a human can go in discovered caves. That's what she does. I don't know why. Well, I guess she just sort of told me it's not something I would do, but it sure is something I love hearing about. Well, as I mentioned, Bonnie's also a ham operator, a very devoted one, and she's a backpacker. Figures, right? That is someone who carries a radio on their back in a backpack and communication communicates on short wave, and that's what she's taken down there with her. And believe it or not, she apparently heard me on the 75-meter band from way out in the middle of nowhere in Peru, and then on 18 meters. I guess is that right, Bonnie?
+Indeed, so my guest is a good friend of mine, Bonnie Crystal. She's a spelunker, presently in Peru, in Lima, Peru. She goes down into the earth, really far down into the earth, as far perhaps as a human can go in discovered caves. That's what she does. I don't know why. Well, I guess she just sort of told me it's not something I would do, but it sure is something I love hearing about. Well, as I mentioned, Bonnie's also a ham operator, a very devoted one, and she's a backpacker. Figures, right? That is someone who carries a radio on their back in a backpack and communicates on shortwave, and that's what she's taken down there with her. And believe it or not, she apparently heard me on the 75-meter band from way out in the middle of nowhere in Peru, and then on 18 meters, I guess. Is that right, Bonnie?
 
 [00:24:23] Bonnie Crystal:  
 Yeah, I heard your signal loud and clear from our base camp there and up in the highlands. It was coming through great.
@@ -237,7 +237,7 @@ Nice.
 Looking at the caves up there.
 
 [00:25:23] Art Bell:  
-All right. You know, the first picture that everybody's going to be greeted by on the website shows- Recently, Discovery High Definition Discovery that I'm blessed to have has been showing a series, Bonnie, on some what are called sinkholes in I think Brazil actually, but in South America, these things are monstrous and they look kind of like what you're standing in front of right here on this first photograph that everybody's going to see. Says Bonnie Crystal discovering a deep cave entrance in Peru, but it almost looks like this part of it almost looks like the sinkholes that they've been talking about on Discovery, and they were inevitably, as I suppose perhaps were caves, were formed by water, some sort of subterranean water that caused these incredible sinkholes, and on Discovery, they're finding that at the bottom of these sinkholes, there's an entirely different biology. I mean, there's different plants, there's different because they're so far down. So I'm sure in caves, you run into the same thing, don't you? Plants that don't exist above the surface, not to mention the possibility of life.
+All right. You know, the first picture that everybody's going to be greeted by on the website shows- Recently, Discovery High Definition Discovery that I'm blessed to have has been showing a series, Bonnie, on some what are called sinkholes in I think Brazil actually, but in South America, these things are monstrous and they look kind of like what you're standing in front of right here on this first photograph that everybody's going to see. It says, "Bonnie Crystal discovering a deep cave entrance in Peru," but it almost looks like this part of it almost looks like the sinkholes that they've been talking about on Discovery, and they were inevitably, as I suppose perhaps were caves, were formed by water, some sort of subterranean water that caused these incredible sinkholes, and on Discovery, they're finding that at the bottom of these sinkholes, there's an entirely different biology. I mean, there's different plants, there's different because they're so far down. So I'm sure in caves, you run into the same thing, don't you? Plants that don't exist above the surface, not to mention the possibility of life.
 
 [00:26:36] Bonnie Crystal:  
 Yeah, that's right. You get down in these caves, and it's like a time machine. It's like walking into the past.
@@ -264,10 +264,10 @@ Like the sinkholes in Brazil, and there's enough light that reaches down into th
 Have you ever wondered, Bonnie, whether you're going to like wander into a lost world? I mean, really, a lost world where everything is so far down and deep and different that you're dealing with, you know, the land time forgot. I don't know how to put it, but something very different.
 
 [00:28:26] Bonnie Crystal:  
-Yeah, and in fact, some of the experiences I've had have all have been parallel to, like the land that time forgot, running into different species that have been thought to be non-existent at this point, or new kinds of species of plants and animals that we haven't seen before, and have discovered several different types of them. And one of the great things about it is that you never know what you're going to find down there, and that's a that's one thing that keeps me going. It keeps me wanting to go out in the wilderness and find these kind of caves. Is you just don't know what's going to be down there?
+Yeah, and in fact, some of the experiences I've had have all- have been parallel to, like the land that time forgot, running into different species that have been thought to be non-existent at this point, or new kinds of species of plants and animals that we haven't seen before, and have discovered several different types of them. And one of the great things about it is that you never know what you're going to find down there, and that's one thing that keeps me going. It keeps me wanting to go out in the wilderness and find these kind of caves. Is you just don't know what's going to be down there?
 
 [00:29:12] Art Bell:  
-Yeah, I guess not. And terms of life, are you at all surprised by what you find or don't find in caves? Is there what kind of life lives there, if any?
+Yeah, I guess not. And in terms of life, are you at all surprised by what you find or don't find in caves? Is there what kind of life lives there, if any?
 
 [00:29:27] Bonnie Crystal:  
 Well, I've found everything from snakes and fish and frogs and birds and bats to microbes and strange-looking orange plants, and as well as all the different kinds of minerals that form and look like plants or animals in some sort of strange way. A lot of people see different figurines and stuff in the various mineralization formations, I've walked into passages where it is like being inside a geode or a vast room full of diamonds. You know the way the crystalline features are on the walls, and it's like being inside a fabulous array of jewels or something.
@@ -276,13 +276,13 @@ Well, I've found everything from snakes and fish and frogs and birds and bats to
 Yeah, one of your photographs shows something like that. All white, white. What is that white stuff?
 
 [00:30:30] Bonnie Crystal:  
-Yeah, that white stuff is gypsum crystals, and they're perfectly clear. Although they look, they show up white in the photographs. When you walk in, it's like being in a chandelier
+Yeah, that white stuff is gypsum crystals, and they're perfectly clear. Although they look, they show up white in the photographs. When you walk in, it's like being in a chandelier-
 
 [00:30:43] Art Bell:  
 Really?
 
 [00:30:43] Bonnie Crystal:  
-Shop or so.
+Shop or something.
 
 [00:30:45] Art Bell:  
 In other words, the only reason they look white is because of the flash of the camera.
@@ -312,19 +312,19 @@ Yes, that is a big risk when exploring caves. If you have a flash flood into the
 Yeah. This is perhaps one of your longest trips, isn't it? I mean, I know you've been down there a month already, and you've got another month ahead of you. That's a long, long exploration, isn't it?
 
 [00:33:47] Bonnie Crystal:  
-Yes, it is. Well, it takes a long time to get to these areas. We go by mule pack and by walking, and you know, riding horses and overland and through the jungle and up into these mountains. And it's slow going. So once you get there, you know, you want to be able to spend some time. And I've got a wonderful group of explorers with me from California and Colorado and Oregon. Group that I've been caving with and exploring for a very long time here, and it's just wonderful. You know, we depend up upon each other for our lives when we're down there. So you know you get to know your friends. You get to know who your friends are real good when you do this.
+Yes, it is. Well, it takes a long time to get to these areas. We go by mule pack and by walking, and you know, riding horses and overland and through the jungle and up into these mountains. And it's slow going. So once you get there, you know, you want to be able to spend some time. And I've got a wonderful group of explorers with me from California and Colorado and Oregon, a group that I've been caving with and exploring for a very long time here, and it's just wonderful. You know, we depend upon each other for our lives when we're down there. So you know you get to know your friends. You get to know who your friends are real good when you do this.
 
 [00:34:37] Art Bell:  
 Yes, I'm sure. We have several clips of you hanging on the end of a rope above absolutely nothing at all, and I just can't even fathom that feeling. I just can't fathom it, and then not knowing what you're going to find when you and if you do get to the bottom, are there any so deep that you can't reach them with the equipment you brought?
 
 [00:35:04] Bonnie Crystal:  
-Occasionally, that happens. We, you know, when we got to this one cave, we anchored the rope up above and went down the a 600-foot rope, and that wasn't enough. It was you know you're hanging free on the rope,
+Occasionally, that happens. We, you know, when we got to this one cave, we anchored the rope up above and went down a 600-foot rope, and that wasn't enough. It was you know you're hanging free on the rope,
 
 [00:35:23] Art Bell:  
 Yeah.
 
 [00:35:24] Bonnie Crystal:  
-In the middle of the darkness, you know, 600 feet down, and you still can't see the bottom. And you know you have to climb the rope back up 600 feet, go get another rope, and tie that on the bottom of that 600-foot rope. And you know you keep going down the second rope, and then you look down, and you're still twenty or thirty feet off the floor of the cave.
+In the middle of the darkness, you know, 600 feet down, and you still can't see the bottom. And you know you have to climb the rope back up 600 feet, go get another rope, and tie that on the bottom of that 600-foot rope. And you know you keep going down the second rope, and then you look down, and you're still 20 or 30 feet off the floor of the cave.
 
 [00:35:48] Art Bell:  
 My God.
@@ -333,16 +333,16 @@ My God.
 You know it's one of those kind of things where it's frustrating and intriguing at the same time, you know.
 
 [00:36:00] Art Bell:  
-Would think that once you've been down and then up a you know three hundred foot six hundred foot rope and to get more rope you're saying let's pick this up tomorrow or something.
+I would think that once you've been down and then up a, you know, 300-foot, 600-foot rope and to get more rope, you're saying, "Let's pick this up tomorrow," or something.
 
 [00:36:12] Bonnie Crystal:  
-Yeah. Well, generally a thousand foot of rope takes me about a little over two hours to climb.
+Yeah. Well, generally 1,000 foot of rope takes me about a little over two hours to climb.
 
 [00:36:21] Art Bell:  
 Wow.
 
 [00:36:21] Bonnie Crystal:  
-So during that time, and especially at this altitude, it takes a lot of work. And I've been training for this particular expedition. I trained for six months, solid rock climbing and working at the gym and that sort of thing. So it's the sort of thing where speleology, which is the science of caves and knowing what is in caves is really one of those sciences. It's considered kind of a dirty science, and one that there's not a whole lot of people involved in because it just takes so much effort, and you have to be in good shape in order to practice it.
+So during that time, and especially at this altitude, it takes a lot of work. And I've been training for this particular expedition. I trained for six months, solid rock climbing and working at the gym and that sort of thing. So it's the sort of thing where speleology, which is the science of caves and knowing what is in caves, is really one of those sciences. It's considered kind of a dirty science, and one that there's not a whole lot of people involved in because it just takes so much effort, and you have to be in good shape in order to practice it.
 
 [00:37:02] Art Bell:  
 And when well, I think I'm going to ask a question that I want to know, and I know a lot of people will ask too. As you go into the earth, does it get warmer or does it get cooler? A lot action going on in the background there. Does it get warmer or cooler, Bonnie? What are the temperatures like underground?
@@ -360,7 +360,7 @@ Most of the caves are about the medium temperature of the night and daytime of t
 Oh, that's so.
 
 [00:38:00] Bonnie Crystal:  
-Let's say you have a desert cave; it's going to be warmer in that cave. But if you get very, very deep, it starts to get a little hotter. And some of the deep mines for gold and that sort of thing in South Africa tend to get very very hot because they're getting down there closer to the magma. I've been in some caves. One of the caves I was in Hawaii was a steam vent cave, and it erupted sort of like Old Faithful every forty minutes. So we could only go about fifteen minutes into the cave between burps of steam, in order to explore the cave, and we had to you know get back out before the next burst of steam.
+Let's say you have a desert cave; it's going to be warmer in that cave. But if you get very, very deep, it starts to get a little hotter. And some of the deep mines for gold and that sort of thing in South Africa tend to get very very hot because they're getting down there closer to the magma. I've been in some caves. One of the caves I was in Hawaii was a steam vent cave, and it erupted sort of like Old Faithful every 40 minutes. So we could only go about 15 minutes into the cave between burps of steam, in order to explore the cave, and we had to you know get back out before the next burst of steam.
 
 [00:38:51] Art Bell:  
 Isn't that like being in a car and trying to get just across the tracks before the train comes? A little. I mean, what happens to you if you don't get back out in time.
@@ -372,7 +372,7 @@ Well, you probably would die at that point, because you know you'd be asphyxiate
 You know, after all of this and hearing all of this, it really does come back to why in the world somebody would do all this. I guess you've explained it, but not in a way that would cause me to begin to lower myself on any rope into any giant hole in the ground. Do you think this might be your last great expedition, or do you think there are more ahead of you?
 
 [00:39:35] Bonnie Crystal:  
-Well, I like to think that there's much more ahead. In fact, this recent find of thousands of caves in this particular area has sort of given me a new goal, you know. Here we've only been able to explore like about a hundred of them so far, and we don't know where the other nine hundred of them lead, you know.
+Well, I like to think that there's much more ahead. In fact, this recent find of thousands of caves in this particular area has sort of given me a new goal, you know. Here we've only been able to explore like about 100 of them so far, and we don't know where the other 900 of them lead, you know.
 
 [00:39:55] Art Bell:  
 Yes.
@@ -390,7 +390,7 @@ There certainly is, and you know I'm out there trying to find it.
 Yeah. So if you found a cave of that sort. I mean, that's like journey to the center of the earth or something. Would you just keep going, or what do you do?
 
 [00:40:39] Bonnie Crystal:  
-Yeah, we would keep going, and we would, you know, set up and camp inside it, and stay in there until we, you know, kept finding more and more passage, and just continue on like that, and probably get more cave explorers involved in it. There are some caves right now that we have not found the ends of, and you know, under the New Mexico desert, we have a cave now where we have never found the end of it. It just keeps going. So
+Yeah, we would keep going, and we would, you know, set up and camp inside it, and stay in there until we, you know, kept finding more and more passage, and just continue on like that, and probably get more cave explorers involved in it. There are some caves right now that we have not found the ends of, and you know, under the New Mexico desert, we have a cave now where we have never found the end of it. It just keeps going. So-
 
 [00:41:13] Art Bell:  
 Really?
@@ -399,7 +399,7 @@ Really?
 We don't really know where it will end.
 
 [00:41:18] Art Bell:  
-I guess that's the whole reason, because we don't know where it's going to end. Well, you're a special breed. That's all I can say. A very special breed of person that would go to places where you don't know where it's going to end, and it goes down. So again, it's been a pleasure interviewing you. I will continue to try and make some short wave schedules with you, and I know you're going to get a pretty good setup where you're headed, right?
+I guess that's the whole reason, because we don't know where it's going to end. Well, you're a special breed. That's all I can say. A very special breed of person that would go to places where you don't know where it's going to end, and it goes down. So again, it's been a pleasure interviewing you. I will continue to try and make some shortwave schedules with you, and I know you're going to get a pretty good setup where you're headed, right?
 
 [00:41:44] Bonnie Crystal:  
 Yeah, in this new location on a mountaintop, I hope to be able to talk to you directly, pretty good on the ham radio.
@@ -411,10 +411,10 @@ All right. Well, we'll stay in touch, and all I can say is, in behalf of the aud
 Thanks, Art.
 
 [00:42:01] Art Bell:  
-Good night, and take care. You're back out. You actually leave for the field again, and how long from now?
+Good night, and take care. You're back out. You actually leave for the field again in how long from now?
 
 [00:42:08] Bonnie Crystal:  
-About 36 hours from now, I leave and head up in into the jungle, and then up into the mountains from there.
+About 36 hours from now, I leave and head up into the jungle, and then up into the mountains from there.
 
 [00:42:15] Art Bell:  
 Good luck, my friend.
@@ -423,10 +423,10 @@ Good luck, my friend.
 Thank you.
 
 [00:42:18] Art Bell:  
-That's Bonnie Crystal, ladies and gentlemen. She does something that I surely would not in a million years. But he hearing about it and then being able to see it here on the website sort of lets you be along. From Lima, Peru, that was Bonnie Crystal. I'm Art Bell.
+That's Bonnie Crystal, ladies and gentlemen. She does something that I surely would not in a million years. But hearing about it and then being able to see it here on the website sort of lets you be along. From Lima, Peru, that was Bonnie Crystal. I'm Art Bell.
 
 [00:44:31] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [00:45:12] Art Bell:  
 From deep below the ground, we'll move up to the top of the ground and what's going on in our world. What an hour that was, though, huh? The photographs from all of that are up on the website `coasttocoastam.com`, and you definitely don't want to miss the Art Bell Burn in Hell video. You joined us late. Some wingnuts who are angry with me because I refused to believe that President Bush blew up the you know the buildings in New York and crashed into the Pentagon and did all of that because I won't join them in that belief. They have made this video called Art Bell Burn in Hell, or Burn in Hell video, the Art Bell Burn in Hell video, and I liked it. I somehow liked it. It's a badge of my refusal to cave in to such Looney Tunes ideas. It's funny, and somebody took a lot of time out of their life to do it. So, unflattering though it may be, I thought you would enjoy it. Burn in Hell, huh? All right, back to Earth in a moment, Dr. Ronald Klatz. Now, you may have recently seen, you know, we lost our president Reagan to Alzheimer's, probably a horrible way to die, you know, just have your brain go. And there is research right now called stem cell research, and his son Ronald Reagan made an impassioned plea at the Democrat convention for stem cell research. And I guess a lot of people really don't know what stem cell research really is, or don't properly understand it. In fact, I suppose I'm in that class too. So, you know, there's a giant controversy about this. If we could perhaps figure it out, we could perhaps save the lives of people like President Reagan and a lot of other people. That would all come potentially and maybe, maybe from stem cell research. I think that Dr. Klatz imagines it definitely will. Some are not so sure. Some think that it's the taking of life; it's murder. That's what we're going to talk about. I want to understand it myself.
@@ -694,7 +694,7 @@ Closest thing to it, and-
 Hold it right. Hold it right there, doctor. We have to go. We'll be right back.
 
 [01:05:32] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:06:14] Art Bell:  
 So, what you want to live forever? Keep listening. You know, I think the way to do this is start with an easy question and then progress to the harder questions. So, Doctor Klatz,
@@ -1066,7 +1066,7 @@ Well, aren't you know? I can't tell you firsthand, and I don't want to I don't w
 Dr. Klatz, hold on. We're at the top of the hour. I've got a lot, as I imagine, a great deal of the audience has a lot to digest over what I just heard, frankly, from the high desert in the middle of the night, which is where we do our business. This is Coast to Coast AM.
 
 [01:25:52] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:27:23] Art Bell:  
 So there are these little tiny molding pieces of clay type cells called stem cells that, if injected into you, for example, will go in and fix your heart, or fix your lung, or fix whatever is wrong with you. Stem cells. That's what they are. That's what we're talking about in moment. We're going to try and find out what's all the big ruckus. Well, I think I clearly understand why we're having such a big struggle about stem cells. If they, you can really do what Dr. Klatz has told us they can do: cure a heart, cure a lung, give us brain tissue that raises Alzheimer's, and on and on it goes. If stem cells really can do this, then I really do want to understand. I mean, the president of the United States and lawmakers have looked at this carefully, presumably, hopefully. I mean, somewhere somebody is violently in opposition to doing this, and I guess I need to. If you can put yourself in their position, because surely you have to listen to them, Doctor Klatz. So you must be able to articulate their position and their argument pretty well, if you try.
@@ -1351,7 +1351,7 @@ Absolutely mind- it's mind-boggling. Well, how about this? Hold on, doctor. Hold
 What do you think, folks? Is it a wicked game the doctor is playing, or is it all about life? Nothing less than life. Maybe your life.
 
 [01:48:36] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:49:18] Art Bell:  
 Miracle or wicked workings? I don't know. Life itself, nothing short of that. We'll be right back.
@@ -1522,7 +1522,7 @@ Only because they're your listeners are.
 Ah, well, how about that?
 
 [02:03:52] Ronald Klatz:  
-And they only have to go to `worldhealth.net` on the internet. `Worldhealth.net`, and there's even a special deal for Art Bell listeners.
+And they only have to go to `worldhealth.net` on the internet. `worldhealth.net`, and there's even a special deal for Art Bell listeners.
 
 [02:04:00] Art Bell:  
 Oh.
@@ -1624,7 +1624,7 @@ We have a negative population growth in Italy, Germany, England, and the United 
 In other words, don't worry, folks. Selfishness will save us. Hey, doctor, hold on. We've got another hour to go, and we're going to open the phone lines. Doctor Ronald Klatz is my guest.
 
 [02:09:46] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:10:28] Art Bell:  
 Now, this is interesting. Louis Young in Lake Charles, Louisiana, fascinated by tonight's topic, writes: "Hey Art, if life extension becomes possible, as is posited by your guest and others, wouldn't the state have to pay to keep people serving, say, 900 years in prison alive, and like they do for AIDS treatments for others, right now? Wouldn't they have to do that?" Well, that one at you, Doctor. The 900 years in prison, you know, I mean, we do that for AIDS patients now. Very expensive medicines, but we supply them and have to do so. I guess by law.
@@ -1711,7 +1711,7 @@ Right. So, woe be you. Are you woeful? In other words, have they gotten to you? 
 Well, we've taken our lumps. We've you know there's been there've been people who have been out there.
 
 [02:14:34] Art Bell:  
-But I mean, how do they give you a lump? I mean, do they say, " Don't you dare! Don't you dare cure that disease?"
+But I mean, how do they give you a lump? I mean, do they say, "Don't you dare! Don't you dare cure that disease?"
 
 [02:14:39] Ronald Klatz:  
 Well, no, they do things like they fund people of spurious credentials who say that anti-aging is fraud and that anti-aging medicine is has no basis in science and that the doctors who are behind it don't know what they're talking about and that there's no such thing as anti-aging and nothing can be done to slow the aging process.
@@ -1729,7 +1729,7 @@ No, but they can sort of throw that out on you, I guess.
 And that's exactly what has happened, and that has slowed the progression of preventive medicine, but not very much. It's just kind of like stem cells. You know, you can't stop good science. You can't stop the truth forever. And anti-aging medicine, the American Academy of Anti-Aging Medicine, which began just 12 years ago with 12 doctors, we have over 12,500 now, and this year we're going to train over 20,000 doctors around the world.
 
 [02:15:42] Art Bell:  
-All right. Now you are exposed to them. First time caller line, you're on the air.
+All right. Now you are exposed to them. First-time caller line, you're on the air.
 
 [02:15:49] Caller 1 (Jan):  
 Hello.
@@ -2041,7 +2041,7 @@ Sure.
 If it's going to be effective, these stem cells, if they're going to be effective in Alzheimer's, then certainly one would imagine other diseases of the brain would be affected as well. No question about it. If this stuff doesn't excite you, then you're just not listening. That's about all I can say. I'm Art Bell in the nighttime, which is where we conduct business.
 
 [02:31:06] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903.
 
 [02:31:40] Art Bell:  
 Stem cell research: a step for all of mankind into the immediate, wonderful, sparkling, disease-free future, or some sort of shop of horrors, and that's the way it's depicted by many. What do you think? All right, here we go. He's all yours, Doctor Ronald Klatz. Well, wait a minute, just one little thing, Doctor Klatz. I know it's very difficult to get you to talk about it, and we have to drag it out of you. But I thought I'd just one more time beg you to tell us about your big thing in Chicago.
@@ -2146,7 +2146,7 @@ Yeah.
 It's kind of like the internet. You know, the internet is a very dangerous thing for the powers that be because it globalizes and it democratizes information,
 
 [02:38:20] Art Bell:  
-And yet they foolishly seem to be encouraging it. All right, doctor. A lot of people want to talk to you. First time caller line, you're on the air with Doctor Klatz. Hello.
+And yet they foolishly seem to be encouraging it. All right, doctor. A lot of people want to talk to you. First-time caller line, you're on the air with Doctor Klatz. Hello.
 
 [02:38:30] Caller 5:  
 Good evening.
