@@ -703,7 +703,7 @@ Very quickly. Okay,
 Very quickly. Okay, so I went on, and I never told nobody until I talked with George about it about five months ago. Yes. Okay. Now, back in before that car passed through me, it was a guy that I knew that had gotten killed, and I just saw last week this guy in the paper in the obituary saying that he had just died, and I know this guy got killed back in '88. I know I remember it vividly. So I was thinking, in some kind of way, I must have got knocked into another time zone. Yeah, another dimension.
 
 [00:42:02] Art Bell:  
-Yeah, I've got the picture. Well, that goes along with like the Nelson Mandela stuff. And as far as the car passing through you, buddy, it just wasn't your time. That's about all I can offer up from the High Desert. I'm Art Bell.
+Yeah, I've got the picture. Well, that goes along with like the Nelson Mandela stuff. And as far as the car passing through you, buddy, it just wasn't your time. That's about all I can offer up. From the High Desert, I'm Art Bell.
 
 [00:43:57] Ross Mitchell:  
 Talk with Art Bell, call the Wild Card Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
