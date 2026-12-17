@@ -301,7 +301,7 @@ And thank you for calling.
 Seventy-three.
 
 [00:34:59] Art Bell:  
-Seventy-three. So, the girls are great. My wife Airyn is extremely supportive, and we've been married a while now-quite a while-and we have an eight-year-old daughter who is named Asia, and she is a straight A student. Yeah, I can brag about her a little bit, right? She's a straight A student. The, you know, the sad news is we lost Yeti. Yeti was our alpha cat, and after 23 years, you know, he was getting so sick. I realized that I was keeping him alive more for me than you know for him. So at that point, I said, "That's enough." And anyway, I don't want to talk a lot about this because it'll put me in a bad mood. Now I want to be in a good mood tonight. Abby is now taking over the position of alpha cat. Now it is that is really interesting. Abby, who is you know like number two. It's unbelievable. Abby has completely changed. It's kind of like he went from kitty to tiger. In other words, he's taken the alpha position, and poor little Dolly. Well, she's the only slave around. So anyway, the Bell household is just spiffy. Let's go here. I think somewhere outside the country, and say hello. You're on midnight. Hello. Hello. Now you're shuffling all around. You just need to get close to whatever the microphone is and talk into that.
+Seventy-three. So, the girls are great. My wife Airyn is extremely supportive, and we've been married a while now-quite a while-and we have an eight-year-old daughter who is named Asia, and she is a straight A student. Yeah, I can brag about her a little bit, right? She's a straight A student. The, you know, the sad news is we lost Yeti. Yeti was our alpha cat, and after 23 years, you know, he was getting so sick. I realized that I was keeping him alive more for me than you know for him. So at that point, I said, "That's enough." And anyway, I don't want to talk a lot about this because it'll put me in a bad mood, and I want to be in a good mood tonight. Abby is now taking over the position of alpha cat. Now it is that is really interesting. Abby, who is you know like number two. It's unbelievable. Abby has completely changed. It's kind of like he went from kitty to tiger. In other words, he's taken the alpha position, and poor little Dolly. Well, she's the only slave around. So anyway, the Bell household is just spiffy. Let's go here. I think somewhere outside the country, and say hello. You're on midnight. Hello. Hello. Now you're shuffling all around. You just need to get close to whatever the microphone is and talk into that.
 
 [00:36:39] Caller 3:  
 Do you hear me now?
@@ -754,7 +754,7 @@ A few weeks ago, my daughter came running into my bedroom in the middle of the n
 Oh God!
 
 [00:51:43] Caller 6 (Jazmunda):  
-And well, Art, if I wasn't frozen in place with fear, I would have turned tail and bolted and left my daughter for dead to fend for herself. But then I realised that we didn't have an encounter with a red eye monster. And fortunately for my daughter and I, the red eyes belonged to the little oil heater that we had bought for her the week before. So look, I might not have actually had the experience of having a red eye monster, but I certainly got the fright and the fear that would come along with an encounter such as that.
+And well, Art, if I wasn't frozen in place with fear, I would have turned tail and bolted and left my daughter for dead to fend for herself. But then I realised that we didn't have an encounter with a red eye monster. And fortunately for my daughter and I, the red eyes belonged to the little oil heater that we had bought for her the week before. So look, I might not have actually had the experience of having a red-eyed monster, but I certainly got the fright and the fear that would come along with an encounter such as that.
 
 [00:52:24] Art Bell:  
 The part that got me is you might have run and left your daughter for dead. Oh, oh, Jazmunda, buddy! Thank you. I gotta go.
@@ -1119,7 +1119,7 @@ My God, that's dangerous.
 It's fun.
 
 [01:10:23] Art Bell:  
-Well, I asked you if there was danger. I mean, you've cooked up your own danger. You do that, and you're liable to end up in the water. You're liable to end up in the middle of a building or on anything, a tree.
+Well, I asked you if there was danger. I mean, you've cooked up your own danger. You do that, and you're liable to end up in the water. You're liable to end up in the middle of a building or anything. A tree.
 
 [01:10:33] Caller 9 (Paul):  
 I could wrap around anything. Yeah. So you do need to be careful.
@@ -2670,7 +2670,7 @@ How are you? I'm so happy that you're back.
 Thank you.
 
 [02:27:53] Caller 29:  
-Sorry, I'm gonna fangirl it for a second, Roswells over the moon. You're back. A few quick comments. I know that you don't have a lot of time. There was a guy that used to live on the side of a mountain in Hawaii, and he used to take a drug that brought him inside a spaceship.
+Sorry, I'm gonna fangirl it for a second, Roswells. Over the moon, you're back. A few quick comments. I know that you don't have a lot of time. There was a guy that used to live on the side of a mountain in Hawaii, and he used to take a drug that brought him inside a spaceship.
 
 [02:28:10] Art Bell:  
 Yes.
