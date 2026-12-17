@@ -560,10 +560,10 @@ Okay.
 So the problem with channeling is there are very few channelers that I that really measure up to their own press clippings.
 
 [01:06:25] Art Bell:  
-I I couldn't agree more. It is my one great area of skepticism, and it's not because channeling may not exist, just because there's so much room for fraud. I
+I I couldn't agree more. It is my one great area of skepticism, and it's not because channeling may not exist, just because there's so much room for fraud.
 
 [01:06:35] John Hogue:  
-Mean, Edgar Cayce's one of the few that I that that I don't have that feeling with. He he was sincerely a great medium because he has the proof. You know, he he documented all of his readings, and you can check them against events.
+I mean, Edgar Cayce's one of the few that I that that I don't have that feeling with. He he was sincerely a great medium because he has the proof. You know, he he documented all of his readings, and you can check them against events.
 
 [01:06:49] Art Bell:  
 All right. East of the Rockies, you're on the air with John Hogue. Good evening.
