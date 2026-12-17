@@ -575,7 +575,7 @@ All right, just for a moment, let's stick with the dinosaurs. I apparently had t
 Well, that beautiful Sinclair oil sign, all those years as you drive
 
 [00:46:24] Art Bell:  
-Did it to me, I guess. So, if could you describe, Peter, essentially what happened when that hit? In other words, here we've got a world. I don't know how the continents were then. I have no way of knowing. But essentially, breathable air. The dinosaurs were breathing air, right? So, breathable air, and these great big monsters, for the most part, suddenly dropped dead. Now, what actually happened in the world to cause that?
+Did it to me, I guess. So, could you describe, Peter, essentially what happened when that hit? In other words, here we've got a world. I don't know how the continents were then. I have no way of knowing. But essentially, breathable air. The dinosaurs were breathing air, right? So, breathable air, and these great big monsters, for the most part, suddenly dropped dead. Now, what actually happened in the world to cause that?
 
 [00:46:59] Peter Ward:  
 Well, when that asteroid hit, very quickly, the so much material was thrown up into space, and we know where the crater is, of course. It's the Chicxulub crater in the Yucatán Peninsula. So, the crater now is two hundred kilometers across. So, one 120 mile wide crater, and think of the volume of rock that was thrown up into space. Well, not all of it went into orbit. Some came back quickly, and as it comes back, the hot rocks they get hot, heated, and catch fire to things when they hit the ground. So the forest caught on fire. We know that much. Secondly, all the dust obliterates the sun for a while, so we have the sunlight photosynthesis photosynthesis stops, and we have an awful lot of sulfur material because it hit in a sulfur rich sedimentary rock sequence. So you've got sulfuric acid. So the place becomes very acidified. You've got worldwide global forest fires, and you've got a lot of dust falling on everything, and that's that's a nice prescription for species death.
@@ -698,7 +698,7 @@ Six billion and climbing fast.
 Climbing fast. And you said nine billion by when?
 
 [01:01:06] Peter Ward:  
-Well, some estimates are 2050, others say 2200, but that's really parsing. We're certainly going to go up by a third within a couple of generations. That whole idea or question about how many people can the Earth support is funny. I'm in my office. I'm looking at a book by that title, written a few years ago, and it has some scary conclusions. How many people you can really stuff on this planet? It turns out a many, but their standard of living would be
+Well, some estimates are 2050, others say 2200, but that's really parsing. We're certainly going to go up by a third within a couple of generations. That whole idea or question about how many people can the Earth support is funny. I'm in my office. I'm looking at a book by that title, written a few years ago, and it has some scary conclusions. How many people you can really stuff on this planet? It turns out many, but their standard of living would be
 
 [01:01:36] Art Bell:  
 Well, okay, let me qualify it a little bit. Not just stuff on the planet, professor, but stuff on the planet with the kind of standard of living that they're all going to want.
@@ -1757,7 +1757,7 @@ Okay, all right, we're going to have to hold it there. Yikes! Yikes! All right, 
 Well, yeah, I just I didn't know what the question was there.
 
 [02:35:43] Art Bell:  
-I am, nor did I, nor would I even endeavor to argue with it. At any rate, listen, my friend, I want to thank you for being on the program tonight. It has been an absolute pleasure, and your new book is?
+Nor did I. Nor would I even endeavor to argue with it. At any rate, listen, my friend, I want to thank you for being on the program tonight. It has been an absolute pleasure, and your new book is?
 
 [02:35:56] Peter Ward:  
 Under a Green Sky.
