@@ -161,7 +161,7 @@ So you think they hear the prediction and that drives the way people vote is wha
 You think that that that never occurred to you?
 
 [00:25:18] Art Bell:  
-No, I mean, for example, Sean David Morton comes on the air and says, "Well, you know, Bush is going to squeak by," so people go out and vote for George Bush just because Sean David Morton said that. Now I don't believe that for a second. And if it's true, it's pathetic. So, no. I mean, how many of you raise your hands, vote for a candidate because someone made a prediction? That guy, I saw him. I call her there. He raised his hand. That was it. No, the only ones I don't allow, as I've said, are predictions of assassination. That will get you a visit every time. I'm telling you. Hi, Mr. Bell. We're from the Secret Service, and then we have a long talk. And I say things like, "Hey, it's a talk show. That was a prediction." And they say things like, "Well, we understand that, but we have to follow up, and that's just the way it goes. And then they say a lot more, and so I don't do that. Wildcard line, you're on the air. Hello. Yes, sir. Yes.
+No, I mean, for example, Sean David Morton comes on the air and says, "Well, you know, Bush is going to squeak by," so people go out and vote for George Bush just because Sean David Morton said that. Now I don't believe that for a second. And if it's true, it's pathetic. So, no. I mean, how many of you raise your hands, vote for a candidate because someone made a prediction? That guy, I saw him. That caller there. He raised his hand. That was it. No, the only ones I don't allow, as I've said, are predictions of assassination. That will get you a visit every time. I'm telling you. Hi, Mr. Bell. We're from the Secret Service, and then we have a long talk. And I say things like, "Hey, it's a talk show. That was a prediction." And they say things like, "Well, we understand that, but we have to follow up, and that's just the way it goes. And then they say a lot more, and so I don't do that. Wildcard line, you're on the air. Hello. Yes, sir. Yes.
 
 [00:26:26] Caller 4:  
 Yeah. Hi, long time listener, long time. I enjoy your show quite good. I'm listening on AM 1100 out of Cleveland.
@@ -236,13 +236,13 @@ Yep, get this: W D E L 1150.
 Yes, sir, and-
 
 [00:29:04] Caller 5:  
-I'm stuck on the midnight to eight shift, so like to thank you for giving me something to listen to other than music.
+I'm stuck on the midnight to eight shift, so I'd like to thank you for giving me something to listen to other than music.
 
 [00:29:11] Art Bell:  
 My dear sir, people of- people are not stuck on the midnight to eight shift. It is the preferable shift for those in the know.
 
 [00:29:20] Caller 5:  
-Actually, it is. It works real good for me. I enjoy it actually, but it's even better to have, you know, good stuff to listen to, like you know, the variety stuff you've been putting out here.
+Actually, it is. It works real good for me. I enjoy it actually, but it's even better to have, you know, good stuff to listen to, like you know, the variety of stuff you've been putting out here.
 
 [00:29:30] Art Bell:  
 All right, that's wonderful.
@@ -332,7 +332,7 @@ Yes, I'm in Halifax, Nova Scotia.
 All the way up in Nova Scotia. All right, welcome.
 
 [00:32:57] Caller 7:  
-Okay, I just have a. I read. I read something on the some astronauts that had circled the moon had noticed that it was lit up like a city, and I was just thinking that if the aliens were looking at us, what better spot to control us from? Like the moon controls our gravity. Besides all astrological signs.
+Okay, I just have a comment. I read. I read something on the some astronauts that had circled the moon had noticed that it was lit up like a city, and I was just thinking that if the aliens were looking at us, what better spot to control us from? Like the moon controls our gravity. Besides all astrological signs.
 
 [00:33:21] Art Bell:  
 Yeah, sir, that's the entire idea of a probe that would be put on the moon. As scientists, a lot of them believe that there would be what's called a von Neumann probe put on the moon to watch what's going on on Earth, and that these probes would be self replicating, and they would go from moon to moon to moon to moon, and plant themselves, waiting for the emergence of life.
@@ -452,13 +452,13 @@ This was back in the '73 or '74, and these guys were coming back from their two-
 Well, if there are, let us collect them in this manner. You may contact me by email. Very reliable email sources. I am `artbell@mindspring.com`. That's A-R-T-B-E-L-L, all lowercase, at `mindspring.com` or `artbell@aol.com`. Both of those addresses remain current, despite the fact that I have had them so many years now that they are on every spam list in the world. That's what happens when you have public email addresses for that period of time. West of the Rockies, you're on the air. Hello.
 
 [00:41:02] Caller 11:  
-Hey Art, how you doing?
+Hey Art, how are you doing?
 
 [00:41:03] Art Bell:  
 I'm all right, sir. Where are you?
 
 [00:41:05] Caller 11:  
-All right, I'm up on what they call the Grapevine between Bakersfield, California, and Santa Clarita.
+All right, I'm up on what they call the Grapevine. It's between Bakersfield, California, and Santa Clarita.
 
 [00:41:12] Art Bell:  
 Oh yes.
@@ -890,7 +890,7 @@ I don't know I exactly how those all came about. Oddly enough, at all at the sam
 Like we had suddenly run into some giant library of information.
 
 [01:14:26] James McCanney:  
-Exactly, and my thought on it is the Vatican Library, which contains tremendous amount of ancient information that has never surfaced to the public.
+Exactly, and my thought on it is the Vatican Library, which contains a tremendous amount of ancient information that has never surfaced to the public.
 
 [01:14:36] Art Bell:  
 Well, we know that's darn well true. The Vatican does have that library. Father Malachi Martin and I discussed it many times, and of course we did seize the work of Nikola Tesla upon his death. The government went rushing in and took all those documents away. We know that. So I cannot dismiss this possibility, but that's quite a secret for a long period of time, isn't it?
@@ -1337,7 +1337,7 @@ You're right. I know there is a sort of a strange silence from all the astronaut
 Oh no!
 
 [01:45:15] Art Bell:  
-He told me he couldn't remember what he thought about while I was on the moon.
+He told me he couldn't remember what he thought about while he was on the moon.
 
 [01:45:20] James McCanney:  
 I mean, that would be.
@@ -1367,13 +1367,13 @@ And so, from your point of view, then it's true we never went to the moon, not i
 Yes, and then they tore down the Saturn V complex, which was the most amazing rocket complex to date. I mean, it far outshadowed anything the Russians had done to the to that point.
 
 [01:47:23] Art Bell:  
-Well, we did in fact do that. All right, professor. Professor James McCanney is my guest, and as you can see, this is going to is absolutely fascinating stuff. Certainly, a bit of a counter point of view from a very well educated man, and he backs it up.
+Well, we did in fact do that. All right, professor. Professor James McCanney is my guest, and as you can see, this is going to be absolutely fascinating stuff. Certainly, a bit of a counter point of view from a very well educated man, and he backs it up.
 
 [01:49:17] Ross Mitchell:  
 To talk with Art Bell, call a Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:49:59] Art Bell:  
-You can be sure we'll get phone lines open for Professor James McCanney. We're talking of all kinds of things tonight: free energy, Van Allen belts, energy that actually would come from the ionosphere. Boy, do I buy into that! In fact we didn't go to the moon, according to Professor McCanney, and a lot more. Now somebody that is going to the moon would be, or somebody is the Chinese, and there's quite a bit to be said about the Chinese, which we'll say in a few moments. The Chinese. Let's talk for a second about Chinese, Professor. You say that the Chinese will have a standing population in outer space of a hundred thousand people in five years. How are they going to manage that one? And if they do in fact achieve that, how will the United States suddenly have gone from the world leader in most things space connected to end of the line. I mean that's pretty incredible. A hundred thousand Chinese in space in five years. How do you imagine that could be?
+You can be sure we'll get the phone lines open for Professor James McCanney. We're talking of all kinds of things tonight: free energy, Van Allen belts, energy that actually would come from the ionosphere. Boy, do I buy into that! In fact we didn't go to the moon, according to Professor McCanney, and a lot more. Now somebody that is going to the moon would be, or somebody is the Chinese, and there's quite a bit to be said about the Chinese, which we'll say in a few moments. The Chinese. Let's talk for a second about Chinese, Professor. You say that the Chinese will have a standing population in outer space of a hundred thousand people in five years. How are they going to manage that one? And if they do in fact achieve that, how will the United States suddenly have gone from the world leader in most things space connected to end of the line. I mean that's pretty incredible. A hundred thousand Chinese in space in five years. How do you imagine that could be?
 
 [01:51:17] James McCanney:  
 Well, first of all, let's look at the early Russian launches. We've seen sixteen hundred of the Cosmos launches, and the U.S. military intelligence knows that those were cover launches for much bigger launches because that little space plane was just part of the cargo on those sixteen hundred launches between '62 and '77. So we know it's easy to get in space and get a lot of stuff in space. The Chinese have purchased the Russian rocket technology, the space capsule design. Everything you saw in that one guy going around the Earth, well, the Chinese astronaut was Russian. They have recently purchased the docking mechanism from Russia. One of the hardest things to develop. Now, the next thing that the Chinese are going to learn is that they can replace the heavy lift rockets with a runway-to-orbit airplane. And as soon as they get there, they are minutes away from putting those hundred thousand people in space. And the way they'll do it is they'll have they'll learn how to construct very large containers in space, possibly using something the equivalent of the Goodyear blimp, and hooking them together in large arrays, basically looking something like the 2001 space station that we all thought we would have by 2001 in this country.
@@ -1463,7 +1463,7 @@ But where would you put them? I mean, you're right. They've got a lot of people,
 Well, first of all, they would learn how to live in low Earth orbit, just like we should have been doing all along. A good example is when our astronauts go up to space; they don't, you know, except for a couple of very unique experiments, they don't learn how to live there. All of their food is in little packages, and it's all pre-cooked, and they just suck it out of a straw, and that's it.
 
 [01:58:51] Art Bell:  
-Well, I mean, what else you going to do? There's no 7-Eleven in low Earth orbit.
+Well, I mean, what else are you going to do? There's no 7-Eleven in low Earth orbit.
 
 [01:58:54] James McCanney:  
 Exactly, but the Chinese are going to learn how to live and grow food and live there. You see what I mean? It's going to be a totally different concept. And I'll say this also: I know how to get through the Van Allen belts. There's a very simple method of doing it. The Chinese are going to figure it out.
