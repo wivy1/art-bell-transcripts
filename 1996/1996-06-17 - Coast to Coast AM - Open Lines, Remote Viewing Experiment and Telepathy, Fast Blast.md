@@ -344,7 +344,7 @@ Hi, this is Brent up in Washington.
 [00:34:33] Art Bell:  
 Brent in Washington.
 
-[00:34:34] Unknown Speaker 9:  
+[00:34:34] Caller 5 (Brent):  
 Brent.
 
 [00:34:35] Art Bell:  
@@ -721,7 +721,7 @@ Florence, Columbia, Spartanburg, Greenwood.
 [00:46:51] Caller 9:  
 Greenwood.
 
-[00:46:53] Unknown Speaker 10:  
+[00:46:53] Unknown Speaker 9:  
 Greenville. Greenville.
 
 [00:46:54] Art Bell:  
@@ -895,7 +895,7 @@ Yes, sir.
 [00:52:09] Art Bell:  
 Well, this is the first I've heard of it. Now there, I've received a lot of faxes from people who are onto it. Yeah. And I'm waiting. Somebody, somebody, I guarantee will make. Too
 
-[00:52:18] Unknown Speaker 11:  
+[00:52:18] Unknown Speaker 10:  
 Late.
 
 [00:52:18] Caller 12:  
@@ -2000,7 +2000,7 @@ No
 [01:41:52] Caller 31:  
 Kidding.
 
-[01:41:54] Unknown Speaker 12:  
+[01:41:54] Unknown Speaker 11:  
 Okay.
 
 [01:41:54] Art Bell:  
@@ -2093,10 +2093,10 @@ Bye.
 [01:44:39] Art Bell:  
 See you later. East of the Rockies, you're on the air.
 
-[01:44:42] Unknown Speaker 13:  
+[01:44:42] Unknown Speaker 12:  
 Hi.
 
-[01:44:43] Unknown Speaker 14:  
+[01:44:43] Unknown Speaker 13:  
 Hi.
 
 [01:44:44] Art Bell:  
@@ -2525,7 +2525,7 @@ Oh. Was I was
 [01:59:36] Art Bell:  
 I was celebrating my birthday.
 
-[01:59:38] Unknown Speaker 15:  
+[01:59:38] Unknown Speaker 14:  
 Oh
 
 [01:59:39] Caller 39 (Dan):  
@@ -2689,7 +2689,7 @@ No, I do not.
 [02:05:32] Art Bell:  
 Well, maybe you should get some. Run those suckers right up to the limit, you know. If you really believe. If not, I would just conduct my life as I usually do.
 
-[02:05:41] Unknown Speaker 16:  
+[02:05:41] Unknown Speaker 15:  
 Yeah.
 
 [02:05:42] Caller 41 (Joe):  
@@ -3443,7 +3443,7 @@ Yeah, I got a Nader. I got a number here for you, Art.
 [02:30:56] Art Bell:  
 Well, you can't give it on the air, so you're. Well, I
 
-[02:30:58] Unknown Speaker 17:  
+[02:30:58] Unknown Speaker 16:  
 Give.
 
 [02:30:59] Caller 106:  
