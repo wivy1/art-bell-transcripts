@@ -1228,7 +1228,7 @@ Like the oceans of Europa, which is one of our ideas.
 [00:58:21] Art Bell:  
 All right, Richard, we're at the half hour mark. Gather yourself, take a good deep breath, and we'll be right back. All right, we're talking about Mars. Actually, solving the mystery of Mars to some degree tonight. Richard C. Hoagland is my guest. Don't touch that dot.
 
-[00:59:28] Ross Mitchell:  
+[00:59:28] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:00:03] Art Bell:  
@@ -1492,7 +1492,7 @@ That's right.
 [01:18:34] Art Bell:  
 And it's really the hardest. Richard, hold on. We're at the top of the hour. We will be right back.
 
-[01:19:29] Ross Mitchell:  
+[01:19:29] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:20:34] Art Bell:  
