@@ -69,7 +69,7 @@ Thank you.
 [00:24:26] Art Bell:  
 Stay right where you are. This, of course, from the High Desert, is Ghost to Ghost AM.
 
-[00:30:20] Ross Mitchell:  
+[00:30:20] Ross Mitchell (recording):  
 Kingdom of Nye, from east of the Rockies at 1-800-825-5033, west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222. That's seven zero two seven two seven twelve twenty. This is Coast to Coast AM with Art Bell. Now here again is Art.
 
 [00:30:49] Art Bell:  
@@ -327,7 +327,7 @@ President Clinton is stepping up his efforts to win special authority to negotia
 [01:00:56] Network Announcer:  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio
 
-[01:02:21] Ross Mitchell:  
+[01:02:21] Ross Mitchell (recording):  
 Ghost to Ghost AM with Art Bell. International callers may reach Art in the Kingdom of Nye by first dialing their access number to the USA, then 1-800-893-0903, 1-800-893-0903, and you may fax Art by calling area code 702-727-8499. That's area code 702-727-8499. Please limit faxes to one or two pages. Now again, here is Art Bell.
 
 [01:02:55] Art Bell:  
@@ -1041,7 +1041,7 @@ On Wall Street Thursday, Dow Industrials lost 125 points, closing at 7381. Very 
 [02:00:48] Network Announcer:  
 You are listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is eight hundred eight two five five zero three three. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
-[02:02:14] Ross Mitchell:  
+[02:02:14] Ross Mitchell (recording):  
 Art Bell is taking your calls on the wildcard line at area code 702-727-1295. That's area code 702-727-1295. First time callers may reach Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell.
 
 [02:02:52] Art Bell:  
@@ -1305,7 +1305,7 @@ Yeah, thank you.
 [02:21:51] Art Bell:  
 Is it not reasonable to assume that there, if there are others, and I had occasion to watch the movie Contact once again. What a pleasure! I love that movie. I don't care what some people have said about Contact. I thought Contact was a brilliantly done, brilliantly executed, brilliantly acted, brilliantly conceived movie. And one has to recall that line, which you should always remember after seeing that movie, with regard to the universe, the greater cosmos out there, are there others? The eternal question. Well, if there are not, what a waste of space! So, is it not reasonable to assume that there are others that, through special relativity or through something we don't begin to understand right now, those others can and do visit us and observe us, and therefore may be nothing at all, like anything we would recognize. That makes sense to me. Well, all right. For Ramona, my dear wife, who thinks this song describes her to a T, here it is. I'm Art Bell, and this is Ghost to Ghost AM.
 
-[02:29:59] Ross Mitchell:  
+[02:29:59] Ross Mitchell (recording):  
 Art Bell is taking your calls in the Kingdom of Nye. From east of the Rockies at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222. That's 702-727-1222. This is Coast to Coast AM with Art Bell. Now here again is Art.
 
 [02:30:55] Art Bell:  
@@ -1533,7 +1533,7 @@ CPSC Director Alan Schoem. Just when you thought you'd heard of everything, now 
 [03:00:50] Network Announcer:  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is eight hundred eight two five five zero three three. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
-[03:02:49] Ross Mitchell:  
+[03:02:49] Ross Mitchell (recording):  
 You're hearing Ghost to Ghost AM with Art Bell. International callers may reach Art in the Kingdom of Nye by first dialing their access number to the USA, then 1-800-893-0903, 1-800-893-0903, and you may fax Art by calling area code 702-727-8499. That's area code 702-727-8499. Please limit faxes to one or two pages. Now again, here is Art Bell.
 
 [03:03:21] Art Bell:  
