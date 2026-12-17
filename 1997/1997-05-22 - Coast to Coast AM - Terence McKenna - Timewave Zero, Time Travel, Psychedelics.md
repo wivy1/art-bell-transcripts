@@ -1602,115 +1602,115 @@ Well, yeah, that could be. And like I say, you know, I'm sure they, you know, ba
 [02:31:56] Art Bell:  
 I appreciate your comments, sir. Thank you. How about the rest of you? Who do you think is more likely to get there first? The Terence McKennas or the NASA people? That that's like, well, I don't think I need to explain that question. Wildcard line, you're on the air. Good morning.
 
-[02:32:18] Caller 16:  
+[02:32:18] Caller 16 (Ten):  
 KQMS, Redding, California.
 
 [02:32:19] Art Bell:  
 There she is.
 
-[02:32:20] Caller 16:  
+[02:32:20] Caller 16 (Ten):  
 You. How come you always say that?
 
 [02:32:22] Art Bell:  
 I don't know.
 
-[02:32:24] Caller 16:  
+[02:32:24] Caller 16 (Ten):  
 Just.
 
 [02:32:24] Art Bell:  
 I guess it's a. It's like a knee-jerk reaction.
 
-[02:32:26] Caller 16:  
-Okay. A pagan. Aren't? Didn't you tell me that you were Irish?
+[02:32:26] Caller 16 (Ten):  
+Okay. A pagan. Art, didn't you tell me that you were Irish?
 
 [02:32:31] Art Bell:  
 English, Irish, French, Indian.
 
-[02:32:33] Caller 16:  
+[02:32:33] Caller 16 (Ten):  
 Celtic. You have a Celtic background.
 
 [02:32:34] Art Bell:  
 Yeah.
 
-[02:32:35] Caller 16:  
+[02:32:35] Caller 16 (Ten):  
 Your ancestors before Christianity came to Europe were pagans.
 
 [02:32:40] Art Bell:  
 Probably.
 
-[02:32:41] Caller 16:  
+[02:32:41] Caller 16 (Ten):  
 The old religion that was in place.
 
 [02:32:43] Art Bell:  
 I'm not insulted by that.
 
-[02:32:45] Caller 16:  
+[02:32:45] Caller 16 (Ten):  
 Oh no, I consider you one of us now.
 
 [02:32:47] Art Bell:  
 I don't know what my ancestors did.
 
-[02:32:49] Caller 16:  
+[02:32:49] Caller 16 (Ten):  
 Well, I do because I looked it up, and the old religion that they practice is the one that we practice in my household, and that is a pagan. You asked me. I had to think about it. Nobody's ever asked me before.
 
 [02:33:01] Art Bell:  
-So you thought about it, and now you have subscribed to it.
+So you thought about it, and now you have subscribed to it?
 
-[02:33:05] Caller 16:  
+[02:33:05] Caller 16 (Ten):  
 No, I have always subscribed to it. I've never really put it into words.
 
 [02:33:09] Art Bell:  
-So you thought about my words, and you have subscribed to them.
+So you thought about my words, and you have subscribed to them?
 
-[02:33:12] Caller 16:  
+[02:33:12] Caller 16 (Ten):  
 No, I thought about your words, and I came up with a definition.
 
 [02:33:17] Art Bell:  
-Which you consider to be accurate and describes you.
+Which you consider to be accurate and describes you?
 
-[02:33:21] Caller 16:  
+[02:33:21] Caller 16 (Ten):  
 No, I just made it up for you.
 
 [02:33:24] Art Bell:  
-Well then, what do you mean you made it up for me? You made it up to please me.
+Well then, what do you mean you made it up for me? You made it up to please me?
 
-[02:33:28] Caller 16:  
+[02:33:28] Caller 16 (Ten):  
 No, I made it up because you asked me a question, and I wanted to give you an answer.
 
 [02:33:31] Art Bell:  
 Well, I thought you just did, and it was affirmative, confirming that you say yes, you are a pagan.
 
-[02:33:36] Caller 16:  
+[02:33:36] Caller 16 (Ten):  
 Yes.
 
 [02:33:37] Art Bell:  
 So what part of this have I not understood correctly? In other words,
 
-[02:33:40] Caller 16:  
+[02:33:40] Caller 16 (Ten):  
 You asked me what a pagan was.
 
 [02:33:42] Art Bell:  
-Uh-huh. And then now today you're coming and you're saying I am indeed.
+Uh-huh. And then now today you're coming and you're saying, "I am indeed."
 
-[02:33:47] Caller 16:  
+[02:33:47] Caller 16 (Ten):  
 Right.
 
 [02:33:47] Art Bell:  
 Are you not?
 
-[02:33:48] Caller 16:  
+[02:33:48] Caller 16 (Ten):  
 Mm-hmm. Listen, our pagan ancestors also used a 13-month lunar calendar.
 
 [02:33:57] Art Bell:  
 That's true.
 
-[02:33:58] Caller 16:  
+[02:33:58] Caller 16 (Ten):  
 Yeah, and it's very interesting. Each month they ascribed a tree to it, and so I looked yours up. And it's no surprise that you are the oak, the mighty oak. But listen, in the personality profile, the first line was, "The person who's born in the month of the oak is inclined to tell the truth without any regard to the consequences."
 
 [02:34:18] Art Bell:  
 Yeah, that's me, all right.
 
-[02:34:19] Caller 16:  
+[02:34:19] Caller 16 (Ten):  
 I know it's you. I know. I thought that is so you.
 
 [02:34:23] Art Bell:  
