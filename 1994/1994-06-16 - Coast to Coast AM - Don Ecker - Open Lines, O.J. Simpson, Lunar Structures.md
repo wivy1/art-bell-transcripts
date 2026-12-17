@@ -2639,7 +2639,7 @@ Thank you, sir. Bye-bye.
 
 "Well, Mr. Donaldson, I didn't even know what a conservative was. What's a conservative? What's a liberal? I just want my name back, Mr. Donaldson."
 
-[02:08:32] Unknown Speaker 2:  
+[02:08:32] Art Bell:  
 Are you more important than the country?
 
 [02:08:35] Art Bell:  
@@ -2878,7 +2878,7 @@ Where is the illegitimate son?
 [02:16:17] Caller 32 (Dan):  
 In Arkansas.
 
-[02:16:17] Unknown Speaker 3:  
+[02:16:17] Unknown Speaker 2:  
 Arkansas.
 
 [02:16:18] Caller 32 (Dan):  
@@ -3352,7 +3352,7 @@ Yeah.
 [02:39:10] Art Bell:  
 Imagine-
 
-[02:39:10] Unknown Speaker 4:  
+[02:39:10] Unknown Speaker 3:  
 It's-
 
 [02:39:11] Caller 41 (Tad):  
