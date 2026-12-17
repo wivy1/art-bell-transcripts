@@ -1802,10 +1802,10 @@ That's Highway 17 going over the mountain.
 Mm-hmm. Going over the summit to San Jose.
 
 [02:57:17] Art Bell:  
-All right. Well, take care. Okay.
+All right. Well, take care.
 
 [02:57:20] Caller 24 (Aileen):  
-Thanks.
+Okay, thanks.
 
 [02:57:20] Art Bell:  
 Take care. This really is getting serious, Stan. There is something changing with regard to our climate. I don't think there's any question about it anymore.
