@@ -521,7 +521,7 @@ Does Grandfather understand how some lives will be saved, while other lives will
 Grandfather, I'm sorry, I must interrupt. Please apologize for me. We are on a break now. If he could finish the answer, and we will get the answer when we come back, would that be all right? Okay. Okay, thank you. Breaking right here. This is Coast to Coast AM from the high desert. I'm Art Bell.
 
 [01:43:29] Ross Mitchell:  
-The Kingdom of Nye, this is Coast to Coast AM with Art Bell. First-time callers may reach Art at area code 702-727-1222, 702-727-1222. Now, here again is Art.
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First-time callers may reach Art at area code 702-727-1222, 702-727-1222. Now, here again is Art.
 
 [01:43:47] Art Bell:  
 Once again, here I am. Good morning. You're hearing a first in U.S. broadcasting history, as far as I know. We have two Hopi elders in the Phoenix, Arizona area from the Hopi Sinom. We have Robert Ghost Wolf in the Black Hills of South Dakota. We'll resume in a moment. We are back now with our guests, and we had asked a question about the purifier, about what we call the antichrist, and whether the Hopi have or understand there to be such a being coming. Do you have that answer now, Grandfather Two?
