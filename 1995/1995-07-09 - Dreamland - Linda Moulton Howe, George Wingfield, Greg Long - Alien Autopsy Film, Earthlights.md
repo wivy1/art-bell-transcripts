@@ -417,11 +417,8 @@ I have numerous accounts here. I probably have at least a two dozen of these, an
 [00:55:44] Art Bell:  
 All right, that that that would suggest a large electromagnetic field to affect an automobile.
 
-[00:55:51] Unknown Speaker 5:  
-Yeah, well that's true.
-
 [00:55:51] Greg Long:  
-That's true.
+Yeah, well that's true. That's true.
 
 [00:55:53] Art Bell:  
 So on the other hand, that would not necessarily be out of line with something that would be produced by pressure, I suppose, from the Earth. Gee, this is all this is all guesswork. There are a lot of people talking about beings of light. I'm sure you've heard that phrase a million times. Any any connection, you think?
@@ -506,7 +503,7 @@ Sure, I can. I certainly will be glad to do that. There are some other people. G
 [01:03:19] Art Bell:  
 I'm always interested, and we're in a constant search for good people in these areas. You're the first one I've ever had, Greg, that has researched balls of light for as long as you have. And as I said, if this morphing business is accurate, then it's horrendously frustrating. It must be for you to even consider such thing, Greg. We're at the top of the hour, so just relax. We'll be back in about five minutes. Okay. All right. Greg Long is my guest, investigator, author, and there is more to come on Dreamland. East. Well, all right. Oh, back to the phones very quickly. West of the Rockies. You're on the air with Greg Long. Hi.
 
-[01:04:14] Unknown Speaker 6:  
+[01:04:14] Unknown Speaker 5:  
 Hi. How you doing?
 
 [01:04:15] Art Bell:  
@@ -578,7 +575,7 @@ My address is P. O. Box eight one nine, Philomath, Oregon, and that spells P H I
 [01:08:55] Art Bell:  
 All right, well that ought to do it. Good luck. I hope you like being on the phone. I hope I can get them to leave. East of the Rockies, you're on the air with Greg Long.
 
-[01:09:04] Unknown Speaker 7:  
+[01:09:04] Unknown Speaker 6:  
 Hi.
 
 [01:09:05] Caller 3:  
@@ -717,7 +714,7 @@ Next week on Dreamland, Doctor James Lewis, author of the new *Encyclopedia of A
 
 Don't forget our bulletin board number, area code seven zero two seven two seven one seven zero nine. Twenty four hours a day.
 
-[01:19:57] Unknown Speaker 8:  
+[01:19:57] Unknown Speaker 7:  
 Talk is cheap, so get your money's worth. We're Talk 102.
 
 [Bumper music]
@@ -842,7 +839,7 @@ Back in the late fifties, down around Carthage, Joplin, Missouri, they had some 
 [01:33:04] Greg Long:  
 Yeah, I'm familiar with that study. The Marfa lights in Texas. People have been looking at those as well, and and are looking at the idea that headlights are actually being observed at some distance and being distorted through haze or or simply distance and are are being resolved with the human eye as balls of light. So there are some explanations for these things.
 
-[01:33:26] Unknown Speaker 9:  
+[01:33:26] Unknown Speaker 8:  
 That might not explain everything. Excuse me. That might not explain everything, but
 
 [01:33:31] Greg Long:  
@@ -944,7 +941,7 @@ Divine. Divine, real for me. Real, you mean?
 [01:43:26] Greg Long:  
 Well, you
 
-[01:43:27] Unknown Speaker 10:  
+[01:43:27] Unknown Speaker 9:  
 Mean
 
 [01:43:27] Art Bell:  
