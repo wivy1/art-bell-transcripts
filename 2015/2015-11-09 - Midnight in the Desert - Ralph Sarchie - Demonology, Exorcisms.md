@@ -1556,7 +1556,13 @@ The ghost of Ronald Reagan.
 Well, this is the ghost of Ronald Reagan, and as a matter of fact, I was listening, and earlier you said this woman began speaking a foreign language she didn't understand. I concluded from this information that if Hillary Clinton should suddenly begin to speak the truth, we'd know she's possessed, since honesty's a language that is completely foreign to her.
 
 [02:25:00] Art Bell:  
-You know, God bless you for ending the show on a really, really high note like that, Ralph. Absolutely love it. It's been a pleasure. It's been a pleasure having you on, buddy. Thank you very much. We'll do it again one time.
+You know, God bless you for ending the show on a really, really high note like that, Ralph. Absolutely love it. It's been a pleasure. It's been a pleasure having you on, buddy.
+
+[02:25:12] Ralph Sarchie:  
+Thank you very much.
+
+[02:25:13] Art Bell:  
+We'll do it again one time.
 
 [02:25:16] Ralph Sarchie:  
 I'd love that. Thank you all. You have a good night.
