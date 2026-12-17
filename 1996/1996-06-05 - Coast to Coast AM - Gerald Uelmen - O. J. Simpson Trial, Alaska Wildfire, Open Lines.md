@@ -828,10 +828,10 @@ Oh.
 Okay, because GMX doesn't, you know, doesn't filter anything, does it?
 
 [01:35:01] Art Bell:  
-No, it doesn't filter anything. That's not what it does. That's not how it conditions. It simply fixes the minerals so that they they're changed and they don't stick to things as they otherwise normally do. and if you doubt that, as I say in the commercial, you know, go look at your showerhead or wash your car and look at the white spots. I
+No, it doesn't filter anything. That's not what it does. That's not how it conditions. It simply fixes the minerals so that they they're changed and they don't stick to things as they otherwise normally do. and if you doubt that, as I say in the commercial, you know, go look at your showerhead or wash your car and look at the white spots.
 
 [01:35:21] Caller 10 (Dan):  
-Was just wondering if that filters. No,
+I was just wondering if that filters. No,
 
 [01:35:24] Art Bell:  
 It
