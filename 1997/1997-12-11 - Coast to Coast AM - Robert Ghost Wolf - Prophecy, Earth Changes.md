@@ -599,7 +599,7 @@ Star Globe, okay.
 And this is how they judge where stars will be, what the patterns are, how they can send something gets there, where everything's going to be, so they can map there.
 
 [01:03:45] Ross Mitchell:  
-Art Bell from the Kingdom of Nye. Coast to Coast AM continues with Art Bell
+Art Bell. From the Kingdom of Nye, Coast to Coast AM continues with Art Bell.
 
 [01:04:53] Art Bell:  
 The clear voice of the wind, the music of our universe, the supreme guidance of a higher being. So many of life's very best lessons await at the American Institute of Holistic Theology. This non secular, accredited distance learning college offers programs to help you be healthier in mind, body, and spirit through theological teachings in holistic health and healing, humanity, and philosophy. Broaden your knowledge to help others while you learn the business of practicing as a holistic health counselor, the legal, administrative, and marketing aspects as well as the helping aspects. Through self paced, independent home study, you can earn a bachelor's, master's, or doctoral degree in mind-expanding disciplines, including divinity, metaphysics, naturology, parapsychic science, and more. Awaken the spirit within. For a free catalog, call 1-800-949-HEAL. That's 1-800-949-4325. American Institute of Holistic Theology is accredited by the American Association of Drugless Practitioners Certification and Accreditation Board. For more information, call 1-800-949-HEAL. Well, all right, Robert. You're not going to believe this, but we have totally destroyed our website.
@@ -749,7 +749,7 @@ Yes. We're told about seven thunders.
 All right. Listen, we're at the top of the hour. Great place. So Robert, hold tight and thunder when we return. Rolling thunder indeed. In the meantime, both of our sides are more or less crippled. What did we do? Yeah, what did we do? Stay right where you are, Robert. Robert Ghost Wolf is my guest, and when we return, we will discuss the seven thunders. Is all of this making sense to you? By the bottom of the hour, we'll be taking calls from the high desert. This is Coast to Coast AM.
 
 [01:25:27] Ross Mitchell:  
-Coast AM with Art Bell.
+Coast to Coast AM with Art Bell.
 
 [01:25:31] Art Bell:  
 It's a great deal on some great books, but don't wait. Order now for Christmas at 1-888-690-1277, or on the web it's `www.earthpulse.com`. I want to tell you all that we have a rejuvenated, incredible newsletter. It's called Art Bell After Dark. They've gone to glossy paper. The photographs in the newsletter are astoundingly good. The articles are excellent. I wrote, I write monthly, one myself. Ramona also now has taken to writing an article, sort of every month, and I think you will find it a very enlightening newsletter. It's very much unlike any other newsletter. It reflects, frankly, this program, and this program is very much unlike any other program. I wouldn't have it any other way. So if you like the program, you're going to love the newsletter, and now the newsletter is directly in line with the program, and I'm very proud of the current issue. You're going to want to see it, and the deadline for ordering it is rapidly approaching. So take a chance. Believe me, you'll be pleased. Art Bell After Dark. You can get it by calling 1-800-917-4278. They're open 24 hours a day, including now. 1-800-917-4278. All right, we're about to talk about the seven thunders. Robert, welcome back to the program. I do have something I want to read you very quickly and see if it makes sense to you.
@@ -935,7 +935,7 @@ And it's moving up, and it's changing the weather patterns up here in America. B
 All right, listen, we're at the bottom of the hour, and I need a break, and I think they do too. So we will break right here. Robert Ghost Wolf is my guest. We are discussing seven thunders, rolling thunder on the radio.
 
 [01:44:59] Ross Mitchell:  
-World, and throughout the universe, this is Coast to Coast AM with Art Bell on the CBC Radio Network.
+From the Kingdom of Nye, across the country, around the world, and throughout the universe, this is Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [01:46:10] Art Bell:  
 Now, `www.artbell.com` is dead, and when I say dead, I mean we murdered it. Now the Wolf Lodge website is also dead. It is a double homicide. We've killed that one too. It doesn't even ping. There's no return from it. It's like you know the heart has stopped, both on my site and on Robert Ghost Wolf's site. So there are there is a number you can call. A couple of numbers you can call. Telephone numbers, and I doubt we can. Maybe we'll bring down the trunk lines. Who knows? One place you can go is `www.playplay.com`, and you will see at least Snappy for as long as their website lasts. There are a couple of numbers now. There are two remarkable manuscripts that Robert Ghost Wolf has written, and the latest is Winds of Change, and the first one Robert is
@@ -1349,7 +1349,7 @@ Okay. And what I was commenting upon is there was in more or less recent years, 
 Caller, you're going to have to hold tight through the break here. We've got a break, all right? Okay. Robert, stand by. Everybody, stand by. This is Coast to Coast AM.
 
 [02:27:19] Ross Mitchell:  
-Coast AM continues with Art Bell.
+From the Kingdom of Nye, Coast to Coast AM continues with Art Bell.
 
 [02:27:23] Art Bell:  
 Once again, here I am. I have never seen such a pun intended, of technological destruction in the path of a radio program before, but we do have our website backup. My site is back up at `www.artbell.com`. There is a riotous 911 call that you've got to download and listen to, or just listen to it on the site. It is hilarious. It contains some very severe language, so be warned. But it could only be put up that way, so keep it away from the children. But I think you'll find it to be a riot. It was sent to me by a police officer in Buffalo, New York. It's a riot, and then of course Keith came on earlier, and you can vote for the Webby's. We have been nominated, I guess, for the what would you call it the Oscars, the Academy Awards of web pages, and you can vote. So we're hoping you will vote for us, and we're hoping the website will stay up. Anyway, it is back up right now at `www.artbell.com`. Now back to Robert Ghost Wolf and our caller. Caller, what else can we do for you?
