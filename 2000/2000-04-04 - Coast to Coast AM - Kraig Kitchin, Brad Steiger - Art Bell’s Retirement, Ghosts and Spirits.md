@@ -275,7 +275,7 @@ Well, what's it been like to go from virtually one radio station to this monolit
 Yeah, there were several years ago. I was associated with just one talk radio program, in the name of Michael Reagan, and just through the process of acquisition and distribution, but which means you know purchasing the distribution program like the Dr. Laura program, it's a real weighty proposition because in some ways you're influencing what somebody may listen to 12 or 14 hours of the day. You have to constantly think about what's entertaining, what would make people stop long enough to stay tuned to the radio, to sit in the car for 15 minutes in their driveway without getting out and walking into the house, making them go to the extent that they want to set an appointment with you. I it is in some ways a lot of responsibility.
 
 [00:23:23] Art Bell:  
-It is a tremendous amount. You said 10 to 12 hours a day of programming, national programming, and that is an awesome amount of responsibility to all of America and frankly beyond this continent. And I just you know a lot of people would say that's too much. That that you're really doing too much. And yet I want to tell everybody in the audience that not one time ever, not even once, has Premiere told me what I can or can't say on the air. Everybody imagines that because it's such a large monolith that there's a control of the media, it's a popular conspiracy-type belief. But the fact of the matter is, nobody has ever told me one time what to say on the air, not once. And I'm certain that's true of the others as well.
+It is. A tremendous amount of it. You said 10 to 12 hours a day of programming, national programming, and that is an awesome amount of responsibility to all of America and frankly beyond this continent. And I just you know a lot of people would say that's too much. That that you're really doing too much. And yet I want to tell everybody in the audience that not one time ever, not even once, has Premiere told me what I can or can't say on the air. Everybody imagines that because it's such a large monolith that there's a control of the media, it's a popular conspiracy-type belief. But the fact of the matter is, nobody has ever told me one time what to say on the air, not once. And I'm certain that's true of the others as well.
 
 [00:24:13] Kraig Kitchin:  
 Yes, it is. It is. There is something very magical that happens when you walk into your studio every night. I think the day that I suggest to you what you might say, or say to Rush what he might say or not, or even suggest it, is the day that second guessing goes on and others. And in a lot of ways, Art, I feel I work for you, and I work for Rush, and I work for Laura, and others. And it is certainly not the other way around because it truly takes a talent. And I think most people, if they really sat down in a room, any room of their house, tonight at one a.m. in the morning, if they're on the East Coast, and just talked until six a.m., they would truly realize that's a lot of hard work.
@@ -422,7 +422,7 @@ Exactly,
 That's for sure.
 
 [00:36:30] Brad Steiger:  
-Exactly. So just as there are many kinds and reactions of personalities in our physical world, in this multi-dimensional paraphysical world, there indeed I have certainly speculate in this book that there are different types and they react in different ways with different people.
+Exactly. So just as there are many kinds and reactions of personalities in our physical world, in this multi-dimensional paraphysical world, there indeed I have certainly speculated in this book that there are different types and they react in different ways with different people.
 
 [00:36:52] Art Bell:  
 You sent out a questionnaire to a bunch of people, didn't you?
@@ -1025,7 +1025,7 @@ So this is a ghost. This is a scary story in a crowd. Okay. So we're all sitting
 On his chest.
 
 [01:25:20] Caller 3:  
-It just seemed to come out where his heart was. His hands were on the wheel. Like I said, we're all lucid except for Peggy in the front. So, the thing just rapidly spread. I mean, it just got bigger and bigger, and it obliterated him, and it scared everybody. Of course, Peggy hopped in the car and didn't even so much as put a fingernail out the window, and everybody was saying, "What was that?" You know. And then they thought, "Well, oh, it's an arc. It's an arc." You know, they thought it was a flashbulb. But the point was, it couldn't have been a flashbulb. And we don't know what it was. Never knew. I've mentioned a few people. Never could explain it. The only discrepancy here was I saw it as orange, and my best friend sitting next to me saw it as white. And I couldn't tell you. The guy just had a blank look, looked at us. Why we all looked at him, I don't know. He wouldn't have interested us. He was just kind of a older guy. So I don't know. What do you make of that?
+It just seemed to come out where his heart was. His hands were on the wheel. Like I said, we're all lucid except for Peggy in the front. So, the thing just rapidly spread. I mean, it just got bigger and bigger, and it obliterated him, and it scared everybody. Of course, Peggy hopped in the car and didn't even so much as put a fingernail out the window, and everybody was saying, "What was that?" You know. And then they thought, "Well, oh, it's an arc. It's an arc." You know, they thought it was a flashbulb. But the point was, it couldn't have been a flashbulb. And we don't know what it was. Never knew. I've mentioned it to a few people. Never could explain it. The only discrepancy here was I saw it as orange, and my best friend sitting next to me saw it as white. And I couldn't tell you. The guy just had a blank look, looked at us. Why we all looked at him, I don't know. He wouldn't have interested us. He was just kind of a older guy. So I don't know. What do you make of that?
 
 [01:26:13] Brad Steiger:  
 Well, that's the spirit mimics I was talking about.
@@ -1883,7 +1883,7 @@ I'm gonna pick that up.
 All right, speaking of rushing out and getting it, Brad, they can't exactly do that yet in the bookstores. Soon, maybe, but not yet.
 
 [02:12:51] Brad Steiger:  
-I would say it's going to be there. Knowing the vagaries of publishing, you know, they'll say like April 10th, but maybe April 4th or 5th it's going to be there. Maybe even, and it depends on parts of the country. Sometimes my friends in Ohio will send me a book before I have it. You know, it's just a strange book distribution is a strange phenomena. It belongs in shadow world itself.
+I would say it's going to be there. Knowing the vagaries of publishing, you know, they'll say like April 10th, but maybe April 4th or 5th it's going to be there. Maybe even, and it depends on parts of the country. Sometimes my friends in Ohio will send me a book before I have it. You know, it's just a strange- Book distribution is a strange phenomenon. It belongs in *Shadow World* itself.
 
 [02:13:17] Art Bell:  
 It really does. I know all about it. Wildcard line, you're on the air with Brad Steiger and Art Bell. Top of the morning to you.
@@ -2366,7 +2366,7 @@ Well, it appeared to be. You know what? Actually, it sounded like he was like co
 Right.
 
 [02:52:47] Caller 17 (Steve):  
-But I couldn't really make out exactly what. I sat and listened to him for a couple minutes. I was just sitting, kind of cracking up. You know, and I was just like,
+But I couldn't really make out exactly what. I sat and listened to him for a couple minutes. I was just sitting there, kind of cracking up. You know, and I was just like,
 
 [02:52:54] Brad Steiger:  
 Did he seem to be talking to someone?
