@@ -1338,7 +1338,7 @@ Well, but wait, he asked for a letter. That seems reasonable. And he asked to ge
 [01:45:00] Caller 12 (Greg):  
 I understand, but the reasonability of it is not the issue. The issue is who really legally-I'm, you know, what I'm saying-morally. No, you're confused yourself
 
-[01:45:10] Unknown Speaker 3:  
+[01:45:10] Caller 12 (Greg):  
 Over whether you're asking yourself a legal question or a moral question.
 
 [01:45:13] Caller 12 (Greg):  
@@ -1350,7 +1350,7 @@ Then, then you get.
 [01:45:19] Caller 12 (Greg):  
 And if the tide was turned, and it was, and it was off your back, and you were losing $95,000.
 
-[01:45:24] Unknown Speaker 3:  
+[01:45:24] Caller 12 (Greg):  
 Then, sir, do you get do you get upset about the fact that the law does not conform to your morals? Because I do.
 
 [01:45:31] Caller 12 (Greg):  
