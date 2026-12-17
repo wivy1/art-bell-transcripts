@@ -1,7 +1,7 @@
 **Program:** Coast to Coast AM  
 **Date:** 2001-06-15  
 **Host:** Art Bell  
-**Guests:** Steven M. Greer, Rhiannon (spelling unverified)  
+**Guests:** Steven M. Greer, Rhiannon  
 **Topics:** UFO Disclosure, Open Lines  
 
 [00:00:25] Art Bell:  
@@ -35,7 +35,7 @@ Oh, sure.
 Who shared the fact that with me and testimony that he personally had seen a document when he was representing the New York Times during the Pentagon Papers event, where there were 43 NSA and CIA and national security operatives on the payroll of all the major media, whose responsibility it was to kill these kinds of stories. And it's very interesting because the public naively think we have a free press, and in fact, there's nothing could be further from the truth when it comes to these really sensitive national security state issues.
 
 [00:06:51] Art Bell:  
-Well, it doesn't seem like the BBC has any problem. Frequently writing about things that happen here in the U.S. And where do you have to get the story from the BBC?
+Well, it doesn't seem like the BBC has any problem frequently writing about things that happen here in the U.S. And where do you have to get the story? From the BBC.
 
 [00:07:01] Steven M. Greer:  
 Right.
@@ -323,7 +323,7 @@ Rhiannon, why are you here, and what would you like to ask everybody to do?
 Well, I'll tell you why I'm here, and then I'm like you said, I'm going to ask each and every one of you to do something. I'm here because I was at the May 1997 briefing with Dr. Greer and the witnesses when they first gave the VIP congressional briefing in Washington, D.C. I heard Dr. Greer and eleven military men and one woman who was a subcontractor to NASA. I heard them talk about what they know personally, what they've seen, what they've witnessed. The things they had to say were remarkable. But when you listened to these people and you heard the sincerity in their voice, you couldn't deny that they made this up. These were military men. These were very sincere, professional people, and they had information that I've been interested in for years, and it was coming out. And Dr. Greer and his volunteers put this together. And after I heard this, I decided that Congress needed to know about this. And there's only way, one way, that that'll happen.
 
 [00:49:27] Art Bell:  
-Without telling us who you work for? Have you, as a matter of interest, gone to your boss with any of this information?
+Without telling us who you work for, have you, as a matter of interest, gone to your boss with any of this information?
 
 [00:49:40] Rhiannon:  
 Yes, actually, I have. Just a few weeks ago, I took one of the most recent briefing books Dr. Greer put together, and I gave it to my boss on his flight home for the weekend. And I said to him, I didn't start talking about UFOs. I just simply said, "Congressman, would you be a little annoyed to find out that we've had the answer to the internal combustion engine for over thirty, forty, fifty years?" And he said, "Yeah." And I said, "Well, I've got a little briefing document. I'd like you to take a look at, and when you look at it, I think you're going to be pretty surprised." And I said, "Do you know that all this information is buried deep in those black budget projects, and they've got all the answers to our energy and our technology problems buried in those special access black budget compartmentalized projects?" And oh, he got real excited, and he says, "Oh yeah, oh absolutely." He says, "But you know, I don't know what's in those projects." He said, "For all the years I've been in Congress, we have no idea what's in them. We don't know where all that money goes, and we're not allowed to know." And I said to him, "Well, why not?
@@ -383,10 +383,10 @@ Why do you, either one or both of you, think that is?
 I think there's a tremendous apathy, and I think what Rhiannon just said is right and hitting the head on, the nail on the head that people think that someone else will do it, and everyone listening, please, I'm pleading with people, help us. There is a sample letter on our website, `disclosureproject.org`. We have it all organized. You can link and find out how to get this done. And what Rhiannon is saying is so important, and that is that people can't expect someone else to do it. You need to do it, and that's how democracy works. And if we become lazy, we will lose our democracy and our freedoms. And so this is where we really need the people to stand up and help us get this done.
 
 [00:53:26] Art Bell:  
-Let me ask Rhiannon a question. We, I think, a lot of us have always wondered when a lot of letters come flooding into a congressional office. If they're form letters, are they regarded one way? If they're personalized letters written from constituents, they're probably regarded another way. I'm only guessing. I'm wondering.
+Let me ask Rhiannon a question. We, I think, a lot of us have always wondered: When a lot of letters come flooding into a congressional office, if they're form letters, are they regarded one way? If they're personalized letters written from constituents, they're probably regarded another way. I'm only guessing. I'm wondering.
 
 [00:53:46] Rhiannon:  
-Well, petitions are pretty much worthless. Form letters are okay as long as it has your name and your return address. As long as they can see that you are a constituent, that letter absolutely counts. An individual personalized letter is even better. Right. Form letters account as long as there's a return address. Now, what a lot of people don't know is that emails are deleted. Emails are essentially worthless. Congressional staffs are not big enough to answer emails. A lot of people don't know that in the computer age now.
+Well, petitions are pretty much worthless. Form letters are okay as long as it has your name and your return address. As long as they can see that you are a constituent, that letter absolutely counts. An individual personalized letter is even better. Right. Form letters count as long as there's a return address. Now, what a lot of people don't know is that emails are deleted. Emails are essentially worthless. Congressional staffs are not big enough to answer emails. A lot of people don't know that in the computer age now.
 
 [00:54:23] Art Bell:  
 No, it's very important.
@@ -419,7 +419,7 @@ Sure.
 The Capitol Hill phone number is 202-224-3121, 202-224-3121.
 
 [00:56:55] Steven M. Greer:  
-Or I would add that there's one more letter to write, and that's the George W. Bush, because the executive branch of government is very important, and I think that he and the White House needs to receive these sorts of letters. And the other thing that's very effective is to follow up your letter with a phone call to your congressman's office.
+Or I would add that there's one more letter to write, and that's to George W. Bush, because the executive branch of government is very important, and I think that he and the White House needs to receive these sorts of letters. And the other thing that's very effective is to follow up your letter with a phone call to your congressman's office.
 
 [00:57:14] Art Bell:  
 Well, let me ask you a question: What are we asking people to ask for? Do we want congressional investigations?
@@ -431,13 +431,13 @@ Well, here's what it is: This is we have a very specific thing that we're asking
 All right, you've got a lot of this outlined on your website.
 
 [00:58:14] Steven M. Greer:  
-That's right. That's a `disclosureproject.org`.
+That's right. That's `disclosureproject.org`.
 
 [00:58:16] Art Bell:  
 Rhiannon, if we had a miracle and we produced a real flood, I mean, you've given people a way to get the name and address to write to. Just call this number 202-224-3121. If we produced a real flood of mail, and it is conceivable, what do you think would happen?
 
 [00:58:42] Rhiannon:  
-Well, what's going to happen is the people who in the front office who open these letters and the interns who take these faxes off the machine are going to start looking at this, and then they're going to take them back to the back office to the legislative people. And after you get a number, not after you get five or ten, but after you get a good number of faxes and letters about one subject, the congressional legislative director of the office will look at this, and if it's something new that they haven't got information on. They're going to have to research it, and at some point they're going to have to go into the congressman or the senator, and they're going to say, "We've got these letters. What do you want to do?" Well, when you write these letters, if you mention the Disclosure Project and you mention the website, they're going to go to the Disclosure Project website to see what this is about, and hopefully, after we flood the Congress with letters, hopefully, one by one, these congressmen are going to get in touch with Dr. Greer.
+Well, what's going to happen is the people in the front office who open these letters and the interns who take these faxes off the machine are going to start looking at this, and then they're going to take them back to the back office to the legislative people. And after you get a number, not after you get five or ten, but after you get a good number of faxes and letters about one subject, the congressional legislative director of the office will look at this, and if it's something new that they haven't got information on. They're going to have to research it, and at some point they're going to have to go into the congressman or the senator, and they're going to say, "We've got these letters. What do you want to do?" Well, when you write these letters, if you mention the Disclosure Project and you mention the website, they're going to go to the Disclosure Project website to see what this is about, and hopefully, after we flood the Congress with letters, hopefully, one by one, these congressmen are going to get in touch with Dr. Greer.
 
 [00:59:45] Steven M. Greer:  
 Well, the and the other thing people can do, I have to emphasize this, is help organize these efforts in their region. If you get on our website, `disclosureproject.org`, you'll see that we're going to go through most of America on the 23rd of June. This is a week from tomorrow, week from Saturday. We're going to be in Boulder at the University of Colorado Boulder, at the Chemistry Building Auditorium, room 140, and we're going to have a free town hall meeting. Anyone who wants to come can come. There's no charge. We're going to show the two hours of this top secret video, witness testimony, and we're going to organize local chapters to do this sort of motivational grassroots work and networking. This, and that's something anyone can do. This is how democracy works, and this is, and if people are concerned about the environment and about peace and the energy crisis and secrecy, they will come out and support that. It ain't going to cost them anything, but to drive over to the University of Colorado and do it, we're going to be in Los Angeles, San Francisco. We're going to be there in July, and the whole schedule is up there. It's tentative, but this is what we're launching, and it's going to require this kind of activation of people writing letters, organizing, and getting out there because the passive approach never works, not in a democracy.
