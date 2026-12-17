@@ -379,13 +379,16 @@ All the time. All right, gentlemen. James, I'm going to give you a chance to res
 No, no, he just made a statement.
 
 [00:43:10] Art Bell:  
-I've got to deal with it. All right, that's what I thought. Good. Stay right there. From the high desert near Dreamland, this is CBC. At nine on AM 1500 KSTP.
+I've got to deal with it. All right, that's what I thought. Good. Stay right there. From the high desert near Dreamland, this is CBC.
 
-[00:43:29] Ross Mitchell:  
-Art Bell, toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio
+[00:43:23] KSTP Station ID:  
+At nine on AM 1500 KSTP.
+
+[00:43:45] Ross Mitchell:  
+Call Art Bell, toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [00:44:08] Art Bell:  
-Network. That's who we are, and we have got with us James Collier from New York. He says we never went to the moon. C. Hoagland from near Albuquerque, who says, " Oh yes, we did." And so we are engaging in a debate about whether or not we went to the moon. It's not something's going to turn up in a gray area. Well, maybe we went, or maybe we went part way. Either we went to the moon, or we didn't. We'll try and settle that as time goes on. Time is something we haven't talked radio, fortunately. Remember, folks, tonight on the website, a new Chupacabra picture. Ooh, it's a good one. Tell me what it is. A new Chupacabra picture, a brand new crop circle, and a very, very impressive one. Almost a duplicate, but not quite, of Silbury Hill. Compare them. It's at Alton Barnes, and it is a shocker. Bell stock on the rogue market. You can do that by going through my website tonight or tomorrow. Buy, buy, buy. We're about to go over the top. So all of that and more is on the website tonight at `www.artbell.com`. Right now, back to James Collier and Richard C. Hoagland, gentlemen. You're back on the air, James. You wanted to respond to something Richard said.
+That's who we are, and we have got with us James Collier from New York. He says we never went to the moon. C. Hoagland from near Albuquerque, who says, " Oh yes, we did." And so we are engaging in a debate about whether or not we went to the moon. It's not something's going to turn up in a gray area. Well, maybe we went, or maybe we went part way. Either we went to the moon, or we didn't. We'll try and settle that as time goes on. Time is something we haven't talked radio, fortunately. Remember, folks, tonight on the website, a new Chupacabra picture. Ooh, it's a good one. Tell me what it is. A new Chupacabra picture, a brand new crop circle, and a very, very impressive one. Almost a duplicate, but not quite, of Silbury Hill. Compare them. It's at Alton Barnes, and it is a shocker. Bell stock on the rogue market. You can do that by going through my website tonight or tomorrow. Buy, buy, buy. We're about to go over the top. So all of that and more is on the website tonight at `www.artbell.com`. Right now, back to James Collier and Richard C. Hoagland, gentlemen. You're back on the air, James. You wanted to respond to something Richard said.
 
 [00:45:23] James Collier:  
 Right. Well, one of the first things I realized as I started investigating all this is that every bit of documentation having to do with going to the moon has been destroyed.
