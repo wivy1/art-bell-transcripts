@@ -1935,10 +1935,10 @@ Now through time, I tried to communicate with him and find out. I did not do any
 Sure, is that when he disappeared?
 
 [01:41:48] Caller 20:  
-He never did. We we moved out of the place, but he communicated with us until the time we moved, and he told me he was killed in a fire in the home. I said, well, where was this fire supposed to be? And
+He never did. We we moved out of the place, but he communicated with us until the time we moved, and he told me he was killed in a fire in the home. I said, "Well, where was this fire supposed to be?"
 
 [01:42:02] Art Bell:  
-You never researched it.
+And you never researched it?
 
 [01:42:04] Caller 20:  
 Well, I found where the fire was.
@@ -2302,10 +2302,10 @@ I understand. Something was there, sir. Something was there. Thank you very much
 Good morning, Art. This is Johnny from Hawaii Kai.
 
 [02:02:07] Art Bell:  
-Ah, in Hawaii,
+Ah, in Hawaii, yes.
 
 [02:02:08] Caller 26 (Johnny):  
-Yes. Yes, I wanted to share a true story that happened to our family in 1971. We just recently moved from Los Angeles to Escondido, California.
+Yes, I wanted to share a true story that happened to our family in 1971. We just recently moved from Los Angeles to Escondido, California.
 
 [02:02:18] Art Bell:  
 Oh yes.
@@ -3661,10 +3661,10 @@ Hi, Janice.
 [03:03:55] Caller 43 (Janice):  
 But when we- when I was first married, my husband and I lived in Redlands, California. He flew C-141s down there at Norton Air Force Base, and so I was home alone a lot. And we had purchased a brand new home, and it was a real peaceful home. But I went through a period of time where things were going on that just I kind of ignored. But there were kind of sounds at night and things. And one night I remember the garage door there was the doorknob was moving, and my dog started barking absolutely crazy. So I police and they came out and looked, found nothing. And then slowly, this just an ominous kind of feeling began to come through the home when I would be alone at night. And I was always glad when my husband would come home from his trips because I would feel a little bit more secure. But this one night, this coldness that would come into the house became more and more obvious. And I realize, I look back on, become more aware of it than I was at that point. But I felt an uneasiness in the home.
 
-One night I was laying in bed and we had a full-length mirror on a dresser at the foot of the bed. And I was sound asleep, and all of a sudden I was just like a shock. I was woken. I don't know if you've ever experienced that. Some people are just like brought out of sleep, like in a cold
+One night I was laying in bed and we had a full-length mirror on a dresser at the foot of the bed. And I was sound asleep, and all of a sudden I was just like a shock. I was woken. I don't know if you've ever experienced that. Some people are just like brought out of sleep, like in a cold sweat.
 
 [03:05:15] Art Bell:  
-Know exactly what you're talking about.
+I know exactly what you're talking about.
 
 [03:05:16] Caller 43 (Janice):  
 And I looked at the foot of my bed, and there was a black figure standing there in front of the mirror. There was no reflection in the mirror. And I mean, I laid there paralyzed.
