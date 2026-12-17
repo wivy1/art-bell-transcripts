@@ -2435,10 +2435,10 @@ I sent to him a letter saying, you know, you could have been a hero, and he wrot
 Yeah, many heroes. All right, hold on.
 
 [02:13:28] Art Bell:  
-Okay. Well, all right. Back once again to Glenn Kimball, and while we have the opportunity, Glenn, if there's anything you would like to promote, if you've got a current book out there or anything else you want to talk about,
+Okay. Well, all right. Back once again to Glenn Kimball, and while we have the opportunity, Glenn, if there's anything you would like to promote, if you've got a current book out there or anything else you want to talk about-
 
 [02:13:44] Glenn Kimball:  
-Well, there's a large amount of information and images on the Ancient American Magazine site, which is posted on the Art Bell site.
+Well, there's a large amount of information and images on the *Ancient American* magazine site, which is posted on the Art Bell site.
 
 [02:13:51] Art Bell:  
 Right.
@@ -2450,13 +2450,13 @@ There are past issues. There are lots of photographs. There's lots of interestin
 Okay, and who are we reaching?
 
 [02:14:24] Glenn Kimball:  
-That's Wayne May directly at the office of the Ancient American.
+That's Wayne May, directly at the office of the *Ancient American*.
 
 [02:14:27] Art Bell:  
 All right, 877.
 
 [02:14:29] Glenn Kimball:  
-Mr. Famous himself, he's there.
+Mr. Famous himself. He's there.
 
 [02:14:30] Art Bell:  
 877-494-0044. Is he willing to talk on the air?
@@ -2471,7 +2471,7 @@ He would, huh? All right.
 Oh, sure.
 
 [02:14:40] Art Bell:  
-Okay. All right. Let's take a few phone calls. I've hogged you a lot here. First-time caller line. You're on the air with Glenn Kimball. Hi.
+Okay. All right. Let's take a few phone calls. I've hogged you a lot here. First-time caller line, you're on the air with Glenn Kimball. Hi.
 
 [02:14:49] Caller 9 (Dustin):  
 Hi, I'm Dustin from Clinton.
@@ -2489,7 +2489,7 @@ Utah. All right.
 Yeah, I was just well, you know, none of this is really new to me because well I'm LDS and I and about 170 years ago Joseph Smith found something similar to what he
 
 [02:15:12] Glenn Kimball:  
-Can I pass on this particular one. I and I appreciate where you're coming from, sir, but one thing I really do not want to do is mix this particular subject. I believe that you need to believe and do these things, and there is some parallels and things that are in your mind. But
+Can I pass on this particular one? I- and I appreciate where you're coming from, sir, but one thing I really do not want to do is mix this particular subject. I believe that you need to believe and do these things, and there is some parallels and things that are in your mind. But
 
 [02:15:29] Caller 9 (Dustin):  
 Well, I'm biased to this, you know.
