@@ -268,7 +268,7 @@ Yes.
 What do you think it might be?
 
 [00:35:25] Caller 4 (Charlie):  
-Well, I'm the inventor of it, so it's kind of we both have to cooperate to get it.
+Well, I'm the inventor of it, so it's kind of... we both have to cooperate to get it to the market.
 
 [00:35:29] Art Bell:  
 Well, isn't this prediction affected by insider information?
@@ -295,7 +295,7 @@ I see. Oh, I see. Well, okay.
 I'll try to get it through. Maybe through an
 
 [00:35:59] Art Bell:  
-Alien in if you don't mind, please, a little hint. In what manner does this device generate energy?
+Give me, if you don't mind, please, a little hint. In what manner does this device generate energy?
 
 [00:36:09] Caller 4 (Charlie):  
 It's an array of thousands, at least, of diodes in same alignment, parallel, that turns Johnson noise into it turns heat into electricity by Johnson noise in billion in thousands, at least, of diodes in aligned the same way, parallel.
@@ -304,7 +304,7 @@ It's an array of thousands, at least, of diodes in same alignment, parallel, tha
 Yeah, I've heard of this. Actually, I've heard of it. How much energy in the model that you have are you able to produce?
 
 [00:36:41] Caller 4 (Charlie):  
-I'm only able to get fifty nanowatts out five thousand or near six thousand diodes. It's not very good.
+I'm only able to get 50 nanowatts out of 5,000 or near 6,000 diodes. It's not very good.
 
 [00:36:50] Art Bell:  
 So we're not going to be powering any little toys with it.
@@ -313,13 +313,13 @@ So we're not going to be powering any little toys with it.
 Well, I expect a better model to have a nanowatt per diode and be able to have a trillion diodes per square centimeter.
 
 [00:37:04] Art Bell:  
-Whew. So all that would be done on a board.
+Whew. So all that would be done on a board?
 
 [00:37:10] Caller 4 (Charlie):  
-Yeah, a chip with all these diodes as is needles embedded in a matrix.
+Yeah, a chip with all these diodes as needles embedded in a matrix.
 
 [00:37:20] Art Bell:  
-All right. Well, all right. I'll accept your prediction, and we'll see if it is demonstrated to me or not. That's a very very minuscule amount of power, but it is power. Yeah, I've heard of that before. Diodes upon diodes, zillions of diodes, and it would make sense. It would make some sense. It might make more sense if it was orbiting Earth. Remember the great experiment NASA had with their tether, which, by the way, blew off the connection point because there was so much more current than expected. There's really something to be said about power in space. And the big question is how to get it back here. That's the problem. Motion is power, absolutely, and a motion and two bodies, two large bodies moving about each other, generate a very great deal of power, or are able to receive a great deal of power. It depends on how you think about it, I suppose. On the first time caller line, you are on the air. Hello.
+All right. Well, all right. I'll accept your prediction, and we'll see if it is demonstrated to me or not. That's a very, very minuscule amount of power, but it is power. Yeah, I've heard of that before. Diodes upon diodes, zillions of diodes, and it would make sense. It would make some sense. It might make more sense if it was orbiting Earth. Remember the great experiment NASA had with their tether, which, by the way, blew off the connection point because there was so much more current than expected. There's really something to be said about power in space. And the big question is how to get it back here. That's the problem. Motion is power, absolutely, and a motion and two bodies, two large bodies moving about each other, generate a very great deal of power, or are able to receive a great deal of power. It depends on how you think about it, I suppose. On the first time caller line, you are on the air. Hello.
 
 [00:38:32] Caller 5:  
 Yeah.
@@ -349,7 +349,7 @@ Do you have any insider information?
 No, I don't. I'm a diehard Lions fan. Got to see them do something better than they did this year.
 
 [00:38:58] Art Bell:  
-Okay, I appreciate that. Thank you. Barry Sanders comes out of retirement. Nobody really understands altogether why Barry Sanders did retire in the first place. He just, you know, at the zenith of a career, just said that's it. But there's been a lot of rumor about his possibly coming back. West of the Rockies, you're on the air.
+Okay, I appreciate that. Thank you. Barry Sanders comes out of retirement. Nobody really understands altogether why Barry Sanders did retire in the first place. He just, you know, at the zenith of a career, just said, "That's it." But there's been a lot of rumor about his possibly coming back. West of the Rockies, you're on the air.
 
 [00:39:23] Caller 6 (Suzanne):  
 Good morning, Art.
