@@ -199,7 +199,7 @@ Hey, hi. I'm sitting here with my friend Jim at the base of Cathedral Rock on th
 [00:23:33] Art Bell:  
 Ah, fire away.
 
-[00:23:35] Unknown Speaker 1:  
+[00:23:35] Caller 6 (David Sereda):  
 Is this us?
 
 [00:23:36] Art Bell:  
@@ -1339,7 +1339,7 @@ Boy, well, you know as well as I do that when you have thousands of feet of ice 
 [02:01:27] Art Bell:  
 Well, he says if Antarctica was completely melted, most of the ice would go nowhere.
 
-[02:01:31] Unknown Speaker 2:  
+[02:01:31] Unknown Speaker 1:  
 Yeah,
 
 [02:01:31] Peter Ward:  
