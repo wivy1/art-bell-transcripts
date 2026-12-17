@@ -566,7 +566,7 @@ Yes.
 [00:20:44] Art Bell:  
 Uh huh. All right. Well, Morgan, hold on. I'm sure they'll have questions for you out there. I certainly have many more. So she's a vampire too, huh? One possible path, perhaps, to everlasting, truly everlasting love.
 
-[00:21:26] Ross Mitchell:  
+[00:21:26] Ross Mitchell (recording):  
 This part of the show, listen online with Streamlink. Log on to `coasttocoastam.com`.
 
 [00:22:49] Ross Mitchell:  
@@ -1416,7 +1416,7 @@ America,
 [00:42:36] Art Bell:  
 We'll be back and we'll talk about out-of-body experiences from the high desert in the middle of the night. That's right, middle of the night. This is Coast to Coast AM.
 
-[00:42:46] Ross Mitchell:  
+[00:42:46] Ross Mitchell (recording):  
 The official website of Coast to Coast AM is `www.coasttocoastam.com`. In America. I don't know
 
 [00:42:54] Unknown Speaker 2:  
@@ -1769,7 +1769,7 @@ I mean it's terrifying when you know you have no knowledge about this and sudden
 [01:03:59] Art Bell:  
 Exactly. And if you think that's something, when a real OBE grabs you and takes hold and you leave your body, you actually leave your body. Well then, then it's not bad. That's good part actually, but that stuff that comes just before it, it's like it's like a warning. You would not feel good. You'd not feel comfortable. You'd not like it. You'd say, Hey, I want this to stop.
 
-[01:04:29] Ross Mitchell:  
+[01:04:29] Ross Mitchell (recording):  
 Find out more about tonight's guest. Log on to `coasttocoastam.com`.
 
 [01:05:53] Ross Mitchell:  
@@ -2012,7 +2012,7 @@ Oh, they are. Everything is here and now. Everything. We just can't perceive it 
 [01:25:07] Art Bell:  
 Well, that's certainly something to think about. And if that veil was ever removed, then there would be perhaps something as described in the Bible when the dead would rise or something. I I don't know, William. Hold on, we're at the we're at the top of the hour here. This certainly is fascinating stuff, isn't it? William Buhlman is my guest. We're talking about OBEs or out-of-body experiences, and obviously, it's sort of it's leading into some other areas here. Fascinating though. We'll be right back.
 
-[01:25:57] Ross Mitchell:  
+[01:25:57] Ross Mitchell (recording):  
 Get it in writing with the After Dark newsletter. Subscribe by calling 1-888-727-5505.
 
 [01:26:49] Unknown Speaker 1:  
@@ -2622,7 +2622,7 @@ Oh, absolutely, this is all interconnected.
 [02:08:35] Art Bell:  
 I thought so. Listen, we've got to get phones when we get back. Stay right there. Top of the hour, we will be right back. William Buhlman is my guest. He's the author of a couple of books on out-of-body experiences that you ought to check out: "Adventures Beyond the Body" and "The Secret of the Soul."
 
-[02:08:55] Ross Mitchell:  
+[02:08:55] Ross Mitchell (recording):  
 Sign up for Streamlink at `www.coasttocoastam.com`, and you can hear tonight's show over and over and over.
 
 [02:10:52] Ross Mitchell:  
@@ -3003,7 +3003,7 @@ Yes, and I remember the first ones were when my mother playpenized me, and she w
 [02:30:13] Art Bell:  
 I've got you. All right, listen. Hold on. We're at a break point. I'll bring you back after the break. This is Crystal. Crystal Gayle, actually. Good morning. We're talking about going out of your body.
 
-[02:31:47] Ross Mitchell:  
+[02:31:47] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:32:28] Art Bell:  
