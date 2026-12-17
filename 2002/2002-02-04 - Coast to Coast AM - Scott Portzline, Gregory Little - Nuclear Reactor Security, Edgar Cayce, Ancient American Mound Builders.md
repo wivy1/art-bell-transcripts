@@ -383,7 +383,7 @@ Doctor. If we were to get the Hall of Records said to exist beneath the Sphinx, 
 Well, Cayce said real specifically what it was. He said there were twenty-four tablets, and on these tablets was engraved the history of Atlantis from the beginning of time when humans descended into matter and became physical beings until the demise of Atlantis in about 10,014 BC, and it tells of this battle between the Sons of Belial and the Children of the Law of One, and it talks about what we really are.
 
 [00:26:25] Art Bell:  
-So they had a kind something that we in modern America might call a technology, although it was really more like a magic. But maybe at that time a natural magic, but today would be regarded by us, would it not, as magic?
+So they had a kind of something that we in modern America might call a technology, although it was really more like a magic. But maybe at that time a natural magic, but today it would be regarded by us, would it not, as magic?
 
 [00:26:42] Gregory Little:  
 Yeah, it was a form of magic, and their technology was different. Cayce is, you know, Cayce's story talks about a highly evolved culture that almost destroyed itself and went was set back rather drastically, and they used crystals. And one of the neatest experiments I like to do with people is to darken a room, stand in front of them with two huge crystals, which the crystals are it's quartz and rub them together, and you can literally light up a room with it to show people how much energy is inside these crystals. And it's a pretty impressive thing. And physics understands what it is. But if you read Cayce's story about it, they use crystals. Well,
@@ -505,7 +505,7 @@ Well, again, there are in my mind, I saw two effects. I saw all kinds of sparks.
 I understand what you're saying. Actually, technically, those are not sparks. You, the reason you think they're sparks is because you can smell some of the crystal fracturing, and you can see little pieces of it. But those are actually just electrons pinging off, and when the crystal fractures, when itty bitty little microscopic fractures occur, electrons pop out, and there are little balls of light that are literally plasmas, which is the a it's air that takes on the electromagnetic force of the electrons. It doesn't last very long with a small crystal, but those are actually little tiny plasmas, electrically charged balls of air.
 
 [00:35:36] Art Bell:  
-By the way, with respect to your Life Saver thing, people are fast blessing me saying yes, that does work, but only with Wint-O-Green flavor.
+By the way, with respect to your Life Saver thing, people are fast-blasting me saying yes, that does work, but only with Wint-O-Green flavor.
 
 [00:35:44] Gregory Little:  
 Well, actually, you can't. I was thinking on break that actually it does work with others, but you can't use the breath the Life Savers breath mints. The best ones are the clear Life Savers, the old fashioned kind that you can almost see through.
@@ -565,7 +565,7 @@ That's like all power.
 That's right, and that within Atlantis, the split between these two groups, the Sons of Belial and the Children of Law of One, the Sons of Belial wanted to use the power for destructive force, and the Children of Law of One wanted to use it to get closer to God. And the two sort of had this philosophical, political battle, and actually they destroyed their own place. But I think we would find that information there within the Hall of Records, absolutely. And I do believe that there is a that the Hall of Records, somewhat like Cayce has described it, does exist. I'm pretty sure of that.
 
 [00:39:43] Art Bell:  
-Well, again, then, as of now, nothing has changed. You know the old law of one folks and the other folks, and they destroy themselves. And I was referring to understanding our past as it relates to, you know, analyzing our present and our future. I wonder if there's any way our future can be changed, or if we are destined to become, I don't know, victim is the right word, but victims of history repeating itself endlessly.
+Well, again, then, as of now, nothing has changed. You know the old law of one folks and the other folks, and they destroy themselves. And I was referring to understanding our past as it relates to, you know, analyzing our present and our future. I wonder if there's any way our future can be changed, or if we are destined to become, I don't know if victim is the right word, but victims of history repeating itself endlessly.
 
 [00:40:19] Gregory Little:  
 Yeah. Yeah. In 9,000 years, people could talk about a great land called it America, and it could be a myth to everyone that's around at the time. History- I don't think history's determined. We can change it, but just like Plato said, several thousand years ago, many many lands have been destroyed over and over. The civilizations have come and they've gone. And
@@ -607,7 +607,7 @@ Yes, really.
 He walked up this 14 foot high wall and looked inside one of the most beautiful golf courses you'll ever see. And it inside this golf the golf course is built inside the Circle and Octagon. There is a 20 acre perfect circle, with and the circle is formed by a 14 foot wall of earth, and it's attached to a 50 acre perfect octagon. And inside the octagon, there are eight square mounds at each of the points of the octagon. Now the guy was an avid golfer. He may he immediately made a this bus driver he immediately made a tee time for two weeks from then, but he sat down and told me he said you know I didn't have any idea any of this existed and he lived there his entire life, but it's that thing is phenomenal, and the only way to understand it you can even see pictures of it and you don't understand the magnitude of it you could get several Stonehenges or Great Pyramids to sit inside of that thing, and you'd still have space left over. In Louisiana, Poverty Point, Louisiana. The 11 miles of the semi-octagon embankment at Poverty Point, which was built in 2500 BC, those 11 miles of earthworks would fill the Great Pyramids 32 times. And there is a giant eagle effigy there, an eagle mound, where the eagle from wingtip to wingtip is over 720 feet.
 
 [00:44:51] Art Bell:  
-All of this, so long BC Now, you say here that these to have been used, or this thing in Ohio,
+All of this, so long BC Now, you say here that these appear to have been used, or this thing in Ohio,
 
 [00:45:03] Gregory Little:  
 Yes,
@@ -670,7 +670,7 @@ Oh, yes.
 I can assure you, there are quite a few. If I go by email percentages, of course you just said they're loud, so sure, maybe it's disproportionate. But I'm telling you, I hear from a lot of them.
 
 [00:48:54] Gregory Little:  
-Well, you're, I wouldn't doubt it a bit. You'd be a focal point for a lot of them because you bring a lot of people on that have ideas that they believe go against their beliefs. See, I don't think anything I say goes against fundamentalists.
+Well, you're, I wouldn't doubt it a bit. You'd be a focal point for a lot of them because you bring a lot of people on that have ideas that they believe go against their beliefs. See, I don't think anything I say goes against fundamentalism.
 
 [00:49:07] Art Bell:  
 You'd be one of those people.
@@ -799,7 +799,7 @@ That's really interesting about souls. So, but then that is a continued, albeit 
 No, it doesn't. Energy, remember, energy can neither be destroyed nor created; it can only change form.
 
 [00:57:34] Art Bell:  
-Right, but you let us in that direction when you talked about the entrance to a black hole. So, so it wouldn't exactly be dead.
+Right, but you led us in that direction when you talked about the entrance to a black hole. So, so it wouldn't exactly be dead.
 
 [00:57:43] Gregory Little:  
 That's right. I tell you what, really. That's actually it's kind of a depressing belief, and I was depressed for a while.
