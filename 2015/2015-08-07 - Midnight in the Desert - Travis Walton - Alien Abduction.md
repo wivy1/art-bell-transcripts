@@ -138,7 +138,7 @@ Right.
 You know, and the sun had gone down, of course, in the west, so it could not have been the sun. It had to be a fire, or as you mentioned, a crash, or something like that. Anyway, it was apparently pretty much directly ahead of where you were headed on that only road you were on to get out of there, right?
 
 [00:15:09] Travis Walton:  
-Right, and closer we got, I could see that there was a break in the trees ahead, where the light was shining across the road. I said, "Mike, hurry up and get up there when you see what it is," because by then, you know, all of us had noticed it. And so we bounced along and went on up there. I mean, it was curious, but it wasn't all that alarming at first. But we burst into the clearing, man, it was bam! It just hit us right between the eyes. It was unmistakable. Allen yelled out, "It's a flying saucer!" Just
+Right, and closer we got, I could see that there was a break in the trees ahead, where the light was shining across the road. I said, "Mike, hurry up and get up there and see what it is," because by then, you know, all of us had noticed it. And so we bounced along and went on up there. I mean, it was curious, but it wasn't all that alarming at first. But we burst into the clearing, man, it was bam! It just hit us right between the eyes. It was unmistakable. Allen yelled out, "It's a flying saucer!" Just
 
 [00:15:39] Art Bell:  
 Oh, did he really?
@@ -174,7 +174,7 @@ Yeah, they were describing me in some rather uncomplimentary language. That to g
 Okay.
 
 [00:16:40] Travis Walton:  
-I was scared too, but I was trying not to show it. So you know, the closer I got, the slower I went, and I could hear the sound that it was making. It was a bizarre combination of highs and lows, and
+I was scared too, but I was trying not to show it. So you know, the closer I got, the slower I went, and I could hear this sound that it was making. It was a bizarre combination of highs and lows, and
 
 [00:16:56] Art Bell:  
 Highs and lows. You mean a pitch high, pitch low?
@@ -1292,7 +1292,7 @@ Hi, how are you doing?
 Very well.
 
 [01:52:58] Caller 10 (Chris):  
-Hi, good. I was calling up. Thank you for having me on. It's an honor to be on. Don, you described, you know, that on the movie Fire in the Sky that the craft wasn't what it looked like. He said, but I had my own encounter. I won't get into that, but the one we did, we had an encounter with the craft had a huge glass dome on top of it. Did you happen to notice if there was a huge glass dome on top of the craft that you've seen? You know, you see so many.
+Hi, good. I was calling up. Thank you for having me on. It's an honor to be on. Don, you described, you know, that on the movie Fire in the Sky that the craft wasn't what it looked like, he said. But I had my own encounter. I won't get into that, but the one we did, we had an encounter with the craft had a huge glass dome on top of it. Did you happen to notice if there was a huge glass dome on top of the craft that you've seen? You know, you see so many.
 
 [01:53:33] Travis Walton:  
 There was a dome on top. There was a dome on top, but I did not look out from it from the inside. I never got to that part of the craft, but it did have a dome on top.
