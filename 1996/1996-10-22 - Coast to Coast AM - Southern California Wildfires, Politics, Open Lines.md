@@ -2489,45 +2489,43 @@ Keep me company many a night here.
 [01:45:51] Art Bell:  
 Take care. Yes, it makes the night go faster. If you're out on the road, talk radio is really cool on the road. You can only take so much of the music and the beat, and then you you've just had enough, and you've got to go do something else. And your mind with talk radio will be occupied in a way it never can be with music. As a matter of fact, music after a while will begin to put you to sleep. West of the Rockies, you're on the air. Hi.
 
-[01:46:17] Caller 34:  
+[01:46:17] Caller 34 (Italian Stallion):  
 Hi there, Italian Stallion. How you doing?
 
 [01:46:19] Art Bell:  
 I'm doing fine.
 
-[01:46:20] Caller 34:  
+[01:46:20] Caller 34 (Italian Stallion):  
 Hey, that show Friday night with Malachi.
 
 [01:46:24] Art Bell:  
 Malachi Martin.
 
-[01:46:25] Caller 34:  
+[01:46:25] Caller 34 (Italian Stallion):  
 Yeah, that was very, very chilling and very fascinating. I think he was right on about a lot of stuff. When you asked him about the Antichrist and all that, that was really my radio started fading really bad in and out when he started answering that question, started banging on my radio and everything.
 
 [01:46:43] Art Bell:  
 Really?
 
-[01:46:43] Caller 34:  
+[01:46:43] Caller 34 (Italian Stallion):  
 Yeah. I said, "Oh no, I want to hear this part because that was a really good question." And anyway, I wanted to ask you: Do you know anything about that? The Turkish government? How come they don't want to let the newer expedition teams or the latest expedition teams up to go up to that ark because they've got some real high tech equipment that could?
 
 [01:47:05] Art Bell:  
 I'm not exactly sure what you're talking about. The Turkish government. I know the Egyptian government is is having some a war with people who want to come in, the antiquities people in Egypt, is that what you're talking about?
 
-[01:47:19] Caller 34:  
-No, I'm
-
-Talking about the Noah's Ark up in Ararat.
+[01:47:19] Caller 34 (Italian Stallion):  
+No, I'm talking about the Noah's Ark up in Ararat.
 
 [01:47:21] Art Bell:  
 Oh yes, Ararat. Yeah,
 
-[01:47:23] Caller 34:  
+[01:47:23] Caller 34 (Italian Stallion):  
 I think that would answer everybody's question in the world about the Bible and all that other stuff.
 
 [01:47:31] Art Bell:  
 Well, maybe. I've seen the satellite photos of the of what is said to be Noah's Ark. Now, maybe it is, maybe it isn't. Some of the satellite photographs look very interesting. Other people say it is nothing but an interesting formation. So, I I don't know what the truth is, sir.
 
-[01:47:49] Caller 34:  
+[01:47:49] Caller 34 (Italian Stallion):  
 Yeah, that's. Well, I think we ought to do more research up there, but otherwise, you have a good one, Art, and I'll see you.
 
 [01:47:56] Art Bell:  
@@ -3076,55 +3074,55 @@ Yeah, oh yeah, he was wonderful.
 [02:11:18] Art Bell (recording):  
 All right, listen, I've got a scoot. Thank, thank you very, very much for the call. Take care. That was Wolfman. May he rest in peace, Wolfman. He's passed on, you know. I got a a piece of email earlier in the day from somebody that tells me that my name there's a a company I guess called California Airchecks, and they airchecked a lot of the people who were in California Radio in years past, and my name is listed as having airchecks on file with this group at 91X where I used to work. Extra. I was back in the days when we had drive down to Tijuana, and so I may be able to get my hands on some extra air checks of when I was there. If I do, I'll play them for you. That would be indeed something. So we'll see. I got that email yesterday, and that would be a little further into my career, so I wouldn't sound quite as beginnerish as I did with the old pirate station down at at Amarillo at Amarillo Air Force Base. That was almost embarrassing to play, and I would actually imagine even some of the extra stuff now might be embarrassing. But I bet I bet it'd be fun to listen to. Father Malachi Martin, Friday night, Saturday morning, right here. He is an official spokesman for the Vatican. He, for thirty years, thirty years, has been doing exorcisms for the church. He's going to be my guest Friday night, Saturday morning. So prepare thyself. That's going to be a rough ride. I sense. West of the Rockies, you're on the air.
 
-[02:13:26] Caller 41 (recording):  
-Hey, Art Bell, this Italian stallion.
+[02:13:26] Caller 41 (Italian Stallion) (recording):  
+Hey, Art Bell, this Italian Stallion.
 
 [02:13:28] Art Bell (recording):  
 Yes, sir.
 
-[02:13:29] Caller 41 (recording):  
+[02:13:29] Caller 41 (Italian Stallion) (recording):  
 Did you hear on the top of the hour? I guess England's calling a halt to all handguns. Yeah, they said on the ABC News at three o'clock.
 
 [02:13:36] Art Bell (recording):  
 They're calling a halt
 
-[02:13:38] Caller 41 (recording):  
+[02:13:38] Caller 41 (Italian Stallion) (recording):  
 On all handguns. Yeah, I heard it pretty clearly, so it's pretty shocking. But they've been wanting to do that a long time, so.
 
 [02:13:44] Art Bell (recording):  
 Well, it's underway in Australia, you know.
 
-[02:13:47] Caller 41 (recording):  
+[02:13:47] Caller 41 (Italian Stallion) (recording):  
 But yeah, I just wanted to mention that, and it's good to have the old Charlie Liberal back. He sounded like he came back from the dead.
 
 [02:13:54] Art Bell (recording):  
 He sounded pretty lively, didn't
 
-[02:13:57] Caller 41 (recording):  
+[02:13:57] Caller 41 (Italian Stallion) (recording):  
 He? Yeah, he sure did.
 
 [02:13:58] Art Bell (recording):  
 Well, it's harder to get through as what it is these days, as I'm sure you've noted.
 
-[02:14:02] Caller 41 (recording):  
+[02:14:02] Caller 41 (Italian Stallion) (recording):  
 Yeah, but like you said, I'm not going to miss that debate for all the tea and probably all Europe too.
 
 [02:14:08] Art Bell (recording):  
 Uh huh.
 
-[02:14:09] Caller 41 (recording):  
+[02:14:09] Caller 41 (Italian Stallion) (recording):  
 But anyway,
 
 [02:14:10] Art Bell (recording):  
 Have a good one. In London, they they have a lot of tea in London, more than guns apparently.
 
-[02:14:14] Caller 41 (recording):  
+[02:14:14] Caller 41 (Italian Stallion) (recording):  
 Yeah, but they did ban that, so you might want to see if the other callers heard that.
 
 [02:14:18] Art Bell (recording):  
 Well, English have a lot of trouble with T.
 
-[02:14:22] Caller 41 (recording):  
+[02:14:22] Caller 41 (Italian Stallion) (recording):  
 Yeah, but they've called a halt to all handguns. It kind of shocked me when I heard that at the top of the hour.
 
 [02:14:27] Art Bell (recording):  
