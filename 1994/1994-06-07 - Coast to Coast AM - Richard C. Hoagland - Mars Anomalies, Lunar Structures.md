@@ -998,10 +998,10 @@ Mile square, rough calculation. Have you ever flown past New York or Los Angeles
 Yes
 
 [00:59:12] Richard C. Hoagland:  
-And you've seen the brilliant reflections of the skyscrapers and all those glass buildings now with parallel, you know, windows that form mirrors at sunset
+And you've seen the brilliant reflections of the skyscrapers and all those glass buildings now with parallel, you know, windows that form mirrors at sunset at the right angle?
 
 [00:59:20] Art Bell:  
-At the right angle. Absolutely, yes.
+Absolutely, yes.
 
 [00:59:21] Richard C. Hoagland:  
 L.A. Law had some beautiful aerials during some of the latter years of their series, where they had helicopter shots going between the skyscrapers in downtown L.A. And you get wondrous light reflections.
