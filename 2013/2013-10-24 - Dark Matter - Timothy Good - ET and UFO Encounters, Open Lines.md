@@ -1624,7 +1624,13 @@ Underage drinking. Pretty. Oh my God. Pretty cold and a good answer. Thank you.
 Thank you. Have a good one.
 
 [02:32:05] Art Bell:  
-Yeah, you have a good night. Take care. That's funny. All right, Duncan. I think it is. I don't know on Skype, you are on the air. Hello.
+Yeah, you have a good night. Take care.
+
+[02:32:09] Caller 19 (Holly):  
+That's funny.
+
+[02:32:10] Art Bell:  
+All right, Duncan. I think it is. I don't know on Skype, you are on the air. Hello.
 
 [02:32:17] Caller 20 (Duncan):  
 Hey, how you doing, Art?
