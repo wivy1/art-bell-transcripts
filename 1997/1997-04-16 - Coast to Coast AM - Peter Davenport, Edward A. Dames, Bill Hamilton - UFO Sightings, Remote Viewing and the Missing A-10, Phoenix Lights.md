@@ -2183,7 +2183,7 @@ Good morning. This is Carol in Tempe.
 Yes, Carol.
 
 [02:34:37] Caller 27 (Carol):  
-Yes, and I'm the daughter. I guess it makes me a military brat, daughter of a retired full colonel. Back in ' 77, we actually lived on Peterson Air Force Base, and I've been inside NORAD, and I can assure you that it's never wide open. There's a series of huge metal gates.
+Yes, and I'm the daughter. I guess it makes me a military brat, daughter of a retired full colonel. Back in '77, we actually lived on Peterson Air Force Base, and I've been inside NORAD, and I can assure you that it's never wide open. There's a series of huge metal gates.
 
 [02:34:56] Art Bell:  
 Right.

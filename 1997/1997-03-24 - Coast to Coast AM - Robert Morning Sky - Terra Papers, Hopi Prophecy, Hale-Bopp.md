@@ -746,7 +746,7 @@ Actually, let me think. I hope I got the the year right, but I know that I have 
 I see.
 
 [01:44:13] Robert Morning Sky:  
-And then the second Buffalo Camp was born May, and I'm sorry, the actual in May of ' 95, just prior to the announcement of the Hale-Bopp comet. So September, I believe. Yes, I'm sure it was '
+And then the second Buffalo Camp was born May, and I'm sorry, the actual in May of '95, just prior to the announcement of the Hale-Bopp comet. So September, I believe. Yes, I'm sure it was '
 
 [01:44:28] Caller 4 (Mal):  
 95\. Because I want to relate it to crop circles, you see. Yes. And I thank you for giving that because I follow the crop circles. I lived in Europe until last summer, and the crop circles have expanded, and the signs have become more complex. My question is, have some of the more recent crop circle signs have any of them related, instead of mathematics, to any Hopi symbols?

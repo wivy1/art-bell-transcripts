@@ -107,7 +107,7 @@ Ninety-five. So we're
 Talking just about a year and a half ago, coming up on almost two years ago.
 
 [00:12:32] Art Bell:  
-I mean, that by itself should have been a world-class headline story: forty million fish dying in the estuaries there in North Carolina. North Carolinians, prepare yourself. What you're going to hear is going to scare the hell out of you, but why wasn't that major world class news in ' 95?
+I mean, that by itself should have been a world-class headline story: forty million fish dying in the estuaries there in North Carolina. North Carolinians, prepare yourself. What you're going to hear is going to scare the hell out of you, but why wasn't that major world class news in '95?
 
 [00:12:49] Rodney Barker:  
 Well, actually, I did. I mean, CNN covered it. A lot of the national media covered it. It was fragmentary, and I mean, North Carolina understandably did not did not want to have a lot of publicity out on it. But it was reported. There have been fish kills in our coastal waters for quite some time, but certainly nothing like this before. What
@@ -386,7 +386,7 @@ Well, let me tell you this: This organism likes warm weather. Its main season is
 North Carolina. In other words, we're coming into that season right now. Yeah.
 
 [00:35:30] Rodney Barker:  
-And if they have another summer like they had in ' 95, where another tens of millions of fish died, North Carolina is in real trouble.
+And if they have another summer like they had in '95, where another tens of millions of fish died, North Carolina is in real trouble.
 
 [00:35:39] Art Bell:  
 All right, I'm going to restrict my line east of the Rockies to North Carolina, is what I'm going to do. Stay put. You can rest for a few minutes, Rodney. If you're in North Carolina, your number is 1-800-825-5033, 1-800-825-5033. Everybody else, please hold off. This is such a giant magnitude story that we better do a little investigative reporting here, back into the state of North Carolina, where we are heard, while absolutely widely. So stay right where you are. There is more to come. This is CBC.
@@ -818,7 +818,7 @@ In Hannibal, Missouri, hometown of Mark Twain.
 Yes, sir.
 
 [01:17:55] Caller 4:  
-I used to live in Rock Hill, South Carolina, which is right on the border of North and South Carolina, next to Charlotte, and the guy that called just a little while ago, I can back up what he said. The Catawba River, which ran, I'd say maybe about half a block away from where my apartment was, had a very interesting occurrence, to say the least, happening there in the latter part of ' 93, going into ' 94.
+I used to live in Rock Hill, South Carolina, which is right on the border of North and South Carolina, next to Charlotte, and the guy that called just a little while ago, I can back up what he said. The Catawba River, which ran, I'd say maybe about half a block away from where my apartment was, had a very interesting occurrence, to say the least, happening there in the latter part of '93, going into '94.
 
 [01:18:21] Art Bell:  
 What was that?
@@ -917,7 +917,7 @@ Yeah, birds are falling out of the air.
 Yes, sir. I was just wondering if you knew much about that and what the cause is.
 
 [01:24:47] Rodney Barker:  
-Yeah, well, I know that it's been linked to what is called the fertilization of the coastal waters, which is causing various microorganism cells to turn toxic, and then it works its way up the food chain. And you've had that problem here. You had a die-off in ' 91 of pelicans that were feeding on anchovies that had then were feeding on toxic diatoms, and so California has had its bouts, as well as the whole Pacific Coast has, with these marine organisms turning toxic, and in this case, as we said, working its way up the the food chain.
+Yeah, well, I know that it's been linked to what is called the fertilization of the coastal waters, which is causing various microorganism cells to turn toxic, and then it works its way up the food chain. And you've had that problem here. You had a die-off in '91 of pelicans that were feeding on anchovies that had then were feeding on toxic diatoms, and so California has had its bouts, as well as the whole Pacific Coast has, with these marine organisms turning toxic, and in this case, as we said, working its way up the the food chain.
 
 [01:25:22] Art Bell:  
 All right, I've got two reports here. One from MSNBC. Let me read it. At a conference in Brussels, insurance company scientists warn not only that climate is changing, but that resulting storms and other erratic weather could actually bankrupt the industry. A quote: " It is feared that climate change will produce in nearly all regions of the world new extreme values of many insurance-relevant parameters that will lead to natural disasters of unprecedented severity and frequency." And now from CNN, McGinty, Clinton's point person on environmental issues, largely steered clear of the blame, commenting, focusing instead on the consequences of doing nothing. McGinty said, " Quote: As we see increasingly severe storms, we begin to get a glimpse of what a post climate change world would look like. But I'm beginning to wonder if we're going to make it that far.

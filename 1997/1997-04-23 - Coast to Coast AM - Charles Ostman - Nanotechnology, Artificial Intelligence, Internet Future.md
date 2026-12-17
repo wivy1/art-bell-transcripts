@@ -2038,7 +2038,7 @@ Edge, right?
 But you have you have no idea who I am personally. You have no idea what I've done.
 
 [02:33:35] Caller 16 (Cassandra):  
-Where? Where? Rockefeller Institute or Lytton? Lytton's the one that popularized that synergism crap to prove that two and two is five. I'm reading it right here in the sovereign state of I.T.T. I'm reading all these books. You know, I missed out on the ' 60s. I was, you know, I was blissed out or something. But I'm going over this whole Earth catalog, this new millennium edition, and every horrible, you know, this facilitator and groupthink and everything is-is this whole religion you're putting out?
+Where? Where? Rockefeller Institute or Lytton? Lytton's the one that popularized that synergism crap to prove that two and two is five. I'm reading it right here in the sovereign state of I.T.T. I'm reading all these books. You know, I missed out on the '60s. I was, you know, I was blissed out or something. But I'm going over this whole Earth catalog, this new millennium edition, and every horrible, you know, this facilitator and groupthink and everything is-is this whole religion you're putting out?
 
 [02:34:15] Art Bell:  
 I'm not putting out anything. You're never saying the world. You're not going to do it.
@@ -2737,7 +2737,7 @@ My hats off to you. I've listened to your show for years and made a difference i
 Yes, it has been a very diverse collection of folks. I must say,
 
 [03:14:00] Caller 27 (Jamie):  
-It is very. I'm sort of a guy, just technology-based guy. I was reading, started reading Scientific American when I was 10 years old. You know, back in ' 66, and it blows my mind to this day that I mean, a Scientific American used to be relevant for a good two or three years, so anybody who bought them saved them forever. And now I look at the Scientific Americans that I get in the mail, and after a few months, they're sort of like, "Why bother?" It's obsolete information. I look at.
+It is very. I'm sort of a guy, just technology-based guy. I was reading, started reading Scientific American when I was 10 years old. You know, back in '66, and it blows my mind to this day that I mean, a Scientific American used to be relevant for a good two or three years, so anybody who bought them saved them forever. And now I look at the Scientific Americans that I get in the mail, and after a few months, they're sort of like, "Why bother?" It's obsolete information. I look at.
 
 [03:14:25] Charles Ostman:  
 I call it knowledge velocity. Exactly. This is part of the quickening.

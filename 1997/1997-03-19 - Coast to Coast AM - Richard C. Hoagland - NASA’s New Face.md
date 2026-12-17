@@ -272,7 +272,7 @@ Ah, it's simple. If the sun produces ozone by means of ultraviolet light on oxyg
 Okay, how do we make the deposit?
 
 [00:28:37] Richard C. Hoagland:  
-Ah, how do we make deposits? Yep. Well, in the last since ' 83, when President Reagan announced the so-called SDI program, Star Wars, we've had the military-industrial complex looking assiduously at ways to shoot down ballistic missiles. Right. And one of the technologies that was tested and focused on, and a lot of hardware developed, and then is kind of sitting on the shelf because the Cold War suddenly went away and the Soviet Union suddenly wasn't going to shoot missiles at us anymore, was something called a battery of chemical we were to put sun-pumped ultraviolet lasers in orbit, in a series of stations in orbits around
+Ah, how do we make deposits? Yep. Well, in the last since '83, when President Reagan announced the so-called SDI program, Star Wars, we've had the military-industrial complex looking assiduously at ways to shoot down ballistic missiles. Right. And one of the technologies that was tested and focused on, and a lot of hardware developed, and then is kind of sitting on the shelf because the Cold War suddenly went away and the Soviet Union suddenly wasn't going to shoot missiles at us anymore, was something called a battery of chemical we were to put sun-pumped ultraviolet lasers in orbit, in a series of stations in orbits around
 
 [00:29:27] Art Bell:  
 The Earth, yes,

@@ -46,7 +46,7 @@ We have information which we will impart next week.
 All right. Well, now there's also, without going into a long thing about it, there's the possibility of life is increased, is it not, by the probability of volcanic venting underwater.
 
 [00:04:18] Richard C. Hoagland:  
-Well, this is something I pointed out, you know, 17 years ago that because of all the conditions of Europa, living there in this incredible tidal action of Jupiter. if Io, which we saw in ' 79 from the Voyager images, has this incredible volcanic activity, literally turning that little moon inside out, it's also about the size of our moon, about 2,000 miles across. Then I reasoned then, and the data now supports the idea that there is internal heating due to tidal energy stolen from Jupiter inside Europa, which could fuel undersea volcanoes and could provide the oases, the nexes for some kind of evolutionary process, up to and including microbes. And I believe stunning things far beyond microbes. But of course, NASA was 17 years behind us back then, and they're about 17 years behind us now. They they were just dealing with possibilities of microbes tonight, and frankly, because of hyperdimensional physics, which we have seen played out in the heavens, allow the sun. I think that the evolution on on Europa is much more exciting, and in fact, that's the quiet behind the scenes reason for this flat all out push now to send missions to Europa. Huntress was talking about less than two years.
+Well, this is something I pointed out, you know, 17 years ago that because of all the conditions of Europa, living there in this incredible tidal action of Jupiter. if Io, which we saw in '79 from the Voyager images, has this incredible volcanic activity, literally turning that little moon inside out, it's also about the size of our moon, about 2,000 miles across. Then I reasoned then, and the data now supports the idea that there is internal heating due to tidal energy stolen from Jupiter inside Europa, which could fuel undersea volcanoes and could provide the oases, the nexes for some kind of evolutionary process, up to and including microbes. And I believe stunning things far beyond microbes. But of course, NASA was 17 years behind us back then, and they're about 17 years behind us now. They they were just dealing with possibilities of microbes tonight, and frankly, because of hyperdimensional physics, which we have seen played out in the heavens, allow the sun. I think that the evolution on on Europa is much more exciting, and in fact, that's the quiet behind the scenes reason for this flat all out push now to send missions to Europa. Huntress was talking about less than two years.
 
 [00:05:36] Art Bell:  
 All right, we will get into depth about what you think might be there. I don't
@@ -1183,13 +1183,13 @@ Victor, yes, and he's describing the tape and describing the situation and some 
 Who
 
 [01:15:48] Whitley Strieber:  
-Used to say that the captured alien, the alien that had been captured back in the late ' 40s, had had its vocal cords repaired by Air Force surgeons so that it could talk,
+Used to say that the captured alien, the alien that had been captured back in the late '40s, had had its vocal cords repaired by Air Force surgeons so that it could talk,
 
 [01:16:00] Art Bell:  
 And
 
 [01:16:00] Whitley Strieber:  
-Which is just ridiculous because in the late ' 40s we couldn't even repair human human vocal cords, let alone alien vocal cords. And this had that same flavor; it's just sort of like an updated version of the same thing. The other thing that he said that was was not very believable was that the beings behind the glass, because of the danger of infection, that they were concerned that the being would become infected by some kind of microbe from our planet, because they themselves had eliminated all viruses and microbes from their world long many thousands of years ago. And I don't know; I'm quite sure you're aware of the way one of the ways our environment works is it's dependent upon the function, especially of microbes.
+Which is just ridiculous because in the late '40s we couldn't even repair human human vocal cords, let alone alien vocal cords. And this had that same flavor; it's just sort of like an updated version of the same thing. The other thing that he said that was was not very believable was that the beings behind the glass, because of the danger of infection, that they were concerned that the being would become infected by some kind of microbe from our planet, because they themselves had eliminated all viruses and microbes from their world long many thousands of years ago. And I don't know; I'm quite sure you're aware of the way one of the ways our environment works is it's dependent upon the function, especially of microbes.
 
 [01:16:55] Art Bell:  
 Oh yes,
