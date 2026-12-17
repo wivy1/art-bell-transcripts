@@ -764,10 +764,10 @@ Well, you can order through our 800 number. It's 1-800-929-7447.
 Seven four four seven.
 
 [00:56:54] Bill Miller:  
-1-800-929-7447. We've got a website, but it's not as good as yours, Art. Well,
+1-800-929-7447. We've got a website, but it's not as good as yours, Art.
 
 [00:57:02] Art Bell:  
-No, it's quite all right. What is your website?
+Well, no, it's quite all right. What is your website?
 
 [00:57:05] Bill Miller:  
 Our website is www dot art quarter one word art quarter a r t
@@ -791,10 +791,10 @@ All right, is that
 You are the king of websites? I looked in my web browser for the top websites, and Art Bell is number one with a bullet.
 
 [00:57:49] Art Bell:  
-Thank you. Is that a backslash or a forward slash? I
+Thank you. Is that a backslash or a forward slash?
 
 [00:57:54] Bill Miller:  
-Believe it's a backslash. I might be mistaken on that.
+I believe it's a backslash. I might be mistaken on that.
 
 [00:57:57] Art Bell:  
 All right. So everybody, be careful there. Try both www. Artquarter. Dot com, and he says backslash. It might be forward slash. I might be wrong. And then Tampa Triangle. Okay. Well, I'm sure with a with a browser, you could probably go to Tampa. You know, just enter Tampa Triangle, and I bet you'd get it.
