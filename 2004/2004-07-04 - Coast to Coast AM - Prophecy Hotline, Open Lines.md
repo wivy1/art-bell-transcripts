@@ -2362,10 +2362,10 @@ So the way to peace is jobs.
 No, he said that someone has to start working on the fact that something everyone can understand, like every human being needs food, clothing, and shelter to exist. So we start on a something everyone can understand, and we have to start providing that around the world.
 
 [02:20:48] Art Bell:  
-Oh, really? Not just this country. Not
+Oh, really? Not just this country?
 
 [02:20:50] Caller 34:  
-Just no. And his idea, yeah, he's got a lot of ideas. I can't go into everything.
+Not just, no. And his idea, yeah, he's got a lot of ideas. I can't go into everything.
 
 [02:20:55] Art Bell:  
 Isn't that going to be awfully expensive for the American taxpayer?
