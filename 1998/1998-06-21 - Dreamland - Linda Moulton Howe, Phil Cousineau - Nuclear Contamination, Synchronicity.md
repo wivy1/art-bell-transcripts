@@ -290,7 +290,7 @@ It will be. It's a coinciding of dates, times, names. You know, you might be thi
 Oh yes, of course I do. But nevertheless, so we might know. Give me a good example of what you consider to be synchronicity, so we can delineate between that.
 
 [00:27:35] Phil Cousineau:  
-Sure, sure. Let me give one that actually helped trigger the book project itself. It came from my own life. I'm out here in the mid in the late 1970s painting houses. I'm not quite sure what to do with my college degree in journalism. Not quite sure where to go in my life. You know, it's a crisis in a young man's life.
+Sure, sure. Let me give one that actually helped trigger the book project itself. It came from my own life. I'm out here in the mid in the late 1970s painting houses. I'm not quite sure what to do with my college degree in journalism. I'm not quite sure where to go in my life. You know, it's a crisis in a young man's life.
 
 [00:27:53] Art Bell:  
 Sure.
@@ -476,7 +476,7 @@ Beautiful, beautiful. I love that phrase. Life is nothing but one fork in the ro
 Well, that's what it is.
 
 [00:51:01] Phil Cousineau:  
-Doctor Jung, who coined this word that we keep mentioning, synchronicity, felt that they tend to occur right at crossroad moments. So you were really humming here with this. Another story from the book is just uncanny, like this. A woman writes to me that she is was a novelist several years ago, but she reached a crisis where she just couldn't write. She was completely stuck, and it's a horrible place to be. Blocks. Made of a terrible, terrible writer's block. So she went to a writers' conference in North Carolina, and after getting the babysitter and taking time off and so on, she arrived a day early and immediately began to berate herself. Well, you can't get anything right. No matter, no wonder you can't even finish a book. And right then, right at that moment, and as Jung says, that's what this is. This is the moment when the synchronicities tend to happen when you're really vulnerable, right? She hears her name called out. Now her maiden name was Kate Bullard Adams. So here's Kate Bullard Adams at this conference hall, and she hears her maiden name shouted out. Kate Bullard. Kate Bullard has a stick stuck in her head.
+Doctor Jung, who coined this word that we keep mentioning, synchronicity, felt that they tend to occur right at crossroad moments. So you were really humming here with this. Another story from the book is just uncanny, like this. A woman writes to me that she is was a novelist several years ago, but she reached a crisis where she just couldn't write. She was completely stuck, and it's a horrible place to be. Block. It's a terrible, terrible writer's block. So she went to a writers' conference in North Carolina, and after getting the babysitter and taking time off and so on, she arrived a day early and immediately began to berate herself. Well, you can't get anything right. No matter, no wonder you can't even finish a book. And right then, right at that moment, and as Jung says, that's what this is. This is the moment when the synchronicities tend to happen when you're really vulnerable, right? She hears her name called out. Now her maiden name was Kate Bullard Adams. So here's Kate Bullard Adams at this conference hall, and she hears her maiden name shouted out. Kate Bullard. Kate Bullard has a stick stuck in her head.
 
 [00:52:11] Art Bell:  
 What?
@@ -509,7 +509,7 @@ There is another category that I don't understand, and this would be people who 
 Well, you clicked on the word right there. That's why I call the synchronicities meaningful coincidences. If it's clever, if it's hip, if it's cosmic, so what? It doesn't mean too much. But meaning is the thing that transfigures our lives. And if you are worth a billion dollars, but you're miserable and you can't sleep at night, then it means less than zero, like the book title says. So the question is, where do you go for your meaning?
 
 [00:55:52] Art Bell:  
-You follow your bliss. But apparently some who don't still achieve, as Ted Turner, great material success, and that would seem to be the exception because those who don't follow their bliss rarely do. And yet here are a few who achieve it, and though even though they get to Somehow, I guess, in their heart, their soul really wasn't what they wanted, and they and so they're not having any fun with it.
+You follow your bliss. But apparently some who don't still achieve, as Ted Turner, great material success, great material success, and that would seem to be the exception because those who don't follow their bliss rarely do. And yet here are a few who achieve it, and though even though they get to Somehow, I guess, in their heart, their soul really wasn't what they wanted, and they and so they're not having any fun with it.
 
 [00:56:24] Phil Cousineau:  
 I subscribe to Albert Schweitzer's maxim. Remember Schweitzer, the humanitarian doctor in Africa.
@@ -770,7 +770,7 @@ And the opening of the movie is a fabulous example of this deep desire in all of
 Yeah.
 
 [01:25:20] Phil Cousineau:  
-And it's annoying Woody Allen to no end, and he tells Diane Keaton, this guy has no idea what he's talking about. He's completely misrepresenting Marshall McLuhan and so on, so at that moment he walks up to the camera, which is a very unusual thing for a filmmaker to do. It's very risky, but he says something to the effect, "Wouldn't you like the following to happen?" And he goes stage left and he pulls the real Marshall McLuhan out of the wings of the theater. And he says, "Would you tell this professor he doesn't know what he's talking about?" And McLuhan says, "I don't know how you ever got a job teaching me. You're completely misrepresenting my work." And then Woody comes back to the camera and he looks right at you and he says, "Don't you wish life was like this more often?" And it's a famous example in the movie of this kind of bond that you have when you're reading a book, when you're hearing a story, when you go to the movies, that there's a suspension of disbelief, that the uncanny can happen, and it may happen more if you pay attention.
+And it's annoying Woody Allen to no end, and he tells Diane Keaton, this guy has no idea what he's talking about. He's completely misrepresenting Marshall McLuhan and so on, so at that moment he walks up to the camera, which is a very unusual thing for a filmmaker to do. It's very risky, but he says something to the effect, "Wouldn't you like the following to happen?" And he goes stage left and he pulls the real Marshall McLuhan out of the wings of the theater. And he says, "Would you tell this professor he doesn't know what he's talking about?" And McLuhan says, "I don't know how you ever got a job teaching me. You're completely misrepresenting my work." And then Woody comes back to the camera and he looks right at you and he says, "Don't you wish life was like this more often?" And it's a famous, famous example in the movie of this kind of bond that you have when you're reading a book, when you're hearing a story, when you go to the movies, that there's a suspension of disbelief, that the uncanny can happen, and it may happen more if you pay attention.
 
 [01:26:26] Art Bell:  
 I believe that's absolutely correct. If you pay attention, and about half the people are, maybe even less. East of the Rockies, you're on the air with Phil Cousineau. Hi.
@@ -806,7 +806,7 @@ You know what your wife is going to say before she says it.
 Yes, all the time.
 
 [01:29:36] Phil Cousineau:  
-Right. Well, we don't even have words for that anymore because it's considered like something expendable, like the fifth your little toe. But those capacities to be in touch with the ancestors, to dreams, to be able to anticipate the future.
+Right. Well, we don't even have words for that anymore because it's considered like something expendable, like the fifth your little toe. But those capacities to be in touch with the ancestors through dreams, to be able to anticipate the future.
 
 [01:29:54] Art Bell:  
 Yes.
@@ -833,7 +833,7 @@ Well, all right, that does it. Now that's the second time you've said Paris, and
 No,
 
 [01:31:46] Art Bell:  
-I haven't told my audience. I haven't told anybody. I'll be in Paris Wednesday. As a second time, you've said Paris in this program. West of the Rockies, you're on the air with Phil Cousineau. Hi.
+I haven't told my audience. I haven't told anybody. I'll be in Paris Wednesday. It's the second time you've said Paris in this program. West of the Rockies, you're on the air with Phil Cousineau. Hi.
 
 [01:31:58] Caller 4 (Julie):  
 Well, hello, gentlemen. I'm Julie, and I'm calling from Vancouver, B.C., Canada, on CFUN.
@@ -998,7 +998,7 @@ Great. I just wanted to share a couple of things. You just mentioned Doctor Zhiv
 Wow!
 
 [01:44:35] Caller 5:  
-Now to add to that, I think it also relates to the analogy you gave about a car. As soon as you buy a new Mustang or whatever, you start seeing them everywhere. I think the more you focus on synchronicity, the more you recognize it and aware of it. I certainly recognize that feeling when it happens. I don't need the watch anymore, but I am just I got attuned to it somehow, and I just wanted to share those thoughts with you.
+Now to add to that, I think it also relates to the analogy you gave about a car. As soon as you buy a new Mustang or whatever, you start seeing them everywhere. I think the more you focus on synchronicity, the more you recognize it and are aware of it. I certainly recognize that feeling when it happens. I don't need the watch anymore, but I am just I got attuned to it somehow, and I just wanted to share those thoughts with you.
 
 [01:44:59] Art Bell:  
 Well, you just kind of went down the same road I just went down. Very interesting story. I have a story, a brief story about watches that may have nothing at all to do about synchronicity. I have been a time freak all my life. I want exactly accurate time, and I have gone out and I have bought and spent money on some of the best watches in the world, waiting for one that is accurate. Every watch my wife puts on holds perfect time to the second. Every watch I've put on all my entire life runs inevitably one to two minutes fast every week. No explanation for it whatsoever, but it's true. And I've spent great money trying to break that cycle. A wild card line. You're on the air with Phil Cousineau. Hi.
