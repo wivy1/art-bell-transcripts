@@ -1781,7 +1781,13 @@ All right, my friend, I've got to scoot. Thanks a million.
 Okay.
 
 [02:04:31] Art Bell:  
-Take care. From Nova Scotia again. All right. West of the Rockies, you're on the air. Good morning. Hello there. Hello. Hello.
+Take care. From Nova Scotia again. All right. West of the Rockies, you're on the air. Good morning. Hello there.
+
+[02:04:41] Caller 24:  
+Hello?
+
+[02:04:41] Art Bell:  
+Hello?
 
 [02:04:42] Caller 24:  
 Yes.
