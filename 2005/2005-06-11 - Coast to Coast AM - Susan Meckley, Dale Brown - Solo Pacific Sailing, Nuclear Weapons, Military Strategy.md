@@ -44,7 +44,7 @@ Oh, thank you.
 To be doing this is, I mean, for most people, it's outrageous, Susan. How come? Why?
 
 [00:03:20] Susan Meckley:  
-Ah, it's just been a lifelong dream to do this, and the waves out there. The only thing, and I remember, I kept thinking, there's a poem or something that says, "The ocean so big and my boat is so small." Good God, that's true, because some of those swells - I mean, I knew I was going to die.
+Ah, it's just been a lifelong dream to do this, and the waves out there. The only thing, and I remember, I kept thinking, there's a poem or something that says, "The ocean's so big and my boat is so small." Good God, that's true, because some of those swells - I mean, I knew I was going to die.
 
 [00:03:41] Art Bell:  
 Oh, you know, that's something I was wondering about too. Before you'd embark on a mission like this to take a small sailboat from Mexico to Hawaii and then further on, we'll talk about that here in a bit. You'd almost have to, I think, make peace with your maker and say, you know, something I'm going to do, and you know, if the odds stack up against me and I don't make it, then hey - did you do something like that?
@@ -68,7 +68,7 @@ The worst was about 25- or 30-foot seas, 30-knot winds, surfing down, breaking, 
 And scary at night, huh?
 
 [00:05:20] Susan Meckley:  
-Oh gosh, yes. And then I remembered I had night vision on board. I brought that out, and then I was even in starlight. I was able to look out, see the swell, see what was going on, and that reduced the pucker factor tremendously.
+Oh gosh, yes. And then I remembered I had night vision on board. I brought that out, and then I was even in starlight. I was able to look out, see the swells, see what was going on, and that reduced the pucker factor tremendously.
 
 [00:05:37] Art Bell:  
 Somewhat, yes.
@@ -176,7 +176,7 @@ Well, that means distress or whatever.
 Oh, I see. Well, if you're telling them you're doing it,
 
 [00:09:53] Susan Meckley:  
-Yeah, I tell them I'm doing it. I leave it on until they come abeam of me, and then I turn it off.
+Yeah, I tell them I'm doing it, and I leave it on until they come abeam of me, and then I turn it off.
 
 [00:09:59] Art Bell:  
 All right. I remember when you were like, oh, maybe a little better than halfway there, Susan. I connected with you on 20 meters briefly, and I asked you how it was going and whether you'd change your mind and you were going to like continue on into the Pacific beyond Hawaii. And you said, "No, I'm miserable. This is not what I thought it was going to be." It was kind of a depressing, depressed time for you. You remember that?
@@ -604,7 +604,7 @@ Hi, this is Tom. I'm calling from Phoenix.
 Yes.
 
 [00:34:13] Caller 5 (Tom):  
-And the reason I call was I'd heard your program numerous times. I'm a first time caller, but I'm a retired detective out of Kansas City.
+And the reason I called was I'd heard your program numerous times. I'm a first time caller, but I'm a retired detective out of Kansas City.
 
 [00:34:20] Art Bell:  
 Oh.
@@ -634,7 +634,7 @@ Well, you know, as a retired detective, I have to look at everything before I be
 Yes.
 
 [00:35:56] Caller 5 (Tom):  
-And I turn around. What the heck is that? Well, anyway, I heard a baby crying. Well, I'm thinking it's our baby, and I thought, well, my wife being there so quick, she won't even let me get up. And the crying and crying went on, and finally I said, well, the wife can't hear that baby. I can't believe it. So I got up, start walking down the hall. Baby quit crying. I looked inside the room. The baby hadn't been crying. So I looked inside our bedroom. The wife was sitting there reading, and I said, why didn't you get up to take care of the baby? She said, what about the baby? I said, well, the baby was crying. She said, I didn't hear the baby crying. I says, you're kidding. So we started talking about different things that we felt in the house and little things going on. And she talked about one time she was in the kitchen and she was peeling some potatoes, and she felt like somebody was breathing on her. I said, it's the same thing I get in the living room. And then I'd sit in the living room. We had like a second floor, a little balcony to look down at you, and I would feel like somebody was standing there at that balcony looking at me.
+And I turn around. What the heck is that? Well, anyway, I heard a baby crying. Well, I'm thinking it's our baby, and I thought, well, my wife being there so quick, she won't even let me get up. And the crying and crying went on, and finally I said, well, the wife can't hear that baby. I can't believe it. So I got up, started walking down the hall. Baby quit crying. I looked inside the room. The baby hadn't been crying. So I looked inside our bedroom. The wife was sitting there reading, and I said, why didn't you get up to take care of the baby? She said, what about the baby? I said, well, the baby was crying. She said, I didn't hear the baby crying. I says, you're kidding. So we started talking about different things that we felt in the house and little things going on. And she talked about one time she was in the kitchen and she was peeling some potatoes, and she felt like somebody was breathing on her. I said, it's the same thing I get in the living room. And then I'd sit in the living room. We had like a second floor, a little balcony to look down at you, and I would feel like somebody was standing there at that balcony looking at me.
 
 [00:36:49] Art Bell:  
 Bottom line, you think your house is haunted?
@@ -643,7 +643,7 @@ Bottom line, you think your house is haunted?
 Well, I didn't think it was a house. We thought it was maybe that old organ. So the old organ, we saw there was an antique sale in Oklahoma. So we're going to get rid of that organ. We think that organ maybe we brought something into the house.
 
 [00:37:03] Art Bell:  
-Yes. Well, when you advertised, did you specify that it was haunted?
+Yes. Well, when you advertised it, did you specify that it was haunted?
 
 [00:37:07] Caller 5 (Tom):  
 Well, nobody would buy it or anything. So what I did, I had an old bus. In fact, it used to be Dolly Parton's old bus.
