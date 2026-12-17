@@ -241,8 +241,8 @@ But it came and it went, and I kept writing, and that seemed to me at the time t
 [00:17:30] Art Bell:  
 All right. Well, hold it right there. Gordon Lightfoot is here. Listen to the words now that you know what he was singing about. I'm Art Bell.
 
-[00:18:59] Ross Mitchell:  
-Taking your calls from West of the Rockies at 1-800-618-8255, East of the Rockies at 1-800-825-5033.
+[00:18:59] Ross Mitchell (recording):  
+Art Bell is taking your calls from West of the Rockies at 1-800-618-8255, East of the Rockies at 1-800-825-5033.
 
 [00:19:53] Art Bell:  
 I get it. If you listen to the words after hearing what was going on, now you get it too. Good morning, everybody. I'm Art Bell. Gordon Lightfoot is here, and he'll be right back. All right. Once again, from Canada, here is Gordon Lightfoot. And Gordon, you know, now that you've told me what you told me about that song. Listening to the words, it goes click, click, click for me. But I've got to tell you that before you told me what that was about, my interpretation and that of my wife-we are oh so close, Gordon. We're really soulmates, and we have talked about what would happen if the other, if one of us, you know, were to leave the earth before the other. And that song kind of resonated with me that way. That you know, I'll never be gone. I'll never be free as long as your ghost is there. As long, I somehow took it that way, and I think everybody does that with music. They put their own little mental print on it, and it means something, you know, very special to them.
@@ -556,7 +556,7 @@ Thank you, Art. It's been or shall I say, Mr. Bell. It has been.
 [00:37:54] Art Bell:  
 All right, Mr. Lightfoot. Good night.
 
-[00:38:48] Ross Mitchell:  
+[00:38:48] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [00:39:31] Art Bell:  
@@ -918,7 +918,7 @@ I think they've got our government has got its hands on these on Stalin's Roswel
 [01:15:48] Art Bell:  
 Ah, wait, wait, Paul. This is a perfect place to hang everybody up. We're up here at the top of the hour, so. Okay. That's amazing. We'll talk about that when we get back. Can you imagine, folks? We were trying to get our hands on the Soviet Roswell files to find out what happened in Roswell. It really, really is a strange world out there, and getting stranger all the time. I'm Art Bell, and this is Coast to Coast AM.
 
-[01:17:13] Ross Mitchell:  
+[01:17:13] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye, from west of the Rockies at 1-800-618-8255, east of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:17:48] Art Bell:  
@@ -1179,7 +1179,7 @@ Yes.
 [01:53:49] Art Bell:  
 Well, I imagine there are going to be plenty of those. Believe me, plenty of those. So stay right there, Paul, and we'll get back to you. Boy. From Russia, without so much love, I guess, huh? Sounds just like us, doesn't it? I'm Art Bell and this is Coast to Coast AM.
 
-[01:55:49] Ross Mitchell:  
+[01:55:49] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:56:24] Art Bell:  
@@ -1728,7 +1728,7 @@ Good night. Bye-bye.
 [02:33:49] Art Bell:  
 Whew, that was something. Last hour was really something, wasn't it?
 
-[02:34:54] Ross Mitchell:  
+[02:34:54] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:35:30] Art Bell:  
