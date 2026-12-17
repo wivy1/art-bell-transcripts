@@ -234,10 +234,10 @@ Well, yes, sir. It actually it lowered in altitude as we watched it and started 
 Okay. So how low would you say at the lowest point it was?
 
 [00:19:02] Kim Shaffer:  
-At its lowest point, it was probably a good guesstimation would be it was probably eight to ten thousand feet.
+At its lowest point, it was probably a good guesstimation would be it was probably 8,000 to 10,000 feet.
 
 [00:19:10] Art Bell:  
-Eight to ten thousand feet. Okay. Well, listen, I Kim, you've done us and the nation a great service by getting the video. Good going.
+8,000 to 10,000 feet. Okay. Well, listen, I Kim, you've done us and the nation a great service by getting the video. Good going.
 
 [00:19:21] Kim Shaffer:  
 Thank you, sir.
@@ -270,7 +270,7 @@ Thank you, Kim.
 Thank you, Peter.
 
 [00:20:03] Art Bell:  
-Right, and all of you who have not had the opportunity yet, do take a moment to get to your computer and go to the `coasttocoastam.com` website and look at this video, it's unusual. Normally, all we have is words, but there is a man who took the time and trouble to get a video camera out and hit us with what he saw. I mean, that's just absolutely wonderful. So that's what we're. If you go up there and take a look, that's what we're talking about tonight, folks. We're talking about things that are in our skies. There's no doubt about it about what they are. Perhaps yes, but not that they're up there, and not that they're doing something in our skies. And you just know that our military has to know about it. Either that, or our military isn't in control of the skies, and this is a group who says they'll be in control of the weather soon, right? So you know they know what's up there. It may not be a close up, but it's a pretty good video from the high desert and the great American Southwest. This is Coast to Coast AM.
+Right, and all of you who have not had the opportunity yet, do take a moment to get to your computer and go to the `coasttocoastam.com` website and look at this video, it's unusual. Normally, all we have is words, but there is a man who took the time and trouble to get a video camera out and hit us with what he saw. I mean, that's just absolutely wonderful. So that's what we're. If you go up there and take a look, that's what we're talking about tonight, folks. We're talking about things that are in our skies. There's no doubt about it about what they are. Perhaps yes, but not that they're up there, and not that they're doing something in our skies. And you just know that our military has to know about it. Either that, or our military isn't in control of the skies, and this is a group who says they'll be in control of the weather soon, right? So you know they know what's up there. It may not be a close up, but it's a pretty good video. From the high desert and the great American Southwest. This is Coast to Coast AM.
 
 [00:21:44] Ross Mitchell:  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
@@ -435,7 +435,7 @@ Well, the way I described it is more in degrees of elevation. I'm a sort of amat
 Okay.
 
 [00:34:36] Steve Cattola:  
-It would have to be above ten thousand feet, I would think.
+It would have to be above 10,000 feet, I would think.
 
 [00:34:40] Art Bell:  
 All right.
@@ -447,10 +447,10 @@ But I don't. Those are just very speculative numbers, and I wouldn't want.
 No, those are all good answers. So, you watched this for a total of how long?
 
 [00:34:54] Steve Cattola:  
-Oh, I actually recorded it, or I mean, watched it by watch, you know, for about twenty minutes. But I'd actually been seeing it probably five or ten minutes before that, so probably a total of about thirty minutes.
+Oh, I actually recorded it, or I mean, watched it by watch, you know, for about 20 minutes. But I'd actually been seeing it probably 5 or 10 minutes before that, so probably a total of about 30 minutes.
 
 [00:35:08] Art Bell:  
-Thirty minutes, and during that time, it did what? Remain relatively stationary? Was it moving, sort of going back and forth, or doing what?
+30 minutes, and during that time, it did what? Remain relatively stationary? Was it moving, sort of going back and forth, or doing what?
 
 [00:35:17] Steve Cattola:  
 Well, it seemed to be in a holding pattern, as if it were waiting. You know, in fact, when I first saw it, I thought perhaps it was a an advanced aircraft that was kind of linked up with the air show, and it was just sitting off in the distance, waiting for the control tower, you know, to give the signal to come in and do its stuff.
@@ -459,7 +459,7 @@ Well, it seemed to be in a holding pattern, as if it were waiting. You know, in 
 That'd be logical, sure.
 
 [00:35:38] Steve Cattola:  
-But you know, the airplanes left, the boat races started up again, and nothing ever happened other than this thing just stayed out there at this fairly high altitude and fairly distant position. And again, it maneuvered in such a way as if the pilot were practicing or something. You know, he'd kind of slide up in a curve that would turn the bottom up towards us, and then he would turn over, and the top would then be pointing towards us. You know, and he just kept kind of going around in a pattern, as if he were exercising this machine to, you know, really enjoy its ability to fly. And the whole thing, the whole pattern, tended to drift slightly to the east over time. And I'd say in a matter of oh, the twenty minutes or so that I observed it, it probably moved, oh, maybe five to ten degrees to the east in azimuth. You know, so it did move slightly.
+But you know, the airplanes left, the boat races started up again, and nothing ever happened other than this thing just stayed out there at this fairly high altitude and fairly distant position. And again, it maneuvered in such a way as if the pilot were practicing or something. You know, he'd kind of slide up in a curve that would turn the bottom up towards us, and then he would turn over, and the top would then be pointing towards us. You know, and he just kept kind of going around in a pattern, as if he were exercising this machine to, you know, really enjoy its ability to fly. And the whole thing, the whole pattern, tended to drift slightly to the east over time. And I'd say in a matter of oh, the 20 minutes or so that I observed it, it probably moved, oh, maybe 5 to 10 degrees to the east in azimuth. You know, so it did move slightly.
 
 [00:36:41] Art Bell:  
 You're obviously a very astute observer, what do you think you saw?
@@ -501,7 +501,7 @@ Oh yeah, it was bigger than that. Like for example, if Venus were up or somethin
 Okay, pretty good size.
 
 [00:40:20] Peter Davenport:  
-For excuse me, for something to hover for thirty minutes, if it were man-made, that is a long time for an object to stay more or less motionless in the atmosphere. They can do it. Helicopters can do it, but when they do it, they burn a huge amount of fuel.
+For excuse me, for something to hover for 30 minutes, if it were man-made, that is a long time for an object to stay more or less motionless in the atmosphere. They can do it. Helicopters can do it, but when they do it, they burn a huge amount of fuel.
 
 [00:40:40] Steve Cattola:  
 Yeah.
@@ -546,7 +546,7 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 Want to take a ride? I snagged that, as you know. From maybe you don't know, all of that snagged from one of the greatest movies ever made, in my opinion. Contact. What an incredible motion picture that was and is, and I can watch it again and again. Contact. Perhaps what many of us are waiting for, because they are out there. Remember the movie Contact. All those suns, all those planets, all of that out there. What a terrible waste of space it would be if there was no life. Well, surely there is life, and maybe that's what those things are flitting about in our skies. That's what we're talking about. Peter Davenport's devoted the best part of his adult life to the study and reporting and collation of all this material on these things in our skies. We'll get right back to- Maybe you've never seen one. I have. Most Americans have, but that doesn't mean you're one of them. I would imagine the audience is probably, I don't know, split. How many people in the audience, percentage-wise, Peter, do you think have seen a UFO?
 
 [00:46:09] Peter Davenport:  
-There have been a number of polls done on that, Art, and all of them seem to suggest that about 30 percent of all adult Americans believe that they have had an overt sighting of a UFO.
+There have been a number of polls done on that, Art, and all of them seem to suggest that about 30% of all adult Americans believe that they have had an overt sighting of a UFO.
 
 [00:46:23] Art Bell:  
 A third.
@@ -636,7 +636,7 @@ And again, it had these bright spotlights on the front, and so we continued to w
 Was it traveling as quickly as, for example, an airliner would?
 
 [00:52:25] Sue Watson:  
-No, no, it was slower. Actually, we could see, coming behind Camelback Mountain, excuse me, on the north side. So you know it was so much bigger than that, right? And this was so so slow. So we just kept watching it. Again, assuming everyone else in Phoenix was watching the same thing, and then it was coming over our home because it was in the path. We're in the path south of Camelback Mountain, and it was going ever so slow, and we could see the whole structure then from the bottom. You know, we're looking up underneath the vehicle.
+No, no, it was slower. Actually, we could see planes coming behind Camelback Mountain, excuse me, on the north side. So you know it was so much bigger than that, right? And this was so so slow. So we just kept watching it. Again, assuming everyone else in Phoenix was watching the same thing, and then it was coming over our home because it was in the path. We're in the path south of Camelback Mountain, and it was going ever so slow, and we could see the whole structure then from the bottom. You know, we're looking up underneath the vehicle.
 
 [00:53:06] Art Bell:  
 Can you describe what you saw?
@@ -768,7 +768,7 @@ Oh, it was more the weatherman actually reported it. I think more than the main 
 What was in people's water? Oh, great.
 
 [01:01:16] Sue Watson:  
-And it was insulting, and the kids didn't want to talk about it. They all were in school at the time, and no one wanted to talk about it. You know, they were embarrassed because they're like, "Well, do we tell anyone we saw it?" You know, because all of a sudden it became kind of a joke. But I did not. It wasn't even majorly covered. I mean, I never thought nationally covered till months later, from what I remember.
+And it was insulting, and the kids didn't want to talk about it. They all were in school at the time, and no one wanted to talk about it. You know, they were embarrassed because they're like, "Well, do we tell anyone we saw it?" You know, because all of a sudden it became kind of a joke. But I did not. It wasn't even majorly covered. I mean, I never saw it nationally covered till months later, from what I remember.
 
 [01:01:38] Art Bell:  
 Well, actually, you're exactly right. Months later, that's the odd. That's one of the oddest part of this whole story. But I'm telling you, my I get these computer messages. My computer went nuts. Email went nuts. Telephones went nuts. And I'm sure for Peter, things went nuts up there, right, Peter?
@@ -941,19 +941,19 @@ Oh yeah. Now that's another issue: is the blurring of the distinction between th
 Yes, but you see, Peter. Though this kind of story, you would think, as we move into the world of infotainment, and by that we mean sort of the chuckling newscasters, we mean the magazine type programs. You would think that these types of programs would clamor to get something, you know, like a UFO story.
 
 [01:14:40] Peter Davenport:  
-Absolutely, and when you look at the tripe that they trump up into these stories that we see night after night after night that mean absolutely nothing and do nothing constructive for the American people or their nation, I agree with you. Something like the Phoenix Lights, they yawn and go back to sleep, and in that case, it's very important to understand that it wasn't a case of the press failing to cover it. It was a case of the press refusing to cover it. For example, you mentioned the press. Friday morning, the 14th of March, 1997, I spent hours calling every newspaper that I could think of off the top of my head in the United States, all the papers in Seattle, the Los Angeles Times. I called the Arizona Republic. I called newspapers on the East Coast, the New York Times. My phone bill shows these calls clearly. Nobody was interested. Nobody, absolutely nobody returned my calls. What in heaven's name is going on, Art? This is unbelievable. And I would hearken back to what to our last witness, Sue Watson, very clear thinker. I don't think she really communicated to the audience as clearly as she could how big that object was above her house. It was five widths of her fist side by side above her head, between a hundred and a hundred and twenty times the diameter of a full moon. That was the width of the object.
+Absolutely, and when you look at the tripe that they trump up into these stories that we see night after night after night that mean absolutely nothing and do nothing constructive for the American people or their nation, I agree with you. Something like the Phoenix Lights, they yawn and go back to sleep, and in that case, it's very important to understand that it wasn't a case of the press failing to cover it. It was a case of the press refusing to cover it. For example, you mentioned the press. Friday morning, the 14th of March, 1997, I spent hours calling every newspaper that I could think of off the top of my head in the United States, all the papers in Seattle, the Los Angeles Times. I called the Arizona Republic. I called newspapers on the East Coast, the New York Times. My phone bill shows these calls clearly. Nobody was interested. Nobody, absolutely nobody returned my calls. What in heaven's name is going on, Art? This is unbelievable. And I would hearken back to what to our last witness, Sue Watson, very clear thinker. I don't think she really communicated to the audience as clearly as she could how big that object was above her house. It was five widths of her fist side by side above her head, between 100 and 120 times the diameter of a full moon. That was the width of the object.
 
 [01:16:21] Art Bell:  
 Well, you know what? It did come through to me the minute she said that her children were waving. That did the trick for me because you don't do that until you're close enough that you think you can see someone through a little window, or someone if they were looking could see you that close. That's just the normal human reaction. You don't wave until it's that close. Yep.
 
 [01:16:44] Peter Davenport:  
-So that's right. It and we have reason to believe that that object may have been at about ten thousand five hundred feet above their head.
+So that's right. It and we have reason to believe that that object may have been at about 10,500 feet above their head.
 
 [01:16:53] Art Bell:  
 Then it would have been monstrous.
 
 [01:16:55] Peter Davenport:  
-It was monstrous. Yes, monstrous. In fact, either that object or one somewhat similar to it was seen perhaps ten or fifteen minutes later, going southwest down over Interstate 10 from that leads from Phoenix down to Tucson, it straddled the highway so thoroughly that the people on the left side of the vehicle were looking at one wingtip of the object out the left side of their car. The people sitting on the right side of the automobiles were looking at the in the other direction at the other tip of the object as it moved over them, seemingly slowly. It the object was over their heads. Many of them reported for between one and two minutes as it moved the opposite direction. And journalists still are when I call them, when I talk to them, when I give them data for their articles, when I ask them if they know of the Phoenix Lights case, they profess total ignorance on the subject. I don't understand how that can be.
+It was monstrous. Yes, monstrous. In fact, either that object or one somewhat similar to it was seen perhaps 10 or 15 minutes later, going southwest down over Interstate 10 from that leads from Phoenix down to Tucson, it straddled the highway so thoroughly that the people on the left side of the vehicle were looking at one wingtip of the object out the left side of their car. The people sitting on the right side of the automobiles were looking at the in the other direction at the other tip of the object as it moved over them, seemingly slowly. It the object was over their heads. Many of them reported for between one and two minutes as it moved the opposite direction. And journalists still are when I call them, when I talk to them, when I give them data for their articles, when I ask them if they know of the Phoenix Lights case, they profess total ignorance on the subject. I don't understand how that can be.
 
 [01:18:06] Art Bell:  
 We live now in a different era. The era changed after 9/11. You know, the world changed, and now we have homeland security. We have radar sweeping our skies. We are alert to almost every airliner's path, or we're trying to be. I mean, they're just totally freaked out on the subject, and rightfully so. So you would think that any object that, for example, would be seen on radar, if they're seen on radar, would be would get really quick scrutiny from the Air Force, you know, and people with the shoulder-fired missiles and whatever. All I'm hearing, they're doing all kinds of wild stuff now. So, the world should change out there a little bit with regard to UFOs, shouldn't it? I mean, they're going to be regarded as at least hostile and dangerous to American interests.
@@ -962,7 +962,7 @@ We live now in a different era. The era changed after 9/11. You know, the world 
 Absolutely, and in fact, this happened over Washington D.C. I believe I remember the date. It was July 26, 2002, about one o'clock in the morning. Our four F-16 fighters went out of Andrews Air Force Base, which is just as you know, about 20 miles or so east or southeast of Washington D.C.
 
 [01:19:24] Art Bell:  
-Right, you are.
+Right you are.
 
 [01:19:25] Peter Davenport:  
 That you may remember the incident.
@@ -1067,7 +1067,7 @@ The official website of Coast to Coast AM is `www.coasttocoastam.com`. Log on no
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:27:34] Art Bell:  
-Good morning, breaking news, everybody at this hour from `CNN.com`. A huge car bomb kills 18 in Iraq. At least 18 people were killed. Two U.S. Department of Defense workers, 16 Iraqis, early Sunday when a suicide car bomber detonated his bomb outside coalition headquarters, right outside coalition headquarters in Baghdad. According to U.S. military sources, this was a gigantic bomb. A military spokesman did not say if the defense department workers were soldiers or civilians. Captain Jason Beck of the First Armored Division said about 28 others were wounded, most of them Iraqi civilians. He said the wounded included a U.S. soldier with non-life-threatening injuries, four U.S. civilian contractors, 23 Iraqis, at least one of them a member of the Iraqi Civil Defense Corps. Video showed at least three cars on fire, several civilians lying on the ground and bloodied. U.S. troops and tanks were on the scene, and gunshots could be heard in the background.
+Good morning, breaking news, everybody at this hour from `cnn.com`. A huge car bomb kills 18 in Iraq. At least 18 people were killed. Two U.S. Department of Defense workers, 16 Iraqis, early Sunday when a suicide car bomber detonated his bomb outside coalition headquarters, right outside coalition headquarters in Baghdad. According to U.S. military sources, this was a gigantic bomb. A military spokesman did not say if the defense department workers were soldiers or civilians. Captain Jason Beck of the First Armored Division said about 28 others were wounded, most of them Iraqi civilians. He said the wounded included a U.S. soldier with non-life-threatening injuries, four U.S. civilian contractors, 23 Iraqis, at least one of them a member of the Iraqi Civil Defense Corps. Video showed at least three cars on fire, several civilians lying on the ground and bloodied. U.S. troops and tanks were on the scene, and gunshots could be heard in the background.
 
 In a moment, back to Peter Davenport. I believe Peter and I agree, and I have nothing in the world against UFO reports or talking to witnesses on the air, and these were particularly good ones tonight. Nothing in the world against it, but I have been listening to UFO reports intently, listening because of all of you for all the time that I've been doing this program, and that is now many many many years, and the same goes for Peter Davenport. And so we have to find a way to move to the next level to try and answer this question at the next level. More reports, interesting always, but it isn't going to help us begin to answer the really profound questions that are associated with this phenomena. And they are profound questions. And I guess we have to talk about our government. We have to talk about our government. I just read a bulletin about Iraq. Whether you are for or against the Iraq invasion and now occupation, you have to wonder, as many people are doing right now, how the decision to invade Iraq was made. A lot of controversy about that right now, and I guess you have to wonder about how a lot of decisions in government are made, huh, Peter?
 
@@ -1096,7 +1096,7 @@ The problem with listening to report over the telephone is after the person has 
 Yes.
 
 [01:31:24] Peter Davenport:  
-But if they write it down and we post it to our website, we're getting up to 200,000 people a day coming to our website to read the reports. About one or two percent of those people are logging in from .gov addresses.
+But if they write it down and we post it to our website, we're getting up to 200,000 people a day coming to our website to read the reports. About 1 or 2% of those people are logging in from .gov addresses.
 
 [01:31:38] Art Bell:  
 Oh really? Oh no kidding.
@@ -1174,7 +1174,7 @@ Yes, and some of our listeners may be saying, "Good heavens, who is this guy Dav
 Remind everybody of the agenda.
 
 [01:41:33] Peter Davenport:  
-The agenda was they had a specific interest in all of those cases that we had posted to our website that pertain to the alleged presence of a UFO in proximity to a commercial airliner. After all, this was only about ten months after the tragedy of TWA 800 off the coast of New York, and that was that. Appeared at the outset of what was to have been a one-hour meeting, and point of fact, it went to four hours nonstop. Art, so I conclude from that fact that they clearly were getting information that they found interesting and that was worth their while. Halfway through that meeting, Art, one of the individuals present turned to me and they said, "Peter," this individual said, "Peter, we have a special question for you, and I can almost repeat the question verbatim from memory.
+The agenda was they had a specific interest in all of those cases that we had posted to our website that pertain to the alleged presence of a UFO in proximity to a commercial airliner. After all, this was only about ten months after the tragedy of TWA 800 off the coast of New York, and that was that. Appeared at the outset of what was to have been a one-hour meeting, and point of fact, it went to four hours nonstop. Art, so I conclude from that fact that they clearly were getting information that they found interesting and that was worth their while. Halfway through that meeting, Art, one of the individuals present turned to me and they said, "Peter," this individual said, "Peter, we have a special question for you." And I can almost repeat the question verbatim from memory.
 
 [01:42:28] Art Bell:  
 Go right ahead.
@@ -1231,7 +1231,7 @@ They must have suspected that you somehow knew more that you were keeping someth
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:48:51] Art Bell:  
-It is Peter Davenport is here and we're talking about UFOs. However, perhaps I don't know from a slightly different perspective, maybe a more jaundiced one. I think a lot of you out there are frustrated with the whole subject, the way both Peter and myself are, and I mean very seriously frustrated. It's a pound important subject. I mean, if we're being visited, if our skies are full of things from elsewhere, or very secret things that we don't know about that our government has, either way, it's a pretty big story. I'd say, wouldn't you? Our government. I don't know how to crack that shell. I don't know how to get in there. I don't know how to get the information. Even if I decided to devote my life from this moment forward, you know, whatever it took to try and go get it, I don't know how to do that, Peter.
+It is Peter Davenport is here and we're talking about UFOs. However, perhaps I don't know from a slightly different perspective, maybe a more jaundiced one. I think a lot of you out there are frustrated with the whole subject, the way both Peter and myself are, and I mean very seriously frustrated. It's a profound, important subject. I mean, if we're being visited, if our skies are full of things from elsewhere, or very secret things that we don't know about that our government has, either way, it's a pretty big story. I'd say, wouldn't you? Our government. I don't know how to crack that shell. I don't know how to get in there. I don't know how to get the information. Even if I decided to devote my life from this moment forward, you know, whatever it took to try and go get it, I don't know how to do that, Peter.
 
 [01:49:51] Peter Davenport:  
 Yeah. I don't either. Except to say, Art, that there's no substitute to just simply rolling up your sleeves, becoming a candidate. And what we have to do is sweep out the old entrenched guard that have led us to this catastrophe that, in my opinion, our country faces a $25 trillion debt or unfunded liability. People always talk about the $6.5 trillion accumulated debt on the budget. What they often don't recognize is that people are now talking about the unfunded liability of Social Security. That is how much they expect they will have to pay out in the future versus how much they expect to take in. The difference is the unfunded liability. It's like looking at your children's college education six or eight years in the future.
@@ -1309,7 +1309,7 @@ Well, that's a nice dream, but I mean, how many stood with Steven Schiff? You kn
 Yeah.
 
 [01:57:33] Art Bell:  
-How many rallied behind him and wanted hearings? And what do you mean the records are gone? You know, when a president said that, we had oh man, we had Watergate here. It was just a mess, right? Yeah, but how many stood with? Not many.
+How many rallied behind him and wanted hearings? And what do you mean the records are gone? You know, when a president said that, we had oh man, we had Watergate here. It was just a mess, right? Yeah, but how many stood with Schiff? Not many.
 
 [01:57:49] Peter Davenport:  
 Even Barry Goldwater had difficulty when he went to General Curtis LeMay and said, "Curt, what's the truth about the UFOs?" And Curtis LeMay responded that you, as Senator Barry, are not senior enough to know the answer to that question. And I ran into a gentleman down in Arizona, Carefree, Arizona.
@@ -1348,7 +1348,7 @@ Well, I'm not sure that ufology by itself is going to be a sufficiently strong o
 Well, all right. Here, here's one for you, Peter. I vote in local elections, but you know, for example, watching the Democrats right now in Iowa about to happen, that's big news, right? I find myself intensely unexcited about who it is who's going to be the Democrats' nominee, and then the presidential race, and whoever it will be that wins. I guess I have lost a little bit of hope that there would be any change. Old boss, new boss, same as the old boss, kind of thing. I don't think that at that level, I hate to say this. I don't feel like it makes a lot of difference.
 
 [02:02:18] Peter Davenport:  
-Yeah, I have the same feeling. These people are talking about whether they can rein in a $2.4 trillion budget by maybe one tenth of one percent.
+Yeah, I have the same feeling. These people are talking about whether they can rein in a $2.4 trillion budget by maybe one-tenth of 1%.
 
 [02:02:29] Art Bell:  
 Yeah.
@@ -1549,10 +1549,10 @@ Yes. Yes. I was just wondering. You've been researching UFO for quite some time,
 Yes.
 
 [02:20:09] Caller 2:  
-And you haven't come to conclusion yet that some of the greatest minds on this planet are actually on these projects.
+And you haven't come to the conclusion yet that some of the greatest minds on this planet are actually working on these projects?
 
 [02:20:18] Art Bell:  
-All right, Peter. You've been working in the field all this time. Have you come to the conclusion? He said that some of the greatest minds on our planet are working on this problem
+All right, Peter. You've been working in the field all this time. Have you come to the conclusion, he said, that some of the greatest minds on our planet are working on this problem?
 
 [02:20:31] Peter Davenport:  
 On the issue of ufology?
@@ -1765,7 +1765,7 @@ Hi there, gentlemen. First off, what is Mr. Davenport's web address?
 All right, a reasonable question. Your web address, Peter.
 
 [02:32:41] Peter Davenport:  
-Absolutely, our website address is simply `www.ufocenter.com`. `ufocenter.com`.
+Absolutely, our website address is simply `www.ufocenter.com`. UFO C-E-N-T-E-R, `ufocenter.com`.
 
 [02:32:48] Caller 6:  
 Thank you. Second question: What are your thoughts on published stories like Above Black? For my spare time, I like doing puzzles. You know, puzzles that cause me to you know put stuff together. You know, not only just physically, but also mentally, as far as pick particular orders. Throughout the short time that I've been sort of fascinated and inquiring into this subject, I've seen common threads. You've got this Above Black gentleman who claims to have been from NSA and have been, you know, in some Project Preserve Destiny situation. You've got reports from our own astronauts, you know, coming around from the dark side of the moon, saying, you know, Santa Claus lives on the moon. You know, as well as you know, if just my own observation, you know, if you want to observe a country, you would look at its highest level of government. And why not, if you were trying to observe a planet, look from its highest vantage point, which wouldn't be a mountaintop, which would be its satellites, like our moon. You know.
@@ -1834,7 +1834,7 @@ Yes. Good morning, Art and Peter.
 Good morning.
 
 [02:39:10] Caller 7 (Roland):  
-This is Roland calling from Boise, Idaho. And Peter, there's a two million acre wilderness area just right in the center of our state here, and you lose yourself up there if you like. There you go.
+This is Roland calling from Boise, Idaho. And Peter, there's a 2-million-acre wilderness area just right in the center of our state here, and you lose yourself up there if you like. There you go.
 
 [02:39:23] Peter Davenport:  
 I love your state. You, that's a beautiful place to live.
@@ -1906,7 +1906,7 @@ Yeah.
 What do you say to that?
 
 [02:43:22] Peter Davenport:  
-Well, based on the laws of physics that we know today, of course, a hundred years ago at the turn of the twentieth century. If a person had said, "Well, we'll be flying across the Atlantic in a matter of a few hours," people would have voted to incarcerate the individual. And yet here we are, within 40 years, people were flying across the Atlantic routinely. One of the points that Stanton Friedman makes quite frequently, and I think it's an excellent point, is it's impossible to predict the direction or rate at which technological development is going to occur. I think I've paraphrased him properly there, and I couldn't agree more with a statement. Almost every day we wake up and there's a new breathtaking discovery in one field of science or another, and consequently we really don't know where we're going to be fifty or a hundred years from now.
+Well, based on the laws of physics that we know today, of course, a hundred years ago at the turn of the twentieth century. If a person had said, "Well, we'll be flying across the Atlantic in a matter of a few hours," people would have voted to incarcerate the individual. And yet here we are, within 40 years, people were flying across the Atlantic routinely. One of the points that Stanton Friedman makes quite frequently, and I think it's an excellent point, is it's impossible to predict the direction or rate at which technological development is going to occur. I think I've paraphrased him properly there, and I couldn't agree more with a statement. Almost every day we wake up and there's a new breathtaking discovery in one field of science or another, and consequently we really don't know where we're going to be 50 or 100 years from now.
 
 [02:44:19] Art Bell:  
 Well, I'll say not. I mean, I'll say it again. I think that history, somewhere down the line, a few hundred years, will look back at say 1900 and say there must have been an obelisk somewhere there. Someone went and touched something because that hundred years was just out of control. Either that, or it'll just keep going like it is now. West of the Rockies, you're on the air with Peter Davenport. Not a lot of time. Hello.
@@ -1957,7 +1957,7 @@ Maybe we can take a second and reflect on this. We've taken now an hour of calls
 Yeah.
 
 [02:46:52] Art Bell:  
-And in that hour, I would say thirty percent of them at least have had religious overtones of one kind or another in them.
+And in that hour, I would say 30% of them at least have had religious overtones of one kind or another in them.
 
 [02:47:03] Peter Davenport:  
 Yeah.
