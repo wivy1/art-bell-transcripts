@@ -1589,7 +1589,7 @@ Yeah, and still I live. Yes.
 Well, all right. Well, I appreciate the call, but I don't know. I don't know. I don't know if I believe that they would tell him everything if he wasn't part of it. If he didn't hold up his hand or do whatever it is that Masons do when they ceremonially promise not to divulge. I don't think I believe that. First-time caller line? No, no, no, no. My secret society line. You're on the air.
 
 [01:24:52] Caller 10:  
-KTX, right in California. Just kidding, Art. I thought I'd get your heart rate up tonight.
+KTX, Redding, California. Just kidding, Art. I thought I'd get your heart rate up tonight.
 
 [01:24:57] Art Bell:  
 I see.
