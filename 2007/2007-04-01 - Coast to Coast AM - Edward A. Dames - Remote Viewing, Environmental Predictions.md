@@ -33,7 +33,7 @@ Dannion is very much alive.
 Oh, great! How's he doing?
 
 [00:18:47] Art Bell:  
-Far, just as far as I know, he's fine. Living, I think, for the most part, in Las Vegas area, just over the hill from me.
+Far, just as far as I know, he's fine. Living, I think, for the most part, in the Las Vegas area, just over the hill from me.
 
 [00:18:56] Caller 1 (Dorothy):  
 Oh, great! Are you ever going to have him on the show again?
@@ -324,7 +324,7 @@ Yeah. Hello, Art. How you doing?
 I'm all right, sir.
 
 [00:34:18] Caller 9 (Dave):  
-Hey, that star. This is Dave, by the way. Probably third time caller. And congratulations on Asia, by the way. And that star that that gentleman was referring to, I'm pretty sure it's called Arcturus, and it's 113 times more luminous than the sun. It's a great big star. It's approximately from us. It's about 36 light years away, and it's visible now near the moon. But yeah, and it's a bright sucker too, you know. So I just wanted to call you up and so you know, just so you know, yeah, Venus is bright, you know, it's you know close planet to us, but that star, it there is a bright star up there, and it's Arcturus, I'm pretty sure because it's visible this time of year.
+Hey, that star. This is Dave, by the way. Probably third time caller. And congratulations on Asia, by the way. And that star that that gentleman was referring to, I'm pretty sure it's called Arcturus, and it's 113 times more luminous than the sun. It's a great big star. It's approximately from us. It's about 36 light years away, and it's visible now near the moon. But yeah, and it's a bright sucker too, you know. So I just wanted to call you up and so you'd know, you know, just so you know, yeah, Venus is bright, you know, it's you know close planet to us, but that star, it there is a bright star up there, and it's Arcturus, I'm pretty sure because it's visible this time of year.
 
 [00:35:05] Art Bell:  
 Well, if it's actually okay, if it's actually a star, as in a sun, we all know. I think most of us know that what we so you know we tend to refer to everything that shines brightly as a star, and of course, that's not the case. Venus, for example, is a planet. A star would be a sun. So, in that strict context, that could be absolutely correct if it is strictly that. First-time caller line, you're on the air. Hello.
@@ -479,7 +479,7 @@ Yeah, maybe so, Ed. But even if it's complex embarrassment, if it works, it woul
 It is not, or not in this country, no.
 
 [00:45:05] Art Bell:  
-All right, Ed. We're going to take a quick break, and when we come back, we'll dive in again. A warning, everybody: if you don't like hearing negative news, now be the time to tune out. We'll be right back. All right, Lynn in Saint Paul, Minnesota, kind of up there in that part of the world, Ed, sends the following: Hey, there's an article in Science magazine, page 1786, 30 March 2007. Headline: Deadly wheat fungus threatens world bread baskets. You said something about something like that, didn't you?
+All right, Ed. We're going to take a quick break, and when we come back, we'll dive in again. A warning, everybody: if you don't like hearing negative news, now would be the time to tune out. We'll be right back. All right, Lynn in Saint Paul, Minnesota, kind of up there in that part of the world, Ed, sends the following: Hey, there's an article in Science magazine, page 1786, 30 March 2007. Headline: Deadly wheat fungus threatens world bread baskets. You said something about something like that, didn't you?
 
 [00:45:38] Edward A. Dames:  
 Let's see, Claviceps purpurea. Yes, a mutation on the claviceps mold will do worldwide damage to grasses, all grasses, not just wheat.
@@ -601,7 +601,7 @@ Like Daryl Hannah said in Blade Runner, then we're stupid and we're going to die
 [00:58:42] Art Bell:  
 And on that note, we're going to take a break from the High Desert and the Great American Southwest. I'm Art Bell. Here I am. Listen, one of the reasons I continue to have Ed Dames on is because about a lot of the larger, scarier things he's had to say, he's been right, and the signs are all around us of his being right on a whole bunch of different major predictions. Certainly, one of them the sun. Remember the big flare we had? Scientists said it was so big. Their instruments, their satellite measuring instruments, all pegged out. Then they started saying, "Well, that flare was so big, it might have been an X48 or bigger. So big, we don't even know how big it really was." And if it had been pointed at Earth, it would have been an event on the surface of the Earth. And that's with the current configuration of our atmosphere, which is quickly deteriorating. So over the next X number of years, if something really major, no pun intended, occurs on the sun, it could indeed be a surface event. Living underground, I don't know. What do I want to live? And if my life depends on living underground, do I really want to make that choice? I'm not at all sure about that. We'll be right back.
 
-Let me tell you something. If in let's say the year 1958, the year 1960, we had been talking about the kinds of things that we're not talking about tonight, just kinds of things that the mainstream press is now talking about, all the fish in the sea being dead, the collapse of honeybees nationwide, just gone, a major eruptions from the sun so large nobody could have imagined or even guessed at, or the current or the North Pole melting due to become a sea shortly, or all of these other things that are going on-if we'd talked about that in '58 or '60, it would have been laughed at. It would have been a horror movie. But now it's mainstream science talking about all of these things. And I assure you, had we talked about them then, it would have been an absolute horror movie. It would have been laughed at. Ed, welcome back.
+Let me tell you something. If in let's say the year 1958, the year 1960, we had been talking about the kinds of things that we're not talking about tonight, just the kinds of things that the mainstream press is now talking about, all the fish in the sea being dead, the collapse of honeybees nationwide, just gone, a major eruptions from the sun so large nobody could have imagined or even guessed at, or the current or the North Pole melting due to become a sea shortly, or all of these other things that are going on-if we'd talked about that in '58 or '60, it would have been laughed at. It would have been a horror movie. But now it's mainstream science talking about all of these things. And I assure you, had we talked about them then, it would have been an absolute horror movie. It would have been laughed at. Ed, welcome back.
 
 [01:01:06] Edward A. Dames:  
 Thank you.
@@ -1138,7 +1138,7 @@ You said other negative effects? Do you say -
 Are there? Yeah, are there negative effects of you starting to learn and study about remote viewing?
 
 [02:02:26] Edward A. Dames:  
-It changes your life because you can't look at the world the same way anymore because you know that you can know anything, and that is a change right there. Some people prefer to just stop right there, and they're satisfied with that, knowing that they can know anything, because it's again, it's a skill, it takes work. Other than that, I don't know of any negative things. Although I wish I would not have seen certain things that are coming ahead, if you call that negative.
+It changes your life because you can't look at the world the same way anymore because you know that you can know anything, and that that is a change right there. Some people prefer to just stop right there, and they're satisfied with that, knowing that they can know anything, because it's again, it's a skill, it takes work. Other than that, I don't know of any negative things. Although I wish I would not have seen certain things that are coming ahead, if you call that negative.
 
 [02:02:52] Caller 13 (Greg):  
 Right, right.
@@ -1201,7 +1201,7 @@ What a treat! Hey, I've got a question about we this big seismic event. I don't 
 Actually, it was 8.0. 8.0.
 
 [02:06:22] Caller 15 (Missing Learjet Tim):  
-Okay, they've downgraded a bit then.
+Okay, they've downgraded it a bit then.
 
 [02:06:24] Art Bell:  
 No, no, no, no, no, no. That's upgrading, sir. And 8.0's not downgrading. It's upgrading. If you
@@ -1213,7 +1213,7 @@ Okay, I was just on the IRIS site. That's the worldwide one, and they've got it.
 Well, whatever. There were actually two earthquakes. The first originally reported as eight. CNN also reported it as eight, and then there was a 6.7 or something like that that immediately almost followed it.
 
 [02:06:55] Caller 15 (Missing Learjet Tim):  
-There's the aftershocks. Boy, those are pretty large for that's a big event. I'm wondering, like considering like the West Coast, there's all that Nostradamus quatrain that talks about the abyss opening at Easter. Now, whether it's a geographical or geological event, or maybe a social one, there's a good possibility that Easter, some year in the future, there could be you know a larger earthquake in here as well. Easter's next week for crying out loud, I guess. Hey, one thing about the honeybees.
+There's the aftershocks. Boy, those are pretty large for that's a big event. I'm wondering, like considering like the West Coast, there's all that Nostradamus quatrain that talks about the abyss opening at Easter. Now, whether it's a geographical or geological event, or maybe a social one, there's a good possibility that at Easter, some year in the future, there could be you know a larger earthquake in here as well. Easter's next week for crying out loud, I guess. Hey, one thing about the honeybees.
 
 [02:07:26] Art Bell:  
 Yes.
