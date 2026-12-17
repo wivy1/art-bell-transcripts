@@ -1098,7 +1098,7 @@ In the terminal ward. These are 52 reports. She says that are available on publi
 All right, gentlemen, hold on right there. We are all of a sudden at the bottom of the hour. I have no idea how it occurs so quickly. Anybody wanting a copy of this program, it is a three-hour program, obviously, and you can get it by calling 1-800-917-4278. I'm getting a lot of requests for that already. 1-800-917-4278. A three-hour program on implants. Probably, no. I suspect the best ever done on the subject. I'm Art Bell. This is Coast to Coast AM.
 
 [01:37:51] Ross Mitchell:  
-From the kingdom of Nye, Coast to Coast AM continues with Art Bell.
+From the Kingdom of Nye, Coast to Coast AM continues with Art Bell.
 
 [01:37:56] Art Bell:  
 I'm curious. There are UFO conferences all over the country. They give lectures. They have guests. I would think that from those who show up with videos from Mexico, those people who show up with their various stories of this and that, that the two of you would be absolutely invited every time, because of the hard evidence aspect of the work you have done. Where do you fit in?
