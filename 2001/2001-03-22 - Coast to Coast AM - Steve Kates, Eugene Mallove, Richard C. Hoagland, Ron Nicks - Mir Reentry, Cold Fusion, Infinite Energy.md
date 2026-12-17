@@ -20,10 +20,10 @@ That is correct.
 I was watching, as you were, on CNN. Was there anything at all anomalous about the fall of Mir, or was it sort of well within what they thought it was going to be?
 
 [00:04:12] Steve Kates:  
-Well, actually, Art, it seems like it happened a little sooner than they actually predicted. And looking at some of the feeds, as we all were, I'm sure, with CNN and some of the other networks, it appears that those lucky people on the island nation of Fiji, some of the eyewitness accounts coming in, describe fingers of material moving across the horizon at great speed, making sonic booms-the envy of the whole world. If you're fascinated by this stuff, with the science of astronomy and space science, but the end of Mir is here, and I just got off the telephone just before we went on the air with the folks at the U.S. Space Command, and they're going to have a confirmation very shortly from some of their ground telemetry stations as to the exact end of Mir for the final confirmation.
+Well, actually, Art, it seems like it happened a little sooner than they actually predicted. And looking at some of the feeds, as we all were, I'm sure, with CNN and some of the other networks, it appears that those lucky people on the island nation of Fiji, some of the eyewitness accounts coming in, described fingers of material moving across the horizon at great speed, making sonic booms. The envy of the whole world if you're fascinated by this stuff, with the science of astronomy and space science. But the end of Mir is here, and I just got off the telephone just before we went on the air with the folks at the U.S. Space Command, and they're going to have a confirmation very shortly from some of their ground telemetry stations as to the exact end of Mir for the final confirmation.
 
 [00:04:56] Art Bell:  
-You mean so there is some possibility they could get up and say, "Well, we thought it was down, but it's still there's still part of it in orbit or something."
+You mean so there is some possibility they could get up and say, "Well, we thought it was down, but it's still… there's still part of it in orbit or something"?
 
 [00:05:03] Steve Kates:  
 Well, maybe some pieces that have not struck the ocean at this point in time. But Art, can you imagine just being down there? I mean, I was trying myself to get a small group of people together, but logistics aside, it just wasn't going to work. But it's an amazing sight, you know. As Doctor Sky goes around the country talking about these kind of things, the basic premise here is, as you promote, you know, all the time in your time on the air, looking to the skies. I mean, there's so much that people can see, and up on our website, just for all the world to know, which of course is linked directly right off of your site, we have shot with Keith Rowland's help a wonderful video of a passage of Mir just about two weeks ago over Phoenix. So if you never got to see it, you can download this interesting video.
@@ -41,7 +41,7 @@ All right. Did you happen to see the discussion of the two cosmonauts on CNN?
 I just did.
 
 [00:05:58] Art Bell:  
-Yeah. Yeah, they were talking about maybe see you on Mir-2.
+Yeah. Yeah, they were talking about maybe, "See you on Mir-2."
 
 [00:06:02] Steve Kates:  
 Yeah, what's that all about?
@@ -65,7 +65,7 @@ Ah, that's good. That's good.
 Well, it appears that they may be, you know, putting their efforts toward this International Space Station of sorts. But I wonder about that, Art. I'm going to be checking that out in great detail over the next couple of weeks myself.
 
 [00:06:39] Art Bell:  
-The see you on Mir-2 business.
+The "see you on Mir-2" business.
 
 [00:06:41] Steve Kates:  
 Yes.
@@ -203,10 +203,10 @@ Well, I was told that for those who stayed on Mir, it was like a course in terro
 Oh, absolutely. A lot of emergencies, and they were banging on stuff.
 
 [00:19:01] Art Bell:  
-And I guess they had a real time with it. Even, is a lot of cosmonauts and even our astronauts complained about Mir. Either, but now she's gone, so we can all be, I guess, nostalgic.
+And I guess they had a real time with it. Even… a lot of cosmonauts and even our astronauts complained about Mir. But now she's gone, so we can all be, I guess, nostalgic.
 
 [00:19:11] Steve Kates:  
-Yes, it's sad. I mean, that's my answer. I mean, I think it's sad that we've lost the spacecraft, but the new era, as I call it, begins. We have astronaut Tito hopefully going up to the International Space Station soon. Though to the objections of the folks, some of the folks at NASA, obviously money is what helps provide that entrance or admittance to the park, so to speak. But I think it's a step in the right direction, and I think we're going to have lots of neat stuff. So I can just encourage all the listeners to always stay in touch with the program and how to find these objects in the nighttime sky, Art. Because there's a whole bunch of stuff coming up, and we've just begun.
+Yes, it's sad. I mean, that's my answer. I mean, I think it's sad that we've lost the spacecraft, but the new era, as I call it, begins. We have astronaut Tito hopefully going up to the International Space Station soon, though to the objections of the folks, some of the folks at NASA. Obviously, money is what helps provide that entrance or admittance to the park, so to speak. But I think it's a step in the right direction, and I think we're going to have lots of neat stuff. So I can just encourage all the listeners to always stay in touch with the program and how to find these objects in the nighttime sky, Art. Because there's a whole bunch of stuff coming up, and we've just begun.
 
 [00:19:49] Art Bell:  
 All right. Well, listen, Doctor Sky, we will use you again as needed. I guess I really appreciate your appearing on the program.
