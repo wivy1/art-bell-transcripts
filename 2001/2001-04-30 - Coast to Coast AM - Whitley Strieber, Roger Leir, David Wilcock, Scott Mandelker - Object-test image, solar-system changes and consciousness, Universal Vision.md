@@ -230,7 +230,7 @@ Yes, I certainly, having studied them extensively, I do know.
 So we've got a couple really weird things here. There's no question about that. Anyway, so if you were to project this, what would it be? Is there any way to know at all how big it would be, for example? Is it just a little tiny piece from something giant, or in fact- hold on to that, if you would, please. Hold on to your answers, and we'll get- we'll pick that up after the bottom of the hour. Whitley Strieber, Dr. Roger Leir, and they've got something out of this world. The isotopes tell the story. The question is, I wonder what it was part of and what we're going to do with it.
 
 [00:21:50] Ross Mitchell:  
-Wanna take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:22:25] Art Bell:  
 Well, one of two things is happening right now on the Weakest Link contest: either Rick Gilmour is marshaling his evil forces back in Cleveland, or a lot of you are voting the wrong way. Now listen to me very carefully, will you? When you go up there to vote, the way you vote for me is by voting for Rick Gilmour. That's how it works. You see, we're trying to determine here who's the weakest link. So vote the right way. Consider your vote very carefully. Remember what happened with the chads and all the rest of that. Well, let's be careful out there. Remember, when you go to my website and you go to this Weakest Link thing, you're voting for Rick Gilmour in order that I not be the weakest link. In order that he be the weakest link. Got to get it straight. It's very important that you get it straight. Either that or Gilmour is really marshaling some evil forces out there. I have no way to know which it is. Anyway, my own evil forces, Dr. Roger Leir and Whitley Strieber, will be right back. And we'll let that sound usher in Dr. Roger Leir and Whitley Strieber. By the way, Dreamland, Whitley's Dreamland, has moved from Sunday to Saturday, its new home. And so tell your radio stations, or, radio stations, please take note. One way or the other, gentlemen, welcome back. So now we're talking about what this thing might be part of, or what we imagine it might be part of, or its overall size, or lots of stuff. So more.
@@ -617,7 +617,7 @@ Take care, Art.
 Yes. Good night. All right. Coming up shortly, we've got- well, we've got a hell of a show. Dr. Scott Mandelker and David Wilcock coming up next.
 
 [00:43:09] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295, and to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295, and to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:43:45] Art Bell:  
 It certainly is. I'd like to welcome everybody in because we're going to be talking about an entire- well, the title is The Time of Global Shift. That sounds pretty serious, doesn't it? With Dr. Scott Mandelker and David Wilcock. David was on most recently talking about the sun with us. You may recall that for an hour, and now we've scheduled a whole show. But this one's going to be pretty serious stuff: The Time of Global Shift. That's coming right up. But first, this is very important. Listen to me very, very carefully, and I mean listen to me very carefully. It's important that you listen carefully because some of you are not. Here's the deal: WTAM, the monster radio station in Cleveland, has started a Weakest Link contest, and it's been going on, unbeknownst to me, certainly, for about, oh, I guess, a 10 or 12 days or something like that, quite a while. And they have taken all their radio personalities, national and local, and thrown them into this contest called The Weakest Link. And under the category of "Goodbye," we have already lost Rush Limbaugh, Dr. Laura, Kim Mihalik, Dr. Natasha, Mike Trivisonno, I think Kevin Keane, Bill Wills, John Webster, Casey Coleman, Paul Harvey, all voted off. And I found out only today that I am in the final round against a local personality there named Rick Gilmour. So I need your vote. I need it now, and you've got to cast it the right way. It's really important. What you do is you go to my website `www.artbell.com`. Go to the What's New. You know, it's- you know, it's right there. Let's see. How do you do it? You go to What's New. It'll say, "Art Trying to Win Weakest Link Contest." Click on that. That will take you to an explanation of this. Now it's very important to understand that in order to vote for me, you have to vote. Ah, you have to vote for Rick Gilmour. You have to vote for Rick Gilmour as the weakest link. Therefore, you vote for me. Some of you are mixing this up. Ah, plus the fact that the evil Gilmour will marshal his evil forces later in the day and try and overtake me. So during the overnight hours, we must do as much as we can. So in order to defeat the evil Gilmour and his forces, you must go to my website, click on What's New, and follow the link over. And remember, again, let me say this one more time with emphasis: a vote for Rick Gilmour is really a vote for me, because you're voting him the weakest link. Do not go there and vote for me. Shh. Remember, a saucer in every pot. That's my campaign promise. Anyway, all of that's there, and a lot more on the website. And thanks, Keith. Yes, I found my- you should see my webcam picture. Every now and then, I'll go there, ready to put up a webcam picture, and I go there and I go, "What?" Obviously Keith, on his way to California, as a gesture of last- as he left, put up this. I have no idea where he got it, but it's on my webcam right now. All right, in a moment we begin talking about The Time of Global Shift. Now, we have two guests coming up. Dr. Scott Mandelker has an M.A. in counseling, a Ph.D. in East-West psychology, and over 20 years' experience in Buddhism and Eastern religion. He is the author of two books, From Elsewhere in 1995, and Universal Vision in 2000, has spoken at UFO and New Age expos throughout the U.S., Japan, and Israel. Has appeared on over 75 radio and TV shows. Wow! Has done spiritual counseling for the last 10 years. Has a website that we've got a link to right now on my website. Is project director for a multimedia seminar entitled "The Time of Global Shift," which will be held in a number of cities across the country, including Chicago this coming May, Boulder, Colorado this coming June. Mr. David Wilcock is a specialist in theoretical science and the interfaces between metaphysics and the new paradigms of matter and universal energy. He is the author of several books, including Wanderer Awakening, and The Shift of the Ages. He lectures throughout the USA, has appeared on international talk radio, and his work has been featured in several magazine articles and referenced in frontier scientific publications. Just earlier tonight, his new book Convergence III has been posted free of charge on his website. Wow, that's `ascension2000.com`, and we have a link on my website, and of course the good doctor's website is `www.universal-vision.com`. We also have a link, so all of these are on my website. Anyway, in celebration of this broadcast, he's put a book up there free of charge for you. His new book involves a completely new view of quantum mechanics, anomalous Earth and solar phenomena, and planetary and galactic energy systems. Mr. Wilcock is also the research director for the Time of Global Shift seminar tour. Tonight, Dr. Mandelker and Mr. Wilcock will discuss their upcoming multimedia seminar tour entitled The Time of Global Shift. They suggest the quickening, which we have talked about so much on this program, is not just occurring with the Earth and Sun. Similar energetic changes, luminous and magnetic anomalies, are occurring all throughout the solar system. They will also argue that the movement of the solar system is what is driving these changes. As we are now breaking through into a more energetic area of the galaxy, tonight we'll find out what they think the scientific and spiritual implications of this event will be for humanity, and learn about the connection of this event to ancient prophecies, modern UFO visitations, and the phenomenon of ET souls. Here they are, and let's see if we can learn to recognize their voices. Dr. Scott Mandelker, first.
@@ -905,7 +905,7 @@ The body would fail due to electrical incompatibility.
 Yeah, poof. All right, gentlemen, hold on. We're at the bottom of the hour. You pointed out we have lots of time. I'm Art Bell, and this is Coast to Coast AM.
 
 [01:03:34] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:04:09] Art Bell:  
 Come on now, I need your help on this vote. It's obvious the evil Gilmour forces are marshaling themselves, and it's going to be close. It's the Weakest Link contest. WTAM. We've got a link up on my website now. Here's a little hint that I should have given you earlier. Do not use Netscape. You'll never get in. Use Internet Explorer. For some reason, Internet Explorer gets into their site just fine, and Netscape doesn't. So, use Internet Explorer. And remember, please remember, in order to vote for me, you actually have to vote for Rick Gilmour. You're voting for who you think the weakest link is. So you're not casting your vote for me unless you vote for him. And a lot of people getting it wrong, and it's benefiting Rick. So get it straight, everybody. Vote for Rick Gilmour as the weakest link, and in doing so, you vote for me. As long as you understand that, go to my website at `www.artbell.com`, and go to What's New. You'll see that there as the first link at the very top. All right, my guests, Doctor Scott Mandelker and David Wilcock, will be right back. Well, speaking of hamburger, that's apparently what we're going to become before we get to the better times. I just wanted to establish that fact. Gentlemen, welcome back.
@@ -1010,7 +1010,7 @@ I read his book Adventures Out of Body.
 Yes.
 
 [01:10:56] David Wilcock:  
-And the techniques that he gave directly precipitated the out of body state. And like you said, Art, it's- I find it's actually easier to do the quick flash method, where you just pop into a new zone, than it is to try to, like, get on up out of your body and, like, actually experience yourself sort of peeling away from your body. What I find is the easier way is if you can get yourself to a very, very deep state of meditation, and then in that moment strongly visualize a particular location. Then, if you can start it as just like there's a periscope in front of you and you're opening it up slowly like an aperture-
+And the techniques that he gave directly precipitated the out-of-body state. And like you said, Art, it's- I find it's actually easier to do the quick flash method, where you just pop into a new zone, than it is to try to, like, get on up out of your body and, like, actually experience yourself sort of peeling away from your body. What I find is the easier way is if you can get yourself to a very, very deep state of meditation, and then in that moment strongly visualize a particular location. Then, if you can start it as just like there's a periscope in front of you and you're opening it up slowly like an aperture-
 
 [01:11:39] Art Bell:  
 Yes.
@@ -1241,7 +1241,7 @@ Yes.
 Holy smokes! So, 10 minutes- gentlemen, hold on. We're going to pick up on that exact point when we get back. Remember, we were talking about time the other day? Time- 10 minutes gone, uniformly from all the clocks and all the watches in the airplane. Oh my! I'm Art Bell.
 
 [01:24:53] Ross Mitchell:  
-Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:25:28] Art Bell:  
 You know, I've been thinking about the space tourist, Mr. Tito. I think he's a wise man. I have no idea how rich he is, but if you had $40 million, what's $20 million to go to space? Never going to happen to anybody else, right? Not another civilian. And so, what's $20 million of your money? How much money can anybody use? Period. How much can they use? So, what's $20 million? What the hell? Why not? I think Tito's right on the money. Glad, glad the Russians did it. Now, one more item, and that is the Weakest Link voting. I need your help here, folks. I need your help. Remember, I had forgotten to say use Internet Explorer. It's very important you use Internet Explorer as your browser to go over there. What you do is get Internet Explorer. Go to my website at `www.artbell.com`, and there you will see under What's New the link to the whole Weakest Link thing. And what you've got to remember in all this is that the evil Rick Gilmour is the one you've got to vote for as the weakest link. Do not vote for me; vote for Rick Gilmour. And when you do that, you help me. It's the whole concept of Weakest Link. Now, ten others have already gone down, and I just found out today that I'm in the finals. I didn't even know this whole contest was going on. I mean, they've got a whole section at the bottom where it says "Goodbye," and under "Goodbye," they've got 10 other people that have already, you know, like Rush and Laura, have already bit the dust. So you can help me out by going to my website under What's New and just follow the link over and vote for Rick Gilmour. He's got- he's certainly marshaling his evil minions to go over there and try and tamper with this vote. Well, I mean, that's the wrong word. That's not fair. He's not tampering. He's just encouraging his evil minions to vote for me. So I'm encouraging all of my highly evolved minions to vote for the evil Rick Gilmour. Anyway, that's it. In a moment, we will return. Ten minutes. Ten minutes. Boy, we have talked about time so many times. How many times on this program have we discussed this, and timeline slips and all kinds of things? And here we've got a National Airlines airliner that goes through the Bermuda Triangle, and then there's a 10-minute differential on all the clocks and watches when they land. Incredible. All right, back now to my guests, my esteemed guests. What a program this already is. Dr. Scott Mandelker and David Wilcock. Gentlemen, Welcome back. Thank you. 10 minutes of difference on all the watches and all the timekeeping instruments in the aircraft?
@@ -1469,7 +1469,7 @@ Yeah.
 All right, and endeavor. All right, gentlemen, hold on. We'll be right back to you. You know, I didn't have as many figures when I wrote The Quickening as David just rattled off to you, but I didn't need them to know. And I'm sure that for most of you, you can feel it down deep inside, in your gut. You know it's happening. We all know. This is Coast to Coast AM.
 
 [01:45:44] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:46:51] Art Bell:  
 Indeed, I do, and that's where my voters are. Don't forget, if you want to vote in this, you have to vote for Rick Gilmour. A Rick for Rick- for the evil Rick Gilmour and his minions- is a vote for me. Well, this is obviously incredible stuff. My guests are Doctor Scott Mandelker and David Wilcock, and together they are making a case in the physical and the metaphysical for the change we're about to go through, called The Time of Global Shift. It grows closer. Gentlemen, welcome back. As you would like to take it from here.
@@ -1673,7 +1673,7 @@ That's just one entire subject, which is that- and I talk- we talk about this in
 I know about that one. All right, hold on, both of you. We are at the top of the hour. I'm Art Bell. Good morning.
 
 [02:06:44] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:07:47] Art Bell:  
 Remember, use Internet Explorer. That's the browser you want to use. Go to my website, go to What's New, and follow directions very carefully and get in on the voting. It'll be going on, incidentally, all day long today. I'm sure that Rick Gilmour will be mustering his evil minions to try and catch up and surpass me. And remember, a vote for Rick is a vote for me. That's the way it works. You've got to be very careful how you vote. Incidentally, have you ever listened to- have you ever really listened to the beginning of this song? Scientists are now saying that the Big Bang theory appears to be absolutely the way they're suggesting it happened. Listen carefully. Once again, everybody, my guests- an incredible program, if you've been following, and I hope you have- Dr. Scott Mandelker and David Wilcock. Gentlemen, welcome back.
@@ -1877,10 +1877,10 @@ I mean, honestly, I mean, you know, I've read dozens of channeled books and met 
 Hear, hear. Gentlemen, hold on. We'll pick up right there when we get back. Yeah, would be so easy to do. I'm Art Bell one minute, the next minute I'm Ra Ra. Look out! It's gonna all change within the year. Write it down. So it is written, so it shall be. I'm Art Bell, and this is Coast to Coast AM.
 
 [02:27:44] Ross Mitchell:  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:28:19] Art Bell:  
-Well, these two opened up the subject of time travel, and so I'm going to ask a question in that area. I think once you open the door, you're allowed to walk in. We'll see what they have to say. Time travel and time shifting. All right. Well, I don't want this to take anybody off track. My guests are Dr. Scott Mandelker, who's taking the metaphysical side of it, and David Wilcock, who's taking the scientific side of our discussion about global shift, the Time of Global Shift. And this may be a cog in the wheel. I don't mean it to be that. But you did mention you opened the door to time travel, and I think it's absolutely logical that if we survive long enough, if mankind survives, there will be time travel. There may be time travel now, and so therefore there is time travel now, assuming that some small percentage of humans survive, eventually time travel will be a reality, which means it is now, which also opens the possibility of the following: the manipulation of timelines for specific reasons, ET or human. Now I've been running into a lot of people lately. It's almost like the shadow person thing: people having memories, not very strong memories, but memories of things the way they are not now. In other words, as an example, the Germans won World War II. As an example, Mandela died in jail, didn't become free to run South Africa. Or I could go on and on on and on, historical things that people remember happened in a very different way. But they remember it not as a surface memory, but as a nagging memory. You know, damn it, it didn't happen that way. I remember it some other way. So if somebody is out there toying with events in time for some manipulative reason, we would expect to find what we're getting. Anybody? Anybody?
+Well, these two opened up the subject of time travel, and so I'm going to ask a question in that area. I think once you open the door, you're allowed to walk in. We'll see what they have to say. Time travel and time shifting. All right. Well, I don't want this to take anybody off track. My guests are Dr. Scott Mandelker, who's taking the metaphysical side of it, and David Wilcock, who's taking the scientific side of our discussion about global shift, The Time of Global Shift. And this may be a cog in the wheel. I don't mean it to be that. But you did mention you opened the door to time travel, and I think it's absolutely logical that if we survive long enough, if mankind survives, there will be time travel. There may be time travel now, and so therefore there is time travel now. Assuming that some small percentage of humans survive, eventually time travel will be a reality, which means it is now, which also opens the possibility of the following: the manipulation of timelines for specific reasons, ET or human. Now I've been running into a lot of people lately. It's almost like the shadow person thing: people having memories, not very strong memories, but memories of things the way they are not now. In other words, as an example, the Germans won World War II. As an example, Mandela died in jail, didn't become free to run South Africa. Or I could go on and on, on and on. Historical things that people remember happened in a very different way. But they remember it not as a surface memory, but as a nagging memory. You know, "Damn it, it didn't happen that way. I remember it some other way." So if somebody is out there toying with events in time for some manipulative reason, we would expect to find what we're getting. Anybody? Anybody?
 
 [02:30:26] David Wilcock:  
 Let me tackle that one.
@@ -1889,19 +1889,19 @@ Let me tackle that one.
 All right.
 
 [02:30:29] David Wilcock:  
-This ties in directly with the new slash ancient paradigm of hyperdimensional physics that is exposed in a wide berth of data, and that goes all the way back to the supposedly Atlantean vision of Hermes or Thoth-Hermes Trismegistus, which is the backbone, incidentally, of the Freemasonry. And in that vision, a dragon came before Thoth-Hermes, and the dragon called itself Poimandres, and it indicated that it was a symbol for the universal mind. Now, this dragon told Hermes, among other things, that the universe was composed of spheres of existence, and that there were eight spheres altogether. Now, the Hindus date themselves as being 18,000 years old in terms of the oldest scriptures, the Vedas, which are probably the oldest documents that we still have on Earth that we can read now. And in the Vedas, they describe Scott was mentioning earlier the chakra systems.
+This ties in directly with the new/ancient paradigm of hyperdimensional physics that is exposed in a wide berth of data, and that goes all the way back to the supposedly Atlantean vision of Hermes or Thoth-Hermes Trismegistus, which is the backbone, incidentally, of the Freemasonry. And in that vision, a dragon came before Thoth-Hermes, and the dragon called itself Poimandres, and it indicated that it was a symbol for the universal mind. Now, this dragon told Hermes, among other things, that the universe was composed of spheres of existence, and that there were eight spheres altogether. Now, the Hindus date themselves as being 18,000 years old in terms of the oldest scriptures, the Vedas, which are probably the oldest documents that we still have on Earth that we can read now. And in the Vedas, they describe- Scott was mentioning earlier the chakra systems.
 
 [02:31:49] Art Bell:  
-Yes,
+Yes.
 
 [02:31:50] David Wilcock:  
-They describe those chakra systems, and they indicate that the chakras, and this does tie in with time travel. I'm not making a tangent here. Believe me, the chakras actually correspond to levels of our being that actually are directly linked with those seven or eight planes of existence. So this sounds a little bit complex, but the idea is that if you were able to look at a person on the energetic or soul level, you would see their aura, and you would see that there are these seven centers where energy streams in and out. The esoteric teaching of the ancient Hindus is that we have a different energy body for each plane, and they all exist in potential right now. Bearing that in mind, they also indicated that the chakras are related to music, because if you play the white keys on a piano, you'll have an octave, and that's basically eight notes. You have eight chakras. There's seven, and then the next one begins the next octave. And in an octave, as far as the sound frequencies go, you could have an A that's 220 cycles per second. And if you double the number of cycles, and that's just air vibrating-that's all that a sound is-is the vibrations of air. You double that cycle from 220, it goes up to 440. That's the next octave. So it's a very simple definition.
+They describe those chakra systems, and they indicate that the chakras- and this does tie in with time travel, I'm not making a tangent here, believe me- the chakras actually correspond to levels of our being that actually are directly linked with those seven or eight planes of existence. So this sounds a little bit complex, but the idea is that if you were able to look at a person on the energetic or soul level, you would see their aura, and you would see that there are these seven centers where energy streams in and out. The esoteric teaching of the ancient Hindus is that we have a different energy body for each plane, and they all exist in potential right now. Bearing that in mind, they also indicated that the chakras are related to music, because if you play the white keys on a piano, you'll have an octave, and that's basically eight notes. You have eight chakras. There's seven, and then the next one begins the next octave. And in an octave, as far as the sound frequencies go, you could have an A that's 220 cycles per second. And if you double the number of cycles, and that's just air vibrating, that's all that a sound is, is the vibrations of air- if you double that cycle from 220, it goes up to 440. That's the next octave. So it's a very simple definition.
 
 [02:33:31] Art Bell:  
 But how are you getting from there to time? I'm still not sure.
 
 [02:33:34] David Wilcock:  
-Right. That's what I'm working up to. The Hindu also the Hindu faith also made the connection between sound, color vibrations, which Dale Pond has done a great job in Physics of Love and geometry. Okay, and Richard C. Hoagland always talks about the tetrahedron. My understanding is that the tetrahedron represents one plane of existence. Now, there's a different geometry for each plane, and there's something that Ra refers to as the spiraling line of light that connects the nodes or the tips of these geometries together. Now, this is how we get back to time travel. I'm going to give you a simplified explanation so that it's easier to visualize. Let's say that you have like seven strings, okay, and I'm talking just regular ordinary strings, and you lay them down on your kitchen table, and each one of those would represent a timeline,
+Right. That's what I'm working up to. The Hindu faith also made the connection between sound, color vibrations, which Dale Pond has done a great job in Physics of Love, and geometry. Okay, and Richard C. Hoagland always talks about the tetrahedron. My understanding is that the tetrahedron represents one plane of existence. Now, there's a different geometry for each plane, and there's something that Ra refers to as the spiraling line of light that connects the nodes or the tips of these geometries together. Now, this is how we get back to time travel. I'm going to give you a simplified explanation so that it's easier to visualize. Let's say that you have like seven strings, okay, and I'm talking just regular, ordinary strings, and you lay them down on your kitchen table, and each one of those would represent a timeline,
 
 [02:34:33] Art Bell:  
 Right?
@@ -1922,7 +1922,7 @@ Okay.
 Now, the idea here is that time is just as geometric as space. Time is actually something that has a structure, and that's where we get into the effect of geometry on financial markets, which we'll probably have to do in a different program or something.
 
 [02:35:19] Art Bell:  
-Indeed,
+Indeed.
 
 [02:35:20] David Wilcock:  
 But that's a fascinating, fascinating study.
@@ -1934,10 +1934,10 @@ Well, I guess my question is this: Are you suggesting that manipulation of event
 It is, and it isn't, and I'll explain why. I have to answer that question wishy-washy like that.
 
 [02:35:40] Art Bell:  
-Well, I don't know if I can. You can answer it that way if you want. I don't know if I can accept it. What I'm ultimately wanting to ask here is, you're talking about a time of global shift that's getting very close. If we wanted to change the outcome of that shift, travel and manipulation might be one way of doing it. If, on the other hand, time is a rubbery sort of resilient thing that is not going to really, in the long run, allow change, then I give up on my question.
+Well, I don't know if I can. You can answer it that way if you want. I don't know if I can accept it. What I'm ultimately wanting to ask here is, you're talking about a time of global shift that's getting very close. If we wanted to change the outcome of that shift, time travel and manipulation might be one way of doing it. If, on the other hand, time is a rubbery sort of resilient thing that is not going to really, in the long run, allow change, then I give up on my question.
 
 [02:36:18] David Wilcock:  
-You, you're actually-I've let-I laid out the perfect framework to answer your question. You're going to see how beautifully it's all going to pop together right now.
+You're actually- I've let- I laid out the perfect framework to answer your question. You're going to see how beautifully it's all going to pop together right now.
 
 [02:36:26] Art Bell:  
 All right.
@@ -1952,16 +1952,16 @@ Sure.
 Okay. And I want you to suggest to yourself that maybe if you have these seven strings and they've got knots in them along the way,
 
 [02:36:41] Art Bell:  
-Yes,
+Yes.
 
 [02:36:42] David Wilcock:  
 That you're going to have the knots tied every two inches on one length of string, and then you'll have another group of seven strings where you tie the knots together every three inches. You'll have another group of string where you tie the knots together every five inches. There are going to be certain points in the way that this time stream works where you tie together nodes from more than one string because they're both falling at the same point geometrically and time-wise. Now, here's the deal. Here's the deal. December 22, 2012, is the time that is like a black hole of timelines. It is a total implosion of the space-time matrix, as we now know it. All of the wires, all of the strings, they all are tied together on that one node. It is a point of singularity. It is a point that the Maya referred to as a point of no time. Okay. Now, what that means is that you can, to a certain degree or another, jump in on the timeline. If you're an extraterrestrial, multi-dimensional being,
 
 [02:37:58] Art Bell:  
-Yes,
+Yes.
 
 [02:37:59] David Wilcock:  
-You can jump in on the timeline, alter some events, and make a more positive outcome. And that's what I believe work like the Ra material is. That's what I believe these crop circles are. However, all you can do is steer the mass consciousness toward that node. When the node actually hits, you cannot turn it back. In other words, there's no way we're going to stop this. You can't change the fact. At least no one person could change the fact that we're seeing a 400% increase in earthquakes just since 1975.
+You can jump in on the timeline, alter some events, and make a more positive outcome. And that's what I believe work like the Ra Material is. That's what I believe these crop circles are. However, all you can do is steer the mass consciousness toward that node. When the node actually hits, you cannot turn it back. In other words, there's no way we're going to stop this. You can't change the fact- at least no one person could change the fact that we're seeing a 400% increase in earthquakes just since 1975.
 
 [02:38:39] Art Bell:  
 Right.
@@ -1973,52 +1973,52 @@ No one person could change a 500% increase in volcanism since 1875. No one perso
 Right.
 
 [02:38:50] David Wilcock:  
-The only thing we can do, as people who are trying to uplift humanity, and you're certainly doing a great job of it with this Coast to Coast AM radio program. The only thing we can really do is to try to draw out of people a higher degree of love and a higher degree of wisdom. And wisdom teaching and mystery teaching ties into everything that's on this program. In other words, when people hear about a mystery, when people hear about something that fascinates them, even if it really has nothing to do immediately with soul growth, it opens their mind to the possibility. Okay, maybe there is a ghost. Maybe there's more than just my physical body. Does my identity end with the boundary of my skin to the air around me?
+The only thing we can do, as people who are trying to uplift humanity- and you're certainly doing a great job of it with this Coast to Coast AM radio program- the only thing we can really do is to try to draw out of people a higher degree of love and a higher degree of wisdom. And wisdom teaching and mystery teaching ties into everything that's on this program. In other words, when people hear about a mystery, when people hear about something that fascinates them, even if it really has nothing to do immediately with soul growth, it opens their mind to the possibility, "Okay, maybe there is a ghost. Maybe there's more than just my physical body. Does my identity end with the boundary of my skin to the air around me?"
 
 [02:39:42] Art Bell:  
 Right.
 
 [02:39:43] David Wilcock:  
-Or am I more than my physical body? So when you get to that point, which is like the gravity well for timelines, the only thing that matters is how far somebody has come with their soul development. But at that point, you know, time is linear in the sense that when you hit that point, you can't turn back. This energy comes out of the sun, like kind of like the coronal mass ejection that missed us recently. You know, when the final one hits us, let's not forget that in 1989 we had one that was 300% less powerful than the one that just went by, and that deviated the Earth's magnetic field by eight degrees, and it collapsed the Canadian power grid.
+"Or am I more than my physical body?" So when you get to that point, which is like the gravity well for timelines, the only thing that matters is how far somebody has come with their soul development. But at that point, you know, time is linear in the sense that when you hit that point, you can't turn back. This energy comes out of the sun, kind of like the coronal mass ejection that missed us recently. You know, when the final one hits us, let's not forget that in 1989 we had one that was 300% less powerful than the one that just went by, and that deviated the Earth's magnetic field by eight degrees, and it collapsed the Canadian power grid.
 
 [02:40:25] Art Bell:  
-Yes,
+Yes.
 
 [02:40:26] David Wilcock:  
-Now that's also an energy of consciousness, and that's why when you have periods of high solar activity, you have some more mundane things that change, such as the degree of carbon-14 radiation in tree rings, the advance and decline of alpine glaciers, overall global temperatures. But you also have the advance and retreat of civilizations and the quality of civilizations and the economic caliber of civilizations. So, solar activity is consciousness activity. When the sun decides that the Earth is ready for this shift, it will allow the energy that it's moving into in the galaxy. And this is an elaborate, hyper-dimensional system that we're not going to have enough time to really explain, but the sun is going to allow that energy to enter into the time space and space time continuum, which is basically just what's around us in the solar system. At that moment, you will sort of dissolve into a place where there's no time, just like those people in that Bermuda Triangle vortex that I mentioned earlier tonight. They lost ten minutes. Okay, that's just like a little blip on this screen, but when that vortex opens up, all you've got is like what you claimed as a soul in terms of your overall vibration. Okay, because this is one of the biggest esoteric teachings that is mirrored both in the ancient stuff and in the modern reputable channel communications, and that is that, the more progress that you make towards aligning your own vibrations with those of the infinite, of the oneness of whatever you consider God to be, the more you can align your vibrations with that, the more that you will be capable of withstanding the energy of the universe, so that you can live in a higher plane. If you don't have, if you're, and this is not, it's there's no judgment here at all. That's so important for people to remember. It totally doesn't matter if you're a Buddhist, if you're a Hindu, if you're a Christian, if you're into Islam.
+Now that's also an energy of consciousness, and that's why when you have periods of high solar activity, you have some more mundane things that change, such as the degree of carbon-14 radiation in tree rings, the advance and decline of alpine glaciers, overall global temperatures. But you also have the advance and retreat of civilizations and the quality of civilizations and the economic caliber of civilizations. So, solar activity is consciousness activity. When the sun decides that the Earth is ready for this shift, it will allow the energy that it's moving into in the galaxy. And this is an elaborate hyperdimensional system that we're not going to have enough time to really explain, but the sun is going to allow that energy to enter into the time-space and space-time continuum, which is basically just what's around us in the solar system. At that moment, you will sort of dissolve into a place where there's no time, just like those people in that Bermuda Triangle vortex that I mentioned earlier tonight. They lost 10 minutes. Okay, that's just like a little blip on this screen, but when that vortex opens up, all you've got is like what you claimed as a soul in terms of your overall vibration. Okay, because this is one of the biggest esoteric teachings that is mirrored both in the ancient stuff and in the modern reputable channel communications, and that is that, the more progress that you make towards aligning your own vibrations with those of the infinite, of the oneness of whatever you consider God to be, the more you can align your vibrations with that, the more that you will be capable of withstanding the energy of the universe, so that you can live in a higher plane. If you don't have- if you're- and this is not- it's- there's no judgment here at all. That's so important for people to remember. It totally doesn't matter if you're a Buddhist, if you're a Hindu, if you're a Christian, if you're into Islam.
 
 [02:42:37] Art Bell:  
-Well, there is a judgment of kinds of sorts. Yes, there is.
+Well, there is a judgment of kinds, of sorts. Yes, there is.
 
 [02:42:41] David Wilcock:  
 I don't think so, Art. And the reason why I don't think so is that this is a purely energetic process. In other words, if you're not ready, then you'll go to a place that's better suited for you.
 
 [02:42:54] Art Bell:  
-Right,
+Right.
 
 [02:42:55] David Wilcock:  
-Scott. Do you want to say something on that?
+Scott, do you want to say something on that?
 
 [02:42:58] Scott Mandelker:  
 Well, maybe Art wants to say something.
 
 [02:43:01] Art Bell:  
-Well, it's a judgment of kinds. I mean, we're just playing with words here. If you're not ready, then you're not going to pass go. I'm trying to keep things simple for everybody.
+Well, it's a judgment of kinds. I mean, we're just playing with words here. If you're not ready, then you're not going to pass Go. I'm trying to keep things simple for everybody.
 
 [02:43:14] David Wilcock:  
-You'll definitely. It's not like your soul is annihilated. You will definitely, according to what Ra says, and we have no scientific way to prove this, but according to what Ra says, they have been, figuratively speaking, working their butt off to prepare another Earth.
+You'll definitely- it's not like your soul is annihilated. You will definitely, according to what Ra says, and we have no scientific way to prove this, but according to what Ra says, they have been, figuratively speaking, working their butt off to prepare another Earth.
 
 [02:43:29] Scott Mandelker:  
-Well, there's no judgment implied in the sense that all of us have free will to choose the way we want to live our life, what we believe, what we don't believe. But the link here is that consciousness is energy and interfaces with form and with body. And as consciousness develops, so too do our bodies develop, and so too does our energy field change. And the universe is sort of, in my view, quite an. It's non-moral. It's not saying right or wrong, good or bad. But there are requirements for evolution of souls to proceed with planets into their next dimension. The notion about time is that time and space are both relative matters, forms of matter actually, dependent on consciousness. And so there's the multi-dimensional universe of many dimensions all existing at the same time, as well as the multi-dimensional self. And that's why there can be a sort of experience of one's future or an experience of an alternate human history. Is that we're experiencing different levels of our own self and on the collective consciousness of Earth.
+Well, there's no judgment implied in the sense that all of us have free will to choose the way we want to live our life, what we believe, what we don't believe. But the link here is that consciousness is energy and interfaces with form and with body. And as consciousness develops, so too do our bodies develop, and so too does our energy field change. And the universe is sort of, in my view, quite an- it's non-moral. It's not saying right or wrong, good or bad. But there are requirements for evolution of souls to proceed with planets into their next dimension. The notion about time is that time and space are both relative matters, forms of matter, actually, dependent on consciousness. And so there's the multi-dimensional universe of many dimensions all existing at the same time, as well as the multi-dimensional self. And that's why there can be a sort of experience of one's future or an experience of an alternate human history, is that we're experiencing different levels of our own self and on the collective consciousness of Earth.
 
 [02:44:55] Art Bell:  
-All right, gentlemen. This time of global shift as it approaches, you've said around 2012 to 2013 at the outside. There is going to be an instantaneous change that you've described, but it seems to me that between now and then, there is also going to be a gigantic change. In other words, a lot are not going to even make it to that instant of judgment. Is the wrong word? Change, I guess, is a global shift. Whatever you want to call it, a lot are not going to make it to that because the exponentially increasing Earth changes are going to take an awful lot of people out twixt now and then.
+All right, gentlemen. This time of global shift, as it approaches- you've said around 2012 to 2013 at the outside- there is going to be an instantaneous change that you've described, but it seems to me that between now and then, there is also going to be a gigantic change. In other words, a lot are not going to even make it to that instant of- "judgment" is the wrong word- change, I guess, is a global shift, whatever you want to call it. A lot are not going to make it to that because the exponentially increasing Earth changes are going to take an awful lot of people out twixt now and then.
 
 [02:45:35] Scott Mandelker:  
-Yes, I think that that may happen. I mean, you know, in when you get into the metaphysical community, there have been, like Cayce, made certain predictions that haven't come true.
+Yes, I think that that may happen. I mean, you know, when you get into the metaphysical community, there have been- like, Cayce made certain predictions that haven't come true.
 
 [02:45:46] Art Bell:  
-But what do you mean may happen? It is happening.
+But what do you mean, "may happen"? It is happening.
 
 [02:45:49] Scott Mandelker:  
 No, I'm just saying that the severity of Earth changes up to the present is less than was predicted in the last 20 years.
@@ -2027,7 +2027,7 @@ No, I'm just saying that the severity of Earth changes up to the present is less
 Although, if you listen to what David had to say earlier, we're not doing all that bad either in terms of the exponential change.
 
 [02:46:07] Scott Mandelker:  
-Well, I mean you know I'm very sympathetic to the view that there will be tremendous physical upheaval in the next 10 years. I mean I really think that's quite possible and likely, and I agree. You know it's hard to say how many people will be in their physical bodies 10 years from now. In terms of the relationship between gradual upgrade and instantaneous transformation.
+Well, I mean, you know, I'm very sympathetic to the view that there will be tremendous physical upheaval in the next 10 years. I mean, I really think that's quite possible and likely, and I agree. You know it's hard to say how many people will be in their physical bodies 10 years from now. In terms of the relationship between gradual upgrade and instantaneous transformation-
 
 [02:46:32] Art Bell:  
 Yes.
@@ -2039,7 +2039,7 @@ To me, it's very much like adding energy to the orbiting electrons in an atom. T
 That happens when they absorb photons, which is light.
 
 [02:47:03] Scott Mandelker:  
-Yeah, and that's exactly what's happening now on the Earth, meaning that the planet is itself absorbing a continually higher intensity or frequency of energy, and that's why we see all sorts of changes happening in society, as well as the you know individuals, you know losing it as well as sort of getting it together.
+Yeah, and that's exactly what's happening now on the Earth, meaning that the planet is itself absorbing a continually higher intensity or frequency of energy, and that's why we see all sorts of changes happening in society, as well as the, you know, individuals, you know, losing it as well as sort of getting it together.
 
 [02:47:24] Art Bell:  
 Well, some finding it and some losing it. Both aspects in society right now increasing.
@@ -2048,61 +2048,61 @@ Well, some finding it and some losing it. Both aspects in society right now incr
 True.
 
 [02:47:31] Art Bell:  
-All right, gentlemen, hold on. You're good for the final hour.
+All right, gentlemen, hold on. You're good for the final hour?
 
 [02:47:33] David Wilcock:  
 Yes.
 
 [02:47:34] Art Bell:  
-All right. I'll begin to pay attention to the fast blast questions in the final hour. I'm Art Bell. This is Coast to Coast AM.
+All right. I'll begin to pay attention to the Fast Blast questions in the final hour. I'm Art Bell. This is Coast to Coast AM.
 
 [02:48:52] Ross Mitchell:  
-Wanna take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The Wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:49:27] Art Bell:  
-It certainly is. Dr. Scott Mandelker and David Wilcock are my guests, and we're talking about something pretty big-the Time of Global Shift. All right. Some of this, gentlemen, in the last hour or so, has been pretty complicated stuff. If I can, I want to let some people ask questions, and let's do that through fast blast. One question is from Bob in Los Angeles. The grid points that you talked about-are they the same things that others know as ley lines?
+It certainly is. Dr. Scott Mandelker and David Wilcock are my guests, and we're talking about something pretty big, The Time of Global Shift. Not only pretty big, but pretty soon, and we'll be right back. All right. Some of this, gentlemen, in the last hour or so, has been pretty complicated stuff. If I can, I want to let some people ask questions, and let's do that through Fast Blast. One question is from Bob in Los Angeles: "The grid points that you talked about- are they the same things that others know as ley lines?"
 
 [02:50:03] David Wilcock:  
-Oh, absolutely. Various cultures all throughout time have been able to see these psychically. The Polynesians call them te lapa, or lines of light. The Aborigines call them dream paths. The Chinese call them dragon lines or chi lines, and of course the Indo-European cultures have been known to call them ley lines. It's all one and the same thing, and these are actually physically, tangibly visible if you have the ability to see with the higher self. So yes, the answer is yes.
+Oh, absolutely. Various cultures all throughout time have been able to see these psychically. The Polynesians call them te lapa, or lines of light. The Aborigines call them dream paths. The Chinese call them dragon lines or chi lines, and, of course, the Indo-European cultures have been known to call them ley lines. It's all one and the same thing, and these are actually physically, tangibly visible if you have the ability to see with the higher self. So yes, the answer is yes.
 
 [02:50:44] Art Bell:  
-All right. If someone can manipulate time and consciousness, should we be worried about someone manipulating it for evil as well as good? In other words, we are made up, as you pointed out earlier, of evolved and the not so evolved. If the not so evolved were to get a technology which we, in all of the world's history, the unevolved have been able to get hold of the same kind of technology the evolved have.
+All right. If someone can manipulate time and consciousness, should we be worried about someone manipulating it for evil as well as good? In other words, we are made up, as you pointed out earlier, of evolved and the not-so-evolved. If the not-so-evolved were to get a technology which we- in all of the world's history, the unevolved have been able to get hold of the same kind of technology the evolved have.
 
 [02:51:20] Scott Mandelker:  
-Let me just, yeah, let me answer that. Maybe David, you could say something.
+Let me just- yeah, let me answer that. Maybe, David, you could say something.
 
 [02:51:23] David Wilcock:  
 Yeah, we can both tackle this one.
 
 [02:51:25] Scott Mandelker:  
-You know, my view of humanity on Earth is like children in the playroom of a large mansion. The children in the playroom, some of them are kind, some of them are mean. However, this drama is only occurring in one particular room of the mansion, because of the law of free will, those beings who could intervene to stop evil or stop negativity, you know, like all the wars of the last century, are actually restrained by their adherence to letting the children play or create havoc among themselves. However, they won't let the children burn down the mansion, and so the scope of negative interference or manipulation in human affairs, terms of time manipulation or anything like that, or you know, sending in evil forces and all of that, it's restrained very significantly by those beings who are actually at levels of consciousness even far beyond the grays or all of the negative groups that we've heard about, and so so
+You know, my view of humanity on Earth is like children in the playroom of a large mansion. The children in the playroom, some of them are kind, some of them are mean. However, this drama is only occurring in one particular room of the mansion. Because of the law of free will, those beings who could intervene to stop evil or stop negativity, you know, like all the wars of the last century, are actually restrained by their adherence to letting the children play or create havoc among themselves. However, they won't let the children burn down the mansion, and so the scope of negative interference or manipulation in human affairs, in terms of time manipulation or anything like that, or, you know, sending in evil forces and all of that, it's restrained very significantly by those beings who are actually at levels of consciousness even far beyond the grays or all of the negative groups that we've heard about.
 
 [02:52:38] Art Bell:  
-The evolved prevail.
+And so the evolved prevail.
 
 [02:52:40] Scott Mandelker:  
-Yeah, the universe. You know, the thing is that negativity or the service to self path exists actually only within a limited range of dimensional points in this octave or in this sphere of evolution for souls. And there are beings far beyond those negative groups who oversee the whole process. And so people have asked me, well, you know, what about the possibility of humanity negative forces annihilating the planet?
+Yeah, the universe- you know, the thing is that negativity or the service-to-self path exists actually only within a limited range of dimensional points in this octave or in this sphere of evolution for souls. And there are beings far beyond those negative groups who oversee the whole process. And so people have asked me, "Well, you know, what about the possibility of humanity- negative forces annihilating the planet?"
 
 [02:53:08] Art Bell:  
 Yes. Oh yes.
 
 [02:53:09] Scott Mandelker:  
-The notion of Maldek.
+The notion of Maldek-
 
 [02:53:10] Art Bell:  
 Yes.
 
 [02:53:11] Scott Mandelker:  
-Being a planet that became the asteroid belt, and again, I think you know they'll let the kids destroy the playground, but they won't let them burn down the house or the neighborhood.
+Being a planet that became the asteroid belt, and again, I think, you know, they'll let the kids destroy the playground, but they won't let them burn down the house or the neighborhood.
 
 [02:53:21] Art Bell:  
-All right,
+All right.
 
 [02:53:22] Scott Mandelker:  
 And so I don't think it'll happen.
 
 [02:53:23] Art Bell:  
-All right,
+All right.
 
 [02:53:25] David Wilcock:  
 Can I say a little bit on that?
@@ -2111,7 +2111,7 @@ Can I say a little bit on that?
 You may.
 
 [02:53:28] David Wilcock:  
-As far as I understand the teachings of Ra, and I've been studying them on pretty much a daily basis since 1996, there is a certain degree of infringement that can occur on a person from negative forces. But I want to make a very very clear point about that. And Scott alluded to this quite directly. The way that the universe is set up, the way these laws function, is that there's a primary law which supersedes all the others, and that law is the law of free will. In fact, Ra says that in the beginning there was only this one consciousness, which we would call God or an ultimate being, and the free will was what allowed there to be the choice to separate, to break up into what we now call galaxies and stars and planets, and then eventually those planets to sprout life like we have. That's sort of the chain of evolution from the top to the bottom, so to speak. Now, here's the thing: free will is, although it's difficult to explain scientifically, free will is an inviolate law, and there are very complex procedures through which these higher-dimensional beings who sort of oversee the playground and the mansion guard against the infringement of free will. But here's the rub. Here's the Catch-22, or if you want to use another numerical metaphor, the $64,000 question. That is, if you make a free will decision to do something that's going to hurt someone else, to do something that is service to self, which, as far as I understand it, is manipulative behavior, controlling behavior. You invite a negative influence to give you a reflection, a mirror reflection,
+As far as I understand the teachings of Ra, and I've been studying them on pretty much a daily basis since 1996, there is a certain degree of infringement that can occur on a person from negative forces. But I want to make a very, very clear point about that. And Scott alluded to this quite directly. The way that the universe is set up, the way these laws function, is that there's a primary law which supersedes all the others, and that law is the law of free will. In fact, Ra says that in the beginning there was only this one consciousness, which we would call God or an ultimate being, and the free will was what allowed there to be the choice to separate, to break up into what we now call galaxies and stars and planets, and then eventually those planets to sprout life like we have. That's sort of the chain of evolution from the top to the bottom, so to speak. Now, here's the thing: free will is- although it's difficult to explain scientifically- free will is an inviolate law, and there are very complex procedures through which these higher-dimensional beings who sort of oversee the playground and the mansion guard against the infringement of free will. But here's the rub. Here's the Catch-22, or if you want to use another numerical metaphor, the $64,000 question. That is, if you make a free-will decision to do something that's going to hurt someone else, to do something that is service to self, which, as far as I understand it, is manipulative behavior, controlling behavior, you invite a negative influence to give you a reflection, a mirror reflection,
 
 [02:55:30] Art Bell:  
 Right?
@@ -2120,16 +2120,16 @@ Right?
 Of your own actions.
 
 [02:55:32] Art Bell:  
-All right, all right. Then here's where Sherman's question from Cupertino, California, fits in. He says your guests seem to have omitted a creator in their thinking. Yet they mention free will. Where does that come from? The Ra dude.
+All right, all right. Then here's where Sherman's question from Cupertino, California, fits in. He says, "Your guests seem to have omitted a creator in their thinking. Yet they mention free will. Where does that come from? The Ra dude?"
 
 [02:55:47] Scott Mandelker:  
 The Ra dude.
 
 [02:55:49] Art Bell:  
-The Ra dude. Yes. They hear you talk about consciousness and one oneness, but they don't. They're not connecting this to any discussion of a creator.
+The Ra dude. Yes. They hear you talk about consciousness and one- oneness, but they don't- they're not connecting this to any discussion of a creator.
 
 [02:56:02] Scott Mandelker:  
-Yeah, I mean, you know, in that big metaphysics, my understanding is that the whole creation is the body of the creator, and the laws are basically the patterns of mind of the Creator, so the Creator and the creation are one, and ultimately all is an expression of the one infinite Creator. So, yeah, I mean, I, you know, I definitely have a view that there's a Creator, and I think David would agree. But that Creator is all things, and it's just a matter of consciousness developing to the extent that it's aware more more and more of the infinite scope of that Creator or the self, the self and the Creator are ultimately one.
+Yeah, I mean, you know, in that big metaphysics, my understanding is that the whole creation is the body of the creator, and the laws are basically the patterns of mind of the Creator, so the Creator and the creation are one, and ultimately all is an expression of the one infinite Creator. So, yeah, I mean, I, you know, I definitely have a view that there's a Creator, and I think David would agree. But that Creator is all things, and it's just a matter of consciousness developing to the extent that it's aware more and more of the infinite scope of that Creator or the self. The self and the Creator are ultimately one.
 
 [02:56:46] David Wilcock:  
 I'd like to just tell everybody who's listening that our goal here is to try not to sound evangelical. This has very much been talked about by fundamentalist Christians and by other very sectarian belief structures, and Art, you know, just last week when you had James Van Praagh on, I heard you say you're not so sure about the Christian God, and you were just being frank.
@@ -2138,16 +2138,16 @@ I'd like to just tell everybody who's listening that our goal here is to try not
 Yes.
 
 [02:57:13] David Wilcock:  
-Okay. I think that the whole concept of heaven and hell is highly distorted. I think that the average conception of God is very anthropomorphic, meaning very human centered. My understanding is that the true nature of the creation can be expressed in the physics, and that is the fact that if you look at the visible structure of the universe, we have evidence now, very strong evidence, that the whole universe is like a gigantic galaxy. That there's these super clusters of galaxies that are structured in these gigantic arms, and the whole universe is one giant galaxy. Now that same structure can be harmonically subdivided all the way down to the quantum level. That's what my book talks about: the energy field around a planet, the energy field around our solar system, the energy fields that make up the atoms. They all have the same structure, and that shows us unity. That shows us the presence of God is everywhere in everything.
+Okay. I think that the whole concept of heaven and hell is highly distorted. I think that the average conception of God is very anthropomorphic, meaning very human-centered. My understanding is that the true nature of the creation can be expressed in the physics, and that is the fact that if you look at the visible structure of the universe, we have evidence now, very strong evidence, that the whole universe is like a gigantic galaxy. That there's these superclusters of galaxies that are structured in these gigantic arms, and the whole universe is one giant galaxy. Now that same structure can be harmonically subdivided all the way down to the quantum level. That's what my book talks about: the energy field around a planet, the energy field around our solar system, the energy fields that make up the atoms. They all have the same structure, and that shows us unity. That shows us the presence of God is everywhere in everything.
 
 [02:58:14] Art Bell:  
-All right, Ted in Toledo, Ohio, asks if Earth, if the Earth and the Sun are beings, do they communicate with each other?
+All right, Ted in Toledo, Ohio, asks, "If Earth- if the Earth and the Sun are beings, do they communicate with each other?"
 
 [02:58:25] Scott Mandelker:  
-Yeah, of course, and you know that can be shown physically as David has talked about in terms of the electromagnetic sort of feedback loops or relationship between the two two entities. Yes, for sure. Maybe David could say something, but maybe not too long, David, so we get more questions in.
+Yeah, of course, and, you know, that can be shown physically, as David has talked about, in terms of the electromagnetic sort of feedback loops or relationship between the two entities. Yes, for sure. Maybe David could say something, but maybe not too long, David, so we get more questions in.
 
 [02:58:45] David Wilcock:  
-Absolutely, there is of course a feedback loop going on between the Earth and the Sun. Edgar Cayce readings said, and this was back in the '20s and '30s, that the amount of sunspot activity was directly related to the amount of discord on the planet. My understanding is that if you go back to the Vedic tradition, which again is the Hindu writings that are dated, they've dated themselves as 18,000 years old, they say that everybody comes from the sun, including the planets. So we are all sort of offspring of the sun, and Ra calls the sun the Logos. And as I understand it, the sun is like our own sort of gateway to the infinite. It's our own microcosm of the macrocosm, if you will. So the sun is very much the highest level of being, if you will, in our solar system. And in that sense, the Earth sort of takes the lead that the sun gives.
+Absolutely, there is, of course, a feedback loop going on between the Earth and the Sun. Edgar Cayce readings said, and this was back in the '20s and '30s, that the amount of sunspot activity was directly related to the amount of discord on the planet. My understanding is that if you go back to the Vedic tradition, which again is the Hindu writings that are dated- they've dated themselves as 18,000 years old- they say that everybody comes from the sun, including the planets. So we are all sort of offspring of the sun, and Ra calls the sun the Logos. And as I understand it, the sun is like our own sort of gateway to the infinite. It's our own microcosm of the macrocosm, if you will. So the sun is very much the highest level of being, if you will, in our solar system. And in that sense, the Earth sort of takes the lead that the sun gives.
 
 [02:59:44] Art Bell:  
 So the sun talks and the Earth listens.
@@ -2159,7 +2159,7 @@ Right.
 Yeah.
 
 [02:59:46] Art Bell:  
-All right. Clint in Soldotna, Alaska, asks the or states, I guess, and it's a question: the spiral comes to an end and thus a new beginning. Is that what David is saying?
+All right. Clint in Soldotna, Alaska, asks the- or states, I guess, and it's a question: "The spiral comes to an end and thus a new beginning. Is that what David is saying?"
 
 [02:59:59] David Wilcock:  
 Yeah. Yeah. I mean, what's happening here? I know that my explanation probably sounded a little abstruse because it's hard to explain something. I've actually never had to answer a question like that on the air before. The timelines, the way that we need to understand this is really quite simple. The galaxy has- Art, you've seen a magnet and you've seen the flux lines around a magnet. You ever do that experiment when you're a kid where you put a magnet under a piece of paper and you see the iron filings make lines?
@@ -2168,22 +2168,22 @@ Yeah. Yeah. I mean, what's happening here? I know that my explanation probably s
 Yes.
 
 [03:00:31] David Wilcock:  
-Okay. The galaxy does that, and where each one of those lines are, there's a different quadrant of energy. My research, which is way too complex to talk about tonight, has emphatically determined that there are exactly 8,640 zones in the galaxy. What's happening to us is that we're moving into a zone that's amping up the total energetic quality. If you look at the heliosphere, which is this sphere of energy around our solar system, you look at the leading edge of the heliosphere. That's what is blowing into the galaxy, the energy in the galaxy. Okay, there is an area of excited energy or plasma at the front, and historically, it's been measured as ten astronomical units. An astronomical unit being 93 million miles, which is the distance between the Earth and the Sun.
+Okay. The galaxy does that, and where each one of those lines are, there's a different quadrant of energy. My research, which is way too complex to talk about tonight, has emphatically determined that there are exactly 8,640 zones in the galaxy. What's happening to us is that we're moving into a zone that's amping up the total energetic quality. If you look at the heliosphere, which is this sphere of energy around our solar system, you look at the leading edge of the heliosphere. That's what is blowing into the galaxy, the energy in the galaxy. Okay, there is an area of excited energy or plasma at the front, and historically, it's been measured as 10 astronomical units, an astronomical unit being 93 million miles, which is the distance between the Earth and the Sun.
 
 [03:01:25] Art Bell:  
 Right. Yes.
 
 [03:01:26] David Wilcock:  
-That has increased by a thousand percent in its depth, it is now a hundred astronomical units instead of ten. That shows us unequivocally that we're moving into an area where the energy is higher. That's what's collapsing the timeline, but it doesn't mean that all time stops. It just means that we reach this temporary node where there's no time, but then it kicks in at this higher frequency level.
+That has increased by 1,000% in its depth. It is now 100 astronomical units instead of 10. That shows us unequivocally that we're moving into an area where the energy is higher. That's what's collapsing the timeline, but it doesn't mean that all time stops. It just means that we reach this temporary node where there's no time, but then it kicks in at this higher frequency level.
 
 [03:01:58] Art Bell:  
-Ah, Rand in San Diego asks: Are these guys saying my stuffed animals are really every bit as alive as the being part of the Earth?
+Ah, Rand in San Diego asks: "Are these guys saying my stuffed animals are really every bit as alive as the being part of the Earth?"
 
 [03:02:10] Scott Mandelker:  
 As what?
 
 [03:02:11] Art Bell:  
-The being part of the Earth, or the conscious part of the Earth,
+The being part of the Earth, or the conscious part of the Earth.
 
 [03:02:16] Scott Mandelker:  
 You know, an inanimate object that's made by humans doesn't have obviously the same consciousness as a rock or a plant or an animal.
@@ -2192,25 +2192,25 @@ You know, an inanimate object that's made by humans doesn't have obviously the s
 Yes.
 
 [03:02:27] Scott Mandelker:  
-It's interesting. It's actually said that in the next cycle or when Earth moves into its new condition, the artifacts of humanity will disappear, because they basically are temporary sort of third dimensional structures.
+It's interesting. It's actually said that in the next cycle or when Earth moves into its new condition, the artifacts of humanity will disappear, because they basically are temporary sort of third-dimensional structures.
 
 [03:02:42] Art Bell:  
 Absolutely.
 
 [03:02:43] Scott Mandelker:  
-Without sort of the sevenfold body of beings, as to all that is sort of the natural order, starting from minerals and elements. Yeah, they all have all levels of consciousness in potentia. It's just a matter of what levels of consciousness have been activated. And one way of looking at the transformation or shift of Earth is that Earth is activating its own fourth dimensional body. And only those people who have activated their fourth dimensional bodies or have them sort of awakened will remain. Plants and animals and rocks will also still be here.
+Without sort of the sevenfold body of beings, as to all that is sort of the natural order, starting from minerals and elements. Yeah, they all have all levels of consciousness in potentia. It's just a matter of what levels of consciousness have been activated. And one way of looking at the transformation or shift of Earth is that Earth is activating its own fourth-dimensional body. And only those people who have activated their fourth-dimensional bodies or have them sort of awakened will remain. Plants and animals and rocks will also still be here.
 
 [03:03:24] David Wilcock:  
-Let me say one quick sentence on that, and that is: if somebody has like a pet rock or a crystal that they hold with them,
+Let me say one quick sentence on that, and that is: if somebody has, like, a pet rock or a crystal that they hold with them,
 
 [03:03:30] Art Bell:  
-Yes,
+Yes.
 
 [03:03:31] David Wilcock:  
 Their focus of consciousness can imbue that mineral with a higher degree of vibration and hence more life in universal terms.
 
 [03:03:40] Art Bell:  
-Amy in Texas asks, and it's a good one: if we're all inevitably headed towards some destiny we have no control over, isn't the concept of free will a cosmic, big cosmic joke?
+Amy in Texas asks, and it's a good one: "If we're all inevitably headed towards some destiny we have no control over, isn't the concept of free will a cosmic- big cosmic joke?"
 
 [03:03:55] Scott Mandelker:  
 Yeah, it's a really good question.
@@ -2219,13 +2219,13 @@ Yeah, it's a really good question.
 Yeah, it is a really good question.
 
 [03:03:58] Scott Mandelker:  
-Well, you know, the thing is, you can't understand free will. You know, you can't understand how our conscious mind has free will as we're approaching this relatively fixed event, which is a cosmic matter, not a human matter. You can't really understand what free, where free will plays a part if you don't understand the multidimensional self. According to that type of thinking, metaphysics and ageless wisdom, all the souls on Earth chose to be here now at this time. All the souls here chose to be part of this dimensional experience and this transition. What we can choose further is simply how we make use of the energies available and our daily experiences. But the transformation is a cosmically ordained event, and yet you have to really understand sort of the trans-incarnational, the multi-incarnational self that takes a body and leaves a body and takes a body and goes over time to really understand how there is no infringement of our free will for being here on the planet at this time, facing a pretty much fixed cosmic event that's heading towards us.
+Well, you know, the thing is, you can't understand free will. You know, you can't understand how our conscious mind has free will as we're approaching this relatively fixed event, which is a cosmic matter, not a human matter. You can't really understand what free- where free will plays a part if you don't understand the multidimensional self. According to that type of thinking, metaphysics and ageless wisdom, all the souls on Earth chose to be here now at this time. All the souls here chose to be part of this dimensional experience and this transition. What we can choose further is simply how we make use of the energies available and our daily experiences. But the transformation is a cosmically ordained event, and yet you have to really understand sort of the trans-incarnational, the multi-incarnational self that takes a body and leaves a body and takes a body and goes over time to really understand how there is no infringement of our free will for being here on the planet at this time, facing a pretty much fixed cosmic event that's heading towards us.
 
 [03:05:18] Art Bell:  
-Let us assume the fixed cosmic event headed toward us. Khan in Soldotna, Alaska asks, "What about this? Shouldn't we have a good cave when the big flare hits?" In other words, couldn't some people, anticipating this, particularly in the final stages, take physical action that would allow them to come out the other side despite the unevolved nature of their souls?
+Let us assume the fixed cosmic event headed toward us. Khan in Soldotna, Alaska, asks, "What about this? Shouldn't we have a good cave when the big flare hits?" In other words, couldn't some people, anticipating this, particularly in the final stages, take physical action that would allow them to come out the other side despite the unevolved nature of their souls?
 
 [03:05:48] David Wilcock:  
-I want to do that one. We're very very attached to the physical body.
+I want to do that one. We're very, very attached to the physical body.
 
 [03:05:54] Art Bell:  
 Yes.
@@ -2237,7 +2237,7 @@ But Art, you know, you mentioned your OBE earlier tonight, and you mentioned how
 Yes.
 
 [03:06:04] David Wilcock:  
-Okay. This is not like a death. The experience that people are going to have, the way that it's been described to us, there's no scientific way to talk about this. But what we've been told is that it is not at all painful. You don't even notice that you're actually losing the body, because what happens to you is an experience that is tailor-made to be the most awesome, the most awe-inspiring, the most inspirational, the most uplifting, the most joyful thing that could ever happen to you, the most religiously symbolic and significant. What happens is you make a free will choice of whether you're going to go into this or not. Now, if you choose not to go into it, and let's say that you did happen to go through an area where you didn't get hit by the solar flare,
+Okay. This is not like a death. The experience that people are going to have, the way that it's been described to us, there's no scientific way to talk about this. But what we've been told is that it is not at all painful. You don't even notice that you're actually losing the body, because what happens to you is an experience that is tailor-made to be the most awesome, the most awe-inspiring, the most inspirational, the most uplifting, the most joyful thing that could ever happen to you, the most religiously symbolic and significant. What happens is you make a free-will choice of whether you're going to go into this or not. Now, if you choose not to go into it, and let's say that you did happen to go through an area where you didn't get hit by the solar flare,
 
 [03:06:55] Art Bell:  
 Right?
@@ -2249,7 +2249,7 @@ Then you're going to have to contend with the Mad Max type of stuff that'll happ
 Ah, that period of time where the living would envy the dead.
 
 [03:07:08] Scott Mandelker:  
-You know, there.
+You know, there-
 
 [03:07:08] Art Bell:  
 Well, that is what you're talking about, isn't it?
@@ -2258,10 +2258,10 @@ Well, that is what you're talking about, isn't it?
 Basically, yeah.
 
 [03:07:10] Scott Mandelker:  
-Yeah. Well, there has to be a distinction made between the events that occur up to this transformation point, or harvest, or ascension, and the nature of the transformation itself and what's on the other side. Sure. Somebody can go into a cave or go underground or do something to preserve the physical body before this discontinuous event or this sort of flash of transformation. Sure, and solar flares are contributing to the upgrade of the planetary energetics leading up to that event. After that event, either you have the 4D body, fourth dimensional body, or you don't. And you know, we shouldn't forget that you know the Christian symbolism is of a rapture. You know.
+Yeah. Well, there has to be a distinction made between the events that occur up to this transformation point, or harvest, or ascension, and the nature of the transformation itself and what's on the other side. Sure. Somebody can go into a cave or go underground or do something to preserve the physical body before this discontinuous event or this sort of flash of transformation. Sure, and solar flares are contributing to the upgrade of the planetary energetics leading up to that event. After that event, either you have the 4D body, fourth-dimensional body, or you don't. And you know, we shouldn't forget that, you know, the Christian symbolism is of a rapture. You know.
 
 [03:07:59] Art Bell:  
-Yeah, I know. I take it then you both of you would not be surprised when you would hear that remote viewers have said that they there's a certain point right around 2012 or 13 past which they cannot see.
+Yeah, I know. I take it, then, you- both of you would not be surprised when you would hear that remote viewers have said that there's a certain point right around 2012 or '13 past which they cannot see.
 
 [03:08:17] Scott Mandelker:  
 Right.
@@ -2273,7 +2273,7 @@ They call it a discontinuity.
 Right.
 
 [03:08:21] Art Bell:  
-And they have no name for it. Yeah. Is that what? Yes. Right.
+And they have no name for it. Yeah. Is that what it is? Yes. Right.
 
 [03:08:25] Scott Mandelker:  
 Yeah.
@@ -2282,52 +2282,52 @@ Yeah.
 The implosion of the timeline.
 
 [03:08:26] Art Bell:  
-All right. You two, hold on. We're at the bottom of the hour. I'm Art Bell. Fits so well as I was listening to it. Listen to the words.
+All right. You two, hold on. We're at the bottom of the hour. I'm Art Bell. You know, this fits so well as I was listening to it. Listen to the words.
 
 [03:10:32] Art Bell:  
-I was just thinking to an earlier part of the conversation. Remember that the ones that'll make it to the other side will make it as if by magic.
+I was just thinking to an earlier part of the conversation. Remember that? The ones that'll make it to the other side will make it as if by magic.
 
 [03:10:42] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [03:11:19] Art Bell:  
-My guests are Doctor Scott Mandelker and David Wilcock. Some of it has been pretty deep and hard to understand stuff, but in the end, I do understand what they're saying, and I do understand how it bears on so many other programs that we've done. Can you feel it coming? Well, all right. Here's somebody who argues with the entire premise. I think with this question, Lola in Oregon asks, "The random nature of our universe scares people so damn much that they need a Ra or whatever, and it's some thumb sucking. That's all it is."
+My guests are Doctor Scott Mandelker and David Wilcock. Some of it has been pretty deep and hard-to-understand stuff, but in the end, I do understand what they're saying, and I do understand how it bears on so many other programs that we've done. Can you feel it coming? Well, all right. Here's somebody who argues with the entire premise, I think, with this question. Lola in Oregon asks, "The random nature of our universe scares people so damn much that they need a Ra or whatever, and it's some thumb-sucking. That's all it is."
 
 [03:11:59] Scott Mandelker:  
-Don't think that the universe is that random. I mean, you know, when we talk about geometric structures on, you know, structures of energy flow on other planets of the solar system, relating to certain things on Earth and the spirals, shapes, and things, it doesn't seem to show randomness at all to me.
+I don't think that the universe is that random. I mean, you know, when we talk about geometric structures on, you know, structures of energy flow on other planets of the solar system, relating to certain things on Earth and the spiral shapes and things, it doesn't seem to show randomness at all to me.
 
 [03:12:21] David Wilcock:  
-One of the things that I that I've discovered in my work, which we really don't have much time to talk about, is the fact that the ancient Sumerians, and you're going to love this. This was mentioned, by the way, on a program with Whitley Strieber with Colin Wilson as a guest.
+One of the things that I've discovered in my work, which we really don't have much time to talk about, is the fact that the ancient Sumerians, and you're going to love this. This was mentioned, by the way, on a program with Whitley Strieber with Colin Wilson as a guest.
 
 [03:12:36] Art Bell:  
 Right.
 
 [03:12:37] David Wilcock:  
-Our solar system, the ancient Sumerians had on their clay tablets a whole bunch of numbers that were very long, multi-digit numbers. One of those numbers was determined by an ex-NASA astrophysicist named Maurice Chatelain to be a number that encompasses all the planetary orbits, right down to the second. And let me explain what that means as simply as I can. You could take the orbit of Mercury or the orbit of Pluto or any of the planets in between, and they will be exact multiples of this number, right down to the second. So, like, let's say the master number for Pluto is 25,000. So, if you take this big number that the Sumerians discovered and divide it by 25,000, you will get the exact orbit of the planet Pluto right down to the second, which comes out to about 90,720 days. And the galaxy works the same way. That's my discovery, that I termed the Wilcock constant, because it turns out that this Sumerian cycle, there's exactly 36 of them in the galaxy, no more, no less. It goes right down to the second. Now, in the conventional model, the planets in the solar system, based on chaos theory and current understandings, it's believed that they're just going to scatter and go random, that nothing is holding them in place. But what we need to understand is that we only see a very small part of the mechanism in the solar system. There's spheres within spheres of energy that we don't see with our eyes. When ancient shamans go out of body, they do see it. There is a worldwide myth. Scandinavians call it the Yggdrasil, but most of them call it the World Tree, and it goes through the Maya and every culture you could ever imagine. Everybody, when they go out of body, sees the same thing. They see the plane of the planets in the solar system as flat, as though that is the plane of human existence. They see a giant axle around the sun, which they call a tree because it's like a tree trunk. At the top of the axle, it turns into a sphere, and that's where the branches of the tree are. That's what they call it because they didn't know what else to call it. That is them going out of body and seeing the energetic structure of the solar system. It operates under very precise mathematical laws. Our movement into this higher level of energy is very mathematically precise, and therefore, what we are doing is going through a scripted, regularized process of universal soul evolution. Has nothing to do with a maybe. It has nothing to do with I wish this doesn't happen. Therefore, I'm going to create a reality where it doesn't. You can't get around this. It's definitely real.
+Our solar system- the ancient Sumerians had on their clay tablets a whole bunch of numbers that were very long, multi-digit numbers. One of those numbers was determined by an ex-NASA astrophysicist named Maurice Chatelain to be a number that encompasses all the planetary orbits, right down to the second. And let me explain what that means as simply as I can. You could take the orbit of Mercury or the orbit of Pluto or any of the planets in between, and they will be exact multiples of this number, right down to the second. So, like, let's say the master number for Pluto is 25,000. So, if you take this big number that the Sumerians discovered and divide it by 25,000, you will get the exact orbit of the planet Pluto right down to the second, which comes out to about 90,720 days. And the galaxy works the same way. That's my discovery, that I termed the Wilcock constant, because it turns out that this Sumerian cycle, there's exactly 36 of them in the galaxy, no more, no less. It goes right down to the second. Now, in the conventional model, the planets in the solar system, based on chaos theory and current understandings, it's believed that they're just going to scatter and go random, that nothing is holding them in place. But what we need to understand is that we only see a very small part of the mechanism in the solar system. There's spheres within spheres of energy that we don't see with our eyes. When ancient shamans go out of body, they do see it. There is a worldwide myth. Scandinavians call it the Yggdrasil, but most of them call it the World Tree, and it goes through the Maya and every culture you could ever imagine. Everybody, when they go out of body, sees the same thing. They see the plane of the planets in the solar system as flat, as though that is the plane of human existence. They see a giant axle around the sun, which they call a tree because it's like a tree trunk. At the top of the axle, it turns into a sphere, and that's where the branches of the tree are. That's what they call it because they didn't know what else to call it. That is them going out of body and seeing the energetic structure of the solar system. It operates under very precise mathematical laws. Our movement into this higher level of energy is very mathematically precise, and therefore, what we are doing is going through a scripted, regularized process of universal soul evolution. It has nothing to do with a "maybe." It has nothing to do with, "I wish this doesn't happen. Therefore, I'm going to create a reality where it doesn't." You can't get around this. It's definitely real.
 
 [03:15:28] Scott Mandelker:  
-Yeah, just and just so briefly, and yet, you know, much of what we're saying in terms of metaphysics is totally subjective and unprovable, and that's fine. You know, and some people say, well, humanity facing the meaninglessness of existence created God, and other people will say, "Well, humanity sensing the total order and intelligence of the creation realized God." You know, you can go either way, and it's going to just be an individual matter.
+Yeah, just- and just so briefly, and yet, you know, much of what we're saying in terms of metaphysics is totally subjective and unprovable, and that's fine. You know, and some people say, "Well, humanity facing the meaninglessness of existence created God," and other people will say, "Well, humanity sensing the total order and intelligence of the creation realized God." You know, you can go either way, and it's going to just be an individual matter.
 
 [03:15:59] Art Bell:  
 Ah, Skip in Sylvania, Ohio, says, "Art, from what I understand, time is a man-made concept, but they keep referring to it as a relative thing."
 
 [03:16:10] David Wilcock:  
-Okay, I guess I'll have to answer this one too. I just described for you the fact that the solar system appears to be a giant sphere with an axle in the middle, and this goes through like every conceivable culture. In fact, Chapter Fifteen of my book that's up there tonight is all about the legends of the World Tree, and it covers just about every culture you could ever think of. Now, here's the important point on that: it's a series of nested spheres, spheres within spheres, and each sphere corresponds to a planet. Okay. Now, I think that for these questions to be covered as completely as possible, I would really encourage people to go to our seminar tour. Okay. We're going to have a multimedia presentation. It's only going to cost you $5 to get in. That's it. We're not trying to make money on this. And the dates are- Scott?
+Okay, I guess I'll have to answer this one too. I just described for you the fact that the solar system appears to be a giant sphere with an axle in the middle, and this goes through like every conceivable culture. In fact, Chapter 15 of my book that's up there tonight is all about the legends of the World Tree, and it covers just about every culture you could ever think of. Now, here's the important point on that: it's a series of nested spheres, spheres within spheres, and each sphere corresponds to a planet. Okay. Now, I think that for these questions to be covered as completely as possible, I would really encourage people to go to our seminar tour. Okay. We're going to have a multimedia presentation. It's only going to cost you $5 to get in. That's it. We're not trying to make money on this. And the dates are- Scott?
 
 [03:17:07] Scott Mandelker:  
-Okay. Yeah. All right. Do you mind if we just no upload that information?
+Okay. Yeah. All right. Do you mind if we just put that information?
 
 [03:17:11] Art Bell:  
 Plug away.
 
 [03:17:12] Scott Mandelker:  
-Okay. Basically, again, we're talking about a two-day event in Chicago and Boulder, Colorado. The Friday night is a seminar with a video presentation. Saturday is a discussion group. Each event is just $5 per person. Chicago is May 18, May 19. Friday night is Transitions Learning Center. Saturday discussion group is Healing Earth Books, and I'll give a website address after these two where people can check it. Boulder, Colorado, is June 15 and 16 at the Boulderado Hotel downtown, and the homepage for the event Time of Global Shift is `www.ascension2000.com/shift`, which is `www.ascension2000`, which is A-S-C-E-N-S-I-O-N 2-0-0-0 dot com, backslash shift, S-H-I-F-T, and again dot
+Okay. Basically, again, we're talking about a two-day event in Chicago and Boulder, Colorado. The Friday night is a seminar with a video presentation. Saturday is a discussion group. Each event is just $5 per person. Chicago is May 18, May 19. Friday night is Transitions Learning Center. Saturday discussion group is Healing Earth Books, and I'll give a website address after these two where people can check it. Boulder, Colorado, is June 15 and 16 at the Boulderado Hotel downtown, and the homepage for the event Time of Global Shift is `www.ascension2000.com/shift`, which is `www.ascension2000`, which is A-S-C-E-N-S-I-O-N 2-0-0-0 dot com, backslash shift, S-H-I-F-T, and again, dot-
 
 [03:18:15] David Wilcock:  
-Html.
+HTML.
 
 [03:18:16] Scott Mandelker:  
-Yeah, dot html, and so people can just check that out, and we'll present this kind of information sometimes in a much simpler form.
+Yeah, dot HTML. And so people can just check that out, and we'll present this kind of information sometimes in a much simpler form.
 
 [03:18:25] Art Bell:  
 It's the slash shift that's going to get you.
@@ -2336,22 +2336,22 @@ It's the slash shift that's going to get you.
 Yeah.
 
 [03:18:29] Art Bell:  
-Fran in Fremont, California, says if we wanted to be born in this lifetime, did our soul know that a great change was to be expected during it?
+Fran in Fremont, California, says, "If we wanted to be born in this lifetime, did our soul know that a great change was to be expected during it?"
 
 [03:18:42] Scott Mandelker:  
-Undoubtedly,
+Undoubtedly.
 
 [03:18:44] David Wilcock:  
 Unequivocally.
 
 [03:18:45] Scott Mandelker:  
-Oh, for sure. Now, you know when you know my first book, From Elsewhere, was interviews with 25 people all claiming to be ET souls, walk-ins, wanderers, whatever, and this was my PhD research actually. And every one of those people ultimately came to realize that they're here to help this transition, to just you know offer love and light, or just to be available in any way they could to help the planet, to help humanity, you know, take the next step forward. This is something that you know you'll find when you get below the surface in anybody who has some kind of a metaphysical view about their life on Earth, and they're involved in some kind of service. Most of those people, when they've really looked within deeply, would say, "I chose to be here now, and I chose to do this just to help out."
+Oh, for sure. Now, you know, when- you know, my first book, From Elsewhere, was interviews with 25 people all claiming to be ET souls, walk-ins, wanderers, whatever, and this was my Ph.D. research, actually. And every one of those people ultimately came to realize that they're here to help this transition, to just, you know, offer love and light, or just to be available in any way they could to help the planet, to help humanity, you know, take the next step forward. This is something that, you know, you'll find when you get below the surface in anybody who has some kind of a metaphysical view about their life on Earth, and they're involved in some kind of service. Most of those people, when they've really looked within deeply, would say, "I chose to be here now, and I chose to do this just to help out."
 
 [03:19:39] Art Bell:  
 Yes.
 
 [03:19:40] Scott Mandelker:  
-And it's very, very common notion, actually.
+And it's a very, very common notion, actually.
 
 [03:19:43] Art Bell:  
 All right.
@@ -2363,25 +2363,25 @@ I think all three of us are.
 Richard in New Orleans asks, "Art, this is a good one. Will new souls be able to be created after we undergo this transformation?"
 
 [03:19:58] Scott Mandelker:  
-Yeah, let me just-I'll speak to that really briefly. Briefly. You know, there are lots of souls in the universe. We're talking about, you know, a multidimensional universe, right? Different solar systems with different planets at different dimensional levels, and many groups.
+Yeah, let me just- I'll speak to that really briefly. You know, there are lots of souls in the universe. We're talking about, you know, a multidimensional universe, right? Different solar systems with different planets at different dimensional levels, and many groups.
 
 [03:20:14] Art Bell:  
 Yes.
 
 [03:20:15] Scott Mandelker:  
-You know, again, back to the Ra material. They talked about, well, okay, there are 250 billion stars in this Milky Way galaxy, right? They gave percentages for the number of planets inhabited at the different dimensional levels. The percentages are only like five, seven, twelve, seventeen, little things like that, right? But when you're talking about seventeen percent, twelve percent, five percent of 250 billion stars, you're talking about five million planets, twelve million planets at each particular dimensional level, just in this galaxy. So we're talking about tens of million, really tens of millions of inhabited planets in this galaxy only. So there's no need to like be creating souls.
+You know, again, back to the Ra Material. They talked about, well, okay, there are 250 billion stars in this Milky Way galaxy, right? They gave percentages for the number of planets inhabited at the different dimensional levels. The percentages are only like 5, 7, 12, 17, little things like that, right? But when you're talking about 17%, 12%, 5% of 250 billion stars, you're talking about 5 million planets, 12 million planets at each particular dimensional level, just in this galaxy. So we're talking about tens of millions, really tens of millions of inhabited planets in this galaxy only. So there's no need to, like, be creating souls.
 
 [03:21:00] Art Bell:  
-If a soul were to be originated on this planet after the transformation, it would be at a very base level entering a very evolved planet, or would the soul be inculcated in a very evolved manner?
+Yeah, but if a soul were to be originated on this planet after the transformation, it would be at a very base level entering a very evolved planet, or would the soul be inculcated in a very evolved manner?
 
 [03:21:17] Scott Mandelker:  
-Yeah. Well, this is again, you know, here we get right into metaphysics, totally unprovable, partly from Ra and partly in related to other traditions. The notion that is, after this shift, Earth will become will be activated energetically, first, second, third, fourth dimensionally. However, there won't be a 3D cycle. There won't be a human level of being here for a little while because there'll be a higher civilization, fourth dimensional, you know, like some of the ET groups that visit us, but they won't yet be prepared to host the 3D group, and that means that basically, you know, now we have six billion people on Earth. How many people of that six billion will basically be sort of polarized in love and kindness sufficiently to remain with the planet to take a fourth dimensional body? I wouldn't say I couldn't say, but my sense is that many many won't, and that's not a problem. It just means they're going to have to go elsewhere, and so you're going to have actually many other groups coming to the planet to inhabit it, and a soul that's just beginning in its career of self consciousness, just one step up from the animal level, is consciousness without a selfhood.
+Yeah. Well, this is again- you know, here we get right into metaphysics, totally unprovable, partly from Ra and partly in related to other traditions. The notion, that is, after this shift, Earth will become- will be activated energetically, first, second, third, fourth dimensionally. However, there won't be a 3D cycle. There won't be a human level of being here for a little while because there'll be a higher civilization, fourth-dimensional, you know, like some of the ET groups that visit us, but they won't yet be prepared to host the 3D group, and that means that basically, you know, now we have 6 billion people on Earth. How many people of that 6 billion will basically be sort of polarized in love and kindness sufficiently to remain with the planet, to take a fourth-dimensional body? I wouldn't say- I couldn't say, but my sense is that many, many won't, and that's not a problem. It just means they're going to have to go elsewhere, and so you're going to have actually many other groups coming to the planet to inhabit it, and a soul that's just beginning in its career of self-consciousness, just one step up from the animal level, is consciousness without a selfhood.
 
 [03:22:33] Art Bell:  
-Right,
+Right.
 
 [03:22:34] Scott Mandelker:  
-Those souls won't be here, as well as negativity or those who are oriented to self-service. They won't be here, because planets, as they move into a higher dimensional condition, host polarized civilizations, and that's why many of the people who claim to be ET souls are very naive and actually can't figure out all the negativity on Earth, because they're coming from a place where that just didn't exist.
+Those souls won't be here, as well as negativity or those who are oriented to self-service. They won't be here, because planets, as they move into a higher-dimensional condition, host polarized civilizations, and that's why many of the people who claim to be ET souls are very naive and actually can't figure out all the negativity on Earth, because they're coming from a place where that just didn't exist.
 
 [03:22:58] Art Bell:  
 All right.
@@ -2405,7 +2405,7 @@ Yeah. Ra makes it very clear, and I don't think it just has to be Ra. I think th
 Right.
 
 [03:23:37] David Wilcock:  
-But the thing is, you're in like a mirror-reversed image of space-time, because in space-time you can move around in space wherever you want to go. If you want to get in the car and drive, you can go anywhere you want. But you can't really move through the timeline. Okay, the timeline is pretty much fixed. Past is the past. The future is the future. The present's the present. When you go into this mirror image world, which is described very well in Phyllis Atwater's book Future Memory, okay, in that world you're stuck in space, but you can totally move throughout time. That sounds crazy, but that's what happens when we're dreaming, or when we're in the out of body state. We can have subjective consciousness experience of moving through various levels, but in fact in space we're actually not moving. And that's all third density. So even if you go out of your body, this energetic change is still going to affect you by bumping you into another plane.
+But the thing is, you're in like a mirror-reversed image of space-time, because in space-time you can move around in space wherever you want to go. If you want to get in the car and drive, you can go anywhere you want. But you can't really move through the timeline. Okay, the timeline is pretty much fixed. Past is the past. The future is the future. The present's the present. When you go into this mirror-image world, which is described very well in Phyllis Atwater's book Future Memory, okay, in that world you're stuck in space, but you can totally move throughout time. That sounds crazy, but that's what happens when we're dreaming, or when we're in the out-of-body state. We can have subjective consciousness experience of moving through various levels, but in fact, in space, we're actually not moving. And that's all third density. So even if you go out of your body, this energetic change is still going to affect you by bumping you into another plane.
 
 [03:24:39] Art Bell:  
 Gotcha.
@@ -2414,10 +2414,10 @@ Gotcha.
 Yeah.
 
 [03:24:40] Art Bell:  
-All right, Joel in Fort Benning, Georgia. If this theory is true, where would the justice of God be seen, if any place?
+All right, Joel in Fort Benning, Georgia: "If this theory is true, where would the justice of God be seen, if any place?"
 
 [03:24:50] Scott Mandelker:  
-The justice of God is, is you know, seen again in a metaphysical perspective here, which is non-denominational. In that souls have total freedom to choose how they live their lives and how much effort they put into virtue or vice, and yet there are, we could say, cycles for experiential use, cycles of time that planets go through related to the movement of the you know the solar system in the galaxy, in which planets enter and then leave certain portions of space which allow some portion of soul evolution to occur, and the justice is that the souls really do choose to be here and have the choice as to whether they're going to evolve and how or not. And again, you know, this kind of a question is hard to understand unless you have some metaphysical background. And again, it's only subjective that kind of material, and there are many disagreements among it.
+The justice of God is, you know, seen again in a metaphysical perspective here, which is non-denominational, in that souls have total freedom to choose how they live their lives and how much effort they put into virtue or vice, and yet there are, we could say, cycles for experiential use, cycles of time that planets go through related to the movement of the, you know, the solar system in the galaxy, in which planets enter and then leave certain portions of space which allow some portion of soul evolution to occur, and the justice is that the souls really do choose to be here and have the choice as to whether they're going to evolve and how or not. And again, you know, this kind of a question is hard to understand unless you have some metaphysical background. And again, it's only subjective, that kind of material, and there are many disagreements among it.
 
 [03:25:50] Art Bell:  
 All right, time is growing short, but here's a really good one for both of you, I think, from Amy in Houston. Can they possibly compare the shift in our world, the one that is coming now, to what might have happened to ancient civilizations like Lemuria and Atlantis?
@@ -2432,7 +2432,7 @@ I would say totally not.
 Totally not.
 
 [03:26:14] Scott Mandelker:  
-Totally not, because in my understanding, that was still within the master cycle of, we could say, 75,000 years of the third dimensional level of soul evolution. Those were simply previous civilizations that either, you know, were sort of destroyed by tectonic change, earth changes, or their own warfare. But now we're talking about something totally different. We're talking about something unprecedented: the end of a cycle of evolution and the movement into a new energetic condition. And so I think they're totally different.
+Totally not, because in my understanding, that was still within the master cycle of, we could say, 75,000 years of the third-dimensional level of soul evolution. Those were simply previous civilizations that either, you know, were sort of destroyed by tectonic change, Earth changes, or their own warfare. But now we're talking about something totally different. We're talking about something unprecedented: the end of a cycle of evolution and the movement into a new energetic condition. And so I think they're totally different.
 
 [03:26:48] David Wilcock:  
 Yeah, let me take a stab at that. The collapse of Lemuria and the collapse of Atlantis, as given in the Edgar Cayce readings, occurred in these basically 25,000-, 26,000-year intervals. Okay, Ra makes the case that the opportunity for people to graduate was present at the end of these cycles. However, because of the severe negativity on the planet that makes people confused between whether they're serving self or serving others, these previous opportunities were not able to be taken, and thus everybody continues to reincarnate for the next cycle. The difference with this one is that the way that the timelines are structured, the way that this energy that we're moving through is structured, is that you actually move through three cycles, three of these 25,000-year periods, and at the end of all three, then you reach this point where there is no turning back. It's actually more powerful than any one cycle because it's like you have three of them that have all banded up together, and you have that implosion, which is stronger than just any one cycle by itself. So this is like a point where the Earth is definitely going to be fourth dimensional. You can't turn the clock back. You can't stop it. And whether you're going to be able to go to this new level or not, it's very simple. Actually, they say in the Ra books that all you have to be is just the slightest bit above 50%, oriented towards service to others instead of towards manipulation and control of others for your own self. That's not that hard. It wouldn't seem to be that hard.
@@ -2441,7 +2441,7 @@ Yeah, let me take a stab at that. The collapse of Lemuria and the collapse of At
 Yeah, the point is, and you know, again, time will simply bear us out, and we're not the only ones. You know, there are many people who have nothing to do with Ra or Time of Global Shift.
 
 [03:28:42] Art Bell:  
-I'm more aware, yes.
+I'm well aware, yes.
 
 [03:28:43] Scott Mandelker:  
 You know, who are really saying the same thing.
@@ -2459,7 +2459,7 @@ All right, we are at a nodal point in the program. It's over. Do either one of y
 I'm just going to give my website address.
 
 [03:29:12] Art Bell:  
-All right,
+All right.
 
 [03:29:12] Scott Mandelker:  
 And so people can contact me from that. It's `www.universal-vision.com`. `www.universal-vision.com`. People can find my materials there and also send me email from that.
@@ -2468,16 +2468,16 @@ And so people can contact me from that. It's `www.universal-vision.com`. `www.un
 And David, you?
 
 [03:29:29] David Wilcock:  
-My website is `ascension2000.com`, and I'll spell it. It's A-S-C-E-N-S-I-O-N two zero zero zero dot com. And I'll just put the caveat out there that there's a lot of great stuff to read on there. It's all free.
+My website is `ascension2000.com`, and I'll spell it. It's A-S-C-E-N-S-I-O-N 2-0-0-0 dot com. And I'll just put the caveat out there that there's a lot of great stuff to read on there. It's all free.
 
 [03:29:45] Art Bell:  
-All right, all free sounds good. Gentlemen, thank you both for an intriguing program, to say the least.
+All right. All free sounds good. Gentlemen, thank you both for an intriguing program, to say the least.
 
 [03:29:51] Scott Mandelker:  
 Yeah, thank you very much, Art.
 
 [03:29:53] David Wilcock:  
-Thank you, Art. Good night.
+Thank you, Art, and good night.
 
 [03:29:54] Art Bell:  
-Yes, and good night to you too. All right, folks, that's it for this night. Lot to think about. If you were listening closely, a very, very great deal to chew on mentally. Really been something. It's really going to be quite a week this week. But for tonight, that's it. We are out of linear time. I'm Art Bell from the High Desert. Ta ta.
+Yes, and good night to you too. All right, folks, that's it for this night. A lot to think about. If you were listening closely, a very, very great deal to chew on mentally. Really been something. It's really going to be quite a week this week. But for tonight, that's it. We are out of linear time. I'm Art Bell from the High Desert. Ta-ta.
