@@ -883,10 +883,10 @@ Yeah, and all this means that in the future, we may, if we can reach the stars, 
 Well, if we can live forever virtually, then we will get to the stars.
 
 [01:15:38] David B. Sereda:  
-We will get to the stars, and it's and I think our one of the things that's happened in this NASA UFO investigation is we are seeing a clear link from what appears to be a powerful case, and you can never be a hundred percent certain. But what looks like a powerful case and a connection to a particular star system that represents the foundations and the founding of the early civilizations on our planet.
+We will get to the stars, and it's... and I think our... one of the things that's happened in this NASA UFO investigation is we are seeing a clear link from what appears to be a powerful case, and you can never be a hundred percent certain. But what looks like a powerful case and a connection to a particular star system that represents the foundations and the founding of the earliest civilizations on our planet.
 
 [01:16:04] Art Bell:  
-And that's what we're about to get into. NASA, Dan, did you see? Have you seen a UFO? Have you seen something that you absolutely simply cannot explain?
+And that's what we're about to get into: NASA. Dan, did you see... have you seen a UFO? Have you seen something that you absolutely simply cannot explain?
 
 [01:16:15] Dan Aykroyd:  
 Absolutely, yes, yes, I have.
@@ -895,10 +895,10 @@ Absolutely, yes, yes, I have.
 I've heard that rumor. What have you seen?
 
 [01:16:20] Dan Aykroyd:  
-Well, I'd like to preface all of this by saying there's something very comforting in all of this to me, and that is that all of it, the multiverse, everything, these creatures, whether we are linked beyond to some interdimensional species or extraterrestrial species, all of it comes and was created by a god or a godhead or the cosmic engineer, a great divine being. I believe that. I'm not a fundamentalist. I'm a lapsed Catholic, ex-altar boy, ex-seminarian, but I do believe that there is a divine presence behind all of it. David, what do you think?
+Well, I'd like to preface all of this by saying there's something very comforting in all of this to me, and that is that all of it, the multiverse, everything, these creatures, whether we are linked beyond to some interdimensional species or extraterrestrial species, all of it comes and was created by a god or a godhead or the cosmic engineer, a great divine being. I believe that. I'm not a fundamentalist. I'm a lapsed Catholic, an ex-altar boy, ex-seminarian, but I do believe that there is a divine presence behind all of it. David, what do you think?
 
 [01:16:55] David B. Sereda:  
-Oh, I mean, as part of my life's work, I've worked on the environment. I've worked in high technology. I planted trees, but I've also, as Art has mentioned, I'd spent 20 years under the influence of my father, who was a PhD in psychology from Berkeley, teaching me how to meditate since I was 13 years old. And in meditation, you don't just look for a belief in God. You actually look for the direct experience. And without going into massive detail, I've had experiences that have verified that for me that there is absolutely a supreme creator behind all this.
+Oh, I... I mean, as part of my life's work, I've worked on the environment. I've worked in high technology. I planted trees. But I've also... as Art has mentioned, I'd spent 20 years under the influence of my father, who was a PhD in psychology from Berkeley, teaching me how to meditate since I was 13 years old. And in meditation, you don't just look for a belief in God. You actually look for the direct experience. And without going into massive detail, I've had experiences that have verified that for me, that there is absolutely a supreme creator behind all this.
 
 [01:17:30] Art Bell:  
 You're very lucky.
