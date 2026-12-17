@@ -8,7 +8,7 @@
 From the high desert and the great American Southwest, I bid you all good evening and/or good morning wherever you may be across this great land of ours. From the Tahitian and Hawaiian Islands in the west, eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north all the way to the pole, and worldwide on the internet, maybe. This is Coast to Coast AM, and I'm Art Bell. Well, hello there, everybody. I have a rather unusual announcement to make. There's probably not going to be a talk show from me tonight, because we have no long distance service, as nearly as we can figure out, since about 5:30 Pacific time today, all long distance service to Pahrump, Nevada, where I live, is down, down, down, down. So I'm talking to you in the blind, as it were. The only calls that I think that I could take would be from other people here in Pahrump, Nevada. Nobody from the outside world is able to get through. The entire Sprint service we understand is down, and that is a long-distance carrier that provides service to Las Vegas. We have been experiencing high winds, really high winds, all day long, and so it's just it's beyond weird. As I can tell you, I'm going to hang in for as long as I can, and see if I can get this done, and try and try and see if it comes back up. But I really don't expect it to. They're running a backup tape at my network, which, on my instruction, they will run. But as of right now, I'm talking to you totally in the blind, unable to take any phone calls at all, with the exception of those here in Pahrump, Nevada. Now, if you're in Pahrump, Nevada, what the hell? Give me a call. You're the only ones I can talk to. I'm talking to, when you think about it, the entire nation, America, beyond Canada, the islands to the west, the Caribbean. But you can't talk to me. All of the maybe I'm wondering if this is my you know if perhaps we're having a little Y2K test or something. I have no idea, but we're now going on certainly in excess of five hours without any long service here, it's really, really weird. We were due to have Whitley Strieber here in the first hour because there are obvious developments regarding the book we wrote, The Coming Global Superstorm, in Venezuela. Now, as I'm sure you're aware, you've seen the photographs on CNN. There may be 30,000 people dead in Venezuela. Some of the worst flooding may be the worst in the history of Venezuela. Tens of thousands of survivors evacuating the hardest hit areas. About 150,000 people's homes are gone. They've only found 1,500 bodies so far, but they're suspecting as many as 30,000 may have perished. Wow. And this is a definite continuing indicator of what we have written about in The Coming Global Superstorm, which again I plug. You can get on my website. Just go to my website, and you can go to `Amazon.com` and order that book. And you better do it because of it has gone out so fast. The book has sold so fast that there may be a crunch on getting it to you. So you really need to get it ordered if you're going to. It's taking off like a banshee, and I want to thank all of you for that. But beyond that, it's a very, very important book. We are obviously undergoing a climate change, and a fairly rapid one at that. And that is what The Coming Global Superstorm addresses. Is exactly that, a rapid, sudden, violent climate change. And so I would urge you to grab that book and take a read. It's a good read. It will scare the hell out of you. But maybe a little bit of that is appropriate. And by the way, those of you who have not prepared for Y2K, prepare. Let me do the only thing that I can do right now, that is open a line for people here in Pahrump, Nevada. If you're able to hear me on one of our stations, actually, if I wasn't on the air right now, I wouldn't even know it because I have no talkback to my network, no lines I can call them on. So, if you're in Pahrump, Nevada, call me at 727-1222. Let me give out that number again. I'm just going to try it, just on the off chance that some of you here in Pahrump are able to hear me. And that number in Pahrump is 727-1222, or 727-1295. You'll notice I'm not giving any prefixes because nobody, there's no point. So 727-2, or 727-1295, and that would apply to Pahrump only. And I see those lines are ringing, so let me do a quick commercial break here. Boy, I'll tell you folks, I've been through some strange stuff in radio, but this one takes the cake. We'll be right back.
 
 [00:06:37] Art Bell:  
-Well, all right. Once again, to you in the blind. I'm Art Bell, and this is Coast to Coast AM. And I think we are indeed coast to coast. But the only people who can call us are here in Pahrump, Nevada. And I'm giving out two phone numbers for that right now: 727-1222 and 727-1295. Now, let's talk to a couple of Nevadans. That's all I can do right now. Hello there. First time callers, area code 775-727-1222. We don't want you to give your number on the air.
+Well, all right. Once again, to you in the blind. I'm Art Bell, and this is Coast to Coast AM. And I think we are indeed coast to coast. But the only people who can call us are here in Pahrump, Nevada. And I'm giving out two phone numbers for that right now: 727-1222 and 727-1295. Now, let's talk to a couple of Pahrumpians. That's all I can do right now. Hello there. First time callers, area code 775-727-1222. We don't want you to give your number on the air.
 
 [00:07:26] Caller 1:  
 No, I'm not going- I was. I'm talking.
@@ -59,7 +59,13 @@ No, and I'm sorry, minute I wouldn't be able to get you. I tried to call you on 
 Well, thank you. You're really going to love Global Superstorm.
 
 [00:08:50] Caller 1:  
-Oh, I got to get that, but I right now my car is it's on the blink, and I'm five miles from Smith's. If you know what I mean, I walk to Smith's. I have to.
+Oh, I got to get that, but I right now my car is it's on the blink, and I'm five miles from Smith's. If you know what I mean, I walk.
+
+[00:08:59] Art Bell:  
+You walk to Smith's?
+
+[00:09:01] Caller 1:  
+I have to.
 
 [00:09:01] Art Bell:  
 Good Lord, woman! That's five miles. That's ten miles a day.
@@ -137,7 +143,7 @@ Hi. I'm at Gamebird in Pahrump Valley.
 And have you noticed that? Have you noticed we have no phone service?
 
 [00:11:09] Caller 2:  
-Yes, I have. I tried to call Las Vegas. I'm a long-time listener, caller, I'm back to the old Doctor D, Charlie.
+Yes, I have. I tried to call Las Vegas. I'm a long-time listener, first-time caller. I'm back to the old Doctor D, Charlie.
 
 [00:11:18] Art Bell:  
 Oh, that's a long time ago.
@@ -155,10 +161,10 @@ Yeah, I understand. You know, we've had one since Sunday.
 Oh, I know it's been wicked, real bad.
 
 [00:11:36] Caller 2:  
-And I tried to call you the Fourth of July, 1998. I tried to get in. I couldn't get in. I was standing in the backyard between 9:30 and 10:00, Fourth of July evening, looking at the fireworks, looking north. All of a sudden, from the direction of Wheeler toward Las Vegas,
+And I tried to call you the Fourth of July, 1998. I tried to get in. I couldn't get in. I was standing in the backyard between 9:30 and 10:00, Fourth of July evening, looking at the fireworks, looking north. All of a sudden, from the direction of Wheeler Pass Road.
 
 [00:12:01] Art Bell:  
-In other words.
+Up toward Las Vegas, in other words.
 
 [00:12:02] Caller 2:  
 Yes. Wheeler Pass Road, looking east. I saw like a green particle beam. Yep. That went over to the Nopah.
@@ -431,7 +437,7 @@ You hoarded it?
 Yeah. Before they closed, I kept a little bit of it, but I ran out since then.
 
 [00:25:58] Art Bell:  
-You know, it was a project that we had in mind to try and actually market that because it would go crazy across the country. It would. And nobody else except that one little tiny restaurant in Paris and my wife know how to make it. That's it. Full of about, oh, I don't know, ten or twelve ingredients. My wife would have to tell you, but there's I've never tasted. I don't eat pizza without it. I've got an endless supply here. Oh. Well, that's because I'm married to it. Yeah. Well, listen. Thanks for the call, sir.
+You know, it was a project that we had in mind to try and actually market that because it would go crazy across the country. It would. And nobody else except that one little tiny restaurant in Paris and my wife know how to make it. That's it. It's full of about, oh, I don't know, ten or twelve ingredients. My wife would have to tell you, but there's I've never tasted. I don't eat pizza without it. I've got an endless supply here. Oh. Well, that's because I'm married to it. Yeah. Well, listen. Thanks for the call, sir.
 
 [00:26:30] Caller 5 (Dave):  
 Okay. Thank you.
@@ -623,7 +629,7 @@ See you later, sir.
 All right, bye-bye. Bye.
 
 [00:35:34] Art Bell:  
-All right. Well, so there's somebody involved with the phone company, and so there's been apparently some sort of massive coronary of the system, somehow or another. All right. Well, the only thing I've got open lines for is Pahrump. And as I said, what I'm going to do, because obviously, you know, we can't go on like this forever. What I'm going to do is at the top of the hour if we've not had our service returned, and I'm not too hopeful considering how long it's been from 5:30 now, coming up on 11 o'clock here in the Pacific time zone. Boy, too weird. On my first time caller line, you're on the air.
+All right. Well, so there's somebody involved with the phone company, and so there's been apparently some sort of massive coronary of the system, somehow or another. All right. Well, the only thing I've got open lines for is Pahrump. And as I said, what I'm going to do, because obviously, you know, we can't go on like this forever. What I'm going to do is go to tape here at the top of the hour if we've not had our service returned, and I'm not too hopeful considering how long it's been from 5:30 now, coming up on 11 o'clock here in the Pacific time zone. Boy, too weird. On my first time caller line, you're on the air.
 
 [00:36:17] Caller 8:  
 Hi. Hi, Art.
