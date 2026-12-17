@@ -1394,7 +1394,7 @@ We call Suffolk County and Nassau County.
 [01:08:27] Caller 8:  
 Yeah, that was where I first started listening to political commentary on talk radio. After that, I moved to New Orleans, and I really started to get involved. I started to know what was going on.
 
-[01:08:42] Unknown Speaker 2:  
+[01:08:42] Preston Nichols:  
 Well, what's the question?
 
 [01:08:43] Art Bell:  
@@ -3108,7 +3108,7 @@ Right. According to Bob Barker, she said she started the affair. She came on to 
 [02:34:47] Art Bell:  
 Well, who knows?
 
-[02:34:48] Unknown Speaker 3:  
+[02:34:48] Unknown Speaker 2:  
 Yeah.
 
 [02:34:49] Art Bell:  
