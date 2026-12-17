@@ -419,7 +419,7 @@ My God, 80 volts.
 That's a hell of a carpet.
 
 [00:32:02] Art Bell:  
-That's a hell of a carpet indeed. Plus another thing, an electrostatic charge is here now and gone a second later. That's the nature of static electricity. So how could we be getting these readings? What two weeks later, Colin?
+That's a hell of a carpet indeed. Plus another thing, an electrostatic charge is here now and gone a second later. That's the nature of static electricity. So how could we be getting these readings, what, two weeks later, Colin?
 
 [00:32:15] Colin Andrews:  
 Well, that's right. We were walking across the minor and major axis of both designs many times over, and still we had pulsing 80 volts.
@@ -434,7 +434,7 @@ Absolutely,
 Colin. That's important because this is not a static charge, Art. He said pulsing.
 
 [00:32:32] Art Bell:  
-A pulsing, in other words, a renewed. Absolutely. Yes, that's beyond belief.
+A pulsing, in other words, a renewed- absolutely. Yes, that's beyond belief.
 
 [00:32:37] Colin Andrews:  
 Well, yes, it is, and I think we have two things that we've married together for the first time. I believe this. We clearly need to follow this up because it is a first. We've had dowsers for many years, as you know, Art. Dowsing to many scientists is poo. It's just a party trick. It's nonsense. I've had a great trust in this being the new science of the future. To be honest with you, it's something that the intuitive part of humankind can use to his good and to his benefit. It as you know, the basic art is originally was where people would find water and still do. I know engineers that don't bother with specialized equipment. They will find underground electricity cables, live cables using dowsing.
@@ -470,10 +470,10 @@ Boy, I don't know what would do that, Richard. Hyperspatial physics, particularl
 Now keep in mind that Colin is a certified electrical engineer. This is right up his alley.
 
 [00:34:07] Colin Andrews:  
-It is, Richard. If I might just to add, actually, which is the way this actually was discovered was that we were or I was with a team of two other people measuring that electrostatic field on the top of Milk Hill just before we reached Chilbolton. We were in the field with that very extraordinary so-called galaxy design that 700,000 square feet of crop design, and it actually was an error on my part. I had taken the electrostatic reading in one the first circle in one of those arms and had relayed that to my assistant there, and I was actually moving to position two to take a second reading, but actually forgot to turn the instrument off once we relocated, and I noticed this eighty plus pulse in walking into the next position.
+It is, Richard. If I might just add, actually, which is the way this actually was discovered, was that we were, or I was, with a team of two other people measuring that electrostatic field on the top of Milk Hill just before we reached Chilbolton. We were in the field with that very extraordinary so-called galaxy design that 700,000 square feet of crop design, and it actually was an error on my part. I had taken the electrostatic reading in one the first circle in one of those arms and had relayed that to my assistant there, and I was actually moving to position two to take a second reading, but actually forgot to turn the instrument off once we relocated, and I noticed this eighty plus pulse in walking into the next position.
 
 [00:35:02] Art Bell:  
-What
+What?
 
 [00:35:02] Colin Andrews:  
 And what I found there was that there were seven concentric rings in each of those circles, which is exactly what we have said through dowsers for many years. So what those dowsers have been picking up is indeed this electrostatic boundary.
@@ -515,7 +515,7 @@ I got an email, Colin, while you were there, from the same individual.
 Yes,
 
 [00:36:39] Richard C. Hoagland:  
-I mean we can use his name. His name is Charles Mallet.
+I mean we can use his name. His name is Charles Mallett.
 
 [00:36:41] Colin Andrews:  
 That's right.
@@ -524,7 +524,7 @@ That's right.
 He's the one who's done the stunning ground level shots we have on the web, yes, particularly on you know page two and page three and page four.
 
 [00:36:50] Art Bell:  
-Yeah, if you want to look through these folks on my website, which I'm sure you do now, `artbell.com`. Tonight's guest, and then just below Richard's name, you'll see the links, and you can see all these photographs of this crop circle near the big telescope and the face and all the rest. It's mind blowing stuff.
+Yeah, if you want to look through these folks on my website, which I'm sure you do now, `artbell.com`. Tonight's guest, and then just below Richard's name, you'll see the links, and you can see all these photographs of this crop circle near the big telescope and the face and all the rest of it. It's mind-blowing stuff.
 
 [00:37:06] Richard C. Hoagland:  
 How the crop was woven and swirled down, and what Charles has done is he was able to get samples, both plant samples and apparently soil samples, from within the glyphs, and then control samples from well outside the glyphs, and those are all on their way. I understand to Dr. Levengood.
