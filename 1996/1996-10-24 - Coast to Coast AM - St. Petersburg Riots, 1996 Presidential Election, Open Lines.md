@@ -2170,10 +2170,10 @@ How does one get hold of this?
 I believe he is a professor. I
 
 [01:56:23] Art Bell:  
-Can barely hear you. I'm
+Can barely hear you.
 
 [01:56:24] Caller 33:  
-Sorry. He's a professor at a university in California, and the name slips my mind. But his name is Robert Eisenman.
+I'm sorry. He's a professor at a university in California, and the name slips my mind. But his name is Robert Eisenman.
 
 [01:56:32] Art Bell:  
 Well, I'm all right. I'm sure somebody will send me a fax and let me know how to get hold of him.
