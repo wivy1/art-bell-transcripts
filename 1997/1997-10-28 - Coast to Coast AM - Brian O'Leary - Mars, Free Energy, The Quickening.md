@@ -1490,7 +1490,13 @@ And how the blood is connected, and you know how it was picking up the resonance
 Well, I'm not at all comfortable, thank you, with the technology, not at all. In other words, obviously it is going to be possible. They say to produce a being, to take scrapings from you, or a sample of your DNA, and produce you minus a head and several other things, but the rest of the body would be intact: arms, legs, livers, lung, heart. And how you would keep such a aberration alive, I don't know. But they are suggesting, indeed, it will be possible. I am not comfortable with this, and I think we don't understand enough about the human spirit or soul. To definitively decide to begin producing these clones, for body parts. Without damning our own souls, and I know that seems somewhat religious, and I know it probably sounds somewhat hypocritical coming from somebody who doesn't really have his strict religious beliefs together according to the standards of those who are born again or whatever. But that's what I believe. That we're getting way out ahead of our ability to understand what we are doing. East of the Rockies, you're on the air. Hi.
 
 [02:16:25] Caller 25:  
-Hello. Hello. Hi, Art. Hi. Hello, everybody. Bear with me. I was at a Mike Watt show last night, so I'm on the verge of laryngitis.
+Hello. Hello. Hi, Art.
+
+[02:16:27] Art Bell:  
+Hi.
+
+[02:16:27] Caller 25:  
+Hello, everybody. Bear with me. I was at a Mike Watt show last night, so I'm on the verge of laryngitis.
 
 [02:16:34] Art Bell:  
 I can hear that.
