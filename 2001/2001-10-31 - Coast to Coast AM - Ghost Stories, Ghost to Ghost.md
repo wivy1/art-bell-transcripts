@@ -1090,7 +1090,7 @@ With a shotgun.
 Yeah, it looks like someone's sitting there with a shotgun. We, of course, take off. We run. Gotcha. And we catch our breath and we say, you know, I don't think I think you know, just we're seeing things. You know, there was nothing there. It's dark out, you know. Let's go back. Let's go back and see if it really was a shack there. So we do. We go back, and instead of we still see the shack. It doesn't look like the door's open now. So I decide. Well, me and the guy, a friend of the girl, stay behind, and we decide to venture and see what's going on. The closer we get to the shack, it just vanishes.
 
 [00:55:12] Art Bell:  
-The shack vanishes.
+The shack vanishes?
 
 [00:55:13] Caller 11 (Dave):  
 It- The closer we get, it just starts to-
@@ -1114,10 +1114,10 @@ Yes.
 Exactly. At that same moment that we realize the shack isn't there, there's a graveyard of cars. And when I say a graveyard of cars, it's almost-it was like a. Well, let me just tell you that the cars that were there had-I don't know-we didn't count them, but there was thirty to fifty Corvettes.
 
 [00:55:50] Art Bell:  
-Corvettes?
+Corvairs?
 
 [00:55:51] Caller 11 (Dave):  
-Corvettes.
+Corvairs.
 
 [00:55:51] Art Bell:  
 A lot of Corvettes.
@@ -1126,7 +1126,7 @@ A lot of Corvettes.
 That appeared to be the most deadliest cars ever.
 
 [00:55:53] Art Bell:  
-A lot of Corvettes died.
+A lot of Corvairs died.
 
 [00:55:55] Caller 11 (Dave):  
 They weren't-they weren't like crashed or anything. They just were-they were just there. You know, they were like weathered. You know what I mean? Yes, they were weathered. It looked like vandals had maybe busted out windows, things like that.
@@ -1186,10 +1186,10 @@ All right.
 The house still seems haunted. Never seen any people.
 
 [00:57:50] Art Bell:  
-All right, we're running short on- Okay,
+All right, we're running short on time. Okay,
 
 [00:57:52] Caller 11 (Dave):  
-Okay. About nine months later, a friend of mine tells me that he's seen a bunch of Corvettes parked around that house. And I was like, "Are you kidding me? You know, what are you talking about?" He said, "Man, I just drove by there, you know, an hour ago, and I seen a bunch of Corvettes parked around that house. You were talking about." Yes, I was. So I decided to grab a friend of mine, and we went out there.
+Okay. About nine months later, a friend of mine tells me that he's seen a bunch of Corvettes parked around that house. And I was like, "Are you kidding me? You know, what are you talking about?" He said, "Man, I just drove by there, you know, an hour ago, and I seen a bunch of Corvairs parked around that house you were talking about." Yes, I was. So I decided to grab a friend of mine, and we went out there.
 
 [00:58:18] Art Bell:  
 And?
