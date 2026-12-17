@@ -134,7 +134,7 @@ Yes, I was one of them. I admit it.
 Okay. All right. Well, anyway, so this first sighting, so all these cars slow down, you almost get hit, and you see this thing, and then what?
 
 [00:10:08] Stan Romanek:  
-Well, I was driving along, had my video camera down by my side, and I was actually driving along, and it started as it started moving, I kind of kept up with it, and I sped up in front of it and pulled over, and right at that point when I was getting out of my car, it kind of orientated itself straight up and just popped to about a thousand foot. Now this thing made no noise until it accelerated away, and it made a small sonic explosion.
+Well, I was driving along, I had my video camera down by my side, and I was actually driving along, and it started as it started moving, I kind of kept up with it, and I sped up in front of it and pulled over, and right at that point when I was getting out of my car, it kind of orientated itself straight up and just popped to about a thousand foot. Now this thing made no noise until it accelerated away, and it made a small sonic explosion.
 
 [00:10:36] Art Bell:  
 Oh!
@@ -236,7 +236,7 @@ Well, like I said, we were just at the end of Ohio, driving west on Interstate 8
 Right?
 
 [00:19:31] Stan Romanek:  
-And I had my video camera with me, and I also had binoculars underneath the seat. Well, she yelled, "Let me!" You know, somebody handed me the binoculars, so we handed her the binoculars, and she goes, "Oh my God, it's a UFO!" Well, sure enough, I looked through the binoculars, and it was a perfect, a typical perfect shape UFO.
+And I had my video camera with me, and I also had binoculars underneath the seat. Well, she yelled, "Let me!" You know, somebody handed me the binoculars, so we handed her the binoculars, and she goes, "Oh my God, it's a UFO!" Well, sure enough, I looked through the binoculars, and it was a perfect, your typical perfect disc-shaped UFO.
 
 [00:19:54] Art Bell:  
 Oh, really?
@@ -248,7 +248,7 @@ Now the interesting thing was this thing would hide behind. We there were those 
 All right.
 
 [00:20:27] Stan Romanek:  
-But we tried to pull over, and every time we pulled over, this damn thing would kind of scurry off into a cloud. Now, amazingly enough, I've got just a little bit of footage with this thing on there. I couldn't believe I actually got it, but we sure did. We got it on.
+But we tried to pull over, and every time we pulled over, this damn thing would kind of scurry off into a cloud. Now, amazingly enough, I've got just a little bit of footage with this thing on there. I couldn't believe I actually got it, but we sure did. We got it on video.
 
 [00:20:43] Art Bell:  
 You did catch it, yes.
@@ -344,7 +344,7 @@ Good example with the birds. My friend, my best friend, and I were going to a mo
 You bet.
 
 [00:26:15] Stan Romanek:  
-But for some reason, sparrow. It was like in slow motion. A sparrow flew right into my car, and we it fell to the ground. My friend got out, picked it up, and it was dead. And that to me was the most ludicrous thing I'd ever experienced. And it just got weirder and weirder from there.
+But for some reason, a sparrow. It was like in slow motion. A sparrow flew right into my car, and we it fell to the ground. My friend got out, picked it up, and it was dead. And that to me was the most ludicrous thing I'd ever experienced. And it just got weirder and weirder from there.
 
 [00:26:34] Art Bell:  
 Well, all right. Let's go back to the first sighting.
@@ -440,7 +440,7 @@ Well, no, I was just being kind of funny, I guess.
 Okay.
 
 [00:29:50] Stan Romanek:  
-You know, because they spotlighted my car, I thought, wave at.
+You know, because they spotlighted my car, I thought I'd wave at them.
 
 [00:29:53] Art Bell:  
 Yeah, I hear you. I might do it too, actually.
@@ -1532,7 +1532,7 @@ Yes.
 They were all talking about this and that and blah blah blah blah blah blah. He wakes up, and he told them exactly what everyone in the room was talking about the entire time.
 
 [01:35:25] Art Bell:  
-There you are. It's exactly, well, not exactly, but obviously related to what I'm talking.
+There you are. It's exactly, well, not exactly, but obviously related to what I'm talking about.
 
 [01:35:31] Neil Slade:  
 Very related. Swami Rama, and he was trying to. He did so many things, and we could, you know, we could spend hours, literally talking about this long series of experiments at the Menninger Foundation.
