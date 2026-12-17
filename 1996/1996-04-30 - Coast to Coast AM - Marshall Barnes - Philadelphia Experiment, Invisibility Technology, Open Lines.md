@@ -2731,10 +2731,10 @@ Well, I've tried to understand my first myself in relationship to everything aro
 And then
 
 [02:33:37] Caller 40:  
-Act on
+Act on it.
 
 [02:33:38] Art Bell:  
-It. All right, very good. Well, a search for the truth is important, and that's the only way it's going to get better. If people on a personal, one-on-one basis endeavor to make things better. And I will watch for you having some effect on what I otherwise observe to be a quickly deteriorating situation. East of the Rockies, you're on the air. Hi.
+All right, very good. Well, a search for the truth is important, and that's the only way it's going to get better. If people on a personal, one-on-one basis endeavor to make things better. And I will watch for you having some effect on what I otherwise observe to be a quickly deteriorating situation. East of the Rockies, you're on the air. Hi.
 
 [02:34:04] Caller 41 (Bob):  
 Yes, Art.
