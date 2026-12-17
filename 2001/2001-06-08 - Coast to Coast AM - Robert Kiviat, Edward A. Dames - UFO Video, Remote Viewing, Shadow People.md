@@ -377,7 +377,7 @@ I know.
 So I'm sitting here going, when will we really start to study these things seriously, so that we can say once and for all, it is or is it isn't, and move on? Based on Mars, we may have to go there. We may have to actually get a piece of that thing and bring it back and look at it before anyone's going to be conclusively.
 
 [00:37:24] Art Bell:  
-Well, you know, when they finally do set the Mars mission, the man mission, if we ever get one, it's going to be interesting to see where they decide to land.
+Well, you know, when they finally do set the Mars mission, the manned mission, if we ever get one, it's going to be interesting to see where they decide to land.
 
 [00:37:32] Robert Kiviat:  
 Well, I still believe, as the cover of that Omni magazine article from many many years ago in '94 that I wrote, I still believe the cover said it all. Eventually, you'll see an astronaut walking toward the face of pyramid-like structures, and TV people are going to be watching on television.
@@ -398,7 +398,7 @@ Well, that's just the beginning, and much more.
 When might this come to fruition? Would you guess?
 
 [00:38:09] Robert Kiviat:  
-My feeling is, and we're in talks now, obviously with Fox and with the other network, which will remain nameless. But at this point I will say that our goal is to get the footage on the air by the early fall, the latest. So, Could It Be True? We've launched the series with an amazing hour, and there's one other story you should be aware of.
+My feeling is, and we're in talks now, obviously with Fox and with the other network, which will remain nameless. But at this point I will say that our goal is to get the footage on the air by the early, early fall, the latest. So, Could It Be True? We've launched the series with an amazing hour, and there's one other story you should be aware of.
 
 [00:38:28] Art Bell:  
 Yes.
@@ -416,10 +416,10 @@ But there's one case that is about a Bigfoot shot in the Everglades in Florida, 
 Is it as good technically as the Patterson film?
 
 [00:39:05] Robert Kiviat:  
-I'll let the viewer decide, but I will say this: at least there's a direct provenance. The guy is alive, and boy, I'll say he's alive. He's a very interesting guy, and he has a lot to say about people who think he's a faker. And we like that because again, he takes anybody on. And the video, by the way, again follows many years of sightings in the area of the Everglades down Florida. And again, a legend has been built about the skunk ape, chiefly because there's been some photographs taken. So photographs were first.
+I'll let the viewer decide, but I will say this: at least there's a direct provenance. The guy is alive, and boy, I'll say he's alive. He's a very interesting guy, and he has a lot to say about people who think he's a faker. And we like that because again, he takes anybody on. And the video, by the way, again follows many years of sightings in the area of the Everglades down in Florida. And again, a legend has been built about the skunk ape, chiefly because there's been some photographs taken.
 
 [00:39:37] Art Bell:  
-Some pretty doggone good photographs.
+So photographs were first. Some pretty doggone good photographs, I guess.
 
 [00:39:40] Robert Kiviat:  
 Now the video.
@@ -428,13 +428,13 @@ Now the video.
 Yeah.
 
 [00:39:41] Robert Kiviat:  
-And again, there are people who will say it can't be real, but we're saying, wait a minute. The news took it seriously. We're just like them. We're news people. We take it seriously. Until you can say it's not, at least you have the providence.
+And again, there are people who will say it can't be real, but we're saying, wait a minute. The news took it seriously. We're just like them. We're news people. We take it seriously. Until you can say it's not, at least you have the provenance.
 
 [00:39:55] Art Bell:  
-Listen, the providence on the pictures, I know is really good. I mean, the lady that was not given to any news organization, nor sold, nor the lady gave it to the sheriff's department.
+Listen, the provenance on the pictures, I know, is really good. I mean, the lady that was not given to any news organization, nor sold, nor the lady gave it to the sheriff's department.
 
 [00:40:07] Robert Kiviat:  
-Right now, you're talking about the one that is most recent, and it's tied to that other video I'm telling you about.
+Right. Now, you're talking about the one that is most recent, and it's tied to that other video I'm telling you about.
 
 [00:40:13] Art Bell:  
 Yep.
