@@ -308,7 +308,7 @@ Realm. There's more to
 Realm. Another dimension. Another- I don't know. Something out there. Clearly something occurs, and physical death is not the end.
 
 [00:34:54] Timothy O'Reilly:  
-No, and it kind of makes sense to me too. And being with these people when I interview them, like I said, I spent some time with them before the actual when I set up the camera, and I also interviewed them after I interviewed them separately. I got them together as a group, an informal group, in one of the Elena's apartment actually. We sat around, and I had two cameras set up, and that was great. They would just sat around talking and laughing about their aftereffects, how people reacted to their experience. But I spent some time with these people, and I still talk to some of them since I've done the video. And I get this feeling that they have this feeling that everything's going to be okay. They have the sense that no matter what happens, there are crises in the family, the house burns down, they get into a car accident,
+No, and it kind of makes sense to me too. And being with these people when I interview them, like I said, I spent some time with them before the actual when I set up the camera, and I also interviewed them after I interviewed them separately. I got them together as a group, an informal group, in one of the Elena's apartment actually. We sat around, and I had two cameras set up, and that was great. They would just sat around talking and laughing about their aftereffects and how people reacted to their experience. But I spent some time with these people, and I still talk to some of them since I've done the video. And I get this feeling that they have this feeling that everything's going to be okay. They have the sense that no matter what happens, there are crises in the family, the house burns down, they get into a car accident,
 
 [00:35:47] Art Bell:  
 Just doesn't matter.
@@ -1601,7 +1601,7 @@ Yeah, because I'm under the understanding that you know the priest won't.
 Some would. Some- well, it depends. They will investigate. Most will at least investigate, and you've got to go shopping, literally, and find a priest that will look into it.
 
 [02:23:06] Mark:  
-Okay, we're talking about Catholic priests?
+Okay, you were talking about Catholic priests?
 
 [02:23:08] Art Bell:  
 Yes.
@@ -1793,7 +1793,7 @@ Yes, sir.
 And I think it'd be wonderful to be able to see and watch Hale-Bopp live on the web. And you know, for amateur astronomers around the world who have got good-quality telescopes and you know tied into computers. No question about it.
 
 [02:32:50] Art Bell:  
-No question about it. Talk about a good use of a quick cam, huh?
+No question about it. Talk about a good use of a QuickCam, huh?
 
 [02:32:55] Caller 22:  
 Boy, it sure would be.
@@ -1802,7 +1802,7 @@ Boy, it sure would be.
 It sure would be.
 
 [02:32:57] Caller 22:  
-Yeah, you know, Chuck Shramek said that, you know, the viewing time is pretty short, like a half hour. He'd have to have a lot of different ones.
+Yeah, you know, Chuck Shramek said that, you know, the viewing time is pretty short, like a half hour. So you'd have to have a lot of different ones.
 
 [02:33:04] Art Bell:  
 Well, that is only at present. The viewing time is going to increase. The degree above the horizon is going to increase as we head toward April. Uh huh. So, oh no, it's going to get better and better.
