@@ -1679,13 +1679,16 @@ Great song.
 All right. Was the Rockies? You're on the air with Willie Nelson. Good morning.
 
 [01:24:25] Caller 12:  
-Good morning. Good morning, Willie. Good
+Good morning. Good morning, Willie.
 
 [01:24:27] Willie Nelson:  
-Morning.
+Good morning.
 
 [01:24:28] Caller 12:  
-I wanted to say how much I enjoyed your appearance on the cartoon show King of the Hill. Thank you.
+I wanted to say how much I enjoyed your appearance on the cartoon show King of the Hill.
+
+[01:24:33] Art Bell:  
+Thank you.
 
 [01:24:33] Willie Nelson:  
 Thank you.
