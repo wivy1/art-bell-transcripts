@@ -92,10 +92,22 @@ All right. Well, thank you very much for saying it. Have a good morning, first t
 Good morning.
 
 [00:10:21] Art Bell:  
-Good morning. Let me turn my radio down. Thank you. Always do that right away. Yes.
+Good morning.
+
+[00:10:22] Caller 3 (John):  
+Let me turn my radio down.
+
+[00:10:23] Art Bell:  
+Thank you. Always do that right away.
 
 [00:10:27] Caller 3 (John):  
-My name is John. I'm happen to be the original provider on the STS eighty footage. Oh, really? I'm a close friend of Bill Hamilton's.
+My name is John. I'm in Sacramento.
+
+[00:10:28] Art Bell:  
+Yes, John.
+
+[00:10:29] Caller 3 (John):  
+And I happen to be the original provider on the STS eighty footage. Oh, really? I'm a close friend of Bill Hamilton's.
 
 [00:10:38] Art Bell:  
 Oh, really? All right, then I have a copy of the STS eighty footage. We had a report from Linda Moulton Howe. Did you hear Dreamland this last Sunday?
