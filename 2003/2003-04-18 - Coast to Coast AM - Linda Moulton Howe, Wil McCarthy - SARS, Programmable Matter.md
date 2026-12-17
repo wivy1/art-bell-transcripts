@@ -2006,7 +2006,7 @@ I'm wondering if the electron will move around and a small amount of electrons w
 Yes, absolutely. There are devices like that that are made not using quantum dots but using quantum wells. There are devices in the laboratory right now that do that with very high efficiency. You can do that with silicon as well. There's a device called a Peltier junction, which does exactly what you describe. It's not very efficient, but there are new materials being developed right now, which can do a really good job of that.
 
 [02:48:52] Art Bell:  
-Listen, Wil, we're out of time. I want to thank you for being here, for coming on tonight, and introducing us to this world that, though just my listeners, in all probability, now know about. That's coming. It's been a real pleasure.
+Listen, Wil, we're out of time. I want to thank you for being here, for coming on tonight, and introducing us to this world that just my listeners, in all probability, now know about. That's coming. It's been a real pleasure.
 
 [02:49:08] Wil McCarthy:  
 It's been a pleasure for me too, Art.
@@ -2018,7 +2018,7 @@ Thank you, and I hope everybody goes and gets *Hacking Matter* at Amazon or wher
 Thank you.
 
 [02:49:18] Art Bell:  
-Take care, and for all the rest of you, I want to thank you all. It has been an incredible pleasure sitting back in the seat once again. I will now retreat to the world of my little FM station that I love so much here in Pahrump, Nevada, KNYE. Now Ramona and myself will be doing a program later locally. That's a blast called Tradio. In the meantime, for tonight's national scene, that's it, folks. Thank you. Until next time. Good night.
+Take care, and for all the rest of you, I want to thank you all. It has been an incredible pleasure sitting back in this seat once again. I will now retreat to the world of my little FM station that I love so much here in Pahrump, Nevada, KNYE. Now Ramona and myself will be doing a program later locally. That's a blast called Tradio. In the meantime, for tonight's national scene, that's it, folks. Thank you. Until next time. Good night.
 
 [02:49:56] Art Bell:  
 This is Crystal Gayle. Night night.
