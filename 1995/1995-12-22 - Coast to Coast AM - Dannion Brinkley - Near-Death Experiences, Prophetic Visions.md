@@ -831,8 +831,11 @@ When?
 [01:37:41] Dannion Brinkley:  
 I'm going to Las Vegas on the 20th for to deal with hospice and to talk about well, just tell my story and to talk about how and teach a technique that people can use in hospice work because if I think what I'm right about, as we're into this economic depression. So you're going to be speaking publicly. Yeah.
 
-[01:38:03] Unknown Speaker 1:  
-I want to drag this from you. Where are you going to be and when? On the 20th. Do you know when? 20th.
+[01:38:03] Art Bell:  
+I want to drag this from you. Where are you going to be and when? On the 20th. Do you know when?
+
+[01:38:08] Dannion Brinkley:  
+20th.
 
 [01:38:09] Dannion Brinkley:  
 I'm in Las Vegas, and In Light Times magazine in Las Vegas is putting it on, and I don't know anything else about it.
