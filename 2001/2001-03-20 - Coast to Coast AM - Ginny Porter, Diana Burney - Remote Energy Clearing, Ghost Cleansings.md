@@ -1616,7 +1616,7 @@ Well, black balls have more answers than.
 Well, yeah, that's true.
 
 [01:42:45] Diana Burney:  
-The pendulum, Molly has yes or no.
+The pendulum only has yes or no.
 
 [01:42:47] Art Bell:  
 I'm after the concept thing here. Flipping a coin. How's it different than flipping a coin?
@@ -2477,10 +2477,10 @@ That's WHAS, Louisville, 50,000 circular watts.
 It's absolutely a beautiful signal all night long. Yes, sir. Anyway, I can't solve the California energy problem, but I do have some interesting news about the lima beans. Oh. I hated lima beans: dry, hard, dusty, flavorless, like eating crayons and chalk.
 
 [02:32:11] Art Bell:  
-It is like chalk.
+It is like chalk, isn't it?
 
 [02:32:12] Caller 18:  
-Until I met future wife to be, and her mother made lima beans, and I expected the same horrible thing. And I found something that was totally different. The best thing I can say about them is that even didn't even taste like lima beans.
+Until I met my future wife to be, and her mother made lima beans, and I expected the same horrible thing. And I found something that was totally different. The best thing I can say about them is that even didn't even taste like lima beans.
 
 [02:32:25] Art Bell:  
 Well, what did she do? Irradiate them?
