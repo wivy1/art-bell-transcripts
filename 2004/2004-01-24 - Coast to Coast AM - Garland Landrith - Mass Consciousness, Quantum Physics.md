@@ -285,8 +285,8 @@ Sign up for Streamlink at `www.coasttocoastam.com`, and you can hear tonight's s
 [00:21:31] Art Bell:  
 Here we go.
 
-[00:22:33] Ross Mitchell:  
-Call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903.
+[00:22:33] Ross Mitchell (recording):  
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903.
 
 [00:23:06] Art Bell:  
 Top of the morning, everybody. I'm Art Bell, and we're rocking right now in open lines. So those are the numbers. Join us in the next hour. We're going to be talking about mass consciousness. As you know, one of the very last things that I explored in the full-time show, and I continue to explore throughout the time that I get to spend with you on weekends. I think consciousness, mass consciousness, directed consciousness, may be the most powerful force in the universe. We'll be right back. Right back into the nighttime, as it were, and all of you. Good evening. You're on the air, Coast to Coast AM, on the international line. What is your name? Hello. Hello.
@@ -1317,8 +1317,8 @@ Yes. This is really fascinating. The I was going to bring up another study which
 [01:25:11] Art Bell:  
 Well, yeah. Hold it right there. Actually, we're at the top of the hour, so we'll just hang everybody up here. But there have been some very interesting studies done in war zones. I guess about people knowing what's about to come down. So isn't that interesting? Just before an event, an MRI now can look at your brain, and before the event occurs, your brain lights up like a hundred watt light bulb, just like that. Because your brain, even if you consciously are not aware of the fact that it's coming, your brain knows it's coming, and if you learned how to listen to that signal, well, well, what kind of?
 
-[01:27:01] Ross Mitchell:  
-Art Bell, call the Wild Card line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+[01:27:01] Ross Mitchell (recording):  
+To talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:27:42] Art Bell:  
 That would be me. Dr. Garland Landrith is here, and we're talking about mass consciousness. Well, what consciousness is in the first place, and then mass, and then directed mass consciousness. And in a moment, we had a caller in the first hour who asked a really good question about the process of evolution. I think I'll spring that on the good doctor. We'll be right back.
@@ -1673,7 +1673,7 @@ Well, actually, what I have people do that are like that is I have them go get a
 [01:46:40] Art Bell:  
 Really? Okay. So we don't have to consume lima beans or something truly ugly to grow new brain cells. Okay, hold on. We're at the bottom of the hour. That's interesting. That's first person's ever told me you can actually grow new brain cells, and it figures, it would be vegetables, doesn't it? Or maybe that special drink from the high desert in the middle of the night. When we think about things like this, mass consciousness. This is Coast to Coast AM.
 
-[01:48:45] Ross Mitchell:  
+[01:48:45] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:49:27] Art Bell:  
