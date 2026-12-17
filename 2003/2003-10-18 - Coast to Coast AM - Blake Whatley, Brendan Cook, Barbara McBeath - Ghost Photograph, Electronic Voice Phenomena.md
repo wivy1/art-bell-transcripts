@@ -53,7 +53,7 @@ You know that's interesting because looking at it, I would have guessed the fema
 Mm-hmm.
 
 [00:18:21] Art Bell:  
-I just would have guessed. I don't know. Maybe the clothing, what you can see, but I'm not really sure what it is.
+I just would have guessed. I don't know. Maybe the clothing, what you can see of it. I'm not really sure what it is.
 
 [00:18:27] Blake Whatley:  
 Right, right.
@@ -287,7 +287,7 @@ Okay, and you use an external mic also?
 Yeah, we do. And actually, I found out it just turns out clearer. I mean, the quality of the voice actually seems to be clear when you do use an external mic, and especially, you know, we really use the recorders for two purposes: one to document the entire investigation, and the other, obviously, to record EVP.
 
 [00:49:42] Art Bell:  
-Well, I remember back when we were urging you to try digital. You seem to have the feeling that it would not manifest as easily on digital for some reason as tape. Something about you know the magnetic heads or whatever.
+Well, I remember back when we were urging you to try digital, you seemed to have the feeling that it would not manifest as easily on digital for some reason as tape. Something about you know the magnetic heads or whatever.
 
 [00:49:58] Brendan Cook:  
 Yeah.
@@ -320,7 +320,7 @@ Well, that's true. And actually, that brings up a really interesting point about
 How many times do you both get voices? How frequent is that?
 
 [00:51:12] Barbara McBeath:  
-Well, it's pretty frequent. I mean, I would say that the majority of times when something is picked up, it's picked up by the recorders that are close at hand because we have, well, like Jenny, the one of our other members, she'll carry around the digital, and also a regular mini cassette recorder.
+Well, it's pretty frequent. I mean, I would say that the majority of times when something is picked up, it's picked up by the recorders that are close at hand because we have, well, like Jenny, one of our other members, she'll carry around the digital, and also a regular mini cassette recorder.
 
 [00:51:35] Art Bell:  
 So she's in transition.
@@ -1271,7 +1271,7 @@ You have any proof of that?
 We haven't recorded too many happy sounding ones.
 
 [01:50:04] Art Bell:  
-No. All. Good point, but ah, so then would you think then that, well, sense of humor doesn't get you to heaven? It takes more than that. But ah, well, let's just move on to the next one, I guess. We, you know, you could speculate about this until cows come home, and you almost can't help but do it. You almost can't help but do it because you want to know about the other side. All right, we're still in the Rawlins prison
+No. All. Good point, but ah, so then would you think then that, well, a sense of humor doesn't get you to heaven? It takes more than that. But ah, well, let's just move on to the next one, I guess. We, you know, you could speculate about this until cows come home, and you almost can't help but do it. You almost can't help but do it because you want to know about the other side. All right, we're still in the Rawlins prison
 
 [01:50:39] Brendan Cook:  
 That's right.
