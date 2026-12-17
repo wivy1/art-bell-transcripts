@@ -127,7 +127,7 @@ Well, so I mean, what's it like being an angel? I mean, just from your own persp
 Yeah, well, it's lonely because you cannot really have friends unless they're angels themselves. You have to sort of get along with the right kind of people at that time.
 
 [00:15:05] Art Bell:  
-So have you kind of learned not tell people you're an angel because of the I don't know difficulty it engenders as conversation proceeds from that point?
+So have you kind of learned to not tell people you're an angel because of the I don't know difficulty it engenders as conversation proceeds from that point?
 
 [00:15:13] Caller 1 (Daniel):  
 Well, I tell you, I hate it. I hate telling people about it. And the only reason I have to tell people about it is because I have a book that I've written, and it's supposed to get out to as many people as possible.
@@ -524,7 +524,7 @@ Correct. She said she felt heat on her cheek,
 And that's right. Yes,
 
 [00:36:59] Caller 6 (Danny):  
-Different things like that. Yes. Well, the interesting part about that is the station I listen to out here. Our local station is KFI.
+Different things like that. Yes. Well, the interesting part about that is the station that I listen to out here. Our local station is KFI.
 
 [00:37:07] Art Bell:  
 Yes.
@@ -718,7 +718,7 @@ And that book is called The Conscious Universe. Its author, Dean Radin. In a mom
 Thanks very much, Art.
 
 [00:51:01] Art Bell:  
-Do you carry a now that it's published? Do you carry a copy of this book around just in case you get on a train and run into a couple like that now?
+Do you carry a, now that it's published, do you carry a copy of this book around just in case you get on a train and run into a couple like that now?
 
 [00:51:09] Dean Radin:  
 I don't. But after listening to you read the preface, I think what I should do is have you read the entire book, and then I'll have an audio version that I can give to people.
@@ -761,7 +761,7 @@ Usually, what happens is the lecture will end, and then they'll all rush up to t
 That's what science does.
 
 [00:54:53] Dean Radin:  
-Well, a very small percentage will do it, and the reason is that you know we all have our own agendas, and we're oftentimes paid to do research in a given area, and we don't have the luxury of being able to drop everything and try a new experiment. But it does happen, and happens often enough that we're able to advance the state of the art.
+Well, a very small percentage will do it, and the reason is that you know we all have our own agendas, and we're oftentimes paid to do research in a given area, and we don't have the luxury of being able to drop everything and try a new experiment. But it does happen, and it happens often enough that we're able to advance the state of the art.
 
 [00:55:16] Art Bell:  
 The difficulty, of course, that all of us have is that intertwined with the reality of psi and the reality, perhaps, of global consciousness and so much more that we talk about on this program, in the periphery of all this, or even mixed squarely within, are some people who, frankly, are off on fits of fancy or whatever, and they do the whole concept a fair amount of damage.
@@ -1023,7 +1023,7 @@ I've measured how much force it takes to do that, and I know that no ordinary pe
 Right.
 
 [01:14:17] Dean Radin:  
-So I found a lady who said that she had done it before. So I sat down about foot and a half from her and watched very closely because I wanted to see this happen. At the same time, I was holding a spoon and I was trying to mimic what she was doing.
+So I found a lady who said that she had done it before. So I sat down about a foot and a half from her and watched very closely because I wanted to see this happen. At the same time, I was holding a spoon and I was trying to mimic what she was doing.
 
 [01:14:30] Art Bell:  
 Mm-hmm.
@@ -1065,7 +1065,7 @@ Because I know I did it, and I, what came to mind was that people would talk abo
 Well, you can only imagine that your mind, if you did it, your mind somehow modified the atomic structure of that spoon at a certain point, enabling it to be taffy-like. I mean, there really is no.
 
 [01:15:58] Dean Radin:  
-Well, so after this event, I immediately go back to the literature, and there was a lot done on this in the 1970s. And the conclusion that was reached back then was it is a real phenomenon, doesn't happen all the time. When it happens, it leaves a mark. You know, the thing is bent so you can study it. And what it looks like is though there are there's extreme heat applied to the grain boundary inside the spoon, and of course, if you're trying to bend it in a certain way, then if the grains all melt along a certain line, then it would be very easy to bend it that direction.
+Well, so after this event, I immediately go back to the literature, and there was a lot done on this in the 1970s. And the conclusion that was reached back then was it is a real phenomenon, doesn't happen all the time. When it happens, it leaves a mark, you know, that the thing is bent, so you can study it. And what it looks like is though there are there's extreme heat applied to the grain boundary inside the spoon, and of course, if you're trying to bend it in a certain way, then if the grains all melt along a certain line, then it would be very easy to bend it that direction.
 
 So it can still be a very microscopic effect, but nevertheless, it causes a macroscopic result.
 
@@ -1257,7 +1257,7 @@ All right. Stay right there. My guest is Dean Radin, and to some degree, we are 
 To talk with Art Bell, call the wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:27:50] Art Bell:  
-Back when I was probably some degree recklessly experimenting with this newfound power-that's what you want to call it-I remember, I remember calling it the law of unintended consequences. But Dean Radin said it very elegantly. Being on an airplane, remember that? Trying to spoon bend and then thinking about the aircraft wing. You know, if the plane had gone down, there simply would have been an intensive FAA investigation, which probably would have ended with a sentence like structural failure or something, but that would have been deemed absurd. So that's a much more elegant way of explaining the whole thing. The law of unintended consequences-that certainly would have been one. I believe we were just about to get something something even more fantastic, Dean.
+Back when I was probably some degree recklessly experimenting with this newfound power, if that's what you want to call it,I remember, I remember calling it the law of unintended consequences. But Dean Radin said it very elegantly. Being on an airplane, remember that? Trying to spoon bend and then thinking about the aircraft wing. You know, if the plane had gone down, there simply would have been an intensive FAA investigation, which probably would have ended with a sentence like structural failure or something, but that would have been deemed absurd. So that's a much more elegant way of explaining the whole thing. The law of unintended consequences-that certainly would have been one. I believe we were just about to get something something even more fantastic, Dean.
 
 [01:28:59] Dean Radin:  
 Yes. In August of 2000, I launched a website called GotPsi.com, in which we have a suite of psi games, little games that people can take to see if they might be psychic.
@@ -1521,7 +1521,7 @@ Uh huh. If a super person did appear, do you have the ability to know that I- pe
 We are tracking things like IP number, but whether that would lead us to an individual or not is only in very unusual circumstances could that could we find the person. But a lot of people register for the test. You know, we know we have names, we have emails, and so on. And in fact, we've already done a talent test, and we're about to launch a second phase of the talent test.
 
 [01:41:50] Art Bell:  
-What would happen if you found I don't know the Einstein of PSI? I mean, if you stumbled across the Einstein of PSI, have you all talked about what would ensue?
+What would happen if you found, I don't know, the, I don't know, the Einstein of PSI? I mean, if you stumbled across the Einstein of PSI, have you all talked about what would ensue?
 
 [01:42:04] Dean Radin:  
 We would jump for joy.
@@ -2460,7 +2460,7 @@ Well, you would. I mean, ask a question of what would it feel like from the insi
 Yes.
 
 [02:46:55] Dean Radin:  
-My guess is that would what it would feel like is at times I would lose my sense of me and I would be confused as to whether I'm you and you're me. It becomes a transpersonal connection between us. It would be probably stronger than what people think of as telepathic impressions. It wouldn't be as fleeting as what we typically think of, but it might be very close to what people talk about when they talk about crisis telepathy.
+My guess is that would what it would feel like is that at times I would lose my sense of me and I would be confused as to whether I'm you and you're me. It becomes a transpersonal connection between us. It would be probably stronger than what people think of as telepathic impressions. It wouldn't be as fleeting as what we typically think of, but it might be very close to what people talk about when they talk about crisis telepathy.
 
 When somebody is under crisis, the amount of information that transfers is incredible. It's like veridical information. You feel what the other person's feeling, and you see what they're seeing, and the whole thing. So, I think at some point we might figure out ways of entangling people. Or actually, it's not so much that we entangle them. It's that people are already entangled. We are already entangled with everything.
 
