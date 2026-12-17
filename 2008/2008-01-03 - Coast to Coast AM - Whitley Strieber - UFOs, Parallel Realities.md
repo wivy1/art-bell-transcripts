@@ -9,11 +9,11 @@ From the high desert in the great American Southwest, I bid you all good evening
 
 Three times now. This is something I've really wanted to talk to this audience about for a long time. Three times during his nearly 27 years in prison, Charles Chatman went before a parole board and refused to admit that he was a rapist. His steadfastness was vindicated Thursday when a judge released him because of guess what? New DNA evidence showing he didn't do it. The release of Chatman 47 added to Dallas County's nationally unmatched number of wrongfully convicted inmates. Every time I'd go to parole, they'd want a description of the crime, my version or my version of the crime, whatever. Chatman said, "I don't have a version of the crime. I never did it. I will never admit to doing this crime or any crime that I know I didn't do." And I'm afraid I used to be a very strong advocate of the death penalty, you know, for people who murder. But I think I've changed my mind. There are too many people who have been in line for the big needle or whatever would do them in, and DNA evidence has suddenly come forward, and they're suddenly out in the street again, innocent. So, how many people have we wrongfully convicted and then executed? Apparently, a fair number. Even one would be too many. All right. In a moment, we'll explore a little bit of the rest of the news.
 
-As you know, a lot of theoretical physicists believe that dark matter might be pushing everything around. Well, maybe not. Time is running out, literally. According to one scientist, or actually several scientists, have come up. This is really worth listening to. They've come up with a radical suggestion that the universe universes, plural, actually end may come not with bang, but a standstill. The time could literally be running out and could one day stop all together. The idea that time itself could cease to be Oh, in billions of years, perhaps, and that everything will simply grind to a halt, has been set out by Professor Jose Senovilla, Marc Mars, and Raül Vera of the University of the Basque Country, University in Spain. The motivation for this radical end to time itself is to provide an alternative explanation for dark energy, the mysterious-and I should have said energy, not matter-the mysterious anti-gravitational force that has been suggested to explain a cosmic phenomena that has baffled scientists. Decade ago, astronomers noticed that very distant supernova, exploding stars on the very fringe of the universe, seemed to be moving faster than those nearer to the center, suggesting that they were accelerating as they shot through space. Dark energy was suggested as one possible means of powering the acceleration of the expansion of the cosmos. The problem is, no one has any idea what dark energy is or where it comes from, and those who theorize about such things around the world have been scrambling to find out what it is or get rid of it.
+As you know, a lot of theoretical physicists believe that dark matter might be pushing everything around. Well, maybe not. Time is running out, literally. According to one scientist, or actually several scientists, have come up. This is really worth listening to. They've come up with a radical suggestion that the universe universes, plural, actually end may come not with bang, but a standstill. The time could literally be running out and could one day stop all together. The idea that time itself could cease to be Oh, in billions of years, perhaps, and that everything will simply grind to a halt, has been set out by Professor Jose Senovilla, Marc Mars, and Raül Vera of the University of the Basque Country, University in Spain. The motivation for this radical end to time itself is to provide an alternative explanation for dark energy, the mysterious - and I should have said energy, not matter - the mysterious anti-gravitational force that has been suggested to explain a cosmic phenomena that has baffled scientists. Decade ago, astronomers noticed that very distant supernova, exploding stars on the very fringe of the universe, seemed to be moving faster than those nearer to the center, suggesting that they were accelerating as they shot through space. Dark energy was suggested as one possible means of powering the acceleration of the expansion of the cosmos. The problem is, no one has any idea what dark energy is or where it comes from, and those who theorize about such things around the world have been scrambling to find out what it is or get rid of it.
 
-The team's proposal, which is going to be published in the journal Physical Review, does away altogether with dark energy. Instead, according to the professor, the appearance of acceleration is caused by time itself gradually slowing down, kind of like a clock that needs winding. Quoting, "We do not say the expansion of the universe itself is an illusion," he said. "What we say is it may be an illusion. What may be an illusion is the acceleration of the expansion. That is, the possibility that the expansion is and has been increasing its rate. Instead, if time gradually slows but we naively kept using our equations to derive the changes of the expansion with respect to a standard flow of time, then the simple models that we have constructed in our paper show that an effective accelerated rate of the expansion takes place." While the change would infinitesimally slow from an ordinary human perspective, from the grand perspective of cosmology, one in which scientists study ancient light from the suns that shone billions of years ago, the temporal slowing could be easily measured. Astronomers are able to discern the expansion speed of the universe using so-called redshift. Right, folks, redshift. The principle is the same as that of an ambulance siren, as it gets higher, it does right, as it comes toward you, but then lower as it moves away. Well, in a similar way, a star moving away appears redder in color than one moving toward us. Scientists look for exploding stars, supernova of certain types, that provide, if you will, a benchmark to work against. However, the accuracy of these measurements depend on time remaining invariant throughout the entire universe. If time is indeed slowing down, so that according to this new suggestion, our solitary time dimension is slowly turning into a new space dimension, then the far distant ancient stars seen by cosmologists would therefore, at least from our perspective, look as though they were accelerating. "Our calculations show we would think that the expansion of the universe is accelerating." The group bases its idea on one particular variant of superstring theory-a variant, mind you-a so-called theory of everything in which our universe is confined to the surface of a membrane or brane floating in a higher-dimensional space known as the bulk. That's B-U-L-K. In other words, in some number of billions of years, time would simply cease to be time altogether, and everything is going to stop. "Then everything will be frozen, kind of like a snapshot of one instant, but forever." That's a quote from the professor to *New Scientist* magazine. Our planet, he says, is going to be long gone by then. Imagine that. So instead of dark energy, we have time itself slowing down, and then eventually stopping altogether. I wonder. I wonder what the effects if it's a one of these things where it slows down bit by bit by bit. Yes, very dramatic. Dramatic, of course, when it stops altogether. But if it just slows, there are going to be interim effects that should be very very interesting, wouldn't you think? Would it then seem as though events are getting faster? Could that be one side effect? If time slows, could events seem to be quicker? You know, like for example, a quickening.
+The team's proposal, which is going to be published in the journal Physical Review, does away altogether with dark energy. Instead, according to the professor, the appearance of acceleration is caused by time itself gradually slowing down, kind of like a clock that needs winding. Quoting, "We do not say the expansion of the universe itself is an illusion," he said. "What we say is it may be an illusion. What may be an illusion is the acceleration of the expansion. That is, the possibility that the expansion is and has been increasing its rate. Instead, if time gradually slows but we naively kept using our equations to derive the changes of the expansion with respect to a standard flow of time, then the simple models that we have constructed in our paper show that an effective accelerated rate of the expansion takes place." While the change would infinitesimally slow from an ordinary human perspective, from the grand perspective of cosmology, one in which scientists study ancient light from the suns that shone billions of years ago, the temporal slowing could be easily measured. Astronomers are able to discern the expansion speed of the universe using so-called redshift. Right, folks, redshift. The principle is the same as that of an ambulance siren, as it gets higher, it does right, as it comes toward you, but then lower as it moves away. Well, in a similar way, a star moving away appears redder in color than one moving toward us. Scientists look for exploding stars, supernova of certain types, that provide, if you will, a benchmark to work against. However, the accuracy of these measurements depend on time remaining invariant throughout the entire universe. If time is indeed slowing down, so that according to this new suggestion, our solitary time dimension is slowly turning into a new space dimension, then the far distant ancient stars seen by cosmologists would therefore, at least from our perspective, look as though they were accelerating. "Our calculations show we would think that the expansion of the universe is accelerating." The group bases its idea on one particular variant of superstring theory - a variant, mind you - a so-called theory of everything in which our universe is confined to the surface of a membrane or brane floating in a higher-dimensional space known as the bulk. That's B-U-L-K. In other words, in some number of billions of years, time would simply cease to be time altogether, and everything is going to stop. "Then everything will be frozen, kind of like a snapshot of one instant, but forever." That's a quote from the professor to *New Scientist* magazine. Our planet, he says, is going to be long gone by then. Imagine that. So instead of dark energy, we have time itself slowing down, and then eventually stopping altogether. I wonder. I wonder what the effects if it's a one of these things where it slows down bit by bit by bit. Yes, very dramatic. Dramatic, of course, when it stops altogether. But if it just slows, there are going to be interim effects that should be very, very interesting, wouldn't you think? Would it then seem as though events are getting faster? Could that be one side effect? If time slows, could events seem to be quicker? You know, like for example, a quickening.
 
-All right, look. Open lines. We don't have a whole lot of time for them, but the remainder of this hour devoted to open lines. That means all of you. So here it comes. West of the Rockies, 1-800-618-8255. East of the Rockies, lots of you out east. 800-825-5033. First time callers, we love you. Area code 818-501-4721. Unscreened open lines. So let it ring until I answer, and when I do answer, turn your radio all the way off right away. Wildcard line. We have many of those, so your chances of you know getting through pretty good. Area code 818-501-4109. Finally, internationally, no matter where you are in the world, get hold of your AT&T operator. Tell her you want to call 800-893-0903. That's 800-893-0903. By the way, yet another picture taken yesterday of Asia. Proud daddy. She really is a beauty. Anyway, that one snapped yesterday. You want to see it? Go to `coasttocoastam.com`. Upper. Well, you know, I better check and make sure it's there before I say that. Normally, when you come to the front page of the website, right at the very top, in the middle, you will see something that says "Art's Webcam" or something like that. Let me see. Yes, Art's Webcam is it, and there she is. What a little beauty! Absolutely an incredible little girl. Just an amazing little girl. Really amazing. If you'd like to email me, just before we go to the phones here, you can do so. I'm Art Bell. `artbell@mindspring.com`. M-I-N-D-S-P-R-I-N-G, `mindspring.com` or `artbell@aol.com`. The mindspring address is a bigger mailbox, so you've got a better chance of it getting through there. Here we go, West of the Rockies. You are on the air.
+All right, look. Open lines. We don't have a whole lot of time for them, but the remainder of this hour devoted to open lines. That means all of you. So here it comes. West of the Rockies, 1-800-618-8255. East of the Rockies, lots of you out east. 800-825-5033. First-time callers, we love you. Area code 818-501-4721. Unscreened open lines. So let it ring until I answer, and when I do answer, turn your radio all the way off right away. Wildcard line. We have many of those, so your chances of you know getting through pretty good. Area code 818-501-4109. Finally, internationally, no matter where you are in the world, get hold of your AT&T operator. Tell her you want to call 800-893-0903. That's 800-893-0903. By the way, yet another picture taken yesterday of Asia. Proud daddy. She really is a beauty. Anyway, that one snapped yesterday. You want to see it? Go to `coasttocoastam.com`. Upper. Well, you know, I better check and make sure it's there before I say that. Normally, when you come to the front page of the website, right at the very top, in the middle, you will see something that says "Art's Webcam" or something like that. Let me see. Yes, Art's Webcam is it, and there she is. What a little beauty! Absolutely an incredible little girl. Just an amazing little girl. Really amazing. If you'd like to email me, just before we go to the phones here, you can do so. I'm Art Bell. `artbell@mindspring.com`. M-I-N-D-S-P-R-I-N-G, `mindspring.com` or `artbell@aol.com`. The mindspring address is a bigger mailbox, so you've got a better chance of it getting through there. Here we go, West of the Rockies. You are on the air.
 
 [00:14:43] Caller 1:  
 Yes, Art. I have three, four different things to mention about inventions.
@@ -28,7 +28,7 @@ Okay. One. Have you ever heard of the ZEVCAT Auto?
 No.
 
 [00:14:55] Caller 1:  
-It is filled by ten minutes of electricity. The tank fills up by air compressor. Two hundred is two hundred and thirty one hundred miles on a tanker compressor.
+It is filled by 10 minutes of electricity. The tank fills up by air compressor. Two hundred is- 231 miles on a tank of compressed air.
 
 [00:15:08] Art Bell:  
 Wait, wait, wait, wait, wait. And the exhaust. Wait, wait, wait. It runs on compressed air, right?
@@ -40,10 +40,10 @@ Yes.
 Okay, and it goes how many miles?
 
 [00:15:14] Caller 1:  
-Like 231 miles.
+It's like 231 miles.
 
 [00:15:16] Art Bell:  
-231 miles on one tank, which you can put in there in ten minutes.
+231 miles on one tank, which you can put in there in 10 minutes.
 
 [00:15:20] Caller 1:  
 Yeah, they claim. Yes, I can give you a website for it.
@@ -52,7 +52,7 @@ Yeah, they claim. Yes, I can give you a website for it.
 Card. Ah, no, not on there.
 
 [00:15:25] Caller 1:  
-It went not on there. But here's another one. There's a thing called the Lotus ZAP Auto. They claim that's ten minutes. At a each mile cost about a penny of electricity. Three hundred and thirty five hundred miles. Top speed 155 miles an hour, zero to sixty-four in four seconds will carry five people and luggage.
+It went not on there. But here's another one. There's a thing called the Lotus ZAP Auto. They claim that's 10 minutes. At a each mile cost about a penny of electricity. Three hundred and thirty five hundred miles. Top speed 155 miles an hour, 0 to 64 in 4 seconds. Will carry five people and luggage.
 
 [00:15:52] Art Bell:  
 And it runs on compressed air as well?
@@ -76,10 +76,10 @@ And then I was reading. I was in the library reading an article. It was Popular 
 I've heard of him. Yes, Jay Leno. Yes.
 
 [00:16:32] Caller 1:  
-Claiming he's driving ten days at that time. He's probably still driving it. A car that gets 75 mile-75.8 or 10 miles on a gallon of hydrogen.
+Claiming he's driving 10 days at that time. He's probably still driving it. A car that gets 75 mile-75.8 or 10 miles on a gallon of hydrogen.
 
 [00:16:48] Art Bell:  
-Well, that may well be. All right. Well, listen. Thank you very very much.
+Well, that may well be. All right. Well, listen. Thank you very, very much.
 
 [00:16:51] Caller 1:  
 Art. Art. Art. Art.
@@ -148,7 +148,7 @@ But the list, I couldn't tell you what it all-
 Right. Well, you know that's what we need. We need hard evidence like that. We need more analysis of what's in these things.
 
 [00:19:40] Caller 2 (Larry):  
-Exactly. Now, what they've been doing here, where I work here in Naples, Florida, we've been watching the skies and the coloration of the skies, the clouds. That's different. The clouds are taking on a greenish, reddish hue to them in the sunlight when the sun is not directly in your eyes. But if you look at a eave of a building and you get the glow of the sun, and the clouds are just right, you can see this greenish, reddish hue to it, or a pinkish hue, and it's very different. We've had beautiful sunsets, but there are reddish clouds with these sunsets.
+Exactly. Now, what they've been doing here, where I work here in Naples, Florida, we've been watching the skies and the coloration of the skies, the clouds. That's different. The clouds are taking on a greenish, reddish hue to them in the sunlight when the sun is not directly in your eyes. But if you look at an eave of a building and you get the glow of the sun, and the clouds are just right, you can see this greenish, reddish hue to it, or a pinkish hue, and it's very different. We've had beautiful sunsets, but there are reddish clouds with these sunsets.
 
 [00:20:26] Art Bell:  
 All right. Well, if you have the opportunity, try and gather some of this material some way or another by hook or crook and get it analyzed. We need hard data. Good morning. I'm Art Bell. Well, John in Bronx, New York. Thank you, buddy. He reminds me, as the audience does so frequently, that it was regarding the chemtrails in the Idaho newspaper. How about July 2006, the Idaho Observer, and what they did was report on the analysis of some stuff that fell from the sky from some chemtrails, and it was really, really disgusting. I've read it on the air several times, but those into the chemtrails thing, you might want to take a look, see it. That Idaho Observer. It would be July 2006. If you're doing a search, look for contrails or chemtrails or something like that. I'm sure you'll find it. In a moment, we'll get right back to you. Tomorrow night, Doctor Gary Ridenour, and he sent me a book. Is here's how all this happened. He just sent me a copy of his book called Pandemic, and I sat down and read it right away. This is a medical doctor who can clearly see what's coming with bird flu, and he'll speak about it tomorrow night here on the air. And I'm telling you right now, it's going to scare the hell out of you. So, it is a truly scary show from somebody who knows what's coming. So, if you have the cojones to listen to what may be about to occur, tune in tomorrow night. But be careful; it's going to be rough. All right, wildcard line, you are on the air. Hi.
@@ -229,10 +229,10 @@ Who do you support in the presidential race?
 I support me. Haven't you heard that I put my candidacy? I put my hat, my ten-gallon, ten-star hat in. I am going to be the next president of the United States. 2008 is the year of the clampdown. JC for president. Everybody, when you go to the polls, be sure that God worked your hand to write in JC for president.
 
 [00:25:08] Art Bell:  
-All right, JC. That's it. That's all I can handle. A write-in campaign for JC. I get lots of emails saying the guy is a put-on, and he may be. Well, you know what? He's not a put-on. Actually, he's not a put-on. He sends me email that is just like what you hear on the air, you know, except you can kind of sort of turn down the volume in your brain as you read. So he really believes all this stuff. He actually does. And in terms of the other thing they say, of course, is he's a plant and he's not a plant. Never has been a plant. We've never had. I've never had one plant on this show ever, ever, ever. And I wouldn't. It's not needed. The world is strange enough as it is. Believe me. First time caller line. You're on the air. Hello.
+All right, JC. That's it. That's all I can handle. A write-in campaign for JC. I get lots of emails saying the guy is a put-on, and he may be. Well, you know what? He's not a put-on. Actually, he's not a put-on. He sends me email that is just like what you hear on the air, you know, except you can kind of sort of turn down the volume in your brain as you read. So he really believes all this stuff. He actually does. And in terms of the other thing they say, of course, is he's a plant and he's not a plant. Never has been a plant. We've never had. I've never had one plant on this show ever, ever, ever. And I wouldn't. It's not needed. The world is strange enough as it is. Believe me. First-time caller line. You're on the air. Hello.
 
 [00:26:07] Caller 3:  
-Hello, Art. Thank you very much for putting me on. First time caller from Alberta, Canada.
+Hello, Art. Thank you very much for putting me on. First-time caller from Alberta, Canada.
 
 [00:26:12] Art Bell:  
 Yes, sir.
@@ -271,7 +271,7 @@ Well, yeah, but you're not describing it to me. In other words, you're saying th
 Well, we could, in a sense, that there's certain products from North America, South America, that we control. You know, the wheat, oil, stuff like this is a product itself that's sold all over the world, and both Canada, United States, control the world and wheat and you know production of cars, airplanes, stuff like this. You know, that is a given. But to give away our sovereignty, each country,
 
 [00:28:17] Art Bell:  
-I know, I know, it's a very hard to swallow concept. I completely agree with you, and to even toy around with the sovereignty of the United States is a not a pleasing thought at all. I just I'm not sure how we're going to compete in a world that has decided to align in the manner that it's obviously doing. Europe's pretty well wrapped up already, and Asia's right on the cusp of doing it. How are we going to compete? We have to look to the future and decide how this is going to happen. Now we're not ready to do it yet, obviously, but I think someday the Americas are going to have to join in some sort of economic fashion to be competitive in the world. I'm not saying actually, I'm not saying right now what I think because I'm not sure myself, it's just not a fun idea to consider. Well, we've known all our life our sovereignty. In any way watered down is just not a good thought. East of the Rocky. Oops, you would have been. Let's get rid of that and push that button. I'm learning some new buttons here, and go to the international line. You're on the air. Hello.
+I know, I know, it's a very hard to swallow concept. I completely agree with you, and to even toy around with the sovereignty of the United States is a not a pleasing thought at all. I just I'm not sure how we're going to compete in a world that has decided to align in the manner that it's obviously doing. Europe's pretty well wrapped up already, and Asia's right on the cusp of doing it. How are we going to compete? We have to look to the future and decide how this is going to happen. Now we're not ready to do it yet, obviously, but I think someday the Americas are going to have to join in some sort of economic fashion to be competitive in the world. I'm not saying actually, I'm not saying right now what I think because I'm not sure myself, it's just not a fun idea to consider. Well, we've known all our life our sovereignty. In any way watered down is just not a good thought. East of the Rockies. Oops, you would have been. Let's get rid of that and push that button. I'm learning some new buttons here, and go to the international line. You're on the air. Hello.
 
 [00:29:39] Caller 4:  
 Hey, how's it going?
@@ -280,7 +280,7 @@ Hey, how's it going?
 Very well, sir.
 
 [00:29:42] Caller 4:  
-Your environment. What did you say?
+You're an environmentalist. What did you say?
 
 [00:29:44] Art Bell:  
 I would say yes.
@@ -346,7 +346,7 @@ Hey, Art. Hey, this is Jeff in Albion, California. AM DXing on KFI 640, about 64
 Yeah, well, that's one hell of a signal on 640.
 
 [00:31:37] Caller 5 (Jeff):  
-Yeah, it's coming in pretty good up here, and about 125 miles north of San Francisco. I wanted to tell you your voice sounds about ten years younger after you've quit smoking here, and I thought maybe they were doing a rerun on the first night of the prediction shows when I first tuned you in, and I wanted to commend you on that, and I hope you keep going and with that and can hang with it. It sounds you sound really good.
+Yeah, it's coming in pretty good up here, and about 125 miles north of San Francisco. I wanted to tell you your voice sounds about 10 years younger after you've quit smoking here, and I thought maybe they were doing a rerun on the first night of the prediction shows when I first tuned you in, and I wanted to commend you on that, and I hope you keep going and with that and can hang with it. It sounds you sound really good.
 
 [00:32:00] Art Bell:  
 Well, thank you. It's a month. It's killing me.
@@ -418,7 +418,13 @@ Hi, I'm from Ohio. The station I listen to is WTAM.
 Oh yes, of course.
 
 [00:35:06] Caller 6 (Helen):  
-And the first thing I want to say is I love your show. I love you, and I want to say congratulations on your new family, and a very very blessed and healthy new year to you and yours and all of the listeners. I've been listening to Coast to Coast for around twelve years, and I have a question that's kind of dumb, but I've always been curious. Why do you need to know the location when people call? It's just curiosity.
+And the first thing I want to say is I love your show. I love you, and I want to say congratulations on your new family.
+
+[00:35:18] Art Bell:  
+Thanks.
+
+[00:35:18] Caller 6 (Helen):  
+And a very, very blessed and healthy new year to you and yours and all of the listeners. I've been listening to Coast to Coast for around 12 years, and I have a question that's kind of dumb, but I've always been curious. Why do you need to know the location when people call? It's just curiosity.
 
 [00:35:43] Art Bell:  
 You don't. I don't need to know. It's as you just mentioned. It's just curiosity. I'm just curious where people are.
@@ -427,7 +433,7 @@ You don't. I don't need to know. It's as you just mentioned. It's just curiosity
 Oh, I just wondered.
 
 [00:35:54] Art Bell:  
-Yeah, absolute curiosity, and that's all there is to it. I think it stems, for me, anyway, from ham radio, you know, it's for me, it's the magic of radio. Radio that sends a signal to the ionosphere, bounces back to Earth, then back to the ionosphere, and back to Earth again. I a little while ago was listening to 640 from Los Angeles, right? KFI, the monster in Los Angeles, and I don't know, it's just I absolute curiosity. Whenever I'm talking to somebody who's listening to me on the radio, be it ham radio or a commercial, I get a thrill of knowing where they are, thousands of miles, sometimes as much as nine or ten thousand miles away, so I don't know. There's some kind of thrill in it for me. West of the Rockies, you're on the air.
+Yeah, absolute curiosity, and that's all there is to it. I think it stems, for me, anyway, from ham radio, you know, it's for me, it's the magic of radio. Radio that sends a signal to the ionosphere, bounces back to Earth, then back to the ionosphere, and back to Earth again. I a little while ago was listening to 640 from Los Angeles, right? KFI, the monster in Los Angeles, and I don't know, it's just I absolute curiosity. Whenever I'm talking to somebody who's listening to me on the radio, be it ham radio or a commercial, I get a thrill of knowing where they are, thousands of miles, sometimes as much as 9,000 or 10,000 miles away, so I don't know. There's some kind of thrill in it for me. West of the Rockies, you're on the air.
 
 [00:36:53] Caller 7 (Marcella):  
 Hi, my name is Marcella, and I just had a question.
@@ -466,7 +472,7 @@ And so you know, they. I asked them. I said, "Is it time for me to go?" And I've
 We have very little time.
 
 [00:39:18] Caller 7 (Marcella):  
-Yeah, and actually, the question is: Is this lady actually? I mean, I don't know what these dreams mean. You know, that's my question. Is
+Yeah, and actually, the question is: Is this lady actually? I mean, I don't know what these dreams mean. You know, that's my question. Is-
 
 [00:39:27] Art Bell:  
 Well, I'm certainly not going to be the one to be able to tell you what it means. However, if somebody who has already passed, or a group, even more so that have already passed, are able to have a dialogue with you, telling you it's not yet your time, then perhaps you are in a position to tell me what it all means. That's right. From the middle of the desert, where the rains are about to start coming down, and they tell us it'll be about five days. And of course, whatever we get, California gets first, and probably more of it. All right, coming up in a moment, my very good friend Whitley Strieber. He is the author of many, many best-selling novels and works of non-fiction. Four movies have been made from his books. Most recently, the 2004 mega-hit "The Day After Tomorrow," based on his novel "Superstorm." Actually, could have reworded that. Our novel "Superstorm," written with me. Among his best-known novels are The Wolfen and The Hunger, both of which were made into films. He's also written other bestsellers, including Billy, Cat Magic, Majestic, Warday, my personal favorite, Nature's End, Communion, and Transformation. My goodness! His latest book, The Grays, a thriller about what happens when aliens land. It's being made into a film by Sony Pictures. In 1999, he co-produced with Mark Wolper a special for NBC based on his book Confirmation. At present, he and Mark are producing a remake of Wolfen for A&E. You might look for that. He also has an internet radio program, Dreamland, and of course his website, `unknowncountry.com`, is the single most popular edge science website in the world. In a moment, Whitley Strieber.
@@ -492,7 +498,7 @@ Of the CG, yeah, of the animations on YouTube. That was not the stills. I'm sorr
 Oh, oh, oh, okay.
 
 [00:44:30] Whitley Strieber:  
-The animations. We couldn't find any animations on YouTube that were real. Most UFO. I would. My guess is that more than ninety percent of the UFO footage on YouTube is fake.
+The animations. We couldn't find any animations on YouTube that were real. Most UFO. I would. My guess is that more than 90% of the UFO footage on YouTube is fake.
 
 [00:44:41] Art Bell:  
 Probably, yeah.
@@ -540,10 +546,10 @@ And that the answer has to be, "Well, we don't know what that is, and we can't d
 Oh yes,
 
 [00:47:57] Whitley Strieber:  
-You know, I was at my the storage space where we keep the old Communion letters a few days ago, because there is a man, a wealthy man interested in possibly digitizing the letters for use by scientists. And I was looking at these boxes and boxes of these letters, some of them twenty and more years old, also carefully cataloged, that are sitting there, ready and waiting. This is a communication, mankind's first interaction, communication with another world, and it sits in a warehouse, gathering dust. There are thousands and thousands of those letters, each one of them filled with detailed information about what happened to this person, how they perceived it in their lives, and it's absolutely amazing that in all this time, despite my efforts, no scientist has been willing to touch this, no foundation has been willing to grant money for it. All I have ever gotten is the National Academy of Sciences frowns on UFO research, or the CIA frowns on UFO.
+You know, I was at my the storage space where we keep the old Communion letters a few days ago, because there is a man, a wealthy man interested in possibly digitizing the letters for use by scientists. And I was looking at these boxes and boxes of these letters, some of them twenty and more years old, also carefully cataloged, that are sitting there, ready and waiting. This is a communication, mankind's first interaction, communication with another world, and it sits in a warehouse, gathering dust. There are thousands and thousands of those letters, each one of them filled with detailed information about what happened to this person, how they perceived it in their lives, and it's absolutely amazing that in all this time, despite my efforts, no scientist has been willing to touch this, no foundation has been willing to grant money for it. All I have ever gotten is the National Academy of Sciences frowns on UFO research, or the CIA frowns on UFO research.
 
 [00:49:17] Art Bell:  
-These are letters you received after the publication of Communion,
+These are letters you received after the publication of Communion?
 
 [00:49:21] Whitley Strieber:  
 Publication of Communion. Yeah, when we were still in paper letters, we still get them every day on email. We have those saved too.
@@ -600,13 +606,13 @@ Well, the interesting thing is, Linda and I have Linda sort of came up with that
 That's right.
 
 [00:54:23] Whitley Strieber:  
-They're large, complex, weird-looking things. I mean, weird. They don't seem to have any. They're not aerodynamic at all. They don't have anything to do with lift as we understand it. And the way this thing moved, it obviously didn't. I mean, it didn't. It didn't care about that wind at all. It was like it was might as well been moving across a street or something. It was so so smooth.
+They're large, complex, weird-looking things. I mean, weird. They don't seem to have any. They're not aerodynamic at all. They don't have anything to do with lift as we understand it. And the way this thing moved, it obviously didn't. I mean, it didn't. It didn't care about that wind at all. It was like it might as well have been moving across a street or something. It was so, so smooth.
 
 [00:54:51] Art Bell:  
 Could you make a guess at speed?
 
 [00:54:55] Whitley Strieber:  
-No, not fast. Twenty, thirty miles an hour at most. It was moving very slowly. It was a-it was not in any hurry. It was not in any trouble. It was just moving slowly along. And after that, I thought to myself, "My God, my God, what has gone on in this house over the past few hours?" In some way, I think has to do with that thing and the way it was affecting my mind, and it was simply extraordinary, Art. I want to before I go on. I want to read to you a. This is from the September 23 press release from `breitbart.com` and it's also repeated in the New Scientist magazine. "Parallel universes really do exist, according to a mathematical discovery by Oxford scientists, described by one expert as 'one of the most important developments in the history of science.'"
+No, not fast. 20, 30 miles an hour at most. It was moving very slowly. It was a- it was not in any hurry. It was not in any trouble. It was just moving slowly along. And after that, I thought to myself, "My God, my God, what has gone on in this house over the past few hours?" In some way, I think has to do with that thing and the way it was affecting my mind, and it was simply extraordinary, Art. I want to before I go on. I want to read to you a. This is from the September 23 press release from `breitbart.com` and it's also repeated in the New Scientist magazine. "Parallel universes really do exist, according to a mathematical discovery by Oxford scientists, described by one expert as 'one of the most important developments in the history of science.'"
 
 Now this is because this has been a theory, but these mathematicians have narrowed it down to the point they have nailed it down, and they believe that actual physical parallel universes are here now, all around us.
 
@@ -644,7 +650,7 @@ Art, it's the first really intense one in a very long time, years. I can't say a
 All right. Again, I and let's just cover this, and then we'll go to those two hours. But numerically, the odds of Whitley Strieber, one man, having the number of encounters that you've had years apart, albeit, you know, it just doesn't work unless, as you pointed out, it all began and is continuing in with you and your family.
 
 [01:00:56] Whitley Strieber:  
-Well, you know, I don't think it's quite true that it would be that unusual. The what would be unusual and is unusual are the cases where it is a single encounter in a whole lifetime. Mostly, people have this starting in their childhood and going right through their lives, and then it starts generally happening to their children and it goes through their lives. It's a it is generational and familial experience, and I've had I know people who have had many many more encounters than I have had, and who some of whom have the visitors in their lives almost all the time to the point where it becomes impossible to tell where reality ends and fantasy begins because they just lose they lose focus completely. I don't think I have lost focus. I've been really careful, attempting not to lose focus, and which is probably why I'm reporting now this encounter after so many years, and because there is an element of the real to it. It's I don't think it was imaginary. Now, going back to the familial aspect of it, I know that my generation in my family and the previous generation in my family have had experiences because my uncle, while he-I don't think he-he ever never mentioned any close encounters to me. He was involved with debris or knew about the debris that was brought from Roswell to Wright Field, and his commanding officer, General Arthur Exon, knew a great deal about it. And it was their comments about it that I based my novel, my work of fiction, Majestic, on about the Roswell incident. And incidentally, we're going to have a series, I think, on TNT if the writers' strike ever ends, called Majestic. They're all set to get started with it once we once the strike's over. So that'll be something interesting. It's not about the majestic the Roswell period in 1947. It's about what Majestic, the Majestic group would be doing behind the scenes now. So it should be very interesting.
+Well, you know, I don't think it's quite true that it would be that unusual. The what would be unusual and is unusual are the cases where it is a single encounter in a whole lifetime. Mostly, people have this starting in their childhood and going right through their lives, and then it starts generally happening to their children and it goes through their lives. It's a- it is a generational and familial experience, and I've had I know people who have had many, many more encounters than I have had, and who some of whom have the visitors in their lives almost all the time to the point where it becomes impossible to tell where reality ends and fantasy begins because they just lose they lose focus completely. I don't think I have lost focus. I've been really careful, attempting not to lose focus, and which is probably why I'm reporting now this encounter after so many years, and because there is an element of the real to it. It's I don't think it was imaginary. Now, going back to the familial aspect of it, I know that my generation in my family and the previous generation in my family have had experiences because my uncle, while he- I don't think he- he ever never mentioned any close encounters to me. He was involved with debris or knew about the debris that was brought from Roswell to Wright Field, and his commanding officer, General Arthur Exon, knew a great deal about it. And it was their comments about it that I based my novel, my work of fiction, Majestic, on about the Roswell incident. And incidentally, we're going to have a series, I think, on TNT if the writers' strike ever ends, called Majestic. They're all set to get started with it once we once the strike's over. So that'll be something interesting. It's not about the majestic the Roswell period in 1947. It's about what Majestic, the Majestic group would be doing behind the scenes now. So it should be very interesting.
 
 [01:03:15] Art Bell:  
 You know, I thought that the writers' strike might have ended because I'm seeing some series come back with new episodes.
@@ -668,7 +674,7 @@ Or the scripts were completed before the strike started.
 I see. All right. All right. Let's get to the two hours in question now. I'd really like to know what went on during those two hours.
 
 [01:03:42] Whitley Strieber:  
-Okay. Well, we were in a in Santa Monica where we have we borrow an apartment in Santa Monica from friends when we're living when we're here and or there. We're not there now, but when we are there, and we went to bed about 11:30, and the first thing that happened was I had an urge to read something from The Key, and which was unusual because I really don't pick up The Key very often. I you know I was I'm aware of what's in The Key. Obviously, I've read it and written it and been having involved in my life for years, but I read this material and I had almost immediately afterwards I had an intense desire to meditate. That was quite similar to what, although it didn't occur to me until afterwards. But it used to be, I would literally be called by the visitors to meditate and to go into the meditation room I had when we had our cabin in upstate New York nightly, sometimes three or four times a night. And I didn't realize this was the same thing, but I went and I meditated for a while, and it was a perfectly nice, it was a very powerful meditation. It was a very physical, strong meditation. And then I went back to bed. I woke up quite agitated at about two o'clock in the morning. I couldn't sleep. I at two. I was writing business emails at 2:17 because I. The next morning, I looked on the emails I had written and I saw the time. I was sitting in there writing these business emails at two.
+Okay. Well, we were in a in Santa Monica where we have we borrow an apartment in Santa Monica from friends when we're living when we're here and or there. We're not there now, but when we are there, and we went to bed about 11:30, and the first thing that happened was I had an urge to read something from The Key, and which was unusual because I really don't pick up The Key very often. I you know I was I'm aware of what's in The Key. Obviously, I've read it and written it and been having involved in my life for years, but I read this material and I had almost immediately afterwards I had an intense desire to meditate. That was quite similar to what, although it didn't occur to me until afterwards. But it used to be, I would literally be called by the visitors to meditate and to go into the meditation room I had when we had our cabin in upstate New York nightly, sometimes three or four times a night. And I didn't realize this was the same thing, but I went and I meditated for a while, and it was a perfectly nice, it was a very powerful meditation. It was a very physical, strong meditation. And then I went back to bed. I woke up quite agitated at about two o'clock in the morning. I couldn't sleep. I at two. I was writing business emails at 2:17 because I. The next morning, I looked on the emails I had written and I saw the time. I was sitting in there writing these business emails at 2:17.
 
 [01:05:28] Art Bell:  
 All right, so we know you weren't asleep then,
@@ -728,7 +734,7 @@ Well, the thing that was weird was that I actually didn't at first I did, but th
 Wow!
 
 [01:11:35] Whitley Strieber:  
-And I, you know, I was just well, you know, let me here's a you know they talk about the multiverse, but here's one of these guys talking. This is a one of the scientists who's working on this called David Papineau says in the New Scientist in the I guess this is the September 22 issue of the New Scientist. Last September 22, he says: "Suppose that you are driving recklessly and narrowly avoid crashing into another car. "You might think 'lucky escape,' but you should be feeling guilty about the passengers one of your other selves has killed." This is a scientist talking. He says, "You hope your football team will win a match, but that's meaningless. They both win and lose every match they play." This is a scientist talking about the way they believe the world really is, and I think on that night I got a taste of what is really happening, and I was left thinking to myself that we have some kind of a filter that keeps us from seeing what we really are. Because if we did see what we really are, what we would be is not individuals, but a kind of waveform moving through time on some incredible and mysterious journey. I mean, art-
+And I, you know, I was just well, you know, let me here's a you know they talk about the multiverse, but here's one of these guys talking. This is a one of the scientists who's working on this called David Papineau says in the New Scientist in the I guess this is the September 22 issue of the New Scientist. Last September 22, he says: "Suppose that you are driving recklessly and narrowly avoid crashing into another car. You might think 'lucky escape,' but you should be feeling guilty about the passengers one of your other selves has killed." This is a scientist talking. He says, "You hope your football team will win a match, but that's meaningless. They both win and lose every match they play." This is a scientist talking about the way they believe the world really is, and I think on that night I got a taste of what is really happening, and I was left thinking to myself that we have some kind of a filter that keeps us from seeing what we really are. Because if we did see what we really are, what we would be is not individuals, but a kind of waveform moving through time on some incredible and mysterious journey. I mean, Art-
 
 [01:13:14] Art Bell:  
 That's really something.
@@ -740,7 +746,7 @@ It blew away my understanding of what it is to be human.
 Well, it blows away our understanding of a lot. Yeah, if that really is the nature of everything, then the life we think we're leading is kind of like just one piece of a multifaceted matrix.
 
 [01:13:42] Whitley Strieber:  
-Exactly, but what the interesting thing is that it didn't feel. You would think that something like that would feel aimless, like everything was kind of happening, but it didn't feel that way at all. There, I felt like that I my soul, which is kind of expressing itself through all of these lives, has an aim that is much larger than any one of these lives sees. And for a few moments on that night, I was in the greater consciousness that is the real me, and I thought to myself, "My goodness, it's a big thing to be a human being. It is much bigger, much bigger than we have imagined."
+Exactly, but what the interesting thing is that it didn't feel. You would think that something like that would feel aimless, like everything was kind of happening, but it didn't feel that way at all. It felt like that I my soul, which is kind of expressing itself through all of these lives, has an aim that is much larger than any one of these lives sees. And for a few moments on that night, I was in the greater consciousness that is the real me, and I thought to myself, "My goodness, it's a big thing to be a human being. It is much bigger, much bigger than we have imagined."
 
 [01:14:31] Art Bell:  
 Whitley, at any point, were you aware of any entities, creatures, whatever you want to call them, manipulating what was occurring to you?
@@ -779,7 +785,7 @@ Well, except you're look, you're a communicator. You write books about this kind
 And I'll bet you that there are people listening to this, or will hear about it, or learn about it.
 
 [01:16:29] Art Bell:  
-Oh, I'm sure
+Oh, I'm sure.
 
 [01:16:30] Whitley Strieber:  
 Now or in the future, and it will be very useful to them. That somewhere someone will crack the code because of what happened. That's my guess. I don't think it has as much to do with me or even with our generation as it probably does with future generations. Because in time, scientists will be able will become emotionally able. It's all emotional. This whole thing about denial of the visitors' existence, the denial of UFOs, and all the laughing and stuff. It has to do with emotions and feelings of powerlessness that make us afraid. That will pass, and when it does pass, people will look back and they will listen to these recordings, and they will think to themselves, "Well, here this man is reporting real events. Now we can set about understanding and finding the real laws of consciousness and life that make those event made those events possible."
@@ -854,7 +860,7 @@ Well, I don't think that. I will tell you, I want to tell you another incident.
 Sure.
 
 [01:26:38] Whitley Strieber:  
-That's this goes back twenty years, and this one was witnessed. And what happened was, I was taking a little boy who was one of my son's friends from our country house to a diner where I would meet his father, and we would transfer boys. And he was down; his place was down in the Delaware Water Gap, and I was in upstate New York and we would trade kids at this point. It was halfway between the two houses.
+That's- this goes back 20 years, and this one was witnessed. And what happened was, I was taking a little boy who was one of my son's friends from our country house to a diner where I would meet his father, and we would transfer boys. And he was down; his place was down in the Delaware Water Gap, and I was in upstate New York and we would trade kids at this point. It was halfway between the two houses.
 
 [01:27:06] Art Bell:  
 Right.
@@ -871,7 +877,7 @@ And I, as soon as I came off the mall, instead of going up toward the overpass, 
 His dad is super skeptical and has explained not only to his son but also to my son that they shouldn't believe a word I say, that I have a big imagination, that Communion is all in my head, et cetera, and so forth. So I'm sort of hoping the boy hasn't said anything because he's not, you know, he's just sort of let it go. And I'm, you know, we drive back in silence. Finally, the guy. We get back to the diner. The guy is standing in the bed of his truck. I mean, looking for us at this point. And we get back. The boy jumps out of the car and goes running across to his father, yelling, "Daddy, Daddy! Whitley took me on a ride through the Twilight Zone." Now, I got back then, and I got back now, but I, am left kind of unstuck feeling. I don't feel. I feel like I could slip out somehow.
 
 [01:30:38] Art Bell:  
-Well, you know, about to ask that, have you ever been concerned that you might arrive in a place that you cannot exit?
+Now, you know, I was about to ask that. Have you ever been concerned that you might arrive in a place that you cannot exit?
 
 [01:30:46] Whitley Strieber:  
 Absolutely. I have many times. I think of that all the time. In fact, Art, I normally wake up about 4:30 every morning, but and I have since I had the first close encounter experience in 1985, with in a state of shock. I go I wake up. I feel like something is about to go wrong, and I wake up suddenly. And yes, I have felt often, and I have been very obsessed with the possibility of people getting caught up in this and never coming back. Never really found a case. I found a couple of hints. There were hints here and there in the Communion letters, the letters we received, and there were a few cases that came up that are reflected in fictionally in my book, The Grays. That you know, there's I sort of I created a situation in The Grays where a woman is taken, but she eventually gets back. And I've often wondered, are there cases where people disappear and never come back?
@@ -958,7 +964,7 @@ And that they have in another universe, they have figured out how to cross the b
 But perhaps not with biological entities,
 
 [01:37:07] Whitley Strieber:  
-Not biologically. And yet, what happened to me and the little boy? We were in a jeep. Yeah, we were in a jeep, and it happened. It was a real event.
+Not biologically. And yet, what happened to me and the little boy? We were in a jeep. Yeah, we were in a jeep, Art, and it happened. It was a real event.
 
 [01:37:20] Art Bell:  
 Well, it was real to you. It was real to the boy,
@@ -982,7 +988,7 @@ Both. But remember this, or I haven't said this yet. This didn't happen. It star
 Oh, indeed, you didn't tell me that.
 
 [01:38:29] Whitley Strieber:  
-I was waiting for the moment, and this is the moment. If we've got time, we got a couple minutes. I think.
+I was waiting for the moment, and this is the moment. If we've got time, we've got a couple minutes, I think.
 
 [01:38:34] Art Bell:  
 Well, actually, we don't.
@@ -1036,7 +1042,7 @@ They both saw this.
 Wow.
 
 [01:42:56] Whitley Strieber:  
-And I, you know, Art, it's not that I'm crazy. It's that something is crazy in the something around me, and I'm around a lot of people. I'm not the only. I'll bet you'll find other people have had very similar experiences because you know better than anybody. People in the real world have really weird things happen to them all the time, to the extent that what you have to say in the end is, there is part of our lives that we don't talk about because it would derange our ability to understand and to make sense of our world, to make sense of it. Because when you start to talk about things like this and start to recognize these things, the world stops making the kind of convenient sense we need to live our lives, do our jobs, have our families, and go on every day.
+And I, you know, Art, it's not that I'm crazy. It's that something is crazy in the something around me, and I'm around a lot of people. I'm not the only. I'll bet you you'll find other people have had very similar experiences because you know better than anybody. People in the real world have really weird things happen to them all the time, to the extent that what you have to say in the end is, there is part of our lives that we don't talk about because it would derange our ability to understand and to make sense of our world, to make sense of it. Because when you start to talk about things like this and start to recognize these things, the world stops making the kind of convenient sense we need to live our lives, do our jobs, have our families, and go on every day.
 
 [01:44:06] Art Bell:  
 That's quite true.
@@ -1051,10 +1057,10 @@ Well, when you start adding on the witnesses as you have, it gets a lot more dif
 Throughout my experience of life of this, there has been always just enough witness to enable to prevent me, I should say, from doing what I've always, I guess, wanted to do, which is dismiss it as the work of an overactive imagination.
 
 [01:45:03] Art Bell:  
-Sure,
+Sure.
 
 [01:45:04] Whitley Strieber:  
-The crazy is not a word I would apply to myself because I live a very rational, normal life.
+So crazy is not a word I would apply to myself because I live a very rational, normal life.
 
 [01:45:10] Art Bell:  
 Well, no, but some listening might.
@@ -1078,7 +1084,7 @@ We don't know. We have no idea. We have no idea.
 So Anne has an intuitive ability of some sort,
 
 [01:46:24] Whitley Strieber:  
-A very strong one, a very strong one, and the visitors. It wasn't something that was like dream-like. The visitors would come into the house at times. We would-we struggled many times, and at one time, even with low-light cameras to get imagery of them, and they intentionally avoided that. They wouldn't let that happen.
+A very strong one, a very strong one, and the visitors. It wasn't something that was like dream-like. The visitors would come into the house at times. We would- we struggled many times, and at one time, even with low-light cameras to get imagery of them, and they intentionally avoided that. They wouldn't let that happen.
 
 [01:46:48] Art Bell:  
 Well, again, the appearance of these drones so widely marks, you know, a sea change in what's going on. Has Linda? I haven't had an opportunity to talk to Linda. Has Linda had any thoughts on what this might mean? What kind of change we're in the middle of right now?
@@ -1120,7 +1126,7 @@ Okay, I have two reasons. One of them was told me by my uncle, and the other was
 Right.
 
 [01:52:10] Whitley Strieber:  
-Now the other one was very interesting. It was that a physicist called Dr. John von Neumann, back in the early fifties, had written a short paper, classified paper, stating that it's possible that our perception mediates the way the world actually is, and that these creatures, even if they're only from another planet and not from a parallel universe or so forth, have a very limited ability to enter our world because our minds reject them. In effect, and if the government admits that they are real, this could be a tripwire. It could open a door that could never be closed again, and we have no idea what that would mean and can't know. We can't test it. It's untestable. I wrote a short story called "The Open Doors," which is on the in the subscriber section of my website, which people who go in there can read. And incidentally, I will also be continuing this on Saturday morning live in that in my chat room in that subscriber section. So anyone who wants to do that, who's a subscriber to Unknown Country, should be there at ten o'clock Pacific time Saturday morning.
+Now the other one was very interesting. It was that a physicist called Dr. John von Neumann, back in the early '50s, had written a short paper, classified paper, stating that it's possible that our perception mediates the way the world actually is, and that these creatures, even if they're only from another planet and not from a parallel universe or so forth, have a very limited ability to enter our world because our minds reject them. In effect, and if the government admits that they are real, this could be a tripwire. It could open a door that could never be closed again, and we have no idea what that would mean and can't know. We can't test it. It's untestable. I wrote a short story called "The Open Doors," which is on the in the subscriber section of my website, which people who go in there can read. And incidentally, I will also be continuing this on Saturday morning live in that in my chat room in that subscriber section. So anyone who wants to do that, who's a subscriber to Unknown Country, should be there at 10 o'clock Pacific time Saturday morning.
 
 [01:53:37] Art Bell:  
 Okay, if we were to raise this beyond the laugh at the end of the newscast, if we were to put it into the minds of millions, and they were then to begin to consider it and observe it, it would change everything.
@@ -1162,7 +1168,7 @@ Very plausibly deniable. I'm a horror novelist.
 Somebody can, yeah. Somebody can sit out there and listen to all this and say, "Ah, come on."
 
 [01:56:40] Whitley Strieber:  
-I'm a horror novelist, a highly imaginative person. I'm really good at describing strange things that happen to me. But at the same time, I'm a professional writer of scary, weird stories. And now I'm suddenly claiming that they're all real. I mean, it's easy to deny that. I'm not Carl Sagan, that's for sure.
+I'm a horror novelist, a highly imaginative person. I'm really good at describing strange things that happened to me. But at the same time, I'm a professional writer of scary, weird stories. And now I'm suddenly claiming that they're all real. I mean, it's easy to deny that. I'm not Carl Sagan, that's for sure.
 
 [01:57:03] Art Bell:  
 So maybe both sides live in some fear of that door opening. Maybe all sides.
@@ -1231,7 +1237,7 @@ I'll give you that. All right, to the lines we go. West of the Rockies, you are 
 Hi, Art. Hi, Whitley. Thanks for doing this show. Whitley, I have a question for you. I've been listening to Coast to Coast for a couple of years, and I haven't heard anything like this. But I'm wondering if maybe just hearing about alien abductions has induced one, or not? Perhaps a you know an experience, but a dream or something. But I did have an extremely vivid dream or experience. The Thanksgiving weekend, when I had friends visiting, I was sleeping in my living room so they could use my bedroom, and I woke up to being in my living room with a bright light. This everything lit, and then I was just aware of being surrounded on well, someone on my right, someone on my left, and someone at my feet. And always in the past, I've always thought these experiences sounded kind of cool. I was so frightened. It was so real, and there was no way out. And they had complete, absolute control over my body. And I knew I could open my eyes, but I was petrified beyond anything I've ever experienced before. And they were manipulating my body with light and sound. And I'm wondering if you've ever heard of anything like that, or if this was just a dream from listening to too much Coast to Coast?
 
 [02:04:34] Whitley Strieber:  
-Well, obviously that could be the case. It could easily be a dream from listening to too much Coast to Coast. I think if you had never listened to Coast to Coast before, or never thought about this before, and this had happened, I'd be inclined to say, well, you know, maybe it has some reference to reality. Now that said, it's very familiar. The
+Well, obviously that could be the case. It could easily be a dream from listening to too much Coast to Coast. I think if you had never listened to Coast to Coast before, or never thought about this before, and this had happened, I'd be inclined to say, well, you know, maybe it has some reference to reality. Now that said, it's very familiar. The-
 
 [02:04:57] Caller 8:  
 I have the light and sound part.
@@ -1249,19 +1255,19 @@ Absolutely, absolutely. In fact, I can tell you about. There's an entire town in
 So nothing does the sound ring a bell because it was such a high pitch. One, there were two sounds. It was like a high pitch and an extremely bass pitch. And when they when it got amped up, I convulsed, and it was so. I mean, I was completely aware that I had no control over my body, and at the same time, it was the experience of these quote unquote beings. It was almost like they were. I couldn't reach them. You know, I work with animals, and when I look at an animal, when I see an animal, you can you get feedback immediately in the presence of an animal or a person, even plants. You can sort of you can feel a vibration there. It these things seem so ah not oh you know not there in a way, but they were. I mean, they were definitely beings, but they didn't have any care in them.
 
 [02:07:18] Whitley Strieber:  
-There was no sense of affect of emotional
+There was no sense of affect, of emotional-
 
 [02:07:22] Caller 8:  
 Action or compassion, or you know,
 
 [02:07:24] Whitley Strieber:  
-Right
+Right.
 
 [02:07:25] Caller 8:  
 Being aware that I was petrified to the point of like when I came to after this, I mean I was shaking with fear, and it was almost like it wasn't like I woke up. It was like it was over, and I could open my eyes now.
 
 [02:07:43] Whitley Strieber:  
-Well, one of the things that people who came to my cabin used to periodically experience was human beings or human looking beings that were totally and completely lacking in any emotion whatsoever, and just seemed to be doing kind of job. But I want to get back to that feeling of being out of control of your own body. And you mentioned working with animals. I would suspect that you mostly work with domesticated animals. What you're talking about is what it is like to be wild. This is the way a wild creature feels when it's in the when it's captured. This is the way capture feels to something that's wild, and it's certainly familiar to me. I felt that many times. I got to the point where I no longer felt it because they were taming me the same way I would have tamed maybe tamed a little raccoon or something I had found in the woods.
+Well, one of the things that people who came to my cabin used to periodically experience was human beings or human looking beings that were totally and completely lacking in any emotion whatsoever, and just seemed to be doing a kind of job. But I want to get back to that feeling of being out of control of your own body. And you mentioned working with animals. I would suspect that you mostly work with domesticated animals. What you're talking about is what it is like to be wild. This is the way a wild creature feels when it's in the when it's captured. This is the way capture feels to something that's wild, and it's certainly familiar to me. I felt that many times. I got to the point where I no longer felt it because they were taming me the same way I would have tamed maybe tamed a little raccoon or something I had found in the woods.
 
 [02:08:46] Art Bell:  
 Whitley, most of my dreams relate to real world things. Most of them. I've never had a dream of anything otherworldly or a dream involving creatures that I would regard as non-human, and if exposure to Coast to Coast AM would cause this sort of thing, I should be a victim. So-
@@ -1300,7 +1306,7 @@ Well, another thing I don't think we understand is the nature of life and what i
 That's our only point of reference,
 
 [02:11:27] Whitley Strieber:  
-Right? But I'm not so sure that's the case. I think that life, or rather consciousness, may attach to many different manifestations of natural of nature, besides physical bodies, and it could well be that some kind of energetic force is behind these things. But my impression of them is that they are far more physical, even the clearest UFO photographs we've ever had-they are just incredibly physical. That was one of the reasons most of the UFO investigators just dismissed this out of hand,
+Right? But I'm not so sure that's the case. I think that life, or rather consciousness, may attach to many different manifestations of natural of nature, besides physical bodies, and it could well be that some kind of energetic force is behind these things. But my impression of them is that they are far more physical, even than the clearest UFO photographs we've ever had - they are just incredibly physical. That was one of the reasons most of the UFO investigators just dismissed this out of hand,
 
 [02:12:13] Caller 9 (Becky):  
 Right?
@@ -1348,7 +1354,7 @@ Hi. Thank you.
 My question, well, it's more of a statement. Now, I definitely believe in UFOs. I've seen one myself, but when it comes to abductions, I really don't. I really can't buy that. We have thousands of pictures of UFOs in the air, but people that repeatedly keep getting abducted-they never, you know, seem to put a tape in a VCR and you know, tape outside the house and inside the house. A tape should have popped up by now.
 
 [02:16:02] Whitley Strieber:  
-Well, that's a good point. The only thing that has popped up are implants. The I tried many times to tape this and was unsuccessful because whatever was doing it made in a couple of cases a conscious effort to avoid being taped.
+Well, that's a good point. The only thing that has popped up are implants. The- I tried many times to tape this and was unsuccessful because whatever was doing it made in a couple of cases a conscious effort to avoid being taped.
 
 [02:16:22] Art Bell:  
 Now, did you ever get anything?
@@ -1366,7 +1372,7 @@ Yeah, which is in my ear, and which has been the doctor who attempted to remove 
 Well, that wouldn't be ordinary iron.
 
 [02:17:21] Whitley Strieber:  
-No, exactly. But what was different about it? We had no way to detect the difference in Dr. Roger Leir and his latest implant removal. They detected FM transmissions coming out of the object before they removed it. Again,
+No, exactly. But what was different about it? We had no way to detect the difference. And Dr. Roger Leir in his latest implant removal, they detected FM transmissions coming out of the object before they removed it. Again,
 
 [02:17:38] Art Bell:  
 And never to be forgotten, the testimony of a surgeon who got close to it with a scalpel, and it moved. I'll never forget that. All right, from the high desert, I'm Art Bell. Good morning, everybody. I am Art Bell in for George Noory. Well deserved vacation underway. Listen, a couple of weeks ago, Dr. Gary Ridenour sent me his book called simply "Pandemic." It's about the bird flu, and it just scared the hell out of me. So, tomorrow night's program is going to be scary, truly frightening, and with that in mind, decide to tune in or not. But I'm telling you right now, it is frightening. In a moment, Whitley Strieber will be right back with you. All right, Whitley, here we go again. Ready?
@@ -1387,7 +1393,7 @@ And you as well, sir. What's up?
 Briefly, Whitley, I had an experience to share with you similar to what you were discussing. I wanted to apologize. I tuned in a little later, but there was a conversation, a dialogue between you and Art where you were speaking of... I'm not sure. I guess it was about the there were the two young boys. Personally, I'm a father of two adopted boys. I'm a proud father. I want Sean and Craig. And there was a period for about the past two years where I would have these reoccurring dreams. I suppose you would call them, where I would be. It was an older house. Well, really, the type of house isn't important. But I briefly want to explain to you. I would see these two young boys. However, they were not my sons. And what I basically wanted to ask you is: I since I tuned in late, I'm not really familiar with what your expertise is, your study is. If you could tell me if there's any sort of resources, or if you could maybe provide me with some sort of explanation, because it was, I've never really had a reoccurring dream, especially for such a long period of I would say about a couple years. I'll let you go. Thank you, gentlemen.
 
 [02:19:59] Whitley Strieber:  
-Well, you know, I'm left rather helpless because I can't. There isn't enough information. However, if what we into the listener, I'll explain what we were talking about earlier was parallel universes and. I guess the only thing I can say would be to listen to the show on Streamlink if you do that tomorrow or go to Unknown Country and read my current journal entry on `unknowncountry.com` and get an idea of what that was about. And if possibly you, it could be that you have you were touching on another life in another universe where you have different children. Could that be true, or maybe it was just a dream, or they were ghosts, or you just don't know.
+Well, you know, I'm left rather helpless because I can't. There isn't enough information. However, if what we- and to the listener, I'll explain what we were talking about earlier was parallel universes. And I guess the only thing I can say would be to listen to the show on Streamlink if you do that tomorrow or go to Unknown Country and read my current journal entry on `unknowncountry.com` and get an idea of what that was about. And if possibly you, it could be that you have you were touching on another life in another universe where you have different children. Would that be true, or maybe it was just a dream, or they were ghosts, or you just don't know.
 
 [02:20:52] Art Bell:  
 Yeah, I think you ought to just review everything you just said, or as you pointed out, read about it, and then decide if it's the same thing.
@@ -1452,7 +1458,7 @@ So, yeah, it's probably been with us for a while.
 Something about Coast.
 
 [02:28:11] Caller 13 (Kevin):  
-Yes, and Art. Yes, I have to say that Coast to Coast AM has been a as was mentioned earlier in the program. The Coast to Coast AM has been an inspiration to some people. It was a very big inspiration to me in a certain way. That I had a few problems before I started listening to Coast to Coast AM. I had a bad bout of insomnia, and also I had a point in my life where I didn't know what I wanted to do. And after I started listening to Coast to Coast AM, for some reason, I started sleeping a lot better than it than I did before. And beforehand, I didn't know what I wanted to get into.
+Yes, and Art. Yes, I have to say that Coast to Coast AM has been a- as was mentioned earlier in the program, that Coast to Coast AM has been an inspiration to some people. It was a very big inspiration to me in a certain way. That I had a few problems before I started listening to Coast to Coast AM. I had a bad bout of insomnia, and also I had a point in my life where I didn't know what I wanted to do. And after I started listening to Coast to Coast AM, for some reason, I started sleeping a lot better than it than I did before. And beforehand, I didn't know what I wanted to get into.
 
 [02:28:44] Art Bell:  
 Well, I hope that it means we put you in a better mental place, and not just put you to sleep, as it were.
@@ -1473,7 +1479,7 @@ Hi.
 I just want to kind of reassure Whitley that I kind of have a philosophy of life that combines technology with different religious aspects. In that, if you think of your life as being a sine wave with highs and lows, and ordinarily you draw that as a line, but draw it as a circle. That's the circle of life with its highs and lows. That's a single phase, but in electrical generation, we use like three-phase generators where we have sequential phases, but they're slightly out of sync. And if you look at reincarnation, say you complete your first phase, you enter a second phase, but due to a little lag during reincarnation, your next phase is a little bit out of sync. So each phase of your reincarnation, you have these phases of lives slightly out of sync. When you meditate, you're going from peak to peak to peak of all these phases, so you stay at this high energy, peaceful thing. What's happening, I think, when you feel bad or experience things, is that these peaks and phases of your sine wave cross. So sometimes you cross back into and see things from a previous life. Sometimes you cross into a phase that you haven't entered yet, so you see things maybe it's from your future.
 
 [02:30:38] Art Bell:  
-Kathy, we don't often get women, particularly, or anybody else making electronic sine wave type analogy, so that's very very interesting.
+Kathy, we don't often get women, particularly, or anybody else making electronic sine wave-type analogies, so that's very, very interesting.
 
 [02:30:48] Whitley Strieber:  
 Very interesting. Yeah, thank you for this call. It's really fascinating.
@@ -1482,7 +1488,7 @@ Very interesting. Yeah, thank you for this call. It's really fascinating.
 What I want to reassure you is, don't worry about not being able to come back. Your phases will cross back over to the phase you're in, and when you meet the person who's your soulmate, that's someone whose phases are exactly in sync with yours.
 
 [02:31:12] Art Bell:  
-All right, all right. Thank you very very much for the call. That is fascinating. I'm not sure that it totally satisfies me that there is no danger of not coming back. And again, the reason I give for that, and Whitley shared that as well. There have been an awful lot of people that have simply, virtually disappeared off the face of the earth, and where did they go? You know, where did they go? David in Alberta, you're on with Whitley Strieber and Art Bell. Good morning.
+All right, all right. Thank you very, very much for the call. That is fascinating. I'm not sure that it totally satisfies me that there is no danger of not coming back. And again, the reason I give for that, and Whitley shared that as well. There have been an awful lot of people that have simply, virtually disappeared off the face of the earth, and where did they go? You know, where did they go? David in Alberta, you're on with Whitley Strieber and Art Bell. Good morning.
 
 [02:31:43] Caller 15 (David):  
 Hi, I'm. How's it going?
@@ -1509,7 +1515,7 @@ Yes.
 At times when you have had communication, has there been a language barrier? Are you hearing what amounts to babble, or has it always been a completely comprehensible to you when they've attempted communication?
 
 [02:32:27] Whitley Strieber:  
-Well, it hasn't been necessarily completely comprehensible, but I've never heard speech in a non-in a language I didn't understand. I've heard very little speech, very little, just a few words, and I have heard cries-three cries once-that were remain the most emotionally rich sounds I've ever heard in my life. They were astonishing, beautiful, heartrending cries, and I have. But most of my communication with the visitors, once I began to be able to communicate with them, which was about two or three years, I guess, after it started, was in pictures, and I got quite good at that for a while. For a long time, I didn't realize that there was communication going on, and then later, I realized that I could, in my mind, ask a question in words, and get the answer in a picture, and that worked very well for a long time.
+Well, it hasn't been necessarily completely comprehensible, but I've never heard speech in a non- in a language I didn't understand. I've heard very little speech, very little, just a few words, and I have heard cries-three cries once-that were remain the most emotionally rich sounds I've ever heard in my life. They were astonishing, beautiful, heartrending cries, and I have. But most of my communication with the visitors, once I began to be able to communicate with them, which was about two or three years, I guess, after it started, was in pictures, and I got quite good at that for a while. For a long time, I didn't realize that there was communication going on, and then later, I realized that I could, in my mind, ask a question in words, and get the answer in a picture, and that worked very well for a long time.
 
 [02:33:48] Art Bell:  
 Very short on time, Larry in Fort Lauderdale. You're on with Whitley.
@@ -1524,7 +1530,7 @@ Well, it's interesting that we don't. I when I lived in this house in upstate Ne
 A nice low-tech solution, huh?
 
 [02:35:46] Whitley Strieber:  
-Right. Well, the problem with it is that I've got probably got pictures somewhere in some file that we took of this, but who would, you know, that wasn't proof of anything. I could have easily made it myself.
+Right. Well, the problem with it is that I've probably got pictures somewhere in some file that we took of this, but who would, you know, there wasn't proof of anything. I could have easily made it myself.
 
 [02:35:58] Art Bell:  
 Sure. Sure.
@@ -1533,10 +1539,10 @@ Sure. Sure.
 Now, when we had cameras up, there was an effort made to avoid the cameras, and I think though that we are that whatever is going on here, and this caller makes an excellent point that there is a fascinatingly strange contradiction between the physicality of the implants and the unquestionable presence of these objects in people's bodies.
 
 [02:36:28] Art Bell:  
-All right, I'm sorry, I've got to cut you off. I know that you're going to be in the chat room on `unknowncountry.com` ten o'clock Saturday, is it?
+All right, I'm sorry, I've got to cut you off. I know that you're going to be in the chat room on `unknowncountry.com` 10 o'clock Saturday, is it?
 
 [02:36:39] Whitley Strieber:  
-Ten o'clock Saturday morning, yes, in the subscriber section.
+10 o'clock Saturday morning, yes, in the subscriber section.
 
 [02:36:41] Art Bell:  
 Another great program, Whitley. Thank you so very much, and take care, my friend.
