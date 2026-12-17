@@ -1630,7 +1630,7 @@ Right. When I first saw it, I could not see it. I could not see underneath it. I
 Right,
 
 [02:20:45] Jonathan Reed:  
-Where I could actually see this three-dimensional, six-sided shape, like a like a marquise diamond laying on its side, and it was approximately two and a half feet Wide from top to bottom, about three and a half to four feet across from side to side, and about nine or nine and a half feet long in length.
+Where I could actually see this three-dimensional, six-sided shape, like a marquise diamond laying on its side, and it was approximately two and a half feet Wide from top to bottom, about three and a half to four feet across from side to side, and about nine or nine and a half feet long in length.
 
 [02:21:11] Art Bell:  
 We've got an excellent photograph of it on the website. All right, so you here it is in midair. Did you approach the object?
