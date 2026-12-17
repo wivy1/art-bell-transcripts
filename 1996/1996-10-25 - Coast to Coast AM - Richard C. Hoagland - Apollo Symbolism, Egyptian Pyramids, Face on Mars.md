@@ -1607,16 +1607,16 @@ Well, he was killed.
 Yeah, he was killed.
 
 [01:47:48] Richard C. Hoagland:  
-All
+All right.
 
 [01:47:49] Art Bell:  
-Right. So I don't know if that's all right. In other words, well, if
+So I don't know if that's all right. In other words,
 
 [01:47:51] Richard C. Hoagland:  
-You really want to be Machiavellian, you might begin asking questions in that direction. I
+Well, if you really want to be Machiavellian, you might begin asking questions in that direction.
 
 [01:47:55] Art Bell:  
-Might, but
+I might, but
 
 [01:47:56] Richard C. Hoagland:  
 Not tonight.
