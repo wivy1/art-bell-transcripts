@@ -418,7 +418,7 @@ And I was just wondering if anybody heard an update on that.
 [00:41:25] Art Bell:  
 Yes, it was. Thank you. No, not really. It was our first strike policy turned on its ear, suggesting that we might not strike first. Now, hopefully, we still have that policy because that is, in my opinion, what creates deterrence. If you know what's going to happen to you think two or three times before you do it. Now, with regard to the long delayed echoes, anybody who has any input, please get it to me. I would be `artbell@mindspring.com` or `artbell@aol.com`. But if you have any answers to the unanswerable so far, I certainly would, and so many others would appreciate the input as well, and we'll be sure you hear about it. We're going to be talking to Doctor Roger Leir about implants coming up in just a moment. This is Coast to Coast AM.
 
-[00:42:20] Ross Mitchell:  
+[00:42:20] Ross Mitchell (recording):  
 Get it in writing with the After Dark newsletter. Subscribe by calling 1-888-727-5505.
 
 [00:43:37] KE7BBX (recording):  
@@ -1288,7 +1288,7 @@ Well, this is going to end a little bit different.
 [01:46:19] Art Bell:  
 Oh well, good. Hold on. Hold that thought. See, there's a good tease. This one's going to end a little bit differently. Well, all right. I'll look forward to that. As will you after the break. That's what we call a hook. In the nighttime, you're listening to Coast to Coast AM. I'm Art Bell.
 
-[01:46:42] Ross Mitchell:  
+[01:46:42] Ross Mitchell (recording):  
 Subscribe to the After Dark newsletter online at `www.coasttocoastam.com`. Just click through the orange type to the secure server.
 
 [01:48:37] Ross Mitchell (recording):  
@@ -1615,7 +1615,7 @@ Tears running down his face.
 [02:08:05] Art Bell:  
 Rob, got it. Hold it right there. Holy smokes! Years since I've heard one unwind like this. My guest is Dr. Roger Leir. He's a podiatrist, but he's a ufologist. And what you've been hearing tonight, this one goes down in the records. I mean, this one absolutely goes down in the records.
 
-[02:09:52] Ross Mitchell:  
+[02:09:52] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:10:33] Art Bell:  
@@ -1861,7 +1861,7 @@ Absolutely, I was impressed with the sincerity, as I have with other places that
 [02:29:40] Art Bell:  
 All right, hold it right there, Doctor. And we are going to have to take some phone calls. We're going to do exactly that when we come back. If you have a question for Doctor Leir, and I bet you do after hearing all this. Well, here we are. About thirty minutes to two a.m. here on the West Coast. I'm Art Bell. We'll be right back.
 
-[02:30:45] Ross Mitchell:  
+[02:30:45] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:32:12] Art Bell:  
