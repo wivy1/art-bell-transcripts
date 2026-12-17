@@ -1612,7 +1612,7 @@ And I believe that from those other universes, those were the gods, let's say, o
 Well, that's kind of the story, isn't it?
 
 [01:42:25] Caller 10:  
-And it would be great if you would be able. I think Art could have with you like two shows, so you could explain how it was created, because it's so interesting and it's so easy.
+And it would be great if you would be able to. I think Art could have with you like two shows, so you could explain how it was created, because it's so interesting and it's so easy.
 
 [01:42:37] Charles L. Moore:  
 It's very easy indeed. And the thing is, this is the question of dimensions. You see.
@@ -1621,7 +1621,7 @@ It's very easy indeed. And the thing is, this is the question of dimensions. You
 Right.
 
 [01:42:43] Charles L. Moore:  
-And the word dimension is actually the inadequate word. The word should be "multimention,"
+And the word dimension is actually the inadequate word. The word should be "multimension,"
 
 [01:42:48] Caller 10:  
 Right?
@@ -1747,7 +1747,7 @@ Well, I wouldn't say it that way, really. You know, I know what you mean, but wh
 And I believe that. I believe that as well, Father.
 
 [01:51:30] Caller 11:  
-Yes, I remember one question that stood out back about four years, well, six years ago now, I guess. We were discussing when you and I talked the Kabbalah, and I remember you saying that you bring that up in your- They were pretty much ecumenical services, aren't they?
+Yes, I remember one question that stood out back about four years, well, six years ago now, I guess. We were discussing when you and I talked about the Kabbalah, and I remember you saying that you bring that up in your- They were pretty much ecumenical services, aren't they?
 
 [01:51:46] Charles L. Moore:  
 Oh yes.
@@ -2110,7 +2110,7 @@ In other words, leading others to personal experience.
 Exactly.
 
 [02:11:34] Art Bell:  
-All right, Father. A million people are going to want to get hold of you. Is there an email address, a website, a regular mail address, or anything you-
+All right, Father. A million people are going to want to get hold of you. Is there an email address, a website, a regular mail address, or anything you can-
 
 [02:11:46] Charles L. Moore:  
 There's an email address.
@@ -2930,13 +2930,13 @@ Hi, I'm calling from Pasadena.
 Pasadena, yes, sir.
 
 [03:05:17] Caller 24:  
-Art, was the New Times article you're referring to? Is that the paper here in L.A. by any chance?
+Art, was it the New Times article you're referring to? Is that the paper here in L.A. by any chance?
 
 [03:05:22] Art Bell:  
 No, it's Phoenix.
 
 [03:05:24] Caller 24:  
-Okay. The website is really great, by the way. I love to-
+Okay. The website is really great, by the way. I'd love to-
 
 [03:05:28] Art Bell:  
 Thank you.
@@ -3161,7 +3161,7 @@ No.
 Are you going? Are you going to?
 
 [03:17:52] Charles L. Moore:  
-Well, all kinds of people want me to do that, and I probably will, but hasn't happened yet.
+Well, all kinds of people are on me to do that, and I probably will, but it hasn't happened yet.
 
 [03:18:00] Art Bell:  
 So no book to plug.
