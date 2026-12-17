@@ -1583,7 +1583,7 @@ I don't I don't.
 That's a hard question.
 
 [01:39:59] David Anderson:  
-No no it's a wonderful question. Those are the best kind of questions, Art. Is that I don't feel it's blasphemous. I think the nature of time again and our lack of understanding it is really again just a place where our mind is bumping into its own limitation. I mean we live in a wonderful universe, a wonderful world filled with all kinds of magic, and we just don't see it and we don't understand it all the time. And that doesn't mean pursuing this is a wrong thing to do. Pursuing it with danger or risk to life would be a wrong thing to do. But pursuing time control technology and all the benefits that it's already showing us, and that again we hope to have this in everyday application within the next five.
+No no it's a wonderful question. Those are the best kind of questions, Art. Is that I don't feel it's blasphemous. I think the nature of time again and our lack of understanding it is really again just a place where our mind is bumping into its own limitation. I mean we live in a wonderful universe, a wonderful world filled with all kinds of magic, and we just don't see it and we don't understand it all the time. And that doesn't mean pursuing this is a wrong thing to do. Pursuing it with danger or risk to life would be a wrong thing to do. But pursuing time control technology and all the benefits that it's already showing us, and that again we hope to have this in everyday application within the next 5 to 6 years.
 
 [01:40:38] Art Bell:  
 So you really see nothing but good morality and ethics involved.
@@ -2510,10 +2510,10 @@ Yes, the holographic universe. Yeah. What's interesting is when you look at it, 
 Yes.
 
 [02:53:55] David Anderson:  
-Are we just get stupid and all of a sudden we're finally starting to get a little more informed and knowledgeable? Or are we really-
+Are we just get stupid and all of a sudden we're finally starting to get a little more informed and knowledgeable? Or are we really seeing something different?
 
 [02:54:01] Caller 12:  
-Recently read an article that talked about how there's these microtubules in the brain in every cell in neurons, and the basic these are crystalline protein structures, and the basic theory is that these things more or less surf along or on top of the this field of energy that's all around us. This what maybe I think this God consciousness, and that they're almost I think they're almost discovering how maybe man and God can be connected in the physical realm via the mind via the and maybe perhaps these things are in the whole body, but it's really amazing some of the things I've been reading lately, absolutely amazing, and I love Art Bell's show. I hope it continues just like this.
+I just recently read an article that talked about how there's these microtubules in the brain in every cell in neurons, and the basic these are crystalline protein structures, and the basic theory is that these things more or less surf along or on top of the this field of energy that's all around us. This what maybe I think this God consciousness, and that they're almost I think they're almost discovering how maybe man and God can be connected in the physical realm via the mind via the and maybe perhaps these things are in the whole body, but it's really amazing some of the things I've been reading lately, absolutely amazing, and I love Art Bell's show. I hope it continues just like this.
 
 [02:54:41] David Anderson:  
 And if I could ask you a favor, the last thing you mentioned about the tubular structures. If there's any way you could email me some information, I know a few people here, including myself, who would really love to study that a little bit.
