@@ -275,7 +275,13 @@ I imagine you'll get down and kiss the ground after Kyoto.
 Well, it'll be great to have some good American food and some good American prices after this.
 
 [00:10:17] Art Bell:  
-Yes, where the dollar is still a dollar. Thank you, my friend. Take care. Take care. So there you have it. Yes, Kyoto. Quite a shock to the system. I mean, when I was there, the exchange rate was about 85 yen to the dollar, 86, I think. And I recall getting, I think, two Cokes, and two beers, at the airport in Tokyo. And I believe the bill was $38. So, it's rough way to go. Wildcard line, you're on the air. Hi.
+Yes, where the dollar is still a dollar. Thank you, my friend.
+
+[00:10:21] Caller 3 (Norm):  
+Take care.
+
+[00:10:22] Art Bell:  
+Take care. So there you have it. Yes, Kyoto. Quite a shock to the system. I mean, when I was there, the exchange rate was about 85 yen to the dollar, 86, I think. And I recall getting, I think, two Cokes, and two beers, at the airport in Tokyo. And I believe the bill was $38. So, it's rough way to go. Wildcard line, you're on the air. Hi.
 
 [00:10:57] Caller 4 (Jason):  
 Oh, I'm sorry, Art. Need you do that to me? Let me kill my radio.
