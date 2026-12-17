@@ -1977,7 +1977,16 @@ I don't have my invitation to the underground control center yet. Do you have yo
 No, but I'm going to keep my eye on any of the big CEOs of the major corporations, and when they start disappearing, I'm going to try to follow them. That might be why they have stalking laws now.
 
 [02:51:04] Art Bell:  
-That might be. First time caller line, you're on the air with Stan and Holly in Oz. West of the Rockies, call toll free 1-800-618-8255. Santa Ana, California. Hold it. We have only one rule here, and that is that you cannot give us your last name. So, oh, I'm sorry. Let's try again. You are Ernie.
+That might be. First time caller line, you're on the air with Stan and Holly in Oz.
+
+[02:51:10] Art Bell (recording):  
+West of the Rockies, call toll free 1-800-618-8255.
+
+[02:51:16] Caller 11 (Ernie):  
+Santa Ana, California.
+
+[02:51:17] Art Bell:  
+Ernie, hold it. We have only one rule here, and that is that you cannot give us your last name. So, oh, I'm sorry. Let's try again. You are Ernie.
 
 [02:51:26] Caller 11 (Ernie):  
 Yeah. Hi, Art. This is Ernie calling from Santa Ana, California, listening to you on KOGO Radio in San Diego. Well said. Well, the question I have for Stan and Holly is what's been happening with our sun? I'm getting the impression that our sun may be going through a period of instability with all the solar flare activity, and I have to admit, while you commented earlier, that the sun looks like it's more white than yellow because I remember the sun looking yellow.
