@@ -217,10 +217,10 @@ What about gravity in a static universe?
 [00:34:34] John Kierein:  
 Well, this is the other part of the the stability problem. Was this this business of the the electrons getting heavier between the galaxies? And I think what happens is, as long as they don't bump into another electron, they just until when they finally get to the mass of a neutron, they sort of become a a neutron plus an electron and generate more material there. And so as old galaxies die out, the material for new galaxies is formed to create new galaxies, and that sort of allows the universe winds itself back up again. But that didn't totally solve the stability problem. It it partially solved it, and it wasn't until I began to realize that If you had two masses that were separated by a distance R between them, and you have this this long wavelength radiation, and theoretically it goes all the way out to infinite
 
-[00:35:26] Unknown Speaker 1:  
+[00:35:26] John Kierein:  
 Wavelength,
 
-[00:35:28] Unknown Speaker 2:  
+[00:35:28] John Kierein:  
 It's
 
 [00:35:28] John Kierein:  
@@ -310,7 +310,7 @@ Well, there's another question: How do your colleagues generally accept this?
 [00:42:27] John Kierein:  
 Well, you know, it it is it's very foreign to a lot of them. Even though you know there are people like Compton, who's a Nobel Prize winner, who says that the Compton effect red shift was was what caused the red shift on the sun,
 
-[00:42:42] Unknown Speaker 3:  
+[00:42:42] Unknown Speaker 1:  
 Right?
 
 [00:42:42] John Kierein:  
@@ -321,7 +321,7 @@ One of the main objections that they have is that they think that the Compton ef
 [00:42:59] Art Bell:  
 John. John, hold on. We're at the top of the hour. We'll be right back, John Kierein. Right back.
 
-[00:43:15] Unknown Speaker 4:  
+[00:43:15] Unknown Speaker 2:  
 Kierein.
 
 [00:44:30] Art Bell:  
@@ -389,7 +389,7 @@ I appreciate that. Thank you. West of the Rockies, you're on the air with John K
 [00:51:35] Caller 2 (Jennifer):  
 Oh, great, Art. This is Jennifer from Sonora, California.
 
-[00:51:39] Unknown Speaker 5:  
+[00:51:39] Unknown Speaker 3:  
 Yes.
 
 [00:51:41] Caller 2 (Jennifer):  
@@ -604,7 +604,7 @@ Yes.
 [01:07:23] Caller 7:  
 I have a couple quick questions for you, John.
 
-[01:07:26] Unknown Speaker 6:  
+[01:07:26] Unknown Speaker 4:  
 Okay.
 
 [01:07:27] Caller 7:  
@@ -948,7 +948,7 @@ Yeah,
 
 It's Russell in Los Angeles.
 
-[01:36:47] Unknown Speaker 7:  
+[01:36:47] Unknown Speaker 5:  
 Hi,
 
 [01:36:47] Art Bell:  
@@ -963,7 +963,7 @@ I'm sorry, I don't immediately recall what you're talking about.
 [01:36:57] Caller 16 (Russell):  
 Remember, it was a truth or trash, and it was my friend, and it was the Panama invasion, and he was basically.
 
-[01:37:03] Unknown Speaker 8:  
+[01:37:03] Unknown Speaker 6:  
 Oh
 
 [01:37:04] Art Bell:  
@@ -1083,7 +1083,7 @@ Be sitting there chomping away right now on a lamb chop.
 [01:41:05] Art Bell:  
 There may be no real Art Bell. The whole thing may
 
-[01:41:09] Unknown Speaker 9:  
+[01:41:09] Unknown Speaker 7:  
 Be a. No, this
 
 [01:41:10] Caller 18 (Sam):  
@@ -1122,7 +1122,7 @@ There is a big difference.
 [01:42:08] Art Bell:  
 Yes, sir. What
 
-[01:42:08] Unknown Speaker 10:  
+[01:42:08] Unknown Speaker 8:  
 Is
 
 [01:42:09] Caller 18 (Sam):  
@@ -1197,7 +1197,7 @@ Well, in that case, it won't take very much less rain to turn it into a total de
 [01:44:45] Caller 19:  
 Ah, well, as long as the water table holds out and we can irrigate, we'll eat
 
-[01:44:50] Unknown Speaker 11:  
+[01:44:50] Unknown Speaker 9:  
 A
 
 [01:44:50] Art Bell:  
@@ -1593,7 +1593,7 @@ And I wanted to tell you that I would be most honored if you would at all like t
 [02:01:30] Art Bell:  
 Yeah, well, it's hard for me to play whole songs. You know, whole songs. Yeah, that's right. I rarely do it, and I will consider putting it on the web page.
 
-[02:01:38] Unknown Speaker 12:  
+[02:01:38] Caller 25 (Andy):  
 Great.
 
 [02:01:39] Art Bell:  
@@ -1644,7 +1644,7 @@ Oh, I don't know about that, but I do have a crystal ball.
 [02:02:38] Caller 26:  
 I
 
-[02:02:39] Unknown Speaker 13:  
+[02:02:39] Unknown Speaker 10:  
 Know, and the
 
 [02:02:39] Art Bell:  
@@ -1674,7 +1674,7 @@ No.
 [02:03:00] Art Bell:  
 But what happened is you may have heard the story. The you know after he said he'd buy it, the whole family came out and they were celebrating. I do. They're having this big celebration, and Bob couldn't figure out why. And somewhere along the line, it hit him that they were celebrating his purchase.
 
-[02:03:17] Unknown Speaker 14:  
+[02:03:17] Caller 26:  
 They're
 
 [02:03:19] Caller 26:  
@@ -1749,7 +1749,7 @@ Well, yeah, but it's in the Midwest, not here. I mean, the climate change they'r
 [02:06:37] Caller 27:  
 Yeah, but doesn't Pahrump mean big water? And
 
-[02:06:39] Unknown Speaker 15:  
+[02:06:39] Art Bell:  
 Pahrump
 
 [02:06:40] Art Bell:  
@@ -2118,7 +2118,7 @@ I think it's hilarious that these guys they can say that about Christianity or s
 [02:24:03] Art Bell:  
 No, it's true.
 
-[02:24:06] Unknown Speaker 16:  
+[02:24:06] Unknown Speaker 11:  
 So
 
 [02:24:06] Art Bell:  
@@ -2148,7 +2148,7 @@ Gengelmeister, correct.
 [02:24:49] Caller 32 (Gerhardt):  
 There's, there's, there's, there's, you know, bigger, bigger fish to fry. Like, like one is named Clinton, you know. U.S. out of Bosnia, U.S. out of Haiti.
 
-[02:25:00] Unknown Speaker 17:  
+[02:25:00] Unknown Speaker 12:  
 Wait
 
 [02:25:00] Art Bell:  
@@ -2166,7 +2166,7 @@ Well, that's why Rittmeister here voted for Pat Buchanan
 [02:25:25] Art Bell:  
 Because no, no, you, you, you have, you're not going to be able to vote for Pat Buchanan. I know.
 
-[02:25:29] Unknown Speaker 18:  
+[02:25:29] Unknown Speaker 13:  
 Be
 
 [02:25:30] Caller 32 (Gerhardt):  
@@ -2265,7 +2265,7 @@ Well, I mentioned it, sir, and I appreciate your call. And with regard to the on
 [02:32:55] Art Bell:  
 The most interesting late night talk radio on the air.
 
-[02:32:59] Unknown Speaker 2:  
+[02:32:59] Art Bell:  
 I think.
 
 [02:33:04] Art Bell:  
@@ -2396,7 +2396,7 @@ Hi,
 [02:40:44] Caller 37:  
 Art. Hi.
 
-[02:40:44] Unknown Speaker 19:  
+[02:40:44] Unknown Speaker 14:  
 Hi.
 
 [02:40:44] Art Bell:  
@@ -2411,7 +2411,7 @@ No, I said that I didn't want people quoting verse.
 [02:41:10] Caller 37:  
 Scripture. Yeah. Well, there is a gentleman called Chuck Mess, who I've been listening to recently, who has an interesting perspective that kind of comes along with Richard Hoagland. A lot of them, but he it it goes along with Genesis, and it's fascinating. He talks about the hyperdimensional physics and everything, and how modern science is now finally catching up with some of the old Hebrew texts and what they talk about, which is physics and things like that. And he is, I mean, some of the things I was listening to tapes, and I thought, my gosh, this is some of the stuff that Hoagland's been talking about, but he's bringing it out of the Bible perspective. And I thought you might be interested in, in since he doesn't preach and things like that. But his, you know, you have so many people that call in that that you know, talk about the Bible and have biblical knowledge.
 
-[02:42:03] Unknown Speaker 20:  
+[02:42:03] Unknown Speaker 15:  
 Yeah,
 
 [02:42:03] Caller 37:  
@@ -2423,7 +2423,7 @@ Have no problem with that. We probably talk about religion more than anybody els
 [02:42:10] Caller 37:  
 You do. One other, a couple of comments I wanted to make to you is, you know, the lady that called in and talked about the fact that, oh, God had separated the races and everything, and a lot of people. Oh, you
 
-[02:42:22] Unknown Speaker 21:  
+[02:42:22] Unknown Speaker 16:  
 Mean
 
 [02:42:23] Art Bell:  
@@ -2666,7 +2666,7 @@ I don't know.
 [02:51:41] Caller 41 (Dan):  
 Yeah. Well, I'm glad that he missed a few on the. The.
 
-[02:51:44] Unknown Speaker 22:  
+[02:51:44] Unknown Speaker 17:  
 Didn't.
 
 [02:51:45] Caller 41 (Dan):  
@@ -2738,7 +2738,7 @@ The rubber tires of the years, Draf Pro
 [02:53:10] Art Bell:  
 Would would
 
-[02:53:10] Unknown Speaker 23:  
+[02:53:10] Unknown Speaker 18:  
 Run
 
 [02:53:11] Caller 42:  
