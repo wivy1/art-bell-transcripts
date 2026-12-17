@@ -767,13 +767,13 @@ As you know, a number of years ago, I began some experiments. Quite a number of 
 Thank you very much, Art. Good to be here.
 
 [00:44:17] Art Bell:  
-No, it's great to have you. I guess we can talk about a whole lot of stuff, but I am most particularly interested in your work in the global consciousness project.
+No, it's great to have you. I guess we can talk about a whole lot of stuff, but I am most particularly interested in your work in the Global Consciousness Project.
 
 [00:44:31] Dean Radin:  
 Right.
 
 [00:44:31] Art Bell:  
-How you know what I'm first curious about how monitoring this or even the concept of looking at this developed.
+How... You know what I'm first curious about? How monitoring this or even the concept of looking at this developed?
 
 [00:44:42] Dean Radin:  
 Why? Why would we think of doing an experiment like this?
@@ -782,10 +782,10 @@ Why? Why would we think of doing an experiment like this?
 Precisely. Yes.
 
 [00:44:46] Dean Radin:  
-Well, it's an interesting story. Begins probably fifty, forty to fifty years ago. You may know that in the foundations of quantum mechanics, one of the many puzzles was the possibility that observation would affect the measurement, and it's not too surprising to think of it in ordinary terms. If you are looking at something, especially looking at another person, and they know that you're looking at them, then their behavior changes. Only the perhaps more surprising element is that this seems to happen even down at the atomic level, almost as though the things you're looking at down in that microscopic space is aware. And I put aware in quotes, nevertheless aware in some way that it's being observed. So this has led to physicists in the modern era, meaning the last 20 years or so, writing articles that have made it into magazines like Scientific American, and so here's a one sentence description of a way that a physicist tries to describe this effect. He writes, "The doctrine that the world is made up of objects whose existence is independent of human consciousness turns out to be in conflict with quantum mechanics and with facts established by experiment."
+Well, it's an interesting story. Begins probably fifty, forty to fifty years ago. You may know that in the foundations of quantum mechanics, one of the many puzzles was the possibility that observation would affect the measurement, and it's not too surprising to think of it in ordinary terms. If you are looking at something, especially looking at another person, and they know that you're looking at them, then their behavior changes. Only the perhaps more surprising element is that this seems to happen even down at the atomic level, almost as though the things you're looking at down in that microscopic space is aware. And I put aware in quotes, nevertheless aware in some way that it's being observed. So this has led to physicists in the modern era, meaning the last 20 years or so, writing articles that have made it into magazines like Scientific American, and so here's a one-sentence description of a way that a physicist tries to describe this effect. He writes, "The doctrine that the world is made up of objects whose existence is independent of human consciousness turns out to be in conflict with quantum mechanics and with facts established by experiment."
 
 [00:46:09] Art Bell:  
-That is then to suggest that all objects, animate and inanimate, are in some manner connected at a molecular level or at some level that we're trying to figure out.
+That is then to suggest that all objects, animate and inanimate, are in some manner connected at a molecular level or at some level that we're trying to figure out?
 
 [00:46:22] Dean Radin:  
 They are not only connected. There's not simply interconnection, but that interconnection extends in some way that we don't understand yet into the realm of mind.
@@ -800,7 +800,7 @@ So starting with this puzzle, this idea that mind and matter might be connected,
 All right. Well, how did they arrive at random number generators as a way to measure this? I'm sure they went through several other concepts and ideas of attempting to measure this effect. How did they end up with random numbers?
 
 [00:47:20] Dean Radin:  
-Yes, that's a good question. There are several ways I could answer that. An easy way is this: when I start use words like mind and matter interacting, it immediately conjures up images of levitation and macroscopic psychokinetic powers and that sort of thing.
+Yes, that's a good question. There are several ways I could answer that. An easy way is this: when I start... when you use words like mind and matter interacting, it immediately conjures up images of levitation and macroscopic psychokinetic powers and that sort of thing.
 
 [00:47:36] Art Bell:  
 Right.
