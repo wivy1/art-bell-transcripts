@@ -29,7 +29,7 @@ No, we, we have a coven in the state of Kentucky.
 [00:05:01] Art Bell:  
 A coven? I thought that was for witches, but it's vampires too.
 
-[00:05:04] Unknown Speaker 1:  
+[00:05:04] Art Bell:  
 In
 
 [00:05:05] Art Bell:  
@@ -1395,7 +1395,7 @@ Morgan, we're out of time, brother.
 [00:42:12] Art Bell:  
 It has been unusual, and I really appreciate you coming on the air. Thank you.
 
-[00:42:17] Unknown Speaker 2:  
+[00:42:17] Unknown Speaker 1:  
 Right.
 
 [00:42:18] Art Bell:  
@@ -1410,7 +1410,7 @@ Yeah. Good morning. Truly. Only in America.
 [00:42:27] Art Bell:  
 Roll up and get the lost. In
 
-[00:42:28] Unknown Speaker 3:  
+[00:42:28] Art Bell:  
 America,
 
 [00:42:36] Art Bell:  
@@ -1419,10 +1419,10 @@ We'll be back and we'll talk about out-of-body experiences from the high desert 
 [00:42:46] Ross Mitchell:  
 The official website of Coast to Coast AM is `www.coasttocoastam.com`. In America. I don't know
 
-[00:42:54] Unknown Speaker 4:  
+[00:42:54] Unknown Speaker 3:  
 Why. I don't know
 
-[00:42:55] Unknown Speaker 3:  
+[00:42:55] Unknown Speaker 2:  
 Why.
 
 [00:44:06] Ross Mitchell:  
@@ -2015,7 +2015,7 @@ Well, that's certainly something to think about. And if that veil was ever remov
 [01:25:57] Ross Mitchell:  
 Get it in writing with the After Dark newsletter. Subscribe by calling 1-888-727-5505.
 
-[01:26:49] Unknown Speaker 3:  
+[01:26:49] Unknown Speaker 2:  
 Across the long black road to the darkened sky in its
 
 [01:27:28] Ross Mitchell:  
@@ -2730,7 +2730,7 @@ Yep, yep.
 [02:20:03] William Buhlman:  
 It's like, oh my God, what was that?
 
-[02:20:05] Unknown Speaker 3:  
+[02:20:05] Unknown Speaker 2:  
 Huh.
 
 [02:20:06] William Buhlman:  
@@ -3048,7 +3048,7 @@ Right, listen. You're breaking up on your cell phone, but I've got I've got the 
 [02:34:53] William Buhlman:  
 Well, the bottom line is anywhere, and you can obtain the answers to whatever question you want to ask. And I'm not being facetious at all. If you want to know your purpose, then just ask your purpose during an OBE and be open to receive the answer.
 
-[02:35:11] Unknown Speaker 5:  
+[02:35:11] Unknown Speaker 4:  
 If
 
 [02:35:12] Art Bell:  
