@@ -923,7 +923,7 @@ Absolutely.
 Hold on, Craig. The question becomes, where is the top of the aerosol? Oh, sure. Hold on a second. We'll be right back. This is Coast to Coast AM. I'm Art Bell.
 
 [01:23:52] Ross Mitchell:  
-Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:24:27] Art Bell:  
 My guest is Craig O. Thompson, and we're talking about nuclear, biological, and chemical warfare. And my guest, by the way, has a book. I don't know whether you've seen it. It's a, it's about terrorism, and it's called Omar. And I suspect you can get it on `Amazon.com` and all the usual suspects. At any rate, you certainly might want to consider it. Speaking of fiction, I've got a piece of it for you, and we'll find out how much it really is fiction in a moment. Stay right there. One of my fast blast people contributed the following, and it's in the form of a link, by the way, on our website right now, under the links section. It's entitled "Diary of an Anthrax Attack."
