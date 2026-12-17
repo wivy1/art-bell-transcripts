@@ -546,7 +546,7 @@ Which means we might be able to do the opposite. Doctor, hold on. We'll be right
 [00:43:03] Art Bell:  
 That's what we dreamed about in the fifties and sixties, right? Today we've got parents without partners, and I wonder how long it's going to be until we have sex without partners. In other words, the complete experience would be available to you in cyberspace, and I mean the complete experience.
 
-[00:43:32] Ross Mitchell:  
+[00:43:32] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:44:07] Art Bell:  
@@ -1110,7 +1110,7 @@ Yeah. You know the probability of that happening was one in a million. But how d
 [01:22:53] Art Bell:  
 Doctor, hold on. When we come back, I'm going to open up the lines, and that should be fun. Stay right where you are, Doctor Michio Kaku, one of the great minds in the world right now, is available to you. So if you have a question about anything we have talked about, or maybe something we have not yet touched on. That's what we're here for. From the high desert, I'm Art Bell, and this is Coast to Coast AM. Actually, we have to get out of this place before it is the last thing we try to do. All of us. Dr. Kaku will be right back.
 
-[01:24:11] Ross Mitchell:  
+[01:24:11] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295, to talk with Art on the toll free international line. Call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:24:47] Art Bell:  
