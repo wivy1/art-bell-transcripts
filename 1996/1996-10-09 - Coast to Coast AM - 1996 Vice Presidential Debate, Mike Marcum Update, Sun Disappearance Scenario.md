@@ -303,7 +303,7 @@ It's petty theft if you just take a kidney and leave him in a bathtub full of ic
 Yeah. So as the legend goes, he wakes up in a bathtub full of ice with a badly sutured center, and looks down. No,
 
 [00:38:47] Caller 5:  
-No. Or a note. What I heard was there was a note saying, " Call nine one one."
+No. Or a note. What I heard was there was a note saying, "Call nine one one."
 
 [00:38:51] Unknown Speaker 4:  
 Yeah.
@@ -315,7 +315,7 @@ And there's a telephone right there. He called nine one One,
 And
 
 [00:38:55] Caller 5:  
-The and the nine one one operator says, " Check to see if he has a bandage." He's got one of your kidneys.
+The and the nine one one operator says, "Check to see if he has a bandage." He's got one of your kidneys.
 
 [00:39:00] Art Bell:  
 I've got to go, sir. Urban legend.
@@ -417,7 +417,7 @@ Well, so I'm not sure it matters which administration is in. The anti gun moveme
 It is, and one of these days it's going to blow up in somebody's face.
 
 [00:54:06] Art Bell:  
-Well, that certainly may be. As the squeeze continues, it's like trying to squeeze more and water, more and more water through a thin pipe. Eventually, something is going to burst. I don't doubt that for a second. What I have come to believe, and it is cynical, I know, but it is that both parties now are pretty much in cahoots to get the same thing done. So I don't know that you scare anybody by saying, " Oh my God, four more years, Bill Clinton, all our guns will be gone." I suspect either way. frankly, no matter what happens, the move against guns will continue. You might try an argument suggesting that the pace of one party will be greater than of the other, but I'm not even sure about that. First-time caller line, you're on the air. Hello,
+Well, that certainly may be. As the squeeze continues, it's like trying to squeeze more and water, more and more water through a thin pipe. Eventually, something is going to burst. I don't doubt that for a second. What I have come to believe, and it is cynical, I know, but it is that both parties now are pretty much in cahoots to get the same thing done. So I don't know that you scare anybody by saying, "Oh my God, four more years, Bill Clinton, all our guns will be gone." I suspect either way. frankly, no matter what happens, the move against guns will continue. You might try an argument suggesting that the pace of one party will be greater than of the other, but I'm not even sure about that. First-time caller line, you're on the air. Hello,
 
 [00:55:02] Caller 8:  
 Mr. Bell.
@@ -465,7 +465,7 @@ Mm-hmm.
 And generally speaking, they say that for each intruder into your home who is killed by a gun, there are 43 people, i.e., gun-owning citizens, law-abiding citizens, who are killed by intruders only because they had a gun, because they went for it, try to defend themselves, and were then, because of that, shot by that intruder.
 
 [00:56:59] Art Bell:  
-Mm-hmm. right. Well, I appreciate that. I was aware of those stats. This is just a question I'm going to drop on you, and I want your answer. If you went to bed tonight and you woke up, let's say at about five o'clock in the morning to get ready for work, this is a what if. It's five o'clock in the morning, and so you hit the shower, grabbed a cup of coffee, sat there in a semi-daze as you normally do, I do anyway, for a while before I begin to come awake, kind of daze, and you look outside, and it's now five thirty, quarter to six, and it should be, you know, kind of gray out there. The first rays of the sun should be coming in, or actually not coming in, but certainly lightening the sky. And then, and then you don't think much about it. But it's kind of dark. You think, well, it's probably a cloudy day. You don't note it. You go outside a little later, get in your car and head to work, and you notice it's totally dark. At this point, you begin to say, " Huh, what's going on?" Seven, eight o'clock in the morning. Come, still it's totally dark. In other words, folks, the sun does not come up. What would you think? What would you conclude if that occurred? the day the sun didn't come up.
+Mm-hmm. right. Well, I appreciate that. I was aware of those stats. This is just a question I'm going to drop on you, and I want your answer. If you went to bed tonight and you woke up, let's say at about five o'clock in the morning to get ready for work, this is a what if. It's five o'clock in the morning, and so you hit the shower, grabbed a cup of coffee, sat there in a semi-daze as you normally do, I do anyway, for a while before I begin to come awake, kind of daze, and you look outside, and it's now five thirty, quarter to six, and it should be, you know, kind of gray out there. The first rays of the sun should be coming in, or actually not coming in, but certainly lightening the sky. And then, and then you don't think much about it. But it's kind of dark. You think, well, it's probably a cloudy day. You don't note it. You go outside a little later, get in your car and head to work, and you notice it's totally dark. At this point, you begin to say, "Huh, what's going on?" Seven, eight o'clock in the morning. Come, still it's totally dark. In other words, folks, the sun does not come up. What would you think? What would you conclude if that occurred? the day the sun didn't come up.
 
 [00:58:32] Unknown Speaker 8:  
 What
@@ -713,7 +713,7 @@ So I'll
 Keep true to my word.
 
 [01:05:29] Art Bell:  
-All right, deal. Let's see you. You see, I don't just I don't just do a talk show. I'm a talk show listener. I listen to talk shows, lots of talk shows, and there are some fairly frequent callers like this caller. And and I don't frankly mind being slammed. And and and to fill you in, he called me a big sellout. Is what he did. Went on another station, said, " A sellout like Ding Dong, or I forget how he referred to me, Tinker Bell, I think, something like that." Then I'm a sellout because I come on here and tell you what I really believe, as opposed to being some sort of cheerleader. And you know, it's free country, and I'm a public person, and he's welcome to take a shot at me. It's just that I just didn't have him do it face to face. So that was what that was all about. I listen to talk radio too. West of the Rockies, you're on the air.
+All right, deal. Let's see you. You see, I don't just I don't just do a talk show. I'm a talk show listener. I listen to talk shows, lots of talk shows, and there are some fairly frequent callers like this caller. And and I don't frankly mind being slammed. And and and to fill you in, he called me a big sellout. Is what he did. Went on another station, said, "A sellout like Ding Dong, or I forget how he referred to me, Tinker Bell, I think, something like that." Then I'm a sellout because I come on here and tell you what I really believe, as opposed to being some sort of cheerleader. And you know, it's free country, and I'm a public person, and he's welcome to take a shot at me. It's just that I just didn't have him do it face to face. So that was what that was all about. I listen to talk radio too. West of the Rockies, you're on the air.
 
 [01:06:37] Caller 11 (Pablo):  
 Hey, Art.
@@ -758,7 +758,7 @@ With him because when he called, I don't. Well, he's always on one candidate, an
 Well, all right. Now he'll accuse me of saying this, but since we're on the subject, his closed mind on on Clinton blinded him to what was going on in his in his own beloved party, and I'll just leave it at that.
 
 [01:07:33] Caller 11 (Pablo):  
-Well, thing about Pat Buchanan and like Jesse Jackson and guys like that, Jerry Brown. Those guys, I mean, they're smart as anything, but they just don't know. Like Clinton, and with the debate other day, he was cool, he was calm. You know, he just knows when to say, when to shut up, and not when they when to talk. You know, crazy. The other day, with the other night in the debate, when Dole said, " Well, I'm not going to mention anything about Whitewater," I thought that was kind of a cheap shot. Well, if you're going to bring that up, you might as well go go after him because you know it just. And then the next day, a couple days yesterday, calls him a bozo, and he said he wasn't going to do his name calling. I just don't, you know, get the guy is just I don't know. Dole is, you know, he's two weeks to the election, and you should watch every single word he says.
+Well, thing about Pat Buchanan and like Jesse Jackson and guys like that, Jerry Brown. Those guys, I mean, they're smart as anything, but they just don't know. Like Clinton, and with the debate other day, he was cool, he was calm. You know, he just knows when to say, when to shut up, and not when they when to talk. You know, crazy. The other day, with the other night in the debate, when Dole said, "Well, I'm not going to mention anything about Whitewater," I thought that was kind of a cheap shot. Well, if you're going to bring that up, you might as well go go after him because you know it just. And then the next day, a couple days yesterday, calls him a bozo, and he said he wasn't going to do his name calling. I just don't, you know, get the guy is just I don't know. Dole is, you know, he's two weeks to the election, and you should watch every single word he says.
 
 [01:08:22] Art Bell:  
 It's done, sir.
@@ -779,7 +779,7 @@ Yes, sir. I'm fine. How comet? Comet is getting better all the time. I, I was ab
 The belly too.
 
 [01:09:34] Art Bell:  
-Well, he rolls over and sort of gives me his belly, but not. He hasn't gone over on his back yet and spread all fours and said, " Go ahead, get the belly," you know. But we're getting close.
+Well, he rolls over and sort of gives me his belly, but not. He hasn't gone over on his back yet and spread all fours and said, "Go ahead, get the belly," you know. But we're getting close.
 
 [01:09:44] Caller 12 (Claude):  
 Oh, he is gorgeous! I subscribe to your newsletter. My name is Claude. I'm calling from Lost Wages.
@@ -1165,7 +1165,7 @@ Yeah. Well, another question. I was listening. I had recorded your show with the
 Oh yes, yes,
 
 [01:28:28] Caller 16 (Michael):  
-Yes. And I have a tape recorder. It's just the way it's set up. I'm blind, and we have four-track long-play tapes, and the way they're set up, it will play regular tapes backwards. And So I thought, why not? I'm going to sit here and see if I can figure out any reversals. And and I I found a few, but they were very far spaced. Sounded like when he was talking about his halfway house, I thought I might have heard Hellfire. One that I thought was fascinating with you is you said, " Yeah, right." A light bulb turned on, and I I played it backwards, and " Yeah, right," you said it again backwards. Yeah,
+Yes. And I have a tape recorder. It's just the way it's set up. I'm blind, and we have four-track long-play tapes, and the way they're set up, it will play regular tapes backwards. And So I thought, why not? I'm going to sit here and see if I can figure out any reversals. And and I I found a few, but they were very far spaced. Sounded like when he was talking about his halfway house, I thought I might have heard Hellfire. One that I thought was fascinating with you is you said, "Yeah, right." A light bulb turned on, and I I played it backwards, and " Yeah, right," you said it again backwards. Yeah,
 
 [01:29:00] Art Bell:  
 Really.
@@ -1327,7 +1327,7 @@ Yeah. Listen here, I got some hot scoop for you. You know, I missed a couple nig
 Okay.
 
 [01:34:58] Caller 19 (Rick):  
-He was on the Ray Briem show. George Putnam first had him on, then Ray Briem had him on the other day. And this man wrote a book called " Clinton Confidential: The Climb to Power," and he has documentation that Ross Perot and a bunch of other CEOs were on this here list to helping Hillary Clinton try to push this socialized health health plan through.
+He was on the Ray Briem show. George Putnam first had him on, then Ray Briem had him on the other day. And this man wrote a book called "Clinton Confidential: The Climb to Power," and he has documentation that Ross Perot and a bunch of other CEOs were on this here list to helping Hillary Clinton try to push this socialized health health plan through.
 
 [01:35:22] Art Bell:  
 Yeah,
@@ -1650,7 +1650,7 @@ Well, I'd have to search for it, and I can send it to you.
 All right.
 
 [01:51:22] Caller 22:  
-And this one's a little bit longer, and it says, The overnight host said, " Oh, this is Ford." The overnight host said, " Quote, if he's going to do it, we're going to videotape it." And backwards, you say, Hold on, I'm a little nervous. backwards, you say, " You never knew it grew. It always been there. We see it if it grows."
+And this one's a little bit longer, and it says, The overnight host said, "Oh, this is Ford." The overnight host said, " Quote, if he's going to do it, we're going to videotape it." And backwards, you say, Hold on, I'm a little nervous. backwards, you say, "You never knew it grew. It always been there. We see it if it grows."
 
 [01:51:45] Art Bell:  
 Oh, that's weird. That's really weird. That sounds like the frog story.
@@ -1905,7 +1905,7 @@ Right. Exactly.
 That's a good point. Ever since I saw Twelve Monkeys, I fell in love with Wonderful World, and that's why I use it as bumper music.
 
 [02:01:06] Caller 25:  
-Oh, I picked up on that right away. I was watching it, thinking, " Ah, that's where that came from."
+Oh, I picked up on that right away. I was watching it, thinking, "Ah, that's where that came from."
 
 [02:01:11] Art Bell:  
 You've got it. That's where it came from. I I love that movie.
@@ -1944,7 +1944,7 @@ I know. Now, would you like it if I came on here five five hours a night and bas
 I think I could handle it for a half hour, maybe.
 
 [02:01:49] Art Bell:  
-Have a good night, sir. Five hours. That's about what I give you. About a half hour a night of boring politics. And yes, I know what a woolly mammoth is, and I thought I would ask her anyway. After all, if they can bring back a woolly mammoth, then why not Neanderthal? And she'd be the first one to be asked about that, wouldn't she? Art Bell, I'm Brian from San Diego, you just stated on your program that the ship O R Cruise is already half booked for the trip to the pyramids. I called on the first day that you had the ad on to get the pamphlet. I haven't received any information yet. After hearing it's half booked, I'm upset. It's a life dream of mine to see the pyramids, and I don't want to miss out. I'd like to meet you also. I believe it will be the trip of all trips. Most of the people going probably have not seen the pyramids in person, and like me, will be truly amazed. It'll be fun sharing that experience with people for the first time. Yes, you're right. Look, don't worry. It is true that it's about half booked, and the reason that is true is because there have been a number of people who haven't even waited for the pamphlets. They've just called up and said, " Book me," you know. Book them, Dano. I'm going. So don't worry, you're okay if you've got the pamphlet on the way. You're okay, and you're probably okay anyway. But the early bird gets the cheap rate. That's why we're concentrating. There are several reasons we're on this early. It's because you get a better rate. It's because you get a better cabin. It's because there are more cabins to be had before everything's gone. And this is booking fast. I'll give you that. There are just a lot of people who've called up and said, " Book me," you know. Send me the pamphlet later, but book me now. And so that's why it is half booked. So give them a call, is what I would say. Give them a call. At this hour, I'll just give you the West Coast. Now I'll give you two. The Midwest is 1-800-633-2732. 1-800-633-2732. West Coast, 1-800-848-7120. That's 1-800-848-7120. East of the Rockies, you're on the air.
+Have a good night, sir. Five hours. That's about what I give you. About a half hour a night of boring politics. And yes, I know what a woolly mammoth is, and I thought I would ask her anyway. After all, if they can bring back a woolly mammoth, then why not Neanderthal? And she'd be the first one to be asked about that, wouldn't she? Art Bell, I'm Brian from San Diego, you just stated on your program that the ship O R Cruise is already half booked for the trip to the pyramids. I called on the first day that you had the ad on to get the pamphlet. I haven't received any information yet. After hearing it's half booked, I'm upset. It's a life dream of mine to see the pyramids, and I don't want to miss out. I'd like to meet you also. I believe it will be the trip of all trips. Most of the people going probably have not seen the pyramids in person, and like me, will be truly amazed. It'll be fun sharing that experience with people for the first time. Yes, you're right. Look, don't worry. It is true that it's about half booked, and the reason that is true is because there have been a number of people who haven't even waited for the pamphlets. They've just called up and said, "Book me," you know. Book them, Dano. I'm going. So don't worry, you're okay if you've got the pamphlet on the way. You're okay, and you're probably okay anyway. But the early bird gets the cheap rate. That's why we're concentrating. There are several reasons we're on this early. It's because you get a better rate. It's because you get a better cabin. It's because there are more cabins to be had before everything's gone. And this is booking fast. I'll give you that. There are just a lot of people who've called up and said, "Book me," you know. Send me the pamphlet later, but book me now. And so that's why it is half booked. So give them a call, is what I would say. Give them a call. At this hour, I'll just give you the West Coast. Now I'll give you two. The Midwest is 1-800-633-2732. 1-800-633-2732. West Coast, 1-800-848-7120. That's 1-800-848-7120. East of the Rockies, you're on the air.
 
 [02:04:16] Caller 26 (Terry):  
 Mr. Bell.
@@ -2367,7 +2367,7 @@ Kicked out the Discovery Channel and the Learning Channel for this one. I don't 
 I Know,
 
 [02:22:33] Caller 33 (Mike):  
-And that's good that you don't. Having said that, I will say this: I think Bob Dole is out of his element when he's out representing the Republican Party as the as the nominee. When he was in the Senate and was leader of the Senate, now he had a lot of people that pledged allegiance to him, and and whatever his opinion or whatever statement he made and everything was came across with a great deal of of homage and and and and respect, and he probably thought that if he said it, it was so, and that's pretty much the way he is campaigned. You know, he just makes a statement with no charisma about it, no conviction, no no aura of self confidence, and with without even a plan, he seems to just say, " Well, you know, we cut taxes fifteen percent, and everybody should accept that and run to the polls and vote for him." And it just don't work that way.
+And that's good that you don't. Having said that, I will say this: I think Bob Dole is out of his element when he's out representing the Republican Party as the as the nominee. When he was in the Senate and was leader of the Senate, now he had a lot of people that pledged allegiance to him, and and whatever his opinion or whatever statement he made and everything was came across with a great deal of of homage and and and and respect, and he probably thought that if he said it, it was so, and that's pretty much the way he is campaigned. You know, he just makes a statement with no charisma about it, no conviction, no no aura of self confidence, and with without even a plan, he seems to just say, "Well, you know, we cut taxes fifteen percent, and everybody should accept that and run to the polls and vote for him." And it just don't work that way.
 
 [02:23:25] Art Bell:  
 No, it doesn't.
@@ -2508,7 +2508,7 @@ I don't see how anybody can reasonably ignore that.
 No, I don't either. I don't know why they're not doing a lot of research.
 
 [02:28:16] Art Bell:  
-I thank you for the call. You know, here is where I differ with a lot of conservatives. Conservatives tend to, for ideological reasons, say this kind of thing is baloney, and I'm just-I'm not one of those. I-I think something is going on. I have always thought the ozone business was real. Let me read this to you, okay? You should hear it. It's the Associated Press, Dateline, Henderson, Minnesota. Bruce Nelson was catching frogs for catfish bait last year when he realized something was horribly wrong. Some of the frogs had stumps for legs. Others had as many as four tangled hind legs. He said, " You see deformed things all the time in nature, but nothing like this." All across Minnesota, into neighboring Wisconsin, South Dakota, even as far away as Quebec and Vermont, scientists and locals are seeing the same kind of grotesquely misshapen limbs, along with frogs with tails, missing or shrunken eyes, and smaller sex organs. As a matter of fact, scientists have a hard time finding wetlands in Minnesota with no deformed frogs. Judy Helgen, that's H-E-L-G-E-N, a research scientist with the Minnesota Pollution Control Agency, said, quote, "It scares me. I'm at different levels of getting a chill down my spine." End quote. That is a researcher. West of the Rockies, you're on the air.
+I thank you for the call. You know, here is where I differ with a lot of conservatives. Conservatives tend to, for ideological reasons, say this kind of thing is baloney, and I'm just-I'm not one of those. I-I think something is going on. I have always thought the ozone business was real. Let me read this to you, okay? You should hear it. It's the Associated Press, Dateline, Henderson, Minnesota. Bruce Nelson was catching frogs for catfish bait last year when he realized something was horribly wrong. Some of the frogs had stumps for legs. Others had as many as four tangled hind legs. He said, "You see deformed things all the time in nature, but nothing like this." All across Minnesota, into neighboring Wisconsin, South Dakota, even as far away as Quebec and Vermont, scientists and locals are seeing the same kind of grotesquely misshapen limbs, along with frogs with tails, missing or shrunken eyes, and smaller sex organs. As a matter of fact, scientists have a hard time finding wetlands in Minnesota with no deformed frogs. Judy Helgen, that's H-E-L-G-E-N, a research scientist with the Minnesota Pollution Control Agency, said, quote, "It scares me. I'm at different levels of getting a chill down my spine." End quote. That is a researcher. West of the Rockies, you're on the air.
 
 [02:29:53] Caller 35 (Peggy):  
 Hello.

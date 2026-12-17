@@ -936,7 +936,7 @@ Well, there was a lot of thought prior thought of backup creating backups for th
 We went to the moon and went to the moon and went to the moon, and now we haven't gone to the moon, and it's been 30 years, and a lot of people, and I'm one of them, wonder about that. Why haven't we been back? Why haven't men been back?
 
 [00:55:44] Edgar Mitchell:  
-The public hasn't supported it financially. That's the reason we cut off the last three flights. As the public started saying, " Ho hum. So what have you done for us today? Why go back? Why go back to the moon?" Scientifically, there is plenty of reason to go back, and eventually we will. But we have to garner the public will, public and political will, and finances to do it. It will happen sooner or later.
+The public hasn't supported it financially. That's the reason we cut off the last three flights. As the public started saying, "Ho hum. So what have you done for us today? Why go back? Why go back to the moon?" Scientifically, there is plenty of reason to go back, and eventually we will. But we have to garner the public will, public and political will, and finances to do it. It will happen sooner or later.
 
 [00:56:13] Art Bell:  
 Would it? Would it be? How much the the Saturn V? That's what you rode on top of, isn't it? That was quite an incredible booster. How much thrust did that develop?
@@ -1008,7 +1008,7 @@ Of course, if you had classified information that you couldn't talk about, then 
 No, but yes, that is true. Except the fact I deny that that's the case. We were totally open program. We had nothing to hide. We were to tell the world what we found, and as far as as far as whatever we saw, we can talk about it.
 
 [01:01:14] Art Bell:  
-All right, I don't shy away from things. Here's another fax. He says, " Don't ask this directly. You may not be able to broach the subject without causing some tension between you and your guest." Edgar Mitchell's company, this fax says, has been and is still funded by the CIA.
+All right, I don't shy away from things. Here's another fax. He says, "Don't ask this directly. You may not be able to broach the subject without causing some tension between you and your guest." Edgar Mitchell's company, this fax says, has been and is still funded by the CIA.
 
 [01:01:29] Edgar Mitchell:  
 Absolutely untrue.
@@ -1109,7 +1109,7 @@ Please do ask it directly.
 Richard C. Hoagland claims that there are great glass structures on the moon, and he presents photographs, including one I might add of you on the moon, in which he claims reflections in your visor are showing things that were in front of you that you have not admitted were there.
 
 [01:08:02] Edgar Mitchell:  
-Well, I will refer the kindest thing that can be said is what the Washington Post said: green cheese and bologna. It simply is not true. Simply not true. That's pseudoscience. It's just nonsense. Alan Bean, I think, give a quick comment, a proper comment. I happened to be out of pocket at the time this press conference took place a month ago. But Alan Bean's comment is absolutely correct. Had we discovered such a thing, we would have been totally delighted to reveal it to the public. And he was also, tongue-in-cheek, said, " I would have loved to have gone to collect the Nobel Prize for for having such a discovery." No, there simply was nothing like that.
+Well, I will refer the kindest thing that can be said is what the Washington Post said: green cheese and bologna. It simply is not true. Simply not true. That's pseudoscience. It's just nonsense. Alan Bean, I think, give a quick comment, a proper comment. I happened to be out of pocket at the time this press conference took place a month ago. But Alan Bean's comment is absolutely correct. Had we discovered such a thing, we would have been totally delighted to reveal it to the public. And he was also, tongue-in-cheek, said, "I would have loved to have gone to collect the Nobel Prize for for having such a discovery." No, there simply was nothing like that.
 
 [01:08:50] Art Bell:  
 All right, doctors, stay right there. Take a break. It'll be about four or five minutes. We'll be back with more. Apollo 14 astronaut Dr. Edgar Mitchell is our guest, and he's written a book. Get a pencil, get a paper, because he's going to offer you an opportunity to get an autographed copy of his book, dedicated autographed copy. You'll never get that chance again. We'll be right back.
@@ -1220,7 +1220,7 @@ All right, this is something that had to have been covered by NASA, though you s
 There was none.
 
 [01:26:46] Art Bell:  
-In other words, you guys would just get on the mic and say, " Hey, hey, Houston, guess what?"
+In other words, you guys would just get on the mic and say, "Hey, hey, Houston, guess what?"
 
 [01:26:50] Edgar Mitchell:  
 Yeah, exactly. Because the official position at that point in history, it cannot happen. This doesn't exist. So it even discussed. Had it happened, it would have been exactly that. Hey, guys, Houston, look what! Guess what happened?
@@ -1424,13 +1424,13 @@ Well, this was-I grew up in a fundamentalist tradition. I tell the story in my b
 What did she suffer?
 
 [01:44:57] Edgar Mitchell:  
-She had glaucoma and was very surely going blind. She wore thick. By the time this happened, she wore very thick coke bottle glasses, and was legally blind without them. And she was healed and could see. broke. Interesting story. Dropped her glasses on the floor, ground them under her shoe, and said, " Son, praise the Lord, I can see." drove home without her glasses, three hundred miles by herself.
+She had glaucoma and was very surely going blind. She wore thick. By the time this happened, she wore very thick coke bottle glasses, and was legally blind without them. And she was healed and could see. broke. Interesting story. Dropped her glasses on the floor, ground them under her shoe, and said, "Son, praise the Lord, I can see." drove home without her glasses, three hundred miles by herself.
 
 [01:45:21] Art Bell:  
 And if I were to say the devil did that,
 
 [01:45:24] Edgar Mitchell:  
-Well, just let me finish the story. She called me a week later and said, " Son, was this man a Christian?" And I said, " Oh, Jesus, no, mother, I'm sorry, he wasn't." The next day, she had to put her glasses back. Had to go get new glasses. Her belief system was so strong.
+Well, just let me finish the story. She called me a week later and said, "Son, was this man a Christian?" And I said, "Oh, Jesus, no, mother, I'm sorry, he wasn't." The next day, she had to put her glasses back. Had to go get new glasses. Her belief system was so strong.
 
 [01:45:39] Art Bell:  
 Wow.
@@ -1466,7 +1466,7 @@ Yep,
 They do. Just
 
 [01:46:43] Edgar Mitchell:  
-They did right after the experiment in space. That many of them came in, closed the door, looked around nervously, and said, " Tell me about it." It's been happening for twenty-some years.
+They did right after the experiment in space. That many of them came in, closed the door, looked around nervously, and said, "Tell me about it." It's been happening for twenty-some years.
 
 [01:46:56] Art Bell:  
 And so you just told them about it.
@@ -1563,7 +1563,7 @@ Well, without change, it can be very catastrophic. But that is precisely the poi
 A lot of my writing right now is on sustainability.
 
 [01:54:43] Art Bell:  
-Good, doctor. Hold on. His writing is entitled " The Way of the Explorer," and he's making you an offer this morning that I'm sure you can't refuse. I'm going to send off my 35. That's the name of Doctor Mitchell's book, " The Way of the Explorer," and he's willing to send you an autographed, dedicated copy. An autographed copy. I would grab this up, and the way you get it is send 35 dollars, check, money order, cash, whatever. Really, you shouldn't send cash. To P.O. Box 6728. That's Post Office Box 6728, Lake Worth. That's two words: Lake Worth, Florida. 33461. And I'll do that one more time. The way of the explorer, thirty-five dollars, to Post Office Box six seven two eight, Lake Worth, Florida, three three four six one. When we come back, we'll begin to take a few calls. And by the way, to to my very very good friend at Gateway, the answer is absolutely yes. Private message. We'll be right back.
+Good, doctor. Hold on. His writing is entitled "The Way of the Explorer," and he's making you an offer this morning that I'm sure you can't refuse. I'm going to send off my 35. That's the name of Doctor Mitchell's book, "The Way of the Explorer," and he's willing to send you an autographed, dedicated copy. An autographed copy. I would grab this up, and the way you get it is send 35 dollars, check, money order, cash, whatever. Really, you shouldn't send cash. To P.O. Box 6728. That's Post Office Box 6728, Lake Worth. That's two words: Lake Worth, Florida. 33461. And I'll do that one more time. The way of the explorer, thirty-five dollars, to Post Office Box six seven two eight, Lake Worth, Florida, three three four six one. When we come back, we'll begin to take a few calls. And by the way, to to my very very good friend at Gateway, the answer is absolutely yes. Private message. We'll be right back.
 
 [01:56:21] Ross Mitchell:  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
@@ -2044,7 +2044,7 @@ The Army, Air Force, or Navy?
 I don't know that those records are are in either of those repositories anymore. People have been trying to do this for years, and it's in the literature. They tried the Freedom of Information Act to get it. We get back documents that are blacked out mostly. So I don't know that that is the right approach. You use the Freedom of Information Act and go after the information, and we're really not going to get any more information until there's a general amnesty or release of classification on these particular documents.
 
 [02:41:04] Art Bell:  
-Well, as you know, Doctor, ma'am, hold on a sec. They they really did come out with fairly recent information saying, " Well, we lied. It really wasn't a balloon." The true story is it was a different kind of balloon.
+Well, as you know, Doctor, ma'am, hold on a sec. They they really did come out with fairly recent information saying, "Well, we lied. It really wasn't a balloon." The true story is it was a different kind of balloon.
 
 [02:41:19] Edgar Mitchell:  
 Yeah, right.
@@ -2172,7 +2172,7 @@ Mm-hmm.
 What were yours?
 
 [02:50:48] Edgar Mitchell:  
-Well, my first thought was, " What am I doing here?" But it's an awesome experience. It's absolutely wonderful if you're an explorer, and that's the way I consider myself.
+Well, my first thought was, "What am I doing here?" But it's an awesome experience. It's absolutely wonderful if you're an explorer, and that's the way I consider myself.
 
 [02:50:59] Caller 23:  
 Do you remember what you said, though? Your actual personal.
@@ -2223,7 +2223,7 @@ Yes, I know that feeling.
 We were really eager to go do the job.
 
 [02:53:48] Art Bell:  
-Yes, but at that moment when you were all up in that capsule, up on top of that great big potential bomb, there must have been a moment just before launch when you all looked at each other, busy as you must have been, you sort of looked at each other and said, " Okay, guys, here we go." Knock on wood.
+Yes, but at that moment when you were all up in that capsule, up on top of that great big potential bomb, there must have been a moment just before launch when you all looked at each other, busy as you must have been, you sort of looked at each other and said, "Okay, guys, here we go." Knock on wood.
 
 [02:54:07] Edgar Mitchell:  
 Well, Stu Roosa, now deceased, good Princeton command module pilot, used to call those moments " sweaty palms" time.
@@ -2232,7 +2232,7 @@ Well, Stu Roosa, now deceased, good Princeton command module pilot, used to call
 Yeah, that's right.
 
 [02:54:16] Edgar Mitchell:  
-And every time we would ignite the engines, he'd say, " Okay, gentlemen, it's sweaty palms time again," because there's always that moment of apprehension: Is it going to work? This equipment had never been tested in space, as you know. Yes. Throwaway equipment. Once you use it, you it's done.
+And every time we would ignite the engines, he'd say, "Okay, gentlemen, it's sweaty palms time again," because there's always that moment of apprehension: Is it going to work? This equipment had never been tested in space, as you know. Yes. Throwaway equipment. Once you use it, you it's done.
 
 [02:54:33] Art Bell:  
 Mm-hmm.
@@ -2362,13 +2362,13 @@ We're never really going to limit ourselves in terms of, how far we go, are we? 
 I think that's true. The question is, what is the value system, the moral system, that we evolved to guide our evolution, and it's very clear that we do not have the proper guidance, of for our current technologies. We are way ahead in our technological capability, our understanding of morality and ethics and so forth.
 
 [03:03:03] Art Bell:  
-That brings me to a very important point: whether it's the HAARP project that I touched on a little while ago, or it's scientists doing medical experimentation, for example. And I certainly don't necessarily object to it, but there was an experiment in San Francisco in which they attempted to inject a a baboon's immune system into a human being who had AIDS and virtually destroyed his immune system and tried to substitute a baboon's. And the scientists, after they announced it, Doctor, said, " Well, yes, there is some danger to humankind that some." virus that was from the baboon may be introduced to human beings in this way-some danger-but they went ahead and did it, and sort of told us about it afterwards. So we are getting ahead of things in a lot of cases. Scientists are into areas where, to me, it's a little worrisome. You feel that too?
+That brings me to a very important point: whether it's the HAARP project that I touched on a little while ago, or it's scientists doing medical experimentation, for example. And I certainly don't necessarily object to it, but there was an experiment in San Francisco in which they attempted to inject a a baboon's immune system into a human being who had AIDS and virtually destroyed his immune system and tried to substitute a baboon's. And the scientists, after they announced it, Doctor, said, "Well, yes, there is some danger to humankind that some." virus that was from the baboon may be introduced to human beings in this way-some danger-but they went ahead and did it, and sort of told us about it afterwards. So we are getting ahead of things in a lot of cases. Scientists are into areas where, to me, it's a little worrisome. You feel that too?
 
 [03:04:04] Edgar Mitchell:  
 I find very, very worrisome. I'm very concerned about not understanding the implications of our decisions, particularly in genetic research and this sort of biological research. You know, these viruses are organisms too, and they need to survive. The survival impulse runs throughout nature, and nature is going to try find a way, each level, to make itself survive. We have to be quite careful about what we're doing here. We have to invent, discover, a new way of looking at morality and ethics, and it derives from what is the nature of the universe that we're living in. Who are we really? And those questions need to matter.
 
 [03:04:53] Art Bell:  
-Do you think that the race between technology and our ability to control it morally or ethically is going to be lost, or are we going to catch up to it and say to ourselves, " Now, wait a minute, let's think a little bit before we do this."
+Do you think that the race between technology and our ability to control it morally or ethically is going to be lost, or are we going to catch up to it and say to ourselves, "Now, wait a minute, let's think a little bit before we do this."
 
 [03:05:09] Edgar Mitchell:  
 I am the eternal optimist that we humankind will come to our senses, recognize the problem, and deal with it. Do it. Will we have fits and starts and scare ourselves half to death and proceed along the course of the lemmings? Certainly for a while. It goes by fits and starts. It's not a smooth path.

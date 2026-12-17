@@ -171,7 +171,7 @@ This is part of the ongoing discussion between NASA and the European Space Commu
 In other words, I don't know whether there is some plan to investigate the Cydonia objects quietly together, or they don't even know they're there, or they're pretending they're not there. In other words, I cannot speculate.
 
 [00:13:44] Art Bell:  
-All right. Before we get to the moon again, I'm delaying this. I want a little bit of background on NASA. I mean, you worked for NASA, and now you're in contention with NASA. And why is that? I mean, you worked for the organization, and now you're turning around, in essence, and saying, " Gee, what a bunch of liars."
+All right. Before we get to the moon again, I'm delaying this. I want a little bit of background on NASA. I mean, you worked for NASA, and now you're in contention with NASA. And why is that? I mean, you worked for the organization, and now you're turning around, in essence, and saying, "Gee, what a bunch of liars."
 
 [00:14:06] Richard C. Hoagland:  
 Well, let me put that hopefully in a correct perspective. What I'm I was a NASA consultant. I was a NASA fan from the beginning. I mean, I when I was at the museum in Springfield in 1964, I created a transcontinental project between the Museum of Science in Springfield and the Jet Propulsion Laboratory in Pasadena, with an NBC affiliate named WTIC in Hartford, Connecticut. It was owned by the Travelers Insurance Company. We did an all-night program with everyone from Carl Sagan to Allen Hynek. We broadcast the program by laser as an experimental technology for communication, foreshadowing ultimately someday what would be occurring across the solar system or between the Moon and Earth or Mars and Earth and all that. The program was nominated for a Peabody, and the occasion was the first flyby of the Mariner 4 spacecraft passed Mars in July of 1965.
@@ -212,7 +212,7 @@ Well, that's a separate issue because remember, politics is mostly perception.
 Yes.
 
 [00:20:25] Richard C. Hoagland:  
-Politics is the art of dealing reality, spinning reality, not reality itself. So, regardless of whether you now look back in hindsight and say, " Oh, they were crazy to have thought that," the fact that, and I want to in a moment get into a couple of other governments that are in the same position, kind of sociologically, that we were thirty years ago.
+Politics is the art of dealing reality, spinning reality, not reality itself. So, regardless of whether you now look back in hindsight and say, "Oh, they were crazy to have thought that," the fact that, and I want to in a moment get into a couple of other governments that are in the same position, kind of sociologically, that we were thirty years ago.
 
 [00:20:47] Art Bell:  
 Right.
@@ -851,10 +851,10 @@ You see why we got intrigued.
 Of course.
 
 [00:51:56] Richard C. Hoagland:  
-So you know, as Indiana Jones said in the Last Crusade, " X does not mark the spot." It turns out to be an equilateral triangle. So we began pulling out of the files, or trying to pull out of the files, through various sources and contacts. Mission photography from the U.S. space program, going back thirty plus years, around this site, smack dab in the center of the Moon, and there are three sets of missions that obviously we wanted to look at.
+So you know, as Indiana Jones said in the Last Crusade, "X does not mark the spot." It turns out to be an equilateral triangle. So we began pulling out of the files, or trying to pull out of the files, through various sources and contacts. Mission photography from the U.S. space program, going back thirty plus years, around this site, smack dab in the center of the Moon, and there are three sets of missions that obviously we wanted to look at.
 
 [00:52:24] Art Bell:  
-Right. How do you go about that, by the way? I mean, do you call up NASA and say, " Look, I'd like..."
+Right. How do you go about that, by the way? I mean, do you call up NASA and say, "Look, I'd like..."
 
 [00:52:28] Richard C. Hoagland:  
 No, no, no, no, no, no, no. Not if you're heading the Mars mission, you don't.
@@ -1195,7 +1195,7 @@ I recall, yes.
 The way we're going to keep this honest is that since we've now identified some of those hidden material, we will compare what NASA has in the archive now with what they gave us and with what people have been retaining in private reserves and private archives. If all the data sets don't match, if 4822 from Apollo 10, AS10-32-4822, isn't the same in every single representation, you got them.
 
 [01:08:50] Art Bell:  
-And you are putting together a videotape that you might call " Moon: The Big Lie."
+And you are putting together a videotape that you might call "Moon: The Big Lie."
 
 [01:08:54] Richard C. Hoagland:  
 Well, no, I'm going to call it " The Moon-Mars Connection."
@@ -1224,7 +1224,7 @@ Oh, because they're incredibly ancient and eroded. They have been bashed to hell
 Very old stuff.
 
 [01:10:22] Richard C. Hoagland:  
-Very old stuff. This is so awesomely old that I can tell you what happened. Now we found this stuff. Somebody in NASA looked at the photographs, or, or you know, put the data together, and they figured it out, and they took it to a tiny handful in this government, and they literally freaked out, and they said, " Oh my God, we can't show anybody this," and they hid it from the rest of NASA, and the rest of us, and they've been terrified that someone would find out for thirty plus years.
+Very old stuff. This is so awesomely old that I can tell you what happened. Now we found this stuff. Somebody in NASA looked at the photographs, or, or you know, put the data together, and they figured it out, and they took it to a tiny handful in this government, and they literally freaked out, and they said, "Oh my God, we can't show anybody this," and they hid it from the rest of NASA, and the rest of us, and they've been terrified that someone would find out for thirty plus years.
 
 [01:10:49] Art Bell:  
 Richard, I want to run something by you. This last Sunday on Dreamland, I had a physicist on, who is of the opinion that we have had a number of polar changes, polar shifts, and that there have been previous civilizations that are not necessarily, in other words, that our current ETs, if they exist, are not really from any place else, but in fact, from previous civilizations, where humanity has risen to some level or another of technology and then been smashed down, much like the dinosaurs, by polar shifts.
@@ -1316,7 +1316,7 @@ Because you can see through it.
 You can?
 
 [01:15:10] Richard C. Hoagland:  
-See, glass has a certain refractive index, and as you change the angle, there are predictable laws called Snell's laws of refraction and reflection. And this stuff is built out of glass. Now, before you say, " Wait a minute," he's gone over the edge here. There is a NASA study which I cite, you know, and you'll see in the video by a gentleman who is located not very far from you, as miles go. He is at the Los Alamos National Laboratory over in New Mexico.
+See, glass has a certain refractive index, and as you change the angle, there are predictable laws called Snell's laws of refraction and reflection. And this stuff is built out of glass. Now, before you say, "Wait a minute," he's gone over the edge here. There is a NASA study which I cite, you know, and you'll see in the video by a gentleman who is located not very far from you, as miles go. He is at the Los Alamos National Laboratory over in New Mexico.
 
 [01:15:35] Art Bell:  
 Oh yes.
@@ -1440,7 +1440,7 @@ In the at the height of the Cold War, under the guise of national security, gag 
 Do you think Bill Clinton knew those revelations were going to be made? I feel the same way that he was surprised by it.
 
 [01:20:27] Richard C. Hoagland:  
-What Hazel O'Leary says that he brought them all into the Oval Office within days of the inauguration and basically said, " Look, guys, go to the files, find out what's there, and make it public." What bothers me is that Dan Goldin, head of NASA, holdover from Bush, Quayle, is still head of NASA.
+What Hazel O'Leary says that he brought them all into the Oval Office within days of the inauguration and basically said, "Look, guys, go to the files, find out what's there, and make it public." What bothers me is that Dan Goldin, head of NASA, holdover from Bush, Quayle, is still head of NASA.
 
 [01:20:43] Art Bell:  
 Yes.
@@ -1558,7 +1558,7 @@ I just had a fax come in from someone that I kind of want to answer obliquely on
 That's fine.
 
 [01:24:43] Richard C. Hoagland:  
-Let me because it brings up a point that people might be curious about. This is someone who's been listening to your program, and he had a thought that the safest place on the moon to build would be in the center of the disk, because the spot enjoys the maximum amount of shielding by the Earth. In paren, from random meteor impacts, he says, " I'm not suggesting that this would be the only reason to locate there, but it would be a nice if marginal perk." Unfortunately, that's all dead wrong.
+Let me because it brings up a point that people might be curious about. This is someone who's been listening to your program, and he had a thought that the safest place on the moon to build would be in the center of the disk, because the spot enjoys the maximum amount of shielding by the Earth. In paren, from random meteor impacts, he says, "I'm not suggesting that this would be the only reason to locate there, but it would be a nice if marginal perk." Unfortunately, that's all dead wrong.
 
 [01:25:11] Art Bell:  
 Oh.
@@ -2034,7 +2034,7 @@ At that point, let me finish the thought. At that point, all of the pent up weir
 Predict for me, Richard. How close are we? When will all the blocks come tumbling down?
 
 [01:49:00] Richard C. Hoagland:  
-Well, given that we're getting about 99% of the scientists who see this data jumping up and down and freaking out and saying, " Oh my God, look at that!"
+Well, given that we're getting about 99% of the scientists who see this data jumping up and down and freaking out and saying, "Oh my God, look at that!"
 
 [01:49:08] Art Bell:  
 Right.
@@ -2940,7 +2940,7 @@ Of course.
 And the crucial thing for me is that it means that most of the system was honest, that they were not lying, they were not faking, they were not deluding, they were basically doing science, but they were doing science constrained with one arm tied behind them because other guys were not pulling them in on the data that would have allowed them to fill in the real picture.
 
 [02:28:04] Art Bell:  
-No doubt, reinforcing as they went, one patting the other on the back, saying, " Why, yes, that's it."
+No doubt, reinforcing as they went, one patting the other on the back, saying, "Why, yes, that's it."
 
 [02:28:09] Richard C. Hoagland:  
 Oh yeah.
@@ -3497,7 +3497,7 @@ Then there's the group which claim that there's top secret, incredible super sci
 Yeah, sure.
 
 [02:54:21] Richard C. Hoagland:  
-Each of these, I now believe, is absolute claptrap designed to keep the New York Times from ever looking at a lunar photograph and saying, " What's that?"
+Each of these, I now believe, is absolute claptrap designed to keep the New York Times from ever looking at a lunar photograph and saying, "What's that?"
 
 [02:54:29] Art Bell:  
 So the media is manipulated that easily.
@@ -3877,7 +3877,7 @@ I talked with a colleague of his the other day that shared an office with Aldrin
 I'll say.
 
 [03:06:29] Richard C. Hoagland:  
-And he said, " Yes. Are you aware, Art, that Buzz Aldrin is publishing with another writer a fictional book in 1995 about the discovery of alien artifacts on the moon?"
+And he said, "Yes. Are you aware, Art, that Buzz Aldrin is publishing with another writer a fictional book in 1995 about the discovery of alien artifacts on the moon?"
 
 [03:06:41] Art Bell:  
 No, my God, really, really,
@@ -3960,7 +3960,7 @@ Yes, they did.
 But after that, they did more studies to show that all they could all be explained by inorganic chemical reaction.
 
 [03:08:30] Richard C. Hoagland:  
-Yeah, funny chemistry was the was the. Although, if you actually look at the details that of the Ames studies, they never really got the curves right. NASA again claims that which it can't substantiate. You know, it reminds me that old joke. Remember Chevy Chase said, you know, you used to come on Saturday Night Live and say, " I'm Chevy Chase and you're not." Well, NASA's attitude is, " We're NASA and you're not."
+Yeah, funny chemistry was the was the. Although, if you actually look at the details that of the Ames studies, they never really got the curves right. NASA again claims that which it can't substantiate. You know, it reminds me that old joke. Remember Chevy Chase said, you know, you used to come on Saturday Night Live and say, "I'm Chevy Chase and you're not." Well, NASA's attitude is, "We're NASA and you're not."
 
 [03:08:51] Art Bell:  
 You're not,
@@ -4187,7 +4187,7 @@ Okay, Richard, I'm in Laura Lee country. I know. Guess what?
 What?
 
 [03:19:06] Caller 18 (Robert):  
-Carl Sagan. He made me understand everything there is to know about space. Right. Okay. Now listen. Okay. And the last Cosmos show, he said, " Freedom of information is important." And where's he now?
+Carl Sagan. He made me understand everything there is to know about space. Right. Okay. Now listen. Okay. And the last Cosmos show, he said, "Freedom of information is important." And where's he now?
 
 [03:19:27] Art Bell:  
 All right. Thank you. I don't know where we were going with that. Freedom of information is important. And where is he now? Well, I guess referring to the Sagan turnaround. Do you have any comments on Sagan and the I mean, what's happened to him?

@@ -98,7 +98,7 @@ Well, this whole event started from it was more or less something that I kind of
 I know the name.
 
 [00:11:57] Kenny Young:  
-He reported on in one of his Status reports, I believe, and the report said something like a lime green ball of light seen overhead smashes into ground. Chief of police witnesses, and according to how the story went from that point, a clandestine recovery team from Wright-Patterson Air Force Base supposedly came out and retrieved some kind of object. So I was, you know, just fishing around through some of these reports of Leonard Stringfield's, and I saw this one. I said, " Well, hey, you know, this is something maybe we can follow up on." So.
+He reported on in one of his Status reports, I believe, and the report said something like a lime green ball of light seen overhead smashes into ground. Chief of police witnesses, and according to how the story went from that point, a clandestine recovery team from Wright-Patterson Air Force Base supposedly came out and retrieved some kind of object. So I was, you know, just fishing around through some of these reports of Leonard Stringfield's, and I saw this one. I said, "Well, hey, you know, this is something maybe we can follow up on." So.
 
 [00:12:33] Art Bell:  
 So, in other words, one case led to another.
@@ -140,7 +140,7 @@ Two weeks I had talked to maybe about a dozen people.
 In other words,
 
 [00:14:06] Kenny Young:  
-Finally I said, " This is not right." I said, " Now, how come I don't have the details here like I set out to gather?"
+Finally I said, "This is not right." I said, "Now, how come I don't have the details here like I set out to gather?"
 
 [00:14:12] Art Bell:  
 In other words, you were getting an entirely different story than the one you thought you were investigating. But you went on investigating for two weeks. Well, maybe I don't feel so bad now. Smoking the wrong side of a cigarette.
@@ -1214,7 +1214,7 @@ Thank you, Art.
 Where do we go from here?
 
 [01:00:46] Kenny Young:  
-Well, let me give a brief review of what we just heard. The officer was dispatched to the scene of the disturbance there on the Sampson Drive vicinity, and he briefly made reference. It's kind of hard to catch. He said, " CC stopped me and said the lights were right above my house."
+Well, let me give a brief review of what we just heard. The officer was dispatched to the scene of the disturbance there on the Sampson Drive vicinity, and he briefly made reference. It's kind of hard to catch. He said, "CC stopped me and said the lights were right above my house."
 
 [01:01:06] Art Bell:  
 That's right.
@@ -1478,7 +1478,7 @@ Okay, can I give you my observations?
 Okay.
 
 [01:10:24] Art Bell:  
-All right. That lady was screaming silently, for that FAA guy to tell her, " Yeah, lady, look, it's a helicopter or it's a low-flying plane," and she couldn't make the guy say it.
+All right. That lady was screaming silently, for that FAA guy to tell her, "Yeah, lady, look, it's a helicopter or it's a low-flying plane," and she couldn't make the guy say it.
 
 [01:10:41] Kenny Young:  
 Well, here's what-just just my observations from listening to this.
@@ -1499,7 +1499,7 @@ He really did not exhibit any curiosity about this. And shoot, you know, if some
 Absolutely, because you're sitting there watching normal air traffic, bored as hell.
 
 [01:11:07] Kenny Young:  
-And think of this also. Now, this is just for our you know interest here to surmise on the FAA tower operator asked the dispatcher, " How close is this to a hospital?" And his reasoning for doing so would be
+And think of this also. Now, this is just for our you know interest here to surmise on the FAA tower operator asked the dispatcher, "How close is this to a hospital?" And his reasoning for doing so would be
 
 [01:11:24] Art Bell:  
 Maybe helicopter
@@ -1685,7 +1685,7 @@ Yeah, he's the one. Kind of a chubby guy. He's a cop.
 Okay.
 
 [01:16:20] Caller 3 (Bill):  
-And I listened to you all night. And I usually on a break, go up to an all-night supermarket, and I ran into him at that time. And he knows that I'm psychic, and he's not a real believer. We used to kibitz, and he'd ask me a psychic question. And I said, " Tony, you're going to see a UFO." And he said to me, " I already have." Never forget this. But what they showed on the TV thing, and what he described to me were two totally different scenarios. He saw something hovering over a house, covering the house and the entire lot. The lot on Sampson Road would have a frontage of 120 to more, because it's a high and high scenario real estate over there. And he said it was red, so red that he couldn't look at it. It was blinding. That's not what they did in the show. They showed him looking above his car.
+And I listened to you all night. And I usually on a break, go up to an all-night supermarket, and I ran into him at that time. And he knows that I'm psychic, and he's not a real believer. We used to kibitz, and he'd ask me a psychic question. And I said, "Tony, you're going to see a UFO." And he said to me, "I already have." Never forget this. But what they showed on the TV thing, and what he described to me were two totally different scenarios. He saw something hovering over a house, covering the house and the entire lot. The lot on Sampson Road would have a frontage of 120 to more, because it's a high and high scenario real estate over there. And he said it was red, so red that he couldn't look at it. It was blinding. That's not what they did in the show. They showed him looking above his car.
 
 [01:17:13] Art Bell:  
 No, every yeah, every thank you very much. Every program like this takes some dramatic license, and what you see visually, in terms of a presentation, as NBC put together, may or may not reflect accurately what was described. Kenny, do you have any comments on that?
@@ -1832,7 +1832,7 @@ And the county saw it. Somebody from the county saw it.
 Really?
 
 [01:24:33] Unknown Speaker 1 (recording):  
-I think Pete Lusick saw it because he came across his channel. He goes, " See that big freaking thing in the sky with the lights." And at first we thought they were making fun of us, but they went to another channel to do it because they didn't want to be on their main.
+I think Pete Lusick saw it because he came across his channel. He goes, "See that big freaking thing in the sky with the lights." And at first we thought they were making fun of us, but they went to another channel to do it because they didn't want to be on their main.
 
 [01:24:45] Unknown Speaker 4 (recording):  
 Well, with me, I saw this big red sun glow in the sky.
@@ -2054,7 +2054,7 @@ Hello.
 She went outside. She'll be back in there.
 
 [01:29:56] Unknown Speaker 12 (recording):  
-Okay. I couldn't believe it. I was just cutting by my house and I looked over, know, laughing. We think it because we had one two weeks ago. And I looked over and I said, " Oh, here's a plane coming in to land." You know, because I'm used to seeing those. This thing has not moved in ten minutes. And it's too bright and too low and it changes colors to be a star.
+Okay. I couldn't believe it. I was just cutting by my house and I looked over, know, laughing. We think it because we had one two weeks ago. And I looked over and I said, "Oh, here's a plane coming in to land." You know, because I'm used to seeing those. This thing has not moved in ten minutes. And it's too bright and too low and it changes colors to be a star.
 
 [01:30:14] Unknown Speaker 6 (recording):  
 It's an alien that came down to steal our Christmas present.
@@ -3161,7 +3161,7 @@ But that's because they're in a closed building and we're out here looking at th
 Okay.
 
 [02:11:21] Unknown Speaker 19 (recording):  
-Okay. But no, what I'm wondering is maybe somebody might want to give the national weather people a call because they're not going to classify shit. They'll call and say, " Yo, we saw smoke," like they did last year. Hey, Pete, if you saw this, yeah, you'd be doing it too, bro. I'm serious.
+Okay. But no, what I'm wondering is maybe somebody might want to give the national weather people a call because they're not going to classify shit. They'll call and say, "Yo, we saw smoke," like they did last year. Hey, Pete, if you saw this, yeah, you'd be doing it too, bro. I'm serious.
 
 [02:11:37] Unknown Speaker 18 (recording):  
 But Jack said it's Venus.
@@ -3263,10 +3263,10 @@ Yeah.
 She said it was in my backyard. It was in the field, and she was having a fit about it. Would you please get away from here, please?
 
 [02:13:36] Unknown Speaker 20 (recording):  
-No. Anyhow, she's telling them, and they said, " Well, is that what you saw?" She turns around and looks at us. She goes, you know, she goes, "That's a planet." She goes, "That's not what we saw."
+No. Anyhow, she's telling them, and they said, "Well, is that what you saw?" She turns around and looks at us. She goes, you know, she goes, "That's a planet." She goes, "That's not what we saw."
 
 [02:13:47] Unknown Speaker 1 (recording):  
-This thing was red and Toby said it was right near the ground. He said, " Lit up the sky."
+This thing was red and Toby said it was right near the ground. He said, "Lit up the sky."
 
 [02:13:53] Unknown Speaker 20 (recording):  
 Ah, okay.
@@ -3428,7 +3428,7 @@ Yeah.
 No, I look. I agree with the lady who sent the fax who said it's a public safety issue. In other words, the FAA is there to control airspace, and if something's in airspace that shouldn't be, he should be really interested, asking a lot of questions, and
 
 [02:22:35] Caller 5 (Tim):  
-Right. But he wouldn't admit it to the public. You know, it's like an airline pilot. He wouldn't go on the news and say, " I saw the UFOs."
+Right. But he wouldn't admit it to the public. You know, it's like an airline pilot. He wouldn't go on the news and say, "I saw the UFOs."
 
 [02:22:41] Art Bell:  
 Yeah, look, you're right. I mean, it's one of the cops said, Kenny, didn't he? That look, he didn't believe that there was nothing there, and he suggested the National Weather Service be called, which is, by the way, exactly what saw the UFO in Michigan or the UFOs.
@@ -3653,13 +3653,13 @@ That's me, you know.
 Yeah. Oh, yeah. Well, I mean, if I were, I mean, normally, I've been on TV a few times, Hard Copy and stuff, and I wore suit. I mean, if I went normally to where I normally look, people don't take me seriously at all.
 
 [02:30:01] Art Bell:  
-If I, yeah, but if I wear a suit, that's not me, and I'd rather have people think, " Geez, he should have wore a suit."
+If I, yeah, but if I wear a suit, that's not me, and I'd rather have people think, "Geez, he should have wore a suit."
 
 [02:30:09] Caller 8:  
 Yeah.
 
 [02:30:10] Art Bell:  
-Than I would have people saying, " Look at the fake." He doesn't wear suits. He looks stupid in a suit. I do look stupid in a suit. I'm not going to wear a suit.
+Than I would have people saying, "Look at the fake." He doesn't wear suits. He looks stupid in a suit. I do look stupid in a suit. I'm not going to wear a suit.
 
 [02:30:19] Caller 8:  
 Well, the picture of you on your book looks pretty good. That looks sort of dark and ominous. That looks pretty neat.
@@ -3848,7 +3848,7 @@ So he was able to see the jet planes.
 Well, actually, that tower that he was standing in is about two miles to the due east of it, and I'm sure he would have seen any plane coming in or taking off from that airport.
 
 [02:35:38] Kenny Young:  
-Yeah, right. I was thinking that if you had the you know the coherence to see a jet plane and contrast that with a star, he was also saying, " I see the stars, I see the jet planes, I see the UFOs."
+Yeah, right. I was thinking that if you had the you know the coherence to see a jet plane and contrast that with a star, he was also saying, "I see the stars, I see the jet planes, I see the UFOs."
 
 [02:35:54] Art Bell:  
 That's right. Three of them.

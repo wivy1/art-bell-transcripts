@@ -20,7 +20,7 @@ Well, I am. This is pushing it, but yes. Glad to be with you.
 Glad, glad to have you. I just absolutely love this kind of topic, as my audience well knows. You have done just about everything under the sun. It looks like to me, and and a little more. What led you into the life of science?
 
 [00:05:45] Richard Berendzen:  
-You know, when I was a child growing up in Dallas, Texas, the skies, in fact, are big and bright there, as I know they are where you live. You go out at night; it's pretty awe-inspiring. You look up and can see four or five thousand dots of light. And as a youngster, I wondered, what are they, and so I'd ask teachers and others what are they, and they'd say, " Well, go read a book." So I did, and ended up majoring in physics as an undergrad, and then astrophysics in grad school.
+You know, when I was a child growing up in Dallas, Texas, the skies, in fact, are big and bright there, as I know they are where you live. You go out at night; it's pretty awe-inspiring. You look up and can see four or five thousand dots of light. And as a youngster, I wondered, what are they, and so I'd ask teachers and others what are they, and they'd say, "Well, go read a book." So I did, and ended up majoring in physics as an undergrad, and then astrophysics in grad school.
 
 [00:06:11] Art Bell:  
 Uh huh. Well, you're right about our skies out here; they are incredible, and and the people in cities now, particularly those troubled with air problems, and that's a lot of them, don't really know anymore what the real sky is like. Do they?
@@ -44,7 +44,7 @@ It's a curious sort of retreat, and I hope that eventually we'll have the will, 
 What is your best estimation of why we sort of did as you suggested? We went to the moon several times and then we sort of said, Oh well, we've been there, we're not going back, and we haven't been back, and it's been what 30 years plus better than. And how come?
 
 [00:09:24] Richard Berendzen:  
-Oh, politics and money. I mean, why did we go? We went because it was the Cold War and the United States and the Soviet Union were the only two remaining superpowers following World War II, and we were clinched in this tight adversarial position in the 50s. They beat us into space. We were stunned to find that they had that kind of technical prowess, and we scrambled to catch up, didn't seem that we could, and eventually we did. The leader of the space program in the Soviet Union died, which ironically helped us. We had von Braun and his crew here, which helped us. We had the technology, the electronics, the computers, and then it was a political decision on the part of President Kennedy, because after all, he had suffered the embarrassment of the Bay of Pigs and other problems. And so, despite all the odds, he said, " We're going to go to the moon." And then, of course, he was assassinated, and it became almost a national need to fulfill the pledge of the now fallen president. So we did get there, and it was one of the landmarks in the history of humankind. But it was at the same time at the Vietnam War and a host of other problems, and so we lost interest after a time.
+Oh, politics and money. I mean, why did we go? We went because it was the Cold War and the United States and the Soviet Union were the only two remaining superpowers following World War II, and we were clinched in this tight adversarial position in the 50s. They beat us into space. We were stunned to find that they had that kind of technical prowess, and we scrambled to catch up, didn't seem that we could, and eventually we did. The leader of the space program in the Soviet Union died, which ironically helped us. We had von Braun and his crew here, which helped us. We had the technology, the electronics, the computers, and then it was a political decision on the part of President Kennedy, because after all, he had suffered the embarrassment of the Bay of Pigs and other problems. And so, despite all the odds, he said, "We're going to go to the moon." And then, of course, he was assassinated, and it became almost a national need to fulfill the pledge of the now fallen president. So we did get there, and it was one of the landmarks in the history of humankind. But it was at the same time at the Vietnam War and a host of other problems, and so we lost interest after a time.
 
 [00:10:31] Art Bell:  
 All right. There is a recent story. I've got a copy of the Philadelphia Inquirer here, and astronomers report they have discovered a solar system far closer to our sun than any of the previous half dozen planet discoveries. Moreover, the new planetary system has features strikingly similar to our own, and it's not apparently that far away-about a little little better than eight light years. What would that mean, assuming we can't break the speed of light? Eight light years. How long then would it take us to get there?
@@ -92,7 +92,7 @@ Well, it does, Art. Of course, what we don't have yet are enough statistics. We 
 You either consulted or have been part of the SETI program, haven't you? Right. SETI has gone through some evolution with government funding and then no government funding. What I'm wondering, Doctor, is if there is life out there and there are feeble signals coming from some place or another, how good are the odds that SETI, as it is presently configured, might find something.
 
 [00:18:02] Richard Berendzen:  
-Terribly hard to know. The first question is where to look, which means what candidate stars might you look at? Next, do those stars have planetary systems? And we're beginning to give pretty good answers to those questions. The next question is: Is radio the rational mode of communication? It certainly seems to be to us, because after all, it's part of the electromagnetic spectrum. It is light itself. It travels at the maximum possible speed of nature. It's easy to generate. It's easy to transmit. It's easy to receive. It is not blocked by most of the things out in the universe. It seems like a uniquely rational mode of transportation. On the other hand, maybe we are temporally chauvinistic. Maybe this reflects the fact that we live in this century. Maybe people a thousand years from now would say, " Oh heavens, no one would use radio. What we use are gamma rays." But if for a moment we don't jump to that and we stick with radio because we know it works, we know that nature itself emits radio waves, twenty-one centimeter lines, for example, of hydrogen. Where then do we look, and how do we look? Next comes our biggest challenge of all, the tough one, and this is the one that is almost never mentioned in books or articles, and that is when to look. And by when I don't mean whether it's ten o'clock tonight or eleven thirty tomorrow morning. I mean should we look in nineteen ninety-six, or should we have looked in the year seventeen hundred, or in the year three thousand? Because the universe is so old, so big, and the distances are so great. We have to realize the time spans become enormous. It could be that the Earth was bathed in loud, clear, unmistakable signals from intelligent beings, even on planets around a star that was just studied, that the one that you mentioned, back
+Terribly hard to know. The first question is where to look, which means what candidate stars might you look at? Next, do those stars have planetary systems? And we're beginning to give pretty good answers to those questions. The next question is: Is radio the rational mode of communication? It certainly seems to be to us, because after all, it's part of the electromagnetic spectrum. It is light itself. It travels at the maximum possible speed of nature. It's easy to generate. It's easy to transmit. It's easy to receive. It is not blocked by most of the things out in the universe. It seems like a uniquely rational mode of transportation. On the other hand, maybe we are temporally chauvinistic. Maybe this reflects the fact that we live in this century. Maybe people a thousand years from now would say, "Oh heavens, no one would use radio. What we use are gamma rays." But if for a moment we don't jump to that and we stick with radio because we know it works, we know that nature itself emits radio waves, twenty-one centimeter lines, for example, of hydrogen. Where then do we look, and how do we look? Next comes our biggest challenge of all, the tough one, and this is the one that is almost never mentioned in books or articles, and that is when to look. And by when I don't mean whether it's ten o'clock tonight or eleven thirty tomorrow morning. I mean should we look in nineteen ninety-six, or should we have looked in the year seventeen hundred, or in the year three thousand? Because the universe is so old, so big, and the distances are so great. We have to realize the time spans become enormous. It could be that the Earth was bathed in loud, clear, unmistakable signals from intelligent beings, even on planets around a star that was just studied, that the one that you mentioned, back
 
 [00:19:48] Art Bell:  
 In the seventeen hundreds, say
@@ -722,7 +722,7 @@ All right, take care. Good night,
 Doctor Richard Berendzen and I just know you've enjoyed that. What a wonderful, wonderful three hours! Don't touch that dial, because we have another physicist, an atomic physicist, coming on next. He's Stanton Friedman, and he has some shocking news for you from Brazil. He's just back. That's coming up right after the top of the hour. A full scientific report on what are affectionately being called art's parts, along with electron scanning microscope photographs and the spectrography charts, all up on my website right now. Be sure to take a look and comment for us. is `www.artbell.com` on the World Wide Web. `www.artbell.com`. We'll pause here at the top of the hour and a big piece of important information upcoming. Stay right there.
 
 [01:23:26] Art Bell:  
-And in just a moment, we will travel across four time zones from where I am to Fredericton, New Brunswick, in Canada, and a nuclear physicist named Stanton Friedman. And he has got some really, really interesting information for you, and I'm going to let it unfold au naturel in a moment. So stand by for that. All the way now to Fredericton, New Brunswick. Interesting place. Stan Friedman, welcome to the show. He says as he pushes the button, " There you are, Stan. Welcome to the program."
+And in just a moment, we will travel across four time zones from where I am to Fredericton, New Brunswick, in Canada, and a nuclear physicist named Stanton Friedman. And he has got some really, really interesting information for you, and I'm going to let it unfold au naturel in a moment. So stand by for that. All the way now to Fredericton, New Brunswick. Interesting place. Stan Friedman, welcome to the show. He says as he pushes the button, "There you are, Stan. Welcome to the program."
 
 [01:24:23] Stanton Friedman:  
 Glad to be on. Incidentally, you got to have to answer a question for me when you say CBC Radio Network.
@@ -749,7 +749,7 @@ Well, after all, I live near San Francisco. Doesn't everybody move from there to
 Yes,
 
 [01:25:28] Stanton Friedman:  
-And I travel all over the place anyway, and I'm near the American border, and I mention that because my post office box is in Maine, and people say, " Well, wait a minute, wait a minute. You said New Brunswick, you give out an address in Maine. What, you know, what's going on here?" Well, it's convenient and close, and Americans don't know postage is higher to Canada than
+And I travel all over the place anyway, and I'm near the American border, and I mention that because my post office box is in Maine, and people say, "Well, wait a minute, wait a minute. You said New Brunswick, you give out an address in Maine. What, you know, what's going on here?" Well, it's convenient and close, and Americans don't know postage is higher to Canada than
 
 [01:25:47] Art Bell:  
 Sure
@@ -815,7 +815,7 @@ And I was the anchorman. The man before me on my side was a solicitor who has wo
 You mean they? You mean they didn't get Phil Class over there?
 
 [01:31:27] Stanton Friedman:  
-No, no. The opposition was a writer, a very clever writer, who also seemed to be ignorant of the facts. I presented slides for twenty minutes. Anyway, what was important is the bottom line. Only members can vote. Anybody can go to the place, but the only members can vote on the topic at hand after the debate. And it was two oh seven to one forty. Sixty percent said, " Yea, verily, Earth is being visited by intelligent."
+No, no. The opposition was a writer, a very clever writer, who also seemed to be ignorant of the facts. I presented slides for twenty minutes. Anyway, what was important is the bottom line. Only members can vote. Anybody can go to the place, but the only members can vote on the topic at hand after the debate. And it was two oh seven to one forty. Sixty percent said, "Yea, verily, Earth is being visited by intelligent."
 
 [01:31:55] Art Bell:  
 Congratulations, you you won.
@@ -887,7 +887,7 @@ Yeah, I mean, you know, there are outstanding people involved, and even Major Je
 That's right.
 
 [01:36:39] Stanton Friedman:  
-That's hogwash. I got to him in the simplest way possible. I was at a television station in Baton Rouge, Louisiana, 1978, early in the year. The same day, I was speaking at Louisiana State University. Flying saucers are real, and the station manager is embarrassed because the third reporter to whom I was supposed to speak was late, not there. And the guy knew I had a busy day schedule. Out of the blue, we're having coffee, chit chat, idle, and he's embarrassed, looking at his watch. Where the heck is the reporter? He finally says, " You know, the guy you ought to talk to is Jesse Marcel, a brilliant investigator that I am." I said, " Who's he?" Oh, well, he handled pieces of one of those saucers you're interested in when he was in the military. Well, needless to say, that woke me up.
+That's hogwash. I got to him in the simplest way possible. I was at a television station in Baton Rouge, Louisiana, 1978, early in the year. The same day, I was speaking at Louisiana State University. Flying saucers are real, and the station manager is embarrassed because the third reporter to whom I was supposed to speak was late, not there. And the guy knew I had a busy day schedule. Out of the blue, we're having coffee, chit chat, idle, and he's embarrassed, looking at his watch. Where the heck is the reporter? He finally says, "You know, the guy you ought to talk to is Jesse Marcel, a brilliant investigator that I am." I said, "Who's he?" Oh, well, he handled pieces of one of those saucers you're interested in when he was in the military. Well, needless to say, that woke me up.
 
 [01:37:30] Art Bell:  
 I'm sure it did.
@@ -899,7 +899,7 @@ What do you know about him? Well, he lives over in Houma, Louisiana. I didn't kn
 Yes, they do.
 
 [01:38:06] Stanton Friedman:  
-And a couple comes up to me after a full house lecture and says, " Ever hear anything about a crash flying saucer in New Mexico?" Well, yeah, I've heard stories. Tell me more. They tell me about a friend of theirs who worked for the government, mind you, the Soil Conservation Service, and other outstanding individual, in Socorro, New Mexico, and he had told them about coming across a downed flying saucer with bodies next to it. I got that information, passed it on to Bill Moore, with whom I had worked very hard on the research that led to the first book, the Roswell incident, first book about Roswell, 1980, mind you.
+And a couple comes up to me after a full house lecture and says, "Ever hear anything about a crash flying saucer in New Mexico?" Well, yeah, I've heard stories. Tell me more. They tell me about a friend of theirs who worked for the government, mind you, the Soil Conservation Service, and other outstanding individual, in Socorro, New Mexico, and he had told them about coming across a downed flying saucer with bodies next to it. I got that information, passed it on to Bill Moore, with whom I had worked very hard on the research that led to the first book, the Roswell incident, first book about Roswell, 1980, mind you.
 
 [01:38:44] Art Bell:  
 Right.
@@ -1034,7 +1034,7 @@ And that's that's not easy to do, evidently.
 Right,
 
 [01:52:34] Stanton Friedman:  
-I won't tell anybody who says, " Oh, I can make that." Yeah, go ahead, show me.
+I won't tell anybody who says, "Oh, I can make that." Yeah, go ahead, show me.
 
 [01:52:40] Art Bell:  
 All right, there are several
@@ -1390,7 +1390,7 @@ Well, yeah, but it's nice to put in the post office box number.
 All right, and and and you really give them a two-page report for you free of charge, eh?
 
 [02:21:03] Stanton Friedman:  
-Free of charge, no question, and I we want to spread factual information. And incidentally, neither this stuff is not on my computer, so I can't email it to anybody. I'm a neophyte at that stuff, and I don't have a scanner and all that. So you know, I realize I get people emailing me, in effect, saying, " Hey, send me all you have about, or email me all you have about the physics of flying saucers."
+Free of charge, no question, and I we want to spread factual information. And incidentally, neither this stuff is not on my computer, so I can't email it to anybody. I'm a neophyte at that stuff, and I don't have a scanner and all that. So you know, I realize I get people emailing me, in effect, saying, "Hey, send me all you have about, or email me all you have about the physics of flying saucers."
 
 [02:21:30] Art Bell:  
 I know I get this sort of thing too, and there's simply no way. No. Even if you had the computer, you couldn't handle that volume of requests, or even that volume. So.
@@ -1420,7 +1420,7 @@ Border." There you are. All right, here we go. On the first time caller line, yo
 Yeah. Hi. My name is Olaf from Los Angeles, and I had a statement regarding you were talking about Pappy earlier. I guess that was there was a show that was actually done on that called Baa Baa Black Sheep, and Pappy was actually no no no no that's probably different Pappy oh different Pappy okay my mistake yeah yeah I know who you're talking about buying Boyington I believe right right okay sorry different Pappy and the second thing I wanted to say was basically that I have heard in that in conjunction with work in the U S government this is just a rumor of course nothing can be proven that the Greys were working with the U S government do you know anything to that effect or have you heard things to that effect
 
 [02:24:28] Stanton Friedman:  
-Such rumors have been swirling around for more than a decade right there in Las Vegas or Dulce or other places Area 51 Groom Lake you name it I've heard these stories I've heard the claims at best it's in my gray basket I won't discount them. I won't say it can't be. It isn't, et cetera. But I have yet to see any convincing evidence that it is. And I recognize people are going to say, " Well, how about Bob Lazar?" And I hate to say it. I've done a lot of checking on Mr. Lazar. He is not a scientist. No degrees from anywhere. He didn't go to MIT or Caltech. He was not a scientist for Los Alamos. It's kind of a sad tale, and his UFO propulsion scheme won't work either. And I bring this up because I was on a Larry King show out of the desert. There.
+Such rumors have been swirling around for more than a decade right there in Las Vegas or Dulce or other places Area 51 Groom Lake you name it I've heard these stories I've heard the claims at best it's in my gray basket I won't discount them. I won't say it can't be. It isn't, et cetera. But I have yet to see any convincing evidence that it is. And I recognize people are going to say, "Well, how about Bob Lazar?" And I hate to say it. I've done a lot of checking on Mr. Lazar. He is not a scientist. No degrees from anywhere. He didn't go to MIT or Caltech. He was not a scientist for Los Alamos. It's kind of a sad tale, and his UFO propulsion scheme won't work either. And I bring this up because I was on a Larry King show out of the desert. There.
 
 [02:25:18] Art Bell:  
 Oh, I remember that desk out in the middle of the desert. Yeah,
@@ -1471,7 +1471,7 @@ Now, actually, though, the filming was done for a man named Bill Randle, who at 
 That's right.
 
 [02:29:06] Stanton Friedman:  
-And I said, oh, and he. He also said that they had proven that Truman was in Dallas at the time of the autopsy, and of course now he's changed the location of the autopsy as well. I said, " Oh, you checked with the Truman Library?" Yes. Well, I've spent many hours, many days at the Truman Library, and I checked. They have no record of Truman being in Texas or New Mexico from June through October. When I told Mr. Santolita's in person, he said, " Oh, well, it was in conjunction with his trip to Ottawa." Now his geography isn't very good. Ottawa is 450 miles directly north of Washington. Dallas is 1,100 miles southwest, and the trip to Ottawa, which did take place in mid June, 1947, was by train, and it was a visible trip. And we spoke to Canadian Parliament, talked to people in Buffalo. You know.
+And I said, oh, and he. He also said that they had proven that Truman was in Dallas at the time of the autopsy, and of course now he's changed the location of the autopsy as well. I said, "Oh, you checked with the Truman Library?" Yes. Well, I've spent many hours, many days at the Truman Library, and I checked. They have no record of Truman being in Texas or New Mexico from June through October. When I told Mr. Santolita's in person, he said, "Oh, well, it was in conjunction with his trip to Ottawa." Now his geography isn't very good. Ottawa is 450 miles directly north of Washington. Dallas is 1,100 miles southwest, and the trip to Ottawa, which did take place in mid June, 1947, was by train, and it was a visible trip. And we spoke to Canadian Parliament, talked to people in Buffalo. You know.
 
 [02:29:54] Art Bell:  
 All right. So the bottom line is, you see a lot of holes.
@@ -1605,7 +1605,7 @@ In Clovis, California. I'm the G Man. I'm thinking about changing my moniker bec
 Tell me more. I'm not sure. I've read a Lot of theories of time.
 
 [02:36:30] Caller 8 (Doug):  
-Yeah. Art, about six months ago, some guy called you, and he sounded really deranged, and that's all he got out was, " Art, you're going to hear about the common sense theory of time," and you asked him to explain it, and ever since then, I've thought about it, and I've actually got a common sense theory of time. Well, if you can give it to us, I really want to talk to you about.
+Yeah. Art, about six months ago, some guy called you, and he sounded really deranged, and that's all he got out was, "Art, you're going to hear about the common sense theory of time," and you asked him to explain it, and ever since then, I've thought about it, and I've actually got a common sense theory of time. Well, if you can give it to us, I really want to talk to you about.
 
 [02:36:50] Art Bell:  
 Well, all right, if you can give it to us quickly, go ahead.
@@ -1629,7 +1629,7 @@ Hi, Art. Hi, Stanton.
 Hi.
 
 [02:37:16] Caller 9 (Clayton):  
-I just wanted to give you some information, Stanton, in in regards to the the Brazil thing in February, late February. I'm down in Laughlin, Nevada. This is Clayton, Art. I saw a diesel go up on 95 heading towards Las Vegas, a flatbed on the back of it. It said " Biological Containment Unit."
+I just wanted to give you some information, Stanton, in in regards to the the Brazil thing in February, late February. I'm down in Laughlin, Nevada. This is Clayton, Art. I saw a diesel go up on 95 heading towards Las Vegas, a flatbed on the back of it. It said "Biological Containment Unit."
 
 [02:37:35] Art Bell:  
 Great,

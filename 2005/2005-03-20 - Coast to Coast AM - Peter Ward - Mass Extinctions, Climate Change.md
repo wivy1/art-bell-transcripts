@@ -308,13 +308,13 @@ Talking. Okay. Yeah, I was listening to the the news earlier this evening, and t
 Yes,
 
 [00:33:48] Caller 6 (Paul):  
-And he said, " I don't think my wife would want to live this way."
+And he said, "I don't think my wife would want to live this way."
 
 [00:33:53] Art Bell:  
 I
 
 [00:33:53] Caller 6 (Paul):  
-Don't. He didn't say she told me she didn't want to live this way. He said, " I don't think," and because of the because of that, he's just disqualified himself from making that judgment for her.
+Don't. He didn't say she told me she didn't want to live this way. He said, "I don't think," and because of the because of that, he's just disqualified himself from making that judgment for her.
 
 [00:34:04] Art Bell:  
 In my opinion, I'm not sure he ought to be qualified in either case. I mean, that means we have to take his word for it, right?
@@ -594,7 +594,7 @@ Life, life as you saw. Take this place on this trip. Just call me. Park. Take a.
 Wanna take a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is coast to coast AM with Art Bell.
 
 [00:45:48] Art Bell:  
-It is coming up in a moment. Peter Ward. He is a professor of biology, a professor of Earth and Space Sciences, and adjunct professor of astronomy at the University of Washington in Seattle. Pretty heavy stuff, folks. He is a principal investigator of the University of Washington node of the NASA Astrobiology Institute that involves the leadership of over twenty-five scientists, twenty-five studying the possibility of finding life beyond our Earth. He has published more than a hundred scientific papers dealing with paleontological, zoological, and astronomical topics. In addition, he has published twelve books and has appeared in numerous television documentaries. He's senior councilor of the Paleontological Society. Was awarded an affiliate professorship at the California Institute of Technology. Well, very well qualified to comment on the possibility of finding life elsewhere. Do you think there is life elsewhere, or perhaps the question ought to be, " Will it find us?" We will ask in a moment. Peter, welcome to the show.
+It is coming up in a moment. Peter Ward. He is a professor of biology, a professor of Earth and Space Sciences, and adjunct professor of astronomy at the University of Washington in Seattle. Pretty heavy stuff, folks. He is a principal investigator of the University of Washington node of the NASA Astrobiology Institute that involves the leadership of over twenty-five scientists, twenty-five studying the possibility of finding life beyond our Earth. He has published more than a hundred scientific papers dealing with paleontological, zoological, and astronomical topics. In addition, he has published twelve books and has appeared in numerous television documentaries. He's senior councilor of the Paleontological Society. Was awarded an affiliate professorship at the California Institute of Technology. Well, very well qualified to comment on the possibility of finding life elsewhere. Do you think there is life elsewhere, or perhaps the question ought to be, "Will it find us?" We will ask in a moment. Peter, welcome to the show.
 
 [00:47:12] Peter Ward:  
 Hey Art, how are you?
@@ -933,7 +933,7 @@ Past data in the past.
 Yes.
 
 [01:02:18] Peter Ward:  
-And his bottom line is that we will have a thousand parts per million carbon dioxide in the atmosphere in one hundred to one hundred fifty years. We have three hundred and sixty right now, going to three eighty. But the point is, is that the last time we had a thousand ppm was the Eocene epoch. This was right after the age of dinosaurs. The entire world was a jungle. I mean, this was a world that was absolutely jungle from pole to pole. We had crocodiles and palm trees in Washington State at that time. We have plenty of fossils of them. I take my kids up, and they go, " Wow, Hawaii and Washington." Well, Seattle hasn't had a good palm tree in sixty million years, but we'll have them in a hundred years if this guy is correct.
+And his bottom line is that we will have a thousand parts per million carbon dioxide in the atmosphere in one hundred to one hundred fifty years. We have three hundred and sixty right now, going to three eighty. But the point is, is that the last time we had a thousand ppm was the Eocene epoch. This was right after the age of dinosaurs. The entire world was a jungle. I mean, this was a world that was absolutely jungle from pole to pole. We had crocodiles and palm trees in Washington State at that time. We have plenty of fossils of them. I take my kids up, and they go, "Wow, Hawaii and Washington." Well, Seattle hasn't had a good palm tree in sixty million years, but we'll have them in a hundred years if this guy is correct.
 
 [01:03:00] Art Bell:  
 In a hundred years.
@@ -951,7 +951,7 @@ Well, you certainly have no glaciers. You're going to find a very rapid change i
 How much of a factor do you think that man's presence is in in in worsening the situation that's underway anyway?
 
 [01:04:23] Peter Ward:  
-Well, that's a question I get all the time. People say, " Well, you know, you have this extinction of 250 million years ago, and you say that volcanic activity caused it. Well, there's no humans back 250 million years ago, so so what?"
+Well, that's a question I get all the time. People say, "Well, you know, you have this extinction of 250 million years ago, and you say that volcanic activity caused it. Well, there's no humans back 250 million years ago, so so what?"
 
 [01:04:37] Art Bell:  
 Right.
@@ -1149,7 +1149,7 @@ Well, I'm wondering if there's going to be a tipping point when three-dollar-gal
 Agreed.
 
 [01:20:25] Peter Ward:  
-Is there going to be a psychological tipping point where finally people start saying, " My gosh, we really do need to do something," and start pounding on their politicians?
+Is there going to be a psychological tipping point where finally people start saying, "My gosh, we really do need to do something," and start pounding on their politicians?
 
 [01:20:35] Art Bell:  
 Well, why don't we look at Europe? Europe hit $3 long, long ago, and they haven't tipped yet.
@@ -1221,7 +1221,7 @@ Well, some of it's good and some of it's really bad. And the worst part about cl
 Right.
 
 [01:24:28] Peter Ward:  
-The hardest part is the uppermost atmosphere, the troposphere. The models they have for them just aren't good. I guess that's the best way to say it. They're certainly better than they were 10 years ago, but we have so little really hard information about what happens between space and the upper atmosphere, and what are the effect of clouds on temperature? It's very difficult to make a computer model and put clouds in it, and so those those are the areas that that people still are scratching their heads. So that's why you get a wide variability in it, and that's why that a lot of people say, " Gee, we don't have to do anything because we we can't really foresee the future."
+The hardest part is the uppermost atmosphere, the troposphere. The models they have for them just aren't good. I guess that's the best way to say it. They're certainly better than they were 10 years ago, but we have so little really hard information about what happens between space and the upper atmosphere, and what are the effect of clouds on temperature? It's very difficult to make a computer model and put clouds in it, and so those those are the areas that that people still are scratching their heads. So that's why you get a wide variability in it, and that's why that a lot of people say, "Gee, we don't have to do anything because we we can't really foresee the future."
 
 [01:25:08] Art Bell:  
 Well, maybe we can't. I I mean, look, they missed the Kilimanjaro thing by fifteen years. That's not a minor matter. I mean, that's right on top of us-an event that's supposed to happen within fifteen years. But oops, look, it happened now. That seems like a gigantic error. Yeah, well, in the very near term, much less trying to forecast the climate in a hundred years. Yikes.
@@ -1242,7 +1242,7 @@ You remind me of Ed Dames. I
 Don't know.
 
 [01:26:19] Art Bell:  
-You know his predictions get so dire, and then he just gets quiet. John John Lear does same thing. Then they both just say, " Well, you know, enjoy one day at a time, Art. That's the answer. Don't worry about it. Learn to love the bomb. Enjoy one day at a time."
+You know his predictions get so dire, and then he just gets quiet. John John Lear does same thing. Then they both just say, "Well, you know, enjoy one day at a time, Art. That's the answer. Don't worry about it. Learn to love the bomb. Enjoy one day at a time."
 
 [01:26:35] Peter Ward:  
 Well, we did get through that. You know, there was no no Russian Holocaust.
@@ -1257,7 +1257,7 @@ Get it in writing with the After Dark newsletter. Subscribe by calling one eight
 To talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell,
 
 [01:29:15] Art Bell:  
-It's like we've talked ourselves out of a show or something. I mean, we're at this point where we both sort of, with a wink and a nod, agree that our present course is not going to change. With that in mind, the future is so predictable that I don't know. All you can say is, " Smell the roses," or is there more? We'll find out in a moment. Peter Ward is a scientist. He's had some pretty rough words to say, to be sure. But I have come up actually with a couple of questions. I mean, I thought we almost sort of just ended the show, but we didn't really. Here's a question for you, Peter. You and I got to a pretty bleak point there. What do you think that our politicians know, and when do you think they knew it?
+It's like we've talked ourselves out of a show or something. I mean, we're at this point where we both sort of, with a wink and a nod, agree that our present course is not going to change. With that in mind, the future is so predictable that I don't know. All you can say is, "Smell the roses," or is there more? We'll find out in a moment. Peter Ward is a scientist. He's had some pretty rough words to say, to be sure. But I have come up actually with a couple of questions. I mean, I thought we almost sort of just ended the show, but we didn't really. Here's a question for you, Peter. You and I got to a pretty bleak point there. What do you think that our politicians know, and when do you think they knew it?
 
 [01:30:21] Peter Ward:  
 Well, that's a really interesting question that we in the scientific world are wondering about this current administration. And the reason that a number of us are a little worried is that the Bush administration has not bothered to really hire first-rate people for advice.
@@ -1464,7 +1464,7 @@ Well, including Iraq War, including how we deal with the Israeli Palestinian con
 Right, if we agree that oil is shaping our foreign policy, which is not then necessarily always the most, would it be the right word, ethical course to take. I mean, it it probably makes us bend and do things we wouldn't otherwise do if it's that scale and that big. Then why aren't we doing these things, cutting back, using, you know, automobiles that get twice or three times the gas mileage, all the things that you say we could be doing. Why do you think we're not? You think why?
 
 [01:44:02] Peter Ward:  
-There's somewhere on the line some bottom line company is making a profit for us not to do that. All that foreign oil is going through companies which make a whole lot of money selling foreign oil, selling giant SUVs makes General Motors and a lot of other companies a hell of a lot of money. Shareholders demand that the stock market keep going up a few percent every year. We all say, " Well, that's how we're going to make our money." The stock market. How do you think that happens? It's called profits. So that's you know I'm sounding like an old communist here, and I'm way out of my field, but it sure makes common sense to me that were there an economic motive, it would change quickly.
+There's somewhere on the line some bottom line company is making a profit for us not to do that. All that foreign oil is going through companies which make a whole lot of money selling foreign oil, selling giant SUVs makes General Motors and a lot of other companies a hell of a lot of money. Shareholders demand that the stock market keep going up a few percent every year. We all say, "Well, that's how we're going to make our money." The stock market. How do you think that happens? It's called profits. So that's you know I'm sounding like an old communist here, and I'm way out of my field, but it sure makes common sense to me that were there an economic motive, it would change quickly.
 
 [01:44:39] Art Bell:  
 Huh. Again, what sort of event do you think would have to occur to change all the minds, including the the politicians, virtually everybody, screaming at once? Because right now, as long as it's here, it seems as though Americans, as long as they can get their gas, I mean, they're cool. So, so, how big a crisis does it have to be? $3 a gallon, $5 a gallon, $10 a gallon. Where does it all break apart, Peter?
@@ -1701,7 +1701,7 @@ There would have been the equivalent of dropping a large nuclear weapon on a lar
 I hear you. If Denver, if Denver suddenly vaporized,
 
 [01:59:02] Peter Ward:  
-Totally. And so the next morning, Tehran's gone, and somebody says, " George, I'm sorry, there was no radiation."
+Totally. And so the next morning, Tehran's gone, and somebody says, "George, I'm sorry, there was no radiation."
 
 [01:59:09] Art Bell:  
 Well, look, if it was Tehran that was vaporized, I absolutely guarantee you that George Bush would be blamed, and it would not matter if it was a rock from space.
@@ -1713,7 +1713,7 @@ Yep,
 George Bush would be blamed.
 
 [01:59:21] Peter Ward:  
-Well, the point is, if New York City was vaporized, we would immediately start looking at somebody to shoot at immediately. And at what point can you get to the president in such a crisis and say, " Hey, look, on line six, there's this pointy-headed professor who's trying to tell you that it was an airburst asteroid."
+Well, the point is, if New York City was vaporized, we would immediately start looking at somebody to shoot at immediately. And at what point can you get to the president in such a crisis and say, "Hey, look, on line six, there's this pointy-headed professor who's trying to tell you that it was an airburst asteroid."
 
 [01:59:38] Art Bell:  
 A rock, yeah. Um...
@@ -1788,7 +1788,7 @@ Mean,
 You didn't bring me on this show to talk about the evolution of my favorite fossil species. No,
 
 [02:03:09] Art Bell:  
-That's right. No, I do want to know whether we'd see it coming. I mean, even a lot of times with the bigger stuff, I've told you this before. We we we get a sort of a thing in the news that said says something typically like Earth had a close encounter last Wednesday. Well, hey, last Wednesday. I don't know. I never saw any story that said, " Hey, guess what? Earth's about to have a close encounter."
+That's right. No, I do want to know whether we'd see it coming. I mean, even a lot of times with the bigger stuff, I've told you this before. We we we get a sort of a thing in the news that said says something typically like Earth had a close encounter last Wednesday. Well, hey, last Wednesday. I don't know. I never saw any story that said, "Hey, guess what? Earth's about to have a close encounter."
 
 [02:03:35] Peter Ward:  
 Well, there have been a number of those stories, and they've always turned out to be false.
@@ -1866,7 +1866,7 @@ You know these big ones where we had that few days scare.
 Yep.
 
 [02:06:20] Art Bell:  
-Let's say it hadn't worked out the way it did, and the scientists dismissed it and said, " Oh no, it's going to miss." Well, suppose that object they were talking about instead actually was on a course for Earth and did hit Earth. What what would have happened? What was it? I remember it was a mile and something in size, right?
+Let's say it hadn't worked out the way it did, and the scientists dismissed it and said, "Oh no, it's going to miss." Well, suppose that object they were talking about instead actually was on a course for Earth and did hit Earth. What what would have happened? What was it? I remember it was a mile and something in size, right?
 
 [02:06:39] Peter Ward:  
 Yep. Well, we probably would have lost about oh five to ten percent of all species on the planet. We have pretty good models for size of asteroid versus the the effects on it. So it wouldn't be anything like a dinosaur killer, too small for that. But certainly it would be big enough to, I would say, disrupt agriculture and probably probably take out human civilization. Be my guess.
@@ -1968,7 +1968,7 @@ It is your opportunity to get in and ask Peter Ward a question. Man, what a prog
 That's where it is.
 
 [02:14:07] Art Bell:  
-Okay, you got to plug your book once in a while, Peter. Anyway, I've got a couple of fast blasts here before we go to the phone. That I thought I'd share with you. They may or may not. One applies to you, it seemingly, and the other may apply to both. Both of us. Ernest in Calgary says, " Die, you nasty American." I'm not sure who he's referring to there. And and then Steve in Tucson, Arizona says, " Mr. Ward, self-proclaimed old communist. That's in quotes there. Doesn't offer many new solutions when asked. Oil sands, new scientific methods to extract the oil without harming the environment would solve our oil supply problem. What say you, Mister SUV Fuzzy Math Ward?"
+Okay, you got to plug your book once in a while, Peter. Anyway, I've got a couple of fast blasts here before we go to the phone. That I thought I'd share with you. They may or may not. One applies to you, it seemingly, and the other may apply to both. Both of us. Ernest in Calgary says, "Die, you nasty American." I'm not sure who he's referring to there. And and then Steve in Tucson, Arizona says, "Mr. Ward, self-proclaimed old communist. That's in quotes there. Doesn't offer many new solutions when asked. Oil sands, new scientific methods to extract the oil without harming the environment would solve our oil supply problem. What say you, Mister SUV Fuzzy Math Ward?"
 
 [02:14:54] Peter Ward:  
 Yeah, oil sand takes a lot of energy to get it out. That's the problem. Is it became so expensive just because it was a huge energy sink to get the energy. That seems like counterproductive to me.
@@ -2286,7 +2286,7 @@ Of? You know, there's there's been some alterations, and it's really related bac
 And volcanoes seem to have a lot to do with this process, don't they?
 
 [02:30:03] Peter Ward:  
-They do, but volcanoes again-the heat flow from the Earth is pretty constant over sort of million-year intervals. So we can almost, at least in terms of looking at the ice ages, it's pretty constant. You know, if you take it over year by year, say, " Hey, this year we have volcanoes, next year we don't," but taken over longer time cycles, heat flow is about the same.
+They do, but volcanoes again-the heat flow from the Earth is pretty constant over sort of million-year intervals. So we can almost, at least in terms of looking at the ice ages, it's pretty constant. You know, if you take it over year by year, say, "Hey, this year we have volcanoes, next year we don't," but taken over longer time cycles, heat flow is about the same.
 
 [02:30:23] Art Bell:  
 All right, hold it right there. Peter Ward is my guest. Fascinating stuff. I'm sure you have questions, judging from the way the phones are ringing. You obviously do. From the High Desert, in the nighttime where we do all our business, this is Coast to Coast AM. I'm Art Bell.

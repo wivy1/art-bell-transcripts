@@ -285,7 +285,7 @@ Well, forever is a long time, but that's okay. I did watch on your advice. I nor
 Yes,
 
 [00:15:05] Caller 7:  
-And I was. I have been watching in the climate for years because my children, they're really old now, but they laugh at me and they say, " Mom, you and the weather." Well, I've been watching and talking about it for twenty years to them, and you are so right on. But I don't know what we can do.
+And I was. I have been watching in the climate for years because my children, they're really old now, but they laugh at me and they say, "Mom, you and the weather." Well, I've been watching and talking about it for twenty years to them, and you are so right on. But I don't know what we can do.
 
 [00:15:23] Art Bell:  
 Oh, I don't either.
@@ -315,7 +315,7 @@ They're still going to be around in forty years. We hope. Anyway, another thing 
 No, it doesn't.
 
 [00:16:06] Caller 7:  
-But EPA, they had a lot of reports changed, and I don't know if people have followed that as far as air quality goes. Yes, changes have come out of the White House. It was interesting about the scientist who did quit because he disagreed, but he said, " If you want to keep your job, you don't say anything." I thought that was an interesting point
+But EPA, they had a lot of reports changed, and I don't know if people have followed that as far as air quality goes. Yes, changes have come out of the White House. It was interesting about the scientist who did quit because he disagreed, but he said, "If you want to keep your job, you don't say anything." I thought that was an interesting point
 
 [00:16:26] Art Bell:  
 Too. Sure, all of this is potentially career ending, you know, for these guys, and so you got to respect them, and you know, as he said, you don't speak out until either you retire or you get angry and you quit or, you know, something. Otherwise, you know, I've been trying to say this for years. People have families, they have children, they have income, they have to have. So I understand.
@@ -384,7 +384,7 @@ This stuff make you angry?
 Well, according to I remember the quickening and what you've always talked about, and I've listened to you for so many years, and Linda Moulton Howe, who have spoken to unenumerable times about these issues, and it just keeps welling and welling and welling into planetary catastrophe, and that's why people should really tune in and figure out what the ominous parallels are with government and censorship, and the amount of what's turning this country into something other than this free republic we call America.
 
 [00:19:11] Art Bell:  
-I I remember when I started doing a talk show long ago, and people used to make the kind of statements that you just made, and I would go, " Oh, come on! It's maybe a lot of things, but it's still America." Now, you know, now I don't know. Maybe that maybe that sentiment fits, and man, that's one sad thing to contemplate. That you know, it's not America, not the America we knew. This will chill you, I promise. Hold on, get close to the radio, turn the volume up a little bit, because coming up, I don't think you've ever, ever heard this. Twenty six years ago, you know, I take my own program seriously. Bentwaters occurred twenty six years ago, nineteen eighty. and last night it was a kick butt show. I hope you got to hear it. If you didn't, go back and listen to the archives about Bentwaters. Now, listen to me carefully. What you're about to hear is Rendlesham. Now, this is a military unit that responded, and they're out in the forest in Rendlesham, and it's obviously a military unit. Now, after we talked about it on the show last night, I said, " My God, there's a tape of this," and he said, " Yes, oh yes." And so, as I say, I take my own show seriously. I went on the web immediately after the program and listened. I went, " Oh my God!" You know, it's like the audience has got to hear this. Now, the first part of it's going to be difficult to hear, but then it'll begin to sort of clear up, and and you'll get used to listening to it after a moment. What I'd like you to do is kind of curl around your radio and listen very carefully, because again, you're going to hear a military unit responding to a UFO landing report, finding some physical evidence, and then oh my God, at the end they're going to actually see them themselves. You're also going to hear them taking a, a taking a Geiger counter reading. So I mean, this is dramatic stuff. It's about 17 minutes. Here it is. 26 years ago, here's what happened.
+I I remember when I started doing a talk show long ago, and people used to make the kind of statements that you just made, and I would go, "Oh, come on! It's maybe a lot of things, but it's still America." Now, you know, now I don't know. Maybe that maybe that sentiment fits, and man, that's one sad thing to contemplate. That you know, it's not America, not the America we knew. This will chill you, I promise. Hold on, get close to the radio, turn the volume up a little bit, because coming up, I don't think you've ever, ever heard this. Twenty six years ago, you know, I take my own program seriously. Bentwaters occurred twenty six years ago, nineteen eighty. and last night it was a kick butt show. I hope you got to hear it. If you didn't, go back and listen to the archives about Bentwaters. Now, listen to me carefully. What you're about to hear is Rendlesham. Now, this is a military unit that responded, and they're out in the forest in Rendlesham, and it's obviously a military unit. Now, after we talked about it on the show last night, I said, "My God, there's a tape of this," and he said, "Yes, oh yes." And so, as I say, I take my own show seriously. I went on the web immediately after the program and listened. I went, "Oh my God!" You know, it's like the audience has got to hear this. Now, the first part of it's going to be difficult to hear, but then it'll begin to sort of clear up, and and you'll get used to listening to it after a moment. What I'd like you to do is kind of curl around your radio and listen very carefully, because again, you're going to hear a military unit responding to a UFO landing report, finding some physical evidence, and then oh my God, at the end they're going to actually see them themselves. You're also going to hear them taking a, a taking a Geiger counter reading. So I mean, this is dramatic stuff. It's about 17 minutes. Here it is. 26 years ago, here's what happened.
 
 [00:21:40] Rendlesham patrol recording:  
 150 feet or more from the initial, I should say, suspected impact point. Having a little difficulty, we can't get the Light-all to work. There seems to be some kind of mechanical problem. I'm going to send back another light. Meantime we're gonna take some readings with the Geiger counter and, uh, chase around the area a little bit. Wait for the Light-all to come back in. Six. Standing up for the security distress. That's marked one of the clients. Okay, we're now approaching the area within about 25, 30 feet. What kind of readings do we get? Anything. Just find that foot. Find our clicks. You want me to go the left way after this? No. Reading impressions. There's one. Is that all the bigger they are? Well, there's one more well-designed. Security control. We're still getting clicks. Click. I'm trying to put these up. I can't. Okay. Thanks. All right. Thank you. six. Three. Can we read that on the scale? Yes sir, we're now on the 510 scale and we're reading about the 4th acorn. Over here we're still covered but it's safe here. Can you tell them to have a right-of-fall stance, ready? Getting security. Can you hear me? Sorry, just a little minor emergency. Have a right-of-fall? With care? Did he have station? Getting security. Nope. This one's dead. Let's go to the third one over here. Got it. I can hear them. Yes, now I'm getting some residual. I can read now. Yeah, the meter is definitely giving a little pulse. That's what I was going to say, let's go to the center of the area next and see what kind of reading we get out there. You're reading the clicks, I can't hear the clicks. Yes, sir. Got them up the center, Bruce? Yes. Okay, let's go to the center. Yes, I'm getting more. That's that's the best best deflection needle I've seen yet.
@@ -586,7 +586,7 @@ Correct.
 So the argument should be over because we've got actual comet stuff, right?
 
 [00:45:41] James McCanney:  
-Oh, absolutely. They should have found water and little dust particles and things that formed in the coldest environment, and that's not what they found. In fact, the I get input from people, many who are not scientists, and one of the most interesting was that somebody was reading this and said, " You know, they never talked about finding any water, or any ice particles."
+Oh, absolutely. They should have found water and little dust particles and things that formed in the coldest environment, and that's not what they found. In fact, the I get input from people, many who are not scientists, and one of the most interesting was that somebody was reading this and said, "You know, they never talked about finding any water, or any ice particles."
 
 [00:46:04] Art Bell:  
 All right. So exactly, I mean, a lot of people in the audience don't know, and I'm included. What the hell did they find?
@@ -652,7 +652,7 @@ Right? Even though we have photos, we can deny them at a later date. So it's ama
 Isn't that embarrassing?
 
 [00:48:22] James McCanney:  
-Well, they found it in the tail, so they keep saying, " Well, it's got to be coming from the nucleus." And what I keep saying is, " No, it's being pulled into the nucleus." And these small comets are too warm to maintain it, so that water just gets funneled back out into the comet tail region as in the form of neutrals, and that's a term, a cometary science term, For a neutral atom or molecule that is then flowing back out in the solar wind, so it's kind of a a cycling process. But when they crashed into Tempel 1 this past July Fourth, a couple things: the entire surface, well, out of the exploded area of the crater, they found chemicals and organic chemicals and other types of dust and other materials, but no water. And they were expecting that the water must be just right under the surface. Well, let me
+Well, they found it in the tail, so they keep saying, "Well, it's got to be coming from the nucleus." And what I keep saying is, "No, it's being pulled into the nucleus." And these small comets are too warm to maintain it, so that water just gets funneled back out into the comet tail region as in the form of neutrals, and that's a term, a cometary science term, For a neutral atom or molecule that is then flowing back out in the solar wind, so it's kind of a a cycling process. But when they crashed into Tempel 1 this past July Fourth, a couple things: the entire surface, well, out of the exploded area of the crater, they found chemicals and organic chemicals and other types of dust and other materials, but no water. And they were expecting that the water must be just right under the surface. Well, let me
 
 [00:49:17] Art Bell:  
 Ask you a question, James. Sorry to interrupt. Oh, that's fine. I'm just curious. They advertised this ahead of time as a big July Fourth. You might even see it with your own eyes, kind of deal. I guess they figured they were going to crash into the snowball and split it into fifty million pieces, and there was going to be this incredible sky show that people on Earth could see. Well, that didn't seem to happen. So, does that give credence to what you're saying? I mean, they didn't.
@@ -676,13 +676,13 @@ Right, and the the spectrometer data was finally released just about a month ago
 Yes,
 
 [00:50:30] James McCanney:  
-And we're all with our jaws on the ground when NASA said, " Well, we're not going to release the spectrometer data, which is the most important data because that tells you the composition, the temperature."
+And we're all with our jaws on the ground when NASA said, "Well, we're not going to release the spectrometer data, which is the most important data because that tells you the composition, the temperature."
 
 [00:50:42] Art Bell:  
 Well, no, wait, wait, wait. Why did they not release that?
 
 [00:50:46] James McCanney:  
-Well, we now know why. Because at first they said, " Well, we don't know if it was pointed in the right direction." Well, we already knew something was amiss, and of course it was pointed in the right direction because it points based on the cameras, and they had all the photographic imagery, so why would the spectrometer not be pointed? Well, see,
+Well, we now know why. Because at first they said, "Well, we don't know if it was pointed in the right direction." Well, we already knew something was amiss, and of course it was pointed in the right direction because it points based on the cameras, and they had all the photographic imagery, so why would the spectrometer not be pointed? Well, see,
 
 [00:51:03] Art Bell:  
 Actually, maybe it was pointed at somebody's career.
@@ -714,13 +714,13 @@ And so, just to give perspective, of the forty-five square miles of surface area
 Well, James, doesn't this explode some careers?
 
 [00:52:39] James McCanney:  
-Well, this past month, much to my surprise, I was walking by a TV monitor, and the History Channel was airing a TV show, a special just made, called " Comets: Prophets of Doom," where all the NASA entourage of comet scientists were on, telling how this explained the dirty snowball comet model. And I and I thought, now I hadn't heard that term for about two years.
+Well, this past month, much to my surprise, I was walking by a TV monitor, and the History Channel was airing a TV show, a special just made, called "Comets: Prophets of Doom," where all the NASA entourage of comet scientists were on, telling how this explained the dirty snowball comet model. And I and I thought, now I hadn't heard that term for about two years.
 
 [00:53:09] Art Bell:  
 Yes.
 
 [00:53:09] James McCanney:  
-In the media, they they were talking about these icy bodies and on and on, but they never used that term, and all of a sudden, out of the woodwork came that special. Then the Thursday morning after, the BBC released an article on the Stardust result called " Comets Are Born of Fire and Ice," and that got wide coverage. And it came from the LA Times; it was reprinted in all the national newspapers, explaining these icy objects from the distant solar system also have some hot stuff in them.
+In the media, they they were talking about these icy bodies and on and on, but they never used that term, and all of a sudden, out of the woodwork came that special. Then the Thursday morning after, the BBC released an article on the Stardust result called "Comets Are Born of Fire and Ice," and that got wide coverage. And it came from the LA Times; it was reprinted in all the national newspapers, explaining these icy objects from the distant solar system also have some hot stuff in them.
 
 [00:53:45] Art Bell:  
 Can you objectively tell me how they made their argument based on the data we just talked about that they are indeed dirty snowballs? How did they how they do that, James?
@@ -915,7 +915,7 @@ I mean, if it happened now,
 Could it happen now? Or
 
 [01:06:23] Art Bell:  
-Just if it did happen now, would would we all have time to say, " Damn," or you know, how if it happened, how much time would we have?
+Just if it did happen now, would would we all have time to say, "Damn," or you know, how if it happened, how much time would we have?
 
 [01:06:35] James McCanney:  
 Well, these things happen very quickly because the exchange, the encounter lasts, the direct encounter lasts probably less than a month as these things move in proximity in outer space, and it turns out that we did have two encounters with that same comet, according to the legends, the Quetzalcoatl or Venus comet, what Velikovsky calls the Venus comet, and we were bigger. Our gravitational, our surface gravity of Earth is larger than that of Venus, and oddly enough, the surface gravity of Venus is greater than that of Mars. So in the tug of war over Mars's atmosphere, Venus won, and in the tug of war over atmospheres when Venus came by Earth, Earth won, and we had a large pollution event. They talk about the rain of naphtha, the black blood that came from the sky. Some of it burning as the brimstone and hail,
@@ -930,7 +930,7 @@ Brimstone and fire came in. This is in all of the old texts, in the legends, and
 Could be, could be part of what somebody would call, no doubt, a cycle.
 
 [01:08:09] James McCanney:  
-Right, and these are not frequent events. So if somebody says, " Well, is it going to happen and soon?" Unless you see one of these coming, then there's no way to predict if it'll be this week or in a hundred years or yeah,
+Right, and these are not frequent events. So if somebody says, "Well, is it going to happen and soon?" Unless you see one of these coming, then there's no way to predict if it'll be this week or in a hundred years or yeah,
 
 [01:08:26] Art Bell:  
 There really isn't. But you know what, James, I feel like biblical weather is coming.
@@ -1425,7 +1425,7 @@ Well,
 Yeah,
 
 [01:41:31] Art Bell:  
-Obviously. But I mean, again, wouldn't reporters say, " Hey, why are you draining that lake?"
+Obviously. But I mean, again, wouldn't reporters say, "Hey, why are you draining that lake?"
 
 [01:41:36] James McCanney:  
 Right. Oh, and the answer
@@ -2274,7 +2274,7 @@ I just was wondering if you could elaborate a little on that.
 Okay.
 
 [02:24:06] James McCanney:  
-The reference specifically to Mars, the best reference comes from the Velikovsky books: " Worlds in Collision," " Earth in Upheaval," and " Ages in Chaos." And I don't know; that's probably in " Worlds in Collision," but don't quote me on that. But he talks specifically about the Mars event, and that Mars was a blue planet. It had a different orbit. It was its orbit brought it closer to Earth prior to the event, and it had its orbit changed to out to where it is now, according to the legends. But anyway, that's where you would find that information. That would be the best source.
+The reference specifically to Mars, the best reference comes from the Velikovsky books: "Worlds in Collision," " Earth in Upheaval," and " Ages in Chaos." And I don't know; that's probably in " Worlds in Collision," but don't quote me on that. But he talks specifically about the Mars event, and that Mars was a blue planet. It had a different orbit. It was its orbit brought it closer to Earth prior to the event, and it had its orbit changed to out to where it is now, according to the legends. But anyway, that's where you would find that information. That would be the best source.
 
 [02:24:44] Art Bell:  
 All right, West of the Rockies, you're on the air with James McCanney. Good morning.

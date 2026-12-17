@@ -661,7 +661,7 @@ All right. Listen, I'll take a look. If it's cool, I'll put it up on the web pag
 All right. Thanks.
 
 [00:49:54] Art Bell:  
-All right. Thank you. Who knows? The trouble with photographs now is that any manner of manipulation is possible. You can do just about anything with a good scanner and a computer and a good program. I can do it. So I know it can be done, and it makes nearly all photographs suspect. and besides that, no matter how good or bad they are, there will be about half the people who who will say, " Oh, you know, I went down to pixel level and I can clearly see this is a fake," and the other half will believe it. It's the way it is today. Isn't that a shame? Used to be back in the day days, Polaroids. You know, if you got a picture, why it was probably the real thing. Today, who knows? West of the Rockies, you're on the air.
+All right. Thank you. Who knows? The trouble with photographs now is that any manner of manipulation is possible. You can do just about anything with a good scanner and a computer and a good program. I can do it. So I know it can be done, and it makes nearly all photographs suspect. and besides that, no matter how good or bad they are, there will be about half the people who who will say, "Oh, you know, I went down to pixel level and I can clearly see this is a fake," and the other half will believe it. It's the way it is today. Isn't that a shame? Used to be back in the day days, Polaroids. You know, if you got a picture, why it was probably the real thing. Today, who knows? West of the Rockies, you're on the air.
 
 [00:50:45] Caller 11 (Mark):  
 Hi, Art.
@@ -813,7 +813,7 @@ You don't think Netanyahu would slow down the peace process.
 I think, see, the difference is in tactics. I think both are headed towards the same conclusion, which is basically getting rid of the Palestinian question, giving the Palestinians as little as possible, and also maintaining full control over the territory. It's a matter of how they're going to want to do it. Peres is is Portraying himself like a dove, you know, he wants to accelerate this thing. Netanyahu is being a little more cautious, but I think they're both headed towards the same conclusion.
 
 [00:58:39] Art Bell:  
-All right, sir. Thank you very much. I can tell you that as an Israeli, I would vote for Netanyahu any day. I think Peres probably is going to win, but I would be very, very security conscious, and I would be not at all interested in seeing the Golan Heights returned to Syria as part of the continuing so-called peace process. I would be very concerned. I would look up at the heights every day and say, " No, do I want Syrian guns up there? I don't think so." East of the Rockies, you're on the air. Hello.
+All right, sir. Thank you very much. I can tell you that as an Israeli, I would vote for Netanyahu any day. I think Peres probably is going to win, but I would be very, very security conscious, and I would be not at all interested in seeing the Golan Heights returned to Syria as part of the continuing so-called peace process. I would be very concerned. I would look up at the heights every day and say, "No, do I want Syrian guns up there? I don't think so." East of the Rockies, you're on the air. Hello.
 
 [00:59:18] Caller 15:  
 How you doing, Art?
@@ -1218,7 +1218,7 @@ Oh, I was talking about when I was in high school four years ago. I remember you
 Yes.
 
 [01:20:23] Caller 21:  
-And a friend of mine had an article that he had written in the some Aryan newsletter. And what happened was, he asked he asked Pat Buchanan why he had written a letter in the in an Aryan newsletter, and he said that he shouldn't be reading. First, he denied it, and then he said, " Well, you shouldn't be reading anything like that." When he held up the letter of the Aryan newsletter.
+And a friend of mine had an article that he had written in the some Aryan newsletter. And what happened was, he asked he asked Pat Buchanan why he had written a letter in the in an Aryan newsletter, and he said that he shouldn't be reading. First, he denied it, and then he said, "Well, you shouldn't be reading anything like that." When he held up the letter of the Aryan newsletter.
 
 [01:20:47] Art Bell:  
 Well, because a letter appeared from Pat Buchanan, sir, does not mean that he specifically wrote it for that publication. Now they can take things and reprint them, and lots of things can occur. I think Pat Buchanan is a lot of things, but I don't think he is what they have accused him of being. They did a job on Buchanan. Let's face it, they did a job on Buchanan. And frankly, to review a little bit, he did not help himself out. He went down to Arizona at the very moment that he could have clinched the nomination, literally clinched the nomination, and put on a black cowboy suit. And of course, the media played it up. And I'm not saying that it was all wrong, but it was a bad move, and the media played it up, and they made him look extreme, a tag they were trying to put on him anyway. So why in the world would Pat go down to Arizona and put on a cowboy uniform with a gun? It played right into their hands, even though it was basically innocent. It played right into their hands, and they beat him to death, political death, with it. So. That's my view on Pat Buchanan. He is not going to be president, and he may, however, hold, Bob Dole's future in his, hand, if he takes away the far right. Bob Dole does not have a chance. East of the Rockies, you're on the air.
@@ -1406,7 +1406,7 @@ Well, basically, it occurred to me that if churches require some sort of tax inc
 Well, a little more so because they don't have to, you know, render God's treasure to Caesar.
 
 [01:30:22] Caller 24:  
-Well, yeah, the same could be said of, say, government, where you've got people that say, " Well, we'll take money from the people. We don't pay any taxes on our buildings because we're already doing good deeds."
+Well, yeah, the same could be said of, say, government, where you've got people that say, "Well, we'll take money from the people. We don't pay any taxes on our buildings because we're already doing good deeds."
 
 [01:30:33] Art Bell:  
 Now, do you do you own a home? Sorry, do you own a home?
@@ -1815,7 +1815,7 @@ Yeah.
 I think so.
 
 [01:41:22] Art Bell:  
-All right. Thank you. There's no question about it. This is a better time. On balance, far better. But you can't tell that to daytime people. You know, they say, " When do you work?" And I say, " Oh well, eleven to four. Those are the hours I've got here on the West Coast. Eleven to four." They go, " Oh my God, you must not even have a life." Oh yes, I do. It's just a different life. That's all. It's not the same as everybody else's, and I wouldn't want it to be. West of the Rockies, you're on the air. Top of the morning.
+All right. Thank you. There's no question about it. This is a better time. On balance, far better. But you can't tell that to daytime people. You know, they say, "When do you work?" And I say, "Oh well, eleven to four. Those are the hours I've got here on the West Coast. Eleven to four." They go, "Oh my God, you must not even have a life." Oh yes, I do. It's just a different life. That's all. It's not the same as everybody else's, and I wouldn't want it to be. West of the Rockies, you're on the air. Top of the morning.
 
 [01:41:54] Caller 30 (Steph):  
 Goodness gracious, Art Bell.
@@ -1908,7 +1908,7 @@ And a historical revisionist.
 I recall very well. Yes,
 
 [01:46:44] Caller 31:  
-Yes. I just wanted to say that there's a book by Mr. James called " Stolen Legacy: How Greek Philosophy Is Egyptian Philosophy."
+Yes. I just wanted to say that there's a book by Mr. James called "Stolen Legacy: How Greek Philosophy Is Egyptian Philosophy."
 
 [01:46:56] Art Bell:  
 Yes, sir.
@@ -2481,7 +2481,7 @@ Oh, you're damn straight. I guess you never heard of that incident with the gal 
 Jim and Tammy. That was Jim and Tammy.
 
 [02:12:02] Caller 39 (Charlie):  
-Yeah. Well, what about? Oh, now not only Jim and Tammy. How about that guy who said, " Oh, send me thousands of dollars, or God will kill me on the spot." I mean, that's the type of situation that we're talking about now. And now they're getting into the political arena.
+Yeah. Well, what about? Oh, now not only Jim and Tammy. How about that guy who said, "Oh, send me thousands of dollars, or God will kill me on the spot." I mean, that's the type of situation that we're talking about now. And now they're getting into the political arena.
 
 [02:12:15] Art Bell:  
 No, Charles, we're not. We're not talking about the televangelists, Charles. We're talking about mainline churches, LDS, Catholics, Lutherans. all forms of. I'm not even going to go through them all. All churches. How you can, with a straight face, even begin to tell me that the U.S. government will do a better job of managing the welfare assistance dollar? Then the churches have done in the private sector. I mean, you truly, Charles, must have lost your mind. Absolutely, must have lost your mind. So I would say to anybody thinking about voting for this, think very, very hard before you shift the burden, or even more burden for the welfare system, from the private sector, the old thousand points of light, to the government. Because when you tax the churches, that's exactly what you're going to be doing. East of the Rockies, you're on the air. Hello.
@@ -2841,7 +2841,7 @@ All right, I'll watch for it.
 Okay, you got it.
 
 [02:27:38] Art Bell:  
-Thank you. Take care, Art. I think a lot of people will agree with me. I do not think that any church, business, or home owner should be assessed a tax on their property. I do not think that churches should be taxed on free will offerings. I do think that religious organizations should be taxed on revenue-generating ventures that offer a book or some other item for a suggested donation. This is B.S. Free will offerings are fine. Free enterprise sales ventures should be treated as taxable income. Well, actually, I agree with that. You know what? But in terms of being taxed on their property, no. When churches and and I believe it is generally true when they have profit-making ventures, I think they are taxed, generally. Generally, I said, " East of the Rockies, you're on the air."
+Thank you. Take care, Art. I think a lot of people will agree with me. I do not think that any church, business, or home owner should be assessed a tax on their property. I do not think that churches should be taxed on free will offerings. I do think that religious organizations should be taxed on revenue-generating ventures that offer a book or some other item for a suggested donation. This is B.S. Free will offerings are fine. Free enterprise sales ventures should be treated as taxable income. Well, actually, I agree with that. You know what? But in terms of being taxed on their property, no. When churches and and I believe it is generally true when they have profit-making ventures, I think they are taxed, generally. Generally, I said, "East of the Rockies, you're on the air."
 
 [02:28:38] Caller 45 (Ken):  
 Good morning, Art.
@@ -2895,7 +2895,7 @@ Well, yes, they do have common sense. They just apply it toward remaining in the
 Well, it's just a doggone tree, and I agree with you on this business about the tax. Churches should not be taxed on free will offerings.
 
 [02:30:33] Art Bell:  
-It's not. It's not a good idea. No. Well, look, it's not. First of all, the question is not with regard to free will offerings. The question is with regard to property tax. Church owns a building. They would have to pay property tax just the way we do. What do you think about that? I still make. You know, this person threw in the free will offerings. I don't think that's covered in the Colorado initiative. I believe it is with regard to property tax. I could be wrong, but I'm pretty sure about that. Property tax, folks, should they have to pay? Well, if you're non-religious or you've got an axe to grind, which is many people, I think they're going to say, " Yeah, tax them." You bet. Sure. Same as me. Same as everybody else, but if you really think it through, I mean, if you really think it through, what's going to happen if we do that? The job of caring for these people is going to fall to government, local, state, or federal. Inevitably, it's going to cost you in the end more money than you're ever going to get from a church, which is going to have to pay for its buildings or buildings. East of the Rockies, you're on the air.
+It's not. It's not a good idea. No. Well, look, it's not. First of all, the question is not with regard to free will offerings. The question is with regard to property tax. Church owns a building. They would have to pay property tax just the way we do. What do you think about that? I still make. You know, this person threw in the free will offerings. I don't think that's covered in the Colorado initiative. I believe it is with regard to property tax. I could be wrong, but I'm pretty sure about that. Property tax, folks, should they have to pay? Well, if you're non-religious or you've got an axe to grind, which is many people, I think they're going to say, "Yeah, tax them." You bet. Sure. Same as me. Same as everybody else, but if you really think it through, I mean, if you really think it through, what's going to happen if we do that? The job of caring for these people is going to fall to government, local, state, or federal. Inevitably, it's going to cost you in the end more money than you're ever going to get from a church, which is going to have to pay for its buildings or buildings. East of the Rockies, you're on the air.
 
 [02:31:59] Caller 46 (Mark):  
 Hi, Art. This is Mark.
@@ -3590,7 +3590,7 @@ Hi, Art. This is Daryl from Portland.
 Hi, Daryl.
 
 [03:02:37] Caller 56 (Daryl):  
-I'm just going to comment. I don't think I could vote for Dole. He's, you know, as much as I respect him because he's a veteran. I, you know, I have utmost respect for all veterans. But you know what would really change my mind on for Dole is if he came out and said that they were going to cut off trade with China. You know, I see this country get pushed around by this communist China over there constantly, and Clinton doesn't want to do a darn thing about it. And you know, if Dole came out and said, " I'm going to be tough on China," he might be able to sway my vote a little bit.
+I'm just going to comment. I don't think I could vote for Dole. He's, you know, as much as I respect him because he's a veteran. I, you know, I have utmost respect for all veterans. But you know what would really change my mind on for Dole is if he came out and said that they were going to cut off trade with China. You know, I see this country get pushed around by this communist China over there constantly, and Clinton doesn't want to do a darn thing about it. And you know, if Dole came out and said, "I'm going to be tough on China," he might be able to sway my vote a little bit.
 
 [03:03:16] Art Bell:  
 Huh.
@@ -4092,7 +4092,7 @@ It was really neat. You know why? Because I don't think my radio station regular
 Oh.
 
 [03:23:09] Caller 65:  
-They always put some other people on, or so I don't know. That's on. I was just about to tune in Bill Watterson, and I said, " I know that voice. Who is that?" And so she did really good. I felt like she was really nervous, though.
+They always put some other people on, or so I don't know. That's on. I was just about to tune in Bill Watterson, and I said, "I know that voice. Who is that?" And so she did really good. I felt like she was really nervous, though.
 
 [03:23:21] Art Bell:  
 Yeah, she was. Well, when you only do it once every few months, you know, you get very nervous.
@@ -4110,7 +4110,7 @@ Yeah, I guess so. So do you think Bob's jumping up and down now that the over th
 Privately.
 
 [03:23:53] Caller 65:  
-Privately, secretly, I know he's in his bedroom going, " Yes, finally something."
+Privately, secretly, I know he's in his bedroom going, "Yes, finally something."
 
 [03:23:56] Art Bell:  
 Yeah, sure.
@@ -4176,7 +4176,7 @@ I'm in Fremont, California, which is between San Francisco and San Jose on the E
 Right.
 
 [03:26:27] Caller 67:  
-Anyway, so I went out on my back porch because we're on a two level, two story home, and looking out on the porch, and it's very cloudy out there. But to the north of us, there were no clouds. So anyway, I'm out there and I'm watching, and I thought I saw it. I called my husband, and he comes running out from the bedroom, and he says, " No, no, no!" He said, " That's just a star. That's the clouds that are moving." So we stood there and we kept looking, and we were looking kind of like in different directions because we really didn't know exactly which way it would be coming.
+Anyway, so I went out on my back porch because we're on a two level, two story home, and looking out on the porch, and it's very cloudy out there. But to the north of us, there were no clouds. So anyway, I'm out there and I'm watching, and I thought I saw it. I called my husband, and he comes running out from the bedroom, and he says, "No, no, no!" He said, "That's just a star. That's the clouds that are moving." So we stood there and we kept looking, and we were looking kind of like in different directions because we really didn't know exactly which way it would be coming.
 
 [03:26:58] Art Bell:  
 Right.

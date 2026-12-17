@@ -119,7 +119,7 @@ It is
 The air, the food, the people. It's almost like you died and went to heaven.
 
 [00:19:30] Art Bell:  
-Like another dimension, and you know. Again, put the capper on this one. You're really right. It's a choice of life. It's a it's choosing life instead of a road that's eventually just going to lead to a slow erosion. Is just one of those choices. That's why I said to people who are on the cusp of a life-altering decision out there. Yes, think it over carefully, but don't be afraid to change and make your life better suddenly, if that's what you want to do. You you have a good night, sir, and thank you. It's interesting. A lot of people have written and said, " Well, how can you how can you get rid of all that stuff?" It's easy. It's just stuff, you know. Stuff doesn't mean that much. And if you don't know that now, then you will as you get older. That, and you certainly will if you suffer a great big loss. It's just stuff, albeit real nice stuff. I've got a lot of really nice stuff, and some of it is certainly for sale. Now I'm giving a very good friend of mine, Paul, here in town, a power of attorney, and he will sell some of this stuff. But that's all it is-stuff. And as I mentioned last night, if you're interested in stuff, you can give. Actually, you can send Paul a fax. So what I'm doing is giving out Paul's fax number for that purpose, and that purpose only, which is area code seven seven five five eight two one three one zero. Let me repeat: area code seven seven five five eight two one three one zero. One last time. Assuming you might have run for a pen, it's a fax number, and Paul will be handling all this for me. Area code seven seven five five eight two one three one zero. With regard to the properties, again, it's just yes, it's five beautiful acres here with the biggest amateur radio antenna ever built. If a ham were to buy this place, I might be tempted to sell it. Otherwise, I'm not in a position where I need to at all, so I may well hang on to it. But you know, if a ham operator came along, this location should not remain idle. This antenna is killer class, not to mention the hundred-foot tower and all the rest of it. So, and you know, two houses, a main house and a guest house, each equally large. So and racquetball courts, indoor racquetball courts, and solar power, and oh my God, there's so much at these residences. If a good ham came along, I'd probably sell it to him, just and give him a good buy, just because it's a ham radio operator. But otherwise, I'll hold on to the properties. So, no big deal, either way. All right, back to the lines. First time caller, line. You are on the air. Good morning.
+Like another dimension, and you know. Again, put the capper on this one. You're really right. It's a choice of life. It's a it's choosing life instead of a road that's eventually just going to lead to a slow erosion. Is just one of those choices. That's why I said to people who are on the cusp of a life-altering decision out there. Yes, think it over carefully, but don't be afraid to change and make your life better suddenly, if that's what you want to do. You you have a good night, sir, and thank you. It's interesting. A lot of people have written and said, "Well, how can you how can you get rid of all that stuff?" It's easy. It's just stuff, you know. Stuff doesn't mean that much. And if you don't know that now, then you will as you get older. That, and you certainly will if you suffer a great big loss. It's just stuff, albeit real nice stuff. I've got a lot of really nice stuff, and some of it is certainly for sale. Now I'm giving a very good friend of mine, Paul, here in town, a power of attorney, and he will sell some of this stuff. But that's all it is-stuff. And as I mentioned last night, if you're interested in stuff, you can give. Actually, you can send Paul a fax. So what I'm doing is giving out Paul's fax number for that purpose, and that purpose only, which is area code seven seven five five eight two one three one zero. Let me repeat: area code seven seven five five eight two one three one zero. One last time. Assuming you might have run for a pen, it's a fax number, and Paul will be handling all this for me. Area code seven seven five five eight two one three one zero. With regard to the properties, again, it's just yes, it's five beautiful acres here with the biggest amateur radio antenna ever built. If a ham were to buy this place, I might be tempted to sell it. Otherwise, I'm not in a position where I need to at all, so I may well hang on to it. But you know, if a ham operator came along, this location should not remain idle. This antenna is killer class, not to mention the hundred-foot tower and all the rest of it. So, and you know, two houses, a main house and a guest house, each equally large. So and racquetball courts, indoor racquetball courts, and solar power, and oh my God, there's so much at these residences. If a good ham came along, I'd probably sell it to him, just and give him a good buy, just because it's a ham radio operator. But otherwise, I'll hold on to the properties. So, no big deal, either way. All right, back to the lines. First time caller, line. You are on the air. Good morning.
 
 [00:22:33] Caller 3:  
 Good morning. Hi, Art. I’ve been listening to you since 1995.
@@ -278,7 +278,7 @@ Seventy-one hundred, yeah.
 There you go.
 
 [00:28:30] Caller 5:  
-But I was on the phone to her and I heard you announce that you went to the Philippines and I I was in the middle of speaking to her and I just stopped and she's like, " Well, what's wrong?" I said, " You got to listen to this." So I put the phone up to the radio and as you was announcing it, she's like, " Oh, that's great, that's lovely. You got to call him and tell him congratulations." And I'm like, " Well, he's you know, he runs a major radio program. He can't just call him up, you know." Well,
+But I was on the phone to her and I heard you announce that you went to the Philippines and I I was in the middle of speaking to her and I just stopped and she's like, "Well, what's wrong?" I said, "You got to listen to this." So I put the phone up to the radio and as you was announcing it, she's like, "Oh, that's great, that's lovely. You got to call him and tell him congratulations." And I'm like, "Well, he's you know, he runs a major radio program. He can't just call him up, you know." Well,
 
 [00:28:56] Art Bell:  
 You just did.
@@ -797,7 +797,7 @@ Okay.
 So
 
 [01:04:37] Art Bell:  
-That. But again, one of the rough areas was not just location with remote viewing. It's always been admitted, I think, that timelines were extremely difficult. Sometimes you could only mark them by some other event, and so you'd end up saying, " Well, when you see Mount So and So erupt, then look for something else to happen soon thereafter."
+That. But again, one of the rough areas was not just location with remote viewing. It's always been admitted, I think, that timelines were extremely difficult. Sometimes you could only mark them by some other event, and so you'd end up saying, "Well, when you see Mount So and So erupt, then look for something else to happen soon thereafter."
 
 [01:04:57] Edward A. Dames:  
 Correct. And the nearest, the nearest recognizable preceding event, a bracketing, a window to bracket it.
@@ -827,7 +827,7 @@ Why do you think of all the remote viewers that came from the military program, 
 To save lives, hopefully to save lives, that's what it's all about. You know, hey guys, you know, there's something over the horizon you need to know about. If they would have known about that in Baton Rouge and and one before Katrina or or any number of instances, lives would have been saved. That that's that's why we do it.
 
 [01:07:17] Art Bell:  
-Well, when things like that happen, people tend to say, " Where were the remote viewers?"
+Well, when things like that happen, people tend to say, "Where were the remote viewers?"
 
 [01:07:23] Edward A. Dames:  
 We've discussed that over the years on your show. We have to actually look in a certain direction to see things coming. We and we it's not omnidimensional all the time. We have to be able look specifically at something. The next earthquake, let's say, in next earthquake with a massive loss of of life or heavy damage in North America.
@@ -947,7 +947,7 @@ Really?
 I mean, I get no respect.
 
 [01:14:53] Art Bell:  
-I I know, I know. It's not an easy job that you do. You know, it's interesting that you mentioned grays, because I had a a person who emailed me and wanted you to take the time, if you could again, to tell us everything you know about Grays, to describe them, to tell us what you believe they're all about, what they really are, all of that. Are you willing to do that? By the way, I I want to take a second now to again really thank Premiere Radio Networks. They're my company, as you know. Kraig Kitchin, who runs it, he's president, and then of course the parent company, Clear Channel Radio. They've all been so incredibly supportive. I mean, what I've done is certainly a big shock to many people, I'm sure, including no doubt them. But they stepped right forward and said, " No, you know, let's do the show from the Philippines." Now, that's not like an everyday idea. So I want to thank them for being as supportive as they've been. And so one of these days soon, I expect to be able to send some webcam shots to you of downtown Metro Manila at night, which should be a pretty interesting viewing, to say the least. And of course, a lot of other things. Checking the webcam tonight, you will find, well, some of the typical geography to be found over there. So go to coast to coast AM and click on Art's webcam. Take a look. See. In the meantime, it's back to Ed Dames, Major Ed Dames, and Major. If I'd like you to go ahead and do your plug now, if you would, I love to allow any guest to plug what they're doing and what you do is remote viewing. So what do you want to plug?
+I I know, I know. It's not an easy job that you do. You know, it's interesting that you mentioned grays, because I had a a person who emailed me and wanted you to take the time, if you could again, to tell us everything you know about Grays, to describe them, to tell us what you believe they're all about, what they really are, all of that. Are you willing to do that? By the way, I I want to take a second now to again really thank Premiere Radio Networks. They're my company, as you know. Kraig Kitchin, who runs it, he's president, and then of course the parent company, Clear Channel Radio. They've all been so incredibly supportive. I mean, what I've done is certainly a big shock to many people, I'm sure, including no doubt them. But they stepped right forward and said, "No, you know, let's do the show from the Philippines." Now, that's not like an everyday idea. So I want to thank them for being as supportive as they've been. And so one of these days soon, I expect to be able to send some webcam shots to you of downtown Metro Manila at night, which should be a pretty interesting viewing, to say the least. And of course, a lot of other things. Checking the webcam tonight, you will find, well, some of the typical geography to be found over there. So go to coast to coast AM and click on Art's webcam. Take a look. See. In the meantime, it's back to Ed Dames, Major Ed Dames, and Major. If I'd like you to go ahead and do your plug now, if you would, I love to allow any guest to plug what they're doing and what you do is remote viewing. So what do you want to plug?
 
 [01:16:48] Edward A. Dames:  
 I want to plug my teaching products and my workshop.
@@ -1196,7 +1196,7 @@ And anything beyond that, I honestly don't know
 Motivations. I mean, are they are for example, are they individually intellectual creatures? Are they a hive mind? Are they a creation of others?
 
 [01:28:28] Edward A. Dames:  
-There, the only other thing I understand, but I don't. I don't know. They could just as easily be bionic creatures created by others. We haven't researched it. We have not looked really into that. I think it would be what we wanted to do was actually have a tête-à-tête with them, meet them, and have them tell us what they are. Because I would rather do that than try to research remote viewing. is difficult. It's hard work. It's a lot easier to sit down, you know, and tap them on the shoulder and say, " Okay, we could see that you would land here or you'd be here." Tell us about yourself. So here's what one thing we do know, however, their their brain structure is extremely different than ours, to the point where, and I think I've mentioned this before. Remember in Whitley Strieber's original book, Communion, where he says that he was in a sort of a catatonic state, and this bug-eyed creature was looking at him. He perceived it to be possibly female, and he was frozen in terror. Yes. And the question was, he asked some questions. Well, these things are not necessarily masochistic. The way their brain is structured, they don't have a bicameral brain. It's a solid unit, and their emotional system is very, very different. It takes them approximately six seconds to process our emotions to see that they're frightening us. So while you you think you're getting this blank stare, actually I don't think they have eyelids. That you're getting this stare, and you think that their purpose, they don't care about you.
+There, the only other thing I understand, but I don't. I don't know. They could just as easily be bionic creatures created by others. We haven't researched it. We have not looked really into that. I think it would be what we wanted to do was actually have a tête-à-tête with them, meet them, and have them tell us what they are. Because I would rather do that than try to research remote viewing. is difficult. It's hard work. It's a lot easier to sit down, you know, and tap them on the shoulder and say, "Okay, we could see that you would land here or you'd be here." Tell us about yourself. So here's what one thing we do know, however, their their brain structure is extremely different than ours, to the point where, and I think I've mentioned this before. Remember in Whitley Strieber's original book, Communion, where he says that he was in a sort of a catatonic state, and this bug-eyed creature was looking at him. He perceived it to be possibly female, and he was frozen in terror. Yes. And the question was, he asked some questions. Well, these things are not necessarily masochistic. The way their brain is structured, they don't have a bicameral brain. It's a solid unit, and their emotional system is very, very different. It takes them approximately six seconds to process our emotions to see that they're frightening us. So while you you think you're getting this blank stare, actually I don't think they have eyelids. That you're getting this stare, and you think that their purpose, they don't care about you.
 
 [01:29:58] Art Bell:  
 Instead, they're yet digested what it is that's coming from you. Okay, that's interesting.
@@ -1232,19 +1232,19 @@ Yes, I don't know if that's the case. So I don't know who the progenitors of the
 Well, to many that will make them our gods, our creators.
 
 [01:31:52] Edward A. Dames:  
-Well, and harking back to my my my point about Whitley, one of the things that he he tried in his mind to say, if you remember from the book, to this bug eyed Gray was, " You have no right." I quote, unquote, " You have no right."
+Well, and harking back to my my my point about Whitley, one of the things that he he tried in his mind to say, if you remember from the book, to this bug eyed Gray was, "You have no right." I quote, unquote, "You have no right."
 
 [01:32:09] Art Bell:  
 Yes.
 
 [01:32:10] Edward A. Dames:  
-And the transmission back was, " We do." And my my my premise is that there's only two people that have the right to do that to you: your parents and your Creator.
+And the transmission back was, "We do." And my my my premise is that there's only two people that have the right to do that to you: your parents and your Creator.
 
 [01:32:20] Art Bell:  
 There you go. So, you tend toward believing the latter.
 
 [01:32:27] Edward A. Dames:  
-I, I, I rather go with facts than beliefs because I don't trust my own mind. We're so fallible, aren't we? We make wrong decisions all the time. That's why viewing is is is the way I go when I want facts. Yes, some some juncture if somebody holds my feet to the fire and says, " What do you believe about them?" I could probably try to pull a rabbit out of the hat. But honestly, this time I don't think I can't. I don't know what to believe about them. But I'm hanging some hopes on contact because I see mankind going down really fast, really, really fast, and I've talked to some Hollywood types, some directors, and they agree with me that probably the only thing that could get mankind to look up and away again, instead of towards nuclear weapons and warfare and all this, is contact. So that's why it's so important to me. That's what I've decided. Why I've decided to to to commit resources.
+I, I, I rather go with facts than beliefs because I don't trust my own mind. We're so fallible, aren't we? We make wrong decisions all the time. That's why viewing is is is the way I go when I want facts. Yes, some some juncture if somebody holds my feet to the fire and says, "What do you believe about them?" I could probably try to pull a rabbit out of the hat. But honestly, this time I don't think I can't. I don't know what to believe about them. But I'm hanging some hopes on contact because I see mankind going down really fast, really, really fast, and I've talked to some Hollywood types, some directors, and they agree with me that probably the only thing that could get mankind to look up and away again, instead of towards nuclear weapons and warfare and all this, is contact. So that's why it's so important to me. That's what I've decided. Why I've decided to to to commit resources.
 
 [01:33:23] Art Bell:  
 That is a true statement. I'm not sure what could possibly lead us from what otherwise appears to be an inevitable disastrous road.
@@ -1463,7 +1463,7 @@ Huh. And then, then you would have had to have virtually been able to identify h
 Go there, yeah. Go there and find her. That's not as difficult as you think, pro. My pros know this. Many of my students.
 
 [01:47:45] Art Bell:  
-Were you at all concerned when you narrowed it down and said, " Ooh, Ukraine"?
+Were you at all concerned when you narrowed it down and said, "Ooh, Ukraine"?
 
 [01:47:50] Edward A. Dames:  
 Yeah, was concerned, but not
@@ -1730,7 +1730,7 @@ Okay, Ed. Well, I don't know where to start here. You want to start with Aaron o
 It's if the if the question could be more discreet and and concise, then I would be able to answer it.
 
 [02:00:28] Art Bell:  
-All right, it's pretty concise when he says, " Do you use finding children as a means to?" Well, I, you know, it means money. If you find children, you're going to make money.
+All right, it's pretty concise when he says, "Do you use finding children as a means to?" Well, I, you know, it means money. If you find children, you're going to make money.
 
 [02:00:42] Edward A. Dames:  
 There's an easy way to answer that. I my time would be much better spent economically to find treasure and to go bounty hunting. I have a member of my team who's armed. He wants, he's jumping at the bit to go after a few of the big names with big money. And my team is not always happy. By we don't make any money by going after kids. We we use our own funds, mostly my funds. My team members are volunteers. This the fact that we do that, and well, it's just like John Walsh. Does John Walsh make money by using America's Most Wanted to do what he does? Yes, he does. Yeah, I suppose. Why did he start it? Well, he started it because Adam, his child, was killed, murdered, and decapitated.
@@ -2130,7 +2130,7 @@ I remember everybody laughed at me, and even you said, " Ed, you're sticking you
 Yeah, I remember.
 
 [02:18:10] Edward A. Dames:  
-I said, " When that voice recorder is is found at the bottom of the ocean, that's where it'll be."
+I said, "When that voice recorder is is found at the bottom of the ocean, that's where it'll be."
 
 [02:18:13] Art Bell:  
 Yeah. Yep. Okay, I remember. Wildcard line, you're on the air with Major Ed Dames.
@@ -2190,7 +2190,7 @@ Hello.
 Yes. Hi.
 
 [02:23:36] Caller 26:  
-Oh, hi. it beeped when you said " East of the Rockies." My question, real quick, was: Assuming that remote viewing is actually real, and I'm not saying it is or not, is there the possibility, or has it been used for evil, such as stalking other people and that sort of thing?
+Oh, hi. it beeped when you said "East of the Rockies." My question, real quick, was: Assuming that remote viewing is actually real, and I'm not saying it is or not, is there the possibility, or has it been used for evil, such as stalking other people and that sort of thing?
 
 [02:23:55] Art Bell:  
 That's a good question, actually.

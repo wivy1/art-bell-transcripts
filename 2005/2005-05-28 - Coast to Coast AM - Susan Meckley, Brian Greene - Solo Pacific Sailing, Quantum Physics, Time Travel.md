@@ -26,7 +26,7 @@ Ah, that's right. Yeah, I'm on the 19th parallel. I'm just a little bit north of
 Okay. Well, how have sea conditions been? Have you run into any rough seas while you've been out there?
 
 [00:09:41] Susan Meckley (recording):  
-Well, the swells, the biggest swells I've run into have been those long rolling Pacific swells, maybe 18 to 20 feet. They didn't bother me. What gets me are the wind waves on top of the swells, and they get very confused. There have been a few times with say 25, 30-knot winds and 18- to 20-foot seas at night when it's been very, very frightening. The thing is, at night you cannot see the water. It's pitch black. The boat is bouncing around. The wind is shrieking through the rigging, and somewhere in the distance you can hear somebody screaming, " What the heck am I doing here?"
+Well, the swells, the biggest swells I've run into have been those long rolling Pacific swells, maybe 18 to 20 feet. They didn't bother me. What gets me are the wind waves on top of the swells, and they get very confused. There have been a few times with say 25, 30-knot winds and 18- to 20-foot seas at night when it's been very, very frightening. The thing is, at night you cannot see the water. It's pitch black. The boat is bouncing around. The wind is shrieking through the rigging, and somewhere in the distance you can hear somebody screaming, "What the heck am I doing here?"
 
 [00:10:26] Art Bell (recording):  
 I'm sure that's right. Wow, that's quite an undertaking for somebody of your age, Susan. Why did you decide to do it? I mean, you had to know you'd be risking your life.
@@ -126,7 +126,7 @@ It is like that. Yes, yes.
 And you're absolutely right. I can't. I can barely think of sailing across Lake Michigan or Lake Superior here, where I'm at in Michigan.
 
 [00:27:06] Art Bell:  
-I mean, you would have to make peace with yourself, and I guess say to yourself, " Look, I've had a wonderful life. I really want to do this, and if I die, then I die. I'm going to try it."
+I mean, you would have to make peace with yourself, and I guess say to yourself, "Look, I've had a wonderful life. I really want to do this, and if I die, then I die. I'm going to try it."
 
 [00:27:18] Caller 2:  
 Indeed, and that may well be her element right there. She says she's a scuba diver, and I can certainly envy her for that because I'm sure there's some absolutely pristine locations for that adventure.
@@ -426,7 +426,7 @@ Although, actually, it could be. And several years ago, I asked if we could do s
 That's neat. Another question for you: Why do you choose to live in Pahrump, Nevada? Are you a native up from there?
 
 [00:38:10] Art Bell:  
-All right, I'll take that one on the air. The desert is a very special kind of place, and you either generally love it or hate it. There are people who come back and visit from you know the northeast part of the country, the cities, and they come out here and they go, " Oh my God, look at the desolation." I look at the desert and I see the beauty. I see all of the living things that are in the desert, and it's prolific. Believe me, we have so many living things constantly skirting across the landscape. The desert is just a very special kind of place. Dry air, hot temperatures, yes, but just a very special place. Pahrump, Nevada, by the way, once again, home of Susan Meckley. Previous home, I guess, of Susan Meckley. Actually, she's now approaching Hawaii safely, I hope. But she actually is from Pahrump, Nevada. So I don't know. Love of the desert is the answer to your question. And why do I love the desert? Not sure. There are people who pay enormous amounts of money to live within a mile or two of the ocean, whichever one we're talking about, or water, one way or the other. And I wonder about these people, because of course I don't agree. I'm a desert dweller. Wildcard line, you're on the air. Good morning.
+All right, I'll take that one on the air. The desert is a very special kind of place, and you either generally love it or hate it. There are people who come back and visit from you know the northeast part of the country, the cities, and they come out here and they go, "Oh my God, look at the desolation." I look at the desert and I see the beauty. I see all of the living things that are in the desert, and it's prolific. Believe me, we have so many living things constantly skirting across the landscape. The desert is just a very special kind of place. Dry air, hot temperatures, yes, but just a very special place. Pahrump, Nevada, by the way, once again, home of Susan Meckley. Previous home, I guess, of Susan Meckley. Actually, she's now approaching Hawaii safely, I hope. But she actually is from Pahrump, Nevada. So I don't know. Love of the desert is the answer to your question. And why do I love the desert? Not sure. There are people who pay enormous amounts of money to live within a mile or two of the ocean, whichever one we're talking about, or water, one way or the other. And I wonder about these people, because of course I don't agree. I'm a desert dweller. Wildcard line, you're on the air. Good morning.
 
 [00:39:31] Caller 8:  
 Yes. Hey. Hi. Thanks for taking my call.
@@ -591,7 +591,7 @@ Well, that depends.
 That we don't now?
 
 [00:53:14] Brian Greene:  
-Yes. So, as far as understanding goes, I think it would be a dramatic step forward. For instance, we still do not know how the universe began. We understand an awful lot about how the universe has evolved from whatever process or event brought it into existence in the first place. But if you ask any scientist who's honest, with their reply, " How did it actually start? What brought our universe into existence in the first place?" We don't know. And part of the reason why we don't know is because we lack this unified theory. So, for me, the most important motivating question for searching for the unified theory is to understand why there is a universe at all, how it all got started, and that is at least a potential outcome of finding this equation,
+Yes. So, as far as understanding goes, I think it would be a dramatic step forward. For instance, we still do not know how the universe began. We understand an awful lot about how the universe has evolved from whatever process or event brought it into existence in the first place. But if you ask any scientist who's honest, with their reply, "How did it actually start? What brought our universe into existence in the first place?" We don't know. And part of the reason why we don't know is because we lack this unified theory. So, for me, the most important motivating question for searching for the unified theory is to understand why there is a universe at all, how it all got started, and that is at least a potential outcome of finding this equation,
 
 [00:54:02] Art Bell:  
 Professor, perhaps a heretical question. I don't know. Couldn't the this small equation point? Isn't one possibility that it would point straight to God?
@@ -708,7 +708,7 @@ That's right; it's traveling to the future. Now, many people often get excited a
 Professor, does the past exist to travel to?
 
 [01:04:00] Brian Greene:  
-Well, that's an interesting and subtle question. I think that all moments in time do exist on equal footing. I don't think this idea that sort of the only real moment is the one we experience right now, and all the others somehow don't exist. I don't think that's real. Again, I think that's an illusion. I mean, we all sort of divide experience into past, present, and future, and we all say, " Well, the past is gone, the future is yet to be, and the present is real. The now is real." And what Einstein showed is that individuals moving relative to each other don't even agree on what moment is now because their clocks don't agree, their watches don't agree, and when you take that into account, you realize that this subjective division is not real; it's illusory.
+Well, that's an interesting and subtle question. I think that all moments in time do exist on equal footing. I don't think this idea that sort of the only real moment is the one we experience right now, and all the others somehow don't exist. I don't think that's real. Again, I think that's an illusion. I mean, we all sort of divide experience into past, present, and future, and we all say, "Well, the past is gone, the future is yet to be, and the present is real. The now is real." And what Einstein showed is that individuals moving relative to each other don't even agree on what moment is now because their clocks don't agree, their watches don't agree, and when you take that into account, you realize that this subjective division is not real; it's illusory.
 
 [01:04:49] Art Bell:  
 So, but again, do you think the past actually is there to be traveled to if we could figure it out?
@@ -870,7 +870,7 @@ That is that turns out to be the case, but it's a somewhat secondary when it com
 Huh?
 
 [01:19:09] Brian Greene:  
-And that's what's so different. So prior to the advent of quantum physics, everybody thought, " What is physics? Well, you tell me how things are today, and I'll tell you how they will be tomorrow." But then we learned with quantum physics, uh huh, that's not how it works. You tell me how things are today, and I will tell you the probability that things will be one way or another tomorrow. And Einstein himself didn't like this idea. He said physics is not in the business of making odds. Physicists are not bookies. He says this is not the physics that I know and love. And he spent many, many years trying to come up with a new theory that would go beyond quantum physics and show that the probabilities in quantum physics were simply an artifact of our lack of complete understanding. I mean, when you go and you listen to the news, the weatherman says, you know, 30 percent chance of rain tomorrow, 20 percent chance that it won't rain, and so forth. Now that's not quantum physics. That's simply him saying we don't understand exactly what's going on, so this is the best we can do: give probabilities.
+And that's what's so different. So prior to the advent of quantum physics, everybody thought, "What is physics? Well, you tell me how things are today, and I'll tell you how they will be tomorrow." But then we learned with quantum physics, uh huh, that's not how it works. You tell me how things are today, and I will tell you the probability that things will be one way or another tomorrow. And Einstein himself didn't like this idea. He said physics is not in the business of making odds. Physicists are not bookies. He says this is not the physics that I know and love. And he spent many, many years trying to come up with a new theory that would go beyond quantum physics and show that the probabilities in quantum physics were simply an artifact of our lack of complete understanding. I mean, when you go and you listen to the news, the weatherman says, you know, 30 percent chance of rain tomorrow, 20 percent chance that it won't rain, and so forth. Now that's not quantum physics. That's simply him saying we don't understand exactly what's going on, so this is the best we can do: give probabilities.
 
 [01:20:12] Art Bell:  
 Yes.
@@ -1218,7 +1218,7 @@ Well, I think you probably recall my views from our previous conversations. That
 Yes,
 
 [01:45:16] Brian Greene:  
-But you know, you could say to me, " Well, can you prove that?" No, I can't prove that, and therefore, do I have to admit the possibility that there are strange things that go on? Yeah, I do. I do admit that I am an open-minded person and open-minded physicist in general. So I don't rule out with 100% certainty that there are strange things that we have yet to explain. But I need to emphasize that I've never seen any data. I've never seen any example that really convinced me that there are things beyond what we can explain using our known laws of physics and using known terrestrial objects, you know, weather satellites and things of that sort.
+But you know, you could say to me, "Well, can you prove that?" No, I can't prove that, and therefore, do I have to admit the possibility that there are strange things that go on? Yeah, I do. I do admit that I am an open-minded person and open-minded physicist in general. So I don't rule out with 100% certainty that there are strange things that we have yet to explain. But I need to emphasize that I've never seen any data. I've never seen any example that really convinced me that there are things beyond what we can explain using our known laws of physics and using known terrestrial objects, you know, weather satellites and things of that sort.
 
 [01:45:51] Art Bell:  
 Yes, but you know, looking at the fact that there are now we know planets probably revolving around more suns than not. We know there's a lot of suns out there, endless in the sky, with all these planets revolving about them. The likelihood, probability, even of life would be, I guess, numerically pretty high.
@@ -1236,7 +1236,7 @@ Sure. Yeah, that's a different question. You know, is there intelligent life els
 Right?
 
 [01:46:42] Brian Greene:  
-And therefore, you could at least imagine that on some fraction of those planetary systems, some form of life exists, and perhaps it has evolved, and perhaps it has evolved to an intelligence beyond ours. I do consider this a real possibility. But if you then go further and say, " Have we been visited? And is there data from these sightings that you mentioned that suggest we have been visited?" That's where at least my comfort level dropped.
+And therefore, you could at least imagine that on some fraction of those planetary systems, some form of life exists, and perhaps it has evolved, and perhaps it has evolved to an intelligence beyond ours. I do consider this a real possibility. But if you then go further and say, "Have we been visited? And is there data from these sightings that you mentioned that suggest we have been visited?" That's where at least my comfort level dropped.
 
 [01:47:07] Art Bell:  
 Well, I understand that that dropping of the comfort level, and I'm even with you there. But there are a lot of inexplicable things that just don't agree with physics as we understand them. Things move in the sky in ways that gravity and you know a being of our sort certainly couldn't do it. So
@@ -1278,7 +1278,7 @@ Yeah, that's exactly the whole point of these books. You know, the research that
 Wonderful. If somebody were going to begin and go get a book today, which one would you recommend?
 
 [01:52:33] Brian Greene:  
-Well, I would say actually, strange enough, go for the second one, " The Fabric of the Cosmos," the more recent one, because it actually has a level of difficulty that's much more even keeled. " The Elegant Universe" starts out in a way that is pretty accessible, but it builds and it builds and it gets kind of steep toward the end. And also, " The Fabric of the Cosmos" talks more about the ideas that we've been speaking about tonight. These ideas of quantum entanglement-that's a central part of the book. These ideas about what is space, what is time, which features are real, which features are illusory-all of that is what " The Fabric of the Cosmos" is about.
+Well, I would say actually, strange enough, go for the second one, "The Fabric of the Cosmos," the more recent one, because it actually has a level of difficulty that's much more even keeled. "The Elegant Universe" starts out in a way that is pretty accessible, but it builds and it builds and it gets kind of steep toward the end. And also, "The Fabric of the Cosmos" talks more about the ideas that we've been speaking about tonight. These ideas of quantum entanglement-that's a central part of the book. These ideas about what is space, what is time, which features are real, which features are illusory-all of that is what " The Fabric of the Cosmos" is about.
 
 [01:53:11] Art Bell:  
 All right, probably available `Amazon.com`, all the usual places, right?
@@ -1404,7 +1404,7 @@ And this is very unfortunate because we are a species of curious beings, and we 
 To find- and that, is that the ultimate goal of physics-to find out how it all happened-that is the ultimate goal?
 
 [02:07:03] Brian Greene:  
-If you ask different scientists, I think they're motivated by their pet question that they want to have answered in their lifetime. I certainly have always been most fired up by the question of creation: " You know, why is there a universe at all?" It's sort of the biggest question that you can imagine answering. But other scientists are fired up by you know trying to understand what happens inside a black hole, or other scientists are trying to figure out how galaxies form. Other scientists are really trying to figure out what are the fundamental constituents of matter, the ones for which there are no finer entities inside. All of these are deep questions, and others are guided by some of the questions that we discussed earlier. Trying to figure out what is the true nature of time. Does time have a beginning? What is time? What is space? Is space an entity or just an idea? These are the kinds of questions that fire up physicists around the world.
+If you ask different scientists, I think they're motivated by their pet question that they want to have answered in their lifetime. I certainly have always been most fired up by the question of creation: "You know, why is there a universe at all?" It's sort of the biggest question that you can imagine answering. But other scientists are fired up by you know trying to understand what happens inside a black hole, or other scientists are trying to figure out how galaxies form. Other scientists are really trying to figure out what are the fundamental constituents of matter, the ones for which there are no finer entities inside. All of these are deep questions, and others are guided by some of the questions that we discussed earlier. Trying to figure out what is the true nature of time. Does time have a beginning? What is time? What is space? Is space an entity or just an idea? These are the kinds of questions that fire up physicists around the world.
 
 [02:07:58] Art Bell:  
 Where are we with dark matter? I'm hearing so much about dark matter now that it's not truly the emptiness that we all envision, but rather it's filled with this substance called dark matter.
@@ -1452,7 +1452,7 @@ Good morning, everybody. We're about to start taking calls for Professor Brian G
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:13:12] Art Bell:  
-In a way, theoretical physics is your wildest dreams, isn't it? Anyway, that's what my guest is all about. And if you have questions, well, here he is. We're about to begin taking questions for Professor Brian Greene, and again, his books are, and we've got a link to his website on ours, " The Elegant Universe," and the one he recommends you would read now, " The Fabric of the Cosmos: Space, Time, and the Texture of Reality." Once again, Professor Greene, Professor, we've been discussing this morning all manner of matter, in other words, from just down to the tiniest little perhaps vibrating strings. Is there such a thing as antimatter?
+In a way, theoretical physics is your wildest dreams, isn't it? Anyway, that's what my guest is all about. And if you have questions, well, here he is. We're about to begin taking questions for Professor Brian Greene, and again, his books are, and we've got a link to his website on ours, "The Elegant Universe," and the one he recommends you would read now, "The Fabric of the Cosmos: Space, Time, and the Texture of Reality." Once again, Professor Greene, Professor, we've been discussing this morning all manner of matter, in other words, from just down to the tiniest little perhaps vibrating strings. Is there such a thing as antimatter?
 
 [02:14:14] Brian Greene:  
 Oh, absolutely!
@@ -1707,7 +1707,7 @@ Well, I hope it is all that ordered. Professor Brian Greene is my guest. Good mo
 Wanna take a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free 800-825-5033, from west of the Rockies. Call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:34:51] Art Bell:  
-Good morning. You're traveling in time this morning with Professor Brian Greene. The stuff we're all made of, really-that's what we're talking about. The matter that we're all made of. What we don't know is how we got made, right? From the high desert, it all continues with you in a moment. Well, all right. Interestingly, you just had to know it would come. Melissa from I don't know where she's writing from quotes an article in the Sun. That's the UK Sun, entitled " Mutant Children Are Best." The Chernobyl nuclear disaster has spawned a generation of mutant, super-brainy children. Kids growing up in areas damaged by radiation from the plant do, in fact, have a higher IQ and faster reaction time. Hope this helps. Well, it helps, but it just piques my curiosity intensely, Professor. That is strange, isn't it?
+Good morning. You're traveling in time this morning with Professor Brian Greene. The stuff we're all made of, really-that's what we're talking about. The matter that we're all made of. What we don't know is how we got made, right? From the high desert, it all continues with you in a moment. Well, all right. Interestingly, you just had to know it would come. Melissa from I don't know where she's writing from quotes an article in the Sun. That's the UK Sun, entitled "Mutant Children Are Best." The Chernobyl nuclear disaster has spawned a generation of mutant, super-brainy children. Kids growing up in areas damaged by radiation from the plant do, in fact, have a higher IQ and faster reaction time. Hope this helps. Well, it helps, but it just piques my curiosity intensely, Professor. That is strange, isn't it?
 
 [02:36:08] Brian Greene:  
 It sounds strange, and again, I don't know anything about it, and I wouldn't use the Sun as a primary source. But you know, curious.
@@ -1752,7 +1752,7 @@ Can I say one more thing on that?
 You may.
 
 [02:39:24] Brian Greene:  
-Maybe at some point we will see where free will is in physics, and maybe we'll be able to pinpoint and say, " Oh, that's free will. That's that feeling that we all have." There it is in the math, but we haven't done that yet, and we perhaps never will.
+Maybe at some point we will see where free will is in physics, and maybe we'll be able to pinpoint and say, "Oh, that's free will. That's that feeling that we all have." There it is in the math, but we haven't done that yet, and we perhaps never will.
 
 [02:39:39] Art Bell:  
 Wildcard line. You're on the air with Professor Greene. Hi.
@@ -1917,7 +1917,7 @@ Hello.
 Yes.
 
 [02:49:04] Caller 18:  
-Yes, I wanted to ask him if he is familiar with the book by Thomas Bearden called " Energy from the Vacuum."
+Yes, I wanted to ask him if he is familiar with the book by Thomas Bearden called "Energy from the Vacuum."
 
 [02:49:12] Art Bell:  
 Ah, yes, Professor.
