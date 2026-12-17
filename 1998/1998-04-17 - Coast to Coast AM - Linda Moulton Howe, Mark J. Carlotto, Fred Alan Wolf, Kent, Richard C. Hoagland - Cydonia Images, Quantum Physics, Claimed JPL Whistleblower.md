@@ -2152,7 +2152,13 @@ All right, there you have it, and we'll sort of let it hang out there for all of
 Good morning, Art.
 
 [02:45:34] Art Bell:  
-Good morning. You heard all that, obviously. The first interview, now the repeat of it. Yep. Comments?
+Good morning. You heard all that, obviously. The first interview, now the repeat of it.
+
+[02:45:39] Richard C. Hoagland:  
+Yep.
+
+[02:45:40] Art Bell:  
+Comments?
 
 [02:45:41] Richard C. Hoagland:  
 Well, I talked with our friend Kent. We won't use his last name for the time being.
