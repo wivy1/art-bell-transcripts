@@ -44,7 +44,7 @@ Yeah, the one that was right. You could see the building in the foreground.
 That's a pretty good one, isn't it?
 
 [00:20:39] Caller 1 (Chris):  
-It is. I saw one exactly like that. It happened to be at night, though. I was driving with my girlfriend at the time, and it was a cloudy sky. Couldn't see any stars. It seemed like was one star out there, and it turned bright red. Turned red. We thought it, you know, a star exploded. But as soon as we were talking about that, dropped straight down into the tree line. We couldn't see it anymore, and then, and a few moments later, popped right back up again. And by this time, we were kind of, you know, on the edge of our seats, as you can imagine, I would guess.
+It is. I saw one exactly like that. It happened to be at night, though. I was driving with my girlfriend at the time, and it was a cloudy sky. Couldn't see any stars. It seemed like there was one star out there, and it turned bright red. Turned red. We thought it, you know, a star exploded. But as soon as we were talking about that, it dropped straight down into the tree line. We couldn't see it anymore, and then, and a few moments later, it popped right back up again. And by this time, we were kind of, you know, on the edge of our seats, as you can imagine, I would guess.
 
 [00:21:16] Art Bell:  
 I can imagine.
@@ -335,13 +335,13 @@ No, I am a grandfather, as a matter of fact. But-
 There you have it.
 
 [00:38:44] Stanton Friedman:  
-But not of ufology. I don't think. You know, the funny thing is, Art. When I started off a long time ago, I was young. Let's put it that way, in my twenties. And I used to remind J. Allen Hynek that he was the same age as my father. He didn't much appreciate.
+But not of ufology. I don't think. You know, the funny thing is, Art. When I started off a long time ago, I was young. Let's put it that way, in my twenties. And I used to remind J. Allen Hynek that he was the same age as my father, which he didn't much appreciate.
 
 [00:39:02] Art Bell:  
 I know. All right, I got a email from a listener that might be a good way to start. He says, "Mr. Friedman's website, of all the things it does say, doesn't address why he got into his line of work. In other words, proving UFOs are real must be incredibly frustrating to spend your life and your time that way. And I'm wondering, what kind of events got him going in that direction?"
 
 [00:39:24] Stanton Friedman:  
-Well, it wasn't any event at all, except I was ordering books from a mail order discount book place in New York. I needed one more book so I wouldn't have to pay shipping, and there was The Report on Unidentified Flying Objects by Air Force Captain Edward Ruppelt. This was in 1958. I was working as a quite young nuclear physicist on nuclear airplanes, a big project, great fun, exciting. And I figured three things: one, it wasn't going to cost me anything. It was $2.95 marked down to a buck, which is what shipping would have been. Two, the guy who was involved, Edward Ruppelt, been head of Project Blue Book. He ought to know what he was talking about. He was head of it in the early '50s. And three, the Air Force was a co sponsor of our program with the Atomic Energy Commission. Between them, we were spending $100 million a year. This was not a small program. And so I figured if these things are real and if they use nuclear power, would certainly help our program. And so, I got the book. I read the book. Shared it with the neighbor, ten years older than I was. Charlie, an engineer, he was more impressed than I was. We both moved away. I moved to California. Had a good librarian. Read fifteen more books, some of which were absolute junk. If I'd read them first, I probably would never read another book. And then I made the great discovery of privately published version of the largest study ever done on UFOs, Project Blue Book Special Report Number 14, largest unclassified study. Lord knows what the government has. And this shocked me because I'm a data hound, and there were 240 charts, tables, graphs, and maps. You know, I was in data heaven. But the guy included, Leon, Doctor Leon Davidson, had gotten a copy of this thing. Came out in '55, and this was much a few years later, obviously. And he included the press release. The report itself was never distributed by the Air Force, but the press release was, and it was clear that they were lying through their teeth. That shocked me. I was working under security, so what?
+Well, it wasn't any event at all, except I was ordering books from a mail order discount book place in New York. I needed one more book so I wouldn't have to pay shipping, and there was The Report on Unidentified Flying Objects by Air Force Captain Edward Ruppelt. This was in 1958. I was working as a quite young nuclear physicist on nuclear airplanes, a big project, great fun, exciting. And I figured three things: one, it wasn't going to cost me anything. It was $2.95 marked down to a buck, which is what shipping would have been. Two, the guy who was involved, Edward Ruppelt, been head of Project Blue Book. He ought to know what he was talking about. He was head of it in the early '50s. And three, the Air Force was a co sponsor of our program with the Atomic Energy Commission. Between them, we were spending $100 million a year. This was not a small program. And so I figured if these things are real and if they use nuclear power, would certainly help our program. And so, I got the book. I read the book. Shared it with the neighbor, ten years older than I was. Charlie, an engineer, he was more impressed than I was. We both moved away. I moved to California. Had a good librarian. Read fifteen more books, some of which were absolute junk. And if I'd read them first, I probably would never have read another book. And then I made the great discovery of a privately published version of the largest study ever done on UFOs, Project Blue Book Special Report Number 14, largest unclassified study. Lord knows what the government has. And this shocked me because I'm a data hound, and there were 240 charts, tables, graphs, and maps. You know, I was in data heaven. But the guy included, Leon, Doctor Leon Davidson, had gotten a copy of this thing. Came out in '55, and this was much, it was a few years later, obviously. And he included the press release. The report itself was never distributed by the Air Force, but the press release was, and it was clear that they were lying through their teeth. That shocked me. I was working under security, so what?
 
 [00:41:38] Art Bell:  
 What part of the report made you conclude they were lying through their teeth?
@@ -566,7 +566,7 @@ Well, I was extremely impressed. Concerned is a little sidelight to that, but I 
 Yes, it is.
 
 [00:57:27] Stanton Friedman:  
-And the Hong Kong UFO Society came along. I had met Moon Fong, who's the president of it, several years ago in California, and so they arranged things and they sponsored a talk by me in Hong Kong, for which they charged admission, was sold out over a week in advance. Very pleased about that. HK$80.
+And the Hong Kong UFO Society came along. I had met Moon Fong, who's the president of it, several years ago in California, and so they arranged things and they sponsored a talk by me in Hong Kong, for which they charged admission. It was sold out over a week in advance. Very pleased about that. HK$80.
 
 [00:57:50] Art Bell:  
 A lot of interest over there, then.
@@ -794,7 +794,7 @@ So the first is ignorance. I've talked to as many as 2,000 people at once, thous
 Yes.
 
 [01:10:24] Stanton Friedman:  
-Yes. The second problem is the fear of ridicule, laughter curtain. I check all my audiences at the end of my lectures, never at the beginning, and find that about 10% believe they've seen a flying saucer. Then I ask how many of you reported what you saw. 90% of the hands go down. Biggest reason for not reporting: they'd think I was some kind of a nut.
+Yes. The second problem is the fear of ridicule, the laughter curtain. I check all my audiences at the end of my lectures, never at the beginning, and find that about 10% believe they've seen a flying saucer. Then I ask how many of you reported what you saw. 90% of the hands go down. Biggest reason for not reporting: they'd think I was some kind of a nut.
 
 [01:10:45] Art Bell:  
 Absolutely.
@@ -902,7 +902,7 @@ So I think that the fact that you know it's like the cargo cults in New Guinea. 
 Yes.
 
 [01:17:43] Stanton Friedman:  
-When we each gave three lectures on the Queen Elizabeth II back a couple years ago. I listened carefully to his. He attended two of mine. I think he was signing books for the third one. When it came time to being on the program, was as if I hadn't said anything. You will if you read his. I read two of his books. He didn't read anything of mine. And if you look at the referencing at the back of his books and Jill Tarter and the other SETI people, you won't find any mention of the large-scale scientific studies. All they can say is there is no evidence.
+When we each gave three lectures on the Queen Elizabeth II back a couple years ago. I listened carefully to his. He attended two of mine. I think he was signing books for the third one. When it came time to being on the program, it was as if I hadn't said anything. You will if you read his. I read two of his books. He didn't read anything of mine. And if you look at the referencing at the back of his books and Jill Tarter and the other SETI people, you won't find any mention of the large-scale scientific studies. All they can say is there is no evidence.
 
 [01:18:19] Art Bell:  
 I must admit, having interviewed Seth many times, do you know
@@ -992,7 +992,7 @@ Oh, I sent him fourteen.
 Fourteen.
 
 [01:23:56] Stanton Friedman:  
-If there, if he hadn't set the limit, I'd been a wealthy man. And he sent me a check for $1,000.
+If there, if he hadn't set the limit, I'd have been a wealthy man. And he sent me a check for $1,000.
 
 [01:24:02] Art Bell:  
 I see.
@@ -1516,7 +1516,7 @@ And she-
 I get it.
 
 [01:58:50] Stanton Friedman:  
-She doesn't get things right. For example, she talks about the Allagash case. She doesn't mention the word Allagash, but about two brothers who were in a canoe up in Maine and they saw a bright light, and then later this happened in the '60s. She said, "I'm truncating the story here." And later, one of them fell down an elevator shaft and developed brain damage and mental epilepsy, and then they wrote a book about it. Well, the case happened in 1976. There were four people involved, not two. They were all looked at separately, and the book was written by engineer Ray Fowler. How can you get everything wrong?
+She doesn't get things right. For example, she talks about the Allagash case. She doesn't mention the word Allagash, but about two brothers who were in a canoe up in Maine and they saw a bright light, and then later this happened in the '60s. She said, "I'm truncating the story here." And later, one of them fell down an elevator shaft and developed brain damage and mental epilepsy, and then they wrote a book about it. Well, the case happened in 1976. There were four people involved, not two. They were all looked at separately, and the book was written by an engineer, Ray Fowler. How can you get everything wrong?
 
 [01:59:36] Art Bell:  
 I want to ask you about one. I spent a great deal of time and effort interviewing Travis Walton and his boss, as you know, Mike Rogers.
