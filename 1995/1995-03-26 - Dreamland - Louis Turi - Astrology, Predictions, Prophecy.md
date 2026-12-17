@@ -1621,7 +1621,13 @@ Okay, on the wild card line, you're on the air with Dr. Turi.
 I don't believe I finally got through.
 
 [01:26:59] Art Bell:  
-Yes, you did. Where are you? I'm fine. Where are- where are you?
+Yes, you did.
+
+[01:26:59] Caller 26:  
+Where are you?
+
+[01:27:01] Art Bell:  
+I'm fine. Where are- where are you?
 
 [01:27:02] Caller 26:  
 I'm calling from Mesa, Arizona.
