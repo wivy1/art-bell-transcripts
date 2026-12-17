@@ -553,8 +553,8 @@ For us.
 [00:58:57] Art Bell:  
 For us, a type zero, which is really the type that you have not yet covered, and we're at the bottom of the hour, so I want to talk about that. I want to talk about type zero, and then I want to ask you a question that Jodie Foster received when she was trying to get her seat on the machine in the movie Contact. This is Coast to Coast AM. I'm Art Bell, and we will be right back.
 
-[01:00:27] Ross Mitchell:  
-Talk with Art Bell from east of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. Now, here again is Art Bell.
+[01:00:27] Ross Mitchell (recording):  
+To talk with Art Bell from east of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. Now, here again is Art Bell.
 
 [01:00:41] Art Bell:  
 One of our nation's greatest theoretical physicists. Dr. Kaku is with us, Michio Kaku. It is a valuable slice of time, a time of which I'm going to absorb about 25 more minutes and then turn it over to all of you. Anyway, Dr. Kaku, welcome back. Right. I would like, just for one second, put you in the seat that Jodie Foster occupied when she was trying to qualify for a seat on the machine. And I would like to ask you a couple of questions. One, a very obvious one for you. If you could ask one single question of a type one, two, or three civilization that we were about to make contact with, but only one question, what would it logically be?
@@ -898,8 +898,8 @@ Well, by 2020, as I prophesize in my book, Visions. After interviewing several N
 [01:40:56] Art Bell:  
 All right, Doctor. We're at the bottom of the hour. When we come back, we really do have to tackle the phones. Everybody's been waiting patiently while I've been taking up your time. I'm Art Bell. This is Coast to Coast AM. I'm Art Bell, host of Coast to Coast AM. But he asked me the other day, how come you don't get bored doing the show after all these years? Well, you see, the answer is easy. The show is spontaneous. How can I get bored? I have no idea what's coming next, either, do you? So I don't get bored, neither will you. Join me on Coast to Coast AM right here on this radio station. The name of the show is Dreamland. The name of the host is Art Bell. As Dreamland features some really intriguing guests, take my guest this weekend for example. This weekend on Dreamland, Bernyce Barlow, author of Sacred Sites of the West, don't miss it. Of course, you can call in and participate in the Dreamland conversation right here on this
 
-[01:43:07] Ross Mitchell:  
-Taking your calls on the Wildcard line at area code 702-727-1295. That's 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
+[01:43:07] Ross Mitchell (recording):  
+Art Bell is taking your calls on the Wildcard line at area code 702-727-1295. That's 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [01:43:22] Art Bell:  
 I'm the one. Actually, the one tonight is a genius professor of theoretical physics at City College of New York, Dr. Michio Kaku. Is this fun or what? Back now to Professor Kaku and Professor, we have got to go to the phone lines. I've got a million questions for you, but I'm hogging the airtime. So here we go. First time caller line, you're on the air with Professor Kaku in New York. Where are you, please?
@@ -1456,8 +1456,8 @@ You're awake. All right. We've got another hour to go then. So stand by. Take a 
 [02:42:53] Announcer:  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
-[02:44:05] Ross Mitchell:  
-Fax Art Bell in the Kingdom of Nye, dial area code 702-727-8499. That's area code 702-727-8499. Please limit faxes to one or two pages. This is Coast to Coast AM with Art Bell.
+[02:44:05] Ross Mitchell (recording):  
+To fax Art Bell in the Kingdom of Nye, dial area code 702-727-8499. That's area code 702-727-8499. Please limit faxes to one or two pages. This is Coast to Coast AM with Art Bell.
 
 [02:45:02] Art Bell:  
 I am never going to hear this music without thinking of the movie *12 Monkeys*. Never. As a matter of fact, that's what started me playing this. If you haven't ever seen, if you've never seen *12 Monkeys*, you've got to see it. My guest is Professor Michio Kaku, and we'll get back to him in a moment. All right, back now to Doctor Kaku. Doctor, did you happen to see *12 Monkeys*?
@@ -1645,7 +1645,7 @@ That's a good question. You know,
 [03:02:09] Art Bell:  
 It is a good question. Think about it during the break. We'll be right back. This is Coast to Coast AM. I'm Art-
 
-[03:03:58] Ross Mitchell:  
+[03:03:58] Ross Mitchell (recording):  
 Ourselves in the Kingdom of Nye from east of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. From west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255. That's 1-800-618-8255. First-time callers, dial Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [03:04:36] Art Bell:  
