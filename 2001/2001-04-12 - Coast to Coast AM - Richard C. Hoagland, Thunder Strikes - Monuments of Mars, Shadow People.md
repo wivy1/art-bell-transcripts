@@ -1794,7 +1794,7 @@ All right, I'm not online, so I can't see it. But really,
 That's one of the- that's not really a shadow being as we're using it on the broadcast 900. It's more of the men in black, and that program began in 1964. It's got a connection into the whole remote viewing piece. I really don't want to go there, you know. It's gotcha. All right, listen. Bell show and we're dealing with just the shadow beings, but that's what happened.
 
 [02:05:34] Art Bell:  
-All right, let's- Okay, Thunder. Let's have you reload. We've got more photos, and we have got. I'll tell you, the last photo in the series is I don't like at all. So, let us begin from just below. You'll see the new one on there. The one that you said looked surprised, right?
+All right, let's- Okay, Thunder. Let's have you reload. We've got more photos, and we have got- I'll tell you, the last photo in the series is- I don't like at all. So let us begin from just below. You'll see the new one on there, the one that you said looked surprised, right?
 
 [02:05:56] Thunder Strikes:  
 Yep.
@@ -1815,7 +1815,7 @@ Wow.
 What do you say to that one?
 
 [02:06:08] Thunder Strikes:  
-Again, you got to realize that that is. Notice the similarity to I think number three. I'm going to keep in my mind which- what the numbers are now.
+Again, you've got to realize that that is- notice the similarity to, I think, number three. I'm going to keep in my mind which- what the numbers are now.
 
 [02:06:15] Art Bell:  
 Yes, sir.
@@ -1827,16 +1827,16 @@ That it's very, very similar to number three. Again, Harvey, if you notice how t
 Yes,
 
 [02:06:27] Thunder Strikes:  
-In her perception, and when they do that, they're trying to approach. If I said to you that misery loves company, would that make sense?
+In her perception. And when they do that, they're trying to approach. If I said to you that misery loves company, would that make sense?
 
 [02:06:36] Art Bell:  
-No, no, no. That no. Listen, it does make sense. They're trying to approach, so they would take on a. I don't know a non-threatening or even inviting form.
+No, no, no. That- no, listen, it does make sense. They're trying to approach, so they would take on a, I don't know, a non-threatening or even inviting form.
 
 [02:06:47] Thunder Strikes:  
 And like she says, they were full of mischief, but clearly evil.
 
 [02:06:50] Art Bell:  
-All right, the one below this, we're trying to do. So we're doing all this too fast, but-
+All right, the one below this, we're trying to do- I'm sorry, we're doing all this too fast, but-
 
 [02:06:54] Thunder Strikes:  
 Yeah,
