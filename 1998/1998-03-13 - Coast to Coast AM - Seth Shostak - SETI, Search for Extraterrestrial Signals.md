@@ -1487,7 +1487,7 @@ Yeah, you would be in the best of all worlds, right? You would move all these an
 But that'd take a hell of a budget. All right, we'll be right back. Seth, stay where you are. This is Coast to Coast AM.
 
 [01:45:49] Ross Mitchell:  
-Bell in the Kingdom of Nye. From outside the U.S., first dial your access USA, then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard Line at area codes 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
+To talk with Art Bell in the Kingdom of Nye. From outside the U.S., first dial your access USA, then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard Line at area codes 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [01:47:05] Art Bell:  
 It is, and we have a real SETI astronomer as a guest, Seth Shostak, and he is questions for you, so if you have one, come now.   All right, back now to Seth. And Seth, I know you have a book. You have written a book called Sharing the Universe.
