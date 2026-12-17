@@ -56,7 +56,7 @@ Anyway,
 Okay.
 
 [00:07:19] John Lear:  
-I had the crash, and somehow I developed gangrene in both my legs and wounds, and was sent to the Lovelace Clinic in August of '61. Now, Randy Lovelace, as you know, was a surgeon in 1947 at Wright-Patterson Air Force Base, and the Air Force sent him back to Albuquerque, where he's from, to establish the Lovelace Clinic. And he did the original autopsies on, or some of the autopsies on the aliens that were recovered in Roswell. Randy Lovelace was on the board of Lear Incorporated, my dad's company, and Dad was on the board of the Lovelace Clinic. It was interesting how close I was to what was going on, but didn't have the slightest idea. Then I moved to I recovered and moved to West Los Angeles and worked as selling sheet metal bending, and then decided to go to Art Center and study industrial design, which I did for about a year, then went back to Geneva to see my girlfriend, and ended up getting married and going back to work for my dad in Wichita, Kansas, who was now building the Learjet, and I was director of PR, and but I loved working on things, and I ended up working graveyard shift bucking rivets on the fuselage number one.
+I had the crash, and somehow I developed gangrene in both my legs and wounds, and was sent to the Lovelace Clinic in August of '61. Now, Randy Lovelace, as you know, was a surgeon in 1947 at Wright-Patterson Air Force Base, and the Air Force sent him back to Albuquerque, where he's from, to establish the Lovelace Clinic. And he did the original autopsies on, or some of the autopsies on the aliens that were recovered in Roswell. Randy Lovelace was on the board of Lear Incorporated, my dad's company, and Dad was on the board of the Lovelace Clinic. It was interesting how close I was to what was going on, but didn't have the slightest idea. Then I moved to I recovered and moved to West Los Angeles and worked as selling sheet metal bending, and then decided to go to the Art Center and study industrial design, which I did for about a year, then went back to Geneva to see my girlfriend, and ended up getting married and going back to work for my dad in Wichita, Kansas, who was now building the Learjet, and I was director of PR, and but I loved working on things, and I ended up working graveyard shift bucking rivets on the fuselage number one.
 
 [00:08:37] Art Bell:  
 You know, John, if you know, I mean, how did your dad just decide? Well, I mean, where did it come from? We're going to build the Learjet. I mean, where did that come from?
@@ -134,7 +134,7 @@ No, no. I'm tired of worrying about the runway incursions. I'm tired about const
 So, huh? You know, it's a gigantic jump from where we are right now to what we're going to talk about, and we need some kind of bridge for those who are just tuning in tonight. And inevitably, there are many, since there are millions, John. They're not going to know your connection to ufology. In a nutshell, what is your connection to ufology? I mean, obviously you're, you know, a mainstream pilot, a test pilot. You're aviation all your life. Where does ufology jump into the middle of that?
 
 [00:14:30] John Lear:  
-I was always kind of interested in it, but I didn't think it was real. As a matter of fact, there's a letter that circulates on the internet that John Andrews, who was the vice president of Testor Corporation and who made the F-117 stealth fighter, he and I used to communicate a lot. As a matter of fact, I'm the one that gave him the original information on the F-117, and we were talking about UFOs one day, and I said, forget it, John, it's not real. And that letter is somewhere on the internet. But what happened? And I was interested in it, but just didn't seem to be any evidence. I walked into a friend's house in nineteen. I think it was '85, '84, '85. And there was a book called Missing Time by Budd Hopkins.
+I was always kind of interested in it, but I didn't think it was real. As a matter of fact, there's a letter that circulates on the internet that John Andrews, who was the vice president of Testor Corporation and who made the F-117 stealth fighter, he and I used to communicate a lot. As a matter of fact, I'm the one that gave him the original information on the F-117, and we were talking about UFOs one day, and I said, forget it, John, it's not real. And that letter is somewhere on the internet. But what happened? And I was interested in it, but it just didn't seem to be any evidence. I walked into a friend's house in nineteen. I think it was '85, '84, '85. And there was a book called Missing Time by Budd Hopkins.
 
 [00:15:18] Art Bell:  
 Oh, of course.
@@ -935,7 +935,7 @@ Apparently so. Have you had an opportunity to go through his, you know, his thin
 No, as you know, we didn't get along, and after he passed away, mom donated everything to the Aviation Museum in Dallas, and then they didn't do with anything, so it was redonated to the Seattle Museum of Flight, and after she passed away, there was a few things left up there, but nothing that you know that would have anything like.
 
 [01:28:40] Art Bell:  
-Can I ask? We're going to go to calls here because a lot of people want to talk to you. And the last time you were on, I didn't really give the audience a chance. I hogged you, but it's a personal question, John. Thinking back, you had so much in common in so many ways. I mean, you had aircraft, love of aviation, even if you didn't know it at the time, your dad's interest. So much in common. Why didn't you get along?
+Can I ask? We're going to go to calls here because a lot of people want to talk to you. And the last time you were on, I didn't really give the audience a chance. I hogged you, but it's a personal question, John. Thinking back, you had so much in common in so many ways. I mean, you had aircraft, the love of aviation, even if you didn't know it at the time, your dad's interest. So much in common. Why didn't you get along?
 
 [01:29:12] John Lear:  
 Well, you know, it's just the main thing that I can remember is he did not want me to be a pilot, and when I wanted to take flying lessons when I was 16, he had me out in the backyard on Saturday, learning how to paint. And I even remember the guy's name, Sidney Mesbet, and I had my easel there, on the grass there at a house at 321 El Morial in Pacific Palisades, and I had to spend all day mixing paint and painting on this piece of canvas.
@@ -1178,7 +1178,7 @@ Hey Art, I read about you in the paper just the other day.
 Did you?
 
 [01:36:05] Caller 3 (Mike):  
-Yeah, and it's funny in Delaware they would print up something about you, and the sad part about it wasn't really about you, was about your son.
+Yeah, and it's funny in Delaware they would print up something about you, and the sad part about it wasn't really about you, it was about your son.
 
 [01:36:12] Art Bell:  
 Yeah, I'm very well aware of the story. So what?
@@ -1556,7 +1556,7 @@ Yeah, this is Bob in Lebanon, Oregon.
 Hello, Bob.
 
 [02:02:28] Caller 10 (Bob):  
-And I had a couple things I wanted to kind of throw out to John,
+And I had a couple of things I wanted to kind of throw out to John,
 
 [02:02:33] Art Bell:  
 Okay,
@@ -1691,7 +1691,7 @@ Hi. How are you?
 Fine. Where are you?
 
 [02:14:48] Caller 12:  
-Temporarily, I'm in Richmond, Virginia, heading into Richmond, Virginia.
+Temporarily, I'm in Richmond, Virginia, or heading into Richmond, Virginia.
 
 [02:14:52] Art Bell:  
 Oh, okay. On the fly, okay.
@@ -1964,7 +1964,7 @@ Okay, well, see, that's a really good one right there, and an example of exactly
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:53:25] Art Bell:  
-The moon was towed here. God, that's a great statement. Great. We're going to explore it in a moment with John Lear, son Bill Lear, who of course brought us all the Learjet, or at least some of us. I'm Art Bell in the middle of the night. Coast to Coast AM underway once again. The moon was towed here, John. Okay, you're back on. That's a heck of a thing to say. The moon was towed here, and it implies. I guess what I'd like to know is how have you come to believe this to be so?
+The moon was towed here. God, that's a great statement. Great. We're going to explore it in a moment with John Lear, son of Bill Lear, who of course brought us all the Learjet, or at least some of us. I'm Art Bell in the middle of the night. Coast to Coast AM underway once again. The moon was towed here, John. Okay, you're back on. That's a heck of a thing to say. The moon was towed here, and it implies. I guess what I'd like to know is how have you come to believe this to be so?
 
 [02:54:09] John Lear:  
 Okay, let me back up just a second and talk about the experiment. When Lazar worked at the test site, he read documents that mankind was an experiment, and that the religions were created by the people who were making the experiment to give us a set of rules and regulations to live by: the Ten Commandments, the Koran, so we wouldn't hurt ourselves during this experiment.
@@ -2102,7 +2102,7 @@ Richard is either somebody you love or hate, and I speak now of the audience. Wh
 Well, he's- Art, he has inspired me. I mean, when I saw that video of the 84M, you know, and you know, people say he's arrogant. Well, maybe he is, but he certainly has a lot of information, and I certainly have do some disagreements with him. But I don't go around badmouthing him on the internet.
 
 [03:05:14] Art Bell:  
-No, his passion is evident to all. I mean, I you know, detractors and fans alike. His passion is absolutely evident, and you know, I have disagreements with him too. I've not seen a lot of the things that he has seen or tried to point out to me, to which he tells me I have two-dimensional vision, which is probably true. So he's an incredible man, and this means that these artifacts and the things he talked about, the things you're talking about now, they really are on the moon. But that bubble is going to get burst pretty soon. If we're keeping it secret, it's not going to be secret very much longer because you know other countries are getting ready to go to the moon, John. Then what?
+No, his passion is evident to all. I mean, I you know, detractors and fans alike. His passion is absolutely evident, and you know, I have disagreements with him too. I've not seen a lot of the things that he has seen or tried to point out to me, to which he tells me I have two-dimensional vision, which is probably true. So he's an incredible man, and this means that these artifacts and the things he talked about and the things you're talking about now, they really are on the moon. But that bubble is going to get burst pretty soon. If we're keeping it secret, it's not going to be secret very much longer because you know other countries are getting ready to go to the moon, John. Then what?
 
 [03:06:00] John Lear:  
 I doubt it'll happen.
