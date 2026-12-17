@@ -320,22 +320,22 @@ Good point.
 So we're, you know, within the scheme of things, that's really recent history. So and you know we're still discovering lots of primates, smaller primates in Brazil, and various animals in the lost world of Vietnam. So, but you're right. We aren't too smart because maybe they're smarter because they're staying away from us.
 
 [00:34:09] Art Bell:  
-What are your colleagues saying about this? Yours is one very important voice, of course, but there are others, and I take it you probably picked up the phone and talked to some who have seen the photos.
+What are your colleagues saying about this? Yours is one, a very important voice, of course, but there are others, and I take it you've probably picked up the phone and talked to some who have seen the photos.
 
 [00:34:20] Loren Coleman:  
-Yeah, I think it's the whole spectrum. I think for one thing, there's lots of people that, rightfully so, are holding off any kind of judgment until, I mean, there's lots of speculation. This is a hoax, or it's not authentic, or that, you know, there isn't a woman who wrote a letter. That somebody's trying to pull a fast one. But then there's the other end of the spectrum where you have some genuine interest. Some primatologists have been talking to me, and they're very interested in this developing story. They want to, of course, fly low under the radar, but they're listening closely. They're watching, and I've been hearing from people from Romania and Russia and Vietnam, Australia, you know, all over the world. There's lots of interest. A lot of people in France are watching this very closely.
+Yeah, I think it's the whole spectrum. I think, for one thing, there's lots of people that, rightfully so, are holding off any kind of judgment until... I mean, there's lots of speculation: this is a hoax, or it's not authentic, or that, you know, there isn't a woman who wrote a letter, that somebody's trying to pull a fast one. But then there's the other end of the spectrum where you have some genuine interest. Some primatologists have been talking to me, and they're very interested in this developing story. They want to, of course, fly low under the radar, but they're listening closely. They're watching, and I've been hearing from people from Romania and Russia and Vietnam, Australia, you know, all over the world. There's lots of interest. A lot of people in France are watching this very closely.
 
 [00:35:09] Art Bell:  
-Well, Americans become so cynical about modern photography in the digital world, and doing hoaxes. That I suppose, even if you had a perfectly clear, high-resolution photo of a Bigfoot, at least half of those who looked would cry foul.
+Well, Americans become so cynical about modern photography in the digital world and people doing hoaxes that I suppose, even if you had a perfectly clear, high-resolution photo of a Bigfoot, at least half of those who looked would cry foul.
 
 [00:35:27] Loren Coleman:  
-Mm-hmm. Yes, and it's funny because how else would you expect something like this to come about but by some little old lady, you know, going about trying to protect her yard by taking a picture, and it just has so innocently come about. And yet, obviously, there's going to be people to say, you know, this is a hoax or you know, Art Bell is just trying to make a big splash or something like that. But
+Mm-hmm. Yes, and it's funny because how else would you expect something like this to come about but by some little old lady, you know, going about trying to protect her yard by taking a picture? And it just has so innocently come about. And yet, obviously, there's going to be people to say, you know, “This is a hoax,” or, you know, “Art Bell is just trying to make a big splash,” or something like that. But...
 
 [00:35:56] Art Bell:  
-Well, I always try to do that. But I mean, if it's a legitimate big splash, and it seems to me this well may be. Then fine, that's what we're here for.
+Well, I always try to do that. But I mean, if it's a legitimate big splash, and it seems to me this well may be, then fine. That's what we're here for.
 
 [00:36:04] Loren Coleman:  
-Exactly, that's what I. That's and I would rather. What's wonderful about this, actually, is this because the. It's a public record now at the sheriff's department. This is a public domain picture, and we can share this around the world in a way that it's not so easy anymore to share the Patterson film because of all the, copyrights and things. So, I'm very much for sharing information and you know learning from other people and what their opinions are and what they're seeing in this photograph. And it's been a quite interesting week.
+Exactly, that's what I... That's... and I would rather... What's wonderful about this, actually, is this because the. It's a public record now at the sheriff's department. This is a public domain picture, and we can share this around the world in a way that it's not so easy anymore to share the Patterson film because of all the copyrights and things. So, I'm very much for sharing information and you know learning from other people and what their opinions are and what they're seeing in this photograph. And it's been a quite interesting week.
 
 [00:36:37] Art Bell:  
 Are you at all? I bet it has. Are you at all concerned, Loren, that a bunch of guys named Bubba with guns are going to go get him one of these?
