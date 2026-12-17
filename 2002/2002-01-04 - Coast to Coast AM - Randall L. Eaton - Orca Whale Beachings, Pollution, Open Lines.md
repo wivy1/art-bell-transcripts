@@ -1315,7 +1315,7 @@ To burn them, in this case, if you're talking about this.
 They're just making someone rich.
 
 [01:45:36] Art Bell:  
-Making the wrong people rich. Yeah, well, I'm not so sure that the Harry Potter books are really an introduction life of sorcery and witchcraft and devil worship, I don't think they're that. They're magic, you know. They're about magic, and then so there's a little bit witchcraft involved. So what? Children love them because children have always loved magic. Come on, give me a break here. Sheesh. It's just a- Actually, they're wonderful books, you know, and they take children on adventures and adults too, by the way. Into a magical world that many imagine and even wish for. But occult and leading people to the true dark side-I don't think so. People get so damn worked up over stuff. West of the Rockies, you're on the air. Hello.
+Making the wrong people rich. Yeah, well, I'm not so sure that the Harry Potter books are really an introduction into a life of sorcery and witchcraft and devil worship, I don't think they're that. They're magic, you know. They're about magic, and then so there's a little bit of witchcraft involved. So what? Children love them because children have always loved magic. Come on, give me a break here. Sheesh. It's just a- Actually, they're wonderful books, you know, and they take children on adventures and adults too, by the way. Into a magical world that many imagine and even wish for. But occult and leading people to the true dark side-I don't think so. People get so damn worked up over stuff. West of the Rockies, you're on the air. Hello.
 
 [01:46:40] Caller 18:  
 Hey, how you doing, Art?
@@ -2092,7 +2092,7 @@ Hey, Art. How's it going?
 Well, you heard the last call.
 
 [02:23:47] Caller 34:  
-Yeah. Figures that finally get on the radio when somebody comes up and wants me to open this gate. I just want to say if I were the devil, what I would do was pretty much what. Have read Terry Pratchett and some other guy's book, Good Omens?
+Yeah. Figures that finally get on the radio when somebody comes up and wants me to open this gate. I just want to say if I were the devil, what I would do was pretty much what. Have you read Terry Pratchett and some other guy's book, *Good Omens*?
 
 [02:24:05] Art Bell:  
 No.
