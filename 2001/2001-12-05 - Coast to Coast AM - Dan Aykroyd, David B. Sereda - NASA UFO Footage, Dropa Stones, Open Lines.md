@@ -1345,10 +1345,10 @@ Yeah.
 All right, good. That number to order the tapes, 1-877-UFO-NASA. I bet they, I bet NASA loves that number. UFO NASA, UFO NASA. Yeah, they've got to love that. All right, you two hold on, we'll be right back. From the high desert, this is Coast to Coast AM with Dan Aykroyd, David Sereda, and of course, moi.
 
 [02:06:27] Ross Mitchell:  
-From west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:07:00] Art Bell:  
-It is Dan Aykroyd is here along with David Sereda, and we'll get immediately back to them. Once again, Dan Aykroyd and David Sereda back on the air again, gentlemen. Continue. Where were we?
+It is. Dan Aykroyd is here along with David Sereda, and we'll get immediately back to them. Once again, Dan Aykroyd and David Sereda back on the air again, gentlemen. Continue. Where were we?
 
 [02:07:19] Dan Aykroyd:  
 Well, we're going. We've got a Dropa stone in an ancient culture that is like a lifesaver with a notch cut out of it. We have a picture that a woman took in England of such a craft in the sky. We have the NASA STS-75. Their own cameras recording the tether with these objects in the background. Looks like a lifesaver notch out of it. We have water balls hitting the planet, producing ozone to hopefully heal the atmosphere. In this theory, we have the Sirian connection. And David, you spoke of the launch of the shuttle at a particular time. And
