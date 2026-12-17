@@ -869,10 +869,10 @@ But all of a sudden, when this was going to be aired on NBC, he was told to shut
 Exactly. There was suddenly a communication breakdown, and following that, I did an FOIA on him, which resulted in him getting quite angry with me.
 
 [01:27:49] Art Bell:  
-He got a you. You did a Freedom of Information inquiry, and what did you find out?
+He got a... you, you did a Freedom of Information inquiry, and what did you find out?
 
 [01:27:54] David B. Sereda:  
-Well, it's quite hilarious. I he sent me everything that I had sent him. He said the entire file consists of everything you have sent me, and there's nothing else. So I had a good laugh, and he had a good laugh, and I and he said there's no other file here other than yours.
+Well, it's quite hilarious. I... he sent me everything that I had sent him. He said, "The entire file consists of everything you have sent me, and there's nothing else." So I had a good laugh, and he had a good laugh, and I... and he said, "There's no other file here other than yours."
 
 [01:28:10] Art Bell:  
 Oh come on.
@@ -884,10 +884,10 @@ That's what he said.
 Oh come on. So he sent your own file back to you.
 
 [01:28:15] David B. Sereda:  
-He sent my own file back to me, and he said he wasn't really that open about going any further. And again, when I looked at the news, there were congressional hearings about and statements made by Congress saying the same thing that all of these phenomena were just debris in front of the camera.
+He sent my own file back to me, and he said he wasn't really that open about going any further. And again, when I looked at the news, there were congressional hearings and statements made by Congress saying the same thing, that all of these phenomena were just debris in front of the camera.
 
 [01:28:32] Art Bell:  
-All right. Now he did write to you February 22nd and said, or made the following admission: If the phenomena is interesting enough to deserve an investigation, then our preference would be for controlled experiments that closely duplicate the circumstances of the original observation and test our working hypotheses until they are either verified or falsified. So it's pretty obvious to me that they were upset that you know this was going to go on TV nationally on NBC. They wanted a quiet experiment, the results of which could be held within, say, NASA.
+All right. Now he did write to you February 22nd and said, or made the following admission: "If the phenomena is interesting enough to deserve an investigation, then our preference would be for controlled experiments that closely duplicate the circumstances of the original observation and test our working hypotheses until they are either verified or falsified." So it's pretty obvious to me that they were upset that you know this was going to go on TV nationally on NBC. They wanted a quiet experiment, the results of which could be held within, say, NASA.
 
 [01:29:09] David B. Sereda:  
 Exactly.
@@ -896,7 +896,7 @@ Exactly.
 I think I've got it.
 
 [01:29:11] David B. Sereda:  
-They wanted a controlled experiment. Once that public perception had gotten out from Jack Kasher's STS-48, they were worried, and Jack Kasher just had a little ball of something that zipped out into space, and the Martin Stubbs collection has footage making high speed 45 degree turns. There are some footage of an I have footage of an object moving over the curvature of the Earth and disappearing on the horizon, confirming it couldn't be dust near the camera lens because of disappearing on the horizon and moving over the curvature. And this one little ball, which I don't know if you've seen this footage, moves over a conservative a thousand miles of Earth space distance in four seconds, and when you do some math on that, that comes to 0.88 million miles per hour. A meteorites and shooting stars top at about 45,000 miles an hour. Right. To Doctor Nuth, so something going 0.8 million miles an hour is extremely high velocity. The other thing about it is the space shuttle, according to Nuth, is usually orbiting the Earth at around 300 miles, and the top of the atmosphere is at 100 miles.
+They wanted a controlled experiment. Once that public perception had gotten out from Jack Kasher's STS-48, they were worried, and Jack Kasher just had a little ball of something that zipped out into space, and the Martin Stubbs collection has footage making high speed 45 degree turns. There are some footage of an... I have footage of an object moving over the curvature of the Earth and disappearing on the horizon, confirming it couldn't be dust near the camera lens because of disappearing on the horizon and moving over the curvature. And this one little ball, which I don't know if you've seen this footage, moves over a conservative a thousand miles of Earth space distance in four seconds, and when you do some math on that, that comes to 0.88 million miles per hour. A meteorites and shooting stars top at about 45,000 miles an hour. Right. To Doctor Nuth, so something going 0.8 million miles an hour is extremely high velocity. The other thing about it is the space shuttle, according to Nuth, is usually orbiting the Earth at around 300 miles, and the top of the atmosphere is at 100 miles.
 
 [01:30:18] Art Bell:  
 Right.
