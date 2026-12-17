@@ -53,10 +53,10 @@ Yes, he did. He studied videotapes.
 And what was his reaction?
 
 [00:07:57] Paulina Zelitsky (recording):  
-It appears to him that they are artificial because they are completely smooth, flattened and smoothed, and constructed in different shapes. And they're blocks over the blocks. Has nature done something like that? It could have been, but it's hard to explain how nature would work this way. Plus, the inscriptions that he apparently sees-it's hard to read them because of the visibility is poor under the water. At these depths, it's always poor. And we have a lot of currents. It's hard to read them, and we need additional investigations in order to take many more data.
+It appears to him that they are artificial because they are completely smooth, flattened and smoothed, and constructed in different shapes. And they're blocks over the blocks. Has nature done something like that? It could have been, but it's hard to explain how nature would work this way. Plus, the inscriptions that he apparently sees—it's hard to read them because of—the visibility is poor under the water. At these depths, it's always poor. And we have a lot of currents. It's hard to read them, and we need additional investigations in order to take many more data.
 
 [00:08:48] Linda Moulton Howe (recording):  
-Right. And I was curious if he could see the cross, oval, the ovals of the cross that we had talked about.
+Right. And I was curious if he could see the cross ovals, the ovals of the cross that we had talked about.
 
 [00:08:57] Paulina Zelitsky (recording):  
 Yes. Yes. Actually, Cuban television now broadcasting. They are showing and describing cross.
@@ -71,13 +71,13 @@ Plus sonar data. Videotape and sonar data. Yes, it's a side-scan sonar of high r
 But have you then released some of that July 2001 videotape for broadcast?
 
 [00:09:29] Paulina Zelitsky (recording):  
-And Academy of Sciences asked for few photographs, few pictures that I had to release, but of course I selected those pictures that present evidence
+And Academy of Sciences asked for few photographs, few pictures that I had to release. But of course I selected those pictures that present the evidence.
 
 [00:09:39] Linda Moulton Howe (recording):  
 In the Prensa Latina, December 21st, by Manuel Vasquez, there is an image. It says that this is from the original in the year 2000 underwater.
 
 [00:09:54] Paulina Zelitsky (recording):  
-Yeah, that's correct. That's one of the images. We have, of course, many of those images, and Museum of Natural Sciences published number of those images. And Museum of Natural Sciences is alleging that it is impossible to explain by nature, naturally, how these structures could be aligned such way.
+Yeah, that's correct. That's one of the images. We have, of course, many of those images. And Museum of Natural Sciences published a number of those images. And Museum of Natural Sciences is alleging that it is impossible to explain by nature, naturally, how these structures could be aligned such way.
 
 [00:10:26] Linda Moulton Howe (recording):  
 It definitely looks like a street between buildings, doesn't it?
@@ -89,7 +89,7 @@ Yeah.
 Okay. And the one of you sitting at the computer, what is the image on the computer?
 
 [00:10:40] Paulina Zelitsky (recording):  
-Oh, that is image of one of the pyramidal shape.
+Oh, that is the image of one of the pyramidal shapes.
 
 [00:10:43] Linda Moulton Howe (recording):  
 Was this taken in 2000 or 2001?
@@ -98,7 +98,7 @@ Was this taken in 2000 or 2001?
 It's taken in 2001 because this is video. Video was taken in 2001, and sonar images were taken in 2000.
 
 [00:10:58] Linda Moulton Howe (recording):  
-Okay, so the pyramid is a video frame.
+Okay, so the pyramid is a video frame?
 
 [00:11:03] Paulina Zelitsky (recording):  
 Yes, the pyramid is video frame. But what is very important is to point out that we haven't made definite conclusions because we don't have sufficient data. We have a number of hypotheses. And very strong hypothesis... One of the hypotheses that is very strong in our opinion is that these structures are natural, but reshaped and accommodated by intelligent beings.
