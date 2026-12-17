@@ -2029,7 +2029,7 @@ I'm sorry.
 My name is Checkmate.
 
 [01:31:20] Art Bell:  
-Oh, Checkmate. That's right. I'd be using a name like that too. Checkmate. All right. Checkmate. Story of eternal longevity of being CEO of a company that has discovered. The secret to immortality, which he sort of had for a while, but now the government has stepped in. What do you think, wildcard line? You're on the air.
+Oh, Checkmate. That's right. I'd be using a name like that too. Checkmate. All right. Checkmate's story of eternal longevity of being CEO of a company that has discovered the secret to immortality, which he sort of had for a while, but now the government has stepped in. What do you think, wildcard line? You're on the air.
 
 [01:31:43] Caller 39 (John):  
 Hi, my name is John.
@@ -2059,7 +2059,7 @@ Well, what do you think? That was quite a story from our friend, the CEO here. T
 I think it's trash. I think he's making it all up.
 
 [01:32:03] Art Bell:  
-We'll find out. All right, thank you very much, and good luck on getting fixed. Easton, at least you got something to listen to. East of the Rockies, you're on the air. Name and location, please.
+We'll find out. All right, thank you very much, and good luck on getting fixed. East, at least you've got something to listen to. East of the Rockies, you're on the air. Name and location, please.
 
 [01:32:12] Caller 40 (David):  
 David from Goldsboro, North Carolina.
