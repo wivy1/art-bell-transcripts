@@ -210,10 +210,10 @@ The first time I heard your program, I was about 16 years old, and it was your i
 Oh yes.
 
 [00:37:49] Caller 5 (Matt):  
-And I was just wondering, like, whatever happened to him and the Mel's Hole situation? If you've ever heard anything back, or
+And I was just wondering, like, whatever happened to him and the Mel's Hole situation? If you've ever heard anything back, or just -
 
 [00:37:59] Art Bell:  
-Just I'm very tempted to be doing a an update on Mel's Hole. I've been sort of wavering back and forth. I actually know how to get hold of the individuals involved, so stand by. I might do an update on it.
+I'm very tempted to be doing an update on Mel's Hole. I've been sort of wavering back and forth. I actually know how to get hold of the individuals involved, so stand by. I might do an update on it.
 
 [00:38:11] Caller 5 (Matt):  
 Okay, because I was about 16 years old, and it was the first time I just flicked on the radio.
@@ -456,7 +456,7 @@ Coalescing with each other by giving off gravitational radiation and then unleas
 All right, hold it right there. Sean Carroll is my guest. Physics, the subject, time travel, sort of interwoven into all of this. But we'll go all over the place. From Manila in the Philippines. I'm Art Bell. Actually, that's very well sung. Time keeps flowing like a river to the sea. My guest, Sean Carroll, is a research associate in physics at the California Institute of Technology. His research revolving around theoretical physics and astrophysics, focusing on issues in cosmology, field theory, and gravitation. Just the right fellow to be talking about exactly what we're discussing. Back to Sean Carroll in a moment. So then, Doctor Carroll, it didn't say anything about that. I figured it had to be Doctor. It is Doctor. Welcome back, Doctor. You know, so a time machine is impossible with what we know, the known laws of physics. But how about this? There's this new quantum thing that I've been trying to get my head and a lot of other people have wrapped around for a long time. This quantum world, where apparently a particle here and a particle there in North America, where you are, can interact at exactly the same time. Now, Einstein said something about I'm paraphrasing here. Goofy interaction at a distance. He didn't like it. He he understood it.
 
 [01:02:09] Sean Carroll:  
-Called it spooky.
+He called it spooky.
 
 [01:02:10] Art Bell:  
 Spooky. Yeah, that's it. Spooky interaction at a distance. He didn't like it because it didn't fit in, and it does indeed seem to violate everything. In other words, it wouldn't matter whether these two particles were Philippines to North America or North America to Alpha Centauri. They would, they would interact at the same time. Now that necessitates, necessitates communication. You can't have, you just simply can't have a coordinated movement without a communication occurring. Maybe, maybe at some level that we don't possibly understand yet, but it exceeds the speed of light. However, it's happening. It's, it's, it's bending all the rules, which I guess explains why he didn't like it because he loves rules.
@@ -528,7 +528,7 @@ Well, what I would say is that you can tell the story without ever using the ide
 Okay. Trouble with words. Then, what does entanglement... Define entanglement in the quantum world for me.
 
 [01:10:11] Sean Carroll:  
-Well, entanglement means is that if I have a little system right here in front of me that I'm holding in my hand, according to good old classical mechanics, before quantum mechanics came along, if I knew everything that was going on in that system all by itself, and I didn't bother it, I didn't do anything to it, I could predict what would happen at any future time with that system, but entanglement says that systems are not local. Systems are not described as existing just isolated in some point in space. I can have a system that somehow isn't fully described right here in front of me unless I include its relationship to things very very far away, which is fun, arguably spooky, but does not let you send signals faster than the speed of light.
+Well, what entanglement means is that if I have a little system right here in front of me that I'm holding in my hand, according to good old classical mechanics, before quantum mechanics came along, if I knew everything that was going on in that system all by itself, and I didn't bother it, I didn't do anything to it, I could predict what would happen at any future time with that system, but entanglement says that systems are not local. Systems are not described as existing just isolated in some point in space. I can have a system that somehow isn't fully described right here in front of me unless I include its relationship to things very very far away, which is fun, arguably spooky, but does not let you send signals faster than the speed of light.
 
 [01:11:04] Art Bell:  
 Okay, and in your opinion, never will. It's just weird.
@@ -773,7 +773,7 @@ More red and more and colder. All right, Dr. Carroll, hold it right there. Dr. S
 I do. Yeah, it's not a big fan.
 
 [01:42:22] Art Bell:  
-Okay, big fan. How is there any way you can explain to me how something that small, smaller than a quark, right?
+Okay, I'm a big fan. How - is there any way you can explain to me how something that small, smaller than a quark, right?
 
 [01:42:34] Sean Carroll:  
 Well, this is exactly the question. I mean, the physicists use the term Big Bang to refer to two slightly different things. One is, like you said, the Big Bang scenario, which says that the universe is expanding from an initially extremely hot, dense state into the large, dilute, cool state that we're in right now, and that scenario has been tested seven ways from Sunday and is very firmly established. But then they also use the phrase "Big Bang" to refer to the moment at t equals zero, when the classical theory that we have predicts that there's a singularity that in fact
@@ -1090,7 +1090,7 @@ Hi. Hey, hey, Sean. How you guys doing?
 Good.
 
 [02:26:33] Caller 11 (Dave):  
-Hey, this is Dave. I'm sitting here alone in the dark as a security guard at a cement plant. You know what? I just happen to think of something. I've been waiting to hear somebody say it, a doctor, but they haven't hit on it. And it's something that kind of irks me. Okay, when people think of a black hole, okay, they think of a you know the term hole means something you can go through. Okay, so you know, okay, oh my gosh. Well, you know, what's what's on the other side of a black hole? You know, what if we go through a black hole? Are you going to be in an alternate universe? No. See, what's going to happen is, you know, a black hole is not actually a hole at all, as as far as I understand. I may be wrong, and I'm kind of asking you this, but but rather a collapsed star or or or something of that sort. You know, let's say it's you know it could be anything you said, but let's say it's a star, for example. It's collapsed down to a massive, I mean a massive massive thing that weighs the same as it did you know before, but just the size of a golf ball. You are not going through that. You will go into that. You know, and they said, well, what about the event horizon? Okay, well the event horizon simply is just the the point of no return where where you cannot escape the gravitational pull, and you are going to go slamming into that thing. And yeah, you know, I mean, but you are not going to come out the other side of it. I mean, is that correct or not? And I'll, oh, Art, real quick, I want to get your okay to send you some pictures of an orb, you know, some orbs and a story behind it. I'll go ahead.
+Hey, this is Dave. I'm sitting here alone in the dark as a security guard at a cement plant. You know what? I just happen to think of something. I've been waiting to hear somebody say it, a doctor, but they haven't hit on it. And it's something that kind of irks me. Okay, when people think of a black hole, okay, they think of a you know the term hole means something you can go through. Okay, so you know, okay, oh my gosh. Well, you know, what's what's on the other side of a black hole? You know, what if we go through a black hole? Are you going to be in an alternate universe? No. See, what's going to happen is, you know, a black hole is not actually a hole at all, as as far as I understand. I may be wrong, and I'm kind of asking you this, but but rather a collapsed star or or or something of that sort. You know, let's say it's you know it could be anything you said, but let's say it's a star, for example. It's collapsed down to a massive, I mean a massive massive thing that weighs the same as it did you know before, but just the size of a golf ball. You are not going through that. You will go into that. You know, and they said, well, what about the event horizon? Okay, well the event horizon simply is just the the point of no return where where you cannot escape the gravitational pull, and you are going to go slamming into that thing. And yeah, you know, I mean, but you are not going to come out the other side of it. I mean, is that correct or not? And I'll, oh, Art, real quick, I want to get your okay to send you some pictures of an orb, you know, some orbs and a story behind it. I'll go ahead and say that.
 
 [02:28:02] Art Bell:  
 Okay, all right. Feel feel free to send those along. In terms of the black hole, you want to take any of that on, Doctor?
