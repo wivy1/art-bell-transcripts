@@ -9,11 +9,11 @@ From the high desert in the Great American Southwest, I bid you all good evening
 
 One, as you know, I had said I might not be here this weekend, or perhaps the following. Well, it's going to turn out to be the following next weekend. Actually, I will not be here. No conspiracies. I've not been dragged off into the bush or anything. The antenna which we were going to get up this week is now planned for next week or this coming week. This monster of an antenna, about 14 towers total to hold up, I don't know, 2,200 feet of antenna with about 4,400 feet of wire. It's all going to go up during the week sometime, hopefully weather permitting. Looks a little ominous out there. So next weekend I will be off doing that. That's program note one. Two is going to be. You might take a look at my. Actually, there's several things on the website you're going to want to take a look at, and we'll get to those in a moment.
 
-Let's look at the world quickly. Democrats debate over Iraq, Bush, Vietnam. John Kerry accused President Bush of repeating Vietnam-era mistakes in Iraq, and he pledged on Sunday to combat Republican attacks, which rivals Howard Dean and John Edwards face pressure to cede the nomination to the Democrat front-runner. Looking ahead to a match-up with the president, Kerry said during a Wisconsin debate, Quote, "I'm prepared to stand up to any attack that they come at me with. I'm ready for what they might throw at me." Well, be assured they'll toss something. A special Iraqi police unit arrested a senior Baath Party leader on U.S. military's most wanted list in a raid Sunday. So let's see now. That leaves only ten top figures from the original 55 that we wanted. So we've got 40 out of no, 45, I guess, out of 55, leaving 10 more to go. The day after the chief investigator said authorities were closing in on a serial highway shooter. The man stood in plain view on an overpass and began firing a handgun at cars below. He then walked into his car and slipped right back into traffic. How are the rovers doing? NASA's Spirit rover stopped to examine an unusual flaky rock on the surface of Mars Sunday, as scientists prepared to send it on a trek that would be more than double its one-day distance record. The Mars explorer team hopes the rover will travel about 82 feet on Monday, and that would be a record. Now, a couple of items on the on the website, and I I thought this was really cute, as well as of course absolutely fascinating. It's an Associated Press story called "Universe's Most Distant Object Seen." Pasadena, California, in a discovery that offers a rare glimpse back to when the universe was just 750 million years old. A team of astrophysicists said Sunday they have detected a tiny galaxy that is the farthest known object from Earth. " Quote: We are confident it is the most distant object." End quote. California Institute of Technology astronomer Richard Ellis said of the galaxy that lies about 13 billion light years from Earth, that would be 13 billion light years, or in other words, 13 billion years at the speed of light to reach. The team uncovered the faint galaxy using two of the most powerful telescopes, one in space, the other in Hawaii, aided by get this, the natural magnification provided by a massive cluster of galaxies. The gravitational tug of the cluster, called Abell, actually Abell 2218, deflects the light of the distant galaxy and magnifies it many times over. And that's a capital A, by by the way, Abell. Ha! Or if it's Art Bell, could they have that kind of humor? The magnification process, first proposed by Albert Einstein and known as gravitational lensing, produces double images of the galaxy. Without the magnification of 25 afforded by the foreground cluster, this early object could simply not have been identified nor studied in any detail with presently available telescopes. Now listen here. The discovery gives a rare glimpse of the time when the first stars and galaxies began to blink on, ending a period cosmologists call the dark ages. Said Robert Kirshner, an astronomer with the Harvard Smithsonian Center for Astrophysics in Cambridge, Mass. "The possibility is here that we are really beginning to peek into that time," said Kirshner, who was not connected with the discovery. "People have gone there in their imagination; they've thought about it. Now, we're getting the facts." The Hubble Space Telescope revealed the first glimpses of the galaxy, backed up by observations made by Keck Observatory's 10-meter telescopes atop a mountain in Hawaii. The galaxy is just 2,000 light years across. That's far smaller than the Milky Way, which is, well, I don't know, about 100,000 light years in diameter. Cosmologists have predicted that early galaxies contained stars that were different from the ones that came into being much later in the history of our universe, but the astrophysicist's analysis suggests the type of massive stars the galaxy contains were common after the end of the dark ages. "Very interesting, if true," said Kirshner. "No one knows how long the dark ages lasted in the wake of the Big Bang, 13.7 billion years ago." Well, the dark ages, of course, could have been forever, right? That was that which was before there was anything, before God said, ' Let there be light,' and then the blinking began. So that article, as well as a photograph of this farthest galaxy, AB1 or AB whatever it is, is up on the website. Kind of neat.
+Let's look at the world quickly. Democrats debate over Iraq, Bush, Vietnam. John Kerry accused President Bush of repeating Vietnam-era mistakes in Iraq, and he pledged on Sunday to combat Republican attacks, which rivals Howard Dean and John Edwards face pressure to cede the nomination to the Democrat front-runner. Looking ahead to a match-up with the president, Kerry said during a Wisconsin debate, Quote, "I'm prepared to stand up to any attack that they come at me with. I'm ready for what they might throw at me." Well, be assured they'll toss something. A special Iraqi police unit arrested a senior Baath Party leader on U.S. military's most wanted list in a raid Sunday. So let's see now. That leaves only ten top figures from the original 55 that we wanted. So we've got 40 out of no, 45, I guess, out of 55, leaving 10 more to go. The day after the chief investigator said authorities were closing in on a serial highway shooter. The man stood in plain view on an overpass and began firing a handgun at cars below. He then walked into his car and slipped right back into traffic. How are the rovers doing? NASA's Spirit rover stopped to examine an unusual flaky rock on the surface of Mars Sunday, as scientists prepared to send it on a trek that would be more than double its one-day distance record. The Mars explorer team hopes the rover will travel about 82 feet on Monday, and that would be a record. Now, a couple of items on the on the website, and I I thought this was really cute, as well as of course absolutely fascinating. It's an Associated Press story called "Universe's Most Distant Object Seen." Pasadena, California, in a discovery that offers a rare glimpse back to when the universe was just 750 million years old. A team of astrophysicists said Sunday they have detected a tiny galaxy that is the farthest known object from Earth. "Quote: We are confident it is the most distant object." End quote. California Institute of Technology astronomer Richard Ellis said of the galaxy that lies about 13 billion light years from Earth, that would be 13 billion light years, or in other words, 13 billion years at the speed of light to reach. The team uncovered the faint galaxy using two of the most powerful telescopes, one in space, the other in Hawaii, aided by get this, the natural magnification provided by a massive cluster of galaxies. The gravitational tug of the cluster, called Abell, actually Abell 2218, deflects the light of the distant galaxy and magnifies it many times over. And that's a capital A, by the way, Abell. Ha! Or if it's Art Bell, could they have that kind of humor? The magnification process, first proposed by Albert Einstein and known as gravitational lensing, produces double images of the galaxy. Without the magnification of 25 afforded by the foreground cluster, this early object could simply not have been identified nor studied in any detail with presently available telescopes. Now listen here. The discovery gives a rare glimpse of the time when the first stars and galaxies began to blink on, ending a period cosmologists call the dark ages. Said Robert Kirshner, an astronomer with the Harvard Smithsonian Center for Astrophysics in Cambridge, Mass. "The possibility is here that we are really beginning to peek into that time," said Kirshner, who was not connected with the discovery. "People have gone there in their imagination; they've thought about it. Now, we're getting the facts." The Hubble Space Telescope revealed the first glimpses of the galaxy, backed up by observations made by Keck Observatory's 10-meter telescopes atop a mountain in Hawaii. The galaxy is just 2,000 light years across. That's far smaller than the Milky Way, which is, well, I don't know, about 100,000 light years in diameter. Cosmologists have predicted that early galaxies contained stars that were different from the ones that came into being much later in the history of our universe, but the astrophysicist's analysis suggests the type of massive stars the galaxy contains were common after the end of the dark ages. "Very interesting, if true," said Kirshner. "No one knows how long the dark ages lasted in the wake of the Big Bang, 13.7 billion years ago." Well, the dark ages, of course, could have been forever, right? That was that which was before there was anything, before God said, ' Let there be light,' and then the blinking began. So that article, as well as a photograph of this farthest galaxy, AB1 or AB whatever it is, is up on the website. Kind of neat.
 
 Item two. This could be pure bull. On the other hand, it would certainly have really major implications for all of humanity, should it just happen to be true. I'll tell you what. Open lines are coming up. I'll get to this supposed classified secret U.S. document in a moment. We'll call it BioGate. So we'll do that, and then we'll get to your phone call. So, if you have anything that really is important that you get on the air in this first hour, be oh oh yes, one more program note. Prior to diving into our second hour, which will contain one Aaron Donahue, an extremely controversial person, extremely controversial. In fact, I'm warning you right now that it's going to be a dark show. I mean, it has every potential of that. Now, Aaron Donahue is a remote viewer who worked with and then was dismissed in some way by a Major Ed Dames. Aaron is a Luciferian. So, it has obvious from many listeners' points of view, negative, probable connotations to it, and therefore you are warned that the children, the little ones, and the sensitive ones should be rushed away from the radio. And you know, only if you, only if you think you can mentally stand hearing such a thing, should you even be tempted to listen. That'll be next hour in a moment. Something probably classified, and well, maybe classified, maybe total bull. Okay, I don't vouch for any of the following in any way whatsoever, except to bring it to you. The following was submitted by Dr. Joseph M. We will call him. I have his full name, but I'm not going to use it. It says, "Dear Art, I'm attaching a file that I thought you might find interesting and want to talk about, perhaps on your program." According to the file, this is a secret briefing from the CIA. It arrived on my doorstep in a plain Manila envelope with instructions that I should get it to the right people. Well, I'm honored, I think, to be considered a right person. There was no return address and postmarked Washington D.C. I don't know anybody located there, by the way. It looks genuine, but obviously is transcribed for easier reading. However, one or two of the title pages look to be from the original document. I suppose that was that the original was damaged somehow. I can't quite make heads or tails of it, but perhaps some of your listeners can. P.S. I guess this material may have come to me because, as a hobby, I sell unusual items on eBay, and someone thought I might be able to make use of it. I only have a few items up right now, but more are coming. And he gives his username. So, top secret UFOs, sensitive area, top secret background contacts, mission contact. Okay, so here's what it is. After a few top secret-looking type things, it could have been, frankly, you know, taken from virtually anywhere. This part certainly would be interesting if true. Q status only. Q status alert. Top eyes only. It says intelligence briefing, not to be released outside agencies, departments, executive, legislative, or judicial branches without proper internal authorization. It doesn't say anything about talk shows here, though. National talk shows, ain't it? Didn't see that. Let's see. This agency announces that the aging code has been permanently broken, making biological immortality a certainty. Please note that this is not a future event, and the data has been proven conclusively at this time through scientific testing. Clarification underline biological, physical immortality, or the problem of death and dying has been conquered permanently. The Human Genome Project, under the direction of several intelligence community agencies, Trine, Umbra, Sacred Jehovah, Majestic Zodiac, Spiritual Environment, and Media, has conquered mortal physical death. Now, there's a lot of reading here in a PDF file which I've made available to you on the website, but just let me read this part. Most importantly, the BI project-that would be biological immortality-has been completed. The completion of the project was a necessary step due to the amount of time it takes for interplanetary travel to outreaching star systems that have planets which can sustain life and have similar ecosystems to Earth. Given enough time, our technological advancements, under the direction of ETs-that's the direction of ETs-would have been sufficient for interplanetary travel without biological immortality. Due to the shortage of time, BI was an easier project to complete. With the information gleaned from the relatively new Human Genome Project. Now, if you find that tempting enough to want to read more, we have posted the entire document up on the website. That would be of course `coasttocoastam.com`. Oh, one more little email somebody sent me that no, a couple of things actually that I thought were very interesting.
 
-Sometimes the shortest, simplest comments really are the the most intriguing that a listener can make. Just short little stuff, and this was one that caught my attention, coming from Felix, someplace out there on Verizon. He says, "Hi, Art. Just a short comment. Maybe the crop circles in the UK are a warning message of the coming ice age to Europe." Huh? That's actually Felix from La Puente, California. Isn't that interesting? I mean, we've always wondered why the United Kingdom. Why? What would be so special about the United Kingdom with regard to crop circles? We know some, of course, are forged and fake and done by, you know, college students or whatever. But we also know some are not. And I just, you know, his comment, though short and sweet, caught me. I mean, here we are on the verge of the the current that keeps that part of Europe, warm, unusually warm, from either slowing or stopping, according to the latest science, and he hits me with this. Now that may have occurred to him after I read the, you know, the articles indicating what trouble we may be in with those currents. But still, in all, if you've ever wondered what the crop circles were so heavily concentrated in the UK for, well, there you go. Maybe they are the ones who need to be warned. And the following from Whitley Strieber's Unknown Country: What what will we do if ET contacts us? Now this runs counter to what I thought SETI had said to me in a most impassioned way so many times. The International Academy of Astronautics in Paris has a list of volunteer astronomers who are willing to help. In the U.S., an international agreement called the Declaration of Principles concerning activities following the detection of extraterrestrial intelligence, written by SETI, lays out the basic rules for contact. The scientists who sign the declaration must agree to keep the news about contact secret until the government has been alerted. Now you can read the the rest of that up on Whitley's site. But you see, I have interviewed time after time representatives of SETI on this very program, who have indicated indicated other things to me about what might be done if you know that the word would just be there right away. That saying they might, of course, you know they might let it go to the press, but that the word would instantly flash around the world. Well, maybe after the government got to peruse it, which is what I've always thought, and that's the first you know thing I've seen in print that would would back up what I always had as sort of a suspicion in that area.
+Sometimes the shortest, simplest comments really are the the most intriguing that a listener can make. Just short little stuff, and this was one that caught my attention, coming from Felix, someplace out there on Verizon. He says, "Hi, Art. Just a short comment. Maybe the crop circles in the UK are a warning message of the coming ice age to Europe." Huh? That's actually Felix from La Puente, California. Isn't that interesting? I mean, we've always wondered why the United Kingdom. Why? What would be so special about the United Kingdom with regard to crop circles? We know some, of course, are forged and fake and done by, you know, college students or whatever. But we also know some are not. And I just, you know, his comment, though short and sweet, caught me. I mean, here we are on the verge of the the current that keeps that part of Europe, warm, unusually warm, from either slowing or stopping, according to the latest science, and he hits me with this. Now that may have occurred to him after I read the, you know, the articles indicating what trouble we may be in with those currents. But still, in all, if you've ever wondered what the crop circles were so heavily concentrated in the UK for, well, there you go. Maybe they are the ones who need to be warned. And the following from Whitley Strieber's Unknown Country: What will we do if ET contacts us? Now this runs counter to what I thought SETI had said to me in a most impassioned way so many times. The International Academy of Astronautics in Paris has a list of volunteer astronomers who are willing to help. In the U.S., an international agreement called the Declaration of Principles concerning activities following the detection of extraterrestrial intelligence, written by SETI, lays out the basic rules for contact. The scientists who sign the declaration must agree to keep the news about contact secret until the government has been alerted. Now you can read the the rest of that up on Whitley's site. But you see, I have interviewed time after time representatives of SETI on this very program, who have indicated indicated other things to me about what might be done if you know that the word would just be there right away. That saying they might, of course, you know they might let it go to the press, but that the word would instantly flash around the world. Well, maybe after the government got to peruse it, which is what I've always thought, and that's the first you know thing I've seen in print that would would back up what I always had as sort of a suspicion in that area.
 
 And then this also this article from `unknowncountry.com`. This is extremely interesting. This will blow you away. So listen carefully. Suspicious fires break out in Italy. Fires have broken out in part of a Sicilian village, and no one can figure out what's causing them. It cannot be electricity because the power has been cut off. Now, despite this, check this out: washing machines, dishwashers, refrigerators, electric meters with cables have been spontaneously bursting into flame. A fire even started in a water pipe. There's no evidence of arson. Besides, how the hell do you light up a water pipe? In the Guardian, John Hooper quotes somebody's name that I can't even pronounce of the Italian Center for Electrotechnical Experimentation as saying he watched as an electrical wire lying on the floor that was not plugged into the mains inexplicably caught fire. The civil defense chief there says the fires and blast seem to come from a dispersion of electrical energy, but the origin of the presumed dispersion has yet to be determined. So, in other words, things are bursting into spontaneous flame. Good Lord, we really do live in a strange, unusual, and fascinating world, don't we? West of the Rockies, you're on the air. Hello.
 
@@ -45,7 +45,7 @@ Let her rip.
 A friend of mine, who I will simply call Miss Katie, works at a local Starbucks over here. And by the way, she loves Coast to Coast.
 
 [00:19:07] Art Bell:  
-Like a modern sort of a takes me back to Matt Matt Dillon or Matt. Something like that. Not quite Miss Katie Starbucks, you know. Yes. So anyway.
+Like a modern sort of a takes me back to Matt Dillon or Matt. Something like that. Not quite Miss Katie Starbucks, you know. Yes. So anyway.
 
 [00:19:19] Caller 1 (Seamus):  
 Anyway, where she works, they have a drive-through window that has a motion sensor that, when somebody drives up, it will open up the window. And she was closing up the store, and she saw what appeared to be a shadow being leaning up against a window.
@@ -54,7 +54,7 @@ Anyway, where she works, they have a drive-through window that has a motion sens
 Yes.
 
 [00:19:40] Caller 1 (Seamus):  
-Now, normally it takes a lot of activity, a lot of waving around, or a car driving up, you know, to to open up that window.
+Now, normally it takes a lot of activity, a lot of waving around, or a car driving up, you know, to open up that window.
 
 [00:19:49] Art Bell:  
 Now you see, but you see a shadow being. You wouldn't think would lean on anything.
@@ -83,7 +83,7 @@ Thought last night's program was very interesting. The concept that these shadow
 Well, from what little I know about quantum physics, that holds true.
 
 [00:20:36] Art Bell:  
-It it may indeed, and what a surprise that would be for the scientists. But then again, they're always getting surprised. All right, brother. Thanks for the update. I appreciate it.
+It may indeed, and what a surprise that would be for the scientists. But then again, they're always getting surprised. All right, brother. Thanks for the update. I appreciate it.
 
 [00:20:44] Caller 1 (Seamus):  
 Thank you, Art.
@@ -92,7 +92,7 @@ Thank you, Art.
 Right, leaning up against something-something you would think without a form, something that would only be a shadow-and here, by virtue of trawling through another universe or dimensional portal, just wouldn't lean up against anything. Wouldn't open a window, do any of the rest of that. All right, we're gonna break here at the bottom of the hour, and when we come back, 30 minutes of solid open lines. So ask yourself.
 
 [00:22:43] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [00:23:24] Art Bell:  
 From the high desert in the middle of the night. How you doing? Good morning. Soon the beginning of a new week. The timeline for midnight just screaming across the United States right now, and a new week is about to begin. Even here in the West, shortly. Stand by. Open lines as promised. Coming up immediately. All right. Now our own little human genome project begins. First time caller line, you are on the air.
@@ -116,7 +116,7 @@ All right. A couple weeks back, I believe you had a. By the way, it's Colonel Lu
 That's a big one, all right.
 
 [00:24:18] Caller 2 (Colonel Luna):  
-Yep, fifty-thousand-watt flamethrower. Mm-hmm. a couple weeks back, there you had a guest. I don't remember his name. You were talking about something about the weather conditions, and you were referencing your book, The Quickening, and
+Yep, 50,000-watt flamethrower. Mm-hmm. A couple weeks back, there you had a guest. I don't remember his name. You were talking about something about the weather conditions, and you were referencing your book, The Quickening, and
 
 [00:24:33] Art Bell:  
 Probably The Coming Global Superstorm, actually.
@@ -128,7 +128,7 @@ Right. And you had mentioned something about, I believe, or your guest about NAS
 Yes, sir.
 
 [00:24:56] Caller 2 (Colonel Luna):  
-And they have an article in here concerning the ozone. Apparently, there was a some research done in 1982 by Dr. Joe Farman and a team of British scientists in the Antarctic doing a survey, and they used the Nimbus Seven weather satellite, American weather satellite. And what happened was this guy, Dr. Farman's team, found there was a huge hole in the ozone, and when the Nimbus satellite tried to find it, there was no trace. Well, later on, it turns out NASA, and by the way, Dr. Farman published in Nature magazine his results. NASA re-examined the data with the Nimbus Seven, and they found the same hole. But their computers had been programmed to reject them as spurious before they even had a chance to see them.
+And they have an article in here concerning the ozone. Apparently, there was a some research done in 1982 by Dr. Joe Farman and a team of British scientists in the Antarctic doing a survey, and they used the Nimbus-7 weather satellite, American weather satellite. And what happened was this guy, Dr. Farman's team, found there was a huge hole in the ozone, and when the Nimbus satellite tried to find it, there was no trace. Well, later on, it turns out NASA, and by the way, Dr. Farman published in Nature magazine his results. NASA re-examined the data with the Nimbus-7, and they found the same hole. But their computers had been programmed to reject them as spurious before they even had a chance to see them.
 
 [00:25:55] Art Bell:  
 Their programs were now. Let's get this straight. It was programmed to reject the information about the ozone hole. Is that what you're saying?
@@ -137,7 +137,7 @@ Their programs were now. Let's get this straight. It was programmed to reject th
 That's basically verbatim from this article. And fortunately, the discarded data they kept it and retrieved it, and the observations were later confirmed by Dr. Farman's old instruments.
 
 [00:26:16] Art Bell:  
-Did you did you know that by law, in Australia, schoolchildren are required to wear protective hats coming and going from school because of the radiation.
+Did you know that by law, in Australia, schoolchildren are required to wear protective hats coming and going from school because of the radiation.
 
 [00:26:30] Caller 2 (Colonel Luna):  
 No, I didn't know that.
@@ -233,28 +233,28 @@ Yo, Michael, how you doing?
 Oh, I'm fine, thank you. Looking forward to tonight's interview because of the last time he was on, he was very provocative.
 
 [00:28:47] Art Bell:  
-I did not hear the the first interview, so we'll take it from ground zero. But yeah, I understand he's an incredibly provocative, and I I'm going to say it again, everybody. If you're sensitive and you're bothered by things like this, the man is a professed Luciferian. You're going to want to turn off the radio, right?
+I did not hear the first interview, so we'll take it from ground zero. But yeah, I understand he's an incredibly provocative, and I'm going to say it again, everybody. If you're sensitive and you're bothered by things like this, the man is a professed Luciferian. You're going to want to turn off the radio, right?
 
 [00:29:05] Caller 4 (Michael):  
-Well, I I wouldn't play that up too much.
+Well, I wouldn't play that up too much.
 
 [00:29:10] Art Bell:  
-Well, we're going to no. You know what? No, he's really mainly here as a remote viewer, but but you know that's an interesting aspect of the man. So
+Well, we're going to no. You know what? No, he's really mainly here as a remote viewer, but you know that's an interesting aspect of the man. So
 
 [00:29:22] Caller 4 (Michael):  
-Well, here's how here's how I read him. He strikes me as as a Christian fundamentalist.
+Well, here's how I read him. He strikes me as a Christian fundamentalist.
 
 [00:29:28] Art Bell:  
 Really,
 
 [00:29:29] Caller 4 (Michael):  
-In many ways, yeah. His his interpretive view of things. Most Christian fundamentalists have never even grasped the the biblical concept of Christ. I mean,
+In many ways, yeah. His interpretive view of things. Most Christian fundamentalists have never even grasped the biblical concept of Christ. I mean,
 
 [00:29:44] Art Bell:  
 Well, I'll ask him about that.
 
 [00:29:46] Caller 4 (Michael):  
-Wait, let me just let me just say the Greek the Greek translation from the Hebrew, the original Hebrew concept. Then the reason it was so controversial in Christ's day was a world-ruling king. That's what Messiah means.
+Wait, let me just say the Greek translation from the Hebrew, the original Hebrew concept. Then the reason it was so controversial in Christ's day was a world-ruling king. That's what Messiah means.
 
 [00:30:04] Art Bell:  
 All right,
@@ -263,7 +263,7 @@ All right,
 World ruling king.
 
 [00:30:05] Art Bell:  
-I've got one world government. Okay, one moral government. I know. Thank you. All right, we will ask about that. Whether he's actually a closet Christian and perhaps even a fundamentalist at that, I have a feeling that the answer probably will be no. But but I certainly will ask. West of the Rockies, you're on the air. Good morning.
+I've got one world government. Okay, one world government. I know. Thank you. All right, we will ask about that. Whether he's actually a closet Christian and perhaps even a fundamentalist at that, I have a feeling that the answer probably will be no. But I certainly will ask. West of the Rockies, you're on the air. Good morning.
 
 [00:30:27] Caller 5:  
 Hello, Art.
@@ -308,10 +308,10 @@ And whoa, I just heard something. Okay, and you're talking about SETI.
 Oh, SETI, yes.
 
 [00:30:48] Caller 5:  
-Yes, and how how they would.
+Yes, and how they would.
 
 [00:30:51] Art Bell:  
-Wasn't that interesting? I mean, whenever you interview anybody from SETI, they say, "Boy, the information be out just like that, right?"
+Wasn't that interesting? I mean, whenever you interview anybody from SETI, they say, "Boy, the information would be out just like that, right?"
 
 [00:30:56] Caller 5:  
 Yeah.
@@ -320,22 +320,22 @@ Yeah.
 But in this article, they say, "Yeah, just like that, right after the government gets it."
 
 [00:31:01] Caller 5:  
-Yeah, Popular Mechanics had an article on. I don't know if you had a chance to see that.
+Yeah, Popular Mechanics had an article on it. I don't know if you had a chance to see that.
 
 [00:31:05] Art Bell:  
 I just always suspected that anyway. I mean, gosh, you're going to run that by the government.
 
 [00:31:10] Caller 5:  
-Yeah, but it was really interesting. I was just calling to see if you had read that article. Talks about a lot about the plan they have when if we do get in contact with them and how they want to keep it from the the press at first.
+Yeah, but it was really interesting. I was just calling to see if you had read that article. Talks about a lot about the plan they have when if we do get in contact with them and how they want to keep it from the press at first.
 
 [00:31:25] Art Bell:  
 Yeah, and by the way, you know, I'm not altogether sure that that's wrong. I mean, that may be exactly the right way to handle it.
 
 [00:31:32] Caller 5:  
-Yeah, I agree. I kind of agree too. But but they had a test. What do you call it? They had a run test, a fake. I guess a fake one. But and right away, the New York Times caught on to it, and they were real surprised.
+Yeah, I agree. I kind of agree too. But they had a test. What do you call it? They had a run test, a fake. I guess a fake one. But and right away, the New York Times caught on to it, and they were real surprised.
 
 [00:31:47] Art Bell:  
-Oh, that okay. I know what you're talking about. That was the the contact they thought they had. They really did think they had an extraterrestrial contact. It turned out to be one of our own satellites, specifically, I believe, SOHO. But they thought they had the real McCoy for a little while there. They really did, and and they actually got a call from the New York Times, which I guess in some way disabused them of that notion. On the international line, you're on the air. Hi, where are you, please?
+Oh, that okay. I know what you're talking about. That was the contact they thought they had. They really did think they had an extraterrestrial contact. It turned out to be one of our own satellites, specifically, I believe, SOHO. But they thought they had the real McCoy for a little while there. They really did, and they actually got a call from the New York Times, which I guess in some way disabused them of that notion. On the international line, you're on the air. Hi, where are you, please?
 
 [00:32:15] Caller 6:  
 Hi, how you doing?
@@ -374,7 +374,7 @@ Yeah, I'm not sure what it is. I'm just trying to get some.
 Well, that's pretty much what it what it's called. I mean, when you're in contact with an entity and you are relaying information vocally or on paper, it's a kind of a channeled thing, I think.
 
 [00:33:10] Caller 6:  
-Yeah, and like I, I kind of like I've been working on it for a while, and like I've been calling it fourth dimension ink art translations. And like I've got like about 20 of them done. I've I've been trying to get some people to figure it out, and and I don't understand all of it. I just do them like I'm the medium, right? And I was I was hoping maybe you guys would have a way of understanding it more than I do, and like I've got a website, if you know, if that.
+Yeah, and like I, I kind of like I've been working on it for a while, and like I've been calling it fourth dimension ink art translations. And like I've got like about 20 of them done. I've been trying to get some people to figure it out, and I don't understand all of it. I just do them like I'm the medium, right? And I was hoping maybe you guys would have a way of understanding it more than I do, and like I've got a website, if you know, if that.
 
 [00:33:36] Art Bell:  
 No, I can't let you give it out on the air.
@@ -386,10 +386,10 @@ Right,
 But you can email me, send me to your site, and let me take a look, see.
 
 [00:33:44] Caller 6:  
-Sure thing. So yeah, if if if anyone has any ideas about such things,
+Sure thing. So yeah, if anyone has any ideas about such things,
 
 [00:33:50] Art Bell:  
-Email me, sir. My addresses are as follows, and this is for everybody. If you want to get hold of me, I am Art Bell. That's A R T B E L L at `mindspring.com` or `artbell@aol.com`, and that's just spelled all lowercase. A R T B E L L at `mindspring.com` or `aol.com`, and would love to hear from you on about any subject. First time caller line, you are on the air. Welcome to the program.
+Email me, sir. My addresses are as follows, and this is for everybody. If you want to get hold of me, I am Art Bell. That's A-R-T-B-E-L-L at `mindspring.com` or `artbell@aol.com`, and that's just spelled all lowercase. A-R-T-B-E-L-L at `mindspring.com` or `aol.com`, and would love to hear from you on about any subject. First time caller line, you are on the air. Welcome to the program.
 
 [00:34:24] Caller 7 (Abby):  
 Hi, Art. How are you?
@@ -422,7 +422,7 @@ I'm organizing.
 You're the organizer.
 
 [00:35:02] Caller 7 (Abby):  
-I'm one of the organizers. I'm an old friend of the the the departed Abbie Hoffman.
+I'm one of the organizers. I'm an old friend of the departed Abbie Hoffman.
 
 [00:35:09] Art Bell:  
 Are you really?
@@ -464,13 +464,13 @@ Yeah.
 Yes.
 
 [00:37:12] Caller 8:  
-Now, how can I get my hands on the Father Malachi without a whole interview?
+Now, how can I get my hands on the Father Malachi whole interview?
 
 [00:37:19] Art Bell:  
 All right. Well, I'm not totally familiar with the deal, but I think that when you subscribe to After Dark, or at least that was a promo we were running for a while. I don't know what the current status is. You get CDs of the Father Martin interviews. I don't know if that's still going on or not. To be honest.
 
 [00:37:36] Caller 8:  
-Okay, I'll check on the website early tonight, and they had that whole promotion thing. I was wondering about that.
+Okay, I was checking on the website earlier tonight, and they had that whole promotion thing. I was wondering about that.
 
 [00:37:41] Art Bell:  
 They're totally worth hearing. I mean, those are gems that should be sort of kept forever.
@@ -491,13 +491,13 @@ Oh, it's been a few years now, sir, and I remember and always will getting the c
 Because of the movie The Exorcist.
 
 [00:38:14] Art Bell:  
-Quite a bit of controversy about that in quotes accident.
+Quite a bit of controversy about that, in quotes, accident.
 
 [00:38:19] Caller 8:  
 Right.
 
 [00:38:21] Art Bell:  
-But the man, there's there's no other man in the world like him right now that I'm aware of. No other. And you really should hear those interviews by hook or crook. Get your hands on one of those CDs. East of the Rockies, you're on the air. Hi.
+But the man, there's no other man in the world like him right now that I'm aware of. No other. And you really should hear those interviews by hook or crook. Get your hands on one of those CDs. East of the Rockies, you're on the air. Hi.
 
 [00:38:38] Caller 9:  
 Hello.
@@ -542,7 +542,7 @@ Okay, my prediction.
 Yeah.
 
 [00:39:55] Caller 9:  
-I've been doing this about 12 years. My prediction is this: between the bird flu, possibility of blackouts, like the global superstorm that you guys have been talking about, I am telling you now that it starts tomorrow, it lasts for 18 days, and it's over March 5th. It is five planets that intersected 13 degrees. It's statistically highly improbable. If you'll go on the internet and just do a basic search, you will come up with a whole. You will be able to basically verify what I'm saying.
+I've been doing this about 12 years. My prediction is this: between the bird flu, possibility of blackouts, like the global superstorm that you guys have been talking about, I am telling you now that it starts tomorrow, it lasts for 18 days, and it's over March 5th. It is five planets that intersect at 13 degrees. It's statistically highly improbable. If you'll go on the internet and just do a basic search, you will come up with a whole. You will be able to basically verify what I'm saying.
 
 [00:40:30] Art Bell:  
 All right. So
@@ -620,13 +620,13 @@ I think we're wired for it. And I think what they've done is, I think they've br
 All right. Thanks, and have a good night. We're going to take a break and be back with Aaron Donahue. This is a warning. Might want to get out of the way of this one.
 
 [00:44:10] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:44:52] Art Bell:  
 First-class warning. Here it comes, right at the beginning of the program. What you're about to hear is going to be extremely controversial. It may be disturbing. Aaron Donahue is a self-professed Luciferian. So if you're going to be injured in any way at all by hearing material of this sort, you know, go listen to an oldies station somewhere or something. Get the children out of the room. This is adult material at an adult time of night. Aaron Aaron Donahue is a natural-born psychic, born into a family of psychics. As a remote viewer trained by Ed Dames, he is an expert within the field of non-historical data. To prepare for this, he spent three years in total seclusion remote viewing pi. As a consequence thereof, he has developed the ability to accurately remote view numbers, a skill that has allowed him to successfully and consistently win the lottery. That's pretty cool. I've had a million emails. Wow, if they can do that, and why don't they win the lottery?
 
 [00:46:06] Art Bell:  
-Well, he does. His current groundbreaking work is focused upon the study and manipulation of particular numerical trends within specific world markets. Aaron is a certified remote viewing instructor who has recently appeared on TV Asahi in Japan, the Sci-Fi Channel in Search of series. He will also be appearing briefly within the new movie *Suspect Zero*, starring Sir Ben Kingsley, Aaron Eckhart, and Carrie-Anne Moss of *The Matrix*. So, in a moment, prepare for the controversial. Prepare for a man that Ed Dames actually, you know, the the rumor was out there. Ed Dames fired him, fired him. But on the other hand, Ed Dames called me before tonight's program with Aaron and said, "Hey, Art, you're gonna have a good program." So, coming up, we'll see. I had a lot of emails prior to this program tonight saying you can't have Aaron on, you can't have this Donahue guy on, you can't do it. And of course, that has the exact opposite effect on me. It always does. So here is Aaron Donahue. Hey, Aaron.
+Well, he does. His current groundbreaking work is focused upon the study and manipulation of particular numerical trends within specific world markets. Aaron is a certified remote viewing instructor who has recently appeared on TV Asahi in Japan, the Sci-Fi Channel in Search of series. He will also be appearing briefly within the new movie *Suspect Zero*, starring Sir Ben Kingsley, Aaron Eckhart, and Carrie-Anne Moss of *The Matrix*. So, in a moment, prepare for the controversial. Prepare for a man that Ed Dames actually, you know, the rumor was out there. Ed Dames fired him, fired him. But on the other hand, Ed Dames called me before tonight's program with Aaron and said, "Hey, Art, you're gonna have a good program." So, coming up, we'll see. I had a lot of emails prior to this program tonight saying you can't have Aaron on, you can't have this Donahue guy on, you can't do it. And of course, that has the exact opposite effect on me. It always does. So here is Aaron Donahue. Hey, Aaron.
 
 [00:47:36] Aaron C. Donahue:  
 Hello, Art. Hi. It's an honor to be with you tonight.
@@ -653,19 +653,19 @@ Yeah, and that's fine. I'm a Luciferian.
 By the way, someone called in the last hour and said, "You know, this Donahue guy’s probably a closet Christian, actually a fundamentalist."
 
 [00:48:56] Aaron C. Donahue:  
-I know Hebrew. I know the Hebrew Bible very well, and there's some things there to appreciate, but the Bible is full of holes. And and I don't want to be here to berate or to belittle or to make fun of someone else's religion. I want to expose the truth concerning the entire matter, its history, and so on. We don't have enough time during the show to do this in sound bites, but I can skim over the surface. But back to Ed Dames. I want to say this of him: he is, without a single doubt, the greatest remote viewing instructor living today.
+I know Hebrew. I know the Hebrew Bible very well, and there's some things there to appreciate, but the Bible is full of holes. And I don't want to be here to berate or to belittle or to make fun of someone else's religion. I want to expose the truth concerning the entire matter, its history, and so on. We don't have enough time during the show to do this in sound bites, but I can skim over the surface. But back to Ed Dames. I want to say this of him: he is, without a single doubt, the greatest remote viewing instructor living today.
 
 [00:49:33] Art Bell:  
-Do you know you actually sound somewhat like him? Your your speech pattern is is very reminiscent. Very reminiscent. So he must have been very influential. Yes.
+Do you know you actually sound somewhat like him? Your speech pattern is very reminiscent. Very reminiscent. So he must have been very influential. Yes.
 
 [00:49:43] Aaron C. Donahue:  
-Yes, he is. And he's like I say, one of the greatest. I I feel he is the greatest remote viewing instructor living today. This man knows more about remote viewing than anybody. Period.
+Yes, he is. And he's like I say, one of the greatest. I feel he is the greatest remote viewing instructor living today. This man knows more about remote viewing than anybody. Period.
 
 [00:49:56] Art Bell:  
 He actually really had. What he said about you is, you're going to have a good show. He's going to be good. So he's. I don't know. He's still got some. I guess he's got some warm feelings somewhere for you.
 
 [00:50:09] Aaron C. Donahue:  
-He's a great fellow. I I don't have anything against Ed Dames. There there are many rumors out there, and they're derived from this this sort of dichotomous thing between Christianity and the Luciferian.
+He's a great fellow. I don't have anything against Ed Dames. There are many rumors out there, and they're derived from this sort of dichotomous thing between Christianity and the Luciferian.
 
 [00:50:23] Art Bell:  
 So it's a religious difference.
@@ -710,7 +710,7 @@ No, I have not.
 Very interesting, because here's a fellow that takes Hydergine to increase his IQ, his intelligence, and he.
 
 [00:52:56] Art Bell:  
-What what is Hydergine?
+What is Hydergine?
 
 [00:52:57] Aaron C. Donahue:  
 Hydergine is a nerve growth factor. It mimics a nerve growth factor, and it actually is an antioxidant that crosses the brain blood barrier. And according to the neuroendocrine theory of aging, this particular drug will halt aging in the brain. And this is in part the reason why I'm not aging normally. I'm at least 15 years younger than I should be, and because I take very good care of my brain.
@@ -740,7 +740,7 @@ The French case studies in the 80s had demonstrated that.
 All right. Can I take you to a lesser thing before we jump in, because I want to understand about the numbers and how you know what they mean? But it says here that you have won the lottery, and over the years, with regard to remote viewers, I've always had these emails. Well, if they can do it, well, let them go win a lottery. You know, that'll prove it to us. And you really won?
 
 [00:54:33] Aaron C. Donahue:  
-Yes, I have, and I make my living. I I don't work. I'm retired. I make my living remote viewing lottery.
+Yes, I have, and I make my living. I don't work. I'm retired. I make my living remote viewing lottery.
 
 [00:54:39] Art Bell:  
 Really?
@@ -764,7 +764,7 @@ Yes, I am.
 Okay, so let's see if you can explain to me in a way I'll understand how you convert these numbers to meaning.
 
 [00:55:17] Aaron C. Donahue:  
-First of all, it's very, very difficult for a psychic for anyone to see a number under any conditions. Under any condition, it's very, very difficult. It's the most difficult target there is in all of remote viewing to see a number. You can't see letters. You can't see numbers. It's very, very difficult. And if you do, imagination invariably gets in the way. This is this is the next rung in the ladder. I have found a way to calibrate where you are in time using this formula. And when I do that, I can use this as a template for accessing anything from letters. You can take an old ancient Hebrew text, and if you don't know anything about Hebrew, you can you can translate that to the best you can. You need to do it within context into English. See, or you can use Sanskrit and so on. You can use this technique to look at numbers before they are conceived, which is amazing. It proves that we can see the future. It's undeniable proof, and I can do it with lottery, and I can do it consistently. It's very, very difficult work, and we're we're pioneers here. We're on the forefront of this psychological and spiritual evolution, and there's going to be a rung higher than the practical application and non-historical data.
+First of all, it's very, very difficult for a psychic for anyone to see a number under any conditions. Under any condition, it's very, very difficult. It's the most difficult target there is in all of remote viewing to see a number. You can't see letters. You can't see numbers. It's very, very difficult. And if you do, imagination invariably gets in the way. This is the next rung in the ladder. I have found a way to calibrate where you are in time using this formula. And when I do that, I can use this as a template for accessing anything from letters. You can take an old ancient Hebrew text, and if you don't know anything about Hebrew, you can translate that to the best you can. You need to do it within context into English. See, or you can use Sanskrit and so on. You can use this technique to look at numbers before they are conceived, which is amazing. It proves that we can see the future. It's undeniable proof, and I can do it with lottery, and I can do it consistently. It's very, very difficult work, and we're pioneers here. We're on the forefront of this psychological and spiritual evolution, and there's going to be a rung higher than the practical application and non-historical data.
 
 [00:56:35] Art Bell:  
 Well, if you have found a way to discern numbers in remote viewing, then you're over one of the toughest blocks in remote viewing, which is identifying where a scene event may occur in time. The time part of it has always been the toughest.
@@ -790,11 +790,8 @@ All right.
 [00:57:32] Aaron C. Donahue:  
 Back in 1985 to 1986. This is a number in time that relates to. It's easier to go back in time because things are fixed. It's called historical data.
 
-[00:57:43] Art Bell:  
-I
-
 [00:57:43] Aaron C. Donahue:  
-Can get social security numbers, anything like that, anything back in time, anything that exists now, is very easy to to get with these numbers, license plates, you name it. But if we go back in time, if you cue up or you what I call a search, the time in which the totality of the carrying capacity of the earth with respect to human, the human carrying capacity of the earth was breached, completely breached as of 1985 to 1986. This was critical mass for irreversible damage to our ecosystem.
+I can get Social Security numbers, anything like that, anything back in time, anything that exists now, is very easy to get with these numbers, license plates, you name it. But if we go back in time, if you cue up or you what I call a search, the time in which the totality of the carrying capacity of the earth with respect to human, the human carrying capacity of the earth was breached, completely breached as of 1985 to 1986. This was critical mass for irreversible damage to our ecosystem.
 
 [00:58:19] Art Bell:  
 In other words, that's when person one past the limit was born.
@@ -821,7 +818,7 @@ Yes,
 And it's a very serious matter. And actually, I agree with the policies of the United States to protect the interest of our own country. We have an indefeasible right to survive, and the number one threat to the existence of the United States in the future is not terrorism. It's oil, it's energy. We are in an energy crisis, and we're running out of oil. We're now sliding down the curve. We'll know exactly when that point of the downward slide on the curve, where prices of oil increase, and
 
 [01:00:14] Art Bell:  
-Well, have you heard the the projections, Aaron, that are tossed about with regard to the amount of oil we have left? I mean, a lot of times you'll hear scientists say, at present levels of usage and projected increases in 35 to 40 years, the last drop effectively has been drawn. You know that kind of thing.
+Well, have you heard the projections, Aaron, that are tossed about with regard to the amount of oil we have left? I mean, a lot of times you'll hear scientists say, at present levels of usage and projected increases in 35 to 40 years, the last drop effectively has been drawn. You know that kind of thing.
 
 [01:00:35] Aaron C. Donahue:  
 Yes, that will never happen. There always be new opportunities for oil that we haven't discovered. We know we have everything basically mapped, some areas are so expensive and so time-consuming to explore and to extract the oil.
@@ -845,19 +842,19 @@ Well, thanks for the plug. But the recent news, you know, from Woods Hole and ot
 Yes, and it is slowing down. Our winters are getting colder, and eventually we're going to have an ice age. That's so true. Europe and the United States will freeze over in its northern regions. You're going to have a permanent winter when that happens. And when does the light switch go on? Not until critical mass of awareness concerning the matter and media gets on board with us. Right now, we're in a state of collective denial, and denial is one of the seven stages of death. There was a time, Art, when, during the time of Ur, Iraq, the cradle civilization which we bombed recently did a bad thing to our psyche. Ur was the place where Abraham had existed, and they had stripped their resources to the point where Ur was destroyed. They had to leave Ur. This is the story of Abraham leaving Ur, which is now called Iraq today. It was once lush forest, and that they couldn't farm anymore. They could they had no more water. They had to leave Ur. It was an ecological disaster. In those days, you could leave for another area of Earth that was still alive and vibrant, and could supply nourishment to a human being. A life support system for that human being was everywhere, so you could destroy a local area and then move on.
 
 [01:03:50] Art Bell:  
-Yeah, those days are gone. And you said it yourself that there was one human too many. And what year was it? Nineteen eighty.
+Yeah, those days are gone. And you said it yourself that there was one human too many. And what year was it? 1980.
 
 [01:03:58] Aaron C. Donahue:  
-Nineteen eighty-five to nineteen eighty-six.
+1985 to 1986.
 
 [01:04:00] Art Bell:  
-Yeah, right in there somewhere. All right, Aaron Donahue, hold on. But somewhere between eighty-five and eighty-six, there was one more human born than the Earth could bear. And Aaron says that's when. Well, that's when the Earth began to die. I don't know. See how that one rests with your psyche. Does it seem like that could be possible? From the High Desert, I'm Art Bell, and this is Coast to Coast AM.
+Yeah, right in there somewhere. All right, Aaron Donahue, hold on. But somewhere between '85 and '86, there was one more human born than the Earth could bear. And Aaron says that's when. Well, that's when the Earth began to die. I don't know. See how that one rests with your psyche. Does it seem like that could be possible? From the High Desert, I'm Art Bell, and this is Coast to Coast AM.
 
 [01:06:05] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:06:45] Art Bell:  
-David in Santee, California. No, that was sweat pouring off his forehead. His fingers trembling. asks that. Hey, Art, can Aaron view the numbers needed to register a Windows XP CD that I bought at a swap meet for one dollar? It had no documentation or install numbers. I don't know. Observation, Aaron. In a lot of ways, you're like Ed Dames in the sense that you are obviously using some pretty dark, looking at some pretty dark targets. Now, the observation is that if you really have moved a step up and you're able to discern dates through numbers, then you have an awful lot. You could still be working with and enhancing the work of Ed Dames, joining forces with him. It seems to me you're both near or close to the same page.
+David in Santee, California. No, that was sweat pouring off his forehead. His fingers trembling, asks that. Hey, Art, can Aaron view the numbers needed to register a Windows XP CD that I bought at a swap meet for $1? It had no documentation or install numbers. I don't know. Observation, Aaron. In a lot of ways, you're like Ed Dames in the sense that you are obviously using some pretty dark, looking at some pretty dark targets. Now, the observation is that if you really have moved a step up and you're able to discern dates through numbers, then you have an awful lot. You could still be working with and enhancing the work of Ed Dames, joining forces with him. It seems to me you're both near or close to the same page.
 
 [01:08:05] Aaron C. Donahue:  
 Absolutely, and I've never been opposed to working with him again. He's just a marvelous person to work with. He's very analytical. He's very smart, and like I say, he knows more about remote viewing than anybody on the planet. So,
@@ -869,16 +866,16 @@ Well, with your ability to nail down the timelines, the most problematic thing w
 Yes. Well, here we are at the fulcrum, 2004. Everybody wants to know, and I've this has been viewed back in October, as promised, and President Bush is going to be reelected. And this fulcrum in 2004, this is where everything changes, and it's not just because we're here now. That's irony, but what we're talking about is that we have to make some decisions. There are highly probable futures, and Nostradamus put his predictions out there. Why? Because they presented us ethically an opportunity to change. This is why I look at dark things. As a psychic, I don't tell people good things very often because I don't want these people to change. I want these people to recognize the bad things so they can avoid them.
 
 [01:09:29] Art Bell:  
-So these these bad things are not absolutely inevitable, and the future is to some degree malleable.
+So these bad things are not absolutely inevitable, and the future is to some degree malleable.
 
 [01:09:36] Aaron C. Donahue:  
 That is correct, but there are some futures which were fixed long ago. For example, the carrying capacity of Earth was breached. We are dying. We're a dying race of beings on a dying planet, and everybody can feel it, on some level. This is the thing that's foreboding in everyone. You can see it in their eyes. I can feel it in the spirit of a human when I walk by them. They're very sad and they're troubled. Prozac sales are skyrocketing.
 
 [01:10:03] Art Bell:  
-Yeah, I don't disagree with any of that. I think that people have a certain foreboding feeling that's part of our natural instinctual process, just as other animals have it. We we do too. We can feel when something is askew.
+Yeah, I don't disagree with any of that. I think that people have a certain foreboding feeling that's part of our natural instinctual process, just as other animals have it. We do too. We can feel when something is askew.
 
 [01:10:19] Aaron C. Donahue:  
-There are seventy-two primal fears, and now we're reaching the higher. We're getting into other frequencies of these fears, and yes, this is cellular information we're accessing. Fear is a great teacher. He's a great revealer. We need to face our fears, not run from them or create systems of information that deal with them indirectly. We need to face our fears directly. And my work is probably one of the most fearful. This is the most fearful position you can have. Dealing directly with Lucifer is quite a frightful thing, indeed. And that's I'm saying that. And I've been with Lucifer my whole life.
+There are 72 primal fears, and now we're reaching the higher. We're getting into other frequencies of these fears, and yes, this is cellular information we're accessing. Fear is a great teacher. He's a great revealer. We need to face our fears, not run from them or create systems of information that deal with them indirectly. We need to face our fears directly. And my work is probably one of the most fearful. This is the most fearful position you can have. Dealing directly with Lucifer is quite a frightful thing, indeed. And that's I'm saying that. And I've been with Lucifer my whole life.
 
 [01:10:55] Art Bell:  
 In the same sense, no doubt that others would say they fear God.
@@ -890,7 +887,7 @@ I would say God-fearing, right? Isn't that the phrase?
 I would say my definition of God would be the highest of information systems, and we fear that which we can never understand. And this is something so beyond our collective intelligence, I can't possibly begin to understand it. Therefore, in that sense, yeah, it's scary.
 
 [01:11:22] Art Bell:  
-Or one could take it the other way, and and of course, you know, Lucifer has a sort of a general rep out there, right? And so you could take it that you're in fear of that force of evil as it's perceived by most people.
+Or one could take it the other way, and of course, you know, Lucifer has a sort of a general rep out there, right? And so you could take it that you're in fear of that force of evil as it's perceived by most people.
 
 [01:11:38] Aaron C. Donahue:  
 No, I I don't fear evil. Evil is something that humans create. It's not real. This dichotomy between good and evil is something that we create every day. When when a human being abuses a child or exploits it, that's evil.
@@ -920,7 +917,7 @@ Yeah.
 Why does it not leave monuments? What's the difference between a human being and a dolphin in terms of intelligence? A great difference. What's difference between us and a dolphin? We have the power to destroy our environment. A dolphin is bound by the rules of nature. It is of the spirit earth. We have a soul. The dolphin does not. The dolphin is the soul. It's part of the soul generation process. And when we kill the earth, we destroy our ability to transmit the light of the soul, which in essence is the same vibrational state of our father, the creator, Lucifer. Lucifer represents the ultimate fear. Lucifer stimulates us through fear. Fear is a great teacher.
 
 [01:14:07] Art Bell:  
-On on what basis do you? I I I just don't understand how you revere Lucifer as our creator. How you?
+On what basis do you? I just don't understand how you revere Lucifer as our creator. How you?
 
 [01:14:17] Aaron C. Donahue:  
 This was remote viewed, and this was. I grew up as as an occult. As someone who's been in the occult all his life, and so I I understand a bit more about this entity through visions as a child. For example, on my website at ummo.cc, you can click on the brown world being.
@@ -938,7 +935,7 @@ Yes, that would be natural if you had a natural psychic ability. Until you learn
 Yes, and I you know I can see color. I can hear it at the same time. The frequencies of color, I can hear them, and so the senses are combined in many ways. And so, assuming that other children are like this, you don't know any different, but you feel different and you're treated differently. It's difficult to reflect upon society when your your brain's wired completely differently, and then you're born you know with higher IQ, that just compounds the problem. So what I did as a childhood is I shut up, didn't say a word, self-preservation, didn't talk to anybody, and I kept this a secret for many, many years. But I had an intimate relationship with Lucifer my entire life. This thing has always been by my side, and I didn't understand it until Ed Dames. I remote viewed it over and over and over again, and I have come to learn through countless sessions that this thing is an alien. It is an extraterrestrial that was involved with the genetic manipulation of the human being from a primate.
 
 [01:16:32] Art Bell:  
-You're saying that Lucifer, as as we know Lucifer, is an alien being who is responsible for our creation.
+You're saying that Lucifer, as we know Lucifer, is an alien being who is responsible for our creation.
 
 [01:16:41] Aaron C. Donahue:  
 That's correct. It is our father, and the Earth, as we evolve from the primordial soup, is our mother. So we can make we can turn this into some kind of mythology for us. And again, mythology is very good. We learn from this. But the Lucifer is a real thing. It's an entity, and it had technology, and it converted us. It manipulated our DNA from the primate to what we are now. And you know, in the old Hebrew, Lilith, which was the first wife of Adam, is described as an is a hairy one, or an ape. Eve was described as the one without hair, so that that's very interesting. And if there are cross-cultural stories that show this as well, so it's not just in the Old Hebrew. Very interesting, and the Kabbalah, the Tree of Life, of course, was the knowledge of life and death and so on. And this has a lot to do with Luciferian knowledge or the entity that is guiding us or trying to. Now there is a war in heaven, so to speak. There are those who oppose Lucifer, the angelic influences that created the four great religions to turn mankind against itself. And here we see this in the Middle East. We see the Christian against the Muslim. I want to unite all the religions under one thing: science and spiritual truth. And it can be done. You're going to have to come up on the next rung of the ladder beyond the practical application, non-historical data, which the acronym is PAN, short for panic, or the PANIB, as you know. So there is another rung, and you're going to have to come into that other rung of truth. There are four levels of truth. Most remote viewers can only access the first level of truth. A lot of garbage in there. You might you might be looking for, you know, in the first level of truth, a typical remote viewer might look for, say, a missing girl in a sacred Indian burial mound. You know what I mean.
@@ -959,7 +956,7 @@ That's correct. The angels are the enemy of mankind. We've been conditioned to b
 I'm having a hard time getting everything backwards. So the angels created the religions, so we would all tear each other to pieces.
 
 [01:19:23] Aaron C. Donahue:  
-We're being we're being programmed to go extinct. We have a belief system in Armageddon, and because we believe in something, we can create it.
+We're being programmed to go extinct. We have a belief system in Armageddon, and because we believe in something, we can create it.
 
 [01:19:34] Art Bell:  
 That's true. That's true. We do believe in Armageddon, don't we?
@@ -971,7 +968,7 @@ We have a faith-based system in Washington that believes in Armageddon. And back
 Yes.
 
 [01:19:43] Aaron C. Donahue:  
-What are we going to do? What What is our choice? Because if we choose an administration that believes in Armageddon in the face of a collapsing ecosystem, and an oil crisis, we're, you know, it doesn't take a psychic to know the outcome of that. You're going to have a global nuclear exchange, fighting over dwindling natural resources and existence.
+What are we going to do? What is our choice? Because if we choose an administration that believes in Armageddon in the face of a collapsing ecosystem, and an oil crisis, we're, you know, it doesn't take a psychic to know the outcome of that. You're going to have a global nuclear exchange, fighting over dwindling natural resources and existence.
 
 [01:20:07] Art Bell:  
 Well, since we're so far over limit on the number of human beings who can be here on Earth, perhaps that's a self-resolving problem.
@@ -980,7 +977,7 @@ Well, since we're so far over limit on the number of human beings who can be her
 You know why it isn't? Because the Earth ecosystem is in such a bad-it's in such a bad state right now. A nuclear war would shorten our ability. We'll definitely will be extinct. As it is in the future, we're heading towards human extinction. But we want to prolong the time in which we become extinct.
 
 [01:20:42] Art Bell:  
-So, so we are headed for for the end. I mean, complete extinction. All humans gone.
+So, so we are headed for the end. I mean, complete extinction. All humans gone.
 
 [01:20:48] Aaron C. Donahue:  
 Gone. The human being is on a pathway of extinction now, and there's no way to turn around. We're not smart enough to fix this.
@@ -1028,7 +1025,7 @@ To conserve energy, and all of nature does it. We we develop a third sex. No kid
 Wait a minute. We develop a third sex.
 
 [01:23:22] Aaron C. Donahue:  
-Yes. So there's no more dichotomy between the sexes or ideas and so on. It's a hellish environment, and they're begging to die. And I have access to what looks like a woman in a blue dress, and she says two things, Art, and you can remote view it. I have the cueing. She says two things. She says two zero two five, and I didn't discover until recently what that meant. And she says, kill us.
+Yes. So there's no more dichotomy between the sexes or ideas and so on. It's a hellish environment, and they're begging to die. And I have access to what looks like a woman in a blue dress, and she says two things, Art, and you can remote view it. I have the cueing. She says two things. She says 2025, and I didn't discover until recently what that meant. And she says, kill us.
 
 [01:23:51] Art Bell:  
 Kill us.
@@ -1043,7 +1040,7 @@ This is pretty rough stuff, Aaron.
 Oh yeah, it's better to become nothing. It's better to step into the infinite and become extinct than to eternally exist in this computer matrix.
 
 [01:24:16] Art Bell:  
-Well, there are indications. I mean, I I have interviewed scientists who are actually experimenting on themselves, implanting chips in their bodies already. I mean, it has begun.
+Well, there are indications. I mean, I have interviewed scientists who are actually experimenting on themselves, implanting chips in their bodies already. I mean, it has begun.
 
 [01:24:29] Aaron C. Donahue:  
 Oh, you haven't even heard.
@@ -1058,13 +1055,13 @@ Absolutely.
 Oh, all of that. I mean, all of that is being talked about right now.
 
 [01:24:45] Aaron C. Donahue:  
-It's a it's a part of a future that you can view. I got the Q numbers for it, and I can give you a blind target, and you'll get the same thing I have, and it's scary stuff, and it gets worse. There's there's more.
+It's a part of a future that you can view. I got the Q numbers for it, and I can give you a blind target, and you'll get the same thing I have, and it's scary stuff, and it gets worse. There's more.
 
 [01:24:58] Art Bell:  
-Aaron, I I have intentionally avoided remote viewing. I'm one of those people who, with regard to the kinds of things you're talking about, doesn't know, and so then I suppose I should ask myself, then, what am I sitting here doing, interviewing you? But anyway, great to have you here. Hold on, we're at the top of the hour. Aaron Donahue, one of Major Ed Dames’s students, is here, and you can definitely tell he's one of Major Ed Dames’s students, can't you?
+Aaron, I have intentionally avoided remote viewing. I'm one of those people who, with regard to the kinds of things you're talking about, doesn't know, and so then I suppose I should ask myself, then, what am I sitting here doing, interviewing you? But anyway, great to have you here. Hold on, we're at the top of the hour. Aaron Donahue, one of Major Ed Dames’s students, is here, and you can definitely tell he's one of Major Ed Dames’s students, can't you?
 
 [01:27:41] Ross Mitchell:  
-Talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:28:22] Art Bell:  
 My guest is Aaron Donahue, and you know Ed has said a few times that there's a point past which he can't see. He can't see a thing. And I wonder if Aaron's looked at that, and maybe that's what we're talking about right now.
@@ -1097,7 +1094,7 @@ No, I don't blame the angels. Don't do that sort of thing. No, in fact, demons d
 Oh,
 
 [01:31:23] Aaron C. Donahue:  
-That's that's a load of you know that's just not true.
+That's a load of you know that's just not true.
 
 [01:31:26] Art Bell:  
 Okay.
@@ -1112,13 +1109,13 @@ So simply, the pending pressure of this extinction is going to bring on more and
 The purpose of yes, it will, and the purpose of this dichotomy between the angels and demons is for was supposed to be for our evolution. Lucifer's purpose was to impede the path of man in such a way that man could evolve. Something went wrong. We made some bad choices. It's all about the human being and what we choose, and we can't go back now. So right now, we're going to have to choose to remove the holy guardian angel and accept the demonic realms as our highest probability, something that can provide for the human race, the highest probability of existence in the future for our children. We've got to disrupt this balance between the two now. So I'm calling for people to get rid to trash their HGAs and to accept the demonic realms of knowledge and direction, because it's all we have left on a dying planet. It's the only chance our children have of surviving the future. And this hooey we hear about demons making you do something. Humans make that choice. They choose to be evil. They create the evil. You can't blame it on the spirit realms because they they don't move your arms and legs. We do that.
 
 [01:32:59] Art Bell:  
-You know, I mean, what you say is going to be, you know, when you say it that we something like we must accept the the darker, you know, the demonic. You're just driving people crazy out there, but but the rest of what you say makes so damn much sense.
+You know, I mean, what you say is going to be, you know, when you say it that we something like we must accept the darker, you know, the demonic. You're just driving people crazy out there, but the rest of what you say makes so damn much sense.
 
 [01:33:17] Aaron C. Donahue:  
-I know it, and it I can I go further. Wait till I start talking about the the benefits of a one world order and six six six and what it means.
+I know it, and it I can I go further. Wait till I start talking about the benefits of a one world order and 666 and what it means.
 
 [01:33:26] Art Bell:  
-Let's take a a couple of things that I want to cover before we dive into that river. Okay. For example, Mars. You you apparently have something to say about Mars. Now, we've got the rovers up there doing their thing, looking at rocks, and they seeing anything up there other than rocks?
+Let's take a couple of things that I want to cover before we dive into that river. Okay. For example, Mars. You apparently have something to say about Mars. Now, we've got the rovers up there doing their thing, looking at rocks, and they seeing anything up there other than rocks?
 
 [01:33:50] Aaron C. Donahue:  
 Yes, they are, and I have an announcement to make. We're going to discover if we continue to study Mars.
@@ -1151,10 +1148,10 @@ No Planet X whatsoever. I've looked at it from number of times. Does not exist. 
 There are many who will Fast Blast an email. Oh, baloney! There's tons of empty space out there. This planet can it can support billions more people. Don't worry about it. A lot of those.
 
 [01:36:26] Aaron C. Donahue:  
-It's amazing, isn't it? And and I'm not I'm not trying to say that they're they're less anyway. What I'm trying to say is they need to to study a little more. They need to study more about our ecosystem. I find it interesting that we're learning more about say Mars than we are about crustacean in the bottom of the ocean. And we need to, you know, we need to pay attention to our own planet because you know when this theater closes, there's no place left to go. You can't colonize Mars; it's got a different gravitational field. Sperm cannot-its motility cannot cannot function properly in a different gravitational field. We've evolved to be here. We need to take care of our planet. We need to tend our garden now, and it's desperate. It's abs-it's an absolute desperate thing. It's a no-brainer.
+It's amazing, isn't it? And I'm not trying to say that they're less anyway. What I'm trying to say is they need to study a little more. They need to study more about our ecosystem. I find it interesting that we're learning more about say Mars than we are about crustacean in the bottom of the ocean. And we need to, you know, we need to pay attention to our own planet because you know when this theater closes, there's no place left to go. You can't colonize Mars; it's got a different gravitational field. Sperm cannot-its motility cannot function properly in a different gravitational field. We've evolved to be here. We need to take care of our planet. We need to tend our garden now, and it's desperate. It's abs-it's an absolute desperate thing. It's a no-brainer.
 
 [01:37:13] Art Bell:  
-All right, where is the hope? In other words, if if this is malleable in any way, and extinction can be prevented, in what manner would it be achieved?
+All right, where is the hope? In other words, if this is malleable in any way, and extinction can be prevented, in what manner would it be achieved?
 
 [01:37:24] Aaron C. Donahue:  
 This is where the controversy comes in.
@@ -1163,13 +1160,13 @@ This is where the controversy comes in.
 Yeah, I know it's a worrisome question.
 
 [01:37:29] Aaron C. Donahue:  
-I have remote viewed, and I have viewed, and I've used PAN. I've used all the tools that I have as a psychic, and I've done this with blind targets with other people. And what I have found is something we called Project E. I call it Project E. It refers to something very odd cross-culturally. It also refers, and because most of the listeners here in the United States are Christian, they're familiar with the Garden of Eden. And here in the in the midst of the of the West, we see the Hopi, and they refer to Spider Woman's web in the center of the web where we pass into the fifth world, and so on.
+I have remote viewed, and I have viewed, and I've used PAN. I've used all the tools that I have as a psychic, and I've done this with blind targets with other people. And what I have found is something we called Project E. I call it Project E. It refers to something very odd cross-culturally. It also refers, and because most of the listeners here in the United States are Christian, they're familiar with the Garden of Eden. And here in the midst of the West, we see the Hopi, and they refer to Spider Woman's web in the center of the web where we pass into the fifth world, and so on.
 
 [01:38:10] Art Bell:  
 They do indeed.
 
 [01:38:12] Aaron C. Donahue:  
-Now, the legs of Spider Woman are the four angels guarding the gates of Eden. It's no different. When you remote view this, or when you view it, when you look at it, what you find is you find something that happened a long time ago. Noah, Noah went through this thing in an artificial craft that he did not build. Noah's ark was a spaceship. And by the way, you find cattle mutilation all over the place prior to Noah's departure, and you find approximately two hundred thousand people. Why that number? Because that's required. The one hundred forty-four thousand, as you might might know, is required to maintain human genetic diversity. Why a whole human and why not just grind them up like a cow and then reformulate them? Because the human carries the light of the soul; the cow does not. It can be cleaned up and reformulated, and re-integrated into systems of information in the future, whereas a human cannot. We're very, very special, like our planet is very, very special. But you see the difference between that time and this time. The Hopi say we're passing into the fifth world, the fourth world. The difference is this: this time the Earth may not be able to be reseeded. We're not smart enough to fix this problem. What we're going to discover with this prebiotic chemistry that we come back from Mars with, we discover it.
+Now, the legs of Spider Woman are the four angels guarding the gates of Eden. It's no different. When you remote view this, or when you view it, when you look at it, what you find is you find something that happened a long time ago. Noah, Noah went through this thing in an artificial craft that he did not build. Noah's ark was a spaceship. And by the way, you find cattle mutilation all over the place prior to Noah's departure, and you find approximately 200,000 people. Why that number? Because that's required. The one hundred forty-four thousand, as you might might know, is required to maintain human genetic diversity. Why a whole human and why not just grind them up like a cow and then reformulate them? Because the human carries the light of the soul; the cow does not. It can be cleaned up and reformulated, and re-integrated into systems of information in the future, whereas a human cannot. We're very, very special, like our planet is very, very special. But you see the difference between that time and this time. The Hopi say we're passing into the fifth world, the fourth world. The difference is this: this time the Earth may not be able to be reseeded. We're not smart enough to fix this problem. What we're going to discover with this prebiotic chemistry that we come back from Mars with, we discover it.
 
 [01:39:39] Art Bell:  
 Yes.
@@ -1181,7 +1178,7 @@ What we're going to do is we're going to look at our Earth's chemistry, and we'r
 That would be very troublesome for us. Now, so, but the original question, Aaron, was how is this preventable?
 
 [01:40:14] Aaron C. Donahue:  
-Contact. We're not smart enough to fix this. We're in a we're in a jam. Art, we're in a big. We got a big problem here. We have to go to a higher information system to understand it. Now, remember, I said the name of Lucifer was not his name. Its name. Its name, as it turned out, are 72 specific frequencies. I worked with the Goetic demons of King Solomon. I just, I, I painted over this for many years. I'm an accomplished ceremonial magician. I've worked with the evocation of demons for years, and believe me, you can't just sit down and remote view a demon. It'll screw you up. You got, you got to be an accomplished magician to do this, and you have to be very, very careful. Not just, you can't just walk in there and have contact with with one of the 72 demons. The 72 Goetic demons of Solomon, each carried, ironically, maybe not ironically. Maybe it was all planned. In stage seven, which stimulates the Wernicke's area of the brain, which produces auditory hallucinations. Now, I got a tone for each and every demon. I didn't know what it was until it was all done. When I reached the seventy-second demon, I evoked the demon inside of a circle. Did my cleansing and banishing and so on, all the rituals, and I made contact with the demon. I knew it was there, standing behind me. You can feel it. Feels like it's claustrophobic. It's very electric in there and spooky. And I, with my remote viewing table, in the midst of the circle where the demon was standing behind me, there, I started making contact with the demon by remote viewing it all the way to stage seven, each of the seventy-two demons I did that, and each one gave me a tone. When the last one was was done, I had all the tones in my head, and nothing happened for about two weeks. Nothing. I was disappointed, and finally it hit me. I woke up in a cold sweat. This is me, an occultist, just trembling. It's unbelievable. I just what what was happening, and I could hear a song. It was the most beautiful demonic choir you can ever imagine. It was the name of our progenitor, of Lucifer, the thing that I've been chasing all my life, and the brown-robed beings, the things that showed me many future events. They're associated with Lucifer.
+Contact. We're not smart enough to fix this. We're in a jam. Art, we're in a big. We got a big problem here. We have to go to a higher information system to understand it. Now, remember, I said the name of Lucifer was not his name. Its name. Its name, as it turned out, are 72 specific frequencies. I worked with the Goetic demons of King Solomon. I just, I, I painted over this for many years. I'm an accomplished ceremonial magician. I've worked with the evocation of demons for years, and believe me, you can't just sit down and remote view a demon. It'll screw you up. You got, you got to be an accomplished magician to do this, and you have to be very, very careful. Not just, you can't just walk in there and have contact with one of the 72 demons. The 72 Goetic demons of Solomon, each carried, ironically, maybe not ironically. Maybe it was all planned. In stage seven, which stimulates the Wernicke's area of the brain, which produces auditory hallucinations. Now, I got a tone for each and every demon. I didn't know what it was until it was all done. When I reached the 72nd demon, I evoked the demon inside of a circle. Did my cleansing and banishing and so on, all the rituals, and I made contact with the demon. I knew it was there, standing behind me. You can feel it. Feels like it's claustrophobic. It's very electric in there and spooky. And I, with my remote viewing table, in the midst of the circle where the demon was standing behind me, there, I started making contact with the demon by remote viewing it all the way to stage seven, each of the 72 demons I did that, and each one gave me a tone. When the last one was done, I had all the tones in my head, and nothing happened for about two weeks. Nothing. I was disappointed, and finally it hit me. I woke up in a cold sweat. This is me, an occultist, just trembling. It's unbelievable. I just what was happening, and I could hear a song. It was the most beautiful demonic choir you can ever imagine. It was the name of our progenitor, of Lucifer, the thing that I've been chasing all my life, and the brown-robed beings, the things that showed me many future events. They're associated with Lucifer.
 
 [01:42:48] Art Bell:  
 You probably scared Ed Dames.
@@ -1231,16 +1228,16 @@ Oh yeah.
 By the way, do you want to give out? Do you want to give out your email address?
 
 [01:45:02] Aaron C. Donahue:  
-Yes, actually, if you go to my website at ummo ummo.cc,
+Yes, actually, if you go to my website at `ummo.cc`,
 
 [01:45:09] Art Bell:  
 Yes,
 
 [01:45:10] Aaron C. Donahue:  
-There you will be able to contact me, and that particular area can handle the traffic. I get around three thousand emails now every month.
+There you will be able to contact me, and that particular area can handle the traffic. I get around 3,000 emails now every month.
 
 [01:45:21] Art Bell:  
-Yes, warning everybody, there are some things I'm told on that website that Christians will be offended by, and so I give you that warning as I continue to warn you about Aaron tonight. There are some things I'm told on that website that will be very disturbing. I I interview you people, people like you, Aaron, because I want to know. I have, yeah, I know what it did to the cat, but I still want to know. And while you say things very offensive to Christians, the rest of what you say kind of makes sense. A lot of what you say makes sense. A little bit of what you just laid on me in the last ten or fifteen minutes was a little difficult, but still, in all, it kind of makes sense, and that's troubling. If if if you're really involved with Lucifer, you should be a total maniac.
+Yes, warning everybody, there are some things I'm told on that website that Christians will be offended by, and so I give you that warning as I continue to warn you about Aaron tonight. There are some things I'm told on that website that will be very disturbing. I interview you people, people like you, Aaron, because I want to know. I have, yeah, I know what it did to the cat, but I still want to know. And while you say things very offensive to Christians, the rest of what you say kind of makes sense. A lot of what you say makes sense. A little bit of what you just laid on me in the last ten or fifteen minutes was a little difficult, but still, in all, it kind of makes sense, and that's troubling. If you're really involved with Lucifer, you should be a total maniac.
 
 [01:46:15] Aaron C. Donahue:  
 Yes, some might say that, but the opposite is true. That Lucifer is our only answer to the future. And by the way, all falsehood is reassuring, whereas truth is always disturbing, especially in these days. So if it is disturbing, you're probably within yourself, touching on some truth. But I'm not here to convert anyone. That's not my job. I can only live by example. And even then, I know that the vast majority of people. In fact, we do have a number: 5.3 billion are going to be dying soon.
@@ -1270,10 +1267,10 @@ Okay, we'll discuss that, at least. Aaron Donahue is my guest, and you've been w
 Subscribe to After Dark. Call toll free 1-888-727-5505.
 
 [01:49:29] Ross Mitchell:  
-Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell. You
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:50:12] Art Bell:  
-Know, I wonder how many of you can feel it, whether you agree or disagree. I know many of you disagree with Aaron Donahue with regard to what he said about the Earth, its capacity, where we're going, and the possibility-a sort of a nervous little tic at the back of your mind, telling you that something is profoundly wrong. How many of you can feel that? It's always conceivable that there could be yet even a small portion of the audience that we've not yet managed to offend. So, let's go after them. With regard to the new world order and a one-world government, and all the conspiracies and all the rest that goes along with that, Aaron, you say you welcome it. You enthusiastically welcome it. I think.
+You know, I wonder how many of you can feel it, whether you agree or disagree. I know many of you disagree with Aaron Donahue with regard to what he said about the Earth, its capacity, where we're going, and the possibility-a sort of a nervous little tic at the back of your mind, telling you that something is profoundly wrong. How many of you can feel that? It's always conceivable that there could be yet even a small portion of the audience that we've not yet managed to offend. So, let's go after them. With regard to the new world order and a one-world government, and all the conspiracies and all the rest that goes along with that, Aaron, you say you welcome it. You enthusiastically welcome it. I think.
 
 [01:51:17] Aaron C. Donahue:  
 Yes.
@@ -1291,16 +1288,16 @@ Well, it makes sense to me. I mean, we began early on trading with each other. V
 It's a natural process, and we will see it within our lifetimes. We have to because I'm pushing for this early. I want this to happen right away, not only for our children.
 
 [01:53:45] Art Bell:  
-What do what do you what do you think the nature of this one-world government would be?
+What do you think the nature of this one-world government would be?
 
 [01:53:51] Aaron C. Donahue:  
-It would be a communal type of government, not like Marxism. Marxism lacks spirituality. That's the reason why it failed. That's why it's failing today. So you're going to see a spiritual community of like-minded people, the intelligentsia, are going to be ahead of the state, and we're going to be giving up our individual freedoms. And we have to put this into context. First of all, we have we we can't have the rights that we have today anymore, because resources have to be allocated from a central location, in order to provide the greatest good for the greatest number of people in terms of providing the optimum future for succeeding generations.
+It would be a communal type of government, not like Marxism. Marxism lacks spirituality. That's the reason why it failed. That's why it's failing today. So you're going to see a spiritual community of like-minded people, the intelligentsia, are going to be ahead of the state, and we're going to be giving up our individual freedoms. And we have to put this into context. First of all, we have we can't have the rights that we have today anymore, because resources have to be allocated from a central location, in order to provide the greatest good for the greatest number of people in terms of providing the optimum future for succeeding generations.
 
 [01:54:38] Art Bell:  
 Sounds like Marxism.
 
 [01:54:40] Aaron C. Donahue:  
-It is, but it's a spiritual form of a community, a communal system, it is it is a spiritual form of communism, but it it it's you can't call it Marxism because there are some amendments, there are some there are some loopholes, if you will, that allow certain freedoms based upon how dedicated you are to the system. So you're not you're not becoming a hypocrite by by climbing the ladder within the system. You're rewarded certain freedoms that you wouldn't normally have to remind you of the old days when we still had the experiment of freedom here in the West.
+It is, but it's a spiritual form of a community, a communal system, it is a spiritual form of communism, but it's you can't call it Marxism because there are some amendments, there are some loopholes, if you will, that allow certain freedoms based upon how dedicated you are to the system. So you're not becoming a hypocrite by climbing the ladder within the system. You're rewarded certain freedoms that you wouldn't normally have to remind you of the old days when we still had the experiment of freedom here in the West.
 
 [01:55:19] Art Bell:  
 So you don't see much of a democracy.
@@ -1309,7 +1306,7 @@ So you don't see much of a democracy.
 Democracy daughters, it's failing.
 
 [01:55:24] Art Bell:  
-You see more well, I mean the the communists certainly had favors for the party elite, and that's what you're saying will always be.
+You see more well, I mean the communists certainly had favors for the party elite, and that's what you're saying will always be.
 
 [01:55:33] Aaron C. Donahue:  
 Well, yes, only this is going to be different because it'll be in the open, and it will be an integration of of the West and Eastern ideas of what a government should be. But again, you have to put it in the context of a dying Earth. We're doing this, and this system is created out of necessity. And I'm saying right now, we can avoid World War III if we go to a one-world government. If the United States government, I'm sorry to cut you off.
@@ -1357,7 +1354,7 @@ Well, I can tell.
 Yes, because it's our only hope of providing a future for our children. We need to buy time. We've got to buy time, and we've got to provide. Lucifer is behind all of this. Lucifer is not. That's not the name of this thing. It has 72 tones, 72 frequencies. That its name is actually a song.
 
 [01:59:14] Art Bell:  
-Yeah. So I, I I will be screaming to don't please don't take my 666 chip right.
+Yeah. So I, I will be screaming to don't please don't take my 666 chip right.
 
 [01:59:22] Aaron C. Donahue:  
 If you don't have the chip,
@@ -1387,7 +1384,7 @@ Oh,
 Absolutely.
 
 [02:00:17] Art Bell:  
-And and so, how far along is their plan? How well executed is their plan, heading us toward this inevitable future?
+And so, how far along is their plan? How well executed is their plan, heading us toward this inevitable future?
 
 [02:00:26] Aaron C. Donahue:  
 I guarantee you that I'm not the only one promoting the idea right now, and it's done in various ways. We must do this, or we risk early extinction. We will eventually become extinct, the human being. But we need to provide an optimum future to lengthen the time before we become extinct, so we have a chance of solving our problem, and we're not going to solve it with technology because we're not smart enough to do this.
@@ -1402,13 +1399,13 @@ Lucifer. Lucifer, there's only one alien that visits the planet. There's another
 And all these UFOs and mutilations that we see, and crop circles, and all the rest of that.
 
 [02:01:19] Aaron C. Donahue:  
-Preparation. We're looking at the same cycle that had occurred during the time of Noah, and Noah was carried over with approximately two hundred thousand people, and we see the same situation occurring again. But something's wrong. We need to make contact with our progenitor because something is desperately wrong. And by the way, one of the first signs of contact. I've been working on this project for years now. Is a is a three dancing orange balls of light in a triangular pattern. I call it the Zeno transdimensional beacon. Ed and I, we've looked at this. I've been chasing that thing, and I've isolated a place where we can bring out the Zeno transdimensional beacon in New Mexico. No kidding.
+Preparation. We're looking at the same cycle that had occurred during the time of Noah, and Noah was carried over with approximately 200,000 people, and we see the same situation occurring again. But something's wrong. We need to make contact with our progenitor because something is desperately wrong. And by the way, one of the first signs of contact. I've been working on this project for years now. Is a three dancing orange balls of light in a triangular pattern. I call it the Zeno transdimensional beacon. Ed and I, we've looked at this. I've been chasing that thing, and I've isolated a place where we can bring out the Zeno transdimensional beacon in New Mexico. No kidding.
 
 [02:02:08] Art Bell:  
 What is it?
 
 [02:02:09] Aaron C. Donahue:  
-This is this is like a red flag. This is announcing a contact event. That's exactly what that is, and it's a form of entrainment. It draws your attention away from the actual ship, and some people can be manipulated outside of awareness once they're entrained. A girl that I was with in in that area, by the way, is I'm going to frequent the area. By the way, I photographs. I know how to evoke contact, but I only can get photographs of these triangular things, and I can't get to the craft. It's not time yet, but they know we're here, and you can remote view a precise location and time using PAN. You can isolate a place on the Earth and a number for time, and you can be there and wait for this thing to show up. All you have to do is take your camera and take photographs, but that's not that's not good enough. We need contact, and what I'm seeing is I'm seeing that there, whatever it is, Lucifer is interested. We're not smart enough. We're not wise enough. We're not figuring it out collectively. We can never understand this higher information system. I call Lucifer, not Lucifer, but a gate. This is a gateway.
+This is like a red flag. This is announcing a contact event. That's exactly what that is, and it's a form of entrainment. It draws your attention away from the actual ship, and some people can be manipulated outside of awareness once they're entrained. A girl that I was with in that area, by the way, is I'm going to frequent the area. By the way, I photographs. I know how to evoke contact, but I only can get photographs of these triangular things, and I can't get to the craft. It's not time yet, but they know we're here, and you can remote view a precise location and time using PAN. You can isolate a place on the Earth and a number for time, and you can be there and wait for this thing to show up. All you have to do is take your camera and take photographs, but that's not good enough. We need contact, and what I'm seeing is I'm seeing that there, whatever it is, Lucifer is interested. We're not smart enough. We're not wise enough. We're not figuring it out collectively. We can never understand this higher information system. I call Lucifer, not Lucifer, but a gate. This is a gateway.
 
 [02:03:30] Art Bell:  
 Have you considered, Aaron, the possibility that that which you call Lucifer and those which you call the demons and so forth and so on are not what you think they are?
@@ -1423,7 +1420,7 @@ Okay, that's no, that's my question. What have the angels done for us?
 Look at your world.
 
 [02:04:05] Art Bell:  
-I well, right. You you mentioned the large religions. Four great religions were all created by angels. So what have they done?
+I well, right. You mentioned the large religions. Four great religions were all created by angels. So what have they done?
 
 [02:04:13] Art Bell:  
 What have they done for us lately?
@@ -1435,10 +1432,10 @@ Zero. They they're they're completing their mission to turn man against man. The
 What?
 
 [02:04:43] Aaron C. Donahue:  
-We were supposed to reach in perfect harmony with Earth. If we had tended the garden, all maintain. If we were vegetarians and so on, we'd maintain the garden, taking care of Earth. We could have reached 10 billion people. That was that was supposed to be the threshold. Why 10 billion? Because this was our nexus. This was our chance to step into another reality, another totality for the human experience. This was our step up, and we blew it. What we're going to-we needed 10 billion people to operate at 10 billion neurons firing simultaneously, all matching resonance. All these people initiated, aware of who they are and how they relate to the universe around them, matching resonance all at the same time. 10 billion times 10 billion neurons firing simultaneously. By the way, 10 billion neurons. Might say that defines consciousness. This is the point where, in third trimester, this is the point where the soul is transmitted in the body. Before that, it's just a spirit and a lump of flesh inside the womb. The soul begins to be transmitted when 10 billion neurons fire. You go below that threshold, and you no longer transmit the light of the soul.
+We were supposed to reach in perfect harmony with Earth. If we had tended the garden, all maintain. If we were vegetarians and so on, we'd maintain the garden, taking care of Earth. We could have reached 10 billion people. That was supposed to be the threshold. Why 10 billion? Because this was our nexus. This was our chance to step into another reality, another totality for the human experience. This was our step up, and we blew it. What we're going to-we needed 10 billion people to operate at 10 billion neurons firing simultaneously, all matching resonance. All these people initiated, aware of who they are and how they relate to the universe around them, matching resonance all at the same time. 10 billion times 10 billion neurons firing simultaneously. By the way, 10 billion neurons. Might say that defines consciousness. This is the point where, in third trimester, this is the point where the soul is transmitted in the body. Before that, it's just a spirit and a lump of flesh inside the womb. The soul begins to be transmitted when 10 billion neurons fire. You go below that threshold, and you no longer transmit the light of the soul.
 
 [02:06:03] Art Bell:  
-You know, in a lot of ways, if I were to take just a few of the words you you use, like Lucifer, demons, angels, God, although I haven't heard you say God a lot, but you know, if if I just made you reverse those words, you'd be a preacher.
+You know, in a lot of ways, if I were to take just a few of the words you use, like Lucifer, demons, angels, God, although I haven't heard you say God a lot, but you know, if I just made you reverse those words, you'd be a preacher.
 
 [02:06:19] Aaron C. Donahue:  
 Really?
@@ -1453,7 +1450,7 @@ Very passionate about our children and our future, and our only chance is to do 
 Well, why don't you, Aaron?
 
 [02:06:43] Aaron C. Donahue:  
-Because I can't stand watching our planet die, I I get my my energy with the Earth. I I see its beauty. I've grown up with its beauty. I'm a I'm a synesthete. I'm a sensitive, and I've been feeling the Earth die as long as I can remember being aware.
+Because I can't stand watching our planet die, I get my energy with the Earth. I see its beauty. I've grown up with its beauty. I'm a synesthete. I'm a sensitive, and I've been feeling the Earth die as long as I can remember being aware.
 
 [02:07:04] Art Bell:  
 So you're saying you feel a duty to humanity?
@@ -1486,7 +1483,7 @@ Okay.
 Well,
 
 [02:08:31] Art Bell:  
-It'll be interesting. Maybe, maybe not. Interesting, it will be. You can bet on that. All right, stay right there. Oh boy. Coming up, that's what we're going to do. We're going to open the phone lines. My guest is Aaron Donahue, and isn't he odd? Indeed. I mean, so much of it is well, maybe almost blasphemous, right, from your point of view. But then, on the other hand, there's these these moments of lucid intellectual concern.
+It'll be interesting. Maybe, maybe not. Interesting, it will be. You can bet on that. All right, stay right there. Oh boy. Coming up, that's what we're going to do. We're going to open the phone lines. My guest is Aaron Donahue, and isn't he odd? Indeed. I mean, so much of it is well, maybe almost blasphemous, right, from your point of view. But then, on the other hand, there's these moments of lucid intellectual concern.
 
 [02:09:24] Ross Mitchell:  
 Do
@@ -1495,7 +1492,7 @@ Do
 Advertisers still?
 
 [02:10:26] Ross Mitchell:  
-Talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:11:05] Art Bell:  
 You could be listening to the theme song of the new world order and the one world government. If you ever stopped and really listened to the words. It could be their theme. I want to remind everybody: the very core of this program is bring information to the fore that you don't hear elsewhere for your consideration, rejection, amusement, whatever it may be. The very reason for the existence of a program of this sort is to air material that you just won't hear anywhere else, and that's certainly Aaron Donahue. Aaron, welcome back.
@@ -1525,7 +1522,7 @@ Yeah, and it's still the same old left-wing crap. It's clothed in a new so-calle
 Now, first of all, you're talking directly to him.
 
 [02:12:51] Caller 11:  
-Oh, okay, Aaron. Where do you get this idea? How depressing! But for you to spread the gloom, this is being done by television. This is being done by people not being able to control the gore and the blood and the stuff that's in in our entertainment world. We don't get to sing anymore. We have to watch these people kill each other, put on shows on vampires. There are so many youths going around.
+Oh, okay, Aaron. Where do you get this idea? How depressing! But for you to spread the gloom, this is being done by television. This is being done by people not being able to control the gore and the blood and the stuff that's in our entertainment world. We don't get to sing anymore. We have to watch these people kill each other, put on shows on vampires. There are so many youths going around.
 
 [02:13:15] Art Bell:  
 Oh my God! There's nobody who's put a vampire on the air.
@@ -1543,7 +1540,7 @@ Yeah, they do have one. They really do. I didn't. I couldn't believe it. And thi
 Mmm. Okay. What? All right. So it's depressing.
 
 [02:13:31] Caller 11:  
-It's depressing, but this is just another cloak socialism. This one-world government is socialism, and when you said it sounded like Nazism,
+It's depressing, but this is just another cloaked socialism. This one-world government is socialism, and when you said it sounded like Nazism,
 
 [02:13:39] Art Bell:  
 Well,
@@ -1567,7 +1564,7 @@ Here's an interesting question.
 And to have faith in God in it, by the way.
 
 [02:13:56] Art Bell:  
-Let's find out with regard to what you first said, Aaron. Where do you, if if if the one world government and the one world whatever were to form tomorrow, where do you picture yourself in the structure?
+Let's find out with regard to what you first said, Aaron. Where do you, if the one world government and the one world whatever were to form tomorrow, where do you picture yourself in the structure?
 
 [02:14:11] Aaron C. Donahue:  
 Absolutely, in the midst of it, promoting it, and indeed, participating with it, I would probably be most interested in the spiritual aspect as well as the aspects involving deprogramming and resocialization.
@@ -1579,7 +1576,7 @@ Ah, you really want to be in the middle of the mud, huh?
 I think those are the most interesting positions, and that would be up to the council to do something like that.
 
 [02:14:39] Art Bell:  
-So it wouldn't bother you to issue, based on what you see, the edicts on population control, reprogramming, camps, the the chips, the whole works, right?
+So it wouldn't bother you to issue, based on what you see, the edicts on population control, reprogramming, camps, the chips, the whole works, right?
 
 [02:14:52] Aaron C. Donahue:  
 They're necessary, especially the camps.
@@ -1639,7 +1636,7 @@ It was said they would have the choice to take that chip or not.
 That's correct. And our door is open. They can only exclude themselves.
 
 [02:16:02] Art Bell:  
-So you you agree with a great deal of what they say in in some strange ways. Wildcard Line. You're on the air with Aaron Donahue. Hello.
+So you agree with a great deal of what they say in some strange ways. Wildcard Line. You're on the air with Aaron Donahue. Hello.
 
 [02:16:10] Caller 12:  
 Hi.
@@ -1666,7 +1663,7 @@ We are information systems, and our job is to evolve intellectually, spiritually
 Is Lucifer a gate to God? Is that what you're saying?
 
 [02:17:22] Aaron C. Donahue:  
-Lucifer is a gate into the highest system of information, and Lucifer itself, its name is a song. I have to clarify that. But for all intents and purposes, it was it was designed to show us to point to our ultimate fear, which is Venus. This is what our Earth will become, and when it happens, we will lose our souls. We can't have a soul transmitting through us without a healthy planet, without the Earth being alive. So we lose our souls.
+Lucifer is a gate into the highest system of information, and Lucifer itself, its name is a song. I have to clarify that. But for all intents and purposes, it was designed to show us to point to our ultimate fear, which is Venus. This is what our Earth will become, and when it happens, we will lose our souls. We can't have a soul transmitting through us without a healthy planet, without the Earth being alive. So we lose our souls.
 
 [02:17:50] Caller 12:  
 Okay, so if the planet dies, our souls die.
@@ -1690,7 +1687,7 @@ All of us.
 Yeah. How did they receive it?
 
 [02:18:49] Aaron C. Donahue:  
-The the women were very angry. By the way, I don't want to shed a bad light on the Hopi. They're waiting to be passed into the fifth world. The elders of it's the red cloak being is returned. The Pahana was improperly received. Now the Pahana is a concept. It's not an actual person. It's not one person. It's a concept. It's the lost white brother. It refers to the bicameral existence of the brain and the breakdown of that sort of thing and patterns all throughout history as the Hopi recognized them.
+The women were very angry. By the way, I don't want to shed a bad light on the Hopi. They're waiting to be passed into the fifth world. The elders of it's the red cloak being is returned. The Pahana was improperly received. Now the Pahana is a concept. It's not an actual person. It's not one person. It's a concept. It's the lost white brother. It refers to the bicameral existence of the brain and the breakdown of that sort of thing and patterns all throughout history as the Hopi recognized them.
 
 [02:19:24] Art Bell:  
 All right. East of the Rockies, you're on the air with Aaron Donahue.
@@ -1723,7 +1720,7 @@ Spiritually.
 Yes. You remember that young lady was on. She also asked, "What happens to our soul when it when we die?"
 
 [02:20:45] Aaron C. Donahue:  
-Well, we we don't die if the earth dies, okay? But there is not reincarnation. This is very very esoteric and very complex. This would perhaps be another show, but it is a fascinating subject, and one that I have been working on because it's a great, great mystery. We all share the soul. There's no, there's no soulmate.
+Well, we don't die if the earth dies, okay? But there is not reincarnation. This is very very esoteric and very complex. This would perhaps be another show, but it is a fascinating subject, and one that I have been working on because it's a great, great mystery. We all share the soul. There's no, there's no soulmate.
 
 [02:21:07] Art Bell:  
 So it is a collective.
@@ -1747,7 +1744,7 @@ Hello.
 Yes, yes, yes.
 
 [02:22:00] Caller 14:  
-Yeah, my my question is, I'm curious if can a person, when a person dies, okay, his soul is because there's when the the electric spark leaves the body, can it return to another body? I mean, is it?
+Yeah, my question is, I'm curious if can a person, when a person dies, okay, his soul is because there's when the electric spark leaves the body, can it return to another body? I mean, is it?
 
 [02:22:26] Art Bell:  
 The answer to that, according to Aaron, would be absolutely no. You just finished telling us, didn't you, Aaron? No reincarnation.
@@ -1801,16 +1798,16 @@ I have a comment and a question.
 All right.
 
 [02:23:58] Caller 15 (Sally):  
-The comment in response to your question, I do feel that the Earth is is revolving, is escalating towards something. You you asked if we had that feeling that it was going somewhere downhill. Yes. And the question I have for Aaron, Aaron, do you know? Do you have any sense of when this end time will happen? Is it 2012 or 2030? An idea of this world end time.
+The comment in response to your question, I do feel that the Earth is revolving, is escalating towards something. You asked if we had that feeling that it was going somewhere downhill. Yes. And the question I have for Aaron, Aaron, do you know? Do you have any sense of when this end time will happen? Is it 2012 or 2030? An idea of this world end time.
 
 [02:24:28] Aaron C. Donahue:  
 2304 is the last human, and I'll tell you, it's a gruesome sight. There flies everywhere, mold is covering everything. Eukaryotic cells are consuming what's left. Insects rule the planet.
 
 [02:24:38] Art Bell:  
-2304 is the last
+2304.
 
 [02:24:41] Aaron C. Donahue:  
-Human being that I see. Now that depends on choices that we make starting in 2004, that's the fulcrum. Now, we can we that's if we prolong, if we take care of what we have left of our ecosystem, if we prolong life as long as we can.
+Is the last human being that I see. Now that depends on choices that we make starting in 2004, that's the fulcrum. Now, we can we that's if we prolong, if we take care of what we have left of our ecosystem, if we prolong life as long as we can.
 
 [02:24:59] Art Bell:  
 Okay,
@@ -1852,7 +1849,7 @@ Yes, I have dates on that, and you combine that with an abrupt ecological change
 Well, go ahead and put some dates on it.
 
 [02:26:24] Aaron C. Donahue:  
-Okay, this is this is fascinating. If we go into nuclear exchange as a result of Bush inflaming things between China and the United States, and that's quite likely because of dwindling resources, then you will see a drastic reduction or a die-off of large numbers of human beings between the year 2009 and 2030. By the time we reach 2055, you're going to see human extinction. It's gone. There's no more humans. You can't live on the planet. I mean, we're polluted as it is now. You should see what it feels like then. The flies are thick because of the decaying matter so much that they block the sun and it's deafening in some cases. Flies. The air is stale and there's fungus everywhere. The only place where you find people alive, there are very few of them, along the seashores. They don't go up in the mountains because there's no oxygen, and they don't live down in caves. They're along seashores, and I wondered why, because of plankton. It's the only source of oxygen left.
+Okay, this is fascinating. If we go into nuclear exchange as a result of Bush inflaming things between China and the United States, and that's quite likely because of dwindling resources, then you will see a drastic reduction or a die-off of large numbers of human beings between the year 2009 and 2030. By the time we reach 2055, you're going to see human extinction. It's gone. There's no more humans. You can't live on the planet. I mean, we're polluted as it is now. You should see what it feels like then. The flies are thick because of the decaying matter so much that they block the sun and it's deafening in some cases. Flies. The air is stale and there's fungus everywhere. The only place where you find people alive, there are very few of them, along the seashores. They don't go up in the mountains because there's no oxygen, and they don't live down in caves. They're along seashores, and I wondered why, because of plankton. It's the only source of oxygen left.
 
 [02:27:32] Art Bell:  
 And so those few pathetic surviving humans will go to the seashore and try and take the last of the oxygen available. Otherwise,
@@ -1891,7 +1888,7 @@ All right.
 And I really do believe a lot of what Aaron has to say. I used to be a Christian, and in the Bible it mentions a lot of things that Aaron had mentioned about being marked and things like that.
 
 [02:28:27] Art Bell:  
-All of this really is true. I mean, it it it tracks in an eerie kind of way, and if you swapped a few words, you could be a preacher.
+All of this really is true. I mean, it tracks in an eerie kind of way, and if you swapped a few words, you could be a preacher.
 
 [02:28:35] Caller 16 (Zoe):  
 I don't think it's eerie. I think it's true, and I think that the faster it comes along, I think the better it will be. One question I want to ask Aaron, though, is: I think the oceans are dying. Now, if the oceans die, what happens to us?
@@ -1906,7 +1903,7 @@ I bet.
 I bet we don't know the half of it.
 
 [02:29:09] Aaron C. Donahue:  
-It's horrible what we're doing to our marine life because of these these technologies involving communications and and you know President Bush has given the okay to develop everything between HAARP. And by the way, we're going to begin. I'm going to get in trouble for this, but I have to do it because I'm so incensed by it. We are if you if we reelect President Bush,
+It's horrible what we're doing to our marine life because of these technologies involving communications and you know President Bush has given the okay to develop everything between HAARP. And by the way, we're going to begin. I'm going to get in trouble for this, but I have to do it because I'm so incensed by it. We are if you if we reelect President Bush,
 
 [02:29:30] Caller 16 (Zoe):  
 Which he will be reelected.
@@ -1933,13 +1930,13 @@ Sometimes peacefully doesn't really bring along what needs to be done.
 All right,
 
 [02:30:03] Aaron C. Donahue:  
-Easily doesn't mean you lay down and let yourself get nailed.
+Peacefully doesn't mean you lay down and let yourself get nailed.
 
 [02:30:06] Art Bell:  
 Hold, hold on, Aaron, young lady, hold on. We'll be right back. Rough stuff in the middle of the night. I'm Art Bell.
 
 [02:30:15] Ross Mitchell:  
-The After Dark Newsletter. Subscribe now by calling toll free 1-888-727-5505. take a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code seven five seven two seven twelve twenty two. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+The After Dark Newsletter. Subscribe now by calling toll free 1-888-727-5505. Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:32:46] Art Bell:  
 Wanna take a ride, ladies and gentlemen? Flight 666 is boarding just over there to the left. Once again, Aaron Donahue and Aaron, I bring back with me the young lady we were discussing things with a moment ago. Are you still there?
@@ -1975,13 +1972,13 @@ No, no. What's coming is going to be far more spooky to those people who might r
 You know, since you're well, sort of there in the design stage, what would these camps be like? I mean, how uncomfortable would they be, or comfortable?
 
 [02:35:48] Aaron C. Donahue:  
-I'm not in the design stage, but they they will be processing camps, and they will involve counseling, and we'll be giving people options of what to do with their lives and their future, they'll of course they'll be separated from the families and so on. But the thing about this is that they'll be given a primary choice.
+I'm not in the design stage, but they will be processing camps, and they will involve counseling, and we'll be giving people options of what to do with their lives and their future, they'll of course they'll be separated from the families and so on. But the thing about this is that they'll be given a primary choice.
 
 [02:36:08] Art Bell:  
 Yes.
 
 [02:36:09] Aaron C. Donahue:  
-The choices, you can have your chip removed.
+The choice is, you can have your chip removed.
 
 [02:36:11] Art Bell:  
 Right.
@@ -2005,13 +2002,13 @@ I suspect that it's more to do with chlorella, which has both RNA and DNA within
 Yeah, Ed's mentioned chlorella.
 
 [02:36:53] Aaron C. Donahue:  
-Yes, it's going to be a future source of nutrition for people, and it's within the nucleus of this particular organism, which, by the way, thrives in ionizing radiation. This organism is is thought to be one of the first foods, but within its nucleus is the world's most powerful antioxidant, and we need antioxidants in the future that are that powerful just to keep our immune system in order because of the because of our environment is just so ruined. We have to be healthy, and so antioxidants, extreme antioxidants, play a major role in keeping a population healthy.
+Yes, it's going to be a future source of nutrition for people, and it's within the nucleus of this particular organism, which, by the way, thrives in ionizing radiation. This organism is thought to be one of the first foods, but within its nucleus is the world's most powerful antioxidant, and we need antioxidants in the future that are that powerful just to keep our immune system in order because of the because of our environment is just so ruined. We have to be healthy, and so antioxidants, extreme antioxidants, play a major role in keeping a population healthy.
 
 [02:37:32] Art Bell:  
 Uh huh. So there would be the administration of those certainly as well at Camp New World or whatever.
 
 [02:37:40] Aaron C. Donahue:  
-Well, these are just aspects of the camps that I've viewed, and they're perfectly humane. And the the now I I don’t... Okay, Art, I’m going to say it. we deprogram the religiosity from people we deprogram Christians and Muslims
+Well, these are just aspects of the camps that I've viewed, and they're perfectly humane. And the now I don’t... Okay, Art, I’m going to say it. We deprogram the religiosity from people. We deprogram Christians and Muslims.
 
 [02:38:00] Art Bell:  
 Take that religion right out of them.
@@ -2035,10 +2032,10 @@ It's actually quite easy to do that.
 How?
 
 [02:38:29] Aaron C. Donahue:  
-Truth. You make them see it, and you live by an example. And in my case, there were several there were several ways that really cued my parents in that they they have been manipulated. For example, angelic possession or angelic influences outside of your awareness. It's a matter of timing. If you teach a person how to watch themselves and how they behave and their timing, they'll realize that there are some things that you do in your life you don't know why you did them.
+Truth. You make them see it, and you live by an example. And in my case, there were several ways that really cued my parents in that they have been manipulated. For example, angelic possession or angelic influences outside of your awareness. It's a matter of timing. If you teach a person how to watch themselves and how they behave and their timing, they'll realize that there are some things that you do in your life you don't know why you did them.
 
 [02:38:57] Art Bell:  
-I'm still stuck on the phrase angelic possession? Yeah, that's pretty wild. Got got to think backwards when a person talks to you. Let's see. Wildcard line, you're on the air with Aaron Donahue. Hello.
+I'm still stuck on the phrase angelic possession? Yeah, that's pretty wild. Got to think backwards when a person talks to you. Let's see. Wildcard line, you're on the air with Aaron Donahue. Hello.
 
 [02:39:10] Caller 17:  
 Hi, Art.
@@ -2053,7 +2050,7 @@ You and I both said Soylent Green at the same time.
 Oh, really?
 
 [02:39:15] Caller 17:  
-Aaron, first of all, a few truths and then a question. Yeah, Jesus said Lucifer's the father, but the father of lies, deception, cunning, cunning, deceptive, cunning. The most can imagine as I'm hearing tonight. the hope we have dominion over this world, over animals, over demons through what Christ had conquered at the cross. Another thing I heard you say, we got to remove the holy angels because and then we got to get to the demonic level. Isn't it true that Satan cannot tread on holy ground? He cannot do his work that belongs to God, and that's why you're saying all this.
+Aaron, first of all, a few truths and then a question. Yeah, Jesus said Lucifer's the father, but the father of lies, deception, cunning, cunning, deceptive, cunning. The most can imagine as I'm hearing tonight. The hope we have dominion over this world, over animals, over demons through what Christ had conquered at the cross. Another thing I heard you say, we got to remove the holy angels because and then we got to get to the demonic level. Isn't it true that Satan cannot tread on holy ground? He cannot do his work that belongs to God, and that's why you're saying all this.
 
 [02:39:55] Art Bell:  
 Okay, well hold it. Okay, pause. Let's get some kind of answer here. Okay, that that Satan can't tread on that ground. What about that, Aaron?
@@ -2098,22 +2095,25 @@ Yes.
 Yes. Go ahead.
 
 [02:41:03] Caller 17:  
-Oh, okay. When he when he went down to hell and got the keys, he had he has it locked up, and he knew, and he knew. He said, "It's done and it's finished." Can you do you know what he meant by that, Aaron?
+Oh, okay. When he went down to hell and got the keys, he had he has it locked up, and he knew, and he knew. He said, "It's done and it's finished." Can you do you know what he meant by that, Aaron?
+
+[02:41:20] Art Bell:  
+Aaron?
 
 [02:41:20] Aaron C. Donahue:  
-Aaron. Well, first of all, who is he, and what are you referring to? Because I don't believe in any of this. I've looked at this; it's a bunch of nonsense. There's a great deal in the Bible that doesn't make any sense. So please enlighten me. What are you talking about?
+Well, first of all, who is he, and what are you referring to? Because I don't believe in any of this. I've looked at this; it's a bunch of nonsense. There's a great deal in the Bible that doesn't make any sense. So please enlighten me. What are you talking about?
 
 [02:41:36] Art Bell:  
 All right. You know, how did you come to these conclusions about the Bible?
 
 [02:41:44] Aaron C. Donahue:  
-Oh my! First of all, you learn. You start with Hebrew. You look at the origin of the Bible, and then you work your way out there. This whole thing about the Bible code, for example, as being some sort of proof that the Bible is is of a higher intelligence, and somehow God was involved.
+Oh my! First of all, you learn. You start with Hebrew. You look at the origin of the Bible, and then you work your way out there. This whole thing about the Bible code, for example, as being some sort of proof that the Bible is of a higher intelligence, and somehow God was involved.
 
 [02:42:00] Art Bell:  
 Yes.
 
 [02:42:00] Aaron C. Donahue:  
-Let me put it this way: Liber AL vel Legis. You can apply a code to that particular book as well, which is the opposite of the Bible in many ways, and you'll you'll discover amazing correlations between words and verses, and you'll hear all you'll you'll understand and learn great things about the future. What you're getting with the Bible is an angelic, inspired deception. It was designed to destroy the way you look at yourself and your future.
+Let me put it this way: Liber AL vel Legis. You can apply a code to that particular book as well, which is the opposite of the Bible in many ways, and you'll discover amazing correlations between words and verses, and you'll hear all you'll you'll understand and learn great things about the future. What you're getting with the Bible is an angelic, inspired deception. It was designed to destroy the way you look at yourself and your future.
 
 [02:42:27] Art Bell:  
 You're telling me both produce numerically significant results.
@@ -2125,7 +2125,7 @@ You bet they do.
 Books, huh?
 
 [02:42:33] Aaron C. Donahue:  
-We're all systems of information, and the the intelligence that gave Aleister Crowley that particular book also had a system, a code that you could use to decipher it. And these things work on your subconscious mind when you read them, and the Bible is designed to distort your reality and distort who you think you are, and to prevent you from being successful in the future. Like I say, it's a Christian world that we live in.
+We're all systems of information, and the intelligence that gave Aleister Crowley that particular book also had a system, a code that you could use to decipher it. And these things work on your subconscious mind when you read them, and the Bible is designed to distort your reality and distort who you think you are, and to prevent you from being successful in the future. Like I say, it's a Christian world that we live in.
 
 [02:42:59] Aaron C. Donahue:  
 Your world is dying. It's over. Look what your Christian world did. I'm not talking to you, Art. I'm just speaking.
@@ -2158,13 +2158,13 @@ And good evening, Art and Aaron.
 Hi.
 
 [02:44:46] Caller 18:  
-I'm wondering if if Aaron has looked at the possibility that sometime in the far distant future, human brains will be basically plugged into computers, and that's why he can't get beyond about 2700.
+I'm wondering if Aaron has looked at the possibility that sometime in the far distant future, human brains will be basically plugged into computers, and that's why he can't get beyond about 2700.
 
 [02:45:03] Art Bell:  
 All right, it's an interesting question. Certainly, you were headed that way, or you thought technology was Aaron.
 
 [02:45:09] Aaron C. Donahue:  
-Yes, because our Earth is dying. People are frantic, and so they transfer their consciousness. They give up their bodies at a certain point in the future, and they transfer their consciousness into a computer matrix because it becomes uncomfortable to survive and live on a dying planet. And so they willingly give up their bodies and they transfer their consciousness into this matrix. But the matrix is-it's got a flaw. I don't know what that flaw is, and I think it's because we had to put together the program so quickly, and some of the hardware is flawed as well, and it's a nightmare for anyone who's caught in it. And when you make contact with any any of the the humans in it that were once human, they're begging to die. They they want to warn you right now: don't go into the machine. Don't become a ghost in that in that matrix. Stay out of it.
+Yes, because our Earth is dying. People are frantic, and so they transfer their consciousness. They give up their bodies at a certain point in the future, and they transfer their consciousness into a computer matrix because it becomes uncomfortable to survive and live on a dying planet. And so they willingly give up their bodies and they transfer their consciousness into this matrix. But the matrix is-it's got a flaw. I don't know what that flaw is, and I think it's because we had to put together the program so quickly, and some of the hardware is flawed as well, and it's a nightmare for anyone who's caught in it. And when you make contact with any of the humans in it that were once human, they're begging to die. They want to warn you right now: don't go into the machine. Don't become a ghost in that matrix. Stay out of it.
 
 [02:46:04] Art Bell:  
 I agree. This is not cheery stuff, Aaron.
@@ -2191,13 +2191,13 @@ Pardon me, see who?
 Do you? He's asking. Do you believe that authors, people who write books, can see the future and then use that material for their books?
 
 [02:46:52] Aaron C. Donahue:  
-Yes, I believe that there are some. You know, science fiction writers have demonstrated an uncanny ability to see some some things, but not with clarity. We're all inherently psychic, and science fiction writers, especially, seem to tap into right brain functioning, and they they tend to to reflect it quite well.
+Yes, I believe that there are some. You know, science fiction writers have demonstrated an uncanny ability to see some things, but not with clarity. We're all inherently psychic, and science fiction writers, especially, seem to tap into right brain functioning, and they tend to reflect it quite well.
 
 [02:47:13] Caller 19:  
 Yeah.
 
 [02:47:14] Aaron C. Donahue:  
-So yes, H.G. Wells, for example, is a you know in his bringing back the old ones, and that sort of mythology that he cranked out is just very interesting. And there's some question whether or not the Mad Arab really did write that prior to prior to his work. But
+So yes, H.G. Wells, for example, is a you know in his bringing back the old ones, and that sort of mythology that he cranked out is just very interesting. And there's some question whether or not the Mad Arab really did write that prior to his work. But
 
 [02:47:33] Caller 19:  
 Yeah, I was. Oh, I'm sorry.
@@ -2263,7 +2263,7 @@ Well, my friend sent me the book, and then you say these 72 names of God, and th
 These are the peripheral manifestations of the tones. Now, these tones refer to a gate or Lucifer's gate into a higher information system. This is the true name of Lucifer, our progenitor, and so yes, the occult connection between the two is unmistakable. Absolutely.
 
 [02:49:11] Caller 20 (Barb):  
-So actually, it's not per se the way we're talking tonight. The seventy-two names of God. It's the seventy-two names of Lucifer.
+So actually, it's not per se the way we're talking tonight. The 72 names of God. It's the 72 names of Lucifer.
 
 [02:49:21] Aaron C. Donahue:  
 That's correct. Our Creator is Lucifer, or for all intents and purposes, our God. Okay. It will, for a short time, become the God of the human race. It will replace all the other gods until we understand more about it.
@@ -2272,7 +2272,7 @@ That's correct. Our Creator is Lucifer, or for all intents and purposes, our God
 So you, in effect, conjured up these demons by saying these tones. Is that what I'm doing when I say these names too?
 
 [02:49:40] Aaron C. Donahue:  
-We hope so, and it can only benefit mankind. And I've released the demons, by the way. Uh huh. They're they're now learning our nervous systems.
+We hope so, and it can only benefit mankind. And I've released the demons, by the way. Uh huh. They're now learning our nervous systems.
 
 [02:49:49] Art Bell:  
 I bet you do get some email.
@@ -2281,13 +2281,13 @@ I bet you do get some email.
 Yeah, do.
 
 [02:49:54] Art Bell:  
-All right, listen, we're we're almost out of time, Aaron. Do you want to you want to go ahead and give people your website because even though the link is there, it's not eternal. So
+All right, listen, we're almost out of time, Aaron. Do you want to you want to go ahead and give people your website because even though the link is there, it's not eternal. So
 
 [02:50:05] Aaron C. Donahue:  
-Okay, this would be ummo.cc.
+Okay, this would be `ummo.cc`.
 
 [02:50:11] Art Bell:  
-Dot cc. Oh, that's a new one. And people have to remember that not dot com, but .cc. So it's ummo.cc. Now, I want to warn people: there really are objectionable things to a lot of Christians on that website. So proceed with caution. As I tried to get people to do the whole evening, I have enjoyed having you on. You're a very interesting, disturbing person, but but you probably know that already.
+Dot cc. Oh, that's a new one. And people have to remember that not dot com, but .cc. So it's `ummo.cc`. Now, I want to warn people: there really are objectionable things to a lot of Christians on that website. So proceed with caution. As I tried to get people to do the whole evening, I have enjoyed having you on. You're a very interesting, disturbing person, but you probably know that already.
 
 [02:50:39] Aaron C. Donahue:  
 Oh yes, and I take it as a compliment from you. You're a master at this. Thank you. It's been just a wonderful time. The best interview I've ever had.
