@@ -1643,10 +1643,10 @@ I'm in Regina, Saskatchewan.
 Where, no doubt, there are secret societies all over the place.
 
 [01:26:12] Caller 11:  
-Oh, of course. And
+Oh, of course.
 
 [01:26:14] Art Bell:  
-Canadians don't talk a lot about it, do they?
+And Canadians don't talk a lot about it, do they?
 
 [01:26:17] Caller 11:  
 No.
