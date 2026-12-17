@@ -1556,7 +1556,13 @@ You want to do that?
 Sure thing.
 
 [01:13:22] Art Bell:  
-All right. I don't want to interrupt a fourteen-minute segment, so I'm going to pick up a couple of lines here and see what people have to say. West of the Rockies, you're on the air with Kenny Young and Art Bell. Hi. I didn't push the button. Sorry, Kenny. Now you're on the air, west of the Rockies. Hello. Hello there.
+All right. I don't want to interrupt a fourteen-minute segment, so I'm going to pick up a couple of lines here and see what people have to say. West of the Rockies, you're on the air with Kenny Young and Art Bell. Hi. I didn't push the button. Sorry, Kenny. Now you're on the air, west of the Rockies.
+
+[01:13:38] Caller 1:  
+Hello.
+
+[01:13:39] Art Bell:  
+Hello there.
 
 [01:13:40] Caller 1:  
 Hi.
