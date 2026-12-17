@@ -639,10 +639,10 @@ That certainly would be true. Yes. Yes. Absolutely, devoting the rest of your li
 That's the way it worked. Although I keep trying to look at the other side of the argument as I go along here, and it indicates over and over, scholars have taken the wrong route, especially where it ever, in any case, where there was something embarrassing for the early church, they picked a solution that was as least unsatisfactory as possible that they could get.
 
 [00:51:54] Art Bell:  
-I absolutely do not put it beyond mankind to have done this. History is full of examples of mankind doing this sort of thing, and so it could easily be. Jim, I would like to begin to take some calls from the audience and questions, and so let us do that in just one moment. Professor Emeritus Jim Deardorff, who has been studying and would be glad to talk to you about a document called the Talmud of Jmmanuel, and we'll be back with him in just a moment. Give us the phone numbers. That'd be a good idea, huh? If you are a first-time caller to the program, the number is area code 702, 727-1222, 702-727.
+I absolutely do not put it beyond mankind to have done this. History is full of examples of mankind doing this sort of thing, and so it could easily be. Jim, I would like to begin to take some calls from the audience and questions, and so let us do that in just one moment. Professor Emeritus Jim Deardorff, who has been studying and would be glad to talk to you about a document called the Talmud of Jmmanuel, and we'll be back with him in just a moment. Give us the phone numbers. That'd be a good idea, huh? If you are a first-time caller to the program, the number is area code 702-727-1222, 702-727.
 
 [00:52:50] Art Bell:  
-The wild card direct-dial lines are area code 702, 727-1295, 702-727-1295, and toll-free wherever you are, it's 1-800-618-8255, 1-800-618-8255. Jim, are you there?
+The wild card direct-dial lines are area code 702-727-1295, 702-727-1295, and toll-free wherever you are, it's 1-800-618-8255, 1-800-618-8255. Jim, are you there?
 
 [00:53:14] James W. Deardorff:  
 Yeah.
@@ -1040,7 +1040,7 @@ Well, every time reincarnation occurred in the Gnostic documents and so on, yes,
 All right, Professor, hold it right there, Professor Emeritus Jim Deardorff. His book, Celestial Teachings. Remember, you've got to get this newsletter ordered now. Get our newsletter ordered now. We're on deadline. The number is 1-800-917-4278. They're open twenty four hours a day, including right now. 1-800-917-4278. Dreamland, right back.
 
 [01:19:36] Ross Mitchell:  
-The Kingdom of Nye. You're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255, 1-800-618-8255. First time callers, area code 702, 727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
+The Kingdom of Nye. You're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255, 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [01:20:00] Art Bell:  
 It sure is, and this is Dreamland. Good evening. My guest is Professor Emeritus Jim Deardorff. He's here talking about his research in his book Celestial Teachings, and we'll get back to the professor in just a moment. All right, back now to Professor Deardorff. Professor, are you there?
@@ -1366,7 +1366,7 @@ There's no way of proving any of that, and I think it's just conjecture to say t
 All right, Professor. On that note, stand by. We'll be back to you, Professor Emeritus Jim Deardorff is my guest. We'll be back.
 
 [01:38:42] Ross Mitchell:  
-From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First time callers, area code 702, 727-1222, 727-1222, or the wildcard line at area code 702, 727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First time callers, area code 702-727-1222, 727-1222, or the wildcard line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [01:39:13] Art Bell:  
 Now again, here I am. My guest is Professor Jim Deardorff, Professor Emeritus. The discussion circulating around his book Celestial Teachings, and we'll get back to him in just a moment. Professor Deardorff, are you there?
