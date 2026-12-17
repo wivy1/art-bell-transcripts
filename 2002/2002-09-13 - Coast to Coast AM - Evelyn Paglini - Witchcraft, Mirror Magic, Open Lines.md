@@ -421,7 +421,7 @@ Well, it was more like hypnosis.
 [00:40:36] Art Bell:  
 Okay. Well, that's yes. You can be regressed hypnotically. Listen, I'm sorry. We've got to go. Evelyn Paglini, one more break, and that'll be very shortly. Stay right there.
 
-[00:42:44] Ross Mitchell:  
+[00:42:44] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:43:31] Art Bell:  
@@ -679,7 +679,7 @@ Oh, much more easily. Much more easily.
 [01:01:26] Art Bell:  
 I believe that. There's a hold on, Evelyn. There's something about the unmanaged mind. In other words, as we grow and we're told certain things are not possible and silly and ridiculous and don't even think about them. It's kind of like Peter Pan, right? Some of you out there, I know, you never fully grow up. That may be a good thing, or not, for functioning in the world. But for those who don't fully grow up like Peter Pan, you can still indulge seeing things in mirrors that others might not see. From the high desert, I'm Art Bell with Evelyn Paglini, one of our nation's leading parapsychologists, witch type persons. We'll be right back.
 
-[01:03:44] Ross Mitchell:  
+[01:03:44] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:04:19] Art Bell:  
