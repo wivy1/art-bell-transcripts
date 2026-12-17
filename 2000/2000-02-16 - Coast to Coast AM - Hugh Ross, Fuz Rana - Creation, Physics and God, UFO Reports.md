@@ -721,7 +721,7 @@ All right, doctors, we're at the top of another hour, and I've had you on for tw
 [01:19:25] Hugh Ross:  
 Sure,
 
-[01:19:26] Unknown Speaker 2:  
+[01:19:26] Fuz Rana:  
 Sure.
 
 [01:19:26] Art Bell:  
@@ -730,7 +730,7 @@ That's two shures. All right, then stay right where you are, and we'll be right 
 [01:19:36] Art Bell:  
 Two very learned gentlemen with perhaps a different point of view than yours. I'm Art Bell, and this is Coast to Coast AM, where that happens.
 
-[01:20:59] Unknown Speaker 3:  
+[01:20:59] Unknown Speaker 2:  
 Out.
 
 [01:21:55] Art Bell:  
@@ -1613,5 +1613,5 @@ Well, thank you very much, and so then, good night, Dr. Ross. Good night, Dr. Ra
 
 A lot to think about for anybody who is a thinking person. You've got a lot to think about from the show. For those who say, " My goodness, what are you doing?" Well, then listen to next hour or tomorrow night. What I'm doing is pretty much indiscernible from night to night. It's different every single night. That's how I intended it to be.
 
-[02:41:59] Unknown Speaker 4:  
+[02:41:59] Unknown Speaker 3:  
 Just do it.
