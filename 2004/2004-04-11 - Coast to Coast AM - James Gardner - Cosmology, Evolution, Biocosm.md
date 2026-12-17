@@ -587,7 +587,7 @@ That's a great question. And in fact, that was the situation that confronted Dar
 Well, everybody's going to scream for evidence. I mean, if you think that we were designed and/or that our environment was designed, what evidence might there be to support that?
 
 [00:48:38] James Gardner:  
-Well, one of the and that's another great question. If you look at the fundamental laws of nature and the dimensionless constants of physics, and I'll give you some hopefully some examples that won't be too esoteric. Let's take the process by which carbon is manufactured in the hearts of giant stars, giant supernovas, and you know carbon is not was not there at the moment of the Big Bang. It had to be manufactured when giant stars exploded. Well, the process by which that carbon is made is exquisitely sensitive to the fine tuning of certain energy levels in the precursor atoms to carbon.
+Well, one of the and that's another great question. If you look at the fundamental laws of nature and the dimensionless constants of physics, and I'll give you some hopefully some examples that won't be too esoteric. Let's take the process by which carbon is manufactured in the hearts of giant stars, giant supernovas, and you know carbon was not there at the moment of the Big Bang. It had to be manufactured when giant stars exploded. Well, the process by which that carbon is made is exquisitely sensitive to the fine tuning of certain energy levels in the precursor atoms to carbon.
 
 [00:49:28] Art Bell:  
 Now, so you're gonna you already lost.
@@ -617,7 +617,7 @@ But you have to, for that to happen, you have to have some carefully designed sp
 And your theory about how those speed bumps got to be there?
 
 [00:50:37] James Gardner:  
-Well, I think that what let me back up just a moment and say what I think is going on is that the universe is essentially in the process of coming to life. That the ability of the cosmos to give birth to life and into intelligent life is encoded as a kind of secret message, if you will, a subtext to the laws of physics, and that intelligent life is bound on a course of further evolution to acquire capabilities that we would could only think of as godlike in the distant future, and that its destiny is essentially to reproduce this universe and to create a successor universe, a baby universe, if you will, that itself will be endowed with the same kind of life-giving physical constants of nature.
+Well, I think that what let me back up just a moment and say what I think is going on is that the universe is essentially in the process of coming to life. That the ability of the cosmos to give birth to life and into intelligent life is encoded as a kind of secret message, if you will, a subtext to the laws of physics, and that intelligent life is bound on a course of further evolution to acquire capabilities that we could only think of as godlike in the distant future, and that its destiny is essentially to reproduce this universe and to create a successor universe, a baby universe, if you will, that itself will be endowed with the same kind of life-giving physical constants of nature.
 
 [00:51:42] Art Bell:  
 Put another way, we're on track to becoming gods ourselves.
@@ -1529,7 +1529,7 @@ Yeah, basically.
 Right. Okay.
 
 [01:59:44] James Gardner:  
-I don't disagree with that at all. In fact, I think that one of the but I think the two aspects work together. I think one of the great things about contemplating these mysteries about how and why the universe is biofriendly is that it forces us to think about our relationship with the cosmos. It almost requires us to look inward as well as outward, and to think that there was a wonderful way of putting it that Freeman Dyson, the Princeton physicist and also a great a very you know spiritually oriented individual, he said you have to think of us as atoms in God's mind. That was the way he put it. I thought that was a very eloquent way of expressing that view.
+I don't disagree with that at all. In fact, I think that one of the but I think the two aspects work together. I think one of the great things about contemplating these mysteries about how and why the universe is biofriendly is that it forces us to think about our relationship with the cosmos. It almost requires us to look inward as well as outward, and to think that there was a wonderful way of putting it that Freeman Dyson, the Princeton physicist and also a great a very you know spiritually oriented individual, he said, "You have to think of us as atoms in God's mind." That was the way he put it. I thought that was a very eloquent way of expressing that view.
 
 [02:00:37] Art Bell:  
 Well, this whole thing is rather eloquent, but has the potential to be also somewhat depressing if you're right. I mean, in some ways, and for a lot of people, and certainly spiritually, this is like a, you know, a right hook to the jaw.
@@ -1577,7 +1577,7 @@ And I think that's absolutely true.
 So, what I mean, in the scheme of things, wouldn't the odds be pretty good that the force that created the environment that allowed us would check back on the environment from time to time.
 
 [02:03:01] James Gardner:  
-Maybe and maybe not. That's an open question. I think it's certainly a possibility. And as I said earlier, I think we have to be we have to be open minded with regard to things that we're not used to being open minded about.
+Maybe and maybe not. That's an open question. I think it's certainly a possibility. And as I said earlier, I think we have to be open minded with regard to things that we're not used to being open minded about.
 
 [02:03:15] Art Bell:  
 Or even if we get very open minded about this, you would think that the creative force, whatever it might be, would want to see how it was going at some point. That's just
@@ -1784,7 +1784,7 @@ And in the Golden Rule, there's like a dozen of those. The Islamic being the mos
 Or one of my frequent guests, Dr. Michio Kaku, he is fond of saying that the theory of everything, that which brings it all together, that magic moment, may be an equation no longer than your thumb. What do you think, James?
 
 [02:20:57] James Gardner:  
-I think that's very possibly true. Interesting when you have him on next time to ask him what he thinks about the possibility that superstring theory, which is his field of expertise, seems to allow millions and zillions of different kinds of universes, with no one of them mathematically favored, and in only a tiny fraction of which would be life-friendly. And how can that mystery be solved?
+I think that's very possibly true. It would be interesting when you have him on next time to ask him what he thinks about the possibility that superstring theory, which is his field of expertise, seems to allow millions and zillions of different kinds of universes, with no one of them mathematically favored, and in only a tiny fraction of which would be life-friendly. And how can that mystery be solved?
 
 [02:21:33] Art Bell:  
 And I would ask of Dr. Kaku and yourself because you're really sort of in the same. I don't know. You're over there standing there with Dr. Kaku in a lot of the ways you believe, though he may not share exactly the same beliefs, you're kind of in the
@@ -1865,7 +1865,7 @@ It could be that deep, that profound a juncture. Because what it really would me
 Yes, but you know, if this were common, and even ruling out those who would blow themselves to smithereens before they made it, on it, James, there ought to be numerically quite a number out there. There ought to be. Look at all those stars. Look at all those planets going around those stars. They ought to be quite a few of them. Yep. And we should be in contact by now.
 
 [02:28:59] James Gardner:  
-Well, that's- it is a mystery, I must say. And I don't. I don't know that. And if we ultimately do not succeed in the SETI research. I think that's a very serious blow to my theory.
+Well, that's- it is a mystery, I must say. And I don't. I don't know that. And if we ultimately do not succeed in the SETI research, I think that's a very serious blow to my theory.
 
 [02:29:18] Art Bell:  
 Well, you know, I've what have I heard? I've heard that if I believe that it was it Seth who made the comment. I believe Seth is quoted, or somebody from SETI is quoted as saying that if they don't get somewhere in the next, I can't remember, forty or maybe fifty years or something like that, there's going to have to be a statement made that we.
