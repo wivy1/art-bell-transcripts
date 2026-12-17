@@ -327,7 +327,7 @@ Okay. And so this is what happens, for example, at death when somebody, you know
 [00:19:57] Art Bell:  
 All right, doctor. We'll pick up with the astral plane when we get back. My guest is Doctor Fred Bell, and we're off somewhere into the astral plane. We will be talking about time travel and the Philadelphia experiment coming up. You're listening to the CBC Radio Network.
 
-[00:20:51] Ross Mitchell:  
+[00:20:51] Ross Mitchell (recording):  
 Call Art Bell toll-free. West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [00:21:14] Art Bell:  
@@ -698,7 +698,7 @@ Right, right. And what happened was, you see, that down at the Bermuda Triangle,
 [00:40:56] Art Bell:  
 Absolutely, Doctor. Hold it right there. We'll be back to you, and when we do come back, we will talk about the Philadelphia experiment and what you know about it. Gee, I wish I'd seen that machine in Long Beach before he had to tear it down. You're listening to the American CBC Radio Network. I'm Mark Bell.
 
-[00:41:48] Ross Mitchell:  
+[00:41:48] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:42:13] Art Bell:  
@@ -1040,7 +1040,7 @@ Handmade in beautiful cherry wood. It's got secret compartments. The family tree
 [01:01:07] Art Bell:  
 All right. Well, yeah, I know something about my family tree, Doctor. Hold on, we'll be back to you at the bottom of the hour. If you have any questions for Doctor Fred Bell, I don't think any relation. Then come now from the high desert. This is radio that is strange. I'm Art Bell.
 
-[01:02:03] Ross Mitchell:  
+[01:02:03] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [01:02:25] Art Bell:  
@@ -1832,7 +1832,7 @@ Great. Have a good night.
 [01:41:16] Art Bell:  
 All right, you take care. Yeah, I really do. I've got a story I've got to tell you all that you're just. It'll absolutely blow you away. I guarantee it. All right, I'm Art Bell, and this is the CBC Radio Network. Don't touch that
 
-[01:42:10] Ross Mitchell:  
+[01:42:10] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [01:42:35] Art Bell:  
@@ -2130,7 +2130,7 @@ If you're listening, I love you.
 [02:02:33] Art Bell:  
 All right. Stay the hell out of my closet, believe me. That would not be a safe astral journey for you at all. Well, from the radio program that will do anything at all, we'll be back and do more of it. Open lines. Anything you want to talk about is fair game. I'm Art Bell, and
 
-[02:03:53] Ross Mitchell:  
+[02:03:53] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:04:26] Art Bell:  
@@ -2589,7 +2589,7 @@ The TRM. You know, some of the old fogies listen to that stuff. But, I'm, you kn
 [02:22:26] Art Bell:  
 Right. I'm trying to prove a point, and you're really helping me. I I appreciate it, Thank you for the next thirty minutes, truckers only. From the High Desert, this is CBC.
 
-[02:23:30] Ross Mitchell:  
+[02:23:30] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255. Truckers only 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [02:23:52] Art Bell:  
@@ -3311,7 +3311,7 @@ If they would put these millions of dollars towards lobby groups, you know, in C
 [02:43:13] Art Bell:  
 You are exactly right, my friend. Thank you. But of course, temporarily, you know, they get very attracted by the money, and they think that that's what the truckers are listening to because they call it a truckers' network. They think that's what truckers are listening to. Well, I could have taken a million more, but I thought I'd give you 30 minutes of an example of what the truckers are listening to. So, guys and gals, thank you. And if you listen to a station, take a minute, call them up, and let them know what you really
 
-[02:44:16] Ross Mitchell:  
+[02:44:16] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:44:42] Art Bell:  
@@ -3869,7 +3869,7 @@ Tell her to drink coffee.
 [03:04:28] Art Bell:  
 Oh, oh, I know. Thank you. Here. All right. right, take care. We'll be right back. This is CBC.
 
-[03:05:08] Ross Mitchell:  
+[03:05:08] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [03:05:39] Art Bell:  
