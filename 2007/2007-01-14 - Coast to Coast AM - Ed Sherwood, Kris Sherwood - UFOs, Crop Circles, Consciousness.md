@@ -294,7 +294,7 @@ You feel as though it's something catastrophic.
 [00:36:17] Caller 8 (Tiffany):  
 I feel that way. Maybe it's the other signs that I see in addition to just that. But when you have two like people,
 
-[00:36:26] Unknown Speaker 1:  
+[00:36:26] Art Bell:  
 All right.
 
 [00:36:26] Art Bell:  
@@ -423,7 +423,7 @@ How do you know they're benevolent?
 [00:51:39] Ed Sherwood:  
 In my experience, I can say that I've experienced both. I've had close encounters in my past that have involved encountering a being, and the experience was very positive. It was an abduction type experience. It taught me a lot and opened my mind to many things. And on the other hand, though, I have had one or two encounters that were very frightening, very negative, very unpleasant. And so we have to discern. I mean, obviously, there's more than one kind visiting. There's more than one type of experience, and to know which is which, because that's a very good question when they're turning up in your sky. I think that you'll know them by the way they behave, and that's one of the best guides we have. And
 
-[00:52:32] Unknown Speaker 2:  
+[00:52:32] Unknown Speaker 1:  
 Okay,
 
 [00:52:33] Art Bell:  
@@ -549,7 +549,7 @@ All right, I'm getting a lot of messages. One's from Mark in Lake Worth, Florida
 [01:06:03] Ed Sherwood:  
 I transferred the tape on onto VHS and then played on TV and then photographed it.
 
-[01:06:09] Unknown Speaker 3:  
+[01:06:09] Unknown Speaker 2:  
 Yeah,
 
 [01:06:10] Ed Sherwood:  
@@ -654,7 +654,7 @@ Thirty-five thousand years ago, just suddenly humanity had fire and and was draw
 [01:20:29] Art Bell:  
 All right, the two of you have been a long time crop circle investigators.
 
-[01:20:35] Unknown Speaker 4:  
+[01:20:35] Unknown Speaker 3:  
 Yeah.
 
 [01:20:36] Art Bell:  
@@ -867,7 +867,7 @@ Thank you. We'd love to. Thank you so much. Let's come back, and the images that
 [01:55:48] Art Bell:  
 All right. All right. We'll do that. So for now, Ed and Kris Sherwood, thank you very, very much for being here. Thank you.
 
-[01:55:55] Unknown Speaker 5:  
+[01:55:55] Unknown Speaker 4:  
 And when
 
 [01:55:56] Ed Sherwood:  
@@ -1056,7 +1056,7 @@ I've been chasing this one because it's one that you sent after me.
 [02:06:52] Art Bell:  
 Well, part
 
-[02:06:53] Unknown Speaker 6:  
+[02:06:53] Unknown Speaker 5:  
 Of
 
 [02:06:53] Caller 13 (J.C.):  
@@ -1533,7 +1533,7 @@ And during what part? Because I've got a copy.
 [02:32:27] Caller 26 (James):  
 Well, good. our driver is on top of the boat and it's kind of like dark, and he's looking through this thing that he brought, a bag or something, for a gun.
 
-[02:32:38] Unknown Speaker 7:  
+[02:32:38] Unknown Speaker 6:  
 Right.
 
 [02:32:38] Art Bell:  
