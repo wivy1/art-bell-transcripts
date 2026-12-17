@@ -5,7 +5,7 @@
 **Topics:** Remote Viewing, Parapsychology, Bigfoot Claim  
 
 [00:00:29] Art Bell:  
-From the high desert and the Great American Southwest. Happy New, Good Evening, Good Morning, Good Afternoon, wherever you may be across this great land of ours and well beyond. I'm Art Bell, and this, of course, is Coast to Coast AM. Glad to be with you, and glad to welcome yet more new affiliates. KWFS in Wichita Falls, Texas, on down Texas Way, 1290 on the dial. Welcome W-, make that KWTX in Waco, Texas, 1230 on the dial. Great to be on in Waco too, and WCCF in Punta Gorda, Florida, 1580 on the dial. Welcome to the great growing nearing 500 network. For all the years I've been on radio, I've wanted to hit the number of 500, and I'm telling you, we are that close, just that close. In a few moments, I've got a rather bizarre, but for this show perhaps somewhat normal story to tell you. I think you'll find it absolutely fascinating. Don't move. Something very strange has happened in Michigan, and Rob is here to tell us all about it. Rob, welcome to the program.
+From the high desert and the Great American Southwest. Happy New, Good Evening, Good Morning, Good Afternoon, wherever you may be across this great land of ours and well beyond. I'm Art Bell, and this, of course, is Coast to Coast AM. Glad to be with you, and glad to welcome yet more new affiliates. KWFS in Wichita Falls, Texas, on down Texas Way, 1290 on the dial. Welcome W-, make that KWTX in Waco, Texas, 1230 on the dial. Great to be on in Waco too, and WCCF in Punta Gorda, Florida, 1580 on the dial. Welcome to the great, growing, nearing-500 network. For all the years I've been on radio, I've wanted to hit the number of 500, and I'm telling you, we are that close, just that close. In a few moments, I've got a rather bizarre, but for this show perhaps somewhat normal, story to tell you. I think you'll find it absolutely fascinating. Don't move. Something very strange has happened in Michigan, and Rob is here to tell us all about it. Rob, welcome to the program.
 
 [00:01:44] Caller 1 (Rob):  
 Thank you.
@@ -1247,7 +1247,7 @@ And we then agreed that on ten separate days, he would visit one of those sites 
 Fair enough.
 
 [00:50:56] Marilyn Schlitz:  
-And their goal was to evaluate it to see whether we were just like, you know, if you look at clouds and somebody says I see a seahorse, everybody sees a seahorse.
+And their goal was to evaluate it to see whether we were just like, you know, if you look at clouds and somebody says, "I see a seahorse," everybody sees a seahorse.
 
 [00:51:05] Art Bell:  
 Okay, so you say there. How many of the remote viewers were there?
@@ -2819,13 +2819,13 @@ All right,
 Something happened to him.
 
 [02:44:09] Art Bell:  
-Yeah, I hear you, doctor.
+Yeah, I hear you. Doctor?
 
 [02:44:12] Marilyn Schlitz:  
 Well, let's see. There's a lot in that. Certainly, it reveals the complexities of all the stuff we're talking about, and that anything that can be used for good can potentially be used for harm. It's an irony for me that to wake up, he had to go to sleep, which was, you know, probably he lost consciousness and then regained consciousness in a new way. One can't conclude that that was a causal connection. There are many ways in which these kind of things work. I mean, one possibility is that you picked up on the fact ahead of time that it was going to happen, not that you caused it, but that you perceived it. Again, you know, is this a remote viewing thing or is this a mind over matter thing? It might not have had anything
 
 [02:44:59] Art Bell:  
-Could be precognition.
+That's true. It could be precognition.
 
 [02:45:02] Marilyn Schlitz:  
 It could be a perception of something, and then you personalized it because it fit with your feelings about this kid. You know, but rather than thinking that you were the cause of it, I think it's easier to think about it as the possibility that you perceived something.
