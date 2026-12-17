@@ -193,7 +193,7 @@ Anytime, anytime, JC, anytime. Bring it on.
 That's right for the Lord.
 
 [00:23:09] Art Bell:  
-Hey, let's get it. Let's get a little update. What's the latest on Edna? You said she was going to come crawling… Wait minute! You said she was gonna come crawling back to you, J.C.
+Hey, let's get it. Let's get a little update. What's the latest on Edna? You said she was going to come crawling… Wait a minute! You said she was gonna come crawling back to you, J.C.
 
 [00:23:19] JC:  
 Very soon she will come crawling back to me on her hands and knees, and wringing and writhing and begging for forgiveness from me.
@@ -692,7 +692,7 @@ Immediately. Yeah, immediately.
 Because we know you were awake at 2:17. Now you're telling me you went and got in bed,
 
 [01:06:24] Whitley Strieber:  
-And then suddenly I was in a bed and in a in what appeared to be a different room, and it had there were dogs there. There were dogs on the floor, and so I thought I didn't know quite what to think, and I got up, and I thought Anne had let dogs into the house somehow, and that they were had come under the bed. And I was going to say to her, "You know, what is going on?" I thought that while I was in the den, she must have let the dogs in. I couldn't understand how else they'd gotten into the place. But I got up and I stepped into the living room to see if the door had come open. And it was not the same room; it was a completely different house. It was very strange. It had artificial trees in it. I mean, it was just radically different from anything I'd ever seen before. But there was such a almost a sense of déjà vu about it. It was like a place I had I've always known. And then there was a then the next thing I knew, I went back into the bedroom because I was afraid, for reasons that have to do with an experience I had over twenty years ago, about twenty years ago. I was afraid that I had gotten lost in this strange place. I rushed back into the bedroom. She was still lying in the bed. Now there were no dogs there.
+I got in bed, and then suddenly I was in a bed and in a in what appeared to be a different room, and it had there were dogs there. There were dogs on the floor, and so I thought I didn't know quite what to think, and I got up, and I thought Anne had let dogs into the house somehow, and that they were had come under the bed. And I was going to say to her, "You know, what is going on?" I thought that while I was in the den, she must have let the dogs in. I couldn't understand how else they'd gotten into the place. But I got up and I stepped into the living room to see if the door had come open. And it was not the same room; it was a completely different house. It was very strange. It had artificial trees in it. I mean, it was just radically different from anything I'd ever seen before. But there was such a almost a sense of déjà vu about it. It was like a place I had I've always known. And then there was a then the next thing I knew, I went back into the bedroom because I was afraid, for reasons that have to do with an experience I had over twenty years ago, about twenty years ago. I was afraid that I had gotten lost in this strange place. I rushed back into the bedroom. She was still lying in the bed. Now there were no dogs there.
 
 [01:07:53] Art Bell:  
 But you confirmed it was Anne.
@@ -1033,7 +1033,7 @@ Oh my God!
 And then I entered my body, and I had no idea of what had just transpired. And so I said, "Well, good night," walked back upstairs, and went back to bed, and thought to lay there, thinking, "What in the world has happened?" Because I couldn't dismiss it. You know, what I like to do with these things is to say, "Well, it's got to be some kind of a dream," and then I can keep on going on with my life. But this one was pretty hard, and so I figured, okay, I'm just going to say that this didn't happen. The next morning, I told Anne about it. I had I felt like I when morning came, and I said, you know, this weird thing, and then we go down. We're making breakfast, and suddenly the boys' room of the boys' door opens. They're awake now, and they come rushing out. They say, yelling about me saying seeing Whitley, Whitley came down through the ceiling last night.
 
 [01:42:50] Art Bell:  
-The two boys said you came down through the ceiling.
+The two boys. The two boys said you came down through the ceiling.
 
 [01:42:54] Whitley Strieber:  
 They both saw this.
@@ -1162,7 +1162,7 @@ Well, look at me. Here's a guy.
 Well, you're plausibly deniable. I mean,
 
 [01:56:33] Whitley Strieber:  
-Very plausibly deniable. I'm a horror novelist.
+I'm very plausibly deniable. I'm a horror novelist.
 
 [01:56:36] Art Bell:  
 Somebody can, yeah. Somebody can sit out there and listen to all this and say, "Ah, come on."
