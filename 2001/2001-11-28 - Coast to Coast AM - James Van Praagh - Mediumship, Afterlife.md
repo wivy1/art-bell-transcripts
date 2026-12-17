@@ -701,7 +701,7 @@ Ah, people don't realize how much they depend on power and how much they would m
 All right, bye bye.
 
 [00:38:14] Art Bell:  
-All take care. James Van Praagh is coming up. He's got a brand new book called Heaven and Earth. He is probably America's premier psychic man who talks to the dead. He's an incredible guy. So, phone connections allowing, James Van Praagh coming up next. Don't touch that dial.
+All right, take care. James Van Praagh is coming up. He's got a brand new book called Heaven and Earth. He is probably America's premier psychic man who talks to the dead. He's an incredible guy. So, phone connections allowing, James Van Praagh coming up next. Don't touch that dial.
 
 [00:39:10] Art Bell:  
 James Van Praagh is arguably the single most famous and successful spiritual medium of our time, world renowned for his extraordinary ability to communicate with spirits of men, women, children, and even animals who have died. His lectures, demonstrations, and spiritual tours have drawn thousands of people in the U.S. and well abroad. He's been a featured speaker on Oprah, Larry King Live, countless other TV and radio shows, including this program, as well as being interviewed in the New York Times, People magazine, just about everywhere, really. A television miniseries is being produced based on his first book, Talking to Heaven. This CBS special will star actor Ted Danson, and is scheduled to air in February of 2002. Van Praagh is also in production for a new TV talk show, Beyond with James Van Praagh. So he's got a lot going on in his life. In a moment, he'll share it with us. James Van Praagh, welcome to the program. James, great to have you.
@@ -719,10 +719,10 @@ It's been about yeah, maybe close to a year.
 And so now you're doing all kinds of stuff. You've got a special coming out.
 
 [00:40:20] James Van Praagh:  
-Yes, I have a miniseries actually coming out, four hour miniseries with Ted Danson and Mary Steenburgen, his wife, Jack Palance, Queen Latifah, and Diane Ladd.
+Yes, I have a miniseries actually coming out, a four-hour miniseries with Ted Danson and Mary Steenburgen, his wife, Jack Palance, Queen Latifah, and Diane Ladd.
 
 [00:40:29] Art Bell:  
-My my my, it's going to be what, the story of your life?
+My, my, my. It's going to be what? The story of your life?
 
 [00:40:33] James Van Praagh:  
 Well, it's going to be the story of my how I began to become aware of my psychic ability and my into you know my whole ability to communicate with spirit, and then it goes into the last part would be based upon one of the readings I did for someone, who actually turned out to be a lady who came to me, who assumed her son committed suicide. He came through and told her no, I did not commit suicide. I was murdered by my best friend over a bad drug deal, and he came through and gave her details, the name of the person, and all these incredible things. She went and checked with the police. They got this guy. He admitted it, and now he's behind bars. This is amazing.
@@ -2261,7 +2261,7 @@ I will. Thank you. I wondered if you could explain a little bit about the differ
 Right, trance mediumship. Right. Well, you know, again, I mean, it's hard to say this because I know some wonderful physical mediums who do trance work. You know, like attracts like, and if you're working from a high vibration of energy and a loving energy, you will attract that. I personally have done it to trance, but I do not like it. And the reason I don't like it is because I'm a control freak. I like to be in control. I'm on the physical earth. I want to stay on the earth. There's no reason for me to walk out of the earth this time. I'm really leery of those who do trance. I'm sorry to say, I'm very leery. And I must, when someone goes into trance, I must hear what that message, the nuances of that message are, in order to know if that person is real or it's their ego getting through and doing that. Because I've seen so much of that where it's ego. But I also must say to you, there is some overshadowing of spirit where there could be. You have to listen to the truth of that message, what it sounds like. As far as evil trance work, I really don't know what you mean by evil per se. When they go into trance.
 
 [02:30:45] Art Bell:  
-All right. Listen, we're rapidly running out of time, but I want to cover a couple of things. Your new book is, I guess, in bookstores now. Right now, `Amazon.com`, all the usual suspects.
+All right. Listen, we're rapidly running out of time, but I want to cover a couple of things. Your new book is, I guess, in bookstores now. Right now, `amazon.com`, all the usual suspects.
 
 [02:30:58] James Van Praagh:  
 That's right, Heaven and Earth. Yep.
@@ -2273,7 +2273,7 @@ How do you like this book compared to your first?
 Well, actually, people have compared it to Talking to Heaven. They said of the four books I've done, this one is very close to Talking to Heaven because it's a basic psychic guidebook. It teaches people on a very easy reading level. You know, I write very simply because I don't like to read books personally that are complex. I like to pick up any page, open up any page, and get something, and that's how this is written. I really like this as a practical way to begin to listen to that inner voice. So I really, really love it that way.
 
 [02:31:29] Art Bell:  
-All right, your CBS special with Ted Danson.
+All right, your CBS special with Ted Danson?
 
 [02:31:32] James Van Praagh:  
 That CBS miniseries will be out in February called "Talking to Heaven," and my own TV show, which you're going to be a guest on one day, Art, will be called "Beyond," and that's going to be on in September, and it's a daily talk show.
@@ -2321,10 +2321,10 @@ Your next book signing is where?
 My next book signing is in San Francisco at Corte Madera, and that's on December 8th. That's on my website, `vanpraagh.com`.
 
 [02:33:05] Art Bell:  
-All right. Well, I imagine you're going to get a big crowd there. All right, my friend. As always, what an incredible program. Thank you so much. God bless.
+All right. Well, I imagine you're going to get a big crowd there. All right, my friend. As always, what an incredible program. Thank you so much.
 
 [02:33:13] James Van Praagh:  
-Art, thank you so much.
+God bless, Art. Thank you so much.
 
 [02:33:15] Art Bell:  
 Good night.
