@@ -596,7 +596,7 @@ A caller to a popular conspiracy talk radio show out of Ozark, Alabama, which is
 
 You might think, with the vast reach of the Western world, there's no longer remains of any peoples unaware of the conveniences of modern society. We didn't look further than the Andaman Islands in the Bay of Bengal to disprove this notion, and they're one of the last uncontacted people on the Earth. Estimates on their population vary greatly, in large part due to the hostility expressed by the islanders. Counts range from as low as 40 to as high as 500. Contact efforts have been made by Indian officials many times in the last century, and none of them have ended well. All recent observations of the island have been made from a great distance, and as such, getting an accurate head count remains difficult. The Sentinelese people are hunter-gatherers and are thought to have directly descended from the first human populations to emerge from Africa and have probably lived in the Andaman Islands for up to 60,000 years. As hunter-gatherers, it goes without saying that this group doesn't have any agricultural capabilities. More interestingly, there's no evidence that the Sentinelese have controlled fire. They're about as primitive of a people as one might hope to find in 2015. But don't expect to visit this island paradise soon, as the inhabitants of this isolated, remote island kill all visitors on sight. I'm Leo Ashcraft for Dark Matter News.
 
-[02:16:00] Ross Mitchell:  
+[02:16:00] Ross Mitchell (recording):  
 The clock strikes twelve, and Midnight in the Desert is pounding packets your way on the Dark Matter Digital Network. To call the show, please direct your finger digits to dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [02:16:17] Art Bell:  
