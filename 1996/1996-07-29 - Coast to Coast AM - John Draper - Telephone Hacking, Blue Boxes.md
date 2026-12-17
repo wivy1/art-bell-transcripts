@@ -1840,7 +1840,7 @@ That's all.
 Oh, I see.
 
 [01:29:10] Caller 2 (Steve):  
-First of all, was a September of yours named Trey, who had the Republican National Convention ' 72 in San Diego?
+First of all, was a September of yours named Trey, who had the Republican National Convention '72 in San Diego?
 
 [01:29:19] Art Bell:  
 Oh no!
@@ -1861,7 +1861,7 @@ Do you?
 Man, I meet so many people, I can't remember everybody.
 
 [01:29:45] Caller 2 (Steve):  
-Think back to the ' 70s. He was one of the premier phone freaks at the time.
+Think back to the '70s. He was one of the premier phone freaks at the time.
 
 [01:29:50] Art Bell:  
 All right. Now, is this? Is this? He says it's somebody who bugged the Republican Convention. I'm shocked.
@@ -1903,7 +1903,7 @@ That's
 Right.
 
 [01:30:35] Caller 2 (Steve):  
-Go ahead. There was a publication put out by the Yippies through the late ' 60s through 1980 called and Tap,
+Go ahead. There was a publication put out by the Yippies through the late '60s through 1980 called and Tap,
 
 [01:30:46] John Draper:  
 Yeah,
@@ -2209,7 +2209,7 @@ I'm calling from Houston.
 Houston, Texas. All right.
 
 [01:40:04] Caller 4:  
-I have a question. Actually, I have two questions. My first question, Captain, I was wondering if you had any sort of relationship, whether it was positive or negative, with Mitnick or Rostow during the break in at Cosmos back in the early ' 80s.
+I have a question. Actually, I have two questions. My first question, Captain, I was wondering if you had any sort of relationship, whether it was positive or negative, with Mitnick or Rostow during the break in at Cosmos back in the early '80s.
 
 [01:40:18] John Draper:  
 Okay. I remember getting a call from Susan Thunder. I believe it was one of the conferences they had an AT&T T conference bid set up at one point. I was at that time living in Hawaii. I did believe get another call shortly after that, a few months after I had returned back to the mainland. And that was probably about it. I hadn't really had much con, had no contact at all with Mitnick. Mitnick came at a much later time. Nor did I. I've actually, I recall talking to him one time. It was a very brief conversation. It was with another person, and that was it. He wasn't that interested in talking to me. What about Roscoe? Roscoe, I talked with. I actually visited Roscoe at one point. Okay,
@@ -2218,7 +2218,7 @@ Okay. I remember getting a call from Susan Thunder. I believe it was one of the 
 Now none of the rest of us know who these people are.
 
 [01:41:18] John Draper:  
-Yeah, I actually this is a very smart individual. This guy, he seems to know quite a lot. He's all, because I've just been reading a whole bunch of books on a, a lot of the hackers back in the early ' 80s and stuff. And it seems like there was a tight knit group of people back then, but for some reason or another, there was a lot of backstabbing off there, and you had a. Oh well, okay. From what I understand, I believe this happened in ' 83, ' 84. There were the what we called the LA Wars.
+Yeah, I actually this is a very smart individual. This guy, he seems to know quite a lot. He's all, because I've just been reading a whole bunch of books on a, a lot of the hackers back in the early '80s and stuff. And it seems like there was a tight knit group of people back then, but for some reason or another, there was a lot of backstabbing off there, and you had a. Oh well, okay. From what I understand, I believe this happened in '83, '84. There were the what we called the LA Wars.
 
 [01:41:46] Art Bell:  
 The LA Wars.
@@ -3078,7 +3078,7 @@ Oh, I appreciate that.
 First time caller line, you're on the air with Captain Crunch. Hello.
 
 [02:10:46] Caller 18:  
-Hi, all right. I'd like to ask the captain. I was back in the ' 70s. I was doing it too.
+Hi, all right. I'd like to ask the captain. I was back in the '70s. I was doing it too.
 
 [02:10:52] Art Bell:  
 Sure. Where Where are you, sir?
@@ -3087,7 +3087,7 @@ Sure. Where Where are you, sir?
 Oh, I'm calling from San Francisco.
 
 [02:10:56] Art Bell:  
-You sound too young to have been doing that in the ' 70s.
+You sound too young to have been doing that in the '70s.
 
 [02:10:58] Caller 18:  
 Well, thanks, but I'm 48.
@@ -4501,7 +4501,7 @@ Right?
 So I guess a telephone to a blind person is is their connection to the world.
 
 [02:58:43] John Draper:  
-This, yeah, this was like in the ' 60s. And in the ' 60s, a freak is also and also is also something
+This, yeah, this was like in the '60s. And in the '60s, a freak is also and also is also something
 
 [02:58:54] Art Bell:  
 To care see
@@ -4519,7 +4519,7 @@ Somebody different. Yeah, yeah, you got. And so that term could have been derive
 No, no, I've got it. No, that's that's I've always wanted to know about that. You just told me. Thank you. First time caller line, you're on the air with Captain Crunch. Hi.
 
 [02:59:18] Caller 36:  
-Hi. I'm calling because I'm one of those phone phreaks from back in the ' 50s. Oh
+Hi. I'm calling because I'm one of those phone phreaks from back in the '50s. Oh
 
 [02:59:23] Art Bell:  
 Boy. Where Where are you now? Can you tell us?
@@ -4674,7 +4674,7 @@ Well, remember you were saying sometimes when you pick up the phone, someone's o
 It. Yep.
 
 [03:07:18] Caller 40:  
-Well, in ' 94, I've been fighting this since ' 93. U.S. West came out did a complete overhaul of my telephone system. This is when my troubles started. Okay,
+Well, in '94, I've been fighting this since '93. U.S. West came out did a complete overhaul of my telephone system. This is when my troubles started. Okay,
 
 [03:07:29] Art Bell:  
 But we don't have time for

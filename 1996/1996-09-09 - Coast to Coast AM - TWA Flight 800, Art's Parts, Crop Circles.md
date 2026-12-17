@@ -2421,7 +2421,7 @@ And
 Coal miner
 
 [02:19:02] Caller 30 (John):  
-In the early ' 80s when Reagan got in there, it went down. You? Yeah, I'm talking about the the high sulfur coal.
+In the early '80s when Reagan got in there, it went down. You? Yeah, I'm talking about the the high sulfur coal.
 
 [02:19:12] Art Bell:  
 The economy went down further than the mines you worked in, huh?

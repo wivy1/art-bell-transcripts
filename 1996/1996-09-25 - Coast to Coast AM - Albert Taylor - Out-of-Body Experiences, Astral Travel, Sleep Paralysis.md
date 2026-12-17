@@ -1204,7 +1204,7 @@ Hi, Al Taylor. This is Peter from San Francisco.
 Hello, Peter.
 
 [02:09:19] Caller 2 (Peter):  
-Not unlike you, I've been fighting this thing since as a child in the ' 50s. So, Art, this is not a new phenomena.
+Not unlike you, I've been fighting this thing since as a child in the '50s. So, Art, this is not a new phenomena.
 
 [02:09:27] Art Bell:  
 Right.

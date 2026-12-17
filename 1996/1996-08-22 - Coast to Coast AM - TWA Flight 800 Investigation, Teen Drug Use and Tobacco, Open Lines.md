@@ -445,7 +445,7 @@ Good morning, Art.
 Good morning.
 
 [00:49:07] Caller 6:  
-I agree, it's a cover up, but I look at it a little differently. The more or less, what can I say? The Berkeley generation or the ' 60s people have been wanting to legalize marijuana for a long time.
+I agree, it's a cover up, but I look at it a little differently. The more or less, what can I say? The Berkeley generation or the '60s people have been wanting to legalize marijuana for a long time.
 
 [00:49:20] Art Bell:  
 What does marijuana have to do with it?
@@ -595,7 +595,7 @@ Yeah, I think they don't see. I think a lot of the people using the drugs don't 
 So our memories are woefully short.
 
 [00:57:40] Caller 8:  
-Yes. Yes. Yeah, they don't see the consequences of using them. The generation between the ' 60s and now saw the people who were in the ' 60s, and they have become and saw them go through college and then pass that, and they saw them that they couldn't really think that well or anything, and they couldn't have a really good life.
+Yes. Yes. Yeah, they don't see the consequences of using them. The generation between the '60s and now saw the people who were in the '60s, and they have become and saw them go through college and then pass that, and they saw them that they couldn't really think that well or anything, and they couldn't have a really good life.
 
 [00:58:07] Art Bell:  
 I think your point is tremendously well taken, and I'll add to it a little bit. Thank you, dear. I think she's right. I think that this generation has forgotten the effects, and I'll tell you something. There are some truly beautiful women that I've admired. I'm a connoisseur. I love beautiful women, as you know. And I have seen some of them in recent years, last couple of years, totally screw themselves up. And I mean women who just were stunningly beautiful, who have gotten into either booze or cocaine, and they have, in a span of about two years, taken a face to die for, and aged it right in front of my eyes. And I'm talking, and I won't name them, but I'm talking about public people now, Hollywood types. And it's obvious. I mean, you look at this once beautiful face, and it is wasted, hollow, aged, with lines where there ought not be lines. Yet for years and years and years, and like the picture of Dorian Gray, in the last couple of years, they've just literally disintegrated in front of my eyes, and it is sad. So I think this young lady is absolutely correct. I think that this generation is experiencing what they considered to be the benefits of drugs without having seen the downside. So I think that's a very good answer to why suddenly it's all happening again.

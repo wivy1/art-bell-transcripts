@@ -1932,7 +1932,7 @@ Right. Well, I have a a little statement about the Neanderthal man.
 Yeah, the late news. A lot of people are tuning in at midnight, so they won't know. The Reuters news is reporting that scientists have just announced that, according to research on noses, they have now determined that Neanderthal man had no relationship to modern man whatsoever. Which means the Neanderthal man was a totally separate species of sentient being. That's really weird, isn't it?
 
 [02:09:43] Caller 29 (Frank):  
-Well, he may not be completely different because, in Peter Thomas's Thomas's book on the short endless seas, he has a picture of a Neanderthal man with Professor Homme of the French Institute of Humanities. It was a book was printed back in the early ' 60s, and in Robert Charroux's book, A Hundred Thousand Years of Prehistory.
+Well, he may not be completely different because, in Peter Thomas's Thomas's book on the short endless seas, he has a picture of a Neanderthal man with Professor Homme of the French Institute of Humanities. It was a book was printed back in the early '60s, and in Robert Charroux's book, A Hundred Thousand Years of Prehistory.
 
 [02:10:14] Art Bell:  
 Actually, actually, I just talked to my wife a little while ago, and she said she assures me that some Neanderthals survive even today.

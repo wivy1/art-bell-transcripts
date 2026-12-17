@@ -771,7 +771,7 @@ No no not at all but I think it would have to do with how much the the animal tr
 All right, sir. Thank you very much for the call. The whole prospect is ugly to me. Kissing a rat. I kiss cats, but not a rat. I mean, somehow you go. You need to go. Take a piece of your lip away. West of the Rockies, you're on the air. Hello. All right, this is the Economist, Monterey.
 
 [01:17:26] Caller 18:  
-Yeah, yeah. Yeah, I saw Hillary Clinton's brilliant speech, but regarding your comment about Mr. Clinton, you know, changing all the time, you have to look to the Republicans to find this degree of hypocrisy and lies. They do it too. Oh, of course. Like, and they said they'd end Clinton in ' 92 said he'd end welfare as we know it, and now Bob Dole thing, we're going to end IRS. Doesn't that sound a little bit familiar?
+Yeah, yeah. Yeah, I saw Hillary Clinton's brilliant speech, but regarding your comment about Mr. Clinton, you know, changing all the time, you have to look to the Republicans to find this degree of hypocrisy and lies. They do it too. Oh, of course. Like, and they said they'd end Clinton in '92 said he'd end welfare as we know it, and now Bob Dole thing, we're going to end IRS. Doesn't that sound a little bit familiar?
 
 [01:17:55] Art Bell:  
 Yeah. Look, it's a trait of politicians. They do things that they think their constituents will like.
@@ -1896,7 +1896,7 @@ To me, did more to improve race relations than you know anyone I can think of. N
 To me, the best way to improve race relations is not to dwell on them, and the people that hurt us most are the ones on the radio and elsewhere that do nothing but dwell on racism. Period. And at any turn of an argument, will accuse somebody of being a racist.
 
 [02:17:17] Caller 34 (Greg):  
-Were you around? I'm forgiving. Were you around in the late ' 60s and early ' 70s? Were you a fan of Mission Impossible and Star Trek?
+Were you around? I'm forgiving. Were you around in the late '60s and early '70s? Were you a fan of Mission Impossible and Star Trek?
 
 [02:17:24] Art Bell:  
 Well, yes, I watched both, and I've been a Trekkie, and I still am.
@@ -2118,7 +2118,7 @@ No,
 No, it's. But if you you know if you live out in the country, I mean, you're living with certain realities, and there's drive time, and the density of patrol is not that great, and so if you want to, if you want protection, you better protect yourself. Oh,
 
 [02:30:05] Caller 36 (Don):  
-Absolutely! You know the police were not designed as a primary protective force; they were designed to supplement, you know, people's own protection of themselves. I wouldn't want my grandmother or mother to have to wait, you know, even two minutes on somebody trying to get there to them. I expect them to be able to defend themselves instantly if some crazy guy was trying to bust through their windows or whatnot. And as far as this argument of the militia goes, the National Guard was federalized, I believe, in the ' 60s or ' 50s, which means that's no longer a local force; that's national, and therefore they're no longer the militia.
+Absolutely! You know the police were not designed as a primary protective force; they were designed to supplement, you know, people's own protection of themselves. I wouldn't want my grandmother or mother to have to wait, you know, even two minutes on somebody trying to get there to them. I expect them to be able to defend themselves instantly if some crazy guy was trying to bust through their windows or whatnot. And as far as this argument of the militia goes, the National Guard was federalized, I believe, in the '60s or '50s, which means that's no longer a local force; that's national, and therefore they're no longer the militia.
 
 [02:30:43] Art Bell:  
 I appreciate your call, sir.
@@ -2418,7 +2418,7 @@ No, wrong, wrong, ah,
 Wrong. Well, all right. Then explain to me what you do want.
 
 [02:43:16] Caller 40:  
-We can't. The ' 50s, there was a reasonable life for the middle class, except it-you know-the blacks still didn't have a fair share. I would like it like that, but for everybody, including the blacks. Not a million black people in prison. Not a million black men in prison. The drugs. When a government can distribute drugs to their own country, they don't care about the country.
+We can't. The '50s, there was a reasonable life for the middle class, except it-you know-the blacks still didn't have a fair share. I would like it like that, but for everybody, including the blacks. Not a million black people in prison. Not a million black men in prison. The drugs. When a government can distribute drugs to their own country, they don't care about the country.
 
 [02:43:42] Art Bell:  
 Now wait a minute. You're starting to jump all around here. What kind of economy do you want? I mean, what exactly do you want?
