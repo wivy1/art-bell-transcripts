@@ -792,7 +792,7 @@ You have to understand that the first for archaeologists who are invested in the
 All right. Well, maybe you can describe
 
 [01:27:50] Graham Hancock:  
-To answer your question, very difficult for archaeologists to accommodate themselves to this. So the first and the first thing we're going to see is several years of intense, critical focus on these signs, to see if they can be dismissed. That will be the first thing that happens.
+To answer your question, very difficult for archaeologists to accommodate themselves to this. So the first and the first thing we're going to see is several years of intense, critical focus on these finds, to see if they can be dismissed. That will be the first thing that happens.
 
 [01:28:08] Art Bell:  
 But if everybody, if it's confirmed, and we're now five or ten years later-
@@ -825,7 +825,7 @@ Obviously not.
 If because that would account at the most for 400 feet of submersion.
 
 [01:29:55] Art Bell:  
-I've heard some people say as much as 900, but certainly no more, nowhere near 2,200.
+I've heard some people say as much as 900, but certainly no more, nowhere near 2,200 feet.
 
 [01:30:00] Graham Hancock:  
 Nowhere near 2,200, and nowhere near 900 too. Except that you do get variations around the world simply because of land subsidence and land elevation, which occurs in all of these places at the same time that the sea is going up and down. But generally speaking, you wouldn't find a greater depth of submersion than about 400 feet, which is a very great depth as a result of sea level rise. So, if these cities are submerged to 2,200 feet, the most logical conclusion to draw is that they must have been carried down to that depth in some kind of underwater landslide. This is possible. Apparently, it's particularly possible in that area. But of course, I'm jumping ahead of the finds and assuming that these are man-made structures. They may not be. They may not be man-made. I have a feeling. I hope they are.
@@ -861,10 +861,10 @@ Right. So, are you guessing they do know and have not said anything, or
 I think I am. Yeah, I expect. I expect I am. Although, frankly, the places where submarines go is not necessarily the same places that you'd expect to find submerged ruins.
 
 [01:34:24] Art Bell:  
-Perhaps not, but often-
+Perhaps not.
 
 [01:34:26] Graham Hancock:  
-In much deeper water. But I'd be very surprised if some anomalies have not been found. And indeed, we have reports from the Russians going back to the 1980s of quite a few very strange things being found in the Atlantic.
+They're often in much deeper water. But I'd be very surprised if some anomalies have not been found. And indeed, we have reports from the Russians going back to the 1980s of quite a few very strange things being found in the Atlantic Ocean.
 
 [01:34:37] Art Bell:  
 Oh, really? Okay, let's hold it right there. We're at the top of the hour. Graham Hancock is my guest from Great Britain. I'm Art Bell. This is Coast to Coast AM. We'll be right back.
@@ -1083,7 +1083,7 @@ This is also true, unfortunately.
 Do you think it's that bad?
 
 [01:55:38] Graham Hancock:  
-And it's often the case with new ideas that they seem outrageous at the time. Later, when a whole generation has passed away and a new generation is is has become the establishment, those ideas get accepted. It can happen again. But I must say, to be fair to archaeologists, they I do believe that confronted by evidence which they could not refuse, they would accept that they have to change their picture of the past. Well, it will be painful, but I think it will come. They're just going to require more evidence than they've got at the moment.
+And it's often the case with new ideas that they seem outrageous at the time. Later, when a whole generation has passed away and a new generation is is has become the establishment, those ideas get accepted. It can happen again. But I must say, to be fair to archaeologists, they I do believe that confronted by evidence which they could not refute, they would accept that they have to change their picture of the past. Well, it will be painful, but I think it will come. They're just going to require more evidence than they've got at the moment.
 
 [01:56:12] Art Bell:  
 Well, from what I've heard, and maybe I'm wrong, but what I've heard is that many archaeologists, when confronted with some evidence, some artifacts that they simply cannot explain, end up instead of doing what science should do and proceeding to find out, sort of just take it and put it up on the shelf and say, "Look, it doesn't fit. It's some kind of weird anomaly. Let's just not think about it and put it up there."
@@ -1343,7 +1343,7 @@ I call this relevancy in bumper music. Good morning, everybody. Graham Hancock i
 All right, I want to remind everybody: the best way to handle with transatlantic or Pacific calls there is a little time lag. So the best way to handle this is to have you ask a question in its entirety, and then pause and allow Graham to respond to it. Otherwise, if you try to conduct a very fast-paced two-way conversation, you end up sort of walking over each other. So it's kind of a learned talent, and so that's probably how you should try and ask your question of Graham just before going to the phones, and that's what we're about to do. Since we have found so much evidence for those with minds open enough, or in your case, people who are able to dive and see the evidence for themselves of something that occurred eleven thousand, eleven thousand five hundred years ago, whatever this great flood, then is there any evidence at all of going back yet another period or another period? In other words, anything suggesting that this may be a cyclical thing that happens about every eleven thousand five hundred years.
 
 [02:28:49] Graham Hancock:  
-I haven't concerned myself with areas further back than the end of the last ice age because it seems to me the simplest and the most obvious solution to the problem of the myth and to the problem of very puzzling underwater stretches. But I mean, one thing to bear in mind is I think most scientists are agreed that anatomically modern human beings, people who look just like you and me, who behave just like you and me, have been around for more than one hundred thousand years, possibly a lot more, but certainly for more than one hundred twenty thousand years, and it does seem bizarre that we should only achieve, you know, one high civilization, one pattern of civilization during that time. I mean, starting from about five thousand years ago or so, perhaps a bit before that. What were we doing with ourselves during the, you know, the other ninety-five thousand years? That's the problem for me.
+I haven't concerned myself with areas further back than the end of the last ice age because it seems to me the simplest and the most obvious solution to the problem of the myth and to the problem of very puzzling underwater structures. But I mean, one thing to bear in mind is I think most scientists are agreed that anatomically modern human beings, people who look just like you and me, who behave just like you and me, have been around for more than one hundred thousand years, possibly a lot more, but certainly for more than one hundred twenty thousand years, and it does seem bizarre that we should only achieve, you know, one high civilization, one pattern of civilization during that time. I mean, starting from about five thousand years ago or so, perhaps a bit before that. What were we doing with ourselves during the, you know, the other ninety-five thousand years? That's the problem for me.
 
 [02:29:48] Art Bell:  
 Are possibly coming and going at intervals?
@@ -1358,7 +1358,7 @@ Yeah. All right. Well, let's go to the phones. A lot of people want to ask you q
 Hi, is it me then?
 
 [02:29:59] Art Bell:  
-Hi. Where are you, even?
+Hi. Where are you, Eva?
 
 [02:30:01] Caller 16 (Eileen):  
 I am in Idaho. This is Eileen.
@@ -1376,7 +1376,7 @@ Bering Strait between Alaska and Siberia.
 Okay, that there was a break in the landmass that caused that did cause a very serious flood that was imprinted into the into humanity's subconscious, and everybody built a story around it, a myth around it. The thing is, is okay. That explains Europe. How does explain the fact that even Native Americans have a flood story?
 
 [02:31:08] Graham Hancock:  
-Because the flood or flooding was a universal phenomenon at the end of the ice age. I again come back to the basic figures which geologists accept, which is that all around the world, the amount of coastline it's not just coastline. In the case of China, for example, a thousand miles of coast was just wiped out. That when you add all these areas up, you come to an area which is ten million square miles, which is as big as a continent that been swallowed up by the sea and never properly looked at by archaeologists. It's true that there is a thing called marine archaeology, but they are primarily interested in shipwrecks because they don't believe that there are anything of great interest to find underwater regarding human settlements.
+Because the flood or flooding was a universal phenomenon at the end of the ice age. I again come back to the basic figures which geologists accept, which is that all around the world, the amount of coastline it's not just coastline. In the case of China, for example, a thousand miles of coast was just wiped out. That when you add all these areas up, you come to an area which is ten million square miles, which is as big as a continent that has been swallowed up by the sea and never properly looked at by archaeologists. It's true that there is a thing called marine archaeology, but they are primarily interested in shipwrecks because they don't believe that there are anything of great interest to find underwater regarding human settlements.
 
 [02:31:58] Art Bell:  
 Oh, by the way, somebody sent me an interesting note by computer when we were wondering earlier about the world's major technological militaries like ours and the Soviets and so forth. They said, "Well, look, you can imagine that if they had seen, plotted, or seen on sonar, or even visually any of the things we're talking about right now, they would certainly not say so because that would identify exactly where their subs had been." And exactly, don't do those things in the military.
@@ -1556,7 +1556,13 @@ Yes. Well, I think the most threatening ice mass is the ice mass on Antarctica, 
 And the problem with that is that it would occur almost as an instantaneous thing.
 
 [02:42:41] Graham Hancock:  
-Yeah, if it came a if it came as a slide of a massive quantity of ice at once, this would have very catastrophic effects. I mean, if an ice sheet the size of Canada falls into the sea, you can imagine what sort of splash it's going to- the displacement of huge amounts of water. I mean, it would that on its own would be a worldwide cataclysm of horrific extent.
+Yeah, if it came a if it came as a slide of a massive quantity of ice at once, this would have very catastrophic effects. I mean, if an ice sheet the size of Canada falls into the sea, you can imagine what sort of splash it's going to make.
+
+[02:42:59] Art Bell:  
+And tidal waves.
+
+[02:43:00] Graham Hancock:  
+And the displacement of huge amounts of water. I mean, it would that on its own would be a worldwide cataclysm of horrific extent.
 
 [02:43:09] Art Bell:  
 Indeed. Wildcard line, you're on the air with Graham Hancock. Hello.
@@ -1652,7 +1658,7 @@ Thank you, and good morning.
 All righty, bye.
 
 [02:45:52] Art Bell:  
-All right, we'll take a break here. It's 95.1 here in Pahrump. He's hearing in Amargosa. Graham Hancock is my guest. We'll be right back.
+All right, we'll take a break here. It's 95.1 KNYE here in Pahrump. He's hearing in Amargosa. Graham Hancock is my guest. We'll be right back.
 
 [02:47:35] Ross Mitchell:  
 Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
