@@ -511,7 +511,7 @@ Early eighties, I don't.
 [01:13:02] Art Bell:  
 Well, I don't think that it's changed. They've no, not that King's Chamber. No, they've done some digging in certain areas since then, but it's a very very very unusual place. Anyway, I'll read that fax when we get back. Great. Tight. You've got a pretty good break here, and we'll be back after the witching hour. Terrific. When, by the way, it will be the day before the day, Halloween. Carefully, news may have news of the Asian markets. I'm Art Bell. This.
 
-[01:13:58] Ross Mitchell:  
+[01:13:58] Ross Mitchell (recording):  
 To talk with Art Bell on Coast to Coast AM from outside the U.S. First dial your access numbers to the U.S.A. Then dial 1-800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell,
 
 [01:14:15] Art Bell:  
@@ -1306,7 +1306,7 @@ Whose dream is it anyway?
 [02:27:35] Art Bell:  
 That's right. You'll fall down when I shoot. I love it. All right, Brad. Hold tight. We're at the top of the hour. Brad Steiger is my guest, author of 139 books. 139 books. That constantly amazes me. I'm Art Bell, and this is Coast to Coast AM.  Excuse me, got something. Excuse me, down the wrong tube there. And 1500 KSTP.
 
-[02:28:44] Ross Mitchell:  
+[02:28:44] Ross Mitchell (recording):  
 Art Bell is taking your calls on the Wild Card Line at area code 702-727-1295. That's area code 702-727-1295. First time callers may reach Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell.
 
 [02:29:09] Art Bell:  
