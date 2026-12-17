@@ -161,7 +161,7 @@ Oh yes.
 Everything more, and there is that kind of quality to our life that keeps us going after more and more things to give us the feeling that everything's all right, that our life is complete. But what I'm saying is that the nature itself that's pursuing this sense of completeness, Art, this nature itself is incomplete. It can never find what it is looking for. All it does with all of its seeking and pursuing and obsessing and the things that we find ourselves doing, trying to make life work, just keep it alive at the expense of what could be our real life, or if you will, us living from our authentic spiritual nature, our timeless nature, our light nature, Christ nature, whatever words one wants to use. The issue is that there are very distinct lines between this part of ourself that is always trying to get its hands on something in order to feel real and complete.
 
 [00:19:38] Art Bell:  
-All right, Guy, hold it there. We're at the bottom of the hour. We'll be right. Happens to be in Oregon, and again, we've got a link to his website on ours, and so you can go read about what he is now talking about, which is the intimate enemy. Guy, are you there?
+All right, Guy, hold it there. We're at the bottom of the hour. We'll be right back. Happens to be in Oregon, and again, we've got a link to his website on ours, and so you can go read about what he is now talking about, which is the intimate enemy. Guy, are you there?
 
 [00:19:54] Guy Finley:  
 I am, Art.
@@ -664,7 +664,7 @@ And how are they different?
 One has to do.
 
 [00:57:18] Art Bell:  
-One has. Wait a minute, Guy. How are they different? In other words, the guy who fires you go across the street, you drive him out of business. That's war in capitalism.
+One has. Wait a minute, Guy. How are they different? In other words, the guy who fires you, you go across the street, you drive him out of business. That's war in capitalism.
 
 [00:57:28] Guy Finley:  
 Yes.
@@ -769,13 +769,13 @@ But when they saw him go out against the impossible odds, his very action elicit
 Yeah, but the guy. Sure, I do. But the Guy Finley that I heard last hour is the guy who would have somehow dealt with his anger and left town.
 
 [01:06:24] Guy Finley:  
-No, the Guy Finley you talked to last hour and the Guy Finley of this hour is the same Guy Finley. All I'm saying now is that I'm trying to show you that we can call on something within ourselves that doesn't defeat the enemy the way we're used to thinking in terms of trouncing them. It defeats the enemy by revealing to us something within ourselves that doesn't know itself at that level, that doesn't look for itself in what other people do or don't do to us, this is what it means, Art, to awaken in this life to become a whole human being. That's all I'm talking about. And so I say that these negative states are useless, and that popular psychology today has found all kinds of ways to rationalize the existence of them because we don't know that the only authority they have over us is our fear of them or our wish to let them.
+No, the Guy Finley you talked to last hour and the Guy Finley of this hour is the same Guy Finley. All I'm saying now is that I'm trying to show you that we can call on something within ourselves that doesn't defeat the enemy the way we're used to thinking in terms of trouncing them. It defeats the enemy by revealing to us something within ourselves that doesn't know itself at that level, that doesn't look for itself in what other people do or don't do to us, this is what it means, Art, to awaken in this life to become a whole human being. That's all I'm talking about. And so I say that these negative states are useless, and that popular psychology today has found all kinds of ways to rationalize the existence of them because we don't know that the only authority they have over us is our fear of them or our wish to help them.
 
 [01:07:23] Art Bell:  
 You're talking in such generalities. Give me an example of what you mean by a negative state. Describe a negative state.
 
 [01:07:30] Guy Finley:  
-Okay. A negative state is any emotional or mental condition that gets you to do things that are against yourself. That's what a negative state is. I'll say it to you in yet one other way. And I don't see this. I don't think is general. A negative state, Art, is something that is useless. Something that when we do it really doesn't do anything except get us over the momentary hump, leaving us still in the hands of that self that will go through that exact same state again. See, that's not freeing ourselves. That's not succeeding. That's in a way kind of buying an unfortunate piece of time that's doomed to repeat itself. That's what I'm saying.
+Okay. A negative state is any emotional or mental condition that gets you to do things that are against yourself. That's what a negative state is. I'll say it to you in yet one other way. And I don't see this. I don't think is general. A negative state, Art, is something that is useless. Something that when we do it, it really doesn't do anything except get us over the momentary hump, leaving us still in the hands of that self that will go through that exact same state again. See, that's not freeing ourselves. That's not succeeding. That's in a way kind of buying an unfortunate piece of time that's doomed to repeat itself. That's what I'm saying.
 
 [01:08:25] Art Bell:  
 All right. Here's somebody else. I understand what Mr. Finley is attempting to teach. However, in doing so, he is presuming that our human nature is inferior to his unattainable ideal. While I do not believe that we should let our id be our guide at every turn, I simply cannot fathom accepting others hurting me or the ones I love without exacting some sort of tangible revenge. We are spiritually driven animals, not saints. Mr. Finley seems to think he is among the latter. Christine in Austin, Texas.
@@ -1182,7 +1182,7 @@ I certainly do.
 Crumple the paper up. I'm doing it at home right now with you. Crumple that piece of paper up if you can. Got it crumpled up. Got it crumpled up. All right. Now open your hand up and turn your hand upside down.
 
 [01:34:46] Caller 3 (Dorn):  
-And falls out.
+And it falls out.
 
 [01:34:47] Guy Finley:  
 Falls out, doesn't it? Yeah. That's because you are in control of the paper. It's yours to do with as you want. I'm saying that when these angry or frightened or when these negative states come over us, they hold us. We cannot let them go, which proves that we are not the possessor of the state, but that the state is the possessor of ourself.
@@ -1310,7 +1310,7 @@ That's my TV.
 I see. We hate TV here, sir.
 
 [01:42:59] Caller 4:  
-Oh, I understand that, but you know, you always tell to turn the radio off.
+Oh, I understand that, but you know, you always tell her to turn the radio off.
 
 [01:43:04] Art Bell:  
 Yes, right. All right. Let me modify that. Turn off all radios and televisions and noisemakers.
@@ -2133,7 +2133,7 @@ I listen to the show all over the internet.
 Uh-huh. How's Gate Two Street, still about the same? Gate Two Street is about the same. All right. Well, thanks for the call, and you call me again, please. Okay. Thank you. Take care. That's the island of Okinawa, where the day is different, and believe me, the life is very different. First time caller line, you're on the air. Hi,
 
 [02:51:52] Caller 16:  
-Hello, Mr. Bell. Yes, all in Fresno, California. Hi there. Hi there. I find that your guest, Mr. Finley, had plenty of good content. I mean, I like just the content. If I could read it on paper, I'd say it was great. But his presentation was lacking, and I think he can improve on it. By that I mean his speaking style, his tone. It was just a little. He had a little sharp tone, so it looked. It sounded like he was scolding us. But I really do think he knows what he's talking about, and had plenty of meaning in it. Mm-hmm.
+Hello, Mr. Bell. Yes, all in Fresno, California. Hi there. Hi there. I find that your guest, Mr. Finley, had plenty of good content. I mean, I like just the content. If I could read it on paper, I'd say it was great. But his presentation was lacking, and I think he can improve on it. By that I mean his speaking style, his tone. It was just a little. He had a little sharp tone, so it looked. It sounded like he was scolding us. But I really do think he knows what he's talking about, and it had plenty of meaning in it. Mm-hmm.
 
 [02:52:31] Art Bell:  
 It is, of course, the spiritual way. There's no question. I mean, he was on the righteous side of things. Yeah. And that is what Jesus preached, and that is to turn the other cheek and all the rest of it. However, I guess I would offer up the fact that he also seemed to go after the money changers with some diligence.
@@ -2184,7 +2184,7 @@ And I went to his first seminar after surgery for cancer of the thyroid gland an
 Yes.
 
 [02:54:41] Caller 17 (Stan):  
-And I was extremely impressed with Nick, and have already read his book and I have his cassette. I was very very pleased at the way that you received him.
+And I was extremely impressed with Nick, and I have already read his book and I have his cassette. I was very very pleased at the way that you received him.
 
 [02:54:54] Art Bell:  
 Well, I'm glad you enjoyed it.
@@ -2193,7 +2193,7 @@ Well, I'm glad you enjoyed it.
 I enjoyed it immensely. Since then I've had other surgeries and I'm cancer free at this moment in time. And this whole subject of religious fervor, dealing with God and His direct line, and what Nick Bunick had to say about the angels interceding and giving him messages that were important for us to pay attention to, have really hit home with me.
 
 [02:55:27] Art Bell:  
-Well, I don't discount any of it. Thank you. It is entirely possible that what he says is exactly true, or perhaps it not. I don't know, but he did affect a very, very good interview. There was no question about it, and I think a lot of people were prepared to object strenuously to what he was going to say, and found it difficult to do because of the manner of his delivery, which reflects back to the previous caller. West of the Rockies, you're on the air.
+Well, I don't discount any of it. Thank you. It is entirely possible that what he says is exactly true, or perhaps it's not. I don't know, but he did affect a very, very good interview. There was no question about it, and I think a lot of people were prepared to object strenuously to what he was going to say, and found it difficult to do because of the manner of his delivery, which reflects back to the previous caller. West of the Rockies, you're on the air.
 
 [02:56:01] Caller 18 (Dean):  
 Hello, Mr. Bell. Good evening.
@@ -2235,7 +2235,7 @@ Now I don't know whether they have web TV over there, but that's really cheap.
 Right.
 
 [02:56:35] Art Bell:  
-Short of that, a computer. I mean, you can buy computers that'll do this now for around $300 or $400. Mm-hmm. And, you know, they're not top the line, but they will accomplish the task. And you can sit over there for whatever charge it is and sit and listen to the show, worldwide, including Germany.
+Short of that, a computer. I mean, you can buy computers that'll do this now for around $300 or $400. Mm-hmm. And, you know, they're not top of the line, but they will accomplish the task. And you can sit over there for whatever charge it is and sit and listen to the show, worldwide, including Germany.
 
 [02:56:55] Caller 18 (Dean):  
 You're not on shortwave or anything.
