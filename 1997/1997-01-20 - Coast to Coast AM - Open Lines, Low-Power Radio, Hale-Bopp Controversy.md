@@ -179,7 +179,7 @@ Yeah, that's sad too.
 That's what I was talking about when I said the human toll. The same day I discovered that the photograph was a hoax, which, by the way, I never would have discovered if I hadn't released it, exactly along with Whitley, I'd put that on the air.
 
 [00:30:03] Caller 2 (Ross):  
-No, I was agonizing with you because you, you know, you were worrying about everything that you had said that you wouldn't do, and then everything came to just a real loggerhead all of a sudden.
+No, I was agonizing with you because you, you know, you were worrying about everything that you had said that you would and wouldn't do, and then everything came to just a real loggerhead all of a sudden.
 
 [00:30:14] Art Bell:  
 I did not do one thing that I said I wouldn't do.
@@ -260,7 +260,7 @@ Oh no, 300 people.
 300.
 
 [00:32:26] Art Bell:  
-300 people. That'd take a while. That'd take better part of a year. He did it every day.
+300 people. That'd take a while. That'd take a better part of a year. He did it every day.
 
 [00:32:31] Caller 4 (Spartacus):  
 Just for one hour.
@@ -611,7 +611,7 @@ I'm sorry, I don't recall the exact wording. I hope I saved it.
 Okay, well, that's fine because I basically have been for about three weeks now, predicting that it'd be on the 23rd, and that's the only reason. Was that Robert Morning Sky that he said that the 23rd day of January and the 23rd day of March would be very difficult days?
 
 [00:44:05] Art Bell:  
-I think that is correct. Yes, and today, of course, after midnight is the 21st, so we've just got a couple of days to wait. Talking a little bit about micro broadcasting. Do you think the idea would work? And the idea is not to allow micro broadcasting in the present AM and FM bands. That would be a chaotic. But to create some new band above the present broadcast band, AM, and somewhere in VHF, create a small segment where, as well, the public could broadcast, local, neighborhood style, or just beyond. You know, that kind of thing. What do you think? International line, you're on the air. Good morning.
+I think that is correct. Yes, and today, of course, after midnight is the 21st, so we've just got a couple of days to wait. Talking a little bit about micro broadcasting. Do you think the idea would work? And the idea is not to allow micro broadcasting in the present AM and FM bands. That would be a chaotic. But to create some new band above the present broadcast band, AM, and somewhere in VHF, create a small segment where, as well, the public could broadcast low power, neighborhood style, or just beyond. You know, that kind of thing. What do you think? International line, you're on the air. Good morning.
 
 [00:44:53] Caller 9:  
 Good morning, Art Bell.
@@ -869,7 +869,7 @@ Good evening, Art.
 Good evening.
 
 [01:04:20] Caller 12:  
-I just want to weave together a few threads here, maybe come up with a tapestry.
+I just want to weave together a few threads here and maybe come up with a tapestry.
 
 [01:04:24] Art Bell:  
 All right.
@@ -1360,7 +1360,7 @@ Hi. Oh, yeah.
 Hello there.
 
 [01:31:19] Caller 18:  
-Yeah, calling from Indiana.
+Yeah, I'm calling from Indiana.
 
 [01:31:21] Art Bell:  
 Yes.
@@ -2288,7 +2288,7 @@ As far as I know, yes.
 Because I think that might just take over the media hype. Well, that the remote viewers were attempting to expose just the asteroids in general that are out there.
 
 [02:01:38] Art Bell:  
-Well, there's going to be thank you for the call, Gene. Now you can't hear me, can you? There's going to be a a program called Asteroid on NBC in February. Have you seen the trailers, the promos for it? The sky is falling, Asteroid in February, and they're beginning to show some scenes from it. Pretty cool, actually. First time caller line, you're on the air. Hello. Going once. Going twice, gone. East of the Rockies, you're on the air. Good morning.
+Well, there's going to be thank you for the call, Gene. Now you can't hear me, can you? There's going to be a a program called Asteroid on NBC in February. Have you seen the trailers, the promos for it? The sky is falling, Asteroid in February, and they're beginning to show some of the scenes from it. Pretty cool, actually. First time caller line, you're on the air. Hello. Going once. Going twice, gone. East of the Rockies, you're on the air. Good morning.
 
 [02:02:14] Caller 31 (Terry):  
 Good morning. Have a statement about Courtney Brown. Personally, I'm Terry in San Antonio, by the way.
@@ -2345,7 +2345,7 @@ Okay.
 Thank you, and take care. First time caller line, you're on the air.
 
 [02:03:37] Caller 32 (Ken):  
-Hello, Art. This is Ken going to Grande Cache, Alberta, Canada.
+Hello, Art. This is Ken going to Grande Cache in Alberta, Canada.
 
 [02:03:41] Art Bell:  
 Hi there.
@@ -2678,7 +2678,7 @@ I mean, I'll have him on again, but you know, let's let a little time pass.
 Oh, yeah. I just, I have a- Well, I'm wondering, do they charge to come out and check out a house?
 
 [02:17:07] Art Bell:  
-I guess you would have to ask. That's one question we did not ask.
+I guess you would have to ask that. That's one question we did not ask.
 
 [02:17:12] Caller 38:  
 Because I just, I used to live in this house, and I'm still living in the same town and it just has a really interesting background to it and it still bothers me even though I don't live there anymore.
@@ -3376,7 +3376,7 @@ How fast is that? Are the headlights going? The light from the headlights.
 The headlights - they go the speed of light.
 
 [02:45:38] Art Bell:  
-They go the speed of light.
+They go at the speed of light.
 
 [02:45:39] Caller 47:  
 That's right.
@@ -3949,7 +3949,7 @@ And so I really have no way at all to get hold of her now.
 Because if you could, you would need to ask her why she resigned rather than simply take maternity leave without them.
 
 [03:11:11] Art Bell:  
-Mm-hmm. Well, if I could, I would. But as I just explained to you, my contact for her was through Farsight. So she's not there anymore. I have no way to talk to her.
+Mm-hmm. Well, if I could, I would. But as I just explained to you, my contact for her was through Farsight. So if she's not there anymore, I have no way to talk to her.
 
 [03:11:23] Caller 54 (Craig):  
 All right. Could before you have Major Dames back on? Could you have him possibly find out through a remote viewing if she is really pregnant?
