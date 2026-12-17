@@ -436,7 +436,7 @@ Huh.
 And later on, using that to incriminate them in any way, and as far as them being criminals, or not so far as saying they're criminals, but to commit them to certain.
 
 [00:40:38] Art Bell:  
-Well, I would say they ought to follow in Michael New' shoes and face a court martial. You know, if the military wants blood to make a test, it's a lawful order to take it.
+Well, I would say they ought to follow in Michael New's shoes and face a court martial. You know, if the military wants blood to make a test, it's a lawful order to take it.
 
 [00:40:50] Caller 6 (Jason):  
 Yeah, I understand that. I support defend the constitution because I was in the Marines myself. Defend the constitution against the United States against all amendments, laws,
@@ -505,34 +505,19 @@ All right, thank you. Well, it already is that the networks have been building c
 Art, let me turn down my radio.
 
 [00:50:53] Art Bell:  
-Turn it off,
-
-[00:50:54] Caller 8:  
-Actually,
+Turn it off, actually.
 
 [00:50:55] Art Bell:  
 All the way off. Just I'm doing fine.
 
 [00:50:57] Caller 8:  
-Question for you, Art.
-
-[00:50:59] Art Bell:  
-If
-
-[00:50:59] Caller 8:  
-Colin Powell doesn't have a problem with Clinton being Commander in Chief, how come you do?
-
-[00:51:06] Caller 8:  
-I mean, in his book, he said he kind of respected the man for how much he can retain, and even though he didn't agree with what he did in Vietnam, he still thinks that he was an okay guy. He thought he was, you know, pretty on the ball.
+Question for you, Art. If Colin Powell doesn't have a problem with Clinton being Commander in Chief, how come you do? I mean, in his book, he said he kind of respected the man for how much he can retain, and even though he didn't agree with what he did in Vietnam, he still thinks that he was an okay guy. He thought he was, you know, pretty on the ball.
 
 [00:51:18] Art Bell:  
 I have, well, I don't. He can say whatever he wants. I mean, I guess Colin Powell would have his opinion, and I would have mine. Mr. Clinton is the consummate politician. He is the best campaigner I've ever seen, and that's about as far as I can go in finding any praise.
 
-[00:51:35] Unknown Speaker 5:  
-Yeah,
-
 [00:51:35] Caller 8:  
-I mean, he was the guy is the Commander in Chief. So if you were in there, I mean, you you just don't like
+Yeah, I mean, he was the guy is the Commander in Chief. So if you were in there, I mean, you just don't like
 
 [00:51:45] Art Bell:  
 Was in there, I would follow his orders. I would have no choice, sir. I would follow his orders. When you're in the military, and I joined the Air Force, I followed orders, and that's what you do when you join. So that's the answer to your question. But I'm not in the military right now. I'm doing a talk show, and I have an opinion, and I don't like Bill Clinton.
@@ -837,13 +822,10 @@ You're listening to Art Bell, Somewhere in Time, on Premiere Radio Networks. Ton
 You're listening to Art Bell, Somewhere in Time, on Premiere Radio Networks. Tonight, an encore presentation of Coast to Coast AM from December 5th, 1995.
 
 [01:04:07] Art Bell:  
-It is live overnight talk radio because this radio station cares enough about you to have live talk radio on 241 affiliates now, nationwide. Boy, it's getting so big. Ah, here's a really nice fact from a ham. Hi Art, just wanted to let you know you ought to feel guilty. I've got a Kenwood TS50 and a blah blah blah antenna system in my blazer, and now all I use it for, on my one-hour drive home from work at night, two in the morning, is listening to you on AM 760 WJR in Detroit. $2,000 worth of radio gear to listen to the AM broadcast band. I used to work DX all the way home. Thanks, Bernie, Flint, Michigan.
+It is live overnight talk radio because this radio station cares enough about you to have live talk radio on 241 affiliates now, nationwide. Boy, it's getting so big. Ah, here's a really nice fax from a ham. Hi Art, just wanted to let you know you ought to feel guilty. I've got a Kenwood TS-50 and a blah blah blah antenna system in my blazer, and now all I use it for, on my one-hour drive home from work at night, two in the morning, is listening to you on AM 760 WJR in Detroit. $2,000 worth of radio gear to listen to the AM broadcast band. I used to work DX all the way home. Thanks, Bernie, Flint, Michigan.
 
-[01:05:06] Unknown Speaker 6:  
-Well,
-
-[01:05:08] Art Bell:  
-And then this, Hi Art, I have noticed a strange tone in your voice whenever you are addressing anyone named Steve these days, is it possible you will never be able to react normally to another Steve again? By the way, there must be something to the whole secret Steve phenomenon. I have so many friends named Steve that my other friends want me to create Steve flashcards just so they'll know which one I'm talking about in conversation. What does that say about me? Well, sir, my mama used to say, "Birds of a feather." Now I'm not sure that that relates directly to the Steve thing or not, but I'm afraid you're going to have to give it some thought yourself. It's your moral problem, not mine. You associate with Steves-that's your business. First-time caller line, you're on the air. Hello.
+[01:05:06] Art Bell:  
+Well, and then this: "Hi Art, I have noticed a strange tone in your voice whenever you are addressing anyone named Steve these days, is it possible you will never be able to react normally to another Steve again? By the way, there must be something to the whole secret Steve phenomenon. I have so many friends named Steve that my other friends want me to create Steve flashcards just so they'll know which one I'm talking about in conversation. What does that say about me?" Well, sir, my mama used to say, "Birds of a feather." Now I'm not sure that that relates directly to the Steve thing or not, but I'm afraid you're going to have to give it some thought yourself. It's your moral problem, not mine. You associate with Steves-that's your business. First-time caller line, you're on the air. Hello.
 
 [01:06:12] Caller 11 (Martha):  
 Hello there. Is this you, Art?
@@ -1526,11 +1508,8 @@ Well, thank you.
 [01:46:46] Caller 23:  
 Being in Japan, I think you know what that means.
 
-[01:46:48] Unknown Speaker 7:  
-Well,
-
 [01:46:48] Art Bell:  
-It sounds kind of sounds like you're about to hand me a beer. For all you do.
+Well, it sounds kind of sounds like you're about to hand me a beer. For all you do.
 
 [01:46:53] Caller 23:  
 But anyway, it's good to see that you're a good icon of change that people can like, you know, rally around. I am. Just one question is basically, once the quickening speeds up and things fall apart,
@@ -1868,7 +1847,7 @@ Seeing your face play on the big screen?
 [01:58:17] Art Bell:  
 No.
 
-[01:58:18] Unknown Speaker 8:  
+[01:58:18] Unknown Speaker 5:  
 No.
 
 [01:58:18] Caller 25 (John):  
@@ -2204,7 +2183,7 @@ Yeah, but don't you really want to stick around long enough to see how it all co
 [02:13:58] Caller 29 (Carl):  
 I mean, well, Art, I won't profess to have seen it all-not by any means-but in 5.2 decades of existence, I dare say I've seen enough.
 
-[02:14:07] Unknown Speaker 9:  
+[02:14:07] Unknown Speaker 6:  
 Well,
 
 [02:14:08] Caller 29 (Carl):  
