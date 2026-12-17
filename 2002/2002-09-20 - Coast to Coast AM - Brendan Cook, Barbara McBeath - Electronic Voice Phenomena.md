@@ -589,8 +589,11 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. 
 [00:43:48] Art Bell:  
 All I can say is it's nighttime and there's a big full moon out there. Well, that's a big full moon out there, and we're about to talk with the GIS. And I warn you, what you're about to hear is pretty scary stuff. So if you're out there trucking along on the highway in the middle of the night, you might well want to consider whether you might want to go to listen to country and western music for a little while or something else because this is, I guarantee, pretty creepy stuff. Brendan Cook and Barbara McBeath are both members of what's called the Ghost Investigators Society, G.I.S. for short. The Ghost Investigators Society is a non-profit organization dedicated to the investigation of ghosts. Not only do they conduct investigations, but also instruct, assist, and educate anybody who believes they may be experiencing ghostly phenomena, or those who are just simply curious. So, how about you, cats out there? In an effort to educate the public about ghosts, the G.I.S. hopes the EVPs or electronic voice phenomena that are going to be presented tonight will help demonstrate that the consciousness that we all know we have does survive after the body dies, and that these voices may help to give a different perspective about life, death, and ghosts. But I warn you, it's scary stuff. Get prepared. Well, all right. Once again, I want to specify at the beginning of the program that the reason that I keep having these two back again is because it is the GIS is a non-profit organization. They don't sell stuff. They don't sell books. They don't sell anything. They don't profit. They just go out and they record electronic voice phenomena, which is, by the way, not a new phenomena. It goes way back. It's time to welcome Brendan Cook and Barbara McBeath, both GIS members. Welcome to the program.
 
-[00:45:59] Brendan Cook:  
-Thank you, Art. Thank you.
+[00:45:59] Barbara McBeath:  
+Thank you, Art.
+
+[00:46:00] Brendan Cook:  
+Thank you.
 
 [00:46:01] Art Bell:  
 You're very welcome. Great to have you back again. Well, folks, am I billing you correctly? I mean, you are a nonprofit organization, right?
