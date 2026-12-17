@@ -1561,7 +1561,13 @@ They are not off-the-shelf cameras. I've got that confirmed from Joe Nuth. I act
 Cameras been flying in the shuttle for twenty years, and I've been in mission control watching the video from them for that long. And we've seen what happens with bright objects in this particular kind of vidicon because it's got the image intensifier, and especially in low light levels, it can get over bright in the middle of a bright white field. And just for prevent burnout, the vidicon the central.
 
 [02:13:30] Michio Kaku (recording):  
-Our universe may have simply popped into existence out of nothing, because it doesn't take much energy to create a universe. Very close to us. That's right. And that's causing an enormous amount of articles in the New York Times, Time magazine, music magazine, There could be another universe, perhaps a millimeter away from our universe. Now, remember the novel The Invisible Man.
+Our universe may have simply popped into existence out of nothing, because it doesn't take much energy to create a universe.
+
+[02:13:42] Art Bell (recording):  
+So then another dimension could be very close to us.
+
+[02:13:49] Michio Kaku (recording):  
+That's right, and that's what's causing an enormous amount of articles in the New York Times, Time magazine, Newsweek magazine. There could be another universe, perhaps a millimeter away from our universe. Now, remember the novel *The Invisible Man*?
 
 [02:14:04] Art Bell (recording):  
 Yes.
@@ -1579,7 +1585,7 @@ Well, we don't know. However, the speculation is that if there's another bubble 
 But I'm wondering, what's the greatest likelihood? If we were to pop into it, would we be lonely, looking back at this and invisible, or would we be in a completely alternate place?
 
 [02:15:33] Michio Kaku (recording):  
-We would be in a completely alternate place. It's not clear what the laws of physics would be. Currently, we think that the meta laws of physics, the laws of all these bubbles, is something called superstring theory, the theory of ten-dimensional hyperspace. We think that the meta theory that governs all these bubbles is string theory. However, there are many solutions of string theory, millions of them. Each one perhaps corresponding to one of these bubbles. Now, in these other bubbles, they may look like different stars. They may have protons that decay very rapidly, so there's no DNA. However, maybe there's a universe that is just one quantum event different from our universe. Maybe a cosmic ray went through Hitler's mother, and Hitler was never born because of one cosmic ray that caused a miscarriage in Hitler's mother. That universe is only one quantum event different from our universe, except they never had World War II. If these things are existing,
+We would be in a completely alternate place. It's not clear what the laws of physics would be. Currently, we think that the meta laws of physics, the laws of all these bubbles, is something called superstring theory, the theory of ten-dimensional hyperspace. We think that the meta theory that governs all these bubbles is string theory. However, there are many solutions of string theory, millions of them. Each one perhaps corresponding to one of these bubbles. Now, in these other bubbles, they may look quite different from ours. They may have protons that decay very rapidly, so there's no DNA. However, maybe there's a universe that is just one quantum event different from our universe. Maybe a cosmic ray went through Hitler's mother, and Hitler was never born because of one cosmic ray that caused a miscarriage in Hitler's mother. That universe is only one quantum event different from our universe, except they never had World War II. If these things are existing,
 
 [02:16:36] Art Bell:  
 Gentlemen, gentlemen, I've got to break in for a second. Gentlemen, hold on, I've got to break in for a second. I am just told by Master Control, you're not going to believe this, or maybe David, you will. For the second time in all the years that I've been in broadcasting, about three minutes ago or four minutes ago, we lost our satellite. We actually lost our satellite. It would appear we lost our satellite. I've never had this happen before. We're now back on the air. I've connected this by what's called an ISDN line, which is a secondary way of getting the signal from where I am to the network. So we lost about the last three or four minutes of a discussion between the two. So backtrack a little bit, gentlemen.
