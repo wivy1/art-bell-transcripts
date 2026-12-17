@@ -40,7 +40,7 @@ But for millions of tons of water-it's major.
 Yeah,
 
 [00:06:03] Whitley Strieber:  
-It is major. It is really means that the that there is a significant Arctic melt going on. You bet. And you know what that means? It means those ocean currents are going to get weaker. If you look on Unknown Country and you see this, go to the quick watch section and you click on the part about the Gulf Stream. Doesn't even look like a Gulf Stream anymore.
+It is major. It really means that there is a significant Arctic melt going on. You bet. And you know what that means? It means those ocean currents are going to get weaker. If you look on Unknown Country and you see this, go to the quick watch section and you click on the part about the Gulf Stream. Doesn't even look like a Gulf Stream anymore.
 
 [00:06:28] Art Bell:  
 I know.
@@ -139,7 +139,7 @@ That's going to give you very high quality DNA.
 Very high quality DNA from inside the tooth and from some ribs that we took. Oh, so we will definitely get excellent and copious DNA for many tests. No question whatsoever about it. We have this, and we have it from two different parts of the body as well, which helps. So, we if we can understand this we will. I mean we will find a scientific answer to this question.
 
 [00:14:23] Art Bell:  
-Well, in some of the brief material you sent me, you seemed indicate that you might be speculating or leaning toward the possibility that this could be a designer animal or a lab animal.
+Well, in some of the brief material you sent me, you seem to indicate that you might be speculating or leaning toward the possibility that this could be a designer animal or a lab animal.
 
 [00:14:37] Whitley Strieber:  
 Well, the problem is this jaw. The biologists who have looked at that jaw, looking at if you go to the website and you click on the third picture, I guess on the story. If you click on the full story,
@@ -331,7 +331,7 @@ No, but I don't know what a nuke would do. The cliff? Although, yeah.
 Ooh, that is.
 
 [00:32:32] Art Bell:  
-And everybody will immediately say, "Oh, get my ideas." Well, yeah, you know, they're thinking of nothing else but so this kind of stuff is already crossed their mind. It just crossed my mind suddenly, you know, if somebody were to set off that Western cliff. Anyway, time is short, and there is one other thing I definitely want to cover with you. But I hope people will take what we just said to heart, please, and learn more about it. The Earth's magnetic field-a fascinating topic all by itself. A lot of stories lately with of birds, you know, large flocks of birds, flying weirdly in circles, not knowing where to go, found dead because they couldn't migrate to their normal places.
+And everybody will immediately say, "Oh, get my ideas." Well, yeah, you know, they're thinking of nothing else but so this kind of stuff is already crossed their mind. It just crossed my mind suddenly, you know, if somebody were to set off that Western cliff. Anyway, time is short, and there is one other thing I definitely want to cover with you. But I hope people will take what we just said to heart, please, and learn more about it. The Earth's magnetic field-a fascinating topic all by itself. A lot of stories lately, Whitley, of birds, you know, large flocks of birds, flying weirdly in circles, not knowing where to go, found dead because they couldn't migrate to their normal places.
 
 [00:33:14] Whitley Strieber:  
 And butterflies have ended up in Canada that are supposed to come up across the United States. Their migration pattern changed also.
@@ -376,7 +376,7 @@ Yes, and I think I can't prove this, but there was a period of time in a town in
 So is the speculation that when this really got underway, that kind of thing would become the norm? Things bursting in flames.
 
 [00:36:31] Whitley Strieber:  
-Well, if yeah, if there were if there was a lot of static in the air generated because these effects all happened during periods where there were apparently the magnetic field above these areas was weak, and also there were solar storms taking place, and high levels of electromagnetic energy were reaching the ground. But it gets much worse than that. If there was a if there was a gamma ray burst, every part of the planet that it touched would be sterilized.
+Well, if yeah, if there were if there was a lot of static in the air generated because these effects all happened during periods where there were apparently the magnetic field above these areas was weak, and also there were solar storms taking place, and high levels of electromagnetic energy were reaching the ground. But it gets much worse than that. If there was a gamma ray burst, every part of the planet that it touched would be sterilized.
 
 [00:37:04] Art Bell:  
 What about if you had a flare, the size of the one we had a couple of years ago? Now that one you'll recall actually exceeded the measurement capabilities of the specific satellite designed to watch the sun.
@@ -474,7 +474,7 @@ Area code 775-727-1295. The first time caller line is area code 775-727-1222. To
 [00:45:27] Art Bell:  
 It is indeed. This is going to be a really interesting program. That's good music to sort of launch it. I don't know why. I just feel it is. Let's think about music. It establishes a kind of mood for what's about to happen or what just it did happen, and that's why bumper music is so much fun. Anyway, we're going to talk about technology tonight, or maybe it's an anti-technology show. I'm not sure, but you know how wrapped into technology I am. It's all around me. My whole life is technology, and that's not an exaggeration.
 
-Anyway, one of my best friends here in town runs the best internet company here in town. I guess I could give its name, couldn't I? Air Internet, and so as a result, you know, running a company that is an internet provider, he's incredibly immersed in technology all the time. That's his business. Computers every minute of his day. He's the kind of guy goes around with a head, you know, a headphone earpiece combination, and is talking on the cell phone all the time. You know, totally immersed in technology. He and I run various experiments with techno buddies, and he just got back from Bermuda. Bermuda is a very unusual place. It doesn't allow VHF radios, so you can't take a radio with you. While there is internet, barely was he able to connect with the regulated situation they've got going. There's something about Bermuda, and you're only allowed one car if you live in. If you're a Bermudan, you can only own one car, can't have that many on the island, and they've got import taxes and restrictions and all kinds of things, and it's like he suffered for a whole week. Paul suffered, and he got back tonight, just about an hour before the program. I said, "Hey, Paul, how'd you do?" Well, it was all right. We had fun. He said, I said, "Well, how long was the withdrawal?" And he said, "Well, it was just the first day." He said, "I went nuts the first day, and then I was all right." And I said, "Well, I don't know. I don't know if I believe that."
+Anyway, one of my best friends here in town runs the best internet company here in town. I guess I could give its name, couldn't I? Air Internet, and so as a result, you know, running a company that is an internet provider, he's incredibly immersed in technology all the time. That's his business. Computers every minute of his day. He's the kind of guy who goes around with a head, you know, a headphone earpiece combination, and is talking on the cell phone all the time. You know, totally immersed in technology. He and I run various experiments with techno buddies, and he just got back from Bermuda. Bermuda is a very unusual place. It doesn't allow VHF radios, so you can't take a radio with you. While there is internet, barely was he able to connect with the regulated situation they've got going. There's something about Bermuda, and you're only allowed one car if you live in. If you're a Bermudan, you can only own one car, can't have that many on the island, and they've got import taxes and restrictions and all kinds of things, and it's like he suffered for a whole week. Paul suffered, and he got back tonight, just about an hour before the program. I said, "Hey, Paul, how'd you do?" Well, it was all right. We had fun. He said, I said, "Well, how long was the withdrawal?" And he said, "Well, it was just the first day." He said, "I went nuts the first day, and then I was all right." And I said, "Well, I don't know. I don't know if I believe that."
 
 I don't know how you decide how you're going to buy a book. I read the inside cover, you know, when I go to the bookstore, and this one really sounds good. What happens when a graduate of MIT, the bastion of technological advancement, and his bride move to a community so very primitive in its technology that even Amish groups consider it antiquated. Eric Brende conceives a real-life experiment to see if, in fact, all our cell phones, widescreen TVs, and SUVs have made life easier and better, or whether life might be preferable without them. By turns, the query narrows down to a single question: What is the least we need to achieve the most? With this in mind, the Brendes ditch their car, their stove, refrigerator, running water, everything else motorized or hooked up to the grid in any way, and begin an 18-month trial run, one that dramatically changes the way they live. Oh, I guess, improves entertaining and surprising to readers. So, this is the name of the book. Better Off: Flipping the Switch on Technology by Eric Brende, and Eric is here. And in a moment, we shall talk to him. This should be quite an experience. If you're half as involved in technological stuff as I am, you might want to listen very carefully. Well, here's what I was really supposed to read.
 
@@ -1271,7 +1271,7 @@ Yes, because one of them was relocating, and there was kind of a story behind th
 Huh.
 
 [01:56:06] Eric Brende:  
-And so we were on the fence. There were several factors that went into the decision. We ultimately up leaving and selling the place.
+And so we were on the fence. There were several factors that went into the decision. We ultimately ended up leaving and selling the place.
 
 [01:56:18] Art Bell:  
 Who would you say of the two of you, you and your wife, was more in favor of returning to some portion of the new world, the real world?
@@ -1343,7 +1343,7 @@ Right.
 So $27.95 for most. That's a pretty cool thing about the poor there.
 
 [01:59:35] Eric Brende:  
-And if you're in Missouri, add seven and a half percent sales tax, but only if you live in Missouri.
+And if you're in Missouri, add 7.5% sales tax, but only if you live in Missouri.
 
 [01:59:41] Art Bell:  
 Only if you live in Missouri.
@@ -1511,7 +1511,7 @@ Well, but I don't think they have to. I mean, if we if global population pressur
 But would your position be that the fact of the matter is, people don't have to live in Alaska. People don't have to live in the desert. People don't have to live in these places. They can darn well live someplace where a minimalist lifestyle works. Is that it?
 
 [02:14:34] Eric Brende:  
-Well, I mean, I think that's the short, practical answer. But I mean, if I really wanted to address what he's getting at, is you know, if we have to live in a place that is very inhospitable to human anatomy, and we have no other option, then of course, bring in the technology that'll make it habitable. If we ever have to colonize other planets, if we out of room here, I'm sure we're going to have to make technological adaptations. So
+Well, I mean, I think that's the short, practical answer. But I mean, if I really wanted to address what he's getting at, is you know, if we have to live in a place that is very inhospitable to human anatomy, and we have no other option, then of course, bring in the technology that'll make it habitable. If we ever have to colonize other planets, if we run out of room here, I'm sure we're going to have to make technological adaptations. So
 
 [02:15:05] Art Bell:  
 Yes, indeed, we would have to, wouldn't we? But so I'm not. But in the meantime, though, the minimal position would be: don't live in those places.
