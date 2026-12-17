@@ -551,7 +551,7 @@ Yeah, that's the idea. All right, sir.
 Keep up the good work.
 
 [00:29:54] Art Bell:  
-Thank you very much. Sure. That's why when they had a scientist on, it stopped me cold,"he said. " Almost theological. Well, almost theological indeed. If there's anything, if there is some relic, if spotted by the probe that we just landed, fair to call it probe bright. If they verify that there were large amounts of water on Mars, rivers of water, then they're well on their way. I mean, where there's air and where there is water, there is probably life. So it becomes almost immediately theological, or nearly so. First time caller line, you're on the air. Hi.
+Thank you very much. Sure. That's why when they had a scientist on, it stopped me cold. He said, "Almost theological." Well, almost theological indeed. If there's anything, if there is some relic, if it was spotted by the probe that we just landed, fair to call it a probe, right? If they verify that there were large amounts of water on Mars, rivers of water, then they're well on their way. I mean, where there's air and where there is water, there is probably life. So it becomes almost immediately theological, or nearly so. First time caller line, you're on the air. Hi.
 
 [00:30:35] Caller 5:  
 Hey, how's it going?
