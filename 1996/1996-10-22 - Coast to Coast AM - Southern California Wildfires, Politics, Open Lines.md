@@ -2567,7 +2567,7 @@ Next spring.
 [01:48:39] Art Bell:  
 Next spring. All right. Well, let's see. That would be just about the right time. That would be the spring of ' 97, right? So there'll be an earthquake and then a stock market crash. Gee, would think the market crash would follow the earthquake a little bit closer than that, even. You know, like next day. East of the Rockies, you're on the air. Hello. Going once, going twice, gone. West of the Rockies, you're on the air.
 
-[01:49:09] Caller 36:  
+[01:49:09] Caller 36 (Charlie Liberal):  
 Charlie, liberal in California.
 
 [01:49:10] Art Bell:  
@@ -2576,55 +2576,55 @@ Well,
 [01:49:11] Unknown Speaker 4:  
 Well, well. Well,
 
-[01:49:12] Caller 36:  
+[01:49:12] Caller 36 (Charlie Liberal):  
 Well, well. Now the Republicans have put their foot in it this time.
 
 [01:49:16] Art Bell:  
 Oh, not again.
 
-[01:49:17] Caller 36:  
+[01:49:17] Caller 36 (Charlie Liberal):  
 Man, because here's the funny thing: they run against Bill Clinton on character, and who do they put up against him? It's only a man that's been in politics for 35 years. Now this might come as a surprise to them, but there are only two positions that are rated lower than politician. One being used car salesman, the other being lawyer. Now tell me, now the American people obviously looked at this and they decided.
 
 [01:49:45] Art Bell:  
 I thought the media was in there somewhere.
 
-[01:49:48] Caller 36:  
+[01:49:48] Caller 36 (Charlie Liberal):  
 Well, well, that'd probably be right, right in the top ten. You're right, but the whole the thing of it is, though, if they had run someone like Colin Powell, or somebody of that ilk, say some general with a clean record or something like that, yeah, they, you know, you could have got that contrast there. But to say, okay, Bill Clinton's a low character, so we're going to give you Bob Dole. It's absolutely, it's laughable and it's-I mean-it's a joke. It's like saying, "Okay, instead of Charles Manson, we're going to give you, you know, some other some other guy that's been locked up for twelve, thirteen years, or whatever." The thing about it is that once you once you become a politician, most people believe-and I think correctly so-that they're all muddy, that they're all dirty, especially one that's been around for thirty-five years.
 
 [01:50:38] Art Bell:  
 Well, you just said it yourself, Charles. Most people believe that they're all muddy now; they're all dirty, and for the most part, I agree with those people, and apparently you do too, and that would include your candidate, would it not?
 
-[01:50:50] Caller 36:  
+[01:50:50] Caller 36 (Charlie Liberal):  
 Well, the thing-the thing-the thing about Bill Clinton, though, is that he's never been attracted to money. Now, the thing-Bill Clinton is an extremely aggressive politician. Make no mistake about that.
 
 [01:51:01] Art Bell:  
 Charlie, if he's not attracted to money, what was he doing with Whitewater?
 
-[01:51:07] Caller 36:  
+[01:51:07] Caller 36 (Charlie Liberal):  
 Well, I think his wife. I think his wife. I think has more to do with that than he does. But the whole, the whole thing of it is, is that Bill Clinton is probably the most ruthless politician, other than maybe Richard Nixon, I've ever seen.
 
 [01:51:20] Art Bell:  
 He is. He is ruthless. You're right. He's
 
-[01:51:21] Caller 36:  
+[01:51:21] Caller 36 (Charlie Liberal):  
 Absolutely ruthless.
 
 [01:51:22] Art Bell:  
 Yes, he is.
 
-[01:51:23] Caller 36:  
+[01:51:23] Caller 36 (Charlie Liberal):  
 Very, very cunning.
 
 [01:51:24] Art Bell:  
 Yes.
 
-[01:51:25] Caller 36:  
+[01:51:25] Caller 36 (Charlie Liberal):  
 But the thing about it in politics, unfortunately, those qualities are absolutely necessary.
 
 [01:51:32] Art Bell:  
 Ruthless, Charlie. Ruthless and cunning in the tradition, I would say, of Lyndon Johnson.
 
-[01:51:38] Caller 36:  
+[01:51:38] Caller 36 (Charlie Liberal):  
 I'd say in the, I'd say in the tradition of Lyndon Johnson. Unfortunately, though, to be an effective politician, you've got to be ruthless. You've got to be cunning because don't forget the other guy's coming after you with all he has too. So you've got, you have got to understand that you can't be a nice guy and survive. Unfortunately, Democrats in the past have not been able to understand that concept. Thank God that we got a Democrat like Bill Clinton who finally understands that you've got to get down in the mud in order to win. And the Republicans are just being out Republican because they've done this in the past, and now you got Bill Clinton doing it, and they can't deal with that. But I think I think it's I think it's terrific.
 
 [01:52:21] Art Bell:  
