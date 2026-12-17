@@ -380,10 +380,10 @@ The more, well, I'm talking about the nitty gritty details. The more I'm scourin
 So, in your estimation, whatever the risk was, you thought it was fairly minimal compared to the possible rewards of taking a five minute look in Earth's shadow of helping at the risk, in your opinion. And here now we have an agency refusing to take those kind of risks. A good assessment. That's right. All right, gentlemen, stand by. We'll be right back. Top of the hour. This is the CBC Radio Network.
 
 [00:38:01] Ross Mitchell:  
-Time callers can recharge Bell at 702-727-1222 702-727-1222.
+First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again.
 
 [00:38:11] Art Bell:  
-Now here again. Last night it was Don Savage and Ray Villard from NASA. This night it is Dr. Tom Van Flandern, who is an astronomer, PhD from Yale in 1969, and Richard C. Hoagland. Back in a moment. All right, now back to Richard C. Hoagland and Dr. Tom Van Flandern. Doctor, I have a question for you. It comes from, I believe it's Joan. Art, please ask the good doctor if light is redshifted when passing near great masses like galaxies. If this is true, could the tremendous redshifts that have been reported to be at least partly due to the mass redshifting the light light, rather than the speed of the object emitting the light, or the expansion rate of the universe, and if true, would not the Hubble constant be much lower than reported?
+Last night it was Don Savage and Ray Villard from NASA. This night it is Dr. Tom Van Flandern, who is an astronomer, PhD from Yale in 1969, and Richard C. Hoagland. Back in a moment. All right, now back to Richard C. Hoagland and Dr. Tom Van Flandern. Doctor, I have a question for you. It comes from, I believe it's Joan. Art, please ask the good doctor if light is redshifted when passing near great masses like galaxies. If this is true, could the tremendous redshifts that have been reported to be at least partly due to the mass redshifting the light light, rather than the speed of the object emitting the light, or the expansion rate of the universe, and if true, would not the Hubble constant be much lower than reported?
 
 [00:39:12] Tom Van Flandern:  
 Okay. Well, touches on something that I think you asked your guests last night too. That's another area where NASA sort of has started to promote and grant funding for one theory, the Big Bang, the origin of the universe. When in fact there there are about six competing theories that should be on the scientific table for testing. What
@@ -1326,10 +1326,10 @@ Yes, and I can spend a whole program discussing what kind of life I really think
 All right, hold it there, Richard. We're at a break point. We'll be right back. This is CBC.
 
 [01:53:59] Ross Mitchell:  
-Is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222.
+Art Bell Is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:54:36] Art Bell:  
-Now here again, Art Bell, straight ahead, Cydonia seven four six two seven. All right, back now to my guest, Dr. Tom Van Flandern, he is an astronomer, PhD. His PhD from Yale in 1969 in celestial mechanics, and he specializes in origins of things like comets and meteors and man. And of course, Richard C. Hoagland from Manhattan, and they're both back. And what I would like to talk about now is, I guess, what got you started, Richard? Isn't isn't doesn't this really trace the beginnings of of of what you've done, the face on Mars, the artifacts in the Cydonia region? Is that fair to say?
+Straight ahead, Cydonia seven four six two seven. All right, back now to my guest, Dr. Tom Van Flandern, he is an astronomer, PhD. His PhD from Yale in 1969 in celestial mechanics, and he specializes in origins of things like comets and meteors and man. And of course, Richard C. Hoagland from Manhattan, and they're both back. And what I would like to talk about now is, I guess, what got you started, Richard? Isn't isn't doesn't this really trace the beginnings of of of what you've done, the face on Mars, the artifacts in the Cydonia region? Is that fair to say?
 
 [01:55:24] Richard C. Hoagland:  
 Well, remember, I had a life, even a professional life, before Cydonia, before Mars.
