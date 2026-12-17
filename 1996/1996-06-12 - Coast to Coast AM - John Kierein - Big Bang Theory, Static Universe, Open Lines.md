@@ -74,10 +74,10 @@ All right,
 And when they interpreted this redshift as being due to the Doppler effect, that's when they thought the more distant object was moving away from you faster than a nearby object, and that's when they decided, hey, if you look back far enough and ran time backwards, everything would have all been close together, and now it's all spreading apart.
 
 [00:13:49] Art Bell:  
-All
+All right.
 
 [00:13:50] John Kierein:  
-Right, there should have been a beginning.
+There should have been a beginning.
 
 [00:13:51] Art Bell:  
 And they concluded, did they not, from this, that the edge of the universe was about 15 billion years out? Is that roughly correct?
