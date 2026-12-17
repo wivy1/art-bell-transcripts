@@ -1999,7 +1999,7 @@ No, no, no. We we are working with Native American plants. They're plants that N
 All right, Mel, hold on. We're going to do a break here at the top of the hour. We'll be back to you, Mel Waters, the guy with the endless hole, is my guest. We will start taking some calls. Anybody have any advice for Mel or thoughts on all of this? Yikes!
 
 [02:06:32] Art Bell:  
-I just went, and those of you who listened last week toward the end of the show, a horrible incident occurred with superglue, which I really don't even want to go into right now. But a bunch of carts, you know, carts that we play, like this one you're listening to right now with bumper music and stuff. We're in a cart rack, and my cart rack came out of the wall, and it's in there with some Molly. So I went and got some superglue and tried to glue it back in, and that's when the disaster began. And I just tried to pull my Pink Floyd cart out of the cart rack, and I noticed that I had glued my carts into the cart rack, along with wherever else the glue went, which I don't want to discuss. The glue obviously got on these carts and glued them to the plastic cart rack. So now the cart rack is off again, and a portion of the cart rack is in my Pink Floyd cart With peace on it, so I can't even get the cart in the machine anymore. I'm telling you, folks. I'm telling you, you get sick, you get stupid. That's all there is to it. We're gonna get back to Mel. We're gonna get back to Mel in a moment with his sad story of the hole, deepest hole maybe in the whole world. As a matter of fact, we don't know. We'll probably never know. Now that's sad part of it.
+I just went, and those of you who listened last week toward the end of the show, a horrible incident occurred with superglue, which I really don't even want to go into right now. But a bunch of carts, you know, carts that we play, like this one you're listening to right now with bumper music and stuff, were in a cart rack, and my cart rack came out of the wall, and it's in there with some mollies. So I went and got some superglue and tried to glue it back in, and that's when the disaster began. And I just tried to pull my Pink Floyd cart out of the cart rack, and I noticed that I had glued my carts into the cart rack, along with wherever else the glue went, which I don't want to discuss. The glue obviously got on these carts and glued them to the plastic cart rack. So now the cart rack is off again, and a portion of the cart rack is in my Pink Floyd cart with peace on it, so I can't even get the cart in the machine anymore. I'm telling you, folks. I'm telling you, you get sick, you get stupid. That's all there is to it. We're gonna get back to Mel. We're gonna get back to Mel in a moment with his sad story of the hole, deepest hole maybe in the whole world. As a matter of fact, we don't know. We'll probably never know. Now that's the sad part of it.
 
 [02:08:29] Art Bell:  
 Back now to Mel and the dilemma of the endless hole. Mel, are you there?
@@ -2011,31 +2011,31 @@ I am here, Art.
 All right. There are some people with questions. Do you have anything else you want to say?
 
 [02:08:41] Mel Waters:  
-Just, just that. You know, just after beginning to explore this thing here, you know, with the help of your audience and, you know, further questioning on, you know, people, you know, that that live around in my area here, asking them, you know, really, do you remember anything strange about the hole in particular?
+Just that. You know, just after beginning to explore this thing here, you know, with the help of your audience and, you know, further questioning on, you know, people, you know, that live around in my area here, asking them, you know, really, do you remember anything strange about the hole in particular?
 
 [02:09:05] Art Bell:  
-Well, I would say a resurrected dog would be
+Well, I would say a resurrected dog would be pretty good.
 
 [02:09:08] Mel Waters:  
-Pretty good. Yeah, I would. It the it, you know, it it just becomes more and more mysterious. I have no way of understanding it.
+Yeah, I would. It- the- it, you know, it just becomes more and more mysterious. I have no way of understanding it.
 
 [02:09:18] Art Bell:  
 I would say a darker than dark beam that seems to go straight up into the sky would be pretty strange.
 
 [02:09:24] Mel Waters:  
-That that was that that to me was utterly utterly utterly fascinating. Yeah, there's like, you know, the hole itself is dark, but for it to send out darkness, you know, you know, into the sky to to me was just just. I couldn't.
+That was- that to me was utterly, utterly, utterly fascinating. Yeah, there's like, you know, the hole itself is dark, but for it to send out darkness, you know, into the sky to me was just- I couldn't.
 
 [02:09:40] Art Bell:  
 Yeah, I couldn't begin to explain it.
 
 [02:09:41] Mel Waters:  
-I mean, it was you know the way he described it, it was just.
+I mean, it was, you know, the way he described it, it was just-
 
 [02:09:46] Art Bell:  
 All right, all right. Look, let's bring some people on. East of the Rockies, you're on the air with Mel. Hello, where are you?
 
 [02:09:51] Caller 11 (Philip):  
-Yeah, Philip in, Tulsa, Oklahoma.
+Yeah, this is Philip in Tulsa, Oklahoma.
 
 [02:09:53] Art Bell:  
 Hello, Philip. How you doing?
@@ -2053,12 +2053,16 @@ Mel, what type of work do you do for a living?
 Uh huh.
 
 [02:09:58] Mel Waters:  
-Well, I am a retired person. I I have no no criminal record of any kind.
+Well, I am a retired person. I-
 
-[02:10:03] Caller 11 (Philip):  
-Pardon me.
+[02:10:01] Caller 11 (Philip):  
+Have no criminal record of any kind?
 
-No criminal record or anything.
+[02:10:03] Mel Waters:  
+Pardon me?
+
+[02:10:04] Caller 11 (Philip):  
+No criminal record or anything?
 
 [02:10:06] Mel Waters:  
 No, no, no criminal record. I'm retired.
@@ -2067,16 +2071,16 @@ No, no, no criminal record. I'm retired.
 Lawyer and get a local group of citizens and press and militia, and that's a good reason why we need the militias in this country is to prevent this type of situation from happening. The government coming in, taking over your property, threatening your life. You know, I would I would call their bluff. I don't I don't see how they can.
 
 [02:10:30] Art Bell:  
-Well, that's easy to say, you know, from a distance. I'm not sure I'd call their bluff. I, I've got to be honest. Look, if you had a property, sir, and you're trying to get on it, and they had it all roped off, and they said, "Go away," you know, we could.
+Well, that's easy to say, you know, from a distance. I'm not sure I'd call their bluff. I've got to be honest. Look, if you had a property, sir, and you're trying to get on it, and they had it all roped off, and they said, "Go away," you know, we could.
 
 [02:10:43] Caller 11 (Philip):  
 I would come back with a gun.
 
 [02:10:45] Art Bell:  
-Well,
+Well-
 
 [02:10:45] Caller 11 (Philip):  
-And and they they haul in a bunch of people.
+And they haul in a bunch of people.
 
 [02:10:47] Art Bell:  
 Then you know what you'd be? You'd be a dead martyr. You take a gun up to a military.
@@ -2091,16 +2095,13 @@ Oh, I see.
 You know, but they're not going to drag in a bunch of military trailers to to examine a drug lab.
 
 [02:11:05] Art Bell:  
-Well, no,
+Well, no-
 
 [02:11:05] Caller 11 (Philip):  
-That's
-
-[02:11:06] Caller 11 (Philip):  
-Just not.
+That's just not logical.
 
 [02:11:06] Art Bell:  
-I agree. Logical. I agree with you. I agree with you. So they're obviously after the secret of the hole west of the Rockies. You're on the air with Mel. Hello.
+I agree. I agree with you. I agree with you. So they're obviously after the secret of the hole. West of the Rockies, you're on the air with Mel. Hello.
 
 [02:11:16] Caller 12 (Stan):  
 Hi, this is Stan from San Diego.
@@ -2109,52 +2110,52 @@ Hi, this is Stan from San Diego.
 Hi, Stan.
 
 [02:11:18] Caller 12 (Stan):  
-I just got a question there for Mel. If there is there like any way that you could charter a plane so you can do a flyover of your property?
+I just got a question there for Mel. If there- is there like any way that you could charter a plane so you can do a flyover of your property?
 
 [02:11:28] Mel Waters:  
-I I suppose I could do that. I mean, there is a small airport here in in Ellensburg, and I'm sure that that can be you know that can be arranged for. Well, what I'd be interested in to know is if actually planes can fly over that area. And I suppose I could try to find that out
+I suppose I could do that. I mean, there is a small airport here in Ellensburg, and I'm sure that that can be, you know, that can be arranged for. Well, what I'd be interested in- to know is if actually planes can fly over that area. And I suppose I could try to find that out.
 
 [02:11:48] Art Bell:  
 To get some photographs.
 
 [02:11:49] Mel Waters:  
-Yeah, but again, I do believe that the hole itself has been covered over with with you know the surrounding snow. They probably did a really nice job with what they brought in there of you know keeping it invisible from the air. You know that that that was my speculation on why they brought the yellow gear out, as to you know kind of dress it up a little bit there so that you know anyone casually going over they wouldn't notice anything. That's just my opinion.
+Yeah, but again, I do believe that the hole itself has been covered over with, you know, the surrounding snow. They probably did a really nice job with what they brought in there of you know keeping it invisible from the air. You know, that was my speculation on why they brought the yellow gear out, as to, you know, kind of dress it up a little bit there so that you know anyone casually going over they wouldn't notice anything. That's just my opinion.
 
 [02:12:19] Caller 12 (Stan):  
-Okay, and another thing is I got a little assumption on why none of the animals want to go by there.
+Okay, and another thing is I got a little assumption of why none of the animals want to go by there.
 
 [02:12:25] Art Bell:  
 Why?
 
 [02:12:26] Caller 12 (Stan):  
-Maybe they see the impression of the dead dog and it's warning them not to go there.
+Maybe they see the apparition of the dead dog and it's warning them not to go there.
 
 [02:12:32] Art Bell:  
-Maybe,
+Maybe.
 
 [02:12:32] Caller 12 (Stan):  
 Maybe.
 
 [02:12:32] Art Bell:  
-I mean that's that's pure conjecture. Who knows? But no animals will go near it.
+I mean, that's pure conjecture. Who knows? But no animals will go near it.
 
 [02:12:37] Mel Waters:  
-You know the observations I made was my dogs and other people's dogs. You know that you know that come visit. You know they won't won't go would go there. If I put them on a leash and try to drag them there, they'll dig their feet in there and it just will not budge.
+You know the observations I made was my dogs and other people's dogs. You know that you know that come visit. You know, they won't go- would go there. If I put them on a leash and try to drag them there, they'll dig their feet in there and it just will not budge.
 
 [02:12:51] Art Bell:  
 You know what, Mel? I once was on a trip with my family going. We used to go to Florida, drive Florida in the winter, and we once got near a slaughterhouse, and on one of our stops, and man, I had a golden retriever, and that golden wouldn't get anywhere. He did the same thing. He dug his feet in, and I don't care how you'd pull, he wouldn't get it. He could smell the death.
 
 [02:13:13] Mel Waters:  
-Well, I when I was in college, I had a brought brought from school a human skull, and I brought it home, put on the coffee table. My cat walked into the room, and he saw that thing, and the cat literally jumped backwards about eight feet.
+Well, I- when I was in college, I had a- brought from school a human skull, and I brought it home, put on the coffee table. My cat walked into the room, and he saw that thing, and the cat literally jumped backwards about 8 feet.
 
 [02:13:27] Art Bell:  
-I bet
+I bet.
 
 [02:13:27] Mel Waters:  
-When he saw that. Now, how cat know?
+When he saw that. Now, how did a cat know?
 
 [02:13:31] Art Bell:  
-Sense they sense these things. There's something about it. First time caller line. You're on the air with Mel. Hello.
+Sense- they sense these things. There's something about it. First time caller line. You're on the air with Mel. Hello.
 
 [02:13:38] Caller 13 (Scott):  
 Hey Art, this is Scott from Kirkland, Washington.
@@ -2166,10 +2167,22 @@ Yes, sir.
 Oh, hi, Scott in Washington.
 
 [02:13:42] Caller 13 (Scott):  
-Yeah, not only not only from Kirkland, I've only been over on my side of the mountains for a little while, but born and bred in Yakima and a graduate of Central Washington University. Cool. Been spent a lot of time in Ellensburg. Yeah. In fact, I sat around with one of my old professors, who is one of these guys who has been living in the area for, oh, god, forever. And he actually had told me rumors one morning over coffee, sitting in a, sitting down in a little one of the little restaurants about a great big hole that nobody knew the bottom of. Wow. We'd actually heard of this. This was back oh, nineteen ninety, nineteen eighty nine.
+Yeah, not only from Kirkland, I've only been over on my side of the mountains for a little while, but born and bred in Yakima and a graduate of Central Washington University. Cool. Been- spent a lot of time in Ellensburg.
+
+[02:13:53] Mel Waters:  
+Yeah.
+
+[02:13:54] Caller 13 (Scott):  
+In fact, I sat around with one of my old professors, who is one of these guys who has been living in the area for, oh, God, forever. And he actually had told me rumors one morning over coffee, sitting in a- sitting down in a little- one of the little restaurants about a great big hole that nobody knew the bottom of.
+
+[02:14:13] Mel Waters:  
+Wow.
+
+[02:14:14] Caller 13 (Scott):  
+We'd actually heard of this. This was back, oh, 1990, 1989.
 
 [02:14:19] Art Bell:  
-Oh,
+Oh.
 
 [02:14:20] Caller 13 (Scott):  
 Sometime about there, and we even heard that. And the one thing that really surprises me, this guy that was saying, "Well, I took a gun in the media up there." What a lot of people don't realize, Art, and I think that most most people don't realize is he lives about oh, depending on where the hole is, between five and ten miles away from one of the largest military reservations in the Pacific Northwest, possibly the Western United States.
@@ -2181,22 +2194,22 @@ It is humongous. The
 Acma, the Acma firing center is where they did all of the training for Desert Storm. They have a bunch of satellite dishes up there that theoretically don't exist that they use for talking to satellites that aren't there, and all sorts of things, very interesting things go on up there. And so, something like this, a hole appearing within spitting distance of this military reservation, it doesn't really surprise me a whole lot that they had trucks and stuff out there in a lightning bolt.
 
 [02:15:14] Art Bell:  
-Hey, Mel, do we know how long that hole has actually been there? I mean,
+Hey, Mel, do we know how long that hole has actually been there? I mean-
 
 [02:15:19] Mel Waters:  
-I can probably trace this hole back, you know, from you know actual recollections, you know, to for a solid forty years before I got there. And and the previous owner said it was there. The the next owner back before that, I don't know if anyone owned the property. I suppose I could check on that to see, you know, from the records there if there's been any, you know, you know, ownership of it, or was you know, whatever. But I can trace it back for a good, solid forty years, at least. You know, from from you know the verbatim accounts from the previous owner. You know, again, I don't really know. I would I would venture to say that, given the nature of it, that it's been there for a very, very long time. I'm talking, you know, not just decades there. I mean, how can this thing just be there? You know, has to be ancient.
+I can probably trace this hole back, you know, from you know actual recollections, you know, to- for a solid 40 years before I got there. And the previous owner said it was there. The next owner back before that, I don't know if anyone owned the property. I suppose I could check on that to see, you know, from the records there if there's been any, you know, ownership of it, or was you know, whatever. But I can trace it back for a good, solid 40 years, at least. You know, from, you know, the verbatim accounts from the previous owner. You know, again, I don't really know. I would venture to say that, given the nature of it, that it's been there for a very, very long time. I'm talking, you know, not just decades there. I mean, how can this thing just be there? You know, has to be ancient.
 
 [02:16:21] Caller 13 (Scott):  
-Well, we wish you the best in figuring out what it is, and we're just gonna we're all of us local here. We're gonna keep tuned in to see if there's anything
+Well, we wish you the best in figuring out what it is, and we're just gonna- we're all of us local here. We're gonna keep tuned in to see if there's anything
 
 [02:16:28] Mel Waters:  
-Well
+Well-
 
 [02:16:28] Caller 13 (Scott):  
-Worth driving back across the mountains to hang out and see.
+worth driving back across the mountains to hang out and see.
 
 [02:16:31] Mel Waters:  
-Well, you know, you know, I've just been out here for just a couple of years. I decided to retire out here and pursue, you know, my interests in alternative health, and you know, this is what I get.
+Well, you know, I've just been out here for just a couple of years. I decided to retire out here and pursue, you know, my interests in alternative health, and you know, this is what I get.
 
 [02:16:43] Art Bell:  
 All right. Well, it's turned into a nightmare, an absolute nightmare. East of the Rockies, you're on the air with Mel. Hello.
@@ -2208,7 +2221,7 @@ Yeah. About that hole.
 Yes, sir.
 
 [02:16:53] Caller 14:  
-There was a Rod Serling thing I saw on the TNT. I think about four years ago. He was hosting it. Was like must have been early '80s, late '70s, and there were reenactments of like these true occurrences.
+There was a Rod Serling thing I saw on the TNT, I think about four years ago. He was hosting it. Was like must have been early '80s, late '70s, and there were reenactments of like these true occurrences.
 
 [02:17:08] Art Bell:  
 Yeah.
@@ -2220,7 +2233,7 @@ And there was a whole story about a boy. It looked like it was took place in lik
 Oh God!
 
 [02:17:36] Caller 14:  
-And so, they they didn't think it was the dog making the noises because it sounded real spooky and stuff. So he went to town and got a bunch of guys to go out there with him, and I guess a bunch of guys went out there and they thought, well, let's lower a rope in, and somebody's going to have to go down on it.
+And so, they didn't think it was the dog making the noises because it sounded real spooky and stuff. So he went to town and got a bunch of guys to go out there with him, and I guess a bunch of guys went out there and they thought, well, let's lower a rope in, and somebody's going to have to go down on it.
 
 [02:17:54] Art Bell:  
 Sure.
@@ -2235,10 +2248,10 @@ All right. Well, I hope you're not in any danger of going clinically insane, Mel
 I hope not.
 
 [02:18:21] Art Bell:  
-But you sounded close to being discombobulated when I spoke with you. When was that? That was Sunday
+But you sounded close to being discombobulated when I spoke with you. When was that? That was-
 
 [02:18:28] Mel Waters:  
-Afternoon, I think.
+Sunday afternoon, I think.
 
 [02:18:28] Art Bell:  
 Was that Sunday afternoon?
@@ -2246,17 +2259,14 @@ Was that Sunday afternoon?
 [02:18:29] Mel Waters:  
 Sunday evening, something like that.
 
-[02:18:32] Art Bell:  
-Yeah,
-
 [02:18:32] Mel Waters:  
-I was.
+Yeah, I was.
 
 [02:18:33] Art Bell:  
-I mean, you called me up, and you were you were just a wreck.
+I mean, you called me up, and you were just a wreck.
 
 [02:18:36] Mel Waters:  
-Yeah, I was. Any any negative, fearful emotion I had, it there. I mean, I was I was shaking. I was sweating. I was my my body was doing things that I I couldn't explain. I was it was I was a wreck.
+Yeah, I was. Any negative, fearful emotion, I had it there. I mean, I was shaking. I was sweating. I was- my body was doing things that I couldn't explain. I was- it was- I was a wreck.
 
 [02:18:54] Art Bell:  
 What do you think about the idea of you're not even going out, but sending the media out?
@@ -2265,7 +2275,7 @@ What do you think about the idea of you're not even going out, but sending the m
 I you know I I could do that as in terms of you know saying I think there's something interesting going on over there and you know send them out there and and what I assume that'll happen is if they did go, if they thought it was a valid story, they'll say look we're conducting military exercises on on this land here and there's nothing for you to see you know and and I think that'll be it. Again, this guy was very clear to me. He said, look,
 
 [02:19:25] Mel Waters:  
-I asked him. I said, look, I suppose you don't want me to talk to anybody about this, and he said, " Hey, no one's going to believe anyway. You know, you can tell them anything you want. You know, you know. Why? Why are they going to believe you?
+I asked him. I said, "Look, I suppose you don't want me to talk to anybody about this," and he said, "Hey, no one's going to believe anyway. You know, you can tell them anything you want. You know, why? Why are they going to believe you?"
 
 [02:19:41] Art Bell:  
 All right. Well, you know, first time caller line, you're on the air with Mel. Hello.
@@ -2274,7 +2284,7 @@ All right. Well, you know, first time caller line, you're on the air with Mel. H
 Hello there.
 
 [02:19:48] Art Bell:  
-Hi,
+Hi.
 
 [02:19:49] Caller 15 (Maxine):  
 Maxine in Southern California.
@@ -2288,55 +2298,47 @@ I am very interested in the conversation that's been going on with Mel. I heard 
 [02:20:01] Art Bell:  
 Well, he is now.
 
-[02:20:03] Caller 15 (Maxine):  
-And
-
 [02:20:03] Art Bell:  
-I feel somewhat responsible. But
+And I feel somewhat responsible. But-
 
 [02:20:06] Caller 15 (Maxine):  
-You know, I understand that. You know, this the first thing he needs to do is get a good lawyer, somebody that's prominent like that. I can't recall his name. Spence from Wyoming.
+You know, I understand that. You know, this- the first thing he needs to do is get a good lawyer, somebody that's prominent like that. I can't recall his name. Spence from Wyoming.
 
 [02:20:17] Art Bell:  
 That's Gerry Spence.
 
 [02:20:18] Caller 15 (Maxine):  
-Gerry Spence, somebody like that, and maybe your your listeners could do a a writing to Janet Reno, the president or the vice president, on his behalf. Keep him in the background because with the power they've got, you know, they can just wrap him up, and we might never hear from him again.
+Gerry Spence, somebody like that, and maybe your listeners could do a writing to Janet Reno, the president or the vice president, on his behalf. Keep him in the background because with the power they've got, you know, they can just wrap him up, and we might never hear from him again.
 
 [02:20:41] Art Bell:  
-Yeah, that's right. I guess I'm going to have to stay in touch with you, Mel, to be sure that you you don't meet some.
+Yeah, that's right. I guess I'm going to have to stay in touch with you, Mel, to be sure that you don't meet some-
 
 [02:20:46] Mel Waters:  
-Well,
-
 Well, you know, they're working me from both sides here, as far as I can tell.
 
 [02:20:50] Art Bell:  
-What it sounds like, yeah,
+What it sounds like, yeah.
 
 [02:20:51] Mel Waters:  
-Yeah. I mean, it looks like there. I guess it's like the Godfather. They want to make me an offer I can't refuse.
+Yeah. I mean, it looks like there- I guess it's like the Godfather. They want to make me an offer I can't refuse.
 
 [02:20:59] Art Bell:  
-Know,
-
-[02:21:01] Art Bell:  
-There's a lot of armchair soldiers out there, Mel, and they're going to say, "What's the matter with you? You've got to get in there and fight." Tell them to go to hell. But the fact of the matter is, if I were in your situation, I might be very disinclined to fight. I might be much more inclined to take a quote generous offer and get out from under while I can.
+You know, there's a lot of armchair soldiers out there, Mel, and they're going to say, "What's the matter with you? You've got to get in there and fight." Tell them to go to hell. But the fact of the matter is, if I were in your situation, I might be very disinclined to fight. I might be much more inclined to take a quote "generous offer" and get out from under while I can.
 
 [02:21:22] Mel Waters:  
-If if I get to you know if I actually get to talk to somebody in a position of authority who wants to sit down and talk turkey, and I'm not talking about my real estate agent, I'm going to honestly, I'm going to ask for like a relocation to another country is what I'm going to do.
+If I get to, you know, if I actually get to talk to somebody in a position of authority who wants to sit down and talk turkey, and I'm not talking about my real estate agent, I'm going to- honestly, I'm going to ask for like a relocation to another country is what I'm going to do.
 
 [02:21:37] Art Bell:  
-You want you want to be sent out of the country?
+You want to be sent out of the country?
 
 [02:21:39] Mel Waters:  
-Yeah, I'd like to be sent to like Australia, for instance. You know, like where what Stan Dale is, you know, be an
+Yeah, I'd like to be sent to like Australia, for instance. You know, like where- what Stan Deyo is, you know.
 
 [02:21:48] Art Bell:  
-Expatriate.
+Be an expatriate.
 
 [02:21:50] Mel Waters:  
-So yeah, some you know some place that's geologically sound. You know.
+So yeah, some, you know, some place that's geologically sound. You know.
 
 [02:21:54] Art Bell:  
 Okay, east of the Rockies, you're on the air with Mel, who's still an American at this moment.
@@ -2348,43 +2350,46 @@ Hi, my name is Brad. I'm calling from Lexington, Kentucky.
 Hi, Brad.
 
 [02:22:04] Caller 16 (Brad):  
-Hi. This when I heard about this hole, it kind of reminded me of the story with the hole they dug. I think it was in Europe or Scandinavia. Scandinavia. Scandinavia. They lowered a microphone.
+Hi. This- when I heard about this hole, it kind of reminded me of the story with the hole they dug. I think it was in Europe or Scandinavia.
+
+[02:22:15] Art Bell:  
+Scandinavia. Scandinavia.
+
+[02:22:17] Caller 16 (Brad):  
+They lowered a microphone.
 
 [02:22:18] Art Bell:  
-Yeah, I'll tell you what. That was an Associated Press story, and they lowered a microphone in, and they heard the screaming, agonized sounds of of thousands of people in agony. they said that was that was an actual AP story. Now it may have turned out to have been not true, but AP ran that story.
+Yeah, I'll tell you what. That was an Associated Press story, and they lowered a microphone in, and they heard the screaming, agonized sounds of thousands of people in agony. They said that was an actual AP story. Now it may have turned out to have been not true, but AP ran that story.
 
 [02:22:38] Caller 16 (Brad):  
-So I don't know. I mean, maybe it's the entrance to hell. I don't know. There's
+So I don't know. I mean, maybe it's the entrance to hell. I don't know. There's-
 
 [02:22:45] Mel Waters:  
-There's no there isn't even an echo that comes out of this. I mean, you don't even hear anything.
+There's no- there isn't even an echo that comes out of this. I mean, you don't even hear anything.
 
 [02:22:49] Caller 16 (Brad):  
-That would I mean, and as far as the animals not wanting to go near it, you know, yeah, yeah,
+That would- I mean, and as far as the animals not wanting to go near it, you know, yeah, yeah,
 
 [02:22:56] Art Bell:  
 There is that. But he says there's not a sound. I mean, it's totally dead, right, Mel?
 
 [02:23:00] Mel Waters:  
-Yeah. I mean, unless you hit the side of the thing there when it's when when you drop something in and it's like close to the surface, you know, you hear it there. But after a certain point, you wouldn't hear anything anyway.
+Yeah. I mean, unless you hit the side of the thing there when it's- when you drop something in and it's like close to the surface, you know, you hear it there. But after a certain point, you wouldn't hear anything anyway.
 
 [02:23:11] Art Bell:  
-Now, when you dropped a refrigerator in, I'm curious how you can drop a refrigerator Now nine feet nine inches is pretty good size, Diana. But how do you get the fridge in the middle to drop it so that you don't slam it into the sides?
+Now, when you dropped a refrigerator in, I'm curious how you can drop a refrigerator. Now, 9 feet 9 inches is pretty good size diameter. But how do you get the fridge in the middle to drop it so that you don't slam it into the sides?
 
 [02:23:23] Mel Waters:  
-Well, you get you get like one of your buddies over there, and you get it over there on its, you know, so it's like leaning over on its back, and you slide it over on the on the stone wall, and just kind of give it a shove, and it just sort of goes straight down.
+Well, you get like one of your buddies over there, and you get it over there on its, you know, so it's like leaning over on its back, and you slide it over on the stone wall, and just kind of give it a shove, and it just sort of goes straight down.
 
 [02:23:38] Art Bell:  
 Yeah, that makes sense.
 
 [02:23:39] Mel Waters:  
-Yeah, it's not it's not too difficult. I mean, we we've been throwing stuff in it, you know, that whole of all sorts of descriptions here, and believe me, you know, we we've done it. I mean, you know, it's you know, a cow is a pretty pretty big thing, but people have gotten cows down in there.
-
-[02:23:57] Mel Waters:  
-You just about throw anything
+Yeah, it's not too difficult. I mean, we've been throwing stuff in it, you know, that hole of all sorts of descriptions here, and believe me, you know, we've done it. I mean, you know, it's- you know, a cow is a pretty pretty big thing, but people have gotten cows down in there. You can just about throw anything down there.
 
 [02:23:58] Art Bell:  
-There. Actually, almost disgusting.
+It's actually almost disgusting.
 
 [02:24:00] Mel Waters:  
 Yes.
@@ -2399,7 +2404,7 @@ Oh yeah, I'll be all right.
 Well, we'll do one more half hour, and we'll be right back. It is a strange and wonderful world out there, is it not? Stay right there.
 
 [02:25:59] Art Bell:  
-Good morning, everybody. Mel is my guest. He's got a hole. Mel's hole, we call it. and now let's go back and give him a little challenge. All right, Mel, are you there?
+Good morning, everybody. Mel is my guest. He's got a hole. Mel's hole, we call it. And now let's go back and give him a little challenge. All right, Mel, are you there?
 
 [02:26:12] Mel Waters:  
 I'm here.
