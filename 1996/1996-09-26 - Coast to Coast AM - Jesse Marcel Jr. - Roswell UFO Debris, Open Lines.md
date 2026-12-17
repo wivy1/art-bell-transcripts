@@ -88,11 +88,8 @@ Yeah, there was like pieces of broken plastic, like a bakelite or
 [00:07:08] Art Bell:  
 Bakelite,
 
-[00:07:09] Unknown Speaker 1:  
-Yeah,
-
 [00:07:09] Jesse Marcel Jr.:  
-Things this nature.
+Yeah, things of this nature.
 
 [00:07:11] Art Bell:  
 Did you happen to look at the side of that and notice whether it was finely layered material or it was solid?
@@ -106,7 +103,7 @@ Yes, sir.
 [00:07:22] Jesse Marcel Jr.:  
 No, you know, if you want to, oh, compare it to anything, it looked like a broken phonograph record. Yeah, pieces of you know the old broken records.
 
-[00:07:30] Unknown Speaker 2:  
+[00:07:30] Unknown Speaker 1:  
 Huh.
 
 [00:07:31] Jesse Marcel Jr.:  
@@ -268,11 +265,8 @@ Oh yeah. Yeah.
 [00:15:12] Art Bell:  
 Was it heavy as in iron?
 
-[00:15:15] Unknown Speaker 3:  
-No, no.
-
 [00:15:15] Jesse Marcel Jr.:  
-It was a very light. You know, I don't recall any any weight to it or mass to it at all. Just being like this, like feather. You know, I don't remember something that wasn't there though. I mean, but in my recollection, it was a very light light structure.
+No, no. It was a very light. You know, I don't recall any any weight to it or mass to it at all. Just being like this, like feather. You know, I don't remember something that wasn't there though. I mean, but in my recollection, it was a very light light structure.
 
 [00:15:34] Art Bell:  
 Did your father, in later conversations, ever sit down and tell you the whole story, or did he hold this essentially the end.
@@ -901,7 +895,7 @@ Okay, well, thanks, Art. I just want to let you know that I'm John calling from 
 [01:03:35] Art Bell:  
 What station? WTMJ. WTMJ. All right, thank you very much. That would be my take on it. It was a unanimous vote. and the Republicans on that ethics committee, well understand the political implications of joining in such a vote at such a moment, just before the election. So my inclination is to think, and I certainly don't want to, but to think they obviously feel there is something substantial to this, or they would have gone out of their way not to join in. Does that make sense to you? So I don't know. Tax problems more from Mister Gingrich. We will see. You're listening to live, unscreened, open talk radio on a full moon night with magnetic storms and more. It should be a hoot. Stay right where you are.
 
-[01:05:14] Unknown Speaker 4:  
+[01:05:14] Unknown Speaker 2:  
 You're
 
 [01:06:01] Art Bell:  
@@ -928,7 +922,7 @@ You'd be giving that to millions of people. You don't want to do that.
 [01:07:39] Caller 4 (Mallory Cross):  
 Okay. Well, you mean I'm actually on the radio? Yeah, hear me. I'm calling about tomorrow night. The pyramids. Yes. Graham Hancock and Robert Duval.
 
-[01:07:48] Unknown Speaker 5:  
+[01:07:48] Unknown Speaker 3:  
 Duval.
 
 [01:07:49] Caller 4 (Mallory Cross):  
@@ -985,7 +979,7 @@ Yeah.
 [01:09:03] Art Bell:  
 You're going to have to communicate with me in another way. I'm the only one here right now. I can't take your number.
 
-[01:09:07] Unknown Speaker 6:  
+[01:09:07] Unknown Speaker 4:  
 Okay.
 
 [01:09:07] Caller 4 (Mallory Cross):  
@@ -1237,7 +1231,7 @@ Hancock's
 [01:14:53] Caller 8:  
 Book, which was very intriguing. The fingerprints of the gods.
 
-[01:14:57] Unknown Speaker 7:  
+[01:14:57] Unknown Speaker 5:  
 Yes.
 
 [01:14:58] Caller 8:  
@@ -1252,7 +1246,7 @@ Fingerprints. Okay, I thought it was footprints, but okay, fingerprints. But any
 [01:15:34] Art Bell:  
 The books. What are you trying to say?
 
-[01:15:35] Unknown Speaker 8:  
+[01:15:35] Unknown Speaker 6:  
 Okay,
 
 [01:15:35] Caller 8:  
@@ -1306,7 +1300,7 @@ Jennifer, thank you.
 [01:18:01] Caller 9 (Nathan):  
 Yeah, Jennifer, thank you.
 
-[01:18:04] Unknown Speaker 9:  
+[01:18:04] Unknown Speaker 7:  
 Okay.
 
 [01:18:05] Art Bell:  
@@ -1483,7 +1477,7 @@ All Right,
 [01:24:10] Art Bell:  
 Thank you. We're talking about the recollections, I believe accurate and honest, of a young man who saw his father come home with what Doctor Marcel firmly today believes were pieces of an extraterrestrial craft, described calmly and as best he was able to recall. By the way, for those of you who did not hear it, and have seen the movie, no, I asked him about the material. You know, that supposedly crumpled and then opened right back up again, and Dr. Marcel recalls no such material, and did not personally attempt to do that, and did not see anybody else who did it. So, short of the movie, which I'm disinclined to to buy, I mean, I think it was had took some dramatic license. After all, they suggested that Dr. Marcel had a piece that he kept, which he did not. So it is possible that that supposed material that crumpled really never was, and that may be urban legend, myth, ufology myth, or something. At any rate, there you are. It was a very interesting, honest, open interview. We'll be right back.
 
-[01:26:59] Unknown Speaker 4:  
+[01:26:59] Unknown Speaker 2:  
 You're
 
 [01:27:37] Art Bell:  
@@ -1540,7 +1534,7 @@ Yeah, I think he's passed
 [01:33:06] Art Bell:  
 On.
 
-[01:33:08] Unknown Speaker 10:  
+[01:33:08] Unknown Speaker 8:  
 Passed On. But It's the tourist attraction down in South Miami in the Homestead area.
 
 [01:33:12] Art Bell:  
@@ -1582,7 +1576,7 @@ Hi, Art.
 [01:34:14] Art Bell:  
 Hello.
 
-[01:34:15] Unknown Speaker 11:  
+[01:34:15] Unknown Speaker 9:  
 Hi.
 
 [01:34:16] Caller 12 (Eddie):  
@@ -1636,7 +1630,7 @@ Lot of questions that Eddie, Eddie, Eddie, Eddie, slow up, sorry. You said he wa
 [01:35:36] Caller 12 (Eddie):  
 Yes, he was convincing.
 
-[01:35:37] Unknown Speaker 12:  
+[01:35:37] Unknown Speaker 10:  
 No,
 
 [01:35:37] Art Bell:  
@@ -1681,7 +1675,7 @@ I'm doing.
 [01:36:41] Caller 13 (Tim):  
 I have a question for you.
 
-[01:36:42] Unknown Speaker 13:  
+[01:36:42] Unknown Speaker 11:  
 Okay.
 
 [01:36:42] Caller 13 (Tim):  
@@ -1690,7 +1684,7 @@ If you're if you're driving along and somebody tails you in the car. What do you
 [01:36:53] Art Bell:  
 If I'm in a car and somebody is tailgating me, is that what you're asking?
 
-[01:36:56] Unknown Speaker 14:  
+[01:36:56] Unknown Speaker 12:  
 Right,
 
 [01:36:56] Caller 13 (Tim):  
@@ -1708,7 +1702,7 @@ It is a strange question. I
 [01:37:10] Caller 13 (Tim):  
 Know that you're probably you're probably packing.
 
-[01:37:13] Unknown Speaker 15:  
+[01:37:13] Unknown Speaker 13:  
 No.
 
 [01:37:15] Caller 13 (Tim):  
@@ -1741,7 +1735,7 @@ Levitt, yeah. he I guess he's the one who's going to take over when Boris Yeltsi
 [01:38:09] Art Bell:  
 Well, actually, the transfer of power has already occurred, and Mr. Yeltsin is in the hospital, and Mr. Levitt will retain power until Mr. Yeltsin is healthy enough to reclaim his office, or goes to put under the blade. One of the two.
 
-[01:38:29] Unknown Speaker 16:  
+[01:38:29] Unknown Speaker 14:  
 Is
 
 [01:38:30] Caller 13 (Tim):  
@@ -1885,13 +1879,13 @@ Right?
 [01:44:20] Caller 15 (Jonathan):  
 You know, over the Pacific.
 
-[01:44:21] Unknown Speaker 17:  
+[01:44:21] Unknown Speaker 15:  
 Okay.
 
 [01:44:22] Caller 15 (Jonathan):  
 And I was lucky enough to be standing there when I was just struck, just dumbfounded, because I literally was looking in the right direction at the right time, and it just started to spark slowly and then burn solidly, just at the horizon line, just above the horizon.
 
-[01:44:47] Unknown Speaker 18:  
+[01:44:47] Unknown Speaker 16:  
 Mm-hmm.
 
 [01:44:47] Caller 15 (Jonathan):  
@@ -2104,7 +2098,7 @@ Yeah, I know.
 [01:54:29] Art Bell:  
 Well, I do copious amounts of that on cruises. Everybody does.
 
-[01:54:33] Unknown Speaker 19:  
+[01:54:33] Unknown Speaker 17:  
 I did.
 
 [01:54:33] Caller 18:  
@@ -2113,7 +2107,7 @@ I've seen those commercials.
 [01:54:35] Art Bell:  
 It's actually, it's totally deadly. I mean, they feed you the best food.
 
-[01:54:40] Unknown Speaker 4:  
+[01:54:40] Unknown Speaker 2:  
 The,
 
 [01:54:40] Art Bell:  
@@ -2329,7 +2323,7 @@ Sir,
 [02:03:47] Caller 21 (Mark):  
 A possible…
 
-[02:03:48] Unknown Speaker 20:  
+[02:03:48] Unknown Speaker 18:  
 Sir,
 
 [02:03:49] Art Bell:  
@@ -2443,7 +2437,7 @@ Right, but I was told because I had the sleep paralysis for quite a long time, a
 [02:06:53] Art Bell:  
 Well, now that may be. It's been called a grand or minor mal seizure. huh. So that could be.
 
-[02:06:59] Unknown Speaker 21:  
+[02:06:59] Unknown Speaker 19:  
 And
 
 [02:07:00] Caller 22 (Paul):  
@@ -2524,7 +2518,7 @@ Like that.
 [02:09:09] Art Bell:  
 All right, sir. Thank you very much. My I know my modem does not sound like that. No modem sounds like that. It may be that an alarm system look sounds like that, but modems are very distinctive. Slower speed modems with what appears to sound like a single tone, a very different sound for the higher speed modems. It's also not a fax tone. We'll be back.
 
-[02:09:51] Unknown Speaker 22:  
+[02:09:51] Unknown Speaker 20:  
 Dinard.
 
 [02:10:41] Art Bell:  
@@ -2557,7 +2551,7 @@ Yes.
 [02:15:01] Art Bell:  
 It's Art. It's Art Bell, Post Office Box, four seven five five.
 
-[02:15:09] Unknown Speaker 23:  
+[02:15:09] Unknown Speaker 21:  
 Yes.
 
 [02:15:09] Art Bell:  
@@ -2608,7 +2602,7 @@ How you doing, it?
 [02:17:44] Caller 25 (Ed):  
 Okay, a couple of very diverse questions. First, Jackie Gleason, the late comedian.
 
-[02:17:51] Unknown Speaker 24:  
+[02:17:51] Unknown Speaker 22:  
 Yes.
 
 [02:17:53] Caller 25 (Ed):  
@@ -2632,7 +2626,7 @@ Suppose that would be Tesla, California, right?
 [02:18:32] Caller 25 (Ed):  
 Yes, that's it. Was near Livermore, California.
 
-[02:18:36] Unknown Speaker 25:  
+[02:18:36] Unknown Speaker 23:  
 Huh.
 
 [02:18:37] Caller 25 (Ed):  
@@ -2770,7 +2764,7 @@ Yes, but
 [02:25:00] Caller 28:  
 Even
 
-[02:25:01] Unknown Speaker 26:  
+[02:25:01] Unknown Speaker 24:  
 Yes,
 
 [02:25:01] Caller 28:  
@@ -2866,7 +2860,7 @@ So it is not unreasonable to believe that there would be a creature that would s
 [02:27:14] Caller 28:  
 Well, yeah, that's true, and a lot do. But why would it suddenly appear now? You know,
 
-[02:27:18] Unknown Speaker 27:  
+[02:27:18] Unknown Speaker 25:  
 I mean. Well, I don't know.
 
 [02:27:20] Art Bell:  
@@ -2944,7 +2938,7 @@ Right. Well, yeah,
 [02:29:22] Art Bell:  
 I guess
 
-[02:29:22] Unknown Speaker 28:  
+[02:29:22] Unknown Speaker 26:  
 The
 
 [02:29:23] Caller 29:  
@@ -2977,7 +2971,7 @@ Right, and number two, and I'll hang up and listen to you. I was told to ask wha
 [02:29:52] Art Bell:  
 Well, it is very interesting, and that's a very difficult question. But I'll try and answer it in a nutshell. Arts parts were sent anonymously from Charleston, South Carolina, by a man who claims his father was on the retrieval team at Roswell, New Mexico, and he claims these parts are from a crashed extraterrestrial vehicle of some kind. We received them better than a half year ago, and we have been testing them all over the country in labs all over the country. We have a lot of anomalous results. As a matter of fact, right now we have got a video that you can get just by going up to my website. It will run on any 486 computer with a math co processor. You can download it. You can see the tests that were run at Redstone Arsenal down in Alabama, and they are completely anomalous, absolutely fascinating. We've had them at Carnegie in Washington. We've talked to rare metals manufacturers, and so far nobody knows what we've got. That's what we affectionately call art's parts. We'll be right back.
 
-[02:31:38] Unknown Speaker 29:  
+[02:31:38] Unknown Speaker 27:  
 Jesse Marcel
 
 [02:32:28] Art Bell:  
