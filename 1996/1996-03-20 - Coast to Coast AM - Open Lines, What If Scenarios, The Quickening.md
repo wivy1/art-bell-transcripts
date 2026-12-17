@@ -670,70 +670,70 @@ No, there certainly wouldn't.
 [01:01:39] Art Bell:  
 No. So there you are. Thank you. Answered your own question. I love it when people do that. West, make that the wild card line. You're on the air.
 
-[01:01:49] Caller 11 (Charlie):  
+[01:01:49] Caller 11 (Charlie Liberal):  
 Ah, Charlie, liberal in California.
 
 [01:01:51] Art Bell:  
 Ah, hello there.
 
-[01:01:52] Caller 11 (Charlie):  
+[01:01:52] Caller 11 (Charlie Liberal):  
 Ah, well, again, the Republicans have watered down this anti-terrorist bill, and I think it shows you once more how they are how how the thumb of the gun nuts are pressing sharply against the top of these people's heads. I think it's very, very unfortunate.
 
 [01:02:09] Art Bell:  
-You must be referring to the water and the tide of individual freedom versus versus allowing lots of government intrusion into private life. Oh,
+You must be referring to the water and the tide of individual freedom versus allowing lots of government intrusion into private life.
 
-[01:02:19] Caller 11 (Charlie):  
-That's a bunch of garbage.
+[01:02:19] Caller 11 (Charlie Liberal):  
+Oh, that's a bunch of garbage.
 
 [01:02:20] Art Bell:  
 You tell me. Listen, listen.
 
-[01:02:22] Caller 11 (Charlie):  
+[01:02:22] Caller 11 (Charlie Liberal):  
 Tell, tell.
 
 [01:02:22] Art Bell:  
 Listen, listen to me now. Listen. I've got a break. If you want to hold, you can hold.
 
-[01:02:28] Caller 11 (Charlie):  
+[01:02:28] Caller 11 (Charlie Liberal):  
 Okay.
 
 [01:02:29] Art Bell:  
 Okay. Charlie's on hold. I wonder if I'll remember to go back to that line. We'll be right back.
 
 [01:03:31] Art Bell:  
-I've got a Charlie, what if here? You'll enjoy this. Just in case Charles is still here, let's check and see. Are you there? Yeah. Yeah. All right. Somebody's sending this from Springfield, Illinois, Charlie, and they want to know what if Charlie Liberal was Charlie Conservative? In other words, do you think he could be equally annoying on our side as on the wrong side?
+I've got a Charlie what-if here. You'll enjoy this. Just in case Charles is still here, let's check and see. Are you there? Yeah. Yeah. All right. Somebody's sending this from Springfield, Illinois, Charlie, and they want to know what if Charlie Liberal was Charlie Conservative? In other words, do you think he could be equally annoying on our side as on the wrong side?
 
-[01:03:54] Caller 11 (Charlie):  
+[01:03:54] Caller 11 (Charlie Liberal):  
 Well, let me tell you something. I think there is a Charlie Conservative. His name is Rush Limbaugh, and yes, he is extremely annoying, and he makes me sick.
 
 [01:04:01] Art Bell:  
 Do you consider yourself the anti-Rush?
 
-[01:04:05] Caller 11 (Charlie):  
-I think I think so. I think in a way, I think in a way that that's absolutely correct. And I think, unfortunately, and here's how I'm different from most liberals. I think liberals, unfortunately, are the Michael Dukakis, George McGovern type who'll lay back and get pounded in the face by Republicans, and then say, "Oh, isn't that sweet?" Now, I don't think Republicans only understand one thing. They only understand being nasty and mean, and that's where Bill Clinton differs. He's a he's a.
+[01:04:05] Caller 11 (Charlie Liberal):  
+I think so. I think in a way that that's absolutely correct. And I think, unfortunately, and here's how I'm different from most liberals. I think liberals, unfortunately, are the Michael Dukakis, George McGovern type who'll lay back and get pounded in the face by Republicans, and then say, "Oh, isn't that sweet?" Now, I don't think Republicans only understand one thing. They only understand being nasty and mean, and that's where Bill Clinton differs. He's a he's a.
 
 [01:04:31] Art Bell:  
 Gee, Charlie, I thought you were going to say political power only grows from the barrel of a gun.
 
-[01:04:36] Caller 11 (Charlie):  
-Well, well, in a way, they they only understand meanness. Bill Clinton's the first person on the left in about thirty years to to understand that concept, and it's too it's too bad that a lot of liberals don't understand that. But you have to answer meanness with meanness. Let me say on this on these gun wackos out there who want to water this anti-terrorist thing down, it it just goes to show you the Republicans are being pushed around and and who they bow down to and kiss the feet of. But again, how in the hell can a person be? You know, on one hand, you you have to register your car, and they're saying that that that bombs don't have to be registered. What kind of garbage is that? I think it shows you how extremists these people actually are.
+[01:04:36] Caller 11 (Charlie Liberal):  
+Well, well, in a way, they only understand meanness. Bill Clinton's the first person on the left in about thirty years to understand that concept, and it's too bad that a lot of liberals don't understand that. But you have to answer meanness with meanness. Let me say on this on these gun wackos out there who want to water this anti-terrorist thing down, it it just goes to show you the Republicans are being pushed around and and who they bow down to and kiss the feet of. But again, how in the hell can a person be? You know, on one hand, you you have to register your car, and they're saying that that that bombs don't have to be registered. What kind of garbage is that? I think it shows you how extremists these people actually are.
 
 [01:05:20] Art Bell:  
 How do you register a bomb?
 
-[01:05:22] Caller 11 (Charlie):  
+[01:05:22] Caller 11 (Charlie Liberal):  
 Well, the Clinton administration was thinking of putting a specific chemical, different chemicals in bombs that would indicate where they came from, where they exploded, which I happen to agree with.
 
 [01:05:33] Art Bell:  
 Well, fine, but I mean, how do you actually register a bomb? Beyond that, I mean, do you carry this big bomb down into the police station and say, "Hi there, I'm here to register my bomb"? I don't recommend it.
 
-[01:05:43] Caller 11 (Charlie):  
+[01:05:43] Caller 11 (Charlie Liberal):  
 No, but where they they can find out where the bomb was was bought at and who bought them, and then all you have to do is find out who look at the records. Come on, Charlie. Here's the thing.
 
 [01:05:52] Art Bell:  
 Down to your local bomb
 
-[01:05:54] Caller 11 (Charlie):  
+[01:05:54] Caller 11 (Charlie Liberal):  
 Store. Come on. Here's the thing. Republicans do, and I work in the intelligence field, and I understand that in ten, fifteen years from now, you're not going to be talking about fertilizers. You're going to be talking about atomic bombs, small enough to put in the briefcase.
 
 [01:06:07] Art Bell:  
