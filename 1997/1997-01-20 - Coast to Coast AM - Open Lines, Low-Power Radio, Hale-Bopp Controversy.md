@@ -2603,13 +2603,10 @@ You know, it's kind of a shame that people base their opinions on somebody who i
 I know, but that's what they do. You know, you can't stop the way people are. If if somebody is not a polished speaker, they they form an opinion. It's just the way it is. However, I predicted after that show that I would get more mail and email about it than anything I had done in a long time, and that is exactly what occurred. It's still coming in. I mean, people are as fascinated, interested, delighted, or angered by it as they can be, and so that made it a good show. It was a good show, and if I find somebody else with another time machine, I will interview them.
 
 [02:15:00] Caller 37 (Don):  
-Deal. I appreciate you doing it. And as
-
-[02:15:02] Unknown Speaker 2:  
-Far
+Deal. I appreciate you doing it.
 
 [02:15:02] Art Bell:  
-As space travel is concerned, I haven't given up on it. What I said was that I I thought I thought at the time I better think about this.
+And as far as space travel is concerned, I haven't given up on it. What I said was that I I thought I thought at the time I better think about this.
 
 [02:15:13] Caller 37 (Don):  
 Yeah, definitely.
