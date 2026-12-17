@@ -296,7 +296,7 @@ Sure.
 [01:11:35] Art Bell:  
 You're listening to Doctor Steven Greer, CSETI's Doctor Steven Greer, and of course, Dark Matter. I'm Art Bell.
 
-[01:12:58] Ross Mitchell:  
+[01:12:58] Ross Mitchell (recording):  
 Coming to you from geosynchronous orbit at the speed of light. This is Dark Matter with Art Bell. To call Art, please light up the lines at 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [01:13:13] Art Bell:  
