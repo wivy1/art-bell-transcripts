@@ -1443,7 +1443,7 @@ Right.
 [02:39:44] Caller 13:  
 Some of the stellar and currently the plans for it to land are somewhere in a deserted area in southern Nevada.
 
-[02:39:52] Unknown Speaker 6:  
+[02:39:52] Art Bell:  
 Figures.
 
 [02:39:53] Caller 13:  
