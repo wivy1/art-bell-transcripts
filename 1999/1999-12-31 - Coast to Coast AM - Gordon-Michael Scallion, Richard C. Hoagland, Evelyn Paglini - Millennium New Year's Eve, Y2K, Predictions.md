@@ -393,7 +393,7 @@ He said it's because there are no New Yorkers here to ruin it. Well, there are p
 [00:53:03] Sam Litzinger:  
 Russia is welcoming in the new year with a fireworks display and some concerns about the future. Vladimir Putin's the new man running Russia now that Boris Yeltsin has stepped down as president. CBS News reporter Bill Gasperini says Putin has already appeared in public, pinning medals on Russian veterans of the fighting in Chechnya.
 
-[00:53:23] Unknown Speaker 10:  
+[00:53:23] Bill Gasperini:  
 This is a way for Putin to show that he's a man of action, paying homage to the soldiers who are serving in Chechnya. A war which many would say is the vehicle which has propelled Putin into the position he's in. His hardline stand against Chechen fighters who are accused of terrorism has won him widespread support in Russia.
 
 [00:53:39] Sam Litzinger:  
@@ -447,7 +447,7 @@ No.
 [01:04:35] Gordon-Michael Scallion:  
 But what does explain it is something that both you and I know as ham radio operators is this thing called sunspots. In fact, there is there's an aurora tonight. At least I've been able to see it from New England where I am here every night.
 
-[01:04:50] Unknown Speaker 11:  
+[01:04:50] Unknown Speaker 10:  
 Really,
 
 [01:04:50] Art Bell:  
@@ -552,7 +552,7 @@ Boy, six meters is going to be great.
 [01:14:58] Gordon-Michael Scallion:  
 Yeah, yeah, auroras, of course, will be, and if just one of these flares happens to go off,
 
-[01:15:06] Unknown Speaker 12:  
+[01:15:06] Unknown Speaker 11:  
 Yes,
 
 [01:15:07] Gordon-Michael Scallion:  
@@ -609,7 +609,7 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. 
 [01:18:13] Art Bell:  
 A special marathon New Year's Eve edition. We're about twenty five minutes now from the arrival of the new millennium on the East Coast. Times Square is packed, as are many other cities up and down the East Coast, and we shall see. I've got Gordon Michael Scallion here. A rare opportunity to interview Gordon, and we will continue with that in a moment. rare opportunity for you to call the C. Crane Company right now. They are there on New Year's Eve, and they're going to be there until midnight Pacific time. Midnight Pacific time, three a.m. in the East. They're actually there right now. So far, we have advertised the Zeit atomic clock. These are all special sales tonight only fifty nine dollars and ninety five cents. The Beijing Classic Radio, you know the Beijing with a light one hundred nine ninety five, and now the Sangean ATS nine zero nine AMFM short wave radio. Now you were hearing Gordon a few moments ago talking about the increasing sunspot cycle. Indeed, it's getting really wild out there on shortwave, and I mean wild. And the best shortwave radio in the world, the best portable, without any doubt, is the ATS nine oh nine. Normally, two fifty nine ninety five tonight. Two thirty nine ninety five. It covers everything from below broadcast band to thirty megahertz, in continuous coverage. Superb selectivity and sensitivity. And it's just it it's a. It comes with a shortwave antenna. By the way, it really works. AC adapter, carrying case, one year warranty. This is the big one with regard to shortwave. You'll find me frequently on thirty-eight eighty-five lower sideband, you'll hear me with the sun gene. Believe me. So tonight only two thirty-nine ninety-five, C. Crane Company on duty. That's where they're going to bring in the new year. That's their comedy. So call them at 1-800-522-8863. You can call them right now because they're there right now for any of the items I've mentioned. 1-800-522-8863. When was the last time you and your partner had the type of lovemaking that you'll never forget? Wouldn't it be great if you never had to worry about performance and stamina ever again? Well, for years I've been telling you about one of my favorite doctors, Doctor Michael Tplinsky. thoroughly identified and tested some of the most potent natural aphrodisiac herbs and combined them in one single formula, Super Libido Formula. You'll find the results are nothing short of amazing. You'll enjoy the sexual pleasure you feared was lost forever, naturally and with no side effects, unlike prescription drugs. If lack of desire, lack of stamina have taken the spontaneity and enjoyment out of sex for you and your partner, well then Super Libido Formula is for you. And when you call right now, you'll get an irresistible holiday special. Order two bottles of the Super Libido Formula and you'll get two absolutely free. Now that's fifty percent off. so call right now. One eight hundred four seven two fifty one fifty one. That's 1-800-472-5151. Again, 1-800-472-5151. Buy two and get two free when you call now.
 
-[01:22:02] Unknown Speaker 13:  
+[01:22:02] Unknown Speaker 12:  
 Well,
 
 [01:22:05] Art Bell:  
@@ -809,7 +809,7 @@ Worrying and billions of dollars spent, officials here are surprised, pleasantly
 [01:43:32] Sam Litzinger:  
 Rivoli says two women there walked into a bank and took hostages. Six have now been released safely. Police Lieutenant Joe Pruitt can't say yet if more are still inside.
 
-[01:43:40] Unknown Speaker 14:  
+[01:43:40] Unknown Speaker 13:  
 We have two suspects inside the bank. The number of hostages is undetermined yet. The area is cordoned off. Our hostage negotiators and the FBI are in contact with these people.
 
 [01:43:49] Sam Litzinger:  
@@ -1063,7 +1063,7 @@ Right, and the people. She's right. You mentioned they look a bit different. Any
 [02:12:08] Gordon-Michael Scallion:  
 Yes. Let me go back to the map for a second. In my book, I do describe the kind of changes that'll be going on. So there's a there's a dialogue in there that you can see it, and if you go to my website, you can there's a map there that you can click on by by continent, and it'll give you a general idea of what the changes are like. And that website is matrixinstitute.com.
 
-[02:12:35] Unknown Speaker 15:  
+[02:12:35] Unknown Speaker 14:  
 Okay.
 
 [02:12:36] Gordon-Michael Scallion:  
@@ -1102,7 +1102,7 @@ I'm so glad you're on. Thank you. I really am. In a nutshell, you're putting so 
 [02:16:42] Gordon-Michael Scallion:  
 I don't think we will go backwards. I think it's a natural process. One of the things that I that I hear parents telling me is that that their children, ages you know three years old, four years old, are are really becoming the parents. Yeah. I hear this over and over again of how parents are learning from their children.
 
-[02:17:01] Unknown Speaker 16:  
+[02:17:01] Unknown Speaker 15:  
 Yes.
 
 [02:17:01] Gordon-Michael Scallion:  
@@ -1198,10 +1198,10 @@ Central time. Central time, that's right. All right, folks. Get ready to celebra
 [02:26:50] Unknown Speaker 1:  
 AM 840 KXNT.
 
-[02:26:56] Unknown Speaker 17:  
+[02:26:56] Unknown Speaker 16:  
 Las Vegas, are you ready? Ready.
 
-[02:26:58] Unknown Speaker 18:  
+[02:26:58] Unknown Speaker 17:  
 Three, two, one...
 
 [02:27:04] Steve Miller:  
@@ -1323,7 +1323,7 @@ That's right. I think a lot of people are concluding because it's going well at 
 [02:44:47] Caller 4:  
 Realized that.
 
-[02:44:50] Unknown Speaker 19:  
+[02:44:50] Unknown Speaker 18:  
 Well,
 
 [02:44:50] Art Bell:  
@@ -1370,7 +1370,7 @@ All right, number
 [02:47:32] Art Bell:  
 Forty-four. It shall be. Ah, the Pope will expire, unfortunately. I fear you may be right, but you know, you've got to give it to him. I think, as I said last night, sheer willpower. Oh yeah. Seems to have kept him alive to the year two thousand. He wanted to see it. He wanted to see it.
 
-[02:47:53] Unknown Speaker 20:  
+[02:47:53] Unknown Speaker 19:  
 I think that was fantastic. Just willpower.
 
 [02:47:56] Art Bell:  
@@ -1400,7 +1400,7 @@ Is that your final answer? Yes.
 [02:48:43] Caller 6 (Harry):  
 No, I'm Harry.
 
-[02:48:43] Unknown Speaker 21:  
+[02:48:43] Unknown Speaker 20:  
 Right,
 
 [02:48:45] Art Bell:  
@@ -1436,7 +1436,7 @@ Please turn off the radio. Yeah,
 [02:49:03] Art Bell:  
 Come on, turn it off. You know who did that? No. Ken Sander. Really? Yeah. Do you know him? Bad Ken Sander. Bad, bad, bad. Anyway, listen, we don't have a lot of time. So what's on your mind?
 
-[02:49:18] Unknown Speaker 22:  
+[02:49:18] Unknown Speaker 21:  
 He
 
 [02:49:18] Caller 6 (Harry):  
@@ -1502,10 +1502,10 @@ All right, sir. I appreciate the call. Thank you. We've got to go. We'll be righ
 [02:52:07] Unknown Speaker 1:  
 AM 840 KXNT.
 
-[02:52:13] Unknown Speaker 23:  
+[02:52:13] Unknown Speaker 22:  
 Okay, ladies and gentlemen, here we are in Times Square, and the ball is dropping as we speak, and we await for the new millennium with no worries about the Y two K up here. And here it comes.
 
-[02:53:14] Unknown Speaker 24:  
+[02:53:14] Unknown Speaker 23:  
 Eight
 
 [02:53:15] Ross Mitchell:  
@@ -1819,25 +1819,25 @@ I bought that in Florida. I was in West Palm Beach visiting family for Christmas
 [03:14:16] Art Bell:  
 Is, and then take care. From from Japan. All right. Well, listen here, everybody in the in the Mountain Time Zone. You got about I don't know about three minutes, and the new millennium is going to come roaring across the Rockies. That's my wife, and I I think she's getting in the picture. In a minute, let me ensure that she gets into the picture. There you are. All right, we just took one. That's Ramona. Kansas City? Are you kidding? Kansas City. I mean, I I could. St. Louis, yes. Kansas City, maybe. But Kansas City prevailing. luck, everybody out there following that one.
 
-[03:15:03] Unknown Speaker 25:  
+[03:15:03] Unknown Speaker 24:  
 There's a storm on it though.
 
 [03:15:05] Art Bell:  
 All right, folks. We'll be right back. From the high desert to the world, this is Coast to Coast AM, and you know it don't come easy.
 
-[03:15:23] Unknown Speaker 26:  
+[03:15:23] Unknown Speaker 25:  
 AM 840 KXNT.
 
 [03:15:28] Ross Mitchell:  
 Your local goodwill needs to be North Las Vegas, where we not only bring you the best local news, we bring you the world.
 
-[03:15:35] Unknown Speaker 24:  
+[03:15:35] Unknown Speaker 23:  
 Six, five, four, three, two. And
 
-[03:15:45] Unknown Speaker 27:  
+[03:15:45] Unknown Speaker 26:  
 Here the fireworks. Utah took its loss in 1999 with the Olympic scandal, and a lot of people are hoping to put that behind them and move ahead. But mostly right now, just a great big
 
-[03:15:54] Unknown Speaker 28:  
+[03:15:54] Unknown Speaker 27:  
 Party in downtown Salt Lake City. Now back to CBS News correspondent Dan Raviv in Times Square.
 
 [03:16:00] Dan Raviv:  
@@ -1846,13 +1846,13 @@ Rick Lindsay live in Salt Lake City. Now to NORAD, the Air Defense Command, not 
 [03:16:09] Lee Frank:  
 American and Russian military officers who ten hours ago shared celebrating midnight Moscow time now together commemorate midnight U.S. Mountain time. Former superpower enemies are sitting side by side, sharing information about any long-range missile launches to avoid any millennium misunderstanding. The U.S. Air Force checking more than 60 bases worldwide has found four minor problems. The most critical time for military systems was seven hours ago, zero hours Greenwich Mean Time. But concerns will continue through the rest of the time zone rollovers and for days to come in the new year 2000. Live at Peterson Air Force Base, Colorado, Lee Frank, CBS News.
 
-[03:16:48] Unknown Speaker 30:  
+[03:16:48] Unknown Speaker 29:  
 President Clinton led the celebrations in Washington.
 
 [03:16:51] Bill Clinton (recording):  
 If we want the story of the 21st century to be the triumph of peace and harmony, we must embrace our common humanity and our shared destiny.
 
-[03:17:02] Unknown Speaker 30:  
+[03:17:02] Unknown Speaker 29:  
 There on the Mall, CBS News White House correspondent Peter Maer took it all in.
 
 [03:17:09] Peter Maer:  
@@ -1868,10 +1868,10 @@ It may be the eve of a new millennium here, but it has the feel of a Hollywood p
 David Dow, live in Los Angeles. Here's an ironic Y2K computer glitch. The nation's official timekeeper, the U.S. Naval Observatory, on its website reported the date, the year 19100. They fixed it now. From Times Square, New York. This is CBS News.
 
 [03:18:37] Sam Litzinger:  
-Excuse me. This ain't Buenos Aires. To the new century in Puerto Rico. Reporter Gary Tuominen of CBS affiliate WOSO in San Juan says some people are celebrating the new year by living dangerously. What
+Excuse me. This ain't Buenos Aires. To the new century in Puerto Rico. Reporter Gary Tuominen of CBS affiliate WOSO in San Juan says some people are celebrating the new year by living dangerously.
 
-[03:18:50] Unknown Speaker 31:  
-Goes up must come down. That's been the real fear here in several neighborhoods as people fired off hundreds of rounds of bullets into the air to welcome in the new year. So far, no reports of injuries. That could come later. In the capital, San Juan, the celebration of thousands of revelers not at all dampened as the rain began to pour just at midnight. And what many are surprised at, there have been no Y2K rollover problems.
+[03:18:50] Gary Tuominen:  
+What goes up must come down. That's been the real fear here in several neighborhoods as people fired off hundreds of rounds of bullets into the air to welcome in the new year. So far, no reports of injuries. That could come later. In the capital, San Juan, the celebration of thousands of revelers not at all dampened as the rain began to pour just at midnight. And what many are surprised at, there have been no Y2K rollover problems.
 
 [03:19:13] Sam Litzinger:  
 Don't bother wishing San Francisco artist and writer Dwayne Newtron a happy new millennium. He and about a dozen other folks took to the streets of San Francisco to protest what he says is millennium hype. Newtron says the millennium doesn't really begin until next year. Besides, the whole calendar thing is entirely arbitrary. He says this Y two K hoopla just makes people spend and drink too much. I'm Sam Litzinger, CBS News. To make this commercial.
@@ -2362,7 +2362,7 @@ Possibly fifteen thousand is what it'll go up to.
 [03:35:37] Art Bell:  
 Well, that would really be something, wouldn't it? Fifteen thousand. All right. Thank you very much for the call, and we'll be right back.
 
-[03:35:50] Unknown Speaker 32:  
+[03:35:50] Unknown Speaker 30:  
 We get a lot of letters from customers about prems and PMS. Here's one from Debbie of California.
 
 [03:35:59] Art Bell:  
@@ -2427,19 +2427,19 @@ Ah, well, that's really sick. That's the kind of stuff the FBI is looking at. I 
 [03:39:04] Art Bell:  
 Personally, appreciate the call, sir.
 
-[03:39:06] Unknown Speaker 24:  
+[03:39:06] Unknown Speaker 23:  
 Me too And when I tried it I could see you fall.
 
 [03:39:57] Art Bell:  
 From the high desert, this is Coast to Coast AM. Happy New Year in about 31 minutes. It's gonna be our turn out here on the West Coast.
 
-[03:40:09] Unknown Speaker 24:  
+[03:40:09] Unknown Speaker 23:  
 You taught it to me too Exactly what you do And now you love me too.
 
-[03:40:17] Unknown Speaker 26:  
+[03:40:17] Unknown Speaker 25:  
 AM 840 KXNT. Look back on your childhood.
 
-[03:40:25] Unknown Speaker 33:  
+[03:40:25] Unknown Speaker 31:  
 Do I want? Will I want?
 
 [03:40:28] Art Bell:  
@@ -2727,7 +2727,7 @@ See you later. Good luck to us all. About nine and one half minutes. It's really
 [03:56:14] Art Bell:  
 I just I was dialing
 
-[03:56:19] Unknown Speaker 29:  
+[03:56:19] Unknown Speaker 28:  
 A number. You just dialing a
 
 [03:56:20] Art Bell:  
@@ -2736,7 +2736,7 @@ Number
 [03:56:21] Art Bell:  
 Randomly? Well, no. I
 
-[03:56:21] Unknown Speaker 29:  
+[03:56:21] Unknown Speaker 28:  
 Was trying to reach Art Bell.
 
 [03:56:25] Art Bell:  
@@ -2745,7 +2745,7 @@ Aha. Well, who do you think you've reached? Oh, I have no idea. guess for me. Ta
 [03:56:50] Unknown Speaker 6:  
 No
 
-[03:56:50] Unknown Speaker 34:  
+[03:56:50] Unknown Speaker 32:  
 Thanks.
 
 [03:56:50] Art Bell:  
@@ -2917,39 +2917,66 @@ Oh, I'm sure we will. And of course, it'll be available on the net if you do. Yo
 No.
 
 [04:01:04] Art Bell:  
-Well, then you have nothing. That's going to fail, do you? No. Okay. Well, all I can tell you is I'm sure they will repeat Gordon. They always do. When Gordon speaks, everybody listens, and
+Well, then you have nothing that's going to fail, do you?
+
+[04:01:07] Caller 22:  
+No.
+
+[04:01:08] Art Bell:  
+Okay. Well, all I can tell you is I'm sure they will repeat Gordon. They always do. When Gordon speaks, everybody listens, and
 
 [04:01:17] Caller 22:  
-Right. And we were dying to hear what he had. Maybe you could give us a few. And
+Right. And we were dying to hear what he had. Maybe you could give us a few.
 
 [04:01:21] Art Bell:  
-Just what was it that the Orlando affiliate was doing that was so important? They were covering firework. That's all right. Ah, we'll get a repeat on for you. All right. Or give us a couple of highlights even tonight. That would be exciting. let me think about that. Okay. All right. I think I want to play this for Mr. Harrison. The millennium approaches, folks. It's on the way to the west coast. Just minutes, about three minutes now, and it'll sweep right over the west coast into the Pacific Ocean, headed toward Hawaii and Alaska.
+And just what was it that the Orlando affiliate was doing that was so important?
 
-[04:02:01] Unknown Speaker 24:  
+[04:01:27] Caller 22:  
+They were covering Lake Eola firework.
+
+[04:01:33] Art Bell:  
+That's all right. Ah, we'll get a repeat on for you. All right.
+
+[04:01:36] Caller 22:  
+Or give us a couple of highlights even tonight. That would be exciting.
+
+[04:01:40] Art Bell:  
+Let me think about that.
+
+[04:01:42] Caller 22:  
+Okay.
+
+[04:01:42] Art Bell:  
+All right. I think I want to play this for Mr. Harrison. The millennium approaches, folks. It's on the way to the west coast. Just minutes, about three minutes now, and it'll sweep right over the west coast into the Pacific Ocean, headed toward Hawaii and Alaska.
+
+[04:02:01] Unknown Speaker 23:  
 Happy New Year.
 
 [04:02:03] Art Bell:  
-I'm Art Bell. And
+I'm Art Bell.
 
-[04:02:10] Unknown Speaker 35:  
-Ramona Bell. My love, my love, my love.
+[04:02:04] Ramona Bell:  
+And Ramona Bell.
 
-[04:02:14] Unknown Speaker 36:  
+[04:02:10] George Harrison (recording):  
+My love, my love, my love.
+
+[04:02:14] Unknown Speaker 33:  
 AM 840 KXNT.
 
-[04:02:41] Unknown Speaker 36:  
+[04:02:41] Unknown Speaker 33:  
 We bring you the best local news. We bring you...
 
-[04:02:44] Unknown Speaker 37:  
+[04:02:44] Unknown Speaker 34:  
 Hollywood sign is lit up in multiple colors.
 
-[04:02:48] Unknown Speaker 38:  
+[04:02:48] Unknown Speaker 35:  
 It is the Hollywood sign as never seen before in this city, lit up by lasers and lights, and the cheering of people here at the Paramount Studios in Hollywood and across the city at civic celebrations all over this far-flung city, Hollywood in Technicolor, lit up, dotted with color and lasers, as this city has never seen it before. The new millennium has reached Hollywood with New Year's festivities on the Las Vegas Strip. Here's Steve Futterman in Las Vegas.
 
 [04:03:33] Steve Futterman:  
 While they're celebrating here as well on the Las Vegas Strip, you may hear the crowd in the background. The Las Vegas Strip has been shut down for several hours as tens of thousands of people gathered here, and one of the final seconds were being counted down, you could hear the crowd chanting five, four, three, two, one. Some fireworks went off, but just a celebration going on here in Las Vegas. Now, last year there were some disturbances after the new year began. So far, though, police say there have been no problems. There have also been no computer problems, major computer problems that is, anywhere throughout the world.
 
-[04:04:07] Unknown Speaker 39:  
+[04:04:07] Unknown Speaker 36:  
 Let's get the latest from the Y2K desk and CBS News correspondent Barry Bagnato.
 
 [04:04:12] Barry Bagnato:  
@@ -2958,49 +2985,46 @@ The crisis that wasn't. That's what Y2K has turned out to be, at least so far. S
 [04:04:32] John Koskinen:  
 I will not be surprised, and I don't think anybody should be surprised if we start to see problems reported in the next three or four days in some of those countries with their operating systems.
 
-[04:04:41] Unknown Speaker 39:  
+[04:04:41] Unknown Speaker 36:  
 Live now from New York's New Year's hotspot, Times Square. Here's CBS News correspondent Dan Raviv.
 
 [04:04:46] Dan Raviv:  
 All went well three hours ago when the multicolored ball made of almost 700 halogen lights plus mirrors came down the pole high above Times Square. New Yorkers and out of towners, totaling around one and a half million people, filled the square.
 
-[04:05:00] Unknown Speaker 24:  
+[04:05:00] Unknown Speaker 23:  
 We drove down from Canada, ten-hour drive to get here, so we're in here for long haul.
 
-[04:05:05] Unknown Speaker 40:  
+[04:05:05] Unknown Speaker 37:  
 What's it been like?
 
-[04:05:06] Unknown Speaker 24:  
+[04:05:06] Unknown Speaker 23:  
 What's it been like? Well, it's kind of crushing in from the back here. It's a little tight squeeze. That's all, but it's a lot of fun. Yeah, chase the animal. It's worth it. Definitely worth it because it's the millennium.
 
-[04:05:16] Unknown Speaker 40:  
-Once in a lifetime. Similar story in Washington D.C. where President Clinton, his wife Hillary, and daughter Chelsea joined over a hundred thousand people enjoying fireworks. The
+[04:05:16] Unknown Speaker 37:  
+Once in a lifetime.
 
-[04:05:26] Unknown Speaker 41:  
-Sky above Washington's stark white landmarks, the Lincoln Memorial and the Washington Monument, looks like a giant sparkler.
+[04:05:17] Dan Raviv:  
+Similar story in Washington D.C. where President Clinton, his wife Hillary, and daughter Chelsea joined over a hundred thousand people enjoying fireworks.
 
-[04:05:34] Unknown Speaker 42:  
-Streams of blue and gold fireworks and red, white,
+[04:05:26] Peter Maer:  
+The sky above Washington's stark white landmarks, the Lincoln Memorial and the Washington Monument, looks like a giant sparkler. Streams of blue and gold fireworks and red, white, and blue laser beams are filling the first morning of the year 2000.
 
-[04:05:37] Unknown Speaker 41:  
-And blue laser beams are filling the first
-
-[04:05:40] Unknown Speaker 40:  
-Morning of the year 2000. That's White House correspondent Peter Maer from Times Square. This is CBS News.
+[04:05:40] Dan Raviv:  
+That's White House correspondent Peter Maer. From Times Square, this is CBS News.
 
 [04:06:02] Sam Litzinger:  
 It's all over peacefully in the Kansas City suburb of Olathe. A female suspect who'd been holding several people hostage inside a bank has surrendered.
 
-[04:06:15] Unknown Speaker 43:  
+[04:06:15] Unknown Speaker 38:  
 She was taken into custody. There was a weapon involved. No one was injured. Police Lieutenant Joe Pruitt. We just believe it's a bank robbery gone bad.
 
 [04:06:22] Sam Litzinger:  
 Authorities plan to charge the woman in a few hours. Speaking to a huge crowd of young people in St. Peter's Square in Rome, Pope John Paul the Second has summed up the century that's now coming to an end. What suffering, what dramatic events, but also what incredible achievements. They've been pretty busy at a help hotline in Pittsburgh, taking calls from kids who were worried about Y two K. They Officials say many children don't quite know what all the fuss is about. One seven-year-old boy called to say he was afraid to go outside because he was worried terrorists were coming. The counselor reassured him. I'm Sam Litzinger, CBS News.
 
-[04:07:02] Unknown Speaker 44:  
+[04:07:02] Unknown Speaker 39:  
 Nonsense.
 
-[04:07:29] Unknown Speaker 24:  
+[04:07:29] Unknown Speaker 23:  
 Well,
 
 [04:08:01] Art Bell:  
@@ -3015,23 +3039,23 @@ It certainly is, and it is here. The year two thousand. Well, we made it here on
 [04:09:12] Art Bell:  
 Check out the photo on my webcam right now. It's kind of cute. I think that I'm going to leave it up there. Other than that, the streaming video continues, and I might add, I've got this little guy, this little fuzzy animal, and when you squeeze his right hand, I don't know if you're going to be able to hear this or not. I'm going to try it. You squeeze this little, this little. I don't exactly know what he is. He's a millennium creature watch this. Listen to this. It's not gonna do it. Not gonna do it.
 
-[04:09:55] Unknown Speaker 45 (recording):  
-Eight, nine, eight, seven, six, five, four, three, two, one. Welcome to the year two thousand.
+[04:09:55] Unknown Speaker 40 (recording):  
+Ten, nine, eight, seven, six, five, four, three, two, one. Welcome to the year two thousand.
 
 [04:10:15] Art Bell:  
 All of this from a little, a little tickle wiggle, whatever in the world it is, emanating from his belly. Here, take him away. Oh my God, he's going to do it again. Happy 2000. Happy 2000.
 
-[04:10:38] Unknown Speaker 46:  
+[04:10:38] Unknown Speaker 41:  
 Now I will inform everyone that we are making our own time capsule of all this millennium stuff.
 
 [04:10:44] Art Bell:  
 And we're going to bury it really deep.
 
-[04:10:45] Unknown Speaker 46:  
-Bury it really, really, really. All
+[04:10:45] Unknown Speaker 41:  
+Bury it really, really, really.
 
 [04:10:50] Art Bell:  
-Right. Thanks. That's a cute picture we we did. So if you get an opportunity, take a look at the studio camera. And I have had one glass of champagne. So that's all. So it should should be a remaining interesting remaining portion of the show. Now they're showing a shot on CNN of somebody in Seattle. It looks pretty windy in Seattle, I would say, right now, and. she's got a big jacket on, and I wonder what's going on. Well, what's going on in Seattle? You tell me. West of the Rockies, you're on the air. Hi.
+All right. Thanks. That's a cute picture we we did. So if you get an opportunity, take a look at the studio camera. And I have had one glass of champagne. So that's all. So it should should be a remaining interesting remaining portion of the show. Now they're showing a shot on CNN of somebody in Seattle. It looks pretty windy in Seattle, I would say, right now, and. she's got a big jacket on, and I wonder what's going on. Well, what's going on in Seattle? You tell me. West of the Rockies, you're on the air. Hi.
 
 [04:11:23] Caller 23:  
 Hey, Art.
@@ -3344,7 +3368,7 @@ Oh, Milli Vanilli, yes.
 [04:21:41] Caller 27:  
 Yes. Oh, one of them
 
-[04:21:43] Unknown Speaker 47:  
+[04:21:43] Unknown Speaker 42:  
 Overdosed or something and he died, and so my prediction will be that aliens will bring him back on the fifth of September next year, and they'll do a reunion tour. Really? Yeah.
 
 [04:21:53] Caller 27:  
@@ -3416,7 +3440,7 @@ They were they were supervising.
 [04:23:08] Caller 28:  
 Yeah, I think so. Yeah, I think they were bored. I really think that they expected more, you know, to be going on in the world, and nothing was going on, so they went. Hey, you guys, this guy's got a flat tire. Let's, like, all go over there. They did.
 
-[04:23:21] Unknown Speaker 48:  
+[04:23:21] Unknown Speaker 43:  
 Oh my God, a flat tire. Code, code three.
 
 [04:23:24] Caller 28:  
@@ -3431,7 +3455,7 @@ Fourth of July. Why do you make me? I'm not going to write that down. I'm not a
 [04:23:49] Caller 28:  
 Prediction. It's a
 
-[04:23:50] Unknown Speaker 49:  
+[04:23:50] Unknown Speaker 44:  
 Sure
 
 [04:23:50] Art Bell:  
@@ -3548,13 +3572,13 @@ Four Seasons! I would have guessed that.
 [04:27:15] Art Bell:  
 Is that your final answer Damien?
 
-[04:27:18] Unknown Speaker 50:  
+[04:27:18] Unknown Speaker 45:  
 Goodbye
 
 [04:27:43] Unknown Speaker 1:  
 AM 840 KXNT.
 
-[04:27:46] Unknown Speaker 51:  
+[04:27:46] Unknown Speaker 46:  
 Look back on your.
 
 [04:28:31] Art Bell:  
@@ -3665,7 +3689,7 @@ I'm fifty, just turned fifty.
 [04:33:01] Art Bell:  
 Well, you might be able to do it. All right, what's the hack? Here we go. You ready?
 
-[04:33:07] Unknown Speaker 52:  
+[04:33:07] Unknown Speaker 47:  
 Huh.
 
 [04:33:07] Art Bell:  
@@ -3731,7 +3755,7 @@ You are.
 [04:34:05] Art Bell:  
 Now listen.
 
-[04:34:05] Unknown Speaker 24:  
+[04:34:05] Unknown Speaker 23:  
 American woman. Oh, cool. It's
 
 [04:34:10] Art Bell:  
@@ -3755,7 +3779,7 @@ Hey Art. Hey. All right, I think I can take the challenge. I'm 27 years old, but
 [04:34:37] Art Bell:  
 Well. All right. Fine. Here we go. And I'm. This is going to seem very repetitive, but. That's American Woman. Okay. Fine.
 
-[04:34:49] Unknown Speaker 53:  
+[04:34:49] Unknown Speaker 48:  
 Good vibrations.
 
 [04:34:52] Art Bell:  
@@ -3767,7 +3791,7 @@ Yeah,
 [04:35:29] Art Bell:  
 I know. Oh man, don't let that buzzer sound.
 
-[04:35:32] Unknown Speaker 54:  
+[04:35:32] Unknown Speaker 49:  
 Mom, all I can say is it was good talking to you. I've been trying to get through for a million years.
 
 [04:35:36] Art Bell:  
@@ -3776,7 +3800,7 @@ Well, now I'm going to really make you sick because that's the one that I played
 [04:35:52] Unknown Speaker 9:  
 Right,
 
-[04:35:53] Unknown Speaker 55:  
+[04:35:53] Unknown Speaker 50:  
 Bye.
 
 [04:35:53] Art Bell:  
@@ -3833,7 +3857,7 @@ Okay, what number will it be?
 [04:36:56] Art Bell:  
 Sixty-two.
 
-[04:36:56] Unknown Speaker 56:  
+[04:36:56] Unknown Speaker 51:  
 Sixty-two.
 
 [04:36:57] Art Bell:  
@@ -4160,7 +4184,7 @@ Well, I'm 43, and you shouldn't have got me on that one. I should have known the
 [04:43:33] Art Bell:  
 All right, see you later. Bye bye. Bye bye. Actually, it was Peter and Gordon. Yeah, we ought to do that. We ought to make up some pizza punch and send it out to some people. It's so unique. It's so good. It's. We might try it. It's just something that we have never somehow gotten around you, but maybe we'll do that. It is incredible stuff, folks. Well, yeah, for a while they'll never get through all this.
 
-[04:44:01] Unknown Speaker 57:  
+[04:44:01] Unknown Speaker 52:  
 There's no way.
 
 [04:44:03] Art Bell:  
@@ -4195,7 +4219,7 @@ Somebody
 [04:44:37] Art Bell:  
 Called in a bomb threat, and they evacuated the whole downtown area.
 
-[04:44:39] Unknown Speaker 29:  
+[04:44:39] Unknown Speaker 28:  
 Oh
 
 [04:44:39] Caller 36:  
@@ -4204,7 +4228,7 @@ Brother! All it takes is one person.
 [04:44:41] Art Bell:  
 Yeah, apparently so. I take it that no bomb has been found. It's just somebody wanted apparently to ruin the the night.
 
-[04:44:48] Unknown Speaker 58:  
+[04:44:48] Unknown Speaker 53:  
 Ah,
 
 [04:44:48] Caller 36:  
@@ -4213,7 +4237,7 @@ Probably. Yeah, they haven't said anything more about it.
 [04:44:52] Art Bell:  
 Well, I'm sure. Sorry to hear that. Yes, ma'am. Okay, thank you for the report, sir. All right,
 
-[04:44:57] Unknown Speaker 29:  
+[04:44:57] Unknown Speaker 28:  
 Thank you.
 
 [04:44:57] Art Bell:  
@@ -4384,7 +4408,7 @@ Right.
 [04:48:31] Art Bell:  
 Yeah. Yeah. So. We know their names. Yeah, we know their. We have their names. I weave too, but I'm on radio, so it doesn't count. I gotta go, hon.
 
-[04:48:41] Unknown Speaker 24:  
+[04:48:41] Unknown Speaker 23:  
 Right.
 
 [04:48:41] Art Bell:  
@@ -4393,7 +4417,7 @@ All right.
 [04:48:42] Art Bell:  
 See you later.
 
-[04:48:45] Unknown Speaker 59:  
+[04:48:45] Unknown Speaker 54:  
 We're going to be running up on the year 2000 in Anchorage, Fairbanks...
 
 [04:48:49] Art Bell:  
@@ -4402,29 +4426,29 @@ Anchorage, Fairbanks? Are you sure? I thought they were two hours. They're just 
 [04:49:24] Unknown Speaker 1:  
 AM 840 KXNT.
 
-[04:49:25] Unknown Speaker 60:  
+[04:49:25] Unknown Speaker 55:  
 How much longer are you going to wait?
 
 [04:49:29] David Dow:  
 C B S News. I'm David Dow in Los Angeles. The big light show is over, but the celebration goes on. With a flick of a ceremonial switch, Mayor Richard Riordan and talk show host Jay Leno lit up the famous Hollywood sign in blinking Technicolor. The show was viewed on big screens by crowds from the Los Angeles Harbor to the San Fernando Valley, and here at the Paramount Studios at a black tie gala. The first real rain of the season held down crowds somewhat and caused some power outages in the city, but none of the outages was thought to be Y2K related. I'm David Dow in Los Angeles with more on the nation's celebration. Here's Terry Anderson in Anchorage, Alaska.
 
-[04:50:10] Unknown Speaker 61:  
+[04:50:10] Unknown Speaker 56:  
 Finally, it's Alaska's turn to ring in the year 2000. One of the last places on earth to do so. After a night of indoor cultural events ranging from Middle Eastern belly dancing to Native Eskimo drumming, thousands of people are gathered now outside on the streets of Anchorage for the fireworks display near town square. It's minus five degrees here, so the dress code is parka, hat, warm boots, and gloves. For CBS News, this is Carrie Anderson live in Anchorage town square. Now with more New Year's festivities, we go to Seattle and Patty Lane of the affiliate KIRO.
 
 [04:50:42] Patty Lane:  
-Well, terrorist threats close Seattle center. Carrie spreads close Seattle center, but many came out to the hills and buildings around it to catch a view of the fireworks being launched off the landmarks. While the excitement mounted in the countdown, came revelers were disappointed after only five only five minutes of fireworks, Live in Seattle, I'm Patty Lane with more of the Millennium celebration. We go to CBS correspondent Dave
+Well, terrorist threats closed Seattle Center. Terrorist threats closed Seattle Center, but many came out to the hills and buildings around it to catch a view of the fireworks being launched off the landmarks. While the excitement mounted and the countdown came, revelers were disappointed after only five only five minutes of fireworks. Live in Seattle, I'm Patty Lane. With more of the Millennium celebration, we go to CBS correspondent Dave Raviv in Times Square.
 
 [04:51:07] Dan Raviv:  
-Raviv in Times Square. This is Dan Raviv in Times Square, where right now on both sides of an outdoor stage, about a thousand watch the 22nd of 24 performances, one an hour for each time zone. Alaska Eskimo music in this show. Four hours ago was the big one. Midnight here, one and a half million people cheered as the brightly multicolored ball came down a pole high above the square and. Lights are on. The lights didn't go out on Broadway. What happened to Y2K? It didn't happen. It was a flop. It was a flop. Y2K failed. What can I say? Police report 14 arrests in this area, but no disruptions. A good-natured, huge crowd. A nice start to a new year. Live in Times Square. I'm Dan Raviv. Now with more CBS News, Sam Litzinger. Big
+This is Dan Raviv in Times Square, where right now on both sides of an outdoor stage, about a thousand watch the 22nd of 24 performances, one an hour for each time zone. Alaska Eskimo music in this show. Four hours ago was the big one. Midnight here, one and a half million people cheered as the brightly multicolored ball came down a pole high above the square and. Lights are on. The lights didn't go out on Broadway. What happened to Y2K? It didn't happen. It was a flop. It was a flop. Y2K failed. What can I say? Police report 14 arrests in this area, but no disruptions. A good-natured, huge crowd. A nice start to a new year. Live in Times Square. I'm Dan Raviv. Now with more CBS News, Sam Litzinger.
 
 [04:51:55] Sam Litzinger:  
-Welcome to the new year in a big way in Washington D.C. Fireworks, music, huge crowds on the Washington Mall. No major Y2K problems to report either. The man in charge of checking for them says he actually expected some, but they just didn't show up. Officials say Y2K problems were not a factor in the controlled shutdowns of three nuclear power plants in South Carolina, Georgia, and Pennsylvania. They say the troubles range from a transformer problem to distribution troubles. This is CBS News.
+Big welcome to the new year in a big way in Washington D.C. Fireworks, music, huge crowds on the Washington Mall. No major Y2K problems to report either. The man in charge of checking for them says he actually expected some, but they just didn't show up. Officials say Y2K problems were not a factor in the controlled shutdowns of three nuclear power plants in South Carolina, Georgia, and Pennsylvania. They say the troubles range from a transformer problem to distribution troubles. This is CBS News.
 
 [04:52:29] Sam Litzinger:  
-Some the rich and famous, and some of the not so rich and famous, are welcoming in the new year in Acapulco, Mexico. CBS News reporter Adrienne Bard. The
+Some the rich and famous, and some of the not so rich and famous, are welcoming in the new year in Acapulco, Mexico. CBS News reporter Adrienne Bard.
 
-[04:52:37] Unknown Speaker 62:  
-Fireworks are exploding over Acapulco's bay, and tens of thousands of people are lining the beaches watching the show. There are dozens of boats with their mastheads lit up floating along in the bay, and on the hillside at private parties like this one in the Palos Rices neighborhood, people are dancing, hugging, and wishing each other a feliz año nuevo, happy new year.
+[04:52:37] Adrienne Bard:  
+The fireworks are exploding over Acapulco's bay, and tens of thousands of people are lining the beaches watching the show. There are dozens of boats with their mastheads lit up floating along in the bay, and on the hillside at private parties like this one in the posh Las Brisas neighborhood, people are dancing, hugging, and wishing each other a feliz año nuevo, happy new year.
 
 [04:53:00] Sam Litzinger:  
 Dozens of women hoping to have Australia's first baby of the new millennium were beaten to it by a woman who wasn't expected to give birth until January eight. Bodie J. Ella didn't want to waste and was born just thirty seconds into the new year. Nineteen ninety nine is officially dead and buried. Thousands of people took part in a traditional jazz funeral in New Orleans. They played tunes and marched through the city's French Quarter. I'm Sam Litzinger, CBS News.
@@ -4504,7 +4528,7 @@ Many police around.
 [04:59:16] Art Bell:  
 I see. So you you you're comfortable with the protection of all the police?
 
-[04:59:20] Unknown Speaker 63:  
+[04:59:20] Unknown Speaker 57:  
 Well,
 
 [04:59:22] Caller 39:  
@@ -4567,7 +4591,7 @@ All right, I got you. Well, God bless. Thank you, and take care. Law fireworks. 
 [05:01:29] Art Bell:  
 I got my fortunes. Oh, you're scaring me here. He's exactly right.
 
-[05:01:39] Unknown Speaker 64:  
+[05:01:39] Unknown Speaker 58:  
 All right. Oh no!
 
 [05:01:43] Art Bell:  
@@ -4698,7 +4722,7 @@ All right. Listening
 [05:06:30] Art Bell:  
 To it over the phone might make it a little harder, but it might. But I mean, you'll hear it pretty well. You ready? Uh huh. All right.
 
-[05:06:36] Unknown Speaker 65:  
+[05:06:36] Unknown Speaker 59:  
 Okay, here we go. Ricky Nelson traveling in.
 
 [05:06:42] Art Bell:  
@@ -4770,7 +4794,7 @@ Okay, streetlights don't work. light went out for twenty minutes, and all the co
 [05:09:19] Art Bell:  
 Eighty. All the home computers. but otherwise none of that is Y two K related. They're saying, right? Yeah. You have a good morning, sir. You too. All right, take care. We'll be right back. It's the bottom of the hour. I'm Art Bell, and this is Coast to Coast AM. And even through two thousands and two thousand and one, don't break that chain.
 
-[05:10:11] Unknown Speaker 26:  
+[05:10:11] Unknown Speaker 25:  
 AM 840 KXNT.
 
 [05:10:30] Ross Mitchell:  
@@ -4905,7 +4929,7 @@ So yeah, hit me with your rhythm
 [05:22:23] Art Bell:  
 Stick. All right. Here it comes. Listen very carefully. Oh, that's Blueway by Joe Kennedy. Oh boy, you said that awful fast. Every tone do I have to get? That worries me. All
 
-[05:22:36] Unknown Speaker 66:  
+[05:22:36] Unknown Speaker 60:  
 Right. Sway's with a. Okay, that's
 
 [05:22:40] Caller 45 (Tom):  
@@ -4947,7 +4971,7 @@ It's a group called the Kalin Twins, and the name of the song is When and You Lo
 [05:24:09] Caller 45 (Tom):  
 I want to ask you one last thing. Was did you ever heard that one last kiss version by Pearl Jam?
 
-[05:24:14] Unknown Speaker 67:  
+[05:24:14] Unknown Speaker 61:  
 Oh
 
 [05:24:14] Art Bell:  
@@ -5055,7 +5079,7 @@ You're a dangerous
 [05:26:07] Art Bell:  
 Person. Thank you. There ain't no. Let's hang thank God!
 
-[05:26:24] Unknown Speaker 29:  
+[05:26:24] Unknown Speaker 28:  
 Every time it's me. You are the one. Oh, that's right. You only got a few to go here. Okay. All right. Donkey talk, woman. The stones. Wendy. Wendy is right. I
 
 [05:26:46] Art Bell:  
@@ -5100,13 +5124,13 @@ I'll send him a check. You got to admit that. Don't hit me.
 [05:28:20] Art Bell:  
 I don't think she's real happy about that. She's
 
-[05:28:29] Unknown Speaker 24:  
+[05:28:29] Unknown Speaker 23:  
 Not real happy. You got to admit
 
 [05:28:30] Art Bell:  
 Good. The guy's good, right? All right. Well, you you get to take his name and address and write write out the check. I can't believe it. In the last minute here.
 
-[05:28:40] Unknown Speaker 68:  
+[05:28:40] Unknown Speaker 62:  
 For my contest, I'd be [unclear: crap] right now.
 
 [05:28:45] Art Bell:  
@@ -5115,7 +5139,7 @@ I can't believe that guy. He was really too good. Honolulu, Honolulu. Yes, comin
 [05:28:54] Art Bell:  
 And down in the Tahitian Islands. Coming up. All right. Well, I don't feel like saying anything else. I just lost a hundred dollars.
 
-[05:29:04] Unknown Speaker 69:  
+[05:29:04] Unknown Speaker 63:  
 That's the best contest you'll ever have.
 
 [05:29:06] Art Bell:  
@@ -5123,7 +5147,7 @@ Yeah, you got it.
 
 But we will indeed send him a personalized check, which he can either he can frame it. He can frame it or he can cash it. All right. The one I caught him on almost was Journey to the Center of the Mind, but and Green Tambourine. Nobody's that good. Nobody's that good. He was. He's a ringer. Anyway, we'll be back. There goes. There goes my money.
 
-[05:29:38] Unknown Speaker 24:  
+[05:29:38] Unknown Speaker 23:  
 Happy New Year, News.
 
 [05:30:34] Steve Kathan:  
@@ -5150,7 +5174,7 @@ In the nation's capital, trumpets and fireworks along the Washington Mall. Presi
 [05:33:13] Steve Kathan:  
 All around the globe, the power's on, the phones are working, computers are churning out information, and ATMs are dishing out money. No major problems. Y2K related. This is CBS News. You already know the a familiar sound at midnight in London. Big bands, thunderous chimes rang in the new millennium, along with fireworks high above the River Thames. In Paris, there was a big light show at the Eiffel Tower, but power problems blamed on recent storms, not Y2K glitches, blacked out the big countdown clock. A Y2K terror scare at the Alexandria Bay, New York border crossing with Canada. Border post was shut down for about three hours last night after a possible chemical residue was found in a car. Experts were called in, but there were no explosives in the vehicle. A lot of planning went into marking the millennium, and there was plenty of planning for cesarean births at Methodist Hospital in Indianapolis. Jacob Wallman was born just after midnight. His sister Jordan was delivered a minute after the stroke of twelve. Similar events with twins taking place at hospitals in Seattle, Fairfax, Virginia, Enid, Oklahoma, and Berlin, Germany. Steve Kathan, CBS
 
-[05:34:27] Unknown Speaker 24:  
+[05:34:27] Unknown Speaker 23:  
 Kaif and CBS News. Nonsense. AMA. This one is for my wife. I got your love, you've got that hold over me As long as I got your love, you know that I'll never leave When I wanted you to share my life, really
 
 [05:36:25] Art Bell:  
@@ -5372,7 +5396,7 @@ Gives you an idea of how big it is. Well, cats rarely win, so it's interesting t
 [05:47:40] Caller 48 (Chris):  
 Yeah, my dad had to pull him up before he hurt the dog.
 
-[05:47:43] Unknown Speaker 26:  
+[05:47:43] Unknown Speaker 25:  
 Oh,
 
 [05:47:43] Art Bell:  
@@ -5420,7 +5444,7 @@ Well, I guess Anchorage is increasing pretty much, but up here in Fairbanks, it 
 [05:49:21] Art Bell:  
 Well, I would really like to come back to Alaska, and I told my wife I wanted to come to Alaska, and she said, " Well, fine, buy a fur coat, and if you buy me a fur coat, I'll go. And so I bought her a fur coat, and I really ought to book a flight up to Fairbanks.
 
-[05:49:37] Unknown Speaker 70:  
+[05:49:37] Unknown Speaker 64:  
 Oh,
 
 [05:49:38] Caller 48 (Chris):  
@@ -5501,7 +5525,7 @@ And all right, sir, I've got a scoot. As a matter of fact, I didn't do a break, 
 [05:55:31] Art Bell:  
 You know that reminds me. We just had a commercial by Larry King, the first one I've ever had. I was on Larry's show, and he promised me he would come on my program. A promise he has not kept yet. So any of you with connections to Larry King, email him, write him, remind him he promised to come on my program, and he's been back trying to get me back on his program again. And I sent a message back to the producer, now a new person, and said Larry promised to come on mine. So if you have any sway with Larry, remind him he promised to come on my program, and I promised to play this record. So here it is. Couldn't let the night go without it. I'm Art Bell.
 
-[05:57:06] Unknown Speaker 71:  
+[05:57:06] Unknown Speaker 65:  
 AM 840 KXNT.
 
 [05:58:06] Ross Mitchell:  
@@ -5510,7 +5534,7 @@ Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. E
 [05:58:44] Art Bell:  
 Well, this absolutely marks my longest show. It's going to be an eight-hour show in about twenty-four and a half minutes, and it will be the new year in Samoa, which is the last time zone at the top of this coming hour, and we will have gone all the way around.
 
-[05:59:03] Unknown Speaker 72:  
+[05:59:03] Unknown Speaker 66:  
 I know your daddies are so petty.
 
 [05:59:05] Art Bell:  
@@ -5648,7 +5672,7 @@ I predict for the population of Pahrump to increase thirty thousand more.
 [06:04:00] Art Bell:  
 Thirty thousand in one year? Double. Oh man. You could be right. The freeway. Yeah. Freeway is why. Yeah, I know. Population of Pahrump doubles in one year. That would be too much.
 
-[06:04:19] Unknown Speaker 73:  
+[06:04:19] Unknown Speaker 67:  
 Yeah.
 
 [06:04:21] Art Bell:  
@@ -5720,7 +5744,7 @@ Sure. You
 [06:07:25] Art Bell:  
 Know, so I was very honored. Sure thing. And I, I'm pleased that he has such good taste as to listen to the same radio as I do. Oh, that's kind. But I did not know it was in that magazine.
 
-[06:07:37] Unknown Speaker 74:  
+[06:07:37] Unknown Speaker 68:  
 Oh
 
 [06:07:37] Art Bell:  
@@ -5999,13 +6023,13 @@ The show. Well, you know we we were going to have a big New Year's party tonight
 [06:18:21] Art Bell:  
 That's it, folks. That's eight hours in a row.
 
-[06:18:23] Unknown Speaker 75:  
+[06:18:23] Unknown Speaker 69:  
 Boy, long haul.
 
 [06:18:25] Art Bell:  
 Long haul, but it was fun.
 
-[06:18:27] Unknown Speaker 75:  
+[06:18:27] Unknown Speaker 69:  
 Happy New Year, everyone.
 
 [06:18:28] Art Bell:  
