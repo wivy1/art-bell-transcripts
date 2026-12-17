@@ -356,7 +356,7 @@ Ah yes, sir. There you go. Ah, all righty. Sorry about that. I'll speak up. Yeah
 Yes, sir.
 
 [00:29:48] Caller 3:  
-Got a little story I want to tell you about myself and about eight, nine friends of mine. We were in South Texas where we were growing up, a little town called Alice. It was about '78, '79, somewhere in there, and we were all out in the field one night doing what young men would do, and one of our group noticed three different points of light in the sky. One was coming from the east, one from the west, and one from the south, and they were all moving toward one particular point, pretty much directly above us.
+Got a little story I want to tell you about myself and about eight, nine friends of mine. We were in South Texas where we were growing up, a little town called Alice. It was about '78, '79, somewhere in there, and we were all out in the field one night doing what young men would do. And one of our group noticed three different points of light in the sky. One was coming from the east, one from the west, and one from the south. And they were all moving toward one particular point, pretty much directly above us.
 
 [00:30:31] Art Bell:  
 Uh-huh.
@@ -365,7 +365,7 @@ Uh-huh.
 And they looked to be about the size of stars. They didn't look to be like planes. You know as well as I, most people with a naked eye can tell a plane via the red and green lights on either side of the plane.
 
 [00:30:50] Art Bell:  
-Most can, if you discount Venus. Yes.
+Most can, if you discount Venus, yes.
 
 [00:30:54] Caller 3:  
 But they all ended up converging at that one point.
@@ -386,7 +386,7 @@ Correct.
 What do you think you saw?
 
 [00:31:18] Caller 3:  
-You know, now, like I said, this was the late seventies, and even today, none of us could think of any type of technology man had available to them that would allow that to occur. I mean, yes, we did have spacecraft. These shuttles were just beginning to fly, if they were at that time. And that was-
+You know, now, like I said, this was the late seventies. And even today, none of us could think of any type of technology man had available to them that would allow that to occur. I mean, yes, we did have spacecraft. These shuttles were just beginning to fly, if they were at that time. And that was-
 
 [00:31:44] Art Bell:  
 Was it your impression that what you saw was occurring outside the atmosphere?
@@ -398,7 +398,7 @@ Yes.
 Uh-huh.
 
 [00:31:52] Caller 3:  
-Yes, absolutely. It was definitely from what I could determine ascertain. It was definitely outside the atmosphere. It was definitely much higher than like I said, an aircraft would be traveling, which would only be the atmosphere. And like I said, they were such fine points of light, they look like stars.
+Yes, absolutely. It was definitely, from what I could determine, ascertain... it was definitely outside the atmosphere. It was definitely much higher than like I said, an aircraft would be traveling, which would only be the atmosphere. And like I said, they were such fine points of light. They looked like stars.
 
 [00:32:18] Art Bell:  
 All right, sir. I think I've got it. I have no idea what you saw. Some sort of galactic meeting, perhaps. Gosh, who knows? So much of that sort of thing going on. There obviously is something to all of this. And he sounded quite credible. I wouldn't have the slightest idea, though, that you know what he saw happen in space. All I can imagine, and the first thing that pops to my mind, is some sort of galactic meeting. West of the Rockies, you're on the air. Hello.
