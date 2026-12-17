@@ -1632,7 +1632,7 @@ He should not invite it. No, I'm of the content that no one wants another person
 Really?
 
 [02:25:26] Michael Lynch:  
-And the even though the entities would probably move on. They need to be cleared through some type of, you know, clergy or psychic to pass these people on, to pass them on. So there's no residue of them, you know, occupying this space.
+And even though the entities would probably move on. They need to be cleared through some type of, you know, clergy or psychic to pass these people on, to pass them on. So there's no residue of them, you know, occupying this space.
 
 [02:25:47] Art Bell:  
 Well, I see. Here's what I don't get. You say that that can be cleared. That those spirits can be, I guess, sent on. Is that correct?
@@ -1686,7 +1686,7 @@ Yes, we were doing a show, a television show for Scariest Places on Earth. Triag
 Yes.
 
 [02:28:06] Michael Lynch:  
-And I'm standing there on the second floor, and something comes into the room. It is as cold as ice. I can see my breath. I see sheets and curtains flying around, moving around like a big wind, or someone has just opened the door. Like a big wind is blown them inside the room. The next thing I know, I have this cold wind pushing me up against the wall, and I cannot see anything. There is, you know, my camera is on. I still can't see anything, but I am ice cold, freezing.
+And I'm standing there on the second floor, and something comes into the room. It is as cold as ice. I can see my breath. I see sheets and curtains flying around, moving around like a big wind, or someone has just opened the door. Like a big wind has blown them inside the room. The next thing I know, I have this cold wind pushing me up against the wall, and I cannot see anything. There is, you know, my camera is on. I still can't see anything, but I am ice cold, freezing.
 
 [02:28:42] Art Bell:  
 What is it, by the way, about ghosts that makes it cold where they are? Why?
