@@ -227,7 +227,7 @@ So by the time you get down to you know a mile or so for the deepest you know go
 Yes,
 
 [00:07:35] Richard C. Hoagland:  
-You would obviously get warmer and warmer soil as you go closer and closer to the core, and at some modest depth, you know, a mile or two, you may have enough temperature geothermal heat coming up to melt the ice, so it would be liquid water, and they're basically speculating that there would be there they might be microbes in those underground pools, but that's again arm waving, because you got to explain the distribution of water under the current conditions.
+You would obviously get warmer and warmer soil as you go closer and closer to the core, and at some modest depth, you know, a mile or two, you may have enough temperature geothermal heat coming up to melt the ice, so it would be liquid water, and they're basically speculating that there would be there they might be microbes in those underground pools, but that's again arm waving, because you've got to explain the distribution of water under the current conditions.
 
 [00:08:05] Art Bell:  
 Under the current conditions, right? But again, this is looking back to how it all happened in their model. Yeah, in their model, if you just look ahead to what it means. For example, doesn't this mean a lot of people will want to know this? That a flight to Mars, a manned flight to Mars, is now not only possible but probably inevitable if this water is real and they say it is now. So, isn't it inevitable we're going to go to Mars?
@@ -296,10 +296,10 @@ Hey, you're absolutely- Richard, hold on. We're at the bottom of the hour. Yeah,
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:12:36] Art Bell:  
-It sure is headline. BBC headline is Mars ice could flood planet, and I sent that off to Keith. Yeah, the sun. And there articles, but I mean it's totally being underplayed. This is awesome. Take a look at the photograph. Go to my website, `artbell.com`, then go to tonight's guest inform. Look at the first image, and it's water world. That's the actual satellite imagery. The blue representing probable water to greater and lesser degrees. The top, the bottom. Oh, I don't know. Bottom fifth of the entire planet of Mars is nothing but it's water everywhere. This is a gigantic story. You don't have to wait for the politics to get excited. If you would like, I certainly am not. I find this incredibly exciting, and I don't wait for NASA to get their marching orders, I just think it's really exciting.
+It sure is headline. BBC headline is Mars ice could flood planet, and I sent that off to Keith. Yeah, the sun. And there have been other articles, but I mean it's totally being underplayed. This is awesome. Take a look at the photograph. Go to my website, `artbell.com`, then go to tonight's guest inform. Look at the first image, and it's water world. That's the actual satellite imagery. The blue representing probable water to greater and lesser degrees. The top, the bottom. Oh, I don't know. Bottom fifth of the entire planet of Mars is nothing but it's water everywhere. This is a gigantic story. You don't have to wait for the politics to get excited. If you would like, I certainly am not. I find this incredibly exciting, and I don't wait for NASA to get their marching orders, I just think it's really exciting.
 
 [00:13:33] Richard C. Hoagland:  
-Well, let me tell you why the NASA is being very coy with this one.
+Well, let me tell you why NASA is being very coy with this one.
 
 [00:13:37] Art Bell:  
 Okay.
@@ -713,7 +713,7 @@ If anybody wants the history of this going back 20, 30 years from when I got int
 Mm-hmm. Very quickly,
 
 [00:32:12] Richard C. Hoagland:  
-And we got a tape set. If you buy the tape set from this eight hundred number, they throw in the book for free, almost a thousand pages of what we used to know. The number is 1-800-350-4639.
+And we've got a tape set. If you buy the tape set from this eight hundred number, they throw in the book for free, almost a thousand pages of what we used to know. The number is 1-800-350-4639.
 
 [00:32:27] Art Bell:  
 One more time.
