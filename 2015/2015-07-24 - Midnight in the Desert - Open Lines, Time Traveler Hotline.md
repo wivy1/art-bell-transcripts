@@ -1527,10 +1527,10 @@ Well, but you guys always make more money.
 Well, see, that may not be true anymore. Honestly, Donna, in our day when we were young, yeah, true. But today, I'm telling you, there's a lot of gals that make way more than guys.
 
 [01:31:37] Caller 14 (Donna):  
-Yeah, that's true. That's very true.
+Yeah, that's true. That's very true. All right.
 
 [01:31:40] Art Bell:  
-All right, well, Donna, thank you very, very much for the call. It was a pleasure, and take care. All right, remember MITD55 is for overseas. Let's go to British Columbia. You are on the air. It's midnight. Hi.
+Well, Donna, thank you very, very much for the call. It was a pleasure, and take care. All right, remember MITD55 is for overseas. Let's go to British Columbia. You are on the air. It's midnight. Hi.
 
 [01:31:59] Caller 15 (David):  
 Hi, Art.
