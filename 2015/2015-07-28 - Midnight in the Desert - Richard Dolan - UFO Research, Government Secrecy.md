@@ -13,7 +13,7 @@ I received this note reference last night's Grant Cameron show. Art, so glad you
 
 So coming up tonight, we have, I think, the hottest thing in ufology right now. That's the way I bill him, and that's the way others bill him to me: Richard Dolan. He's been researching UFOs for 20 years, believes they constitute the greatest mystery of our time. He is the author of several volumes of history and a speculative book about the future. His latest work, in 2014, UFOs for the 21st Century Mind, is a fresh treatment of the entire subject of UFOs. In it, he discusses the important sightings, the encounters, the politics, the cover-up, the aliens, the ancient ones, the bizarre science, disclosure; offers advice on both critical and open-minded thinking in today's world. Richard hosts his own weekly radio show. That's right, and is featured in the new television documentary. Books by authors from around the world.
 
-His website is `richarddolanpress.com`. R-I-C-H-A-R-D D-O-L-A-N press dot com. And in a moment, he's going to be here. He's going to talk about evolution, perhaps in a way that you've never heard talked about before. Very straight stuff. And you know, the first question I'm going to ask is the one that was brought up last night by Grant, and that is, Grant absolutely is convinced that these are good guys. That no matter how many different types there may be out there, they're all good guys. So that's what's coming up. I'm Art Bell from the High Desert, which is beautiful at this time of night. Hundred degrees earlier, but now it's gorgeous out there. This is Midnight in the Desert, raging into the night.
+His website is `richarddolanpress.com`. R-I-C-H-A-R-D D-O-L-A-N press dot com. And in a moment, he's going to be here. He's going to talk about ufology, perhaps in a way that you've never heard talked about before. Very straight stuff. And you know, the first question I'm going to ask is the one that was brought up last night by Grant, and that is, Grant absolutely is convinced that these are good guys. That no matter how many different types there may be out there, they're all good guys. So that's what's coming up. I'm Art Bell from the High Desert, which is beautiful at this time of night. 100 degrees earlier, but now it's gorgeous out there. This is Midnight in the Desert, raging into the night.
 
 [00:06:48] Ross Mitchell:  
 Come on, men and women, Skype up. Call Midnight in the Desert at MITD 51. That's MITD 51.
@@ -52,7 +52,7 @@ Well, it wouldn't normally. The academic world doesn't really lead you that way.
 And would you- do you think you have it figured out yet?
 
 [00:11:19] Richard Dolan:  
-Well, you. I go further and further down the road, and I think that I learn more and more things about it. I don't think that any of us mere mortals is really going to get to the full bottom of it. But the thing is that the journey is the reward, and I do feel that I've learned quite a bit. I think that I've learned a lot about human civilization in the process, and I think I've probably learned a couple of things about myself. So it's absolutely worth the journey.
+Well, you know, I go further and further down the road, and I think that I learn more and more things about it. I don't think that any of us mere mortals is really going to get to the full bottom of it. But the thing is that the journey is the reward, and I do feel that I've learned quite a bit. I think that I've learned a lot about human civilization in the process, and I think I've probably learned a couple of things about myself. So it's absolutely worth the journey.
 
 [00:11:46] Art Bell:  
 Okay, there must have been some evidence, some thing that, as you were beginning in this journey, convinced you that it was worth continuing in this journey. In other words, some serious piece of evidence that you went, "Holy crap!"
@@ -64,7 +64,7 @@ Absolutely, absolutely. You know, I went into this early '90s, like '93, '94, an
 That's right.
 
 [00:13:20] Richard Dolan:  
-And but here they are being written about by our national security people, the people in charge of running it. So there were a couple of documents. One is several of them are famous among researchers. One is the so-called Twining memo of 1947, and in that, three-star general, he later became a four-star general and chief of staff of the Air Force, Nathan Twining, wrote a letter in response to another general about these so-called flying discs that people were seeing all summer of 1947. And essentially, the general Charles Schulgen wanted to know, basically, is this a thing? Do I have to deal with this? Is this something I have to be concerned about? Twining wrote back. He didn't say no. He actually said yes. This is a thing, and it doesn't seem to be our thing. And in this letter, which was a classified memo at the time, he said the reported characteristics are it describes them in some detail. Silent or nearly silent, evasive maneuvers when sighted, domed on top, flat on bottom. I thought that was rather interesting and much more. So here you are, a classified memo in 1947. You have a top general describing this as a real thing.
+And but here they are being written about by our national security people, the people in charge of running it. So there were a couple of documents. One is several of them are famous among researchers. One is the so-called Twining memo of 1947, and in that, a three-star general, he later became a four-star general and chief of staff of the Air Force, Nathan Twining, wrote a letter in response to another general about these so-called flying discs that people were seeing all summer of 1947. And essentially, the general Charles Schulgen wanted to know, basically, is this a thing? Do I have to deal with this? Is this something I have to be concerned about? Twining wrote back. He didn't say no. He actually said yes. This is a thing, and it doesn't seem to be our thing. And in this letter, which was a classified memo at the time, he said the reported characteristics are it describes them in some detail. Silent or nearly silent, evasive maneuvers when sighted, domed on top, flat on bottom. I thought that was rather interesting and much more. So here you are, a classified memo in 1947. You have a top general describing this as a real thing.
 
 Probably my favorite of the early memos that I encountered back then was a letter, a memo to the director of the CIA back in late 1952, written by his chief of scientific intelligence. So it was two very high level peoples and they were talking about the phenomenon. And there's one paragraph in the letter that I think is like every American and world citizen should know. And he's writing to his boss and he says at this time the reports of incidents convince us that there is something going on which must have immediate attention. Sightings of unexplained objects at great altitudes and traveling at high speeds in the vicinity of major U.S. defense installations are of such nature that they are not attributable to natural phenomena or known types of aerial vehicles. Now that's late 1952 and I mean quite honestly when I read that about 20 years ago when I was just getting started in this and I thought holy smokes if that you know you're not really going to say boss I think we're being invaded in a top secret classified memo to the CIA but this is about as close as you're going to get. He's ruling out Soviet basically he's ruling out any kind of known technology, he's ruling out natural phenomenon. He's talking about these are unexplained in sensitive areas. What more do you want? So clearly, this was something important.
 
@@ -108,7 +108,7 @@ No, unfortunately. What we do have is radar data, however, which was acquired by
 Yeah, yeah. Just disappeared.
 
 [00:21:55] Richard Dolan:  
-I mean, there are some good sightings they go on in this century, and there's many, many more. I think those are the two spectacular ones, probably in America, the 21st century, off the top of my head. Oh, and then of course, let's not forget the O'Hare Airport sighting in 2006.
+I mean, there are some good sightings they go on in this century, and there's many, many more. I think those are the two spectacular ones, probably in America, of the 21st century, off the top of my head. Oh, and then of course, let's not forget the O'Hare Airport sighting in 2006.
 
 [00:22:12] Art Bell:  
 Oh, yes. Oh, yes.
@@ -178,10 +178,10 @@ Science has a fetish for trying to amalgamate humanity with machine, and its lat
 In that darkest time between dusk and dawn, from the high desert, it's Art Bell's Midnight in the Desert. Now, here's Art.
 
 [00:33:31] Art Bell:  
-That's a very popular song associated with my program, and you know who I think did that besides me? I think it was Phil Hendrie. Every time he did a parody of me, there were many- Used this song, so that's how identified it is. My guest is Richard Dolan, and he's sort of at the top of the UFO community right now, in the United States, if not worldwide. And thought of very, very well. Does a great deal of talks, and probably is paid very, very well for them, and for a good reason. He's a good talker. Okay, so we were talking about whether or not we tell the we, whether whoever it is that has this information makes it public or doesn't make it public. And Brookings a long time ago did a study that said it American institutions would fall. Religious people would get very upset if we knew they were here. And then there's also one other school of thought that I'll throw in, and you can pick from, and that is that our own U.S. military is pretty darn good, best in the world, I guess. And frankly, if the U.S. military can't catch these things, can't bring them down, can't affect them, then well, that's not something you'd want to tell the American people. You know, some flying over our sensitive military installations, and we don't seem to be able to do anything about it. That's not something you'd probably make public. So how do you come down on all this?
+That's a very popular song associated with my program, and you know who I think did that besides me? I think it was Phil Hendrie. Every time he did a parody of me, there were many- he used this song, so that's how identified it is. My guest is Richard Dolan, and he's sort of at the top of the UFO community right now, in the United States, if not worldwide. And thought of very, very well. Does a great deal of talks, and probably is paid very, very well for them, and for a good reason. He's a good talker. Okay, so we were talking about whether or not we tell the we, whether whoever it is that has this information makes it public or doesn't make it public. And Brookings a long time ago did a study that said it American institutions would fall. Religious people would get very upset if we knew they were here. And then there's also one other school of thought that I'll throw in, and you can pick from, and that is that our own U.S. military is pretty darn good, best in the world, I guess. And frankly, if the U.S. military can't catch these things, can't bring them down, can't affect them, then well, that's not something you'd want to tell the American people. You know, some flying over our sensitive military installations, and we don't seem to be able to do anything about it. That's not something you'd probably make public. So how do you come down on all this?
 
 [00:35:14] Richard Dolan:  
-Yeah, Well, first of all, I guess I just want to jump in and say that as far as getting paid well for conferences and like that, that would be great if that were the case. But that circuit doesn't. If someone goes into the UFO field for the money, then they're under a really big misapprehension about what how much money is there. Although I enjoy what I do, I'd feel like a very lucky guy that I get to research this and spend my life looking into these questions and meeting amazing people.
+Yeah, well, first of all, I guess I just want to jump in and say that as far as getting paid well for conferences and the like, that would be great if that were the case. But that circuit doesn't. If someone goes into the UFO field for the money, then they're under a really big misapprehension about what how much money is there. Although I enjoy what I do, I'd feel like a very lucky guy that I get to research this and spend my life looking into these questions and meeting amazing people.
 
 [00:35:42] Art Bell:  
 Well, they ought to be paying you very well. Leave it at that.
@@ -217,7 +217,7 @@ Well, that's the question. I would say a couple of things. One, we're living in 
 All right. How about this? You know, the people who have been keeping these secrets? If we assume that somewhere around '45 it all began, the people who have been keeping these secrets are now getting old, and they're getting close to passing on. And you would think that a lot of people would want to unburden themselves before the end.
 
 [00:40:48] Richard Dolan:  
-Yeah, well, I think a lot of that original generation might have felt that way, but I also believe that this is a very profitable secret. So I don't think there's a lot of incentive for like as new people come in, I think they're making money off of this. And here's why I think that, because I think part of the UFO secret involves acquired technology. So let's say let's talk about something like Roswell, which I think was in fact the recovery of exotic technology that is not from our civilization. That's a long conversation we could have, but I believe that is the case. And in fact, I believe that there are other instances as well, in which it seems probable that we acquired some of their stuff. And what that would mean, I mean, that's holding the future in your hands. And so what I think happens is if you're the army, you've got this material. You're going to very carefully parcel it out to your key defense contractors and research and development people, and they're going to figure it out. And suddenly you've got a goose that's laying golden eggs. You've got money here and no incentive giving it up.
+Yeah, well, I think a lot of that original generation might have felt that way, but I also believe that this is a very profitable secret. So I don't think there's a lot of incentive for like as new people come in, I think they're making money off of this. And here's why I think that, because I think part of the UFO secret involves acquired technology. So let's say let's talk about something like Roswell, which I think was in fact the recovery of exotic technology that is not from our civilization. That's a long conversation we could have, but I believe that is the case. And in fact, I believe that there are other instances as well, in which it seems probable that we acquired some of their stuff. And what that would mean, I mean, that's holding the future in your hands. And so what I think happens is if you're the army, you've got this material. You're going to very carefully parcel it out to your key defense contractors and research and development people, and they're going to figure it out. And suddenly you've got a goose that's laying golden eggs. You've got a lot of money here and no incentive for giving it up.
 
 [00:41:54] Art Bell:  
 Or an iPhone. I mean, who knows what we have now may have come from elsewhere. Some of the technology to do it may have come from elsewhere.
@@ -272,10 +272,10 @@ Yeah, I think it just shows that the public is fed up. Just, you know, every yea
 Well, I was waiting for people to latch on to Ron Paul, which in fact they did, and he just got no media love. But hey, that's just me.
 
 [00:47:48] Art Bell:  
-Right. I loved him too. I interviewed him. He's very nice guy. Ah, all right. So, where to go now? Somebody asks on the computer for you to please address the whole controversy around the Roswell slides.
+Right. I loved him too. I interviewed him. He's a very nice guy. Ah, all right. So, where to go now? Somebody asks on the computer for you to please address the whole controversy around the Roswell slides.
 
 [00:48:06] Richard Dolan:  
-You're going to be kidding me. No, sure. Well, that was a big thing a few months ago, and some people, I guess, are still interested in that. So what happened was, and I played a peripheral role in this, peripheral at best, but I was involved for the great unveiling, as it were, of them in Mexico City a couple of months ago. So for several years, researchers Donald Schmitt and Tom Carey, who wrote a very excellent book on Roswell called Witness to Roswell, I highly recommend it, came across what they thought was evidence. It was presented to them of two old Kodachrome slides that belonged to a deceased individual, actually a deceased couple, from the 1940s, that appeared to them to depict an alien body on the glass.
+You're going to be kidding me. No, sure. Well, that was a big thing a few months ago, and some people, I guess, are still interested in that. So what happened was, and I played a peripheral role in this, peripheral at best, but I was involved for the great unveiling, as it were, of them in Mexico City a couple of months ago. So for several years, researchers Donald Schmitt and Tom Carey, who wrote a very excellent book on Roswell called Witness to Roswell, and I highly recommend it, came across what they thought was evidence. It was presented to them of two old Kodachrome slides that belonged to a deceased individual, actually a deceased couple, from the 1940s, that appeared to them to depict an alien body on the glass.
 
 [00:49:01] Art Bell:  
 Right.
@@ -322,10 +322,10 @@ Richard Dolan is my guest. We're discussing the state, actually, of ufology. Bec
 Yes, I have no doubt. You know, none of us are infallible. All we can do is our best. You try your best not to make missteps along the way. The thing is, the field, the subject is intrinsically difficult. We're dealing with, I think, the most difficult mystery of our time, and the second layer of that is that yes, there is government obfuscation surrounding it. So, you know, at times you feel like you're groping around in the dark, and you just have to do the best you can do.
 
 [00:55:22] Art Bell:  
-Can you characterize the secrecy itself, UFO secrecy? I mean, how is it? There must be a large manipulation of information. It must be very compartmentalized. I don't know. How's it worked?
+Can you characterize the secrecy itself, UFO secrecy? I mean, how is it? There must be a large manipulation of information. It must be very compartmentalized. I don't know. How does it work?
 
 [00:55:38] Richard Dolan:  
-Yeah. I think. The first thing that we have that I would want to say about this is that the phenomenon itself, and we discuss this going way back, required, at least in the minds of those people who had the secret, the necessity for maintaining absolute secrecy. So, along those lines, it meant control over media, academia, science, and if someone thinks that's impossible, I think they should look again. In fact, forget UFOs. There's a lot of evidence to show that those institutions are very much in bed with national security and financial institutions that are intertwined with them. You have the creation of black budgets. This is very important. So that is what we would call secret spending. Is an integral part of the system. We might know them as special access programs. These are programs within the U.S. federal military budget that there's no oversight for, and that's the official ones. And that's officially we're talking $50 billion or more. In reality, I think the black budget includes much greater amounts of money in terms of proceeds from narco-trafficking and securities, banking fraud, and the like, which are deeply intertwined with the intelligence community. So a lot of this money is floating around. On top of that, you have you know along with it, I guess I should say, illegal criminal financing of programs based on these unvouched money. So you've got, I mean, no one really has any idea how much money is going into the black budget world, and a lot of that, I think, or portion of that, goes into the UFO technology program, because I think that understanding and replicating this is key.
+Yeah. I think. The first thing that we have that I would want to say about this is that the phenomenon itself, and we discussed this going way back, required, at least in the minds of those people who had the secret, the necessity for maintaining absolute secrecy. So, along those lines, it meant control over media, academia, science, and if someone thinks that's impossible, I think they should look again. In fact, forget UFOs. There's a lot of evidence to show that those institutions are very much in bed with national security and financial institutions that are intertwined with them. You have the creation of black budgets. This is very important. So that is what we would call secret spending. Is an integral part of the system. We might know them as special access programs. These are programs within the U.S. federal military budget that there's no oversight for, and that's the official ones. And that's officially we're talking $50 billion or more. In reality, I think the black budget includes much greater amounts of money in terms of proceeds from narco-trafficking and securities, banking fraud, and the like, which are deeply intertwined with the intelligence community. So a lot of this money is floating around. On top of that, you have you know along with it, I guess I should say, illegal criminal financing of programs based on these unvouchered money. So you've got, I mean, no one really has any idea how much money is going into the black budget world, and a lot of that, I think, or portion of that, goes into the UFO technology program, because I think that understanding and replicating this is key.
 
 [00:57:26] Art Bell:  
 You really think? I'm sorry. You really think narco money is going into black budgets?
@@ -397,7 +397,7 @@ Yeah, I think. Well, and I also I would love to continue at some point. I don't 
 You have a very lucid presentation, and I wonder, if others in high places have noticed that, and I wonder if you have ever been approached to modify in some way something you're saying.
 
 [01:03:41] Richard Dolan:  
-Well, right. And so if I were to tell you something, people might think, well, I don't know if I believe him or not, but I have never been approached. I have never been threatened or asked to modulate anything that I've said. Not one time. Not a single time. Now, honestly, when I look at my own public position, I mean, I have readers and I have people who like what I do, but it's not really in the millions. I mean, I still think as a UFO researcher, I'm still a relatively small player, and maybe that's why I think the so-called powers that be maybe they think, well, he's just, you know, he's just working this fringe market. He's not really, he's not on MSNBC or CNN, so we don't have to worry about him. Maybe that's it, or maybe there are other ways of disabling people. You know, the revelations of Edward Snowden, for example, talked about how GCHQ, that's Britain's version of the NSA, are expert really in destroying public reputations. This is one of the things that they know how to do very well. So I would think that, and in fact, they tried to do this to Glenn Greenwald, and Greenwald outed them on that. So I think that's actually, you know, one tactic that groups might use. I mean, there's always a way to compromise an individual. We're all human, and there might be ways of, you know, if hopefully that's not going to be the case with me, but I've never been threatened. I do think that I've been monitored. I went for a couple of years where I was stopped at every airport I flew out of. Oh, this was about a decade ago. They would let me fly, but they would make me wait 15 minutes every single time while they ran my name, and they never told me why.
+Well, right. And so if I were to tell you something, people might think, well, I don't know if I believe him or not, but I have never been approached. I have never been threatened or asked to modulate anything that I've said. Not one time. Not a single time. Now, honestly, when I look at my own public position, I mean, I have readers and I have people who like what I do, but it's not really in the millions. I mean, I still think as a UFO researcher, I'm still a relatively small player, and maybe that's why I think the so-called powers that be maybe they think, well, he's just, you know, he's just working in this fringe market. He's not really, he's not on MSNBC or CNN, so we don't have to worry about him. Maybe that's it, or maybe there are other ways of disabling people. You know, the revelations of Edward Snowden, for example, talked about how GCHQ, that's Britain's version of the NSA, are expert really in destroying public reputations. This is one of the things that they know how to do very well. So I would think that, and in fact, they tried to do this to Glenn Greenwald, and Greenwald outed them on that. So I think that's actually, you know, one tactic that groups might use. I mean, there's always a way to compromise an individual. We're all human, and there might be ways of, you know, if hopefully that's not going to be the case with me, but I've never been threatened. I do think that I've been monitored. I went for a couple of years where I was stopped at every airport I flew out of. Oh, this was about a decade ago. They would let me fly, but they would make me wait 15 minutes every single time while they ran my name, and they never told me why.
 
 [01:05:32] Art Bell:  
 All right. Well, then let me come at it from a different direction. Do you think that we, the collective we, that talk about this kind of thing, are useful to them in some way?
@@ -523,13 +523,13 @@ Oh, that's right. Back in 1994-95, the General Accounting Office, which is the i
 It is.
 
 [01:28:25] Richard Dolan:  
-That's right. You were very much involved in reporting this at the time.
+That's right. You were, you know, very much involved in reporting this at the time.
 
 [01:28:31] Art Bell:  
 Yes, absolutely.
 
 [01:28:33] Richard Dolan:  
-And you know, Roswell was just on some kind of getting some forward momentum at that time. And here's Steven Schiff of New Mexico. By the way, he was working to some extent with Don Schmitt who we were talking about earlier on that matter. And Schiff said, look you know this is a legitimate issue to look into to see if there's anything that we can learn about it. And he asked for records of the Roswell Army Airfield from 1947, any communications to and from the base. And these should be available through Freedom of Information. And in fact, before he even asked the GAO to investigate, he actually went to the Air Force and they told him some expletives and basically said go bleep in your hat. That's direct quote. So Schiff was completely stonewalled by the Pentagon and he thought, well, I'll go to Congress. I'll go to the GAO. That's what they're there for. They're supposed to investigate on behalf of Congress. And they said they would try and they did try. And what they found was that the records pertaining the communication records pertaining the Roswell Army Airfield from I think late 1946 into early 1948 or 49. Have to look at my records. Were missing. They were gone and that there was no explanation as to why they were missing and they should not legally have been missing. But that specific period of time, those records, all of them are gone, and these are records that really would have shed important light on what happened in Roswell in the summer of 1947. So, yeah, you've got obvious obstruction here, and they just get away with it.
+And you know, Roswell was just on some kind of getting some forward momentum at that time. And here's Steven Schiff of New Mexico. By the way, he was working to some extent with Don Schmitt who we were talking about earlier on that matter. And Schiff said, look you know this is a legitimate issue to look into to see if there's anything that we can learn about it. And he asked for records of the Roswell Army Airfield from 1947, any communications to and from the base. And these should be available through Freedom of Information. And in fact, before he even asked the GAO to investigate, he actually went to the Air Force and they told him some expletives and basically said go bleep in your hat. That's a direct quote. So Schiff was completely stonewalled by the Pentagon and he thought, well, I'll go to Congress. I'll go to the GAO. That's what they're there for. They're supposed to investigate on behalf of Congress. And they said they would try and they did try. And what they found was that the records pertaining the communication records pertaining the Roswell Army Airfield from I think late 1946 into early 1948 or '49. I have to look at my records. Were missing. They were gone and that there was no explanation as to why they were missing and they should not legally have been missing. But that specific period of time, those records, all of them are gone, and these are records that really would have shed important light on what happened in Roswell in the summer of 1947. So, yeah, you've got obvious obstruction here, and they just get away with it.
 
 [01:30:15] Art Bell:  
 Well, that was going to be my next question. How do they get away with just saying, "I'm sorry, they're missing"?
@@ -544,7 +544,7 @@ Oh yeah,
 And he died, and it's a gruesome scene. But that's like us. I mean, that you have the old American Republic, which is the dead body, and out of it springs this national security empire. That really is the new incarnation of the United States.
 
 [01:31:32] Art Bell:  
-Well, we live in this world of the twenty-four hour news cycle, and then everything gets forgotten.
+Well, we live in this world of the 24-hour news cycle, and then everything gets forgotten.
 
 [01:31:37] Richard Dolan:  
 Twenty-four hour news propaganda cycle. It's really, I think, designed to pacify most of us. It's my opinion. Mark and Miley Cyrus's twerking is the headline.
@@ -609,7 +609,7 @@ Exactly, and he's never cared to speculate beyond what he experienced. He's alwa
 Even if you pull him, he doesn't. You're right.
 
 [01:39:17] Richard Dolan:  
-He's not afraid to say I don't know. He said that many times, and he's just right. He's never gone. He said that he saw a number of flying discs. He saw what he called the sports model UFO, and he is very very explicit, very particular about it.
+He's not afraid to say I don't know. He said that many times, and he's just right. He's never gone. He said that he saw a number of flying discs. He saw what he called the sports model UFO, and he is very very explicit, and very particular about it.
 
 [01:39:35] Art Bell:  
 Well, my feeling is that stuff is still there. It would be hard to move. It would be dangerous.
@@ -647,13 +647,13 @@ You know, that's an awfully good question. I guess we know a little bit about ou
 [01:41:20] Richard Dolan:  
 I think it's entirely possible. I think the Russians certainly have. I guess I'll just take the opportunity to plug a book I'm about to publish by two authors. One is a Russian name. He's anglicized name Paul Stonehill, and Philip Mantle, a UK author. And they're doing a book on Russian USOs, on unidentified submersible objects. And this is, I think, the first ever study of this. And I'll have it out probably by the fall. But the fact is that the Russians have a long history of spectacular encounters with UFOs. And you know, during the breakup of the Soviet Union, we learned a lot about them. This was the real moment in Russian history where information came out. It was like their version of freedom of information, and KGB files became available and much more. So we know that there were some serious military encounters, and they may have had their own versions of Roswell at places like Dalnegorsk in 1986 and a few others. So, yeah, I think that is very likely that they have their own knowledge of this program, and they may share or not share to some degree with the United States. That's a question I don't know the answer to.
 
-Chinese probably the same thing. There was a story that came to me by a fellow named Scott Jones. He's still alive, retired Navy pilot, and was a former aide to this Rhode Island Senator Claiborne Pell, who was very interested in UFOs for years. Kept it very quiet. Scott Jones, on behalf of Pell, one time went to China. This is early '90s. This is like before China went through their own major industrial revolution. But one of the reasons he actually went was to get a sense of Chinese UFO research. Believe it or not, and he was impressed. He said they had a lot of PhDs, a lot of smart people doing sophisticated work, and he said, "You guys are way ahead of anything that I'm aware of in American civilian UFO research. What are you waiting for?" And the answer that came to him is, they said, "We're waiting for the U.S. to take the lead on this."
+Chinese probably the same thing. There was a story that came to me by a fellow named Scott Jones. He's still alive, a retired Navy pilot, and was a former aide to this Rhode Island Senator Claiborne Pell, who was very interested in UFOs for years. Kept it very quiet. Scott Jones, on behalf of Pell, one time went to China. This is early '90s. This is like before China went through their own major industrial revolution. But one of the reasons he actually went was to get a sense of Chinese UFO research. Believe it or not, and he was impressed. He said they had a lot of PhDs, a lot of smart people doing sophisticated work, and he said, "You guys are way ahead of anything that I'm aware of in American civilian UFO research. What are you waiting for?" And the answer that came to him is, they said, "We're waiting for the U.S. to take the lead on this."
 
 [01:43:26] Art Bell:  
 Really?
 
 [01:43:27] Richard Dolan:  
-That's what Jones said to me, and probably to other people, that's early '90s. Now who knows what the situation is today? I think Russia and China are wildcards in this. You know, I speculate that I don't think that they have a real motivation any more than America to give up the UFO secret. But you never know. I think the real problem that any of these nations having giving up the secret is oil. I mean, you know, you give up the secret, you say yes, some of these UFOs actually are not ours. They are using revolutionary technology. One of the first questions that's going to be out of the gate is, well, what's their source of energy? It's obviously not high octane petroleum.
+That's what Jones said to me, and probably to other people, that's early '90s. Now who knows what the situation is today? I think Russia and China are wildcards in this. You know, I speculate that I don't think that they have a real motivation any more than America to give up the UFO secret. But you never know. I think the real problem that any of these nations have in giving up the secret is oil. I mean, you know, you give up the secret, you say yes, some of these UFOs actually are not ours. They are using revolutionary technology. One of the first questions that's going to be out of the gate is, well, what's their source of energy? It's obviously not high octane petroleum.
 
 [01:44:08] Art Bell:  
 Right.
@@ -671,7 +671,7 @@ Midnight matters are best handled by those that understand how to move in the da
 Sometimes you want to hear the rest of the story. Sometimes you want to hear the rest of the song. Hi everybody, I am Art Bell. My guest is Richard Dolan, and in this last hour, I would like to open the lines. Now, this will take a slight bit of explanation, as we are new. As you well know, we're very new. So, to ask a question, to call us, number one, I would suggest at your first opportunity that you put Skype on your telephone. Got a smartphone? Apple, Android, whatever. Put Skype on your phone, and then kind of try to call us. And by that I mean put in if you're in North America, America, Canada, MITD 51. That's the way to get us on Skype. MITD 51. And then it'll be on your list of people you call, and you can punch it up at any time. If you're outside of North America, it's simple. You put in MITD 55. MITD 55. Beyond that, we have a public line. So if you have a question for Richard, here is the number: area code 952-225-5278. Once again, 952-225-5278. Richard, we will go to the phones in a moment. I want to find out though if you want to finish a thought or you know get another one out before we do.
 
 [01:47:26] Richard Dolan:  
-Oh gosh, I don't know. I've been, I've really enjoyed my time here with you, Art. We've had a lot of different things that we've been talking about. I guess if I were to finalize any of my thoughts on the subject before we hit the phones, I would just say I think the UFO subject really does constitute the greatest mystery of our time. I've been saying this for a while lately. I really believe it's true, and I say it because I think it has it affects every facet of human civilization that really matters, and our politics, our science, who we are existentially-that is what are human beings vis-a-vis any other beings that are here looking at us, the nature of space-time reality itself. I mean, there are just so many leading-edge issues that this subject of UFOs touches upon, and the fact that it gets really no love from the establishment media tells me that this is something very, very significant going on. You know, you've got this very important topic, and it is absolutely forbidden to this day to get a serious hearing in the mainstream. I mean, there's some cable stations, History Channel, Sci-Fi that'll do a UFO documentary, but really for the establishment, what I like to call the official reality.
+Oh gosh, I don't know. I've been, I've really enjoyed my time here with you, Art. We've had a lot of different things that we've been talking about. I guess if I were to finalize any of my thoughts on the subject before we hit the phones, I would just say I think the UFO subject really does constitute the greatest mystery of our time. I've been saying this for a while lately. I really believe it's true, and I say it because I think it has it affects every facet of human civilization that really matters, and our politics, our science, who we are existentially-that is what are human beings vis-a-vis any other beings that are here looking at us, the nature of space-time reality itself. I mean, there are just so many leading-edge issues that this subject of UFOs touches upon, and the fact that it gets really no love from the establishment media tells me that this is something very, very significant going on. You know, you've got this very important topic, and it is absolutely forbidden to this day to get a serious hearing in the mainstream. I mean, there's some cable stations, History Channel, Sci-Fi that'll do a UFO documentary, but really nothing for the establishment, what I like to call the official reality.
 
 [01:48:49] Art Bell:  
 Right.
@@ -704,7 +704,7 @@ Who were you expecting? This is Art Bell. Richard Dolan is my guest.
 Right. Oh, hey, Art. This is Scotty.
 
 [01:49:15] Art Bell:  
-Scotty. Go ahead.
+Scotty. Go ahead. What's going on with you today?
 
 [01:49:21] Caller 1 (Scotty):  
 Wow, I'm surprised I actually got on air. I didn't expect it.
@@ -719,7 +719,7 @@ Yeah, I do. Just laughing.
 They're not ready and they freeze.
 
 [01:49:38] Caller 1 (Scotty):  
-Richard Dolan, you related to James Dolan?
+Richard Dolan, are you related to James Dolan?
 
 [01:49:41] Richard Dolan:  
 Not to my knowledge. Who is James Dolan?
@@ -915,7 +915,7 @@ Hey, I jumped in a little late. I'm not sure if you guys touched on MJ-12, but I
 Actually, a good one. No, we haven't.
 
 [02:02:08] Richard Dolan:  
-Yeah, yeah, it's a great question. That's another of the minefields. One of the you know the dangerous mines in the UFO field. My take on MJ-12, and again, for anyone who doesn't know, these are documents that were leaked or intentionally leaked back in 1980s that were purportedly a briefing to President-elect Dwight Eisenhower on the alien extraterrestrial situation. And then, you know, let's just add that during the 1990s, a large number of documents that are collectively known as the Majestic documents also came out. And Ryan and Bob Wood, primarily, have done a great amount of research on those. My take on the MJ-12 documents is that they are probably a form of disinformation, but saying that is not the same as saying that they're lies. Disinformation can't work if it's all lies. It has to be credible, has to be believable. So there's got to be things in there that are legitimate. My take on MJ-12 is that it was part of a way to disable the threat that the UFO community was posing at that moment. You had the Freedom of Information Act of the 1970s, which was really a threat.
+Yeah, yeah, it's a great question. That's another of the minefields. One of the you know the dangerous mines in the UFO field. My take on MJ-12, and again, for anyone who doesn't know, these are documents that were leaked or intentionally leaked back in 1980s that were purportedly a briefing to President-elect Dwight Eisenhower on the alien extraterrestrial situation. And then, you know, let's just add that during the 1990s, a large number of documents that are collectively known as the Majestic documents also came out. And Ryan and Bob Wood, primarily, have done a great amount of research on those. My take on the MJ-12 documents is that they are probably a form of disinformation, but saying that is not the same as saying that they're lies. Disinformation can't work if it's all lies. It has to be credible, it has to be believable. So there's got to be things in there that are legitimate. My take on MJ-12 is that it was part of a way to disable the threat that the UFO community was posing at that moment. You had the Freedom of Information Act of the 1970s, which was really a threat.
 
 [02:03:29] Art Bell:  
 Oh yeah.
@@ -987,10 +987,10 @@ In Texas, and were you able to see a shape, or was it lights only? Or was your h
 No, we just saw lights. And what was weird was when it seemed right overhead, we couldn't see anything. And that was what was so strange. We didn't really see much of anything until it moved towards the northwest, and then we saw the light.
 
 [02:09:08] Richard Dolan:  
-This year, I mean, January seventh,
+This year, I mean, January 7th,
 
 [02:09:10] Caller 6 (Mary):  
-January seventh, about two a.m. in the morning.
+January 7th, about 2 a.m. in the morning.
 
 [02:09:13] Richard Dolan:  
 Well, I think it's fascinating. I mean, in my view, there's it could be something that they made, or it could be something that we made. I'm of the opinion that there's a substantial, highly classified, what often I've called a breakaway civilization that is classified civilization that's so advanced that they're basically different from our own, and they're using radical technology that includes black triangles. I think in some cases, and maybe other types of crafts. What I would say is that there is a massive infrastructure that is beyond the, you know, what we are supposed to be dealing with in our day to day life. And that infrastructure, some of it belongs to human beings, and I think some of it does not. There's a lot of activity, and you and your husband, I think, encountered it.
@@ -1045,7 +1045,7 @@ Right. We talked about that.
 Yeah.
 
 [02:17:59] Richard Dolan:  
-Yeah. I think that actually I think did happen. That was a landing that probably occurred in April 1964, and in fact, it would have occurred one day after the very famous sighting of a landed craft by New Mexico policeman Lonnie Zamora. Which there's been some speculation that there may have been a connection between those two. But anyway, there's a long time story, and this was another thing that leaked out right away. Came to researchers known as James and Coral Lorenzen, very prominent back in the '60s, that there was something that happened at Holloman, and it could have been a landing of some sort of craft. This was discussed and even done in a documentary to some extent by Bob Emenegger in a film he did back in the- I guess it was back in the '70s, and Bob's still around to talk about it. But I think that there very likely could have been an actual landing. And does this sound crazy to someone who's never studied UFO history? I realize, but actually there are some reasons to credit these stories. I think.
+Yeah. I think that actually I think did happen. That was a landing that probably occurred in April 1964, and in fact, it would have occurred one day after the very famous sighting of a landed craft by New Mexico policeman Lonnie Zamora. Which there's been some speculation that there may have been a connection between those two. But anyway, there's a long time story, and this was another thing that leaked out right away. It came to researchers known as James and Coral Lorenzen, very prominent back in the '60s, that there was something that happened at Holloman, and it could have been a landing of some sort of craft. This was discussed and even done in a documentary to some extent by Bob Emenegger in a film he did back in the- I guess it was back in the '70s, and Bob's still around to talk about it. But I think that there very likely could have been an actual landing. And does this sound crazy to someone who's never studied UFO history? I realize, but actually there are some reasons to credit these stories. I think.
 
 [02:19:11] Art Bell:  
 Okay, all I can go by is what it says on the phone. North Hollywood, I think you're on the air.
@@ -1066,7 +1066,7 @@ Okay.
 You know, Art. So I talked to you on the break, and I said that I had the solution, and I just wanted to get it out there because I think it's important.
 
 [02:19:30] Art Bell:  
-The solution to
+The solution to?
 
 [02:19:32] Caller 8 (Ronald):  
 To how we can secure all of these the information about these questions that we've been asking. I know you didn't come back from retirement or vacation just to keep asking the same question over and over again.
@@ -1075,7 +1075,13 @@ To how we can secure all of these the information about these questions that we'
 Got that right.
 
 [02:19:46] Caller 8 (Ronald):  
-We are all we are questioned out, and I started thinking about that a while ago, and I decided to write a book. And if I can say the name of the book, I'll say it. But I wrote it in a book, which is available on Amazon.
+We are all- we are questioned out, and I started thinking about that a while ago, and I decided to write a book. And if I can say the name of the book, I'll say it.
+
+[02:19:54] Art Bell:  
+It's fine.
+
+[02:19:55] Caller 8 (Ronald):  
+But I wrote it in a book, which is available on Amazon.
 
 [02:19:58] Art Bell:  
 Shameless plug. All right, what's the name of the book?
@@ -1111,7 +1117,7 @@ That's my solution.
 Don't burden yourself with step five. Send it off to me, UPS. I'll give you an address, right?
 
 [02:21:23] Richard Dolan:  
-I'll just jump in real quickly, and I thought the caller, you know, he's talking about corporations essentially posing as nation nations posing as corporation. No corporations posing as nation. That is right. I mean, I think what we're in an era of basically transnational corporate control over our reality, and we kind of touched on that earlier in the program. In terms of solutions, with respect to the caller, I've you know there are always people who come in with the solution to all of the world's problems, and I just don't think it's that simple. Never have. This has been- He's not the first, and I'm sure he won't be the last to have solved how to fix all of it.
+I'll just jump in real quickly, and I thought the caller, you know, he's talking about corporations essentially posing as nation- nations posing as corporations. No, corporations posing as nations. That is right. I mean, I think what we're in an era of basically transnational corporate control over our reality, and we kind of touched on that earlier in the program. In terms of solutions, with respect to the caller, I've you know there are always people who come in with the solution to all of the world's problems, and I just don't think it's that simple. Never have. This has been- He's not the first, and I'm sure he won't be the last to have solved how to fix all of it.
 
 [02:22:01] Art Bell:  
 Right,
@@ -1159,13 +1165,13 @@ That's what I've read.
 I've never been connected with Serpo at all. Never.
 
 [02:23:07] Caller 9 (Amy):  
-Okay. I was also.
+Okay. I was also going to say that some people-
 
 [02:23:09] Richard Dolan:  
 I've never had a comment on it. I've never been involved in it. I've never had anything to do with it.
 
 [02:23:16] Caller 9 (Amy):  
-Well, that was going to be my next question. I didn't know whether or not you were aware of your portrayal in Mark Pilkington's book, Mirage Men, and I wanted to know basically what you thought of that.
+Okay. Well, that was going to be my next question. I didn't know whether or not you were aware of your portrayal in Mark Pilkington's book, Mirage Men, and I wanted to know basically what you thought of that.
 
 [02:23:29] Richard Dolan:  
 Did he actually connect me to Serpo in that? I wasn't aware that he had done that.
@@ -1174,7 +1180,7 @@ Did he actually connect me to Serpo in that? I wasn't aware that he had done tha
 Don't quote me on that, but I do think your name did come up in association with that.
 
 [02:23:40] Richard Dolan:  
-He interviewed me for that over a decade ago, and I actually do not know what I said for him in that documentary. But I think he did record me over ten years ago. But I can tell you I've had no connection whatsoever to Serpo in any remote fashion whatsoever. The Serpo documents arose about ten years ago. I guess they were popularized by Bill Ryan and who later became connected with Kerry Cassidy and Project Camelot. They tell a fascinating story, but you know, I've never said that they were legit ever.
+Well, he interviewed me for that over a decade ago, and I actually do not know what I said for him in that documentary. But I think he did record me over ten years ago. But I can tell you I've had no connection whatsoever to Serpo in any remote fashion whatsoever. The Serpo documents arose about ten years ago. I guess they were popularized by Bill Ryan and who later became connected with Kerry Cassidy and Project Camelot. They tell a fascinating story, but you know, I've never said that they were legit ever.
 
 [02:24:17] Art Bell:  
 Okay.
@@ -1225,7 +1231,7 @@ Another prediction. Listen, isn't anyone other than myself tired of the predicti
 Oh yeah,
 
 [02:25:34] Richard Dolan:  
-That didn't happen. You were supposed to have 51% positive karma, and then hey, you would ascend after December 21, 2012. There was nearly a 10-year buildup for that one. A lot of wasted energy and time. There was supposed to be the comet Elenin. This was promoted by Richard Hoagland, among other people, back in 2011. That was supposed to be Nibiru, also, if you recall. This is such an old theme, and I would have thought that the 2012 ascension would have put all that to rest. But no, apparently people have to continue to make their predictions over imminent salvation from Galactic Space Brothers or what have you. Look, you know, I'm just reminded of P.T. Barnum. A sucker is born every minute. It just never seems to change. Look, predictions are not what we really need to be about. Okay, we need to really take a cold eye and look at the world around us. That includes the UFO situation. That includes a lot of other things, and deal with what we have to deal with, rather than waste our energies. And I really mean this. Maybe that's disinformation. All right. In other words, when you've got something really important going on, and people are continually being led down these fantasy paths that end up giving us nothing. They give us nothing at all.
+That didn't happen. You were supposed to have 51% positive karma, and then hey, you would ascend after December 21, 2012. There was nearly a 10-year buildup for that one. A lot of wasted energy and time. There was supposed to be the comet Elenin. This was promoted by Richard Hoagland, among other people, back in 2011. That was supposed to be Nibiru, also, if you recall. This is such an old theme, and I would have thought that the 2012 ascension would have put all of that to rest. But no, apparently people have to continue to make their predictions over imminent salvation from Galactic Space Brothers or what have you. Look, you know, I'm just reminded of P.T. Barnum. A sucker is born every minute. It just never seems to change. Look, predictions are not what we really need to be about. Okay, we need to really take a cold eye and look at the world around us. That includes the UFO situation. That includes a lot of other things, and deal with what we have to deal with, rather than waste our energies. And I really mean this. Maybe that's disinformation. All right. In other words, when you've got something really important going on, and people are continually being led down these fantasy paths that end up giving us nothing. They give us nothing at all.
 
 [02:26:53] Art Bell:  
 So of course, one of these days, one of these days, Richard, maybe they'll be right, and you know, there'll be nobody around to say I told you so.
@@ -1243,13 +1249,13 @@ But no, the predictions-this is just a little pet peeve of mine. I mean, I'm at 
 Well, they are. Jordan, you're on the air on Skype. Hi.
 
 [02:27:24] Caller 11 (Jordan):  
-Hey, Art. I just have two comments, and then I'll take the answer off the air. My first comment is regarding the Philadelphia Experiment, and I wanted to see if he had any knowledge of maybe hyperspace was actually figured out there, and maybe that was another reason why we were visited by UFOs, and my second question was the WikiLeaks about the UFOs in Antarctica, and I'll take my question off there.
+Hey, Art. I just have two comments, and then I'll take the answer off the air. My first comment is regarding the Philadelphia Experiment, and I wanted to see if he had any knowledge of maybe hyperspace was actually figured out there, and maybe that was another reason why we were visited by UFOs, and my second question was the WikiLeaks about the UFOs in Antarctica, and I'll take my question off the air.
 
 [02:27:56] Art Bell:  
 All right,
 
 [02:27:57] Richard Dolan:  
-All right, cool. I'll do the second one first. WikiLeaks connection to Antarctica UFOs. I have to admit, I have not heard that. I would like to learn about that. That's something that is actually tangible that I can research to see whether or not that's true. This is the first time I'm hearing about it, and for that reason, I'm a little dubious about the validity of it. But I will just say I'll look into it. Relating to the Philadelphia Experiment, I mean, this is-I never know what to make of some of these stories where there's just so much lore associated. I know the origin of the story, and it's very tough to know one way or the other how true it is. You know, I'm always most comfortable trying to deal with what I think is verifiable fact-that is, government archived information, not disputed, not leaked, not anything like that. The Philadelphia Experiment is one of these stories where just it's you know legend. I don't know if it's true or not. The same with the story that's connected to it, the Montauk Project story. I don't know if these have any truth or not to them. You've got people talking an interesting game, and that's about it. No nothing to support it. Okay. So don't really know.
+All right, cool. I'll deal with the second one first. WikiLeaks connection to Antarctica UFOs. I have to admit, I have not heard that. I would like to learn about that. That's something that is actually tangible that I can research to see whether or not that's true. This is the first time I'm hearing about it, and for that reason, I'm a little dubious about the validity of it. But I will just say I'll look into it. Relating to the Philadelphia Experiment, I mean, this is-I never know what to make of some of these stories where there's just so much lore associated. I know the origin of the story, and it's very tough to know one way or the other how true it is. You know, I'm always most comfortable trying to deal with what I think is verifiable fact-that is, government archived information, not disputed, not leaked, not anything like that. The Philadelphia Experiment is one of these stories where just it's you know legend. I don't know if it's true or not. The same with the story that's connected to it, the Montauk Project story. I don't know if these have any truth or not to them. You've got people talking an interesting game, and that's about it. No nothing to support it. Okay. So don't really know.
 
 [02:29:14] Art Bell:  
 Okay, Williamsport, somewhere on the phone. You're on the air.
@@ -1342,10 +1348,10 @@ All right. So, do you want to give out your personal cell phone number?
 Not yet.
 
 [02:34:37] Art Bell:  
-No. Okay. Then we'll have to settle for what we got. It's been a pleasure having you on the air. And how about doing another show on false flags?
+No. Okay. Then we'll have to settle for what we've got. It's been a pleasure having you on the air. And how about doing another show on false flags?
 
 [02:34:45] Richard Dolan:  
-Oh, I'd be very happy to do that, Art. It's been an honor. Really has.
+Oh, I'd be very happy to do that, Art. It's been an honor. It really has.
 
 [02:34:49] Art Bell:  
 You're a bright guy. Thank you, Richard. Thank you very much. Good night. And speaking of Richards, coming up next is RCH, Richard Hoagland, and he tells me he's going to be doing open lines tonight. That should really be something. From the High Desert, I'm Art Bell. Good night, all.
