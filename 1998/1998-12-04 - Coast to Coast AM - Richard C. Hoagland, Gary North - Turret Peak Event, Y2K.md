@@ -2139,7 +2139,7 @@ Okay.
 [02:27:27] Caller 10:  
 Originally from Minnesota, though, and that's the point in the story I want to tell here. When the Minnesota Twins were in the World Series, coming back from the three games in St. Louis to go to Game Six and Seven, the Twins organization announced that they want to have phone-in-
 
-[02:27:44] Ross Mitchell:  
+[02:27:44] Ross Mitchell (recording):  
 Call toll free 1-800-618-8255.
 
 [02:27:50] Caller 10:  
