@@ -32,7 +32,7 @@ I turned my head, checked my mirrors, and as I was turning back around, somethin
 Now wait a minute, I don't know that I knew anything about something moving.
 
 [00:03:36] Keith:  
-Yeah, I think in that original email, I
+Yeah, I think in that original email, I-
 
 [00:03:38] Art Bell:  
 Yeah, you well, you did say something seemed to flash across the upper part of my right,
@@ -41,7 +41,7 @@ Yeah, you well, you did say something seemed to flash across the upper part of m
 And you know there again, Art, it could have just been a plane. I don't know. I mean, I'm not making any assumptions about what may have been there because I didn't get a picture of that, and I just saw it in peripheral vision.
 
 [00:03:55] Art Bell:  
-Oh, fair enough. But something apparently did move. That's right. Very interesting. And
+Oh, fair enough. But something apparently did move. That's right. Very interesting. And-
 
 [00:04:00] Keith:  
 As I said, there's you know there's three pretty active airports around my area, so that could not you know that could be anything. But when I saw that ring in the sky, that was just totally amazing to me. I've never seen anything like that. I can't imagine what would have caused that. And luckily, I had a camera with me.
@@ -128,13 +128,13 @@ Well, I'll tell you, Art. I've been driving trucks for, 22 years. Now you drive 
 How, high in the air do you think it was? I mean, it's framed against the cloud.
 
 [00:06:44] Keith:  
-Right. I'm just guessing. You know, I don't know much about altitudes. I'm not a pilot. I don't. I don't know things. I was hoping people could maybe tell by the angle of the telephone poles in some of those pictures. And
+Right. I'm just guessing. You know, I don't know much about altitudes. I'm not a pilot. I don't. I don't know things. I was hoping people could maybe tell by the angle of the telephone poles in some of those pictures. And-
 
 [00:06:58] Art Bell:  
 They could.
 
 [00:06:58] Keith:  
-I'm saying. You know, I'm thinking. I don't know. Five hundred to a thousand feet.
+I'm saying. You know, I'm thinking. I don't know. 500 to 1,000 feet.
 
 [00:07:04] Art Bell:  
 All right. Well, this will help everybody. You said that you drove at least three quarters of a mile.
@@ -161,10 +161,10 @@ Were you able to continue watching it after you took the seventh photograph?
 No, after that it kind of faded. It just faded away.
 
 [00:07:38] Art Bell:  
-So it was. It was at the beginning. It was there, very
+So it was. It was at the beginning. It was there, very-
 
 [00:07:42] Keith:  
-Dark, heavy, thick, and if you notice in them clouds, there's like a V notch in the cloud, straight above where that ring is at.
+Dark, heavy, thick, and if you notice in them clouds, there's like a V-notch in the cloud, straight above where that ring is at.
 
 [00:07:50] Art Bell:  
 Yes.
@@ -215,10 +215,10 @@ An ICBM, something like that. I don't think we were launching.
 You know what? I hope it was a dimensional porter portal rather than a rocket.
 
 [00:09:37] Art Bell:  
-Yeah, I'd rather have it be that too. So, anyway, you swear on your trucker's manual. I
+Yeah, I'd rather have it be that too. So, anyway, you swear on your trucker's manual? I-
 
 [00:09:45] Keith:  
-I swear on Bible on whatever you want me to swear on. These pictures are not faked. I saw this huge ring in the sky. It shocked me. Luckily, I had some count. I had a camera with me.
+I swear on Bible, on whatever you want me to swear on. These pictures are not faked. I saw this huge ring in the sky. It shocked me. Luckily, I had some count. I had a camera with me.
 
 [00:10:00] Art Bell:  
 And that was within a moment or two of you seeing the ring. You snapped the first photograph.
@@ -251,22 +251,22 @@ Has it?
 Yes, it has.
 
 [00:10:41] Art Bell:  
-Are there a bunch of other truckers that that that know you real well?
+Are there a bunch of other truckers that know you real well?
 
 [00:10:47] Keith:  
-Well, yeah, I've done a lot of things in North America, in England, in South Africa. I write trucking related articles for the industry, and I
+Well, yeah, I've done a lot of things in North America, in England, in South Africa. I write trucking related articles for the industry, and I-
 
 [00:10:58] Art Bell:  
 I see.
 
 [00:10:59] Keith:  
-So yeah, that hasn't been the interesting part. The interesting part is one of the local news channels that's trying to make me look like a kook or something. It seems like
+So yeah, that hasn't been the interesting part. The interesting part is one of the local news channels that's trying to make me look like a kook or something. It seems like-
 
 [00:11:08] Art Bell:  
 Over these photographs?
 
 [00:11:10] Keith:  
-Yeah, they took them and put them on the news, and
+Yeah, they took them and put them on the news, and-
 
 [00:11:13] Art Bell:  
 Oh, they did.
@@ -317,7 +317,7 @@ No, they did not. They did not talk to me, Keith. As a matter of fact, I didn't 
 Right. Well, I, you know, that was on Thursday, Friday. When I got home, I checked my email. Just have it every day, and that was one of the first things from this news channel.
 
 [00:12:30] Art Bell:  
-Well, listen, my friend. Thank you again for coming on the air. And nobody's chuckling here, but we are very interested because I think that was something very special. I don't know what it was, but
+Well, listen, my friend. Thank you again for coming on the air. And nobody's chuckling here, but we are very interested because I think that was something very special. I don't know what it was, but-
 
 [00:12:41] Keith:  
 Me too.
@@ -407,7 +407,7 @@ Oh, no kidding. Boy, you really have had quite a career. All right. Well, anyway
 Right.
 
 [00:15:52] Art Bell:  
-And you said that was not all that bad. An analogy that that is the way it looked. Now, now, the late news tonight is the people, in Baltimore and Washington and Philadelphia, and even New York, are going to pretty much escape what we thought was going to be something horrible. But not the people north of that.
+And you said that was not all that bad an analogy. That is the way it looked. Now, now, the late news tonight is the people, in Baltimore and Washington and Philadelphia, and even New York, are going to pretty much escape what we thought was going to be something horrible. But not the people north of that.
 
 [00:16:12] Stephen M. Sambol:  
 Right. And there is the possibility even of some blizzard conditions occurring from say East Central New York State across into the Berkshires of Massachusetts, and even down into interior Connecticut, and then spreading across portions of Vermont, New Hampshire.
@@ -434,7 +434,7 @@ See, and now that is, in a sense, the storm actually moving backwards. But I als
 That really is weird. I mean, almost all weather goes west to east.
 
 [00:17:40] Stephen M. Sambol:  
-Yeah, and this is a wild one. And now, if you think of that oval that we've got that that extends across eastern Quebec to say Ontario, and now if we start to rotate it, we'll rotate it counterclockwise.
+Yeah, and this is a wild one. And now, if you think of that oval that we've got that extends across eastern Quebec to say Ontario, and now if we start to rotate it, we'll rotate it counterclockwise.
 
 [00:18:01] Art Bell:  
 All right.
@@ -467,13 +467,13 @@ Then we've got a big storm on the west coast as well.
 Mm.
 
 [00:19:24] Art Bell:  
-Flooding, all that sort of thing. Right. Do you think that something unusual is is occurring with our weather?
+Flooding, all that sort of thing. Right. Do you think that something unusual is occurring with our weather?
 
 [00:19:32] Stephen M. Sambol:  
 I think the weather is getting more severe and more volatile.
 
 [00:19:38] Art Bell:  
-If you had to take a shot at why that is, why do you think that might be? Why is it becoming more volatile? I mean, to me, that's obvious. Of course, it is becoming more volatile, but why? What what's changing?
+If you had to take a shot at why that is, why do you think that might be? Why is it becoming more volatile? I mean, to me, that's obvious. Of course, it is becoming more volatile, but why? What's changing?
 
 [00:19:50] Stephen M. Sambol:  
 Well, part of it, I now, without being able to talk to the point as well as I would like to, I would say that once you start warming up the water, then you juxtapose what used to be cool water, let's say, and now it becomes warm water.
@@ -494,7 +494,7 @@ Yeah.
 All right. Hold on a moment. We'll be right back to you. I'm Art Bell. This is Coast to Coast AM. Good morning. We're going to talk a little more about the weather. The weather happening right now. If you're in New England, I don't have to tell you about it, do I?
 
 [00:21:43] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [00:22:25] Art Bell:  
 Good morning, everybody. This is one ride we're all on together once again. Stephen M. Sambol. He is a certified consulting meteorologist, certified by the American Meteorological Society in 1987. Stephen, welcome back.
@@ -542,7 +542,7 @@ We have not escaped. That's an understatement. I am now standing in horizontal b
 You're outside right now.
 
 [00:24:34] Caller 1 (Jeff):  
-Yes, I am. I am outside, and it just looks really grim. And the gusts have, at times, been 30, and they're talking up to 60 mile an hour gusts, which is pretty heavy gusts when you consider all the snow that's going to pile up on the trees and the branches.
+Yes, I am. I am outside, and it just looks really grim. And the gusts have, at times, been 30, and they're talking up to 60-mile-an-hour gusts, which is pretty heavy gusts when you consider all the snow that's going to pile up on the trees and the branches.
 
 [00:24:49] Art Bell:  
 And you're already getting drifting snow.
@@ -677,31 +677,31 @@ Yes, sir.
 And I saw it as plain as day, and was a real smoke ring, and it emanated from the Chevron refinery.
 
 [00:36:53] Art Bell:  
-It
+It did?
 
 [00:36:54] Caller 2 (John):  
-Did. It did.
+It did.
 
 [00:36:55] Art Bell:  
 What time and day did that occur?
 
 [00:36:57] Caller 2 (John):  
-About eleven or so.
+About 11 or so.
 
 [00:37:00] Art Bell:  
 Ah, what day?
 
 [00:37:02] Caller 2 (John):  
-March first.
+March 1st.
 
 [00:37:04] Art Bell:  
-Eleven or so on March first, huh?
+11 or so on March 1st, huh?
 
 [00:37:07] Caller 2 (John):  
 Yep.
 
 [00:37:07] Art Bell:  
-11 a.m. March first. And just one belch of a smoke ring, and then nothing else.
+11 a.m. March 1st. And just one belch of a smoke ring, and then nothing else.
 
 [00:37:15] Caller 2 (John):  
 That was it.
@@ -725,7 +725,7 @@ Well, that is a doggedest thing, especially considering that it was two days lat
 Well, my golly. I saw it with my own eyes, and every once in a while, the refineries they let go a big belch of flame, and I saw this smoke ring coming up from it.
 
 [00:38:12] Art Bell:  
-All right, sir. I appreciate the call. Now, actually, it could have been because it was three one. It was taken three three that it was sent to me. Actually, the second email was sent to me on three three. The first one on three one. So he says it came from a smokestack. Interesting. You'd think that that a smoke. I just don't see how that could be. Now you take a look at the photographs yourself, and remember that our trucker friend said that Keith said that the smoke ring was visible as he saw it and took photographs of it while he was driving for a long time. That would put the smoke ring at a very high altitude, wouldn't it? And I just don't see how something could come out of a smokestack and retain that kind of solidity to get to that altitude, unless there were some really bizarre weather conditions. Wildcard line, you're on the air. Hi.
+All right, sir. I appreciate the call. Now, actually, it could have been because it was 3/1 it was taken, 3/3 that it was sent to me. Actually, the second email was sent to me on 3/3. The first one on 3/1. So he says it came from a smokestack. Interesting. You'd think that a smoke- I just don't see how that could be. Now you take a look at the photographs yourself, and remember that our trucker friend said that Keith said that the smoke ring was visible as he saw it and took photographs of it while he was driving for a long time. That would put the smoke ring at a very high altitude, wouldn't it? And I just don't see how something could come out of a smokestack and retain that kind of solidity to get to that altitude, unless there were some really bizarre weather conditions. Wildcard line, you're on the air. Hi.
 
 [00:39:11] Caller 3:  
 Hey, calling in response to what you're talking about with children and violence.
@@ -782,7 +782,7 @@ All right.
 All right. Thank you very much for the call and take care. That's one of the things that we're going to explore with Kathleen Keating. Is there a real external evil in the world? I have a feeling the answer that is yes. I believe the answer is yes. But we'll get her take on it and much more. I'm Art Bell from the High Desert, the soggy High Desert where it ought not be raining but is. This is Coast to Coast AM.
 
 [00:42:43] Ross Mitchell:  
-Take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:43:19] Art Bell:  
 Welcome to the nighttime, everybody. I am Art Bell. Coming up shortly is Kathleen Keating, who is an investigative journalist who's been investigating the end time scenario for the better part of a decade, her book *The Final Warning* has been surrounded by anomalous activity and a lot of controversy. Kathleen publishes a monthly newsletter, keeping people updated on the latest developments in the precarious end times. She is continuing her research and writing a follow-up to *The Final Warning*, which is going to be called *The Gates of Hell*. In a moment, Kathleen Keating. Kathleen Keating also was a confidante of the late Father Malachi Martin, who was a very good friend of mine as well. Kathleen Keating, welcome to the program.
@@ -803,22 +803,22 @@ Your phone has a little hum in it.
 That hum has been with me so long. I think I'm going to have to pay child support. It's terrible.
 
 [00:44:24] Art Bell:  
-All right, we've got a lot to talk about. Uh huh. The first thing I think that we ought to cover is there were a number of people, Kathleen, who ordered your book, and I've had emails from some of them, and they still have not received your book. So I guess what we ought to do is tell the book story. You're aware there are people out there who have not yet received it.
+All right, we've got a lot to talk about. Uh huh. The first thing I think that we ought to cover is there were a number of people, Kathleen, who ordered your book, and I've had emails from some of them, and they still have not received your book. So I guess what we ought to do is tell the book story. You're aware there are people out there who have not yet received it?
 
 [00:44:43] Kathleen A. Keating:  
 I am, and we are doing everything we can to make sure that they get a book. I've taken.
 
 [00:44:47] Art Bell:  
-Do the wild thing at 775-727-1295
+Do the wild thing at 775-727-1295.
 
 [00:44:53] Kathleen A. Keating:  
 To get the books to the customers. It's really grieved me because it's been a horrible year. These poor people.
 
 [00:44:58] Art Bell:  
-I'll say okay. So in other words, put another way, for some reason you have separated your relationship with the
+I'll say okay. So in other words, put another way, for some reason you have separated your relationship with the-
 
 [00:45:04] Kathleen A. Keating:  
-Right. They we were in breach of contract because they couldn't fulfill their shipping.
+Right. They- we were in breach of contract because they couldn't fulfill their shipping.
 
 [00:45:08] Art Bell:  
 Okay, so that held up the book for how long?
@@ -839,16 +839,16 @@ Is that all right?
 You bet.
 
 [00:45:29] Art Bell:  
-All right, this is written to one of your customers, somebody who bought your book, and it's an official letter from UPS. It says, " Dear customer, on behalf of United Parcel Service Canada Limited, please accept our sincere apologies for the problems you have experienced during the delivery of a novel called *The Final Warning* by Kathleen A. Keating, I want to assure you that the fault in making timely delivery was entirely that of UPS and not Picasso Publications Inc. or Premiere Radio Network. As a result, we wanted you to know that UPS takes full responsibility for this error and has taken measures to ensure that this does not happen again. We value the trust that you place in UPS and look forward to the opportunity to serve you again. And signed by a Vice President of Legal and Public Affairs for United Parcel Service. Now, that's an amazing letter. What happened when your book got to UPS?
+All right, this is written to one of your customers, somebody who bought your book, and it's an official letter from UPS. It says, "Dear customer, on behalf of United Parcel Service Canada Limited, please accept our sincere apologies for the problems you have experienced during the delivery of a novel called *The Final Warning* by Kathleen A. Keating. I want to assure you that the fault in making timely delivery was entirely that of UPS and not Picasso Publications Inc. or Premiere Radio Network. As a result, we wanted you to know that UPS takes full responsibility for this error and has taken measures to ensure that this does not happen again. We value the trust that you place in UPS and look forward to the opportunity to serve you again." And signed by a Vice President of Legal and Public Affairs for United Parcel Service. Now, that's an amazing letter. What happened when your book got to UPS?
 
 [00:46:27] Kathleen A. Keating:  
-They were getting ready to ship the books. They had a book distributor here in the U.S. and all of the orders from your show went to New York, except for one box that had ten thousand invoices in it.
+They were getting ready to ship the books. They had a book distributor here in the U.S. and all of the orders from your show went to New York, except for one box that had 10,000 invoices in it.
 
 [00:46:38] Art Bell:  
-Ten thousand.
+10,000.
 
 [00:46:39] Kathleen A. Keating:  
-Ten thousand invoices, and that box stayed missing for four to five months, sitting in a supervisor's office somewhere in one of the UPS terminals.
+10,000 invoices, and that box stayed missing for four to five months, sitting in a supervisor's office somewhere in one of the UPS terminals.
 
 [00:46:49] Art Bell:  
 Oh my God.
@@ -860,7 +860,7 @@ And when they finally found it, and I think it was September or almost October, 
 All right. Now, for those who do not have their books and wish to tell you they don't have them, how do they get hold of you? Is there an email address?
 
 [00:47:39] Kathleen A. Keating:  
-They're sure as they can email me at `kathleen@kathleenkeating.com`. That's K-E-A-T-I-N-G, `kathleen@kathleenkeating.com`, or they can write to me in care of Post Office Box 352, Ainsworth, Nebraska, A-I-N-S-W-O-R-T-H, Ainsworth, Nebraska 69210, and I'll be happy to take your complaint through the attorney into Picasso to make sure you got your book. We have had some results with this, Art. We've gotten people their books just by sheer persistence. I've even gone to the point of buying books off of `Amazon.com`, trying to fill orders myself, but I just don't have the money to do that.
+They're sure as they can email me at `kathleen@kathleenkeating.com`. That's K-E-A-T-I-N-G, `kathleen@kathleenkeating.com`, or they can write to me in care of Post Office Box 352, Ainsworth, Nebraska, A-I-N-S-W-O-R-T-H, Ainsworth, Nebraska 69210, and I'll be happy to take your complaint through the attorney and to Picasso to make sure you got your book. We have had some results with this, Art. We've gotten people their books just by sheer persistence. I've even gone to the point of buying books off of `amazon.com`, trying to fill orders myself, but I just don't have the money to do that.
 
 [00:48:21] Art Bell:  
 Wow.
@@ -869,7 +869,7 @@ Wow.
 Picasso isn't paying me either, so it's just it's been a horrible experience. And I apologize to everybody that ordered a book that didn't get it, or anybody that had to wait for it.
 
 [00:48:33] Art Bell:  
-Well, other things have happened. I just read the big terrestrial happening. I mean, ten thousand invoices, poof.
+Well, other things have happened. I just read the big terrestrial happening. I mean, 10,000 invoices, poof.
 
 [00:48:40] Kathleen A. Keating:  
 Yeah, poof.
@@ -914,10 +914,10 @@ We're going in right to the utter brink of Armageddon. We're going headlong into
 Guillotines.
 
 [00:51:14] Kathleen A. Keating:  
-Guillotines. And it's
+Guillotines. And it's not something they're going to-
 
 [00:51:15] Art Bell:  
-Not something they're going to. They're going to lop our heads off.
+They're going to lop our heads off?
 
 [00:51:18] Kathleen A. Keating:  
 Well, just as the Bible said that the believers will lose their heads, and it's closer than anybody dares imagine.
@@ -947,7 +947,7 @@ Yes, I know. I was that close as well. Without being able to say everything that
 No, what they released last June was a lie, an outright lie. The document that they released was too long for Sister Lucy to have released it. We know that it was on one piece of paper. It didn't contain any of the specifics regarding the third secret, as far as the chastisements that the earth would see, it made us think that the pope being shot was the fulfillment of the prophecy, when nothing could be further from the truth. It was filled with misconceptions. I was notified by a Vatican intelligence officer before they released that secret exactly that they would be releasing a bunch of gobbledygook that was meant to mislead and to mollycoddle people into thinking that we passed the bulwark, it's not going to hit us, we're not doomed as we think we are. And I'll be darned if that document that was released wasn't word for word what the intelligence officer told me.
 
 [00:53:53] Art Bell:  
-But that would mean that the Vatican told us a boldface lie.
+But that would mean that the Vatican told us a bold-faced lie.
 
 [00:53:58] Kathleen A. Keating:  
 Not all of the Vatican, and I don't hold the Holy Father accountable for that, but there are people in the Vatican, as you well know, if you've spoken to Malachi about that, that people are doing some strange things there and manipulating information.
@@ -983,13 +983,13 @@ And is all this leading to something, to some crescendo, or is it just a long pe
 Well, we are every day, aren't we? I mean, we're seeing the shootings occurring in schools, and some psychologists are even calling it Manchurian Candidate kids, that they seem to just go off at opportune moments. We've got the earthquake in Seattle. I was fascinated to find that in the Bible code. It even had 6.8 on there, and I think we're just going to see. One prophecy is that we're going to see mountains split to the ground and just disappear. If you think of the United States, we're going to be split in half. We're going to be invaded by the Chinese and Russians. They're working together. Just horrible things. Are the heads of Americans will be on the light pole.
 
 [00:57:47] Art Bell:  
-Somebody sent the following: I read *The Final Warning*. It was enjoyable and informative. I'm sure you cannot read God's mind, but why do you suppose the first five books of the Bible are in secret code for only a select few? Those who can afford special decoder software from your website to interpret them, when all the rest of the Bible is readily available for all of us to understand. Why is the why are the first five books encoded?
+Somebody sent the following: I read *The Final Warning*. It was enjoyable and informative. I'm sure you cannot read God's mind, but why do you suppose the first five books of the Bible are in secret code for only a select few? Those who can afford special decoder software from your website to interpret them, when all the rest of the Bible is readily available for all of us to understand. Why is the- why are the first five books encoded?
 
 [00:58:18] Kathleen A. Keating:  
-Well, I think that was the book that that Daniel talked about that would be closed until the end of until the end days, and I think that's through the advent of computers and so forth. We're seeing that book opened, and I think that's to prove the mind of God how great it is. Because we're going to be hearing that God didn't create us; we were dropped here. You know, there are other alien beings that deposited us here as an experiment.
+Well, I think that was the book that Daniel talked about that would be closed until the end of until the end days, and I think that's through the advent of computers and so forth. We're seeing that book opened, and I think that's to prove the mind of God how great it is. Because we're going to be hearing that God didn't create us; we were dropped here. You know, there are other alien beings that deposited us here as an experiment.
 
 [00:58:45] Art Bell:  
-Oh, that's been going on with Zecharia Sitchin and many others for a very long time, Kathleen. Sure, and
+Oh, that's been going on with Zecharia Sitchin and many others for a very long time, Kathleen. Sure, and-
 
 [00:58:51] Kathleen A. Keating:  
 They're going to try through this deception to debunk the creation theory and to debunk God. And I think that when you look at the Bible code, yes, the software is expensive, and it's really too bad because I wish it were public domain. Because what is in that Bible code is just-it's not like a Ouija board that you can predict the future, but it certainly has the overwhelming evidence of a God that's so great and so beyond our imagining that you know there's just no doubt that He exists.
@@ -1001,25 +1001,25 @@ Have you ever wondered, Kathleen? What if you're wrong? What if the Zecharia Sit
 They do, don't they? Yes. And a lot of them, you start to listen to it, and it seems to make sense. But in the final analysis, it won't hold up. Just like anything else, it's going to look good for a while. But in my heart of hearts, and I know in Father Martin's heart, we knew. You just know that it isn't going to be what they say it is.
 
 [01:00:05] Art Bell:  
-Ah, or what about was in other words that our beginnings are not as described in the Bible, that Genesis is not the way it all began, that that evolution is in fact a scientific reality.
+Ah, or what about was in other words that our beginnings are not as described in the Bible, that Genesis is not the way it all began, that evolution is in fact a scientific reality.
 
 [01:00:21] Kathleen A. Keating:  
-Mm-hmm. I you know I think if that happens or if that comes about and people accept that I think they will readily lose their minds within a short period of time because I think God is the glue
+Mm-hmm. I you know I think if that happens or if that comes about and people accept that I think they will readily lose their minds within a short period of time because I think God is the glue-
 
 [01:00:32] Art Bell:  
-That holds everything together
+That holds everything together.
 
 [01:00:33] Kathleen A. Keating:  
 That holds us together and when you remove him as we're finding out in this country when you remove him from schools and the courts we're going to suffer for it and I think that our minds will not be able to fathom the fact that he isn't there. I think we know he is in our souls. I think we're imprinted with that, and I think that when this deception comes on, it's just going to make a lot of crazy people.
 
 [01:00:57] Art Bell:  
-Well, a lot of people say that wars, so many wars, so many killings are done in God's name. Those people are right. There are a lot of people that have died in wars fought
+Well, a lot of people say that wars, so many wars, so many killings are done in God's name. Those people are right. There are a lot of people that have died in wars fought-
 
 [01:01:07] Kathleen A. Keating:  
 Absolutely.
 
 [01:01:08] Art Bell:  
-Fought with God's name and
+Fought with God's name and-
 
 [01:01:09] Kathleen A. Keating:  
 Absolutely.
@@ -1046,7 +1046,7 @@ Right.
 Now, I ask myself whether there really is an evil, an honest to goodness external evil force, as we think of the devil or Lucifer or I don't know whatever name you want to attach to it, a real external evil force. You believe there is, don't you?
 
 [01:02:18] Kathleen A. Keating:  
-Absolutely, I have experienced it, and I know it's there. I know it's real. I know people who else they've had it up close and personal. Father Martin certainly had it.
+Absolutely, I have experienced it, and I know it's there. I know it's real. I know people who've had it up close and personal. Father Martin certainly had it.
 
 [01:02:29] Art Bell:  
 Yes, Father Martin saw it. Oh yeah. Father Martin did exorcisms and dealt directly with it. And there was one instance in your life when you too dealt directly with it, wasn't there?
@@ -1094,7 +1094,7 @@ Absolutely.
 That's a new concept for me. Laws in hell. You think of hell as kind of anarchy, I guess, chaos.
 
 [01:06:53] Kathleen A. Keating:  
-It is, but it's control to the point that people are asked to perform certain duties on demand. Certain things have to be done on demand. They have laws, and there are definite rulers down there.
+It is, but it's controlled to the point that people are asked to perform certain duties on demand. Certain things have to be done on demand. They have laws, and there are definite rulers down there.
 
 [01:07:06] Art Bell:  
 It figures.
@@ -1112,7 +1112,7 @@ Right.
 And what happened?
 
 [01:07:20] Kathleen A. Keating:  
-Well, I had been doing some research as to the Antichrist and his identity, and I ended up-I don't know why-I suppose stupidity-calling his organization and doing
+Well, I had been doing some research as to the Antichrist and his identity, and I ended up-I don't know why-I suppose stupidity-calling his organization and doing-
 
 [01:07:33] Art Bell:  
 Wait, wait a minute, oh, listen, his organization?
@@ -1142,7 +1142,7 @@ Yes, he even has a whole program dedicated to him by the UN, and now the Dalai L
 What?
 
 [01:07:58] Kathleen A. Keating:  
-And he is helping people in third world countries, helping them with money and buildings and so forth, especially down in El Salvador after the earthquake. He's ever you know he's got these people all over the world, and the UN is helping because they know the plans. They know that that he is their Messiah.
+And he is helping people in third world countries, helping them with money and buildings and so forth, especially down in El Salvador after the earthquake. He's ever you know he's got these people all over the world, and the UN is helping because they know the plans. They know that he is their Messiah.
 
 [01:08:17] Art Bell:  
 Why? Why would whoa? Why would the UN want to assist the devil in any way?
@@ -1154,7 +1154,7 @@ They don't think he's the devil, Art. They think he's the return, the Messiah, t
 So, from what you're telling me now, the Antichrist must be alive on Earth.
 
 [01:08:36] Kathleen A. Keating:  
-He is, and I saw him. And
+He is, and I saw him. And-
 
 [01:08:39] Art Bell:  
 I think it would be okay. Let's go ahead and finish that story, and then we'll backtrack. Okay, because I've got some questions.
@@ -1184,7 +1184,7 @@ Yeah, and in Western Nebraska, that looks really odd.
 Way out of place.
 
 [01:09:59] Kathleen A. Keating:  
-Way out of place. And there he was, and he was about six feet, six two, trim, and a good-looking guy. And he said hi. And.
+Way out of place. And there he was, and he was about six feet, 6′2″, trim, and a good-looking guy. And he said hi. And.
 
 [01:10:14] Art Bell:  
 He said what? Hi there.
@@ -1196,7 +1196,7 @@ Yeah, he said hi, and I didn't say a word. I kind of closed the door because I t
 Nothing.
 
 [01:10:46] Kathleen A. Keating:  
-Nothing. And you couldn't silence this dog if you tried normally. And he kept walking back and forth, looking at me. And I looked at him, and I really didn't want to make eye contact because I'd been warned that that he has very hypnotic skills. And I didn't say anything, and I didn't say anything, and he just walked back and forth. And when I didn't say anything, finally he walked off into thin air.
+Nothing. And you couldn't silence this dog if you tried normally. And he kept walking back and forth, looking at me. And I looked at him, and I really didn't want to make eye contact because I'd been warned that he has very hypnotic skills. And I didn't say anything, and I didn't say anything, and he just walked back and forth. And when I didn't say anything, finally he walked off into thin air.
 
 [01:11:11] Art Bell:  
 You saw that with your own eyes.
@@ -1229,19 +1229,19 @@ Well, all right. Now let's back up a little bit. You said you called the Antichr
 Well, I called him in the United States.
 
 [01:12:43] Art Bell:  
-In the United States,
+In the United States?
 
 [01:12:44] Kathleen A. Keating:  
-He's everywhere.
+He's everywhere. He lives in Europe.
 
 [01:12:44] Art Bell:  
-He lives in like 1-800-FOR-EVIL or what?
+Is it like 1-800-FOR-EVIL or what?
 
 [01:12:47] Kathleen A. Keating:  
-Well, I could tell you.
+Well, I could tell you what it is.
 
 [01:12:48] Art Bell:  
-No, no, no! Don't give me the. Maybe you better not. You could tell me, huh?
+No, no, no! Don't give me the- maybe you better not. You could tell me, huh?
 
 [01:12:53] Kathleen A. Keating:  
 Well, I could tell you. Well, I think a lot of people know. I mean, I've certainly gotten emails since your show when I released his name, probably midsummer.
@@ -1256,7 +1256,7 @@ And you may not want to go there.
 I may go there, but I want to talk to you privately because I don't blame you. Oh God! I don't blame you. So there's actually a phone number for the Antichrist's organization.
 
 [01:13:13] Kathleen A. Keating:  
-Yeah, several of them. I mean, they're all over.
+Yeah, several of them. I mean, they're all over the world.
 
 [01:13:15] Art Bell:  
 Okay, then let's try this avenue of attack. Why would you have left your phone number with them?
@@ -1316,7 +1316,7 @@ I was going financially under, and it was this wonderful. How would you like to 
 Really?
 
 [01:15:25] Kathleen A. Keating:  
-Yeah. And I had it on more than one occasion, and it was oh brother, you know. And it looks tempting because they don't come at you as being perhaps part of that organization. They come at you as being very Christian people, so to speak, that want to help you out. That you know you're doing a good thing to them. What they
+Yeah. And I had it on more than one occasion, and it was oh brother, you know. And it looks tempting because they don't come at you as being perhaps part of that organization. They come at you as being very Christian people, so to speak, that want to help you out. That you know you're doing a good thing to them. What they-
 
 [01:15:44] Art Bell:  
 Well, how do you discern?
@@ -1376,7 +1376,7 @@ Absolutely, and you know why they go for ego. And when you start seeing our lead
 Well, I'm not sure everything they do is right, but most of what they do is successful.
 
 [01:19:08] Kathleen A. Keating:  
-Well, it will be on Earth for them
+Well, it will be on Earth for them-
 
 [01:19:09] Art Bell:  
 Personally.
@@ -1412,7 +1412,7 @@ The devil uses everyday people like 15-year-old boys to carry out certain tasks 
 So, the devil then will lie and lie and lie to get to his end, whatever you want to call it, his end.
 
 [01:22:25] Kathleen A. Keating:  
-The devil's 90 percent truth and 10 percent lie, and that's where they get you. Because a lot of people, you know, we use the rationale. Well, if they're right about this, they've got to be right about that. You know, they're telling the truth here; they must be telling the truth there. But it's that 10 percent that'll get you every time.
+The devil's 90% truth and 10% lie, and that's where they get you. Because a lot of people, you know, we use the rationale. Well, if they're right about this, they've got to be right about that. You know, they're telling the truth here; they must be telling the truth there. But it's that 10% that'll get you every time.
 
 [01:22:41] Art Bell:  
 So, in other words, most of the lies that are really good lies have some little kernel of basis in truth.
@@ -1430,10 +1430,10 @@ It is.
 Okay. All right, Kathleen, hold on. We're at the top of the hour. Kathleen Keating is my guest. We're talking about the final days. I'm Art Bell, and this is Coast to Coast AM.
 
 [01:23:59] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:24:43] Art Bell:  
-Good morning. Want to take a ride in a shiny new car? Want to improve your life? Sign right here, right by the X there. It's something that we'll take later. Nothing that you have to make payment on right now. But your life will improve. Things will get much better. You'll be a big success. Just sign right here. It's so easy. What do you have to lose? Kathleen Keating is my guest. By the way, everybody, I told you that we would have an open line segment Friday. I lied. Actually, I've been summoned to a convention, and I'm not going to be here Friday. Ian Punnett will be filling in for me on Friday only, Friday night, Saturday morning, and I'm not exactly sure who he's going to have on just yet, but that will be apparent on the website shortly. I'm going to a Radio and Records talk radio convention in California, and there I will have a one-on-one with Matt Drudge, none other than Matt Drudge. That should be really, really interesting. So, I'm going to split for California for a very short time, and you'll have Ian Punnett here Friday night, Saturday morning. Therefore, I will schedule open line segments. I will find time if I have to do rescheduling. I guarantee you, we will get open line segments in the most, the single most requested open line segment. By the way, remember I suggested last week that you tell me what you would like. Well, leading the pack by far is the Antichrist line. A second to that would be time travelers, but for some reason there is a great fascination with the Antichrist and those who may be working with or for him. And Kathleen, you're back on the air again. I'm going to choose. I think not to air the organization, the name of the organization, nor the name of the Antichrist. However, it is both. I guess are on your website.
+Good morning. Want to take a ride in a shiny new car? Want to improve your life? Sign right here, right by the X there. It's something that we'll take later. Nothing that you have to make payment on right now. But your life will improve. Things will get much better. You'll be a big success. Just sign right here. It's so easy. What do you have to lose? Kathleen Keating is my guest, and we'll get back to her in a moment. By the way, everybody, I told you that we would have an open line segment Friday. I lied. Actually, I've been summoned to a convention, and I'm not going to be here Friday. Ian Punnett will be filling in for me on Friday only, Friday night, Saturday morning, and I'm not exactly sure who he's going to have on just yet, but that will be apparent on the website shortly. I'm going to a Radio and Records talk radio convention in California, and there I will have a one-on-one with Matt Drudge, none other than Matt Drudge. That should be really, really interesting. So, I'm going to split for California for a very short time, and you'll have Ian Punnett here Friday night, Saturday morning. Therefore, I will schedule open line segments. I will find time if I have to do rescheduling. I guarantee you, we will get open line segments in the most, the single most requested open line segment. By the way, remember I suggested last week that you tell me what you would like. Well, leading the pack by far is the Antichrist line. A second to that would be time travelers, but for some reason there is a great fascination with the Antichrist and those who may be working with or for him. And Kathleen, you're back on the air again. I'm going to choose. I think not to air the organization, the name of the organization, nor the name of the Antichrist. However, it is both. I guess are on your website.
 
 [01:26:49] Kathleen A. Keating:  
 Yes, all the information is there. Although the website went down about an hour ago.
@@ -1490,7 +1490,7 @@ Well, first of all, God dictated the Bible to Moses, letter by letter, with abso
 Yes.
 
 [01:29:11] Kathleen A. Keating:  
-He came up in the Bible code, and I've got it up on the website if it ever comes back up, and he's listed there as vice president with his wife Lynn. His her name is there. Heart is listed. Power, the UN apparently, upheaval and war, and just fascinating things. Now there are five paths for every person in the Bible code. You know we have free will, so whatever we choose to do with our lives is is reflected in the code.
+He came up in the Bible code, and I've got it up on the website if it ever comes back up, and he's listed there as vice president with his wife Lynn. His her name is there. Heart is listed. Power, the UN apparently, upheaval and war, and just fascinating things. Now there are five paths for every person in the Bible code. You know we have free will, so whatever we choose to do with our lives is reflected in the code.
 
 [01:29:42] Art Bell:  
 Again, people would ask, why would God encode anything? Why not just let it be plain words, easy to understand for all?
@@ -1502,10 +1502,10 @@ Because I think it would impinge on free will. I think that if we knew our futur
 Again, why then put it in there at all? Why would God put it in any form, including an encoded manner?
 
 [01:30:11] Kathleen A. Keating:  
-In our time, I believe that lies are so prevalent that the truth will be a scarce commodity. It already is becoming that, and I think that the code certainly gives us the fact. I mean, it mentions that God is truth. It gives us a foundation that He's real, that He cares about us, that that people that you know, Aunt Sally is listed in the Bible code. Not everyone's in there, but a lot of events are, and things that that couldn't possibly been known other than in the mind of God. And I think that we're going to need that badly to know that he's real.
+In our time, I believe that lies are so prevalent that the truth will be a scarce commodity. It already is becoming that, and I think that the code certainly gives us the fact. I mean, it mentions that God is truth. It gives us a foundation that He's real, that He cares about us, that that people that you know, Aunt Sally is listed in the Bible code. Not everyone's in there, but a lot of events are, and things that couldn't possibly been known other than in the mind of God. And I think that we're going to need that badly to know that he's real.
 
 [01:30:46] Art Bell:  
-How are you able to validate that the software that breaks down the truth, or the message behind the message, is is valid?
+How are you able to validate that the software that breaks down the truth, or the message behind the message, is valid?
 
 [01:30:57] Kathleen A. Keating:  
 Well, through trial and error, and I think that you can confirm it with rabbis who, of course, know the Hebrew backwards and forwards, that they can find the code if they know where to look, that they can find those letters and how it relates from Hebrew into English, and I think that you can find certain particular subject matters. I mean, like the Kursk was mentioned, the USS Cole was mentioned, things that you know how many people were died on the ship, things like that that we couldn't possibly plug in. It's just concrete right there,
@@ -1526,7 +1526,7 @@ Well, it is, and you look at Dick Cheney. Dick and Cheney go together.
 Yes.
 
 [01:31:54] Kathleen A. Keating:  
-Heart goes across. It's all there. It's not like, well, okay, three chapters later in the Bible, we'll find another meaning, perhaps it relates to Dick Cheney or to the Antichrist for that matter, or George Bush. The Secret Service took the Bible code so seriously when people have discovered that that certain leaders might be assassinated. That they're starting to listen to it and starting to believe that maybe it has some real meaning.
+Heart goes across. It's all there. It's not like, well, okay, three chapters later in the Bible, we'll find another meaning, perhaps it relates to Dick Cheney or to the Antichrist for that matter, or George Bush. The Secret Service took the Bible code so seriously when people have discovered that certain leaders might be assassinated. That they're starting to listen to it and starting to believe that maybe it has some real meaning.
 
 [01:32:23] Art Bell:  
 All right. Do we know for sure that whether there's been an increase in America, in fact, in the world, really, but certainly in America and in the Western world, demonic activity, possession, that kind of thing, is really, really kept behind closed doors for the most part. Do we know whether demonic possession is on the increase in our country or in the world?
@@ -1607,7 +1607,7 @@ I have speculated for some time because of the amount of UFO sightings, the amou
 Wait.
 
 [01:36:42] Art Bell:  
-That the yeah that the veil, or the separation, between ourselves and what is on the other side, which you and I might agree or disagree on, is is breaking down or getting thinner.
+That the yeah that the veil, or the separation, between ourselves and what is on the other side, which you and I might agree or disagree on, is breaking down or getting thinner.
 
 [01:36:58] Kathleen A. Keating:  
 It's getting so thin that children are actually seeing through it. They have, I think, they're a little closer to God, and I think they have a little more ability. They're not shut down with all of the stuff in their lives. They have a very simple lifestyle, and children are seeing demons coming through the veil. They are seeing demonic entities in spaceships. They are seeing that there is a plot. Some kids are even brought into the plan. They know what's going to happen. They know we're going to be attacked or whatever is going to take place. You have to listen to children, you know, three and four years old that don't lie.
@@ -1625,7 +1625,7 @@ Oh yes,
 And to sell books, that isn't the intent. I think the truth has to be told, and we have to get it out there. And if it turns out that I'm right in a year or two, well, then so be it. You'll at least heard of it. I don't care what you think of me; it isn't important. But what is going to happen is what's going to happen to your family. If this doesn't come down the way you think it is, what are you going to do?
 
 [01:38:37] Art Bell:  
-You say here, prophecies predict that pictures will speak, and that that newborns will talk to their parents and encourage them to follow the Antichrist.
+You say here, prophecies predict that pictures will speak, and that newborns will talk to their parents and encourage them to follow the Antichrist.
 
 [01:38:48] Kathleen A. Keating:  
 Right. We're going to see startling miracles.
@@ -1640,7 +1640,7 @@ A lot of people have holy pictures of Jesus and Mary and saints on their walls.
 Yes.
 
 [01:39:00] Kathleen A. Keating:  
-They may even have a picture of Grandma and Grandpa, and those pictures will start to talk in the end times. Von Buseo, a prophet in the 15th century, mentioned that pictures would suddenly come alive, and especially like of Jesus and Mary, that you have to follow this Antichrist. I'm not the one. I came before him, but I'm not the one.
+They may even have a picture of Grandma and Grandpa, and those pictures will start to talk in the end times. Von Busto, a prophet in the 15th century, mentioned that pictures would suddenly come alive, and especially like of Jesus and Mary, that you have to follow this Antichrist. I'm not the one. I came before him, but I'm not the one.
 
 [01:39:20] Art Bell:  
 Kathleen, if I had a picture of Christ on my wall,
@@ -1676,7 +1676,7 @@ No, I would get the holy water out and pray to God that it was the Lord. And tha
 But I mean, isn't that like Moses saying, "Ah, baloney!" and stomping out the burning bush?
 
 [01:41:14] Kathleen A. Keating:  
-I think he was so moved he couldn't. He
+I think he was so moved he couldn't. He-
 
 [01:41:16] Art Bell:  
 I guess I'm saying, what if it is God?
@@ -1688,7 +1688,7 @@ God would understand because he would tell you. I mean, there would be ways. He,
 It's good to know. Is the image? You say the image of the beast is being built. What do you mean by that?
 
 [01:41:42] Kathleen A. Keating:  
-There is a temple being built now in India that's going to be taller than the Empire or the Statue of Liberty, and it's going to be about 500 feet. It's going to be a Buddha that almost fits the description in the Book of Revelation to the point that there's no doubt that this is going to be the genuine article to be worshipped by the year 2005. A UK firm is is putting it together. It's going to be so massive; it's going to house a temple and rooms and so forth. And they have to even construct it carefully because the metal almost kind of breathes with the atmosphere.
+There is a temple being built now in India that's going to be taller than the Empire or the Statue of Liberty, and it's going to be about 500 feet. It's going to be a Buddha that almost fits the description in the Book of Revelation to the point that there's no doubt that this is going to be the genuine article to be worshipped by the year 2005. A UK firm is putting it together. It's going to be so massive; it's going to house a temple and rooms and so forth. And they have to even construct it carefully because the metal almost kind of breathes with the atmosphere.
 
 [01:42:21] Art Bell:  
 Holy smokes!
@@ -1730,10 +1730,10 @@ I think there is one true God, and I think that the Muslims do believe in that o
 And but that would be a chasm of difference that would doom them to eternal fire and damnation, wouldn't it?
 
 [01:43:28] Kathleen A. Keating:  
-I think it depends on the life they lead, Art. I think, if they're good people, that God judges them for what they are. If they don't know that Christ is the Savior, then I think that that doesn't isn't held against them.
+I think it depends on the life they lead, Art. I think, if they're good people, that God judges them for what they are. If they don't know that Christ is the Savior, then I think that that doesn't- isn't held against them.
 
 [01:43:43] Art Bell:  
-That's a pretty lenient compared to what Father Martin used to say. I used to ask him about this, and he was very stridently conservative in this area. And he
+That's a pretty lenient compared to what Father Martin used to say. I used to ask him about this, and he was very stridently conservative in this area. And he-
 
 [01:43:58] Kathleen A. Keating:  
 Well, I admit, Father Martin would say, if you do not believe in Jesus Christ, you're doomed.
@@ -1748,7 +1748,7 @@ Absolutely, and I believe that in many instances. I think if you've never heard 
 Gotcha. All right, Kathleen, hold on. We're already at the bottom of the hour. Time does fly. We'll do a little more then. Then we'll open the phone lines, and I'm sure there are many questions for you out there. I'm Art Bell, and this is Coast to Coast AM.
 
 [01:46:03] Ross Mitchell:  
-Take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295.
 
 [01:46:41] Art Bell:  
 And that's the ride we're on now. Back now to Kathleen Keating, and Kathleen, you're back on the air again.
@@ -1784,7 +1784,7 @@ Right. It's going to involve Syria and a couple other Arab states over there, an
 The Antichrist negotiates peace. Boy, it sure is an upside down world, isn't it?
 
 [01:48:11] Kathleen A. Keating:  
-It is, and I think the warning that's coming is is really going to change a lot of hearts of people that are too caught in the world. And I think when we mentioned that the Muslims don't believe in Jesus, I think that they're going to be told during that warning, as we all are, who the real Messiah is and what our position is with God at that moment if we should die. I mean, we're seeing earthquakes and monumental things happening, and your global superstorms are certainly coming to pass. And we could all go at any moment. And I think that that warning is going to be a true blessing.
+It is, and I think the warning that's coming is really going to change a lot of hearts of people that are too caught in the world. And I think when we mentioned that the Muslims don't believe in Jesus, I think that they're going to be told during that warning, as we all are, who the real Messiah is and what our position is with God at that moment if we should die. I mean, we're seeing earthquakes and monumental things happening, and your global superstorms are certainly coming to pass. And we could all go at any moment. And I think that that warning is going to be a true blessing.
 
 [01:48:42] Art Bell:  
 What does the Bible code say about Father Martin's death?
@@ -1796,13 +1796,13 @@ From what I saw, it looked like he may have been killed. Certainly, that backs u
 Where did you get the information about his being pushed?
 
 [01:49:05] Kathleen A. Keating:  
-There was a person talking about it that knew him and knew of the doctor, and that he had said something before he slipped into unconsciousness before surgery. He was in and out of consciousness, and
+There was a person talking about it that knew him and knew of the doctor, and that he had said something before he slipped into unconsciousness before surgery. He was in and out of consciousness, and-
 
 [01:49:18] Art Bell:  
 I had heard that, yes, but I had not heard that he had said something as incriminating as terrible as that.
 
 [01:49:27] Kathleen A. Keating:  
-Definitely, and it made a lot of people really sad about that because here he was, you know, fighting the good fight, coming back from a stroke, and doing rather well, and working on his book. And to say that he'd been pushed, and when he turned around, he couldn't see who it was. That that just a lot of people I know, his bodyguards were very upset that that happened.
+Definitely, and it made a lot of people really sad about that because here he was, you know, fighting the good fight, coming back from a stroke, and doing rather well, and working on his book. And to say that he'd been pushed, and when he turned around, he couldn't see who it was. That just a lot of people I know, his bodyguards were very upset that that happened.
 
 [01:49:48] Art Bell:  
 Well, I know this, Kathleen. I know that people who claimed to be as part of Father Martin's staff are split into two very separate, distinct camps. Were you aware of that?
@@ -1892,7 +1892,7 @@ Yes, and I think they're valid. We're getting a lot of intelligence from governm
 I've heard rumors about that.
 
 [01:53:02] Kathleen A. Keating:  
-Not a rumor. I we've done some investigation. Scott Gulbransen did a very detailed investigation and wrote about it at `StrategicJungle.com`. He had some eyewitnesses that he's known in law enforcement for years, who said that they saw the Chinese soldiers. They heard them speaking Chinese, and they were firing at them.
+Not a rumor. I we've done some investigation. Scott Gulbransen did a very detailed investigation and wrote about it at `strategicjungle.com`. He had some eyewitnesses that he's known in law enforcement for years, who said that they saw the Chinese soldiers. They heard them speaking Chinese, and they were firing at them.
 
 [01:53:24] Art Bell:  
 Of course, in the mainstream press, we have had reports of supposedly Mexicans or even the Mexican army firing on border patrol people.
@@ -1910,7 +1910,7 @@ Right, and the Chinese soldiers were dressed as Mexican army, and the intelligen
 People are going nuts with your website down.
 
 [01:54:22] Kathleen A. Keating:  
-I know it. They're doing everything they can. They I think 300,000 people hit it at once, literally. That's
+I know it. They're doing everything they can. They I think 300,000 people hit it at once, literally. That's-
 
 [01:54:28] Art Bell:  
 Yes. No, I understand, Kathleen. We have a very, very large pipe, a hundred megabit pipe, if you can believe that, for our website. But every other guest website we put up crashes because of the immediate load that slammed into it. So people will be able to get in there in the next few days. But during the program tonight, folks, you may not make it. Let's face facts. But up there is the name of the Antichrist and the organization that is forwarding the Antichrist, according to Kathleen. All right.
@@ -1979,13 +1979,7 @@ Oh, that would go a long way.
 I think that would be a first step for a lot of people to think that maybe they ought to get right with God. But that won't be the end of it, and as you and I well know, with what Father Martin intimated, that's just the beginning.
 
 [01:58:56] Art Bell:  
-Ah, yes. If we were to wake up and Manhattan was virtually gone, and
-
-[01:59:01] Kathleen A. Keating:  
-All the news, all the media stuff was taken out, we're going to have some problems.
-
-[01:59:07] Art Bell:  
-Gee, it'd be all. Was left would be CNN down in Atlanta.
+Ah, yes. If we were to wake up and Manhattan was virtually gone, and all the news, all the media stuff was taken out, we're going to have some problems. Gee, it'd be all that was left would be CNN down in Atlanta.
 
 [01:59:11] Kathleen A. Keating:  
 Yeah, and what if that goes? I doubt that it will. But I mean, what if it? You know, if we did lose communication, what if we had such a killer earthquake that they're anticipating that comes right down the middle of the country, that trucking is stopped, communication lines are down, the internet's gone? What would we do?
@@ -2009,7 +2003,7 @@ Apparently. All right, I would like to begin to take some calls. How about that?
 Sure.
 
 [01:59:51] Art Bell:  
-All right. Expect anything. I'm telling you. Oh, you bet. First time caller line. You're on the air with Kathleen Keating. Hello. Hi. Gee, you even have greater hum than Kathleen. Oh,
+All right. Expect anything. I'm telling you. Oh, you bet. First-time caller line. You're on the air with Kathleen Keating. Hello. Hi. Gee, you even have greater hum than Kathleen. Oh,
 
 [02:00:00] Caller 4 (Jonathan):  
 I'm sorry. I could switch the phone.
@@ -2051,7 +2045,7 @@ Yes, as a matter of fact, I do. I my question is if the Antichrist is basically 
 Why?
 
 [02:01:02] Caller 4 (Jonathan):  
-Well, yeah. Well, I mean, as far as I'm concerned, life is just kind of a short span in the greater picture, and I'm just kind of waiting for whatever's on the other side, whatever's next. And
+Well, yeah. Well, I mean, as far as I'm concerned, life is just kind of a short span in the greater picture, and I'm just kind of waiting for whatever's on the other side, whatever's next. And-
 
 [02:01:16] Art Bell:  
 So, you loosely believe it would be a bad idea to make a deal.
@@ -2063,7 +2057,7 @@ Oh, I actually avidly believe that it would be a bad idea to make a deal with th
 I mean,
 
 [02:01:28] Caller 4 (Jonathan):  
-If it's
+If it's-
 
 [02:01:28] Art Bell:  
 Well, you then explain your first statement. You said you're actively or avidly anti-Catholic. Why?
@@ -2087,13 +2081,13 @@ Well, a lot of people have that. I think that the one thing you know, we all eat
 Well, that's true. There are many things that now threaten our food supply, and so you see widespread hunger. And if somebody would come along and offer you a burger today for your soul on Tuesday,
 
 [02:02:50] Kathleen A. Keating:  
-More or less, that's how it's going to work. Although it probably won't be a burger. But
+More or less, that's how it's going to work. Although it probably won't be a burger. But-
 
 [02:02:54] Art Bell:  
 Well, yeah, I know I'm being silly, but you. Well,
 
 [02:02:56] Kathleen A. Keating:  
-No, I mean, I with the mad cow stuff being a problem, but
+No, I mean, I with the mad cow stuff being a problem, but-
 
 [02:03:00] Art Bell:  
 Oh, oh, that's right. Wouldn't be a soy burger,
@@ -2120,7 +2114,7 @@ Yes, sir.
 I have to sort of take issue with books by Michael Drosnin, like *The Bible Code*. Which, given the plight of the Jewish people, it's almost an insult that he would choose to speak to someone or anyone in such an ambiguous fashion. That's not a way a child can understand. I can't take that book seriously. And if you look for patterns, you'll find them. You'll find them everywhere. And if pictures of Jesus start talking to you, well, why would you have an idol up? For one thing, isn't that idolatrous? A picture of Jesus? We don't even know what Jesus looked like.
 
 [02:03:57] Kathleen A. Keating:  
-Well, we do know what Jesus looked like in the veil of Veronica, where his face was wiped before he was crucified, and that image is in the Vatican. So we do have some idea what he looks like. And
+Well, we do know what Jesus looked like in the veil of Veronica, where his face was wiped before he was crucified, and that image is in the Vatican. So we do have some idea what he looks like. And-
 
 [02:04:08] Caller 5:  
 Yeah, but we can't really take.
@@ -2153,7 +2147,7 @@ No, no. He passed away peacefully, as far as I was, I can tell.
 As far as you were told. All right. Thank you very much. We've got a break here at the top of the hour. I'm Art Bell, and this is Coast to Coast AM.
 
 [02:07:09] Ross Mitchell:  
-Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295, and to reach on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
+Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295, and to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [02:07:38] Art Bell:  
 Good morning, everybody. Kathleen Keating is my guest, and she has named the Antichrist. It's on her website, but her website is not up. She's also named the organization that represents the Antichrist, or I guess he represents them. No, actually, I guess they'd represent him, wouldn't they? At any rate, I'm not allowing her to name the Antichrist here on the air, nor that organization. However, that information is on her website, which went down like a lead balloon the moment we mentioned it. So, yes, you can attribute it to a lot of traffic, or okay, we're going to stay heavily on the phones now, and it's going to be pretty interesting. It's going to be obviously very, very controversial. Kathleen Keating is my guest. Kathleen, your book, Kathleen, is still available, is it not?
@@ -2165,13 +2159,13 @@ It is. We've got people standing by tonight during the show.
 Oh, you do?
 
 [02:08:37] Kathleen A. Keating:  
-Tonight and until nine o'clock tomorrow night, and then nine to nine every day.
+Tonight and until 9 o'clock tomorrow night, and then 9 to 9 every day.
 
 [02:08:41] Art Bell:  
 All right. Now, before we give out the number, let me ask you this, Kathleen: For people who order tonight, this quagmire involving the books, the lost UPS things, all the rest of it, if they order tonight, are they going to get their book, and if so, when?
 
 [02:08:58] Kathleen A. Keating:  
-It's not with Picasso, and they should have it within three to four weeks. It's with Counting Coopress, and they won't have the problem.
+It's not with Picasso, and they should have it within three to four weeks. It's with Counting Coup Press, and they won't have the problem.
 
 [02:09:04] Art Bell:  
 Okay.
@@ -2186,13 +2180,13 @@ Guaranteed or the book's free, huh?
 Yeah. They should have it within three to four weeks, God willing.
 
 [02:09:12] Art Bell:  
-All right, and that number is
+All right, and that number is?
 
 [02:09:14] Kathleen A. Keating:  
 1-866-394-2665, or 1-866-394-BOOK, if that's easier.
 
 [02:09:23] Art Bell:  
-1-866-394
+1-866-394-
 
 [02:09:26] Kathleen A. Keating:  
 2665\.
@@ -2240,7 +2234,7 @@ Because some Christian, in God's name, no doubt, once they know who it is, will 
 True, true, and there have been people that have tried to get to him. I know that.
 
 [02:10:41] Art Bell:  
-Right, exactly right. So that's why I'm not letting the name out on the air. And I think if you were in my position, folks, you might not either. It is on her website. Yes, it is crashed big time. The moment we mentioned it, it went down. So it'll probably be back up in the next few days. And if you want to know, you can check her website. We'll continue to have a link up there. All right, first time caller line. You are on the air with Kathleen Keating. Hello.
+Right, exactly right. So that's why I'm not letting the name out on the air. And I think if you were in my position, folks, you might not either. It is on her website. Yes, it is crashed big time. The moment we mentioned it, it went down. So it'll probably be back up in the next few days. And if you want to know, you can check her website. We'll continue to have a link up there. All right, first-time caller line. You are on the air with Kathleen Keating. Hello.
 
 [02:11:05] Caller 6 (Marble):  
 Hello.
@@ -2305,85 +2299,85 @@ A lot of people will.
 [02:14:17] Art Bell:  
 All right, wildcard line. You're on the air with Kathleen Keating. Hello.
 
-[02:14:21] Caller 7 (Art):  
+[02:14:21] Caller 7:  
 Hi, Art. A belated welcome back.
 
 [02:14:23] Art Bell:  
 Thank you.
 
-[02:14:24] Caller 7 (Art):  
-One quick thing before I ask Kathleen something. It's so nice talking to you. Do you have an anonymous FTP site to where I could upload you some music, or maybe off the air? Is there any chance I could get that from you? What do you think? My name is Art
+[02:14:24] Caller 7:  
+One quick thing before I ask Kathleen something. It's so nice talking to you. Do you have an anonymous FTP site to where I could upload you some music, or maybe off the air? Is there any chance I could get that from you? What do you think?
 
 [02:14:45] Art Bell:  
-Napster.
+My name is Art Napster.
 
-[02:14:47] Caller 7 (Art):  
+[02:14:47] Caller 7:  
 No, no.
 
 [02:14:48] Art Bell:  
 No, I don't. I don't have an anonymous FTP site. No.
 
-[02:14:51] Caller 7 (Art):  
+[02:14:51] Caller 7:  
 Okay.
 
 [02:14:52] Art Bell:  
 I have email.
 
-[02:14:54] Caller 7 (Art):  
+[02:14:54] Caller 7:  
 Okay. Okay. Yeah. I'll maybe email you something.
 
 [02:15:00] Art Bell:  
 All right,
 
-[02:15:01] Caller 7 (Art):  
+[02:15:01] Caller 7:  
 Kathleen. I couldn't get on your site tonight.
 
 [02:15:06] Kathleen A. Keating:  
 You and a few thousand others.
 
-[02:15:08] Caller 7 (Art):  
+[02:15:08] Caller 7:  
 I know. I've been listening the whole time. So what I did is I did some faithful internet searching. Mhm. And don't give the name. I'm not going to give the name.
 
 [02:15:19] Art Bell:  
 Thank you.
 
-[02:15:22] Caller 7 (Art):  
+[02:15:22] Caller 7:  
 But and I'll respect you for that. But I have a real major problem with that, and I'm not going to give the name. I can't give the name because I'm really not even sure if when I did my searching that this is the person or this is the organization. So without giving the name, let me ask you a couple of questions to see if I'm on the right path.
 
 [02:15:46] Kathleen A. Keating:  
 Okay.
 
-[02:15:49] Caller 7 (Art):  
-This Antichrist is there an English person that is speaking for him?
+[02:15:49] Caller 7:  
+This Antichrist, is there an English person that is speaking for him?
 
 [02:15:59] Kathleen A. Keating:  
 How do you want me to answer that, Art? Without a name?
 
-[02:16:02] Caller 7 (Art):  
+[02:16:02] Caller 7:  
 Well, without a name, sure.
 
 [02:16:03] Kathleen A. Keating:  
 I wouldn't say he's English. I would say he's from Great Britain. He's from Great Britain, but I wouldn't say he's English.
 
-[02:16:10] Caller 7 (Art):  
-Okay. And
+[02:16:10] Caller 7:  
+Okay. And-
 
 [02:16:13] Art Bell:  
 So you're on the right track, obviously.
 
-[02:16:14] Caller 7 (Art):  
-Yeah. Let me ask you one more question, just to make sure. Is is this Antichrist organization tied into what would my wording be? The healing of the earth.
+[02:16:14] Caller 7:  
+Yeah. Let me ask you one more question, just to make sure. Is this Antichrist organization tied into what would my wording be? The healing of the earth.
 
 [02:16:36] Kathleen A. Keating:  
 Yes.
 
-[02:16:37] Caller 7 (Art):  
+[02:16:37] Caller 7:  
 Okay.
 
 [02:16:38] Art Bell:  
 All right. All right. You're on the right track, obviously.
 
-[02:16:41] Caller 7 (Art):  
+[02:16:41] Caller 7:  
 Okay.
 
 [02:16:42] Art Bell:  
@@ -2447,7 +2441,7 @@ Well, I think that we're going to see a lot more calamities, probably worse than
 That's scary stuff. Thank you. You answered my question.
 
 [02:18:30] Art Bell:  
-All right. Onward. First time caller line. You're on the air with Kathleen Keating. Hello.
+All right. Onward. First-time caller line. You're on the air with Kathleen Keating. Hello.
 
 [02:18:35] Caller 9 (Barry):  
 Hello. My name is Barry. My location is Palm Springs. Good morning.
@@ -2501,16 +2495,16 @@ I didn't find Jesus.
 Right. You didn't find Jesus. So nobody else has either yet.
 
 [02:20:15] Caller 9 (Barry):  
-No, nobody else is finding Jesus or God is a no. To my conception, is a no thing has no name. Only men name things. We name things. We name the animals. We name each other. We name plants. We even have a name.
+No, nobody else has found Jesus. God is a no- to my conception, is a no thing. Has no name. Only men name things. We name things. We name the animals. We name each other. We name plants. We even have a name.
 
 [02:20:28] Kathleen A. Keating:  
 He named himself. He called himself I am.
 
 [02:20:31] Caller 9 (Barry):  
-I am the am. I am. I am. What I am. That's what Moses says. You know, it says in the Bible. We don't. We call him a he. A he. It's to me the conception of God is beyond their comprehension. There is a God is no thing. End of var. He's something which has no name. Only man and only we name things. So I don't. So so then
+I am the am. I am. I am. What I am. That's what Moses says. You know, it says in the Bible. We don't. We call him a he. A he. It's to me the conception of God is beyond our comprehension. There is a God is no thing. End of var. He's something which has no name. Only man and only we name things. So I don't. So-
 
 [02:20:56] Art Bell:  
-God is our invention. Is that your position?
+So then God is our invention? Is that your position?
 
 [02:21:00] Caller 9 (Barry):  
 My position is that it's beyond our conception. The Jesus thing is our invention. Our conception of what God is is our invention.
@@ -2654,25 +2648,25 @@ Yes, but could God blame us for not believing in Him? We really have no proof at
 Well, I can understand your point, and I think that through the warning, we're all going to be made abundantly clear that He exists. There will be no more excuses, and that's the real gift from God in the coming days. And it won't be too much longer before that happens. That we will all know who He is, who Jesus is, and where we stand in the thick of it. Whether we're going to go to hell or we're going to go to heaven, we'll know at that particular moment in time. All of us at the same time on Earth.
 
 [02:26:11] Caller 11:  
-But when man was first created, why wasn't all this stuff laid out to start with? It
+But when man was first created, why wasn't all this stuff laid out to start with?
 
 [02:26:14] Kathleen A. Keating:  
-Was, but the further that Adam and Eve got away from God, the less they paid attention to God, and that was the problem. And then evil begets evil, and it goes on and on. It's a never-ending cycle.
+It was, but the further that Adam and Eve got away from God, the less they paid attention to God, and that was the problem. And then evil begets evil, and it goes on and on. It's a never-ending cycle.
 
 [02:26:25] Art Bell:  
 Caller, caller, you know it requires faith. That's a big word, faith, and it don't come easy. No. No. All right, I'll hold it right there. Kathleen Keating is my guest, and we'll have more for her coming right up. I know it's kind of frustrating. The whole concept is frustrating, but it's a coming.
 
 [02:27:41] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255, east of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255, east of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:28:18] Art Bell:  
 It certainly is, and Kathleen Keating is here. And I know a lot of you are very frustrated in a lot of ways. So we'll just try to let you pour it out on the lines. Grab one of those phone numbers and give us a call. We'll be right back with Kathleen. Ah, now this is really strange. I'm getting a lot of messages on Fast Blast. Not a lot, a few saying that they're through to the website and have the information. Now I have a really, really good provider here at the house, a big pipe as it were, and my website has a giant pipe, and I can't get through to Kathleen's site. As a matter of fact, the message I'm getting is the document contained no data. Try again later or contact the server's administrator. That's what I get when I try to go to Kathleen's site. So if some people are getting through, and some people are getting the information. How could it possibly be that the majority of us are not? That is weird, Kathleen.
 
 [02:29:21] Kathleen A. Keating:  
-Very strange, but that happens a lot. It really does. Well, keep trying, folks.
+Very strange, but that happens a lot. It really does. Well, keep trying, folks. This will open up sooner or later.
 
 [02:29:28] Art Bell:  
-We'll open up sooner or later. I guess that's right. First-time caller line, you're on the air with Kathleen Keating. Hi.
+I guess that's right. First-time caller line, you're on the air with Kathleen Keating. Hi.
 
 [02:29:34] Caller 12:  
 Hello.
@@ -2789,7 +2783,7 @@ We have our the troop the Chinese troops on our borders.
 And our and like I say, we have our NATO troops tied down in Kosovo and the Middle East. We have actually a war on three fronts, and I haven't even you know you haven't even mentioned the North Koreans making their move to South. It could all happen.
 
 [02:36:48] Kathleen A. Keating:  
-Oh, it could, and they can reach us. They can reach Los Angeles with their missiles. So
+Oh, it could, and they can reach us. They can reach Los Angeles with their missiles. So-
 
 [02:36:52] Caller 13:  
 I just want to get your opinion. God bless you. I think you're doing a good job.
@@ -2804,7 +2798,7 @@ Hello. Hello. Yes. Hi. Hi, Art.
 Hi.
 
 [02:37:04] Caller 14 (Bill):  
-Hi. This is Bill from West Hartford, Connecticut. I am an atheist, a rational atheist. Let me bring this down to logic and reason and science. Now, Art, instead of saying God, G-O-D, as a supposed intelligence creating all this, there's another intelligence out there that you and I would agree as a studier of UFOs. That's ET. Now, what I'm trying to lead to is Michio Kaku talked about type one, type two, type three, etc., civilizations. Yes. A type two or three or four would have the energy, the power to control the planet. Now, bear with me. Bear with what I'm trying to say. It has to do with ETs type two or three or four who may be controlling the Earth and our weather. Let me explain. First of all, in the Bible, Genesis is wrong. That the where it says in the beginning God, etc. We know the Big Bang theory from astronomy. I am an amateur astronomer. You know the beginnings as opposed to Genesis does not tie in with cosmology and astronomy. Number two, evolution is correct. Evolution, which your guest
+Hi. This is Bill from West Hartford, Connecticut. I am an atheist, a rational atheist. Let me bring this down to logic and reason and science. Now, Art, instead of saying God, G-O-D, as a supposed intelligence creating all this, there's another intelligence out there that you and I would agree as a studier of UFOs. That's ET. Now, what I'm trying to lead to is Michio Kaku talked about type one, type two, type three, etc., civilizations. Yes. A type two or three or four would have the energy, the power to control the planet. Now, bear with me. Bear with what I'm trying to say. It has to do with ETs type two or three or four who may be controlling the Earth and our weather. Let me explain. First of all, in the Bible, Genesis is wrong. That the where it says in the beginning God, etc. We know the Big Bang theory from astronomy. I am an amateur astronomer. You know the beginnings as opposed to Genesis does not tie in with cosmology and astronomy. Number two, evolution is correct. Evolution, which your guest-
 
 [02:37:57] Art Bell:  
 Bill, Bill, Bill, Bill.
@@ -2816,7 +2810,7 @@ Yes, I'm trying to say. Slow down. Okay, I'm trying to say that I'm trying to sa
 Bill, Bill, Bill, Bill. Slow down.
 
 [02:38:06] Caller 14 (Bill):  
-I'm trying to say that modern day science shows that the biblical God is wrong. Therefore, if there were an intelligence that inspired people years ago, maybe it's ET extraterrestrials, and this is an evolutionary test. And instead of people being raptured up, they're captured into UFOs as specimens. If we have a nuclear war, what I'm trying to say is the ETs are seeing this as an evolutionary test. If we can make
+I'm trying to say that modern day science shows that the biblical God is wrong. Therefore, if there were an intelligence that inspired people years ago, maybe it's ET extraterrestrials, and this is an evolutionary test. And instead of people being raptured up, they're captured into UFOs as specimens. If we have a nuclear war, what I'm trying to say is the ETs are seeing this as an evolutionary test. If we can make-
 
 [02:38:28] Art Bell:  
 Bill, you're speeding up again. I'm going to take it for you from there. Kathleen, is it possible that God will use that word so everybody understands what we're talking about? The Creator created others as well as ourselves.
@@ -2834,16 +2828,16 @@ Yeah, and there was intervention with us.
 But that intervention may have been from other creations. Why is that? Why is that not outside the realm?
 
 [02:39:39] Kathleen A. Keating:  
-Well, I think that we're going to see that's an improbability. I think we're going to have it browbeaten that maybe the ETs, you know, did intervene, and we're going to hear a lot about it. But the people that have really studied the ETs, that have had up close and personal contact with them, have a whole different opinion of them. Are not all of them get enlightenment or they channel through and hear about these great and glorious plans that they have for man and how they
+Well, I think that we're going to see that's an improbability. I think we're going to have it browbeaten that maybe the ETs, you know, did intervene, and we're going to hear a lot about it. But the people that have really studied the ETs, that have had up close and personal contact with them, have a whole different opinion of them. Are not all of them get enlightenment or they channel through and hear about these great and glorious plans that they have for man and how they-
 
 [02:40:04] Art Bell:  
-Oh I know I know I know
+Oh, I know, I know, I know.
 
 [02:40:06] Kathleen A. Keating:  
-We're talking some serious
+We're talking some serious-
 
 [02:40:08] Art Bell:  
-I know I tend to agree with those who think that they may be as negative or maybe completely negative and not positive at all, not fuzzy little beings at all. David Jacobs wrote a book called *The Threat*, which kind of backs that up. But that that that automatically does not make them devils or representatives of Lucifer or anything else-it may make them simply creations, as we are creations, and we could have been tampered with. I mean, that's that to me-that is inside the realm of possibility.
+I know I tend to agree with those who think that they may be as negative or maybe completely negative and not positive at all, not fuzzy little beings at all. David Jacobs wrote a book called *The Threat*, which kind of backs that up. But that automatically does not make them devils or representatives of Lucifer or anything else-it may make them simply creations, as we are creations, and we could have been tampered with. I mean, that's that to me-that is inside the realm of possibility.
 
 [02:40:46] Kathleen A. Keating:  
 Well, I think they're tampering with us now. I think they've tampered with us from the beginning. You know, the giants in the beginning of time have taken to the skies, and more or less the E.T.s now that we're seeing. So I think there's a history of it, not only in science but in the Bible. The Bible confirms their existence.
@@ -2858,7 +2852,7 @@ Hi, Art. This is George, and I'm in Colorado Springs, Colorado.
 Hi, George.
 
 [02:41:16] Caller 15 (George):  
-Well, I kind of get confused about east and west of the Rockies. I'm
+Well, I kind of get confused about east and west of the Rockies. I'm-
 
 [02:41:19] Art Bell:  
 Well. You're west of the Rockies or on that line anyway.
@@ -2876,7 +2870,7 @@ How true. How true. Anyway, I think I have a little bit of a comment for you tha
 Okay.
 
 [02:42:31] Caller 15 (George):  
-With me? Yes, I think. Okay, this being the case, basically what that says is that that mankind and all that we see, you know, all that is just energy. And I don't believe in the devil, so I don't believe that there's some great conflict going on between a good and a bad. I don't believe-
+With me? Yes, I think. Okay, this being the case, basically what that says is that mankind and all that we see, you know, all that is just energy. And I don't believe in the devil, so I don't believe that there's some great conflict going on between a good and a bad. I don't believe-
 
 [02:42:52] Art Bell:  
 You don't? You don't look around our world right now, and you don't see that conflict everywhere.
@@ -2912,7 +2906,7 @@ Right, and I can understand that. I can understand that. Does that mean that he 
 Well, see, that's where I start bending. Isn't it reasonable to presume that as one of the major possibilities?
 
 [02:43:53] Caller 15 (George):  
-No more than it is reasonable to assume that that a record album made him do it, or a certain kind of music made him do it. It well, a lot of people.
+No more than it is reasonable to assume that a record album made him do it, or a certain kind of music made him do it. It well, a lot of people.
 
 [02:44:06] Art Bell:  
 A lot of people. Yeah, no. Well, a lot of people have a lot of trouble with that explanation. You know, that it's video games or it's TV or it's being left with a daycare center instead of mom and dad. A lot of people have a problem with that because most people come up just fine, being latchkey kids or whatever. This is so far removed, you know, walking in and just killing people. It's so far removed from the norm that it seems to me it demands that you at least-and I don't mean to be making these arguments for you, Kathleen-but it seems to me that you have to include that as one great possibility for those actions.
@@ -2942,7 +2936,7 @@ You'd love to go on. All right, sure.
 Thank you.
 
 [02:46:14] Art Bell:  
-Then go on, you shall. Your book, *The Final Warning*, right, is available now. We've got a telephone number, and your book really, I guess, is a blueprint for the final days. Is is that a fair way to put it?
+Then go on, you shall. Your book, *The Final Warning*, right, is available now. We've got a telephone number, and your book really, I guess, is a blueprint for the final days. Is that a fair way to put it?
 
 [02:46:30] Kathleen A. Keating:  
 It is a good description.
@@ -2957,22 +2951,22 @@ Right, with very few surprises, it should uncover a lot for people.
 That's pretty heavy duty information, folks. There have been a lot of odd occurrences around this book, unbelievable occurrences around this book. But you can get a copy. Believe us, it's set up now so you can get a copy. The number to call is 1-866-394-2665. Let me give that again because I know a lot of people are going to send me emails. I didn't get the number. I didn't get the number. So write the number down now, please. 866-394-2665. It's called *The Final Warning*, by Kathleen Keating. And you maintain, Kathleen, there are people even at this hour, awake taking orders and calls.
 
 [02:47:27] Kathleen A. Keating:  
-Absolutely, and through nine o'clock tomorrow night, the study taking phone calls, and it'll be nine to nine until the orders stop coming in.
+Absolutely, and through 9 o'clock tomorrow night, there'll be steady taking phone calls, and it'll be 9 to 9 until the orders stop coming in.
 
 [02:47:34] Art Bell:  
 All right, good enough, Kathleen. Hold on, stay right there. We're going to do one more hour, and there's certainly no shortage of calls. It's absolutely going berserk in here, and you might try to make it to her website too through hours. Keep checking. It will eventually get back up on her website. The name of the Antichrist, and who he works for. I'm Art Bell.
 
 [02:48:44] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:49:57] Art Bell:  
-I wonder if we woke up in the morning and we found New York under, say, I don't know, six feet of snow. If that would be the same thing? No, probably not. She said New York would actually disappear. Back now to Kathleen Keating. That that noise seems appropriate for so many programs, and this one especially. Kathleen, if you're ready, we'll take some more calls.
+I wonder if we woke up in the morning and we found New York under, say, I don't know, six feet of snow. If that would be the same thing? No, probably not. She said New York would actually disappear. Back now to Kathleen Keating. That noise seems appropriate for so many programs, and this one especially. Kathleen, if you're ready, we'll take some more calls.
 
 [02:50:22] Kathleen A. Keating:  
 You bet.
 
 [02:50:23] Art Bell:  
-All right, here they come. First time caller line. You're on the air with Kathleen Keating. Good morning.
+All right, here they come. First-time caller line. You're on the air with Kathleen Keating. Good morning.
 
 [02:50:28] Caller 16:  
 Good morning.
@@ -2990,7 +2984,7 @@ Santa's helper?
 I'm a rocket scientist. I believe I invented the Revelations, and I hit the Revelations in a bush.
 
 [02:50:53] Art Bell:  
-Okay. Either you either
+Okay. Either you either-
 
 [02:50:55] Caller 16:  
 You need to straighten me out.
@@ -3134,13 +3128,13 @@ Really?
 Uh huh.
 
 [02:55:03] Art Bell:  
-There are references to.
+There are references to HAARP?
 
 [02:55:05] Kathleen A. Keating:  
 572 references, I think, to HAARP.
 
 [02:55:08] Art Bell:  
-572\.
+572?
 
 [02:55:09] Kathleen A. Keating:  
 Something like that. Unless it's in the thousands, I know it's at least 572.
@@ -3197,7 +3191,7 @@ I'm in Ojai, California.
 Okay, you're going to have to speak up good and loud.
 
 [02:57:33] Caller 19:  
-Okay. She mentioned something about purgatory and saying that it was the time to give up all the things that were attached to
+Okay. She mentioned something about purgatory and saying that it was the time to give up all the things that were attached to-
 
 [02:57:42] Art Bell:  
 All the earthly things. Yes.
@@ -3218,19 +3212,19 @@ Until the end of time.
 Until the end of time. I have heard that some people are in there as 1,500 years, whatever it takes to get their soul refined.
 
 [02:58:51] Art Bell:  
-And this was a friend of
+And this was a friend of-
 
 [02:58:53] Caller 19:  
-Lucy knew her in Fatima, and she had died, I think, at the age of eighteen, and so she was paying for some of the sins that she had committed. Not that they weren't forgiven; they're automatically forgiven through confession, or you know, when you tell the Lord you're sorry.
+Lucy knew her in Fatima, and she had died, I think, at the age of 18, and so she was paying for some of the sins that she had committed. Not that they weren't forgiven; they're automatically forgiven through confession, or you know, when you tell the Lord you're sorry.
 
 [02:59:11] Art Bell:  
-Well, I'm going to be seeing the year ten thousand coming. I don't know.
+Well, I'm going to be seeing the year 10,000 coming. I don't know.
 
 [02:59:16] Caller 19:  
-I think if we live through this tribulation, that's our purgatorial suffering. I think that that a lot of purgatory will be wiped out by enduring a lot of this stuff.
+I think if we live through this tribulation, that's our purgatorial suffering. I think that a lot of purgatory will be wiped out by enduring a lot of this stuff.
 
 [02:59:25] Art Bell:  
-First time caller line, you're on the air with Kathleen Keating. Good morning.
+First-time caller line, you're on the air with Kathleen Keating. Good morning.
 
 [02:59:28] Caller 20 (Rich):  
 Yes, Art.
@@ -3263,10 +3257,10 @@ And Kathleen, I was raised a Catholic. Although I don't no longer attend the Cat
 Well, well, it could be in the long run. But do you keep pictures of your family up? I think a lot of people that are in the Catholic faith, anyway, or in Christian faith, put pictures of Jesus up. I mean, they feel that they're part of His family, and I don't think it's idolatry. But I think it-it certainly, with the end times, lots of strange things will be happening.
 
 [03:00:31] Caller 20 (Rich):  
-Yeah. Yeah, I just think it's dangerous as far as things that that involve our religion or our faith.
+Yeah. Yeah, I just think it's dangerous as far as things that involve our religion or our faith.
 
 [03:00:45] Kathleen A. Keating:  
-Throw your baby out, and if your baby starts talking to you, maybe a week old. I mean, that's going to be pretty startling. I mean, yeah,
+You can't throw your baby out, and if your baby starts talking to you, maybe a week old. I mean, that's going to be pretty startling. I mean, yeah,
 
 [03:00:50] Caller 20 (Rich):  
 It would. It definitely would be.
@@ -3275,7 +3269,7 @@ It would. It definitely would be.
 Yeah, you can take the pictures down, but that baby's still going to talk to you.
 
 [03:00:55] Caller 20 (Rich):  
-Yeah. Well, we just. I mean, I guess if it says it in the Bible, there has to be a reason, you know, for it to say that. And I just think that that images like that, especially something to do with one's faith, gives a tendency for. I mean, it just leaves itself open for demonic beings or extraterrestrials or whatever you would call them to make use of them.
+Yeah. Well, we just. I mean, I guess if it says it in the Bible, there has to be a reason, you know, for it to say that. And I just think that images like that, especially something to do with one's faith, gives a tendency for. I mean, it just leaves itself open for demonic beings or extraterrestrials or whatever you would call them to make use of them.
 
 [03:01:23] Kathleen A. Keating:  
 Well, think of how many Protestant churches too have statues up the saints on the outside of the buildings, especially in Europe. I mean, maybe they'll start talking.
@@ -3407,13 +3401,13 @@ No, I don't have very much protection at all. Thank you very much. Not according
 But Father Martin would have helped you.
 
 [03:06:40] Art Bell:  
-I'm sure he would have. One last thing. But you really are particularly right about Father Martin had to be gone, before they could do the release of that. I don't know what to call it. That that facade they released, calling it the third secret.
+I'm sure he would have. One last thing. But you really are particularly right about Father Martin had to be gone, before they could do the release of that. I don't know what to call it. That facade they released, calling it the third secret.
 
 [03:06:57] Caller 23 (Cliff):  
 One last thing, Kathleen. Where can I get more information on the Bible Code, please?
 
 [03:07:03] Kathleen A. Keating:  
-I have some of it up on my site. If you can ever get in at `KathleenKeating.com`.
+I have some of it up on my site. If you can ever get in at `kathleenkeating.com`.
 
 [03:07:08] Art Bell:  
 Yes,
@@ -3422,13 +3416,13 @@ Yes,
 We have stuff up every week on the Bible Code.
 
 [03:07:11] Art Bell:  
-That is the address, `KathleenKeating.com`.
+That is the address, `kathleenkeating.com`.
 
 [03:07:14] Kathleen A. Keating:  
 That's it.
 
 [03:07:15] Art Bell:  
-All right, very good. First time caller line. You're on the air with Kathleen Keating. Hi.
+All right, very good. First-time caller line. You're on the air with Kathleen Keating. Hi.
 
 [03:07:21] Caller 24 (Dave):  
 Is it my turn?
@@ -3449,7 +3443,7 @@ Yes, it is.
 Okay.
 
 [03:07:29] Caller 24 (Dave):  
-I turned in tuned in a little bit late. I was wondering if she could expand a little bit on what she said about the Chinese on our border. And I know you've talked many times on your show about near death experiences and people seeing going through a tunnel and the light at the end of that tunnel.
+I turned in- tuned in a little bit late. I was wondering if she could expand a little bit on what she said about the Chinese on our border. And I know you've talked many times on your show about near-death experiences and people seeing- going through a tunnel and seeing the light at the end of that tunnel.
 
 [03:07:48] Art Bell:  
 Yes.
@@ -3473,10 +3467,10 @@ They don't want to talk about.
 I've had a few really fascinating interviews from people who have had the bad ones, but you don't hear about them very often, and they certainly don't write about them in books. Kathleen, hold on. We are at the bottom of the hour. Me too. But if you're listening carefully, before they do, it's going to get a lot, lot worse. Don't touch that dial. I'm Art Bell. This is Coast to Coast AM.
 
 [03:09:22] Ross Mitchell:  
-Wanna take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295, and to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295, and to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [03:10:45] Art Bell:  
-Good morning, all from the High Desert, the Soggy High Desert. Kathleen Keating is my guest. She'll be here through the end of the program. Your last chance to ask her a question. The gold, so well now. Would you look at that? Whole thing just messed up. I'm going to have to set this up all over again. Machines, machines. Maybe they'll get us in the end. Have you ever wondered about that? Machines. Anyway, here we go. Kathleen Keating, up in a moment. From Cherry in Denver, Colorado, a Fast Blast, and I think a very good one too. It says, "How about the aliens and the invasion that Kathleen talked about earlier?" Pin her down, Art. For details, we need to know more, especially about first contact. So, okay, Kathleen, if we were to suddenly get a wild message from, and I have contacts with the SETI people, you know, that are looking out for first contact, and they were to tell me, "Oh my God, Art, we've got the Wow signal or whatever it is they call it, right? And we have contact. What? How would you interpret that?
+Good morning, all from the High Desert, the Soggy High Desert. Kathleen Keating is my guest. She'll be here through the end of the program. Your last chance to ask her a question. The gold, so well now. Would you look at that? Whole thing just messed up. I'm going to have to set this up all over again. Machines, machines. Maybe they'll get us in the end. Have you ever wondered about that? Machines. Anyway, here we go. Kathleen Keating, up in a moment. From Cherry in Denver, Colorado, a Fast Blast, and I think a very good one too. It says, "How about the aliens and the invasion that Kathleen talked about earlier? Pin her down, Art, for details. We need to know more, especially about first contact." So, okay, Kathleen, if we were to suddenly get a wild message from, and I have contacts with the SETI people, you know, that are looking out for first contact, and they were to tell me, "Oh my God, Art, we've got the Wow! signal or whatever it is they call it, right? And we have contact." What? How would you interpret that?
 
 [03:12:07] Kathleen A. Keating:  
 The beginning of the end.
@@ -3512,13 +3506,13 @@ And that study suggested that it would be a catastrophe. That people would belie
 Well, I think it may seem like a good thing in the beginning, but I think that we'd all find out that it isn't. The New York Times had an opportunity to release the fact that ETs existed in 1960, or so, and they opted not to because they thought that chaos would ensue.
 
 [03:13:46] Art Bell:  
-I think so too. First time caller line, you're on the air with Kathleen Keating. Hello.
+I think so too. First-time caller line, you're on the air with Kathleen Keating. Hello.
 
 [03:13:53] Caller 25 (Michael):  
 Kathleen. Yeah. Hey, how are you doing? This is Michael in El Paso, Texas, at the moment. I'm a truck driver, and of course, I just came out of Laredo, Texas, this afternoon. And with what you guys were talking about on the Mexican border, you know, NAFTA has just given an influx of trucks, Mexican trucks into the United States to actually run the whole state, and you know, I mean, this is thousands of trucks coming across our borders every day. So what you're saying kind of it's alarming to me.
 
 [03:14:31] Kathleen A. Keating:  
-Well, it's very alarming. I talked to a former customs agent, John Carman. I think Art's talked to him too. At least John mentioned that that he's been down there, and they're just letting trucks and everything else through without being stopped, and that's a very dangerous situation for us.
+Well, it's very alarming. I talked to a former customs agent, John Carman. I think Art's talked to him too. At least John mentioned that he's been down there, and they're just letting trucks and everything else through without being stopped, and that's a very dangerous situation for us.
 
 [03:14:48] Caller 25 (Michael):  
 Oh yeah, well, there's thousands a day at each border crossing coming across. I can't see how they could possibly thoroughly check every truck coming across.
@@ -3527,7 +3521,7 @@ Oh yeah, well, there's thousands a day at each border crossing coming across. I 
 No, the answer is they don't.
 
 [03:14:57] Caller 25 (Michael):  
-They don't, and
+They don't, and-
 
 [03:14:58] Kathleen A. Keating:  
 It's planned that they don't.
@@ -3536,7 +3530,7 @@ It's planned that they don't.
 Yeah, they definitely can't. I guess really no question. I just I'd heard that, and of course, like say, come out of the radio today, want to make that statement, and I thought it was kind of interesting. One other thing, though, as I listened to different, well, any radio station I can get clear at the moment, of course, the area that I was coming through had about four to choose from, and fading between all of them. One of the commercials that came on after that was, or during one of your commercials, was talking about actually the new world order, this new one world religion.
 
 [03:15:39] Art Bell:  
-Okay, that would have been from whatever station you were listening to. I didn't.
+Okay, that would have been from whatever station you were listening to. I didn't hear that.
 
 [03:15:42] Caller 25 (Michael):  
 Yeah, yeah, I'm not sure which one it was. I'd say a lot about Jews, but anyway, just even as the program's going on, different things I'm hearing, you know, in commercials and on the news. So I guess those are all my comments. Thank you. Art, glad we're back, and thanks for such a good show.
