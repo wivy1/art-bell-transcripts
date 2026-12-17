@@ -251,7 +251,7 @@ Highly nervous. I'm very rambunctious type.
 Mm-hmm. Well, when I get nervous, it helps me to close my eyes, and imagine about 15 million people listening to every single little tiny word that I'm saying, right? Waiting for me to make a mistake. Does that help?
 
 [00:27:52] Caller 4:  
-No, my parts jumping out of my head right now.
+No, my heart's jumping out of my head right now.
 
 [00:27:57] Art Bell:  
 You'll get used to it anyway. What's on your mind?
@@ -374,7 +374,7 @@ Okay, Charlie Rose.
 Yes, NASA tomorrow at one o'clock is going to release a picture from Hubble detailing an extrasolar satellite.
 
 [00:31:17] Art Bell:  
-Well, detailing a planet, they think they've got a photograph of a planet outside of our solar system. They believe adjacent is. I heard on CNN adjacent some close star.
+Well, detailing a planet, they think they've got a photograph of a planet outside of our solar system. They believe adjacent is. I heard on CNN adjacent to some close star.
 
 [00:31:33] Caller 5:  
 Yeah, the fellow that was on Ed Weiler of the NASA Origins program didn't specify the star or any nature of the planet, but
@@ -386,7 +386,7 @@ All right, we'll find out tomorrow though. And twice the size of Jupiter.
 Yeah, I think that's probably been listed in the actually in the print media that particular star. That was one of the first ones that they discovered. But
 
 [00:31:53] Art Bell:  
-Well, I'll tell you, that's one big mother of a planet, twice the size of Jupiter. I said a little while ago, and I'll say it again. If you were on Jupiter right now, there'd be enough gravity that you'd be a puddle of goo. And so imagine twice the size of Jupiter, and imagine now, sentient being of some sort that walked up right on two feet. If that being ever got here. Makes Superman look like a 90-pound weakling.
+Well, I'll tell you, that's one big mother of a planet, twice the size of Jupiter. I said a little while ago, and I'll say it again. If you were on Jupiter right now, there'd be enough gravity that you'd be a puddle of goo. And so imagine twice the size of Jupiter, and imagine now a sentient being of some sort that walked upright on two feet. If that being ever got here. Makes Superman look like a 90-pound weakling.
 
 [00:32:22] Caller 5:  
 Yeah, I think it would be. I think it would be pretty interesting. They had another fellow that was on, also from Time Magazine, Michael Lemonick, who just published another book called Other Worlds.
@@ -863,7 +863,7 @@ Yes. Then we move into the second thunders, and the second thunder had to do wit
 Oh, Mr. Bopp. Yeah, I've talked with Alan Hale many times, but never Thomas Bopp.
 
 [01:09:19] Robert Ghost Wolf:  
-He's real interesting. He spent most of his time salmon fishing, but and he's really trying to set up an incredible program for kids where they can come on and work and learn astronomy through the internet and set up some telescopes where anybody can come from a school and go in and find out and learn how to use the telescopes through internet. It's pretty interesting what he's doing.
+He's real interesting. He spent most of his time salmon fishing, but and he's really trying to set up an incredible program for kids where they can come on and work and learn astronomy through the internet and set up some telescopes where anybody can come from a school and go in and find out and learn how to use the telescopes through the internet. It's pretty interesting what he's doing.
 
 [01:09:40] Art Bell:  
 So then the comet to the Native American was what's the right word, a warning, a marker.
@@ -1301,7 +1301,7 @@ We've had since April six volcanoes take off on the surface. Over 20 volcanoes s
 It says, under the sixth and seventh thunders, many undersea volcanoes will erupt, blowing sulfur breezes. Clouds will drop black dust upon cars. Huge Canadian Great Lakes and Mississippi Valley volcano action will cause land to rise as high as the Himalayas.
 
 [01:52:56] Robert Ghost Wolf:  
-There is a shelf in the Gulf of Mexico that the native people there refer to cities under the Gulf of Mexico, called the Cities of Prophecy, and they're supposedly domed cities under the earth. And there's a shelf in there. If we look at the geometry, geography of the Earth, if we look at the configuration of the plates, there's a shelf there, very similar to the Himalayas. When you have this volcanic action going on in that area, it will push that plate up because right now it's pushing against the northern plate. It's pushing up against Louisiana and Texas. There is no place for it to go but up. And according to the prophecies, when this starts, as we start with a chain of events which I spoke about back in December, which would start in Mexico, it would start with a volcano blowing up in Mexico.
+There is a shelf in the Gulf of Mexico that the native people there refer to cities under the Gulf of Mexico, called the Cities of Prophecy, and they're supposedly domed cities under the earth. And there's a shelf in there. If we look at the geometry, the geography of the Earth, if we look at the configuration of the plates, there's a shelf there, very similar to the Himalayas. When you have this volcanic action going on in that area, it will push that plate up because right now it's pushing against the northern plate. It's pushing up against Louisiana and Texas. There is no place for it to go but up. And according to the prophecies, when this starts, as we start with a chain of events which I spoke about back in December, which would start in Mexico, it would start with a volcano blowing up in Mexico.
 
 [01:53:52] Art Bell:  
 I well remember you said.
@@ -1619,7 +1619,7 @@ Hello, Admiral. This is Doctor Singh.
 Doctor Singh, I can barely hear you.
 
 [02:14:14] Caller 12 (Dr. Singh):  
-Well, can hear me now.
+Well, can you hear me now?
 
 [02:14:15] Art Bell:  
 Not very well.
@@ -1631,7 +1631,7 @@ This phone is giving up on me too.
 Yeah, it is giving up. Very quickly. Do you have a question?
 
 [02:14:22] Caller 12 (Dr. Singh):  
-Yes, Ghost Wolf. Phone. I have a question. Yes, go ahead.
+Yes, Ghost Wolf. Phone. I have a question for you. Yes, go ahead.
 
 [02:14:27] Art Bell:  
 Go ahead.
@@ -2012,7 +2012,7 @@ Yes, sir. Good morning to you.
 I was curious earlier in the show. I wanted to make sure I didn't misunderstand you. What date you said that was in August for the eclipse, or was it you talking about the planetary alignment?
 
 [02:32:11] Robert Ghost Wolf:  
-No, talking about August 22nd.
+No, I'm talking about August 22nd.
 
 [02:32:13] Caller 19:  
 Uh huh. And that was for the.
@@ -2147,7 +2147,7 @@ There's going to be a lot of seismographic activity up in that area, but again, 
 So Toronto is pretty big, actually.
 
 [02:37:13] Caller 22 (Rick):  
-Yeah, we just outside Toronto, off of Lake Ontario.
+Yeah, we just outside of Toronto, off of Lake Ontario.
 
 [02:37:15] Art Bell:  
 Right. So near Lake Ontario, so some of what you just heard a few moments ago would apply.
