@@ -62,7 +62,7 @@ You bet. They'd regulate it. Of course they would. And yet we have animals that 
 Oh yes. Yes.
 
 [00:05:39] James Van Praagh:  
-You know, we just put that off. And there are individuals who are sensitive, and much more sensitive than others. And really, all I do is my antenna is a little bit up more than most people. And maybe it's because I've meditated more. I was. I feel I was born this way, more sensitive.
+You know, we just put that off. And there are individuals who are sensitive, they're much more sensitive than others. And really, all I do is my antenna is a little bit up more than most people. And maybe it's because I've meditated more. I was. I feel I was born this way, more sensitive.
 
 [00:05:53] Art Bell:  
 Well, that's where I was going next. How did all this begin for you, and when did you realize that you had this ability?
@@ -80,7 +80,7 @@ Oh yeah. I used to love going to them. I used to love reading the headstones. Us
 You actually would take trips to graveyards.
 
 [00:06:21] James Van Praagh:  
-Oh yeah, yeah. With kids, you know, my neighborhood kids, we just go into graveyards, and I found it fascinating. And the older the grave, the more fascinated I was. So even to this day, I'll go to some grave in a town. I'm visiting. I pass by a grave there, you know, cemetery, and I go right to it. It's very strange.
+Oh yeah, yeah. With kids, you know, my neighborhood kids, we would just go into graveyards, and I found it fascinating. And the older the grave, the more fascinated I was. So even to this day, I'll go to some graves. In a town I'm visiting, I pass by a grave there, you know, cemetery, and I go right to it. It's very strange.
 
 [00:06:36] Art Bell:  
 Well, let's attack this one. All right, when you go to a graveyard, now we've all thought a little bit about this. You see the, other headstones there, you read them.
@@ -92,7 +92,7 @@ Right.
 Is there any attachment between what is buried under these headstones?
 
 [00:06:54] James Van Praagh:  
-No, but let me just go back real quickly. So I tell you real quick, funny things in my book. I note this in my book. One of my earliest childhood experiences about this stuff. I cut school with some friends of mine when I was about eight years old, and we went to a graveyard and we're sitting there having lunch. And so these two little kids, all three of us, saw these two little kids playing. A little girl, a little boy, about five and six years of age, and they were playing around the gravestone, a little bit away. And we looked at them, and I walked over. We said, "Look to see them." We walked over there, and they kind of disappeared. We couldn't find them, and we looked on the gravestone, and it was a little boy and girl, brother and sister, that died two years earlier, and they were buried there, and that was the very first experience I had with
+No, but let me just go back real quickly. So I tell you a real quick funny thing. It's in my book. One of my earliest childhood experiences about this stuff. I cut school with some friends of mine when I was about eight years old, and we went to a graveyard and we're sitting there having lunch. And so these two little kids, all three of us, saw these two little kids playing. A little girl, a little boy, about five and six years of age, and they were playing around the gravestone, a little bit away. And we looked at them, and I walked over. We said, "Look to see them." We walked over there, and they kind of disappeared. We couldn't find them, and we looked on the gravestone, and it was a little boy and girl, brother and sister, that died two years earlier, and they were buried there, and that was the very first experience I had with
 
 [00:07:35] Art Bell:  
 Well, okay. See, that implies there's some sort of connection. I don't want to think that somehow. Many of us are when we die not buried but cremated or something else. So, is there a connection between our bodies and our afterlife? There is a connection.
@@ -392,7 +392,7 @@ That's exactly right.
 Wow. And so there's trees, there's homes, there's
 
 [00:29:01] James Van Praagh:  
-Homes, there's exactly right meadows, schools, halls of learning made of mother of pearl, beautiful, beautiful places over there. You, when they play the symphony, it's so interesting. They talk about the symphony playing, and you actually see the notes and the ceilings of color coming off the player as they are playing this instrument. You see all the essence of the love of the musical notes. You see, because we're so miss Earth, we're just so limited.
+Homes, there's exactly right meadows, schools, halls of learning made of mother of pearl, beautiful, beautiful places over there. You, when they play the symphony, it's so interesting. They talk about the symphony playing, and you actually see the notes and the feelings of color coming off the player as they are playing this instrument. You see all the essence of the love of the musical notes. You see, because we're so miss Earth, we're just so limited.
 
 [00:29:29] Art Bell:  
 All right, let me tell you how really limited I am. All right, I can conceive of heaven. I can conceive of a wonderful place, but it does not include wings flitting about on clouds, soft harp music. It includes some rather, as I think about it now, James, some rather earthly kinds of things. It includes women. It includes the NFL. It includes beer. It includes radio. It includes all the things that I love. And if those things aren't there, then that wouldn't be heaven for me. So,
