@@ -3711,7 +3711,7 @@ Real interesting. This is Jeff calling, listening on KOMO,
 Right.
 
 [03:06:41] Caller 44 (Jeff):  
-Seattle area. I had an experience Custer Battlefield about five years ago, went out there with my family and I'd gone ahead to the battle site by myself. And I was up there in the afternoon and turned out I was the last person in the park. And the ranger came up and said he'd go ahead and leave the gate unlocked and I could let myself out.
+Seattle area. I had an experience at the Custer Battlefield about five years ago, went out there with my family and I'd gone ahead to the battle site by myself. And I was up there in the afternoon and turned out I was the last person in the park. And the ranger came up and said he'd go ahead and leave the gate unlocked and I could let myself out.
 
 [03:07:03] Art Bell:  
 Right.
