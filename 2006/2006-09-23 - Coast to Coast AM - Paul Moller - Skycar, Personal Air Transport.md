@@ -80,10 +80,10 @@ Yes.
 And I also believe that the Nokia extra battery thing also works.
 
 [00:26:35] Caller 2:  
-From what research I was able to do, it seemed like that was- I don't know if you want me to mention the website but the one that deals with urban legends and the like. Yeah, `Snopes.com`. They seem to determine that that one was- well, although it did produce the 15-digit code, it really didn't amount to anything because of the delay.
+From what research I was able to do, it seemed like that was- I don't know if you want me to mention the website but the one that deals with urban legends and the like. Yeah, `snopes.com`. They seem to determine that that one was- well, although it did produce the 15-digit code, it really didn't amount to anything because of the delay.
 
 [00:26:58] Art Bell:  
-No, that's not true. That's an- that's a specific 15-digit code.
+No, that's not true. That's an - that's a specific 15-digit code.
 
 [00:27:02] Caller 2:  
 Oh no, I'm not.
@@ -92,7 +92,7 @@ Oh no, I'm not.
 So if you have that code and somebody steals your cell phone, you can call your provider and they can turn it off and lock it, and so the jerk doesn't get to use your cell phone.
 
 [00:27:13] Caller 2:  
-No, it's true. No, no, no. I'm not disagreeing with that. All I'm saying is that what the research bore out was that there is a delay that a thief would rely upon from the time you notice your phone is missing to the time that the phone service is canceled. So I don't.
+No, it's true. No, no, no. I'm not disagreeing with that. All I'm saying is that what the research bore out was that there is a delay that a thief would rely upon from the time you notice your phone is missing to the time that the phone service is canceled. So I don't -
 
 [00:27:31] Art Bell:  
 I suppose that could be the case, but it's still. I still love it. I mean, even if you never get your phone back, and they specified that in the report, if you give your provider that, they can lock the keyboard, lock the phone, turn it off, and all that, and so you know it can never be used again. And of course, the stupid thief dare never go and try and get it working again because they would catch him. I've got a lot of very good stupid thief stories here. Stupid. Maybe hold them for tomorrow night. Really good stuff. On the next wild card line, you're on the air. Hello there.
@@ -131,7 +131,7 @@ Well, sure. Why not, sir? Fire away.
 Okay. Well, I wanted to send it to you, but they wouldn't tell me how to get it to you, and I will only send it to you. I don't trust anybody that might be a Mason, they ask me.
 
 [00:29:17] Art Bell:  
-You know, I've been accused of being a Mason for a long time. Actually, I've heard that the Masons really are quite a benign, good organization that help an awful lot of people, and not the secret, dastardly organization that some people make them out to be. The only way that I know that you can send me something is to fire it off to the network, and ultimately, I suppose it might get to me. But I am, after all, now on the other side of the world, so I would say probably the network, but I don't know. Maybe the network will save stuff up and then ultimately send me a box of stuff. I don't know, but I really am on the other side of the world. West of the Rockies. You're on the air. Hello.
+You know, I've been accused of being a Mason for a long time. I know that. Actually, I've heard that the Masons really are quite a benign, good organization that help an awful lot of people, and not the secret, dastardly organization that some people make them out to be. The only way that I know that you can send me something is to fire it off to the network, and ultimately, I suppose it might get to me. But I am, after all, now on the other side of the world, so I would say probably the network, but I don't know. Maybe the network will save stuff up and then ultimately send me a box of stuff. I don't know, but I really am on the other side of the world. West of the Rockies. You're on the air. Hello.
 
 [00:30:05] Caller 4:  
 Yes. Good night. How are you tonight, Art?
@@ -140,7 +140,7 @@ Yes. Good night. How are you tonight, Art?
 Just fine.
 
 [00:30:08] Caller 4:  
-I went to Las Vegas about two years ago to show you my new invention, but you just had a major tragedy, so I didn't stop in.
+I went to Las Vegas about two years ago to show you my new invention, but you had just had a major tragedy, so I didn't stop in.
 
 [00:30:18] Art Bell:  
 I see. I was actually in Pahrump, Nevada, not in Las Vegas, but close.
@@ -155,7 +155,7 @@ I see.
 But anyway, I have. I told you about six years ago that me and my friend forty years ago was driving around Los Angeles, getting 456 miles to the gallon of gas.
 
 [00:30:41] Art Bell:  
-Using use. Excuse me. Using what?
+Using - use - Excuse me. Using what?
 
 [00:30:45] Caller 4:  
 Using regular gasoline, we burned.
@@ -224,16 +224,16 @@ Pardon?
 I say I'll look into it.
 
 [00:33:50] Caller 5 (Fred):  
-Great. The weather is a recurring concern of mine, and you know James McCanney offers some, I'd say, some scholarly insight into understanding these strange storms that have occurred throughout the '90s. And I hope you can interview him sometime.
+Great. The weather, Art, is a recurring concern of mine, and you know James McCanney offers some, I'd say, some scholarly insight into understanding these strange storms that have occurred throughout the '90s. And I hope you can interview him sometime.
 
 [00:34:15] Art Bell:  
-Well, I have already done so. I've interviewed him a number of times. I look. I think that there's no great mystery to what's going on in the world right now, whether you want to look at the north and south part of our world and the calving of the icebergs in the south. The fact that we can now navigate to the North Pole, where before it was solidly frozen. The fact that the temperatures in Alaska are going up so quickly that polar bears are drowning, and the ice is virtually soon to be no more. I mean, all of these things are not a big mystery. All of these things are a clear indicator of why our weather is becoming a little rougher and will ultimately become a lot rougher. It's getting warmer. Heat fuels storms. It's really that simple. Heat fuels storms. So it's going to get rough out there. On the international line from Stockholm, Sweden, of all places. Sean, you're on the air. Hi,
+Well, I have already done so. I've interviewed him a number of times. I look. I think that there's no great mystery to what's going on in the world right now, whether you want to look at the north and south part of our world and the calving of the icebergs in the south. The fact that we can now navigate to the North Pole, where before it was solidly frozen. The fact that the temperatures in Alaska are going up so quickly that polar bears are drowning, and the ice is virtually soon to be no more. I mean, all of these things are not a big mystery. All of these things are a clear indicator of why our weather is becoming a little rougher and will ultimately become a lot rougher. It's getting warmer. Heat fuels storms. It's really that simple. Heat fuels storms. So it's going to get rough out there. On the international line from Stockholm, Sweden, of all places. Sean, you're on the air. Hi.
 
 [00:35:18] Caller 6 (Sean):  
 Hi, Art. This is Sean. As you said, I was lucky enough to get a hold of you via Skype, which is a computer telephonic service.
 
 [00:35:26] Art Bell:  
-I know Skype well, and I use it here. So, how you doing in Sweden?
+I know Skype well, and I use it here. So, how are you doing in Sweden?
 
 [00:35:31] Caller 6 (Sean):  
 Oh, I'm doing great. The weather's actually warm. It's really funny. It's supposed to be cool, but everyone says we don't know why it's so warm here. But it's been interesting. The reason I called Art was I wanted to talk to you specifically about this company out of Ireland called Steorn. They put an ad in the Economist last month about inviting scientists to look at their free energy model using magnets. And I wanted to know if you had heard anything, either by email or on the radio, about them.
@@ -248,7 +248,7 @@ Yeah, have you heard any feedback of anyone taking up on this challenge, going t
 I know that there are thousands of inquiries apparently that have been made, and so I suppose testing is going to take some time. But I'm hopeful that this might be the real McCoy, just because of the way they've approached it. You know, they've said, "Come on, you're invited, scientists. Let's test this and see if it's real." So I hope to heck it is.
 
 [00:36:30] Caller 6 (Sean):  
-Yeah, I concur. And those Irish folks-they're pretty straight as far as you know, presenting data. Usually, none of that stuff's you know misrepresented. So I'm glad they took their time to do their own investigations before presenting this to the public.
+Yeah, I concur. And those Irish folks - they're pretty straight as far as you know, presenting data. Usually, none of that stuff's you know misrepresented. So I'm glad they took their time to do their own investigations before presenting this to the public.
 
 [00:36:43] Art Bell:  
 Well, I am as well. You say that the weather in Sweden, in Stockholm, is fairly warm right now.
@@ -266,10 +266,10 @@ Hello, what?
 Hello.
 
 [00:37:28] Caller 7:  
-Yes, it's a pleasure to speak with you. I just have a question about the tape from was it Alaska? The drillers that supposedly heard the noises.
+Yes, it's a pleasure to speak with you. I just have a question about the tape from - was it Alaska? The drillers that supposedly heard the noises.
 
 [00:37:39] Art Bell:  
-That was from now Siberia.
+That was from - now, Siberia.
 
 [00:37:41] Caller 7:  
 Oh, Siberia. Okay.
@@ -290,13 +290,13 @@ Okay. How far did they actually drill to get these sounds?
 You know, I'm trying to remember. It was the deepest hole at that time in the world, and I don't recall how deep it was, but apparently deep enough.
 
 [00:38:16] Caller 7:  
-Yeah, I tell you, if that was real, that would be very, very spooky. Was the tape ever analyzed, like by professionals, to see if it's actually legit?
+Yeah, I can tell you, if that was real, that would be very, very spooky. Was the tape ever analyzed, like by professionals, to see if it's actually legit?
 
 [00:38:26] Art Bell:  
 I think all, yeah, all kinds of people looked at that tape, and you know, it's said to be not real, but it was a major news agency that they reported all of this, and so I'm left in the dark. You know, some people think it's a hoax; others, not.
 
 [00:38:45] Caller 7:  
-You'll probably play it on the on Halloween when you have your show, right?
+You'll probably play it on the - on Halloween when you have your show, right?
 
 [00:38:50] Art Bell:  
 Maybe, maybe.
@@ -367,7 +367,7 @@ Which Batmobile?
 Well, that wouldn't be my term, but when I'm asked to describe it, I really don't have a terminology that allows you to describe it, except that it looks, perhaps, for some people from some people's point of view, a bit like a Batmobile.
 
 [00:46:16] Art Bell:  
-Okay. Is we've got some links up on Coast to Coast AM right now, and I would presume that I can get see the latest with a link. Let me take a look here.
+Okay. Is - we've got some links up on Coast to Coast AM right now, and I would presume that I can get to see the latest with a link. Let me take a look here.
 
 [00:46:28] Paul Moller:  
 Well, it's probably not the latest, but it would probably serve your purpose. That you know, one of the vehicles we flew is available on the internet.
@@ -433,7 +433,7 @@ And the working ceiling?
 30,000 feet, but then you start getting close to the airline network. So we generally suggest that 25,000 is the maximum height to go at.
 
 [00:51:43] Art Bell:  
-I want one. I really.
+I want one. I really want one.
 
 [00:51:46] Paul Moller:  
 Well, I wish I had one every day myself, because, like everybody else, I'd like to go off to that mountaintop in the distance and land and see what it's like up there.
@@ -442,7 +442,7 @@ Well, I wish I had one every day myself, because, like everybody else, I'd like 
 Okay. Well. That quickly, of course, it brings in a million different questions. For example, even now with airliners and small aircraft, our skies are you know fairly crowded. If we had a situation where people were off the ground in their automobiles and they were able to go to the sky, wouldn't the skies get dangerously crowded?
 
 [00:52:25] Paul Moller:  
-You know that's an extremely good question, and I'll just start by saying that if every car that's on the road today in America were in the air at the same time in this HITS, this highway in the sky, they would still be miles apart. We have this enormous amount of basically unused space, and even though we think it's scary, it's primarily scary because it's not very controlled. It's kind of random. The pilots are still asked to keep looking out the window to see somebody's coming towards them from some different direction. That's not the world in which you want to operate this vehicle in. This vehicle is going to be able to sense through GPS and many other sources exactly who's around you, and it's going to be directing itself. You're not going to be directing it. This highway in the sky that I referred to is quite advanced. It's a lot more advanced than most people realize. It's starting to be used and it's going to be used extensively in the coming years.
+You know that's an extremely good question, and I'll just start by saying that if every car that's on the road today in America were in the air at the same time in this HITS, this highway in the sky, they would still be miles apart. We have this enormous amount of basically unused space, and even though we think it's scary, it's primarily scary because it's not very controlled. It's kind of random. The pilots are still asked to keep looking out the window to see if somebody's coming towards them from some different direction. That's not the world in which you want to operate this vehicle in. This vehicle is going to be able to sense through GPS and many other sources exactly who's around you, and it's going to be directing itself. You're not going to be directing it. This highway in the sky that I referred to is quite advanced. It's a lot more advanced than most people realize. It's starting to be used and it's going to be used extensively in the coming years.
 
 [00:53:22] Art Bell:  
 Well, it's interesting, and I understand that you have to do it in the manner that you're describing. Where the I guess the you know the driver, the pilot of this thing, really doesn't have much to do except perhaps push button or contribute to the guidance computer or whatever, and then it sort of all happens automatically. Is that correct?
@@ -481,7 +481,7 @@ Okay, a lot of people would like to know about this engine, and a lot of people 
 That's probably that's a lot more difficult than explaining the Skycar. I can tell you because it's really a triangular shaped rotor inside of a peanut shaped chamber. But to describe how it functions, I can say you know superficially certain things about it that are really important. It's a four stroke engine, which is very important because four stroke engines have very little pollution normally compared to two strokes. But it's much lighter. It's about as powerful as a turbine engine, at least in the form that we've developed it for its weight. We can generate as much as two horsepower per pound, and of course that's very critical because we need a lot of horsepower, but we don't want that horsepower to be used up in weight, and so we don't have payload. And that, if I had not developed this engine as a result of Wankel's invention, I simply would not have a Skycar. It's critical, absolutely essential.
 
 [00:57:51] Art Bell:  
-Okay, I think I ran this by you one time before, but I noticed when I had my rotary engine vehicle, I'm a person who always likes to know where I'm going. So I would buy these very nice little things that I would put on the dashboard that would tell me whether I'm going north, south, east, west, whatever direction I'm going. You know, a compass, right? Floating. You know, they have these floating compasses that you can put in vehicles, and I did that when I had my Wankel engine vehicle, and inevitably, and every time, and this is something nobody ever talks about, but it would magnetize my. It would magnetize it so that I was always pointed. It was always pointed toward the engine. Ultimately, after three or four weeks of operating, and I don't know how many people know this, but there had to have been a gigantic, or at least a fairly large, magnetic field that was being generated by the rotary engine that ended up permanently magnetizing. Let
+Okay, I think I ran this by you one time before, but I noticed when I had my rotary engine vehicle, I'm a person who always likes to know where I'm going. So I would buy these very nice little things that I would put on the dashboard that would tell me whether I'm going north, south, east, west, whatever direction I'm going. You know, a compass, right? Floating. You know, they have these floating compasses that you can put in vehicles, and I did that when I had my Wankel engine vehicle, and inevitably, and every time, and this is something nobody ever talks about, but it would magnetize my. It would magnetize it so that I was always pointed. It was always pointed toward the engine. Ultimately, after three or four weeks of operating, and I don't know how many people know this, but there had to have been a gigantic, or at least a fairly large, magnetic field that was being generated by the rotary engine that ended up permanently magnetizing. Let -
 
 [00:58:57] Paul Moller:  
 You know that's very interesting. I've not experienced it, but it is a rotary motion, and certainly as a rotary motion, it would be more likely to generate something like that than one that just went back and forth. Of course, which would tend to, you know, might create a magnetic field, but also would get rid of it. So it, but what you're telling me is new to me. I was not aware that that happened.
@@ -568,7 +568,7 @@ Well, yeah, it takes a national commitment, which apparently we're not willing t
 Are you ever tempted? I mean, does a day come when you just say, you know, I really want to give it a shot and go out there to your test vehicle and get in and at least go up and hover for a while?
 
 [01:10:13] Paul Moller:  
-Well, you know, that's probably the biggest thrill in my life is when I get the option to fly this. But you know, I have a large number of stockholders, and I only really have one vehicle. And until we get sufficient funding that we can build more vehicles, and perhaps I can develop the have more lives because clearly this is a risky adventure. I think that that's an option that I can't pursue as much as I would like to because the few times I've had a chance to really push the limits, and of course I pushed the limits much harder in the Jetson type vehicle. I flew that over quite a distance at greater heights because we had flown it long enough; we were a little more comfortable with the technology. But it was a truly magic carpet flight, and I'd love to be back there every day. It's one of the things that drives me forward is the incredible thrill of a vehicle that flies like that.
+Well, you know, that's probably the biggest thrill in my life is when I get the option to fly this. But you know, I have a large number of stockholders, and I only really have one vehicle. And until we get sufficient funding that we can build more vehicles, and perhaps I can develop the potential to have more lives because clearly this is a risky adventure. I think that that's an option that I can't pursue as much as I would like to because the few times I've had a chance to really push the limits, and of course I pushed the limits much harder in the Jetson type vehicle. I flew that over quite a distance at greater heights because we had flown it long enough; we were a little more comfortable with the technology. But it was a truly magic carpet flight, and I'd love to be back there every day. It's one of the things that drives me forward is the incredible thrill of a vehicle that flies like that.
 
 [01:11:07] Art Bell:  
 Of course, Paul, around the world, you know, it's my dream has been my dream for a long time, and it's got to be a fairly common dream. There have got to be others around the world working on this concept. What do you know?
@@ -694,10 +694,10 @@ I absolutely agree. I think it's to some extent it's a bit of a shame. I suppose
 Well, I hope not too. But there are signs that that may be just around the corner. So I'm very concerned, and I America should still be leading the way in this sort of development. And the Skycar is not just my dream, but many people's dream out there. Paul, and obviously yours. You're getting on in age. How old are you now?
 
 [01:29:10] Paul Moller:  
-I'm getting close to seventy. Fortunately, I still do a lot of things to try and slow down the aging process, because I became aware that this is going to take longer than I planned. So I'm doing a lot of, you know, watching my diet, doing a lot of exercise, and keeping in shape. I expect to live over a hundred because that's the way I want to be around to enjoy this.
+I'm getting close to 70. Fortunately, I still do a lot of things to try and slow down the aging process, because I became aware that this is going to take longer than I planned. So I'm doing a lot of, you know, watching my diet, doing a lot of exercise, and keeping in shape. I expect to live over 100 because that's the way I want to be around to enjoy this.
 
 [01:29:30] Art Bell:  
-Is it going to have to go that far? Are you going to have to live to be over a hundred to see the four person vehicle become a reality?
+Is it going to have to go that far? Are you going to have to live to be over 100 to see the four-person vehicle become a reality?
 
 [01:29:38] Paul Moller:  
 No, no. I'm just like to enjoy it for a few decades after I got it out there.
@@ -757,7 +757,7 @@ No, no, they don't. I suppose not. Is there any chance that you could cobble tog
 That's correct. But we and the main reason for that is the engines we were using up until recently were very limited in their power, but we have made a fairly major breakthrough in the amount of power we're getting out of the engine, and we're installing eight much more powerful engines. The previous engines had about 65 horsepower each, and we're putting in eight engines that have 120 horsepower each. They fit in the same space, and this would really allow us the extra power in case we lost a number of engines, or just the ability to control becomes a lot easier if you have excess power. And we're also building a lake, fairly sizable lake, over which we can do low-speed flights, not high-speed flights, because high-speed flights would definitely go up the altitude to do. But low-speed flights in an area untethered, where the press could observe them, and we have actually over 1,000 signups by the press to attend a flight next spring when we do this.
 
 [01:37:41] Art Bell:  
-Oh oh oh oh! This will occur next spring.
+Oh, oh, oh, oh! This will occur next spring.
 
 [01:37:43] Paul Moller:  
 We believe it will. It's we've got enough things going right now. The most of the tooling is complete for the new engine installation. We have the engines almost completely assembled. We have started the lake as a project to have complete in the next few months, and so once the weather clears in the spring, I believe we'll be in a position to give a demonstration that would be safe and at the same time show the full capabilities, short of conversion to full aerodynamic flight.
@@ -769,13 +769,13 @@ Where are you building this lake?
 We're building it at a commercial complex, one of my real estate projects that keep me alive in life, called the Milk Farm in Northern California. It's quite a famous commercial site. Many many years ago, and I'm resurrecting it. And as part of that, I'm building a lake, which would be part of the commercial complex. And I will use that at least initially for my test flights.
 
 [01:38:42] Art Bell:  
-I see. Well, then you are making progress. Some of the places,
+I see. Well, then you are making progress. Some of the places -
 
 [01:38:47] Paul Moller:  
-For anybody's interest, they could look up `milkfarm.net` on the and they can read about the site where the lake is going to be and where we would be doing our test flying.
+For anybody's interest, they could look up `milkfarm.net` on the - and they can read about the site where the lake is going to be and where we would be doing our test flying.
 
 [01:38:58] Art Bell:  
-People are very, Paul. People are very what's the right word? Impatient, you know, and they hear about something like this, and then the next thing they want to hear is that they can go out and buy one. And of course, as you've pointed out, we're talking about hundreds of millions of dollars of investment here, and some not very forward-looking companies. And you're just doing this on your own. So, like many pioneers, it is possible, Paul, that you may not see this come to fruition in your lifetime. I guess that's occurred to you.
+People are very, Paul - people are very - what's the right word? Impatient, you know, and they hear about something like this, and then the next thing they want to hear is that they can go out and buy one. And of course, as you've pointed out, we're talking about hundreds of millions of dollars of investment here, and some not very forward-looking companies. And you're just doing this on your own. So, like many pioneers, it is possible, Paul, that you may not see this come to fruition in your lifetime. I guess that's occurred to you.
 
 [01:39:32] Paul Moller:  
 Well, no, actually, it hasn't.
@@ -784,7 +784,7 @@ Well, no, actually, it hasn't.
 Well, you're an optimist.
 
 [01:39:37] Paul Moller:  
-No, if I wasn't an optimist, I wouldn't be here. But everything that I've done is generally taking longer than I planned. But certainly, when we set out to develop an engine that we've now completed that has a world market. Yeah, we succeeded when we went into the muffler business. We became the dominant manufacturer of these kind of products in the world. I think we're going to. I am sure we're going to be successful to some level. Now, will I see this as a replacement for the automobile? I don't think so. Not in my lifetime. But as a vehicle that can replace about forty percent of the miles we travel today on the highway, which is fifty miles and more, I say absolutely.
+No, if I wasn't an optimist, I wouldn't be here. But everything that I've done is generally taking longer than I planned. But certainly, when we set out to develop an engine that we've now completed that has a world market. Yeah, we succeeded when we went into the muffler business. We became the dominant manufacturer of these kind of products in the world. I think we're going to. I am sure we're going to be successful to some level. Now, will I see this as a replacement for the automobile? I don't think so. Not in my lifetime. But as a vehicle that can replace about 40% of the miles we travel today on the highway, which is 50 miles and more, I say absolutely.
 
 [01:40:16] Art Bell:  
 All right, well, Paul, hold it right there. We're at a break point from the Philippines. I'm Art Bell. This is Coast to Coast AM. Indeed, here I am. My guest is Paul Moller. He is the Skycar, Paul Moller, and he's been working on it for years. It's been his dream. What I want to do is a segment, a thirty-minute segment, and take questions from all of you in the audience. So, if you have a question about the Skycar, its progress, where it's eventually going to go, and how it's going to get there, pick up a telephone and join us now, and I'll get you on the air with Paul Moller. For me, it's a dream. I don't know. I guess I've all my life I've had this dream of personal flight, and I know I'm not alone. Here's a man working on it now, seventy years old. I guess we've been doing interviews now for about the past I don't know eight or ten years. Maybe Paul can fill me in on that. And we can all only hope that the Skycar will become reality. Paul Moller and your chance to speak with him in a moment. Once again, Paul Moller. As I said, we'll do a segment here and take questions from all of you about the Skycar and its progress, or in the view of some, its lack of progress. But Paul is one man, and I guess he's about $200 million into this project right now to get a car that would work and would sell for about a quarter of a million dollars. Expensive, but hey, for those with the dream, I think a lot of people would be willing to fork it over. It would take about another hundred million dollars. So, Paul, if you're there, I'd like to take some questions from the audience.
@@ -796,7 +796,7 @@ Sure.
 Great. Okay, here we go. West of the Rockies, you're on the air with Paul Moller.
 
 [01:42:19] Caller 9:  
-Hello, yeah, I. Hello, Mr. Bell. Hello, Mr. Moller. I've been seeing stuff on the internet about your car for ages, and it's so cool that you're doing this show. I just like to ask. You were discussing economics. Is it possible? And I know this may be a horribly horribly stupid question because I'm not informed about the subject at all. Is it possible to do mass transit vehicles? Because Boeing seems to be doing pretty well with their mass transit, and they make significantly more money if they can squeeze a few more people into the plane because they can sell it for more. So, like, would a bus be tenable or
+Hello, yeah, I - hello, Mr. Bell. Hello, Mr. Moller. I've been seeing stuff on the internet about your car for ages, and it's so cool that you're doing this show. I just like to ask. You were discussing economics. Is it possible? And I know this may be a horribly, horribly stupid question because I'm not informed about the subject at all. Is it possible to do mass transit vehicles? Because Boeing seems to be doing pretty well with their mass transit, and they make significantly more money if they can squeeze a few more people into the plane because they can sell it for more. So, like, would a bus be tenable or -
 
 [01:42:57] Art Bell:  
 Okay? A Moller?
@@ -901,16 +901,16 @@ Which overunity motor, sir? Hold it. Which overunity motor is that?
 Well, the overunity motor of any what they call an outside type motor is, say, in England for refrigerators and configure it and free it. It flies and it gets up in the air, and it's just a matter of spinnings, which is what he has on his craft.
 
 [01:54:04] Art Bell:  
-And if I'm not familiar with any overunity motor,
+And if I'm not familiar with any overunity motor -
 
 [01:54:09] Caller 15 (George):  
-Very good, John R. Searl. He has an overunity motor-
+Very good, John R. Searl. He has an overunity motor -
 
 [01:54:12] Art Bell:  
-All right, well, we'll certainly
+All right, well, we'll certainly -
 
 [01:54:14] Caller 15 (George):  
-Published in you know on the net and everything.
+Published in, you know, on the net and everything.
 
 [01:54:17] Art Bell:  
 Published on the net, okay. Well, Paul, what he's talking about, you know, what overunity is, don't you?
@@ -922,10 +922,10 @@ I'm familiar with what he's talking about, but the fact of the matter is, I've n
 Actually, the physics totally argues with it all the way. Wildcard line, you're on the air with Paul Moller. Hi.
 
 [01:54:41] Caller 16 (Mike):  
-Hello, evening, sir. This is Mike from West Palm, Florida.
+Hello, good evening, sir. This is Mike from West Palm, Florida.
 
 [01:54:46] Art Bell:  
-Yes, yes,
+Yes, yes.
 
 [01:54:47] Caller 16 (Mike):  
 And yes. My question for Dr. Moller is: Has the government even expressed any interest in the vehicle? Because the potential I see is a very. This would be a very good first responder vehicle.
@@ -949,13 +949,13 @@ And of course, the ethanol breakthrough is gigantic. So.
 Yes, absolutely. It's really well. First off, if something goes wrong, ethanol is so much safer in so many ways.
 
 [01:56:55] Art Bell:  
-Yeah, a good point. First time caller line, you're on the air with Paul Moller. Hi.
+Yeah, a good point. First-time caller line, you're on the air with Paul Moller. Hi.
 
 [01:57:00] Caller 18 (Vernon):  
 Hi, this is Vernon from Costa Mesa.
 
 [01:57:03] Art Bell:  
-Yes,
+Yes.
 
 [01:57:04] Caller 18 (Vernon):  
 I'm just a question about. I'm handicapped and I have hand control. Are these vehicles going to have hand controls for the handicap?
@@ -1028,7 +1028,7 @@ Wow.
 The one I bought. But A, my wife doesn't want a maid. B, then she wouldn't have much to do. She really likes doing it herself. And so the answer is we have maid's quarters, but we don't have a maid. That's it. So we just use it for I don't know washing, and we even have a maid's bathroom or a comfort room as they're called here. But no, we don't have a maid. But to give you some idea of the cost, if we did have a maid, it's about $30 to $40 at the most a month for a live-in maid.
 
 [02:06:05] Caller 20:  
-Unreal. Yeah, I know. There's what about like fifty to a hundred thousand Americans that are living in Philippines that are retired.
+Unreal. Yeah, I know. There's, what, about like 50,000 to 100,000 Americans that are living in Philippines that are retired.
 
 [02:06:14] Art Bell:  
 You know, that's interesting. I don't know what the number is, but there are quite a few of us.
@@ -1037,7 +1037,7 @@ You know, that's interesting. I don't know what the number is, but there are qui
 Unreal. I can't blame them though for those kind of prices.
 
 [02:06:22] Art Bell:  
-It's an amazing. Yeah, that's right. That's right. It's an amazing place. The they're wonderful people. I you will not find on the face of the globe a happier people than the Filipino people. They're just naturally happy.
+It's an amazing place. Yeah, that's right. That's right. It's an amazing place. The - they're wonderful people. I - you will not find on the face of the globe a happier people than the Filipino people. They're just naturally happy.
 
 [02:06:35] Caller 20:  
 All right, Art. Thanks a lot, man. You guys just keep doing that great work. Don't give.
@@ -1052,13 +1052,13 @@ You mean a lot to all of us.
 See you later. Yeah, it is an amazing place. It's absolutely an amazing place. Let's go to the wild card line and say, "Howdy!" You're on the air.
 
 [02:06:51] Caller 21 (John):  
-Hello, this is John from Long Island, New York.
+Hello, Art. This is John from Long Island, New York.
 
 [02:06:54] Art Bell:  
 Hi, John.
 
 [02:06:55] Caller 21 (John):  
-How you doing? Just have a couple of quick questions. Are you ever planning to move back to United States? And the second question is, do you feel besides that disturbing letter that you got, do you feel just as comfortable being in the Philippines that you know you would in the United States here back home?
+How are you doing? I just have a couple of quick questions. Are you ever planning to move back to United States? And the second question is, do you feel besides that disturbing letter that you got, do you feel just as comfortable being in the Philippines that you know you would in the United States here back home?
 
 [02:07:14] Art Bell:  
 Okay. Let's see. I'll try and answer both questions for you. Want to take it on the air? Yeah, I guess you do. Okay. All right. Let's see. Do I ever plan on going back to the U.S.? Well, yes, probably. No, possibly. I don't know. I really have not thought that far ahead yet. I did buy the condominium here in Manila, and I absolutely love it. And I'm here because that's where Airyn is. And so let's see. The second part. Do I feel comfortable here? Yes, I feel as comfortable here as I would anywhere else. Up until the time this letter began to circulate again. Now it is dangerous. There's you know there's I guess no two ways about it. It is dangerous. So it's something that I'm going to have to think a little bit about. But I don't know. As I say, this is not one of those things that you. I'm not a runner. I don't run away from things. I sometimes run to them, but not away from them. So, my inclination is not to run away from this. But I do. I'm realistic, and so I do recognize the danger from this damn letter and so it's something I'm thinking about. Will I ever come back? Yeah, maybe. Certainly, there's a lot back there for me, and so we'll see. I would like very much for Airyn to see the U.S. She is not one of those gals who particularly wants to live in the United States, but you know, one never knows. So who knows what the future holds? Let's go west of the Rockies and say, "Howdy!" You're on the air. Hello.
@@ -1094,7 +1094,7 @@ Well, it's actually pretty fun. It's scary, and yeah, it's all about alien abduc
 Well, thank you so very much, and I'm glad you enjoyed it. I guess it came as a surprise to you when my voice just popped out all of a sudden.
 
 [02:09:49] Caller 22:  
-Yeah, it made the game all of a sudden much more exciting to get to the next level, so I can hear the next phase of what was going on.
+Yeah, it made the game all of a sudden that much more exciting to get to the next level, so I can hear the next phase of what was going on.
 
 [02:09:58] Art Bell:  
 All right. Well, you're not all the way through it yet. I take it.
@@ -1121,7 +1121,7 @@ Nobody understands how it's occurring, why it's occurring. There are no wait a m
 And my theory is that perhaps if the interval is let's say for argument's sake 15 hours, that at seven and a half hours, seven and a half light hours distance from the Earth, there exists some sort of phenomenon which bounces the signal back and acts in a similar way as the signal was full strength when it came back. It has certain similarities or the certain same physical properties as gray line propagation.
 
 [02:12:18] Art Bell:  
-I guess that might be true. I you know the whole thing of LDEs is difficult if not impossible to explain. The laws of physics simply don't allow it. Radio travels at the speed of light, and so any sort of several second or greater delay is simply impossible. It's simply impossible. It could not be accounted for by bouncing off the moon, which is unlikely at the short wave frequencies anyway, which are reflected by the ionosphere, and so short of the moon, certainly nothing is going to come back full strength from any of our planets or anything of that order or note. So it's completely inexplicable. But I've had a lot of friends, amateur radio operators, who have experienced many, many, many seconds of delay, even up to a minute and more. I don't know about all the hours he was talking about, but even up to a minute is simply every bit as inexplicable as fifteen hours would be. Where is that signal going? How is it coming back? We have tested it six ways from Sunday, and I'm telling you, it is a truth that cannot be explained by any sort of conventional anything. Anything-it's amazing. East of the Rockies, you're on the air.
+I guess that might be true. I you know the whole thing of LDEs is difficult if not impossible to explain. The laws of physics simply don't allow it. Radio travels at the speed of light, and so any sort of several second or greater delay is simply impossible. It's simply impossible. It could not be accounted for by bouncing off the moon, which is unlikely at the short wave frequencies anyway, which are reflected by the ionosphere, and so short of the moon, certainly nothing is going to come back full strength from any of our planets or anything of that order or note. So it's completely inexplicable. But I've had a lot of friends, amateur radio operators, who have experienced many, many, many seconds of delay, even up to a minute and more. I don't know about all the hours he was talking about, but even up to a minute is simply every bit as inexplicable as fifteen hours would be. Where is that signal going? How is it coming back? We have tested it six ways from Sunday, and I'm telling you, it is a truth that cannot be explained by any sort of conventional anything. Anything - it's amazing. East of the Rockies, you're on the air.
 
 [02:13:32] Caller 24 (John):  
 Hey, Art, this is John from Springfield, Illinois.
@@ -1130,7 +1130,7 @@ Hey, Art, this is John from Springfield, Illinois.
 Yes, sir.
 
 [02:13:35] Caller 24 (John):  
-Talked to you a couple weeks ago about the oil spill in the Philippines. I just wanted to know that wasn't a joke-that was a true story. I was just-
+Talked to you a couple weeks ago about the oil spill in the Philippines. I just wanted to know that wasn't a joke - that was a true story. I was just -
 
 [02:13:42] Art Bell:  
 Oh, listen, you're talking about the hair, right?
@@ -1189,10 +1189,10 @@ Yes.
 Yeah. Good to get in for a change. The LDEs. There's another possibility, which I'm surprised you didn't think of, or maybe you did. Maybe there's somebody out there receiving our signals and deciding to say hi by repeating them back to us.
 
 [02:19:46] Art Bell:  
-Well, of course that's a possibility. Look, we've tested these extensively, and what I mean by that is we've. I guess he meant alien, but I thought well okay there's somebody out there recording and then quickly playing back in a number of seconds any given transmission, but that's not what's going on, because we actually had people moving frequencies randomly in a way that nobody could possibly-and I mean, nobody could possibly emulate-you just simply couldn't do it. Suddenly, without warning, you're on a slightly different frequency, so it simply couldn't be done. Now, could aliens be doing it? Well, yes, I suppose so. That wouldn't be my first thought, however. Why simply send our own signals back to us? Although, when you think about it, it certainly would send a message, wouldn't it? So, I guess there's nothing you can really rule out, but I would not think that that would be it. East of the Rockies, you're on the air.
+Well, of course that's a possibility. Look, we've tested these extensively, and what I mean by that is we've. I guess he meant alien, but I thought, well, okay, there's somebody out there recording and then quickly playing back in a number of seconds any given transmission, but that's not what's going on, because we actually had people moving frequencies randomly in a way that nobody could possibly - and I mean, nobody could possibly emulate - you just simply couldn't do it. Suddenly, without warning, you're on a slightly different frequency, so it simply couldn't be done. Now, could aliens be doing it? Well, yes, I suppose so. That wouldn't be my first thought, however. Why simply send our own signals back to us? Although, when you think about it, it certainly would send a message, wouldn't it? So, I guess there's nothing you can really rule out, but I would not think that that would be it. East of the Rockies, you're on the air. Hi.
 
 [02:20:50] Caller 27:  
-Hi. Hi, Art. Great talk to you. I wonder if you could would interview your wife.
+Hi, Art. Great to talk to you. I wonder if you could - would interview your wife.
 
 [02:20:59] Art Bell:  
 Well, I sort of did. I think it was a week or two ago. I interviewed her about a creature here in the Philippines. You must have missed that.
@@ -1204,7 +1204,7 @@ Yes, I did. Must have been on a Sunday.
 Could well have been. Yes.
 
 [02:21:15] Caller 27:  
-Yeah, I have to get up early on Monday, and Sundays are kind out for me.
+Yeah, I have to get up early on Monday, and Sundays are kind of out for me.
 
 [02:21:22] Art Bell:  
 I interviewed her about a creature called the aswang. You can hear that. I think probably on the, you know, in the archives if you have the archives available to you. But I would love to one day getting her to talk on the radio is not easy. She really doesn't want to, and that's most people, frankly. You know, you have to sort of drag them in here. So I did interview her briefly, and you can hear that in the archives. It would have been a Sunday or two Sundays ago, I think.
@@ -1261,7 +1261,7 @@ I have. Okay. The answer is I have all my ham gear here, and I'm in the process 
 Oh, okay. And I was also going to wonder if I had to send you my email address, so you could send me that tequila.
 
 [02:24:09] Art Bell:  
-That was a riot, wasn't it? Absolutely a riot. Yeah, I'll see what I can do. Send me your email address, okay?
+That thing was a riot, wasn't it? Absolutely a riot. Yeah, I'll see what I can do. Send me your email address, okay?
 
 [02:24:19] Caller 28:  
 Okay, and best wishes to you and your wife.
@@ -1273,10 +1273,16 @@ All right, buddy. Take care.
 Thank you.
 
 [02:24:23] Art Bell:  
-And by the way, if you want to reach me, I'm Art Bell A-R-T-B-E-L-L at aol dot com or Art Bell at mindspring dot com. That's probably the better way to go. Art Bell at mindspring m I n d s p r I n g. So that's Art Bell at mindspring dot com, and I depend on your articles, people sending relevant articles and things of interest, which I use in the beginning of the program and so I'm depending on all of you to do, and I always have all these years to do research for me. Wildcard line, you're on the air. Hi,
+And by the way, if you want to reach me, I'm Art Bell A-R-T-B-E-L-L at AOL dot com or Art Bell at MindSpring dot com. That's probably the better way to go. Art Bell at MindSpring, M-I-N-D-S-P-R-I-N-G. So that's Art Bell at MindSpring dot com, and I depend on your articles, people sending relevant articles and things of interest, which I use in the beginning of the program and so I'm depending on all of you to do, and I always have all these years to do research for me. Wildcard line, you're on the air. Hi.
 
 [02:24:54] Caller 29 (Sam):  
-Hey, hey, Sam in Michigan.
+Hey, Art.
+
+[02:24:55] Art Bell:  
+Hey.
+
+[02:24:55] Caller 29 (Sam):  
+Sam in Michigan.
 
 [02:24:57] Art Bell:  
 Yes, sir.
@@ -1306,19 +1312,19 @@ Well, I called him, and this was like four years ago, and he said they're ready.
 Great, great, oh, just great! All right, we'll see. People disappear. People end up elsewhere. People, all kinds of things seem to happen to people, but then we never get the product. And perhaps, as he just said, it'll just come sailing out of China one day, and there it will be. East of the Rockies, you're on the air. Hello.
 
 [02:27:25] Caller 30:  
-Hey, how you doing, Art?
+Hey, how are you doing, Art?
 
 [02:27:27] Art Bell:  
 Okay, sir.
 
 [02:27:28] Caller 30:  
-I'm sorry to hear about your trouble over there. I hope it all blows over soon. I wanted to ask you if you've gotten a chance to get out and listen to live music over in the Philippines. I'm a guitar player. I was wondering if.
+I'm sorry to hear about your trouble over there. I hope it all blows over soon. I wanted to ask you if you've gotten a chance to get out and listen to any live music over in the Philippines. I'm a guitar player. I was wondering if -
 
 [02:27:40] Art Bell:  
-Well, the answer is absolutely yes. We went to a concert here just I don't know three weeks ago, and we're going to the Bee Gees in November. So there's a lot of music here, buddy.
+Well, the answer is absolutely yes. We went to a concert here just, I don't know, three weeks ago, and we're going to the Bee Gees in November. So there's a lot of music here, buddy.
 
 [02:27:51] Caller 30:  
-Yeah, cool. All right, it's interesting. I got to check that out. Also, I was wondering how you're doing with the smoking thing. If you stayed quit, or
+Yeah, cool. All right, it's interesting. I got to check that out. Also, I was wondering how you're doing with the smoking thing. If you stayed quit, or -
 
 [02:28:01] Art Bell:  
 Okay.
@@ -1327,7 +1333,7 @@ Okay.
 Sore subject. You don't have to answer. I understand.
 
 [02:28:04] Art Bell:  
-No, no, no, no, no, no. I'll answer. I'm doing quite well. This is repetitive. I've cut down to about a tenth of what I've been smoking in all at all times, except when I'm on the air. Now the radio bone, I can assure you, and radio people out there, you know this is true, is directly connected to the smoking bone. I'm not a drinker, but I believe that anybody who drinks who goes to a bar, will tell you that the drinking bone is connected to the smoking bone. Well, the radio bone is also every bit as much connected to the smoking bone as is the drinking bone. So when I'm on the air, I don't have an opportunity to chew gum, and that's what I've been doing otherwise is chewing nicotine gum to try and cut down. So I would say I'm doing okay in view of how much I did smoke, which was almost all the time. I've done quite well-about a tenth of what I used to smoke. Wildcard line, you're on the air.
+No, no, no, no, no, no. I'll answer. I'm doing quite well. This is repetitive. I've cut down to about a tenth of what I've been smoking in all at all times, except when I'm on the air. Now the radio bone, I can assure you, and radio people out there, you know this is true, is directly connected to the smoking bone. I'm not a drinker, but I believe that anybody who drinks who goes to a bar, will tell you that the drinking bone is connected to the smoking bone. Well, the radio bone is also every bit as much connected to the smoking bone as is the drinking bone. So when I'm on the air, I don't have an opportunity to chew gum, and that's what I've been doing otherwise is chewing nicotine gum to try and cut down. So I would say I'm doing okay in view of how much I did smoke, which was almost all the time. I've done quite well - about a tenth of what I used to smoke. Wildcard line, you're on the air.
 
 [02:29:03] Caller 31 (Jessica):  
 Hi, this is Jessica from Albuquerque, New Mexico.
@@ -1363,10 +1369,10 @@ Well, I in that case, I don't know what to tell you. I guess you'll just have to
 Well, I don't think they're like violent or anything. It's just they move things, and I'm like, where did that come from?
 
 [02:30:34] Art Bell:  
-I if it was me, which it's not, of course, I think that I would, if I'd seen enough of that, things moving on their own, and all the rest of that, I'd probably move on. But then again, that's just me. Let's go here and say you're on the air, Coast to Coast AM with Art Bell. Howdy.
+I - if it was me, which it's not, of course, I think that I would, if I'd seen enough of that, things moving on their own, and all the rest of that, I'd probably move on. But then again, that's just me. Let's go here and say you're on the air, Coast to Coast AM with Art Bell. Howdy.
 
 [02:30:52] Caller 32 (Tim):  
-Yeah, Art, how you doing? This is Tim in Salem, Missouri.
+Yeah, Art, how are you doing? This is Tim in Salem, Missouri.
 
 [02:30:54] Art Bell:  
 I'm fine, Tim.
@@ -1396,7 +1402,7 @@ Okay, have you considered that a tape recorder recording silence is recording a 
 I think that's fair. Sure.
 
 [02:31:36] Caller 32 (Tim):  
-Okay, and some of the theories behind the Global Consciousness Project are that the human conscious global consciousness field can imprint on random events.
+Okay, and some of the theories behind the Global Consciousness Project are that the human conscious - global consciousness field can imprint on random events.
 
 [02:31:47] Art Bell:  
 Absolutely correct.
@@ -1408,7 +1414,7 @@ So my question is, isn't it possible that maybe we're not recording the dead? Ma
 Maybe. Fascinating. That's absolutely possible.
 
 [02:32:00] Caller 32 (Tim):  
-Maybe what's happening is just like the eggs from the Princeton project, the random events of recording silence were actually picking up. Oh, it could be anything. Anything emotional, I would think. Obviously, that's just a something that occurred to me. I'm not really sure specifically how we would go about testing such a theory. Obviously,
+Maybe what's happening is just like the Eggs from the Princeton project, the random events of recording silence were actually picking up. Oh, it could be anything. Anything emotional, I would think. Obviously, that's just a - something that occurred to me. I'm not really sure specifically how we would go about testing such a theory. Obviously -
 
 [02:32:22] Art Bell:  
 Nor am I. But I've got to say, it's an absolutely fascinating theory. And next time that I have the EVP people on, I'll run it by them.
@@ -1420,10 +1426,10 @@ Okay, that's an excellent thing. I'd be interested to hear what they have to say
 Cool idea.
 
 [02:32:59] Caller 32 (Tim):  
-I just thought I'd run that by Art. Thanks a lot.
+I just thought I'd run that by, Art. Thanks a lot.
 
 [02:33:01] Art Bell:  
-Thank you. That really is a cool idea, and he's absolutely right about the random nature of what would be recorded, either digitally or with an analog machine. Whether it would be audio or video, the possibility of an imprint by consciousness certainly can't be overlooked. And I wonder if that's something they've looked at at Princeton. Wow. Depend on all of you out there. First time caller line, you're on the air. Hi.
+Thank you. That really is a cool idea, and he's absolutely right about the random nature of what would be recorded, either digitally or with an analog machine. Whether it would be audio or video, the possibility of an imprint by consciousness certainly can't be overlooked. And I wonder if that's something they've looked at at Princeton. Wow. Depend on all of you out there. First-time caller line, you're on the air. Hi.
 
 [02:33:31] Caller 33:  
 Hello.
@@ -1432,13 +1438,13 @@ Hello.
 Hello.
 
 [02:33:33] Caller 33:  
-Yeah, I had a question just about a. It's more of an opinion question to ask of you, really. It has to do with the thought of extraterrestrials actually existing. Some experts have said that you know we are alone, or people have the opinion that we're alone on the Earth. Don't you think that for someone to think that is actually kind of an arrogant statement, considering the vastness of the universe?
+Yeah, I had a question just about a - it's more of an opinion question to ask of you, really. It has to do with the thought of extraterrestrials actually existing. Some experts have said that you know we are alone, or people have the opinion that we're alone on the Earth. Don't you think that for someone to think that is actually kind of an arrogant statement, considering the vastness of the universe?
 
 [02:34:00] Art Bell:  
 I do, yes.
 
 [02:34:01] Caller 33:  
-Though I mean, is it just people that are just being extremely narrow-minded about the possibility of? I mean, because
+Though I mean, is it just people that are just being extremely narrow-minded about the possibility of? I mean, because -
 
 [02:34:11] Art Bell:  
 I would say yes, it's people being very narrow-minded. Yes, I agree with you.
@@ -1459,19 +1465,19 @@ Okay. All right. Thank you very much, and take care. And that's part of what thi
 Hi, Art. This is Gary calling from Palm Springs, California.
 
 [02:35:08] Art Bell:  
-Yes,
+Yes.
 
 [02:35:08] Caller 34 (Gary):  
 And I know you probably must be aware of all of the immigration talk that's been going on in the United States for
 
 [02:35:16] Art Bell:  
-Oh yes, yes yes.
+Oh yes, yes, yes.
 
 [02:35:17] Caller 34 (Gary):  
-And my question for you is actually concerning the Philippines. I mean, it's so difficult for a Philippine national to get into the United States unless they're married to a U.S. citizen. Is it just as equally difficult for an American to get into the Philippines? Or in your own case, was there any? What you know, what kind of status did you get? Did you get a?
+And my question for you is actually concerning the Philippines. I mean, it's so difficult for a Philippine national to get into the United States unless they're married to a U.S. citizen. Is it just as equally difficult for an American to get into the Philippines? Or in your own case, was there any? What you know, what kind of status did you get? Did you get a -
 
 [02:35:41] Art Bell:  
-Okay, the answer to that is no. It is not, of course, as difficult. And I joined an organization here called the P.R.A. That's Papa Radio Alpha. You can look it up on the internet, and it allows me. I hold a little card, and it's not exactly a dual citizenship kind of deal, but it allows me to come and go as I wish from the Philippines. It's a permanent visa, or you could consider it kind of like a
+Okay, the answer to that is no. It is not, of course, as difficult. And I joined an organization here called the P.R.A. That's Papa Radio Alpha. You can look it up on the internet, and it allows me. I hold a little card, and it's not exactly a dual citizenship kind of deal, but it allows me to come and go as I wish from the Philippines. It's a permanent visa, or you could consider it kind of like a -
 
 [02:36:09] Caller 34 (Gary):  
 Residence card.
