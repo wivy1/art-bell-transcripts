@@ -1887,7 +1887,7 @@ When you have an OBE, you're going inward into the universe and experiencing hig
 Slow up, William. What if I were to ask you to answer? I mean, you're telling me that you can answer those questions. You've obviously asked. I don't know the answer to those questions. Would you like to actually try to answer a few of them based on knowledge gained with OBEs?
 
 [01:16:43] William Buhlman:  
-Well, number one, I know for fact that I am pure consciousness without a body. I know from prolonging. Let me share a little story. As I prolong my OBEs, my humanoid form dissolves away, and I've done this many, many times. In other words, even our most of our self concepts are totally incorrect because we're programmed to believe that we're physical beings.
+Well, number one, I know for a fact that I am pure consciousness without a body. I know from prolonging. Let me share a little story. As I prolong my OBEs, my humanoid form dissolves away, and I've done this many, many times. In other words, even our most of our self concepts are totally incorrect because we're programmed to believe that we're physical beings.
 
 [01:17:12] Art Bell:  
 Do you have? This has always been of interest to me. One can do actual travel while out of the body. You can actually pick your destinations, and right?
@@ -1947,7 +1947,7 @@ Absolutely.
 But in another dimension, there may not be time as we understand it-the present, the past, the future-linear time, the way we. So, we're Zovana measuring it here. That may not even exist, and so I can't relate then to what that means in terms of what kind of consciousness could be in that environment.
 
 [01:21:28] William Buhlman:  
-Well, it actually is not as radical for most people. It's not as radical as it changes you may think, because most people will, let's just say, when they make the transition of death, they will find themselves on-and I hate the word astral-but that becomes such a common phrase.
+Well, it actually is not as radical for most people. It's not as radical a change as you may think, because most people will, let's just say, when they make the transition of death, they will find themselves on-and I hate the word astral-but that becomes such a common phrase.
 
 [01:21:46] Art Bell:  
 Got to use a word.
@@ -2228,7 +2228,7 @@ Well, see, I guess that's what our big argument about here is about here, right?
 Art, I think that leave that up for the for all the listeners to explore it themselves.
 
 [01:42:25] William Buhlman:  
-What I say, I can't prove this. No more than the doctor can prove his viewpoint. What I ask people to do is just logically explore it for yourself. If if you see techniques, and if you feel inclined to try these techniques, which have been proven over many many decades to work. Try them for yourself. Believe me, back in '72 when I had my first experience, I didn't believe this was true. I was a I was an agnostic that wouldn't have. Somebody told me about this, I would said they were crazy or smoking pot or something. But I had at least the open mind to try it, and for 30 days I tried one of the techniques, and that's when I had my first experience, and it tell you changed my entire self conception.
+What I say, I can't prove this. No more than the doctor can prove his viewpoint. What I ask people to do is just logically explore it for yourself. If if you see techniques, and if you feel inclined to try these techniques, which have been proven over many many decades to work. Try them for yourself. Believe me, back in '72 when I had my first experience, I didn't believe this was true. I was a I was an agnostic that wouldn't have- if somebody told me about this, I would have said they were crazy or smoking pot or something. But I had at least the open mind to try it, and for 30 days I tried one of the techniques, and that's when I had my first experience, and I tell you, it changed my entire self-conception.
 
 [01:43:15] Art Bell:  
 I'm also getting quite a few messages, William. Let's back up to the pot comment for a second about ketamine, about some other drugs that are said to assist either OBEs or NDEs or this kind of experience. What's your whole take on the drug angle?
@@ -2381,7 +2381,7 @@ Oh, in other words, because we are conditioned to sleep unconscious in our beds.
 Yes.
 
 [01:54:40] William Buhlman:  
-And that's of course not the result we want. Now it's important to move change the environment, so the result is different. The ideal is to create a meditation area devoted to this practice. I use my sofa. Most of my experiences, or at least the vast majority of them, have been not in my bed but on my sofa.
+And that's of course not the result we want. Now it's important to move to change the environment, so the result is different. The ideal is to create a meditation area devoted to this practice. I use my sofa. Most of my experiences, or at least the vast majority of them, have been not in my bed but on my sofa.
 
 [01:55:04] William Buhlman:  
 And this is a very effective technique. Now, it takes some discipline because you're interrupting your REM period. This is also called the interrupted sleep or the sleep deprivation technique. But it's basically you're interfering with your REM cycle.
@@ -2593,7 +2593,7 @@ The same way as you do when you watch TV.
 Yes,
 
 [02:06:51] William Buhlman:  
-It's these are different states of consciousness. You're no longer in beta. Some people go as deep as theta, while they're at the computer. I know I do on occasions. I go really deep. I find myself zoning out completely, and a lot of people do that. But we and I think once you enter in that altered state of consciousness, then we're back. Remember what we were talking about with the ghost.
+It's these are different states of consciousness. You're no longer in beta. Some people go as deep as theta, while they're at the computer. I know I do on occasions. I go really deep. I find myself zoning out completely, and a lot of people do that. But we and I think once you enter in that altered state of consciousness, then we're back to, remember what we were talking about with the ghost?
 
 [02:07:15] Art Bell:  
 Yes,
@@ -2716,7 +2716,7 @@ But it's the same kind of scenario. Your mind is interpreting that as a flying d
 Giving everybody a chance to have a proper little laugh. My best flying dream ever was in New York City, and it was I was on top of the Empire State Building, and somebody sprinkled me with pixie dust. Gosh, wasn't pixie dust? I don't know. They just tossed some dust on me like little sprinkles of something, and I was able to fly at will over New York City. It was the most fun I ever had in my whole life, just zipping around the high-rise buildings, I did that. So have your laugh, but that that was my my one of my flying dreams. I have some pretty good ones.
 
 [02:19:39] William Buhlman:  
-And you know that's very common. That's that's the type of thing that people, the jerk awake that you mentioned at the intro. You know that's what a lot of everybody out there listening probably has experienced at some time in their life, laying in their bed or laying on the couch taking a nap, and then suddenly you feel like you just fell out of the sky and fell on your sofa.
+And you know that's very common. That's that's the type of thing that people, the jerk awake that you mentioned at the intro. You know that's what a lot of people, everybody out there listening probably has experienced at some time in their life, laying in their bed or laying on the couch taking a nap, and then suddenly you feel like you just fell out of the sky and fell on your sofa.
 
 [02:20:00] Art Bell:  
 Yeah, that's right.
@@ -3277,7 +3277,7 @@ Hello. This is Larry in Fort Lauderdale.
 Hi, Larry.
 
 [02:46:06] Caller 16 (Larry):  
-I had a question. I had a dream, and I've had a few times in my life where I'm like flying, like other callers have said, and I'm like flying over water. But the thing that surprises me the most while it's happening is it's not the fact that I'm flying, but that the method and ability I was using to fly seems so familiar, and that I always had this ability, this feeling, and it seems so natural and so normal. And I was more amazed at that feeling that I always had the ability in me to fly than flying itself, which was you know a beautiful scene over the ocean. Is something like this common?
+I had a question. I had a dream, and I've had it a few times in my life where I'm like flying, like other callers have said, and I'm like flying over water. But the thing that surprises me the most while it's happening is it's not the fact that I'm flying, but that the method and ability I was using to fly seems so familiar, and that I always had this ability, this feeling, and it seems so natural and so normal. And I was more amazed at that feeling that I always had the ability in me to fly than flying itself, which was you know a beautiful scene over the ocean. Is something like this common?
 
 [02:46:44] William Buhlman:  
 Yes, it is. Boy, that's one of the things that always blew me away. I that's that's one of my favorite things to do during an OBE. I'll be fully conscious. I call it upgrading. I say awareness now. My saying I mean thinking, focused thought, awareness now, and then you can take off like a bird. If you think you have that ability, you have the ability. And I was amazed the first time I flew. Is not only did I do it, but I did it extremely well, and that's what caught my attention. Was that God? I'm good at this. First time out of the chute because we've all done this before.
@@ -3349,7 +3349,7 @@ That's what I think that actually I feel strongly that the movie was written on 
 All right, we're way short on time here. Of your two books, for those who are intrigued tonight, and I can tell you they're legion. Would you recommend they begin with your first book or just dive straight into number two?
 
 [02:50:28] William Buhlman:  
-I would say probably number. I'd go with Adventures Beyond the Body, but I would see they're both so different. I would recommend both because one of them is my experiences. Adventures Beyond the Body focuses on my 25 years back then of experiences, where Secret of the Soul was based on hundreds of other people's experiences. So you get a whole different viewpoint of the subject, and that's why I thought it was important to write the second book because I didn't want this to be, you know, about me or what you know, and that's what ends up happening so many books out there.
+I would say probably number. I'd go with Adventures Beyond the Body, but I would see they're both so different. I would recommend both because one of them is my experiences. Adventures Beyond the Body focuses on my 25 years back then of experiences, where Secret of the Soul was based on hundreds of other people's experiences. So you get a whole different viewpoint of the subject, and that's why I thought it was important to write the second book because I didn't want this to be, you know, about me or what you know, and that's what ends up happening in so many books out there.
 
 [02:51:09] Art Bell:  
 Yes,
