@@ -1113,7 +1113,13 @@ I bet he was.
 I love elk steak. You got a great website, Art, and usually I'm listening to you on the internet, but I'm out of time, so I'm out in my car tonight.
 
 [01:14:40] Art Bell:  
-All right, thank you. That's real devotion to go out to your home. Thanks for the story. East of the Rockies, you're on the air with Don Zaidle. Hi.
+All right, thank you. That's real devotion to go out to your home.
+
+[01:14:43] Don Zaidle:  
+Thanks for the story.
+
+[01:14:44] Art Bell:  
+East of the Rockies, you're on the air with Don Zaidle. Hi.
 
 [01:14:47] Caller 3:  
 Hey there.
@@ -1125,7 +1131,10 @@ Hey there.
 I've got a question for Don concerning wolf hybrids.
 
 [01:14:55] Art Bell:  
-All right, where are you? Oh my God,
+All right, where are you?
+
+[01:14:56] Don Zaidle:  
+Oh my God.
 
 [01:14:56] Caller 3:  
 I am in Nashville.
