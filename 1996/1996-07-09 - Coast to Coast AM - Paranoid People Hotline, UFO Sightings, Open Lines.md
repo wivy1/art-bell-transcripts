@@ -611,7 +611,7 @@ Hold on a few minutes. I need to spray some Leprechaun on my torched dialing fin
 Where are you, sir?
 
 [00:45:45] Caller 9:  
-KTRA, Houston, Texas.
+KTRH, Houston, Texas.
 
 [00:45:47] Art Bell:  
 Houston,
