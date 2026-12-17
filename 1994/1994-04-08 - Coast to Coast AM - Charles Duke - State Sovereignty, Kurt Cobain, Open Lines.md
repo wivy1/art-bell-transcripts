@@ -382,7 +382,7 @@ Oh yeah, yeah. And the majority of the people that work there really don't work,
 And yeah, yeah, that's right. And so you've actually seen this now with your own eyes.
 
 [00:37:24] Caller 5:  
-I've seen people get caught and get escorted out. And let me tell you, these are good paying jobs. These jobs pay thirty, forty thousand dollars a year, and and people are are are so stupid that they're opening up and trying to rip off the mail. Some of them get caught.
+I've seen people get caught and get escorted out. And let me tell you, these are good paying jobs. These jobs pay thirty, forty thousand dollars a year, and and people are so stupid that they're opening up and trying to rip off the mail. Some of them get caught.
 
 [00:37:40] Art Bell:  
 They're also they're also very carefully screened before they're employed, aren't they?
@@ -594,7 +594,7 @@ Actually, there need not be any cost. What this will do is put Colorado in a pos
 Now, of course, isn't the federal government then? You say this is a nice and bloodless way to do it, but isn't there liable to be some political blood over this, and/or some cost to it? In other words, at some point that you decline a mandate, they're going to say, "All right, well, the federal dollars in this area or that area are therefore cut off."
 
 [00:57:27] Charles Duke:  
-Well, you know, that's always their threat. Their their their life is their money, and the way that we're going to take care of that, I will certainly be sponsoring bills next year, and what I'm recommending to the other states that have contacted me, and by the way, we have what I would consider serious inquiries from about 20 states so far.
+Well, you know, that's always their threat. Their life is their money, and the way that we're going to take care of that, I will certainly be sponsoring bills next year, and what I'm recommending to the other states that have contacted me, and by the way, we have what I would consider serious inquiries from about 20 states so far.
 
 But what I'm recommending to those states, what happens right now is people fill out their federal income tax and they send it more or less to a distribution center. In our case, it's Utah,
 
@@ -744,7 +744,7 @@ Oh, I'm sorry. I'm first time caller. I don't know the. I'm calling from Wash, B
 All right. Very good.
 
 [01:11:33] Caller 7:  
-And you mentioned just a couple minutes ago some sort of a primal feeling when this issue came up, and boy, you put it you put it better than I could have. Listening to you talk, I can't describe the excitement and just the the feeling of of a weight being lifted off. I I I and many friends have been so depressed for the last six months. It's hard to describe.
+And you mentioned just a couple minutes ago some sort of a primal feeling when this issue came up, and boy, you put it you put it better than I could have. Listening to you talk, I can't describe the excitement and just the the feeling of of a weight being lifted off. I and many friends have been so depressed for the last six months. It's hard to describe.
 
 [01:11:56] Charles Duke:  
 Well, we have cause to to feel that way, and and I'm really happy that it's helping you as it has helped us.
@@ -774,7 +774,7 @@ Yes.
 And you know, you this is a game of high stakes. I don't want to minimize that at all. It's very high stakes. what I would propose is that the the power of the courts is also defined by the Constitution, and you may simply ignore their rulings. I know that comes as it sort of rocks the mind a little bit that you really don't have to listen to them, but you can let them sit there and rant and rave and you know stamp their feet and hold their breath until they turn red in the face, and you know it really doesn't matter. You're a sovereign state; you don't have to listen to the feds. Do that, my opinion,
 
 [01:14:08] Caller 7:  
-And and I I hope you're right, but I'm old enough to remember the the Little Rock, Arkansas, as a matter of fact, and the schoolhouse door, now the motives were were in my mind very evil and and and unfortunately really tarnished states' rights and the image of states' rights. But for
+And and I I hope you're right, but I'm old enough to remember the the Little Rock, Arkansas, as a matter of fact, and the schoolhouse door, now the motives were were in my mind very evil and unfortunately really tarnished states' rights and the image of states' rights. But for
 
 [01:14:24] Art Bell:  
 Sure,
@@ -1075,7 +1075,7 @@ It is. I the very same way when I do a program. It's exciting and stimulating, a
 [01:28:49] Charles Duke:  
 Indeed, it is. We've had these inquiries from the other states, and and talking with people, and and hearing the hope in their voice, and and hearing the just the good words that people have to say about this. I can tell you, it's without any question the most rewarding time of my life. Carrying this, I had no dream that it would do this.
 
-I really just thought I was going to put it forth, and well, we'll try to stand up to him on this EPA. And then the more I got to reading this and talking with people who are more scholarly than I, you know, and and and just trying to understand what kind of thing we're dealing with here, and then suddenly this came to me, and I thought, gosh, why don't we just do that? And then before I knew it, it just took off.
+I really just thought I was going to put it forth, and well, we'll try to stand up to him on this EPA. And then the more I got to reading this and talking with people who are more scholarly than I, you know, and just trying to understand what kind of thing we're dealing with here, and then suddenly this came to me, and I thought, gosh, why don't we just do that? And then before I knew it, it just took off.
 
 [01:29:39] Art Bell:  
 And in a way, you're betting the federal government folds its cards, aren't you?
@@ -1149,7 +1149,7 @@ Well, it takes effect, of course, on the moment that the Senate passes the major
 I think that'd be a good idea because it explains it so well. Listen on the air, please, caller. Go ahead.
 
 [01:33:16] Charles Duke:  
-Yeah, the the the business paragraph says that the state of Colorado hereby claims sovereignty under the Tenth Amendment to the Constitution of the United States over all powers not otherwise enumerated and granted to the federal government by the United States Constitution. So, what it is is a declaration of sovereignty to not only Washington but to the rest of the world.
+Yeah, the business paragraph says that the state of Colorado hereby claims sovereignty under the Tenth Amendment to the Constitution of the United States over all powers not otherwise enumerated and granted to the federal government by the United States Constitution. So, what it is is a declaration of sovereignty to not only Washington but to the rest of the world.
 
 And I think if you know if there are some education proposals out there, that is within the province of the state to take care of that. And you may simply you have that power, and the only reason that the feds can have it is if you grant it to them. But if you choose not to do that, then you are. It is totally within the span of your control to do that.
 
@@ -1195,7 +1195,7 @@ God bless and keep you both, gentlemen. Thank you. From the People's Republic of
 Well, you know, I haven't really treated. I would not necessarily want to venture a guess there as to what might happen with the Indian nations. That's a a special problem all all its own. I've never been happy with the fact that the Indians are not full citizens like the rest of us, and that they have reservations and and they're exempt from a lot of other laws. And to me, if we really want to be the melting pot, let's get rid of all that nonsense and grant them every other privilege that every other American citizen has, and get rid of the reservations and and go on about our business. So I really would prefer, before answering that explicitly, I'd prefer to hear from some of the legal scholars that might want to tell me what might happen there. Okay, I'm sure that most legislates. We have a lot of Indian reservations here in Colorado.
 
 [01:39:02] Caller 14:  
-Oh, I know you do. I and and I don't mean to to to cast aspersions on the on the Indian reservations or the people on them. Right. These are different. A number of a number of the of the Indian tribes are trying to establish Vegas-style casino gambling as a as a revenue source, and they're asserting their right to do so under their sovereignty. Right. Yes. They that they are not subject to the laws of of the states within which their reservations lie.
+Oh, I know you do. I and and I don't mean to cast aspersions on the on the Indian reservations or the people on them. Right. These are different. A number of a number of the of the Indian tribes are trying to establish Vegas-style casino gambling as a as a revenue source, and they're asserting their right to do so under their sovereignty. Right. Yes. They that they are not subject to the laws of of the states within which their reservations lie.
 
 [01:39:35] Art Bell:  
 That's a very good point, caller. And so then, in effect, representative, they're doing in a way what you're also trying to do. But in answering his question, you suggested that they would be better integrated into the larger society, and the reservations would disappear.
@@ -2353,7 +2353,7 @@ Yes,
 I don't know much about the particular character in question, but it was, in fact, the man who called earlier did say that it was originally meant to describe the their look. Their, you know, the Levi's with no knees.
 
 [02:40:02] Art Bell:  
-Yeah, kind of a ragtag. Got it from the the the local, you know, cheap store. Look, yeah, I understand.
+Yeah, kind of a ragtag. Got it from the local, you know, cheap store. Look, yeah, I understand.
 
 [02:40:12] Caller 32 (Tom):  
 It it's like like everybody thinks that the word dope was, you know, brought on by dopers. It was actually probably somebody that that doesn't take it is describing, you know, what happens to an idiot when they when they get on it.
