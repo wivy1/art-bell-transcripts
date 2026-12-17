@@ -578,7 +578,7 @@ All right. Well, all right. So, so smaller and dumber. Now, here's a story for y
 Interesting thing just popped onto my website. You might want to see it. Sent to me allegedly by a police officer from Omaha, who says last year a fellow officer who wants to remain anonymous and I were posing for a photograph taken by another officer. When we got the picture, and they're in uniform, by the way, it showed a strange object in the background. It looked like a spaceship. All the guys at the station said I should send it to you and see what you think it could be. So I'm asking you, Art, what do you think? What is it? Well, I don't know. You know, usually when you look at these photographs, and I don't want to offend you, officer, usually when you look at these photographs, it is a UFO that looks like the you know the stenciled in fake object, right? And and it's probably just an artifact of the camera or the JPEG, you know, that he said. But the police officers look like they were drawn in. You know, the UFO is real, but the police officers look like they were drawn in. I'm sure that's not the case. I'm sure it's just an artifact of the photograph. But you might want to take a look. It is interesting. I mean, it's a classic saucer cut behind this building, behind these police officers, looking over the water. That's on the website right now, `ArtBell.com`.
 
 [01:08:34] Art Bell:  
-Now this is pretty interesting stuff, and I don't want to give anything away before we do it. But Linda Moulton Howe will be here Wednesday night, and she has just obtained another interview with Paulina Zelitsky down in Havana. And you know they've made this incredible discovery, and it's even going to get stranger. I know what the story is, but I'm not going to give it away here. I'm going to let Linda tell you what Paulina Zelitsky is now found 2,200 feet below the water off the coast of Cuba. Now we already know this much that Zelitsky has side-scan radar, and now more that shows what seems to be an underwater city there. Now I'm talking about pyramidal shapes, pyramidal buildings, what appear to be buildings and roads and wide open areas and areas of civilization, roads, you know, buildings. These are things I'm talking about, folks, under the water, a half a mile under the water in off the coast of Cuba. Now there are startling new things we're about to learn later this week about this story, but in the meantime, it seems to me that it might relate to what my guest right now, John Cogan, is saying. John, would it surprise you if they confirm that in fact there is a city, a whole area of geography, found off the coast of Cuba, nearly a half mile below? Which, if you were talking about the evolution of man, would have to be millions and millions of years ago. Certainly, ice ages would not account for a city a half mile below the ocean. No way. The last ice age might account for nine hundred feet, they say, not twenty-two hundred feet. Great
+Now this is pretty interesting stuff, and I don't want to give anything away before we do it. But Linda Moulton Howe will be here Wednesday night, and she has just obtained another interview with Paulina Zelitsky down in Havana. And you know they've made this incredible discovery, and it's even going to get stranger. I know what the story is, but I'm not going to give it away here. I'm going to let Linda tell you what Paulina Zelitsky has now found 2,200 feet below the water off the coast of Cuba. Now we already know this much that Zelitsky has side-scan radar, and now more that shows what seems to be an underwater city there. Now I'm talking about pyramidal shapes, pyramidal buildings, what appear to be buildings and roads and wide open areas and areas of civilization, roads, you know, buildings. These are things I'm talking about, folks, under the water, a half a mile under the water in off the coast of Cuba. Now there are startling new things we're about to learn later this week about this story, but in the meantime, it seems to me that it might relate to what my guest right now, John Cogan, is saying. John, would it surprise you if they confirm that in fact there is a city, a whole area of geography, found off the coast of Cuba, nearly a half mile below? Which, if you were talking about the evolution of man, would have to be millions and millions of years ago. Certainly, ice ages would not account for a city a half mile below the ocean. No way. The last ice age might account for nine hundred feet, they say, not twenty-two hundred feet. Great
 
 [01:10:24] John Cogan:  
 Honor. Yeah, I agree, hundred percent. I've heard about that. There is a possibility of subsidence of the ocean bottom. It might have been higher, and it was taken down. The asteroid caused the Mid-Atlantic Ocean to go down about 10,000 feet. It sunk the Mid-Atlantic Ridge, the mountain chain that was pretty much above. That might have it might have affected Cuba in that way too. So it's quite possible that there is a city there, and and there may be an explanation along that line.
@@ -1207,10 +1207,10 @@ But they have also dates that precedes their history that go very far back in ti
 Huh? And and what does it contend?
 
 [01:53:41] Caller 7 (Melvin):  
-Well, here's there's a thing they brought up that they didn't comment about. They computated dates on stelae in Quiriguá, and they have dates that go back on two of them on Stela F. The date is 91 million 683,390 years in the past. So I went to a used bookstore and I looked at geology books and books about the evolution of the Earth, and that's about the time that the mammals started becoming dominant.
+Well, here's there's a thing they brought up that they didn't comment about. They computated dates on stelae in Quiriguá, and they have dates that go back on two of them on Stela F. The date is 91,683,390 years in the past. So I went to a used bookstore and I looked at geology books and books about the evolution of the Earth, and that's about the time that the mammals started becoming dominant.
 
 [01:54:22] Art Bell:  
-91 million years.
+91 million years?
 
 [01:54:23] Caller 7 (Melvin):  
 Yeah, and then there's another date that I also looked up, and it's 7 Ahau 3 Pop. It says some 400 million years before the erection of this monument. You know, the monument that the date was carved in. I looked that up, and that came real close to the date when creatures started coming out of the ocean and evolving on land.
@@ -1558,10 +1558,10 @@ Well, and again, divide that by you know six tenths of that, and you've got mile
 Well, not according to the the seafloor topography maps that I have from National Geographic.
 
 [02:17:24] John Cogan:  
-Well, man, it on mine it's clear as a bell that
+Well, man, on mine it's clear as a bell that it's there.
 
 [02:17:27] Caller 12:  
-It's there. Obviously, have something different.
+Obviously, have something different.
 
 [02:17:29] John Cogan:  
 Yeah, I must have, and it's just you know an isolated hole. Only it's in two parts now, like a cantaloupe cut in half. And I wonder if we're looking at the same thing.
@@ -1768,10 +1768,10 @@ I think it does us all good to be exposed to different ideas, different than the
 Oh boy, I almost am cocky enough to say that I think the proof of the asteroid impact is is there. And then, of course, we have to take on the fact of was there a prior civilization that it did destroy, and then what do we see? Man coming back and so on. Those are kind of secondary questions to the asteroid impact. Once you accept that, you can make sense out of all of these disparate facts that otherwise just swirl around like smoke, and and there's no sense. Like what killed the woolly mammoths? There's a big killing field in Colombia of mastodons, millions of ripped apart things like that. Make no sense. These four civilizations that pop up like mushrooms make no sense unless you have the key to the whole thing, which is the asteroid impact. And so I think the asteroid impact is there, and it just needs to get out and be accepted. And I think really it's very close, and some more some more support would be greatly appreciated. You know, from say someone in academia who might see the light, and something like that would really help. But I think it's there, and then the other will fall into place a little later, and as more evidence is presented.
 
 [02:36:12] Art Bell:  
-Okay, all right. Back to the phones we go. You're on the air with John Cogan. Hello.
+Okay, all right. Back to the phones we go. You're on the air with John Cogan.
 
 [02:36:17] Caller 16:  
-Good morning, Art.
+Hello. Good morning, Art.
 
 [02:36:18] Art Bell:  
 Good morning, sir.
