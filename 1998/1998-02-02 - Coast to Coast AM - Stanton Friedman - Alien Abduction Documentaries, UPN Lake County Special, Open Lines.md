@@ -196,7 +196,7 @@ I do.
 [00:21:13] Art Bell:  
 Dolphins driving themselves to the beach in Massachusetts. My God, what's going on? From the high desert, the area that will answer. This is Coast to Coast AM.
 
-[00:21:35] Ross Mitchell:  
+[00:21:35] Ross Mitchell (recording):  
 Well, in the Kingdom of Nye, on the Wildcard line, area code 702-727-1295. That's area code 702-7- This is Coast to Coast AM with Art Bell.
 
 [00:21:51] Art Bell:  
@@ -598,8 +598,8 @@ Yeah, I was listening that El Nino That news you had about the monkeys biting th
 [00:43:20] Art Bell:  
 All right. Thank you, my friend. Right. Take care. The day the animals attacked from the high desert. This is Coast to Coast AM. Stan Friedman's coming up.
 
-[00:44:03] Ross Mitchell:  
-From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. Now, here again is Art.
+[00:44:03] Ross Mitchell (recording):  
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. Now, here again is Art Bell.
 
 [00:44:10] Art Bell:  
 Once again, here I am coming up in a moment, four time zones to the east of us. Stanton Friedman, nuclear physicist, and victim of a UPN television show that interviewed him, I think, and then sort of took his comments and simply interspersed them in a program he never got to see. We'll talk to him about that.                 Three guys from Houston, right? Aren't we heard there was an AP report that you were mentioned in the Lewinsky tapes? Is there any truth to this? No, none that I'm aware of. I have never known Monica, met Monica, nor the president, so there'd be no reason for my name to be mentioned. But this is how these kinds of things get started. Move east, way east, to actually. Where are you located, Stan?
@@ -814,7 +814,7 @@ I don't know what he's doing. I don't know. I think he still has his job, probab
 [01:05:25] Art Bell:  
 Oh, he had deep tenure. There's no question about that. All right, hold on, Stan. We'll be right back to you. Stan Friedman is my guest. He's a nuclear physicist, and he was on that abduction show that so many of us saw. Yeah, so do I. We'll be right
 
-[01:05:55] Ross Mitchell:  
+[01:05:55] Ross Mitchell (recording):  
 This is Coast to Coast AM from the Kingdom of Nye Now, once again, here's Art Bell.
 
 [01:06:23] Art Bell:  
@@ -994,8 +994,8 @@ Was in the material in the military, and his boss said, "Look, if you're so inte
 [01:26:50] Art Bell:  
 All right, Stanton, hold on. We're at the top of the hour. We're going to break here once again. We're talking now about what did occur at Roswell, and we're going to talk a bit about cosmic Watergate as well. From the high desert, this is Coast to Coast AM.
 
-[01:27:45] Ross Mitchell:  
-Nye, this is Coast to Coast AM. Please call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222. Telephone 727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
+[01:27:45] Ross Mitchell (recording):  
+From the Kingdom of Nye, this is Coast to Coast AM. Please call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222. Telephone 727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [01:28:19] Art Bell:  
 My guest is a real nuclear physicist. Back. Stan, we were talking about Roswell and what was real about Roswell. Have you read the Philip J. Corso book?
@@ -1489,7 +1489,7 @@ Had a couple professors on saying all this stuff was baloney, and I'm sure a lot
 [02:26:39] Art Bell:  
 I'm sure they did. All right, hold on, Stan. Once again, if you'd like to get the real stuff, send Stan Friedman a number ten envelope. That's all you need to do. He'll send you back free stuff. It's Stan Friedman, PO Box 958 in Houlton, Maine. That's H-O-U-L-T-O-N, Maine, 30-0958, that's dash 0958, and he'll send you a bunch of free stuff.
 
-[02:27:40] Ross Mitchell:  
+[02:27:40] Ross Mitchell (recording):  
 From the kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at seven eight four nine nine. Please limit your faxes to one or two pages. This is coast to coast AM, but now here's Art.
 
 [02:28:12] Art Bell:  
@@ -1678,7 +1678,7 @@ Not to expand it. Find a story that works. Stick with it. What's the point? I me
 [02:44:55] Art Bell:  
 I've got one right here. The Testors aircraft saucer. No question about it. Hold it close to the phone, and we'll all come down. Stan, from Mexico City, a strong earthquake shook Mexico's southern Pacific coast Monday evening, panicking towns. No immediate report of injury. Mexico's National Seismological Service put the preliminary magnitude at 6.4, strong enough to cause severe damage. It was followed by three aftershocks, about 15 minutes apart. The shaking began about 9:06 p.m. lasted about one minute, jolted residents for hundreds of miles up and down the coast, rattling the resort city of Acapulco, sending ripples that were felt as far as Mexico City, 315 miles to the north. The state civil protection agency and the Red Cross said there were no immediate reports of casualties. 6.4 earthquake is pretty big. My guest is Stan Friedman. If he's got them, all you need to do is send a number ten envelope to him, and he will return the materials to you free of charge. Send it to Stan Friedman, PO Box 958 in Holton, H O U L T O N, Maine, up where the ice gathers. Zip code 04730-9-0958. We try that again. Stan Friedman, PO Box 958, Houlton, Maine, 04730-0958. We'll be right back. This is Coast to Coast AM.
 
-[02:47:14] Ross Mitchell:  
+[02:47:14] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. First-time callers may reach Art at area code 702-727-1222. And you may call Art on the wildcard line at area code 702-727-1295.
 
 [02:48:03] Art Bell:  
@@ -1894,7 +1894,7 @@ It wasn't a bet. Now this was a challenge. I didn't have to put up anything.
 [03:05:56] Art Bell:  
 Stan, hold on. We're at the bottom of the hour. We'll be right back. This is the Crystal Gayle, and this, of course, is Coast to Coast AM. I'm Art Bell. We'll be right back.
 
-[03:06:44] Ross Mitchell:  
+[03:06:44] Ross Mitchell (recording):  
 If you're a first time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Kingdom of Nye.
 
 [03:07:36] Art Bell:  
