@@ -76,7 +76,7 @@ Yes, way past that. I'm afraid.
 Okay.
 
 [00:09:47] Kevin D. Randle:  
-But this structure is just absolutely fascinating. I think that I worry that that is going to turn out like some of the other evidences of artificiality that we've discovered in the past. It turned out to be natural phenomenon, but at this at the moment we don't have a good explanation for it, and it's just wonderful information suggesting life beyond the solar system.
+But this structure is just absolutely fascinating. I think that I worry that that is going to turn out like some of the other evidences of artificiality that we've discovered in the past. It turned out to be natural phenomenon, but at the moment we don't have a good explanation for it, and it's just wonderful information suggesting life beyond the solar system.
 
 [00:10:15] Art Bell:  
 All right. Well, so here's the thing: we have to remember that they are 1,480 light years away, Kevin, and because of that, that would mean that this megastructure or megastructures that we're seeing, I believe it's many that they're seeing, would have been constructed 1,480 years ago. So, one can only wonder, you know, if you look at the past fifty years of our progress, Kevin, how much progress they would have made in the last 1,480 years.
@@ -91,7 +91,7 @@ Yeah.
 In the late nineteenth century, the 1890s, and look what they saw in their lifetime, including people walking on the moon. And now we look at it in our lifetimes, and you and I are discussing this on worldwide radio over something called the internet. So you look back at what we've been able to do in the last fifty years, the last hundred years, and think if you had the technology, the technological base to build on, what you would be able to do, or what we would be able to do 1,500 years in the future. There's just no telling how far we could range through the cosmos.
 
 [00:11:39] Art Bell:  
-Well, here's something I thought was silly. What wasn't silly, but I mean, the Allen telescopes, Green Bank, turned their dishes toward the star for about a week. They didn't hear anything, and everybody went, " Oh well," which is crazy because number one, who's to say in this little tiny span of a week that we're going to hear anything at all, or that we could hear anything at all from something that far away. So it's just as valid today as the day they announced the possibility of these being mega structures. The fact that the telescopes didn't hear any signals saying " Yoo-hoo, Earth" doesn't mean a thing.
+Well, here's something I thought was silly. Well, it wasn't silly, but I mean, the Allen telescopes, Green Bank, turned their dishes toward the star for about a week. They didn't hear anything, and everybody went, " Oh well," which is crazy because number one, who's to say in this little tiny span of a week that we're going to hear anything at all, or that we could hear anything at all from something that far away. So it's just as valid today as the day they announced the possibility of these being mega structures. The fact that the telescopes didn't hear any signals saying " Yoo-hoo, Earth" doesn't mean a thing.
 
 [00:12:18] Kevin D. Randle:  
 And well, the other thing to look at is we just assume they use radio. Maybe they don't.
@@ -847,7 +847,7 @@ You mean a Dyson sphere, right?
 Yeah, yes, Dyson sphere. Sorry, they had the last I had heard on them, seen it on that, is they were estimating that they had an oblate spheroid star, which was pulsing and looking rather strange, and they had graphed out some graphs indicating what they had estimated this would look like in the laboratory, compared it to the graphs seen and recorded from spatial observations. In my own personal background, is in sciences and chemistry and things like that, looking at graphs and traces of hyperons, leptons, everything.
 
 [01:35:13] Art Bell:  
-Okay, but you're not telling me anything new. I was aware of what they've got and the graphs. I've seen them. We had them up on the website. So what's new?
+Okay, but you're not telling me anything new. I was aware of what they've got and the graphs. I've seen them. We have them up on the website. So what's new?
 
 [01:35:24] Caller 1:  
 Oh, yeah, I did. I did not believe those graphs really coincided with each other. The question is: Does he believe this oblate spheroid possibility, or is it nothing but misconjecture and disinformation?
@@ -1132,7 +1132,7 @@ Okay.
 And as we conduct our ceremonies, you know, the UFOs that you guys explain are that you guys, I'm not you, Art, but as the scientific world explains them, UFOs, well, they come, they come and they circle around. As we come out of our ceremonies, they blink, they drop down. You know, they never physically show themselves, but you know, as the world turns, you know, that's our grandfathers, and we all come from Pleiades. So as we come out of our ceremonies and we see these UFOs come down, and you know, not physically down to the land, but they blink. You know, they give us signs, so you know that gives us some hope.
 
 [01:54:58] Art Bell:  
-No, here's what I would say. I would say that American natives who are at least outside have a far greater chance to see a UFO than most of the rest of us who never see anything except a ceiling and the TV in front of them. Kevin,
+Well, here's what I would say. I would say that American natives who are at least outside have a far greater chance to see a UFO than most of the rest of us who never see anything except a ceiling and the TV in front of them. Kevin,
 
 [01:55:15] Kevin D. Randle:  
 Well, and that was something I should say. If you take a look at the statistics, you see that most people, most UFO sightings take place between 6 p.m. and 9 p.m. when you'd be outside barbecuing or whatever, you know, that sort of thing. The sightings seemed to correspond with people are outside doing stuff.
@@ -1394,7 +1394,7 @@ Testimonies, but I understood where the woman was coming from.
 Okay, Mario.
 
 [02:14:34] Caller 12 (Mario):  
-Yeah, no, I was just going to say I think given the actual topic at hand, having multiple sightings by multiple people that can correlate, say, video footage could work effectively. But when it's isolated to images, perhaps not as much because obviously images are easier to fake. My second question to you is over the research over the many years of research that you've done and that I've come across, I've noticed that when you have three objects together, more often than not, they're very much in a triangle formation, which I find quite interesting. And it makes me wonder if there's any correlation between that and the all-seeing eye that basically presented itself through history. I'm just curious what your comments would be on that.
+Yeah, no, I was just going to say I think given the actual topic at hand, having multiple sightings by multiple people that can correlate, say, video footage could work effectively. But when it's isolated to images, perhaps not as much because obviously images are easier to fake. My second question to you is over the many years of research that you've done and things that I've come across, I've noticed that when you have three objects together, more often than not, they're very much in a triangle formation, which I find quite interesting. And it makes me wonder if there's any correlation between that and the all-seeing eye that basically presented itself through history. I'm just curious what your comments would be on that.
 
 [02:15:25] Kevin D. Randle:  
 Well, the only thing I'll say is that if you've got three objects, they're pretty much either in a straight line or in a triangle or an arc of some kind, which I guess could be a triangle. So you have to be careful on that one. But I'm not sure there's a correlation between the all-seeing eye and UFO sightings. I'm not sure there's a correlation there, which is not to say there isn't. It's just I don't. I'm not sure there is.
