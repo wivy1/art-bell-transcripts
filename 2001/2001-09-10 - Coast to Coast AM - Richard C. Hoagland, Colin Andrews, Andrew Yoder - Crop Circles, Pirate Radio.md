@@ -9,7 +9,7 @@ From the High Desert and the Great American Southwest. Happy to all, good evenin
 
 All right, I think that it's the biggest story of the year. I was going to come on and say biggest alternative story of the year, but not really. I think it's just plain the biggest story of the year. The mainstream media is missing it. Well, I'm not, and I'm not letting go of it. It's the Chilbolton crop glyphs, if you want to call them that, crop circles, but really more glyphs. Briefly in 1974, SETI, the search for extraterrestrial intelligence, sent out a signal, which when digitally converted, appears to be a sort of a glyph, if you will, and we sent that signal out with trillions of watts going into deep space, you know, in hopes that somebody would receive it and answer in some ways, in some way or ways. Well, in a crop field in Great Britain a few weeks ago, now a couple of weeks ago, I guess, two crop circles appeared. One a face, unmistakably a face. They're on my website right now, and the other, very apparently, an answer to the signal sent out from Arecibo in 1974.
 
-Now tonight, I think that most people would render the opinion right now of Colin Andrews that he has become a skeptic about crop circles and animal, well, not animal mutilations. There I am with Linda. Crop circles in general, as he made a statement that was widely thought to mean he says that 80% of the crop circles out there are fake. That's what a lot of people think Colin Andrews said, and he did, but with a very important qualifier, which we'll get to in a segment coming up. So Colin Andrews, who's certainly thought to be a skeptic, if not some people are saying debunker of crop circles, is going to be here along with Richard C. Hoagland, a one-time advisor to NASA, as you well know, a science advisor to Walter C. Cronkite, and the Angstrom Science Award winner. So that's what's coming up. We're going to give you, we're going to catch you up on what's happened in these wheat fields in England, and then we're going to give you breaking news about what we now know about these. Well, what do you want to call them? Crop glyphs, crop circles, an answer from perhaps deep space, from another civilization somewhere. Yes, that's really what we're talking about here. So, and here's another thing. Most people are saying, look, this was created from the air or from space. Now, if that's the case, whether it came from ET or any other source, that makes it one of the biggest stories of the year. If it's government disinformation and it was done from satellite or from the air, that's one of the bigger stories of the year. Wouldn't you say? Why would our government or the British government be doing something like that? One thing we know, it wasn't done on the ground. Stand by. In a few minutes, you'll know too. From the mountains of New Mexico, where there's been a lot of thunder like that lately, here is Richard C. Hoagland, who is going to set the stage for an incredible story. Listen to the following very closely, Richard. Welcome.
+Now tonight, I think that most people would render the opinion right now of Colin Andrews that he has become a skeptic about crop circles and animal, well, not animal mutilations. There I am with Linda. Crop circles in general, as he made a statement that was widely thought to mean he says that 80% of the crop circles out there are fake. That's what a lot of people think Colin Andrews said, and he did, but with a very important qualifier, which we'll get to in a segment coming up. So Colin Andrews, who's certainly thought to be a skeptic, if not, as some people are saying, debunker of crop circles, is going to be here along with Richard C. Hoagland, a one-time advisor to NASA, as you well know, a science advisor to Walter C. Cronkite, and the Angstrom Science Award winner. So that's what's coming up. We're going to give you, we're going to catch you up on what's happened in these wheat fields in England, and then we're going to give you breaking news about what we now know about these. Well, what do you want to call them? Crop glyphs, crop circles, an answer from perhaps deep space, from another civilization somewhere. Yes, that's really what we're talking about here. So, and here's another thing. Most people are saying, look, this was created from the air or from space. Now, if that's the case, whether it came from ET or any other source, that makes it one of the biggest stories of the year. If it's government disinformation and it was done from satellite or from the air, that's one of the bigger stories of the year. Wouldn't you say? Why would our government or the British government be doing something like that? One thing we know, it wasn't done on the ground. Stand by. In a few minutes, you'll know too. From the mountains of New Mexico, where there's been a lot of thunder like that lately, here is Richard C. Hoagland, who is going to set the stage for an incredible story. Listen to the following very closely, Richard. Welcome.
 
 [00:04:49] Richard C. Hoagland:  
 Good evening, Art.
@@ -18,7 +18,7 @@ Good evening, Art.
 Great to have you back again, Richard. This story has laid dormant whilst I was away, and I think it's the biggest story of the year, if not decade or millennium or whatever. You want to catch everybody up on what happened, please?
 
 [00:05:06] Richard C. Hoagland:  
-Well, I think it could be potentially the biggest story. It's a sleeper in terms of mainstream media, but as you all know, you know, Art is first on these things, and then they follow. Remember the USA Today breaking of the Phoenix Lights right after we did one show.
+Well, I think it could be potentially the biggest story. It's a sleeper in terms of mainstream media, but as you all know, you know, Art is first on these things, and then they follow. Remember the USA Today breaking of the Phoenix Lights right after we did one show?
 
 [00:05:21] Art Bell:  
 That's right.
@@ -27,7 +27,7 @@ That's right.
 You know, and it had been what two or three months since the event had happened. It was March, and it was June when you and I did the show, and the next day it was all over everywhere. So,
 
 [00:05:29] Art Bell:  
-Really curious the way that.
+Really curious the way that developed.
 
 [00:05:30] Richard C. Hoagland:  
 Isn't that wasn't that interesting? Anyway, to sum up, first of all, I want to thank somebody, Mike Bara, who is my colleague in crime over here at Enterprise and our webmaster. In you know, Scotty got kicked upstairs in Starfleet, so we had to get someone else. You know.
@@ -36,10 +36,10 @@ Isn't that wasn't that interesting? Anyway, to sum up, first of all, I want to t
 Yes.
 
 [00:05:45] Richard C. Hoagland:  
-He did an incredible job tonight and formatted and put up both parts of an extremely extensive, in-depth analysis of the Chilbolton glyphs on Enterprise, which is linked right there under tonight's guest in program in Art Bell site.
+He did an incredible job tonight and formatted and put up both parts of an extremely extensive, in-depth analysis of the Chilbolton glyphs on Enterprise, which is linked right there under tonight's guest and program in Art Bell's site.
 
 [00:06:00] Art Bell:  
-I should tell everybody right now. Go to `artbell.com`. Go to tonight's guest Richard C. Hoagland's name and click on what. What should they go to tonight? Number three.
+I should tell everybody right now. Go to `artbell.com`. Go to tonight's guest Richard C. Hoagland's name and click on what. What should they go to tonight? Number three?
 
 [00:06:10] Richard C. Hoagland:  
 I would go to number one.
@@ -54,13 +54,13 @@ Because that's kind of a good overview.
 All right. If you want a visual aid as we talk about this, do that and go ahead, Richard.
 
 [00:06:21] Richard C. Hoagland:  
-Well, all right. So we've got this extremely extensive analysis which everyone's leisure they can go and read and there's going to be lots of points we're going to talk about in the next hour or so or ninety minutes that will you know make them want to go and get background. But the bottom line is that on August 14th, a couple weeks ago, the fields outside of the Chilbolton radio telescope, which is a 1960s vintage, 25 meter-that's 80 foot-dish. It's a
+Well, all right. So we've got this extremely extensive analysis which at everyone's leisure they can go and read and there's going to be lots of points we're going to talk about in the next hour or so or ninety minutes that will you know make them want to go and get background. But the bottom line is that on August 14th, a couple weeks ago, the fields outside of the Chilbolton radio telescope, which is a 1960s vintage, 25 meter-that's 80 foot-dish. It's a
 
 [00:06:49] Art Bell:  
 Big one.
 
 [00:06:50] Richard C. Hoagland:  
-Big one, used for astronomy, used for weather, used for radio communications experiments. Had a thing appear in the field across the fence, a few hundred feet away, on the morning of the 14th. And Colin Andrews, who was also our guest tonight, and had done extensive work on a glyph that appeared in that same field a year ago, was able to get a guy named Darcy Ladd, who was the manager of Chilbolton, on the phone a few days ago, and confirmed that this glyph appeared literally overnight, just like all the most interesting ones seem to do. And it is, you know, maybe 100 and some feet wide and 180 feet long, and it looks like a face. It eerily reminds people of face.
+Big one, used for astronomy, used for weather, used for radio communications experiments. Had a thing appear in the field across the fence, a few hundred feet away, on the morning of the 14th. And Colin Andrews, who was also our guest tonight, and had done extensive work on a glyph that appeared in that same field a year ago, was able to get a guy named Darcy Ladd, who was the manager of Chilbolton, on the phone a few days ago, and confirmed that this glyph appeared literally overnight, just like all the most interesting ones seem to do. And it is, you know, maybe 100 and some feet wide and 180 feet long, and it looks like a face. It eerily reminds people of a face.
 
 [00:07:36] Art Bell:  
 Richard, it is a face.
