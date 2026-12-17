@@ -330,7 +330,7 @@ Kieninger.
 Oh no, really? Kieninger.
 
 [00:44:28] Richard Kieninger:  
-Yeah, it sounded pretty good the first time you said it. So, Kieninger. A little different than when you added the L.
+Yeah, it sounded pretty good the first time you said it. So, Kieninger is a little different than when you added the L.
 
 [00:44:35] Art Bell:  
 There's an L? Oh, oh, I see.
@@ -354,7 +354,7 @@ Yeah. Well, I'll answer to that any time.
 Kieninger. All right. Well, all right. Great, Richard. You have, or you wrote a book called The Ultimate Frontier.
 
 [00:44:50] Richard Kieninger:  
-Yep. Back in 1963, 36 years ago.
+Yep. Back in 1963. So that's 36 years ago.
 
 [00:44:54] Art Bell:  
 36 years ago. 36 years ago. Really, 36 years ago. That's a long time. So obviously, they can't buy your book, can they?
@@ -711,7 +711,7 @@ Then we didn't need the life raft.
 So you don't have long to wait. I mean, the clock is ticking.
 
 [01:14:33] Richard Kieninger:  
-Let me answer it this way: the philosophy, not the warning, but the philosophy that goes with it. I mean, what The Ultimate Frontier is about is a whole an explanation of why the universe exists and how it exists and why it does. And that's what people are interested in. Mostly, we're pretty selective about who comes into the community. Primarily interested in practical idealists, and those are the kinds of people who built the United States into what it is today. What it, well, the entrepreneur changed a bit in the past 20 years. Anyway,
+Let me answer it this way: the philosophy, not the warning, but the philosophy that goes with it. I mean, what The Ultimate Frontier is about is a whole an explanation of why the universe exists and how it exists and why it does. And that's what people are interested in. Mostly, we're pretty selective about who comes into the community. We're primarily interested in practical idealists, and those are the kinds of people who built the United States into what it is today. What it, well, the entrepreneur changed a bit in the past 20 years. Anyway,
 
 [01:15:23] Art Bell:  
 A bit. It's changed a lot.
@@ -783,7 +783,13 @@ I beg your pardon?
 It was this year, I believe.
 
 [01:20:03] Art Bell:  
-Ah, really? I thought it was 2012. And now I know there's controversy about this, but you're saying it already ended. Yet here we remain.
+Ah, really? I thought it was 2012. And now I know there's controversy about this, but you're saying it already ended.
+
+[01:20:15] Richard Kieninger:  
+Yes.
+
+[01:20:15] Art Bell:  
+And yet here we remain.
 
 [01:20:19] Richard Kieninger:  
 Well, you know, how would you like to be in a prediction business? No, a few thousand years before the fact. I mean, how do you?
@@ -840,7 +846,7 @@ Okay. I think a lot of people believe that.
 Okay, and the brotherhoods really see that that whatever happens to us, our consciousness continues. We sometimes use a physical body, sometimes we use an astral body, but the consciousness remains, and all those things that we learn in the course of, let's say, our incarnations into physical bodies, is what is retained and what we have as knowledge.
 
 [01:30:49] Art Bell:  
-All right. Well, let me hit you with the big one that I always hit people with, who say our consciousness continues and that we reincarnate. And there's always been a fascinating concept to me, Richard. But I have no conscious recollection of a prior life or prior lives. I'm not saying I haven't had them, but I have no conscious recollection of them. So therefore, how has my consciousness from some prior life continued into this present life?
+All right. Well, let me hit you with the big one that I always hit people with, who say our consciousness continues and that we reincarnate. And that has always been a fascinating concept to me, Richard. But I have no conscious recollection of a prior life or prior lives. I'm not saying I haven't had them, but I have no conscious recollection of them. So therefore, how has my consciousness from some prior life continued into this present life?
 
 [01:31:22] Richard Kieninger:  
 Well, very frequently, if you have a concern or a problem you're trying to solve and something that needs to be changed in your life or a business concern.
@@ -1490,7 +1496,7 @@ Alignment two doesn't matter. That's right.
 That's right. If you believe in all of that,
 
 [02:15:01] Caller 7 (Mitch):  
-Yes, right. Well, I've been a listener for just over a couple of years now. First time I've gotten through. Enjoy your show greatly.
+Yes, right. Well, I've been a listener for just over a couple of years now. It's the first time I've gotten through. Enjoy your show greatly.
 
 [02:15:09] Art Bell:  
 Well, I'm sure glad you made it.
@@ -1943,7 +1949,7 @@ Because you can't get sober until you learn how to drink.
 I understand.
 
 [02:35:14] Caller 15 (Pamela):  
-Okay, so it's not like drinking is a bad thing. What it is is you learn to have a relationship to something outside you, and that's just practice for your relationship to God. But are they want to talk about the prisons?
+Okay, so it's not like drinking is a bad thing. What it is is you learn to have a relationship to something outside you, and that's just practice for your relationship to God. But Art, I want to talk about the prisons.
 
 [02:35:29] Art Bell:  
 I have a relationship to radios. For me, that's it. You know, radios and electronics. I have a relationship with those, and it would take more than a twelve-step program to rip me away from them. I don't think I'd make it. East of the Rockies, you're on the air. Hello.
