@@ -2077,13 +2077,13 @@ A bit of sarcasm there.
 Aussie sarcasm, yes.
 
 [02:30:12] David John Oates:  
-And he says back, "Was used to smoke the best marijuana."
+And he says backwards, "Used to smoke the best marijuana."
 
-[02:30:18] Unknown Speaker 5:  
-Used to smoke the best marijuana. It's Thursday.
+[02:30:18] Unknown Speaker 5 (recording):  
+Used to smoke the best marijuana.
 
 [02:30:23] David John Oates:  
-And actually, I actually had a phone call a couple weeks after that from one of his associates that said, "Well, that's exactly what used to happen."
+It's clear as day. And actually, I actually had a phone call a couple weeks after that from one of his associates that said, "Well, that's exactly what used to happen."
 
 [02:30:33] Art Bell:  
 Well, you know, you really need to play that for the Australian version of 60 Minutes.
@@ -2091,8 +2091,11 @@ Well, you know, you really need to play that for the Australian version of 60 Mi
 [02:30:38] David John Oates:  
 I will definitely do that. It's hilarious. Let me run it again.
 
-[02:30:45] Unknown Speaker 5:  
-Mr. Speaker. No. Tell me, what do you say, buddy?
+[02:30:45] Unknown Speaker 5 (recording):  
+Mr. Speaker. No.
+
+[02:30:48] David John Oates:  
+Tell me, what do you say, buddy?
 
 [02:30:50] Art Bell:  
 Huh? Yeah, what do you say is right? I've never heard that's a riot.
@@ -2389,25 +2392,25 @@ At that point, though, I wouldn't put anybody on the program, so no problem.
 [02:47:51] David John Oates:  
 Okay, well we're doing fine on that. Oh, here's one on David Koresh. I'm just slushing down my screen, and this is during the siege with the FBI and the CIA outside, and he's actually giving I think he's actually giving a little sermon.
 
-[02:48:11] Unknown Speaker 7:  
+[02:48:11] Unknown Speaker 7 (recording):  
 I've heard a lot of statements the past couple of days from people that are versed in scripture and for people that are students of Bible, saying this, the saying that about the meanings of these seals. But remember, we already see that in heaven, Christ when he reveals the seal.
 
 [02:48:29] David John Oates:  
 Ah, we won't listen to the rest of that. But he says in reverse, though. We're sad. Look what's happened.
 
-[02:48:35] Unknown Speaker 7:  
+[02:48:35] Unknown Speaker 7 (recording):  
 We're sad. Look what's happened.
 
 [02:48:38] David John Oates:  
 That's good. We're sad. Look what's happened. Yeah, and there's one other. I'm not too sure what this one says. Let's find out.
 
-[02:48:44] Unknown Speaker 7:  
+[02:48:44] Unknown Speaker 7 (recording):  
 Well, he see the meaning with my blood, man.
 
 [02:48:46] David John Oates:  
 Oh yeah, we see the meaning with my blood.
 
-[02:48:51] Unknown Speaker 7:  
+[02:48:51] Unknown Speaker 7 (recording):  
 We see the meaning with my blood, man.
 
 [02:48:53] David John Oates:  
@@ -2419,13 +2422,13 @@ Okay, that seems to have something attached to the end of it that doesn't seem.
 [02:48:58] David John Oates:  
 You're quite right. I cut it off earlier. Okay, we see the meaning with my blood. The answers soon. That's the entire reversal. Oh.
 
-[02:49:07] Unknown Speaker 7:  
+[02:49:07] Unknown Speaker 7 (recording):  
 We see the meaning with my blood. The answers soon.
 
 [02:49:10] David John Oates:  
 Ah yes.
 
-[02:49:11] Unknown Speaker 7:  
+[02:49:11] Unknown Speaker 7 (recording):  
 We see the meaning with my blood. The answers soon.
 
 [02:49:14] David John Oates:  
