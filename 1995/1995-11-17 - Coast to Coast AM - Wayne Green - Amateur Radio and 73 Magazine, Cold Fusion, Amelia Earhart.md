@@ -1574,10 +1574,10 @@ You you have a whole networks of thousands of hams up there doing just that.
 [01:34:52] Art Bell:  
 All right, so if a CB'er wants to get religion, he might even have the equipment he needs right now. We'll be back with Wayne Green in just a moment of 73 magazine.
 
-[01:35:34] Ross Mitchell:  
+[01:35:34] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222.
 
-[01:35:54] Ross Mitchell:  
+[01:35:54] Ross Mitchell (recording):  
 Now here again, Art Bell.
 
 [01:35:57] Art Bell:  
