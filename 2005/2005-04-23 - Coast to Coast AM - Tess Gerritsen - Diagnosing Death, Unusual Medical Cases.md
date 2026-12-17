@@ -45,7 +45,7 @@ Already seen it. Yep, already seen it, of course.
 And then they had a show about the volcano that went off in the Indonesians in 1815 and caused major climate change in 1816, and then another show about the potential chaotic events that could be caused by the Cascade Fault that is, you know, in the Pacific Ocean, about a hundred miles off of the coast of Northern California, all the way up to Washington.
 
 [00:20:25] Art Bell:  
-Yes, I've seen all of that. I am a Discovery Channel devotee, and I hope you are too. It is an amazing channel, absolutely an amazing channel, and of course, it's wonderful in particularly wonderful in high definition. Perhaps the best high definition channel that is produced anywhere. Period. HBO has very high standards for the video they send out, but I'll tell you what: the Discovery Channel is simply unbeatable. So yes, all of that right down my alley. You can depend that I'm watching. Don't forget, coming up at the top of this hour, one of the weirdest, no, the weirdest doctor we've ever had on the program, Tess Gerritsen. And boy, can that woman write a book. From the high desert in the middle of the night, where we do business. I'm Art Bell.
+Yes, I've seen all of that. I am a Discovery Channel devotee, and I hope you are too. It is an amazing channel, absolutely an amazing channel, and of course, it's wonderful in particularly wonderful in high definition. Perhaps, perhaps the best high definition channel that is produced anywhere. Period. HBO has very high standards for the video they send out, but I'll tell you what: the Discovery Channel is simply unbeatable. So yes, all of that right down my alley. You can depend that I'm watching. Don't forget, coming up at the top of this hour, one of the weirdest, no, the weirdest doctor we've ever had on the program, Tess Gerritsen. And boy, can that woman write a book. From the high desert in the middle of the night, where we do business. I'm Art Bell.
 
 [00:22:59] Art Bell:  
 To actively be part of this ride, you're going to have to call us, and to call us, you're going to have to make note of the numbers. And I would like you to note that they're a little bit different on the weekend. So listen carefully and write down the one that's relevant for you.
@@ -222,7 +222,7 @@ You betcha. I'm with you, sir. I mean, the stupidity of changing clocks twice a 
 Yeah.
 
 [00:33:30] Art Bell:  
-Thank you very much. Not just be extended by a month or two. That's just an extension of the stupidity. And not eliminated for one year, but eliminated for all time, so that we may never have to do that again. Yes, it will inconvenience the little tykes at some certain part of the year, waiting for a school bus, I suppose. But otherwise, it seems to me the economic advantage outweighs anything else. Energy, too. East of the Rockies, you're on the air. Hi. Hello. That's somebody on a cell phone, isn't it? That's suddenly can't get through. Oh well. West of the Rockies, you're on the air. Hello.
+Thank you very much. Not just be extended by a month or two. That's just an extension of the stupidity. And not eliminated for one year, but eliminated for all time, so that we may never have to do that again. Yes, it will inconvenience the little tykes at some certain part of the year, waiting for a school bus, I suppose. But otherwise, it seems to me the economic advantage outweighs anything else. Energy, too. East of the Rockies, you're on the air. Hi. Hello. That's somebody on a cell phone, isn't it, that suddenly can't get through? Oh well. West of the Rockies, you're on the air. Hello.
 
 [00:34:12] Caller 7 (Randy):  
 Yeah. Hi. This is Randy. I work actually for the National Weather Service.
@@ -438,7 +438,7 @@ I wanted to bring up something, get your input on possible, possibly okay. My st
 Take a nice deep breath.
 
 [00:39:35] Caller 9 (David):  
-I just I didn't expect to get you right off the bat.
+I just I didn't expect to get to get you right off the bat.
 
 [00:39:39] Art Bell:  
 Well, that's what happens when you call.
@@ -468,7 +468,7 @@ Oh, I'll have to look.
 We need them for the launch.
 
 [00:40:26] Caller 9 (David):  
-Okay. Well, I don't have those off top of my head.
+Okay. Well, I don't have those off the top of my head.
 
 [00:40:30] Art Bell:  
 So you don't want to test it.
@@ -1262,7 +1262,7 @@ All right, hold tight. We're at the top of the hour. Dr. Tess Gerritsen is my gu
 Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:28:59] Art Bell:  
-I wonder if there really was a way to revive the dead, to reanimate the dead. Would it be ill advised or something that people would crave? One more little taste of life. We'll be right back. Medical science can do a lot of. It can do a lot of really interesting things. For example, the recent story that aired, I don't know, a couple years ago on 60 Minutes about the lady who had the aneurysm, right? And an aneurysm is like a little filled up balloon in your brain, which was absolutely inoperable. Except they came up with a new idea. They cooled this lady down, reduced her body temperature, took all of the blood out of her body. Stopped her heart. Brain waves went flat for 40 minutes. 40 minutes. Put the blood back in her body, pre-warmed, I might add, as you would a baby bottle, and thump. Started her heart with a little thump in, and this lady came back. Well, back fully intact, and so where was where in the heck was she for 40 minutes, doctor?
+I wonder if there really was a way to revive the dead, to reanimate the dead. Would it be ill advised or something that people would crave? One more little taste of life. We'll be right back. Medical science can do a lot of. It can do a lot of really interesting things. For example, the recent story that I heard, I don't know, a couple years ago on 60 Minutes about the lady who had the aneurysm, right? And an aneurysm is like a little filled up balloon in your brain, which was absolutely inoperable. Except they came up with a new idea. They cooled this lady down, reduced her body temperature, took all of the blood out of her body. Stopped her heart. Brain waves went flat for 40 minutes. 40 minutes. Put the blood back in her body, pre-warmed, I might add, as you would a baby bottle, and thump. Started her heart with a little thump in, and this lady came back. Well, back fully intact, and so where was where in the heck was she for 40 minutes, doctor?
 
 [01:30:31] Tess Gerritsen:  
 They probably gave her something like phenobarbital to induce a coma. So that brain was. You know what? If you would looked at the brain on an EEG, it may have looked like it was dead because it was in a drug induced coma.
@@ -1619,7 +1619,7 @@ It's absolutely true. I grew up watching horror films. I think I told you this l
 Well, there are many people like you, of course, because the horror film industry is thriving, but not a lot of them have the medical knowledge to turn it into. I mean, every good horror really has to have some sort of almost basic, you know, premise in fact.
 
 [01:53:25] Tess Gerritsen:  
-Yes, it does. But the main thing it has to have is it has to make each of us personally afraid. It has to touch a fear that we ourselves have nightmares about. So, really, what I write about are my nightmares.
+Yes, it does. But the main thing it has to have is that it has to make each of us personally afraid. It has to touch a fear that we ourselves have nightmares about. So, really, what I write about are my nightmares.
 
 [01:53:39] Art Bell:  
 Could there be a bigger one than waking up in a body bag, or worse yet, buried six feet under?
@@ -2144,7 +2144,7 @@ Yeah.
 There are some people who say maybe if there was a God, He set in motion evolution.
 
 [02:25:16] Caller 11:  
-Yeah, and I think that also John Muir about 100 something years ago came up with the concept of that there was not a creation and then it stopped and then the world now we're living in what's created, but that it's a continual process of creation, and I think possibly he was not the first to come up with that. But as far as I know, he was. And so, if you look at it from that point of view, a lot of things, like, for instance, things he refers to as mistakes. Obviously, if something bad happens to me or you, we refer to that that was a mistake, or someone did something.
+Yeah, and I think that also John Muir about 100 and something years ago came up with the concept of that there was not a creation and then it stopped and then the world now we're living in what's created, but that it's a continual process of creation, and I think possibly he was not the first to come up with that. But as far as I know, he was. And so, if you look at it from that point of view, a lot of things, like, for instance, things he refers to as mistakes. Obviously, if something bad happens to me or you, we refer to that that was a mistake, or someone did something.
 
 [02:25:52] Art Bell:  
 No, no, no, no, no, no. No, no, no. She was talking about things like the appendix.
@@ -2156,7 +2156,7 @@ Right. Exactly. Well, I was going to use your what you spoke about. The appendix
 And so, why in God's name are we ruthlessly ripping the appendices out?
 
 [02:26:31] Caller 11:  
-Exactly, exactly. Because in the future, 500 years from now, we're not viewing these things as unvaluable. We may view them as valuable.
+Exactly, exactly. Because in the future, 500 years from now, we may not view these things as unvaluable. We may view them as valuable.
 
 [02:26:39] Art Bell:  
 All right, doctor.
