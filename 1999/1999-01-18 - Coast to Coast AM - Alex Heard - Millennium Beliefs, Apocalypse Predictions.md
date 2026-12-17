@@ -4,7 +4,7 @@
 **Guest:** Alex Heard  
 **Topics:** Millennium Beliefs, Apocalypse Predictions  
 
-[00:00:24] Ross Mitchell:  
+[00:00:24] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033, west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. Call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [00:01:08] Art Bell:  
@@ -394,7 +394,7 @@ We're religious.
 [00:18:18] Art Bell:  
 Oh no, you're exactly right. Stay right there. That's right. That there is science that you can prove and see and touch and feel, and that's all there is. That is an extreme view, because there is an awful lot of stuff going on that does go on that deserves fair examination that lives outside those boundaries. You know, things you cannot put neatly in a box. There's lots of those. Do we understand all about ourselves? Not a chance. We'll be right back.
 
-[00:19:51] Ross Mitchell:  
+[00:19:51] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [00:20:31] Art Bell:  
@@ -1184,7 +1184,7 @@ The hottest year and the bizarre weather all over the country and.
 [00:58:57] Art Bell:  
 Oh, that one's a no-brainer. Hold on, we're at the bottom of the hour. Alex Heard from Wired Magazine is here. I'm Art Bell, and when I tell you, you've got to go see that ghost photograph on my website. I'm telling you, go see it.
 
-[00:59:35] Ross Mitchell:  
+[00:59:35] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. Call Art at 1-800-618-8255, or call Art on the Wildcard Line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [01:00:19] Art Bell:  
@@ -1622,7 +1622,7 @@ But Savage is an interesting guy, in based in Colorado who wrote this much more 
 [01:20:28] Art Bell:  
 Oh, you mean living in space? All right, hold on, we've got a break here at the top of the hour. We'll be right back and open phone lines.
 
-[01:21:19] Ross Mitchell:  
+[01:21:19] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [01:21:56] Art Bell:  
@@ -2468,7 +2468,7 @@ Sure.
 [02:01:43] Art Bell:  
 All right. Stay right there. What a deal!
 
-[02:02:39] Ross Mitchell:  
+[02:02:39] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. Call Art at 1-800-618-8255, or call Art on the Wildcard Line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [02:03:24] Art Bell:  
@@ -3122,7 +3122,7 @@ It's going to be interesting.
 [02:22:41] Art Bell:  
 Oh, I don't think so. Hold on, I'll hold you through the break. Actually, have I even heard of one bank, large bank, saying it's compliant? I don't think so. I don't think I've heard of one. All of them send letters saying we are aware of the problem, we hope to have it fixed by midyear or something like that, or we're working on it. But I have never seen a blanket statement of compliance yet. I'm pretty sure that's true. I'm Art Bell, and this is Coast to Coast AM.
 
-[02:24:04] Ross Mitchell:  
+[02:24:04] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [02:24:43] Art Bell:  
