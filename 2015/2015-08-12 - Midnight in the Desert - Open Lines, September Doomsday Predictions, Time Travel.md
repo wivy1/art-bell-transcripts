@@ -349,7 +349,7 @@ Another dream of the great Nikola Tesla might become reality. Experts from the U
 You guys should see my Skype. It's a kind of humorous, actually. If you've never done really multiple, multiple Skypes, you should. My God, I should take a picture. It looks like 500 Skypes doing a happy dance with the phone. You know, up and down, up and down, up and down. A little while ago, it was so bad it gave up. It just went. This program has stopped working. Ah, anyway, back to my caller, and you've had time to collect your thoughts, think about it, and now you can say it. Go ahead.
 
 [00:28:14] Caller 4 (John):  
-Hey, well, like you said, like the animal in the wilderness, it's you know, they kind of tell the storms coming or the volcano's going to erupt. They just kind of know it's. I'm, you know, just been kind of having a feeling that something's going to happen, something big, something's changing. Can't quite put my finger on it, but
+Hey, well, like you said, like the animal in the wilderness, it's you know, they can kind of tell the storm's coming or the volcano's going to erupt. They just kind of know it's. I'm, you know, just been kind of having a feeling that something's going to happen, something big, something's changing. Can't quite put my finger on it, but
 
 [00:28:34] Art Bell:  
 You're so you're one of them. You feel it too.
@@ -376,7 +376,7 @@ You mean the world government, like taking over?
 No, I mean like all the different world governments. How things are kind of changing around the world, and you know, it's kind of something in the air. You know, it's something that it's hard to really put into words. You just kind of feel it.
 
 [00:29:47] Art Bell:  
-All right, it's the best way you just said it. Something in the air. Thank you very much for the call. Yeah. Okay. I, you know, I can buy that. Something in the air says it as well as anything else, right? You feel something you don't quite know what it is, but it's kind of eerie and a little chilling. Yeah, I'm so down with that. All right, let's go to a time traveler. Now, this is a gentleman. I will not tell you where he's calling from, though I can see it if it's true. Of course, you can fake that kind of thing. He has been sending me messages on Facebook, and I told him next time we have open lines, call in. Tell us you're a time traveler. Are you a time traveler? Hello, sir. Amen. Make sure you're on the air. There you are. Are you a time traveler?
+All right, it's the best way you just said it. Something in the air. Thank you very much for the call. Yeah. Okay. I, you know, I can buy that. Something in the air says it as well as anything else, right? You feel something you don't quite know what it is, but it's kind of eerie and a little chilling. Yeah, I'm so down with that. All right, let's go to a time traveler. Now, this is a gentleman. I will not tell you where he's calling from, though I can see it if it's true. Of course, you can fake that kind of thing. He has been sending me messages on Facebook, and I told him next time we have open lines, call in. Tell us you're a time traveler. Are you a time traveler? Hello, sir. Wait a minute. Make sure you're on the air. There you are. Are you a time traveler?
 
 [00:30:42] Caller 5:  
 Yes, sir.
@@ -421,7 +421,7 @@ Well, you got to kind of like know your geography a little bit. You got to kind 
 Is it your what device is it? I mean, normal motorcycles don't get you from here to 2036 or any other year, right?
 
 [00:32:57] Caller 5:  
-No, it's me. I don't. Oh, I that's potentially
+No, it's me. I don't. Oh, I've, let's put this way.
 
 [00:33:02] Art Bell:  
 All right. Then if it's you, that's fine. No, no, no. Hold on, hold on, hold on. I can go with that. It's you. What is it that you do that enables you to time travel? Describe to us what you do.
@@ -655,7 +655,7 @@ Qualifies, right?
 Yeah, I suppose. I suppose.
 
 [00:41:30] Caller 6 (Peter):  
-Hey, I have a question for you. The other night you had, I think, Stan Friedman and another gentleman.
+Hey, I have a question for you. The other night you had, I think, Stan Friedman and another gentleman on.
 
 [00:41:36] Art Bell:  
 Yes.
@@ -787,7 +787,7 @@ Yes, I was. I was born 17 hours in the future, so I'm always 17 hours ahead. The
 That's pretty cheesy, sir. I mean, you're referring to the time difference between myself and you.
 
 [00:45:01] Caller 7 (Jay):  
-I'm talking about universal timeline.
+No, I'm talking about universal timeline.
 
 [00:45:05] Art Bell:  
 You're saying, okay, let's use GMT. All right. Yeah. Are you claiming that you were born 17 hours fully ahead of anybody's time zone?
@@ -1234,7 +1234,7 @@ But sure, you're back stronger than ever.
 Thank you.
 
 [01:00:08] Caller 10 (Sean):  
-It's pretty amazing. Anyway, yeah, good show tonight. But I'm just glad you're back. Other nights, you know, 20 years ago, where I was sitting late night listening to Art Bell, you know, and
+It's pretty amazing. Anyway, yeah, good show tonight. But I'm just glad you're back. There were nights, you know, 20 years ago, where I was sitting late night listening to Art Bell, you know, and
 
 [01:00:23] Art Bell:  
 A more important and pressing question is: Are we doomed next month?
@@ -1704,7 +1704,7 @@ Really, and that's really nice of you to say. I don't know what to say to that, 
 Well, you're welcome. I just I wanted to make a comment about Seth Shostak from yesterday, and also a topic I would suggest for a future program.
 
 [01:21:45] Art Bell:  
-By the way.
+Fire away.
 
 [01:21:47] Caller 15 (Bob):  
 Okay. Well, the thing about Chef Shostak is,
@@ -1965,7 +1965,7 @@ My, I'll just throw out there. My two favorite topics are the ancient alien slas
 Right.
 
 [01:35:04] Caller 17 (Michelle):  
-Just love it. Ever since I was a kid, I've been fascinated with Atlantis and ancient civilizations because I went to a Christian school and they taught all this stuff, but it made no sense to me about why there wasn't more before it, and I wanted to know what was going on on the world before all this kind of stuff. And the other one was I really loved the stuff that Malachi Martin used to do, and then other stuff about conspiracies, kind of involving the Vatican and those kinds of things. So those are my two big things that I really enjoy. Well, here you got had Graham Hancock on there, and that was good. I kind of wish he had talked a little bit more about some of the structures and that kind of.
+I just love it. Ever since I was a kid, I've been fascinated with Atlantis and ancient civilizations because I went to a Christian school and they taught all this stuff, but it made no sense to me about why there wasn't more before it, and I wanted to know what was going on in the world before all this kind of stuff. And the other one was I really loved the stuff that Malachi Martin used to do, and then other stuff about conspiracies, kind of involving the Vatican and those kinds of things. So those are my two big things that I really enjoy. Well, here you got had Graham Hancock on there, and that was good. I kind of wish he had talked a little bit more about some of the structures and that kind of.
 
 [01:35:44] Art Bell:  
 Yeah, we're working on so you know we're working on Robert Bauval now, and
@@ -2432,7 +2432,7 @@ Yes, sir.
 So yeah, I think in September, I think there's just probably going to be a stock market correction, and so you know that usually filters through, and you know if people have got money in the stock market, it all sort of you know
 
 [02:00:12] Art Bell:  
-Yeah yeah I don't want to see that happen. I mean, we just went through 2008. What would precipitate? Do you think China?
+Yeah yeah I don't want to see that happen. I mean, we just went through 2008. What would precipitate it? Do you think China?
 
 [02:00:21] Caller 22 (Nicholas):  
 Yeah, I mean, there's just a lot of hot money coming out of China right now. You see it everywhere. You know, property values going up all over the place. They're just buying empty properties and just keeping them empty as investments.
@@ -2447,7 +2447,7 @@ Well, it's China and Europe, so
 Yeah, yeah, that's right. Oh, that's right. You guys, you know, it's kind of looking like you Brits holding on to the pound was not such a bad idea after all. What do you think?
 
 [02:01:00] Caller 22 (Nicholas):  
-Well, I was pro-euro when it came out. Now I think I was wrong. So you know, it's like the pound's a good thing. I mean, you've only got to see what happened in Ireland. They had the zombie hotels and stuff. You know, they ended up with I think 15 unemployment. Although it's improved, it's like they've you know made a good you know bed of it. But you know, I think in Greece it's just
+Well, I was pro-euro when it came out. Now I think I was wrong. So you know, it's like the pound's a good thing. I mean, you've only got to see what happened in Ireland. They had their zombie hotels and stuff. You know, they ended up with I think 15% unemployment. Although it's improved, it's like they've you know made a good you know bed of it. But you know, I think in Greece it's just
 
 [02:01:21] Art Bell:  
 Yeah. I would love to get a call from Greece. I mean, have you been there? How bad is it really getting in Greece? Can you tell?
