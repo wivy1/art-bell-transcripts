@@ -29,9 +29,6 @@ Then this is worth a thought or two. Three years ago, the BBC ran a story about 
 
 Just a a quick. Somebody sent me this, and I thought it was right. Actually, they sent me a couple of things. Why the old ever-present question of why did the chicken cross the road? Right. If we were to take replies from different luminaries, they might sound something like this: George W. Bush. We don't really care why the chicken crossed the road. We just want to know if the chicken is on our side of the road or not. The chicken is either with us or it is against us. There is no middle ground here, and we don't like French chickens. Colin Powell. This goes back to the war. Colin Powell. Now at the left of the screen, you can clearly see the satellite image of the chicken crossing the road. We'll see how. Ralph Nader, the chicken's habitat on the original side of the road had been polluted by unchecked industrialist greed. The chicken did not reach the unpolluted habitat on the other side of the road because it was crushed by the wheels of a gas-guzzling SUV. Or Rush Limbaugh, good old Rush. I don't know why the chicken crossed the road, but I'll bet it was getting a government grant across the road. Now I bet someone out there is already forming a support group to help chickens with crossing the road syndrome. Can you believe it? How much more of this can real Americans take? Chickens crossing the road, paid for by their tax dollars, and when I say tax dollars, I'm talking about your money, money the government took from you to build roads for chickens to cross. And then, and then finally there's Jerry Falwell. Jerry Falwell, because the chicken was gay, isn't it obvious? Can't you people see the plain truth in front of your face? The chicken was going to the other side. That's what they call it, the other side. Yes, my friends, that chicken is gay. And if you eat that chicken, you'll become gay too. I say we boycott all chickens until we sort out this abomination that the liberal media whitewashes with seemingly harmless phrases like the other side. One more, Albert Einstein. Did the chicken really cross the road, or did the road move beneath the chicken?
 
-[00:21:44] Unknown Speaker 1:  
-In the
-
 [00:22:34] Ross Mitchell:  
 Premiere Radio Networks presents Coast to Coast AM with George Noory, and now filling in for George here's special guest host Art Bell.
 
@@ -39,7 +36,7 @@ Premiere Radio Networks presents Coast to Coast AM with George Noory, and now fi
 Ah, indeed. So, how are you all doing? It's great to be here. Listen, one more item before we jump into the telephones, and we've got a first time. I guess you know what? I really ought to play the one here that gives you the phone number, shouldn't I? Our first time caller line is area code 775-727-1222. And then we have a wild card line too, and I can't remember the damn number. So here you go.
 
 [00:23:10] Ross Mitchell:  
-From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory, filling in for George. Tonight's special guest host is Art Bell. To talk with Art, call the wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call eight hundred eight two five five zero three three, and west of the Rockies, call eight hundred six one eight eight two five five. International callers may reach Art by calling the AT and T international operator and dialing toll free eight hundred eight nine three zero nine zero three. Now for George Noory, special guest host Art Bell.
+From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [00:23:56] Art Bell:  
 All right, that's better. Now you know the numbers. Space agency says asteroid might strike Earth in 2014. United Kingdom government agency responsible for identifying potentially hazardous asteroids is warned of a possible collision coming March 12, 2014. What you going to be doing that day, folks? The Near Earth Object Centre says that an asteroid measuring 1.2 kilometers, that's three quarters of a mile across, is approaching at about 20 miles a second. Is coming our way. It is one tenth the size of the asteroid thought by some to have wiped out the dinosaurs 65 million years ago. Now, is there a big chance? Well, they're classifying this right now as a with a rating of one on the Torino scale. That's very bad. But the actual odds are 909,000 to one that it will squish us, so there you have it. But that's one we're going to keep our eyes on. This is a young lady named Métisse, English, French, and African.
@@ -345,7 +342,7 @@ All right, it's good hearing your voice.
 Take care, hon. All right, we are going to embark upon a slightly different course tonight with Craig Winn up next. We're going to talk about the war and why we're having it.
 
 [00:43:49] Ross Mitchell:  
-From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory, filling in for George. Tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call eight hundred eight two five five zero three three, and west of the Rockies, call eight hundred six one eight eight two five five. International callers may reach Art by calling the AT and T international operator and dialing toll free eight hundred eight nine three zero nine zero three. Now for George Noory, special guest host Art Bell.
+From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [00:44:34] Art Bell:  
 George is taking the evening off, well deserved at that. Tomorrow night too, we'll do open lines. Don't forget if you have a suggestion for open lines tomorrow night, feel free to email it to me, and I will review it for possible use. That'd be `artbell@mindspring.com` or `artbell@aol.com`. All right, coming up in a moment, we're going to talk about the war. Now, as you know, I had very strong feelings about it before we did it, before we got involved. I couldn't figure out why we were about to have war. I still can't. So tonight we'll talk about that. 
@@ -490,13 +487,13 @@ Kill their their
 [00:59:02] Art Bell:  
 Yes,
 
-[00:59:02] Unknown Speaker 2:  
+[00:59:02] Unknown Speaker 1:  
 Yes,
 
 [00:59:03] Craig Winn:  
 Yes,
 
-[00:59:03] Unknown Speaker 3:  
+[00:59:03] Unknown Speaker 2:  
 Yes.
 
 [00:59:03] Art Bell:  
@@ -529,7 +526,7 @@ That's that's almost all of Israel.
 [01:01:04] Craig Winn:  
 That and they're they're pointed at me because they're expecting me.
 
-[01:01:08] Unknown Speaker 4:  
+[01:01:08] Unknown Speaker 3:  
 Oh,
 
 [01:01:09] Craig Winn:  
@@ -578,7 +575,7 @@ And and bars on the little slit that that exists in the room and that's it. I wa
 All right, hold it right there. Well, how many of us would have the guts to do that? Nine year olds with automatic weapons pointing at you. Welcome, glad to have you here. I'm Art Bell. We'll be right back.
 
 [01:05:20] Ross Mitchell:  
-Radio Networks presents Coast to Coast AM with George Noory, and now filling in for George here's special guest host Art Bell.
+Premiere Radio Networks presents Coast to Coast AM with George Noory, and now filling in for George here's special guest host Art Bell.
 
 [01:05:29] Art Bell:  
 The future won't last; it'll soon be your tomorrows. Ain't that the truth? Good morning, everybody. I'm Art Bell. My guest is Craig Winn, and of course I'm in for George Noory, who's taking a very deserved day off today, and actually tomorrow as well, when we'll be doing open lines tonight. We're going to talk about terrorism, specifically in Al Qaeda and the people that want to kill us. And aren't you curious why? Why they want us dead? I certainly am. The media, the American media, doesn't really cover that aspect of it. They just come. In fact, they want us dead. But why? The big why? That's what I hope we're going to learn tonight. Stay right where you are. So we have somebody here, Craig Winn, who went into the lair of the enemy and got to sit there for hours and hours with a pen and pad and ask questions of people like Al Qaeda, groups like Al Qaeda, and and and so you know, I guess what I would like to know, Craig, and maybe maybe you had a lot of different ways of approaching it, and I certainly want to hear everything or the highlights of what they said to you, at least. But I mean, basically, I guess I'd like to know why they so want us dead.
@@ -742,7 +739,7 @@ Is that not
 [01:18:52] Craig Winn:  
 Necessarily if they if they knew them and applied them?
 
-[01:18:55] Unknown Speaker 5:  
+[01:18:55] Unknown Speaker 4:  
 Yes.
 
 [01:18:56] Craig Winn:  
@@ -1049,7 +1046,7 @@ Yes, and you know what was really the more important question than than does he 
 Well, all right, let's stop there. He was not a clear and present danger. Iraq was not a clear and present danger. I, I'm absolutely buy into that. Now we're still looking for the weapons of mass destruction. I don't think they've turned up yet. Actually, not one. I'm Art Bell from the High Desert, where we hope it'll be drier soon. You're listening to Coast to Coast AM. In for the great George Noory. Stay right where you are.
 
 [01:47:24] Ross Mitchell:  
-Coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call eight hundred eight two five five zero three three, and west of the Rockies, call eight hundred six one eight eight two five five. International callers may reach Art by calling the AT and T International Operator and dialing toll free eight hundred eight nine three zero nine zero three. Now for George Noory, special guest host Art Bell.
+From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT and T International Operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [01:48:09] Art Bell:  
 That is the number line up, everybody. They're a little different when I'm here, obviously, and I am Art Bell for George Noory. Good evening, Craig Winn is here. You know the one. The one thing I really would like to understand about this war is why we did it, and if there was no clear and present danger of those weapons being used against us, in fact, we might not even have them. We haven't found them yet. Then if it wasn't clear and present danger, what other reasons might we have for going to war? In other words, why did we do it?
@@ -1072,7 +1069,7 @@ Right.
 [01:50:03] Craig Winn:  
 Second is defense. If the Japanese attack us in Pearl Harbor,
 
-[01:50:08] Unknown Speaker 6:  
+[01:50:08] Unknown Speaker 5:  
 Well,
 
 [01:50:08] Art Bell:  
@@ -1114,7 +1111,7 @@ That collectively. I mean, you do that as a world.
 [01:52:56] Art Bell:  
 Yeah, yeah, that's right.
 
-[01:52:57] Unknown Speaker 7:  
+[01:52:57] Unknown Speaker 6:  
 You can't do.
 
 [01:52:57] Craig Winn:  
@@ -1391,7 +1388,7 @@ Yes. The reason that that we have not had another Al Qaeda type, what's called a
 All right, great. Hold it right there. Maybe they have. Wonder why it hasn't happened yet. This is Coast to Coast AM. I'm Art Bell.
 
 [02:08:42] Ross Mitchell:  
-From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory, filling in for George. Tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. East of the Rockies, call eight hundred eight two five five zero three three, and west of the Rockies, call eight hundred six one eight eight two five five. International callers may reach Art by calling the AT and T international operator and dialing toll free eight hundred eight nine three zero nine zero three. Now for George Noory, special guest host Art Bell.
+From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [02:09:27] Art Bell:  
 It's a complicated, scary world we live in, isn't it? Craig Winn is my guest, and we're talking about terrorists because he's talked to terrorists. Went right into their lair and literally interviewed them, and knows some of the answers to some of the questions that I've wanted to know about: why we went to war, why we're occupying that country, what it is that many who believe in very fundamentalist Islamic principles believe about us that makes them want to dispatch us collectively, and what they'll do toward those goals. And I can't think of any issue in America right now more weighty than that. We'll get back to. By the way, we're going to open the phone lines this hour, and you can ask any sort of question you want related to all of this. Stay right where you are. Good morning. Kind of ominous sound, and it kind of fits really when you're talking about what we're talking about. And I, I don't know how in America you cannot talk about it. Things certainly have changed, haven't they, from prior to the war to the war to now the aftermath of the war, in which I believe more Americans have been killed. By the way, now in the period of time since combat has been called as was said to have halted. Now I think we all know that terrorists of the type that you no doubt talk to in their lair are pouring into Iraq from all over the Middle East, probably from all over the world. I would think as far away as Indonesia and I suppose the Philippines and who knows Afghanistan and wherever they are, they're making their way to Iraq now, aren't they?
@@ -1489,7 +1486,7 @@ All right, all right. I'm going to hold it right there. All right, let me instea
 [02:15:47] Craig Winn:  
 That's utter nonsense. I mean, the fact of the matter is that that if there was such a secret, it could not be held. Now, I you are right. You brought this up, and the fact is that America has routinely manufactured its own enemies. Our State Department runs on Sun Tzu's philosophy of the enemy of my enemy is my friend.
 
-[02:16:05] Unknown Speaker 8:  
+[02:16:05] Unknown Speaker 7:  
 Yes,
 
 [02:16:05] Craig Winn:  
@@ -1721,10 +1718,10 @@ Well, all right. I think we're going to leave it right there. All right, I can't
 Want to tell you. All right, there's. This is really important. There's only five books that were written about Muhammad, who's Islam's lone prophet, and the creation of Islam within 250 years of the prophet's death. Only five books. Four of them are Sunnah, collections of hadith. The other one is the Quran. Everything that I have said comes directly out of those books, and that's what I want more than anything else. I want all of the peaceful, loving, wonderful Muslims in the world to read those books, and I want every American to read those books.
 
 [02:27:42] Art Bell:  
-Well, if you said any half truths, I'd like to know what they are. I don't think I've heard any I can identify that way yet. I appreciate anybody else who really thinks that's true and can actually name one. Otherwise, I defy you to suggest what Craig has said isn't so. You're at that.
+Well, if you said any half truths, I'd like to know what they are. I don't think I've heard any I can identify that way yet. I appreciate anybody else who really thinks that's true and can actually name one. Otherwise, I defy you to suggest what Craig has said isn't so. Be right back.
 
 [02:30:31] Ross Mitchell:  
-Coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory, filling in for George. Tonight's special guest host is Art Bell. To talk with Art, call the Wildcard at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call eight hundred eight two five five zero three three, and west of the Rockies, call eight hundred six one eight eight two five five. International callers may reach Art by calling the AT and T international operator and dialing toll free eight hundred eight nine three zero nine zero three. Now for George Noory, special guest host Art Bell.
+From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [02:31:16] Art Bell:  
 I think all of this tonight boils down to the most important thing he told us tonight, which was that if this percentage of Islamics believes as we have discussed this day, then the future and one of our cities or more is inevitable, absolutely inevitable. Particularly given the only course we could follow to stop that. At least I think that's what I'm getting out of this. My guest is Craig Winn. If you have questions for him, you're welcome to ask, and that's done via the telephone. We'll be right back. Craig Winn, my guest, a very controversial point of view, a very controversial point of view, and one you will not hear generally in the American media. Now, I want to reiterate for those of you that are getting your pants all in a bunch out there, he's not suggesting that all of Islam is this way. In fact, quite to the contrary, said about 95 percent. If they read the Quran and other religious texts the way the five percent who buy them straight down the line or in the manner those people do did, they would simply walk away from Islam. Now, that may or may not be so, and that's certainly the crux of the of the controversy this morning. It's pretty harsh truth you're listening to. If you know if it is true, so I would hope some of you would have questions along those lines. Craig, you still there?
@@ -1921,7 +1918,7 @@ No, they have Christ. He's first, they alamize him. They Christ is destroyed in 
 [02:41:10] Caller 13:  
 Oh, interesting. Yeah, but I do find the Quran very hypocritical because they they they they say that they follow Christ's teachings, but
 
-[02:41:18] Unknown Speaker 9:  
+[02:41:18] Unknown Speaker 8:  
 Yes,
 
 [02:41:18] Craig Winn:  
