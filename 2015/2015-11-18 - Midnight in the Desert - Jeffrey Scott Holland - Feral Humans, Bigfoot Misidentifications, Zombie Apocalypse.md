@@ -449,7 +449,7 @@ So, I think I'm hearing all this right. You're building a case for zombies.
 Yeah, and it's important to note that it's not my theory. There are plenty of others, as I say, out there espousing hydrogen sulfide as a culprit. But where I come in is to connect it to the feral humans concept, and I think it's one and the same.
 
 [00:44:59] Art Bell:  
-God, you know, I watch The Walking Dead, so you're messing with me big time here. So, I mean, based on what you've heard, I expect wake up one day and the radio will be saying, "Citizens, stay at home. This is some weird phenomena that we don't understand. The authorities will get it under control. Everything will be fine. Please keep your doors and windows shut." And then, of course, we see the masses walking the streets. Right. So it's not quite that, but
+God, you know, I watch The Walking Dead, so you're messing with me big time here. So, I mean, based on what you've heard, I expect to wake up one day and the radio will be saying, "Citizens, stay at home. This is some weird phenomena that we don't understand. The authorities will get it under control. Everything will be fine. Please keep your doors and windows shut." And then, of course, we see the masses walking the streets. Right. So it's not quite that, but
 
 [00:45:35] Jeffrey Scott Holland:  
 For a very short time. But if it is in fact the methane and hydrogen sulfide that is doing this to them, it's going to be doing it to us as well. So it's even more frightening than that, really. If we accept that it's a deadly neurotoxin and it's out there, we have to ask ourselves what effect is it having on the populace.
@@ -1033,7 +1033,7 @@ Weaponizing.
 What he's saying is it's plausible.
 
 [01:24:09] Art Bell:  
-Weaponized rabies. You know, in this day and age, it's hard to say something like this could not happen. I hate to even begin to think to believe that it really could happen, but apparently it's as it could. All right, let's go to the phones, Las Vegas, Nevada. Hello, you're on the air with Jeffrey.
+Weaponized rabies. You know, in this day and age, it's hard to say something like this could not happen. I hate to even begin to think to believe that it really could happen, but apparently the answer is it could. All right, let's go to the phones, Las Vegas, Nevada. Hello, you're on the air with Jeffrey.
 
 [01:24:34] Caller 7 (David):  
 Oh, hi. This is David, the economist, and hey, nice to talk to you again, Art. The thing I was struck with most about this is there's a lot worse things coming down the pipe when it comes to
@@ -1579,10 +1579,10 @@ There is just a little bit more.
 Okay, go ahead.
 
 [01:45:23] Caller 12:  
-There is a thing called Operation Crimson Trade, Crimson Mist, Operation Crimson Mist. You look it up on the internet, and it tell you all
+There is a thing called Operation Crimson Trade, Crimson Mist, Operation Crimson Mist. You look it up on the internet, and it'll tell you all about it.
 
 [01:45:34] Art Bell:  
-Done enough looking up. What is it?
+I've done enough looking up. What is it?
 
 [01:45:36] Caller 12:  
 It's a. It's what they did in Uganda when they went over there and they sent all these guys and set up these antennas and they flipped a switch and everybody just went crazy killing each other.
@@ -1732,7 +1732,7 @@ We've been expecting zombies for some time now, and we have a food supply. Here'
 Do you have any regenerative food supply like animals, livestock?
 
 [01:50:23] Art Bell:  
-We have a garden. It doesn't regenerate as quickly one might like, but it does. We grow our own vegetables, for example. My wife is very good at growing vegetables, and then of course there's Walmart. We depend on Walmart.
+We have a garden. It doesn't regenerate as quickly as one might like, but it does. We grow our own vegetables, for example. My wife is very good at growing vegetables, and then of course there's Walmart. We depend on Walmart.
 
 [01:50:42] Caller 14:  
 Okay, thanks, Art. Roswells.
@@ -1945,7 +1945,7 @@ Did you see the ad that the CDC they put it out earlier about a year or so ago? 
 What?
 
 [02:00:43] Caller 17 (William):  
-That's kind of what got the whole thing.
+That's kind of what got the whole thing started.
 
 [02:00:45] Art Bell:  
 What what what what what? You're talking about the CDC now?
@@ -2193,7 +2193,7 @@ Just real quick. This is James from Columbus.
 Yes.
 
 [02:15:23] Caller 22 (James):  
-Just wanting to bring it sort back to reality. There is a documented, very well documented case of a feral human, and the gentleman I can't. His name eludes me. He was a Japanese soldier, and he lived in the Philippines.
+Just wanting to bring it sort of back to reality. There is a documented, very well documented case of a feral human, and the gentleman I can't. His name eludes me. He was a Japanese soldier, and he lived in the Philippines.
 
 [02:15:39] Art Bell:  
 Yes. Yes.
@@ -2265,7 +2265,7 @@ Visioning them marching down the freeway.
 Ah, well, I imagine you could plow through a whole bunch of them in that rig.
 
 [02:18:39] Caller 23 (Crypto Lord):  
-Oh yeah, but I'm thinking tonight. Now, when you go to leave the studio, you're going open the door up, look to the left, look to the right, and you're gonna mutter under your breath, zombies.
+Oh yeah, but I'm thinking tonight. Now, when you go to leave the studio, you're going to open the door up, look to the left, look to the right, and you're gonna mutter under your breath, zombies.
 
 [02:18:54] Art Bell:  
 Oh, good lord. Well, I might, or if I actually see movement, I'll be screaming it.
