@@ -1990,10 +1990,16 @@ Evelyn Paglini. Yes.
 Yes. What I was curious about the guy that you're looking for. Do you know who he is, or like the spell or whatever you're trying to put on him? Was that just to like go out in outer space, or what's the deal?
 
 [02:37:09] Art Bell:  
-I really can't talk about it, but I appreciate the call. Thank you. East of the Rockies, you're on the air. Hello.
+I really can't talk about it, but I appreciate the call.
+
+[02:37:11] Caller 25 (Paul):  
+Thank you.
+
+[02:37:12] Art Bell:  
+East of the Rockies, you're on the air. Hello.
 
 [02:37:15] Caller 26 (George):  
-Hi, Hiart.
+Hi. Hi, Art.
 
 [02:37:17] Art Bell:  
 Hello.
